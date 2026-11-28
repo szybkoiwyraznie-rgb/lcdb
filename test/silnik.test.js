@@ -13,6 +13,7 @@ import {
 import {
   policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
+  czyArchiwumPiosenki, niepokryteWierszeKart,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
 import { generatorIdBoksow, spisBoksowHtml } from '../src/lcdb/spis-boksow.js';
@@ -270,6 +271,26 @@ test('archiwum akt (ADR 0017) rozpoznaje się po nazwie, nie może być podstaw�
   const akta = '### Grzesznik #1 — X\n\n> Pierwszy wiersz akt,\n> drugi wiersz akt.';
   assert.deepEqual(niepokryteWierszeZapisu(akta, ['> Pierwszy wiersz akt,\n> drugi wiersz akt.']), []);
   assert.deepEqual(niepokryteWierszeZapisu(akta, ['> Pierwszy wiersz akt,']), ['> drugi wiersz akt.']);
+});
+
+test('archiwum piosenki (ADR 0018) rozpoznaje się po nazwie, nie może być podstawą sceny i musi być w całości zacytowane na kartach', () => {
+  assert.equal(czyArchiwumPiosenki('rozgrywka/zapisy/2026-11-28-010-pv-piosenka.md'), true);
+  assert.equal(czyArchiwumPiosenki('rozgrywka/zapisy/2026-11-28-008-prolog-etap-0-4.md'), false);
+  assert.equal(rodzajArchiwum('rozgrywka/zapisy/x-piosenka.md'), 'piosenka');
+
+  const scena = sprawdzWiernoscSceny(
+    { typ: 'scena', slug: 'scena-x', zapis: 'rozgrywka/zapisy/2026-11-28-010-x-piosenka.md', body: ':::zapis\nWers.\n:::' },
+    'Wers.',
+  );
+  assert.ok(scena.some((x) => /archiwum piosenki/.test(x)));
+
+  // Nagłówek i wiersz metadanych źródła są pomijane; każdy wers musi trafić na którąś kartę.
+  const piosenka = '## Piosenka: X\n\n*(plik `BgmLyrics/BgmLyrics_X.json`, 2 wierszy)*\n\nPierwszy wers  \nDrugi wers';
+  const sciezka = 'rozgrywka/zapisy/x-piosenka.md';
+  assert.deepEqual(niepokryteWierszeKart(sciezka, piosenka, ['Pierwszy wers\nDrugi wers']), []);
+  assert.deepEqual(niepokryteWierszeKart(sciezka, piosenka, ['Pierwszy wers']), ['Drugi wers']);
+  // W aktach metadane nie są pomijane — to reguła wyłącznie dla piosenek.
+  assert.equal(niepokryteWierszeKart('rozgrywka/zapisy/x-akta.md', piosenka, ['Pierwszy wers\nDrugi wers']).length, 1);
 });
 
 test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któregoś archiwum (ADR 0017)', () => {

@@ -27,3 +27,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0015](0015-sesja-galaz-pr-i-podglad.md) | Rytuał sesji: jedna sesja = jedna gałąź = jeden PR, stały podgląd na żywo i audyt poprzednika | przyjęta (2026-11-25) |
 | [0016](0016-wskazowki-walki-jako-zrodlo-nazw.md) | Wskazówki towarzyszące walce: osobne archiwum, z którego bierzemy tylko nazwy i obrazy świata | przyjęta (2026-11-27) |
 | [0017](0017-akta-grzesznikow-na-kartach-encji.md) | Akta Grzeszników: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-27) |
+| [0018](0018-piosenki-na-kartach-encji.md) | Teksty piosenek: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-28) |

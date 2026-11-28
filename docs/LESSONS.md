@@ -51,6 +51,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 ### 1.8. Akta Grzeszników to nie scena i nie wskazówki
 - **Pułapka:** Akta przychodzą w tym samym pliku co fabuła etapu, więc kusi, żeby dokleić je do sceny (choć nikt ich w scenie nie czyta) albo potraktować jak wskazówki i zostawić poza kroniką. Drugi błąd: streścić je głosem kroniki, jakby oceny firmy były faktami.
 - **Zasada:** Archiwizuj je osobno (`…-akta.md`), cytuj każdy wiersz dosłownie na karcie postaci w `## Akta Grzesznika`, a w opracowaniu pisz „według akt…”. Numer z akt idzie do `numer_grzesznika`. Gdy akta wymuszają zmianę wcześniejszego wniosku (np. roli postaci), zapisz ją w `interpretacje:` (ADR 0017).
+### 1.9. Piosenka to nie scena, nie wskazówki i nie akta
+- **Pułapka:** Tekst piosenki (`BgmLyrics_*`) przychodzi w tym samym pliku co fabuła i wskazówki. Kusi, by dokleić go do ostatniej sceny (bo „autobus rusza”), wrzucić do archiwum wskazówek (bo to „nie dialog”) albo nazwać aktami. Drugi błąd: czytać piosenkę jak przepowiednię i wyciągać z niej, co się dopiero stanie.
+- **Zasada:** Osobne archiwum `…-piosenka.md`, cały tekst w jednym `:::zapis` na karcie epizodu, a w opracowaniu tylko zestawienia z rozegranymi scenami (ADR 0018). Wiersz metadanych `*(plik `…`)*` zostaje w archiwum, ale nie trafia na kartę — brama pokrycia go pomija.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

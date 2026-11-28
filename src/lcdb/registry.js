@@ -513,11 +513,38 @@ export function czyArchiwumAkt(sciezka) {
   return AKTA_RE.test(String(sciezka ?? ''));
 }
 
-/** Rodzaj archiwum w `rozgrywka/zapisy/`: `fabula` (sceny), `akta` (karty encji) albo `wskazowki` (ADR 0016). */
+/**
+ * Archiwum piosenki (ADR 0018): tekst utworu towarzyszącego opowieści (np. `BgmLyrics_*`).
+ * Rozpoznawane po nazwie `…-piosenka.md`. Nie jest podstawą sceny; jak akta (ADR 0017) musi być
+ * w całości zacytowane dosłownie na którejś karcie encji. Wiersz metadanych źródła
+ * (`*(plik `…`, N wierszy)*`) nie należy do tekstu utworu i jest pomijany w pokryciu.
+ */
+export const PIOSENKA_RE = /-piosenka\.md$/;
+export const METADANE_PIOSENKI_RE = /^\*\(plik `[^`]+`[^)]*\)\*$/;
+
+export function czyArchiwumPiosenki(sciezka) {
+  return PIOSENKA_RE.test(String(sciezka ?? ''));
+}
+
+/**
+ * Rodzaj archiwum w `rozgrywka/zapisy/`: `fabula` (sceny), `akta` (karty encji, ADR 0017),
+ * `piosenka` (karty encji, ADR 0018) albo `wskazowki` (ADR 0016).
+ */
 export function rodzajArchiwum(sciezka) {
   if (czyArchiwumWskazowek(sciezka)) return 'wskazowki';
   if (czyArchiwumAkt(sciezka)) return 'akta';
+  if (czyArchiwumPiosenki(sciezka)) return 'piosenka';
   return 'fabula';
+}
+
+/**
+ * Wiersze archiwum akt lub piosenki bez dosłownego cytatu na żadnej karcie encji (ADR 0017, 0018).
+ * Dla piosenki pomija wiersz metadanych źródła (`METADANE_PIOSENKI_RE`).
+ */
+export function niepokryteWierszeKart(sciezka, tekst, blokiKart = []) {
+  const brak = niepokryteWierszeZapisu(tekst, blokiKart);
+  if (!czyArchiwumPiosenki(sciezka)) return brak;
+  return brak.filter((w) => !METADANE_PIOSENKI_RE.test(w));
 }
 
 /**
@@ -546,6 +573,9 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   const gdzie = strona.slug;
   if (czyArchiwumAkt(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum akt "${strona.zapis}" — akta trafiają na karty encji (ADR 0017)`];
+  }
+  if (czyArchiwumPiosenki(strona.zapis)) {
+    return [`${gdzie}: scena nie może opierać się na archiwum piosenki "${strona.zapis}" — tekst utworu trafia na karty encji (ADR 0018)`];
   }
   if (czyArchiwumWskazowek(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum wskazówek "${strona.zapis}" — treść sceny pochodzi wyłącznie z zapisu fabuły (ADR 0016)`];

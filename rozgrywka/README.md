@@ -33,6 +33,8 @@ Wskazówki towarzyszące walce (objaśnienia sterowania przekazane osobno lub po
 
 Akta Grzeszników i podobne dokumenty świata archiwizujemy dosłownie w osobnym pliku z końcówką `-akta.md`, np. `2026-11-27-004-grzesznicy-introdukcje-akta.md`. Takie archiwum nie jest podstawą żadnej sceny, ale każdy jego wiersz (poza nagłówkami) musi być dosłownie zacytowany w `:::zapis` na którejś karcie encji (ADR 0017).
 
+Teksty piosenek towarzyszących opowieści (np. blok „Piosenka: Pv” z `BgmLyrics_Pv.json`) archiwizujemy dosłownie w osobnym pliku z końcówką `-piosenka.md`, np. `2026-11-28-010-pv-piosenka.md`. Jak akta, nie jest podstawą sceny, a każdy jego wers musi być dosłownie zacytowany na którejś karcie encji (zwykle karcie epizodu); pomija się tylko nagłówki i wiersz metadanych źródła `*(plik `…`, N wierszy)*` (ADR 0018).
+
 ---
 
 ## Konwencje zapisu dialogów *Limbus Company*
