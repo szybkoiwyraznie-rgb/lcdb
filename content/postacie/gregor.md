@@ -8,6 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+pojecia: [tozsamosci]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -44,6 +45,24 @@ W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, �
 Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego jako „szefa”. To on pierwszy nazywa go w autobusie Kierownikiem. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
 }}
 
+## Przemiana
+
+{{opracowanie
+Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu tylko jedno słowo: „Przemiana, co…”. Nie komentuje tego dalej ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Robaczy jegomość
+
+{{opracowanie
+Narracja przedstawia Gregora jako „Grzesznika z robaczą ręką”. Dante, zagadując go, wypala „Robaczy jegom… znaczy, jegomość”. Gregor nie obraża się, tylko poprawia: „Powtórzę: nazywam się Gregor. Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Gdy chwilę później pyta [[charon|Charon]], dokąd jadą, dostaje własne zdanie z powrotem („…a nie robaczy jegomość”) i kwituje porażkę przysłowiem: „wyszedłem na tym jak Zabłocki na mydle” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
+## Po co się wyrywasz
+
+{{opracowanie
+Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę Gregor jęczy: „No nie… Po co w ogóle wyrywasz się z takim pytaniem?”. Wie, że w tym autobusie każde pytanie może skończyć się nowym zakazem ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa
@@ -66,4 +85,8 @@ Według akt pod wpływem silnych emocji albo nagłej zmiany otoczenia część j
 
 {{model
 Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915).
+}}
+
+{{model
+„Robacza ręka”, która rzuca się w oczy bardziej niż zarost, zbliża Gregora do jego imiennika. Gregor Samsa budzi się w *Przemianie* przemieniony w robaka.
 }}

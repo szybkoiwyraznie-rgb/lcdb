@@ -30,6 +30,12 @@ Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Pro
 Najkrótsze akta z całej dwunastki: jedno zdanie o tym, że potrzebuje jasnych, krótkich poleceń, które nie zostawiają „pola do własnego osądu”.
 }}
 
+## Taki jest zamiar
+
+{{opracowanie
+Gdy [[ishmael|Ishmael]] ostrzega, że z włączonymi światłami „prosimy się o napad”, Meursault odpowiada spokojnie: „Taki jest zamiar”. To jego pierwsze zdanie w autobusie, które nie jest grzecznościową formułką. Pokazuje, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia i przyjmuje go bez żadnych emocji ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Imię
 
 {{model

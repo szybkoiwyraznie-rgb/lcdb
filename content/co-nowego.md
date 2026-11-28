@@ -1,3 +1,29 @@
+## 2026-11-28 — Canto I: Pora tańca
+
+Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55). Doszło zestawienie przeciwników etapu: to znów chuligani znani z Prologu, a Zbir-rachmistrz, który nie umie liczyć, wyjaśnia przydomek „Chuligan Liczący Liczby” ([[szczury|Szczury]]).
+
+## 2026-11-28 — Canto I: Nieprzynależny
+
+Zaczyna się pierwsze Canto. „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem” — tak Dante otwiera rozdział [[canto-i-nieprzynalezny|Nieprzynależny]]. Autobus jedzie do [[dystrykt-4|Dystryktu 4]]. W scenie [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]] kłótnia Grzeszników kończy się trzema trupami, a [[faust|Faust]] uczy Dantego [[cofanie-zegara|cofać zegar]]: drzwi są wszędzie, ale widzi je tylko on. W scenie [[zasada-pierwsza|Zasada pierwsza]] Heathcliff zabija Sinclaira, a [[vergilius|Vergilius]] jednym spojrzeniem ucisza autobus i pokazuje, że jego uprzejmość ma granice. Dante zgadza się na ból, by bronić [[outis|Outis]].
+
+Słowa otwierające rozdział zestawiają przewodnika noszącego imię Wergiliusza z gałęzią, którą trzeba zdobyć, co przywołuje [[zlota-galaz|złotą gałąź]] z *Eneidy*. Hipoteza, że to ból Dantego przywraca poległym życie, została potwierdzona (75 → 95).
+
+## 2026-11-28 — Chuligani z Zaułków
+
+Wiadomo już, z kim Grzesznicy walczyli po wyjściu z autobusu. We wszystkich trzech starciach — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje przeciw nim ta sama piątka: „Chuligan Liczący Liczby”, dwóch Ostrych i dwóch Wygłodniałych. Ich ciosy noszą nazwy „Nieudolna Rąbanka” i „Słabiutkie Uderzenie”, co pasuje do słów Vergiliusa o ćwiczeniu dowodzenia. Na karcie [[szczury|Szczurów]] jest ich pełny spis i przypuszczenie, że to wciąż ta sama banda z Zaułków.
+
+## 2026-11-28 — Możliwości
+
+W scenie [[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]] [[ishmael|Ishmael]] przyjmuje wyjaśnienia, a [[faust|Faust]] objaśnia, czym są możliwości z [[lustro|Lustra]]: Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie tracą siebie, bo „nie są [[statek-tezeusza|statkiem Tezeusza]]”. Nakładać je na nich ma [[dante|Dante]]. W scenie [[kierownik-i-przewodnik|Kierownik i przewodnik]] okazuje się, że autobus przebiłby się i bez walki. [[vergilius|Vergilius]] wyznacza granice: Dante „kieruje” Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza naprzód.
+
+Odjazdowi towarzyszy piosenka zaczynająca się od słów „Już odjeżdżamy, wrrum-wrrum. Kierunek — piekło” — jej tekst jest na karcie etapu [[mozliwosci|Możliwości]]. Zrewidowano wnioski o obietnicy dla Ishmael, o [[lustro|Lustrze]] i o tym, [[czego-laknie-mephistopheles|czego łaknie Mephistopheles]].
+
+## 2026-11-28 — W drogę
+
+Etap [[w-droge|W drogę]] zaczyna się od pochwały: [[vergilius|Vergilius]] uznaje, że [[dante|Dante]] dowodzi „lepiej niż przedtem”, i nie każe ścigać wrogów, którzy uciekli. W scenie [[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]] [[ishmael|Ishmael]] buntuje się po kolejnej walce. Miała „iść naprzód”, a widzi tylko „bezsensowną przemoc”, więc myśli o innej pracy. [[faust|Faust]] przypomina, że z firmy nie wolno odejść i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to coś więcej niż autobus: [[charon|Charon]] mówi, że jest „zawsze głodny” i dlatego „płacze”, a z tego, co „spożywa” jego silnik, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic”.
+
+Nowe pytanie: [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]. Pytanie Yi Sanga o „ja w lustrze” przywołuje wiersz [[lustro-yi-sanga|Lustro]] jego imiennika.
+
 ## 2026-11-27 — Prezentacja
 
 Etap [[prezentacja|Prezentacja]] przenosi opowieść na pokład autobusu [[mephistopheles|Mephistopheles]]. W scenie [[dwunastu-grzesznikow|Dwunastu Grzeszników]] mężczyzna o czerwonych oczach przedstawia się jako [[vergilius|Vergilius]], kierowczyni jako [[charon|Charon]], a [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że jego mowę słyszą tylko Grzesznicy. Dwanaścioro przedstawia się nowemu Kierownikowi — wśród nich pięcioro nowych: [[sinclair|Sinclair]], [[don-quixote|Don Quixote]], [[hong-lu|Hong Lu]], [[ryoshu|Ryōshū]] i [[meursault|Meursault]].

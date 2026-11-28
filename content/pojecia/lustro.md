@@ -1,0 +1,53 @@
+---
+typ: pojecie
+slug: lustro
+tytul: Lustro
+rodzaj: lustro
+postacie: [faust, yi-sang, dante, rodion]
+miejsca: [mephistopheles]
+watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu]
+konteksty: [lustro-yi-sanga]
+tagi: [lustro]
+interpretacje:
+  - data: "2026-11-28 17:00"
+    fragment: Opis
+    zmiana: W scenie „Nie są państwo statkiem Tezeusza” Faust wyjaśnia, że możliwości wydobywane z Lustra to Tożsamości z lustrzanych światów — zdanie, że nie wiadomo, czym one są, przestało być prawdziwe.
+    poprzednio: |
+      Lustro, pisane wielką literą, pojawia się po raz pierwszy w ustach [[faust|Faust]], gdy tłumaczy [[ishmael|Ishmael]], dlaczego [[mephistopheles|Mephistopheles]] nie jest „wyłącznie środkiem transportu”. Z Lustra można według niej „wydobyć możliwości”, a wtedy, jak kończy [[yi-sang|Yi Sang]], „rozwój nie zna granic”. Faust wiąże to z siłą, którą Grzesznicy mogą zyskać dzięki „produktowi ubocznemu” silnika. Nie wyjaśnia jednak, jak Lustro ma się do autobusu ani czym są owe możliwości ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+utworzono: 2026-11-28
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Faust:** Pan Yi Sang z pewnością dobrze to wie. Gdy wydobędzie się z Lustra wszystkie możliwości…
+**Yi Sang:** …to i rozwój nie zna granic.
+**Yi Sang:** Czy ja w lustrze to ja, czy ktoś zupełnie inny?
+**Dante:** Możliwości…? Co niby się wydobywa?
+:::
+}}
+
+{{opracowanie
+Lustro, pisane wielką literą, pojawia się po raz pierwszy w ustach [[faust|Faust]], gdy tłumaczy [[ishmael|Ishmael]], dlaczego [[mephistopheles|Mephistopheles]] nie jest „wyłącznie środkiem transportu”. Z Lustra można według niej „wydobyć możliwości”, a wtedy, jak kończy [[yi-sang|Yi Sang]], „rozwój nie zna granic”. Faust wiąże to z siłą, którą Grzesznicy mogą zyskać dzięki „produktowi ubocznemu” silnika ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Czym są owe możliwości, wyjaśnia dopiero w następnym etapie — to [[tozsamosci|Tożsamości]] z „lustrzanych światów” (zob. niżej). Jak Lustro ma się do autobusu, wciąż nie wiadomo.
+}}
+
+{{opracowanie
+Faust zakłada, że Yi Sang „z pewnością dobrze to wie”. Według akt był on niegdyś „najmłodszym głównym badaczem w Skrzydle”. Sam Yi Sang dodaje pytanie o własne odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Na pytanie Dantego, co się „wydobywa”, nikt nie odpowiada.
+}}
+
+## Lustrzane światy
+
+{{dostawa
+:::zapis
+**Faust:** Wydobywamy jedną z wszystkich naszych możliwości w lustrzanych światach, więc pamięć mogła zostać nieco nadpisana.
+:::
+}}
+
+{{opracowanie
+W Etapie 0-4 Faust mówi już nie o jednym Lustrze, lecz o „lustrzanych światach”, w których leżą „wszystkie nasze możliwości”. Grzesznicy wydobywają z nich po jednej — [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami — a [[dante|Dante]] ma je na nich „nakładać w najskuteczniejszym momencie”. Słowa otwierające etap zapisują to jego głosem: „Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+{{opracowanie
+[[yi-sang|Yi Sang]] znów odpowiada obrazem lustra: „Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty”.
+}}

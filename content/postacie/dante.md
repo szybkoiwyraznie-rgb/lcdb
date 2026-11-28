@@ -10,7 +10,7 @@ dzielnica: dystrykt-4
 miejsca: [ciemny-las, mephistopheles]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
 konteksty: [boska-komedia]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 utworzono: 2026-11-27
@@ -69,6 +69,38 @@ W autobusie Dante zostaje Kierownikiem już w rozmowie: tak nazywają go [[grego
 
 {{opracowanie
 Wiele w nim jeszcze z przypadkowego przybysza: odpowiada niepewnie, pyta, czemu niby ma iść do piekła, i o mało nie kłania się pierwszy [[outis|Outis]]. Zgadza się na wyprawę dopiero wtedy, gdy Faust obiecuje mu „wyryć [[aspekt|Aspekt]]”. Na koniec potwierdza się, że ból, który czuł w lesie, był ceną za życie Grzeszników: ożywają, bo on „cofnął zegar” ([[zakres-obowiazkow|Zakres obowiązków]]).
+}}
+
+## W drodze
+
+{{dostawa
+> Chyba powoli przywykam do walki u boku Grzeszników. Ale czy oni przywykają do mnie u swojego boku, to już chyba zupełnie inna sprawa…
+}}
+
+{{opracowanie
+Dante zaczyna oswajać się z rolą Kierownika, choć nie wie, czy Grzesznicy oswajają się z nim. [[vergilius|Vergilius]] chwali go, że „bardziej się nadaje niż przedtem”. Dante pyta, czy nie trzeba ścigać uciekających wrogów. Podczas sporu [[ishmael|Ishmael]] z [[faust|Faust]] o kontrakt z firmą tylko się przysłuchuje. Odzywa się dopiero przy autobusie, który ma być „głodny” („Autobus jest głodny?”), i przy [[lustro|Lustrze]] („Co niby się wydobywa?”). Odpowiedzi nie dostaje ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Kierować, nie prowadzić
+
+{{dostawa
+> Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować. Jakim cudem ja z przeszłości wpakowałem się w coś takiego…
+}}
+
+{{opracowanie
+[[faust|Faust]] składa w ręce Dantego rozwój Grzeszników: to on będzie „nakładał” na nich [[tozsamosci|Tożsamości]] z lustrzanych światów „w najskuteczniejszym momencie” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Gdy po walce okazuje się, że autobus przebiłby się i bez niej, Dante pyta oburzony: „To po co to wszystko robiłem?”. [[vergilius|Vergilius]] wyznacza mu granice: ma „kierować” Grzesznikami, a o drodze decyduje przewodnik. Protest Dantego, że ma słuchać kogoś, „z kim nawet nie da się pogadać”, nie dociera do Vergiliusa, bo Faust mówi mu, że to „nic szczególnego”. Pytanie, dokąd jadą, zagłusza ruszający autobus ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
+## Cofnąć zegar
+
+{{opracowanie
+W Etapie 1-1 Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje [[gregor|Gregora]] i obraża go mimochodem. Chce rozdzielić kłócących się, ale zdąży powiedzieć tylko „Moi drodzy…”. Nie wie też, jak wskrzesza się Grzeszników, choć wszyscy są pewni, że to zrobi. Pod okiem [[faust|Faust]] pierwszy raz świadomie [[cofanie-zegara|cofa zegar]]: za drzwiami, które widzi tylko on, chwyta dłonie Grzeszników i płaci za nich bólem ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy ma to powtórzyć dla [[sinclair|Sinclaira]], odmawia, ale gdy [[vergilius|Vergilius]] zaczyna grozić [[outis|Outis]], ustępuje. Robi to, „żeby awantura nie urosła”, licząc, że jedno wskrzeszenie boli mniej niż dwanaście. Postanawia, że „więcej nie będzie opisywać bólu” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Trzymać język za zębami
+
+{{opracowanie
+Po „prośbie, która brzmiała jak groźba”, Dante przeszedł „pod rząd kilka męczarni gorszych od śmierci”. W autobusie panuje potem niemiła cisza, a Dante postanawia „trzymać język za zębami”. Na słowa o paliwie wyobraża sobie stację benzynową. Plan [[vergilius|Vergiliusa]] okazuje się zupełnie inny ([[zasada-druga|Zasada druga]]).
 }}
 
 ## Imię

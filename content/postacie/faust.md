@@ -8,9 +8,9 @@ przydzial: Zawiera kontrakt z Dantem, objaśnia mu położenie i przekazuje jego
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda]
-konteksty: [faust-goethego, boska-komedia]
-pojecia: [kontrakt-z-dantem, aspekt]
+watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda, czego-laknie-mephistopheles]
+konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
+pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara]
 tagi: [kontrakt, gwiazda]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -57,6 +57,40 @@ Faust mówi o przybyszach w pierwszej osobie liczby mnogiej („od tej chwili na
 
 {{opracowanie
 Na pytanie Dantego, kim jest „Mefi”, Faust odpowiada, że to imię autobusu i napędzającego go silnika, „a także opus magnum, w które Faust włożyła serce i duszę” ([[mephistopheles|Mephistopheles]]). Przedstawia się jako „geniusz, jakiego spotyka się może raz w życiu”, i zapewnia, że Dante zrozumie to „z doświadczenia”. To ona wyjaśnia też, że Grzesznicy ożywają, bo Dante „cofnął zegar” ([[zakres-obowiazkow|Zakres obowiązków]]).
+}}
+
+## Żadnego kłamstwa
+
+{{dostawa
+:::zapis
+**Faust:** Nie przeczytała pani uważnie kontraktu?
+**Faust:** …Odejście z firmy nie jest dopuszczalne.
+**Ishmael:** …Myślisz, że kontrakt jest ważny, nawet jeśli przy podpisywaniu nas okłamano?
+**Faust:** Oczywiście, że jest ważny.
+**Faust:** Bo żadnego kłamstwa nie było.
+:::
+}}
+
+{{opracowanie
+Gdy [[ishmael|Ishmael]] grozi odejściem, Faust staje po stronie firmy. Przypomina, że kontrakt wyklucza odejście, a zarzut kłamstwa odrzuca bez wahania. Na dowód mówi więcej niż kiedykolwiek wcześniej o swoim dziele: nie zbudowała [[mephistopheles|Mephistophelesa]] „wyłącznie jako środka transportu”. Silnik „spożywa” paliwo, a jego „produkt uboczny” może uczynić Grzeszników silniejszymi. Wiąże to z [[lustro|Lustrem]], z którego „wydobywa się wszystkie możliwości”, i odsyła do [[yi-sang|Yi Sanga]], który „z pewnością dobrze to wie”. Wciąż też przekazuje słowa Dantego, tym razem [[vergilius|Vergiliusowi]]: „Martwi się o wrogów, którzy umknęli” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Tożsamości
+
+{{opracowanie
+To Faust objaśnia Grzesznikom i Dantemu, czym są możliwości z [[lustro|lustrzanych światów]]. Grzesznicy „zapożyczają [[tozsamosci|Tożsamości]] i ich wspomnienia”, przez co ich pamięć „mogła zostać nieco nadpisana”, ale nie stracą „panowania nad sobą”. Na żartobliwy niepokój [[rodion|Rodion]] odpowiada obrazem z filozofii: „Nie są państwo statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rozwój Grzeszników składa w ręce Dantego, który ma „nakładać” na nich możliwości ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Co słyszy Vergilius
+
+{{opracowanie
+Faust nie jest bezstronną tłumaczką. Gdy Dante protestuje, że ma „bez szemrania słuchać typa, z którym nawet nie da się pogadać”, Faust najpierw milczy, a zapytana przez [[vergilius|Vergiliusa]] odpowiada: „Nic szczególnego”. Chwilę później znów wiernie przekazuje pytanie Dantego, dokąd jadą ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Wybiera więc, co Vergilius usłyszy.
+}}
+
+## Drzwi są wszędzie
+
+{{opracowanie
+To Faust uczy Dantego [[cofanie-zegara|cofania zegara]]. Przypomina mu, że zrobił to „już pierwszego dnia”, choć wtedy „zadziałał instynkt”, każe zamknąć oczy i mówi: „W istocie drzwi są wszędzie. Ale widzi je tylko pan. Albowiem na pańskim niebie gwiazdy jeszcze nie zgasły”. Znów wie o Dantem więcej, niż on sam ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]], [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 ## Akta Grzesznika

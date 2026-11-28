@@ -13,8 +13,13 @@ import {
 import {
   policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
+  czyArchiwumPiosenki, niepokryteWierszeKart,
+  czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
+import { rozdzielDostawe, rozpoznajRodzajSekcji, proponowanaNazwaArchiwum, rozdzialDostawy } from '../src/lcdb/dostawa.js';
+import { rodzajArchiwum as rodzajPoNazwie } from '../src/lcdb/registry.js';
+import fs from 'node:fs';
 import { generatorIdBoksow, spisBoksowHtml } from '../src/lcdb/spis-boksow.js';
 import { czyPoprawnaData, czyPoprawnaDataCzas } from '../src/lcdb/czas.js';
 
@@ -272,6 +277,66 @@ test('archiwum akt (ADR 0017) rozpoznaje się po nazwie, nie może być podstaw�
   assert.deepEqual(niepokryteWierszeZapisu(akta, ['> Pierwszy wiersz akt,']), ['> drugi wiersz akt.']);
 });
 
+test('archiwum piosenki (ADR 0018) rozpoznaje się po nazwie, nie może być podstawą sceny i musi być w całości zacytowane na kartach', () => {
+  assert.equal(czyArchiwumPiosenki('rozgrywka/zapisy/2026-11-28-010-pv-piosenka.md'), true);
+  assert.equal(czyArchiwumPiosenki('rozgrywka/zapisy/2026-11-28-008-prolog-etap-0-4.md'), false);
+  assert.equal(rodzajArchiwum('rozgrywka/zapisy/x-piosenka.md'), 'piosenka');
+
+  const scena = sprawdzWiernoscSceny(
+    { typ: 'scena', slug: 'scena-x', zapis: 'rozgrywka/zapisy/2026-11-28-010-x-piosenka.md', body: ':::zapis\nWers.\n:::' },
+    'Wers.',
+  );
+  assert.ok(scena.some((x) => /archiwum piosenki/.test(x)));
+
+  // Nagłówek i wiersz metadanych źródła są pomijane; każdy wers musi trafić na którąś kartę.
+  const piosenka = '## Piosenka: X\n\n*(plik `BgmLyrics/BgmLyrics_X.json`, 2 wierszy)*\n\nPierwszy wers  \nDrugi wers';
+  const sciezka = 'rozgrywka/zapisy/x-piosenka.md';
+  assert.deepEqual(niepokryteWierszeKart(sciezka, piosenka, ['Pierwszy wers\nDrugi wers']), []);
+  assert.deepEqual(niepokryteWierszeKart(sciezka, piosenka, ['Pierwszy wers']), ['Drugi wers']);
+  // W aktach metadane nie są pomijane — to reguła wyłącznie dla piosenek.
+  assert.equal(niepokryteWierszeKart('rozgrywka/zapisy/x-akta.md', piosenka, ['Pierwszy wers\nDrugi wers']).length, 1);
+});
+
+test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigdy etap spoza fabuły', () => {
+  const sciezka = 'rozgrywka/zapisy/2026-11-28-011-prolog-etapy-0-2-0-4-przeciwnicy.md';
+  assert.equal(czyArchiwumPrzeciwnikow(sciezka), true);
+  assert.equal(rodzajArchiwum(sciezka), 'przeciwnicy');
+  assert.equal(rodzajArchiwum('rozgrywka/zapisy/x-etap-0-4.md'), 'fabula');
+
+  const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 'scena-x', zapis: sciezka, body: ':::zapis\nX\n:::' }, 'X');
+  assert.ok(scena.some((x) => /archiwum przeciwników/.test(x)));
+
+  const tekst = [
+    '# Prolog — deploymenty misji', '', '### Etap 0-2 · Prezentacja', '', '- **Fala 1:** Chuligan A ×1 (poz. 1)', '',
+    '#### Chuligan A', '', '| HP | 48 |', '', '##### Umiejętność: Rąbanka', '', '| 1 | Pycha | Cięcie |', '',
+    '### Etap 0-3 · W drogę', '', '#### Chuligan A', '', '##### Umiejętność: Obuch', '', '#### Chuligan B', '', '##### Umiejętność: Rąbanka',
+  ].join('\n');
+  const etapy = rozbierzPrzeciwnikow(tekst);
+  assert.deepEqual(etapy.map((e) => [e.numer, e.tytul, e.przeciwnicy.map((p) => p.nazwa)]), [
+    ['0-2', 'Prezentacja', ['Chuligan A']],
+    ['0-3', 'W drogę', ['Chuligan A', 'Chuligan B']],
+  ]);
+  assert.deepEqual(etapy[1].przeciwnicy[0].umiejetnosci, ['Obuch']);
+  assert.deepEqual(nazwyPrzeciwnikow(tekst), ['Chuligan A', 'Rąbanka', 'Obuch', 'Chuligan B']);
+  // Liczby nie są nazwami — nigdy nie trafiają do listy.
+  assert.ok(!nazwyPrzeciwnikow(tekst).some((n) => /\d/.test(n)));
+
+  // Nazwa musi paść dosłownie (w mianowniku) w treści którejś karty.
+  assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A” tnie „Rąbanką”.']), ['Rąbanka', 'Obuch', 'Chuligan B']);
+  assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A”, „Rąbanka”', '„Chuligan  B” i „Obuch”']), []);
+
+  // Granica fabuły: etap 0-3 bez rozegranej sceny to spoiler.
+  const sceny = [
+    { slug: 'a', kolejnosc: 1, numer_sceny: '0-2' },
+    { slug: 'b', kolejnosc: 2, numer_sceny: '0-3a' },
+  ];
+  assert.deepEqual(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'b' }), []);
+  const zaGranica = sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' });
+  assert.equal(zaGranica.length, 1);
+  assert.match(zaGranica[0], /etap 0-3/);
+  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, 'brak etapów', sceny, { ostatnia_scena: 'b' }).length, 1);
+});
+
 test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któregoś archiwum (ADR 0017)', () => {
   const archiwa = ['> Grzesznica, która opracowała silnik.\n> Twierdzi, że nikt jej nie dorównuje.', '**Faust:** Dante.'];
   const karta = (body) => ({ typ: 'postac', slug: 'karta-x', body });
@@ -284,4 +349,69 @@ test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któreg
   // Karta bez cytatów i sceny (sprawdzane osobno, ADR 0009) nie podlegają tej bramie.
   assert.deepEqual(sprawdzWiernoscCytatow(karta('Zwykły akapit.'), archiwa), []);
   assert.deepEqual(sprawdzWiernoscCytatow({ typ: 'scena', slug: 's', body: ':::zapis\nCoś innego.\n:::' }, archiwa), []);
+});
+
+test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa wracają dosłownie', () => {
+  const z = (n) => fs.readFileSync(new URL(`../rozgrywka/zapisy/${n}`, import.meta.url), 'utf8');
+  const archiwa = [
+    '2026-11-28-008-prolog-selva-oscura-etap-0-4.md',
+    '2026-11-28-009-prolog-selva-oscura-etap-0-4-wskazowki.md',
+    '2026-11-28-010-pv-piosenka.md',
+    '2026-11-28-011-prolog-selva-oscura-etapy-0-2-0-4-przeciwnicy.md',
+    '2026-11-27-004-grzesznicy-introdukcje-akta.md',
+  ];
+  // Jedna dostawa jak „LC_3_5.txt”: kolejne bloki sklejone, z końcami linii Windows.
+  const dostawa = archiwa.map(z).join('\n\n').replace(/\n/g, '\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'wskazowki', 'piosenka', 'przeciwnicy', 'akta']);
+  sekcje.forEach((s, i) => assert.equal(s.tekst.trimEnd(), z(archiwa[i]).trimEnd()));
+  assert.deepEqual(sekcje[3].etapy, ['0-2', '0-3', '0-4']);
+
+  // Proponowane nazwy są tymi, które silnik rozpoznaje jako właściwy rodzaj.
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-11-28', numer: 8 + i, rozdzial: 'prolog-selva-oscura' }));
+  assert.deepEqual(nazwy.slice(0, 3), archiwa.slice(0, 3));
+  assert.equal(nazwy[4], '2026-11-28-012-grzesznikow-introdukcje-akta.md');
+  nazwy.forEach((n, i) => assert.equal(rodzajPoNazwie(n), sekcje[i].rodzaj));
+
+  // Fabuła z nagłówkiem pierwszego stopnia (jak Etap 0-1) to wciąż fabuła.
+  assert.equal(rozpoznajRodzajSekcji(z('2026-11-27-001-prolog-selva-oscura-etap-0-1.md')), 'fabula');
+  // Blok, którego nie umiemy nazwać, nie jest zgadywany.
+  assert.equal(rozpoznajRodzajSekcji('# Limbus Company — Coś nowego\n\nTekst bez kwestii.'), 'nieznany');
+  assert.deepEqual(rozdzielDostawe('\n\n').length, 0);
+});
+
+test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówkiem drugiego stopnia, rozdział z nagłówka', () => {
+  const dostawa = [
+    '# Limbus Company — Canto I: Nieprzynależny', '', '*rok 984-01 · D Corp. · Dystrykt 4*', '',
+    '## Etap 1-1 · Brum-brum', '', '*— Przed walką —*', '', '**Charon:** Werg.', '', '',
+    '# Limbus Company — Notatki Dantego (encyklopedia świata)', '', '## Miasto', 'Nie wiem nawet, od czego zacząć.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'notatki']);
+  assert.deepEqual(sekcje[0].etapy, ['1-1']);
+  assert.equal(rozdzialDostawy(sekcje), 'canto-i-nieprzynalezny');
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-11-28', numer: 12 + i, rozdzial: 'canto-i-nieprzynalezny' }));
+  assert.deepEqual(nazwy, ['2026-11-28-012-canto-i-nieprzynalezny-etap-1-1.md', '2026-11-28-013-canto-i-nieprzynalezny-notatki.md']);
+  assert.equal(rodzajPoNazwie(nazwy[1]), 'notatki');
+  assert.equal(rozdzialDostawy([{ rodzaj: 'fabula', naglowek: '### Etap 0-4 · Możliwości' }]), null);
+
+  // Archiwum notatek nie jest sceną, a jego wiersze (bez nagłówków) muszą trafić na karty.
+  const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 's', zapis: 'rozgrywka/zapisy/x-notatki.md', body: ':::zapis\nX\n:::' }, 'X');
+  assert.ok(scena.some((x) => /archiwum notatek/.test(x)));
+  assert.deepEqual(niepokryteWierszeKart('rozgrywka/zapisy/x-notatki.md', sekcje[1].tekst, ['Nie wiem nawet, od czego zacząć.']), []);
+});
+
+test('znacznik „--- TUTORIAL ---” jest granicą bloku, a blok za nim to wskazówki (ADR 0020)', () => {
+  const dostawa = [
+    '### Etap 1-2 · Pora tańca', '', '*— Przed walką —*', '', '**Vergilius:** Dobrze, wszyscy wysiadać.', '',
+    '--- TUTORIAL ---', '', '### Etap 1-2 · Pora tańca', '', 'Naciśnij przycisk rozpoczęcia walki.', '',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do, s.etapy]), [
+    ['fabula', 1, 5, ['1-2']],
+    ['wskazowki', 7, 11, ['1-2']],
+  ]);
+  // Zwykła linia z kresek i frontmatter nie dzielą bloku.
+  assert.equal(rozdzielDostawe('**A:** raz\n---\n-------\n**B:** dwa\n').length, 1);
+  assert.equal(rozpoznajRodzajSekcji('--- Teksty z misji ---\nKliknij.'), 'wskazowki');
 });

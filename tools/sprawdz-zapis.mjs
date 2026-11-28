@@ -9,7 +9,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { wczytajStrony, wczytajZapisy } from './content-loader.mjs';
 import {
-  sprawdzWiernoscSceny, sprawdzWiernoscCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, rodzajArchiwum,
+  sprawdzWiernoscSceny, sprawdzWiernoscCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
+  brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow,
 } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -70,14 +71,27 @@ for (const [sciezka, tekst] of zapisy) {
     console.log(`✓ ${sciezka} — archiwum wskazówek, poza pokryciem scen (ADR 0016)`);
     continue;
   }
-  if (rodzaj === 'akta') {
-    const brak = niepokryteWierszeZapisu(tekst, blokiKart);
+  if (rodzaj === 'przeciwnicy') {
+    const brak = brakujaceNazwyPrzeciwnikow(tekst, wszystkie.filter((k) => !k.problem).map((k) => k.body));
+    const etapy = rozbierzPrzeciwnikow(tekst).map((e) => e.numer).join(', ');
     if (brak.length > 0) {
       problemow += brak.length;
-      console.log(`\n✗ ${sciezka}: ${brak.length} wiersz(y) akt bez dosłownego cytatu na żadnej karcie (ADR 0017):`);
+      console.log(`\n✗ ${sciezka}: ${brak.length} nazw(y) przeciwników bez wzmianki na żadnej karcie (ADR 0019):`);
+      for (const n of brak) console.log(`  · ${n}`);
+    } else {
+      console.log(`✓ ${sciezka} — zestawienie przeciwników (etapy ${etapy}), każda nazwa pada na którejś karcie (ADR 0019)`);
+    }
+    continue;
+  }
+  if (rodzaj === 'akta' || rodzaj === 'piosenka' || rodzaj === 'notatki') {
+    const brak = niepokryteWierszeKart(sciezka, tekst, blokiKart);
+    const [co, adr] = { akta: ['akt', 'ADR 0017'], piosenka: ['piosenki', 'ADR 0018'], notatki: ['notatek', 'ADR 0021'] }[rodzaj];
+    if (brak.length > 0) {
+      problemow += brak.length;
+      console.log(`\n✗ ${sciezka}: ${brak.length} wiersz(y) ${co} bez dosłownego cytatu na żadnej karcie (${adr}):`);
       for (const w of brak.slice(0, 10)) console.log(`  · ${w.slice(0, 110)}${w.length > 110 ? '…' : ''}`);
     } else {
-      console.log(`✓ ${sciezka} — każdy wiersz akt jest zacytowany na którejś karcie (ADR 0017)`);
+      console.log(`✓ ${sciezka} — każdy wiersz ${co} jest zacytowany na którejś karcie (${adr})`);
     }
     continue;
   }

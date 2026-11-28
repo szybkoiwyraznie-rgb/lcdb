@@ -38,6 +38,18 @@ W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, �
 Na prezentacji mówi, że „rozwalanie i demolka” były jego specjalnością, i ostrzega Dantego, że ma „uczulenie” na tych, co się wywyższają. Na słowa [[hong-lu|Hong Lu]] o głowie Dantego omal nie sięga po pałkę. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
 }}
 
+## W autobusie nie słychać szczęku broni
+
+{{opracowanie
+Heathcliff zaczyna kłótnię od uwag o gadulstwie Don Quixote, a kończy ją martwy: z rąk [[ryoshu|Ryōshū]], która, jak sama przypomina, „odcięła mu łeb” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszony, od razu idzie się mścić. Kierownikowi mówi, że „wskrzeszanie to i tak twoja robota”, i grozi mu, że rozwali go „razem z tym żałosnym zegarowym łbem”. [[sinclair|Sinclaira]], który staje w obronie Dantego, zabija ciosem stalowej pałki. Ucisza go dopiero zimne spojrzenie [[vergilius|Vergiliusa]]. Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Coś ty powiedziała?
+
+{{opracowanie
+Kłótnia z [[ishmael|Ishmael]] nie wygasła. Gdy Ishmael narzeka, że wokół niej „same tępaki”, Heathcliff od razu odpowiada: „…Coś ty powiedziała?” ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

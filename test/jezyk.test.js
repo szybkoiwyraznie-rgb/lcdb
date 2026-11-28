@@ -38,6 +38,16 @@ export const ZAKAZANE_WZORCE = [
   { re: /\b(?:gameplay|interfejs|ekran gry|kliknij|samouczek|tutorial|quest)\b/i, powod: 'zakaz słownictwa interfejsu gry' },
   { re: /\b(?:gacha|baner(?:ze|u|y|ów)?|uptie|threadspin|passywk(?:a|i)|lunacy)\b/i, powod: 'zakaz żargonu mechaniki gacha i ulepszeń' },
   { re: /\bskill\s*[123]\b/i, powod: 'zakaz opisywania umiejętności językiem slotów walki' },
+  // Parametry walki z zestawień przeciwników (ADR 0013 p. 3, ADR 0019): z zestawień bierzemy tylko nazwy.
+  { re: /\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
+  { re: /\bpunkt(?:y|ów|ami)? zdrowia\b/i, powod: 'zakaz parametrów walki' },
+  { re: /\bslot(?:y|ów|ach|ami)? akcji\b/i, powod: 'zakaz parametrów walki' },
+  { re: /\bmoc(?:y)? (?:bazow\w*|monet\w*|ataku)\b/i, powod: 'zakaz rachunków walki (moce, monety)' },
+  { re: /\bmonet(?:a|y|ę|ą|ach|ami|om)?\b/i, powod: 'zakaz rachunków walki (monety)' },
+  { re: /\bpr(?:ó|o)g(?:i|ów)? oszołomienia\b/i, powod: 'zakaz parametrów walki' },
+  { re: /\bniski(?:e|ego|m) morale\b/i, powod: 'zakaz efektów walki' },
+  { re: /\bfal(?:a|i|ę|ą)\s+\d/i, powod: 'zakaz mówienia o falach przeciwników' },
+  { re: /\bodpornoś(?:ć|ci)\s*[×x]/i, powod: 'zakaz mnożników obrażeń' },
 ];
 
 export function wytnijTekstWidoczny(html) {

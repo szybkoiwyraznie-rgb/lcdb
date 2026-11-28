@@ -7,7 +7,7 @@ pseudonim: [Mężczyzna o Czerwonych Oczach, Szkarłatne Spojrzenie, Werg]
 pierwsze_wystapienie: czas-ktory-da-sie-cofnac
 miejsca: [ciemny-las, mephistopheles]
 watki: [kim-jest-vergilius, kto-poslal-zwierzeta, skarb-u-kresu-piekla]
-pojecia: [kontrakt-z-dantem, aspekt]
+pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara]
 tagi: [czas, las]
 przydzial: Przedstawia Dantemu zakres obowiązków Kierownika i prowadzi wyprawę przez Piekło
 frakcje: [szczury]
@@ -47,6 +47,53 @@ Vergilius nie słyszy Dantego — od jego zegarowej głowy dochodzi go tylko tyk
 
 {{opracowanie
 To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Nie prosi o zrozumienie ani o zgodę, a gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. Zna okolicę — w dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]” — i ucina Faust wyjaśnienia o „cofaniu zegara”, bo „na to wyjaśnienie nie pora” ([[zakres-obowiazkow|Zakres obowiązków]]). Charon zwraca się do niego poufale: „Werg”.
+}}
+
+## W drodze
+
+{{opracowanie
+Po walce przed autobusem, na którą wysłał Grzeszników, gdy zobaczył [[szczury|Szczury]], Vergilius po raz pierwszy chwali Dantego: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”. Uciekających wrogów nie każe ścigać, bo „i tak tamtędy jedziemy”. Zna więc drogę i nie zamierza z niej zbaczać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Przewodnik
+
+{{dostawa
+:::zapis
+**Vergilius:** Jest pan Kierownikiem… Pańskim zadaniem jest nimi “kierować”.
+**Vergilius:** Ja zaś… jestem przewodnikiem. Dokąd jedziemy i jak torujemy drogę, decyduję ja.
+**Vergilius:** Czy to jasne?
+**Vergilius:** Bez dyskusji.
+:::
+}}
+
+{{opracowanie
+Vergilius sam nazywa siebie „przewodnikiem” i wyznacza granicę między sobą a Dantem: Kierownik „kieruje” Grzesznikami, a o tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on — „bez dyskusji”. Gdy Dante oburza się, że walka nie była potrzebna, bo autobus by się przebił, Vergilius odpowiada przypowieścią: „Nie każe się biegać dziecku, które nie postawiło jeszcze pierwszego kroku”. Choć nie słyszy Dantego, odczytuje jego wzburzenie z tego, jak ten „klekocze” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
+{{opracowanie
+Przed walką kończy zdanie [[faust|Faust]] i obiecuje [[ishmael|Ishmael]] „ważniejsze zadania niż robota dla ulicznych opryszków”, gdy autobus ruszy w drogę. Na pytanie [[rodion|Rodion]], czy po zapożyczeniu Tożsamości „ja to już nie będę ja”, milczy. Ucina rozmowę słowami: „Najpierw torujemy drogę” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Zasada pierwsza
+
+{{dostawa
+:::zapis
+**Vergilius:** Zasada pierwsza.
+**Vergilius:** W autobusie nie słychać szczęku broni.
+**Vergilius:** Jeśli od tej chwili ta zasada zostanie złamana,
+**Vergilius:** będziecie mnie błagać, żebym was zabił.
+**Vergilius:** A mnie na to stać. Wiecie o tym, prawda?
+:::
+}}
+
+{{opracowanie
+Vergilius traktuje pierwszą rzeź w autobusie jak dziecięcy wybryk: „Wystarczy na chwilę odwrócić wzrok, a już narozrabiają”. Winnym wyznacza sprzątanie autobusu. Zdziwienie Dantego, który nie wie, czym jest [[cofanie-zegara|cofanie zegara]], odnotowuje: „A więc tak u pana wygląda zdziwiona mina. Zapamiętam” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu i grozi, że złamanie jej skończy się błaganiem o śmierć. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. Nazywa [[outis|Outis]] „panią adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Paliwo
+
+{{opracowanie
+Drugą zasadę autobusu — „Nie rzucać petów na podłogę. Zostają ślady” — Vergilius układa na poczekaniu, patrząc na palącą [[ryoshu|Ryōshū]]. Gdy autobus milknie, bo „Mefi głodny”, nie szuka stacji benzynowej. Mówi tylko, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe [[charon|Charon]] mrugać światłami „jak reflektorami na scenie”, żeby zwabić napastników z Zaułków. Grzesznikom wydaje rozkaz z wyraźną granicą: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]).
 }}
 
 ## Imię

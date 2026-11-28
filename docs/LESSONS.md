@@ -39,13 +39,34 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada:** Przed zmianą merytoryczną interpretacji skopiuj jej dotychczasowe brzmienie **słowo w słowo** do pola `interpretacje:` (`fragment: <tytuł sekcji ##>`, `poprzednio: |`). Silnik sam wyrenderuje pod tą sekcją zwijany blok *Poprzednia wersja* (ADR 0007).
 
 
+### 1.6a. Jedna hipoteza — jedna karta
+- **Pułapka:** To samo pytanie `{{model pewnosc=…}}` zapisane naraz w analizie sceny i na karcie wątku pojawia się w widoku `#/hipotezy` dwa razy. Przy następnej rewizji łatwo poprawić tylko jedną kopię.
+- **Zasada:** Hipotezę zapisuj raz, na karcie, której dotyczy najszerzej (zwykle wątek albo pojęcie). Scena odsyła do niej wikilinkiem w `{{opracowanie}}`. Przykład: wycie głodnego Mefiego żyje tylko w wątku `czego-laknie-mephistopheles`.
+
 ### 1.7. Wskazówki walki: nazwy tak, mechanika nie
 - **Pułapka:** Objaśnienia sterowania wyglądają na czystą mechanikę i łatwo je wyrzucić w całości — a to w nich po raz pierwszy padają nazwy „Grzesznicy” i „Kierownik”, których dialog Etapu 0-1 nie używa. Odwrotny błąd: wkleić je do treści sceny, razem z „panelem dowodzenia” i „umiejętnościami”.
 - **Zasada:** Archiwizuj je osobno (`…-wskazowki.md`), nie wiąż z żadną sceną, a do kart przenoś tylko nazwy, tytuły i obrazy — z jawnym źródłem w zdaniu i z pierwszeństwem fabuły, gdy ta powie coś innego (ADR 0016).
+- Bywa, że wskazówki etapu to sama mechanika (Etap 0-2: Starcia i Monety; Etap 0-3: Poczytalność, Oszołomienie, Panika). Wtedy archiwizujemy je w całości i nie przenosimy na karty niczego.
 
 ### 1.8. Akta Grzeszników to nie scena i nie wskazówki
 - **Pułapka:** Akta przychodzą w tym samym pliku co fabuła etapu, więc kusi, żeby dokleić je do sceny (choć nikt ich w scenie nie czyta) albo potraktować jak wskazówki i zostawić poza kroniką. Drugi błąd: streścić je głosem kroniki, jakby oceny firmy były faktami.
 - **Zasada:** Archiwizuj je osobno (`…-akta.md`), cytuj każdy wiersz dosłownie na karcie postaci w `## Akta Grzesznika`, a w opracowaniu pisz „według akt…”. Numer z akt idzie do `numer_grzesznika`. Gdy akta wymuszają zmianę wcześniejszego wniosku (np. roli postaci), zapisz ją w `interpretacje:` (ADR 0017).
+### 1.9. Piosenka to nie scena, nie wskazówki i nie akta
+- **Pułapka:** Tekst piosenki (`BgmLyrics_*`) przychodzi w tym samym pliku co fabuła i wskazówki. Kusi, by dokleić go do ostatniej sceny (bo „autobus rusza”), wrzucić do archiwum wskazówek (bo to „nie dialog”) albo nazwać aktami. Drugi błąd: czytać piosenkę jak przepowiednię i wyciągać z niej, co się dopiero stanie.
+- **Zasada:** Osobne archiwum `…-piosenka.md`, cały tekst w jednym `:::zapis` na karcie epizodu, a w opracowaniu tylko zestawienia z rozegranymi scenami (ADR 0018). Wiersz metadanych `*(plik `…`)*` zostaje w archiwum, ale nie trafia na kartę — brama pokrycia go pomija.
+
+### 1.10. Zestawienie przeciwników: nazwy tak, liczby nigdy
+- **Pułapka:** Zestawienie przeciwników („deploymenty misji”) to w dziewięciu dziesiątych tabele: punkty zdrowia, szybkość, moce, monety, odporności. Kusi, by przepisać je na kartę („wytrzymały, ale wolny”) albo zacytować tabelę w `:::zapis`. Drugi błąd: pominąć cały dodatek jako mechanikę i zgubić jedyne źródło imion przeciwników. Trzeci: odmienić nazwy („walczy Nieudolną Rąbanką”) — wtedy brama nazw ich nie znajdzie.
+- **Zasada:** Archiwum `…-przeciwnicy.md`. Na kartach tylko kto, ilu, w którym etapie i jak nazywają się jego ciosy. Każda nazwa raz w mianowniku, w cudzysłowie („jego cios to „Nieudolna Rąbanka”, czyli cięcie”). Przynależność do grupy zapisujemy jako `{{model}}`, a grzechu przypisanego umiejętności nie przenosimy, bo to koszt w walce (ADR 0019).
+
+### 1.11. Nazwa pliku dostawy nic nie mówi
+- **Pułapka:** Dzielić dostawę na archiwa według nazwy pliku („`_wskazowki`”, „`dodatek`”) albo ręcznie, na oko. Właściciel nie nazywa plików w szczególny sposób: `LC_3_5.txt` może zawierać fabułę, tutorial, dwie piosenki, przeciwników i coś zupełnie nowego.
+- **Zasada:** `npm run dostawa -- /tmp/lc/<plik>`. Rodzaj każdej sekcji rozpoznaje się po treści. `nieznany` to sygnał do zatrzymania się i decyzji (nowe ADR), a nie do wrzucenia bloku do fabuły (ADR 0020).
+### 1.12. Rozdział czyta się z nagłówka, a nowy blok rozszerza silnik, nie omija go
+- **Pułapka:** Gdy narzędzie zgłasza `nieznany`, wkleić blok do archiwum fabuły albo zapisać go ręcznie z wymyśloną końcówką. Rozdział podawać na pamięć, a w Canto szukać etapów tylko pod `##`.
+- **Zasada:** Przy LC_1_1 „Notatki Dantego” dostały własny rodzaj `notatki` (ADR 0021): regułę w `dostawa.js`, końcówkę w `registry.js`, pokrycie w `sprawdz-zapis.mjs` i test. Dopiero potem `--zapisz`. Slug rozdziału narzędzie bierze z nagłówka „# Limbus Company — Canto I: …” (`rozdzialDostawy`), a etapy rozpoznaje pod `##` i pod `###`. Rozpoznanie rodzaju nie rozstrzyga jednak, czy blok należy już do rozegranej części. Notatki z LC_1_1 właściciel wycofał, bo w fabule pojawiają się później. Przy materiale świata, który nie jest fabułą, pytaj, czy jego miejsce w opowieści już nadeszło.
+- **Sprawdź plan przed `--zapisz`:** w LC_1_2 samouczek był oddzielony znacznikiem `--- TUTORIAL ---`, a nie nagłówkiem, i narzędzie wrzuciło go do fabuły. Jeśli sekcja fabuły zawiera „Naciśnij”, „Kliknij” i podobne polecenia, to brakuje reguły granicy. Uzupełnij `GRANICA_RE` i test, zanim zapiszesz archiwa.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

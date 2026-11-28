@@ -1,6 +1,6 @@
 # 0016. Wskazówki towarzyszące walce: osobne archiwum, z którego bierzemy tylko nazwy i obrazy świata
 
-Status: przyjęta (2026-11-27)
+Status: przyjęta (2026-11-27); p. 1 (forma dostawy) zastąpiony przez 0020
 
 ## Kontekst
 

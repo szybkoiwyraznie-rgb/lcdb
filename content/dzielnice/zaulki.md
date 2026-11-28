@@ -4,7 +4,8 @@ slug: zaulki
 tytul: Zaułki
 rodzaj: zaulki
 frakcje: [szczury]
-postacie: [rodion, vergilius]
+postacie: [rodion, vergilius, ishmael]
+miejsca: [mephistopheles]
 tagi: [miasto]
 utworzono: 2026-11-27
 ---
@@ -17,4 +18,17 @@ Część Miasta, którą [[vergilius|Vergilius]] wskazuje jako siedlisko [[szczu
 
 {{model pewnosc=60 pytanie="Czy Zaułki są przeciwieństwem Gniazda?"
 Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozycji („gruba ryba w Gnieździe”), a Zaułki — przy Szczurach i „piętnie urodzenia”. Zestawienie sugeruje dwa krańce Miasta, bogaty i biedny. Opowieść nie mówi jednak tego wprost.
+}}
+
+## Zbiry z Zaułków Dystryktu 4
+
+{{dostawa
+:::zapis
+**Zbir-rachmistrz** (*Zaułki Dystryktu 4*): Hej! Zostawić wszystko i wyłazić! Macie 30 sekund! 10! 9!
+**Bystry zbir** (*Zaułki Dystryktu 4*): Ej, a gdzie 20?
+:::
+}}
+
+{{opracowanie
+Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wystarczy mrugnąć światłami autobusu, by ktoś zaczął walić w jego poszycie z żądaniem: „Zostawić wszystko i wyłazić!”. Napad to tu chleb powszedni. Zbir-rachmistrz i Bystry zbir mają groźne zamiary, ale nie potrafią doliczyć do trzydziestu, co [[ishmael|Ishmael]] kwituje jednym słowem: „tępaki” ([[zasada-druga|Zasada druga]]). To pierwsi mieszkańcy Zaułków, których kronika widzi z bliska. Wcześniej znała je tylko ze słów [[vergilius|Vergiliusa]] o Szczurach i z akt [[rodion|Rodion]].
 }}

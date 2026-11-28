@@ -7,7 +7,8 @@ numer_grzesznika: 8
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+pojecia: [lustro]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -42,6 +43,41 @@ W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, �
 
 {{opracowanie
 Na prezentacji mówi „Mówcie mi Ishmael” i dziękuje Dantemu, że jej „przecięte na pół ciało znów jest w jednym kawałku”. Wytyka [[outis|Outis]] nagłą zmianę tonu wobec Kierownika. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
+}}
+
+## Bunt po walce
+
+{{dostawa
+:::zapis
+**Ishmael:** Dołączyłam tu, bo mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu.
+**Ishmael:** A teraz… jak jakieś Szczury, ciągle tylko bezsensowna przemoc.
+:::
+}}
+
+{{opracowanie
+Po kolejnej walce Ishmael zatrzymuje wszystkich i mówi, po co tu jest. Obiecywano jej, że „będzie mogła iść naprzód, zamiast tkwić w miejscu”, a dostała „bezsensowną przemoc” jak u [[szczury|Szczurów]]. Jeśli Grzesznicy mają być tylko „bandą wynajętych osiłków”, pomyśli o „innej pracy”. Kiedy [[don-quixote|Don Quixote]] broni walki ze „złem”, Ishmael ją ucisza: „możesz choć na chwilę być cicho?”. Gdy [[faust|Faust]] przypomina, że odejście z firmy „nie jest dopuszczalne”, Ishmael pyta, czy kontrakt wiąże, „nawet jeśli przy podpisywaniu nas okłamano”. Słyszy, że „żadnego kłamstwa nie było” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+{{opracowanie
+Wynika z tego, że Ishmael sama „dołączyła”, podpisując kontrakt z firmą, i że skusiła ją obietnica zmiany. Ten wybuch stoi w ostrym kontraście z aktami, które wymieniają ją wśród nielicznych wykonujących zadania „bez większego szemrania”. Akta ostrzegają jednak także, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”.
+}}
+
+## Bądź cierpliwa
+
+{{opracowanie
+Na początku następnego etapu Ishmael ustępuje: „Rozumiem… Więc o to chodziło”. Wyjaśnienia Faust o autobusie i [[lustro|Lustrze]] najwyraźniej odpowiedziały na jej zarzut. [[vergilius|Vergilius]] obiecuje jej, że gdy autobus ruszy, dostanie „ważniejsze zadania niż robota dla ulicznych opryszków”. Odgaduje też, że „pali jej się, żeby dotrzeć do celu”, i każe jej być cierpliwą. Ishmael odpowiada jedynie: „…Tsk.” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Prostak z gęby i z charakteru
+
+{{opracowanie
+Ishmael nie potrafi przemilczeć [[heathcliff|Heathcliffa]]. Wytyka mu, że to on jest „najgłośniejszy”, a na groźbę odpowiada: „Od razu widać poziom”. Ginie w rzezi, którą kończy [[ryoshu|Ryōshū]] ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszona, znów go prowokuje — „prostak z gęby i z charakteru” — i szykuje buzdygan do zamachu, gdy Vergilius ogłasza pierwszą zasadę autobusu ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Same tępaki
+
+{{opracowanie
+Ishmael jako pierwsza zauważa, że z włączonymi światłami autobus „prosi się o napad”. Słyszy od [[meursault|Meursaulta]], że „taki jest zamiar”. Gdy zbiry za oknem nie potrafią doliczyć do trzydziestu, wzdycha: „Czemu wokół mnie same tępaki?”. [[heathcliff|Heathcliff]] bierze to do siebie ([[zasada-druga|Zasada druga]]).
 }}
 
 ## Akta Grzesznika

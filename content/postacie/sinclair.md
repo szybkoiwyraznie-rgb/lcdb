@@ -18,6 +18,12 @@ utworzono: 2026-11-27
 Najmłodszy z Grzeszników — Rodion woła na niego „młody”, a Dante widzi „roztrzęsionego chłopaka” i zastanawia się, czy w ogóle trafił do autobusu z własnej woli. Przedstawia się nieśmiało („Dzień dobry…”, „Ach! Nazywam się Sinclair…”) i przyznaje, że to jego „pierwsza praca w korporacji”. Nie było go wśród siedmiorga, które w lesie stanęło do walki.
 }}
 
+## Zakoń-
+
+{{opracowanie
+Sinclair jako jedyny staje w obronie Kierownika. Gdy [[heathcliff|Heathcliff]] grozi Dantemu, jąka się: „Z-zaraz! Pan Dante chyba bardzo cierpi, może już na tym zakoń-”. Nie kończy, bo pałka Heathcliffa spada mu na głowę. Jego konanie słychać przez całe przemówienie Vergiliusa. To dla niego Dante zgadza się jeszcze raz cofnąć zegar. Wskrzeszony Sinclair dziękuje — „…D-dziękuję…” — i kłania się nisko ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

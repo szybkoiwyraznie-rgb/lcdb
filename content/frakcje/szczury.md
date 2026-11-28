@@ -3,9 +3,22 @@ typ: frakcja
 slug: szczury
 tytul: Szczury
 rodzaj: ugrupowanie
-dzielnice: [zaulki]
-postacie: [vergilius]
+dzielnice: [zaulki, dystrykt-4]
+postacie: [vergilius, ishmael, dante]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca]
 tagi: [zaulki]
+interpretacje:
+  - data: "2026-11-28 21:00"
+    fragment: Chuligani
+    zmiana: W Etapie 1-2 Zbir-rachmistrz nie potrafi doliczyć do trzydziestu, a zestawienie przeciwników znów wymienia Chuligana Liczącego Liczby — przydomek przestał być zagadką.
+    poprzednio: |
+      Do każdego z trzech starć, które Grzesznicy stoczyli po wyjściu z autobusu — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — dołączone jest zestawienie przeciwników. Za każdym razem staje przeciw nim ta sama zbieranina chuliganów trzech rodzajów:
+      
+      - „Chuligan Liczący Liczby” — jego cios to „Nieudolna Rąbanka”, czyli cięcie;
+      - „Ostry Chuligan” — jego cios to „Skolcone Pchnięcie”, czyli pchnięcie, które kłuje;
+      - „Wygłodniały Chuligan” — zadaje „Słabiutkie Uderzenie”, cios obuchem. W etapie „W drogę” jeden z dwóch Wygłodniałych bije już nie słabiutko, lecz zwykłym „Obuchem”.
+      
+      Za każdym razem jest ich pięciu: jeden Liczący Liczby, dwóch Ostrych i dwóch Wygłodniałych. Skąd przydomek „Liczący Liczby”, opowieść nie mówi.
 utworzono: 2026-11-27
 ---
 
@@ -13,4 +26,42 @@ utworzono: 2026-11-27
 
 {{opracowanie
 „Dziwne typy”, które kręcą się przed [[mephistopheles|autobusem]], gdy ten stoi w miejscu. [[vergilius|Vergilius]] rozpoznaje ich jednym spojrzeniem przez okno: „Ot, stare znajome Szczury, co się gnieżdżą w [[zaulki|Zaułkach]]”. Uznaje ich za dobrą okazję, by Dante poćwiczył dowodzenie, i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]).
+}}
+
+{{opracowanie
+Po walce [[ishmael|Ishmael]] używa ich nazwy jako miary upadku: Grzesznicy zajmują się „jak jakieś Szczury” tylko „bezsensowną przemocą”. Dla niej Szczury to synonim bezcelowej przemocy, do której nie chce się zniżać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Chuligani
+
+{{opracowanie
+Do każdego z trzech starć, które Grzesznicy stoczyli po wyjściu z autobusu — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — dołączone jest zestawienie przeciwników. Za każdym razem staje przeciw nim ta sama zbieranina chuliganów trzech rodzajów:
+
+- „Chuligan Liczący Liczby” — jego cios to „Nieudolna Rąbanka”, czyli cięcie;
+- „Ostry Chuligan” — jego cios to „Skolcone Pchnięcie”, czyli pchnięcie, które kłuje;
+- „Wygłodniały Chuligan” — zadaje „Słabiutkie Uderzenie”, cios obuchem. W etapie „W drogę” jeden z dwóch Wygłodniałych bije już nie słabiutko, lecz zwykłym „Obuchem”.
+
+Za każdym razem jest ich pięciu: jeden Liczący Liczby, dwóch Ostrych i dwóch Wygłodniałych. Skąd przydomek „Liczący Liczby”, Prolog nie mówi. Wyjaśnia to dopiero napad w Zaułkach Dystryktu 4 (niżej, „W Zaułkach Dystryktu 4”).
+}}
+
+{{opracowanie
+Same nazwy ciosów mówią, z kim Grzesznicy mają do czynienia. Rąbanka jest „nieudolna”, uderzenie „słabiutkie”. To przeciwnicy, na których, jak mówi [[vergilius|Vergilius]], „lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Pasuje to też do jego późniejszych słów o „robocie dla ulicznych opryszków” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy chuligani z trzech starć to Szczury?"
+Zestawienia nie mówią, do kogo należą chuligani. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Chuligani tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach zestawienia wymieniają tych samych trzech chuliganów. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów „bezsensowną przemoc”, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
+}}
+
+## W Zaułkach Dystryktu 4
+
+{{opracowanie
+Zestawienie przeciwników dołączone do etapu [[pora-tanca|Pora tańca]] wymienia tych samych trzech chuliganów co w Prologu: „Chuligana Liczącego Liczby”, „Ostrego Chuligana” i „Wygłodniałego Chuligana”, z tymi samymi ciosami — „Nieudolną Rąbanką”, „Skolconym Pchnięciem” i „Słabiutkim Uderzeniem”. Tym razem przychodzą w dwóch grupach. Najpierw jest ich czterech: dwóch Liczących Liczby, jeden Ostry i jeden Wygłodniały. Potem pięciu: dwóch Liczących Liczby, dwóch Ostrych i jeden Wygłodniały.
+}}
+
+{{opracowanie
+Tym razem chuligani mają też głos. W autobus wali Zbir-rachmistrz, który daje pasażerom „30 sekund” i od razu liczy „10! 9!”, a przy nim Bystry zbir, który pyta, „a gdzie 20” ([[zasada-druga|Zasada druga]]). Rachmistrz, który nie umie liczyć, to najpewniej właśnie „Chuligan Liczący Liczby” z zestawienia. Przydomek okazuje się kpiną. Bystry zbir odpowiada z kolei „Ostremu Chuliganowi”, bo oba przymiotniki znaczą to samo. [[ishmael|Ishmael]] kwituje ich krótko: „same tępaki”.
+}}
+
+{{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
+W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z „Zaułków Dystryktu 4”. Zestawienie wymienia jednak dokładnie tych samych trzech chuliganów, którzy w Prologu walczyli w miejscu, gdzie [[vergilius|Vergilius]] widział „stare znajome Szczury, co się gnieżdżą w Zaułkach”. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
 }}

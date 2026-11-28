@@ -19,6 +19,24 @@ utworzono: 2026-11-27
 Grzesznica, która mówi podniosłym, archaicznym językiem („Jam jest Don Quixote!”, „Pytasz, kto zacz Fikser?”). Przedstawia się jako „Fikserka, co ramię w ramię z tobą pomknie ku marzeniom”, a [[fikserzy|Fikserów]] nazywa „obrońcami Miasta”. Chętnie objaśniłaby Dantemu całe Miasto, ale [[vergilius|Vergilius]] przerywa jej w pół zdania: „O ile pamiętam, mówiłem o krótkim powitaniu”. Na swoją kolej czekała z wyraźną niecierpliwością („Nareszcie kolej na mnie!”). Nie było jej wśród siedmiorga, które w lesie stanęło do walki.
 }}
 
+## Zło, co nas napadło
+
+{{opracowanie
+Gdy [[ishmael|Ishmael]] nazywa walki „bezsensowną przemocą”, Don Quixote od razu protestuje: „Nie jest to bez sensu! Wszakże to zło, co nas napadło!”. Walka ze „złem” pasuje do roli Fikserki sprawiedliwości, w którą się wciela. Ishmael ucisza ją jednak, zanim zdąży powiedzieć więcej ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Ojczyzna Zielonej Panny
+
+{{opracowanie
+Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], Don Quixote wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do czwórki, która „w tym miesiącu sprząta autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
+## Pytanie mam!
+
+{{opracowanie
+Don Quixote zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie [[vergilius|Vergilius]] ogłasza drugą zasadę autobusu. Napastników z Zaułków nazywa „niechybnymi złoczyńcami” i oburza się na „tchórzliwą napaść”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

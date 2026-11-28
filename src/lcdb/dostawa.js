@@ -1,0 +1,137 @@
+/**
+ * Rozdział dostawy mieszanej na archiwa (ADR 0020).
+ *
+ * Dostawa to zwykle jeden plik na misję (np. `LC_3_5.txt`), w którym po fabule następują
+ * bloki innego rodzaju: wskazówki do walki („Teksty z misji (tutorial bojowy)”), teksty piosenek
+ * („## Piosenka: …”), zestawienia przeciwników („deploymenty misji”), akta i inne. Nazwa pliku
+ * dostawy nic nie znaczy — o rodzaju decyduje treść sekcji.
+ *
+ * Moduł jest czysty (bez dostępu do dysku): dzieli tekst na sekcje, rozpoznaje ich rodzaj
+ * i proponuje nazwy archiwów zgodne z rozpoznawaniem w `registry.js` (`rodzajArchiwum`).
+ */
+
+import { slugify } from './links.js';
+
+/** Granica sekcji: nagłówek pierwszego stopnia albo nagłówek piosenki. */
+// Granica bloku: nagłówek `# …`, `## Piosenka: …` albo znacznik `--- NAZWA ---` (np. `--- TUTORIAL ---`).
+const ZNACZNIK_RE = /^---\s*(\p{L}[^-]*?)\s*---\s*$/u;
+const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|---\s*\p{L}[^-]*?\s*---\s*$)/u;
+const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
+const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
+const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
+
+/** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
+export const KONCOWKI_ARCHIWOW = {
+  fabula: '',
+  wskazowki: '-wskazowki',
+  akta: '-akta',
+  piosenka: '-piosenka',
+  notatki: '-notatki',
+  przeciwnicy: '-przeciwnicy',
+};
+
+/**
+ * Rozpoznanie rodzaju sekcji. Najpierw nagłówek (słowa, którymi zbieracz tytułuje bloki),
+ * potem treść. Zwraca `nieznany`, gdy żadna reguła nie pasuje — wtedy sesja zatrzymuje się
+ * i decyduje (nowy rodzaj = nowe ADR), zamiast zgadywać.
+ */
+export function rozpoznajRodzajSekcji(tekst) {
+  const wiersze = String(tekst ?? '').split('\n');
+  const naglowek = wiersze.find((w) => w.trim() !== '') ?? '';
+  if (/^##\s+Piosenka:/.test(naglowek)) return 'piosenka';
+  if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
+    if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
+    if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
+    if (/\bakta\b/i.test(naglowek)) return 'akta';
+    if (/\bnotatki\b/i.test(naglowek)) return 'notatki';
+  }
+  if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
+  if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
+  return 'nieznany';
+}
+
+/** Numery etapów występujące w sekcji (`### Etap N · …`), bez powtórzeń, w kolejności. */
+export function etapySekcji(tekst) {
+  const etapy = [];
+  for (const w of String(tekst ?? '').split('\n')) {
+    const m = w.match(ETAP_RE);
+    if (m && !etapy.includes(m[1])) etapy.push(m[1]);
+  }
+  return etapy;
+}
+
+/** Przycina puste wiersze z początku i końca sekcji; wynik kończy się jednym znakiem nowej linii. */
+function przytnij(wiersze) {
+  let od = 0;
+  let do_ = wiersze.length;
+  while (od < do_ && wiersze[od].trim() === '') od += 1;
+  while (do_ > od && wiersze[do_ - 1].trim() === '') do_ -= 1;
+  return { od, do: do_, tekst: wiersze.slice(od, do_).join('\n') + '\n' };
+}
+
+/**
+ * Dzieli dostawę na sekcje: `[{ rodzaj, naglowek, etapy, od, do, tekst }]`
+ * (`od`/`do` to numery wierszy dostawy liczone od 1, włącznie). Znaki `\r` są usuwane,
+ * treść poza tym pozostaje dosłowna.
+ */
+export function rozdzielDostawe(surowy) {
+  const wiersze = String(surowy ?? '').replace(/\r/g, '').replace(/^\uFEFF/, '').split('\n');
+  const poczatki = [0];
+  wiersze.forEach((w, i) => { if (i > 0 && GRANICA_RE.test(w)) poczatki.push(i); });
+  const sekcje = [];
+  poczatki.forEach((start, k) => {
+    const koniec = k + 1 < poczatki.length ? poczatki[k + 1] : wiersze.length;
+    const fragment = przytnij(wiersze.slice(start, koniec));
+    if (fragment.tekst.trim() === '') return;
+    const tekst = fragment.tekst;
+    sekcje.push({
+      rodzaj: rozpoznajRodzajSekcji(tekst),
+      naglowek: tekst.split('\n')[0],
+      etapy: etapySekcji(tekst),
+      od: start + fragment.od + 1,
+      do: start + fragment.do,
+      tekst,
+    });
+  });
+  return sekcje;
+}
+
+/**
+ * Rozdział dostawy odczytany z nagłówka sekcji fabularnej (`# Limbus Company — Canto I: Nieprzynależny`
+ * → `canto-i-nieprzynalezny`). Zwraca `null`, gdy żadna sekcja fabuły nie ma takiego nagłówka.
+ */
+export function rozdzialDostawy(sekcje = []) {
+  for (const s of sekcje) {
+    if (s.rodzaj !== 'fabula') continue;
+    const m = s.naglowek.match(NAGLOWEK_DOSTAWY_RE);
+    if (m) return slugify(m[1]);
+  }
+  return null;
+}
+
+/** Część nazwy archiwum opisująca etapy: `etap-0-4` albo `etapy-0-2-0-4`. */
+function czescEtapow(etapy) {
+  if (etapy.length === 0) return '';
+  if (etapy.length === 1) return `etap-${etapy[0]}`;
+  return `etapy-${etapy[0]}-${etapy.at(-1)}`;
+}
+
+/**
+ * Proponowana nazwa archiwum dla sekcji: `RRRR-MM-DD-NNN-<slug>[-<rodzaj>].md`.
+ * Piosenka bierze slug z tytułu utworu (`## Piosenka: Pv` → `pv`), akta z nagłówka,
+ * pozostałe rodzaje — z rozdziału i etapów.
+ */
+export function proponowanaNazwaArchiwum(sekcja, { data, numer, rozdzial }) {
+  const nr = String(numer).padStart(3, '0');
+  let rdzen;
+  if (sekcja.rodzaj === 'piosenka') {
+    rdzen = slugify(sekcja.naglowek.replace(/^##\s+Piosenka:\s*/, '')) || 'piosenka';
+  } else if (sekcja.rodzaj === 'akta') {
+    const tytul = sekcja.naglowek.replace(/^#\s+/, '').split(/\s+—\s+/).at(-1).replace(/\bakta\b/i, '');
+    rdzen = slugify(tytul) || rozdzial;
+  } else {
+    rdzen = [rozdzial, czescEtapow(sekcja.etapy)].filter(Boolean).join('-');
+  }
+  const koncowka = KONCOWKI_ARCHIWOW[sekcja.rodzaj] ?? '-nieznany';
+  return `${data}-${nr}-${rdzen}${koncowka}.md`;
+}

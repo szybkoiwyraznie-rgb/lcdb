@@ -6,7 +6,7 @@ rodzaj: dzielnica
 numer_dzielnicy: 4
 frakcja: d-corp
 rozdzial: prolog-selva-oscura
-postacie: [dante, pantera, lew, wilk]
+postacie: [dante, pantera, lew, wilk, charon, don-quixote, vergilius]
 miejsca: [ciemny-las]
 utworzono: 2026-11-27
 tagi: [miasto]
@@ -20,4 +20,14 @@ Część Miasta, w której zaczyna się podróż: nagłówek prologu umieszcza w
 
 {{opracowanie
 O samym Mieście wiadomo na razie tyle, że obowiązują w nim [[tabu-miasta|Tabu]] — nawet zabójcy na zlecenie sprawdzają, czy ich zamiar żadnego z nich nie łamie.
+}}
+
+## Cel podróży
+
+{{opracowanie
+W Etapie 1-1 [[charon|Charon]] ogłasza, przekazując słowa Werga: „Grzesznicy jadą do Dystryktu 4”. Autobus wraca więc tam, gdzie zaczęła się podróż. [[don-quixote|Don Quixote]] zna Dystrykt 4 jako „ojczyznę Zielonej Panny”, gdzie „wzięła początek droga bohaterki” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
+{{opracowanie
+Zanim autobus dotrze do celu, staje „gdzieś w [[zaulki|Zaułkach]] Dystryktu 4”, bo głodny Mefi nie chce dalej jechać ([[zasada-druga|Zasada druga]]).
 }}
