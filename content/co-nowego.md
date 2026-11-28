@@ -1,3 +1,7 @@
+## 2026-11-28 — Chuligani z Zaułków
+
+Wiadomo już, z kim Grzesznicy walczyli po wyjściu z autobusu. We wszystkich trzech starciach — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje przeciw nim ta sama piątka: „Chuligan Liczący Liczby”, dwóch Ostrych i dwóch Wygłodniałych. Ich ciosy noszą nazwy „Nieudolna Rąbanka” i „Słabiutkie Uderzenie”, co pasuje do słów Vergiliusa o ćwiczeniu dowodzenia. Na karcie [[szczury|Szczurów]] jest ich pełny spis i przypuszczenie, że to wciąż ta sama banda z Zaułków.
+
 ## 2026-11-28 — Możliwości
 
 W scenie [[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]] [[ishmael|Ishmael]] przyjmuje wyjaśnienia, a [[faust|Faust]] objaśnia, czym są możliwości z [[lustro|Lustra]]: Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie tracą siebie, bo „nie są [[statek-tezeusza|statkiem Tezeusza]]”. Nakładać je na nich ma [[dante|Dante]]. W scenie [[kierownik-i-przewodnik|Kierownik i przewodnik]] okazuje się, że autobus przebiłby się i bez walki. [[vergilius|Vergilius]] wyznacza granice: Dante „kieruje” Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza naprzód.

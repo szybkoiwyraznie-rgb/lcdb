@@ -8,6 +8,7 @@ rodzaj: glowny
 status: rozegrane
 sceny: [nie-sa-panstwo-statkiem-tezeusza, kierownik-i-przewodnik]
 postacie: [dante, vergilius, faust, charon, ishmael, rodion, yi-sang, outis, gregor]
+frakcje: [szczury]
 miejsca: [mephistopheles, ciemny-las]
 watki: [czego-laknie-mephistopheles, kim-jest-vergilius, skarb-u-kresu-piekla, kim-sa-przybysze-z-autobusu]
 konteksty: [statek-tezeusza, lustro-yi-sanga, boska-komedia]
@@ -24,6 +25,12 @@ utworzono: 2026-11-28
 
 {{opracowanie
 Etap 0-4 domyka spór z [[ishmael|Ishmael]]: przyjmuje ona wyjaśnienia, a [[vergilius|Vergilius]] obiecuje jej „ważniejsze zadania” i każe czekać. [[faust|Faust]] tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie są „statkiem Tezeusza” i nie stracą siebie. O tym, kiedy przywdzieją którą z tych możliwości, ma decydować [[dante|Dante]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Po walce [[charon|Charon]] zdradza, że autobus przebiłby się i bez niej. Vergilius tłumaczy, że Dante musi najpierw nauczyć się chodzić, i wyznacza granice: Kierownik „kieruje” Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza w drogę ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+„Najpierw torujemy drogę” — ucina [[vergilius|Vergilius]] rozmowę o [[tozsamosci|Tożsamościach]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Drogę zastępuje po raz trzeci ta sama piątka chuliganów: jeden Liczący Liczby, dwóch Ostrych i dwóch Wygłodniałych ([[szczury|Szczury]]). Po walce okazuje się, że nie była konieczna: „Mefi by się przebił, gdyby po prostu jechał” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Pierwsza walka, w której Dante może nakładać Grzesznikom Tożsamości, jest więc tak samo ćwiczeniem jak dwie poprzednie.
 }}
 
 ## Pieśń odjazdu
