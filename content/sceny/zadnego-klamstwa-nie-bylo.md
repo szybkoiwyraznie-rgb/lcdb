@@ -18,6 +18,14 @@ sekcje_analizy:
   - "Iść naprzód, nie tkwić w miejscu → Bezsensowna przemoc"
   - "Silnik, który płacze → Głód Mefiego"
 tagi: [autobus, kontrakt, lustro]
+interpretacje:
+  - data: "2026-11-28 17:00"
+    fragment: Analiza
+    zmiana: W scenie „Nie są państwo statkiem Tezeusza” Ishmael przyjmuje wyjaśnienia Faust („Więc o to chodziło”), a Vergilius dodaje obietnicę ważniejszych zadań w drodze — hipoteza wzmocniona i poszerzona.
+    pewnosc_poprzedniego: 55
+    pewnosc: 70
+    poprzednio: |
+      Faust nie odpowiada na zarzut kłamstwa wprost. Zamiast tego pyta, czy Ishmael sądziła, że autobus to „wyłącznie środek transportu”. Potem mówi o sile, którą mogą zyskać Grzesznicy, i o „rozwoju”, który „nie zna granic”. Wynika z tego, że dla Faust obietnica „pójścia naprzód” była dotrzymana: chodziło o wzrost siły, a nie o odmianę losu, której spodziewała się Ishmael. Opowieść nie mówi jednak, co dokładnie obiecano Ishmael ani kto to zrobił.
 utworzono: 2026-11-28
 ---
 
@@ -95,8 +103,8 @@ Po walce [[ishmael|Ishmael]] po raz pierwszy otwarcie się buntuje. Mówi, po co
 Faust odpowiada chłodno i formalnie. Pyta, czy Ishmael „przeczytała uważnie kontraktu”, i przypomina, że „odejście z firmy nie jest dopuszczalne”. Grzesznicy są więc związani kontraktem z firmą i nie mogą z niej odejść. To inna umowa niż ta, którą Dante zawarł z nimi w lesie ([[kontrakt-z-dantem|Kontrakt z Dantem]]): Ishmael mówi o jej „podpisywaniu”, a Faust — o firmie. Ishmael sięga po ostatni argument: kontrakt zawarty pod wpływem kłamstwa nie powinien wiązać. Faust ani na chwilę nie przyznaje jej racji: „Bo żadnego kłamstwa nie było”.
 }}
 
-{{model pewnosc=55 pytanie="Czy według Faust obietnica, że Ishmael „pójdzie naprzód”, spełnia się przez siłę płynącą z Mephistophelesa?"
-Faust nie odpowiada na zarzut kłamstwa wprost. Zamiast tego pyta, czy Ishmael sądziła, że autobus to „wyłącznie środek transportu”. Potem mówi o sile, którą mogą zyskać Grzesznicy, i o „rozwoju”, który „nie zna granic”. Wynika z tego, że dla Faust obietnica „pójścia naprzód” była dotrzymana: chodziło o wzrost siły, a nie o odmianę losu, której spodziewała się Ishmael. Opowieść nie mówi jednak, co dokładnie obiecano Ishmael ani kto to zrobił.
+{{model pewnosc=70 pytanie="Czy według Faust obietnica, że Ishmael „pójdzie naprzód”, spełnia się przez siłę płynącą z Mephistophelesa?"
+Faust nie odpowiada na zarzut kłamstwa wprost. Zamiast tego pyta, czy Ishmael sądziła, że autobus to „wyłącznie środek transportu”, i mówi o sile, którą mogą zyskać Grzesznicy, oraz o „rozwoju”, który „nie zna granic”. Na początku następnego etapu Ishmael przyznaje: „Rozumiem… Więc o to chodziło” — wyjaśnienie najwyraźniej trafiło w sedno jej zarzutu ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Vergilius dodaje jednak drugą stronę obietnicy: gdy autobus ruszy, Ishmael dostanie „ważniejsze zadania” i „dotrze do celu”. „Pójście naprzód” to więc zarówno wzrost siły, jak i sama droga. Opowieść nadal nie mówi, co dokładnie obiecano Ishmael ani kto to zrobił.
 }}
 
 {{opracowanie

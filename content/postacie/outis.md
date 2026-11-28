@@ -8,6 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+pojecia: [tozsamosci]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -40,6 +41,12 @@ W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, �
 
 {{opracowanie
 Na prezentacji przeprasza za „wcześniejszy nietakt”, zapewnia, że „od pierwszej chwili wiedziała”, kto ma ich prowadzić, i oddaje się Kierownikowi do dyspozycji. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
+}}
+
+## Poprzedni fach
+
+{{opracowanie
+Outis pierwsza nazywa nakładanie [[tozsamosci|Tożsamości]] „metamorfozą”, a [[faust|Faust]] się z nią zgadza. Pytana przez [[rodion|Rodion]], skąd zna „takie mądre słówka”, odpowiada: „Zasłyszałam. W poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi”. To pierwsza wzmianka o jej przeszłości z jej własnych ust — akta zakazują w nią wglądu ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ## Akta Grzesznika

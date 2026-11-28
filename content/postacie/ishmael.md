@@ -8,6 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+pojecia: [lustro]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -59,6 +60,12 @@ Po kolejnej walce Ishmael zatrzymuje wszystkich i mówi, po co tu jest. Obiecywa
 
 {{opracowanie
 Wynika z tego, że Ishmael sama „dołączyła”, podpisując kontrakt z firmą, i że skusiła ją obietnica zmiany. Ten wybuch stoi w ostrym kontraście z aktami, które wymieniają ją wśród nielicznych wykonujących zadania „bez większego szemrania”. Akta ostrzegają jednak także, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”.
+}}
+
+## Bądź cierpliwa
+
+{{opracowanie
+Na początku następnego etapu Ishmael ustępuje: „Rozumiem… Więc o to chodziło”. Wyjaśnienia Faust o autobusie i [[lustro|Lustrze]] najwyraźniej odpowiedziały na jej zarzut. [[vergilius|Vergilius]] obiecuje jej, że gdy autobus ruszy, dostanie „ważniejsze zadania niż robota dla ulicznych opryszków”. Odgaduje też, że „pali jej się, żeby dotrzeć do celu”, i każe jej być cierpliwą. Ishmael odpowiada jedynie: „…Tsk.” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ## Akta Grzesznika

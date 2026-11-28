@@ -55,6 +55,25 @@ To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u któreg
 Po walce przed autobusem, na którą wysłał Grzeszników, gdy zobaczył [[szczury|Szczury]], Vergilius po raz pierwszy chwali Dantego: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”. Uciekających wrogów nie każe ścigać, bo „i tak tamtędy jedziemy”. Zna więc drogę i nie zamierza z niej zbaczać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
+## Przewodnik
+
+{{dostawa
+:::zapis
+**Vergilius:** Jest pan Kierownikiem… Pańskim zadaniem jest nimi “kierować”.
+**Vergilius:** Ja zaś… jestem przewodnikiem. Dokąd jedziemy i jak torujemy drogę, decyduję ja.
+**Vergilius:** Czy to jasne?
+**Vergilius:** Bez dyskusji.
+:::
+}}
+
+{{opracowanie
+Vergilius sam nazywa siebie „przewodnikiem” i wyznacza granicę między sobą a Dantem: Kierownik „kieruje” Grzesznikami, a o tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on — „bez dyskusji”. Gdy Dante oburza się, że walka nie była potrzebna, bo autobus by się przebił, Vergilius odpowiada przypowieścią: „Nie każe się biegać dziecku, które nie postawiło jeszcze pierwszego kroku”. Choć nie słyszy Dantego, odczytuje jego wzburzenie z tego, jak ten „klekocze” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
+{{opracowanie
+Przed walką kończy zdanie [[faust|Faust]] i obiecuje [[ishmael|Ishmael]] „ważniejsze zadania niż robota dla ulicznych opryszków”, gdy autobus ruszy w drogę. Na pytanie [[rodion|Rodion]], czy po zapożyczeniu Tożsamości „ja to już nie będę ja”, milczy. Ucina rozmowę słowami: „Najpierw torujemy drogę” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
 ## Imię
 
 {{model

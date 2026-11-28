@@ -9,8 +9,8 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda, czego-laknie-mephistopheles]
-konteksty: [faust-goethego, boska-komedia]
-pojecia: [kontrakt-z-dantem, aspekt, lustro]
+konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
+pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci]
 tagi: [kontrakt, gwiazda]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -73,6 +73,18 @@ Na pytanie Dantego, kim jest „Mefi”, Faust odpowiada, że to imię autobusu 
 
 {{opracowanie
 Gdy [[ishmael|Ishmael]] grozi odejściem, Faust staje po stronie firmy. Przypomina, że kontrakt wyklucza odejście, a zarzut kłamstwa odrzuca bez wahania. Na dowód mówi więcej niż kiedykolwiek wcześniej o swoim dziele: nie zbudowała [[mephistopheles|Mephistophelesa]] „wyłącznie jako środka transportu”. Silnik „spożywa” paliwo, a jego „produkt uboczny” może uczynić Grzeszników silniejszymi. Wiąże to z [[lustro|Lustrem]], z którego „wydobywa się wszystkie możliwości”, i odsyła do [[yi-sang|Yi Sanga]], który „z pewnością dobrze to wie”. Wciąż też przekazuje słowa Dantego, tym razem [[vergilius|Vergiliusowi]]: „Martwi się o wrogów, którzy umknęli” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Tożsamości
+
+{{opracowanie
+To Faust objaśnia Grzesznikom i Dantemu, czym są możliwości z [[lustro|lustrzanych światów]]. Grzesznicy „zapożyczają [[tozsamosci|Tożsamości]] i ich wspomnienia”, przez co ich pamięć „mogła zostać nieco nadpisana”, ale nie stracą „panowania nad sobą”. Na żartobliwy niepokój [[rodion|Rodion]] odpowiada obrazem z filozofii: „Nie są państwo statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rozwój Grzeszników składa w ręce Dantego, który ma „nakładać” na nich możliwości ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Co słyszy Vergilius
+
+{{opracowanie
+Faust nie jest bezstronną tłumaczką. Gdy Dante protestuje, że ma „bez szemrania słuchać typa, z którym nawet nie da się pogadać”, Faust najpierw milczy, a zapytana przez [[vergilius|Vergiliusa]] odpowiada: „Nic szczególnego”. Chwilę później znów wiernie przekazuje pytanie Dantego, dokąd jadą ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Wybiera więc, co Vergilius usłyszy.
 }}
 
 ## Akta Grzesznika

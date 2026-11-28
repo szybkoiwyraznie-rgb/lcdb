@@ -5,9 +5,9 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust]
-sceny: [zakres-obowiazkow]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik]
 rozdzialy: [prolog-selva-oscura]
-epizody: [prezentacja]
+epizody: [prezentacja, mozliwosci]
 konteksty: [boska-komedia]
 pojecia: [aspekt]
 tagi: [pieklo]
@@ -27,4 +27,8 @@ utworzono: 2026-11-27
 
 {{opracowanie
 Tak [[vergilius|Vergilius]] przedstawia cel wyprawy. Nie mówi, czym jest Piekło ani czym jest skarb, a jego „Wystarczy, jeśli tak to ujmę?” brzmi jak świadome uproszczenie. Dante dostaje trzy obietnice naraz: skarb u kresu drogi, odzyskanie „pamięci i głowy”, jeśli będzie słuchał, i — od [[faust|Faust]] — możliwość „wyrycia [[aspekt|Aspektu]]” ([[zakres-obowiazkow|Zakres obowiązków]]). Autobus ma być „łodzią na przeprawę przez Piekło”.
+}}
+
+{{opracowanie
+Gdy w Etapie 0-4 Dante pyta, „dokąd właściwie jedziemy”, Vergilius wzdycha tylko, że „już mówił”, i autobus rusza, zanim padnie cokolwiek więcej ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Piosenka, która towarzyszy odjazdowi, zaczyna się od słów „Już odjeżdżamy, wrrum-wrrum. Kierunek — piekło” ([[mozliwosci|Możliwości]]).
 }}

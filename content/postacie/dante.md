@@ -10,7 +10,7 @@ dzielnica: dystrykt-4
 miejsca: [ciemny-las, mephistopheles]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
 konteksty: [boska-komedia]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 utworzono: 2026-11-27
@@ -79,6 +79,16 @@ Wiele w nim jeszcze z przypadkowego przybysza: odpowiada niepewnie, pyta, czemu 
 
 {{opracowanie
 Dante zaczyna oswajać się z rolą Kierownika, choć nie wie, czy Grzesznicy oswajają się z nim. [[vergilius|Vergilius]] chwali go, że „bardziej się nadaje niż przedtem”. Dante pyta, czy nie trzeba ścigać uciekających wrogów. Podczas sporu [[ishmael|Ishmael]] z [[faust|Faust]] o kontrakt z firmą tylko się przysłuchuje. Odzywa się dopiero przy autobusie, który ma być „głodny” („Autobus jest głodny?”), i przy [[lustro|Lustrze]] („Co niby się wydobywa?”). Odpowiedzi nie dostaje ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Kierować, nie prowadzić
+
+{{dostawa
+> Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować. Jakim cudem ja z przeszłości wpakowałem się w coś takiego…
+}}
+
+{{opracowanie
+[[faust|Faust]] składa w ręce Dantego rozwój Grzeszników: to on będzie „nakładał” na nich [[tozsamosci|Tożsamości]] z lustrzanych światów „w najskuteczniejszym momencie” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Gdy po walce okazuje się, że autobus przebiłby się i bez niej, Dante pyta oburzony: „To po co to wszystko robiłem?”. [[vergilius|Vergilius]] wyznacza mu granice: ma „kierować” Grzesznikami, a o drodze decyduje przewodnik. Protest Dantego, że ma słuchać kogoś, „z kim nawet nie da się pogadać”, nie dociera do Vergiliusa, bo Faust mówi mu, że to „nic szczególnego”. Pytanie, dokąd jadą, zagłusza ruszający autobus ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 
 ## Imię

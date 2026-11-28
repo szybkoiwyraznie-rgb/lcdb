@@ -9,7 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
-pojecia: [lustro]
+pojecia: [lustro, tozsamosci]
 konteksty: [lustro-yi-sanga]
 tagi: [autobus]
 interpretacje:
@@ -63,6 +63,10 @@ Na prezentacji podaje tylko imię („Zwą mnie Yi Sang”), a na zdziwienie Dan
 
 {{opracowanie
 [[faust|Faust]] wskazuje Yi Sanga jako kogoś, kto „z pewnością dobrze wie”, jak Grzesznicy mogą stać się silniejsi. On sam bez wahania kończy jej zdanie o [[lustro|Lustrze]]: „…to i rozwój nie zna granic”. Zna więc sprawę, o której reszta, łącznie z Dantem, słyszy po raz pierwszy. Zaraz potem wraca do swojego zwykłego tonu i pyta, czy „ja w lustrze” to on, „czy ktoś zupełnie inny” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+{{opracowanie
+Gdy [[faust|Faust]] zapewnia, że zapożyczone [[tozsamosci|Tożsamości]] nie odbiorą Grzesznikom panowania nad sobą, Yi Sang dopowiada: „Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ## Akta Grzesznika

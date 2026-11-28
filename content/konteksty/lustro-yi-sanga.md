@@ -9,7 +9,7 @@ dzielo: Lustro
 autor: Yi Sang
 rok: 1933
 postacie: [yi-sang]
-pojecia: [lustro]
+pojecia: [lustro, tozsamosci]
 tagi: [lustro]
 zrodla: [https://en.wikipedia.org/wiki/Mirror_(Yi_Sang_poem)]
 utworzono: 2026-11-28
@@ -35,4 +35,20 @@ To pytanie zadaje [[yi-sang|Yi Sang]] w autobusie. Pada zaraz po tym, jak dokoń
 
 {{model
 Pytanie o to, czy odbicie jest mną, czy „kimś zupełnie innym”, streszcza główny problem wiersza: rozdarcie między „ja” a jego lustrzanym odpowiednikiem. Grzesznik noszący imię poety mówi więc słowami bliskimi jego najbardziej znanemu motywowi.
+}}
+
+## Kształt w lustrze zamknięty
+
+{{dostawa
+:::zapis
+**Yi Sang:** Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty.
+:::
+}}
+
+{{opracowanie
+W następnym etapie Yi Sang wraca do tego samego obrazu, gdy Faust objaśnia zapożyczanie [[tozsamosci|Tożsamości]] z lustrzanych światów ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+{{model
+„Ja w lustrze”, które jest podobne, a zarazem „zgoła inne”, to dokładnie para, którą zestawia wiersz. Zdanie Yi Sanga dopowiada do niego jednak warunek: odbicie istnieje tylko dopóty, dopóki ktoś stoi przed lustrem.
 }}

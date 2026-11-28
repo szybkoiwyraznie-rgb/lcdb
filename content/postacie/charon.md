@@ -31,6 +31,10 @@ Kierowczyni autobusu [[mephistopheles|Mephistopheles]]. Przedstawia się krótko
 Na wezwanie [[vergilius|Vergiliusa]] rusza z typowym dla siebie dźwiękonaśladownictwem. Gdy [[faust|Faust]] tłumaczy [[ishmael|Ishmael]], czym naprawdę jest autobus, Charon wtrąca jedno zdanie: „Mefi zawsze jest głodny. Dlatego płacze”. Mówi o [[mephistopheles|Mephistophelesie]] jak o żywej istocie, którą zna z codziennej jazdy ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
+{{opracowanie
+Po walce mówi Vergiliusowi, że „Mefi by się przebił, gdyby po prostu jechał”. Rusza z okrzykiem „Jupi”, a o swoim samopoczuciu melduje w trzeciej osobie: „Ogromna. Radość. Zaraz odlecę, melduje Charon” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
 ## Imię
 
 {{model

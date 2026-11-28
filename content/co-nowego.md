@@ -1,3 +1,9 @@
+## 2026-11-28 — Możliwości
+
+W scenie [[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]] [[ishmael|Ishmael]] przyjmuje wyjaśnienia, a [[faust|Faust]] objaśnia, czym są możliwości z [[lustro|Lustra]]: Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie tracą siebie, bo „nie są [[statek-tezeusza|statkiem Tezeusza]]”. Nakładać je na nich ma [[dante|Dante]]. W scenie [[kierownik-i-przewodnik|Kierownik i przewodnik]] okazuje się, że autobus przebiłby się i bez walki. [[vergilius|Vergilius]] wyznacza granice: Dante „kieruje” Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza naprzód.
+
+Odjazdowi towarzyszy piosenka zaczynająca się od słów „Już odjeżdżamy, wrrum-wrrum. Kierunek — piekło” — jej tekst jest na karcie etapu [[mozliwosci|Możliwości]]. Zrewidowano wnioski o obietnicy dla Ishmael, o [[lustro|Lustrze]] i o tym, [[czego-laknie-mephistopheles|czego łaknie Mephistopheles]].
+
 ## 2026-11-28 — W drogę
 
 Etap [[w-droge|W drogę]] zaczyna się od pochwały: [[vergilius|Vergilius]] uznaje, że [[dante|Dante]] dowodzi „lepiej niż przedtem”, i nie każe ścigać wrogów, którzy uciekli. W scenie [[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]] [[ishmael|Ishmael]] buntuje się po kolejnej walce. Miała „iść naprzód”, a widzi tylko „bezsensowną przemoc”, więc myśli o innej pracy. [[faust|Faust]] przypomina, że z firmy nie wolno odejść i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to coś więcej niż autobus: [[charon|Charon]] mówi, że jest „zawsze głodny” i dlatego „płacze”, a z tego, co „spożywa” jego silnik, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic”.

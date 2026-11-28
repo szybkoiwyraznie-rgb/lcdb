@@ -5,9 +5,9 @@ tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik]
 rozdzialy: [prolog-selva-oscura]
-epizody: [pantera-lew-i-wilk, prezentacja]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [kontrakt-z-dantem]
 tagi: [czas]
@@ -39,4 +39,10 @@ W autobusie to już nie jest pytanie. Mężczyzna przedstawia się jako Vergiliu
 
 {{opracowanie
 Nowe pytania dotyczą jego pozycji. Nie należy do Grzeszników — nie słyszy Dantego, a Faust wyraźnie odróżnia „wszystkich”, do których Dante może mówić, od niego. Wie, czym jest Piekło i skarb, ale mówi o nich tylko tyle, ile uważa za stosowne.
+}}
+
+## Przewodnik
+
+{{opracowanie
+W Etapie 0-4 Vergilius sam określa swoją pozycję. Jest „przewodnikiem”: decyduje, „dokąd jedziemy i jak torujemy drogę”, a Dante ma tylko „kierować” Grzesznikami ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Nadal nie mówi, w czyim imieniu prowadzi wyprawę. Znamienne jest też jego milczenie, gdy [[rodion|Rodion]] pyta, czy po zapożyczeniu Tożsamości „ja to już nie będę ja” — odpowiada za niego Faust ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}

@@ -5,7 +5,7 @@ tytul: Mephistopheles
 rodzaj: autobus
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, charon, vergilius, sinclair, don-quixote, hong-lu, ryoshu, meursault]
 watki: [kim-sa-przybysze-z-autobusu, skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [lustro]
+pojecia: [lustro, tozsamosci]
 tagi: [autobus]
 frakcja: limbus-company
 konteksty: [faust-goethego, boska-komedia]
@@ -53,6 +53,10 @@ Wewnątrz Grzesznicy siedzą rzędami — prezentacja zaczyna się „od pierwsz
 
 {{opracowanie
 Mephistopheles nie jest tylko pojazdem. [[faust|Faust]] mówi, że nie zbudowała go „wyłącznie jako środka transportu”: jego silnik „spożywa” paliwo, a powstający przy tym „produkt uboczny” może uczynić Grzeszników silniejszymi. Wiąże to z „wydobywaniem możliwości” z [[lustro|Lustra]]. [[charon|Charon]] mówi o nim jak o istocie: Mefi „zawsze jest głodny” i dlatego „płacze”. Czym się karmi, opowieść jeszcze nie mówi ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+Po walce [[charon|Charon]] mówi, że „Mefi by się przebił, gdyby po prostu jechał”, więc walka była ćwiczeniem, a nie koniecznością. Etap kończy się, gdy autobus „nagle szarpnął i z łoskotem ruszył naprzód” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 
 ## Imię

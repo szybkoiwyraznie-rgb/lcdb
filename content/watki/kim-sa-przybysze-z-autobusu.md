@@ -5,10 +5,10 @@ tytul: Kim są przybysze z autobusu?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, sinclair, don-quixote, hong-lu, ryoshu, meursault, vergilius]
-sceny: [kontrakt-w-ciemnym-lesie, dwunastu-grzesznikow, zadnego-klamstwa-nie-bylo]
+sceny: [kontrakt-w-ciemnym-lesie, dwunastu-grzesznikow, zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza]
 rozdzialy: [prolog-selva-oscura]
-epizody: [pantera-lew-i-wilk, prezentacja, w-droge]
-pojecia: [kontrakt-z-dantem]
+epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci]
+pojecia: [kontrakt-z-dantem, tozsamosci, lustro]
 tagi: [autobus, kontrakt, grzesznicy]
 frakcje: [limbus-company]
 interpretacje:
@@ -60,4 +60,10 @@ Przeszłość Grzeszników jest różna: [[yi-sang|Yi Sang]] był badaczem w Skr
 
 {{opracowanie
 Spór po walce pokazuje, jak Grzesznicy znaleźli się w autobusie. [[ishmael|Ishmael]] mówi, że „dołączyła”, bo „mówiono” jej, że „będzie mogła iść naprzód, zamiast tkwić w miejscu”. Przypomina też, że kontrakt podpisywali. [[faust|Faust]] przypomina, że „odejście z firmy nie jest dopuszczalne”. Grzesznicy są więc pracownikami firmy — według akt [[limbus-company|Limbus Company]] — związanymi podpisaną umową, zawartą jeszcze przed kontraktem z Dantem w lesie ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Zapożyczone Tożsamości
+
+{{opracowanie
+Grzesznicy potrafią zapożyczać z lustrzanych światów [[tozsamosci|Tożsamości]] — „jedną z wszystkich naszych możliwości” — wraz z ich wspomnieniami. Nakłada je na nich Dante. Według Faust nie tracą przy tym siebie. Outis nazywa to „metamorfozą”, a Faust „odrodzeniem i przemianą” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Okruchy przeszłości Grzeszników wychodzą przy tym same: Outis wspomina swój „poprzedni fach”, w którym „trzeba było spotykać mnóstwo różnych ludzi”.
 }}

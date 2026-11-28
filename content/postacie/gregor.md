@@ -8,6 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+pojecia: [tozsamosci]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -42,6 +43,12 @@ W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, �
 
 {{opracowanie
 Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego jako „szefa”. To on pierwszy nazywa go w autobusie Kierownikiem. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
+}}
+
+## Przemiana
+
+{{opracowanie
+Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu tylko jedno słowo: „Przemiana, co…”. Nie komentuje tego dalej ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ## Akta Grzesznika

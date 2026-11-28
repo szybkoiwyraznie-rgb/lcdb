@@ -8,7 +8,8 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [kontrakt-z-dantem]
+pojecia: [kontrakt-z-dantem, tozsamosci]
+konteksty: [statek-tezeusza]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -43,6 +44,12 @@ W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, �
 
 {{opracowanie
 Na prezentacji każe mówić do siebie „Rodia” i liczy, że Dante, dawna „gruba ryba w Gnieździe”, przyniesie im „furę forsy”. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
+}}
+
+## Czy ja to jeszcze ja?
+
+{{opracowanie
+Gdy [[faust|Faust]] wspomina, że po wydobyciu możliwości z lustrzanych światów pamięć „mogła zostać nieco nadpisana”, Rodion pierwsza zauważa, że „to brzmi trochę niebezpiecznie”. Obawę ubiera w żart: „Jeszcze się okaże, że ja to już nie będę ja? Ha, ha”. Faust odpowiada jej, że Grzesznicy „nie są statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rodion dokucza potem [[outis|Outis]] za „mądre słówka” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ## Akta Grzesznika
