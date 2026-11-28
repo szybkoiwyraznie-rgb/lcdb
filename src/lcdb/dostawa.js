@@ -12,13 +12,13 @@
 
 import { slugify } from './links.js';
 
-/** Granica sekcji: nagłówek pierwszego stopnia albo nagłówek piosenki. */
 // Granica bloku: nagłówek `# …`, `## Piosenka: …` albo znacznik `--- NAZWA ---` (np. `--- TUTORIAL ---`).
 const ZNACZNIK_RE = /^---\s*(\p{L}[^-]*?)\s*---\s*$/u;
 const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|---\s*\p{L}[^-]*?\s*---\s*$)/u;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
+const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij)\s/u;
 
 /** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
 export const KONCOWKI_ARCHIWOW = {
@@ -47,6 +47,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   }
   if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
+  // Wskazówki bez nagłówka (LC_1_3): ani kwestii, ani narracji `> …`, za to polecenia sterowania.
+  if (!wiersze.some((w) => /^>\s/.test(w)) && wiersze.some((w) => STEROWANIE_RE.test(w))) return 'wskazowki';
   return 'nieznany';
 }
 
@@ -76,8 +78,18 @@ function przytnij(wiersze) {
  */
 export function rozdzielDostawe(surowy) {
   const wiersze = String(surowy ?? '').replace(/\r/g, '').replace(/^\uFEFF/, '').split('\n');
+  // Granica: nagłówek bloku (GRANICA_RE) albo nagłówek etapu, który w bieżącej sekcji już padł —
+  // tak zbieracz otwiera kolejne bloki tej samej misji bez nagłówka pierwszego stopnia (LC_1_3).
   const poczatki = [0];
-  wiersze.forEach((w, i) => { if (i > 0 && GRANICA_RE.test(w)) poczatki.push(i); });
+  let etapyBiezace = new Set();
+  wiersze.forEach((w, i) => {
+    const etap = w.match(ETAP_RE)?.[1];
+    if (i > 0 && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
+      poczatki.push(i);
+      etapyBiezace = new Set();
+    }
+    if (etap) etapyBiezace.add(etap);
+  });
   const sekcje = [];
   poczatki.forEach((start, k) => {
     const koniec = k + 1 < poczatki.length ? poczatki[k + 1] : wiersze.length;

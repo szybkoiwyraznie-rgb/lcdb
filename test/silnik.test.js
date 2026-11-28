@@ -415,3 +415,23 @@ test('znacznik „--- TUTORIAL ---” jest granicą bloku, a blok za nim to wska
   assert.equal(rozdzielDostawe('**A:** raz\n---\n-------\n**B:** dwa\n').length, 1);
   assert.equal(rozpoznajRodzajSekcji('--- Teksty z misji ---\nKliknij.'), 'wskazowki');
 });
+
+test('powtórzony nagłówek etapu otwiera nowy blok, a wskazówki bez nagłówka rozpoznaje się po poleceniach (ADR 0020, LC_1_3)', () => {
+  const etap = '### Etap 1-3 · Pokład autobusu';
+  const dostawa = [
+    etap, '', '*Miejsce: Gdzieś w Zaułkach Dystryktu 4*', '', '> Napadli na nas zbiry.', '', '*— Przed walką —*', '',
+    '**Sinclair:** Wszyscy tutaj… chyba postradali zmysły.', '',
+    etap, '', '- **Fala 1:** Ostry Chuligan ×1 (poz. 1)', '', '##### Umiejętność: Skolcone Pchnięcie', '',
+    etap, '', '*Miejsce: Gdzieś w Zaułkach Dystryktu 4*', '', 'Najpierw dotknij portretu Meursaulta, aby wygenerować umiejętność „Gardy”.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do, s.etapy]), [
+    ['fabula', 1, 9, ['1-3']],
+    ['przeciwnicy', 11, 15, ['1-3']],
+    ['wskazowki', 17, 21, ['1-3']],
+  ]);
+  // Różne etapy w jednym bloku (jak zestawienie 0-2–0-4) nie dzielą go.
+  assert.equal(rozdzielDostawe('### Etap 0-2 · A\n##### Umiejętność: X\n### Etap 0-3 · B\n##### Umiejętność: Y\n').length, 1);
+  // Narracja `> …` z poleceniem w treści to nie wskazówki.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 9-9 · X\n\n> Kliknij, powiedział ktoś w ciemności.'), 'nieznany');
+});

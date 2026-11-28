@@ -1,6 +1,6 @@
 # 0020. Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji
 
-Status: przyjęta (2026-11-28); uzupełniona 2026-11-28 — granicą bloku jest też znacznik `--- NAZWA ---` (LC_1_2)
+Status: przyjęta (2026-11-28); uzupełniona 2026-11-28 — granicą bloku jest też znacznik `--- NAZWA ---` (LC_1_2) oraz powtórzony nagłówek etapu (LC_1_3)
 
 ## Kontekst
 
@@ -11,13 +11,14 @@ Dotychczasowe dostawy (LC_0_3, LC_0_4, dodatek 0-2–0-4) mają powtarzalną bud
 ## Decyzja
 
 1. **Nazwa pliku dostawy nic nie znaczy.** Rodzaj materiału rozpoznajemy po treści sekcji, nigdy po nazwie pliku. Nazwy z ADR 0016 p. 1 i z kontekstu ADR 0019 to tylko przykłady historyczne.
-2. **Granice sekcji:** każdy nagłówek pierwszego stopnia (`# …`) i każdy nagłówek `## Piosenka: …` zaczyna nową sekcję. Wszystko przed pierwszą granicą to pierwsza sekcja.
+2. **Granice sekcji:** każdy nagłówek pierwszego stopnia (`# …`) i każdy nagłówek `## Piosenka: …` zaczyna nową sekcję. Wszystko przed pierwszą granicą to pierwsza sekcja. Nową sekcję zaczyna też nagłówek etapu (`## Etap N · …` / `### Etap N · …`), który w bieżącej sekcji już padł. Tak zbudowana jest dostawa LC_1_3: fabuła, przeciwnicy i wskazówki, każdy blok pod tym samym `### Etap 1-3 · Pokład autobusu`, bez nagłówków pierwszego stopnia. Różne etapy w jednym bloku (np. zestawienie przeciwników 0-2–0-4) nie dzielą go.
 3. **Rozpoznanie rodzaju** (`rozpoznajRodzajSekcji` w `src/lcdb/dostawa.js`), w tej kolejności:
    - `## Piosenka: …` → `piosenka` (ADR 0018);
    - nagłówek `# …` ze słowami „tutorial”, „Teksty z misji” albo „wskazówki” → `wskazowki` (ADR 0016);
    - nagłówek ze słowem „deployment” albo „przeciwnicy”, albo w treści nagłówki `##### Umiejętność:` → `przeciwnicy` (ADR 0019);
    - nagłówek ze słowem „Akta” → `akta` (ADR 0017);
    - w treści kwestie `**Postać:**` albo znaczniki `*— Przed walką —*` / `*— Po walce —*` → `fabula`;
+   - bez kwestii i bez narracji `> …`, za to z poleceniami sterowania („naciśnij”, „kliknij”, „dotknij”, „dotknięcie”, „przeciągnij”) → `wskazowki` (blok wskazówek bez nagłówka, LC_1_3);
    - wszystko inne → `nieznany`.
 4. **Sekcja nieznana zatrzymuje zapis.** Nie zgadujemy. Nowy rodzaj materiału, np. osiągnięcia, opisy przedmiotów czy logi, wymaga decyzji i nowego ADR, tak jak piosenka (0018) i przeciwnicy (0019). Dopiero potem dopisujemy regułę do `rozpoznajRodzajSekcji`.
 5. **Narzędzie:** `npm run dostawa -- /tmp/lc/<plik>` wypisuje plan. Pokazuje sekcje z numerami wierszy, rodzaj, etapy i proponowaną nazwę archiwum `RRRR-MM-DD-NNN-<slug>[-<rodzaj>].md` z kolejnym numerem. Sekcje, które już leżą w archiwum, oznacza jako „już zarchiwizowane”. Opcja `--zapisz` zapisuje archiwa i nigdy nie nadpisuje istniejących. Opcja `--rozdzial <slug>` jest potrzebna, gdy misja otwiera nowy rozdział. Domyślnie narzędzie bierze rozdział ostatniej rozegranej sceny.
