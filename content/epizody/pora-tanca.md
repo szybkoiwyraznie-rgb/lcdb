@@ -12,6 +12,7 @@ dzielnice: [zaulki, dystrykt-4]
 miejsca: [mephistopheles]
 watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu]
 pojecia: [cofanie-zegara]
+frakcje: [szczury]
 tagi: [autobus, zasady, glod, zaulki]
 utworzono: 2026-11-28
 ---
@@ -24,4 +25,10 @@ utworzono: 2026-11-28
 
 {{opracowanie
 Etap 1-2 rozgrywa się „gdzieś w [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]]”. Po kilku kolejnych męczarniach [[dante|Dantego]] w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę, skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Na stację benzynową nikt nie jedzie. Vergilius każe [[charon|Charon]] mrugać światłami, a zwabieni zbiry z Zaułków walą w poszycie autobusu. Grzesznicy wysiadają z rozkazem, by nikt z napastników nie zginął ([[zasada-druga|Zasada druga]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+Mrugające światła [[mephistopheles|autobusu]] ściągają tych samych trzech chuliganów, z którymi Grzesznicy ćwiczyli w Prologu: Liczących Liczby, Ostrych i Wygłodniałych ([[szczury|Szczury]]). Przychodzą w dwóch grupach. Najpierw jest ich czterech: dwóch Liczących Liczby, jeden Ostry i jeden Wygłodniały. Potem pięciu: dwóch Liczących Liczby, dwóch Ostrych i jeden Wygłodniały. Głos ma dwóch z nich: Zbir-rachmistrz, który nie umie doliczyć do trzydziestu, i Bystry zbir, który mu to wytyka ([[zasada-druga|Zasada druga]]). Rozkaz [[vergilius|Vergiliusa]] brzmi: „tylko tyle, żeby nie pomarli”.
 }}

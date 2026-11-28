@@ -10,7 +10,7 @@ numer: 2
 status: w-toku
 epizody: [brum-brum, pora-tanca]
 dzielnice: [dystrykt-4, zaulki]
-frakcje: [limbus-company, d-corp]
+frakcje: [limbus-company, d-corp, szczury]
 postacie: [dante, vergilius, faust, charon, gregor, don-quixote, heathcliff, ishmael, ryoshu, rodion, sinclair, outis, meursault]
 watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda, kim-jest-vergilius, kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego, czego-laknie-mephistopheles]
 tagi: [galaz, autobus, bol]

@@ -1,6 +1,6 @@
 ## 2026-11-28 — Canto I: Pora tańca
 
-Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55).
+Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55). Doszło zestawienie przeciwników etapu: to znów chuligani znani z Prologu, a Zbir-rachmistrz, który nie umie liczyć, wyjaśnia przydomek „Chuligan Liczący Liczby” ([[szczury|Szczury]]).
 
 ## 2026-11-28 — Canto I: Nieprzynależny
 
