@@ -14,7 +14,8 @@ import { slugify } from './links.js';
 
 /** Granica sekcji: nagłówek pierwszego stopnia albo nagłówek piosenki. */
 const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:)/;
-const ETAP_RE = /^###\s+Etap\s+(\S+)\s+·/;
+const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
+const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
 
 /** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
@@ -23,6 +24,7 @@ export const KONCOWKI_ARCHIWOW = {
   wskazowki: '-wskazowki',
   akta: '-akta',
   piosenka: '-piosenka',
+  notatki: '-notatki',
   przeciwnicy: '-przeciwnicy',
 };
 
@@ -39,6 +41,7 @@ export function rozpoznajRodzajSekcji(tekst) {
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';
+    if (/\bnotatki\b/i.test(naglowek)) return 'notatki';
   }
   if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
@@ -89,6 +92,19 @@ export function rozdzielDostawe(surowy) {
     });
   });
   return sekcje;
+}
+
+/**
+ * Rozdział dostawy odczytany z nagłówka sekcji fabularnej (`# Limbus Company — Canto I: Nieprzynależny`
+ * → `canto-i-nieprzynalezny`). Zwraca `null`, gdy żadna sekcja fabuły nie ma takiego nagłówka.
+ */
+export function rozdzialDostawy(sekcje = []) {
+  for (const s of sekcje) {
+    if (s.rodzaj !== 'fabula') continue;
+    const m = s.naglowek.match(NAGLOWEK_DOSTAWY_RE);
+    if (m) return slugify(m[1]);
+  }
+  return null;
 }
 
 /** Część nazwy archiwum opisująca etapy: `etap-0-4` albo `etapy-0-2-0-4`. */

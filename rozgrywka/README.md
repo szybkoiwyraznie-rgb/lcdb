@@ -37,6 +37,8 @@ Teksty piosenek towarzyszących opowieści (np. blok „Piosenka: Pv” z `BgmLy
 
 Zestawienia przeciwników (blok „deploymenty misji”) archiwizujemy dosłownie w osobnym pliku z końcówką `-przeciwnicy.md`, np. `2026-11-28-011-prolog-selva-oscura-etapy-0-2-0-4-przeciwnicy.md`. Nie jest podstawą sceny i nie podlega pokryciu wierszami. Każda nazwa przeciwnika i jego umiejętności musi jednak paść w mianowniku na którejś karcie (`npm run zapis`), a każdy etap z zestawienia musi mieć rozegraną scenę (`npm run build`). Liczb nie przenosimy nigdzie (ADR 0019).
 
+Notatki Dantego (blok „# Limbus Company — Notatki Dantego (encyklopedia świata)”) archiwizujemy dosłownie w osobnym pliku z końcówką `-notatki.md`, np. `2026-11-28-013-canto-i-nieprzynalezny-notatki.md`. Nie są podstawą sceny. Każdy ich wiersz poza nagłówkami `#`/`##` musi być dosłownie zacytowany na karcie encji, której dotyczy (`## Limbus Company` → `frakcje/limbus-company`, `## Gniazda` → `dzielnice/gniazda`, `## Miasto` → `pojecia/miasto`), w sekcji `## W notatkach Dantego` (ADR 0021).
+
 ---
 
 ## Konwencje zapisu dialogów *Limbus Company*

@@ -17,7 +17,7 @@ import {
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
-import { rozdzielDostawe, rozpoznajRodzajSekcji, proponowanaNazwaArchiwum } from '../src/lcdb/dostawa.js';
+import { rozdzielDostawe, rozpoznajRodzajSekcji, proponowanaNazwaArchiwum, rozdzialDostawy } from '../src/lcdb/dostawa.js';
 import { rodzajArchiwum as rodzajPoNazwie } from '../src/lcdb/registry.js';
 import fs from 'node:fs';
 import { generatorIdBoksow, spisBoksowHtml } from '../src/lcdb/spis-boksow.js';
@@ -378,4 +378,25 @@ test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa 
   // Blok, którego nie umiemy nazwać, nie jest zgadywany.
   assert.equal(rozpoznajRodzajSekcji('# Limbus Company — Coś nowego\n\nTekst bez kwestii.'), 'nieznany');
   assert.deepEqual(rozdzielDostawe('\n\n').length, 0);
+});
+
+test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówkiem drugiego stopnia, rozdział z nagłówka', () => {
+  const dostawa = [
+    '# Limbus Company — Canto I: Nieprzynależny', '', '*rok 984-01 · D Corp. · Dystrykt 4*', '',
+    '## Etap 1-1 · Brum-brum', '', '*— Przed walką —*', '', '**Charon:** Werg.', '', '',
+    '# Limbus Company — Notatki Dantego (encyklopedia świata)', '', '## Miasto', 'Nie wiem nawet, od czego zacząć.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'notatki']);
+  assert.deepEqual(sekcje[0].etapy, ['1-1']);
+  assert.equal(rozdzialDostawy(sekcje), 'canto-i-nieprzynalezny');
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-11-28', numer: 12 + i, rozdzial: 'canto-i-nieprzynalezny' }));
+  assert.deepEqual(nazwy, ['2026-11-28-012-canto-i-nieprzynalezny-etap-1-1.md', '2026-11-28-013-canto-i-nieprzynalezny-notatki.md']);
+  assert.equal(rodzajPoNazwie(nazwy[1]), 'notatki');
+  assert.equal(rozdzialDostawy([{ rodzaj: 'fabula', naglowek: '### Etap 0-4 · Możliwości' }]), null);
+
+  // Archiwum notatek nie jest sceną, a jego wiersze (bez nagłówków) muszą trafić na karty.
+  const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 's', zapis: 'rozgrywka/zapisy/x-notatki.md', body: ':::zapis\nX\n:::' }, 'X');
+  assert.ok(scena.some((x) => /archiwum notatek/.test(x)));
+  assert.deepEqual(niepokryteWierszeKart('rozgrywka/zapisy/x-notatki.md', sekcje[1].tekst, ['Nie wiem nawet, od czego zacząć.']), []);
 });

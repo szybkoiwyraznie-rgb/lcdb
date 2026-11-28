@@ -6,7 +6,8 @@
  *   npm run dostawa -- /tmp/lc/LC_3_5.txt                 # plan: sekcje, rodzaje, proponowane nazwy
  *   npm run dostawa -- /tmp/lc/LC_3_5.txt --zapisz        # zapis archiwów (nigdy nie nadpisuje)
  * Opcje:
- *   --rozdzial <slug>   rozdział do nazw archiwów (domyślnie: rozdział ostatniej rozegranej sceny)
+ *   --rozdzial <slug>   rozdział do nazw archiwów (domyślnie: z nagłówka fabuły „# Limbus Company — <rozdział>”,
+ *                       a bez niego — rozdział ostatniej rozegranej sceny)
  *   --data RRRR-MM-DD   data w nazwach (domyślnie: dziś, UTC)
  *
  * Nazwa pliku dostawy nie ma znaczenia — rodzaj każdej sekcji rozpoznaje się po treści.
@@ -16,7 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { rozdzielDostawe, proponowanaNazwaArchiwum } from '../src/lcdb/dostawa.js';
+import { rozdzielDostawe, proponowanaNazwaArchiwum, rozdzialDostawy } from '../src/lcdb/dostawa.js';
 import { wczytajStrony, wczytajZapisy, wczytajPostep } from './content-loader.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -43,13 +44,13 @@ function domyslnyRozdzial() {
   return epizod?.rozdzial ?? 'rozdzial';
 }
 
-const rozdzial = opcja('--rozdzial') ?? domyslnyRozdzial();
 const data = opcja('--data') ?? new Date().toISOString().slice(0, 10);
 const istniejace = wczytajZapisy({ root: ROOT });
 const nastepnyNumer = 1 + Math.max(0, ...[...istniejace.keys()]
   .map((k) => Number(path.basename(k).match(/^\d{4}-\d{2}-\d{2}-(\d{3})-/)?.[1] ?? 0)));
 
 const sekcje = rozdzielDostawe(fs.readFileSync(plik, 'utf8'));
+const rozdzial = opcja('--rozdzial') ?? rozdzialDostawy(sekcje) ?? domyslnyRozdzial();
 console.log(`Dostawa ${path.basename(plik)}: ${sekcje.length} sekcj(e/i), rozdział „${rozdzial}”, data ${data}\n`);
 
 let numer = nastepnyNumer;

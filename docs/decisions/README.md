@@ -30,3 +30,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0018](0018-piosenki-na-kartach-encji.md) | Teksty piosenek: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-28) |
 | [0019](0019-zestawienia-przeciwnikow.md) | Zestawienia przeciwników (dodatek do każdej misji): osobne archiwum, z którego na karty trafiają tylko nazwy | przyjęta (2026-11-28) |
 | [0020](0020-dostawa-mieszana.md) | Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji (`npm run dostawa`) | przyjęta (2026-11-28) |
+| [0021](0021-notatki-dantego-na-kartach-encji.md) | Notatki Dantego: osobne archiwum, w całości zacytowane na kartach haseł | przyjęta (2026-11-28) |

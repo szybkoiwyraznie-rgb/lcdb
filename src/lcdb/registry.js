@@ -534,7 +534,7 @@ export function czyArchiwumPiosenki(sciezka) {
  * w którym etapie, ilu ich było i jak nazywają się ich ciosy.
  */
 export const PRZECIWNICY_RE = /-przeciwnicy\.md$/;
-const ETAP_PRZECIWNIKOW_RE = /^###\s+Etap\s+(\S+)\s+·\s+(.+?)\s*$/;
+const ETAP_PRZECIWNIKOW_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·\s+(.+?)\s*$/;
 const PRZECIWNIK_RE = /^####\s+(.+?)\s*$/;
 const UMIEJETNOSC_RE = /^#####\s+Umiejętność:\s+(.+?)\s*$/;
 
@@ -602,14 +602,27 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
 }
 
 /**
+ * Archiwum notatek (ADR 0021): Notatki Dantego — encyklopedia świata pisana jego ręką (ADR 0013 p. 1).
+ * Rozpoznawane po nazwie `…-notatki.md`. Nie jest podstawą sceny; jak akta (ADR 0017) każdy wiersz
+ * musi trafić dosłownie do bloku `:::zapis` na karcie encji, której dotyczy hasło.
+ */
+export const NOTATKI_RE = /-notatki\.md$/;
+
+export function czyArchiwumNotatek(sciezka) {
+  return NOTATKI_RE.test(String(sciezka ?? ''));
+}
+
+/**
  * Rodzaj archiwum w `rozgrywka/zapisy/`: `fabula` (sceny), `akta` (karty encji, ADR 0017),
- * `piosenka` (karty encji, ADR 0018), `przeciwnicy` (nazwy na kartach, ADR 0019) albo `wskazowki` (ADR 0016).
+ * `piosenka` (karty encji, ADR 0018), `notatki` (karty encji, ADR 0021),
+ * `przeciwnicy` (nazwy na kartach, ADR 0019) albo `wskazowki` (ADR 0016).
  */
 export function rodzajArchiwum(sciezka) {
   if (czyArchiwumWskazowek(sciezka)) return 'wskazowki';
   if (czyArchiwumAkt(sciezka)) return 'akta';
   if (czyArchiwumPiosenki(sciezka)) return 'piosenka';
   if (czyArchiwumPrzeciwnikow(sciezka)) return 'przeciwnicy';
+  if (czyArchiwumNotatek(sciezka)) return 'notatki';
   return 'fabula';
 }
 
@@ -652,6 +665,9 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   }
   if (czyArchiwumPiosenki(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum piosenki "${strona.zapis}" — tekst utworu trafia na karty encji (ADR 0018)`];
+  }
+  if (czyArchiwumNotatek(strona.zapis)) {
+    return [`${gdzie}: scena nie może opierać się na archiwum notatek "${strona.zapis}" — Notatki Dantego trafiają na karty encji (ADR 0021)`];
   }
   if (czyArchiwumPrzeciwnikow(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum przeciwników "${strona.zapis}" — z zestawienia bierzemy tylko nazwy na karty (ADR 0019)`];
