@@ -68,6 +68,12 @@ Wynika z tego, że Ishmael sama „dołączyła”, podpisując kontrakt z firm�
 Na początku następnego etapu Ishmael ustępuje: „Rozumiem… Więc o to chodziło”. Wyjaśnienia Faust o autobusie i [[lustro|Lustrze]] najwyraźniej odpowiedziały na jej zarzut. [[vergilius|Vergilius]] obiecuje jej, że gdy autobus ruszy, dostanie „ważniejsze zadania niż robota dla ulicznych opryszków”. Odgaduje też, że „pali jej się, żeby dotrzeć do celu”, i każe jej być cierpliwą. Ishmael odpowiada jedynie: „…Tsk.” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
+## Prostak z gęby i z charakteru
+
+{{opracowanie
+Ishmael nie potrafi przemilczeć [[heathcliff|Heathcliffa]]. Wytyka mu, że to on jest „najgłośniejszy”, a na groźbę odpowiada: „Od razu widać poziom”. Ginie w rzezi, którą kończy [[ryoshu|Ryōshū]] ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszona, znów go prowokuje — „prostak z gęby i z charakteru” — i szykuje buzdygan do zamachu, gdy Vergilius ogłasza pierwszą zasadę autobusu ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

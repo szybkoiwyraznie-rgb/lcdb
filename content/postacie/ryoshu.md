@@ -18,6 +18,12 @@ utworzono: 2026-11-27
 Grzesznica, która przedstawia się trzema krótkimi kwestiami: imieniem, grą słów („Ryoszczerze miło”) i parsknięciem śmiechu. Dante nie wie, w którym momencie miał się zaśmiać. Nie było jej wśród siedmiorga, które w lesie stanęło do walki.
 }}
 
+## K.S.U.W.
+
+{{opracowanie
+Ryōshū mówi skrótami i rozwiązuje spory najkrótszą drogą. Na kłótnię Heathcliffa i Ishmael rzuca: „K.S.U.W. Kark skręcić - ucichną. Wieprze jedne”. Narracja liczy potem troje zabitych ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Po wskrzeszeniu pyta Heathcliffa z wyraźną przyjemnością: „Jak to jest, kiedy łeb ci odetną, a potem przyrośnie? Serce zabiło mocniej?” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

@@ -7,7 +7,8 @@ rodzaj_rozdzialu: prolog
 tytul_oboczny: Byłem pośrodku czarnego lasu
 czas_akcji: "984-01"
 numer: 1
-status: w-toku
+status: rozegrane
+nastepny: canto-i-nieprzynalezny
 epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci]
 dzielnice: [dystrykt-4, gniazda, zaulki]
 frakcje: [d-corp, zwierzeta-mistrzyni, limbus-company, szczury]

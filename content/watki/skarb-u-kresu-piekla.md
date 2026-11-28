@@ -5,11 +5,11 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik]
-rozdzialy: [prolog-selva-oscura]
-epizody: [prezentacja, mozliwosci]
-konteksty: [boska-komedia]
-pojecia: [aspekt]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
+epizody: [prezentacja, mozliwosci, brum-brum]
+konteksty: [boska-komedia, zlota-galaz]
+pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
 utworzono: 2026-11-27
 ---
@@ -31,4 +31,10 @@ Tak [[vergilius|Vergilius]] przedstawia cel wyprawy. Nie mówi, czym jest Piekł
 
 {{opracowanie
 Gdy w Etapie 0-4 Dante pyta, „dokąd właściwie jedziemy”, Vergilius wzdycha tylko, że „już mówił”, i autobus rusza, zanim padnie cokolwiek więcej ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Piosenka, która towarzyszy odjazdowi, zaczyna się od słów „Już odjeżdżamy, wrrum-wrrum. Kierunek — piekło” ([[mozliwosci|Możliwości]]).
+}}
+
+## Gałąź
+
+{{opracowanie
+Słowa otwierające Canto I nadają skarbowi kształt: „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem. Nie wiedząc, że to gałąź, która wyrosła w koszmarze” ([[canto-i-nieprzynalezny|Canto I: Nieprzynależny]]). W notatkach [[dante|Dante]] pisze, że zdobywanie [[zlote-galezie|Złotych Gałęzi]] to cel jego działu, LCB. Za przewodnikiem nosi łacińskie imię poety, u którego złota gałąź otwiera drogę do zaświatów ([[zlota-galaz|Złota gałąź]]).
 }}

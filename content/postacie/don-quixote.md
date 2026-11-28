@@ -25,6 +25,12 @@ Grzesznica, która mówi podniosłym, archaicznym językiem („Jam jest Don Qui
 Gdy [[ishmael|Ishmael]] nazywa walki „bezsensowną przemocą”, Don Quixote od razu protestuje: „Nie jest to bez sensu! Wszakże to zło, co nas napadło!”. Walka ze „złem” pasuje do roli Fikserki sprawiedliwości, w którą się wciela. Ishmael ucisza ją jednak, zanim zdąży powiedzieć więcej ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
+## Ojczyzna Zielonej Panny
+
+{{opracowanie
+Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], Don Quixote wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do czwórki, która „w tym miesiącu sprząta autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

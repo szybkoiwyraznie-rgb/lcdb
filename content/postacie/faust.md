@@ -10,7 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda, czego-laknie-mephistopheles]
 konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
-pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci]
+pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara]
 tagi: [kontrakt, gwiazda]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -85,6 +85,12 @@ To Faust objaśnia Grzesznikom i Dantemu, czym są możliwości z [[lustro|lustr
 
 {{opracowanie
 Faust nie jest bezstronną tłumaczką. Gdy Dante protestuje, że ma „bez szemrania słuchać typa, z którym nawet nie da się pogadać”, Faust najpierw milczy, a zapytana przez [[vergilius|Vergiliusa]] odpowiada: „Nic szczególnego”. Chwilę później znów wiernie przekazuje pytanie Dantego, dokąd jadą ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Wybiera więc, co Vergilius usłyszy.
+}}
+
+## Drzwi są wszędzie
+
+{{opracowanie
+To Faust uczy Dantego [[cofanie-zegara|cofania zegara]]. Przypomina mu, że zrobił to „już pierwszego dnia”, choć wtedy „zadziałał instynkt”, każe zamknąć oczy i mówi: „W istocie drzwi są wszędzie. Ale widzi je tylko pan. Albowiem na pańskim niebie gwiazdy jeszcze nie zgasły”. Znów wie o Dantem więcej, niż on sam ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]], [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 ## Akta Grzesznika

@@ -51,6 +51,12 @@ Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dan
 Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu tylko jedno słowo: „Przemiana, co…”. Nie komentuje tego dalej ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
+## Robaczy jegomość
+
+{{opracowanie
+Narracja przedstawia Gregora jako „Grzesznika z robaczą ręką”. Dante, zagadując go, wypala „Robaczy jegom… znaczy, jegomość”. Gregor nie obraża się, tylko poprawia: „Powtórzę: nazywam się Gregor. Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Gdy chwilę później pyta [[charon|Charon]], dokąd jadą, dostaje własne zdanie z powrotem („…a nie robaczy jegomość”) i kwituje porażkę przysłowiem: „wyszedłem na tym jak Zabłocki na mydle” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa
@@ -73,4 +79,8 @@ Według akt pod wpływem silnych emocji albo nagłej zmiany otoczenia część j
 
 {{model
 Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915).
+}}
+
+{{model
+„Robacza ręka”, która rzuca się w oczy bardziej niż zarost, zbliża Gregora do jego imiennika. Gregor Samsa budzi się w *Przemianie* przemieniony w robaka.
 }}

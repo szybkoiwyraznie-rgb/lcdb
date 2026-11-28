@@ -49,6 +49,12 @@ Na prezentacji przeprasza za „wcześniejszy nietakt”, zapewnia, że „od pi
 Outis pierwsza nazywa nakładanie [[tozsamosci|Tożsamości]] „metamorfozą”, a [[faust|Faust]] się z nią zgadza. Pytana przez [[rodion|Rodion]], skąd zna „takie mądre słówka”, odpowiada: „Zasłyszałam. W poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi”. To pierwsza wzmianka o jej przeszłości z jej własnych ust — akta zakazują w nią wglądu ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
+## Pani adiutant
+
+{{opracowanie
+Gdy [[vergilius|Vergilius]] grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Skoro Kierownik „pokręcił głową”, wyraził się dla niej „dostatecznie jasno”. Vergilius nazywa ją „panią adiutant” i zapowiada, że i jej trzeba się będzie „wyrazić dostatecznie jasno”. Dante ją powstrzymuje, a Outis ustępuje: „…Skoro taka wola Kierownika”, choć wygląda, „jakby chciała coś dodać” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

@@ -5,7 +5,7 @@ tytul: Mephistopheles
 rodzaj: autobus
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, charon, vergilius, sinclair, don-quixote, hong-lu, ryoshu, meursault]
 watki: [kim-sa-przybysze-z-autobusu, skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [lustro, tozsamosci]
+pojecia: [lustro, tozsamosci, cofanie-zegara]
 tagi: [autobus]
 frakcja: limbus-company
 konteksty: [faust-goethego, boska-komedia]
@@ -63,4 +63,10 @@ Po walce [[charon|Charon]] mówi, że „Mefi by się przebił, gdyby po prostu 
 
 {{model
 Mefistofeles to diabeł z [[faust-goethego|Fausta Goethego]], z którym doktor Faust zawiera pakt. Tu to Faust zbudowała Mephistophelesa, a Vergilius — imiennik przewodnika Dantego — mówi o nim jak o łodzi Charona z [[boska-komedia|Boskiej komedii]].
+}}
+
+## Zasady autobusu
+
+{{opracowanie
+W Etapie 1-1 autobus przejeżdża przez „przeszkodę”, po której Charon musi zmyć z szyby „grudy”. W środku dochodzi do pierwszej rzezi między pasażerami. [[vergilius|Vergilius]] ogłasza wtedy pierwszą zasadę: „W autobusie nie słychać szczęku broni” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]], [[zasada-pierwsza|Zasada pierwsza]]).
 }}

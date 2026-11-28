@@ -7,7 +7,7 @@ pseudonim: [Mężczyzna o Czerwonych Oczach, Szkarłatne Spojrzenie, Werg]
 pierwsze_wystapienie: czas-ktory-da-sie-cofnac
 miejsca: [ciemny-las, mephistopheles]
 watki: [kim-jest-vergilius, kto-poslal-zwierzeta, skarb-u-kresu-piekla]
-pojecia: [kontrakt-z-dantem, aspekt]
+pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara, zlote-galezie]
 tagi: [czas, las]
 przydzial: Przedstawia Dantemu zakres obowiązków Kierownika i prowadzi wyprawę przez Piekło
 frakcje: [szczury]
@@ -72,6 +72,22 @@ Vergilius sam nazywa siebie „przewodnikiem” i wyznacza granicę między sob�
 
 {{opracowanie
 Przed walką kończy zdanie [[faust|Faust]] i obiecuje [[ishmael|Ishmael]] „ważniejsze zadania niż robota dla ulicznych opryszków”, gdy autobus ruszy w drogę. Na pytanie [[rodion|Rodion]], czy po zapożyczeniu Tożsamości „ja to już nie będę ja”, milczy. Ucina rozmowę słowami: „Najpierw torujemy drogę” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Zasada pierwsza
+
+{{dostawa
+:::zapis
+**Vergilius:** Zasada pierwsza.
+**Vergilius:** W autobusie nie słychać szczęku broni.
+**Vergilius:** Jeśli od tej chwili ta zasada zostanie złamana,
+**Vergilius:** będziecie mnie błagać, żebym was zabił.
+**Vergilius:** A mnie na to stać. Wiecie o tym, prawda?
+:::
+}}
+
+{{opracowanie
+Vergilius traktuje pierwszą rzeź w autobusie jak dziecięcy wybryk: „Wystarczy na chwilę odwrócić wzrok, a już narozrabiają”. Winnym wyznacza sprzątanie autobusu. Zdziwienie Dantego, który nie wie, czym jest [[cofanie-zegara|cofanie zegara]], odnotowuje: „A więc tak u pana wygląda zdziwiona mina. Zapamiętam” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu i grozi, że złamanie jej skończy się błaganiem o śmierć. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. Nazywa [[outis|Outis]] „panią adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
 ## Imię

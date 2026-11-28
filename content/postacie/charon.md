@@ -35,6 +35,12 @@ Na wezwanie [[vergilius|Vergiliusa]] rusza z typowym dla siebie dźwiękonaślad
 Po walce mówi Vergiliusowi, że „Mefi by się przebił, gdyby po prostu jechał”. Rusza z okrzykiem „Jupi”, a o swoim samopoczuciu melduje w trzeciej osobie: „Ogromna. Radość. Zaraz odlecę, melduje Charon” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 
+## Brum-brum
+
+{{opracowanie
+W Etapie 1-1 Charon pyta o pozwolenie, zanim przejedzie przez „przeszkodę z przodu” („Brum-brum, można?”), a potem wzywa „drogi płyn do szyb”, bo „Werg mówił, że się bardzo szarpnął”. Werg jest też źródłem celu podróży: „Grzesznicy jadą do Dystryktu 4”. Na pytanie Gregora odpowiada mu jego własnym zdaniem: „Tak jak na ciebie mówią Gregor, a nie robaczy jegomość” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
 ## Imię
 
 {{model

@@ -5,9 +5,9 @@ tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik]
-rozdzialy: [prolog-selva-oscura]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [kontrakt-z-dantem]
 tagi: [czas]
@@ -45,4 +45,10 @@ Nowe pytania dotyczą jego pozycji. Nie należy do Grzeszników — nie słyszy 
 
 {{opracowanie
 W Etapie 0-4 Vergilius sam określa swoją pozycję. Jest „przewodnikiem”: decyduje, „dokąd jedziemy i jak torujemy drogę”, a Dante ma tylko „kierować” Grzesznikami ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Nadal nie mówi, w czyim imieniu prowadzi wyprawę. Znamienne jest też jego milczenie, gdy [[rodion|Rodion]] pyta, czy po zapożyczeniu Tożsamości „ja to już nie będę ja” — odpowiada za niego Faust ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Póki jeszcze proszę
+
+{{opracowanie
+W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, którzy zabijają się bez wahania, bo i tak ożyją, zamierają pod jego „czerwonym spojrzeniem, zimnym jak lód”. Wierzą mu, gdy mówi, że jest w stanie sprawić, by „błagali go, żeby ich zabił”. Uprzejmość wobec Dantego też ma granicę: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę” ([[zasada-pierwsza|Zasada pierwsza]]). Nadal nie wiadomo, skąd bierze się jego władza.
 }}

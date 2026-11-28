@@ -1,0 +1,36 @@
+---
+typ: pojecie
+slug: cofanie-zegara
+tytul: Cofanie zegara
+rodzaj: zjawisko
+postacie: [dante, faust, vergilius, heathcliff, sinclair]
+miejsca: [mephistopheles]
+watki: [gdzie-jest-gwiazda]
+tagi: [zegar, bol, czas]
+utworzono: 2026-11-28
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Faust:** W istocie drzwi są wszędzie.
+**Faust:** Ale widzi je tylko pan. Albowiem na pańskim niebie gwiazdy jeszcze nie zgasły.
+:::
+}}
+
+{{opracowanie
+Tak Grzesznicy i [[vergilius|Vergilius]] nazywają to, co robi [[dante|Dante]], gdy przywraca poległym życie. Pierwszy raz zrobił to w [[ciemny-las|ciemnym lesie]], „instynktem”, płacąc bólem, „jakby serce pękało na wiele odłamków” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). [[faust|Faust]] potwierdziła potem: „Ożywamy, ponieważ pan »cofnął zegar«” ([[zakres-obowiazkow|Zakres obowiązków]]).
+}}
+
+## Drzwi
+
+{{opracowanie
+W Etapie 1-1 Dante pierwszy raz cofa zegar świadomie, prowadzony przez Faust. Zamyka oczy i widzi ogromne drzwi, zza których dochodzą żar i „bezkresny lament”. Po drugiej stronie kryją się „tysiące, dziesiątki tysięcy krzyków”, a spośród nich Dante chwyta dłonie Grzeszników i wyciąga ich „z całych sił”. Po jego ręce pną się wtedy „dzieje grzechów”, a głos pyta: „Czyś gotów dzielić ból?” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Według Faust drzwi „są wszędzie”, ale widzi je tylko Dante, „albowiem na pańskim niebie gwiazdy jeszcze nie zgasły” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+}}
+
+## Cena
+
+{{opracowanie
+Ceną jest ból, „przy którym człowiek chciałby po prostu umrzeć”. Mięśnie i kości splatają się i skręcają, a Dante osuwa się w kałużę krwi, z której powstają skrzepy — tyle, ilu jest wskrzeszanych. Dante liczy, że „wskrzeszenie jednego powinno boleć mniej niż wskrzeszenie całej dwunastki”. Ból nie zależy więc tylko od samego aktu, ale też od liczby wskrzeszanych. Dla Grzeszników to „robota” Kierownika ([[heathcliff|Heathcliff]]): po śmierci się wstaje, choć, jak mówi Heathcliff, „nie znaczy, że nie boli”. Vergilius wymaga tego od Dantego, a gdy ten odmawia, przechodzi od prośby do groźby ([[zasada-pierwsza|Zasada pierwsza]]).
+}}

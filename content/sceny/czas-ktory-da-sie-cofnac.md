@@ -13,13 +13,21 @@ miejsca: [ciemny-las]
 frakcje: [zwierzeta-mistrzyni]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kto-poslal-zwierzeta, kim-jest-vergilius]
 konteksty: [boska-komedia]
-pojecia: [kontrakt-z-dantem, zegarowa-glowa]
+pojecia: [kontrakt-z-dantem, zegarowa-glowa, cofanie-zegara]
 sekcje_analizy:
   - "Przegrana na starcie → Po walce"
   - "Gwiazda zamiast asa → Nie mówiłam, że wygramy"
   - "Szkarłatne Spojrzenie → Mężczyzna o czerwonych oczach"
   - "Ból cofniętego czasu → Czas, który da się cofnąć"
 tagi: [czas, pamiec, gwiazda, las]
+interpretacje:
+  - data: "2026-11-28 20:00"
+    fragment: Analiza
+    zmiana: W Etapie 1-1 Vergilius i Faust nazywają wskrzeszanie „cofaniem zegara”, a Dante robi to świadomie, płacąc bólem — hipoteza potwierdzona.
+    pewnosc_poprzedniego: 75
+    pewnosc: 95
+    poprzednio: |
+      Zestawienie jest bardzo bliskie. Faust mówiła wcześniej, że to, czy serca przybyszów „będą bić, czy staną, zależy od godziny”, którą Dante wskaże. Nieznajomy mówi o „czasie, który da się cofnąć”. Dante ma zegar zamiast głowy. A ciała poległych „odzyskują dawny kształt” dokładnie w chwili, gdy jego ciało rozrywa ból. Najprostsze odczytanie: Dante cofa czas ciał przybyszów, płacąc za to własnym cierpieniem — stąd „odtąd będzie piekielnie bolało”. Opowieść nie mówi jednak wprost, kto w tej chwili cofa czas ani czy dzieje się to z woli Dantego.
 utworzono: 2026-11-27
 ---
 
@@ -125,8 +133,8 @@ Te kilka kwestii poszerza obraz [[kto-poslal-zwierzeta|zleceniodawców]]. Nad tr
 Dante, widząc poległych, pyta nieznajomego, czy jest „z tą bandą”. Ten jednak zwraca się do niego po imieniu — „Na nic nie jest za późno, Dante” — i mówi, że potrzebny jest tylko „czas, który da się cofnąć”. Zaraz potem spada na Dantego ból, jakby serce pękało „na wiele odłamków”, a po nim kolejne narządy. Ostatnie, co Dante widzi przed utratą przytomności, to „ludzie, których ciała przedziwnie odzyskiwały dawny kształt”. Ostatnie, co słyszy, to zapowiedź: „Odtąd będzie piekielnie bolało, Dante”.
 }}
 
-{{model pewnosc=75 pytanie="Czy to ból Dantego przywraca do życia przybyszów, którzy polegli w walce?"
-Zestawienie jest bardzo bliskie. Faust mówiła wcześniej, że to, czy serca przybyszów „będą bić, czy staną, zależy od godziny”, którą Dante wskaże. Nieznajomy mówi o „czasie, który da się cofnąć”. Dante ma zegar zamiast głowy. A ciała poległych „odzyskują dawny kształt” dokładnie w chwili, gdy jego ciało rozrywa ból. Najprostsze odczytanie: Dante cofa czas ciał przybyszów, płacąc za to własnym cierpieniem — stąd „odtąd będzie piekielnie bolało”. Opowieść nie mówi jednak wprost, kto w tej chwili cofa czas ani czy dzieje się to z woli Dantego.
+{{model pewnosc=95 pytanie="Czy to ból Dantego przywraca do życia przybyszów, którzy polegli w walce?"
+Zestawienie jest bardzo bliskie. Faust mówiła wcześniej, że to, czy serca przybyszów „będą bić, czy staną, zależy od godziny”, którą Dante wskaże. Nieznajomy mówi o „czasie, który da się cofnąć”. Dante ma zegar zamiast głowy. A ciała poległych „odzyskują dawny kształt” dokładnie w chwili, gdy jego ciało rozrywa ból. W Etapie 1-1 nie ma już wątpliwości. Vergilius prosi: „Dante, proszę cofnąć zegar”, a Faust przypomina, że Dante zrobił to „już pierwszego dnia”, choć wtedy „zadziałał instynkt”. Dante wyciąga Grzeszników zza drzwi, płacąc bólem, przy którym „człowiek chciałby po prostu umrzeć” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Dla Heathcliffa wskrzeszanie to po prostu „robota” Kierownika ([[cofanie-zegara|Cofanie zegara]]). Otwarte pozostaje tylko, dlaczego potrafi to właśnie Dante.
 }}
 
 ## Nawiązania literackie i kulturowe

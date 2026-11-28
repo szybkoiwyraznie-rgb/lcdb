@@ -52,6 +52,12 @@ Na prezentacji każe mówić do siebie „Rodia” i liczy, że Dante, dawna „
 Gdy [[faust|Faust]] wspomina, że po wydobyciu możliwości z lustrzanych światów pamięć „mogła zostać nieco nadpisana”, Rodion pierwsza zauważa, że „to brzmi trochę niebezpiecznie”. Obawę ubiera w żart: „Jeszcze się okaże, że ja to już nie będę ja? Ha, ha”. Faust odpowiada jej, że Grzesznicy „nie są statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rodion dokucza potem [[outis|Outis]] za „mądre słówka” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
+## Krew na ciuchach
+
+{{opracowanie
+Gdy obok niej trwa rzeź, Rodion martwi się tylko o ubranie: „Krew mi chlapnęła na ciuchy”. Prosi Vergiliusa, by sprzątającym dopisał „pranie moich ciuchów”, bo „krew schodzi gorzej niż wino”, a ubrania „były takie drogie” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). W notatkach Dante nazywa ją zdrobniale „Rodią”, która „ma chyba sporo zastrzeżeń do jedzenia” ([[limbus-company|Limbus Company]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

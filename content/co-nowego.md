@@ -1,3 +1,9 @@
+## 2026-11-28 — Canto I: Nieprzynależny
+
+Zaczyna się pierwsze Canto. „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem” — tak Dante otwiera rozdział [[canto-i-nieprzynalezny|Nieprzynależny]]. Autobus jedzie do [[dystrykt-4|Dystryktu 4]]. W scenie [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]] kłótnia Grzeszników kończy się trzema trupami, a [[faust|Faust]] uczy Dantego [[cofanie-zegara|cofać zegar]]: drzwi są wszędzie, ale widzi je tylko on. W scenie [[zasada-pierwsza|Zasada pierwsza]] Heathcliff zabija Sinclaira, a [[vergilius|Vergilius]] jednym spojrzeniem ucisza autobus i pokazuje, że jego uprzejmość ma granice. Dante zgadza się na ból, by bronić [[outis|Outis]].
+
+Dante zaczyna też prowadzić notatki — spis wszystkiego, czego nie pamięta. Pierwsze hasła trafiły na karty [[miasto|Miasta]], [[limbus-company|Limbus Company]] i [[gniazda|Gniazd]]. Z nich wiadomo, że jego dział, LCB, ma zdobywać [[zlote-galezie|Złote Gałęzie]] — a to imię prowadzi wprost do [[zlota-galaz|złotej gałęzi]] z *Eneidy* Wergiliusza. Hipoteza, że to ból Dantego przywraca poległym życie, została potwierdzona (75 → 95).
+
 ## 2026-11-28 — Chuligani z Zaułków
 
 Wiadomo już, z kim Grzesznicy walczyli po wyjściu z autobusu. We wszystkich trzech starciach — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje przeciw nim ta sama piątka: „Chuligan Liczący Liczby”, dwóch Ostrych i dwóch Wygłodniałych. Ich ciosy noszą nazwy „Nieudolna Rąbanka” i „Słabiutkie Uderzenie”, co pasuje do słów Vergiliusa o ćwiczeniu dowodzenia. Na karcie [[szczury|Szczurów]] jest ich pełny spis i przypuszczenie, że to wciąż ta sama banda z Zaułków.
