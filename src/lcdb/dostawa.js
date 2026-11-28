@@ -13,7 +13,9 @@
 import { slugify } from './links.js';
 
 /** Granica sekcji: nagłówek pierwszego stopnia albo nagłówek piosenki. */
-const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:)/;
+// Granica bloku: nagłówek `# …`, `## Piosenka: …` albo znacznik `--- NAZWA ---` (np. `--- TUTORIAL ---`).
+const ZNACZNIK_RE = /^---\s*(\p{L}[^-]*?)\s*---\s*$/u;
+const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|---\s*\p{L}[^-]*?\s*---\s*$)/u;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
@@ -37,7 +39,7 @@ export function rozpoznajRodzajSekcji(tekst) {
   const wiersze = String(tekst ?? '').split('\n');
   const naglowek = wiersze.find((w) => w.trim() !== '') ?? '';
   if (/^##\s+Piosenka:/.test(naglowek)) return 'piosenka';
-  if (/^#\s/.test(naglowek)) {
+  if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';

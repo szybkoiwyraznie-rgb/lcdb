@@ -400,3 +400,18 @@ test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówk
   assert.ok(scena.some((x) => /archiwum notatek/.test(x)));
   assert.deepEqual(niepokryteWierszeKart('rozgrywka/zapisy/x-notatki.md', sekcje[1].tekst, ['Nie wiem nawet, od czego zacząć.']), []);
 });
+
+test('znacznik „--- TUTORIAL ---” jest granicą bloku, a blok za nim to wskazówki (ADR 0020)', () => {
+  const dostawa = [
+    '### Etap 1-2 · Pora tańca', '', '*— Przed walką —*', '', '**Vergilius:** Dobrze, wszyscy wysiadać.', '',
+    '--- TUTORIAL ---', '', '### Etap 1-2 · Pora tańca', '', 'Naciśnij przycisk rozpoczęcia walki.', '',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do, s.etapy]), [
+    ['fabula', 1, 5, ['1-2']],
+    ['wskazowki', 7, 11, ['1-2']],
+  ]);
+  // Zwykła linia z kresek i frontmatter nie dzielą bloku.
+  assert.equal(rozdzielDostawe('**A:** raz\n---\n-------\n**B:** dwa\n').length, 1);
+  assert.equal(rozpoznajRodzajSekcji('--- Teksty z misji ---\nKliknij.'), 'wskazowki');
+});
