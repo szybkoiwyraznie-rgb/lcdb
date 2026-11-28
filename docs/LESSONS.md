@@ -56,8 +56,12 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada:** Osobne archiwum `…-piosenka.md`, cały tekst w jednym `:::zapis` na karcie epizodu, a w opracowaniu tylko zestawienia z rozegranymi scenami (ADR 0018). Wiersz metadanych `*(plik `…`)*` zostaje w archiwum, ale nie trafia na kartę — brama pokrycia go pomija.
 
 ### 1.10. Zestawienie przeciwników: nazwy tak, liczby nigdy
-- **Pułapka:** Dodatek do misji (`LC_dodatek_*.txt`) to w dziewięciu dziesiątych tabele: punkty zdrowia, szybkość, moce, monety, odporności. Kusi, by przepisać je na kartę („wytrzymały, ale wolny”) albo zacytować tabelę w `:::zapis`. Drugi błąd: pominąć cały dodatek jako mechanikę i zgubić jedyne źródło imion przeciwników. Trzeci: odmienić nazwy („walczy Nieudolną Rąbanką”) — wtedy brama nazw ich nie znajdzie.
+- **Pułapka:** Zestawienie przeciwników („deploymenty misji”) to w dziewięciu dziesiątych tabele: punkty zdrowia, szybkość, moce, monety, odporności. Kusi, by przepisać je na kartę („wytrzymały, ale wolny”) albo zacytować tabelę w `:::zapis`. Drugi błąd: pominąć cały dodatek jako mechanikę i zgubić jedyne źródło imion przeciwników. Trzeci: odmienić nazwy („walczy Nieudolną Rąbanką”) — wtedy brama nazw ich nie znajdzie.
 - **Zasada:** Archiwum `…-przeciwnicy.md`. Na kartach tylko kto, ilu, w którym etapie i jak nazywają się jego ciosy. Każda nazwa raz w mianowniku, w cudzysłowie („jego cios to „Nieudolna Rąbanka”, czyli cięcie”). Przynależność do grupy zapisujemy jako `{{model}}`, a grzechu przypisanego umiejętności nie przenosimy, bo to koszt w walce (ADR 0019).
+
+### 1.11. Nazwa pliku dostawy nic nie mówi
+- **Pułapka:** Dzielić dostawę na archiwa według nazwy pliku („`_wskazowki`”, „`dodatek`”) albo ręcznie, na oko. Właściciel nie nazywa plików w szczególny sposób: `LC_3_5.txt` może zawierać fabułę, tutorial, dwie piosenki, przeciwników i coś zupełnie nowego.
+- **Zasada:** `npm run dostawa -- /tmp/lc/<plik>`. Rodzaj każdej sekcji rozpoznaje się po treści. `nieznany` to sygnał do zatrzymania się i decyzji (nowe ADR), a nie do wrzucenia bloku do fabuły (ADR 0020).
 
 ---
 

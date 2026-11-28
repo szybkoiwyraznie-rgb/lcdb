@@ -20,6 +20,7 @@ Skrócona ściąga techniczna dla sesji pracujących w repozytorium `lcdb`. Szer
 ```bash
 npm test                                           # Uruchamia równolegle wszystkie zestawy test/*.test.js
 npm run zapis                                      # Sprawdza dosłowność :::zapis i pokrycie rozgrywka/zapisy/
+npm run dostawa -- /tmp/lc/<plik> [--zapisz]          # Rozdziela dostawę mieszaną na archiwa według treści sekcji (ADR 0020)
 npm run build                                      # Buduje powłokę dist/index.html + dist/data/*.json
 npm run build:single -- --out dist/jeden-plik.html # Buduje jednoplikowe archiwum offline (tryb calosc)
 npm run serve                                      # Serwuje dist/ na http://0.0.0.0:3000 (skrót: npm start)

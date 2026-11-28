@@ -1,0 +1,31 @@
+# 0020. Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji
+
+Status: przyjęta (2026-11-28)
+
+## Kontekst
+
+ADR 0016 zakładał, że wskazówki do walki przychodzą „osobnym plikiem (np. `LC_0_1_wskazowki.txt`) albo po znaczniku `*— Wskazówki —*`”. ADR 0019 opisywał zestawienia przeciwników jako plik `LC_dodatek_<zakres>.txt`. Właściciel wyjaśnił jednak (2026-11-28), że nie będzie nadawał plikom szczególnych nazw. Dostawa to zwykle jeden plik na misję, np. `LC_3_5.txt`, a w nim różne sekcje: fabuła, tutoriale, piosenki, przeciwnicy i inne.
+
+Dotychczasowe dostawy (LC_0_3, LC_0_4, dodatek 0-2–0-4) mają powtarzalną budowę. Fabuła idzie na początku (`### Etap N · Tytuł`, czasem pod nagłówkiem `# Limbus Company — <rozdział>`). Po niej następują bloki z nagłówkiem pierwszego stopnia `# Limbus Company — <rodzaj>` („Teksty z misji (tutorial bojowy)”, „Akta Grzeszników (…)”, „Prolog — deploymenty misji”) albo nagłówkiem `## Piosenka: <tytuł>` z wierszem metadanych `*(plik `BgmLyrics/…`)*`. Ręczny podział tych dostaw dał archiwa 006–011.
+
+## Decyzja
+
+1. **Nazwa pliku dostawy nic nie znaczy.** Rodzaj materiału rozpoznajemy po treści sekcji, nigdy po nazwie pliku. Nazwy z ADR 0016 p. 1 i z kontekstu ADR 0019 to tylko przykłady historyczne.
+2. **Granice sekcji:** każdy nagłówek pierwszego stopnia (`# …`) i każdy nagłówek `## Piosenka: …` zaczyna nową sekcję. Wszystko przed pierwszą granicą to pierwsza sekcja.
+3. **Rozpoznanie rodzaju** (`rozpoznajRodzajSekcji` w `src/lcdb/dostawa.js`), w tej kolejności:
+   - `## Piosenka: …` → `piosenka` (ADR 0018);
+   - nagłówek `# …` ze słowami „tutorial”, „Teksty z misji” albo „wskazówki” → `wskazowki` (ADR 0016);
+   - nagłówek ze słowem „deployment” albo „przeciwnicy”, albo w treści nagłówki `##### Umiejętność:` → `przeciwnicy` (ADR 0019);
+   - nagłówek ze słowem „Akta” → `akta` (ADR 0017);
+   - w treści kwestie `**Postać:**` albo znaczniki `*— Przed walką —*` / `*— Po walce —*` → `fabula`;
+   - wszystko inne → `nieznany`.
+4. **Sekcja nieznana zatrzymuje zapis.** Nie zgadujemy. Nowy rodzaj materiału, np. osiągnięcia, opisy przedmiotów czy logi, wymaga decyzji i nowego ADR, tak jak piosenka (0018) i przeciwnicy (0019). Dopiero potem dopisujemy regułę do `rozpoznajRodzajSekcji`.
+5. **Narzędzie:** `npm run dostawa -- /tmp/lc/<plik>` wypisuje plan. Pokazuje sekcje z numerami wierszy, rodzaj, etapy i proponowaną nazwę archiwum `RRRR-MM-DD-NNN-<slug>[-<rodzaj>].md` z kolejnym numerem. Sekcje, które już leżą w archiwum, oznacza jako „już zarchiwizowane”. Opcja `--zapisz` zapisuje archiwa i nigdy nie nadpisuje istniejących. Opcja `--rozdzial <slug>` jest potrzebna, gdy misja otwiera nowy rozdział. Domyślnie narzędzie bierze rozdział ostatniej rozegranej sceny.
+6. **Dosłowność:** sekcja trafia do archiwum bez zmian. Usuwamy tylko znaki `\r`, BOM oraz puste wiersze na początku i końcu. Test silnika skleja istniejące archiwa 004, 008–011 w jedną dostawę z końcami linii Windows i sprawdza, czy podział oddaje je dosłownie i z właściwymi nazwami.
+7. **Granica fabuły bez zmian:** dostawa może obejmować tylko rozegrany zakres (AGENTS.md, ADR 0008). Plan pokazuje etapy każdej sekcji, a build zatrzymuje zestawienie przeciwników z etapem bez rozegranej sceny (ADR 0019 p. 5).
+
+## Konsekwencje
+
+- Właściciel wysyła dostawy pod dowolną nazwą. Sesja zaczyna od `npm run dostawa`, zamiast dzielić plik ręcznie.
+- Rodzaje archiwów i ich zasady (ADR 0016–0019) pozostają bez zmian. Zmienia się tylko sposób rozpoznania, skąd pochodzi materiał.
+- Każdy nowy rodzaj sekcji jest widoczny od razu (`nieznany`, kod wyjścia 2), a nie ląduje po cichu w fabule.

@@ -17,6 +17,9 @@ import {
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
+import { rozdzielDostawe, rozpoznajRodzajSekcji, proponowanaNazwaArchiwum } from '../src/lcdb/dostawa.js';
+import { rodzajArchiwum as rodzajPoNazwie } from '../src/lcdb/registry.js';
+import fs from 'node:fs';
 import { generatorIdBoksow, spisBoksowHtml } from '../src/lcdb/spis-boksow.js';
 import { czyPoprawnaData, czyPoprawnaDataCzas } from '../src/lcdb/czas.js';
 
@@ -346,4 +349,33 @@ test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któreg
   // Karta bez cytatów i sceny (sprawdzane osobno, ADR 0009) nie podlegają tej bramie.
   assert.deepEqual(sprawdzWiernoscCytatow(karta('Zwykły akapit.'), archiwa), []);
   assert.deepEqual(sprawdzWiernoscCytatow({ typ: 'scena', slug: 's', body: ':::zapis\nCoś innego.\n:::' }, archiwa), []);
+});
+
+test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa wracają dosłownie', () => {
+  const z = (n) => fs.readFileSync(new URL(`../rozgrywka/zapisy/${n}`, import.meta.url), 'utf8');
+  const archiwa = [
+    '2026-11-28-008-prolog-selva-oscura-etap-0-4.md',
+    '2026-11-28-009-prolog-selva-oscura-etap-0-4-wskazowki.md',
+    '2026-11-28-010-pv-piosenka.md',
+    '2026-11-28-011-prolog-selva-oscura-etapy-0-2-0-4-przeciwnicy.md',
+    '2026-11-27-004-grzesznicy-introdukcje-akta.md',
+  ];
+  // Jedna dostawa jak „LC_3_5.txt”: kolejne bloki sklejone, z końcami linii Windows.
+  const dostawa = archiwa.map(z).join('\n\n').replace(/\n/g, '\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'wskazowki', 'piosenka', 'przeciwnicy', 'akta']);
+  sekcje.forEach((s, i) => assert.equal(s.tekst.trimEnd(), z(archiwa[i]).trimEnd()));
+  assert.deepEqual(sekcje[3].etapy, ['0-2', '0-3', '0-4']);
+
+  // Proponowane nazwy są tymi, które silnik rozpoznaje jako właściwy rodzaj.
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-11-28', numer: 8 + i, rozdzial: 'prolog-selva-oscura' }));
+  assert.deepEqual(nazwy.slice(0, 3), archiwa.slice(0, 3));
+  assert.equal(nazwy[4], '2026-11-28-012-grzesznikow-introdukcje-akta.md');
+  nazwy.forEach((n, i) => assert.equal(rodzajPoNazwie(n), sekcje[i].rodzaj));
+
+  // Fabuła z nagłówkiem pierwszego stopnia (jak Etap 0-1) to wciąż fabuła.
+  assert.equal(rozpoznajRodzajSekcji(z('2026-11-27-001-prolog-selva-oscura-etap-0-1.md')), 'fabula');
+  // Blok, którego nie umiemy nazwać, nie jest zgadywany.
+  assert.equal(rozpoznajRodzajSekcji('# Limbus Company — Coś nowego\n\nTekst bez kwestii.'), 'nieznany');
+  assert.deepEqual(rozdzielDostawe('\n\n').length, 0);
 });

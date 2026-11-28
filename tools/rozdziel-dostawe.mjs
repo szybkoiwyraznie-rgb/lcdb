@@ -1,0 +1,96 @@
+#!/usr/bin/env node
+/**
+ * Rozdział dostawy mieszanej na archiwa `rozgrywka/zapisy/` (ADR 0020).
+ *
+ * Uruchomienie:
+ *   npm run dostawa -- /tmp/lc/LC_3_5.txt                 # plan: sekcje, rodzaje, proponowane nazwy
+ *   npm run dostawa -- /tmp/lc/LC_3_5.txt --zapisz        # zapis archiwów (nigdy nie nadpisuje)
+ * Opcje:
+ *   --rozdzial <slug>   rozdział do nazw archiwów (domyślnie: rozdział ostatniej rozegranej sceny)
+ *   --data RRRR-MM-DD   data w nazwach (domyślnie: dziś, UTC)
+ *
+ * Nazwa pliku dostawy nie ma znaczenia — rodzaj każdej sekcji rozpoznaje się po treści.
+ * Sekcja nierozpoznana zatrzymuje zapis: nowy rodzaj materiału wymaga decyzji (nowe ADR).
+ */
+
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { rozdzielDostawe, proponowanaNazwaArchiwum } from '../src/lcdb/dostawa.js';
+import { wczytajStrony, wczytajZapisy, wczytajPostep } from './content-loader.mjs';
+
+const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const ZAPISY = path.join(ROOT, 'rozgrywka', 'zapisy');
+
+const argumenty = process.argv.slice(2);
+const opcja = (nazwa) => {
+  const i = argumenty.indexOf(nazwa);
+  return i >= 0 ? argumenty[i + 1] : undefined;
+};
+const zapisz = argumenty.includes('--zapisz');
+const plik = argumenty.find((a, i) => !a.startsWith('--') && !['--rozdzial', '--data'].includes(argumenty[i - 1]));
+
+if (!plik || !fs.existsSync(plik)) {
+  console.error('Użycie: npm run dostawa -- <plik dostawy> [--rozdzial <slug>] [--data RRRR-MM-DD] [--zapisz]');
+  process.exit(1);
+}
+
+function domyslnyRozdzial() {
+  const postep = wczytajPostep({ root: ROOT });
+  const strony = wczytajStrony({ root: ROOT });
+  const scena = strony.find((s) => s.typ === 'scena' && s.slug === postep?.ostatnia_scena);
+  const epizod = strony.find((s) => s.typ === 'epizod' && s.slug === scena?.epizod);
+  return epizod?.rozdzial ?? 'rozdzial';
+}
+
+const rozdzial = opcja('--rozdzial') ?? domyslnyRozdzial();
+const data = opcja('--data') ?? new Date().toISOString().slice(0, 10);
+const istniejace = wczytajZapisy({ root: ROOT });
+const nastepnyNumer = 1 + Math.max(0, ...[...istniejace.keys()]
+  .map((k) => Number(path.basename(k).match(/^\d{4}-\d{2}-\d{2}-(\d{3})-/)?.[1] ?? 0)));
+
+const sekcje = rozdzielDostawe(fs.readFileSync(plik, 'utf8'));
+console.log(`Dostawa ${path.basename(plik)}: ${sekcje.length} sekcj(e/i), rozdział „${rozdzial}”, data ${data}\n`);
+
+let numer = nastepnyNumer;
+let nieznanych = 0;
+const doZapisu = [];
+for (const s of sekcje) {
+  const juz = [...istniejace].find(([, t]) => t.trimEnd() === s.tekst.trimEnd());
+  const etapy = s.etapy.length > 0 ? ` · etapy ${s.etapy.join(', ')}` : '';
+  console.log(`[${s.rodzaj}] wiersze ${s.od}–${s.do}${etapy}`);
+  console.log(`   ${s.naglowek.slice(0, 100)}`);
+  if (s.rodzaj === 'nieznany') {
+    nieznanych += 1;
+    console.log('   ✗ nierozpoznany rodzaj — zatrzymaj się i zdecyduj (nowy rodzaj = nowe ADR, ADR 0020)\n');
+    continue;
+  }
+  if (juz) {
+    console.log(`   = już zarchiwizowane jako ${juz[0]} — pomijam\n`);
+    continue;
+  }
+  const nazwa = proponowanaNazwaArchiwum(s, { data, numer, rozdzial });
+  numer += 1;
+  doZapisu.push({ nazwa, tekst: s.tekst });
+  console.log(`   → rozgrywka/zapisy/${nazwa}\n`);
+}
+
+if (nieznanych > 0) {
+  console.log(`✗ ${nieznanych} sekcj(a/e) bez rozpoznanego rodzaju — nic nie zapisano.`);
+  process.exit(2);
+}
+if (!zapisz) {
+  console.log(doZapisu.length > 0 ? 'Plan gotowy. Zapis: dodaj --zapisz.' : 'Nic nowego do zapisania.');
+  process.exit(0);
+}
+for (const { nazwa, tekst } of doZapisu) {
+  const cel = path.join(ZAPISY, nazwa);
+  if (fs.existsSync(cel)) {
+    console.error(`✗ ${nazwa} już istnieje — archiwa są nietykalne, przerwano.`);
+    process.exit(1);
+  }
+}
+for (const { nazwa, tekst } of doZapisu) {
+  fs.writeFileSync(path.join(ZAPISY, nazwa), tekst);
+  console.log(`✓ zapisano rozgrywka/zapisy/${nazwa}`);
+}

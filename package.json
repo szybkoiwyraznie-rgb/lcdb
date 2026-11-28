@@ -10,7 +10,8 @@
     "build:single": "node tools/build.mjs --single",
     "serve": "node tools/serve.mjs",
     "start": "node tools/serve.mjs",
-    "zapis": "node tools/sprawdz-zapis.mjs"
+    "zapis": "node tools/sprawdz-zapis.mjs",
+    "dostawa": "node tools/rozdziel-dostawe.mjs"
   },
   "engines": {
     "node": ">=22"

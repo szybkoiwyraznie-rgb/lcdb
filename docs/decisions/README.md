@@ -25,7 +25,8 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0013](0013-notatki-logi-i-swiaty-lustrzane-to-lore.md) | Notatki Dantego, logi Anomalii, akta Grzeszników i Światy Lustrzane jako materiał opowieści bez rachunków walki | przyjęta (2026-11-25) |
 | [0014](0014-dziennik-i-jak-czytac-kronike.md) | Dziennik *Ostatnio opowiedziane* (`co-nowego.md`) oraz przewodnik *Jak czytać kronikę* | przyjęta (2026-11-25) |
 | [0015](0015-sesja-galaz-pr-i-podglad.md) | Rytuał sesji: jedna sesja = jedna gałąź = jeden PR, stały podgląd na żywo i audyt poprzednika | przyjęta (2026-11-25) |
-| [0016](0016-wskazowki-walki-jako-zrodlo-nazw.md) | Wskazówki towarzyszące walce: osobne archiwum, z którego bierzemy tylko nazwy i obrazy świata | przyjęta (2026-11-27) |
+| [0016](0016-wskazowki-walki-jako-zrodlo-nazw.md) | Wskazówki towarzyszące walce: osobne archiwum, z którego bierzemy tylko nazwy i obrazy świata | przyjęta (2026-11-27); p. 1 zastąpiony przez [0020](0020-dostawa-mieszana.md) |
 | [0017](0017-akta-grzesznikow-na-kartach-encji.md) | Akta Grzeszników: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-27) |
 | [0018](0018-piosenki-na-kartach-encji.md) | Teksty piosenek: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-28) |
 | [0019](0019-zestawienia-przeciwnikow.md) | Zestawienia przeciwników (dodatek do każdej misji): osobne archiwum, z którego na karty trafiają tylko nazwy | przyjęta (2026-11-28) |
+| [0020](0020-dostawa-mieszana.md) | Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji (`npm run dostawa`) | przyjęta (2026-11-28) |
