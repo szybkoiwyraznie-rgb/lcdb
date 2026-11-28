@@ -432,6 +432,8 @@ test('powtórzony nagłówek etapu otwiera nowy blok, a wskazówki bez nagłówk
   ]);
   // Różne etapy w jednym bloku (jak zestawienie 0-2–0-4) nie dzielą go.
   assert.equal(rozdzielDostawe('### Etap 0-2 · A\n##### Umiejętność: X\n### Etap 0-3 · B\n##### Umiejętność: Y\n').length, 1);
+  // Objaśnienie interfejsu bez poleceń (LC_1_4) to też wskazówki.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 1-4 · Enkefalina\n\nW prawym górnym rogu ekranu walki znajduje się przycisk regulujący ilość wyświetlanych informacji.'), 'wskazowki');
   // Narracja `> …` z poleceniem w treści to nie wskazówki.
   assert.equal(rozpoznajRodzajSekcji('### Etap 9-9 · X\n\n> Kliknij, powiedział ktoś w ciemności.'), 'nieznany');
 });

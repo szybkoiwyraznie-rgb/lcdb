@@ -18,7 +18,7 @@ Dotychczasowe dostawy (LC_0_3, LC_0_4, dodatek 0-2–0-4) mają powtarzalną bud
    - nagłówek ze słowem „deployment” albo „przeciwnicy”, albo w treści nagłówki `##### Umiejętność:` → `przeciwnicy` (ADR 0019);
    - nagłówek ze słowem „Akta” → `akta` (ADR 0017);
    - w treści kwestie `**Postać:**` albo znaczniki `*— Przed walką —*` / `*— Po walce —*` → `fabula`;
-   - bez kwestii i bez narracji `> …`, za to z poleceniami sterowania („naciśnij”, „kliknij”, „dotknij”, „dotknięcie”, „przeciągnij”) → `wskazowki` (blok wskazówek bez nagłówka, LC_1_3);
+   - bez kwestii i bez narracji `> …`, za to z poleceniami sterowania („naciśnij”, „kliknij”, „dotknij”, „dotknięcie”, „przeciągnij”) albo słownictwem interfejsu („przycisk…”, „ekran…”) → `wskazowki` (blok wskazówek bez nagłówka: LC_1_3, a w LC_1_4 objaśnienie ustawień ekranu walki bez żadnego polecenia);
    - wszystko inne → `nieznany`.
 4. **Sekcja nieznana zatrzymuje zapis.** Nie zgadujemy. Nowy rodzaj materiału, np. osiągnięcia, opisy przedmiotów czy logi, wymaga decyzji i nowego ADR, tak jak piosenka (0018) i przeciwnicy (0019). Dopiero potem dopisujemy regułę do `rozpoznajRodzajSekcji`.
 5. **Narzędzie:** `npm run dostawa -- /tmp/lc/<plik>` wypisuje plan. Pokazuje sekcje z numerami wierszy, rodzaj, etapy i proponowaną nazwę archiwum `RRRR-MM-DD-NNN-<slug>[-<rodzaj>].md` z kolejnym numerem. Sekcje, które już leżą w archiwum, oznacza jako „już zarchiwizowane”. Opcja `--zapisz` zapisuje archiwa i nigdy nie nadpisuje istniejących. Opcja `--rozdzial <slug>` jest potrzebna, gdy misja otwiera nowy rozdział. Domyślnie narzędzie bierze rozdział ostatniej rozegranej sceny.

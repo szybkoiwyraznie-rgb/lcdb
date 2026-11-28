@@ -18,7 +18,7 @@ const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|---\s*\p{L}[^-]*?\s*---\s*$)/u;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
-const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij)\s/u;
+const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij|[Pp]rzycisk\p{L}*|[Ee]kran\p{L}*)\s/u;
 
 /** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
 export const KONCOWKI_ARCHIWOW = {
@@ -47,7 +47,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   }
   if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
-  // Wskazówki bez nagłówka (LC_1_3): ani kwestii, ani narracji `> …`, za to polecenia sterowania.
+  // Wskazówki bez nagłówka (LC_1_3, LC_1_4): ani kwestii, ani narracji `> …`, za to polecenia sterowania
+  // albo słownictwo interfejsu („przycisk”, „ekran”).
   if (!wiersze.some((w) => /^>\s/.test(w)) && wiersze.some((w) => STEROWANIE_RE.test(w))) return 'wskazowki';
   return 'nieznany';
 }
