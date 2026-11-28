@@ -527,13 +527,89 @@ export function czyArchiwumPiosenki(sciezka) {
 }
 
 /**
+ * Archiwum przeciwników (ADR 0019): zestawienie przeciwników ze starć misji, przekazywane jako dodatek
+ * do każdej misji (`LC_dodatek_*.txt`). Rozpoznawane po nazwie `…-przeciwnicy.md`. To w większości
+ * parametry walki, które kronika pomija (ADR 0013 p. 3), więc archiwum nie jest podstawą sceny
+ * i nie podlega pokryciu wierszami. Bierzemy z niego tylko nazwy: kto stanął przeciw Grzesznikom,
+ * w którym etapie, ilu ich było i jak nazywają się ich ciosy.
+ */
+export const PRZECIWNICY_RE = /-przeciwnicy\.md$/;
+const ETAP_PRZECIWNIKOW_RE = /^###\s+Etap\s+(\S+)\s+·\s+(.+?)\s*$/;
+const PRZECIWNIK_RE = /^####\s+(.+?)\s*$/;
+const UMIEJETNOSC_RE = /^#####\s+Umiejętność:\s+(.+?)\s*$/;
+
+export function czyArchiwumPrzeciwnikow(sciezka) {
+  return PRZECIWNICY_RE.test(String(sciezka ?? ''));
+}
+
+/**
+ * Rozbiór archiwum przeciwników na etapy: `[{ numer, tytul, przeciwnicy: [{ nazwa, umiejetnosci }] }]`.
+ * Liczby (parametry, fale, moce) są pomijane z założenia — kronika ich nie używa.
+ */
+export function rozbierzPrzeciwnikow(tekst) {
+  const etapy = [];
+  let etap = null;
+  let przeciwnik = null;
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    const e = wiersz.match(ETAP_PRZECIWNIKOW_RE);
+    if (e) { etap = { numer: e[1], tytul: e[2], przeciwnicy: [] }; etapy.push(etap); przeciwnik = null; continue; }
+    const u = wiersz.match(UMIEJETNOSC_RE);
+    if (u) { if (przeciwnik && !przeciwnik.umiejetnosci.includes(u[1])) przeciwnik.umiejetnosci.push(u[1]); continue; }
+    const p = wiersz.match(PRZECIWNIK_RE);
+    if (p && etap) { przeciwnik = { nazwa: p[1], umiejetnosci: [] }; etap.przeciwnicy.push(przeciwnik); }
+  }
+  return etapy;
+}
+
+/** Wszystkie nazwy z archiwum przeciwników (przeciwnicy i ich umiejętności), bez powtórzeń. */
+export function nazwyPrzeciwnikow(tekst) {
+  const nazwy = new Set();
+  for (const etap of rozbierzPrzeciwnikow(tekst)) {
+    for (const p of etap.przeciwnicy) {
+      nazwy.add(p.nazwa);
+      for (const u of p.umiejetnosci) nazwy.add(u);
+    }
+  }
+  return [...nazwy];
+}
+
+/**
+ * Nazwy z archiwum przeciwników, które nie padają dosłownie (w mianowniku, z zachowaniem wielkości liter)
+ * w treści żadnej karty (ADR 0019). Pusta lista = każde imię świata z zestawienia trafiło do kroniki.
+ */
+export function brakujaceNazwyPrzeciwnikow(tekst, tresciKart = []) {
+  const tresci = [...tresciKart].map(normalizujTekst);
+  return nazwyPrzeciwnikow(tekst).filter((n) => !tresci.some((t) => t.includes(normalizujTekst(n))));
+}
+
+/**
+ * Granica fabuły dla archiwum przeciwników (ADR 0008, 0019): każdy etap z zestawienia musi mieć
+ * rozegraną scenę o numerze tego etapu (`numer_sceny` równy numerowi albo z literą, np. `0-4a`).
+ */
+export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = null) {
+  const etapy = rozbierzPrzeciwnikow(tekst);
+  if (etapy.length === 0) return [`${sciezka}: nie rozpoznano żadnego nagłówka „### Etap N · Tytuł” (ADR 0019)`];
+  const granica = sceny.find((s) => s.slug === postep?.ostatnia_scena);
+  const rozegrane = sceny.filter((s) => granica && typeof s.kolejnosc === 'number' && s.kolejnosc <= granica.kolejnosc);
+  const problemy = [];
+  for (const etap of etapy) {
+    const wzor = new RegExp(`^${etap.numer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
+    if (!rozegrane.some((s) => wzor.test(String(s.numer_sceny ?? '')))) {
+      problemy.push(`${sciezka}: etap ${etap.numer} („${etap.tytul}”) nie ma rozegranej sceny — zestawienie przeciwników wyprzedza fabułę (ADR 0008, 0019)`);
+    }
+  }
+  return problemy;
+}
+
+/**
  * Rodzaj archiwum w `rozgrywka/zapisy/`: `fabula` (sceny), `akta` (karty encji, ADR 0017),
- * `piosenka` (karty encji, ADR 0018) albo `wskazowki` (ADR 0016).
+ * `piosenka` (karty encji, ADR 0018), `przeciwnicy` (nazwy na kartach, ADR 0019) albo `wskazowki` (ADR 0016).
  */
 export function rodzajArchiwum(sciezka) {
   if (czyArchiwumWskazowek(sciezka)) return 'wskazowki';
   if (czyArchiwumAkt(sciezka)) return 'akta';
   if (czyArchiwumPiosenki(sciezka)) return 'piosenka';
+  if (czyArchiwumPrzeciwnikow(sciezka)) return 'przeciwnicy';
   return 'fabula';
 }
 
@@ -576,6 +652,9 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   }
   if (czyArchiwumPiosenki(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum piosenki "${strona.zapis}" — tekst utworu trafia na karty encji (ADR 0018)`];
+  }
+  if (czyArchiwumPrzeciwnikow(strona.zapis)) {
+    return [`${gdzie}: scena nie może opierać się na archiwum przeciwników "${strona.zapis}" — z zestawienia bierzemy tylko nazwy na karty (ADR 0019)`];
   }
   if (czyArchiwumWskazowek(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum wskazówek "${strona.zapis}" — treść sceny pochodzi wyłącznie z zapisu fabuły (ADR 0016)`];

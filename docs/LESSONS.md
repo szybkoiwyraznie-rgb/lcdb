@@ -55,6 +55,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Tekst piosenki (`BgmLyrics_*`) przychodzi w tym samym pliku co fabuła i wskazówki. Kusi, by dokleić go do ostatniej sceny (bo „autobus rusza”), wrzucić do archiwum wskazówek (bo to „nie dialog”) albo nazwać aktami. Drugi błąd: czytać piosenkę jak przepowiednię i wyciągać z niej, co się dopiero stanie.
 - **Zasada:** Osobne archiwum `…-piosenka.md`, cały tekst w jednym `:::zapis` na karcie epizodu, a w opracowaniu tylko zestawienia z rozegranymi scenami (ADR 0018). Wiersz metadanych `*(plik `…`)*` zostaje w archiwum, ale nie trafia na kartę — brama pokrycia go pomija.
 
+### 1.10. Zestawienie przeciwników: nazwy tak, liczby nigdy
+- **Pułapka:** Dodatek do misji (`LC_dodatek_*.txt`) to w dziewięciu dziesiątych tabele: punkty zdrowia, szybkość, moce, monety, odporności. Kusi, by przepisać je na kartę („wytrzymały, ale wolny”) albo zacytować tabelę w `:::zapis`. Drugi błąd: pominąć cały dodatek jako mechanikę i zgubić jedyne źródło imion przeciwników. Trzeci: odmienić nazwy („walczy Nieudolną Rąbanką”) — wtedy brama nazw ich nie znajdzie.
+- **Zasada:** Archiwum `…-przeciwnicy.md`. Na kartach tylko kto, ilu, w którym etapie i jak nazywają się jego ciosy. Każda nazwa raz w mianowniku, w cudzysłowie („jego cios to „Nieudolna Rąbanka”, czyli cięcie”). Przynależność do grupy zapisujemy jako `{{model}}`, a grzechu przypisanego umiejętności nie przenosimy, bo to koszt w walce (ADR 0019).
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

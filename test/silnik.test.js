@@ -14,6 +14,7 @@ import {
   policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
   czyArchiwumPiosenki, niepokryteWierszeKart,
+  czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
 import { generatorIdBoksow, spisBoksowHtml } from '../src/lcdb/spis-boksow.js';
@@ -291,6 +292,46 @@ test('archiwum piosenki (ADR 0018) rozpoznaje się po nazwie, nie może być pod
   assert.deepEqual(niepokryteWierszeKart(sciezka, piosenka, ['Pierwszy wers']), ['Drugi wers']);
   // W aktach metadane nie są pomijane — to reguła wyłącznie dla piosenek.
   assert.equal(niepokryteWierszeKart('rozgrywka/zapisy/x-akta.md', piosenka, ['Pierwszy wers\nDrugi wers']).length, 1);
+});
+
+test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigdy etap spoza fabuły', () => {
+  const sciezka = 'rozgrywka/zapisy/2026-11-28-011-prolog-etapy-0-2-0-4-przeciwnicy.md';
+  assert.equal(czyArchiwumPrzeciwnikow(sciezka), true);
+  assert.equal(rodzajArchiwum(sciezka), 'przeciwnicy');
+  assert.equal(rodzajArchiwum('rozgrywka/zapisy/x-etap-0-4.md'), 'fabula');
+
+  const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 'scena-x', zapis: sciezka, body: ':::zapis\nX\n:::' }, 'X');
+  assert.ok(scena.some((x) => /archiwum przeciwników/.test(x)));
+
+  const tekst = [
+    '# Prolog — deploymenty misji', '', '### Etap 0-2 · Prezentacja', '', '- **Fala 1:** Chuligan A ×1 (poz. 1)', '',
+    '#### Chuligan A', '', '| HP | 48 |', '', '##### Umiejętność: Rąbanka', '', '| 1 | Pycha | Cięcie |', '',
+    '### Etap 0-3 · W drogę', '', '#### Chuligan A', '', '##### Umiejętność: Obuch', '', '#### Chuligan B', '', '##### Umiejętność: Rąbanka',
+  ].join('\n');
+  const etapy = rozbierzPrzeciwnikow(tekst);
+  assert.deepEqual(etapy.map((e) => [e.numer, e.tytul, e.przeciwnicy.map((p) => p.nazwa)]), [
+    ['0-2', 'Prezentacja', ['Chuligan A']],
+    ['0-3', 'W drogę', ['Chuligan A', 'Chuligan B']],
+  ]);
+  assert.deepEqual(etapy[1].przeciwnicy[0].umiejetnosci, ['Obuch']);
+  assert.deepEqual(nazwyPrzeciwnikow(tekst), ['Chuligan A', 'Rąbanka', 'Obuch', 'Chuligan B']);
+  // Liczby nie są nazwami — nigdy nie trafiają do listy.
+  assert.ok(!nazwyPrzeciwnikow(tekst).some((n) => /\d/.test(n)));
+
+  // Nazwa musi paść dosłownie (w mianowniku) w treści którejś karty.
+  assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A” tnie „Rąbanką”.']), ['Rąbanka', 'Obuch', 'Chuligan B']);
+  assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A”, „Rąbanka”', '„Chuligan  B” i „Obuch”']), []);
+
+  // Granica fabuły: etap 0-3 bez rozegranej sceny to spoiler.
+  const sceny = [
+    { slug: 'a', kolejnosc: 1, numer_sceny: '0-2' },
+    { slug: 'b', kolejnosc: 2, numer_sceny: '0-3a' },
+  ];
+  assert.deepEqual(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'b' }), []);
+  const zaGranica = sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' });
+  assert.equal(zaGranica.length, 1);
+  assert.match(zaGranica[0], /etap 0-3/);
+  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, 'brak etapów', sceny, { ostatnia_scena: 'b' }).length, 1);
 });
 
 test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któregoś archiwum (ADR 0017)', () => {

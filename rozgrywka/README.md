@@ -35,6 +35,8 @@ Akta Grzeszników i podobne dokumenty świata archiwizujemy dosłownie w osobnym
 
 Teksty piosenek towarzyszących opowieści (np. blok „Piosenka: Pv” z `BgmLyrics_Pv.json`) archiwizujemy dosłownie w osobnym pliku z końcówką `-piosenka.md`, np. `2026-11-28-010-pv-piosenka.md`. Jak akta, nie jest podstawą sceny, a każdy jego wers musi być dosłownie zacytowany na którejś karcie encji (zwykle karcie epizodu); pomija się tylko nagłówki i wiersz metadanych źródła `*(plik `…`, N wierszy)*` (ADR 0018).
 
+Zestawienia przeciwników — dodatek do każdej misji (`LC_dodatek_<zakres>.txt`, „deploymenty misji”) — archiwizujemy dosłownie w osobnym pliku z końcówką `-przeciwnicy.md`, np. `2026-11-28-011-prolog-selva-oscura-etapy-0-2-0-4-przeciwnicy.md`. Nie jest podstawą sceny i nie podlega pokryciu wierszami. Każda nazwa przeciwnika i jego umiejętności musi jednak paść w mianowniku na którejś karcie (`npm run zapis`), a każdy etap z zestawienia musi mieć rozegraną scenę (`npm run build`). Liczb nie przenosimy nigdzie (ADR 0019).
+
 ---
 
 ## Konwencje zapisu dialogów *Limbus Company*
