@@ -12,7 +12,7 @@ dzielnice: [dystrykt-4]
 miejsca: [mephistopheles]
 watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda, kim-jest-vergilius, kim-sa-przybysze-z-autobusu]
 konteksty: [zlota-galaz, boska-komedia]
-pojecia: [cofanie-zegara, zlote-galezie, miasto]
+pojecia: [cofanie-zegara]
 tagi: [autobus, bol, zegar, galaz]
 utworzono: 2026-11-28
 ---

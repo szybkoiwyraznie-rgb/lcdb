@@ -7,7 +7,7 @@ pseudonim: [Mężczyzna o Czerwonych Oczach, Szkarłatne Spojrzenie, Werg]
 pierwsze_wystapienie: czas-ktory-da-sie-cofnac
 miejsca: [ciemny-las, mephistopheles]
 watki: [kim-jest-vergilius, kto-poslal-zwierzeta, skarb-u-kresu-piekla]
-pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara, zlote-galezie]
+pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara]
 tagi: [czas, las]
 przydzial: Przedstawia Dantemu zakres obowiązków Kierownika i prowadzi wyprawę przez Piekło
 frakcje: [szczury]

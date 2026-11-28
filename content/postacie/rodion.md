@@ -55,7 +55,7 @@ Gdy [[faust|Faust]] wspomina, że po wydobyciu możliwości z lustrzanych świat
 ## Krew na ciuchach
 
 {{opracowanie
-Gdy obok niej trwa rzeź, Rodion martwi się tylko o ubranie: „Krew mi chlapnęła na ciuchy”. Prosi Vergiliusa, by sprzątającym dopisał „pranie moich ciuchów”, bo „krew schodzi gorzej niż wino”, a ubrania „były takie drogie” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). W notatkach Dante nazywa ją zdrobniale „Rodią”, która „ma chyba sporo zastrzeżeń do jedzenia” ([[limbus-company|Limbus Company]]).
+Gdy obok niej trwa rzeź, Rodion martwi się tylko o ubranie: „Krew mi chlapnęła na ciuchy”. Prosi Vergiliusa, by sprzątającym dopisał „pranie moich ciuchów”, bo „krew schodzi gorzej niż wino”, a ubrania „były takie drogie” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 ## Akta Grzesznika

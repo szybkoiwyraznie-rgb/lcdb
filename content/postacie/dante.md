@@ -10,7 +10,7 @@ dzielnica: dystrykt-4
 miejsca: [ciemny-las, mephistopheles]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
 konteksty: [boska-komedia]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, zlote-galezie, miasto]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 utworzono: 2026-11-27
@@ -95,16 +95,6 @@ Dante zaczyna oswajać się z rolą Kierownika, choć nie wie, czy Grzesznicy os
 
 {{opracowanie
 W Etapie 1-1 Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje [[gregor|Gregora]] i obraża go mimochodem. Chce rozdzielić kłócących się, ale zdąży powiedzieć tylko „Moi drodzy…”. Nie wie też, jak wskrzesza się Grzeszników, choć wszyscy są pewni, że to zrobi. Pod okiem [[faust|Faust]] pierwszy raz świadomie [[cofanie-zegara|cofa zegar]]: za drzwiami, które widzi tylko on, chwyta dłonie Grzeszników i płaci za nich bólem ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy ma to powtórzyć dla [[sinclair|Sinclaira]], odmawia, ale gdy [[vergilius|Vergilius]] zaczyna grozić [[outis|Outis]], ustępuje. Robi to, „żeby awantura nie urosła”, licząc, że jedno wskrzeszenie boli mniej niż dwanaście. Postanawia, że „więcej nie będzie opisywać bólu” ([[zasada-pierwsza|Zasada pierwsza]]).
-}}
-
-## Notatki
-
-{{opracowanie
-Dante prowadzi notatki — spis wszystkiego, „czego nie ma w mojej pamięci”. Pierwsze hasła dotyczą [[miasto|Miasta]], [[limbus-company|Limbus Company]] i [[gniazda|Gniazd]], a wpisy są datowane na 984.4.20 i 984.4.21. Pisze w nich, że do pracy nie przyjął się „chyba z własnej woli”, a jego dział, LCB, ma zdobywać [[zlote-galezie|Złote Gałęzie]].
-}}
-
-{{model pewnosc=50 pytanie="Czy Dante pisze notatki i otwierające słowa rozdziałów z perspektywy czasu?"
-Nagłówek Canto I umieszcza wydarzenia w roku 984-01, a wpisy w notatkach mają daty 984.4.20 i 984.4.21. Otwierające słowa rozdziału też brzmią jak wspomnienie: „Nie wiedząc, że to gałąź, która wyrosła w koszmarze”. Wygląda więc na to, że Dante zapisuje wszystko później, gdy wie już więcej niż w chwili, którą opisuje. Opowieść nie mówi jednak, kiedy i gdzie pisze.
 }}
 
 ## Imię

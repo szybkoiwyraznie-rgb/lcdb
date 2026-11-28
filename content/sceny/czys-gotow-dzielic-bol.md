@@ -12,7 +12,7 @@ dzielnice: [dystrykt-4]
 miejsca: [mephistopheles]
 watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
 konteksty: [zlota-galaz, boska-komedia]
-pojecia: [cofanie-zegara, zlote-galezie, zegarowa-glowa, miasto]
+pojecia: [cofanie-zegara, zegarowa-glowa]
 sekcje_analizy:
   - "Gałąź z koszmaru → Nieprzynależny"
   - "Brum-brum → Przeszkoda z przodu"
@@ -185,7 +185,7 @@ Nowy rozdział otwierają słowa [[dante|Dantego]]: „Zostałem Kierownikiem. P
 
 ### Brum-brum
 
-[[charon|Charon]] zgłasza „przeszkodę z przodu” i pyta, czy może jechać na wprost. Vergilius pozwala: „Dobrze. Jedziemy dalej”. Po uderzeniu Charon wzywa „drogi płyn do szyb”, a za oknem rozpuszczają się „grudy przylepione do szyby”. Dante uznaje to za „dość makabryczne”, ale Grzesznicy patrzą przed siebie bez zdziwienia: „takie sceny są w tym [[miasto|Mieście]] chyba na porządku dziennym”. Autobus przejeżdża więc przez przeszkodę, którą najpewniej byli ludzie, tak jak Charon mówiła po poprzedniej walce: „Mefi by się przebił, gdyby po prostu jechał”.
+[[charon|Charon]] zgłasza „przeszkodę z przodu” i pyta, czy może jechać na wprost. Vergilius pozwala: „Dobrze. Jedziemy dalej”. Po uderzeniu Charon wzywa „drogi płyn do szyb”, a za oknem rozpuszczają się „grudy przylepione do szyby”. Dante uznaje to za „dość makabryczne”, ale Grzesznicy patrzą przed siebie bez zdziwienia: „takie sceny są w tym Mieście chyba na porządku dziennym”. Autobus przejeżdża więc przez przeszkodę, którą najpewniej byli ludzie, tak jak Charon mówiła po poprzedniej walce: „Mefi by się przebił, gdyby po prostu jechał”.
 
 ### Imiona
 

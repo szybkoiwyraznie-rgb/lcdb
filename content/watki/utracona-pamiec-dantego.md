@@ -6,9 +6,9 @@ rodzaj_watku: egzystencjalny
 stan: otwarty
 postacie: [dante, faust, vergilius, rodion]
 sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
+rozdzialy: [prolog-selva-oscura]
 epizody: [pantera-lew-i-wilk, prezentacja]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, miasto]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy]
 konteksty: [boska-komedia]
 tagi: [pamiec]
 utworzono: 2026-11-27
@@ -46,10 +46,4 @@ Na pytanie [[vergilius|Vergiliusa]], czy pamięta, kim był, Dante kręci głow�
 
 {{opracowanie
 Pamięć odzywa się przy dwóch słowach. Przy słowie „Fikser” Dante mówi, że to „słowo, które kiedyś dobrze znał” ([[fikserzy|Fikserzy]]). Słowo „[[aspekt|Aspekt]]” „przeszywa mu głowę”, a przeczucie, „które przetrwało pod wymazaną pamięcią”, przesądza o jego zgodzie na wyprawę. Vergilius stawia sprawę jasno: jeśli Dante chce odzyskać „pamięć i głowę”, musi go słuchać ([[zakres-obowiazkow|Zakres obowiązków]]).
-}}
-
-## W notatkach
-
-{{opracowanie
-Dante zaczyna prowadzić notatki, bo „nie pamięta nawet, jak wiele zapomniał”. Zapisuje „wszystko, czego nie ma w jego pamięci”. Zapytał też Vergiliusa, czy pochodzi z Gniazda, czy z Zaułków, ale ten go „zignorował” ([[miasto|Miasto]], [[gniazda|Gniazdo]]).
 }}

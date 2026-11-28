@@ -64,7 +64,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada:** `npm run dostawa -- /tmp/lc/<plik>`. Rodzaj każdej sekcji rozpoznaje się po treści. `nieznany` to sygnał do zatrzymania się i decyzji (nowe ADR), a nie do wrzucenia bloku do fabuły (ADR 0020).
 ### 1.12. Rozdział czyta się z nagłówka, a nowy blok rozszerza silnik, nie omija go
 - **Pułapka:** Gdy narzędzie zgłasza `nieznany`, wkleić blok do archiwum fabuły albo zapisać go ręcznie z wymyśloną końcówką. Rozdział podawać na pamięć, a w Canto szukać etapów tylko pod `##`.
-- **Zasada:** Przy LC_1_1 „Notatki Dantego” dostały własny rodzaj `notatki` (ADR 0021): regułę w `dostawa.js`, końcówkę w `registry.js`, pokrycie w `sprawdz-zapis.mjs` i test. Dopiero potem `--zapisz`. Slug rozdziału narzędzie bierze z nagłówka „# Limbus Company — Canto I: …” (`rozdzialDostawy`), a etapy rozpoznaje pod `##` i pod `###`.
+- **Zasada:** Przy LC_1_1 „Notatki Dantego” dostały własny rodzaj `notatki` (ADR 0021): regułę w `dostawa.js`, końcówkę w `registry.js`, pokrycie w `sprawdz-zapis.mjs` i test. Dopiero potem `--zapisz`. Slug rozdziału narzędzie bierze z nagłówka „# Limbus Company — Canto I: …” (`rozdzialDostawy`), a etapy rozpoznaje pod `##` i pod `###`. Rozpoznanie rodzaju nie rozstrzyga jednak, czy blok należy już do rozegranej części. Notatki z LC_1_1 właściciel wycofał, bo w fabule pojawiają się później. Przy materiale świata, który nie jest fabułą, pytaj, czy jego miejsce w opowieści już nadeszło.
 
 ---
 

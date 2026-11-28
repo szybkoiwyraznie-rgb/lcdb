@@ -7,7 +7,6 @@ rodzaj: poemat
 dzielo: Eneida
 autor: Wergiliusz
 postacie: [vergilius, dante]
-pojecia: [zlote-galezie]
 watki: [skarb-u-kresu-piekla]
 tagi: [galaz]
 zrodla: [https://en.wikipedia.org/wiki/Golden_Bough_(Aeneid)]
@@ -31,7 +30,7 @@ Złota gałąź to cudowny przedmiot z VI księgi *Eneidy* — eposu rzymskiego 
 }}
 
 {{opracowanie
-Słowa otwierające Canto I zestawiają te same trzy rzeczy, co *Eneida*: przewodnika, gałąź do zdobycia i drogę przez zaświaty. Przewodnik [[vergilius|Vergilius]] nosi łacińskie imię autora *Eneidy*. Prolog rozegrał się zaś w ciemnym lesie, tak jak Eneasz szukał gałęzi w lesie ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]], [[zlote-galezie|Złote Gałęzie]]).
+Słowa otwierające Canto I zestawiają te same trzy rzeczy, co *Eneida*: przewodnika, gałąź do zdobycia i drogę przez zaświaty. Przewodnik [[vergilius|Vergilius]] nosi łacińskie imię autora *Eneidy*. Prolog rozegrał się zaś w ciemnym lesie, tak jak Eneasz szukał gałęzi w lesie ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 {{model
