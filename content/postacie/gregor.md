@@ -57,6 +57,12 @@ Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodz
 Narracja przedstawia Gregora jako „Grzesznika z robaczą ręką”. Dante, zagadując go, wypala „Robaczy jegom… znaczy, jegomość”. Gregor nie obraża się, tylko poprawia: „Powtórzę: nazywam się Gregor. Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Gdy chwilę później pyta [[charon|Charon]], dokąd jadą, dostaje własne zdanie z powrotem („…a nie robaczy jegomość”) i kwituje porażkę przysłowiem: „wyszedłem na tym jak Zabłocki na mydle” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
+## Po co się wyrywasz
+
+{{opracowanie
+Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę Gregor jęczy: „No nie… Po co w ogóle wyrywasz się z takim pytaniem?”. Wie, że w tym autobusie każde pytanie może skończyć się nowym zakazem ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

@@ -97,6 +97,12 @@ Dante zaczyna oswajać się z rolą Kierownika, choć nie wie, czy Grzesznicy os
 W Etapie 1-1 Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje [[gregor|Gregora]] i obraża go mimochodem. Chce rozdzielić kłócących się, ale zdąży powiedzieć tylko „Moi drodzy…”. Nie wie też, jak wskrzesza się Grzeszników, choć wszyscy są pewni, że to zrobi. Pod okiem [[faust|Faust]] pierwszy raz świadomie [[cofanie-zegara|cofa zegar]]: za drzwiami, które widzi tylko on, chwyta dłonie Grzeszników i płaci za nich bólem ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy ma to powtórzyć dla [[sinclair|Sinclaira]], odmawia, ale gdy [[vergilius|Vergilius]] zaczyna grozić [[outis|Outis]], ustępuje. Robi to, „żeby awantura nie urosła”, licząc, że jedno wskrzeszenie boli mniej niż dwanaście. Postanawia, że „więcej nie będzie opisywać bólu” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
+## Trzymać język za zębami
+
+{{opracowanie
+Po „prośbie, która brzmiała jak groźba”, Dante przeszedł „pod rząd kilka męczarni gorszych od śmierci”. W autobusie panuje potem niemiła cisza, a Dante postanawia „trzymać język za zębami”. Na słowa o paliwie wyobraża sobie stację benzynową. Plan [[vergilius|Vergiliusa]] okazuje się zupełnie inny ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Imię
 
 {{model

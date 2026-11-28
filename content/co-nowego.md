@@ -1,3 +1,7 @@
+## 2026-11-28 — Canto I: Pora tańca
+
+Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55).
+
 ## 2026-11-28 — Canto I: Nieprzynależny
 
 Zaczyna się pierwsze Canto. „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem” — tak Dante otwiera rozdział [[canto-i-nieprzynalezny|Nieprzynależny]]. Autobus jedzie do [[dystrykt-4|Dystryktu 4]]. W scenie [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]] kłótnia Grzeszników kończy się trzema trupami, a [[faust|Faust]] uczy Dantego [[cofanie-zegara|cofać zegar]]: drzwi są wszędzie, ale widzi je tylko on. W scenie [[zasada-pierwsza|Zasada pierwsza]] Heathcliff zabija Sinclaira, a [[vergilius|Vergilius]] jednym spojrzeniem ucisza autobus i pokazuje, że jego uprzejmość ma granice. Dante zgadza się na ból, by bronić [[outis|Outis]].

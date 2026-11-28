@@ -31,6 +31,12 @@ Gdy [[ishmael|Ishmael]] nazywa walki „bezsensowną przemocą”, Don Quixote o
 Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], Don Quixote wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do czwórki, która „w tym miesiącu sprząta autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
+## Pytanie mam!
+
+{{opracowanie
+Don Quixote zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie [[vergilius|Vergilius]] ogłasza drugą zasadę autobusu. Napastników z Zaułków nazywa „niechybnymi złoczyńcami” i oburza się na „tchórzliwą napaść”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

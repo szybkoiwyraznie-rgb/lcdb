@@ -5,9 +5,9 @@ tytul: Kim są przybysze z autobusu?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, sinclair, don-quixote, hong-lu, ryoshu, meursault, vergilius]
-sceny: [kontrakt-w-ciemnym-lesie, dwunastu-grzesznikow, zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, czys-gotow-dzielic-bol, zasada-pierwsza]
+sceny: [kontrakt-w-ciemnym-lesie, dwunastu-grzesznikow, zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, czys-gotow-dzielic-bol, zasada-pierwsza, zasada-druga]
 rozdzialy: [prolog-selva-oscura]
-epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci, brum-brum]
+epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci, brum-brum, pora-tanca]
 pojecia: [kontrakt-z-dantem, tozsamosci, lustro, cofanie-zegara]
 tagi: [autobus, kontrakt, grzesznicy]
 frakcje: [limbus-company]

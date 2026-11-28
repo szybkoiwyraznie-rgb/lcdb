@@ -90,6 +90,12 @@ Przed walką kończy zdanie [[faust|Faust]] i obiecuje [[ishmael|Ishmael]] „wa
 Vergilius traktuje pierwszą rzeź w autobusie jak dziecięcy wybryk: „Wystarczy na chwilę odwrócić wzrok, a już narozrabiają”. Winnym wyznacza sprzątanie autobusu. Zdziwienie Dantego, który nie wie, czym jest [[cofanie-zegara|cofanie zegara]], odnotowuje: „A więc tak u pana wygląda zdziwiona mina. Zapamiętam” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu i grozi, że złamanie jej skończy się błaganiem o śmierć. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. Nazywa [[outis|Outis]] „panią adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
+## Paliwo
+
+{{opracowanie
+Drugą zasadę autobusu — „Nie rzucać petów na podłogę. Zostają ślady” — Vergilius układa na poczekaniu, patrząc na palącą [[ryoshu|Ryōshū]]. Gdy autobus milknie, bo „Mefi głodny”, nie szuka stacji benzynowej. Mówi tylko, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe [[charon|Charon]] mrugać światłami „jak reflektorami na scenie”, żeby zwabić napastników z Zaułków. Grzesznikom wydaje rozkaz z wyraźną granicą: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Imię
 
 {{model

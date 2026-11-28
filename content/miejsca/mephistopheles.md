@@ -56,6 +56,10 @@ Mephistopheles nie jest tylko pojazdem. [[faust|Faust]] mówi, że nie zbudował
 }}
 
 {{opracowanie
+W Etapie 1-2 głód zatrzymuje autobus. Zamiast warkotu silnika zapada cisza, a [[charon|Charon]] wyjaśnia: „Nie ma jedzenia. Mefi głodny”. [[vergilius|Vergilius]] nie jedzie na stację benzynową. Każe mrugać światłami, żeby zwabić napastników z Zaułków, bo „żeby pojazd jechał, potrzebne jest paliwo” ([[zasada-druga|Zasada druga]]).
+}}
+
+{{opracowanie
 Po walce [[charon|Charon]] mówi, że „Mefi by się przebił, gdyby po prostu jechał”, więc walka była ćwiczeniem, a nie koniecznością. Etap kończy się, gdy autobus „nagle szarpnął i z łoskotem ruszył naprzód” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 

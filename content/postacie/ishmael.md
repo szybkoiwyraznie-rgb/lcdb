@@ -74,6 +74,12 @@ Na początku następnego etapu Ishmael ustępuje: „Rozumiem… Więc o to chod
 Ishmael nie potrafi przemilczeć [[heathcliff|Heathcliffa]]. Wytyka mu, że to on jest „najgłośniejszy”, a na groźbę odpowiada: „Od razu widać poziom”. Ginie w rzezi, którą kończy [[ryoshu|Ryōshū]] ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszona, znów go prowokuje — „prostak z gęby i z charakteru” — i szykuje buzdygan do zamachu, gdy Vergilius ogłasza pierwszą zasadę autobusu ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
+## Same tępaki
+
+{{opracowanie
+Ishmael jako pierwsza zauważa, że z włączonymi światłami autobus „prosi się o napad”. Słyszy od [[meursault|Meursaulta]], że „taki jest zamiar”. Gdy zbiry za oknem nie potrafią doliczyć do trzydziestu, wzdycha: „Czemu wokół mnie same tępaki?”. [[heathcliff|Heathcliff]] bierze to do siebie ([[zasada-druga|Zasada druga]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

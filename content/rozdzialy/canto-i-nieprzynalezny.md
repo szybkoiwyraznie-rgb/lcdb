@@ -8,11 +8,11 @@ tytul_oboczny: Zostałem Kierownikiem
 czas_akcji: "984-01"
 numer: 2
 status: w-toku
-epizody: [brum-brum]
-dzielnice: [dystrykt-4]
+epizody: [brum-brum, pora-tanca]
+dzielnice: [dystrykt-4, zaulki]
 frakcje: [limbus-company, d-corp]
-postacie: [dante, vergilius, faust, charon, gregor, don-quixote, heathcliff, ishmael, ryoshu, rodion, sinclair, outis]
-watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda, kim-jest-vergilius, kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
+postacie: [dante, vergilius, faust, charon, gregor, don-quixote, heathcliff, ishmael, ryoshu, rodion, sinclair, outis, meursault]
+watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda, kim-jest-vergilius, kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego, czego-laknie-mephistopheles]
 tagi: [galaz, autobus, bol]
 utworzono: 2026-11-28
 ---
@@ -30,7 +30,7 @@ utworzono: 2026-11-28
 {{opracowanie
 Pierwsze Canto podróży zaczyna się, tak jak [[prolog-selva-oscura|Prolog]], w roku 984-01, a [[mephistopheles|autobus]] jedzie do [[dystrykt-4|Dystryktu 4]]. Słowa otwierające podają cel, którego Vergilius dotąd nie nazwał: przewodnik kazał Dantemu „zdobyć gałąź” ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Dante zapowiada też, że okaże się ona „gałęzią, która wyrosła w koszmarze”. W etapie [[brum-brum|Brum-brum]] Dante uczy się [[cofanie-zegara|cofać zegar]], a [[vergilius|Vergilius]] ogłasza pierwszą zasadę autobusu.
 
-Z kart rozdziału poznany jest dotąd etap [[brum-brum|Brum-brum]] (sceny [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]] i [[zasada-pierwsza|Zasada pierwsza]]).
+Z kart rozdziału poznane są dotąd etapy [[brum-brum|Brum-brum]] (sceny [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]] i [[zasada-pierwsza|Zasada pierwsza]]) oraz [[pora-tanca|Pora tańca]] ([[zasada-druga|Zasada druga]]). W drugim z nich głodny Mefi staje w [[zaulki|Zaułkach]] Dystryktu 4, a Vergilius zwabia do autobusu napastników.
 }}
 
 ## Nawiązania literackie i kulturowe
