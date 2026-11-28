@@ -7,7 +7,7 @@ numer_grzesznika: 4
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -28,6 +28,12 @@ Ryōshū mówi skrótami i rozwiązuje spory najkrótszą drogą. Na kłótnię 
 
 {{opracowanie
 Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemnia spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
+}}
+
+## Z wyraźnym zadowoleniem
+
+{{opracowanie
+Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic nie mówi („…”), tylko przygląda się temu „z wyraźnym zadowoleniem” ([[to-byl-moj-wybor|To był mój wybór]]). Obok niej [[sinclair|Sinclair]] ma niespokojną minę. To kolejny raz, gdy przemoc sprawia Ryōshū przyjemność. Wcześniej pytała Heathcliffa, czy po odcięciu głowy „serce zabiło mocniej”.
 }}
 
 ## Akta Grzesznika

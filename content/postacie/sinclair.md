@@ -7,7 +7,7 @@ numer_grzesznika: 10
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -22,6 +22,12 @@ Najmłodszy z Grzeszników — Rodion woła na niego „młody”, a Dante widzi
 
 {{opracowanie
 Sinclair jako jedyny staje w obronie Kierownika. Gdy [[heathcliff|Heathcliff]] grozi Dantemu, jąka się: „Z-zaraz! Pan Dante chyba bardzo cierpi, może już na tym zakoń-”. Nie kończy, bo pałka Heathcliffa spada mu na głowę. Jego konanie słychać przez całe przemówienie Vergiliusa. To dla niego Dante zgadza się jeszcze raz cofnąć zegar. Wskrzeszony Sinclair dziękuje — „…D-dziękuję…” — i kłania się nisko ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## To był mój wybór
+
+{{opracowanie
+Gdy autobus przeżuwa pokonanych zbirów, Sinclair stoi obok [[ryoshu|Ryōshū]] „z niespokojną miną” i pyta Dantego: „Wszyscy tutaj… chyba postradali zmysły. Nie uważa pan?”. To pierwszy Grzesznik, który głośno mówi, że to, co się dzieje, nie jest normalne. Dante pyta, czy kogoś zatrudniono pod przymusem. Sinclair spuszcza głowę i odpowiada: „Tak, ma pan rację. To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?”. Dante ma wrażenie, że Sinclair mówi to sobie „albo komuś innemu”, a nie jemu ([[to-byl-moj-wybor|To był mój wybór]]). Akta uprzedzały, że Sinclair „nie jest obyty z walką” i że na początku może mu być ciężko „nawet patrzeć na wnętrzności”.
 }}
 
 ## Akta Grzesznika

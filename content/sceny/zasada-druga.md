@@ -18,6 +18,14 @@ sekcje_analizy:
   - "Paliwo → Pora tańca"
   - "Napaść na zamówienie → Trzydzieści sekund"
 tagi: [autobus, zasady, glod, zaulki]
+interpretacje:
+  - data: "2026-11-28 22:00"
+    fragment: Analiza
+    zmiana: W Etapie 1-3 autobus otwiera paszczę i przeżuwa pokonanych napastników, ułożonych przed nim na wpół przytomnych. Hipoteza o paliwie potwierdziła się.
+    pewnosc_poprzedniego: 55
+    pewnosc: 95
+    poprzednio: |
+      Kolejność wypowiedzi Vergiliusa jest wymowna. Charon mówi, że „nie ma jedzenia” i „Mefi głodny”. Vergilius odpowiada, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe zwabić napastników światłami, a Meursault potwierdza, że „taki jest zamiar”. Na koniec Vergilius zastrzega, że napastnicy mają przeżyć. Wcześniej Faust mówiła, że silnik „spożywa” paliwo, i sama ujęła to słowo w cudzysłów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Wszystko to układa się w podejrzenie, że jedzeniem Mefiego mają być w jakiejś postaci ludzie, którzy wpadli w zasadzkę, i dlatego potrzebni są żywi. Zastrzeżenie Vergiliusa można jednak czytać inaczej: jako zwykły zakaz zabijania, podobny do pierwszej zasady autobusu. Opowieść jeszcze tego nie rozstrzyga.
 utworzono: 2026-11-28
 ---
 
@@ -110,8 +118,8 @@ Cisza okazuje się dla Vergiliusa podejrzana: „W autobusie nie powinno być ci
 Napad przychodzi natychmiast. Ktoś wali w „stalowe poszycie autobusu”, a [[zaulki|Zaułki]] [[dystrykt-4|Dystryktu 4]] wystawiają swoich zbirów. Zbir-rachmistrz daje pasażerom 30 sekund i od razu liczy „10! 9!”. Bystry zbir pyta, „a gdzie 20”, a rachmistrz ratuje się: „To przez te 20 sekund się pomódlcie!”. Ishmael komentuje: „Czemu wokół mnie same tępaki?”. [[heathcliff|Heathcliff]] bierze to do siebie, bo kłótnia z poprzedniego etapu się nie skończyła. Don Quixote widzi w napastnikach „niechybnych złoczyńców”, choć to autobus ich zwabił. Vergilius wydaje dwa polecenia: „wszyscy wysiadać” i „tylko tyle, żeby nie pomarli”. Grzesznicy, którzy w autobusie zabijali się nawzajem bez wahania, mają oszczędzić obcych.
 }}
 
-{{model pewnosc=55 pytanie="Czy zwabieni napastnicy mają w jakiś sposób posłużyć za paliwo dla Mefiego?"
-Kolejność wypowiedzi Vergiliusa jest wymowna. Charon mówi, że „nie ma jedzenia” i „Mefi głodny”. Vergilius odpowiada, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe zwabić napastników światłami, a Meursault potwierdza, że „taki jest zamiar”. Na koniec Vergilius zastrzega, że napastnicy mają przeżyć. Wcześniej Faust mówiła, że silnik „spożywa” paliwo, i sama ujęła to słowo w cudzysłów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Wszystko to układa się w podejrzenie, że jedzeniem Mefiego mają być w jakiejś postaci ludzie, którzy wpadli w zasadzkę, i dlatego potrzebni są żywi. Zastrzeżenie Vergiliusa można jednak czytać inaczej: jako zwykły zakaz zabijania, podobny do pierwszej zasady autobusu. Opowieść jeszcze tego nie rozstrzyga.
+{{model pewnosc=95 pytanie="Czy zwabieni napastnicy mają w jakiś sposób posłużyć za paliwo dla Mefiego?"
+Kolejność wypowiedzi Vergiliusa była wymowna. Charon mówi, że „nie ma jedzenia” i „Mefi głodny”. Vergilius odpowiada, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe zwabić napastników światłami, a Meursault potwierdza, że „taki jest zamiar”. Na koniec Vergilius zastrzega, że napastnicy mają przeżyć. Następny etap to rozstrzyga. Pokonanych układa się „na wpół przytomnych” przed autobusem, a ten otwiera paszczę i „dosłownie przeżuwa ludzi” ([[to-byl-moj-wybor|To był mój wybór]]). Napastnicy byli więc jedzeniem dla Mefiego. Dlaczego mieli przeżyć, wiadomo mniej pewnie (zob. [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 ## Nawiązania literackie i kulturowe

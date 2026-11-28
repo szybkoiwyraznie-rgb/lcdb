@@ -15,6 +15,11 @@ interpretacje:
     zmiana: W scenie „Żadnego kłamstwa nie było” Faust mówi, że nie zbudowała Mephistophelesa wyłącznie jako środka transportu, a Charon — że Mefi jest „zawsze głodny”. Natura pojazdu przestała być całkiem nieznana.
     poprzednio: |
       Na pytanie Dantego, „co to w ogóle za autobus”, Faust odpowiada, że to „magiczny autobus, który zawiezie nas, dokądkolwiek zechcemy” — i od razu przyznaje, że to odpowiedź na uspokojenie. Prawdziwa natura pojazdu pozostaje nieznana. W pierwszych słowach prologu Dante wymienia autobus obok zegarowej głowy jako jedyne, co mu zostało.
+  - data: "2026-11-28 22:00"
+    fragment: Głód
+    zmiana: W Etapie 1-3 autobus otwiera paszczę i przeżuwa ludzi. Wiadomo już, czym się karmi.
+    poprzednio: |
+      Czym się karmi, opowieść jeszcze nie mówi ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 utworzono: 2026-11-27
 ---
 
@@ -52,7 +57,7 @@ Wewnątrz Grzesznicy siedzą rzędami — prezentacja zaczyna się „od pierwsz
 }}
 
 {{opracowanie
-Mephistopheles nie jest tylko pojazdem. [[faust|Faust]] mówi, że nie zbudowała go „wyłącznie jako środka transportu”: jego silnik „spożywa” paliwo, a powstający przy tym „produkt uboczny” może uczynić Grzeszników silniejszymi. Wiąże to z „wydobywaniem możliwości” z [[lustro|Lustra]]. [[charon|Charon]] mówi o nim jak o istocie: Mefi „zawsze jest głodny” i dlatego „płacze”. Czym się karmi, opowieść jeszcze nie mówi ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+Mephistopheles nie jest tylko pojazdem. [[faust|Faust]] mówi, że nie zbudowała go „wyłącznie jako środka transportu”: jego silnik „spożywa” paliwo, a powstający przy tym „produkt uboczny” może uczynić Grzeszników silniejszymi. Wiąże to z „wydobywaniem możliwości” z [[lustro|Lustra]]. [[charon|Charon]] mówi o nim jak o istocie: Mefi „zawsze jest głodny” i dlatego „płacze”. Czym się karmi, opowieść pokazuje dopiero w Canto I (niżej) ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 {{opracowanie
@@ -61,6 +66,10 @@ W Etapie 1-2 głód zatrzymuje autobus. Zamiast warkotu silnika zapada cisza, a 
 
 {{opracowanie
 Po walce [[charon|Charon]] mówi, że „Mefi by się przebił, gdyby po prostu jechał”, więc walka była ćwiczeniem, a nie koniecznością. Etap kończy się, gdy autobus „nagle szarpnął i z łoskotem ruszył naprzód” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
+{{opracowanie
+W Etapie 1-3 widać, czym autobus się karmi. Bok Mephistophelesa „rozchyla się na pół” i okazuje się paszczą. Autobus „dosłownie przeżuwa” ułożonych przed nim ludzi, napastników z [[zaulki|Zaułków]], przytomnych i pociętych na kawałki ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
 
 ## Imię

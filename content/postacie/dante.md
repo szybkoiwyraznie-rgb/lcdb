@@ -103,6 +103,12 @@ W Etapie 1-1 Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje [[greg
 Po „prośbie, która brzmiała jak groźba”, Dante przeszedł „pod rząd kilka męczarni gorszych od śmierci”. W autobusie panuje potem niemiła cisza, a Dante postanawia „trzymać język za zębami”. Na słowa o paliwie wyobraża sobie stację benzynową. Plan [[vergilius|Vergiliusa]] okazuje się zupełnie inny ([[zasada-druga|Zasada druga]]).
 }}
 
+## Pod przymusem
+
+{{opracowanie
+Dante uczestniczy w karmieniu autobusu, choć go nie rozumie. Mówi „zaczynamy układać” pokonanych przed Mephistophelesem, i to „z jakiegoś powodu”, którego nie zna. Widok przeżuwanych ludzi skłania go do pytania, jak Grzesznicy „tu trafili”: „Nikogo z was nie zatrudniono pod przymusem, prawda?”. W myślach przyznaje, że jego samego „w zasadzie zatrudniono pod przymusem”, i mówi, że nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
 ## Imię
 
 {{model

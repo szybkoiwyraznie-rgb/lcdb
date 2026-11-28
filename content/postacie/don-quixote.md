@@ -37,6 +37,12 @@ Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], Don Quixote wpada w zachwyt
 Don Quixote zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie [[vergilius|Vergilius]] ogłasza drugą zasadę autobusu. Napastników z Zaułków nazywa „niechybnymi złoczyńcami” i oburza się na „tchórzliwą napaść”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]).
 }}
 
+## I bez zatrudnienia
+
+{{opracowanie
+Na pytanie Dantego, czy kogoś zatrudniono pod przymusem, Don Quixote odpowiada za siebie: „I bez zatrudnienia bym to uczyniła!”. Walka z „niegodziwcami” jest dla niej powołaniem, a nie pracą. O tym, że autobus właśnie przeżuwa pokonanych, nie mówi ani słowa. Zaraz potem pierwsza dostrzega, że „znów nadciąga zgraja niegodziwców” ([[to-byl-moj-wybor|To był mój wybór]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

@@ -62,6 +62,10 @@ Zestawienie przeciwników dołączone do etapu [[pora-tanca|Pora tańca]] wymien
 Tym razem chuligani mają też głos. W autobus wali Zbir-rachmistrz, który daje pasażerom „30 sekund” i od razu liczy „10! 9!”, a przy nim Bystry zbir, który pyta, „a gdzie 20” ([[zasada-druga|Zasada druga]]). Rachmistrz, który nie umie liczyć, to najpewniej właśnie „Chuligan Liczący Liczby” z zestawienia. Przydomek okazuje się kpiną. Bystry zbir odpowiada z kolei „Ostremu Chuliganowi”, bo oba przymiotniki znaczą to samo. [[ishmael|Ishmael]] kwituje ich krótko: „same tępaki”.
 }}
 
+{{opracowanie
+W następnym etapie, [[poklad-autobusu|Pokład autobusu]], pokonanych zbirów układa się przed paszczą autobusu, który ich przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). Zanim Mefi skończy, nadciąga kolejna „zgraja niegodziwców”. Zestawienie wymienia trzech chuliganów, po jednym z każdego rodzaju: „Chuligan Liczący Liczby”, „Ostry Chuligan” i „Wygłodniały Chuligan”, z tymi samymi ciosami co wcześniej.
+}}
+
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
 W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z „Zaułków Dystryktu 4”. Zestawienie wymienia jednak dokładnie tych samych trzech chuliganów, którzy w Prologu walczyli w miejscu, gdzie [[vergilius|Vergilius]] widział „stare znajome Szczury, co się gnieżdżą w Zaułkach”. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
 }}

@@ -1,3 +1,9 @@
+## 2026-11-28 — Canto I: Pokład autobusu
+
+Etap [[poklad-autobusu|Pokład autobusu]] (scena [[to-byl-moj-wybor|To był mój wybór]]) pokazuje, po co był rozkaz „tylko tyle, żeby nie pomarli”. Pokonanych zbirów z [[zaulki|Zaułków]] układa się przed [[mephistopheles|Mephistophelesem]], a autobus otwiera paszczę i „dosłownie przeżuwa ludzi”. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Na pytanie [[dante|Dantego]], czy kogoś zatrudniono pod przymusem, Sinclair odpowiada „To był mój wybór”, ale brzmi, jakby przekonywał samego siebie. [[don-quixote|Don Quixote]] walczyłaby „i bez zatrudnienia”. Dante wspomina życie sprzed czasu, gdy „wymieniono mu głowę”.
+
+Hipoteza, że zwabieni napastnicy posłużą Mefiemu za paliwo, potwierdziła się (55 → 95). W wątku [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] pojawiło się nowe pytanie: czy Mefi musi jeść ludzi żywych (70).
+
 ## 2026-11-28 — Canto I: Pora tańca
 
 Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55). Doszło zestawienie przeciwników etapu: to znów chuligani znani z Prologu, a Zbir-rachmistrz, który nie umie liczyć, wyjaśnia przydomek „Chuligan Liczący Liczby” ([[szczury|Szczury]]).
