@@ -6,9 +6,9 @@ rola: grzesznik
 numer_grzesznika: 8
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company]
+frakcje: [limbus-company, lobotomy-corporation]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
-pojecia: [lustro]
+pojecia: [lustro, osobliwosc]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -78,6 +78,12 @@ Ishmael nie potrafi przemilczeć [[heathcliff|Heathcliffa]]. Wytyka mu, że to o
 
 {{opracowanie
 Ishmael jako pierwsza zauważa, że z włączonymi światłami autobus „prosi się o napad”. Słyszy od [[meursault|Meursaulta]], że „taki jest zamiar”. Gdy zbiry za oknem nie potrafią doliczyć do trzydziestu, wzdycha: „Czemu wokół mnie same tępaki?”. [[heathcliff|Heathcliff]] bierze to do siebie ([[zasada-druga|Zasada druga]]).
+}}
+
+## Dawne L Corp.
+
+{{opracowanie
+Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], Ishmael od razu dopytuje: „Chodzi o dawne L Corp., tak?”. Mówi, co „słyszała”: firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”, a „po upadku L Corp. zostały z niej tylko ruiny”. Faust to potwierdza ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna więc historię Miasta lepiej niż pozbawiony pamięci Dante, choć tylko ze słyszenia.
 }}
 
 ## Akta Grzesznika

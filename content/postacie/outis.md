@@ -7,7 +7,7 @@ numer_grzesznika: 11
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [tozsamosci]
 tagi: [autobus]
 interpretacje:
@@ -53,6 +53,12 @@ Outis pierwsza nazywa nakładanie [[tozsamosci|Tożsamości]] „metamorfozą”
 
 {{opracowanie
 Gdy [[vergilius|Vergilius]] grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Skoro Kierownik „pokręcił głową”, wyraził się dla niej „dostatecznie jasno”. Vergilius nazywa ją „panią adiutant” i zapowiada, że i jej trzeba się będzie „wyrazić dostatecznie jasno”. Dante ją powstrzymuje, a Outis ustępuje: „…Skoro taka wola Kierownika”, choć wygląda, „jakby chciała coś dodać” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Przy karmieniu
+
+{{opracowanie
+Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzesznikom jakieś rozkazy” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Kieruje więc Grzesznikami przy karmieniu Mephistophelesa, zgodnie z tym, jak nazwał ją [[vergilius|Vergilius]]: „pani adiutant”.
 }}
 
 ## Akta Grzesznika

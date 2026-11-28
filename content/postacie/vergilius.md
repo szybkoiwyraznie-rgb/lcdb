@@ -96,6 +96,10 @@ Vergilius traktuje pierwszą rzeź w autobusie jak dziecięcy wybryk: „Wystarc
 Drugą zasadę autobusu — „Nie rzucać petów na podłogę. Zostają ślady” — Vergilius układa na poczekaniu, patrząc na palącą [[ryoshu|Ryōshū]]. Gdy autobus milknie, bo „Mefi głodny”, nie szuka stacji benzynowej. Mówi tylko, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe [[charon|Charon]] mrugać światłami „jak reflektorami na scenie”, żeby zwabić napastników z Zaułków. Grzesznikom wydaje rozkaz z wyraźną granicą: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]).
 }}
 
+{{opracowanie
+Powód rozkazu wyjaśnia dopiero Faust. [[enkefalina|Enkefalinę]], na której jeździ autobus, wydobywa się z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dante wnioskuje: „Więc dlatego Vergilius kazał w miarę możliwości nie zabijać” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
 ## Imię
 
 {{model

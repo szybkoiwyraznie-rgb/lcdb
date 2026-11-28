@@ -1,3 +1,9 @@
+## 2026-11-28 — Canto I: Enkefalina
+
+Etap [[etap-enkefalina|Enkefalina]] (scena [[im-wiecej-w-nich-zycia|Im więcej w nich życia]]) wyjaśnia, czym jest [[mephistopheles|Mephistopheles]]. Głodna [[rodion|Rodion]] zazdrości autobusowi posiłku. [[faust|Faust]] tłumaczy [[dante|Dantemu]], że Mefi jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]. Według [[ishmael|Ishmael]] firma wytwarzała ją „dzięki [[osobliwosc|Osobliwości]]”, a po jej upadku zostały „tylko ruiny”. Mefi wydobywa Enkefalinę siłą z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dlatego [[vergilius|Vergilius]] kazał nie zabijać. Krew i mięśnie też są paliwem, co [[yi-sang|Yi Sang]] nazywa „hybrydą”.
+
+Rozstrzygnięta została hipoteza w wątku [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]: Mefi nie musi jeść żywych, ale żywi dają najwięcej (70 → 95). Potwierdzenie hipotezy o paliwie w scenie [[zasada-druga|Zasada druga]] jest teraz pełne (95 → 100). Nowe pytanie: czy Grzesznicy znali zwyczaje autobusu, zanim Dante zapytał (60).
+
 ## 2026-11-28 — Canto I: Pokład autobusu
 
 Etap [[poklad-autobusu|Pokład autobusu]] (scena [[to-byl-moj-wybor|To był mój wybór]]) pokazuje, po co był rozkaz „tylko tyle, żeby nie pomarli”. Pokonanych zbirów z [[zaulki|Zaułków]] układa się przed [[mephistopheles|Mephistophelesem]], a autobus otwiera paszczę i „dosłownie przeżuwa ludzi”. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Na pytanie [[dante|Dantego]], czy kogoś zatrudniono pod przymusem, Sinclair odpowiada „To był mój wybór”, ale brzmi, jakby przekonywał samego siebie. [[don-quixote|Don Quixote]] walczyłaby „i bez zatrudnienia”. Dante wspomina życie sprzed czasu, gdy „wymieniono mu głowę”.

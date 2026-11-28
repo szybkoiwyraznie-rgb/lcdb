@@ -5,11 +5,11 @@ tytul: Czego łaknie Mephistopheles?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair]
-sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor]
+sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu]
-frakcje: [limbus-company]
-pojecia: [lustro, tozsamosci]
+epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina]
+frakcje: [limbus-company, lobotomy-corporation]
+pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
 tagi: [autobus]
 interpretacje:
@@ -28,6 +28,13 @@ interpretacje:
     zmiana: Etap 1-3 pokazuje, jak napad karmi Mefiego — pokonanych układa się przed paszczą autobusu.
     poprzednio: |
       Grzesznicy mają napastników pokonać, ale nie zabić ([[zasada-druga|Zasada druga]]). Jak napad ma nakarmić Mefiego, opowieść jeszcze nie pokazała.
+  - data: "2026-11-28 23:00"
+    fragment: Paszcza
+    zmiana: W Etapie 1-4 Faust wyjaśnia, że krew i mięśnie też są paliwem, ale Enkefalinę daje mózg i rdzeń, i to tym więcej, im więcej w nich życia. Hipoteza o żywych ofiarach została rozstrzygnięta.
+    pewnosc_poprzedniego: 70
+    pewnosc: 95
+    poprzednio: |
+      Kilka szczegółów wskazuje na to, że liczy się, by ofiary żyły. Vergilius każe bić napastników „tylko tyle, żeby nie pomarli”. Dante zauważa, że „z jakiegoś powodu nie dobijamy ich od razu”, i układa się ich „na wpół przytomnych”. Przed paszczą leżą jednak także ludzie „już pocięci na kawałki”, a autobus je wszystkich bez wyboru. Możliwe więc, że żywi są po prostu lepszym, świeższym jedzeniem, albo że zakaz zabijania ma jeszcze inny powód, którego opowieść nie zdradziła. Nie wiadomo też, czy ten sam głód kryje się za „produktem ubocznym”, z którego według Faust Grzesznicy mogą czerpać siłę.
 utworzono: 2026-11-28
 ---
 
@@ -89,6 +96,19 @@ W końcu paszcza otwiera się na całą szerokość, a autobus zaczyna dosłowni
 W Etapie 1-3 głód Mefiego zostaje nazwany wprost. Pokonanych zbirów z [[zaulki|Zaułków]] układa się „na wpół przytomnych” przed autobusem. Jego bok rozchyla się w paszczę, a autobus „przeżuwa ludzi. Łapczywie, w pośpiechu” ([[to-byl-moj-wybor|To był mój wybór]]). Jedzeniem, którego brakowało, i paliwem, o którym mówił [[vergilius|Vergilius]], są ludzie. Słowo „spożywa”, które [[faust|Faust]] ujęła w cudzysłów, okazuje się dosłowne. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Nikt z Limbus Company niczego nie tłumaczy.
 }}
 
-{{model pewnosc=70 pytanie="Czy Mefi musi jeść ludzi żywych?"
-Kilka szczegółów wskazuje na to, że liczy się, by ofiary żyły. Vergilius każe bić napastników „tylko tyle, żeby nie pomarli”. Dante zauważa, że „z jakiegoś powodu nie dobijamy ich od razu”, i układa się ich „na wpół przytomnych”. Przed paszczą leżą jednak także ludzie „już pocięci na kawałki”, a autobus je wszystkich bez wyboru. Możliwe więc, że żywi są po prostu lepszym, świeższym jedzeniem, albo że zakaz zabijania ma jeszcze inny powód, którego opowieść nie zdradziła. Nie wiadomo też, czy ten sam głód kryje się za „produktem ubocznym”, z którego według Faust Grzesznicy mogą czerpać siłę.
+{{model pewnosc=95 pytanie="Czy Mefi musi jeść ludzi żywych?"
+Kilka szczegółów wskazywało, że liczy się, by ofiary żyły: rozkaz „tylko tyle, żeby nie pomarli”, „na wpół przytomne ciała” i to, że „z jakiegoś powodu nie dobijamy ich od razu”. Przed paszczą leżeli jednak także ludzie „już pocięci na kawałki”. W Etapie 1-4 Faust to rozstrzyga. Mefi nie musi jeść wyłącznie żywych, bo „krew i mięśnie również nadają się na paliwo”. Żywi dają jednak najwięcej: [[enkefalina|Enkefalinę]] „wydobywa się wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Właściwa odpowiedź na pytanie brzmi więc: nie musi, ale żywi są najlepszym paliwem.
+}}
+
+## Enkefalina
+
+{{dostawa
+:::zapis
+**Faust:** Tak. Enkefalinę wydobywa się wyłącznie z mózgu i rdzenia kręgowego. Wydajność jest tym większa, im więcej w nich życia.
+Więc dlatego Vergilius kazał w miarę możliwości nie zabijać.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energia, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]”. Po upadku tej firmy trudno ją zdobyć, ale Mephistopheles „potrafi wydobyć Enkefalinę z ciała siłą”. Enkefalina daje autobusowi „rozruch i ciąg”, a krew i mięśnie wystarczają do „jazdy ze stałą prędkością” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Na pytanie z tytułu wątku jest więc odpowiedź: Mephistopheles łaknie ludzkich ciał, a najbardziej żywych mózgów i rdzeni. Otwarte zostaje, czym jest „produkt uboczny”, z którego według Faust Grzesznicy mogą czerpać siłę, i skąd ma pochodzić „większość paliwa”, o której Faust mówi „z filii”.
 }}

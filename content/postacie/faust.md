@@ -10,7 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda, czego-laknie-mephistopheles]
 konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
-pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara]
+pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefalina]
 tagi: [kontrakt, gwiazda]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -91,6 +91,12 @@ Faust nie jest bezstronną tłumaczką. Gdy Dante protestuje, że ma „bez szem
 
 {{opracowanie
 To Faust uczy Dantego [[cofanie-zegara|cofania zegara]]. Przypomina mu, że zrobił to „już pierwszego dnia”, choć wtedy „zadziałał instynkt”, każe zamknąć oczy i mówi: „W istocie drzwi są wszędzie. Ale widzi je tylko pan. Albowiem na pańskim niebie gwiazdy jeszcze nie zgasły”. Znów wie o Dantem więcej, niż on sam ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]], [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
+## Na Enkefalinie
+
+{{opracowanie
+Faust zna Mephistophelesa od środka. Na pytanie Dantego, czy autobus jeździ „na krwi albo białku”, objaśnia, że na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]. Mówi, że Enkefalinę wydobywa się „wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia”. Uprzedza też następne pytanie Dantego, zanim ten je zada. Opisuje konstrukcję silnika, który zużywa Enkefalinę „możliwie najwolniej”, a krew i mięśnie spala „do jazdy ze stałą prędkością”. Na głód [[rodion|Rodion]] odpowiada, że posiłki są „wydzielane w stosownych porcjach”. Na słowa Dantego, że czeka ją „sporo roboty”, mówi o sobie w trzeciej osobie: „Dla Faust nic nie jest trudem” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 ## Akta Grzesznika

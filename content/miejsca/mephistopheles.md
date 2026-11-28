@@ -5,7 +5,7 @@ tytul: Mephistopheles
 rodzaj: autobus
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, charon, vergilius, sinclair, don-quixote, hong-lu, ryoshu, meursault]
 watki: [kim-sa-przybysze-z-autobusu, skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [lustro, tozsamosci, cofanie-zegara]
+pojecia: [lustro, tozsamosci, cofanie-zegara, enkefalina]
 tagi: [autobus]
 frakcja: limbus-company
 konteksty: [faust-goethego, boska-komedia]
@@ -70,6 +70,19 @@ Po walce [[charon|Charon]] mówi, że „Mefi by się przebił, gdyby po prostu 
 
 {{opracowanie
 W Etapie 1-3 widać, czym autobus się karmi. Bok Mephistophelesa „rozchyla się na pół” i okazuje się paszczą. Autobus „dosłownie przeżuwa” ułożonych przed nim ludzi, napastników z [[zaulki|Zaułków]], przytomnych i pociętych na kawałki ([[to-byl-moj-wybor|To był mój wybór]]).
+}}
+
+## Enkefalina
+
+{{dostawa
+:::zapis
+**Faust:** Enkefalina jest potrzebna do rozruchu i ciągu, a pozostała materia biologiczna służy do jazdy ze stałą prędkością. Taka konstrukcja pozwala zużywać Enkefalinę możliwie najwolniej.
+**Yi Sang:** Hybryda, rzekłbym.
+:::
+}}
+
+{{opracowanie
+Mephistopheles jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała upadła [[lobotomy-corporation|Lobotomy Corporation]]. Potrafi ją „wydobyć z ciała siłą”, wyłącznie z mózgu i rdzenia kręgowego, tym więcej, „im więcej w nich życia”. Krew i mięśnie też idą na paliwo, do „jazdy ze stałą prędkością”. Większość paliwa ma jednak według [[faust|Faust]] pochodzić „z filii” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Dante ocenia, że autobus „rozprawiał się z ciałami sprawniej niż Grzesznicy”.
 }}
 
 ## Imię

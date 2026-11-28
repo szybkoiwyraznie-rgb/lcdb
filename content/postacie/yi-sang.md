@@ -9,7 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
-pojecia: [lustro, tozsamosci]
+pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [lustro-yi-sanga]
 tagi: [autobus]
 interpretacje:
@@ -67,6 +67,12 @@ Na prezentacji podaje tylko imię („Zwą mnie Yi Sang”), a na zdziwienie Dan
 
 {{opracowanie
 Gdy [[faust|Faust]] zapewnia, że zapożyczone [[tozsamosci|Tożsamości]] nie odbiorą Grzesznikom panowania nad sobą, Yi Sang dopowiada: „Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+## Hybryda
+
+{{opracowanie
+Wyjaśnienia [[faust|Faust]] o silniku, który do rozruchu zużywa [[enkefalina|Enkefalinę]], a do jazdy krew i mięśnie, Yi Sang podsumowuje dwoma słowami: „Hybryda, rzekłbym” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). O tym, co autobus robi z ludźmi, nie mówi nic, za to rozumie, jak działa jego konstrukcja.
 }}
 
 ## Akta Grzesznika

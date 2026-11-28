@@ -63,6 +63,12 @@ Narracja przedstawia Gregora jako „Grzesznika z robaczą ręką”. Dante, zag
 Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę Gregor jęczy: „No nie… Po co w ogóle wyrywasz się z takim pytaniem?”. Wie, że w tym autobusie każde pytanie może skończyć się nowym zakazem ([[zasada-druga|Zasada druga]]).
 }}
 
+## Bo to my tu harujemy
+
+{{opracowanie
+Na słowa [[faust|Faust]], że „dla Faust nic nie jest trudem”, Gregor odpowiada: „Bo to my tu harujemy…”. Pierwszy zauważa też nadchodzącą bandę i woła do Dantego: „Hej! Szefie! Znowu idą!” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Gregor mówi do Kierownika „Szefie”, jakby do brygadzisty.
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

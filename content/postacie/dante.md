@@ -10,7 +10,7 @@ dzielnica: dystrykt-4
 miejsca: [ciemny-las, mephistopheles]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
 konteksty: [boska-komedia]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, enkefalina]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 utworzono: 2026-11-27
@@ -107,6 +107,12 @@ Po „prośbie, która brzmiała jak groźba”, Dante przeszedł „pod rząd k
 
 {{opracowanie
 Dante uczestniczy w karmieniu autobusu, choć go nie rozumie. Mówi „zaczynamy układać” pokonanych przed Mephistophelesem, i to „z jakiegoś powodu”, którego nie zna. Widok przeżuwanych ludzi skłania go do pytania, jak Grzesznicy „tu trafili”: „Nikogo z was nie zatrudniono pod przymusem, prawda?”. W myślach przyznaje, że jego samego „w zasadzie zatrudniono pod przymusem”, i mówi, że nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+## Czym jest ten autobus
+
+{{opracowanie
+Dante „podziwia” Mephistophelesa, który „rozprawiał się z ciałami sprawniej niż Grzesznicy”, i w końcu pyta, czym jest autobus. Zgaduje, że jeździ „na krwi albo białku”. Wyjaśnienia [[faust|Faust]] o [[enkefalina|Enkefalinie]] przyjmuje bez sprzeciwu, sam łączy je z rozkazem Vergiliusa, a z reszty „niewiele wchodziło mu do głowy”. Kwituje to tylko: „…Skomplikowana sprawa” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 ## Imię

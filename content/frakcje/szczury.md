@@ -66,6 +66,10 @@ Tym razem chuligani mają też głos. W autobus wali Zbir-rachmistrz, który daj
 W następnym etapie, [[poklad-autobusu|Pokład autobusu]], pokonanych zbirów układa się przed paszczą autobusu, który ich przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). Zanim Mefi skończy, nadciąga kolejna „zgraja niegodziwców”. Zestawienie wymienia trzech chuliganów, po jednym z każdego rodzaju: „Chuligan Liczący Liczby”, „Ostry Chuligan” i „Wygłodniały Chuligan”, z tymi samymi ciosami co wcześniej.
 }}
 
+{{opracowanie
+W etapie [[etap-enkefalina|Enkefalina]] przychodzą kolejne dwie grupy, tym razem bez Ostrych. Najpierw dwaj Liczący Liczby i jeden Wygłodniały, potem dwaj Wygłodniali i jeden Liczący Liczby ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
 W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z „Zaułków Dystryktu 4”. Zestawienie wymienia jednak dokładnie tych samych trzech chuliganów, którzy w Prologu walczyli w miejscu, gdzie [[vergilius|Vergilius]] widział „stare znajome Szczury, co się gnieżdżą w Zaułkach”. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
 }}

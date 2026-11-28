@@ -58,6 +58,12 @@ Gdy [[faust|Faust]] wspomina, że po wydobyciu możliwości z lustrzanych świat
 Gdy obok niej trwa rzeź, Rodion martwi się tylko o ubranie: „Krew mi chlapnęła na ciuchy”. Prosi Vergiliusa, by sprzątającym dopisał „pranie moich ciuchów”, bo „krew schodzi gorzej niż wino”, a ubrania „były takie drogie” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
+## Lepsze życie niż my
+
+{{opracowanie
+Gdy autobus się najada, Rodion narzeka na własny głód: „Kiedy ja się ostatnio najadłam do syta… Ta kupa złomu ma lepsze życie niż my…”. Na odpowiedź [[faust|Faust]] o posiłkach „wydzielanych w stosownych porcjach” rzuca: „Przecież od takich porcji siły nie przybywa!”. Okrzyk [[heathcliff|Heathcliffa]] „A kto tu niby ma pełny brzuch?!” udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

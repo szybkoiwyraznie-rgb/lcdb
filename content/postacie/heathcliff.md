@@ -50,6 +50,12 @@ Heathcliff zaczyna kłótnię od uwag o gadulstwie Don Quixote, a kończy ją ma
 Kłótnia z [[ishmael|Ishmael]] nie wygasła. Gdy Ishmael narzeka, że wokół niej „same tępaki”, Heathcliff od razu odpowiada: „…Coś ty powiedziała?” ([[zasada-druga|Zasada druga]]).
 }}
 
+## Pełny brzuch
+
+{{opracowanie
+Z daleka, przy karmieniu autobusu, Heathcliff dorzuca do narzekań [[rodion|Rodion]] na głód: „A kto tu niby ma pełny brzuch?!”. Rodion udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
 ## Akta Grzesznika
 
 {{dostawa
