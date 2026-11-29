@@ -4,7 +4,7 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 
 ---
 
-## Mapa dziesięciu działów
+## Mapa jedenastu działów
 
 | Katalog | `typ` | Co opisuje w świecie *Limbus Company* |
 |---|---|---|
@@ -17,6 +17,7 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 | `dzielnice/` | `dzielnica` | Geografia wielkiej skali: Dystrykty Miasta (`numer_dzielnicy: 1–26`), Gniazda, Zaułki i inne obszary |
 | `miejsca/` | `miejsce` | Konkretne miejsca: autobus *Mephistopheles*, ciemny las, stacje, budynki, warsztaty |
 | `konteksty/` | `kontekst` | Pierwowzory literackie, mitologiczne, filozoficzne i religijne (*Boska komedia*, *Eneida*, statek Tezeusza…) — wyłącznie w zakresie motywów już obecnych w poznanych scenach |
+| `tozsamosci/` | `tozsamosc` | Tożsamości Grzeszników zapożyczone z Lustra: opis i słowa dosłownie, nazwy ciosów, bez liczb (pola `grzesznik`, `kolejnosc`, `zapis` — ADR 0022, 0023) |
 | `pojecia/` | `pojecie` | Zjawiska i pojęcia świata poznane w opowieści: kontrakt z Dantem, cofanie zegara, Lustro, Tożsamości, prawa i tabu Miasta |
 
 Dodatkowo plik **`content/co-nowego.md`** prowadzi zwięzły dziennik nowych odsłon opowieści wyświetlany na stronie głównej i pod trasą `#/co-nowego` (ADR 0014).
