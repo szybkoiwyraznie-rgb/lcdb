@@ -4,10 +4,10 @@ slug: czego-laknie-mephistopheles
 tytul: Czego łaknie Mephistopheles?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor]
-sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch]
+postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri]
+sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri]
+epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
@@ -129,3 +129,25 @@ W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energ
 {{opracowanie
 Etap później okazuje się, skąd ma pochodzić „większość paliwa”, o której Faust mówiła „z filii”. Autobus jedzie do „dawnych filii Lobotomy Corporation” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]). [[dante|Dante]] przypuszcza, że „została tam też Enkefalina”. [[sinclair|Sinclair]] pyta z ulgą: „nie będziemy już musieli… mielić ludzi?”. Nikt mu nie odpowiada. Wiadomo tylko, że zanim autobus ruszył, „brzuszek Mefiego” musiał być „pełny”, a napełnili go ludzie z Zaułków.
 }}
+
+## Deser
+
+{{dostawa
+:::zapis
+> Gościem okazała się Fikserka imieniem Yuri, która niegdyś pracowała w Lobotomy Corporation. Patrzyła spokojnie, jak autobus pożera trupy, jakby znała ten widok, więc musiała sporo przejść. I właśnie ta Yuri, zerknąwszy na mapę, nagle zaczęła nerwowo spoglądać w stronę fotela kierowcy…
+:::
+
+:::zapis
+**Vergilius:** …Zdaje się, że pora na deser dla Mephistophelesa.
+**Vergilius:** Wysiadać… Trzeba go jeszcze dokarmić.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-6 narracja nazywa posiłek Mefiego wprost: autobus „pożera trupy”. Ludzi z Zaułków, którymi napełnił się „brzuszek Mefiego”, nie trzeba więc było utrzymać przy życiu do końca. Rozstrzyga to ostatnią wątpliwość z Etapu 1-3. Mefi je także zabitych, choć według Faust żywi dają najwięcej Enkefaliny ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). [[yuri|Yuri]] patrzy na to „spokojnie, jakby znała ten widok”.
+}}
+
+{{opracowanie
+Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|Zaułków]], [[vergilius|Vergilius]] nie pozwala [[charon|Charon]] go przejechać. Nazywa go „deserem dla Mephistophelesa” i mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Mefi jada więc nie tylko wtedy, gdy staje z głodu. Vergilius karmi go zawsze, gdy nadarzy się okazja, a napastnicy sami się do tego zgłaszają.
+}}
+

@@ -72,6 +72,10 @@ Po walce [[charon|Charon]] mówi, że „Mefi by się przebił, gdyby po prostu 
 W Etapie 1-3 widać, czym autobus się karmi. Bok Mephistophelesa „rozchyla się na pół” i okazuje się paszczą. Autobus „dosłownie przeżuwa” ułożonych przed nim ludzi, napastników z [[zaulki|Zaułków]], przytomnych i pociętych na kawałki ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
 
+{{opracowanie
+W Etapie 1-6 Mefi jest już najedzony, ale [[vergilius|Vergilius]] uważa, że „trzeba go jeszcze dokarmić”. Zbira, który chce się „przejechać” autobusem, nazywa „deserem dla Mephistophelesa”. Narracja mówi przy tym wprost, że autobus „pożera trupy” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
 ## Enkefalina
 
 {{dostawa

@@ -8,7 +8,7 @@ pierwsze_wystapienie: pierwszy-loch
 miejsca: [mephistopheles, filie-l-corp]
 frakcje: [lobotomy-corporation]
 pojecia: [fikserzy]
-tagi: [fikserzy, l-corp, autobus]
+tagi: [fikserzy, l-corp, autobus, mapa]
 utworzono: 2026-11-28
 ---
 
@@ -56,3 +56,30 @@ Yuri nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, 
 {{model pewnosc=55 pytanie="Czy kontrakt Yuri zawarła z Limbus Company?"
 Faust mówi, że „uznała”, że przyda się przewodnik, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Fikserzy według Ishmael pracują za „marną pensyjkę”, czyli najpewniej na zlecenie. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy Yuri „trafi coś grubego” w „starej pracy”. To brzmi tak, jakby ktoś płacił Yuri za to, co znajdzie w filiach, a niekoniecznie Limbus Company. Opowieść nie mówi, z kim Yuri podpisała kontrakt.
 }}
+
+## Mapa
+
+{{dostawa
+:::zapis
+**Yuri:** To ja mam mapę… Skąd państwo wiedzą, którędy jechać?
+:::
+
+:::zapis
+**Yuri:** Bo ciągle jedziemy w dziwnych kierunkach! Proszę spojrzeć na mapę. Mamy jechać na południowy wschód, a…
+:::
+
+:::zapis
+**Yuri:** …Czyli po prostu ktoś tu nie umie czytać mapy i myli kierunki.
+**Ishmael:** Wyjęła mi pani to z ust.
+Yuri i Ishmael jednocześnie łapią się za czoło, jakby się wcześniej umówiły.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-6 [[dante|Dante]] zauważa, że Yuri patrzyła „spokojnie, jak autobus pożera trupy, jakby znała ten widok”, i wnioskuje, że „musiała sporo przejść”. Widok paszczy jej nie rusza. Rusza ją dopiero mapa. Yuri ma ją w rękach i widzi, że [[mephistopheles|autobus]] jedzie „w dziwnych kierunkach”, a nie „na południowy wschód”. [[charon|Charon]] nazywa ją „Różową”, a jej mapę „dziwnym papierem”, i jedzie dalej według przeczucia. Yuri się nie poddaje: „Ale przecież kierunek jest zły…” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
+{{opracowanie
+Na słowa, że ktoś tu „nie umie czytać mapy”, [[ishmael|Ishmael]] odpowiada: „Wyjęła mi pani to z ust”. Obie „jednocześnie łapią się za czoło, jakby się wcześniej umówiły”. Etap wcześniej Ishmael szydziła z Yuri na każdym kroku. Teraz pierwszy raz się z nią zgadza.
+}}
+

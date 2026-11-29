@@ -76,6 +76,10 @@ Gdy autobus się najada, narzeka: „Kiedy ja się ostatnio najadłam do syta…
 Na ostrzeżenie Ishmael przed „Upadłym Skrzydłem” macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe” ([[skrzydla|Skrzydła]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
+{{opracowanie
+Gdy [[yuri|Yuri]] i Ishmael razem łapią się za czoło, Rodion żartuje, ale do kogo innego: „O! Nasza pani kierowca znalazła sobie koleżankę?”. W kłótni o mapę widzi początek znajomości, a nie spór ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
 ## Relacje
 
 {{opracowanie

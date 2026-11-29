@@ -106,6 +106,19 @@ Powód rozkazu wyjaśnia dopiero Faust. [[enkefalina|Enkefalinę]], na której j
 Vergilius zapowiada gościa, wychylając głowę przez okno autobusu: „Hej! Kończcie już. Zaraz zjawi się gość”. Przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić „wyryć [[aspekt|Aspekt]]”, a z [[zlote-galezie|Złotymi Gałęziami]] „nie będzie to już nic trudnego”. Dante wzdycha, że do „tych ludzi” chyba nigdy nie przywyknie. Vergilius radzi: „Lepiej szybko przywyknąć, Dante. Będzie panu łatwiej”. Potem każe Charon ruszać, bo „gość zajął miejsce” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
+## Deser
+
+{{dostawa
+:::zapis
+**Vergilius:** …Zdaje się, że pora na deser dla Mephistophelesa.
+**Vergilius:** Wysiadać… Trzeba go jeszcze dokarmić.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-6 Vergilius nie wtrąca się w spór [[yuri|Yuri]] i [[charon|Charon]] o drogę. Odzywa się dopiero wtedy, gdy Charon chce przejechać „przeszkodę”: „Nie, Charon. Zaczekaj”. Zbir z Zaułków, który chce się „przejechać” autobusem, jest dla niego „deserem dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
 ## Imię
 
 {{model

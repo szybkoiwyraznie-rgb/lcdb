@@ -5,7 +5,7 @@ tytul: Szczury
 rodzaj: ugrupowanie
 dzielnice: [zaulki, dystrykt-4]
 postacie: [vergilius, ishmael, dante]
-epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa]
 tagi: [zaulki]
 interpretacje:
   - data: "2026-11-28 21:00"
@@ -72,6 +72,10 @@ W etapie [[etap-enkefalina|Enkefalina]] przychodzą kolejne dwie grupy, tym raze
 
 {{opracowanie
 Zestawienie przeciwników etapu [[etap-yuri|Yuri]] przynosi nowego chuligana. Najpierw przychodzą trzej znajomi, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Potem ci sami trzej i czwarty: „Chuligan z Wielkim Łbem”. Ma trzy ciosy, więcej niż którykolwiek z pozostałych. „Obuch” to uderzenie tępą bronią, „Ciężki Cios” to cios zadany z całej siły, a „Blok” to zasłona. Jako jedyny z bandy nie tylko atakuje, ale i się zasłania. Etap kończy się przed starciem, gdy autobus właśnie przyjął gościa ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+W etapie [[etap-mapa|Mapa]] znów przychodzą dwie grupy. Pierwsza to trzej znajomi, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Głos ma „Wygłodniały zbir”, który woła „Fajny autobusik! Dajcie się przejechać!”, więc to najpewniej jeden z Wygłodniałych ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch Chuliganów z Wielkim Łbem i ktoś, kto do chuliganów nie należy: „Obdarty Rozbity Żołnierz”. Ma dwa tnące ciosy, „Zamach” i „Rozcięcie”. Nazwa mówi, że był kiedyś żołnierzem, którego oddział rozbito, a teraz chodzi w łachmanach po Zaułkach. Kto go rozbił i czy przystał do bandy, zestawienie nie mówi.
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"

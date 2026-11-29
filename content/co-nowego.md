@@ -1,3 +1,9 @@
+## 2026-11-29 — Canto I: Mapa
+
+W etapie [[etap-mapa|Mapa]] (scena [[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]) [[yuri|Yuri]] ma mapę, ale [[charon|Charon]] prowadzi autobus według przeczucia, „tam, dokąd wiedzie serce”. [[don-quixote|Don Quixote]] przyznaje jej rację, a Yuri i [[ishmael|Ishmael]] pierwszy raz się w czymś zgadzają. Na drodze staje wygłodniały zbir, a [[vergilius|Vergilius]] nazywa go „deserem dla Mephistophelesa”, którego „trzeba jeszcze dokarmić”. Narracja mówi wprost, że autobus „pożera trupy” ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Zestawienie przeciwników przynosi kogoś spoza bandy chuliganów: „Obdartego Rozbitego Żołnierza” ([[szczury|Szczury]]).
+
+[[faust|Faust]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-faust|„LCB Grzesznik”]]. Na jej stronie są wszystkie jej słowa, od „Geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle” po „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Nowe hipotezy: czy Charon naprawdę zna drogę (45), czy gwiazdy, które Faust „niegdyś lubiła obserwować”, łączą się z gwiazdą Dantego (40) i czy słowa Faust odwracają zakład bohatera Goethego (45).
+
 ## 2026-11-28 — Grzesznicy mają własny dział
 
 Dwunastka z autobusu ma teraz własny dział: [Grzesznicy](#/grzesznicy). To galeria w kolejności, w jakiej przedstawiają ich akta, od [[yi-sang|Yi Sanga]] do [[gregor|Gregora]]. Przy każdym jest literacki pierwowzór, krótki portret i Tożsamości, które dotąd przybrał. Lista postaci pokazuje pozostałych: przewodników, Fikserów i mieszkańców Miasta.

@@ -32,3 +32,8 @@ Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozy
 {{opracowanie
 Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wystarczy mrugnąć światłami autobusu, by ktoś zaczął walić w jego poszycie z żądaniem: „Zostawić wszystko i wyłazić!”. Napad to tu chleb powszedni. Zbir-rachmistrz i Bystry zbir mają groźne zamiary, ale nie potrafią doliczyć do trzydziestu, co [[ishmael|Ishmael]] kwituje jednym słowem: „tępaki” ([[zasada-druga|Zasada druga]]). To pierwsi mieszkańcy Zaułków, których kronika widzi z bliska. Wcześniej znała je tylko ze słów [[vergilius|Vergiliusa]] o Szczurach i z akt [[rodion|Rodion]].
 }}
+
+{{opracowanie
+W Etapie 1-6 na drodze autobusu staje „Wygłodniały zbir” z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że dla [[vergilius|Vergiliusa]] jest „deserem dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok chuliganów zestawienie wymienia „Obdartego Rozbitego Żołnierza”, w Zaułkach znajdzie się więc miejsce i dla żołnierza z rozbitego oddziału ([[szczury|Szczury]]).
+}}
+

@@ -68,6 +68,10 @@ Zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem gł
 W [[yuri|Yuri]] od razu rozpoznaje Fikserkę: „Zda mi się, żeś ty Fikserką!”, i dodaje, że od Fikserów „bije woń szlachetnych bohaterów”. Ishmael odpowiada: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Don Quixote nie odpowiada ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
+{{opracowanie
+Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce”, Don Quixote od razu przyznaje jej rację: „Racja! Wszyscy winniśmy podążać tam, dokąd wiedzie serce!”. Mapa [[yuri|Yuri]] jej nie obchodzi ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
 ## Relacje
 
 {{opracowanie

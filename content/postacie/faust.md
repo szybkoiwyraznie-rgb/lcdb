@@ -86,6 +86,10 @@ Na pytanie Dantego, czy autobus jeździ „na krwi albo białku”, objaśnia, �
 To Faust sprowadza [[yuri|Yuri]]: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”. Ogłasza cel, „dawne filie Lobotomy Corporation” ([[filie-l-corp|Filie L Corp.]]), poprawia Gregora („Nie potwory, tylko Anomalie” — [[anomalie|Anomalie]]) i wie, że w najgłębszej części filii leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać” ([[zlote-galezie|Złote Gałęzie]]). Gdy Dante męczy się z pamięcią, uspokaja go: „Kiedy przyjdzie pora, wszystkiego się pan dowie” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
+{{opracowanie
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+}}
+
 ## Relacje
 
 {{opracowanie

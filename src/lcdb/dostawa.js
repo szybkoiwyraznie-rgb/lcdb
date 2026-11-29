@@ -40,7 +40,9 @@ export const KONCOWKI_ARCHIWOW = {
  */
 export function rozpoznajRodzajSekcji(tekst) {
   const wiersze = String(tekst ?? '').split('\n');
-  const naglowek = wiersze.find((w) => w.trim() !== '') ?? '';
+  const niepuste = wiersze.filter((w) => w.trim() !== '');
+  // Tytuł `# …` nad nagłówkiem bloku (`## Katalog …`, `## Piosenka: …`) — rozstrzyga nagłówek bloku.
+  const naglowek = (/^#\s/.test(niepuste[0] ?? '') && /^##\s+(?:Katalog\b|Piosenka:)/.test(niepuste[1] ?? '')) ? niepuste[1] : (niepuste[0] ?? '');
   if (/^##\s+Piosenka:/.test(naglowek)) return 'piosenka';
   // Katalog Tożsamości (ADR 0022); inny „## Katalog …” (np. E.G.O) to nowy rodzaj — do decyzji.
   if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
@@ -92,7 +94,11 @@ export function rozdzielDostawe(surowy) {
   let etapyBiezace = new Set();
   wiersze.forEach((w, i) => {
     const etap = w.match(ETAP_RE)?.[1];
-    if (i > 0 && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
+    // Sam tytuł `# …` tuż przed blokiem (LC_1_6: „# Limbus Company — Faust: Identity” nad
+    // „## Katalog Identity”) nie jest osobną sekcją — należy do bloku, który zapowiada.
+    const odPoczatku = wiersze.slice(poczatki.at(-1), i).filter((x) => x.trim() !== '' && !SEPARATOR_RE.test(x));
+    const samTytul = odPoczatku.length === 1 && /^#\s+\S/.test(odPoczatku[0]);
+    if (i > 0 && !samTytul && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
       poczatki.push(i);
       etapyBiezace = new Set();
     }

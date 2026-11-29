@@ -38,3 +38,7 @@ Część materiału to świat i postać: imię Tożsamości, opis, nazwy ciosów
 - Każda Tożsamość zostawia na karcie Grzesznika jego głos i nazwy ciosów, a mechanika do kroniki nie przecieka.
 - Archiwum zachowuje komplet liczb na wypadek przyszłej decyzji.
 - Kolejne katalogi (E.G.O, inne Tożsamości) silnik rozpozna albo zatrzyma jako `nieznany`, zamiast doklejać je po cichu do innego archiwum.
+
+## Uzupełnienie (LC_1_6, 2026-11-29)
+
+Od LC_1_6 zbieracz poprzedza katalog tytułem pierwszego stopnia, np. `# Limbus Company — Faust: Identity` nad `## Katalog Identity`. Taki samotny tytuł nie jest osobną sekcją `nieznany`. Należy do bloku, który zapowiada, i trafia do jego archiwum (`rozdzielDostawe`). O rodzaju sekcji rozstrzyga wtedy nagłówek bloku (`rozpoznajRodzajSekcji`). To ten sam rodzaj materiału, więc nie ma nowego ADR. Test: `Katalog Tożsamości (ADR 0022)` w `test/silnik.test.js`.

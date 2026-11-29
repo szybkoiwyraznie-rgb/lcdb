@@ -461,6 +461,10 @@ test('Katalog Tożsamości (ADR 0022): osobna sekcja dostawy, opis i kwestie na 
   assert.equal(rodzajPoNazwie(nazwa), 'tozsamosc');
   // Inny katalog (np. E.G.O) to nowy rodzaj — nie zgadujemy.
   assert.equal(rozpoznajRodzajSekcji('## Katalog E.G.O\n\n### Coś'), 'nieznany');
+  // LC_1_6: tytuł `# … Identity` nad katalogiem należy do katalogu, a nie tworzy sekcji `nieznany`.
+  const zTytulem = rozdzielDostawe(`${dostawa.split('## Katalog Identity')[0]}# Limbus Company — Faust: Identity\r\n\r\n## Katalog Identity${dostawa.split('## Katalog Identity')[1]}`);
+  assert.deepEqual(zTytulem.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
+  assert.ok(zTytulem[2].tekst.startsWith('# Limbus Company — Faust: Identity'));
 
   const tekst = sekcje[2].tekst;
   assert.deepEqual(reg.rozbierzTozsamosci(tekst), [{ nazwa: 'LCB Grzesznik', grzesznik: 'Yi Sang', nazwy: ['Odbicie', 'Garda', 'Przekaz Informacji'] }]);

@@ -88,6 +88,10 @@ Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpo
 Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o „Upadłym Skrzydle”, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników „bezsensowną” i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
 }}
 
+{{opracowanie
+Etap później stoi już po stronie [[yuri|Yuri]]. Gdy Yuri stwierdza, że ktoś tu „nie umie czytać mapy i myli kierunki”, Ishmael odpowiada: „Wyjęła mi pani to z ust”. Obie „jednocześnie łapią się za czoło, jakby się wcześniej umówiły”. Ishmael nie przeprasza za wcześniejsze docinki, ale też ich nie powtarza. Niechęć, którą okazała przy pierwszym spotkaniu, nie przeszkadza jej przyznać Yuri racji, gdy ta mówi rozsądnie ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
 ## Relacje
 
 {{opracowanie

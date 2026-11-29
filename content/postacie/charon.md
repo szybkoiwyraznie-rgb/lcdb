@@ -9,7 +9,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 konteksty: [boska-komedia]
 watki: [czego-laknie-mephistopheles]
-tagi: [autobus]
+tagi: [autobus, mapa]
 utworzono: 2026-11-27
 ---
 
@@ -51,6 +51,36 @@ To Charon wie, dlaczego autobus stoi: „Nie ma jedzenia. Mefi głodny”. Na po
 
 {{opracowanie
 Gdy Vergilius każe ruszać, Charon odpowiada: „Brzuszek Mefiego pełny. Charon pełna para” ([[pierwszy-loch|Pierwszy loch]]). Tym razem mówi o sobie w trzeciej osobie, a o autobusie czule, jak o zwierzęciu, które właśnie się najadło.
+}}
+
+## Przeczucie Charon
+
+{{dostawa
+:::zapis
+**Charon:** Przeczucie. Przeczucie Charon.
+**Yuri:** Że co?!
+**Charon:** Różowa. Czemu zasłaniasz Charon dziwnym papierem.
+:::
+
+:::zapis
+**Charon:** Tam, dokąd wiedzie serce. Tam prawdziwa droga leży.
+:::
+
+:::zapis
+**Charon:** Różowa ciągle trajkocze. A ja znam drogę.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-6 okazuje się, że Charon nie prowadzi według mapy. Gdy [[yuri|Yuri]] pyta, skąd wiadomo, „którędy jechać”, autobus tylko „przyspiesza”, a Charon odpowiada: „Przeczucie. Przeczucie Charon”. Mapę nazywa „dziwnym papierem”, a Yuri „Różową”. Charon nadaje innym własne przezwiska tak jak autobusowi („Mefi”) i Vergiliusowi („Werg”). Na mapę zerka tylko „na chwilę”, po czym mówi: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
+{{opracowanie
+Gdy na drodze znów staje „przeszkoda”, Charon pyta tak jak w Etapie 1-1: „Brum-brum?”. Tym razem [[vergilius|Vergilius]] odpowiada: „Nie, Charon. Zaczekaj”. Przeszkoda okazuje się „deserem dla Mephistophelesa”.
+}}
+
+{{model pewnosc=45 pytanie="Czy Charon naprawdę zna drogę?"
+Yuri jest pewna, że Charon „nie umie czytać mapy i myli kierunki”, a [[ishmael|Ishmael]] się z nią zgadza. Dotąd jednak autobus zawsze dojeżdżał tam, dokąd miał, a Charon wiedziała o celu tylko z tego, co powiedział jej „Werg” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Może więc kierować się czymś, czego mapa nie pokazuje. Może to zwykła ignorancja ubrana w ładne słowa. [[vergilius|Vergilius]], który zwykle rozstrzyga takie spory, tym razem milczy, dopóki na drodze nie pojawi się zbir. Opowieść nie mówi jeszcze, kto miał rację.
 }}
 
 ## Imię
