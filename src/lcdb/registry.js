@@ -536,7 +536,8 @@ export function czyArchiwumPiosenki(sciezka) {
 export const PRZECIWNICY_RE = /-przeciwnicy\.md$/;
 const ETAP_PRZECIWNIKOW_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·\s+(.+?)\s*$/;
 const PRZECIWNIK_RE = /^####\s+(.+?)\s*$/;
-const UMIEJETNOSC_RE = /^#####\s+Umiejętność:\s+(.+?)\s*$/;
+// Krotność ciosu w nawiasie („Obuch (×3)”, LC_1_5) to liczba, nie część nazwy.
+const UMIEJETNOSC_RE = /^#####\s+Umiejętność:\s+(.+?)(?:\s+\(×\d+\))?\s*$/;
 
 export function czyArchiwumPrzeciwnikow(sciezka) {
   return PRZECIWNICY_RE.test(String(sciezka ?? ''));

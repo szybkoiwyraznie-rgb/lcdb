@@ -309,7 +309,7 @@ test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigd
   const tekst = [
     '# Prolog — deploymenty misji', '', '### Etap 0-2 · Prezentacja', '', '- **Fala 1:** Chuligan A ×1 (poz. 1)', '',
     '#### Chuligan A', '', '| HP | 48 |', '', '##### Umiejętność: Rąbanka', '', '| 1 | Pycha | Cięcie |', '',
-    '### Etap 0-3 · W drogę', '', '#### Chuligan A', '', '##### Umiejętność: Obuch', '', '#### Chuligan B', '', '##### Umiejętność: Rąbanka',
+    '### Etap 0-3 · W drogę', '', '#### Chuligan A', '', '##### Umiejętność: Obuch (×3)', '', '#### Chuligan B', '', '##### Umiejętność: Rąbanka',
   ].join('\n');
   const etapy = rozbierzPrzeciwnikow(tekst);
   assert.deepEqual(etapy.map((e) => [e.numer, e.tytul, e.przeciwnicy.map((p) => p.nazwa)]), [
