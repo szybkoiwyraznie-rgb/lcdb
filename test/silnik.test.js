@@ -27,6 +27,8 @@ test('slugify sprowadza polskie znaki do ASCII i pilnuje wzorca SLUG_RE', () => 
   assert.equal(slugify('Złota Gałąź'), 'zlota-galaz');
   assert.equal(slugify('  Dzielnica 4 — Zaułki!  '), 'dzielnica-4-zaulki');
   assert.equal(slugify('Pieśń I: Wyrzutek'), 'piesn-i-wyrzutek');
+  assert.equal(slugify('LCB Grzesznik — Ryōshū'), 'lcb-grzesznik-ryoshu');
+  assert.equal(slugify('Mephistophélès'), 'mephistopheles');
   for (const t of ['Złota Gałąź', 'Mężczyzna o Czerwonych Oczach', 'Dystrykt 4']) {
     assert.match(slugify(t), SLUG_RE);
   }

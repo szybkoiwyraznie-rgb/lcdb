@@ -1,3 +1,9 @@
+## 2026-11-29 — Canto I: Fikserzy 8. stopnia
+
+W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] (scena [[slowko-na-stronie|Słówko na stronie]]) [[vergilius|Vergilius]] tuż przed zejściem do [[filie-l-corp|filii]] bierze [[dante|Dantego]] na stronę. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, a o [[aya|Ayi]] i [[hopkins|Hopkinsie]] mówi: „Proszę ich wykorzystywać, ale nie polegać na nich”. Dantemu wyznaje, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać”.
+
+[[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|„LCB Grzesznik”]]. Na jej stronie są wszystkie jej słowa, od „Pokażę, czym jest sztuka” po „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”. Doszło też wyjaśnienie łacińskiej maksymy *ars longa, vita brevis*. [[rozbici-zolnierze|Rozbici Żołnierze]] mają nowe przydomki. Hipoteza, że to weterani dawnego G Corp., się wzmocniła (60 → 70). Nowe hipotezy: czy ostrzeżenie Vergiliusa dotyczy także Yuri (60) i dlaczego sprowadził Fikserów, którym każe nie ufać (50).
+
 ## 2026-11-29 — Canto I: Przewodnicy
 
 W etapie [[etap-przewodnicy|Przewodnicy]] autobus dociera do ruin [[filie-l-corp|dawnej filii L Corp.]]. [[charon|Charon]] chwali się, że „jednak znała drogę”, a [[yuri|Yuri]] przypomina, ile się przy tym namęczyła razem z [[sinclair|Sinclairem]]. [[ishmael|Ishmael]] dziwi się, że budynek tak wygląda, skoro od „tamtego” nie mogło minąć wiele czasu. Przy wejściu czekają Fikserzy z biura Yuri, [[aya|Aya]] i [[hopkins|Hopkins]]. Hopkins wita [[vergilius|Vergiliusa]] z zachwytem jako „Szkarłatne Spojrzenie”. Vergilius pokazuje „schody w dół”, oddaje prowadzenie Yuri i zostaje w autobusie, bo przy nim zejście byłoby „wycieczką krajoznawczą” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przed wejściem Grzesznicy walczą z samymi [[rozbici-zolnierze|Rozbitymi Żołnierzami]], wśród których jest nowy „Podły Rozbity Żołnierz”.

@@ -5,9 +5,9 @@ tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]
@@ -57,4 +57,10 @@ W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, kt
 
 {{opracowanie
 W lesie [[pantera|Pantera]] rozpoznała go po przydomku, „Szkarłatne Spojrzenie”, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius „specjalnie załatwił” Fikserów jako przewodników, więc ma też w ich świecie znajomości. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
+}}
+
+## Jedyny, z kim da się porozmawiać
+
+{{opracowanie
+Przed lochem Vergilius pierwszy raz mówi do Dantego jak do kogoś równego. Bierze go na stronę, żeby ostrzec przed Fikserami, których sam sprowadził, i przyznaje: „Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Potem uśmiecha się „krzywo” i wraca do autobusu ([[slowko-na-stronie|Słówko na stronie]]). Zna Fikserów na tyle, by ocenić ich stopień jednym zdaniem. Do Dantego ma zaufanie, którego nie okazuje Grzesznikom.
 }}

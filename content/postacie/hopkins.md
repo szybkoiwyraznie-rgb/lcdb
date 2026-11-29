@@ -25,10 +25,14 @@ Fikser ósmego stopnia ([[fikserzy|Fikserzy]]) z tego samego biura co [[yuri|Yur
 Czeka z Ayą przed [[filie-l-corp|dawną filią L Corp.]]. Gdy Vergilius go przedstawia („Po lewej pan Hopkins”), zaczyna od „Sz… Sz… Sz…”, a potem wyrzuca z siebie: „Szkarłatne Spojrzenie, proszę pana! Poznać pana osobiście to dla mnie, d-doprawdy, zaszczyt…! Tyle o panu słyszałem, a teraz tak, na żywo…”. Vergilius odpowiada mu jednym „Mhm”. Na wezwanie „spiszcie się” odpowiada: „Tak jest! Spiszemy się na medal, Szkarłatne Spojrzenie, proszę pana!” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+Gdy wszyscy witają się z Hopkinsa i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Dla Hopkinsa to żywa legenda, o której wiele słyszał. Poznanie go osobiście to „zaszczyt”. Vergilius nie odwzajemnia entuzjazmu.
+**[[vergilius|Vergilius]].** Dla Hopkinsa to żywa legenda, o której wiele słyszał. Poznanie go osobiście to „zaszczyt”. Vergilius nie odwzajemnia entuzjazmu. Dantemu mówi potem, że Fikserzy 8. stopnia to „popychadła z samego dołu”.
 }}
 
 {{opracowanie

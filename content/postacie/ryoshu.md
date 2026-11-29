@@ -69,6 +69,10 @@ Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic 
 W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z „Przebudzeniem” ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
+{{opracowanie
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: „Malowanie”, „Pryskanie”, „Pociągnięcie Pędzla”. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
+}}
+
 ## Relacje
 
 {{opracowanie

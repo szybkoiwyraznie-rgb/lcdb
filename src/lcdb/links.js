@@ -31,6 +31,9 @@ const TRANSLIT = {
 export function slugify(tytul) {
   return String(tytul)
     .replace(/[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]/g, (ch) => TRANSLIT[ch] ?? ch)
+    // Pozostałe znaki diakrytyczne (makrony w „Ryōshū”, akcenty) zdejmujemy po rozkładzie NFD.
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');

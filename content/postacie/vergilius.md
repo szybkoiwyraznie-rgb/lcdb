@@ -99,6 +99,10 @@ Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „D
 Przed [[filie-l-corp|dawną filią L Corp.]] ucina rozmowy („Koniec pogawędek. Wysiadamy”) i przedstawia czekających Fikserów: „Po lewej pan Hopkins, a po prawej pani Aya”. [[hopkins|Hopkins]] wita go przydomkiem, który Dante słyszał już w lesie od Pantery: „Szkarłatne Spojrzenie, proszę pana! Poznać pana osobiście to dla mnie, d-doprawdy, zaszczyt…!”. Vergilius odpowiada „Mhm”. Pokazuje „schody w dół” w rozpadającym się magazynie, oddaje prowadzenie [[yuri|Yuri]] i oznajmia: „Dalej z wami nie idę. Będę czekał w autobusie”. Dantemu mówi, że nie będzie ich „niańczył w nieskończoność”, a Heathcliffowi, że „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Na podejrzenie Ishmael, że ma „coś jeszcze w zanadrzu”, odpowiada: „Myślcie, co chcecie”. Na koniec dodaje: „Specjalnie załatwiłem wam nawet przewodników, więc spiszcie się” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy wszyscy witają się z Fikserami. Uprzedza: „to Fikserzy 8. stopnia”, a zaraz dodaje, że to „popychadła z samego dołu”, i radzi: „Proszę ich wykorzystywać, ale nie polegać na nich”. Chwilę wcześniej przedstawiał ich jako doświadczonych przewodników. Dantemu mówi: „Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Życzy mu „szczęścia w boju”, uśmiecha się „krzywo”, klepie go po ramieniu i „powoli” wraca do autobusu ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -118,7 +122,7 @@ Przed [[filie-l-corp|dawną filią L Corp.]] ucina rozmowy („Koniec pogawędek
 }}
 
 {{opracowanie
-**[[hopkins|Hopkins]] i [[aya|Aya]].** Fikserzy, których „specjalnie załatwił” jako przewodników. Hopkins zna go jako „Szkarłatne Spojrzenie”, wiele o nim słyszał i uważa poznanie go za „zaszczyt”. Vergilius zbywa go jednym „Mhm”.
+**[[hopkins|Hopkins]] i [[aya|Aya]].** Fikserzy, których „specjalnie załatwił” jako przewodników. Dantemu mówi potem w cztery oczy, że to „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich”. Hopkins zna go jako „Szkarłatne Spojrzenie”, wiele o nim słyszał i uważa poznanie go za „zaszczyt”. Vergilius zbywa go jednym „Mhm”.
 }}
 
 {{opracowanie

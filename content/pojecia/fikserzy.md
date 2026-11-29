@@ -37,3 +37,9 @@ W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Do
 {{opracowanie
 Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]] i [[hopkins|Hopkins]]. [[faust|Faust]] mówi, że są „z tego samego biura co pani Yuri”. Fikserzy mają więc nie tylko stopnie, ale i biura, które ich zatrudniają. Aya i Hopkins to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. [[vergilius|Vergilius]] „specjalnie załatwił” ich jako przewodników. Biuro Fikserów można więc wynająć do prowadzenia wypraw. Hopkins wita Vergiliusa z zachwytem jako „Szkarłatne Spojrzenie”, o którym wiele słyszał ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Wśród Fikserów sława ma znaczenie, a Vergilius jest dla nich kimś znanym.
 }}
+
+## Popychadła z samego dołu
+
+{{opracowanie
+W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystkich. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]). Stopień mówi więc o pozycji Fiksera, a ósmy leży na samym dole. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają właśnie ten stopień. Obraz Fikserów jako obrońców Miasta, który maluje [[don-quixote|Don Quixote]], oddala się jeszcze bardziej. Bliższe prawdy są słowa [[ishmael|Ishmael]], że „zalatuje od nich marną pensyjką”.
+}}

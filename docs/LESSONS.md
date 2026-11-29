@@ -120,3 +120,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 ### 2.8. Wskazówki bez nagłówka etapu dziedziczą etap poprzedniej sekcji
 - **Pułapka:** W LC_1_9 blok `--- TUTORIAL ---` miał tylko wiersz miejsca, bez `### Etap 1-9 · …`. `npm run dostawa` proponował wtedy nazwę `…-036-canto-i-nieprzynalezny-wskazowki.md`, bez etapu, inną niż dla wszystkich wcześniejszych archiwów wskazówek.
 - **Zasada:** `rozdzielDostawe` przypisuje sekcji wskazówek bez własnego etapu etapy najbliższej poprzedzającej sekcji, która je ma (flaga `etapyOdziedziczone`). Nazwa brzmi wtedy `…-etap-1-9-wskazowki.md`. Archiwum nadal jest dosłowne, bo zmienia się tylko proponowana nazwa. Test: „wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)”.
+
+### 2.9. `slugify` zdejmuje znaki diakrytyczne spoza polskiego alfabetu (makrony, akcenty)
+- **Pułapka:** W LC_1_10 Tożsamość „LCB Grzesznik — Ryōshū” dostała od `npm run dostawa` slug `lcb-grzesznik-ry-sh`. `slugify` zamieniał „ō” i „ū” na myślniki, bo znał tylko polskie litery. Archiwum i karta nie pasowały wtedy do slugu postaci `ryoshu`.
+- **Zasada:** `slugify` po zamianie polskich liter rozkłada tekst do NFD i usuwa znaki łączące (`\u0300–\u036f`), więc „Ryōshū” daje `ryoshu`, a „Mephistophélès” daje `mephistopheles`. Test w `test/silnik.test.js` pilnuje obu przypadków. Przed zapisem archiwów zawsze trzeba przejrzeć slugi w planie `npm run dostawa`.

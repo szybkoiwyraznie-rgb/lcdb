@@ -25,6 +25,10 @@ Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]) z tego samego biura co [[yuri|Y
 Czeka z Hopkinsem przed [[filie-l-corp|dawną filią L Corp.]], gdy dojeżdża tam autobus. Vergilius przedstawia ją: „po prawej pani Aya”. Wita się krótko: „Dzień dobry~”. Vergilius mówi o niej i o Hopkinsie, że „mają doświadczenie” i „poradzą sobie w nagłych sytuacjach”, a sam „specjalnie załatwił” ich jako przewodników. Na wezwanie „spiszcie się” odpowiada: „Postaram się, jak umiem~” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+Gdy wszyscy witają się z Ayę i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

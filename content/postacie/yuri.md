@@ -58,6 +58,10 @@ Po spotkaniu z weteranami z owadzimi głowami zauważa: „Nie wiem czemu, ale c
 Przy filii [[charon|Charon]] chwali się, że „jednak znała drogę”. Yuri wybucha: „Jakie tam »jednak«?! Ile myśmy się z panem Sinclairem namęczyli, każde z jednej strony!”. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], według Faust „Fikserzy z tego samego biura co pani Yuri”. Vergilius pokazuje schody w dół i mówi: „Od schodów prowadzi pani Yuri”. Yuri odpowiada tylko: „…Tak” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Wraca do filii firmy, w której kiedyś pracowała.
 }}
 
+{{opracowanie
+Yuri też ma 8. stopień. Przed zejściem Vergilius mówi Dantemu w cztery oczy, że ci Fikserzy to „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich”. Ostrzeżenie pada, gdy wszyscy witają się z [[aya|Ayą]] i [[hopkins|Hopkinsem]], ale Vergilius nie wyłącza z niego Yuri ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

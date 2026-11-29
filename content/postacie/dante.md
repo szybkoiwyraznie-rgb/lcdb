@@ -92,6 +92,10 @@ Za oknem widzi „robacze głowy” i zauważa, że w przeciwieństwie do tych, 
 U celu nie może uwierzyć własnym oczom: „To jest… dawne L Corp.?”. Na widok czekających pyta: „Hę, a to co za nowe twarze…”. Gdy Vergilius oznajmia, że dalej z nimi nie idzie, dziwi się: „Hę? Tak nagle?”. Słyszy w odpowiedzi: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+Przed zejściem do filii Vergilius bierze go na stronę. Dante nie wie, co znaczy „8. stopnia”, i słyszy: „popychadła z samego dołu”. Ostrzeżenie „wykorzystywać, ale nie polegać” przekłada na prostsze słowa: „Chcesz powiedzieć, że nie można im ufać”, i kiwa głową. Słyszy też, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać” ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -99,7 +103,7 @@ U celu nie może uwierzyć własnym oczom: „To jest… dawne L Corp.?”. Na w
 }}
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Nie słyszy go, a mimo to wyznacza mu rolę i jej granice. Dante ma słuchać kogoś, „z kim nawet nie da się pogadać”. Gdy Dante się wzbrania, Vergilius grozi, a Dante ustępuje.
+**[[vergilius|Vergilius]].** Nie słyszy go, a mimo to wyznacza mu rolę i jej granice. Dante ma słuchać kogoś, „z kim nawet nie da się pogadać”. Gdy Dante się wzbrania, Vergilius grozi, a Dante ustępuje. Przed lochem mówi Dantemu w cztery oczy, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać”.
 }}
 
 {{opracowanie

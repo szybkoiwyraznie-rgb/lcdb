@@ -4,7 +4,7 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
 pojecia: [anomalie, zlote-galezie, enkefalina, ego]
 tagi: [loch, l-corp, ruiny]
@@ -51,4 +51,8 @@ Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] nazywa
 
 {{opracowanie
 W Etapie 1-9 autobus dociera „po kilku zamieszaniach” do pierwszej z [[filie-l-corp|dawnych filii]], w [[dystrykt-4|Dystrykcie 4]]. To ruina. [[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”, a [[hong-lu|Hong Lu]] nie może pojąć, „jak budynek może tak wyglądać”. [[ishmael|Ishmael]] też widzi to „na własne oczy pierwszy raz” i dziwi się, bo od „tamtego” „nie mogło minąć wiele czasu”. Wejście prowadzi przez „rozpadający się magazyn”, w którym są „schody w dół”. Filia leży więc pod ziemią. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], Fikserzy, którzy „już nieraz odwiedzali filie L Corp.”, a „od schodów” prowadzi [[yuri|Yuri]]. [[vergilius|Vergilius]] zostaje w autobusie ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przed wejściem Grzesznicy walczą z [[rozbici-zolnierze|Rozbitymi Żołnierzami]] ([[etap-przewodnicy|Przewodnicy]]).
+}}
+
+{{opracowanie
+W Etapie 1-10, „Tuż przed wejściem do filii L Corp.”, [[vergilius|Vergilius]] ostrzega [[dante|Dantego]], że Fikserzy, którzy mają poprowadzić Grzeszników, to „popychadła z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]). Przed wejściem znów zastępują drogę [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem w większej liczbie.
 }}
