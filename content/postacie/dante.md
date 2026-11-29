@@ -84,6 +84,10 @@ Od Gregora dowiaduje się, że [[gniazda|Gniazda]], czyli „w praktyce serce da
 Po walce pyta Faust o autobus i przeżywa coś nowego. Faust odpowiada na myśl, której on nie wypowiedział. Dante zastanawia się, czy jego „zegar się zepsuł”, a Faust mówi: „Tyle wiem i bez tykania”. Na koniec wzdycha nad towarzyszami: „Czemu oni są tacy pokręceni…”. Gregor przyznaje, że „myślą podobnie” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Za oknem widzi „robacze głowy” i zauważa, że w przeciwieństwie do tych, których dotąd spotkali, ci ludzie „mają części ciała jak u owadów”. Dostrzega też, że mina Gregora „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Pyta wprost: „Gregor, znasz ich?”, ale Ishmael odpowiada, że „nie pora na wspominki”. Z Rodion, która cieszy się, że Dante ma „zegar zamiast głowy”, nie dyskutuje. Gdy rozmowa nic nie daje, uznaje: „Chyba nie da się tego załatwić rozmową…” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
 ## Relacje
 
 {{opracowanie

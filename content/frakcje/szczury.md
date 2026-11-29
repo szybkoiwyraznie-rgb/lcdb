@@ -5,7 +5,7 @@ tytul: Szczury
 rodzaj: ugrupowanie
 dzielnice: [zaulki, dystrykt-4]
 postacie: [vergilius, ishmael, dante]
-epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, etap-szkodniki]
 tagi: [zaulki]
 interpretacje:
   - data: "2026-11-28 21:00"
@@ -80,6 +80,10 @@ W etapie [[etap-mapa|Mapa]] znów przychodzą dwie grupy. Pierwsza to trzej znaj
 
 {{opracowanie
 W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. „Herszt zbirów” wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Chcieli „tylko autobus”, a teraz grożą, że wszystkich „pozabijają” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Zestawienie wymienia najpierw Ostrego Chuligana, Wygłodniałego Chuligana i Chuligana z Wielkim Łbem, a potem dwóch z Wielkim Łbem i dwóch Rozbitych Żołnierzy. Jeden to „Obdarty Rozbity Żołnierz”, a drugi, nowy, to „Zakłopotany Rozbity Żołnierz” z jednym ciosem, „Pchnięciem”. Żołnierze z rozbitych oddziałów walczą więc przy chuliganach już drugi raz. Po słowach Gregora o wojnach Gniazd ich przydomek brzmi mniej zagadkowo ([[gniazda|Gniazdo]]).
+}}
+
+{{opracowanie
+W etapie [[etap-szkodniki|Szkodniki]] drogę autobusowi zastępują „żołnierze z robaczymi głowami” ([[g-corp|G Corp.]]), ale zestawienie przeciwników wymienia wyłącznie znajomych chuliganów: dwóch Liczących Liczby, jednego Ostrego, jednego z Wielkim Łbem i jednego Wygłodniałego. Chuligan z Wielkim Łbem ma tym razem jeden cios, nowy: „Ciężkie Uderzenie”, cios obuchem zadany z całej siły ([[cudze-wspomnienia|Cudze wspomnienia]]). Kto z kim trzyma, zestawienie nie mówi.
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"

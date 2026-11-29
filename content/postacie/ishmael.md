@@ -7,7 +7,7 @@ numer_grzesznika: 8
 pierwowzor: Ishmael — narrator „Moby Dicka” Melville’a
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company, lobotomy-corporation]
+frakcje: [limbus-company, lobotomy-corporation, g-corp]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [lustro, osobliwosc, skrzydla, ego, fikserzy]
 konteksty: [moby-dick]
@@ -95,6 +95,10 @@ Etap później stoi już po stronie [[yuri|Yuri]]. Gdy Yuri stwierdza, że ktoś
 
 {{opracowanie
 Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pani taka genialna”, a Faust mówi o radości z łamania sobie głowy, Ishmael dorzuca: „Żeby to docenić, trzeba by kiedyś nad czymś pogłówkować” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{opracowanie
+Na widok żołnierzy z owadzimi głowami pyta, czy to nie „ten sam zabieg wzmacniający co u ciebie, Gregor”. Gdy Faust wymienia [[g-corp|dawne G Corp.]], dziwi się: „Gregor, ty byłeś z dawnego G Corp.? Przecież wtedy G Corp. …”. Marszczy brwi, „jakby coś sobie przypomniała”, i „przełknęła słowa”. Gdy weterani poznają Gregora, a Dante pyta, czy ich zna, odpowiada za niego: „To chyba nieważne, Kierowniku. Nie pora na wspominki” ([[cudze-wspomnienia|Cudze wspomnienia]]). Wcześniej mówiła wprost, co myśli o upadłym L Corp. Tym razem milknie przez wzgląd na Gregora.
 }}
 
 ## Relacje

@@ -7,9 +7,10 @@ numer_grzesznika: 12
 pierwowzor: Gregor Samsa — bohater „Przemiany” Kafki
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company]
+frakcje: [limbus-company, g-corp]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [tozsamosci, anomalie]
+pojecia: [tozsamosci, anomalie, zlote-galezie]
+dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
@@ -20,6 +21,13 @@ interpretacje:
     pewnosc: 95
     poprzednio: |
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Gregora. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+  - data: "2026-11-29 22:00"
+    fragment: Podróż
+    zmiana: W scenie „Cudze wspomnienia” Gregora poznają żołnierze-weterani z taką samą robaczą ręką, a Faust mówi, że był w dawnym G Corp. — hipoteza o wojennej przeszłości się wzmocniła, choć opowieść wciąż nie łączy jej wprost z wojną Gniazd.
+    pewnosc_poprzedniego: 75
+    pewnosc: 85
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz”. Tak mówi raczej ktoś, kto wojnę przeżył, niż ktoś, kto o niej tylko słyszał. Akta nie mówią nic o jego przeszłości poza tym, że jego ciało zmienia się „w tkankę owada”. Opowieść nie mówi wprost, że Gregor był żołnierzem ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 utworzono: 2026-11-27
 ---
 
@@ -30,7 +38,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”.
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”. Robaczą rękę ma po „augmentacji biomimetycznej”, którą przechodziła większość pracowników [[g-corp|dawnego G Corp.]], gdzie był i on. Weterani z robaczymi głowami znają jego twarz.
 }}
 
 ## Akta Grzesznika
@@ -81,8 +89,16 @@ Zna „słynną Lobotomy Corporation” i słyszał, że w jej filiach „wcią�
 Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie, czy wojny Gniazd „często się zdarzały”, odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha nad „pokręconymi” towarzyszami, chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy Gregor walczył w wojnie Gniazd?"
-Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz”. Tak mówi raczej ktoś, kto wojnę przeżył, niż ktoś, kto o niej tylko słyszał. Akta nie mówią nic o jego przeszłości poza tym, że jego ciało zmienia się „w tkankę owada”. Opowieść nie mówi wprost, że Gregor był żołnierzem ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+{{opracowanie
+W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tężeje”, ale jego mina, jak zauważa Dante, „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Na pytanie [[rodion|Rodion]], czy ich zna, odpowiada wymijająco. Na zdziwienie [[heathcliff|Heathcliffa]], że ktoś „specjalnie przyprawia” sobie robaczy łeb, odpowiada żartem: „Jeszcze złapiesz ode mnie robaczycę, co?”. [[faust|Faust]] mówi, że w [[g-corp|dawnym G Corp.]] większość pracowników przechodziła „tak jak pan Gregor, augmentację biomimetyczną”. Gregor się uśmiecha, ale jego „stężałe przed chwilą spojrzenie ani myślało złagodnieć”.
+}}
+
+{{opracowanie
+[[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. „Wściekły weteran” pyta go, czemu ma „taką samą rękę jak my”, a „Zdziwiony weteran” poznaje jego „gębę”. Gregor odpowiada, że „pomieszkiwał głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{model pewnosc=85 pytanie="Czy Gregor walczył w wojnie Gniazd?"
+Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Potem w Zaułkach na jego widok tężeje, bo stoją tam „żołnierze z robaczymi głowami”. Jeden z „weteranów” poznaje jego twarz, drugi pyta o rękę „taką samą jak my”. Faust mówi, że Gregor był w [[g-corp|dawnym G Corp.]], gdzie augmentację przechodziła większość pracowników ([[cudze-wspomnienia|Cudze wspomnienia]]). Wszystko wskazuje na to, że Gregor był żołnierzem i walczył razem z tymi ludźmi. Opowieść wciąż nie mówi wprost, w jakiej wojnie ani czy była to wojna Gniazd.
 }}
 
 ## Relacje
@@ -92,7 +108,7 @@ Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzy
 }}
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić.
+**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić. Gdy weterani z Zaułków poznają jego twarz, to Ishmael ucina rozmowę: „Nie pora na wspominki”. Wie coś o czasach dawnego G Corp., ale przy nim to przemilcza.
 }}
 
 {{opracowanie
@@ -101,6 +117,10 @@ Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzy
 
 {{opracowanie
 **[[charon|Charon]].** Odbija mu jego własne zdanie, a Gregor przyjmuje to z humorem.
+}}
+
+{{opracowanie
+**[[vergilius|Vergilius]].** Zna jego przeszłość, ale mówi: „nie mam ochoty rozpowiadać cudzych wspomnień”. Zamiast tego wysyła go na czoło, „dobrze wiesz dlaczego”, i patrzy na niego, mówiąc o życzeniach. Gregor nazywa go „paskudnym typem”.
 }}
 
 ## Pierwowzór

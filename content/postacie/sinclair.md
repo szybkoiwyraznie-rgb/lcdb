@@ -69,6 +69,10 @@ Gdy Dante przypuszcza, że w filiach L Corp. „została też [[enkefalina|Enkef
 Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie mógł na to patrzeć” i „jakoś sam się przyłączył” do lekcji [[yuri|Yuri]]. Jest cierpliwszy od niej. Pokazuje Charon, po której stronie „słońce wschodzi”. Gdy Charon przegapia zakręt, pociesza ją: „N-nic nie szkodzi, Charon. Skręcimy trochę dalej i też wyjedziemy na dobrą drogę” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce prosi już stanowczo: „Charon, proszę nie bujać w obłokach!” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Gdy Gregor żartuje, że Heathcliff „złapie od niego robaczycę”, Sinclair bierze to na serio: „Ii! N-naprawdę?!” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
 ## Relacje
 
 {{opracowanie

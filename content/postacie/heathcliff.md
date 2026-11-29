@@ -9,6 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+pojecia: [ego]
 konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
@@ -70,6 +71,10 @@ Gdy Ishmael narzeka, że wokół niej „same tępaki”, od razu odpowiada: „
 
 {{opracowanie
 „Jazgot” nad mapą nie daje mu spać. Zaczepia Faust: „skoro jaśnie pani taka genialna, to idź tam do przodu i znajdź im drogę”. Gdy Ishmael kpi, że trzeba by „kiedyś nad czymś pogłówkować”, jego dłoń „zaciska się na pałce”. Wystarcza jednak wzrok Vergiliusa. Heathcliff tylko „cmoknął z irytacją” i „na siłę zamknął oczy” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{opracowanie
+Na widok żołnierzy z owadzimi głowami nie kryje wstrętu: „Ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb?” ([[cudze-wspomnienia|Cudze wspomnienia]]). W objaśnieniach towarzyszących temu starciu pojawia się nazwa jego [[ego|E.G.O]]: „Worek na Zwłoki”. To pierwsze E.G.O któregoś z Grzeszników, które opowieść nazywa.
 }}
 
 ## Relacje

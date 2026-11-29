@@ -9,6 +9,7 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+dzielnice: [zaulki]
 konteksty: [sen-czerwonego-pawilonu]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
@@ -43,6 +44,12 @@ Akta mówią, że do chwili, gdy stał się „aktywem naszej firmy”, nie zazn
 
 {{opracowanie
 Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie wita Dantego pogodnie, a jego uwaga o głowie Kierownika „nie w moim guście” omal nie kończy się bójką: [[heathcliff|Heathcliff]] uznaje to za „chamskie gadanie” i powstrzymuje go dopiero spojrzenie [[vergilius|Vergiliusa]]. Akta wymieniają go jako Grzesznika nr 6 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Na widok weteranów z owadzimi głowami pyta, „gdzie tacy ludzie zwykle sypiają”. [[vergilius|Vergilius]] odpowiada, że „wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Hong Lu bierze to za pochwałę: „Aha, to ludzie z fantazją!”. Dante prostuje w myślach: „Chyba nie to miał na myśli…” ([[cudze-wspomnienia|Cudze wspomnienia]]). Pytanie płynie ze „szczerej ciekawości”, o której mówią akta. Hong Lu, który „nie zaznał niedostatku”, słyszy w słowach o życiu bez dachu nad głową coś romantycznego.
 }}
 
 ## Relacje

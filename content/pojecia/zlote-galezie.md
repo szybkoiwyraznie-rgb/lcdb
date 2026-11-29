@@ -3,8 +3,8 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante]
-frakcje: [lobotomy-corporation]
+postacie: [faust, vergilius, dante, rodion, gregor]
+frakcje: [lobotomy-corporation, g-corp]
 miejsca: [filie-l-corp]
 watki: [skarb-u-kresu-piekla]
 konteksty: [zlota-galaz]
@@ -28,4 +28,24 @@ Według [[faust|Faust]] w „najgłębszej części” [[filie-l-corp|filii]] le
 
 {{opracowanie
 Złote Gałęzie łączą dwa cele, o których mówiono Dantemu od początku: „gałąź”, którą przewodnik kazał mu zdobyć, i Aspekt, który obiecała mu Faust ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Nazwa odpowiada [[zlota-galaz|złotej gałęzi]] z *Eneidy*, przepustce do zaświatów.
+}}
+
+## Inne życzenia
+
+{{dostawa
+:::zapis
+**Rodion:** Oni też polują na Złotą Gałąź?
+**Vergilius:** Możliwe.
+**Vergilius:** Chętnych na tę esencję nie brakuje.
+**Vergilius:** …A każdy ma pewnie inne życzenie. Prawda?
+**Gregor:** Czemu patrzysz na mnie? Skąd niby mam wiedzieć.
+:::
+}}
+
+{{opracowanie
+Złotej Gałęzi szukają nie tylko Grzesznicy. [[yuri|Yuri]] zauważa, że żołnierze z robaczymi głowami próbowali „nie dopuścić nas do filii Lobotomy”, a [[rodion|Rodion]] pyta, czy „oni też polują na Złotą Gałąź”. [[vergilius|Vergilius]] odpowiada, że to „możliwe”, bo „chętnych na tę esencję nie brakuje”, i dodaje, że „każdy ma pewnie inne życzenie”. Złota Gałąź jest więc w Mieście czymś, z czym wiąże się nadzieje i życzenia, a nie tylko technologią. Mówiąc „Prawda?”, Vergilius patrzy na [[gregor|Gregora]], a ten się wykręca ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy Złota Gałąź spełnia życzenia?"
+Vergilius nie mówi, że Złota Gałąź spełnia życzenia. Mówi, że każdy, kto na nią poluje, ma „inne życzenie”. Może to znaczyć, że Gałąź ma moc spełnić to, czego się pragnie, albo tylko, że każdy chce ją zdobyć z innego powodu, na przykład dla pieniędzy czy władzy. Dantemu obiecano, że ze Złotymi Gałęziami wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”, co jest jednym z takich życzeń.
 }}

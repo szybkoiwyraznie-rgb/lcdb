@@ -87,6 +87,14 @@ W spór [[yuri|Yuri]] i Charon o drogę się nie wtrąca. Odzywa się dopiero wt
 „Przepychanki” nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy Charon skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. Heathcliff zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor nazywa go „paskudnym typem”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
+Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego”. Zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. Możliwe, że zna przeszłość każdego z Grzeszników, ale opowieść pokazała to na razie tylko przy Gregorze.
+}}
+
 ## Relacje
 
 {{opracowanie

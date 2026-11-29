@@ -1,3 +1,9 @@
+## 2026-11-29 — Canto I: Szkodniki
+
+W etapie [[etap-szkodniki|Szkodniki]] drogę autobusowi zastępują w [[zaulki|Zaułkach]] żołnierze z owadzimi głowami. [[gregor|Gregor]] na ich widok tężeje, a [[faust|Faust]] wyjaśnia, że w [[g-corp|dawnym G Corp.]] większość pracowników przechodziła taką samą „augmentację biomimetyczną” jak on. [[ishmael|Ishmael]] coś sobie przypomina, ale milknie. [[vergilius|Vergilius]] każe Gregorowi prowadzić, bo „nie mam ochoty rozpowiadać cudzych wspomnień”. Jeden z weteranów poznaje Gregora, a ten odpowiada, że „pomieszkiwał głównie na plakatach i w czasopismach” ([[cudze-wspomnienia|Cudze wspomnienia]]). [[yuri|Yuri]] zauważa, że ktoś nie chce ich wpuścić do filii, a Vergilius mówi, że chętnych na [[zlote-galezie|Złotą Gałąź]] nie brakuje i że „każdy ma pewnie inne życzenie”. Patrzy przy tym na Gregora.
+
+[[ego|E.G.O]] Grzeszników dostało pierwszą nazwę: „Worek na Zwłoki” [[heathcliff|Heathcliffa]]. Hipoteza o tym, czy Gregor walczył w wojnie Gniazd, się wzmocniła (75 → 85). Nowe hipotezy: co Ishmael wie o dawnym G Corp. (60), czy weterani z robaczymi głowami to dawni pracownicy G Corp. (70), czy Vergilius zna przeszłość Grzeszników (80), czy Złota Gałąź spełnia życzenia (55) i czy Gregor ma własne życzenie (50).
+
 ## 2026-11-29 — Porządek na stronach postaci
 
 Strony [[dante|Dantego]], [[vergilius|Vergiliusa]], [[charon|Charon]], [[yuri|Yuri]], [[pantera|Pantery]], [[lew|Lwa]] i [[wilk|Wilka]] mają teraz ten sam porządek co strony Grzeszników. Najpierw Portret, czyli kim jest i jak mówi, potem krótka metryka. Dalej Podróż opowiedziana rozdział po rozdziale, od Prologu do Canto I, ze zwiniętą listą scen pod każdym rozdziałem. Na końcu Relacje z innymi i pochodzenie imienia. Prawa kolumna z powiązaniami przewija się teraz razem ze stroną, więc widać ją do samego końca. Tożsamości o tej samej nazwie mają przy sobie imię Grzesznika, np. „LCB Grzesznik · Faust”.

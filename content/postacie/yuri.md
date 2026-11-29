@@ -42,6 +42,10 @@ Faust mówi, że „uznała”, że przyda się przewodnik, więc to Limbus Comp
 Potem Yuri „zakasała rękawy” i postanowiła nauczyć Charon czytać mapę. [[sinclair|Sinclair]] „jakoś sam się przyłączył”. Yuri jest niecierpliwa („Nie, tam trzeba było skręcić w prawo!”), a na pytanie o wschód i zachód słyszy, że Charon zna „tylko dwa kierunki”: „Jak ktoś, kto nie zna kierunków, mógł do tej pory być kierowcą?”. Nie odpuszcza jednak i po walce od razu mówi: „No dobrze, wróćmy do mapy” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]; [[faust-wie-wszystko|Faust wie wszystko]]). Dante patrzy na to i myśli, że Yuri „od młodości nie miała lekko”. Gregor odpowiada: „Wcale nie jest taka młoda”, i wspomina wojny [[gniazda|Gniazd]], na które posyłano „każdego, kto tylko umiał utrzymać nóż”. Opowieść nie mówi, czy to wspomnienie dotyczy także Yuri.
 }}
 
+{{opracowanie
+Po spotkaniu z weteranami z owadzimi głowami zauważa: „Nie wiem czemu, ale ci ludzie chyba próbowali nie dopuścić nas do filii Lobotomy” ([[filie-l-corp|Filie L Corp.]]). Jako przewodniczka do pierwszego lochu pierwsza dostrzega, że ktoś nie chce ich tam wpuścić ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
 ## Relacje
 
 {{opracowanie

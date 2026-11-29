@@ -3,8 +3,8 @@ typ: dzielnica
 slug: zaulki
 tytul: Zaułki
 rodzaj: zaulki
-frakcje: [szczury]
-postacie: [rodion, vergilius, ishmael]
+frakcje: [szczury, g-corp]
+postacie: [rodion, vergilius, ishmael, gregor, hong-lu]
 miejsca: [mephistopheles]
 tagi: [miasto]
 utworzono: 2026-11-27
@@ -39,5 +39,9 @@ W Etapie 1-6 na drodze autobusu staje „Wygłodniały zbir” z Zaułków Dystr
 
 {{opracowanie
 W Etapie 1-7 przychodzi „Herszt zbirów” z Zaułków Dystryktu 4. Wie, że jego kumpli „wpakowano do autobusu”, i obiecuje zemstę. Napadu na autobus nie uważa za nic złego („Chcieliśmy tylko autobus”). Oburza go dopiero to, co autobus zrobił z jego ludźmi ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+W Etapie 1-8 w Zaułkach Dystryktu 4 stoją „żołnierze z robaczymi głowami”, weterani z owadzimi częściami ciała, jakie według Faust miała większość pracowników [[g-corp|dawnego G Corp.]] Na pytanie [[hong-lu|Hong Lu]], gdzie tacy ludzie sypiają, [[vergilius|Vergilius]] odpowiada, że „wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Zaułki są więc także miejscem dla ludzi bez dachu nad głową ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 

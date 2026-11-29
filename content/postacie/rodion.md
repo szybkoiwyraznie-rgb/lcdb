@@ -9,7 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla]
+pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla, zlote-galezie]
 konteksty: [statek-tezeusza, zbrodnia-i-kara]
 tagi: [autobus]
 interpretacje:
@@ -82,6 +82,10 @@ Gdy [[yuri|Yuri]] i Ishmael razem łapią się za czoło, Rodion żartuje, ale d
 
 {{opracowanie
 Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Don Quixote]]: „Pfft… Smarkulo~ A ty nie powinnaś się do nich dopchać?”. Don Quixote wygraża jej pięścią w powietrzu ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+To ona pierwsza dostrzega przez okno ludzi z owadzimi głowami i się wzdryga. Pyta: „Greg, znasz może tamtych?”. Dantemu mówi bez ogródek, że dobrze, iż ma „zegar zamiast głowy”, bo inaczej „zbierałoby mi się na wymioty za każdym razem, jak na ciebie spojrzę”. Nie rozumie, czemu weterani chodzą „tak otwarcie z tymi robaczymi częściami”, skoro „dzieciaki na ich widok od razu by się poryczały”. To ona też pyta, czy „oni też polują na Złotą Gałąź” ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
 ## Relacje

@@ -8,7 +8,7 @@ przydzial: Zawiera kontrakt z Dantem, objaśnia mu położenie i przekazuje jego
 pierwowzor: Faust — uczony z dramatu Goethego, który zawarł pakt
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las, filie-l-corp]
-frakcje: [limbus-company]
+frakcje: [limbus-company, g-corp]
 watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda, czego-laknie-mephistopheles]
 konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
 pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefalina, anomalie, zlote-galezie]
@@ -92,6 +92,10 @@ W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-faust
 
 {{opracowanie
 Na pytanie Dantego, czy autobus zbudowano „specjalnie dla Limbus Company”, poprawia: „Ściślej rzecz biorąc, wyłącznie dla nas”. Na myśl, której Dante nie wypowiedział, odpowiada od razu: „Myśli pan sobie zapewne: czy to nie to samo”, i wyjaśnia: „Tyle wiem i bez tykania. Faust bowiem wie wszystko”. Budowa autobusu trwała według niej „dokładnie tyle, ile przewidywano”. Na zaczepkę [[heathcliff|Heathcliffa]] podaje swoją zasadę: „Faust nie jest wścibska. Odpowiada na pytania, ale nie mówi o tym, o co nikt nie pytał”. Nie chce też „psuć zabawy” tym, którzy „łamią sobie nad czymś głowę” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{opracowanie
+Gdy autobus staje przed żołnierzami z owadzimi głowami, wyjaśnia: „W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną” ([[g-corp|G Corp.]]). Odpowiada w ten sposób na pytanie, które [[ishmael|Ishmael]] zadała Gregorowi: czy to „ten sam zabieg wzmacniający”. Mówi rzeczowo, jak o czymś, co po prostu wie, i tym jednym zdaniem zdradza, gdzie był kiedyś [[gregor|Gregor]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 ## Relacje
