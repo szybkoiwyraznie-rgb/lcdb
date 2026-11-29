@@ -117,6 +117,10 @@ Na herszta zbirów, który grozi, że „wszystkich pozabija”, Charon mówi je
 
 ## Imię
 
+{{kwerenda
+W III pieśni *Piekła* z [[boska-komedia|Boskiej komedii]] Charon to przewoźnik dusz, *Caron dimonio*: siwy starzec o oczach jak rozżarzone węgle, który łodzią przewozi dusze przez rzekę Acheront, a ociągające się bije wiosłem. {{zrodlo tytul="Inferno, Canto III — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iii" data="2026-11-29"}}
+}}
+
 {{model
-W [[boska-komedia|Boskiej komedii]] Charon to przewoźnik, który przewozi dusze łodzią przez rzekę Acheront do Piekła. Tu Charon prowadzi autobus, który Vergilius nazywa „łodzią na przeprawę przez Piekło”.
+Tu Charon prowadzi autobus, który Vergilius nazywa „łodzią na przeprawę przez Piekło”. Przewoźnik z poematu zna tylko jedną drogę, przez rzekę na drugi brzeg. Charon z opowieści zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”.
 }}

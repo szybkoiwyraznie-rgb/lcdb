@@ -114,7 +114,7 @@ Dante pyta o Limbus Company, a Faust poprawia go na „nas”. To sugeruje, że 
 ## Imię
 
 {{model
-Mefistofeles to diabeł z [[faust-goethego|Fausta Goethego]], z którym doktor Faust zawiera pakt. Tu to Faust zbudowała Mephistophelesa, a Vergilius — imiennik przewodnika Dantego — mówi o nim jak o łodzi Charona z [[boska-komedia|Boskiej komedii]].
+Mefistofeles to diabeł z [[faust-goethego|Fausta Goethego]], z którym doktor Faust zawiera pakt. Tu to Faust zbudowała Mephistophelesa, a Vergilius — imiennik przewodnika Dantego — mówi o nim jak o łodzi Charona, którą w III pieśni *Piekła* przewoźnik przewozi dusze przez Acheront ([[boska-komedia|Boska komedia]]).
 }}
 
 ## Zasady autobusu

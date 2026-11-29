@@ -97,8 +97,12 @@ W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-s
 
 ## Pierwowzór
 
+{{kwerenda
+Yi Sang (이상, 李箱; 1910–1937) to pseudonim Kim Haegyŏnga, koreańskiego poety i prozaika epoki modernizmu z czasów japońskiego panowania w Korei. Nie kształcił się w literaturze: studiował architekturę w Gyeongseong, a potem pracował jako urzędnik. Do jego najbardziej znanych utworów należą cykl wierszy *Widok z lotu wrony* (*오감도*) i krótka powieść *Skrzydła* (*날개*, 1936). {{zrodlo tytul="Yi Sang — Wikipedia" adres="https://en.wikipedia.org/wiki/Yi_Sang" data="2026-11-29"}} {{zrodlo tytul="The Wings (novel) — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Wings_(novel)" data="2026-11-29"}}
+}}
+
 {{model
-Yi Sang (1910–1937) to pseudonim koreańskiego poety i prozaika epoki modernizmu, autora eksperymentalnych wierszy i opowiadań.
+Poeta był z wykształcenia architektem, a Yi Sang z autobusu według akt był „najmłodszym głównym badaczem w Skrzydle” i od razu rozumie, jak działa silnik autobusu. Tytuł *Skrzydeł* brzmi tak samo jak słowo, którym Grzesznicy nazywają firmy takie jak L Corp. ([[skrzydla|Skrzydła]]). Opowieść nie powiązała jednak tej powieści z Yi Sangiem, a jej treść zostanie tu opisana dopiero wtedy, gdy opowieść do niej dotrze.
 }}
 
 {{kwerenda

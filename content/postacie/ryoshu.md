@@ -9,6 +9,7 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+konteksty: [obraz-piekla]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -79,6 +80,10 @@ Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic 
 
 ## Pierwowzór
 
+{{kwerenda
+*Obraz piekła* (地獄変, *Jigokuhen*, 1918) to opowiadanie Ryūnosuke Akutagawy o malarzu Yoshihide, który ma namalować parawan przedstawiający piekło, a potrafi malować tylko to, co zobaczył na własne oczy ([[obraz-piekla|Obraz piekła]]). {{zrodlo tytul="Hell Screen — Wikipedia" adres="https://en.wikipedia.org/wiki/Hell_Screen" data="2026-11-29"}}
+}}
+
 {{model
-Ryōshū to inne odczytanie znaków 良秀 — imienia malarza Yoshihide z opowiadania Ryūnosuke Akutagawy *Jigokuhen* (dosł. „Obraz piekła”, 1918), artysty, który potrafi namalować tylko to, co zobaczył na własne oczy. Uwaga akt o walce „cofającej sztukę w rozwoju” pasuje do takiego pierwowzoru.
+Ryōshū to inne odczytanie znaków 良秀, którymi zapisuje się imię malarza. Uwaga akt o walce „cofającej sztukę w rozwoju” pasuje do takiego pierwowzoru.
 }}

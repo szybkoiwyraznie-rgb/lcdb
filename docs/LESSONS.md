@@ -13,6 +13,11 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 ### 1.2. Pierwowzór literacki oświetla teraźniejszość sceny, nie przyszłość postaci
 - **Pułapka:** Streszczanie całej fabuły pierwowzoru literackiego w karcie `konteksty/` zdradza strukturę przyszłego *Canto* danego Grzesznika.
 - **Zasada:** W `content/konteksty/` opisuj wyłącznie te motywy, cytaty, imiona i obrazy pierwowzoru, które **już pojawiły się** w rozegranych scenach (np. epigraf rozdziału, herb i dewiza Grzesznika, konkretny dialog). Gdy w późniejszym rozdziale dojdą nowe wątki literackie, rozbuduj kartę kontekstu dopiero wtedy (ADR 0011).
+- **Źródła encyklopedyczne też spoilerują.** Hasła o powieściach (np. en.wikipedia) streszczają w pierwszym akapicie także zakończenie, a hasła o pierwowzorach bywają zakończone wzmianką o samej *Limbus Company* (np. „prawdziwe imię” Grzesznika). Z kwerendy bierz tylko dane wydania, imiona, cytaty otwarcia i fakty z początku utworu, które mają odbicie w scenach. Każdą kartę pierwowzoru zamykaj w `{{model` zdaniem, że dalsze losy bohatera zostaną opisane dopiero, gdy dotrze do nich opowieść.
+
+### 1.2a. `{{dostawa :::zapis}}` na karcie kontekstu to ciągły fragment archiwum
+- **Pułapka:** Wybranie z archiwum dwóch-trzech kwestii przedzielonych innymi wierszami (albo ucięcie wiersza akt w połowie) zatrzymuje build: „cytat :::zapis nie jest dosłownym fragmentem żadnego archiwum” (ADR 0017).
+- **Zasada:** Blok `:::zapis` kopiuj jako ciągły ciąg pełnych wierszy archiwum. Pojedyncze kwestie spoza tego ciągu przytaczaj w `{{opracowanie` jako cytaty w cudzysłowie, z odsyłaczem do sceny.
 
 ### 1.3. Paczki z Dysku Google zawierają więcej niż rozegrano
 - **Pułapka:** Paczki pomocnicze na Dysku Google (np. archiwa zbieracza `LC_DANE_*.zip` albo zbiory czytanek) obejmują wszystkie pliki obecne w instalacji gry, także nierozpoczęte rozdziały.

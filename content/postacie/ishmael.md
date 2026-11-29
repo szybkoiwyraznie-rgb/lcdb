@@ -10,6 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company, lobotomy-corporation]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [lustro, osobliwosc, skrzydla, ego, fikserzy]
+konteksty: [moby-dick]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -120,6 +121,10 @@ Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pan
 
 ## Pierwowzór
 
+{{kwerenda
+Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwiera powieść słowami *Call me Ishmael*, „Nazywajcie mnie Ishmael”. Po latach pracy jako nauczyciel i kilku rejsach handlowych zaciąga się na statek wielorybniczy ([[moby-dick|Moby Dick]]). {{zrodlo tytul="Ishmael (Moby-Dick) — Wikipedia" adres="https://en.wikipedia.org/wiki/Ishmael_(Moby-Dick)" data="2026-11-29"}}
+}}
+
 {{model
-Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwiera powieść słowami „Nazywajcie mnie Izmael”. Uwaga akt o „niedorzecznej żegludze po dalekiej i ogromnej wodzie” przywołuje rejs na statku wielorybniczym, o którym opowiada.
+Ishmael przedstawia się w autobusie niemal tym samym zdaniem: „Mówcie mi Ishmael”. Uwaga akt o „niedorzecznej żegludze po dalekiej i ogromnej wodzie” przywołuje rejs, o którym opowiada narrator Melville’a.
 }}

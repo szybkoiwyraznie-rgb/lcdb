@@ -10,7 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
 pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla]
-konteksty: [statek-tezeusza]
+konteksty: [statek-tezeusza, zbrodnia-i-kara]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -104,6 +104,10 @@ Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Do
 
 ## Pierwowzór
 
+{{kwerenda
+Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiodora Dostojewskiego (1866). To ubogi były student prawa z Petersburga, którego matka nazywa zdrobniale Rodią ([[zbrodnia-i-kara|Zbrodnia i kara]]). {{zrodlo tytul="Rodion Raskolnikov — Wikipedia" adres="https://en.wikipedia.org/wiki/Rodion_Raskolnikov" data="2026-11-29"}}
+}}
+
 {{model
-Rodion to imię Rodiona Raskolnikowa, bohatera *Zbrodni i kary* Fiodora Dostojewskiego (1866).
+Rodion prosi Dantego, by mówił do niej „Rodia”, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem.
 }}

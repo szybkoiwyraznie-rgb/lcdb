@@ -9,6 +9,7 @@ autor: Miguel de Cervantes
 rok: "1605–1615"
 postacie: [don-quixote]
 tagi: [rycerz]
+zrodla: [https://en.wikipedia.org/wiki/Rocinante]
 utworzono: 2026-11-29
 ---
 
@@ -19,6 +20,10 @@ Powieść Miguela de Cervantesa (część pierwsza 1605, druga 1615) o ubogim sz
 }}
 
 ## Rosynant
+
+{{kwerenda
+Rosynant (hiszp. *Rocinante*) to koń Don Kichota. Hiszpańskie *rocín* znaczy „szkapa, koń roboczy”, a *antes* — „przedtem”. W pierwszym rozdziale powieści Don Kichot przez cztery dni szuka dla konia imienia, które pokaże, czym był, zanim zaczął służyć błędnemu rycerzowi, i czym jest teraz: „pierwszym i najprzedniejszym ze wszystkich szkap świata”. Badacze widzą w Rosynancie sobowtóra swojego pana: obaj są niezgrabni, mają najlepsze lata za sobą i podejmują się zadania ponad siły. {{zrodlo tytul="Rocinante — Wikipedia" adres="https://en.wikipedia.org/wiki/Rocinante" data="2026-11-29"}}
+}}
 
 {{opracowanie
 Gdy Dante zabiera [[don-quixote|Don Quixote]] w drogę, woła ona: „Naprzód, Rosynancie!”, tak jak rycerz z powieści do swojego konia ([[lcb-grzesznik-don-quixote|LCB Grzesznik]]). Konia nie ma. Ma za to rycerski język, pamiątki po [[fikserzy|Fikserach]], których uważa za bohaterów, i wiarę w „Fiksera sprawiedliwości”, z której kpią jej akta.

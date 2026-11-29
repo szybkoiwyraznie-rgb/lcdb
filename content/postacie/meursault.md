@@ -9,6 +9,7 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+konteksty: [obcy]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -57,6 +58,10 @@ Gdy [[ishmael|Ishmael]] ostrzega, że z włączonymi światłami „prosimy się
 
 ## Pierwowzór
 
+{{kwerenda
+Meursault to imię narratora *Obcego* Alberta Camusa (1942), obojętnego człowieka z francuskiej Algierii, który na pogrzebie matki nie okazuje żalu ([[obcy|Obcy]]). {{zrodlo tytul="The Stranger (Camus novel) — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Stranger_(Camus_novel)" data="2026-11-29"}}
+}}
+
 {{model
-Meursault to imię narratora *Obcego* Alberta Camusa (1942) — człowieka obojętnego na konwenanse, który mówi tylko to, co uważa za prawdę.
+Krótkie odpowiedzi Meursaulta i akta, które każą wydawać mu polecenia „niezostawiające pola do własnego osądu”, przypominają chłód bohatera Camusa.
 }}

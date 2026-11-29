@@ -10,6 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
 pojecia: [tozsamosci, anomalie]
+konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -104,10 +105,10 @@ Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzy
 
 ## Pierwowzór
 
-{{model
-Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915).
+{{kwerenda
+Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915). Komiwojażer Samsa budzi się pewnego ranka przemieniony w „monstrualne robactwo” ([[przemiana|Przemiana]]). {{zrodlo tytul="The Metamorphosis — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Metamorphosis" data="2026-11-29"}}
 }}
 
 {{model
-„Robacza ręka”, która rzuca się w oczy bardziej niż zarost, zbliża Gregora do jego imiennika. Gregor Samsa budzi się w *Przemianie* przemieniony w robaka. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
+„Robacza ręka” i akta, według których jego ciało „zmienia się w tkankę owada”, zbliżają Gregora do jego imiennika. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
 }}

@@ -126,5 +126,13 @@ W Etapie 1-7 ucina „przepychanki” nad mapą zdaniem „Dość tych przepycha
 ## Imię
 
 {{model
-Vergilius to łacińska forma imienia Wergiliusza (Publius Vergilius Maro), rzymskiego poety, który w [[boska-komedia|Boskiej komedii]] prowadzi Dantego przez Piekło i Czyściec. Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło.
+Vergilius to łacińska forma imienia Wergiliusza (Publius Vergilius Maro), rzymskiego poety.
+}}
+
+{{kwerenda
+W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piekło i większą część Czyśćca. Tradycja odczytuje go jako uosobienie ludzkiego rozumu. {{zrodlo tytul="Divine Comedy — Wikipedia" adres="https://en.wikipedia.org/wiki/Divine_Comedy" data="2026-11-29"}} Gdy Charon nie chce przewieźć żywego Dantego, Wergiliusz ucisza go formułą „tak chcą tam, gdzie można, czego się chce, i nie pytaj więcej”. {{zrodlo tytul="Inferno, Canto III — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iii" data="2026-11-29"}}
+}}
+
+{{model
+Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale „Werg” i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
 }}

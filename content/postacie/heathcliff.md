@@ -9,6 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -91,6 +92,10 @@ Gdy Ishmael narzeka, że wokół niej „same tępaki”, od razu odpowiada: „
 
 ## Pierwowzór
 
+{{kwerenda
+Heathcliff to imię bohatera *Wichrowych Wzgórz* Emily Brontë (1847), znajdy przygarniętej przez Earnshawów, który uchodzi za archetyp bohatera bajronicznego, rządzonego gniewem i urazą ([[wichrowe-wzgorza|Wichrowe Wzgórza]]). {{zrodlo tytul="Heathcliff (Wuthering Heights) — Wikipedia" adres="https://en.wikipedia.org/wiki/Heathcliff_(Wuthering_Heights)" data="2026-11-29"}}
+}}
+
 {{model
-Heathcliff to imię bohatera *Wichrowych Wzgórz* Emily Brontë (1847).
+Porywczość i „uczulenie” na tych, którzy się wywyższają, zbliżają Grzesznika do jego imiennika.
 }}

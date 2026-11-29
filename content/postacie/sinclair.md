@@ -10,6 +10,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [enkefalina]
+konteksty: [demian]
 tagi: [grzesznicy, mapa]
 utworzono: 2026-11-27
 ---
@@ -84,6 +85,10 @@ Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie
 
 ## Pierwowzór
 
+{{kwerenda
+Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919). Pod jego imieniem powieść ukazała się po raz pierwszy. To historia chłopca z mieszczańskiego domu, rozdartego między jasny świat rodziców a mroczny świat, który odkrywa poza nim ([[demian|Demian]]). {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-11-29"}}
+}}
+
 {{model
-Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919) — powieści o dorastaniu chłopca, który odkrywa w sobie mroczną stronę świata.
+Młodość, łagodność i „żądza mordu, której sam nie jest świadom”, o której mówią akta, przypominają to rozdarcie.
 }}

@@ -9,6 +9,7 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+konteksty: [sen-czerwonego-pawilonu]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -56,6 +57,10 @@ Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie 
 
 ## Pierwowzór
 
+{{kwerenda
+*Sen czerwonego pawilonu* (紅樓夢, *Hóng lóu mèng*) to osiemnastowieczna powieść Cao Xueqina, jedna z czterech wielkich klasycznych powieści chińskich, opisująca dzieje zamożnego rodu ([[sen-czerwonego-pawilonu|Sen czerwonego pawilonu]]). {{zrodlo tytul="Dream of the Red Chamber — Wikipedia" adres="https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber" data="2026-11-29"}}
+}}
+
 {{model
-Hong Lu (紅樓) to „czerwony pawilon” z tytułu *Snu czerwonego pawilonu* Cao Xueqina (XVIII w.), chińskiej powieści o zamożnym, arystokratycznym rodzie. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
+Hong Lu (紅樓) to „czerwony pawilon” z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
 }}

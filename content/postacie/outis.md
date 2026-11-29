@@ -10,6 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [tozsamosci]
+konteksty: [odyseja]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -92,6 +93,10 @@ Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzeszn
 
 ## Pierwowzór
 
+{{kwerenda
+*Οὖτις* (*Outis*) znaczy po grecku „nikt”. Tym imieniem w IX pieśni *Odysei* Homera Odyseusz przedstawia się cyklopowi Polifemowi, by go przechytrzyć ([[odyseja|Odyseja]]). {{zrodlo tytul="Outis — Wikipedia" adres="https://en.wikipedia.org/wiki/Outis" data="2026-11-29"}}
+}}
+
 {{model
-Outis (gr. *Οὖτις*, „Nikt”) to imię, którym w *Odysei* Homera Odyseusz przedstawia się cyklopowi Polifemowi.
+Grzesznica o imieniu „Nikt” ma przeszłość, w którą według akt wgląd jest zabroniony.
 }}
