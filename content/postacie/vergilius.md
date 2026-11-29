@@ -119,6 +119,10 @@ Vergilius zapowiada gościa, wychylając głowę przez okno autobusu: „Hej! Ko
 W Etapie 1-6 Vergilius nie wtrąca się w spór [[yuri|Yuri]] i [[charon|Charon]] o drogę. Odzywa się dopiero wtedy, gdy Charon chce przejechać „przeszkodę”: „Nie, Charon. Zaczekaj”. Zbir z Zaułków, który chce się „przejechać” autobusem, jest dla niego „deserem dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
+{{opracowanie
+W Etapie 1-7 ucina „przepychanki” nad mapą zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy [[charon|Charon]] skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. [[heathcliff|Heathcliff]] zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
 ## Imię
 
 {{model

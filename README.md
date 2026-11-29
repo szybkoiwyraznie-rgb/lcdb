@@ -46,7 +46,7 @@ content/
   epizody/                Zamknięte etapy wewnątrz rozdziałów
   sceny/                  Pojedyncze wydarzenia z dosłownym :::zapis i analizą
   watki/                  Nici fabularne, pytania i tajemnice biegnące przez rozdziały
-  postacie/               Grzesznicy, przewodnicy, Fixerzy i mieszkańcy Miasta
+  postacie/               Grzesznicy, przewodnicy, Fikserzy i mieszkańcy Miasta
   frakcje/                Skrzydła Miasta, stowarzyszenia, biura, warsztaty i syndykaty
   dzielnice/              Dzielnice Miasta (1–26), Gniazda, Zaułki, Obrzeża, Ruiny
   miejsca/                Konkretne miejsca poznane na trasie podróży

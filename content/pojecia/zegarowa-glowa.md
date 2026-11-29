@@ -31,3 +31,8 @@ Sam Dante wraca do tego w Canto I. Nie wie, jak wyglądało jego życie, „zani
 {{model pewnosc=45 pytanie="Czy zegarowa głowa była sposobem na ukrycie czegoś przed napastnikami?"
 Faust mówi o „ukryciu” głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
 }}
+
+{{opracowanie
+W Etapie 1-7 [[faust|Faust]] odpowiada na myśl Dantego („Czy to nie to samo?”), zanim ten cokolwiek powie. Dante dziwi się: „nie zamierzałem mówić tego na głos. Czyżby zegar się zepsuł?”. Zakłada więc, że jego myśli mogą wydostać się na zewnątrz tylko przez tykanie. Faust go wyprowadza z błędu: „Tyle wiem i bez tykania. Faust bowiem wie wszystko” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+

@@ -5,7 +5,7 @@ tytul: Szczury
 rodzaj: ugrupowanie
 dzielnice: [zaulki, dystrykt-4]
 postacie: [vergilius, ishmael, dante]
-epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka]
 tagi: [zaulki]
 interpretacje:
   - data: "2026-11-28 21:00"
@@ -76,6 +76,10 @@ Zestawienie przeciwników etapu [[etap-yuri|Yuri]] przynosi nowego chuligana. Na
 
 {{opracowanie
 W etapie [[etap-mapa|Mapa]] znów przychodzą dwie grupy. Pierwsza to trzej znajomi, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Głos ma „Wygłodniały zbir”, który woła „Fajny autobusik! Dajcie się przejechać!”, więc to najpewniej jeden z Wygłodniałych ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch Chuliganów z Wielkim Łbem i ktoś, kto do chuliganów nie należy: „Obdarty Rozbity Żołnierz”. Ma dwa tnące ciosy, „Zamach” i „Rozcięcie”. Nazwa mówi, że był kiedyś żołnierzem, którego oddział rozbito, a teraz chodzi w łachmanach po Zaułkach. Kto go rozbił i czy przystał do bandy, zestawienie nie mówi.
+}}
+
+{{opracowanie
+W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. „Herszt zbirów” wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Chcieli „tylko autobus”, a teraz grożą, że wszystkich „pozabijają” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Zestawienie wymienia najpierw Ostrego Chuligana, Wygłodniałego Chuligana i Chuligana z Wielkim Łbem, a potem dwóch z Wielkim Łbem i dwóch Rozbitych Żołnierzy. Jeden to „Obdarty Rozbity Żołnierz”, a drugi, nowy, to „Zakłopotany Rozbity Żołnierz” z jednym ciosem, „Pchnięciem”. Żołnierze z rozbitych oddziałów walczą więc przy chuliganach już drugi raz. Po słowach Gregora o wojnach Gniazd ich przydomek brzmi mniej zagadkowo ([[gniazda|Gniazdo]]).
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"

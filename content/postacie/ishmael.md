@@ -92,6 +92,10 @@ Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. M
 Etap później stoi już po stronie [[yuri|Yuri]]. Gdy Yuri stwierdza, że ktoś tu „nie umie czytać mapy i myli kierunki”, Ishmael odpowiada: „Wyjęła mi pani to z ust”. Obie „jednocześnie łapią się za czoło, jakby się wcześniej umówiły”. Ishmael nie przeprasza za wcześniejsze docinki, ale też ich nie powtarza. Niechęć, którą okazała przy pierwszym spotkaniu, nie przeszkadza jej przyznać Yuri racji, gdy ta mówi rozsądnie ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
+{{opracowanie
+Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pani taka genialna”, a Faust mówi o radości z łamania sobie głowy, Ishmael dorzuca: „Żeby to docenić, trzeba by kiedyś nad czymś pogłówkować” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
 ## Relacje
 
 {{opracowanie

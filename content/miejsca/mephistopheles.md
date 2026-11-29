@@ -89,6 +89,28 @@ W Etapie 1-6 Mefi jest już najedzony, ale [[vergilius|Vergilius]] uważa, że �
 Mephistopheles jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała upadła [[lobotomy-corporation|Lobotomy Corporation]]. Potrafi ją „wydobyć z ciała siłą”, wyłącznie z mózgu i rdzenia kręgowego, tym więcej, „im więcej w nich życia”. Krew i mięśnie też idą na paliwo, do „jazdy ze stałą prędkością”. Większość paliwa ma jednak według [[faust|Faust]] pochodzić „z filii” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Etap później autobus wyrusza do [[filie-l-corp|dawnych filii L Corp.]], „pierwszego lochu”, gdy tylko Charon zgłasza: „Brzuszek Mefiego pełny. Charon pełna para” ([[pierwszy-loch|Pierwszy loch]]). Dante ocenia, że autobus „rozprawiał się z ciałami sprawniej niż Grzesznicy”.
 }}
 
+## Budowa
+
+{{dostawa
+:::zapis
+**Dante:** Ten autobus zbudowano specjalnie dla Limbus Company, tak?
+**Faust:** Ściślej rzecz biorąc, wyłącznie dla nas.
+:::
+
+:::zapis
+**Dante:** W każdym razie, skoro specjalnie, to budowa musiała trochę potrwać. Zwłaszcza ta… “paszcza” z boku.
+**Faust:** Trwała dokładnie tyle, ile przewidywano.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-7 [[faust|Faust]] mówi, że autobus zbudowano „wyłącznie dla nas”. Poprawia przy tym Dantego, który powiedział „specjalnie dla Limbus Company”, choć on sam nie widzi różnicy. Jak długo trwała budowa, zwłaszcza „paszczy z boku”, Faust nie zdradza. Mówi tylko, że „dokładnie tyle, ile przewidywano” ([[faust-wie-wszystko|Faust wie wszystko]]). Autobus prowadzi kierowczyni, która zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{model pewnosc=40 pytanie="Co znaczy „wyłącznie dla nas” w ustach Faust?"
+Dante pyta o Limbus Company, a Faust poprawia go na „nas”. To sugeruje, że „my” i firma to nie to samo. Może chodzić o Grzeszników i Kierownika, czyli tych, którzy autobusem jeżdżą, a nie o całą firmę. Może też chodzić o samą Faust, która mówi o autobusie jako o swoim „opus magnum”. Opowieść nie wyjaśnia, kim jest owo „my”.
+}}
+
 ## Imię
 
 {{model

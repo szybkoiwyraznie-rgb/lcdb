@@ -37,3 +37,7 @@ Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wys
 W Etapie 1-6 na drodze autobusu staje „Wygłodniały zbir” z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że dla [[vergilius|Vergiliusa]] jest „deserem dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok chuliganów zestawienie wymienia „Obdartego Rozbitego Żołnierza”, w Zaułkach znajdzie się więc miejsce i dla żołnierza z rozbitego oddziału ([[szczury|Szczury]]).
 }}
 
+{{opracowanie
+W Etapie 1-7 przychodzi „Herszt zbirów” z Zaułków Dystryktu 4. Wie, że jego kumpli „wpakowano do autobusu”, i obiecuje zemstę. Napadu na autobus nie uważa za nic złego („Chcieliśmy tylko autobus”). Oburza go dopiero to, co autobus zrobił z jego ludźmi ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+

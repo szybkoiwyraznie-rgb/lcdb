@@ -83,3 +83,17 @@ W Etapie 1-6 [[dante|Dante]] zauważa, że Yuri patrzyła „spokojnie, jak auto
 Na słowa, że ktoś tu „nie umie czytać mapy”, [[ishmael|Ishmael]] odpowiada: „Wyjęła mi pani to z ust”. Obie „jednocześnie łapią się za czoło, jakby się wcześniej umówiły”. Etap wcześniej Ishmael szydziła z Yuri na każdym kroku. Teraz pierwszy raz się z nią zgadza.
 }}
 
+## Lekcja czytania mapy
+
+{{dostawa
+:::zapis
+**Yuri** (*Fikser 8. stopnia*): Charon, to jest wschód czy zachód?
+**Charon:** Charon zna tylko dwa kierunki. Przód Mefiego i tył Mefiego.
+**Yuri:** Jak ktoś, kto nie zna kierunków, mógł do tej pory być kierowcą?
+:::
+}}
+
+{{opracowanie
+W Etapie 1-7 Yuri „zakasała rękawy” i postanowiła nauczyć [[charon|Charon]] czytać mapę. Przyłączył się do niej [[sinclair|Sinclair]]. Yuri jest niecierpliwa („Nie, tam trzeba było skręcić w prawo!”), ale nie odpuszcza. Po walce od razu mówi: „No dobrze, wróćmy do mapy” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]) ([[faust-wie-wszystko|Faust wie wszystko]]). Dante patrzy na to i myśli, że Yuri „od młodości nie miała lekko”. [[gregor|Gregor]] odpowiada: „Wcale nie jest taka młoda”, i wspomina wojny [[gniazda|Gniazd]], na które posyłano „każdego, kto tylko umiał utrzymać nóż”. Opowieść nie mówi, czy to wspomnienie dotyczy także Yuri.
+}}
+

@@ -67,6 +67,10 @@ Zaczyna kłótnię od uwag o gadulstwie [[don-quixote|Don Quixote]], a kończy j
 Gdy Ishmael narzeka, że wokół niej „same tępaki”, od razu odpowiada: „…Coś ty powiedziała?” ([[zasada-druga|Zasada druga]]). Przy karmieniu autobusu dorzuca z daleka do narzekań [[rodion|Rodion]] na głód: „A kto tu niby ma pełny brzuch?!” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
+{{opracowanie
+„Jazgot” nad mapą nie daje mu spać. Zaczepia Faust: „skoro jaśnie pani taka genialna, to idź tam do przodu i znajdź im drogę”. Gdy Ishmael kpi, że trzeba by „kiedyś nad czymś pogłówkować”, jego dłoń „zaciska się na pałce”. Wystarcza jednak wzrok Vergiliusa. Heathcliff tylko „cmoknął z irytacją” i „na siłę zamknął oczy” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
 ## Relacje
 
 {{opracowanie

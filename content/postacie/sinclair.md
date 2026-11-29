@@ -10,7 +10,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [enkefalina]
-tagi: [grzesznicy]
+tagi: [grzesznicy, mapa]
 utworzono: 2026-11-27
 ---
 
@@ -62,6 +62,10 @@ Gdy autobus przeżuwa pokonanych zbirów, stoi obok [[ryoshu|Ryōshū]] „z nie
 
 {{opracowanie
 Gdy Dante przypuszcza, że w filiach L Corp. „została też [[enkefalina|Enkefalina]]”, Sinclair od razu pyta: „Ach, to znaczy, że nie będziemy już musieli… mielić ludzi?” ([[pierwszy-loch|Pierwszy loch]]). Słowo „mielić” nazywa wprost to, co robi paszcza autobusu ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie mógł na to patrzeć” i „jakoś sam się przyłączył” do lekcji [[yuri|Yuri]]. Jest cierpliwszy od niej. Pokazuje Charon, po której stronie „słońce wschodzi”. Gdy Charon przegapia zakręt, pociesza ją: „N-nic nie szkodzi, Charon. Skręcimy trochę dalej i też wyjedziemy na dobrą drogę” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce prosi już stanowczo: „Charon, proszę nie bujać w obłokach!” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 ## Relacje

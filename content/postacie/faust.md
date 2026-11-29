@@ -90,10 +90,14 @@ To Faust sprowadza [[yuri|Yuri]]: „To nasz pierwszy loch, więc uznałam, że 
 W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
+{{opracowanie
+Na pytanie Dantego, czy autobus zbudowano „specjalnie dla Limbus Company”, poprawia: „Ściślej rzecz biorąc, wyłącznie dla nas”. Na myśl, której Dante nie wypowiedział, odpowiada od razu: „Myśli pan sobie zapewne: czy to nie to samo”, i wyjaśnia: „Tyle wiem i bez tykania. Faust bowiem wie wszystko”. Budowa autobusu trwała według niej „dokładnie tyle, ile przewidywano”. Na zaczepkę [[heathcliff|Heathcliffa]] podaje swoją zasadę: „Faust nie jest wścibska. Odpowiada na pytania, ale nie mówi o tym, o co nikt nie pytał”. Nie chce też „psuć zabawy” tym, którzy „łamią sobie nad czymś głowę” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Prowadzi go od pierwszej chwili, ale nigdy nie mówi wszystkiego. Wie o nim więcej niż on sam: o gwiazdach „na pańskim niebie” i o drzwiach, które „widzi tylko pan”.
+**[[dante|Dante]].** Prowadzi go od pierwszej chwili, ale nigdy nie mówi wszystkiego. Odpowiada tylko na pytania, czasem na takie, których Dante nie zadał na głos. Wie o nim więcej niż on sam: o gwiazdach „na pańskim niebie” i o drzwiach, które „widzi tylko pan”.
 }}
 
 {{opracowanie

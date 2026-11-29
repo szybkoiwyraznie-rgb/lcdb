@@ -5,9 +5,9 @@ tytul: Czego łaknie Mephistopheles?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri]
-sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce]
+sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa]
+epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
@@ -149,5 +149,20 @@ W Etapie 1-6 narracja nazywa posiłek Mefiego wprost: autobus „pożera trupy�
 
 {{opracowanie
 Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|Zaułków]], [[vergilius|Vergilius]] nie pozwala [[charon|Charon]] go przejechać. Nazywa go „deserem dla Mephistophelesa” i mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Mefi jada więc nie tylko wtedy, gdy staje z głodu. Vergilius karmi go zawsze, gdy nadarzy się okazja, a napastnicy sami się do tego zgłaszają.
+}}
+
+## Głośne paliwo
+
+{{dostawa
+:::zapis
+**Herszt zbirów** (*Zaułki Dystryktu 4*): Wpakowaliście moich kumpli do autobusu, chore gnoje! Odbiło wam?
+**Herszt zbirów:** Nie daruję! Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!
+**Charon:** Werg, paliwo jest głośne. Jak hałasuje dwóch i więcej, Charon kręci się w głowie.
+**Vergilius:** Nie musisz się martwić, Charon. Zaraz będzie cicho.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-7 w Zaułkach wiedzą już, co robi autobus. Herszt zbirów przychodzi pomścić kumpli, których „wpakowano do autobusu”. [[charon|Charon]] nazywa go po prostu „paliwem”, które jest „głośne”, a [[vergilius|Vergilius]] obiecuje, że „zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Każdy napad kończy się teraz kolejnym posiłkiem. Mefi sam przyciąga sobie jedzenie. Po walce Dante pyta o „paszczę z boku”, a [[faust|Faust]] mówi tylko, że budowa trwała „dokładnie tyle, ile przewidywano” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 

@@ -80,6 +80,10 @@ Na ostrzeżenie Ishmael przed „Upadłym Skrzydłem” macha ręką: „Skrzyd�
 Gdy [[yuri|Yuri]] i Ishmael razem łapią się za czoło, Rodion żartuje, ale do kogo innego: „O! Nasza pani kierowca znalazła sobie koleżankę?”. W kłótni o mapę widzi początek znajomości, a nie spór ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
+{{opracowanie
+Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Don Quixote]]: „Pfft… Smarkulo~ A ty nie powinnaś się do nich dopchać?”. Don Quixote wygraża jej pięścią w powietrzu ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
 ## Relacje
 
 {{opracowanie

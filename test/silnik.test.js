@@ -465,6 +465,10 @@ test('Katalog Tożsamości (ADR 0022): osobna sekcja dostawy, opis i kwestie na 
   const zTytulem = rozdzielDostawe(`${dostawa.split('## Katalog Identity')[0]}# Limbus Company — Faust: Identity\r\n\r\n## Katalog Identity${dostawa.split('## Katalog Identity')[1]}`);
   assert.deepEqual(zTytulem.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
   assert.ok(zTytulem[2].tekst.startsWith('# Limbus Company — Faust: Identity'));
+  // LC_1_7: tytuł `# … : Identity` bez nagłówka `## Katalog Identity` — wciąż katalog Tożsamości.
+  const bezKatalogu = rozdzielDostawe(`${dostawa.split('## Katalog Identity')[0]}# Limbus Company — Yi Sang: Identity${dostawa.split('## Katalog Identity')[1]}`);
+  assert.deepEqual(bezKatalogu.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
+  assert.deepEqual(reg.rozbierzTozsamosci(bezKatalogu[2].tekst).map((t) => t.grzesznik), ['Yi Sang']);
 
   const tekst = sekcje[2].tekst;
   assert.deepEqual(reg.rozbierzTozsamosci(tekst), [{ nazwa: 'LCB Grzesznik', grzesznik: 'Yi Sang', nazwy: ['Odbicie', 'Garda', 'Przekaz Informacji'] }]);

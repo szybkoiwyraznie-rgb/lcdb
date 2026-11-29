@@ -42,3 +42,5 @@ Część materiału to świat i postać: imię Tożsamości, opis, nazwy ciosów
 ## Uzupełnienie (LC_1_6, 2026-11-29)
 
 Od LC_1_6 zbieracz poprzedza katalog tytułem pierwszego stopnia, np. `# Limbus Company — Faust: Identity` nad `## Katalog Identity`. Taki samotny tytuł nie jest osobną sekcją `nieznany`. Należy do bloku, który zapowiada, i trafia do jego archiwum (`rozdzielDostawe`). O rodzaju sekcji rozstrzyga wtedy nagłówek bloku (`rozpoznajRodzajSekcji`). To ten sam rodzaj materiału, więc nie ma nowego ADR. Test: `Katalog Tożsamości (ADR 0022)` w `test/silnik.test.js`.
+
+W LC_1_7 tytuł `# Limbus Company — Don Quixote: Identity` stoi bez `## Katalog Identity` pod spodem. Tytuł pierwszego stopnia kończący się na „: Identity” (albo „: Tożsamości”, „: Tożsamość”) sam rozpoznaje katalog Tożsamości (`TYTUL_TOZSAMOSCI_RE`). Inne tytuły `# …` dalej przechodzą przez zwykłe reguły, a nierozpoznane zatrzymują sesję.

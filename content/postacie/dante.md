@@ -121,6 +121,16 @@ Dante „podziwia” Mephistophelesa, który „rozprawiał się z ciałami spra
 W Etapie 1-5 Dante dowiaduje się, dokąd jedzie: do [[filie-l-corp|dawnych filii L Corp.]], „pierwszego lochu”. Dowiaduje się też, że [[zlote-galezie|Złote Gałęzie]] pozwolą mu „wyryć [[aspekt|Aspekt]]”. Na to słowo znów boli go głowa. Pyta, co zamierzało zrobić „tamto ‘ja’”, i postanawia zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Słowo [[ego|E.G.O]] jest dla niego kolejnym nieznanym. Nie dopytuje jednak, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie”. Udaje, że nie widzi, jak drgają kąciki oczu Gregora, który próbuje być miły. Na koniec przyznaje: „Do tych ludzi… chyba nigdy nie przywyknę” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
+## Informacje, które Kierownik powinien znać
+
+{{opracowanie
+W Etapie 1-7 Dante dowiaduje się od [[gregor|Gregora]], że [[gniazda|Gniazda]], czyli „w praktyce serce danego Dystryktu”, toczyły ze sobą wojny. Na pytanie, czy tak go ciekawi wojna, odpowiada, że „zbiera informacje, które Kierownik chyba powinien znać”. Gregor radzi mu jednak: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Dante postanawia nie dopytywać, choć wciąż ciekawi go, „co go spotkało” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+Po walce pyta [[faust|Faust]] o autobus i przeżywa coś nowego. Faust odpowiada na myśl, której on nie wypowiedział. Dante zastanawia się, czy jego „zegar się zepsuł”, a Faust mówi: „Tyle wiem i bez tykania” ([[zegarowa-glowa|Zegarowa głowa]]). Na koniec wzdycha nad towarzyszami: „Czemu oni są tacy pokręceni…”. Gregor przyznaje, że „myślą podobnie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
 ## Imię
 
 {{model

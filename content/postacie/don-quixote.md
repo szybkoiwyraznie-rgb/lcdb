@@ -10,6 +10,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 pojecia: [fikserzy]
 watki: [kim-sa-przybysze-z-autobusu]
+konteksty: [don-kichot]
 tagi: [grzesznicy, fikserzy]
 utworzono: 2026-11-27
 ---
@@ -72,6 +73,14 @@ W [[yuri|Yuri]] od razu rozpoznaje Fikserkę: „Zda mi się, żeś ty Fikserką
 Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce”, Don Quixote od razu przyznaje jej rację: „Racja! Wszyscy winniśmy podążać tam, dokąd wiedzie serce!”. Mapa [[yuri|Yuri]] jej nie obchodzi ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
+{{opracowanie
+[[rodion|Rodion]] woła na nią „Smarkulo~” i radzi jej „dopchać się” do trójki nad mapą, przy której jedna głowa „nie bardzo sięgała do pozostałych”. Don Quixote wygraża jej pięścią: „Cóż za zuchwalstwo! Jam nie dziecię! A już zgoła nie smarkula!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i marzy o „zadatkach na wielką Fikserkę”. Rodion, która nazywa ją „smarkulą”, jest w nich „Panną Rodią” od „wybornej gospody”.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -89,5 +98,5 @@ Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce�
 ## Pierwowzór
 
 {{model
-Don Quixote to oryginalne (dawne hiszpańskie) zapisanie imienia Don Kichota, bohatera powieści Miguela de Cervantesa (1605–1615) — szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
+Don Quixote to oryginalne (dawne hiszpańskie) zapisanie imienia [[don-kichot|Don Kichota]], bohatera powieści Miguela de Cervantesa (1605–1615) — szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
 }}

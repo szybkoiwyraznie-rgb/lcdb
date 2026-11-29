@@ -10,7 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
 pojecia: [tozsamosci, anomalie]
-tagi: [autobus]
+tagi: [autobus, wojna]
 interpretacje:
   - data: "2026-11-27 21:00"
     fragment: Podróż
@@ -29,7 +29,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”.
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”.
 }}
 
 ## Akta Grzesznika
@@ -76,10 +76,18 @@ Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę jęczy: „No nie… Po 
 Zna „słynną Lobotomy Corporation” i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). To on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”, przywołując „najpoczciwszą minę”, na jaką go stać — kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. [[ishmael|Ishmael]] pyta szeptem: „czemu cały czas tak szpilujesz?” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
+{{opracowanie
+Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie, czy wojny Gniazd „często się zdarzały”, odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha nad „pokręconymi” towarzyszami, chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{model pewnosc=75 pytanie="Czy Gregor walczył w wojnie Gniazd?"
+Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz”. Tak mówi raczej ktoś, kto wojnę przeżył, niż ktoś, kto o niej tylko słyszał. Akta nie mówią nic o jego przeszłości poza tym, że jego ciało zmienia się „w tkankę owada”. Opowieść nie mówi wprost, że Gregor był żołnierzem ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, i nie obraża się, gdy Dante nazywa go „robaczym jegomościem”.
+**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, i nie obraża się, gdy Dante nazywa go „robaczym jegomościem”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest „pokręcona”.
 }}
 
 {{opracowanie

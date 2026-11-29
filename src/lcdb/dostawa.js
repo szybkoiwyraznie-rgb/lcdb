@@ -16,6 +16,8 @@ import { slugify } from './links.js';
 const ZNACZNIK_RE = /^---\s*(\p{L}[^-]*?)\s*---\s*$/u;
 const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|##\s+Katalog\b|---\s*\p{L}[^-]*?\s*---\s*$)/u;
 const KATALOG_TOZSAMOSCI_RE = /^##\s+Katalog\s+(?:Identity|Tożsamości)\b/iu;
+// Tytuł katalogu jednego Grzesznika: `# Limbus Company — Don Quixote: Identity` (LC_1_6, LC_1_7).
+const TYTUL_TOZSAMOSCI_RE = /^#\s+.+:\s*(?:Identity|Tożsamości|Tożsamość)\s*$/iu;
 const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
@@ -46,6 +48,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   if (/^##\s+Piosenka:/.test(naglowek)) return 'piosenka';
   // Katalog Tożsamości (ADR 0022); inny „## Katalog …” (np. E.G.O) to nowy rodzaj — do decyzji.
   if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
+  // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
+  if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';

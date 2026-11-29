@@ -90,8 +90,8 @@ export const NAZWY_RODZAJU = {
   // rodzaj frakcji
   skrzydlo: 'Skrzydło Miasta',
   korporacja: 'korporacja',
-  stowarzyszenie: 'stowarzyszenie Fixerów',
-  biuro: 'biuro Fixerów',
+  stowarzyszenie: 'stowarzyszenie Fikserów',
+  biuro: 'biuro Fikserów',
   syndykat: 'syndykat',
   wydzial: 'wydział',
   warsztat: 'warsztat',
