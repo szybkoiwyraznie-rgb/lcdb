@@ -134,7 +134,7 @@ function podzielPodroz(html) {
   };
 }
 
-function podrozHtml(strona, boks) {
+export function podrozHtml(strona, boks) {
   const { wstep, podsekcje } = podzielPodroz(boks?.html ?? '');
   const sceny = scenyWgRozdzialow(strona.slug);
   const rozdzialy = listaRozdzialow();

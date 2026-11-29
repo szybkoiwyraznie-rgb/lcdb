@@ -13,29 +13,35 @@ tagi: [las]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Najbardziej niecierpliwy z trójki [[zwierzeta-mistrzyni|zabójców]] — to on nasłuchuje tykania [[zegarowa-glowa|zegarowej głowy]] („Tyka coraz szybciej, czyli jednak go boli”) i raz po raz pyta, czy może już „kończyć”. Ponaglenia uzasadnia posłuszeństwem: „Mamy trzymać się jej nauk. Nie wolno zwlekać”. Pierwszy rozpoznaje w nadjeżdżającym hałasie [[mephistopheles|autobus]].
+Najbardziej niecierpliwy z trójki [[zwierzeta-mistrzyni|zabójców]]. Nasłuchuje tykania [[zegarowa-glowa|zegarowej głowy]] („Tyka coraz szybciej, czyli jednak go boli”) i raz po raz pyta, czy może już „kończyć”. Ponaglenia uzasadnia posłuszeństwem: „Mamy trzymać się jej nauk. Nie wolno zwlekać”.
 }}
 
-## Rana
+## Podróż
+
+### Prolog
 
 {{opracowanie
-Na widok [[vergilius|mężczyzny o czerwonych oczach]] Wilk rozpoznaje „czerwień” i pyta, dlaczego się tu zjawił. Chwilę później zostaje okaleczony razem z Lwem ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
-}}
-
-## Wilczyca z ciemnego lasu
-
-{{dostawa
-:::zapis
-**Wilk** (*???*): Teraz już rozumiesz? Pchła może sobie skakać, ile chce.
-:::
+Odzywa się pierwszy, gdy [[dante|Dante]] próbuje uciec: „Teraz już rozumiesz? Pchła może sobie skakać, ile chce”. Potem nasłuchuje zegarowej głowy i zastanawia się, czy „w środku chociaż wrzeszczy”. [[lew|Lew]] gani go za pośpiech: „Gdzie ci się tak spieszy?”. Pierwszy rozpoznaje w nadjeżdżającym hałasie [[mephistopheles|autobus]] ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
 }}
 
 {{opracowanie
-Wilk odzywa się pierwszy, gdy [[dante|Dante]] próbuje uciec: „Pchła może sobie skakać, ile chce”. Potem nasłuchuje zegarowej głowy i zastanawia się, czy „w środku chociaż wrzeszczy” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). [[lew|Lew]] gani go za pośpiech: „tu nikt nie przychodzi i nikt nas nie zobaczy. Gdzie ci się tak spieszy?”.
+Na widok [[vergilius|mężczyzny o czerwonych oczach]] rozpoznaje „czerwień” i pyta: „Czerwień…? Dlaczego?”. Chwilę później zostaje okaleczony razem z Lwem ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
+
+## Relacje
+
+{{opracowanie
+**[[pantera|Pantera]].** To Pantera decyduje, kiedy Wilk może zadać ostatni cios, a Wilk co chwilę o to pyta.
+}}
+
+{{opracowanie
+**[[lew|Lew]].** Lew chce przeciągać egzekucję, Wilk chce ją skończyć.
+}}
+
+## Imię
 
 {{kwerenda
 W I pieśni *Piekła* trzecia bestia, która zagradza Dantemu drogę na oświetlone wzgórze, to wilczyca (*lupa*). Jest chuda, a wydaje się obładowana wszystkimi żądzami (*di tutte brame / sembiava carca ne la sua magrezza*). Krok po kroku spycha wędrowca z powrotem tam, „gdzie milczy słońce”. Wergiliusz mówi o niej, że nie przepuszcza nikogo swoją drogą, „lecz tak mu przeszkadza, że go zabija”, a jej żądza nigdy się nie syci: „po posiłku jest bardziej głodna niż przedtem”. {{zrodlo tytul="Inferno, Canto I — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-i" data="2026-11-29"}}

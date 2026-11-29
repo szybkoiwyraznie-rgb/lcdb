@@ -37,7 +37,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 
 ### 1.5b. Skrót karty encji na kafelku pochodzi z opracowania, nie z cytatu
 - **Pułapka:** Karta zaczynająca się od `{{dostawa` z wielowierszowym `:::zapis` dawała na liście sklejony, nieczytelny skrót z surowymi znacznikami (`:::zapis Pantera: …`), a test integralności zgłaszał „niewyrenderowany blok :::zapis”.
-- **Zasada:** `wytnijStreszczenieZBlokow` (w `tools/build.mjs`) bierze najpierw warstwy `{{opracowanie` z boksu `## Opis` i wycina bloki `:::zapis`. Cytat otwierający kartę może więc stać na początku — skrót i tak powstanie z akapitu opracowania.
+- **Zasada:** `wytnijStreszczenieZBlokow` (w `tools/build.mjs`) bierze najpierw warstwy `{{opracowanie` z boksu `## Opis` (u postaci `## Portret`) i wycina bloki `:::zapis`. Cytat otwierający kartę może więc stać na początku — skrót i tak powstanie z akapitu opracowania.
 
 ### 1.6. Rewizja hipotezy wymaga `interpretacje:` z dosłownym `poprzednio`
 - **Pułapka:** Nadpisanie starego bloku `{{model pewnosc=…}}` nowym wnioskiem bez śladu kasuje pamięć o tym, jak opowieść zwodziła lub odsłaniała karty.
@@ -80,6 +80,11 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada:** Stały szkielet (ADR 0023): `Portret` → `Akta Grzesznika` → `Podróż` z `### <oznaczenie rozdziału>` → `Relacje` → `Pierwowzór`. Nowa scena to akapit w podsekcji jej rozdziału. Portret przepisujemy, gdy zmienia się obraz postaci, i zostawiamy przy tym ślad w `interpretacje:`. Tożsamość to osobna strona `content/tozsamosci/`. Dosłowne bloki ze scen nie wracają na kartę Grzesznika, bo żyją na stronie sceny; na karcie cytujemy w tekście. Brama `sprawdzSzkieletGrzesznika` zatrzyma build przy każdym nowym boksie spoza szkieletu.
 - **Przy przepisywaniu:** usunięcie sekcji psuje wpisy `interpretacje:` z `fragment:` wskazującym tę sekcję. Przepnij je na sekcję, do której trafiła treść (tu `Grzesznik` → `Podróż`). Sprawdź też, czy każdy wiersz akt i każda hipoteza `{{model}}` przeżyły przeprowadzkę (`npm run zapis`, `git diff --stat`).
 
+### 1.14. Każda postać rośnie jak Grzesznik, nie tylko dwunastka
+- **Pułapka:** ADR 0023 uporządkował tylko karty Grzeszników, a pozostałe postacie zostawił „przy dotychczasowym układzie boksów”. Już w połowie Canto I Vergilius miał dziesięć luźnych boksów („Przewodnik”, „Zasada pierwsza”, „Paliwo”, „Deser”…), Dante czternaście, a lista scen stała osobno na dole jako płaska „W opowieści”. Znów „groch z kapustą”, tylko na innych stronach.
+- **Zasada:** Każda karta `postac` ma stały szkielet. Grzesznik: ADR 0023. Pozostali: `Portret` → `Podróż` z `### <oznaczenie rozdziału>` → `Relacje` → `W notatkach Dantego` → `Imię` (ADR 0024, brama `sprawdzSzkieletPostaci`). Nowa scena to akapit w podsekcji jej rozdziału, nowa postać od razu dostaje szkielet. Dosłowne `{{dostawa}}` wolno postawić tylko w notatkach Dantego. Słowa ze scen cytujemy w tekście, bo ich dosłowny zapis żyje na stronie sceny.
+- **Przy przepisywaniu:** tak jak w 1.13 przepnij `interpretacje[].fragment` na nową sekcję (tu `Opis` → `Portret`, `Przeczucie Charon` → `Podróż`). Zachowaj każdą hipotezę `{{model}}` razem z jej `pytanie`, bo z niego powstaje kotwica w kolumnie bocznej.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska
@@ -107,3 +112,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 
 ### 2.6. Części tytułowe (`.naglowek-strony`, `.hero`) wypełniają pełną szerokość kontenera
 - Nigdy nie nakładaj ograniczenia `max-width` w `ch` ani wąskich `px` na `.wstep`, `.hero-opis`, `.hero-szukaj` czy `.szukaj-formularz`, ani `display: inline-block` na `.hero-granica`. W układzie o szerokości `1240px` ograniczenie `72ch` / `540px` ściska całą część tytułową do lewej połowy ekranu i zostawia prawą połowę pustą. Szerokość wstępu i paska wyszukiwania zawsze wyznacza pełna szerokość kontenera (`max-width: none; width: 100%`).
+
+### 2.7. Prawej kolumny bocznej nie przyklejamy (`position: sticky`)
+- **Pułapka:** `.kolumna-boczna` miała `position: sticky; top: 4.5rem`. Na stronach z długą listą powiązań (Vergilius, Faust: kilkadziesiąt chipów, wątki, epizody, motywy) kolumna jest wyższa niż okno. Przyklejona stała w miejscu, a jej dolna część była nieosiągalna, bo strona przewijała się dalej, a kolumna nie.
+- **Zasada:** Kolumna boczna przewija się razem ze stroną (`position: static`) na każdej podstronie. Nie wracamy do `sticky` ani nie zastępujemy go `max-height` z własnym paskiem przewijania. Do skoków po stronie służą spis „Na tej stronie” i pasek Grzesznika na górze treści. Przypięty zostaje tylko górny pasek nawigacji, bo jest niski.

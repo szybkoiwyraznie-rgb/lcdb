@@ -82,7 +82,7 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   - Relacje: `postacie`, `sceny`, `rozdzialy`, `epizody`, `frakcje`, `konteksty`, `pojecia`.
 
 ### 3.5. `postac` (`content/postacie/`)
-- **Obowiązkowe sekcje `##`:** `Opis` — z wyjątkiem Grzeszników (`rola: grzesznik`), których strona ma stały szkielet (ADR 0023, niżej).
+- **Obowiązkowe sekcje `##`:** `Portret` i `Podróż`. Każda postać ma stały szkielet: Grzesznik (`rola: grzesznik`) według ADR 0023, pozostałe według ADR 0024 (niżej).
 - **Pola własne:**
   - `rola` *(opcjonalne)* — słownik `ROLE_POSTACI`: `grzesznik`, `protagonista`, `przewodnik`, `sojusznik`, `antagonista`, `drugoplanowa`, `narrator`, `istota`, `inne`.
   - `numer_grzesznika` *(opcjonalne, liczba całkowita `1`–`13`)* — numer więźnia/Grzesznika LCB — zgodnie z aktami Grzeszników (np. Yi Sang = `1`, Faust = `2`, Gregor = `12`; ADR 0017).
@@ -98,6 +98,13 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   4. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` (`### Prolog`, `### Canto I`…; dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każda to krótka opowieść o roli postaci w tym rozdziale, z linkami do scen i kluczowymi słowami w tekście. Pod każdą podsekcją silnik dokłada zwiniętą listę scen z udziałem postaci w tym rozdziale.
   5. `Relacje` — akapity `**[[slug|Imię]].** …` o tym, jak postać odnosi się do innych.
   6. `Pierwowzór` — literackie źródło imienia (`{{model}}` / `{{kwerenda}}`).
+- **Szkielet strony pozostałych postaci (ADR 0024, brama `sprawdzSzkieletPostaci`).** Karta `postac` bez `rola: grzesznik` ma **tylko** te sekcje `##`, **tylko** w tej kolejności (`SEKCJE_POSTACI`):
+  1. `Portret` *(obowiązkowa)* — synteza: kim jest, jak mówi, jaką ma rolę. Przepisywana (z wpisem `interpretacje:`), a nie uzupełniana nowymi boksami.
+  2. *(silnik)* „W skrócie” — metryka karty.
+  3. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` jak u Grzesznika; pod każdą silnik dokłada zwiniętą listę scen z udziałem postaci w tym rozdziale.
+  4. `Relacje` — akapity `**[[slug|Imię]].** …`.
+  5. `W notatkach Dantego` — dosłowne wpisy notatek (ADR 0021). **Tylko tu** wolno postawić blok `{{dostawa}}`; słowa ze scen cytujemy w tekście.
+  6. `Imię` — źródło imienia (`{{model}}` / `{{kwerenda}}`).
 
 ### 3.11. `tozsamosc` (`content/tozsamosci/`)
 Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesznika jest tylko kafelek w galerii „Tożsamości”; opis, nazwy i słowa stoją tutaj. Strona pokazuje pasek jej Grzesznika (skróty, wszystkie jego Tożsamości, poprzedni i następny Grzesznik).

@@ -13,6 +13,7 @@ import { renderRozdzialy, renderRozdzial, renderEpizod } from './render-epizod.j
 import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
 import { renderGrzesznicy, renderGrzesznik, renderTozsamosc } from './render-grzesznicy.js';
+import { renderPostac } from './render-postac.js';
 import { czyGrzesznik } from './registry.js';
 import { renderLista, renderHipotezy, renderTagi, renderTag } from './render-listy.js';
 import { renderSzukaj } from './render-szukaj.js';
@@ -52,6 +53,7 @@ export function wyrenderujWidok(dopasowanie) {
       const en = dajStrone(parametry.slug);
       tytulStrony(en?.tytul ?? nazwaTypu(parametry.typ));
       if (en && en.typ === parametry.typ && czyGrzesznik(en)) return renderGrzesznik(en);
+      if (en && en.typ === 'postac' && parametry.typ === 'postac') return renderPostac(en);
       if (en && en.typ === 'tozsamosc' && parametry.typ === 'tozsamosc') return renderTozsamosc(en);
       return renderEncja(parametry.typ, parametry.slug);
     }

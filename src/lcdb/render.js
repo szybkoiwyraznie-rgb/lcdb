@@ -5,7 +5,7 @@
 
 import { escapeHtml, badgePewnosci } from './markdown.js';
 import { hrefDlaSlug } from './links.js';
-import { czasBazy } from './data.js';
+import { czasBazy, dajDane } from './data.js';
 
 /** Główne pozycje nawigacji — kolejność odpowiada strukturze opowieści i świata Miasta (ADR 0004). */
 export const MENU = [
@@ -205,9 +205,21 @@ export function chip(slug, typ, etykieta) {
   return `<a class="chip" href="${hrefDlaSlug(slug, typ)}">${escapeHtml(etykieta)}</a>`;
 }
 
+/**
+ * Etykieta chipa. Tożsamości różnych Grzeszników noszą te same nazwy (np. trzy „LCB Grzesznik”),
+ * więc chip Tożsamości zawsze dopowiada, czyja to Tożsamość — inaczej na liście wyglądają jak duplikaty.
+ */
+export function etykietaChipa(slug, typ, etykieta) {
+  if (typ !== 'tozsamosc') return etykieta;
+  const dane = dajDane();
+  const tozs = dane?.strony?.[slug];
+  const g = tozs?.grzesznik ? dane.strony[tozs.grzesznik] : null;
+  return g ? `${etykieta} · ${g.tytul}` : etykieta;
+}
+
 export function chipTypu(slug, typ, etykieta, typEtykieta = nazwaTypu(typ)) {
   const prefiks = typEtykieta ? `<span class="chip-typ">${escapeHtml(typEtykieta)}</span>` : '';
-  return `<a class="chip chip-${typ}" href="${hrefDlaSlug(slug, typ)}">${prefiks}${escapeHtml(etykieta)}</a>`;
+  return `<a class="chip chip-${typ}" href="${hrefDlaSlug(slug, typ)}">${prefiks}${escapeHtml(etykietaChipa(slug, typ, etykieta))}</a>`;
 }
 
 /**

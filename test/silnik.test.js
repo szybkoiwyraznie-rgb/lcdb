@@ -515,3 +515,45 @@ test('szkielet strony Grzesznika (ADR 0023): tylko sekcje szkieletu, w kolejnoś
   assert.match(t, /wymaga całkowitego "kolejnosc"/);
   assert.match(t, /archiwum …-tozsamosc\.md/);
 });
+
+test('szkielet strony postaci spoza dwunastki (ADR 0024): Portret → Podróż → Relacje → W notatkach Dantego → Imię, dostawa tylko w notatkach', async () => {
+  const { sprawdzSzkieletPostaci, walidujStrone } = await import('../src/lcdb/registry.js');
+  const bySlug = new Map([
+    ['prolog-x', { typ: 'rozdzial', slug: 'prolog-x', numer: 1, oznaczenie: 'Prolog' }],
+    ['canto-x', { typ: 'rozdzial', slug: 'canto-x', numer: 2, oznaczenie: 'Canto I' }],
+  ]);
+  const ok = { typ: 'postac', slug: 'p', rola: 'przewodnik', body: '## Portret\n\n{{opracowanie\nx\n}}\n\n## Podróż\n\n### Prolog\n\n{{opracowanie\nx\n}}\n\n## Relacje\n\n{{opracowanie\nz\n}}\n\n## W notatkach Dantego\n\n{{dostawa\n:::zapis\n### Zapiski #1\n:::\n}}\n\n## Imię\n\n{{model\ny\n}}\n' };
+  assert.deepEqual(sprawdzSzkieletPostaci(ok, { bySlug }), []);
+
+  const zle = { ...ok, body: '## Opis\n\n{{opracowanie\nx\n}}\n\n## Imię\n\n{{model\ny\n}}\n\n## Podróż\n\n### Canto I\n\n{{dostawa\n:::zapis\nq\n:::\n}}\n\n### Epilog\n\n{{opracowanie\nx\n}}\n\n## Przewodnik\n\n{{opracowanie\nx\n}}\n' };
+  const p = sprawdzSzkieletPostaci(zle, { bySlug }).join('\n');
+  assert.match(p, /"## Opis" spoza szkieletu strony postaci/);
+  assert.match(p, /"## Przewodnik" spoza szkieletu/);
+  assert.match(p, /"## Podróż" nie na swoim miejscu/);
+  assert.match(p, /brak obowiązkowej sekcji "## Portret"/);
+  assert.match(p, /"### Epilog" w "## Podróż" nie jest oznaczeniem/);
+  assert.match(p, /blok \{\{dostawa\}\} w sekcji "## Podróż"/);
+
+  // Grzesznicy mają własny szkielet (ADR 0023), a inne typy nie podlegają żadnemu.
+  assert.deepEqual(sprawdzSzkieletPostaci({ typ: 'postac', slug: 'g', rola: 'grzesznik', body: '## Portret\n' }, { bySlug }), []);
+  assert.deepEqual(sprawdzSzkieletPostaci({ typ: 'frakcja', slug: 'f', body: '## Opis\n' }, { bySlug }), []);
+  // Obowiązek sekcji „Opis” nie dotyczy już żadnej postaci.
+  const w = walidujStrone({ ...ok, tytul: 'P' }, { bySlug }).join('\n');
+  assert.doesNotMatch(w, /"## Opis"/);
+});
+
+test('chip Tożsamości dopowiada imię Grzesznika — trzy „LCB Grzesznik” nie wyglądają jak duplikaty', async () => {
+  const { etykietaChipa, chipTypu } = await import('../src/lcdb/render.js');
+  const poprzednie = globalThis.LCDB_DATA;
+  globalThis.LCDB_DATA = { strony: {
+    faust: { typ: 'postac', slug: 'faust', tytul: 'Faust', rola: 'grzesznik' },
+    'lcb-f': { typ: 'tozsamosc', slug: 'lcb-f', tytul: 'LCB Grzesznik', grzesznik: 'faust' },
+  } };
+  try {
+    assert.equal(etykietaChipa('lcb-f', 'tozsamosc', 'LCB Grzesznik'), 'LCB Grzesznik · Faust');
+    assert.equal(etykietaChipa('faust', 'postac', 'Faust'), 'Faust');
+    assert.match(chipTypu('lcb-f', 'tozsamosc', 'LCB Grzesznik', ''), />LCB Grzesznik · Faust</);
+  } finally {
+    globalThis.LCDB_DATA = poprzednie;
+  }
+});

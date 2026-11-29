@@ -57,3 +57,13 @@ test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidyw
   assert.equal(brak.nazwa, '404');
   assert.match(wyrenderujWidok(brak), /Nie ma takiej karty/);
 });
+
+test('strona postaci spoza dwunastki ma szkielet Portret → W skrócie → Podróż według rozdziałów (ADR 0024)', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/postac/vergilius'));
+  const h2 = [...html.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]);
+  assert.deepEqual(h2.slice(0, 3), ['Portret', 'W skrócie', 'Podróż']);
+  assert.match(html, /<h3[^>]*>Prolog<\/h3>[\s\S]*<h3[^>]*>Canto I<\/h3>/);
+  assert.match(html, /Sceny z udziałem — \d+/);
+  assert.doesNotMatch(html, /<h2>W opowieści<\/h2>/);
+});

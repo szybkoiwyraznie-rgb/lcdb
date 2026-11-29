@@ -70,4 +70,4 @@ Właściciel wybrał:
 
   Lista scen buduje się sama.
 - Pierwszy rozdział, którego jeszcze nie ma w Podróży, wymaga tylko nowej podsekcji `### <oznaczenie>`. Silnik i tak pokaże nagłówek ze zwiniętą listą scen, jeśli postać w nim wystąpiła.
-- Pozostałe postacie (Dante, Vergilius, Charon, Yuri…) zostają przy dotychczasowym układzie boksów. Gdy któraś urośnie podobnie, potrzebna będzie osobna decyzja.
+- Pozostałe postacie (Dante, Vergilius, Charon, Yuri…) zostają przy dotychczasowym układzie boksów. Gdy któraś urośnie podobnie, potrzebna będzie osobna decyzja. *(Zastąpione przez ADR 0024: pozostałe postacie mają szkielet `Portret` → `Podróż` → `Relacje` → `W notatkach Dantego` → `Imię`.)*

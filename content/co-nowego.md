@@ -1,3 +1,7 @@
+## 2026-11-29 — Porządek na stronach postaci
+
+Strony [[dante|Dantego]], [[vergilius|Vergiliusa]], [[charon|Charon]], [[yuri|Yuri]], [[pantera|Pantery]], [[lew|Lwa]] i [[wilk|Wilka]] mają teraz ten sam porządek co strony Grzeszników. Najpierw Portret, czyli kim jest i jak mówi, potem krótka metryka. Dalej Podróż opowiedziana rozdział po rozdziale, od Prologu do Canto I, ze zwiniętą listą scen pod każdym rozdziałem. Na końcu Relacje z innymi i pochodzenie imienia. Prawa kolumna z powiązaniami przewija się teraz razem ze stroną, więc widać ją do samego końca. Tożsamości o tej samej nazwie mają przy sobie imię Grzesznika, np. „LCB Grzesznik · Faust”.
+
 ## 2026-11-29 — Pierwowzory Grzeszników i kręgi Piekła
 
 Każdy z dwanaściorga Grzeszników ma już stronę swojego literackiego pierwowzoru. Doszły [[przemiana|Przemiana]] Kafki, [[moby-dick|Moby Dick]] Melville’a, [[zbrodnia-i-kara|Zbrodnia i kara]] Dostojewskiego, [[obcy|Obcy]] Camusa, [[sen-czerwonego-pawilonu|Sen czerwonego pawilonu]] Cao Xueqina, [[wichrowe-wzgorza|Wichrowe Wzgórza]] Emily Brontë, [[demian|Demian]] Hessego, [[odyseja|Odyseja]] Homera i [[obraz-piekla|Obraz piekła]] Akutagawy. Każda strona opowiada tylko o tym, co odbiło się już w podróży. [[ishmael|Ishmael]] przedstawia się niemal pierwszym zdaniem *Moby Dicka*, a [[rodion|Rodion]] prosi, by mówić do niej tak, jak do Raskolnikowa mówi matka. Dalsze losy bohaterów tych książek poczekają, aż dotrze do nich opowieść.

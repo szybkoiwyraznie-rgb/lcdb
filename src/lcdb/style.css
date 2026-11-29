@@ -237,9 +237,10 @@ a:hover {
   }
 }
 
+/* Kolumna boczna przewija się razem ze stroną: przyklejona (sticky) bywa dłuższa niż ekran
+   i jej dolna część staje się nieosiągalna (LESSONS 2.7). */
 .kolumna-boczna {
-  position: sticky;
-  top: 4.5rem;
+  position: static;
   display: flex;
   flex-direction: column;
   gap: 0.9rem;

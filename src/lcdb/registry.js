@@ -142,7 +142,7 @@ export const SEKCJE_WYMAGANE = {
   epizod: ['Streszczenie'],
   scena: ['Treść sceny', 'Analiza'],
   watek: ['Opis'],
-  postac: ['Opis'],
+  postac: ['Portret', 'Podróż'],
   frakcja: ['Opis'],
   dzielnica: ['Opis'],
   miejsce: ['Opis'],
@@ -179,29 +179,38 @@ export function podzielNaSekcje(body) {
   return wynik;
 }
 
-/** Brama szkieletu strony Grzesznika (ADR 0023). */
-export function sprawdzSzkieletGrzesznika(strona, ctx = {}) {
-  if (!czyGrzesznik(strona)) return [];
+/**
+ * Szkielet strony pozostałych postaci (ADR 0024): ten sam porządek co u Grzeszników —
+ * `Portret` → `Podróż` według rozdziałów → `Relacje` → `W notatkach Dantego` → `Imię`.
+ * Metrykę i listy scen dokłada silnik. Dosłowne `{{dostawa}}` wolno postawić tylko
+ * w notatkach Dantego (ADR 0021); słowa ze scen cytujemy w tekście.
+ */
+export const SEKCJE_POSTACI = ['Portret', 'Podróż', 'Relacje', 'W notatkach Dantego', 'Imię'];
+export const SEKCJE_POSTACI_WYMAGANE = ['Portret', 'Podróż'];
+
+/** Wspólna brama stałego szkieletu karty postaci (ADR 0023, 0024). */
+function sprawdzSzkieletKarty(strona, ctx, { sekcjeSzkieletu, wymagane, dostawaWolna, nazwa, adr }) {
   const gdzie = strona.slug;
   const problemy = [];
   const sekcje = podzielNaSekcje(strona.body);
   let ostatni = -1;
   for (const { tytul } of sekcje) {
-    const i = SEKCJE_GRZESZNIKA.indexOf(tytul);
+    const i = sekcjeSzkieletu.indexOf(tytul);
     if (i < 0) {
-      problemy.push(`${gdzie}: sekcja "## ${tytul}" spoza szkieletu strony Grzesznika (${SEKCJE_GRZESZNIKA.join(', ')}) — ADR 0023`);
+      problemy.push(`${gdzie}: sekcja "## ${tytul}" spoza szkieletu ${nazwa} (${sekcjeSzkieletu.join(', ')}) — ${adr}`);
     } else if (i <= ostatni) {
-      problemy.push(`${gdzie}: sekcja "## ${tytul}" nie na swoim miejscu — kolejność: ${SEKCJE_GRZESZNIKA.join(', ')} (ADR 0023)`);
+      problemy.push(`${gdzie}: sekcja "## ${tytul}" nie na swoim miejscu — kolejność: ${sekcjeSzkieletu.join(', ')} (${adr})`);
     } else {
       ostatni = i;
     }
   }
-  for (const s of SEKCJE_GRZESZNIKA_WYMAGANE) {
-    if (!sekcje.some((x) => x.tytul === s)) problemy.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}" strony Grzesznika (ADR 0023)`);
+  for (const s of wymagane) {
+    if (!sekcje.some((x) => x.tytul === s)) problemy.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}" ${nazwa} (${adr})`);
   }
   for (const { tytul, tresc } of sekcje) {
-    if (tytul !== 'Akta Grzesznika' && /^\{\{dostawa\b/m.test(tresc)) {
-      problemy.push(`${gdzie}: blok {{dostawa}} w sekcji "## ${tytul}" — na stronie Grzesznika dosłowne cytaty stoją tylko w aktach, a słowa ze scen cytujemy w tekście (ADR 0023)`);
+    if (!dostawaWolna.includes(tytul) && /^\{\{dostawa\b/m.test(tresc)) {
+      const gdzieWolno = dostawaWolna.length > 0 ? `dosłowne cytaty stoją tylko w sekcji ${dostawaWolna.map((x) => `"## ${x}"`).join(', ')}` : 'dosłowne cytaty żyją na stronach scen';
+      problemy.push(`${gdzie}: blok {{dostawa}} w sekcji "## ${tytul}" — na ${nazwa.replace(/^strony/, 'stronie')} ${gdzieWolno}, a słowa ze scen cytujemy w tekście (${adr})`);
     }
   }
   const podroz = sekcje.find((x) => x.tytul === 'Podróż');
@@ -210,15 +219,39 @@ export function sprawdzSzkieletGrzesznika(strona, ctx = {}) {
     const oznaczenia = rozdzialy.map((r) => r.oznaczenie ?? r.tytul);
     let poprzedni = -1;
     const podsekcje = [...podroz.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]);
-    if (podsekcje.length === 0) problemy.push(`${gdzie}: "## Podróż" wymaga podsekcji "### <oznaczenie rozdziału>" (np. "### Prolog") — ADR 0023`);
-    for (const nazwa of podsekcje) {
-      const i = oznaczenia.indexOf(nazwa);
-      if (i < 0) problemy.push(`${gdzie}: podsekcja "### ${nazwa}" w "## Podróż" nie jest oznaczeniem żadnego rozdziału (${oznaczenia.join(', ')}) — ADR 0023`);
-      else if (i <= poprzedni) problemy.push(`${gdzie}: podsekcja "### ${nazwa}" w "## Podróż" poza kolejnością rozdziałów (ADR 0023)`);
+    if (podsekcje.length === 0) problemy.push(`${gdzie}: "## Podróż" wymaga podsekcji "### <oznaczenie rozdziału>" (np. "### Prolog") — ${adr}`);
+    for (const nazwaPod of podsekcje) {
+      const i = oznaczenia.indexOf(nazwaPod);
+      if (i < 0) problemy.push(`${gdzie}: podsekcja "### ${nazwaPod}" w "## Podróż" nie jest oznaczeniem żadnego rozdziału (${oznaczenia.join(', ')}) — ${adr}`);
+      else if (i <= poprzedni) problemy.push(`${gdzie}: podsekcja "### ${nazwaPod}" w "## Podróż" poza kolejnością rozdziałów (${adr})`);
       else poprzedni = i;
     }
   }
   return problemy;
+}
+
+/** Brama szkieletu strony Grzesznika (ADR 0023). */
+export function sprawdzSzkieletGrzesznika(strona, ctx = {}) {
+  if (!czyGrzesznik(strona)) return [];
+  return sprawdzSzkieletKarty(strona, ctx, {
+    sekcjeSzkieletu: SEKCJE_GRZESZNIKA,
+    wymagane: SEKCJE_GRZESZNIKA_WYMAGANE,
+    dostawaWolna: ['Akta Grzesznika'],
+    nazwa: 'strony Grzesznika',
+    adr: 'ADR 0023',
+  });
+}
+
+/** Brama szkieletu strony postaci spoza dwunastki (ADR 0024). */
+export function sprawdzSzkieletPostaci(strona, ctx = {}) {
+  if (strona?.typ !== 'postac' || czyGrzesznik(strona)) return [];
+  return sprawdzSzkieletKarty(strona, ctx, {
+    sekcjeSzkieletu: SEKCJE_POSTACI,
+    wymagane: SEKCJE_POSTACI_WYMAGANE,
+    dostawaWolna: ['W notatkach Dantego'],
+    nazwa: 'strony postaci',
+    adr: 'ADR 0024',
+  });
 }
 
 /** Pola wpisu historii interpretacji (ADR 0007). */
@@ -401,8 +434,9 @@ export function walidujStrone(strona, ctx) {
   }
 
   const sekcje = wytnijSekcje(strona.body ?? '');
-  const wymagane = czyGrzesznik(strona) ? [] : (SEKCJE_WYMAGANE[strona.typ] ?? []);
+  const wymagane = strona.typ === 'postac' ? [] : (SEKCJE_WYMAGANE[strona.typ] ?? []);
   p.push(...sprawdzSzkieletGrzesznika(strona, ctx));
+  p.push(...sprawdzSzkieletPostaci(strona, ctx));
   for (const s of wymagane) {
     if (!sekcje.includes(s)) p.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}"`);
   }
