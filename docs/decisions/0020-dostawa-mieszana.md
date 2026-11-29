@@ -1,6 +1,6 @@
 # 0020. Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji
 
-Status: przyjęta (2026-11-28); uzupełniona 2026-11-28 — granicą bloku jest też znacznik `--- NAZWA ---` (LC_1_2) oraz powtórzony nagłówek etapu (LC_1_3)
+Status: przyjęta (2026-11-28); uzupełniona 2026-11-28 — granicą bloku jest też znacznik `--- NAZWA ---` (LC_1_2) oraz powtórzony nagłówek etapu (LC_1_3); nagłówek `## Katalog …` zaczyna sekcję Tożsamości (LC_1_5, ADR 0022)
 
 ## Kontekst
 

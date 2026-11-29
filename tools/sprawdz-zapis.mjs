@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { wczytajStrony, wczytajZapisy } from './content-loader.mjs';
 import {
   sprawdzWiernoscSceny, sprawdzWiernoscCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
-  brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow,
+  brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow, brakujaceNazwyTozsamosci, rozbierzTozsamosci,
 } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -80,6 +80,19 @@ for (const [sciezka, tekst] of zapisy) {
       for (const n of brak) console.log(`  · ${n}`);
     } else {
       console.log(`✓ ${sciezka} — zestawienie przeciwników (etapy ${etapy}), każda nazwa pada na którejś karcie (ADR 0019)`);
+    }
+    continue;
+  }
+  if (rodzaj === 'tozsamosc') {
+    const wiersze = niepokryteWierszeKart(sciezka, tekst, blokiKart);
+    const nazwy = brakujaceNazwyTozsamosci(tekst, wszystkie.filter((k) => !k.problem).map((k) => k.body));
+    const kto = rozbierzTozsamosci(tekst).map((t) => `${t.nazwa} — ${t.grzesznik}`).join('; ');
+    if (wiersze.length + nazwy.length > 0) {
+      problemow += wiersze.length + nazwy.length;
+      console.log(`\n✗ ${sciezka} (${kto}): ${wiersze.length} wiersz(y) opisu lub kwestii bez dosłownego cytatu, ${nazwy.length} nazw(y) bez wzmianki na karcie (ADR 0022):`);
+      for (const w of [...wiersze, ...nazwy].slice(0, 12)) console.log(`  · ${w.slice(0, 110)}${w.length > 110 ? '…' : ''}`);
+    } else {
+      console.log(`✓ ${sciezka} — Tożsamość ${kto}: opis i kwestie zacytowane, nazwy na kartach (ADR 0022)`);
     }
     continue;
   }

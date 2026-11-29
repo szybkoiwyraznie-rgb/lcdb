@@ -14,7 +14,9 @@ import { slugify } from './links.js';
 
 // Granica bloku: nagłówek `# …`, `## Piosenka: …` albo znacznik `--- NAZWA ---` (np. `--- TUTORIAL ---`).
 const ZNACZNIK_RE = /^---\s*(\p{L}[^-]*?)\s*---\s*$/u;
-const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|---\s*\p{L}[^-]*?\s*---\s*$)/u;
+const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|##\s+Katalog\b|---\s*\p{L}[^-]*?\s*---\s*$)/u;
+const KATALOG_TOZSAMOSCI_RE = /^##\s+Katalog\s+(?:Identity|Tożsamości)\b/iu;
+const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
@@ -28,6 +30,7 @@ export const KONCOWKI_ARCHIWOW = {
   piosenka: '-piosenka',
   notatki: '-notatki',
   przeciwnicy: '-przeciwnicy',
+  tozsamosc: '-tozsamosc',
 };
 
 /**
@@ -39,6 +42,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   const wiersze = String(tekst ?? '').split('\n');
   const naglowek = wiersze.find((w) => w.trim() !== '') ?? '';
   if (/^##\s+Piosenka:/.test(naglowek)) return 'piosenka';
+  // Katalog Tożsamości (ADR 0022); inny „## Katalog …” (np. E.G.O) to nowy rodzaj — do decyzji.
+  if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
@@ -67,8 +72,10 @@ export function etapySekcji(tekst) {
 function przytnij(wiersze) {
   let od = 0;
   let do_ = wiersze.length;
-  while (od < do_ && wiersze[od].trim() === '') od += 1;
-  while (do_ > od && wiersze[do_ - 1].trim() === '') do_ -= 1;
+  // Puste wiersze i samotne separatory `---` na brzegach sekcji nie należą do żadnego bloku (ADR 0022).
+  const brzeg = (w) => w.trim() === '' || SEPARATOR_RE.test(w);
+  while (od < do_ && brzeg(wiersze[od])) od += 1;
+  while (do_ > od && brzeg(wiersze[do_ - 1])) do_ -= 1;
   return { od, do: do_, tekst: wiersze.slice(od, do_).join('\n') + '\n' };
 }
 
@@ -139,6 +146,10 @@ export function proponowanaNazwaArchiwum(sekcja, { data, numer, rozdzial }) {
   let rdzen;
   if (sekcja.rodzaj === 'piosenka') {
     rdzen = slugify(sekcja.naglowek.replace(/^##\s+Piosenka:\s*/, '')) || 'piosenka';
+  } else if (sekcja.rodzaj === 'tozsamosc') {
+    // `### 0 LCB Grzesznik — Yi Sang` → `lcb-grzesznik-yi-sang`; kilka Tożsamości w bloku → `katalog`.
+    const tozsamosci = sekcja.tekst.split('\n').filter((w) => /^###\s+\S/.test(w));
+    rdzen = tozsamosci.length === 1 ? slugify(tozsamosci[0].replace(/^###\s+\d+\s+/, '').replace(/^###\s+/, '')) : 'katalog';
   } else if (sekcja.rodzaj === 'akta') {
     const tytul = sekcja.naglowek.replace(/^#\s+/, '').split(/\s+—\s+/).at(-1).replace(/\bakta\b/i, '');
     rdzen = slugify(tytul) || rozdzial;

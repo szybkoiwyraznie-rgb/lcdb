@@ -613,9 +613,58 @@ export function czyArchiwumNotatek(sciezka) {
 }
 
 /**
+ * Archiwum Tożsamości (ADR 0022): katalog Tożsamości Grzesznika (`## Katalog Identity`). Rozpoznawane po
+ * nazwie `…-tozsamosc.md`. Nie jest podstawą sceny. To w większości rachunki walki, których kronika nie
+ * bierze (ADR 0013 p. 3). Na karty trafiają tylko: dosłownie opis Tożsamości (`> …`) i kwestie Grzesznika
+ * (`- **Sytuacja:** słowa`), a jako nazwy — imię Tożsamości i nazwy jej umiejętności, obrony i zdolności.
+ */
+export const TOZSAMOSC_RE = /-tozsamosc\.md$/;
+const TOZSAMOSC_NAGLOWEK_RE = /^###\s+(?:\d+\s+)?(.+?)\s+—\s+(.+?)\s*$/;
+const TOZSAMOSC_NAZWA_RE = /^####\s+(?:Umiejętność\s+\d+(?:\s+\([^)]*\))?|Obrona|Pasywka\s+\p{L}+):\s+(.+?)\s*$/u;
+const TOZSAMOSC_KWESTIA_RE = /^-\s+\*\*[^*]+:\*\*\s+\S/;
+
+export function czyArchiwumTozsamosci(sciezka) {
+  return TOZSAMOSC_RE.test(String(sciezka ?? ''));
+}
+
+/** Rozbiór archiwum Tożsamości: `[{ nazwa, grzesznik, nazwy: [umiejętności…] }]`, bez liczb. */
+export function rozbierzTozsamosci(tekst) {
+  const tozsamosci = [];
+  let biezaca = null;
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    const t = wiersz.match(TOZSAMOSC_NAGLOWEK_RE);
+    if (t) { biezaca = { nazwa: t[1], grzesznik: t[2], nazwy: [] }; tozsamosci.push(biezaca); continue; }
+    const n = wiersz.match(TOZSAMOSC_NAZWA_RE);
+    if (n && biezaca && !biezaca.nazwy.includes(n[1])) biezaca.nazwy.push(n[1]);
+  }
+  return tozsamosci;
+}
+
+/** Nazwy z archiwum Tożsamości (imiona Tożsamości i nazwy umiejętności) bez wzmianki na żadnej karcie. */
+export function brakujaceNazwyTozsamosci(tekst, tresciKart = []) {
+  const tresci = [...tresciKart].map(normalizujTekst);
+  const nazwy = [...new Set(rozbierzTozsamosci(tekst).flatMap((t) => [t.nazwa, ...t.nazwy]))];
+  return nazwy.filter((n) => !tresci.some((k) => k.includes(normalizujTekst(n))));
+}
+
+/**
+ * Wiersze archiwum Tożsamości, które muszą trafić dosłownie na kartę: opis `> …` oraz same słowa
+ * kwestii — bez etykiety sytuacji (`- **Wybór do składu:** `), bo etykiety to język ekranu gry (ADR 0012).
+ */
+export function wierszeTozsamosciDoKart(tekst) {
+  const wynik = [];
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    if (/^>\s*\S/.test(wiersz)) wynik.push(wiersz);
+    else if (TOZSAMOSC_KWESTIA_RE.test(wiersz)) wynik.push(wiersz.replace(/^-\s+\*\*[^*]+:\*\*\s+/, ''));
+  }
+  return wynik.join('\n');
+}
+
+/**
  * Rodzaj archiwum w `rozgrywka/zapisy/`: `fabula` (sceny), `akta` (karty encji, ADR 0017),
  * `piosenka` (karty encji, ADR 0018), `notatki` (karty encji, ADR 0021),
- * `przeciwnicy` (nazwy na kartach, ADR 0019) albo `wskazowki` (ADR 0016).
+ * `przeciwnicy` (nazwy na kartach, ADR 0019), `tozsamosc` (kwestie i nazwy na kartach, ADR 0022)
+ * albo `wskazowki` (ADR 0016).
  */
 export function rodzajArchiwum(sciezka) {
   if (czyArchiwumWskazowek(sciezka)) return 'wskazowki';
@@ -623,6 +672,7 @@ export function rodzajArchiwum(sciezka) {
   if (czyArchiwumPiosenki(sciezka)) return 'piosenka';
   if (czyArchiwumPrzeciwnikow(sciezka)) return 'przeciwnicy';
   if (czyArchiwumNotatek(sciezka)) return 'notatki';
+  if (czyArchiwumTozsamosci(sciezka)) return 'tozsamosc';
   return 'fabula';
 }
 
@@ -631,6 +681,7 @@ export function rodzajArchiwum(sciezka) {
  * Dla piosenki pomija wiersz metadanych źródła (`METADANE_PIOSENKI_RE`).
  */
 export function niepokryteWierszeKart(sciezka, tekst, blokiKart = []) {
+  if (czyArchiwumTozsamosci(sciezka)) return niepokryteWierszeZapisu(wierszeTozsamosciDoKart(tekst), blokiKart);
   const brak = niepokryteWierszeZapisu(tekst, blokiKart);
   if (!czyArchiwumPiosenki(sciezka)) return brak;
   return brak.filter((w) => !METADANE_PIOSENKI_RE.test(w));
@@ -668,6 +719,9 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   }
   if (czyArchiwumNotatek(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum notatek "${strona.zapis}" — Notatki Dantego trafiają na karty encji (ADR 0021)`];
+  }
+  if (czyArchiwumTozsamosci(strona.zapis)) {
+    return [`${gdzie}: scena nie może opierać się na archiwum Tożsamości "${strona.zapis}" — opis, kwestie i nazwy trafiają na karty encji (ADR 0022)`];
   }
   if (czyArchiwumPrzeciwnikow(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum przeciwników "${strona.zapis}" — z zestawienia bierzemy tylko nazwy na karty (ADR 0019)`];

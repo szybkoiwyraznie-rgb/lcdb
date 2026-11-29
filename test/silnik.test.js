@@ -437,3 +437,39 @@ test('powtórzony nagłówek etapu otwiera nowy blok, a wskazówki bez nagłówk
   // Narracja `> …` z poleceniem w treści to nie wskazówki.
   assert.equal(rozpoznajRodzajSekcji('### Etap 9-9 · X\n\n> Kliknij, powiedział ktoś w ciemności.'), 'nieznany');
 });
+
+test('Katalog Tożsamości (ADR 0022): osobna sekcja dostawy, opis i kwestie na karty, nazwy na karty, liczby nigdy', async () => {
+  const reg = await import('../src/lcdb/registry.js');
+  const dostawa = [
+    '### Etap 1-5 · Yuri', '', '*— Przed walką —*', '', '**Faust:** Wyruszamy.', '', '---', '',
+    '### Etap 1-5 · Yuri', '', '#### Chuligan A', '', '##### Umiejętność: Obuch', '', '| 1 | Pycha | Obuch |', '', '---', '',
+    '## Katalog Identity', '', '| Rzadkość | Identity |', '| 0 | LCB Grzesznik |', '',
+    '### 0 LCB Grzesznik — Yi Sang', '', '> Pierwsza Tożsamość Yi Sanga', '', '| HP | 72 |', '',
+    '#### Umiejętność 1 (×3): Odbicie', '', '| 1 | Posępność | Cięcie | 2 |', '',
+    '#### Obrona: Garda', '', '#### Pasywka bojowa: Przekaz Informacji', '', 'Nakłada 1 Wzrostu Obrażeń', '',
+    '#### Kwestie', '', '- **Pozyskanie Tożsamości:** Nazywam się Yi Sang.', '- **Wybór do składu:** Proszę prowadzić.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
+  // Separator `---` na brzegu sekcji nie wchodzi do archiwum.
+  assert.ok(!/---\s*$/.test(sekcje[0].tekst) && !/---\s*$/.test(sekcje[1].tekst));
+  assert.ok(sekcje[2].tekst.startsWith('## Katalog Identity'));
+  const nazwa = proponowanaNazwaArchiwum(sekcje[2], { data: '2026-11-28', numer: 24, rozdzial: 'canto-i-nieprzynalezny' });
+  assert.equal(nazwa, '2026-11-28-024-lcb-grzesznik-yi-sang-tozsamosc.md');
+  assert.equal(rodzajPoNazwie(nazwa), 'tozsamosc');
+  // Inny katalog (np. E.G.O) to nowy rodzaj — nie zgadujemy.
+  assert.equal(rozpoznajRodzajSekcji('## Katalog E.G.O\n\n### Coś'), 'nieznany');
+
+  const tekst = sekcje[2].tekst;
+  assert.deepEqual(reg.rozbierzTozsamosci(tekst), [{ nazwa: 'LCB Grzesznik', grzesznik: 'Yi Sang', nazwy: ['Odbicie', 'Garda', 'Przekaz Informacji'] }]);
+  assert.deepEqual(reg.brakujaceNazwyTozsamosci(tekst, ['Tożsamość „LCB Grzesznik”, „Odbicie”, „Garda”']), ['Przekaz Informacji']);
+  // Na karty trafia opis i same słowa kwestii — bez etykiet sytuacji i bez liczb.
+  const sciezka = `rozgrywka/zapisy/${nazwa}`;
+  assert.deepEqual(reg.niepokryteWierszeKart(sciezka, tekst, ['> Pierwsza Tożsamość Yi Sanga']), ['Nazywam się Yi Sang.', 'Proszę prowadzić.']);
+  assert.deepEqual(reg.niepokryteWierszeKart(sciezka, tekst, ['> Pierwsza Tożsamość Yi Sanga', 'Nazywam się Yi Sang.', 'Proszę prowadzić.']), []);
+  // Cytat samych słów jest dosłownym fragmentem archiwum.
+  assert.deepEqual(sprawdzWiernoscCytatow({ typ: 'postac', slug: 'yi-sang', body: ':::zapis\nProszę prowadzić.\n:::' }, [tekst]), []);
+  // Archiwum Tożsamości nie jest sceną.
+  const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 's', zapis: sciezka, body: ':::zapis\nX\n:::' }, 'X');
+  assert.ok(scena.some((x) => /archiwum Tożsamości/.test(x)));
+});
