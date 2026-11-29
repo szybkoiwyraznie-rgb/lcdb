@@ -24,7 +24,7 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
 
 ---
 
-## 2. Pola wspólne wszystkich dziesięciu typów
+## 2. Pola wspólne wszystkich jedenastu typów
 
 | Pole | Wymagane | Kształt | Znaczenie |
 |---|---|---|---|
@@ -82,14 +82,32 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   - Relacje: `postacie`, `sceny`, `rozdzialy`, `epizody`, `frakcje`, `konteksty`, `pojecia`.
 
 ### 3.5. `postac` (`content/postacie/`)
-- **Obowiązkowe sekcje `##`:** `Opis`.
+- **Obowiązkowe sekcje `##`:** `Opis` — z wyjątkiem Grzeszników (`rola: grzesznik`), których strona ma stały szkielet (ADR 0023, niżej).
 - **Pola własne:**
   - `rola` *(opcjonalne)* — słownik `ROLE_POSTACI`: `grzesznik`, `protagonista`, `przewodnik`, `sojusznik`, `antagonista`, `drugoplanowa`, `narrator`, `istota`, `inne`.
   - `numer_grzesznika` *(opcjonalne, liczba całkowita `1`–`13`)* — numer więźnia/Grzesznika LCB — zgodnie z aktami Grzeszników (np. Yi Sang = `1`, Faust = `2`, Gregor = `12`; ADR 0017).
   - `przydzial` *(opcjonalne, tekst)* — funkcja lub stanowisko w świecie opowieści.
   - `pseudonim` *(opcjonalne, tekst lub tablica tekstów)* — przydomki, tytuły, wcześniejsze miana.
+  - `pierwowzor` *(opcjonalne, tekst bez dwukropka)* — jednowierszowy literacki pierwowzór pokazywany w galerii Grzeszników i w aktach (np. `Gregor Samsa — bohater „Przemiany” Kafki`; ADR 0023).
   - Relacje pojedyncze: `pierwsze_wystapienie` (`scena`), `frakcja` (`frakcja`), `dzielnica` (`dzielnica`).
   - Relacje mnogie: `frakcje`, `dzielnice`, `miejsca`, `watki`, `konteksty`, `pojecia`.
+- **Szkielet strony Grzesznika (ADR 0023, brama `sprawdzSzkieletGrzesznika`).** Karta z `rola: grzesznik` ma **tylko** te sekcje `##`, **tylko** w tej kolejności (`SEKCJE_GRZESZNIKA`):
+  1. `Portret` *(obowiązkowa)* — jedna synteza: kim jest i jak mówi. Przepisywana (z wpisem `interpretacje:`), gdy opowieść dokłada fakty — nie dopisujemy nowych boksów.
+  2. `Akta Grzesznika` — dosłowny cytat akt (`{{dostawa}}` z `:::zapis`) i krótkie opracowanie. Silnik pokazuje ją jako boks „Akta” razem z metryką. **Tylko tu** wolno postawić blok `{{dostawa}}`; słowa ze scen cytujemy w tekście cudzysłowem i linkiem do sceny.
+  3. *(silnik)* „Tożsamości” — galeria stron `tozsamosc` z `grzesznik:` wskazującym tę kartę, w kolejności `kolejnosc`.
+  4. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` (`### Prolog`, `### Canto I`…; dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każda to krótka opowieść o roli postaci w tym rozdziale, z linkami do scen i kluczowymi słowami w tekście. Pod każdą podsekcją silnik dokłada zwiniętą listę scen z udziałem postaci w tym rozdziale.
+  5. `Relacje` — akapity `**[[slug|Imię]].** …` o tym, jak postać odnosi się do innych.
+  6. `Pierwowzór` — literackie źródło imienia (`{{model}}` / `{{kwerenda}}`).
+
+### 3.11. `tozsamosc` (`content/tozsamosci/`)
+Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesznika jest tylko kafelek w galerii „Tożsamości”; opis, nazwy i słowa stoją tutaj. Strona pokazuje pasek jej Grzesznika (skróty, wszystkie jego Tożsamości, poprzedni i następny Grzesznik).
+- **Obowiązkowe sekcje `##`:** `Opis` (dosłowny opis z archiwum, nazwy ciosów, zasłony i zdolności stałych w tekście), `Słowa` (kwestie w blokach `:::zapis`, pogrupowane w podsekcje `###`).
+- **Pola własne:**
+  - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`.
+  - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — która to Tożsamość tego Grzesznika (1 = pierwsza); silnik pisze „Pierwsza Tożsamość”, „Druga Tożsamość”….
+  - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-tozsamosc.md`.
+  - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
+  - Relacje mnogie: `watki`, `konteksty`, `pojecia`.
 
 ### 3.6. `frakcja` (`content/frakcje/`)
 - **Obowiązkowe sekcje `##`:** `Opis`.

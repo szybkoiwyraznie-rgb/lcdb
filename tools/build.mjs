@@ -41,7 +41,7 @@ function czystTekstDoWyszukiwania(html) {
 }
 
 function wytnijStreszczenieZBlokow(boksy) {
-  const boks = boksy.find((b) => /^streszczenie$|^opis$/i.test(String(b.tytul ?? '').trim()));
+  const boks = boksy.find((b) => /^streszczenie$|^opis$|^portret$/i.test(String(b.tytul ?? '').trim()));
   if (!boks) return '';
   // Skrót na kafelku ma streszczać, a nie cytować: najpierw warstwy opracowania, a dosłowne
   // bloki :::zapis (wielowierszowe cytaty z dostawy) nigdy nie trafiają do jednolinijkowego opisu.

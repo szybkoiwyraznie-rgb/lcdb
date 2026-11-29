@@ -13,13 +13,14 @@ import {
 import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
 
 /**
- * Dziesięć fabułocentrycznych typów stron świata Limbus Company (ADR 0004).
+ * Fabułocentryczne typy stron świata Limbus Company (ADR 0004): dziesięć pierwotnych
+ * i `tozsamosc` — osobna strona każdej Tożsamości Grzesznika (ADR 0023).
  * Katalog `content/<dział>` musi zgadzać się z typem (ADR 0003).
  */
 export const TYPY_STRON = [
   'rozdzial', 'epizod', 'scena', 'watek',
   'postac', 'frakcja', 'dzielnica', 'miejsce',
-  'kontekst', 'pojecie',
+  'kontekst', 'pojecie', 'tozsamosc',
 ];
 
 /** Rodzaj rozdziału w strukturze opowieści Limbus Company. */
@@ -88,7 +89,7 @@ export const POLA_DOZWOLONE = {
     'frakcje', 'konteksty', 'pojecia',
   ],
   postac: [
-    ...WSPOLNE, 'rola', 'numer_grzesznika', 'przydzial', 'pseudonim', 'pierwsze_wystapienie',
+    ...WSPOLNE, 'rola', 'numer_grzesznika', 'przydzial', 'pseudonim', 'pierwsze_wystapienie', 'pierwowzor',
     'frakcja', 'dzielnica', 'frakcje', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
   ],
   frakcja: [
@@ -108,6 +109,9 @@ export const POLA_DOZWOLONE = {
   pojecie: [
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
+  tozsamosc: [
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'watki', 'konteksty', 'pojecia',
+  ],
 };
 
 /** Pola-relacje: nazwa → typ celu i kształt wartości (ADR 0010). */
@@ -119,6 +123,7 @@ export const POLA_RELACJI = {
   frakcja: { typ: 'frakcja', wiele: false },
   siedziba: { typ: 'miejsce', wiele: false },
   pierwsze_wystapienie: { typ: 'scena', wiele: false },
+  grzesznik: { typ: 'postac', wiele: false },
   rozdzialy: { typ: 'rozdzial', wiele: true },
   epizody: { typ: 'epizod', wiele: true },
   sceny: { typ: 'scena', wiele: true },
@@ -143,7 +148,78 @@ export const SEKCJE_WYMAGANE = {
   miejsce: ['Opis'],
   kontekst: ['Opis'],
   pojecie: ['Opis'],
+  tozsamosc: ['Opis', 'Słowa'],
 };
+
+/**
+ * Szkielet strony Grzesznika (ADR 0023): tylko te sekcje `##`, tylko w tej kolejności.
+ * Tożsamości i lista scen dokłada silnik. `Podróż` dzieli się na `### <oznaczenie rozdziału>`
+ * („Prolog”, „Canto I”…), a dosłowne cytaty `{{dostawa}}` stoją tylko w aktach.
+ */
+export const SEKCJE_GRZESZNIKA = ['Portret', 'Akta Grzesznika', 'Podróż', 'Relacje', 'Pierwowzór'];
+export const SEKCJE_GRZESZNIKA_WYMAGANE = ['Portret', 'Podróż'];
+
+/** Czy strona to karta Grzesznika (postać z rolą `grzesznik`). */
+export function czyGrzesznik(strona) {
+  return strona?.typ === 'postac' && strona.rola === 'grzesznik';
+}
+
+/** Ciało strony pocięte na sekcje `##`: `[{ tytul, tresc }]` (poza blokami `:::`). */
+export function podzielNaSekcje(body) {
+  const wynik = [];
+  let biezaca = null;
+  let wZapisie = false;
+  for (const linia of String(body ?? '').split('\n')) {
+    const t = linia.trim();
+    if (/^:::/.test(t)) wZapisie = !wZapisie;
+    const m = !wZapisie && linia.match(/^##\s+(.+?)\s*$/);
+    if (m) { biezaca = { tytul: m[1], tresc: '' }; wynik.push(biezaca); continue; }
+    if (biezaca) biezaca.tresc += `${linia}\n`;
+  }
+  return wynik;
+}
+
+/** Brama szkieletu strony Grzesznika (ADR 0023). */
+export function sprawdzSzkieletGrzesznika(strona, ctx = {}) {
+  if (!czyGrzesznik(strona)) return [];
+  const gdzie = strona.slug;
+  const problemy = [];
+  const sekcje = podzielNaSekcje(strona.body);
+  let ostatni = -1;
+  for (const { tytul } of sekcje) {
+    const i = SEKCJE_GRZESZNIKA.indexOf(tytul);
+    if (i < 0) {
+      problemy.push(`${gdzie}: sekcja "## ${tytul}" spoza szkieletu strony Grzesznika (${SEKCJE_GRZESZNIKA.join(', ')}) — ADR 0023`);
+    } else if (i <= ostatni) {
+      problemy.push(`${gdzie}: sekcja "## ${tytul}" nie na swoim miejscu — kolejność: ${SEKCJE_GRZESZNIKA.join(', ')} (ADR 0023)`);
+    } else {
+      ostatni = i;
+    }
+  }
+  for (const s of SEKCJE_GRZESZNIKA_WYMAGANE) {
+    if (!sekcje.some((x) => x.tytul === s)) problemy.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}" strony Grzesznika (ADR 0023)`);
+  }
+  for (const { tytul, tresc } of sekcje) {
+    if (tytul !== 'Akta Grzesznika' && /^\{\{dostawa\b/m.test(tresc)) {
+      problemy.push(`${gdzie}: blok {{dostawa}} w sekcji "## ${tytul}" — na stronie Grzesznika dosłowne cytaty stoją tylko w aktach, a słowa ze scen cytujemy w tekście (ADR 0023)`);
+    }
+  }
+  const podroz = sekcje.find((x) => x.tytul === 'Podróż');
+  if (podroz && ctx.bySlug) {
+    const rozdzialy = [...ctx.bySlug.values()].filter((s) => s.typ === 'rozdzial').sort((a, b) => (a.numer ?? 0) - (b.numer ?? 0));
+    const oznaczenia = rozdzialy.map((r) => r.oznaczenie ?? r.tytul);
+    let poprzedni = -1;
+    const podsekcje = [...podroz.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]);
+    if (podsekcje.length === 0) problemy.push(`${gdzie}: "## Podróż" wymaga podsekcji "### <oznaczenie rozdziału>" (np. "### Prolog") — ADR 0023`);
+    for (const nazwa of podsekcje) {
+      const i = oznaczenia.indexOf(nazwa);
+      if (i < 0) problemy.push(`${gdzie}: podsekcja "### ${nazwa}" w "## Podróż" nie jest oznaczeniem żadnego rozdziału (${oznaczenia.join(', ')}) — ADR 0023`);
+      else if (i <= poprzedni) problemy.push(`${gdzie}: podsekcja "### ${nazwa}" w "## Podróż" poza kolejnością rozdziałów (ADR 0023)`);
+      else poprzedni = i;
+    }
+  }
+  return problemy;
+}
 
 /** Pola wpisu historii interpretacji (ADR 0007). */
 export const POLA_INTERPRETACJI = [
@@ -325,7 +401,9 @@ export function walidujStrone(strona, ctx) {
   }
 
   const sekcje = wytnijSekcje(strona.body ?? '');
-  for (const s of SEKCJE_WYMAGANE[strona.typ] ?? []) {
+  const wymagane = czyGrzesznik(strona) ? [] : (SEKCJE_WYMAGANE[strona.typ] ?? []);
+  p.push(...sprawdzSzkieletGrzesznika(strona, ctx));
+  for (const s of wymagane) {
     if (!sekcje.includes(s)) p.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}"`);
   }
 
@@ -434,6 +512,20 @@ export function walidujStrone(strona, ctx) {
     case 'pojecie': {
       if (strona.rodzaj !== undefined && !RODZAJE_POJECIA.includes(strona.rodzaj)) {
         p.push(`${gdzie}: rodzaj "${strona.rodzaj}" poza ${RODZAJE_POJECIA.join('/')}`);
+      }
+      break;
+    }
+    case 'tozsamosc': {
+      if (typeof strona.grzesznik !== 'string' || strona.grzesznik === '') {
+        p.push(`${gdzie}: Tożsamość wymaga pola "grzesznik" (ADR 0023)`);
+      } else if (ctx.bySlug?.get(strona.grzesznik) && !czyGrzesznik(ctx.bySlug.get(strona.grzesznik))) {
+        p.push(`${gdzie}: "grzesznik" → "${strona.grzesznik}" nie jest postacią z rolą grzesznik (ADR 0023)`);
+      }
+      if (!Number.isInteger(strona.kolejnosc) || strona.kolejnosc < 1) {
+        p.push(`${gdzie}: Tożsamość wymaga całkowitego "kolejnosc" ≥ 1 (kolejność na stronie Grzesznika, 1 = pierwsza) — ADR 0023`);
+      }
+      if (typeof strona.zapis !== 'string' || !TOZSAMOSC_RE.test(strona.zapis)) {
+        p.push(`${gdzie}: Tożsamość wymaga pola "zapis" ze ścieżką do archiwum …-tozsamosc.md (ADR 0022, 0023)`);
       }
       break;
     }
@@ -901,9 +993,10 @@ export function odsylaczeStrony(strona) {
 export function policzStatystyki(strony) {
   const s = {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, powiazania: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, grzesznik: 0, powiazania: 0,
   };
   for (const p of strony) {
+    if (czyGrzesznik(p)) s.grzesznik += 1;
     if (Object.prototype.hasOwnProperty.call(s, p.typ)) s[p.typ] += 1;
     s.powiazania += odsylaczeStrony(p).length;
   }

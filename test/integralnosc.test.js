@@ -32,7 +32,7 @@ function przygotujPelneDane() {
 test('zbudujDane przechodzi bez ani jednego naruszenia niezmienników kroniki', () => {
   const { wynik, dane } = przygotujPelneDane();
   assert.deepEqual(wynik.problemy, []);
-  assert.ok(Object.keys(dane.strony).length >= 10, 'kronika ma reprezentację wszystkich 10 typów stron');
+  assert.ok(Object.keys(dane.strony).length >= TYPY_STRON.length, `kronika ma reprezentację wszystkich ${TYPY_STRON.length} typów stron`);
   for (const typ of TYPY_STRON) {
     assert.ok(dane.statystyki[typ] >= 1, `każdy dział ma co najmniej jedną kartę (brak dla: ${typ})`);
   }
@@ -42,7 +42,7 @@ test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istni
   const { dane } = przygotujPelneDane();
 
   const adresy = new Set([
-    '#/', '#/chronologia', '#/rozdzialy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
+    '#/', '#/chronologia', '#/rozdzialy', '#/grzesznicy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
     ...TYPY_STRON.map((t) => hrefListy(t)),
     ...Object.values(dane.strony).map((s) => hrefDlaSlug(s.slug, s.typ)),
     ...Object.keys(dane.tagi).map((t) => `#/tag/${encodeURIComponent(t)}`),

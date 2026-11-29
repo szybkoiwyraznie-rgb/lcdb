@@ -50,6 +50,7 @@ export const TRASY = {
   miejsce: 'miejsce',
   kontekst: 'kontekst',
   pojecie: 'pojecie',
+  tozsamosc: 'tozsamosc',
 };
 
 /** Trasa LISTY dla typu strony (np. postac → #/postacie). */
@@ -64,7 +65,11 @@ export const LISTY = {
   miejsce: 'miejsca',
   kontekst: 'konteksty',
   pojecie: 'pojecia',
+  tozsamosc: 'tozsamosci',
 };
+
+/** Dział Grzeszników (ADR 0023): galeria dwunastki, osobno od listy pozostałych postaci. */
+export const HREF_GRZESZNICY = '#/grzesznicy';
 
 /** Href strony encji. */
 export function hrefDlaSlug(slug, typ) {

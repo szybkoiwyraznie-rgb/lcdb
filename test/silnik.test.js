@@ -32,7 +32,7 @@ test('slugify sprowadza polskie znaki do ASCII i pilnuje wzorca SLUG_RE', () => 
   }
 });
 
-test('parseWikilinks oraz hrefDlaSlug obsługują wszystkie 10 typów stron lcdb', () => {
+test('parseWikilinks oraz hrefDlaSlug obsługują typy stron lcdb (także Tożsamości — ADR 0023)', () => {
   assert.deepEqual(
     parseWikilinks('Tekst [[dante]] i [[mefistofeles|autobus]]').map(({ slug, etykieta }) => ({ slug, etykieta })),
     [{ slug: 'dante', etykieta: null }, { slug: 'mefistofeles', etykieta: 'autobus' }],
@@ -41,6 +41,8 @@ test('parseWikilinks oraz hrefDlaSlug obsługują wszystkie 10 typów stron lcdb
   assert.equal(hrefDlaSlug('dystrykt-4', 'dzielnica'), '#/dzielnica/dystrykt-4');
   assert.equal(hrefListy('frakcja'), '#/frakcje');
   assert.equal(hrefListy('dzielnica'), '#/dzielnice');
+  assert.equal(hrefDlaSlug('lcb-grzesznik-yi-sang', 'tozsamosc'), '#/tozsamosc/lcb-grzesznik-yi-sang');
+  assert.equal(hrefListy('tozsamosc'), '#/tozsamosci');
 });
 
 test('czas.js sprawdza kalendarzowo daty RRRR-MM-DD i RRRR-MM-DD GG:MM', () => {
@@ -476,4 +478,32 @@ test('Katalog Tożsamości (ADR 0022): osobna sekcja dostawy, opis i kwestie na 
   // Archiwum Tożsamości nie jest sceną.
   const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 's', zapis: sciezka, body: ':::zapis\nX\n:::' }, 'X');
   assert.ok(scena.some((x) => /archiwum Tożsamości/.test(x)));
+});
+
+test('szkielet strony Grzesznika (ADR 0023): tylko sekcje szkieletu, w kolejności, Podróż według rozdziałów, dostawa tylko w aktach', async () => {
+  const { sprawdzSzkieletGrzesznika, walidujStrone } = await import('../src/lcdb/registry.js');
+  const bySlug = new Map([
+    ['prolog-x', { typ: 'rozdzial', slug: 'prolog-x', numer: 1, oznaczenie: 'Prolog' }],
+    ['canto-x', { typ: 'rozdzial', slug: 'canto-x', numer: 2, oznaczenie: 'Canto I' }],
+    ['g', { typ: 'postac', slug: 'g', rola: 'grzesznik' }],
+    ['inny', { typ: 'postac', slug: 'inny', rola: 'przewodnik' }],
+  ]);
+  const ok = { typ: 'postac', slug: 'g', rola: 'grzesznik', body: '## Portret\n\n{{opracowanie\nx\n}}\n\n## Akta Grzesznika\n\n{{dostawa\n:::zapis\n> a\n:::\n}}\n\n## Podróż\n\n### Prolog\n\n{{opracowanie\nx\n}}\n\n### Canto I\n\n{{opracowanie\ny\n}}\n\n## Relacje\n\n{{opracowanie\nz\n}}\n' };
+  assert.deepEqual(sprawdzSzkieletGrzesznika(ok, { bySlug }), []);
+
+  const zle = { ...ok, body: '## Podróż\n\n### Canto I\n\n{{dostawa\n:::zapis\nq\n:::\n}}\n\n### Prolog\n\n{{opracowanie\nx\n}}\n\n## Portret\n\n{{opracowanie\nx\n}}\n\n## Po walce\n\n{{opracowanie\nx\n}}\n' };
+  const p = sprawdzSzkieletGrzesznika(zle, { bySlug }).join('\n');
+  assert.match(p, /"## Portret" nie na swoim miejscu/);
+  assert.match(p, /"## Po walce" spoza szkieletu/);
+  assert.match(p, /"### Prolog" w "## Podróż" poza kolejnością/);
+  assert.match(p, /blok \{\{dostawa\}\} w sekcji "## Podróż"/);
+
+  // Pozostałe postacie nie podlegają szkieletowi.
+  assert.deepEqual(sprawdzSzkieletGrzesznika({ typ: 'postac', slug: 'inny', rola: 'przewodnik', body: '## Opis\n' }, { bySlug }), []);
+
+  // Tożsamość musi wskazywać Grzesznika, mieć kolejność i archiwum …-tozsamosc.md.
+  const t = walidujStrone({ typ: 'tozsamosc', slug: 't', tytul: 'T', grzesznik: 'inny', body: '## Opis\n\n## Słowa\n' }, { bySlug }).join('\n');
+  assert.match(t, /nie jest postacią z rolą grzesznik/);
+  assert.match(t, /wymaga całkowitego "kolejnosc"/);
+  assert.match(t, /archiwum …-tozsamosc\.md/);
 });

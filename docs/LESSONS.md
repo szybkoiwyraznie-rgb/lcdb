@@ -70,6 +70,11 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **LC_1_4:** blok wskazówek o ustawieniach ekranu walki nie miał ani jednego polecenia i wyszedł jako `nieznany`. Gdy treść to wyraźnie znany rodzaj, czyli objaśnienie gry, a nie nowy materiał świata, nie piszemy nowego ADR. Poszerzamy regułę rozpoznania (tu słownictwo interfejsu: „przycisk”, „ekran”) i dopisujemy test.
 - **LC_1_5:** `## Katalog Identity` (pierwsza Tożsamość Yi Sanga) wpadł do zestawienia przeciwników, bo też ma tabele umiejętności. Plan nie zgłosił błędu, bo nie było sekcji `nieznany`. Pomyłkę widać dopiero po zakresie wierszy, który obejmował dwa różne materiały. To nowy materiał świata (głos postaci), więc dostał nowe ADR 0022 i rodzaj `tozsamosc`, a nie poszerzenie reguły. Kwestie cytujemy bez etykiet sytuacji z ekranu gry.
 
+### 1.13. Karta Grzesznika rośnie w głąb rozdziału, a nie w nowe boksy
+- **Pułapka:** Dopisywać do karty Grzesznika nowy boks `##` na każdą scenę, z tytułem wziętym z kwestii („Krew na ciuchach”, „Skrzydło nie Skrzydło”). Po pięciu etapach Ishmael miała 11 boksów, w tym jednoakapitowe i jednocytatowe. Opis na górze się starzał, a Tożsamość z 21 kwestiami rozsadzała stronę. Właściciel nazwał to „grochem z kapustą”.
+- **Zasada:** Stały szkielet (ADR 0023): `Portret` → `Akta Grzesznika` → `Podróż` z `### <oznaczenie rozdziału>` → `Relacje` → `Pierwowzór`. Nowa scena to akapit w podsekcji jej rozdziału. Portret przepisujemy, gdy zmienia się obraz postaci, i zostawiamy przy tym ślad w `interpretacje:`. Tożsamość to osobna strona `content/tozsamosci/`. Dosłowne bloki ze scen nie wracają na kartę Grzesznika, bo żyją na stronie sceny; na karcie cytujemy w tekście. Brama `sprawdzSzkieletGrzesznika` zatrzyma build przy każdym nowym boksie spoza szkieletu.
+- **Przy przepisywaniu:** usunięcie sekcji psuje wpisy `interpretacje:` z `fragment:` wskazującym tę sekcję. Przepnij je na sekcję, do której trafiła treść (tu `Grzesznik` → `Podróż`). Sprawdź też, czy każdy wiersz akt i każda hipoteza `{{model}}` przeżyły przeprowadzkę (`npm run zapis`, `git diff --stat`).
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

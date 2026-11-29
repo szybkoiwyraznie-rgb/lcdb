@@ -36,7 +36,7 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 11, '10 działów opowieści + kafel Interpretacje');
+  assert.equal(kafle.length, 12, '10 działów opowieści + kafel Grzesznicy (ADR 0023) + kafel Interpretacje');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');

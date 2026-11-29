@@ -20,6 +20,7 @@ export const KATALOGI = [
   ['miejsca', 'miejsce'],
   ['konteksty', 'kontekst'],
   ['pojecia', 'pojecie'],
+  ['tozsamosci', 'tozsamosc'],
 ];
 
 /** Wczytuje wszystkie strony `.md` z katalogów `content/<dział>/`. */

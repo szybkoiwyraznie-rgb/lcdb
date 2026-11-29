@@ -14,7 +14,8 @@ const KAFLE_DZIALOW = [
   { typ: 'epizod', opis: 'Kolejne przystanki i zamknięte etapy podróży' },
   { typ: 'scena', opis: 'Dosłowne rozmowy, zdarzenia i ich odczytanie' },
   { typ: 'watek', opis: 'Pytania, obietnice i tajemnice biegnące przez rozdziały' },
-  { typ: 'postac', opis: 'Grzesznicy, przewodnicy i mieszkańcy Miasta' },
+  { typ: 'grzesznicy', href: '#/grzesznicy', tytul: 'Grzesznicy', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
+  { typ: 'postac', opis: 'Przewodnicy, Fixerzy i mieszkańcy Miasta' },
   { typ: 'frakcja', opis: 'Skrzydła, stowarzyszenia Fixerów, biura i syndykaty' },
   { typ: 'dzielnica', opis: 'Dzielnice Miasta, Gniazda, Zaułki i pogranicze' },
   { typ: 'miejsce', opis: 'Autobus, filie, warsztaty i zaułki poznane po drodze' },
@@ -48,10 +49,11 @@ export function renderHome() {
 
   const kafle = `<section class="sekcja-home" aria-label="Działy kroniki">
   <div class="siatka-kafli">
-    ${KAFLE_DZIALOW.map(({ typ, opis }) => {
-      const ile = st[typ] ?? 0;
-      const odm = nazwaTypu(typ, true);
-      return `<a class="kafel kafel-${typ}" href="${hrefListy(typ)}">
+    ${KAFLE_DZIALOW.map(({ typ, opis, href, tytul }) => {
+      // Grzesznicy mają własny dział (ADR 0023), więc kafel postaci liczy pozostałych.
+      const ile = typ === 'postac' ? (st.postac ?? 0) - (st.grzesznik ?? 0) : (typ === 'grzesznicy' ? st.grzesznik ?? 0 : st[typ] ?? 0);
+      const odm = tytul ?? nazwaTypu(typ, true);
+      return `<a class="kafel kafel-${typ}" href="${href ?? hrefListy(typ)}">
         <span class="kafel-liczba">${ile}</span>
         <strong class="kafel-tytul">${escapeHtml(odm)}</strong>
         <span class="kafel-opis">${escapeHtml(opis)}</span>

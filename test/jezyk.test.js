@@ -90,7 +90,7 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
   globalThis.LCDB_DATA = dane;
 
   const trasy = [
-    '#/', '#/chronologia', '#/rozdzialy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
+    '#/', '#/chronologia', '#/rozdzialy', '#/grzesznicy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
     ...TYPY_STRON.map((t) => hrefListy(t)),
     ...Object.values(dane.strony).map((s) => hrefDlaSlug(s.slug, s.typ)),
   ];

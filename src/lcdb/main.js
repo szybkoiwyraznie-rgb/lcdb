@@ -12,6 +12,8 @@ import { renderChronologia } from './chronologia.js';
 import { renderRozdzialy, renderRozdzial, renderEpizod } from './render-epizod.js';
 import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
+import { renderGrzesznicy, renderGrzesznik, renderTozsamosc } from './render-grzesznicy.js';
+import { czyGrzesznik } from './registry.js';
 import { renderLista, renderHipotezy, renderTagi, renderTag } from './render-listy.js';
 import { renderSzukaj } from './render-szukaj.js';
 import { renderCoNowego, renderOBazie } from './render-o-bazie.js';
@@ -22,6 +24,9 @@ export function wyrenderujWidok(dopasowanie) {
     case 'home':
       tytulStrony('Początek');
       return renderHome();
+    case 'grzesznicy':
+      tytulStrony('Grzesznicy');
+      return renderGrzesznicy();
     case 'chronologia':
       tytulStrony('Chronologia podróży');
       return renderChronologia();
@@ -46,6 +51,8 @@ export function wyrenderujWidok(dopasowanie) {
     case 'encja': {
       const en = dajStrone(parametry.slug);
       tytulStrony(en?.tytul ?? nazwaTypu(parametry.typ));
+      if (en && en.typ === parametry.typ && czyGrzesznik(en)) return renderGrzesznik(en);
+      if (en && en.typ === 'tozsamosc' && parametry.typ === 'tozsamosc') return renderTozsamosc(en);
       return renderEncja(parametry.typ, parametry.slug);
     }
     case 'lista':
@@ -80,6 +87,9 @@ function aktywnyKluczMenu(dopasowanie) {
   if (nazwa === 'chronologia' || nazwa === 'scena' || nazwa === 'epizod') return 'chronologia';
   if (nazwa === 'rozdzialy' || nazwa === 'rozdzial') return 'rozdzial';
   if (nazwa === 'hipotezy') return 'hipotezy';
+  if (nazwa === 'grzesznicy') return 'grzesznicy';
+  if ((nazwa === 'lista' || nazwa === 'encja') && parametry.typ === 'tozsamosc') return 'grzesznicy';
+  if (nazwa === 'encja' && parametry.typ === 'postac' && czyGrzesznik(dajStrone(parametry.slug))) return 'grzesznicy';
   if (nazwa === 'lista' || nazwa === 'encja') return parametry.typ;
   return '';
 }

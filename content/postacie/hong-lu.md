@@ -4,6 +4,7 @@ slug: hong-lu
 tytul: Hong Lu
 rola: grzesznik
 numer_grzesznika: 6
+pierwowzor: „Sen czerwonego pawilonu” Cao Xueqina
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
@@ -12,10 +13,10 @@ tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”). Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje, że to „nie w jego guście”. [[heathcliff|Heathcliff]] uznaje to za „chamskie gadanie” i omal się na niego nie rzuca — powstrzymuje go dopiero spojrzenie [[vergilius|Vergiliusa]]. Nie było go wśród siedmiorga, które w lesie stanęło do walki.
+Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje, że to „nie w jego guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a jego pytania płyną ze „szczerej ciekawości”, nie z drwiny.
 }}
 
 ## Akta Grzesznika
@@ -32,10 +33,28 @@ Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”). 
 }}
 
 {{opracowanie
-Akta mówią, że do chwili, gdy stał się „aktywem naszej firmy”, nie zaznał niedostatku. Z ciekawości zadaje pytania o „niższą” kulturę, które innych urażają, choć według akt nie kryje się w nich drwina. Uwaga o głowie Dantego „nie w moim guście” i reakcja [[heathcliff|Heathcliffa]] pasują do tego opisu.
+Akta mówią, że do chwili, gdy stał się „aktywem naszej firmy”, nie zaznał niedostatku. Z ciekawości zadaje pytania o „niższą” kulturę, które innych urażają, choć według akt nie kryje się w nich drwina.
 }}
 
-## Imię
+## Podróż
+
+### Prolog
+
+{{opracowanie
+Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie wita Dantego pogodnie, a jego uwaga o głowie Kierownika „nie w moim guście” omal nie kończy się bójką: [[heathcliff|Heathcliff]] uznaje to za „chamskie gadanie” i powstrzymuje go dopiero spojrzenie [[vergilius|Vergiliusa]]. Akta wymieniają go jako Grzesznika nr 6 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[heathcliff|Heathcliff]].** Pierwsze spięcie w autobusie: beztroska uwaga Hong Lu i gniew Heathcliffa, który ma „uczulenie” na tych, co się wywyższają. To dokładnie ten rodzaj urazy, przed którym ostrzegają akta.
+}}
+
+{{opracowanie
+**[[dante|Dante]].** Traktuje Kierownika swobodnie, jak równego — i ocenia jego głowę jak modny dodatek.
+}}
+
+## Pierwowzór
 
 {{model
 Hong Lu (紅樓) to „czerwony pawilon” z tytułu *Snu czerwonego pawilonu* Cao Xueqina (XVIII w.), chińskiej powieści o zamożnym, arystokratycznym rodzie. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.

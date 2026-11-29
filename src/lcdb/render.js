@@ -11,6 +11,7 @@ import { czasBazy } from './data.js';
 export const MENU = [
   { href: '#/chronologia', etykieta: 'Chronologia', klucz: 'chronologia' },
   { href: '#/rozdzialy', etykieta: 'Rozdziały', klucz: 'rozdzial' },
+  { href: '#/grzesznicy', etykieta: 'Grzesznicy', klucz: 'grzesznicy' },
   { href: '#/watki', etykieta: 'Wątki', klucz: 'watek' },
   { href: '#/postacie', etykieta: 'Postacie', klucz: 'postac' },
   { href: '#/frakcje', etykieta: 'Frakcje', klucz: 'frakcja' },
@@ -32,6 +33,7 @@ export const NAZWY_TYPU = {
   miejsce: { j: 'Miejsce', m: 'Miejsca', o: ['miejsce', 'miejsca', 'miejsc'] },
   kontekst: { j: 'Kontekst', m: 'Konteksty', o: ['kontekst', 'konteksty', 'kontekstów'] },
   pojecie: { j: 'Pojęcie', m: 'Pojęcia', o: ['pojęcie', 'pojęcia', 'pojęć'] },
+  tozsamosc: { j: 'Tożsamość', m: 'Tożsamości', o: ['Tożsamość', 'Tożsamości', 'Tożsamości'] },
 };
 
 export function nazwaTypu(typ, mnoga = false) {

@@ -1,8 +1,14 @@
+## 2026-11-28 — Grzesznicy mają własny dział
+
+Dwunastka z autobusu ma teraz własny dział: [Grzesznicy](#/grzesznicy). To galeria w kolejności, w jakiej przedstawiają ich akta, od [[yi-sang|Yi Sanga]] do [[gregor|Gregora]]. Przy każdym jest literacki pierwowzór, krótki portret i Tożsamości, które dotąd przybrał. Lista postaci pokazuje pozostałych: przewodników, Fikserów i mieszkańców Miasta.
+
+Strona każdego Grzesznika ma ten sam porządek. Najpierw Portret, czyli kim jest i jak mówi. Potem Akta, Tożsamości i Podróż opowiedziana rozdział po rozdziale, od Prologu do Canto I, ze zwiniętą listą scen pod każdym rozdziałem. Na końcu Relacje z innymi i Pierwowzór. U góry stoi pasek ze skrótami, Tożsamościami oraz przejściem do poprzedniego i następnego Grzesznika. Każda Tożsamość ma osobną stronę. Pierwszą jest [[lcb-grzesznik-yi-sang|„LCB Grzesznik”]] Yi Sanga: jego ciosy i wszystkie jego słowa.
+
 ## 2026-11-28 — Canto I: Yuri
 
 W etapie [[etap-yuri|Yuri]] (scena [[pierwszy-loch|Pierwszy loch]]) podróż dostaje cel. [[faust|Faust]] sprowadza przewodniczkę do „pierwszego lochu”. Jest nią [[yuri|Yuri]], Fikserka, która pracowała kiedyś w L Corp. Autobus jedzie do [[filie-l-corp|dawnych filii]] [[lobotomy-corporation|Lobotomy Corporation]], które [[ishmael|Ishmael]] nazywa „Upadłym Skrzydłem” ([[skrzydla|Skrzydła]]). Roi się tam od [[anomalie|Anomalii]], a w najgłębszej części leżą [[zlote-galezie|Złote Gałęzie]], „esencja technologii L Corp.”. [[vergilius|Vergilius]] mówi, że z nimi Dante bez trudu wyryje [[aspekt|Aspekt]]. Dante pyta, co zamierzało zrobić „tamto ‘ja’”. [[sinclair|Sinclair]] ma nadzieję, że w filiach znajdzie się Enkefalina i nie trzeba będzie „mielić ludzi”, a Ishmael liczy jeszcze na [[ego|E.G.O]]. W zestawieniu przeciwników pojawia się nowy „Chuligan z Wielkim Łbem” ([[szczury|Szczury]]).
 
-Na karcie [[yi-sang|Yi Sanga]] jest jego pierwsza Tożsamość, „LCB Grzesznik”, a przy niej wszystkie jego słowa, od „to cały Yi Sang” po „sam uwięziłem się w tym autobusie”. Nowe hipotezy: czy gałąź z otwierających słów Canto to Złote Gałęzie (85), czy obietnica Aspektu „sprzed kilku dni” to obietnica Faust z pierwszego dnia (70), czy dawny Dante miał własny zamiar związany z Aspektem (70) i czy Skrzydło to miano wielkiej korporacji (80). Wyjaśniło się też, o jakie filie chodziło Faust etap wcześniej.
+[[yi-sang|Yi Sang]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|„LCB Grzesznik”]]. Na jej stronie są wszystkie jego słowa, od „to cały Yi Sang” po „sam uwięziłem się w tym autobusie”. Nowe hipotezy: czy gałąź z otwierających słów Canto to Złote Gałęzie (85), czy obietnica Aspektu „sprzed kilku dni” to obietnica Faust z pierwszego dnia (70), czy dawny Dante miał własny zamiar związany z Aspektem (70) i czy Skrzydło to miano wielkiej korporacji (80). Wyjaśniło się też, o jakie filie chodziło Faust etap wcześniej.
 
 ## 2026-11-28 — Canto I: Enkefalina
 

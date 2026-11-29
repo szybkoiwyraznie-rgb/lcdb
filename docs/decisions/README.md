@@ -32,3 +32,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0020](0020-dostawa-mieszana.md) | Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji (`npm run dostawa`) | przyjęta (2026-11-28) |
 | [0021](0021-notatki-dantego-na-kartach-encji.md) | Notatki Dantego: osobne archiwum, w całości zacytowane na kartach haseł | przyjęta (2026-11-28) |
 | [0022](0022-tozsamosci-grzesznikow-na-kartach-encji.md) | Katalog Tożsamości Grzeszników: osobne archiwum, na karcie Grzesznika opis i kwestie dosłownie, a z reszty tylko nazwy | przyjęta (2026-11-28) |
+| [0023](0023-strona-grzesznika-i-osobne-tozsamosci.md) | Strona Grzesznika o stałym szkielecie, Tożsamości na osobnych stronach i dział „Grzesznicy” | przyjęta (2026-11-28) |
