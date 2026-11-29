@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { wczytajStrony, wczytajZapisy } from './content-loader.mjs';
 import {
-  sprawdzWiernoscSceny, sprawdzWiernoscCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
+  sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
   brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow, brakujaceNazwyTozsamosci, rozbierzTozsamosci,
 } from '../src/lcdb/registry.js';
 
@@ -44,7 +44,7 @@ for (const s of wybrane) {
 if (!filtr) {
   let cytatow = 0;
   for (const k of karty) {
-    const p = sprawdzWiernoscCytatow(k, zapisy.values());
+    const p = sprawdzWiernoscCytatow(k, tekstyCytatow(zapisy));
     cytatow += wytnijBlokiZapisu(k.body).length;
     if (p.length > 0) {
       problemow += p.length;

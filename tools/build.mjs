@@ -17,7 +17,7 @@ import {
 } from './content-loader.mjs';
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
-  zbudujRejestr, walidujStrone, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, sprawdzGraniceFabuly,
+  zbudujRejestr, walidujStrone, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
   sprawdzGranicePrzeciwnikow, rodzajArchiwum,
   sprawdzPorzadekEpizodow, resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
@@ -104,7 +104,7 @@ export function zbudujDane({ root = ROOT } = {}) {
   }
   for (const s of suroweStrony) {
     if (s.problem || s.typ === 'scena') continue;
-    problemy.push(...sprawdzWiernoscCytatow(s, zapisy.values()));
+    problemy.push(...sprawdzWiernoscCytatow(s, tekstyCytatow(zapisy)));
   }
 
   const stronyIndeks = {};

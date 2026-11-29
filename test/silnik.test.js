@@ -469,6 +469,10 @@ test('Katalog Tożsamości (ADR 0022): osobna sekcja dostawy, opis i kwestie na 
   assert.deepEqual(reg.niepokryteWierszeKart(sciezka, tekst, ['> Pierwsza Tożsamość Yi Sanga', 'Nazywam się Yi Sang.', 'Proszę prowadzić.']), []);
   // Cytat samych słów jest dosłownym fragmentem archiwum.
   assert.deepEqual(sprawdzWiernoscCytatow({ typ: 'postac', slug: 'yi-sang', body: ':::zapis\nProszę prowadzić.\n:::' }, [tekst]), []);
+  // Kolejne kwestie w jednym bloku (bez etykiet) są wierne dzięki tekstyCytatow.
+  const blok = { typ: 'postac', slug: 'yi-sang', body: ':::zapis\nNazywam się Yi Sang.\nProszę prowadzić.\n:::' };
+  assert.equal(sprawdzWiernoscCytatow(blok, [tekst]).length, 1);
+  assert.deepEqual(sprawdzWiernoscCytatow(blok, reg.tekstyCytatow(new Map([[sciezka, tekst]]))), []);
   // Archiwum Tożsamości nie jest sceną.
   const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 's', zapis: sciezka, body: ':::zapis\nX\n:::' }, 'X');
   assert.ok(scena.some((x) => /archiwum Tożsamości/.test(x)));

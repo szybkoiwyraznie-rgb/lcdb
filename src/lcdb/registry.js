@@ -689,6 +689,21 @@ export function niepokryteWierszeKart(sciezka, tekst, blokiKart = []) {
 }
 
 /**
+ * Teksty, względem których sprawdza się cytaty na kartach encji: każde archiwum dosłownie, a dla archiwum
+ * Tożsamości także jego wiersze do kart (opis i same słowa kwestii, ADR 0022). Dzięki temu kolejne kwestie
+ * mogą stać w jednym bloku `:::zapis`, jedna pod drugą, w kolejności archiwum, bez etykiet sytuacji.
+ * `zapisy` to mapa `ścieżka → tekst`.
+ */
+export function tekstyCytatow(zapisy) {
+  const wynik = [];
+  for (const [sciezka, tekst] of zapisy) {
+    wynik.push(tekst);
+    if (czyArchiwumTozsamosci(sciezka)) wynik.push(wierszeTozsamosciDoKart(tekst));
+  }
+  return wynik;
+}
+
+/**
  * Dosłowność cytatów na kartach encji (ADR 0017): każdy blok `:::zapis` na karcie innej niż scena
  * musi być dosłownym fragmentem któregoś archiwum z `rozgrywka/zapisy/`.
  */

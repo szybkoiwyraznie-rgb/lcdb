@@ -27,7 +27,7 @@ Część materiału to świat i postać: imię Tożsamości, opis, nazwy ciosów
    - każdy wiersz opisu `> …`;
    - słowa każdej kwestii, ale bez etykiety sytuacji (`wierszeTozsamosciDoKart`).
 
-   Cytat samych słów jest dosłownym fragmentem archiwum, więc przechodzi kontrolę wierności (ADR 0017).
+   Cytat samych słów jest dosłownym fragmentem archiwum, więc przechodzi kontrolę wierności (ADR 0017). Kolejne kwestie mogą stać w jednym bloku, jedna pod drugą, w kolejności archiwum. Kontrola wierności porównuje je też z wierszami do kart bez etykiet (`tekstyCytatow`).
 5. **Brama nazw (`npm run zapis`).** Imię Tożsamości i nazwa każdej umiejętności, obrony i zdolności stałej (`rozbierzTozsamosci`) musi paść dosłownie w treści którejś karty (`brakujaceNazwyTozsamosci`), zwykle w cudzysłowie, jak przy ADR 0019.
 6. **Gdzie i jak piszemy.** Na karcie Grzesznika tworzymy sekcję `## Tożsamość „<nazwa>”` z opisem, nazwami ciosów opisanymi słowami i kwestiami pogrupowanymi według sytuacji w języku świata, np. „na powitanie”, „w rozmowie z Dantem”, „w boju”, „po zwycięstwie”, „w porażce”. Odczytania kwestii (co mówią o postaci i jej przeszłości) idą do `{{model pewnosc=…}}` i nie wybiegają poza poznaną fabułę (ADR 0006, 0008). Kwestie i opis to głos postaci, a nie wydarzenie, więc nie zmieniają przebiegu opowieści.
 7. **Czego nie bierzemy nigdy.** Pomijamy rzadkość, sezon, grzechy, rezonans, słowa kluczowe i statusy (np. „Zatonięcie”, „Wrażliwość”), parametry, odporności, progi, moce, monety, cele, poziomy ulepszeń i datę aktualizacji (ADR 0013 p. 3, ADR 0019 p. 7). Nie bierzemy też etykiet sytuacji z ekranu gry. Brama języka (ADR 0012) obejmuje to słownictwo.
