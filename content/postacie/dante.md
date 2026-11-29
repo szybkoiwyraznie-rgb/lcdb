@@ -88,6 +88,10 @@ Po walce pyta Faust o autobus i przeżywa coś nowego. Faust odpowiada na myśl,
 Za oknem widzi „robacze głowy” i zauważa, że w przeciwieństwie do tych, których dotąd spotkali, ci ludzie „mają części ciała jak u owadów”. Dostrzega też, że mina Gregora „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Pyta wprost: „Gregor, znasz ich?”, ale Ishmael odpowiada, że „nie pora na wspominki”. Z Rodion, która cieszy się, że Dante ma „zegar zamiast głowy”, nie dyskutuje. Gdy rozmowa nic nie daje, uznaje: „Chyba nie da się tego załatwić rozmową…” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
+{{opracowanie
+U celu nie może uwierzyć własnym oczom: „To jest… dawne L Corp.?”. Na widok czekających pyta: „Hę, a to co za nowe twarze…”. Gdy Vergilius oznajmia, że dalej z nimi nie idzie, dziwi się: „Hę? Tak nagle?”. Słyszy w odpowiedzi: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -95,6 +95,10 @@ Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpo
 Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego”. Zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. Możliwe, że zna przeszłość każdego z Grzeszników, ale opowieść pokazała to na razie tylko przy Gregorze.
 }}
 
+{{opracowanie
+Przed [[filie-l-corp|dawną filią L Corp.]] ucina rozmowy („Koniec pogawędek. Wysiadamy”) i przedstawia czekających Fikserów: „Po lewej pan Hopkins, a po prawej pani Aya”. [[hopkins|Hopkins]] wita go przydomkiem, który Dante słyszał już w lesie od Pantery: „Szkarłatne Spojrzenie, proszę pana! Poznać pana osobiście to dla mnie, d-doprawdy, zaszczyt…!”. Vergilius odpowiada „Mhm”. Pokazuje „schody w dół” w rozpadającym się magazynie, oddaje prowadzenie [[yuri|Yuri]] i oznajmia: „Dalej z wami nie idę. Będę czekał w autobusie”. Dantemu mówi, że nie będzie ich „niańczył w nieskończoność”, a Heathcliffowi, że „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Na podejrzenie Ishmael, że ma „coś jeszcze w zanadrzu”, odpowiada: „Myślcie, co chcecie”. Na koniec dodaje: „Specjalnie załatwiłem wam nawet przewodników, więc spiszcie się” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -111,6 +115,10 @@ Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „D
 
 {{opracowanie
 **Grzesznicy.** Trzyma ich krótko: zasadami, groźbą i spojrzeniem. [[heathcliff|Heathcliff]] dwa razy odpuszcza pod jego wzrokiem, a [[outis|Outis]] nazywa „panią adiutant”.
+}}
+
+{{opracowanie
+**[[hopkins|Hopkins]] i [[aya|Aya]].** Fikserzy, których „specjalnie załatwił” jako przewodników. Hopkins zna go jako „Szkarłatne Spojrzenie”, wiele o nim słyszał i uważa poznanie go za „zaszczyt”. Vergilius zbywa go jednym „Mhm”.
 }}
 
 {{opracowanie

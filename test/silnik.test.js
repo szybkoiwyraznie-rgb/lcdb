@@ -382,6 +382,22 @@ test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa 
   assert.deepEqual(rozdzielDostawe('\n\n').length, 0);
 });
 
+test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)', () => {
+  const z = (n) => fs.readFileSync(new URL(`../rozgrywka/zapisy/${n}`, import.meta.url), 'utf8');
+  const archiwa = [
+    '2026-11-29-034-canto-i-nieprzynalezny-etap-1-9.md',
+    '2026-11-29-035-canto-i-nieprzynalezny-etap-1-9-przeciwnicy.md',
+    '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md',
+  ];
+  const sekcje = rozdzielDostawe(archiwa.map(z).join('\n\n---\n\n'));
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'wskazowki']);
+  assert.deepEqual(sekcje[2].etapy, ['1-9']);
+  assert.equal(sekcje[2].etapyOdziedziczone, true);
+  assert.equal(sekcje[0].etapyOdziedziczone, undefined);
+  const nazwa = proponowanaNazwaArchiwum(sekcje[2], { data: '2026-11-29', numer: 36, rozdzial: 'canto-i-nieprzynalezny' });
+  assert.equal(nazwa, archiwa[2]);
+});
+
 test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówkiem drugiego stopnia, rozdział z nagłówka', () => {
   const dostawa = [
     '# Limbus Company — Canto I: Nieprzynależny', '', '*rok 984-01 · D Corp. · Dystrykt 4*', '',

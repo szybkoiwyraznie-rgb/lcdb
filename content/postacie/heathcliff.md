@@ -77,6 +77,10 @@ Gdy Ishmael narzeka, że wokół niej „same tępaki”, od razu odpowiada: „
 Na widok żołnierzy z owadzimi głowami nie kryje wstrętu: „Ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb?” ([[cudze-wspomnienia|Cudze wspomnienia]]). W objaśnieniach towarzyszących temu starciu pojawia się nazwa jego [[ego|E.G.O]]: „Worek na Zwłoki”. To pierwsze E.G.O któregoś z Grzeszników, które opowieść nazywa.
 }}
 
+{{opracowanie
+Przed ruinami filii dogryza [[hong-lu|Hong Lu]]: „Ha, paniczyk z bogatego domu nie przywykł do takich widoków, co?”. Gdy Vergilius oznajmia, że zostaje w autobusie, zarzuca mu: „Sam będziesz sobie leżał do góry brzuchem?” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -73,6 +73,10 @@ Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie
 Gdy Gregor żartuje, że Heathcliff „złapie od niego robaczycę”, Sinclair bierze to na serio: „Ii! N-naprawdę?!” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
+{{opracowanie
+U celu, gdy Charon chwali się, że „jednak znała drogę”, a Yuri się oburza, Sinclair widzi dobrą stronę: „Ale dobrze, że Charon już odróżnia południowy wschód od północnego” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 ## Relacje
 
 {{opracowanie

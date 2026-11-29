@@ -5,7 +5,7 @@ tytul: Lobotomy Corporation
 rodzaj: skrzydlo
 skrot: L Corp.
 postacie: [faust, ishmael, yuri, gregor, rodion]
-epizody: [etap-enkefalina, etap-yuri]
+epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy]
 pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
@@ -42,4 +42,10 @@ W Etapie 1-5 Grzesznicy jadą do „dawnych filii” firmy ([[filie-l-corp|Filie
 
 {{model
 „Lobotomia” to zabieg chirurgiczny polegający na przecięciu połączeń w mózgu. Nazwa firmy brzmi więc złowrogo obok energii, którą Mephistopheles wydobywa z mózgu i rdzenia kręgowego, choć opowieść nie mówi, jak pozyskiwała ją sama firma.
+}}
+
+## „Tamto”
+
+{{opracowanie
+Przed ruinami filii [[ishmael|Ishmael]] mówi, że widzi je „na własne oczy pierwszy raz”, i dodaje: „A przecież od »tamtego« nie mogło minąć wiele czasu”. „Tamto”, którego nie nazywa, to najpewniej upadek L Corp. Upadek był więc niedawno, a budynki zdążyły już popaść w ruinę ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}

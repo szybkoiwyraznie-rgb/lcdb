@@ -5,9 +5,9 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust, gregor, rodion, yuri]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki]
+epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy]
 konteksty: [boska-komedia, zlota-galaz]
 pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
@@ -65,4 +65,10 @@ Słowa otwierające Canto I mówią: „Przewodnik kazał mi zdobyć gałąź”
 
 {{opracowanie
 W Etapie 1-8 okazuje się, że Grzesznicy nie są jedynymi, którzy szukają skarbu. Żołnierze z robaczymi głowami zastępują im drogę, a [[yuri|Yuri]] sądzi, że chcą „nie dopuścić nas do filii Lobotomy”. Vergilius przyznaje, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie”, patrząc przy tym na [[gregor|Gregora]] ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]). Skarb u kresu Piekła jest więc celem także dla innych. Każdy może go chcieć dla czegoś innego, również ktoś z autobusu.
+}}
+
+## U wejścia do pierwszego lochu
+
+{{opracowanie
+W Etapie 1-9 Grzesznicy stają u wejścia do pierwszej [[filie-l-corp|filii]]: „schody w dół” prowadzą z rozpadającego się magazynu. [[vergilius|Vergilius]], który wyznaczył im cel, zostaje w autobusie, a do lochu prowadzą trzej przewodnicy, [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Droga do [[zlote-galezie|Złotych Gałęzi]] zaczyna się bez przewodnika, który obiecał skarb.
 }}

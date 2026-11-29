@@ -98,6 +98,10 @@ Na pytanie Dantego, czy autobus zbudowano „specjalnie dla Limbus Company”, p
 Gdy autobus staje przed żołnierzami z owadzimi głowami, wyjaśnia: „W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną” ([[g-corp|G Corp.]]). Odpowiada w ten sposób na pytanie, które [[ishmael|Ishmael]] zadała Gregorowi: czy to „ten sam zabieg wzmacniający”. Mówi rzeczowo, jak o czymś, co po prostu wie, i tym jednym zdaniem zdradza, gdzie był kiedyś [[gregor|Gregor]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
+{{opracowanie
+Przed filią przedstawia czekających: „To Fikserzy z tego samego biura co pani Yuri”. „Doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.” ([[aya|Aya]]; [[hopkins|Hopkins]]; [[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 ## Relacje
 
 {{opracowanie

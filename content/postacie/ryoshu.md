@@ -10,6 +10,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 konteksty: [obraz-piekla]
+pojecia: [ego]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -62,6 +63,10 @@ Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]]
 
 {{opracowanie
 Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic nie mówi („…”), tylko przygląda się temu „z wyraźnym zadowoleniem”. Obok niej [[sinclair|Sinclair]] ma niespokojną minę ([[to-byl-moj-wybor|To był mój wybór]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z „Przebudzeniem” ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
 ## Relacje

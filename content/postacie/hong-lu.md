@@ -52,6 +52,10 @@ Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie 
 Na widok weteranów z owadzimi głowami pyta, „gdzie tacy ludzie zwykle sypiają”. [[vergilius|Vergilius]] odpowiada, że „wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Hong Lu bierze to za pochwałę: „Aha, to ludzie z fantazją!”. Dante prostuje w myślach: „Chyba nie to miał na myśli…” ([[cudze-wspomnienia|Cudze wspomnienia]]). Pytanie płynie ze „szczerej ciekawości”, o której mówią akta. Hong Lu, który „nie zaznał niedostatku”, słyszy w słowach o życiu bez dachu nad głową coś romantycznego.
 }}
 
+{{opracowanie
+Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna… Jak budynek może tak wyglądać?”. [[heathcliff|Heathcliff]] od razu mu dogryza: „Ha, paniczyk z bogatego domu nie przywykł do takich widoków, co?” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Heathcliff mówi głośno to, co piszą akta: Hong Lu „nie zaznał niedostatku”.
+}}
+
 ## Relacje
 
 {{opracowanie

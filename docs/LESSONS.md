@@ -116,3 +116,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 ### 2.7. Prawej kolumny bocznej nie przyklejamy (`position: sticky`)
 - **Pułapka:** `.kolumna-boczna` miała `position: sticky; top: 4.5rem`. Na stronach z długą listą powiązań (Vergilius, Faust: kilkadziesiąt chipów, wątki, epizody, motywy) kolumna jest wyższa niż okno. Przyklejona stała w miejscu, a jej dolna część była nieosiągalna, bo strona przewijała się dalej, a kolumna nie.
 - **Zasada:** Kolumna boczna przewija się razem ze stroną (`position: static`) na każdej podstronie. Nie wracamy do `sticky` ani nie zastępujemy go `max-height` z własnym paskiem przewijania. Do skoków po stronie służą spis „Na tej stronie” i pasek Grzesznika na górze treści. Przypięty zostaje tylko górny pasek nawigacji, bo jest niski.
+
+### 2.8. Wskazówki bez nagłówka etapu dziedziczą etap poprzedniej sekcji
+- **Pułapka:** W LC_1_9 blok `--- TUTORIAL ---` miał tylko wiersz miejsca, bez `### Etap 1-9 · …`. `npm run dostawa` proponował wtedy nazwę `…-036-canto-i-nieprzynalezny-wskazowki.md`, bez etapu, inną niż dla wszystkich wcześniejszych archiwów wskazówek.
+- **Zasada:** `rozdzielDostawe` przypisuje sekcji wskazówek bez własnego etapu etapy najbliższej poprzedzającej sekcji, która je ma (flaga `etapyOdziedziczone`). Nazwa brzmi wtedy `…-etap-1-9-wskazowki.md`. Archiwum nadal jest dosłowne, bo zmienia się tylko proponowana nazwa. Test: „wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)”.

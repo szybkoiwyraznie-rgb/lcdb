@@ -3,7 +3,7 @@ typ: pojecie
 slug: ego
 tytul: E.G.O
 rodzaj: ego
-postacie: [ishmael, dante, heathcliff]
+postacie: [ishmael, dante, heathcliff, ryoshu]
 miejsca: [filie-l-corp]
 tagi: [ego, l-corp]
 utworzono: 2026-11-28
@@ -34,6 +34,10 @@ W objaśnieniach towarzyszących starciu w Etapie 1-8 E.G.O pojawia się jako co
 
 {{opracowanie
 Według tych samych objaśnień E.G.O czerpie z grzechów nazwanych z imienia. Do „Worka na Zwłoki” potrzeba pomarańczowej „Żądzy” i fioletowej „Zawiści”. Objaśnienia ostrzegają też, że Grzesznik może przy tym wpaść w „Panikę” albo „ulec Korozji swojego E.G.O”. E.G.O może więc obrócić się przeciw temu, do kogo należy.
+}}
+
+{{opracowanie
+Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.O [[ryoshu|Ryōshū]] ma „Przebudzenie”. Jest też „Przeciążenie E.G.O”, „Stabilne” i „Niestabilne”. Obraz „Korozji” staje się wyraźniejszy: Grzesznik w „stanie Korozji E.G.O” atakuje „na oślep zarówno sojuszników, jak i wrogów”. Na krótko traci więc rozeznanie, kto jest swój, a kto obcy. E.G.O, które należy do Grzesznika, może więc wymknąć mu się spod kontroli ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
 {{model pewnosc=45 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"

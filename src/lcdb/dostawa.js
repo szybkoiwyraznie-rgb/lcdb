@@ -123,6 +123,16 @@ export function rozdzielDostawe(surowy) {
       tekst,
     });
   });
+  // Wskazówki bez własnego nagłówka etapu (LC_1_9: „--- TUTORIAL ---” i sam wiersz miejsca)
+  // dotyczą etapu, który je poprzedza — dziedziczą jego etapy, by nazwa archiwum je zawierała.
+  sekcje.forEach((sekcja, k) => {
+    if (sekcja.rodzaj !== 'wskazowki' || sekcja.etapy.length > 0) return;
+    const poprzednia = sekcje.slice(0, k).reverse().find((x) => x.etapy.length > 0);
+    if (poprzednia) {
+      sekcja.etapy = [...poprzednia.etapy];
+      sekcja.etapyOdziedziczone = true;
+    }
+  });
   return sekcje;
 }
 

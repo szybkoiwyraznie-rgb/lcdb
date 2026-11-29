@@ -46,3 +46,9 @@ Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] nazywa
 {{opracowanie
 [[ishmael|Ishmael]] nazywa L Corp. „Upadłym Skrzydłem” i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
 }}
+
+## Przed filią
+
+{{opracowanie
+W Etapie 1-9 autobus dociera „po kilku zamieszaniach” do pierwszej z [[filie-l-corp|dawnych filii]], w [[dystrykt-4|Dystrykcie 4]]. To ruina. [[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”, a [[hong-lu|Hong Lu]] nie może pojąć, „jak budynek może tak wyglądać”. [[ishmael|Ishmael]] też widzi to „na własne oczy pierwszy raz” i dziwi się, bo od „tamtego” „nie mogło minąć wiele czasu”. Wejście prowadzi przez „rozpadający się magazyn”, w którym są „schody w dół”. Filia leży więc pod ziemią. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], Fikserzy, którzy „już nieraz odwiedzali filie L Corp.”, a „od schodów” prowadzi [[yuri|Yuri]]. [[vergilius|Vergilius]] zostaje w autobusie ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przed wejściem Grzesznicy walczą z [[rozbici-zolnierze|Rozbitymi Żołnierzami]] ([[etap-przewodnicy|Przewodnicy]]).
+}}

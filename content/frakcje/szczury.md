@@ -86,6 +86,10 @@ W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. „Herszt zbiró
 W etapie [[etap-szkodniki|Szkodniki]] drogę autobusowi zastępują „żołnierze z robaczymi głowami” ([[g-corp|G Corp.]]), ale zestawienie przeciwników wymienia wyłącznie znajomych chuliganów: dwóch Liczących Liczby, jednego Ostrego, jednego z Wielkim Łbem i jednego Wygłodniałego. Chuligan z Wielkim Łbem ma tym razem jeden cios, nowy: „Ciężkie Uderzenie”, cios obuchem zadany z całej siły ([[cudze-wspomnienia|Cudze wspomnienia]]). Kto z kim trzyma, zestawienie nie mówi.
 }}
 
+{{opracowanie
+W etapie [[etap-przewodnicy|Przewodnicy]], przed filią L Corp., chuliganów już nie ma. Walczą sami [[rozbici-zolnierze|Rozbici Żołnierze]].
+}}
+
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
 W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z „Zaułków Dystryktu 4”. Zestawienie wymienia jednak dokładnie tych samych trzech chuliganów, którzy w Prologu walczyli w miejscu, gdzie [[vergilius|Vergilius]] widział „stare znajome Szczury, co się gnieżdżą w Zaułkach”. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
 }}

@@ -97,6 +97,10 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 [[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. „Wściekły weteran” pyta go, czemu ma „taką samą rękę jak my”, a „Zdziwiony weteran” poznaje jego „gębę”. Gregor odpowiada, że „pomieszkiwał głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
+{{opracowanie
+Gdy Vergilius oznajmia, że nie zejdzie z nimi do filii, bo byłaby to „wycieczka krajoznawcza”, Gregor tłumaczy to po swojemu: „…Krótko mówiąc: idźcie, dajcie się porządnie obić i posiekać” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 {{model pewnosc=85 pytanie="Czy Gregor walczył w wojnie Gniazd?"
 Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Potem w Zaułkach na jego widok tężeje, bo stoją tam „żołnierze z robaczymi głowami”. Jeden z „weteranów” poznaje jego twarz, drugi pyta o rękę „taką samą jak my”. Faust mówi, że Gregor był w [[g-corp|dawnym G Corp.]], gdzie augmentację przechodziła większość pracowników ([[cudze-wspomnienia|Cudze wspomnienia]]). Wszystko wskazuje na to, że Gregor był żołnierzem i walczył razem z tymi ludźmi. Opowieść wciąż nie mówi wprost, w jakiej wojnie ani czy była to wojna Gniazd.
 }}

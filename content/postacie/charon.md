@@ -65,6 +65,10 @@ Yuri była pewna, że Charon „nie umie czytać mapy i myli kierunki”. Dalsza
 Yuri i [[sinclair|Sinclair]] uczą ją czytać mapę. Charon ledwie sięga głową do nich nad mapą. Na pytanie o wschód i zachód odpowiada, że zna tylko przód i tył Mefiego. Gdy przegapia zakręt, wzdycha: „Ach… Ciężkie jest życie kierowcy”. Na herszta zbirów, który grozi, że „wszystkich pozabija”, mówi jednym słowem: „paliwo”. „Werg, paliwo jest głośne. Jak hałasuje dwóch i więcej, Charon kręci się w głowie”. Ludzie z Zaułków są dla niej tym, czym stają się w paszczy Mefiego. Vergilius ją uspokaja: „Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Po walce na wezwanie do mapy tylko milczy, a Sinclair prosi ją, by „nie bujała w obłokach” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Gdy autobus staje przed [[filie-l-corp|dawną filią L Corp.]], ogłasza: „Jesteśmy. Charon jednak znała drogę”. [[yuri|Yuri]] wybucha: „Jakie tam »jednak«?! Ile myśmy się z panem Sinclairem namęczyli, każde z jednej strony!”. [[sinclair|Sinclair]] chwali ją za to, że „już odróżnia południowy wschód od północnego” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Do celu dojechała więc dzięki lekcjom mapy, a nie dzięki przeczuciu.
+}}
+
 ## Relacje
 
 {{opracowanie

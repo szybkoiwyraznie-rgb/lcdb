@@ -101,6 +101,10 @@ Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pan
 Na widok żołnierzy z owadzimi głowami pyta, czy to nie „ten sam zabieg wzmacniający co u ciebie, Gregor”. Gdy Faust wymienia [[g-corp|dawne G Corp.]], dziwi się: „Gregor, ty byłeś z dawnego G Corp.? Przecież wtedy G Corp. …”. Marszczy brwi, „jakby coś sobie przypomniała”, i „przełknęła słowa”. Gdy weterani poznają Gregora, a Dante pyta, czy ich zna, odpowiada za niego: „To chyba nieważne, Kierowniku. Nie pora na wspominki” ([[cudze-wspomnienia|Cudze wspomnienia]]). Wcześniej mówiła wprost, co myśli o upadłym L Corp. Tym razem milknie przez wzgląd na Gregora.
 }}
 
+{{opracowanie
+Przed ruinami [[filie-l-corp|filii L Corp.]] przyznaje: „Ja też widzę to na własne oczy pierwszy raz… A przecież od »tamtego« nie mogło minąć wiele czasu”. Gdy Vergilius oznajmia, że zostaje w autobusie, bo przy nim zejście byłoby „wycieczką krajoznawczą”, nie daje się zbyć: „Kiedy ktoś tak mówi, zwykle ma coś jeszcze w zanadrzu…” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
 ## Relacje
 
 {{opracowanie

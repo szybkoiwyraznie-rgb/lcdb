@@ -9,6 +9,14 @@ miejsca: [mephistopheles, filie-l-corp]
 frakcje: [lobotomy-corporation]
 pojecia: [fikserzy]
 tagi: [fikserzy, l-corp, autobus, mapa]
+interpretacje:
+  - data: "2026-11-29 23:00"
+    fragment: Podróż
+    zmiana: W scenie „Wycieczka krajoznawcza” okazuje się, że Yuri należy do biura Fikserów, a Vergilius „specjalnie załatwił” przewodników z tego biura — zleceniodawcą jest najpewniej Limbus Company, choć przez biuro.
+    pewnosc_poprzedniego: 55
+    pewnosc: 70
+    poprzednio: |
+      Faust mówi, że „uznała”, że przyda się przewodnik, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Fikserzy według Ishmael pracują za „marną pensyjkę”, czyli najpewniej na zlecenie. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy Yuri „trafi coś grubego” w „starej pracy”. To brzmi tak, jakby ktoś płacił Yuri za to, co znajdzie w filiach, a niekoniecznie Limbus Company. Opowieść nie mówi, z kim Yuri podpisała kontrakt.
 utworzono: 2026-11-28
 ---
 
@@ -30,8 +38,8 @@ Na pierwszy rzut oka niepewna i cicha, a jednak nic jej nie rusza: na [[mephisto
 Do autobusu podchodzi „niepewnie” i pyta: „Przepraszam… czy państwo są z Limbus Company?”. Na Mefiego, który właśnie „chrzęścił w zębach resztkami kości”, patrzy jednak „obojętnie”. Na pytanie [[gregor|Gregora]], czym się zajmuje, odpowiada za nią [[don-quixote|Don Quixote]], która zgaduje, że Yuri jest Fikserką. Yuri „lekko kiwa głową”. O sobie mówi tylko: „Na razie… pracuję na kontrakcie”. [[ishmael|Ishmael]] szydzi z tego od pierwszej chwili i pyta, czy obiecano jej „stanowisko kierowniczki zespołu”, jeśli w starej pracy „trafi coś grubego”. Yuri odpowiada: „…Jeśli wykażę się wynikami, może przedłużą mi kontrakt”, i „chyba niezbyt się tym przejęła”. Po cichu siada na wolnym miejscu ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy kontrakt Yuri zawarła z Limbus Company?"
-Faust mówi, że „uznała”, że przyda się przewodnik, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Fikserzy według Ishmael pracują za „marną pensyjkę”, czyli najpewniej na zlecenie. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy Yuri „trafi coś grubego” w „starej pracy”. To brzmi tak, jakby ktoś płacił Yuri za to, co znajdzie w filiach, a niekoniecznie Limbus Company. Opowieść nie mówi, z kim Yuri podpisała kontrakt.
+{{model pewnosc=70 pytanie="Czy kontrakt Yuri zawarła z Limbus Company?"
+Faust mówi, że „uznała”, że przyda się przewodnik, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy Yuri „trafi coś grubego” w „starej pracy”. Przed filią okazuje się, że Yuri należy do biura Fikserów, z którego pochodzą też [[aya|Aya]] i [[hopkins|Hopkins]], a Vergilius mówi: „Specjalnie załatwiłem wam nawet przewodników” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Limbus Company zamówiło więc przewodników w biurze Yuri. Kontrakt łączy Yuri najpewniej z biurem, a biuro z Limbus Company. Opowieść nie mówi wprost, z kim Yuri podpisała kontrakt ani kto obiecał jej awans.
 }}
 
 {{opracowanie
@@ -46,6 +54,10 @@ Potem Yuri „zakasała rękawy” i postanowiła nauczyć Charon czytać mapę.
 Po spotkaniu z weteranami z owadzimi głowami zauważa: „Nie wiem czemu, ale ci ludzie chyba próbowali nie dopuścić nas do filii Lobotomy” ([[filie-l-corp|Filie L Corp.]]). Jako przewodniczka do pierwszego lochu pierwsza dostrzega, że ktoś nie chce ich tam wpuścić ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
+{{opracowanie
+Przy filii [[charon|Charon]] chwali się, że „jednak znała drogę”. Yuri wybucha: „Jakie tam »jednak«?! Ile myśmy się z panem Sinclairem namęczyli, każde z jednej strony!”. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], według Faust „Fikserzy z tego samego biura co pani Yuri”. Vergilius pokazuje schody w dół i mówi: „Od schodów prowadzi pani Yuri”. Yuri odpowiada tylko: „…Tak” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Wraca do filii firmy, w której kiedyś pracowała.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -58,4 +70,8 @@ Po spotkaniu z weteranami z owadzimi głowami zauważa: „Nie wiem czemu, ale c
 
 {{opracowanie
 **[[faust|Faust]].** To ona sprowadziła Yuri jako przewodniczkę do pierwszego lochu.
+}}
+
+{{opracowanie
+**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”.
 }}
