@@ -7,10 +7,10 @@ pseudonim: [Ja, Pan Zegarowy Dowódca, Kierownik]
 przydzial: Kierownik dwanaściorga Grzeszników
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 dzielnica: dystrykt-4
-miejsca: [ciemny-las, mephistopheles]
+miejsca: [ciemny-las, mephistopheles, filie-l-corp]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
 konteksty: [boska-komedia]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, enkefalina, zlote-galezie, ego]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 utworzono: 2026-11-27
@@ -101,6 +101,34 @@ W Etapie 1-1 Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje [[greg
 
 {{opracowanie
 Po „prośbie, która brzmiała jak groźba”, Dante przeszedł „pod rząd kilka męczarni gorszych od śmierci”. W autobusie panuje potem niemiła cisza, a Dante postanawia „trzymać język za zębami”. Na słowa o paliwie wyobraża sobie stację benzynową. Plan [[vergilius|Vergiliusa]] okazuje się zupełnie inny ([[zasada-druga|Zasada druga]]).
+}}
+
+## Pod przymusem
+
+{{opracowanie
+Dante uczestniczy w karmieniu autobusu, choć go nie rozumie. Mówi „zaczynamy układać” pokonanych przed Mephistophelesem, i to „z jakiegoś powodu”, którego nie zna. Widok przeżuwanych ludzi skłania go do pytania, jak Grzesznicy „tu trafili”: „Nikogo z was nie zatrudniono pod przymusem, prawda?”. W myślach przyznaje, że jego samego „w zasadzie zatrudniono pod przymusem”, i mówi, że nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+## Czym jest ten autobus
+
+{{opracowanie
+Dante „podziwia” Mephistophelesa, który „rozprawiał się z ciałami sprawniej niż Grzesznicy”, i w końcu pyta, czym jest autobus. Zgaduje, że jeździ „na krwi albo białku”. Wyjaśnienia [[faust|Faust]] o [[enkefalina|Enkefalinie]] przyjmuje bez sprzeciwu, sam łączy je z rozkazem Vergiliusa, a z reszty „niewiele wchodziło mu do głowy”. Kwituje to tylko: „…Skomplikowana sprawa” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+## Taki, jaki jestem teraz
+
+{{opracowanie
+W Etapie 1-5 Dante dowiaduje się, dokąd jedzie: do [[filie-l-corp|dawnych filii L Corp.]], „pierwszego lochu”. Dowiaduje się też, że [[zlote-galezie|Złote Gałęzie]] pozwolą mu „wyryć [[aspekt|Aspekt]]”. Na to słowo znów boli go głowa. Pyta, co zamierzało zrobić „tamto ‘ja’”, i postanawia zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Słowo [[ego|E.G.O]] jest dla niego kolejnym nieznanym. Nie dopytuje jednak, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie”. Udaje, że nie widzi, jak drgają kąciki oczu Gregora, który próbuje być miły. Na koniec przyznaje: „Do tych ludzi… chyba nigdy nie przywyknę” ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+## Informacje, które Kierownik powinien znać
+
+{{opracowanie
+W Etapie 1-7 Dante dowiaduje się od [[gregor|Gregora]], że [[gniazda|Gniazda]], czyli „w praktyce serce danego Dystryktu”, toczyły ze sobą wojny. Na pytanie, czy tak go ciekawi wojna, odpowiada, że „zbiera informacje, które Kierownik chyba powinien znać”. Gregor radzi mu jednak: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Dante postanawia nie dopytywać, choć wciąż ciekawi go, „co go spotkało” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+Po walce pyta [[faust|Faust]] o autobus i przeżywa coś nowego. Faust odpowiada na myśl, której on nie wypowiedział. Dante zastanawia się, czy jego „zegar się zepsuł”, a Faust mówi: „Tyle wiem i bez tykania” ([[zegarowa-glowa|Zegarowa głowa]]). Na koniec wzdycha nad towarzyszami: „Czemu oni są tacy pokręceni…”. Gregor przyznaje, że „myślą podobnie” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 ## Imię

@@ -4,15 +4,16 @@ slug: gregor
 tytul: Gregor
 rola: grzesznik
 numer_grzesznika: 12
+pierwowzor: Gregor Samsa — bohater „Przemiany” Kafki
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [tozsamosci]
-tagi: [autobus]
+pojecia: [tozsamosci, anomalie]
+tagi: [autobus, wojna]
 interpretacje:
   - data: "2026-11-27 21:00"
-    fragment: Grzesznik
+    fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
     pewnosc_poprzedniego: 70
     pewnosc: 95
@@ -21,46 +22,14 @@ interpretacje:
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Przybysz z [[mephistopheles|autobusu]], mówiący potocznie i z rezerwą wobec rozkazów. Przyjmuje zbliżające się starcie jak „małą rozgrzewkę” i uważa, że „i tak każdy musi się bić na własną rękę”. To on studzi pogardę [[outis|Outis]] wobec leżącego na ziemi [[dante|Dantego]] plotką, że to podobno „nasz przyszły szef”.
+Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robotnik, który widział już niejednego szefa. Do Dantego mówi „Szefie”, na trudy odpowiada „Bo to my tu harujemy…”, a porażki kwituje przysłowiem. Nie lubi przezwisk — „nazywam się Gregor” — ale się nie obraża. Akta nazywają go łatwiejszym w obyciu od pozostałych, choć „bywa cyniczny”.
 }}
 
-## Po walce
-
 {{opracowanie
-Gdy walka się nie układa, Gregor próbuje zawrzeć rozejm: „Głupio to mówić komuś, z kim się przed chwilą biło, ale to by się dało załatwić po dobroci…”. Nie kończy zdania — pada w pół słowa ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
-}}
-
-## Grzesznik
-
-{{opracowanie
-W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, „którzy siedzą za panem… i którzy przed chwilą walczyli zamiast pana”, a [[vergilius|Vergilius]] mówi o „dwanaściorgu Grzeszników”, z którymi Dante przemierzy Piekło ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Gregor jest jednym z nich — akta przedstawiające Kierownikowi całą dwunastkę wymieniają go jako Grzesznika nr 12. Skąd samo miano, opowieść wciąż nie mówi ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
-}}
-
-## Na prezentacji
-
-{{opracowanie
-Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego jako „szefa”. To on pierwszy nazywa go w autobusie Kierownikiem. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
-}}
-
-## Przemiana
-
-{{opracowanie
-Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu tylko jedno słowo: „Przemiana, co…”. Nie komentuje tego dalej ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
-}}
-
-## Robaczy jegomość
-
-{{opracowanie
-Narracja przedstawia Gregora jako „Grzesznika z robaczą ręką”. Dante, zagadując go, wypala „Robaczy jegom… znaczy, jegomość”. Gregor nie obraża się, tylko poprawia: „Powtórzę: nazywam się Gregor. Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Gdy chwilę później pyta [[charon|Charon]], dokąd jadą, dostaje własne zdanie z powrotem („…a nie robaczy jegomość”) i kwituje porażkę przysłowiem: „wyszedłem na tym jak Zabłocki na mydle” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
-}}
-
-## Po co się wyrywasz
-
-{{opracowanie
-Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę Gregor jęczy: „No nie… Po co w ogóle wyrywasz się z takim pytaniem?”. Wie, że w tym autobusie każde pytanie może skończyć się nowym zakazem ([[zasada-druga|Zasada druga]]).
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”.
 }}
 
 ## Akta Grzesznika
@@ -81,12 +50,64 @@ Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę Gregor jęczy: „No nie
 Według akt pod wpływem silnych emocji albo nagłej zmiany otoczenia część jego ciała, a niekiedy całe, „zmienia się w tkankę owada”. Słowo, do którego akta porównują fragmenty pancerza, jest zatarte. Zalecają, by Kierownik nie okazywał obrzydzenia.
 }}
 
-## Imię
+## Podróż
+
+### Prolog
+
+{{opracowanie
+W [[ciemny-las|ciemnym lesie]] przyjmuje zbliżające się starcie jak „małą rozgrzewkę” i uważa, że „i tak każdy musi się bić na własną rękę”. To on studzi pogardę [[outis|Outis]] wobec leżącego na ziemi [[dante|Dantego]] plotką, że to podobno „nasz przyszły szef” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Gdy walka się nie układa, próbuje zawrzeć rozejm: „Głupio to mówić komuś, z kim się przed chwilą biło, ale to by się dało załatwić po dobroci…”. Pada w pół słowa ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+}}
+
+{{opracowanie
+W autobusie akta wymieniają go jako Grzesznika nr 12. Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego jako „szefa”. To on pierwszy nazywa go w autobusie Kierownikiem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu: „Przemiana, co…” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Narracja przedstawia go jako „Grzesznika z robaczą ręką”. Dante wypala „Robaczy jegom… znaczy, jegomość”. Gregor poprawia: „Powtórzę: nazywam się Gregor. Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Gdy chwilę później pyta [[charon|Charon]], dokąd jadą, dostaje własne zdanie z powrotem („…a nie robaczy jegomość”) i kwituje to: „wyszedłem na tym jak Zabłocki na mydle” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
+{{opracowanie
+Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę jęczy: „No nie… Po co w ogóle wyrywasz się z takim pytaniem?” ([[zasada-druga|Zasada druga]]). Na słowa Faust, że „dla Faust nic nie jest trudem”, odpowiada: „Bo to my tu harujemy…”, i pierwszy woła: „Hej! Szefie! Znowu idą!” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+{{opracowanie
+Zna „słynną Lobotomy Corporation” i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). To on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”, przywołując „najpoczciwszą minę”, na jaką go stać — kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. [[ishmael|Ishmael]] pyta szeptem: „czemu cały czas tak szpilujesz?” ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie, czy wojny Gniazd „często się zdarzały”, odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha nad „pokręconymi” towarzyszami, chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{model pewnosc=75 pytanie="Czy Gregor walczył w wojnie Gniazd?"
+Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz”. Tak mówi raczej ktoś, kto wojnę przeżył, niż ktoś, kto o niej tylko słyszał. Akta nie mówią nic o jego przeszłości poza tym, że jego ciało zmienia się „w tkankę owada”. Opowieść nie mówi wprost, że Gregor był żołnierzem ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, i nie obraża się, gdy Dante nazywa go „robaczym jegomościem”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest „pokręcona”.
+}}
+
+{{opracowanie
+**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić.
+}}
+
+{{opracowanie
+**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt.
+}}
+
+{{opracowanie
+**[[charon|Charon]].** Odbija mu jego własne zdanie, a Gregor przyjmuje to z humorem.
+}}
+
+## Pierwowzór
 
 {{model
 Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915).
 }}
 
 {{model
-„Robacza ręka”, która rzuca się w oczy bardziej niż zarost, zbliża Gregora do jego imiennika. Gregor Samsa budzi się w *Przemianie* przemieniony w robaka.
+„Robacza ręka”, która rzuca się w oczy bardziej niż zarost, zbliża Gregora do jego imiennika. Gregor Samsa budzi się w *Przemianie* przemieniony w robaka. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
 }}

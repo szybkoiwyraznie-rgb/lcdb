@@ -4,6 +4,7 @@ slug: heathcliff
 tytul: Heathcliff
 rola: grzesznik
 numer_grzesznika: 7
+pierwowzor: Heathcliff — bohater „Wichrowych Wzgórz” Emily Brontë
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
@@ -11,7 +12,7 @@ watki: [kim-sa-przybysze-z-autobusu]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
-    fragment: Grzesznik
+    fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
     pewnosc_poprzedniego: 70
     pewnosc: 95
@@ -20,34 +21,14 @@ interpretacje:
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Przybysz z [[mephistopheles|autobusu]], który odzywa się dopiero tuż przed starciem — i od razu krzykiem: „Co tak szepczecie?! Rozwalić wszystko i po sprawie!”. Nie ma cierpliwości do narad nad rozkazami, w które wdają się [[outis|Outis]] i [[gregor|Gregor]].
+Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwalić wszystko i po sprawie!”. Nie ma cierpliwości do narad ani do tych, którzy się wywyższają — ma na nich „uczulenie”. „Rozwalanie i demolka” były, jak mówi, jego specjalnością, a stalowa pałka jest pierwszą odpowiedzią na każdą zniewagę. Akta ujmują to krótko: „od logicznego myślenia woli działanie” i nie ukrywa uczuć.
 }}
 
-## Grzesznik
-
 {{opracowanie
-W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że Grzesznicy to ci, „którzy siedzą za panem… i którzy przed chwilą walczyli zamiast pana”, a [[vergilius|Vergilius]] mówi o „dwanaściorgu Grzeszników”, z którymi Dante przemierzy Piekło ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Heathcliff jest jednym z nich — akta przedstawiające Kierownikowi całą dwunastkę wymieniają go jako Grzesznika nr 7. Skąd samo miano, opowieść wciąż nie mówi ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
-}}
-
-## Na prezentacji
-
-{{opracowanie
-Na prezentacji mówi, że „rozwalanie i demolka” były jego specjalnością, i ostrzega Dantego, że ma „uczulenie” na tych, co się wywyższają. Na słowa [[hong-lu|Hong Lu]] o głowie Dantego omal nie sięga po pałkę. ([[dwunastu-grzesznikow|Dwunastu Grzeszników]])
-}}
-
-## W autobusie nie słychać szczęku broni
-
-{{opracowanie
-Heathcliff zaczyna kłótnię od uwag o gadulstwie Don Quixote, a kończy ją martwy: z rąk [[ryoshu|Ryōshū]], która, jak sama przypomina, „odcięła mu łeb” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszony, od razu idzie się mścić. Kierownikowi mówi, że „wskrzeszanie to i tak twoja robota”, i grozi mu, że rozwali go „razem z tym żałosnym zegarowym łbem”. [[sinclair|Sinclaira]], który staje w obronie Dantego, zabija ciosem stalowej pałki. Ucisza go dopiero zimne spojrzenie [[vergilius|Vergiliusa]]. Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić” ([[zasada-pierwsza|Zasada pierwsza]]).
-}}
-
-## Coś ty powiedziała?
-
-{{opracowanie
-Kłótnia z [[ishmael|Ishmael]] nie wygasła. Gdy Ishmael narzeka, że wokół niej „same tępaki”, Heathcliff od razu odpowiada: „…Coś ty powiedziała?” ([[zasada-druga|Zasada druga]]).
+Jedyne, co go powstrzymuje, to zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i ta kłótnia nie gaśnie.
 }}
 
 ## Akta Grzesznika
@@ -68,7 +49,47 @@ Kłótnia z [[ishmael|Ishmael]] nie wygasła. Gdy Ishmael narzeka, że wokół n
 Akta opisują go jako Grzesznika, który „od logicznego myślenia woli działanie” i nie ukrywa uczuć, co może przysporzyć Kierownikowi „bólu głowy (albo i obrażeń fizycznych…)”. Przy długim gniewie zalecają kontakt z „działem kadr”.
 }}
 
-## Imię
+## Podróż
+
+### Prolog
+
+{{opracowanie
+W [[ciemny-las|ciemnym lesie]] odzywa się dopiero tuż przed starciem — i od razu krzykiem, przerywając naradę [[outis|Outis]] i [[gregor|Gregora]] nad rozkazami ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). W autobusie akta wymieniają go jako Grzesznika nr 7. Na prezentacji ostrzega Dantego przed swoim „uczuleniem”, a na słowa [[hong-lu|Hong Lu]] o głowie Dantego omal nie sięga po pałkę ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Zaczyna kłótnię od uwag o gadulstwie [[don-quixote|Don Quixote]], a kończy ją martwy: z rąk [[ryoshu|Ryōshū]], która, jak sama przypomina, „odcięła mu łeb” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszony, od razu idzie się mścić. Kierownikowi mówi, że „wskrzeszanie to i tak twoja robota”, i grozi, że rozwali go „razem z tym żałosnym zegarowym łbem”. [[sinclair|Sinclaira]], który staje w obronie Dantego, zabija ciosem stalowej pałki. Ucisza go dopiero spojrzenie Vergiliusa ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+{{opracowanie
+Gdy Ishmael narzeka, że wokół niej „same tępaki”, od razu odpowiada: „…Coś ty powiedziała?” ([[zasada-druga|Zasada druga]]). Przy karmieniu autobusu dorzuca z daleka do narzekań [[rodion|Rodion]] na głód: „A kto tu niby ma pełny brzuch?!” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+{{opracowanie
+„Jazgot” nad mapą nie daje mu spać. Zaczepia Faust: „skoro jaśnie pani taka genialna, to idź tam do przodu i znajdź im drogę”. Gdy Ishmael kpi, że trzeba by „kiedyś nad czymś pogłówkować”, jego dłoń „zaciska się na pałce”. Wystarcza jednak wzrok Vergiliusa. Heathcliff tylko „cmoknął z irytacją” i „na siłę zamknął oczy” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[ishmael|Ishmael]].** Najdłuższa kłótnia w autobusie: ona wytyka mu, że jest „najgłośniejszy” i „prostak z gęby i z charakteru”, on każde jej słowo bierze do siebie.
+}}
+
+{{opracowanie
+**[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą „robotę”.
+}}
+
+{{opracowanie
+**[[vergilius|Vergilius]].** Jedyny, przed którym się cofa.
+}}
+
+{{opracowanie
+**[[sinclair|Sinclair]].** Jego ofiara: zabity za to, że stanął w obronie Kierownika.
+}}
+
+## Pierwowzór
 
 {{model
 Heathcliff to imię bohatera *Wichrowych Wzgórz* Emily Brontë (1847).

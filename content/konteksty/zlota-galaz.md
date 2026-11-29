@@ -8,6 +8,7 @@ dzielo: Eneida
 autor: Wergiliusz
 postacie: [vergilius, dante]
 watki: [skarb-u-kresu-piekla]
+pojecia: [zlote-galezie]
 tagi: [galaz]
 zrodla: [https://en.wikipedia.org/wiki/Golden_Bough_(Aeneid)]
 utworzono: 2026-11-28
@@ -35,4 +36,10 @@ Słowa otwierające Canto I zestawiają te same trzy rzeczy, co *Eneida*: przewo
 
 {{model
 U Wergiliusza gałąź jest przepustką, która pozwala żywemu wejść do zaświatów i wrócić. U Dantego z Limbus Company to cel, który leży „u kresu Piekła”, i gałąź, która „wyrosła w koszmarze”. Kolejność jest odwrócona: tu gałęzi nie zdobywa się przed zejściem, tylko na jego końcu.
+}}
+
+## Złote Gałęzie z filii
+
+{{opracowanie
+W Etapie 1-5 nazwa pada w samej opowieści. [[vergilius|Vergilius]] nazywa „esencję technologii L Corp.” z najgłębszej części filii „Złotymi Gałęziami” ([[zlote-galezie|Złote Gałęzie]]; [[pierwszy-loch|Pierwszy loch]]). U Wergiliusza złota gałąź pozwala żywemu zejść do zaświatów. Tu Gałęzie leżą na dnie „pierwszego lochu” i mają pozwolić Dantemu „wyryć Aspekt”.
 }}

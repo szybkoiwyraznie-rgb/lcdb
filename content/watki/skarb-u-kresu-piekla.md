@@ -5,11 +5,11 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [prezentacja, mozliwosci, brum-brum]
+epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri]
 konteksty: [boska-komedia, zlota-galaz]
-pojecia: [aspekt]
+pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
 utworzono: 2026-11-27
 ---
@@ -41,4 +41,22 @@ Słowa otwierające Canto I nadają skarbowi kształt: „Przewodnik kazał mi z
 
 {{model pewnosc=70 pytanie="Czy „skarb u kresu Piekła”, o którym mówił Vergilius, to gałąź?"
 [[vergilius|Vergilius]] obiecał, że „u kresu Piekła czeka skarb”, i dodał: „Wystarczy, jeśli tak to ujmę?” ([[zakres-obowiazkow|Zakres obowiązków]]). Gdy Dante wspomina początek drogi, zapamiętuje to inaczej: „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem”. Obie wypowiedzi dotyczą tego, co przewodnik wyznaczył mu jako cel, więc najpewniej chodzi o to samo. Opowieść nie mówi jednak tego wprost.
+}}
+
+## Złote Gałęzie
+
+{{dostawa
+:::zapis
+**Faust:** W najgłębszej części filii znajduje się esencja technologii L Corp., która niedawno zaczęła rozkwitać.
+**Vergilius:** Dante, pamięta pan, co zaproponowałem kilka dni temu? Mówiłem, że pozwolę panu wyryć Aspekt.
+**Vergilius:** Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-5 gałąź dostaje nazwę i miejsce. W „najgłębszej części” [[filie-l-corp|dawnych filii L Corp.]] leży „esencja technologii L Corp.”, którą [[vergilius|Vergilius]] nazywa [[zlote-galezie|Złotymi Gałęziami]]. Jeśli Dante je zbierze, wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”. Dwie obietnice z pierwszego dnia, gałąź i Aspekt, okazują się więc ze sobą powiązane ([[pierwszy-loch|Pierwszy loch]]). Faust mówi o „pierwszym lochu”. Złotych Gałęzi trzeba też „zebrać” wiele, w liczbie mnogiej. Droga do kresu Piekła prowadzi więc najpewniej przez kolejne lochy.
+}}
+
+{{model pewnosc=85 pytanie="Czy gałąź, którą przewodnik kazał zdobyć Dantemu, to Złote Gałęzie z filii L Corp.?"
+Słowa otwierające Canto I mówią: „Przewodnik kazał mi zdobyć gałąź”. W Etapie 1-5 przewodnik, Vergilius, wskazuje Dantemu do zebrania „Złote Gałęzie”. Zgadza się kto, co i po co: przewodnik, gałąź i cel podróży. Dante zapowiada też, że to „gałąź, która wyrosła w koszmarze”, a Faust mówi o esencji, która „niedawno zaczęła rozkwitać” w ruinach pełnych [[anomalie|Anomalii]]. Opowieść nie mówi jeszcze wprost, że chodzi o tę samą gałąź, a słowa otwierające mówią o jednej gałęzi, nie o wielu.
 }}

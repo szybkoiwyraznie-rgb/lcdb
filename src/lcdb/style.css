@@ -1041,3 +1041,94 @@ th {
   gap: 0.85rem;
   align-items: center;
 }
+
+/* ── Dział Grzeszników (ADR 0023) ─────────────────────────────── */
+.galeria-grzesznikow {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 0.85rem;
+}
+.galeria-grzesznikow .boks { margin-bottom: 0; }
+.karta-grzesznika {
+  display: flex;
+  gap: 0.9rem;
+  align-items: flex-start;
+}
+.grzesznik-nr {
+  flex: 0 0 auto;
+  width: 2.4rem;
+  height: 2.4rem;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  color: var(--akcent);
+  background: var(--akcent-tlo);
+  border: 1px solid var(--akcent);
+}
+.karta-grzesznika-tresc { min-width: 0; }
+.karta-grzesznika-tresc .karta-tytul { font-size: 1.1rem; }
+.grzesznik-pierwowzor { font-style: italic; margin: 0.15rem 0 0.4rem; }
+.grzesznik-tozsamosci { margin: 0.5rem 0 0.3rem; }
+.chip-tozsamosc.aktywny {
+  background: var(--akcent);
+  color: #fff;
+  border-color: var(--akcent);
+}
+.pasek-grzesznika {
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  padding: 0.75rem 1rem;
+}
+.pasek-grzesznika-sekcje {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.3rem 1rem;
+  font-weight: 600;
+}
+.pasek-grzesznika-tozsamosci { display: flex; flex-wrap: wrap; gap: 0.35rem; align-items: center; }
+.pasek-grzesznika-sasiedzi {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  font-size: 0.9rem;
+  border-top: 1px solid var(--ramka);
+  padding-top: 0.45rem;
+}
+.galeria-tozsamosci {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 0.7rem;
+}
+.karta-tozsamosci {
+  border: 1px solid var(--ramka);
+  border-left: 3px solid var(--akcent);
+  border-radius: 4px;
+  padding: 0.6rem 0.8rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+.podroz-rozdzial + .podroz-rozdzial {
+  border-top: 1px solid var(--ramka);
+  margin-top: 1rem;
+  padding-top: 0.6rem;
+}
+.podroz-rozdzial-tytul { margin-top: -0.4rem; }
+.sceny-rozdzialu { margin-top: 0.6rem; }
+.sceny-rozdzialu summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--akcent);
+}
+.sceny-rozdzialu[open] summary { margin-bottom: 0.5rem; }

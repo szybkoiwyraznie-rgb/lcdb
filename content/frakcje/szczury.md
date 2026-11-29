@@ -5,7 +5,7 @@ tytul: Szczury
 rodzaj: ugrupowanie
 dzielnice: [zaulki, dystrykt-4]
 postacie: [vergilius, ishmael, dante]
-epizody: [prezentacja, w-droge, mozliwosci, pora-tanca]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka]
 tagi: [zaulki]
 interpretacje:
   - data: "2026-11-28 21:00"
@@ -60,6 +60,26 @@ Zestawienie przeciwników dołączone do etapu [[pora-tanca|Pora tańca]] wymien
 
 {{opracowanie
 Tym razem chuligani mają też głos. W autobus wali Zbir-rachmistrz, który daje pasażerom „30 sekund” i od razu liczy „10! 9!”, a przy nim Bystry zbir, który pyta, „a gdzie 20” ([[zasada-druga|Zasada druga]]). Rachmistrz, który nie umie liczyć, to najpewniej właśnie „Chuligan Liczący Liczby” z zestawienia. Przydomek okazuje się kpiną. Bystry zbir odpowiada z kolei „Ostremu Chuliganowi”, bo oba przymiotniki znaczą to samo. [[ishmael|Ishmael]] kwituje ich krótko: „same tępaki”.
+}}
+
+{{opracowanie
+W następnym etapie, [[poklad-autobusu|Pokład autobusu]], pokonanych zbirów układa się przed paszczą autobusu, który ich przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). Zanim Mefi skończy, nadciąga kolejna „zgraja niegodziwców”. Zestawienie wymienia trzech chuliganów, po jednym z każdego rodzaju: „Chuligan Liczący Liczby”, „Ostry Chuligan” i „Wygłodniały Chuligan”, z tymi samymi ciosami co wcześniej.
+}}
+
+{{opracowanie
+W etapie [[etap-enkefalina|Enkefalina]] przychodzą kolejne dwie grupy, tym razem bez Ostrych. Najpierw dwaj Liczący Liczby i jeden Wygłodniały, potem dwaj Wygłodniali i jeden Liczący Liczby ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+{{opracowanie
+Zestawienie przeciwników etapu [[etap-yuri|Yuri]] przynosi nowego chuligana. Najpierw przychodzą trzej znajomi, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Potem ci sami trzej i czwarty: „Chuligan z Wielkim Łbem”. Ma trzy ciosy, więcej niż którykolwiek z pozostałych. „Obuch” to uderzenie tępą bronią, „Ciężki Cios” to cios zadany z całej siły, a „Blok” to zasłona. Jako jedyny z bandy nie tylko atakuje, ale i się zasłania. Etap kończy się przed starciem, gdy autobus właśnie przyjął gościa ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+W etapie [[etap-mapa|Mapa]] znów przychodzą dwie grupy. Pierwsza to trzej znajomi, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Głos ma „Wygłodniały zbir”, który woła „Fajny autobusik! Dajcie się przejechać!”, więc to najpewniej jeden z Wygłodniałych ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch Chuliganów z Wielkim Łbem i ktoś, kto do chuliganów nie należy: „Obdarty Rozbity Żołnierz”. Ma dwa tnące ciosy, „Zamach” i „Rozcięcie”. Nazwa mówi, że był kiedyś żołnierzem, którego oddział rozbito, a teraz chodzi w łachmanach po Zaułkach. Kto go rozbił i czy przystał do bandy, zestawienie nie mówi.
+}}
+
+{{opracowanie
+W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. „Herszt zbirów” wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Chcieli „tylko autobus”, a teraz grożą, że wszystkich „pozabijają” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Zestawienie wymienia najpierw Ostrego Chuligana, Wygłodniałego Chuligana i Chuligana z Wielkim Łbem, a potem dwóch z Wielkim Łbem i dwóch Rozbitych Żołnierzy. Jeden to „Obdarty Rozbity Żołnierz”, a drugi, nowy, to „Zakłopotany Rozbity Żołnierz” z jednym ciosem, „Pchnięciem”. Żołnierze z rozbitych oddziałów walczą więc przy chuliganach już drugi raz. Po słowach Gregora o wojnach Gniazd ich przydomek brzmi mniej zagadkowo ([[gniazda|Gniazdo]]).
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"

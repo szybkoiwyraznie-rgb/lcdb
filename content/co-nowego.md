@@ -1,3 +1,39 @@
+## 2026-11-29 — Canto I: Trójka
+
+W etapie [[etap-trojka|Trójka]] wychodzi na jaw, że [[charon|Charon]] zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. [[yuri|Yuri]] i [[sinclair|Sinclair]] uczą ją czytać mapę, a [[don-quixote|Don Quixote]] nie daje się nazwać „smarkulą”. [[gregor|Gregor]] wspomina, że [[gniazda|Gniazda]] posyłały kiedyś na wojnę każdego, kto umiał utrzymać nóż, i radzi Dantemu: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Herszt zbirów przychodzi pomścić kumpli „wpakowanych do autobusu”, a Charon nazywa go „głośnym paliwem”. Po walce [[faust|Faust]] odpowiada na myśl Dantego „bez tykania” i nie mówi „o tym, o co nikt nie pytał” ([[faust-wie-wszystko|Faust wie wszystko]]). Hipoteza o tym, czy Charon zna drogę, jest rozstrzygnięta: nie zna (95).
+
+Don Quixote przybiera pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|„LCB Grzesznik”]]. Na jej stronie są wszystkie jej słowa, od „Naprzód, Rosynancie!” po przypinki dla „ulubionego Fiksera”. Doszedł kontekst [[don-kichot|Don Kichot]]. Nowe hipotezy: czy Gregor walczył w wojnie Gniazd (75), czy Faust słyszy myśli Dantego (35), co znaczy „wyłącznie dla nas” (40) i czy Don Quixote ma w sobie więcej gniewu, niż pokazuje (50).
+
+## 2026-11-29 — Canto I: Mapa
+
+W etapie [[etap-mapa|Mapa]] (scena [[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]) [[yuri|Yuri]] ma mapę, ale [[charon|Charon]] prowadzi autobus według przeczucia, „tam, dokąd wiedzie serce”. [[don-quixote|Don Quixote]] przyznaje jej rację, a Yuri i [[ishmael|Ishmael]] pierwszy raz się w czymś zgadzają. Na drodze staje wygłodniały zbir, a [[vergilius|Vergilius]] nazywa go „deserem dla Mephistophelesa”, którego „trzeba jeszcze dokarmić”. Narracja mówi wprost, że autobus „pożera trupy” ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Zestawienie przeciwników przynosi kogoś spoza bandy chuliganów: „Obdartego Rozbitego Żołnierza” ([[szczury|Szczury]]).
+
+[[faust|Faust]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-faust|„LCB Grzesznik”]]. Na jej stronie są wszystkie jej słowa, od „Geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle” po „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Nowe hipotezy: czy Charon naprawdę zna drogę (45), czy gwiazdy, które Faust „niegdyś lubiła obserwować”, łączą się z gwiazdą Dantego (40) i czy słowa Faust odwracają zakład bohatera Goethego (45).
+
+## 2026-11-28 — Grzesznicy mają własny dział
+
+Dwunastka z autobusu ma teraz własny dział: [Grzesznicy](#/grzesznicy). To galeria w kolejności, w jakiej przedstawiają ich akta, od [[yi-sang|Yi Sanga]] do [[gregor|Gregora]]. Przy każdym jest literacki pierwowzór, krótki portret i Tożsamości, które dotąd przybrał. Lista postaci pokazuje pozostałych: przewodników, Fikserów i mieszkańców Miasta.
+
+Strona każdego Grzesznika ma ten sam porządek. Najpierw Portret, czyli kim jest i jak mówi. Potem Akta, Tożsamości i Podróż opowiedziana rozdział po rozdziale, od Prologu do Canto I, ze zwiniętą listą scen pod każdym rozdziałem. Na końcu Relacje z innymi i Pierwowzór. U góry stoi pasek ze skrótami, Tożsamościami oraz przejściem do poprzedniego i następnego Grzesznika. Każda Tożsamość ma osobną stronę. Pierwszą jest [[lcb-grzesznik-yi-sang|„LCB Grzesznik”]] Yi Sanga: jego ciosy i wszystkie jego słowa.
+
+## 2026-11-28 — Canto I: Yuri
+
+W etapie [[etap-yuri|Yuri]] (scena [[pierwszy-loch|Pierwszy loch]]) podróż dostaje cel. [[faust|Faust]] sprowadza przewodniczkę do „pierwszego lochu”. Jest nią [[yuri|Yuri]], Fikserka, która pracowała kiedyś w L Corp. Autobus jedzie do [[filie-l-corp|dawnych filii]] [[lobotomy-corporation|Lobotomy Corporation]], które [[ishmael|Ishmael]] nazywa „Upadłym Skrzydłem” ([[skrzydla|Skrzydła]]). Roi się tam od [[anomalie|Anomalii]], a w najgłębszej części leżą [[zlote-galezie|Złote Gałęzie]], „esencja technologii L Corp.”. [[vergilius|Vergilius]] mówi, że z nimi Dante bez trudu wyryje [[aspekt|Aspekt]]. Dante pyta, co zamierzało zrobić „tamto ‘ja’”. [[sinclair|Sinclair]] ma nadzieję, że w filiach znajdzie się Enkefalina i nie trzeba będzie „mielić ludzi”, a Ishmael liczy jeszcze na [[ego|E.G.O]]. W zestawieniu przeciwników pojawia się nowy „Chuligan z Wielkim Łbem” ([[szczury|Szczury]]).
+
+[[yi-sang|Yi Sang]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|„LCB Grzesznik”]]. Na jej stronie są wszystkie jego słowa, od „to cały Yi Sang” po „sam uwięziłem się w tym autobusie”. Nowe hipotezy: czy gałąź z otwierających słów Canto to Złote Gałęzie (85), czy obietnica Aspektu „sprzed kilku dni” to obietnica Faust z pierwszego dnia (70), czy dawny Dante miał własny zamiar związany z Aspektem (70) i czy Skrzydło to miano wielkiej korporacji (80). Wyjaśniło się też, o jakie filie chodziło Faust etap wcześniej.
+
+## 2026-11-28 — Canto I: Enkefalina
+
+Etap [[etap-enkefalina|Enkefalina]] (scena [[im-wiecej-w-nich-zycia|Im więcej w nich życia]]) wyjaśnia, czym jest [[mephistopheles|Mephistopheles]]. Głodna [[rodion|Rodion]] zazdrości autobusowi posiłku. [[faust|Faust]] tłumaczy [[dante|Dantemu]], że Mefi jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]. Według [[ishmael|Ishmael]] firma wytwarzała ją „dzięki [[osobliwosc|Osobliwości]]”, a po jej upadku zostały „tylko ruiny”. Mefi wydobywa Enkefalinę siłą z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dlatego [[vergilius|Vergilius]] kazał nie zabijać. Krew i mięśnie też są paliwem, co [[yi-sang|Yi Sang]] nazywa „hybrydą”.
+
+Rozstrzygnięta została hipoteza w wątku [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]: Mefi nie musi jeść żywych, ale żywi dają najwięcej (70 → 95). Potwierdzenie hipotezy o paliwie w scenie [[zasada-druga|Zasada druga]] jest teraz pełne (95 → 100). Nowe pytanie: czy Grzesznicy znali zwyczaje autobusu, zanim Dante zapytał (60).
+
+## 2026-11-28 — Canto I: Pokład autobusu
+
+Etap [[poklad-autobusu|Pokład autobusu]] (scena [[to-byl-moj-wybor|To był mój wybór]]) pokazuje, po co był rozkaz „tylko tyle, żeby nie pomarli”. Pokonanych zbirów z [[zaulki|Zaułków]] układa się przed [[mephistopheles|Mephistophelesem]], a autobus otwiera paszczę i „dosłownie przeżuwa ludzi”. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Na pytanie [[dante|Dantego]], czy kogoś zatrudniono pod przymusem, Sinclair odpowiada „To był mój wybór”, ale brzmi, jakby przekonywał samego siebie. [[don-quixote|Don Quixote]] walczyłaby „i bez zatrudnienia”. Dante wspomina życie sprzed czasu, gdy „wymieniono mu głowę”.
+
+Hipoteza, że zwabieni napastnicy posłużą Mefiemu za paliwo, potwierdziła się (55 → 95). W wątku [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] pojawiło się nowe pytanie: czy Mefi musi jeść ludzi żywych (70).
+
 ## 2026-11-28 — Canto I: Pora tańca
 
 Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55). Doszło zestawienie przeciwników etapu: to znów chuligani znani z Prologu, a Zbir-rachmistrz, który nie umie liczyć, wyjaśnia przydomek „Chuligan Liczący Liczby” ([[szczury|Szczury]]).

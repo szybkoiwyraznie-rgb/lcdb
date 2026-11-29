@@ -4,30 +4,23 @@ slug: ryoshu
 tytul: Ryōshū
 rola: grzesznik
 numer_grzesznika: 4
+pierwowzor: Yoshihide — malarz z „Obrazu piekła” Akutagawy
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Grzesznica, która przedstawia się trzema krótkimi kwestiami: imieniem, grą słów („Ryoszczerze miło”) i parsknięciem śmiechu. Dante nie wie, w którym momencie miał się zaśmiać. Nie było jej wśród siedmiorga, które w lesie stanęło do walki.
+Grzesznica, która na co dzień „tylko pali i milczy”, a gdy się odzywa, to skrótami i grą słów: „Ryoszczerze miło”, „K.S.U.W.”, „…Ha.”. Spory rozwiązuje najkrótszą drogą — skręcając kark. Przemoc sprawia jej wyraźną przyjemność: po wskrzeszeniu pyta zabitego, czy „serce zabiło mocniej”, a przeżuwanie ludzi przez autobus ogląda „z wyraźnym zadowoleniem”.
 }}
 
-## K.S.U.W.
-
 {{opracowanie
-Ryōshū mówi skrótami i rozwiązuje spory najkrótszą drogą. Na kłótnię Heathcliffa i Ishmael rzuca: „K.S.U.W. Kark skręcić - ucichną. Wieprze jedne”. Narracja liczy potem troje zabitych ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Po wskrzeszeniu pyta Heathcliffa z wyraźną przyjemnością: „Jak to jest, kiedy łeb ci odetną, a potem przyrośnie? Serce zabiło mocniej?” ([[zasada-pierwsza|Zasada pierwsza]]).
-}}
-
-## Nie rzucać petów
-
-{{opracowanie
-Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemnia spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
+Ma przy tym własne pojęcie o walce: według akt bezmyślne rozbijanie głów uważa za prostackie i „cofające sztukę w rozwoju”. Akta ostrzegają też przed jej przeszłością, z którą „nawet nasza firma może sobie nie poradzić”. O tej przeszłości opowieść nie powiedziała jeszcze nic.
 }}
 
 ## Akta Grzesznika
@@ -48,7 +41,43 @@ Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]]
 Akta opisują ją jako Grzesznicę, która na co dzień „tylko pali i milczy”, a w walce ma oczy rozjaśnione zachwytem. Bezmyślne rozbijanie głów uważa za prostackie i „cofające sztukę w rozwoju” — ma więc własne pojęcie o tym, jak walczyć. Dopisek „[OSTRZEŻENIE]” mówi o przeszłości, z którą nawet firma „może sobie nie poradzić”.
 }}
 
-## Imię
+## Podróż
+
+### Prolog
+
+{{opracowanie
+Nie było jej wśród siedmiorga, które w lesie stanęło do walki. W autobusie przedstawia się trzema krótkimi kwestiami: imieniem, grą słów („Ryoszczerze miło”) i parsknięciem śmiechu. Dante nie wie, w którym momencie miał się zaśmiać. Akta wymieniają ją jako Grzesznicę nr 4 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Na kłótnię [[heathcliff|Heathcliffa]] i [[ishmael|Ishmael]] rzuca: „K.S.U.W. Kark skręcić - ucichną. Wieprze jedne”. Narracja liczy potem troje zabitych ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Po wskrzeszeniu pyta Heathcliffa z wyraźną przyjemnością: „Jak to jest, kiedy łeb ci odetną, a potem przyrośnie? Serce zabiło mocniej?” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+{{opracowanie
+Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemnia spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
+}}
+
+{{opracowanie
+Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic nie mówi („…”), tylko przygląda się temu „z wyraźnym zadowoleniem”. Obok niej [[sinclair|Sinclair]] ma niespokojną minę ([[to-byl-moj-wybor|To był mój wybór]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[heathcliff|Heathcliff]].** Pierwszy, któremu „odcięła łeb” — i pierwszy, któremu potem z satysfakcją o tym przypomina.
+}}
+
+{{opracowanie
+**[[vergilius|Vergilius]].** Wymierza w nią drugą zasadę; Ryōshū odwzajemnia jego spojrzenie i nie ustępuje ani słowem więcej niż „…Ha.”.
+}}
+
+{{opracowanie
+**[[sinclair|Sinclair]].** Stoją obok siebie przy karmieniu autobusu: ona z zadowoleniem, on z niepokojem — dwa skrajne sposoby patrzenia na to samo.
+}}
+
+## Pierwowzór
 
 {{model
 Ryōshū to inne odczytanie znaków 良秀 — imienia malarza Yoshihide z opowiadania Ryūnosuke Akutagawy *Jigokuhen* (dosł. „Obraz piekła”, 1918), artysty, który potrafi namalować tylko to, co zobaczył na własne oczy. Uwaga akt o walce „cofającej sztukę w rozwoju” pasuje do takiego pierwowzoru.

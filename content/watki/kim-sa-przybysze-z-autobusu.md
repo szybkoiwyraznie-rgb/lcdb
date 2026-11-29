@@ -5,9 +5,9 @@ tytul: Kim są przybysze z autobusu?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, sinclair, don-quixote, hong-lu, ryoshu, meursault, vergilius]
-sceny: [kontrakt-w-ciemnym-lesie, dwunastu-grzesznikow, zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, czys-gotow-dzielic-bol, zasada-pierwsza, zasada-druga]
+sceny: [kontrakt-w-ciemnym-lesie, dwunastu-grzesznikow, zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, czys-gotow-dzielic-bol, zasada-pierwsza, zasada-druga, to-byl-moj-wybor]
 rozdzialy: [prolog-selva-oscura]
-epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci, brum-brum, pora-tanca]
+epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci, brum-brum, pora-tanca, poklad-autobusu]
 pojecia: [kontrakt-z-dantem, tozsamosci, lustro, cofanie-zegara]
 tagi: [autobus, kontrakt, grzesznicy]
 frakcje: [limbus-company]
@@ -60,6 +60,12 @@ Przeszłość Grzeszników jest różna: [[yi-sang|Yi Sang]] był badaczem w Skr
 
 {{opracowanie
 Spór po walce pokazuje, jak Grzesznicy znaleźli się w autobusie. [[ishmael|Ishmael]] mówi, że „dołączyła”, bo „mówiono” jej, że „będzie mogła iść naprzód, zamiast tkwić w miejscu”. Przypomina też, że kontrakt podpisywali. [[faust|Faust]] przypomina, że „odejście z firmy nie jest dopuszczalne”. Grzesznicy są więc pracownikami firmy — według akt [[limbus-company|Limbus Company]] — związanymi podpisaną umową, zawartą jeszcze przed kontraktem z Dantem w lesie ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+## Z wyboru czy pod przymusem
+
+{{opracowanie
+W Etapie 1-3 Dante pyta wprost, czy kogoś „zatrudniono pod przymusem”. [[sinclair|Sinclair]] odpowiada, że to był jego wybór, ale mówi to ze spuszczoną głową i zaraz dodaje: „Do wszystkiego się przyzwyczaję… prawda?”. [[don-quixote|Don Quixote]] zapewnia, że walczyłaby „i bez zatrudnienia” ([[to-byl-moj-wybor|To był mój wybór]]). Razem ze słowami [[ishmael|Ishmael]], która „dołączyła”, bo obiecano jej, że „pójdzie naprzód”, to trzy różne odpowiedzi. Każde z nich podjęło jakąś decyzję, ale tylko Don Quixote wygląda na zadowoloną z jej skutków.
 }}
 
 ## Zapożyczone Tożsamości

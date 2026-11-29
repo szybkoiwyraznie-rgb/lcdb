@@ -4,24 +4,24 @@ slug: sinclair
 tytul: Sinclair
 rola: grzesznik
 numer_grzesznika: 10
+pierwowzor: Emil Sinclair — narrator „Demiana” Hessego
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
-tagi: [grzesznicy]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+pojecia: [enkefalina]
+tagi: [grzesznicy, mapa]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Najmłodszy z Grzeszników — Rodion woła na niego „młody”, a Dante widzi „roztrzęsionego chłopaka” i zastanawia się, czy w ogóle trafił do autobusu z własnej woli. Przedstawia się nieśmiało („Dzień dobry…”, „Ach! Nazywam się Sinclair…”) i przyznaje, że to jego „pierwsza praca w korporacji”. Nie było go wśród siedmiorga, które w lesie stanęło do walki.
+Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante widzi „roztrzęsionego chłopaka”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje, że to jego „pierwsza praca w korporacji”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne.
 }}
 
-## Zakoń-
-
 {{opracowanie
-Sinclair jako jedyny staje w obronie Kierownika. Gdy [[heathcliff|Heathcliff]] grozi Dantemu, jąka się: „Z-zaraz! Pan Dante chyba bardzo cierpi, może już na tym zakoń-”. Nie kończy, bo pałka Heathcliffa spada mu na głowę. Jego konanie słychać przez całe przemówienie Vergiliusa. To dla niego Dante zgadza się jeszcze raz cofnąć zegar. Wskrzeszony Sinclair dziękuje — „…D-dziękuję…” — i kłania się nisko ([[zasada-pierwsza|Zasada pierwsza]]).
+Przekonuje sam siebie, że to był jego wybór i że „do wszystkiego się przyzwyczai”, ale za każdym razem widać, że się nie przyzwyczaił. Akta dodają rzecz niepokojącą: miewa w oczach „żądzę mordu, której sam nie jest świadom”, a firma widzi w tym „potencjał”.
 }}
 
 ## Akta Grzesznika
@@ -42,7 +42,47 @@ Sinclair jako jedyny staje w obronie Kierownika. Gdy [[heathcliff|Heathcliff]] g
 Akta piszą, że łatwo się wzdryga, nie jest obyty z walką i zalecają wobec niego „raczej marchewkę niż kij”. Dodają, że miewa w oczach „żądzę mordu, której sam nie jest świadom” — co firma uznaje za „potencjał”.
 }}
 
-## Imię
+## Podróż
+
+### Prolog
+
+{{opracowanie
+Nie było go wśród siedmiorga, które w lesie stanęło do walki. Poznajemy go w autobusie: przedstawia się nieśmiało („Dzień dobry…”), a Dante zastanawia się, czy chłopak w ogóle trafił tu z własnej woli. Akta wymieniają go jako Grzesznika nr 10 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Gdy [[heathcliff|Heathcliff]] grozi Dantemu, Sinclair jąka się: „Z-zaraz! Pan Dante chyba bardzo cierpi, może już na tym zakoń-”. Nie kończy, bo pałka Heathcliffa spada mu na głowę. Jego konanie słychać przez całe przemówienie Vergiliusa. To dla niego Dante zgadza się jeszcze raz cofnąć zegar. Wskrzeszony dziękuje — „…D-dziękuję…” — i kłania się nisko ([[zasada-pierwsza|Zasada pierwsza]]; [[cofanie-zegara|Cofanie zegara]]).
+}}
+
+{{opracowanie
+Gdy autobus przeżuwa pokonanych zbirów, stoi obok [[ryoshu|Ryōshū]] „z niespokojną miną” i pyta Dantego: „Wszyscy tutaj… chyba postradali zmysły. Nie uważa pan?”. Na pytanie, czy kogoś zatrudniono pod przymusem, spuszcza głowę: „Tak, ma pan rację. To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?”. Dante ma wrażenie, że Sinclair mówi to sobie „albo komuś innemu” ([[to-byl-moj-wybor|To był mój wybór]]).
+}}
+
+{{opracowanie
+Gdy Dante przypuszcza, że w filiach L Corp. „została też [[enkefalina|Enkefalina]]”, Sinclair od razu pyta: „Ach, to znaczy, że nie będziemy już musieli… mielić ludzi?” ([[pierwszy-loch|Pierwszy loch]]). Słowo „mielić” nazywa wprost to, co robi paszcza autobusu ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie mógł na to patrzeć” i „jakoś sam się przyłączył” do lekcji [[yuri|Yuri]]. Jest cierpliwszy od niej. Pokazuje Charon, po której stronie „słońce wschodzi”. Gdy Charon przegapia zakręt, pociesza ją: „N-nic nie szkodzi, Charon. Skręcimy trochę dalej i też wyjedziemy na dobrą drogę” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce prosi już stanowczo: „Charon, proszę nie bujać w obłokach!” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
+}}
+
+{{opracowanie
+**[[heathcliff|Heathcliff]].** Zabił go za obronę Kierownika.
+}}
+
+{{opracowanie
+**[[ryoshu|Ryōshū]].** Stoją obok siebie przy karmieniu autobusu — on z niepokojem, ona z zadowoleniem.
+}}
+
+## Pierwowzór
 
 {{model
 Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919) — powieści o dorastaniu chłopca, który odkrywa w sobie mroczną stronę świata.

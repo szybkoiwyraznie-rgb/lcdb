@@ -7,7 +7,7 @@ pseudonim: [Mężczyzna o Czerwonych Oczach, Szkarłatne Spojrzenie, Werg]
 pierwsze_wystapienie: czas-ktory-da-sie-cofnac
 miejsca: [ciemny-las, mephistopheles]
 watki: [kim-jest-vergilius, kto-poslal-zwierzeta, skarb-u-kresu-piekla]
-pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara]
+pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara, zlote-galezie]
 tagi: [czas, las]
 przydzial: Przedstawia Dantemu zakres obowiązków Kierownika i prowadzi wyprawę przez Piekło
 frakcje: [szczury]
@@ -94,6 +94,33 @@ Vergilius traktuje pierwszą rzeź w autobusie jak dziecięcy wybryk: „Wystarc
 
 {{opracowanie
 Drugą zasadę autobusu — „Nie rzucać petów na podłogę. Zostają ślady” — Vergilius układa na poczekaniu, patrząc na palącą [[ryoshu|Ryōshū]]. Gdy autobus milknie, bo „Mefi głodny”, nie szuka stacji benzynowej. Mówi tylko, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe [[charon|Charon]] mrugać światłami „jak reflektorami na scenie”, żeby zwabić napastników z Zaułków. Grzesznikom wydaje rozkaz z wyraźną granicą: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]).
+}}
+
+{{opracowanie
+Powód rozkazu wyjaśnia dopiero Faust. [[enkefalina|Enkefalinę]], na której jeździ autobus, wydobywa się z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dante wnioskuje: „Więc dlatego Vergilius kazał w miarę możliwości nie zabijać” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+## Gość
+
+{{opracowanie
+Vergilius zapowiada gościa, wychylając głowę przez okno autobusu: „Hej! Kończcie już. Zaraz zjawi się gość”. Przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić „wyryć [[aspekt|Aspekt]]”, a z [[zlote-galezie|Złotymi Gałęziami]] „nie będzie to już nic trudnego”. Dante wzdycha, że do „tych ludzi” chyba nigdy nie przywyknie. Vergilius radzi: „Lepiej szybko przywyknąć, Dante. Będzie panu łatwiej”. Potem każe Charon ruszać, bo „gość zajął miejsce” ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+## Deser
+
+{{dostawa
+:::zapis
+**Vergilius:** …Zdaje się, że pora na deser dla Mephistophelesa.
+**Vergilius:** Wysiadać… Trzeba go jeszcze dokarmić.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-6 Vergilius nie wtrąca się w spór [[yuri|Yuri]] i [[charon|Charon]] o drogę. Odzywa się dopiero wtedy, gdy Charon chce przejechać „przeszkodę”: „Nie, Charon. Zaczekaj”. Zbir z Zaułków, który chce się „przejechać” autobusem, jest dla niego „deserem dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+W Etapie 1-7 ucina „przepychanki” nad mapą zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy [[charon|Charon]] skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. [[heathcliff|Heathcliff]] zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 ## Imię

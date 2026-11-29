@@ -4,37 +4,25 @@ slug: don-quixote
 tytul: Don Quixote
 rola: grzesznik
 numer_grzesznika: 3
+pierwowzor: Don Kichot — błędny rycerz z powieści Cervantesa
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 pojecia: [fikserzy]
 watki: [kim-sa-przybysze-z-autobusu]
+konteksty: [don-kichot]
 tagi: [grzesznicy, fikserzy]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Grzesznica, która mówi podniosłym, archaicznym językiem („Jam jest Don Quixote!”, „Pytasz, kto zacz Fikser?”). Przedstawia się jako „Fikserka, co ramię w ramię z tobą pomknie ku marzeniom”, a [[fikserzy|Fikserów]] nazywa „obrońcami Miasta”. Chętnie objaśniłaby Dantemu całe Miasto, ale [[vergilius|Vergilius]] przerywa jej w pół zdania: „O ile pamiętam, mówiłem o krótkim powitaniu”. Na swoją kolej czekała z wyraźną niecierpliwością („Nareszcie kolej na mnie!”). Nie było jej wśród siedmiorga, które w lesie stanęło do walki.
+Grzesznica, która mówi podniosłym, archaicznym językiem („Jam jest Don Quixote!”, „Pytasz, kto zacz Fikser?”) i całą sobą gra rolę „Fiksera sprawiedliwości”. Przedstawia się jako „Fikserka, co ramię w ramię z tobą pomknie ku marzeniom”, [[fikserzy|Fikserów]] nazywa „obrońcami Miasta”, a każdego przeciwnika — „złoczyńcą” albo „niegodziwcem”. Pierwsza podnosi rękę z pytaniem i pierwsza rzuca się, by „wymierzyć sprawiedliwość”, nawet gdy to tylko pogarsza sprawę.
 }}
 
-## Zło, co nas napadło
-
 {{opracowanie
-Gdy [[ishmael|Ishmael]] nazywa walki „bezsensowną przemocą”, Don Quixote od razu protestuje: „Nie jest to bez sensu! Wszakże to zło, co nas napadło!”. Walka ze „złem” pasuje do roli Fikserki sprawiedliwości, w którą się wciela. Ishmael ucisza ją jednak, zanim zdąży powiedzieć więcej ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
-}}
-
-## Ojczyzna Zielonej Panny
-
-{{opracowanie
-Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], Don Quixote wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do czwórki, która „w tym miesiącu sprząta autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
-}}
-
-## Pytanie mam!
-
-{{opracowanie
-Don Quixote zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie [[vergilius|Vergilius]] ogłasza drugą zasadę autobusu. Napastników z Zaułków nazywa „niechybnymi złoczyńcami” i oburza się na „tchórzliwą napaść”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]).
+Walka jest dla niej powołaniem, nie pracą: „I bez zatrudnienia bym to uczyniła!”. O tym, co autobus robi z pokonanymi, nie mówi ani słowa. Jej obraz Fikserów jako szlachetnych bohaterów po raz pierwszy zderza się z Fikserką z krwi i kości w [[pierwszy-loch|Pierwszym lochu]].
 }}
 
 ## Akta Grzesznika
@@ -52,11 +40,63 @@ Don Quixote zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Có
 }}
 
 {{opracowanie
-Według akt to Grzesznica z największym zapałem, zagorzała fanka i kolekcjonerka wszystkiego, co związane z [[fikserzy|Fikserami]] — stąd pamiątki po nich, którymi się obwiesza. Akta kpią z jej roli „Fiksera sprawiedliwości” i pytają w nawiasie, czy coś takiego „w ogóle kiedykolwiek istniało”. Zalecają jej przytakiwać.
+Według akt to Grzesznica z największym zapałem, zagorzała fanka i kolekcjonerka wszystkiego, co związane z Fikserami — stąd pamiątki po nich, którymi się obwiesza. Akta kpią z jej roli „Fiksera sprawiedliwości” i pytają w nawiasie, czy coś takiego „w ogóle kiedykolwiek istniało”. Zalecają jej przytakiwać.
 }}
 
-## Imię
+## Podróż
+
+### Prolog
+
+{{opracowanie
+Nie było jej wśród siedmiorga, które w lesie stanęło do walki. Poznajemy ją w autobusie, gdzie na swoją kolej czeka z wyraźną niecierpliwością („Nareszcie kolej na mnie!”). Akta wymieniają ją jako Grzesznicę nr 3. Chętnie objaśniłaby Dantemu całe Miasto, ale [[vergilius|Vergilius]] przerywa jej w pół zdania: „O ile pamiętam, mówiłem o krótkim powitaniu” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+{{opracowanie
+Gdy [[ishmael|Ishmael]] nazywa walki „bezsensowną przemocą”, Don Quixote protestuje: „Nie jest to bez sensu! Wszakże to zło, co nas napadło!”. Ishmael ucisza ją, zanim zdąży powiedzieć więcej ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do czwórki, która „w tym miesiącu sprząta autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+}}
+
+{{opracowanie
+Zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie Vergilius ogłasza drugą zasadę autobusu. Napastników z Zaułków nazywa „niechybnymi złoczyńcami” i oburza się na „tchórzliwą napaść”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]). Na pytanie Dantego, czy kogoś zatrudniono pod przymusem, odpowiada: „I bez zatrudnienia bym to uczyniła!” i pierwsza dostrzega, że „znów nadciąga zgraja niegodziwców” ([[to-byl-moj-wybor|To był mój wybór]]).
+}}
+
+{{opracowanie
+W [[yuri|Yuri]] od razu rozpoznaje Fikserkę: „Zda mi się, żeś ty Fikserką!”, i dodaje, że od Fikserów „bije woń szlachetnych bohaterów”. Ishmael odpowiada: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Don Quixote nie odpowiada ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce”, Don Quixote od razu przyznaje jej rację: „Racja! Wszyscy winniśmy podążać tam, dokąd wiedzie serce!”. Mapa [[yuri|Yuri]] jej nie obchodzi ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+}}
+
+{{opracowanie
+[[rodion|Rodion]] woła na nią „Smarkulo~” i radzi jej „dopchać się” do trójki nad mapą, przy której jedna głowa „nie bardzo sięgała do pozostałych”. Don Quixote wygraża jej pięścią: „Cóż za zuchwalstwo! Jam nie dziecię! A już zgoła nie smarkula!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i marzy o „zadatkach na wielką Fikserkę”. Rodion, która nazywa ją „smarkulą”, jest w nich „Panną Rodią” od „wybornej gospody”.
+}}
+
+## Relacje
+
+{{opracowanie
+**[[ishmael|Ishmael]].** Jej naturalna przeciwniczka: Don Quixote widzi w walce sprawiedliwość i bohaterów, Ishmael — bezsensowną przemoc i „marną pensyjkę”. Dwa razy ucisza ją w pół słowa.
+}}
+
+{{opracowanie
+**[[vergilius|Vergilius]].** Przerywa jej powitanie, karze ją sprzątaniem, ale też odpowiada na jej pytanie o drugą zasadę.
+}}
+
+{{opracowanie
+**[[ryoshu|Ryōshū]].** Jedyna, na którą Don Quixote rzuciła się z wyrokiem w imię sprawiedliwości — i za to sama została ukarana.
+}}
+
+## Pierwowzór
 
 {{model
-Don Quixote to oryginalne (dawne hiszpańskie) zapisanie imienia Don Kichota, bohatera powieści Miguela de Cervantesa (1605–1615) — szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
+Don Quixote to oryginalne (dawne hiszpańskie) zapisanie imienia [[don-kichot|Don Kichota]], bohatera powieści Miguela de Cervantesa (1605–1615) — szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
 }}

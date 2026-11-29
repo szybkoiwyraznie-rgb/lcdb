@@ -3,8 +3,9 @@ typ: pojecie
 slug: aspekt
 tytul: Aspekt
 rodzaj: inne
-postacie: [dante, faust]
+postacie: [dante, faust, vergilius]
 watki: [utracona-pamiec-dantego, skarb-u-kresu-piekla]
+miejsca: [filie-l-corp]
 tagi: [pamiec]
 utworzono: 2026-11-27
 ---
@@ -26,4 +27,23 @@ Obietnica [[faust|Faust]], która przekonuje [[dante|Dantego]] do wyprawy przez 
 
 {{model pewnosc=60 pytanie="Czy zatarte słowo, które Dante „ryje” w lesie, to właśnie Aspekt?"
 W lesie Dante grozi napastnikom słowami „w chwili, gdy ryję ***” i „Gdy tylko wyryję ***” — przedmiot zdania jest zatarty ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Ten sam rzadki czasownik i reakcja pamięci na słowo „Aspekt” każą przypuszczać, że chodzi o to samo. Opowieść tego nie potwierdza.
+}}
+
+## Złote Gałęzie
+
+{{dostawa
+:::zapis
+**Vergilius:** Dante, pamięta pan, co zaproponowałem kilka dni temu? Mówiłem, że pozwolę panu wyryć Aspekt.
+**Vergilius:** Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego.
+Wciąż, gdy słyszę słowo “Aspekt”, zaczyna mnie łupać w głowie.
+Co, u licha, zamierzało zrobić tamto “ja”?
+:::
+}}
+
+{{opracowanie
+W Etapie 1-5 Aspekt dostaje warunek. [[vergilius|Vergilius]] przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić go „wyryć”. Jeśli Dante zbierze „esencję technologii L Corp.”, czyli [[zlote-galezie|Złote Gałęzie]], „nie będzie to już nic trudnego” ([[pierwszy-loch|Pierwszy loch]]). Wyrycie Aspektu jest więc możliwe i bez nich, ale trudne. Gałęzie mają je ułatwić. Słowo znów boli Dantego: „zaczyna mnie łupać w głowie”. Dante pyta, co zamierzało zrobić „tamto ‘ja’”, czyli on sam sprzed utraty pamięci ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Opowieść wciąż nie mówi, czym Aspekt jest.
+}}
+
+{{model pewnosc=70 pytanie="Czy propozycja, o której Vergilius mówi „kilka dni temu”, to obietnica Faust z pierwszego dnia w autobusie?"
+W autobusie, zaraz po prezentacji Grzeszników, Aspekt obiecała Dantemu [[faust|Faust]]: „będzie pan mógł wyryć Aspekt. Ręczę za to” ([[zakres-obowiazkow|Zakres obowiązków]]). Vergilius był przy tym, a teraz mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Najprościej przyjąć, że to ta sama obietnica, złożona w imieniu firmy, a Vergilius przypisuje ją sobie jako przewodnik. Mógł też jednak złożyć Dantemu osobną propozycję, której opowieść nie pokazała. Jeśli to ta sama rozmowa, od pierwszego dnia w autobusie minęło już „kilka dni”.
 }}

@@ -13,13 +13,14 @@ import {
 import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
 
 /**
- * Dziesięć fabułocentrycznych typów stron świata Limbus Company (ADR 0004).
+ * Fabułocentryczne typy stron świata Limbus Company (ADR 0004): dziesięć pierwotnych
+ * i `tozsamosc` — osobna strona każdej Tożsamości Grzesznika (ADR 0023).
  * Katalog `content/<dział>` musi zgadzać się z typem (ADR 0003).
  */
 export const TYPY_STRON = [
   'rozdzial', 'epizod', 'scena', 'watek',
   'postac', 'frakcja', 'dzielnica', 'miejsce',
-  'kontekst', 'pojecie',
+  'kontekst', 'pojecie', 'tozsamosc',
 ];
 
 /** Rodzaj rozdziału w strukturze opowieści Limbus Company. */
@@ -88,7 +89,7 @@ export const POLA_DOZWOLONE = {
     'frakcje', 'konteksty', 'pojecia',
   ],
   postac: [
-    ...WSPOLNE, 'rola', 'numer_grzesznika', 'przydzial', 'pseudonim', 'pierwsze_wystapienie',
+    ...WSPOLNE, 'rola', 'numer_grzesznika', 'przydzial', 'pseudonim', 'pierwsze_wystapienie', 'pierwowzor',
     'frakcja', 'dzielnica', 'frakcje', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
   ],
   frakcja: [
@@ -108,6 +109,9 @@ export const POLA_DOZWOLONE = {
   pojecie: [
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
+  tozsamosc: [
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'watki', 'konteksty', 'pojecia',
+  ],
 };
 
 /** Pola-relacje: nazwa → typ celu i kształt wartości (ADR 0010). */
@@ -119,6 +123,7 @@ export const POLA_RELACJI = {
   frakcja: { typ: 'frakcja', wiele: false },
   siedziba: { typ: 'miejsce', wiele: false },
   pierwsze_wystapienie: { typ: 'scena', wiele: false },
+  grzesznik: { typ: 'postac', wiele: false },
   rozdzialy: { typ: 'rozdzial', wiele: true },
   epizody: { typ: 'epizod', wiele: true },
   sceny: { typ: 'scena', wiele: true },
@@ -143,7 +148,78 @@ export const SEKCJE_WYMAGANE = {
   miejsce: ['Opis'],
   kontekst: ['Opis'],
   pojecie: ['Opis'],
+  tozsamosc: ['Opis', 'Słowa'],
 };
+
+/**
+ * Szkielet strony Grzesznika (ADR 0023): tylko te sekcje `##`, tylko w tej kolejności.
+ * Tożsamości i lista scen dokłada silnik. `Podróż` dzieli się na `### <oznaczenie rozdziału>`
+ * („Prolog”, „Canto I”…), a dosłowne cytaty `{{dostawa}}` stoją tylko w aktach.
+ */
+export const SEKCJE_GRZESZNIKA = ['Portret', 'Akta Grzesznika', 'Podróż', 'Relacje', 'Pierwowzór'];
+export const SEKCJE_GRZESZNIKA_WYMAGANE = ['Portret', 'Podróż'];
+
+/** Czy strona to karta Grzesznika (postać z rolą `grzesznik`). */
+export function czyGrzesznik(strona) {
+  return strona?.typ === 'postac' && strona.rola === 'grzesznik';
+}
+
+/** Ciało strony pocięte na sekcje `##`: `[{ tytul, tresc }]` (poza blokami `:::`). */
+export function podzielNaSekcje(body) {
+  const wynik = [];
+  let biezaca = null;
+  let wZapisie = false;
+  for (const linia of String(body ?? '').split('\n')) {
+    const t = linia.trim();
+    if (/^:::/.test(t)) wZapisie = !wZapisie;
+    const m = !wZapisie && linia.match(/^##\s+(.+?)\s*$/);
+    if (m) { biezaca = { tytul: m[1], tresc: '' }; wynik.push(biezaca); continue; }
+    if (biezaca) biezaca.tresc += `${linia}\n`;
+  }
+  return wynik;
+}
+
+/** Brama szkieletu strony Grzesznika (ADR 0023). */
+export function sprawdzSzkieletGrzesznika(strona, ctx = {}) {
+  if (!czyGrzesznik(strona)) return [];
+  const gdzie = strona.slug;
+  const problemy = [];
+  const sekcje = podzielNaSekcje(strona.body);
+  let ostatni = -1;
+  for (const { tytul } of sekcje) {
+    const i = SEKCJE_GRZESZNIKA.indexOf(tytul);
+    if (i < 0) {
+      problemy.push(`${gdzie}: sekcja "## ${tytul}" spoza szkieletu strony Grzesznika (${SEKCJE_GRZESZNIKA.join(', ')}) — ADR 0023`);
+    } else if (i <= ostatni) {
+      problemy.push(`${gdzie}: sekcja "## ${tytul}" nie na swoim miejscu — kolejność: ${SEKCJE_GRZESZNIKA.join(', ')} (ADR 0023)`);
+    } else {
+      ostatni = i;
+    }
+  }
+  for (const s of SEKCJE_GRZESZNIKA_WYMAGANE) {
+    if (!sekcje.some((x) => x.tytul === s)) problemy.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}" strony Grzesznika (ADR 0023)`);
+  }
+  for (const { tytul, tresc } of sekcje) {
+    if (tytul !== 'Akta Grzesznika' && /^\{\{dostawa\b/m.test(tresc)) {
+      problemy.push(`${gdzie}: blok {{dostawa}} w sekcji "## ${tytul}" — na stronie Grzesznika dosłowne cytaty stoją tylko w aktach, a słowa ze scen cytujemy w tekście (ADR 0023)`);
+    }
+  }
+  const podroz = sekcje.find((x) => x.tytul === 'Podróż');
+  if (podroz && ctx.bySlug) {
+    const rozdzialy = [...ctx.bySlug.values()].filter((s) => s.typ === 'rozdzial').sort((a, b) => (a.numer ?? 0) - (b.numer ?? 0));
+    const oznaczenia = rozdzialy.map((r) => r.oznaczenie ?? r.tytul);
+    let poprzedni = -1;
+    const podsekcje = [...podroz.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]);
+    if (podsekcje.length === 0) problemy.push(`${gdzie}: "## Podróż" wymaga podsekcji "### <oznaczenie rozdziału>" (np. "### Prolog") — ADR 0023`);
+    for (const nazwa of podsekcje) {
+      const i = oznaczenia.indexOf(nazwa);
+      if (i < 0) problemy.push(`${gdzie}: podsekcja "### ${nazwa}" w "## Podróż" nie jest oznaczeniem żadnego rozdziału (${oznaczenia.join(', ')}) — ADR 0023`);
+      else if (i <= poprzedni) problemy.push(`${gdzie}: podsekcja "### ${nazwa}" w "## Podróż" poza kolejnością rozdziałów (ADR 0023)`);
+      else poprzedni = i;
+    }
+  }
+  return problemy;
+}
 
 /** Pola wpisu historii interpretacji (ADR 0007). */
 export const POLA_INTERPRETACJI = [
@@ -325,7 +401,9 @@ export function walidujStrone(strona, ctx) {
   }
 
   const sekcje = wytnijSekcje(strona.body ?? '');
-  for (const s of SEKCJE_WYMAGANE[strona.typ] ?? []) {
+  const wymagane = czyGrzesznik(strona) ? [] : (SEKCJE_WYMAGANE[strona.typ] ?? []);
+  p.push(...sprawdzSzkieletGrzesznika(strona, ctx));
+  for (const s of wymagane) {
     if (!sekcje.includes(s)) p.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}"`);
   }
 
@@ -437,6 +515,20 @@ export function walidujStrone(strona, ctx) {
       }
       break;
     }
+    case 'tozsamosc': {
+      if (typeof strona.grzesznik !== 'string' || strona.grzesznik === '') {
+        p.push(`${gdzie}: Tożsamość wymaga pola "grzesznik" (ADR 0023)`);
+      } else if (ctx.bySlug?.get(strona.grzesznik) && !czyGrzesznik(ctx.bySlug.get(strona.grzesznik))) {
+        p.push(`${gdzie}: "grzesznik" → "${strona.grzesznik}" nie jest postacią z rolą grzesznik (ADR 0023)`);
+      }
+      if (!Number.isInteger(strona.kolejnosc) || strona.kolejnosc < 1) {
+        p.push(`${gdzie}: Tożsamość wymaga całkowitego "kolejnosc" ≥ 1 (kolejność na stronie Grzesznika, 1 = pierwsza) — ADR 0023`);
+      }
+      if (typeof strona.zapis !== 'string' || !TOZSAMOSC_RE.test(strona.zapis)) {
+        p.push(`${gdzie}: Tożsamość wymaga pola "zapis" ze ścieżką do archiwum …-tozsamosc.md (ADR 0022, 0023)`);
+      }
+      break;
+    }
     default:
       break;
   }
@@ -536,7 +628,8 @@ export function czyArchiwumPiosenki(sciezka) {
 export const PRZECIWNICY_RE = /-przeciwnicy\.md$/;
 const ETAP_PRZECIWNIKOW_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·\s+(.+?)\s*$/;
 const PRZECIWNIK_RE = /^####\s+(.+?)\s*$/;
-const UMIEJETNOSC_RE = /^#####\s+Umiejętność:\s+(.+?)\s*$/;
+// Krotność ciosu w nawiasie („Obuch (×3)”, LC_1_5) to liczba, nie część nazwy.
+const UMIEJETNOSC_RE = /^#####\s+Umiejętność:\s+(.+?)(?:\s+\(×\d+\))?\s*$/;
 
 export function czyArchiwumPrzeciwnikow(sciezka) {
   return PRZECIWNICY_RE.test(String(sciezka ?? ''));
@@ -613,9 +706,58 @@ export function czyArchiwumNotatek(sciezka) {
 }
 
 /**
+ * Archiwum Tożsamości (ADR 0022): katalog Tożsamości Grzesznika (`## Katalog Identity`). Rozpoznawane po
+ * nazwie `…-tozsamosc.md`. Nie jest podstawą sceny. To w większości rachunki walki, których kronika nie
+ * bierze (ADR 0013 p. 3). Na karty trafiają tylko: dosłownie opis Tożsamości (`> …`) i kwestie Grzesznika
+ * (`- **Sytuacja:** słowa`), a jako nazwy — imię Tożsamości i nazwy jej umiejętności, obrony i zdolności.
+ */
+export const TOZSAMOSC_RE = /-tozsamosc\.md$/;
+const TOZSAMOSC_NAGLOWEK_RE = /^###\s+(?:\d+\s+)?(.+?)\s+—\s+(.+?)\s*$/;
+const TOZSAMOSC_NAZWA_RE = /^####\s+(?:Umiejętność\s+\d+(?:\s+\([^)]*\))?|Obrona|Pasywka\s+\p{L}+):\s+(.+?)\s*$/u;
+const TOZSAMOSC_KWESTIA_RE = /^-\s+\*\*[^*]+:\*\*\s+\S/;
+
+export function czyArchiwumTozsamosci(sciezka) {
+  return TOZSAMOSC_RE.test(String(sciezka ?? ''));
+}
+
+/** Rozbiór archiwum Tożsamości: `[{ nazwa, grzesznik, nazwy: [umiejętności…] }]`, bez liczb. */
+export function rozbierzTozsamosci(tekst) {
+  const tozsamosci = [];
+  let biezaca = null;
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    const t = wiersz.match(TOZSAMOSC_NAGLOWEK_RE);
+    if (t) { biezaca = { nazwa: t[1], grzesznik: t[2], nazwy: [] }; tozsamosci.push(biezaca); continue; }
+    const n = wiersz.match(TOZSAMOSC_NAZWA_RE);
+    if (n && biezaca && !biezaca.nazwy.includes(n[1])) biezaca.nazwy.push(n[1]);
+  }
+  return tozsamosci;
+}
+
+/** Nazwy z archiwum Tożsamości (imiona Tożsamości i nazwy umiejętności) bez wzmianki na żadnej karcie. */
+export function brakujaceNazwyTozsamosci(tekst, tresciKart = []) {
+  const tresci = [...tresciKart].map(normalizujTekst);
+  const nazwy = [...new Set(rozbierzTozsamosci(tekst).flatMap((t) => [t.nazwa, ...t.nazwy]))];
+  return nazwy.filter((n) => !tresci.some((k) => k.includes(normalizujTekst(n))));
+}
+
+/**
+ * Wiersze archiwum Tożsamości, które muszą trafić dosłownie na kartę: opis `> …` oraz same słowa
+ * kwestii — bez etykiety sytuacji (`- **Wybór do składu:** `), bo etykiety to język ekranu gry (ADR 0012).
+ */
+export function wierszeTozsamosciDoKart(tekst) {
+  const wynik = [];
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    if (/^>\s*\S/.test(wiersz)) wynik.push(wiersz);
+    else if (TOZSAMOSC_KWESTIA_RE.test(wiersz)) wynik.push(wiersz.replace(/^-\s+\*\*[^*]+:\*\*\s+/, ''));
+  }
+  return wynik.join('\n');
+}
+
+/**
  * Rodzaj archiwum w `rozgrywka/zapisy/`: `fabula` (sceny), `akta` (karty encji, ADR 0017),
  * `piosenka` (karty encji, ADR 0018), `notatki` (karty encji, ADR 0021),
- * `przeciwnicy` (nazwy na kartach, ADR 0019) albo `wskazowki` (ADR 0016).
+ * `przeciwnicy` (nazwy na kartach, ADR 0019), `tozsamosc` (kwestie i nazwy na kartach, ADR 0022)
+ * albo `wskazowki` (ADR 0016).
  */
 export function rodzajArchiwum(sciezka) {
   if (czyArchiwumWskazowek(sciezka)) return 'wskazowki';
@@ -623,6 +765,7 @@ export function rodzajArchiwum(sciezka) {
   if (czyArchiwumPiosenki(sciezka)) return 'piosenka';
   if (czyArchiwumPrzeciwnikow(sciezka)) return 'przeciwnicy';
   if (czyArchiwumNotatek(sciezka)) return 'notatki';
+  if (czyArchiwumTozsamosci(sciezka)) return 'tozsamosc';
   return 'fabula';
 }
 
@@ -631,9 +774,25 @@ export function rodzajArchiwum(sciezka) {
  * Dla piosenki pomija wiersz metadanych źródła (`METADANE_PIOSENKI_RE`).
  */
 export function niepokryteWierszeKart(sciezka, tekst, blokiKart = []) {
+  if (czyArchiwumTozsamosci(sciezka)) return niepokryteWierszeZapisu(wierszeTozsamosciDoKart(tekst), blokiKart);
   const brak = niepokryteWierszeZapisu(tekst, blokiKart);
   if (!czyArchiwumPiosenki(sciezka)) return brak;
   return brak.filter((w) => !METADANE_PIOSENKI_RE.test(w));
+}
+
+/**
+ * Teksty, względem których sprawdza się cytaty na kartach encji: każde archiwum dosłownie, a dla archiwum
+ * Tożsamości także jego wiersze do kart (opis i same słowa kwestii, ADR 0022). Dzięki temu kolejne kwestie
+ * mogą stać w jednym bloku `:::zapis`, jedna pod drugą, w kolejności archiwum, bez etykiet sytuacji.
+ * `zapisy` to mapa `ścieżka → tekst`.
+ */
+export function tekstyCytatow(zapisy) {
+  const wynik = [];
+  for (const [sciezka, tekst] of zapisy) {
+    wynik.push(tekst);
+    if (czyArchiwumTozsamosci(sciezka)) wynik.push(wierszeTozsamosciDoKart(tekst));
+  }
+  return wynik;
 }
 
 /**
@@ -668,6 +827,9 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   }
   if (czyArchiwumNotatek(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum notatek "${strona.zapis}" — Notatki Dantego trafiają na karty encji (ADR 0021)`];
+  }
+  if (czyArchiwumTozsamosci(strona.zapis)) {
+    return [`${gdzie}: scena nie może opierać się na archiwum Tożsamości "${strona.zapis}" — opis, kwestie i nazwy trafiają na karty encji (ADR 0022)`];
   }
   if (czyArchiwumPrzeciwnikow(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum przeciwników "${strona.zapis}" — z zestawienia bierzemy tylko nazwy na karty (ADR 0019)`];
@@ -831,9 +993,10 @@ export function odsylaczeStrony(strona) {
 export function policzStatystyki(strony) {
   const s = {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, powiazania: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, grzesznik: 0, powiazania: 0,
   };
   for (const p of strony) {
+    if (czyGrzesznik(p)) s.grzesznik += 1;
     if (Object.prototype.hasOwnProperty.call(s, p.typ)) s[p.typ] += 1;
     s.powiazania += odsylaczeStrony(p).length;
   }

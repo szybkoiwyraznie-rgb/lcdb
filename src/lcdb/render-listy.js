@@ -5,6 +5,7 @@
 import { escapeHtml, badgePewnosci, PROGI_PEWNOSCI } from './markdown.js';
 import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
 import { dajDane, stronyTypu, wszystkieHipotezy, progiHipotez } from './data.js';
+import { czyGrzesznik } from './registry.js';
 import {
   naglowekStrony, okruszki, stanPusty, nazwaTypu, nazwaRodzaju, odmiana, NAZWY_TYPU, chipTypu,
 } from './render.js';
@@ -14,12 +15,13 @@ const OPISY_LIST = {
   epizod: 'Zamknięte etapy i przystanki kolejnych rozdziałów.',
   scena: 'Wszystkie opowiedziane dotąd sceny w porządku wydarzeń.',
   watek: 'Pytania, obietnice i tajemnice biegnące przez opowieść.',
-  postac: 'Grzesznicy, przewodnicy, Fixerzy i mieszkańcy Miasta.',
-  frakcja: 'Skrzydła Miasta, stowarzyszenia Fixerów, biura, warsztaty i syndykaty.',
+  postac: 'Przewodnicy, Fikserzy i mieszkańcy Miasta. Dwunastka Grzeszników ma <a href="#/grzesznicy">własny dział</a>.',
+  frakcja: 'Skrzydła Miasta, stowarzyszenia Fikserów, biura, warsztaty i syndykaty.',
   dzielnica: 'Dzielnice Miasta, Gniazda, Zaułki, Obrzeża i Ruiny.',
   miejsce: 'Konkretne miejsca odwiedzone lub wspomniane po drodze.',
   kontekst: 'Literackie, mitologiczne i filozoficzne echa słyszalne w historii.',
   pojecie: 'Zjawiska, anomalie, osobliwości i pojęcia świata przedstawionego.',
+  tozsamosc: 'Tożsamości, które przybierają Grzesznicy — każda na osobnej stronie, przy swoim Grzeszniku.',
 };
 
 const POLA_FILTRU = {
@@ -85,6 +87,7 @@ function podtytulKarty(strona) {
   const dane = dajDane();
   const czesci = [];
   if (strona.numer_grzesznika !== undefined) czesci.push(`Grzesznik nr ${strona.numer_grzesznika}`);
+  if (strona.typ === 'tozsamosc' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
   if (strona.rola) czesci.push(nazwaRodzaju(strona.rola));
   if (strona.rodzaj) czesci.push(nazwaRodzaju(strona.rodzaj));
   if (strona.rodzaj_watku) czesci.push(nazwaRodzaju(strona.rodzaj_watku));
@@ -101,7 +104,8 @@ function podtytulKarty(strona) {
 }
 
 export function renderLista(typ, zapytanie = {}) {
-  const wszystkie = sortujListe(typ, stronyTypu(typ));
+  // Grzesznicy mają własny dział (ADR 0023) — lista postaci pokazuje pozostałych.
+  const wszystkie = sortujListe(typ, stronyTypu(typ).filter((s) => !czyGrzesznik(s)));
   const przefiltrowane = wszystkie.filter((s) => {
     for (const [k, v] of Object.entries(zapytanie)) {
       if (!v) continue;

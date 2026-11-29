@@ -48,6 +48,12 @@ export const ZAKAZANE_WZORCE = [
   { re: /\bniski(?:e|ego|m) morale\b/i, powod: 'zakaz efektów walki' },
   { re: /\bfal(?:a|i|ę|ą)\s+\d/i, powod: 'zakaz mówienia o falach przeciwników' },
   { re: /\bodpornoś(?:ć|ci)\s*[×x]/i, powod: 'zakaz mnożników obrażeń' },
+  // Katalog Tożsamości (ADR 0022): z katalogu bierzemy opis, kwestie i nazwy — nigdy jego rachunków.
+  { re: /\bpasywk\w*/i, powod: 'zakaz żargonu zdolności stałych z katalogu Tożsamości' },
+  { re: /\brezonans\w*/i, powod: 'zakaz rachunków grzechów z katalogu Tożsamości' },
+  { re: /\bulepszeni(?:e|a|u|em)\b/i, powod: 'zakaz poziomów ulepszeń z katalogu Tożsamości' },
+  { re: /\brzadkoś(?:ć|ci)\b/i, powod: 'zakaz rzadkości z katalogu Tożsamości' },
+  { re: /\bLicznik(?:a|iem)? Zatonięcia\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
 ];
 
 export function wytnijTekstWidoczny(html) {
@@ -84,7 +90,7 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
   globalThis.LCDB_DATA = dane;
 
   const trasy = [
-    '#/', '#/chronologia', '#/rozdzialy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
+    '#/', '#/chronologia', '#/rozdzialy', '#/grzesznicy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
     ...TYPY_STRON.map((t) => hrefListy(t)),
     ...Object.values(dane.strony).map((s) => hrefDlaSlug(s.slug, s.typ)),
   ];

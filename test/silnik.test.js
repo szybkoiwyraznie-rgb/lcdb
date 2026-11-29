@@ -32,7 +32,7 @@ test('slugify sprowadza polskie znaki do ASCII i pilnuje wzorca SLUG_RE', () => 
   }
 });
 
-test('parseWikilinks oraz hrefDlaSlug obsługują wszystkie 10 typów stron lcdb', () => {
+test('parseWikilinks oraz hrefDlaSlug obsługują typy stron lcdb (także Tożsamości — ADR 0023)', () => {
   assert.deepEqual(
     parseWikilinks('Tekst [[dante]] i [[mefistofeles|autobus]]').map(({ slug, etykieta }) => ({ slug, etykieta })),
     [{ slug: 'dante', etykieta: null }, { slug: 'mefistofeles', etykieta: 'autobus' }],
@@ -41,6 +41,8 @@ test('parseWikilinks oraz hrefDlaSlug obsługują wszystkie 10 typów stron lcdb
   assert.equal(hrefDlaSlug('dystrykt-4', 'dzielnica'), '#/dzielnica/dystrykt-4');
   assert.equal(hrefListy('frakcja'), '#/frakcje');
   assert.equal(hrefListy('dzielnica'), '#/dzielnice');
+  assert.equal(hrefDlaSlug('lcb-grzesznik-yi-sang', 'tozsamosc'), '#/tozsamosc/lcb-grzesznik-yi-sang');
+  assert.equal(hrefListy('tozsamosc'), '#/tozsamosci');
 });
 
 test('czas.js sprawdza kalendarzowo daty RRRR-MM-DD i RRRR-MM-DD GG:MM', () => {
@@ -309,7 +311,7 @@ test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigd
   const tekst = [
     '# Prolog — deploymenty misji', '', '### Etap 0-2 · Prezentacja', '', '- **Fala 1:** Chuligan A ×1 (poz. 1)', '',
     '#### Chuligan A', '', '| HP | 48 |', '', '##### Umiejętność: Rąbanka', '', '| 1 | Pycha | Cięcie |', '',
-    '### Etap 0-3 · W drogę', '', '#### Chuligan A', '', '##### Umiejętność: Obuch', '', '#### Chuligan B', '', '##### Umiejętność: Rąbanka',
+    '### Etap 0-3 · W drogę', '', '#### Chuligan A', '', '##### Umiejętność: Obuch (×3)', '', '#### Chuligan B', '', '##### Umiejętność: Rąbanka',
   ].join('\n');
   const etapy = rozbierzPrzeciwnikow(tekst);
   assert.deepEqual(etapy.map((e) => [e.numer, e.tytul, e.przeciwnicy.map((p) => p.nazwa)]), [
@@ -414,4 +416,102 @@ test('znacznik „--- TUTORIAL ---” jest granicą bloku, a blok za nim to wska
   // Zwykła linia z kresek i frontmatter nie dzielą bloku.
   assert.equal(rozdzielDostawe('**A:** raz\n---\n-------\n**B:** dwa\n').length, 1);
   assert.equal(rozpoznajRodzajSekcji('--- Teksty z misji ---\nKliknij.'), 'wskazowki');
+});
+
+test('powtórzony nagłówek etapu otwiera nowy blok, a wskazówki bez nagłówka rozpoznaje się po poleceniach (ADR 0020, LC_1_3)', () => {
+  const etap = '### Etap 1-3 · Pokład autobusu';
+  const dostawa = [
+    etap, '', '*Miejsce: Gdzieś w Zaułkach Dystryktu 4*', '', '> Napadli na nas zbiry.', '', '*— Przed walką —*', '',
+    '**Sinclair:** Wszyscy tutaj… chyba postradali zmysły.', '',
+    etap, '', '- **Fala 1:** Ostry Chuligan ×1 (poz. 1)', '', '##### Umiejętność: Skolcone Pchnięcie', '',
+    etap, '', '*Miejsce: Gdzieś w Zaułkach Dystryktu 4*', '', 'Najpierw dotknij portretu Meursaulta, aby wygenerować umiejętność „Gardy”.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do, s.etapy]), [
+    ['fabula', 1, 9, ['1-3']],
+    ['przeciwnicy', 11, 15, ['1-3']],
+    ['wskazowki', 17, 21, ['1-3']],
+  ]);
+  // Różne etapy w jednym bloku (jak zestawienie 0-2–0-4) nie dzielą go.
+  assert.equal(rozdzielDostawe('### Etap 0-2 · A\n##### Umiejętność: X\n### Etap 0-3 · B\n##### Umiejętność: Y\n').length, 1);
+  // Objaśnienie interfejsu bez poleceń (LC_1_4) to też wskazówki.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 1-4 · Enkefalina\n\nW prawym górnym rogu ekranu walki znajduje się przycisk regulujący ilość wyświetlanych informacji.'), 'wskazowki');
+  // Narracja `> …` z poleceniem w treści to nie wskazówki.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 9-9 · X\n\n> Kliknij, powiedział ktoś w ciemności.'), 'nieznany');
+});
+
+test('Katalog Tożsamości (ADR 0022): osobna sekcja dostawy, opis i kwestie na karty, nazwy na karty, liczby nigdy', async () => {
+  const reg = await import('../src/lcdb/registry.js');
+  const dostawa = [
+    '### Etap 1-5 · Yuri', '', '*— Przed walką —*', '', '**Faust:** Wyruszamy.', '', '---', '',
+    '### Etap 1-5 · Yuri', '', '#### Chuligan A', '', '##### Umiejętność: Obuch', '', '| 1 | Pycha | Obuch |', '', '---', '',
+    '## Katalog Identity', '', '| Rzadkość | Identity |', '| 0 | LCB Grzesznik |', '',
+    '### 0 LCB Grzesznik — Yi Sang', '', '> Pierwsza Tożsamość Yi Sanga', '', '| HP | 72 |', '',
+    '#### Umiejętność 1 (×3): Odbicie', '', '| 1 | Posępność | Cięcie | 2 |', '',
+    '#### Obrona: Garda', '', '#### Pasywka bojowa: Przekaz Informacji', '', 'Nakłada 1 Wzrostu Obrażeń', '',
+    '#### Kwestie', '', '- **Pozyskanie Tożsamości:** Nazywam się Yi Sang.', '- **Wybór do składu:** Proszę prowadzić.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
+  // Separator `---` na brzegu sekcji nie wchodzi do archiwum.
+  assert.ok(!/---\s*$/.test(sekcje[0].tekst) && !/---\s*$/.test(sekcje[1].tekst));
+  assert.ok(sekcje[2].tekst.startsWith('## Katalog Identity'));
+  const nazwa = proponowanaNazwaArchiwum(sekcje[2], { data: '2026-11-28', numer: 24, rozdzial: 'canto-i-nieprzynalezny' });
+  assert.equal(nazwa, '2026-11-28-024-lcb-grzesznik-yi-sang-tozsamosc.md');
+  assert.equal(rodzajPoNazwie(nazwa), 'tozsamosc');
+  // Inny katalog (np. E.G.O) to nowy rodzaj — nie zgadujemy.
+  assert.equal(rozpoznajRodzajSekcji('## Katalog E.G.O\n\n### Coś'), 'nieznany');
+  // LC_1_6: tytuł `# … Identity` nad katalogiem należy do katalogu, a nie tworzy sekcji `nieznany`.
+  const zTytulem = rozdzielDostawe(`${dostawa.split('## Katalog Identity')[0]}# Limbus Company — Faust: Identity\r\n\r\n## Katalog Identity${dostawa.split('## Katalog Identity')[1]}`);
+  assert.deepEqual(zTytulem.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
+  assert.ok(zTytulem[2].tekst.startsWith('# Limbus Company — Faust: Identity'));
+  // LC_1_7: tytuł `# … : Identity` bez nagłówka `## Katalog Identity` — wciąż katalog Tożsamości.
+  const bezKatalogu = rozdzielDostawe(`${dostawa.split('## Katalog Identity')[0]}# Limbus Company — Yi Sang: Identity${dostawa.split('## Katalog Identity')[1]}`);
+  assert.deepEqual(bezKatalogu.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'tozsamosc']);
+  assert.deepEqual(reg.rozbierzTozsamosci(bezKatalogu[2].tekst).map((t) => t.grzesznik), ['Yi Sang']);
+
+  const tekst = sekcje[2].tekst;
+  assert.deepEqual(reg.rozbierzTozsamosci(tekst), [{ nazwa: 'LCB Grzesznik', grzesznik: 'Yi Sang', nazwy: ['Odbicie', 'Garda', 'Przekaz Informacji'] }]);
+  assert.deepEqual(reg.brakujaceNazwyTozsamosci(tekst, ['Tożsamość „LCB Grzesznik”, „Odbicie”, „Garda”']), ['Przekaz Informacji']);
+  // Na karty trafia opis i same słowa kwestii — bez etykiet sytuacji i bez liczb.
+  const sciezka = `rozgrywka/zapisy/${nazwa}`;
+  assert.deepEqual(reg.niepokryteWierszeKart(sciezka, tekst, ['> Pierwsza Tożsamość Yi Sanga']), ['Nazywam się Yi Sang.', 'Proszę prowadzić.']);
+  assert.deepEqual(reg.niepokryteWierszeKart(sciezka, tekst, ['> Pierwsza Tożsamość Yi Sanga', 'Nazywam się Yi Sang.', 'Proszę prowadzić.']), []);
+  // Cytat samych słów jest dosłownym fragmentem archiwum.
+  assert.deepEqual(sprawdzWiernoscCytatow({ typ: 'postac', slug: 'yi-sang', body: ':::zapis\nProszę prowadzić.\n:::' }, [tekst]), []);
+  // Kolejne kwestie w jednym bloku (bez etykiet) są wierne dzięki tekstyCytatow.
+  const blok = { typ: 'postac', slug: 'yi-sang', body: ':::zapis\nNazywam się Yi Sang.\nProszę prowadzić.\n:::' };
+  assert.equal(sprawdzWiernoscCytatow(blok, [tekst]).length, 1);
+  assert.deepEqual(sprawdzWiernoscCytatow(blok, reg.tekstyCytatow(new Map([[sciezka, tekst]]))), []);
+  // Archiwum Tożsamości nie jest sceną.
+  const scena = sprawdzWiernoscSceny({ typ: 'scena', slug: 's', zapis: sciezka, body: ':::zapis\nX\n:::' }, 'X');
+  assert.ok(scena.some((x) => /archiwum Tożsamości/.test(x)));
+});
+
+test('szkielet strony Grzesznika (ADR 0023): tylko sekcje szkieletu, w kolejności, Podróż według rozdziałów, dostawa tylko w aktach', async () => {
+  const { sprawdzSzkieletGrzesznika, walidujStrone } = await import('../src/lcdb/registry.js');
+  const bySlug = new Map([
+    ['prolog-x', { typ: 'rozdzial', slug: 'prolog-x', numer: 1, oznaczenie: 'Prolog' }],
+    ['canto-x', { typ: 'rozdzial', slug: 'canto-x', numer: 2, oznaczenie: 'Canto I' }],
+    ['g', { typ: 'postac', slug: 'g', rola: 'grzesznik' }],
+    ['inny', { typ: 'postac', slug: 'inny', rola: 'przewodnik' }],
+  ]);
+  const ok = { typ: 'postac', slug: 'g', rola: 'grzesznik', body: '## Portret\n\n{{opracowanie\nx\n}}\n\n## Akta Grzesznika\n\n{{dostawa\n:::zapis\n> a\n:::\n}}\n\n## Podróż\n\n### Prolog\n\n{{opracowanie\nx\n}}\n\n### Canto I\n\n{{opracowanie\ny\n}}\n\n## Relacje\n\n{{opracowanie\nz\n}}\n' };
+  assert.deepEqual(sprawdzSzkieletGrzesznika(ok, { bySlug }), []);
+
+  const zle = { ...ok, body: '## Podróż\n\n### Canto I\n\n{{dostawa\n:::zapis\nq\n:::\n}}\n\n### Prolog\n\n{{opracowanie\nx\n}}\n\n## Portret\n\n{{opracowanie\nx\n}}\n\n## Po walce\n\n{{opracowanie\nx\n}}\n' };
+  const p = sprawdzSzkieletGrzesznika(zle, { bySlug }).join('\n');
+  assert.match(p, /"## Portret" nie na swoim miejscu/);
+  assert.match(p, /"## Po walce" spoza szkieletu/);
+  assert.match(p, /"### Prolog" w "## Podróż" poza kolejnością/);
+  assert.match(p, /blok \{\{dostawa\}\} w sekcji "## Podróż"/);
+
+  // Pozostałe postacie nie podlegają szkieletowi.
+  assert.deepEqual(sprawdzSzkieletGrzesznika({ typ: 'postac', slug: 'inny', rola: 'przewodnik', body: '## Opis\n' }, { bySlug }), []);
+
+  // Tożsamość musi wskazywać Grzesznika, mieć kolejność i archiwum …-tozsamosc.md.
+  const t = walidujStrone({ typ: 'tozsamosc', slug: 't', tytul: 'T', grzesznik: 'inny', body: '## Opis\n\n## Słowa\n' }, { bySlug }).join('\n');
+  assert.match(t, /nie jest postacią z rolą grzesznik/);
+  assert.match(t, /wymaga całkowitego "kolejnosc"/);
+  assert.match(t, /archiwum …-tozsamosc\.md/);
 });

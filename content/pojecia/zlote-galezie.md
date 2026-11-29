@@ -1,0 +1,31 @@
+---
+typ: pojecie
+slug: zlote-galezie
+tytul: Złote Gałęzie
+rodzaj: przedmiot
+postacie: [faust, vergilius, dante]
+frakcje: [lobotomy-corporation]
+miejsca: [filie-l-corp]
+watki: [skarb-u-kresu-piekla]
+konteksty: [zlota-galaz]
+tagi: [galaz, l-corp]
+utworzono: 2026-11-28
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Faust:** W najgłębszej części filii znajduje się esencja technologii L Corp., która niedawno zaczęła rozkwitać.
+**Vergilius:** Dante, pamięta pan, co zaproponowałem kilka dni temu? Mówiłem, że pozwolę panu wyryć Aspekt.
+**Vergilius:** Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego.
+:::
+}}
+
+{{opracowanie
+Według [[faust|Faust]] w „najgłębszej części” [[filie-l-corp|filii]] leży „esencja technologii L Corp.”, która „niedawno zaczęła rozkwitać”. [[vergilius|Vergilius]] nazywa ją „Złotymi Gałęziami”. Esencję technologii nazywa się tu gałęzią, a o tej gałęzi mówi się, że „rozkwita”, jak o roślinie. Złote Gałęzie trzeba „zebrać”, w liczbie mnogiej. Jeśli Dante to zrobi, wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego” ([[pierwszy-loch|Pierwszy loch]]). Opowieść nie mówi, jak wyglądają ani dlaczego zaczęły rozkwitać dopiero niedawno.
+}}
+
+{{opracowanie
+Złote Gałęzie łączą dwa cele, o których mówiono Dantemu od początku: „gałąź”, którą przewodnik kazał mu zdobyć, i Aspekt, który obiecała mu Faust ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Nazwa odpowiada [[zlota-galaz|złotej gałęzi]] z *Eneidy*, przepustce do zaświatów.
+}}

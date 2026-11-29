@@ -44,6 +44,7 @@ export function parsujHash(hash = '') {
   const [pierwszy, drugi] = segmenty;
 
   if (segmenty.length === 1) {
+    if (pierwszy === 'grzesznicy') return { nazwa: 'grzesznicy', parametry: {}, zapytanie, kotwica };
     if (pierwszy === 'chronologia') return { nazwa: 'chronologia', parametry: {}, zapytanie, kotwica };
     if (pierwszy === 'rozdzialy') return { nazwa: 'rozdzialy', parametry: {}, zapytanie, kotwica };
     if (pierwszy === 'hipotezy') return { nazwa: 'hipotezy', parametry: {}, zapytanie, kotwica };

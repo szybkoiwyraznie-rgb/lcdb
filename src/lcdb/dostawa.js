@@ -12,13 +12,17 @@
 
 import { slugify } from './links.js';
 
-/** Granica sekcji: nagłówek pierwszego stopnia albo nagłówek piosenki. */
 // Granica bloku: nagłówek `# …`, `## Piosenka: …` albo znacznik `--- NAZWA ---` (np. `--- TUTORIAL ---`).
 const ZNACZNIK_RE = /^---\s*(\p{L}[^-]*?)\s*---\s*$/u;
-const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|---\s*\p{L}[^-]*?\s*---\s*$)/u;
+const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|##\s+Katalog\b|---\s*\p{L}[^-]*?\s*---\s*$)/u;
+const KATALOG_TOZSAMOSCI_RE = /^##\s+Katalog\s+(?:Identity|Tożsamości)\b/iu;
+// Tytuł katalogu jednego Grzesznika: `# Limbus Company — Don Quixote: Identity` (LC_1_6, LC_1_7).
+const TYTUL_TOZSAMOSCI_RE = /^#\s+.+:\s*(?:Identity|Tożsamości|Tożsamość)\s*$/iu;
+const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
+const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij|[Pp]rzycisk\p{L}*|[Ee]kran\p{L}*)\s/u;
 
 /** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
 export const KONCOWKI_ARCHIWOW = {
@@ -28,6 +32,7 @@ export const KONCOWKI_ARCHIWOW = {
   piosenka: '-piosenka',
   notatki: '-notatki',
   przeciwnicy: '-przeciwnicy',
+  tozsamosc: '-tozsamosc',
 };
 
 /**
@@ -37,8 +42,14 @@ export const KONCOWKI_ARCHIWOW = {
  */
 export function rozpoznajRodzajSekcji(tekst) {
   const wiersze = String(tekst ?? '').split('\n');
-  const naglowek = wiersze.find((w) => w.trim() !== '') ?? '';
+  const niepuste = wiersze.filter((w) => w.trim() !== '');
+  // Tytuł `# …` nad nagłówkiem bloku (`## Katalog …`, `## Piosenka: …`) — rozstrzyga nagłówek bloku.
+  const naglowek = (/^#\s/.test(niepuste[0] ?? '') && /^##\s+(?:Katalog\b|Piosenka:)/.test(niepuste[1] ?? '')) ? niepuste[1] : (niepuste[0] ?? '');
   if (/^##\s+Piosenka:/.test(naglowek)) return 'piosenka';
+  // Katalog Tożsamości (ADR 0022); inny „## Katalog …” (np. E.G.O) to nowy rodzaj — do decyzji.
+  if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
+  // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
+  if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
@@ -47,6 +58,9 @@ export function rozpoznajRodzajSekcji(tekst) {
   }
   if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
+  // Wskazówki bez nagłówka (LC_1_3, LC_1_4): ani kwestii, ani narracji `> …`, za to polecenia sterowania
+  // albo słownictwo interfejsu („przycisk”, „ekran”).
+  if (!wiersze.some((w) => /^>\s/.test(w)) && wiersze.some((w) => STEROWANIE_RE.test(w))) return 'wskazowki';
   return 'nieznany';
 }
 
@@ -64,8 +78,10 @@ export function etapySekcji(tekst) {
 function przytnij(wiersze) {
   let od = 0;
   let do_ = wiersze.length;
-  while (od < do_ && wiersze[od].trim() === '') od += 1;
-  while (do_ > od && wiersze[do_ - 1].trim() === '') do_ -= 1;
+  // Puste wiersze i samotne separatory `---` na brzegach sekcji nie należą do żadnego bloku (ADR 0022).
+  const brzeg = (w) => w.trim() === '' || SEPARATOR_RE.test(w);
+  while (od < do_ && brzeg(wiersze[od])) od += 1;
+  while (do_ > od && brzeg(wiersze[do_ - 1])) do_ -= 1;
   return { od, do: do_, tekst: wiersze.slice(od, do_).join('\n') + '\n' };
 }
 
@@ -76,8 +92,22 @@ function przytnij(wiersze) {
  */
 export function rozdzielDostawe(surowy) {
   const wiersze = String(surowy ?? '').replace(/\r/g, '').replace(/^\uFEFF/, '').split('\n');
+  // Granica: nagłówek bloku (GRANICA_RE) albo nagłówek etapu, który w bieżącej sekcji już padł —
+  // tak zbieracz otwiera kolejne bloki tej samej misji bez nagłówka pierwszego stopnia (LC_1_3).
   const poczatki = [0];
-  wiersze.forEach((w, i) => { if (i > 0 && GRANICA_RE.test(w)) poczatki.push(i); });
+  let etapyBiezace = new Set();
+  wiersze.forEach((w, i) => {
+    const etap = w.match(ETAP_RE)?.[1];
+    // Sam tytuł `# …` tuż przed blokiem (LC_1_6: „# Limbus Company — Faust: Identity” nad
+    // „## Katalog Identity”) nie jest osobną sekcją — należy do bloku, który zapowiada.
+    const odPoczatku = wiersze.slice(poczatki.at(-1), i).filter((x) => x.trim() !== '' && !SEPARATOR_RE.test(x));
+    const samTytul = odPoczatku.length === 1 && /^#\s+\S/.test(odPoczatku[0]);
+    if (i > 0 && !samTytul && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
+      poczatki.push(i);
+      etapyBiezace = new Set();
+    }
+    if (etap) etapyBiezace.add(etap);
+  });
   const sekcje = [];
   poczatki.forEach((start, k) => {
     const koniec = k + 1 < poczatki.length ? poczatki[k + 1] : wiersze.length;
@@ -126,6 +156,10 @@ export function proponowanaNazwaArchiwum(sekcja, { data, numer, rozdzial }) {
   let rdzen;
   if (sekcja.rodzaj === 'piosenka') {
     rdzen = slugify(sekcja.naglowek.replace(/^##\s+Piosenka:\s*/, '')) || 'piosenka';
+  } else if (sekcja.rodzaj === 'tozsamosc') {
+    // `### 0 LCB Grzesznik — Yi Sang` → `lcb-grzesznik-yi-sang`; kilka Tożsamości w bloku → `katalog`.
+    const tozsamosci = sekcja.tekst.split('\n').filter((w) => /^###\s+\S/.test(w));
+    rdzen = tozsamosci.length === 1 ? slugify(tozsamosci[0].replace(/^###\s+\d+\s+/, '').replace(/^###\s+/, '')) : 'katalog';
   } else if (sekcja.rodzaj === 'akta') {
     const tytul = sekcja.naglowek.replace(/^#\s+/, '').split(/\s+—\s+/).at(-1).replace(/\bakta\b/i, '');
     rdzen = slugify(tytul) || rozdzial;

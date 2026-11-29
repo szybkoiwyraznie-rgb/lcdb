@@ -1,0 +1,48 @@
+---
+typ: miejsce
+slug: filie-l-corp
+tytul: Filie L Corp.
+rodzaj: loch
+frakcja: lobotomy-corporation
+postacie: [faust, yuri, gregor, vergilius, dante]
+watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
+pojecia: [anomalie, zlote-galezie, enkefalina, ego]
+tagi: [loch, l-corp, ruiny]
+utworzono: 2026-11-28
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Faust:** To nasz pierwszy loch, więc uznałam, że przyda się przewodnik.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Faust:** Tak. Udajemy się do dawnych filii Lobotomy Corporation… czyli dawnego L Corp.
+:::
+}}
+
+{{opracowanie
+Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] nazywa go „pierwszym lochem” i sprowadza przewodniczkę [[yuri|Yuri]], która pracowała kiedyś w [[lobotomy-corporation|L Corp.]]. Faust mówi o „dawnych filiach”, w liczbie mnogiej. Firma miała więc więcej niż jedną filię, a po jej upadku zostały z nich „tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Słowo „pierwszy” zapowiada, że lochów będzie więcej ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+## Co tam jest
+
+{{dostawa
+:::zapis
+**Gregor:** Hm, słyszałem, że tam wciąż się roi od potworów.
+**Faust:** Nie potwory, tylko Anomalie. Ale to prawda. Są tam jednak rzeczy ważniejsze.
+**Faust:** W najgłębszej części filii znajduje się esencja technologii L Corp., która niedawno zaczęła rozkwitać.
+:::
+}}
+
+{{opracowanie
+[[gregor|Gregor]] słyszał, że w filiach „wciąż się roi od potworów”. Faust nazywa je [[anomalie|Anomaliami]] i potwierdza, że tam są. Ważniejsze jest to, co leży „w najgłębszej części filii”: [[zlote-galezie|Złote Gałęzie]], „esencja technologii L Corp.”. Dante spodziewa się tam też [[enkefalina|Enkefaliny]], a [[ishmael|Ishmael]] [[ego|E.G.O]]. Etap wcześniej Faust mówiła, że większość paliwa autobus będzie pozyskiwał „z filii” ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+[[ishmael|Ishmael]] nazywa L Corp. „Upadłym Skrzydłem” i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
+}}

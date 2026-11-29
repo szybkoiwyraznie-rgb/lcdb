@@ -4,6 +4,7 @@ slug: meursault
 tytul: Meursault
 rola: grzesznik
 numer_grzesznika: 5
+pierwowzor: Meursault — narrator „Obcego” Camusa
 pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
@@ -12,10 +13,10 @@ tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Na podziękowanie Dantego za uprzejmość odpowiada, że to „nic szczególnego. Zwyczajne zachowanie”, a na wyrazy wzruszenia — jednym słowem: „Tak”. Dante ma wrażenie, że „brakuje mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Nie było go wśród siedmiorga, które w lesie stanęło do walki.
+Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, że „brakuje mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
 }}
 
 ## Akta Grzesznika
@@ -30,13 +31,31 @@ Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Pro
 Najkrótsze akta z całej dwunastki: jedno zdanie o tym, że potrzebuje jasnych, krótkich poleceń, które nie zostawiają „pola do własnego osądu”.
 }}
 
-## Taki jest zamiar
+## Podróż
+
+### Prolog
 
 {{opracowanie
-Gdy [[ishmael|Ishmael]] ostrzega, że z włączonymi światłami „prosimy się o napad”, Meursault odpowiada spokojnie: „Taki jest zamiar”. To jego pierwsze zdanie w autobusie, które nie jest grzecznościową formułką. Pokazuje, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia i przyjmuje go bez żadnych emocji ([[zasada-druga|Zasada druga]]).
+Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie przedstawia się krótko, a na podziękowanie Dantego za uprzejmość odpowiada, że to „nic szczególnego. Zwyczajne zachowanie”. Akta wymieniają go jako Grzesznika nr 5 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
-## Imię
+### Canto I
+
+{{opracowanie
+Gdy [[ishmael|Ishmael]] ostrzega, że z włączonymi światłami „prosimy się o napad”, Meursault odpowiada spokojnie: „Taki jest zamiar”. To jego pierwsze zdanie w autobusie, które nie jest grzecznościową formułką. Przyjmuje plan Vergiliusa bez żadnych emocji ([[zasada-druga|Zasada druga]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[dante|Dante]].** Uprzejmy wobec Kierownika, ale tak, że Dante czuje w tej uprzejmości pustkę.
+}}
+
+{{opracowanie
+**[[ishmael|Ishmael]].** Odpowiada na jej ostrzeżenie jednym zdaniem, które ucina sprawę.
+}}
+
+## Pierwowzór
 
 {{model
 Meursault to imię narratora *Obcego* Alberta Camusa (1942) — człowieka obojętnego na konwenanse, który mówi tylko to, co uważa za prawdę.

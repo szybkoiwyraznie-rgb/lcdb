@@ -5,7 +5,7 @@
  * a w testach i narzędziach ustawiane bezpośrednio.
  */
 
-import { sortujSceny, TYPY_STRON } from './registry.js';
+import { sortujSceny, TYPY_STRON, czyGrzesznik } from './registry.js';
 
 const PUSTE = {
   strony: {},
@@ -13,7 +13,7 @@ const PUSTE = {
   tagi: {},
   statystyki: {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, powiazania: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, grzesznik: 0, powiazania: 0,
   },
   postep: null,
   coNowegoHtml: '',
@@ -33,6 +33,16 @@ export function dajStrone(slug) {
 
 export function stronyTypu(typ) {
   return Object.values(dajDane().strony).filter((s) => s.typ === typ);
+}
+
+/** Grzesznicy w kolejności numerów (ADR 0023). */
+export function listaGrzesznikow() {
+  return stronyTypu('postac').filter(czyGrzesznik).sort((a, b) => (a.numer_grzesznika ?? 99) - (b.numer_grzesznika ?? 99));
+}
+
+/** Tożsamości jednego Grzesznika w kolejności pola `kolejnosc` (ADR 0023). */
+export function tozsamosciGrzesznika(slug) {
+  return stronyTypu('tozsamosc').filter((t) => t.grzesznik === slug).sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
 }
 
 export function listaRozdzialow() {

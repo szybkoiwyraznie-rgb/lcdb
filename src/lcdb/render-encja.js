@@ -11,7 +11,7 @@ import {
 } from './render.js';
 import { generatorIdBoksow, spisBoksowHtml } from './spis-boksow.js';
 
-function metrykaEncji(strona) {
+export function metrykaEncji(strona) {
   const dane = dajDane();
   const pola = [];
 
@@ -48,6 +48,7 @@ function metrykaEncji(strona) {
     const m = dane.strony[strona.siedziba];
     pola.push(['Siedziba', `<a href="${hrefDlaSlug(m.slug, 'miejsce')}">${escapeHtml(m.tytul)}</a>`]);
   }
+  if (strona.pierwowzor) pola.push(['Pierwowzór', escapeHtml(strona.pierwowzor)]);
   if (strona.pierwsze_wystapienie && dane.strony[strona.pierwsze_wystapienie]) {
     const sc = dane.strony[strona.pierwsze_wystapienie];
     pola.push(['Pierwsze pojawienie się', `<a href="${hrefDlaSlug(sc.slug, 'scena')}">${escapeHtml(sc.tytul)}</a>`]);
@@ -120,7 +121,7 @@ export function renderEncja(typ, slug) {
   return `${naglowek}${ukladDwuKolumn(glowna, boczna)}`;
 }
 
-function kolumnaBocznaEncji(strona, spisBoksow) {
+export function kolumnaBocznaEncji(strona, spisBoksow) {
   const powiazania = powiazaniaStrony(strona.slug);
   const grupy = [];
 
@@ -135,7 +136,7 @@ function kolumnaBocznaEncji(strona, spisBoksow) {
   }
 
   const kolejnoscPowiazan = [
-    'postac', 'frakcja', 'dzielnica', 'miejsce', 'watek', 'kontekst', 'pojecie', 'rozdzial', 'epizod',
+    'postac', 'tozsamosc', 'frakcja', 'dzielnica', 'miejsce', 'watek', 'kontekst', 'pojecie', 'rozdzial', 'epizod',
   ];
   for (const typ of kolejnoscPowiazan) {
     const lista = powiazania[typ] ?? [];

@@ -24,6 +24,15 @@ utworzono: 2026-11-27
 Według Faust z taką głową „pamięć nie może być w całości”. Przez to, że głowa nie ma ust, Pantera nie może też wyciągnąć od Dantego, gdzie jest jego „[[gdzie-jest-gwiazda|gwiazda]]”.
 }}
 
+{{opracowanie
+Sam Dante wraca do tego w Canto I. Nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]). Pantera mówiła, że ofiara sama „zdążyła wymienić głowę”, a Dante mówi w stronie biernej, jakby zrobił to ktoś inny. Nic jednak nie pamięta, więc nie wiadomo, czy to wspomnienie, czy domysł.
+}}
+
 {{model pewnosc=45 pytanie="Czy zegarowa głowa była sposobem na ukrycie czegoś przed napastnikami?"
 Faust mówi o „ukryciu” głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
 }}
+
+{{opracowanie
+W Etapie 1-7 [[faust|Faust]] odpowiada na myśl Dantego („Czy to nie to samo?”), zanim ten cokolwiek powie. Dante dziwi się: „nie zamierzałem mówić tego na głos. Czyżby zegar się zepsuł?”. Zakłada więc, że jego myśli mogą wydostać się na zewnątrz tylko przez tykanie. Faust go wyprowadza z błędu: „Tyle wiem i bez tykania. Faust bowiem wie wszystko” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
