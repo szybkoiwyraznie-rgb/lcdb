@@ -43,6 +43,12 @@ Don Quixote zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Có
 Na pytanie Dantego, czy kogoś zatrudniono pod przymusem, Don Quixote odpowiada za siebie: „I bez zatrudnienia bym to uczyniła!”. Walka z „niegodziwcami” jest dla niej powołaniem, a nie pracą. O tym, że autobus właśnie przeżuwa pokonanych, nie mówi ani słowa. Zaraz potem pierwsza dostrzega, że „znów nadciąga zgraja niegodziwców” ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
 
+## Woń szlachetnych bohaterów
+
+{{opracowanie
+W [[yuri|Yuri]] Don Quixote od razu rozpoznaje Fikserkę: „Zda mi się, żeś ty Fikserką!”. Dodaje, że od Fikserów „bije woń szlachetnych bohaterów”. Ishmael wzdycha i odpowiada: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]; [[pierwszy-loch|Pierwszy loch]]). Don Quixote nie odpowiada. Jej obraz Fikserów zderza się po raz pierwszy z Fikserką z krwi i kości, która pracuje na kontrakcie.
+}}
+
 ## Akta Grzesznika
 
 {{dostawa

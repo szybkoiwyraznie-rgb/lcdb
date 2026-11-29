@@ -82,7 +82,7 @@ W Etapie 1-3 widać, czym autobus się karmi. Bok Mephistophelesa „rozchyla si
 }}
 
 {{opracowanie
-Mephistopheles jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała upadła [[lobotomy-corporation|Lobotomy Corporation]]. Potrafi ją „wydobyć z ciała siłą”, wyłącznie z mózgu i rdzenia kręgowego, tym więcej, „im więcej w nich życia”. Krew i mięśnie też idą na paliwo, do „jazdy ze stałą prędkością”. Większość paliwa ma jednak według [[faust|Faust]] pochodzić „z filii” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Dante ocenia, że autobus „rozprawiał się z ciałami sprawniej niż Grzesznicy”.
+Mephistopheles jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała upadła [[lobotomy-corporation|Lobotomy Corporation]]. Potrafi ją „wydobyć z ciała siłą”, wyłącznie z mózgu i rdzenia kręgowego, tym więcej, „im więcej w nich życia”. Krew i mięśnie też idą na paliwo, do „jazdy ze stałą prędkością”. Większość paliwa ma jednak według [[faust|Faust]] pochodzić „z filii” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Etap później autobus wyrusza do [[filie-l-corp|dawnych filii L Corp.]], „pierwszego lochu”, gdy tylko Charon zgłasza: „Brzuszek Mefiego pełny. Charon pełna para” ([[pierwszy-loch|Pierwszy loch]]). Dante ocenia, że autobus „rozprawiał się z ciałami sprawniej niż Grzesznicy”.
 }}
 
 ## Imię

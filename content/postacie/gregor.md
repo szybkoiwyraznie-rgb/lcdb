@@ -8,7 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [tozsamosci]
+pojecia: [tozsamosci, anomalie]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -67,6 +67,12 @@ Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę Gregor jęczy: „No nie
 
 {{opracowanie
 Na słowa [[faust|Faust]], że „dla Faust nic nie jest trudem”, Gregor odpowiada: „Bo to my tu harujemy…”. Pierwszy zauważa też nadchodzącą bandę i woła do Dantego: „Hej! Szefie! Znowu idą!” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Gregor mówi do Kierownika „Szefie”, jakby do brygadzisty.
+}}
+
+## Najpoczciwsza mina
+
+{{opracowanie
+Gregor zna „słynną Lobotomy Corporation” i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). Gdy Grzesznicy rozmawiają „we własnym gronie”, to on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”. Przywołuje przy tym „najpoczciwszą minę”, na jaką go stać, a kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. Samą Ishmael pyta szeptem: „czemu cały czas tak szpilujesz?”. Na koniec drapie się w potylicę i siada ([[pierwszy-loch|Pierwszy loch]]). Wśród Grzeszników Gregor najlepiej rozumie, jak żyje się z pracy na zlecenie.
 }}
 
 ## Akta Grzesznika

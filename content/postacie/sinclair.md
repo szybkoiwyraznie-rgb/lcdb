@@ -8,6 +8,7 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+pojecia: [enkefalina]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -28,6 +29,12 @@ Sinclair jako jedyny staje w obronie Kierownika. Gdy [[heathcliff|Heathcliff]] g
 
 {{opracowanie
 Gdy autobus przeżuwa pokonanych zbirów, Sinclair stoi obok [[ryoshu|Ryōshū]] „z niespokojną miną” i pyta Dantego: „Wszyscy tutaj… chyba postradali zmysły. Nie uważa pan?”. To pierwszy Grzesznik, który głośno mówi, że to, co się dzieje, nie jest normalne. Dante pyta, czy kogoś zatrudniono pod przymusem. Sinclair spuszcza głowę i odpowiada: „Tak, ma pan rację. To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?”. Dante ma wrażenie, że Sinclair mówi to sobie „albo komuś innemu”, a nie jemu ([[to-byl-moj-wybor|To był mój wybór]]). Akta uprzedzały, że Sinclair „nie jest obyty z walką” i że na początku może mu być ciężko „nawet patrzeć na wnętrzności”.
+}}
+
+## Mielić ludzi
+
+{{opracowanie
+Gdy Dante przypuszcza, że w filiach L Corp. „została też [[enkefalina|Enkefalina]]”, Sinclair od razu pyta: „Ach, to znaczy, że nie będziemy już musieli… mielić ludzi?” ([[pierwszy-loch|Pierwszy loch]]). Etap wcześniej przekonywał sam siebie, że do wszystkiego się przyzwyczai. Teraz widać, że się nie przyzwyczaił. Słowo „mielić” nazywa wprost to, co robi paszcza autobusu ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 ## Akta Grzesznika

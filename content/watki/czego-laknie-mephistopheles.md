@@ -4,10 +4,10 @@ slug: czego-laknie-mephistopheles
 tytul: Czego łaknie Mephistopheles?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair]
-sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia]
+postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor]
+sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina]
+epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
@@ -35,6 +35,11 @@ interpretacje:
     pewnosc: 95
     poprzednio: |
       Kilka szczegółów wskazuje na to, że liczy się, by ofiary żyły. Vergilius każe bić napastników „tylko tyle, żeby nie pomarli”. Dante zauważa, że „z jakiegoś powodu nie dobijamy ich od razu”, i układa się ich „na wpół przytomnych”. Przed paszczą leżą jednak także ludzie „już pocięci na kawałki”, a autobus je wszystkich bez wyboru. Możliwe więc, że żywi są po prostu lepszym, świeższym jedzeniem, albo że zakaz zabijania ma jeszcze inny powód, którego opowieść nie zdradziła. Nie wiadomo też, czy ten sam głód kryje się za „produktem ubocznym”, z którego według Faust Grzesznicy mogą czerpać siłę.
+  - data: "2026-11-28 23:30"
+    fragment: Enkefalina
+    zmiana: W Etapie 1-5 autobus jedzie do dawnych filii Lobotomy Corporation — wiadomo już, o jakie filie chodziło Faust.
+    poprzednio: |
+      W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energia, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]”. Po upadku tej firmy trudno ją zdobyć, ale Mephistopheles „potrafi wydobyć Enkefalinę z ciała siłą”. Enkefalina daje autobusowi „rozruch i ciąg”, a krew i mięśnie wystarczają do „jazdy ze stałą prędkością” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Na pytanie z tytułu wątku jest więc odpowiedź: Mephistopheles łaknie ludzkich ciał, a najbardziej żywych mózgów i rdzeni. Otwarte zostaje, czym jest „produkt uboczny”, z którego według Faust Grzesznicy mogą czerpać siłę, i skąd ma pochodzić „większość paliwa”, o której Faust mówi „z filii”.
 utworzono: 2026-11-28
 ---
 
@@ -110,5 +115,17 @@ Więc dlatego Vergilius kazał w miarę możliwości nie zabijać.
 }}
 
 {{opracowanie
-W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energia, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]”. Po upadku tej firmy trudno ją zdobyć, ale Mephistopheles „potrafi wydobyć Enkefalinę z ciała siłą”. Enkefalina daje autobusowi „rozruch i ciąg”, a krew i mięśnie wystarczają do „jazdy ze stałą prędkością” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Na pytanie z tytułu wątku jest więc odpowiedź: Mephistopheles łaknie ludzkich ciał, a najbardziej żywych mózgów i rdzeni. Otwarte zostaje, czym jest „produkt uboczny”, z którego według Faust Grzesznicy mogą czerpać siłę, i skąd ma pochodzić „większość paliwa”, o której Faust mówi „z filii”.
+W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energia, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]”. Po upadku tej firmy trudno ją zdobyć, ale Mephistopheles „potrafi wydobyć Enkefalinę z ciała siłą”. Enkefalina daje autobusowi „rozruch i ciąg”, a krew i mięśnie wystarczają do „jazdy ze stałą prędkością” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Na pytanie z tytułu wątku jest więc odpowiedź: Mephistopheles łaknie ludzkich ciał, a najbardziej żywych mózgów i rdzeni. Otwarte zostaje, czym jest „produkt uboczny”, z którego według Faust Grzesznicy mogą czerpać siłę.
+}}
+
+## Filie
+
+{{dostawa
+:::zapis
+**Faust:** Tak. Udajemy się do dawnych filii Lobotomy Corporation… czyli dawnego L Corp.
+:::
+}}
+
+{{opracowanie
+Etap później okazuje się, skąd ma pochodzić „większość paliwa”, o której Faust mówiła „z filii”. Autobus jedzie do „dawnych filii Lobotomy Corporation” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]). [[dante|Dante]] przypuszcza, że „została tam też Enkefalina”. [[sinclair|Sinclair]] pyta z ulgą: „nie będziemy już musieli… mielić ludzi?”. Nikt mu nie odpowiada. Wiadomo tylko, że zanim autobus ruszył, „brzuszek Mefiego” musiał być „pełny”, a napełnili go ludzie z Zaułków.
 }}

@@ -47,6 +47,12 @@ W Etapie 1-1 Charon pyta o pozwolenie, zanim przejedzie przez „przeszkodę z p
 To Charon wie, dlaczego autobus stoi: „Nie ma jedzenia. Mefi głodny”. Na polecenie [[vergilius|Vergiliusa]], by mrugała światłami „jak reflektorami na scenie”, odpowiada „Mhm. Pora tańca”. Zna ten sposób i wie, co po nim nastąpi ([[zasada-druga|Zasada druga]]).
 }}
 
+## Brzuszek Mefiego pełny
+
+{{opracowanie
+Gdy Vergilius każe ruszać, Charon odpowiada: „Brzuszek Mefiego pełny. Charon pełna para” ([[pierwszy-loch|Pierwszy loch]]). Tym razem mówi o sobie w trzeciej osobie, a o autobusie czule, jak o zwierzęciu, które właśnie się najadło.
+}}
+
 ## Imię
 
 {{model

@@ -8,7 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [kontrakt-z-dantem, tozsamosci]
+pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla]
 konteksty: [statek-tezeusza]
 tagi: [autobus]
 interpretacje:
@@ -62,6 +62,12 @@ Gdy obok niej trwa rzeź, Rodion martwi się tylko o ubranie: „Krew mi chlapn�
 
 {{opracowanie
 Gdy autobus się najada, Rodion narzeka na własny głód: „Kiedy ja się ostatnio najadłam do syta… Ta kupa złomu ma lepsze życie niż my…”. Na odpowiedź [[faust|Faust]] o posiłkach „wydzielanych w stosownych porcjach” rzuca: „Przecież od takich porcji siły nie przybywa!”. Okrzyk [[heathcliff|Heathcliffa]] „A kto tu niby ma pełny brzuch?!” udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+## Skrzydło nie Skrzydło
+
+{{opracowanie
+Na ostrzeżenie Ishmael, że „Upadłe Skrzydło” to miejsce, z którego nic dobrego nie wyniknie, Rodion macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe” ([[pierwszy-loch|Pierwszy loch]]; [[skrzydla|Skrzydła]]). Etap wcześniej narzekała, że nie pamięta, kiedy najadła się do syta. Pieniądze są dla niej miarą wszystkiego, nawet wspomnień.
 }}
 
 ## Akta Grzesznika

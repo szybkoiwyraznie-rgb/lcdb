@@ -2,11 +2,11 @@
 typ: frakcja
 slug: lobotomy-corporation
 tytul: Lobotomy Corporation
-rodzaj: korporacja
+rodzaj: skrzydlo
 skrot: L Corp.
-postacie: [faust, ishmael]
-epizody: [etap-enkefalina]
-pojecia: [enkefalina, osobliwosc]
+postacie: [faust, ishmael, yuri, gregor, rodion]
+epizody: [etap-enkefalina, etap-yuri]
+pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
 ---
@@ -24,7 +24,21 @@ utworzono: 2026-11-28
 Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś jest „dawną” firmą: po jej „upadku” zostały „tylko ruiny”, a Enkefalinę „trudno zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna jej historię ze słyszenia, więc upadek L Corp. to w Mieście znane wydarzenie. Co do niego doprowadziło, opowieść nie mówi.
 }}
 
-## Nawiązania literackie i kulturowe
+## Upadłe Skrzydło
+
+{{dostawa
+:::zapis
+**Yuri:** Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę.
+**Dante:** Dawne L Corp., czyli…
+**Gregor:** Pewnie ta słynna Lobotomy Corporation.
+**Faust:** Tak. Udajemy się do dawnych filii Lobotomy Corporation… czyli dawnego L Corp.
+:::
+}}
+
+{{opracowanie
+W Etapie 1-5 Grzesznicy jadą do „dawnych filii” firmy ([[filie-l-corp|Filie L Corp.]]). Prowadzi ich [[yuri|Yuri]], która „pracowała kiedyś w dawnym L Corp.”. [[gregor|Gregor]] zna firmę jako „słynną”, a [[ishmael|Ishmael]] nazywa ją „Upadłym Skrzydłem”, o którym mówi: „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło”. W filiach „wciąż się roi” od [[anomalie|Anomalii]]. W ich najgłębszej części leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać”, czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Firma upadła, ale jej technologia wciąż żyje i rośnie.
+}}
+
 
 {{model
 „Lobotomia” to zabieg chirurgiczny polegający na przecięciu połączeń w mózgu. Nazwa firmy brzmi więc złowrogo obok energii, którą Mephistopheles wydobywa z mózgu i rdzenia kręgowego, choć opowieść nie mówi, jak pozyskiwała ją sama firma.

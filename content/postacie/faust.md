@@ -6,11 +6,11 @@ rola: grzesznik
 numer_grzesznika: 2
 przydzial: Zawiera kontrakt z Dantem, objaśnia mu położenie i przekazuje jego słowa Vergiliusowi
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
-miejsca: [mephistopheles, ciemny-las]
+miejsca: [mephistopheles, ciemny-las, filie-l-corp]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, gdzie-jest-gwiazda, czego-laknie-mephistopheles]
 konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
-pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefalina]
+pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefalina, anomalie, zlote-galezie]
 tagi: [kontrakt, gwiazda]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -97,6 +97,12 @@ To Faust uczy Dantego [[cofanie-zegara|cofania zegara]]. Przypomina mu, że zrob
 
 {{opracowanie
 Faust zna Mephistophelesa od środka. Na pytanie Dantego, czy autobus jeździ „na krwi albo białku”, objaśnia, że na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]. Mówi, że Enkefalinę wydobywa się „wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia”. Uprzedza też następne pytanie Dantego, zanim ten je zada. Opisuje konstrukcję silnika, który zużywa Enkefalinę „możliwie najwolniej”, a krew i mięśnie spala „do jazdy ze stałą prędkością”. Na głód [[rodion|Rodion]] odpowiada, że posiłki są „wydzielane w stosownych porcjach”. Na słowa Dantego, że czeka ją „sporo roboty”, mówi o sobie w trzeciej osobie: „Dla Faust nic nie jest trudem” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+## Pierwszy loch
+
+{{opracowanie
+To Faust sprowadza przewodniczkę: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”. Ogłasza też cel podróży, „dawne filie Lobotomy Corporation” ([[filie-l-corp|Filie L Corp.]]). Poprawia Gregora, który mówi o potworach: „Nie potwory, tylko Anomalie” ([[anomalie|Anomalie]]). Wie, że w najgłębszej części filii leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać” ([[zlote-galezie|Złote Gałęzie]]). Gdy Dante męczy się z pamięcią, uspokaja go: „Kiedy przyjdzie pora, wszystkiego się pan dowie” ([[pierwszy-loch|Pierwszy loch]]). Faust nie mówi, skąd to wszystko wie. Mówi za to, że Dante dowie się wszystkiego w swoim czasie, jakby sama już wiedziała.
 }}
 
 ## Akta Grzesznika

@@ -7,10 +7,10 @@ pseudonim: [Ja, Pan Zegarowy Dowódca, Kierownik]
 przydzial: Kierownik dwanaściorga Grzeszników
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 dzielnica: dystrykt-4
-miejsca: [ciemny-las, mephistopheles]
+miejsca: [ciemny-las, mephistopheles, filie-l-corp]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
 konteksty: [boska-komedia]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, enkefalina]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, enkefalina, zlote-galezie, ego]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 utworzono: 2026-11-27
@@ -113,6 +113,12 @@ Dante uczestniczy w karmieniu autobusu, choć go nie rozumie. Mówi „zaczynamy
 
 {{opracowanie
 Dante „podziwia” Mephistophelesa, który „rozprawiał się z ciałami sprawniej niż Grzesznicy”, i w końcu pyta, czym jest autobus. Zgaduje, że jeździ „na krwi albo białku”. Wyjaśnienia [[faust|Faust]] o [[enkefalina|Enkefalinie]] przyjmuje bez sprzeciwu, sam łączy je z rozkazem Vergiliusa, a z reszty „niewiele wchodziło mu do głowy”. Kwituje to tylko: „…Skomplikowana sprawa” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+## Taki, jaki jestem teraz
+
+{{opracowanie
+W Etapie 1-5 Dante dowiaduje się, dokąd jedzie: do [[filie-l-corp|dawnych filii L Corp.]], „pierwszego lochu”. Dowiaduje się też, że [[zlote-galezie|Złote Gałęzie]] pozwolą mu „wyryć [[aspekt|Aspekt]]”. Na to słowo znów boli go głowa. Pyta, co zamierzało zrobić „tamto ‘ja’”, i postanawia zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Słowo [[ego|E.G.O]] jest dla niego kolejnym nieznanym. Nie dopytuje jednak, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie”. Udaje, że nie widzi, jak drgają kąciki oczu Gregora, który próbuje być miły. Na koniec przyznaje: „Do tych ludzi… chyba nigdy nie przywyknę” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Imię

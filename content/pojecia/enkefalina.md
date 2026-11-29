@@ -3,11 +3,17 @@ typ: pojecie
 slug: enkefalina
 tytul: Enkefalina
 rodzaj: inne
-postacie: [faust, ishmael, dante, yi-sang]
+postacie: [faust, ishmael, dante, yi-sang, sinclair]
 frakcje: [lobotomy-corporation, limbus-company]
-miejsca: [mephistopheles]
+miejsca: [mephistopheles, filie-l-corp]
 watki: [czego-laknie-mephistopheles]
 tagi: [enkefalina, autobus, energia]
+interpretacje:
+  - data: "2026-11-28 23:30"
+    fragment: Z ciała
+    zmiana: W Etapie 1-5 Faust mówi, że autobus jedzie do dawnych filii Lobotomy Corporation — wiadomo już, o jakie filie chodziło.
+    poprzednio: |
+      Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] nazywa to „hybrydą”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał dalszych wyjaśnień, więc nie wiadomo, o jakie filie chodzi.
 utworzono: 2026-11-28
 ---
 
@@ -33,7 +39,7 @@ Mephistopheles wydobywa Enkefalinę „z ciała siłą”, z ludzi, których prz
 }}
 
 {{opracowanie
-Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] nazywa to „hybrydą”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał dalszych wyjaśnień, więc nie wiadomo, o jakie filie chodzi.
+Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] nazywa to „hybrydą”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał wtedy dalszych wyjaśnień. W następnym etapie okazuje się, że chodzi o „dawne filie Lobotomy Corporation”, do których jedzie autobus. Dante przypuszcza, że „została tam też Enkefalina”, a [[sinclair|Sinclair]] ma nadzieję, że nie będą już musieli „mielić ludzi” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Nawiązania literackie i kulturowe

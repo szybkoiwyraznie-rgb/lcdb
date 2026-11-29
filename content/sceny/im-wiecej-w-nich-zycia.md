@@ -19,6 +19,12 @@ sekcje_analizy:
   - "Dlaczego nie zabijać → Im więcej w nich życia"
   - "Rozruch i jazda → Hybryda"
 tagi: [autobus, glod, enkefalina, zaulki]
+interpretacje:
+  - data: "2026-11-28 23:30"
+    fragment: Analiza
+    zmiana: Etap 1-5 wyjaśnia, że filie, o których mówiła Faust, to dawne filie Lobotomy Corporation.
+    poprzednio: |
+      Faust uprzedza kolejne pytanie Dantego: „To czemu nie karmić go samymi tymi częściami?”. Odpowiada, że „krew i mięśnie również nadają się na paliwo”. Enkefalina jest potrzebna „do rozruchu i ciągu”, a pozostała „materia biologiczna” do „jazdy ze stałą prędkością”. Dzięki temu Enkefalinę można zużywać „możliwie najwolniej”. [[yi-sang|Yi Sang]] podsumowuje: „Hybryda, rzekłbym”. Mephistopheles nie marnuje więc niczego z ciała: mózg i rdzeń dają energię rzadką i cenną, a reszta zwykłe paliwo. Faust mówi jeszcze, że „większość paliwa będziemy pozyskiwać z filii” i że nie zawsze da się je uzupełniać w ten sposób. Dante jednak przestaje słuchać („Niewiele z tego wchodziło mi do głowy”), a opowieść nie mówi, o jakie filie chodzi. Faust kwituje swoją pracę słowami „Dla Faust nic nie jest trudem”. Mówi o sobie w trzeciej osobie, jak wtedy, gdy nazwała autobus „opus magnum, w które Faust włożyła serce i duszę”. [[gregor|Gregor]] odpowiada za wszystkich: „Bo to my tu harujemy…”. Zaraz potem woła do Dantego „Szefie!”, bo nadchodzi kolejna banda.
 utworzono: 2026-11-28
 ---
 
@@ -100,7 +106,7 @@ Mephistopheles potrafi jednak wydobyć Enkefalinę „z ciała siłą”. Dante 
 
 ### Rozruch i jazda
 
-Faust uprzedza kolejne pytanie Dantego: „To czemu nie karmić go samymi tymi częściami?”. Odpowiada, że „krew i mięśnie również nadają się na paliwo”. Enkefalina jest potrzebna „do rozruchu i ciągu”, a pozostała „materia biologiczna” do „jazdy ze stałą prędkością”. Dzięki temu Enkefalinę można zużywać „możliwie najwolniej”. [[yi-sang|Yi Sang]] podsumowuje: „Hybryda, rzekłbym”. Mephistopheles nie marnuje więc niczego z ciała: mózg i rdzeń dają energię rzadką i cenną, a reszta zwykłe paliwo. Faust mówi jeszcze, że „większość paliwa będziemy pozyskiwać z filii” i że nie zawsze da się je uzupełniać w ten sposób. Dante jednak przestaje słuchać („Niewiele z tego wchodziło mi do głowy”), a opowieść nie mówi, o jakie filie chodzi. Faust kwituje swoją pracę słowami „Dla Faust nic nie jest trudem”. Mówi o sobie w trzeciej osobie, jak wtedy, gdy nazwała autobus „opus magnum, w które Faust włożyła serce i duszę”. [[gregor|Gregor]] odpowiada za wszystkich: „Bo to my tu harujemy…”. Zaraz potem woła do Dantego „Szefie!”, bo nadchodzi kolejna banda.
+Faust uprzedza kolejne pytanie Dantego: „To czemu nie karmić go samymi tymi częściami?”. Odpowiada, że „krew i mięśnie również nadają się na paliwo”. Enkefalina jest potrzebna „do rozruchu i ciągu”, a pozostała „materia biologiczna” do „jazdy ze stałą prędkością”. Dzięki temu Enkefalinę można zużywać „możliwie najwolniej”. [[yi-sang|Yi Sang]] podsumowuje: „Hybryda, rzekłbym”. Mephistopheles nie marnuje więc niczego z ciała: mózg i rdzeń dają energię rzadką i cenną, a reszta zwykłe paliwo. Faust mówi jeszcze, że „większość paliwa będziemy pozyskiwać z filii” i że nie zawsze da się je uzupełniać w ten sposób. Dante jednak przestaje słuchać („Niewiele z tego wchodziło mi do głowy”), a w tym etapie opowieść nie mówi, o jakie filie chodzi. Wyjaśnia to dopiero następny etap: to „dawne filie Lobotomy Corporation” ([[pierwszy-loch|Pierwszy loch]]). Faust kwituje swoją pracę słowami „Dla Faust nic nie jest trudem”. Mówi o sobie w trzeciej osobie, jak wtedy, gdy nazwała autobus „opus magnum, w które Faust włożyła serce i duszę”. [[gregor|Gregor]] odpowiada za wszystkich: „Bo to my tu harujemy…”. Zaraz potem woła do Dantego „Szefie!”, bo nadchodzi kolejna banda.
 }}
 
 {{model pewnosc=60 pytanie="Czy Grzesznicy wiedzieli, czym karmi się Mephistopheles, zanim Dante zapytał?"

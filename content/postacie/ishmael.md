@@ -8,7 +8,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company, lobotomy-corporation]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
-pojecia: [lustro, osobliwosc]
+pojecia: [lustro, osobliwosc, skrzydla, ego, fikserzy]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -84,6 +84,23 @@ Ishmael jako pierwsza zauważa, że z włączonymi światłami autobus „prosi 
 
 {{opracowanie
 Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], Ishmael od razu dopytuje: „Chodzi o dawne L Corp., tak?”. Mówi, co „słyszała”: firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”, a „po upadku L Corp. zostały z niej tylko ruiny”. Faust to potwierdza ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna więc historię Miasta lepiej niż pozbawiony pamięci Dante, choć tylko ze słyszenia.
+}}
+
+## Upadłe Skrzydło
+
+{{dostawa
+:::zapis
+**Ishmael:** Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano.
+**Ishmael:** Upadłe Skrzydło… To się na pewno nie skończyło dobrze.
+:::
+}}
+
+{{opracowanie
+Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu, że na jej miejscu by nie przyszła. L Corp. nazywa „Upadłym Skrzydłem” ([[skrzydla|Skrzydła]]). Wie o firmie więcej niż reszta: etap wcześniej to ona mówiła o „dawnym L Corp.” i Osobliwości. Wymienia też trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na Don Quixote, która widzi w Fikserach bohaterów, wzdycha ciężko: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”. Na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{model pewnosc=55 pytanie="Dlaczego Ishmael od początku jest wroga wobec Yuri?"
+Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o „Upadłym Skrzydle”, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników „bezsensowną” i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
 }}
 
 ## Akta Grzesznika

@@ -7,7 +7,7 @@ pseudonim: [Mężczyzna o Czerwonych Oczach, Szkarłatne Spojrzenie, Werg]
 pierwsze_wystapienie: czas-ktory-da-sie-cofnac
 miejsca: [ciemny-las, mephistopheles]
 watki: [kim-jest-vergilius, kto-poslal-zwierzeta, skarb-u-kresu-piekla]
-pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara]
+pojecia: [kontrakt-z-dantem, aspekt, cofanie-zegara, zlote-galezie]
 tagi: [czas, las]
 przydzial: Przedstawia Dantemu zakres obowiązków Kierownika i prowadzi wyprawę przez Piekło
 frakcje: [szczury]
@@ -98,6 +98,12 @@ Drugą zasadę autobusu — „Nie rzucać petów na podłogę. Zostają ślady�
 
 {{opracowanie
 Powód rozkazu wyjaśnia dopiero Faust. [[enkefalina|Enkefalinę]], na której jeździ autobus, wydobywa się z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dante wnioskuje: „Więc dlatego Vergilius kazał w miarę możliwości nie zabijać” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+## Gość
+
+{{opracowanie
+Vergilius zapowiada gościa, wychylając głowę przez okno autobusu: „Hej! Kończcie już. Zaraz zjawi się gość”. Przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić „wyryć [[aspekt|Aspekt]]”, a z [[zlote-galezie|Złotymi Gałęziami]] „nie będzie to już nic trudnego”. Dante wzdycha, że do „tych ludzi” chyba nigdy nie przywyknie. Vergilius radzi: „Lepiej szybko przywyknąć, Dante. Będzie panu łatwiej”. Potem każe Charon ruszać, bo „gość zajął miejsce” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Imię

@@ -5,7 +5,7 @@ tytul: Szczury
 rodzaj: ugrupowanie
 dzielnice: [zaulki, dystrykt-4]
 postacie: [vergilius, ishmael, dante]
-epizody: [prezentacja, w-droge, mozliwosci, pora-tanca]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri]
 tagi: [zaulki]
 interpretacje:
   - data: "2026-11-28 21:00"
@@ -68,6 +68,10 @@ W następnym etapie, [[poklad-autobusu|Pokład autobusu]], pokonanych zbirów uk
 
 {{opracowanie
 W etapie [[etap-enkefalina|Enkefalina]] przychodzą kolejne dwie grupy, tym razem bez Ostrych. Najpierw dwaj Liczący Liczby i jeden Wygłodniały, potem dwaj Wygłodniali i jeden Liczący Liczby ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+{{opracowanie
+Zestawienie przeciwników etapu [[etap-yuri|Yuri]] przynosi nowego chuligana. Najpierw przychodzą trzej znajomi, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Potem ci sami trzej i czwarty: „Chuligan z Wielkim Łbem”. Ma trzy ciosy, więcej niż którykolwiek z pozostałych. „Obuch” to uderzenie tępą bronią, „Ciężki Cios” to cios zadany z całej siły, a „Blok” to zasłona. Jako jedyny z bandy nie tylko atakuje, ale i się zasłania. Etap kończy się przed starciem, gdy autobus właśnie przyjął gościa ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
