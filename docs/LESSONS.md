@@ -93,6 +93,11 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Etap 1-11 przyszedł w trzech częściach, każda z własnym `--- DEPLOYMENT ---`. Pierwsze dwa zestawienia były cząstkowe i miały własną numerację spotkań („Spotkanie 1” w LC_1_11a to w pełnym spisie czwarta walka). Karta etapu, pisana według nich, twierdziła, że zestawienie nie wymienia walk z weteranami G Corp. Trzecie zestawienie (LC_1_11c) wymieniło je jako pierwsze trzy spotkania.
 - **Zasada:** Pełne zestawienie etapu zastępuje cząstkowe, gdy właściciel tak poleci (ADR 0025): stare archiwa `…-przeciwnicy.md` usuwamy `git rm`, nowe zapisujemy dosłownie pod kolejnym numerem, a luki w numeracji nie zapełniamy. Przed usunięciem sprawdzamy, czy każda stara nazwa jest w nowym archiwum. Potem przepisujemy karty według pełnego spisu. Zdania o tym, czego zestawienie „nie wymienia”, piszemy ostrożnie, bo kolejna część misji może je uzupełnić.
 
+
+### 1.17. Brama języka nie zakazuje zwykłych słów
+- **Pułapka:** Lista zakazanych słów obejmowała „właściciel”, „baza”, „plik”, „dostawa”, „gracz”, „moneta”, „rzadkość” i inne zwykłe słowa. W LC_1_11c zdanie Gregora „Właściciel mieszkania naciskał o czynsz” nie mogło paść w analizie, więc zastąpiono je omówieniem. Podobnie „dostawał” wpadało w zakaz „dostawy”, bo `\b` w wyrażeniach JS nie traktuje „ł” jako litery.
+- **Zasada:** Brama (ADR 0012 p. 3–4) łapie tylko terminy techniczne i żargon mechaniki, które nie mają innego znaczenia. Gdy test zakazuje normalnego słowa, poprawiamy test, a nie tekst. Cytatów nie przeinaczamy pod test.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

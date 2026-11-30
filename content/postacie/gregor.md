@@ -50,7 +50,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał „Dawno temu”, bo trzeba było zapłacić czynsz za mieszkanie. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 ## Akta Grzesznika
@@ -126,7 +126,7 @@ Cofaniem zegara chwali się przed Yuri: „Żeby tylko cofnąć! Szef ma niesamo
 }}
 
 {{opracowanie
-Piętro niżej z ciemności wychodzi weteran z odznaką i pyta: „…Kierownik działu Gregor?”. To jego dawny dyrektor z G Corp. Wyrzuca mu, że „sam uciekłeś”, a teraz zabił „dawnych towarzyszy broni, moich ludzi”. Gregor odpowiada, że „wojna skończyła się dziesięć lat temu”, ale przyznaje: „ja też niewiele się różnię”. Po walce dyrektor ostrzega go: „Nie idź dalej… Tam jest piekło” i pyta, czy sprzedał nawet honor. Gregor odpowiada: „Dawno temu, razem z medalem”. Medal poszedł na zaległy czynsz za mieszkanie. Gdy dyrektor umiera, nazywając ich wszystkich „obrzydliwym robactwem”, Gregor pożycza papierosa od Ryōshū, zapala go i rzuca zmarłemu na pierś ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Piętro niżej z ciemności wychodzi weteran z odznaką i pyta: „…Kierownik działu Gregor?”. To jego dawny dyrektor z G Corp. Wyrzuca mu, że „sam uciekłeś”, a teraz zabił „dawnych towarzyszy broni, moich ludzi”. Gregor odpowiada, że „wojna skończyła się dziesięć lat temu”, ale przyznaje: „ja też niewiele się różnię”. Po walce dyrektor ostrzega go: „Nie idź dalej… Tam jest piekło” i pyta, czy sprzedał nawet honor. Gregor odpowiada: „Dawno temu, razem z medalem. Właściciel mieszkania naciskał o czynsz”. Gdy dyrektor umiera, nazywając ich wszystkich „obrzydliwym robactwem”, Gregor pożycza papierosa od Ryōshū, zapala go i rzuca zmarłemu na pierś ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 {{opracowanie

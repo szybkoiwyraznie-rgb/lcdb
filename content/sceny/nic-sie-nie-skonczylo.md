@@ -118,7 +118,7 @@ Po walce narrator zastanawia się nad dyrektorem: „Może zbyt wiele lat minę�
 }}
 
 {{opracowanie
-Dyrektor ostrzega: „Nie idź dalej… Tam jest piekło”. Gregor zbywa go tak, jak zbywał Dantego: „Jak się nie przykładam do roboty, to mnie wyleją”. Dyrektor pyta: „Sprzedałeś… nawet honor… za pieniądze?”. Gregor odpowiada: „Dawno temu, razem z medalem”, i dodaje, że sprzedał go, bo trzeba było zapłacić czynsz za mieszkanie. Gregor miał więc medal i go sprzedał, bo nie miał pieniędzy. Bohater z plakatów żył po wojnie w biedzie, tak samo jak porzuceni weterani.
+Dyrektor ostrzega: „Nie idź dalej… Tam jest piekło”. Gregor zbywa go tak, jak zbywał Dantego: „Jak się nie przykładam do roboty, to mnie wyleją”. Dyrektor pyta: „Sprzedałeś… nawet honor… za pieniądze?”. Gregor odpowiada: „Dawno temu, razem z medalem. Właściciel mieszkania naciskał o czynsz”. Gregor miał więc medal i go sprzedał, bo nie miał na czynsz. Bohater z plakatów żył po wojnie w biedzie, tak samo jak porzuceni weterani.
 }}
 
 {{opracowanie
