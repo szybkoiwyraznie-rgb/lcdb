@@ -11,6 +11,13 @@ watki: [skarb-u-kresu-piekla]
 tagi: [miasto, wojna]
 utworzono: 2026-11-29
 interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Weterani z robaczymi głowami
+    zmiana: W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia walki z Rozbitymi Żołnierzami w filii i Byłego Szefa Wydziału G Corp. razem z nimi.
+    pewnosc_poprzedniego: 90
+    pewnosc: 95
+    poprzednio: |
+      Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem. Wyrzucają Gregorowi, że on żył „bez skutków ubocznych zabiegu”, a oni nie ([[porzucone-robactwo|Porzucone robactwo]]). Byli więc żołnierzami G Corp. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
   - data: "2026-11-30 18:00"
     fragment: Weterani z robaczymi głowami
     zmiana: W Etapie 1-11 weterani z filii są wprost z „Upadłe G Corp.”, wspominają front i zabieg.
@@ -74,8 +81,8 @@ Przy autobusie tłoczą się żołnierze z robaczymi głowami.
 W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: Wściekły weteran i Zdziwiony weteran. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
-{{model pewnosc=90 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
-Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem. Wyrzucają Gregorowi, że on żył „bez skutków ubocznych zabiegu”, a oni nie ([[porzucone-robactwo|Porzucone robactwo]]). Byli więc żołnierzami G Corp. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+{{model pewnosc=95 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
+Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem ([[porzucone-robactwo|Porzucone robactwo]]). Piętro niżej ich dyrektor mówi o zabitych „moich ludzi” i „dawnych towarzyszy broni” Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Byli więc żołnierzami G Corp. i dalej słuchają dawnego dyrektora. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
 }}
 
 ## Upadłe G Corp.
@@ -86,4 +93,14 @@ W filii L Corp. Grzesznicy spotykają dwóch weteranów, podpisanych jako Podły
 
 {{opracowanie
 Po walce [[outis|Outis]] mówi, że weterani „Całe życie byli żołnierzami”, a Gregor, że „z upadłego Skrzydła” to „piętno nie do zmycia”. G Corp. było więc [[skrzydla|Skrzydłem]], tak jak L Corp. [[yuri|Yuri]] przyznaje: „W G Corp. i w L Corp. sytuacja była pewnie podobna” ([[porzucone-robactwo|Porzucone robactwo]]). „Większość zwłok była częściowo dziwacznie odmieniona”: przez jelita wyrastają im skrzydła, a czułki są „dziwacznie poskręcane”. Yuri i Ishmael od razu kojarzą je z „tych z robaczymi głowami” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+## Dyrektor
+
+{{opracowanie
+Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Pełne zestawienie przeciwników etapu nazywa go Byłym Szefem Wydziału G Corp. i stawia obok niego trzech Rozbitych Żołnierzy ([[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+{{opracowanie
+Gregor mówi, że „wojna skończyła się dziesięć lat temu”. Dyrektor odpowiada: „Nic się nie skończyło” i „My wciąż stoimy w samym jej środku”. Dla porzuconych żołnierzy wojna G Corp. trwa dalej: dyrektor wciąż ma „moich ludzi”, a zdrajcę wciąż czeka ten sam wyrok co „Na polu bitwy”. Umierając, mówi, że wszyscy, i on, i Gregor, są „tylko… obrzydliwym robactwem…” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}

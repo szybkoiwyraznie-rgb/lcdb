@@ -4,8 +4,8 @@ slug: lobotomy-corporation
 tytul: Lobotomy Corporation
 rodzaj: skrzydlo
 skrot: L Corp.
-postacie: [faust, ishmael, yuri, gregor, rodion, hopkins, yi-sang]
-epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy]
+postacie: [faust, ishmael, yuri, gregor, rodion, hopkins, yi-sang, alex, heathcliff]
+epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy, etap-filia-d-02]
 pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego, tlumienie-qliphoth]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
@@ -67,4 +67,14 @@ Ruiny L Corp. stały się według [[ishmael|Ishmael]] „prawdziwą żyłą zło
 
 {{opracowanie
 W filii D-02 opowieść pierwszy raz mówi, skąd L Corp. brało energię. [[faust|Faust]] mówi, że [[anomalie|Anomalie]] nie umierają, a obezwładnione wracają do postaci jaja, czyli jądra. Mówi: „Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Anomalie trzymano w izolatkach, gdzie osłabiało je [[tlumienie-qliphoth|Tłumienie Qliphoth]]. [[yuri|Yuri]] odnosiła tam ich jądra ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Filie miały po kilka pięter, a na każdym rządzi jakaś Anomalia ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+## Zasypanie filii
+
+{{opracowanie
+[[yuri|Yuri]] pamięta, jak upadało L Corp. W filii rozległ się komunikat: „[Rozpoczęto zasypywanie obiektu.]”. Do zamknięcia filii zostały „ledwie trzy minuty”, a drzwi zamykały się na oczach Yuri. Firma zamykała filie, „żeby Anomalie nie wydostały się do Miasta”. Kto nie zdążył wyjść, został pogrzebany, jak koleżanka Yuri, [[alex|Alex]] ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] liczyli, że ktoś ich uratuje, i trzymali Anomalię w ryzach ofiarami. Losowali je spośród siebie, „Na losowaniu pociągnęli parę miesięcy”, aż w końcu się pozabijali ([[twoja-kolej-losowac|Twoja kolej losować]]). Na ich zwłokach leży raport zarządczy z protokołem postępowania z Anomalią ([[anomalie|Anomalie]]).
 }}

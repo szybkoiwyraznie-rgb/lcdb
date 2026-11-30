@@ -3,7 +3,7 @@ typ: pojecie
 slug: anomalie
 tytul: Anomalie
 rodzaj: anomalia
-postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael]
+postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex]
 frakcje: [lobotomy-corporation]
 miejsca: [filie-l-corp]
 tagi: [anomalie, l-corp]
@@ -100,4 +100,24 @@ W tej samej filii obok Peccatulum Obżarstwa pojawiają się dwa kolejne rodzaje
 
 {{model
 Obżarstwo, lenistwo i gniew należą do grzechów głównych. Skoro *peccatulum* znaczy *grzeszek*, każde z tych stworzeń jest jakby małym grzechem z własnym imieniem. Opowieść nie wyjaśniła, ile jest ich rodzajów.
+}}
+
+## Lalka z Gliny Zagłady
+
+{{opracowanie
+Na drugim piętrze Filii D-02, w Korytarzach izolatek 4 i 5, pełne zestawienie przeciwników etapu wymienia Lalkę z Gliny Zagłady. Raz walczą dwie razem z dwoma Peccatulum Gniewu, raz trzy same ([[etap-filia-d-02|Filia D-02]]). Lalka ma główne ciało i głowę jako osobną część. Kłuje Pchnięciem, a drugi cios nazywa się po angielsku Clawing, czyli *drapanie pazurami*. Pojawia się też jako wsparcie innych przeciwników.
+}}
+
+{{model
+Glina i lalka to coś ulepionego na kształt człowieka. Zaraz po tych walkach Grzesznicy spotykają postać „z głową posągu”, a Outis mówi o niej: „Tam jest jeszcze jeden taki jak wcześniej” ([[twoja-kolej-losowac|Twoja kolej losować]]). Może to Lalki z Gliny Zagłady były tymi „wcześniej”. Opowieść tego nie mówi.
+}}
+
+## Protokół postępowania
+
+{{opracowanie
+W [[lobotomy-corporation|L Corp.]] z każdą Anomalią postępowano według protokołu. [[yuri|Yuri]] mówi, że zapisywano go w raporcie zarządczym, a kto miał przydział do Anomalii, ten „zwykle wkuwa to na pamięć do znudzenia”. Pracownicy dostawali też granaty z gazem toksycznym do obezwładniania Anomalii. W filii jeden z nich wybuchł między zwłokami i zatruł Grzeszników ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Yuri wyjaśnia też: „Przy niektórych Anomaliach… protokół postępowania nakazywał regularnie wyznaczać i składać ofiarę”. Co się dzieje bez ofiary, Yuri nie wie, bo „Protokołu zawsze ściśle przestrzegano”. Po zasypaniu filii pracownicy zaczęli składać ofiary z ludzi i losowali je spośród siebie. [[heathcliff|Heathcliff]] odczytuje z ran, że w końcu pozabijali się nawzajem ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}

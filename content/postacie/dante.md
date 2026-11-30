@@ -108,6 +108,10 @@ Widzi wypchane kieszenie Hopkinsa, ale postanawia „nie dawać po sobie poznać
 Gdy macka Anomalii zabija Ayę, Dante widzi łzy Yuri: „Żal mi jej było, ale…”. Mówi wprost: „…Yuri, Hopkinsa i Ayi nie mogę wskrzesić”, i każe szykować się do walki, żeby nie było „kolejnych ofiar” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce pyta, gdzie podziało się ciało Anomalii, i nie dokłada Yuri „zbędnych słów” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Na kolejnym piętrze Faust znów każe mu spojrzeć na gwiazdę. Dante odpowiada: „Coś za wygodnie się mną posługujecie…” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają tylko Yuri w masce i Dante. Pociesza ją: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”, choć wie, że „Yuri słyszy tylko tykanie”. Na jej kamienną twarz nie wie, co powiedzieć, „więc postanowiłem milczeć” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta tylko: „Ofiary z ludzi…?”, a na końcu mówi: „…Chodźmy” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
 ## Relacje
 
 {{opracowanie

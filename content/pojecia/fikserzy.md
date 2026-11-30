@@ -49,3 +49,7 @@ W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystk
 {{opracowanie
 W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” oczekiwali tylko, by prowadziła i wiedziała, jak walczyć z [[anomalie|Anomaliami]]. Gdy Yuri przyznaje, że czegoś nie zna, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. [[aya|Aya]] mówi tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Przy [[vergilius|Vergiliusie]] Hopkins był uprzejmy i pełen zapału. Ostrzeżenie Vergiliusa przed „popychadła z samego dołu” się sprawdza.
 }}
+
+{{opracowanie
+W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szczerze mówiąc, to cud, że w ogóle przyjęli cię do naszego biura”. Biuro kupiło „pewien drogi sprzęt”, maski przeciwgazowe, ale nie dla niej. Yuri wie, że „bez żadnych znajomości trudno, żeby biuro mnie doceniło”. Na zarzut tchórzostwa Hopkins odpowiada: „Fikser i tchórzostwo? Nie gadaj bzdur” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Fikser, który ucieka, by przeżyć, nie jest dla niego tchórzem. Vergilius radził, by Fikserów 8. stopnia „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+}}

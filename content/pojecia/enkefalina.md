@@ -3,7 +3,7 @@ typ: pojecie
 slug: enkefalina
 tytul: Enkefalina
 rodzaj: inne
-postacie: [faust, ishmael, dante, yi-sang, sinclair, gregor, heathcliff]
+postacie: [faust, ishmael, dante, yi-sang, sinclair, gregor, heathcliff, hopkins]
 frakcje: [lobotomy-corporation, limbus-company]
 miejsca: [mephistopheles, filie-l-corp]
 watki: [czego-laknie-mephistopheles]
@@ -46,6 +46,10 @@ Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materi
 
 {{opracowanie
 W filii widać, ile Enkefalina jest warta w Mieście. [[ishmael|Ishmael]] mówi: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush ([[smrod-z-podziemi|Smród z podziemi]]). Weterani z [[g-corp|G Corp.]] zakładają: „I tak przyszliście po Enkefalinę, nie?”, i proponują podział: „Piętro niżej zgarniecie ją bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Enkefalinę zbiera się więc w filiach, a o łup toczą się walki. Korytarze są pełne świeżych zwłok.
+}}
+
+{{opracowanie
+[[hopkins|Hopkins]] po każdej walce wstawał z wypchanymi kieszeniami ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]). Gdy zostawia Grzeszników w trującym gazie, sam mówi, co zbierał: „Ale dzięki wam nieźle się obłowiłem w Enkefalinę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Enkefalina zostaje po walkach z istotami w filii, a kto przy nich stoi, ten może ją zebrać.
 }}
 
 ## Nawiązania literackie i kulturowe

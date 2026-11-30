@@ -45,6 +45,10 @@ Gdy Hopkins przejęzycza się i mówi o Grzesznikach jak o „podwładnych Szkar
 Gdy Faust mówi, że zegar działa „tylko na Grzeszników”, Aya odpowiada: „Aaa~ To nawet lepiej”. Wskrzeszanie wydaje się jej gorsze od śmierci, a dziurę w brzuchu nazywa „akurat fart”. W tej samej chwili „twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch”. Umiera z żartem: „…A nie mówiłam?”, „Ja zawsze… miałam… szczęście…”. [[yuri|Yuri]] krzyczy jej imię, a [[yi-sang|Yi Sang]] stwierdza: „Już skonała”. Dante mówi, że nie może jej wskrzesić ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
 }}
 
+{{opracowanie
+Po jej śmierci [[gregor|Gregor]] zabiera jej maskę przeciwgazową. Gdy Hopkins zostawia Grzeszników w trującym gazie, Gregor oddaje maskę Yuri: „wziąłem to, żeby ci dać pamiątkę po niej…”. Od Hopkinsa i Gregora wiadomo teraz, że Aya „chciała się tobą opiekować”, czyli Yuri ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -52,5 +56,5 @@ Gdy Faust mówi, że zegar działa „tylko na Grzeszników”, Aya odpowiada: �
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Koleżanka z biura. Obie prowadzą Grzeszników do filii, ale „od schodów” prowadzi Yuri. Po śmierci Ayi Yuri „ze łzami w oczach” patrzy na jej zwłoki ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
+**[[yuri|Yuri]].** Koleżanka z biura. Obie prowadzą Grzeszników do filii, ale „od schodów” prowadzi Yuri. Po śmierci Ayi Yuri „ze łzami w oczach” patrzy na jej zwłoki ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Hopkins mówi Yuri, że Aya „uważała, że jesteś słodka, i chciała się tobą opiekować”. Jej maska ratuje Yuri życie w trującym gazie ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}

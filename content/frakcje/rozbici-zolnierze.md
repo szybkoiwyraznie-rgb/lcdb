@@ -8,6 +8,13 @@ postacie: [gregor, faust]
 epizody: [etap-mapa, etap-trojka, etap-przewodnicy, etap-fikserzy-8-stopnia, etap-filia-d-02]
 tagi: [wojna, zaulki]
 interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Przed filią L Corp.
+    zmiana: Pełne zestawienie przeciwników Etapu 1-11 wymienia walki z Rozbitymi Żołnierzami w Holu Zespołu Kontroli, tam, gdzie Grzesznicy walczą z weteranami G Corp., a Były Szef Wydziału G Corp. walczy razem z trzema Rozbitymi Żołnierzami.
+    pewnosc_poprzedniego: 90
+    pewnosc: 95
+    poprzednio: |
+      W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z żołnierzami z rozbitych oddziałów, a połowa z nich miała zdolności nazwane od augmentacji ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii odzywają się Podły weteran i Pyskaty weteran, obaj z G Corp., które opowieść nazywa Upadłym G Corp. Dziwią się: „Ci przy wejściu ich nie załatwili?”. Przy wejściu stali właśnie Rozbici Żołnierze. Weterani mówią też: „Nas porzucili, ledwie przegraliśmy wojnę”, a to pasuje do rozbitego oddziału. Przydomek Podły nosi zarówno weteran, jak i jeden z Rozbitych Żołnierzy. Opowieść nie mówi tylko jednym zdaniem, że Rozbici Żołnierze i weterani to ta sama grupa ([[porzucone-robactwo|Porzucone robactwo]]).
   - data: "2026-11-30 18:00"
     fragment: Opis
     zmiana: W Etapie 1-11 weterani w filii dziwią się, że „Ci przy wejściu” przepuścili Grzeszników — przy wejściu stała ich straż, a celem jest Enkefalina.
@@ -52,8 +59,12 @@ W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] przed filią staje ich 
 W filii Grzesznicy spotykają dwóch weteranów z G Corp., które opowieść nazywa Upadłym G Corp. Dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Ludzie „przy wejściu” to ci, z którymi Grzesznicy walczyli przed filią.
 }}
 
-{{model pewnosc=90 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
-W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z żołnierzami z rozbitych oddziałów, a połowa z nich miała zdolności nazwane od augmentacji ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii odzywają się Podły weteran i Pyskaty weteran, obaj z G Corp., które opowieść nazywa Upadłym G Corp. Dziwią się: „Ci przy wejściu ich nie załatwili?”. Przy wejściu stali właśnie Rozbici Żołnierze. Weterani mówią też: „Nas porzucili, ledwie przegraliśmy wojnę”, a to pasuje do rozbitego oddziału. Przydomek Podły nosi zarówno weteran, jak i jeden z Rozbitych Żołnierzy. Opowieść nie mówi tylko jednym zdaniem, że Rozbici Żołnierze i weterani to ta sama grupa ([[porzucone-robactwo|Porzucone robactwo]]).
+{{opracowanie
+Pełne zestawienie przeciwników Filii D-02 pokazuje, gdzie w filii walczą Rozbici Żołnierze ([[etap-filia-d-02|Filia D-02]]). Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, Grzesznicy staczają z nimi trzy walki: ze Zmroczonym, Zaciętym, Umocnionym, Brudnojęzycznym i Naostrzonym Rozbitym Żołnierzem. To tu Grzesznicy spotykają weteranów z G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). Na drugim piętrze, w Poczekalni dla personelu, Umocniony, Zmroczony i Zacięty walczą u boku Byłego Szefa Wydziału G Corp., dyrektora, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dyrektor ma też zdolność Wzmocnione Ciało: gdy jest ciężko ranny, jego rany po trochu same się zasklepiają, tak jak u augmentowanych żołnierzy.
+}}
+
+{{model pewnosc=95 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
+W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z żołnierzami z rozbitych oddziałów, a połowa z nich miała zdolności nazwane od augmentacji ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii Podły weteran i Pyskaty weteran z Upadłego G Corp. dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Pełne zestawienie przeciwników etapu wymienia w tym miejscu filii trzy walki z samymi Rozbitymi Żołnierzami. Piętro niżej Były Szef Wydziału G Corp. walczy z trzema Rozbitymi Żołnierzami u boku, a o zabitych weteranach mówi „moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Rozbici Żołnierze to ludzie dawnego G Corp. Opowieść nie mówi tylko jednym zdaniem, że każdy Rozbity Żołnierz to weteran G Corp.
 }}
 
 {{model pewnosc=80 pytanie="Czy Rozbici Żołnierze pilnują filii L Corp.?"

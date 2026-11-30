@@ -3,7 +3,7 @@ typ: pojecie
 slug: zegarowa-glowa
 tytul: Zegarowa głowa
 rodzaj: inne
-postacie: [dante, pantera, lew, wilk, faust]
+postacie: [dante, pantera, lew, wilk, faust, hopkins, yuri]
 miejsca: [ciemny-las]
 watki: [utracona-pamiec-dantego]
 tagi: [pamiec, czas]
@@ -36,3 +36,6 @@ Faust mówi o ukryciu głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary 
 W Etapie 1-7 [[faust|Faust]] odpowiada na myśl Dantego („Czy to nie to samo?”), zanim ten cokolwiek powie. Dante dziwi się: „nie zamierzałem mówić tego na głos. Czyżby zegar się zepsuł?”. Zakłada więc, że jego myśli mogą wydostać się na zewnątrz tylko przez tykanie. Faust go wyprowadza z błędu: „Tyle wiem i bez tykania. Faust bowiem wie wszystko” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Grzesznicy rozumieją Dantego, ale inni słyszą tylko zegar. W filii Hopkins dziwi się: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Dante pociesza Yuri, wie, że „Yuri słyszy tylko tykanie”, ale „starałem się, jak mogłem, żeby to do niej dotarło”. Yuri odpowiada: „…Wiem” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}

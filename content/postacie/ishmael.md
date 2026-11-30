@@ -113,6 +113,10 @@ W filii tłumaczy, skąd trupy: „To miejsce stało się teraz prawdziwą żył
 Gdy zegar znów działa, prosi Dantego: „To niech pan szybko cofnie zegar. Chyba od dłuższej chwili mam zwichnięty bark” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po walce z Anomalią słyszała, że Anomalie „są tak potężne, że trudno je w ogóle obezwładnić”. Gdy słyszy, że Tłumienie Qliphoth osłabnie, liczy: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Nie dowierza: „Chcecie powiedzieć, że te stwory nie umierają?”, i pyta, co zrobić, „zanim to jajo znów się obudzi” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
+{{opracowanie
+Na dolnym piętrze pierwsza czuje zapach trucizny: „Zaraz… Co to za zapach?”. Gdy Yuri pyta, czy to grzech, że przeżyła, a Gregor odpowiada: „Grzech. Tutaj owszem”, Ishmael kaszle: „Khe, khe. To akurat zabolało, Gregor…”, i opuszcza głowę ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta, co się dzieje bez ofiary z człowieka, i dopowiada koniec historii: ostatni ocalały włożył na głowę posąg i „myślał, że uniknie złożenia w ofierze” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
 ## Relacje
 
 {{opracowanie

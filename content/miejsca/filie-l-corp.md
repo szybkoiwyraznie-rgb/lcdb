@@ -4,7 +4,7 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
 pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth]
 tagi: [loch, l-corp, ruiny]
@@ -65,4 +65,12 @@ Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dys
 
 {{opracowanie
 W filii mieszka też Anomalia, która zabija [[aya|Ayę]] macką wystrzeloną ze ściany ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce zostaje po niej jajo. Wciąż działa tu Tłumienie Qliphoth, którego L Corp. używało w izolatkach ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Faust mówi, że „Filie Lobotomy zwykle mają po kilka pięter”, a „na każdym piętrze powinna rządzić jakaś Anomalia”. Grzesznicy schodzą „jeszcze jedno piętro niżej” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+Pełne zestawienie przeciwników etapu pokazuje plan filii: na pierwszym piętrze Hol Zespołu Kontroli, Strefa izolatek Zespołu Kontroli, Korytarze izolatek 1 i 2 i Łącznik Zespołu Informacji, na drugim Poczekalnia dla personelu i Korytarze izolatek 4 i 5 ([[etap-filia-d-02|Filia D-02]]). Piętro niżej czeka dawny dyrektor z G Corp. ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dalej leżą zwłoki pracowników L Corp. sprzed lat, a w powietrzu wisi gaz z granatu, który kiedyś wydawano pracownikom ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Filię zasypano, gdy upadało L Corp., „żeby Anomalie nie wydostały się do Miasta”. Część pracowników została w środku ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Losowali spośród siebie ofiary dla Anomalii i w końcu się pozabijali. Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex, koleżanki Yuri ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}

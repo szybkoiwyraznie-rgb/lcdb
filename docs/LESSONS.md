@@ -89,6 +89,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** LC_1_11b to dalszy ciąg etapu 1-11 bez żadnego nagłówka. Fabułę od zestawienia przeciwników dzieliło tylko `---`. Plan `npm run dostawa` skleił więc 383 wiersze fabuły i przeciwników w jedną sekcję `przeciwnicy` (test `##### Umiejętność:` wygrywa z kwestiami), z nazwą bez etapu. Build i tak by ją zatrzymał, bo brama ADR 0019 wymagała `### Etap`.
 - **Zasada:** Plan czytamy wiersz po wierszu, zanim padnie `--zapisz` (1.12): sprawdzamy, czy pierwszy i ostatni wiersz każdej sekcji to faktycznie początek i koniec bloku. Samotne `---` jest granicą miękką, a etap bierze się z ostatniej rozegranej sceny (ADR 0020 p. 8). Archiwum zostaje dosłowne, bez dopisanego nagłówka.
 
+### 1.16. Trzecia część misji przynosi pełne zestawienie przeciwników
+- **Pułapka:** Etap 1-11 przyszedł w trzech częściach, każda z własnym `--- DEPLOYMENT ---`. Pierwsze dwa zestawienia były cząstkowe i miały własną numerację spotkań („Spotkanie 1” w LC_1_11a to w pełnym spisie czwarta walka). Karta etapu, pisana według nich, twierdziła, że zestawienie nie wymienia walk z weteranami G Corp. Trzecie zestawienie (LC_1_11c) wymieniło je jako pierwsze trzy spotkania.
+- **Zasada:** Pełne zestawienie etapu zastępuje cząstkowe, gdy właściciel tak poleci (ADR 0025): stare archiwa `…-przeciwnicy.md` usuwamy `git rm`, nowe zapisujemy dosłownie pod kolejnym numerem, a luki w numeracji nie zapełniamy. Przed usunięciem sprawdzamy, czy każda stara nazwa jest w nowym archiwum. Potem przepisujemy karty według pełnego spisu. Zdania o tym, czego zestawienie „nie wymienia”, piszemy ostrożnie, bo kolejna część misji może je uzupełnić.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

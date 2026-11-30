@@ -20,6 +20,14 @@ sekcje_analizy:
   - "Poziom Osobliwości → Chciwe spojrzenie"
   - "Tylko na Grzeszników → Tylko na Grzeszników"
 utworzono: 2026-11-30
+interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Analiza
+    zmiana: W scenie „Trzeba dalej żyć” Hopkins zostawia Grzeszników na śmierć i odchodzi z Enkefaliną. O zegar nie zabiega, choć miał ku temu okazję.
+    pewnosc_poprzedniego: 45
+    pewnosc: 30
+    poprzednio: |
+      Hopkins wypchał kieszenie łupem z filii, a teraz patrzy na głowę Dantego „z chciwością” i zastanawia się, „Jakie Skrzydło może za tym stać”. Dante wyraźnie się tego boi. Filie przyciągają ludzi, którzy szukają szybkiego zysku, a zegar to dla Hopkinsa technologia na „poziom Osobliwości”. Może to być jednak tylko zachwyt i zazdrość. Hopkins niczego nie zrobił ani nie powiedział, że chce zegar dla siebie.
 ---
 
 ## Treść sceny
@@ -108,8 +116,8 @@ Dante płaci za to sam. Pyta: „…Mój ból nikogo nie obchodzi?”, a po chwi
 [[aya|Aya]] dziwi się: „Takiej technologii w życiu nie widziałam”. [[hopkins|Hopkins]] idzie dalej: „To już p-poziom Osobliwości… Jakie Skrzydło może za tym stać…”. [[osobliwosc|Osobliwość]] to według Ishmael to, dzięki czemu L Corp. wytwarzało energię, a [[skrzydla|Skrzydła]] to wielkie korporacje Miasta. Hopkins od razu myśli, czyja to technologia i ile może być warta. „Hopkins wpatrywał się w moją głowę z chciwością”. Dante widzi to razem z jego wypchanymi kieszeniami ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]) i łapie się za głowę. Na pytanie Rodiona odpowiada tylko: „N-nic takiego”.
 }}
 
-{{model pewnosc=45 pytanie="Czy Hopkins ma chrapkę na zegar Dantego?"
-Hopkins wypchał kieszenie łupem z filii, a teraz patrzy na głowę Dantego „z chciwością” i zastanawia się, „Jakie Skrzydło może za tym stać”. Dante wyraźnie się tego boi. Filie przyciągają ludzi, którzy szukają szybkiego zysku, a zegar to dla Hopkinsa technologia na „poziom Osobliwości”. Może to być jednak tylko zachwyt i zazdrość. Hopkins niczego nie zrobił ani nie powiedział, że chce zegar dla siebie.
+{{model pewnosc=30 pytanie="Czy Hopkins ma chrapkę na zegar Dantego?"
+Hopkins wypchał kieszenie łupem z filii, a potem patrzył na głowę Dantego „z chciwością” i zastanawiał się, „Jakie Skrzydło może za tym stać”. Gdy jednak zostawia Grzeszników w trującym gazie, odchodzi tylko z Enkefaliną: „Ale dzięki wam nieźle się obłowiłem w Enkefalinę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Gdyby chciał zegar, mógł zostać i zaczekać, aż trucizna zrobi swoje. Wybrał szybki zysk i własną skórę. Chciwość z tamtej chwili była najpewniej zachwytem i zazdrością, a nie planem.
 }}
 
 {{opracowanie

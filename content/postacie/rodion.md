@@ -96,6 +96,10 @@ W filii żartuje: „Fuj, robale mają tu chyba niezłą ucztę”. Odkrywa, że
 Po cofnięciu zegara wzdycha: „Ach~ Od razu lżej”. Zauważa, że Dante trzyma się za głowę, i pyta: „Dante? Czemu trzymasz się za głowę?” ([[gwiazda-prawdy|Gwiazda prawdy]]). Ponagla Faust: „To czemu ich zaraz nie wezwiesz, zamiast się guzdrać?” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Na wieść, że na każdym piętrze rządzi Anomalia, woła: „Hę?! Czyli będzie więcej czegoś takiego jak tamto?” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+W trującym gazie zauważa: „Słuchajcie, mnie od dłuższej chwili leci krew z uszu~ To w porządku?”. Hopkinsa pyta: „A czemu ten, co nam to opowiada, ma się świetnie?”, a potem: „Co jest, a my nie mamy takich?” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -89,6 +89,18 @@ W filii zaczepia weteranów G Corp.: „Ej, robale! Te trupy tam z tyłu to wasi
 Po walce z Anomalią dziwi się: „Co jest. Już koniec?”. Tłumienie Qliphoth przekręca: „Co? Kompotu?”. Na wieść o jaju, które się wykluje, klnie: „Że co? Psiakrew, co to za…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
+{{opracowanie
+W trującym gazie pierwszy wybucha na Hopkinsa: „Ty gnoju, wiedziałeś od początku? Ty robalu jeden… Kh…”, i osuwa się na ziemię. Faust tłumaczy, że wzburzenie przyspiesza krążenie trucizny. Hopkins wycofuje się, gdy wyczuwa jego żądzę mordu ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Przy postaci z głową posągu jako jedyny czyta ślady na zwłokach: „Wszystkim wam oczy powysiadały? To rany zadane przez ludzi”. Wyjaśnia, że zasypani pracownicy losowali ofiarę, a wylosowani bronili się: „Jak mam zdychać, to wolę rozwalić łeb temu, kto stoi przede mną”. Gdy Yuri broni Alex, pyta: „A skąd ty to wiesz? Nawet nie masz pewności, czy to naprawdę Alex” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+{{opracowanie
+W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -105,6 +117,14 @@ Po walce z Anomalią dziwi się: „Co jest. Już koniec?”. Tłumienie Qliphot
 
 {{opracowanie
 **[[sinclair|Sinclair]].** Jego ofiara: zabity za to, że stanął w obronie Kierownika.
+}}
+
+{{opracowanie
+**[[hopkins|Hopkins]].** Gdy Hopkins zostawia Grzeszników w trującym gazie, Heathcliff nazywa go gnojem i robalem i chciałby go zabić: „Że takiego gnoja… mamy tak po prostu puścić…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+**[[yuri|Yuri]].** Nie oszczędza jej. Gdy Yuri broni Alex, pyta: „A skąd ty to wiesz?” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
 ## Pierwowzór

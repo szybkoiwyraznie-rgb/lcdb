@@ -17,6 +17,14 @@ sekcje_analizy:
   - "Podwładnych? → Przejęzyczenie"
   - "Wypchane kieszenie → Kieszenie"
 utworzono: 2026-11-30
+interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Analiza
+    zmiana: W scenie „Trzeba dalej żyć” Hopkins przyznaje, że wiedział o truciźnie na dolnym piętrze i miał maskę, a przyszedł, bo chciał zobaczyć, co za jedni jeżdżą ze Szkarłatnym Spojrzeniem.
+    pewnosc_poprzedniego: 50
+    pewnosc: 85
+    poprzednio: |
+      Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, a Aya od razu to tuszuje. Wygląda to tak, jakby Fikserzy wiedzieli, kto naprawdę wynajął ich biuro, i mieli o tym nie mówić. Vergilius „specjalnie załatwił” przewodników ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), więc Hopkins może po prostu uważać go za szefa wyprawy. Równie dobrze to zwykła pochwała człowieka, który Vergiliusa podziwia i chce przy nim wypaść dobrze.
 ---
 
 ## Treść sceny
@@ -54,8 +62,8 @@ Kieszenie miał chyba wypchane, ale postanowiłem nie dawać po sobie poznać, �
 [[aya|Aya]] od razu zbywa sprawę: „Ojej, nasz Hopkins się przejęzyczył… Przeproszę za niego~ He, he”. Zaraz potem zmienia temat i dogryza Hopkinsowi: „Ale czemu tak się guzdrzesz, Hopkins?”. Zamiast tłumaczyć, co miał na myśli, Aya ściąga uwagę na co innego. Słowo „przejęzyczył” znaczy jednak tylko tyle, że Hopkins powiedział coś, czego nie chciał. Nie znaczy, że skłamał.
 }}
 
-{{model pewnosc=50 pytanie="Czy Hopkins wie o wyprawie więcej, niż mówi?"
-Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, a Aya od razu to tuszuje. Wygląda to tak, jakby Fikserzy wiedzieli, kto naprawdę wynajął ich biuro, i mieli o tym nie mówić. Vergilius „specjalnie załatwił” przewodników ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), więc Hopkins może po prostu uważać go za szefa wyprawy. Równie dobrze to zwykła pochwała człowieka, który Vergiliusa podziwia i chce przy nim wypaść dobrze.
+{{model pewnosc=85 pytanie="Czy Hopkins wie o wyprawie więcej, niż mówi?"
+Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, a Aya od razu to tuszuje. Później Hopkins sam przyznaje, że wiedział więcej, niż mówił. Słyszał pogłoski, że „od pewnego piętra wykrywa się coraz wyższe stężenie toksyn”, a jego biuro kupiło maski, i nikogo nie ostrzegł. Wie też, kim są Grzesznicy: „Skoro to wy jeździcie ze Szkarłatnym Spojrzeniem, chciałem zobaczyć, co z was za jedni…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przejęzyczenie zdradziło więc, że Hopkins traktował wyprawę jako wyprawę Vergiliusa. Nie wiadomo tylko, czy wiedział coś jeszcze ponad to.
 }}
 
 {{opracowanie

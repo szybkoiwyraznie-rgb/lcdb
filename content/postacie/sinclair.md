@@ -81,6 +81,10 @@ U celu, gdy Charon chwali się, że „jednak znała drogę”, a Yuri się obur
 Jako pierwszy skarży się na smród filii: „Ugh… Ten zapach… okropny…” ([[smrod-z-podziemi|Smród z podziemi]]). Gdy [[heathcliff|Heathcliff]] mówi, że weterani i tak wbiliby im nóż w plecy, Sinclair jest zaskoczony: „T-tak to miało wyglądać?” ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
+{{opracowanie
+Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On przecież ostrzegał, żeby nie iść dalej…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie

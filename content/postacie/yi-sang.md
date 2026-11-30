@@ -89,6 +89,10 @@ W filii mówi więcej niż kiedykolwiek. O smrodzie mówi: „Woń to taka, że 
 Pyta Faust: „Panno Faust, czyż zegar Kierownika nie zdoła przywrócić im życia?” ([[gwiazda-prawdy|Gwiazda prawdy]]). Gdy Aya pada, stwierdza krótko: „Już skonała” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Faust i Outis myślą to samo, mówi: „Czyż przekazać zamiar, nim padnie słowo, nie jest stanem idealnym?” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym narzędziem. U wszystkich bez wyjątku”, i przypuszcza, że Anomalia uciekła, a nikt nie znał protokołu ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Heathcliff odczyta potem z tych samych śladów, że to ludzie bili ludzi ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
 ## Relacje
 
 {{opracowanie

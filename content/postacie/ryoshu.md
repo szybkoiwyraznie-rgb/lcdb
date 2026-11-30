@@ -81,6 +81,10 @@ W filii odzywa się jednym zdaniem. Hasła Lobotomy Dream i Enkephalin Rush skra
 Gdy Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, łapie go za jedno słowo: „…Podwładnych?”. Aya tłumaczy, że Hopkins „się przejęzyczył” ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]).
 }}
 
+{{opracowanie
+Gdy Gregor prosi: „…Ej, pożyczysz papierosa?”, Ryōshū odpowiada: „…Ten jeden raz”. Gregor kładzie pożyczony papieros na piersi zmarłego dyrektora z G Corp., bo nie chciał dzielić się własnym. Ryōshū prycha: „…Phi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
 ## Relacje
 
 {{opracowanie

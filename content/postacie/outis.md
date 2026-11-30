@@ -81,6 +81,10 @@ W filii zachowuje się jak dowódca. Melduje „Na wprost OPZ”, chwali „spos
 Gdy macka zabija Ayę, pierwsza woła: „Wszyscy, gotowość bojowa”, i prosi Kierownika o rozkazy. Jego decyzję chwali: „Mądra decyzja, Kierowniku”. Hopkinsa, który dziwi się tykaniu, przeszywa „piorunującym spojrzeniem” i przekazuje: „…Rozkaz Kierownika, szeregowcy!”, „Formujemy okrążenie. Cel: OPZ na wprost!” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce zwycięstwo przypisuje „znakomitemu dowodzeniu Kierownika”, a na jego żart odpowiada poważnie: „Wnikliwe jak zawsze, Kierowniku” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej mówi jak żołnierz: „Nie ma głupszej rzeczy niż iść naprzód z wrogiem za plecami”. Faust przyznaje jej rację: „Odebrała pani Faust słowa z ust” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+Na końcu korytarza pierwsza dostrzega postać z głową posągu: „Proszę patrzeć przed siebie, Kierowniku. Tam jest jeszcze jeden taki jak wcześniej”. Gdy wszystko jest jasne, rozstrzyga krótko: „Idziemy. Długo już nie pociągnie” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
 ## Relacje
 
 {{opracowanie

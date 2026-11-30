@@ -10,6 +10,11 @@ frakcje: [lobotomy-corporation]
 pojecia: [fikserzy]
 tagi: [fikserzy, l-corp, autobus, mapa]
 interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Portret
+    zmiana: W Etapie 1-11 Yuri wspomina zasypywanie filii L Corp. Zdążyła wyjść, a koleżanka Alex została w środku. Portret dostał akapit o ocalałej.
+    poprzednio: |
+      Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do pierwszego lochu. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Długo nie mówi, czym się tam zajmowała. W filii zdradza: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, jeśli Yuri wykaże się wynikami.
   - data: "2026-11-29 23:00"
     fragment: Podróż
     zmiana: W scenie „Wycieczka krajoznawcza” okazuje się, że Yuri należy do biura Fikserów, a Vergilius „specjalnie załatwił” przewodników z tego biura — zleceniodawcą jest najpewniej Limbus Company, choć przez biuro.
@@ -23,11 +28,15 @@ utworzono: 2026-11-28
 ## Portret
 
 {{opracowanie
-Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do pierwszego lochu. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Długo nie mówi, czym się tam zajmowała. W filii zdradza: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, jeśli Yuri wykaże się wynikami.
+Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do pierwszego lochu. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Długo nie mówi, czym się tam zajmowała. W filii zdradza: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, jeśli Yuri wykaże się wynikami. Sama nie wierzy, że „bez żadnych znajomości” biuro ją doceni ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
 Na pierwszy rzut oka niepewna i cicha, a jednak nic jej nie rusza: na [[mephistopheles|autobus]] pożerający trupy patrzy „obojętnie”, „jakby znała ten widok”. Rusza ją dopiero to, że ktoś jedzie w złym kierunku. Sama zabiera się do nauczenia [[charon|Charon]] czytania mapy i nie odpuszcza.
+}}
+
+{{opracowanie
+Yuri przeżyła zamknięcie [[lobotomy-corporation|L Corp.]]. Gdy zasypywano filię, „żeby Anomalie nie wydostały się do Miasta”, drzwi zamykały się na jej oczach, a koleżanka [[alex|Alex]] wołała: „Yuri, nie zostawiaj mnie! Yuri!”. Yuri wyszła, Alex nie. Od tamtej pory pyta: „To grzech, że przeżyłam?”. Najpewniej pracowała w tej samej Filii D-02, do której teraz prowadzi Grzeszników ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[twoja-kolej-losowac|Twoja kolej losować]]). Gdy jest jej ciężko, nie płacze, tylko pracuje: „z kamienną twarzą” niesie na plecach martwych Grzeszników.
 }}
 
 ## Podróż
@@ -74,6 +83,14 @@ Nie wierzy, że zegar Dantego da się cofnąć: „Cofnie? Ten zegar naprawdę d
 Po walce to ona „bez sił” wskazuje jajo w kącie. Dante myślał, że śmierć Ayi „mocno nią wstrząsnęła”, ale widzi, „jak uparcie stara się trzymać”. Yuri wie, że jajo „wykluje się. Jeśli w tym miejscu minie dość czasu”. Pierwszy raz mówi, czym zajmowała się w L Corp.: „Kiedyś moją pracą było odnosić takie jądra do izolatek… A teraz wszystko na odwrót”. Zna też zespół After: „Pamiętam, że wspominano o nim przy szkoleniu” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej mówi: „Nie sądziłam, że jeszcze tu wrócę”. Ze szkolenia wie również, że „zespół Before robi wcześniej rozpoznanie” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+Przy dawnych zwłokach pracowników L Corp. poprawia się w pół słowa: „To nasi… nie, to zwłoki pracowników L Corp…”. Objaśnia, czym jest raport zarządczy z protokołem postępowania z Anomalią, i rozpoznaje granat z gazem toksycznym, „kiedyś wydawali je pracownikom”. Gdy pyta Hopkinsa, czemu nie ostrzegł, słyszy, że jest balastem, i milknie. Zakłada maskę po Ayi, którą daje jej Gregor, i mówi: „…Wiem”. Potem wraca myślami do dnia zasypania filii: „Do zamknięcia filii zostały ledwie trzy minuty…”, i pyta: „To grzech, że przeżyłam?”. Dante wie, że Yuri słyszy tylko tykanie, ale ona i tak odpowiada mu „…Wiem”. Gdy trucizna się rozwiewa, zdejmuje maskę i pomaga zanieść Grzeszników do wskrzeszenia ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Wyjaśnia, że przy niektórych Anomaliach protokół „nakazywał regularnie wyznaczać i składać ofiarę”, i domyśla się: „…I w końcu zaczęliście składać ofiary z ludzi. Tak?”. Na identyfikatorze w dłoni postaci z głową posągu widzi imię Alex. Nie wierzy, że „Alex nigdy by nie zabiła drugiego człowieka, żeby samej przeżyć…”. Zostaje przy niej, gdy inni idą dalej, i mówi: „To nie była twoja wina… Wiesz o tym, prawda?”. Postać prosi: „Zostaw mnie, Yuri…” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -89,13 +106,21 @@ Po walce to ona „bez sił” wskazuje jajo w kącie. Dante myślał, że śmie
 }}
 
 {{opracowanie
-**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”. W filii Hopkins pokazuje jej inną twarz: wytyka, że wzięto ją, „pióro upadłego Skrzydła”, tylko dla jej wiedzy o Anomaliach. Aya prosi go tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Aya ginie w filii, a Yuri płacze nad jej zwłokami ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
+**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”. W filii Hopkins pokazuje jej inną twarz: wytyka, że wzięto ją, „pióro upadłego Skrzydła”, tylko dla jej wiedzy o Anomaliach. Aya prosi go tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Aya ginie w filii, a Yuri płacze nad jej zwłokami ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Potem Hopkins zostawia Yuri w trującym gazie i mówi jej, że „to cud, że w ogóle przyjęli cię do naszego biura”. Od niego Yuri słyszy też, że Aya „chciała się tobą opiekować” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
-**[[gregor|Gregor]].** Gdy mówi o piętnie „z upadłego Skrzydła”, od razu przeprasza Yuri: „Ach… przepraszam. Nie pomyślałem”. Oboje wyszli z upadłych Skrzydeł ([[porzucone-robactwo|Porzucone robactwo]]).
+**[[gregor|Gregor]].** Gdy mówi o piętnie „z upadłego Skrzydła”, od razu przeprasza Yuri: „Ach… przepraszam. Nie pomyślałem”. Oboje wyszli z upadłych Skrzydeł ([[porzucone-robactwo|Porzucone robactwo]]). W trującym gazie Gregor oddaje jej maskę po Ayi i odpowiada na jej pytanie o grzech: „Trzeba dalej żyć, bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
 **[[yi-sang|Yi Sang]].** Broni jej przed Hopkinsem i mówi, że nie ma „powodu się obwiniać”. Yuri mu dziękuje ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+{{opracowanie
+**[[alex|Alex]].** Koleżanka z L Corp., którą Yuri zostawiła za zamykającymi się drzwiami filii. W Filii D-02 Yuri znajduje jej identyfikator w dłoni postaci z głową posągu i mówi jej, że to nie była jej wina ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+{{opracowanie
+**[[heathcliff|Heathcliff]].** Odbiera jej złudzenia co do Alex: „A skąd ty to wiesz? Nawet nie masz pewności, czy to naprawdę Alex” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}

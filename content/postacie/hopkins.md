@@ -9,12 +9,18 @@ miejsca: [filie-l-corp]
 pojecia: [fikserzy]
 tagi: [fikserzy, l-corp, loch]
 utworzono: 2026-11-29
+interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Portret
+    zmiana: W Etapie 1-11 Hopkins wie o truciźnie, zakłada maskę i zostawia Grzeszników i Yuri na śmierć, z kieszeniami pełnymi Enkefaliny. Portret dostał tę stronę Hopkinsa.
+    poprzednio: |
+      Fikser ósmego stopnia ([[fikserzy|Fikserzy]]) z tego samego biura co [[yuri|Yuri]]. [[faust|Faust]] mówi o nim i o [[aya|Ayi]], że to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Na widok [[vergilius|Vergiliusa]] jąka się z przejęcia. Zwraca się do niego przydomkiem, „Szkarłatne Spojrzenie, proszę pana!”, i melduje się jak żołnierz: „Tak jest! Spiszemy się na medal”.
 ---
 
 ## Portret
 
 {{opracowanie
-Fikser ósmego stopnia ([[fikserzy|Fikserzy]]) z tego samego biura co [[yuri|Yuri]]. [[faust|Faust]] mówi o nim i o [[aya|Ayi]], że to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Na widok [[vergilius|Vergiliusa]] jąka się z przejęcia. Zwraca się do niego przydomkiem, „Szkarłatne Spojrzenie, proszę pana!”, i melduje się jak żołnierz: „Tak jest! Spiszemy się na medal”.
+Fikser ósmego stopnia ([[fikserzy|Fikserzy]]) z tego samego biura co [[yuri|Yuri]]. [[faust|Faust]] mówi o nim i o [[aya|Ayi]], że to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Na widok [[vergilius|Vergiliusa]] jąka się z przejęcia. Zwraca się do niego przydomkiem, „Szkarłatne Spojrzenie, proszę pana!”, i melduje się jak żołnierz: „Tak jest! Spiszemy się na medal”. Przy Vergiliusie uprzejmy i przejęty, przy słabszych lodowaty. W filii zbiera po walkach [[enkefalina|Enkefalinę]] do kieszeni. Wie o truciźnie na dolnym piętrze i ma maskę przeciwgazową, ale nikogo nie ostrzega. Zostawia Grzeszników i Yuri na śmierć: „Uduszenie to wstyd, więc w raporcie napiszę, że zaginęliście” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Tchórzem się nie czuje: „Fikser i tchórzostwo? Nie gadaj bzdur”.
 }}
 
 ## Podróż
@@ -41,6 +47,10 @@ Po kolejnej walce chwali Grzeszników: „Jak przystało na podwładnych Szkarł
 Na widok cofania zegara mówi: „To już p-poziom Osobliwości… Jakie Skrzydło może za tym stać…”. „Hopkins wpatrywał się w moją głowę z chciwością”, zauważa Dante, i łapie się za głowę ([[gwiazda-prawdy|Gwiazda prawdy]]). Po śmierci Ayi Hopkins nie mówi o niej ani słowa. Gdy Outis wydaje rozkaz Kierownika, dziwi się tylko: „To tykanie da się zrozumieć…?”. Outis przeszywa go „piorunującym spojrzeniem” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
 }}
 
+{{opracowanie
+Na dolnym piętrze, gdy Ishmael czuje dziwny zapach, Hopkins mówi: „…Nasze biuro sprawiło sobie ostatnio pewien drogi sprzęt”. Słyszał pogłoski, że „od pewnego piętra wykrywa się coraz wyższe stężenie toksyn”, a teraz ma już na twarzy maskę przeciwgazową. Spokojnie objaśnia, że „przy długotrwałym narażeniu organizm zaczyna bez przerwy krwawić”. Yuri pyta, czemu nie powiedział wcześniej, a on nazywa ją balastem i dodaje o Ayi: „teraz nie żyje, więc co to kogo obchodzi”. Przyznaje, że chciał zobaczyć, co za jedni jeżdżą ze Szkarłatnym Spojrzeniem. Wycofuje się, gdy wyczuwa żądzę mordu: „Ale dzięki wam nieźle się obłowiłem w Enkefalinę”, „w raporcie napiszę, że zaginęliście”, „No to pa” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -48,13 +58,17 @@ Na widok cofania zegara mówi: „To już p-poziom Osobliwości… Jakie Skrzyd�
 }}
 
 {{opracowanie
-**[[aya|Aya]].** Fikserka z tego samego biura i tego samego stopnia. On jest przejęty, ona spokojna. Gdy się przejęzycza, Aya go kryje. Ginie w filii na jego oczach ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
+**[[aya|Aya]].** Fikserka z tego samego biura i tego samego stopnia. On jest przejęty, ona spokojna. Gdy się przejęzycza, Aya go kryje. Ginie w filii na jego oczach ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Długo o niej nie wspomina. Potem mówi Yuri, że Aya „chciała się tobą opiekować… ale teraz nie żyje, więc co to kogo obchodzi” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Koleżanka z biura, ale dla niego przede wszystkim narzędzie. Wzięli ją, „pióro upadłego Skrzydła”, bo miała znać filie. Gdy przyznaje, że czegoś nie zna, twarz Hopkinsa wykrzywia się lodowato ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+**[[yuri|Yuri]].** Koleżanka z biura, ale dla niego przede wszystkim narzędzie. Wzięli ją, „pióro upadłego Skrzydła”, bo miała znać filie. Gdy przyznaje, że czegoś nie zna, twarz Hopkinsa wykrzywia się lodowato ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W trującym gazie nazywa ją balastem, „po którym nikt niczego się nie spodziewał”, i zostawia ją na śmierć ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
 **[[dante|Dante]].** Na głowę Kierownika patrzy „z chciwością” i zastanawia się, „Jakie Skrzydło może za tym stać”. Dante próbuje „nie zwracać na to uwagi”, ale znów widzi jego wypchane kieszenie i łapie się za głowę ([[gwiazda-prawdy|Gwiazda prawdy]]).
+}}
+
+{{opracowanie
+**[[heathcliff|Heathcliff]].** Nazywa Hopkinsa gnojem i robalem, a potem „Tchórzliwy gnój…”. Hopkins wyczuwa jego żądzę mordu i szybko się wycofuje ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}

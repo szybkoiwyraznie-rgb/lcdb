@@ -14,6 +14,11 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Portret
+    zmiana: W Etapie 1-11 dawny dyrektor nazywa Gregora kierownikiem działu, mówi o jego ucieczce z G Corp., a Gregor przyznaje, że sprzedał medal i że wojna skończyła się dziesięć lat temu.
+    poprzednio: |
+      Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie był i on. Faust mówi, że tam „większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. Weterani z robaczymi głowami znają jego twarz.
   - data: "2026-11-30 18:00"
     fragment: Podróż
     zmiana: W Etapie 1-11 weterani wspominają front i przegraną wojnę, a Gregor mówi, że jego „też porzucili”.
@@ -45,7 +50,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie był i on. Faust mówi, że tam „większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. Weterani z robaczymi głowami znają jego twarz.
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał „Dawno temu”, bo trzeba było zapłacić czynsz za mieszkanie. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 ## Akta Grzesznika
@@ -120,6 +125,14 @@ W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”
 Cofaniem zegara chwali się przed Yuri: „Żeby tylko cofnąć! Szef ma niesamowitą moc” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po śmierci Ayi najpierw milczy, a potem jąka się: „S-spokojnie… W-właśnie w takiej chwili trzeba trzymać nerwy na wodzy, nie?”. Wątpi, czy to, co nadciąga, w ogóle można nazwać osobą ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce gasi żarty Dantego i Outis o Anomalii, która uleciała w niebo: „…Nie widzicie, jaki gruby strop mamy nad głową?”. O łączności tylko z autobusu mówi: „…No tak, mogłem się domyślić” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej pyta Faust, skąd ma takie informacje, i sam odpowiada: „…Czyli wiesz to tylko dlatego, że masz swoje dojścia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+Piętro niżej z ciemności wychodzi weteran z odznaką i pyta: „…Kierownik działu Gregor?”. To jego dawny dyrektor z G Corp. Wyrzuca mu, że „sam uciekłeś”, a teraz zabił „dawnych towarzyszy broni, moich ludzi”. Gregor odpowiada, że „wojna skończyła się dziesięć lat temu”, ale przyznaje: „ja też niewiele się różnię”. Po walce dyrektor ostrzega go: „Nie idź dalej… Tam jest piekło” i pyta, czy sprzedał nawet honor. Gregor odpowiada: „Dawno temu, razem z medalem”. Medal poszedł na zaległy czynsz za mieszkanie. Gdy dyrektor umiera, nazywając ich wszystkich „obrzydliwym robactwem”, Gregor pożycza papierosa od Ryōshū, zapala go i rzuca zmarłemu na pierś ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+{{opracowanie
+Gdy Hopkins zostawia ich w trującym gazie, Gregor wyjmuje maskę przeciwgazową, którą wziął po śmierci Ayi: „Ech, wziąłem to, żeby ci dać pamiątkę po niej…”. Oddaje ją Yuri, choć sam się dusi, i uspokaja ją: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Na pytanie Yuri, czy przeżycie to grzech, odpowiada: „Kh… Grzech. Tutaj owszem”. Zaraz jednak dodaje: „Trzeba dalej żyć, bezczelnie i uparcie” i „jak będziesz się obwiniać o każdą rzecz z osobna… serce ci tego nie wytrzyma…”. Potem przestaje oddychać ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -131,7 +144,7 @@ Cofaniem zegara chwali się przed Yuri: „Żeby tylko cofnąć! Szef ma niesamo
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”.
+**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
@@ -148,6 +161,10 @@ Cofaniem zegara chwali się przed Yuri: „Żeby tylko cofnąć! Szef ma niesamo
 
 {{opracowanie
 **[[outis|Outis]].** Upomina go, że „Prowokowanie wroga nic dobrego nie przyniesie”, a on odpowiada: „Skoro sama byłaś w wojsku, to wiesz” ([[porzucone-robactwo|Porzucone robactwo]]). Wie o jej przeszłości więcej niż inni.
+}}
+
+{{opracowanie
+**[[ryoshu|Ryōshū]].** Pożycza od niej papierosa, żeby położyć go na piersi zmarłego dyrektora. Ona zgadza się: „…Ten jeden raz”, a potem tylko prycha ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 ## Pierwowzór

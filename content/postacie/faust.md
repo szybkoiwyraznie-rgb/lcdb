@@ -114,6 +114,10 @@ Po walce wybiera miejsce i każe Dantemu zamknąć oczy i „odszukać gwiazdę,
 Po walce tłumaczy, czym jest [[tlumienie-qliphoth|Tłumienie Qliphoth]] i że osłabnie, gdy odzyskają więcej Złotych Gałęzi. Nazywa jajo „jądro Anomalii” i mówi: „Anomalie nie umierają”. Wie, że jajo zabierze dział Limbus Company, ale przyznaje: „Łączność… jest możliwa z Mephistophelesa” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej Gregor pyta, skąd zna rozkład filii. Faust odpowiada: „Faust wie wszystko”, a gdy Yuri wspomina rozpoznanie zespołu Before, tylko zaznacza: „Faust nie powiedziała nic nieprawdziwego”. Na koniec znów mówi: „…Dante, czas spojrzeć na gwiazdę” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
+{{opracowanie
+W trującym gazie stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposażenia”. Gdy Heathcliff wybucha i pada, wyjaśnia: „Wzburzenie przyspiesza przepływ krwi. Czyli trucizna szybciej się rozchodzi”, i radzi oddychać jak najwolniej ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -58,3 +58,7 @@ Granica z filii nie jest ostateczna. Faust każe Dantemu zamknąć oczy i „ods
 {{opracowanie
 Na pytanie [[yi-sang|Yi Sanga]], czy zegar przywróci życie Fikserom, Faust odpowiada: „Zegar działa tylko na Grzeszników” ([[gwiazda-prawdy|Gwiazda prawdy]]). Chwilę później ginie [[aya|Aya]], a Dante mówi: „…Yuri, Hopkinsa i Ayi nie mogę wskrzesić” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Ishmael liczy już, że gdy Anomalie przybiorą na sile, „może nie wystarczyć nawet sto razy umrzeć i wstać” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
+
+{{opracowanie
+Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Grzesznicy umierają od trucizny jeden po drugim. Dante mówi: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Hopkins nie wie o tej furtce. Odchodzi w przekonaniu, że Grzesznicy umrą: „Uduszenie to wstyd, więc w raporcie napiszę, że zaginęliście”.
+}}
