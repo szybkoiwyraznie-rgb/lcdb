@@ -6,7 +6,7 @@ rodzaj: loch
 frakcja: lobotomy-corporation
 postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [anomalie, zlote-galezie, enkefalina, ego]
+pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth]
 tagi: [loch, l-corp, ruiny]
 utworzono: 2026-11-28
 ---
@@ -60,5 +60,9 @@ W Etapie 1-10, „Tuż przed wejściem do filii L Corp.”, [[vergilius|Vergiliu
 ## Filia D-02
 
 {{opracowanie
-Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]).
+Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]). Dopiero gwiazda, którą Dante odszukuje w ciemności, pozwala mu cofać zegar także w lochu ([[gwiazda-prawdy|Gwiazda prawdy]]).
+}}
+
+{{opracowanie
+W filii mieszka też Anomalia, która zabija [[aya|Ayę]] macką wystrzeloną ze ściany ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce zostaje po niej jajo. Wciąż działa tu Tłumienie Qliphoth, którego L Corp. używało w izolatkach ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Faust mówi, że „Filie Lobotomy zwykle mają po kilka pięter”, a „na każdym piętrze powinna rządzić jakaś Anomalia”. Grzesznicy schodzą „jeszcze jedno piętro niżej” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}

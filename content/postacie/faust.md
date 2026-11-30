@@ -106,6 +106,14 @@ Przed filią przedstawia czekających: „To Fikserzy z tego samego biura co pan
 W filii mówi: „Przypominam raz jeszcze: kto tu zginie, ten nie wróci do życia nawet po walce”. Nie wyjaśnia tego Fikserom, którzy biorą jej słowa za żart. Pierwsza zauważa: „Chwileczkę… te zwłoki są jeszcze ciepłe” ([[smrod-z-podziemi|Smród z podziemi]]). O Yi Sangu mówi: „Tylko ostatnio trochę… się zmienił”. Gdy Yuri nie poznaje stworzeń, Faust przypuszcza, że to istoty „wywodzące się z Anomalii… a może wręcz odrębny gatunek” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+{{opracowanie
+Po walce wybiera miejsce i każe Dantemu zamknąć oczy i „odszukać gwiazdę, która kryje się w ciemności”, „Gwiazdę prawdy”. Wyjaśnia: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Na pytanie, czy to boli, odpowiada ostrożnie: „Jeśli chodzi tylko o odszukanie gwiazdy, to nie boli”. Yi Sangowi wyjaśnia: „Zegar działa tylko na Grzeszników” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po śmierci Ayi pierwsza rozpoznaje sprawcę: „Najpewniej mamy do czynienia z Anomalią” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
+}}
+
+{{opracowanie
+Po walce tłumaczy, czym jest [[tlumienie-qliphoth|Tłumienie Qliphoth]] i że osłabnie, gdy odzyskają więcej Złotych Gałęzi. Nazywa jajo „jądro Anomalii” i mówi: „Anomalie nie umierają”. Wie, że jajo zabierze dział Limbus Company, ale przyznaje: „Łączność… jest możliwa z Mephistophelesa” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej Gregor pyta, skąd zna rozkład filii. Faust odpowiada: „Faust wie wszystko”, a gdy Yuri wspomina rozpoznanie zespołu Before, tylko zaznacza: „Faust nie powiedziała nic nieprawdziwego”. Na koniec znów mówi: „…Dante, czas spojrzeć na gwiazdę” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie

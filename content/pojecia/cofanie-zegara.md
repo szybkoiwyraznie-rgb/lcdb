@@ -3,7 +3,7 @@ typ: pojecie
 slug: cofanie-zegara
 tytul: Cofanie zegara
 rodzaj: zjawisko
-postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya]
+postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya, ishmael, yuri, yi-sang]
 miejsca: [mephistopheles, filie-l-corp]
 watki: [gdzie-jest-gwiazda]
 tagi: [zegar, bol, czas]
@@ -39,4 +39,22 @@ Ceną jest ból, „przy którym człowiek chciałby po prostu umrzeć”. Mię�
 
 {{opracowanie
 W filii [[faust|Faust]] ostrzega: „Przypominam raz jeszcze: kto tu zginie, ten nie wróci do życia nawet po walce”. Cofanie zegara ma więc granicę: w filiach L Corp. nie działa, przynajmniej nie po walce. Słowa „raz jeszcze” znaczą, że Faust mówi to nie pierwszy raz. [[hopkins|Hopkins]] i [[aya|Aya]] nie wiedzą, że Grzesznicy w ogóle wracają do życia. Aya bierze ostrzeżenie za „modny dowcip”, a [[dante|Dante]] postanawia „siedzieć cicho” ([[smrod-z-podziemi|Smród z podziemi]]).
+}}
+
+## Gwiazda w lochu
+
+{{dostawa
+:::zapis
+**Faust:** Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy.
+:::
+}}
+
+{{opracowanie
+Granica z filii nie jest ostateczna. Faust każe Dantemu zamknąć oczy i „odszukać gwiazdę, która kryje się w ciemności”. Gdy Dante ją znajduje, światło widzą wszyscy, a zegar znów działa w lochu. Grzesznicy od razu z tego korzystają. [[ishmael|Ishmael]] prosi o cofnięcie zegara, bo ma „zwichnięty bark”, więc zegar także leczy. [[yuri|Yuri]] nie dowierza: „Ten zegar naprawdę da się cofnąć?”. Dante znów płaci bólem: „Ja tu zaraz umrę…” ([[gwiazda-prawdy|Gwiazda prawdy]]; [[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]). Na kolejnym piętrze Faust mówi znowu: „…Dante, czas spojrzeć na gwiazdę” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+## Tylko na Grzeszników
+
+{{opracowanie
+Na pytanie [[yi-sang|Yi Sanga]], czy zegar przywróci życie Fikserom, Faust odpowiada: „Zegar działa tylko na Grzeszników” ([[gwiazda-prawdy|Gwiazda prawdy]]). Chwilę później ginie [[aya|Aya]], a Dante mówi: „…Yuri, Hopkinsa i Ayi nie mogę wskrzesić” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Ishmael liczy już, że gdy Anomalie przybiorą na sile, „może nie wystarczyć nawet sto razy umrzeć i wstać” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}

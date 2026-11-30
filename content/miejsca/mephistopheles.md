@@ -122,3 +122,9 @@ Mefistofeles to diabeł z [[faust-goethego|Fausta Goethego]], z którym doktor F
 {{opracowanie
 W Etapie 1-1 autobus przejeżdża przez przeszkodę, po której Charon musi zmyć z szyby „grudy”. W środku dochodzi do pierwszej rzezi między pasażerami. [[vergilius|Vergilius]] ogłasza wtedy pierwszą zasadę: „W autobusie nie słychać szczęku broni” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]], [[zasada-pierwsza|Zasada pierwsza]]).
 }}
+
+## Łączność z firmą
+
+{{opracowanie
+W filii L Corp. Grzesznicy znajdują jajo Anomalii, które ma zabrać osobny dział [[limbus-company|Limbus Company]]. [[rodion|Rodion]] pyta, czemu Faust od razu go nie wezwie. [[faust|Faust]] odpowiada: „Łączność… jest możliwa z Mephistophelesa”. Autobus jest więc jedynym miejscem, z którego Grzesznicy mogą się porozumieć z firmą. Faust uspokaja, że po znalezieniu Złotej Gałęzi „i tak będziemy musieli wrócić, czy się to komuś podoba, czy nie” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}

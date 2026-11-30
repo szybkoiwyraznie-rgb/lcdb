@@ -92,6 +92,10 @@ To ona pierwsza dostrzega przez okno ludzi z owadzimi głowami i się wzdryga. P
 W filii żartuje: „Fuj, robale mają tu chyba niezłą ucztę”. Odkrywa, że Gregor boi się robaków, i podtyka mu martwego robala z okrzykiem „Ta-dam!!!”. Gdy widzi jego reakcję, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]). Nie zna wojskowego skrótu OPZ i pyta o niego szeptem ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
+{{opracowanie
+Po cofnięciu zegara wzdycha: „Ach~ Od razu lżej”. Zauważa, że Dante trzyma się za głowę, i pyta: „Dante? Czemu trzymasz się za głowę?” ([[gwiazda-prawdy|Gwiazda prawdy]]). Ponagla Faust: „To czemu ich zaraz nie wezwiesz, zamiast się guzdrać?” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Na wieść, że na każdym piętrze rządzi Anomalia, woła: „Hę?! Czyli będzie więcej czegoś takiego jak tamto?” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie

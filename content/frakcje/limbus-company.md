@@ -3,7 +3,7 @@ typ: frakcja
 slug: limbus-company
 tytul: Limbus Company
 rodzaj: korporacja
-postacie: [yi-sang, faust, don-quixote, ryoshu, meursault, hong-lu, heathcliff, ishmael, rodion, sinclair, outis, gregor, dante]
+postacie: [yi-sang, faust, don-quixote, ryoshu, meursault, hong-lu, heathcliff, ishmael, rodion, sinclair, outis, gregor, dante, yuri]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 konteksty: [boska-komedia]
 tagi: [grzesznicy, autobus]
@@ -44,4 +44,21 @@ W samej opowieści nazwa firmy pada po raz pierwszy w Etapie 1-5. [[yuri|Yuri]],
 
 {{model
 Firma, której autobus ma przewieźć Dantego i Grzeszników przez Piekło, nosi imię pierwszego kręgu Piekła z poematu. Pasuje to do innych imion z *Boskiej komedii*: Dantego, Vergiliusa i Charon. Opowieść nie wyjaśniła, skąd firma wzięła nazwę.
+}}
+
+## Zespoły After i Before
+
+{{dostawa
+:::zapis
+**Faust:** Limbus Company ma osobny dział, który zajmuje się takimi Anomaliami. To oni je zabiorą.
+**Yuri:** To ten… zespół After? Pamiętam, że wspominano o nim przy szkoleniu.
+:::
+}}
+
+{{opracowanie
+W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i dwunastu Grzeszników. [[faust|Faust]] mówi, że firma „ma osobny dział, który zajmuje się takimi Anomaliami”. Ten dział zabiera jądra [[anomalie|Anomalii]]. [[yuri|Yuri]] zna jego nazwę ze szkolenia: zespół After. Wezwać go można tylko z [[mephistopheles|Mephistophelesa]] ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej Yuri wspomina drugi dział: „Na szkoleniu mówili, że zespół Before robi wcześniej rozpoznanie”. Gregor wnioskuje, że wiedza Faust o piętrach filii to jej „dojścia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company.
 }}

@@ -9,6 +9,7 @@
  *   --rozdzial <slug>   rozdział do nazw archiwów (domyślnie: z nagłówka fabuły „# Limbus Company — <rozdział>”,
  *                       a bez niego — rozdział ostatniej rozegranej sceny)
  *   --data RRRR-MM-DD   data w nazwach (domyślnie: dziś, UTC)
+ *   --etap N-M          etap dostawy bez żadnego nagłówka etapu (domyślnie: etap ostatniej rozegranej sceny)
  *
  * Nazwa pliku dostawy nie ma znaczenia — rodzaj każdej sekcji rozpoznaje się po treści.
  * Sekcja nierozpoznana zatrzymuje zapis: nowy rodzaj materiału wymaga decyzji (nowe ADR).
@@ -29,10 +30,10 @@ const opcja = (nazwa) => {
   return i >= 0 ? argumenty[i + 1] : undefined;
 };
 const zapisz = argumenty.includes('--zapisz');
-const plik = argumenty.find((a, i) => !a.startsWith('--') && !['--rozdzial', '--data'].includes(argumenty[i - 1]));
+const plik = argumenty.find((a, i) => !a.startsWith('--') && !['--rozdzial', '--data', '--etap'].includes(argumenty[i - 1]));
 
 if (!plik || !fs.existsSync(plik)) {
-  console.error('Użycie: npm run dostawa -- <plik dostawy> [--rozdzial <slug>] [--data RRRR-MM-DD] [--zapisz]');
+  console.error('Użycie: npm run dostawa -- <plik dostawy> [--rozdzial <slug>] [--data RRRR-MM-DD] [--etap N-M] [--zapisz]');
   process.exit(1);
 }
 
@@ -49,7 +50,14 @@ const istniejace = wczytajZapisy({ root: ROOT });
 const nastepnyNumer = 1 + Math.max(0, ...[...istniejace.keys()]
   .map((k) => Number(path.basename(k).match(/^\d{4}-\d{2}-\d{2}-(\d{3})-/)?.[1] ?? 0)));
 
-const sekcje = rozdzielDostawe(fs.readFileSync(plik, 'utf8'));
+// Dostawa bez nagłówka etapu (LC_1_11b) to dalszy ciąg misji ostatniej rozegranej sceny.
+function domyslnyEtap() {
+  const postep = wczytajPostep({ root: ROOT });
+  const scena = wczytajStrony({ root: ROOT }).find((s) => s.typ === 'scena' && s.slug === postep?.ostatnia_scena);
+  return String(scena?.numer_sceny ?? '').replace(/[a-z]$/, '') || null;
+}
+
+const sekcje = rozdzielDostawe(fs.readFileSync(plik, 'utf8'), { etapDomyslny: opcja('--etap') ?? domyslnyEtap() });
 const rozdzial = opcja('--rozdzial') ?? rozdzialDostawy(sekcje) ?? domyslnyRozdzial();
 console.log(`Dostawa ${path.basename(plik)}: ${sekcje.length} sekcj(e/i), rozdział „${rozdzial}”, data ${data}\n`);
 

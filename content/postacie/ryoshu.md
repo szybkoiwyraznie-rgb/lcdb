@@ -77,6 +77,10 @@ W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryosh
 W filii odzywa się jednym zdaniem. Hasła Lobotomy Dream i Enkephalin Rush skraca po swojemu: „L.D., E.R.… Zgrabne skróty…”. Ishmael zauważa: „siedziała cicho, a jak już się odezwała…” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}
 
+{{opracowanie
+Gdy Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, łapie go za jedno słowo: „…Podwładnych?”. Aya tłumaczy, że Hopkins „się przejęzyczył” ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]).
+}}
+
 ## Relacje
 
 {{opracowanie

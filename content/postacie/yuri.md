@@ -23,7 +23,7 @@ utworzono: 2026-11-28
 ## Portret
 
 {{opracowanie
-Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do pierwszego lochu. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Nie mówi, czym się tam zajmowała. Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, jeśli Yuri wykaże się wynikami.
+Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do pierwszego lochu. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Długo nie mówi, czym się tam zajmowała. W filii zdradza: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, jeśli Yuri wykaże się wynikami.
 }}
 
 {{opracowanie
@@ -66,6 +66,14 @@ Yuri też ma 8. stopień. Przed zejściem Vergilius mówi Dantemu w cztery oczy,
 W filii ogląda zwłoki „z posępną miną” i z ulgą stwierdza: „To nie są nasi… to znaczy pracownicy Lobotomy Corporation” ([[smrod-z-podziemi|Smród z podziemi]]). Po walce z weteranami G Corp. milczy, gdy Gregor mówi o piętnie „z upadłego Skrzydła”. Potem odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” ([[porzucone-robactwo|Porzucone robactwo]]). Gdy Grzesznicy trafiają na nieznane stworzenia, przyznaje: „Ja… nigdy czegoś takiego nie widziałam…”. [[hopkins|Hopkins]] przypomina jej lodowato, po co biuro wzięło „pióro upadłego Skrzydła”: miała „Prowadzić” i mówić, jak walczyć z Anomaliami. Yuri jąka się i milknie. Bronią jej Faust i Yi Sang ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+{{opracowanie
+Nie wierzy, że zegar Dantego da się cofnąć: „Cofnie? Ten zegar naprawdę da się cofnąć?” ([[gwiazda-prawdy|Gwiazda prawdy]]). Chwilę później macka Anomalii zabija [[aya|Ayę]]. Yuri krzyczy: „Pani Ayo!!” i „ze łzami w oczach” patrzy to na zwłoki, to na Grzeszników. Dante mówi, że Fikserów nie może wskrzesić, a Yuri na rozkaz Outis odpowiada tylko: „…Dobrze” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
+}}
+
+{{opracowanie
+Po walce to ona „bez sił” wskazuje jajo w kącie. Dante myślał, że śmierć Ayi „mocno nią wstrząsnęła”, ale widzi, „jak uparcie stara się trzymać”. Yuri wie, że jajo „wykluje się. Jeśli w tym miejscu minie dość czasu”. Pierwszy raz mówi, czym zajmowała się w L Corp.: „Kiedyś moją pracą było odnosić takie jądra do izolatek… A teraz wszystko na odwrót”. Zna też zespół After: „Pamiętam, że wspominano o nim przy szkoleniu” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej mówi: „Nie sądziłam, że jeszcze tu wrócę”. Ze szkolenia wie również, że „zespół Before robi wcześniej rozpoznanie” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -81,7 +89,7 @@ W filii ogląda zwłoki „z posępną miną” i z ulgą stwierdza: „To nie s
 }}
 
 {{opracowanie
-**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”. W filii Hopkins pokazuje jej inną twarz: wytyka, że wzięto ją, „pióro upadłego Skrzydła”, tylko dla jej wiedzy o Anomaliach. Aya prosi go tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”. W filii Hopkins pokazuje jej inną twarz: wytyka, że wzięto ją, „pióro upadłego Skrzydła”, tylko dla jej wiedzy o Anomaliach. Aya prosi go tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Aya ginie w filii, a Yuri płacze nad jej zwłokami ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
 }}
 
 {{opracowanie

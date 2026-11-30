@@ -100,6 +100,14 @@ Przed zejściem do filii Vergilius bierze go na stronę. Dante nie wie, co znacz
 W filii widzi „małe nieporozumienie” między Faust a Fikserami, którzy nie wiedzą, że Grzesznicy wracają do życia, ale postanawia „siedzieć cicho”. Gdy Outis przeprasza, że komenderuje, odpowiada niezręcznie: „A, n-nie, nic się nie stało. Schodźmy” ([[smrod-z-podziemi|Smród z podziemi]]). Na widok lodowatej twarzy Hopkinsa przechodzą go „ciarki” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+{{opracowanie
+Widzi wypchane kieszenie Hopkinsa, ale postanawia „nie dawać po sobie poznać, że to widzę” ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]). Na prośbę Faust zamyka oczy i odszukuje w ciemności gwiazdę prawdy. Gdy ją widzi, mówi: „Jaka… piękna”. Dzięki niej może cofać zegar także w lochu, ale płaci za to sam: „…Mój ból nikogo nie obchodzi?”, „Ja tu zaraz umrę…”. Hopkins patrzy na jego głowę „z chciwością”, a Dante łapie się za nią ([[gwiazda-prawdy|Gwiazda prawdy]]).
+}}
+
+{{opracowanie
+Gdy macka Anomalii zabija Ayę, Dante widzi łzy Yuri: „Żal mi jej było, ale…”. Mówi wprost: „…Yuri, Hopkinsa i Ayi nie mogę wskrzesić”, i każe szykować się do walki, żeby nie było „kolejnych ofiar” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce pyta, gdzie podziało się ciało Anomalii, i nie dokłada Yuri „zbędnych słów” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Na kolejnym piętrze Faust znów każe mu spojrzeć na gwiazdę. Dante odpowiada: „Coś za wygodnie się mną posługujecie…” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie

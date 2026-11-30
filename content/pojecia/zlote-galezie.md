@@ -3,7 +3,7 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante, rodion, gregor]
+postacie: [faust, vergilius, dante, rodion, gregor, ishmael]
 frakcje: [lobotomy-corporation, g-corp]
 miejsca: [filie-l-corp]
 watki: [skarb-u-kresu-piekla]
@@ -54,4 +54,10 @@ Vergilius nie mówi, że Złota Gałąź spełnia życzenia. Mówi, że każdy, 
 
 {{opracowanie
 Schodząc do filii, Dante pyta: „I czy zdołamy bez szwanku odbić Złotą Gałąź?”. Mówi „odbić”, jakby Gałąź trzeba było komuś odebrać. W filii są już inni: trupy tych, którzy przyszli wcześniej ([[smrod-z-podziemi|Smród z podziemi]]), i weterani z [[g-corp|G Corp.]], którzy liczą na [[enkefalina|Enkefalinę]] ([[porzucone-robactwo|Porzucone robactwo]]). Żaden z nich nie mówi o Gałęzi.
+}}
+
+## Gałęzie i Tłumienie Qliphoth
+
+{{opracowanie
+Po pierwszej walce z Anomalią [[faust|Faust]] ostrzega: „Im więcej Złotych Gałęzi odzyskamy, tym słabsze będzie to tłumienie”. Chodzi o [[tlumienie-qliphoth|Tłumienie Qliphoth]], siłę, która osłabia Anomalie. Każda odzyskana Gałąź utrudni więc dalszą drogę. [[ishmael|Ishmael]] dodaje: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Faust mówi też: „Kiedy tylko znajdziemy Złotą Gałąź, i tak będziemy musieli wrócić”, bo łączność z firmą jest tylko z [[mephistopheles|Mephistophelesa]] ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}

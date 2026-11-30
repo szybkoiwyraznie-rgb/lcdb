@@ -6,7 +6,7 @@ rodzaj: skrzydlo
 skrot: L Corp.
 postacie: [faust, ishmael, yuri, gregor, rodion, hopkins, yi-sang]
 epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy]
-pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego]
+pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego, tlumienie-qliphoth]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
 ---
@@ -54,4 +54,17 @@ Przed ruinami filii [[ishmael|Ishmael]] mówi, że widzi je „na własne oczy p
 
 {{opracowanie
 Ruiny L Corp. stały się według [[ishmael|Ishmael]] „prawdziwą żyłą złota”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush ([[enkefalina|Enkefalina]]). [[yuri|Yuri]] na widok trupów w filii mówi z ulgą: „To nie są nasi… to znaczy pracownicy Lobotomy Corporation” ([[smrod-z-podziemi|Smród z podziemi]]). Wciąż czuje się z ludźmi L Corp. związana. Biuro Fikserów przyjęło ją, „pióro upadłego Skrzydła”, bo miała znać filie. Jednak stworzeń w filii nie poznaje, a Yi Sang przypuszcza, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+## Izolatki
+
+{{dostawa
+:::zapis
+**Faust:** Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii.
+**Yuri:** Kiedyś moją pracą było odnosić takie jądra do izolatek… A teraz wszystko na odwrót.
+:::
+}}
+
+{{opracowanie
+W filii D-02 opowieść pierwszy raz mówi, skąd L Corp. brało energię. [[faust|Faust]] mówi, że [[anomalie|Anomalie]] nie umierają, a obezwładnione wracają do postaci jaja, czyli jądra. Mówi: „Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Anomalie trzymano w izolatkach, gdzie osłabiało je [[tlumienie-qliphoth|Tłumienie Qliphoth]]. [[yuri|Yuri]] odnosiła tam ich jądra ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Filie miały po kilka pięter, a na każdym rządzi jakaś Anomalia ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}

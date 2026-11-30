@@ -109,6 +109,10 @@ Przed ruinami [[filie-l-corp|filii L Corp.]] przyznaje: „Ja też widzę to na 
 W filii tłumaczy, skąd trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Zna hasła, które krążą „Wśród Fikserów i Syndykatów”: Lobotomy Dream i Enkephalin Rush. Zauważa też: „Yi Sang, coś się ostatnio rozgadałeś, nie?” ([[smrod-z-podziemi|Smród z podziemi]]). O weteranach G Corp. mówi: „Nawet w jakiejś firmie ochroniarskiej mieliby lepiej niż tak…” ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
+{{opracowanie
+Gdy zegar znów działa, prosi Dantego: „To niech pan szybko cofnie zegar. Chyba od dłuższej chwili mam zwichnięty bark” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po walce z Anomalią słyszała, że Anomalie „są tak potężne, że trudno je w ogóle obezwładnić”. Gdy słyszy, że Tłumienie Qliphoth osłabnie, liczy: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Nie dowierza: „Chcecie powiedzieć, że te stwory nie umierają?”, i pyta, co zrobić, „zanim to jajo znów się obudzi” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
 ## Relacje
 
 {{opracowanie

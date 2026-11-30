@@ -56,6 +56,10 @@ Na widok weteranów z owadzimi głowami pyta: „A gdzie tacy ludzie zwykle sypi
 Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna… Jak budynek może tak wyglądać?”. [[heathcliff|Heathcliff]] od razu mu dogryza: „Ha, paniczyk z bogatego domu nie przywykł do takich widoków, co?” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Heathcliff mówi głośno to, co piszą akta: Hong Lu „nie zaznał niedostatku”.
 }}
 
+{{opracowanie
+W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. W jej słowach widać, skąd pochodzi: wspomina „Nasz kucharz” i trufle, widok „z mojego pokoju” i ojca, któremu chciałby przedstawić przyjaciół. W firmie „pierwszy raz poczułem, co to głód”. O rodzinie mówi, że „wbijanie sobie noża w plecy to rzecz oczywista~”. Na każdą porażkę odpowiada: „Tak bywa”.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -63,7 +67,7 @@ Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna…
 }}
 
 {{opracowanie
-**[[dante|Dante]].** Traktuje Kierownika swobodnie, jak równego — i ocenia jego głowę jak modny dodatek.
+**[[dante|Dante]].** Traktuje Kierownika swobodnie, jak równego — i ocenia jego głowę jak modny dodatek. Chciałby kiedyś zaprosić go do domu „na wspaniałą ucztę” ([[lcb-grzesznik-hong-lu|LCB Grzesznik]]).
 }}
 
 ## Pierwowzór

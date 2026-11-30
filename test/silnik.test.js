@@ -400,6 +400,41 @@ test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sek
   assert.equal(nazwa, archiwa[2]);
 });
 
+test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami i etap domyślny (LC_1_11b, ADR 0020)', async () => {
+  const reg = await import('../src/lcdb/registry.js');
+  const dostawa = [
+    '*— Po walce —*', '', '**Faust:** Dante, czas spojrzeć na gwiazdę.', '', '---', '', '**Faust:** Idziemy dalej.', '',
+    '---', '', '**Spotkanie 2**', '', '- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 4)', '',
+    '#### Peccatulum Lenistwa', '', '##### Umiejętność: Przetaczanie (×3)', '', '---', '',
+    '# Limbus Company — Hong Lu: Identity', '', '### 0 Grzesznik LCB — Hong Lu', '', '#### Kwestie', '',
+    '- **Pozyskanie Tożsamości:** Nazywam się Hong Lu.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa, { etapDomyslny: '1-11' });
+  // „---” wewnątrz fabuły jej nie dzieli; „---” przed zestawieniem przeciwników — tak.
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do, s.etapy, s.etapyOdziedziczone]), [
+    ['fabula', 1, 7, ['1-11'], true],
+    ['przeciwnicy', 11, 17, ['1-11'], true],
+    ['tozsamosc', 21, 27, [], undefined],
+  ]);
+  assert.ok(sekcje[0].tekst.includes('---'));
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-11-30', numer: 43 + i, rozdzial: 'canto-i-nieprzynalezny' }));
+  assert.deepEqual(nazwy.slice(0, 2), [
+    '2026-11-30-043-canto-i-nieprzynalezny-etap-1-11.md',
+    '2026-11-30-044-canto-i-nieprzynalezny-etap-1-11-przeciwnicy.md',
+  ]);
+  // Bez etapu domyślnego nazwa zostaje bez etapu — nic się nie zgaduje.
+  assert.deepEqual(rozdzielDostawe(dostawa).map((s) => s.etapy), [[], [], []]);
+
+  // Archiwum przeciwników bez nagłówka: nazwy nadal się liczą, etap bierze się z nazwy archiwum.
+  const tekst = sekcje[1].tekst;
+  assert.deepEqual(reg.nazwyPrzeciwnikow(tekst), ['Peccatulum Lenistwa', 'Przetaczanie']);
+  assert.equal(reg.etapZNazwyArchiwum(`rozgrywka/zapisy/${nazwy[1]}`), '1-11');
+  const sceny = [{ slug: 'a', kolejnosc: 1, numer_sceny: '1-10' }, { slug: 'b', kolejnosc: 2, numer_sceny: '1-11c' }];
+  assert.deepEqual(reg.sprawdzGranicePrzeciwnikow(nazwy[1], tekst, sceny, { ostatnia_scena: 'b' }), []);
+  assert.match(reg.sprawdzGranicePrzeciwnikow(nazwy[1], tekst, sceny, { ostatnia_scena: 'a' })[0], /etap 1-11 nie ma/);
+  assert.match(reg.sprawdzGranicePrzeciwnikow('x-przeciwnicy.md', tekst, sceny, { ostatnia_scena: 'b' })[0], /nie wskazuje etapu/);
+});
+
 test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówkiem drugiego stopnia, rozdział z nagłówka', () => {
   const dostawa = [
     '# Limbus Company — Canto I: Nieprzynależny', '', '*rok 984-01 · D Corp. · Dystrykt 4*', '',

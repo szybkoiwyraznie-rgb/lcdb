@@ -683,9 +683,20 @@ export function rozbierzPrzeciwnikow(tekst) {
     const u = wiersz.match(UMIEJETNOSC_RE);
     if (u) { if (przeciwnik && !przeciwnik.umiejetnosci.includes(u[1])) przeciwnik.umiejetnosci.push(u[1]); continue; }
     const p = wiersz.match(PRZECIWNIK_RE);
-    if (p && etap) { przeciwnik = { nazwa: p[1], umiejetnosci: [] }; etap.przeciwnicy.push(przeciwnik); }
+    if (p) {
+      // Zestawienie bez nagłówka etapu (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy):
+      // przeciwnicy trafiają do etapu bez numeru, który ustala się z nazwy archiwum (ADR 0019, 0020).
+      if (!etap) { etap = { numer: null, tytul: null, przeciwnicy: [] }; etapy.push(etap); }
+      przeciwnik = { nazwa: p[1], umiejetnosci: [] };
+      etap.przeciwnicy.push(przeciwnik);
+    }
   }
   return etapy;
+}
+
+/** Etap zapisany w nazwie archiwum (`…-etap-1-11-przeciwnicy.md` → `1-11`) albo `null`. */
+export function etapZNazwyArchiwum(sciezka) {
+  return String(sciezka ?? '').match(/-etap-(\d+-\d+)-/)?.[1] ?? null;
 }
 
 /** Wszystkie nazwy z archiwum przeciwników (przeciwnicy i ich umiejętności), bez powtórzeń. */
@@ -714,15 +725,18 @@ export function brakujaceNazwyPrzeciwnikow(tekst, tresciKart = []) {
  * rozegraną scenę o numerze tego etapu (`numer_sceny` równy numerowi albo z literą, np. `0-4a`).
  */
 export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = null) {
-  const etapy = rozbierzPrzeciwnikow(tekst);
-  if (etapy.length === 0) return [`${sciezka}: nie rozpoznano żadnego nagłówka „### Etap N · Tytuł” (ADR 0019)`];
+  const etapy = rozbierzPrzeciwnikow(tekst).map((e) => (e.numer ? e : { ...e, numer: etapZNazwyArchiwum(sciezka) }));
+  if (etapy.length === 0) return [`${sciezka}: nie rozpoznano żadnego nagłówka „### Etap N · Tytuł” ani przeciwnika (ADR 0019)`];
+  if (etapy.some((e) => !e.numer)) {
+    return [`${sciezka}: przeciwnicy bez nagłówka „### Etap N · Tytuł”, a nazwa archiwum nie wskazuje etapu („…-etap-N-M-przeciwnicy.md”) (ADR 0019, 0020)`];
+  }
   const granica = sceny.find((s) => s.slug === postep?.ostatnia_scena);
   const rozegrane = sceny.filter((s) => granica && typeof s.kolejnosc === 'number' && s.kolejnosc <= granica.kolejnosc);
   const problemy = [];
   for (const etap of etapy) {
     const wzor = new RegExp(`^${etap.numer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
     if (!rozegrane.some((s) => wzor.test(String(s.numer_sceny ?? '')))) {
-      problemy.push(`${sciezka}: etap ${etap.numer} („${etap.tytul}”) nie ma rozegranej sceny — zestawienie przeciwników wyprzedza fabułę (ADR 0008, 0019)`);
+      problemy.push(`${sciezka}: etap ${etap.numer}${etap.tytul ? ` („${etap.tytul}”)` : ''} nie ma rozegranej sceny — zestawienie przeciwników wyprzedza fabułę (ADR 0008, 0019)`);
     }
   }
   return problemy;

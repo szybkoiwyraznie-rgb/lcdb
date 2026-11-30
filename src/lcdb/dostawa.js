@@ -85,34 +85,54 @@ function przytnij(wiersze) {
   return { od, do: do_, tekst: wiersze.slice(od, do_).join('\n') + '\n' };
 }
 
+/** Rodzaje sekcji, które opisują etap misji i bez własnego nagłówka dziedziczą jego numer. */
+const RODZAJE_ETAPOWE = new Set(['fabula', 'przeciwnicy', 'wskazowki']);
+
 /**
  * Dzieli dostawę na sekcje: `[{ rodzaj, naglowek, etapy, od, do, tekst }]`
  * (`od`/`do` to numery wierszy dostawy liczone od 1, włącznie). Znaki `\r` są usuwane,
  * treść poza tym pozostaje dosłowna.
+ *
+ * Opcja `etapDomyslny` (np. `'1-11'`): etap, do którego należy dostawa bez żadnego nagłówka etapu
+ * (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy). Narzędzie bierze go z ostatniej rozegranej sceny.
  */
-export function rozdzielDostawe(surowy) {
+export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
   const wiersze = String(surowy ?? '').replace(/\r/g, '').replace(/^\uFEFF/, '').split('\n');
   // Granica: nagłówek bloku (GRANICA_RE) albo nagłówek etapu, który w bieżącej sekcji już padł —
   // tak zbieracz otwiera kolejne bloki tej samej misji bez nagłówka pierwszego stopnia (LC_1_3).
-  const poczatki = [0];
+  // Samotny separator `---` to granica „miękka” (LC_1_11b: fabuła, `---`, zestawienie przeciwników
+  // bez nagłówka): dzieli tylko wtedy, gdy po obu stronach stoją bloki różnego rodzaju.
+  const poczatki = [{ start: 0, miekka: false }];
   let etapyBiezace = new Set();
   wiersze.forEach((w, i) => {
     const etap = w.match(ETAP_RE)?.[1];
     // Sam tytuł `# …` tuż przed blokiem (LC_1_6: „# Limbus Company — Faust: Identity” nad
     // „## Katalog Identity”) nie jest osobną sekcją — należy do bloku, który zapowiada.
-    const odPoczatku = wiersze.slice(poczatki.at(-1), i).filter((x) => x.trim() !== '' && !SEPARATOR_RE.test(x));
+    const odPoczatku = wiersze.slice(poczatki.at(-1).start, i).filter((x) => x.trim() !== '' && !SEPARATOR_RE.test(x));
     const samTytul = odPoczatku.length === 1 && /^#\s+\S/.test(odPoczatku[0]);
     if (i > 0 && !samTytul && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
-      poczatki.push(i);
+      poczatki.push({ start: i, miekka: false });
       etapyBiezace = new Set();
+    } else if (i > 0 && SEPARATOR_RE.test(w) && odPoczatku.length > 0) {
+      poczatki.push({ start: i, miekka: true });
     }
     if (etap) etapyBiezace.add(etap);
   });
+  // Kawałki między granicami; sąsiednie kawałki tego samego rodzaju rozdzielone tylko miękką
+  // granicą łączymy z powrotem (zwykła linia z kresek w środku bloku go nie dzieli).
+  const kawalki = [];
+  poczatki.forEach(({ start, miekka }, k) => {
+    const koniec = k + 1 < poczatki.length ? poczatki[k + 1].start : wiersze.length;
+    const tekst = przytnij(wiersze.slice(start, koniec)).tekst;
+    if (tekst.trim() === '') return;
+    const rodzaj = rozpoznajRodzajSekcji(tekst);
+    const poprzedni = kawalki.at(-1);
+    if (miekka && poprzedni && poprzedni.rodzaj === rodzaj) poprzedni.koniec = koniec;
+    else kawalki.push({ start, koniec, rodzaj });
+  });
   const sekcje = [];
-  poczatki.forEach((start, k) => {
-    const koniec = k + 1 < poczatki.length ? poczatki[k + 1] : wiersze.length;
+  for (const { start, koniec } of kawalki) {
     const fragment = przytnij(wiersze.slice(start, koniec));
-    if (fragment.tekst.trim() === '') return;
     const tekst = fragment.tekst;
     sekcje.push({
       rodzaj: rozpoznajRodzajSekcji(tekst),
@@ -122,14 +142,16 @@ export function rozdzielDostawe(surowy) {
       do: start + fragment.do,
       tekst,
     });
-  });
-  // Wskazówki bez własnego nagłówka etapu (LC_1_9: „--- TUTORIAL ---” i sam wiersz miejsca)
-  // dotyczą etapu, który je poprzedza — dziedziczą jego etapy, by nazwa archiwum je zawierała.
+  }
+  // Sekcja etapowa bez własnego nagłówka (LC_1_9: wskazówki pod „--- TUTORIAL ---” z samym wierszem
+  // miejsca; LC_1_11b: dalszy ciąg fabuły i przeciwników) dotyczy etapu, który ją poprzedza —
+  // dziedziczy jego etapy, a gdy w dostawie żadnego nie ma — etap domyślny.
   sekcje.forEach((sekcja, k) => {
-    if (sekcja.rodzaj !== 'wskazowki' || sekcja.etapy.length > 0) return;
+    if (!RODZAJE_ETAPOWE.has(sekcja.rodzaj) || sekcja.etapy.length > 0) return;
     const poprzednia = sekcje.slice(0, k).reverse().find((x) => x.etapy.length > 0);
-    if (poprzednia) {
-      sekcja.etapy = [...poprzednia.etapy];
+    const etapy = poprzednia ? poprzednia.etapy : (etapDomyslny ? [etapDomyslny] : []);
+    if (etapy.length > 0) {
+      sekcja.etapy = [...etapy];
       sekcja.etapyOdziedziczone = true;
     }
   });

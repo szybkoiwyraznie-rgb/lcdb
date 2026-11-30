@@ -33,6 +33,14 @@ Gdy wszyscy witają się z Hopkinsa i drugim z Fikserów, Vergilius bierze Dante
 W filii nie wie, że Grzesznicy wracają do życia, i dziwi się ostrzeżeniu Faust: „Nie wróci do życia…?” ([[smrod-z-podziemi|Smród z podziemi]]). Gdy Yuri przyznaje, że nie zna stworzeń z filii, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. Dante widzi, że była „tak różna od tej, którą pokazywał przy Vergiliusie”. Hopkins pyta Yuri: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” chcieli tylko, by prowadziła i powiedziała, jak walczyć z Anomaliami, które nazywa „Anomalie czy Anemie, czy jak im tam”. Sam nie zna nawet ich nazwy. Gdy Yi Sang broni Yuri, Hopkins tylko chrząka ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+{{opracowanie
+Po kolejnej walce chwali Grzeszników: „Jak przystało na podwładnych Szkarłatnego Spojrzenia… państwo też nie są w ciemię bici”. [[ryoshu|Ryōshū]] łapie go za słowo („…Podwładnych?”), a [[aya|Aya]] tłumaczy, że Hopkins „się przejęzyczył”. Potem długo grzebie w miejscu i wstaje z wypchanymi kieszeniami. Dante postanawia udawać, że tego nie widzi ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]).
+}}
+
+{{opracowanie
+Na widok cofania zegara mówi: „To już p-poziom Osobliwości… Jakie Skrzydło może za tym stać…”. „Hopkins wpatrywał się w moją głowę z chciwością”, zauważa Dante, i łapie się za głowę ([[gwiazda-prawdy|Gwiazda prawdy]]). Po śmierci Ayi Hopkins nie mówi o niej ani słowa. Gdy Outis wydaje rozkaz Kierownika, dziwi się tylko: „To tykanie da się zrozumieć…?”. Outis przeszywa go „piorunującym spojrzeniem” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -40,9 +48,13 @@ W filii nie wie, że Grzesznicy wracają do życia, i dziwi się ostrzeżeniu Fa
 }}
 
 {{opracowanie
-**[[aya|Aya]].** Fikserka z tego samego biura i tego samego stopnia. On jest przejęty, ona spokojna.
+**[[aya|Aya]].** Fikserka z tego samego biura i tego samego stopnia. On jest przejęty, ona spokojna. Gdy się przejęzycza, Aya go kryje. Ginie w filii na jego oczach ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]).
 }}
 
 {{opracowanie
 **[[yuri|Yuri]].** Koleżanka z biura, ale dla niego przede wszystkim narzędzie. Wzięli ją, „pióro upadłego Skrzydła”, bo miała znać filie. Gdy przyznaje, że czegoś nie zna, twarz Hopkinsa wykrzywia się lodowato ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+{{opracowanie
+**[[dante|Dante]].** Na głowę Kierownika patrzy „z chciwością” i zastanawia się, „Jakie Skrzydło może za tym stać”. Dante próbuje „nie zwracać na to uwagi”, ale znów widzi jego wypchane kieszenie i łapie się za głowę ([[gwiazda-prawdy|Gwiazda prawdy]]).
 }}

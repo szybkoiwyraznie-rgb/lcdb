@@ -85,6 +85,10 @@ Przed ruinami filii dogryza [[hong-lu|Hong Lu]]: „Ha, paniczyk z bogatego domu
 W filii zaczepia weteranów G Corp.: „Ej, robale! Te trupy tam z tyłu to wasi kumple?”. Po rozmowie uznaje, że daliby im „w łeb od tyłu”, i poucza Sinclaira: „Nawet ci, co mają wszystko, wbijają innym nóż w plecy” ([[porzucone-robactwo|Porzucone robactwo]]). Gdy inni dyskutują o Anomaliach, ucina: „Co się tak cackacie z gadaniem? Idzie się, tłucze i tyle” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+{{opracowanie
+Po walce z Anomalią dziwi się: „Co jest. Już koniec?”. Tłumienie Qliphoth przekręca: „Co? Kompotu?”. Na wieść o jaju, które się wykluje, klnie: „Że co? Psiakrew, co to za…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
 ## Relacje
 
 {{opracowanie

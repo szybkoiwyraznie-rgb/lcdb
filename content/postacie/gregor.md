@@ -116,6 +116,10 @@ Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzy
 W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”. Gdy [[rodion|Rodion]] podtyka mu martwego robala, krzyczy: „Agh! Zabierz to!” ([[smrod-z-podziemi|Smród z podziemi]]). Potem weterani z G Corp. go rozpoznają i nazywają zdrajcą. Okazuje się, że Gregor był twarzą z plakatów, którym salutowali żołnierze z frontu. Wyrzucają mu, że dzięki „żałosnym przywilejom” żył „bez skutków ubocznych zabiegu”. On odpowiada: „…Mnie też porzucili. Czy nie wszystkich żołnierzy to spotyka?”, a zaraz potem prowokuje ich, aż dochodzi do walki. Po walce wypuszcza dym „dłużej niż kiedykolwiek” i mówi o piętnie „z upadłego Skrzydła”. Przeprasza Yuri, gdy rozumie, że ją też to dotyczy ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
+{{opracowanie
+Cofaniem zegara chwali się przed Yuri: „Żeby tylko cofnąć! Szef ma niesamowitą moc” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po śmierci Ayi najpierw milczy, a potem jąka się: „S-spokojnie… W-właśnie w takiej chwili trzeba trzymać nerwy na wodzy, nie?”. Wątpi, czy to, co nadciąga, w ogóle można nazwać osobą ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce gasi żarty Dantego i Outis o Anomalii, która uleciała w niebo: „…Nie widzicie, jaki gruby strop mamy nad głową?”. O łączności tylko z autobusu mówi: „…No tak, mogłem się domyślić” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej pyta Faust, skąd ma takie informacje, i sam odpowiada: „…Czyli wiesz to tylko dlatego, że masz swoje dojścia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie

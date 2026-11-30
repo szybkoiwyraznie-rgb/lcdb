@@ -85,6 +85,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada:** Każda karta `postac` ma stały szkielet. Grzesznik: ADR 0023. Pozostali: `Portret` → `Podróż` z `### <oznaczenie rozdziału>` → `Relacje` → `W notatkach Dantego` → `Imię` (ADR 0024, brama `sprawdzSzkieletPostaci`). Nowa scena to akapit w podsekcji jej rozdziału, nowa postać od razu dostaje szkielet. Dosłowne `{{dostawa}}` wolno postawić tylko w notatkach Dantego. Słowa ze scen cytujemy w tekście, bo ich dosłowny zapis żyje na stronie sceny.
 - **Przy przepisywaniu:** tak jak w 1.13 przepnij `interpretacje[].fragment` na nową sekcję (tu `Opis` → `Portret`, `Przeczucie Charon` → `Podróż`). Zachowaj każdą hipotezę `{{model}}` razem z jej `pytanie`, bo z niego powstaje kotwica w kolumnie bocznej.
 
+### 1.15. Druga część misji przychodzi bez nagłówka etapu
+- **Pułapka:** LC_1_11b to dalszy ciąg etapu 1-11 bez żadnego nagłówka. Fabułę od zestawienia przeciwników dzieliło tylko `---`. Plan `npm run dostawa` skleił więc 383 wiersze fabuły i przeciwników w jedną sekcję `przeciwnicy` (test `##### Umiejętność:` wygrywa z kwestiami), z nazwą bez etapu. Build i tak by ją zatrzymał, bo brama ADR 0019 wymagała `### Etap`.
+- **Zasada:** Plan czytamy wiersz po wierszu, zanim padnie `--zapisz` (1.12): sprawdzamy, czy pierwszy i ostatni wiersz każdej sekcji to faktycznie początek i koniec bloku. Samotne `---` jest granicą miękką, a etap bierze się z ostatniej rozegranej sceny (ADR 0020 p. 8). Archiwum zostaje dosłowne, bez dopisanego nagłówka.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

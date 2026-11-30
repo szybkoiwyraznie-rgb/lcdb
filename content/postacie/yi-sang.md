@@ -85,6 +85,10 @@ W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-s
 W filii mówi więcej niż kiedykolwiek. O smrodzie mówi: „Woń to taka, że aż rozjaśnia umysł”. Zauważa, że ofiary napadnięto „całkiem niedawno”, i pyta, czy angielskie hasła poszukiwaczy Enkefaliny nie zacierają pierwotnego sensu. [[ishmael|Ishmael]] dziwi się: „Yi Sang, coś się ostatnio rozgadałeś, nie?”, a [[faust|Faust]] mówi: „Tylko ostatnio trochę… się zmienił”. To Yi Sang przyłapuje [[outis|Outis]] na komenderowaniu ([[smrod-z-podziemi|Smród z podziemi]]). Gdy [[hopkins|Hopkins]] beszta Yuri, Yi Sang staje w jej obronie: „Jeśli panna Yuri nie zaniedbywała nauki, nie ma powodu się obwiniać” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+{{opracowanie
+Pyta Faust: „Panno Faust, czyż zegar Kierownika nie zdoła przywrócić im życia?” ([[gwiazda-prawdy|Gwiazda prawdy]]). Gdy Aya pada, stwierdza krótko: „Już skonała” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Faust i Outis myślą to samo, mówi: „Czyż przekazać zamiar, nim padnie słowo, nie jest stanem idealnym?” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie

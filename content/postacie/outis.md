@@ -77,6 +77,10 @@ Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzeszn
 W filii zachowuje się jak dowódca. Melduje „Na wprost OPZ”, chwali „spostrzegawczych szeregowców” i rzuca: „Utrzymaj tę formę. Idziemy”. Gdy [[yi-sang|Yi Sang]] mówi, że zachowuje się, „jakby to pani była tu kapitanem”, ma przez chwilę „sztywną minę, jakby ją przyłapano”, i przeprasza Dantego: „…Pozwoliłam sobie na zbyt wiele, Kierowniku” ([[smrod-z-podziemi|Smród z podziemi]]). [[gregor|Gregor]] mówi do niej: „Skoro sama byłaś w wojsku, to wiesz”. O weteranach mówi ze zrozumieniem: „Całe życie byli żołnierzami” ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
+{{opracowanie
+Gdy macka zabija Ayę, pierwsza woła: „Wszyscy, gotowość bojowa”, i prosi Kierownika o rozkazy. Jego decyzję chwali: „Mądra decyzja, Kierowniku”. Hopkinsa, który dziwi się tykaniu, przeszywa „piorunującym spojrzeniem” i przekazuje: „…Rozkaz Kierownika, szeregowcy!”, „Formujemy okrążenie. Cel: OPZ na wprost!” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce zwycięstwo przypisuje „znakomitemu dowodzeniu Kierownika”, a na jego żart odpowiada poważnie: „Wnikliwe jak zawsze, Kierowniku” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej mówi jak żołnierz: „Nie ma głupszej rzeczy niż iść naprzód z wrogiem za plecami”. Faust przyznaje jej rację: „Odebrała pani Faust słowa z ust” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -93,6 +97,10 @@ W filii zachowuje się jak dowódca. Melduje „Na wprost OPZ”, chwali „spos
 
 {{opracowanie
 **[[gregor|Gregor]].** Studzi jej pierwszą pogardę wobec Dantego plotką, że to podobno „nasz przyszły szef”. W filii Gregor mówi do niej: „Skoro sama byłaś w wojsku, to wiesz” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+**[[faust|Faust]].** Na kolejnym piętrze mówią to samo: trzeba oczyścić każde piętro z Anomalii. Faust mówi: „Odebrała pani Faust słowa z ust” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
 {{opracowanie
