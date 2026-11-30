@@ -18,11 +18,11 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante widzi „roztrzęsionego chłopaka”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje, że to jego „pierwsza praca w korporacji”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne.
+Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante zastanawia się: „Czy ten roztrzęsiony chłopak w ogóle trafił tu z własnej woli?”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje: „To moja pierwsza praca w korporacji…”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne.
 }}
 
 {{opracowanie
-Przekonuje sam siebie, że to był jego wybór i że „do wszystkiego się przyzwyczai”, ale za każdym razem widać, że się nie przyzwyczaił. Akta dodają rzecz niepokojącą: miewa w oczach „żądzę mordu, której sam nie jest świadom”, a firma widzi w tym „potencjał”.
+Przekonuje sam siebie: „To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?”, ale za każdym razem widać, że się nie przyzwyczaił. Akta dodają rzecz niepokojącą: „Bywa, że ma w oczach żądzę mordu, której sam nie jest świadom”, a firma widzi w tym „potencjał”.
 }}
 
 ## Akta Grzesznika
@@ -70,7 +70,7 @@ Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie
 }}
 
 {{opracowanie
-Gdy Gregor żartuje, że Heathcliff „złapie od niego robaczycę”, Sinclair bierze to na serio: „Ii! N-naprawdę?!” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+Gdy Gregor żartuje do Heathcliffa: „Jeszcze złapiesz ode mnie robaczycę, co?”, Sinclair bierze to na serio: „Ii! N-naprawdę?!” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 {{opracowanie
@@ -102,5 +102,5 @@ Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919
 }}
 
 {{model
-Młodość, łagodność i „żądza mordu, której sam nie jest świadom”, o której mówią akta, przypominają to rozdarcie.
+Młodość, łagodność i żądza mordu, której według akt Sinclair „sam nie jest świadom”, przypominają to rozdarcie.
 }}

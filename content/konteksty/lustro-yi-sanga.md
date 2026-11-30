@@ -34,7 +34,7 @@ To pytanie zadaje [[yi-sang|Yi Sang]] w autobusie. Pada zaraz po tym, jak dokoń
 }}
 
 {{model
-Pytanie o to, czy odbicie jest mną, czy „kimś zupełnie innym”, streszcza główny problem wiersza: rozdarcie między „ja” a jego lustrzanym odpowiednikiem. Grzesznik noszący imię poety mówi więc słowami bliskimi jego najbardziej znanemu motywowi.
+Pytanie „Czy ja w lustrze to ja, czy ktoś zupełnie inny?” streszcza główny problem wiersza: rozdarcie między „ja” a jego lustrzanym odpowiednikiem. Grzesznik noszący imię poety mówi więc słowami bliskimi jego najbardziej znanemu motywowi.
 }}
 
 ## Kształt w lustrze zamknięty
@@ -50,5 +50,5 @@ W następnym etapie Yi Sang wraca do tego samego obrazu, gdy Faust objaśnia zap
 }}
 
 {{model
-„Ja w lustrze”, które jest podobne, a zarazem „zgoła inne”, to dokładnie para, którą zestawia wiersz. Zdanie Yi Sanga dopowiada do niego jednak warunek: odbicie istnieje tylko dopóty, dopóki ktoś stoi przed lustrem.
+Ja odbite w lustrze, podobne, a zarazem zgoła inne, to dokładnie para, którą zestawia wiersz. Zdanie Yi Sanga dopowiada do niego jednak warunek: odbicie istnieje tylko dopóty, dopóki ktoś stoi przed lustrem.
 }}

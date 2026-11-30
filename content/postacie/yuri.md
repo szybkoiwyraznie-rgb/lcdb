@@ -23,7 +23,7 @@ utworzono: 2026-11-28
 ## Portret
 
 {{opracowanie
-Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do „pierwszego lochu”. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Nie mówi, czym się tam zajmowała. Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, „jeśli wykaże się wynikami”.
+Fikserka ósmego stopnia ([[fikserzy|Fikserzy]]), którą [[faust|Faust]] sprowadza jako przewodniczkę do pierwszego lochu. Przedstawia się krótko i uprzejmie: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp. Liczę na dobrą współpracę”. Pracowała w [[lobotomy-corporation|Lobotomy Corporation]], zanim firma upadła, i teraz prowadzi Grzeszników do jej [[filie-l-corp|dawnych filii]]. Nie mówi, czym się tam zajmowała. Nie ma stałej posady, tylko kontrakt, który może zostać przedłużony, jeśli Yuri wykaże się wynikami.
 }}
 
 {{opracowanie
@@ -35,11 +35,11 @@ Na pierwszy rzut oka niepewna i cicha, a jednak nic jej nie rusza: na [[mephisto
 ### Canto I
 
 {{opracowanie
-Do autobusu podchodzi „niepewnie” i pyta: „Przepraszam… czy państwo są z Limbus Company?”. Na Mefiego, który właśnie „chrzęścił w zębach resztkami kości”, patrzy jednak „obojętnie”. Na pytanie [[gregor|Gregora]], czym się zajmuje, odpowiada za nią [[don-quixote|Don Quixote]], która zgaduje, że Yuri jest Fikserką. Yuri „lekko kiwa głową”. O sobie mówi tylko: „Na razie… pracuję na kontrakcie”. [[ishmael|Ishmael]] szydzi z tego od pierwszej chwili i pyta, czy obiecano jej „stanowisko kierowniczki zespołu”, jeśli w starej pracy „trafi coś grubego”. Yuri odpowiada: „…Jeśli wykażę się wynikami, może przedłużą mi kontrakt”, i „chyba niezbyt się tym przejęła”. Po cichu siada na wolnym miejscu ([[pierwszy-loch|Pierwszy loch]]).
+Do autobusu podchodzi „niepewnie” i pyta: „Przepraszam… czy państwo są z Limbus Company?”. Na Mefiego, który właśnie „chrzęścił w zębach resztkami kości”, patrzy jednak „obojętnie”. Na pytanie [[gregor|Gregora]], czym się zajmuje, odpowiada za nią [[don-quixote|Don Quixote]], która zgaduje, że Yuri jest Fikserką. Yuri „lekko kiwa głową”. O sobie mówi tylko: „Na razie… pracuję na kontrakcie”. [[ishmael|Ishmael]] szydzi z tego od pierwszej chwili i pyta: „Obiecali pani stanowisko kierowniczki zespołu, jeśli w starej pracy trafi pani coś grubego?”. Yuri odpowiada: „…Jeśli wykażę się wynikami, może przedłużą mi kontrakt”, i „chyba niezbyt się tym przejęła”. Po cichu siada na wolnym miejscu ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{model pewnosc=70 pytanie="Czy kontrakt Yuri zawarła z Limbus Company?"
-Faust mówi, że „uznała”, że przyda się przewodnik, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy Yuri „trafi coś grubego” w „starej pracy”. Przed filią okazuje się, że Yuri należy do biura Fikserów, z którego pochodzą też [[aya|Aya]] i [[hopkins|Hopkins]], a Vergilius mówi: „Specjalnie załatwiłem wam nawet przewodników” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Limbus Company zamówiło więc przewodników w biurze Yuri. Kontrakt łączy Yuri najpewniej z biurem, a biuro z Limbus Company. Opowieść nie mówi wprost, z kim Yuri podpisała kontrakt ani kto obiecał jej awans.
+Faust mówi: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy w „starej pracy” Yuri trafi coś grubego. Przed filią okazuje się, że Yuri należy do biura Fikserów, z którego pochodzą też [[aya|Aya]] i [[hopkins|Hopkins]], a Vergilius mówi: „Specjalnie załatwiłem wam nawet przewodników” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Limbus Company zamówiło więc przewodników w biurze Yuri. Kontrakt łączy Yuri najpewniej z biurem, a biuro z Limbus Company. Opowieść nie mówi wprost, z kim Yuri podpisała kontrakt ani kto obiecał jej awans.
 }}
 
 {{opracowanie

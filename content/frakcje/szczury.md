@@ -29,7 +29,7 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-Po walce [[ishmael|Ishmael]] używa ich nazwy jako miary upadku: Grzesznicy zajmują się „jak jakieś Szczury” tylko „bezsensowną przemocą”. Dla niej Szczury to synonim bezcelowej przemocy, do której nie chce się zniżać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Po walce [[ishmael|Ishmael]] używa ich nazwy jako miary upadku: „A teraz… jak jakieś Szczury, ciągle tylko bezsensowna przemoc”. Dla niej Szczury to synonim bezcelowej przemocy, do której nie chce się zniżać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 ## Chuligani
@@ -45,11 +45,11 @@ Za każdym razem jest ich pięciu: jeden Liczący Liczby, dwóch Ostrych i dwóc
 }}
 
 {{opracowanie
-Same nazwy ciosów mówią, z kim Grzesznicy mają do czynienia. Rąbanka jest „nieudolna”, uderzenie „słabiutkie”. To przeciwnicy, na których, jak mówi [[vergilius|Vergilius]], „lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Pasuje to też do jego późniejszych słów o „robocie dla ulicznych opryszków” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+Same nazwy ciosów mówią, z kim Grzesznicy mają do czynienia. Rąbanka jest „nieudolna”, uderzenie „słabiutkie”. To przeciwnicy, na których, jak mówi [[vergilius|Vergilius]], „lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Pasuje to też do jego późniejszej obietnicy: „Naturalnie dostaniesz ważniejsze zadania niż robota dla ulicznych opryszków” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 {{model pewnosc=80 pytanie="Czy chuligani z trzech starć to Szczury?"
-Zestawienia nie mówią, do kogo należą chuligani. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Chuligani tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach zestawienia wymieniają tych samych trzech chuliganów. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów „bezsensowną przemoc”, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
+Zestawienia nie mówią, do kogo należą chuligani. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Chuligani tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach zestawienia wymieniają tych samych trzech chuliganów. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów bezsensowną przemoc, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
 }}
 
 ## W Zaułkach Dystryktu 4
@@ -79,7 +79,7 @@ W etapie [[etap-mapa|Mapa]] znów przychodzą dwie grupy. Pierwsza to trzej znaj
 }}
 
 {{opracowanie
-W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. „Herszt zbirów” wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Chcieli „tylko autobus”, a teraz grożą, że wszystkich „pozabijają” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Zestawienie wymienia najpierw Ostrego Chuligana, Wygłodniałego Chuligana i Chuligana z Wielkim Łbem, a potem dwóch z Wielkim Łbem i dwóch Rozbitych Żołnierzy. Jeden to „Obdarty Rozbity Żołnierz”, a drugi, nowy, to „Zakłopotany Rozbity Żołnierz” z jednym ciosem, „Pchnięciem”. Żołnierze z rozbitych oddziałów walczą więc przy chuliganach już drugi raz. Po słowach Gregora o wojnach Gniazd ich przydomek brzmi mniej zagadkowo ([[gniazda|Gniazdo]]).
+W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. „Herszt zbirów” wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Herszt grozi: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Zestawienie wymienia najpierw Ostrego Chuligana, Wygłodniałego Chuligana i Chuligana z Wielkim Łbem, a potem dwóch z Wielkim Łbem i dwóch Rozbitych Żołnierzy. Jeden to „Obdarty Rozbity Żołnierz”, a drugi, nowy, to „Zakłopotany Rozbity Żołnierz” z jednym ciosem, „Pchnięciem”. Żołnierze z rozbitych oddziałów walczą więc przy chuliganach już drugi raz. Po słowach Gregora o wojnach Gniazd ich przydomek brzmi mniej zagadkowo ([[gniazda|Gniazdo]]).
 }}
 
 {{opracowanie
@@ -91,5 +91,5 @@ W etapie [[etap-przewodnicy|Przewodnicy]], przed filią L Corp., chuliganów ju�
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
-W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z „Zaułków Dystryktu 4”. Zestawienie wymienia jednak dokładnie tych samych trzech chuliganów, którzy w Prologu walczyli w miejscu, gdzie [[vergilius|Vergilius]] widział „stare znajome Szczury, co się gnieżdżą w Zaułkach”. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
+W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z Zaułków, z podpisem „Zaułki Dystryktu 4”. Zestawienie wymienia jednak dokładnie tych samych trzech chuliganów, którzy w Prologu walczyli w miejscu, gdzie [[vergilius|Vergilius]] widział „stare znajome Szczury, co się gnieżdżą w Zaułkach”. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
 }}

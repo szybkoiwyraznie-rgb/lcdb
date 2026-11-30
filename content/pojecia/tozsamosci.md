@@ -41,11 +41,11 @@ Tak [[faust|Faust]] nazywa „możliwości”, które Grzesznicy wydobywają z [
 }}
 
 {{opracowanie
-Tożsamości „nakłada” na Grzeszników [[dante|Dante]], „w najskuteczniejszym momencie”. Od niego zależy więc, „jak się rozwiną”. [[outis|Outis]] nazywa to „metamorfozą”, a Faust zgadza się: „swego rodzaju odrodzenie i przemiana”. [[gregor|Gregor]] powtarza tylko: „Przemiana, co…”.
+Tożsamości nakłada na Grzeszników [[dante|Dante]]. Faust tłumaczy: „to pan będzie nakładał na nas różne możliwości z lustrzanych światów w najskuteczniejszym momencie”, i dodaje: „…To, jak się rozwiniemy, zależy od pana, Dante”. [[outis|Outis]] pyta: „Chodzi o metamorfozę?”, a Faust zgadza się: „Tak, można to nazwać swego rodzaju odrodzeniem i przemianą”. [[gregor|Gregor]] powtarza tylko: „Przemiana, co…”.
 }}
 
 {{opracowanie
-Wcześniej Faust mówiła, że dzięki „produktowi ubocznemu” silnika [[mephistopheles|Mephistophelesa]] Grzesznicy „mogą stać się silniejsi”, i wiązała to z wydobywaniem możliwości z Lustra ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Jak dokładnie silnik łączy się z Tożsamościami, opowieść nie wyjaśnia ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+Wcześniej Faust mówiła o produkcie ubocznym silnika [[mephistopheles|Mephistophelesa]]: „…dzięki niemu mogą państwo stać się silniejsi”, i wiązała to z wydobywaniem możliwości z Lustra ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Jak dokładnie silnik łączy się z Tożsamościami, opowieść nie wyjaśnia ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 ## Pierwsza Tożsamość

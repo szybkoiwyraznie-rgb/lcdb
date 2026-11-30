@@ -24,7 +24,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Etap 1-3 pokazuje, po co był rozkaz „tylko tyle, żeby nie pomarli”. Pokonanych zbirów z [[zaulki|Zaułków]] układa się przed [[mephistopheles|autobusem]], którego bok rozchyla się w paszczę. Mefi „dosłownie przeżuwa ludzi”, przytomnych i pociętych na kawałki. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Na pytanie [[dante|Dantego]], czy kogoś zatrudniono pod przymusem, Sinclair odpowiada, że to był jego wybór. Mówi to jednak tak, jakby przekonywał samego siebie. [[don-quixote|Don Quixote]] zapewnia, że walczyłaby i bez zatrudnienia, i wypatruje następnej bandy ([[to-byl-moj-wybor|To był mój wybór]]).
+Etap 1-3 pokazuje, po co był rozkaz „tylko tyle, żeby nie pomarli”. Pokonanych zbirów z [[zaulki|Zaułków]] układa się przed [[mephistopheles|autobusem]], którego bok rozchyla się w paszczę. Mefi zaczyna „dosłownie przeżuwać ludzi”, przytomnych i pociętych na kawałki. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Na pytanie [[dante|Dantego]], czy kogoś zatrudniono pod przymusem, Sinclair odpowiada, że to był jego wybór. Mówi to jednak tak, jakby przekonywał samego siebie. [[don-quixote|Don Quixote]] zapewnia, że walczyłaby i bez zatrudnienia, i wypatruje następnej bandy ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
 
 ## Przeciwnicy

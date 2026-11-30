@@ -30,7 +30,7 @@ Grzesznica o ostrym języku i wyraźnym poczuciu porządku. Na pierwszy widok Da
 }}
 
 {{opracowanie
-Vergilius nazywa ją „panią adiutant” i rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
+Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
 }}
 
 ## Akta Grzesznika
@@ -60,13 +60,13 @@ W [[ciemny-las|ciemnym lesie]], na widok [[dante|Dantego]] na ziemi, rzuca: „C
 }}
 
 {{opracowanie
-W autobusie akta wymieniają ją jako Grzesznicę nr 11. Na prezentacji przeprasza za „wcześniejszy nietakt” i zapewnia, że „od pierwszej chwili wiedziała”, kto ma ich prowadzić ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Pierwsza nazywa nakładanie [[tozsamosci|Tożsamości]] „metamorfozą”. Pytana przez [[rodion|Rodion]], skąd zna „takie mądre słówka”, odpowiada: „Zasłyszałam. W poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W autobusie akta wymieniają ją jako Grzesznicę nr 11. Na prezentacji przeprasza za „wcześniejszy nietakt” i zapewnia: „Od pierwszej chwili wiedziałam, że to pan jest tym, kto ma nas prowadzić” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Pierwsza widzi w nakładaniu [[tozsamosci|Tożsamości]] metamorfozę: „Chodzi o metamorfozę?”. Na pytanie [[rodion|Rodion]] „Ojej, a gdzie się takich mądrych słówek nauczyłaś?” odpowiada: „Zasłyszałam. W poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
 
 {{opracowanie
-Gdy Vergilius grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Vergilius nazywa ją „panią adiutant” i zapowiada, że i jej trzeba się będzie „wyrazić dostatecznie jasno”. Dante ją powstrzymuje, a Outis ustępuje: „…Skoro taka wola Kierownika”, choć wygląda, „jakby chciała coś dodać” ([[zasada-pierwsza|Zasada pierwsza]]).
+Gdy Vergilius grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Vergilius zapowiada: „W takim razie i pani adiutant trzeba będzie wyrazić się dostatecznie jasno”. Dante ją powstrzymuje, a Outis ustępuje: „…Skoro taka wola Kierownika”, choć wygląda, „jakby chciała coś dodać” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
 {{opracowanie

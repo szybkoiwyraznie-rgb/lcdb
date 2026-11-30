@@ -24,11 +24,11 @@ Najchłodniejszy z trójki [[zwierzeta-mistrzyni|zabójców]] w [[ciemny-las|cie
 ### Prolog
 
 {{opracowanie
-To Pantera prowadzi przesłuchanie. Zauważa, że ofiara „zdążyła wymienić głowę”, pyta o jej „gwiazdę”, a gdy okazuje się, że głowa nie ma ust, z rozczarowaniem stwierdza, że nie dowiedzą się też, „jak to odnaleźć”. Lwa upomina: „Lew, w pracy jesteś zbyt emocjonalna. Nie mieszaj prywaty z robotą”. Na dźwięk [[mephistopheles|autobusu]] zapewnia, że nikt nie mógł go śledzić, i od razu szacuje „prawdopodobieństwo”, że to zwierzę ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
+To Pantera prowadzi przesłuchanie. Zauważa: „W międzyczasie zdążyłeś wymienić głowę”, pyta o jej „gwiazdę”, a gdy okazuje się, że głowa nie ma ust, z rozczarowaniem stwierdza, że nie dowiedzą się też, „jak to odnaleźć”. Lwa upomina: „Lew, w pracy jesteś zbyt emocjonalna. Nie mieszaj prywaty z robotą”. Na dźwięk [[mephistopheles|autobusu]] zapewnia, że nikt nie mógł go śledzić, i od razu szacuje „prawdopodobieństwo”, że to zwierzę ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
 }}
 
 {{opracowanie
-Po walce zostaje jedynym nietkniętym z trójki. Nie rozumie, jak przybysze mogli pokonać Lwa, a ich ostatnią obronę nazywa „zbiorowym samobójstwem”. Gdy zjawia się [[vergilius|mężczyzna o czerwonych oczach]], Pantera rozpoznaje go — „…Szkarłatne Spojrzenie” — i na groźbę odpowiada już tylko milczeniem. Nieznajomy każe mu zabrać okaleczonych towarzyszy i uciekać ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+Po walce zostaje jedynym nietkniętym z trójki. Nie rozumie, jak przybysze mogli pokonać Lwa, a z ich ostatniej obrony drwi: „Bawicie się w zbiorowe samobójstwo? Mało to zabawne”. Gdy zjawia się [[vergilius|mężczyzna o czerwonych oczach]], Pantera rozpoznaje go — „…Szkarłatne Spojrzenie” — i na groźbę odpowiada już tylko milczeniem. Nieznajomy każe mu zabrać okaleczonych towarzyszy i uciekać ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 ## Relacje

@@ -23,7 +23,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Według [[faust|Faust]] w „najgłębszej części” [[filie-l-corp|filii]] leży „esencja technologii L Corp.”, która „niedawno zaczęła rozkwitać”. [[vergilius|Vergilius]] nazywa ją „Złotymi Gałęziami”. Esencję technologii nazywa się tu gałęzią, a o tej gałęzi mówi się, że „rozkwita”, jak o roślinie. Złote Gałęzie trzeba „zebrać”, w liczbie mnogiej. Jeśli Dante to zrobi, wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego” ([[pierwszy-loch|Pierwszy loch]]). Opowieść nie mówi, jak wyglądają ani dlaczego zaczęły rozkwitać dopiero niedawno.
+Według [[faust|Faust]] w „najgłębszej części” [[filie-l-corp|filii]] leży „esencja technologii L Corp.”, która „niedawno zaczęła rozkwitać”. [[vergilius|Vergilius]] mówi: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego”. Chodzi o wyrycie [[aspekt|Aspektu]]. Esencję technologii nazywa się tu gałęzią, a o tej gałęzi mówi się, że rozkwita, jak o roślinie. Złote Gałęzie padają w liczbie mnogiej, więc trzeba ich zebrać wiele ([[pierwszy-loch|Pierwszy loch]]). Opowieść nie mówi, jak wyglądają ani dlaczego zaczęły rozkwitać dopiero niedawno.
 }}
 
 {{opracowanie

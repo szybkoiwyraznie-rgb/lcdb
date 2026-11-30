@@ -25,7 +25,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-W Etapie 1-8 autobus staje w [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przed żołnierzami z owadzimi głowami. [[gregor|Gregor]] na ich widok tężeje. [[faust|Faust]] wyjaśnia, że w „dawnym [[g-corp|G Corp.]]” większość pracowników przechodziła taką samą „augmentację biomimetyczną” jak on. [[ishmael|Ishmael]] coś sobie przypomina, ale przełyka słowa. [[vergilius|Vergilius]] każe Gregorowi prowadzić: „nie mam ochoty rozpowiadać cudzych wspomnień”. Jeden z weteranów poznaje Gregora („Znajoma gęba”), a Gregor odpowiada, że „pomieszkiwał głównie na plakatach i w czasopismach”. [[yuri|Yuri]] zauważa, że ci ludzie chcieli nie dopuścić Grzeszników do [[filie-l-corp|filii]], a Vergilius mówi, że chętnych na [[zlote-galezie|Złotą Gałąź]] nie brakuje i że „każdy ma pewnie inne życzenie”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]).
+W Etapie 1-8 autobus staje w [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przed żołnierzami z owadzimi głowami. [[gregor|Gregor]] na ich widok tężeje. [[faust|Faust]] wyjaśnia: „W dawnym [[g-corp|G Corp.]] większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. [[ishmael|Ishmael]] coś sobie przypomina, ale przełyka słowa. [[vergilius|Vergilius]] każe Gregorowi prowadzić: „Cóż, nie mam ochoty rozpowiadać cudzych wspomnień”. Jeden z weteranów poznaje Gregora („Znajoma gęba”), a Gregor odpowiada: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. [[yuri|Yuri]] zauważa, że ci ludzie chcieli nie dopuścić Grzeszników do [[filie-l-corp|filii]], a Vergilius mówi, że chętnych na [[zlote-galezie|Złotą Gałąź]] nie brakuje i że „każdy ma pewnie inne życzenie”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 {{opracowanie
@@ -39,5 +39,5 @@ Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych 
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego w zestawieniu nie ma weteranów z owadzimi głowami?"
-W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają „Wściekły weteran” i „Zdziwiony weteran”. Zestawienie przeciwników nie wymienia jednak ani jednego weterana, tylko chuliganów, których Grzesznicy znają od początku podróży. Możliwe, że weterani wysłali do walki zbirów z Zaułków, a sami się przyglądali. Możliwe też, że zestawienie nazywa ich po prostu tak jak innych napastników. Opowieść tego nie rozstrzyga.
+W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako „Wściekły weteran” i „Zdziwiony weteran”. Zestawienie przeciwników nie wymienia jednak ani jednego weterana, tylko chuliganów, których Grzesznicy znają od początku podróży. Możliwe, że weterani wysłali do walki zbirów z Zaułków, a sami się przyglądali. Możliwe też, że zestawienie nazywa ich po prostu tak jak innych napastników. Opowieść tego nie rozstrzyga.
 }}

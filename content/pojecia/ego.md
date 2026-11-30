@@ -23,7 +23,7 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 }}
 
 {{model pewnosc=55 pytanie="Czy E.G.O to coś, co zostało po technologii L Corp.?"
-Ishmael wymienia E.G.O jednym tchem z Enkefaliną, energią L Corp., i z „esencją technologii L Corp.”. Wszystkie trzy zdobycze mają leżeć w dawnych filiach. Można więc przypuszczać, że E.G.O też pochodzi z tej firmy. Ishmael mówi jednak tylko, gdzie je można zdobyć, a nie skąd się wzięło ani czym jest.
+Ishmael wymienia E.G.O jednym tchem z Enkefaliną, energią L Corp., i z esencją technologii L Corp. Wszystkie trzy zdobycze mają leżeć w dawnych filiach. Można więc przypuszczać, że E.G.O też pochodzi z tej firmy. Ishmael mówi jednak tylko, gdzie je można zdobyć, a nie skąd się wzięło ani czym jest.
 }}
 
 ## E.G.O Grzeszników
@@ -41,5 +41,5 @@ Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.
 }}
 
 {{model pewnosc=45 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
-[[ishmael|Ishmael]] mówiła o E.G.O jak o zdobyczy, którą można znaleźć w filiach L Corp. ([[pierwszy-loch|Pierwszy loch]]). Objaśnienia nazywają je „unikalnymi umiejętnościami Grzeszników”. Można to pogodzić tak, że E.G.O znalezione w filiach staje się potem własnością któregoś z Grzeszników. Heathcliff ma jednak swój „Worek na Zwłoki”, choć Grzesznicy nie dotarli jeszcze do żadnej filii, więc E.G.O musi pochodzić także skądinąd. Opowieść nie wyjaśniła, czym jest E.G.O.
+[[ishmael|Ishmael]] mówiła o E.G.O jak o zdobyczy, którą można znaleźć w filiach L Corp. ([[pierwszy-loch|Pierwszy loch]]). Objaśnienia mówią: „»E.G.O« to unikalne umiejętności Grzeszników”. Można to pogodzić tak, że E.G.O znalezione w filiach staje się potem własnością któregoś z Grzeszników. Heathcliff ma jednak swój „Worek na Zwłoki”, choć Grzesznicy nie dotarli jeszcze do żadnej filii, więc E.G.O musi pochodzić także skądinąd. Opowieść nie wyjaśniła, czym jest E.G.O.
 }}

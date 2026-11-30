@@ -20,13 +20,13 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Tak Grzesznicy i [[vergilius|Vergilius]] nazywają to, co robi [[dante|Dante]], gdy przywraca poległym życie. Pierwszy raz zrobił to w [[ciemny-las|ciemnym lesie]], „instynktem”, płacąc bólem, „jakby serce pękało na wiele odłamków” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). [[faust|Faust]] potwierdziła potem: „Ożywamy, ponieważ pan »cofnął zegar«” ([[zakres-obowiazkow|Zakres obowiązków]]).
+Tak Grzesznicy i [[vergilius|Vergilius]] nazywają to, co robi [[dante|Dante]], gdy przywraca poległym życie. Pierwszy raz zrobił to w [[ciemny-las|ciemnym lesie]], kiedy według Faust „zapewne zadziałał instynkt”, i zapłacił bólem, „jakby serce pękało na wiele odłamków” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). [[faust|Faust]] potwierdziła potem: „Ożywamy, ponieważ pan »cofnął zegar«” ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 ## Drzwi
 
 {{opracowanie
-W Etapie 1-1 Dante pierwszy raz cofa zegar świadomie, prowadzony przez Faust. Zamyka oczy i widzi ogromne drzwi, zza których dochodzą żar i „bezkresny lament”. Po drugiej stronie kryją się „tysiące, dziesiątki tysięcy krzyków”, a spośród nich Dante chwyta dłonie Grzeszników i wyciąga ich „z całych sił”. Po jego ręce pną się wtedy „dzieje grzechów”, a głos pyta: „Czyś gotów dzielić ból?” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Według Faust drzwi „są wszędzie”, ale widzi je tylko Dante, „albowiem na pańskim niebie gwiazdy jeszcze nie zgasły” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+W Etapie 1-1 Dante pierwszy raz cofa zegar świadomie, prowadzony przez Faust. Zamyka oczy i widzi ogromne drzwi, zza których dochodzą żar i bezkresny lament. Po drugiej stronie kryją się „tysiące, dziesiątki tysięcy krzyków”, a spośród nich Dante chwyta dłonie Grzeszników i wyciąga ich „z całych sił”. Po jego ręce pną się wtedy „dzieje grzechów”, a głos pyta: „Czyś gotów dzielić ból?” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Według Faust drzwi „są wszędzie”, ale widzi je tylko Dante, „albowiem na pańskim niebie gwiazdy jeszcze nie zgasły” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 ## Cena

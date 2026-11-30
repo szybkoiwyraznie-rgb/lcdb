@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 ## Opis
 
 {{opracowanie
-[[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] działają na czyjeś polecenie. Lew mówi o zamiarze „mistrzyni”, który „nie łamie żadnego [[tabu-miasta|Tabu Miasta]]”, bo nikt dotąd nie wpadł, „żeby spróbować”. Wilk powołuje się na „jej nauki”, a Pantera przypomina, że to „robota”. Dla zleceniodawczyni ważne jest zarówno zabicie ofiary, jak i odnalezienie tego, co ofiara ukrywa ([[gdzie-jest-gwiazda|„gwiazdy”]]).
+[[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] działają na czyjeś polecenie. Lew mówi o zamiarze „mistrzyni”, który „nie łamie żadnego [[tabu-miasta|Tabu Miasta]]”, bo nikt dotąd nie wpadł, „żeby spróbować”. Wilk przypomina: „Mamy trzymać się jej nauk”, a Pantera: „Nie mieszaj prywaty z robotą”. Dla zleceniodawczyni ważne jest zarówno zabicie ofiary, jak i odnalezienie tego, co ofiara ukrywa ([[gdzie-jest-gwiazda|„gwiazdy”]]).
 }}
 
 {{model pewnosc=50 pytanie="Czy celem mistrzyni był właśnie Dante, a nie przypadkowa ofiara?"

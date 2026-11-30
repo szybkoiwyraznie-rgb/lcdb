@@ -50,7 +50,7 @@ W Etapie 0-4 Vergilius sam określa swoją pozycję. Jest „przewodnikiem”: d
 ## Póki jeszcze proszę
 
 {{opracowanie
-W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, którzy zabijają się bez wahania, bo i tak ożyją, zamierają pod jego „czerwonym spojrzeniem, zimnym jak lód”. Wierzą mu, gdy mówi, że jest w stanie sprawić, by „błagali go, żeby ich zabił”. Uprzejmość wobec Dantego też ma granicę: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę” ([[zasada-pierwsza|Zasada pierwsza]]). Nadal nie wiadomo, skąd bierze się jego władza.
+W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, którzy zabijają się bez wahania, bo i tak ożyją, zamierają, gdy pada między nich jego „czerwone spojrzenie, zimne jak lód”. Wierzą mu, gdy mówi: „będziecie mnie błagać, żebym was zabił”. Uprzejmość wobec Dantego też ma granicę: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę” ([[zasada-pierwsza|Zasada pierwsza]]). Nadal nie wiadomo, skąd bierze się jego władza.
 }}
 
 ## Szkarłatne Spojrzenie

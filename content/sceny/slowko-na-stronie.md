@@ -75,7 +75,7 @@ Vergilius uśmiechnął się krzywo, poklepał mnie po ramieniu i powoli ruszył
 {{opracowanie
 ### Popychadła z samego dołu
 
-Vergilius uprzedza: „to Fikserzy 8. stopnia”. Dante nie wie, co to znaczy, więc Vergilius wyjaśnia: „…Czyli popychadła z samego dołu” ([[fikserzy|Fikserzy]]). Stopień Fiksera mówi więc o jego pozycji, a ósmy jest najniższy albo jednym z najniższych. Etap wcześniej Vergilius zapewniał, że ci Fikserzy „mają doświadczenie” i „poradzą sobie w nagłych sytuacjach”. Faust nazwała ich „Doświadczeni ludzie”, którzy „już nieraz odwiedzali filie L Corp.”. Teraz, gdy nikt nie słucha, Vergilius ocenia ich zupełnie inaczej. [[ishmael|Ishmael]] mówiła, że „zalatuje od nich marną pensyjką”, a jej słowa pasują do „popychadeł” lepiej niż marzenia [[don-quixote|Don Quixote]] o szlachetnych bohaterach ([[pierwszy-loch|Pierwszy loch]]).
+Vergilius uprzedza: „to Fikserzy 8. stopnia”. Dante nie wie, co to znaczy, więc Vergilius wyjaśnia: „…Czyli popychadła z samego dołu” ([[fikserzy|Fikserzy]]). Stopień Fiksera mówi więc o jego pozycji, a ósmy jest najniższy albo jednym z najniższych. Etap wcześniej Vergilius zapewniał, że ci Fikserzy „mają doświadczenie” i „poradzą sobie w nagłych sytuacjach”. Faust mówiła o nich: „Doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Teraz, gdy nikt nie słucha, Vergilius ocenia ich zupełnie inaczej. [[ishmael|Ishmael]] mówiła, że „zalatuje od nich marną pensyjką”, a jej słowa pasują do popychadeł lepiej niż marzenia [[don-quixote|Don Quixote]] o szlachetnych bohaterach ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{model pewnosc=60 pytanie="Czy ostrzeżenie Vergiliusa dotyczy także Yuri?"

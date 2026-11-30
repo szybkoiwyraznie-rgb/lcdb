@@ -34,7 +34,7 @@ Poniżej zestawiono z opowiadaniem tylko to, co już pojawiło się w opowieści
 }}
 
 {{opracowanie
-Akta [[gregor|Gregora]] mówią, że jego ciało „zmienia się w tkankę owada”, częściowo albo całe. Zalecają też Kierownikowi, by „nie okazywał obrzydzenia”. Narracja przedstawia go jako „Grzesznika z robaczą ręką”, a Dante wypala do niego „Robaczy jegom… znaczy, jegomość” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+Akta [[gregor|Gregora]] mówią, że jego ciało „zmienia się w tkankę owada”, częściowo albo całe. Zalecają też Kierownikowi „pilnować wyrazu twarzy, by nie okazać obrzydzenia”. Narracja przedstawia go jako „Grzesznika z robaczą ręką”, a Dante wypala do niego „Robaczy jegom… znaczy, jegomość” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 {{model

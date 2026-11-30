@@ -86,7 +86,7 @@ Gregor zachichotał, a autobus znów ruszył.
 {{opracowanie
 ### Znowu mapa
 
-Po walce [[yuri|Yuri]] od razu wraca do lekcji: „No dobrze, wróćmy do mapy”. [[charon|Charon]] milczy, a [[sinclair|Sinclair]] prosi ją, by „nie bujała w obłokach”. Patrząc na „trójkę, która znów kłóciła się nad mapą”, [[dante|Dante]] zaczyna się zastanawiać nad samym autobusem.
+Po walce [[yuri|Yuri]] od razu wraca do lekcji: „No dobrze, wróćmy do mapy”. [[charon|Charon]] milczy, a [[sinclair|Sinclair]] prosi: „Charon, proszę nie bujać w obłokach!”. Patrząc na „trójkę, która znów kłóciła się nad mapą”, [[dante|Dante]] zaczyna się zastanawiać nad samym autobusem.
 }}
 
 {{opracowanie

@@ -37,7 +37,7 @@ Sprawiał wrażenie, jakby brakowało mu klepki, a może i dwóch, choć nie umi
 }}
 
 {{opracowanie
-Na prezentacji w autobusie [[meursault|Meursault]] podaje samo nazwisko i prosi, by tak się do niego zwracać. Gdy Dante chwali go za uprzejmość, odpowiada, że to „nic szczególnego”, „zwyczajne zachowanie”. Na podziękowanie mówi tylko „Tak”. Dantemu wydaje się, że „brakuje mu klepki”, choć nie umie powiedzieć, w czym rzecz ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Gdy w Etapie 1-2 Ishmael ostrzega, że włączone światła to proszenie się o napad, Meursault odpowiada: „Taki jest zamiar” ([[zasada-druga|Zasada druga]]).
+Na prezentacji w autobusie [[meursault|Meursault]] podaje samo nazwisko i prosi, by tak się do niego zwracać. Gdy Dante chwali go za uprzejmość, odpowiada, że to „nic szczególnego”, „zwyczajne zachowanie”. Na podziękowanie mówi tylko „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Gdy w Etapie 1-2 Ishmael ostrzega, że włączone światła to proszenie się o napad, Meursault odpowiada: „Taki jest zamiar” ([[zasada-druga|Zasada druga]]).
 }}
 
 {{dostawa

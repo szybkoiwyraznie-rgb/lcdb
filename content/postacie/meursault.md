@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, że „brakuje mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
+Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
 }}
 
 ## Akta Grzesznika
@@ -43,7 +43,7 @@ Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie 
 ### Canto I
 
 {{opracowanie
-Gdy [[ishmael|Ishmael]] ostrzega, że z włączonymi światłami „prosimy się o napad”, Meursault odpowiada spokojnie: „Taki jest zamiar”. To jego pierwsze zdanie w autobusie, które nie jest grzecznościową formułką. Przyjmuje plan Vergiliusa bez żadnych emocji ([[zasada-druga|Zasada druga]]).
+Gdy [[ishmael|Ishmael]] ostrzega: „Zaraz, z włączonymi światłami to my się wręcz prosimy o napad”, Meursault odpowiada spokojnie: „Taki jest zamiar”. To jego pierwsze zdanie w autobusie, które nie jest grzecznościową formułką. Przyjmuje plan Vergiliusa bez żadnych emocji ([[zasada-druga|Zasada druga]]).
 }}
 
 {{opracowanie
@@ -67,5 +67,5 @@ Meursault to imię narratora *Obcego* Alberta Camusa (1942), obojętnego człowi
 }}
 
 {{model
-Krótkie odpowiedzi Meursaulta i akta, które każą wydawać mu polecenia „niezostawiające pola do własnego osądu”, przypominają chłód bohatera Camusa.
+Krótkie odpowiedzi Meursaulta i akta, według których „wymaga jasnych i krótkich poleceń, niezostawiających mu pola do własnego osądu”, przypominają chłód bohatera Camusa.
 }}

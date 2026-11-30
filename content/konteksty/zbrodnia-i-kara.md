@@ -53,5 +53,5 @@ Akta mówią, że Rodion urodziła się w [[zaulki|Zaułkach]] i że „lubi pie
 }}
 
 {{model
-Raskolnikow żyje w nędzy petersburskiego poddasza. Rodion pochodzi z Zaułków, a akta mówią o „przykrym piętnie” tego urodzenia. W obu wypadkach bieda i myśl o pieniądzach są tłem postaci. Na tym zestawienie na razie się kończy.
+Raskolnikow żyje w nędzy petersburskiego poddasza. Rodion pochodzi z Zaułków, a akta piszą, że widać po niej „przykre piętno” tego urodzenia. W obu wypadkach bieda i myśl o pieniądzach są tłem postaci. Na tym zestawienie na razie się kończy.
 }}

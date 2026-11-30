@@ -27,7 +27,7 @@ Poniżej zestawiono z powieścią tylko to, co już pojawiło się w opowieści:
 ## Czerwony pawilon
 
 {{model
-*Hóng lóu* (紅樓), dwa pierwsze znaki tytułu, to „czerwony pawilon”. Tak samo brzmi imię Grzesznika [[hong-lu|Hong Lu]]. Opowieść nie wyjaśniła, skąd wzięło się jego imię.
+*Hóng lóu* (紅樓), dwa pierwsze znaki tytułu, to *czerwony pawilon*. Tak samo brzmi imię Grzesznika [[hong-lu|Hong Lu]]. Opowieść nie wyjaśniła, skąd wzięło się jego imię.
 }}
 
 ## Nie zaznał niedostatku
@@ -51,7 +51,7 @@ Poniżej zestawiono z powieścią tylko to, co już pojawiło się w opowieści:
 }}
 
 {{opracowanie
-Akta mówią, że Hong Lu „nie zaznał niedostatku”, nie zna „niższej” kultury i zadaje pytania, które innych obrażają, choć nie kryje się w nich drwina, tylko „szczera ciekawość”. Na prezentacji w autobusie bierze zegarową głowę Dantego za „modny ostatnio model” i od razu dodaje, że to „nie w jego guście” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+Akta mówią, że Hong Lu „nie zaznał niedostatku”, nie zna „niższej” kultury i zadaje pytania, które innych obrażają, choć nie kryje się w nich drwina, tylko „szczera ciekawość”. Na prezentacji w autobusie bierze zegarową głowę Dantego za „modny ostatnio model” i od razu dodaje: „Choć nie w moim guście” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
 }}
 
 {{model

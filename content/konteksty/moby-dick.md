@@ -51,7 +51,7 @@ To niemal dosłownie pierwsze zdanie powieści, *Call me Ishmael*. Grzesznica pr
 }}
 
 {{opracowanie
-Akta Ishmael przypominają, że „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie”. Nie mówią, co to była za żegluga ani dlaczego była „niedorzeczna”.
+Akta Ishmael przypominają, że „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie”. Nie mówią, co to była za żegluga ani dlaczego była niedorzeczna.
 }}
 
 {{model

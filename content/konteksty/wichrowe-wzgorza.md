@@ -36,7 +36,7 @@ Poniżej zestawiono z powieścią tylko to, co już pojawiło się w opowieści:
 }}
 
 {{opracowanie
-Na prezentacji [[heathcliff|Heathcliff]] mówi, że „z ludźmi nigdy nie było mu po drodze”, a „rozwalanie i demolka” były jego specjalnością. Ostrzega Dantego, że ma „uczulenie na takich, co się wywyższają, bo niby są szefami” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Akta dodają, że „od logicznego myślenia woli działanie”, uczuć nie ukrywa, a gdy „gniew długo nie mija”, trzeba wezwać dział kadr.
+Na prezentacji [[heathcliff|Heathcliff]] mówi: „mnie tam z ludźmi nigdy nie było po drodze”, i przedstawia się: „Rozwalanie i demolka to była moja specjalność”. Ostrzega Dantego, że ma „uczulenie na takich, co się wywyższają, bo niby są szefami” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Akta dodają, że „od logicznego myślenia woli działanie”, uczuć nie ukrywa, a gdy „gniew długo nie mija”, trzeba wezwać dział kadr.
 }}
 
 {{model

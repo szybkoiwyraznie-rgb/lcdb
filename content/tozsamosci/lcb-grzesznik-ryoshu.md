@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: ryoshu
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-29-039-lcb-grzesznik-ryoshu-tozsamosc.md
-streszczenie: Ryōshū jako Grzesznica Limbus Company — ciosy „Malowanie”, „Pryskanie” i „Pociągnięcie Pędzla”, słowa artystki, która w walce chce „pokazać, czym jest sztuka”, a od Kierownika chce tylko zapalniczki.
+streszczenie: Ryōshū jako Grzesznica Limbus Company — ciosy „Malowanie”, „Pryskanie” i „Pociągnięcie Pędzla”, słowa artystki, która rusza do walki z hasłem „Pokażę, czym jest sztuka”, a od Kierownika chce tylko zapalniczki.
 pojecia: [tozsamosci, zegarowa-glowa]
 konteksty: [obraz-piekla]
 utworzono: 2026-11-29
@@ -56,7 +56,7 @@ Zagadać pierwszy i zniknąć… Z jakiego zaułka ten zwyczaj?
 }}
 
 {{opracowanie
-O sztuce mówi jak krytyczka: „Dziś tylko klepią w kółko to, co już było”. Do Dantego zwraca się per „Zegarze” i stawia mu warunki. Ma nosić „zapalniczkę”, a jeśli nie powie jej, która godzina, to „nie zawracaj głowy”. Kierownik jest dla niej przydatny tylko jako zegar i ogień. Gdy Dante zagaduje i odchodzi, pyta: „Z jakiego zaułka ten zwyczaj?”. Słowo „zaułek” to w jej ustach obelga, jak w aktach [[rodion|Rodion]], które mówią o „piętnie urodzenia w Zaułkach” ([[zaulki|Zaułki]]).
+O sztuce mówi jak krytyczka: „Dziś tylko klepią w kółko to, co już było”. Do Dantego zwraca się per „Zegarze” i stawia mu warunki. Ma nosić „zapalniczkę”, a jeśli nie powie jej, która godzina, to „nie zawracaj głowy”. Kierownik jest dla niej przydatny tylko jako zegar i ogień. Gdy Dante zagaduje i odchodzi, pyta: „Z jakiego zaułka ten zwyczaj?”. Zaułek to w jej ustach obelga, jak w aktach [[rodion|Rodion]], po której „jaskrawo widać przykre piętno urodzenia w Zaułkach” ([[zaulki|Zaułki]]).
 }}
 
 ### W drodze i w boju
@@ -75,7 +75,7 @@ Paskudny widok.
 }}
 
 {{opracowanie
-Do walki idzie, żeby „pokazać, czym jest sztuka”, i od razu stawia wymaganie: „Lepiej, żeby to była porządna sztuka”. Wezwana przez Kierownika pyta tylko: „Masz zapalniczkę?”. Gdy przeciwnik słabnie, nie odpuszcza: „Czekaj. Jeszcze nie skończyłam”. Zabicie wroga kwituje oceną artystki, „Mało pięknie”, a śmierć towarzysza słowami „Paskudny widok”. Liczy się dla niej to, jak coś wygląda, a nie to, kto zginął.
+Do walki idzie ze słowami „Pokażę, czym jest sztuka” i od razu stawia wymaganie: „Lepiej, żeby to była porządna sztuka”. Wezwana przez Kierownika pyta tylko: „Masz zapalniczkę?”. Gdy przeciwnik słabnie, nie odpuszcza: „Czekaj. Jeszcze nie skończyłam”. Zabicie wroga kwituje oceną artystki, „Mało pięknie”, a śmierć towarzysza słowami „Paskudny widok”. Liczy się dla niej to, jak coś wygląda, a nie to, kto zginął.
 }}
 
 ### Po zwycięstwie i w porażce
@@ -95,7 +95,7 @@ Udana walka to dla niej „piękne dzieło”, nieudana to tylko obowiązek: „
 }}
 
 {{kwerenda
-Ostatnie zdanie odwraca znaną maksymę *ars longa, vita brevis*, „sztuka długa, życie krótkie”. To łaciński przekład pierwszych słów *Aforyzmów* greckiego lekarza Hipokratesa. {{zrodlo tytul="Ars longa, vita brevis — Wikipedia" adres="https://en.wikipedia.org/wiki/Ars_longa,_vita_brevis" data="2026-11-29"}}
+Ostatnie zdanie odwraca znaną maksymę *ars longa, vita brevis*, czyli *sztuka długa, życie krótkie*. To łaciński przekład pierwszych słów *Aforyzmów* greckiego lekarza Hipokratesa. {{zrodlo tytul="Ars longa, vita brevis — Wikipedia" adres="https://en.wikipedia.org/wiki/Ars_longa,_vita_brevis" data="2026-11-29"}}
 }}
 
 {{model

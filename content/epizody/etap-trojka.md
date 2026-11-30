@@ -24,7 +24,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-W Etapie 1-7 wychodzi na jaw, że [[charon|Charon]] zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. [[yuri|Yuri]] i [[sinclair|Sinclair]] uczą ją czytać mapę. Tytułowa trójka pochyla się razem nad mapą przy fotelu kierowcy. [[gregor|Gregor]] przygląda się temu z gorzką miną. Wspomina, że [[gniazda|Gniazda]] posyłały kiedyś na wojnę każdego, kto umiał utrzymać nóż, i radzi [[dante|Dantemu]]: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Herszt zbirów z [[zaulki|Zaułków]] przychodzi pomścić kumpli, których „wpakowano do autobusu”, a Charon nazywa go „głośnym paliwem” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+W Etapie 1-7 wychodzi na jaw, że [[charon|Charon]] zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. [[yuri|Yuri]] i [[sinclair|Sinclair]] uczą ją czytać mapę. Tytułowa trójka pochyla się razem nad mapą przy fotelu kierowcy. [[gregor|Gregor]] przygląda się temu z gorzką miną. Wspomina, że [[gniazda|Gniazda]] posyłały kiedyś na wojnę każdego, kto umiał utrzymać nóż, i radzi [[dante|Dantemu]]: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Herszt zbirów z [[zaulki|Zaułków]] przychodzi pomścić kumpli („Wpakowaliście moich kumpli do autobusu, chore gnoje!”), a Charon mówi tylko: „Werg, paliwo jest głośne” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 }}
 
 {{opracowanie

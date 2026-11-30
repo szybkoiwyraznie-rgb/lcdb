@@ -29,7 +29,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Enkefalina to energia, na której jeździ [[mephistopheles|Mephistopheles]]. Według [[faust|Faust]] pozyskiwała ją [[lobotomy-corporation|Lobotomy Corporation]]. [[ishmael|Ishmael]] słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Po upadku L Corp. zostały z niej „tylko ruiny”, więc Enkefalinę „trudno dziś zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+Enkefalina to energia, na której jeździ [[mephistopheles|Mephistopheles]]. Według [[faust|Faust]] pozyskiwała ją [[lobotomy-corporation|Lobotomy Corporation]]. [[ishmael|Ishmael]] słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Po upadku L Corp. „zostały z niej tylko ruiny”, więc, jak mówi Faust, „dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 ## Z ciała
@@ -39,7 +39,7 @@ Mephistopheles wydobywa Enkefalinę „z ciała siłą”, z ludzi, których prz
 }}
 
 {{opracowanie
-Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] nazywa to „hybrydą”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał wtedy dalszych wyjaśnień. W następnym etapie okazuje się, że chodzi o „dawne filie Lobotomy Corporation”, do których jedzie autobus. Dante przypuszcza, że „została tam też Enkefalina”, a [[sinclair|Sinclair]] ma nadzieję, że nie będą już musieli „mielić ludzi” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]).
+Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] kwituje: „Hybryda, rzekłbym”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał wtedy dalszych wyjaśnień. W następnym etapie okazuje się, że chodzi o dawne filie Lobotomy Corporation, do których jedzie autobus. Dante przypuszcza: „W tej całej Lobotomy… pewnie została też Enkefalina”, a [[sinclair|Sinclair]] ma nadzieję, że nie będą już musieli „mielić ludzi” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Żyła złota

@@ -18,7 +18,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznica, która mówi podniosłym, archaicznym językiem („Jam jest Don Quixote!”, „Pytasz, kto zacz Fikser?”) i całą sobą gra rolę „Fiksera sprawiedliwości”. Przedstawia się jako „Fikserka, co ramię w ramię z tobą pomknie ku marzeniom”, [[fikserzy|Fikserów]] nazywa „obrońcami Miasta”, a każdego przeciwnika — „złoczyńcą” albo „niegodziwcem”. Pierwsza podnosi rękę z pytaniem i pierwsza rzuca się, by „wymierzyć sprawiedliwość”, nawet gdy to tylko pogarsza sprawę.
+Grzesznica, która mówi podniosłym, archaicznym językiem („Jam jest Don Quixote!”, „Pytasz, kto zacz Fikser?”) i całą sobą gra rolę „Fiksera sprawiedliwości”. Przedstawia się jako „Fikserka, co ramię w ramię z tobą pomknie ku marzeniom”, o [[fikserzy|Fikserach]] mówi: „To obrońcy Miasta!”, a w każdym przeciwniku widzi złoczyńcę albo niegodziwca. Pierwsza podnosi rękę z pytaniem i pierwsza rzuca się wymierzać sprawiedliwość, nawet gdy to tylko pogarsza sprawę.
 }}
 
 {{opracowanie
@@ -52,17 +52,17 @@ Nie było jej wśród siedmiorga, które w lesie stanęło do walki. Poznajemy j
 }}
 
 {{opracowanie
-Gdy [[ishmael|Ishmael]] nazywa walki „bezsensowną przemocą”, Don Quixote protestuje: „Nie jest to bez sensu! Wszakże to zło, co nas napadło!”. Ishmael ucisza ją, zanim zdąży powiedzieć więcej ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Gdy [[ishmael|Ishmael]] nazywa walki bezsensowną przemocą, Don Quixote protestuje: „Nie jest to bez sensu! Wszakże to zło, co nas napadło!”. Ishmael ucisza ją, zanim zdąży powiedzieć więcej ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 ### Canto I
 
 {{opracowanie
-Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do czwórki, która „w tym miesiącu sprząta autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+Na wieść, że jadą do [[dystrykt-4|Dystryktu 4]], wpada w zachwyt: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki”. Kim jest Zielona Panna, nie zdąży opowiedzieć, bo ucisza ją [[heathcliff|Heathcliff]]. Gdy [[ryoshu|Ryōshū]] uśmierca kłócących się, Don Quixote rzuca się na nią z wyrokiem: „Przemoc bez przyczyny nie zazna przebaczenia!”. Za to Vergilius dopisuje ją do kary: „Wy czworo. W tym miesiącu sprzątacie autobus”. Protestuje: „Wszak jam jeno wymierzyła sprawiedliwość!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 {{opracowanie
-Zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie Vergilius ogłasza drugą zasadę autobusu. Napastników z Zaułków nazywa „niechybnymi złoczyńcami” i oburza się na „tchórzliwą napaść”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]). Na pytanie Dantego, czy kogoś zatrudniono pod przymusem, odpowiada: „I bez zatrudnienia bym to uczyniła!” i pierwsza dostrzega, że „znów nadciąga zgraja niegodziwców” ([[to-byl-moj-wybor|To był mój wybór]]).
+Zgłasza się z ręką w górze: „Zasadę pierwszą pojęłam! Cóż zatem głosi druga?”. Na jej pytanie Vergilius ogłasza drugą zasadę autobusu. Na napastników z Zaułków się oburza: „Cóż za tchórzliwa napaść! Zaiste, złoczyńcy to niechybni!”, choć to autobus ich zwabił ([[zasada-druga|Zasada druga]]). Na pytanie Dantego, czy kogoś zatrudniono pod przymusem, odpowiada: „I bez zatrudnienia bym to uczyniła!” i pierwsza dostrzega, że „znów nadciąga zgraja niegodziwców” ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
 
 {{opracowanie
@@ -74,17 +74,17 @@ Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce�
 }}
 
 {{opracowanie
-[[rodion|Rodion]] woła na nią „Smarkulo~” i radzi jej „dopchać się” do trójki nad mapą, przy której jedna głowa „nie bardzo sięgała do pozostałych”. Don Quixote wygraża jej pięścią: „Cóż za zuchwalstwo! Jam nie dziecię! A już zgoła nie smarkula!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+[[rodion|Rodion]] woła na nią „Smarkulo~” i pyta, czy nie powinna „się do nich dopchać” — do trójki nad mapą, przy której jedna głowa „nie bardzo sięgała do pozostałych”. Don Quixote wygraża jej pięścią: „Cóż za zuchwalstwo! Jam nie dziecię! A już zgoła nie smarkula!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i marzy o „zadatkach na wielką Fikserkę”. Rodion, która nazywa ją „smarkulą”, jest w nich „Panną Rodią” od „wybornej gospody”.
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i cieszy się, że ma „zadatki na wielką Fikserkę”. Rodion, która nazywa ją smarkulą, występuje w nich jako „Panna Rodia”, która „wyszukała wyborną gospodę”.
 }}
 
 ## Relacje
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Jej naturalna przeciwniczka: Don Quixote widzi w walce sprawiedliwość i bohaterów, Ishmael — bezsensowną przemoc i „marną pensyjkę”. Dwa razy ucisza ją w pół słowa.
+**[[ishmael|Ishmael]].** Jej naturalna przeciwniczka: Don Quixote widzi w walce sprawiedliwość i bohaterów, Ishmael — bezsensowną przemoc, a o Fikserach mówi: „Co najwyżej zalatuje od nich marną pensyjką”. Dwa razy ucisza ją w pół słowa.
 }}
 
 {{opracowanie

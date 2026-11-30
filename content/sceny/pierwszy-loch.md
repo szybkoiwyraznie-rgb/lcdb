@@ -138,7 +138,7 @@ Gregor popatrzył na przemian na nią i na Ishmael, podrapał się w potylicę i
 {{opracowanie
 ### Przewodniczka
 
-Autobus „mniej więcej skończył posiłek”, gdy [[vergilius|Vergilius]] wychyla się przez okno i zapowiada gościa. Gościa zaprosiła [[faust|Faust]]: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”. W opowieści pierwszy raz pada słowo „loch”. Cel podróży ma więc nazwę, a prowadzi do niego ktoś, kto już tam był. Przed autobusem pojawia się [[yuri|Yuri]], „Fikser 8. stopnia”. Niepewnie pyta, czy pasażerowie są „z Limbus Company”, a Dante widzi tylko, że ktoś „niepewnie kręci się w pobliżu”. Na Mefiego, który właśnie „chrzęścił w zębach resztkami kości”, Yuri patrzy „obojętnie”. Ani Dante, ani Grzesznicy w poprzednich etapach nie umieli tak przejść obok paszczy autobusu ([[to-byl-moj-wybor|To był mój wybór]]).
+Autobus „mniej więcej skończył posiłek”, gdy [[vergilius|Vergilius]] wychyla się przez okno i zapowiada gościa. Gościa zaprosiła [[faust|Faust]]: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”. W opowieści pierwszy raz pada słowo „loch”. Cel podróży ma więc nazwę, a prowadzi do niego ktoś, kto już tam był. Przed autobusem pojawia się [[yuri|Yuri]], podpisana jako „Fikser 8. stopnia”. Niepewnie pyta, czy pasażerowie są „z Limbus Company”, a Dante widzi tylko, że ktoś „niepewnie kręci się w pobliżu”. Na Mefiego, który właśnie „chrzęścił w zębach resztkami kości”, Yuri patrzy „obojętnie”. Ani Dante, ani Grzesznicy w poprzednich etapach nie umieli tak przejść obok paszczy autobusu ([[to-byl-moj-wybor|To był mój wybór]]).
 
 ### Dokąd jedziemy
 
@@ -148,7 +148,7 @@ Yuri przedstawia się jednym zdaniem: „pracowałam kiedyś w dawnym L Corp.”
 {{opracowanie
 ### Upadłe Skrzydło
 
-[[ishmael|Ishmael]] mówi Yuri wprost: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa „Upadłym Skrzydłem”: „To się na pewno nie skończyło dobrze”. Słowo „Skrzydło” pada drugi raz w opowieści. Wcześniej użyły go akta Yi Sanga, który był „najmłodszym głównym badaczem w Skrzydle” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe”. Dziewczyna z [[zaulki|Zaułków]] mierzy wszystko pieniędzmi, także cudze wspomnienia.
+[[ishmael|Ishmael]] mówi Yuri wprost: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. O L Corp. mówi: „Upadłe Skrzydło… To się na pewno nie skończyło dobrze”. Słowo „Skrzydło” pada drugi raz w opowieści. Wcześniej użyły go akta Yi Sanga: „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe”. Dziewczyna z [[zaulki|Zaułków]] mierzy wszystko pieniędzmi, także cudze wspomnienia.
 
 ### Esencja i Aspekt
 

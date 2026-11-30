@@ -56,13 +56,13 @@ Akta opisują go jako Grzesznika, który „od logicznego myślenia woli działa
 ### Prolog
 
 {{opracowanie
-W [[ciemny-las|ciemnym lesie]] odzywa się dopiero tuż przed starciem — i od razu krzykiem, przerywając naradę [[outis|Outis]] i [[gregor|Gregora]] nad rozkazami ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). W autobusie akta wymieniają go jako Grzesznika nr 7. Na prezentacji ostrzega Dantego przed swoim „uczuleniem”, a na słowa [[hong-lu|Hong Lu]] o głowie Dantego omal nie sięga po pałkę ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+W [[ciemny-las|ciemnym lesie]] odzywa się dopiero tuż przed starciem — i od razu krzykiem, przerywając naradę [[outis|Outis]] i [[gregor|Gregora]] nad rozkazami ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). W autobusie akta wymieniają go jako Grzesznika nr 7. Na prezentacji ostrzega Dantego: „Mam uczulenie na takich, co się wywyższają, bo niby są szefami”, a na słowa [[hong-lu|Hong Lu]] o głowie Dantego omal nie sięga po pałkę ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
 ### Canto I
 
 {{opracowanie
-Zaczyna kłótnię od uwag o gadulstwie [[don-quixote|Don Quixote]], a kończy ją martwy: z rąk [[ryoshu|Ryōshū]], która, jak sama przypomina, „odcięła mu łeb” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszony, od razu idzie się mścić. Kierownikowi mówi, że „wskrzeszanie to i tak twoja robota”, i grozi, że rozwali go „razem z tym żałosnym zegarowym łbem”. [[sinclair|Sinclaira]], który staje w obronie Dantego, zabija ciosem stalowej pałki. Ucisza go dopiero spojrzenie Vergiliusa ([[zasada-pierwsza|Zasada pierwsza]]).
+Zaczyna kłótnię od uwag o gadulstwie [[don-quixote|Don Quixote]], a kończy ją martwy: z rąk [[ryoshu|Ryōshū]], która odcina mu łeb, a potem dopytuje: „Jak to jest, kiedy łeb ci odetną, a potem przyrośnie?” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszony, od razu idzie się mścić. Kierownikowi mówi, że „wskrzeszanie to i tak twoja robota”, i grozi, że rozwali go „razem z tym żałosnym zegarowym łbem”. [[sinclair|Sinclaira]], który staje w obronie Dantego, zabija ciosem stalowej pałki. Ucisza go dopiero spojrzenie Vergiliusa ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
 {{opracowanie
@@ -70,7 +70,7 @@ Gdy Ishmael narzeka, że wokół niej „same tępaki”, od razu odpowiada: „
 }}
 
 {{opracowanie
-„Jazgot” nad mapą nie daje mu spać. Zaczepia Faust: „skoro jaśnie pani taka genialna, to idź tam do przodu i znajdź im drogę”. Gdy Ishmael kpi, że trzeba by „kiedyś nad czymś pogłówkować”, jego dłoń „zaciska się na pałce”. Wystarcza jednak wzrok Vergiliusa. Heathcliff tylko „cmoknął z irytacją” i „na siłę zamknął oczy” ([[faust-wie-wszystko|Faust wie wszystko]]).
+Jazgot nad mapą nie daje mu spać („Przez ten ich jazgot nie mogę spać”). Zaczepia Faust: „skoro jaśnie pani taka genialna, to idź tam do przodu i znajdź im drogę”. Gdy Ishmael kpi, że trzeba by „kiedyś nad czymś pogłówkować”, jego dłoń „zaciska się na pałce”. Wystarcza jednak wzrok Vergiliusa. Heathcliff tylko „cmoknął z irytacją” i „na siłę zamknął oczy” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 {{opracowanie
@@ -92,7 +92,7 @@ W filii zaczepia weteranów G Corp.: „Ej, robale! Te trupy tam z tyłu to wasi
 }}
 
 {{opracowanie
-**[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą „robotę”.
+**[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą robotę.
 }}
 
 {{opracowanie

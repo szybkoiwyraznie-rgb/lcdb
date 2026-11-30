@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-Tak [[vergilius|Vergilius]] przedstawia cel wyprawy. Nie mówi, czym jest Piekło ani czym jest skarb, a jego „Wystarczy, jeśli tak to ujmę?” brzmi jak świadome uproszczenie. Dante dostaje trzy obietnice naraz: skarb u kresu drogi, odzyskanie „pamięci i głowy”, jeśli będzie słuchał, i — od [[faust|Faust]] — możliwość „wyrycia [[aspekt|Aspektu]]” ([[zakres-obowiazkow|Zakres obowiązków]]). Autobus ma być „łodzią na przeprawę przez Piekło”.
+Tak [[vergilius|Vergilius]] przedstawia cel wyprawy. Nie mówi, czym jest Piekło ani czym jest skarb, a jego „Wystarczy, jeśli tak to ujmę?” brzmi jak świadome uproszczenie. Dante dostaje trzy obietnice naraz: skarb u kresu drogi, odzyskanie pamięci i głowy, jeśli będzie słuchał, i — od [[faust|Faust]] — obietnicę: „…będzie pan mógł wyryć [[aspekt|Aspekt]]” ([[zakres-obowiazkow|Zakres obowiązków]]). O autobusie Vergilius mówi: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”.
 }}
 
 {{opracowanie
@@ -39,7 +39,7 @@ Gdy w Etapie 0-4 Dante pyta, „dokąd właściwie jedziemy”, Vergilius wzdych
 Słowa otwierające Canto I nadają skarbowi kształt: „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem. Nie wiedząc, że to gałąź, która wyrosła w koszmarze” ([[canto-i-nieprzynalezny|Canto I: Nieprzynależny]]). Przewodnik nosi łacińskie imię poety, u którego złota gałąź otwiera drogę do zaświatów ([[zlota-galaz|Złota gałąź]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy „skarb u kresu Piekła”, o którym mówił Vergilius, to gałąź?"
+{{model pewnosc=70 pytanie="Czy skarb, który według Vergiliusa „u kresu Piekła czeka”, to gałąź?"
 [[vergilius|Vergilius]] obiecał, że „u kresu Piekła czeka skarb”, i dodał: „Wystarczy, jeśli tak to ujmę?” ([[zakres-obowiazkow|Zakres obowiązków]]). Gdy Dante wspomina początek drogi, zapamiętuje to inaczej: „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem”. Obie wypowiedzi dotyczą tego, co przewodnik wyznaczył mu jako cel, więc najpewniej chodzi o to samo. Opowieść nie mówi jednak tego wprost.
 }}
 
@@ -54,7 +54,7 @@ Słowa otwierające Canto I nadają skarbowi kształt: „Przewodnik kazał mi z
 }}
 
 {{opracowanie
-W Etapie 1-5 gałąź dostaje nazwę i miejsce. W „najgłębszej części” [[filie-l-corp|dawnych filii L Corp.]] leży „esencja technologii L Corp.”, którą [[vergilius|Vergilius]] nazywa [[zlote-galezie|Złotymi Gałęziami]]. Jeśli Dante je zbierze, wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”. Dwie obietnice z pierwszego dnia, gałąź i Aspekt, okazują się więc ze sobą powiązane ([[pierwszy-loch|Pierwszy loch]]). Faust mówi o „pierwszym lochu”. Złotych Gałęzi trzeba też „zebrać” wiele, w liczbie mnogiej. Droga do kresu Piekła prowadzi więc najpewniej przez kolejne lochy.
+W Etapie 1-5 gałąź dostaje nazwę i miejsce. W „najgłębszej części” [[filie-l-corp|dawnych filii L Corp.]] leży „esencja technologii L Corp.”, którą [[vergilius|Vergilius]] nazywa [[zlote-galezie|Złotymi Gałęziami]]. Vergilius mówi: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego”, czyli wyrycie [[aspekt|Aspektu]] stanie się łatwe. Dwie obietnice z pierwszego dnia, gałąź i Aspekt, okazują się więc ze sobą powiązane ([[pierwszy-loch|Pierwszy loch]]). Faust mówi: „To nasz pierwszy loch”. Złote Gałęzie padają też w liczbie mnogiej, więc trzeba ich zebrać wiele. Droga do kresu Piekła prowadzi więc najpewniej przez kolejne lochy.
 }}
 
 {{model pewnosc=85 pytanie="Czy gałąź, którą przewodnik kazał zdobyć Dantemu, to Złote Gałęzie z filii L Corp.?"

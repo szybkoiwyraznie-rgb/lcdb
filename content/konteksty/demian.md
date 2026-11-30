@@ -38,7 +38,7 @@ Poniżej zestawiono z powieścią tylko to, co już pojawiło się w opowieści:
 }}
 
 {{opracowanie
-Akta [[sinclair|Sinclaira]] zaczynają od jego wieku: to Grzesznik w „burzliwym okresie dorastania”. Łatwo się wzdryga, nie jest obyty z walką i trudno mu patrzeć na wnętrzności. Zarazem „bywa, że ma w oczach żądzę mordu, której sam nie jest świadom”. Sam przedstawia się nieśmiało i mówi, że to jego „pierwsza praca w korporacji” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Gdy autobus przeżuwa ludzi, pyta Dantego, czy wszyscy tu nie „postradali zmysłów”, a potem przyznaje: „To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?” ([[to-byl-moj-wybor|To był mój wybór]]).
+Akta [[sinclair|Sinclaira]] zaczynają od jego wieku: to Grzesznik w burzliwym okresie dorastania („Nawet biorąc poprawkę na burzliwy okres dorastania…”). Łatwo się wzdryga, nie jest obyty z walką i trudno mu patrzeć na wnętrzności. Zarazem „bywa, że ma w oczach żądzę mordu, której sam nie jest świadom”. Sam przedstawia się nieśmiało: „To moja pierwsza praca w korporacji…” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Gdy autobus przeżuwa ludzi, mówi Dantemu: „Wszyscy tutaj… chyba postradali zmysły. Nie uważa pan?”, a potem przyznaje: „To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?” ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
 
 {{model

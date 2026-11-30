@@ -27,7 +27,7 @@ Cholera, gdzie właściwie był ***? Wspomnienia gasną za szybko…
 }}
 
 {{opracowanie
-W jednej scenie słowo „gwiazda” pada w dwóch przeciwnych znaczeniach. Dla [[pantera|Pantery]] to coś, co ofiara ukrywa i co trzeba „odnaleźć”. [[dante|Dante]] przysięga, że nigdy nie zdradzi, gdzie to jest — po czym sam przestaje to pamiętać. Dla [[faust|Faust]] i dla samego Dantego gwiazda jest punktem odniesienia w ciemności: nie bał się, bo „wystarczyło podnieść głowę i odnaleźć gwiazdę”. Hasło „Idź za swoją gwiazdą” zawiera [[kontrakt-z-dantem|kontrakt]].
+W jednej scenie słowo „gwiazda” pada w dwóch przeciwnych znaczeniach. Dla [[pantera|Pantery]] to coś, co ofiara ukrywa i co trzeba „odnaleźć”. [[dante|Dante]] przysięga, że nigdy nie zdradzi, gdzie to jest — po czym sam przestaje to pamiętać. Dla [[faust|Faust]] i dla samego Dantego gwiazda jest punktem odniesienia w ciemności: nie bał się: „Bo wystarczyło… podnieść głowę i odnaleźć gwiazdę”. Hasło „Idź za swoją gwiazdą” zawiera [[kontrakt-z-dantem|kontrakt]].
 }}
 
 {{model pewnosc=55 pytanie="Czy „gwiazda”, o którą pyta Pantera, to konkretna rzecz lub osoba, której szukają zleceniodawcy zabójców?"
@@ -44,5 +44,5 @@ Pantera pyta „gdzie jest” gwiazda i martwi się, że nie dowie się, „jak 
 }}
 
 {{opracowanie
-Gwiazda wraca w Etapie 1-1, tym razem w liczbie mnogiej i jako coś, co Dante wciąż ma. Według [[faust|Faust]] Dante widzi drzwi, przez które [[cofanie-zegara|cofa zegar]], dlatego, że „na jego niebie gwiazdy jeszcze nie zgasły”. „Jeszcze” sugeruje, że mogą zgasnąć ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+Gwiazda wraca w Etapie 1-1, tym razem w liczbie mnogiej i jako coś, co Dante wciąż ma. Według [[faust|Faust]] Dante widzi drzwi, przez które [[cofanie-zegara|cofa zegar]], dlatego, że — jak mówi do niego — „na pańskim niebie gwiazdy jeszcze nie zgasły”. „Jeszcze” sugeruje, że mogą zgasnąć ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}

@@ -111,11 +111,11 @@ utworzono: 2026-11-29
 {{opracowanie
 ### Ruiny
 
-[[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”. [[ishmael|Ishmael]] przyznaje, że i ona widzi to „na własne oczy pierwszy raz”. Dodaje: „A przecież od »tamtego« nie mogło minąć wiele czasu”. „Tamto”, o którym Ishmael nie mówi wprost, to najpewniej upadek [[lobotomy-corporation|L Corp.]], po którym „zostały tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Upadek był więc niedawno, a budynek mimo to już się rozpada. [[hong-lu|Hong Lu]] jest wstrząśnięty: „Matko jedyna… Jak budynek może tak wyglądać?”. [[heathcliff|Heathcliff]] kpi z niego: „paniczyk z bogatego domu nie przywykł do takich widoków”. Zgadza się to z aktami Hong Lu, według których „nie zaznał niedostatku”. [[vergilius|Vergilius]] ucina: „Koniec pogawędek. Wysiadamy”.
+[[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”. [[ishmael|Ishmael]] przyznaje, że i ona widzi to „na własne oczy pierwszy raz”. Dodaje: „A przecież od »tamtego« nie mogło minąć wiele czasu”. Wydarzenie, którego Ishmael nie nazywa wprost, to najpewniej upadek [[lobotomy-corporation|L Corp.]], po którym „zostały z niej tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Upadek był więc niedawno, a budynek mimo to już się rozpada. [[hong-lu|Hong Lu]] jest wstrząśnięty: „Matko jedyna… Jak budynek może tak wyglądać?”. [[heathcliff|Heathcliff]] kpi z niego: „paniczyk z bogatego domu nie przywykł do takich widoków”. Zgadza się to z aktami Hong Lu, według których „nie zaznał niedostatku”. [[vergilius|Vergilius]] ucina: „Koniec pogawędek. Wysiadamy”.
 }}
 
 {{model pewnosc=70 pytanie="Czy „tamto”, o którym mówi Ishmael, to upadek L Corp.?"
-Ishmael mówi o „tamtym” jak o wydarzeniu, które wszyscy znają i którego nie trzeba nazywać. Wcześniej to ona tłumaczyła, że „po upadku L Corp. zostały z niej tylko ruiny”. Stoi właśnie przed tymi ruinami i dziwi się, że wyglądają tak źle, choć „nie mogło minąć wiele czasu”. Najprościej przyjąć, że chodzi o upadek firmy. Może to jednak być także inne wydarzenie, które do upadku doprowadziło. Opowieść go nie nazywa.
+Ishmael mówi o tamtej sprawie jak o wydarzeniu, które wszyscy znają i którego nie trzeba nazywać. Wcześniej to ona tłumaczyła: „Choć teraz, po upadku L Corp., zostały z niej tylko ruiny”. Stoi właśnie przed tymi ruinami i dziwi się, że wyglądają tak źle, choć „nie mogło minąć wiele czasu”. Najprościej przyjąć, że chodzi o upadek firmy. Może to jednak być także inne wydarzenie, które do upadku doprowadziło. Opowieść go nie nazywa.
 }}
 
 {{opracowanie
@@ -141,13 +141,13 @@ Potem Vergilius oznajmia: „Dalej z wami nie idę. Będę czekał w autobusie�
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego Vergilius nie schodzi z Grzesznikami do filii?"
-Vergilius podaje dwa powody: nie będzie ich „niańczył w nieskończoność”, a przy nim zejście byłoby „wycieczką krajoznawczą”. Chce więc, żeby Dante i Grzesznicy nauczyli się radzić sobie sami. Ishmael podejrzewa, że ma „coś jeszcze w zanadrzu”, a Vergilius ani tego nie potwierdza, ani nie zaprzecza. Może mieć własne sprawy przy autobusie albo powód, dla którego nie chce wchodzić do filii L Corp. Opowieść tego nie mówi.
+Vergilius podaje dwa powody: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante”, a do tego „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Chce więc, żeby Dante i Grzesznicy nauczyli się radzić sobie sami. Ishmael podejrzewa, że ma „coś jeszcze w zanadrzu”, a Vergilius ani tego nie potwierdza, ani nie zaprzecza. Może mieć własne sprawy przy autobusie albo powód, dla którego nie chce wchodzić do filii L Corp. Opowieść tego nie mówi.
 }}
 
 {{opracowanie
 ### Przewodnicy
 
-Na koniec Vergilius dodaje: „Specjalnie załatwiłem wam nawet przewodników, więc spiszcie się”. To on sprowadził Ayę i Hopkinsa. Hopkins melduje się jak żołnierz: „Tak jest! Spiszemy się na medal, Szkarłatne Spojrzenie, proszę pana!”. Aya obiecuje spokojniej: „Postaram się, jak umiem~”. Przewodników jest teraz troje: Yuri, która prowadzi „od schodów”, i dwoje Fikserów z jej biura, „doświadczonych” w filiach.
+Na koniec Vergilius dodaje: „Specjalnie załatwiłem wam nawet przewodników, więc spiszcie się”. To on sprowadził Ayę i Hopkinsa. Hopkins melduje się jak żołnierz: „Tak jest! Spiszemy się na medal, Szkarłatne Spojrzenie, proszę pana!”. Aya obiecuje spokojniej: „Postaram się, jak umiem~”. Przewodników jest teraz troje: Yuri, która prowadzi „od schodów”, i dwoje Fikserów z jej biura, o których Vergilius mówi: „Ci Fikserzy też mają doświadczenie, poradzą sobie w nagłych sytuacjach”.
 }}
 
 ## Nawiązania literackie i kulturowe

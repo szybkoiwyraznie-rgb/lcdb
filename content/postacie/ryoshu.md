@@ -58,7 +58,7 @@ Na kłótnię [[heathcliff|Heathcliffa]] i [[ishmael|Ishmael]] rzuca: „K.S.U.W
 }}
 
 {{opracowanie
-Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemnia spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
+Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemniła spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
 }}
 
 {{opracowanie
@@ -80,7 +80,7 @@ W filii odzywa się jednym zdaniem. Hasła „Lobotomy Dream” i „Enkephalin 
 ## Relacje
 
 {{opracowanie
-**[[heathcliff|Heathcliff]].** Pierwszy, któremu „odcięła łeb” — i pierwszy, któremu potem z satysfakcją o tym przypomina.
+**[[heathcliff|Heathcliff]].** Pierwszy, któremu odcięła łeb — i pierwszy, któremu potem z satysfakcją o tym przypomina.
 }}
 
 {{opracowanie
@@ -98,5 +98,5 @@ W filii odzywa się jednym zdaniem. Hasła „Lobotomy Dream” i „Enkephalin 
 }}
 
 {{model
-Ryōshū to inne odczytanie znaków 良秀, którymi zapisuje się imię malarza. Uwaga akt o walce „cofającej sztukę w rozwoju” pasuje do takiego pierwowzoru.
+Ryōshū to inne odczytanie znaków 良秀, którymi zapisuje się imię malarza. Uwaga akt, że bezmyślne rozbijanie głów w walce Ryōshū uważa „za prostackie i cofające sztukę w rozwoju”, pasuje do takiego pierwowzoru.
 }}

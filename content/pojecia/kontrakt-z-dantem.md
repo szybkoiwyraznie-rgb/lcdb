@@ -36,13 +36,13 @@ Więź zawarta w [[ciemny-las|ciemnym lesie]] między [[dante|Dantem]] a przybys
 }}
 
 {{opracowanie
-Według Faust od tej chwili przybysze „należą do czasu” Dantego. To, czy ich serca będą bić, czy staną, zależy od godziny, którą on wskaże, a walczyć będą za niego, „o ile wyda im pan właściwe rozkazy”. Zaraz po kontrakcie przybysze odzywają się i ruszają, jakby dotąd byli unieruchomieni ([[rodion|Rodion]]: „cała zesztywniałam!”).
+Faust mówi: „Dante, od tej chwili należymy do pańskiego czasu”. To, czy ich serca będą bić, czy staną, zależy od godziny, którą on wskaże, a walczyć będą za niego, „o ile wyda im pan właściwe rozkazy”. Zaraz po kontrakcie przybysze odzywają się i ruszają, jakby dotąd byli unieruchomieni ([[rodion|Rodion]]: „cała zesztywniałam!”).
 }}
 
 ## Godzina, którą wskaże Dante
 
 {{model pewnosc=75 pytanie="Czy kontrakt daje Dantemu władzę nad życiem i śmiercią przybyszów?"
-Po walce przybysze padają jeden po drugim, a chwilę później, gdy Dantego rozrywa ból, ich ciała „przedziwnie odzyskują dawny kształt”. Nieznajomy o czerwonych oczach mówi przy tym o „czasie, który da się cofnąć”. Słowa Faust o sercach, które „będą bić, czy staną”, zależnie od godziny wskazanej przez Dantego, nabierają więc dosłownego sensu: przez kontrakt czas przybyszów da się cofnąć — a płaci za to Dante własnym cierpieniem („Odtąd będzie piekielnie bolało”). Nie wiadomo jeszcze, czy Dante może to robić z własnej woli. Wiadomo za to, że kontrakt nie obiecuje zwycięstwa — Faust: „Nie mówiłam, że wygramy”.
+Po walce przybysze padają jeden po drugim, a chwilę później, gdy Dantego rozrywa ból, ich ciała „przedziwnie odzyskiwały dawny kształt”. Nieznajomy o czerwonych oczach mówi przy tym o czasie, „który da się cofnąć”. Słowa Faust o sercach, które „będą bić, czy staną”, zależnie od godziny wskazanej przez Dantego, nabierają więc dosłownego sensu: przez kontrakt czas przybyszów da się cofnąć — a płaci za to Dante własnym cierpieniem („Odtąd będzie piekielnie bolało”). Nie wiadomo jeszcze, czy Dante może to robić z własnej woli. Wiadomo za to, że kontrakt nie obiecuje zwycięstwa — Faust: „Nie mówiłam, że wygramy”.
 }}
 
 ## Łańcuch i zębatki
@@ -66,5 +66,5 @@ Obrazy się zbiegają. Przy kontrakcie Dante czuje, jakby przeszywało go „nar
 }}
 
 {{opracowanie
-W autobusie [[faust|Faust]] potwierdza wprost to, co w lesie było tylko widać: polegli Grzesznicy wracają do życia, bo Dante „cofa zegar”, a płaci za to bólem. Faust mówi o tym jak o koszcie, który trzeba ograniczać — jeśli walki będą wyglądać jak pierwsza, Dante będzie musiał „cierpieć na próżno”. [[vergilius|Vergilius]] przerywa jej, zanim powie więcej ([[zakres-obowiazkow|Zakres obowiązków]]).
+W autobusie [[faust|Faust]] potwierdza wprost to, co w lesie było tylko widać: „Ożywamy, ponieważ pan »cofnął zegar«”, a Dante płaci za to bólem. Faust mówi o tym jak o koszcie, który trzeba ograniczać — jeśli walki będą wyglądać jak pierwsza, Dante będzie musiał „cierpieć na próżno”. [[vergilius|Vergilius]] przerywa jej, zanim powie więcej ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}

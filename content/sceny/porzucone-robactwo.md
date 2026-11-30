@@ -135,7 +135,7 @@ Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” ż
 }}
 
 {{model pewnosc=60 pytanie="Czy owadzie głowy weteranów to skutki uboczne zabiegu?"
-Gregor mówił, że u większości owadzie części „wyrastają zawsze na głowie”, a on jest „wyjątkiem” ([[g-corp|G Corp.]]). Pyskaty weteran twierdzi, że Gregor żył „bez skutków ubocznych zabiegu” dzięki „przywilejom”. Wynika z tego, że robacze głowy to właśnie te skutki, a ręka Gregora to coś, co dostał jako twarz z plakatów. Gregor nie potwierdza tego i nie zaprzecza, a akta mówią, że i jego ciało zmienia się pod wpływem emocji.
+Gregor mówił: „Ja jestem wyjątkiem. U większości owadzie części wyrastają zawsze na głowie” ([[g-corp|G Corp.]]). Pyskaty weteran twierdzi, że Gregor żył „bez skutków ubocznych zabiegu” dzięki „przywilejom”. Wynika z tego, że robacze głowy to właśnie te skutki, a ręka Gregora to coś, co dostał jako twarz z plakatów. Gregor nie potwierdza tego i nie zaprzecza, a akta mówią, że i jego ciało zmienia się pod wpływem emocji.
 }}
 
 {{opracowanie

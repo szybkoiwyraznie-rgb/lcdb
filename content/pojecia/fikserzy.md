@@ -29,7 +29,7 @@ Yuri lekko kiwa głową, a w powietrzu zawisa ciężkie westchnienie Ishmael.
 }}
 
 {{opracowanie
-W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Don Quixote: [[yuri|Yuri]], „Fikser 8. stopnia”. Fikserzy mają więc stopnie. Don Quixote powtarza swój obraz: od Fikserów „bije woń szlachetnych bohaterów”. [[ishmael|Ishmael]] mu zaprzecza: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Yuri nie broni ani jednego, ani drugiego obrazu. Mówi tylko, że „na razie” pracuje „na kontrakcie” i liczy na jego przedłużenie ([[pierwszy-loch|Pierwszy loch]]). Jej przykład bliższy jest słowom Ishmael niż marzeniom Don Quixote.
+W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Don Quixote: [[yuri|Yuri]], podpisana jako „Fikser 8. stopnia”. Fikserzy mają więc stopnie. Don Quixote powtarza swój obraz: od Fikserów „bije woń szlachetnych bohaterów”. [[ishmael|Ishmael]] mu zaprzecza: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Yuri nie broni ani jednego, ani drugiego obrazu. Mówi tylko, że „na razie” pracuje „na kontrakcie” i liczy na jego przedłużenie ([[pierwszy-loch|Pierwszy loch]]). Jej przykład bliższy jest słowom Ishmael niż marzeniom Don Quixote.
 }}
 
 ## Biuro Yuri

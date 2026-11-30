@@ -46,5 +46,5 @@ Akta mówią, że Ryōshū na co dzień „tylko pali i milczy”, ale w walce �
 }}
 
 {{model
-Yoshihide Akutagawy chce widzieć na własne oczy to, co ma namalować, nawet jeśli jest to cierpienie. Ryōshū traktuje walkę jak sztukę, którą można zrobić dobrze albo „prostacko”. Z ciekawością pyta też o cudzy ból i przygląda się mu bez odrazy. Imię i to spojrzenie artysty na przemoc łączą ją z malarzem z opowiadania. Akta ostrzegają jednak przed jej przeszłością, a tej opowieść jeszcze nie odsłoniła.
+Yoshihide Akutagawy chce widzieć na własne oczy to, co ma namalować, nawet jeśli jest to cierpienie. Ryōshū traktuje walkę jak sztukę, którą można zrobić dobrze albo prostacko: bezmyślne rozbijanie głów uważa „za prostackie i cofające sztukę w rozwoju”. Z ciekawością pyta też o cudzy ból i przygląda się mu bez odrazy. Imię i to spojrzenie artysty na przemoc łączą ją z malarzem z opowiadania. Akta ostrzegają jednak przed jej przeszłością, a tej opowieść jeszcze nie odsłoniła.
 }}

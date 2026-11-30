@@ -45,7 +45,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”. Robaczą rękę ma po „augmentacji biomimetycznej”, którą przechodziła większość pracowników [[g-corp|dawnego G Corp.]], gdzie był i on. Weterani z robaczymi głowami znają jego twarz.
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie był i on. Faust mówi, że tam „większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. Weterani z robaczymi głowami znają jego twarz.
 }}
 
 ## Akta Grzesznika
@@ -71,11 +71,11 @@ Według akt pod wpływem silnych emocji albo nagłej zmiany otoczenia część j
 ### Prolog
 
 {{opracowanie
-W [[ciemny-las|ciemnym lesie]] przyjmuje zbliżające się starcie jak „małą rozgrzewkę” i uważa, że „i tak każdy musi się bić na własną rękę”. To on studzi pogardę [[outis|Outis]] wobec leżącego na ziemi [[dante|Dantego]] plotką, że to podobno „nasz przyszły szef” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Gdy walka się nie układa, próbuje zawrzeć rozejm: „Głupio to mówić komuś, z kim się przed chwilą biło, ale to by się dało załatwić po dobroci…”. Pada w pół słowa ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+W [[ciemny-las|ciemnym lesie]] przyjmuje zbliżające się starcie lekko („No, mała rozgrzewka nie zaszkodzi”) i uważa, że „i tak każdy musi się bić na własną rękę”. To on studzi pogardę [[outis|Outis]] wobec leżącego na ziemi [[dante|Dantego]] plotką, że to podobno „nasz przyszły szef” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Gdy walka się nie układa, próbuje zawrzeć rozejm: „Głupio to mówić komuś, z kim się przed chwilą biło, ale to by się dało załatwić po dobroci…”. Pada w pół słowa ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 {{opracowanie
-W autobusie akta wymieniają go jako Grzesznika nr 12. Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego jako „szefa”. To on pierwszy nazywa go w autobusie Kierownikiem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu: „Przemiana, co…” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W autobusie akta wymieniają go jako Grzesznika nr 12. Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego słowami „Miło mi, szefie”. To on pierwszy nazywa go w autobusie Kierownikiem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu: „Przemiana, co…” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
@@ -89,11 +89,11 @@ Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę jęczy: „No nie… Po 
 }}
 
 {{opracowanie
-Zna „słynną Lobotomy Corporation” i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). To on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”, przywołując „najpoczciwszą minę”, na jaką go stać — kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. [[ishmael|Ishmael]] pyta szeptem: „czemu cały czas tak szpilujesz?” ([[pierwszy-loch|Pierwszy loch]]).
+Kojarzy firmę z nazwy („Pewnie ta słynna Lobotomy Corporation”) i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). To on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”, przywołując „najpoczciwszą minę”, na jaką go stać — kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. [[ishmael|Ishmael]] pyta szeptem: „czemu cały czas tak szpilujesz?” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{opracowanie
-Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie, czy wojny Gniazd „często się zdarzały”, odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha nad „pokręconymi” towarzyszami, chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie Dantego „To się często zdarzało?” odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha: „Czemu oni są tacy pokręceni…”, Gregor chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 {{opracowanie
@@ -101,7 +101,7 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 }}
 
 {{opracowanie
-[[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. „Wściekły weteran” pyta go, czemu ma „taką samą rękę jak my”, a „Zdziwiony weteran” poznaje jego „gębę”. Gregor odpowiada, że „pomieszkiwał głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+[[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. „Wściekły weteran” pyta go, czemu ma „taką samą rękę jak my”, a „Zdziwiony weteran” poznaje go: „Zaraz… Znajoma gęba”. Gregor zbywa go: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 {{opracowanie
@@ -119,7 +119,7 @@ W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, i nie obraża się, gdy Dante nazywa go „robaczym jegomościem”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest „pokręcona”.
+**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, a gdy Dantemu wymyka się „Robaczy jegom…”, tylko go poprawia: „Powtórzę: nazywam się Gregor”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest pokręcona.
 }}
 
 {{opracowanie
@@ -135,7 +135,7 @@ W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”
 }}
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Zna jego przeszłość, ale mówi: „nie mam ochoty rozpowiadać cudzych wspomnień”. Zamiast tego wysyła go na czoło, „dobrze wiesz dlaczego”, i patrzy na niego, mówiąc o życzeniach. Gregor nazywa go „paskudnym typem”.
+**[[vergilius|Vergilius]].** Zna jego przeszłość, ale mówi: „nie mam ochoty rozpowiadać cudzych wspomnień”. Zamiast tego wysyła go na czoło, „dobrze wiesz dlaczego”, i patrzy na niego, mówiąc o życzeniach. Gregor odpowiada mu: „…Paskudny z ciebie typ”.
 }}
 
 {{opracowanie
@@ -153,5 +153,5 @@ Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915). Komiwoj
 }}
 
 {{model
-„Robacza ręka” i akta, według których jego ciało „zmienia się w tkankę owada”, zbliżają Gregora do jego imiennika. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
+Robacza ręka i akta, według których jego ciało „zmienia się w tkankę owada”, zbliżają Gregora do jego imiennika. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
 }}

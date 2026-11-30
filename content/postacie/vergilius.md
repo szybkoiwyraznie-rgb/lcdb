@@ -19,7 +19,7 @@ interpretacje:
     pewnosc_poprzedniego: 90
     pewnosc: 100
     poprzednio: |
-      Nieznajomy, który zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Zapis nie podaje jego imienia — nazywa go tylko po wyglądzie. [[pantera|Pantera]] rozpoznaje go i nazywa „Szkarłatnym Spojrzeniem”. Jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe Panterze zabrać ich i uciekać. Rany mają być „orderami”, które przekonają „górę”, że trójka zrobiła, co do niej należało.
+      Nieznajomy, który zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Zapis nie podaje jego imienia — nazywa go tylko po wyglądzie. [[pantera|Pantera]] rozpoznaje go i nazywa „Szkarłatnym Spojrzeniem”. Jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe Panterze zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”.
 utworzono: 2026-11-27
 ---
 
@@ -30,7 +30,7 @@ Przewodnik wyprawy. Zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z 
 }}
 
 {{opracowanie
-Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on, „bez dyskusji”. Najczęściej nie musi nawet mówić: Grzeszników ucisza jedno jego „czerwone spojrzenie”. Nie słyszy Dantego, bo od jego zegarowej głowy dochodzi go tylko tykanie. Porozumiewa się z nim gestami albo przez [[faust|Faust]]. Zna okolicę, drogę i cel podróży, ale mówi o nich tylko tyle, ile uzna za potrzebne. Mówi też o sprawach, o których nikt inny nie wspomina: o „nurcie”, którego „nie da się zatrzymać”, i o „czasie, który da się cofnąć”.
+Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on, „bez dyskusji”. Najczęściej nie musi nawet mówić: Grzeszników ucisza jedno jego „czerwone spojrzenie”. Nie słyszy Dantego, bo od jego zegarowej głowy dochodzi go tylko tykanie. Porozumiewa się z nim gestami albo przez [[faust|Faust]]. Zna okolicę, drogę i cel podróży, ale mówi o nich tylko tyle, ile uzna za potrzebne. Mówi też o sprawach, o których nikt inny nie wspomina: „Tego nurtu nie da się zatrzymać” i „…czasu, który da się cofnąć”.
 }}
 
 ## Podróż
@@ -38,7 +38,7 @@ Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O 
 ### Prolog
 
 {{opracowanie
-W [[ciemny-las|ciemnym lesie]] jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe [[pantera|Panterze]] zabrać ich i uciekać. Rany mają być „orderami”, które przekonają „górę”, że trójka zrobiła, co do niej należało. Przydomek „Szkarłatne Spojrzenie” pada z ust Pantery, a Wilk na jego widok mówi tylko: „Czerwień…? Dlaczego?”. Obaj go znają i rozpoznają po kolorze, a Pantera nie podejmuje walki. Vergilius zna imię Dantego i mówi o sobie w liczbie mnogiej („Potrzebujemy tylko…”). Jego ostatnie słowa w lesie, „Odtąd będzie piekielnie bolało, Dante”, padają, gdy Dante traci przytomność z bólu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+W [[ciemny-las|ciemnym lesie]] jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe [[pantera|Panterze]] zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”. Przydomek „Szkarłatne Spojrzenie” pada z ust Pantery, a Wilk na jego widok mówi tylko: „Czerwień…? Dlaczego?”. Obaj go znają i rozpoznają po kolorze, a Pantera nie podejmuje walki. Vergilius zna imię Dantego i mówi o sobie w liczbie mnogiej („Potrzebujemy tylko…”). Jego ostatnie słowa w lesie, „Odtąd będzie piekielnie bolało, Dante”, padają, gdy Dante traci przytomność z bólu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 {{opracowanie
@@ -46,7 +46,7 @@ W autobusie od pierwszej chwili dowodzi. Każe [[charon|Charon]] ruszać, ucisza
 }}
 
 {{opracowanie
-To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. W dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]”. Faust ucina wyjaśnienia o „cofaniu zegara”, bo „na to wyjaśnienie nie pora”. Charon zwraca się do niego poufale: „Werg” ([[zakres-obowiazkow|Zakres obowiązków]]).
+To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. W dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]”. Faust ucina wyjaśnienia o cofaniu zegara, bo „na to wyjaśnienie nie pora”. Charon zwraca się do niego poufale: „Werg” ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 {{opracowanie
@@ -68,7 +68,7 @@ Pierwszą rzeź w autobusie traktuje jak dziecięcy wybryk: „Wystarczy na chwi
 }}
 
 {{opracowanie
-Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu: „W autobusie nie słychać szczęku broni”. Kto ją złamie, będzie go „błagać”, żeby go zabił: „A mnie na to stać. Wiecie o tym, prawda?”. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. Nazywa [[outis|Outis]] „panią adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
+Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu: „W autobusie nie słychać szczęku broni”. Kto ją złamie, będzie go „błagać”, żeby go zabił: „A mnie na to stać. Wiecie o tym, prawda?”. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. O [[outis|Outis]] mówi „pani adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
 {{opracowanie
@@ -80,15 +80,15 @@ Gościa zapowiada, wychylając głowę przez okno autobusu: „Hej! Kończcie ju
 }}
 
 {{opracowanie
-W spór [[yuri|Yuri]] i Charon o drogę się nie wtrąca. Odzywa się dopiero wtedy, gdy Charon chce przejechać „przeszkodę”: „Nie, Charon. Zaczekaj”. Zbir z Zaułków, który chce się „przejechać” autobusem, jest dla niego „deserem dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Wysiadać… Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+W spór [[yuri|Yuri]] i Charon o drogę się nie wtrąca. Odzywa się dopiero wtedy, gdy Charon chce przejechać przeszkodę: „Nie, Charon. Zaczekaj”. Na zbira z Zaułków, który chce się „przejechać” autobusem, patrzy jak na posiłek: „Zdaje się, że pora na deser dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Wysiadać… Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 {{opracowanie
-„Przepychanki” nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy Charon skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. Heathcliff zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
+Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy Charon skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. Heathcliff zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 {{opracowanie
-Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor nazywa go „paskudnym typem”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
+Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
 {{model pewnosc=80 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
@@ -106,7 +106,7 @@ Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy ws
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Nie słyszy go, a mimo to nim kieruje. Wyznacza mu rolę („kierować”) i jej granice, chwali, gdy Dante „bardziej się nadaje”, i grozi, gdy ten się wzbrania. Zapamiętuje, jak wygląda jego „zdziwiona mina”, i obiecał mu „wyryć Aspekt”.
+**[[dante|Dante]].** Nie słyszy go, a mimo to nim kieruje. Wyznacza mu rolę („kierować”) i jej granice, chwali („Bardziej się pan nadaje niż przedtem”) i grozi, gdy ten się wzbrania. Zapamiętuje, jak wygląda jego „zdziwiona mina”, i obiecał mu „wyryć Aspekt”.
 }}
 
 {{opracowanie
@@ -114,11 +114,11 @@ Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy ws
 }}
 
 {{opracowanie
-**[[charon|Charon]].** Jedyna, która mówi do niego poufale „Werg”. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy „zaczekać”.
+**[[charon|Charon]].** Jedyna, która mówi do niego poufale „Werg”. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać.
 }}
 
 {{opracowanie
-**Grzesznicy.** Trzyma ich krótko: zasadami, groźbą i spojrzeniem. [[heathcliff|Heathcliff]] dwa razy odpuszcza pod jego wzrokiem, a [[outis|Outis]] nazywa „panią adiutant”.
+**Grzesznicy.** Trzyma ich krótko: zasadami, groźbą i spojrzeniem. [[heathcliff|Heathcliff]] dwa razy odpuszcza pod jego wzrokiem, a o [[outis|Outis]] mówi „pani adiutant”.
 }}
 
 {{opracowanie
@@ -126,7 +126,7 @@ Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy ws
 }}
 
 {{opracowanie
-**[[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]].** Znają go z wyglądu. Lwa i Wilka rani jednym atakiem, a Pantera nawet nie podejmuje walki. Oszczędza całą trójkę, a rany Lwa i Wilka mają być „orderami” dla „góry”.
+**[[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]].** Znają go z wyglądu. Lwa i Wilka rani jednym atakiem, a Pantera nawet nie podejmuje walki. Oszczędza całą trójkę, a rany Lwa i Wilka każe traktować „jak ordery”.
 }}
 
 ## Imię

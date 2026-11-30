@@ -27,7 +27,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Przybysz z [[mephistopheles|autobusu]], który mówi zdaniami brzmiącymi jak urywki wiersza: „Jabłko jedno spadło”, „To… …dalekie od ideału”, „Hybryda, rzekłbym”. Mówi mało i oszczędnie, często w dwóch urywanych kwestiach, a potem milknie i patrzy „pustym wzrokiem w szybę”. [[ishmael|Ishmael]] zbywa to jako „same dziwactwa”. Za tymi urywkami stoi jednak wiedza, której nie mają inni: Yi Sang kończy za [[faust|Faust]] zdanie o [[lustro|Lustrze]] i od razu rozumie, jak działa silnik autobusu. Akta potwierdzają, że był „najmłodszym głównym badaczem w Skrzydle” i przewyższa resztę inteligencją.
+Przybysz z [[mephistopheles|autobusu]], który mówi zdaniami brzmiącymi jak urywki wiersza: „Jabłko jedno spadło”, „To… …dalekie od ideału”, „Hybryda, rzekłbym”. Mówi mało i oszczędnie, często w dwóch urywanych kwestiach, a potem milknie i patrzy „pustym wzrokiem w szybę”. [[ishmael|Ishmael]] zbywa to jako „same dziwactwa”. Za tymi urywkami stoi jednak wiedza, której nie mają inni: Yi Sang kończy za [[faust|Faust]] zdanie o [[lustro|Lustrze]] i od razu rozumie, jak działa silnik autobusu. Akta potwierdzają, że był najmłodszym głównym badaczem w Skrzydle i przewyższa resztę inteligencją.
 }}
 
 {{opracowanie
@@ -48,7 +48,7 @@ Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrz
 }}
 
 {{opracowanie
-Akta, częściowo opatrzone znakiem „[UTAJNIONO]”, nazywają go byłym „najmłodszym głównym badaczem w Skrzydle” ([[skrzydla|Skrzydła]]) i przyznają mu pierwszeństwo inteligencją wśród Grzeszników. Długie milczenie ma oznaczać, że „przetwarza w głowie ciąg myśli” — akta zalecają cierpliwość. To zgodne z tym, jak przedstawił się w autobusie.
+Akta, częściowo opatrzone znakiem „[UTAJNIONO]”, zaczynają od słów „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]) i przyznają mu pierwszeństwo inteligencją wśród Grzeszników. Długie milczenie ma oznaczać, że „przetwarza w głowie ciąg myśli” — akta zalecają cierpliwość. To zgodne z tym, jak przedstawił się w autobusie.
 }}
 
 ## Podróż
@@ -64,11 +64,11 @@ Zdanie pada tuż po kontrakcie, jako odpowiedź na pytanie, czy to już wszystko
 }}
 
 {{opracowanie
-W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], kim są Grzesznicy, a [[vergilius|Vergilius]] mówi o „dwanaściorgu Grzeszników”, z którymi Dante przemierzy Piekło. Akta wymieniają Yi Sanga jako Grzesznika nr 1. Na prezentacji podaje tylko imię („Zwą mnie Yi Sang”), a na zdziwienie Dantego odpowiada: „To cały Yi Sang” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Skąd samo miano Grzeszników, opowieść wciąż nie mówi ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+W autobusie [[faust|Faust]] wyjaśnia [[dante|Dantemu]], kim są Grzesznicy, a [[vergilius|Vergilius]] mówi, że Dante „wraz z dwanaściorgiem Grzeszników” przemierzy Piekło. Akta wymieniają Yi Sanga jako Grzesznika nr 1. Na prezentacji podaje tylko imię („Zwą mnie Yi Sang”), a na zdziwienie Dantego odpowiada: „To cały Yi Sang” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Skąd samo miano Grzeszników, opowieść wciąż nie mówi ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
 {{opracowanie
-Faust wskazuje go jako kogoś, kto „z pewnością dobrze wie”, jak Grzesznicy mogą stać się silniejsi: gdy z Lustra „wydobędzie się wszystkie możliwości…”. Yi Sang bez wahania kończy jej zdanie: „…to i rozwój nie zna granic”. Zna więc sprawę, o której reszta, łącznie z Dantem, słyszy po raz pierwszy. Zaraz potem wraca do swojego tonu i pyta: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Gdy Faust zapewnia, że zapożyczone [[tozsamosci|Tożsamości]] nie odbiorą Grzesznikom panowania nad sobą, dopowiada: „Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+Gdy Faust mówi, jak Grzesznicy mogą stać się silniejsi, wskazuje na niego: „Pan Yi Sang z pewnością dobrze to wie. Gdy wydobędzie się z Lustra wszystkie możliwości…”. Yi Sang bez wahania kończy jej zdanie: „…to i rozwój nie zna granic”. Zna więc sprawę, o której reszta, łącznie z Dantem, słyszy po raz pierwszy. Zaraz potem wraca do swojego tonu i pyta: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Gdy Faust zapewnia, że zapożyczone [[tozsamosci|Tożsamości]] nie odbiorą Grzesznikom panowania nad sobą, dopowiada: „Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
@@ -78,7 +78,7 @@ Wyjaśnienia Faust o silniku, który do rozruchu zużywa [[enkefalina|Enkefalin�
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwników nazywa „guzami”, pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
+W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwnicy to dla niego guzy („Usunę guzy”), pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
 }}
 
 {{opracowanie
@@ -88,7 +88,7 @@ W filii mówi więcej niż kiedykolwiek. O smrodzie mówi: „Woń to taka, że 
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i czy Kierownik „odkrył, jak wracać do przeszłości”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
+**[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
 }}
 
 {{opracowanie
@@ -110,7 +110,7 @@ Yi Sang (이상, 李箱; 1910–1937) to pseudonim Kim Haegyŏnga, koreańskiego
 }}
 
 {{model
-Poeta był z wykształcenia architektem, a Yi Sang z autobusu według akt był „najmłodszym głównym badaczem w Skrzydle” i od razu rozumie, jak działa silnik autobusu. Tytuł *Skrzydeł* brzmi tak samo jak słowo, którym Grzesznicy nazywają firmy takie jak L Corp. ([[skrzydla|Skrzydła]]). Opowieść nie powiązała jednak tej powieści z Yi Sangiem, a jej treść zostanie tu opisana dopiero wtedy, gdy opowieść do niej dotrze.
+Poeta był z wykształcenia architektem, a Yi Sang z autobusu według akt był najmłodszym głównym badaczem w Skrzydle i od razu rozumie, jak działa silnik autobusu. Tytuł *Skrzydeł* brzmi tak samo jak słowo, którym Grzesznicy nazywają firmy takie jak L Corp. ([[skrzydla|Skrzydła]]). Opowieść nie powiązała jednak tej powieści z Yi Sangiem, a jej treść zostanie tu opisana dopiero wtedy, gdy opowieść do niej dotrze.
 }}
 
 {{kwerenda

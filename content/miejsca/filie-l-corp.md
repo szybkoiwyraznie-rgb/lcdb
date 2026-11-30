@@ -26,7 +26,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] nazywa go „pierwszym lochem” i sprowadza przewodniczkę [[yuri|Yuri]], która pracowała kiedyś w [[lobotomy-corporation|L Corp.]]. Faust mówi o „dawnych filiach”, w liczbie mnogiej. Firma miała więc więcej niż jedną filię, a po jej upadku zostały z nich „tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Słowo „pierwszy” zapowiada, że lochów będzie więcej ([[pierwszy-loch|Pierwszy loch]]).
+Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] mówi: „To nasz pierwszy loch”, i sprowadza przewodniczkę [[yuri|Yuri]], która pracowała kiedyś w [[lobotomy-corporation|L Corp.]]. Faust mówi o filiach w liczbie mnogiej: „Udajemy się do dawnych filii Lobotomy Corporation…”. Firma miała więc więcej niż jedną filię, a po jej upadku „zostały z niej tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Słowo „pierwszy” zapowiada, że lochów będzie więcej ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Co tam jest

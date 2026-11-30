@@ -56,7 +56,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Od pierwszej sceny [[mephistopheles|Mephistopheles]] jest czymś więcej niż pojazdem. [[faust|Faust]] nazywa go „magicznym autobusem”, a potem imieniem, które nosi zarazem autobus i silnik. Teraz mówi wprost, że nie zbudowała go „wyłącznie jako środka transportu”. [[charon|Charon]] dodaje, że „Mefi zawsze jest głodny” i dlatego „płacze”. Faust mówi o silniku, który „spożywa” paliwo, i o „produkcie ubocznym”, z którego Grzesznicy czerpią siłę. Łączy to z [[lustro|Lustrem]], z którego „wydobywa się możliwości” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Od pierwszej sceny [[mephistopheles|Mephistopheles]] jest czymś więcej niż pojazdem. [[faust|Faust]] przedstawia go słowami „a to magiczny autobus, który zawiezie nas, dokądkolwiek zechcemy”, a potem nazywa imieniem, które nosi zarazem autobus i silnik. Teraz pyta wprost: „Czyżby pani sądziła, że zbudowałam Mephistophelesa wyłącznie jako środek transportu?”. [[charon|Charon]] dodaje, że „Mefi zawsze jest głodny” i dlatego „płacze”. Faust mówi o silniku, który „spożywa” paliwo, i o produkcie ubocznym, z którego Grzesznicy czerpią siłę: „Produkt uboczny, który powstaje, gdy silnik »spożywa« paliwo…”. Łączy to z [[lustro|Lustrem]]: „Gdy wydobędzie się z Lustra wszystkie możliwości…” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 {{opracowanie
@@ -70,7 +70,7 @@ Po przebudzeniu w autobusie Dante słyszy wycie zwierzęcia, które „wyje bez 
 ## Mefi by się przebił
 
 {{opracowanie
-Po walce, która miała „utorować drogę”, [[charon|Charon]] mówi Vergiliusowi: „Mefi by się przebił, gdyby po prostu jechał”. Autobus jest więc na tyle potężny, że przeszkoda na drodze nie stanowiła dla niego problemu ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+Po walce, która miała utorować drogę, [[charon|Charon]] mówi Vergiliusowi: „Mefi by się przebił, gdyby po prostu jechał”. Autobus jest więc na tyle potężny, że przeszkoda na drodze nie stanowiła dla niego problemu ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 
 ## Nie ma jedzenia
@@ -98,7 +98,7 @@ W końcu paszcza otwiera się na całą szerokość, a autobus zaczyna dosłowni
 }}
 
 {{opracowanie
-W Etapie 1-3 głód Mefiego zostaje nazwany wprost. Pokonanych zbirów z [[zaulki|Zaułków]] układa się „na wpół przytomnych” przed autobusem. Jego bok rozchyla się w paszczę, a autobus „przeżuwa ludzi. Łapczywie, w pośpiechu” ([[to-byl-moj-wybor|To był mój wybór]]). Jedzeniem, którego brakowało, i paliwem, o którym mówił [[vergilius|Vergilius]], są ludzie. Słowo „spożywa”, które [[faust|Faust]] ujęła w cudzysłów, okazuje się dosłowne. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Nikt z Limbus Company niczego nie tłumaczy.
+W Etapie 1-3 głód Mefiego zostaje nazwany wprost. Pokonanych zbirów z [[zaulki|Zaułków]] układa się na wpół przytomnych przed autobusem. Jego bok rozchyla się w paszczę, a autobus zaczyna „dosłownie przeżuwać ludzi. Łapczywie, w pośpiechu” ([[to-byl-moj-wybor|To był mój wybór]]). Jedzeniem, którego brakowało, i paliwem, o którym mówił [[vergilius|Vergilius]], są ludzie. Słowo „spożywa”, które [[faust|Faust]] ujęła w cudzysłów, okazuje się dosłowne. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Nikt z Limbus Company niczego nie tłumaczy.
 }}
 
 {{model pewnosc=95 pytanie="Czy Mefi musi jeść ludzi żywych?"
@@ -115,7 +115,7 @@ Więc dlatego Vergilius kazał w miarę możliwości nie zabijać.
 }}
 
 {{opracowanie
-W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energia, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]”. Po upadku tej firmy trudno ją zdobyć, ale Mephistopheles „potrafi wydobyć Enkefalinę z ciała siłą”. Enkefalina daje autobusowi „rozruch i ciąg”, a krew i mięśnie wystarczają do „jazdy ze stałą prędkością” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Na pytanie z tytułu wątku jest więc odpowiedź: Mephistopheles łaknie ludzkich ciał, a najbardziej żywych mózgów i rdzeni. Otwarte zostaje, czym jest „produkt uboczny”, z którego według Faust Grzesznicy mogą czerpać siłę.
+W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energia, którą pozyskiwała [[lobotomy-corporation|Lobotomy Corporation]]”. Po upadku tej firmy trudno ją zdobyć, ale, jak mówi Faust, „Mephistopheles potrafi jednak wydobyć Enkefalinę z ciała siłą”. Enkefalina jest potrzebna „do rozruchu i ciągu”, a krew i mięśnie wystarczają do „jazdy ze stałą prędkością” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Na pytanie z tytułu wątku jest więc odpowiedź: Mephistopheles łaknie ludzkich ciał, a najbardziej żywych mózgów i rdzeni. Otwarte zostaje, czym jest „produkt uboczny”, z którego według Faust Grzesznicy mogą czerpać siłę.
 }}
 
 ## Filie
@@ -127,7 +127,7 @@ W Etapie 1-4 Faust nazywa paliwo Mefiego. To [[enkefalina|Enkefalina]], „energ
 }}
 
 {{opracowanie
-Etap później okazuje się, skąd ma pochodzić „większość paliwa”, o której Faust mówiła „z filii”. Autobus jedzie do „dawnych filii Lobotomy Corporation” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]). [[dante|Dante]] przypuszcza, że „została tam też Enkefalina”. [[sinclair|Sinclair]] pyta z ulgą: „nie będziemy już musieli… mielić ludzi?”. Nikt mu nie odpowiada. Wiadomo tylko, że zanim autobus ruszył, „brzuszek Mefiego” musiał być „pełny”, a napełnili go ludzie z Zaułków.
+Etap później okazuje się, skąd ma pochodzić „większość paliwa”, o której Faust mówiła „z filii”. Autobus jedzie do „dawnych filii Lobotomy Corporation” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]). [[dante|Dante]] przypuszcza: „pewnie została też Enkefalina”. [[sinclair|Sinclair]] pyta z ulgą: „nie będziemy już musieli… mielić ludzi?”. Nikt mu nie odpowiada. Wiadomo tylko, że zanim autobus ruszył, „brzuszek Mefiego” musiał być „pełny”, a napełnili go ludzie z Zaułków.
 }}
 
 ## Deser
@@ -144,11 +144,11 @@ Etap później okazuje się, skąd ma pochodzić „większość paliwa”, o kt
 }}
 
 {{opracowanie
-W Etapie 1-6 narracja nazywa posiłek Mefiego wprost: autobus „pożera trupy”. Ludzi z Zaułków, którymi napełnił się „brzuszek Mefiego”, nie trzeba więc było utrzymać przy życiu do końca. Rozstrzyga to ostatnią wątpliwość z Etapu 1-3. Mefi je także zabitych, choć według Faust żywi dają najwięcej Enkefaliny ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). [[yuri|Yuri]] patrzy na to „spokojnie, jakby znała ten widok”.
+W Etapie 1-6 narracja nazywa posiłek Mefiego wprost: autobus „pożera trupy”. Ludzi z Zaułków, którymi napełnił się „brzuszek Mefiego”, nie trzeba więc było utrzymać przy życiu do końca. Rozstrzyga to ostatnią wątpliwość z Etapu 1-3. Mefi je także zabitych, choć według Faust żywi dają najwięcej Enkefaliny ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Dante zapisuje, że [[yuri|Yuri]] „patrzyła spokojnie, jak autobus pożera trupy, jakby znała ten widok”.
 }}
 
 {{opracowanie
-Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|Zaułków]], [[vergilius|Vergilius]] nie pozwala [[charon|Charon]] go przejechać. Nazywa go „deserem dla Mephistophelesa” i mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Mefi jada więc nie tylko wtedy, gdy staje z głodu. Vergilius karmi go zawsze, gdy nadarzy się okazja, a napastnicy sami się do tego zgłaszają.
+Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|Zaułków]], [[vergilius|Vergilius]] nie pozwala [[charon|Charon]] go przejechać. Uznaje, że „pora na deser dla Mephistophelesa”, i mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Mefi jada więc nie tylko wtedy, gdy staje z głodu. Vergilius karmi go zawsze, gdy nadarzy się okazja, a napastnicy sami się do tego zgłaszają.
 }}
 
 ## Głośne paliwo
@@ -163,6 +163,6 @@ Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|
 }}
 
 {{opracowanie
-W Etapie 1-7 w Zaułkach wiedzą już, co robi autobus. Herszt zbirów przychodzi pomścić kumpli, których „wpakowano do autobusu”. [[charon|Charon]] nazywa go po prostu „paliwem”, które jest „głośne”, a [[vergilius|Vergilius]] obiecuje, że „zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Każdy napad kończy się teraz kolejnym posiłkiem. Mefi sam przyciąga sobie jedzenie. Po walce Dante pyta o „paszczę z boku”, a [[faust|Faust]] mówi tylko, że budowa trwała „dokładnie tyle, ile przewidywano” ([[faust-wie-wszystko|Faust wie wszystko]]).
+W Etapie 1-7 w Zaułkach wiedzą już, co robi autobus. Herszt zbirów przychodzi pomścić kumpli: „Wpakowaliście moich kumpli do autobusu”. [[charon|Charon]] mówi o nim po prostu: „Werg, paliwo jest głośne”, a [[vergilius|Vergilius]] obiecuje, że „zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Każdy napad kończy się teraz kolejnym posiłkiem. Mefi sam przyciąga sobie jedzenie. Po walce Dante pyta o budowę autobusu („Zwłaszcza ta… »paszcza« z boku”), a [[faust|Faust]] mówi tylko, że budowa trwała „dokładnie tyle, ile przewidywano” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 

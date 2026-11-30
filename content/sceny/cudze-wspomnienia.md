@@ -137,7 +137,7 @@ Przy autobusie tłoczą się żołnierze z robaczymi głowami.
 {{opracowanie
 ### Żart o robaczycy
 
-[[ishmael|Ishmael]] pyta, czy to nie „ten sam zabieg wzmacniający co u ciebie, Gregor”. Robacza ręka Gregora nie jest więc dla niej wrodzoną przypadłością. Ishmael ma ją za skutek zabiegu. [[heathcliff|Heathcliff]] nie może uwierzyć, że „ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb”. Gregor odpowiada żartem: „Nie podchodź za blisko. Jeszcze złapiesz ode mnie robaczycę”. [[sinclair|Sinclair]] bierze to na serio („Ii! N-naprawdę?!”), a Gregor przyznaje, że ma „dziwne poczucie humoru”. Drapie się przy tym „z zakłopotaniem w potylicę”. Wtedy autobus z „długim, zrezygnowanym jękiem” staje.
+[[ishmael|Ishmael]] pyta, czy to nie „ten sam zabieg wzmacniający co u ciebie, Gregor”. Robacza ręka Gregora nie jest więc dla niej wrodzoną przypadłością. Ishmael ma ją za skutek zabiegu. [[heathcliff|Heathcliff]] nie może uwierzyć, że „ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb”. Gregor odpowiada żartem: „Nie podchodź za blisko. Jeszcze złapiesz ode mnie robaczycę”. [[sinclair|Sinclair]] bierze to na serio („Ii! N-naprawdę?!”), a Gregor przyznaje, że ma „dziwne poczucie humoru”. Drapie się przy tym „z zakłopotaniem w potylicę”. Wtedy silnik autobusu wydaje „długi, zrezygnowany jęk” i pojazd staje.
 }}
 
 {{opracowanie
@@ -165,15 +165,15 @@ Vergilius stwierdza, że „oni też zamierzają przeszkodzić nam w podróży�
 {{opracowanie
 ### Plakaty i czasopisma
 
-Przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Gregor wzdycha: „Nie przepadam za chodzeniem na czele”. „Wściekły weteran” od razu dostrzega jego rękę: „Czemu masz taką samą rękę jak my?”. „Zdziwiony weteran” przygląda mu się dłużej: „Zaraz… Znajoma gęba”. Gregor odpowiada wymijająco: „Pomieszkiwałem głównie na plakatach i w czasopismach”. Dante pyta wprost: „Gregor, znasz ich?”. Za Gregora odpowiada Ishmael: „To chyba nieważne, Kierowniku. Nie pora na wspominki”. Wściekłego weterana ręka Gregora „nie daje spokoju”, ale i tak zagradza drogę: „dalej nie przejdziecie”. Dante uznaje, że „nie da się tego załatwić rozmową”.
+Przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Gregor wzdycha: „Nie przepadam za chodzeniem na czele”. „Wściekły weteran” od razu dostrzega jego rękę: „Czemu masz taką samą rękę jak my?”. „Zdziwiony weteran” przygląda mu się dłużej: „Zaraz… Znajoma gęba”. Gregor odpowiada wymijająco: „Pomieszkiwałem głównie na plakatach i w czasopismach”. Dante pyta wprost: „Gregor, znasz ich?”. Za Gregora odpowiada Ishmael: „To chyba nieważne, Kierowniku. Nie pora na wspominki”. Wściekły weteran przyznaje: „Ta ręka nie daje mi spokoju…”, ale i tak zagradza drogę: „dalej nie przejdziecie”. Dante uznaje, że „nie da się tego załatwić rozmową”.
 }}
 
 {{model pewnosc=70 pytanie="Czy żołnierze z owadzimi głowami to dawni pracownicy G Corp.?"
-Faust mówi, że augmentację biomimetyczną przechodziła „większość pracowników” dawnego G Corp., a ludzie za oknem mają owadzie głowy, czyli skutek tego samego zabiegu, o który pytała Ishmael. Narracja nazywa ich „żołnierzami”, a ci, którzy się odzywają, to „weterani”. Weterani rozpoznają rękę Gregora jako „taką samą rękę jak my”, a jeden z nich jego twarz. Pracownicy G Corp. byliby więc żołnierzami, a ci z Zaułków przeżyli jakąś wojnę. Nikt jednak nie mówi wprost, że to ludzie z G Corp., ani że G Corp. prowadziło wojnę.
+Faust mówi, że augmentację biomimetyczną przechodziła „większość pracowników” dawnego G Corp., a ludzie za oknem mają owadzie głowy, czyli skutek tego samego zabiegu, o który pytała Ishmael. Narracja nazywa ich „żołnierzami”, a ci, którzy się odzywają, to weterani. Weterani rozpoznają rękę Gregora jako „taką samą rękę jak my”, a jeden z nich jego twarz. Pracownicy G Corp. byliby więc żołnierzami, a ci z Zaułków przeżyli jakąś wojnę. Nikt jednak nie mówi wprost, że to ludzie z G Corp., ani że G Corp. prowadziło wojnę.
 }}
 
 {{model pewnosc=50 pytanie="Dlaczego weterani znają twarz Gregora?"
-Gregor mówi, że „pomieszkiwał głównie na plakatach i w czasopismach”. Może to tylko wykręt i żart w jego stylu. Mogło jednak też tak być naprawdę: jego twarz mogła być znana wśród żołnierzy z robaczymi rękami, bo była na plakatach. Ishmael ucina rozmowę, zanim Gregor zdąży coś dodać, a sam Gregor nie zaprzecza, że ich zna. Kim był, opowieść nie mówi.
+Gregor mówi: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Może to tylko wykręt i żart w jego stylu. Mogło jednak też tak być naprawdę: jego twarz mogła być znana wśród żołnierzy z robaczymi rękami, bo była na plakatach. Ishmael ucina rozmowę, zanim Gregor zdąży coś dodać, a sam Gregor nie zaprzecza, że ich zna. Kim był, opowieść nie mówi.
 }}
 
 {{opracowanie
@@ -199,5 +199,5 @@ Tytuł etapu, „Szkodniki”, przywołuje słowo, którym Franz Kafka nazwał p
 }}
 
 {{model
-W tej scenie obrzydzenie, przed którym akta przestrzegały Kierownika, okazują inni. Rodion na sam widok mówi o wymiotach, Heathcliff mówi o „obrzydliwym robaczym łbie”. Gregor odpowiada na to tak, jak już nieraz, żartem: „złapiesz ode mnie robaczycę”. Imię i robacza ręka łączyły go z bohaterem Kafki już wcześniej. Teraz okazuje się, że Gregor nie jest jedyny: w dawnym G Corp. owadzie części miała „większość pracowników”.
+W tej scenie obrzydzenie, przed którym akta przestrzegały Kierownika, okazują inni. Rodion na sam widok mówi o wymiotach, Heathcliff dziwi się, że „ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb”. Gregor odpowiada na to tak, jak już nieraz, żartem: „złapiesz ode mnie robaczycę”. Imię i robacza ręka łączyły go z bohaterem Kafki już wcześniej. Teraz okazuje się, że Gregor nie jest jedyny: w dawnym G Corp. owadzie części miała „większość pracowników”.
 }}

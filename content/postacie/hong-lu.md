@@ -18,7 +18,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje, że to „nie w jego guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a jego pytania płyną ze „szczerej ciekawości”, nie z drwiny.
+Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje: „Choć nie w moim guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a o jego pytaniach piszą: „Nie kryje się w tym jednak drwina, a jedynie szczera ciekawość”.
 }}
 
 ## Akta Grzesznika
@@ -49,7 +49,7 @@ Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie 
 ### Canto I
 
 {{opracowanie
-Na widok weteranów z owadzimi głowami pyta, „gdzie tacy ludzie zwykle sypiają”. [[vergilius|Vergilius]] odpowiada, że „wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Hong Lu bierze to za pochwałę: „Aha, to ludzie z fantazją!”. Dante prostuje w myślach: „Chyba nie to miał na myśli…” ([[cudze-wspomnienia|Cudze wspomnienia]]). Pytanie płynie ze „szczerej ciekawości”, o której mówią akta. Hong Lu, który „nie zaznał niedostatku”, słyszy w słowach o życiu bez dachu nad głową coś romantycznego.
+Na widok weteranów z owadzimi głowami pyta: „A gdzie tacy ludzie zwykle sypiają?”. [[vergilius|Vergilius]] odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Hong Lu bierze to za pochwałę: „Aha, to ludzie z fantazją!”. Dante prostuje w myślach: „Chyba nie to miał na myśli…” ([[cudze-wspomnienia|Cudze wspomnienia]]). Pytanie płynie z tej samej szczerej ciekawości, o której mówią akta. Hong Lu, który „nie zaznał niedostatku”, słyszy w słowach o życiu bez dachu nad głową coś romantycznego.
 }}
 
 {{opracowanie
@@ -73,5 +73,5 @@ Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna…
 }}
 
 {{model
-Hong Lu (紅樓) to „czerwony pawilon” z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
+Hong Lu (紅樓) to *czerwony pawilon* z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
 }}

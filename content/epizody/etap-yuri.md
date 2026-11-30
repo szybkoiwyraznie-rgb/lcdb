@@ -24,7 +24,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-W Etapie 1-5 podróż dostaje cel. [[faust|Faust]] sprowadza przewodniczkę do „pierwszego lochu”. Jest nią [[yuri|Yuri]], Fikserka, która „pracowała kiedyś w dawnym L Corp.”. Autobus jedzie do [[filie-l-corp|dawnych filii]] [[lobotomy-corporation|Lobotomy Corporation]]. Według Faust roi się tam od [[anomalie|Anomalii]], a w najgłębszej części leży „esencja technologii L Corp.”, czyli [[zlote-galezie|Złote Gałęzie]]. [[vergilius|Vergilius]] mówi, że z nimi Dante bez trudu wyryje [[aspekt|Aspekt]]. Grzesznicy liczą też na [[enkefalina|Enkefalinę]] i [[ego|E.G.O]]. [[ishmael|Ishmael]] od początku jest niechętna Yuri, która pracuje na kontrakcie. Autobus rusza, bo „brzuszek Mefiego pełny” ([[pierwszy-loch|Pierwszy loch]]).
+W Etapie 1-5 podróż dostaje cel. [[faust|Faust]] sprowadza przewodniczkę, bo „to nasz pierwszy loch”. Jest nią [[yuri|Yuri]], Fikserka, która przedstawia się: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp.”. Autobus jedzie do [[filie-l-corp|dawnych filii]] [[lobotomy-corporation|Lobotomy Corporation]]. Według Faust roi się tam od [[anomalie|Anomalii]], a w najgłębszej części leży „esencja technologii L Corp.”, czyli [[zlote-galezie|Złote Gałęzie]]. [[vergilius|Vergilius]] mówi, że z nimi Dante bez trudu wyryje [[aspekt|Aspekt]]. Grzesznicy liczą też na [[enkefalina|Enkefalinę]] i [[ego|E.G.O]]. [[ishmael|Ishmael]] od początku jest niechętna Yuri, która pracuje na kontrakcie. Autobus rusza, bo „brzuszek Mefiego pełny” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Przeciwnicy

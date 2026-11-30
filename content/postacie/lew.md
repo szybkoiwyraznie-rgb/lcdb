@@ -25,11 +25,11 @@ Najbardziej rozgadana z trójki [[zwierzeta-mistrzyni|zabójców]]. [[pantera|Pa
 ### Prolog
 
 {{opracowanie
-Śmieje się, że głowa ofiary „nie ma nawet ust”. [[wilk|Wilka]] gani za pośpiech: „tu nikt nie przychodzi i nikt nas nie zobaczy. Gdzie ci się tak spieszy?”. Mówi o zamiarze „mistrzyni”, który „nie łamie żadnego [[tabu-miasta|Tabu Miasta]]”, bo jest „czymś, na co nikt nawet nie wpadł, żeby spróbować”. Lekceważy nadjeżdżający [[mephistopheles|autobus]] („Pewnie zabłądził, co?”, „za zboczenie z drogi płaci się drożej, niż się zdaje”) i chwilę później zostaje przez niego odrzucona ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
+Śmieje się, że głowa ofiary „nie ma nawet ust”. [[wilk|Wilka]] gani za pośpiech: „tu nikt nie przychodzi i nikt nas nie zobaczy. Gdzie ci się tak spieszy?”. Mówi o zamiarze „mistrzyni”, który „nie łamie żadnego [[tabu-miasta|Tabu Miasta]]”, bo to „raczej coś, na co nikt nawet nie wpadł, żeby spróbować”. Lekceważy nadjeżdżający [[mephistopheles|autobus]] („Pewnie zabłądził, co?”, „za zboczenie z drogi płaci się drożej, niż się zdaje”) i chwilę później zostaje przez niego odrzucona ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
 }}
 
 {{opracowanie
-Według Pantery przybyszom z autobusu udało się w walce pokonać Lwa. Zaraz potem pada skierowane do niej „Przekaż Wężowi, fałszywa lwico”, a [[vergilius|mężczyzna o czerwonych oczach]] rani ją tak, że krzyczy z bólu. Sam nieznajomy mówi, że odciął towarzyszom Pantery „tylko rękę i nogę”. Rana ma posłużyć jako „order” przed „górą” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+Według Pantery przybyszom z autobusu udało się w walce pokonać Lwa. Zaraz potem pada skierowane do niej „Przekaż Wężowi, fałszywa lwico”, a [[vergilius|mężczyzna o czerwonych oczach]] rani ją tak, że krzyczy z bólu. Sam nieznajomy mówi, że odciął towarzyszom Pantery „tylko rękę i nogę”. Rana ma posłużyć jako order: „Z takimi ranami góra uzna, że zrobiliście, co do was należało. Traktujcie je jak ordery” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 ## Relacje

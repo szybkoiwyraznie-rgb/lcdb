@@ -24,7 +24,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-W Etapie 1-6 autobus jedzie dalej przez [[zaulki|Zaułki]] [[dystrykt-4|Dystryktu 4]]. [[yuri|Yuri]] ma mapę i widzi, że jadą „w dziwnych kierunkach”, choć powinni „na południowy wschód”. [[charon|Charon]] prowadzi jednak według przeczucia, „tam, dokąd wiedzie serce”. [[don-quixote|Don Quixote]] przyznaje jej rację, a Yuri i [[ishmael|Ishmael]] po raz pierwszy się w czymś zgadzają i razem łapią się za czoło. Gdy na drodze staje wygłodniały zbir, [[vergilius|Vergilius]] nie pozwala go przejechać. Mówi, że to „deser dla Mephistophelesa”, którego „trzeba jeszcze dokarmić”, i każe wysiadać ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+W Etapie 1-6 autobus jedzie dalej przez [[zaulki|Zaułki]] [[dystrykt-4|Dystryktu 4]]. [[yuri|Yuri]] ma mapę i widzi, że jadą „w dziwnych kierunkach”, choć powinni „na południowy wschód”. [[charon|Charon]] prowadzi jednak według przeczucia, „tam, dokąd wiedzie serce”. [[don-quixote|Don Quixote]] przyznaje jej rację, a Yuri i [[ishmael|Ishmael]] po raz pierwszy się w czymś zgadzają i razem łapią się za czoło. Gdy na drodze staje wygłodniały zbir, [[vergilius|Vergilius]] nie pozwala go przejechać. Mówi, że to „deser dla Mephistophelesa”, i każe: „Wysiadać… Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
 ## Przeciwnicy

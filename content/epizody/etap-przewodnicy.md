@@ -24,7 +24,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-W Etapie 1-9 autobus dociera do celu. [[charon|Charon]] chwali się, że „jednak znała drogę”, choć [[yuri|Yuri]] i [[sinclair|Sinclair]] namęczyli się, ucząc ją mapy. Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają [[hong-lu|Hong Lu]], a [[ishmael|Ishmael]] dziwi się, że wyglądają tak źle, skoro od „tamtego” nie mogło minąć wiele czasu. Przy wejściu czekają dwaj [[fikserzy|Fikserzy]] z biura Yuri: [[aya|Aya]] i [[hopkins|Hopkins]]. Hopkins wita [[vergilius|Vergiliusa]] z zachwytem jako „Szkarłatne Spojrzenie”. Vergilius pokazuje „schody w dół” w rozpadającym się magazynie, oddaje prowadzenie Yuri i zostaje w autobusie, bo inaczej zejście byłoby dla nich „wycieczką krajoznawczą” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+W Etapie 1-9 autobus dociera do celu. [[charon|Charon]] chwali się: „Charon jednak znała drogę”, choć [[yuri|Yuri]] i [[sinclair|Sinclair]] namęczyli się, ucząc ją mapy. Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają [[hong-lu|Hong Lu]], a [[ishmael|Ishmael]] dziwi się, że wyglądają tak źle, skoro od tamtej sprawy nie mogło minąć wiele czasu. Przy wejściu czekają dwaj [[fikserzy|Fikserzy]] z biura Yuri: [[aya|Aya]] i [[hopkins|Hopkins]]. Hopkins wita [[vergilius|Vergiliusa]] z zachwytem jako „Szkarłatne Spojrzenie”. Vergilius pokazuje „schody w dół” w rozpadającym się magazynie, oddaje prowadzenie Yuri i zostaje w autobusie, bo „byłaby to dla was właściwie wycieczka krajoznawcza” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
 {{opracowanie
@@ -34,5 +34,5 @@ W objaśnieniach towarzyszących starciu przed filią pojawiają się nowe nazwy
 ## Przeciwnicy
 
 {{opracowanie
-Przed filią Grzesznicy walczą wyłącznie z [[rozbici-zolnierze|Rozbitymi Żołnierzami]]. Najpierw stają przeciw nim dwaj Zakłopotani i dwaj Obdarci, a w trakcie walki dochodzi jeszcze siedmiu, w tym nowy „Podły Rozbity Żołnierz” z ciosem „Zmiatanie”. Chuliganów z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko o „nieznajomych”, którzy przy wejściu „jakby na nas czekali”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
+Przed filią Grzesznicy walczą wyłącznie z [[rozbici-zolnierze|Rozbitymi Żołnierzami]]. Najpierw stają przeciw nim dwaj Zakłopotani i dwaj Obdarci, a w trakcie walki dochodzi jeszcze siedmiu, w tym nowy „Podły Rozbity Żołnierz” z ciosem „Zmiatanie”. Chuliganów z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
 }}

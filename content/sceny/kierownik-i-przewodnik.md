@@ -71,7 +71,7 @@ Wraz z jego westchnieniem autobus nagle szarpnął i z łoskotem ruszył naprzó
 {{opracowanie
 ### Po co to wszystko?
 
-Walka otworzyła drogę, ale [[charon|Charon]] mówi [[vergilius|Vergiliusowi]], że „Mefi by się przebił, gdyby po prostu jechał”. [[dante|Dante]] jest oburzony: „To po co to wszystko robiłem?”. Vergilius nie słyszy jego słów, ale odczytuje je z tego, jak Dante „klekocze i rzuca się na wszystkie strony”. Odpowiada przypowieścią: „Nie każe się biegać dziecku, które nie postawiło jeszcze pierwszego kroku”. Skoro jest okazja, trzeba najpierw „iść o własnych siłach”. Potwierdza to, co mówił, gdy zobaczył [[szczury|Szczury]] przed autobusem: „Lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]).
+Walka otworzyła drogę, ale [[charon|Charon]] mówi [[vergilius|Vergiliusowi]], że „Mefi by się przebił, gdyby po prostu jechał”. [[dante|Dante]] jest oburzony: „To po co to wszystko robiłem?”. Vergilius nie słyszy jego słów, ale odczytuje je z tego, co Dante opisuje sam: „Vergilius, widząc, jak klekoczę i rzucam się na wszystkie strony, chyba się domyślił”. Odpowiada przypowieścią: „Nie każe się biegać dziecku, które nie postawiło jeszcze pierwszego kroku”. Skoro jest okazja, trzeba najpierw „iść o własnych siłach”. Potwierdza to, co mówił, gdy zobaczył [[szczury|Szczury]] przed autobusem: „Lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]).
 
 ### Dwie role
 
@@ -81,7 +81,7 @@ Dante protestuje: „Mam bez szemrania słuchać typa, z którym nawet nie da si
 }}
 
 {{model pewnosc=60 pytanie="Czy Vergilius domyśla się, że Dante zaprotestował, a jego „przytaknięcie” to ironia?"
-Chwilę wcześniej narracja mówi, że Vergilius „chyba się domyślił”, o co chodzi Dantemu, tylko z jego klekotania. Teraz pyta Faust, co Dante mówi, słyszy „Nic szczególnego” i nazywa gwałtowną reakcję Dantego „wyjątkowo okazałym przytaknięciem”. Skoro tak dobrze czyta ruchy Dantego, ta pochwała brzmi raczej jak żart z jego oburzenia niż pomyłka. Nie ma jednak pewności, czy Vergilius przejrzał Faust.
+Chwilę wcześniej narracja mówi, że Vergilius „chyba się domyślił”, o co chodzi Dantemu, tylko z jego klekotania. Teraz pyta Faust, co Dante mówi, słyszy „Nic szczególnego” i komentuje gwałtowną reakcję Dantego: „Wyjątkowo okazałe przytaknięcie”. Skoro tak dobrze czyta ruchy Dantego, ta pochwała brzmi raczej jak żart z jego oburzenia niż pomyłka. Nie ma jednak pewności, czy Vergilius przejrzał Faust.
 }}
 
 {{opracowanie

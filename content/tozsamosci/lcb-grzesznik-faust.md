@@ -42,7 +42,7 @@ Przedstawia się jednym zdaniem, w którym imię od razu łączy z oceną siebie
 }}
 
 {{model pewnosc=40 pytanie="Czy gwiazdy, które Faust obserwowała, łączą się z gwiazdą Dantego?"
-Gwiazda wraca przy Faust od pierwszej chwili. W ciemnym lesie kazała Dantemu powtórzyć „Idź za swoją gwiazdą”, a później powiedziała mu, że „na pańskim niebie gwiazdy jeszcze nie zgasły” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]; [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Teraz mówi, że „niegdyś lubiła obserwować gwiazdy”. Może to tylko dawne zamiłowanie. Słowo „niegdyś” sugeruje jednak, że Faust czegoś już nie robi albo już nie może. Zbieżność z gwiazdą, za którą ma iść Dante, każe ją zapamiętać ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]). Opowieść nie łączy tych gwiazd ze sobą.
+Gwiazda wraca przy Faust od pierwszej chwili. W ciemnym lesie kazała Dantemu powtórzyć „Idź za swoją gwiazdą”, a później powiedziała mu, że „na pańskim niebie gwiazdy jeszcze nie zgasły” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]; [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Teraz mówi: „niegdyś lubiłam obserwować gwiazdy”. Może to tylko dawne zamiłowanie. Słowo „niegdyś” sugeruje jednak, że Faust czegoś już nie robi albo już nie może. Zbieżność z gwiazdą, za którą ma iść Dante, każe ją zapamiętać ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]). Opowieść nie łączy tych gwiazd ze sobą.
 }}
 
 ### W rozmowie z Kierownikiem
@@ -57,7 +57,7 @@ Chwilowe odstępstwo mieści się w granicach tolerancji.
 }}
 
 {{opracowanie
-Do [[dante|Dantego]] mówi tak, jak radziły się z nią obchodzić akta: z wyższością, której nie ukrywa. Gdy ktoś woła ją bez powodu, poleca „korespondencję pisemną”. Rozważa, czy nie „dostosować poziomu rozmowy” do każdego z Grzeszników, bo powtarzanie jest „nieefektywne”. Najważniejsze zdanie mówi wprost to, co karta Faust widzi od Prologu: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Faust nie tylko dawkuje wiedzę. Sama to przyznaje ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+Do [[dante|Dantego]] mówi tak, jak radziły się z nią obchodzić akta: z wyższością, której nie ukrywa. Gdy ktoś woła ją bez powodu, poleca „korespondencję pisemną”. Rozważa „dostosowanie poziomu rozmowy do poszczególnych Grzeszników”, bo powtarzanie jest „nieefektywne”. Najważniejsze zdanie mówi wprost to, co karta Faust widzi od Prologu: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Faust nie tylko dawkuje wiedzę. Sama to przyznaje ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 ### W drodze i w boju
@@ -96,5 +96,5 @@ Sukces i porażkę traktuje tak samo: do pierwszego nie należy się „przywią
 }}
 
 {{model pewnosc=45 pytanie="Czy słowa Faust odwracają zakład bohatera Goethego?"
-Bohater dramatu Goethego, uczony, który przestudiował wszystko i wciąż nic nie wie, zakłada się z Mefistofelesem ([[faust-goethego|Faust]]). Przegra, jeśli kiedykolwiek zechce zatrzymać chwilę, bo będzie tak piękna. Faust z autobusu jest jego odwrotnością w obu sprawach. Mówi, że „zna wszystkie odpowiedzi”, i żadnej chwili nie chce zatrzymać: „Proszę nie przywiązywać się do sukcesu”, „Czy jest jakiś powód, by się z tego cieszyć?”. Może to celowe odbicie pierwowzoru. Może też po prostu chłód geniusza, o którym mówią akta. Opowieść tego nie rozstrzyga.
+Bohater dramatu Goethego, uczony, który przestudiował wszystko i wciąż nic nie wie, zakłada się z Mefistofelesem ([[faust-goethego|Faust]]). Przegra, jeśli kiedykolwiek zechce zatrzymać chwilę, bo będzie tak piękna. Faust z autobusu jest jego odwrotnością w obu sprawach. Mówi: „znam wszystkie odpowiedzi”, i żadnej chwili nie chce zatrzymać: „Proszę nie przywiązywać się do sukcesu”, „Czy jest jakiś powód, by się z tego cieszyć?”. Może to celowe odbicie pierwowzoru. Może też po prostu chłód geniusza, o którym mówią akta. Opowieść tego nie rozstrzyga.
 }}

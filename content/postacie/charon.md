@@ -24,11 +24,11 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Kierowczyni autobusu [[mephistopheles|Mephistopheles]]. Przedstawia się krótko: „Oto ja, kierowca autobusu. Charon”. Mówi zdawkowo, urywanymi zdaniami, często o sobie w trzeciej osobie („Charon pełna para”), i dorzuca dźwięki silnika („Drgu, drgu”, „Brum-brum”, „wcisk-wcisk”). Wszystkim nadaje własne przezwiska: autobus to „Mefi”, [[vergilius|Vergilius]] to „Werg”, a [[yuri|Yuri]] to „Różowa”. O Mefim mówi czule, jak o żywym zwierzęciu, które bywa „głodne” i trzeba je nakarmić.
+Kierowczyni autobusu [[mephistopheles|Mephistopheles]]. Przedstawia się krótko: „Oto ja, kierowca autobusu. Charon”. Mówi zdawkowo, urywanymi zdaniami, często o sobie w trzeciej osobie („Charon pełna para”), i dorzuca dźwięki silnika („Drgu, drgu”, „Brum-brum”, „wcisk-wcisk”). Wszystkim nadaje własne przezwiska: autobus to „Mefi”, [[vergilius|Vergilius]] to „Werg”, a [[yuri|Yuri]] to „Różowa”. O Mefim mówi czule, jak o żywym zwierzęciu, które trzeba nakarmić: „Nie ma jedzenia. Mefi głodny”.
 }}
 
 {{opracowanie
-Pilnuje autobusu i zna jego potrzeby, ale nie drogę. Zwleka z odjazdem, bo przed „Mefim” kręciły się „dziwne typy”, i przypomina, że „kierowca drzemie tylko na parkingach”. Cel podróży zna tylko od Werga. Sama „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. Ludzi z Zaułków, którymi karmi się autobus, nazywa po prostu „paliwem”.
+Pilnuje autobusu i zna jego potrzeby, ale nie drogę. Zwleka z odjazdem, bo przed „Mefim” kręciły się „dziwne typy”, i przypomina, że „kierowca drzemie tylko na parkingach”. Cel podróży zna tylko od Werga. Sama „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. O ludziach z Zaułków, którymi karmi się autobus, mówi po prostu „paliwo”.
 }}
 
 ## Podróż
@@ -46,7 +46,7 @@ Po walce mówi Vergiliusowi, że „Mefi by się przebił, gdyby po prostu jecha
 ### Canto I
 
 {{opracowanie
-Zanim przejedzie przez „przeszkodę z przodu”, pyta o pozwolenie („Brum-brum, można?”), a potem wzywa „drogi płyn do szyb”, bo „Werg mówił, że się bardzo szarpnął”. Werg jest też źródłem celu podróży: „Grzesznicy jadą do Dystryktu 4”. Na pytanie [[gregor|Gregora]] odpowiada mu jego własnym zdaniem: „Tak jak na ciebie mówią Gregor, a nie robaczy jegomość” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+Zanim przejedzie przez przeszkodę, pyta o pozwolenie („Przeszkoda z przodu. Brum-brum, można?”), a potem wzywa „drogi płyn do szyb”, bo „Werg mówił, że się bardzo szarpnął”. Werg jest też źródłem celu podróży: „Grzesznicy jadą do Dystryktu 4”. Na pytanie [[gregor|Gregora]] odpowiada mu jego własnym zdaniem: „Tak jak na ciebie mówią Gregor, a nie robaczy jegomość” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 {{opracowanie
@@ -54,7 +54,7 @@ To Charon wie, dlaczego autobus stoi: „Nie ma jedzenia. Mefi głodny”. Na po
 }}
 
 {{opracowanie
-Na pytanie [[yuri|Yuri]], skąd wiadomo, „którędy jechać”, autobus tylko „przyspiesza”, a Charon odpowiada: „Przeczucie. Przeczucie Charon”. Mapę nazywa „dziwnym papierem”, a Yuri „Różową”, która „ciągle trajkocze”: „A ja znam drogę”. Na mapę zerka tylko „na chwilę”, po czym mówi: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży”. Gdy na drodze znów staje „przeszkoda”, pyta jak poprzednio: „Brum-brum?”. Tym razem Vergilius odpowiada: „Nie, Charon. Zaczekaj”. Przeszkoda okazuje się „deserem dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+Na pytanie [[yuri|Yuri]], skąd wiadomo, „którędy jechać”, autobus tylko „przyspiesza”, a Charon odpowiada: „Przeczucie. Przeczucie Charon”. Mapę nazywa „dziwnym papierem”, a Yuri „Różową”, która „ciągle trajkocze”: „A ja znam drogę”. Na mapę zerka tylko „na chwilę”, po czym mówi: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży”. Gdy na drodze znów staje „przeszkoda”, pyta jak poprzednio: „Brum-brum?”. Tym razem Vergilius odpowiada: „Nie, Charon. Zaczekaj”. Przeszkodą jest zbir, w którym Vergilius widzi „deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
 {{model pewnosc=95 pytanie="Czy Charon naprawdę zna drogę?"
@@ -62,7 +62,7 @@ Yuri była pewna, że Charon „nie umie czytać mapy i myli kierunki”. Dalsza
 }}
 
 {{opracowanie
-Yuri i [[sinclair|Sinclair]] uczą ją czytać mapę. Charon ledwie sięga głową do nich nad mapą. Na pytanie o wschód i zachód odpowiada, że zna tylko przód i tył Mefiego. Gdy przegapia zakręt, wzdycha: „Ach… Ciężkie jest życie kierowcy”. Na herszta zbirów, który grozi, że „wszystkich pozabija”, mówi jednym słowem: „paliwo”. „Werg, paliwo jest głośne. Jak hałasuje dwóch i więcej, Charon kręci się w głowie”. Ludzie z Zaułków są dla niej tym, czym stają się w paszczy Mefiego. Vergilius ją uspokaja: „Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Po walce na wezwanie do mapy tylko milczy, a Sinclair prosi ją, by „nie bujała w obłokach” ([[faust-wie-wszystko|Faust wie wszystko]]).
+Yuri i [[sinclair|Sinclair]] uczą ją czytać mapę. Charon ledwie sięga głową do nich nad mapą. Na pytanie o wschód i zachód odpowiada, że zna tylko przód i tył Mefiego. Gdy przegapia zakręt, wzdycha: „Ach… Ciężkie jest życie kierowcy”. Herszt zbirów grozi: „teraz wszystkich was pozabijamy!”, a Charon skarży się tylko na hałas: „Werg, paliwo jest głośne. Jak hałasuje dwóch i więcej, Charon kręci się w głowie”. Ludzie z Zaułków są dla niej tym, czym stają się w paszczy Mefiego. Vergilius ją uspokaja: „Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Po walce na wezwanie do mapy tylko milczy, a Sinclair prosi: „Charon, proszę nie bujać w obłokach!” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 {{opracowanie
@@ -72,7 +72,7 @@ Gdy autobus staje przed [[filie-l-corp|dawną filią L Corp.]], ogłasza: „Jes
 ## Relacje
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Mówi do niego „Werg” i to od niego zna cel podróży. Pyta go o pozwolenie, zanim przejedzie „przeszkodę”, i słucha, gdy każe jej „zaczekać”.
+**[[vergilius|Vergilius]].** Mówi do niego „Werg” i to od niego zna cel podróży. Pyta go o pozwolenie, zanim przejedzie przeszkodę, i słucha, gdy każe jej zaczekać.
 }}
 
 {{opracowanie
@@ -90,5 +90,5 @@ W III pieśni *Piekła* z [[boska-komedia|Boskiej komedii]] Charon to przewoźni
 }}
 
 {{model
-Tu Charon prowadzi autobus, który Vergilius nazywa „łodzią na przeprawę przez Piekło”. Przewoźnik z poematu zna tylko jedną drogę, przez rzekę na drugi brzeg. Charon z opowieści zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”.
+Tu Charon prowadzi autobus, o którym Vergilius mówi: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. Przewoźnik z poematu zna tylko jedną drogę, przez rzekę na drugi brzeg. Charon z opowieści zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”.
 }}

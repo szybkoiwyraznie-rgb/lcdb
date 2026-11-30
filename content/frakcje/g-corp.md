@@ -38,7 +38,7 @@ Ishmael zmarszczyła brwi, jakby coś sobie przypomniała, ale przełknęła sł
 }}
 
 {{opracowanie
-Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią „dawne G Corp.”, tak jak o upadłym [[lobotomy-corporation|L Corp.]] mówi się „dawne L Corp.”. Według Faust „większość pracowników” przechodziła w niej „augmentację biomimetyczną”, czyli zabieg, po którym ciało upodabnia się do owada. Przeszedł go także [[gregor|Gregor]], który ma robaczą rękę. Ishmael słyszy o tym pierwszy raz i chce coś powiedzieć o tym, co się działo „wtedy” w G Corp., ale milknie ([[cudze-wspomnienia|Cudze wspomnienia]]). Czym G Corp. się zajmowało i dlaczego jest „dawne”, opowieść nie mówi.
+Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią jako o dawnym G Corp. („Gregor, ty byłeś z dawnego G Corp.?”), tak jak o upadłym [[lobotomy-corporation|L Corp.]] mówi się „dawne L Corp.”. Faust mówi: „W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. To zabieg, po którym ciało upodabnia się do owada. Przeszedł go także [[gregor|Gregor]], który ma robaczą rękę. Ishmael słyszy o tym pierwszy raz i chce coś powiedzieć o tym, co się działo „wtedy” w G Corp., ale milknie ([[cudze-wspomnienia|Cudze wspomnienia]]). Czym G Corp. się zajmowało i dlaczego jest dawne, opowieść nie mówi.
 }}
 
 {{model pewnosc=95 pytanie="Czy G Corp. upadło tak jak L Corp.?"
@@ -55,7 +55,7 @@ O obu firmach mówiło się „dawne”. W filii weterani z G Corp. noszą miano
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] nazywa ten zabieg „zabiegiem wzmacniającym”, a Faust „augmentacją biomimetyczną”. Biomimetyka to naśladowanie żywych stworzeń, tutaj owadów. U większości owadzie części „wyrastają zawsze na głowie”. Gregor ma je na ręce i nazywa siebie „wyjątkiem”. Nie wie, czy to szczęście ([[cudze-wspomnienia|Cudze wspomnienia]]). Według akt pod wpływem silnych emocji jego ciało zmienia się w tkankę owada, czasem całe ([[gregor|Gregor]]).
+[[ishmael|Ishmael]] pyta o „ten sam zabieg wzmacniający co u ciebie, Gregor”, a Faust mówi o augmentacji biomimetycznej. Biomimetyka to naśladowanie żywych stworzeń, tutaj owadów. Gregor wyjaśnia: „Ja jestem wyjątkiem. U większości owadzie części wyrastają zawsze na głowie”. On ma je na ręce. Nie wie, czy to szczęście ([[cudze-wspomnienia|Cudze wspomnienia]]). Według akt pod wpływem silnych emocji jego ciało zmienia się w tkankę owada, czasem całe ([[gregor|Gregor]]).
 }}
 
 ## Weterani z robaczymi głowami
@@ -81,7 +81,7 @@ Weterani mają owadzie części, jakie według Faust miała „większość prac
 ## Upadłe G Corp.
 
 {{opracowanie
-W filii L Corp. Grzesznicy spotykają dwóch weteranów, „Podły weteran” i „Pyskaty weteran”. Opowieść podpisuje ich jako ludzi z „Upadłe G Corp.”. Po raz pierwszy wprost pada, że G Corp. upadło. Pyskaty weteran mówi: „Nas porzucili, ledwie przegraliśmy wojnę”. Podły salutował kiedyś plakatowi z [[gregor|Gregorem]] i teraz nazywa go zdrajcą. Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. prowadziło więc wojnę, a jego twarzą na plakatach był Gregor. Wojnę przegrało, a potem porzuciło żołnierzy.
+W filii L Corp. Grzesznicy spotykają dwóch weteranów, podpisanych jako „Podły weteran” i „Pyskaty weteran”, a przy obu stoi dopisek „Upadłe G Corp.”. Po raz pierwszy wprost pada, że G Corp. upadło. Pyskaty weteran mówi: „Nas porzucili, ledwie przegraliśmy wojnę”. Podły salutował kiedyś plakatowi z [[gregor|Gregorem]] i teraz nazywa go zdrajcą. Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. prowadziło więc wojnę, a jego twarzą na plakatach był Gregor. Wojnę przegrało, a potem porzuciło żołnierzy.
 }}
 
 {{opracowanie

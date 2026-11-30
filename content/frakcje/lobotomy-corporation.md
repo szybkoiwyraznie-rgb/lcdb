@@ -21,7 +21,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś jest „dawną” firmą: po jej „upadku” zostały „tylko ruiny”, a Enkefalinę „trudno zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna jej historię ze słyszenia, więc upadek L Corp. to w Mieście znane wydarzenie. Co do niego doprowadziło, opowieść nie mówi.
+Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna jej historię ze słyszenia, więc upadek L Corp. to w Mieście znane wydarzenie. Co do niego doprowadziło, opowieść nie mówi.
 }}
 
 ## Upadłe Skrzydło
@@ -36,12 +36,12 @@ Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na które
 }}
 
 {{opracowanie
-W Etapie 1-5 Grzesznicy jadą do „dawnych filii” firmy ([[filie-l-corp|Filie L Corp.]]). Prowadzi ich [[yuri|Yuri]], która „pracowała kiedyś w dawnym L Corp.”. [[gregor|Gregor]] zna firmę jako „słynną”, a [[ishmael|Ishmael]] nazywa ją „Upadłym Skrzydłem”, o którym mówi: „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło”. W filiach „wciąż się roi” od [[anomalie|Anomalii]]. W ich najgłębszej części leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać”, czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Firma upadła, ale jej technologia wciąż żyje i rośnie.
+W Etapie 1-5 Grzesznicy jadą do „dawnych filii” firmy ([[filie-l-corp|Filie L Corp.]]). Prowadzi ich [[yuri|Yuri]]: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp.”. [[gregor|Gregor]] zna firmę ze słyszenia („Pewnie ta słynna Lobotomy Corporation”), a [[ishmael|Ishmael]] mówi: „Upadłe Skrzydło… To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło”. W filiach „wciąż się roi” od [[anomalie|Anomalii]]. W ich najgłębszej części leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać”, czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Firma upadła, ale jej technologia wciąż żyje i rośnie.
 }}
 
 
 {{model
-„Lobotomia” to zabieg chirurgiczny polegający na przecięciu połączeń w mózgu. Nazwa firmy brzmi więc złowrogo obok energii, którą Mephistopheles wydobywa z mózgu i rdzenia kręgowego, choć opowieść nie mówi, jak pozyskiwała ją sama firma.
+*Lobotomia* to zabieg chirurgiczny polegający na przecięciu połączeń w mózgu. Nazwa firmy brzmi więc złowrogo obok energii, którą Mephistopheles wydobywa z mózgu i rdzenia kręgowego, choć opowieść nie mówi, jak pozyskiwała ją sama firma.
 }}
 
 ## „Tamto”

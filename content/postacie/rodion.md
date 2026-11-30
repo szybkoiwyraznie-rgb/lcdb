@@ -30,7 +30,7 @@ Przybyszka z [[mephistopheles|autobusu]], swobodna i hałaśliwa, która każe m
 }}
 
 {{opracowanie
-Pod tą swobodą widać biedę: narzeka, że nie pamięta, kiedy ostatnio najadła się do syta. Akta mówią o „przykrym piętnie urodzenia w [[zaulki|Zaułkach]]”, o hazardzie i o przygnębieniu, w które nieregularnie popada.
+Pod tą swobodą widać biedę: narzeka, że nie pamięta, kiedy ostatnio najadła się do syta. Akta piszą, że widać po niej „przykre piętno urodzenia w [[zaulki|Zaułkach]]”, i wspominają o hazardzie i o przygnębieniu, w które nieregularnie popada.
 }}
 
 ## Akta Grzesznika
@@ -47,7 +47,7 @@ Pod tą swobodą widać biedę: narzeka, że nie pamięta, kiedy ostatnio najad�
 }}
 
 {{opracowanie
-Akta piszą o „przykrym piętnie urodzenia w Zaułkach”, o zamiłowaniu do pieniędzy, hazardu i zakładów oraz o zwyczaju zbywania poleceń mrugnięciem albo żartem. Wspominają też, że nieregularnie popada w przygnębienie.
+Akta piszą, że „jaskrawo widać przykre piętno urodzenia w Zaułkach”, i wspominają o zamiłowaniu do pieniędzy, hazardu i zakładów oraz o zwyczaju zbywania poleceń mrugnięciem albo żartem. Wspominają też, że nieregularnie popada w przygnębienie.
 }}
 
 ## Podróż
@@ -59,7 +59,7 @@ Po zawarciu [[kontrakt-z-dantem|kontraktu]] przeciąga się z ulgą: „Uuu~ ca�
 }}
 
 {{opracowanie
-W autobusie akta wymieniają ją jako Grzesznicę nr 9. Na prezentacji liczy, że Dante, dawna „gruba ryba w Gnieździe”, przyniesie im „furę forsy” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] wspomina, że pamięć Grzeszników „mogła zostać nieco nadpisana”, Rodion pierwsza zauważa, że „to brzmi trochę niebezpiecznie”, i ubiera obawę w żart. Faust odpowiada jej, że Grzesznicy „nie są statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rodion dokucza potem [[outis|Outis]] za „mądre słówka” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W autobusie akta wymieniają ją jako Grzesznicę nr 9. Na prezentacji zgaduje: „Na pewno byłeś kiedyś grubą rybą w Gnieździe, co?”, i liczy, że Dante przyniesie im „furę forsy” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] wspomina, że pamięć Grzeszników „mogła zostać nieco nadpisana”, Rodion pierwsza zauważa, że „to brzmi trochę niebezpiecznie”, i ubiera obawę w żart. Faust odpowiada: „Nie są państwo statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rodion dokucza potem [[outis|Outis]]: „Ojej, a gdzie się takich mądrych słówek nauczyłaś?” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
@@ -69,7 +69,7 @@ Gdy obok niej trwa rzeź, martwi się tylko o ubranie: „Krew mi chlapnęła na
 }}
 
 {{opracowanie
-Gdy autobus się najada, narzeka: „Kiedy ja się ostatnio najadłam do syta… Ta kupa złomu ma lepsze życie niż my…”. Na odpowiedź Faust o posiłkach „wydzielanych w stosownych porcjach” rzuca: „Przecież od takich porcji siły nie przybywa!”. Okrzyk [[heathcliff|Heathcliffa]] „A kto tu niby ma pełny brzuch?!” udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+Gdy autobus się najada, narzeka: „Kiedy ja się ostatnio najadłam do syta… Ta kupa złomu ma lepsze życie niż my…”. Na odpowiedź Faust, że posiłki „są wydzielane w stosownych porcjach”, rzuca: „Przecież od takich porcji siły nie przybywa!”. Okrzyk [[heathcliff|Heathcliffa]] „A kto tu niby ma pełny brzuch?!” udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 {{opracowanie
@@ -103,7 +103,7 @@ W filii żartuje: „Fuj, robale mają tu chyba niezłą ucztę”. Odkrywa, że
 }}
 
 {{opracowanie
-**[[outis|Outis]].** Dokucza jej za „mądre słówka”.
+**[[outis|Outis]].** Dokucza jej za mądre słówka.
 }}
 
 {{opracowanie

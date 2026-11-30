@@ -41,7 +41,7 @@ W lesie imię [[faust|Faust]] nosi kobieta, która sama prowadzi zawarcie [[kont
 }}
 
 {{opracowanie
-[[faust|Faust]] mówi o sobie w trzeciej osobie, że „wie wszystko”. Odpowiada na myśl, której Dante „nie zamierzał mówić na głos” ([[faust-wie-wszystko|Faust wie wszystko]]). W rozmowie z Kierownikiem zastrzega jednak: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie” ([[lcb-grzesznik-faust|LCB Grzesznik]]).
+[[faust|Faust]] mówi o sobie w trzeciej osobie, że „wie wszystko”. Odpowiada na myśl, o której Dante mówi: „…Dziwne, nie zamierzałem mówić tego na głos” ([[faust-wie-wszystko|Faust wie wszystko]]). W rozmowie z Kierownikiem zastrzega jednak: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie” ([[lcb-grzesznik-faust|LCB Grzesznik]]).
 }}
 
 {{model
