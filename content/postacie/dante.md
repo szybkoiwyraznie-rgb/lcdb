@@ -96,6 +96,10 @@ U celu nie może uwierzyć własnym oczom: „To jest… dawne L Corp.?”. Na w
 Przed zejściem do filii Vergilius bierze go na stronę. Dante nie wie, co znaczy „8. stopnia”, i słyszy: „popychadła z samego dołu”. Ostrzeżenie „wykorzystywać, ale nie polegać” przekłada na prostsze słowa: „Chcesz powiedzieć, że nie można im ufać”, i kiwa głową. Słyszy też, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać” ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
+{{opracowanie
+W filii widzi „małe nieporozumienie” między Faust a Fikserami, którzy nie wiedzą, że Grzesznicy wracają do życia, ale postanawia „siedzieć cicho”. Gdy Outis przeprasza, że komenderuje, odpowiada niezręcznie: „A, n-nie, nic się nie stało. Schodźmy” ([[smrod-z-podziemi|Smród z podziemi]]). Na widok lodowatej twarzy Hopkinsa przechodzą go „ciarki” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie

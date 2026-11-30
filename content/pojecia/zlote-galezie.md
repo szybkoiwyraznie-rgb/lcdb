@@ -49,3 +49,9 @@ Złotej Gałęzi szukają nie tylko Grzesznicy. [[yuri|Yuri]] zauważa, że żo�
 {{model pewnosc=55 pytanie="Czy Złota Gałąź spełnia życzenia?"
 Vergilius nie mówi, że Złota Gałąź spełnia życzenia. Mówi, że każdy, kto na nią poluje, ma „inne życzenie”. Może to znaczyć, że Gałąź ma moc spełnić to, czego się pragnie, albo tylko, że każdy chce ją zdobyć z innego powodu, na przykład dla pieniędzy czy władzy. Dantemu obiecano, że ze Złotymi Gałęziami wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”, co jest jednym z takich życzeń.
 }}
+
+## Odbić Złotą Gałąź
+
+{{opracowanie
+Schodząc do filii, Dante pyta: „I czy zdołamy bez szwanku odbić Złotą Gałąź?”. Mówi „odbić”, jakby Gałąź trzeba było komuś odebrać. W filii są już inni: trupy tych, którzy przyszli wcześniej ([[smrod-z-podziemi|Smród z podziemi]]), i weterani z [[g-corp|G Corp.]], którzy liczą na [[enkefalina|Enkefalinę]] ([[porzucone-robactwo|Porzucone robactwo]]). Żaden z nich nie mówi o Gałęzi.
+}}

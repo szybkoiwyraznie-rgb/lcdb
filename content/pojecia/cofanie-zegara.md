@@ -3,8 +3,8 @@ typ: pojecie
 slug: cofanie-zegara
 tytul: Cofanie zegara
 rodzaj: zjawisko
-postacie: [dante, faust, vergilius, heathcliff, sinclair]
-miejsca: [mephistopheles]
+postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya]
+miejsca: [mephistopheles, filie-l-corp]
 watki: [gdzie-jest-gwiazda]
 tagi: [zegar, bol, czas]
 utworzono: 2026-11-28
@@ -33,4 +33,10 @@ W Etapie 1-1 Dante pierwszy raz cofa zegar świadomie, prowadzony przez Faust. Z
 
 {{opracowanie
 Ceną jest ból, „przy którym człowiek chciałby po prostu umrzeć”. Mięśnie i kości splatają się i skręcają, a Dante osuwa się w kałużę krwi, z której powstają skrzepy — tyle, ilu jest wskrzeszanych. Dante liczy, że „wskrzeszenie jednego powinno boleć mniej niż wskrzeszenie całej dwunastki”. Ból nie zależy więc tylko od samego aktu, ale też od liczby wskrzeszanych. Dla Grzeszników to „robota” Kierownika ([[heathcliff|Heathcliff]]): po śmierci się wstaje, choć, jak mówi Heathcliff, „nie znaczy, że nie boli”. Vergilius wymaga tego od Dantego, a gdy ten odmawia, przechodzi od prośby do groźby ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Granica
+
+{{opracowanie
+W filii [[faust|Faust]] ostrzega: „Przypominam raz jeszcze: kto tu zginie, ten nie wróci do życia nawet po walce”. Cofanie zegara ma więc granicę: w filiach L Corp. nie działa, przynajmniej nie po walce. Słowa „raz jeszcze” znaczą, że Faust mówi to nie pierwszy raz. [[hopkins|Hopkins]] i [[aya|Aya]] nie wiedzą, że Grzesznicy w ogóle wracają do życia. Aya bierze ostrzeżenie za „modny dowcip”, a [[dante|Dante]] postanawia „siedzieć cicho” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}

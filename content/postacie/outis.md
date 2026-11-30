@@ -73,6 +73,10 @@ Gdy Vergilius grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatru
 Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzesznikom jakieś rozkazy” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
+{{opracowanie
+W filii zachowuje się jak dowódca. Melduje „Na wprost OPZ”, chwali „spostrzegawczych szeregowców” i rzuca: „Utrzymaj tę formę. Idziemy”. Gdy [[yi-sang|Yi Sang]] mówi, że zachowuje się, „jakby to pani była tu kapitanem”, ma przez chwilę „sztywną minę, jakby ją przyłapano”, i przeprasza Dantego: „…Pozwoliłam sobie na zbyt wiele, Kierowniku” ([[smrod-z-podziemi|Smród z podziemi]]). [[gregor|Gregor]] mówi do niej: „Skoro sama byłaś w wojsku, to wiesz”. O weteranach mówi ze zrozumieniem: „Całe życie byli żołnierzami” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -88,7 +92,11 @@ Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzeszn
 }}
 
 {{opracowanie
-**[[gregor|Gregor]].** Studzi jej pierwszą pogardę wobec Dantego plotką, że to podobno „nasz przyszły szef”.
+**[[gregor|Gregor]].** Studzi jej pierwszą pogardę wobec Dantego plotką, że to podobno „nasz przyszły szef”. W filii Gregor mówi do niej: „Skoro sama byłaś w wojsku, to wiesz” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+**[[yi-sang|Yi Sang]].** Przyłapuje ją na komenderowaniu: „Zda się, jakby to pani była tu kapitanem. Mniemam jednak, że to rola Kierownika” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}
 
 ## Pierwowzór

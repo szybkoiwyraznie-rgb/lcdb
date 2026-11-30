@@ -5,9 +5,23 @@ tytul: Rozbici Żołnierze
 rodzaj: ugrupowanie
 dzielnice: [zaulki, dystrykt-4]
 postacie: [gregor, faust]
-epizody: [etap-mapa, etap-trojka, etap-przewodnicy, etap-fikserzy-8-stopnia]
+epizody: [etap-mapa, etap-trojka, etap-przewodnicy, etap-fikserzy-8-stopnia, etap-filia-d-02]
 tagi: [wojna, zaulki]
 interpretacje:
+  - data: "2026-11-30 18:00"
+    fragment: Opis
+    zmiana: W Etapie 1-11 weterani w filii dziwią się, że „Ci przy wejściu” przepuścili Grzeszników — przy wejściu stała ich straż, a celem jest Enkefalina.
+    pewnosc_poprzedniego: 55
+    pewnosc: 80
+    poprzednio: |
+      Yuri zauważyła etap wcześniej, że weterani „chyba próbowali nie dopuścić nas do filii Lobotomy”, a [[vergilius|Vergilius]] uznał, że mogą polować na [[zlote-galezie|Złotą Gałąź]]. Teraz Rozbici Żołnierze czekają przy samym wejściu do filii i przychodzą coraz liczniej. Może to być ta sama grupa, która chce dostać się do filii pierwsza albo nie wpuścić tam nikogo innego. Opowieść nie mówi, czego chcą.
+  - data: "2026-11-30 18:00"
+    fragment: Opis
+    zmiana: W Etapie 1-11 weterani „Upadłe G Corp.” pytają, czy „Ci przy wejściu” nie zatrzymali Grzeszników, i mówią o przegranej wojnie — Rozbici Żołnierze sprzed wejścia to niemal na pewno ich ludzie.
+    pewnosc_poprzedniego: 70
+    pewnosc: 90
+    poprzednio: |
+      Etap 1-8: Grzeszników zatrzymali „żołnierze z robaczymi głowami”, „weterani” z taką samą ręką jak Gregor. Faust mówiła, że w [[g-corp|dawnym G Corp.]] „większość pracowników przechodziła augmentację biomimetyczną” ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie przeciwników nie wymieniło ich wtedy. Przed filią Grzesznicy walczą z samymi żołnierzami „z rozbitych” oddziałów. W etapie [[etap-przewodnicy|Przewodnicy]] jeden z nich ma zdolność nazwaną „Injured Augmentation”. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] mają ją trzej, a trzej kolejni „Augmented Body”, „ciało augmentowane”. Augmentacja wraca więc u połowy żołnierzy, nie u jednego. Rozbity oddział i weteran pasują do siebie, tak jak „dawne” G Corp. pasuje do armii, która przegrała. Nikt jednak nie mówi, że Rozbici Żołnierze to ludzie z G Corp., a w zestawieniach nie ma mowy o owadzich głowach.
   - data: "2026-11-30 00:30"
     fragment: Przed filią L Corp.
     zmiana: W Etapie 1-10 „augmentacja” wraca w nazwach zdolności sześciu żołnierzy („Injured Augmentation”, „Augmented Body”) — związek z augmentacją biomimetyczną dawnego G Corp. się wzmocnił.
@@ -34,10 +48,14 @@ Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą już wyłącznie
 W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] przed filią staje ich dziewięciu, a przydomki mnożą się: „Rozgniewany Rozbity Żołnierz”, „Brudnojęzyczny Rozbity Żołnierz”, „Naostrzony Rozbity Żołnierz”, „Umocniony Rozbity Żołnierz”, „Zmroczony Rozbity Żołnierz” i „Zacięty Rozbity Żołnierz”, a obok nich znani już Zakłopotany i dwaj Podli. Rozgniewany zmiata jak Podły. Brudnojęzyczny i Zmroczony kłują i zadają „Serię Pchnięć”. Naostrzony i Zacięty tną „Zamachem” i „Rozcięciem”. Umocniony zmiata i zasłania się „Gardą”. Trzej mają „Injured Augmentation”, a Umocniony, Zmroczony i Zacięty „Augmented Body”, czyli „ciało augmentowane”, które samo zasklepia rany ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
-Etap 1-8: Grzeszników zatrzymali „żołnierze z robaczymi głowami”, „weterani” z taką samą ręką jak Gregor. Faust mówiła, że w [[g-corp|dawnym G Corp.]] „większość pracowników przechodziła augmentację biomimetyczną” ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie przeciwników nie wymieniło ich wtedy. Przed filią Grzesznicy walczą z samymi żołnierzami „z rozbitych” oddziałów. W etapie [[etap-przewodnicy|Przewodnicy]] jeden z nich ma zdolność nazwaną „Injured Augmentation”. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] mają ją trzej, a trzej kolejni „Augmented Body”, „ciało augmentowane”. Augmentacja wraca więc u połowy żołnierzy, nie u jednego. Rozbity oddział i weteran pasują do siebie, tak jak „dawne” G Corp. pasuje do armii, która przegrała. Nikt jednak nie mówi, że Rozbici Żołnierze to ludzie z G Corp., a w zestawieniach nie ma mowy o owadzich głowach.
+{{opracowanie
+W filii Grzesznicy spotykają dwóch weteranów z G Corp., które opowieść nazywa „Upadłe G Corp.”. Dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Ludzie „przy wejściu” to ci, z którymi Grzesznicy walczyli przed filią.
 }}
 
-{{model pewnosc=55 pytanie="Czy Rozbici Żołnierze pilnują filii L Corp.?"
-Yuri zauważyła etap wcześniej, że weterani „chyba próbowali nie dopuścić nas do filii Lobotomy”, a [[vergilius|Vergilius]] uznał, że mogą polować na [[zlote-galezie|Złotą Gałąź]]. Teraz Rozbici Żołnierze czekają przy samym wejściu do filii i przychodzą coraz liczniej. Może to być ta sama grupa, która chce dostać się do filii pierwsza albo nie wpuścić tam nikogo innego. Opowieść nie mówi, czego chcą.
+{{model pewnosc=90 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
+W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, „weterani” z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z żołnierzami „z rozbitych” oddziałów, a połowa z nich miała zdolności nazwane od augmentacji ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii odzywają się „Podły weteran” i „Pyskaty weteran”, obaj z G Corp., które opowieść nazywa „Upadłe G Corp.”. Dziwią się: „Ci przy wejściu ich nie załatwili?”. Przy wejściu stali właśnie Rozbici Żołnierze. Weterani mówią też: „Nas porzucili, ledwie przegraliśmy wojnę”, a to pasuje do rozbitego oddziału. Przydomek „Podły” nosi zarówno weteran, jak i jeden z Rozbitych Żołnierzy. Opowieść nie mówi tylko jednym zdaniem, że Rozbici Żołnierze i weterani to ta sama grupa ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy Rozbici Żołnierze pilnują filii L Corp.?"
+Yuri zauważyła w Etapie 1-8, że weterani „chyba próbowali nie dopuścić nas do filii Lobotomy”. Przed filią Rozbici Żołnierze czekali przy samym wejściu i przychodzili coraz liczniej. W środku weterani dziwią się, że „Ci przy wejściu ich nie załatwili”, bo „Mówili, że w okolicy jesteśmy tylko my”. Przy wejściu stała więc straż, która miała nie wpuszczać obcych. Weterani są w filii dla [[enkefalina|Enkefaliny]], którą „Piętro niżej” można zebrać „bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Nie pilnują filii dla kogoś innego. Pilnują łupu dla siebie.
 }}

@@ -46,6 +46,10 @@ Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie 
 Gdy [[ishmael|Ishmael]] ostrzega, że z włączonymi światłami „prosimy się o napad”, Meursault odpowiada spokojnie: „Taki jest zamiar”. To jego pierwsze zdanie w autobusie, które nie jest grzecznościową formułką. Przyjmuje plan Vergiliusa bez żadnych emocji ([[zasada-druga|Zasada druga]]).
 }}
 
+{{opracowanie
+W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli będzie rozkaz, wykonam. Nic więcej” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada w niej: „Zgodnie z przepisami”. Pyta też Kierownika, czy „również tego oczekuje”, by się uśmiechał.
+}}
+
 ## Relacje
 
 {{opracowanie

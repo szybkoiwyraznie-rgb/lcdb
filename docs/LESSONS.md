@@ -124,3 +124,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 ### 2.9. `slugify` zdejmuje znaki diakrytyczne spoza polskiego alfabetu (makrony, akcenty)
 - **Pułapka:** W LC_1_10 Tożsamość „LCB Grzesznik — Ryōshū” dostała od `npm run dostawa` slug `lcb-grzesznik-ry-sh`. `slugify` zamieniał „ō” i „ū” na myślniki, bo znał tylko polskie litery. Archiwum i karta nie pasowały wtedy do slugu postaci `ryoshu`.
 - **Zasada:** `slugify` po zamianie polskich liter rozkłada tekst do NFD i usuwa znaki łączące (`\u0300–\u036f`), więc „Ryōshū” daje `ryoshu`, a „Mephistophélès” daje `mephistopheles`. Test w `test/silnik.test.js` pilnuje obu przypadków. Przed zapisem archiwów zawsze trzeba przejrzeć slugi w planie `npm run dostawa`.
+
+### 2.10. Nazwa archiwum Tożsamości idzie za nagłówkiem, a slug karty za serią
+- **Pułapka:** W LC_1_11a nagłówek brzmiał „### 0 Grzesznik LCB — Meursault”, w odwrotnej kolejności niż u poprzednich Grzeszników. `npm run dostawa` nazwał więc archiwum `…-042-grzesznik-lcb-meursault-tozsamosc.md`, a karty serii mają slugi `lcb-grzesznik-*`.
+- **Zasada:** Archiwum zostaje pod nazwą z narzędzia, bo jest dosłowne i wiąże je z kartą pole `zapis:`. Karta dostaje slug serii (`lcb-grzesznik-meursault`) i tytuł „LCB Grzesznik”, a odwrotną kolejność słów odnotowuje w Opisie jako cytat „Grzesznik LCB”. Dzięki temu nazwa pada na karcie (ADR 0022). Ostatni wiersz pliku bywa bez znaku końca linii, więc kwestie zawsze czytamy z archiwum, a nie z podglądu `sed`.

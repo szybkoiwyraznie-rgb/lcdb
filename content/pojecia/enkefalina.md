@@ -3,7 +3,7 @@ typ: pojecie
 slug: enkefalina
 tytul: Enkefalina
 rodzaj: inne
-postacie: [faust, ishmael, dante, yi-sang, sinclair]
+postacie: [faust, ishmael, dante, yi-sang, sinclair, gregor, heathcliff]
 frakcje: [lobotomy-corporation, limbus-company]
 miejsca: [mephistopheles, filie-l-corp]
 watki: [czego-laknie-mephistopheles]
@@ -42,8 +42,22 @@ Mephistopheles wydobywa Enkefalinę „z ciała siłą”, z ludzi, których prz
 Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] nazywa to „hybrydą”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał wtedy dalszych wyjaśnień. W następnym etapie okazuje się, że chodzi o „dawne filie Lobotomy Corporation”, do których jedzie autobus. Dante przypuszcza, że „została tam też Enkefalina”, a [[sinclair|Sinclair]] ma nadzieję, że nie będą już musieli „mielić ludzi” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
+## Żyła złota
+
+{{opracowanie
+W filii widać, ile Enkefalina jest warta w Mieście. [[ishmael|Ishmael]] mówi: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła „Lobotomy Dream” i „Enkephalin Rush” ([[smrod-z-podziemi|Smród z podziemi]]). Weterani z [[g-corp|G Corp.]] zakładają: „I tak przyszliście po Enkefalinę, nie?”, i proponują podział: „Piętro niżej zgarniecie ją bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Enkefalinę zbiera się więc w filiach, a o łup toczą się walki. Korytarze są pełne świeżych zwłok.
+}}
+
 ## Nawiązania literackie i kulturowe
 
 {{model
 Enkefaliny to w biologii człowieka naturalne peptydy o działaniu opioidowym, łagodzące ból, wytwarzane w układzie nerwowym, także w mózgu i rdzeniu kręgowym. Fikcyjna energia nosi więc nazwę substancji, która w rzeczywistości powstaje właśnie tam, skąd według Faust się ją wydobywa.
+}}
+
+{{kwerenda
+Gorączka złota (*gold rush*) to odkrycie złota, które ściąga tłumy poszukiwaczy fortuny. Najsłynniejsza wybuchła w Kalifornii w 1849 roku. Towarzyszyło jej poczucie, że każdy może się wzbogacić niemal z dnia na dzień, co wyrażało hasło *California Dream*. {{zrodlo tytul="Gold rush — Wikipedia" adres="https://en.wikipedia.org/wiki/Gold_rush" data="2026-11-30"}}
+}}
+
+{{model
+„Enkephalin Rush” i „Lobotomy Dream” brzmią jak *gold rush* i *California Dream* ([[smrod-z-podziemi|Smród z podziemi]]). Filie L Corp. są dla Miasta tym, czym Kalifornia dla poszukiwaczy złota: miejscem, gdzie „każdy byle kto” liczy na szybki zysk. Złotem jest tu Enkefalina.
 }}

@@ -102,6 +102,10 @@ Gdy autobus staje przed żołnierzami z owadzimi głowami, wyjaśnia: „W dawny
 Przed filią przedstawia czekających: „To Fikserzy z tego samego biura co pani Yuri”. „Doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.” ([[aya|Aya]]; [[hopkins|Hopkins]]; [[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+W filii mówi: „Przypominam raz jeszcze: kto tu zginie, ten nie wróci do życia nawet po walce”. Nie wyjaśnia tego Fikserom, którzy biorą jej słowa za żart. Pierwsza zauważa: „Chwileczkę… te zwłoki są jeszcze ciepłe” ([[smrod-z-podziemi|Smród z podziemi]]). O Yi Sangu mówi: „Tylko ostatnio trochę… się zmienił”. Gdy Yuri nie poznaje stworzeń, Faust przypuszcza, że to istoty „wywodzące się z Anomalii… a może wręcz odrębny gatunek” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -62,6 +62,10 @@ Przy filii [[charon|Charon]] chwali się, że „jednak znała drogę”. Yuri w
 Yuri też ma 8. stopień. Przed zejściem Vergilius mówi Dantemu w cztery oczy, że ci Fikserzy to „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich”. Ostrzeżenie pada, gdy wszyscy witają się z [[aya|Ayą]] i [[hopkins|Hopkinsem]], ale Vergilius nie wyłącza z niego Yuri ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
+{{opracowanie
+W filii ogląda zwłoki „z posępną miną” i z ulgą stwierdza: „To nie są nasi… to znaczy pracownicy Lobotomy Corporation” ([[smrod-z-podziemi|Smród z podziemi]]). Po walce z weteranami G Corp. milczy, gdy Gregor mówi o piętnie „z upadłego Skrzydła”. Potem odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” ([[porzucone-robactwo|Porzucone robactwo]]). Gdy Grzesznicy trafiają na nieznane stworzenia, przyznaje: „Ja… nigdy czegoś takiego nie widziałam…”. [[hopkins|Hopkins]] przypomina jej lodowato, po co biuro wzięło „pióro upadłego Skrzydła”: miała „Prowadzić” i mówić, jak walczyć z Anomaliami. Yuri jąka się i milknie. Bronią jej Faust i Yi Sang ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -77,5 +81,13 @@ Yuri też ma 8. stopień. Przed zejściem Vergilius mówi Dantemu w cztery oczy,
 }}
 
 {{opracowanie
-**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”.
+**[[aya|Aya]] i [[hopkins|Hopkins]].** Fikserzy z tego samego biura, ósmego stopnia jak ona. Przed filią ona prowadzi „od schodów”, a oni mają pomóc „w nagłych sytuacjach”. W filii Hopkins pokazuje jej inną twarz: wytyka, że wzięto ją, „pióro upadłego Skrzydła”, tylko dla jej wiedzy o Anomaliach. Aya prosi go tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+{{opracowanie
+**[[gregor|Gregor]].** Gdy mówi o piętnie „z upadłego Skrzydła”, od razu przeprasza Yuri: „Ach… przepraszam. Nie pomyślałem”. Oboje wyszli z upadłych Skrzydeł ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+**[[yi-sang|Yi Sang]].** Broni jej przed Hopkinsem i mówi, że nie ma „powodu się obwiniać”. Yuri mu dziękuje ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}

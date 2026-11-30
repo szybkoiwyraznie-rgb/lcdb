@@ -14,6 +14,13 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-11-30 18:00"
+    fragment: Podróż
+    zmiana: W Etapie 1-11 weterani wspominają front i przegraną wojnę, a Gregor mówi, że jego „też porzucili”.
+    pewnosc_poprzedniego: 85
+    pewnosc: 90
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Potem w Zaułkach na jego widok tężeje, bo stoją tam „żołnierze z robaczymi głowami”. Jeden z „weteranów” poznaje jego twarz, drugi pyta o rękę „taką samą jak my”. Faust mówi, że Gregor był w [[g-corp|dawnym G Corp.]], gdzie augmentację przechodziła większość pracowników ([[cudze-wspomnienia|Cudze wspomnienia]]). Wszystko wskazuje na to, że Gregor był żołnierzem i walczył razem z tymi ludźmi. Opowieść wciąż nie mówi wprost, w jakiej wojnie ani czy była to wojna Gniazd.
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -101,8 +108,12 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 Gdy Vergilius oznajmia, że nie zejdzie z nimi do filii, bo byłaby to „wycieczka krajoznawcza”, Gregor tłumaczy to po swojemu: „…Krótko mówiąc: idźcie, dajcie się porządnie obić i posiekać” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
-{{model pewnosc=85 pytanie="Czy Gregor walczył w wojnie Gniazd?"
-Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Potem w Zaułkach na jego widok tężeje, bo stoją tam „żołnierze z robaczymi głowami”. Jeden z „weteranów” poznaje jego twarz, drugi pyta o rękę „taką samą jak my”. Faust mówi, że Gregor był w [[g-corp|dawnym G Corp.]], gdzie augmentację przechodziła większość pracowników ([[cudze-wspomnienia|Cudze wspomnienia]]). Wszystko wskazuje na to, że Gregor był żołnierzem i walczył razem z tymi ludźmi. Opowieść wciąż nie mówi wprost, w jakiej wojnie ani czy była to wojna Gniazd.
+{{model pewnosc=90 pytanie="Czy Gregor walczył w wojnie Gniazd?"
+Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W Zaułkach weterani z robaczymi głowami poznają jego twarz ([[cudze-wspomnienia|Cudze wspomnienia]]). W filii Podły weteran nazywa go zdrajcą, bo salutował jego plakatowi, a Gregor drwi: „Aha, to ty byłeś na froncie”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę”, a Gregor odpowiada: „…Mnie też porzucili” ([[porzucone-robactwo|Porzucone robactwo]]). Gregor był żołnierzem G Corp. w wojnie, którą G Corp. przegrało. Jedyne wojny, o których dotąd była mowa, to te, które „Gniazda toczyły kiedyś ze sobą”, i Gregor zna je z bliska. Opowieść nie mówi jednak wprost, że G Corp. przegrało właśnie wojnę Gniazd.
+}}
+
+{{opracowanie
+W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”. Gdy [[rodion|Rodion]] podtyka mu martwego robala, krzyczy: „Agh! Zabierz to!” ([[smrod-z-podziemi|Smród z podziemi]]). Potem weterani z G Corp. go rozpoznają i nazywają zdrajcą. Okazuje się, że Gregor był twarzą z plakatów, którym salutowali żołnierze z frontu. Wyrzucają mu, że dzięki „żałosnym przywilejom” żył „bez skutków ubocznych zabiegu”. On odpowiada: „…Mnie też porzucili. Czy nie wszystkich żołnierzy to spotyka?”, a zaraz potem prowokuje ich, aż dochodzi do walki. Po walce wypuszcza dym „dłużej niż kiedykolwiek” i mówi o piętnie „z upadłego Skrzydła”. Przeprasza Yuri, gdy rozumie, że ją też to dotyczy ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 ## Relacje
@@ -116,7 +127,7 @@ Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzy
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt.
+**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”.
 }}
 
 {{opracowanie
@@ -125,6 +136,14 @@ Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzy
 
 {{opracowanie
 **[[vergilius|Vergilius]].** Zna jego przeszłość, ale mówi: „nie mam ochoty rozpowiadać cudzych wspomnień”. Zamiast tego wysyła go na czoło, „dobrze wiesz dlaczego”, i patrzy na niego, mówiąc o życzeniach. Gregor nazywa go „paskudnym typem”.
+}}
+
+{{opracowanie
+**[[rodion|Rodion]].** Nazywa go „Złotko” i „Greg”. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+}}
+
+{{opracowanie
+**[[outis|Outis]].** Upomina go, że „Prowokowanie wroga nic dobrego nie przyniesie”, a on odpowiada: „Skoro sama byłaś w wojsku, to wiesz” ([[porzucone-robactwo|Porzucone robactwo]]). Wie o jej przeszłości więcej niż inni.
 }}
 
 ## Pierwowzór

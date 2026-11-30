@@ -29,6 +29,10 @@ Czeka z Ayą przed [[filie-l-corp|dawną filią L Corp.]]. Gdy Vergilius go prze
 Gdy wszyscy witają się z Hopkinsa i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
+{{opracowanie
+W filii nie wie, że Grzesznicy wracają do życia, i dziwi się ostrzeżeniu Faust: „Nie wróci do życia…?” ([[smrod-z-podziemi|Smród z podziemi]]). Gdy Yuri przyznaje, że nie zna stworzeń z filii, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. Dante widzi, że była „tak różna od tej, którą pokazywał przy Vergiliusie”. Hopkins pyta Yuri: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” chcieli tylko, by prowadziła i powiedziała, jak walczyć z Anomaliami, które nazywa „Anomalie czy Anemie, czy jak im tam”. Sam nie zna nawet ich nazwy. Gdy Yi Sang broni Yuri, Hopkins tylko chrząka ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -37,4 +41,8 @@ Gdy wszyscy witają się z Hopkinsa i drugim z Fikserów, Vergilius bierze Dante
 
 {{opracowanie
 **[[aya|Aya]].** Fikserka z tego samego biura i tego samego stopnia. On jest przejęty, ona spokojna.
+}}
+
+{{opracowanie
+**[[yuri|Yuri]].** Koleżanka z biura, ale dla niego przede wszystkim narzędzie. Wzięli ją, „pióro upadłego Skrzydła”, bo miała znać filie. Gdy przyznaje, że czegoś nie zna, twarz Hopkinsa wykrzywia się lodowato ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}

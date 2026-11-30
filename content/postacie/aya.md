@@ -29,6 +29,10 @@ Czeka z Hopkinsem przed [[filie-l-corp|dawną filią L Corp.]], gdy dojeżdża t
 Gdy wszyscy witają się z Ayę i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
+{{opracowanie
+W filii bierze ostrzeżenie Faust za żart: „Pewnie jakiś modny dowcip~ Ech, już nawet nie nadążam, co się teraz w Mieście opowiada~” ([[smrod-z-podziemi|Smród z podziemi]]). Gdy [[hopkins|Hopkins]] beszta Yuri, Aya łagodzi to żartem: „Oj, Hopkins, zgłodniałeś i dlatego taki nerwowy? Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie

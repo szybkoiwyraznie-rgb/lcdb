@@ -43,3 +43,9 @@ Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]]
 {{opracowanie
 W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystkich. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]). Stopień mówi więc o pozycji Fiksera, a ósmy leży na samym dole. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają właśnie ten stopień. Obraz Fikserów jako obrońców Miasta, który maluje [[don-quixote|Don Quixote]], oddala się jeszcze bardziej. Bliższe prawdy są słowa [[ishmael|Ishmael]], że „zalatuje od nich marną pensyjką”.
 }}
+
+## Pióro w biurze
+
+{{opracowanie
+W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” oczekiwali tylko, by prowadziła i wiedziała, jak walczyć z [[anomalie|Anomaliami]]. Gdy Yuri przyznaje, że czegoś nie zna, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. [[aya|Aya]] mówi tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Przy [[vergilius|Vergiliusie]] Hopkins był uprzejmy i pełen zapału. Ostrzeżenie Vergiliusa przed „popychadła z samego dołu” się sprawdza.
+}}

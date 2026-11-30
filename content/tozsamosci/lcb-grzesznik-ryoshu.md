@@ -56,7 +56,7 @@ Zagadać pierwszy i zniknąć… Z jakiego zaułka ten zwyczaj?
 }}
 
 {{opracowanie
-O sztuce mówi jak krytyczka: „Dziś tylko klepią w kółko to, co już było”. Do Dantego zwraca się per „Zegarze” i stawia mu warunki. Ma nosić „zapalniczkę”, a jeśli nie powie jej, „która godzina”, niech „nie zawracaj głowy”. Kierownik jest dla niej przydatny tylko jako zegar i ogień. Gdy Dante zagaduje i odchodzi, pyta: „Z jakiego zaułka ten zwyczaj?”. Słowo „zaułek” to w jej ustach obelga, jak w aktach [[rodion|Rodion]], które mówią o „piętnie urodzenia w Zaułkach” ([[zaulki|Zaułki]]).
+O sztuce mówi jak krytyczka: „Dziś tylko klepią w kółko to, co już było”. Do Dantego zwraca się per „Zegarze” i stawia mu warunki. Ma nosić „zapalniczkę”, a jeśli nie powie jej, która godzina, to „nie zawracaj głowy”. Kierownik jest dla niej przydatny tylko jako zegar i ogień. Gdy Dante zagaduje i odchodzi, pyta: „Z jakiego zaułka ten zwyczaj?”. Słowo „zaułek” to w jej ustach obelga, jak w aktach [[rodion|Rodion]], które mówią o „piętnie urodzenia w Zaułkach” ([[zaulki|Zaułki]]).
 }}
 
 ### W drodze i w boju

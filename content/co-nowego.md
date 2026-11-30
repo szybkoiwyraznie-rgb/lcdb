@@ -1,3 +1,11 @@
+## 2026-11-30 — Canto I: Filia D-02
+
+W etapie [[etap-filia-d-02|Filia D-02]] Grzesznicy schodzą do [[filie-l-corp|filii]] pełnej świeżych trupów. [[faust|Faust]] przypomina, że kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]). [[ishmael|Ishmael]] opowiada o hasłach „Lobotomy Dream” i „Enkephalin Rush”, a [[outis|Outis]] zapomina się i komenderuje jak kapitan ([[smrod-z-podziemi|Smród z podziemi]]). Weterani „Upadłe G Corp.” rozpoznają [[gregor|Gregora]], twarz z wojennych plakatów, i nazywają go zdrajcą ([[porzucone-robactwo|Porzucone robactwo]]). [[hopkins|Hopkins]] pokazuje lodowatą twarz, gdy [[yuri|Yuri]] nie poznaje stworzeń z filii ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+
+[[meursault|Meursault]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-meursault|„LCB Grzesznik”]]. Na jej stronie są wszystkie jego słowa, od „Meursault. Proszę tak się do mnie zwracać, Kierowniku” po „Pochwała za wykonanie należytej pracy jest zbędna”. Przy [[anomalie|Anomaliach]] opisano pierwsze stworzenia z filii, Peccatulum Obżarstwa. Przy [[enkefalina|Enkefalinie]] doszło wyjaśnienie, czym była gorączka złota.
+
+Kilka hipotez się wzmocniło: że G Corp. upadło (55 → 95), że weterani z robaczymi głowami to ludzie z G Corp. (70 → 90), że Rozbici Żołnierze to weterani G Corp. (70 → 90) i że pilnują filii (55 → 80), że Skrzydło to wielka korporacja (80 → 90) i że Gregor walczył w wojnie Gniazd (85 → 90). Jedna osłabła: że Anomalie zostały w filiach po L Corp. (65 → 55). Nowe hipotezy: czy Outis była kiedyś dowódcą (60), czy robacze głowy to skutki uboczne zabiegu (60), czy stworzenia z filii to coś, czego L Corp. nie znało (55), czy hasła poszukiwaczy naśladują gorączkę złota (70) i czy Meursault nie wie, za co jest Grzesznikiem (45).
+
 ## 2026-11-29 — Canto I: Fikserzy 8. stopnia
 
 W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] (scena [[slowko-na-stronie|Słówko na stronie]]) [[vergilius|Vergilius]] tuż przed zejściem do [[filie-l-corp|filii]] bierze [[dante|Dantego]] na stronę. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, a o [[aya|Ayi]] i [[hopkins|Hopkinsie]] mówi: „Proszę ich wykorzystywać, ale nie polegać na nich”. Dantemu wyznaje, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać”.

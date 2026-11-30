@@ -81,6 +81,10 @@ Na widok żołnierzy z owadzimi głowami nie kryje wstrętu: „Ktoś sobie spec
 Przed ruinami filii dogryza [[hong-lu|Hong Lu]]: „Ha, paniczyk z bogatego domu nie przywykł do takich widoków, co?”. Gdy Vergilius oznajmia, że zostaje w autobusie, zarzuca mu: „Sam będziesz sobie leżał do góry brzuchem?” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+W filii zaczepia weteranów G Corp.: „Ej, robale! Te trupy tam z tyłu to wasi kumple?”. Po rozmowie uznaje, że daliby im „w łeb od tyłu”, i poucza Sinclaira: „Nawet ci, co mają wszystko, wbijają innym nóż w plecy” ([[porzucone-robactwo|Porzucone robactwo]]). Gdy inni dyskutują o Anomaliach, ucina: „Co się tak cackacie z gadaniem? Idzie się, tłucze i tyle” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie

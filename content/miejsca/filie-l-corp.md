@@ -4,7 +4,7 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
 pojecia: [anomalie, zlote-galezie, enkefalina, ego]
 tagi: [loch, l-corp, ruiny]
@@ -55,4 +55,10 @@ W Etapie 1-9 autobus dociera „po kilku zamieszaniach” do pierwszej z [[filie
 
 {{opracowanie
 W Etapie 1-10, „Tuż przed wejściem do filii L Corp.”, [[vergilius|Vergilius]] ostrzega [[dante|Dantego]], że Fikserzy, którzy mają poprowadzić Grzeszników, to „popychadła z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]). Przed wejściem znów zastępują drogę [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem w większej liczbie.
+}}
+
+## Filia D-02
+
+{{opracowanie
+Pierwsza filia, do której Grzesznicy schodzą, to „Filia D-02” w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]).
 }}

@@ -81,6 +81,10 @@ Wyjaśnienia Faust o silniku, który do rozruchu zużywa [[enkefalina|Enkefalin�
 W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwników nazywa „guzami”, pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
 }}
 
+{{opracowanie
+W filii mówi więcej niż kiedykolwiek. O smrodzie mówi: „Woń to taka, że aż rozjaśnia umysł”. Zauważa, że ofiary napadnięto „całkiem niedawno”, i pyta, czy angielskie hasła poszukiwaczy Enkefaliny nie zacierają pierwotnego sensu. [[ishmael|Ishmael]] dziwi się: „Yi Sang, coś się ostatnio rozgadałeś, nie?”, a [[faust|Faust]] mówi: „Tylko ostatnio trochę… się zmienił”. To Yi Sang przyłapuje [[outis|Outis]] na komenderowaniu ([[smrod-z-podziemi|Smród z podziemi]]). Gdy [[hopkins|Hopkins]] beszta Yuri, Yi Sang staje w jej obronie: „Jeśli panna Yuri nie zaniedbywała nauki, nie ma powodu się obwiniać” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -88,11 +92,15 @@ W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-s
 }}
 
 {{opracowanie
-**[[faust|Faust]].** Jedyny z Grzeszników, który mówi z nią o Lustrze jak równy z równą — ona zaczyna zdanie, on je kończy.
+**[[faust|Faust]].** Jedyny z Grzeszników, który mówi z nią o Lustrze jak równy z równą — ona zaczyna zdanie, on je kończy. W filii Faust mówi o nim: „On nigdy nie należał do małomównych”, ale „ostatnio trochę… się zmienił” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}
 
 {{opracowanie
 **[[ishmael|Ishmael]].** To ona pyta go pierwsza i to ona zbywa jego odpowiedzi jako „dziwactwa”, których najwyraźniej nasłuchała się już wcześniej.
+}}
+
+{{opracowanie
+**[[yuri|Yuri]].** Gdy Hopkins wytyka jej niewiedzę, Yi Sang mówi: „Być może owa Korporacja nie miała pod pieczą wszystkich Anomalii”. Potem ją pociesza. Yuri dziękuje mu: „…Dziękuję panu” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
 ## Pierwowzór

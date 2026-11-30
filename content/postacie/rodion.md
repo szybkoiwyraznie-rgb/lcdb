@@ -88,6 +88,10 @@ Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Do
 To ona pierwsza dostrzega przez okno ludzi z owadzimi głowami i się wzdryga. Pyta: „Greg, znasz może tamtych?”. Dantemu mówi bez ogródek, że dobrze, iż ma „zegar zamiast głowy”, bo inaczej „zbierałoby mi się na wymioty za każdym razem, jak na ciebie spojrzę”. Nie rozumie, czemu weterani chodzą „tak otwarcie z tymi robaczymi częściami”, skoro „dzieciaki na ich widok od razu by się poryczały”. To ona też pyta, czy „oni też polują na Złotą Gałąź” ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
+{{opracowanie
+W filii żartuje: „Fuj, robale mają tu chyba niezłą ucztę”. Odkrywa, że Gregor boi się robaków, i podtyka mu martwego robala z okrzykiem „Ta-dam!!!”. Gdy widzi jego reakcję, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]). Nie zna wojskowego skrótu OPZ i pyta o niego szeptem ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
 ## Relacje
 
 {{opracowanie

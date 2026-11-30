@@ -4,12 +4,27 @@ slug: g-corp
 tytul: G Corp.
 rodzaj: korporacja
 skrot: G Corp.
-postacie: [gregor, faust, ishmael, vergilius]
-epizody: [etap-szkodniki]
+postacie: [gregor, faust, ishmael, vergilius, outis, yuri, heathcliff]
+epizody: [etap-szkodniki, etap-filia-d-02]
 dzielnice: [zaulki, dystrykt-4]
 watki: [skarb-u-kresu-piekla]
 tagi: [miasto, wojna]
 utworzono: 2026-11-29
+interpretacje:
+  - data: "2026-11-30 18:00"
+    fragment: Weterani z robaczymi głowami
+    zmiana: W Etapie 1-11 weterani z filii są wprost z „Upadłe G Corp.”, wspominają front i zabieg.
+    pewnosc_poprzedniego: 70
+    pewnosc: 90
+    poprzednio: |
+      Mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor, który w G Corp. był. Narracja nazywa ich „żołnierzami”, a ich przydomki „weteranami”. Wychodzi na to, że pracownicy G Corp. walczyli, a ci z Zaułków przeżyli jakąś wojnę. Nikt nie mówi tego wprost.
+  - data: "2026-11-30 18:00"
+    fragment: Opis
+    zmiana: W Etapie 1-11 pada wprost „Upadłe G Corp.” i „z upadłego Skrzydła”, a Yuri porównuje G Corp. z L Corp.
+    pewnosc_poprzedniego: 55
+    pewnosc: 95
+    poprzednio: |
+      O obu firmach mówi się „dawne”. Po L Corp. zostały, jak wiadomo, „tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). G Corp. też należy chyba do przeszłości, skoro jego byli pracownicy błąkają się po [[zaulki|Zaułkach]]. „Dawne” może jednak znaczyć tylko tyle, że firma się zmieniła albo że mowa o dawnych czasach. Nikt nie powiedział, co się z nią stało.
 ---
 
 ## Opis
@@ -26,8 +41,8 @@ Ishmael zmarszczyła brwi, jakby coś sobie przypomniała, ale przełknęła sł
 Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią „dawne G Corp.”, tak jak o upadłym [[lobotomy-corporation|L Corp.]] mówi się „dawne L Corp.”. Według Faust „większość pracowników” przechodziła w niej „augmentację biomimetyczną”, czyli zabieg, po którym ciało upodabnia się do owada. Przeszedł go także [[gregor|Gregor]], który ma robaczą rękę. Ishmael słyszy o tym pierwszy raz i chce coś powiedzieć o tym, co się działo „wtedy” w G Corp., ale milknie ([[cudze-wspomnienia|Cudze wspomnienia]]). Czym G Corp. się zajmowało i dlaczego jest „dawne”, opowieść nie mówi.
 }}
 
-{{model pewnosc=55 pytanie="Czy G Corp. upadło tak jak L Corp.?"
-O obu firmach mówi się „dawne”. Po L Corp. zostały, jak wiadomo, „tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). G Corp. też należy chyba do przeszłości, skoro jego byli pracownicy błąkają się po [[zaulki|Zaułkach]]. „Dawne” może jednak znaczyć tylko tyle, że firma się zmieniła albo że mowa o dawnych czasach. Nikt nie powiedział, co się z nią stało.
+{{model pewnosc=95 pytanie="Czy G Corp. upadło tak jak L Corp.?"
+O obu firmach mówiło się „dawne”. W filii weterani z G Corp. noszą miano „Upadłe G Corp.”. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
 }}
 
 ## Augmentacja biomimetyczna
@@ -59,6 +74,16 @@ Przy autobusie tłoczą się żołnierze z robaczymi głowami.
 W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: „Wściekły weteran” i „Zdziwiony weteran”. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
-Mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor, który w G Corp. był. Narracja nazywa ich „żołnierzami”, a ich przydomki „weteranami”. Wychodzi na to, że pracownicy G Corp. walczyli, a ci z Zaułków przeżyli jakąś wojnę. Nikt nie mówi tego wprost.
+{{model pewnosc=90 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
+Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z „Upadłe G Corp.”, a jeden z nich salutował kiedyś plakatowi z Gregorem. Wyrzucają Gregorowi, że on żył „bez skutków ubocznych zabiegu”, a oni nie ([[porzucone-robactwo|Porzucone robactwo]]). Byli więc żołnierzami G Corp. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+}}
+
+## Upadłe G Corp.
+
+{{opracowanie
+W filii L Corp. Grzesznicy spotykają dwóch weteranów, „Podły weteran” i „Pyskaty weteran”. Opowieść podpisuje ich jako ludzi z „Upadłe G Corp.”. Po raz pierwszy wprost pada, że G Corp. upadło. Pyskaty weteran mówi: „Nas porzucili, ledwie przegraliśmy wojnę”. Podły salutował kiedyś plakatowi z [[gregor|Gregorem]] i teraz nazywa go zdrajcą. Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. prowadziło więc wojnę, a jego twarzą na plakatach był Gregor. Wojnę przegrało, a potem porzuciło żołnierzy.
+}}
+
+{{opracowanie
+Po walce [[outis|Outis]] mówi, że weterani „Całe życie byli żołnierzami”, a Gregor, że „z upadłego Skrzydła” to „piętno nie do zmycia”. G Corp. było więc [[skrzydla|Skrzydłem]], tak jak L Corp. [[yuri|Yuri]] przyznaje: „W G Corp. i w L Corp. sytuacja była pewnie podobna” ([[porzucone-robactwo|Porzucone robactwo]]). „Większość zwłok była częściowo dziwacznie odmieniona”: przez jelita wyrastają im skrzydła, a czułki są „dziwacznie poskręcane”. Yuri i Ishmael od razu kojarzą je z „tych z robaczymi głowami” ([[porzucone-robactwo|Porzucone robactwo]]).
 }}

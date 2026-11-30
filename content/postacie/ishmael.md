@@ -105,6 +105,10 @@ Na widok żołnierzy z owadzimi głowami pyta, czy to nie „ten sam zabieg wzma
 Przed ruinami [[filie-l-corp|filii L Corp.]] przyznaje: „Ja też widzę to na własne oczy pierwszy raz… A przecież od »tamtego« nie mogło minąć wiele czasu”. Gdy Vergilius oznajmia, że zostaje w autobusie, bo przy nim zejście byłoby „wycieczką krajoznawczą”, nie daje się zbyć: „Kiedy ktoś tak mówi, zwykle ma coś jeszcze w zanadrzu…” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+W filii tłumaczy, skąd trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Zna hasła, które krążą „Wśród Fikserów i Syndykatów”: „Lobotomy Dream” i „Enkephalin Rush”. Zauważa też: „Yi Sang, coś się ostatnio rozgadałeś, nie?” ([[smrod-z-podziemi|Smród z podziemi]]). O weteranach G Corp. mówi: „Nawet w jakiejś firmie ochroniarskiej mieliby lepiej niż tak…” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
 ## Relacje
 
 {{opracowanie

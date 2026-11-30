@@ -77,6 +77,10 @@ Gdy Gregor żartuje, że Heathcliff „złapie od niego robaczycę”, Sinclair 
 U celu, gdy Charon chwali się, że „jednak znała drogę”, a Yuri się oburza, Sinclair widzi dobrą stronę: „Ale dobrze, że Charon już odróżnia południowy wschód od północnego” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{opracowanie
+Jako pierwszy skarży się na smród filii: „Ugh… Ten zapach… okropny…” ([[smrod-z-podziemi|Smród z podziemi]]). Gdy [[heathcliff|Heathcliff]] mówi, że weterani i tak wbiliby im nóż w plecy, Sinclair jest zaskoczony: „T-tak to miało wyglądać?” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
 ## Relacje
 
 {{opracowanie
