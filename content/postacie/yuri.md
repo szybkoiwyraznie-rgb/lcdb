@@ -43,7 +43,7 @@ Faust mówi: „To nasz pierwszy loch, więc uznałam, że przyda się przewodni
 }}
 
 {{opracowanie
-[[dante|Dante]] zauważa, że Yuri patrzyła „spokojnie, jak autobus pożera trupy, jakby znała ten widok”, i wnioskuje, że „musiała sporo przejść”. Widok paszczy jej nie rusza. Rusza ją dopiero mapa: „To ja mam mapę… Skąd państwo wiedzą, którędy jechać?”. Widzi, że autobus jedzie „w dziwnych kierunkach”, a nie „na południowy wschód”. Charon nazywa ją „Różową”, a jej mapę „dziwnym papierem”, i jedzie dalej według przeczucia. Yuri się nie poddaje: „Ale przecież kierunek jest zły…”. Na jej słowa, że „po prostu ktoś tu nie umie czytać mapy i myli kierunki”, Ishmael odpowiada: „Wyjęła mi pani to z ust”. Obie „jednocześnie łapią się za czoło, jakby się wcześniej umówiły” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
+[[dante|Dante]] zauważa, że Yuri patrzyła „spokojnie, jak autobus pożera trupy, jakby znała ten widok”, i wnioskuje, że „musiała sporo przejść”. Widok paszczy jej nie rusza. Rusza ją dopiero mapa: „To ja mam mapę… Skąd państwo wiedzą, którędy jechać?”. Widzi, że autobus jedzie „w dziwnych kierunkach”, a nie „na południowy wschód”. Charon nazywa ją Różową, a jej mapę „dziwnym papierem”, i jedzie dalej według przeczucia. Yuri się nie poddaje: „Ale przecież kierunek jest zły…”. Na jej słowa, że „po prostu ktoś tu nie umie czytać mapy i myli kierunki”, Ishmael odpowiada: „Wyjęła mi pani to z ust”. Obie „jednocześnie łapią się za czoło, jakby się wcześniej umówiły” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
 {{opracowanie
@@ -73,7 +73,7 @@ W filii ogląda zwłoki „z posępną miną” i z ulgą stwierdza: „To nie s
 }}
 
 {{opracowanie
-**[[charon|Charon]].** Dla Charon jest „Różową”, która „ciągle trajkocze”. Yuri ma mapę, Charon „przeczucie”. Kończy się lekcją czytania mapy, którą Yuri prowadzi razem z Sinclairem.
+**[[charon|Charon]].** Dla Charon jest Różową, która „ciągle trajkocze”. Yuri ma mapę, Charon „przeczucie”. Kończy się lekcją czytania mapy, którą Yuri prowadzi razem z Sinclairem.
 }}
 
 {{opracowanie

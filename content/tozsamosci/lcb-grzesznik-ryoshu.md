@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: ryoshu
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-29-039-lcb-grzesznik-ryoshu-tozsamosc.md
-streszczenie: Ryōshū jako Grzesznica Limbus Company — ciosy „Malowanie”, „Pryskanie” i „Pociągnięcie Pędzla”, słowa artystki, która rusza do walki z hasłem „Pokażę, czym jest sztuka”, a od Kierownika chce tylko zapalniczki.
+streszczenie: Ryōshū jako Grzesznica Limbus Company — ciosy Malowanie, Pryskanie i Pociągnięcie Pędzla, słowa artystki, która rusza do walki z hasłem „Pokażę, czym jest sztuka”, a od Kierownika chce tylko zapalniczki.
 pojecia: [tozsamosci, zegarowa-glowa]
 konteksty: [obraz-piekla]
 utworzono: 2026-11-29
@@ -20,11 +20,11 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[ryoshu|Ryōshū]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]] i [[don-quixote|Don Quixote]]: „LCB Grzesznik” ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]). Wszystkie jej ciosy tną, a każdy nazywa się jak ruch malarza: „Malowanie”, „Pryskanie”, czyli farba rozbryzgana po płótnie, i „Pociągnięcie Pędzla”. Zasłona to „Unik”, jak u Faust i Don Quixote. Zdolność, która działa sama, nazywa się „Sztuka bez Refleksji”, a druga, którą wspiera innych, „Najście”. Wśród słów, które ją opisują, jest „Oddech”. Walka jest dla niej malowaniem, a przeciwnik płótnem. Akta mówiły to samo innymi słowami: bezmyślne rozbijanie głów uważa za „cofające sztukę w rozwoju” ([[ryoshu|Ryōshū]]).
+Pierwsza [[tozsamosci|Tożsamość]] [[ryoshu|Ryōshū]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]] i [[don-quixote|Don Quixote]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]). Wszystkie jej ciosy tną, a każdy nazywa się jak ruch malarza: Malowanie, Pryskanie, czyli farba rozbryzgana po płótnie, i Pociągnięcie Pędzla. Zasłona to Unik, jak u Faust i Don Quixote. Zdolność, która działa sama, nazywa się Sztuka bez Refleksji, a druga, którą wspiera innych, Najście. Wśród słów, które ją opisują, jest „Oddech”. Walka jest dla niej malowaniem, a przeciwnik płótnem. Akta mówiły to samo innymi słowami: bezmyślne rozbijanie głów uważa za „cofające sztukę w rozwoju” ([[ryoshu|Ryōshū]]).
 }}
 
-{{model pewnosc=60 pytanie="Czy „Sztuka bez Refleksji” to credo Ryōshū?"
-Akta zalecały szanować „credo” każdego Grzesznika i przyznawały, że przy Ryōshū „trudno będzie choćby udawać zrozumienie”. Nazwa „Sztuka bez Refleksji” brzmi jak takie credo: sztuka, której nie powstrzymuje namysł ani litość. Pasuje do tego, jak w autobusie z „wyraźnym zadowoleniem” patrzy na przeżuwanych ludzi ([[to-byl-moj-wybor|To był mój wybór]]). To jednak tylko nazwa. Ryōshū nigdy nie powiedziała, w co wierzy.
+{{model pewnosc=60 pytanie="Czy Sztuka bez Refleksji to credo Ryōshū?"
+Akta zalecały szanować „credo” każdego Grzesznika i przyznawały, że przy Ryōshū „trudno będzie choćby udawać zrozumienie”. Nazwa Sztuka bez Refleksji brzmi jak takie credo: sztuka, której nie powstrzymuje namysł ani litość. Pasuje do tego, jak w autobusie z „wyraźnym zadowoleniem” patrzy na przeżuwanych ludzi ([[to-byl-moj-wybor|To był mój wybór]]). To jednak tylko nazwa. Ryōshū nigdy nie powiedziała, w co wierzy.
 }}
 
 ## Słowa

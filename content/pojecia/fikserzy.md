@@ -29,13 +29,13 @@ Yuri lekko kiwa głową, a w powietrzu zawisa ciężkie westchnienie Ishmael.
 }}
 
 {{opracowanie
-W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Don Quixote: [[yuri|Yuri]], podpisana jako „Fikser 8. stopnia”. Fikserzy mają więc stopnie. Don Quixote powtarza swój obraz: od Fikserów „bije woń szlachetnych bohaterów”. [[ishmael|Ishmael]] mu zaprzecza: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Yuri nie broni ani jednego, ani drugiego obrazu. Mówi tylko, że „na razie” pracuje „na kontrakcie” i liczy na jego przedłużenie ([[pierwszy-loch|Pierwszy loch]]). Jej przykład bliższy jest słowom Ishmael niż marzeniom Don Quixote.
+W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Don Quixote: [[yuri|Yuri]], podpisana jako Fikser 8. stopnia. Fikserzy mają więc stopnie. Don Quixote powtarza swój obraz: od Fikserów „bije woń szlachetnych bohaterów”. [[ishmael|Ishmael]] mu zaprzecza: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Yuri nie broni ani jednego, ani drugiego obrazu. Mówi tylko, że „na razie” pracuje „na kontrakcie” i liczy na jego przedłużenie ([[pierwszy-loch|Pierwszy loch]]). Jej przykład bliższy jest słowom Ishmael niż marzeniom Don Quixote.
 }}
 
 ## Biuro Yuri
 
 {{opracowanie
-Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]] i [[hopkins|Hopkins]]. [[faust|Faust]] mówi, że są „z tego samego biura co pani Yuri”. Fikserzy mają więc nie tylko stopnie, ale i biura, które ich zatrudniają. Aya i Hopkins to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. [[vergilius|Vergilius]] „specjalnie załatwił” ich jako przewodników. Biuro Fikserów można więc wynająć do prowadzenia wypraw. Hopkins wita Vergiliusa z zachwytem jako „Szkarłatne Spojrzenie”, o którym wiele słyszał ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Wśród Fikserów sława ma znaczenie, a Vergilius jest dla nich kimś znanym.
+Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]] i [[hopkins|Hopkins]]. [[faust|Faust]] mówi, że są „z tego samego biura co pani Yuri”. Fikserzy mają więc nie tylko stopnie, ale i biura, które ich zatrudniają. Aya i Hopkins to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. [[vergilius|Vergilius]] „specjalnie załatwił” ich jako przewodników. Biuro Fikserów można więc wynająć do prowadzenia wypraw. Hopkins wita Vergiliusa z zachwytem jako Szkarłatne Spojrzenie, o którym wiele słyszał ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Wśród Fikserów sława ma znaczenie, a Vergilius jest dla nich kimś znanym.
 }}
 
 ## Popychadła z samego dołu

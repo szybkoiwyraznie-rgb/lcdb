@@ -40,7 +40,7 @@ Na pytanie Dantego, „co to w ogóle za autobus”, Faust odpowiada, że to „
 ## Mefi
 
 {{opracowanie
-Autobus ma imię. [[charon|Charon]], kierowczyni, mówi o nim „Mefi”, a [[faust|Faust]] wyjaśnia, że Mephistopheles to „imię tego autobusu i zarazem napędzającego go silnika”, a także jej „opus magnum”. [[vergilius|Vergilius]] mówi o nim: „Trudno o stosowniejszą łódź na przeprawę przez Piekło” ([[zakres-obowiazkow|Zakres obowiązków]]). Akta Grzeszników potwierdzają, że to Faust „opracowała silnik Mephistophelesa, autobusu [[limbus-company|Limbus Company]]”. Według akt drobne naprawy autobusu można powierzać [[outis|Outis]].
+Autobus ma imię. [[charon|Charon]], kierowczyni, mówi o nim Mefi, a [[faust|Faust]] wyjaśnia, że Mephistopheles to „imię tego autobusu i zarazem napędzającego go silnika”, a także jej „opus magnum”. [[vergilius|Vergilius]] mówi o nim: „Trudno o stosowniejszą łódź na przeprawę przez Piekło” ([[zakres-obowiazkow|Zakres obowiązków]]). Akta Grzeszników potwierdzają, że to Faust „opracowała silnik Mephistophelesa, autobusu [[limbus-company|Limbus Company]]”. Według akt drobne naprawy autobusu można powierzać [[outis|Outis]].
 }}
 
 {{opracowanie

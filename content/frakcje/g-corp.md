@@ -42,7 +42,7 @@ Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią jako o dawnym G C
 }}
 
 {{model pewnosc=95 pytanie="Czy G Corp. upadło tak jak L Corp.?"
-O obu firmach mówiło się „dawne”. W filii weterani z G Corp. noszą miano „Upadłe G Corp.”. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
+O obu firmach mówiło się „dawne”. W filii weterani z G Corp. występują jako Upadłe G Corp. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
 }}
 
 ## Augmentacja biomimetyczna
@@ -71,17 +71,17 @@ Przy autobusie tłoczą się żołnierze z robaczymi głowami.
 }}
 
 {{opracowanie
-W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: „Wściekły weteran” i „Zdziwiony weteran”. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
+W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: Wściekły weteran i Zdziwiony weteran. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 {{model pewnosc=90 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
-Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z „Upadłe G Corp.”, a jeden z nich salutował kiedyś plakatowi z Gregorem. Wyrzucają Gregorowi, że on żył „bez skutków ubocznych zabiegu”, a oni nie ([[porzucone-robactwo|Porzucone robactwo]]). Byli więc żołnierzami G Corp. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem. Wyrzucają Gregorowi, że on żył „bez skutków ubocznych zabiegu”, a oni nie ([[porzucone-robactwo|Porzucone robactwo]]). Byli więc żołnierzami G Corp. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
 }}
 
 ## Upadłe G Corp.
 
 {{opracowanie
-W filii L Corp. Grzesznicy spotykają dwóch weteranów, podpisanych jako „Podły weteran” i „Pyskaty weteran”, a przy obu stoi dopisek „Upadłe G Corp.”. Po raz pierwszy wprost pada, że G Corp. upadło. Pyskaty weteran mówi: „Nas porzucili, ledwie przegraliśmy wojnę”. Podły salutował kiedyś plakatowi z [[gregor|Gregorem]] i teraz nazywa go zdrajcą. Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. prowadziło więc wojnę, a jego twarzą na plakatach był Gregor. Wojnę przegrało, a potem porzuciło żołnierzy.
+W filii L Corp. Grzesznicy spotykają dwóch weteranów, podpisanych jako Podły weteran i Pyskaty weteran, a przy obu stoi dopisek Upadłe G Corp. Po raz pierwszy wprost pada, że G Corp. upadło. Pyskaty weteran mówi: „Nas porzucili, ledwie przegraliśmy wojnę”. Podły salutował kiedyś plakatowi z [[gregor|Gregorem]] i teraz nazywa go zdrajcą. Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. prowadziło więc wojnę, a jego twarzą na plakatach był Gregor. Wojnę przegrało, a potem porzuciło żołnierzy.
 }}
 
 {{opracowanie

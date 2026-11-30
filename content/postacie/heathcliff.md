@@ -74,7 +74,7 @@ Jazgot nad mapą nie daje mu spać („Przez ten ich jazgot nie mogę spać”).
 }}
 
 {{opracowanie
-Na widok żołnierzy z owadzimi głowami nie kryje wstrętu: „Ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb?” ([[cudze-wspomnienia|Cudze wspomnienia]]). W objaśnieniach towarzyszących temu starciu pojawia się nazwa jego [[ego|E.G.O]]: „Worek na Zwłoki”. To pierwsze E.G.O któregoś z Grzeszników, które opowieść nazywa.
+Na widok żołnierzy z owadzimi głowami nie kryje wstrętu: „Ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb?” ([[cudze-wspomnienia|Cudze wspomnienia]]). W objaśnieniach towarzyszących temu starciu pojawia się nazwa jego [[ego|E.G.O]]: Worek na Zwłoki. To pierwsze E.G.O któregoś z Grzeszników, które opowieść nazywa.
 }}
 
 {{opracowanie

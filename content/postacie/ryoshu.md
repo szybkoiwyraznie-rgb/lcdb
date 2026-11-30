@@ -66,15 +66,15 @@ Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic 
 }}
 
 {{opracowanie
-W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z „Przebudzeniem” ([[etap-przewodnicy|Przewodnicy]]).
+W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z Przebudzeniem ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: „Malowanie”, „Pryskanie”, „Pociągnięcie Pędzla”. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Malowanie, Pryskanie, Pociągnięcie Pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
 }}
 
 {{opracowanie
-W filii odzywa się jednym zdaniem. Hasła „Lobotomy Dream” i „Enkephalin Rush” skraca po swojemu: „L.D., E.R.… Zgrabne skróty…”. Ishmael zauważa: „siedziała cicho, a jak już się odezwała…” ([[smrod-z-podziemi|Smród z podziemi]]).
+W filii odzywa się jednym zdaniem. Hasła Lobotomy Dream i Enkephalin Rush skraca po swojemu: „L.D., E.R.… Zgrabne skróty…”. Ishmael zauważa: „siedziała cicho, a jak już się odezwała…” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}
 
 ## Relacje

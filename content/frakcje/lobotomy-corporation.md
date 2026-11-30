@@ -53,5 +53,5 @@ Przed ruinami filii [[ishmael|Ishmael]] mówi, że widzi je „na własne oczy p
 ## Lobotomy Dream
 
 {{opracowanie
-Ruiny L Corp. stały się według [[ishmael|Ishmael]] „prawdziwą żyłą złota”. Wśród Fikserów i Syndykatów krążą hasła „Lobotomy Dream” i „Enkephalin Rush” ([[enkefalina|Enkefalina]]). [[yuri|Yuri]] na widok trupów w filii mówi z ulgą: „To nie są nasi… to znaczy pracownicy Lobotomy Corporation” ([[smrod-z-podziemi|Smród z podziemi]]). Wciąż czuje się z ludźmi L Corp. związana. Biuro Fikserów przyjęło ją, „pióro upadłego Skrzydła”, bo miała znać filie. Jednak stworzeń w filii nie poznaje, a Yi Sang przypuszcza, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+Ruiny L Corp. stały się według [[ishmael|Ishmael]] „prawdziwą żyłą złota”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush ([[enkefalina|Enkefalina]]). [[yuri|Yuri]] na widok trupów w filii mówi z ulgą: „To nie są nasi… to znaczy pracownicy Lobotomy Corporation” ([[smrod-z-podziemi|Smród z podziemi]]). Wciąż czuje się z ludźmi L Corp. związana. Biuro Fikserów przyjęło ją, „pióro upadłego Skrzydła”, bo miała znać filie. Jednak stworzeń w filii nie poznaje, a Yi Sang przypuszcza, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}

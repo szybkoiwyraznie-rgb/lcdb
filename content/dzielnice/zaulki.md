@@ -34,11 +34,11 @@ Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wys
 }}
 
 {{opracowanie
-W Etapie 1-6 na drodze autobusu staje „Wygłodniały zbir” z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że [[vergilius|Vergilius]] widzi w nim deser: „…Zdaje się, że pora na deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok chuliganów zestawienie wymienia „Obdartego Rozbitego Żołnierza”, w Zaułkach znajdzie się więc miejsce i dla żołnierza z rozbitego oddziału ([[szczury|Szczury]]).
+W Etapie 1-6 na drodze autobusu staje Wygłodniały zbir z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że [[vergilius|Vergilius]] widzi w nim deser: „…Zdaje się, że pora na deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok chuliganów zestawienie wymienia Obdartego Rozbitego Żołnierza, w Zaułkach znajdzie się więc miejsce i dla żołnierza z rozbitego oddziału ([[szczury|Szczury]]).
 }}
 
 {{opracowanie
-W Etapie 1-7 przychodzi „Herszt zbirów” z Zaułków Dystryktu 4. Wie, co się stało z jego kumplami („Wpakowaliście moich kumpli do autobusu, chore gnoje!”), i obiecuje zemstę. Napadu na autobus nie uważa za nic złego („Chcieliśmy tylko autobus”). Oburza go dopiero to, co autobus zrobił z jego ludźmi ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+W Etapie 1-7 przychodzi Herszt zbirów z Zaułków Dystryktu 4. Wie, co się stało z jego kumplami („Wpakowaliście moich kumpli do autobusu, chore gnoje!”), i obiecuje zemstę. Napadu na autobus nie uważa za nic złego („Chcieliśmy tylko autobus”). Oburza go dopiero to, co autobus zrobił z jego ludźmi ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 }}
 
 {{opracowanie

@@ -58,7 +58,7 @@ W Etapie 1-5 gałąź dostaje nazwę i miejsce. W „najgłębszej części” [
 }}
 
 {{model pewnosc=85 pytanie="Czy gałąź, którą przewodnik kazał zdobyć Dantemu, to Złote Gałęzie z filii L Corp.?"
-Słowa otwierające Canto I mówią: „Przewodnik kazał mi zdobyć gałąź”. W Etapie 1-5 przewodnik, Vergilius, wskazuje Dantemu do zebrania „Złote Gałęzie”. Zgadza się kto, co i po co: przewodnik, gałąź i cel podróży. Dante zapowiada też, że to „gałąź, która wyrosła w koszmarze”, a Faust mówi o esencji, która „niedawno zaczęła rozkwitać” w ruinach pełnych [[anomalie|Anomalii]]. Opowieść nie mówi jeszcze wprost, że chodzi o tę samą gałąź, a słowa otwierające mówią o jednej gałęzi, nie o wielu.
+Słowa otwierające Canto I mówią: „Przewodnik kazał mi zdobyć gałąź”. W Etapie 1-5 przewodnik, Vergilius, wskazuje Dantemu do zebrania Złote Gałęzie. Zgadza się kto, co i po co: przewodnik, gałąź i cel podróży. Dante zapowiada też, że to „gałąź, która wyrosła w koszmarze”, a Faust mówi o esencji, która „niedawno zaczęła rozkwitać” w ruinach pełnych [[anomalie|Anomalii]]. Opowieść nie mówi jeszcze wprost, że chodzi o tę samą gałąź, a słowa otwierające mówią o jednej gałęzi, nie o wielu.
 }}
 
 ## Konkurenci

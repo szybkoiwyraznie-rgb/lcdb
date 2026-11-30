@@ -32,7 +32,7 @@ Poniżej zestawiono z powieścią tylko to, co już pojawiło się w opowieści:
 }}
 
 {{opracowanie
-Na prezentacji w autobusie [[rodion|Rodion]] przechodzi z Dantem na ty i prosi, by mówił do niej „Rodia” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+Na prezentacji w autobusie [[rodion|Rodion]] przechodzi z Dantem na ty i prosi, by mówił do niej Rodia ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
 }}
 
 {{model

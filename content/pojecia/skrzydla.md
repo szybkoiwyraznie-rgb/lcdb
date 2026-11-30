@@ -28,7 +28,7 @@ interpretacje:
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] nazywa [[lobotomy-corporation|L Corp.]] „Upadłym Skrzydłem”, a [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło” ([[pierwszy-loch|Pierwszy loch]]). Obie mówią o tym słowie jak o czymś oczywistym, czego nie trzeba nikomu tłumaczyć. Wcześniej pojawiło się ono tylko w aktach [[yi-sang|Yi Sanga]]: „Były najmłodszy główny badacz w Skrzydle”. Akta nie mówią, w którym.
+[[ishmael|Ishmael]] nazywa [[lobotomy-corporation|L Corp.]] Upadłym Skrzydłem, a [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło” ([[pierwszy-loch|Pierwszy loch]]). Obie mówią o tym słowie jak o czymś oczywistym, czego nie trzeba nikomu tłumaczyć. Wcześniej pojawiło się ono tylko w aktach [[yi-sang|Yi Sanga]]: „Były najmłodszy główny badacz w Skrzydle”. Akta nie mówią, w którym.
 }}
 
 {{model pewnosc=90 pytanie="Czy „Skrzydło” to miano wielkiej korporacji, takiej jak L Corp.?"

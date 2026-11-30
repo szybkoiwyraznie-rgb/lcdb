@@ -86,7 +86,7 @@ Etap zaczyna się od tego, co [[dante|Dante]] zdążył zauważyć u nowej pasa�
 {{opracowanie
 ### Mapa i przeczucie
 
-Yuri ma mapę, a mimo to autobus jedzie, jak chce. Na pytanie, skąd pasażerowie wiedzą, „którędy jechać”, nikt nie odpowiada, a autobus „jak gdyby nigdy nic przyspiesza”. [[charon|Charon]] w końcu wyjaśnia: „Przeczucie. Przeczucie Charon”. Yuri nazywa „Różową”, a mapę „dziwnym papierem”, którym Yuri ją „zasłania”. Yuri pokazuje, że trzeba jechać „na południowy wschód”. Charon zerka na mapę „na chwilę” i odpowiada zdaniem, które daje tytuł scenie: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży”. W Etapie 1-1 Charon wiedziała o celu tylko tyle, ile powiedział jej „Werg” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Kierunku nie bierze więc z żadnej mapy.
+Yuri ma mapę, a mimo to autobus jedzie, jak chce. Na pytanie, skąd pasażerowie wiedzą, „którędy jechać”, nikt nie odpowiada, a autobus „jak gdyby nigdy nic przyspiesza”. [[charon|Charon]] w końcu wyjaśnia: „Przeczucie. Przeczucie Charon”. Yuri nazywa Różową, a mapę „dziwnym papierem”, którym Yuri ją „zasłania”. Yuri pokazuje, że trzeba jechać „na południowy wschód”. Charon zerka na mapę „na chwilę” i odpowiada zdaniem, które daje tytuł scenie: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży”. W Etapie 1-1 Charon wiedziała o celu tylko tyle, ile powiedział jej Werg ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Kierunku nie bierze więc z żadnej mapy.
 }}
 
 {{opracowanie
@@ -98,5 +98,5 @@ Yuri ma mapę, a mimo to autobus jedzie, jak chce. Na pytanie, skąd pasażerowi
 {{opracowanie
 ### Deser
 
-Spór przerywa „przeszkoda”. Charon pyta tak jak w Etapie 1-1: „Brum-brum?”. Tym razem [[vergilius|Vergilius]] ją powstrzymuje: „Nie, Charon. Zaczekaj”. Na drodze stoi „Wygłodniały zbir” z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który woła: „Hej! Fajny autobusik! Dajcie się przejechać!”. Vergilius widzi w nim coś innego: „pora na deser dla Mephistophelesa”. Ludzie z Zaułków napełnili już „brzuszek Mefiego” przed przyjęciem gościa ([[pierwszy-loch|Pierwszy loch]]). Teraz Vergilius mówi: „Trzeba go jeszcze dokarmić”. Przejechanie zbira nic by autobusowi nie dało, więc Vergilius każe wysiadać ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Etap kończy się przed walką.
+Spór przerywa „przeszkoda”. Charon pyta tak jak w Etapie 1-1: „Brum-brum?”. Tym razem [[vergilius|Vergilius]] ją powstrzymuje: „Nie, Charon. Zaczekaj”. Na drodze stoi Wygłodniały zbir z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który woła: „Hej! Fajny autobusik! Dajcie się przejechać!”. Vergilius widzi w nim coś innego: „pora na deser dla Mephistophelesa”. Ludzie z Zaułków napełnili już „brzuszek Mefiego” przed przyjęciem gościa ([[pierwszy-loch|Pierwszy loch]]). Teraz Vergilius mówi: „Trzeba go jeszcze dokarmić”. Przejechanie zbira nic by autobusowi nie dało, więc Vergilius każe wysiadać ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Etap kończy się przed walką.
 }}

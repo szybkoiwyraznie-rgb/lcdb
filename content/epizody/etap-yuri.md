@@ -30,5 +30,5 @@ W Etapie 1-5 podróż dostaje cel. [[faust|Faust]] sprowadza przewodniczkę, bo 
 ## Przeciwnicy
 
 {{opracowanie
-Etap kończy się przed starciem. Zestawienie przeciwników dołączone do tego etapu wymienia znowu chuliganów z Zaułków ([[szczury|Szczury]]). Najpierw przychodzi trzech, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Potem ci sami trzej i czwarty, nowy: „Chuligan z Wielkim Łbem”. Sceny przed walką nie mówią, kto napada na autobus, który właśnie przyjął gościa i ma ruszać.
+Etap kończy się przed starciem. Zestawienie przeciwników dołączone do tego etapu wymienia znowu chuliganów z Zaułków ([[szczury|Szczury]]). Najpierw przychodzi trzech, po jednym Liczącym Liczby, Ostrym i Wygłodniałym. Potem ci sami trzej i czwarty, nowy: Chuligan z Wielkim Łbem. Sceny przed walką nie mówią, kto napada na autobus, który właśnie przyjął gościa i ma ruszać.
 }}

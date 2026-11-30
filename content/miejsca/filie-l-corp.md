@@ -44,7 +44,7 @@ Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] mówi:
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] nazywa L Corp. „Upadłym Skrzydłem” i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
+[[ishmael|Ishmael]] nazywa L Corp. Upadłym Skrzydłem i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
 }}
 
 ## Przed filią
@@ -60,5 +60,5 @@ W Etapie 1-10, „Tuż przed wejściem do filii L Corp.”, [[vergilius|Vergiliu
 ## Filia D-02
 
 {{opracowanie
-Pierwsza filia, do której Grzesznicy schodzą, to „Filia D-02” w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]).
+Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]).
 }}

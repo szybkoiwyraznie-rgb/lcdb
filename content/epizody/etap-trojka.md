@@ -34,5 +34,5 @@ Po walce [[faust|Faust]] odpowiada na myśl Dantego, zanim ten ją wypowie, „b
 ## Przeciwnicy
 
 {{opracowanie
-Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). W pierwszej są Ostry Chuligan, Wygłodniały Chuligan i Chuligan z Wielkim Łbem, po jednym. W drugiej są dwaj Chuligani z Wielkim Łbem i dwaj Rozbici Żołnierze: znany z poprzedniego etapu „Obdarty Rozbity Żołnierz” i nowy „Zakłopotany Rozbity Żołnierz”. Ten drugi ma jeden cios, „Pchnięcie”, którym kłuje. Głos ma tylko „Herszt zbirów”. Zestawienie nie mówi, który z nich nim jest.
+Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). W pierwszej są Ostry Chuligan, Wygłodniały Chuligan i Chuligan z Wielkim Łbem, po jednym. W drugiej są dwaj Chuligani z Wielkim Łbem i dwaj Rozbici Żołnierze: znany z poprzedniego etapu Obdarty Rozbity Żołnierz i nowy Zakłopotany Rozbity Żołnierz. Ten drugi ma jeden cios, Pchnięcie, którym kłuje. Głos ma tylko Herszt zbirów. Zestawienie nie mówi, który z nich nim jest.
 }}

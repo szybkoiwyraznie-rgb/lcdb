@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: faust
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-29-027-lcb-grzesznik-faust-tozsamosc.md
-streszczenie: Faust jako Grzesznica Limbus Company — ciosy „Cięcie w Dół” i „Wiercące Pchnięcie”, zdolności „Analiza” i „Obserwacja”, słowa geniusza, który zna wszystkie odpowiedzi.
+streszczenie: Faust jako Grzesznica Limbus Company — ciosy Cięcie w Dół i Wiercące Pchnięcie, zdolności Analiza i Obserwacja, słowa geniusza, który zna wszystkie odpowiedzi.
 watki: [gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu]
 pojecia: [tozsamosci]
 konteksty: [faust-goethego]
@@ -21,7 +21,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[faust|Faust]] nosi to samo imię co pierwsza Tożsamość [[yi-sang|Yi Sanga]]: „LCB Grzesznik” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]). Ciosy noszą nazwy „Cięcie w Dół”, „Cięcie w Górę” i „Wiercące Pchnięcie”. Choć dwa pierwsze nazywają się cięciami, oba to uderzenia obuchem. Trzeci to pchnięcie, które kłuje. Zasłona nazywa się „Unik”, więc Faust nie przyjmuje ciosu, tylko schodzi mu z drogi. Dwie zdolności, które działają same, nazywają się „Analiza” i „Obserwacja”. U Yi Sanga były to „Przekaz Informacji” i „Neutralizacja Informacji”. U Faust nazwy też brzmią jak z laboratorium, ale opisują badacza, który najpierw patrzy, a dopiero potem działa.
+Pierwsza [[tozsamosci|Tożsamość]] [[faust|Faust]] nosi to samo imię co pierwsza Tożsamość [[yi-sang|Yi Sanga]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]). Ciosy noszą nazwy Cięcie w Dół, Cięcie w Górę i Wiercące Pchnięcie. Choć dwa pierwsze nazywają się cięciami, oba to uderzenia obuchem. Trzeci to pchnięcie, które kłuje. Zasłona nazywa się Unik, więc Faust nie przyjmuje ciosu, tylko schodzi mu z drogi. Dwie zdolności, które działają same, nazywają się Analiza i Obserwacja. U Yi Sanga były to Przekaz Informacji i Neutralizacja Informacji. U Faust nazwy też brzmią jak z laboratorium, ale opisują badacza, który najpierw patrzy, a dopiero potem działa.
 }}
 
 ## Słowa

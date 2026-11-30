@@ -5,7 +5,7 @@ tytul: Smród z podziemi
 epizod: etap-filia-d-02
 numer_sceny: "1-11a"
 kolejnosc: 20
-streszczenie: "Grzesznicy schodzą do filii L Corp. w Dystrykcie 4. Faust przypomina, że kto tu zginie, nie wróci do życia, czego Fikserzy nie rozumieją. Między świeżymi zwłokami Rodion straszy Gregora martwym robakiem. Yuri z ulgą stwierdza, że zabici nie są pracownikami Lobotomy Corporation, a Ishmael opowiada o „Lobotomy Dream” i „Enkephalin Rush”. Yi Sang jest rozmowniejszy niż zwykle, a Outis zapomina się i komenderuje jak kapitan."
+streszczenie: "Grzesznicy schodzą do filii L Corp. w Dystrykcie 4. Faust przypomina, że kto tu zginie, nie wróci do życia, czego Fikserzy nie rozumieją. Między świeżymi zwłokami Rodion straszy Gregora martwym robakiem. Yuri z ulgą stwierdza, że zabici nie są pracownikami Lobotomy Corporation, a Ishmael opowiada o Lobotomy Dream i Enkephalin Rush. Yi Sang jest rozmowniejszy niż zwykle, a Outis zapomina się i komenderuje jak kapitan."
 zapis: rozgrywka/zapisy/2026-11-30-040-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [dante, faust, yi-sang, sinclair, hopkins, aya, outis, rodion, gregor, yuri, ishmael, ryoshu]
 dzielnice: [dystrykt-4]
@@ -125,10 +125,10 @@ Na widok zwłok [[gregor|Gregor]] mówi tylko: „…Pospieszmy się”. [[rodio
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] tłumaczy, skąd te trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła „Lobotomy Dream” i „Enkephalin Rush”. Chodzi o [[enkefalina|Enkefalinę]], którą da się wydobyć z ruin. [[ryoshu|Ryōshū]] skraca je po swojemu: „L.D., E.R.… Zgrabne skróty…”. Yi Sang pyta, czy „taka angielszczyzna nie zaciera pierwotnego sensu”.
+[[ishmael|Ishmael]] tłumaczy, skąd te trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush. Chodzi o [[enkefalina|Enkefalinę]], którą da się wydobyć z ruin. [[ryoshu|Ryōshū]] skraca je po swojemu: „L.D., E.R.… Zgrabne skróty…”. Yi Sang pyta, czy „taka angielszczyzna nie zaciera pierwotnego sensu”.
 }}
 
-{{model pewnosc=70 pytanie="Czy „Lobotomy Dream” i „Enkephalin Rush” naśladują amerykańską gorączkę złota?"
+{{model pewnosc=70 pytanie="Czy Lobotomy Dream i Enkephalin Rush naśladują amerykańską gorączkę złota?"
 Ishmael sama nazywa filię „prawdziwą żyłą złota”. „Rush” brzmi jak angielskie *gold rush*, a „Dream” jak *California Dream*, marzenie, które w czasach gorączki złota obiecywało szybkie bogactwo każdemu ([[enkefalina|Enkefalina]]). Yi Sang ma rację, że angielszczyzna coś zaciera. Pod chwytliwymi hasłami kryją się trupy w podziemiach.
 }}
 

@@ -101,7 +101,7 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 }}
 
 {{opracowanie
-[[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. „Wściekły weteran” pyta go, czemu ma „taką samą rękę jak my”, a „Zdziwiony weteran” poznaje go: „Zaraz… Znajoma gęba”. Gregor zbywa go: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+[[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Wściekły weteran pyta go, czemu ma „taką samą rękę jak my”, a Zdziwiony weteran poznaje go: „Zaraz… Znajoma gęba”. Gregor zbywa go: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 {{opracowanie
@@ -139,7 +139,7 @@ W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”
 }}
 
 {{opracowanie
-**[[rodion|Rodion]].** Nazywa go „Złotko” i „Greg”. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+**[[rodion|Rodion]].** Nazywa go Gregiem i złotkiem. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}
 
 {{opracowanie

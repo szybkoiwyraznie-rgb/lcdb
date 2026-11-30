@@ -38,7 +38,7 @@ Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich
 ## Peccatulum Obżarstwa
 
 {{opracowanie
-W filii Grzesznicy pierwszy raz walczą z istotami, które zestawienie nazywa „Peccatulum Obżarstwa”. Mają jedno ciało i tylko gryzą: zwykłym ugryzieniem, po angielsku „Bite”, potem „Gonicie i Gryzienie” i „Chciwe Żarcie” ([[etap-filia-d-02|Filia D-02]]). [[yuri|Yuri]] przyznaje: „Ja… nigdy czegoś takiego nie widziałam…”. [[hopkins|Hopkins]] nie zna nawet nazwy i mówi „Anomalie czy Anemie, czy jak im tam”. [[faust|Faust]] przypuszcza, że to istoty „wywodzące się z Anomalii… a może wręcz odrębny gatunek”, a [[yi-sang|Yi Sang]], że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+W filii Grzesznicy pierwszy raz walczą z istotami, które zestawienie nazywa Peccatulum Obżarstwa. Mają jedno ciało i tylko gryzą: zwykłym ugryzieniem, po angielsku Bite, potem Gonicie i Gryzienie i Chciwe Żarcie ([[etap-filia-d-02|Filia D-02]]). [[yuri|Yuri]] przyznaje: „Ja… nigdy czegoś takiego nie widziałam…”. [[hopkins|Hopkins]] nie zna nawet nazwy i mówi „Anomalie czy Anemie, czy jak im tam”. [[faust|Faust]] przypuszcza, że to istoty „wywodzące się z Anomalii… a może wręcz odrębny gatunek”, a [[yi-sang|Yi Sang]], że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
 {{model

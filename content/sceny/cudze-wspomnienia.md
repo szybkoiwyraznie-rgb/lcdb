@@ -165,7 +165,7 @@ Vergilius stwierdza, że „oni też zamierzają przeszkodzić nam w podróży�
 {{opracowanie
 ### Plakaty i czasopisma
 
-Przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Gregor wzdycha: „Nie przepadam za chodzeniem na czele”. „Wściekły weteran” od razu dostrzega jego rękę: „Czemu masz taką samą rękę jak my?”. „Zdziwiony weteran” przygląda mu się dłużej: „Zaraz… Znajoma gęba”. Gregor odpowiada wymijająco: „Pomieszkiwałem głównie na plakatach i w czasopismach”. Dante pyta wprost: „Gregor, znasz ich?”. Za Gregora odpowiada Ishmael: „To chyba nieważne, Kierowniku. Nie pora na wspominki”. Wściekły weteran przyznaje: „Ta ręka nie daje mi spokoju…”, ale i tak zagradza drogę: „dalej nie przejdziecie”. Dante uznaje, że „nie da się tego załatwić rozmową”.
+Przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Gregor wzdycha: „Nie przepadam za chodzeniem na czele”. Wściekły weteran od razu dostrzega jego rękę: „Czemu masz taką samą rękę jak my?”. Zdziwiony weteran przygląda mu się dłużej: „Zaraz… Znajoma gęba”. Gregor odpowiada wymijająco: „Pomieszkiwałem głównie na plakatach i w czasopismach”. Dante pyta wprost: „Gregor, znasz ich?”. Za Gregora odpowiada Ishmael: „To chyba nieważne, Kierowniku. Nie pora na wspominki”. Wściekły weteran przyznaje: „Ta ręka nie daje mi spokoju…”, ale i tak zagradza drogę: „dalej nie przejdziecie”. Dante uznaje, że „nie da się tego załatwić rozmową”.
 }}
 
 {{model pewnosc=70 pytanie="Czy żołnierze z owadzimi głowami to dawni pracownicy G Corp.?"

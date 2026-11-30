@@ -124,9 +124,9 @@ Dante po raz pierwszy wprost łączy utratę pamięci z kontraktem: „Odkąd po
 
 ### Szkarłatne Spojrzenie
 
-Odpowiedzią jest głos spoza kadru: „Przekaż Wężowi, fałszywa lwico”, a zaraz po nim pojawia się [[vergilius|mężczyzna o czerwonych oczach]] („Tego nurtu nie da się zatrzymać”). Lew krzyczy z bólu, a [[wilk|Wilk]] rozpoznaje „czerwień” i pyta, dlaczego. Przybysz wyjaśnia Panterze, że odciął towarzyszom „tylko rękę i nogę”, żeby on, „cały i zdrowy”, mógł ich pozbierać i uciekać. Rany mają posłużyć za „ordery”: dzięki nim „góra uzna”, że trójka zrobiła, co do niej należało. Alternatywą jest „wyzionąć ducha tutaj”. Pantera zna go z przydomka — „Szkarłatne Spojrzenie” — i odpowiada już tylko milczeniem.
+Odpowiedzią jest głos spoza kadru: „Przekaż Wężowi, fałszywa lwico”, a zaraz po nim pojawia się [[vergilius|mężczyzna o czerwonych oczach]] („Tego nurtu nie da się zatrzymać”). Lew krzyczy z bólu, a [[wilk|Wilk]] rozpoznaje „czerwień” i pyta, dlaczego. Przybysz wyjaśnia Panterze, że odciął towarzyszom „tylko rękę i nogę”, żeby on, „cały i zdrowy”, mógł ich pozbierać i uciekać. Rany mają posłużyć za „ordery”: dzięki nim „góra uzna”, że trójka zrobiła, co do niej należało. Alternatywą jest „wyzionąć ducha tutaj”. Pantera zna go z przydomka — Szkarłatne Spojrzenie — i odpowiada już tylko milczeniem.
 
-Te kilka kwestii poszerza obraz [[kto-poslal-zwierzeta|zleceniodawców]]. Nad trójką jest jakaś „góra”, która ocenia wykonanie zadania, a w zapisie pada imię „Wąż”, któremu Lew ma coś przekazać.
+Te kilka kwestii poszerza obraz [[kto-poslal-zwierzeta|zleceniodawców]]. Nad trójką jest jakaś „góra”, która ocenia wykonanie zadania, a w zapisie pada imię Węża, któremu Lew ma coś przekazać.
 
 ### Ból cofniętego czasu
 

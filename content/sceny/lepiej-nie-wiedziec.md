@@ -138,5 +138,5 @@ Lekcja trwa dalej. Yuri woła: „Nie, tam trzeba było skręcić w prawo!”, a
 {{opracowanie
 ### Głośne paliwo
 
-[[vergilius|Vergilius]] ucina: „Dość tych przepychanek. Z przodu znów wróg”. Tym razem to „Herszt zbirów” z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Herszt grozi: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[szczury|Szczury]]). Charon mówi o nich jednym słowem: „Werg, paliwo jest głośne”. Dla niej napastnicy są już tym, czym staną się za chwilę ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Vergilius obiecuje: „Zaraz będzie cicho”, i każe wysiadać.
+[[vergilius|Vergilius]] ucina: „Dość tych przepychanek. Z przodu znów wróg”. Tym razem to Herszt zbirów z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Herszt grozi: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[szczury|Szczury]]). Charon mówi o nich jednym słowem: „Werg, paliwo jest głośne”. Dla niej napastnicy są już tym, czym staną się za chwilę ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Vergilius obiecuje: „Zaraz będzie cicho”, i każe wysiadać.
 }}

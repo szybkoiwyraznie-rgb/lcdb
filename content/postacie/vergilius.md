@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Przewodnik wyprawy. Zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Imię podaje dopiero w autobusie: „Nazywam się Vergilius…”. Wcześniej opowieść nazywa go tylko po wyglądzie: mężczyzna o czerwonych oczach. [[pantera|Pantera]] i [[wilk|Wilk]] rozpoznają go od razu, a Pantera nazywa go „Szkarłatnym Spojrzeniem”.
+Przewodnik wyprawy. Zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Imię podaje dopiero w autobusie: „Nazywam się Vergilius…”. Wcześniej opowieść nazywa go tylko po wyglądzie: mężczyzna o czerwonych oczach. [[pantera|Pantera]] i [[wilk|Wilk]] rozpoznają go od razu, a Pantera nazywa go Szkarłatnym Spojrzeniem.
 }}
 
 {{opracowanie
@@ -38,7 +38,7 @@ Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O 
 ### Prolog
 
 {{opracowanie
-W [[ciemny-las|ciemnym lesie]] jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe [[pantera|Panterze]] zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”. Przydomek „Szkarłatne Spojrzenie” pada z ust Pantery, a Wilk na jego widok mówi tylko: „Czerwień…? Dlaczego?”. Obaj go znają i rozpoznają po kolorze, a Pantera nie podejmuje walki. Vergilius zna imię Dantego i mówi o sobie w liczbie mnogiej („Potrzebujemy tylko…”). Jego ostatnie słowa w lesie, „Odtąd będzie piekielnie bolało, Dante”, padają, gdy Dante traci przytomność z bólu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+W [[ciemny-las|ciemnym lesie]] jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe [[pantera|Panterze]] zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”. Przydomek Szkarłatne Spojrzenie pada z ust Pantery, a Wilk na jego widok mówi tylko: „Czerwień…? Dlaczego?”. Obaj go znają i rozpoznają po kolorze, a Pantera nie podejmuje walki. Vergilius zna imię Dantego i mówi o sobie w liczbie mnogiej („Potrzebujemy tylko…”). Jego ostatnie słowa w lesie, „Odtąd będzie piekielnie bolało, Dante”, padają, gdy Dante traci przytomność z bólu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 {{opracowanie
@@ -46,7 +46,7 @@ W autobusie od pierwszej chwili dowodzi. Każe [[charon|Charon]] ruszać, ucisza
 }}
 
 {{opracowanie
-To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. W dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]”. Faust ucina wyjaśnienia o cofaniu zegara, bo „na to wyjaśnienie nie pora”. Charon zwraca się do niego poufale: „Werg” ([[zakres-obowiazkow|Zakres obowiązków]]).
+To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. W dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]”. Faust ucina wyjaśnienia o cofaniu zegara, bo „na to wyjaśnienie nie pora”. Charon poufale nazywa go Wergiem ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 {{opracowanie
@@ -114,7 +114,7 @@ Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy ws
 }}
 
 {{opracowanie
-**[[charon|Charon]].** Jedyna, która mówi do niego poufale „Werg”. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać.
+**[[charon|Charon]].** Jedyna, która mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać.
 }}
 
 {{opracowanie
@@ -122,7 +122,7 @@ Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy ws
 }}
 
 {{opracowanie
-**[[hopkins|Hopkins]] i [[aya|Aya]].** Fikserzy, których „specjalnie załatwił” jako przewodników. Dantemu mówi potem w cztery oczy, że to „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich”. Hopkins zna go jako „Szkarłatne Spojrzenie”, wiele o nim słyszał i uważa poznanie go za „zaszczyt”. Vergilius zbywa go jednym „Mhm”.
+**[[hopkins|Hopkins]] i [[aya|Aya]].** Fikserzy, których „specjalnie załatwił” jako przewodników. Dantemu mówi potem w cztery oczy, że to „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich”. Hopkins zna go jako Szkarłatne Spojrzenie, wiele o nim słyszał i uważa poznanie go za „zaszczyt”. Vergilius zbywa go jednym „Mhm”.
 }}
 
 {{opracowanie
@@ -140,5 +140,5 @@ W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piek
 }}
 
 {{model
-Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale „Werg” i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
+Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale Werg i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
 }}

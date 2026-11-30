@@ -51,5 +51,5 @@ Wcześniej Faust mówiła o produkcie ubocznym silnika [[mephistopheles|Mephisto
 ## Pierwsza Tożsamość
 
 {{opracowanie
-„Pierwsza Tożsamość Yi Sanga” nosi imię „LCB Grzesznik”. To imię odnosi się do Yi Sanga jako Grzesznika, a nie do odbicia z lustrzanego świata. Opis nie mówi jednak nic więcej. Słowa tej Tożsamości i nazwy jej ciosów są zebrane na karcie [[yi-sang|Yi Sanga]].
+Pierwsza Tożsamość Yi Sanga nosi imię LCB Grzesznik. To imię odnosi się do Yi Sanga jako Grzesznika, a nie do odbicia z lustrzanego świata. Opis nie mówi jednak nic więcej. Słowa tej Tożsamości i nazwy jej ciosów są zebrane na karcie [[yi-sang|Yi Sanga]].
 }}

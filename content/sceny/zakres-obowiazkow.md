@@ -97,7 +97,7 @@ Gdy Dante się waha, Vergilius pyta Faust, co będzie, jeśli odmówi — „Odm
 
 ### Łódź na przeprawę
 
-Autobus nazywa się [[mephistopheles|Mephistopheles]] — „Mefi”. Według Faust to imię zarówno pojazdu, jak i napędzającego go silnika, a zarazem jej „opus magnum”. Vergilius mówi o nim: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. [[charon|Charon]] zwleka z odjazdem, bo „przed Mefim kręciły się dziwne typy” — Vergilius rozpoznaje w nich „stare znajome [[szczury|Szczury]], co się gnieżdżą w [[zaulki|Zaułkach]]” i uznaje je za dobrą okazję do ćwiczenia dowodzenia.
+Autobus nazywa się [[mephistopheles|Mephistopheles]] — Mefi. Według Faust to imię zarówno pojazdu, jak i napędzającego go silnika, a zarazem jej „opus magnum”. Vergilius mówi o nim: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. [[charon|Charon]] zwleka z odjazdem, bo „przed Mefim kręciły się dziwne typy” — Vergilius rozpoznaje w nich „stare znajome [[szczury|Szczury]], co się gnieżdżą w [[zaulki|Zaułkach]]” i uznaje je za dobrą okazję do ćwiczenia dowodzenia.
 
 ### Cena ożywienia
 

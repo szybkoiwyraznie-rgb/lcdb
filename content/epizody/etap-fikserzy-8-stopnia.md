@@ -28,11 +28,11 @@ W Etapie 1-10 [[vergilius|Vergilius]] bierze [[dante|Dantego]] na stronę, gdy w
 }}
 
 {{opracowanie
-W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|„LCB Grzesznik”]]. Jej ciosy nazywają się jak ruchy malarza.
+W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza.
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem dziewięciu, i niemal każdy z nowym przydomkiem. Na początku stają Rozgniewany, Zakłopotany, Brudnojęzyczny i Naostrzony. W trakcie walki dochodzą dwaj Podli, Umocniony, Zmroczony i Zacięty. Nowe ciosy to „Seria Pchnięć” i „Garda”, czyli zasłona. Trzech nowych ma zdolność nazwaną „Augmented Body”, czyli *ciało augmentowane*.
+Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem dziewięciu, i niemal każdy z nowym przydomkiem. Na początku stają Rozgniewany, Zakłopotany, Brudnojęzyczny i Naostrzony. W trakcie walki dochodzą dwaj Podli, Umocniony, Zmroczony i Zacięty. Nowe ciosy to Seria Pchnięć i Garda, czyli zasłona. Trzech nowych ma zdolność nazwaną Augmented Body, czyli *ciało augmentowane*.
 }}

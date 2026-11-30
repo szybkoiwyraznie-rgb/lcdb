@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 ## Opis
 
 {{opracowanie
-W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] [[dante|Dantego]] ratuje ktoś, kogo zapis nazywa tylko [[vergilius|mężczyzną o czerwonych oczach]]. Wiadomo o nim niewiele, ale każda wiadomość coś znaczy. Zabójcy znają go z przydomka „Szkarłatne Spojrzenie” i boją się go. Zna imię Dantego. Mówi o „nas”, którym potrzebny jest „czas, który da się cofnąć”.
+W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] [[dante|Dantego]] ratuje ktoś, kogo zapis nazywa tylko [[vergilius|mężczyzną o czerwonych oczach]]. Wiadomo o nim niewiele, ale każda wiadomość coś znaczy. Zabójcy znają go z przydomka Szkarłatne Spojrzenie i boją się go. Zna imię Dantego. Mówi o „nas”, którym potrzebny jest „czas, który da się cofnąć”.
 }}
 
 {{opracowanie
@@ -56,7 +56,7 @@ W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, kt
 ## Szkarłatne Spojrzenie
 
 {{opracowanie
-W lesie [[pantera|Pantera]] rozpoznała go po przydomku, „Szkarłatne Spojrzenie”, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius „specjalnie załatwił” Fikserów jako przewodników, więc ma też w ich świecie znajomości. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
+W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius „specjalnie załatwił” Fikserów jako przewodników, więc ma też w ich świecie znajomości. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
 }}
 
 ## Jedyny, z kim da się porozmawiać

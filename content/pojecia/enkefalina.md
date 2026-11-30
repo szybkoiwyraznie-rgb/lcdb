@@ -45,7 +45,7 @@ Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materi
 ## Żyła złota
 
 {{opracowanie
-W filii widać, ile Enkefalina jest warta w Mieście. [[ishmael|Ishmael]] mówi: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła „Lobotomy Dream” i „Enkephalin Rush” ([[smrod-z-podziemi|Smród z podziemi]]). Weterani z [[g-corp|G Corp.]] zakładają: „I tak przyszliście po Enkefalinę, nie?”, i proponują podział: „Piętro niżej zgarniecie ją bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Enkefalinę zbiera się więc w filiach, a o łup toczą się walki. Korytarze są pełne świeżych zwłok.
+W filii widać, ile Enkefalina jest warta w Mieście. [[ishmael|Ishmael]] mówi: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush ([[smrod-z-podziemi|Smród z podziemi]]). Weterani z [[g-corp|G Corp.]] zakładają: „I tak przyszliście po Enkefalinę, nie?”, i proponują podział: „Piętro niżej zgarniecie ją bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Enkefalinę zbiera się więc w filiach, a o łup toczą się walki. Korytarze są pełne świeżych zwłok.
 }}
 
 ## Nawiązania literackie i kulturowe
@@ -59,5 +59,5 @@ Gorączka złota (*gold rush*) to odkrycie złota, które ściąga tłumy poszuk
 }}
 
 {{model
-„Enkephalin Rush” i „Lobotomy Dream” brzmią jak *gold rush* i *California Dream* ([[smrod-z-podziemi|Smród z podziemi]]). Filie L Corp. są dla Miasta tym, czym Kalifornia dla poszukiwaczy złota: miejscem, gdzie „każdy byle kto” liczy na szybki zysk. Złotem jest tu Enkefalina.
+Enkephalin Rush i Lobotomy Dream brzmią jak *gold rush* i *California Dream* ([[smrod-z-podziemi|Smród z podziemi]]). Filie L Corp. są dla Miasta tym, czym Kalifornia dla poszukiwaczy złota: miejscem, gdzie „każdy byle kto” liczy na szybki zysk. Złotem jest tu Enkefalina.
 }}

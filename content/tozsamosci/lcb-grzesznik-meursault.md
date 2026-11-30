@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: meursault
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-30-042-grzesznik-lcb-meursault-tozsamosc.md
-streszczenie: Meursault jako Grzesznik Limbus Company. Ciosy „Un, Deux”, „Wbijająca Pięść” i „Przerzutnia”, a na każde polecenie odpowiedź „Zgodnie z przepisami”. Słowa człowieka, który żyje według regulaminu i pyta Kierownika, czy ma się uśmiechać.
+streszczenie: Meursault jako Grzesznik Limbus Company. Ciosy Wbijająca Pięść i Przerzutnia, a na każde polecenie odpowiedź „Zgodnie z przepisami”. Słowa człowieka, który żyje według regulaminu i pyta Kierownika, czy ma się uśmiechać.
 pojecia: [tozsamosci]
 konteksty: [obcy]
 utworzono: 2026-11-30
@@ -20,7 +20,7 @@ utworzono: 2026-11-30
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[meursault|Meursaulta]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]] i [[ryoshu|Ryōshū]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]). Tutaj słowa stoją w odwrotnej kolejności: „Grzesznik LCB”. Wszystkie ciosy Meursaulta to uderzenia, jak pięścią. Pierwszy to „Un, Deux”, po francusku *raz, dwa*, czyli liczenie przy ciosach. Dalej są „Wbijająca Pięść” i „Przerzutnia”. Zasłona nazywa się „Garda”, jak u boksera. Zdolność, która działa sama, nazywa się „Postanowienie”, a ta, którą wspiera innych, „Przykrycie Odwrotu”. Tak po wojskowemu nazywa się osłanianie wycofujących się towarzyszy. Wśród słów, które go opisują, jest „Wstrząs”.
+Pierwsza [[tozsamosci|Tożsamość]] [[meursault|Meursaulta]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]] i [[ryoshu|Ryōshū]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]). Tutaj słowa stoją w odwrotnej kolejności: Grzesznik LCB. Wszystkie ciosy Meursaulta to uderzenia, jak pięścią. Pierwszy nazywa się po francusku Un, Deux — *raz, dwa* — czyli tak, jak się liczy przy ciosach. Dalej są Wbijająca Pięść i Przerzutnia. Zasłona nazywa się Garda, jak u boksera. Zdolność, która działa sama, nazywa się Postanowienie, a ta, którą wspiera innych, Przykrycie Odwrotu. Tak po wojskowemu nazywa się osłanianie wycofujących się towarzyszy. Wśród słów, które go opisują, jest „Wstrząs”.
 }}
 
 ## Słowa

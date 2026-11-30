@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: yi-sang
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-28-024-lcb-grzesznik-yi-sang-tozsamosc.md
-streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy „Odbicie” i „Przerzutnia”, słowa o lustrze, guzach i zegarze Kierownika.
+streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy Odbicie i Przerzutnia, słowa o lustrze, guzach i zegarze Kierownika.
 watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
 pojecia: [tozsamosci, lustro, cofanie-zegara, skrzydla]
 konteksty: [lustro-yi-sanga]
@@ -21,11 +21,11 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] nosi imię „LCB Grzesznik”. Imię mówi o nim jako o Grzeszniku, a nie o odbiciu z [[lustro|lustrzanego świata]]. Tak jak przy innych Tożsamościach, zebrano przy niej nazwy jego ciosów i słowa, które wypowiada. Ciosy noszą nazwy „Odbicie”, „Pchnięcie z Odepchnięciem” i „Przerzutnia”. Pierwszy i trzeci to cięcia, drugi to pchnięcie, które kłuje. Zasłonę nazwano „Garda”. Dwie zdolności, które ma zawsze, nazywają się „Przekaz Informacji” i „Neutralizacja Informacji”. To nazwy jak z laboratorium, pasujące do Grzesznika, o którym akta piszą: „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]).
+Pierwsza [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] nosi imię LCB Grzesznik. Imię mówi o nim jako o Grzeszniku, a nie o odbiciu z [[lustro|lustrzanego świata]]. Tak jak przy innych Tożsamościach, zebrano przy niej nazwy jego ciosów i słowa, które wypowiada. Ciosy noszą nazwy Odbicie, Pchnięcie z Odepchnięciem i Przerzutnia. Pierwszy i trzeci to cięcia, drugi to pchnięcie, które kłuje. Zasłonę nazwano Gardą. Dwie zdolności, które ma zawsze, nazywają się Przekaz Informacji i Neutralizacja Informacji. To nazwy jak z laboratorium, pasujące do Grzesznika, o którym akta piszą: „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]).
 }}
 
 {{model
-„Odbicie” przywołuje lustro, o które Yi Sang pyta od pierwszego dnia: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. „Przerzutnia” to w poetyce przeniesienie zdania z jednego wersu do następnego. Taki cios pasuje do kogoś, kto mówi zdaniami brzmiącymi jak wiersz i nosi imię koreańskiego poety. Skrót „LCB” nie jest nigdzie wyjaśniony. Pierwsze dwie litery odpowiadają nazwie Limbus Company.
+Cios Odbicie przywołuje lustro, o które Yi Sang pyta od pierwszego dnia: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Cios Przerzutnia nosi nazwę figury z poetyki: przerzutnia to przeniesienie zdania z jednego wersu do następnego. Taki cios pasuje do kogoś, kto mówi zdaniami brzmiącymi jak wiersz i nosi imię koreańskiego poety. Skrót „LCB” nie jest nigdzie wyjaśniony. Pierwsze dwie litery odpowiadają nazwie Limbus Company.
 }}
 
 ## Słowa

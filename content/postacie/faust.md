@@ -61,7 +61,7 @@ W [[ciemny-las|ciemnym lesie]] Faust odczytuje Dantemu jego położenie. Swoje i
 }}
 
 {{opracowanie
-W autobusie rozstrzyga się, że jest jedną z dwanaściorga: przedstawia się jako ostatnia z szeregu („Zostałam ja, ostatnia. Faust”), a akta nazywają ją Grzesznicą nr 2 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Na pytanie, kim jest „Mefi”, odpowiada, że to imię autobusu i silnika, „a także opus magnum, w które Faust włożyła serce i duszę”. Wyjaśnia, że Grzesznicy ożywają, bo Dante „cofnął zegar”, i obiecuje mu, że będzie mógł „wyryć [[aspekt|Aspekt]]” ([[zakres-obowiazkow|Zakres obowiązków]]).
+W autobusie rozstrzyga się, że jest jedną z dwanaściorga: przedstawia się jako ostatnia z szeregu („Zostałam ja, ostatnia. Faust”), a akta nazywają ją Grzesznicą nr 2 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Na pytanie, kim jest Mefi, odpowiada, że to imię autobusu i silnika, „a także opus magnum, w które Faust włożyła serce i duszę”. Wyjaśnia, że Grzesznicy ożywają, bo Dante „cofnął zegar”, i obiecuje mu, że będzie mógł „wyryć [[aspekt|Aspekt]]” ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 {{opracowanie

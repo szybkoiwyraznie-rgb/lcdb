@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Przybyszka z [[mephistopheles|autobusu]], swobodna i hałaśliwa, która każe mówić do siebie „Rodia”. Na wszystko odpowiada żartem — nawet na własny niepokój: „Jeszcze się okaże, że ja to już nie będę ja? Ha, ha”. Pieniądze są dla niej miarą wszystkiego: liczy na „furę forsy” od Kierownika, martwi się o drogie ciuchy bardziej niż o rzeź obok, a „jak jest kasa, to każde wspomnienie robi się miłe”.
+Przybyszka z [[mephistopheles|autobusu]], swobodna i hałaśliwa, która każe mówić do siebie Rodia. Na wszystko odpowiada żartem — nawet na własny niepokój: „Jeszcze się okaże, że ja to już nie będę ja? Ha, ha”. Pieniądze są dla niej miarą wszystkiego: liczy na „furę forsy” od Kierownika, martwi się o drogie ciuchy bardziej niż o rzeź obok, a „jak jest kasa, to każde wspomnienie robi się miłe”.
 }}
 
 {{opracowanie
@@ -73,7 +73,7 @@ Gdy autobus się najada, narzeka: „Kiedy ja się ostatnio najadłam do syta…
 }}
 
 {{opracowanie
-Na ostrzeżenie Ishmael przed „Upadłym Skrzydłem” macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe” ([[skrzydla|Skrzydła]]; [[pierwszy-loch|Pierwszy loch]]).
+Na ostrzeżenie Ishmael przed Upadłym Skrzydłem macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe” ([[skrzydla|Skrzydła]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{opracowanie
@@ -117,5 +117,5 @@ Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiod
 }}
 
 {{model
-Rodion prosi Dantego, by mówił do niej „Rodia”, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem.
+Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem.
 }}

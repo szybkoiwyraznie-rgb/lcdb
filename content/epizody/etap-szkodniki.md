@@ -29,15 +29,15 @@ W Etapie 1-8 autobus staje w [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] prz
 }}
 
 {{opracowanie
-W objaśnieniach towarzyszących temu starciu pierwszy raz pojawia się nazwa [[ego|E.G.O]] Grzesznika. E.G.O [[heathcliff|Heathcliffa]] nazywa się „Worek na Zwłoki”.
+W objaśnieniach towarzyszących temu starciu pierwszy raz pojawia się nazwa [[ego|E.G.O]] Grzesznika. E.G.O [[heathcliff|Heathcliffa]] nazywa się Worek na Zwłoki.
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych chuliganów ([[szczury|Szczury]]). Jest wśród nich dwóch Chuliganów Liczących Liczby, jeden Ostry Chuligan, jeden Chuligan z Wielkim Łbem i jeden Wygłodniały Chuligan. Trzej pierwsi biją tak jak wcześniej: „Nieudolną Rąbanką”, „Skolconym Pchnięciem” i „Słabiutkim Uderzeniem”. Zmienił się tylko Chuligan z Wielkim Łbem. Od etapu [[etap-yuri|Yuri]] miał trzy ciosy, „Obuch”, „Ciężki Cios” i „Blok”, a tu ma jeden, nowy: „Ciężkie Uderzenie”, cios obuchem zadany z całej siły. Tym razem się nie zasłania.
+Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych chuliganów ([[szczury|Szczury]]). Jest wśród nich dwóch Chuliganów Liczących Liczby, jeden Ostry Chuligan, jeden Chuligan z Wielkim Łbem i jeden Wygłodniały Chuligan. Trzej pierwsi biją tak jak wcześniej: Nieudolną Rąbanką, Skolconym Pchnięciem i Słabiutkim Uderzeniem. Zmienił się tylko Chuligan z Wielkim Łbem. Od etapu [[etap-yuri|Yuri]] miał trzy ciosy, Obuch, Ciężki Cios i Blok, a tu ma jeden, nowy: Ciężkie Uderzenie, cios obuchem zadany z całej siły. Tym razem się nie zasłania.
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego w zestawieniu nie ma weteranów z owadzimi głowami?"
-W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako „Wściekły weteran” i „Zdziwiony weteran”. Zestawienie przeciwników nie wymienia jednak ani jednego weterana, tylko chuliganów, których Grzesznicy znają od początku podróży. Możliwe, że weterani wysłali do walki zbirów z Zaułków, a sami się przyglądali. Możliwe też, że zestawienie nazywa ich po prostu tak jak innych napastników. Opowieść tego nie rozstrzyga.
+W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły weteran i Zdziwiony weteran. Zestawienie przeciwników nie wymienia jednak ani jednego weterana, tylko chuliganów, których Grzesznicy znają od początku podróży. Możliwe, że weterani wysłali do walki zbirów z Zaułków, a sami się przyglądali. Możliwe też, że zestawienie nazywa ich po prostu tak jak innych napastników. Opowieść tego nie rozstrzyga.
 }}

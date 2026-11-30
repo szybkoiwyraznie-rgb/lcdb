@@ -117,7 +117,7 @@ Gregor zapala papierosa i wypuszcza dym dłużej niż kiedykolwiek.
 {{opracowanie
 ### Podział łupu
 
-Z ciemności odzywa się „Podły weteran”, a obok niego „Pyskaty weteran”. Obaj są z G Corp., które opowieść nazywa „Upadłe G Corp.”. To pierwszy raz, gdy opowieść mówi wprost, że G Corp. upadło. Weterani myśleli, że „w okolicy” są „tylko my”. Pyskaty dziwi się: „Ci przy wejściu ich nie załatwili?”. Przy wejściu do filii Grzeszników zatrzymywali [[rozbici-zolnierze|Rozbici Żołnierze]], więc to byli ich ludzie.
+Z ciemności odzywa się Podły weteran, a obok niego Pyskaty weteran. Obaj są z G Corp., które opowieść nazywa Upadłym G Corp. To pierwszy raz, gdy opowieść mówi wprost, że G Corp. upadło. Weterani myśleli, że „w okolicy” są „tylko my”. Pyskaty dziwi się: „Ci przy wejściu ich nie załatwili?”. Przy wejściu do filii Grzeszników zatrzymywali [[rozbici-zolnierze|Rozbici Żołnierze]], więc to byli ich ludzie.
 }}
 
 {{opracowanie

@@ -28,7 +28,7 @@ W Etapie 1-11 Grzesznicy schodzą do [[filie-l-corp|filii L Corp.]] w [[dystrykt
 }}
 
 {{opracowanie
-W głębi czekają weterani z [[g-corp|G Corp.]], które opowieść nazywa teraz „Upadłe G Corp.”. Proponują podział [[enkefalina|Enkefaliny]], ale gdy rozpoznają [[gregor|Gregora]], nazywają go zdrajcą, a on drwi, że postanowili „żyć jak porzucone robactwo”. Po walce Gregor mówi o piętnie „z upadłego Skrzydła”, a [[yuri|Yuri]] przyznaje, że w L Corp. było pewnie podobnie ([[porzucone-robactwo|Porzucone robactwo]]).
+W głębi czekają weterani z [[g-corp|G Corp.]], które opowieść nazywa teraz Upadłym G Corp. Proponują podział [[enkefalina|Enkefaliny]], ale gdy rozpoznają [[gregor|Gregora]], nazywają go zdrajcą, a on drwi, że postanowili „żyć jak porzucone robactwo”. Po walce Gregor mówi o piętnie „z upadłego Skrzydła”, a [[yuri|Yuri]] przyznaje, że w L Corp. było pewnie podobnie ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 {{opracowanie
@@ -36,11 +36,11 @@ Potem Grzesznicy trafiają na stworzenia, których Yuri „nigdy” nie widział
 }}
 
 {{opracowanie
-W tej części drogi [[meursault|Meursault]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-meursault|„LCB Grzesznik”]]. Na każde polecenie odpowiada: „Zgodnie z przepisami”.
+W tej części drogi [[meursault|Meursault]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada: „Zgodnie z przepisami”.
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-W filii Grzesznicy walczą z istotami, które zestawienie nazywa „Peccatulum Obżarstwa” ([[anomalie|Anomalie]]). Najpierw jest ich czworo, potem dochodzą kolejne. Każde ma tylko jedno, główne ciało. Gryzą: zwykłym ugryzieniem, które nazywa się po angielsku „Bite”, „Gonicie i Gryzienie” albo „Chciwe Żarcie”. Starcia z weteranami G Corp. zestawienie nie wymienia.
+W filii Grzesznicy walczą z istotami, które zestawienie nazywa Peccatulum Obżarstwa ([[anomalie|Anomalie]]). Najpierw jest ich czworo, potem dochodzą kolejne. Każde ma tylko jedno, główne ciało. Gryzą: zwykłym ugryzieniem, które nazywa się po angielsku Bite, Gonicie i Gryzienie albo Chciwe Żarcie. Starcia z weteranami G Corp. zestawienie nie wymienia.
 }}

@@ -30,7 +30,7 @@ Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sc
 }}
 
 {{opracowanie
-Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to „Upadłe Skrzydło”. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
+Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
 }}
 
 ## Akta Grzesznika
@@ -82,11 +82,11 @@ Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], dopytuje: „C
 }}
 
 {{opracowanie
-Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa „Upadłym Skrzydłem” — „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). Wymienia trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na zachwyt Don Quixote nad Fikserami wzdycha: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”, a na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
+Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa Upadłym Skrzydłem — „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). Wymienia trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na zachwyt Don Quixote nad Fikserami wzdycha: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”, a na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{model pewnosc=55 pytanie="Dlaczego Ishmael od początku jest wroga wobec Yuri?"
-Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o „Upadłym Skrzydle”, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
+Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o Upadłym Skrzydle, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
 }}
 
 {{opracowanie
@@ -106,7 +106,7 @@ Przed ruinami [[filie-l-corp|filii L Corp.]] przyznaje: „Ja też widzę to na 
 }}
 
 {{opracowanie
-W filii tłumaczy, skąd trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Zna hasła, które krążą „Wśród Fikserów i Syndykatów”: „Lobotomy Dream” i „Enkephalin Rush”. Zauważa też: „Yi Sang, coś się ostatnio rozgadałeś, nie?” ([[smrod-z-podziemi|Smród z podziemi]]). O weteranach G Corp. mówi: „Nawet w jakiejś firmie ochroniarskiej mieliby lepiej niż tak…” ([[porzucone-robactwo|Porzucone robactwo]]).
+W filii tłumaczy, skąd trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Zna hasła, które krążą „Wśród Fikserów i Syndykatów”: Lobotomy Dream i Enkephalin Rush. Zauważa też: „Yi Sang, coś się ostatnio rozgadałeś, nie?” ([[smrod-z-podziemi|Smród z podziemi]]). O weteranach G Corp. mówi: „Nawet w jakiejś firmie ochroniarskiej mieliby lepiej niż tak…” ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 ## Relacje
