@@ -1,10 +1,13 @@
 /**
  * Brama języka kroniki (ADR 0012).
  *
- * Widoczna treść kroniki opowiada wyłącznie o świecie przedstawionym i opowieści.
- * Nie wolno jej mówić o sobie samej („baza”, „wpis”, „dostawa”, „agent”, „plik”,
- * „repozytorium”, „markdown”) ani językiem programu komputerowego i mechaniki gacha
- * („gracz”, „gameplay”, „interfejs”, „kliknij”, „baner”, „gacha”, „uptie”, „threadspin”).
+ * Widoczna treść kroniki opowiada o świecie przedstawionym i opowieści. Brama łapie tylko
+ * terminy, które nie mają w opowieści innego znaczenia niż techniczne albo mechaniczne:
+ * angielskie nazwy narzędzi („markdown”, „frontmatter”, „commit”), żargon gacha („gacha”,
+ * „uptie”, „threadspin”) i rachunki walki z zestawień („HP”, „sloty akcji”, „moc bazowa”).
+ *
+ * Zwykłych polskich słów (np. „właściciel”, „baza”, „plik”, „moneta”, „gracz”) brama nie
+ * zakazuje — mogą paść w setkach kontekstów, także w słowach postaci (ADR 0012 p. 4).
  */
 
 import test from 'node:test';
@@ -22,39 +25,27 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
 /**
  * Zakazane wyrażenia w widocznej treści czytelniczej (poza dosłownymi cytatami `:::zapis`).
+ * Tylko terminy techniczne i mechaniczne, nigdy zwykłe słowa języka polskiego.
  */
 export const ZAKAZANE_WZORCE = [
-  // Język meta i warsztatu repozytorium
-  { re: /\bbaz(?:a|y|ie|ę|ą|o)\b/i, powod: 'kronika nie nazywa siebie „bazą”' },
-  { re: /\bdostaw(?:a|y|ie|ę|ą|om|ami|ach)\b/i, powod: '„dostawa” to pojęcie warsztatowe sesji, nie opowieści' },
-  { re: /\bagent(?:a|owi|em|cie|ów|om|ami|ach)?\b/i, powod: 'zakaz wzmianek o agencie AI' },
-  { re: /\bwłaściciel(?:a|owi|em|u|e|i)?\b/i, powod: 'zakaz wzmianek o właścicielu projektu' },
-  { re: /\brepozytori(?:um|a|ów|om|ami|ach)\b/i, powod: 'zakaz słownictwa Git/repozytorium' },
-  { re: /\b(?:frontmatter|markdown|wikilink|build|commit|pull request|branch)\b/i, powod: 'zakaz terminów technicznych silnika' },
-  { re: /\bplik(?:u|owi|iem|ach|ami|om|ów)?\b/i, powod: 'zakaz mówienia o plikach' },
-  // Język gry jako programu, interfejsu i mechaniki gacha/walki
-  { re: /\bgracz(?:a|owi|em|u|e|y|om|ami|ach)?\b/i, powod: 'w świecie opowieści nie ma „gracza”' },
-  { re: /\brozgrywk(?:a|i|ę|ą|o)\b/i, powod: 'zamiast „rozgrywki” mówimy o opowieści, wydarzeniach i podróży' },
-  { re: /\b(?:gameplay|interfejs|ekran gry|kliknij|samouczek|tutorial|quest)\b/i, powod: 'zakaz słownictwa interfejsu gry' },
-  { re: /\b(?:gacha|baner(?:ze|u|y|ów)?|uptie|threadspin|passywk(?:a|i)|lunacy)\b/i, powod: 'zakaz żargonu mechaniki gacha i ulepszeń' },
+  // Terminy techniczne silnika i Gita (angielskie, bez znaczenia w opowieści)
+  { re: /\b(?:frontmatter|markdown|wikilink|commit|pull request)\b/i, powod: 'zakaz terminów technicznych silnika' },
+  // Język gry jako programu i mechaniki gacha
+  { re: /\b(?:gameplay|tutorial)\b/i, powod: 'zakaz słownictwa interfejsu gry' },
+  { re: /\b(?:gacha|uptie|threadspin|lunacy)\b/i, powod: 'zakaz żargonu mechaniki gacha i ulepszeń' },
   { re: /\bskill\s*[123]\b/i, powod: 'zakaz opisywania umiejętności językiem slotów walki' },
   // Parametry walki z zestawień przeciwników (ADR 0013 p. 3, ADR 0019): z zestawień bierzemy tylko nazwy.
   { re: /\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
-  { re: /\bpunkt(?:y|ów|ami)? zdrowia\b/i, powod: 'zakaz parametrów walki' },
   { re: /\bslot(?:y|ów|ach|ami)? akcji\b/i, powod: 'zakaz parametrów walki' },
-  { re: /\bmoc(?:y)? (?:bazow\w*|monet\w*|ataku)\b/i, powod: 'zakaz rachunków walki (moce, monety)' },
-  { re: /\bmonet(?:a|y|ę|ą|ach|ami|om)?\b/i, powod: 'zakaz rachunków walki (monety)' },
+  { re: /\bmoc(?:y)? (?:bazow\w*|monet\w*)\b/i, powod: 'zakaz rachunków walki (moce, monety)' },
   { re: /\bpr(?:ó|o)g(?:i|ów)? oszołomienia\b/i, powod: 'zakaz parametrów walki' },
-  { re: /\bniski(?:e|ego|m) morale\b/i, powod: 'zakaz efektów walki' },
   { re: /\bfal(?:a|i|ę|ą)\s+\d/i, powod: 'zakaz mówienia o falach przeciwników' },
   { re: /\bodpornoś(?:ć|ci)\s*[×x]/i, powod: 'zakaz mnożników obrażeń' },
   // Katalog Tożsamości (ADR 0022): z katalogu bierzemy opis, kwestie i nazwy — nigdy jego rachunków.
   { re: /\bpasywk\w*/i, powod: 'zakaz żargonu zdolności stałych z katalogu Tożsamości' },
-  { re: /\brezonans\w*/i, powod: 'zakaz rachunków grzechów z katalogu Tożsamości' },
-  { re: /\bulepszeni(?:e|a|u|em)\b/i, powod: 'zakaz poziomów ulepszeń z katalogu Tożsamości' },
-  { re: /\brzadkoś(?:ć|ci)\b/i, powod: 'zakaz rzadkości z katalogu Tożsamości' },
   { re: /\bLicznik(?:a|iem)? Zatonięcia\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
 ];
+
 
 export function wytnijTekstWidoczny(html) {
   // Dosłowne cytaty z samej gry (<div class="zapis-tekst">…</div>) to materiał źródłowy,
@@ -86,7 +77,7 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
     Object.assign(s, wynik.cialaStron[slug] ?? {});
     s.tekst = wynik.tekstyStron[slug] ?? '';
   }
-  dane.coNowegoPelneHtml = wynik.coNowegoPelneHtml;
+  dane.coNowegoDziennik = wynik.coNowegoDziennik;
   globalThis.LCDB_DATA = dane;
 
   const trasy = [
@@ -108,16 +99,28 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
   assert.deepEqual(bledy, []);
 });
 
-test('brama języka wykrywa celowo wstrzyknięte słowa meta i mechaniczne', () => {
+test('brama języka wykrywa celowo wstrzyknięte terminy techniczne i mechaniczne', () => {
   for (const probka of [
-    'Ta baza gromadzi dane o postaciach.',
-    'W najnowszej dostawie właściciel przesłał nowy plik.',
-    'Gracz odblokowuje tę postać na banerze gacha po Uptie.',
-    'Agent zaktualizował markdown w repozytorium.',
+    'Zaktualizowano markdown i frontmatter karty.',
+    'Na banerze gacha po Uptie odblokowuje się tę postać.',
+    'Ma 78 HP i dwa sloty akcji.',
+    'Pasywka bojowa działa od drugiego poziomu.',
   ]) {
     assert.ok(
       znajdzNaruszeniaJezyka(probka).length > 0,
       `brama powinna odrzucić zdanie: "${probka}"`,
     );
+  }
+});
+
+test('brama języka przepuszcza zwykłe polskie słowa', () => {
+  for (const probka of [
+    'Właściciel mieszkania naciskał o czynsz.',
+    'Baza wojskowa G Corp. leżała pod miastem, a w pliku akt brakowało stron.',
+    'Agent biura przyniósł dostawę monet, a gracz w karty przegrał wszystko.',
+    'Rzadkość tego okazu i niskie morale żołnierzy nie dziwiły nikogo.',
+    'Rozgrywka między weteranami skończyła się, zanim ktoś zdążył kliknąć zapalniczką.',
+  ]) {
+    assert.deepEqual(znajdzNaruszeniaJezyka(probka), [], `brama nie powinna odrzucać zdania: "${probka}"`);
   }
 });

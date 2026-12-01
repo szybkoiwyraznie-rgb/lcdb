@@ -120,17 +120,17 @@ Wtedy atmosfera „w jednej chwili ochłodziła się tak, że wszystko zamarło�
 {{opracowanie
 ### Prośba i groźba
 
-Vergilius przeprasza Dantego i prosi, by jeszcze raz cofnął zegar. Gdy Dante kręci głową, twarz przewodnika „gwałtownie się zmienia”: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę, Kierowniku Dante”. Proponuje też, że jeśli Dante boi się tylko bólu, „chętnie pomoże”, tak żeby przy nim „nawet nie mrugnął”. Uprzejmość Vergiliusa ma więc granicę, za którą zaczyna się przymus. Groźba dotyczy samego Kierownika, któremu dotąd zostawiał „kierowanie” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+Vergilius przeprasza Dantego i prosi, by jeszcze raz cofnął zegar. Gdy Dante kręci głową, twarz przewodnika „gwałtownie się zmienia”: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę, Kierowniku Dante”. Proponuje też: „Ach, jeśli boi się pan tylko bólu… Jeśli dlatego kręci pan głową, chętnie pomogę”, tak żeby „przy takim bólu nawet pan nie mrugnął”. Uprzejmość Vergiliusa ma więc granicę, za którą zaczyna się przymus. Groźba dotyczy samego Kierownika, któremu dotąd zostawiał kierowanie ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 
-Sprzeciwia się tylko [[outis|Outis]]: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Vergilius nazywa ją „panią adiutant” i zapowiada, że jej też trzeba będzie „wyrazić się dostatecznie jasno”. Jego czerwone źrenice ciemnieją, a chłód się podwaja.
+Sprzeciwia się tylko [[outis|Outis]]: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Vergilius odpowiada chłodno: „W takim razie i pani adiutant trzeba będzie wyrazić się dostatecznie jasno”. Jego czerwone źrenice ciemnieją, a chłód się podwaja.
 }}
 
 {{opracowanie
 ### Wola Kierownika
 
-Dante rozstrzyga sam. Nie wie, „na czym właściwie polega bycie Kierownikiem”, ale czuje, że nie może dopuścić, „by awantura jeszcze urosła”. Liczy przy tym chłodno: „Wskrzeszenie jednego powinno boleć mniej niż wskrzeszenie całej dwunastki”. Powstrzymuje Outis — „Cofnę zegar. Wszystko w porządku” — a Vergilius gasi blask oczu słowami „Słuszna decyzja”. Outis ustępuje: „…Skoro taka wola Kierownika”. Pierwszą decyzją Dantego jako Kierownika jest zgoda na ból, żeby chronić podwładną. Postanawia też, że „więcej nie będzie opisywać bólu”, bo „i tak trudno go oddać słowami”. Sinclair dziękuje mu i kłania się nisko.
+Dante rozstrzyga sam. Nie wie, „na czym właściwie polega bycie Kierownikiem”, ale czuje, że nie może dopuścić, „by awantura jeszcze urosła”. Liczy przy tym chłodno: „Wskrzeszenie jednego powinno boleć mniej niż wskrzeszenie całej dwunastki”. Powstrzymuje Outis — „Cofnę zegar. Wszystko w porządku” — a Vergilius gasi blask oczu słowami „Słuszna decyzja”. Outis ustępuje: „…Skoro taka wola Kierownika”. Pierwszą decyzją Dantego jako Kierownika jest zgoda na ból, żeby chronić podwładną. Postanawia też: „więcej nie będę opisywać bólu”, bo „i tak trudno go oddać słowami”. Sinclair dziękuje mu i kłania się nisko.
 }}
 
 {{model pewnosc=55 pytanie="Czy Vergilius ma realną władzę nad Grzesznikami, której się boją, a nie tylko autorytet przewodnika?"
-Grzesznicy, którzy przed chwilą zabijali się bez wahania, zamierają pod jednym spojrzeniem Vergiliusa. Jego groźba („będziecie mnie błagać, żebym was zabił”) jest dla nich wiarygodna, a Heathcliff, choć wściekły, „nie śmie mu się postawić”. Śmierć ich nie przeraża, skoro Dante cofa zegar. Boją się więc czegoś, co Vergilius może zrobić poza nią. W lesie [[pantera|Pantera]] i [[wilk|Wilk]] cofnęli się na widok jego „czerwieni” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). Co to za władza, opowieść nie mówi ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+Grzesznicy, którzy przed chwilą zabijali się bez wahania, zamierają pod jednym spojrzeniem Vergiliusa. Jego groźba („będziecie mnie błagać, żebym was zabił”) jest dla nich wiarygodna, a Heathcliff, choć wściekły, „nie śmie mu się postawić”. Śmierć ich nie przeraża, skoro Dante cofa zegar. Boją się więc czegoś, co Vergilius może zrobić poza nią. W lesie [[pantera|Pantera]] i [[wilk|Wilk]] cofnęli się na widok jego czerwieni („Czerwień…? Dlaczego?”) ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). Co to za władza, opowieść nie mówi ([[kim-jest-vergilius|Kim jest Vergilius?]]).
 }}

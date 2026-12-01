@@ -3,7 +3,7 @@ typ: pojecie
 slug: zegarowa-glowa
 tytul: Zegarowa głowa
 rodzaj: inne
-postacie: [dante, pantera, lew, wilk, faust]
+postacie: [dante, pantera, lew, wilk, faust, hopkins, yuri]
 miejsca: [ciemny-las]
 watki: [utracona-pamiec-dantego]
 tagi: [pamiec, czas]
@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-[[dante|Dante]] ma w miejscu głowy zegar. Napastnicy w [[ciemny-las|lesie]] zauważają, że nie ma on ust, a słychać tylko tykanie, które przyspiesza, gdy Dantego boli. [[pantera|Pantera]] mówi, że ofiara „zdążyła wymienić głowę”, a [[faust|Faust]] — że Dante „zdążył ukryć głowę”, zanim przyszła napaść. Zegarowa głowa nie była więc zawsze częścią Dantego: pojawiła się tuż przed atakiem albo w jego trakcie.
+[[dante|Dante]] ma w miejscu głowy zegar. Napastnicy w [[ciemny-las|lesie]] zauważają, że nie ma on ust, a słychać tylko tykanie, które przyspiesza, gdy Dantego boli. [[pantera|Pantera]] mówi: „W międzyczasie zdążyłeś wymienić głowę”, a [[faust|Faust]]: „Napaść musiała przyjść w mgnieniu oka, a jednak zdążył pan ukryć głowę”. Zegarowa głowa nie była więc zawsze częścią Dantego: pojawiła się tuż przed atakiem albo w jego trakcie.
 }}
 
 {{opracowanie
@@ -25,14 +25,17 @@ Według Faust z taką głową „pamięć nie może być w całości”. Przez t
 }}
 
 {{opracowanie
-Sam Dante wraca do tego w Canto I. Nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]). Pantera mówiła, że ofiara sama „zdążyła wymienić głowę”, a Dante mówi w stronie biernej, jakby zrobił to ktoś inny. Nic jednak nie pamięta, więc nie wiadomo, czy to wspomnienie, czy domysł.
+Sam Dante wraca do tego w Canto I. Nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]). Pantera mówiła do niego „zdążyłeś wymienić głowę”, jakby zrobił to sam, a Dante mówi w stronie biernej, jakby zrobił to ktoś inny. Nic jednak nie pamięta, więc nie wiadomo, czy to wspomnienie, czy domysł.
 }}
 
 {{model pewnosc=45 pytanie="Czy zegarowa głowa była sposobem na ukrycie czegoś przed napastnikami?"
-Faust mówi o „ukryciu” głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
+Faust mówi o ukryciu głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
 }}
 
 {{opracowanie
 W Etapie 1-7 [[faust|Faust]] odpowiada na myśl Dantego („Czy to nie to samo?”), zanim ten cokolwiek powie. Dante dziwi się: „nie zamierzałem mówić tego na głos. Czyżby zegar się zepsuł?”. Zakłada więc, że jego myśli mogą wydostać się na zewnątrz tylko przez tykanie. Faust go wyprowadza z błędu: „Tyle wiem i bez tykania. Faust bowiem wie wszystko” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Grzesznicy rozumieją Dantego, ale inni słyszą tylko zegar. W filii Hopkins dziwi się: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Dante pociesza Yuri, wie, że „Yuri słyszy tylko tykanie”, ale „starałem się, jak mogłem, żeby to do niej dotarło”. Yuri odpowiada: „…Wiem” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}

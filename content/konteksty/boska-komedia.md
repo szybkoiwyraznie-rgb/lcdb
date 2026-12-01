@@ -4,14 +4,16 @@ slug: boska-komedia
 tytul: Boska komedia
 tytul_en: Divina Commedia
 rodzaj: poemat
-dzielo: "Boska komedia — Piekło (pieśni I i XV)"
+dzielo: "Boska komedia — Piekło (pieśni I, III, IV i XV)"
 autor: Dante Alighieri
 rok: "ok. 1304–1321"
-postacie: [dante, faust, pantera, lew, wilk]
-miejsca: [ciemny-las]
+postacie: [dante, faust, pantera, lew, wilk, charon, vergilius]
+frakcje: [limbus-company]
+miejsca: [ciemny-las, mephistopheles]
 pojecia: [kontrakt-z-dantem]
 watki: [gdzie-jest-gwiazda, utracona-pamiec-dantego]
-tagi: [boska-komedia, las, gwiazda]
+tagi: [boska-komedia, las, gwiazda, pieklo]
+zrodla: [https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-i, https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iii, https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iv, https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-xv, https://en.wikipedia.org/wiki/Limbo]
 utworzono: 2026-11-27
 ---
 
@@ -29,6 +31,48 @@ Poemat otwiera tercyna: *Nel mezzo del cammin di nostra vita / mi ritrovai per u
 
 {{opracowanie
 Prolog powtarza ten układ niemal punkt po punkcie. Tytuł brzmi *Selva Oscura*, a pierwsza myśl bohatera to „Zgubiłem drogę w czarnym, ciemnym lesie”. Drogę zagradza mu trójka napastników o imionach [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]]. Sam bohater otrzymuje imię [[dante|Dante]].
+}}
+
+{{kwerenda
+Gdy wilczyca spycha wędrowca w dół, zjawia się przed nim cień, który przedstawia się słowami *Non omo, omo già fui* („Nie człowiek, choć byłem kiedyś człowiekiem”). To rzymski poeta Wergiliusz. Mówi Dantemu, że wilczyca nie przepuści go swoją drogą, więc musi on wybrać „inną podróż” (*altro viaggio*), w której Wergiliusz będzie jego przewodnikiem. Pieśń kończy się wersem *Allor si mosse, e io li tenni dietro* („Wtedy ruszył, a ja poszedłem za nim”). {{zrodlo tytul="Inferno, Canto I — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-i" data="2026-11-29"}}
+}}
+
+{{opracowanie
+W lesie z opresji ratuje Dantego mężczyzna o czerwonych oczach. Okalecza [[lew|Lwa]] i [[wilk|Wilka]], każe [[pantera|Panterze]] zabrać rannych i odejść ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W autobusie okazuje się, że to [[vergilius|Vergilius]], który od tej chwili prowadzi Dantego w drogę.
+}}
+
+## Przewodnik i wędrówka przez Piekło
+
+{{kwerenda
+W poemacie wędrowcowi towarzyszy kolejno trzech przewodników. Pierwszym jest rzymski poeta Wergiliusz, który prowadzi go przez całe Piekło i większą część Czyśćca. Tradycja odczytuje go jako uosobienie ludzkiego rozumu. {{zrodlo tytul="Divine Comedy — Wikipedia" adres="https://en.wikipedia.org/wiki/Divine_Comedy" data="2026-11-29"}}
+}}
+
+{{opracowanie
+W autobusie [[vergilius|Vergilius]] zapowiada Dantemu: „Wraz z dwanaściorgiem Grzeszników, którzy właśnie się przedstawili, przemierzy pan Piekło”. Gdy Dante pyta, czemu ma „iść do piekła”, odpowiada, że „u kresu Piekła czeka skarb” ([[zakres-obowiazkow|Zakres obowiązków]]; [[zlota-galaz|Złota gałąź]]).
+}}
+
+## Przewoźnik przez Acheront (Piekło, pieśń III)
+
+{{kwerenda
+Za bramą z napisem *Lasciate ogne speranza, voi ch’intrate* („Porzućcie wszelką nadzieję, wy, którzy wchodzicie”) wędrowiec słyszy westchnienia, płacz i głośne zawodzenia, które rozbrzmiewają „w powietrzu bez gwiazd” (*per l’aere sanza stelle*). Nad rzeką Acheront czeka przewoźnik dusz, *Caron dimonio*: siwy starzec o oczach jak rozżarzone węgle, otoczonych kręgami płomieni. Przewozi dusze łodzią na drugi brzeg, a ociągające się bije wiosłem. Żywego Dantego odprawia, mówiąc, że powinna go przewieźć „lżejsza łódź”. Wergiliusz ucisza go formułą: *vuolsi così colà dove si puote / ciò che si vuole, e più non dimandare* — „tak chcą tam, gdzie można, czego się chce, i nie pytaj więcej”. {{zrodlo tytul="Inferno, Canto III — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iii" data="2026-11-29"}}
+}}
+
+{{opracowanie
+W opowieści [[charon|Charon]] nie wiosłuje, tylko prowadzi [[mephistopheles|autobus]]. Vergilius mówi o nim: „Trudno o stosowniejszą łódź na przeprawę przez Piekło” ([[zakres-obowiazkow|Zakres obowiązków]]). Przewoźnik dusz zmienił się w kierowczynię, a łódź w autobus, którym Grzesznicy i ich Kierownik przemierzają Piekło.
+}}
+
+## Limbus (Piekło, pieśń IV)
+
+{{kwerenda
+Łacińskie *limbus* znaczy „brzeg, skraj” i w teologii średniowiecznej oznaczało skraj piekła: miejsce dla tych, którzy umarli z grzechem pierworodnym, ale nie zostali skazani na męki potępionych. {{zrodlo tytul="Limbo — Wikipedia" adres="https://en.wikipedia.org/wiki/Limbo" data="2026-11-29"}}
+}}
+
+{{kwerenda
+U Dantego Limbus to pierwszy krąg Piekła. Nie słychać tu płaczu, tylko westchnienia (*non avea pianto mai che di sospiri*), a ból nie pochodzi z mąk. Przebywają tu nieochrzczeni i sprawiedliwi poganie, a wśród nich sam Wergiliusz: *e di questi cotai son io medesmo* („i do nich ja sam należę”). Żyją „bez nadziei, w pragnieniu” (*sanza speme vivemo in disio*). Wędrowiec spotyka tu poetów Homera, Horacego, Owidiusza i Lukana i zostaje przyjęty do ich grona jako szósty. {{zrodlo tytul="Inferno, Canto IV — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iv" data="2026-11-29"}}
+}}
+
+{{opracowanie
+Nazwa firmy, do której należy autobus, pada w opowieści dwa razy. [[yuri|Yuri]] pyta przy autobusie: „czy państwo są z Limbus Company?” ([[pierwszy-loch|Pierwszy loch]]), a Dante pyta Faust, czy autobus zbudowano „specjalnie dla Limbus Company” ([[faust-wie-wszystko|Faust wie wszystko]]). Firma, która ma przeprowadzić Grzeszników przez Piekło, nosi więc imię jego pierwszego kręgu ([[limbus-company|Limbus Company]]).
 }}
 
 ## Gwiazda i port chwały (Piekło, pieśń XV)

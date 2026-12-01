@@ -10,6 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [tozsamosci]
+konteksty: [odyseja]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -29,7 +30,7 @@ Grzesznica o ostrym języku i wyraźnym poczuciu porządku. Na pierwszy widok Da
 }}
 
 {{opracowanie
-Vergilius nazywa ją „panią adiutant” i rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
+Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
 }}
 
 ## Akta Grzesznika
@@ -59,17 +60,29 @@ W [[ciemny-las|ciemnym lesie]], na widok [[dante|Dantego]] na ziemi, rzuca: „C
 }}
 
 {{opracowanie
-W autobusie akta wymieniają ją jako Grzesznicę nr 11. Na prezentacji przeprasza za „wcześniejszy nietakt” i zapewnia, że „od pierwszej chwili wiedziała”, kto ma ich prowadzić ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Pierwsza nazywa nakładanie [[tozsamosci|Tożsamości]] „metamorfozą”. Pytana przez [[rodion|Rodion]], skąd zna „takie mądre słówka”, odpowiada: „Zasłyszałam. W poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W autobusie akta wymieniają ją jako Grzesznicę nr 11. Na prezentacji przeprasza za „wcześniejszy nietakt” i zapewnia: „Od pierwszej chwili wiedziałam, że to pan jest tym, kto ma nas prowadzić” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Pierwsza widzi w nakładaniu [[tozsamosci|Tożsamości]] metamorfozę: „Chodzi o metamorfozę?”. Na pytanie [[rodion|Rodion]] „Ojej, a gdzie się takich mądrych słówek nauczyłaś?” odpowiada: „Zasłyszałam. W poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
 
 {{opracowanie
-Gdy Vergilius grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Vergilius nazywa ją „panią adiutant” i zapowiada, że i jej trzeba się będzie „wyrazić dostatecznie jasno”. Dante ją powstrzymuje, a Outis ustępuje: „…Skoro taka wola Kierownika”, choć wygląda, „jakby chciała coś dodać” ([[zasada-pierwsza|Zasada pierwsza]]).
+Gdy Vergilius grozi Dantemu, Outis jako jedyna mu się sprzeciwia: „Przy zatrudnieniu wyraźnie mi powiedziano, że moim przełożonym jest Kierownik, nie ty”. Vergilius zapowiada: „W takim razie i pani adiutant trzeba będzie wyrazić się dostatecznie jasno”. Dante ją powstrzymuje, a Outis ustępuje: „…Skoro taka wola Kierownika”, choć wygląda, „jakby chciała coś dodać” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
 {{opracowanie
 Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzesznikom jakieś rozkazy” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+W filii zachowuje się jak dowódca. Melduje „Na wprost OPZ”, chwali „spostrzegawczych szeregowców” i rzuca: „Utrzymaj tę formę. Idziemy”. Gdy [[yi-sang|Yi Sang]] mówi, że zachowuje się, „jakby to pani była tu kapitanem”, ma przez chwilę „sztywną minę, jakby ją przyłapano”, i przeprasza Dantego: „…Pozwoliłam sobie na zbyt wiele, Kierowniku” ([[smrod-z-podziemi|Smród z podziemi]]). [[gregor|Gregor]] mówi do niej: „Skoro sama byłaś w wojsku, to wiesz”. O weteranach mówi ze zrozumieniem: „Całe życie byli żołnierzami” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+Gdy macka zabija Ayę, pierwsza woła: „Wszyscy, gotowość bojowa”, i prosi Kierownika o rozkazy. Jego decyzję chwali: „Mądra decyzja, Kierowniku”. Hopkinsa, który dziwi się tykaniu, przeszywa „piorunującym spojrzeniem” i przekazuje: „…Rozkaz Kierownika, szeregowcy!”, „Formujemy okrążenie. Cel: OPZ na wprost!” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce zwycięstwo przypisuje „znakomitemu dowodzeniu Kierownika”, a na jego żart odpowiada poważnie: „Wnikliwe jak zawsze, Kierowniku” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej mówi jak żołnierz: „Nie ma głupszej rzeczy niż iść naprzód z wrogiem za plecami”. Faust przyznaje jej rację: „Odebrała pani Faust słowa z ust” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+Na końcu korytarza pierwsza dostrzega postać z głową posągu: „Proszę patrzeć przed siebie, Kierowniku. Tam jest jeszcze jeden taki jak wcześniej”. Gdy wszystko jest jasne, rozstrzyga krótko: „Idziemy. Długo już nie pociągnie” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
 ## Relacje
@@ -87,11 +100,23 @@ Gdy autobus przeżuwa pokonanych, Dante widzi Outis, „która wydawała Grzeszn
 }}
 
 {{opracowanie
-**[[gregor|Gregor]].** Studzi jej pierwszą pogardę wobec Dantego plotką, że to podobno „nasz przyszły szef”.
+**[[gregor|Gregor]].** Studzi jej pierwszą pogardę wobec Dantego plotką, że to podobno „nasz przyszły szef”. W filii Gregor mówi do niej: „Skoro sama byłaś w wojsku, to wiesz” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+**[[faust|Faust]].** Na kolejnym piętrze mówią to samo: trzeba oczyścić każde piętro z Anomalii. Faust mówi: „Odebrała pani Faust słowa z ust” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+**[[yi-sang|Yi Sang]].** Przyłapuje ją na komenderowaniu: „Zda się, jakby to pani była tu kapitanem. Mniemam jednak, że to rola Kierownika” ([[smrod-z-podziemi|Smród z podziemi]]).
 }}
 
 ## Pierwowzór
 
+{{kwerenda
+*Οὖτις* (*Outis*) znaczy po grecku „nikt”. Tym imieniem w IX pieśni *Odysei* Homera Odyseusz przedstawia się cyklopowi Polifemowi, by go przechytrzyć ([[odyseja|Odyseja]]). {{zrodlo tytul="Outis — Wikipedia" adres="https://en.wikipedia.org/wiki/Outis" data="2026-11-29"}}
+}}
+
 {{model
-Outis (gr. *Οὖτις*, „Nikt”) to imię, którym w *Odysei* Homera Odyseusz przedstawia się cyklopowi Polifemowi.
+Grzesznica o imieniu „Nikt” ma przeszłość, w którą według akt wgląd jest zabroniony.
 }}

@@ -7,9 +7,10 @@ numer_grzesznika: 8
 pierwowzor: Ishmael — narrator „Moby Dicka” Melville’a
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company, lobotomy-corporation]
+frakcje: [limbus-company, lobotomy-corporation, g-corp]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [lustro, osobliwosc, skrzydla, ego, fikserzy]
+konteksty: [moby-dick]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -25,11 +26,11 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sceptyczna od pierwszego zdania („I to naprawdę wszystko?”), ostra wobec głupoty („Czemu wokół mnie same tępaki?”) i wobec przemocy, którą nazywa „bezsensowną”. Dołączyła do firmy sama, skuszona obietnicą, że „będzie mogła iść naprzód, zamiast tkwić w miejscu” — i jako pierwsza głośno pyta, czy przy podpisywaniu kontraktu jej nie okłamano.
+Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sceptyczna od pierwszego zdania („I to naprawdę wszystko?”), ostra wobec głupoty („Czemu wokół mnie same tępaki?”) i wobec przemocy, którą uważa za bezsensowną. Dołączyła do firmy sama, skuszona obietnicą („mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu”) — i jako pierwsza głośno pyta, czy przy podpisywaniu kontraktu jej nie okłamano.
 }}
 
 {{opracowanie
-Zna Miasto lepiej niż reszta, choć tylko „ze słyszenia”: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to „Upadłe Skrzydło”. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
+Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
 }}
 
 ## Akta Grzesznika
@@ -63,29 +64,29 @@ W autobusie akta wymieniają ją jako Grzesznicę nr 8. Na prezentacji mówi „
 }}
 
 {{opracowanie
-Po kolejnej walce zatrzymuje wszystkich: „Dołączyłam tu, bo mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu. A teraz… jak jakieś Szczury, ciągle tylko bezsensowna przemoc” ([[szczury|Szczury]]). Jeśli Grzesznicy mają być tylko „bandą wynajętych osiłków”, pomyśli o „innej pracy”. [[don-quixote|Don Quixote]] ucisza: „możesz choć na chwilę być cicho?”. Gdy [[faust|Faust]] przypomina, że odejście z firmy „nie jest dopuszczalne”, pyta, czy kontrakt wiąże, „nawet jeśli przy podpisywaniu nas okłamano”. Słyszy, że „żadnego kłamstwa nie było” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Ten wybuch stoi w ostrym kontraście z aktami, które wymieniają ją wśród wykonujących zadania „bez większego szemrania”.
+Po kolejnej walce zatrzymuje wszystkich: „Dołączyłam tu, bo mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu. A teraz… jak jakieś Szczury, ciągle tylko bezsensowna przemoc” ([[szczury|Szczury]]). Jeśli Grzesznicy mają tylko „robić za bandę wynajętych osiłków”, pomyśli o „innej pracy”. [[don-quixote|Don Quixote]] ucisza: „możesz choć na chwilę być cicho?”. Gdy [[faust|Faust]] przypomina, że odejście z firmy „nie jest dopuszczalne”, pyta, czy kontrakt wiąże, „nawet jeśli przy podpisywaniu nas okłamano”. Słyszy, że „żadnego kłamstwa nie było” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Ten wybuch stoi w ostrym kontraście z aktami, które wymieniają ją wśród wykonujących zadania „bez większego szemrania”.
 }}
 
 {{opracowanie
-Na początku następnej części drogi ustępuje: „Rozumiem… Więc o to chodziło”. [[vergilius|Vergilius]] obiecuje jej „ważniejsze zadania niż robota dla ulicznych opryszków”, odgaduje, że „pali jej się, żeby dotrzeć do celu”, i każe być cierpliwą. Ishmael odpowiada jedynie: „…Tsk.” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+Na początku następnej części drogi ustępuje: „Rozumiem… Więc o to chodziło”. [[vergilius|Vergilius]] obiecuje jej „ważniejsze zadania niż robota dla ulicznych opryszków”, i odgaduje, co ją gnębi: „Pewnie pali ci się, żeby dotrzeć do celu… ale bądź cierpliwa”. Ishmael odpowiada jedynie: „…Tsk.” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
 
 {{opracowanie
-Nie potrafi przemilczeć [[heathcliff|Heathcliffa]]: wytyka mu, że to on jest „najgłośniejszy”, a na groźbę odpowiada: „Od razu widać poziom”. Ginie w rzezi, którą kończy [[ryoshu|Ryōshū]] ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszona, znów go prowokuje — „prostak z gęby i z charakteru” — i szykuje buzdygan do zamachu, gdy Vergilius ogłasza pierwszą zasadę autobusu ([[zasada-pierwsza|Zasada pierwsza]]). Jako pierwsza zauważa, że z włączonymi światłami autobus „prosi się o napad”, a gdy zbiry za oknem nie potrafią doliczyć do trzydziestu, wzdycha: „Czemu wokół mnie same tępaki?” ([[zasada-druga|Zasada druga]]).
+Nie potrafi przemilczeć [[heathcliff|Heathcliffa]]: wytyka mu, że to on jest „najgłośniejszy”, a na groźbę odpowiada: „Od razu widać poziom”. Ginie w rzezi, którą kończy [[ryoshu|Ryōshū]] ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Wskrzeszona, znów go prowokuje — „prostak z gęby i z charakteru” — i szykuje buzdygan do zamachu, gdy Vergilius ogłasza pierwszą zasadę autobusu ([[zasada-pierwsza|Zasada pierwsza]]). Jako pierwsza zauważa: „z włączonymi światłami to my się wręcz prosimy o napad”, a gdy zbiry za oknem nie potrafią doliczyć do trzydziestu, wzdycha: „Czemu wokół mnie same tępaki?” ([[zasada-druga|Zasada druga]]).
 }}
 
 {{opracowanie
-Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], dopytuje: „Chodzi o dawne L Corp., tak?”. Mówi, co „słyszała”: firma „wytwarzała energię dzięki Osobliwości”, a „po upadku L Corp. zostały z niej tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], dopytuje: „Chodzi o dawne L Corp., tak?”. Mówi, co „słyszała”: firma „wytwarzała energię dzięki Osobliwości”, a „po upadku L Corp., zostały z niej tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 {{opracowanie
-Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa „Upadłym Skrzydłem” — „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). Wymienia trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na zachwyt Don Quixote nad Fikserami wzdycha: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”, a na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
+Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa Upadłym Skrzydłem — „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). Wymienia trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na zachwyt Don Quixote nad Fikserami wzdycha: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”, a na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{model pewnosc=55 pytanie="Dlaczego Ishmael od początku jest wroga wobec Yuri?"
-Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o „Upadłym Skrzydle”, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników „bezsensowną” i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
+Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o Upadłym Skrzydle, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
 }}
 
 {{opracowanie
@@ -94,6 +95,34 @@ Etap później stoi już po stronie [[yuri|Yuri]]. Gdy Yuri stwierdza, że ktoś
 
 {{opracowanie
 Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pani taka genialna”, a Faust mówi o radości z łamania sobie głowy, Ishmael dorzuca: „Żeby to docenić, trzeba by kiedyś nad czymś pogłówkować” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{opracowanie
+Na widok żołnierzy z owadzimi głowami pyta, czy to nie „ten sam zabieg wzmacniający co u ciebie, Gregor”. Gdy Faust wymienia [[g-corp|dawne G Corp.]], dziwi się: „Gregor, ty byłeś z dawnego G Corp.? Przecież wtedy G Corp. …”. Marszczy brwi, „jakby coś sobie przypomniała”, i „przełknęła słowa”. Gdy weterani poznają Gregora, a Dante pyta, czy ich zna, odpowiada za niego: „To chyba nieważne, Kierowniku. Nie pora na wspominki” ([[cudze-wspomnienia|Cudze wspomnienia]]). Wcześniej mówiła wprost, co myśli o upadłym L Corp. Tym razem milknie przez wzgląd na Gregora.
+}}
+
+{{opracowanie
+Przed ruinami [[filie-l-corp|filii L Corp.]] przyznaje: „Ja też widzę to na własne oczy pierwszy raz… A przecież od »tamtego« nie mogło minąć wiele czasu”. Gdy Vergilius oznajmia, że zostaje w autobusie („Gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”), nie daje się zbyć: „Kiedy ktoś tak mówi, zwykle ma coś jeszcze w zanadrzu…” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
+{{opracowanie
+W filii tłumaczy, skąd trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Zna hasła, które krążą „Wśród Fikserów i Syndykatów”: Lobotomy Dream i Enkephalin Rush. Zauważa też: „Yi Sang, coś się ostatnio rozgadałeś, nie?” ([[smrod-z-podziemi|Smród z podziemi]]). O weteranach G Corp. mówi: „Nawet w jakiejś firmie ochroniarskiej mieliby lepiej niż tak…” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+Gdy zegar znów działa, prosi Dantego: „To niech pan szybko cofnie zegar. Chyba od dłuższej chwili mam zwichnięty bark” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po walce z Anomalią słyszała, że Anomalie „są tak potężne, że trudno je w ogóle obezwładnić”. Gdy słyszy, że Tłumienie Qliphoth osłabnie, liczy: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Nie dowierza: „Chcecie powiedzieć, że te stwory nie umierają?”, i pyta, co zrobić, „zanim to jajo znów się obudzi” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
+{{opracowanie
+Na dolnym piętrze pierwsza czuje zapach trucizny: „Zaraz… Co to za zapach?”. Gdy Yuri pyta, czy to grzech, że przeżyła, a Gregor odpowiada: „Grzech. Tutaj owszem”, Ishmael kaszle: „Khe, khe. To akurat zabolało, Gregor…”, i opuszcza głowę ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta, co się dzieje bez ofiary z człowieka, i dopowiada koniec historii: ostatni ocalały włożył na głowę posąg i „myślał, że uniknie złożenia w ofierze” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] nie rozumie, co widzi: „Słyszałam, że modyfikacjom poddano wszystkich pracowników, ale chyba nie były aż tak paskudne” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Wie więc coś o [[g-corp|G Corp.]] i jego pracownikach.
+}}
+
+{{opracowanie
+W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
 }}
 
 ## Relacje
@@ -107,7 +136,7 @@ Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pan
 }}
 
 {{opracowanie
-**[[don-quixote|Don Quixote]].** Jej przeciwieństwo — gdzie Don Quixote widzi bohaterów i sprawiedliwość, Ishmael widzi przemoc i „marną pensyjkę”.
+**[[don-quixote|Don Quixote]].** Jej przeciwieństwo — gdzie Don Quixote widzi bohaterów i sprawiedliwość, Ishmael widzi przemoc, a o Fikserach mówi: „Co najwyżej zalatuje od nich marną pensyjką”.
 }}
 
 {{opracowanie
@@ -120,6 +149,10 @@ Gdy [[heathcliff|Heathcliff]] każe Faust znaleźć drogę, „skoro jaśnie pan
 
 ## Pierwowzór
 
+{{kwerenda
+Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwiera powieść słowami *Call me Ishmael*, „Nazywajcie mnie Ishmael”. Po latach pracy jako nauczyciel i kilku rejsach handlowych zaciąga się na statek wielorybniczy ([[moby-dick|Moby Dick]]). {{zrodlo tytul="Ishmael (Moby-Dick) — Wikipedia" adres="https://en.wikipedia.org/wiki/Ishmael_(Moby-Dick)" data="2026-11-29"}}
+}}
+
 {{model
-Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwiera powieść słowami „Nazywajcie mnie Izmael”. Uwaga akt o „niedorzecznej żegludze po dalekiej i ogromnej wodzie” przywołuje rejs na statku wielorybniczym, o którym opowiada.
+Ishmael przedstawia się w autobusie niemal tym samym zdaniem: „Mówcie mi Ishmael”. Uwaga akt, że „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie”, przywołuje rejs, o którym opowiada narrator Melville’a.
 }}

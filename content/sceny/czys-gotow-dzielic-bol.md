@@ -181,15 +181,15 @@ A potem ból, który zdawał się trwać wiecznie, znika - pstryk - jak po wył�
 {{opracowanie
 ### Gałąź z koszmaru
 
-Nowy rozdział otwierają słowa [[dante|Dantego]]: „Zostałem Kierownikiem. Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem. Nie wiedząc, że to gałąź, która wyrosła w koszmarze”. To pierwszy raz, gdy cel wyprawy ma kształt. [[vergilius|Vergilius]] mówił dotąd tylko o „skarbie” u kresu Piekła ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Dante pisze o sobie z perspektywy kogoś, kto już wie, czym była ta gałąź. Wtedy, gdy „przytakiwał”, jeszcze tego nie wiedział. „Przytaknięcie” to zresztą słowo Vergiliusa z końca poprzedniego etapu ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+Nowy rozdział otwierają słowa [[dante|Dantego]]: „Zostałem Kierownikiem. Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem. Nie wiedząc, że to gałąź, która wyrosła w koszmarze”. To pierwszy raz, gdy cel wyprawy ma kształt. [[vergilius|Vergilius]] mówił dotąd tylko, że „u kresu Piekła czeka skarb” ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Dante pisze o sobie z perspektywy kogoś, kto już wie, czym była ta gałąź. Wtedy, gdy przytakiwał, jeszcze tego nie wiedział. „Przytaknięcie” to zresztą słowo Vergiliusa z końca poprzedniego etapu ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 
 ### Brum-brum
 
-[[charon|Charon]] zgłasza „przeszkodę z przodu” i pyta, czy może jechać na wprost. Vergilius pozwala: „Dobrze. Jedziemy dalej”. Po uderzeniu Charon wzywa „drogi płyn do szyb”, a za oknem rozpuszczają się „grudy przylepione do szyby”. Dante uznaje to za „dość makabryczne”, ale Grzesznicy patrzą przed siebie bez zdziwienia: „takie sceny są w tym Mieście chyba na porządku dziennym”. Autobus przejeżdża więc przez przeszkodę, którą najpewniej byli ludzie, tak jak Charon mówiła po poprzedniej walce: „Mefi by się przebił, gdyby po prostu jechał”.
+[[charon|Charon]] zgłasza: „Przeszkoda z przodu. Brum-brum, można?”, i czeka na zgodę. Vergilius pozwala: „Dobrze. Jedziemy dalej”. Po uderzeniu Charon wzywa „drogi płyn do szyb”, a za oknem rozpuszczają się „grudy przylepione do szyby”. Dante uznaje to za „dość makabryczne”, ale Grzesznicy patrzą przed siebie bez zdziwienia: „takie sceny są w tym Mieście chyba na porządku dziennym”. Autobus przejeżdża więc przez przeszkodę, którą najpewniej byli ludzie, tak jak Charon mówiła po poprzedniej walce: „Mefi by się przebił, gdyby po prostu jechał”.
 
 ### Imiona
 
-Dante zaczepia [[gregor|Gregora]], pierwszego Grzesznika, na którego padł wzrok, i wyrywa mu się „robaczy jegomość”, bo ręka Gregora „rzucała się w oczy bardziej niż zarost”. Gregor poprawia go: „Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Charon odpowiada potem Gregorowi tym samym zdaniem: „Tak jak na ciebie mówią Gregor, a nie robaczy jegomość”. Imię jest w autobusie czymś, czego trzeba pilnować. Charon podaje wreszcie cel jazdy, jak zawsze ustami Werga: „Grzesznicy jadą do [[dystrykt-4|Dystryktu 4]]”. [[don-quixote|Don Quixote]] wita tę nazwę zachwytem: to „ojczyzna Zielonej Panny”, w której „wzięła początek droga bohaterki”.
+Dante zaczepia [[gregor|Gregora]], pierwszego Grzesznika, na którego padł wzrok, i wyrywa mu się „robaczy jegomość”, bo ręka Gregora rzucała się w oczy: „Coś rzucało się w oczy bardziej niż zarost, więc mi się wymsknęło”. Gregor poprawia go: „Tak jak na ciebie mówią Dante, a nie Zegarowy Łeb”. Charon odpowiada potem Gregorowi tym samym zdaniem: „Tak jak na ciebie mówią Gregor, a nie robaczy jegomość”. Imię jest w autobusie czymś, czego trzeba pilnować. Charon podaje wreszcie cel jazdy, jak zawsze ustami Werga: „Grzesznicy jadą do [[dystrykt-4|Dystryktu 4]]”. [[don-quixote|Don Quixote]] wita tę nazwę zachwytem: to „ojczyzna Zielonej Panny”, w której „wzięła początek droga bohaterki”.
 }}
 
 {{opracowanie
@@ -215,13 +215,13 @@ Gwiazda wraca w trzecim znaczeniu. Pantera pytała, „gdzie jest” gwiazda Dan
 {{opracowanie
 ### Za drzwiami
 
-Za zamkniętymi oczami pojawia się „przestrzeń”, w której Dante jest sam przed ogromnymi drzwiami. Zza nich dochodzą żar i „bezkresny lament”. Drzwi ustępują bez oporu, a w środku kryją się „tysiące, dziesiątki tysięcy krzyków”. Dante chwyta spośród nich kilka dłoni. Po jego ręce „pną się dzieje grzechów, każdy naznaczony innym piętnem”, a jakiś głos pyta: „Czyś gotów dzielić ból?”. Dante wyciąga Grzeszników „z całych sił”. Ból skręca mu mięśnie i kości, aż osuwa się w kałużę krwi, która zmienia się w „trzy skrzepy”. Potem ból znika — „pstryk — jak po wyłączeniu przełącznika”.
+Za zamkniętymi oczami pojawia się „przestrzeń”, w której Dante jest sam przed ogromnymi drzwiami. Zza nich dochodzą żar i bezkresny lament. Drzwi ustępują bez oporu, a w środku kryją się „tysiące, dziesiątki tysięcy krzyków”. Dante chwyta spośród nich kilka dłoni. Po jego ręce „pną się dzieje grzechów, każdy naznaczony innym piętnem”, a jakiś głos pyta: „Czyś gotów dzielić ból?”. Dante wyciąga Grzeszników „z całych sił”. Ból skręca mu mięśnie i kości, aż osuwa się w kałużę krwi, która zmienia się w „trzy skrzepy”. Potem ból znika — „pstryk — jak po wyłączeniu przełącznika”.
 }}
 
 ## Nawiązania literackie i kulturowe
 
 {{model
-Ogromne drzwi, zza których dochodzą żar, lament i krzyk niezliczonych dusz, przypominają bramę Piekła z III pieśni [[boska-komedia|Boskiej komedii]]. Za nią Dante słyszy „westchnienia, płacze i jęki”. Tutaj to Dante otwiera bramę, ale nie po to, żeby wejść, tylko żeby wyciągnąć grzeszników na zewnątrz.
+Ogromne drzwi, zza których dochodzą żar, lament i krzyk niezliczonych dusz, przypominają bramę Piekła z III pieśni [[boska-komedia|Boskiej komedii]]. Za nią poeta Dante słyszy *westchnienia, płacze i jęki*. Tutaj to Dante otwiera bramę, ale nie po to, żeby wejść, tylko żeby wyciągnąć grzeszników na zewnątrz.
 }}
 
 {{model

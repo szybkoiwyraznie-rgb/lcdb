@@ -3,7 +3,7 @@ typ: pojecie
 slug: fikserzy
 tytul: Fikserzy
 rodzaj: obyczaj
-postacie: [don-quixote, dante, yuri, ishmael]
+postacie: [don-quixote, dante, yuri, ishmael, aya, hopkins, vergilius, faust]
 tagi: [fikserzy, miasto]
 utworzono: 2026-11-27
 ---
@@ -29,5 +29,27 @@ Yuri lekko kiwa głową, a w powietrzu zawisa ciężkie westchnienie Ishmael.
 }}
 
 {{opracowanie
-W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Don Quixote: [[yuri|Yuri]], „Fikser 8. stopnia”. Fikserzy mają więc stopnie. Don Quixote powtarza swój obraz: od Fikserów „bije woń szlachetnych bohaterów”. [[ishmael|Ishmael]] mu zaprzecza: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Yuri nie broni ani jednego, ani drugiego obrazu. Mówi tylko, że „na razie” pracuje „na kontrakcie” i liczy na jego przedłużenie ([[pierwszy-loch|Pierwszy loch]]). Jej przykład bliższy jest słowom Ishmael niż marzeniom Don Quixote.
+W Etapie 1-5 do autobusu wsiada pierwsza Fikserka, którą Dante poznaje poza Don Quixote: [[yuri|Yuri]], podpisana jako Fikser 8. stopnia. Fikserzy mają więc stopnie. Don Quixote powtarza swój obraz: od Fikserów „bije woń szlachetnych bohaterów”. [[ishmael|Ishmael]] mu zaprzecza: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką”. Yuri nie broni ani jednego, ani drugiego obrazu. Mówi tylko, że „na razie” pracuje „na kontrakcie” i liczy na jego przedłużenie ([[pierwszy-loch|Pierwszy loch]]). Jej przykład bliższy jest słowom Ishmael niż marzeniom Don Quixote.
+}}
+
+## Biuro Yuri
+
+{{opracowanie
+Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]] i [[hopkins|Hopkins]]. [[faust|Faust]] mówi, że są „z tego samego biura co pani Yuri”. Fikserzy mają więc nie tylko stopnie, ale i biura, które ich zatrudniają. Aya i Hopkins to „doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. [[vergilius|Vergilius]] „specjalnie załatwił” ich jako przewodników. Biuro Fikserów można więc wynająć do prowadzenia wypraw. Hopkins wita Vergiliusa z zachwytem jako Szkarłatne Spojrzenie, o którym wiele słyszał ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Wśród Fikserów sława ma znaczenie, a Vergilius jest dla nich kimś znanym.
+}}
+
+## Popychadła z samego dołu
+
+{{opracowanie
+W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystkich. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]). Stopień mówi więc o pozycji Fiksera, a ósmy leży na samym dole. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają właśnie ten stopień. Obraz Fikserów jako obrońców Miasta, który maluje [[don-quixote|Don Quixote]], oddala się jeszcze bardziej. Bliższe prawdy są słowa [[ishmael|Ishmael]], że „zalatuje od nich marną pensyjką”.
+}}
+
+## Pióro w biurze
+
+{{opracowanie
+W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” oczekiwali tylko, by prowadziła i wiedziała, jak walczyć z [[anomalie|Anomaliami]]. Gdy Yuri przyznaje, że czegoś nie zna, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. [[aya|Aya]] mówi tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Przy [[vergilius|Vergiliusie]] Hopkins był uprzejmy i pełen zapału. Ostrzeżenie Vergiliusa przed „popychadła z samego dołu” się sprawdza.
+}}
+
+{{opracowanie
+W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szczerze mówiąc, to cud, że w ogóle przyjęli cię do naszego biura”. Biuro kupiło „pewien drogi sprzęt”, maski przeciwgazowe, ale nie dla niej. Yuri wie, że „bez żadnych znajomości trudno, żeby biuro mnie doceniło”. Na zarzut tchórzostwa Hopkins odpowiada: „Fikser i tchórzostwo? Nie gadaj bzdur” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Fikser, który ucieka, by przeżyć, nie jest dla niego tchórzem. Vergilius radził, by Fikserów 8. stopnia „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
 }}

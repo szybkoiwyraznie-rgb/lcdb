@@ -31,6 +31,9 @@ const TRANSLIT = {
 export function slugify(tytul) {
   return String(tytul)
     .replace(/[ąćęłńóśźżĄĆĘŁŃÓŚŹŻ]/g, (ch) => TRANSLIT[ch] ?? ch)
+    // Pozostałe znaki diakrytyczne (makrony w „Ryōshū”, akcenty) zdejmujemy po rozkładzie NFD.
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
@@ -51,6 +54,8 @@ export const TRASY = {
   kontekst: 'kontekst',
   pojecie: 'pojecie',
   tozsamosc: 'tozsamosc',
+  przeciwnik: 'przeciwnik',
+  anomalia: 'anomalia',
 };
 
 /** Trasa LISTY dla typu strony (np. postac → #/postacie). */
@@ -66,6 +71,8 @@ export const LISTY = {
   kontekst: 'konteksty',
   pojecie: 'pojecia',
   tozsamosc: 'tozsamosci',
+  przeciwnik: 'przeciwnicy',
+  anomalia: 'anomalie',
 };
 
 /** Dział Grzeszników (ADR 0023): galeria dwunastki, osobno od listy pozostałych postaci. */
@@ -89,6 +96,12 @@ export function hrefFiltru(typ, pole, wartosc) {
 }
 
 /** Href konkretnego boksu na stronie — chip hipotezy prowadzi wprost do niej. */
-export function hrefKotwicy(slug, typ, kotwica) {
-  return `${hrefDlaSlug(slug, typ)}#${kotwica}`;
+export function hrefKotwicy(slug, typ, kotwica, podstrona = null) {
+  const baza = podstrona ? hrefPodrozy(slug, podstrona) : hrefDlaSlug(slug, typ);
+  return `${baza}#${kotwica}`;
+}
+
+/** Podstrona Podróży postaci w jednym rozdziale (ADR 0028): `#/postac/gregor/canto-i-nieprzynalezny`. */
+export function hrefPodrozy(slug, slugRozdzialu) {
+  return `${hrefDlaSlug(slug, 'postac')}/${encodeURIComponent(slugRozdzialu)}`;
 }

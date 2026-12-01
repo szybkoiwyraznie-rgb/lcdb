@@ -12,11 +12,15 @@ import { renderChronologia } from './chronologia.js';
 import { renderRozdzialy, renderRozdzial, renderEpizod } from './render-epizod.js';
 import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
-import { renderGrzesznicy, renderGrzesznik, renderTozsamosc } from './render-grzesznicy.js';
-import { czyGrzesznik } from './registry.js';
+import { renderGrzesznicy, renderGrzesznik, renderTozsamosc, pasekGrzesznika } from './render-grzesznicy.js';
+import { renderPodrozRozdzialu, oznaczenieRozdzialu } from './render-podroz.js';
+import { hrefPodrozy } from './links.js';
+import { renderPostac } from './render-postac.js';
+import { renderPrzeciwnik } from './render-przeciwnik.js';
+import { czyGrzesznik, czyKartaPrzeciwnika } from './registry.js';
 import { renderLista, renderHipotezy, renderTagi, renderTag } from './render-listy.js';
 import { renderSzukaj } from './render-szukaj.js';
-import { renderCoNowego, renderOBazie } from './render-o-bazie.js';
+import { renderCoNowego, renderCoNowegoArchiwum, renderOBazie } from './render-o-bazie.js';
 
 export function wyrenderujWidok(dopasowanie) {
   const { nazwa, parametry, zapytanie } = dopasowanie;
@@ -52,8 +56,18 @@ export function wyrenderujWidok(dopasowanie) {
       const en = dajStrone(parametry.slug);
       tytulStrony(en?.tytul ?? nazwaTypu(parametry.typ));
       if (en && en.typ === parametry.typ && czyGrzesznik(en)) return renderGrzesznik(en);
+      if (en && en.typ === 'postac' && parametry.typ === 'postac') return renderPostac(en);
       if (en && en.typ === 'tozsamosc' && parametry.typ === 'tozsamosc') return renderTozsamosc(en);
+      if (en && czyKartaPrzeciwnika(en) && en.typ === parametry.typ) return renderPrzeciwnik(en);
       return renderEncja(parametry.typ, parametry.slug);
+    }
+    case 'podroz': {
+      // Podróż postaci w jednym rozdziale (ADR 0028).
+      const en = dajStrone(parametry.slug);
+      const r = dajStrone(parametry.rozdzial);
+      tytulStrony(en && r ? `${en.tytul} — ${oznaczenieRozdzialu(r)}` : 'Podróż');
+      const pasek = en && czyGrzesznik(en) ? pasekGrzesznika(en, { hrefStrony: hrefPodrozy(en.slug, parametry.rozdzial) }) : '';
+      return en ? renderPodrozRozdzialu(en, parametry.rozdzial, { pasek }) : nieZnalesc(`postac/${parametry.slug}`);
     }
     case 'lista':
       tytulStrony(nazwaTypu(parametry.typ, true));
@@ -73,6 +87,9 @@ export function wyrenderujWidok(dopasowanie) {
     case 'co-nowego':
       tytulStrony('Ostatnio opowiedziane');
       return renderCoNowego();
+    case 'co-nowego-archiwum':
+      tytulStrony(`Ostatnio opowiedziane — archiwum, część ${parametry.numer}`);
+      return renderCoNowegoArchiwum(parametry.numer);
     case 'o-bazie':
       tytulStrony('Jak czytać kronikę');
       return renderOBazie();
@@ -89,7 +106,8 @@ function aktywnyKluczMenu(dopasowanie) {
   if (nazwa === 'hipotezy') return 'hipotezy';
   if (nazwa === 'grzesznicy') return 'grzesznicy';
   if ((nazwa === 'lista' || nazwa === 'encja') && parametry.typ === 'tozsamosc') return 'grzesznicy';
-  if (nazwa === 'encja' && parametry.typ === 'postac' && czyGrzesznik(dajStrone(parametry.slug))) return 'grzesznicy';
+  if ((nazwa === 'encja' || nazwa === 'podroz') && (parametry.typ ?? 'postac') === 'postac' && czyGrzesznik(dajStrone(parametry.slug))) return 'grzesznicy';
+  if (nazwa === 'podroz') return 'postac';
   if (nazwa === 'lista' || nazwa === 'encja') return parametry.typ;
   return '';
 }

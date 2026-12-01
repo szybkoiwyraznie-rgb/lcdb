@@ -16,119 +16,118 @@ frakcje: [limbus-company]
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez który opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Imię **Dante** nadaje mu dopiero [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]] — on sam go nie podaje i początkowo nie reaguje na nie inaczej niż zdumieniem. [[outis|Outis]] nazywa go niepewnie „Panem Zegarowym Dowódcą”, a według plotki powtarzanej przez [[gregor|Gregora]] ma być „przyszłym szefem” przybyszów z [[mephistopheles|autobusu]].
-}}
-
-## Głowa bez ust
-
-{{dostawa
-:::zapis
-**Lew:** Ha, ha, wygląda na to, że ten łeb nie ma nawet ust?
-**Wilk:** No. Słychać tylko tykanie. Ciekawe, czy w środku chociaż wrzeszczy?
-:::
+Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Imię **Dante** nadaje mu dopiero [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce wszyscy mówią do niego „Kierowniku”.
 }}
 
 {{opracowanie
-Napastnicy słyszą jedynie tykanie, które przyspiesza, gdy Dante cierpi. Mimo to zapis przytacza jego kwestie i myśli, a rozmówcy — od [[pantera|Pantery]] po Faust — wyraźnie go rozumieją. Pantera stwierdza, że ofiara „zdążyła wymienić głowę”, a Faust — że „zdążył pan ukryć głowę”.
+Obcy słyszą od niego tylko tykanie, które przyspiesza, gdy Dante cierpi. Grzesznicy rozumieją jego słowa, a [[vergilius|Vergilius]] nie, więc z nim Dante porozumiewa się gestami albo przez Faust. [[utracona-pamiec-dantego|Pamięć]] wymyka mu się od pierwszych chwil. Nie wie, kim był ani jak wyglądało jego życie, „zanim wymieniono mi głowę”. Postanawia więc zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz”. Jest Kierownikiem, który dopiero uczy się kierować. Częściej pyta, niż rozkazuje, wzdycha nad towarzyszami („Czemu oni są tacy pokręceni…”) i płaci za ich życie bólem, gdy [[cofanie-zegara|cofa zegar]].
 }}
 
-## Pamięć
+## Podróż
+
+### Prolog
 
 {{opracowanie
-[[utracona-pamiec-dantego|Pamięć]] wymyka się Dantemu od pierwszych kwestii. Jeszcze przed przybyciem autobusu zauważa „zanik pamięci”, nie wie, dlaczego go atakują, i nie pamięta, gdzie było to, o co pyta Pantera. Po zawarciu kontraktu, w pół gniewnego zdania, nie wie już, co robił i gdzie był. Zostaje mu tylko poczucie, że stał „u progu niezwykle ważnej chwili”. Faust kładzie to na karb głowy: „Z taką głową pamięć nie może być w całości”.
+Napastnicy w lesie śmieją się, że jego „łeb nie ma nawet ust” i że „słychać tylko tykanie”. [[pantera|Pantera]] drwi: „W międzyczasie zdążyłeś wymienić głowę”, a Faust, że „zdążył pan ukryć głowę”. Jeszcze przed przybyciem autobusu Dante zauważa u siebie „zanik pamięci”. Nie wie, dlaczego go atakują, i nie pamięta, gdzie było to, o co pyta Pantera. Po zawarciu kontraktu, w pół gniewnego zdania, nie wie już, co robił i gdzie był. Zostaje mu tylko poczucie, że stał „u progu niezwykle ważnej chwili”. Faust kładzie to na karb głowy: „Z taką głową pamięć nie może być w całości” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
 }}
 
 {{model pewnosc=40 pytanie="Czy utrata pamięci Dantego jest ceną kontraktu, a nie tylko skutkiem zegarowej głowy?"
-Faust tłumaczy luki w pamięci głową. Najostrzejsze zerwanie przychodzi jednak tuż po kontrakcie — po „szczęknięciu” w głowie i łańcuchach — więc sam kontrakt mógł zabrać część dawnego życia. Przesłanki są na razie słabe, bo zanik zaczął się już wcześniej, w trakcie napaści.
+Faust tłumaczy luki w pamięci głową. Najostrzejsze zerwanie przychodzi jednak tuż po kontrakcie — gdy coś w jego głowie szczęka i pojawiają się łańcuchy — więc sam kontrakt mógł zabrać część dawnego życia. Przesłanki są na razie słabe, bo zanik zaczął się już wcześniej, w trakcie napaści.
 }}
 
 {{opracowanie
-Po przegranej walce Dante sam łączy swoją niepamięć z [[kontrakt-z-dantem|kontraktem]]: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości”. Gdy zostaje bez obrońców, pyta wprost: „Czyli… tak umrę?”.
-}}
-
-## Kierownik
-
-{{dostawa
-:::zapis
-Właśnie w ten sposób walka toczy się pod dyktando rozkazów Kierownika.
-:::
+W walce nikt jeszcze nie nadaje mu tytułu. Faust mówi do niego „pan”, a Outis dopiero szuka właściwego słowa („Zega… ekhm”, „Panie Zegarowy Dowódco…?”). Objaśnienia towarzyszące pierwszemu starciu mówią jednak, że walka „toczy się pod dyktando rozkazów Kierownika”, a tych, którym wydaje rozkazy, nazywają Grzesznikami. Tak też układa się zależność zawarta w kontrakcie: siedmioro z autobusu walczy za Dantego, „o ile wyda im pan właściwe rozkazy”. Po przegranej walce Dante sam łączy swoją niepamięć z kontraktem: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości”. Gdy zostaje bez obrońców, pyta wprost: „Czyli… tak umrę?” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 {{opracowanie
-W dialogu nikt nie nadaje Dantemu tytułu. [[faust|Faust]] mówi do niego „pan”, a [[outis|Outis]] dopiero szuka właściwego słowa („Zega… ekhm”, „Panie Zegarowy Dowódco…?”). Objaśnienia towarzyszące pierwszemu starciu nazywają go wprost Kierownikiem, a tych, którym wydaje rozkazy — Grzesznikami. Tak też układa się zależność zawarta w [[kontrakt-z-dantem|kontrakcie]]: siedmioro z [[mephistopheles|autobusu]] walczy za Dantego, „o ile wyda im pan właściwe rozkazy”.
-}}
-
-## W autobusie
-
-{{opracowanie
-W autobusie Dante zostaje Kierownikiem już w rozmowie: tak nazywają go [[gregor|Gregor]] i [[vergilius|Vergilius]] („Kierowniku Dante”). Jego słowa słyszą tylko Grzesznicy — [[faust|Faust]] wyjaśnia, że może mówić do jednej osoby albo do wszystkich naraz, ale Vergilius słyszy tylko tykanie. Z nim Dante porozumiewa się gestami albo przez Faust ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+W autobusie zostaje Kierownikiem już w rozmowie: tak nazywają go Gregor i Vergilius („Kierowniku Dante”). Jego słowa słyszą tylko Grzesznicy. Faust wyjaśnia, że może mówić do jednej osoby albo do wszystkich naraz, ale Vergilius słyszy tylko tykanie ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Wiele w nim jeszcze z przypadkowego przybysza: odpowiada niepewnie, pyta, czemu niby ma iść do piekła, i o mało nie kłania się pierwszy Outis. Zgadza się na wyprawę dopiero wtedy, gdy Faust obiecuje mu „wyryć [[aspekt|Aspekt]]”. Na koniec potwierdza się, że ból, który czuł w lesie, był ceną za życie Grzeszników: ożywają, bo on „cofnął zegar” ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 {{opracowanie
-Wiele w nim jeszcze z przypadkowego przybysza: odpowiada niepewnie, pyta, czemu niby ma iść do piekła, i o mało nie kłania się pierwszy [[outis|Outis]]. Zgadza się na wyprawę dopiero wtedy, gdy Faust obiecuje mu „wyryć [[aspekt|Aspekt]]”. Na koniec potwierdza się, że ból, który czuł w lesie, był ceną za życie Grzeszników: ożywają, bo on „cofnął zegar” ([[zakres-obowiazkow|Zakres obowiązków]]).
-}}
-
-## W drodze
-
-{{dostawa
-> Chyba powoli przywykam do walki u boku Grzeszników. Ale czy oni przywykają do mnie u swojego boku, to już chyba zupełnie inna sprawa…
+Sam przyznaje, że „chyba powoli przywyka” do walki u boku Grzeszników, ale czy oni przywykają do niego, „to już chyba zupełnie inna sprawa”. Vergilius go chwali: „Bardziej się pan nadaje niż przedtem”. Dante pyta, czy nie trzeba ścigać uciekających wrogów. Podczas sporu [[ishmael|Ishmael]] z Faust o kontrakt z firmą tylko się przysłuchuje. Odzywa się dopiero przy autobusie, który ma być „głodny” („Autobus jest głodny?”), i przy [[lustro|Lustrze]] („Co niby się wydobywa?”). Odpowiedzi nie dostaje ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 {{opracowanie
-Dante zaczyna oswajać się z rolą Kierownika, choć nie wie, czy Grzesznicy oswajają się z nim. [[vergilius|Vergilius]] chwali go, że „bardziej się nadaje niż przedtem”. Dante pyta, czy nie trzeba ścigać uciekających wrogów. Podczas sporu [[ishmael|Ishmael]] z [[faust|Faust]] o kontrakt z firmą tylko się przysłuchuje. Odzywa się dopiero przy autobusie, który ma być „głodny” („Autobus jest głodny?”), i przy [[lustro|Lustrze]] („Co niby się wydobywa?”). Odpowiedzi nie dostaje ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+„Z Lustra wyłoniły się możliwości”, a Faust mówi, że to on ma nimi kierować: będzie „nakładał” na Grzeszników [[tozsamosci|Tożsamości]] z lustrzanych światów „w najskuteczniejszym momencie”. Dante dziwi się, „jakim cudem ja z przeszłości wpakowałem się w coś takiego” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Gdy po walce okazuje się, że autobus przebiłby się i bez niej, pyta oburzony: „To po co to wszystko robiłem?”. Vergilius wyznacza mu granice: ma „kierować” Grzesznikami, a o drodze decyduje przewodnik. Protest Dantego („Mam bez szemrania słuchać typa, z którym nawet nie da się pogadać?”) nie dociera do Vergiliusa, bo Faust mówi mu, że to „nic szczególnego”. Pytanie, dokąd jadą, zagłusza ruszający autobus ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 
-## Kierować, nie prowadzić
+### Canto I
 
-{{dostawa
-> Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować. Jakim cudem ja z przeszłości wpakowałem się w coś takiego…
+{{opracowanie
+Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje Gregora i obraża go mimochodem. Chce rozdzielić kłócących się, ale zdąży powiedzieć tylko „Moi drodzy…”. Nie wie też, jak wskrzesza się Grzeszników, choć wszyscy są pewni, że to zrobi. Pod okiem Faust pierwszy raz świadomie cofa zegar: za drzwiami, które widzi tylko on, chwyta dłonie Grzeszników i płaci za nich bólem ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy ma to powtórzyć dla [[sinclair|Sinclaira]], odmawia, ale gdy Vergilius zaczyna grozić Outis, ustępuje. Ustępuje, bo, jak mówi, „nie mogę pozwolić, by awantura jeszcze urosła”, i liczy, że jedno wskrzeszenie boli mniej niż dwanaście. Potem postanawia: „więcej nie będę opisywać bólu” ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
 
 {{opracowanie
-[[faust|Faust]] składa w ręce Dantego rozwój Grzeszników: to on będzie „nakładał” na nich [[tozsamosci|Tożsamości]] z lustrzanych światów „w najskuteczniejszym momencie” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Gdy po walce okazuje się, że autobus przebiłby się i bez niej, Dante pyta oburzony: „To po co to wszystko robiłem?”. [[vergilius|Vergilius]] wyznacza mu granice: ma „kierować” Grzesznikami, a o drodze decyduje przewodnik. Protest Dantego, że ma słuchać kogoś, „z kim nawet nie da się pogadać”, nie dociera do Vergiliusa, bo Faust mówi mu, że to „nic szczególnego”. Pytanie, dokąd jadą, zagłusza ruszający autobus ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
-}}
-
-## Cofnąć zegar
-
-{{opracowanie
-W Etapie 1-1 Dante próbuje być Kierownikiem, ale nie wie, jak. Zagaduje [[gregor|Gregora]] i obraża go mimochodem. Chce rozdzielić kłócących się, ale zdąży powiedzieć tylko „Moi drodzy…”. Nie wie też, jak wskrzesza się Grzeszników, choć wszyscy są pewni, że to zrobi. Pod okiem [[faust|Faust]] pierwszy raz świadomie [[cofanie-zegara|cofa zegar]]: za drzwiami, które widzi tylko on, chwyta dłonie Grzeszników i płaci za nich bólem ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy ma to powtórzyć dla [[sinclair|Sinclaira]], odmawia, ale gdy [[vergilius|Vergilius]] zaczyna grozić [[outis|Outis]], ustępuje. Robi to, „żeby awantura nie urosła”, licząc, że jedno wskrzeszenie boli mniej niż dwanaście. Postanawia, że „więcej nie będzie opisywać bólu” ([[zasada-pierwsza|Zasada pierwsza]]).
-}}
-
-## Trzymać język za zębami
-
-{{opracowanie
-Po „prośbie, która brzmiała jak groźba”, Dante przeszedł „pod rząd kilka męczarni gorszych od śmierci”. W autobusie panuje potem niemiła cisza, a Dante postanawia „trzymać język za zębami”. Na słowa o paliwie wyobraża sobie stację benzynową. Plan [[vergilius|Vergiliusa]] okazuje się zupełnie inny ([[zasada-druga|Zasada druga]]).
-}}
-
-## Pod przymusem
-
-{{opracowanie
-Dante uczestniczy w karmieniu autobusu, choć go nie rozumie. Mówi „zaczynamy układać” pokonanych przed Mephistophelesem, i to „z jakiegoś powodu”, którego nie zna. Widok przeżuwanych ludzi skłania go do pytania, jak Grzesznicy „tu trafili”: „Nikogo z was nie zatrudniono pod przymusem, prawda?”. W myślach przyznaje, że jego samego „w zasadzie zatrudniono pod przymusem”, i mówi, że nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]; [[zegarowa-glowa|Zegarowa głowa]]).
-}}
-
-## Czym jest ten autobus
-
-{{opracowanie
-Dante „podziwia” Mephistophelesa, który „rozprawiał się z ciałami sprawniej niż Grzesznicy”, i w końcu pyta, czym jest autobus. Zgaduje, że jeździ „na krwi albo białku”. Wyjaśnienia [[faust|Faust]] o [[enkefalina|Enkefalinie]] przyjmuje bez sprzeciwu, sam łączy je z rozkazem Vergiliusa, a z reszty „niewiele wchodziło mu do głowy”. Kwituje to tylko: „…Skomplikowana sprawa” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
-}}
-
-## Taki, jaki jestem teraz
-
-{{opracowanie
-W Etapie 1-5 Dante dowiaduje się, dokąd jedzie: do [[filie-l-corp|dawnych filii L Corp.]], „pierwszego lochu”. Dowiaduje się też, że [[zlote-galezie|Złote Gałęzie]] pozwolą mu „wyryć [[aspekt|Aspekt]]”. Na to słowo znów boli go głowa. Pyta, co zamierzało zrobić „tamto ‘ja’”, i postanawia zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Słowo [[ego|E.G.O]] jest dla niego kolejnym nieznanym. Nie dopytuje jednak, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie”. Udaje, że nie widzi, jak drgają kąciki oczu Gregora, który próbuje być miły. Na koniec przyznaje: „Do tych ludzi… chyba nigdy nie przywyknę” ([[pierwszy-loch|Pierwszy loch]]).
-}}
-
-## Informacje, które Kierownik powinien znać
-
-{{opracowanie
-W Etapie 1-7 Dante dowiaduje się od [[gregor|Gregora]], że [[gniazda|Gniazda]], czyli „w praktyce serce danego Dystryktu”, toczyły ze sobą wojny. Na pytanie, czy tak go ciekawi wojna, odpowiada, że „zbiera informacje, które Kierownik chyba powinien znać”. Gregor radzi mu jednak: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Dante postanawia nie dopytywać, choć wciąż ciekawi go, „co go spotkało” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+Po „prośbie, która brzmiała jak groźba”, przeszedł „pod rząd kilka męczarni gorszych od śmierci”. W autobusie panuje potem niemiła cisza, a Dante postanawia „trzymać język za zębami”. Na słowa o paliwie wyobraża sobie stację benzynową. Plan Vergiliusa okazuje się zupełnie inny ([[zasada-druga|Zasada druga]]).
 }}
 
 {{opracowanie
-Po walce pyta [[faust|Faust]] o autobus i przeżywa coś nowego. Faust odpowiada na myśl, której on nie wypowiedział. Dante zastanawia się, czy jego „zegar się zepsuł”, a Faust mówi: „Tyle wiem i bez tykania” ([[zegarowa-glowa|Zegarowa głowa]]). Na koniec wzdycha nad towarzyszami: „Czemu oni są tacy pokręceni…”. Gregor przyznaje, że „myślą podobnie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+W karmieniu autobusu uczestniczy, choć go nie rozumie. Mówi „zaczynamy układać” pokonanych przed Mephistophelesem, i to „z jakiegoś powodu”, którego nie zna. Widok przeżuwanych ludzi skłania go do pytania, jak Grzesznicy „tu trafili”: „Nikogo z was nie zatrudniono pod przymusem, prawda?”. W myślach przyznaje, że jego samego „w zasadzie zatrudniono pod przymusem”, i mówi, że nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]).
+}}
+
+{{opracowanie
+„Podziwia” Mephistophelesa, który „rozprawiał się z ciałami sprawniej niż Grzesznicy”, i w końcu pyta, czym jest autobus. Zgaduje, że jeździ „na krwi albo białku”. Wyjaśnienia Faust o [[enkefalina|Enkefalinie]] przyjmuje bez sprzeciwu, sam łączy je z rozkazem Vergiliusa, a z reszty, jak przyznaje, „niewiele z tego wchodziło mi do głowy”. Kwituje to tylko: „…Skomplikowana sprawa” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+{{opracowanie
+Dowiaduje się, dokąd jedzie: do [[filie-l-corp|dawnych filii L Corp.]]. Faust mówi: „To nasz pierwszy loch”. Dowiaduje się też, że [[zlote-galezie|Złote Gałęzie]] pozwolą mu „wyryć Aspekt”. Na to słowo znów boli go głowa. Pyta, co zamierzało zrobić „tamto »ja«”, i postanawia zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz”. Słowo [[ego|E.G.O]] jest dla niego kolejnym nieznanym. Nie dopytuje jednak, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie”. Udaje, że nie widzi, jak drgają kąciki oczu Gregora, który próbuje być miły. Na koniec przyznaje: „Do tych ludzi… chyba nigdy nie przywyknę” ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+Od Gregora dowiaduje się, że [[gniazda|Gniazda]], czyli „w praktyce serce danego Dystryktu”, toczyły ze sobą wojny. Na pytanie, czy tak go ciekawi wojna, odpowiada: „zbieram informacje, które Kierownik chyba powinien znać…”. Gregor radzi mu jednak: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Dante postanawia nie dopytywać, choć wciąż ciekawi go, „co go spotkało” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+Po walce pyta Faust o autobus i przeżywa coś nowego. Faust odpowiada na myśl, której on nie wypowiedział. Dante zastanawia się, czy jego „zegar się zepsuł”, a Faust mówi: „Tyle wiem i bez tykania”. Na koniec wzdycha nad towarzyszami: „Czemu oni są tacy pokręceni…”. Gregor przyznaje: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{opracowanie
+Za oknem widzi „robacze głowy” i zauważa, że w przeciwieństwie do tych, których dotąd spotkali, ci ludzie „mają części ciała jak u owadów”. Dostrzega też, że mina Gregora „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Pyta wprost: „Gregor, znasz ich?”, ale Ishmael odpowiada, że „nie pora na wspominki”. Z Rodion, która cieszy się, że Dante ma „zegar zamiast głowy”, nie dyskutuje. Gdy rozmowa nic nie daje, uznaje: „Chyba nie da się tego załatwić rozmową…” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{opracowanie
+U celu nie może uwierzyć własnym oczom: „To jest… dawne L Corp.?”. Na widok czekających pyta: „Hę, a to co za nowe twarze…”. Gdy Vergilius oznajmia, że dalej z nimi nie idzie, dziwi się: „Hę? Tak nagle?”. Słyszy w odpowiedzi: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
+{{opracowanie
+Przed zejściem do filii Vergilius bierze go na stronę. Dante nie wie, co znaczy „8. stopnia”, i słyszy: „popychadła z samego dołu”. Ostrzeżenie „wykorzystywać, ale nie polegać” przekłada na prostsze słowa: „Chcesz powiedzieć, że nie można im ufać”, i kiwa głową. Słyszy też, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać” ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
+{{opracowanie
+W filii widzi „małe nieporozumienie” między Faust a Fikserami, którzy nie wiedzą, że Grzesznicy wracają do życia, ale postanawia „siedzieć cicho”. Gdy Outis przeprasza, że komenderuje, odpowiada niezręcznie: „A, n-nie, nic się nie stało. Schodźmy” ([[smrod-z-podziemi|Smród z podziemi]]). Na widok lodowatej twarzy Hopkinsa przechodzą go „ciarki” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+{{opracowanie
+Widzi wypchane kieszenie Hopkinsa, ale postanawia „nie dawać po sobie poznać, że to widzę” ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]). Na prośbę Faust zamyka oczy i odszukuje w ciemności gwiazdę prawdy. Gdy ją widzi, mówi: „Jaka… piękna”. Dzięki niej może cofać zegar także w lochu, ale płaci za to sam: „…Mój ból nikogo nie obchodzi?”, „Ja tu zaraz umrę…”. Hopkins patrzy na jego głowę „z chciwością”, a Dante łapie się za nią ([[gwiazda-prawdy|Gwiazda prawdy]]).
+}}
+
+{{opracowanie
+Gdy macka Anomalii zabija Ayę, Dante widzi łzy Yuri: „Żal mi jej było, ale…”. Mówi wprost: „…Yuri, Hopkinsa i Ayi nie mogę wskrzesić”, i każe szykować się do walki, żeby nie było „kolejnych ofiar” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce pyta, gdzie podziało się ciało Anomalii, i nie dokłada Yuri „zbędnych słów” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Na kolejnym piętrze Faust znów każe mu spojrzeć na gwiazdę. Dante odpowiada: „Coś za wygodnie się mną posługujecie…” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają tylko Yuri w masce i Dante. Pociesza ją: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”, choć wie, że „Yuri słyszy tylko tykanie”. Na jej kamienną twarz nie wie, co powiedzieć, „więc postanowiłem milczeć” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta tylko: „Ofiary z ludzi…?”, a na końcu mówi: „…Chodźmy” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[faust|Faust]].** Pierwsza nazwała go Dantem i prowadzi go przez wszystko, czego nie rozumie: kontrakt, Lustro, cofanie zegara, Enkefalinę. Odpowiada mu, czasem nawet na myśli, ale nigdy nie mówi wszystkiego.
+}}
+
+{{opracowanie
+**[[vergilius|Vergilius]].** Nie słyszy go, a mimo to wyznacza mu rolę i jej granice. Dante ma słuchać, jak sam mówi, „typa, z którym nawet nie da się pogadać”. Gdy Dante się wzbrania, Vergilius grozi, a Dante ustępuje. Przed lochem mówi Dantemu w cztery oczy, że może jest „jedynym w tym autobusie, z kim da się normalnie porozmawiać”.
+}}
+
+{{opracowanie
+**[[gregor|Gregor]].** Jeden z pierwszych, którzy mówią do niego „Kierowniku”, i ten, z którym Dante rozmawia najswobodniej: o Gniazdach, o wojnie, o tym, czy lepiej czegoś nie wiedzieć. Na koniec obaj przyznają, że o reszcie Grzeszników myślą podobnie.
+}}
+
+{{opracowanie
+**Grzesznicy.** Ożywają, bo on cofa zegar i płaci za nich bólem. Słyszą jego słowa, ale nie zawsze go słuchają. Dante nie wie jeszcze, czy przywykają do niego tak, jak on do nich.
 }}
 
 ## Imię

@@ -24,13 +24,13 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] uznaje, że [[dante|Dante]] dowodzi „lepiej niż przedtem”, i nie każe ścigać wrogów, którzy uciekli, bo autobus „i tak tamtędy jedzie”. Po kolejnej walce [[ishmael|Ishmael]] wypowiada posłuszeństwo. Miała „iść naprzód”, a widzi tylko „bezsensowną przemoc”, więc myśli o innej pracy. [[faust|Faust]] przypomina jej, że kontraktu z firmą nie da się zerwać i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to bowiem coś więcej niż środek transportu: jest „zawsze głodny”, a z tego, co „spożywa”, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantemu]]: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”, i nie każe ścigać wrogów, którzy uciekli: „I tak tamtędy jedziemy”. Po kolejnej walce [[ishmael|Ishmael]] wypowiada posłuszeństwo. Miała „iść naprzód”, a widzi tylko bezsensowną przemoc („jak jakieś Szczury”), więc myśli o innej pracy. [[faust|Faust]] przypomina jej, że kontraktu z firmą nie da się zerwać i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to bowiem coś więcej niż środek transportu: „Mefi zawsze jest głodny”, a z tego, co „spożywa”, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-Autobus jedzie dalej tą samą drogą, którą uciekli chuligani. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma chuliganami tych samych trzech rodzajów co w Prezentacji ([[szczury|Szczury]]). Różni się tylko jeden z dwóch Wygłodniałych: zamiast słabiutkich uderzeń bije zwykłym obuchem ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Autobus jedzie dalej tą samą drogą, którą uciekli chuligani. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma chuliganami tych samych trzech rodzajów co w Prezentacji ([[szczury|Szczury]]). Różni się tylko jeden z dwóch [[wyglodnialy-chuligan|Wygłodniałych]]: zamiast słabiutkich uderzeń bije zwykłym obuchem ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 {{model pewnosc=55 pytanie="Czy w etapie „W drogę” Grzesznicy znów walczą z tymi, którzy uciekli?"

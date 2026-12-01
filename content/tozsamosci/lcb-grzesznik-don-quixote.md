@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: don-quixote
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-29-030-lcb-grzesznik-don-quixote-tozsamosc.md
-streszczenie: Don Quixote jako Grzesznica Limbus Company — ciosy „Pchnięcie z Rozbiegu” i „Dla Sprawiedliwości!”, słowa wielbicielki Fikserów, która woła „Naprzód, Rosynancie!”.
+streszczenie: Don Quixote jako Grzesznica Limbus Company — cios Pchnięcie z Rozbiegu i słowa wielbicielki Fikserów, która woła „Naprzód, Rosynancie!”.
 watki: [gdzie-jest-gwiazda]
 pojecia: [tozsamosci, fikserzy]
 konteksty: [don-kichot]
@@ -21,7 +21,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[don-quixote|Don Quixote]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]] i [[faust|Faust]]: „LCB Grzesznik” ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]). Wszystkie trzy ciosy to pchnięcia, które kłują: zwykłe „Pchnięcie”, „Pchnięcie z Rozbiegu” i trzeci, nazwany okrzykiem „Dla Sprawiedliwości!”. Tak walczy rycerz z kopią, który najpierw nabiera rozpędu. Zasłona nazywa się „Unik”, tak jak u Faust. Dwie zdolności, które działają same, nazywają się „Sprawiedliwy Odwet” i „Wsparcie”. Słowo „sprawiedliwość” wraca w nazwach dwa razy, tak jak w jej mowie: „Przemoc bez przyczyny nie zazna przebaczenia!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+Pierwsza [[tozsamosci|Tożsamość]] [[don-quixote|Don Quixote]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]] i [[faust|Faust]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]). Wszystkie trzy ciosy to pchnięcia, które kłują: zwykłe Pchnięcie, Pchnięcie z Rozbiegu i trzeci, nazwany jak okrzyk: Dla Sprawiedliwości! Tak walczy rycerz z kopią, który najpierw nabiera rozpędu. Zasłona nazywa się Unik, tak jak u Faust. Dwie zdolności, które działają same, nazywają się Sprawiedliwy Odwet i Wsparcie. Słowo „sprawiedliwość” wraca w nazwach dwa razy, tak jak w jej mowie: „Przemoc bez przyczyny nie zazna przebaczenia!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 ## Słowa
@@ -38,7 +38,7 @@ Gwiazdy świecą dziś jasno. Widzisz je, Mości Kierowniku?
 }}
 
 {{opracowanie
-Przedstawia się okrzykiem, jak w autobusie: „Jam jest Don Quixote!” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Do [[dante|Dantego]] mówi „Mości Kierowniku” i dawną polszczyzną, którą mówi zawsze. Rano ziewa, a „ranny ptaszek” to dla niej Kierownik, nie ona. W południe myśli o obiedzie i o „wybornej gospodzie”, którą wyszukała „Panna Rodia”, czyli [[rodion|Rodion]]. Ta sama Rodion woła na nią „Smarkulo” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Wieczorem pyta, czy Dante widzi gwiazdy, które „świecą dziś jasno”. Gwiazdy wracają w słowach drugiej z kolei Grzesznicy. Faust mówiła, że „niegdyś lubiła obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+Przedstawia się okrzykiem, jak w autobusie: „Jam jest Don Quixote!” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Do [[dante|Dantego]] mówi „Mości Kierowniku” i dawną polszczyzną, którą mówi zawsze. Rano ziewa, a „ranny ptaszek” to dla niej Kierownik, nie ona. W południe myśli o obiedzie: „Panna Rodia ponoć wyszukała wyborną gospodę, przeto nie mogę się doczekać!”. Panna Rodia to [[rodion|Rodion]]. Ta sama Rodion woła na nią „Smarkulo” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Wieczorem pyta, czy Dante widzi gwiazdy, które „świecą dziś jasno”. Gwiazdy wracają w słowach drugiej z kolei Grzesznicy. Faust mówiła: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 ### W rozmowie z Kierownikiem
@@ -53,7 +53,7 @@ Mości Kierowniku!!!!! Gdzieżeś mnie porzucił!!!!!!!!!!!
 }}
 
 {{opracowanie
-W rozmowie widać, skąd się wziął jej zachwyt nad Yuri. Don Quixote zbiera pamiątki po [[fikserzy|Fikserach]] jak wielbicielka: „Edycje limitowane, z niemałym trudem zdobyte!”. Ma przypinki i pyta Dantego, kto jest jego „ulubionym Fikserem”. Fikserzy to dla niej ci, którzy „wciąż gnają ku sprawiedliwości świata” i „lśnią olśniewająco”. Ishmael widzi w nich ludzi pracujących za „marną pensyjkę” ([[pierwszy-loch|Pierwszy loch]]). Gdy Kierownik o niej zapomina, krzyczy z wykrzyknikami, których nie da się policzyć: „Gdzieżeś mnie porzucił!!!!!!!!!!!”.
+W rozmowie widać, skąd się wziął jej zachwyt nad Yuri. Don Quixote zbiera pamiątki po [[fikserzy|Fikserach]] jak wielbicielka: „Edycje limitowane, z niemałym trudem zdobyte!”. Ma przypinki i pyta Dantego, kto jest jego „ulubionym Fikserem”. Fikserzy to dla niej ci, którzy „wciąż gnają ku sprawiedliwości świata” i „lśnią olśniewająco”. Ishmael widzi w nich ludzi pracujących za marne grosze: „Co najwyżej zalatuje od nich marną pensyjką” ([[pierwszy-loch|Pierwszy loch]]). Gdy Kierownik o niej zapomina, krzyczy z wykrzyknikami, których nie da się policzyć: „Gdzieżeś mnie porzucił!!!!!!!!!!!”.
 }}
 
 ### W drodze i w boju
@@ -88,7 +88,7 @@ Kch… Zapłacą… za to… zapłacą…
 }}
 
 {{opracowanie
-Po sukcesie zapewnia, że „nie będzie się pysznić”, bo „historia i tak to zapisze”. Po niepowodzeniu przypomina, że „prawdziwy bohater pokonuje przeciwności”. Zwycięstwo to dla niej dowód, że „sprawiedliwość zawsze zwycięża”. Po największym zdradza, o czym marzy: „Wiedziałam, że mam w sobie zadatki na wielką Fikserkę!!!!”. Akta mówiły, że jest „głęboko zatopiona w roli Fiksera sprawiedliwości” i „obwiesza się pamiątkami” po Fikserach. Kolekcja to więc nie wszystko. Don Quixote chce być jedną z nich. Tylko porażka brzmi inaczej. Zostaje jej szept: „Zapłacą… za to… zapłacą…”.
+Po sukcesie zapewnia: „Nie będę się pysznić! Wszak historia i tak to zapisze!”. Po niepowodzeniu przypomina, że „prawdziwy bohater pokonuje przeciwności”. Zwycięstwo to dla niej dowód, że „sprawiedliwość zawsze zwycięża”. Po największym zdradza, o czym marzy: „Wiedziałam, że mam w sobie zadatki na wielką Fikserkę!!!!”. Akta mówiły, że jest „głęboko zatopiona w roli Fiksera sprawiedliwości” i „obwiesza się pamiątkami” po Fikserach. Kolekcja to więc nie wszystko. Don Quixote chce być jedną z nich. Tylko porażka brzmi inaczej. Zostaje jej szept: „Zapłacą… za to… zapłacą…”.
 }}
 
 {{model pewnosc=50 pytanie="Czy Don Quixote ma w sobie więcej gniewu, niż pokazuje?"

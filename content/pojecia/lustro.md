@@ -29,11 +29,11 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Lustro, pisane wielką literą, pojawia się po raz pierwszy w ustach [[faust|Faust]], gdy tłumaczy [[ishmael|Ishmael]], dlaczego [[mephistopheles|Mephistopheles]] nie jest „wyłącznie środkiem transportu”. Z Lustra można według niej „wydobyć możliwości”, a wtedy, jak kończy [[yi-sang|Yi Sang]], „rozwój nie zna granic”. Faust wiąże to z siłą, którą Grzesznicy mogą zyskać dzięki „produktowi ubocznemu” silnika ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Czym są owe możliwości, wyjaśnia dopiero w następnym etapie — to [[tozsamosci|Tożsamości]] z „lustrzanych światów” (zob. niżej). Jak Lustro ma się do autobusu, wciąż nie wiadomo.
+Lustro, pisane wielką literą, pojawia się po raz pierwszy w ustach [[faust|Faust]], gdy tłumaczy [[ishmael|Ishmael]], dlaczego [[mephistopheles|Mephistopheles]] nie jest tylko środkiem transportu: „Czyżby pani sądziła, że zbudowałam Mephistophelesa wyłącznie jako środek transportu?”. Mówi: „Gdy wydobędzie się z Lustra wszystkie możliwości…”, a [[yi-sang|Yi Sang]] kończy: „…to i rozwój nie zna granic”. Faust wiąże to z siłą, którą Grzesznicy mogą zyskać dzięki produktowi ubocznemu, „który powstaje, gdy silnik »spożywa« paliwo” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Czym są owe możliwości, wyjaśnia dopiero w następnym etapie — to [[tozsamosci|Tożsamości]] z „lustrzanych światów” (zob. niżej). Jak Lustro ma się do autobusu, wciąż nie wiadomo.
 }}
 
 {{opracowanie
-Faust zakłada, że Yi Sang „z pewnością dobrze to wie”. Według akt był on niegdyś „najmłodszym głównym badaczem w Skrzydle”. Sam Yi Sang dodaje pytanie o własne odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Na pytanie Dantego, co się „wydobywa”, nikt nie odpowiada.
+Faust zakłada, że Yi Sang „z pewnością dobrze to wie”. Akta piszą o nim: „Były najmłodszy główny badacz w Skrzydle”. Sam Yi Sang dodaje pytanie o własne odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Na pytanie Dantego „Co niby się wydobywa?” nikt nie odpowiada.
 }}
 
 ## Lustrzane światy
@@ -45,7 +45,7 @@ Faust zakłada, że Yi Sang „z pewnością dobrze to wie”. Według akt był 
 }}
 
 {{opracowanie
-W Etapie 0-4 Faust mówi już nie o jednym Lustrze, lecz o „lustrzanych światach”, w których leżą „wszystkie nasze możliwości”. Grzesznicy wydobywają z nich po jednej — [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami — a [[dante|Dante]] ma je na nich „nakładać w najskuteczniejszym momencie”. Słowa otwierające etap zapisują to jego głosem: „Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W Etapie 0-4 Faust mówi już nie o jednym Lustrze, lecz o „lustrzanych światach”, z których Grzesznicy wydobywają „jedną z wszystkich naszych możliwości”. Każda to [[tozsamosci|Tożsamość]] wraz z jej wspomnieniami, a [[dante|Dante]] usłyszy od Faust: „to pan będzie nakładał na nas różne możliwości z lustrzanych światów w najskuteczniejszym momencie”. Słowa otwierające etap zapisują to jego głosem: „Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 {{opracowanie

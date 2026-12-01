@@ -41,15 +41,15 @@ Tak [[faust|Faust]] nazywa „możliwości”, które Grzesznicy wydobywają z [
 }}
 
 {{opracowanie
-Tożsamości „nakłada” na Grzeszników [[dante|Dante]], „w najskuteczniejszym momencie”. Od niego zależy więc, „jak się rozwiną”. [[outis|Outis]] nazywa to „metamorfozą”, a Faust zgadza się: „swego rodzaju odrodzenie i przemiana”. [[gregor|Gregor]] powtarza tylko: „Przemiana, co…”.
+Tożsamości nakłada na Grzeszników [[dante|Dante]]. Faust tłumaczy: „to pan będzie nakładał na nas różne możliwości z lustrzanych światów w najskuteczniejszym momencie”, i dodaje: „…To, jak się rozwiniemy, zależy od pana, Dante”. [[outis|Outis]] pyta: „Chodzi o metamorfozę?”, a Faust zgadza się: „Tak, można to nazwać swego rodzaju odrodzeniem i przemianą”. [[gregor|Gregor]] powtarza tylko: „Przemiana, co…”.
 }}
 
 {{opracowanie
-Wcześniej Faust mówiła, że dzięki „produktowi ubocznemu” silnika [[mephistopheles|Mephistophelesa]] Grzesznicy „mogą stać się silniejsi”, i wiązała to z wydobywaniem możliwości z Lustra ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Jak dokładnie silnik łączy się z Tożsamościami, opowieść nie wyjaśnia ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+Wcześniej Faust mówiła o produkcie ubocznym silnika [[mephistopheles|Mephistophelesa]]: „…dzięki niemu mogą państwo stać się silniejsi”, i wiązała to z wydobywaniem możliwości z Lustra ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Jak dokładnie silnik łączy się z Tożsamościami, opowieść nie wyjaśnia ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 ## Pierwsza Tożsamość
 
 {{opracowanie
-„Pierwsza Tożsamość Yi Sanga” nosi imię „LCB Grzesznik”. To imię odnosi się do Yi Sanga jako Grzesznika, a nie do odbicia z lustrzanego świata. Opis nie mówi jednak nic więcej. Słowa tej Tożsamości i nazwy jej ciosów są zebrane na karcie [[yi-sang|Yi Sanga]].
+Pierwsza Tożsamość Yi Sanga nosi imię LCB Grzesznik. To imię odnosi się do Yi Sanga jako Grzesznika, a nie do odbicia z lustrzanego świata. Opis nie mówi jednak nic więcej. Słowa tej Tożsamości i nazwy jej ciosów są zebrane na karcie [[yi-sang|Yi Sanga]].
 }}

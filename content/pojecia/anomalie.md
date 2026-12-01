@@ -3,11 +3,26 @@ typ: pojecie
 slug: anomalie
 tytul: Anomalie
 rodzaj: anomalia
-postacie: [faust, gregor]
+postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex]
 frakcje: [lobotomy-corporation]
 miejsca: [filie-l-corp]
 tagi: [anomalie, l-corp]
 utworzono: 2026-11-28
+interpretacje:
+  - data: "2026-11-30 18:00"
+    fragment: Opis
+    zmiana: W Etapie 1-11 Yuri nie poznaje stworzeń z filii, a Faust i Yi Sang dopuszczają, że to coś, czego L Corp. nie znało.
+    pewnosc_poprzedniego: 65
+    pewnosc: 55
+    poprzednio: |
+      Gregor mówi, że w filiach „wciąż” się od nich roi, czyli były tam już wcześniej, a nie przyszły dopiero po upadku firmy. Faust zna dla nich nazwę, a Yuri, była pracowniczka L Corp., ma być przewodniczką po tym miejscu. Najprościej przyjąć, że Anomalie należały do świata firmy i przetrwały jej upadek. Opowieść nie mówi, co L Corp. z nimi robiła.
+  - data: "2026-11-30 21:00"
+    fragment: Opis
+    zmiana: Faust mówi, że Anomalie nie umierają i dawały L Corp. energię, a Yuri, że odnosiła ich jądra do izolatek. To, że Anomalie zostały w filiach po upadku firmy, jest teraz pewniejsze.
+    pewnosc_poprzedniego: 55
+    pewnosc: 75
+    poprzednio: |
+      Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Najprościej przyjąć, że Anomalie należały do świata L Corp. i przetrwały jej upadek. W filii Yuri, była pracowniczka L Corp., nie poznaje jednak stworzeń, z którymi walczą Grzesznicy. Faust przypuszcza, że to istoty „wywodzące się z Anomalii… a może wręcz odrębny gatunek”, a Yi Sang, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Może więc w filiach są i dawne Anomalie, i coś nowego.
 ---
 
 ## Opis
@@ -23,6 +38,48 @@ utworzono: 2026-11-28
 To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[filie-l-corp|dawnych filiach L Corp.]] „wciąż się roi od potworów”. [[faust|Faust]] poprawia samo słowo: „Nie potwory, tylko Anomalie”. Nie zaprzecza jednak, że tam są: „Ale to prawda”. Dla Faust Anomalie nie są potworami, tylko czymś, co ma własną, właściwą nazwę. Czym są, opowieść nie mówi ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=65 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
-Gregor mówi, że w filiach „wciąż” się od nich roi, czyli były tam już wcześniej, a nie przyszły dopiero po upadku firmy. Faust zna dla nich nazwę, a Yuri, była pracowniczka L Corp., ma być przewodniczką po tym miejscu. Najprościej przyjąć, że Anomalie należały do świata firmy i przetrwały jej upadek. Opowieść nie mówi, co L Corp. z nimi robiła.
+{{model pewnosc=75 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
+Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń, które zestawienie nazywa [[peccatulum-obzarstwa|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+## Anomalie w Filii D-02
+
+{{opracowanie
+W [[etap-filia-d-02|Filii D-02]] Grzesznicy walczą z pięcioma rodzajami istot, które pełne zestawienie przeciwników podpisuje jako walki z Anomalią albo które opowieść nazywa Anomalią. Każda ma własną stronę w dziale Anomalie:
+
+- [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
+- [[peccatulum-obzarstwa|Peccatulum Obżarstwa]], [[peccatulum-lenistwa|Peccatulum Lenistwa]] i [[peccatulum-gniewu|Peccatulum Gniewu]], małe grzechy, których nie zna nawet [[yuri|Yuri]];
+- [[lalka-z-gliny-zaglady|Lalka z Gliny Zagłady]] z drugiego piętra.
+}}
+
+## Jądro Anomalii
+
+{{dostawa
+:::zapis
+**Dante:** …Jajo?
+**Faust:** To jądro Anomalii. Jeśli właściwie się ją obezwładni, wraca do takiej postaci jaja.
+**Yuri:** …I wykluje się. Jeśli w tym miejscu minie dość czasu.
+**Heathcliff:** Że co? Psiakrew, co to za…
+**Ishmael:** Chcecie powiedzieć, że te stwory nie umierają?
+**Faust:** Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii.
+**Yuri:** Kiedyś moją pracą było odnosić takie jądra do izolatek… A teraz wszystko na odwrót.
+:::
+}}
+
+{{opracowanie
+Po pierwszej walce z Anomalią w filii, z [[jablko-hebanowej-krolowej|Jabłkiem Hebanowej Królowej]], nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że to „jądro Anomalii”: obezwładniona Anomalia „wraca do takiej postaci jaja”. [[yuri|Yuri]] wie, co będzie dalej: „…I wykluje się. Jeśli w tym miejscu minie dość czasu”. Na pytanie [[ishmael|Ishmael]], czy te stwory nie umierają, Faust odpowiada: „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
+{{opracowanie
+W [[lobotomy-corporation|L Corp.]] Anomalie trzymano w izolatkach, gdzie osłabiało je [[tlumienie-qliphoth|Tłumienie Qliphoth]]. Yuri odnosiła tam ich jądra. Jajo z filii zabierze teraz osobny dział [[limbus-company|Limbus Company]], zespół After, ale wezwać go można tylko z [[mephistopheles|Mephistophelesa]].
+}}
+
+## Protokół postępowania
+
+{{opracowanie
+W [[lobotomy-corporation|L Corp.]] z każdą Anomalią postępowano według protokołu. [[yuri|Yuri]] mówi, że zapisywano go w raporcie zarządczym, a kto miał przydział do Anomalii, ten „zwykle wkuwa to na pamięć do znudzenia”. Pracownicy dostawali też granaty z gazem toksycznym do obezwładniania Anomalii. W filii jeden z nich wybuchł między zwłokami i zatruł Grzeszników ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Yuri wyjaśnia też: „Przy niektórych Anomaliach… protokół postępowania nakazywał regularnie wyznaczać i składać ofiarę”. Co się dzieje bez ofiary, Yuri nie wie, bo „Protokołu zawsze ściśle przestrzegano”. Po zasypaniu filii pracownicy zaczęli składać ofiary z ludzi i losowali je spośród siebie. [[heathcliff|Heathcliff]] odczytuje z ran, że w końcu pozabijali się nawzajem ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}

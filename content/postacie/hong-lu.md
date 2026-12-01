@@ -9,6 +9,8 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
+dzielnice: [zaulki]
+konteksty: [sen-czerwonego-pawilonu]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -16,7 +18,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje, że to „nie w jego guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a jego pytania płyną ze „szczerej ciekawości”, nie z drwiny.
+Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje: „Choć nie w moim guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a o jego pytaniach piszą: „Nie kryje się w tym jednak drwina, a jedynie szczera ciekawość”.
 }}
 
 ## Akta Grzesznika
@@ -44,6 +46,20 @@ Akta mówią, że do chwili, gdy stał się „aktywem naszej firmy”, nie zazn
 Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie wita Dantego pogodnie, a jego uwaga o głowie Kierownika „nie w moim guście” omal nie kończy się bójką: [[heathcliff|Heathcliff]] uznaje to za „chamskie gadanie” i powstrzymuje go dopiero spojrzenie [[vergilius|Vergiliusa]]. Akta wymieniają go jako Grzesznika nr 6 ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
+### Canto I
+
+{{opracowanie
+Na widok weteranów z owadzimi głowami pyta: „A gdzie tacy ludzie zwykle sypiają?”. [[vergilius|Vergilius]] odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Hong Lu bierze to za pochwałę: „Aha, to ludzie z fantazją!”. Dante prostuje w myślach: „Chyba nie to miał na myśli…” ([[cudze-wspomnienia|Cudze wspomnienia]]). Pytanie płynie z tej samej szczerej ciekawości, o której mówią akta. Hong Lu, który „nie zaznał niedostatku”, słyszy w słowach o życiu bez dachu nad głową coś romantycznego.
+}}
+
+{{opracowanie
+Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna… Jak budynek może tak wyglądać?”. [[heathcliff|Heathcliff]] od razu mu dogryza: „Ha, paniczyk z bogatego domu nie przywykł do takich widoków, co?” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Heathcliff mówi głośno to, co piszą akta: Hong Lu „nie zaznał niedostatku”.
+}}
+
+{{opracowanie
+W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. W jej słowach widać, skąd pochodzi: wspomina „Nasz kucharz” i trufle, widok „z mojego pokoju” i ojca, któremu chciałby przedstawić przyjaciół. W firmie „pierwszy raz poczułem, co to głód”. O rodzinie mówi, że „wbijanie sobie noża w plecy to rzecz oczywista~”. Na każdą porażkę odpowiada: „Tak bywa”.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -51,11 +67,15 @@ Nie było go wśród siedmiorga, które w lesie stanęło do walki. W autobusie 
 }}
 
 {{opracowanie
-**[[dante|Dante]].** Traktuje Kierownika swobodnie, jak równego — i ocenia jego głowę jak modny dodatek.
+**[[dante|Dante]].** Traktuje Kierownika swobodnie, jak równego — i ocenia jego głowę jak modny dodatek. Chciałby kiedyś zaprosić go do domu „na wspaniałą ucztę” ([[lcb-grzesznik-hong-lu|LCB Grzesznik]]).
 }}
 
 ## Pierwowzór
 
+{{kwerenda
+*Sen czerwonego pawilonu* (紅樓夢, *Hóng lóu mèng*) to osiemnastowieczna powieść Cao Xueqina, jedna z czterech wielkich klasycznych powieści chińskich, opisująca dzieje zamożnego rodu ([[sen-czerwonego-pawilonu|Sen czerwonego pawilonu]]). {{zrodlo tytul="Dream of the Red Chamber — Wikipedia" adres="https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber" data="2026-11-29"}}
+}}
+
 {{model
-Hong Lu (紅樓) to „czerwony pawilon” z tytułu *Snu czerwonego pawilonu* Cao Xueqina (XVIII w.), chińskiej powieści o zamożnym, arystokratycznym rodzie. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
+Hong Lu (紅樓) to *czerwony pawilon* z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
 }}

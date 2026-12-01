@@ -24,7 +24,7 @@ function przygotujPelneDane() {
     Object.assign(s, wynik.cialaStron[slug] ?? {});
     s.tekst = wynik.tekstyStron[slug] ?? '';
   }
-  dane.coNowegoPelneHtml = wynik.coNowegoPelneHtml;
+  dane.coNowegoDziennik = wynik.coNowegoDziennik;
   globalThis.LCDB_DATA = dane;
   return { wynik, dane };
 }

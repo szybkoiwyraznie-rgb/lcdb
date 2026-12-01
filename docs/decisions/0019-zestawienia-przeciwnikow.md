@@ -1,6 +1,6 @@
 # 0019. Zestawienia przeciwników (dodatek do każdej misji): osobne archiwum, z którego na karty trafiają tylko nazwy
 
-Status: przyjęta (2026-11-28); nazwa pliku dostawy z kontekstu nieaktualna — zob. 0020
+Status: przyjęta (2026-11-28); nazwa pliku dostawy z kontekstu nieaktualna — zob. 0020; p. 6 (gdzie piszemy imiona przeciwników) zmieniony przez 0026
 
 ## Kontekst
 
@@ -23,10 +23,10 @@ Prawie wszystko to rachunki walki, które ADR 0013 p. 3 każe pomijać całkowic
 1. **Archiwum:** zestawienie zapisujemy dosłownie (z nagłówkami i tabelami) w osobnym pliku `rozgrywka/zapisy/RRRR-MM-DD-<nr>-<slug>-przeciwnicy.md`, np. `2026-11-28-011-prolog-selva-oscura-etapy-0-2-0-4-przeciwnicy.md`. Jeden plik na jeden dodatek. Silnik rozpoznaje rodzaj `przeciwnicy` (`czyArchiwumPrzeciwnikow`, `rodzajArchiwum`).
 2. **Nie jest sceną:** scena wskazująca je w `zapis:` zatrzymuje build (`sprawdzWiernoscSceny`).
 3. **Nie podlega pokryciu wierszami ani cytatom.** Tabel i liczb nie cytujemy nigdzie, także w `:::zapis`.
-4. **Brama nazw (`npm run zapis`):** silnik rozbiera archiwum (`rozbierzPrzeciwnikow`) i wymaga, by każda nazwa przeciwnika i każda nazwa umiejętności padła dosłownie, w mianowniku i z zachowaniem wielkości liter, w treści którejś karty (`brakujaceNazwyPrzeciwnikow`). Zwykle w cudzysłowie: „Ostry Chuligan”. Dzięki temu żaden dodatek nie przepada niewykorzystany.
+4. **Brama nazw (`npm run zapis`):** silnik rozbiera archiwum (`rozbierzPrzeciwnikow`) i wymaga, by każda nazwa przeciwnika i każda nazwa umiejętności padła dosłownie, w mianowniku i z zachowaniem wielkości liter, w treści którejś karty (`brakujaceNazwyPrzeciwnikow`). Nazwy piszemy jak nazwy własne: wielką literą i bez cudzysłowu (Ostry Chuligan). Poza tym jednym mianownikiem nazwa odmienia się zgodnie ze zdaniem („tnie Zamachem”; LESSONS 2.12). Dzięki temu żaden dodatek nie przepada niewykorzystany.
 5. **Brama granicy (`npm run build`):** każdy nagłówek `### Etap N · Tytuł` musi mieć rozegraną scenę o `numer_sceny` równym `N` albo `N` z literą (`0-4a`). Inaczej build się zatrzymuje (`sprawdzGranicePrzeciwnikow`; ADR 0008). Dodatek z etapem, którego jeszcze nie opracowano, czeka, aż etap zostanie opracowany.
 6. **Gdzie i jak piszemy:**
-   - **karta frakcji** (lub innej encji, do której należą przeciwnicy): sekcja `## <nazwa grupy>` z imionami przeciwników i ich ciosów w mianowniku, opisanymi słowami („jego cios to „Skolcone Pchnięcie”, czyli pchnięcie, które kłuje”);
+   - **karta frakcji** (lub innej encji, do której należą przeciwnicy): sekcja `## <nazwa grupy>` z imionami przeciwników i ich ciosów w mianowniku, opisanymi słowami („jego cios to Skolcone Pchnięcie, czyli pchnięcie, które kłuje”);
    - **karta epizodu:** sekcja `## Przeciwnicy` — kto i ilu stanęło przeciw Grzesznikom w tym etapie, wpleciony w to, co mówią sceny przed walką i po niej;
    - przynależność przeciwników do grupy, której zestawienie nie nazywa, oraz związki między starciami to `{{model pewnosc=…}}`. Fakty z zestawienia w `{{opracowanie}}` podajemy z jawnym źródłem („w zestawieniu przeciwników…”).
 7. **Czego nie bierzemy nigdy:** poziomów, punktów zdrowia, szybkości, slotów akcji, progów oszołomienia, poczytalności, efektów morale i paniki, odporności i mnożników, mocy, monet, celów, fal ani grzechu przypisanego umiejętności (to koszt w walce — ADR 0013 p. 3). Brama języka (ADR 0012, `test/jezyk.test.js`) dostaje wzorce tego słownictwa.

@@ -129,14 +129,14 @@ export function kolumnaBocznaEncji(strona, spisBoksow) {
     grupy.push({
       tytul: 'Interpretacje na karcie',
       html: `<ul class="lista-boczna-hipotez">${strona.hipotezy.map((h) => `<li>
-        <a href="${hrefKotwicy(strona.slug, strona.typ, h.kotwica)}" data-cel="${escapeHtml(h.kotwica)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
+        <a href="${hrefKotwicy(strona.slug, strona.typ, h.kotwica, h.podstrona)}" data-cel="${escapeHtml(h.kotwica)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
         ${badgePewnosci(h.pewnosc)}
       </li>`).join('')}</ul>`,
     });
   }
 
   const kolejnoscPowiazan = [
-    'postac', 'tozsamosc', 'frakcja', 'dzielnica', 'miejsce', 'watek', 'kontekst', 'pojecie', 'rozdzial', 'epizod',
+    'postac', 'tozsamosc', 'przeciwnik', 'anomalia', 'frakcja', 'dzielnica', 'miejsce', 'watek', 'kontekst', 'pojecie', 'rozdzial', 'epizod',
   ];
   for (const typ of kolejnoscPowiazan) {
     const lista = powiazania[typ] ?? [];

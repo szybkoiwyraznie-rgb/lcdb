@@ -9,8 +9,8 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla]
-konteksty: [statek-tezeusza]
+pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla, zlote-galezie]
+konteksty: [statek-tezeusza, zbrodnia-i-kara]
 tagi: [autobus]
 interpretacje:
   - data: "2026-11-27 21:00"
@@ -26,11 +26,11 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Przybyszka z [[mephistopheles|autobusu]], swobodna i hałaśliwa, która każe mówić do siebie „Rodia”. Na wszystko odpowiada żartem — nawet na własny niepokój: „Jeszcze się okaże, że ja to już nie będę ja? Ha, ha”. Pieniądze są dla niej miarą wszystkiego: liczy na „furę forsy” od Kierownika, martwi się o drogie ciuchy bardziej niż o rzeź obok, a „jak jest kasa, to każde wspomnienie robi się miłe”.
+Przybyszka z [[mephistopheles|autobusu]], swobodna i hałaśliwa, która każe mówić do siebie Rodia. Na wszystko odpowiada żartem — nawet na własny niepokój: „Jeszcze się okaże, że ja to już nie będę ja? Ha, ha”. Pieniądze są dla niej miarą wszystkiego: liczy na „furę forsy” od Kierownika, martwi się o drogie ciuchy bardziej niż o rzeź obok, a „jak jest kasa, to każde wspomnienie robi się miłe”.
 }}
 
 {{opracowanie
-Pod tą swobodą widać biedę: narzeka, że nie pamięta, kiedy ostatnio najadła się do syta. Akta mówią o „przykrym piętnie urodzenia w [[zaulki|Zaułkach]]”, o hazardzie i o przygnębieniu, w które nieregularnie popada.
+Pod tą swobodą widać biedę: narzeka, że nie pamięta, kiedy ostatnio najadła się do syta. Akta piszą, że widać po niej „przykre piętno urodzenia w [[zaulki|Zaułkach]]”, i wspominają o hazardzie i o przygnębieniu, w które nieregularnie popada.
 }}
 
 ## Akta Grzesznika
@@ -47,7 +47,7 @@ Pod tą swobodą widać biedę: narzeka, że nie pamięta, kiedy ostatnio najad�
 }}
 
 {{opracowanie
-Akta piszą o „przykrym piętnie urodzenia w Zaułkach”, o zamiłowaniu do pieniędzy, hazardu i zakładów oraz o zwyczaju zbywania poleceń mrugnięciem albo żartem. Wspominają też, że nieregularnie popada w przygnębienie.
+Akta piszą, że „jaskrawo widać przykre piętno urodzenia w Zaułkach”, i wspominają o zamiłowaniu do pieniędzy, hazardu i zakładów oraz o zwyczaju zbywania poleceń mrugnięciem albo żartem. Wspominają też, że nieregularnie popada w przygnębienie.
 }}
 
 ## Podróż
@@ -59,7 +59,7 @@ Po zawarciu [[kontrakt-z-dantem|kontraktu]] przeciąga się z ulgą: „Uuu~ ca�
 }}
 
 {{opracowanie
-W autobusie akta wymieniają ją jako Grzesznicę nr 9. Na prezentacji liczy, że Dante, dawna „gruba ryba w Gnieździe”, przyniesie im „furę forsy” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] wspomina, że pamięć Grzeszników „mogła zostać nieco nadpisana”, Rodion pierwsza zauważa, że „to brzmi trochę niebezpiecznie”, i ubiera obawę w żart. Faust odpowiada jej, że Grzesznicy „nie są statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rodion dokucza potem [[outis|Outis]] za „mądre słówka” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W autobusie akta wymieniają ją jako Grzesznicę nr 9. Na prezentacji zgaduje: „Na pewno byłeś kiedyś grubą rybą w Gnieździe, co?”, i liczy, że Dante przyniesie im „furę forsy” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] wspomina, że pamięć Grzeszników „mogła zostać nieco nadpisana”, Rodion pierwsza zauważa, że „to brzmi trochę niebezpiecznie”, i ubiera obawę w żart. Faust odpowiada: „Nie są państwo statkiem Tezeusza” ([[statek-tezeusza|Statek Tezeusza]]). Rodion dokucza potem [[outis|Outis]]: „Ojej, a gdzie się takich mądrych słówek nauczyłaś?” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
@@ -69,11 +69,11 @@ Gdy obok niej trwa rzeź, martwi się tylko o ubranie: „Krew mi chlapnęła na
 }}
 
 {{opracowanie
-Gdy autobus się najada, narzeka: „Kiedy ja się ostatnio najadłam do syta… Ta kupa złomu ma lepsze życie niż my…”. Na odpowiedź Faust o posiłkach „wydzielanych w stosownych porcjach” rzuca: „Przecież od takich porcji siły nie przybywa!”. Okrzyk [[heathcliff|Heathcliffa]] „A kto tu niby ma pełny brzuch?!” udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+Gdy autobus się najada, narzeka: „Kiedy ja się ostatnio najadłam do syta… Ta kupa złomu ma lepsze życie niż my…”. Na odpowiedź Faust, że posiłki „są wydzielane w stosownych porcjach”, rzuca: „Przecież od takich porcji siły nie przybywa!”. Okrzyk [[heathcliff|Heathcliffa]] „A kto tu niby ma pełny brzuch?!” udaje, że nie słyszy ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 {{opracowanie
-Na ostrzeżenie Ishmael przed „Upadłym Skrzydłem” macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe” ([[skrzydla|Skrzydła]]; [[pierwszy-loch|Pierwszy loch]]).
+Na ostrzeżenie Ishmael przed Upadłym Skrzydłem macha ręką: „Skrzydło nie Skrzydło - jak jest kasa, to każde wspomnienie robi się miłe” ([[skrzydla|Skrzydła]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{opracowanie
@@ -82,6 +82,22 @@ Gdy [[yuri|Yuri]] i Ishmael razem łapią się za czoło, Rodion żartuje, ale d
 
 {{opracowanie
 Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Don Quixote]]: „Pfft… Smarkulo~ A ty nie powinnaś się do nich dopchać?”. Don Quixote wygraża jej pięścią w powietrzu ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+To ona pierwsza dostrzega przez okno ludzi z owadzimi głowami i się wzdryga. Pyta: „Greg, znasz może tamtych?”. Dantemu mówi bez ogródek, że dobrze, iż ma „zegar zamiast głowy”, bo inaczej „zbierałoby mi się na wymioty za każdym razem, jak na ciebie spojrzę”. Nie rozumie, czemu weterani chodzą „tak otwarcie z tymi robaczymi częściami”, skoro „dzieciaki na ich widok od razu by się poryczały”. To ona też pyta, czy „oni też polują na Złotą Gałąź” ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{opracowanie
+W filii żartuje: „Fuj, robale mają tu chyba niezłą ucztę”. Odkrywa, że Gregor boi się robaków, i podtyka mu martwego robala z okrzykiem „Ta-dam!!!”. Gdy widzi jego reakcję, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]). Nie zna wojskowego skrótu OPZ i pyta o niego szeptem ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+Po cofnięciu zegara wzdycha: „Ach~ Od razu lżej”. Zauważa, że Dante trzyma się za głowę, i pyta: „Dante? Czemu trzymasz się za głowę?” ([[gwiazda-prawdy|Gwiazda prawdy]]). Ponagla Faust: „To czemu ich zaraz nie wezwiesz, zamiast się guzdrać?” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Na wieść, że na każdym piętrze rządzi Anomalia, woła: „Hę?! Czyli będzie więcej czegoś takiego jak tamto?” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+W trującym gazie zauważa: „Słuchajcie, mnie od dłuższej chwili leci krew z uszu~ To w porządku?”. Hopkinsa pyta: „A czemu ten, co nam to opowiada, ma się świetnie?”, a potem: „Co jest, a my nie mamy takich?” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 ## Relacje
@@ -95,7 +111,7 @@ Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Do
 }}
 
 {{opracowanie
-**[[outis|Outis]].** Dokucza jej za „mądre słówka”.
+**[[outis|Outis]].** Dokucza jej za mądre słówka.
 }}
 
 {{opracowanie
@@ -104,6 +120,10 @@ Gdy Yuri, Sinclair i Charon pochylają się nad mapą, zaczepia [[don-quixote|Do
 
 ## Pierwowzór
 
+{{kwerenda
+Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiodora Dostojewskiego (1866). To ubogi były student prawa z Petersburga, którego matka nazywa zdrobniale Rodią ([[zbrodnia-i-kara|Zbrodnia i kara]]). {{zrodlo tytul="Rodion Raskolnikov — Wikipedia" adres="https://en.wikipedia.org/wiki/Rodion_Raskolnikov" data="2026-11-29"}}
+}}
+
 {{model
-Rodion to imię Rodiona Raskolnikowa, bohatera *Zbrodni i kary* Fiodora Dostojewskiego (1866).
+Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem.
 }}

@@ -7,11 +7,32 @@ numer_grzesznika: 12
 pierwowzor: Gregor Samsa — bohater „Przemiany” Kafki
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company]
+frakcje: [limbus-company, g-corp]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [tozsamosci, anomalie]
+pojecia: [tozsamosci, anomalie, zlote-galezie]
+dzielnice: [zaulki]
+konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-12-01 20:00"
+    fragment: Podróż
+    zmiana: W Etapie 1-11 Grzesznicy wchodzą do Głębi Jaźni Gregora, na pole bitwy Wojny Dymnej, gdzie walczyło też sąsiednie Gniazdo.
+    pewnosc_poprzedniego: 90
+    pewnosc: 95
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W Zaułkach weterani z robaczymi głowami poznają jego twarz ([[cudze-wspomnienia|Cudze wspomnienia]]). W filii Podły weteran nazywa go zdrajcą, bo salutował jego plakatowi, a Gregor drwi: „Aha, to ty byłeś na froncie”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę”, a Gregor odpowiada: „…Mnie też porzucili” ([[porzucone-robactwo|Porzucone robactwo]]). Gregor był żołnierzem G Corp. w wojnie, którą G Corp. przegrało. Jedyne wojny, o których dotąd była mowa, to te, które „Gniazda toczyły kiedyś ze sobą”, i Gregor zna je z bliska. Opowieść nie mówi jednak wprost, że G Corp. przegrało właśnie wojnę Gniazd.
+  - data: "2026-11-30 23:30"
+    fragment: Portret
+    zmiana: W Etapie 1-11 dawny dyrektor nazywa Gregora kierownikiem działu, mówi o jego ucieczce z G Corp., a Gregor przyznaje, że sprzedał medal i że wojna skończyła się dziesięć lat temu.
+    poprzednio: |
+      Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie był i on. Faust mówi, że tam „większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. Weterani z robaczymi głowami znają jego twarz.
+  - data: "2026-11-30 18:00"
+    fragment: Podróż
+    zmiana: W Etapie 1-11 weterani wspominają front i przegraną wojnę, a Gregor mówi, że jego „też porzucili”.
+    pewnosc_poprzedniego: 85
+    pewnosc: 90
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Potem w Zaułkach na jego widok tężeje, bo stoją tam „żołnierze z robaczymi głowami”. Jeden z „weteranów” poznaje jego twarz, drugi pyta o rękę „taką samą jak my”. Faust mówi, że Gregor był w [[g-corp|dawnym G Corp.]], gdzie augmentację przechodziła większość pracowników ([[cudze-wspomnienia|Cudze wspomnienia]]). Wszystko wskazuje na to, że Gregor był żołnierzem i walczył razem z tymi ludźmi. Opowieść wciąż nie mówi wprost, w jakiej wojnie ani czy była to wojna Gniazd.
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -19,6 +40,13 @@ interpretacje:
     pewnosc: 95
     poprzednio: |
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Gregora. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+  - data: "2026-11-29 22:00"
+    fragment: Podróż
+    zmiana: W scenie „Cudze wspomnienia” Gregora poznają żołnierze-weterani z taką samą robaczą ręką, a Faust mówi, że był w dawnym G Corp. — hipoteza o wojennej przeszłości się wzmocniła, choć opowieść wciąż nie łączy jej wprost z wojną Gniazd.
+    pewnosc_poprzedniego: 75
+    pewnosc: 85
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz”. Tak mówi raczej ktoś, kto wojnę przeżył, niż ktoś, kto o niej tylko słyszał. Akta nie mówią nic o jego przeszłości poza tym, że jego ciało zmienia się „w tkankę owada”. Opowieść nie mówi wprost, że Gregor był żołnierzem ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 utworzono: 2026-11-27
 ---
 
@@ -29,7 +57,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje coś, o czym nie chce mówić. Gdy rozmowa schodzi na wojnę Gniazd, jego wzrok ucieka „gdzieś bardzo daleko”.
+Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 ## Akta Grzesznika
@@ -55,11 +83,11 @@ Według akt pod wpływem silnych emocji albo nagłej zmiany otoczenia część j
 ### Prolog
 
 {{opracowanie
-W [[ciemny-las|ciemnym lesie]] przyjmuje zbliżające się starcie jak „małą rozgrzewkę” i uważa, że „i tak każdy musi się bić na własną rękę”. To on studzi pogardę [[outis|Outis]] wobec leżącego na ziemi [[dante|Dantego]] plotką, że to podobno „nasz przyszły szef” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Gdy walka się nie układa, próbuje zawrzeć rozejm: „Głupio to mówić komuś, z kim się przed chwilą biło, ale to by się dało załatwić po dobroci…”. Pada w pół słowa ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+W [[ciemny-las|ciemnym lesie]] przyjmuje zbliżające się starcie lekko („No, mała rozgrzewka nie zaszkodzi”) i uważa, że „i tak każdy musi się bić na własną rękę”. To on studzi pogardę [[outis|Outis]] wobec leżącego na ziemi [[dante|Dantego]] plotką, że to podobno „nasz przyszły szef” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Gdy walka się nie układa, próbuje zawrzeć rozejm: „Głupio to mówić komuś, z kim się przed chwilą biło, ale to by się dało załatwić po dobroci…”. Pada w pół słowa ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 {{opracowanie
-W autobusie akta wymieniają go jako Grzesznika nr 12. Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego jako „szefa”. To on pierwszy nazywa go w autobusie Kierownikiem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu: „Przemiana, co…” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W autobusie akta wymieniają go jako Grzesznika nr 12. Na prezentacji narzeka, że zawsze zaczyna się od pierwszego rzędu, i wita Dantego słowami „Miło mi, szefie”. To on pierwszy nazywa go w autobusie Kierownikiem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Gdy [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”, Gregor powtarza w zamyśleniu: „Przemiana, co…” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ### Canto I
@@ -73,41 +101,101 @@ Na pytanie [[don-quixote|Don Quixote]] o drugą zasadę jęczy: „No nie… Po 
 }}
 
 {{opracowanie
-Zna „słynną Lobotomy Corporation” i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). To on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”, przywołując „najpoczciwszą minę”, na jaką go stać — kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. [[ishmael|Ishmael]] pyta szeptem: „czemu cały czas tak szpilujesz?” ([[pierwszy-loch|Pierwszy loch]]).
+Kojarzy firmę z nazwy („Pewnie ta słynna Lobotomy Corporation”) i słyszał, że w jej filiach „wciąż się roi od potworów” ([[anomalie|Anomalie]]). To on zagaduje nową pasażerkę: „A czym się pani zajmowała, pani Yuri?”, przywołując „najpoczciwszą minę”, na jaką go stać — kąciki oczu drgają mu „od nienawykłej miny”. Kontrakt [[yuri|Yuri]] przyjmuje ze zrozumieniem: „Na kontrakcie człowiek nadstawia karku za każdy wynik”. [[ishmael|Ishmael]] pyta szeptem: „czemu cały czas tak szpilujesz?” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 {{opracowanie
-Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie, czy wojny Gniazd „często się zdarzały”, odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha nad „pokręconymi” towarzyszami, chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
+Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yuri „od młodości nie miała lekko”, Gregor kręci głową: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż” ([[gniazda|Gniazdo]]). Na pytanie Dantego „To się często zdarzało?” odpowiada krótko: „Zdarzało się, owszem”. Jego wzrok ucieka „gdzieś bardzo daleko”. Ciekawość Dantego chwali („taki przełożony to wzór do naśladowania”), ale radzi: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć. Jak raz się tego dowiesz, już nigdy nie zapomnisz”. Zapala papierosa i obraca wszystko w żart ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce, gdy Dante wzdycha: „Czemu oni są tacy pokręceni…”, Gregor chichocze: „Widzę, że myślimy podobnie, szefie” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy Gregor walczył w wojnie Gniazd?"
-Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor. Patrzy „gdzieś bardzo daleko” i radzi, by nie dowiadywać się tego, czego „już nigdy nie zapomnisz”. Tak mówi raczej ktoś, kto wojnę przeżył, niż ktoś, kto o niej tylko słyszał. Akta nie mówią nic o jego przeszłości poza tym, że jego ciało zmienia się „w tkankę owada”. Opowieść nie mówi wprost, że Gregor był żołnierzem ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+{{opracowanie
+W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tężeje”, ale jego mina, jak zauważa Dante, „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Na pytanie [[rodion|Rodion]], czy ich zna, odpowiada wymijająco. Na zdziwienie [[heathcliff|Heathcliffa]], że ktoś „specjalnie przyprawia” sobie robaczy łeb, odpowiada żartem: „Jeszcze złapiesz ode mnie robaczycę, co?”. [[faust|Faust]] mówi, że w [[g-corp|dawnym G Corp.]] większość pracowników przechodziła „tak jak pan Gregor, augmentację biomimetyczną”. Gregor się uśmiecha, ale jego „stężałe przed chwilą spojrzenie ani myślało złagodnieć”.
+}}
+
+{{opracowanie
+[[vergilius|Vergilius]] wysyła go na czoło: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Wściekły weteran pyta go, czemu ma „taką samą rękę jak my”, a Zdziwiony weteran poznaje go: „Zaraz… Znajoma gęba”. Gregor zbywa go: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Zanim zdąży coś dodać, rozmowę ucina Ishmael: „Nie pora na wspominki”. Rodion pyta, czemu tamci nie mają tak mało widocznych zmian jak on. Gregor tłumaczy, że jest „wyjątkiem”, bo „u większości owadzie części wyrastają zawsze na głowie”, i dodaje: „Czy to… szczęście, sam nie wiem”. Gdy Vergilius mówi, że każdy, kto szuka [[zlote-galezie|Złotej Gałęzi]], „ma pewnie inne życzenie”, i patrzy na niego, Gregor się broni: „Czemu patrzysz na mnie? Skąd niby mam wiedzieć” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{opracowanie
+Gdy Vergilius oznajmia, że nie zejdzie z nimi do filii, bo byłaby to „wycieczka krajoznawcza”, Gregor tłumaczy to po swojemu: „…Krótko mówiąc: idźcie, dajcie się porządnie obić i posiekać” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
+{{model pewnosc=95 pytanie="Czy Gregor walczył w wojnie Gniazd?"
+Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Weterani G Corp. poznają jego twarz i mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). W [[glebia-jazni|Głębi Jaźni]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”, a Gregor pyta: „Cz-czemu znowu…” ([[moje-wspomnienia|Moje wspomnienia]]). Tomah krzyczy, że ludzie „z sąsiedniego Gniazda” nie mogą już chodzić bez laski, a Yuri pyta: „W tamtym Gnieździe wszyscy pracownicy… przeszli operację?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Gregor walczył więc w Wojnie Dymnej, a G Corp. miało w niej swoje Gniazdo. Opowieść nie mówi jednak wprost, czy Wojna Dymna to ta sama wojna, którą Gniazda „toczyły kiedyś ze sobą”.
+}}
+
+{{opracowanie
+W filii boi się robactwa. Na widok zwłok mówi tylko: „…Pospieszmy się”. Gdy [[rodion|Rodion]] podtyka mu martwego robala, krzyczy: „Agh! Zabierz to!” ([[smrod-z-podziemi|Smród z podziemi]]). Potem weterani z G Corp. go rozpoznają i nazywają zdrajcą. Okazuje się, że Gregor był twarzą z plakatów, którym salutowali żołnierze z frontu. Wyrzucają mu, że dzięki „żałosnym przywilejom” żył „bez skutków ubocznych zabiegu”. On odpowiada: „…Mnie też porzucili. Czy nie wszystkich żołnierzy to spotyka?”, a zaraz potem prowokuje ich, aż dochodzi do walki. Po walce wypuszcza dym „dłużej niż kiedykolwiek” i mówi o piętnie „z upadłego Skrzydła”. Przeprasza Yuri, gdy rozumie, że ją też to dotyczy ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+Cofaniem zegara chwali się przed Yuri: „Żeby tylko cofnąć! Szef ma niesamowitą moc” ([[gwiazda-prawdy|Gwiazda prawdy]]). Po śmierci Ayi najpierw milczy, a potem jąka się: „S-spokojnie… W-właśnie w takiej chwili trzeba trzymać nerwy na wodzy, nie?”. Wątpi, czy to, co nadciąga, w ogóle można nazwać osobą ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce gasi żarty Dantego i Outis o Anomalii, która uleciała w niebo: „…Nie widzicie, jaki gruby strop mamy nad głową?”. O łączności tylko z autobusu mówi: „…No tak, mogłem się domyślić” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej pyta Faust, skąd ma takie informacje, i sam odpowiada: „…Czyli wiesz to tylko dlatego, że masz swoje dojścia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+Piętro niżej z ciemności wychodzi weteran z odznaką i pyta: „…Kierownik działu Gregor?”. To jego dawny dyrektor z G Corp. Wyrzuca mu, że „sam uciekłeś”, a teraz zabił „dawnych towarzyszy broni, moich ludzi”. Gregor odpowiada, że „wojna skończyła się dziesięć lat temu”, ale przyznaje: „ja też niewiele się różnię”. Po walce dyrektor ostrzega go: „Nie idź dalej… Tam jest piekło” i pyta, czy sprzedał nawet honor. Gregor odpowiada: „Dawno temu, razem z medalem. Właściciel mieszkania naciskał o czynsz”. Gdy dyrektor umiera, nazywając ich wszystkich „obrzydliwym robactwem”, Gregor pożycza papierosa od Ryōshū, zapala go i rzuca zmarłemu na pierś ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+{{opracowanie
+Gdy Hopkins zostawia ich w trującym gazie, Gregor wyjmuje maskę przeciwgazową, którą wziął po śmierci Ayi: „Ech, wziąłem to, żeby ci dać pamiątkę po niej…”. Oddaje ją Yuri, choć sam się dusi, i uspokaja ją: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Na pytanie Yuri, czy przeżycie to grzech, odpowiada: „Kh… Grzech. Tutaj owszem”. Zaraz jednak dodaje: „Trzeba dalej żyć, bezczelnie i uparcie” i „jak będziesz się obwiniać o każdą rzecz z osobna… serce ci tego nie wytrzyma…”. Potem przestaje oddychać ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+}}
+
+{{opracowanie
+Na środkowym froncie opowiada swój koszmar: niebieskie ściany, czerwone jabłko i ludzi w niebieskich kitlach, którzy w kółko tłumaczyli mu, że wystarczy je przeciąć. W końcu się poddał. Kobiecy głos ogłosił: „Operacja się powiodła” i złożył mu życzenia z okazji piętnastych urodzin. Gregor mówi: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. Teraz kroi jabłka i wie, że „wciąż tkwiłem w samym środku koszmaru” ([[kroje-jablka|Kroję jabłka]]).
+}}
+
+{{opracowanie
+Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.”. Gregor odpowiada: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Gdy Yuri pyta, czy pracowników operowano za zgodą, Gregor pyta ją, czy pracownicy L Corp. zgadzali się na ofiary z ludzi. Yuri przyznaje, że zgoda była w kontrakcie, o którym nie wiedzieli, a Gregor kończy: „…U nas niby było inaczej?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
 }}
 
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, i nie obraża się, gdy Dante nazywa go „robaczym jegomościem”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest „pokręcona”.
+**[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, a gdy Dantemu wymyka się „Robaczy jegom…”, tylko go poprawia: „Powtórzę: nazywam się Gregor”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest pokręcona.
 }}
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić.
+**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić. Gdy weterani z Zaułków poznają jego twarz, to Ishmael ucina rozmowę: „Nie pora na wspominki”. Wie coś o czasach dawnego G Corp., ale przy nim to przemilcza.
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt.
+**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
 **[[charon|Charon]].** Odbija mu jego własne zdanie, a Gregor przyjmuje to z humorem.
 }}
 
+{{opracowanie
+**[[vergilius|Vergilius]].** Zna jego przeszłość, ale mówi: „nie mam ochoty rozpowiadać cudzych wspomnień”. Zamiast tego wysyła go na czoło, „dobrze wiesz dlaczego”, i patrzy na niego, mówiąc o życzeniach. Gregor odpowiada mu: „…Paskudny z ciebie typ”.
+}}
+
+{{opracowanie
+**[[rodion|Rodion]].** Nazywa go Gregiem i złotkiem. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+}}
+
+{{opracowanie
+**[[outis|Outis]].** Upomina go, że „Prowokowanie wroga nic dobrego nie przyniesie”, a on odpowiada: „Skoro sama byłaś w wojsku, to wiesz” ([[porzucone-robactwo|Porzucone robactwo]]). Wie o jej przeszłości więcej niż inni.
+}}
+
+{{opracowanie
+**[[ryoshu|Ryōshū]].** Pożycza od niej papierosa, żeby położyć go na piersi zmarłego dyrektora. Ona zgadza się: „…Ten jeden raz”, a potem tylko prycha ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
 ## Pierwowzór
 
-{{model
-Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915).
+{{kwerenda
+Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915). Komiwojażer Samsa budzi się pewnego ranka przemieniony w „monstrualne robactwo” ([[przemiana|Przemiana]]). {{zrodlo tytul="The Metamorphosis — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Metamorphosis" data="2026-11-29"}}
 }}
 
 {{model
-„Robacza ręka”, która rzuca się w oczy bardziej niż zarost, zbliża Gregora do jego imiennika. Gregor Samsa budzi się w *Przemianie* przemieniony w robaka. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
+Robacza ręka i akta, według których jego ciało „zmienia się w tkankę owada”, zbliżają Gregora do jego imiennika. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
+}}
+
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] Gregor mówi o sobie słowami bliskimi pierwszego zdania noweli: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. Zaczyna od snu, tak jak Kafka: „Miałem chyba kiedyś niespokojny, koszmarny sen”. U Kafki ojciec rzuca w syna jabłkami. U Gregora z autobusu jabłka wracają w koszmarze o operacji ([[kroje-jablka|Kroję jabłka]]).
 }}

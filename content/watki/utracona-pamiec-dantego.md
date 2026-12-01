@@ -41,11 +41,11 @@ Przed kontraktem Dante tracił wspomnienia stopniowo — ostatnie słowa, które
 ## W autobusie
 
 {{opracowanie
-Na pytanie [[vergilius|Vergiliusa]], czy pamięta, kim był, Dante kręci głową. Od [[faust|Faust]] dowiaduje się, że nazywa się Dante, i przyznaje, że to imię „nie brzmi jakoś znajomo”. Nawet autobus pamięta „jak przez mgłę”. Grzesznicy zgadują za niego: [[rodion|Rodion]] stawia na „grubą rybę w [[gniazda|Gnieździe]]”, ktoś inny na „lekarza w Gnieździe”, a sam Dante zastanawia się, czy „polował na skarby” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+Na pytanie [[vergilius|Vergiliusa]], czy pamięta, kim był, Dante kręci głową. Od [[faust|Faust]] dowiaduje się, że nazywa się Dante, i przyznaje, że to imię „nie brzmi jakoś znajomo”. Nawet autobus pamięta „jak przez mgłę”. Grzesznicy zgadują za niego: [[rodion|Rodion]] zgaduje: „Na pewno byłeś kiedyś grubą rybą w [[gniazda|Gnieździe]], co?”, ktoś inny pyta: „Był pan może lekarzem w Gnieździe?”, a sam Dante zastanawia się: „Czyli kiedyś polowałem na skarby, czy jak?” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
 }}
 
 {{opracowanie
-Pamięć odzywa się przy dwóch słowach. Przy słowie „Fikser” Dante mówi, że to „słowo, które kiedyś dobrze znał” ([[fikserzy|Fikserzy]]). Słowo „[[aspekt|Aspekt]]” „przeszywa mu głowę”, a przeczucie, „które przetrwało pod wymazaną pamięcią”, przesądza o jego zgodzie na wyprawę. Vergilius stawia sprawę jasno: jeśli Dante chce odzyskać „pamięć i głowę”, musi go słuchać ([[zakres-obowiazkow|Zakres obowiązków]]).
+Pamięć odzywa się przy dwóch słowach. Przy słowie „Fikser” Dante mówi, że to słowo, które kiedyś dobrze znał ([[fikserzy|Fikserzy]]). O słowie „[[aspekt|Aspekt]]” mówi: „Słowo, które przeszywa mi głowę”, a przeczucie, „które przetrwało pod wymazaną pamięcią”, przesądza o jego zgodzie na wyprawę. Vergilius stawia sprawę jasno: jeśli Dante chce odzyskać „pamięć i głowę”, musi go słuchać ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 ## Życie sprzed głowy
@@ -71,5 +71,5 @@ Gdy [[vergilius|Vergilius]] wspomina o [[aspekt|Aspekcie]], Dante znów czuje b�
 }}
 
 {{model pewnosc=70 pytanie="Czy Dante sprzed utraty pamięci miał własny zamiar związany z Aspektem?"
-Dante wnioskuje to z własnej reakcji: słowo „Aspekt” wywołuje „przeczucie, które przetrwało pod wymazaną pamięcią” ([[zakres-obowiazkow|Zakres obowiązków]]), a teraz ból głowy i pytanie, co „zamierzało zrobić” tamto „ja”. Faust nie zaprzecza. Mówi tylko, że Dante „wszystkiego się dowie”, gdy przyjdzie pora. W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”, jakby wyrycie czegoś było jego planem ([[aspekt|Aspekt]]). Wszystko to wskazuje, że Aspekt był dla dawnego Dantego celem, a nie tylko nagrodą obiecaną przez firmę. Czym był ten zamiar, opowieść nie mówi.
+Dante wnioskuje to z własnej reakcji: słowo „Aspekt” wywołuje „przeczucie, które przetrwało pod wymazaną pamięcią” ([[zakres-obowiazkow|Zakres obowiązków]]), a teraz ból głowy i pytanie, co „zamierzało zrobić” tamto „ja”. Faust nie zaprzecza. Mówi tylko: „Kiedy przyjdzie pora, wszystkiego się pan dowie”. W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”, jakby wyrycie czegoś było jego planem ([[aspekt|Aspekt]]). Wszystko to wskazuje, że Aspekt był dla dawnego Dantego celem, a nie tylko nagrodą obiecaną przez firmę. Czym był ten zamiar, opowieść nie mówi.
 }}

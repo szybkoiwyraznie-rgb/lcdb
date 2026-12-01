@@ -24,7 +24,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-W Etapie 1-7 wychodzi na jaw, że [[charon|Charon]] zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. [[yuri|Yuri]] i [[sinclair|Sinclair]] uczą ją czytać mapę. Tytułowa trójka pochyla się razem nad mapą przy fotelu kierowcy. [[gregor|Gregor]] przygląda się temu z gorzką miną. Wspomina, że [[gniazda|Gniazda]] posyłały kiedyś na wojnę każdego, kto umiał utrzymać nóż, i radzi [[dante|Dantemu]]: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Herszt zbirów z [[zaulki|Zaułków]] przychodzi pomścić kumpli, których „wpakowano do autobusu”, a Charon nazywa go „głośnym paliwem” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+W Etapie 1-7 wychodzi na jaw, że [[charon|Charon]] zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. [[yuri|Yuri]] i [[sinclair|Sinclair]] uczą ją czytać mapę. Tytułowa trójka pochyla się razem nad mapą przy fotelu kierowcy. [[gregor|Gregor]] przygląda się temu z gorzką miną. Wspomina, że [[gniazda|Gniazda]] posyłały kiedyś na wojnę każdego, kto umiał utrzymać nóż, i radzi [[dante|Dantemu]]: „póki można czegoś nie wiedzieć, to może i lepiej nie wiedzieć”. Herszt zbirów z [[zaulki|Zaułków]] przychodzi pomścić kumpli („Wpakowaliście moich kumpli do autobusu, chore gnoje!”), a Charon mówi tylko: „Werg, paliwo jest głośne” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 }}
 
 {{opracowanie
@@ -34,5 +34,5 @@ Po walce [[faust|Faust]] odpowiada na myśl Dantego, zanim ten ją wypowie, „b
 ## Przeciwnicy
 
 {{opracowanie
-Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). W pierwszej są Ostry Chuligan, Wygłodniały Chuligan i Chuligan z Wielkim Łbem, po jednym. W drugiej są dwaj Chuligani z Wielkim Łbem i dwaj Rozbici Żołnierze: znany z poprzedniego etapu „Obdarty Rozbity Żołnierz” i nowy „Zakłopotany Rozbity Żołnierz”. Ten drugi ma jeden cios, „Pchnięcie”, którym kłuje. Głos ma tylko „Herszt zbirów”. Zestawienie nie mówi, który z nich nim jest.
+Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). W pierwszej są [[ostry-chuligan|Ostry Chuligan]], [[wyglodnialy-chuligan|Wygłodniały Chuligan]] i [[chuligan-z-wielkim-lbem|Chuligan z Wielkim Łbem]], po jednym. W drugiej są dwaj Chuligani z Wielkim Łbem i dwaj Rozbici Żołnierze: znany z poprzedniego etapu [[obdarty-rozbity-zolnierz|Obdarty Rozbity Żołnierz]] i nowy [[zaklopotany-rozbity-zolnierz|Zakłopotany Rozbity Żołnierz]]. Ten drugi ma jeden cios, Pchnięcie, którym kłuje. Głos ma tylko Herszt zbirów. Zestawienie nie mówi, który z nich nim jest.
 }}

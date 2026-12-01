@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: yi-sang
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-28-024-lcb-grzesznik-yi-sang-tozsamosc.md
-streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy „Odbicie” i „Przerzutnia”, słowa o lustrze, guzach i zegarze Kierownika.
+streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy Odbicie i Przerzutnia, słowa o lustrze, guzach i zegarze Kierownika.
 watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
 pojecia: [tozsamosci, lustro, cofanie-zegara, skrzydla]
 konteksty: [lustro-yi-sanga]
@@ -21,11 +21,11 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] nosi imię „LCB Grzesznik”. Imię mówi o nim jako o Grzeszniku, a nie o odbiciu z [[lustro|lustrzanego świata]]. Tak jak przy innych Tożsamościach, zebrano przy niej nazwy jego ciosów i słowa, które wypowiada. Ciosy noszą nazwy „Odbicie”, „Pchnięcie z Odepchnięciem” i „Przerzutnia”. Pierwszy i trzeci to cięcia, drugi to pchnięcie, które kłuje. Zasłonę nazwano „Garda”. Dwie zdolności, które ma zawsze, nazywają się „Przekaz Informacji” i „Neutralizacja Informacji”. To nazwy jak z laboratorium, pasujące do byłego „najmłodszego głównego badacza w Skrzydle” ([[skrzydla|Skrzydła]]).
+Pierwsza [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] nosi imię LCB Grzesznik. Imię mówi o nim jako o Grzeszniku, a nie o odbiciu z [[lustro|lustrzanego świata]]. Tak jak przy innych Tożsamościach, zebrano przy niej nazwy jego ciosów i słowa, które wypowiada. Ciosy noszą nazwy Odbicie, Pchnięcie z Odepchnięciem i Przerzutnia. Pierwszy i trzeci to cięcia, drugi to pchnięcie, które kłuje. Zasłonę nazwano Gardą. Dwie zdolności, które ma zawsze, nazywają się Przekaz Informacji i Neutralizacja Informacji. To nazwy jak z laboratorium, pasujące do Grzesznika, o którym akta piszą: „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]).
 }}
 
 {{model
-„Odbicie” przywołuje lustro, o które Yi Sang pyta od pierwszego dnia: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. „Przerzutnia” to w poetyce przeniesienie zdania z jednego wersu do następnego. Taki cios pasuje do kogoś, kto mówi zdaniami brzmiącymi jak wiersz i nosi imię koreańskiego poety. Skrót „LCB” nie jest nigdzie wyjaśniony. Pierwsze dwie litery odpowiadają nazwie Limbus Company.
+Cios Odbicie przywołuje lustro, o które Yi Sang pyta od pierwszego dnia: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Cios Przerzutnia nosi nazwę figury z poetyki: przerzutnia to przeniesienie zdania z jednego wersu do następnego. Taki cios pasuje do kogoś, kto mówi zdaniami brzmiącymi jak wiersz i nosi imię koreańskiego poety. Skrót „LCB” nie jest nigdzie wyjaśniony. Pierwsze dwie litery odpowiadają nazwie Limbus Company.
 }}
 
 ## Słowa
@@ -57,11 +57,11 @@ Czyżby znalazł pan wreszcie swój cel?
 }}
 
 {{opracowanie
-W rozmowie Yi Sang pyta Dantego o czas: czy ten „odkrył, jak wracać do przeszłości”, czy raczej „jak odpychać przyszłość”. Dante umie [[cofanie-zegara|cofać zegar]], a Yi Sang mówi o jego zegarze, który „nie zna spoczynku” i „wciąż odsyła mnie do domu”. O sobie mówi jedno zdanie, najbardziej osobiste ze wszystkich: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie”.
+W rozmowie Yi Sang pyta Dantego o czas: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Dante umie [[cofanie-zegara|cofać zegar]], a Yi Sang mówi o jego zegarze, który „nie zna spoczynku” i „wciąż odsyła mnie do domu”. O sobie mówi jedno zdanie, najbardziej osobiste ze wszystkich: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie”.
 }}
 
 {{model pewnosc=55 pytanie="Czy Yi Sang trafił do autobusu z własnej woli?"
-Yi Sang mówi, że „sam uwięził się w tym autobusie”, gdy „przestał biec”. Można to czytać dosłownie: sam zgodził się zostać Grzesznikiem, bo przestał przed czymś uciekać albo do czegoś dążyć. Akta opisują go jednak jako Grzesznika, którego firma przedstawia Kierownikowi, jak wszystkich pozostałych ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Yi Sang mówi też zawsze obrazami, więc „uwięzienie” może być przenośnią rezygnacji, a nie opisem tego, jak wsiadł. Opowieść nie mówi, co Yi Sang robił, zanim „przestał biec”.
+Słowa „przestałem biec i sam uwięziłem się w tym autobusie” można czytać dosłownie: sam zgodził się zostać Grzesznikiem, bo przestał przed czymś uciekać albo do czegoś dążyć. Akta opisują go jednak jako Grzesznika, którego firma przedstawia Kierownikowi, jak wszystkich pozostałych ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Yi Sang mówi też zawsze obrazami, więc to uwięzienie może być przenośnią rezygnacji, a nie opisem tego, jak wsiadł. Opowieść nie mówi, co Yi Sang robił, zanim przestał biec.
 }}
 
 ### W drodze i w boju
@@ -82,7 +82,7 @@ Człowiecze, rozpaczaj.
 }}
 
 {{opracowanie
-Gdy Dante zabiera go w drogę, Yi Sang mówi: „Proszę prowadzić”. Na miejscu stwierdza: „U celu guzów co niemiara”. Przeciwników nazywa „guzami”, czyli narośle, które trzeba „usunąć”. Gdy pokona przeciwnika, mówi: „Lustro guza pękło”. Lustro wraca więc nawet w walce. Gdy pada ktoś z towarzyszy, zwraca się do Dantego: „Pański zegar będzie musiał ruszyć”. Wie, że Kierownik [[cofanie-zegara|cofa zegar]], by przywrócić poległych ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+Gdy Dante zabiera go w drogę, Yi Sang mówi: „Proszę prowadzić”. Na miejscu stwierdza: „U celu guzów co niemiara”. Przeciwnicy są dla niego guzami, czyli naroślami, które trzeba usunąć: „Usunę guzy”. Gdy pokona przeciwnika, mówi: „Lustro guza pękło”. Lustro wraca więc nawet w walce. Gdy pada ktoś z towarzyszy, zwraca się do Dantego: „Pański zegar będzie musiał ruszyć”. Wie, że Kierownik [[cofanie-zegara|cofa zegar]], by przywrócić poległych ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 ### Po zwycięstwie i w porażce

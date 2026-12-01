@@ -69,5 +69,16 @@ export function parsujHash(hash = '') {
     if (typ) return { nazwa: 'encja', parametry: { typ, slug: drugi }, zapytanie, kotwica };
   }
 
+  if (segmenty.length === 3) {
+    // Podróż postaci w jednym rozdziale (ADR 0028): #/postac/<slug>/<slug-rozdziału>.
+    if (pierwszy === TRASY.postac) {
+      return { nazwa: 'podroz', parametry: { slug: drugi, rozdzial: segmenty[2] }, zapytanie, kotwica };
+    }
+    // Część archiwum dziennika (ADR 0028): #/co-nowego/archiwum/<numer>.
+    if (pierwszy === 'co-nowego' && drugi === 'archiwum' && /^\d+$/.test(segmenty[2])) {
+      return { nazwa: 'co-nowego-archiwum', parametry: { numer: Number(segmenty[2]) }, zapytanie, kotwica };
+    }
+  }
+
   return { nazwa: '404', parametry: { sciezka }, zapytanie, kotwica };
 }

@@ -24,11 +24,11 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Etap 1-4 odpowiada na pytanie, które [[dante|Dante]] zadaje sobie od lasu: czym jest [[mephistopheles|autobus]]. Głodna [[rodion|Rodion]] zazdrości mu posiłku, a [[faust|Faust]] wyjaśnia, że Mefi jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała upadła [[lobotomy-corporation|Lobotomy Corporation]]. Wydobywa ją siłą z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dlatego [[vergilius|Vergilius]] kazał nie zabijać. Krew i mięśnie też idą na paliwo, co [[yi-sang|Yi Sang]] nazywa „hybrydą”. [[gregor|Gregor]] przerywa rozmowę, bo nadchodzą następni ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+Etap 1-4 odpowiada na pytanie, które [[dante|Dante]] zadaje sobie od lasu: czym jest [[mephistopheles|autobus]]. Głodna [[rodion|Rodion]] zazdrości mu posiłku, a [[faust|Faust]] wyjaśnia, że Mefi jeździ na [[enkefalina|Enkefalinie]], energii, którą pozyskiwała upadła [[lobotomy-corporation|Lobotomy Corporation]]. Wydobywa ją siłą z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dlatego [[vergilius|Vergilius]] kazał nie zabijać. Krew i mięśnie też idą na paliwo, co [[yi-sang|Yi Sang]] kwituje: „Hybryda, rzekłbym”. [[gregor|Gregor]] przerywa rozmowę, bo nadchodzą następni ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Zestawienie przeciwników tego etapu wymienia dwie grupy chuliganów, tym razem bez Ostrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj Liczący Liczby i jeden Wygłodniały, potem dwaj Wygłodniali i jeden Liczący Liczby. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
+„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Zestawienie przeciwników tego etapu wymienia dwie grupy chuliganów, tym razem bez Ostrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj [[chuligan-liczacy-liczby|Liczący Liczby]] i jeden [[wyglodnialy-chuligan|Wygłodniały]], potem dwaj Wygłodniali i jeden Liczący Liczby. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
 }}

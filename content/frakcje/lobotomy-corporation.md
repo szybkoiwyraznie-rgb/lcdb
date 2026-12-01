@@ -4,9 +4,9 @@ slug: lobotomy-corporation
 tytul: Lobotomy Corporation
 rodzaj: skrzydlo
 skrot: L Corp.
-postacie: [faust, ishmael, yuri, gregor, rodion]
-epizody: [etap-enkefalina, etap-yuri]
-pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego]
+postacie: [faust, ishmael, yuri, gregor, rodion, hopkins, yi-sang, alex, heathcliff]
+epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy, etap-filia-d-02]
+pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego, tlumienie-qliphoth]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
 ---
@@ -21,7 +21,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś jest „dawną” firmą: po jej „upadku” zostały „tylko ruiny”, a Enkefalinę „trudno zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna jej historię ze słyszenia, więc upadek L Corp. to w Mieście znane wydarzenie. Co do niego doprowadziło, opowieść nie mówi.
+Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna jej historię ze słyszenia, więc upadek L Corp. to w Mieście znane wydarzenie. Co do niego doprowadziło, opowieść nie mówi.
 }}
 
 ## Upadłe Skrzydło
@@ -36,10 +36,45 @@ Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na które
 }}
 
 {{opracowanie
-W Etapie 1-5 Grzesznicy jadą do „dawnych filii” firmy ([[filie-l-corp|Filie L Corp.]]). Prowadzi ich [[yuri|Yuri]], która „pracowała kiedyś w dawnym L Corp.”. [[gregor|Gregor]] zna firmę jako „słynną”, a [[ishmael|Ishmael]] nazywa ją „Upadłym Skrzydłem”, o którym mówi: „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło”. W filiach „wciąż się roi” od [[anomalie|Anomalii]]. W ich najgłębszej części leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać”, czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Firma upadła, ale jej technologia wciąż żyje i rośnie.
+W Etapie 1-5 Grzesznicy jadą do „dawnych filii” firmy ([[filie-l-corp|Filie L Corp.]]). Prowadzi ich [[yuri|Yuri]]: „Jestem Yuri, pracowałam kiedyś w dawnym L Corp.”. [[gregor|Gregor]] zna firmę ze słyszenia („Pewnie ta słynna Lobotomy Corporation”), a [[ishmael|Ishmael]] mówi: „Upadłe Skrzydło… To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło”. W filiach „wciąż się roi” od [[anomalie|Anomalii]]. W ich najgłębszej części leży „esencja technologii L Corp., która niedawno zaczęła rozkwitać”, czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Firma upadła, ale jej technologia wciąż żyje i rośnie.
 }}
 
 
 {{model
-„Lobotomia” to zabieg chirurgiczny polegający na przecięciu połączeń w mózgu. Nazwa firmy brzmi więc złowrogo obok energii, którą Mephistopheles wydobywa z mózgu i rdzenia kręgowego, choć opowieść nie mówi, jak pozyskiwała ją sama firma.
+*Lobotomia* to zabieg chirurgiczny polegający na przecięciu połączeń w mózgu. Nazwa firmy brzmi więc złowrogo obok energii, którą Mephistopheles wydobywa z mózgu i rdzenia kręgowego, choć opowieść nie mówi, jak pozyskiwała ją sama firma.
+}}
+
+## „Tamto”
+
+{{opracowanie
+Przed ruinami filii [[ishmael|Ishmael]] mówi, że widzi je „na własne oczy pierwszy raz”, i dodaje: „A przecież od »tamtego« nie mogło minąć wiele czasu”. „Tamto”, którego nie nazywa, to najpewniej upadek L Corp. Upadek był więc niedawno, a budynki zdążyły już popaść w ruinę ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
+## Lobotomy Dream
+
+{{opracowanie
+Ruiny L Corp. stały się według [[ishmael|Ishmael]] „prawdziwą żyłą złota”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush ([[enkefalina|Enkefalina]]). [[yuri|Yuri]] na widok trupów w filii mówi z ulgą: „To nie są nasi… to znaczy pracownicy Lobotomy Corporation” ([[smrod-z-podziemi|Smród z podziemi]]). Wciąż czuje się z ludźmi L Corp. związana. Biuro Fikserów przyjęło ją, „pióro upadłego Skrzydła”, bo miała znać filie. Jednak stworzeń w filii nie poznaje, a Yi Sang przypuszcza, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+## Izolatki
+
+{{dostawa
+:::zapis
+**Faust:** Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii.
+**Yuri:** Kiedyś moją pracą było odnosić takie jądra do izolatek… A teraz wszystko na odwrót.
+:::
+}}
+
+{{opracowanie
+W filii D-02 opowieść pierwszy raz mówi, skąd L Corp. brało energię. [[faust|Faust]] mówi, że [[anomalie|Anomalie]] nie umierają, a obezwładnione wracają do postaci jaja, czyli jądra. Mówi: „Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Anomalie trzymano w izolatkach, gdzie osłabiało je [[tlumienie-qliphoth|Tłumienie Qliphoth]]. [[yuri|Yuri]] odnosiła tam ich jądra ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Filie miały po kilka pięter, a na każdym rządzi jakaś Anomalia ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+## Zasypanie filii
+
+{{opracowanie
+[[yuri|Yuri]] pamięta, jak upadało L Corp. W filii rozległ się komunikat: „[Rozpoczęto zasypywanie obiektu.]”. Do zamknięcia filii zostały „ledwie trzy minuty”, a drzwi zamykały się na oczach Yuri. Firma zamykała filie, „żeby Anomalie nie wydostały się do Miasta”. Kto nie zdążył wyjść, został pogrzebany, jak koleżanka Yuri, [[alex|Alex]] ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] liczyli, że ktoś ich uratuje, i trzymali Anomalię w ryzach ofiarami. Losowali je spośród siebie, „Na losowaniu pociągnęli parę miesięcy”, aż w końcu się pozabijali ([[twoja-kolej-losowac|Twoja kolej losować]]). Na ich zwłokach leży raport zarządczy z protokołem postępowania z Anomalią ([[anomalie|Anomalie]]).
 }}

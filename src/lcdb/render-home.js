@@ -17,10 +17,12 @@ const KAFLE_DZIALOW = [
   { typ: 'grzesznicy', href: '#/grzesznicy', tytul: 'Grzesznicy', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
   { typ: 'postac', opis: 'Przewodnicy, Fikserzy i mieszkańcy Miasta' },
   { typ: 'frakcja', opis: 'Skrzydła, stowarzyszenia Fikserów, biura i syndykaty' },
+  { typ: 'przeciwnik', opis: 'Chuligani, żołnierze i wszyscy, z którymi Grzesznicy stanęli do walki' },
+  { typ: 'anomalia', opis: 'Istoty z filii L Corp., każda z własnym imieniem i naturą' },
   { typ: 'dzielnica', opis: 'Dzielnice Miasta, Gniazda, Zaułki i pogranicze' },
   { typ: 'miejsce', opis: 'Autobus, filie, warsztaty i zaułki poznane po drodze' },
   { typ: 'kontekst', opis: 'Dzieła literackie, mity i idee odbite w opowieści' },
-  { typ: 'pojecie', opis: 'Zjawiska, anomalie, osobliwości i prawa rządzące Miastem' },
+  { typ: 'pojecie', opis: 'Zjawiska, osobliwości i prawa rządzące Miastem' },
 ];
 
 export function renderHome() {
@@ -120,7 +122,7 @@ export function renderHome() {
       </div>
       <ul class="lista-prosta">
         ${hipotezy.map((h) => `<li>
-          <a href="${hrefKotwicy(h.slug, h.typ, h.kotwica)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
+          <a href="${hrefKotwicy(h.slug, h.typ, h.kotwica, h.podstrona)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
           <span class="meta"> · ${escapeHtml(h.tytulStrony)}</span>
           ${badgePewnosci(h.pewnosc)}
         </li>`).join('\n        ')}

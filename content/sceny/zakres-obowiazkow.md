@@ -5,7 +5,7 @@ tytul: Zakres obowiązków
 epizod: prezentacja
 numer_sceny: "0-2b"
 kolejnosc: 4
-streszczenie: "Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante waha się, dopóki Faust nie obiecuje, że wypełniwszy zadania, będzie mógł „wyryć Aspekt”. Faust wyjaśnia też, że Mephistopheles to jej dzieło, a Grzesznicy ożywają, bo Dante „cofa zegar” — płacąc za to bólem."
+streszczenie: "Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante waha się, dopóki Faust nie obiecuje, że wypełniwszy zadania, będzie mógł „wyryć Aspekt”. Faust wyjaśnia też, że Mephistopheles to jej dzieło, a Grzesznicy ożywają, bo Dante „cofnął zegar” — płacąc za to bólem."
 zapis: rozgrywka/zapisy/2026-11-27-003-prolog-selva-oscura-etap-0-2.md
 postacie: [dante, vergilius, faust, charon]
 miejsca: [mephistopheles]
@@ -91,13 +91,13 @@ Nie bardzo docierało do mnie, o czym mówi, więc zamiast odpowiedzieć, odwró
 {{opracowanie
 ### Obowiązki Kierownika
 
-Ponieważ [[vergilius|Vergilius]] nie słyszy Dantego, rozmowa toczy się przez [[faust|Faust]], która powtarza jego pytania i komentuje jego wahanie („Zupełnie nic z tego nie rozumie”, „Waha się”). Vergilius przedstawia zadanie wprost: wraz z dwanaściorgiem Grzeszników Dante „przemierzy Piekło”, bo „u kresu Piekła czeka skarb” ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Nie prosi o zgodę ani o zrozumienie. Stawia jeden warunek: jeśli Dante chce odzyskać „pamięć i głowę”, musi go słuchać.
+Ponieważ [[vergilius|Vergilius]] nie słyszy Dantego, rozmowa toczy się przez [[faust|Faust]], która powtarza jego pytania i komentuje jego wahanie („Zupełnie nic z tego nie rozumie”, „Waha się”). Vergilius przedstawia zadanie wprost: „Wraz z dwanaściorgiem Grzeszników, którzy właśnie się przedstawili, przemierzy pan Piekło”, bo „u kresu Piekła czeka skarb” ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Nie prosi o zgodę ani o zrozumienie. Stawia jeden warunek: „Jeśli chce pan odzyskać pamięć i głowę, będzie mnie pan musiał słuchać”.
 
-Gdy Dante się waha, Vergilius pyta Faust, co będzie, jeśli odmówi — „Odmowy nie było w planie”. Faust ma odpowiedź gotową: wypełniwszy wszystkie zadania, Dante będzie mógł „wyryć [[aspekt|Aspekt]]”. To słowo „przeszywa mu głowę”, a przeczucie, które „przetrwało pod wymazaną pamięcią”, każe mu skinąć głową. Ten sam czasownik pada już w lesie, gdzie Dante grozi napastnikom słowami „Gdy tylko wyryję ***” — z zatartym dopełnieniem.
+Gdy Dante się waha, Vergilius pyta Faust, co będzie, jeśli odmówi — „Odmowy nie było w planie”. Faust ma odpowiedź gotową: wypełniwszy wszystkie zadania, Dante będzie mógł „wyryć [[aspekt|Aspekt]]”. „Aspekt. Słowo, które przeszywa mi głowę. Przeczucie, które przetrwało pod wymazaną pamięcią, zdaje się na nie odpowiadać” — i Dante kiwa głową. Ten sam czasownik pada już w lesie, gdzie Dante grozi napastnikom słowami „Gdy tylko wyryję ***” — z zatartym dopełnieniem.
 
 ### Łódź na przeprawę
 
-Autobus nazywa się [[mephistopheles|Mephistopheles]] — „Mefi”. Według Faust to imię zarówno pojazdu, jak i napędzającego go silnika, a zarazem jej „opus magnum”. Vergilius nazywa go „stosowniejszą łodzią na przeprawę przez Piekło”. [[charon|Charon]] zwleka z odjazdem, bo przed autobusem „kręciły się dziwne typy” — Vergilius rozpoznaje w nich „stare znajome [[szczury|Szczury]], co się gnieżdżą w [[zaulki|Zaułkach]]” i uznaje je za dobrą okazję do ćwiczenia dowodzenia.
+Autobus nazywa się [[mephistopheles|Mephistopheles]] — Mefi. Według Faust to imię zarówno pojazdu, jak i napędzającego go silnika, a zarazem jej „opus magnum”. Vergilius mówi o nim: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. [[charon|Charon]] zwleka z odjazdem, bo „przed Mefim kręciły się dziwne typy” — Vergilius rozpoznaje w nich „stare znajome [[szczury|Szczury]], co się gnieżdżą w [[zaulki|Zaułkach]]” i uznaje je za dobrą okazję do ćwiczenia dowodzenia.
 
 ### Cena ożywienia
 
@@ -107,5 +107,5 @@ Faust przyznaje, że w pierwszej walce „wiele pominęła”. Gdyby wszystkie w
 ## Nawiązania literackie i kulturowe
 
 {{model
-W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez Piekło, a Charon przewozi dusze łodzią przez rzekę Acheront. Tu Vergilius zapowiada wędrówkę przez Piekło, Charon prowadzi autobus, a autobus zostaje nazwany „łodzią na przeprawę przez Piekło”. Imię autobusu przywołuje Mefistofelesa z [[faust-goethego|Fausta Goethego]] — diabła, z którym Faust zawiera pakt. Tu to Faust stworzyła Mephistophelesa i nazywa go swoim dziełem.
+W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez Piekło, a Charon przewozi dusze łodzią przez rzekę Acheront. Tu Vergilius zapowiada wędrówkę przez Piekło, Charon prowadzi autobus, a autobus zostaje nazwany łodzią na przeprawę przez Piekło. Imię autobusu przywołuje Mefistofelesa z [[faust-goethego|Fausta Goethego]] — diabła, z którym Faust zawiera pakt. Tu to Faust stworzyła Mephistophelesa i nazywa go swoim dziełem.
 }}

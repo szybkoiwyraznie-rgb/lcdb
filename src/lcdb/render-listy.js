@@ -20,8 +20,10 @@ const OPISY_LIST = {
   dzielnica: 'Dzielnice Miasta, Gniazda, Zaułki, Obrzeża i Ruiny.',
   miejsce: 'Konkretne miejsca odwiedzone lub wspomniane po drodze.',
   kontekst: 'Literackie, mitologiczne i filozoficzne echa słyszalne w historii.',
-  pojecie: 'Zjawiska, anomalie, osobliwości i pojęcia świata przedstawionego.',
+  pojecie: 'Zjawiska, Anomalie, osobliwości i pojęcia świata przedstawionego.',
   tozsamosc: 'Tożsamości, które przybierają Grzesznicy — każda na osobnej stronie, przy swoim Grzeszniku.',
+  przeciwnik: 'Wszyscy, z którymi Grzesznicy stanęli do walki, każdy na osobnej stronie: kim jest, jak walczy i gdzie go spotkali. Istoty z filii L Corp. mają <a href="#/anomalie">własny dział</a>.',
+  anomalia: 'Anomalie i istoty z filii L Corp., z którymi walczyli Grzesznicy, każda na osobnej stronie. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
 };
 
 const POLA_FILTRU = {
@@ -34,6 +36,7 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
+  przeciwnik: [{ pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
 };
 
 function sortujListe(typ, elementy) {
@@ -190,7 +193,7 @@ export function renderHipotezy(zapytanie = {}) {
   const lista = `<ul class="lista-hipotez">
     ${przefiltrowane.map((h) => `<li class="boks karta-hipotezy">
       <div class="hipoteza-wiersz">
-        <a class="karta-tytul" href="${hrefKotwicy(h.slug, h.typ, h.kotwica)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
+        <a class="karta-tytul" href="${hrefKotwicy(h.slug, h.typ, h.kotwica, h.podstrona)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
         ${badgePewnosci(h.pewnosc)}
       </div>
       <p class="meta">${escapeHtml(nazwaTypu(h.typ))}: <a href="${hrefDlaSlug(h.slug, h.typ)}">${escapeHtml(h.tytulStrony)}</a> · sekcja „${escapeHtml(h.sekcja)}”</p>

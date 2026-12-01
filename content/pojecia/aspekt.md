@@ -41,7 +41,7 @@ Co, u licha, zamierzało zrobić tamto “ja”?
 }}
 
 {{opracowanie
-W Etapie 1-5 Aspekt dostaje warunek. [[vergilius|Vergilius]] przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić go „wyryć”. Jeśli Dante zbierze „esencję technologii L Corp.”, czyli [[zlote-galezie|Złote Gałęzie]], „nie będzie to już nic trudnego” ([[pierwszy-loch|Pierwszy loch]]). Wyrycie Aspektu jest więc możliwe i bez nich, ale trudne. Gałęzie mają je ułatwić. Słowo znów boli Dantego: „zaczyna mnie łupać w głowie”. Dante pyta, co zamierzało zrobić „tamto ‘ja’”, czyli on sam sprzed utraty pamięci ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Opowieść wciąż nie mówi, czym Aspekt jest.
+W Etapie 1-5 Aspekt dostaje warunek. [[vergilius|Vergilius]] przypomina Dantemu: „Mówiłem, że pozwolę panu wyryć Aspekt”. Dodaje: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego”. Chodzi o esencję technologii L Corp., czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Wyrycie Aspektu jest więc możliwe i bez nich, ale trudne. Gałęzie mają je ułatwić. Słowo znów boli Dantego: „zaczyna mnie łupać w głowie”. Dante pyta, co zamierzało zrobić „tamto ‘ja’”, czyli on sam sprzed utraty pamięci ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Opowieść wciąż nie mówi, czym Aspekt jest.
 }}
 
 {{model pewnosc=70 pytanie="Czy propozycja, o której Vergilius mówi „kilka dni temu”, to obietnica Faust z pierwszego dnia w autobusie?"

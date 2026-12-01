@@ -10,6 +10,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [enkefalina]
+konteksty: [demian]
 tagi: [grzesznicy, mapa]
 utworzono: 2026-11-27
 ---
@@ -17,11 +18,11 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante widzi „roztrzęsionego chłopaka”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje, że to jego „pierwsza praca w korporacji”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne.
+Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante zastanawia się: „Czy ten roztrzęsiony chłopak w ogóle trafił tu z własnej woli?”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje: „To moja pierwsza praca w korporacji…”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne.
 }}
 
 {{opracowanie
-Przekonuje sam siebie, że to był jego wybór i że „do wszystkiego się przyzwyczai”, ale za każdym razem widać, że się nie przyzwyczaił. Akta dodają rzecz niepokojącą: miewa w oczach „żądzę mordu, której sam nie jest świadom”, a firma widzi w tym „potencjał”.
+Przekonuje sam siebie: „To był mój wybór. Do wszystkiego się przyzwyczaję… prawda?”, ale za każdym razem widać, że się nie przyzwyczaił. Akta dodają rzecz niepokojącą: „Bywa, że ma w oczach żądzę mordu, której sam nie jest świadom”, a firma widzi w tym „potencjał”.
 }}
 
 ## Akta Grzesznika
@@ -68,6 +69,22 @@ Gdy Dante przypuszcza, że w filiach L Corp. „została też [[enkefalina|Enkef
 Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie mógł na to patrzeć” i „jakoś sam się przyłączył” do lekcji [[yuri|Yuri]]. Jest cierpliwszy od niej. Pokazuje Charon, po której stronie „słońce wschodzi”. Gdy Charon przegapia zakręt, pociesza ją: „N-nic nie szkodzi, Charon. Skręcimy trochę dalej i też wyjedziemy na dobrą drogę” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce prosi już stanowczo: „Charon, proszę nie bujać w obłokach!” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Gdy Gregor żartuje do Heathcliffa: „Jeszcze złapiesz ode mnie robaczycę, co?”, Sinclair bierze to na serio: „Ii! N-naprawdę?!” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{opracowanie
+U celu, gdy Charon chwali się, że „jednak znała drogę”, a Yuri się oburza, Sinclair widzi dobrą stronę: „Ale dobrze, że Charon już odróżnia południowy wschód od północnego” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
+{{opracowanie
+Jako pierwszy skarży się na smród filii: „Ugh… Ten zapach… okropny…” ([[smrod-z-podziemi|Smród z podziemi]]). Gdy [[heathcliff|Heathcliff]] mówi, że weterani i tak wbiliby im nóż w plecy, Sinclair jest zaskoczony: „T-tak to miało wyglądać?” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+{{opracowanie
+Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On przecież ostrzegał, żeby nie iść dalej…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -84,6 +101,10 @@ Gdy okazuje się, że [[charon|Charon]] nie zna kierunków, Sinclair „też nie
 
 ## Pierwowzór
 
+{{kwerenda
+Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919). Pod jego imieniem powieść ukazała się po raz pierwszy. To historia chłopca z mieszczańskiego domu, rozdartego między jasny świat rodziców a mroczny świat, który odkrywa poza nim ([[demian|Demian]]). {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-11-29"}}
+}}
+
 {{model
-Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919) — powieści o dorastaniu chłopca, który odkrywa w sobie mroczną stronę świata.
+Młodość, łagodność i żądza mordu, której według akt Sinclair „sam nie jest świadom”, przypominają to rozdarcie.
 }}

@@ -1,0 +1,120 @@
+---
+typ: frakcja
+slug: g-corp
+tytul: G Corp.
+rodzaj: korporacja
+skrot: G Corp.
+postacie: [gregor, faust, ishmael, vergilius, outis, yuri, heathcliff, tomah]
+epizody: [etap-szkodniki, etap-filia-d-02]
+dzielnice: [zaulki, dystrykt-4]
+watki: [skarb-u-kresu-piekla]
+tagi: [miasto, wojna]
+utworzono: 2026-11-29
+interpretacje:
+  - data: "2026-11-30 23:30"
+    fragment: Weterani z robaczymi głowami
+    zmiana: W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia walki z Rozbitymi Żołnierzami w filii i Byłego Szefa Wydziału G Corp. razem z nimi.
+    pewnosc_poprzedniego: 90
+    pewnosc: 95
+    poprzednio: |
+      Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem. Wyrzucają Gregorowi, że on żył „bez skutków ubocznych zabiegu”, a oni nie ([[porzucone-robactwo|Porzucone robactwo]]). Byli więc żołnierzami G Corp. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+  - data: "2026-11-30 18:00"
+    fragment: Weterani z robaczymi głowami
+    zmiana: W Etapie 1-11 weterani z filii są wprost z „Upadłe G Corp.”, wspominają front i zabieg.
+    pewnosc_poprzedniego: 70
+    pewnosc: 90
+    poprzednio: |
+      Mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor, który w G Corp. był. Narracja nazywa ich „żołnierzami”, a ich przydomki „weteranami”. Wychodzi na to, że pracownicy G Corp. walczyli, a ci z Zaułków przeżyli jakąś wojnę. Nikt nie mówi tego wprost.
+  - data: "2026-11-30 18:00"
+    fragment: Opis
+    zmiana: W Etapie 1-11 pada wprost „Upadłe G Corp.” i „z upadłego Skrzydła”, a Yuri porównuje G Corp. z L Corp.
+    pewnosc_poprzedniego: 55
+    pewnosc: 95
+    poprzednio: |
+      O obu firmach mówi się „dawne”. Po L Corp. zostały, jak wiadomo, „tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). G Corp. też należy chyba do przeszłości, skoro jego byli pracownicy błąkają się po [[zaulki|Zaułkach]]. „Dawne” może jednak znaczyć tylko tyle, że firma się zmieniła albo że mowa o dawnych czasach. Nikt nie powiedział, co się z nią stało.
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Faust:** W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną.
+**Ishmael:** Gregor, ty byłeś z dawnego G Corp.? Przecież wtedy G Corp. …
+Ishmael zmarszczyła brwi, jakby coś sobie przypomniała, ale przełknęła słowa.
+:::
+}}
+
+{{opracowanie
+Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią jako o dawnym G Corp. („Gregor, ty byłeś z dawnego G Corp.?”), tak jak o upadłym [[lobotomy-corporation|L Corp.]] mówi się „dawne L Corp.”. Faust mówi: „W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. To zabieg, po którym ciało upodabnia się do owada. Przeszedł go także [[gregor|Gregor]], który ma robaczą rękę. Ishmael słyszy o tym pierwszy raz i chce coś powiedzieć o tym, co się działo „wtedy” w G Corp., ale milknie ([[cudze-wspomnienia|Cudze wspomnienia]]). Czym G Corp. się zajmowało i dlaczego jest dawne, opowieść nie mówi.
+}}
+
+{{model pewnosc=95 pytanie="Czy G Corp. upadło tak jak L Corp.?"
+O obu firmach mówiło się „dawne”. W filii weterani z G Corp. występują jako Upadłe G Corp. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
+}}
+
+## Augmentacja biomimetyczna
+
+{{dostawa
+:::zapis
+**Gregor:** Ja jestem wyjątkiem. U większości owadzie części wyrastają zawsze na głowie.
+**Gregor:** Czy to… szczęście, sam nie wiem.
+:::
+}}
+
+{{opracowanie
+[[ishmael|Ishmael]] pyta o „ten sam zabieg wzmacniający co u ciebie, Gregor”, a Faust mówi o augmentacji biomimetycznej. Biomimetyka to naśladowanie żywych stworzeń, tutaj owadów. Gregor wyjaśnia: „Ja jestem wyjątkiem. U większości owadzie części wyrastają zawsze na głowie”. On ma je na ręce. Nie wie, czy to szczęście ([[cudze-wspomnienia|Cudze wspomnienia]]). Według akt pod wpływem silnych emocji jego ciało zmienia się w tkankę owada, czasem całe ([[gregor|Gregor]]).
+}}
+
+## Weterani z robaczymi głowami
+
+{{dostawa
+:::zapis
+Przy autobusie tłoczą się żołnierze z robaczymi głowami.
+**Gregor:** Ech… Nie przepadam za chodzeniem na czele.
+**Wściekły weteran** (*???*): A ty co za jeden? Czemu masz taką samą rękę jak my?
+**Zdziwiony weteran** (*???*): Zaraz… Znajoma gęba.
+**Gregor:** …Pomieszkiwałem głównie na plakatach i w czasopismach.
+:::
+}}
+
+{{opracowanie
+W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: Wściekły weteran i Zdziwiony weteran. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{model pewnosc=95 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
+Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem ([[porzucone-robactwo|Porzucone robactwo]]). Piętro niżej ich dyrektor mówi o zabitych „moich ludzi” i „dawnych towarzyszy broni” Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Byli więc żołnierzami G Corp. i dalej słuchają dawnego dyrektora. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+}}
+
+## Upadłe G Corp.
+
+{{opracowanie
+W filii L Corp. Grzesznicy spotykają dwóch weteranów, podpisanych jako Podły weteran i Pyskaty weteran, a przy obu stoi dopisek Upadłe G Corp. Po raz pierwszy wprost pada, że G Corp. upadło. Pyskaty weteran mówi: „Nas porzucili, ledwie przegraliśmy wojnę”. Podły salutował kiedyś plakatowi z [[gregor|Gregorem]] i teraz nazywa go zdrajcą. Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. prowadziło więc wojnę, a jego twarzą na plakatach był Gregor. Wojnę przegrało, a potem porzuciło żołnierzy.
+}}
+
+{{opracowanie
+Po walce [[outis|Outis]] mówi, że weterani „Całe życie byli żołnierzami”, a Gregor, że „z upadłego Skrzydła” to „piętno nie do zmycia”. G Corp. było więc [[skrzydla|Skrzydłem]], tak jak L Corp. [[yuri|Yuri]] przyznaje: „W G Corp. i w L Corp. sytuacja była pewnie podobna” ([[porzucone-robactwo|Porzucone robactwo]]). „Większość zwłok była częściowo dziwacznie odmieniona”: przez jelita wyrastają im skrzydła, a czułki są „dziwacznie poskręcane”. Yuri i Ishmael od razu kojarzą je z „tych z robaczymi głowami” ([[porzucone-robactwo|Porzucone robactwo]]).
+}}
+
+## Dyrektor
+
+{{opracowanie
+Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Pełne zestawienie przeciwników etapu nazywa go Byłym Szefem Wydziału G Corp. i stawia obok niego trzech Rozbitych Żołnierzy ([[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+{{opracowanie
+Gregor mówi, że „wojna skończyła się dziesięć lat temu”. Dyrektor odpowiada: „Nic się nie skończyło” i „My wciąż stoimy w samym jej środku”. Dla porzuconych żołnierzy wojna G Corp. trwa dalej: dyrektor wciąż ma „moich ludzi”, a zdrajcę wciąż czeka ten sam wyrok co „Na polu bitwy”. Umierając, mówi, że wszyscy, i on, i Gregor, są „tylko… obrzydliwym robactwem…” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+## Wojna Dymna
+
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. [[outis|Outis]] rozpoznaje czas po „pstrokatych, krzykliwych flagach, którymi każdy obnosi się z przynależnością”: to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”. Tak nazywa się więc wojna, w której walczyło G Corp. Jest tam bomba, od której, jak ostrzega żołnierz, „błyskawicznie się zestarzejecie”, i ludzie „z sąsiedniego Gniazda”, którzy „nie mogą teraz nawet chodzić bez laski” ([[moje-wspomnienia|Moje wspomnienia]]; [[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+{{opracowanie
+Na polu bitwy salutuje Gregorowi [[tomah|Tomah]] z działu konserwacji biomimetyki, „Pracownik szeregowy drugiej klasy”, który ma „augmentację nóg”. Gregora, jak mówi, „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i dzięki temu Gregor „prawie nie ma skutków ubocznych”. Tomah chce go widzieć na czele, „ze sztandarem G Corp.”. Na pytanie [[yuri|Yuri]], czy wszyscy pracownicy przeszli operację, Gregor odpowiada: „…Większość”. Czy za zgodą, nie mówi. Pyta tylko, czy pracownicy L Corp. zgadzali się na ofiary z ludzi ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+{{opracowanie
+Gregor wspomina też niebieski pokój, ludzi w niebieskich kitlach i jabłko, które musiał przeciąć, zanim kobiecy głos ogłosił: „Operacja się powiodła”. Było to w jego piętnaste urodziny ([[kroje-jablka|Kroję jabłka]]). Jeśli to była operacja w G Corp., to firma operowała także dzieci. Opowieść nie mówi wprost, gdzie była ta sala.
+}}

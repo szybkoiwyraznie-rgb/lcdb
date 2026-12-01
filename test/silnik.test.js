@@ -27,6 +27,8 @@ test('slugify sprowadza polskie znaki do ASCII i pilnuje wzorca SLUG_RE', () => 
   assert.equal(slugify('Złota Gałąź'), 'zlota-galaz');
   assert.equal(slugify('  Dzielnica 4 — Zaułki!  '), 'dzielnica-4-zaulki');
   assert.equal(slugify('Pieśń I: Wyrzutek'), 'piesn-i-wyrzutek');
+  assert.equal(slugify('LCB Grzesznik — Ryōshū'), 'lcb-grzesznik-ryoshu');
+  assert.equal(slugify('Mephistophélès'), 'mephistopheles');
   for (const t of ['Złota Gałąź', 'Mężczyzna o Czerwonych Oczach', 'Dystrykt 4']) {
     assert.match(slugify(t), SLUG_RE);
   }
@@ -382,6 +384,75 @@ test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa 
   assert.deepEqual(rozdzielDostawe('\n\n').length, 0);
 });
 
+test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)', () => {
+  const z = (n) => fs.readFileSync(new URL(`../rozgrywka/zapisy/${n}`, import.meta.url), 'utf8');
+  const archiwa = [
+    '2026-11-29-034-canto-i-nieprzynalezny-etap-1-9.md',
+    '2026-11-29-035-canto-i-nieprzynalezny-etap-1-9-przeciwnicy.md',
+    '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md',
+  ];
+  const sekcje = rozdzielDostawe(archiwa.map(z).join('\n\n---\n\n'));
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'wskazowki']);
+  assert.deepEqual(sekcje[2].etapy, ['1-9']);
+  assert.equal(sekcje[2].etapyOdziedziczone, true);
+  assert.equal(sekcje[0].etapyOdziedziczone, undefined);
+  const nazwa = proponowanaNazwaArchiwum(sekcje[2], { data: '2026-11-29', numer: 36, rozdzial: 'canto-i-nieprzynalezny' });
+  assert.equal(nazwa, archiwa[2]);
+});
+
+test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami i etap domyślny (LC_1_11b, ADR 0020)', async () => {
+  const reg = await import('../src/lcdb/registry.js');
+  const dostawa = [
+    '*— Po walce —*', '', '**Faust:** Dante, czas spojrzeć na gwiazdę.', '', '---', '', '**Faust:** Idziemy dalej.', '',
+    '---', '', '**Spotkanie 2**', '', '- **Fala 1:** Peccatulum Lenistwa ×2 (poz. 4)', '',
+    '#### Peccatulum Lenistwa', '', '##### Umiejętność: Przetaczanie (×3)', '', '---', '',
+    '# Limbus Company — Hong Lu: Identity', '', '### 0 Grzesznik LCB — Hong Lu', '', '#### Kwestie', '',
+    '- **Pozyskanie Tożsamości:** Nazywam się Hong Lu.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa, { etapDomyslny: '1-11' });
+  // „---” wewnątrz fabuły jej nie dzieli; „---” przed zestawieniem przeciwników — tak.
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do, s.etapy, s.etapyOdziedziczone]), [
+    ['fabula', 1, 7, ['1-11'], true],
+    ['przeciwnicy', 11, 17, ['1-11'], true],
+    ['tozsamosc', 21, 27, [], undefined],
+  ]);
+  assert.ok(sekcje[0].tekst.includes('---'));
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-11-30', numer: 43 + i, rozdzial: 'canto-i-nieprzynalezny' }));
+  assert.deepEqual(nazwy.slice(0, 2), [
+    '2026-11-30-043-canto-i-nieprzynalezny-etap-1-11.md',
+    '2026-11-30-044-canto-i-nieprzynalezny-etap-1-11-przeciwnicy.md',
+  ]);
+  // Bez etapu domyślnego nazwa zostaje bez etapu — nic się nie zgaduje.
+  assert.deepEqual(rozdzielDostawe(dostawa).map((s) => s.etapy), [[], [], []]);
+
+  // Archiwum przeciwników bez nagłówka: nazwy nadal się liczą, etap bierze się z nazwy archiwum.
+  const tekst = sekcje[1].tekst;
+  assert.deepEqual(reg.nazwyPrzeciwnikow(tekst), ['Peccatulum Lenistwa', 'Przetaczanie']);
+  assert.equal(reg.etapZNazwyArchiwum(`rozgrywka/zapisy/${nazwy[1]}`), '1-11');
+  const sceny = [{ slug: 'a', kolejnosc: 1, numer_sceny: '1-10' }, { slug: 'b', kolejnosc: 2, numer_sceny: '1-11c' }];
+  assert.deepEqual(reg.sprawdzGranicePrzeciwnikow(nazwy[1], tekst, sceny, { ostatnia_scena: 'b' }), []);
+  assert.match(reg.sprawdzGranicePrzeciwnikow(nazwy[1], tekst, sceny, { ostatnia_scena: 'a' })[0], /etap 1-11 nie ma/);
+  assert.match(reg.sprawdzGranicePrzeciwnikow('x-przeciwnicy.md', tekst, sceny, { ostatnia_scena: 'b' })[0], /nie wskazuje etapu/);
+});
+
+test('sam znacznik bez treści („--- IDs ---”) jest etykietą następnego bloku, nie osobną sekcją (LC_1_11d, ADR 0020)', () => {
+  const dostawa = [
+    '**Gregor:** Znowu w samym środku pola bitwy…', '', '--- DEPLOYMENT ---', '', '**Spotkanie 12 · Walka**', '',
+    '#### Rozpaczający Żołnierz Ze Wspomnień', '', '##### Umiejętność: Pchnięcie (×3)', '', '--- IDs ---', '',
+    '# Limbus Company — Ishmael: Identity', '', '### 0 Grzesznik LCB — Ishmael', '', '#### Kwestie', '',
+    '- **Pozyskanie Tożsamości:** Mówcie mi Ishmael.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa, { etapDomyslny: '1-11' });
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do]), [
+    ['fabula', 1, 1],
+    ['przeciwnicy', 3, 9],
+    ['tozsamosc', 13, 19],
+  ]);
+  assert.ok(!sekcje[2].tekst.includes('--- IDs ---'));
+  // Znacznik na samym końcu dostawy nadal jest sekcją do decyzji — nic nie znika po cichu.
+  assert.equal(rozdzielDostawe('**Faust:** Tak.\n\n--- COŚ ---').at(-1).rodzaj, 'nieznany');
+});
+
 test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówkiem drugiego stopnia, rozdział z nagłówka', () => {
   const dostawa = [
     '# Limbus Company — Canto I: Nieprzynależny', '', '*rok 984-01 · D Corp. · Dystrykt 4*', '',
@@ -514,4 +585,103 @@ test('szkielet strony Grzesznika (ADR 0023): tylko sekcje szkieletu, w kolejnoś
   assert.match(t, /nie jest postacią z rolą grzesznik/);
   assert.match(t, /wymaga całkowitego "kolejnosc"/);
   assert.match(t, /archiwum …-tozsamosc\.md/);
+});
+
+test('szkielet strony postaci spoza dwunastki (ADR 0024): Portret → Podróż → Relacje → W notatkach Dantego → Imię, dostawa tylko w notatkach', async () => {
+  const { sprawdzSzkieletPostaci, walidujStrone } = await import('../src/lcdb/registry.js');
+  const bySlug = new Map([
+    ['prolog-x', { typ: 'rozdzial', slug: 'prolog-x', numer: 1, oznaczenie: 'Prolog' }],
+    ['canto-x', { typ: 'rozdzial', slug: 'canto-x', numer: 2, oznaczenie: 'Canto I' }],
+  ]);
+  const ok = { typ: 'postac', slug: 'p', rola: 'przewodnik', body: '## Portret\n\n{{opracowanie\nx\n}}\n\n## Podróż\n\n### Prolog\n\n{{opracowanie\nx\n}}\n\n## Relacje\n\n{{opracowanie\nz\n}}\n\n## W notatkach Dantego\n\n{{dostawa\n:::zapis\n### Zapiski #1\n:::\n}}\n\n## Imię\n\n{{model\ny\n}}\n' };
+  assert.deepEqual(sprawdzSzkieletPostaci(ok, { bySlug }), []);
+
+  const zle = { ...ok, body: '## Opis\n\n{{opracowanie\nx\n}}\n\n## Imię\n\n{{model\ny\n}}\n\n## Podróż\n\n### Canto I\n\n{{dostawa\n:::zapis\nq\n:::\n}}\n\n### Epilog\n\n{{opracowanie\nx\n}}\n\n## Przewodnik\n\n{{opracowanie\nx\n}}\n' };
+  const p = sprawdzSzkieletPostaci(zle, { bySlug }).join('\n');
+  assert.match(p, /"## Opis" spoza szkieletu strony postaci/);
+  assert.match(p, /"## Przewodnik" spoza szkieletu/);
+  assert.match(p, /"## Podróż" nie na swoim miejscu/);
+  assert.match(p, /brak obowiązkowej sekcji "## Portret"/);
+  assert.match(p, /"### Epilog" w "## Podróż" nie jest oznaczeniem/);
+  assert.match(p, /blok \{\{dostawa\}\} w sekcji "## Podróż"/);
+
+  // Grzesznicy mają własny szkielet (ADR 0023), a inne typy nie podlegają żadnemu.
+  assert.deepEqual(sprawdzSzkieletPostaci({ typ: 'postac', slug: 'g', rola: 'grzesznik', body: '## Portret\n' }, { bySlug }), []);
+  assert.deepEqual(sprawdzSzkieletPostaci({ typ: 'frakcja', slug: 'f', body: '## Opis\n' }, { bySlug }), []);
+  // Obowiązek sekcji „Opis” nie dotyczy już żadnej postaci.
+  const w = walidujStrone({ ...ok, tytul: 'P' }, { bySlug }).join('\n');
+  assert.doesNotMatch(w, /"## Opis"/);
+});
+
+test('chip Tożsamości dopowiada imię Grzesznika — trzy „LCB Grzesznik” nie wyglądają jak duplikaty', async () => {
+  const { etykietaChipa, chipTypu } = await import('../src/lcdb/render.js');
+  const poprzednie = globalThis.LCDB_DATA;
+  globalThis.LCDB_DATA = { strony: {
+    faust: { typ: 'postac', slug: 'faust', tytul: 'Faust', rola: 'grzesznik' },
+    'lcb-f': { typ: 'tozsamosc', slug: 'lcb-f', tytul: 'LCB Grzesznik', grzesznik: 'faust' },
+  } };
+  try {
+    assert.equal(etykietaChipa('lcb-f', 'tozsamosc', 'LCB Grzesznik'), 'LCB Grzesznik · Faust');
+    assert.equal(etykietaChipa('faust', 'postac', 'Faust'), 'Faust');
+    assert.match(chipTypu('lcb-f', 'tozsamosc', 'LCB Grzesznik', ''), />LCB Grzesznik · Faust</);
+  } finally {
+    globalThis.LCDB_DATA = poprzednie;
+  }
+});
+
+test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy przeciwnik z zestawień ma kartę” (ADR 0026)', async () => {
+  const {
+    sprawdzSzkieletPrzeciwnika, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, TYPY_STRON,
+  } = await import('../src/lcdb/registry.js');
+  assert.ok(TYPY_STRON.includes('przeciwnik') && TYPY_STRON.includes('anomalia'));
+  assert.equal(hrefDlaSlug('ostry-chuligan', 'przeciwnik'), '#/przeciwnik/ostry-chuligan');
+  assert.equal(hrefListy('przeciwnik'), '#/przeciwnicy');
+  assert.equal(hrefListy('anomalia'), '#/anomalie');
+  assert.ok(czyKartaPrzeciwnika({ typ: 'anomalia' }) && !czyKartaPrzeciwnika({ typ: 'pojecie' }));
+
+  const rozdzialy = [
+    { typ: 'rozdzial', slug: 'prolog', numer: 1, oznaczenie: 'Prolog' },
+    { typ: 'rozdzial', slug: 'canto-i', numer: 2, oznaczenie: 'Canto I' },
+  ];
+  const bySlug = new Map(rozdzialy.map((r) => [r.slug, r]));
+
+  // Szkielet: Opis → Ciosy → Starcia (### rozdział) → Nazwa; bez {{dostawa}}.
+  const ok = { typ: 'przeciwnik', slug: 'x', tytul: 'X', body: '## Opis\n\n## Ciosy\n\n## Starcia\n\n### Prolog\n\n## Nazwa\n' };
+  assert.deepEqual(sprawdzSzkieletPrzeciwnika(ok, { bySlug }), []);
+  const zle = sprawdzSzkieletPrzeciwnika({
+    typ: 'anomalia', slug: 'y', body: '## Starcia\n\n### Epilog\n\n## Opis\n\n{{dostawa\n:::zapis\nA\n:::\n}}\n\n## Wygląd\n',
+  }, { bySlug }).join('\n');
+  assert.match(zle, /"## Opis" nie na swoim miejscu/);
+  assert.match(zle, /"## Wygląd" spoza szkieletu strony Anomalii/);
+  assert.match(zle, /"### Epilog" w "## Starcia" nie jest oznaczeniem/);
+  assert.match(zle, /blok \{\{dostawa\}\} w sekcji "## Opis"/);
+
+  // Starcia z zestawień: etap → scena → epizod → rozdział, ciosy bez powtórzeń, w kolejności opowieści.
+  const strony = [
+    ...rozdzialy,
+    { typ: 'epizod', slug: 'e1', rozdzial: 'prolog' },
+    { typ: 'epizod', slug: 'e2', rozdzial: 'canto-i' },
+    { typ: 'scena', slug: 's1', numer_sceny: '0-2a', kolejnosc: 1, epizod: 'e1' },
+    { typ: 'scena', slug: 's2', numer_sceny: '1-2', kolejnosc: 2, epizod: 'e2' },
+  ];
+  const zapisy = new Map([
+    ['rozgrywka/zapisy/2026-01-02-002-c-etap-1-2-przeciwnicy.md', '### Etap 1-2 · B\n\n#### Ostry\n\n##### Umiejętność: Pchnięcie\n'],
+    ['rozgrywka/zapisy/2026-01-01-001-p-przeciwnicy.md', '### Etap 0-2 · A\n\n#### Ostry\n\n##### Umiejętność: Pchnięcie\n\n#### Nowy\n'],
+  ]);
+  const starcia = starciaZZestawien(zapisy, strony);
+  assert.deepEqual(starcia.get('Ostry'), [
+    { etap: '0-2', epizod: 'e1', rozdzial: 'prolog', ciosy: ['Pchnięcie'] },
+    { etap: '1-2', epizod: 'e2', rozdzial: 'canto-i', ciosy: ['Pchnięcie'] },
+  ]);
+
+  // Brama: brak karty, podwójny tytuł i rozdział bez podsekcji w „Starciach”.
+  const karty = [
+    ...strony,
+    { typ: 'przeciwnik', slug: 'ostry', tytul: 'Ostry', body: '## Opis\n\n## Starcia\n\n### Prolog\n' },
+    { typ: 'anomalia', slug: 'ostry-2', tytul: 'Ostry', body: '## Opis\n\n## Starcia\n' },
+  ];
+  const p = sprawdzKartyPrzeciwnikow(starcia, karty).join('\n');
+  assert.match(p, /przeciwnik „Nowy” z zestawień nie ma własnej karty/);
+  assert.match(p, /ostry-2: tytuł „Ostry” nosi już karta ostry/);
+  assert.match(p, /ostry: według zestawień przeciwnik walczy w rozdziale „Canto I”, a w "## Starcia" brak podsekcji "### Canto I"/);
 });

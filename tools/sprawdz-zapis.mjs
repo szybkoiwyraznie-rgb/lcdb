@@ -10,7 +10,7 @@ import { fileURLToPath } from 'node:url';
 import { wczytajStrony, wczytajZapisy } from './content-loader.mjs';
 import {
   sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
-  brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow, brakujaceNazwyTozsamosci, rozbierzTozsamosci,
+  brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow, etapZNazwyArchiwum, brakujaceNazwyTozsamosci, rozbierzTozsamosci,
 } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -73,7 +73,7 @@ for (const [sciezka, tekst] of zapisy) {
   }
   if (rodzaj === 'przeciwnicy') {
     const brak = brakujaceNazwyPrzeciwnikow(tekst, wszystkie.filter((k) => !k.problem).map((k) => k.body));
-    const etapy = rozbierzPrzeciwnikow(tekst).map((e) => e.numer).join(', ');
+    const etapy = rozbierzPrzeciwnikow(tekst).map((e) => e.numer ?? etapZNazwyArchiwum(sciezka)).join(', ');
     if (brak.length > 0) {
       problemow += brak.length;
       console.log(`\n✗ ${sciezka}: ${brak.length} nazw(y) przeciwników bez wzmianki na żadnej karcie (ADR 0019):`);

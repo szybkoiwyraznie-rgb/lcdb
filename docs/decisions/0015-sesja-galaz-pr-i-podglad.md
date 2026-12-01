@@ -1,6 +1,6 @@
 # 0015. Rytuał sesji: jedna sesja = jedna gałąź = jeden PR, stały podgląd na żywo i audyt poprzednika
 
-Status: przyjęta (2026-11-25)
+Status: przyjęta (2026-11-25); p. 3 zastąpiony przez 0029
 
 ## Kontekst
 

@@ -13,6 +13,11 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 ### 1.2. Pierwowzór literacki oświetla teraźniejszość sceny, nie przyszłość postaci
 - **Pułapka:** Streszczanie całej fabuły pierwowzoru literackiego w karcie `konteksty/` zdradza strukturę przyszłego *Canto* danego Grzesznika.
 - **Zasada:** W `content/konteksty/` opisuj wyłącznie te motywy, cytaty, imiona i obrazy pierwowzoru, które **już pojawiły się** w rozegranych scenach (np. epigraf rozdziału, herb i dewiza Grzesznika, konkretny dialog). Gdy w późniejszym rozdziale dojdą nowe wątki literackie, rozbuduj kartę kontekstu dopiero wtedy (ADR 0011).
+- **Źródła encyklopedyczne też spoilerują.** Hasła o powieściach (np. en.wikipedia) streszczają w pierwszym akapicie także zakończenie, a hasła o pierwowzorach bywają zakończone wzmianką o samej *Limbus Company* (np. „prawdziwe imię” Grzesznika). Z kwerendy bierz tylko dane wydania, imiona, cytaty otwarcia i fakty z początku utworu, które mają odbicie w scenach. Każdą kartę pierwowzoru zamykaj w `{{model` zdaniem, że dalsze losy bohatera zostaną opisane dopiero, gdy dotrze do nich opowieść.
+
+### 1.2a. `{{dostawa :::zapis}}` na karcie kontekstu to ciągły fragment archiwum
+- **Pułapka:** Wybranie z archiwum dwóch-trzech kwestii przedzielonych innymi wierszami (albo ucięcie wiersza akt w połowie) zatrzymuje build: „cytat :::zapis nie jest dosłownym fragmentem żadnego archiwum” (ADR 0017).
+- **Zasada:** Blok `:::zapis` kopiuj jako ciągły ciąg pełnych wierszy archiwum. Pojedyncze kwestie spoza tego ciągu przytaczaj w `{{opracowanie` jako cytaty w cudzysłowie, z odsyłaczem do sceny.
 
 ### 1.3. Paczki z Dysku Google zawierają więcej niż rozegrano
 - **Pułapka:** Paczki pomocnicze na Dysku Google (np. archiwa zbieracza `LC_DANE_*.zip` albo zbiory czytanek) obejmują wszystkie pliki obecne w instalacji gry, także nierozpoczęte rozdziały.
@@ -32,7 +37,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 
 ### 1.5b. Skrót karty encji na kafelku pochodzi z opracowania, nie z cytatu
 - **Pułapka:** Karta zaczynająca się od `{{dostawa` z wielowierszowym `:::zapis` dawała na liście sklejony, nieczytelny skrót z surowymi znacznikami (`:::zapis Pantera: …`), a test integralności zgłaszał „niewyrenderowany blok :::zapis”.
-- **Zasada:** `wytnijStreszczenieZBlokow` (w `tools/build.mjs`) bierze najpierw warstwy `{{opracowanie` z boksu `## Opis` i wycina bloki `:::zapis`. Cytat otwierający kartę może więc stać na początku — skrót i tak powstanie z akapitu opracowania.
+- **Zasada:** `wytnijStreszczenieZBlokow` (w `tools/build.mjs`) bierze najpierw warstwy `{{opracowanie` z boksu `## Opis` (u postaci `## Portret`) i wycina bloki `:::zapis`. Cytat otwierający kartę może więc stać na początku — skrót i tak powstanie z akapitu opracowania.
 
 ### 1.6. Rewizja hipotezy wymaga `interpretacje:` z dosłownym `poprzednio`
 - **Pułapka:** Nadpisanie starego bloku `{{model pewnosc=…}}` nowym wnioskiem bez śladu kasuje pamięć o tym, jak opowieść zwodziła lub odsłaniała karty.
@@ -57,7 +62,7 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 
 ### 1.10. Zestawienie przeciwników: nazwy tak, liczby nigdy
 - **Pułapka:** Zestawienie przeciwników („deploymenty misji”) to w dziewięciu dziesiątych tabele: punkty zdrowia, szybkość, moce, monety, odporności. Kusi, by przepisać je na kartę („wytrzymały, ale wolny”) albo zacytować tabelę w `:::zapis`. Drugi błąd: pominąć cały dodatek jako mechanikę i zgubić jedyne źródło imion przeciwników. Trzeci: odmienić nazwy („walczy Nieudolną Rąbanką”) — wtedy brama nazw ich nie znajdzie.
-- **Zasada:** Archiwum `…-przeciwnicy.md`. Na kartach tylko kto, ilu, w którym etapie i jak nazywają się jego ciosy. Każda nazwa raz w mianowniku, w cudzysłowie („jego cios to „Nieudolna Rąbanka”, czyli cięcie”). Przynależność do grupy zapisujemy jako `{{model}}`, a grzechu przypisanego umiejętności nie przenosimy, bo to koszt w walce (ADR 0019).
+- **Zasada:** Archiwum `…-przeciwnicy.md`. Na kartach tylko kto, ilu, w którym etapie i jak nazywają się jego ciosy. Każda nazwa przynajmniej raz w mianowniku, bez cudzysłowu („jego cios to Nieudolna Rąbanka, czyli cięcie”); poza tym odmieniona (2.12). Przynależność do grupy zapisujemy jako `{{model}}`, a grzechu przypisanego umiejętności nie przenosimy, bo to koszt w walce (ADR 0019).
 
 ### 1.11. Nazwa pliku dostawy nic nie mówi
 - **Pułapka:** Dzielić dostawę na archiwa według nazwy pliku („`_wskazowki`”, „`dodatek`”) albo ręcznie, na oko. Właściciel nie nazywa plików w szczególny sposób: `LC_3_5.txt` może zawierać fabułę, tutorial, dwie piosenki, przeciwników i coś zupełnie nowego.
@@ -74,6 +79,36 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Dopisywać do karty Grzesznika nowy boks `##` na każdą scenę, z tytułem wziętym z kwestii („Krew na ciuchach”, „Skrzydło nie Skrzydło”). Po pięciu etapach Ishmael miała 11 boksów, w tym jednoakapitowe i jednocytatowe. Opis na górze się starzał, a Tożsamość z 21 kwestiami rozsadzała stronę. Właściciel nazwał to „grochem z kapustą”.
 - **Zasada:** Stały szkielet (ADR 0023): `Portret` → `Akta Grzesznika` → `Podróż` z `### <oznaczenie rozdziału>` → `Relacje` → `Pierwowzór`. Nowa scena to akapit w podsekcji jej rozdziału. Portret przepisujemy, gdy zmienia się obraz postaci, i zostawiamy przy tym ślad w `interpretacje:`. Tożsamość to osobna strona `content/tozsamosci/`. Dosłowne bloki ze scen nie wracają na kartę Grzesznika, bo żyją na stronie sceny; na karcie cytujemy w tekście. Brama `sprawdzSzkieletGrzesznika` zatrzyma build przy każdym nowym boksie spoza szkieletu.
 - **Przy przepisywaniu:** usunięcie sekcji psuje wpisy `interpretacje:` z `fragment:` wskazującym tę sekcję. Przepnij je na sekcję, do której trafiła treść (tu `Grzesznik` → `Podróż`). Sprawdź też, czy każdy wiersz akt i każda hipoteza `{{model}}` przeżyły przeprowadzkę (`npm run zapis`, `git diff --stat`).
+
+### 1.14. Każda postać rośnie jak Grzesznik, nie tylko dwunastka
+- **Pułapka:** ADR 0023 uporządkował tylko karty Grzeszników, a pozostałe postacie zostawił „przy dotychczasowym układzie boksów”. Już w połowie Canto I Vergilius miał dziesięć luźnych boksów („Przewodnik”, „Zasada pierwsza”, „Paliwo”, „Deser”…), Dante czternaście, a lista scen stała osobno na dole jako płaska „W opowieści”. Znów „groch z kapustą”, tylko na innych stronach.
+- **Zasada:** Każda karta `postac` ma stały szkielet. Grzesznik: ADR 0023. Pozostali: `Portret` → `Podróż` z `### <oznaczenie rozdziału>` → `Relacje` → `W notatkach Dantego` → `Imię` (ADR 0024, brama `sprawdzSzkieletPostaci`). Nowa scena to akapit w podsekcji jej rozdziału, nowa postać od razu dostaje szkielet. Dosłowne `{{dostawa}}` wolno postawić tylko w notatkach Dantego. Słowa ze scen cytujemy w tekście, bo ich dosłowny zapis żyje na stronie sceny.
+- **Przy przepisywaniu:** tak jak w 1.13 przepnij `interpretacje[].fragment` na nową sekcję (tu `Opis` → `Portret`, `Przeczucie Charon` → `Podróż`). Zachowaj każdą hipotezę `{{model}}` razem z jej `pytanie`, bo z niego powstaje kotwica w kolumnie bocznej.
+
+### 1.15. Druga część misji przychodzi bez nagłówka etapu
+- **Pułapka:** LC_1_11b to dalszy ciąg etapu 1-11 bez żadnego nagłówka. Fabułę od zestawienia przeciwników dzieliło tylko `---`. Plan `npm run dostawa` skleił więc 383 wiersze fabuły i przeciwników w jedną sekcję `przeciwnicy` (test `##### Umiejętność:` wygrywa z kwestiami), z nazwą bez etapu. Build i tak by ją zatrzymał, bo brama ADR 0019 wymagała `### Etap`.
+- **Zasada:** Plan czytamy wiersz po wierszu, zanim padnie `--zapisz` (1.12): sprawdzamy, czy pierwszy i ostatni wiersz każdej sekcji to faktycznie początek i koniec bloku. Samotne `---` jest granicą miękką, a etap bierze się z ostatniej rozegranej sceny (ADR 0020 p. 8). Archiwum zostaje dosłowne, bez dopisanego nagłówka.
+
+### 1.16. Trzecia część misji przynosi pełne zestawienie przeciwników
+- **Pułapka:** Etap 1-11 przyszedł w trzech częściach, każda z własnym `--- DEPLOYMENT ---`. Pierwsze dwa zestawienia były cząstkowe i miały własną numerację spotkań („Spotkanie 1” w LC_1_11a to w pełnym spisie czwarta walka). Karta etapu, pisana według nich, twierdziła, że zestawienie nie wymienia walk z weteranami G Corp. Trzecie zestawienie (LC_1_11c) wymieniło je jako pierwsze trzy spotkania.
+- **Zasada:** Pełne zestawienie etapu zastępuje cząstkowe, gdy właściciel tak poleci (ADR 0025): stare archiwa `…-przeciwnicy.md` usuwamy `git rm`, nowe zapisujemy dosłownie pod kolejnym numerem, a luki w numeracji nie zapełniamy. Przed usunięciem sprawdzamy, czy każda stara nazwa jest w nowym archiwum. Potem przepisujemy karty według pełnego spisu. Zdania o tym, czego zestawienie „nie wymienia”, piszemy ostrożnie, bo kolejna część misji może je uzupełnić.
+
+
+### 1.17. Brama języka nie zakazuje zwykłych słów
+- **Pułapka:** Lista zakazanych słów obejmowała „właściciel”, „baza”, „plik”, „dostawa”, „gracz”, „moneta”, „rzadkość” i inne zwykłe słowa. W LC_1_11c zdanie Gregora „Właściciel mieszkania naciskał o czynsz” nie mogło paść w analizie, więc zastąpiono je omówieniem. Podobnie „dostawał” wpadało w zakaz „dostawy”, bo `\b` w wyrażeniach JS nie traktuje „ł” jako litery.
+- **Zasada:** Brama (ADR 0012 p. 3–4) łapie tylko terminy techniczne i żargon mechaniki, które nie mają innego znaczenia. Gdy test zakazuje normalnego słowa, poprawiamy test, a nie tekst. Cytatów nie przeinaczamy pod test.
+
+### 1.18. Przeciwnik ma własną stronę, a frakcja tylko odsyła
+- **Pułapka:** Opisy chuliganów, Rozbitych Żołnierzy i Anomalii rosły w sekcjach kart frakcji i pojęcia. Przy każdym etapie trzeba było szukać jednego przeciwnika w kilku miejscach, a karta Szczurów i karta Anomalii puchły z każdą dostawą. Nowe imię z zestawienia łatwo było pominąć.
+- **Zasada:** Każde imię z pełnego zestawienia ma kartę w `content/przeciwnicy/` albo `content/anomalie/` o tytule równym temu imieniu (ADR 0026). Build tego pilnuje i sam wylicza etapy, ciosy i epizody karty z archiwów `…-przeciwnicy.md`, więc na karcie piszemy tylko opracowanie. Karta frakcji czy pojęcia mówi o grupie i odsyła do kart pojedynczych przeciwników, nie powtarza ich opisów. Hipotezę o konkretnym przeciwniku zapisujemy na jego karcie.
+
+### 1.19. Strona puchnie po akapicie, więc długość mierzy build
+- **Pułapka:** Tożsamości (ADR 0023) i przeciwnicy (ADR 0026) dostali osobne strony dopiero wtedy, gdy właściciel zauważył, że karty Grzeszników, Szczurów, Rozbitych Żołnierzy i Anomalii są nieczytelne. Każda sesja dopisywała „tylko jeden akapit” i nikt nie widział całości.
+- **Zasada:** Build mierzy widoczny tekst każdej strony, sekcji `##` i podsekcji `###` (ADR 0027). Po przekroczeniu progu uwagi ostrzega, a po przekroczeniu limitu się zatrzymuje. Uwagę zgłaszamy właścicielowi z propozycją podziału. Limit znaczy: zmieniamy strukturę, a nie skracamy tekst pod próg.
+
+### 1.20. Podział wyświetlania, nie treści
+- **Pułapka:** Pierwsze uwagi długości (Podróż Gregora w Canto I, dziennik) kusiły, żeby rozbić pliki: osobny plik na rozdział Podróży, osobny plik archiwum dziennika. Wtedy każda dostawa musiałaby pilnować, do którego pliku dopisać, a hipotezy i wpisy `interpretacje:` straciłyby swoje sekcje.
+- **Zasada:** Źródło zostaje jedno (`## Podróż` z `### <rozdział>`, jeden `co-nowego.md`), a dzieli je build (ADR 0028): karta pokazuje zajawki i odsyła do podstron rozdziałów, dziennik pokazuje najnowsze wpisy i części archiwum. Zajawkę wylicza silnik z pierwszego akapitu, więc ten akapit ma wprowadzać w rolę postaci w rozdziale. Hipoteza spod `### <rozdział>` sama prowadzi na podstronę.
 
 ---
 
@@ -102,3 +137,27 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 
 ### 2.6. Części tytułowe (`.naglowek-strony`, `.hero`) wypełniają pełną szerokość kontenera
 - Nigdy nie nakładaj ograniczenia `max-width` w `ch` ani wąskich `px` na `.wstep`, `.hero-opis`, `.hero-szukaj` czy `.szukaj-formularz`, ani `display: inline-block` na `.hero-granica`. W układzie o szerokości `1240px` ograniczenie `72ch` / `540px` ściska całą część tytułową do lewej połowy ekranu i zostawia prawą połowę pustą. Szerokość wstępu i paska wyszukiwania zawsze wyznacza pełna szerokość kontenera (`max-width: none; width: 100%`).
+
+### 2.7. Prawej kolumny bocznej nie przyklejamy (`position: sticky`)
+- **Pułapka:** `.kolumna-boczna` miała `position: sticky; top: 4.5rem`. Na stronach z długą listą powiązań (Vergilius, Faust: kilkadziesiąt chipów, wątki, epizody, motywy) kolumna jest wyższa niż okno. Przyklejona stała w miejscu, a jej dolna część była nieosiągalna, bo strona przewijała się dalej, a kolumna nie.
+- **Zasada:** Kolumna boczna przewija się razem ze stroną (`position: static`) na każdej podstronie. Nie wracamy do `sticky` ani nie zastępujemy go `max-height` z własnym paskiem przewijania. Do skoków po stronie służą spis „Na tej stronie” i pasek Grzesznika na górze treści. Przypięty zostaje tylko górny pasek nawigacji, bo jest niski.
+
+### 2.8. Wskazówki bez nagłówka etapu dziedziczą etap poprzedniej sekcji
+- **Pułapka:** W LC_1_9 blok `--- TUTORIAL ---` miał tylko wiersz miejsca, bez `### Etap 1-9 · …`. `npm run dostawa` proponował wtedy nazwę `…-036-canto-i-nieprzynalezny-wskazowki.md`, bez etapu, inną niż dla wszystkich wcześniejszych archiwów wskazówek.
+- **Zasada:** `rozdzielDostawe` przypisuje sekcji wskazówek bez własnego etapu etapy najbliższej poprzedzającej sekcji, która je ma (flaga `etapyOdziedziczone`). Nazwa brzmi wtedy `…-etap-1-9-wskazowki.md`. Archiwum nadal jest dosłowne, bo zmienia się tylko proponowana nazwa. Test: „wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)”.
+
+### 2.9. `slugify` zdejmuje znaki diakrytyczne spoza polskiego alfabetu (makrony, akcenty)
+- **Pułapka:** W LC_1_10 Tożsamość „LCB Grzesznik — Ryōshū” dostała od `npm run dostawa` slug `lcb-grzesznik-ry-sh`. `slugify` zamieniał „ō” i „ū” na myślniki, bo znał tylko polskie litery. Archiwum i karta nie pasowały wtedy do slugu postaci `ryoshu`.
+- **Zasada:** `slugify` po zamianie polskich liter rozkłada tekst do NFD i usuwa znaki łączące (`\u0300–\u036f`), więc „Ryōshū” daje `ryoshu`, a „Mephistophélès” daje `mephistopheles`. Test w `test/silnik.test.js` pilnuje obu przypadków. Przed zapisem archiwów zawsze trzeba przejrzeć slugi w planie `npm run dostawa`.
+
+### 2.10. Nazwa archiwum Tożsamości idzie za nagłówkiem, a slug karty za serią
+- **Pułapka:** W LC_1_11a nagłówek brzmiał „### 0 Grzesznik LCB — Meursault”, w odwrotnej kolejności niż u poprzednich Grzeszników. `npm run dostawa` nazwał więc archiwum `…-042-grzesznik-lcb-meursault-tozsamosc.md`, a karty serii mają slugi `lcb-grzesznik-*`.
+- **Zasada:** Archiwum zostaje pod nazwą z narzędzia, bo jest dosłowne i wiąże je z kartą pole `zapis:`. Karta dostaje slug serii (`lcb-grzesznik-meursault`) i tytuł „LCB Grzesznik”, a odwrotną kolejność słów odnotowuje w Opisie jako cytat „Grzesznik LCB”. Dzięki temu nazwa pada na karcie (ADR 0022). Ostatni wiersz pliku bywa bez znaku końca linii, więc kwestie zawsze czytamy z archiwum, a nie z podglądu `sed`.
+
+### 2.11. W cudzysłowie tylko dosłowna forma z archiwum, odmianę daje mowa zależna
+- **Pułapka:** Poza `:::zapis` opracowania wplatały kwestie w zdanie i odmieniały je pod składnię, np. Podły weteran „nazywa go »zdrajcą«”, choć w archiwum pada wołacz „Ty zdrajco…”, albo Faust „zdążył ukryć głowę” zamiast „zdążył pan ukryć głowę”. Brama ADR 0017 sprawdza tylko bloki `:::zapis`, więc takie cytaty przechodziły testy, a czytelnik brał je za słowa postaci.
+- **Zasada:** W „…” wolno umieścić tylko ciągły fragment archiwum z jego fleksją, osobą i liczbą. Gdy zdanie wymaga innej formy, przeredagować je tak, by cytat pasował („Faust mówi: »…«”), albo przejść na mowę zależną bez cudzysłowu. Tłumaczenia angielskich nazw z gry piszemy kursywą (*ciało augmentowane*), nie w cudzysłowie. Poprawki robi się ręcznie, zdanie po zdaniu, bo odmiana wymaga osądu. Masowa zamiana (sed) pomyliłaby np. narzędnik z wołaczem. Pola `poprzednio: |` zostają bez zmian, bo zapisują dawny stan.
+
+### 2.12. Nazwy z gry bez cudzysłowu, w odmianie
+- **Pułapka:** Nazwy przeciwników, ciosów, zdolności, E.G.O, Tożsamości i przydomki (Ostry Chuligan, Zamach, Worek na Zwłoki, LCB Grzesznik, Upadłe Skrzydło, Szkarłatne Spojrzenie, Różowa, Werg) stały w cudzysłowie. Gdy zdanie wymagało innego przypadku, powstawały twory w rodzaju „Upadłym Skrzydłem” — cudzysłów udawał cytat, a w archiwum takiej formy nie ma (2.11). Z kolei trzymanie się mianownika w cudzysłowie łamało składnię („weterani „Upadłe G Corp.””).
+- **Zasada:** Nazwy z gry traktujemy jak nazwy własne: wielka litera, bez cudzysłowu, odmiana według zdania („Ishmael nazywa L Corp. Upadłym Skrzydłem”, „Obdarty tnie Zamachem i Rozcięciem”). Brama nazw (ADR 0019 p. 4, ADR 0022 p. 5) wymaga tylko, by każda nazwa padła gdzieś na karcie w mianowniku, dosłownie i z tą samą wielkością liter. Cudzysłów zostaje dla dosłownych słów postaci, tytułów scen i dzieł oraz dla wyrazu przywołanego jako wyraz („słowo „Aspekt””, „przedstawia się jako „Fikserka””). Nazwę z przecinkiem lub wykrzyknikiem (Un, Deux; Dla Sprawiedliwości!) wplatamy tak, by interpunkcja nazwy nie zlała się ze zdaniem.

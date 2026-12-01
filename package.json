@@ -11,7 +11,8 @@
     "serve": "node tools/serve.mjs",
     "start": "node tools/serve.mjs",
     "zapis": "node tools/sprawdz-zapis.mjs",
-    "dostawa": "node tools/rozdziel-dostawe.mjs"
+    "dostawa": "node tools/rozdziel-dostawe.mjs",
+    "dlugosc": "node tools/dlugosc.mjs"
   },
   "engines": {
     "node": ">=22"

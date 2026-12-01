@@ -4,10 +4,10 @@ slug: skarb-u-kresu-piekla
 tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
-postacie: [vergilius, dante, faust]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch]
+postacie: [vergilius, dante, faust, gregor, rodion, yuri]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri]
+epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy]
 konteksty: [boska-komedia, zlota-galaz]
 pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-Tak [[vergilius|Vergilius]] przedstawia cel wyprawy. Nie mówi, czym jest Piekło ani czym jest skarb, a jego „Wystarczy, jeśli tak to ujmę?” brzmi jak świadome uproszczenie. Dante dostaje trzy obietnice naraz: skarb u kresu drogi, odzyskanie „pamięci i głowy”, jeśli będzie słuchał, i — od [[faust|Faust]] — możliwość „wyrycia [[aspekt|Aspektu]]” ([[zakres-obowiazkow|Zakres obowiązków]]). Autobus ma być „łodzią na przeprawę przez Piekło”.
+Tak [[vergilius|Vergilius]] przedstawia cel wyprawy. Nie mówi, czym jest Piekło ani czym jest skarb, a jego „Wystarczy, jeśli tak to ujmę?” brzmi jak świadome uproszczenie. Dante dostaje trzy obietnice naraz: skarb u kresu drogi, odzyskanie pamięci i głowy, jeśli będzie słuchał, i — od [[faust|Faust]] — obietnicę: „…będzie pan mógł wyryć [[aspekt|Aspekt]]” ([[zakres-obowiazkow|Zakres obowiązków]]). O autobusie Vergilius mówi: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”.
 }}
 
 {{opracowanie
@@ -39,7 +39,7 @@ Gdy w Etapie 0-4 Dante pyta, „dokąd właściwie jedziemy”, Vergilius wzdych
 Słowa otwierające Canto I nadają skarbowi kształt: „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem. Nie wiedząc, że to gałąź, która wyrosła w koszmarze” ([[canto-i-nieprzynalezny|Canto I: Nieprzynależny]]). Przewodnik nosi łacińskie imię poety, u którego złota gałąź otwiera drogę do zaświatów ([[zlota-galaz|Złota gałąź]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy „skarb u kresu Piekła”, o którym mówił Vergilius, to gałąź?"
+{{model pewnosc=70 pytanie="Czy skarb, który według Vergiliusa „u kresu Piekła czeka”, to gałąź?"
 [[vergilius|Vergilius]] obiecał, że „u kresu Piekła czeka skarb”, i dodał: „Wystarczy, jeśli tak to ujmę?” ([[zakres-obowiazkow|Zakres obowiązków]]). Gdy Dante wspomina początek drogi, zapamiętuje to inaczej: „Przewodnik kazał mi zdobyć gałąź, a ja przytaknąłem”. Obie wypowiedzi dotyczą tego, co przewodnik wyznaczył mu jako cel, więc najpewniej chodzi o to samo. Opowieść nie mówi jednak tego wprost.
 }}
 
@@ -54,9 +54,21 @@ Słowa otwierające Canto I nadają skarbowi kształt: „Przewodnik kazał mi z
 }}
 
 {{opracowanie
-W Etapie 1-5 gałąź dostaje nazwę i miejsce. W „najgłębszej części” [[filie-l-corp|dawnych filii L Corp.]] leży „esencja technologii L Corp.”, którą [[vergilius|Vergilius]] nazywa [[zlote-galezie|Złotymi Gałęziami]]. Jeśli Dante je zbierze, wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”. Dwie obietnice z pierwszego dnia, gałąź i Aspekt, okazują się więc ze sobą powiązane ([[pierwszy-loch|Pierwszy loch]]). Faust mówi o „pierwszym lochu”. Złotych Gałęzi trzeba też „zebrać” wiele, w liczbie mnogiej. Droga do kresu Piekła prowadzi więc najpewniej przez kolejne lochy.
+W Etapie 1-5 gałąź dostaje nazwę i miejsce. W „najgłębszej części” [[filie-l-corp|dawnych filii L Corp.]] leży „esencja technologii L Corp.”, którą [[vergilius|Vergilius]] nazywa [[zlote-galezie|Złotymi Gałęziami]]. Vergilius mówi: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego”, czyli wyrycie [[aspekt|Aspektu]] stanie się łatwe. Dwie obietnice z pierwszego dnia, gałąź i Aspekt, okazują się więc ze sobą powiązane ([[pierwszy-loch|Pierwszy loch]]). Faust mówi: „To nasz pierwszy loch”. Złote Gałęzie padają też w liczbie mnogiej, więc trzeba ich zebrać wiele. Droga do kresu Piekła prowadzi więc najpewniej przez kolejne lochy.
 }}
 
 {{model pewnosc=85 pytanie="Czy gałąź, którą przewodnik kazał zdobyć Dantemu, to Złote Gałęzie z filii L Corp.?"
-Słowa otwierające Canto I mówią: „Przewodnik kazał mi zdobyć gałąź”. W Etapie 1-5 przewodnik, Vergilius, wskazuje Dantemu do zebrania „Złote Gałęzie”. Zgadza się kto, co i po co: przewodnik, gałąź i cel podróży. Dante zapowiada też, że to „gałąź, która wyrosła w koszmarze”, a Faust mówi o esencji, która „niedawno zaczęła rozkwitać” w ruinach pełnych [[anomalie|Anomalii]]. Opowieść nie mówi jeszcze wprost, że chodzi o tę samą gałąź, a słowa otwierające mówią o jednej gałęzi, nie o wielu.
+Słowa otwierające Canto I mówią: „Przewodnik kazał mi zdobyć gałąź”. W Etapie 1-5 przewodnik, Vergilius, wskazuje Dantemu do zebrania Złote Gałęzie. Zgadza się kto, co i po co: przewodnik, gałąź i cel podróży. Dante zapowiada też, że to „gałąź, która wyrosła w koszmarze”, a Faust mówi o esencji, która „niedawno zaczęła rozkwitać” w ruinach pełnych [[anomalie|Anomalii]]. Opowieść nie mówi jeszcze wprost, że chodzi o tę samą gałąź, a słowa otwierające mówią o jednej gałęzi, nie o wielu.
+}}
+
+## Konkurenci
+
+{{opracowanie
+W Etapie 1-8 okazuje się, że Grzesznicy nie są jedynymi, którzy szukają skarbu. Żołnierze z robaczymi głowami zastępują im drogę, a [[yuri|Yuri]] sądzi, że chcą „nie dopuścić nas do filii Lobotomy”. Vergilius przyznaje, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie”, patrząc przy tym na [[gregor|Gregora]] ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]). Skarb u kresu Piekła jest więc celem także dla innych. Każdy może go chcieć dla czegoś innego, również ktoś z autobusu.
+}}
+
+## U wejścia do pierwszego lochu
+
+{{opracowanie
+W Etapie 1-9 Grzesznicy stają u wejścia do pierwszej [[filie-l-corp|filii]]: „schody w dół” prowadzą z rozpadającego się magazynu. [[vergilius|Vergilius]], który wyznaczył im cel, zostaje w autobusie, a do lochu prowadzą trzej przewodnicy, [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Droga do [[zlote-galezie|Złotych Gałęzi]] zaczyna się bez przewodnika, który obiecał skarb.
 }}

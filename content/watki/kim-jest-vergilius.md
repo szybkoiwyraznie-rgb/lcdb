@@ -4,12 +4,12 @@ slug: kim-jest-vergilius
 tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [vergilius, dante, pantera, lew, wilk, faust, charon]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza]
+postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia]
 frakcje: [zwierzeta-mistrzyni]
-pojecia: [kontrakt-z-dantem]
+pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]
 konteksty: [boska-komedia]
 interpretacje:
@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 ## Opis
 
 {{opracowanie
-W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] [[dante|Dantego]] ratuje ktoś, kogo zapis nazywa tylko [[vergilius|mężczyzną o czerwonych oczach]]. Wiadomo o nim niewiele, ale każda wiadomość coś znaczy. Zabójcy znają go z przydomka „Szkarłatne Spojrzenie” i boją się go. Zna imię Dantego. Mówi o „nas”, którym potrzebny jest „czas, który da się cofnąć”.
+W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] [[dante|Dantego]] ratuje ktoś, kogo zapis nazywa tylko [[vergilius|mężczyzną o czerwonych oczach]]. Wiadomo o nim niewiele, ale każda wiadomość coś znaczy. Zabójcy znają go z przydomka Szkarłatne Spojrzenie i boją się go. Zna imię Dantego. Mówi o „nas”, którym potrzebny jest „czas, który da się cofnąć”.
 }}
 
 {{opracowanie
@@ -50,5 +50,17 @@ W Etapie 0-4 Vergilius sam określa swoją pozycję. Jest „przewodnikiem”: d
 ## Póki jeszcze proszę
 
 {{opracowanie
-W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, którzy zabijają się bez wahania, bo i tak ożyją, zamierają pod jego „czerwonym spojrzeniem, zimnym jak lód”. Wierzą mu, gdy mówi, że jest w stanie sprawić, by „błagali go, żeby ich zabił”. Uprzejmość wobec Dantego też ma granicę: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę” ([[zasada-pierwsza|Zasada pierwsza]]). Nadal nie wiadomo, skąd bierze się jego władza.
+W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, którzy zabijają się bez wahania, bo i tak ożyją, zamierają, gdy pada między nich jego „czerwone spojrzenie, zimne jak lód”. Wierzą mu, gdy mówi: „będziecie mnie błagać, żebym was zabił”. Uprzejmość wobec Dantego też ma granicę: „Radzę otworzyć te drzwi, póki jeszcze przepraszam i proszę” ([[zasada-pierwsza|Zasada pierwsza]]). Nadal nie wiadomo, skąd bierze się jego władza.
+}}
+
+## Szkarłatne Spojrzenie
+
+{{opracowanie
+W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius „specjalnie załatwił” Fikserów jako przewodników, więc ma też w ich świecie znajomości. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
+}}
+
+## Jedyny, z kim da się porozmawiać
+
+{{opracowanie
+Przed lochem Vergilius pierwszy raz mówi do Dantego jak do kogoś równego. Bierze go na stronę, żeby ostrzec przed Fikserami, których sam sprowadził, i przyznaje: „Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Potem uśmiecha się „krzywo” i wraca do autobusu ([[slowko-na-stronie|Słówko na stronie]]). Zna Fikserów na tyle, by ocenić ich stopień jednym zdaniem. Do Dantego ma zaufanie, którego nie okazuje Grzesznikom.
 }}

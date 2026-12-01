@@ -25,7 +25,7 @@ O samym Mieście wiadomo na razie tyle, że obowiązują w nim [[tabu-miasta|Tab
 ## Cel podróży
 
 {{opracowanie
-W Etapie 1-1 [[charon|Charon]] ogłasza, przekazując słowa Werga: „Grzesznicy jadą do Dystryktu 4”. Autobus wraca więc tam, gdzie zaczęła się podróż. [[don-quixote|Don Quixote]] zna Dystrykt 4 jako „ojczyznę Zielonej Panny”, gdzie „wzięła początek droga bohaterki” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+W Etapie 1-1 [[charon|Charon]] ogłasza, przekazując słowa Werga: „Grzesznicy jadą do Dystryktu 4”. Autobus wraca więc tam, gdzie zaczęła się podróż. [[don-quixote|Don Quixote]] wita tę nazwę zachwytem: „Wszak słynie on jako ojczyzna Zielonej Panny! Tam właśnie wzięła początek droga bohaterki” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 {{opracowanie

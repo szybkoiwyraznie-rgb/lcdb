@@ -23,7 +23,7 @@ tagi: [czas, pamiec, gwiazda, las]
 interpretacje:
   - data: "2026-11-28 20:00"
     fragment: Analiza
-    zmiana: W Etapie 1-1 Vergilius i Faust nazywają wskrzeszanie „cofaniem zegara”, a Dante robi to świadomie, płacąc bólem — hipoteza potwierdzona.
+    zmiana: W Etapie 1-1 Vergilius prosi „Dante, proszę cofnąć zegar”, wskrzeszanie to więc cofanie zegara, a Dante robi to świadomie, płacąc bólem — hipoteza potwierdzona.
     pewnosc_poprzedniego: 75
     pewnosc: 95
     poprzednio: |
@@ -124,17 +124,17 @@ Dante po raz pierwszy wprost łączy utratę pamięci z kontraktem: „Odkąd po
 
 ### Szkarłatne Spojrzenie
 
-Odpowiedzią jest głos spoza kadru: „Przekaż Wężowi, fałszywa lwico”, a zaraz po nim pojawia się [[vergilius|mężczyzna o czerwonych oczach]] („Tego nurtu nie da się zatrzymać”). Lew krzyczy z bólu, a [[wilk|Wilk]] rozpoznaje „czerwień” i pyta, dlaczego. Przybysz wyjaśnia Panterze, że odciął towarzyszom „tylko rękę i nogę”, żeby on, „cały i zdrowy”, mógł ich pozbierać i uciekać. Rany mają posłużyć za „ordery”: dzięki nim „góra uzna”, że trójka zrobiła, co do niej należało. Alternatywą jest „wyzionąć ducha tutaj”. Pantera zna go z przydomka — „Szkarłatne Spojrzenie” — i odpowiada już tylko milczeniem.
+Odpowiedzią jest głos spoza kadru: „Przekaż Wężowi, fałszywa lwico”, a zaraz po nim pojawia się [[vergilius|mężczyzna o czerwonych oczach]] („Tego nurtu nie da się zatrzymać”). Lew krzyczy z bólu, a [[wilk|Wilk]] rozpoznaje „czerwień” i pyta, dlaczego. Przybysz wyjaśnia Panterze, że odciął towarzyszom „tylko rękę i nogę”, żeby on, „cały i zdrowy”, mógł ich pozbierać i uciekać. Rany mają posłużyć za „ordery”: dzięki nim „góra uzna”, że trójka zrobiła, co do niej należało. Alternatywą jest „wyzionąć ducha tutaj”. Pantera zna go z przydomka — Szkarłatne Spojrzenie — i odpowiada już tylko milczeniem.
 
-Te kilka kwestii poszerza obraz [[kto-poslal-zwierzeta|zleceniodawców]]. Nad trójką jest jakaś „góra”, która ocenia wykonanie zadania, a w zapisie pada imię „Wąż”, któremu Lew ma coś przekazać.
+Te kilka kwestii poszerza obraz [[kto-poslal-zwierzeta|zleceniodawców]]. Nad trójką jest jakaś „góra”, która ocenia wykonanie zadania, a w zapisie pada imię Węża, któremu Lew ma coś przekazać.
 
 ### Ból cofniętego czasu
 
-Dante, widząc poległych, pyta nieznajomego, czy jest „z tą bandą”. Ten jednak zwraca się do niego po imieniu — „Na nic nie jest za późno, Dante” — i mówi, że potrzebny jest tylko „czas, który da się cofnąć”. Zaraz potem spada na Dantego ból, jakby serce pękało „na wiele odłamków”, a po nim kolejne narządy. Ostatnie, co Dante widzi przed utratą przytomności, to „ludzie, których ciała przedziwnie odzyskiwały dawny kształt”. Ostatnie, co słyszy, to zapowiedź: „Odtąd będzie piekielnie bolało, Dante”.
+Dante, widząc poległych, pyta nieznajomego, czy jest „z tą bandą”. Ten jednak zwraca się do niego po imieniu — „Na nic nie jest za późno, Dante” — i mówi, że potrzebny jest tylko „czas, który da się cofnąć”. Zaraz potem spada na Dantego ból, jakby serce pękało „na wiele odłamków”, a po nim kolejne narządy. Ostatnie, co Dante widzi przed utratą przytomności, to „widok ludzi, których ciała przedziwnie odzyskiwały dawny kształt”. Ostatnie, co słyszy, to zapowiedź: „Odtąd będzie piekielnie bolało, Dante”.
 }}
 
 {{model pewnosc=95 pytanie="Czy to ból Dantego przywraca do życia przybyszów, którzy polegli w walce?"
-Zestawienie jest bardzo bliskie. Faust mówiła wcześniej, że to, czy serca przybyszów „będą bić, czy staną, zależy od godziny”, którą Dante wskaże. Nieznajomy mówi o „czasie, który da się cofnąć”. Dante ma zegar zamiast głowy. A ciała poległych „odzyskują dawny kształt” dokładnie w chwili, gdy jego ciało rozrywa ból. W Etapie 1-1 nie ma już wątpliwości. Vergilius prosi: „Dante, proszę cofnąć zegar”, a Faust przypomina, że Dante zrobił to „już pierwszego dnia”, choć wtedy „zadziałał instynkt”. Dante wyciąga Grzeszników zza drzwi, płacąc bólem, przy którym „człowiek chciałby po prostu umrzeć” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Dla Heathcliffa wskrzeszanie to po prostu „robota” Kierownika ([[cofanie-zegara|Cofanie zegara]]). Otwarte pozostaje tylko, dlaczego potrafi to właśnie Dante.
+Zestawienie jest bardzo bliskie. Faust mówiła wcześniej, że to, czy serca przybyszów „będą bić, czy staną, zależy od godziny”, którą Dante wskaże. Nieznajomy mówi o czasie, „który da się cofnąć”. Dante ma zegar zamiast głowy. A ciała poległych „przedziwnie odzyskiwały dawny kształt” dokładnie w chwili, gdy jego ciało rozrywa ból. W Etapie 1-1 nie ma już wątpliwości. Vergilius prosi: „Dante, proszę cofnąć zegar”, a Faust przypomina, że Dante zrobił to „już pierwszego dnia”, choć wtedy „zadziałał instynkt”. Dante wyciąga Grzeszników zza drzwi, płacąc bólem, przy którym „człowiek chciałby po prostu umrzeć” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Dla Heathcliffa wskrzeszanie to po prostu „robota” Kierownika ([[cofanie-zegara|Cofanie zegara]]). Otwarte pozostaje tylko, dlaczego potrafi to właśnie Dante.
 }}
 
 ## Nawiązania literackie i kulturowe

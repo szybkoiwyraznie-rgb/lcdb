@@ -108,13 +108,13 @@ Tym bardziej że coś, czym trzeba się zająć, właśnie zbliżało się nam p
 {{opracowanie
 ### Przód i tył Mefiego
 
-Spór z poprzedniego etapu rozstrzyga sama narracja: [[charon|Charon]] „nie ma za grosz orientacji w terenie”. [[dante|Dante]] nazywa to „wstrząsającą prawdą”, ale dodaje „może i dobrze, że wyszło to już teraz” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). [[yuri|Yuri]] „zakasała rękawy” i postanowiła nauczyć Charon czytać mapę. [[sinclair|Sinclair]] „jakoś sam się przyłączył”. Charon tłumaczy, że zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. Yuri nie może pojąć, jak ktoś taki mógł „do tej pory być kierowcą”. Sinclair cierpliwie pokazuje, po której stronie „słońce wschodzi”. Przy fotelu kierowcy „trzy głowy stykały się nad mapą”, a jedna z nich „nie bardzo sięgała do pozostałych”. Dante podsumowuje: „Trochę przy tym hałasu… ale miło popatrzeć”.
+Spór z poprzedniego etapu rozstrzyga sama narracja: [[charon|Charon]] „nie ma za grosz orientacji w terenie”. [[dante|Dante]] zapisuje: „Może i dobrze, że wyszło to już teraz… ale odkryliśmy wstrząsającą prawdę” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). [[yuri|Yuri]] „zakasała rękawy” i postanowiła nauczyć Charon czytać mapę. [[sinclair|Sinclair]] „jakoś sam się przyłączył”. Charon tłumaczy, że zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. Yuri nie może pojąć, jak ktoś taki mógł „do tej pory być kierowcą”. Sinclair cierpliwie pokazuje, po której stronie „słońce wschodzi”. Przy fotelu kierowcy „trzy głowy stykały się nad mapą”, a jedna z nich „nie bardzo sięgała do pozostałych”. Dante podsumowuje: „Trochę przy tym hałasu… ale miło popatrzeć”.
 }}
 
 {{opracowanie
 ### Nie dziecię
 
-[[rodion|Rodion]] zaczepia [[don-quixote|Don Quixote]]: „Smarkulo~ A ty nie powinnaś się do nich dopchać?”. Skoro przy mapie jest ktoś, kto ledwie sięga do pozostałych, Rodion widzi tam miejsce i dla „smarkuli”. Don Quixote wygraża jej pięścią: „Jam nie dziecię! A już zgoła nie smarkula!”. Wtedy Dante dostrzega kogoś, kto „przyglądał się im z gorzką miną”. Narracja go nie nazywa, ale chwilę później to [[gregor|Gregor]] odwraca się do Dantego i znów zapatruje się w fotel kierowcy.
+[[rodion|Rodion]] zaczepia [[don-quixote|Don Quixote]]: „Smarkulo~ A ty nie powinnaś się do nich dopchać?”. Skoro przy mapie jest ktoś, kto ledwie sięga do pozostałych, Rodion widzi tam miejsce i dla smarkuli. Don Quixote wygraża jej pięścią: „Jam nie dziecię! A już zgoła nie smarkula!”. Wtedy Dante dostrzega kogoś, kto „przyglądał się im z gorzką miną”. Narracja go nie nazywa, ale chwilę później to [[gregor|Gregor]] odwraca się do Dantego i znów zapatruje się w fotel kierowcy.
 }}
 
 {{opracowanie
@@ -132,11 +132,11 @@ Gregor nie gani Dantego. Mówi, że to „porządne podejście” i że „taki 
 {{opracowanie
 ### Ciężkie życie kierowcy
 
-Lekcja trwa dalej. Yuri woła: „Nie, tam trzeba było skręcić w prawo!”, a Sinclair pociesza Charon, że „skręcimy trochę dalej”. Charon wzdycha: „Ciężkie jest życie kierowcy”. Gregor kończy rozmowę żartem: „teraz chyba pilniejsze jest, żeby znać drogę do celu. Co nie, szefie?”. Dante postanawia nie dopytywać, choć „wciąż ciekawi go, co go spotkało”.
+Lekcja trwa dalej. Yuri woła: „Nie, tam trzeba było skręcić w prawo!”, a Sinclair pociesza Charon, że „skręcimy trochę dalej”. Charon wzdycha: „Ciężkie jest życie kierowcy”. Gregor kończy rozmowę żartem: „teraz chyba pilniejsze jest, żeby znać drogę do celu. Co nie, szefie?”. Dante postanawia nie dopytywać: „Wciąż ciekawi mnie, co go spotkało, ale na razie lepiej chyba skupić się na czym innym”.
 }}
 
 {{opracowanie
 ### Głośne paliwo
 
-[[vergilius|Vergilius]] ucina „przepychanki”, bo „z przodu znów wróg”. Tym razem to „Herszt zbirów” z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Chcieli „tylko autobus”, a teraz grożą, że „wszystkich was pozabijamy” ([[szczury|Szczury]]). Charon mówi o nich jednym słowem: „Werg, paliwo jest głośne”. Dla niej napastnicy są już tym, czym staną się za chwilę ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Vergilius obiecuje: „Zaraz będzie cicho”, i każe wysiadać.
+[[vergilius|Vergilius]] ucina: „Dość tych przepychanek. Z przodu znów wróg”. Tym razem to Herszt zbirów z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Herszt grozi: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[szczury|Szczury]]). Charon mówi o nich jednym słowem: „Werg, paliwo jest głośne”. Dla niej napastnicy są już tym, czym staną się za chwilę ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Vergilius obiecuje: „Zaraz będzie cicho”, i każe wysiadać.
 }}

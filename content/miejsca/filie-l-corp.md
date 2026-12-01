@@ -4,9 +4,9 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [anomalie, zlote-galezie, enkefalina, ego]
+pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth]
 tagi: [loch, l-corp, ruiny]
 utworzono: 2026-11-28
 ---
@@ -26,7 +26,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] nazywa go „pierwszym lochem” i sprowadza przewodniczkę [[yuri|Yuri]], która pracowała kiedyś w [[lobotomy-corporation|L Corp.]]. Faust mówi o „dawnych filiach”, w liczbie mnogiej. Firma miała więc więcej niż jedną filię, a po jej upadku zostały z nich „tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Słowo „pierwszy” zapowiada, że lochów będzie więcej ([[pierwszy-loch|Pierwszy loch]]).
+Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] mówi: „To nasz pierwszy loch”, i sprowadza przewodniczkę [[yuri|Yuri]], która pracowała kiedyś w [[lobotomy-corporation|L Corp.]]. Faust mówi o filiach w liczbie mnogiej: „Udajemy się do dawnych filii Lobotomy Corporation…”. Firma miała więc więcej niż jedną filię, a po jej upadku „zostały z niej tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Słowo „pierwszy” zapowiada, że lochów będzie więcej ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
 ## Co tam jest
@@ -44,5 +44,33 @@ Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] nazywa
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] nazywa L Corp. „Upadłym Skrzydłem” i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
+[[ishmael|Ishmael]] nazywa L Corp. Upadłym Skrzydłem i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
+}}
+
+## Przed filią
+
+{{opracowanie
+W Etapie 1-9 autobus dociera „po kilku zamieszaniach” do pierwszej z [[filie-l-corp|dawnych filii]], w [[dystrykt-4|Dystrykcie 4]]. To ruina. [[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”, a [[hong-lu|Hong Lu]] nie może pojąć, „jak budynek może tak wyglądać”. [[ishmael|Ishmael]] też widzi to „na własne oczy pierwszy raz” i dziwi się, bo od „tamtego” „nie mogło minąć wiele czasu”. Wejście prowadzi przez „rozpadający się magazyn”, w którym są „schody w dół”. Filia leży więc pod ziemią. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], Fikserzy, którzy „już nieraz odwiedzali filie L Corp.”, a „od schodów” prowadzi [[yuri|Yuri]]. [[vergilius|Vergilius]] zostaje w autobusie ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przed wejściem Grzesznicy walczą z [[rozbici-zolnierze|Rozbitymi Żołnierzami]] ([[etap-przewodnicy|Przewodnicy]]).
+}}
+
+{{opracowanie
+W Etapie 1-10, „Tuż przed wejściem do filii L Corp.”, [[vergilius|Vergilius]] ostrzega [[dante|Dantego]], że Fikserzy, którzy mają poprowadzić Grzeszników, to „popychadła z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]). Przed wejściem znów zastępują drogę [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem w większej liczbie.
+}}
+
+## Filia D-02
+
+{{opracowanie
+Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]). Dopiero gwiazda, którą Dante odszukuje w ciemności, pozwala mu cofać zegar także w lochu ([[gwiazda-prawdy|Gwiazda prawdy]]).
+}}
+
+{{opracowanie
+W filii mieszka też Anomalia, która zabija [[aya|Ayę]] macką wystrzeloną ze ściany ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Po walce zostaje po niej jajo. Wciąż działa tu Tłumienie Qliphoth, którego L Corp. używało w izolatkach ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Faust mówi, że „Filie Lobotomy zwykle mają po kilka pięter”, a „na każdym piętrze powinna rządzić jakaś Anomalia”. Grzesznicy schodzą „jeszcze jedno piętro niżej” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+{{opracowanie
+Pełne zestawienie przeciwników etapu pokazuje plan filii: na pierwszym piętrze Hol Zespołu Kontroli, Strefa izolatek Zespołu Kontroli, Korytarze izolatek 1 i 2 i Łącznik Zespołu Informacji, na drugim Poczekalnia dla personelu i Korytarze izolatek 4 i 5 ([[etap-filia-d-02|Filia D-02]]). Piętro niżej czeka dawny dyrektor z G Corp. ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dalej leżą zwłoki pracowników L Corp. sprzed lat, a w powietrzu wisi gaz z granatu, który kiedyś wydawano pracownikom ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Filię zasypano, gdy upadało L Corp., „żeby Anomalie nie wydostały się do Miasta”. Część pracowników została w środku ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Losowali spośród siebie ofiary dla Anomalii i w końcu się pozabijali. Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex, koleżanki Yuri ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}

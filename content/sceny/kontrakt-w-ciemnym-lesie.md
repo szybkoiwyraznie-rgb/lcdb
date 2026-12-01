@@ -179,7 +179,7 @@ Opowieść otwierają dwa krótkie wyznania pisane w pierwszej osobie. Pierwsze 
 
 Scena zaczyna się w środku przemocy: [[wilk|Wilk]], [[lew|Lew]] i [[pantera|Pantera]] mają przed sobą bezbronnego mężczyznę oznaczonego jako „Ja” — [[dante|późniejszego Dantego]]. Ten jeszcze im grozi („Gdy tylko wyryję ***… takie jak wy…”), ale w trakcie rozmowy gubi wątek: nie rozumie, dlaczego go atakują, i zauważa, że „zaczyna się zanik pamięci”. Napastnicy drwią z [[zegarowa-glowa|zegara zamiast głowy]] („ten łeb nie ma nawet ust”, „Słychać tylko tykanie”) i zauważają, że tykanie przyspiesza, gdy go boli.
 
-Z rozmowy trójki widać, że pracują na zlecenie: Lew mówi o „mistrzyni”, której zamiar „nie łamie żadnego [[tabu-miasta|Tabu Miasta]]”, Wilk o „jej naukach”, a Pantera upomina Lwa, by nie mieszał „prywaty z robotą”. Dla Pantery ofiara jest też źródłem informacji — pyta, gdzie jest jej „[[gdzie-jest-gwiazda|gwiazda]]”, i z żalem stwierdza, że bez ust nie zdradzi, „jak to odnaleźć”. Lew zdradza z kolei, że ofiara jest kimś wyjątkowym: „kiedy jeszcze w życiu trafi nam się ktoś taki do zabicia?”.
+Z rozmowy trójki widać, że pracują na zlecenie: Lew mówi o „mistrzyni”, której zamiar „nie łamie żadnego [[tabu-miasta|Tabu Miasta]]”, Wilk przypomina: „Mamy trzymać się jej nauk”, a Pantera upomina Lwa, by nie mieszał „prywaty z robotą”. Dla Pantery ofiara jest też źródłem informacji — pyta, gdzie jest jej „[[gdzie-jest-gwiazda|gwiazda]]”, i z żalem stwierdza, że bez ust nie zdradzi, „jak to odnaleźć”. Lew zdradza z kolei, że ofiara jest kimś wyjątkowym: „kiedy jeszcze w życiu trafi nam się ktoś taki do zabicia?”.
 
 ### Wtargnięcie autobusu
 
@@ -193,9 +193,9 @@ Powtórzenie tych słów zawiera [[kontrakt-z-dantem|kontrakt]]. Bohater czuje, 
 
 ### Siedmioro z autobusu
 
-Zaraz po zawarciu kontraktu odzywają się kolejni [[kim-sa-przybysze-z-autobusu|przybysze z autobusu]] — jakby dopiero teraz mogli się ruszyć ([[rodion|Rodion]]: „cała zesztywniałam! Można się już ruszać?”). Każde przemawia własnym tonem: [[ishmael|Ishmael]] sceptycznie, [[yi-sang|Yi Sang]] zagadką („Jabłko jedno spadło”), [[gregor|Gregor]] po koleżeńsku, [[outis|Outis]] z pogardą dla „żałosnego czegoś” na ziemi. Gregor ucisza Outis plotką, że to „nasz przyszły szef” — przybysze wiedzieli więc o Dantem, zanim go spotkali.
+Zaraz po zawarciu kontraktu odzywają się kolejni [[kim-sa-przybysze-z-autobusu|przybysze z autobusu]] — jakby dopiero teraz mogli się ruszyć ([[rodion|Rodion]]: „cała zesztywniałam! Można się już ruszać?”). Każde przemawia własnym tonem: [[ishmael|Ishmael]] sceptycznie, [[yi-sang|Yi Sang]] zagadką („Jabłko jedno spadło”), [[gregor|Gregor]] po koleżeńsku, [[outis|Outis]] z pogardą („Co to za żałosne coś się tam tarza?”). Gregor ucisza Outis plotką, że to „nasz przyszły szef” — przybysze wiedzieli więc o Dantem, zanim go spotkali.
 
-Faust zauważa, że Dante „zdążył ukryć głowę” przed napaścią. Na pytanie, kim są, odpowiada, że to „posłańcy sprawiedliwości” w „magicznym autobusie”, i od razu dodaje, że to odpowiedź, której Dante oczekiwał i która go uspokoi. Sama więc daje do zrozumienia, że nie jest to prawdziwe wyjaśnienie. Prawdziwe padnie dopiero w przerwie, której zapis nie przytacza.
+Faust zauważa: „Napaść musiała przyjść w mgnieniu oka, a jednak zdążył pan ukryć głowę”. Na pytanie, kim są, odpowiada: „Jesteśmy posłańcami sprawiedliwości, którzy przybyli panu z pomocą, a to magiczny autobus…”, i od razu dodaje, że to odpowiedź, której Dante oczekiwał i która go uspokoi. Sama więc daje do zrozumienia, że nie jest to prawdziwe wyjaśnienie. Prawdziwe padnie dopiero w przerwie, której zapis nie przytacza.
 
 ### Pierwszy rozkaz
 

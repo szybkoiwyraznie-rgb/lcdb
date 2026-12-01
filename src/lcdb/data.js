@@ -13,11 +13,11 @@ const PUSTE = {
   tagi: {},
   statystyki: {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, grzesznik: 0, powiazania: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, przeciwnik: 0, anomalia: 0, grzesznik: 0, powiazania: 0,
   },
   postep: null,
   coNowegoHtml: '',
-  coNowegoPelneHtml: '',
+  coNowegoDziennik: null,
   coNowegoWiecej: false,
   coNowegoCzas: null,
   czasBazy: null,

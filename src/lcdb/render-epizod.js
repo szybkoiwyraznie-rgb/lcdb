@@ -176,6 +176,17 @@ function kolumnaBocznaEpizodu(epizod, rozdzial, spisBoksow) {
   dodaj('Miejsca', 'miejsca');
   dodaj('Frakcje', 'frakcje');
   dodaj('Postacie', 'postacie');
+  // Przeciwnicy i Anomalie etapu: wyliczone przez build z zestawień (pole `epizody` karty, ADR 0026).
+  for (const [typ, tytul] of [['przeciwnik', 'Przeciwnicy'], ['anomalia', 'Anomalie']]) {
+    const karty = Object.values(dane.strony)
+      .filter((s) => s.typ === typ && (s.epizody ?? []).includes(epizod.slug))
+      .sort((a, b) => String(a.tytul).localeCompare(String(b.tytul), 'pl'));
+    if (karty.length === 0) continue;
+    grupy.push({
+      tytul,
+      html: `<ul class="chipy">${karty.map((s) => `<li>${chipTypu(s.slug, s.typ, s.tytul, '')}</li>`).join('')}</ul>`,
+    });
+  }
   dodaj('Wątki', 'watki');
   dodaj('Konteksty', 'konteksty');
   dodaj('Pojęcia', 'pojecia');

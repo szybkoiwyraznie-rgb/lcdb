@@ -3,8 +3,8 @@ typ: dzielnica
 slug: zaulki
 tytul: Zaułki
 rodzaj: zaulki
-frakcje: [szczury]
-postacie: [rodion, vergilius, ishmael]
+frakcje: [szczury, g-corp]
+postacie: [rodion, vergilius, ishmael, gregor, hong-lu]
 miejsca: [mephistopheles]
 tagi: [miasto]
 utworzono: 2026-11-27
@@ -17,7 +17,7 @@ Część Miasta, którą [[vergilius|Vergilius]] wskazuje jako siedlisko [[szczu
 }}
 
 {{model pewnosc=60 pytanie="Czy Zaułki są przeciwieństwem Gniazda?"
-Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozycji („gruba ryba w Gnieździe”), a Zaułki — przy Szczurach i „piętnie urodzenia”. Zestawienie sugeruje dwa krańce Miasta, bogaty i biedny. Opowieść nie mówi jednak tego wprost.
+Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozycji („Na pewno byłeś kiedyś grubą rybą w Gnieździe, co?”), a Zaułki — przy Szczurach i w aktach Rodion („przykre piętno urodzenia w Zaułkach”). Zestawienie sugeruje dwa krańce Miasta, bogaty i biedny. Opowieść nie mówi jednak tego wprost.
 }}
 
 ## Zbiry z Zaułków Dystryktu 4
@@ -34,10 +34,14 @@ Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wys
 }}
 
 {{opracowanie
-W Etapie 1-6 na drodze autobusu staje „Wygłodniały zbir” z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że dla [[vergilius|Vergiliusa]] jest „deserem dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok chuliganów zestawienie wymienia „Obdartego Rozbitego Żołnierza”, w Zaułkach znajdzie się więc miejsce i dla żołnierza z rozbitego oddziału ([[szczury|Szczury]]).
+W Etapie 1-6 na drodze autobusu staje Wygłodniały zbir z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że [[vergilius|Vergilius]] widzi w nim deser: „…Zdaje się, że pora na deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok chuliganów zestawienie wymienia Obdartego Rozbitego Żołnierza, w Zaułkach znajdzie się więc miejsce i dla żołnierza z rozbitego oddziału ([[szczury|Szczury]]).
 }}
 
 {{opracowanie
-W Etapie 1-7 przychodzi „Herszt zbirów” z Zaułków Dystryktu 4. Wie, że jego kumpli „wpakowano do autobusu”, i obiecuje zemstę. Napadu na autobus nie uważa za nic złego („Chcieliśmy tylko autobus”). Oburza go dopiero to, co autobus zrobił z jego ludźmi ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+W Etapie 1-7 przychodzi Herszt zbirów z Zaułków Dystryktu 4. Wie, co się stało z jego kumplami („Wpakowaliście moich kumpli do autobusu, chore gnoje!”), i obiecuje zemstę. Napadu na autobus nie uważa za nic złego („Chcieliśmy tylko autobus”). Oburza go dopiero to, co autobus zrobił z jego ludźmi ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+}}
+
+{{opracowanie
+W Etapie 1-8 w Zaułkach Dystryktu 4 stoją „żołnierze z robaczymi głowami”, weterani z owadzimi częściami ciała, jakie według Faust miała większość pracowników [[g-corp|dawnego G Corp.]] Na pytanie [[hong-lu|Hong Lu]], gdzie tacy ludzie sypiają, [[vergilius|Vergilius]] odpowiada, że „wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Zaułki są więc także miejscem dla ludzi bez dachu nad głową ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 

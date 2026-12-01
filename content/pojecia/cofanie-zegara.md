@@ -3,8 +3,8 @@ typ: pojecie
 slug: cofanie-zegara
 tytul: Cofanie zegara
 rodzaj: zjawisko
-postacie: [dante, faust, vergilius, heathcliff, sinclair]
-miejsca: [mephistopheles]
+postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya, ishmael, yuri, yi-sang]
+miejsca: [mephistopheles, filie-l-corp]
 watki: [gdzie-jest-gwiazda]
 tagi: [zegar, bol, czas]
 utworzono: 2026-11-28
@@ -20,17 +20,45 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Tak Grzesznicy i [[vergilius|Vergilius]] nazywają to, co robi [[dante|Dante]], gdy przywraca poległym życie. Pierwszy raz zrobił to w [[ciemny-las|ciemnym lesie]], „instynktem”, płacąc bólem, „jakby serce pękało na wiele odłamków” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). [[faust|Faust]] potwierdziła potem: „Ożywamy, ponieważ pan »cofnął zegar«” ([[zakres-obowiazkow|Zakres obowiązków]]).
+Tak Grzesznicy i [[vergilius|Vergilius]] nazywają to, co robi [[dante|Dante]], gdy przywraca poległym życie. Pierwszy raz zrobił to w [[ciemny-las|ciemnym lesie]], kiedy według Faust „zapewne zadziałał instynkt”, i zapłacił bólem, „jakby serce pękało na wiele odłamków” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). [[faust|Faust]] potwierdziła potem: „Ożywamy, ponieważ pan »cofnął zegar«” ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 ## Drzwi
 
 {{opracowanie
-W Etapie 1-1 Dante pierwszy raz cofa zegar świadomie, prowadzony przez Faust. Zamyka oczy i widzi ogromne drzwi, zza których dochodzą żar i „bezkresny lament”. Po drugiej stronie kryją się „tysiące, dziesiątki tysięcy krzyków”, a spośród nich Dante chwyta dłonie Grzeszników i wyciąga ich „z całych sił”. Po jego ręce pną się wtedy „dzieje grzechów”, a głos pyta: „Czyś gotów dzielić ból?” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Według Faust drzwi „są wszędzie”, ale widzi je tylko Dante, „albowiem na pańskim niebie gwiazdy jeszcze nie zgasły” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+W Etapie 1-1 Dante pierwszy raz cofa zegar świadomie, prowadzony przez Faust. Zamyka oczy i widzi ogromne drzwi, zza których dochodzą żar i bezkresny lament. Po drugiej stronie kryją się „tysiące, dziesiątki tysięcy krzyków”, a spośród nich Dante chwyta dłonie Grzeszników i wyciąga ich „z całych sił”. Po jego ręce pną się wtedy „dzieje grzechów”, a głos pyta: „Czyś gotów dzielić ból?” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Według Faust drzwi „są wszędzie”, ale widzi je tylko Dante, „albowiem na pańskim niebie gwiazdy jeszcze nie zgasły” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 ## Cena
 
 {{opracowanie
 Ceną jest ból, „przy którym człowiek chciałby po prostu umrzeć”. Mięśnie i kości splatają się i skręcają, a Dante osuwa się w kałużę krwi, z której powstają skrzepy — tyle, ilu jest wskrzeszanych. Dante liczy, że „wskrzeszenie jednego powinno boleć mniej niż wskrzeszenie całej dwunastki”. Ból nie zależy więc tylko od samego aktu, ale też od liczby wskrzeszanych. Dla Grzeszników to „robota” Kierownika ([[heathcliff|Heathcliff]]): po śmierci się wstaje, choć, jak mówi Heathcliff, „nie znaczy, że nie boli”. Vergilius wymaga tego od Dantego, a gdy ten odmawia, przechodzi od prośby do groźby ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Granica
+
+{{opracowanie
+W filii [[faust|Faust]] ostrzega: „Przypominam raz jeszcze: kto tu zginie, ten nie wróci do życia nawet po walce”. Cofanie zegara ma więc granicę: w filiach L Corp. nie działa, przynajmniej nie po walce. Słowa „raz jeszcze” znaczą, że Faust mówi to nie pierwszy raz. [[hopkins|Hopkins]] i [[aya|Aya]] nie wiedzą, że Grzesznicy w ogóle wracają do życia. Aya bierze ostrzeżenie za „modny dowcip”, a [[dante|Dante]] postanawia „siedzieć cicho” ([[smrod-z-podziemi|Smród z podziemi]]).
+}}
+
+## Gwiazda w lochu
+
+{{dostawa
+:::zapis
+**Faust:** Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy.
+:::
+}}
+
+{{opracowanie
+Granica z filii nie jest ostateczna. Faust każe Dantemu zamknąć oczy i „odszukać gwiazdę, która kryje się w ciemności”. Gdy Dante ją znajduje, światło widzą wszyscy, a zegar znów działa w lochu. Grzesznicy od razu z tego korzystają. [[ishmael|Ishmael]] prosi o cofnięcie zegara, bo ma „zwichnięty bark”, więc zegar także leczy. [[yuri|Yuri]] nie dowierza: „Ten zegar naprawdę da się cofnąć?”. Dante znów płaci bólem: „Ja tu zaraz umrę…” ([[gwiazda-prawdy|Gwiazda prawdy]]; [[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]). Na kolejnym piętrze Faust mówi znowu: „…Dante, czas spojrzeć na gwiazdę” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+}}
+
+## Tylko na Grzeszników
+
+{{opracowanie
+Na pytanie [[yi-sang|Yi Sanga]], czy zegar przywróci życie Fikserom, Faust odpowiada: „Zegar działa tylko na Grzeszników” ([[gwiazda-prawdy|Gwiazda prawdy]]). Chwilę później ginie [[aya|Aya]], a Dante mówi: „…Yuri, Hopkinsa i Ayi nie mogę wskrzesić” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Ishmael liczy już, że gdy Anomalie przybiorą na sile, „może nie wystarczyć nawet sto razy umrzeć i wstać” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
+{{opracowanie
+Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Grzesznicy umierają od trucizny jeden po drugim. Dante mówi: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Hopkins nie wie o tej furtce. Odchodzi w przekonaniu, że Grzesznicy umrą: „Uduszenie to wstyd, więc w raporcie napiszę, że zaginęliście”.
 }}

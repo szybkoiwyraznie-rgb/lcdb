@@ -14,117 +14,131 @@ frakcje: [szczury]
 konteksty: [boska-komedia]
 interpretacje:
   - data: "2026-11-27 21:00"
-    fragment: Opis
+    fragment: Portret
     zmiana: W autobusie mężczyzna o czerwonych oczach sam podaje imię — Vergilius. Karta przyjmuje je jako tytuł, a dotychczasowe określenia zostają jako pseudonimy.
     pewnosc_poprzedniego: 90
     pewnosc: 100
     poprzednio: |
-      Nieznajomy, który zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Zapis nie podaje jego imienia — nazywa go tylko po wyglądzie. [[pantera|Pantera]] rozpoznaje go i nazywa „Szkarłatnym Spojrzeniem”. Jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe Panterze zabrać ich i uciekać. Rany mają być „orderami”, które przekonają „górę”, że trójka zrobiła, co do niej należało.
+      Nieznajomy, który zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Zapis nie podaje jego imienia — nazywa go tylko po wyglądzie. [[pantera|Pantera]] rozpoznaje go i nazywa „Szkarłatnym Spojrzeniem”. Jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe Panterze zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”.
 utworzono: 2026-11-27
 ---
 
-## Opis
+## Portret
 
 {{opracowanie
-Mężczyzna, który zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. W lesie nie podaje imienia — zapis nazywa go tylko po wyglądzie. Przedstawia się dopiero w autobusie: „Nazywam się Vergilius…” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). [[pantera|Pantera]] rozpoznaje go i nazywa „Szkarłatnym Spojrzeniem”. Jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe Panterze zabrać ich i uciekać. Rany mają być „orderami”, które przekonają „górę”, że trójka zrobiła, co do niej należało.
-}}
-
-{{opracowanie
-Mówi o rzeczach, o których nikt inny w lesie nie wspomina: o „nurcie”, którego „nie da się zatrzymać”, i o „czasie, który da się cofnąć”. Zna imię Dantego i mówi o sobie w liczbie mnogiej („Potrzebujemy tylko…”). Jego ostatnie słowa — „Odtąd będzie piekielnie bolało, Dante” — padają, gdy Dante traci przytomność z bólu.
-}}
-
-## Szkarłatne Spojrzenie
-
-{{opracowanie
-Przydomek pada z ust Pantery, a Wilk na jego widok mówi tylko „Czerwień…? Dlaczego?”. Obaj go znają i rozpoznają od razu — po kolorze. Pantera nie podejmuje walki.
-}}
-
-## W autobusie
-
-{{opracowanie
-Vergilius nie słyszy Dantego — od jego zegarowej głowy dochodzi go tylko tykanie („Tylko tyka…”). Prosi o znak i rozmawia z nim przez gesty, a potem przez [[faust|Faust]], która powtarza mu słowa Dantego. Mimo to od pierwszej chwili dowodzi: każe [[charon|Charon]] ruszać, ucisza Grzeszników („Zamknąć się, wszyscy”), zarządza prezentację i przerywa [[don-quixote|Don Quixote]] w pół zdania. Wystarczy jego „czerwone spojrzenie”, żeby [[heathcliff|Heathcliff]] odpuścił bójkę ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+Przewodnik wyprawy. Zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Imię podaje dopiero w autobusie: „Nazywam się Vergilius…”. Wcześniej opowieść nazywa go tylko po wyglądzie: mężczyzna o czerwonych oczach. [[pantera|Pantera]] i [[wilk|Wilk]] rozpoznają go od razu, a Pantera nazywa go Szkarłatnym Spojrzeniem.
 }}
 
 {{opracowanie
-To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Nie prosi o zrozumienie ani o zgodę, a gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. Zna okolicę — w dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]” — i ucina Faust wyjaśnienia o „cofaniu zegara”, bo „na to wyjaśnienie nie pora” ([[zakres-obowiazkow|Zakres obowiązków]]). Charon zwraca się do niego poufale: „Werg”.
+Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on, „bez dyskusji”. Najczęściej nie musi nawet mówić: Grzeszników ucisza jedno jego „czerwone spojrzenie”. Nie słyszy Dantego, bo od jego zegarowej głowy dochodzi go tylko tykanie. Porozumiewa się z nim gestami albo przez [[faust|Faust]]. Zna okolicę, drogę i cel podróży, ale mówi o nich tylko tyle, ile uzna za potrzebne. Mówi też o sprawach, o których nikt inny nie wspomina: „Tego nurtu nie da się zatrzymać” i „…czasu, który da się cofnąć”.
 }}
 
-## W drodze
+## Podróż
+
+### Prolog
 
 {{opracowanie
-Po walce przed autobusem, na którą wysłał Grzeszników, gdy zobaczył [[szczury|Szczury]], Vergilius po raz pierwszy chwali Dantego: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”. Uciekających wrogów nie każe ścigać, bo „i tak tamtędy jedziemy”. Zna więc drogę i nie zamierza z niej zbaczać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
-}}
-
-## Przewodnik
-
-{{dostawa
-:::zapis
-**Vergilius:** Jest pan Kierownikiem… Pańskim zadaniem jest nimi “kierować”.
-**Vergilius:** Ja zaś… jestem przewodnikiem. Dokąd jedziemy i jak torujemy drogę, decyduję ja.
-**Vergilius:** Czy to jasne?
-**Vergilius:** Bez dyskusji.
-:::
+W [[ciemny-las|ciemnym lesie]] jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe [[pantera|Panterze]] zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”. Przydomek Szkarłatne Spojrzenie pada z ust Pantery, a Wilk na jego widok mówi tylko: „Czerwień…? Dlaczego?”. Obaj go znają i rozpoznają po kolorze, a Pantera nie podejmuje walki. Vergilius zna imię Dantego i mówi o sobie w liczbie mnogiej („Potrzebujemy tylko…”). Jego ostatnie słowa w lesie, „Odtąd będzie piekielnie bolało, Dante”, padają, gdy Dante traci przytomność z bólu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
 
 {{opracowanie
-Vergilius sam nazywa siebie „przewodnikiem” i wyznacza granicę między sobą a Dantem: Kierownik „kieruje” Grzesznikami, a o tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on — „bez dyskusji”. Gdy Dante oburza się, że walka nie była potrzebna, bo autobus by się przebił, Vergilius odpowiada przypowieścią: „Nie każe się biegać dziecku, które nie postawiło jeszcze pierwszego kroku”. Choć nie słyszy Dantego, odczytuje jego wzburzenie z tego, jak ten „klekocze” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+W autobusie od pierwszej chwili dowodzi. Każe [[charon|Charon]] ruszać, ucisza Grzeszników („Zamknąć się, wszyscy”), zarządza prezentację i przerywa [[don-quixote|Don Quixote]] w pół zdania. Wystarczy jego „czerwone spojrzenie”, żeby [[heathcliff|Heathcliff]] odpuścił bójkę. Dantego nie słyszy („Tylko tyka…”), więc prosi go o znak, a potem rozmawia z nim przez Faust ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
 }}
 
 {{opracowanie
-Przed walką kończy zdanie [[faust|Faust]] i obiecuje [[ishmael|Ishmael]] „ważniejsze zadania niż robota dla ulicznych opryszków”, gdy autobus ruszy w drogę. Na pytanie [[rodion|Rodion]], czy po zapożyczeniu Tożsamości „ja to już nie będę ja”, milczy. Ucina rozmowę słowami: „Najpierw torujemy drogę” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
-}}
-
-## Zasada pierwsza
-
-{{dostawa
-:::zapis
-**Vergilius:** Zasada pierwsza.
-**Vergilius:** W autobusie nie słychać szczęku broni.
-**Vergilius:** Jeśli od tej chwili ta zasada zostanie złamana,
-**Vergilius:** będziecie mnie błagać, żebym was zabił.
-**Vergilius:** A mnie na to stać. Wiecie o tym, prawda?
-:::
+To on przedstawia Dantemu zakres obowiązków: wyprawę przez Piekło, u którego kresu „czeka skarb”. Gdy Dante się waha, mówi wprost, że „odmowy nie było w planie”. W dziwnych typach przed autobusem od razu rozpoznaje „stare znajome [[szczury|Szczury]]”. Faust ucina wyjaśnienia o cofaniu zegara, bo „na to wyjaśnienie nie pora”. Charon poufale nazywa go Wergiem ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 {{opracowanie
-Vergilius traktuje pierwszą rzeź w autobusie jak dziecięcy wybryk: „Wystarczy na chwilę odwrócić wzrok, a już narozrabiają”. Winnym wyznacza sprzątanie autobusu. Zdziwienie Dantego, który nie wie, czym jest [[cofanie-zegara|cofanie zegara]], odnotowuje: „A więc tak u pana wygląda zdziwiona mina. Zapamiętam” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu i grozi, że złamanie jej skończy się błaganiem o śmierć. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. Nazywa [[outis|Outis]] „panią adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
-}}
-
-## Paliwo
-
-{{opracowanie
-Drugą zasadę autobusu — „Nie rzucać petów na podłogę. Zostają ślady” — Vergilius układa na poczekaniu, patrząc na palącą [[ryoshu|Ryōshū]]. Gdy autobus milknie, bo „Mefi głodny”, nie szuka stacji benzynowej. Mówi tylko, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe [[charon|Charon]] mrugać światłami „jak reflektorami na scenie”, żeby zwabić napastników z Zaułków. Grzesznikom wydaje rozkaz z wyraźną granicą: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]).
+Gdy przed autobusem zobaczył Szczury, wysłał Grzeszników do walki. Po niej pierwszy raz chwali Dantego: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”. Uciekających wrogów nie każe ścigać, bo „i tak tamtędy jedziemy”. Zna więc drogę i nie zamierza z niej zbaczać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 {{opracowanie
-Powód rozkazu wyjaśnia dopiero Faust. [[enkefalina|Enkefalinę]], na której jeździ autobus, wydobywa się z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dante wnioskuje: „Więc dlatego Vergilius kazał w miarę możliwości nie zabijać” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
-}}
-
-## Gość
-
-{{opracowanie
-Vergilius zapowiada gościa, wychylając głowę przez okno autobusu: „Hej! Kończcie już. Zaraz zjawi się gość”. Przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić „wyryć [[aspekt|Aspekt]]”, a z [[zlote-galezie|Złotymi Gałęziami]] „nie będzie to już nic trudnego”. Dante wzdycha, że do „tych ludzi” chyba nigdy nie przywyknie. Vergilius radzi: „Lepiej szybko przywyknąć, Dante. Będzie panu łatwiej”. Potem każe Charon ruszać, bo „gość zajął miejsce” ([[pierwszy-loch|Pierwszy loch]]).
-}}
-
-## Deser
-
-{{dostawa
-:::zapis
-**Vergilius:** …Zdaje się, że pora na deser dla Mephistophelesa.
-**Vergilius:** Wysiadać… Trzeba go jeszcze dokarmić.
-:::
+Przed kolejną walką kończy zdanie Faust i obiecuje [[ishmael|Ishmael]] „ważniejsze zadania niż robota dla ulicznych opryszków”, gdy autobus ruszy w drogę. Na pytanie [[rodion|Rodion]], czy po zapożyczeniu Tożsamości „ja to już nie będę ja”, milczy. Ucina rozmowę słowami: „Najpierw torujemy drogę” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 {{opracowanie
-W Etapie 1-6 Vergilius nie wtrąca się w spór [[yuri|Yuri]] i [[charon|Charon]] o drogę. Odzywa się dopiero wtedy, gdy Charon chce przejechać „przeszkodę”: „Nie, Charon. Zaczekaj”. Zbir z Zaułków, który chce się „przejechać” autobusem, jest dla niego „deserem dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+Po walce wyznacza granicę między sobą a Dantem: „Jest pan Kierownikiem… Pańskim zadaniem jest nimi »kierować«. Ja zaś… jestem przewodnikiem”. O drodze decyduje on, „bez dyskusji”. Gdy Dante oburza się, że walka nie była potrzebna, bo autobus by się przebił, Vergilius odpowiada przypowieścią: „Nie każe się biegać dziecku, które nie postawiło jeszcze pierwszego kroku”. Choć nie słyszy Dantego, odczytuje jego wzburzenie z tego, jak ten „klekocze” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
+### Canto I
+
+{{opracowanie
+Pierwszą rzeź w autobusie traktuje jak dziecięcy wybryk: „Wystarczy na chwilę odwrócić wzrok, a już narozrabiają”. Winnym wyznacza sprzątanie autobusu. Zdziwienie Dantego, który nie wie, czym jest [[cofanie-zegara|cofanie zegara]], odnotowuje: „A więc tak u pana wygląda zdziwiona mina. Zapamiętam” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 {{opracowanie
-W Etapie 1-7 ucina „przepychanki” nad mapą zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy [[charon|Charon]] skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. [[heathcliff|Heathcliff]] zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
+Gdy wskrzeszeni znów sięgają po broń, wystarcza mu jedno „czerwone spojrzenie, zimne jak lód”. Ogłasza pierwszą zasadę autobusu: „W autobusie nie słychać szczęku broni”. Kto ją złamie, będzie go „błagać”, żeby go zabił: „A mnie na to stać. Wiecie o tym, prawda?”. Dantemu, który nie chce znów cierpieć, radzi „otworzyć te drzwi, póki jeszcze przepraszam i proszę”. O [[outis|Outis]] mówi „pani adiutant”, a ustępstwo Dantego kwituje słowami „Słuszna decyzja” ([[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+{{opracowanie
+Drugą zasadę, „Nie rzucać petów na podłogę. Zostają ślady”, układa na poczekaniu, patrząc na palącą [[ryoshu|Ryōshū]]. Gdy autobus milknie, bo „Mefi głodny”, nie szuka stacji benzynowej. Mówi tylko, że „żeby pojazd jechał, potrzebne jest paliwo”, i każe [[charon|Charon]] mrugać światłami „jak reflektorami na scenie”, żeby zwabić napastników z Zaułków. Grzesznikom wydaje rozkaz z wyraźną granicą: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]). Powód wyjaśnia dopiero Faust. [[enkefalina|Enkefalinę]], na której jeździ autobus, wydobywa się z mózgu i rdzenia kręgowego, a „wydajność jest tym większa, im więcej w nich życia”. Dante wnioskuje: „Więc dlatego Vergilius kazał w miarę możliwości nie zabijać” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+}}
+
+{{opracowanie
+Gościa zapowiada, wychylając głowę przez okno autobusu: „Hej! Kończcie już. Zaraz zjawi się gość”. Przypomina Dantemu, że „kilka dni temu” obiecał mu pozwolić „wyryć [[aspekt|Aspekt]]”, a ze [[zlote-galezie|Złotymi Gałęziami]] „nie będzie to już nic trudnego”. Dante wzdycha, że do „tych ludzi” chyba nigdy nie przywyknie. Vergilius radzi: „Lepiej szybko przywyknąć, Dante. Będzie panu łatwiej”. Potem każe Charon ruszać, bo „gość zajął miejsce” ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+W spór [[yuri|Yuri]] i Charon o drogę się nie wtrąca. Odzywa się dopiero wtedy, gdy Charon chce przejechać przeszkodę: „Nie, Charon. Zaczekaj”. Na zbira z Zaułków, który chce się „przejechać” autobusem, patrzy jak na posiłek: „Zdaje się, że pora na deser dla Mephistophelesa”. Mefi zjadł już przed przyjęciem gościa, ale Vergilius mówi: „Wysiadać… Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
+{{opracowanie
+Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów wróg”. Gdy Charon skarży się, że „paliwo jest głośne”, uspokaja ją: „Nie musisz się martwić, Charon. Zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Po walce nie musi nic mówić. Heathcliff zaciska dłoń na pałce, ale czuje na sobie jego wzrok i odpuszcza ([[faust-wie-wszystko|Faust wie wszystko]]).
+}}
+
+{{opracowanie
+Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
+Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego”. Zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. Możliwe, że zna przeszłość każdego z Grzeszników, ale opowieść pokazała to na razie tylko przy Gregorze.
+}}
+
+{{opracowanie
+Przed [[filie-l-corp|dawną filią L Corp.]] ucina rozmowy („Koniec pogawędek. Wysiadamy”) i przedstawia czekających Fikserów: „Po lewej pan Hopkins, a po prawej pani Aya”. [[hopkins|Hopkins]] wita go przydomkiem, który Dante słyszał już w lesie od Pantery: „Szkarłatne Spojrzenie, proszę pana! Poznać pana osobiście to dla mnie, d-doprawdy, zaszczyt…!”. Vergilius odpowiada „Mhm”. Pokazuje „schody w dół” w rozpadającym się magazynie, oddaje prowadzenie [[yuri|Yuri]] i oznajmia: „Dalej z wami nie idę. Będę czekał w autobusie”. Dantemu mówi, że nie będzie ich „niańczył w nieskończoność”, a Heathcliffowi, że „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Na podejrzenie Ishmael, że ma „coś jeszcze w zanadrzu”, odpowiada: „Myślcie, co chcecie”. Na koniec dodaje: „Specjalnie załatwiłem wam nawet przewodników, więc spiszcie się” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+}}
+
+{{opracowanie
+Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy wszyscy witają się z Fikserami. Uprzedza: „to Fikserzy 8. stopnia”, a zaraz dodaje, że to „popychadła z samego dołu”, i radzi: „Proszę ich wykorzystywać, ale nie polegać na nich”. Chwilę wcześniej przedstawiał ich jako doświadczonych przewodników. Dantemu mówi: „Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Życzy mu „szczęścia w boju”, uśmiecha się „krzywo”, klepie go po ramieniu i „powoli” wraca do autobusu ([[slowko-na-stronie|Słówko na stronie]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[dante|Dante]].** Nie słyszy go, a mimo to nim kieruje. Wyznacza mu rolę („kierować”) i jej granice, chwali („Bardziej się pan nadaje niż przedtem”) i grozi, gdy ten się wzbrania. Zapamiętuje, jak wygląda jego „zdziwiona mina”, i obiecał mu „wyryć Aspekt”.
+}}
+
+{{opracowanie
+**[[faust|Faust]].** Jego jedyne ucho na słowa Dantego. Gdy Faust zaczyna objaśniać za dużo, ucina: „na to wyjaśnienie nie pora”.
+}}
+
+{{opracowanie
+**[[charon|Charon]].** Jedyna, która mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać.
+}}
+
+{{opracowanie
+**Grzesznicy.** Trzyma ich krótko: zasadami, groźbą i spojrzeniem. [[heathcliff|Heathcliff]] dwa razy odpuszcza pod jego wzrokiem, a o [[outis|Outis]] mówi „pani adiutant”.
+}}
+
+{{opracowanie
+**[[hopkins|Hopkins]] i [[aya|Aya]].** Fikserzy, których „specjalnie załatwił” jako przewodników. Dantemu mówi potem w cztery oczy, że to „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich”. Hopkins zna go jako Szkarłatne Spojrzenie, wiele o nim słyszał i uważa poznanie go za „zaszczyt”. Vergilius zbywa go jednym „Mhm”.
+}}
+
+{{opracowanie
+**[[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]].** Znają go z wyglądu. Lwa i Wilka rani jednym atakiem, a Pantera nawet nie podejmuje walki. Oszczędza całą trójkę, a rany Lwa i Wilka każe traktować „jak ordery”.
 }}
 
 ## Imię
 
 {{model
-Vergilius to łacińska forma imienia Wergiliusza (Publius Vergilius Maro), rzymskiego poety, który w [[boska-komedia|Boskiej komedii]] prowadzi Dantego przez Piekło i Czyściec. Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło.
+Vergilius to łacińska forma imienia Wergiliusza (Publius Vergilius Maro), rzymskiego poety.
+}}
+
+{{kwerenda
+W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piekło i większą część Czyśćca. Tradycja odczytuje go jako uosobienie ludzkiego rozumu. {{zrodlo tytul="Divine Comedy — Wikipedia" adres="https://en.wikipedia.org/wiki/Divine_Comedy" data="2026-11-29"}} Gdy Charon nie chce przewieźć żywego Dantego, Wergiliusz ucisza go formułą „tak chcą tam, gdzie można, czego się chce, i nie pytaj więcej”. {{zrodlo tytul="Inferno, Canto III — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-iii" data="2026-11-29"}}
+}}
+
+{{model
+Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale Werg i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
 }}

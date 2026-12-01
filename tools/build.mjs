@@ -18,7 +18,7 @@ import {
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
   zbudujRejestr, walidujStrone, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
-  sprawdzGranicePrzeciwnikow, rodzajArchiwum,
+  sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika,
   sprawdzPorzadekEpizodow, resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
 import { parseWikilinks } from '../src/lcdb/links.js';
@@ -26,6 +26,9 @@ import { renderMarkdown, parsujAtrybutyBloku, nazwaBlokuOtwarcia } from '../src/
 import { podzielNaBoksy, podzielScene, zaplanujScene, kotwiceSekcji } from '../src/lcdb/scena-sekcje.js';
 import { wyciagnijHipotezy, planKotwicHipotezy } from '../src/lcdb/hipotezy.js';
 import { hrefDlaSlug } from '../src/lcdb/links.js';
+import { zmierzStrone, zmierzDziennik, ocenDlugosci } from '../src/lcdb/dlugosc.js';
+import { podstronaPodrozy } from '../src/lcdb/podroz.js';
+import { podzielDziennik, ulozDziennik, zakresDat } from '../src/lcdb/dziennik.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -97,6 +100,11 @@ export function zbudujDane({ root = ROOT } = {}) {
     if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep));
   }
 
+  // Każdy przeciwnik z zestawień ma własną kartę, a karta nadąża za zestawieniami (ADR 0026).
+  const poprawne = suroweStrony.filter((s) => !s.problem);
+  const starcia = starciaZZestawien(zapisy, poprawne);
+  problemy.push(...sprawdzKartyPrzeciwnikow(starcia, poprawne));
+
   for (const sc of sceny) {
     const sciezka = sc.zapis ? `rozgrywka/zapisy/${path.basename(sc.zapis)}` : null;
     const tekstZapisu = sciezka ? zapisy.get(sciezka) ?? null : null;
@@ -106,6 +114,9 @@ export function zbudujDane({ root = ROOT } = {}) {
     if (s.problem || s.typ === 'scena') continue;
     problemy.push(...sprawdzWiernoscCytatow(s, tekstyCytatow(zapisy)));
   }
+
+  // Oznaczenie rozdziału → slug, żeby hipoteza z `### Canto I` w Podróży wiedziała, na której podstronie leży (ADR 0028).
+  const rozdzialyWgOznaczenia = new Map(rozdzialy.map((r) => [r.oznaczenie ?? r.tytul, r.slug]));
 
   const stronyIndeks = {};
   const cialaStron = {};
@@ -117,7 +128,11 @@ export function zbudujDane({ root = ROOT } = {}) {
     s.linki = linki;
 
     const licznikHip = new Map();
-    const hipotezy = wyciagnijHipotezy(s.body ?? '', { licznik: licznikHip, tytulStrony: s.tytul });
+    const hipotezy = wyciagnijHipotezy(s.body ?? '', {
+      licznik: licznikHip,
+      tytulStrony: s.tytul,
+      podstronaDla: (h2, h3) => podstronaPodrozy(s.typ, h2, h3, rozdzialyWgOznaczenia),
+    });
 
     const licznikRender = new Map();
     const renderujWarstwe = (bl, dodatkowe = {}) => {
@@ -175,20 +190,49 @@ export function zbudujDane({ root = ROOT } = {}) {
     delete meta.surowy;
     delete meta.problem;
     meta.hipotezy = hipotezy;
+    if (czyKartaPrzeciwnika(s)) {
+      // Etapy z zestawień: lista na stronie i relacja do epizodów w obie strony (ADR 0010, 0026).
+      meta.starcia = starcia.get(s.tytul) ?? [];
+      meta.epizody = [...new Set(meta.starcia.map((st) => st.epizod).filter(Boolean))];
+    }
     meta.czas = czasyGit.get(s.plik) ?? null;
     stronyIndeks[s.slug] = meta;
   }
 
   // Co nowego — markdown bez wymogu bloków pochodzenia, ale z walidacją wikilinków.
-  const pelneCoNowego = coNowegoMd.trim()
-    ? renderMarkdown(coNowegoMd, { resolveLink, wymagajPoziomu: false })
-    : { html: '', problemy: [] };
-  for (const pr of pelneCoNowego.problemy) problemy.push(`content/co-nowego.md: ${pr}`);
+  // Najnowsze wpisy na stronie dziennika, starsze w częściach archiwum (ADR 0028).
+  const renderDziennika = (md) => {
+    if (!md.trim()) return '';
+    const w = renderMarkdown(md, { resolveLink, wymagajPoziomu: false });
+    for (const pr of w.problemy) problemy.push(`content/co-nowego.md: ${pr}`);
+    return w.html;
+  };
+  const { wstep: wstepDziennika, wpisy: wpisyDziennika } = podzielDziennik(coNowegoMd);
+  const uklad = ulozDziennik(wpisyDziennika);
+  const coNowegoDziennik = {
+    najnowszeHtml: renderDziennika(`${wstepDziennika}${uklad.najnowsze.map((w) => w.md).join('\n')}`),
+    liczbaWpisow: wpisyDziennika.length,
+    archiwum: uklad.archiwum.map((c) => ({
+      numer: c.numer,
+      zakres: zakresDat(c.wpisy),
+      liczba: c.wpisy.length,
+      tytuly: c.wpisy.map((w) => w.tytul),
+      html: renderDziennika(c.wpisy.map((w) => w.md).join('\n')),
+    })),
+  };
 
   const { skrotMd, wiecej } = skrotCoNowego(coNowegoMd);
   const skrotRender = skrotMd.trim()
     ? renderMarkdown(skrotMd, { resolveLink, wymagajPoziomu: false })
     : { html: '', problemy: [] };
+
+  // Strażnik długości (ADR 0027): limit zatrzymuje build, próg uwagi tylko ostrzega.
+  const pomiaryDlugosci = [
+    ...Object.entries(cialaStron).map(([slug, c]) => zmierzStrone({ slug, typ: stronyIndeks[slug]?.typ, czesci: c.boksy ?? c.sekcje })),
+    zmierzDziennik(coNowegoDziennik),
+  ].flat();
+  const dlugosci = ocenDlugosci(pomiaryDlugosci);
+  problemy.push(...dlugosci.przekroczenia);
 
   const listaMeta = Object.values(stronyIndeks);
   const backlinki = policzBacklinki(listaMeta);
@@ -200,6 +244,8 @@ export function zbudujDane({ root = ROOT } = {}) {
 
   return {
     problemy,
+    ostrzezenia: dlugosci.uwagi,
+    dlugosci: dlugosci.wyniki,
     indeks: {
       strony: stronyIndeks,
       backlinki,
@@ -213,7 +259,7 @@ export function zbudujDane({ root = ROOT } = {}) {
     },
     cialaStron,
     tekstyStron,
-    coNowegoPelneHtml: pelneCoNowego.html,
+    coNowegoDziennik,
   };
 }
 
@@ -243,7 +289,7 @@ export function zbudujArtefakt({
       Object.assign(strona, wynik.cialaStron[slug] ?? {});
       strona.tekst = wynik.tekstyStron[slug] ?? '';
     }
-    pelneDane.coNowegoPelneHtml = wynik.coNowegoPelneHtml;
+    pelneDane.coNowegoDziennik = wynik.coNowegoDziennik;
 
     const skryptDanych = `globalThis.LCDB_TRYB="calosc";globalThis.LCDB_B64=${JSON.stringify(spakujB64(pelneDane))};`;
     const html = szablon
@@ -254,7 +300,9 @@ export function zbudujArtefakt({
     const cel = outFile ? path.resolve(root, outFile) : path.join(outDir, 'index.html');
     fs.mkdirSync(path.dirname(cel), { recursive: true });
     fs.writeFileSync(cel, html, 'utf8');
-    return { tryb: 'calosc', plik: cel, rozmiar: Buffer.byteLength(html), statystyki: wynik.indeks.statystyki };
+    return {
+      tryb: 'calosc', plik: cel, rozmiar: Buffer.byteLength(html), statystyki: wynik.indeks.statystyki, ostrzezenia: wynik.ostrzezenia,
+    };
   }
 
   const dataDir = path.join(outDir, 'data');
@@ -265,7 +313,7 @@ export function zbudujArtefakt({
     fs.writeFileSync(path.join(dataDir, `${slug}.json`), JSON.stringify(cialo), 'utf8');
   }
   fs.writeFileSync(path.join(dataDir, 'teksty.json'), JSON.stringify(wynik.tekstyStron), 'utf8');
-  fs.writeFileSync(path.join(dataDir, 'co-nowego.json'), JSON.stringify({ html: wynik.coNowegoPelneHtml }), 'utf8');
+  fs.writeFileSync(path.join(dataDir, 'co-nowego.json'), JSON.stringify(wynik.coNowegoDziennik), 'utf8');
 
   const skryptDanych = `globalThis.LCDB_TRYB="powloka";globalThis.LCDB_B64=${JSON.stringify(spakujB64(wynik.indeks))};`;
   const html = szablon
@@ -283,6 +331,7 @@ export function zbudujArtefakt({
     dataDir,
     rozmiar: Buffer.byteLength(html),
     statystyki: wynik.indeks.statystyki,
+    ostrzezenia: wynik.ostrzezenia,
   };
 }
 
@@ -297,6 +346,10 @@ if (uruchomionyBezposrednio) {
     const kb = (r.rozmiar / 1024).toFixed(1);
     const st = r.statystyki;
     console.log(`[build] tryb=${r.tryb} plik=${path.relative(ROOT, r.plik)} (${kb} KB) · scen=${st.scena} postaci=${st.postac} powiązań=${st.powiazania}`);
+    if (r.ostrzezenia.length > 0) {
+      console.log(`[build] uwaga — długość (${r.ostrzezenia.length}), pełny raport: npm run dlugosc`);
+      for (const o of r.ostrzezenia) console.log(`  ⚠ ${o}`);
+    }
   } catch (err) {
     console.error(err.message);
     process.exit(1);

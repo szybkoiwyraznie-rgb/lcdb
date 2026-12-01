@@ -9,6 +9,8 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+konteksty: [obraz-piekla]
+pojecia: [ego]
 tagi: [grzesznicy]
 utworzono: 2026-11-27
 ---
@@ -56,17 +58,37 @@ Na kłótnię [[heathcliff|Heathcliffa]] i [[ishmael|Ishmael]] rzuca: „K.S.U.W
 }}
 
 {{opracowanie
-Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemnia spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
+Druga zasada autobusu powstaje z myślą o niej. Gdy [[don-quixote|Don Quixote]] pyta, co głosi druga zasada, [[vergilius|Vergilius]] patrzy chłodno na Ryōshū, która akurat zapala „kolejnego papierosa”. Ryōshū „odwzajemniła spojrzenie z nieodgadnioną miną”. Vergilius ogłasza: „Nie rzucać petów na podłogę. Zostają ślady”. Ryōshū odpowiada jedną sylabą: „…Ha.” ([[zasada-druga|Zasada druga]]).
 }}
 
 {{opracowanie
 Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic nie mówi („…”), tylko przygląda się temu „z wyraźnym zadowoleniem”. Obok niej [[sinclair|Sinclair]] ma niespokojną minę ([[to-byl-moj-wybor|To był mój wybór]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
+{{opracowanie
+W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z Przebudzeniem ([[etap-przewodnicy|Przewodnicy]]).
+}}
+
+{{opracowanie
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Malowanie, Pryskanie, Pociągnięcie Pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
+}}
+
+{{opracowanie
+W filii odzywa się jednym zdaniem. Hasła Lobotomy Dream i Enkephalin Rush skraca po swojemu: „L.D., E.R.… Zgrabne skróty…”. Ishmael zauważa: „siedziała cicho, a jak już się odezwała…” ([[smrod-z-podziemi|Smród z podziemi]]).
+}}
+
+{{opracowanie
+Gdy Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, łapie go za jedno słowo: „…Podwładnych?”. Aya tłumaczy, że Hopkins „się przejęzyczył” ([[podwladni-szkarlatnego-spojrzenia|Podwładni Szkarłatnego Spojrzenia]]).
+}}
+
+{{opracowanie
+Gdy Gregor prosi: „…Ej, pożyczysz papierosa?”, Ryōshū odpowiada: „…Ten jeden raz”. Gregor kładzie pożyczony papieros na piersi zmarłego dyrektora z G Corp., bo nie chciał dzielić się własnym. Ryōshū prycha: „…Phi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[heathcliff|Heathcliff]].** Pierwszy, któremu „odcięła łeb” — i pierwszy, któremu potem z satysfakcją o tym przypomina.
+**[[heathcliff|Heathcliff]].** Pierwszy, któremu odcięła łeb — i pierwszy, któremu potem z satysfakcją o tym przypomina.
 }}
 
 {{opracowanie
@@ -79,6 +101,10 @@ Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic 
 
 ## Pierwowzór
 
+{{kwerenda
+*Obraz piekła* (地獄変, *Jigokuhen*, 1918) to opowiadanie Ryūnosuke Akutagawy o malarzu Yoshihide, który ma namalować parawan przedstawiający piekło, a potrafi malować tylko to, co zobaczył na własne oczy ([[obraz-piekla|Obraz piekła]]). {{zrodlo tytul="Hell Screen — Wikipedia" adres="https://en.wikipedia.org/wiki/Hell_Screen" data="2026-11-29"}}
+}}
+
 {{model
-Ryōshū to inne odczytanie znaków 良秀 — imienia malarza Yoshihide z opowiadania Ryūnosuke Akutagawy *Jigokuhen* (dosł. „Obraz piekła”, 1918), artysty, który potrafi namalować tylko to, co zobaczył na własne oczy. Uwaga akt o walce „cofającej sztukę w rozwoju” pasuje do takiego pierwowzoru.
+Ryōshū to inne odczytanie znaków 良秀, którymi zapisuje się imię malarza. Uwaga akt, że bezmyślne rozbijanie głów w walce Ryōshū uważa „za prostackie i cofające sztukę w rozwoju”, pasuje do takiego pierwowzoru.
 }}

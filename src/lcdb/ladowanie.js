@@ -3,7 +3,7 @@
  *
  * Domyślny build (`powloka`) osadza w `dist/index.html` skompresowany indeks
  * metadanych, a wyrenderowane ciała stron dociąga leniwie z `data/<slug>.json`,
- * indeks wyszukiwarki z `data/teksty.json`, pełny dziennik z `data/co-nowego.json`.
+ * indeks wyszukiwarki z `data/teksty.json`, dziennik z archiwum (ADR 0028) z `data/co-nowego.json`.
  * Tryb archiwalny (`calosc`, flaga `--single`) trzyma wszystko w jednym pliku HTML.
  */
 
@@ -74,15 +74,15 @@ export async function zapewnijTeksty() {
 
 export async function zapewnijCoNowego() {
   const dane = globalThis.LCDB_DATA;
-  if (!dane || typeof dane.coNowegoPelneHtml === 'string' || !czyTrybPowloki()) return;
-  await pobierzRaz('co-nowego', 'data/co-nowego.json', (pelne) => {
-    dane.coNowegoPelneHtml = pelne.html ?? '';
+  if (!dane || dane.coNowegoDziennik || !czyTrybPowloki()) return;
+  await pobierzRaz('co-nowego', 'data/co-nowego.json', (dziennik) => {
+    dane.coNowegoDziennik = dziennik;
   });
 }
 
 export async function zapewnijDaneWidoku( Dopasowanie ) {
   const { nazwa, parametry } = Dopasowanie;
-  if (['scena', 'epizod', 'rozdzial', 'encja'].includes(nazwa) && parametry?.slug) {
+  if (['scena', 'epizod', 'rozdzial', 'encja', 'podroz'].includes(nazwa) && parametry?.slug) {
     await zapewnijCialo(parametry.slug);
     return;
   }
@@ -90,7 +90,7 @@ export async function zapewnijDaneWidoku( Dopasowanie ) {
     await zapewnijTeksty();
     return;
   }
-  if (nazwa === 'co-nowego') {
+  if (nazwa === 'co-nowego' || nazwa === 'co-nowego-archiwum') {
     await zapewnijCoNowego();
   }
 }
