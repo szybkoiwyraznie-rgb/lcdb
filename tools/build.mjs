@@ -26,6 +26,7 @@ import { renderMarkdown, parsujAtrybutyBloku, nazwaBlokuOtwarcia } from '../src/
 import { podzielNaBoksy, podzielScene, zaplanujScene, kotwiceSekcji } from '../src/lcdb/scena-sekcje.js';
 import { wyciagnijHipotezy, planKotwicHipotezy } from '../src/lcdb/hipotezy.js';
 import { hrefDlaSlug } from '../src/lcdb/links.js';
+import { zmierzStrone, zmierzDziennik, ocenDlugosci } from '../src/lcdb/dlugosc.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -200,6 +201,14 @@ export function zbudujDane({ root = ROOT } = {}) {
     ? renderMarkdown(skrotMd, { resolveLink, wymagajPoziomu: false })
     : { html: '', problemy: [] };
 
+  // Strażnik długości (ADR 0027): limit zatrzymuje build, próg uwagi tylko ostrzega.
+  const pomiaryDlugosci = [
+    ...Object.entries(cialaStron).map(([slug, c]) => zmierzStrone({ slug, typ: stronyIndeks[slug]?.typ, czesci: c.boksy ?? c.sekcje })),
+    zmierzDziennik(pelneCoNowego.html),
+  ].flat();
+  const dlugosci = ocenDlugosci(pomiaryDlugosci);
+  problemy.push(...dlugosci.przekroczenia);
+
   const listaMeta = Object.values(stronyIndeks);
   const backlinki = policzBacklinki(listaMeta);
   const tagi = policzTagi(listaMeta);
@@ -210,6 +219,8 @@ export function zbudujDane({ root = ROOT } = {}) {
 
   return {
     problemy,
+    ostrzezenia: dlugosci.uwagi,
+    dlugosci: dlugosci.wyniki,
     indeks: {
       strony: stronyIndeks,
       backlinki,
@@ -264,7 +275,9 @@ export function zbudujArtefakt({
     const cel = outFile ? path.resolve(root, outFile) : path.join(outDir, 'index.html');
     fs.mkdirSync(path.dirname(cel), { recursive: true });
     fs.writeFileSync(cel, html, 'utf8');
-    return { tryb: 'calosc', plik: cel, rozmiar: Buffer.byteLength(html), statystyki: wynik.indeks.statystyki };
+    return {
+      tryb: 'calosc', plik: cel, rozmiar: Buffer.byteLength(html), statystyki: wynik.indeks.statystyki, ostrzezenia: wynik.ostrzezenia,
+    };
   }
 
   const dataDir = path.join(outDir, 'data');
@@ -293,6 +306,7 @@ export function zbudujArtefakt({
     dataDir,
     rozmiar: Buffer.byteLength(html),
     statystyki: wynik.indeks.statystyki,
+    ostrzezenia: wynik.ostrzezenia,
   };
 }
 
@@ -307,6 +321,10 @@ if (uruchomionyBezposrednio) {
     const kb = (r.rozmiar / 1024).toFixed(1);
     const st = r.statystyki;
     console.log(`[build] tryb=${r.tryb} plik=${path.relative(ROOT, r.plik)} (${kb} KB) · scen=${st.scena} postaci=${st.postac} powiązań=${st.powiazania}`);
+    if (r.ostrzezenia.length > 0) {
+      console.log(`[build] uwaga — długość (${r.ostrzezenia.length}), pełny raport: npm run dlugosc`);
+      for (const o of r.ostrzezenia) console.log(`  ⚠ ${o}`);
+    }
   } catch (err) {
     console.error(err.message);
     process.exit(1);

@@ -84,6 +84,7 @@ Zanim przejdziesz do właściwej pracy, otwórz PR z bieżącej gałęzi do `mai
 5. **Sprawdź dotychczasowe hipotezy.** Jeśli nowa scena potwierdza, zawęża lub obala wcześniejsze `{{model pewnosc=…}}`, przenieś dosłowne stare brzmienie do `interpretacje:` we frontmatterze (ADR 0007).
 6. **Przesuń `rozgrywka/postep.json`** (`ostatnia_scena`) i dopisz zwięzły wpis na górze `content/co-nowego.md`.
 7. **Po każdej domkniętej porcji** uruchom `npm test && npm run zapis && npm run build`, zrób osobny commit i natychmiast `git push origin <bieżąca-gałąź>`.
+8. **Pilnuj długości (ADR 0027).** Build wypisuje `⚠` przy stronie, sekcji `##` albo podsekcji `###`, która przekroczyła próg uwagi, a zatrzymuje się po przekroczeniu limitu. Każdą uwagę wymień w raporcie i w opisie PR-a razem z propozycją podziału. Po przekroczeniu limitu nie dopisuj dalej. Zaproponuj właścicielowi podział (nowy typ, podstrony, archiwum, podział sceny). Nigdy nie skracaj treści pod próg. Wyjątek w `WYJATKI` (`src/lcdb/dlugosc.js`) wolno wpisać tylko na jego polecenie.
 
 ### B. Pętla prac silnikowych i dokumentacyjnych
 
@@ -100,6 +101,7 @@ Przed oddaniem odpowiedzi właścicielowi upewnij się, że wszystkie punkty są
 - [ ] `npm test` przechodzi w 100%.
 - [ ] `npm run zapis` kończy się kodem `0` bez przeredagowanych cytatów.
 - [ ] `npm run build` oraz `npm run build:single -- --out /tmp/lcdb-single.html` przechodzą bez błędów (dzięki czemu `dist/` pod podglądem na żywo ma najświeższy artefakt).
+- [ ] Uwagi długości z buildu (`npm run dlugosc`) są wymienione w raporcie dla właściciela, z propozycją podziału (ADR 0027).
 - [ ] `git status --short` jest całkowicie czyste, a wszystkie commity są wypchnięte na `origin <bieżąca-gałąź>`.
 - [ ] Opis PR-a na GitHubie (`gh pr edit <nr> --body-file /tmp/pr_body.md`) odzwierciedla wykonaną pracę (`[x]`), statystyki i wynik weryfikacji, a `gh pr checks <nr>` nie wykazuje czerwonych zadań CI.
 - [ ] Proces `npm run serve` na `0.0.0.0:3000` nadal działa w tle.

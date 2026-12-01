@@ -36,3 +36,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0024](0024-strona-postaci-o-stalym-szkielecie.md) | Strona każdej postaci o stałym szkielecie, nie tylko Grzesznika | przyjęta (2026-11-29) |
 | [0025](0025-pelne-zestawienie-zastepuje-czastkowe.md) | Pełne zestawienie przeciwników etapu zastępuje wcześniejsze cząstkowe (na polecenie właściciela) | przyjęta (2026-11-30) |
 | [0026](0026-przeciwnicy-i-anomalie-na-osobnych-stronach.md) | Przeciwnicy i Anomalie na osobnych stronach: dwa nowe typy, dwa działy i brama „każdy przeciwnik ma kartę” | przyjęta (2026-11-30) |
+| [0027](0027-strazniki-dlugosci-stron.md) | Strażnik długości stron: próg uwagi, limit i podział zamiast puchnięcia (`npm run dlugosc`) | przyjęta (2026-12-01) |

@@ -102,6 +102,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Opisy chuliganów, Rozbitych Żołnierzy i Anomalii rosły w sekcjach kart frakcji i pojęcia. Przy każdym etapie trzeba było szukać jednego przeciwnika w kilku miejscach, a karta Szczurów i karta Anomalii puchły z każdą dostawą. Nowe imię z zestawienia łatwo było pominąć.
 - **Zasada:** Każde imię z pełnego zestawienia ma kartę w `content/przeciwnicy/` albo `content/anomalie/` o tytule równym temu imieniu (ADR 0026). Build tego pilnuje i sam wylicza etapy, ciosy i epizody karty z archiwów `…-przeciwnicy.md`, więc na karcie piszemy tylko opracowanie. Karta frakcji czy pojęcia mówi o grupie i odsyła do kart pojedynczych przeciwników, nie powtarza ich opisów. Hipotezę o konkretnym przeciwniku zapisujemy na jego karcie.
 
+### 1.19. Strona puchnie po akapicie, więc długość mierzy build
+- **Pułapka:** Tożsamości (ADR 0023) i przeciwnicy (ADR 0026) dostali osobne strony dopiero wtedy, gdy właściciel zauważył, że karty Grzeszników, Szczurów, Rozbitych Żołnierzy i Anomalii są nieczytelne. Każda sesja dopisywała „tylko jeden akapit” i nikt nie widział całości.
+- **Zasada:** Build mierzy widoczny tekst każdej strony, sekcji `##` i podsekcji `###` (ADR 0027). Po przekroczeniu progu uwagi ostrzega, a po przekroczeniu limitu się zatrzymuje. Uwagę zgłaszamy właścicielowi z propozycją podziału. Limit znaczy: zmieniamy strukturę, a nie skracamy tekst pod próg.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska
