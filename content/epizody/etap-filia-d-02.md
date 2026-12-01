@@ -6,8 +6,8 @@ rozdzial: canto-i-nieprzynalezny
 kolejnosc: 11
 rodzaj: glowny
 status: rozegrane
-sceny: [smrod-z-podziemi, porzucone-robactwo, pioro-upadlego-skrzydla, podwladni-szkarlatnego-spojrzenia, gwiazda-prawdy, ja-zawsze-mialam-szczescie, anomalie-nie-umieraja, jeszcze-jedno-pietro-nizej, nic-sie-nie-skonczylo, trzeba-dalej-zyc, twoja-kolej-losowac, moje-wspomnienia, kroje-jablka, u-nas-niby-bylo-inaczej]
-postacie: [dante, faust, yi-sang, sinclair, outis, rodion, gregor, yuri, ishmael, ryoshu, heathcliff, meursault, hopkins, aya, hong-lu, don-quixote, alex, tomah]
+sceny: [smrod-z-podziemi, porzucone-robactwo, pioro-upadlego-skrzydla, podwladni-szkarlatnego-spojrzenia, gwiazda-prawdy, ja-zawsze-mialam-szczescie, anomalie-nie-umieraja, jeszcze-jedno-pietro-nizej, nic-sie-nie-skonczylo, trzeba-dalej-zyc, twoja-kolej-losowac, moje-wspomnienia, kroje-jablka, u-nas-niby-bylo-inaczej, wojna-sie-skonczyla, ratujcie-mnie, jednym-kosem, prezent-dla-syna, pamiatka-po-dwoch-osobach]
+postacie: [dante, faust, yi-sang, sinclair, outis, rodion, gregor, yuri, ishmael, ryoshu, heathcliff, meursault, hopkins, aya, hong-lu, don-quixote, alex, tomah, hermann, gubo, jia-huan]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp, mephistopheles]
 frakcje: [lobotomy-corporation, g-corp, rozbici-zolnierze, limbus-company]

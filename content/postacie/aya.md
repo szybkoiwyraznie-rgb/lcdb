@@ -49,6 +49,11 @@ Gdy Faust mówi, że zegar działa „tylko na Grzeszników”, Aya odpowiada: �
 Po jej śmierci [[gregor|Gregor]] zabiera jej maskę przeciwgazową. Gdy Hopkins zostawia Grzeszników w trującym gazie, Gregor oddaje maskę Yuri: „wziąłem to, żeby ci dać pamiątkę po niej…”. Od Hopkinsa i Gregora wiadomo teraz, że Aya „chciała się tobą opiekować”, czyli Yuri ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+Yuri nosi „pamiątka po pani Ayi” — maskę, którą zgubiła na Linii obrony, i dopiero Ishmael pomaga jej ją zawiązać. Po śmierci Yuri maska trafia do autobusu: Gregor wiesza ją przy przedniej szybie jako „pamiątkę po dwóch osobach” ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

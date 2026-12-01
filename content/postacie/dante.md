@@ -112,6 +112,15 @@ Gdy macka Anomalii zabija Ayę, Dante widzi łzy Yuri: „Żal mi jej było, ale
 W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają tylko Yuri w masce i Dante. Pociesza ją: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”, choć wie, że „Yuri słyszy tylko tykanie”. Na jej kamienną twarz nie wie, co powiedzieć, „więc postanowiłem milczeć” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta tylko: „Ofiary z ludzi…?”, a na końcu mówi: „…Chodźmy” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+
+{{opracowanie
+W finale Canto I Dante mówi wprost: „To nie Yuri, Gregor.”, a gdy ręka Gregora zamiera, krzyczy: „Zetnij ją, Gregor.” i „Zetnij!”. Po bitwie oskarża Vergiliusa: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Przy izolatce Dante potwierdza Faust: „Chyba tak… A, czyli to tu?”. Gdy Anomalia połyka Yuri, mówi: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Zegar nie sięga jej ani jej podobnych ([[jednym-kosem|Jednym kęsem]]; [[cofanie-zegara|Cofanie zegara]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -69,6 +69,11 @@ Yuri i [[sinclair|Sinclair]] uczą ją czytać mapę. Charon ledwie sięga głow
 Gdy autobus staje przed [[filie-l-corp|dawną filią L Corp.]], ogłasza: „Jesteśmy. Charon jednak znała drogę”. [[yuri|Yuri]] wybucha: „Jakie tam »jednak«?! Ile myśmy się z panem Sinclairem namęczyli, każde z jednej strony!”. [[sinclair|Sinclair]] chwali ją za to, że „już odróżnia południowy wschód od północnego” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Do celu dojechała więc dzięki lekcjom mapy, a nie dzięki przeczuciu.
 }}
 
+
+{{opracowanie
+Gdy Gregor wiesza maskę przy przedniej szybie, Charon pyta: „Robaczy jegomościu. Co powiesiłeś Mefiemu na głowie?”. Gregor: „…Pamiątkę. Pamiątkę po dwóch osobach.”. Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.”. Na hasło „…Dobrze, ruszajmy.” odpowiada: „Brum-brum.”, i „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

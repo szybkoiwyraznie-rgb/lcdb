@@ -60,6 +60,11 @@ Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna…
 W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. W jej słowach widać, skąd pochodzi: wspomina „Nasz kucharz” i trufle, widok „z mojego pokoju” i ojca, któremu chciałby przedstawić przyjaciół. W firmie „pierwszy raz poczułem, co to głód”. O rodzinie mówi, że „wbijanie sobie noża w plecy to rzecz oczywista~”. Na każdą porażkę odpowiada: „Tak bywa”.
 }}
 
+
+{{opracowanie
+Przy Złotej Gałęzi Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”. Jia Huan odpowiada: „Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.”. Hong Lu stoi w tym samym miejscu co Jia Huan i Gubo — naprzeciw Grzeszników ([[prezent-dla-syna|Prezent dla syna]]; [[jia-huan|Jia Huan]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -14,6 +14,11 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-12-01 22:00"
+    fragment: Podróż
+    zmiana: "W finale Canto I Hermann nazywa Gregora „synu” i mówi o zdolności, którą mu dała — trop operującej go dyrektor Hermann zebrał drugi niezależny ślad, a przy szybie Mefistophelesa wisi maska „po dwóch osobach”."
+    poprzednio: |
+      W Etapie 1-11 Grzesznicy wchodzą do Głębi Jaźni Gregora, na pole bitwy Wojny Dymnej, gdzie walczyło też sąsiednie Gniazdo.
   - data: "2026-12-01 20:00"
     fragment: Podróż
     zmiana: W Etapie 1-11 Grzesznicy wchodzą do Głębi Jaźni Gregora, na pole bitwy Wojny Dymnej, gdzie walczyło też sąsiednie Gniazdo.
@@ -150,6 +155,19 @@ Na środkowym froncie opowiada swój koszmar: niebieskie ściany, czerwone jabł
 
 {{opracowanie
 Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.”. Gregor odpowiada: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Gdy Yuri pyta, czy pracowników operowano za zgodą, Gregor pyta ją, czy pracownicy L Corp. zgadzali się na ofiary z ludzi. Yuri przyznaje, że zgoda była w kontrakcie, o którym nie wiedzieli, a Gregor kończy: „…U nas niby było inaczej?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+
+{{opracowanie
+Na koniec Canto I Gregor staje twarzą w twarz z Hermann, która mówi do niego: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takym stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”. Hermann: „Ta zdolność to wcale nie wszystko, co ci dałam.”. To samo zdanie padło po operacji: „Wszystkiego najlepszego z okazji piętnastych urodzin!” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
+}}
+
+{{opracowanie
+Gdy fałszywa Yuri staje prosto, Gregor nie potrafi jej ściąć: ręka zamiera na „Nie chciałam umierać.”, potem trafia w gardło Życzliwego obywatela ze wspomnień. Każe odciąć sobie rękę, a z kikuta „zaczyna odrastać nowa ręka”. Mówi wprost: „Ja nawet nie poszedłem na wojnę z własnej woli…” i „Po prostu żyj, proszę… Przecież nikt z nas nie wpadł w tę tragedię z własnej woli.”.
+}}
+
+{{opracowanie
+W autobusie wiesza przy przedniej szybie Mefistophelesa maskę przeciwgazową: „…Pamiątkę. Pamiątkę po dwóch osobach. Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Relacje

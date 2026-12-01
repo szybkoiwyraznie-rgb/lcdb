@@ -125,6 +125,11 @@ W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] nie rozumie, co widzi: „S
 W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
 }}
 
+
+{{opracowanie
+Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

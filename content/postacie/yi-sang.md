@@ -93,6 +93,11 @@ Pyta Faust: „Panno Faust, czyż zegar Kierownika nie zdoła przywrócić im ż
 Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym narzędziem. U wszystkich bez wyjątku”, i przypuszcza, że Anomalia uciekła, a nikt nie znał protokołu ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Heathcliff odczyta potem z tych samych śladów, że to ludzie bili ludzi ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+
+{{opracowanie
+Przy Złotej Gałęzi Yi Sang zwraca się do Guba: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Yi Sang nie staje do walki — tylko pyta. Gubo stoi po stronie Hermann ([[prezent-dla-syna|Prezent dla syna]]; [[gubo|Gubo]]).
+}}
+
 ## Relacje
 
 {{opracowanie

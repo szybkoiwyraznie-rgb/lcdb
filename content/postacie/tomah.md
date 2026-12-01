@@ -34,6 +34,11 @@ Gdy Grzesznicy wracają na to samo pole, Tomah mówi prawie to samo co wcześnie
 Po przemianie Tomaha opowieść kończy się przed walką. Pełne zestawienie przeciwników wymienia w tym miejscu Wspominanych weteranów: zrozpaczonego, zbłąkanego i skorodowanego ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]]; [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]]). Tomah też jest ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
 }}
 
+
+{{opracowanie
+Na koniec Canto I Tomah pojawia się po raz trzeci, ale nie zaczyna od rozkazu. Dante przepowiada: „Teraz pewnie wyskoczy Tomah i zacznie nas łapać za kołnierze…”, a Tomah mówi: „…Nie.”, unosi palec i błaga: „Ratujcie mnie. Nie chcę umierać.”. Potem „rozprysnął się nam przed oczami. Nie został po nim nawet ślad” ([[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -101,6 +101,11 @@ Przy postaci z głową posągu jako jedyny czyta ślady na zwłokach: „Wszystk
 W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
 }}
 
+
+{{opracowanie
+Gdy Ishmael przewiązuje Yuri węzeł, Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W pogoni za ucieczką nazywa Faust „Jaśnie pani” i pyta, dlaczego „wszystko wie”, a tylko tyle ustaliła. Przy izolatce wątpi: „Wątpię…” — i zaraz wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

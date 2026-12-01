@@ -85,6 +85,11 @@ Gdy macka zabija Ayę, pierwsza woła: „Wszyscy, gotowość bojowa”, i prosi
 Na końcu korytarza pierwsza dostrzega postać z głową posągu: „Proszę patrzeć przed siebie, Kierowniku. Tam jest jeszcze jeden taki jak wcześniej”. Gdy wszystko jest jasne, rozstrzyga krótko: „Idziemy. Długo już nie pociągnie” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+
+{{opracowanie
+W finale Canto I Outis komentuje grupę Hermann: „Istny zjazd po latach.”. Na Mefistofelesem broni Dantego przed Vergiliusem: „Na polu bitwy porażki to rzecz normalna. Jeśli celu nie osiągnięto, opracowuje się nowy plan i rusza ponownie.” i „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”. Vergilius przyznaje: „W końcu nie tak całkiem się mylisz.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

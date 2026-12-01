@@ -85,6 +85,11 @@ W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-q
 W trującym gazie zaczyna swoje rycerskie „Któż bez trudów stoczył bój…”, ale kończy wymiotami i kaszlem ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+W pogoni przed dłonią z nieba Don Quixote woła: „Cóż tu rozważać! Prawdziwy bohater nie ugnie się przed żadną przeciwnością!” — i zaraz potem grupa biegnie dalej bez planu ([[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

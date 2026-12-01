@@ -100,6 +100,11 @@ Po cofnięciu zegara wzdycha: „Ach~ Od razu lżej”. Zauważa, że Dante trzy
 W trującym gazie zauważa: „Słuchajcie, mnie od dłuższej chwili leci krew z uszu~ To w porządku?”. Hopkinsa pyta: „A czemu ten, co nam to opowiada, ma się świetnie?”, a potem: „Co jest, a my nie mamy takich?” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może dołączysz do Limbus Company jako nowa Grzesznica?”, i nazywa ją „maskotką firmy”. Gdy dłoń z nieba ściga Grzeszników, żartuje, że nie ma ochoty „dźwigać trupów rozgniecionych na papkę”, i przeprasza Dantego. W autobusie „wzdycha z goryczą” i nie odzywa się ani słowem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

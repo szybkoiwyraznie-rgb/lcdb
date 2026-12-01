@@ -85,6 +85,11 @@ Jako pierwszy skarży się na smród filii: „Ugh… Ten zapach… okropny…�
 Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On przecież ostrzegał, żeby nie iść dalej…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+Przy izolatce Sinclair kręci głową na żart Yuri o nauce Charona i „zaraz potem zebrało mu się na wymioty”. W autobusie po wszystkim „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

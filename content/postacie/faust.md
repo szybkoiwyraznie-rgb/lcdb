@@ -118,6 +118,15 @@ Po walce tłumaczy, czym jest [[tlumienie-qliphoth|Tłumienie Qliphoth]] i że o
 W trującym gazie stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposażenia”. Gdy Heathcliff wybucha i pada, wyjaśnia: „Wzburzenie przyspiesza przepływ krwi. Czyli trucizna szybciej się rozchodzi”, i radzi oddychać jak najwolniej ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+W finale Canto I Faust mówi Vergiliusowi: „Jak się okazuje, nieśmiertelność nie jest odpowiedzią na wszystko”. Potem przekazuje Dantego o drugiej grupie polującej na Złotą Gałąź i odczytuje wiadomość o wejściu Sekcji Operacji Specjalnych 4 pod ziemię. „Między Vergiliusem a Faust jakby przebiegało dziwne napięcie…” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Gdy dłoń z nieba ściga Grzeszników, Faust słyszy „w przestrzeni umysłu… zbyt wiele zmiennych”, żeby decydować pochopnie, i przyznaje, że natychmiastowego rozwiązania nie ma: „Pewne jest tylko to, że w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej.” ([[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

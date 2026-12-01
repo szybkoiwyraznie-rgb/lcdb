@@ -7,7 +7,7 @@ rodzaj_rozdzialu: canto
 tytul_oboczny: Zostałem Kierownikiem
 czas_akcji: "984-01"
 numer: 2
-status: w-toku
+status: rozegrane
 epizody: [brum-brum, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, etap-szkodniki, etap-przewodnicy, etap-fikserzy-8-stopnia, etap-filia-d-02]
 dzielnice: [dystrykt-4, zaulki, gniazda]
 frakcje: [limbus-company, d-corp, szczury, lobotomy-corporation, g-corp, rozbici-zolnierze]
