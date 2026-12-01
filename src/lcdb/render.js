@@ -15,6 +15,8 @@ export const MENU = [
   { href: '#/watki', etykieta: 'Wątki', klucz: 'watek' },
   { href: '#/postacie', etykieta: 'Postacie', klucz: 'postac' },
   { href: '#/frakcje', etykieta: 'Frakcje', klucz: 'frakcja' },
+  { href: '#/przeciwnicy', etykieta: 'Przeciwnicy', klucz: 'przeciwnik' },
+  { href: '#/anomalie', etykieta: 'Anomalie', klucz: 'anomalia' },
   { href: '#/dzielnice', etykieta: 'Dzielnice', klucz: 'dzielnica' },
   { href: '#/miejsca', etykieta: 'Miejsca', klucz: 'miejsce' },
   { href: '#/konteksty', etykieta: 'Konteksty', klucz: 'kontekst' },
@@ -34,6 +36,8 @@ export const NAZWY_TYPU = {
   kontekst: { j: 'Kontekst', m: 'Konteksty', o: ['kontekst', 'konteksty', 'kontekstów'] },
   pojecie: { j: 'Pojęcie', m: 'Pojęcia', o: ['pojęcie', 'pojęcia', 'pojęć'] },
   tozsamosc: { j: 'Tożsamość', m: 'Tożsamości', o: ['Tożsamość', 'Tożsamości', 'Tożsamości'] },
+  przeciwnik: { j: 'Przeciwnik', m: 'Przeciwnicy', o: ['przeciwnik', 'przeciwników', 'przeciwników'] },
+  anomalia: { j: 'Anomalia', m: 'Anomalie', o: ['Anomalia', 'Anomalie', 'Anomalii'] },
 };
 
 export function nazwaTypu(typ, mnoga = false) {

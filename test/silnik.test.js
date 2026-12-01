@@ -610,3 +610,60 @@ test('chip Tożsamości dopowiada imię Grzesznika — trzy „LCB Grzesznik” 
     globalThis.LCDB_DATA = poprzednie;
   }
 });
+
+test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy przeciwnik z zestawień ma kartę” (ADR 0026)', async () => {
+  const {
+    sprawdzSzkieletPrzeciwnika, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, TYPY_STRON,
+  } = await import('../src/lcdb/registry.js');
+  assert.ok(TYPY_STRON.includes('przeciwnik') && TYPY_STRON.includes('anomalia'));
+  assert.equal(hrefDlaSlug('ostry-chuligan', 'przeciwnik'), '#/przeciwnik/ostry-chuligan');
+  assert.equal(hrefListy('przeciwnik'), '#/przeciwnicy');
+  assert.equal(hrefListy('anomalia'), '#/anomalie');
+  assert.ok(czyKartaPrzeciwnika({ typ: 'anomalia' }) && !czyKartaPrzeciwnika({ typ: 'pojecie' }));
+
+  const rozdzialy = [
+    { typ: 'rozdzial', slug: 'prolog', numer: 1, oznaczenie: 'Prolog' },
+    { typ: 'rozdzial', slug: 'canto-i', numer: 2, oznaczenie: 'Canto I' },
+  ];
+  const bySlug = new Map(rozdzialy.map((r) => [r.slug, r]));
+
+  // Szkielet: Opis → Ciosy → Starcia (### rozdział) → Nazwa; bez {{dostawa}}.
+  const ok = { typ: 'przeciwnik', slug: 'x', tytul: 'X', body: '## Opis\n\n## Ciosy\n\n## Starcia\n\n### Prolog\n\n## Nazwa\n' };
+  assert.deepEqual(sprawdzSzkieletPrzeciwnika(ok, { bySlug }), []);
+  const zle = sprawdzSzkieletPrzeciwnika({
+    typ: 'anomalia', slug: 'y', body: '## Starcia\n\n### Epilog\n\n## Opis\n\n{{dostawa\n:::zapis\nA\n:::\n}}\n\n## Wygląd\n',
+  }, { bySlug }).join('\n');
+  assert.match(zle, /"## Opis" nie na swoim miejscu/);
+  assert.match(zle, /"## Wygląd" spoza szkieletu strony Anomalii/);
+  assert.match(zle, /"### Epilog" w "## Starcia" nie jest oznaczeniem/);
+  assert.match(zle, /blok \{\{dostawa\}\} w sekcji "## Opis"/);
+
+  // Starcia z zestawień: etap → scena → epizod → rozdział, ciosy bez powtórzeń, w kolejności opowieści.
+  const strony = [
+    ...rozdzialy,
+    { typ: 'epizod', slug: 'e1', rozdzial: 'prolog' },
+    { typ: 'epizod', slug: 'e2', rozdzial: 'canto-i' },
+    { typ: 'scena', slug: 's1', numer_sceny: '0-2a', kolejnosc: 1, epizod: 'e1' },
+    { typ: 'scena', slug: 's2', numer_sceny: '1-2', kolejnosc: 2, epizod: 'e2' },
+  ];
+  const zapisy = new Map([
+    ['rozgrywka/zapisy/2026-01-02-002-c-etap-1-2-przeciwnicy.md', '### Etap 1-2 · B\n\n#### Ostry\n\n##### Umiejętność: Pchnięcie\n'],
+    ['rozgrywka/zapisy/2026-01-01-001-p-przeciwnicy.md', '### Etap 0-2 · A\n\n#### Ostry\n\n##### Umiejętność: Pchnięcie\n\n#### Nowy\n'],
+  ]);
+  const starcia = starciaZZestawien(zapisy, strony);
+  assert.deepEqual(starcia.get('Ostry'), [
+    { etap: '0-2', epizod: 'e1', rozdzial: 'prolog', ciosy: ['Pchnięcie'] },
+    { etap: '1-2', epizod: 'e2', rozdzial: 'canto-i', ciosy: ['Pchnięcie'] },
+  ]);
+
+  // Brama: brak karty, podwójny tytuł i rozdział bez podsekcji w „Starciach”.
+  const karty = [
+    ...strony,
+    { typ: 'przeciwnik', slug: 'ostry', tytul: 'Ostry', body: '## Opis\n\n## Starcia\n\n### Prolog\n' },
+    { typ: 'anomalia', slug: 'ostry-2', tytul: 'Ostry', body: '## Opis\n\n## Starcia\n' },
+  ];
+  const p = sprawdzKartyPrzeciwnikow(starcia, karty).join('\n');
+  assert.match(p, /przeciwnik „Nowy” z zestawień nie ma własnej karty/);
+  assert.match(p, /ostry-2: tytuł „Ostry” nosi już karta ostry/);
+  assert.match(p, /ostry: według zestawień przeciwnik walczy w rozdziale „Canto I”, a w "## Starcia" brak podsekcji "### Canto I"/);
+});

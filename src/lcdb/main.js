@@ -14,7 +14,8 @@ import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
 import { renderGrzesznicy, renderGrzesznik, renderTozsamosc } from './render-grzesznicy.js';
 import { renderPostac } from './render-postac.js';
-import { czyGrzesznik } from './registry.js';
+import { renderPrzeciwnik } from './render-przeciwnik.js';
+import { czyGrzesznik, czyKartaPrzeciwnika } from './registry.js';
 import { renderLista, renderHipotezy, renderTagi, renderTag } from './render-listy.js';
 import { renderSzukaj } from './render-szukaj.js';
 import { renderCoNowego, renderOBazie } from './render-o-bazie.js';
@@ -55,6 +56,7 @@ export function wyrenderujWidok(dopasowanie) {
       if (en && en.typ === parametry.typ && czyGrzesznik(en)) return renderGrzesznik(en);
       if (en && en.typ === 'postac' && parametry.typ === 'postac') return renderPostac(en);
       if (en && en.typ === 'tozsamosc' && parametry.typ === 'tozsamosc') return renderTozsamosc(en);
+      if (en && czyKartaPrzeciwnika(en) && en.typ === parametry.typ) return renderPrzeciwnik(en);
       return renderEncja(parametry.typ, parametry.slug);
     }
     case 'lista':

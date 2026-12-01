@@ -35,7 +35,7 @@ W objaśnieniach towarzyszących temu starciu pierwszy raz pojawia się nazwa [[
 ## Przeciwnicy
 
 {{opracowanie
-Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych chuliganów ([[szczury|Szczury]]). Jest wśród nich dwóch Chuliganów Liczących Liczby, jeden Ostry Chuligan, jeden Chuligan z Wielkim Łbem i jeden Wygłodniały Chuligan. Trzej pierwsi biją tak jak wcześniej: Nieudolną Rąbanką, Skolconym Pchnięciem i Słabiutkim Uderzeniem. Zmienił się tylko Chuligan z Wielkim Łbem. Od etapu [[etap-yuri|Yuri]] miał trzy ciosy, Obuch, Ciężki Cios i Blok, a tu ma jeden, nowy: Ciężkie Uderzenie, cios obuchem zadany z całej siły. Tym razem się nie zasłania.
+Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych chuliganów ([[szczury|Szczury]]). Jest wśród nich dwóch [[chuligan-liczacy-liczby|Chuliganów Liczących Liczby]], jeden [[ostry-chuligan|Ostry Chuligan]], jeden [[chuligan-z-wielkim-lbem|Chuligan z Wielkim Łbem]] i jeden [[wyglodnialy-chuligan|Wygłodniały Chuligan]]. Trzej pierwsi biją tak jak wcześniej: Nieudolną Rąbanką, Skolconym Pchnięciem i Słabiutkim Uderzeniem. Zmienił się tylko Chuligan z Wielkim Łbem. Od etapu [[etap-yuri|Yuri]] miał trzy ciosy, Obuch, Ciężki Cios i Blok, a tu ma jeden, nowy: Ciężkie Uderzenie, cios obuchem zadany z całej siły. Tym razem się nie zasłania.
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego w zestawieniu nie ma weteranów z owadzimi głowami?"

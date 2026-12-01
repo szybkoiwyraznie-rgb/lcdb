@@ -54,6 +54,8 @@ export const TRASY = {
   kontekst: 'kontekst',
   pojecie: 'pojecie',
   tozsamosc: 'tozsamosc',
+  przeciwnik: 'przeciwnik',
+  anomalia: 'anomalia',
 };
 
 /** Trasa LISTY dla typu strony (np. postac → #/postacie). */
@@ -69,6 +71,8 @@ export const LISTY = {
   kontekst: 'konteksty',
   pojecie: 'pojecia',
   tozsamosc: 'tozsamosci',
+  przeciwnik: 'przeciwnicy',
+  anomalia: 'anomalie',
 };
 
 /** Dział Grzeszników (ADR 0023): galeria dwunastki, osobno od listy pozostałych postaci. */

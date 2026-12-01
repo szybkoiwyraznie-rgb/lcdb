@@ -39,17 +39,17 @@ To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[f
 }}
 
 {{model pewnosc=75 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
-Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń, które zestawienie nazywa Peccatulum, a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń, które zestawienie nazywa [[peccatulum-obzarstwa|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
-## Peccatulum Obżarstwa
+## Anomalie w Filii D-02
 
 {{opracowanie
-W filii Grzesznicy pierwszy raz walczą z istotami, które zestawienie nazywa Peccatulum Obżarstwa. Mają jedno ciało i tylko gryzą: zwykłym ugryzieniem, po angielsku Bite, potem Gonicie i Gryzienie i Chciwe Żarcie ([[etap-filia-d-02|Filia D-02]]). [[yuri|Yuri]] przyznaje: „Ja… nigdy czegoś takiego nie widziałam…”. [[hopkins|Hopkins]] nie zna nawet nazwy i mówi „Anomalie czy Anemie, czy jak im tam”. [[faust|Faust]] przypuszcza, że to istoty „wywodzące się z Anomalii… a może wręcz odrębny gatunek”, a [[yi-sang|Yi Sang]], że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
-}}
+W [[etap-filia-d-02|Filii D-02]] Grzesznicy walczą z pięcioma rodzajami istot, które pełne zestawienie przeciwników podpisuje jako walki z Anomalią albo które opowieść nazywa Anomalią. Każda ma własną stronę w dziale Anomalie:
 
-{{model
-*Peccatulum* to po łacinie zdrobnienie od *peccatum*, „grzech”, czyli *grzeszek*. Nazwa łączy się z Grzesznikami z autobusu i z grzechem obżarstwa. Te stworzenia potrafią tylko gryźć i żreć, jakby głód był całą ich naturą.
+- [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
+- [[peccatulum-obzarstwa|Peccatulum Obżarstwa]], [[peccatulum-lenistwa|Peccatulum Lenistwa]] i [[peccatulum-gniewu|Peccatulum Gniewu]], małe grzechy, których nie zna nawet [[yuri|Yuri]];
+- [[lalka-z-gliny-zaglady|Lalka z Gliny Zagłady]] z drugiego piętra.
 }}
 
 ## Jądro Anomalii
@@ -67,49 +67,11 @@ W filii Grzesznicy pierwszy raz walczą z istotami, które zestawienie nazywa Pe
 }}
 
 {{opracowanie
-Po pierwszej walce z Anomalią w filii nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że to „jądro Anomalii”: obezwładniona Anomalia „wraca do takiej postaci jaja”. [[yuri|Yuri]] wie, co będzie dalej: „…I wykluje się. Jeśli w tym miejscu minie dość czasu”. Na pytanie [[ishmael|Ishmael]], czy te stwory nie umierają, Faust odpowiada: „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+Po pierwszej walce z Anomalią w filii, z [[jablko-hebanowej-krolowej|Jabłkiem Hebanowej Królowej]], nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że to „jądro Anomalii”: obezwładniona Anomalia „wraca do takiej postaci jaja”. [[yuri|Yuri]] wie, co będzie dalej: „…I wykluje się. Jeśli w tym miejscu minie dość czasu”. Na pytanie [[ishmael|Ishmael]], czy te stwory nie umierają, Faust odpowiada: „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
 {{opracowanie
 W [[lobotomy-corporation|L Corp.]] Anomalie trzymano w izolatkach, gdzie osłabiało je [[tlumienie-qliphoth|Tłumienie Qliphoth]]. Yuri odnosiła tam ich jądra. Jajo z filii zabierze teraz osobny dział [[limbus-company|Limbus Company]], zespół After, ale wezwać go można tylko z [[mephistopheles|Mephistophelesa]].
-}}
-
-## Jabłko Hebanowej Królowej
-
-{{opracowanie
-Pierwsza Anomalia, z którą Grzesznicy walczą w filii, atakuje bez ostrzeżenia. „Wtem twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). [[aya|Aya]] ginie na miejscu. Dante widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. [[gregor|Gregor]] wątpi, czy to w ogóle osoba. Zestawienie nazywa ją Jabłko Hebanowej Królowej. Ma owoc, dwie łodygi i korzenie.
-}}
-
-{{opracowanie
-Jej ciosy noszą nazwy Nieufność, Blady Pęd, Korzeniowy Kolec, Wspólny Ból i Owoc Marności. Zestawienie opisuje też dwie chwile, w których któryś z Grzeszników może zmierzyć się z nią wprost. Raz trzeba przekopać ziemię i wyrwać ciernie, bo „nie ma rany, która mogłaby zostać niewykopana”. Kto to zrobi, ten pojmie, „Że choć rana się zagoi, nieufność może zapaść głęboko w jego serce”. Za drugim razem trzeba strącić jabłko. Gdy jabłko „brązowieje, pęka, marszczy się i przyciąga liche istoty”, wtedy „spotyka swoją złotą rozkosz”. Po strąceniu okazuje się, że „została tylko próżność”.
-}}
-
-{{kwerenda
-W baśni braci Grimm o Królewnie Śnieżce, spisanej w 1812 roku, macocha-królowa jest próżna i ma czarodziejskie lustro. Z zazdrości próbuje zabić pasierbicę, między innymi zatrutym jabłkiem. Królowa-matka życzyła sobie wcześniej córki o skórze białej jak śnieg, ustach czerwonych jak krew i włosach czarnych jak heban. {{zrodlo tytul="Snow White — Wikipedia" adres="https://en.wikipedia.org/wiki/Snow_White" data="2026-11-30"}}
-}}
-
-{{model
-Jabłko, królowa i heban przywodzą na myśl Królewnę Śnieżkę. Pasują do tego nazwy ciosów: Nieufność i Owoc Marności, a także próżność, która zostaje w strąconym jabłku. Próżność i zazdrość to w baśni cechy królowej. Opowieść nie wyjaśniła jednak, skąd ta nazwa ani czy ma coś wspólnego z baśnią.
-}}
-
-## Peccatulum Lenistwa i Peccatulum Gniewu
-
-{{opracowanie
-W tej samej filii obok Peccatulum Obżarstwa pojawiają się dwa kolejne rodzaje tych stworzeń ([[etap-filia-d-02|Filia D-02]]). Peccatulum Lenistwa ma ciosy Przetaczanie i Leniwy Uścisk. Peccatulum Gniewu ma ciosy Wypalanie i Wybuchowy Gniew. Każde ma jedno ciało, jak Peccatulum Obżarstwa. Nazwy ciosów pasują do grzechów z nazw: leniwe stworzenie się toczy i ściska, a gniewne wybucha.
-}}
-
-{{model
-Obżarstwo, lenistwo i gniew należą do grzechów głównych. Skoro *peccatulum* znaczy *grzeszek*, każde z tych stworzeń jest jakby małym grzechem z własnym imieniem. Opowieść nie wyjaśniła, ile jest ich rodzajów.
-}}
-
-## Lalka z Gliny Zagłady
-
-{{opracowanie
-Na drugim piętrze Filii D-02, w Korytarzach izolatek 4 i 5, pełne zestawienie przeciwników etapu wymienia Lalkę z Gliny Zagłady. Raz walczą dwie razem z dwoma Peccatulum Gniewu, raz trzy same ([[etap-filia-d-02|Filia D-02]]). Lalka ma główne ciało i głowę jako osobną część. Kłuje Pchnięciem, a drugi cios nazywa się po angielsku Clawing, czyli *drapanie pazurami*. Pojawia się też jako wsparcie innych przeciwników.
-}}
-
-{{model
-Glina i lalka to coś ulepionego na kształt człowieka. Zaraz po tych walkach Grzesznicy spotykają postać „z głową posągu”, a Outis mówi o niej: „Tam jest jeszcze jeden taki jak wcześniej” ([[twoja-kolej-losowac|Twoja kolej losować]]). Może to Lalki z Gliny Zagłady były tymi „wcześniej”. Opowieść tego nie mówi.
 }}
 
 ## Protokół postępowania

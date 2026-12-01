@@ -36,7 +36,8 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 12, '10 działów opowieści + kafel Grzesznicy (ADR 0023) + kafel Interpretacje');
+  assert.equal(kafle.length, 14, '10 działów opowieści + Grzesznicy (ADR 0023) + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
+  assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');

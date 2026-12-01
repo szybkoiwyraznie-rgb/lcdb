@@ -136,7 +136,7 @@ export function kolumnaBocznaEncji(strona, spisBoksow) {
   }
 
   const kolejnoscPowiazan = [
-    'postac', 'tozsamosc', 'frakcja', 'dzielnica', 'miejsce', 'watek', 'kontekst', 'pojecie', 'rozdzial', 'epizod',
+    'postac', 'tozsamosc', 'przeciwnik', 'anomalia', 'frakcja', 'dzielnica', 'miejsce', 'watek', 'kontekst', 'pojecie', 'rozdzial', 'epizod',
   ];
   for (const typ of kolejnoscPowiazan) {
     const lista = powiazania[typ] ?? [];

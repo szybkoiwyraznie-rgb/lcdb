@@ -98,6 +98,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Lista zakazanych słów obejmowała „właściciel”, „baza”, „plik”, „dostawa”, „gracz”, „moneta”, „rzadkość” i inne zwykłe słowa. W LC_1_11c zdanie Gregora „Właściciel mieszkania naciskał o czynsz” nie mogło paść w analizie, więc zastąpiono je omówieniem. Podobnie „dostawał” wpadało w zakaz „dostawy”, bo `\b` w wyrażeniach JS nie traktuje „ł” jako litery.
 - **Zasada:** Brama (ADR 0012 p. 3–4) łapie tylko terminy techniczne i żargon mechaniki, które nie mają innego znaczenia. Gdy test zakazuje normalnego słowa, poprawiamy test, a nie tekst. Cytatów nie przeinaczamy pod test.
 
+### 1.18. Przeciwnik ma własną stronę, a frakcja tylko odsyła
+- **Pułapka:** Opisy chuliganów, Rozbitych Żołnierzy i Anomalii rosły w sekcjach kart frakcji i pojęcia. Przy każdym etapie trzeba było szukać jednego przeciwnika w kilku miejscach, a karta Szczurów i karta Anomalii puchły z każdą dostawą. Nowe imię z zestawienia łatwo było pominąć.
+- **Zasada:** Każde imię z pełnego zestawienia ma kartę w `content/przeciwnicy/` albo `content/anomalie/` o tytule równym temu imieniu (ADR 0026). Build tego pilnuje i sam wylicza etapy, ciosy i epizody karty z archiwów `…-przeciwnicy.md`, więc na karcie piszemy tylko opracowanie. Karta frakcji czy pojęcia mówi o grupie i odsyła do kart pojedynczych przeciwników, nie powtarza ich opisów. Hipotezę o konkretnym przeciwniku zapisujemy na jego karcie.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

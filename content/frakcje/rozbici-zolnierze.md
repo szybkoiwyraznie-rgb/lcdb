@@ -42,17 +42,21 @@ utworzono: 2026-11-29
 ## Opis
 
 {{opracowanie
-Żołnierze z rozbitych oddziałów, których Grzesznicy spotykają w [[dystrykt-4|Dystrykcie 4]]. Znani są tylko z zestawień przeciwników. Nikt w scenach nie nazywa ich po imieniu ani nie mówi, czyj oddział rozbito. Pierwszy z nich, Obdarty Rozbity Żołnierz, walczy w etapie [[etap-mapa|Mapa]] razem z chuliganami z [[zaulki|Zaułków]]. W etapie [[etap-trojka|Trójka]] dochodzi drugi, Zakłopotany Rozbity Żołnierz ([[szczury|Szczury]]). Po słowach [[gregor|Gregora]] o wojnach [[gniazda|Gniazd]], na które posyłano „każdego, kto tylko umiał utrzymać nóż”, ich przydomek brzmi mniej zagadkowo ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+Żołnierze z rozbitych oddziałów, których Grzesznicy spotykają w [[dystrykt-4|Dystrykcie 4]]. Znani są tylko z zestawień przeciwników. Nikt w scenach nie nazywa ich po imieniu ani nie mówi, czyj oddział rozbito. Pierwszy z nich, [[obdarty-rozbity-zolnierz|Obdarty Rozbity Żołnierz]], walczy w etapie [[etap-mapa|Mapa]] razem z chuliganami z [[zaulki|Zaułków]]. W etapie [[etap-trojka|Trójka]] dochodzi drugi, [[zaklopotany-rozbity-zolnierz|Zakłopotany Rozbity Żołnierz]] ([[szczury|Szczury]]). Po słowach [[gregor|Gregora]] o wojnach [[gniazda|Gniazd]], na które posyłano „każdego, kto tylko umiał utrzymać nóż”, ich przydomek brzmi mniej zagadkowo ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
 }}
 
 ## Przed filią L Corp.
 
 {{opracowanie
-Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą już wyłącznie z Rozbitymi Żołnierzami, bez ani jednego chuligana ([[etap-przewodnicy|Przewodnicy]]). Najpierw jest ich czterech: dwóch Zakłopotanych i dwóch Obdartych. W trakcie walki dochodzą kolejni, aż w sumie jedenastu. Zakłopotany Rozbity Żołnierz kłuje Pchnięciem. Obdarty tnie Zamachem i Rozcięciem. Nowy jest Podły Rozbity Żołnierz. Jego cios, Zmiatanie, to szerokie cięcie. Ma też zdolność o angielskiej nazwie Injured Augmentation, czyli *ranna augmentacja*: kiedy jest ciężko ranny, jego rany po trochu same się zasklepiają.
+Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą już wyłącznie z Rozbitymi Żołnierzami, bez ani jednego chuligana ([[etap-przewodnicy|Przewodnicy]]). Z każdym etapem jest ich więcej i mają coraz więcej przydomków. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich dziewięciu ([[slowko-na-stronie|Słówko na stronie]]). Połowa z nich ma zdolności nazwane od augmentacji: rany same się im zasklepiają.
 }}
 
 {{opracowanie
-W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] przed filią staje ich dziewięciu, a przydomki mnożą się: Rozgniewany Rozbity Żołnierz, Brudnojęzyczny Rozbity Żołnierz, Naostrzony Rozbity Żołnierz, Umocniony Rozbity Żołnierz, Zmroczony Rozbity Żołnierz i Zacięty Rozbity Żołnierz, a obok nich znani już Zakłopotany i dwaj Podli. Rozgniewany zmiata jak Podły. Brudnojęzyczny i Zmroczony kłują i zadają Serię Pchnięć. Naostrzony i Zacięty tną Zamachem i Rozcięciem. Umocniony zmiata i zasłania się Gardą. Trzej mają Injured Augmentation, a Umocniony, Zmroczony i Zacięty Augmented Body, czyli *ciało augmentowane*, które samo zasklepia rany ([[slowko-na-stronie|Słówko na stronie]]).
+Do Etapu 1-11 zestawienia wymieniają dziewięciu Rozbitych Żołnierzy. Każdy ma własną stronę z listą starć i ciosów:
+
+- [[obdarty-rozbity-zolnierz|Obdarty Rozbity Żołnierz]] i [[zaklopotany-rozbity-zolnierz|Zakłopotany Rozbity Żołnierz]], którzy walczyli jeszcze przy chuliganach;
+- [[podly-rozbity-zolnierz|Podły Rozbity Żołnierz]], pierwszy z ranną augmentacją, i [[rozgniewany-rozbity-zolnierz|Rozgniewany Rozbity Żołnierz]];
+- [[brudnojezyczny-rozbity-zolnierz|Brudnojęzyczny Rozbity Żołnierz]], [[naostrzony-rozbity-zolnierz|Naostrzony Rozbity Żołnierz]], [[umocniony-rozbity-zolnierz|Umocniony Rozbity Żołnierz]], [[zmroczony-rozbity-zolnierz|Zmroczony Rozbity Żołnierz]] i [[zaciety-rozbity-zolnierz|Zacięty Rozbity Żołnierz]], którzy walczą też w filii.
 }}
 
 {{opracowanie
@@ -60,7 +64,7 @@ W filii Grzesznicy spotykają dwóch weteranów z G Corp., które opowieść naz
 }}
 
 {{opracowanie
-Pełne zestawienie przeciwników Filii D-02 pokazuje, gdzie w filii walczą Rozbici Żołnierze ([[etap-filia-d-02|Filia D-02]]). Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, Grzesznicy staczają z nimi trzy walki: ze Zmroczonym, Zaciętym, Umocnionym, Brudnojęzycznym i Naostrzonym Rozbitym Żołnierzem. To tu Grzesznicy spotykają weteranów z G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). Na drugim piętrze, w Poczekalni dla personelu, Umocniony, Zmroczony i Zacięty walczą u boku Byłego Szefa Wydziału G Corp., dyrektora, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dyrektor ma też zdolność Wzmocnione Ciało: gdy jest ciężko ranny, jego rany po trochu same się zasklepiają, tak jak u augmentowanych żołnierzy.
+Pełne zestawienie przeciwników Filii D-02 pokazuje, gdzie w filii walczą Rozbici Żołnierze ([[etap-filia-d-02|Filia D-02]]). Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, Grzesznicy staczają z nimi trzy walki. To tu Grzesznicy spotykają weteranów z G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). Na drugim piętrze, w Poczekalni dla personelu, trzej żołnierze walczą u boku [[byly-szef-wydzialu-g-corp|Byłego Szefa Wydziału G Corp.]], dyrektora, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 {{model pewnosc=95 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"

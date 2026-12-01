@@ -30,7 +30,7 @@ Etap 0-4 domyka spór z [[ishmael|Ishmael]]: przyjmuje ona wyjaśnienia, a [[ver
 ## Przeciwnicy
 
 {{opracowanie
-„Najpierw torujemy drogę” — ucina [[vergilius|Vergilius]] rozmowę o [[tozsamosci|Tożsamościach]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Drogę zastępuje po raz trzeci ta sama piątka chuliganów: jeden Liczący Liczby, dwóch Ostrych i dwóch Wygłodniałych ([[szczury|Szczury]]). Po walce okazuje się, że nie była konieczna: „Mefi by się przebił, gdyby po prostu jechał” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Pierwsza walka, w której Dante może nakładać Grzesznikom Tożsamości, jest więc tak samo ćwiczeniem jak dwie poprzednie.
+„Najpierw torujemy drogę” — ucina [[vergilius|Vergilius]] rozmowę o [[tozsamosci|Tożsamościach]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Drogę zastępuje po raz trzeci ta sama piątka chuliganów: jeden [[chuligan-liczacy-liczby|Liczący Liczby]], dwóch [[ostry-chuligan|Ostrych]] i dwóch [[wyglodnialy-chuligan|Wygłodniałych]] ([[szczury|Szczury]]). Po walce okazuje się, że nie była konieczna: „Mefi by się przebił, gdyby po prostu jechał” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Pierwsza walka, w której Dante może nakładać Grzesznikom Tożsamości, jest więc tak samo ćwiczeniem jak dwie poprzednie.
 }}
 
 ## Pieśń odjazdu

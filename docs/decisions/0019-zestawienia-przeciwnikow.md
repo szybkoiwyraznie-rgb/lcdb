@@ -1,6 +1,6 @@
 # 0019. Zestawienia przeciwników (dodatek do każdej misji): osobne archiwum, z którego na karty trafiają tylko nazwy
 
-Status: przyjęta (2026-11-28); nazwa pliku dostawy z kontekstu nieaktualna — zob. 0020
+Status: przyjęta (2026-11-28); nazwa pliku dostawy z kontekstu nieaktualna — zob. 0020; p. 6 (gdzie piszemy imiona przeciwników) zmieniony przez 0026
 
 ## Kontekst
 

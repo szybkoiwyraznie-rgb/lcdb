@@ -28,10 +28,11 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0016](0016-wskazowki-walki-jako-zrodlo-nazw.md) | Wskazówki towarzyszące walce: osobne archiwum, z którego bierzemy tylko nazwy i obrazy świata | przyjęta (2026-11-27); p. 1 zastąpiony przez [0020](0020-dostawa-mieszana.md) |
 | [0017](0017-akta-grzesznikow-na-kartach-encji.md) | Akta Grzeszników: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-27) |
 | [0018](0018-piosenki-na-kartach-encji.md) | Teksty piosenek: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-28) |
-| [0019](0019-zestawienia-przeciwnikow.md) | Zestawienia przeciwników (dodatek do każdej misji): osobne archiwum, z którego na karty trafiają tylko nazwy | przyjęta (2026-11-28) |
+| [0019](0019-zestawienia-przeciwnikow.md) | Zestawienia przeciwników (dodatek do każdej misji): osobne archiwum, z którego na karty trafiają tylko nazwy | przyjęta (2026-11-28); p. 6 zmieniony przez [0026](0026-przeciwnicy-i-anomalie-na-osobnych-stronach.md) |
 | [0020](0020-dostawa-mieszana.md) | Dostawa mieszana: jeden plik na misję, rozdzielany na archiwa według treści sekcji (`npm run dostawa`) | przyjęta (2026-11-28) |
 | [0021](0021-notatki-dantego-na-kartach-encji.md) | Notatki Dantego: osobne archiwum, w całości zacytowane na kartach haseł | przyjęta (2026-11-28) |
 | [0022](0022-tozsamosci-grzesznikow-na-kartach-encji.md) | Katalog Tożsamości Grzeszników: osobne archiwum, na karcie Grzesznika opis i kwestie dosłownie, a z reszty tylko nazwy | przyjęta (2026-11-28) |
 | [0023](0023-strona-grzesznika-i-osobne-tozsamosci.md) | Strona Grzesznika o stałym szkielecie, Tożsamości na osobnych stronach i dział „Grzesznicy” | przyjęta (2026-11-28) |
 | [0024](0024-strona-postaci-o-stalym-szkielecie.md) | Strona każdej postaci o stałym szkielecie, nie tylko Grzesznika | przyjęta (2026-11-29) |
 | [0025](0025-pelne-zestawienie-zastepuje-czastkowe.md) | Pełne zestawienie przeciwników etapu zastępuje wcześniejsze cząstkowe (na polecenie właściciela) | przyjęta (2026-11-30) |
+| [0026](0026-przeciwnicy-i-anomalie-na-osobnych-stronach.md) | Przeciwnicy i Anomalie na osobnych stronach: dwa nowe typy, dwa działy i brama „każdy przeciwnik ma kartę” | przyjęta (2026-11-30) |

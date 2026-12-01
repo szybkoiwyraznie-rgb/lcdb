@@ -34,5 +34,5 @@ W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb
 ## Przeciwnicy
 
 {{opracowanie
-Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem dziewięciu, i niemal każdy z nowym przydomkiem. Na początku stają Rozgniewany, Zakłopotany, Brudnojęzyczny i Naostrzony. W trakcie walki dochodzą dwaj Podli, Umocniony, Zmroczony i Zacięty. Nowe ciosy to Seria Pchnięć i Garda, czyli zasłona. Trzech nowych ma zdolność nazwaną Augmented Body, czyli *ciało augmentowane*.
+Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem dziewięciu, i niemal każdy z nowym przydomkiem. Na początku stają [[rozgniewany-rozbity-zolnierz|Rozgniewany]], [[zaklopotany-rozbity-zolnierz|Zakłopotany]], [[brudnojezyczny-rozbity-zolnierz|Brudnojęzyczny]] i [[naostrzony-rozbity-zolnierz|Naostrzony]]. W trakcie walki dochodzą dwaj [[podly-rozbity-zolnierz|Podli]], [[umocniony-rozbity-zolnierz|Umocniony]], [[zmroczony-rozbity-zolnierz|Zmroczony]] i [[zaciety-rozbity-zolnierz|Zacięty]]. Nowe ciosy to Seria Pchnięć i Garda, czyli zasłona. Trzech nowych ma zdolność nazwaną Augmented Body, czyli *ciało augmentowane*.
 }}

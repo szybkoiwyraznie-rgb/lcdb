@@ -13,15 +13,25 @@ import {
 import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
 
 /**
- * Fabułocentryczne typy stron świata Limbus Company (ADR 0004): dziesięć pierwotnych
- * i `tozsamosc` — osobna strona każdej Tożsamości Grzesznika (ADR 0023).
+ * Fabułocentryczne typy stron świata Limbus Company (ADR 0004): dziesięć pierwotnych,
+ * `tozsamosc` — osobna strona każdej Tożsamości Grzesznika (ADR 0023) — oraz `przeciwnik`
+ * i `anomalia` — osobna strona każdego przeciwnika z zestawień (ADR 0026).
  * Katalog `content/<dział>` musi zgadzać się z typem (ADR 0003).
  */
 export const TYPY_STRON = [
   'rozdzial', 'epizod', 'scena', 'watek',
   'postac', 'frakcja', 'dzielnica', 'miejsce',
   'kontekst', 'pojecie', 'tozsamosc',
+  'przeciwnik', 'anomalia',
 ];
+
+/** Typy kart przeciwników z zestawień (ADR 0026): ludzie i istoty oraz Anomalie. */
+export const TYPY_PRZECIWNIKOW = ['przeciwnik', 'anomalia'];
+
+/** Czy strona to karta przeciwnika albo Anomalii (ADR 0026). */
+export function czyKartaPrzeciwnika(strona) {
+  return TYPY_PRZECIWNIKOW.includes(strona?.typ);
+}
 
 /** Rodzaj rozdziału w strukturze opowieści Limbus Company. */
 export const RODZAJE_ROZDZIALU = ['prolog', 'canto', 'intervallo', 'opowiadanie', 'inne'];
@@ -112,6 +122,12 @@ export const POLA_DOZWOLONE = {
   tozsamosc: [
     ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'watki', 'konteksty', 'pojecia',
   ],
+  przeciwnik: [
+    ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
+  ],
+  anomalia: [
+    ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
+  ],
 };
 
 /** Pola-relacje: nazwa → typ celu i kształt wartości (ADR 0010). */
@@ -149,6 +165,8 @@ export const SEKCJE_WYMAGANE = {
   kontekst: ['Opis'],
   pojecie: ['Opis'],
   tozsamosc: ['Opis', 'Słowa'],
+  przeciwnik: ['Opis', 'Starcia'],
+  anomalia: ['Opis', 'Starcia'],
 };
 
 /**
@@ -188,8 +206,18 @@ export function podzielNaSekcje(body) {
 export const SEKCJE_POSTACI = ['Portret', 'Podróż', 'Relacje', 'W notatkach Dantego', 'Imię'];
 export const SEKCJE_POSTACI_WYMAGANE = ['Portret', 'Podróż'];
 
-/** Wspólna brama stałego szkieletu karty postaci (ADR 0023, 0024). */
-function sprawdzSzkieletKarty(strona, ctx, { sekcjeSzkieletu, wymagane, dostawaWolna, nazwa, adr }) {
+/**
+ * Szkielet strony przeciwnika i Anomalii (ADR 0026): `Opis` → `Ciosy` → `Starcia` według
+ * rozdziałów → `Nazwa`. Metrykę i listę etapów z zestawień dokłada silnik. Dosłownych
+ * `{{dostawa}}` nie stawiamy wcale: słowa ze scen cytujemy w tekście.
+ */
+export const SEKCJE_PRZECIWNIKA = ['Opis', 'Ciosy', 'Starcia', 'Nazwa'];
+export const SEKCJE_PRZECIWNIKA_WYMAGANE = ['Opis', 'Starcia'];
+
+/** Wspólna brama stałego szkieletu karty postaci i przeciwnika (ADR 0023, 0024, 0026). */
+function sprawdzSzkieletKarty(strona, ctx, {
+  sekcjeSzkieletu, wymagane, dostawaWolna, nazwa, adr, sekcjaRozdzialow = 'Podróż',
+}) {
   const gdzie = strona.slug;
   const problemy = [];
   const sekcje = podzielNaSekcje(strona.body);
@@ -213,17 +241,17 @@ function sprawdzSzkieletKarty(strona, ctx, { sekcjeSzkieletu, wymagane, dostawaW
       problemy.push(`${gdzie}: blok {{dostawa}} w sekcji "## ${tytul}" — na ${nazwa.replace(/^strony/, 'stronie')} ${gdzieWolno}, a słowa ze scen cytujemy w tekście (${adr})`);
     }
   }
-  const podroz = sekcje.find((x) => x.tytul === 'Podróż');
+  const podroz = sekcje.find((x) => x.tytul === sekcjaRozdzialow);
   if (podroz && ctx.bySlug) {
     const rozdzialy = [...ctx.bySlug.values()].filter((s) => s.typ === 'rozdzial').sort((a, b) => (a.numer ?? 0) - (b.numer ?? 0));
     const oznaczenia = rozdzialy.map((r) => r.oznaczenie ?? r.tytul);
     let poprzedni = -1;
     const podsekcje = [...podroz.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]);
-    if (podsekcje.length === 0) problemy.push(`${gdzie}: "## Podróż" wymaga podsekcji "### <oznaczenie rozdziału>" (np. "### Prolog") — ${adr}`);
+    if (podsekcje.length === 0) problemy.push(`${gdzie}: "## ${sekcjaRozdzialow}" wymaga podsekcji "### <oznaczenie rozdziału>" (np. "### Prolog") — ${adr}`);
     for (const nazwaPod of podsekcje) {
       const i = oznaczenia.indexOf(nazwaPod);
-      if (i < 0) problemy.push(`${gdzie}: podsekcja "### ${nazwaPod}" w "## Podróż" nie jest oznaczeniem żadnego rozdziału (${oznaczenia.join(', ')}) — ${adr}`);
-      else if (i <= poprzedni) problemy.push(`${gdzie}: podsekcja "### ${nazwaPod}" w "## Podróż" poza kolejnością rozdziałów (${adr})`);
+      if (i < 0) problemy.push(`${gdzie}: podsekcja "### ${nazwaPod}" w "## ${sekcjaRozdzialow}" nie jest oznaczeniem żadnego rozdziału (${oznaczenia.join(', ')}) — ${adr}`);
+      else if (i <= poprzedni) problemy.push(`${gdzie}: podsekcja "### ${nazwaPod}" w "## ${sekcjaRozdzialow}" poza kolejnością rozdziałów (${adr})`);
       else poprzedni = i;
     }
   }
@@ -251,6 +279,19 @@ export function sprawdzSzkieletPostaci(strona, ctx = {}) {
     dostawaWolna: ['W notatkach Dantego'],
     nazwa: 'strony postaci',
     adr: 'ADR 0024',
+  });
+}
+
+/** Brama szkieletu strony przeciwnika i Anomalii (ADR 0026). */
+export function sprawdzSzkieletPrzeciwnika(strona, ctx = {}) {
+  if (!czyKartaPrzeciwnika(strona)) return [];
+  return sprawdzSzkieletKarty(strona, ctx, {
+    sekcjeSzkieletu: SEKCJE_PRZECIWNIKA,
+    wymagane: SEKCJE_PRZECIWNIKA_WYMAGANE,
+    dostawaWolna: [],
+    nazwa: strona.typ === 'anomalia' ? 'strony Anomalii' : 'strony przeciwnika',
+    adr: 'ADR 0026',
+    sekcjaRozdzialow: 'Starcia',
   });
 }
 
@@ -434,9 +475,10 @@ export function walidujStrone(strona, ctx) {
   }
 
   const sekcje = wytnijSekcje(strona.body ?? '');
-  const wymagane = strona.typ === 'postac' ? [] : (SEKCJE_WYMAGANE[strona.typ] ?? []);
+  const wymagane = strona.typ === 'postac' || czyKartaPrzeciwnika(strona) ? [] : (SEKCJE_WYMAGANE[strona.typ] ?? []);
   p.push(...sprawdzSzkieletGrzesznika(strona, ctx));
   p.push(...sprawdzSzkieletPostaci(strona, ctx));
+  p.push(...sprawdzSzkieletPrzeciwnika(strona, ctx));
   for (const s of wymagane) {
     if (!sekcje.includes(s)) p.push(`${gdzie}: brak obowiązkowej sekcji "## ${s}"`);
   }
@@ -718,6 +760,85 @@ export function nazwyPrzeciwnikow(tekst) {
 export function brakujaceNazwyPrzeciwnikow(tekst, tresciKart = []) {
   const tresci = [...tresciKart].map(normalizujTekst);
   return nazwyPrzeciwnikow(tekst).filter((n) => !tresci.some((t) => t.includes(normalizujTekst(n))));
+}
+
+/**
+ * Starcia z zestawień przeciwników (ADR 0026): dla każdej nazwy przeciwnika lista etapów, w których
+ * walczył, w kolejności opowieści, z epizodem, rozdziałem i nazwami ciosów (bez liczb — ADR 0019).
+ * `zapisy` to mapa `ścieżka → tekst`, `strony` — wszystkie strony kroniki (sceny, epizody, rozdziały).
+ * Etap łączy się z epizodem przez rozegraną scenę o tym numerze (`1-11`, `1-11a`…).
+ * Wynik: `Map<nazwa, [{ etap, epizod, rozdzial, ciosy }]>`.
+ */
+export function starciaZZestawien(zapisy, strony = []) {
+  const sceny = strony.filter((s) => s?.typ === 'scena').sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
+  const epizody = new Map(strony.filter((s) => s?.typ === 'epizod').map((e) => [e.slug, e]));
+  const scenaEtapu = (etap) => {
+    const wzor = new RegExp(`^${String(etap).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
+    return sceny.find((s) => wzor.test(String(s.numer_sceny ?? ''))) ?? null;
+  };
+  const wynik = new Map();
+  for (const [sciezka, tekst] of zapisy ?? []) {
+    if (!czyArchiwumPrzeciwnikow(sciezka)) continue;
+    for (const e of rozbierzPrzeciwnikow(tekst)) {
+      const etap = e.numer ?? etapZNazwyArchiwum(sciezka);
+      if (!etap) continue;
+      const scena = scenaEtapu(etap);
+      for (const p of e.przeciwnicy) {
+        if (!wynik.has(p.nazwa)) wynik.set(p.nazwa, []);
+        const lista = wynik.get(p.nazwa);
+        let st = lista.find((x) => x.etap === etap);
+        if (!st) {
+          st = {
+            etap,
+            epizod: scena?.epizod ?? null,
+            rozdzial: epizody.get(scena?.epizod)?.rozdzial ?? null,
+            kolejnosc: scena?.kolejnosc ?? Number.MAX_SAFE_INTEGER,
+            ciosy: [],
+          };
+          lista.push(st);
+        }
+        for (const u of p.umiejetnosci) if (!st.ciosy.includes(u)) st.ciosy.push(u);
+      }
+    }
+  }
+  for (const lista of wynik.values()) {
+    lista.sort((a, b) => a.kolejnosc - b.kolejnosc);
+    for (const st of lista) delete st.kolejnosc;
+  }
+  return wynik;
+}
+
+/**
+ * Brama kart przeciwników (ADR 0026):
+ * 1. każdy przeciwnik z zestawień ma własną kartę `przeciwnik` albo `anomalia`, której `tytul`
+ *    jest jego nazwą w mianowniku;
+ * 2. dwie karty przeciwników nie noszą tego samego tytułu;
+ * 3. każdy rozdział, w którym przeciwnik walczy według zestawień, ma na jego karcie podsekcję
+ *    `### <oznaczenie rozdziału>` w `## Starcia` — karta nadąża za zestawieniami.
+ */
+export function sprawdzKartyPrzeciwnikow(starcia, strony = []) {
+  const problemy = [];
+  const karty = strony.filter(czyKartaPrzeciwnika);
+  const wgTytulu = new Map();
+  for (const k of karty) {
+    if (wgTytulu.has(k.tytul)) problemy.push(`${k.slug}: tytuł „${k.tytul}” nosi już karta ${wgTytulu.get(k.tytul).slug} — jeden przeciwnik, jedna karta (ADR 0026)`);
+    else wgTytulu.set(k.tytul, k);
+  }
+  const rozdzialy = new Map(strony.filter((s) => s?.typ === 'rozdzial').map((r) => [r.slug, r]));
+  for (const [nazwa, lista] of starcia ?? []) {
+    const karta = wgTytulu.get(nazwa);
+    if (!karta) {
+      problemy.push(`przeciwnik „${nazwa}” z zestawień nie ma własnej karty — utwórz content/przeciwnicy/<slug>.md albo content/anomalie/<slug>.md z tytułem „${nazwa}” (ADR 0026)`);
+      continue;
+    }
+    const starciaSekcja = podzielNaSekcje(karta.body).find((x) => x.tytul === 'Starcia');
+    const podsekcje = starciaSekcja ? [...starciaSekcja.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]) : [];
+    const oznaczenia = [...new Set(lista.map((st) => rozdzialy.get(st.rozdzial)).filter(Boolean).map((r) => r.oznaczenie ?? r.tytul))];
+    for (const ozn of oznaczenia) {
+      if (!podsekcje.includes(ozn)) problemy.push(`${karta.slug}: według zestawień przeciwnik walczy w rozdziale „${ozn}”, a w "## Starcia" brak podsekcji "### ${ozn}" (ADR 0026)`);
+    }
+  }
+  return problemy;
 }
 
 /**
@@ -1041,7 +1162,8 @@ export function odsylaczeStrony(strona) {
 export function policzStatystyki(strony) {
   const s = {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, grzesznik: 0, powiazania: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, przeciwnik: 0, anomalia: 0,
+    grzesznik: 0, powiazania: 0,
   };
   for (const p of strony) {
     if (czyGrzesznik(p)) s.grzesznik += 1;

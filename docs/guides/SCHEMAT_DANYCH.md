@@ -19,12 +19,15 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
    - `content/miejsca/<slug>.md` → `typ: miejsce`
    - `content/konteksty/<slug>.md` → `typ: kontekst`
    - `content/pojecia/<slug>.md` → `typ: pojecie`
+   - `content/tozsamosci/<slug>.md` → `typ: tozsamosc`
+   - `content/przeciwnicy/<slug>.md` → `typ: przeciwnik`
+   - `content/anomalie/<slug>.md` → `typ: anomalia`
 2. **Jedna przestrzeń nazw `slug`:** każdy `slug` jest unikalny w całej kronice, pasuje do wzorca `^[a-z0-9]+(?:-[a-z0-9]+)*$` (małe litery ASCII, cyfry, myślniki) i zgadza się z nazwą pliku `<slug>.md`.
 3. **Ścisły podzbiór YAML we frontmatterze (ADR 0002):** wartości zawierające `:` lub `#` (poza pełnymi adresami `http(s)://…` i skalarami blokowymi `|`) muszą być ujęte w cudzysłów `"…"`. Nieznane pole frontmattera jest błędem buildu.
 
 ---
 
-## 2. Pola wspólne wszystkich jedenastu typów
+## 2. Pola wspólne wszystkich trzynastu typów
 
 | Pole | Wymagane | Kształt | Znaczenie |
 |---|---|---|---|
@@ -115,6 +118,22 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
   - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-tozsamosc.md`.
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
   - Relacje mnogie: `watki`, `konteksty`, `pojecia`.
+
+### 3.12. `przeciwnik` (`content/przeciwnicy/`) i 3.13. `anomalia` (`content/anomalie/`)
+Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludzie i inne istoty (chuligani, żołnierze, dyrektor), `anomalia` to Anomalie i istoty, które zestawienie podpisuje jako walkę z Anomalią. Co to są Anomalie w ogóle, opisuje karta pojęcia `pojecia/anomalie`.
+- **`tytul`** to nazwa przeciwnika w mianowniku, dokładnie jak w zestawieniu. Brama `sprawdzKartyPrzeciwnikow` zatrzymuje build, gdy imię z zestawień nie ma karty o tym tytule albo dwie karty noszą ten sam tytuł.
+- **Szkielet (brama `sprawdzSzkieletPrzeciwnika`).** Tylko te sekcje `##`, tylko w tej kolejności (`SEKCJE_PRZECIWNIKA`):
+  1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
+  2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
+  3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, opisane słowami, bez liczb;
+  4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
+  5. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
+  Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.
+- **Pola własne:**
+  - `streszczenie` *(opcjonalne, tekst)*: jedno–dwa zdania do kafelka na liście;
+  - Relacje pojedyncze: `frakcja` (`frakcja`), tylko gdy przynależność jest pewna;
+  - Relacje mnogie: `frakcje`, `postacie`, `dzielnice`, `miejsca`, `watki`, `konteksty`, `pojecia`.
+- **Pola wyliczane przez build** (nie wpisujemy ich ręcznie): `starcia` (etapy z zestawień: `etap`, `epizod`, `rozdzial`, `ciosy`) i `epizody` (epizody tych etapów; dzięki nim strona epizodu pokazuje swoich przeciwników w kolumnie bocznej).
 
 ### 3.6. `frakcja` (`content/frakcje/`)
 - **Obowiązkowe sekcje `##`:** `Opis`.

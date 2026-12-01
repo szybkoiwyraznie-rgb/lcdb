@@ -18,7 +18,7 @@ import {
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
   zbudujRejestr, walidujStrone, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
-  sprawdzGranicePrzeciwnikow, rodzajArchiwum,
+  sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika,
   sprawdzPorzadekEpizodow, resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
 import { parseWikilinks } from '../src/lcdb/links.js';
@@ -96,6 +96,11 @@ export function zbudujDane({ root = ROOT } = {}) {
   for (const [sciezka, tekst] of zapisy) {
     if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep));
   }
+
+  // Każdy przeciwnik z zestawień ma własną kartę, a karta nadąża za zestawieniami (ADR 0026).
+  const poprawne = suroweStrony.filter((s) => !s.problem);
+  const starcia = starciaZZestawien(zapisy, poprawne);
+  problemy.push(...sprawdzKartyPrzeciwnikow(starcia, poprawne));
 
   for (const sc of sceny) {
     const sciezka = sc.zapis ? `rozgrywka/zapisy/${path.basename(sc.zapis)}` : null;
@@ -175,6 +180,11 @@ export function zbudujDane({ root = ROOT } = {}) {
     delete meta.surowy;
     delete meta.problem;
     meta.hipotezy = hipotezy;
+    if (czyKartaPrzeciwnika(s)) {
+      // Etapy z zestawień: lista na stronie i relacja do epizodów w obie strony (ADR 0010, 0026).
+      meta.starcia = starcia.get(s.tytul) ?? [];
+      meta.epizody = [...new Set(meta.starcia.map((st) => st.epizod).filter(Boolean))];
+    }
     meta.czas = czasyGit.get(s.plik) ?? null;
     stronyIndeks[s.slug] = meta;
   }

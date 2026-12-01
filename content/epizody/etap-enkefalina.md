@@ -30,5 +30,5 @@ Etap 1-4 odpowiada na pytanie, które [[dante|Dante]] zadaje sobie od lasu: czym
 ## Przeciwnicy
 
 {{opracowanie
-„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Zestawienie przeciwników tego etapu wymienia dwie grupy chuliganów, tym razem bez Ostrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj Liczący Liczby i jeden Wygłodniały, potem dwaj Wygłodniali i jeden Liczący Liczby. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
+„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Zestawienie przeciwników tego etapu wymienia dwie grupy chuliganów, tym razem bez Ostrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj [[chuligan-liczacy-liczby|Liczący Liczby]] i jeden [[wyglodnialy-chuligan|Wygłodniały]], potem dwaj Wygłodniali i jeden Liczący Liczby. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
 }}

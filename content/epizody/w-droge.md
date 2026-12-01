@@ -30,7 +30,7 @@ Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantem
 ## Przeciwnicy
 
 {{opracowanie
-Autobus jedzie dalej tą samą drogą, którą uciekli chuligani. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma chuliganami tych samych trzech rodzajów co w Prezentacji ([[szczury|Szczury]]). Różni się tylko jeden z dwóch Wygłodniałych: zamiast słabiutkich uderzeń bije zwykłym obuchem ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Autobus jedzie dalej tą samą drogą, którą uciekli chuligani. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma chuliganami tych samych trzech rodzajów co w Prezentacji ([[szczury|Szczury]]). Różni się tylko jeden z dwóch [[wyglodnialy-chuligan|Wygłodniałych]]: zamiast słabiutkich uderzeń bije zwykłym obuchem ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 {{model pewnosc=55 pytanie="Czy w etapie „W drogę” Grzesznicy znów walczą z tymi, którzy uciekli?"
