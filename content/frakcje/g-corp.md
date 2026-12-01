@@ -11,6 +11,13 @@ watki: [skarb-u-kresu-piekla]
 tagi: [miasto, wojna]
 utworzono: 2026-11-29
 interpretacje:
+  - data: "2026-12-01 12:00"
+    fragment: Weterani z robaczymi głowami
+    zmiana: "W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia w filii weteranów (Zahartowanego, Posępnego i Zgorzkniałego) u boku Dyrektora z dawnego G Corp."
+    pewnosc_poprzedniego: 95
+    pewnosc: 95
+    poprzednio: |
+      W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia walki z Rozbitymi Żołnierzami w filii i Byłego Szefa Wydziału G Corp. razem z nimi.
   - data: "2026-11-30 23:30"
     fragment: Weterani z robaczymi głowami
     zmiana: W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia walki z Rozbitymi Żołnierzami w filii i Byłego Szefa Wydziału G Corp. razem z nimi.
@@ -98,7 +105,7 @@ Po walce [[outis|Outis]] mówi, że weterani „Całe życie byli żołnierzami�
 ## Dyrektor
 
 {{opracowanie
-Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Pełne zestawienie przeciwników etapu nazywa go Byłym Szefem Wydziału G Corp. i stawia obok niego trzech Rozbitych Żołnierzy ([[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Pełne zestawienie przeciwników etapu nazywa go Dyrektorem z dawnego G Corp. i stawia obok niego trzech weteranów: Zahartowanego, Posępnego i Zgorzkniałego ([[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]; [[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 {{opracowanie

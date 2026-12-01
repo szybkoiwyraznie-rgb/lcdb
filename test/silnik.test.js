@@ -396,18 +396,24 @@ test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa 
 
 test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)', () => {
   const z = (n) => fs.readFileSync(new URL(`../rozgrywka/zapisy/${n}`, import.meta.url), 'utf8');
+  // Archiwum przeciwników 1-9 (LC_1_9) zastąpione zostało zestawieniem LC_1_11e (ADR 0025);
+  // sekcję przeciwników tego etapu dokładamy tu jako treść zastępczą.
+  const przeciwnicy19 = [
+    '--- DEPLOYMENT ---', '', '### Etap 1-9 · Przewodnicy', '',
+    '- **Fala 1:** Zdziwiony weteran ×2 (poz. 4)', '',
+    '#### Zdziwiony weteran', '', '##### Umiejętność: Pchnięcie (×3)',
+  ].join('\n');
   const archiwa = [
     '2026-11-29-034-canto-i-nieprzynalezny-etap-1-9.md',
-    '2026-11-29-035-canto-i-nieprzynalezny-etap-1-9-przeciwnicy.md',
     '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md',
   ];
-  const sekcje = rozdzielDostawe(archiwa.map(z).join('\n\n---\n\n'));
+  const sekcje = rozdzielDostawe([z(archiwa[0]), przeciwnicy19, z(archiwa[1])].join('\n\n---\n\n'));
   assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'wskazowki']);
   assert.deepEqual(sekcje[2].etapy, ['1-9']);
   assert.equal(sekcje[2].etapyOdziedziczone, true);
   assert.equal(sekcje[0].etapyOdziedziczone, undefined);
   const nazwa = proponowanaNazwaArchiwum(sekcje[2], { data: '2026-11-29', numer: 36, rozdzial: 'canto-i-nieprzynalezny' });
-  assert.equal(nazwa, archiwa[2]);
+  assert.equal(nazwa, '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md');
 });
 
 test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami i etap domyślny (LC_1_11b, ADR 0020)', async () => {

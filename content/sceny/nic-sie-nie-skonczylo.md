@@ -91,7 +91,7 @@ Prychnięcie Ryōshū, dym z papierosa Gregora i wszechogarniająca cisza. Tylko
 }}
 
 {{opracowanie
-Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp., z tym samym dopiskiem Upadłe G Corp. co weteranów z wyższego piętra. W pełnym zestawieniu przeciwników etapu odpowiada mu Były Szef Wydziału G Corp. Walczy w Poczekalni dla personelu, na drugim piętrze, razem z trzema Rozbitymi Żołnierzami: Umocnionym, Zmroczonym i Zaciętym ([[etap-filia-d-02|Filia D-02]]; [[rozbici-zolnierze|Rozbici Żołnierze]]). Jego ciosy to Rozdźwięk, Rozkaz Obrony, Rozkaz Natarcia i Wytrzymałość. Dyrektor wydaje rozkazy swoim żołnierzom także w walce.
+Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp., z tym samym dopiskiem Upadłe G Corp. co weteranów z wyższego piętra. W pełnym zestawieniu przeciwników etapu odpowiada mu Dyrektor z dawnego G Corp. Walczy w Poczekalni dla personelu, na drugim piętrze, razem z trzema weteranami: Zahartowanym, Posępnym i Zgorzkniałym ([[etap-filia-d-02|Filia D-02]]; [[rozbici-zolnierze|Rozbici Żołnierze]]). Jego ciosy to Zawodzenie, Rozkaz obrony, Rozkaz natarcia i Twardość. Dyrektor wydaje rozkazy swoim żołnierzom także w walce.
 }}
 
 {{opracowanie

@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Na końcu drugiego piętra [[etap-filia-d-02|Filii D-02]], w Bloku Anomalii krytycznych, pełne zestawienie przeciwników etapu stawia Kalendarz Zagłady. To największy przeciwnik piętra. Zestawienie mówi o nim tylko, że to główne ciało, i stawia przy nim [[lalka-z-gliny-zaglady|Lalki z Gliny Zagłady]] i [[plonaca-lalka-z-gliny-zaglady|Płonące Lalki z Gliny Zagłady]]. W scenach nikt go nie nazywa. Na następnym piętrze [[dante|Dante]] mówi jednak: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać” ([[moje-wspomnienia|Moje wspomnienia]]).
+Na końcu drugiego piętra [[etap-filia-d-02|Filii D-02]], w Bloku Anomalii krytycznych, pełne zestawienie przeciwników etapu stawia Kalendarz Zagłady. To największy przeciwnik piętra. Zestawienie mówi o nim tylko, że to główne ciało, i stawia przy nim [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]] i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W scenach nikt go nie nazywa. Na następnym piętrze [[dante|Dante]] mówi jednak: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
 {{opracowanie
@@ -24,7 +24,7 @@ Zestawienie opisuje trzy chwile walki, w których Anomalię trzeba uspokoić. Na
 ## Ciosy
 
 {{opracowanie
-Zestawienie nie podaje jego ciosów. Ma za to zdolność o nazwie Niech Popłynie Festiwal Krwi: walka wchodzi w kolejną fazę, gdy padną wszystkie gliniane lalki, które walczą u jego boku. Krew wraca w tej nazwie tak samo jak w zapowiedzi: „Świeża porcja krwi być może zdoła ją uciszyć”.
+Zestawienie nie podaje jego czynnych ciosów — stoją przy nim tylko „Brak danych o umiejętnościach”. Ma za to zdolność, która działa bez jego woli, o nazwie Początek Święta Krwi: bitwa przechodzi do następnej fazy po pokonaniu wszystkich Glinianych Lalek Zagłady, które walczą u jego boku. Krew wraca w tej nazwie tak samo jak w zapowiedzi: „Świeża porcja krwi być może zdoła ją uciszyć”.
 }}
 
 ## Starcia
@@ -32,7 +32,7 @@ Zestawienie nie podaje jego ciosów. Ma za to zdolność o nazwie Niech Popłyni
 ### Canto I
 
 {{opracowanie
-Grzesznicy walczą z nim raz, na drugim piętrze Filii D-02. Obok niego walczą dwie Lalki z Gliny Zagłady, a jako wsparcie przychodzą kolejne Lalki i Płonące Lalki. Opowieść nie pokazała tej walki. Kilka sektorów wcześniej, w Aneksie kuchennym, gliniane laleczki domagały się ofiary z umierającego człowieka ([[lalka-z-gliny-zaglady|Lalka z Gliny Zagłady]]).
+Grzesznicy walczą z nim raz, na drugim piętrze Filii D-02. Obok niego walczą Gliniane Lalki Zagłady, a jako wsparcie przychodzą kolejne Gliniane Lalki i Płonące Gliniane Lalki. Opowieść nie pokazała tej walki. Kilka sektorów wcześniej, w Aneksie kuchennym, gliniane laleczki domagały się ofiary z umierającego człowieka ([[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]]).
 }}
 
 ## Nazwa
@@ -42,5 +42,5 @@ Przy postaci z głową posągu [[yuri|Yuri]] mówi, że protokół niektórych A
 }}
 
 {{model
-Zagłada w nazwie to ta sama zagłada co u Lalek z Gliny Zagłady. Kalendarz zagłady to rachuba dni, które zostały do końca. Opowieść nie wyjaśniła tej nazwy.
+Zagłada w nazwie to ta sama zagłada co u Glinianych Lalek Zagłady. Kalendarz zagłady to rachuba dni, które zostały do końca. Opowieść nie wyjaśniła tej nazwy.
 }}

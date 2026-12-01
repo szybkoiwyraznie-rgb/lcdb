@@ -35,9 +35,14 @@ W objaśnieniach towarzyszących temu starciu pierwszy raz pojawia się nazwa [[
 ## Przeciwnicy
 
 {{opracowanie
-Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych chuliganów ([[szczury|Szczury]]). Jest wśród nich dwóch [[chuligan-liczacy-liczby|Chuliganów Liczących Liczby]], jeden [[ostry-chuligan|Ostry Chuligan]], jeden [[chuligan-z-wielkim-lbem|Chuligan z Wielkim Łbem]] i jeden [[wyglodnialy-chuligan|Wygłodniały Chuligan]]. Trzej pierwsi biją tak jak wcześniej: Nieudolną Rąbanką, Skolconym Pchnięciem i Słabiutkim Uderzeniem. Zmienił się tylko Chuligan z Wielkim Łbem. Od etapu [[etap-yuri|Yuri]] miał trzy ciosy, Obuch, Ciężki Cios i Blok, a tu ma jeden, nowy: Ciężkie Uderzenie, cios obuchem zadany z całej siły. Tym razem się nie zasłania.
+Zestawienie przeciwników wymienia jedną grupę, złożoną z samych znajomych zbirów, wszystkich w wariancie drugim ([[szczury|Szczury]]): [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Ciosy mają te same co wcześniej: Nieporadne cięcie, Niezgrabne dźgnięcie, Słaby cios i Ciężkie uderzenie z Okładaniem. Zmieniły się tylko liczby i pozycje.
 }}
 
+{{opracowanie
+{{model pewnosc=45 pytanie="Dlaczego w zestawieniu nie ma weteranów z owadzimi głowami?"
+W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły weteran i Zdziwiony weteran. Zestawienie przeciwników nie wymienia jednak ani jednego weterana, tylko zbirów z Zaułków, których Grzesznicy znają od początku Canto I. Możliwe, że weterani wysłali do walki zbirów z Zaułków, a sami się przyglądali. Możliwe też, że zestawienie nazywa ich po prostu tak jak innych napastników. Opowieść tego nie rozstrzyga.
+}}
+}}
 {{model pewnosc=45 pytanie="Dlaczego w zestawieniu nie ma weteranów z owadzimi głowami?"
 W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły weteran i Zdziwiony weteran. Zestawienie przeciwników nie wymienia jednak ani jednego weterana, tylko chuliganów, których Grzesznicy znają od początku podróży. Możliwe, że weterani wysłali do walki zbirów z Zaułków, a sami się przyglądali. Możliwe też, że zestawienie nazywa ich po prostu tak jak innych napastników. Opowieść tego nie rozstrzyga.
 }}

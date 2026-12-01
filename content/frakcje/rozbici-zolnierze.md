@@ -8,6 +8,14 @@ postacie: [gregor, faust]
 epizody: [etap-mapa, etap-trojka, etap-przewodnicy, etap-fikserzy-8-stopnia, etap-filia-d-02]
 tagi: [wojna, zaulki]
 interpretacje:
+  - data: "2026-12-01 12:00"
+    fragment: Przed filią L Corp.
+    zmiana: "Zestawienie Canto I (LC_1_11e) opisuje rozbity oddział samymi imionami weteranów: Obdarty, Zdziwiony i Podły walczą od etapu [[etap-mapa|Mapa]], sześcioro (Wściekły, Pyskaty, Ostry, Zahartowany, Posępny, Zgorzkniały) w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i na wejściu do filii, a Wspominani (zrozpaczony, zbłąkany, skorodowany) na Linii obrony 23-7. Zestawienie nie używa już nazwisk „Rozbity Żołnierz”."
+    pewnosc_poprzedniego: 90
+    pewnosc: 95
+    poprzednio: |
+      Pełne zestawienie przeciwników Etapu 1-11 wymienia walki z Rozbitymi Żołnierzami w Holu Zespołu Kontroli, tam, gdzie Grzesznicy walczą z weteranami G Corp., a Były Szef Wydziału G Corp. walczy razem z trzema Rozbitymi Żołnierzami.
+
   - data: "2026-11-30 23:30"
     fragment: Przed filią L Corp.
     zmiana: Pełne zestawienie przeciwników Etapu 1-11 wymienia walki z Rozbitymi Żołnierzami w Holu Zespołu Kontroli, tam, gdzie Grzesznicy walczą z weteranami G Corp., a Były Szef Wydziału G Corp. walczy razem z trzema Rozbitymi Żołnierzami.
@@ -42,35 +50,40 @@ utworzono: 2026-11-29
 ## Opis
 
 {{opracowanie
-Żołnierze z rozbitych oddziałów, których Grzesznicy spotykają w [[dystrykt-4|Dystrykcie 4]]. Znani są tylko z zestawień przeciwników. Nikt w scenach nie nazywa ich po imieniu ani nie mówi, czyj oddział rozbito. Pierwszy z nich, [[obdarty-rozbity-zolnierz|Obdarty Rozbity Żołnierz]], walczy w etapie [[etap-mapa|Mapa]] razem z chuliganami z [[zaulki|Zaułków]]. W etapie [[etap-trojka|Trójka]] dochodzi drugi, [[zaklopotany-rozbity-zolnierz|Zakłopotany Rozbity Żołnierz]] ([[szczury|Szczury]]). Po słowach [[gregor|Gregora]] o wojnach [[gniazda|Gniazd]], na które posyłano „każdego, kto tylko umiał utrzymać nóż”, ich przydomek brzmi mniej zagadkowo ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+Weterani, których Grzesznicy spotykają od [[etap-mapa|Mapy]] po sam koniec [[etap-filia-d-02|Filii D-02]]. Opowieść nazywa ich „żołnierzami z rozbitych oddziałów” i „żołnierzami z robaczymi głowami”, a sami mówią o sobie jak o armii, która „ledwie przegrała wojnę” ([[cudze-wspomnienia|Cudze wspomnienia]]; [[porzucone-robactwo|Porzucone robactwo]]). Z zestawień znamy ich imiona i ciosy — każdy ma własną stronę.
+}}
+
+{{opracowanie
+Karty członków:
+
+- [[obdarty-weteran|Obdarty weteran]], [[zdziwiony-weteran|Zdziwiony weteran]] i [[podly-weteran|Podły weteran]] — pierwsi, od etapu [[etap-mapa|Mapa]];
+- [[wsciekly-weteran|Wściekły]], [[pyskaty-weteran|Pyskaty]], [[ostry-weteran|Ostry]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały weterani]] — etap [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i wejście do filii;
+- [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony]], [[wspominany-zblakany-weteran|Wspominany zbłąkany]] i [[wspominany-skorodowany-weteran|Wspominany skorodowany weterani]] — Linia obrony 23-7, trzecie piętro filii;
+- [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] i [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]] — dwaj dowódcy, każdy na swoim piętrze.
 }}
 
 ## Przed filią L Corp.
 
 {{opracowanie
-Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą już wyłącznie z Rozbitymi Żołnierzami, bez ani jednego chuligana ([[etap-przewodnicy|Przewodnicy]]). Z każdym etapem jest ich więcej i mają coraz więcej przydomków. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich dziewięciu ([[slowko-na-stronie|Słówko na stronie]]). Połowa z nich ma zdolności nazwane od augmentacji: rany same się im zasklepiają.
+Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej fali stają Zdziwiony i Obdarty weteranowie, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Chuliganów z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
+
+W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w pierwszej fali Wściekły, Zdziwiony, Pyskaty i Ostry, a jako wsparcie Podły, Zahartowany, Posępny i Zgorzkniały. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona. Opowieść stawia wtedy przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
-{{opracowanie
-Do Etapu 1-11 zestawienia wymieniają dziewięciu Rozbitych Żołnierzy. Każdy ma własną stronę z listą starć i ciosów:
-
-- [[obdarty-rozbity-zolnierz|Obdarty Rozbity Żołnierz]] i [[zaklopotany-rozbity-zolnierz|Zakłopotany Rozbity Żołnierz]], którzy walczyli jeszcze przy chuliganach;
-- [[podly-rozbity-zolnierz|Podły Rozbity Żołnierz]], pierwszy z ranną augmentacją, i [[rozgniewany-rozbity-zolnierz|Rozgniewany Rozbity Żołnierz]];
-- [[brudnojezyczny-rozbity-zolnierz|Brudnojęzyczny Rozbity Żołnierz]], [[naostrzony-rozbity-zolnierz|Naostrzony Rozbity Żołnierz]], [[umocniony-rozbity-zolnierz|Umocniony Rozbity Żołnierz]], [[zmroczony-rozbity-zolnierz|Zmroczony Rozbity Żołnierz]] i [[zaciety-rozbity-zolnierz|Zacięty Rozbity Żołnierz]], którzy walczą też w filii.
-}}
+## W filii L Corp.
 
 {{opracowanie
-W filii Grzesznicy spotykają dwóch weteranów z G Corp., które opowieść nazywa Upadłym G Corp. Dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Ludzie „przy wejściu” to ci, z którymi Grzesznicy walczyli przed filią.
-}}
+Na wejściu do filii, w Holu Zespołu Kontroli i Strefie izolatek, zestawienie stawia Posępnego i Zgorzkniałego, potem Zahartowanego, Pyskatego i Ostrego. To tam [[porzucone-robactwo|Porzucone robactwo]] pokazuje rozmowę przed walką: Podły weteran i Pyskaty weteran z Upadłego G Corp. proponują podział Enkefaliny, a potem nazywają Gregora zdrajcą.
 
-{{opracowanie
-Pełne zestawienie przeciwników Filii D-02 pokazuje, gdzie w filii walczą Rozbici Żołnierze ([[etap-filia-d-02|Filia D-02]]). Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, Grzesznicy staczają z nimi trzy walki. To tu Grzesznicy spotykają weteranów z G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). Na drugim piętrze, w Poczekalni dla personelu, trzej żołnierze walczą u boku [[byly-szef-wydzialu-g-corp|Byłego Szefa Wydziału G Corp.]], dyrektora, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+W Poczekalni dla personelu, na drugim piętrze, z Dyrektem z dawnego G Corp. walczą Zahartowany, Posępny i Zgorzkniały. Dyrektor ma Gregorowi za złe dwie rzeczy: „Mało ci było, że sam uciekłeś, to teraz jeszcze zabiłeś dawnych towarzyszy broni, moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+
+Na Linii obrony 23-7, na trzecim piętrze, przychodzą Wspominani: zrozpaczony, zbłąkany i skorodowany, z Wspominanym gnijącym dyrektorem z dawnego G Corp. i Zgorzkniałymi weteranami. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{model pewnosc=95 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
-W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z żołnierzami z rozbitych oddziałów, a połowa z nich miała zdolności nazwane od augmentacji ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii Podły weteran i Pyskaty weteran z Upadłego G Corp. dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Pełne zestawienie przeciwników etapu wymienia w tym miejscu filii trzy walki z samymi Rozbitymi Żołnierzami. Piętro niżej Były Szef Wydziału G Corp. walczy z trzema Rozbitymi Żołnierzami u boku, a o zabitych weteranach mówi „moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Rozbici Żołnierze to ludzie dawnego G Corp. Opowieść nie mówi tylko jednym zdaniem, że każdy Rozbity Żołnierz to weteran G Corp.
+W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z weteranami z rozbitych oddziałów, a część z nich miała ciosy nazwane od wzmocnionego ciała ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii Podły weteran i Pyskaty weteran z Upadłego G Corp. dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Pełne zestawienie przeciwników etapu wymienia w tym miejscu filii trzy walki z samymi weteranami. Na drugim piętrze Dyrektor z dawnego G Corp. walczy z trzema weteranami u boku, a o zabitych mówi „moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Rozbici Żołnierze to ludzie dawnego G Corp. Opowieść nie mówi tylko jednym zdaniem, że każdy weteran to żołnierz G Corp.
 }}
 
 {{model pewnosc=80 pytanie="Czy Rozbici Żołnierze pilnują filii L Corp.?"
-Yuri zauważyła w Etapie 1-8, że weterani „chyba próbowali nie dopuścić nas do filii Lobotomy”. Przed filią Rozbici Żołnierze czekali przy samym wejściu i przychodzili coraz liczniej. W środku weterani dziwią się, że „Ci przy wejściu ich nie załatwili”, bo „Mówili, że w okolicy jesteśmy tylko my”. Przy wejściu stała więc straż, która miała nie wpuszczać obcych. Weterani są w filii dla [[enkefalina|Enkefaliny]], którą „Piętro niżej” można zebrać „bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Nie pilnują filii dla kogoś innego. Pilnują łupu dla siebie.
+Yuri zauważyła w Etapie 1-8, że weterani „chyba próbowali nie dopuścić nas do filii Lobotomy”. Przed filią weterani czekali przy samym wejściu i przychodzili coraz liczniej. W środku weterani dziwią się, że „Ci przy wejściu ich nie załatwili”, bo „Mówili, że w okolicy jesteśmy tylko my”. Przy wejściu stała więc straż, która miała nie wpuszczać obcych. Weterani są w filii dla [[enkefalina|Enkefaliny]], którą „Piętro niżej” można zebrać „bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Nie pilnują filii dla kogoś innego. Pilnują łupu dla siebie.
 }}

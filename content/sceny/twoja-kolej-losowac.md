@@ -99,8 +99,8 @@ Wszyscy poszli dalej, tylko Yuri stała w miejscu i patrzyła z góry na postać
 Posągowa głowa mówi z trudem: „Cześć…? Wy też… przyszliście… losować…?” i „Zbierzcie… wszystkie identyfikatory… dajcie mi… to wybierzemy zwycięzcę”. W dłoni trzyma smycz z identyfikatorem. „Widniało na nim imię: Alex”. Yuri mówi tylko: „…Alex”. To imię padło przed chwilą w jej wspomnieniu. Alex wołała ją, gdy drzwi filii się zamykały ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[alex|Alex]]).
 }}
 
-{{model pewnosc=45 pytanie="Czy istoty, o których mówi Posągowa głowa, to Lalki z Gliny Zagłady?"
-Outis mówi: „Tam jest jeszcze jeden taki jak wcześniej”. Posągowa głowa ostrzega: „One zaraz was znajdą…”, a Ishmael mówi o kimś, kto włożył na głowę „taki sam posąg jak one”. Grzesznicy widzieli więc już istoty z głową posągu. Pełne zestawienie przeciwników etapu wymienia na drugim piętrze, w Korytarzach izolatek 4 i 5, Lalki z Gliny Zagłady. Każda ma głowę jako osobną część ([[etap-filia-d-02|Filia D-02]]). Glina i posąg pasują do siebie. Opowieść nie mówi jednak, jak wyglądają Lalki ani czy to o nie chodzi.
+{{model pewnosc=45 pytanie="Czy istoty, o których mówi Posągowa głowa, to Gliniane Lalki Zagłady?"
+Outis mówi: „Tam jest jeszcze jeden taki jak wcześniej”. Posągowa głowa ostrzega: „One zaraz was znajdą…”, a Ishmael mówi o kimś, kto włożył na głowę „taki sam posąg jak one”. Grzesznicy widzieli więc już istoty z głową posągu. Pełne zestawienie przeciwników etapu wymienia na drugim piętrze, w Korytarzach izolatek 4 i 5, Gliniane Lalki Zagłady. Każda ma głowę jako osobną część ([[etap-filia-d-02|Filia D-02]]). Glina i posąg pasują do siebie. Opowieść nie mówi jednak, jak wyglądają laleczki ani czy to o nie chodzi.
 }}
 
 {{opracowanie

@@ -24,7 +24,7 @@ Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że
 ## Ciosy
 
 {{opracowanie
-Jej ciosy noszą nazwy Nieufność, Blady Pęd, Korzeniowy Kolec, Wspólny Ból i Owoc Marności.
+Jej ciosy noszą nazwy Nieufność, Wyblakła łodyga, Korzeniowy kolec, Ból wszystkich i Owoc marności.
 }}
 
 {{opracowanie

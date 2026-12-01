@@ -34,5 +34,9 @@ W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb
 ## Przeciwnicy
 
 {{opracowanie
-Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem dziewięciu, i niemal każdy z nowym przydomkiem. Na początku stają [[rozgniewany-rozbity-zolnierz|Rozgniewany]], [[zaklopotany-rozbity-zolnierz|Zakłopotany]], [[brudnojezyczny-rozbity-zolnierz|Brudnojęzyczny]] i [[naostrzony-rozbity-zolnierz|Naostrzony]]. W trakcie walki dochodzą dwaj [[podly-rozbity-zolnierz|Podli]], [[umocniony-rozbity-zolnierz|Umocniony]], [[zmroczony-rozbity-zolnierz|Zmroczony]] i [[zaciety-rozbity-zolnierz|Zacięty]]. Nowe ciosy to Seria Pchnięć i Garda, czyli zasłona. Trzech nowych ma zdolność nazwaną Augmented Body, czyli *ciało augmentowane*.
+Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem najwięcej z całego Canto I, i niemal każdy z nowym przydomkiem. Na początku stają [[wsciekly-weteran|Wściekły]], [[zdziwiony-weteran|Zdziwiony]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry weterani]]. W trakcie walki dochodzą jako wsparcie dwaj [[podly-weteran|Podli]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]]. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona, czyli zasłona.
+}}
+
+{{opracowanie
+Opowieść stawia w tym etapie przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie etapu pokazuje zaś samych weteranów bez chuliganów i bez zbirów.
 }}

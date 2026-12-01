@@ -30,5 +30,5 @@ Etap 1-3 pokazuje, po co był rozkaz „tylko tyle, żeby nie pomarli”. Pokona
 ## Przeciwnicy
 
 {{opracowanie
-Zanim Mefi skończy jeść, „znów nadciąga zgraja niegodziwców”, jak woła [[don-quixote|Don Quixote]] ([[to-byl-moj-wybor|To był mój wybór]]). Zestawienie przeciwników tego etapu wymienia jedną grupę trzech chuliganów, po jednym z każdego rodzaju znanego z poprzednich starć: [[chuligan-liczacy-liczby|Liczący Liczby]], [[ostry-chuligan|Ostry]] i [[wyglodnialy-chuligan|Wygłodniały]] ([[szczury|Szczury]]). Ta grupa jest mniejsza niż obie grupy z etapu [[pora-tanca|Pora tańca]]. Po tym, co się stało z poprzednią bandą, nadchodzący zbiry mogą też trafić przed paszczę autobusu, ale opowieść tego nie pokazuje.
+Zanim Mefi skończy jeść, „znów nadciąga zgraja niegodziwców”, jak woła [[don-quixote|Don Quixote]] ([[to-byl-moj-wybor|To był mój wybór]]). Zestawienie przeciwników tego etapu wymienia jedną grupę trzech zbirów, po jednym z każdego rodzaju znanego z poprzednich starć: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]] — wszyscy w wariancie drugim ([[szczury|Szczury]]). Ta grupa jest mniejsza niż obie grupy z etapu [[pora-tanca|Pora tańca]]. Po tym, co się stało z poprzednią bandą, nadchodzący zbiry mogą też trafić przed paszczę autobusu, ale opowieść tego nie pokazuje.
 }}

@@ -114,7 +114,7 @@ To pierwsze słowa, w których Gregor mówi wprost, czego nie chciał. Wcześnie
 {{opracowanie
 ### Odwrotu nie darują
 
-Rodion jęczy: „znowu mamy walczyć? Zaczyna mnie mdlić…”. [[outis|Outis]] odpowiada jak oficer: „Chcesz odpowiadać za niewykonanie rozkazu?”. Gdy jednak [[dante|Dante]] pyta: „…A może lepiej uciekać?”, Outis od razu go chwali: „Znakomity plan, Kierowniku. Wie pan, kiedy uderzyć, a kiedy się wycofać”. Tak samo usprawiedliwiała go przed chwilą, gdy nie znał Wojny Dymnej. [[faust|Faust]] ucina: „…Odwrotu nam nie darują”. Opowieść kończy się przed walką. Pełne zestawienie przeciwników wymienia na trzecim piętrze, na Linii obrony 23-7, Rozpaczających Żołnierzy Ze Wspomnień i Zaciętych Rozbitych Żołnierzy ([[rozpaczajacy-zolnierz-ze-wspomnien|Rozpaczający Żołnierz Ze Wspomnień]]).
+Rodion jęczy: „znowu mamy walczyć? Zaczyna mnie mdlić…”. [[outis|Outis]] odpowiada jak oficer: „Chcesz odpowiadać za niewykonanie rozkazu?”. Gdy jednak [[dante|Dante]] pyta: „…A może lepiej uciekać?”, Outis od razu go chwali: „Znakomity plan, Kierowniku. Wie pan, kiedy uderzyć, a kiedy się wycofać”. Tak samo usprawiedliwiała go przed chwilą, gdy nie znał Wojny Dymnej. [[faust|Faust]] ucina: „…Odwrotu nam nie darują”. Opowieść kończy się przed walką. Pełne zestawienie przeciwników wymienia na trzecim piętrze, na Linii obrony 23-7, Wspominanych weteranów: zrozpaczonego, zbłąkanego i skorodowanego, a z nimi Wspominanego gnijącego dyrektora z dawnego G Corp. i Zgorzkniałych weteranów ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]]).
 }}
 
 {{opracowanie
