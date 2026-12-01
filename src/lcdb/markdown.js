@@ -90,9 +90,6 @@ export function badgePewnosci(wartosc) {
   return `<span class="pewnosc pewnosc-${prog.id}" data-pewnosc="${n}" title="Szacowana pewność: ${n}% (${prog.etykieta})">pewność ${n}%</span>`;
 }
 
-/** Otwarcie bloku poziomu: `{{pochodzenie` lub `{{pochodzenie pewnosc=… pytanie="…"`. */
-export const BLOK_OTWARCIA_RE = /^\{\{([A-Za-z/]+)((?:\s+[A-Za-z][\w-]*=(?:"[^"]*"|[^\s}]+))*)\s*\}{0,2}\s*$/;
-
 /** Czyści ewentualne domknięcie `}}` na końcu linii otwarcia typu `{{dostawa}}`? Uwaga: blok otwiera się linią bez treści i zamyka osobną linią `}}`. */
 export function nazwaBlokuOtwarcia(linia) {
   const t = String(linia ?? '').trim();

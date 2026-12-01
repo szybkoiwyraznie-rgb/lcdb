@@ -156,10 +156,6 @@ export function progiHipotez() {
   return progi;
 }
 
-export function czasStrony(slug) {
-  return dajStrone(slug)?.czas ?? null;
-}
-
 export function coNowegoCzas() {
   return dajDane().coNowegoCzas ?? null;
 }

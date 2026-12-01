@@ -10,9 +10,6 @@
 import { nazwaBlokuOtwarcia } from './markdown.js';
 import { slugify } from './links.js';
 
-/** Tytuły głównych sekcji sceny w domyślnej kolejności czytania. */
-export const SEKCJE_SCENY = ['Treść sceny', 'Analiza', 'Nawiązania literackie i kulturowe', 'Wątki w scenie'];
-
 /**
  * Dzieli ciało strony na boksy `##`, a w każdym boksie zbiera listę warstw `bloki: [{ otwarcie, tresc }]`.
  * Nagłówki wewnątrz `:::zapis` są dosłownym cytatem i nie zaczynają nowego boksu.
