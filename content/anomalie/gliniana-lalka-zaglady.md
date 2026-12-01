@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Gliniana Lalka Zagłady to podstawowa anomalia drugiego piętra w etapie [[etap-filia-d-02|Filia D-02]]. W zestawieniu pojawia się na piętrze 2 najpierw osobno, w Korytarzach izolatek 4 i 5, potem jako otoczenie Kalendarza Zagłady w Bloku Anomalii krytycznych — nigdy sama. Wcześniej, na piętrze 1, zestawienie jej nie wymienia.
+Gliniana Lalka Zagłady to podstawowa anomalia drugiego piętra w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 2 najpierw osobno, w Korytarzach izolatek 4 i 5, potem jako otoczenie Kalendarza Zagłady w Bloku Anomalii krytycznych — nigdy sama. Wcześniej, na piętrze 1, nie staje.
 
 Opowieść stawia ją pod znakiem gliny i przepowiedni: lalka z gliny, która zwiastuje zagładę — i właśnie dlatego tak wiele ich jest: im więcej lalek, tym gęściej zapowiedź. Kalendarz Zagłady walczy w ich otoczeniu, a [[kalendarz-zaglady|Kalendarz Zagłady]] domaga się podarunków, gdy lalki padną.
 }}
@@ -32,7 +32,7 @@ Ma dwa ciosy. Pchnięcie to przebicie — lalka pcha rękami, w etapie [[etap-fi
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze 2: w Korytarzach izolatek 4 i 5 osobno, potem w Bloku Anomalii krytycznych jako otoczenie Kalendarza Zagłady.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie jej nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

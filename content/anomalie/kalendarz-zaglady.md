@@ -14,17 +14,17 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Na końcu drugiego piętra [[etap-filia-d-02|Filii D-02]], w Bloku Anomalii krytycznych, pełne zestawienie przeciwników etapu stawia Kalendarz Zagłady. To największy przeciwnik piętra. Zestawienie mówi o nim tylko, że to główne ciało, i stawia przy nim [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]] i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W scenach nikt go nie nazywa. Na następnym piętrze [[dante|Dante]] mówi jednak: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać” ([[moje-wspomnienia|Moje wspomnienia]]).
+Na końcu drugiego piętra [[etap-filia-d-02|Filii D-02]], w Bloku Anomalii krytycznych, stoi Kalendarz Zagłady. To największy przeciwnik piętra. Przy nim stoją [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]] i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W scenach nikt go nie nazywa. Na następnym piętrze [[dante|Dante]] mówi jednak: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
 {{opracowanie
-Zestawienie opisuje trzy chwile walki, w których Anomalię trzeba uspokoić. Najpierw „Anomalia wygląda na zdenerwowaną” i „zdaje się najbardziej lubić podarunki”, a „Świeża porcja krwi być może zdoła ją uciszyć”. Można jej dać glinianą laleczkę albo jednego z Grzeszników: „Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki”. Potem „Gorąco Anomalii męczy wszystkich” i trzeba wręczyć „w podarku kogoś zimnego”. Na koniec „Gwiazdy migoczą” i grożą, że „odbiorą nam wszystkim wzrok”, więc któryś z Grzeszników śpiewa im kołysankę.
+Są trzy chwile walki, w których Anomalię trzeba uspokoić. Najpierw „Anomalia wygląda na zdenerwowaną” i „zdaje się najbardziej lubić podarunki”, a „Świeża porcja krwi być może zdoła ją uciszyć”. Można jej dać glinianą laleczkę albo jednego z Grzeszników: „Chyba jeden z Grzeszników będzie musiał wypełnić rolę glinianej lalki”. Potem „Gorąco Anomalii męczy wszystkich” i trzeba wręczyć „w podarku kogoś zimnego”. Na koniec „Gwiazdy migoczą” i grożą, że „odbiorą nam wszystkim wzrok”, więc któryś z Grzeszników śpiewa im kołysankę.
 }}
 
 ## Ciosy
 
 {{opracowanie
-Zestawienie nie podaje jego czynnych ciosów — stoją przy nim tylko „Brak danych o umiejętnościach”. Ma za to zdolność, która działa bez jego woli, o nazwie Początek Święta Krwi: bitwa przechodzi do następnej fazy po pokonaniu wszystkich Glinianych Lalek Zagłady, które walczą u jego boku. Krew wraca w tej nazwie tak samo jak w zapowiedzi: „Świeża porcja krwi być może zdoła ją uciszyć”.
+Sam nie ma czynnych ciosów — ma za to zdolność, która działa bez jego woli, o nazwie Początek Święta Krwi: bitwa przechodzi do następnej fazy po pokonaniu wszystkich Glinianych Lalek Zagłady, które walczą u jego boku. Krew wraca w tej nazwie tak samo jak w zapowiedzi: „Świeża porcja krwi być może zdoła ją uciszyć”.
 }}
 
 ## Starcia

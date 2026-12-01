@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapie [[etap-filia-d-02|Filia D-02]], obok Wspominanego zrozpaczonego i Wspominanego zbłąkanego weterana. Ma te same ciosy co Obdarty i Ostry weterani: zamach i rozpłatanie — najstarsze cięcie w całym zestawieniu Canto I.
+Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapie [[etap-filia-d-02|Filia D-02]], obok Wspominanego zrozpaczonego i Wspominanego zbłąkanego weterana. Ma te same ciosy co Obdarty i Ostry weterani: zamach i rozpłatanie — najstarsze cięcie w całym Canto I.
 
 „Skorodowany” znaczy zardzewiały: czas i pamięć zjadły tego weterana do rdza. „Wspominany” dokłada źródło: rdza to nie jego wina — ktoś go pamięta po swojemu.
 }}
@@ -31,7 +31,7 @@ Ma dwa ciosy. Zamach to cięcie zadane z rozmachu, z grzechu Żądzy — bije je
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze wspomnień, razem z Wspominanym zrozpaczonym i Wspominanym zbłąkanym weteranem.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

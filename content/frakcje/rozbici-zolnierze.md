@@ -10,7 +10,7 @@ tagi: [wojna, zaulki]
 interpretacje:
   - data: "2026-12-01 12:00"
     fragment: Przed filią L Corp.
-    zmiana: "Zestawienie Canto I (LC_1_11e) opisuje rozbity oddział samymi imionami weteranów: Obdarty, Zdziwiony i Podły walczą od etapu [[etap-mapa|Mapa]], sześcioro (Wściekły, Pyskaty, Ostry, Zahartowany, Posępny, Zgorzkniały) w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i na wejściu do filii, a Wspominani (zrozpaczony, zbłąkany, skorodowany) na Linii obrony 23-7. Zestawienie nie używa już nazwisk „Rozbity Żołnierz”."
+    zmiana: "Zestawienie Canto I opisuje rozbity oddział samymi imionami weteranów: Obdarty, Zdziwiony i Podły walczą od etapu [[etap-mapa|Mapa]], sześcioro (Wściekły, Pyskaty, Ostry, Zahartowany, Posępny, Zgorzkniały) w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i na wejściu do filii, a Wspominani (zrozpaczony, zbłąkany, skorodowany) na Linii obrony 23-7. Zestawienie nie używa już nazwisk „Rozbity Żołnierz”."
     pewnosc_poprzedniego: 90
     pewnosc: 95
     poprzednio: |
@@ -65,15 +65,15 @@ Karty członków:
 ## Przed filią L Corp.
 
 {{opracowanie
-Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej fali stają Zdziwiony i Obdarty weteranowie, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
+Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej części potyczki stają Zdziwiony i Obdarty weteranowie, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
 
-W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w pierwszej fali Wściekły, Zdziwiony, Pyskaty i Ostry, a jako wsparcie Podły, Zahartowany, Posępny i Zgorzkniały. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona. Opowieść stawia wtedy przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]).
+W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w pierwszej części potyczki Wściekły, Zdziwiony, Pyskaty i Ostry, a jako wsparcie Podły, Zahartowany, Posępny i Zgorzkniały. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona. Opowieść stawia wtedy przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 ## W filii L Corp.
 
 {{opracowanie
-Na wejściu do filii, w Holu Zespołu Kontroli i Strefie izolatek, zestawienie stawia Posępnego i Zgorzkniałego, potem Zahartowanego, Pyskatego i Ostrego. To tam [[porzucone-robactwo|Porzucone robactwo]] pokazuje rozmowę przed walką: Podły weteran i Pyskaty weteran z Upadłego G Corp. proponują podział Enkefaliny, a potem nazywają Gregora zdrajcą.
+Na wejściu do filii, w Holu Zespołu Kontroli i Strefie izolatek, stoją najpierw Posępny i Zgorzkniały, potem Zahartowany, Pyskaty i Ostry. To tam [[porzucone-robactwo|Porzucone robactwo]] pokazuje rozmowę przed walką: Podły weteran i Pyskaty weteran z Upadłego G Corp. proponują podział Enkefaliny, a potem nazywają Gregora zdrajcą.
 
 W Poczekalni dla personelu, na drugim piętrze, z Dyrektem z dawnego G Corp. walczą Zahartowany, Posępny i Zgorzkniały. Dyrektor ma Gregorowi za złe dwie rzeczy: „Mało ci było, że sam uciekłeś, to teraz jeszcze zabiłeś dawnych towarzyszy broni, moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 
@@ -81,7 +81,7 @@ Na Linii obrony 23-7, na trzecim piętrze, przychodzą Wspominani: zrozpaczony, 
 }}
 
 {{model pewnosc=95 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
-W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z weteranami z rozbitych oddziałów, a część z nich miała ciosy nazwane od wzmocnionego ciała ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii Podły weteran i Pyskaty weteran z Upadłego G Corp. dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). Pełne zestawienie przeciwników etapu wymienia w tym miejscu filii trzy walki z samymi weteranami. Na drugim piętrze Dyrektor z dawnego G Corp. walczy z trzema weteranami u boku, a o zabitych mówi „moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Rozbici Żołnierze to ludzie dawnego G Corp. Opowieść nie mówi tylko jednym zdaniem, że każdy weteran to żołnierz G Corp.
+W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, weterani z taką samą ręką jak Gregor ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed filią Grzesznicy walczyli z weteranami z rozbitych oddziałów, a część z nich miała ciosy nazwane od wzmocnionego ciała ([[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]]). W filii Podły weteran i Pyskaty weteran z Upadłego G Corp. dziwią się: „Ci przy wejściu ich nie załatwili?” ([[porzucone-robactwo|Porzucone robactwo]]). W tym miejscu filii Grzesznicy stoczą trzy walki z samymi weteranami. Na drugim piętrze Dyrektor z dawnego G Corp. walczy z trzema weteranami u boku, a o zabitych mówi „moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Rozbici Żołnierze to ludzie dawnego G Corp. Opowieść nie mówi tylko jednym zdaniem, że każdy weteran to żołnierz G Corp.
 }}
 
 {{model pewnosc=80 pytanie="Czy Rozbici Żołnierze pilnują filii L Corp.?"

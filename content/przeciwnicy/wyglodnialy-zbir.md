@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wygłodniały zbir to trzeci z podstawowych zbirów Canto I i jedyny z trójki, którego zestawienie wymienia w każdym etapie od [[pora-tanca|Pory tańca]] po [[etap-szkodniki|Szkodniki]]. W etapie [[etap-yuri|Yuri]] jest w obu falach, w etapie [[etap-mapa|Mapa]] znika z drugiej fali, a w etapie [[etap-trojka|Trójka]] walczymy z nim w pierwszej fali bandy, która przyszła się mścić.
+Wygłodniały zbir to trzeci z podstawowych zbirów Canto I i jedyny z trójki, którego Grzesznicy spotykają w każdym etapie od [[pora-tanca|Pory tańca]] po [[etap-szkodniki|Szkodniki]]. W etapie [[etap-yuri|Yuri]] staje w obu częściach potyczki, w etapie [[etap-mapa|Mapa]] odpada po wzmocnieniu, a w etapie [[etap-trojka|Trójka]] staje w pierwszej części bandy, która przyszła się mścić.
 
 Na pokładzie autobusu ma głos: „Fajny autobusik! Dajcie się przejechać!” — dokładnie to, po co zbiry przyszły ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Ishmael kwituje trójkę słowami: „same tępaki” ([[zasada-druga|Zasada druga]]).
 }}
@@ -37,15 +37,15 @@ Ma jeden cios: Słaby cios, czyli uderzenie zadane bez siły — stąd „słaby
 ### Canto I
 
 {{opracowanie
-- [[pora-tanca|Pora tańca]] — po jednym w obu falach.
-- [[poklad-autobusu|Pokład autobusu]] — na pokładzie w wariancie drugim, z tymi samymi ciosami.
-- [[etap-enkefalina|Enkefalina]] — w obu falach: najpierw jeden, potem dwóch, zawsze z Zbir-rachmistrzem.
-- [[etap-yuri|Yuri]] — w obu falach, razem z Zbir-rachmistrzem i Bystrym zbirem.
-- [[etap-mapa|Mapa]] — w pierwszej fali, razem z Zbir-rachmistrzem i Bystrym zbirem; w drugiej fali go nie ma.
-- [[etap-trojka|Trójka]] — w pierwszej fali, z Bystrym zbirem i Hersztem zbirów.
-- [[etap-szkodniki|Szkodniki]] — w wariancie drugim, z Zbir-rachmistrzem, Bystrym zbirem i Hersztem zbirów.
+- [[pora-tanca|Pora tańca]] — po jednym w obu częściach potyczki.
+- [[poklad-autobusu|Pokład autobusu]] — na pokładzie, z tymi samymi ciosami.
+- [[etap-enkefalina|Enkefalina]] — w obu częściach potyczki: najpierw jeden, potem dwóch, zawsze z Zbir-rachmistrzem.
+- [[etap-yuri|Yuri]] — w obu częściach potyczki, razem z Zbir-rachmistrzem i Bystrym zbirem.
+- [[etap-mapa|Mapa]] — w pierwszej części potyczki, razem z Zbir-rachmistrzem i Bystrym zbirem; w drugiej części potyczki go nie ma.
+- [[etap-trojka|Trójka]] — w pierwszej części potyczki, z Bystrym zbirem i Hersztem zbirów.
+- [[etap-szkodniki|Szkodniki]] — z Zbir-rachmistrzem, Bystrym zbirem i Hersztem zbirów.
 
-W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia.
+W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

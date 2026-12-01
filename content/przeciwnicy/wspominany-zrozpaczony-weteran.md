@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-filia-d-02|Filia D-02]] pokazuje na piętrze wspomnień — tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia: weteran pojawia się dopiero na samym końcu Canto I, w towarzystwie Wspominanego zbłąkanego i Wspominanego skorodowanego weterana.
+Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-filia-d-02|Filia D-02]] pokazuje na piętrze wspomnień — tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje: weteran pojawia się dopiero na samym końcu Canto I, w towarzystwie Wspominanego zbłąkanego i Wspominanego skorodowanego weterana.
 
 „Wspominany” w imieniu znaczy tyle, co „przywoływany z czyjejś pamięci”: ten weteran nie stoi na placu boju sam z siebie — ktoś go pamięta. „Zrozpaczony” dokłada nastrój: rozpacz bierze się u niego z faktu, że pamięta za dużo.
 }}
@@ -31,7 +31,7 @@ Ma dwa ciosy. Pchnięcie to przebicie z grzechu Żądzy, szybkie i jedno celne. 
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze wspomnień, razem z Wspominanym zbłąkanym i Wspominanym skorodowanym weteranem.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

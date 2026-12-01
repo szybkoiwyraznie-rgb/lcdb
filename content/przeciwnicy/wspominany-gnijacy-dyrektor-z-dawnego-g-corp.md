@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanych weteranów na piętrze wspomnień w etapie [[etap-filia-d-02|Filia D-02]]. Ma dwa ciosy więcej niż jego podwładni: wydaje rozkazy i atakuje falą mentalną. Wcześniej zestawienie go nie wymienia — dyrektor pojawia się dopiero tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy.
+Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanych weteranów na piętrze wspomnień w etapie [[etap-filia-d-02|Filia D-02]]. Ma dwa ciosy więcej niż jego podwładni: wydaje rozkazy i atakuje falą mentalną. Wcześniej nie staje — dyrektor pojawia się dopiero tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy.
 
 „Wspominany gnijący” znaczy tyle, co „przywoływany z pamięci w stanie rozkładu”: dyrektor pamięta się jako dyrektor, ale ciało gnije. Po nim na tym samym piętrze walczy [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] — ten już nie gnije.
 }}
@@ -31,7 +31,7 @@ Ma pięć ciosów. Zawodzenie to jęk wydobywający się z niego samego — grze
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze wspomnień, przed Wspominanym zrozpaczonym, zbłąkanym i skorodowanym weteranami.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

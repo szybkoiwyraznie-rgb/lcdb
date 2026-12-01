@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Zbir-rachmistrz to jeden z podstawowych zbirów Canto I. W etapie [[etap-yuri|Yuri]] zestawienie podaje go w każdej z dwóch fal, a w etapie [[etap-mapa|Mapa]] znika z drugiej fali, gdy na placu boju zostają Herszt zbirów i Obdarty weteran. W etapie [[etap-szkodniki|Szkodniki]] wraca w wariancie drugim. Wcześniej, w etapie [[etap-enkefalina|Enkefalina]], znów pojawia się w obu falach, zawsze obok Wygłodniałego zbira.
+Zbir-rachmistrz to jeden z podstawowych zbirów Canto I. W etapie [[etap-yuri|Yuri]] staje w obu częściach potyczki, a w etapie [[etap-mapa|Mapa]] odpada, gdy na placu boju zostają Herszt zbirów i Obdarty weteran. W etapie [[etap-szkodniki|Szkodniki]] znów staje do boju. Wcześniej, w etapie [[etap-enkefalina|Enkefalina]], pojawia się przez całą walkę, zawsze obok Wygłodniałego zbira.
 
 Przed pierwszym starciem Canto I, na pokładzie autobusu, rachmistrz daje pasażerom „30 sekund” i od razu zaczyna odliczanie: „10! 9!”. Bystry zbir pyta wtedy, „a gdzie 20”, a Ishmael kwituje całą trójkę krótko: „same tępaki” ([[zasada-druga|Zasada druga]]). Gdy Grzesznicy wsiadają do autobusu po raz drugi, Don Quixote woła na zbirów: „znów nadciąga zgraja niegodziwców!” — rachmistrz jest wtedy już na pokładzie ([[to-byl-moj-wybor|To był mój wybór]]).
 }}
@@ -37,14 +37,14 @@ Ma jeden cios: Nieporadne cięcie, czyli cięcie zadane bez wprawy — stąd „
 ### Canto I
 
 {{opracowanie
-- [[pora-tanca|Pora tańca]] — walczy w obu falach, po dwóch w każdej. To tu liczy sekundy pasażerom ([[zasada-druga|Zasada druga]]).
-- [[poklad-autobusu|Pokład autobusu]] — na pokładzie w wariancie drugim, z tymi samymi ciosami.
-- [[etap-enkefalina|Enkefalina]] — w obu falach: najpierw dwóch, potem jeden, zawsze z Wygłodniałym zbirem.
-- [[etap-yuri|Yuri]] — w obu falach, razem z Bystrym i Wygłodniałym zbirem; w drugiej fali dołącza Herszt zbirów.
-- [[etap-mapa|Mapa]] — w pierwszej fali, razem z Bystrym i Wygłodniałym zbirem; w drugiej fali go nie ma.
-- [[etap-szkodniki|Szkodniki]] — w wariancie drugim, z Bystrym, Wygłodniałym i Hersztem zbirów.
+- [[pora-tanca|Pora tańca]] — stoją we dwoje w obu częściach potyczki. To tu liczy sekundy pasażerom ([[zasada-druga|Zasada druga]]).
+- [[poklad-autobusu|Pokład autobusu]] — na pokładzie, z tymi samymi ciosami.
+- [[etap-enkefalina|Enkefalina]] — w obu częściach potyczki: najpierw dwóch, potem jeden, zawsze z Wygłodniałym zbirem.
+- [[etap-yuri|Yuri]] — w obu częściach potyczki, razem z Bystrym i Wygłodniałym zbirem; w drugiej części potyczki dołącza Herszt zbirów.
+- [[etap-mapa|Mapa]] — w pierwszej części potyczki, razem z Bystrym i Wygłodniałym zbirem; w drugiej części potyczki go nie ma.
+- [[etap-szkodniki|Szkodniki]] — z Bystrym, Wygłodniałym i Hersztem zbirów.
 
-W etapach [[etap-trojka|Trójka]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia.
+W etapach [[etap-trojka|Trójka]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

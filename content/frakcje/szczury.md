@@ -10,14 +10,14 @@ tagi: [zaulki]
 interpretacje:
   - data: "2026-12-01 13:00"
     fragment: Napastnicy z Zaułków
-    zmiana: "Zestawienie Prologu (LC_Canto_0_deployment_update) nazywa przeciwników etapów 0-2, 0-3 i 0-4 zbirem: Zbir-rachmistrz, Bystry zbir i Wygłodniały zbir — nazwy chuliganów nie padają już w żadnym zestawieniu."
+    zmiana: "Zestawienie Prologu nazywa przeciwników etapów 0-2, 0-3 i 0-4 zbirem: Zbir-rachmistrz, Bystry zbir i Wygłodniały zbir — nazwy chuliganów nie padają już w żadnym zestawieniu."
     pewnosc_poprzedniego: 95
     pewnosc: 95
     poprzednio: |
-      Zestawienie Canto I (LC_1_11e) nazywa przeciwników etapów 1-2 aż po 1-8 zbirem: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów, a od etapu Mapa także weteranami. Nazwy chuliganów zostają przy Prologu.
+      Zestawienie Canto I nazywa przeciwników etapów 1-2 aż po 1-8 zbirem: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów, a od etapu Mapa także weteranami. Nazwy chuliganów zostają przy Prologu.
   - data: "2026-12-01 12:00"
     fragment: Napastnicy z Zaułków
-    zmiana: "Zestawienie Canto I (LC_1_11e) nazywa przeciwników etapów 1-2 aż po 1-8 zbirem: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów, a od etapu Mapa także weteranami. Nazwy chuliganów zostają przy Prologu."
+    zmiana: "Zestawienie Canto I nazywa przeciwników etapów 1-2 aż po 1-8 zbirem: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów, a od etapu Mapa także weteranami. Nazwy chuliganów zostają przy Prologu."
     pewnosc_poprzedniego: 85
     pewnosc: 95
     poprzednio: |
@@ -49,7 +49,7 @@ Po walce [[ishmael|Ishmael]] używa ich nazwy jako miary upadku: „A teraz… j
 ## Napastnicy z Zaułków
 
 {{opracowanie
-Do każdego z trzech starć po wyjściu z autobusu dołączone jest zestawienie przeciwników. We wszystkich trzech — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje ta sama piątka zbirów: jeden [[zbir-rachmistrz|Zbir-rachmistrz]], dwóch [[bystry-zbir|Bystrych]] i dwóch [[wyglodnialy-zbir|Wygłodniałych]]. W etapie „W drogę” jeden z dwóch Wygłodniałych jest w wariancie drugim i bije Okładaniem zamiast Słabego ciosu. Wszystkie trzy walki rozgrywają się w tym samym miejscu: na drodze, którą jedzie autobus.
+Po wyjściu z autobusu Grzesznicy stają trzy razy przed tą samą piątką zbirów — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]]: jeden [[zbir-rachmistrz|Zbir-rachmistrz]], dwóch [[bystry-zbir|Bystrych]] i dwóch [[wyglodnialy-zbir|Wygłodniałych]]. W etapie „W drogę” jeden z dwóch Wygłodniałych bije mocniej — Okładaniem zamiast Słabego ciosu. Wszystkie trzy walki rozgrywają się w tym samym miejscu: na drodze, którą jedzie autobus.
 }}
 
 {{opracowanie
@@ -63,7 +63,7 @@ Zestawienia nie mówią, do kogo należą zbiry. Przed pierwszym z tych starć V
 ## Zbiry
 
 {{opracowanie
-W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] banda walczy jako Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów — ci sami, których zestawienie Prologu nazywa Zbirem-rachmistrzem, Bystrym i Wygłodniałym; Herszt dopiero w Canto I dochodzi. W etapie [[pora-tanca|Pora tańca]] w autobus wali Zbir-rachmistrz z Bystrym zbirem ([[zasada-druga|Zasada druga]]), a w etapie [[etap-mapa|Mapa]] Wygłodniały zbir chce się „przejechać” autobusem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Pokonanych zbirów autobus przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. Herszt zbirów wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Od etapu [[etap-mapa|Mapa]] walczą przy nich [[rozbici-zolnierze|Rozbici Żołnierze]]. Ostatni raz zbiry walczą w etapie [[etap-szkodniki|Szkodniki]]. Przed filią L Corp. już ich nie ma ([[etap-przewodnicy|Przewodnicy]]).
+W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] banda walczy jako Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów; Herszt dopiero w Canto I dochodzi. W etapie [[pora-tanca|Pora tańca]] w autobus wali Zbir-rachmistrz z Bystrym zbirem ([[zasada-druga|Zasada druga]]), a w etapie [[etap-mapa|Mapa]] Wygłodniały zbir chce się „przejechać” autobusem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Pokonanych zbirów autobus przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. Herszt zbirów wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Od etapu [[etap-mapa|Mapa]] walczą przy nich [[rozbici-zolnierze|Rozbici Żołnierze]]. Ostatni raz zbiry walczą w etapie [[etap-szkodniki|Szkodniki]]. Przed filią L Corp. już ich nie ma ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"

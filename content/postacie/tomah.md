@@ -31,7 +31,7 @@ Gdy Grzesznicy wracają na to samo pole, Tomah mówi prawie to samo co wcześnie
 }}
 
 {{model
-Po przemianie Tomaha opowieść kończy się przed walką. Pełne zestawienie przeciwników wymienia w tym miejscu Wspominanych weteranów: zrozpaczonego, zbłąkanego i skorodowanego ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]]; [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]]). Tomah też jest ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
+Po przemianie Tomaha opowieść kończy się przed walką. W tym miejscu stoją Wspominani weterani: zrozpaczonego, zbłąkanego i skorodowanego ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]]; [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]]). Tomah też jest ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
 }}
 
 

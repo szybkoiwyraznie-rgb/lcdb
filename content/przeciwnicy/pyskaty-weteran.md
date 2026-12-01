@@ -12,7 +12,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Pyskaty weteran stoi w pierwszej fali etapu [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] obok Wściekłego, Ostrego i Zdziwionego weteranów. Ma dwa ciosy i żadnej zasłony — najpierw kłuje, potem dobija. Wcześniej zestawienie go nie wymienia: to nowy przeciwnik tego etapu, a potem wchodzi razem z innymi do [[etap-filia-d-02|Filii D-02]].
+Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w pierwszej części potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów. Ma dwa ciosy i żadnej zasłony — najpierw kłuje, potem dobija. Wcześniej nie staje: to nowy przeciwnik tego etapu, a potem wchodzi razem z innymi do [[etap-filia-d-02|Filii D-02]].
 
 „Pyskaty” to ocena ziomalów: taki weteran gada, zanim uderzy, i pewnie gada też wtedy, gdy dostaje. W filii L Corp. ma głos, zanim jeszcze stanie do boju: na Poczekalni dla personelu proponuje Grzesznikom podział Enkefaliny i nazywa Gregora zdrajcą ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
@@ -28,7 +28,7 @@ Ma dwa ciosy. Pchnięcie to przebicie z grzechu Żądzy, szybkie i jedno celne. 
 ### Canto I
 
 {{opracowanie
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej fali, obok Wściekłego, Ostrego i Zdziwionego weteranów; później jeszcze w tej samej potyczce.
+- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Ostrego i Zdziwionego weteranów; później jeszcze w tej samej potyczce.
 - [[etap-filia-d-02|Filia D-02]] — w Strefie izolatek Zespołu Kontroli z Zahartowanym i Ostym weteranem; potem na Poczekalni dla personelu, gdzie prowadzi rozmowę z Gregorem, zanim walka się zacznie ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 

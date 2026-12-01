@@ -78,11 +78,11 @@ W tej części drogi [[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb
 ## Przeciwnicy
 
 {{opracowanie
-Pełne zestawienie przeciwników etapu prowadzi przez loch po kolei: trzy piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
+Filii D-02 prowadzi przez loch po kolei: trzy piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
 }}
 
 {{opracowanie
-Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, zestawienie stawia [[posepny-weteran|Posępnego]] i [[zgorznialy-weteran|Zgorzkniałego]], potem [[zahartowany-weteran|Zahartowanego]], [[pyskaty-weteran|Pyskatego]] i [[ostry-weteran|Ostrego]] — tych samych weteranów, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę. Zestawienie nazywa ją [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — tych samych weteranów, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
 }}
 
 {{opracowanie

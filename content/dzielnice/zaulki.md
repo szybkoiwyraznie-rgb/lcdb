@@ -34,7 +34,7 @@ Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wys
 }}
 
 {{opracowanie
-W Etapie 1-6 na drodze autobusu staje Wygłodniały zbir z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że [[vergilius|Vergilius]] widzi w nim deser: „…Zdaje się, że pora na deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok zbirów zestawienie wymienia [[obdarty-weteran|Obdartego weterana]], w Zaułkach znajdzie się więc miejsce i dla weterana z rozbitego oddziału ([[szczury|Szczury]]).
+W Etapie 1-6 na drodze autobusu staje Wygłodniały zbir z Zaułków Dystryktu 4: „Hej! Fajny autobusik! Dajcie się przejechać!”. Nie wie, że [[vergilius|Vergilius]] widzi w nim deser: „…Zdaje się, że pora na deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Obok zbirów staje też [[obdarty-weteran|Obdarty weteran]], w Zaułkach znajdzie się więc miejsce i dla weterana z rozbitego oddziału ([[szczury|Szczury]]).
 }}
 
 {{opracowanie

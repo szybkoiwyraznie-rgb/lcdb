@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Płonąca Gliniana Lalka to groźniejsza wersja [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] na drugim piętrze w etapie [[etap-filia-d-02|Filia D-02]]. W zestawieniu pojawia się raz, na piętrze 2, w Bloku Anomalii krytycznych — zawsze obok Kalendarza Zagłady i zwykłych lalek, nigdy sama.
+Płonąca Gliniana Lalka to groźniejsza wersja [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] na drugim piętrze w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się raz, na piętrze 2, w Bloku Anomalii krytycznych — zawsze obok Kalendarza Zagłady i zwykłych lalek, nigdy sama.
 
 Opowieść stawia ją pod znakiem ognia: ta sama glina, tylko podpalona. Płonąca lalka nie tylko pcha i drapie — płonie, i to ona podpala drugie piętro, gdy Kalendarz Zagłady wchodzi w kolejną fazę.
 }}
@@ -32,7 +32,7 @@ Ma trzy ciosy. Zionięcie ogniem to wydech płomienia w stronę przeciwnika — 
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze 2, w Bloku Anomalii krytycznych, razem z Kalendarzem Zagłady i Glinianymi Lalkami Zagłady.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie jej nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

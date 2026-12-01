@@ -14,9 +14,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Irae to trzecia z anomalii grzechu w etapie [[etap-filia-d-02|Filia D-02]]. W zestawieniu pojawia się na piętrze 1, w Korytarzu izolatek 2 — w tym samym korytarzu co Peccatulum Pigritiae, krok po kroku od grzechu do grzechu. Znów wraca na piętrze 3, na Linii obrony 23-7, z obiema siostrami grzechu.
+Peccatulum Irae to trzecia z anomalii grzechu w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 1, w Korytarzu izolatek 2 — w tym samym korytarzu co Peccatulum Pigritiae, krok po kroku od grzechu do grzechu. Znów wraca na piętrze 3, na Linii obrony 23-7, z obiema siostrami grzechu.
 
-Opowieść stawia ją pod znakiem gniewu: Peccatulum Irae to peccadillo gniewu, drobny grzeszek furii. Zestawienie opisuje ją jako wroga, który płonie, zanim jeszcze uderzy.
+Opowieść stawia ją pod znakiem gniewu: Peccatulum Irae to peccadillo gniewu, drobny grzeszek furii. To wróg, który płonie, zanim jeszcze uderzy.
 }}
 
 ## Ciosy
@@ -32,7 +32,7 @@ Ma dwa ciosy. Przypalanie to oparzenie zadane samym faktem istnienia — grzech 
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, dwukrotnie: najpierw z jednym ciosem, potem z dwoma; i na piętrze 3, na Linii obrony 23-7, z Peccatulum Gulae i Peccatulum Pigritiae.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie jej nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

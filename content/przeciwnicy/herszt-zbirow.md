@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Herszt zbirów to przywódca bandy z Zaułków. W etapie [[etap-yuri|Yuri]] wchodzi w drugiej fali jako wzmocnienie, w etapie [[etap-mapa|Mapa]] prowadzi drugą falę, a w etapie [[etap-trojka|Trójka]] to jego banda przyszła się mścić — herszt grozi wtedy: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W etapie [[etap-szkodniki|Szkodniki]] występuje w wariancie drugim.
+Herszt zbirów to przywódca bandy z Zaułków. W etapie [[etap-yuri|Yuri]] wchodzi po wzmocnieniu, w etapie [[etap-mapa|Mapa]] prowadzi drugą część potyczki, a w etapie [[etap-trojka|Trójka]] to jego banda przyszła się mścić — herszt grozi wtedy: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W etapie [[etap-szkodniki|Szkodniki]] znów staje do boju.
 
 Herszta nie da się pomylić z podwładnymi: jako jedyny z zbirów ma trzy ciosy naraz i jako jedyny potrafi się zasłaniać. To on trzyma bandę przy starym zwyczaju — biorą autobus, bo chcą przejechać się cudzym kosztem.
 }}
@@ -29,12 +29,12 @@ Ma trzy ciosy. Okładanie, czyli bicie z góry, wychodzi z grzechu Pychy i zadaj
 ### Canto I
 
 {{opracowanie
-- [[etap-yuri|Yuri]] — w drugiej fali, razem z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
-- [[etap-mapa|Mapa]] — prowadzi drugą falę z Obdartym weteranem; w pierwszej fali go nie ma.
-- [[etap-trojka|Trójka]] — w pierwszej fali z Bystrym i Wygłodniałym zbirem, w drugiej pojawia się dwukrotnie, z Zdziwionym i Obdartym weteranem. To jego banda przyszła się mścić ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
-- [[etap-szkodniki|Szkodniki]] — w wariancie drugim, z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
+- [[etap-yuri|Yuri]] — w drugiej części potyczki, razem z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
+- [[etap-mapa|Mapa]] — prowadzi drugą część potyczki z Obdartym weteranem; w pierwszej części potyczki go nie ma.
+- [[etap-trojka|Trójka]] — w pierwszej części potyczki z Bystrym i Wygłodniałym zbirem, w drugiej pojawia się dwukrotnie, z Zdziwionym i Obdartym weteranem. To jego banda przyszła się mścić ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+- [[etap-szkodniki|Szkodniki]] — z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] zestawienie go nie wymienia.
+W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa
