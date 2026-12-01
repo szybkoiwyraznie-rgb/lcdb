@@ -1,3 +1,7 @@
+## 2026-12-01 — Prolog: nowe zestawienie
+
+Zestawienie przeciwników Prologu podmienione zostało na deployment z dostawy LC_Canto_0_deployment_update. W etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] staje ta sama piątka zbirów: jeden [[zbir-rachmistrz|Zbir-rachmistrz]], dwóch [[bystry-zbir|Bystrych]] i dwóch [[wyglodnialy-zbir|Wygłodniałych]]; w „W drodze” jeden z Wygłodniałych jest w wariancie drugim i bije Okładaniem. Nazwy chuliganów nie padają już w żadnym zestawieniu: usunięto ich karty, a karty zbirów dodały sekcję Prolog w starciach. Przy [[szczury|Szczurach]] sekcja o napastnikach z Zaułków opisuje teraz oba zestawienia, i to samo robi wpis sprzed podmiany.
+
 ## 2026-12-01 — Canto I: koniec wyprawy
 
 Zestawienie przeciwników Canto I przepisane zostało na pełne zestawienie z dostawy LC_1_11e. Etapy 1-2 aż po 1-8 mają zbiry: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]] i [[herszt-zbirow|Herszt zbirów]], a od etapu Mapa także weteranów — [[obdarty-weteran|Obdarty]], [[zdziwiony-weteran|Zdziwiony]], [[podly-weteran|Podły]] oraz Wściekły, Pyskaty, Ostry, Zahartowany, Posępny i Zgorzkniały. Na trzecim piętrze walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] z [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem]], a w filii [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]. Anomalie dostały nazwy z zestawienia: [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-irae|Peccatulum Irae]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]], [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]] ([[anomalie|Anomalie]]).
@@ -112,7 +116,7 @@ Hipoteza, że zwabieni napastnicy posłużą Mefiemu za paliwo, potwierdziła si
 
 ## 2026-11-28 — Canto I: Pora tańca
 
-Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55). Doszło zestawienie przeciwników etapu: to znów banda z Zaułków — Zbir-rachmistrz, Bystry zbir i Wygłodniały zbir — a rachmistrz, który nie umie doliczyć do trzydziestu, każe domyśleć się, skąd wziął się przydomek Chuligan Liczący Liczby ([[szczury|Szczury]]).
+Etap [[pora-tanca|Pora tańca]] (scena [[zasada-druga|Zasada druga]]). Po kilku kolejnych męczarniach Dantego w autobusie panuje niemiła cisza. [[vergilius|Vergilius]] dorzuca drugą zasadę („Nie rzucać petów na podłogę”), skrojoną pod palącą [[ryoshu|Ryōshū]]. Potem [[mephistopheles|Mefi]] staje, bo jest głodny. Zamiast stacji benzynowej Vergilius wybiera zasadzkę: [[charon|Charon]] mruga światłami, a zbiry z [[zaulki|Zaułków]] Dystryktu 4 walą w poszycie. Grzesznicy wysiadają z rozkazem „tylko tyle, żeby nie pomarli”. Wątek [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]] dostał nową hipotezę (55). Doszło zestawienie przeciwników etapu: to znów banda z Zaułków — Zbir-rachmistrz, Bystry zbir i Wygłodniały zbir — a rachmistrz, który nie umie doliczyć do trzydziestu, trzyma się liczenia sekund i pozycji. Ci sami zbiry wymienia zestawienie Prologu ([[szczury|Szczury]]).
 
 ## 2026-11-28 — Canto I: Nieprzynależny
 
@@ -120,9 +124,9 @@ Zaczyna się pierwsze Canto. „Przewodnik kazał mi zdobyć gałąź, a ja przy
 
 Słowa otwierające rozdział zestawiają przewodnika noszącego imię Wergiliusza z gałęzią, którą trzeba zdobyć, co przywołuje [[zlota-galaz|złotą gałąź]] z *Eneidy*. Hipoteza, że to ból Dantego przywraca poległym życie, została potwierdzona (75 → 95).
 
-## 2026-11-28 — Chuligani z Zaułków
+## 2026-11-28 — Napastnicy z Zaułków
 
-Wiadomo już, z kim Grzesznicy walczyli po wyjściu z autobusu. We wszystkich trzech starciach — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje przeciw nim ta sama piątka: Chuligan Liczący Liczby, dwóch Ostrych i dwóch Wygłodniałych. Ich ciosy noszą nazwy Nieudolna Rąbanka i Słabiutkie Uderzenie, co pasuje do słów Vergiliusa o ćwiczeniu dowodzenia. Na karcie [[szczury|Szczurów]] jest ich pełny spis i przypuszczenie, że to wciąż ta sama banda z Zaułków.
+Wiadomo już, z kim Grzesznicy walczyli po wyjściu z autobusu. We wszystkich trzech starciach — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje przeciw nim ta sama piątka zbirów: Zbir-rachmistrz, dwóch Bystrych i dwóch Wygłodniałych. Ich ciosy noszą nazwy Nieporadne cięcie, Niezgrabne dźgnięcie i Słaby cios, co pasuje do słów Vergiliusa o ćwiczeniu dowodzenia. Na karcie [[szczury|Szczurów]] jest ich pełny opis i przypuszczenie, że to wciąż ta sama banda z Zaułków.
 
 ## 2026-11-28 — Możliwości
 

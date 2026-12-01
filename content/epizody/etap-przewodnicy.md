@@ -34,5 +34,5 @@ W objaśnieniach towarzyszących starciu przed filią pojawiają się nowe nazwy
 ## Przeciwnicy
 
 {{opracowanie
-Przed filią Grzesznicy walczą wyłącznie z [[rozbici-zolnierze|Rozbitymi Żołnierzami]]. Najpierw stają przeciw nim dwaj [[zdziwiony-weteran|Zdziwioni]] i dwaj [[obdarty-weteran|Obdarci]] weteranowie, a w trakcie walki dochodzi jako wsparcie jeszcze kilku, w tym nowy [[podly-weteran|Podły weteran]] z ciosem Zamaszysty cios. Chuliganów z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
+Przed filią Grzesznicy walczą wyłącznie z [[rozbici-zolnierze|Rozbitymi Żołnierzami]]. Najpierw stają przeciw nim dwaj [[zdziwiony-weteran|Zdziwioni]] i dwaj [[obdarty-weteran|Obdarci]] weteranowie, a w trakcie walki dochodzi jako wsparcie jeszcze kilku, w tym nowy [[podly-weteran|Podły weteran]] z ciosem Zamaszysty cios. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
 }}

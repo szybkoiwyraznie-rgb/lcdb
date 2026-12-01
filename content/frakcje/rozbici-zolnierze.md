@@ -65,7 +65,7 @@ Karty członków:
 ## Przed filią L Corp.
 
 {{opracowanie
-Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej fali stają Zdziwiony i Obdarty weteranowie, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Chuliganów z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
+Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej fali stają Zdziwiony i Obdarty weteranowie, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
 
 W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w pierwszej fali Wściekły, Zdziwiony, Pyskaty i Ostry, a jako wsparcie Podły, Zahartowany, Posępny i Zgorzkniały. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona. Opowieść stawia wtedy przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}

@@ -26,6 +26,14 @@ Ma jeden cios: Słaby cios, czyli uderzenie zadane bez siły — stąd „słaby
 
 ## Starcia
 
+### Prolog
+
+{{opracowanie
+- [[prezentacja|Prezentacja]] — dwaj w pierwszej walce po wyjściu z autobusu.
+- [[w-droge|W drogę]] — dwaj, w tym jeden w wariancie drugim z ciosem Okładanie.
+- [[mozliwosci|Możliwości]] — dwaj, po raz trzeci ta sama piątka.
+}}
+
 ### Canto I
 
 {{opracowanie
@@ -43,5 +51,5 @@ W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 
 ## Nazwa
 
 {{opracowanie
-„Wygłodniały” pasuje do ludzi z [[zaulki|Zaułków]], którzy biorą, co się da: wygłodniały zbir chce się „przejechać” cudzym autobusem, a cała banda w Etapie 1-7 przyznaje: „Chcieliśmy tylko autobus” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Czy wygłodniały zbir to ten sam, którego Prolog nazywa [[wyglodnialy-chuligan|Wygłodniałym Chuliganem]], rozważa karta chuligana; opowieść nie łączy tych imion wprost.
+„Wygłodniały” pasuje do ludzi z [[zaulki|Zaułków]], którzy biorą, co się da: wygłodniały zbir chce się „przejechać” cudzym autobusem, a cała banda w Etapie 1-7 przyznaje: „Chcieliśmy tylko autobus” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Zestawienie Prologu nazywa go tak samo: Wygłodniały zbir — nazwa nie zmienia się przez całą podróż.
 }}

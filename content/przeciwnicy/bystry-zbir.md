@@ -26,6 +26,14 @@ Ma jeden cios: Niezgrabne dźgnięcie, czyli przebicie zadane bez wprawy — st�
 
 ## Starcia
 
+### Prolog
+
+{{opracowanie
+- [[prezentacja|Prezentacja]] — dwaj w pierwszej walce po wyjściu z autobusu.
+- [[w-droge|W drogę]] — dwaj, ci sami, którzy uciekli.
+- [[mozliwosci|Możliwości]] — dwaj, po raz trzeci ta sama piątka.
+}}
+
 ### Canto I
 
 {{opracowanie
@@ -43,5 +51,5 @@ W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 
 ## Nazwa
 
 {{opracowanie
-„Bystry” znaczy tu ogarnięty i szybki w myśleniu — na tyle, by zauważyć brakujące dwadzieścia w odliczaniu towarzysza. Czy bystry zbir to ten sam, którego Prolog nazywa [[ostry-chuligan|Ostrym Chuliganem]], rozważa karta chuligana; opowieść nie łączy tych imion wprost.
+„Bystry” znaczy tu ogarnięty i szybki w myśleniu — na tyle, by zauważyć brakujące dwadzieścia w odliczaniu towarzysza. Zestawienie Prologu nazywa go tak samo: Bystry zbir — nazwa nie zmienia się przez całą podróż.
 }}

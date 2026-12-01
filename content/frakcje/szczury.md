@@ -8,15 +8,22 @@ postacie: [vergilius, ishmael, dante]
 epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, etap-szkodniki]
 tagi: [zaulki]
 interpretacje:
+  - data: "2026-12-01 13:00"
+    fragment: Napastnicy z Zaułków
+    zmiana: "Zestawienie Prologu (LC_Canto_0_deployment_update) nazywa przeciwników etapów 0-2, 0-3 i 0-4 zbirem: Zbir-rachmistrz, Bystry zbir i Wygłodniały zbir — nazwy chuliganów nie padają już w żadnym zestawieniu."
+    pewnosc_poprzedniego: 95
+    pewnosc: 95
+    poprzednio: |
+      Zestawienie Canto I (LC_1_11e) nazywa przeciwników etapów 1-2 aż po 1-8 zbirem: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów, a od etapu Mapa także weteranami. Nazwy chuliganów zostają przy Prologu.
   - data: "2026-12-01 12:00"
-    fragment: Chuligani
+    fragment: Napastnicy z Zaułków
     zmiana: "Zestawienie Canto I (LC_1_11e) nazywa przeciwników etapów 1-2 aż po 1-8 zbirem: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów, a od etapu Mapa także weteranami. Nazwy chuliganów zostają przy Prologu."
     pewnosc_poprzedniego: 85
     pewnosc: 95
     poprzednio: |
       W Etapie 1-2 Zbir-rachmistrz nie potrafi doliczyć do trzydziestu, a zestawienie przeciwników znów wymienia Chuligana Liczącego Liczby — przydomek przestał być zagadką.
   - data: "2026-11-28 21:00"
-    fragment: Chuligani
+    fragment: Napastnicy z Zaułków
     zmiana: W Etapie 1-2 Zbir-rachmistrz nie potrafi doliczyć do trzydziestu, a zestawienie przeciwników znów wymienia Chuligana Liczącego Liczby — przydomek przestał być zagadką.
     poprzednio: |
       Do każdego z trzech starć, które Grzesznicy stoczyli po wyjściu z autobusu — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — dołączone jest zestawienie przeciwników. Za każdym razem staje przeciw nim ta sama zbieranina chuliganów trzech rodzajów:
@@ -39,26 +46,26 @@ utworzono: 2026-11-27
 Po walce [[ishmael|Ishmael]] używa ich nazwy jako miary upadku: „A teraz… jak jakieś Szczury, ciągle tylko bezsensowna przemoc”. Dla niej Szczury to synonim bezcelowej przemocy, do której nie chce się zniżać ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
-## Chuligani
+## Napastnicy z Zaułków
 
 {{opracowanie
-Do każdego starcia z chuliganami dołączone jest zestawienie przeciwników. Od pierwszego starcia po wyjściu z autobusu, w etapie [[prezentacja|Prezentacja]], staje przeciw Grzesznikom ta sama zbieranina chuliganów trzech rodzajów: [[chuligan-liczacy-liczby|Chuligan Liczący Liczby]], [[ostry-chuligan|Ostry Chuligan]] i [[wyglodnialy-chuligan|Wygłodniały Chuligan]]. Każdy z nich ma własną stronę z listą starć i ciosów. W Canto I zestawienie nie używa już nazw chuliganów.
+Do każdego z trzech starć po wyjściu z autobusu dołączone jest zestawienie przeciwników. We wszystkich trzech — w etapach [[prezentacja|Prezentacja]], [[w-droge|W drogę]] i [[mozliwosci|Możliwości]] — staje ta sama piątka zbirów: jeden [[zbir-rachmistrz|Zbir-rachmistrz]], dwóch [[bystry-zbir|Bystrych]] i dwóch [[wyglodnialy-zbir|Wygłodniałych]]. W etapie „W drogę” jeden z dwóch Wygłodniałych jest w wariancie drugim i bije Okładaniem zamiast Słabego ciosu. Wszystkie trzy walki rozgrywają się w tym samym miejscu: na drodze, którą jedzie autobus.
 }}
 
 {{opracowanie
-Same nazwy ciosów mówią, z kim Grzesznicy mają do czynienia. Rąbanka jest „nieudolna”, uderzenie „słabiutkie”. To przeciwnicy, na których, jak mówi [[vergilius|Vergilius]], „lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Pasuje to też do jego późniejszej obietnicy: „Naturalnie dostaniesz ważniejsze zadania niż robota dla ulicznych opryszków” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+Nazwy ciosów mówią to samo, co nazwy przeciwników: cięcie jest „nieporadne”, cios „słaby”. To przeciwnicy, na których, jak mówi [[vergilius|Vergilius]], „lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Pasuje to też do jego późniejszej obietnicy: „Naturalnie dostaniesz ważniejsze zadania niż robota dla ulicznych opryszków” ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
-{{model pewnosc=80 pytanie="Czy chuligani z trzech starć to Szczury?"
-Zestawienia nie mówią, do kogo należą chuligani. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Chuligani tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach zestawienia wymieniają tych samych trzech chuliganów. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów bezsensowną przemoc, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
+{{model pewnosc=80 pytanie="Czy zbiry z trzech starć Prologu to Szczury?"
+Zestawienia nie mówią, do kogo należą zbiry. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Napastnicy tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach zestawienia wymieniają tych samych zbirów. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów bezsensowną przemoc, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
 }}
 
 ## Zbiry
 
 {{opracowanie
-W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]], w Canto I, banda ma nowe imiona: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów. W etapie [[pora-tanca|Pora tańca]] w autobus wali Zbir-rachmistrz z Bystrym zbirem ([[zasada-druga|Zasada druga]]), a w etapie [[etap-mapa|Mapa]] Wygłodniały zbir chce się „przejechać” autobusem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Pokonanych zbirów autobus przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. Herszt zbirów wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Od etapu [[etap-mapa|Mapa]] walczą przy nich [[rozbici-zolnierze|Rozbici Żołnierze]]. Ostatni raz zbiry walczą w etapie [[etap-szkodniki|Szkodniki]]. Przed filią L Corp. już ich nie ma ([[etap-przewodnicy|Przewodnicy]]).
+W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] banda walczy jako Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów — ci sami, których zestawienie Prologu nazywa Zbirem-rachmistrzem, Bystrym i Wygłodniałym; Herszt dopiero w Canto I dochodzi. W etapie [[pora-tanca|Pora tańca]] w autobus wali Zbir-rachmistrz z Bystrym zbirem ([[zasada-druga|Zasada druga]]), a w etapie [[etap-mapa|Mapa]] Wygłodniały zbir chce się „przejechać” autobusem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Pokonanych zbirów autobus przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. Herszt zbirów wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Od etapu [[etap-mapa|Mapa]] walczą przy nich [[rozbici-zolnierze|Rozbici Żołnierze]]. Ostatni raz zbiry walczą w etapie [[etap-szkodniki|Szkodniki]]. Przed filią L Corp. już ich nie ma ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
-W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z Zaułków, z podpisem „Zaułki Dystryktu 4”. Zestawienie etapu 1-2 wymienia trzech zbirów: Zbira-rachmistrza, Bystrym i Wygłodniałego, a Prologowa banda to Chuligan Liczący Liczby, Ostry Chuligan i Wygłodniały Chuligan — przydomki w większości wracają bez zmian. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
+W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z Zaułków, z podpisem „Zaułki Dystryktu 4”. Zestawienie etapu 1-2 wymienia trzech zbirów: Zbira-rachmistrza, Bystrym i Wygłodniałego, a zestawienie Prologu używa tych samych nazw — nazwy wracają bez zmian. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
 }}

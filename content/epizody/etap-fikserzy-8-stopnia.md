@@ -38,5 +38,5 @@ Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym 
 }}
 
 {{opracowanie
-Opowieść stawia w tym etapie przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie etapu pokazuje zaś samych weteranów bez chuliganów i bez zbirów.
+Opowieść stawia w tym etapie przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie etapu pokazuje zaś samych weteranów, bez zbirów.
 }}

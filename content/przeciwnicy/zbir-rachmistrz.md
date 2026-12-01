@@ -26,6 +26,14 @@ Ma jeden cios: Nieporadne cięcie, czyli cięcie zadane bez wprawy — stąd „
 
 ## Starcia
 
+### Prolog
+
+{{opracowanie
+- [[prezentacja|Prezentacja]] — jeden w pierwszej walce po wyjściu z autobusu.
+- [[w-droge|W drogę]] — jeden, ci sami, którzy uciekli.
+- [[mozliwosci|Możliwości]] — jeden, po raz trzeci ta sama piątka.
+}}
+
 ### Canto I
 
 {{opracowanie
@@ -42,5 +50,5 @@ W etapach [[etap-trojka|Trójka]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fik
 ## Nazwa
 
 {{opracowanie
-„Rachmistrz” to ten, kto liczy — i rzeczywiście liczy: sekundy, pozycje, porażki. Czy rachmistrz to ten sam, którego Prolog nazywa [[chuligan-liczacy-liczby|Chuliganem Liczącym Liczby]], rozważa karta chuligana; opowieść nie łączy tych imion wprost.
+„Rachmistrz” to ten, kto liczy — i rzeczywiście liczy: sekundy, pozycje, porażki. Zestawienie Prologu nazywa go tak samo: Zbir-rachmistrz — nazwa nie zmienia się przez całą podróż.
 }}
