@@ -24,7 +24,7 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0012](0012-kronika-nie-mowi-o-sobie.md) | Kronika nie mówi o sobie ani żargonem mechanicznym — automatyczna brama języka | przyjęta (2026-11-25) |
 | [0013](0013-notatki-logi-i-swiaty-lustrzane-to-lore.md) | Notatki Dantego, logi Anomalii, akta Grzeszników i Światy Lustrzane jako materiał opowieści bez rachunków walki | przyjęta (2026-11-25) |
 | [0014](0014-dziennik-i-jak-czytac-kronike.md) | Dziennik *Ostatnio opowiedziane* (`co-nowego.md`) oraz przewodnik *Jak czytać kronikę* | przyjęta (2026-11-25) |
-| [0015](0015-sesja-galaz-pr-i-podglad.md) | Rytuał sesji: jedna sesja = jedna gałąź = jeden PR, stały podgląd na żywo i audyt poprzednika | przyjęta (2026-11-25) |
+| [0015](0015-sesja-galaz-pr-i-podglad.md) | Rytuał sesji: jedna sesja = jedna gałąź = jeden PR, stały podgląd na żywo i audyt poprzednika | przyjęta (2026-11-25); p. 3 zastąpiony przez [0029](0029-rytual-sesji-audyt-i-petla-jakosci.md) |
 | [0016](0016-wskazowki-walki-jako-zrodlo-nazw.md) | Wskazówki towarzyszące walce: osobne archiwum, z którego bierzemy tylko nazwy i obrazy świata | przyjęta (2026-11-27); p. 1 zastąpiony przez [0020](0020-dostawa-mieszana.md) |
 | [0017](0017-akta-grzesznikow-na-kartach-encji.md) | Akta Grzeszników: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-27) |
 | [0018](0018-piosenki-na-kartach-encji.md) | Teksty piosenek: osobne archiwum, w całości zacytowane na kartach encji | przyjęta (2026-11-28) |
@@ -38,3 +38,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0026](0026-przeciwnicy-i-anomalie-na-osobnych-stronach.md) | Przeciwnicy i Anomalie na osobnych stronach: dwa nowe typy, dwa działy i brama „każdy przeciwnik ma kartę” | przyjęta (2026-11-30) |
 | [0027](0027-strazniki-dlugosci-stron.md) | Strażnik długości stron: próg uwagi, limit i podział zamiast puchnięcia (`npm run dlugosc`) | przyjęta (2026-12-01) |
 | [0028](0028-podstrony-podrozy-i-archiwum-dziennika.md) | Podróż postaci na podstronach rozdziałów, dziennik z archiwum | przyjęta (2026-12-01) |
+| [0029](0029-rytual-sesji-audyt-i-petla-jakosci.md) | Rytuał sesji: PR na starcie, audyt w czterech częściach i Pętla Jakości | przyjęta (2026-12-01) |
