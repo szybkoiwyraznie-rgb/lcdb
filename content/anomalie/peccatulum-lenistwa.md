@@ -31,6 +31,10 @@ Walczy na pierwszym piętrze Filii D-02, w Korytarzu izolatek 2, razem z dwoma P
 
 ## Nazwa
 
+{{kwerenda
+*Peccatulum* po łacinie znaczy tyle co *grzeszek* — drobny występek. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
+}}
+
 {{model
-Obżarstwo, lenistwo i gniew należą do grzechów głównych. Skoro *peccatulum* znaczy *grzeszek*, każde z tych stworzeń jest jakby małym grzechem z własnym imieniem. Opowieść nie wyjaśniła, ile jest ich rodzajów.
+Obżarstwo, lenistwo i gniew należą do grzechów głównych. Każde z tych stworzeń jest jakby małym grzechem z własnym imieniem. Opowieść nie wyjaśniła, ile jest ich rodzajów.
 }}

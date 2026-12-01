@@ -115,6 +115,14 @@ Nikt z Grzeszników nie dziwi się wyjaśnieniom Faust. Rodion zazdrości autobu
 
 ## Nawiązania literackie i kulturowe
 
+{{kwerenda
+Enkefaliny to w biologii człowieka naturalne peptydy o działaniu opioidowym, czyli substancje łagodzące ból, wytwarzane w układzie nerwowym, także w mózgu i rdzeniu kręgowym. {{zrodlo tytul="Enkephalin — Wikipedia" adres="https://en.wikipedia.org/wiki/Enkephalin" data="2026-12-01"}}
+}}
+
+{{kwerenda
+Słowo *lobotomia* oznacza zabieg chirurgiczny na mózgu. {{zrodlo tytul="Lobotomy — Wikipedia" adres="https://en.wikipedia.org/wiki/Lobotomy" data="2026-12-01"}}
+}}
+
 {{model
-Enkefaliny to w biologii człowieka naturalne peptydy o działaniu opioidowym, czyli substancje łagodzące ból, wytwarzane w układzie nerwowym, także w mózgu i rdzeniu kręgowym. Nazwa paliwa Mephistophelesa i miejsce, z którego się je wydobywa, odpowiadają więc sobie. Słowo *lobotomia* oznacza z kolei zabieg chirurgiczny na mózgu. Opowieść nie mówi, jak Enkefalinę pozyskiwała sama L Corp., bo Ishmael wspomina tylko o Osobliwości. Nazwa firmy zestawiona z paliwem wydobywanym z mózgu i tak budzi to skojarzenie.
+Nazwa paliwa Mephistophelesa i miejsce, z którego się je wydobywa, odpowiadają więc sobie. Opowieść nie mówi, jak Enkefalinę pozyskiwała sama L Corp., bo Ishmael wspomina tylko o Osobliwości. Nazwa firmy zestawiona z paliwem wydobywanym z mózgu i tak budzi to skojarzenie.
 }}

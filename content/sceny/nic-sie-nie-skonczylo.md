@@ -11,6 +11,7 @@ postacie: [gregor, ryoshu]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [g-corp, rozbici-zolnierze]
+watki: [wojna-gniazd]
 tagi: [loch, wojna, g-corp, robactwo]
 sekcje_analizy:
   - "Kierownik działu Gregor → Byłem twoim dyrektorem"

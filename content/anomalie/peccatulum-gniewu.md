@@ -31,6 +31,10 @@ Na pierwszym piętrze Filii D-02, w Korytarzu izolatek 2, walczy razem z dwoma P
 
 ## Nazwa
 
+{{kwerenda
+*Peccatulum* to po łacinie *grzeszek* — drobny występek. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
+}}
+
 {{model
-*Peccatulum* to po łacinie *grzeszek*, a gniew należy do grzechów głównych, jak obżarstwo i lenistwo z nazw pozostałych stworzeń. Wybuchowy Gniew to cios, który sam nazywa swój grzech.
+Gniew należy do grzechów głównych, jak obżarstwo i lenistwo z nazw pozostałych stworzeń. Wybuchowy Gniew to cios, który sam nazywa swój grzech.
 }}

@@ -11,7 +11,7 @@ postacie: [rodion, dante, gregor, ishmael, yuri, outis, heathcliff, faust, tomah
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [g-corp]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, wojna-gniazd]
 pojecia: [zlote-galezie, glebia-jazni, anomalie]
 tagi: [loch, wojna, g-corp, pamiec, galaz]
 sekcje_analizy:

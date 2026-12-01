@@ -132,6 +132,6 @@ W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają ty
 
 ## Imię
 
-{{model
-Dante Alighieri (1265–1321) jest autorem i zarazem bohaterem [[boska-komedia|Boskiej komedii]] — wędrowcem, który w pierwszych wersach poematu budzi się zagubiony w ciemnym lesie.
+{{kwerenda
+Dante Alighieri (1265–1321) jest autorem i zarazem bohaterem [[boska-komedia|Boskiej komedii]] — wędrowcem, który w pierwszych wersach poematu budzi się zagubiony w ciemnym lesie. {{zrodlo tytul="Dante Alighieri — Wikipedia" adres="https://en.wikipedia.org/wiki/Dante_Alighieri" data="2026-12-01"}}
 }}

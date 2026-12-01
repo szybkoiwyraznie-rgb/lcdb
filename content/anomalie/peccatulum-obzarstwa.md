@@ -33,6 +33,10 @@ Na pierwszym piętrze Filii D-02, w Korytarzu izolatek 1, Grzesznicy walczą z c
 
 ## Nazwa
 
+{{kwerenda
+*Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
+}}
+
 {{model
-*Peccatulum* to po łacinie zdrobnienie od *peccatum*, „grzech”, czyli *grzeszek*. Nazwa łączy się z Grzesznikami z autobusu i z grzechem obżarstwa. Te stworzenia potrafią tylko gryźć i żreć, jakby głód był całą ich naturą.
+Nazwa łączy się z Grzesznikami z autobusu i z grzechem obżarstwa. Te stworzenia potrafią tylko gryźć i żreć, jakby głód był całą ich naturą.
 }}

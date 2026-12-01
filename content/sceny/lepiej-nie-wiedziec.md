@@ -11,7 +11,7 @@ postacie: [yuri, charon, sinclair, rodion, don-quixote, gregor, dante, vergilius
 dzielnice: [zaulki, dystrykt-4, gniazda]
 miejsca: [mephistopheles]
 frakcje: [szczury]
-watki: [czego-laknie-mephistopheles]
+watki: [czego-laknie-mephistopheles, wojna-gniazd]
 sekcje_analizy:
   - "Przód i tył Mefiego → Lekcja czytania mapy"
   - "Nie dziecię → Smarkula"

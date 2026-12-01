@@ -138,6 +138,10 @@ W trującym gazie stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposa
 
 ## Pierwowzór
 
+{{kwerenda
+*Faust* to tytułowy bohater dramatu Johanna Wolfganga Goethego, uczony, który zawiera pakt z siłą nieczystą. Pierwsza część dramatu ukazała się w 1808 roku. {{zrodlo tytul="Faust (Goethe) — Wikipedia" adres="https://en.wikipedia.org/wiki/Faust_(Goethe)" data="2026-12-01"}}
+}}
+
 {{model
-Faust to tytułowy bohater dramatu Johanna Wolfganga Goethego, uczony, który zawiera pakt z siłą nieczystą ([[faust-goethego|Faust]]). Autobus Faust nosi imię Mephistophelesa, z którym zawarł pakt bohater Goethego.
+Autobus Faust nosi imię Mephistophelesa, z którym zawarł pakt bohater Goethego ([[faust-goethego|Faust]]).
 }}

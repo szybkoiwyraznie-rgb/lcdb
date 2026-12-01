@@ -1,3 +1,7 @@
+## 2026-12-01 — Wojna Gniazd i Wojna Dymna
+
+Wojenna przeszłość Gregora wyłania się z kilku scen w jeden ciąg: [[wojna-gniazd|Wojna Gniazd i Wojna Dymna]]. W autobusie Gregor przyznaje, że Gniazda „toczyły kiedyś ze sobą wojny” i że „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”. W Zaułkach i w filii weterani G Corp. poznają w nim twarz z plakatów i wyrzucają mu ucieczkę oraz przywileje; dawny dyrektor mówi, że wojna skończyła się dziesięć lat temu tylko dla Gregora, a w Głębi Jaźni stoi napis: W samym środku Wojny Dymnej. Wątek domyka się pytaniem, czy Wojna Dymna to ta sama wojna, którą Gniazda toczyły kiedyś ze sobą.
+
 ## 2026-12-01 — Canto I: Filia D-02, Głębia Jaźni
 
 Dalszy ciąg etapu [[etap-filia-d-02|Filia D-02]]. Piętro niżej [[gregor|Gregor]] otwiera drzwi izolatki, a złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. [[faust|Faust]] mówi, że Złota Gałąź jest blisko i że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora”. Gregorowi salutuje dawny podwładny z G Corp., [[tomah|Tomah]] ([[moje-wspomnienia|Moje wspomnienia]]). Gregor opowiada koszmar o niebieskim pokoju i jabłku, które musiał przeciąć, aż usłyszał: „Operacja się powiodła” i życzenia z okazji piętnastych urodzin ([[kroje-jablka|Kroję jabłka]]). Tomahowi wyrastają skrzydła i czułki. Gregor mówi, że nigdy nie chciał „Ani modyfikacji, ani wojny”, a Yuri przyznaje, że zgoda na ofiary z ludzi była w kontrakcie L Corp. ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).

@@ -101,6 +101,10 @@ W trującym gazie zaczyna swoje rycerskie „Któż bez trudów stoczył bój…
 
 ## Pierwowzór
 
+{{kwerenda
+*Don Quixote* to oryginalne, dawne hiszpańskie zapisanie imienia bohatera powieści Miguela de Cervantesa, wydanej w dwóch częściach w latach 1605–1615. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-01"}}
+}}
+
 {{model
-Don Quixote to oryginalne (dawne hiszpańskie) zapisanie imienia [[don-kichot|Don Kichota]], bohatera powieści Miguela de Cervantesa (1605–1615) — szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
+Don Quixote to imię [[don-kichot|Don Kichota]], szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
 }}

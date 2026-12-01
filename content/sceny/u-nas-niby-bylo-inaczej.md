@@ -11,6 +11,7 @@ postacie: [gregor, yuri, tomah, rodion, outis, dante, heathcliff, faust, ishmael
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [g-corp, lobotomy-corporation]
+watki: [wojna-gniazd]
 pojecia: [glebia-jazni, anomalie]
 tagi: [wojna, g-corp, l-corp, pamiec, robactwo, kontrakt, ofiara]
 sekcje_analizy:
