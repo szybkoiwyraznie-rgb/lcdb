@@ -1,0 +1,56 @@
+---
+typ: pojecie
+slug: glebia-jazni
+tytul: Głębia Jaźni
+rodzaj: zjawisko
+postacie: [faust, gregor, yuri, ishmael, tomah]
+frakcje: [g-corp]
+miejsca: [filie-l-corp]
+watki: [skarb-u-kresu-piekla]
+tagi: [pamiec, galaz]
+utworzono: 2026-12-01
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Gregor:** Co tu się dzieje, Faust? Przecież to…
+**Gregor:** …moje wspomnienia.
+**Faust:** Ściśle mówiąc, Głębia Jaźni.
+**Faust:** Ścieżka, która biegnie przez pańskie serce. Innymi słowy…
+**Faust:** …weszliśmy do wnętrza serca pana Gregora.
+:::
+}}
+
+{{opracowanie
+W [[filie-l-corp|filii L Corp.]] [[gregor|Gregor]] otwiera drzwi izolatki Anomalii i patrzy w „rozlewający się złoty blask”. Grzesznicy stają nagle na polu bitwy Wojny Dymnej, którą Gregor przeżył. Gregor mówi, że to jego wspomnienia. [[faust|Faust]] poprawia: „Ściśle mówiąc, Głębia Jaźni”, czyli „Ścieżka, która biegnie przez pańskie serce” ([[moje-wspomnienia|Moje wspomnienia]]). Jaźń to człowiek sam w sobie, jego wnętrze. Głębia Jaźni to najgłębsza część tego wnętrza.
+}}
+
+## Serce, nie wspomnienia
+
+{{dostawa
+:::zapis
+**Faust:** To, co widzimy, może nieco odbiegać od faktów.
+**Faust:** To ścieżka, którą wytyczyły nie ‘wspomnienia’, lecz ‘serce’ pana Gregora.
+**Yuri:** …Czyli w jego sercu towarzysze broni zostali właśnie tacy.
+:::
+}}
+
+{{opracowanie
+Głębia Jaźni nie pokazuje przeszłości taką, jaka była. Faust mówi, że to, co widać, „może nieco odbiegać od faktów”. Ścieżkę wytyczyło „serce” Gregora, a nie jego „wspomnienia”. Dawny towarzysz broni [[tomah|Tomah]] zamienia się na ich oczach w stwora ze skrzydłami i czułkami. [[yuri|Yuri]] rozumie to tak: „…Czyli w jego sercu towarzysze broni zostali właśnie tacy” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+{{opracowanie
+Wspomnienie też się zmienia. Gdy Grzesznicy wracają na to samo pole bitwy, Yuri mówi: „To samo miejsce co przedtem. Tylko trochę się zmieniło”. Tomah powtarza te same słowa, ale z inną drobną zmianą ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). W Głębi rośnie też „ciśnienie psychiczne”: Yuri robi się niedobrze, a Faust urywa w pół zdania ([[kroje-jablka|Kroję jabłka]]).
+}}
+
+## Droga do Złotej Gałęzi
+
+{{opracowanie
+Gdy Heathcliff pyta, czy wpadli w pułapkę, Faust odpowiada: „Nie. Zdaje się, że trafiliśmy na właściwą drogę”. Niedaleko jest „esencja technologii, której szukamy”, czyli [[zlote-galezie|Złota Gałąź]] ([[moje-wspomnienia|Moje wspomnienia]]). Do Głębi Jaźni prowadził złoty blask z izolatki. Droga do Gałęzi biegnie więc przez serce jednego z Grzeszników.
+}}
+
+{{model
+Złota Gałąź jest blisko, a blask, który przeniósł Grzeszników, był złoty. Może to Gałąź otworzyła drogę do serca Gregora. Opowieść nie mówi jednak, czym jest złoty blask ani dlaczego droga prowadzi akurat przez Gregora. [[vergilius|Vergilius]] patrzył na Gregora, gdy mówił, że każdy, kto szuka Gałęzi, „ma pewnie inne życzenie” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}

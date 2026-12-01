@@ -4,7 +4,7 @@ slug: g-corp
 tytul: G Corp.
 rodzaj: korporacja
 skrot: G Corp.
-postacie: [gregor, faust, ishmael, vergilius, outis, yuri, heathcliff]
+postacie: [gregor, faust, ishmael, vergilius, outis, yuri, heathcliff, tomah]
 epizody: [etap-szkodniki, etap-filia-d-02]
 dzielnice: [zaulki, dystrykt-4]
 watki: [skarb-u-kresu-piekla]
@@ -103,4 +103,18 @@ Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która �
 
 {{opracowanie
 Gregor mówi, że „wojna skończyła się dziesięć lat temu”. Dyrektor odpowiada: „Nic się nie skończyło” i „My wciąż stoimy w samym jej środku”. Dla porzuconych żołnierzy wojna G Corp. trwa dalej: dyrektor wciąż ma „moich ludzi”, a zdrajcę wciąż czeka ten sam wyrok co „Na polu bitwy”. Umierając, mówi, że wszyscy, i on, i Gregor, są „tylko… obrzydliwym robactwem…” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+## Wojna Dymna
+
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. [[outis|Outis]] rozpoznaje czas po „pstrokatych, krzykliwych flagach, którymi każdy obnosi się z przynależnością”: to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”. Tak nazywa się więc wojna, w której walczyło G Corp. Jest tam bomba, od której, jak ostrzega żołnierz, „błyskawicznie się zestarzejecie”, i ludzie „z sąsiedniego Gniazda”, którzy „nie mogą teraz nawet chodzić bez laski” ([[moje-wspomnienia|Moje wspomnienia]]; [[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+{{opracowanie
+Na polu bitwy salutuje Gregorowi [[tomah|Tomah]] z działu konserwacji biomimetyki, „Pracownik szeregowy drugiej klasy”, który ma „augmentację nóg”. Gregora, jak mówi, „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i dzięki temu Gregor „prawie nie ma skutków ubocznych”. Tomah chce go widzieć na czele, „ze sztandarem G Corp.”. Na pytanie [[yuri|Yuri]], czy wszyscy pracownicy przeszli operację, Gregor odpowiada: „…Większość”. Czy za zgodą, nie mówi. Pyta tylko, czy pracownicy L Corp. zgadzali się na ofiary z ludzi ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+{{opracowanie
+Gregor wspomina też niebieski pokój, ludzi w niebieskich kitlach i jabłko, które musiał przeciąć, zanim kobiecy głos ogłosił: „Operacja się powiodła”. Było to w jego piętnaste urodziny ([[kroje-jablka|Kroję jabłka]]). Jeśli to była operacja w G Corp., to firma operowała także dzieci. Opowieść nie mówi wprost, gdzie była ta sala.
 }}

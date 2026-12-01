@@ -34,6 +34,10 @@ Walczy w Korytarzach izolatek 4 i 5. Raz dwie Lalki walczą razem z dwoma [[pecc
 Glina i lalka to coś ulepionego na kształt człowieka. Zaraz po tych walkach Grzesznicy spotykają postać „z głową posągu”, a [[outis|Outis]] mówi o niej: „Tam jest jeszcze jeden taki jak wcześniej” ([[twoja-kolej-losowac|Twoja kolej losować]]). Może to Lalki z Gliny Zagłady były tymi „wcześniej”. Opowieść tego nie mówi.
 }}
 
+{{opracowanie
+Na drugim piętrze, w Aneksie kuchennym, gliniane laleczki grzebią w zwłokach, a „Nieustanne głosy żądające ofiary dzwonią w uszach”. Nieopodal umiera człowiek. Jeśli Grzesznicy go nie poświęcą, rzucają się na nich trzy Lalki. W Bloku Anomalii krytycznych dwie Lalki walczą u boku [[kalendarz-zaglady|Kalendarza Zagłady]], a kolejne przychodzą jako wsparcie razem z [[plonaca-lalka-z-gliny-zaglady|Płonącymi Lalkami z Gliny Zagłady]]. Opowieść nie pokazała tych walk.
+}}
+
 ## Nazwa
 
 {{model

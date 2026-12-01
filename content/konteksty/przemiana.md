@@ -56,3 +56,9 @@ Gregor Samsa staje się owadem raz, jednego ranka. Gregor z autobusu zmienia si�
 {{opracowanie
 [[faust|Faust]] nazywa nakładanie [[tozsamosci|Tożsamości]] „swego rodzaju odrodzeniem i przemianą”. Gregor powtarza samo to słowo i nic więcej nie dodaje ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
+
+## Pewnego ranka
+
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregor]] opowiada koszmar. Zaczyna jak Kafka: „Miałem chyba kiedyś niespokojny, koszmarny sen”. Kończy zdaniem, które przypomina otwarcie noweli: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. U Kafki ojciec rzuca w syna jabłkami. W koszmarze Gregora z autobusu musiał on przeciąć kołyszące się jabłko, a po operacji usłyszał, że ma odtąd „Kroić jabłka, które masz przed sobą” ([[kroje-jablka|Kroję jabłka]]).
+}}

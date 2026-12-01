@@ -117,6 +117,14 @@ Gdy zegar znów działa, prosi Dantego: „To niech pan szybko cofnie zegar. Chy
 Na dolnym piętrze pierwsza czuje zapach trucizny: „Zaraz… Co to za zapach?”. Gdy Yuri pyta, czy to grzech, że przeżyła, a Gregor odpowiada: „Grzech. Tutaj owszem”, Ishmael kaszle: „Khe, khe. To akurat zabolało, Gregor…”, i opuszcza głowę ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta, co się dzieje bez ofiary z człowieka, i dopowiada koniec historii: ostatni ocalały włożył na głowę posąg i „myślał, że uniknie złożenia w ofierze” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] nie rozumie, co widzi: „Słyszałam, że modyfikacjom poddano wszystkich pracowników, ale chyba nie były aż tak paskudne” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Wie więc coś o [[g-corp|G Corp.]] i jego pracownikach.
+}}
+
+{{opracowanie
+W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
+}}
+
 ## Relacje
 
 {{opracowanie

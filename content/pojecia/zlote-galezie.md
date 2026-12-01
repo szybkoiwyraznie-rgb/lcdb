@@ -61,3 +61,9 @@ Schodząc do filii, Dante pyta: „I czy zdołamy bez szwanku odbić Złotą Ga�
 {{opracowanie
 Po pierwszej walce z Anomalią [[faust|Faust]] ostrzega: „Im więcej Złotych Gałęzi odzyskamy, tym słabsze będzie to tłumienie”. Chodzi o [[tlumienie-qliphoth|Tłumienie Qliphoth]], siłę, która osłabia Anomalie. Każda odzyskana Gałąź utrudni więc dalszą drogę. [[ishmael|Ishmael]] dodaje: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Faust mówi też: „Kiedy tylko znajdziemy Złotą Gałąź, i tak będziemy musieli wrócić”, bo łączność z firmą jest tylko z [[mephistopheles|Mephistophelesa]] ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
+
+## Przez serce Gregora
+
+{{opracowanie
+Na trzecim piętrze Filii D-02 złoty blask z izolatki przenosi Grzeszników na pole bitwy Wojny Dymnej. [[heathcliff|Heathcliff]] pyta, czy to pułapka. Faust odpowiada: „Nie. Zdaje się, że trafiliśmy na właściwą drogę” i „Niedaleko stąd jest esencja technologii, której szukamy”. Ishmael upewnia się: „Złota Gałąź?”, a Faust potwierdza: „Tak”. Droga do Gałęzi prowadzi przez [[glebia-jazni|Głębię Jaźni]], bo, jak mówi Faust, „weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+}}

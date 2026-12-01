@@ -1,3 +1,11 @@
+## 2026-12-01 — Canto I: Filia D-02, Głębia Jaźni
+
+Dalszy ciąg etapu [[etap-filia-d-02|Filia D-02]]. Piętro niżej [[gregor|Gregor]] otwiera drzwi izolatki, a złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. [[faust|Faust]] mówi, że Złota Gałąź jest blisko i że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora”. Gregorowi salutuje dawny podwładny z G Corp., [[tomah|Tomah]] ([[moje-wspomnienia|Moje wspomnienia]]). Gregor opowiada koszmar o niebieskim pokoju i jabłku, które musiał przeciąć, aż usłyszał: „Operacja się powiodła” i życzenia z okazji piętnastych urodzin ([[kroje-jablka|Kroję jabłka]]). Tomahowi wyrastają skrzydła i czułki. Gregor mówi, że nigdy nie chciał „Ani modyfikacji, ani wojny”, a Yuri przyznaje, że zgoda na ofiary z ludzi była w kontrakcie L Corp. ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+
+[[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Na jej stronie są wszystkie jej słowa, od „Mówcie mi Ishmael” po „…Kto zignorował, co mówiłam, i rzucił się prosto przed siebie?”. Nowe są karty Tomaha i Głębi Jaźni. Zestawienie przeciwników etapu sięga teraz trzeciego piętra. Doszły anomalie [[kalendarz-zaglady|Kalendarz Zagłady]] i [[plonaca-lalka-z-gliny-zaglady|Płonąca Lalka z Gliny Zagłady]] oraz przeciwnik [[rozpaczajacy-zolnierz-ze-wspomnien|Rozpaczający Żołnierz Ze Wspomnień]]. Przy [[g-corp|G Corp.]] opisano Wojnę Dymną, a przy [[przemiana|Przemianie]] jabłka z koszmaru Gregora.
+
+Jedna hipoteza się wzmocniła: że Gregor walczył w wojnie Gniazd (90 → 95). Nowe hipotezy: czy kobietą, która operowała Gregora, jest dyrektorka Hermann (70), i czy Kalendarz Zagłady to Anomalia, której zasypani pracownicy składali ofiary (55).
+
 ## 2026-11-30 — Canto I: Filia D-02, losowanie
 
 Dalszy ciąg etapu [[etap-filia-d-02|Filia D-02]]. Piętro niżej [[gregor|Gregora]] poznaje jego dawny dyrektor z [[g-corp|G Corp.]]: „…Kierownik działu Gregor?”. Wyrzuca mu ucieczkę i mówi, że dla jego ludzi wojna, która skończyła się dziesięć lat temu, wciąż trwa. Gregor przyznaje, że sprzedał medal, bo „Właściciel mieszkania naciskał o czynsz”, i kładzie umierającemu na piersi papieros pożyczony od [[ryoshu|Ryōshū]] ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).

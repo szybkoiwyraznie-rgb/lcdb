@@ -6,13 +6,13 @@ rozdzial: canto-i-nieprzynalezny
 kolejnosc: 11
 rodzaj: glowny
 status: rozegrane
-sceny: [smrod-z-podziemi, porzucone-robactwo, pioro-upadlego-skrzydla, podwladni-szkarlatnego-spojrzenia, gwiazda-prawdy, ja-zawsze-mialam-szczescie, anomalie-nie-umieraja, jeszcze-jedno-pietro-nizej, nic-sie-nie-skonczylo, trzeba-dalej-zyc, twoja-kolej-losowac]
-postacie: [dante, faust, yi-sang, sinclair, outis, rodion, gregor, yuri, ishmael, ryoshu, heathcliff, meursault, hopkins, aya, hong-lu, don-quixote, alex]
+sceny: [smrod-z-podziemi, porzucone-robactwo, pioro-upadlego-skrzydla, podwladni-szkarlatnego-spojrzenia, gwiazda-prawdy, ja-zawsze-mialam-szczescie, anomalie-nie-umieraja, jeszcze-jedno-pietro-nizej, nic-sie-nie-skonczylo, trzeba-dalej-zyc, twoja-kolej-losowac, moje-wspomnienia, kroje-jablka, u-nas-niby-bylo-inaczej]
+postacie: [dante, faust, yi-sang, sinclair, outis, rodion, gregor, yuri, ishmael, ryoshu, heathcliff, meursault, hopkins, aya, hong-lu, don-quixote, alex, tomah]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp, mephistopheles]
 frakcje: [lobotomy-corporation, g-corp, rozbici-zolnierze, limbus-company]
 watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda]
-pojecia: [anomalie, enkefalina, skrzydla, cofanie-zegara, zlote-galezie, tozsamosci, tlumienie-qliphoth, osobliwosc, zegarowa-glowa, fikserzy]
+pojecia: [anomalie, enkefalina, skrzydla, cofanie-zegara, zlote-galezie, tozsamosci, tlumienie-qliphoth, osobliwosc, zegarowa-glowa, fikserzy, glebia-jazni]
 tagi: [loch, l-corp, g-corp, anomalie, zdrada]
 utworzono: 2026-11-30
 ---
@@ -67,10 +67,18 @@ Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex w 
 W tej części drogi Heathcliff przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Z Kierownikiem chce rozmawiać tylko „na pięści”.
 }}
 
+{{opracowanie
+Piętro niżej [[gregor|Gregor]] słyszy coś, czego nie słyszą inni, i otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. [[faust|Faust]] mówi, że w pobliżu jest Złota Gałąź i że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora”. Gregorowi salutuje dawny podwładny z G Corp., [[tomah|Tomah]] ([[moje-wspomnienia|Moje wspomnienia]]). Gregor opowiada koszmar o niebieskim pokoju, jabłku i operacji w dniu piętnastych urodzin ([[kroje-jablka|Kroję jabłka]]). Tomah przemienia się w stwora ze skrzydłami i czułkami. Gregor mówi, że nigdy nie chciał „Ani modyfikacji, ani wojny”, a [[yuri|Yuri]] przyznaje, że zgoda na ofiary z ludzi była w kontrakcie L Corp. ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+{{opracowanie
+W tej części drogi [[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Wroga, który pada, żegna słowami: „Idzie na dno”.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
-Pełne zestawienie przeciwników etapu prowadzi przez loch po kolei: dwa piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
+Pełne zestawienie przeciwników etapu prowadzi przez loch po kolei: trzy piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
 }}
 
 {{opracowanie
@@ -79,4 +87,12 @@ Na pierwszym piętrze zaczyna się od trzech walk z [[rozbici-zolnierze|Rozbitym
 
 {{opracowanie
 Na drugim piętrze, w Poczekalni dla personelu, czeka [[byly-szef-wydzialu-g-corp|Były Szef Wydziału G Corp.]] z trzema Rozbitymi Żołnierzami. To dyrektor, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). W Korytarzach izolatek 4 i 5 Grzesznicy walczą z [[lalka-z-gliny-zaglady|Lalkami z Gliny Zagłady]], raz razem z Peccatulum Gniewu ([[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+Dalej na drugim piętrze, w Aneksie kuchennym, gliniane laleczki domagają się ofiary z umierającego człowieka. Piętro kończy się w Bloku Anomalii krytycznych walką z [[kalendarz-zaglady|Kalendarzem Zagłady]], przy którym walczą Lalki z Gliny Zagłady i [[plonaca-lalka-z-gliny-zaglady|Płonące Lalki z Gliny Zagłady]]. W trakcie walki trzeba go trzy razy uspokoić podarunkiem.
+}}
+
+{{opracowanie
+Na trzecim piętrze, na Linii obrony 23-7, walczą [[rozpaczajacy-zolnierz-ze-wspomnien|Rozpaczający Żołnierze Ze Wspomnień]] razem z Zaciętymi Rozbitymi Żołnierzami. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”
 }}

@@ -435,6 +435,24 @@ test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami 
   assert.match(reg.sprawdzGranicePrzeciwnikow('x-przeciwnicy.md', tekst, sceny, { ostatnia_scena: 'b' })[0], /nie wskazuje etapu/);
 });
 
+test('sam znacznik bez treści („--- IDs ---”) jest etykietą następnego bloku, nie osobną sekcją (LC_1_11d, ADR 0020)', () => {
+  const dostawa = [
+    '**Gregor:** Znowu w samym środku pola bitwy…', '', '--- DEPLOYMENT ---', '', '**Spotkanie 12 · Walka**', '',
+    '#### Rozpaczający Żołnierz Ze Wspomnień', '', '##### Umiejętność: Pchnięcie (×3)', '', '--- IDs ---', '',
+    '# Limbus Company — Ishmael: Identity', '', '### 0 Grzesznik LCB — Ishmael', '', '#### Kwestie', '',
+    '- **Pozyskanie Tożsamości:** Mówcie mi Ishmael.',
+  ].join('\r\n');
+  const sekcje = rozdzielDostawe(dostawa, { etapDomyslny: '1-11' });
+  assert.deepEqual(sekcje.map((s) => [s.rodzaj, s.od, s.do]), [
+    ['fabula', 1, 1],
+    ['przeciwnicy', 3, 9],
+    ['tozsamosc', 13, 19],
+  ]);
+  assert.ok(!sekcje[2].tekst.includes('--- IDs ---'));
+  // Znacznik na samym końcu dostawy nadal jest sekcją do decyzji — nic nie znika po cichu.
+  assert.equal(rozdzielDostawe('**Faust:** Tak.\n\n--- COŚ ---').at(-1).rodzaj, 'nieznany');
+});
+
 test('Notatki Dantego (ADR 0021) i dostawa nowego rozdziału: etap pod nagłówkiem drugiego stopnia, rozdział z nagłówka', () => {
   const dostawa = [
     '# Limbus Company — Canto I: Nieprzynależny', '', '*rok 984-01 · D Corp. · Dystrykt 4*', '',

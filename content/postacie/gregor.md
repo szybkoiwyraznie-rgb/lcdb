@@ -14,6 +14,13 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-12-01 20:00"
+    fragment: Podróż
+    zmiana: W Etapie 1-11 Grzesznicy wchodzą do Głębi Jaźni Gregora, na pole bitwy Wojny Dymnej, gdzie walczyło też sąsiednie Gniazdo.
+    pewnosc_poprzedniego: 90
+    pewnosc: 95
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W Zaułkach weterani z robaczymi głowami poznają jego twarz ([[cudze-wspomnienia|Cudze wspomnienia]]). W filii Podły weteran nazywa go zdrajcą, bo salutował jego plakatowi, a Gregor drwi: „Aha, to ty byłeś na froncie”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę”, a Gregor odpowiada: „…Mnie też porzucili” ([[porzucone-robactwo|Porzucone robactwo]]). Gregor był żołnierzem G Corp. w wojnie, którą G Corp. przegrało. Jedyne wojny, o których dotąd była mowa, to te, które „Gniazda toczyły kiedyś ze sobą”, i Gregor zna je z bliska. Opowieść nie mówi jednak wprost, że G Corp. przegrało właśnie wojnę Gniazd.
   - data: "2026-11-30 23:30"
     fragment: Portret
     zmiana: W Etapie 1-11 dawny dyrektor nazywa Gregora kierownikiem działu, mówi o jego ucieczce z G Corp., a Gregor przyznaje, że sprzedał medal i że wojna skończyła się dziesięć lat temu.
@@ -113,8 +120,8 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 Gdy Vergilius oznajmia, że nie zejdzie z nimi do filii, bo byłaby to „wycieczka krajoznawcza”, Gregor tłumaczy to po swojemu: „…Krótko mówiąc: idźcie, dajcie się porządnie obić i posiekać” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
-{{model pewnosc=90 pytanie="Czy Gregor walczył w wojnie Gniazd?"
-Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W Zaułkach weterani z robaczymi głowami poznają jego twarz ([[cudze-wspomnienia|Cudze wspomnienia]]). W filii Podły weteran nazywa go zdrajcą, bo salutował jego plakatowi, a Gregor drwi: „Aha, to ty byłeś na froncie”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę”, a Gregor odpowiada: „…Mnie też porzucili” ([[porzucone-robactwo|Porzucone robactwo]]). Gregor był żołnierzem G Corp. w wojnie, którą G Corp. przegrało. Jedyne wojny, o których dotąd była mowa, to te, które „Gniazda toczyły kiedyś ze sobą”, i Gregor zna je z bliska. Opowieść nie mówi jednak wprost, że G Corp. przegrało właśnie wojnę Gniazd.
+{{model pewnosc=95 pytanie="Czy Gregor walczył w wojnie Gniazd?"
+Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Weterani G Corp. poznają jego twarz i mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). W [[glebia-jazni|Głębi Jaźni]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”, a Gregor pyta: „Cz-czemu znowu…” ([[moje-wspomnienia|Moje wspomnienia]]). Tomah krzyczy, że ludzie „z sąsiedniego Gniazda” nie mogą już chodzić bez laski, a Yuri pyta: „W tamtym Gnieździe wszyscy pracownicy… przeszli operację?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Gregor walczył więc w Wojnie Dymnej, a G Corp. miało w niej swoje Gniazdo. Opowieść nie mówi jednak wprost, czy Wojna Dymna to ta sama wojna, którą Gniazda „toczyły kiedyś ze sobą”.
 }}
 
 {{opracowanie
@@ -131,6 +138,18 @@ Piętro niżej z ciemności wychodzi weteran z odznaką i pyta: „…Kierownik 
 
 {{opracowanie
 Gdy Hopkins zostawia ich w trującym gazie, Gregor wyjmuje maskę przeciwgazową, którą wziął po śmierci Ayi: „Ech, wziąłem to, żeby ci dać pamiątkę po niej…”. Oddaje ją Yuri, choć sam się dusi, i uspokaja ją: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Na pytanie Yuri, czy przeżycie to grzech, odpowiada: „Kh… Grzech. Tutaj owszem”. Zaraz jednak dodaje: „Trzeba dalej żyć, bezczelnie i uparcie” i „jak będziesz się obwiniać o każdą rzecz z osobna… serce ci tego nie wytrzyma…”. Potem przestaje oddychać ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+}}
+
+{{opracowanie
+Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+}}
+
+{{opracowanie
+Na środkowym froncie opowiada swój koszmar: niebieskie ściany, czerwone jabłko i ludzi w niebieskich kitlach, którzy w kółko tłumaczyli mu, że wystarczy je przeciąć. W końcu się poddał. Kobiecy głos ogłosił: „Operacja się powiodła” i złożył mu życzenia z okazji piętnastych urodzin. Gregor mówi: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. Teraz kroi jabłka i wie, że „wciąż tkwiłem w samym środku koszmaru” ([[kroje-jablka|Kroję jabłka]]).
+}}
+
+{{opracowanie
+Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.”. Gregor odpowiada: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Gdy Yuri pyta, czy pracowników operowano za zgodą, Gregor pyta ją, czy pracownicy L Corp. zgadzali się na ofiary z ludzi. Yuri przyznaje, że zgoda była w kontrakcie, o którym nie wiedzieli, a Gregor kończy: „…U nas niby było inaczej?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
 }}
 
 ## Relacje
@@ -175,4 +194,8 @@ Gregor to imię Gregora Samsy, bohatera *Przemiany* Franza Kafki (1915). Komiwoj
 
 {{model
 Robacza ręka i akta, według których jego ciało „zmienia się w tkankę owada”, zbliżają Gregora do jego imiennika. W autobusie Gregor powtarza w zamyśleniu właśnie to słowo: „Przemiana, co…”.
+}}
+
+{{opracowanie
+W [[glebia-jazni|Głębi Jaźni]] Gregor mówi o sobie słowami bliskimi pierwszego zdania noweli: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. Zaczyna od snu, tak jak Kafka: „Miałem chyba kiedyś niespokojny, koszmarny sen”. U Kafki ojciec rzuca w syna jabłkami. U Gregora z autobusu jabłka wracają w koszmarze o operacji ([[kroje-jablka|Kroję jabłka]]).
 }}

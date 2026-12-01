@@ -125,6 +125,9 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     const koniec = k + 1 < poczatki.length ? poczatki[k + 1].start : wiersze.length;
     const tekst = przytnij(wiersze.slice(start, koniec)).tekst;
     if (tekst.trim() === '') return;
+    // Sam znacznik bez treści (LC_1_11d: „--- IDs ---” tuż nad „# Limbus Company — Ishmael: Identity”)
+    // to tylko etykieta następnego bloku, a nie osobny materiał. Pomijamy go, gdy po nim coś jeszcze stoi.
+    if (ZNACZNIK_RE.test(tekst.trim()) && k + 1 < poczatki.length) return;
     const rodzaj = rozpoznajRodzajSekcji(tekst);
     const poprzedni = kawalki.at(-1);
     if (miekka && poprzedni && poprzedni.rodzaj === rodzaj) poprzedni.koniec = koniec;
