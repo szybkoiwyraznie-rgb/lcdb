@@ -92,3 +92,47 @@ Na drugim piętrze, w Poczekalni dla personelu, czeka [[dyrektor-z-dawnego-g-cor
 {{opracowanie
 Na trzecim piętrze, na Linii obrony 23-7, walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] razem z [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem z dawnego G Corp.]]. Wśród nich dochodzą jeszcze Zgorzkniały i Zahartowany weterani z niższych pięter. W sektorach anomalii znów grasują wszystkie trzy Peccatula, a na samym końcu Linii obrony stoi [[zloty-jablko|Złote Jabłko]] — ostatni boss lochu. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”
 }}
+
+## Pieśń Credit
+
+{{dostawa
+:::zapis
+Stare dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko pył popiołu  
+Biegłem bez wytchnienia  
+Te minione czasy, które cisnęły mi gardło  
+Czy i tęsknić będę za nimi?  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+Z tym, co mi teraz czasu zostało  
+Muszę ruszać krokiem naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Muszę wyglądać niczym świeca  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze
+:::
+}}
+
+{{opracowanie
+Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadna postać w scenie i tekst nie wskazuje śpiewającego. Zaczyna się od słów „Stare dni ganiających za cieniami / Pozostają tylko próżne wspomnienia”, a kończy na „Wszystko dobrze”. Piosenka odchodzi razem z autobusem: Charon odpowiada „Brum-brum.” i „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Rzucono mnie w burzliwe dni” odpowiada wyprawie, na którą Vergilius wysyła Grzeszników razem z Fikserami ([[kim-jest-vergilius|Kim jest Vergilius?]]). „Muszę ruszać krokiem naprzód” brzmi jak odpowiedź Gregora na pytanie, jak uciekać przed dłonią z nieba: „może odpowiedzią jest przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). „Te minione czasy, które cisnęły mi gardło” wraca do jego wspomnień z pola bitwy i plakatu, na którym „Wojna się skończyła” ([[wojna-sie-skonczyla|Wojna się skończyła]]). „Z tym, co mi teraz czasu zostało” pada w świecie, w którym Dante cofa czas, żeby wskrzesić Grzeszników ([[cofanie-zegara|Cofanie zegara]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy piosenka mówi głosem Grzeszników?"
+Śpiewający mówi o starych dniach, o tym, że „cisnęły mi gardło”, i o konieczności patrzenia naprzód: „Muszę ruszać krokiem naprzód / Płonąc, aż we mnie nic nie zostanie”. Pasuje to do kogoś, kto przeszedł przez wojnę i koszmar, jak Grzesznicy w Canto I. Tekst jest jednak w liczbie pojedynczej, a żadna postać nie śpiewa go w scenie. Opowieść nie wskazuje śpiewającego.
+}}
