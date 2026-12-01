@@ -325,6 +325,16 @@ test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigd
   // Liczby nie są nazwami — nigdy nie trafiają do listy.
   assert.ok(!nazwyPrzeciwnikow(tekst).some((n) => /\d/.test(n)));
 
+  // „(wariant 2)” w nagłówku to etykieta odmiany, nie część nazwy (LC_1_11e, ADR 0020 p. 10).
+  const tekstWarianty = [
+    '### Etap 1-2 · Dance Time', '', '#### Zbir-rachmistrz (wariant 2)', '', '##### Umiejętność: Nieporadne cięcie (×3)', '',
+    '#### Peccatulum Gulae (wariant 3)', '',
+  ].join('\n');
+  const warianty = rozbierzPrzeciwnikow(tekstWarianty);
+  assert.deepEqual(warianty[0].przeciwnicy.map((p) => p.nazwa), ['Zbir-rachmistrz', 'Peccatulum Gulae']);
+  assert.deepEqual(warianty[0].przeciwnicy[0].umiejetnosci, ['Nieporadne cięcie']);
+  assert.deepEqual(nazwyPrzeciwnikow(tekstWarianty), ['Zbir-rachmistrz', 'Nieporadne cięcie', 'Peccatulum Gulae']);
+
   // Nazwa musi paść dosłownie (w mianowniku) w treści którejś karty.
   assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A” tnie „Rąbanką”.']), ['Rąbanka', 'Obuch', 'Chuligan B']);
   assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A”, „Rąbanka”', '„Chuligan  B” i „Obuch”']), []);

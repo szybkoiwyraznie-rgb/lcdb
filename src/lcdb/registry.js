@@ -729,7 +729,9 @@ export function rozbierzPrzeciwnikow(tekst) {
       // Zestawienie bez nagłówka etapu (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy):
       // przeciwnicy trafiają do etapu bez numeru, który ustala się z nazwy archiwum (ADR 0019, 0020).
       if (!etap) { etap = { numer: null, tytul: null, przeciwnicy: [] }; etapy.push(etap); }
-      przeciwnik = { nazwa: p[1], umiejetnosci: [] };
+      // „(wariant 2)” w nagłówku to etykieta odmiany tego samego przeciwnika, nie część nazwy
+      // (LC_1_11e) — karta i bramy operują na nazwie bazowej (ADR 0020 p. 10).
+      przeciwnik = { nazwa: p[1].replace(/\s*\(wariant\s+\d+\)$/, ''), umiejetnosci: [] };
       etap.przeciwnicy.push(przeciwnik);
     }
   }
