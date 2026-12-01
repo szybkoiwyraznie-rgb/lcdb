@@ -27,6 +27,8 @@ import { podzielNaBoksy, podzielScene, zaplanujScene, kotwiceSekcji } from '../s
 import { wyciagnijHipotezy, planKotwicHipotezy } from '../src/lcdb/hipotezy.js';
 import { hrefDlaSlug } from '../src/lcdb/links.js';
 import { zmierzStrone, zmierzDziennik, ocenDlugosci } from '../src/lcdb/dlugosc.js';
+import { podstronaPodrozy } from '../src/lcdb/podroz.js';
+import { podzielDziennik, ulozDziennik, zakresDat } from '../src/lcdb/dziennik.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -113,6 +115,9 @@ export function zbudujDane({ root = ROOT } = {}) {
     problemy.push(...sprawdzWiernoscCytatow(s, tekstyCytatow(zapisy)));
   }
 
+  // Oznaczenie rozdziału → slug, żeby hipoteza z `### Canto I` w Podróży wiedziała, na której podstronie leży (ADR 0028).
+  const rozdzialyWgOznaczenia = new Map(rozdzialy.map((r) => [r.oznaczenie ?? r.tytul, r.slug]));
+
   const stronyIndeks = {};
   const cialaStron = {};
   const tekstyStron = {};
@@ -123,7 +128,11 @@ export function zbudujDane({ root = ROOT } = {}) {
     s.linki = linki;
 
     const licznikHip = new Map();
-    const hipotezy = wyciagnijHipotezy(s.body ?? '', { licznik: licznikHip, tytulStrony: s.tytul });
+    const hipotezy = wyciagnijHipotezy(s.body ?? '', {
+      licznik: licznikHip,
+      tytulStrony: s.tytul,
+      podstronaDla: (h2, h3) => podstronaPodrozy(s.typ, h2, h3, rozdzialyWgOznaczenia),
+    });
 
     const licznikRender = new Map();
     const renderujWarstwe = (bl, dodatkowe = {}) => {
@@ -191,10 +200,26 @@ export function zbudujDane({ root = ROOT } = {}) {
   }
 
   // Co nowego — markdown bez wymogu bloków pochodzenia, ale z walidacją wikilinków.
-  const pelneCoNowego = coNowegoMd.trim()
-    ? renderMarkdown(coNowegoMd, { resolveLink, wymagajPoziomu: false })
-    : { html: '', problemy: [] };
-  for (const pr of pelneCoNowego.problemy) problemy.push(`content/co-nowego.md: ${pr}`);
+  // Najnowsze wpisy na stronie dziennika, starsze w częściach archiwum (ADR 0028).
+  const renderDziennika = (md) => {
+    if (!md.trim()) return '';
+    const w = renderMarkdown(md, { resolveLink, wymagajPoziomu: false });
+    for (const pr of w.problemy) problemy.push(`content/co-nowego.md: ${pr}`);
+    return w.html;
+  };
+  const { wstep: wstepDziennika, wpisy: wpisyDziennika } = podzielDziennik(coNowegoMd);
+  const uklad = ulozDziennik(wpisyDziennika);
+  const coNowegoDziennik = {
+    najnowszeHtml: renderDziennika(`${wstepDziennika}${uklad.najnowsze.map((w) => w.md).join('\n')}`),
+    liczbaWpisow: wpisyDziennika.length,
+    archiwum: uklad.archiwum.map((c) => ({
+      numer: c.numer,
+      zakres: zakresDat(c.wpisy),
+      liczba: c.wpisy.length,
+      tytuly: c.wpisy.map((w) => w.tytul),
+      html: renderDziennika(c.wpisy.map((w) => w.md).join('\n')),
+    })),
+  };
 
   const { skrotMd, wiecej } = skrotCoNowego(coNowegoMd);
   const skrotRender = skrotMd.trim()
@@ -204,7 +229,7 @@ export function zbudujDane({ root = ROOT } = {}) {
   // Strażnik długości (ADR 0027): limit zatrzymuje build, próg uwagi tylko ostrzega.
   const pomiaryDlugosci = [
     ...Object.entries(cialaStron).map(([slug, c]) => zmierzStrone({ slug, typ: stronyIndeks[slug]?.typ, czesci: c.boksy ?? c.sekcje })),
-    zmierzDziennik(pelneCoNowego.html),
+    zmierzDziennik(coNowegoDziennik),
   ].flat();
   const dlugosci = ocenDlugosci(pomiaryDlugosci);
   problemy.push(...dlugosci.przekroczenia);
@@ -234,7 +259,7 @@ export function zbudujDane({ root = ROOT } = {}) {
     },
     cialaStron,
     tekstyStron,
-    coNowegoPelneHtml: pelneCoNowego.html,
+    coNowegoDziennik,
   };
 }
 
@@ -264,7 +289,7 @@ export function zbudujArtefakt({
       Object.assign(strona, wynik.cialaStron[slug] ?? {});
       strona.tekst = wynik.tekstyStron[slug] ?? '';
     }
-    pelneDane.coNowegoPelneHtml = wynik.coNowegoPelneHtml;
+    pelneDane.coNowegoDziennik = wynik.coNowegoDziennik;
 
     const skryptDanych = `globalThis.LCDB_TRYB="calosc";globalThis.LCDB_B64=${JSON.stringify(spakujB64(pelneDane))};`;
     const html = szablon
@@ -288,7 +313,7 @@ export function zbudujArtefakt({
     fs.writeFileSync(path.join(dataDir, `${slug}.json`), JSON.stringify(cialo), 'utf8');
   }
   fs.writeFileSync(path.join(dataDir, 'teksty.json'), JSON.stringify(wynik.tekstyStron), 'utf8');
-  fs.writeFileSync(path.join(dataDir, 'co-nowego.json'), JSON.stringify({ html: wynik.coNowegoPelneHtml }), 'utf8');
+  fs.writeFileSync(path.join(dataDir, 'co-nowego.json'), JSON.stringify(wynik.coNowegoDziennik), 'utf8');
 
   const skryptDanych = `globalThis.LCDB_TRYB="powloka";globalThis.LCDB_B64=${JSON.stringify(spakujB64(wynik.indeks))};`;
   const html = szablon

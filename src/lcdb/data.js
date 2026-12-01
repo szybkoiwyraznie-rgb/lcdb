@@ -17,7 +17,7 @@ const PUSTE = {
   },
   postep: null,
   coNowegoHtml: '',
-  coNowegoPelneHtml: '',
+  coNowegoDziennik: null,
   coNowegoWiecej: false,
   coNowegoCzas: null,
   czasBazy: null,

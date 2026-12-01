@@ -28,18 +28,36 @@ test('podsekcje: podział boksu po <h3>, wstęp bez tytułu, puste kawałki pomi
 
 test('pomiary strony: strona = suma sekcji, sekcje i podsekcje z kluczem „slug › Sekcja › Podsekcja”', () => {
   const pomiary = zmierzStrone({
-    slug: 'gregor', typ: 'postac',
+    slug: 'g-corp', typ: 'frakcja',
     czesci: [
-      { tytul: 'Portret', html: `${ETYKIETA}${akapit(100)}` },
-      { tytul: 'Podróż', html: `<h3>Prolog</h3>${akapit(40)}<h3>Canto I</h3>${akapit(60)}` },
+      { tytul: 'Opis', html: `${ETYKIETA}${akapit(100)}` },
+      { tytul: 'Wojna', html: `<h3>Początek</h3>${akapit(40)}<h3>Front</h3>${akapit(60)}` },
     ],
   });
   const wg = Object.fromEntries(pomiary.map((p) => [p.klucz, p]));
-  assert.equal(wg.gregor.poziom, 'strona');
-  assert.equal(wg['gregor › Portret'].znaki, 100, 'etykieta „opracowanie” nie wlicza się do długości');
-  assert.equal(wg['gregor › Podróż › Canto I'].poziom, 'podsekcja');
-  assert.equal(wg['gregor › Podróż › Canto I'].znaki, 'Canto I '.length + 60);
+  assert.equal(wg['g-corp'].poziom, 'strona');
+  assert.equal(wg['g-corp › Opis'].znaki, 100, 'etykieta „opracowanie” nie wlicza się do długości');
+  assert.equal(wg['g-corp › Wojna › Front'].poziom, 'podsekcja');
+  assert.equal(wg['g-corp › Wojna › Front'].znaki, 'Front '.length + 60);
+  assert.equal(wg['g-corp'].znaki, wg['g-corp › Opis'].znaki + wg['g-corp › Wojna'].znaki);
+});
+
+test('Podróż postaci mierzymy jak się ją czyta: rozdział to podstrona, na karcie tylko zajawki (ADR 0028)', () => {
+  const dlugi = `<p>${'Zdanie. '.repeat(100)}</p>`;
+  const pomiary = zmierzStrone({
+    slug: 'gregor', typ: 'postac',
+    czesci: [
+      { tytul: 'Portret', html: akapit(100) },
+      { tytul: 'Podróż', html: `<h3>Prolog</h3>${akapit(40)}<h3>Canto I</h3>${dlugi}${akapit(500)}` },
+    ],
+  });
+  const wg = Object.fromEntries(pomiary.map((p) => [p.klucz, p]));
+  assert.equal(wg['gregor › Podróż › Canto I'].poziom, 'strona');
+  assert.equal(wg['gregor › Podróż › Canto I'].typ, 'podroz');
+  assert.ok(wg['gregor › Podróż › Canto I'].znaki > 1000);
+  assert.ok(wg['gregor › Podróż'].znaki < 500, 'na karcie zostają tytuły rozdziałów i krótkie zajawki');
   assert.equal(wg.gregor.znaki, wg['gregor › Portret'].znaki + wg['gregor › Podróż'].znaki);
+  assert.equal(progiPomiaru(wg['gregor › Podróż › Canto I']).limit, PROGI.podroz.limit);
 });
 
 test('progi: rodzaj strony decyduje o progu całości, sekcje i podsekcje mają wspólne progi', () => {
@@ -85,17 +103,23 @@ test('komunikat podaje znaki z odstępem co trzy cyfry i strony znormalizowane',
   assert.equal(liczba(8548), '8 548');
   assert.equal(liczba(22922), '22 922');
   assert.equal(liczba(950), '950');
-  const [d] = zmierzDziennik(`<h2>Wpis</h2>${akapit(1800)}`);
+  const [d, a1] = zmierzDziennik({ najnowszeHtml: `<h2>Wpis</h2>${akapit(1800)}`, archiwum: [{ numer: 1, html: akapit(30) }] });
   assert.equal(d.klucz, KLUCZ_DZIENNIKA);
   assert.equal(d.znaki, 'Wpis '.length + 1800);
+  assert.equal(a1.klucz, `${KLUCZ_DZIENNIKA} › Archiwum 1`);
+  assert.equal(a1.znaki, 30);
 });
 
 test('build mierzy każdą kartę i dziennik; żaden limit nie jest dziś przekroczony, a uwagi trafiają do ostrzeżeń', () => {
   const wynik = zbudujDane({ root: ROOT });
   const strony = wynik.dlugosci.filter((w) => w.poziom === 'strona');
-  assert.equal(strony.length, Object.keys(wynik.indeks.strony).length + 1, 'każda karta i dziennik „Co nowego”');
+  const podstrony = strony.filter((w) => w.typ === 'podroz').length;
+  const dziennik = strony.filter((w) => w.typ === 'dziennik').length;
+  assert.equal(dziennik, 1 + wynik.coNowegoDziennik.archiwum.length, 'strona dziennika i każda część archiwum');
+  assert.equal(strony.length - podstrony - dziennik, Object.keys(wynik.indeks.strony).length, 'każda karta');
+  assert.ok(podstrony > 0, 'podstrony Podróży są mierzone osobno');
   assert.equal(wynik.dlugosci.filter((w) => w.stan === 'limit').length, 0);
   assert.equal(wynik.ostrzezenia.length, wynik.dlugosci.filter((w) => w.stan === 'uwaga').length);
   const gregor = wynik.dlugosci.find((w) => w.klucz === 'gregor › Podróż › Canto I');
-  assert.ok(gregor && gregor.znaki > 0, 'podsekcje rozdziałów w Podróży są mierzone');
+  assert.ok(gregor && gregor.typ === 'podroz' && gregor.znaki > 0, 'Podróż Gregora w Canto I to podstrona');
 });

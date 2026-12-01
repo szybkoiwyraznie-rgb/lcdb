@@ -60,6 +60,7 @@ Właściciel wybrał:
 
 ## Konsekwencje
 
+- Od ADR 0028 karta pokazuje w Podróży spis rozdziałów z zajawkami, a całą Podróż w rozdziale czyta się na podstronie `#/postac/<slug>/<slug-rozdziału>`. Treść w pliku karty się nie zmieniła.
 - Dwanaście kart przepisano do szkieletu. Wszystkie cytaty akt zostały dosłownie, wszystkie hipotezy `{{model}}` zostały w treści. Wpisy `interpretacje:` wskazujące usunięte sekcje (`Grzesznik`, `Wśród Grzeszników`) wskazują teraz `Podróż`, bo tam trafiła ich treść. Dosłowne bloki ze scen na kartach Grzeszników (np. „Bunt po walce” Ishmael) zastąpiły cytaty w tekście z linkiem do sceny.
 - Sekcja „Tożsamość »LCB Grzesznik«” przeszła z karty Yi Sanga na stronę `content/tozsamosci/lcb-grzesznik-yi-sang.md`. Brama ADR 0022 dalej wymaga pełnego pokrycia.
 - Kolejna dostawa z Tożsamością tworzy nową stronę `content/tozsamosci/<imię>-<grzesznik>.md` z kolejnym `kolejnosc`. Karta Grzesznika dostaje najwyżej zdanie w Podróży.

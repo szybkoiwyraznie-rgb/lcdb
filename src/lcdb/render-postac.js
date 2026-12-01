@@ -2,8 +2,8 @@
  * Strona postaci spoza dwunastki Grzeszników (ADR 0024): Dante, Vergilius, Charon, Yuri,
  * Pantera, Lew, Wilk i każda następna postać.
  *
- * Szkielet jak u Grzesznika (ADR 0023): Portret → W skrócie (metryka) → Podróż (podsekcja
- * na rozdział, pod każdą zwinięta lista scen) → Relacje → W notatkach Dantego → Imię.
+ * Szkielet jak u Grzesznika (ADR 0023): Portret → W skrócie (metryka) → Podróż (spis rozdziałów,
+ * całość rozdziału na podstronie — ADR 0028) → Relacje → W notatkach Dantego → Imię.
  * Kolejność i dozwolone sekcje pilnuje brama `sprawdzSzkieletPostaci` w rejestrze.
  */
 
@@ -13,7 +13,7 @@ import {
   naglowekStrony, okruszki, ukladDwuKolumn, nazwaTypu, nazwaRodzaju, historiaInterpretacjiHtml,
 } from './render.js';
 import { kolumnaBocznaEncji, metrykaEncji } from './render-encja.js';
-import { podrozHtml } from './render-grzesznicy.js';
+import { podrozHtml } from './render-podroz.js';
 import { generatorIdBoksow, spisBoksowHtml } from './spis-boksow.js';
 
 /** Strona postaci o stałym szkielecie (ADR 0024). */
@@ -49,7 +49,7 @@ export function renderPostac(strona) {
   if (boksyKarty.has('Portret')) czesci.push(sekcja('Portret', boksyKarty.get('Portret').html, { klasa: 'boks-portret' }));
   const metryka = metrykaEncji(strona);
   if (metryka) czesci.push(sekcja('W skrócie', metryka, { historia: false }));
-  czesci.push(sekcja('Podróż', podrozHtml(strona, boksyKarty.get('Podróż')), { klasa: 'boks-podroz' }));
+  czesci.push(sekcja('Podróż', podrozHtml(strona), { klasa: 'boks-podroz' }));
   for (const tytul of ['Relacje', 'W notatkach Dantego', 'Imię']) {
     if (boksyKarty.has(tytul)) czesci.push(sekcja(tytul, boksyKarty.get(tytul).html));
   }

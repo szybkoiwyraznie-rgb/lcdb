@@ -96,6 +96,12 @@ export function hrefFiltru(typ, pole, wartosc) {
 }
 
 /** Href konkretnego boksu na stronie — chip hipotezy prowadzi wprost do niej. */
-export function hrefKotwicy(slug, typ, kotwica) {
-  return `${hrefDlaSlug(slug, typ)}#${kotwica}`;
+export function hrefKotwicy(slug, typ, kotwica, podstrona = null) {
+  const baza = podstrona ? hrefPodrozy(slug, podstrona) : hrefDlaSlug(slug, typ);
+  return `${baza}#${kotwica}`;
+}
+
+/** Podstrona Podróży postaci w jednym rozdziale (ADR 0028): `#/postac/gregor/canto-i-nieprzynalezny`. */
+export function hrefPodrozy(slug, slugRozdzialu) {
+  return `${hrefDlaSlug(slug, 'postac')}/${encodeURIComponent(slugRozdzialu)}`;
 }

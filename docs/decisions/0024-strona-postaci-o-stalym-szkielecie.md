@@ -35,6 +35,7 @@ Opis na górze się starzał. Tego, co postać robiła w którym rozdziale, nie 
 
 ## Konsekwencje
 
+- Od ADR 0028 Podróż każdej postaci wyświetla się jako spis rozdziałów z zajawkami, a całość rozdziału na podstronie `#/postac/<slug>/<slug-rozdziału>`.
 - Siedem kart przepisano do szkieletu: Dante, Vergilius, Charon, Yuri, Pantera, Lew, Wilk. Wszystkie hipotezy `{{model}}` (z `pytanie`) i wszystkie źródła `{{kwerenda}}` zostały. Dosłowne bloki `:::zapis` ze scen zastąpiły cytaty w tekście z linkiem do sceny. Wpisy `interpretacje:` przepięto: Vergilius `Opis` → `Portret`, Charon `Przeczucie Charon` → `Podróż`.
 - Kolejna scena z udziałem postaci dopisuje zdanie albo akapit do `### <rozdział>` w jej Podróży. Portret poprawiamy tylko wtedy, gdy fakt zmienia obraz postaci. Relację dopisujemy, gdy rodzi się nowa więź.
 - Nowa postać od razu dostaje `Portret` i `Podróż` z podsekcją rozdziału, w którym się pojawia.

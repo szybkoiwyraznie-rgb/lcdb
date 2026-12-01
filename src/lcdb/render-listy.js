@@ -193,7 +193,7 @@ export function renderHipotezy(zapytanie = {}) {
   const lista = `<ul class="lista-hipotez">
     ${przefiltrowane.map((h) => `<li class="boks karta-hipotezy">
       <div class="hipoteza-wiersz">
-        <a class="karta-tytul" href="${hrefKotwicy(h.slug, h.typ, h.kotwica)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
+        <a class="karta-tytul" href="${hrefKotwicy(h.slug, h.typ, h.kotwica, h.podstrona)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
         ${badgePewnosci(h.pewnosc)}
       </div>
       <p class="meta">${escapeHtml(nazwaTypu(h.typ))}: <a href="${hrefDlaSlug(h.slug, h.typ)}">${escapeHtml(h.tytulStrony)}</a> · sekcja „${escapeHtml(h.sekcja)}”</p>

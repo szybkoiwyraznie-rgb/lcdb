@@ -106,6 +106,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Tożsamości (ADR 0023) i przeciwnicy (ADR 0026) dostali osobne strony dopiero wtedy, gdy właściciel zauważył, że karty Grzeszników, Szczurów, Rozbitych Żołnierzy i Anomalii są nieczytelne. Każda sesja dopisywała „tylko jeden akapit” i nikt nie widział całości.
 - **Zasada:** Build mierzy widoczny tekst każdej strony, sekcji `##` i podsekcji `###` (ADR 0027). Po przekroczeniu progu uwagi ostrzega, a po przekroczeniu limitu się zatrzymuje. Uwagę zgłaszamy właścicielowi z propozycją podziału. Limit znaczy: zmieniamy strukturę, a nie skracamy tekst pod próg.
 
+### 1.20. Podział wyświetlania, nie treści
+- **Pułapka:** Pierwsze uwagi długości (Podróż Gregora w Canto I, dziennik) kusiły, żeby rozbić pliki: osobny plik na rozdział Podróży, osobny plik archiwum dziennika. Wtedy każda dostawa musiałaby pilnować, do którego pliku dopisać, a hipotezy i wpisy `interpretacje:` straciłyby swoje sekcje.
+- **Zasada:** Źródło zostaje jedno (`## Podróż` z `### <rozdział>`, jeden `co-nowego.md`), a dzieli je build (ADR 0028): karta pokazuje zajawki i odsyła do podstron rozdziałów, dziennik pokazuje najnowsze wpisy i części archiwum. Zajawkę wylicza silnik z pierwszego akapitu, więc ten akapit ma wprowadzać w rolę postaci w rozdziale. Hipoteza spod `### <rozdział>` sama prowadzi na podstronę.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

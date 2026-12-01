@@ -84,7 +84,7 @@ Zanim przejdziesz do właściwej pracy, otwórz PR z bieżącej gałęzi do `mai
 5. **Sprawdź dotychczasowe hipotezy.** Jeśli nowa scena potwierdza, zawęża lub obala wcześniejsze `{{model pewnosc=…}}`, przenieś dosłowne stare brzmienie do `interpretacje:` we frontmatterze (ADR 0007).
 6. **Przesuń `rozgrywka/postep.json`** (`ostatnia_scena`) i dopisz zwięzły wpis na górze `content/co-nowego.md`.
 7. **Po każdej domkniętej porcji** uruchom `npm test && npm run zapis && npm run build`, zrób osobny commit i natychmiast `git push origin <bieżąca-gałąź>`.
-8. **Pilnuj długości (ADR 0027).** Build wypisuje `⚠` przy stronie, sekcji `##` albo podsekcji `###`, która przekroczyła próg uwagi, a zatrzymuje się po przekroczeniu limitu. Każdą uwagę wymień w raporcie i w opisie PR-a razem z propozycją podziału. Po przekroczeniu limitu nie dopisuj dalej. Zaproponuj właścicielowi podział (nowy typ, podstrony, archiwum, podział sceny). Nigdy nie skracaj treści pod próg. Wyjątek w `WYJATKI` (`src/lcdb/dlugosc.js`) wolno wpisać tylko na jego polecenie.
+8. **Pilnuj długości (ADR 0027).** Build wypisuje `⚠` przy stronie, sekcji `##` albo podsekcji `###`, która przekroczyła próg uwagi, a zatrzymuje się po przekroczeniu limitu. Każdą uwagę wymień w raporcie i w opisie PR-a razem z propozycją podziału. Po przekroczeniu limitu nie dopisuj dalej. Zaproponuj właścicielowi podział (nowy typ, podstrony, archiwum, podział sceny). Podróż postaci ma już podstrony rozdziałów, a dziennik archiwum (ADR 0028), więc mierzą się osobno. Nigdy nie skracaj treści pod próg. Wyjątek w `WYJATKI` (`src/lcdb/dlugosc.js`) wolno wpisać tylko na jego polecenie.
 
 ### B. Pętla prac silnikowych i dokumentacyjnych
 

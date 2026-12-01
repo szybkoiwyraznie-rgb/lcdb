@@ -30,11 +30,14 @@ export function planKotwicHipotezy(tresc, licznik = null) {
  * Wyciąga interpretacje z ciała strony → `[{ sekcja, pytanie?, pewnosc, kotwica, sekcje }]`.
  * Pomija bloki surowe (`:::zapis`).
  */
-export function wyciagnijHipotezy(md, { licznik = null, tytulStrony = '' } = {}) {
+export function wyciagnijHipotezy(md, { licznik = null, tytulStrony = '', podstronaDla = null } = {}) {
   const linie = String(md ?? '').split(/\r\n?|\n/);
   const wynik = [];
   let i = 0;
   let wZapisie = false;
+  // Nagłówki źródła poza blokami: po nich poznajemy, czy hipoteza leży na podstronie (ADR 0028).
+  let h2 = null;
+  let h3 = null;
 
   while (i < linie.length) {
     const t0 = linie[i].trim();
@@ -47,7 +50,13 @@ export function wyciagnijHipotezy(md, { licznik = null, tytulStrony = '' } = {})
     }
 
     const m = nazwaBlokuOtwarcia(t0);
-    if (!m) { i += 1; continue; }
+    if (!m) {
+      const n = t0.match(/^(#{2,3})\s+(.+?)\s*$/);
+      if (n && n[1].length === 2) { h2 = n[2]; h3 = null; }
+      if (n && n[1].length === 3) h3 = n[2];
+      i += 1;
+      continue;
+    }
 
     const pochodzenie = m[1];
     const atrybuty = parsujAtrybutyBloku(m[2]);
@@ -78,9 +87,11 @@ export function wyciagnijHipotezy(md, { licznik = null, tytulStrony = '' } = {})
     const plan = planKotwicHipotezy(cialo, licznik);
     const pierwszyTytul = sekcje[0] ?? (tytulStrony || 'Hipoteza');
     const pytanie = atrybuty.get('pytanie') ? String(atrybuty.get('pytanie')) : null;
+    const podstrona = podstronaDla ? podstronaDla(h2, h3) : null;
     wynik.push({
       sekcja: pierwszyTytul,
       ...(pytanie ? { pytanie } : {}),
+      ...(podstrona ? { podstrona } : {}),
       pewnosc,
       kotwica: plan.id,
       sekcje: sekcje.slice(1),

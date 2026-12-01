@@ -2,21 +2,22 @@
  * Dział Grzeszników (ADR 0023): galeria dwunastki (`#/grzesznicy`), strona Grzesznika
  * o stałym szkielecie (`#/postac/:slug` z rolą `grzesznik`) i strona Tożsamości (`#/tozsamosc/:slug`).
  *
- * Szkielet strony Grzesznika: Portret → Akta → Tożsamości → Podróż (podsekcja na rozdział,
- * pod każdą zwinięta lista scen) → Relacje → Pierwowzór. Kolejność i dozwolone sekcje pilnuje
+ * Szkielet strony Grzesznika: Portret → Akta → Tożsamości → Podróż (spis rozdziałów z zajawkami,
+ * całość rozdziału na podstronie — ADR 0028) → Relacje → Pierwowzór. Kolejność i dozwolone sekcje pilnuje
  * brama `sprawdzSzkieletGrzesznika` w rejestrze; tutaj tylko je układamy.
  */
 
 import { escapeHtml } from './markdown.js';
 import { hrefDlaSlug, HREF_GRZESZNICY } from './links.js';
 import {
-  dajDane, dajStrone, wystapieniaStrony, listaGrzesznikow, tozsamosciGrzesznika, listaRozdzialow,
+  dajStrone, wystapieniaStrony, listaGrzesznikow, tozsamosciGrzesznika,
 } from './data.js';
 import {
   naglowekStrony, okruszki, stanPusty, ukladDwuKolumn, odmiana, historiaInterpretacjiHtml,
 } from './render.js';
 import { kolumnaBocznaEncji, metrykaEncji } from './render-encja.js';
 import { generatorIdBoksow } from './spis-boksow.js';
+import { podrozHtml } from './render-podroz.js';
 
 const LICZEBNIKI = ['Pierwsza', 'Druga', 'Trzecia', 'Czwarta', 'Piąta', 'Szósta', 'Siódma', 'Ósma', 'Dziewiąta', 'Dziesiąta',
   'Jedenasta', 'Dwunasta', 'Trzynasta', 'Czternasta', 'Piętnasta', 'Szesnasta', 'Siedemnasta', 'Osiemnasta', 'Dziewiętnasta', 'Dwudziesta'];
@@ -25,10 +26,6 @@ const LICZEBNIKI = ['Pierwsza', 'Druga', 'Trzecia', 'Czwarta', 'Piąta', 'Szóst
 export function ktoraTozsamosc(kolejnosc) {
   const l = LICZEBNIKI[(kolejnosc ?? 0) - 1];
   return l ? `${l} Tożsamość` : `Tożsamość nr ${kolejnosc}`;
-}
-
-function oznaczenieRozdzialu(r) {
-  return r.oznaczenie ?? r.tytul;
 }
 
 /** Galeria Grzeszników w kolejności numerów: pierwowzór i Tożsamości przy każdym. */
@@ -65,7 +62,7 @@ export function renderGrzesznicy() {
 }
 
 /** Pasek Grzesznika: skróty sekcji, jego Tożsamości, poprzedni i następny Grzesznik. */
-function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc = null } = {}) {
+export function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc = null } = {}) {
   const lista = listaGrzesznikow();
   const i = lista.findIndex((x) => x.slug === g.slug);
   const poprz = i > 0 ? lista[i - 1] : lista.at(-1);
@@ -91,67 +88,6 @@ function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc = null }
     ${tozsHtml}
     ${sasiedzi}
   </nav>`;
-}
-
-/** Zwinięte listy scen z udziałem postaci, pogrupowane według rozdziałów. */
-function scenyWgRozdzialow(slug) {
-  const dane = dajDane();
-  const wynik = new Map();
-  for (const sc of wystapieniaStrony(slug)) {
-    const roz = dane.strony[sc.epizod]?.rozdzial ?? null;
-    if (!wynik.has(roz)) wynik.set(roz, []);
-    wynik.get(roz).push(sc);
-  }
-  return wynik;
-}
-
-function listaScenHtml(sceny) {
-  return `<details class="sceny-rozdzialu">
-    <summary>Sceny z udziałem — ${sceny.length}</summary>
-    <ol class="lista-scen-zrodlowa">
-      ${sceny.map((sc) => `<li>
-        <span class="scena-nr">${escapeHtml(sc.numer_sceny ?? String(sc.kolejnosc))}</span>
-        <div>
-          <a href="${hrefDlaSlug(sc.slug, 'scena')}"><strong>${escapeHtml(sc.tytul)}</strong></a>
-          ${sc.streszczenie ? `<p class="meta">${escapeHtml(sc.streszczenie)}</p>` : ''}
-        </div>
-      </li>`).join('\n      ')}
-    </ol>
-  </details>`;
-}
-
-/** Tnie HTML boksu „Podróż” na części według nagłówków `<h3>`. */
-function podzielPodroz(html) {
-  const czesci = String(html ?? '').split(/(?=<h3[\s>])/);
-  const wstep = czesci[0]?.startsWith('<h3') ? '' : czesci.shift();
-  return {
-    wstep,
-    podsekcje: czesci.map((c) => {
-      const m = c.match(/^<h3[^>]*>([\s\S]*?)<\/h3>/);
-      const tytul = m ? m[1].replace(/<[^>]+>/g, '').trim() : '';
-      return { tytul, html: c };
-    }),
-  };
-}
-
-export function podrozHtml(strona, boks) {
-  const { wstep, podsekcje } = podzielPodroz(boks?.html ?? '');
-  const sceny = scenyWgRozdzialow(strona.slug);
-  const rozdzialy = listaRozdzialow();
-  const czesci = [];
-  for (const r of rozdzialy) {
-    const ozn = oznaczenieRozdzialu(r);
-    const pod = podsekcje.find((p) => p.tytul === ozn);
-    const sc = sceny.get(r.slug) ?? [];
-    if (!pod && sc.length === 0) continue;
-    const naglowekRoz = pod ? pod.html : `<h3>${escapeHtml(ozn)}</h3>`;
-    czesci.push(`<div class="podroz-rozdzial">
-      ${naglowekRoz}
-      <p class="meta podroz-rozdzial-tytul"><a href="${hrefDlaSlug(r.slug, 'rozdzial')}">${escapeHtml(r.tytul)}</a></p>
-      ${sc.length > 0 ? listaScenHtml(sc) : ''}
-    </div>`);
-  }
-  return `${wstep ?? ''}${czesci.join('\n')}`;
 }
 
 /** Strona Grzesznika o stałym szkielecie (ADR 0023). */
@@ -200,7 +136,7 @@ export function renderGrzesznik(strona) {
     </ul>`, { historia: false }));
   }
 
-  czesci.push(boks('Podróż', podrozHtml(strona, boksy.get('Podróż')), { klasa: 'boks-podroz' }));
+  czesci.push(boks('Podróż', podrozHtml(strona), { klasa: 'boks-podroz' }));
   if (boksy.has('Relacje')) czesci.push(boks('Relacje', boksy.get('Relacje').html));
   if (boksy.has('Pierwowzór')) czesci.push(boks('Pierwowzór', boksy.get('Pierwowzór').html));
 

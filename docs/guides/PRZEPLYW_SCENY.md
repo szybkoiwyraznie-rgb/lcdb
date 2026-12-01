@@ -73,7 +73,7 @@ Sprawdź widoki powiązanych postaci i wątków (`wszystkieHipotezy`):
 
 ### Krok 6 — Przesuń granicę fabuły i dopisz dziennik
 - Ustaw `ostatnia_scena` w `rozgrywka/postep.json` na slug ostatniej opracowanej sceny.
-- Dopisz na samej górze `content/co-nowego.md` nową sekcję `## RRRR-MM-DD — <Tytuł odsłony>` z wikilinkami do nowych scen, postaci i wątków (czystym językiem opowieści: piszemy o tym, co wydarzyło się w świecie, a nie o tym, co dopisano do kroniki).
+- Dopisz na samej górze `content/co-nowego.md` nową sekcję `## RRRR-MM-DD — <Tytuł odsłony>` z wikilinkami do nowych scen, postaci i wątków (czystym językiem opowieści: piszemy o tym, co wydarzyło się w świecie, a nie o tym, co dopisano do kroniki). Starsze wpisy build sam przenosi do archiwum (ADR 0028); nie przenosimy ich ręcznie.
 
 ### Krok 7 — Przepuść wszystkie bramy i wypchnij commit
 ```bash

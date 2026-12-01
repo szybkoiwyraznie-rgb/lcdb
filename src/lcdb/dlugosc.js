@@ -15,9 +15,15 @@
  *   - `limit` — build się zatrzymuje. Dalej nie dopisujemy: proponujemy właścicielowi podział
  *     (nowy typ, osobne podstrony, archiwum), a do decyzji wolno najwyżej wpisać wyjątek do `WYJATKI`.
  *
+ * Podstrony (ADR 0028) mierzymy tak, jak się je czyta: Podróż postaci w jednym rozdziale to osobna
+ * strona (`gregor › Podróż › Canto I`, rodzaj `podroz`), a na karcie zostaje tylko jej zajawka.
+ * Dziennik to strona najnowszych wpisów (`co-nowego`) i części archiwum (`co-nowego › Archiwum N`).
+ *
  * Jednostka: znak widocznego tekstu. Dla czytelności raport przelicza ją na strony znormalizowane
  * (1800 znaków ze spacjami, jak w maszynopisie).
  */
+
+import { SEKCJA_PODROZY, podzielPodroz, zajawkaPodrozy } from './podroz.js';
 
 export const ZNAKI_NA_STRONE = 1800;
 
@@ -27,7 +33,9 @@ export const PROGI = Object.freeze({
   strona: Object.freeze({ uwaga: 18000, limit: 27000 }), // 10 i 15 stron
   /** Scena ma dosłowny zapis, ale i tak dzieli się według wydarzeń (ADR 0009). */
   scena: Object.freeze({ uwaga: 14400, limit: 21600 }), // 8 i 12 stron
-  /** Dziennik `content/co-nowego.md` — z natury rośnie bez końca. */
+  /** Podstrona Podróży postaci w jednym rozdziale (ADR 0028) — czyta się ją jak scenę, za jednym razem. */
+  podroz: Object.freeze({ uwaga: 14400, limit: 21600 }), // 8 i 12 stron
+  /** Strona dziennika: najnowsze wpisy albo jedna część archiwum (ADR 0028). */
   dziennik: Object.freeze({ uwaga: 18000, limit: 36000 }), // 10 i 20 stron
   /** Jeden boks `## …` dowolnej strony. */
   sekcja: Object.freeze({ uwaga: 10800, limit: 16200 }), // 6 i 9 stron
@@ -66,6 +74,17 @@ export function podzielNaPodsekcje(html) {
     .filter((p) => p.tytul !== null || tekstWidoczny(p.html) !== '');
 }
 
+/** Pomiary Podróży postaci: każda podsekcja to podstrona, a na karcie zostaje wstęp i zajawki. */
+function zmierzPodroz(slug, typ, html) {
+  const { wstep, podsekcje } = podzielPodroz(html);
+  const podstrony = podsekcje.map((p) => ({
+    klucz: `${slug} › ${SEKCJA_PODROZY} › ${p.tytul}`, slug, typ: 'podroz', poziom: 'strona', znaki: tekstWidoczny(p.tresc).length,
+  }));
+  const naKarcie = tekstWidoczny(wstep).length
+    + podsekcje.reduce((suma, p) => suma + p.tytul.length + zajawkaPodrozy(p.tresc).length, 0);
+  return { naKarcie, podstrony };
+}
+
 /**
  * Pomiary jednej strony.
  * @param {{slug: string, typ: string, czesci: Array<{tytul: string, html: string}>}} strona
@@ -75,9 +94,15 @@ export function zmierzStrone({ slug, typ, czesci }) {
   const pomiary = [];
   let razem = 0;
   for (const cz of czesci ?? []) {
+    const tytulSekcji = String(cz.tytul ?? '').trim() || '(bez tytułu)';
+    if (typ === 'postac' && tytulSekcji === SEKCJA_PODROZY) {
+      const { naKarcie, podstrony } = zmierzPodroz(slug, typ, cz.html);
+      razem += naKarcie;
+      pomiary.push({ klucz: `${slug} › ${tytulSekcji}`, slug, typ, poziom: 'sekcja', znaki: naKarcie }, ...podstrony);
+      continue;
+    }
     const znakiSekcji = tekstWidoczny(cz.html).length;
     razem += znakiSekcji;
-    const tytulSekcji = String(cz.tytul ?? '').trim() || '(bez tytułu)';
     pomiary.push({ klucz: `${slug} › ${tytulSekcji}`, slug, typ, poziom: 'sekcja', znaki: znakiSekcji });
     for (const pod of podzielNaPodsekcje(cz.html)) {
       if (pod.tytul === null) continue;
@@ -90,9 +115,14 @@ export function zmierzStrone({ slug, typ, czesci }) {
   return pomiary;
 }
 
-/** Pomiar dziennika „Co nowego” (cały wyrenderowany plik). */
-export function zmierzDziennik(html) {
-  return [{ klucz: KLUCZ_DZIENNIKA, slug: KLUCZ_DZIENNIKA, typ: 'dziennik', poziom: 'strona', znaki: tekstWidoczny(html).length }];
+/** Pomiary dziennika: strona najnowszych wpisów i każda część archiwum (ADR 0028). */
+export function zmierzDziennik({ najnowszeHtml = '', archiwum = [] } = {}) {
+  return [
+    { klucz: KLUCZ_DZIENNIKA, slug: KLUCZ_DZIENNIKA, typ: 'dziennik', poziom: 'strona', znaki: tekstWidoczny(najnowszeHtml).length },
+    ...archiwum.map((c) => ({
+      klucz: `${KLUCZ_DZIENNIKA} › Archiwum ${c.numer}`, slug: KLUCZ_DZIENNIKA, typ: 'dziennik', poziom: 'strona', znaki: tekstWidoczny(c.html).length,
+    })),
+  ];
 }
 
 /** Progi obowiązujące dany pomiar: poziom, rodzaj strony i ewentualny wyjątek. */
@@ -100,6 +130,7 @@ export function progiPomiaru(pomiar, { progi = PROGI, wyjatki = WYJATKI } = {}) 
   let bazowe;
   if (pomiar.poziom === 'strona') {
     if (pomiar.typ === 'dziennik') bazowe = progi.dziennik;
+    else if (pomiar.typ === 'podroz') bazowe = progi.podroz;
     else if (pomiar.typ === 'scena') bazowe = progi.scena;
     else bazowe = progi.strona;
   } else {

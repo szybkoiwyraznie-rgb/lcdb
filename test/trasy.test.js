@@ -21,7 +21,7 @@ function zaladuj() {
     Object.assign(s, wynik.cialaStron[slug] ?? {});
     s.tekst = wynik.tekstyStron[slug] ?? '';
   }
-  dane.coNowegoPelneHtml = wynik.coNowegoPelneHtml;
+  dane.coNowegoDziennik = wynik.coNowegoDziennik;
   globalThis.LCDB_DATA = dane;
 }
 
@@ -64,7 +64,58 @@ test('strona postaci spoza dwunastki ma szkielet Portret → W skrócie → Podr
   const html = wyrenderujWidok(parsujHash('#/postac/vergilius'));
   const h2 = [...html.matchAll(/<h2>([^<]*)<\/h2>/g)].map((m) => m[1]);
   assert.deepEqual(h2.slice(0, 3), ['Portret', 'W skrócie', 'Podróż']);
-  assert.match(html, /<h3[^>]*>Prolog<\/h3>[\s\S]*<h3[^>]*>Canto I<\/h3>/);
+  assert.match(html, /<h3[^>]*><a href="#\/postac\/vergilius\/prolog-selva-oscura">Prolog<\/a><\/h3>[\s\S]*<h3[^>]*><a href="#\/postac\/vergilius\/canto-i-nieprzynalezny">Canto I<\/a><\/h3>/);
   assert.match(html, /Sceny z udziałem — \d+/);
   assert.doesNotMatch(html, /<h2>W opowieści<\/h2>/);
+});
+
+test('Podróż na podstronach rozdziałów: karta ma zajawki, podstrona całą treść rozdziału (ADR 0028)', () => {
+  zaladuj();
+  const dane = globalThis.LCDB_DATA;
+  const karta = wyrenderujWidok(parsujHash('#/postac/gregor'));
+  assert.match(karta, /class="podroz-zajawka"/);
+  assert.match(karta, /Cała Podróż: Canto I →/);
+  // Akapit z końca Canto I nie stoi już na karcie, tylko na podstronie.
+  const zdanie = 'choć sam się dusi';
+  const podroz = dane.strony.gregor.boksy.find((b) => b.tytul === 'Podróż').html;
+  assert.ok(podroz.includes(zdanie), 'zdanie jest w źródle Podróży Gregora');
+  assert.ok(!karta.includes(zdanie), 'karta pokazuje tylko zajawkę');
+
+  const traf = parsujHash('#/postac/gregor/canto-i-nieprzynalezny#hip-x');
+  assert.deepEqual([traf.nazwa, traf.parametry.slug, traf.parametry.rozdzial, traf.kotwica], ['podroz', 'gregor', 'canto-i-nieprzynalezny', 'hip-x']);
+  const pod = wyrenderujWidok(traf);
+  assert.match(pod, /<h1>Gregor — Canto I<\/h1>/);
+  assert.ok(pod.includes(zdanie));
+  assert.match(pod, /<h2>Podróż — Canto I<\/h2>/);
+  assert.match(pod, /rel="prev">← Prolog</);
+  assert.match(pod, /cała karta: Gregor/);
+  assert.match(pod, /pasek-grzesznika/, 'Grzesznik ma na podstronie swój pasek');
+
+  // Hipoteza z Podróży prowadzi na podstronę, a jej kotwica tam jest.
+  const hip = dane.strony.gregor.hipotezy.find((h) => h.pytanie === 'Czy Gregor walczył w wojnie Gniazd?');
+  assert.equal(hip.podstrona, 'canto-i-nieprzynalezny');
+  assert.ok(pod.includes(`id="${hip.kotwica}"`));
+  assert.match(wyrenderujWidok(parsujHash('#/hipotezy')), new RegExp(`#/postac/gregor/canto-i-nieprzynalezny#${hip.kotwica}`));
+  // Hipoteza spoza Podróży zostaje na karcie.
+  const zKarty = Object.values(dane.strony).flatMap((s) => s.hipotezy ?? []).filter((h) => !h.podstrona);
+  assert.ok(zKarty.length > 0);
+
+  assert.equal(wyrenderujWidok(parsujHash('#/postac/gregor/nie-ma-takiego')).includes('Nie ma takiej karty'), true);
+  assert.equal(parsujHash('#/frakcja/g-corp/canto-i-nieprzynalezny').nazwa, '404');
+});
+
+test('dziennik: najnowsze wpisy na stronie, starsze w archiwum o stałej numeracji (ADR 0028)', () => {
+  zaladuj();
+  const d = globalThis.LCDB_DATA.coNowegoDziennik;
+  const strona = wyrenderujWidok(parsujHash('#/co-nowego'));
+  assert.equal((strona.match(/<h2[^>]*>\d{4}-\d{2}-\d{2}/g) ?? []).length, Math.min(5, d.liczbaWpisow));
+  assert.match(strona, /<h2>Archiwum dziennika<\/h2>/);
+  assert.ok(d.archiwum.length >= 1);
+  const suma = 5 + d.archiwum.reduce((s, c) => s + c.liczba, 0);
+  assert.equal(suma, d.liczbaWpisow, 'każdy wpis jest dokładnie w jednym miejscu');
+  assert.ok(d.archiwum.slice(0, -1).every((c) => c.liczba === 8), 'pełne części mają po 8 wpisów');
+  const czesc1 = wyrenderujWidok(parsujHash('#/co-nowego/archiwum/1'));
+  assert.match(czesc1, /Ostatnio opowiedziane — część 1/);
+  assert.match(czesc1, /najnowsze wpisy/);
+  assert.match(wyrenderujWidok(parsujHash('#/co-nowego/archiwum/999')), /Nie ma takiej karty/);
 });

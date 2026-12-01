@@ -98,13 +98,13 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   1. `Portret` *(obowiązkowa)* — jedna synteza: kim jest i jak mówi. Przepisywana (z wpisem `interpretacje:`), gdy opowieść dokłada fakty — nie dopisujemy nowych boksów.
   2. `Akta Grzesznika` — dosłowny cytat akt (`{{dostawa}}` z `:::zapis`) i krótkie opracowanie. Silnik pokazuje ją jako boks „Akta” razem z metryką. **Tylko tu** wolno postawić blok `{{dostawa}}`; słowa ze scen cytujemy w tekście cudzysłowem i linkiem do sceny.
   3. *(silnik)* „Tożsamości” — galeria stron `tozsamosc` z `grzesznik:` wskazującym tę kartę, w kolejności `kolejnosc`.
-  4. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` (`### Prolog`, `### Canto I`…; dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każda to krótka opowieść o roli postaci w tym rozdziale, z linkami do scen i kluczowymi słowami w tekście. Pod każdą podsekcją silnik dokłada zwiniętą listę scen z udziałem postaci w tym rozdziale.
+  4. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` (`### Prolog`, `### Canto I`…; dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każda to krótka opowieść o roli postaci w tym rozdziale, z linkami do scen i kluczowymi słowami w tekście. Na karcie silnik pokazuje przy każdej podsekcji zajawkę (pierwszy akapit, przycięty), odsyłacz do podstrony `#/postac/<slug>/<slug-rozdziału>` z całą treścią i zwiniętą listę scen z udziałem postaci w tym rozdziale (ADR 0028). Pierwszy akapit podsekcji ma więc wprowadzać w rolę postaci w rozdziale.
   5. `Relacje` — akapity `**[[slug|Imię]].** …` o tym, jak postać odnosi się do innych.
   6. `Pierwowzór` — literackie źródło imienia (`{{model}}` / `{{kwerenda}}`).
 - **Szkielet strony pozostałych postaci (ADR 0024, brama `sprawdzSzkieletPostaci`).** Karta `postac` bez `rola: grzesznik` ma **tylko** te sekcje `##`, **tylko** w tej kolejności (`SEKCJE_POSTACI`):
   1. `Portret` *(obowiązkowa)* — synteza: kim jest, jak mówi, jaką ma rolę. Przepisywana (z wpisem `interpretacje:`), a nie uzupełniana nowymi boksami.
   2. *(silnik)* „W skrócie” — metryka karty.
-  3. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` jak u Grzesznika; pod każdą silnik dokłada zwiniętą listę scen z udziałem postaci w tym rozdziale.
+  3. `Podróż` *(obowiązkowa)* — podsekcje `### <oznaczenie rozdziału>` jak u Grzesznika: na karcie zajawka, odsyłacz do podstrony rozdziału i zwinięta lista scen (ADR 0028).
   4. `Relacje` — akapity `**[[slug|Imię]].** …`.
   5. `W notatkach Dantego` — dosłowne wpisy notatek (ADR 0021). **Tylko tu** wolno postawić blok `{{dostawa}}`; słowa ze scen cytujemy w tekście.
   6. `Imię` — źródło imienia (`{{model}}` / `{{kwerenda}}`).

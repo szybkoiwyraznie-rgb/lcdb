@@ -38,4 +38,5 @@ Właściciel zażyczył sobie (2026-12-01) sygnału, który pojawi się sam, gdy
 
 - Pierwsze uwagi (2026-12-01): `gregor › Podróż › Canto I` (8 548 znaków, 4,7 str.) i `co-nowego` (22 922 znaków, 12,7 str.). Obie są zgłoszone właścicielowi jako pierwsze kandydatury do podziału.
 - Progi są w jednym miejscu (`src/lcdb/dlugosc.js`). Zmiana progu to zmiana tego ADR.
+- Obie pierwsze uwagi rozwiązał podział z ADR 0028: Podróż postaci w jednym rozdziale jest osobną podstroną (próg `podroz`), a dziennik ma stronę najnowszych wpisów i części archiwum, mierzone osobno.
 - Build zwraca `ostrzezenia` i `dlugosci`. Test `test/dlugosc.test.js` pilnuje pomiaru, progów, wyjątków i tego, że build mierzy każdą kartę.

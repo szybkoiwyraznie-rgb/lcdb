@@ -22,7 +22,7 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 | `anomalie/` | `anomalia` | Anomalie, z którymi walczyli Grzesznicy, jedna na stronę, z tym samym szkieletem co przeciwnicy (ADR 0026) |
 | `pojecia/` | `pojecie` | Zjawiska i pojęcia świata poznane w opowieści: kontrakt z Dantem, cofanie zegara, Lustro, Tożsamości, prawa i tabu Miasta |
 
-Dodatkowo plik **`content/co-nowego.md`** prowadzi zwięzły dziennik nowych odsłon opowieści wyświetlany na stronie głównej i pod trasą `#/co-nowego` (ADR 0014).
+Dodatkowo plik **`content/co-nowego.md`** prowadzi zwięzły dziennik nowych odsłon opowieści wyświetlany na stronie głównej i pod trasą `#/co-nowego` (ADR 0014). Strona dziennika pokazuje 5 najnowszych wpisów, a starsze trafiają do części archiwum po 8 wpisów (`#/co-nowego/archiwum/<n>`, ADR 0028). Plik zostaje jeden, najnowszy wpis na górze.
 
 ---
 

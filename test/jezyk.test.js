@@ -77,7 +77,7 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
     Object.assign(s, wynik.cialaStron[slug] ?? {});
     s.tekst = wynik.tekstyStron[slug] ?? '';
   }
-  dane.coNowegoPelneHtml = wynik.coNowegoPelneHtml;
+  dane.coNowegoDziennik = wynik.coNowegoDziennik;
   globalThis.LCDB_DATA = dane;
 
   const trasy = [

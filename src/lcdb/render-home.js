@@ -122,7 +122,7 @@ export function renderHome() {
       </div>
       <ul class="lista-prosta">
         ${hipotezy.map((h) => `<li>
-          <a href="${hrefKotwicy(h.slug, h.typ, h.kotwica)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
+          <a href="${hrefKotwicy(h.slug, h.typ, h.kotwica, h.podstrona)}">${escapeHtml(h.pytanie || h.sekcja)}</a>
           <span class="meta"> · ${escapeHtml(h.tytulStrony)}</span>
           ${badgePewnosci(h.pewnosc)}
         </li>`).join('\n        ')}
