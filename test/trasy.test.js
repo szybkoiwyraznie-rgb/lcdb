@@ -45,6 +45,32 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
   }
 });
 
+test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kart', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/'));
+  const start = html.indexOf('<h2>Otwarte interpretacje</h2>');
+  assert.ok(start >= 0, 'sekcja „Otwarte interpretacje” istnieje na stronie głównej');
+  const sekcja = html.slice(start, html.indexOf('</section>', start));
+  const hrefs = [...sekcja.matchAll(/href="(#\/[^"#]*)/g)].map((m) => m[1]);
+  const lista = hrefs.filter((h) => h !== '#/hipotezy');
+  assert.equal(lista.length, 5, 'pięć ostatnich interpretacji (LIFO)');
+
+  const { strony } = globalThis.LCDB_DATA;
+  const czasy = lista.map((h) => strony[h.split('/')[2]]?.czas ?? null);
+  for (let i = 1; i < czasy.length; i += 1) {
+    assert.ok(
+      String(czasy[i - 1] ?? '') >= String(czasy[i] ?? ''),
+      `LIFO: ${czasy[i - 1]} nie jest starsze niż ${czasy[i]} (${lista[i - 1]} → ${lista[i]})`,
+    );
+  }
+  const najnowszy = Object.values(strony)
+    .filter((s) => (s.hipotezy ?? []).length > 0)
+    .map((s) => s.czas ?? '')
+    .sort()
+    .at(-1);
+  assert.equal(czasy[0], najnowszy, 'pierwsza pozycja pochodzi z najświeższej karty z interpretacją');
+});
+
 test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidywalnie', () => {
   zaladuj();
   const postacieHtml = wyrenderujWidok(parsujHash('#/postacie?rola=protagonista'));
