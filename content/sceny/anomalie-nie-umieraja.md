@@ -119,3 +119,11 @@ Na pytanie Ishmael, co zrobić z jajem, Faust mówi: „Limbus Company ma osobny
 {{opracowanie
 [[rodion|Rodion]] ponagla Faust: „To czemu ich zaraz nie wezwiesz, zamiast się guzdrać?”. Faust przyznaje: „Łączność… jest możliwa z Mephistophelesa”. W lochu nie ma łączności z firmą, tylko z autobusu ([[mephistopheles|Mephistopheles]]). Gregor wzdycha: „…No tak, mogłem się domyślić”. Faust uspokaja: „Kiedy tylko znajdziemy Złotą Gałąź, i tak będziemy musieli wrócić, czy się to komuś podoba, czy nie”.
 }}
+
+{{model pewnosc=60 pytanie="Czy Złota Gałąź należy do tej samej technologii, która karmiła się Anomaliami?"
+Faust łączy wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Wcześniej dawny dyrektor mówił, że esencja technologii L Corp. „niedawno zaczęła rozkwitać” i leży w najgłębszej części filii, a Grzesznicy szukają jej jako Złotych Gałęzi. Anomalia z pierwszego piętra miała w sobie korzenie takiej gałęzi. Możliwe więc, że esencja i Anomalie to dwa końce tej samej maszyny: jedno napędzało drugie. Opowieść nie mówi, jak L Corp. to robił.
+}}
+
+{{model pewnosc=50 pytanie="Czy filie wrócą do życia, jeśli jąder Anomalii nikt nie zabierze?"
+Faust mówi o zespole After: „To oni je zabiorą” — ale sami ruszają dalej, a jądro zostaje. Yuri przestrzega: „I wykluje się. Jeśli w tym miejscu minie dość czasu”, a Ishmael dopowiada, że „później może nie wystarczyć nawet sto razy umrzeć i wstać”. Łączność z resztą świata prowadzi tylko przez Mefiego, a wyprawa i tak wraca po Złotą Gałąź. Jeśli więc nikt nie odbierze jądra, mięso zacznie rosnąć — a potem przyjdzie ktoś, kto nie zdążył. Opowieść nie pokazuje, kto przyjdzie.
+}}

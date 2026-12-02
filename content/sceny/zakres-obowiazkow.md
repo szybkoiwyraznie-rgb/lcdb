@@ -104,6 +104,14 @@ Autobus nazywa się [[mephistopheles|Mephistopheles]] — Mefi. Według Faust to
 Faust przyznaje, że w pierwszej walce „wiele pominęła”. Gdyby wszystkie walki tak wyglądały, Grzesznicy zawsze zostaliby „wyrżnięci”, a Dante musiałby „cierpieć na próżno”, by przywracać im życie. Na pytanie Dantego potwierdza wprost: „Ożywamy, ponieważ pan »cofnął zegar«”. To rozstrzyga, co działo się na końcu sceny [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] ([[kontrakt-z-dantem|Kontrakt z Dantem]]). Vergilius ucina dalsze wyjaśnienia i wysyła wszystkich z autobusu.
 }}
 
+{{model pewnosc=45 pytanie="Czy Vergilius trzyma klucz do pamięci Dantego?"
+Vergilius stawia warunek: „Jeśli chce pan odzyskać pamięć i głowę, będzie mnie pan musiał słuchać”. Na odmowę nie ma planu: „Odmowy nie było w planie”. Ktoś więc dysponuje pamięcią i głową jako walutą — i każe za nie posłuszeństwo. Dante komunikuje się z nim tylko przez Faust, która powtarza jego pytania i czyta jego wahanie. Jeśli Vergilius nie słyszy Dantego wprost, tym bardziej nie wiadomo, co wie o tym, co pamięta. Przeciw: klucz do pamięci może mieć nie Vergilius, tylko Aspekt, o którym mowa pada w tym samym zdaniu.
+}}
+
+{{model pewnosc=60 pytanie="Czy Mephistopheles jest naprawdę dziełem Faust, a nie pojazdem firmy?"
+Faust mówi o autobusie: „Imię pojazdu… I napędzającego go silnika. A zarazem moje opus magnum”. Vergilius dopowiada: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. Jeśli silnik jest jej dziełem, Faust zna Mefiego od środka — i to ona wozi Grzeszników przez Piekło, nie Los. Możliwe też, że „opus magnum” to tylko dumne określenie firmy, a Faust projektowała tylko jego część. Opowieść nie mówi, kto zbudował autobus.
+}}
+
 ## Nawiązania literackie i kulturowe
 
 {{model

@@ -106,3 +106,7 @@ Outis chwali tę decyzję: „Mądra decyzja, Kierowniku”. Dante mówi jednak 
 
 Na komendę Outis Gregor odpowiada wątpliwością, czy to, co nadciąga, w ogóle można nazwać osobą. Outis mówi o celu jak o człowieku, a Gregor widzi już, że to coś innego. Dante widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. Ta Anomalia nie jest jak stworzenia, z którymi Grzesznicy walczyli wcześniej. Niesie „grozę zupełnie innego rzędu niż wszyscy dotychczasowi wrogowie”. Zestawienie nazywa przeciwnika z tego starcia Jabłkiem Hebanowej Królowej, a jego części to Owoc, Lewa Łodyga, Prawa Łodyga i Korzenie ([[anomalie|Anomalie]]).
 }}
+
+{{model pewnosc=75 pytanie="Czy Anomalia, która zabiła Ayę, to Jabłko Hebanowej Królowej?"
+Faust rozpoznaje atak: „najpewniej mamy do czynienia z Anomalią”, a „twarda macka wystrzeliła ze ściany” — nie zbroja, tylko żywa część. Następna scena pokazuje jądro w kształcie jaja, a Zestawienie przeciwników podaje przeciwnika z tego starcia jako Jabłko Hebanowej Królowej z częściami: Owoc, Lewa Łodyga, Prawa Łodyga i Korzenie. Macka ze ściany pasuje do łodygi albo korzenia jabłka. Sama nazwa pada dopiero potem — w ustach zestawienia, nie bohaterów.
+}}
