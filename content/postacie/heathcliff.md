@@ -116,6 +116,10 @@ Liczy na „porządnie się obłowić” i prosi, by go obudzić na dojeździe. 
 Kłóci się z właścicielem o wycenę chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i o „złom na palcu”, obrzuca Saude i Effie obelgami, wytyka Yi Sanga jako „mózgowca” i wybucha na nieobecnego przewodnika: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
 }}
 
+{{opracowanie
+Nie znosi wykładu Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), wkurza go ton Effie („Ale mnie wkurza ten ton…”), a staremu właścicielowi nie dowierza: „Ten stary, no naprawdę…” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[faust|Faust]]).
+}}
+
 ## Relacje
 
 {{opracowanie

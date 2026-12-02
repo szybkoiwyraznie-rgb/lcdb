@@ -29,3 +29,7 @@ Gdy Faust broni się, że „moja mina jest zawsze taka sama”, a Ishmael pyta,
 {{opracowanie
 Effie przybywa do lombardu na Ulicy Lombardów z Saude, w środku kłótni o wyceny, i od progu ustawia Grzeszników w roli nieudaczników, którzy „spaprali” poprzednią operację. Jest głosem LCC tam, gdzie Saude pilnuje godziny, a Faust — faktów wspólnego planu. Razem wychodzą z lombardu jako partnerki „zespołu Before” w operacji o Złotą Gałąź, zimne wobec dwunastu i uprzejme tylko wobec Faust ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
+
+{{opracowanie
+Płaci za przebrania kartą bez budżetu, szydzi z wykładu Faust („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a po lance Don Quixote podsumowuje grupę: „czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”. Przy broni tingtangowców wciąż jeszcze proponuje wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
+}}

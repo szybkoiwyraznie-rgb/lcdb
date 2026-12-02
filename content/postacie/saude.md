@@ -29,3 +29,7 @@ Na spotkanie przyszła dla Vergiliusa: „Zgodziłam się dołączyć do operacj
 {{opracowanie
 Saude wchodzi do lombardu na Ulicy Lombardów w środku kłótni o zegarową głowę Dantego i chusteczkę Hong Lu, wyprowadza Faust z zegara („Nie zapomniałam. To po prostu nie ja prowadziłam autobus.”) i dowiaduje się, że pierwsze zadanie Grzeszników „od początku zakładało porażkę”. Z Effie są partnerkami z „zespołu Before”, wysłanymi przez LCC do wspólnej operacji o Złotą Gałąź — i wychodzą z lombardu z tym samym wrażeniem, z jakim weszły: że trafiły do „dzieciaków, co spaprały odbijanie Złotej Gałęzi” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
+
+{{opracowanie
+W drugim lombardzie podaje plan „na łyżeczce” („Proszę sprawdzić dokumenty w tej kopercie i zrobić do-o-okładnie tak, jak tam napisano”), tłumaczy zaułkowe prawo obcych i ucina temat Jurodiwych. Po lance Don Quixote stoi w milczeniu, a na koniec każe wychodzić: „każdy lombard, który zwęszy to zamieszanie, zaraz zamknie drzwi” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
+}}

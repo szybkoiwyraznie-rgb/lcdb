@@ -137,6 +137,10 @@ Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych mi
 Na Ulicy Lombardów objaśnia plan przedostania się do kasyna trzema wejściami i trzema czwórkami, przyznaje, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna”, i przedstawia partnerki z [[lcc|LCC]] — Saude i Effie, z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
+{{opracowanie
+Wykłada Moc Życzeń: „kupowanie i sprzedawanie ‘szczęścia’. Jak waluty”, technologię chronioną kulturą Zaułków, z której wyrosła Osobliwość J Corp. Rozpoznaje Black Card („plotki… były prawdziwe”) i broni planu LCC przed uprzedzeniem: „Nazwa nie musi świadczyć o charakterze organizacji.” ([[moc-zyczen|Moc Życzeń]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

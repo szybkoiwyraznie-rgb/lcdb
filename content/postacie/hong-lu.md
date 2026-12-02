@@ -75,6 +75,10 @@ Na hasło „Wysiadać” protestuje: „Przecież do celu jeszcze kawał drogi�
 Tuż przed wyjściem z domu wylosował „wielką pomyślność”, wspomina młodszego brata, który „ciągle oszukiwał i robił na złość”, i chusteczkę ze smokiem, którą właściciel wycenia na „siedem milionów… ahn?”. Jako jedyny cieszy się na spotkanie z działem spoza Grzeszników: „Och! Miło mi państwa poznać!” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
+{{opracowanie
+Rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”) i wspomina psa z ozdobą przy obroży: „Aż miło znowu ją zobaczyć!”. Jego szczęście do zakupów z gablot jest częścią planu przebrań LCC ([[plan-na-lyzeczce|Plan na łyżeczce]]).
+}}
+
 ## Relacje
 
 {{opracowanie

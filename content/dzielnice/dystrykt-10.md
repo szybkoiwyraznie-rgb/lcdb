@@ -7,7 +7,7 @@ numer_dzielnicy: 10
 frakcja: j-corp
 rozdzial: canto-ii-niekochajaca
 miejsca: [podziemia-kasyna, ulica-lombardow]
-postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu]
+postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu, meursault, tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
 utworzono: 2026-12-02
 tagi: [miasto]
 ---

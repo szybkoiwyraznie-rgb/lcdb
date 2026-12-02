@@ -104,6 +104,10 @@ Przy Złotej Gałęzi Yi Sang zwraca się do Guba: „Gubo… przyjacielu mój. 
 Na Ulicy Lombardów kiwa planem Faust jednym zdaniem: „Rozejść się - stosowniejsze to, niźli chodzić gromadą.”. W lombardzie, gdy Heathcliff wskazuje go jako „mózgowca” w obronie przed Saude i Effie, Yi Sang przyjmuje to obojętnie: „Albowiem to przechwałki bez znaczenia”, a na pytanie, czemu znowu zrobił się taki dziwny, odpowiada: „Zawsze taki byłem. To cały Yi Sang.” ([[punkt-zbiorki|Punkt zbiórki]]; [[heathcliff|Heathcliff]]).
 }}
 
+{{opracowanie
+W lombardzie odrzuca uprzedzenie wobec nazwy gangu: „Zakładać z rozmysłem barwione okulary uprzedzeń - to dalekie od ideału.”, a przy środku nasennym Saude odnotowuje: „Środek nasenny…” — słowo, które pada w planie zatrucia szefa kuchni ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -91,6 +91,10 @@ Gdy Gregor prosi: „…Ej, pożyczysz papierosa?”, Ryōshū odpowiada: „…
 Rzuca skrót „W.M.”, a gdy Heathcliff pyta, co to znaczy, tłumaczy: „Wysiadka, matoły. Tyle znaczy.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Gdy broń tingtangowców wychodzi z pazuchy, proponuje rozwiązanie bez ucieczki: „Ha. Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.” — i przytakuje Effie, że można wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

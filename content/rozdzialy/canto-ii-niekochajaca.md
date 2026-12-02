@@ -8,12 +8,12 @@ tytul_oboczny: Ktoś zagarnął Złotą Gałąź
 czas_akcji: "984-01"
 numer: 3
 status: w-toku
-epizody: [kasyno, lombard]
+epizody: [kasyno, lombard, doskonal-plan]
 dzielnice: [dystrykt-10]
-frakcje: [limbus-company, j-corp, lcc]
-postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu]
+frakcje: [limbus-company, j-corp, lcc, gang-tingtang, jurodiwi]
+postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu, meursault, tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
-tagi: [galaz, kasyno, hazard, autobus, lombard, lcc]
+tagi: [galaz, kasyno, hazard, autobus, lombard, lcc, tingtang]
 utworzono: 2026-12-02
 ---
 

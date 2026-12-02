@@ -5,7 +5,7 @@ tytul: J Corp.
 rodzaj: korporacja
 skrot: J Corp.
 dzielnica: dystrykt-10
-epizody: [kasyno]
+epizody: [kasyno, lombard, doskonal-plan]
 watki: [skarb-u-kresu-piekla]
 tagi: [miasto, hazard]
 utworzono: 2026-12-02

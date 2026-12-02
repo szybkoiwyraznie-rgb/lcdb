@@ -96,6 +96,10 @@ W pogoni przed dłonią z nieba Don Quixote woła: „Cóż tu rozważać! Prawd
 Jedyna staje w obronie przewodnika: „Toć był to dzień historyczny! Zostać wezwaną przez samego Barwnego Fiksera, Szkarłatne Spojrzenie! Zaiste, cóż za zaszczyt…” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Dostaje kopertę „sprzątaczka” i protestuje, potem słyszy o „bohaterach” Saude i wystrzeliwuje lancą na tingtangowca: „Grabić bezczelnie cudze kosztowności!”. Cytuje Vergiliusa („karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”) i twierdzi, że „Przetom miarkowała siłę!” — sprawiedliwość ważniejsza od rozkazu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[vergilius|Vergilius]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

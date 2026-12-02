@@ -1,0 +1,19 @@
+---
+typ: frakcja
+slug: jurodiwi
+tytul: Jurodiwi
+rodzaj: ugrupowanie
+epizody: [doskonal-plan]
+tagi: [jurodiwi, zaulki, j-corp]
+utworzono: 2026-12-02
+---
+
+## Opis
+
+{{opracowanie
+Grupa, o której właściciel lombardu opowiada z widocznym lękiem: „Od paru miesięcy rozrabiają tu w okolicy”. Ich hasło brzmi jak ewangelia złodziei: „że trzeba dobrać się do kupców, co siedzą na pieniądzach, i rozdać wszystko biedakom” — czego właściciel nie umie streścić dokładniej niż „Jakiś tam podział czegoś tam”, a [[meursault|Meursault]] dopowiada za niego: „Redystrybucja bogactwa”. Zawsze nasyłają „miejscowych zbirów”, sami nie przychodzą; „na początku chyba czegoś szukali, a teraz tylko pieniądze zabierają” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[j-corp|J Corp.]]).
+}}
+
+{{opracowanie
+Właściciel ostrzega przed nimi już po tym, jak Don Quixote powala tingtangowca: „Jak się w to wmieszają ‘Jurodiwi’, zrobi się bardzo nieprzyjemnie”. Nie wiadomo, czy zbiry ściągające opłaty w lombardzie należą do ich sieci — Jurodiwi są na razie głosem z okolicy, nie postacią z planu ([[don-quixote|Don Quixote]]).
+}}

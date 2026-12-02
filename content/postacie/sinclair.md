@@ -96,6 +96,10 @@ Przy izolatce Sinclair kręci głową na żart Yuri o nauce Charona i „zaraz p
 Pyta, czy ostatnia filia „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa szyderstwo o tych, „którzy umieją ruszyć głową” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Jako jedyny niepokojąco zerka na bijatykę z właścicielem: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Jego niepokój zostaje przez Saude sprowadzony do zaułkowego prawa obcych ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
+}}
+
 ## Relacje
 
 {{opracowanie

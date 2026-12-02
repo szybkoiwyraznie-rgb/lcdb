@@ -180,6 +180,10 @@ Po filii jest „z nas wszystkich najcichszy” i wpatruje się w okno. Przy ża
 Komentuje podział na trzy czwórki zdaniem o kierownictwie firmy: „Widać na górze w końcu zrozumieli, że liczba to nie wszystko”, a na wyznanie Faust o pierwszym zadaniu odpowiada zdziwieniem: „…Tak to było?” ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
+{{opracowanie
+Nie wierzy we „współpracę” z LCC („Mamy po prostu leźć za nimi krok w krok”), pyta, jak zbirzy zamierzają wygrać turniej i czym zapłacić za przebrania, a na imiona Saude i Effie odpowiada wypiekami: „Słuchaj, Ekler i Strucla, tak?”. Przy bitwie z tingtangowcem komentuje właściciela: „Dziadku, przed chwilą nie było ci żal, że nie dostał mocniej?” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
+}}
+
 ## Relacje
 
 {{opracowanie

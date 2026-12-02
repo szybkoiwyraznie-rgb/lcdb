@@ -140,6 +140,10 @@ Jako pierwsza nie wytrzymuje ciszy i pyta: „Chyba należy nam się przynajmnie
 W lombardzie czyta właścicielom z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście”. Strofuje Hong Lu za próżnowanie, pyta, czemu nikt nie protestuje, kiedy Grzeszników obrażają, i domaga się, by partnerki najpierw się przedstawiły ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
+{{opracowanie
+Najpierw protestuje („Za kogo oni nas mają, za głupków?”), potem sama chwali dokumenty LCC („…Te dokumenty od nich. Są doskonałe.”), gardzi tekstami zbirów i kończy awanturę oceną właściciela: „kręgosłupa ma mniej niż trzcina na wietrze”. Przy planie sprawdza trasy i porządek rozpisu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
+}}
+
 ## Relacje
 
 {{opracowanie

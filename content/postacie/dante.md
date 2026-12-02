@@ -131,6 +131,10 @@ Pyta Vergiliusa: „On zawsze jest taki pamiętliwy?”, a potem przyznaje: „C
 Właściciel lombardu zatrzymuje wzrok na jego głowie („Ten tu zegarowy łeb to by coś był wart”), Dante ucina pytanie Rodion o cenę („Rodia… Po co pytasz o cenę…”) i gotuje się, gdy Effie nazywa go człowiekiem-zegarem bez budzika ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]; [[effie|Effie]]).
 }}
 
+{{opracowanie
+Czyta plan z koperty i streści go w myślach, policza Grzeszników, gdy Saude mówi o „bohaterach”, i na koniec wydaje rozkaz: „Na razie wszyscy na zewnątrz!”. Tingangowiec wskazuje jego głowę: „Czerwony… zegarowy łeb…” — jedyny taki w okolicy ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie
