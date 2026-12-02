@@ -36,7 +36,7 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
-  przeciwnik: [{ pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
+  przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
 function sortujListe(typ, elementy) {
@@ -69,7 +69,10 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
   const grupyHtml = [];
 
   for (const { pole, etykieta, zEncji } of definicje) {
-    const wartosci = [...new Set(wszystkie.map((s) => s[pole]).filter(Boolean))];
+    const wartosci = [...new Set(wszystkie.flatMap((s) => {
+      const w = s[pole];
+      return Array.isArray(w) ? w : [w];
+    }).filter(Boolean))];
     if (wartosci.length < 2) continue;
     const aktywna = zapytanie[pole] ?? '';
     const linkWszystkie = hrefListy(typ);
@@ -106,6 +109,69 @@ function podtytulKarty(strona) {
   return czesci.join(' · ');
 }
 
+/** Listy Przeciwników i Anomalii grupowane po rozdziałach (ADR 0031). */
+const GRUPOWANE_PO_ROZDZIALACH = new Set(['przeciwnik', 'anomalia']);
+
+/**
+ * Grupuje karty przeciwników/anomalii po rozdziałach, w których walczyły
+ * (`starcia[].rozdzial` z zestawień, ADR 0010/0026). Karta w kilku rozdziałach
+ * pokazuje się w każdym z nich; karta bez starcia ląduje w grupie „Poza rozdziałami”.
+ */
+function grupujPoRozdzialach(elementy) {
+  const dane = dajDane();
+  const grupy = new Map();
+  const dorzuc = (klucz, s) => {
+    if (!grupy.has(klucz)) grupy.set(klucz, []);
+    const lista = grupy.get(klucz);
+    if (!lista.some((x) => x.slug === s.slug)) lista.push(s);
+  };
+  for (const s of elementy) {
+    const rozdzialy = [...new Set((s.starcia ?? []).map((st) => st.rozdzial).filter(Boolean))];
+    if (rozdzialy.length === 0) {
+      dorzuc(null, s);
+      continue;
+    }
+    for (const r of rozdzialy) dorzuc(r, s);
+  }
+  return [...grupy.entries()].sort((a, b) => {
+    if (a[0] === null) return 1;
+    if (b[0] === null) return -1;
+    const nA = dane.strony[a[0]]?.numer ?? Number.MAX_SAFE_INTEGER;
+    const nB = dane.strony[b[0]]?.numer ?? Number.MAX_SAFE_INTEGER;
+    return nA - nB;
+  });
+}
+
+function kartyHtml(lista) {
+  return `<ul class="siatka-kart">
+    ${lista.map((s) => {
+      const meta = podtytulKarty(s);
+      const opis = s.streszczenie || '';
+      return `<li class="karta-encji boks">
+        <div class="karta-naglowek">
+          ${s.typ === 'scena' && s.numer_sceny ? `<span class="scena-nr">${escapeHtml(s.numer_sceny)}</span>` : ''}<a class="karta-tytul" href="${hrefDlaSlug(s.slug, s.typ)}">${escapeHtml(s.tytul)}</a>
+        </div>
+        ${meta ? `<p class="meta">${escapeHtml(meta)}</p>` : ''}
+        ${opis ? `<p class="karta-opis">${escapeHtml(opis)}</p>` : ''}
+      </li>`;
+    }).join('\n    ')}
+  </ul>`;
+}
+
+function grupyRozdzialowHtml(elementy) {
+  const dane = dajDane();
+  return grupujPoRozdzialach(elementy).map(([slugRozdzialu, lista]) => {
+    const r = slugRozdzialu ? dane.strony[slugRozdzialu] : null;
+    const tytul = r
+      ? `<a href="${hrefDlaSlug(r.slug, 'rozdzial')}">${r.oznaczenie ? `<span class="rozdzial-oznaczenie">${escapeHtml(r.oznaczenie)}</span> ` : ''}<strong>${escapeHtml(r.tytul)}</strong></a>`
+      : '<strong>Poza rozdziałami</strong>';
+    return `<section class="grupa-listy">
+      <h2>${tytul} <span class="meta">(${lista.length})</span></h2>
+      ${kartyHtml(lista)}
+    </section>`;
+  }).join('\n');
+}
+
 export function renderLista(typ, zapytanie = {}) {
   // Grzesznicy mają własny dział (ADR 0023) — lista postaci pokazuje pozostałych.
   const wszystkie = sortujListe(typ, stronyTypu(typ).filter((s) => !czyGrzesznik(s)));
@@ -140,22 +206,9 @@ export function renderLista(typ, zapytanie = {}) {
     return `${naglowek}${filtry}${stanPusty('Nic nie pasuje do wybranego zawężenia.', `<a href="${hrefListy(typ)}">Pokaż wszystkie</a>`)}`;
   }
 
-  const karty = `<ul class="siatka-kart">
-    ${przefiltrowane.map((s) => {
-      const meta = podtytulKarty(s);
-      const opis = s.streszczenie || '';
-      return `<li class="karta-encji boks">
-        <div class="karta-naglowek">
-          ${s.typ === 'scena' && s.numer_sceny ? `<span class="scena-nr">${escapeHtml(s.numer_sceny)}</span>` : ''}
-          <a class="karta-tytul" href="${hrefDlaSlug(s.slug, s.typ)}">${escapeHtml(s.tytul)}</a>
-        </div>
-        ${meta ? `<p class="meta">${escapeHtml(meta)}</p>` : ''}
-        ${opis ? `<p class="karta-opis">${escapeHtml(opis)}</p>` : ''}
-      </li>`;
-    }).join('\n    ')}
-  </ul>`;
+  const tresc = GRUPOWANE_PO_ROZDZIALACH.has(typ) ? grupyRozdzialowHtml(przefiltrowane) : kartyHtml(przefiltrowane);
 
-  return `${naglowek}${filtry}${karty}`;
+  return `${naglowek}${filtry}${tresc}`;
 }
 
 export function renderHipotezy(zapytanie = {}) {

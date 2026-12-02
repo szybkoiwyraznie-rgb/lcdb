@@ -85,6 +85,31 @@ test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidyw
   assert.match(wyrenderujWidok(brak), /Nie ma takiej karty/);
 });
 
+test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
+  const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
+  assert.equal(sekcje.length, 3, 'trzy grupy: Prolog, Canto I, Canto II');
+  const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
+  assert.match(naglowki[0], /Prolog/);
+  assert.match(naglowki[1], /Canto I/);
+  assert.match(naglowki[2], /Canto II/);
+  assert.equal(sekcje.filter((s) => s.includes('bystry-zbir')).length, 3, 'Bystry zbir pokazuje się w każdym rozdziale, w którym walczył');
+
+  const { strony } = globalThis.LCDB_DATA;
+  const wszystkie = Object.values(strony).filter((s) => s.typ === 'przeciwnik');
+  const pokazane = new Set([...html.matchAll(/#\/przeciwnik\/([a-z0-9-]+)/g)].map((m) => m[1]));
+  assert.equal(pokazane.size, wszystkie.length, 'każdy przeciwnik trafia do jakiejś grupy');
+
+  const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
+  assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
+  assert.doesNotMatch(wyrenderujWidok(parsujHash('#/frakcje')), /grupa-listy/, 'pozostałe listy bez grup');
+
+  const filtrHtml = wyrenderujWidok(parsujHash('#/przeciwnicy?frakcje=szczury'));
+  assert.match(filtrHtml, /grupa-listy/, 'filtr frakcji zawęża listę, ale grupy zostają');
+  assert.ok(!filtrHtml.includes('Tingtangowiec nielubiący fasoli'), 'filtr szczurów odrzuca tingtangowców');
+});
+
 test('strona postaci spoza dwunastki ma szkielet Portret → W skrócie → Podróż według rozdziałów (ADR 0024)', () => {
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/postac/vergilius'));

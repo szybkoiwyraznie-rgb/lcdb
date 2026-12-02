@@ -1,6 +1,6 @@
 ## 2026-12-02 — Wszy, Tożsamość Gregora
 
-Na Ulicy Lombardów wraca zemsta Tingtangowców: „Nasz kochany najmłodszy braciszek ma przez was guza na czole!”. Plan Saude się posypał, lombardy pozamykały drzwi, a [[outis|Outis]] urządza monolog o wsach i odpadach, które „nie ulegną utylizacji” — [[ishmael|Ishmael]] kwituje: „koniec końców i tak masz nas za śmieci”. Etap kończy się bez rozstrzygnięcia: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[wszy|Wszy]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
+Na Ulicy Lombardów wraca zemsta Tingtangowców: „Nasz kochany najmłodszy braciszek ma przez was guza na czole!”. Plan Saude się posypał, lombardy pozamykały drzwi, a [[outis|Outis]] urządza monolog, który daje etapowi tytuł — „traktowaliście nas jak bezużyteczne wszy” — i o odpadach, które „nie ulegną utylizacji” — [[ishmael|Ishmael]] kwituje: „koniec końców i tak masz nas za śmieci”. Etap kończy się bez rozstrzygnięcia: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[wszy|Wszy]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 
 Nowe karty: przeciwnicy Tingtangowiec, który chciał być groźny i Tingtangowiec nielubiący fasoli. Nowa Tożsamość: [[lcb-grzesznik-gregor|Grzesznik LCB]] — Gregor walczy Zamachem, Dźgnięciem i Siekaniem, broni Gardą, a jego kwestie wracają do wojny i wspomnień, których nie da się odciąć.
 

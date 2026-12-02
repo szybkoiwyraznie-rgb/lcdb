@@ -40,3 +40,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0028](0028-podstrony-podrozy-i-archiwum-dziennika.md) | Podróż postaci na podstronach rozdziałów, dziennik z archiwum | przyjęta (2026-12-01) |
 | [0029](0029-rytual-sesji-audyt-i-petla-jakosci.md) | Rytuał sesji: PR na starcie, audyt w czterech częściach i Pętla Jakości | przyjęta (2026-12-01) |
 | [0030](0030-boks-hipotezy-podaje-wlasne-pytanie.md) | Boks hipotezy podaje własne pytanie: `pytanie=` jako nagłówek boksu i obowiązkowa nazwa interpretacji | przyjęta (2026-12-02) |
+| [0031](0031-listy-przeciwnikow-i-anomalii-grupowane-po-rozdzialach.md) | Listy Przeciwników i Anomalii grupowane po rozdziałach ze `starcia[].rozdzial` | przyjęta (2026-12-02) |

@@ -5,7 +5,7 @@ tytul: Zemsta Tingtangowców
 epizod: wszy
 numer_sceny: "2-4"
 kolejnosc: 43
-streszczenie: "Zbirzy Tingtang wracają na Ulicę Lombardów pomścić najmłodszego brata z guzem na czole. Outis rozwodzi się nad monologiem o wsach i odpadach, które nie ulegną utylizacji, Ishmael podsumowuje ją zdaniem, że i tak ma ich za śmieci, a gdy broń wychodzi z pazuch, Dante każe iść na zewnątrz."
+streszczenie: "Zbirzy Tingtang wracają na Ulicę Lombardów pomścić najmłodszego brata z guzem na czole. Outis wygłasza monolog, który daje etapowi tytuł — „traktowaliście nas jak bezużyteczne wszy” — i o odpadach, które nie ulegną utylizacji, Ishmael podsumowuje ją zdaniem, że i tak ma ich za śmieci, a gdy broń wychodzi z pazuch, Dante każe iść na zewnątrz."
 zapis: rozgrywka/zapisy/2026-12-02-062-canto-ii-niekochajaca-etap-2-4.md
 postacie: [tingtangowiec-zgrywajacy-twardziela, ishmael, effie, outis, gregor, sinclair]
 dzielnice: [dystrykt-10]

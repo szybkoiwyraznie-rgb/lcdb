@@ -25,5 +25,5 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Etap otwiera się powrotem zbirów gangu Tingtang na Ulicę Lombardów — po tym, jak Don Quixote powala ich kompana w lombardzie. Zawodzi plan Saude („jak zwykle wszystko się posypało”), a jedyną bronią Outis przed nadchodzącą walką jest monolog o wsach i odpadach, które „nie ulegną utylizacji”. Etap kończy się bez rozstrzygnięcia: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[don-quixote|Don Quixote]]).
+Etap otwiera się powrotem zbirów gangu Tingtang na Ulicę Lombardów — po tym, jak Don Quixote powala ich kompana w lombardzie. Zawodzi plan Saude („jak zwykle wszystko się posypało”), a jedyną bronią Outis przed nadchodzącą walką jest monolog, który daje etapowi tytuł — „traktowaliście nas jak bezużyteczne wszy” — i o odpadach, które „nie ulegną utylizacji”. Etap kończy się bez rozstrzygnięcia: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[don-quixote|Don Quixote]]).
 }}
