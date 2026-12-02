@@ -100,6 +100,10 @@ Pyta, czy ostatnia filia „to był wyjątkowy przypadek?”, i słyszy od Vergi
 Jako jedyny niepokojąco zerka na bijatykę z właścicielem: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Jego niepokój zostaje przez Saude sprowadzony do zaułkowego prawa obcych ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
 }}
 
+{{opracowanie
+Na Ulicy Lombardów znów patrzy na dawną hierarchię: „P-pani Outis zawsze tak na nas patrzyła…” — komentarz do monologu, w którym Outis dzieli świat na odpady i zwycięzców ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[outis|Outis]]).
+}}
+
 ## Relacje
 
 {{opracowanie

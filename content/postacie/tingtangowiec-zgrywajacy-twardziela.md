@@ -29,3 +29,7 @@ To on wyciąga broń, gdy powalony kompan wskazuje Dantego, i doprowadza Grzeszn
 {{opracowanie
 Wchodzi do lombardu w chwili, gdy Don Quixote właśnie powaliła kompana, rozpoznaje winnego po wskazaniu i wyciąga broń. Jego przybycie zamyka etap Doskonałego planu: Grzesznicy wychodzą na ulicę, a plan LCC czeka na swoją walkę ([[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
+
+{{opracowanie
+Na Ulicy Lombardów wraca z kompanem po zemstę za najmłodszego brata: „Gnoje!! Stać mi tam, ale już!”, „Myślicie, płotki, że ruszycie naszą rodzinę i ujdzie wam to na sucho?” i „Nasz kochany najmłodszy braciszek ma przez was guza na czole!”. W tym samym etapie jego ludzie stają w szeregu jako Tingtangowiec, który chciał być groźny i Tingtangowiec nielubiący fasoli ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}

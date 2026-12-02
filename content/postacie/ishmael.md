@@ -144,6 +144,10 @@ W lombardzie czyta właścicielom z przewodnika po [[j-corp|J Corp.]]: „Tutaj 
 Najpierw protestuje („Za kogo oni nas mają, za głupków?”), potem sama chwali dokumenty LCC („…Te dokumenty od nich. Są doskonałe.”), gardzi tekstami zbirów i kończy awanturę oceną właściciela: „kręgosłupa ma mniej niż trzcina na wietrze”. Przy planie sprawdza trasy i porządek rozpisu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
 }}
 
+{{opracowanie
+Na Ulicy Lombardów rozbija „rodzinę” Tingtangowców („Bo muszą jakoś wycisnąć więź, której nie ma?”), słucha monologu Outis i podsumowuje go w jednym zdaniu: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

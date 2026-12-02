@@ -33,3 +33,7 @@ Effie przybywa do lombardu na Ulicy Lombardów z Saude, w środku kłótni o wyc
 {{opracowanie
 Płaci za przebrania kartą bez budżetu, szydzi z wykładu Faust („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a po lance Don Quixote podsumowuje grupę: „czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”. Przy broni tingtangowców wciąż jeszcze proponuje wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
 }}
+
+{{opracowanie
+Na Ulicy Lombardów trafia w sam środek zemsty Tingtangowców („Mój Boże… Tego nie było w planie…”), zbija się z tropu pewnością siebie Outis („c-co takiego… proszę pani?”) i kończy całość jednym słowem: „…Matoły.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[lcc|LCC]]).
+}}

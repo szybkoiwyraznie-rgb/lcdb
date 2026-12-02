@@ -5,7 +5,7 @@ tytul: LCC
 skrot: LCC
 rodzaj: wydzial
 postacie: [saude, effie]
-epizody: [lombard, doskonal-plan]
+epizody: [lombard, doskonal-plan, wszy]
 watki: [skarb-u-kresu-piekla]
 tagi: [lcc, limbus-company, canto-ii]
 utworzono: 2026-12-02

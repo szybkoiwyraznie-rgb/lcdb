@@ -104,6 +104,10 @@ Przytakuje rozdzieleniu Grzeszników na trzy grupy: „Im większa grupa, tym ba
 W lombardzie przyjmuje plan LCC za dobry („Widać, że ktoś tu już pisał porządne plany operacyjne”), a przy awanturze pyta Kierownika o zgodę na interwencję: „Jeśli ten widok razi pana, Kierowniku, czy mam interweniować?”. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-outis|Grzesznik LCB]] ([[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
+{{opracowanie
+Na Ulicy Lombardów prowadzi monolog, który daje etapowi tytuł: „traktowaliście nas jak bezużyteczne wszy”, „choć zgadzam się, że cała reszta to odpady zamarynowane w ściekach”, „wystarczylibyśmy we dwoje”, a na koniec: „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady”. Pyta Kierownika o gotowość: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

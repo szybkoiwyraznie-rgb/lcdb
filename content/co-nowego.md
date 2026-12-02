@@ -1,3 +1,11 @@
+## 2026-12-02 — Wszy, Tożsamość Gregora
+
+Na Ulicy Lombardów wraca zemsta Tingtangowców: „Nasz kochany najmłodszy braciszek ma przez was guza na czole!”. Plan Saude się posypał, lombardy pozamykały drzwi, a [[outis|Outis]] urządza monolog o wsach i odpadach, które „nie ulegną utylizacji” — [[ishmael|Ishmael]] kwituje: „koniec końców i tak masz nas za śmieci”. Etap kończy się bez rozstrzygnięcia: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[wszy|Wszy]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
+
+Nowe karty: przeciwnicy Tingtangowiec, który chciał być groźny i Tingtangowiec nielubiący fasoli. Nowa Tożsamość: [[lcb-grzesznik-gregor|Grzesznik LCB]] — Gregor walczy Zamachem, Dźgnięciem i Siekaniem, broni Gardą, a jego kwestie wracają do wojny i wspomnień, których nie da się odciąć.
+
+Nowe hipotezy: czy Outis naprawdę uważa Grzeszników za odpady, czy Ishmael słusznie podsumowuje ją słowami „i tak masz nas za śmieci”, czy słowa Gregora o wycięciu wspomnień dotyczą wojny, którą [[g-corp|G Corp.]] przegrało.
+
 ## 2026-12-02 — Doskonały plan, Jurodiwi
 
 Drugi dzień w lombardzie zaczyna się od planu podanego „na łyżeczce”: [[saude|Saude]] i [[effie|Effie]] rozdają dokumenty z trasami i rolami — turniej na najwyższym piętrze kasyna, podszywanie się pod szefa [[gang-tingtang|gangu Tingtang]], przebrania z gablot i Black Card zamiast budżetu. [[ishmael|Ishmael]] chwala plan („Są doskonałe”), a [[don-quixote|Don Quixote]] powala lancerą tingtangowca, który ściągał opłatę z właściciela; drugi wskazuje „czerwony zegarowy łeb” [[dante|Dantego]] i Grzesznicy uciekają na zewnątrz ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[doskonal-plan|Doskonały plan]]). [[faust|Faust]] wyjaśnia Moc Życzeń J Corp. — szczęście kupowane jak waluta — a właściciel opowiada o [[jurodiwi|Jurodiwych]], którzy „rozdać wszystko biedakom” nasyłają na kupców miejscowych zbirów.
