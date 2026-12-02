@@ -112,3 +112,11 @@ W głowie odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Ws
 {{model
 Nie wiadomo, czy wspomnienia o mieście i metrze to wyciek ze snu, czy zapowiedź czegoś, co dopiero się wydarzy. Opowieść pokazuje tylko, że Gregor myli pole bitwy z metrem, zanim Dante zapowiada Tomaha.
 }}
+
+{{model pewnosc=45 pytanie="Czy głosy w głowie Gregora należą do ludzi, których znał z plakatów?"
+Po walce odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Wszystkim co do jednego”. Gregor wie, że splunięcie było „do niego”, i robi mu się niedobrze — nie dlatego, że grozi mu krzywda, tylko dlatego, że rozpoznaje w nienawiści własną twarz z plakatów G Corp. Sam przyznaje: „Nabrałem poczucia humoru”, bo „tak długo tkwiłem w koszmarze. Chciałem jakoś żyć”. Możliwe, że w jego głowie mówią ci, których jego wizerunek pchnął na wojnę albo których ta wojna złamała. Opowieść nie podaje, czyje to słowa.
+}}
+
+{{model pewnosc=40 pytanie="Czy Yuri dołączy na stałe do Grzeszników?"
+Rodion proponuje: „może dołączysz do Limbus Company jako nowa Grzesznica?”, sama przyznając, że to „decyzja Vergiliusa albo kogoś wyżej”. Faust odpowiada dwuznacznie: „Hm… Kto wie.” — a o każdym z dwanaście osób decyduje ktoś nad Vergiliusem. Yuri ma już węzeł od Ishmael, „który się nie rozwiązuje”, i mówi: „Miło mieć dokąd wracać”. Z drugiej strony jest na kontrakcie we własnym biurze i wciąż pracuje dla kogoś innego. Opowieść nie rozstrzyga.
+}}

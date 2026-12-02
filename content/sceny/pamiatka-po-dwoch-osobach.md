@@ -149,3 +149,11 @@ Nie wiadomo, kogo obejmuje „pamiątka po dwóch osobach”. Gregor wymienia si
 
 Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.”. Vergilius: „…Dobrze, ruszajmy.”. Charon: „Brum-brum.”. „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.”. Canto I kończy się odjazdem z maską przy szybie — tak jak zaczęło się jazdą ([[brum-brum|Brum-brum]]).
 }}
+
+{{model pewnosc=65 pytanie="Czy Vergilius wiedział o drugiej grupie i wystawił Grzeszników na próbę?"
+Dante stawia sprawę wprost: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?”. Vergilius nie zaprzecza — odpowiada pytaniem: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.” Dante zarzuca mu więc własny plan: to Vergilius zlecił najem Fikserów w biurze Yuri i dobierał skład wyprawy. Wcześniej sam kazał nie ufać Fikserom, których sam sprowadził, i kończy „Przeceniłem was?”, a między nim a Faust „jakby przebiegało dziwne napięcie”. Najprościej: wiedział i chciał zobaczyć, jak Grzesznicy poradzą sobie z konkurencją. Przeciw: równie dobrze mógł nie wiedzieć o drugiej grupie, a o wynajmie mówić w ogóle o Fikserach.
+}}
+
+{{model pewnosc=55 pytanie="Czy „pamiątka po dwóch osobach” to maska po Ayi i pamięć siostry — po dwóch osobach, które odeszły?"
+Maska przy szybie to najpierw „pamiątka po pani Ayi”, którą nosiła Yuri. Gregor powiesił ją jako „Pamiątkę po dwóch osobach” i dodał: „Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Słowo „miałem” i nagłe porównanie z Yuri sugerują, że siostra odeszła — a Yuri przypomniała ją w chwili, gdy sama omal nie odeszła: połknięta przez Anomalię. „Po dwóch osobach” pasuje więc do Ayi i siostry — tych, które nie wróciły. Yuri wróciła. Przeciw: sam gest dotyczy maski, a maska przeszła przez ręce Ayi i Yuri — dwie osoby, między którymi wisiała.
+}}

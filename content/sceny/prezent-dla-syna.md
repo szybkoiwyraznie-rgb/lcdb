@@ -192,3 +192,7 @@ Hong Lu mówi do niego „bracie”, a Jia Huan: „Szkoda, że rodzina nie widz
 
 Jia Huan: „No, dość tych powitań.” i klaszcze dwa razy. „I przed oczami zapadła czerń. Jak po długim… koszmarze, kiedy budzisz się o świcie.”. Grzesznicy wracają do autobusu, a wątek Złotej Gałęzi zostaje w rękach Hermann.
 }}
+
+{{model pewnosc=50 pytanie="Czy postać, która wróciła z Anomalii, mówi prawdę, gdy prosi, żeby jej nie zabijać?"
+Dante patrzy na wróconą Yuri i mówi wprost: „To nie Yuri, Gregor.” — a ręka Gregora zamiera dopiero wtedy, gdy postać szepcze: „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.”. Wciąż ma przekręcone zdania i stoi wyprostowana, choć Yuri zawsze chodziła przygarbiona. Słowa o śmierci pasują jednak do jej ostatnich minut w filii: „To grzech, że przeżyłam?” — i do Alex, która wołała, żeby jej nie zostawiać. Jeśli to nie Yuri, to czyje wspomnienie mówi jej ustami? A jeśli Yuri — dlaczego Dante jej nie poznaje?
+}}

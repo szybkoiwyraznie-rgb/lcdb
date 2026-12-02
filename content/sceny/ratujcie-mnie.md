@@ -124,3 +124,11 @@ Grzesznicy biegną, a z nieba spada „ogromny dłoń”, która ani myśli prze
 {{model
 Nie wiadomo, do kogo należy ręka z „lakierem w taki wzorek”. Gregor nazywa ją „tej osoby”, a Faust — ścieżką w jego sercu. Opowieść nie podaje imienia. Dłoń ściga Grzeszników tak jak ręka, która walczyła z nimi na Linii obrony.
 }}
+
+{{model pewnosc=45 pytanie="Czy dłoń z lakierem należy do Hermann?"
+Gregor rozpoznaje rękę: jeśli to ręka „tej osoby”, to nigdy go nie wypuści — a wcześniej wyznaje: „Nigdy w życiu niczego nie zrobiłem z własnej woli”. Faust mówi o ścieżce w sercu, która „nigdy nie wymknęła się spod kontroli tej osoby”. Jedyną taką osobą, która operowała Gregora i dała mu prezent, jest dyrektorka Hermann — operowała go osobiście, nazywa go „synu” i trąca stopą głowę Yuri. Lakier na paznokciach pasuje do kobiety z grupy polującej na Gałęzie. Przeciw: tę samą rękę widzieli na Linii obrony, a tam mogła być częścią Anomalii, tak jak macka, która zabiła Ayę.
+}}
+
+{{model pewnosc=60 pytanie="Czy zegar Dantego wyczuwa Złotą Gałąź?"
+Faust nie szuka Gałęzi oczami: mówi, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”. Reakcją Dantego ma więc być ból — ten sam, który czuł już na słowie „Aspekt”, gdy Vergilius obiecywał mu wyrznięcie go za odzyskanie esencji. Jeśli zegar reaguje na obecność Gałęzi, Dante jest żywym kompasem wyprawy, a Faust umie ten kompas odczytywać — dlatego wie, gdzie powinna stać Anomalia, w której gałąź zapuściła korzenie. Opowieść nie mówi, jak Dante odróżnia jeden ból od drugiego.
+}}

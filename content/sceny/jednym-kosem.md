@@ -106,3 +106,7 @@ Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabł
 {{model
 Nie wiadomo, czy wróciła prawdziwa Yuri, czy Anomalia odtwarza ją z pamięci Grzeszników. Opowieść pokazuje Yuri bez przygarbienia i z przekręconymi zdaniami. Następna scena rozstrzyga, że „To nie Yuri”.
 }}
+
+{{model pewnosc=55 pytanie="Czy Złota Gałąź schowała się w Yuri, skoro wróciła z wnętrza Anomalii?"
+Faust prowadzi Grzeszników pod izolatkę pewnymi słowami: „Powinna tam być Anomalia, w której zapuściła korzenie Złota Gałąź”. W walce „Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło”, a z jabłka wraca Yuri — dokładnie stamtąd, skąd Anomalia niczego nie oddaje. Dante pyta wprost: „To… Złota Gałąź?”. Jeśli gałąź jest w środku, to Yuri wróciła razem z nią albo przez nią. Nic dziwnego, że „Yuri jest poza zasięgiem mojej mocy” — była już wewnątrz rzeczy, której szuka cała wyprawa.
+}}
