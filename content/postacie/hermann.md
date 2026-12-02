@@ -36,6 +36,18 @@ Na Linii obrony 23-7 staje twarzą w twarz z Grzesznikami i zwraca się do Grego
 Nie wiadomo, kim jest Hermann dla Gregora ani jaką zdolność mu dała. Tomah nazywał ją dyrektorką G Corp., a ona sama mówi o „prezencie” i „zdolności”. Opowieść nie podaje jej stanowiska ani przeszłości.
 }}
 
+{{model pewnosc=65 pytanie="Czy prezent Hermann to sama operacja z piętnastych urodzin Gregora?"
+W koszmarze operacji kobiecy głos cieszy się: „Nareszcie się udało. Wiedziałam. Operacja się powiodła”, a potem składa życzenia: „Ach, właśnie. Wszystkiego najlepszego z okazji piętnastych urodzin!”. Tomah mówi wprost, że operował go „osobiście dyrektorka Hermann”. Na Linii obrony Hermann pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” — prezent był więc dany przy okazji, która miała znaczenie. Jeśli dniem operacji były piętnaste urodziny, zdolność jest prezentem urodzinowym od Hermann. Przeciw: prezent mógł być czymś innym, danym później — „Ta zdolność to wcale nie wszystko, co ci dałam”.
+}}
+
+{{model pewnosc=60 pytanie="Czy Hermann była dyrektorką G Corp.?"
+Tomah — żołnierz G Corp. z działu konserwacji biomimetyki — woła ją „dyrektorka Hermann, najlepsza z najlepszych” i chce, by Gregor walczył „ze sztandarem G Corp.”. Zna ją z czasów, gdy sam był szeregowym, i operację Gregora nazywa jej osobistym dziełem. Hermann mówi o zdolnościach jak o prezentach i przychodzi po nie osobiście: „My… potrzebujemy Gałęzi, a wy… potraficie je znajdować”. Opowieść nie podaje jej stanowiska ani nazwy działu.
+}}
+
+{{model pewnosc=40 pytanie="Czy wyprawa Hermann dowiedziała się o Grzesznikach, zanim ich zobaczyła?"
+Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głosy „???” — „Szukaliście Gałęzi?” i „Okazja, po którą nikt nie sięgnął, po prostu przepada.”. Opowieść nie przypisuje ich żadnej postaci. Hermann przyszła po gałęź i potrafi mówić z dystansem: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Jeśli ktoś z jej grupy wiedział o Grzesznikach zawczasu, przyszli tu nie po przypadek. Przeciw: Hermann mogła mówić dopiero po tym, jak ich zobaczyła.
+}}
+
 ## Relacje
 
 {{opracowanie

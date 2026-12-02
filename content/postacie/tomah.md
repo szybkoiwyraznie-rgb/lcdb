@@ -39,6 +39,10 @@ Po przemianie Tomaha opowieść kończy się przed walką. W tym miejscu stoją 
 Na koniec Canto I Tomah pojawia się po raz trzeci, ale nie zaczyna od rozkazu. Dante przepowiada: „Teraz pewnie wyskoczy Tomah i zacznie nas łapać za kołnierze…”, a Tomah mówi: „…Nie.”, unosi palec i błaga: „Ratujcie mnie. Nie chcę umierać.”. Potem „rozprysnął się nam przed oczami. Nie został po nim nawet ślad” ([[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
+{{model pewnosc=55 pytanie="Czy trzeci Tomah — ten, który prosi o ratunek — jest najprawdziwszy?"
+W Głębi Jaźni Tomah pojawia się trzy razy: najpierw rozkazem („Oszaleliście? Szybko do schronu!”), potem powtórką z jednym słowem zmienionym („sąsiednie Gniazdo” zamiast „sąsiedniego posterunku”), na koniec błaganiem: „Ratujcie mnie. Nie chcę umierać.” — i znika bez śladu. Serce Gregora przerabia towarzyszy po swojemu, ale ostatnia wersja nie pasuje ani do żołnierza, ani do dumy szeregowego: pasuje do człowieka, który wie, że zaraz zniknie. Jeśli serce dokłada prawdy, to ta prawda jest o Tomahu, nie o polu bitwy.
+}}
+
 ## Relacje
 
 {{opracowanie

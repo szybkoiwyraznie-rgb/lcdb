@@ -29,6 +29,14 @@ W Filii D-02 Yuri wraca myślami do dnia, w którym ogłoszono „[Rozpoczęto z
 Na końcu korytarza Grzesznicy spotykają postać z głową posągu, która trzyma smycz z identyfikatorem. „Widniało na nim imię: Alex”. Postać zaprasza do losowania ofiary. Heathcliff odczytuje z ran, że zasypani pracownicy losowali ofiarę spośród siebie i w końcu się pozabijali, a ostatni ocalały włożył na głowę posąg. Yuri nie wierzy, że Alex mogła kogoś zabić. Heathcliff odpowiada: „Nawet nie masz pewności, czy to naprawdę Alex”. Postać zna jednak imię Yuri i prosi: „Zostaw mnie, Yuri… Proszę, zostaw mnie…” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+{{model pewnosc=55 pytanie="Czy postać z głową posągu pamięta, kim była?"
+Zna imię Yuri i prosi: „Zostaw mnie, Yuri… Proszę, zostaw mnie…”, a potem: „To nie była twoja wina… Wiesz o tym, prawda?”. To zdania kogoś, kto pamięta wspólną pracę i winę, którą Yuri nosi od dnia zasypania. Heathcliff ostrzega: „Nawet nie masz pewności, czy to naprawdę Alex”, a jednocześnie postać zaprasza do losowania ofiary — rytuału, który zna tylko ktoś, kto był w środku. Jeśli to Alex, pamięta wszystko. Jeśli nie — czyja pamięć mówi jej ustami?
+}}
+
+{{model pewnosc=60 pytanie="Czy losowanie ofiar było protokołem L Corp., a nie szaleństwem zasypanych?"
+Yuri mówiła, że protokół postępowania z niektórymi Anomaliami nakazywał składać ofiarę — i sama nie wiedziała, czy wypełnia go, wychodząc żywa. Pracownicy filii losowali ofiarę „spośród siebie”, aż „w końcu się pozabijali” — zdanie Heathcliffa brzmi jak opis procedury, nie jak szał. Jeśli zasady nakazywały ofiarę, zasypani mogli wypełniać je do końca, zamiast walczyć ze sobą. Przeciw: nikt nie widział protokołu w akcji, a ostatni ocalały włożył głowę posągu — to już nie protokół, tylko coś własnego.
+}}
+
 ## Relacje
 
 {{opracowanie

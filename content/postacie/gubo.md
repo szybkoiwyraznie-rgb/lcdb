@@ -23,6 +23,14 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
 }}
 
+{{model pewnosc=50 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
+Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pytanie brzmi jak o porzucenie czegoś dawnego, nie o trasę. Gubo stoi przy Hermann, gdy ta zabiera Grzesznikom gałęź, i odchodzi z nią bez słowa sprzeciwu — po stronie tych, którzy biorą. „Niewiele ich już zostało” może dotyczyć Złotych Gałęzi albo dawnych ludzi, którzy szli tą samą drogę co on. Opowieść nie mówi, co wybierał.
+}}
+
+{{model pewnosc=45 pytanie="Czy Gubo i Yi Sang pracowali razem w Skrzydle?"
+Yi Sang nazywa go „przyjacielu mój” i pyta o drogę tak, jak się pyta kogoś, kogo zna z dawna. W aktach czytamy, że Yi Sang był „najmłodszym głównym badaczem w Skrzydle” — a Gubo przyszedł tu w towarzystwie dyrektorki i nosi przy sobie wyłącznie jedną, czarną Gałąź. Dwoje ludzi ze Skrzydeł spotykanych po latach na końcu świata pasuje do wspólnej przeszłości. Przeciw: nic nie mówi, że Gubo był badaczem — mógł być kimkolwiek, kogo Yi Sang znał.
+}}
+
 ## Relacje
 
 {{opracowanie
