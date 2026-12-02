@@ -4,7 +4,7 @@ slug: gang-tingtang
 tytul: Gang Tingtang
 rodzaj: syndykat
 postacie: [tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
-epizody: [doskonal-plan, wszy]
+epizody: [doskonal-plan, wszy, jestesmy-z-limbu]
 watki: [skarb-u-kresu-piekla]
 tagi: [tingtang, j-corp, kasyno, zaulki]
 utworzono: 2026-12-02

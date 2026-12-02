@@ -120,6 +120,10 @@ Kłóci się z właścicielem o wycenę chusteczki („Taki kawałek szmaty tyle
 Nie znosi wykładu Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), wkurza go ton Effie („Ale mnie wkurza ten ton…”), a staremu właścicielowi nie dowierza: „Ten stary, no naprawdę…” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[faust|Faust]]).
 }}
 
+{{opracowanie
+Szuka „łeba” szefa gangu, dowiaduje się od tingtangowca, że ten jest „przy wieży z aut” na pobliskim złomowisku, i rusza tam z Hong Lu — plan Saude każe mu tylko nie dać się ponieść w gniewie ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[hong-lu|Hong Lu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

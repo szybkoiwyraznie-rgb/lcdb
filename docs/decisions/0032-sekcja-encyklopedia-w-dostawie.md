@@ -1,0 +1,20 @@
+# 0032. Sekcja ENCYKLOPEDIA w dostawie
+
+Status: przyjęta (2026-12-02)
+
+## Kontekst
+
+Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore świata przedstawionego: wpis „Miasto i Gniazda” opisujący strukturę Miasta, Dystryktów i Gniazd. wcześniejsze rodzaje archiwów (`fabula`, `wskazowki`, `piosenka`, `przeciwnicy`, `akta`, `notatki`, `tozsamosc`) nie miały miejsca na taki materiał — `rozdzielDostawe` zatrzymywał się na nieznanej sekcji i cała dostawa pozostawała niezapisana. Zgodnie z ADR 0020 nowy rodzaj materiału wymaga jawnej decyzji: reguły w `src/lcdb/dostawa.js` i niniejszego ADR.
+
+## Decyzja
+
+1. **`--- ENCYKLOPEDIA ---` to nowy rodzaj archiwum `encyklopedia`.** Rozpoznaje go `rozpoznajRodzajSekcji` — wyłącznie po znaczniku (sam nagłówek zawierający słowo „encyklopedia”, np. w tytule Notatek Dantego, pozostaje notatką). `KONCOWKI_ARCHIWOW` nadaje mu końcówkę `-encyklopedia`, a `rodzajArchiwum` rozpoznaje plik po nazwie — jak w ADR 0017/0021.
+2. **Treść trafia na kartę pojęcia, nie na nowy typ strony.** Encyklopedia opisuje świat przedstawiony, więc materiałem kroniki jest `pojecie` (ADR 0015) z `{{dostawa}}` cytującym wiersze dosłownie i `{{opracowanie}}` opatrującym znaczeniem. Konkretną kartę wybiera redakcja — tu: `content/pojecia/miasto-i-gniazda.md` (`rodzaj: prawo`).
+3. **Znacznik rodzaju to etykieta, nie treść.** `niepokryteWierszeZapisu` pomija wiersze `--- NAZWA ---`, bo nie są cytatem do umieszczenia na kartach — podobnie jak puste wiersze i nagłówki.
+4. **Bramka zapisu jak dla notatek.** `tools/sprawdz-zapis.mjs` traktuje `encyklopedia` jak `akta`/`piosenka`/`notatki`: każdy wiersz archiwum (poza znacznikiem i nagłówkami) musi znaleźć się w blokach `:::zapis` kart.
+
+## Konsekwencje
+
+- `npm run dostawa -- <plik> --zapisz` zapisuje sekcje encyklopedii bez zatrzymania; archiwa lądują w `rozgrywka/zapisy/RRRR-MM-DD-NNN-<rdzeń>-encyklopedia.md`.
+- Przyszły materiał encyklopedyczny = kolejne karty pojęć cytujące swoje archiwa; wybór karty pozostaje decyzją redakcji, nie automatu.
+- Test w `test/silnik.test.js` pilnuje rozpoznania sekcji, proponowanej nazwy, rozpoznania po nazwie pliku i pomijania znacznika w bramce pokrycia.

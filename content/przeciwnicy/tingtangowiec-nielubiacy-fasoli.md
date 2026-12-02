@@ -35,3 +35,8 @@ Cięcie w dół to grzech Żądzy zadany przebiciem, w trzech odsłonach. Cięż
 {{opracowanie
 „Nielubiący fasoli” to przydomek z zestawienia, nie opowieść: karta nie mówi, dlaczego akurat fasola. Wiadomo tylko, że lubi Małe życzenie z Obżarstwa — i że nieproszony znalazł się na ulicy, na której lombardy pozamykały drzwi.
 }}
+
+{{opracowanie
+- [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] — jeden w szeregu i dwóch jako wsparcie przy pozycji 8; trzeci z szeregu pada od Ryōshū.
+}}
+

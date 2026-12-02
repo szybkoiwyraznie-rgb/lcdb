@@ -148,6 +148,10 @@ Najpierw protestuje („Za kogo oni nas mają, za głupków?”), potem sama chw
 Na Ulicy Lombardów rozbija „rodzinę” Tingtangowców („Bo muszą jakoś wycisnąć więź, której nie ma?”), słucha monologu Outis i podsumowuje go w jednym zdaniu: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+W Zaułkach powala trzeciego tingtangowca „po tych swoich wykrętach”, brzydzi się „rodziną” gangu i konstatuje: „koniec końców i tak masz nas za śmieci”. Przy planie Saude pyta, czy przebieranie się za tingtangowców to na pewno najlepszy pomysł ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
 ## Relacje
 
 {{opracowanie

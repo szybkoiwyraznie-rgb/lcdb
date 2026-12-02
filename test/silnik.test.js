@@ -440,6 +440,25 @@ test('dostawa z „## Część:” przed powtórzonym etapem: nagłówek zostaje
   assert.equal(sekcje[0].tekst.includes('## Część'), false);
 });
 
+test('dostawa: sekcja „--- ENCYKLOPEDIA ---” to nowy rodzaj archiwum (ADR 0032)', () => {
+  const dostawa = [
+    '### Etap 2-5 · Jesteśmy z Limbu…', '', '*— Przed walką —*', '', '**Effie:** Czekajcie!', '',
+    '--- ENCYKLOPEDIA ---', '', '### Miasto i Gniazda', '',
+    '> Żyjemy w ogromnym Mieście podzielonym na 26 Dystryktów.',
+    '> W każdym z nich jest kluczowy obszar zwany Gniazdem.',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'encyklopedia']);
+  assert.equal(sekcje[1].naglowek, '--- ENCYKLOPEDIA ---');
+  const nazwa = proponowanaNazwaArchiwum(sekcje[1], { data: '2026-12-02', numer: 67, rozdzial: 'canto-ii-niekochajaca' });
+  assert.equal(nazwa, '2026-12-02-067-miasto-i-gniazda-encyklopedia.md');
+  assert.equal(rodzajPoNazwie(`rozgrywka/zapisy/${nazwa}`), 'encyklopedia');
+  // Znacznik rodzaju to etykieta, nie treść do zacytowania na kartach.
+  assert.deepEqual(niepokryteWierszeZapisu(sekcje[1].tekst, [
+    '> Żyjemy w ogromnym Mieście podzielonym na 26 Dystryktów.\n> W każdym z nich jest kluczowy obszar zwany Gniazdem.',
+  ]), []);
+});
+
 test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami i etap domyślny (LC_1_11b, ADR 0020)', async () => {
   const reg = await import('../src/lcdb/registry.js');
   const dostawa = [

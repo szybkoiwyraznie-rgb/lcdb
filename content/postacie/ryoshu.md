@@ -95,6 +95,10 @@ Rzuca skrót „W.M.”, a gdy Heathcliff pyta, co to znaczy, tłumaczy: „Wysi
 Gdy broń tingtangowców wychodzi z pazuchy, proponuje rozwiązanie bez ucieczki: „Ha. Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.” — i przytakuje Effie, że można wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+Jednym ciosem powala pierwszego tingtangowca w Zaułkach Dystryktu 10 — drugi pada od Yi Sanga, trzeci od Ishmael ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

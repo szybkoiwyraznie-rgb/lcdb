@@ -108,6 +108,10 @@ W lombardzie przyjmuje plan LCC za dobry („Widać, że ktoś tu już pisał po
 Na Ulicy Lombardów prowadzi monolog, który daje etapowi tytuł: „traktowaliście nas jak bezużyteczne wszy”, „choć zgadzam się, że cała reszta to odpady zamarynowane w ściekach”, „wystarczylibyśmy we dwoje”, a na koniec: „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady”. Pyta Kierownika o gotowość: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
+{{opracowanie
+W Zaułkach Dystryktu 10 podsumowuje tingtangowca „Odpadkiem, któremu daleko do podstępów… blisko do niedorzeczności”, kończąc wymianę „głowę o ścianę”, a Saude ustawia ją w grupie do przebrania za tingtangowca ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
 ## Relacje
 
 {{opracowanie

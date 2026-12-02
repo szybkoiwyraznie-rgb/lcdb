@@ -35,3 +35,8 @@ Ma trzy ciosy. Zamach to grzech Żądzy, bije jednego przeciwnika i wychodzi w t
 {{opracowanie
 „Chciał być groźny” to życzeniowe imię własne: przydomek mówi o ambicji, nie o skutku. W tym samym starciu Ishmael rozbija całą groźbę „rodziny” jednym zdaniem, a Outis każe Grzesznikom traktować zbirów jak wszy — groźny chciał, a wyszło, jak wyszło.
 }}
+
+{{opracowanie
+- [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] — jeden w szeregu i dwóch jako wsparcie przy pozycji 8; trzeci z szeregu pada od Ryōshū.
+}}
+

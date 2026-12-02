@@ -33,3 +33,7 @@ Saude wchodzi do lombardu na Ulicy Lombardów w środku kłótni o zegarową gł
 {{opracowanie
 W drugim lombardzie podaje plan „na łyżeczce” („Proszę sprawdzić dokumenty w tej kopercie i zrobić do-o-okładnie tak, jak tam napisano”), tłumaczy zaułkowe prawo obcych i ucina temat Jurodiwych. Po lance Don Quixote stoi w milczeniu, a na koniec każe wychodzić: „każdy lombard, który zwęszy to zamieszanie, zaraz zamknie drzwi” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
 }}
+
+{{opracowanie
+W Zaułkach Dystryktu 10 odkrywa złomowisko przy wieży z aut i proponuje plan B: przebierać się za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi trochę Mocy Życzeń ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[moc-zyczen|Moc Życzeń]]; [[heathcliff|Heathcliff]]).
+}}

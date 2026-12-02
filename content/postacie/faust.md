@@ -141,6 +141,10 @@ Na Ulicy Lombardów objaśnia plan przedostania się do kasyna trzema wejściami
 Wykłada Moc Życzeń: „kupowanie i sprzedawanie ‘szczęścia’. Jak waluty”, technologię chronioną kulturą Zaułków, z której wyrosła Osobliwość J Corp. Rozpoznaje Black Card („plotki… były prawdziwe”) i broni planu LCC przed uprzedzeniem: „Nazwa nie musi świadczyć o charakterze organizacji.” ([[moc-zyczen|Moc Życzeń]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+W Zaułkach pyta, czy w walce da się wygrać, gdy przeciwnik jest „jak wodospad”, i rozumie, że wystarczy ustąpić z drogi. Przy planie Saude od razu widzi logistykę przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
 ## Relacje
 
 {{opracowanie

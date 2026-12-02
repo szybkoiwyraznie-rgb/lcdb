@@ -1,3 +1,9 @@
+## 2026-12-02 — Jesteśmy z Limbu…, Miasto i Gniazda
+
+Nowa scena [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] (Etap 2-5): w Zaułkach Dystryktu 10 Grzesznicy zamykają niekończącą się falę tingtangowców — Effie ucina Quixote'owi „rycerze z Limbus”, a po walce Saude proponuje przebrania za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi Moc Życzeń.
+
+Nowa karta przeciwnika [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]] — czwarty z zemsty Tingtangowców, tym razem na balkonach Zaułków — i nowe pojęcie [[miasto-i-gniazda|Miasto i Gniazda]]: Mieście podzielonym na 26 Dystryktów, gdzie Gniazdo chroni swoich mieszkańców, ale ochrona nie sięga poza nie — do mieszkańców Zaułków. Zamknięty etap: epizod [[jestesmy-z-limbu|Jesteśmy z Limbu…]] ma status opowiedziany. Nowe wpisy w [[skarb-u-kresu-piekla|Skarb u kresu piekła]].
+
 ## 2026-12-02 — Wszy, Tożsamość Gregora
 
 Na Ulicy Lombardów wraca zemsta Tingtangowców: „Nasz kochany najmłodszy braciszek ma przez was guza na czole!”. Plan Saude się posypał, lombardy pozamykały drzwi, a [[outis|Outis]] urządza monolog, który daje etapowi tytuł — „traktowaliście nas jak bezużyteczne wszy” — i o odpadach, które „nie ulegną utylizacji” — [[ishmael|Ishmael]] kwituje: „koniec końców i tak masz nas za śmieci”. Etap kończy się bez rozstrzygnięcia: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[wszy|Wszy]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).

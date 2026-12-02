@@ -33,6 +33,7 @@ export const KONCOWKI_ARCHIWOW = {
   notatki: '-notatki',
   przeciwnicy: '-przeciwnicy',
   tozsamosc: '-tozsamosc',
+  encyklopedia: '-encyklopedia',
 };
 
 /**
@@ -51,6 +52,9 @@ export function rozpoznajRodzajSekcji(tekst) {
   // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
   if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
+    // Sekcja encyklopedii gry (`--- ENCYKLOPEDIA ---`): lore świata przedstawionego (ADR 0032).
+    // Tylko znacznik — nagłówek z „encyklopedia” w tytule (np. Notatki Dantego) pozostaje notatką.
+    if (ZNACZNIK_RE.test(naglowek) && /encykloped/i.test(naglowek)) return 'encyklopedia';
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';
@@ -208,6 +212,10 @@ export function proponowanaNazwaArchiwum(sekcja, { data, numer, rozdzial }) {
   } else if (sekcja.rodzaj === 'akta') {
     const tytul = sekcja.naglowek.replace(/^#\s+/, '').split(/\s+—\s+/).at(-1).replace(/\bakta\b/i, '');
     rdzen = slugify(tytul) || rozdzial;
+  } else if (sekcja.rodzaj === 'encyklopedia') {
+    // `### Miasto i Gniazda` → `miasto-i-gniazda` (ADR 0032).
+    const haslowek = sekcja.tekst.split('\n').find((w) => /^###\s+\S/.test(w));
+    rdzen = (haslowek ? slugify(haslowek.replace(/^###\s+/, '')) : '') || rozdzial;
   } else {
     rdzen = [rozdzial, czescEtapow(sekcja.etapy)].filter(Boolean).join('-');
   }

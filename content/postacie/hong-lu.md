@@ -79,6 +79,10 @@ Tuż przed wyjściem z domu wylosował „wielką pomyślność”, wspomina mł
 Rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”) i wspomina psa z ozdobą przy obroży: „Aż miło znowu ją zobaczyć!”. Jego szczęście do zakupów z gablot jest częścią planu przebrań LCC ([[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
+{{opracowanie
+Rusza z Heathcliffem „przy tej wieży z aut” na złomowisko, a przy planie Saude wskakuje w przebranie tingtangowca bez mrugnięcia okiem ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[heathcliff|Heathcliff]]).
+}}
+
 ## Relacje
 
 {{opracowanie

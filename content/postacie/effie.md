@@ -37,3 +37,7 @@ Płaci za przebrania kartą bez budżetu, szydzi z wykładu Faust („ciężko c
 {{opracowanie
 Na Ulicy Lombardów trafia w sam środek zemsty Tingtangowców („Mój Boże… Tego nie było w planie…”), zbija się z tropu pewnością siebie Outis („c-co takiego… proszę pani?”) i kończy całość jednym słowem: „…Matoły.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[lcc|LCC]]).
 }}
+
+{{opracowanie
+W Zaułkach zatyka Don Quixote'owi „rycerze z Limbus” jeszcze przed pierwszym ciosem („chcesz jeszcze wywiesić billboard?”) i zapowiada, że o wydatkach na „fajerwerki” opowie później. Po walce słucha planu Saude co do przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}

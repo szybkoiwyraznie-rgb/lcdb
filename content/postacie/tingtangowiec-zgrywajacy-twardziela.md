@@ -33,3 +33,7 @@ Wchodzi do lombardu w chwili, gdy Don Quixote właśnie powaliła kompana, rozpo
 {{opracowanie
 Na Ulicy Lombardów wraca z kompanem po zemstę za najmłodszego brata: „Gnoje!! Stać mi tam, ale już!”, „Myślicie, płotki, że ruszycie naszą rodzinę i ujdzie wam to na sucho?” i „Nasz kochany najmłodszy braciszek ma przez was guza na czole!”. W tym samym etapie jego ludzie stają w szeregu jako Tingtangowiec, który chciał być groźny i Tingtangowiec nielubiący fasoli ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
+
+{{opracowanie
+Wraca w niekończącej się fali na balkony Zaułków Dystryktu 10 i walczy z Outis, która kończy wymianę zdaniem o „głowę o ścianę” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[outis|Outis]]).
+}}

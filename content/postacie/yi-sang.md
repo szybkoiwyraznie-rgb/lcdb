@@ -108,6 +108,10 @@ Na Ulicy Lombardów kiwa planem Faust jednym zdaniem: „Rozejść się - stosow
 W lombardzie odrzuca uprzedzenie wobec nazwy gangu: „Zakładać z rozmysłem barwione okulary uprzedzeń - to dalekie od ideału.”, a przy środku nasennym Saude odnotowuje: „Środek nasenny…” — słowo, które pada w planie zatrucia szefa kuchni ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+W Zaułkach pada od tingtangowca, ale przy powtórce sam kładzie drugiego jednym ciosem; przy planie Saude przytakuje, że „przebranie to najlepszy sposób na to, żeby się zlać w tłumie” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

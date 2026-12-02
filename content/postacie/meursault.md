@@ -56,6 +56,10 @@ W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli 
 W lombardzie, gdy właściciel opowiada o grupie „Jurodiwi”, dopowiada za niego jedno słowo, którego staruszku nie umiał znaleźć: „Redystrybucja bogactwa”. Jego jedna kwestia w Canto II jest definicją cudzej idei — i to ona trafia do kroniki obok planu LCC ([[jurodiwi|Jurodiwi]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
+{{opracowanie
+W Zaułkach pyta, czy wytrącanie przeciwnika z równowagi ma jakiś sens, i zamyka kwestią, czy „to było już wszystko”. Przy planie Saude godzi się na przebranie, jeśli tylko nie trzeba będzie kłamać ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
 ## Relacje
 
 {{opracowanie

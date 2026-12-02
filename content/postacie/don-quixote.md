@@ -100,6 +100,10 @@ Jedyna staje w obronie przewodnika: „Toć był to dzień historyczny! Zostać 
 Dostaje kopertę „sprzątaczka” i protestuje, potem słyszy o „bohaterach” Saude i wystrzeliwuje lancą na tingtangowca: „Grabić bezczelnie cudze kosztowności!”. Cytuje Vergiliusa („karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”) i twierdzi, że „Przetom miarkowała siłę!” — sprawiedliwość ważniejsza od rozkazu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[vergilius|Vergilius]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+W Zaułkach obiecuje „zająć się tym osobiście”, ale Effie zatyka mu „rycerze z Limbus”, a Ishmael odradza wywieszanie billboardu. Przy planie Saude rozgląda się za przebraniem, a Ishmael pyta, czy w ogóle umie leżeć na ziemi ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[effie|Effie]]; [[ishmael|Ishmael]]).
+}}
+
 ## Relacje
 
 {{opracowanie
