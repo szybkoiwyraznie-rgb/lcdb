@@ -34,7 +34,7 @@
 
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada +1 Licznika [Wstrząs]
 
-#### Umiejętność 2 (×2): Ślizg
+#### Umiejętność 2 (×2): Wślizg
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -49,7 +49,7 @@
 *Od ulepszenia 4:* [Wygrane Starcie] Nakłada 3 Spadek Mocy Obrony  
 Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
-#### Umiejętność 3 (×1): Garda
+#### Umiejętność 3 (×1): Uderzenie tarczą
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -58,20 +58,20 @@ Moneta 1: [Przy Trafieniu] Nakłada 3 [Wstrząs]
 
 Moneta 1: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]. Nakłada 1 Wrażliwości na Uderzenie
 
-#### Obrona: Blok
+#### Obrona: Garda
 
 | Ulepszenie | Grzech  | Typ          | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------- | ------------ | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Neutral | obrona: blok |          7 |         +3 |      1 |           +0 |    1 |
 |          4 | Gniew   | obrona: blok |          7 |         +3 |      1 |           +0 |    1 |
 
-#### Pasywka bojowa: Ostatnie Zrywy
+#### Pasywka bojowa: Ostatni zryw
 
 *od ulepszenia 1; posiadane 3× Gniew*
 
 Przy HP poniżej 25% zyskuje Moc Starcia +1 w starciu
 
-#### Pasywka wsparcia: Postanowienie Przetrwania
+#### Pasywka wsparcia: Wola przetrwania
 
 *od ulepszenia 3; posiadane 6× Gniew*
 

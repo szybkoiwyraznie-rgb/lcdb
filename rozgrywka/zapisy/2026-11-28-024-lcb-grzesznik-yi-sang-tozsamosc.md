@@ -36,7 +36,7 @@
 
 *Od ulepszenia 4:* Moneta 1: [Przy Trafieniu] Nakłada 2 Zatonięcia
 
-#### Umiejętność 2 (×2): Pchnięcie z Odepchnięciem
+#### Umiejętność 2 (×2): Pchnięcie na koniec wersu
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -69,13 +69,13 @@ Moneta 3: [Przy Trafieniu] Jeżeli cel ma mniej niż 0 Poczytalności, nakłada 
 |          1 | Neutral   | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
 |          4 | Posępność | obrona: blok |          7 |         +3 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Przekaz Informacji
+#### Pasywka bojowa: Przekaz informacji
 
 *od ulepszenia 1; rezonans 4× Posępność*
 
 Na panelu sterowania nakłada 1 Wzrostu Obrażeń na 2 sojuszników ustawionych za tą jednostką
 
-#### Pasywka wsparcia: Neutralizacja Informacji
+#### Pasywka wsparcia: Neutralizacja informacji
 
 *od ulepszenia 3; posiadane 4× Posępność*
 

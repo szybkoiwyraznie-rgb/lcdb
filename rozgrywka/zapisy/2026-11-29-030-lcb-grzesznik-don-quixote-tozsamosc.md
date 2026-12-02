@@ -22,7 +22,7 @@
 | Słowa kluczowe            | Krwawienie                                                  |
 | Data aktualizacji         | 20230227                                                    |
 
-#### Umiejętność 1 (×3): Pchnięcie
+#### Umiejętność 1 (×3): Pchnięcie kopią
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -34,7 +34,7 @@
 
 *Od ulepszenia 2:* [Wygrane Starcie] Zyskuje w następnej turze 2 Pośpiechu
 
-#### Umiejętność 2 (×2): Pchnięcie z Rozbiegu
+#### Umiejętność 2 (×2): Szarża w galopie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -49,7 +49,7 @@
 *Od ulepszenia 4:* [Wygrane Starcie] Zyskuje w następnej turze 2 Wzrosty Mocy Ataku  
 Moneta 1: [Trafienie Awersem] Nakłada 2 Krwawienia
 
-#### Umiejętność 3 (×1): Dla Sprawiedliwości!
+#### Umiejętność 3 (×1): Za sprawiedliwość!
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -69,13 +69,13 @@ Moneta 3: [Przy Trafieniu] Nakłada +2 Licznika Krwawienia
 |          1 | Neutral | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Żądza   | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Sprawiedliwy Odwet
+#### Pasywka bojowa: Sprawiedliwa kara
 
 *od ulepszenia 1; rezonans 3× Żądza*
 
 Po wygranym Starciu zadaje +10% obrażeń tą Umiejętnością
 
-#### Pasywka wsparcia: Wsparcie
+#### Pasywka wsparcia: Doping
 
 *od ulepszenia 3; posiadane 5× Żądza*
 

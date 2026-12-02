@@ -22,7 +22,7 @@
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Uderzenie Kijem
+#### Umiejętność 1 (×3): Cios kijem
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -34,7 +34,7 @@
 
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 3 Wstrząsu
 
-#### Umiejętność 2 (×2): Roztrzaskanie
+#### Umiejętność 2 (×2): Przyłożenie z góry
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -48,7 +48,7 @@
 *Od ulepszenia 4:* [Przy Użyciu] Zyskuje w następnej turze 1 Wzrostu Mocy Ataku i 1 Wzrostu Obrażeń  
 Moneta 1: [Trafienie Awersem] Nakłada 2 Wstrząsu
 
-#### Umiejętność 3 (×1): Zryw
+#### Umiejętność 3 (×1): Wyładowanie złości
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -64,13 +64,13 @@ Moneta 2: [Przy Trafieniu] Wywołuje [Wybuch Wstrząsu]
 | ---------: | -------- | -------------- | ---------: | ---------: | -----: | -----------: | ---: |
 |          1 | Zazdrość | obrona: kontra |          7 |         +4 |      1 |           +0 |    1 |
 
-#### Pasywka bojowa: Resentyment
+#### Pasywka bojowa: Ressentiment
 
 *od ulepszenia 1; rezonans 4× Zazdrość*
 
 Jeżeli cel ma wyższe Maks. HP niż ta jednostka, zadaje +10% obrażeń
 
-#### Pasywka wsparcia: Pędzone Złością
+#### Pasywka wsparcia: Z czystej złości
 
 *od ulepszenia 3; posiadane 5× Zazdrość*
 

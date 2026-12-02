@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: heathcliff
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-30-048-grzesznik-lcb-heathcliff-tozsamosc.md
-streszczenie: Heathcliff jako Grzesznik Limbus Company. Bije kijem, a ciosy nazywają się Uderzenie Kijem, Roztrzaskanie i Zryw. Słowa kogoś, kto nikogo nie słucha, z Kierownikiem gada tylko „na pięści”, a po przegranej pyta, czy to na pewno koniec.
+streszczenie: Heathcliff jako Grzesznik Limbus Company. Bije kijem, a ciosy nazywają się Cios kijem, Przyłożenie z góry i Wyładowanie złości. Słowa kogoś, kto nikogo nie słucha, z Kierownikiem gada tylko „na pięści”, a po przegranej pyta, czy to na pewno koniec.
 pojecia: [tozsamosci]
 konteksty: [wichrowe-wzgorza]
 utworzono: 2026-11-30
@@ -20,7 +20,7 @@ utworzono: 2026-11-30
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[heathcliff|Heathcliffa]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]] i [[hong-lu|Hong Lu]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]). Jak u Meursaulta i Hong Lu, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Heathcliffa uderzają tępo: Uderzenie Kijem, Roztrzaskanie i Zryw. Zasłona to Kontra, czyli odpowiedź ciosem na cios, a nie unik. Zdolność, która działa sama, nazywa się Resentyment. Heathcliff uderza z nią mocniej w tych, którzy są od niego wytrzymalsi. Tą, którą wspiera innych, jest Pędzone Złością. Dodaje siły ciosom najsłabszego z towarzyszy. Słowo, które go opisuje, to „Wstrząs”.
+Pierwsza [[tozsamosci|Tożsamość]] [[heathcliff|Heathcliffa]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]] i [[hong-lu|Hong Lu]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]). Jak u Meursaulta i Hong Lu, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Heathcliffa uderzają tępo: Cios kijem, Przyłożenie z góry i Wyładowanie złości. Zasłona to Kontra, czyli odpowiedź ciosem na cios, a nie unik. Zdolność, która działa sama, nazywa się Ressentiment. Heathcliff uderza z nią mocniej w tych, którzy są od niego wytrzymalsi. Tą, którą wspiera innych, jest Z czystej złości. Dodaje siły ciosom najsłabszego z towarzyszy. Słowo, które go opisuje, to „Wstrząs”.
 }}
 
 {{opracowanie
@@ -28,7 +28,7 @@ W opowieści Heathcliff bije stalową pałką. Tak zabił Sinclaira ([[zasada-pi
 }}
 
 {{model
-Resentyment to uraza, a Pędzone Złością mówi samo za siebie. Heathcliff Emily Brontë jest bohaterem rządzonym gniewem i urazą ([[wichrowe-wzgorza|Wichrowe Wzgórza]]). Grzesznik z autobusu ma „uczulenie” na tych, którzy się wywyższają, i uderza mocniej w silniejszych od siebie. Obu łączy złość na tych, którzy stoją wyżej.
+Ressentiment to uraza, a Z czystej złości mówi samo za siebie. Heathcliff Emily Brontë jest bohaterem rządzonym gniewem i urazą ([[wichrowe-wzgorza|Wichrowe Wzgórza]]). Grzesznik z autobusu ma „uczulenie” na tych, którzy się wywyższają, i uderza mocniej w silniejszych od siebie. Obu łączy złość na tych, którzy stoją wyżej.
 }}
 
 ## Słowa

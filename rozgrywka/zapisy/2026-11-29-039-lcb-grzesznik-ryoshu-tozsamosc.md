@@ -22,7 +22,7 @@
 | Słowa kluczowe            | Oddech                                                      |
 | Data aktualizacji         | 20230227                                                    |
 
-#### Umiejętność 1 (×3): Malowanie
+#### Umiejętność 1 (×3): Zamaluj
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -34,7 +34,7 @@
 
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Zyskuje w następnej turze 2 [Oddech]
 
-#### Umiejętność 2 (×2): Pryskanie
+#### Umiejętność 2 (×2): Chlapnij
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -48,7 +48,7 @@ Moneta 2: Jeżeli cel otrzymał już w tej turze obrażenia, zadaje +10% obraże
 *Od ulepszenia 2:* Moneta 1: Jeżeli cel otrzymał już w tej turze obrażenia, zadaje +30% obrażeń  
 Moneta 2: Jeżeli cel otrzymał już w tej turze obrażenia, zadaje +30% obrażeń
 
-#### Umiejętność 3 (×1): Pociągnięcie Pędzla
+#### Umiejętność 3 (×1): Pociągnięcie pędzla
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -67,13 +67,13 @@ Moneta 2: [Przy Trafieniu] Zyskuje w następnej turze 2 [Oddech]
 |          1 | Neutral | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Obżar.  | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Sztuka bez Refleksji
+#### Pasywka bojowa: Bezkrytyczna sztuka
 
 *od ulepszenia 1; rezonans 3× Obżar.*
 
 Zadaje i otrzymuje +25% obrażeń.
 
-#### Pasywka wsparcia: Najście
+#### Pasywka wsparcia: Poganianie
 
 *od ulepszenia 3; rezonans 3× Obżar.*
 

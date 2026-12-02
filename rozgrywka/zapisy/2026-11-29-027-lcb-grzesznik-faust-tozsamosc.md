@@ -24,7 +24,7 @@
 | Słowa kluczowe            | —                                                           |
 | Data aktualizacji         | 20230227                                                    |
 
-#### Umiejętność 1 (×3): Cięcie w Dół
+#### Umiejętność 1 (×3): Cięcie w dół
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -36,7 +36,7 @@
 
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 1 Paraliżu
 
-#### Umiejętność 2 (×2): Cięcie w Górę
+#### Umiejętność 2 (×2): Cięcie w górę
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -48,7 +48,7 @@
 
 *Od ulepszenia 2:* Moneta 2: [Przy Trafieniu] Nakłada w następnej turze 3 Spadku Poziomu Ataku
 
-#### Umiejętność 3 (×1): Wiercące Pchnięcie
+#### Umiejętność 3 (×1): Wiercące pchnięcie
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |
