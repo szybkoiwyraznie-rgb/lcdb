@@ -121,6 +121,7 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
   // Kawałki między granicami; sąsiednie kawałki tego samego rodzaju rozdzielone tylko miękką
   // granicą łączymy z powrotem (zwykła linia z kresek w środku bloku go nie dzieli).
   const kawalki = [];
+  let zawieszony = null;
   poczatki.forEach(({ start, miekka }, k) => {
     const koniec = k + 1 < poczatki.length ? poczatki[k + 1].start : wiersze.length;
     const tekst = przytnij(wiersze.slice(start, koniec)).tekst;
@@ -128,10 +129,19 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     // Sam znacznik bez treści (LC_1_11d: „--- IDs ---” tuż nad „# Limbus Company — Ishmael: Identity”)
     // to tylko etykieta następnego bloku, a nie osobny materiał. Pomijamy go, gdy po nim coś jeszcze stoi.
     if (ZNACZNIK_RE.test(tekst.trim()) && k + 1 < poczatki.length) return;
+    // `## Część: Canto II (1-2)` (LC_2_2) — nagłówek części bloku przeciwników, nie osobny materiał:
+    // zostaje na czele kolejnej sekcji (jak w archiwach zaczynających się od `--- DEPLOYMENT ---`),
+    // zamiast wisieć jako „nieznany” między powtórzonymi nagłówkami etapu.
+    if (/^##\s+Część:/u.test(tekst.trim()) && k + 1 < poczatki.length) {
+      zawieszony = start;
+      return;
+    }
+    const startZawieszony = zawieszony ?? start;
+    zawieszony = null;
     const rodzaj = rozpoznajRodzajSekcji(tekst);
     const poprzedni = kawalki.at(-1);
     if (miekka && poprzedni && poprzedni.rodzaj === rodzaj) poprzedni.koniec = koniec;
-    else kawalki.push({ start, koniec, rodzaj });
+    else kawalki.push({ start: startZawieszony, koniec, rodzaj });
   });
   const sekcje = [];
   for (const { start, koniec } of kawalki) {

@@ -96,6 +96,10 @@ W finale Canto I Outis komentuje grupę Hermann: „Istny zjazd po latach.”. N
 Rozpoznaje cel z okna: „Chyba nie chodzi o te błyszczące budynki w samym środku tamtej ulicy?” — i Vergilius potwierdza: „Owszem. O jeden z nich.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Przytakuje rozdzieleniu Grzeszników na trzy grupy: „Im większa grupa, tym bardziej rzuca się w oczy”, a operacji, której celem od początku była porażka, odmawia samej nazwy: „Trudno to w ogóle nazwać operacją” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+}}
+
 ## Relacje
 
 {{opracowanie

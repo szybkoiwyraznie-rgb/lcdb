@@ -1,0 +1,22 @@
+---
+typ: frakcja
+slug: lcc
+tytul: LCC
+skrot: LCC
+rodzaj: wydzial
+postacie: [saude, effie]
+epizody: [lombard]
+watki: [skarb-u-kresu-piekla]
+tagi: [lcc, limbus-company, canto-ii]
+utworzono: 2026-12-02
+---
+
+## Opis
+
+{{opracowanie
+Dział Sprzątania Limbus Company — jednostka specjalna, którą Faust dokłada do Grzeszników przy wspólnej operacji: „Z jednostką specjalną Limbus Company, złożoną z ludzi bardziej fachowych i doświadczonych od nas… Obecnie nazywa się ich chyba LCC, Działem Sprzątania. Przynajmniej w operacjach infiltracyjnych przewyższają nas bez wątpienia.” ([[limbus-company|Limbus Company]]; [[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
+{{opracowanie
+Faust przedstawia ich Grzesznikom jako „partnerów we wspólnej operacji”, a Saude dopina nazwę: „Proszę dodać jeszcze ‘zespół Before’”. Z LCC przychodzą Saude i Effie — na kwadrans po umówionej czwartej, bez Vergiliusa, którego Saude zna na tyle, że przyszła na spotkanie właśnie dla niego. Pierwsze wrażenie robią obelgą: „Te dzieciaki, co spaprały odbijanie Złotej Gałęzi” ([[saude|Saude]]; [[effie|Effie]]; [[vergilius|Vergilius]]).
+}}

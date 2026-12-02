@@ -98,6 +98,12 @@ Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym 
 Przy Złotej Gałęzi Yi Sang zwraca się do Guba: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Yi Sang nie staje do walki — tylko pyta. Gubo stoi po stronie Hermann ([[prezent-dla-syna|Prezent dla syna]]; [[gubo|Gubo]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Na Ulicy Lombardów kiwa planem Faust jednym zdaniem: „Rozejść się - stosowniejsze to, niźli chodzić gromadą.”. W lombardzie, gdy Heathcliff wskazuje go jako „mózgowca” w obronie przed Saude i Effie, Yi Sang przyjmuje to obojętnie: „Albowiem to przechwałki bez znaczenia”, a na pytanie, czemu znowu zrobił się taki dziwny, odpowiada: „Zawsze taki byłem. To cały Yi Sang.” ([[punkt-zbiorki|Punkt zbiórki]]; [[heathcliff|Heathcliff]]).
+}}
+
 ## Relacje
 
 {{opracowanie

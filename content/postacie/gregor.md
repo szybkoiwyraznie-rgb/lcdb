@@ -176,6 +176,10 @@ W autobusie wiesza przy przedniej szybie Mefistophelesa maskę przeciwgazową: �
 Po filii jest „z nas wszystkich najcichszy” i wpatruje się w okno. Przy żartach z Vergiliusa odzyskuje humor: „Fakt, strasznie się wtedy nadymał. Ledwie mnie przyjęli, a już prawie zapytałem, czy mogę złożyć wypowiedzenie.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
+{{opracowanie
+Komentuje podział na trzy czwórki zdaniem o kierownictwie firmy: „Widać na górze w końcu zrozumieli, że liczba to nie wszystko”, a na wyznanie Faust o pierwszym zadaniu odpowiada zdziwieniem: „…Tak to było?” ([[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

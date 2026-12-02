@@ -2,11 +2,11 @@
 typ: przeciwnik
 slug: bystry-zbir
 tytul: Bystry zbir
-streszczenie: Bystry zbir z Zaułków, który kłuje Niezgrabnym Dźgnięciem. Pyta towarzyszy o to, gdzie jest dwadzieścia. Walczy w Canto I od Pory tańca po Szkodniki.
-dzielnice: [zaulki, dystrykt-4]
+streszczenie: Bystry zbir z Zaułków, który kłuje Niezgrabnym Dźgnięciem. Pyta towarzyszy o to, gdzie jest dwadzieścia. Walczy w Canto I od Pory tańca po Szkodniki i wraca w Canto II na Ulicę Lombardów.
+dzielnice: [zaulki, dystrykt-4, dystrykt-10]
 frakcje: [szczury]
 postacie: [ishmael]
-tagi: [zaulki, canto-i]
+tagi: [zaulki, canto-i, canto-ii]
 utworzono: 2026-12-01
 ---
 
@@ -46,6 +46,12 @@ Ma jeden cios: Niezgrabne dźgnięcie, czyli przebicie zadane bez wprawy — st�
 - [[etap-szkodniki|Szkodniki]] — z Zbir-rachmistrzem, Wygłodniałym zbirem i Hersztem zbirów.
 
 W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+}}
+
+### Canto II
+
+{{opracowanie
+- [[punkt-zbiorki|Punkt zbiórki]] — dwaj w jednym spotkaniu na Ulicy Lombardów, obaj jako wsparcie przy pozycji 6.
 }}
 
 ## Nazwa

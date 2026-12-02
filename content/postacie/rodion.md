@@ -111,6 +111,10 @@ Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może d
 Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo J Corp. „znasz je aż za dobrze. Będziesz tam jak u siebie”. Na wymienienie celu — „Gniazdo rozpusty… J Corp.” — Rodion milknie: „Świetnie, teraz nawet Rodion zamilkła.”, tracąc humor po raz pierwszy w rozmowie. Potem odzyskuje go naśladując powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Pyta właściciela o cenę zegarowej głowy Dantego („A ile byś za niego dał, dziadku?”), a gdy lombard robi się za głośny, prosi Kierownika o interwencję: „Aj, ale hałas! Dante~ Ucisz ich jakoś~” ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

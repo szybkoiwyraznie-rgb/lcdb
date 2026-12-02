@@ -127,6 +127,10 @@ Przy izolatce Dante potwierdza Faust: „Chyba tak… A, czyli to tu?”. Gdy An
 Pyta Vergiliusa: „On zawsze jest taki pamiętliwy?”, a potem przyznaje: „Chyba większość z nas pomyślała to samo” — o tym, by złożyć wypowiedzenie ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Właściciel lombardu zatrzymuje wzrok na jego głowie („Ten tu zegarowy łeb to by coś był wart”), Dante ucina pytanie Rodion o cenę („Rodia… Po co pytasz o cenę…”) i gotuje się, gdy Effie nazywa go człowiekiem-zegarem bez budzika ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]; [[effie|Effie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

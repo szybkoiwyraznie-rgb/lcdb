@@ -71,6 +71,10 @@ Przy Złotej Gałęzi Hong Lu mówi do Jia Huana: „…Dawno się nie widzieli�
 Na hasło „Wysiadać” protestuje: „Przecież do celu jeszcze kawał drogi… Ach~ Zamówi nam pan taksówkę?” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Tuż przed wyjściem z domu wylosował „wielką pomyślność”, wspomina młodszego brata, który „ciągle oszukiwał i robił na złość”, i chusteczkę ze smokiem, którą właściciel wycenia na „siedem milionów… ahn?”. Jako jedyny cieszy się na spotkanie z działem spoza Grzeszników: „Och! Miło mi państwa poznać!” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+}}
+
 ## Relacje
 
 {{opracowanie

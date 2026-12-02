@@ -112,6 +112,10 @@ Gdy Ishmael przewiązuje Yuri węzeł, Heathcliff pyta: „Co jest? Od kiedy z w
 Liczy na „porządnie się obłowić” i prosi, by go obudzić na dojeździe. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, a na odpowiedź o guziku kwituje: „…Kompletny świr, słowo daję…”. Ostatecznie „tylko odwrócił się i ciężko westchnął” — „Jakby zrozumiał, że zabijaniem nic tu nie wskóra” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Kłóci się z właścicielem o wycenę chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i o „złom na palcu”, obrzuca Saude i Effie obelgami, wytyka Yi Sanga jako „mózgowca” i wybucha na nieobecnego przewodnika: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -426,6 +426,20 @@ test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sek
   assert.equal(nazwa, '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md');
 });
 
+test('dostawa z „## Część:” przed powtórzonym etapem: nagłówek zostaje przy bloku przeciwników (LC_2_2)', () => {
+  const dostawa = [
+    '### Etap 2-2 · Lombard', '', '**Faust:** Idziemy do lombardu.', '', '---', '',
+    '## Część: Canto II (`1-2`)', '', '### Etap 2-2 · Lombard', '',
+    '- **Fala 1:** Zbir-rachmistrz ×1 (poz. 6)', '', '#### Zbir-rachmistrz', '',
+    '##### Umiejętność: Nieporadne cięcie', '',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy']);
+  assert.ok(sekcje[1].tekst.startsWith('## Część: Canto II (`1-2`)'));
+  assert.deepEqual(sekcje[1].etapy, ['2-2']);
+  assert.equal(sekcje[0].tekst.includes('## Część'), false);
+});
+
 test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami i etap domyślny (LC_1_11b, ADR 0020)', async () => {
   const reg = await import('../src/lcdb/registry.js');
   const dostawa = [

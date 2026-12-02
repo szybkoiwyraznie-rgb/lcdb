@@ -5,9 +5,9 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki]
 rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [etap-filia-d-02, kasyno]
+epizody: [etap-filia-d-02, kasyno, lombard]
 frakcje: [g-corp, limbus-company]
 pojecia: [zlote-galezie, anomalie]
 tagi: [galaz, hermann, zdrada, g-corp]
@@ -52,6 +52,10 @@ Faust ze spokojem przekazała moje słowa Vergiliusowi.
 
 {{opracowanie
 Na pokładzie Mephistophelesa Dante pyta [[vergilius|Vergiliusa]] wprost, czy wiedział o drugiej grupie. Vergilius nie zaprzecza — odpowiada własnym pytaniem o dwanaście osób i o najem Fikserów, których Dante zatrudnił w biurze [[yuri|Yuri]] na jego zlecenie. Wyprawa Vergiliusa i wyprawa Hermann szły więc po tę samą Gałęź, a ktoś dobrał skład tak, by obie spotkały się na końcu ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Na Ulicy Lombardów Faust dokłada do tego wyznanie: „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”. Jeśli pierwszy etap był testem z góry zaplanowanym, to druga grupa i „inne grupy” przy gałęziach mieszczą się w tym samym schemacie kogoś, kto puszcza Grzeszników przed siebie. Vergiliusa na spotkaniu z LCC nie ma — Effie tłumaczy to wstydem, Heathcliff celowością ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
 {{model pewnosc=55 pytanie="Czy Hermann wie o zegarze Dantego?"

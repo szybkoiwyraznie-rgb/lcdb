@@ -2,18 +2,18 @@
 typ: przeciwnik
 slug: herszt-zbirow
 tytul: Herszt zbirów
-streszczenie: Herszt zbirów z Zaułków. Wydaje rozkazy, bije Ciężkim Uderzeniem i zasłania Blokiem. Walczy w Canto I od Yuri po Szkodniki.
-dzielnice: [zaulki, dystrykt-4]
+streszczenie: Herszt zbirów z Zaułków. Wydaje rozkazy, bije Ciężkim Uderzeniem i zasłania Blokiem. Walczy w Canto I od Yuri po Szkodniki i wraca w Canto II na Ulicę Lombardów.
+dzielnice: [zaulki, dystrykt-4, dystrykt-10]
 frakcje: [szczury]
 postacie: [don-quixote]
-tagi: [zaulki, canto-i]
+tagi: [zaulki, canto-i, canto-ii]
 utworzono: 2026-12-01
 ---
 
 ## Opis
 
 {{opracowanie
-Herszt zbirów to przywódca bandy z Zaułków. W etapie [[etap-yuri|Yuri]] wchodzi po wzmocnieniu, w etapie [[etap-mapa|Mapa]] prowadzi drugą część potyczki, a w etapie [[etap-trojka|Trójka]] to jego banda przyszła się mścić — herszt grozi wtedy: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W etapie [[etap-szkodniki|Szkodniki]] znów staje do boju.
+Herszt zbirów to przywódca bandy z Zaułków. W etapie [[etap-yuri|Yuri]] wchodzi po wzmocnieniu, w etapie [[etap-mapa|Mapa]] prowadzi drugą część potyczki, a w etapie [[etap-trojka|Trójka]] to jego banda przyszła się mścić — herszt grozi wtedy: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W etapie [[etap-szkodniki|Szkodniki]] znów staje do boju. W Canto II, na Ulicy Lombardów, prowadzi wsparcie przy trzech Zbir-rachmistrzach ([[punkt-zbiorki|Punkt zbiórki]]).
 
 Herszta nie da się pomylić z podwładnymi: jako jedyny z zbirów ma trzy ciosy naraz i jako jedyny potrafi się zasłaniać. To on trzyma bandę przy starym zwyczaju — biorą autobus, bo chcą przejechać się cudzym kosztem.
 }}
@@ -35,6 +35,12 @@ Ma trzy ciosy. Okładanie, czyli bicie z góry, wychodzi z grzechu Pychy i zadaj
 - [[etap-szkodniki|Szkodniki]] — z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+}}
+
+### Canto II
+
+{{opracowanie
+- [[punkt-zbiorki|Punkt zbiórki]] — dwaj w jednym spotkaniu na Ulicy Lombardów, obaj jako wsparcie przy pozycji 6.
 }}
 
 ## Nazwa

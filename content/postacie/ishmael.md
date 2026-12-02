@@ -136,6 +136,10 @@ Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wi
 Jako pierwsza nie wytrzymuje ciszy i pyta: „Chyba należy nam się przynajmniej informacja, dokąd teraz jedziemy?”. Gdy Vergilius wytyka klęskę, kontrastuje poprzednią filię: „Filia Lobotomy, do której ostatnio się zakradliśmy, od dawna stała opuszczona.”, i milknie na cięcie o „żałosnej klapie” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+W lombardzie czyta właścicielom z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście”. Strofuje Hong Lu za próżnowanie, pyta, czemu nikt nie protestuje, kiedy Grzeszników obrażają, i domaga się, by partnerki najpierw się przedstawiły ([[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

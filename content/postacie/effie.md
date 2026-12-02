@@ -1,0 +1,31 @@
+---
+typ: postac
+slug: effie
+tytul: Effie
+rola: sojusznik
+przydzial: LCC, zespół Before
+pierwsze_wystapienie: punkt-zbiorki
+miejsca: [ulica-lombardow]
+frakcje: [lcc, limbus-company]
+watki: [skarb-u-kresu-piekla]
+tagi: [lcc, canto-ii]
+utworzono: 2026-12-02
+---
+
+## Portret
+
+{{opracowanie
+Effie z LCC „nie zadawała sobie nawet trudu, by ukryć pogardę”, gdy tylko odezwała się w lombardzie. Przedstawia ją Saude („a to Effie, o tak”), ale pierwsze słowa należą do niej: „Aha, to dlatego wozicie ze sobą nawet takiego człowieka-zegar? Budzika to on chyba nie ma, co?”. Potem idzie ciągiem: „A, to wy? Te dzieciaki, co spaprały odbijanie Złotej Gałęzi. Mówili, że macie w drużynie jednego z najwybitniejszych geniuszy w Mieście, więc wszyscy wiele sobie po was obiecywali. Nic dziwnego… Faust od początku miała jakąś nietęgą minę.” ([[lcc|LCC]]; [[saude|Saude]]; [[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
+{{opracowanie
+Gdy Faust broni się, że „moja mina jest zawsze taka sama”, a Ishmael pyta, czemu nikt nie protestuje przy obrażaniu, Effie dorzuca jeszcze o nieobecnym przewodniku: „Pewnie też się wstydził. Wyobraź sobie, że musisz się pokazywać z takimi.”. To ona nadaje ton wizycie LCC: szyderstwo zamiast uprzejmości, na którą stać Saude ([[vergilius|Vergilius]]; [[ishmael|Ishmael]]).
+}}
+
+## Podróż
+
+### Canto II
+
+{{opracowanie
+Effie przybywa do lombardu na Ulicy Lombardów z Saude, w środku kłótni o wyceny, i od progu ustawia Grzeszników w roli nieudaczników, którzy „spaprali” poprzednią operację. Jest głosem LCC tam, gdzie Saude pilnuje godziny, a Faust — faktów wspólnego planu. Razem wychodzą z lombardu jako partnerki „zespołu Before” w operacji o Złotą Gałąź, zimne wobec dwunastu i uprzejme tylko wobec Faust ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+}}

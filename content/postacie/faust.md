@@ -133,6 +133,10 @@ Gdy dłoń z nieba ściga Grzeszników, Faust słyszy „w przestrzeni umysłu�
 Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy”, i zapowiada, że „prócz kasyna przyjdzie nam odwiedzić najrozmaitsze inne miejsca” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
 }}
 
+{{opracowanie
+Na Ulicy Lombardów objaśnia plan przedostania się do kasyna trzema wejściami i trzema czwórkami, przyznaje, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna”, i przedstawia partnerki z [[lcc|LCC]] — Saude i Effie, z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
 ## Relacje
 
 {{opracowanie
