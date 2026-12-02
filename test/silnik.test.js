@@ -106,6 +106,16 @@ test('renderer pilnuje czterech warstw pochodzenia, kwerendy ze źródłem i pew
   assert.deepEqual(hipoteza.problemy, []);
   assert.match(hipoteza.html, /rodzaj-interpretacja/);
   assert.match(hipoteza.html, /pewność 75%/);
+  assert.match(hipoteza.html, /<div class="naglowek-fragmentu hipoteza-naglowek"><h4>Czy zegar cofa czas\?<\/h4>/,
+    'boks hipotezy podaje swoje pytanie (ADR 0030)');
+
+  const interpretacjaBezNazwy = renderMarkdown('{{model pewnosc=75\nWniosek.\n}}', { wymagajPoziomu: true });
+  assert.ok(interpretacjaBezNazwy.problemy.some((p) => p.includes('pytanie')),
+    'interpretacja bez pytanie= jest błędem (ADR 0030)');
+
+  const pytanieNaDostawie = renderMarkdown('{{dostawa pytanie="X?"\nTekst.\n}}', { wymagajPoziomu: true });
+  assert.ok(pytanieNaDostawie.problemy.some((p) => p.includes('pytanie')),
+    'pytanie= poza interpretacją jest błędem (ADR 0030)');
 
   const blednaPewnosc = renderMarkdown('{{opracowanie pewnosc=50\nTekst.\n}}', { wymagajPoziomu: true });
   assert.ok(blednaPewnosc.problemy.some((p) => /przysługuje tylko/.test(p)));

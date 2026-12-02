@@ -190,7 +190,8 @@ Każdy boks otwierany jest nagłówkiem `## Tytuł sekcji`, a każdy akapit, lis
 5. **`{{model pewnosc=NN pytanie="…"`** *(gdzie `NN` to liczba całkowita `0`–`100`)* — **interpretacja / hipoteza** (kolor fioletowy), automatycznie zbierana w widoku `#/hipotezy`:
    - `80–100` — wysoka pewność (mocne przesłanki w kilku miejscach tekstu),
    - `50–79` — średnia pewność (najspójniejsze odczytanie dotychczasowych poszlak),
-   - `1–49` — niska pewność (ostrożne pytanie lub jedna z kilku równoprawnych możliwości).
+   - `1–49` — niska pewność (ostrożne pytanie lub jedna z kilku równoprawnych możliwości),
+   - `pytanie=` jest obowiązkowe i staje się nagłówkiem samego boksu — ta sama nazwa, którą pokazują strona główna, `#/hipotezy` i listy boczne (ADR 0030).
 
 Bloków pochodzenia nie wolno zagnieżdżać jeden w drugim; w obrębie jednego boksu `##` układa się je kolejno pod sobą.
 

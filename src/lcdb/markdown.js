@@ -169,6 +169,12 @@ export function renderMarkdown(md, {
         problemy.push('tło kulturowe {{model}} nie jest przypuszczeniem — bez `pewnosc=` usuń '
           + `\`pytanie=\`${rodzajRaw ? '/`rodzaj=interpretacja`' : ''} albo podaj pewność`);
       }
+      if (pochodzenie === POCHODZENIE_INTERPRETACJI && atrybuty.has('pewnosc') && !atrybuty.has('pytanie')) {
+        problemy.push('interpretacja bez nazwy — dodaj `pytanie="…"`, boks ma mówić, co opisuje (ADR 0030)');
+      }
+      if (pochodzenie !== POCHODZENIE_INTERPRETACJI && atrybuty.has('pytanie')) {
+        problemy.push('atrybut `pytanie=` przysługuje wyłącznie interpretacji — pisz {{model pewnosc=… pytanie="…"}}');
+      }
       if (rodzajRaw !== undefined && !RODZAJE_TRESCI.includes(rodzajRaw)) {
         problemy.push(`nieznany rodzaj treści "${rodzajRaw}": dozwolone ${RODZAJE_TRESCI.join(', ')}`);
         continue;
@@ -250,7 +256,7 @@ export function renderMarkdown(md, {
           htmlBloku += `\n${zrodlaHtml(zrodla)}`;
         }
       }
-      out.push(`<div ${atrybutyDom}>\n${wEtykiecie(htmlBloku, pochodzenie, pewnoscRaw)}\n</div>`);
+      out.push(`<div ${atrybutyDom}>\n${wEtykiecie(htmlBloku, pochodzenie, pewnoscRaw, atrybuty.get('pytanie') ?? null)}\n</div>`);
       continue;
     }
 
@@ -433,9 +439,13 @@ function zrodlaHtml(zrodla) {
   return `<ul class="zrodla">${pozycje}</ul>`;
 }
 
-function wEtykiecie(html, pochodzenie, pewnosc) {
+function wEtykiecie(html, pochodzenie, pewnosc, pytanie = null) {
   const plakietka = `<span class="pochodzenie-etykieta pochodzenie-${escapeHtml(pochodzenie)}">${escapeHtml(ETYKIETY_POCHODZENIA[pochodzenie] ?? pochodzenie)}</span>`
     + badgePewnosci(pewnosc);
+  if (pytanie) {
+    // Nazwa hipotezy w samym boksie: listy ją pokazują, więc i boks musi się przedstawić (ADR 0030).
+    return `<div class="naglowek-fragmentu hipoteza-naglowek"><h4>${escapeHtml(pytanie)}</h4><span class="poziom-plakietki">${plakietka}</span></div>\n${html}`;
+  }
   const naglowek = html.match(/^<h([2-4])(?:\s[^>]*)?>[\s\S]*?<\/h\1>/);
   if (!naglowek) return `<p class="poziom-nad-trescia">${plakietka}</p>\n${html}`;
   const reszta = html.slice(naglowek[0].length).replace(/^\n/, '');
