@@ -105,6 +105,12 @@ W trującym gazie zauważa: „Słuchajcie, mnie od dłuższej chwili leci krew 
 Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może dołączysz do Limbus Company jako nowa Grzesznica?”, i nazywa ją „maskotką firmy”. Gdy dłoń z nieba ściga Grzeszników, żartuje, że nie ma ochoty „dźwigać trupów rozgniecionych na papkę”, i przeprasza Dantego. W autobusie „wzdycha z goryczą” i nie odzywa się ani słowem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo J Corp. „znasz je aż za dobrze. Będziesz tam jak u siebie”. Na wymienienie celu — „Gniazdo rozpusty… J Corp.” — Rodion milknie: „Świetnie, teraz nawet Rodion zamilkła.”, tracąc humor po raz pierwszy w rozmowie. Potem odzyskuje go naśladując powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

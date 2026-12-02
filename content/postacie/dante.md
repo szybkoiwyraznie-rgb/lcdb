@@ -121,6 +121,12 @@ W finale Canto I Dante mówi wprost: „To nie Yuri, Gregor.”, a gdy ręka Gre
 Przy izolatce Dante potwierdza Faust: „Chyba tak… A, czyli to tu?”. Gdy Anomalia połyka Yuri, mówi: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Zegar nie sięga jej ani jej podobnych ([[jednym-kosem|Jednym kęsem]]; [[cofanie-zegara|Cofanie zegara]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Pyta Vergiliusa: „On zawsze jest taki pamiętliwy?”, a potem przyznaje: „Chyba większość z nas pomyślała to samo” — o tym, by złożyć wypowiedzenie ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

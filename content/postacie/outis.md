@@ -90,6 +90,12 @@ Na końcu korytarza pierwsza dostrzega postać z głową posągu: „Proszę pat
 W finale Canto I Outis komentuje grupę Hermann: „Istny zjazd po latach.”. Na Mefistofelesem broni Dantego przed Vergiliusem: „Na polu bitwy porażki to rzecz normalna. Jeśli celu nie osiągnięto, opracowuje się nowy plan i rusza ponownie.” i „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”. Vergilius przyznaje: „W końcu nie tak całkiem się mylisz.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Rozpoznaje cel z okna: „Chyba nie chodzi o te błyszczące budynki w samym środku tamtej ulicy?” — i Vergilius potwierdza: „Owszem. O jeden z nich.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

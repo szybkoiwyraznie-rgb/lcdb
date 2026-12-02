@@ -5,9 +5,9 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust, gregor, rodion, yuri]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, gniazdo-rozpusty]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
+epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy, kasyno]
 konteksty: [boska-komedia, zlota-galaz]
 pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]

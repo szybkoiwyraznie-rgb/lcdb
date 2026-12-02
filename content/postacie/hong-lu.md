@@ -65,6 +65,12 @@ W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong
 Przy Złotej Gałęzi Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”. Jia Huan odpowiada: „Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.”. Hong Lu stoi w tym samym miejscu co Jia Huan i Gubo — naprzeciw Grzeszników ([[prezent-dla-syna|Prezent dla syna]]; [[jia-huan|Jia Huan]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Na hasło „Wysiadać” protestuje: „Przecież do celu jeszcze kawał drogi… Ach~ Zamówi nam pan taksówkę?” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

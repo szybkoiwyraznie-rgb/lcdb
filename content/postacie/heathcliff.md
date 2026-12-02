@@ -106,6 +106,12 @@ W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathclif
 Gdy Ishmael przewiązuje Yuri węzeł, Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W pogoni za ucieczką nazywa Faust „Jaśnie pani” i pyta, dlaczego „wszystko wie”, a tylko tyle ustaliła. Przy izolatce wątpi: „Wątpię…” — i zaraz wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Liczy na „porządnie się obłowić” i prosi, by go obudzić na dojeździe. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, a na odpowiedź o guziku kwituje: „…Kompletny świr, słowo daję…”. Ostatecznie „tylko odwrócił się i ciężko westchnął” — „Jakby zrozumiał, że zabijaniem nic tu nie wskóra” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

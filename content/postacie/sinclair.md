@@ -90,6 +90,12 @@ Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On prz
 Przy izolatce Sinclair kręci głową na żart Yuri o nauce Charona i „zaraz potem zebrało mu się na wymioty”. W autobusie po wszystkim „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Pyta, czy ostatnia filia „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa szyderstwo o tych, „którzy umieją ruszyć głową” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

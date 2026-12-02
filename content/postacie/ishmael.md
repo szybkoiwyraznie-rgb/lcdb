@@ -130,6 +130,12 @@ W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|L
 Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Jako pierwsza nie wytrzymuje ciszy i pyta: „Chyba należy nam się przynajmniej informacja, dokąd teraz jedziemy?”. Gdy Vergilius wytyka klęskę, kontrastuje poprzednią filię: „Filia Lobotomy, do której ostatnio się zakradliśmy, od dawna stała opuszczona.”, i milknie na cięcie o „żałosnej klapie” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

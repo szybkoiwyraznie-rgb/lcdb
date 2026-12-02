@@ -112,6 +112,12 @@ W Mefistofelesem wytyka Grzesznikom: „Daliście sobie odebrać Złotą Gałą�
 Gdy Faust przekazuje wiadomość, że „Sekcja Operacji Specjalnych 4 zespołu After weszła pod ziemię”, Vergilius każe odzyskać „to, co zostało z E.G.O i Anomalii”, ale przyznaje: „Choć to, co najważniejsze, esencję, straciliśmy.”. Outis broni Dantego jako dowódcy, a Vergilius kończy: „Wystarczy. W końcu nie tak całkiem się mylisz.”.
 }}
 
+### Canto II
+
+{{opracowanie
+Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy Ishmael pyta o cel, odpowiada: „Ach, moje przeoczenie. Właśnie się zastanawiałem, czy w ogóle warto wam tłumaczyć zadanie.”. Nazywa Grzeszników „zgrają łamag”, obiecuje, że „Zwłaszcza po naszej Rodion wiele sobie obiecuję”, i oznajmia nowy cel: „Złotą Gałąź trzeba będzie tym razem odbić… …z podziemi kasyna.” w J Corp. Przypomina klęskę („pierwsze zadanie należało do łatwiejszych. Choć oblaliście je z fasonem”), grozi „trzecią zasadą” i przyznaje: „Jestem bardziej wrażliwy, niż na to wyglądam.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

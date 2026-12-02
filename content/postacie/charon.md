@@ -74,6 +74,12 @@ Gdy autobus staje przed [[filie-l-corp|dawną filią L Corp.]], ogłasza: „Jes
 Gdy Gregor wiesza maskę przy przedniej szybie, Charon pyta: „Robaczy jegomościu. Co powiesiłeś Mefiemu na głowie?”. Gregor: „…Pamiątkę. Pamiątkę po dwóch osobach.”. Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.”. Na hasło „…Dobrze, ruszajmy.” odpowiada: „Brum-brum.”, i „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Na rozkaz „Charon, postój.” Charon pyta: „Co to ‘postój’?”, a po wyjaśnieniu mówi: „Stanąć to czerwony. Czerwony, co Charon nie smakuje.” — i „bez ostrzeżenia wdepnęła hamulec”, wysadzając Grzeszników z siedzeń. Vergilius żartuje potem, że „Może Charon nagle zapomni, który guzik otwiera drzwi”, a Charon kwituje: „Guzik, czerwony. Niesmaczny kolor.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

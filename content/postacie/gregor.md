@@ -170,6 +170,12 @@ Gdy fałszywa Yuri staje prosto, Gregor nie potrafi jej ściąć: ręka zamiera 
 W autobusie wiesza przy przedniej szybie Mefistophelesa maskę przeciwgazową: „…Pamiątkę. Pamiątkę po dwóch osobach. Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Po filii jest „z nas wszystkich najcichszy” i wpatruje się w okno. Przy żartach z Vergiliusa odzyskuje humor: „Fakt, strasznie się wtedy nadymał. Ledwie mnie przyjęli, a już prawie zapytałem, czy mogę złożyć wypowiedzenie.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

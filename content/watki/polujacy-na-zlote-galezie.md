@@ -5,9 +5,9 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach]
-rozdzialy: [canto-i-nieprzynalezny]
-epizody: [etap-filia-d-02]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty]
+rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca]
+epizody: [etap-filia-d-02, kasyno]
 frakcje: [g-corp, limbus-company]
 pojecia: [zlote-galezie, anomalie]
 tagi: [galaz, hermann, zdrada, g-corp]

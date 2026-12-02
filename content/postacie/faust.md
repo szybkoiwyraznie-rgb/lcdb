@@ -127,6 +127,12 @@ W finale Canto I Faust mówi Vergiliusowi: „Jak się okazuje, nieśmiertelnoś
 Gdy dłoń z nieba ściga Grzeszników, Faust słyszy „w przestrzeni umysłu… zbyt wiele zmiennych”, żeby decydować pochopnie, i przyznaje, że natychmiastowego rozwiązania nie ma: „Pewne jest tylko to, że w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej.” ([[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy”, i zapowiada, że „prócz kasyna przyjdzie nam odwiedzić najrozmaitsze inne miejsca” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

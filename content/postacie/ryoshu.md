@@ -85,6 +85,12 @@ Gdy Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia�
 Gdy Gregor prosi: „…Ej, pożyczysz papierosa?”, Ryōshū odpowiada: „…Ten jeden raz”. Gregor kładzie pożyczony papieros na piersi zmarłego dyrektora z G Corp., bo nie chciał dzielić się własnym. Ryōshū prycha: „…Phi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Rzuca skrót „W.M.”, a gdy Heathcliff pyta, co to znaczy, tłumaczy: „Wysiadka, matoły. Tyle znaczy.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

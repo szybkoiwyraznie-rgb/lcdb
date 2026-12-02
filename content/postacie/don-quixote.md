@@ -90,6 +90,12 @@ W trującym gazie zaczyna swoje rycerskie „Któż bez trudów stoczył bój…
 W pogoni przed dłonią z nieba Don Quixote woła: „Cóż tu rozważać! Prawdziwy bohater nie ugnie się przed żadną przeciwnością!” — i zaraz potem grupa biegnie dalej bez planu ([[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
+### Canto II
+
+{{opracowanie
+Jedyna staje w obronie przewodnika: „Toć był to dzień historyczny! Zostać wezwaną przez samego Barwnego Fiksera, Szkarłatne Spojrzenie! Zaiste, cóż za zaszczyt…” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie
