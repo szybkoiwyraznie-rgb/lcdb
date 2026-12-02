@@ -11,7 +11,7 @@ postacie: [dante, gregor, yuri, yi-sang, hong-lu, outis, hermann, gubo, jia-huan
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [g-corp, limbus-company]
-watki: [wojna-gniazd, gdzie-jest-gwiazda]
+watki: [wojna-gniazd, gdzie-jest-gwiazda, polujacy-na-zlote-galezie]
 pojecia: [anomalie, zlote-galezie]
 sekcje_analizy:
   - "To nie Yuri → To nie Yuri"

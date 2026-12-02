@@ -11,7 +11,7 @@ postacie: [vergilius, dante, faust, gregor, outis, charon, ishmael, sinclair, ro
 dzielnice: [dystrykt-4]
 miejsca: [mephistopheles]
 frakcje: [limbus-company, lobotomy-corporation]
-watki: [kim-jest-vergilius, gdzie-jest-gwiazda]
+watki: [kim-jest-vergilius, gdzie-jest-gwiazda, polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie, ego]
 sekcje_analizy:
   - "Przeceniłem was? → Przeceniłem was?"

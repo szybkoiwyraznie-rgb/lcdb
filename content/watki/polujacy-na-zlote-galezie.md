@@ -1,0 +1,59 @@
+---
+typ: watek
+slug: polujacy-na-zlote-galezie
+tytul: Polujący na Złote Gałęzie
+rodzaj_watku: glowny
+stan: w-toku
+postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach]
+rozdzialy: [canto-i-nieprzynalezny]
+epizody: [etap-filia-d-02]
+frakcje: [g-corp, limbus-company]
+pojecia: [zlote-galezie, anomalie]
+tagi: [galaz, hermann, zdrada, g-corp]
+utworzono: 2026-12-01
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**???:** Szukaliście Gałęzi?
+**Gregor:** Ty…
+**???:** Trochę mniejsza, niż można by sądzić. Prawda?
+**Hermann** (*???*): Jestem Hermann. Będziemy się często widywać. Bo widzicie…
+**Hermann:** My… potrzebujemy Gałęzi, a wy… potraficie je znajdować.
+**Hermann:** Wy… nie umieracie, ale my… będziemy was zabijać.
+Hermann trąca stopą głowę Yuri leżącą na ziemi.
+**Gregor:** …
+**Hermann:** Oczywiście nie teraz.
+**Hermann:** Złotą Gałąź bezpiecznie zabierzemy sami.
+:::
+}}
+
+{{opracowanie
+W filii D-02, gdy Yuri rozpluwa złotą gałązkę, odzywają się nieznani: „Szukaliście Gałęzi?”. Z tłumu wyłania się [[hermann|Hermann]] i stawia warunki: oni potrzebują Gałęzi, Grzesznicy potrafią je znajdować, Grzesznicy nie umierają, ale „my… będziemy was zabijać”. Z nią stoją [[gubo|Gubo]], którego zna [[yi-sang|Yi Sang]], i [[jia-huan|Jia Huan]], brat [[hong-lu|Hong Lu]] — dawne znajomości ze Skrzydeł. „Złotą Gałąź bezpiecznie zabierzemy sami”, mówi Hermann, i Gregor traci gałąź sprzed nosa. Spotkanie kończy Jia Huan: dwa klaśnięcia i czerń ([[prezent-dla-syna|Prezent dla syna]]).
+}}
+
+## Druga grupa
+
+{{dostawa
+:::zapis
+**Dante:** Była tam inna grupa, która poluje na Złote Gałęzie.
+**Dante:** Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?
+**Faust:** Pyta o tę drugą grupę, która przyszła po Złotą Gałąź.
+Faust ze spokojem przekazała moje słowa Vergiliusowi.
+**Vergilius:** …Czyżby obarczał mnie pan odpowiedzialnością?
+**Vergilius:** To ja zapytam, Dante. Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi?
+**Vergilius:** I to jeszcze wynajmując dodatkowo Fikserów.
+**Dante:** To…
+:::
+}}
+
+{{opracowanie
+Na pokładzie Mephistophelesa Dante pyta [[vergilius|Vergiliusa]] wprost, czy wiedział o drugiej grupie. Vergilius nie zaprzecza — odpowiada własnym pytaniem o dwanaście osób i o najem Fikserów, których Dante zatrudnił w biurze [[yuri|Yuri]] na jego zlecenie. Wyprawa Vergiliusa i wyprawa Hermann szły więc po tę samą Gałęź, a ktoś dobrał skład tak, by obie spotkały się na końcu ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy Hermann wie o zegarze Dantego?"
+Hermann mówi o Grzesznikach pewnie: „Wy… nie umieracie, ale my… będziemy was zabijać” — i zapowiada: „Będziemy się często widywać”. Nie było jej przy żadnym zmartwychwstaniu Grzeszników, a zegar Dantego nie jest rzeczą, o której się mówi otwarcie. Jeśli wie o nieśmiertelności zawczasu, zna plan Vergiliusa albo ma własne oko na autobus. Przeciw: mogła po prostu widzieć, jak po walce stają na nogi — a „często widywać” to groźba kogoś, kto liczy na kolejne spotkania w interesach.
+}}
