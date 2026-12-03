@@ -30,9 +30,9 @@ Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantem
 ## Przeciwnicy
 
 {{opracowanie
-Autobus jedzie dalej tą samą drogą, którą uciekli napastnicy. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma zbirem tych samych trzech rodzajów co w Prezentacji: Zbirem-rachmistrzem, Bystrym i Wygłodniałym ([[zbir-rachmistrz|Zbir-rachmistrz]]; [[bystry-zbir|Bystry zbir]]; [[wyglodnialy-zbir|Wygłodniały zbir]]; [[szczury|Szczury]]). Różni się tylko jeden z dwóch Wygłodniałych: w wariancie drugim bije Okładaniem zamiast Słabego ciosu ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Autobus jedzie dalej tą samą drogą, którą uciekli napastnicy. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma zbirami tych samych trzech rodzajów co w Prezentacji: Zbirem-rachmistrzem, Bystrym i Wygłodniałym ([[zbir-rachmistrz|Zbir-rachmistrz]]; [[bystry-zbir|Bystry zbir]]; [[wyglodnialy-zbir|Wygłodniały zbir]]; [[szczury|Szczury]]). Różni się tylko jeden z dwóch Wygłodniałych, który bije Okładaniem zamiast Słabego ciosu ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
 {{model pewnosc=55 pytanie="Czy w etapie „W drogę” Grzesznicy znów walczą z tymi, którzy uciekli?"
-Słowa Vergiliusa sugerują, że uciekinierzy czekają dalej na drodze, a zestawienie wymienia tych samych zbirów. Opowieść nie mówi jednak, czy to ci sami ludzie. Po pierwszej walce zostało czterech uciekinierów, a w drugiej walczy pięciu.
+Słowa Vergiliusa sugerują, że uciekinierzy czekają dalej na drodze, a w starciu stają zbiry tych samych rodzajów co wcześniej. Opowieść nie mówi jednak, czy to ci sami ludzie. Po pierwszej walce zostało czterech uciekinierów, a w drugiej walczy pięciu.
 }}

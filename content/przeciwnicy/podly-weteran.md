@@ -31,7 +31,7 @@ Jako pierwszy spośród napotkanych weteranów ma zdolność stałą Ranne wzmoc
 {{opracowanie
 - [[etap-przewodnicy|Przewodnicy]] — trzykrotnie jako wsparcie w potyczce u boku Zdziwionego i Obdartego weteranów.
 - [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — dwukrotnie jako wsparcie, obok Zahartowanego, Posępnego i Zgorzkniałego weteranów.
-- [[etap-filia-d-02|Filia D-02]] — na pierwszym piętrze filii odzywa się do Gregora przed walką, nazywa go zdrajcą i wspomina z obrzydzeniem, że salutował kiedyś jego plakatowi ([[porzucone-robactwo|Porzucone robactwo]]); samo zestawienie walk lochu go nie wymienia.
+- [[etap-filia-d-02|Filia D-02]] — na pierwszym piętrze filii odzywa się do Gregora przed walką, nazywa go zdrajcą i wspomina z obrzydzeniem, że salutował kiedyś jego plakatowi ([[porzucone-robactwo|Porzucone robactwo]]), choć w samym starciu w Holu Zespołu Kontroli walczą Pyskaty i Ostry weterani.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]] i [[etap-szkodniki|Szkodniki]] nie staje.
 }}

@@ -73,7 +73,7 @@ Była tak różna od tej, którą pokazywał przy Vergiliusie, że aż przeszły
 {{opracowanie
 ### Nigdy czegoś takiego nie widziałam
 
-Po kolejnej walce [[yuri|Yuri]] mówi: „Ja… nigdy czegoś takiego nie widziałam…”. Walczono z istotami, które zestawienie nazywa Peccatulum Gulae ([[anomalie|Anomalie]]). Na to [[hopkins|Hopkins]] zmienia twarz: „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. Dante zauważa, że była „tak różna od tej, którą pokazywał przy Vergiliusie, że aż przeszły mnie ciarki”. Przy [[vergilius|Vergiliusie]] Hopkins był pełen zapału ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a bez niego pokazuje inną twarz.
+Po kolejnej walce [[yuri|Yuri]] mówi: „Ja… nigdy czegoś takiego nie widziałam…”. Walczono z istotami o nazwie [[peccatulum-gulae|Peccatulum Gulae]] ([[anomalie|Anomalie]]). Na to [[hopkins|Hopkins]] zmienia twarz: „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. Dante zauważa, że była „tak różna od tej, którą pokazywał przy Vergiliusie, że aż przeszły mnie ciarki”. Przy [[vergilius|Vergiliusie]] Hopkins był pełen zapału ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a bez niego pokazuje inną twarz.
 }}
 
 {{opracowanie

@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 {{opracowanie
 Zdziwiony weteran staje w etapie [[etap-trojka|Trójka]] razem z Obdartym weteranem i Hersztem zbirów — to druga część bandy, która przyszła się mścić. W etapie [[etap-przewodnicy|Przewodnicy]] jest w pierwszej części potyczki i jako wsparcie, a w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje u boku Wściekłego, Pyskatego i Ostrego.
 
-Zestawienie podaje mu wyłącznie jedno pchnięcie — bez zasłon i bez drugiego ciosu. „Zdziwiony” to nie charakter, lecz reakcja kogoś zaskoczonego na gorącym uczynku: przy autobusie to właśnie on gapi się na Gregora i próbuje sobie przypomnieć jego twarz z plakatów.
+Wyprowadza wyłącznie jedno pchnięcie — bez zasłon i bez drugiego ciosu. „Zdziwiony” to nie charakter, lecz reakcja kogoś zaskoczonego na gorącym uczynku: przy autobusie to właśnie on gapi się na Gregora i próbuje sobie przypomnieć jego twarz z plakatów.
 }}
 
 ## Ciosy
@@ -30,7 +30,7 @@ Zestawienie podaje mu wyłącznie jedno pchnięcie — bez zasłon i bez drugieg
 {{opracowanie
 - [[etap-trojka|Trójka]] — w drugiej części potyczki, z Hersztem zbirów i Obdartym weteranem.
 - [[etap-przewodnicy|Przewodnicy]] — w pierwszej części potyczki, potem jeszcze jako wsparcie w tej samej potyczce.
-- [[etap-szkodniki|Szkodniki]] — opowieść stawia go przy autobusie wśród „żołnierzy z robaczymi głowami”; przygląda się Gregorowi i mówi: „Zaraz… Znajoma gęba” ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie tego etapu go nie wymienia.
+- [[etap-szkodniki|Szkodniki]] — opowieść stawia go przy autobusie wśród „żołnierzy z robaczymi głowami”; przygląda się Gregorowi i mówi: „Zaraz… Znajoma gęba” ([[cudze-wspomnienia|Cudze wspomnienia]]), choć w samej walce nacierają zbiry z Zaułków.
 - [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Pyskatego i Ostrego weteranów.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]] i [[etap-filia-d-02|Filia D-02]] nie staje.

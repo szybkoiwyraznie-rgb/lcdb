@@ -137,7 +137,7 @@ W autobusie unosi się „ciężki odór krwi, zakrzepłej i zmieszanej ze strz�
 {{opracowanie
 ### Pamiątka po dwóch osobach
 
-Gregor „wyjął coś zza pazuchy i powiesił przy przedniej szybie”. [[charon|Charon]] pyta: „Robaczy jegomościu. Co powiesiłeś Mefiemu na głowie?”. Gregor: „…Pamiątkę. Pamiątkę po dwóch osobach. Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Maska, którą Yuri nosiła po Ayi, wisi teraz przy szybie Mefistophelesa. Dante „szybko dał spokój” z odpowiedzią.
+Gregor „wyjął coś zza pazuchy i powiesił przy przedniej szybie”. [[charon|Charon]] pyta: „Robaczy jegomościu. Co powiesiłeś Mefiemu na głowie?”. Gregor: „…Pamiątkę. Pamiątkę po dwóch osobach. Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Maska, którą Yuri nosiła po Ayi, wisi teraz przy szybie Mephistophelesa. Dante „szybko dał spokój” z odpowiedzią.
 }}
 
 {{model

@@ -30,5 +30,5 @@ W Etapie 1-5 podróż dostaje cel. [[faust|Faust]] sprowadza przewodniczkę, bo 
 ## Przeciwnicy
 
 {{opracowanie
-Etap kończy się przed starciem. Zestawienie przeciwników dołączone do tego etapu wymienia znowu bandę z Zaułków ([[szczury|Szczury]]). Najpierw przychodzą trzech, po jednym [[zbir-rachmistrz|Zbirze-rachmistrzu]], [[bystry-zbir|Bystrym zbirem]] i [[wyglodnialy-zbir|Wygłodniałym zbirem]]. Potem ci sami trzej i czwarty, nowy: [[herszt-zbirow|Herszt zbirów]]. Sceny przed walką nie mówią, kto napada na autobus, który właśnie przyjął gościa i ma ruszać.
+Etap kończy się przed starciem, w którym znów staje banda z Zaułków ([[szczury|Szczury]]). Najpierw przychodzi trzech: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Potem ci sami trzej i czwarty, nowy: [[herszt-zbirow|Herszt zbirów]]. Sceny przed walką nie mówią, kto napada na autobus, który właśnie przyjął gościa i ma ruszać.
 }}

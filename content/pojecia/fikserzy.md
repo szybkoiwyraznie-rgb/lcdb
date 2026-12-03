@@ -47,7 +47,7 @@ W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystk
 ## Pióro w biurze
 
 {{opracowanie
-W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” oczekiwali tylko, by prowadziła i wiedziała, jak walczyć z [[anomalie|Anomaliami]]. Gdy Yuri przyznaje, że czegoś nie zna, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. [[aya|Aya]] mówi tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Przy [[vergilius|Vergiliusie]] Hopkins był uprzejmy i pełen zapału. Ostrzeżenie Vergiliusa przed „popychadła z samego dołu” się sprawdza.
+W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją: „Wiesz chyba, po co w ogóle podnieśliśmy pióro upadłego Skrzydła?”. Od kogoś „z niższego szczebla” oczekiwali tylko, by prowadziła i wiedziała, jak walczyć z [[anomalie|Anomaliami]]. Gdy Yuri przyznaje, że czegoś nie zna, „W jednej chwili twarz Hopkinsa wykrzywiła się lodowato”. [[aya|Aya]] mówi tylko: „Delikatniej~” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Przy [[vergilius|Vergiliusie]] Hopkins był uprzejmy i pełen zapału. Ostrzeżenie Vergiliusa, że to „popychadła z samego dołu”, się sprawdza.
 }}
 
 {{opracowanie

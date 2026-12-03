@@ -105,7 +105,7 @@ Po walce [[outis|Outis]] mówi, że weterani „Całe życie byli żołnierzami�
 ## Dyrektor
 
 {{opracowanie
-Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Na drugim piętrze stoją obok niego trzech weteranów: Zahartowany, Posępny i Zgorzkniały ([[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]; [[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Na drugim piętrze stoi obok niego trzech weteranów: Zahartowany, Posępny i Zgorzkniały ([[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]; [[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 {{opracowanie

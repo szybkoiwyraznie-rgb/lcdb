@@ -54,6 +54,8 @@ export const ZAKAZANE_WZORCE = [
   { re: /\b(?:Wzrost|Spadek) Mocy Ataku\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
   { re: /\bLicznik(?:a|iem)? (?:Zatonięcia|Rozerwania|Wstrząsu|Oddechu|Krwawienia|Poparzenia)\b/i, powod: 'zakaz statusów walki z katalogu Tożsamości' },
   { re: /\bencyklopedi\w*\s+gry\b/i, powod: 'zakaz mówienia o grze jako grze' },
+  { re: /\bw\s+wariancie\s+(?:pierwszym|drugim|trzecim)\b/i, powod: 'zakaz numerowania wariantów przeciwników z zestawień' },
+  { re: /\bliczby\s+i\s+pozycje\b/i, powod: 'zakaz opisywania rozmieszczenia w tabelach zestawień' },
 ];
 
 
