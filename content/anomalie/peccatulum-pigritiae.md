@@ -44,6 +44,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
 }}
 
+{{kwerenda
+*Pigritia* to po łacinie lenistwo, gnuśność — od przymiotnika *piger*, powolny, gnuśny. W teologii chrześcijańskiej lenistwo duchowe nazywa się *acedia* (gr. ἀκηδία — brak troski). *Pigritia* jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="pigritia — Wiktionary" adres="https://en.wiktionary.org/wiki/pigritia" data="2026-12-03"}} {{zrodlo tytul="Sloth (deadly sin) — Wikipedia" adres="https://en.wikipedia.org/wiki/Sloth_(deadly_sin)" data="2026-12-03"}}
+}}
+
 {{model
-`Pigritiae` to dopełniacz łacińskiego `pigritia` — lenistwo, gnuśność. Peccatulum Pigritiae znaczy więc „grzeszek lenistwa” — jeden z siedmiu grzechów głównych.
+*Pigritiae* to dopełniacz łacińskiego *pigritia* — lenistwo, gnuśność. Peccatulum Pigritiae znaczy więc „grzeszek lenistwa” — jeden z siedmiu grzechów głównych.
 }}

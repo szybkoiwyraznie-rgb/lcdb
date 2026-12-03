@@ -1,0 +1,48 @@
+---
+typ: kontekst
+slug: jurodiwy
+tytul: Jurodiwy
+rodzaj: religia
+frakcje: [jurodiwi]
+postacie: [rodion, wlasciciel-lombardu, meursault]
+tagi: [pierwowzor, zaulki]
+zrodla: [https://en.wikipedia.org/wiki/Foolishness_for_Christ]
+utworzono: 2026-12-03
+---
+
+## Opis
+
+{{kwerenda
+Jurodiwi (ros. юродивые, od *юрод* — głupiec, szaleniec) to „głupcy dla Chrystusa” (gr. μωροὶ διὰ Χριστόν, *mōroi dia Christon* — „głupcy dla Chrystusa”, 1 Kor 4,10) w tradycji wschodniego chrześcijaństwa, zwłaszcza prawosławia rosyjskiego. Udawali szaleństwo, ubóstwo i prostotę, by uniknąć grzechu i pokusy dumy, a zarazem by krytykować możnych, obnażać obłudę i korupcję. Żyli jako żebracy, chodzili boso, mówili w przypowieściach i wyrzutach. Najsłynniejsi to Bazyli Błogosławiony (Bazyli Głupiec dla Chrystusa) i Symeon z Emesy. Często denuncjowali bogaczy i władców wprost. {{zrodlo tytul="Foolishness for Christ — Wikipedia" adres="https://en.wikipedia.org/wiki/Foolishness_for_Christ" data="2026-12-03"}}
+}}
+
+{{model
+Nazwa [[jurodiwi|Jurodiwych]] brzmi jak polskie *jurodiwi* — echo rosyjskich jurodiwych. Obie grupy mówią o bogaczach, którzy „siedzą na pieniądzach”, i o biedakach, którym trzeba oddać. Różnica jest w tym, co robią: jurodiwi sami wychodzili do ludzi z wyrzutem, a Jurodiwi z opowieści nasyłają miejscowych zbirów i zabierają pieniądze.
+}}
+
+## Hasło Jurodiwych
+
+{{dostawa
+:::zapis
+**Właściciel lombardu:** Ojej, panienka nie słyszała? Od paru miesięcy rozrabiają tu w okolicy.
+**Don Quixote:** Czyżby i oni byli złoczyńcami?!
+**Właściciel lombardu:** Ojej, dla nas to i owszem złoczyńcy. Jak to oni mówili… że trzeba dobrać się do kupców, co siedzą na pieniądzach, i rozdać wszystko biedakom. Jakiś tam podział czegoś tam…
+**Meursault:** Redystrybucja bogactwa.
+**Właściciel lombardu:** Aaa~ Właśnie, to to. Ech, a skąd my mamy mieć pieniądze? I nawet nie przychodzą sami. Zawsze nasyłają miejscowych zbirów, wyobraża pan sobie?
+**Właściciel lombardu:** Tak czy siak, ciężko z nimi, panoszą się, jakby nie wiadomo jak słuszną sprawę mieli. Na początku chyba czegoś szukali, a teraz tylko pieniądze zabierają…
+:::
+}}
+
+{{opracowanie
+Właściciel lombardu nie umie streścić nauki Jurodiwych dokładniej niż „Jakiś tam podział czegoś tam…” — hasło dopowiada [[meursault|Meursault]]: „Redystrybucja bogactwa.” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]). Jurodiwi głoszą więc to samo, co jurodiwi: zabrać bogaczom i dać biedakom. Ale nie przychodzą sami — nasyłają zbirów i „teraz tylko pieniądze zabierają”. Krytyka bogactwa zamieniła się tu w ściąganie opłat.
+}}
+
+{{dostawa
+:::zapis
+**Właściciel lombardu:** No było, było… Ale jak się w to wmieszają ‘Jurodiwi’, zrobi się bardzo nieprzyjemnie.
+:::
+}}
+
+{{opracowanie
+Właściciel ostrzega przed nimi dopiero po tym, jak [[don-quixote|Don Quixote]] powala tingtangowca. Jurodiwi są na razie głosem z okolicy, nie postacią z planu — nikt nie widział ich samych, tylko ich zbirów ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
+}}

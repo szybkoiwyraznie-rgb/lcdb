@@ -44,6 +44,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
 }}
 
+{{kwerenda
+*Ira* to po łacinie gniew, furia. W teologii chrześcijańskiej *ira* (gniew) jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="Seven deadly sins — Wikipedia" adres="https://en.wikipedia.org/wiki/Seven_deadly_sins" data="2026-12-03"}}
+}}
+
 {{model
-`Irae` to dopełniacz łacińskiego `ira` — gniew, furia. Peccatulum Irae znaczy więc „grzeszek gniewu” — jeden z siedmiu grzechów głównych.
+*Irae* to dopełniacz łacińskiego *ira* — gniew, furia. Peccatulum Irae znaczy więc „grzeszek gniewu” — jeden z siedmiu grzechów głównych.
 }}

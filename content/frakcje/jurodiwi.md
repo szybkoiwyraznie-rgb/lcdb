@@ -5,6 +5,7 @@ tytul: Jurodiwi
 rodzaj: ugrupowanie
 dzielnice: [dystrykt-10, zaulki]
 postacie: [rodion, wlasciciel-lombardu, meursault]
+konteksty: [jurodiwy]
 watki: [przeszlosc-rodion]
 epizody: [doskonal-plan]
 tagi: [jurodiwi, zaulki, j-corp]
@@ -19,4 +20,8 @@ Grupa, o której właściciel lombardu opowiada z widocznym lękiem: „Od paru 
 
 {{opracowanie
 Właściciel ostrzega przed nimi już po tym, jak Don Quixote powala tingtangowca: „Ale jak się w to wmieszają ‘Jurodiwi’, zrobi się bardzo nieprzyjemnie.”. Nie wiadomo, czy zbiry ściągające opłaty w lombardzie należą do ich sieci — Jurodiwi są na razie głosem z okolicy, nie postacią z planu ([[don-quixote|Don Quixote]]).
+}}
+
+{{opracowanie
+Nazwa brzmi jak echo rosyjskich jurodiwych — „głupców dla Chrystusa”, którzy udawali szaleństwo, by obnażać obłudę możnych ([[jurodiwy|Jurodiwy]]). Jurodiwi z opowieści głoszą to samo hasło — zabrać kupcom i dać biedakom — lecz zamiast sami występować, nasyłają zbirów i zabierają pieniądze.
 }}

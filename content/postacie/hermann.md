@@ -61,3 +61,13 @@ Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głos
 {{opracowanie
 **[[yuri|Yuri]].** Jej głowa spada na ziemię („To nie Gregor ją ściął.”), a Hermann trąca ją stopą; z ust Yuri wypada „jasno lśniąca złota gałązka” — to, po co przyszła jej grupa.
 }}
+
+## Imię
+
+{{kwerenda
+Hermann Kafka (1852–1931) to ojciec Franza Kafki, praski kupiec galanteryjny. Surowy, autorytatywny, o silnej woli — Franz opisał go w słynnym *Liście do ojca* (*Brief an den Vater*, 1919), nigdy nie wysłanym. Ojciec prowadził sklep z galanterią w Pradze i był dla syna postacią dominującą. {{zrodlo tytul="Franz Kafka — Wikipedia" adres="https://en.wikipedia.org/wiki/Franz_Kafka" data="2026-12-03"}}
+}}
+
+{{model
+Hermann z opowieści to kobieta, dyrektorka, która nazywa Gregora „synu” ([[prezent-dla-syna|Prezent dla syna]]). Imię ojca Kafki nosi tu postać matczyna: autorytatywna, władcza, mówiąca o „prezencie” i „zdolności” jak o własnym dziele. Odwrócenie jest podwójne — ojciec staje się matką, a syn, który w noweli budzi się jako owad, tu dostaje od „matki” zdolność i prezent.
+}}

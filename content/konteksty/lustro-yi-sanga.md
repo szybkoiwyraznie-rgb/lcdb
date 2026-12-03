@@ -18,7 +18,7 @@ utworzono: 2026-11-28
 ## Opis
 
 {{kwerenda
-*Lustro* (*거울*) to wiersz wolny koreańskiego modernisty Yi Sanga, opublikowany w październiku 1933 roku w piśmie *Katolicka Młodzież* (*가톨릭 청년*). Ma sześć strof i trzynaście wersów, zapisanych niemal bez odstępów. Zamiast przyrody wiersz bada samoświadomość. Zestawia „ja poza lustrem” z „ja w lustrze”, które są do siebie podobne, ale nigdy się nie spotkają. W lustrze nie ma dźwięku, a uszy odbicia nie rozumieją słów mówiącego. Lewa ręka odbicia nie może uścisnąć jego dłoni. Motyw lustra powraca też w innych utworach Yi Sanga. {{zrodlo tytul="Mirror (Yi Sang poem) — Wikipedia" adres="https://en.wikipedia.org/wiki/Mirror_(Yi_Sang_poem)" data="2026-11-28"}}
+*Lustro* (*거울*) to wiersz wolny koreańskiego modernisty Yi Sanga, opublikowany w październiku 1933 roku w piśmie *Katolicka Młodzież* (*가톨릭 청년*). Ma sześć strof i trzynaście wersów, zapisanych niemal bez odstępów. Zamiast przyrody wiersz bada samoświadomość. Zestawia „ja poza lustrem” z „ja w lustrze”, które są do siebie podobne, ale nigdy się nie spotkają. W lustrze nie ma dźwięku, a uszy odbicia nie rozumieją słów mówiącego. Lewa ręka odbicia nie może uścisnąć jego dłoni. Motyw lustra powraca też w innych utworach Yi Sanga. Yi Sang należał do grupy literackiej Guinhoe (Grupa Dziewięciu), do której należał też Park Taewon, piszący pod pseudonimem [[gubo|Gubo]]. {{zrodlo tytul="Mirror (Yi Sang poem) — Wikipedia" adres="https://en.wikipedia.org/wiki/Mirror_(Yi_Sang_poem)" data="2026-11-28"}} {{zrodlo tytul="Yi Sang — Wikipedia" adres="https://en.wikipedia.org/wiki/Yi_Sang" data="2026-12-03"}}
 }}
 
 ## Ja w lustrze

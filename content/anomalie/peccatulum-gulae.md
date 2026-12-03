@@ -45,6 +45,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
 }}
 
+{{kwerenda
+*Gula* to po łacinie gardło, paszcza, a także łakomstwo. Od niej pochodzi czasownik *gluttire* — połykać zachłannie. W teologii chrześcijańskiej *gula* (obżarstwo) jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="Seven deadly sins — Wikipedia" adres="https://en.wikipedia.org/wiki/Seven_deadly_sins" data="2026-12-03"}}
+}}
+
 {{model
-`Gulae` to dopełniacz łacińskiego `gula` — gardło, paszcza, łakomstwo. Peccatulum Gulae znaczy więc dosłownie „grzeszek gardła”, czyli obżarstwo — jeden z siedmiu grzechów głównych.
+*Gulae* to dopełniacz łacińskiego *gula* — gardło, paszcza, łakomstwo. Peccatulum Gulae znaczy więc dosłownie „grzeszek gardła”, czyli obżarstwo — jeden z siedmiu grzechów głównych.
 }}

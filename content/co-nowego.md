@@ -1,3 +1,11 @@
+## 2026-12-03 — Jurodiwy, Lombard i topór, Imiona antagonistów
+
+Nowa karta [[jurodiwy|Jurodiwych]] zestawia hasło z lombardu z tradycją jurodiwych — „głupców dla Chrystusa”, którzy udawali szaleństwo, by obnażać obłudę możnych. W opowieści Jurodiwi głoszą redystrybucję bogactwa, lecz zamiast sami występować, nasyłają miejscowych zbirów ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
+
+Karta [[zbrodnia-i-kara|Zbrodni i kary]] dopisuje lombard i topór: Raskolnikow zastawia zegarek w mieszkaniu starej lichwiarki, a jego bronią jest ukradziony topór. [[rodion|Rodion]] żartuje z zastawienia zegarowej głowy [[dante|Dantego]] ([[plan-na-lyzeczce|Plan na łyżeczce]]), a jej Tożsamość walczy toporem ze zdolnością „Rozłupanie zła”, która działa sama ([[lcb-grzesznik-rodion|Grzesznik LCB]]).
+
+Postacie z grupy Hermann dostają sekcje [[gubo|Imion]]: [[gubo|Gubo]] to pseudonim Park Taewona z grupy Guinhoe, do której należał też [[yi-sang|Yi Sang]]; [[jia-huan|Jia Huan]] to młodszy brat Jia Baoyu z *Snu czerwonego pawilonu*, znany ze złośliwości; [[hermann|Hermann]] nosi imię ojca Franza Kafki, autorytatywnego praskiego kupca. Karty [[sen-czerwonego-pawilonu|Śnu czerwonego pawilonu]] i [[przemiana|Przemiany]] dopisują te motywy, a karty [[peccatulum-irae|Peccatulum Irae]], [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]] — łacińskie etymologie swoich nazw.
+
 ## 2026-12-03 — Automaty do gry, ochroniarze kasyna
 
 Na [[kasyno-poziom-1|pierwszym poziomie kasyna]] plan przebrania sypie się w jednej chwili: [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przy automacie z pozostawioną grą, wciska przycisk dłonią oklejoną [[moc-zyczen|Mocą Życzeń]] i rozbija główną wygraną, a strażnicy dostrzegają [[ryoshu|Ryōshū]], która weszła do środka „we własnych ciuchach”. [[faust|Faust]] ogłasza, że „brak planu staje się planem”, i Kierownik wydaje rozkaz do boju: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[automaty-do-gry|Automaty do gry]]).

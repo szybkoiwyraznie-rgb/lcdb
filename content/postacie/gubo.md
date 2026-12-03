@@ -40,3 +40,13 @@ Yi Sang nazywa go „przyjacielu mój” i pyta o wybraną drogę jak kogoś ze 
 {{opracowanie
 **[[hermann|Hermann]].** Stoi w jej grupie razem z Jia Huanem. Opowieść nie mówi, czy jest jej podwładnym, czy partnerem.
 }}
+
+## Imię
+
+{{kwerenda
+Gubo to pseudonim Park Taewona (박태원, 1911–1986), koreańskiego powieściopisarza i krytyka. Należał do Guinhoe (구인회, „Grupa Dziewięciu”) — grupy literackiej założonej w 1933 roku, do której należał też [[yi-sang|Yi Sang]]. Najbardziej znany jest z noweli *Dzień z życia powieściopisarza Gubo* (1934), w której bohater spaceruje po Seulu i rozmyśla o literaturze i życiu. {{zrodlo tytul="Park Taewon — Wikipedia" adres="https://en.wikipedia.org/wiki/Park_Taewon" data="2026-12-03"}}
+}}
+
+{{model
+Gubo z opowieści stoi przy Hermann i zna Yi Sanga z dawna: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Park Taewon pisał jako Gubo i należał do Guinhoe razem z Yi Sangiem — dwaj członkowie tej samej grupy literackiej spotykają się po przeciwnych stronach sporu o [[zlote-galezie|Złote Gałęzie]]. Nowela *Dzień z życia powieściopisarza Gubo* to spacer i rozmyślanie; Gubo z opowieści też stoi i mówi niewiele.
+}}
