@@ -44,4 +44,9 @@ Cięcie w dół to grzech Żądzy zadany przebiciem, w trzech odsłonach. Cięż
 - [[wejscie-do-kasyna|Wejście do kasyna]] — przy wejściu do kasyna: dwóch w szeregu i jeden jako wsparcie, wszyscy przy pozycji 9; jeden z nich urządza Grzesznikom przesłuchanie o terenie i wodzu gangu.
 }}
 
+{{opracowanie
+- [[koszule-tingtangowcow|Koszule tingtangowców]] — przy wejściu do kasyna: jeden w szeregu i trzech jako wsparcie, wszyscy przy pozycji 11; jeden z nich donosi szefowi o „dziwnych rzeczach z ludzkim zapachem”.
+}}
+
+
 

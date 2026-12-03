@@ -192,6 +192,10 @@ Na Ulicy Lombardów, gdy zbirzy Tingtang wracają po zemstę, komentuje monolog 
 Wypytuje Rodion o bywanie w takich miejscach i sam przyznaje, że „coś mu się zdaje, że wyszłaby z tego ciekawa historia” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[rodion|Rodion]]).
 }}
 
+{{opracowanie
+Komentuje propozycję Yi Sanga jako „trochę dziwną”, a po walce pierwszy mówi wprost „jesteśmy z Limbus Company” i przyznaje, że od razu mu lżej; cicho dodaje, że kto jest gotów, „że go potnie aż do żeber”, może brać koszulę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

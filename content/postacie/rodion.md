@@ -123,6 +123,10 @@ Wybiera rękawiczki z bydlęcej skóry, wpada w szał na Black Card („Dante! C
 Odmawia opowieści o bywaniu w takich miejscach — „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie” — i dodaje, że trzymałaby się tego, „gdyby nie tacy natręci” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gregor|Gregor]]).
 }}
 
+{{opracowanie
+Marudzi na zdobytą koszulę tingtangowca — „Śmierdzi potem, krwią… i jeszcze czymś obrzydliwie stęchłym” — i zazdrości Dantemu, że nie ma oczu ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

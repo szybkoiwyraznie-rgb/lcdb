@@ -41,3 +41,7 @@ W Zaułkach Dystryktu 10 odkrywa złomowisko przy wieży z aut i proponuje plan 
 {{opracowanie
 Jako przewodniczka oprowadza po „ukrytej atrakcji zaułków”: dawnym przystanku hazardzistów i trampolinie, z której gang Tingtang wybił się na handel używanymi autami ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
 }}
+
+{{opracowanie
+Oświadcza, że ona i Effie są z innego działu i prosi, by nie wrzucać ich z Grzesznikami do jednego worka; gdy Ryōshū marudzi, prosi, by ktoś zamknął jej usta; dzieli role: „państwo są tingtangowcami, a my krupierami” ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[lcc|LCC]]).
+}}

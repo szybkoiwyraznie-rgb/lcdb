@@ -116,6 +116,10 @@ W Zaułkach pada od tingtangowca, ale przy powtórce sam kładzie drugiego jedny
 Przy wieży z aut konstatuje jednym zdaniem: „Auta piętrzą się niczym wieże” ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
+{{opracowanie
+Proponuje szefowi gangu „potulnie zdjąć z siebie ubranie” w zamian za spokojne wyniesienie się — i wywołuje niezręczną ciszę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[szef-gangu-tingtang|Szef gangu Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

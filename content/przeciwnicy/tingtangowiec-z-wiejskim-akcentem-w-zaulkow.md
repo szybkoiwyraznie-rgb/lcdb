@@ -34,3 +34,8 @@ Dłubnięcie to grzech Żądzy zadany cięciem w trzech odsłonach — jedyny je
 - [[wejscie-do-kasyna|Wejście do kasyna]] — przy wejściu do kasyna: jeden w szeregu i jeden jako wsparcie, wszyscy przy pozycji 9.
 }}
 
+{{opracowanie
+- [[koszule-tingtangowcow|Koszule tingtangowców]] — przy wejściu do kasyna: dwóch w szeregu i dwóch jako wsparcie, wszyscy przy pozycji 11.
+}}
+
+

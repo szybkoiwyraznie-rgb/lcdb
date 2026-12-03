@@ -45,3 +45,7 @@ W Zaułkach zatyka Don Quixote'owi „rycerze z Limbus” jeszcze przed pierwszy
 {{opracowanie
 Dopowiada jednym zdaniem to, co Saude rozwija: „Ostatni przystanek hazardzistów” ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
+
+{{opracowanie
+Wydaje Kanister życzeń — Osobliwość J Corp. pożerającą życzenia i magazynującą je jako energię — i powierza go Dante'emu z dwoma powodami: pokerowa twarz zegara oraz niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny” niż Grzesznicy ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[osobliwosc|Osobliwość]]; [[dante|Dante]]).
+}}

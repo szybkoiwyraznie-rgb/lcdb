@@ -135,6 +135,10 @@ Właściciel lombardu zatrzymuje wzrok na jego głowie („Ten tu zegarowy łeb 
 Czyta plan z koperty i streści go w myślach, policza Grzeszników, gdy Saude mówi o „bohaterach”, i na koniec wydaje rozkaz: „Na razie wszyscy na zewnątrz!”. Tingangowiec wskazuje jego głowę: „Czerwony… zegarowy łeb…” — jedyny taki w okolicy ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+Przyznaje: „Chyba jeszcze nigdy tak bardzo nie chciałem wygrać”. Odbiera od Effie Kanister życzeń — Osobliwość J Corp. — z dwóch powodów: „przy stole do gry najważniejsza jest pokerowa twarz” i niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny”; kiwa ciężkim sercem i przykleja naklejkę-tatuaż na rękę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[effie|Effie]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
 ## Relacje
 
 {{opracowanie

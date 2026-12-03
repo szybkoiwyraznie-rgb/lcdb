@@ -17,6 +17,8 @@ Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore
 
 Dostawa LC_2_6 przyniosła wpis encyklopedii **bez znacznika** — samodzielny blok `### Skrzydła` z samymi cytatami `> …`, po zestawieniu przeciwników oddzielonym zwykłym `---`. Rozpoznanie rozszerzone: blok `### Tytuł` (nie `### Etap`), którego cała treść to cytaty `> …`, też jest sekcją `encyklopedia` — dzięki temu miękka granica `---` rozdziela go od bloku przeciwników różnego rodzaju. Znacznik `--- ENCYKLOPEDIA ---` pozostaje preferowaną formą; obie formy trafiają do archiwum `…-encyklopedia.md` i na karty pojęć.
 
+Dostawa LC_2_7 (2026-12-03) potwierdza: hasło o organizacji — `### Lobotomy Corporation` — trafia na kartę, która jest właścicielem tematu (tu: frakcja `lobotomy-corporation`), a nie na pojęcie. Liczy się właściciel tematu, nie typ strony; bramka pokrycia sprawdza wszystkie karty bez względu na typ.
+
 ## Konsekwencje
 
 - `npm run dostawa -- <plik> --zapisz` zapisuje sekcje encyklopedii bez zatrzymania; archiwa lądują w `rozgrywka/zapisy/RRRR-MM-DD-NNN-<rdzeń>-encyklopedia.md`.

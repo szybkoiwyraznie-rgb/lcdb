@@ -152,6 +152,10 @@ Na Ulicy Lombardów rozbija „rodzinę” Tingtangowców („Bo muszą jakoś w
 W Zaułkach powala trzeciego tingtangowca „po tych swoich wykrętach”, brzydzi się „rodziną” gangu i konstatuje: „koniec końców i tak masz nas za śmieci”. Przy planie Saude pyta, czy przebieranie się za tingtangowców to na pewno najlepszy pomysł ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
 }}
 
+{{opracowanie
+Przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
 ## Relacje
 
 {{opracowanie

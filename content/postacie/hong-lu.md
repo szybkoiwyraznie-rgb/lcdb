@@ -83,6 +83,10 @@ Rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”) i wsp
 Rusza z Heathcliffem „przy tej wieży z aut” na złomowisko, a przy planie Saude wskakuje w przebranie tingtangowca bez mrugnięcia okiem ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[heathcliff|Heathcliff]]).
 }}
 
+{{opracowanie
+Cieszy się przebraniem: „Nic nie szkodzi. Zawsze chciałem chociaż raz włożyć coś takiego. Zupełnie jakbyśmy kręcili film.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
 ## Relacje
 
 {{opracowanie

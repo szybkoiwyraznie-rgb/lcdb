@@ -99,6 +99,10 @@ Gdy broń tingtangowców wychodzi z pazuchy, proponuje rozwiązanie bez ucieczki
 Jednym ciosem powala pierwszego tingtangowca w Zaułkach Dystryktu 10 — drugi pada od Yi Sanga, trzeci od Ishmael ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+Domaga się koszuli od Effie („Zamień się ze mną. Dawaj.”), słyszy odmowę — „t-to szyte na miarę” — i odrzuca samo przebranie: „Nie mam ochoty. Takie rzeczy to dla tchórzy.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
 ## Relacje
 
 {{opracowanie

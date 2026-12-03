@@ -1,3 +1,9 @@
+## 2026-12-03 — Kanister życzeń, Szef gangu Tingtang
+
+Nowa scena [[koszule-tingtangowcow|Koszule tingtangowców]] (Etap 2-7): Grzesznicy pokonują szefa gangu Tingtang przy wejściu do kasyna, Gregor po raz pierwszy mówi wprost „jesteśmy z Limbus Company”, a Effie powierza Dante'emu [[moc-zyczen|Kanister życzeń]] — Osobliwość J Corp., która pożera życzenia i magazynuje je jako energię. Zdobyte koszuli tingtangowców stają się przebraniem: „państwo są tingtangowcami, a my krupierami”.
+
+Nowa karta przeciwnika [[szef-gangu-tingtang|Szef gangu Tingtang]] — boss przy wejściu do kasyna, którego koszula trafia w ręce Grzeszników. Encyklopedia na karcie [[lobotomy-corporation|Lobotomy Corporation]]: dawne Skrzydło Gniazda L, Białe Noce i Ciemne Dni, ruiny filii z rzeczami „najgroźniejszymi” w środku. Epizod [[kanister-zyczen|Kanister życzeń]] zamknięty, drzwi kasyna otwarte. Nowe wpisy w [[skarb-u-kresu-piekla|Skarb u kresu piekła]].
+
 ## 2026-12-03 — Wieża z aut, Skrzydła
 
 Nowa scena [[wejscie-do-kasyna|Wejście do kasyna]] (Etap 2-6): Grzesznicy docierają do wieży z aut — dawnego wejścia do kasyna i trampoliny, z której gang Tingtang wybił się na handel autami. Saude i Effie opowiadają o ostatnim przystanku hazardzistów, Tingtangowiec nielubiący fasoli wzywa ich do odpowiedzi, a Don Quixote kończy przedstawienie zdaniem „Jesteśmy z Limbu…!” w niezręcznej ciszy.
