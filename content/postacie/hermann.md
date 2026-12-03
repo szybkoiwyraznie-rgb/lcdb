@@ -37,15 +37,15 @@ Nie wiadomo, kim jest Hermann dla Gregora ani jaką zdolność mu dała. Tomah n
 }}
 
 {{model pewnosc=65 pytanie="Czy prezent Hermann to sama operacja z piętnastych urodzin Gregora?"
-W koszmarze operacji kobiecy głos cieszy się: „Nareszcie się udało. Wiedziałam. Operacja się powiodła”, a potem składa życzenia: „Ach, właśnie. Wszystkiego najlepszego z okazji piętnastych urodzin!”. Tomah mówi wprost, że operował go „osobiście dyrektorka Hermann”. Na Linii obrony Hermann pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” — prezent był więc dany przy okazji, która miała znaczenie. Jeśli dniem operacji były piętnaste urodziny, zdolność jest prezentem urodzinowym od Hermann. Przeciw: prezent mógł być czymś innym, danym później — „Ta zdolność to wcale nie wszystko, co ci dałam”.
+W koszmarze operacji kobiecy głos cieszy się: „Nareszcie się udało. Wiedziałam. Operacja się powiodła”, a potem składa życzenia: „Ach, właśnie. Wszystkiego najlepszego z okazji piętnastych urodzin!”. Tomah mówi wprost, że operowała go „osobiście dyrektorka Hermann”. Na Linii obrony Hermann pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” — prezent był więc dany przy okazji, która miała znaczenie. Jeśli dniem operacji były piętnaste urodziny, zdolność jest prezentem urodzinowym od Hermann. Przeciw: prezent mógł być czymś innym, danym później — „Ta zdolność to wcale nie wszystko, co ci dałam.”.
 }}
 
 {{model pewnosc=60 pytanie="Czy Hermann była dyrektorką G Corp.?"
-Tomah — żołnierz G Corp. z działu konserwacji biomimetyki — woła ją „dyrektorka Hermann, najlepsza z najlepszych” i chce, by Gregor walczył „ze sztandarem G Corp.”. Zna ją z czasów, gdy sam był szeregowym, i operację Gregora nazywa jej osobistym dziełem. Hermann mówi o zdolnościach jak o prezentach i przychodzi po nie osobiście: „My… potrzebujemy Gałęzi, a wy… potraficie je znajdować”. Opowieść nie podaje jej stanowiska ani nazwy działu.
+Tomah — żołnierz G Corp. z działu konserwacji biomimetyki — nazywa ją „dyrektorka Hermann, najlepsza z najlepszych” i chce, by Gregor walczył „ze sztandarem G Corp.”. Zna ją z czasów służby, a operację Gregora przedstawia jako jej osobiste dzieło. Hermann mówi o wszczepionej zdolności jak o własnym podarunku i przychodzi po Złote Gałęzie na czele nowej grupy („My… potrzebujemy Gałęzi, a wy… potraficie je znajdować.”). Opowieść nie podaje jednak, czym zajmuje się obecnie po upadku dawnego G Corp.
 }}
 
 {{model pewnosc=40 pytanie="Czy wyprawa Hermann dowiedziała się o Grzesznikach, zanim ich zobaczyła?"
-Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głosy „???” — „Szukaliście Gałęzi?” i „Okazja, po którą nikt nie sięgnął, po prostu przepada.”. Opowieść nie przypisuje ich żadnej postaci. Hermann przyszła po gałęź i potrafi mówić z dystansem: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Jeśli ktoś z jej grupy wiedział o Grzesznikach zawczasu, przyszli tu nie po przypadek. Przeciw: Hermann mogła mówić dopiero po tym, jak ich zobaczyła.
+Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głosy „???” — „Szukaliście Gałęzi?” i „Okazja, po którą nikt nie sięgnął, po prostu przepada.”. Opowieść nie przypisuje ich żadnej postaci. Hermann przyszła po gałąź i przemawia z góry: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Jeśli jej grupa śledziła poczynania Limbus Company, zjawili się w filii nie przypadkiem. Przeciw: mogła ocenić sytuację dopiero wtedy, gdy zastała Grzeszników przed fałszywym jabłkiem.
 }}
 
 ## Relacje
@@ -55,9 +55,9 @@ Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głos
 }}
 
 {{opracowanie
-**[[yi-sang|Yi Sang]], [[hong-lu|Hong Lu]], [[gubo|Gubo]], [[jia-huan|Jia Huan]].** Stoją razem z nią przy Złotej Gałęzi. Gubo odpowiada Yi Sangowi: „Tak. Niewiele ich już zostało.”, a Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”. Outis komentuje: „Istny zjazd po latach”. Jia Huan kończy spotkanie: „No, dość tych powitań.” i klaszcze dwa razy.
+**[[gubo|Gubo]] i [[jia-huan|Jia Huan]].** Towarzyszą jej po tej samej stronie przy odebraniu Złotej Gałęzi i wymieniają krótkie słowa z dawnymi znajomymi wśród Grzeszników — [[yi-sang|Yi Sangiem]] oraz [[hong-lu|Hong Lu]] — co Outis kwituje jako „Istny zjazd po latach.”, zanim Jia Huan kończy spotkanie dwoma klaśnięciami.
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Jej głowa spada na ziemię, „To nie Gregor ją ściął.”, a Hermann trąca ją stopą. Z ust Yuri wypada „jasno lśniąca złota gałązka” — tym, po co przyszli.
+**[[yuri|Yuri]].** Jej głowa spada na ziemię („To nie Gregor ją ściął.”), a Hermann trąca ją stopą; z ust Yuri wypada „jasno lśniąca złota gałązka” — to, po co przyszła jej grupa.
 }}

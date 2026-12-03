@@ -31,16 +31,16 @@ Gdy Grzesznicy wracają na to samo pole, Tomah mówi prawie to samo co wcześnie
 }}
 
 {{model
-Po przemianie Tomaha opowieść kończy się przed walką. W tym miejscu stoją Wspominani weterani: zrozpaczonego, zbłąkanego i skorodowanego ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]]; [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]]). Tomah też jest ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
+Po przemianie Tomaha opowieść kończy się przed walką. W tym miejscu stoją wspominani weterani: zrozpaczony, zbłąkany i skorodowany ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]]; [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]]). Tomah też jest ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
 }}
 
 
 {{opracowanie
-Na koniec Canto I Tomah pojawia się po raz trzeci, ale nie zaczyna od rozkazu. Dante przepowiada: „Teraz pewnie wyskoczy Tomah i zacznie nas łapać za kołnierze…”, a Tomah mówi: „…Nie.”, unosi palec i błaga: „Ratujcie mnie. Nie chcę umierać.”. Potem „rozprysnął się nam przed oczami. Nie został po nim nawet ślad” ([[ratujcie-mnie|Ratujcie mnie]]).
+Pod koniec Canto I Tomah pojawia się po raz trzeci, ale nie zaczyna już od rozkazu. Dante przewiduje: „Teraz pewnie wyskoczy Tomah i zacznie nas łapać za kołnierze…”, a Tomah mówi cicho: „…Nie.”, drżącym głosem błaga: „Ratujcie mnie. Nie chcę umierać.” — po czym rozpryskuje się przed oczami Grzeszników bez śladu ([[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
 {{model pewnosc=55 pytanie="Czy trzeci Tomah — ten, który prosi o ratunek — jest najprawdziwszy?"
-W Głębi Jaźni Tomah pojawia się trzy razy: najpierw rozkazem („Oszaleliście? Szybko do schronu!”), potem powtórką z jednym słowem zmienionym („sąsiednie Gniazdo” zamiast „sąsiedniego posterunku”), na koniec błaganiem: „Ratujcie mnie. Nie chcę umierać.” — i znika bez śladu. Serce Gregora przerabia towarzyszy po swojemu, ale ostatnia wersja nie pasuje ani do żołnierza, ani do dumy szeregowego: pasuje do człowieka, który wie, że zaraz zniknie. Jeśli serce dokłada prawdy, to ta prawda jest o Tomahu, nie o polu bitwy.
+W Głębi Jaźni Tomah staje przed drużyną trzy razy: najpierw z naglącym rozkazem („Oszaleliście? Szybko do schronu!”), potem z niemal identyczną kwestią zakończoną owadzią przemianą, a na końcu z bezbronnym błaganiem: „Ratujcie mnie. Nie chcę umierać.” — po czym znika bez śladu. Serce Gregora przekształca dawnych podkomendnych w potwory z poczucia winy, lecz ostatnie słowa nie pasują ani do propagandy G Corp., ani do groźnego wroga: brzmią jak lęk zwykłego żołnierza przed śmiercią na froncie. Przeciw: cała przestrzeń należy do Głębi Jaźni Gregora, więc także to błaganie może wyrażać rozpacz samego wspominającego, a nie zapamiętane słowa Tomaha.
 }}
 
 ## Relacje

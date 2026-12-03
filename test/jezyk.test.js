@@ -18,7 +18,8 @@ import { fileURLToPath } from 'node:url';
 import { zbudujDane } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
-import { hrefDlaSlug, hrefListy } from '../src/lcdb/links.js';
+import { hrefDlaSlug, hrefListy, hrefPodrozy } from '../src/lcdb/links.js';
+import { rozdzialyPostaci } from '../src/lcdb/render-podroz.js';
 import { TYPY_STRON } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -42,11 +43,17 @@ export const ZAKAZANE_WZORCE = [
   { re: /\bfal(?:a|i|ę|ą)\s+\d/i, powod: 'zakaz mówienia o falach przeciwników' },
   { re: /\bodpornoś(?:ć|ci)\s*[×x]/i, powod: 'zakaz mnożników obrażeń' },
   // Opisy ciosów przeciwników (ADR 0019 p. 7): kolor grzechu nic nie wnosi (wskazówka właściciela 2026-12-03)
-  { re: /\bw kolorze (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)\b/, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
-  { re: /\bgrzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)\b/, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
-  // Katalog Tożsamości (ADR 0022): z katalogu bierzemy opis, kwestie i nazwy — nigdy jego rachunków.
+  { re: /(?<![\p{L}\p{N}])w kolorze (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)(?![\p{L}\p{N}])/u, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
+  { re: /(?<![\p{L}\p{N}])grzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)(?![\p{L}\p{N}])/u, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
+  { re: /(?<![\p{L}\p{N}])z (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)(?![\p{L}\p{N}])/u, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
+  { re: /\bGrzech wyróżniony\b/, powod: 'zakaz parametrów grzechu z katalogu Tożsamości' },
+  // Katalog Tożsamości i zestawienia (ADR 0019 p. 7, ADR 0022): bez rachunków i etykiet ekranu gry.
   { re: /\bpasywk\w*/i, powod: 'zakaz żargonu zdolności stałych z katalogu Tożsamości' },
-  { re: /\bLicznik(?:a|iem)? Zatonięcia\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
+  { re: /\bEX CLEAR\b/, powod: 'zakaz etykiet sytuacji z ekranu gry' },
+  { re: /\bpoz\.\s*\d+\b/i, powod: 'zakaz poziomów przeciwników z zestawień' },
+  { re: /\b(?:Wzrost|Spadek) Mocy Ataku\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
+  { re: /\bLicznik(?:a|iem)? (?:Zatonięcia|Rozerwania|Wstrząsu|Oddechu|Krwawienia|Poparzenia)\b/i, powod: 'zakaz statusów walki z katalogu Tożsamości' },
+  { re: /\bencyklopedi\w*\s+gry\b/i, powod: 'zakaz mówienia o grze jako grze' },
 ];
 
 
@@ -83,10 +90,17 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
   dane.coNowegoDziennik = wynik.coNowegoDziennik;
   globalThis.LCDB_DATA = dane;
 
+  const podstronyPodrozy = Object.values(dane.strony)
+    .filter((s) => s.typ === 'postac')
+    .flatMap((s) => rozdzialyPostaci(s).rozdzialy.map(({ rozdzial }) => hrefPodrozy(s.slug, rozdzial.slug)));
+  const stronyArchiwum = (dane.coNowegoDziennik?.archiwum ?? []).map((a) => `#/co-nowego/archiwum/${a.numer}`);
+
   const trasy = [
     '#/', '#/chronologia', '#/rozdzialy', '#/grzesznicy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
     ...TYPY_STRON.map((t) => hrefListy(t)),
     ...Object.values(dane.strony).map((s) => hrefDlaSlug(s.slug, s.typ)),
+    ...podstronyPodrozy,
+    ...stronyArchiwum,
   ];
 
   const bledy = [];

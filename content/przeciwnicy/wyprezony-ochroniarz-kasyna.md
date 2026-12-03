@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: wyprezony-ochroniarz-kasyna
 tytul: Wyprężony ochroniarz kasyna
-streszczenie: "Wyprężony ochroniarz kasyna — pierwszy z ochroniarzy, którzy ruszają na Grzeszników po jackpotzie. Wykrywa intruza, zatrzymuje „Ani drgnij!” i dobija bólem „Zaboli!”."
+streszczenie: "Wyprężony ochroniarz kasyna — pierwszy z ochroniarzy, którzy ruszają na Grzeszników po jackpocie. Uderza okrzykami Wykryto intruza!, Ani drgnij! i Zaboli!."
 dzielnice: [dystrykt-10]
 frakcje: [j-corp]
 postacie: [heathcliff]
@@ -13,15 +13,15 @@ utworzono: 2026-12-03
 ## Opis
 
 {{opracowanie
-Ochroniarz Kasyna J Corp., który rusza na Grzeszników, gdy automat sypie jackpotem przy samym wejściu. Pierwszy wzywa do dokumentów („Chwileczkę, proszę tam…”), a potem wykonuje rozkazy: „Wykryto intruza!” i „Ani drgnij!”. Heathcliff pyta go wprost, czy „wygrać w kasynie to zbrodnia” — ochroniarz nie ma na to odpowiedzi, tylko rozkazy ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[heathcliff|Heathcliff]]; [[j-corp|J Corp.]]).
+Ochroniarz pilnujący sali kasyna w Dystrykcie 10, który podchodzi do Grzeszników, gdy automat sypie jackpotem zaraz po ich wejściu. Najpierw służbiście żąda dokumentów („Chwileczkę, proszę tam…”, „Poproszę o dokumenty.”), a gdy wybucha starcie, naciera z okrzykami zapisanymi w nazwach ciosów: Wykryto intruza! i Ani drgnij!. [[heathcliff|Heathcliff]] pyta go z oburzeniem, czy „Wygrać w kasynie to zbrodnia?” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
 ## Ciosy
 
 {{opracowanie
-- **„Wykryto intruza!”** — uderzenie, dwie monety.
-- **„Ani drgnij!”** — uderzenie, jedna moneta.
-- **„Zaboli!”** — uderzenie, trzy monety.
+- **Wykryto intruza!** — uderzenie, dwie monety.
+- **Ani drgnij!** — uderzenie, jedna moneta.
+- **Zaboli!** — uderzenie, trzy monety.
 }}
 
 ## Starcia
@@ -29,5 +29,5 @@ Ochroniarz Kasyna J Corp., który rusza na Grzeszników, gdy automat sypie jackp
 ### Canto II
 
 {{opracowanie
-- [[jackpot-w-kasynie|Jackpot w kasynie]] — przy Automatach do gry: trzech w szeregu i dwóch jako wsparcie, wszyscy przy pozycji 10.
+- [[automaty-do-gry|Automaty do gry]] — na pierwszym poziomie kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]): trzech na początku potyczki i dwóch kolejnych jako wsparcie.
 }}

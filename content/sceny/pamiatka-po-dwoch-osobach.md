@@ -5,7 +5,7 @@ tytul: Pamiątka po dwóch osobach
 epizod: etap-filia-d-02
 numer_sceny: "1-11s"
 kolejnosc: 38
-streszczenie: "Vergilius wita Grzeszników na Mefistofelesem z wyrzutem, że dali odebrać Złotą Gałąź sprzed nosa. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie, a Vergilius pyta, po co wysyłał dwanaście osób tam, gdzie nic nie grozi. Sekcja Operacji Specjalnych 4 wchodzi pod ziemię, żeby odzyskać resztki E.G.O i Anomalii. Gregor wiesza przy przedniej szybie maskę — pamiątkę po dwóch osobach, w tym po siostrze w wieku Yuri — i autobus rusza dalej."
+streszczenie: "Vergilius wita Grzeszników w Mephistophelesie z wyrzutem, że dali sobie odebrać Złotą Gałąź sprzed nosa. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie, a Vergilius pyta, po co wysyłał dwanaście osób tam, gdzie nic nie grozi. Sekcja Operacji Specjalnych 4 wchodzi pod ziemię, żeby odzyskać resztki E.G.O i Anomalii. Gregor wiesza przy przedniej szybie maskę — pamiątkę po dwóch osobach, wspominając siostrę w wieku Yuri — i autobus rusza dalej."
 zapis: rozgrywka/zapisy/2026-12-01-052-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [vergilius, dante, faust, gregor, outis, charon, ishmael, sinclair, rodion]
 dzielnice: [dystrykt-4]
@@ -115,19 +115,19 @@ a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdob
 }}
 
 {{opracowanie
-Faust tłumaczy moje słowa Vergiliusowi, a ten pyta: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Dante zatrudnił Fikserów w biurze Yuri na zlecenie Vergiliusa — to samo zdanie padło w [[etap-yuri|Etapie 1-5]]. Vergilius więc nie tylko wiedział o niebezpieczeństwie, ale sam dobierał skład wyprawy ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+Faust spokojnie przekazuje słowa Dantego Vergiliusowi, a ten pyta: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Przewodników z biura Yuri sprowadzono specjalnie przed zejściem do ruin ([[pierwszy-loch|Pierwszy loch]]; [[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Vergilius więc nie tylko spodziewał się zagrożenia, ale z góry znał stawkę wyprawy ([[kim-jest-vergilius|Kim jest Vergilius?]]).
 }}
 
 {{opracowanie
 ### Braterstwo broni
 
-[[gregor|Gregor]] odbiera winę od Dantego: „Daj spokój, szefie. To moja wina. Jak już chcesz kogoś zbesztać, to mnie…”. Vergilius odpowiada: „Wspaniale. Ledwie się poznaliście, a już czuć od was braterstwo broni.”, i dodaje, że krycie cudzych wpadek nie przesłoni „braku kompetencji”. To jego sposób na naukę: pochwala, żeby zaraz przypomnieć o słabości ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+[[gregor|Gregor]] bierze winę na siebie: „Daj spokój, szefie. To moja wina. Jak już chcesz kogoś zbesztać, to mnie…”. Vergilius odpowiada: „Wspaniale. Ledwie się poznaliście, a już czuć od was braterstwo broni.”, i dodaje, że krycie cudzych wpadek nie przesłoni „braku kompetencji” ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
 {{opracowanie
 ### Druga grupa
 
-Faust przekazuje wiadomość: „Sekcja Operacji Specjalnych 4 zespołu After weszła pod ziemię. Przystępują do operacji.”. Vergilius każe im „odzysk chociaż to, co zostało z E.G.O i Anomalii”, ale przyznaje: „Choć to, co najważniejsze, esencję, straciliśmy.”. [[outis|Outis]] broni Dantego: „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”, a Vergilius kończy: „Wystarczy. W końcu nie tak całkiem się mylisz.”. Między nim a Faust „jakby przebiegało dziwne napięcie”.
+Faust przekazuje wiadomość: „Sekcja Operacji Specjalnych 4 zespołu After weszła pod ziemię. Przystępują do operacji.”. Vergilius liczy, że „odzyskają chociaż to, co zostało z E.G.O i Anomalii”, ale przyznaje: „Choć to, co najważniejsze, esencję, straciliśmy.”. [[outis|Outis]] broni Dantego: „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”, a Vergilius kończy: „Wystarczy. W końcu nie tak całkiem się mylisz.”. Między nim a Faust „jakby przebiegało dziwne napięcie”.
 }}
 
 {{opracowanie
@@ -151,9 +151,9 @@ Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Char
 }}
 
 {{model pewnosc=65 pytanie="Czy Vergilius wiedział o drugiej grupie i wystawił Grzeszników na próbę?"
-Dante stawia sprawę wprost: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?”. Vergilius nie zaprzecza — odpowiada pytaniem: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.” Dante zarzuca mu więc własny plan: to Vergilius zlecił najem Fikserów w biurze Yuri i dobierał skład wyprawy. Wcześniej sam kazał nie ufać Fikserom, których sam sprowadził, i kończy „Przeceniłem was?”, a między nim a Faust „jakby przebiegało dziwne napięcie”. Najprościej: wiedział i chciał zobaczyć, jak Grzesznicy poradzą sobie z konkurencją. Przeciw: równie dobrze mógł nie wiedzieć o drugiej grupie, a o wynajmie mówić w ogóle o Fikserach.
+Dante stawia sprawę wprost: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?”. Vergilius nie zaprzecza — odpowiada pytaniem: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Wcześniej sam kazał nie polegać na wynajętych Fikserach ([[slowko-na-stronie|Słówko na stronie]]), a między nim a Faust „jakby przebiegało dziwne napięcie”. Najprościej przyjąć, że liczył się z obecnością konkurencji i chciał sprawdzić Grzeszników w boju. Przeciw: mógł wiedzieć tylko ogólnie o zagrożeniach w ruinach filii, a nie konkretnie o grupie Hermann.
 }}
 
-{{model pewnosc=55 pytanie="Czy „pamiątka po dwóch osobach” to maska po Ayi i pamięć siostry — po dwóch osobach, które odeszły?"
-Maska przy szybie to najpierw „pamiątka po pani Ayi”, którą nosiła Yuri. Gregor powiesił ją jako „Pamiątkę po dwóch osobach” i dodał: „Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Słowo „miałem” i nagłe porównanie z Yuri sugerują, że siostra odeszła — a Yuri przypomniała ją w chwili, gdy sama omal nie odeszła: połknięta przez Anomalię. „Po dwóch osobach” pasuje więc do Ayi i siostry — tych, które nie wróciły. Yuri wróciła. Przeciw: sam gest dotyczy maski, a maska przeszła przez ręce Ayi i Yuri — dwie osoby, między którymi wisiała.
+{{model pewnosc=55 pytanie="Kogo obejmuje „pamiątka po dwóch osobach” — Ayę i Yuri czy Yuri i siostrę Gregora?"
+Maska przeciwgazowa należała najpierw do [[aya|Ayi]], a po jej śmierci nosiła ją [[yuri|Yuri]] jako „pamiątkę po pani Ayi” — obie zginęły w filii D-02 ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]; [[jednym-kosem|Jednym kęsem]]). Wieszając maskę przy szybie, Gregor nazywa ją „Pamiątką po dwóch osobach” i zaraz dodaje: „Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Dosłownie maska została po dwóch poległych przewodniczkach, ale dopowiedzenie w czasie przeszłym zdradza, że śmierć Yuri otworzyła w Gregorze także dawną stratę siostry.
 }}

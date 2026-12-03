@@ -32,7 +32,7 @@ Hermann trąca stopą głowę Yuri leżącą na ziemi.
 }}
 
 {{opracowanie
-W filii D-02, gdy Yuri rozpluwa złotą gałązkę, odzywają się nieznani: „Szukaliście Gałęzi?”. Z tłumu wyłania się [[hermann|Hermann]] i stawia warunki: oni potrzebują Gałęzi, Grzesznicy potrafią je znajdować, Grzesznicy nie umierają, ale „my… będziemy was zabijać”. Z nią stoją [[gubo|Gubo]], którego zna [[yi-sang|Yi Sang]], i [[jia-huan|Jia Huan]], brat [[hong-lu|Hong Lu]] — dawne znajomości ze Skrzydeł. „Złotą Gałąź bezpiecznie zabierzemy sami”, mówi Hermann, i Gregor traci gałąź sprzed nosa. Spotkanie kończy Jia Huan: dwa klaśnięcia i czerń ([[prezent-dla-syna|Prezent dla syna]]).
+W filii D-02, gdy głowa [[yuri|Yuri]] wypluwa złotą gałązkę, odzywają się nieznani: „Szukaliście Gałęzi?”. Z tłumu wyłania się [[hermann|Hermann]] i stawia warunki: jej ludzie potrzebują Gałęzi, Grzesznicy potrafią je znajdować, Grzesznicy nie umierają, ale „my… będziemy was zabijać”. Towarzyszą jej [[gubo|Gubo]], dawny znajomy [[yi-sang|Yi Sanga]], oraz [[jia-huan|Jia Huan]], starszy brat [[hong-lu|Hong Lu]]. „Złotą Gałąź bezpiecznie zabierzemy sami”, mówi Hermann, i oddział traci gałąź sprzed nosa. Spotkanie kończy Jia Huan: dwa klaśnięcia i zapadająca czerń ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 ## Druga grupa

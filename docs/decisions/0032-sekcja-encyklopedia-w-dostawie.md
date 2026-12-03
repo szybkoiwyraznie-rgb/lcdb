@@ -4,7 +4,7 @@ Status: przyjęta (2026-12-02)
 
 ## Kontekst
 
-Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore świata przedstawionego: wpis „Miasto i Gniazda” opisujący strukturę Miasta, Dystryktów i Gniazd. wcześniejsze rodzaje archiwów (`fabula`, `wskazowki`, `piosenka`, `przeciwnicy`, `akta`, `notatki`, `tozsamosc`) nie miały miejsca na taki materiał — `rozdzielDostawe` zatrzymywał się na nieznanej sekcji i cała dostawa pozostawała niezapisana. Zgodnie z ADR 0020 nowy rodzaj materiału wymaga jawnej decyzji: reguły w `src/lcdb/dostawa.js` i niniejszego ADR.
+Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore świata przedstawionego: wpis „Miasto i Gniazda” opisujący strukturę Miasta, Dystryktów i Gniazd. Wcześniejsze rodzaje archiwów (`fabula`, `wskazowki`, `piosenka`, `przeciwnicy`, `akta`, `notatki`, `tozsamosc`) nie miały miejsca na taki materiał — `rozdzielDostawe` zatrzymywał się na nieznanej sekcji i cała dostawa pozostawała niezapisana. Zgodnie z ADR 0020 nowy rodzaj materiału wymaga jawnej decyzji: reguły w `src/lcdb/dostawa.js` i niniejszego ADR.
 
 ## Decyzja
 

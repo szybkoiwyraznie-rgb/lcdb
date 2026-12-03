@@ -12,7 +12,8 @@ import { fileURLToPath } from 'node:url';
 import { zbudujDane } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
-import { hrefDlaSlug, hrefListy } from '../src/lcdb/links.js';
+import { hrefDlaSlug, hrefListy, hrefPodrozy } from '../src/lcdb/links.js';
+import { rozdzialyPostaci } from '../src/lcdb/render-podroz.js';
 import { TYPY_STRON } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -41,10 +42,17 @@ test('zbudujDane przechodzi bez ani jednego naruszenia niezmienników kroniki', 
 test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istniejących elementów', () => {
   const { dane } = przygotujPelneDane();
 
+  const podstronyPodrozy = Object.values(dane.strony)
+    .filter((s) => s.typ === 'postac')
+    .flatMap((s) => rozdzialyPostaci(s).rozdzialy.map(({ rozdzial }) => hrefPodrozy(s.slug, rozdzial.slug)));
+  const stronyArchiwum = (dane.coNowegoDziennik?.archiwum ?? []).map((a) => `#/co-nowego/archiwum/${a.numer}`);
+
   const adresy = new Set([
     '#/', '#/chronologia', '#/rozdzialy', '#/grzesznicy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
     ...TYPY_STRON.map((t) => hrefListy(t)),
     ...Object.values(dane.strony).map((s) => hrefDlaSlug(s.slug, s.typ)),
+    ...podstronyPodrozy,
+    ...stronyArchiwum,
     ...Object.keys(dane.tagi).map((t) => `#/tag/${encodeURIComponent(t)}`),
   ]);
 

@@ -28,15 +28,15 @@ W Etapie 1-10 [[vergilius|Vergilius]] bierze [[dante|Dantego]] na stronę, gdy w
 }}
 
 {{opracowanie
-W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza.
+W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|Grzesznik LCB]]. Jej ciosy nazywają się jak ruchy malarza.
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem najwięcej z całego Canto I, i niemal każdy z nowym przydomkiem. Na początku stają [[wsciekly-weteran|Wściekły]], [[zdziwiony-weteran|Zdziwiony]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry weterani]]. W trakcie walki dochodzą jako wsparcie dwaj [[podly-weteran|Podli]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]]. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona, czyli zasłona.
+Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem najwięcej z całego Canto I, i niemal każdy z nowym przydomkiem. Na początku stają [[wsciekly-weteran|Wściekły]], [[zdziwiony-weteran|Zdziwiony]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] weterani. W trakcie walki dochodzą jako wsparcie dwaj [[podly-weteran|Podli]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]]. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona, czyli zasłona.
 }}
 
 {{opracowanie
-Opowieść stawia w tym etapie przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Zestawienie etapu pokazuje zaś samych weteranów, bez zbirów.
+Wcześniej, przy autobusie w etapie 1-8, głos zabierali dwaj „żołnierze z robaczymi głowami”, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed samą filią naprzeciw oddziału stają już sami weterani, bez ulicznych zbirów.
 }}

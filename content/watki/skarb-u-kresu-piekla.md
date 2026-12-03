@@ -4,10 +4,10 @@ slug: skarb-u-kresu-piekla
 tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
-postacie: [vergilius, dante, faust, gregor, rodion, yuri]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, zemsta-tingtangowcow, przebrania-za-tingtangowcow, wejscie-do-kasyna, koszule-tingtangowcow, jackpot-w-kasynie]
+postacie: [vergilius, dante, faust, gregor, rodion, yuri, hermann, saude, effie]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, zemsta-tingtangowcow, przebrania-za-tingtangowcow, wejscie-do-kasyna, koszule-tingtangowcow, jackpot-w-kasynie]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy, kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
+epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy, etap-filia-d-02, kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
 konteksty: [boska-komedia, zlota-galaz]
 pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
@@ -71,4 +71,10 @@ W Etapie 1-8 okazuje się, że Grzesznicy nie są jedynymi, którzy szukają ska
 
 {{opracowanie
 W Etapie 1-9 Grzesznicy stają u wejścia do pierwszej [[filie-l-corp|filii]]: „schody w dół” prowadzą z rozpadającego się magazynu. [[vergilius|Vergilius]], który wyznaczył im cel, zostaje w autobusie, a do lochu prowadzą trzej przewodnicy, [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Droga do [[zlote-galezie|Złotych Gałęzi]] zaczyna się bez przewodnika, który obiecał skarb.
+}}
+
+## Pierwsza utracona Gałąź i droga do kasyna
+
+{{opracowanie
+W finale [[etap-filia-d-02|Filii D-02]] pierwsza Złota Gałąź wyłania się dopiero po przejściu [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] i śmierci [[yuri|Yuri]], lecz zanim Grzesznicy zdołają ją podnieść, przejmuje ją grupa [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). [[vergilius|Vergilius]] wyznacza wtedy drugi cel w [[dystrykt-10|Dystrykcie 10]]: Gałąź ukrytą w [[podziemia-kasyna|podziemiach kasyna]] w [[j-corp|J Corp.]], gdzie [[faust|Faust]] przyznaje, że pierwsze zadanie od początku zakładało porażkę, a oddział wspólnie z [[saude|Saude]] i [[effie|Effiem]] z [[lcc|LCCB]] przebija się przez [[gang-tingtang|gang Tingtang]] na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[punkt-zbiorki|Punkt zbiórki]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}

@@ -21,5 +21,5 @@ a światła były tak jaskrawe, że niektórzy Grzesznicy osłaniali oczy dłoni
 }}
 
 {{opracowanie
-Pierwszy poziom Kasyna J Corp., w którym Grzesznicy lądują w przebraniach tingtangowców. Rozgardiasz automatów, jaskrawe światła i ochroniarze, którzy z przyzwyczajenia skłaniają głowy na widok strojów — miejsce robi wszystko, by nie zwracać uwagi na nic poza grą. To tu Dante przypadkowo naciska guzik i wygrywa jackpot, a plan przebrania rozpada się na Ryōshū, która „nie nosi cudzych łachów” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[j-corp|J Corp.]]; [[dystrykt-10|Dystrykt 10]]).
+Pierwszy poziom kasyna w [[dystrykt-10|Dystrykcie 10]], na który Grzesznicy wchodzą w koszulach odebranych [[gang-tingtang|gangowi Tingtang]], podczas gdy [[saude|Saude]] i [[effie|Effie]] zabierają [[rodion|Rodion]] do wymiany żetonów. Wśród jaskrawych świateł, przesadnie radosnych melodyjek i gości o „martwym spojrzeniu” ochroniarze z przyzwyczajenia kłaniają się strojom gangu — dopóki [[don-quixote|Don Quixote]] nie wrzuci do automatu Monety na pokaz, a [[dante|Dante]] z naklejką [[moc-zyczen|Mocy Życzeń]] na ręce nie wciśnie przycisku i nie rozbije głównej wygranej. Zaalarmowani strażnicy od razu zauważają też [[ryoshu|Ryōshū]], która weszła do środka bez przebrania ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[j-corp|J Corp.]]).
 }}

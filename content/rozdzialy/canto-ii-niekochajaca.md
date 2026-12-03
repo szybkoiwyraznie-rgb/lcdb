@@ -9,8 +9,8 @@ czas_akcji: "984-01"
 numer: 3
 status: w-toku
 epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
-dzielnice: [dystrykt-10]
-frakcje: [limbus-company, j-corp, lcc, gang-tingtang, jurodiwi]
+dzielnice: [dystrykt-10, zaulki, gniazda]
+frakcje: [limbus-company, j-corp, lcc, gang-tingtang, jurodiwi, szczury]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu, meursault, tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 tagi: [galaz, kasyno, hazard, autobus, lombard, lcc, tingtang]
@@ -27,9 +27,9 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Drugie Canto podróży zaczyna się tym, co zostało po pierwszym: „Ktoś zagarnął Złotą Gałąź”. Przewodnik „znów podał mi westchnienie i szansę”, a Kierownik rusza „z nadzieją, że tym razem się uda” w „świat uciech i lodu”. Pierwszy etap prowadzi do [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]], gdzie Złotą Gałąź trzeba odbić „z podziemi kasyna” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Drugie Canto podróży otwiera gorycz po utracie pierwszej zdobyczy („Ktoś zagarnął Złotą Gałąź”): [[vergilius|Vergilius]] daje [[dante|Kierownikowi]] kolejną szansę i kieruje autobus do [[dystrykt-10|Dystryktu 10]] pod szyldem [[j-corp|J Corp.]], gdzie następną [[zlote-galezie|Złotą Gałąź]] trzeba odbić z [[podziemia-kasyna|podziemi kasyna]] — miejsca, na którego samą wzmiankę [[rodion|Rodion]] traci rezon ([[kasyno|Kasyno]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-W tej części drogi [[rodion|Rodion]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]]. Tożsamość nosi nazwę po bohaterze, który tnie toporem i mówi o pieniądzach jak o wierze.
+Na [[ulica-lombardow|Ulicy Lombardów]] do Grzeszników dołączają [[saude|Saude]] i [[effie|Effie]] z zespołu Before działu [[lcc|LCCB]] ze swoim „doskonałym planem” infiltracji kasyna i służbową [[black-card|Black Card]], podczas gdy [[faust|Faust]] ujawnia, że pierwsza wyprawa z góry zakładała porażkę jako test oddziału ([[lombard|Lombard]]; [[doskonal-plan|Doskonały plan]]). Kiedy [[don-quixote|Don Quixote]] powala w lombardzie [[tingtangowiec-z-wiejskim-akcentem|tingtangowca]] ściągającego haracz w [[moc-zyczen|Mocy Życzeń]], plan A rozpada się w ucieczkę przed [[gang-tingtang|gangiem Tingtang]]; Saude układa więc w biegu plan B, prowadząc oddział przez Zaułki i wieżę z aut do rozbicia [[szef-gangu-tingtang|Szefa gangu Tingtang]] i przejęcia koszul oraz Kanistra życzeń ([[wszy|Wszy]]; [[jestesmy-z-limbu|Jesteśmy z Limbu…]]; [[wieza-z-aut|Wieża z aut]]; [[kanister-zyczen|Kanister życzeń]]). Na [[kasyno-poziom-1|pierwszym poziomie kasyna]] przebranie wytrzymuje jednak zaledwie chwilę: główna wygrana Dantego na automacie i nieprzebrana [[ryoshu|Ryōshū]] ściągają na drużynę ochroniarzy i otwartą bitwę ([[automaty-do-gry|Automaty do gry]]; [[jackpot-w-kasynie|Jackpot w kasynie]]). W kolejnych etapach poznajemy też pierwsze [[tozsamosci|Tożsamości]] Grzeszników LCB dla [[lcb-grzesznik-rodion|Rodion]], [[lcb-grzesznik-sinclair|Sinclaira]], [[lcb-grzesznik-outis|Outis]] i [[lcb-grzesznik-gregor|Gregora]].
 }}

@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 {{opracowanie
 Zdziwiony weteran staje w etapie [[etap-trojka|Trójka]] razem z Obdartym weteranem i Hersztem zbirów — to druga część bandy, która przyszła się mścić. W etapie [[etap-przewodnicy|Przewodnicy]] jest w pierwszej części potyczki i jako wsparcie, a w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje u boku Wściekłego, Pyskatego i Ostrego.
 
-Zestawienie podaje mu wyłącznie jedno pchnięcie — bez zasłon i bez drugiego ciosu. „Zdziwiony” to nie charakter, a reakcja: zdziwiony tym, co dzieje się wokół, weteran traci rozeznanie i wpada w Przytłoczenie, tak jak większość towarzyszy pod filią.
+Zestawienie podaje mu wyłącznie jedno pchnięcie — bez zasłon i bez drugiego ciosu. „Zdziwiony” to nie charakter, lecz reakcja kogoś zaskoczonego na gorącym uczynku: przy autobusie to właśnie on gapi się na Gregora i próbuje sobie przypomnieć jego twarz z plakatów.
 }}
 
 ## Ciosy
@@ -39,5 +39,5 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 ## Nazwa
 
 {{opracowanie
-„Zdziwiony” to nie charakter, a reakcja: weteran zdziwiony tym, co się dzieje wokół, traci poczytalność i wpada w Przytłoczenie. Dlaczego akurat on zdziwił się najbardziej, opowieść nie mówi.
+„Zdziwiony” opisuje nagłe zaskoczenie, a nie stałą cechę usposobienia — pasuje do rozbitego żołnierza, który wśród cudzego taboru nagle rozpoznaje dawną twarz propagandową własnego Skrzydła.
 }}

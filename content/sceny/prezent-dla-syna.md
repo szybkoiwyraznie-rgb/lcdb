@@ -5,7 +5,7 @@ tytul: Prezent dla syna
 epizod: etap-filia-d-02
 numer_sceny: "1-11r"
 kolejnosc: 37
-streszczenie: "Yuri wraca prosta jak struna — Dante każe Gregorowi ją ściąć, ale jego ręka zatrzymuje się przy gardle cywilki ze wspomnień i odrasta po odcięciu. Z tłumu wyłania się Hermann: to jej grupa poluje na Złote Gałęzie, a Gregor dostal od niej zdolność, której „opakowanie wypadałoby zerwać do końca”. Obok stoją Gubo i Jia Huan, których znają odpowiednio Yi Sang i Hong Lu. Jia Huan klaszcze dwa razy i widownia zapada w czerń."
+streszczenie: "Yuri staje wyprostowana jak struna — Dante każe Gregorowi ją ściąć, ale jego ręka zatrzymuje się przy gardle cywilki ze wspomnień i odrasta po odcięciu. Z cienia wyłania się Hermann: to jej grupa poluje na Złote Gałęzie, a Gregor dostał od niej zdolność, której „opakowanie wypadałoby zerwać do końca”. Obok stoją Gubo i Jia Huan, których znają odpowiednio Yi Sang i Hong Lu. Jia Huan klaszcze dwa razy i przed oczami zapada czerń."
 zapis: rozgrywka/zapisy/2026-12-01-052-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [dante, gregor, yuri, yi-sang, hong-lu, outis, hermann, gubo, jia-huan]
 dzielnice: [dystrykt-4]
@@ -172,19 +172,15 @@ Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo o
 {{opracowanie
 ### Opakowanie i prezent
 
-Hermann zwraca się do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor: „Nigdy… o to nie prosiłem… ani razu…”. Hermann: „Ale opakowanie wypadałoby zerwać do końca.” i „Ta zdolność to wcale nie wszystko, co ci dałam.”. „Synu” pada wprost, a zdolność jest jej darem. Tomah mówił, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]; [[kroje-jablka|Kroję jabłka]]).
-}}
-
-{{model pewnosc=90 pytanie="Czy kobietą, która operowała Gregora, jest dyrektorka Hermann?"
-Hermann nazywa Gregora „synu” i mówi o zdolności, którą „dała” mu ona. Tomah wskazywał ją jako operującą. Opowieść nie mówi wprost „operowałam cię”, ale dwa niezależne tropy spotykają się na tej samej osobie.
+Hermann zwraca się do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor: „Nigdy… o to nie prosiłem… ani razu…”. Hermann: „Ale opakowanie wypadałoby zerwać do końca.” i „Ta zdolność to wcale nie wszystko, co ci dałam.”. „Synu” pada wprost, a zdolność jest jej darem. Tomah mówił wcześniej o Gregorze: „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]; [[kroje-jablka|Kroję jabłka]]).
 }}
 
 {{model pewnosc=70 pytanie="Czy zdolnością, którą Hermann dała Gregorowi, jest jego regeneracja?"
-„Ta zdolność to wcale nie wszystko, co ci dałam” pada w chwili, gdy ręka Gregora odrasta po odcięciu. Inna zdolność nie została jeszcze nazwana. Opowieść nie mówi, o której zdolności mowa.
+„Ta zdolność to wcale nie wszystko, co ci dałam” pada w chwili, gdy ręka Gregora odrasta po odcięciu, a Hermann dodaje: „opakowanie wypadałoby zerwać do końca”. Regeneracja i owadzia kończyna wyglądają więc jak zewnętrzna warstwa „prezentu”, pod którą kryje się coś jeszcze nienazwanego. Przeciw: Hermann może mówić ogólnie o całym zabiegu modyfikacji i wychowaniu Gregora w G Corp., nie o osobnym, uśpionym darze.
 }}
 
 {{model pewnosc=75 pytanie="Czy Jia Huan należy do rodziny Hong Lu?"
-Hong Lu mówi do niego „bracie”, a Jia Huan: „Szkoda, że rodzina nie widzi cię w tym stanie”. Yi Sang zna Guba „z dawna”. Opowieść nie podaje stopnia pokrewieństwa ani nazwiska rodu.
+Hong Lu mówi do niego „bracie”, a Jia Huan: „Szkoda, że rodzina nie widzi cię w tym stanie”. Yi Sang zna Gubo z przeszłości i nazywa go „przyjacielu mój”. Opowieść nie podaje jeszcze dokładnego stopnia pokrewieństwa ani nazwiska rodu.
 }}
 
 {{opracowanie

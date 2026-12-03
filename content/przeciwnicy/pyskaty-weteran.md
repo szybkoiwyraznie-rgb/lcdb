@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 {{opracowanie
 Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w pierwszej części potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów. Ma dwa ciosy i żadnej zasłony — najpierw kłuje, potem dobija. Wcześniej nie staje: to nowy przeciwnik tego etapu, a potem wchodzi razem z innymi do [[etap-filia-d-02|Filii D-02]].
 
-„Pyskaty” to ocena ziomalów: taki weteran gada, zanim uderzy, i pewnie gada też wtedy, gdy dostaje. W filii L Corp. ma głos, zanim jeszcze stanie do boju: na Poczekalni dla personelu proponuje Grzesznikom podział Enkefaliny i nazywa Gregora zdrajcą ([[porzucone-robactwo|Porzucone robactwo]]).
+„Pyskaty” to ocena jego języka: taki weteran gada, zanim uderzy. Na pierwszym piętrze filii L Corp. zabiera głos jeszcze przed walką — proponuje Grzesznikom pozorny podział Enkefaliny i wyrzuca Gregorowi, że dzięki przywilejom żył bez skutków ubocznych zabiegu ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 ## Ciosy
@@ -22,7 +22,7 @@ Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w 
 {{opracowanie
 - **Pchnięcie** — przebicie, jedna moneta.
 - **Szybkie dźgnięcia** — przebicie, trzy monety.
-- **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Ranne wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia
@@ -30,8 +30,8 @@ Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w 
 ### Canto I
 
 {{opracowanie
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Ostrego i Zdziwionego weteranów; później jeszcze w tej samej potyczce.
-- [[etap-filia-d-02|Filia D-02]] — w Strefie izolatek Zespołu Kontroli z Zahartowanym i Ostym weteranem; potem na Poczekalni dla personelu, gdzie prowadzi rozmowę z Gregorem, zanim walka się zacznie ([[porzucone-robactwo|Porzucone robactwo]]).
+- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — na początku potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów.
+- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Strefie izolatek Zespołu Kontroli, razem z Zahartowanym i Ostrym weteranem; na tym samym piętrze rozmawia przed starciem z Gregorem u boku Podłego weterana ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 ## Nazwa

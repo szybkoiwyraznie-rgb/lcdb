@@ -5,7 +5,7 @@ tytul: Gniazdo rozpusty
 epizod: kasyno
 numer_sceny: "2-1"
 kolejnosc: 39
-streszczenie: "Po powrocie z filii Grzesznicy wracają w ciszy, którą winny jest Vergilius. Ishmael pyta wprost, dokąd jadą, i przewodnik oznajmia, że tym razem Złotą Gałąź trzeba odbić z podziemi kasyna w J Corp. — mieście, które Rodion zna „aż za dobrze”. Faust ostrzega, że przy gałęziach zastaną już inne grupy."
+streszczenie: "Po fiasku w filii Grzesznicy jadą w ciszy, której winowajcą jest Vergilius. Ishmael pyta wprost, dokąd zmierzają, a przewodnik oznajmia, że tym razem Złotą Gałąź trzeba odbić z podziemi kasyna w J Corp. — mieście, które Rodion zna „aż za dobrze”. Faust ostrzega, że przy kolejnych gałęziach zastaną już inne grupy."
 zapis: rozgrywka/zapisy/2026-12-02-055-canto-ii-niekochajaca-etap-2-1.md
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu]
 dzielnice: [dystrykt-10]
@@ -186,5 +186,5 @@ Na rozkaz „Charon, postój.” Charon odpowiada pytaniem: „Co to ‘postój�
 }}
 
 {{model pewnosc=55 pytanie="Czy „inne grupy” z ostrzeżenia Faust to ta sama grupa, która zabrała Grzesznikom gałąź?"
-Faust mówi ogólnie: „w kolejnych miejscach… najpewniej zastaniemy już inne grupy”. To samo zdanie zapowiada rywalkę, która już raz dopadła Grzeszników: w Canto I „Była tam inna grupa, która poluje na Złote Gałęzie”, a jej liderka obiecała: „Będziemy się często widywać.”. Skoro każda kolejna gałąź ma swoją grupę, J Corp. może być właśnie tym miejscem, w którym obie wyprawy spotkają się po raz drugi. Przeciw: Faust ostrzega przed wieloma grupami naraz, a tamta mogła pójść gdzie indziej — „często widywać” to zapowiedź spotkań, nie konkretnego adresu.
+Faust mówi ogólnie: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy.”. To samo zdanie przywołuje rywalkę, która już raz dopadła Grzeszników: w Canto I „Była tam inna grupa, która poluje na Złote Gałęzie”, a jej liderka obiecała: „Będziemy się często widywać.”. Skoro każda kolejna gałąź ma swoją grupę, J Corp. może być właśnie tym miejscem, w którym obie wyprawy spotkają się po raz drugi. Przeciw: Faust ostrzega przed wieloma grupami naraz, a tamta mogła pójść gdzie indziej — „często widywać” to zapowiedź spotkań, nie konkretnego adresu.
 }}

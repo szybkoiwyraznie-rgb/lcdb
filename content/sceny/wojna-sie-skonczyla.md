@@ -5,7 +5,7 @@ tytul: Wojna się skończyła
 epizod: etap-filia-d-02
 numer_sceny: "1-11o"
 kolejnosc: 34
-streszczenie: "Grzesznicy opuszczają Linie obrony. Yuri gubi maskę po Ayi, a Ishmael pokazuje jej węzeł, który się nie rozwiązuje. Rodion żartuje, że Yuri mogłaby zostać nową Grzesznicą i maskotką firmy — dziewczyna uśmiecha się po raz pierwszy. Gregor ogląda plakat ze swoją podobizną i wraca myślami na metrę, skąd zabiera go koszmar wojny. Gdy w głowie odzywają się obcy obywatele, Grzesznicy orientują się, że wciąż stoją na polu bitwy."
+streszczenie: "Grzesznicy opuszczają Linię obrony. Yuri gubi maskę po Ayi, a Ishmael pokazuje jej węzeł, który się nie rozwiązuje. Rodion żartuje, że Yuri mogłaby zostać nową Grzesznicą i maskotką firmy — dziewczyna uśmiecha się po raz pierwszy. Gregor ogląda plakat ze swoją podobizną i wraca myślami do metra, skąd wyrywa go koszmar wojny. Gdy w głowie odzywają się obcy obywatele, Grzesznicy orientują się, że wciąż stoją na polu bitwy."
 zapis: rozgrywka/zapisy/2026-12-01-052-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [gregor, yuri, outis, ishmael, heathcliff, rodion, faust, dante]
 dzielnice: [dystrykt-4]
@@ -86,37 +86,37 @@ Chyba wszyscy Grzesznicy też się zorientowali.
 {{opracowanie
 ### Pamiątka po Ayi
 
-[[gregor|Gregor]] woła [[yuri|Yuri]], żeby ruszała, ale ta szuka wypadłej z torby maski. [[outis|Outis]] radzi, żeby ją wyrzuciła: „Tylko obciąża pani oporządzenie”. Yuri odpowiada, że to „pamiątka po pani Ayi”. Aya zginęła w Etapie 1-6, walcząc u boku Grzeszników ([[aya|Aya]]). Maska jest więc po niej — i po raz pierwszy Yuri trzyma się czegoś, co nie jest jej własnym obowiązkiem wobec zmarłych.
+[[gregor|Gregor]] woła [[yuri|Yuri]], żeby ruszała, ale ta szuka wypadłej z torby maski. [[outis|Outis]] radzi, żeby ją wyrzuciła: „Tylko obciąża pani oporządzenie”. Yuri odpowiada, że to „pamiątka po pani Ayi”. [[aya|Aya]] zginęła wcześniej na pierwszym piętrze tej samej filii, zabita macką Anomalii ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Maska jest więc po niej — i po raz pierwszy Yuri trzyma się czegoś, co nie jest jej własnym obowiązkiem wobec zmarłych ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] widzi, że węzeł zaraz się rozwiąże, i sama go przewiązuje: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani”. To pierwsza chwila, w której Ishmael i Yuri mówią jak przyjaciółeczki — zauważa to [[heathcliff|Heathcliff]]. Yuri dziękuje i wreszcie się uśmiecha, „choć blado”.
+[[ishmael|Ishmael]] widzi, że węzeł zaraz się rozwiąże, i sama go przewiązuje: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani”. To pierwsza chwila, w której Ishmael i Yuri mówią jak „przyjaciółeczki” — zauważa to [[heathcliff|Heathcliff]]. Yuri dziękuje i wreszcie się uśmiecha, „choć blado”.
 }}
 
 {{opracowanie
 ### Węzeł z okrętu
 
-[[rodion|Rodion]] proponuje: „Skoro już tak wyszło, może dołączysz do Limbus Company jako nowa Grzesznica?”. Sama przyznaje, że to „decyzja Vergiliusa albo kogoś wyżej”, ale „zaproponować chyba można”. Yuri jest „maskotką firmy” z różowymi włosami. [[faust|Faust]] odpowiada dwuznacznie: „Hm… Kto wie.”. Grzeszników przybywa dwunastu, a o każdym z nich decyduje ktoś nad Vergiliusem ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+[[rodion|Rodion]] proponuje: „Skoro już tak wyszło, może dołączysz do Limbus Company jako nowa Grzesznica?”. Sama przyznaje, że to „decyzja Vergiliusa albo kogoś wyżej”, ale „zaproponować chyba można”. Różowe włosy czyniłyby z Yuri „maskotkę firmy”. [[faust|Faust]] odpowiada dwuznacznie: „Hm… Kto wie.”. Grzeszników jest w autobusie dwunastu, a o każdym z nich decyduje ktoś nad Vergiliusem ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
 {{opracowanie
 ### Plakat, który oddycha
 
-Zojrzyjmy na pole bitwy: „Wojna się skończyła”, ale Gregor „wciąż prężył się w komicznej pozie, z pewną siebie miną”. To jego plakatowa twarz z [[porzucone-robactwo|Porzuconego robactwa]] — i sam się dziwi: „włosy na ręce oddali obrzydliwie wiernie. Kto to rysował?”. Przypomina sobie, że „Nabrałem poczucia humoru”, bo „tak długo tkwiłem w koszmarze. Chciałem jakoś żyć”.
+Na polu bitwy plakat głosi: „Wojna się skończyła”, ale Gregor wciąż pręży się na nim „w komicznej pozie, z pewną siebie miną”. To jego plakatowa twarz znana weteranom z [[porzucone-robactwo|Porzuconego robactwa]] — i sam się dziwi: „włosy na ręce oddali obrzydliwie wiernie. Kto to rysował?”. Wspomina, że nabrał poczucia humoru, bo długo tkwił w koszmarze i chciał jakoś żyć.
 }}
 
 {{opracowanie
-W głowie odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Wszystkim co do jednego”. Gregor wie, że to splunięcie było do niego, i robi mu się niedobrze. Życzliwy obywatel pyta, czy czuje się dobrze, a Rodion: „Ej, wszystko gra?”. Gregor pyta: „Przecież… byłem w metrze?”, i dopiero „Greg, to wciąż pole bitwy” sprowadza go na ziemię. Grzesznicy stoją w Głębi Jaźni Gregora, na polu Wojny Dymnej, mimo że walka się skończyła ([[glebia-jazni|Głębia Jaźni]]; [[wojna-gniazd|Wojna Gniazd]]).
+W głowie odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Wszystkim co do jednego”. Gregor wie, że to splunięcie było do niego, i robi mu się niedobrze. Życzliwy obywatel pyta, czy czuje się dobrze, a Rodion: „Ej, wszystko gra?”. Gregor pyta: „Przecież… byłem w metrze?”, i dopiero „Greg, to wciąż pole bitwy” sprowadza go na ziemię. Grzesznicy wciąż stoją w Głębi Jaźni Gregora, na polu Wojny Dymnej, mimo że walka się skończyła ([[glebia-jazni|Głębia Jaźni]]; [[wojna-gniazd|Wojna Gniazd]]).
 }}
 
 {{model
-Nie wiadomo, czy wspomnienia o mieście i metrze to wyciek ze snu, czy zapowiedź czegoś, co dopiero się wydarzy. Opowieść pokazuje tylko, że Gregor myli pole bitwy z metrem, zanim Dante zapowiada Tomaha.
+Nie wiadomo, czy przebłysk metra to wspomnienie z codziennego życia Gregora po wojnie, czy obraz podpowiedziany przez Głębię Jaźni. Opowieść pokazuje tylko, że na moment pomylił pole bitwy z wagonem metra.
 }}
 
-{{model pewnosc=45 pytanie="Czy głosy w głowie Gregora należą do ludzi, których znał z plakatów?"
-Po walce odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Wszystkim co do jednego”. Gregor wie, że splunięcie było „do niego”, i robi mu się niedobrze — nie dlatego, że grozi mu krzywda, tylko dlatego, że rozpoznaje w nienawiści własną twarz z plakatów G Corp. Sam przyznaje: „Nabrałem poczucia humoru”, bo „tak długo tkwiłem w koszmarze. Chciałem jakoś żyć”. Możliwe, że w jego głowie mówią ci, których jego wizerunek pchnął na wojnę albo których ta wojna złamała. Opowieść nie podaje, czyje to słowa.
+{{model pewnosc=45 pytanie="Czy głosy w głowie Gregora należą do cywilów spotykanych przez niego po wojnie?"
+Po walce odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Wszystkim co do jednego.”, a drugi pyta uprzejmie: „Przepraszam, dobrze się pan czuje?”. Gregor od razu wie, do kogo wymierzone było splunięcie, i myśli: „Przecież… byłem w metrze?”. Wygląda to jak powojenna scena z miejskiego metra, gdzie rozpoznawalnego z plakatów żołnierza przegranego Skrzydła spotyka uliczna pogarda ([[g-corp|G Corp.]]). Opowieść nie podaje jednak, kiedy dokładnie wydarzyła się ta scena.
 }}
 
-{{model pewnosc=40 pytanie="Czy Yuri dołączy na stałe do Grzeszników?"
-Rodion proponuje: „może dołączysz do Limbus Company jako nowa Grzesznica?”, sama przyznając, że to „decyzja Vergiliusa albo kogoś wyżej”. Faust odpowiada dwuznacznie: „Hm… Kto wie.” — a o każdym z dwanaście osób decyduje ktoś nad Vergiliusem. Yuri ma już węzeł od Ishmael, „który się nie rozwiązuje”, i mówi: „Miło mieć dokąd wracać”. Z drugiej strony jest na kontrakcie we własnym biurze i wciąż pracuje dla kogoś innego. Opowieść nie rozstrzyga.
+{{model pewnosc=40 pytanie="Czy Yuri mogłaby dołączyć na stałe do Grzeszników?"
+Rodion proponuje: „może dołączysz do Limbus Company jako nowa Grzesznica?”, sama przyznając, że to „decyzja Vergiliusa albo kogoś wyżej”. Faust odpowiada dwuznacznie: „Hm… Kto wie.” — a o każdej z dwunastu osób w autobusie decyduje ktoś nad Vergiliusem. Yuri ma już węzeł od Ishmael, „który się nie rozwiązuje”. Z drugiej strony ma własny kontrakt Fiksera, a zegar Dantego działa wyłącznie na dwunastu Grzeszników ([[gwiazda-prawdy|Gwiazda prawdy]]). Opowieść nie rozstrzyga.
 }}

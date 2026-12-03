@@ -19,6 +19,14 @@ sekcje_analizy:
   - "Przeciąć jabłko → Dwa kolory"
   - "Piętnaste urodziny → Piętnaste urodziny"
   - "Ohydny szkodnik → Kroję jabłka"
+interpretacje:
+  - data: "2026-12-01 22:00"
+    fragment: Analiza
+    zmiana: "W finale Canto I Hermann staje przed Gregorem, nazywa go „synu” i pyta o swój „prezent” — trop operacji z piętnastych urodzin zyskuje potwierdzenie z jej własnych ust."
+    pewnosc_poprzedniego: 70
+    pewnosc: 90
+    poprzednio: |
+      W następnej scenie Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. Opowieść nie podaje jednak imienia tej kobiety, a przy operacji mogło być wiele osób.
 utworzono: 2026-12-01
 ---
 
@@ -103,7 +111,7 @@ Wszystko wskazuje na to, że Gregor przeszedł operację jako piętnastolatek. N
 }}
 
 {{model pewnosc=90 pytanie="Czy kobietą, która operowała Gregora, jest dyrektorka Hermann?"
-W następnej scenie Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. W finale Canto I Hermann staje przed Grzesznikami i mówi do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” oraz „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]). Dwa tropy spotykają się na tej samej osobie, ale opowieść nie wypowiada wprost zdania, że to ona operowała.
+W następnej scenie Tomah mówi o Gregorze: „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. W finale Canto I Hermann staje przed Grzesznikami i mówi do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” oraz „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]). Dwa tropy spotykają się na tej samej osobie, ale opowieść nie wypowiada wprost zdania, że to ona operowała.
 }}
 
 {{opracowanie

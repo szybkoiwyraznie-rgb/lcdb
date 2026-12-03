@@ -58,7 +58,7 @@ Dante? Poszedłeś kupić coś pysznego? Liczę na ciebie, wiesz?
 }}
 
 {{opracowanie
-O pieniądzach mówi jak o wierze: „Ludzie mówią, żeby trzymać się z dala od pieniędzy… Bzdura. Kto pieniądze ubóstwia, ten się stoczy, ale kto je kocha, tak jak ja, ten zawsze wygrywa.”. Odpoczynek każdemu się należy — ale najpierw Kierownik ma skoczyć „coś pysznego”. Najwięcej o sobie mówi w czwartym zdaniu: „W moich stronach był straszny ziąb. W porównaniu z tym tu jest jak w cieplarni. Czasem aż za ciepło. A jak było u ciebie, Dante? Ach, no tak… Jak sobie przypomnisz, to koniecznie mi powiedz, dobra?” i prosi, żeby Dante kiedyś przypomniał sobie własne strony. Patrząc na Kierownika, dziwi się, że „można tak żyć bez żadnej frajdy”. W bezczynności wciąż czeka na śniadanie.
+O pieniądzach mówi jak o wierze: „Ludzie mówią, żeby trzymać się z dala od pieniędzy… Bzdura. Kto pieniądze ubóstwia, ten się stoczy, ale kto je kocha, tak jak ja, ten zawsze wygrywa.”. Odpoczynek każdemu się należy — ale najpierw Kierownik ma skoczyć i kupić „coś pysznego”. Najwięcej o sobie mówi w czwartym zdaniu: „W moich stronach był straszny ziąb. W porównaniu z tym tu jest jak w cieplarni. Czasem aż za ciepło. A jak było u ciebie, Dante? Ach, no tak… Jak sobie przypomnisz, to koniecznie mi powiedz, dobra?” i prosi, żeby Dante kiedyś przypomniał sobie własne strony. Patrząc na Kierownika, dziwi się, że „można tak żyć bez żadnej frajdy”. W bezczynności wciąż liczy, że poszedł kupić coś pysznego.
 }}
 
 ### W drodze i w boju
@@ -93,5 +93,5 @@ Trzeba było się bardziej postarać~ To nie moja wina, jakby co.
 }}
 
 {{opracowanie
-Zwycięstwo świętuje sylabami: „Per~ fek~ cyjnie! Właściwie to nawet trochę za łatwo, nie?”. W porażce przechodzi winę na innych: „Trzeba było się bardziej postarać~ To nie moja wina, jakby co.”. Między tymi biegunami mieści się cała gra Rodion — nagroda albo wymówka.
+Zwycięstwo świętuje sylabami: „Per~ fek~ cyjnie! Właściwie to nawet trochę za łatwo, nie?”. W porażce przerzuca winę na innych: „Trzeba było się bardziej postarać~ To nie moja wina, jakby co.”. Między tymi biegunami mieści się cała gra Rodion — nagroda albo wymówka.
 }}

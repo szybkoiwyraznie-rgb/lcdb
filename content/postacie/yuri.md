@@ -102,7 +102,7 @@ W finale Canto I Yuri wraca z Anomalii: „Anomalia połknęła Yuri jednym kęs
 }}
 
 {{opracowanie
-„Głowa Yuri spadła na ziemię. To nie Gregor ją ściął.”. Z jej ust „z trudem coś wypluwa” — „jasno lśniąca złota gałązka”. Hermann trąca jej głowę stopą. W autobusie Gregor wiesza maskę „po dwóch osobach” i mówi o siostrze „w wieku Yuri”. Opowieść nie pokazuje, czy ktokolwiek wskrzesił prawdziwą Yuri ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+„Głowa Yuri spadła na ziemię. To nie Gregor ją ściął.”. Z jej ust wypada „jasno lśniąca złota gałązka”, a [[hermann|Hermann]] trąca odciętą głowę stopą. W autobusie Gregor wiesza po niej i po Ayi maskę przeciwgazową jako „pamiątkę po dwóch osobach” i wspomina młodszą siostrę „akurat w wieku Yuri” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Relacje

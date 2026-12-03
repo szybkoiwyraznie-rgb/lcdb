@@ -2,11 +2,11 @@
 typ: anomalia
 slug: zloty-jablko
 tytul: Złote Jabłko
-streszczenie: Złote Jabłko z Bloku Anomalii krytycznych na drugim piętrze Filii D-02. Kiełkuje, dojrzewa i twardnieje w złoto. Trzeci boss piętra, po Kalendarzu i Jabłku Hebanowej Królowej.
-postacie: [dante, yuri]
+streszczenie: Złote Jabłko z Linii obrony 23-7 na trzecim piętrze Filii D-02. Kiełkuje, dojrzewa w złoty owoc i twardnieje, połykając Yuri i kryjąc w sobie Złotą Gałąź. Ostatnia wielka Anomalia filii, po Jabłku Hebanowej Królowej i Kalendarzu Zagłady.
+postacie: [dante, yuri, gregor]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
-pojecia: [anomalie]
+pojecia: [anomalie, zlote-galezie]
 tagi: [anomalie, l-corp]
 utworzono: 2026-12-01
 ---
@@ -14,9 +14,11 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Złote Jabłko to boss trzeciego piętra w etapie [[etap-filia-d-02|Filia D-02]] — ostatni z trójcy wielkich anomaliich filii, po [[jablko-hebanowej-krolowej|Jabłku Hebanowej Królowej]] na piętrze 1 i [[kalendarz-zaglady|Kalendarzu Zagłady]] na piętrze 2. Pojawia się na piętrze 3 trzykrotnie: najpierw z jednym ciosem, potem z dwoma, na koniec z pełnym zestawem trzech ciosów.
+Złote Jabłko to najgroźniejsza Anomalia trzeciego piętra w etapie [[etap-filia-d-02|Filia D-02]] — ostatnia z trzech wielkich Anomalii spotykanych w lochu, po [[jablko-hebanowej-krolowej|Jabłku Hebanowej Królowej]] na piętrze 1 i [[kalendarz-zaglady|Kalendarzu Zagłady]] na piętrze 2. Wyłania się w finale wyprawy na Linii obrony 23-7 z gnijącego, ociekającego złotym śluzem korpusu, w którym tkwi [[zlote-galezie|Złota Gałąź]]: najpierw pożera [[yuri|Yuri]] jednym kęsem, a po odcięciu jego głowy odrasta jako fałszywy ogryzek zwieńczony uciętą głową dziewczyny ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
+}}
 
-Opowieść stawia je pod znakiem złota: jabłko, które rośnie na złoto, i drzewo, z którego spada. Złote Jabłko nie jest ani Kalendarzem, ani Jabłkiem Hebanowej Królowej — to osobna anomalia, która pojawia się dopiero na samym końcu drugiego piętra, gdy autobus już przyjął nowego gościa.
+{{opracowanie
+W trakcie samej walki pęknięte ciało owocu kusi przypuszczeniem, że w środku kryje się Złota Gałąź: Yuri wyrywa się ze słowami „Idę sprawdzić!”, a jeden z Grzeszników próbuje ją osłonić, zanim miąższ owocu rozpuści się wraz z nią i uformuje nowe ciało.
 }}
 
 ## Ciosy
@@ -25,9 +27,9 @@ Opowieść stawia je pod znakiem złota: jabłko, które rośnie na złoto, i dr
 - **Kiełkowanie** — przebicie, dwie monety.
 - **Złoty owoc** — uderzenie, jedna moneta.
 - **Twarde złoto** — obrona (blok), jedna moneta.
-- **Pęknięte złoto** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Pęknięte złoto** — stopniowo odzyskuje siły wraz z narastaniem Złotego Blasku.
 
-Nazwy prowadzą jabłko przez całe życie: najpierw kiełkuje, potem dojrzewa, na końcu twardnieje.
+Nazwy prowadzą owoc przez kolejne stadia wzrostu: najpierw kiełkuje, potem nabiera kształtu złotego owocu, a w obronie twardnieje.
 }}
 
 ## Starcia
@@ -35,7 +37,7 @@ Nazwy prowadzą jabłko przez całe życie: najpierw kiełkuje, potem dojrzewa, 
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 3, trzykrotnie: najpierw z jednym ciosem, potem z dwoma, na koniec z pełnym zestawem ciosów.
+- [[etap-filia-d-02|Filia D-02]] — jedno starcie w finale trzeciego piętra, na Linii obrony 23-7, zakończone wydobyciem ze szczątków Anomalii Złotej Gałęzi ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}

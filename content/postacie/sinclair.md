@@ -87,17 +87,17 @@ Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On prz
 
 
 {{opracowanie
-Przy izolatce Sinclair kręci głową na żart Yuri o nauce Charona i „zaraz potem zebrało mu się na wymioty”. W autobusie po wszystkim „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charon]], po czym na widok gnijącego korpusu zbiera mu się na wymioty. W autobusie po stracie Yuri „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Pyta, czy ostatnia filia „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa szyderstwo o tych, „którzy umieją ruszyć głową” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Pyta, czy opuszczona filia z poprzedniej wyprawy „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa cierpką uwagę o tych, „którzy umieją ruszyć głową”. W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Jako jedyny niepokojąco zerka na bijatykę z właścicielem: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Jego niepokój zostaje przez Saude sprowadzony do zaułkowego prawa obcych ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
+Jako pierwszy niespokojnie zerka na szarpaninę z właścicielem lombardu i pyta: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Saude studzi jego odruch wykładem o prawach Zaułków ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[saude|Saude]]).
 }}
 
 {{opracowanie

@@ -5,9 +5,9 @@ tytul: Przebrania za tingtangowców
 epizod: jestesmy-z-limbu
 numer_sceny: "2-5"
 kolejnosc: 44
-streszczenie: "W Zaułkach Dystryktu 10 Grzesznicy zamykają niekończącą się falę tingtangowców: Effie ucina Don Quixote'owi rycerskie zapowiedzi, Yi Sang i Ishmael wyłapują kolejnych zbirów, a po walce Saude proponuje przebrania za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi Moc Życzeń."
+streszczenie: "W Zaułkach Dystryktu 10 na drużynę ciągle wychodzą kolejni tingtangowcy: Effie zatyka usta Don Quixote, zanim ta zdradzi nazwę firmy, a po walce Heathcliff wydusza z pobitego zbira, że szef gangu jest przy wieży z aut. Saude uruchamia plan B — przebranie wszystkich za tingtangowców i podebranie gangowi Mocy Życzeń."
 zapis: rozgrywka/zapisy/2026-12-02-065-canto-ii-niekochajaca-etap-2-5.md
-postacie: [ryoshu, effie, tingtangowiec-zgrywajacy-twardziela, don-quixote, outis, heathcliff, hong-lu, meursault, faust, yi-sang, ishmael, saude]
+postacie: [dante, ryoshu, effie, tingtangowiec-zgrywajacy-twardziela, don-quixote, outis, heathcliff, hong-lu, meursault, faust, yi-sang, ishmael, saude]
 dzielnice: [dystrykt-10]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
 watki: [skarb-u-kresu-piekla]
@@ -83,5 +83,13 @@ Ale co jakiś czas było widać, jak usilnie stara się zachować spokój, i mo�
 {{opracowanie
 ### Dystrykt 10, Zaułki
 
-Tingangowcy wracają na balkony Zaułków w niekończącej się fali — jednego powala Ryōshū, drugiego Yi Sang, a trzeciego Ishmael „po tych swoich wykrętach”; Outis szuka słów na przeciwnika i sama gubi wywód: „daleko do podstępów… blisko do niedorzeczności”. Effie zatyka Don Quixote'owi „rycerze z Limbus” jeszcze przed pierwszym ciosem, a Heathcliff, szukając „łeba” szefa, trafia na złomowisko przy wieży z aut. Po walce Saude ma plan B: przebierać się za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi trochę Mocy Życzeń — na to Ishmael odpowiada, że „koniec końców i tak masz nas za śmieci” ([[gang-tingtang|Gang Tingtang]]; [[moc-zyczen|Moc Życzeń]]; [[saude|Saude]]; [[heathcliff|Heathcliff]]).
+W Zaułkach Dystryktu 10 „Gang Tingtang trzęsie całą tą okolicą” i z bocznych uliczek wciąż wychodzą następni zbiry. Gdy [[don-quixote|Don Quixote]] nabiera powietrza, by przedstawić oddział („Nasza drużyna to rycerze z Limbus… Mmf…”), [[effie|Effie]] błyskawicznie zatyka jej usta i pyta z niedowierzaniem, czy chce „jeszcze wywiesić w Zaułkach billboard”. Po kolejnym starciu [[heathcliff|Heathcliff]] ma dość niekończącej się bijatyki, a [[meursault|Meursault]] podsuwa prostą zasadę: „Każdej organizacji wystarczy rozbić łeb, a mięso, które go dźwigało, runie.” ([[gang-tingtang|Gang Tingtang]]; [[dystrykt-10|Dystrykt 10]]).
+}}
+
+{{opracowanie
+Podchwyciwszy ten pomysł, Heathcliff potrząsa nieprzytomnym [[tingtangowiec-zgrywajacy-twardziela|tingtangowcem]] i wyciąga z niego miejsce pobytu przywódcy: „Nasz szef… jest przy wieży z aut…”, co Effie kojarzy z pobliskim złomowiskiem. Gdy [[ishmael|Ishmael]] i [[outis|Outis]] kpią z porywczości Heathcliffa („Odpadek, któremu daleko do podstępów i kalkulacji. Za to blisko do niedorzeczności.”), [[saude|Saude]] z wysiloną łagodnością zamienia jego szarżę w plan B: „przebierzemy się wszyscy za tingtangowców”, żeby wejść grupą bez zwracania uwagi na najwyższe piętro i przy okazji podebrać gangowi trochę [[moc-zyczen|Mocy Życzeń]] ([[wieza-z-aut|Wieża z aut]]; [[lcc|LCC]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy opanowanie Saude zaczyna pękać pod wpływem wybryków Grzeszników?"
+Narrator zauważa z bliska, że choć Saude mówi dalej z łagodną miną, „co jakiś czas było widać, jak usilnie stara się zachować spokój, i można było pomyśleć, że ta łagodność to tylko gra”. Rozsypanie się pierwotnego planu w lombardzie zmusza ją do improwizowania z przebraniami po zbirach. Przeciw: mimo irytacji natychmiast przekuwa chaos wywołany przez Heathcliffa w spójny plan B i utrzymuje dyscyplinę zespołu lepiej niż otwarcie wściekły Effie.
 }}

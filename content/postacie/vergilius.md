@@ -105,7 +105,7 @@ Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy ws
 
 
 {{opracowanie
-W Mefistofelesem wytyka Grzesznikom: „Daliście sobie odebrać Złotą Gałąź sprzed nosa i jeszcze wracacie z podniesionym czołem. Przeceniłem was?”. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie, a Vergilius kontruje: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Na winę Gregora odpowiada: „Wspaniale. Ledwie się poznaliście, a już czuć od was braterstwo broni.”, i dodaje, że krycie wpadek nie przesłoni „braku kompetencji” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+W Mephistophelesie wytyka Grzesznikom: „Daliście sobie odebrać Złotą Gałąź sprzed nosa i jeszcze wracacie z podniesionym czołem. Przeceniłem was?”. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie, a Vergilius kontruje: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Na winę Gregora odpowiada: „Wspaniale. Ledwie się poznaliście, a już czuć od was braterstwo broni.”, i dodaje, że krycie wpadek nie przesłoni „braku kompetencji” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 {{opracowanie

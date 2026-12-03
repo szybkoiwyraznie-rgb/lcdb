@@ -23,7 +23,7 @@ Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-fil
 {{opracowanie
 - **Pchnięcie** — przebicie, jedna moneta.
 - **Szybkie dźgnięcia** — przebicie, cztery monety.
-- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Skorodowane wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia

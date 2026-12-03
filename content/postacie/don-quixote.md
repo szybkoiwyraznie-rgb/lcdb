@@ -97,19 +97,19 @@ Jedyna staje w obronie przewodnika: „Toć był to dzień historyczny! Zostać 
 }}
 
 {{opracowanie
-Dostaje kopertę „sprzątaczka” i protestuje, potem słyszy o „bohaterach” Saude i wystrzeliwuje lancą na tingtangowca: „Grabić bezczelnie cudze kosztowności!”. Cytuje Vergiliusa („karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”) i twierdzi, że „Przetom miarkowała siłę!” — sprawiedliwość ważniejsza od rozkazu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[vergilius|Vergilius]]; [[gang-tingtang|Gang Tingtang]]).
+W kopercie dostaje rolę ‘sprzątaczki’ i oburza się pomyłką, a gdy słyszy od Saude, że nie są „bohaterami”, rzuca się z lancą na tingtangowca („Grabić bezczelnie cudze kosztowności! Zaiste, nie może to być nic innego jak uczynek złoczyńcy!”). Powołuje się przy tym na zasadę Vergiliusa („karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”), dumna, że „Przetom miarkowała siłę!”, i gotowa jest wyplenić całe „złe plemię” za jednym zamachem ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-W Zaułkach obiecuje „zająć się tym osobiście”, ale Effie zatyka mu „rycerze z Limbus”, a Ishmael odradza wywieszanie billboardu. Przy planie Saude rozgląda się za przebraniem, a Ishmael pyta, czy w ogóle umie leżeć na ziemi ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[effie|Effie]]; [[ishmael|Ishmael]]).
+W Zaułkach chce przedstawić oddział zbirów („Nasza drużyna to rycerze z Limbus… Mmf…”), ale [[effie|Effie]] zatyka jej usta i pyta, czy chce wywiesić w Zaułkach billboard; po walce na hasło [[heathcliff|Heathcliffa]], by rozwalić szefa gangu, woła z entuzjazmem: „Zatem naprzód!” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
-Przy wieży z aut woła wszystkich do oglądania („Ooo…? Hej, wszyscy! Pójdźcież tu i spójrzcie!”), czyta listy na autach od rodzin, a na wezwanie Tingtangowca odpowiada „Jesteśmy z Limbu…!” — i zanika w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
+Przy wieży z aut zwołuje wszystkich do oglądania („Ooo…? Hej, wszyscy! Pójdźcież tu i spójrzcie!”), zauważa listy od rodzin na karoseriach, a zapytana przez tingtangowca, skąd przybyli, wykrzykuje „Jesteśmy z Limbu…!” — i pomna wcześniejszej reprymendy urywa z chrząknięciem w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-Na automatach podziwia „błyszczące machiny” i pyta Kierownika, czy widział coś podobnego; gdy napis każe nacisnąć guzik, sama naciska go w jej imieniu — i wygrywa jackpot („Żetony sypią się na nas niczym gwiazdy!”) ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+W kasynie zachwyca się automatami („C-cóż to za błyskające machiny?”) i dopytuje Kierownika, czy może nacisnąć guzik; [[dante|Dante]], próbując ją powstrzymać, sam naciska przycisk i rozbija bank, co Don Quixote wita okrzykiem: „Żetony sypią się na nas niczym gwiazdy!” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
 ## Relacje

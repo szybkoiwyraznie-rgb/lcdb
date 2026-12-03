@@ -98,7 +98,7 @@ for (const [sciezka, tekst] of zapisy) {
   }
   if (rodzaj === 'akta' || rodzaj === 'piosenka' || rodzaj === 'notatki' || rodzaj === 'encyklopedia') {
     const brak = niepokryteWierszeKart(sciezka, tekst, blokiKart);
-    const [co, adr] = { akta: ['akt', 'ADR 0017'], piosenka: ['piosenki', 'ADR 0018'], notatki: ['notatek', 'ADR 0021'], encyklopedia: ['wierszy encyklopedii', 'ADR 0032'] }[rodzaj];
+    const [co, adr] = { akta: ['akt', 'ADR 0017'], piosenka: ['piosenki', 'ADR 0018'], notatki: ['notatek', 'ADR 0021'], encyklopedia: ['encyklopedii', 'ADR 0032'] }[rodzaj];
     if (brak.length > 0) {
       problemow += brak.length;
       console.log(`\n✗ ${sciezka}: ${brak.length} wiersz(y) ${co} bez dosłownego cytatu na żadnej karcie (${adr}):`);

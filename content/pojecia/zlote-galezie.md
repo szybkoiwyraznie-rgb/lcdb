@@ -3,10 +3,10 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante, rodion, gregor, ishmael]
-frakcje: [lobotomy-corporation, g-corp]
-miejsca: [filie-l-corp]
-watki: [skarb-u-kresu-piekla]
+postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann]
+frakcje: [lobotomy-corporation, g-corp, j-corp]
+miejsca: [filie-l-corp, podziemia-kasyna]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 konteksty: [zlota-galaz]
 tagi: [galaz, l-corp]
 utworzono: 2026-11-28
@@ -62,13 +62,17 @@ Schodząc do filii, Dante pyta: „I czy zdołamy bez szwanku odbić Złotą Ga�
 Po pierwszej walce z Anomalią [[faust|Faust]] ostrzega: „Im więcej Złotych Gałęzi odzyskamy, tym słabsze będzie to tłumienie”. Chodzi o [[tlumienie-qliphoth|Tłumienie Qliphoth]], siłę, która osłabia Anomalie. Każda odzyskana Gałąź utrudni więc dalszą drogę. [[ishmael|Ishmael]] dodaje: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Faust mówi też: „Kiedy tylko znajdziemy Złotą Gałąź, i tak będziemy musieli wrócić”, bo łączność z firmą jest tylko z [[mephistopheles|Mephistophelesa]] ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
-## Przez serce Gregora
+## Przez serce Gregora i utrata pierwszej Gałęzi
 
 {{opracowanie
 Na trzecim piętrze Filii D-02 złoty blask z izolatki przenosi Grzeszników na pole bitwy Wojny Dymnej. [[heathcliff|Heathcliff]] pyta, czy to pułapka. Faust odpowiada: „Nie. Zdaje się, że trafiliśmy na właściwą drogę” i „Niedaleko stąd jest esencja technologii, której szukamy”. Ishmael upewnia się: „Złota Gałąź?”, a Faust potwierdza: „Tak”. Droga do Gałęzi prowadzi przez [[glebia-jazni|Głębię Jaźni]], bo, jak mówi Faust, „weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
-## Encyklopedia gry
+{{opracowanie
+Na końcu Linii obrony Gałąź tkwi wewnątrz [[zloty-jablko|Złotego Jabłka]], a po pożarciu [[yuri|Yuri]] i odcięciu głowy fałszywej postaci wypada z jej ust jako „jasno lśniąca złota gałązka” — „Trochę mniejsza, niż można by sądzić.”. Zanim Grzesznicy zdążą po nią sięgnąć, przejmuje ją grupa [[hermann|Hermann]] („My… potrzebujemy Gałęzi, a wy… potraficie je znajdować.”), a kolejną Złotą Gałąź oddział rusza odbić z [[podziemia-kasyna|podziemi kasyna]] w [[dystrykt-10|Dystrykcie 10]] ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+## Cel wyprawy
 
 {{dostawa
 :::zapis
@@ -80,5 +84,5 @@ Na trzecim piętrze Filii D-02 złoty blask z izolatki przenosi Grzeszników na 
 }}
 
 {{opracowanie
-Encyklopedia gry stawia Złote Gałęzie w centrum misji: spoczywają w podziemiach upadłych filii Lobotomy Corporation, „niegdyś kwintesencja jej technologii” — gałęzie drzewa lśniące złotym blaskiem. To „najważniejszy cel, który Kierownik ma odzyskać razem z Grzesznikami”, ale kuszą każdego mieszkańca Miasta, więc „nie pójdzie to tak łatwo jak zdjęcie czegoś z półki w sklepie”. Encyklopedia prosi o odzyskanie wszystkich Gałęzi „rozważnymi decyzjami” ([[lobotomy-corporation|Lobotomy Corporation]]; [[filie-l-corp|Filie L Corp.]]; [[skarb-u-kresu-piekla|Skarb u kresu piekła]]).
+Objaśnienia spisane dla Kierownika stawiają Złote Gałęzie w samym centrum misji: to lśniące złotym blaskiem gałęzie drzewa spoczywające w podziemiach upadłych filii [[lobotomy-corporation|Lobotomy Corporation]], „niegdyś kwintesencja jej technologii”. Ich „nieskończone możliwości” kuszą jednak wielu mieszkańców Miasta — stąd rywalizacja z innymi grupami i uprzejme wezwanie firmy, by Kierownik odzyskał wszystkie Gałęzie „dzięki rozważnym decyzjom” ([[filie-l-corp|Filie L Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
 }}

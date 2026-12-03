@@ -20,3 +20,7 @@ Dział Sprzątania Limbus Company — jednostka specjalna, którą Faust dokład
 {{opracowanie
 Faust przedstawia ich Grzesznikom jako „partnerów we wspólnej operacji”, a Saude dopina nazwę: „Proszę dodać jeszcze ‘zespół Before’”. Z LCC przychodzą Saude i Effie — na kwadrans po umówionej czwartej, bez Vergiliusa, którego Saude zna na tyle, że przyszła na spotkanie właśnie dla niego. Pierwsze wrażenie robią obelgą: „Te dzieciaki, co spaprały odbijanie Złotej Gałęzi” ([[saude|Saude]]; [[effie|Effie]]; [[vergilius|Vergilius]]).
 }}
+
+{{opracowanie
+W akcji potwierdzają swoje uprzywilejowane miejsce w firmie: dysponują służbową [[black-card|Black Card]] bez limitu, wręczają Grzesznikom dopracowany plan infiltracji kasyna, a gdy wybryk [[don-quixote|Don Quixote]] niszczy przygotowania na Ulicy Lombardów, Saude układa na poczekaniu plan B z przebraniem oddziału za [[gang-tingtang|tingtangowców]], podczas gdy ona i Effie wchodzą do kasyna w strojach krupierów ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[koszule-tingtangowcow|Koszule tingtangowców]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
+}}

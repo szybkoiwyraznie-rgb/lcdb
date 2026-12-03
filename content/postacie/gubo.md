@@ -24,11 +24,11 @@ Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź: stoi w grupi
 }}
 
 {{model pewnosc=50 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
-Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pytanie brzmi jak o porzucenie czegoś dawnego, nie o trasę. Gubo stoi przy Hermann, gdy ta zabiera Grzesznikom gałęź, i odchodzi z nią bez słowa sprzeciwu — po stronie tych, którzy biorą. „Niewiele ich już zostało” może dotyczyć Złotych Gałęzi albo dawnych ludzi, którzy szli tą samą drogę co on. Opowieść nie mówi, co wybierał.
+Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pytanie brzmi jak wyrzut o porzucenie czegoś dawnego, nie o zwykłą trasę. Gubo stoi przy Hermann, gdy ta odbiera Grzesznikom gałąź, i odchodzi z nią bez słowa sprzeciwu. „Niewiele ich już zostało” może dotyczyć wąskiego pola wyboru albo dawnych towarzyszy, którzy szli niegdyś tą samą drogą co oni dwaj. Opowieść nie mówi, spośród czego wybierał.
 }}
 
 {{model pewnosc=45 pytanie="Czy Gubo i Yi Sang pracowali razem w Skrzydle?"
-Yi Sang nazywa go „przyjacielu mój” i pyta o drogę tak, jak się pyta kogoś, kogo zna z dawna. W aktach czytamy, że Yi Sang był „najmłodszym głównym badaczem w Skrzydle” — a Gubo przyszedł tu w towarzystwie dyrektorki i nosi przy sobie wyłącznie jedną, czarną Gałąź. Dwoje ludzi ze Skrzydeł spotykanych po latach na końcu świata pasuje do wspólnej przeszłości. Przeciw: nic nie mówi, że Gubo był badaczem — mógł być kimkolwiek, kogo Yi Sang znał.
+Yi Sang nazywa go „przyjacielu mój” i pyta o wybraną drogę jak kogoś ze wspólnej przeszłości. Z akt wiadomo, że Yi Sang był „najmłodszym głównym badaczem w Skrzydle”, a Gubo zjawia się w filii u boku dawnej dyrektorki z [[g-corp|G Corp.]], [[hermann|Hermann]]. Spotkanie dawnych badaczy po przeciwnych stronach sporu o [[zlote-galezie|Złote Gałęzie]] tłumaczyłoby poufały ton rozmowy. Przeciw: w scenie nic nie wskazuje wprost zawodu Gubo — mógł znać Yi Sanga spoza pracy badawczej.
 }}
 
 ## Relacje

@@ -15,11 +15,11 @@ utworzono: 2026-12-02
 ## Portret
 
 {{opracowanie
-Effie z LCC „nie zadawała sobie nawet trudu, by ukryć pogardę”, gdy tylko odezwała się w lombardzie. Przedstawia ją Saude („a to Effie, o tak”), ale pierwsze słowa należą do niej: „Aha, to dlatego wozicie ze sobą nawet takiego człowieka-zegar? Budzika to on chyba nie ma, co?”. Potem idzie ciągiem: „A, to wy? Te dzieciaki, co spaprały odbijanie Złotej Gałęzi. Mówili, że macie w drużynie jednego z najwybitniejszych geniuszy w Mieście, więc wszyscy wiele sobie po was obiecywali. Nic dziwnego… Faust od początku miała jakąś nietęgą minę.” ([[lcc|LCC]]; [[saude|Saude]]; [[punkt-zbiorki|Punkt zbiórki]]).
+Effie z LCCB „nie zadawał sobie nawet trudu, by ukryć pogardę”, gdy tylko odezwał się w lombardzie. Przedstawia go [[saude|Saude]] („a to Effie, o tak.”), ale pierwsze drwiny należą do niego: „Aha, to dlatego wozicie ze sobą nawet takiego człowieka-zegar? Budzika to on chyba nie ma, co?”. Zaraz potem ocenia całą dwunastkę: „A, to wy? Te dzieciaki, co spaprały odbijanie Złotej Gałęzi.”, „Mówili, że macie w drużynie jednego z najwybitniejszych geniuszy w Mieście, więc wszyscy wiele sobie po was obiecywali.” oraz „Nic dziwnego… Faust od początku miała jakąś nietęgą minę.” ([[lcc|LCC]]; [[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
-Gdy Faust broni się, że „moja mina jest zawsze taka sama”, a Ishmael pyta, czemu nikt nie protestuje przy obrażaniu, Effie dorzuca jeszcze o nieobecnym przewodniku: „Pewnie też się wstydził. Wyobraź sobie, że musisz się pokazywać z takimi.”. To ona nadaje ton wizycie LCC: szyderstwo zamiast uprzejmości, na którą stać Saude ([[vergilius|Vergilius]]; [[ishmael|Ishmael]]).
+Gdy [[faust|Faust]] odpowiada, że „Moja mina jest zawsze taka sama.”, a [[ishmael|Ishmael]] pyta, czemu nikt nie protestuje wobec obelg, Effie dorzuca jeszcze o nieobecnym przewodniku: „Pewnie też się wstydził. Wyobraź sobie, że musisz się pokazywać z takimi.”. Od samego początku nadaje wizycie LCCB szorstki, szyderczy ton w kontraście do gładkiej uprzejmości Saude ([[vergilius|Vergilius]]).
 }}
 
 ## Podróż
@@ -27,29 +27,29 @@ Gdy Faust broni się, że „moja mina jest zawsze taka sama”, a Ishmael pyta,
 ### Canto II
 
 {{opracowanie
-Effie przybywa do lombardu na Ulicy Lombardów z Saude, w środku kłótni o wyceny, i od progu ustawia Grzeszników w roli nieudaczników, którzy „spaprali” poprzednią operację. Jest głosem LCC tam, gdzie Saude pilnuje godziny, a Faust — faktów wspólnego planu. Razem wychodzą z lombardu jako partnerki „zespołu Before” w operacji o Złotą Gałąź, zimne wobec dwunastu i uprzejme tylko wobec Faust ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+Effie przychodzi z Saude do lombardu na Ulicy Lombardów w samym środku sporu o wyceny i od progu traktuje Grzeszników jak nieudaczników, którzy zaprzepaścili poprzednią misję. Wspólnie z Saude reprezentuje „zespół Before” przydzielony do operacji w kasynie, chłodny wobec oddziału [[dante|Dantego]] i zwracający się po ludzku niemal wyłącznie do Faust ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie
-Płaci za przebrania kartą bez budżetu, szydzi z wykładu Faust („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a po lance Don Quixote podsumowuje grupę: „czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”. Przy broni tingtangowców wciąż jeszcze proponuje wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
+Zapewnia, że dzięki wielomiesięcznemu szkoleniu nikt nie odróżni ich dwójki od prawdziwych krupierów, i płaci za przebrania z gablot kartą bez limitu — [[black-card|Black Card]] („Co za brak klasy, martwić się budżetem.”). Szydzi z wykładu Faust („No, no~ Faust, ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom.”), a po uderzeniu lancy [[don-quixote|Don Quixote]] załamuje ręce: „Słuchajcie, czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?” i ironicznie podsuwa [[ryoshu|Ryōshū]] pomysł wyplenienia całego gangu Tingtang z korzeniami ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-Na Ulicy Lombardów trafia w sam środek zemsty Tingtangowców („Mój Boże… Tego nie było w planie…”), zbija się z tropu pewnością siebie Outis („c-co takiego… proszę pani?”) i kończy całość jednym słowem: „…Matoły.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[lcc|LCC]]).
+Na Ulicy Lombardów wpada w sam środek pościgu tingtangowców („Mój Boże… Tego nie było w planie…”), łapie się z bólu za czoło, na chwilę traci rezon wobec pewnej siebie tyrady [[outis|Outis]] („C-co takiego… proszę pani?”) i kwituje całą drużynę jednym słowem: „…Matoły.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 }}
 
 {{opracowanie
-W Zaułkach zatyka Don Quixote'owi „rycerze z Limbus” jeszcze przed pierwszym ciosem („chcesz jeszcze wywiesić billboard?”) i zapowiada, że o wydatkach na „fajerwerki” opowie później. Po walce słucha planu Saude co do przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+W bocznych uliczkach Zaułków błyskawicznie zatyka usta Don Quixote, zanim ta wykrzyczy nazwę firmy („Oszalałaś? Chcesz jeszcze wywiesić w Zaułkach billboard?”), wyjaśnia [[heathcliff|Heathcliffowi]], że „wieża z aut” oznacza pobliskie złomowisko, i ostrzega, że rozbicie gangu nie trafi do oceny okresowej ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
-Dopowiada jednym zdaniem to, co Saude rozwija: „Ostatni przystanek hazardzistów” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+Przy spiętrzonych wrakach dopowiada jednym zdaniem wyjaśnienie Saude: „Ostatni przystanek hazardzistów.” ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
 {{opracowanie
-Wydaje Kanister życzeń — Osobliwość J Corp. pożerającą życzenia i magazynującą je jako energię — i powierza go Dante'emu z dwoma powodami: pokerowa twarz zegara oraz niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny” niż Grzesznicy ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[osobliwosc|Osobliwość]]; [[dante|Dante]]).
+Po pokonaniu [[szef-gangu-tingtang|Szefa gangu Tingtang]] wykręca się przed oddaniem własnego stroju Ryōshū kłamstwem, że jest szyty na miarę, po czym przekazuje Dantemu zdobyty Kanister życzeń z zamkniętą [[osobliwosc|Osobliwością]] [[j-corp|J Corp.]]. Wybór uzasadnia dwojako: z tarczy zegara nikt nie wyczyta emocji przy stole do gry, a sam ma przeczucie, że Kierownik jest „chociaż trochę bardziej przydatny niż ci twoi Grzesznicy” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 {{opracowanie
-Udaje krupierkę przy wymianie żetonów, a po jackpotzie traci wiarę w plan („Ile myśmy się napracowali nad tym planem…”) i popycha Faust, by „zrobiła coś” — geniuszka ma rozwiązania ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[faust|Faust]]).
+Na pierwszym poziomie kasyna bezbłędnie wchodzi w rolę krupiera przy wymianie żetonów, ale po przypadkowym jackpocie Dantego i odkryciu, że Ryōshū nie włożyła przebrania, traci wiarę w misterny plan („To niemożliwe… Ile myśmy się napracowali nad tym planem…”) i błaga Faust o ratunek — na co słyszy, że brak planu sam stał się planem ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}

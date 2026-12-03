@@ -15,7 +15,7 @@ utworzono: 2026-12-01
 {{opracowanie
 Wygłodniały zbir to trzeci z podstawowych zbirów Canto I i jedyny z trójki, którego Grzesznicy spotykają w każdym etapie od [[pora-tanca|Pory tańca]] po [[etap-szkodniki|Szkodniki]]. W etapie [[etap-yuri|Yuri]] staje w obu częściach potyczki, w etapie [[etap-mapa|Mapa]] odpada po wzmocnieniu, a w etapie [[etap-trojka|Trójka]] staje w pierwszej części bandy, która przyszła się mścić.
 
-Na pokładzie autobusu ma głos: „Fajny autobusik! Dajcie się przejechać!” — dokładnie to, po co zbiry przyszły ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Ishmael kwituje trójkę słowami: „same tępaki” ([[zasada-druga|Zasada druga]]).
+Na ulicy w Dystrykcie 4 ma głos: „Fajny autobusik! Dajcie się przejechać!” — dokładnie to, po co zbiry przyszły ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Ishmael kwituje trójkę słowami: „same tępaki” ([[zasada-druga|Zasada druga]]).
 }}
 
 ## Ciosy

@@ -137,27 +137,27 @@ Jako pierwsza nie wytrzymuje ciszy i pyta: „Chyba należy nam się przynajmnie
 }}
 
 {{opracowanie
-W lombardzie czyta właścicielom z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście”. Strofuje Hong Lu za próżnowanie, pyta, czemu nikt nie protestuje, kiedy Grzeszników obrażają, i domaga się, by partnerki najpierw się przedstawiły ([[punkt-zbiorki|Punkt zbiórki]]).
+W lombardzie wyjaśnia reszcie zasady wyceny z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście.”. Wzdycha nad beztroskim dzieciństwem Hong Lu, pyta, czemu nikt nie protestuje wobec obelg przybyszów z LCCB, i domaga się, by partnerzy najpierw się przedstawili ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
-Najpierw protestuje („Za kogo oni nas mają, za głupków?”), potem sama chwali dokumenty LCC („…Te dokumenty od nich. Są doskonałe.”), gardzi tekstami zbirów i kończy awanturę oceną właściciela: „kręgosłupa ma mniej niż trzcina na wietrze”. Przy planie sprawdza trasy i porządek rozpisu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
+Najpierw oburza się na traktowanie z góry („Za kogo oni nas mają, za głupków?”), lecz po zajrzeniu do koperty sama przyznaje: „…Te dokumenty od nich. Są doskonałe.”. Prycha na oklepane odzywki tingtangowca, a woltę właściciela lombardu kwituje zdaniem: „kręgosłupa ma mniej niż trzcina na wietrze” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie
-Na Ulicy Lombardów rozbija „rodzinę” Tingtangowców („Bo muszą jakoś wycisnąć więź, której nie ma?”), słucha monologu Outis i podsumowuje go w jednym zdaniu: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+Na Ulicy Lombardów rozbiera na części gangsterskie hasło o „rodzinie” („Bo muszą jakoś wycisnąć więź, której nie ma?”), a szumną tyradę Outis podsumowuje jednym zdaniem: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-W Zaułkach powala trzeciego tingtangowca „po tych swoich wykrętach”, brzydzi się „rodziną” gangu i konstatuje: „koniec końców i tak masz nas za śmieci”. Przy planie Saude pyta, czy przebieranie się za tingtangowców to na pewno najlepszy pomysł ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+W Zaułkach, gdy Effie przypomina, że rozbicie gangu nie trafi do oceny okresowej, drwi z porywczości Heathcliffa: „Ten tam nie jest na tyle bystry, żeby takie rzeczy brać pod uwagę.” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[heathcliff|Heathcliff]]).
 }}
 
 {{opracowanie
-Przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+Przed wejściem do kasyna przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 {{opracowanie
-Krytykuje gości kasyna („martwe spojrzenie”, smród „gorszy niż tingtangowcy”), a po jackpotzie nie szczędzi Kierownikowi szeptanego ostrzału: „Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”. Jej przeszywające spojrzenie chce Dantemu dać mysią dziurę ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+W środku krytykuje gości kasyna za „martwe spojrzenie” i smród „gorszy niż tingtangowcy”, a po jackpocie smaga Kierownika szeptanym wyrzutem („Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”) i przeszywającym spojrzeniem, przed którym Dante najchętniej zapadłby się pod ziemię ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
 }}
 
 ## Relacje

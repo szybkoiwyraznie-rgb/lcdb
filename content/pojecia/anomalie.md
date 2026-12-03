@@ -45,10 +45,10 @@ Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich
 ## Anomalie w Filii D-02
 
 {{opracowanie
-W [[etap-filia-d-02|Filii D-02]] Grzesznicy walczą z siedmioma rodzajami istot, które opowieść nazywa Anomalią. Każda ma własną stronę w dziale Anomalie:
+W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nieludzkich istot — od właściwych Anomalii z izolatek po stworzenia pokrewne lub nieznane [[yuri|Yuri]]:
 
 - [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
-- [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]], małe grzechy, których nie zna nawet [[yuri|Yuri]];
+- [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]], małe grzechy, o których Faust mówi jako o istotach wywodzących się z Anomalii bądź odrębnym gatunku;
 - [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]] i [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] z drugiego piętra;
 - [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]], dwie wielkie Anomalie drugiego i trzeciego piętra.
 }}

@@ -28,7 +28,7 @@ Jia Huan kończy powitania słowami „No, dość tych powitań.”, klaszcze dw
 }}
 
 {{model pewnosc=45 pytanie="Czy Jia Huan pilnuje Hong Lu w imieniu rodziny?"
-Do Hong Lu mówi: „Szkoda, że rodzina nie widzi cię w tym stanie.”, a Hong Lu odpowiada mu „bracie”. Jia Huan ocenia ubranie, nie powitanie — jak ktoś, kto raportuje stan, a nie jak brat cieszący się ze spotkania. To on kończy rozmowę: „No, dość tych powitań.”. Jeśli pilnuje go w imieniu rodziny, wyprawa do filii jest rodzinna nie tylko dla Hong Lu. Przeciw: to może być zwykłe braterskie złośliwe.
+Do Hong Lu mówi: „Szkoda, że rodzina nie widzi cię w tym stanie.”, a Hong Lu odpowiada mu „bracie”. Jia Huan ocenia ubranie, nie powitanie — jak ktoś, kto raportuje stan, a nie jak brat cieszący się ze spotkania. To on kończy rozmowę: „No, dość tych powitań.”. Jeśli pilnuje go w imieniu rodziny, wyprawa do filii jest rodzinna nie tylko dla Hong Lu. Przeciw: to może być zwykła braterska złośliwość.
 }}
 
 ## Relacje

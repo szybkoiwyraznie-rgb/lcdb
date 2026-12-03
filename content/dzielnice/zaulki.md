@@ -3,21 +3,29 @@ typ: dzielnica
 slug: zaulki
 tytul: Zaułki
 rodzaj: zaulki
-frakcje: [szczury, g-corp]
-postacie: [rodion, vergilius, ishmael, gregor, hong-lu]
-miejsca: [mephistopheles]
+frakcje: [szczury, g-corp, gang-tingtang, jurodiwi]
+postacie: [rodion, vergilius, ishmael, gregor, hong-lu, saude]
+miejsca: [mephistopheles, ulica-lombardow]
 tagi: [miasto]
 utworzono: 2026-11-27
+interpretacje:
+  - data: "2026-12-03 19:00"
+    fragment: Opis
+    zmiana: Objaśnienia Miasto i Gniazda wprost przeciwstawiają chronione przez korporację Gniazdo niechronionym Zaułkom poza jego granicą.
+    pewnosc_poprzedniego: 60
+    pewnosc: 95
+    poprzednio: |
+      Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozycji („Na pewno byłeś kiedyś grubą rybą w Gnieździe, co?”), a Zaułki — przy Szczurach i w aktach Rodion („przykre piętno urodzenia w Zaułkach”). Zestawienie sugeruje dwa krańce Miasta, bogaty i biedny. Opowieść nie mówi jednak tego wprost.
 ---
 
 ## Opis
 
 {{opracowanie
-Część Miasta, którą [[vergilius|Vergilius]] wskazuje jako siedlisko [[szczury|Szczurów]] („co się gnieżdżą w Zaułkach”). Akta Grzeszników piszą o [[rodion|Rodion]], że widać po niej „przykre piętno urodzenia w Zaułkach” — Zaułki są więc dla firmy miejscem, z którego pochodzenie jest skazą.
+Część Miasta, którą [[vergilius|Vergilius]] wskazuje jako siedlisko [[szczury|Szczurów]] („co się gnieżdżą w Zaułkach”). Akta Grzeszników piszą o [[rodion|Rodion]], że widać po niej „przykre piętno urodzenia w Zaułkach” — Zaułki są więc dla firmy miejscem, z którego pochodzenie jest skazą. Spisane dla Kierownika objaśnienia o [[miasto-i-gniazda|Mieście i Gniazdach]] stawiają granicę wprost: ochrona wielkiej korporacji zarządzającej [[gniazda|Gniazdem]] nie sięga poza jego obręb — do mieszkańców Zaułków.
 }}
 
-{{model pewnosc=60 pytanie="Czy Zaułki są przeciwieństwem Gniazda?"
-Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozycji („Na pewno byłeś kiedyś grubą rybą w Gnieździe, co?”), a Zaułki — przy Szczurach i w aktach Rodion („przykre piętno urodzenia w Zaułkach”). Zestawienie sugeruje dwa krańce Miasta, bogaty i biedny. Opowieść nie mówi jednak tego wprost.
+{{model pewnosc=95 pytanie="Czy Zaułki są przeciwieństwem Gniazda?"
+W ustroju każdego z 26 Dystryktów Gniazdo stanowi chronione przez [[skrzydla|Skrzydło]] serce dzielnicy, natomiast Zaułki leżą w jego cieniu poza zasięgiem korporacyjnej ochrony ([[miasto-i-gniazda|Miasto i Gniazda]]). Stąd kontrast między bogactwem Gniazda a bezprawiem Zaułków, gdzie rządzą lokalne bandy, Syndykaty i niepisane reguły przetrwania ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 ## Zbiry z Zaułków Dystryktu 4
@@ -30,7 +38,7 @@ Gniazdo pojawia się w ustach Grzeszników przy domysłach o zamożności i pozy
 }}
 
 {{opracowanie
-Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wystarczy mrugnąć światłami autobusu, by ktoś zaczął walić w jego poszycie z żądaniem: „Zostawić wszystko i wyłazić!”. Napad to tu chleb powszedni. Zbir-rachmistrz i Bystry zbir mają groźne zamiary, ale nie potrafią doliczyć do trzydziestu, co [[ishmael|Ishmael]] kwituje jednym słowem: „tępaki” ([[zasada-druga|Zasada druga]]). To pierwsi mieszkańcy Zaułków, których kronika widzi z bliska. Wcześniej znała je tylko ze słów [[vergilius|Vergiliusa]] o Szczurach i z akt [[rodion|Rodion]].
+Etap 1-2 rozgrywa się „gdzieś w Zaułkach [[dystrykt-4|Dystryktu 4]]”. Wystarczy mrugnąć światłami autobusu, by ktoś zaczął walić w jego poszycie z żądaniem: „Zostawić wszystko i wyłazić!”. Napad to tu chleb powszedni. Zbir-rachmistrz i Bystry zbir mają groźne zamiary, ale nie potrafią doliczyć do trzydziestu, co [[ishmael|Ishmael]] kwituje jednym słowem: „tępaki” ([[zasada-druga|Zasada druga]]). To pierwsi mieszkańcy Zaułków, których Grzesznicy spotykają z bliska — wcześniej znali je tylko ze słów [[vergilius|Vergiliusa]] o Szczurach i z akt [[rodion|Rodion]].
 }}
 
 {{opracowanie
@@ -43,5 +51,11 @@ W Etapie 1-7 przychodzi Herszt zbirów z Zaułków Dystryktu 4. Wie, co się sta
 
 {{opracowanie
 W Etapie 1-8 w Zaułkach Dystryktu 4 stoją „żołnierze z robaczymi głowami”, weterani z owadzimi częściami ciała, jakie według Faust miała większość pracowników [[g-corp|dawnego G Corp.]] Na pytanie [[hong-lu|Hong Lu]], gdzie tacy ludzie sypiają, [[vergilius|Vergilius]] odpowiada, że „wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Zaułki są więc także miejscem dla ludzi bez dachu nad głową ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+## Prawa Zaułków Dystryktu 10
+
+{{opracowanie
+W [[dystrykt-10|Dystrykcie 10]] [[saude|Saude]] wykłada [[sinclair|Sinclairowi]] twardą zasadę tutejszych ulic: „Zaułki mają własne prawa. My jesteśmy tu tylko obcymi, którzy przyszli załatwić sprawę i zaraz odejdą, o tak.”. Na [[ulica-lombardow|Ulicy Lombardów]] kupcy płacą opłatę za miejsce lokalnym Syndykatom takim jak [[gang-tingtang|gang Tingtang]], z obawą spoglądają na nasyłających zbirów [[jurodiwi|Jurodiwych]], a na sygnał o bójce zamykają drzwi jeden po drugim ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 }}
 

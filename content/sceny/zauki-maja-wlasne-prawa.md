@@ -5,7 +5,7 @@ tytul: Zaułki mają własne prawa
 epizod: doskonal-plan
 numer_sceny: "2-3b"
 kolejnosc: 42
-streszczenie: "Tingtangowiec ściąga z właściciela opłatę, a Saude zabrania Grzesznikom wtrącać się w zaułkowe prawo. Faust wyjaśnia Moc Życzeń J Corp., Don Quixote powala jednak zbirza lancerą i właściciel wylicza Jurodiwych. Drugi zbir wskazuje „czerwony zegarowy łeb” Dantego, tingtangowcy wyciągają broń, a Dante każe wszystkim iść na zewnątrz."
+streszczenie: "Tingtangowiec ściąga z właściciela opłatę za miejsce, a Saude zabrania Grzesznikom wtrącać się w prawa Zaułków. Faust wyjaśnia Moc Życzeń J Corp., Don Quixote powala jednak zbira lancą i właściciel wspomina o Jurodiwych. Drugi zbir wchodzi do lombardu, pierwszy wskazuje „czerwony zegarowy łeb” Dantego, a na widok wyciąganej broni Dante każe wszystkim wybiec na zewnątrz."
 zapis: rozgrywka/zapisy/2026-12-02-060-canto-ii-niekochajaca-etap-2-3.md
 postacie: [dante, saude, effie, gregor, ishmael, outis, faust, wlasciciel-lombardu, tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela, sinclair, heathcliff, meursault, rodion, don-quixote, ryoshu]
 dzielnice: [dystrykt-10]
@@ -145,39 +145,39 @@ Ishmael najwyraźniej poczuła się urażona i chciała się odciąć, ale bardz
 {{opracowanie
 ### Zaułki mają własne prawa
 
-Do lombardu wchodzi [[tingtangowiec-z-wiejskim-akcentem|Tingtangowiec z wiejskim akcentem]] i ściąga z właściciela opłatę za miejsce („dziś mija termin opłaty za miejsce?”). Właściciel błaga, a „przypadkiem zerknął na nas” — [[gregor|Gregor]] i [[ishmael|Ishmael]] chcą interweniować, ale Saude tłumaczy zaułkowe prawo: „Zaułki mają własne prawa, które splatają się w jedną gęstą sieć… Jeśli tacy obcy jak my zaczną się nieudolnie wtrącać, tylko zwrócą na siebie uwagę.” [[sinclair|Sinclair]] niepokojąco zerka w tamtą stronę („Może… powinniśmy pomóc?”).
+Do lombardu wchodzi [[tingtangowiec-z-wiejskim-akcentem|Tingtangowiec z wiejskim akcentem]] i ściąga z właściciela opłatę za miejsce („To ino ja pamiętam, że dziś mija termin opłaty za miejsce?”). Właściciel lamentuje „przesadnie głośno” i zerka w stronę gości; [[ishmael|Ishmael]] prycha tylko na „oklepane teksty” zbira, natomiast [[sinclair|Sinclair]] niespokojnie spogląda na zajście i pyta: „Może… powinniśmy pomóc?”. [[saude|Saude]] studzi go wykładem o porządku dzielnicy: „Zaułki mają własne prawa, które splatają się w jedną gęstą sieć, i tak to wszystko się kręci, tak się składa.” oraz ostrzega: „Jeśli tacy obcy jak my zaczną się nieudolnie wtrącać, tylko zwrócą na siebie uwagę.”. Gdy zbir żąda wydania tajemniczego „tamtego”, [[outis|Outis]] pyta Kierownika, czy ma interweniować, a [[gregor|Gregor]] dopytuje, czym w ogóle jest „tamto”.
 }}
 
 {{opracowanie
-[[faust|Faust]] wyjaśnia, co znaczy „tamto”, o co walczy zbir: w J Corp. istnieje „dobro cenniejsze od pieniędzy” — technologia wydobywania z ludzi [[moc-zyczen|Mocy Życzeń]], „kupowanie i sprzedawanie szczęścia. Jak waluty”, chronione dawną kulturą Zaułków; z niej wyrosła dzisiejsza [[osobliwosc|Osobliwość]] J Corp. [[heathcliff|Heathcliff]] protestuje przeciw wykładowi, Effie szydzi („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a Faust kwituje: „Uwzględniłam to w swoich przewidywaniach.”
+[[faust|Faust]] wyjaśnia, o jakie dobro toczy się spór: w J Corp. istnieje „dobro cenniejsze od pieniędzy” — technologia pozwalająca wydobywać z ludzi [[moc-zyczen|Moc Życzeń]], opisana przez nią słowami: „To w pewnym sensie kupowanie i sprzedawanie ‘szczęścia’. Jak waluty.”. Żeby nikt nie wydobywał jej siłą, powstała technologia zabezpieczeń, z której wyrosła dzisiejsza [[osobliwosc|Osobliwość]] J Corp. pozwalająca „zamknąć na klucz cokolwiek”. [[heathcliff|Heathcliff]] protestuje przeciw wykładowi z historii, [[effie|Effie]] szydzi („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a Faust kwituje spokojnie: „Uwzględniłam to w swoich przewidywaniach.”.
 }}
 
 {{model pewnosc=30 pytanie="Czy wielka pomyślność Hong Lu ma coś wspólnego z Mocą Życzeń J Corp.?"
-Faust opisuje Moc Życzeń jako szczęście kupowane i sprzedawane jak waluta — a poprzedniego dnia Hong Lu „Tuż przed wyjściem z domu wylosował wielką pomyślność”, która zbiegła się ze spotkaniem wszystkich w lombardzie. Jeśli szczęście jest w J Corp. towarem, jego losowanie mogło być czymś więcej niż wróżbą. Przeciw: Hong Lu wylosował je w domu, „u nas w domu zatrudniano nawet na stałe wróżbitów” — jego szczęście jest rodzinne i sprzed przyjazdu do J Corp.
+Faust opisuje Moc Życzeń jako szczęście kupowane i sprzedawane niczym waluta — a chwilę wcześniej w lombardzie Hong Lu wspominał: „Tuż przed wyjściem z domu wylosowałem wielką pomyślność.”. Jeśli szczęście w Mieście bywa mierzalnym zasobem, domowe wróżby bogatej rodziny mogły opierać się na pokrewnej technice. Przeciw: Hong Lu wylosował je we własnym domu („Ach~ U nas w domu zatrudniano nawet na stałe wróżbitów.”), poza J Corp., a sam Faust nazywa Moc Życzeń technologią mało znaną poza tym Gniazdem i jego Zaułkami.
 }}
 
-{{model pewnosc=45 pytanie="Czy zbiry Jurodiwych i tingtangowcy to ci sami ludzie?"
-Właściciel mówi o Jurodiwych: „zawsze nasyłają miejscowych zbirów”, a przy tym samym konflikcie na miejsce wchodzi tingtangowiec ściągający „opłatę za miejsce” od „szefa” — dwie sieci wyciągają pieniądze od kupców w tej samej okolicy. Przeciw: Tingtang to jeden z czterech Syndykatów z własnym interesem w kasynie, jego „szef” ma własną kuchnię i stoły, więc to zwykła haraczownia gangu, a Jurodiwi to ideowi „do kupców, co siedzą na pieniądzach”.
-}}
-
-{{opracowanie
-Saude urywa temat: „Jesteśmy zwykłymi pracownikami firmy, a nie ‘bohaterami’, którzy walczą o sprawiedliwość”. To słowo odpala [[don-quixote|Don Quixote]]: „Grabić bezczelnie cudze kosztowności! Zaiste, nie może to być nic innego jak uczynek złoczyńcy!” — i rusza z lancą, powalając tingtangowca jednym uderzeniem („Brzdęk!”). Cytuje nawet [[vergilius|Vergiliusa]]: „karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”, twierdząc, że „Przetom miarkowała siłę!”. Właściciel cieszy się z obrotu sprawy, ale zaraz ostrzega przed Jurodimi: „Jak się w to wmieszają ‘Jurodiwi’, zrobi się bardzo nieprzyjemnie.”
+{{model pewnosc=45 pytanie="Czy miejscowi zbiry nasyłani przez Jurodiwych i gang Tingtang działają w tej samej sieci?"
+Właściciel mówi o Jurodiwych: „Zawsze nasyłają miejscowych zbirów, wyobraża pan sobie?”, a chwilę wcześniej do tego samego lombardu wszedł tingtangowiec ściągający „opłatę za miejsce” dla swojego szefa — na widok powalonego zbira staruszek od razu martwi się zresztą, że „jak się w to wmieszają ‘Jurodiwi’, zrobi się bardzo nieprzyjemnie”. Przeciw: Tingtang to jeden z czterech Syndykatów z własnym udziałem w kasynie i stałym haraczem za teren, podczas gdy Jurodiwi od paru miesięcy głoszą hasło, by „dobrać się do kupców, co siedzą na pieniądzach, i rozdać wszystko biedakom” — właściciel może po prostu bać się kolejnej grupy ciągnącej z kupców gotówkę.
 }}
 
 {{opracowanie
-O Jurodiwych opowiada więcej: od „paru miesięcy rozrabiają tu w okolicy”, mówią o rozdaniu pieniędzy biedakom — [[meursault|Meursault]] dopowiada za niego: „Redystrybucja bogactwa” — i zawsze nasyłają „miejscowych zbirów”. „Na początku chyba czegoś szukali, a teraz tylko pieniądze zabierają…”. [[rodion|Rodion]] przerywa mu nagłym: „Nie powinniśmy się stąd zmywać? Zaraz mogą się tu zwalić tingtangowcy” ([[jurodiwi|Jurodiwi]]).
+Saude urywa temat zdaniem: „Jesteśmy zwykłymi pracownikami firmy, a nie ‘bohaterami’, którzy walczą o sprawiedliwość.”. To słowo natychmiast uruchamia [[don-quixote|Don Quixote]]: „Grabić bezczelnie cudze kosztowności! Zaiste, nie może to być nic innego jak uczynek złoczyńcy!” — po czym Grzeszniczka powala tingtangowca płazem lancy („Brzdęk!”). Cytuje przy tym [[vergilius|Vergiliusa]]: „karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”, dumna, że „Przetom miarkowała siłę!”. Właściciel najpierw się cieszy, ale zaraz blednie na myśl o Jurodiwych: „Ale jak się w to wmieszają ‘Jurodiwi’, zrobi się bardzo nieprzyjemnie.”.
 }}
 
-{{model pewnosc=50 pytanie="Czy credo Don Quixote jest ważniejsze dla niej niż słowo Vergiliusa?"
-Don Quixote sama cytuje zasadę przewodnika — „karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty” — i mimo to rusza z lancą, bo „musiała dochować wiary memu credo”. Jeśli credo jest ważniejsze od słowa Vergiliusa, jej posłuszeństwo ma granicę, którą sama wyznacza. Przeciw: twierdzi, że „Przetom miarkowała siłę!” — czyli Regelę zna i mieści w niej uderzenie; to nie bunt, tylko własna wykładnia obu nakazów.
+{{opracowanie
+O Jurodiwych opowiada szerzej: „Od paru miesięcy rozrabiają tu w okolicy.”, głoszą potrzebę odebrania majątku bogatym kupcom — [[meursault|Meursault]] podsuwa termin: „Redystrybucja bogactwa.” — i posługują się miejscowymi zbirami. „Na początku chyba czegoś szukali, a teraz tylko pieniądze zabierają…”. [[rodion|Rodion]], która na samą nazwę reaguje urwanym „‘Jurodiwi’? A co oni tu…”, w pośpiechu przerywa właścicielowi: „Nie powinniśmy się stąd zmywać? Zaraz mogą się tu zwalić tingtangowcy.” — a Saude ostrzega, że teraz każdy okoliczny lombard zamknie przed nimi drzwi ([[jurodiwi|Jurodiwi]]).
+}}
+
+{{model pewnosc=50 pytanie="Czy credo Don Quixote jest ważniejsze dla niej niż zakaz Vergiliusa?"
+Don Quixote z pamięci przytacza zasadę przewodnika — „karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty” — i mimo to rusza z lancą, tłumacząc Dantemu: „Musiałam dochować wiary memu credo, przeto wybacz i zrozum!”. Gdy sprawiedliwość ściera się z dyskrecją operacji, wygrywa credo. Przeciw: sama podkreśla, że „Przetom miarkowała siłę!” — w jej własnym przekonaniu pogodziła oba nakazy, bo powaliła zbira bez zabijania go i w obronie nagabywanego kupca.
 }}
 
 {{opracowanie
 ### Czerwony zegarowy łeb
 
-Wychodząc, wpada drugi — [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]] — i pyta o „najmłods…”; budzący się pierwszy wskazuje palec na Dantego: „Czerwony… zegarowy łeb…”. Właściciel natychmiast się wycofuje („ja o niczym nie wiem. Właśnie miałem przynieść ręcznik na zimny okład”), a Ishmael kwituje: „kręgosłupa ma mniej niż trzcina na wietrze”. Heathcliff też nie dowierza staremu.
+Gdy drużyna zbiera się do wyjścia, do sklepu wpada drugi zbir — [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]] — szukający „najmłods…”, a dochodzący do siebie towarzysz wskazuje palcem prosto na Kierownika: „Czerwony… zegarowy łeb…”. Właściciel natychmiast umywa ręce („ja o niczym nie wiem. Właśnie miałem przynieść ręcznik na zimny okład.”), co Ishmael kwituje zdaniem: „Nie spodziewałam się wiele, ale kręgosłupa ma mniej niż trzcina na wietrze.”.
 }}
 
 {{opracowanie
-[[ryoshu|Ryōshū]] proponuje zwykłe rozwiązanie: „Po co uciekać. Nie chce mi się, wybijmy ich wszystkich”, Effie dorzuca sarkazm („czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”), a Don Quixote gotowa jest wyplenić „złe plemię za jednym zamachem”. Tingtangowcy wyciągają zza pazuchy broń — i [[dante|Dante]] tnie: „Na razie wszyscy na zewnątrz!” ([[gang-tingtang|Gang Tingtang]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
+[[ryoshu|Ryōshū]] proponuje najkrótsze wyjście: „Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.”, Effie kpi z wybicia całego gangu z korzeniami i pyta, „czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”, a Don Quixote podchwytuje: „Złe plemię trzeba wyplenić za jednym zamachem, by sprawiedliwość mogła stanąć prosto!”. Na widok wyciąganej zza pazuchy broni [[dante|Dante]] zarządza odwrót: „Na razie wszyscy na zewnątrz!” ([[gang-tingtang|Gang Tingtang]]; [[wszy|Wszy]]).
 }}

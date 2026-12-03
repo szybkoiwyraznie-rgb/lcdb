@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: dyrektor-z-dawnego-g-corp
 tytul: Dyrektor z dawnego G Corp.
-streszczenie: Dyrektor z dawnego G Corp., który walczy na piętrze 1 Filii D-02. Wydaje rozkazy i bije zawodzeniem. Pierwszy z dwóch dyrektorów Canto I.
+streszczenie: Dyrektor z dawnego G Corp., który walczy na drugim piętrze Filii D-02. Wydaje rozkazy i bije zawodzeniem. Pierwszy z dwóch dyrektorów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze, g-corp]
 postacie: [yuri]
@@ -25,7 +25,7 @@ Głębiej, na piętrze 3, walczy jego wspominany odpowiednik: [[wspominany-gnija
 - **Rozkaz obrony** — uderzenie, jedna moneta.
 - **Rozkaz natarcia** — uderzenie, jedna moneta.
 - **Twardość** — obrona (blok), jedna moneta.
-- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 
 Dyrektor nic nie robi sam: najpierw każe swoim zasłaniać siebie, potem każe atakować.
 }}

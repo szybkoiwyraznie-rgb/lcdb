@@ -8,7 +8,7 @@ rodzaj: glowny
 status: rozegrane
 sceny: [koszule-tingtangowcow]
 postacie: [yi-sang, gregor, dante, saude, rodion, effie, ryoshu, hong-lu, ishmael]
-dzielnice: [dystrykt-10]
+dzielnice: [dystrykt-10, zaulki]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
 watki: [skarb-u-kresu-piekla]
 pojecia: [moc-zyczen, zlote-galezie, osobliwosc]
@@ -23,5 +23,11 @@ utworzono: 2026-12-03
 }}
 
 {{opracowanie
-Etap otwiera poszukiwanie szefa gangu przy wieży z aut. Szef stawia Grzeszników przed wyborem, ale po walce to Gregor wyznaje „jesteśmy z Limbus Company” i od razu mu lżej. Zdobyte koszule tingtangowców stają się przebraniem, a Effie powierza Dante'emu Kanister życzeń — Osobliwość J Corp., która pożera życzenia i magazynuje je jako energię — z instrukcją, by przechował go przed wejściem do kasyna. Saude dzieli role: „państwo są tingtangowcami, a my krupierami”. Scena kończy się otwarciem drzwi kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]; [[moc-zyczen|Moc Życzeń]]).
+W Etapie 2-7 pod drzwiami kasyna oddział natrafia na [[szef-gangu-tingtang|Szefa gangu Tingtang]]. Propozycja [[yi-sang|Yi Sanga]], by bandyci „potulnie zdjęli z siebie ubranie”, sprawia, że tingtangowcy biorą przybyszów za zboczeńców z ulicznych plotek; po wygranej walce [[gregor|Gregor]] z ulgą wypowiada do końca „jesteśmy z Limbus Company.”. Zdobyte koszule stają się przebraniem (którego [[ryoshu|Ryōshū]] odmawia), a [[effie|Effie]] przekazuje [[dante|Dantemu]] Kanister życzeń — [[osobliwosc|Osobliwość]] [[j-corp|J Corp.]] magazynującą [[moc-zyczen|Moc Życzeń]] w formie naklejek-tatuaży. [[saude|Saude]] dzieli role („A więc państwo są tingtangowcami, a my krupierami.”) i otwiera drzwi kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+Przed wejściem do kasyna ludzi gangu prowadzi osobiście [[szef-gangu-tingtang|Szef gangu Tingtang]], który wkracza jako wsparcie po swoich podwładnych ([[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowcach z wiejskim akcentem]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowcach nielubiących fasoli]] oraz [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcach, którzy chcieli być groźni]]) i atakuje czterema ciosami z rzędu, w tym Tańcem z nożem.
 }}

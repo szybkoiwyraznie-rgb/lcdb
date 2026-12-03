@@ -103,25 +103,25 @@ W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathclif
 
 
 {{opracowanie
-Gdy Ishmael przewiązuje Yuri węzeł, Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W pogoni za ucieczką nazywa Faust „Jaśnie pani” i pyta, dlaczego „wszystko wie”, a tylko tyle ustaliła. Przy izolatce wątpi: „Wątpię…” — i zaraz wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+Gdy Ishmael przewiązuje Yuri węzeł na pasku maski, Heathcliff rzuca zaczepnie: „Co jest? Od kiedy z was takie przyjaciółeczki?”. Podczas ucieczki przed olbrzymią dłonią wytyka Faust, że „wszystko wie”, a niewiele ustaliła, przy izolatce na słowa Yuri o nauczaniu Charon mruczy „Wątpię…” i zaraz na widok gnijącego korpusu wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Liczy na „porządnie się obłowić” i prosi, by go obudzić na dojeździe. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, a na odpowiedź o guziku kwituje: „…Kompletny świr, słowo daję…”. Ostatecznie „tylko odwrócił się i ciężko westchnął” — „Jakby zrozumiał, że zabijaniem nic tu nie wskóra” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Liczy, że w kasynie uda się „porządnie się obłowić”, i prosi, by go obudzić na miejscu. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, groźbę o zamkniętych drzwiach kwituje mruknięciem „…Kompletny świr, słowo daję…”, a na skrót Ryōshū tylko ciężko wzdycha, rezygnując z bójki ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Kłóci się z właścicielem o wycenę chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i o „złom na palcu”, obrzuca Saude i Effie obelgami, wytyka Yi Sanga jako „mózgowca” i wybucha na nieobecnego przewodnika: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
+W lombardzie oburza się wyceną chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i przytykiem do pierścionka na jego palcu, wskazuje Yi Sanga jako „mózgowca” w odpowiedzi na drwiny z LCCB i wybucha na myśl o nieobecnym przewodniku: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
 }}
 
 {{opracowanie
-Nie znosi wykładu Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), wkurza go ton Effie („Ale mnie wkurza ten ton…”), a staremu właścicielowi nie dowierza: „Ten stary, no naprawdę…” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[faust|Faust]]).
+Protestuje przeciw wykładowi Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), zżyma się na szyderczy ton Effiego („Ale mnie wkurza ten ton…”) i kręci głową nad tchórzliwą woltą właściciela lombardu („Ten stary, no naprawdę…”) ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[faust|Faust]]).
 }}
 
 {{opracowanie
-Szuka „łeba” szefa gangu, dowiaduje się od tingtangowca, że ten jest „przy wieży z aut” na pobliskim złomowisku, i rusza tam z Hong Lu — plan Saude każe mu tylko nie dać się ponieść w gniewie ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[hong-lu|Hong Lu]]).
+W Zaułkach, mając dość niekończących się potyczek, podchwytuje słowa Meursaulta o rozbiciu „łba” organizacji i potrząsa pobitym tingtangowcem, aż wydusza z niego, że szef gangu jest „przy wieży z aut” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[meursault|Meursault]]).
 }}
 
 {{opracowanie

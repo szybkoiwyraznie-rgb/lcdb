@@ -79,7 +79,7 @@ W filii D-02 opowieść pierwszy raz mówi, skąd L Corp. brało energię. [[fau
 Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] liczyli, że ktoś ich uratuje, i trzymali Anomalię w ryzach ofiarami. Losowali je spośród siebie, „Na losowaniu pociągnęli parę miesięcy”, aż w końcu się pozabijali ([[twoja-kolej-losowac|Twoja kolej losować]]). Na ich zwłokach leży raport zarządczy z protokołem postępowania z Anomalią ([[anomalie|Anomalie]]).
 }}
 
-## Encyklopedia gry
+## Białe Noce i Ciemne Dni
 
 {{dostawa
 :::zapis
@@ -92,5 +92,5 @@ Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] lic
 }}
 
 {{opracowanie
-Encyklopedia gry spisuje Kierownikowi upadek firmy: Lobotomy Corporation to dawne Skrzydło Gniazda L, które wytwarzało ogromne ilości energii i zaopatrywało całe Miasto w prąd. Po Białych Nocach i Ciemnych Dniach firma upadła, a miejsce Skrzydła Gniazda L „wciąż pozostaje puste”. Sieć energetyczna obejmowała całe Miasto, więc filie powstały w wielu miejscach — wraz z upadkiem obróciły się w ruiny, „ale w środku powinno zostać sporo przydatnych rzeczy. Być może… razem z tym, co najgroźniejsze” ([[skrzydla|Skrzydła]]; [[filie-l-corp|Filie L Corp.]]; [[anomalie|Anomalie]]).
+Objaśnienia spisane dla Kierownika nazywają wprost katastrofę, którą [[ishmael|Ishmael]] określała dotąd półsłówkiem „tamto”: Lobotomy Corporation, dawne [[skrzydla|Skrzydło]] Gniazda L zaopatrujące całe Miasto w prąd, upadło po wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami, a miejsce Skrzydła Gniazda L „wciąż pozostaje puste”. Ponieważ jej sieć energetyczna oplatała całe Miasto, zrujnowane [[filie-l-corp|filie]] przetrwały w różnych Dystryktach — pełne cennych pozostałości, a zarazem „tego, co najgroźniejsze” ([[anomalie|Anomalie]]; [[zlote-galezie|Złote Gałęzie]]).
 }}

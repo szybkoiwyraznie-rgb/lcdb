@@ -114,33 +114,33 @@ W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają ty
 
 
 {{opracowanie
-W finale Canto I Dante mówi wprost: „To nie Yuri, Gregor.”, a gdy ręka Gregora zamiera, krzyczy: „Zetnij ją, Gregor.” i „Zetnij!”. Po bitwie oskarża Vergiliusa: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Przy izolatce Dante przytakuje Faust: „Chyba tak… A, czyli to tu?”. Gdy Anomalia połyka Yuri, przyznaje w myślach: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy.” ([[jednym-kosem|Jednym kęsem]]; [[cofanie-zegara|Cofanie zegara]]).
 }}
 
 {{opracowanie
-Przy izolatce Dante potwierdza Faust: „Chyba tak… A, czyli to tu?”. Gdy Anomalia połyka Yuri, mówi: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Zegar nie sięga jej ani jej podobnych ([[jednym-kosem|Jednym kęsem]]; [[cofanie-zegara|Cofanie zegara]]).
+W finale Canto I Dante ostrzega Gregora wprost: „To nie Yuri, Gregor.”, a gdy ręka podwładnego zamiera, krzyczy: „Zetnij ją, Gregor.” i „Zetnij!”. Po powrocie do autobusu oskarża Vergiliusa: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Pyta Vergiliusa: „On zawsze jest taki pamiętliwy?”, a potem przyznaje: „Chyba większość z nas pomyślała to samo” — o tym, by złożyć wypowiedzenie ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Pyta o Vergiliusa: „…On zawsze jest taki pamiętliwy?”, a potem przyznaje na słowa Gregora o chęci odejścia z firmy: „Chyba większość z nas pomyślała to samo.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Właściciel lombardu zatrzymuje wzrok na jego głowie („Ten tu zegarowy łeb to by coś był wart”), Dante ucina pytanie Rodion o cenę („Rodia… Po co pytasz o cenę…”) i gotuje się, gdy Effie nazywa go człowiekiem-zegarem bez budzika ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]; [[effie|Effie]]).
+Właściciel lombardu zatrzymuje wzrok na jego głowie („Oho… Ten tu zegarowy łeb to by coś był wart.”), Dante ucina pytanie Rodion o cenę („Rodia… Po co pytasz o cenę…”) i gotuje się w środku, gdy Effie szydzi z człowieka-zegara bez budzika ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]; [[effie|Effie]]).
 }}
 
 {{opracowanie
-Czyta plan z koperty i streści go w myślach, policza Grzeszników, gdy Saude mówi o „bohaterach”, i na koniec wydaje rozkaz: „Na razie wszyscy na zewnątrz!”. Tingangowiec wskazuje jego głowę: „Czerwony… zegarowy łeb…” — jedyny taki w okolicy ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+Czyta plan z koperty i streszcza go w myślach, na słowo „bohaterowie” w ustach Saude gorączkowo przelicza Grzeszników, a gdy ocucony tingtangowiec wskazuje jego „czerwony zegarowy łeb” i bandyci sięgają po broń, zarządza odwrót: „Na razie wszyscy na zewnątrz!” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-Przyznaje: „Chyba jeszcze nigdy tak bardzo nie chciałem wygrać”. Odbiera od Effie Kanister życzeń — Osobliwość J Corp. — z dwóch powodów: „przy stole do gry najważniejsza jest pokerowa twarz” i niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny”; kiwa ciężkim sercem i przykleja naklejkę-tatuaż na rękę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[effie|Effie]]; [[moc-zyczen|Moc Życzeń]]).
+Przed starciem z szefem gangu myśli: „…Chyba jeszcze nigdy tak bardzo nie chciałem wygrać.”. Potem odbiera od Effiego Kanister życzeń z zamkniętą [[osobliwosc|Osobliwością]] [[j-corp|J Corp.]] — wybrany ze względu na „pokerową twarz” zegara i przeczucie, że jest „chociaż trochę bardziej przydatny niż ci twoi Grzesznicy” — kiwa z ciężkim sercem głową i przykleja naklejkę-tatuaż na rękę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[effie|Effie]]; [[moc-zyczen|Moc Życzeń]]).
 }}
 
 {{opracowanie
-Przyznaje, że jest tu „pierwszy raz”, „tylko trochę popatrzeć” — i przypadkowym ruchem ręki naciska guzik: jackpot. Gdy plan leży, kiwa głową „Chyba już po nas” i wydaje wyrok: „No to… jak zawsze… Idziemy zabijać i ginąć” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[effie|Effie]]).
+W kasynie przyznaje, że jest w takim miejscu pierwszy raz („M-może tylko trochę popatrzymy?”), a chcąc powstrzymać Don Quixote, przypadkiem naciska guzik na automacie i wygrywa jackpot. Gdy kamuflaż upada, kiwa głową („Mhm… Chyba już po nas. I to porządnie…”) i wydaje rozkaz: „No to… jak zawsze… Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
 ## Relacje
