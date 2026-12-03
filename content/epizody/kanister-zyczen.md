@@ -9,8 +9,9 @@ status: rozegrane
 sceny: [koszule-tingtangowcow]
 postacie: [yi-sang, gregor, dante, saude, rodion, effie, ryoshu, hong-lu, ishmael]
 dzielnice: [dystrykt-10, zaulki]
+miejsca: [wieza-samochodow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [moc-zyczen, zlote-galezie, osobliwosc]
 tagi: [zaulki, tingtang, kasyno]
 utworzono: 2026-12-03
@@ -23,7 +24,7 @@ utworzono: 2026-12-03
 }}
 
 {{opracowanie
-W Etapie 2-7 pod drzwiami kasyna oddział natrafia na [[szef-gangu-tingtang|Szefa gangu Tingtang]]. Propozycja [[yi-sang|Yi Sanga]], by bandyci „potulnie zdjęli z siebie ubranie”, sprawia, że tingtangowcy biorą przybyszów za zboczeńców z ulicznych plotek; po wygranej walce [[gregor|Gregor]] z ulgą wypowiada do końca „jesteśmy z Limbus Company.”. Zdobyte koszule stają się przebraniem (którego [[ryoshu|Ryōshū]] odmawia), a [[effie|Effie]] przekazuje [[dante|Dantemu]] Kanister życzeń — [[osobliwosc|Osobliwość]] [[j-corp|J Corp.]] magazynującą [[moc-zyczen|Moc Życzeń]] w formie naklejek-tatuaży. [[saude|Saude]] dzieli role („A więc państwo są tingtangowcami, a my krupierami.”) i otwiera drzwi kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+W Etapie 2-7 pod [[wieza-samochodow|wieżą z aut]] i drzwiami kasyna oddział natrafia na [[szef-gangu-tingtang|Szefa gangu Tingtang]]. Propozycja [[yi-sang|Yi Sanga]] („…Wyniesiemy się, jeśli zechce pan potulnie zdjąć z siebie ubranie.”) sprawia, że tingtangowcy biorą przybyszów za zboczeńców z ulicznych plotek; po wygranej walce [[gregor|Gregor]] z ulgą wypowiada do końca „jesteśmy z Limbus Company.”. Zdobyte koszule stają się przebraniem (którego [[ryoshu|Ryōshū]] odmawia), a [[effie|Effie]] przekazuje [[dante|Dantemu]] Kanister życzeń — [[osobliwosc|Osobliwość]] [[j-corp|J Corp.]] magazynującą [[moc-zyczen|Moc Życzeń]] w formie naklejek-tatuaży. [[saude|Saude]] dzieli role („A więc państwo są tingtangowcami, a my krupierami.”) i otwiera drzwi kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 ## Przeciwnicy

@@ -11,7 +11,7 @@ postacie: [dante, saude, effie, gregor, ishmael, outis, faust, yi-sang, hong-lu,
 dzielnice: [dystrykt-10]
 miejsca: [ulica-lombardow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [zlote-galezie, black-card]
 sekcje_analizy:
   - "Na łyżeczce → Na łyżeczce"

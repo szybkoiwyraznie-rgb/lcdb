@@ -6,9 +6,9 @@ rola: grzesznik
 numer_grzesznika: 9
 pierwowzor: Rodion Raskolnikow — bohater „Zbrodni i kary” Dostojewskiego
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
-miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+miejsca: [mephistopheles, ciemny-las, ulica-lombardow, wieza-samochodow, kasyno-poziom-1]
+frakcje: [limbus-company, j-corp, jurodiwi]
+watki: [kim-sa-przybysze-z-autobusu, przeszlosc-rodion]
 pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla, zlote-galezie]
 konteksty: [statek-tezeusza, zbrodnia-i-kara]
 tagi: [autobus]

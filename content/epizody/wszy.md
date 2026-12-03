@@ -25,7 +25,7 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-W Etapie 2-4 okoliczne lombardy jeden po drugim zamykają drzwi, a ludziom z LCB i LCCB drogę zagradza pościg [[gang-tingtang|gangu Tingtang]], żądny odwetu za „najmłodszego braciszka” z guzem na czole. Zanim wybuchnie walka, [[outis|Outis]] wygłasza pod adresem dwójki z LCCB tyradę, która daje etapowi tytuł („traktowaliście nas jak bezużyteczne wszy”) i zapowiada, że „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady.”. W tej części drogi [[gregor|Gregor]] przybiera swoją pierwszą Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]] ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[don-quixote|Don Quixote]]).
+W Etapie 2-4 okoliczne lombardy jeden po drugim zamykają drzwi, a ludziom z LCB i LCCB drogę zagradza pościg [[gang-tingtang|gangu Tingtang]], żądny odwetu za kompana z guzem na czole („Nasz kochany najmłodszy braciszek ma przez was guza na czole!”). Zanim wybuchnie walka, [[outis|Outis]] wygłasza pod adresem dwójki z LCCB tyradę, która daje etapowi tytuł („traktowaliście nas jak bezużyteczne wszy”) i zapowiada, że „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady.”. W tej części drogi [[gregor|Gregor]] przybiera swoją pierwszą Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]] ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[don-quixote|Don Quixote]]).
 }}
 
 ## Przeciwnicy

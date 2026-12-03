@@ -24,7 +24,7 @@ Pierwsza [[tozsamosci|Tożsamość]] [[outis|Outis]] nosi miano Grzesznik LCB �
 }}
 
 {{model pewnosc=40 pytanie="Czy Outis ma wobec Kierownika własny plan, o którym nie mówi?"
-W kwestiach brzmi jak wzorowa podwładna: „Natychmiast wyruszam do boju.”, „Zgodnie z rozkazem.”, a sukces kwituje słowami: „To zasługa w 99% rozkazów Kierownika, a w 1% moich umiejętności!”. Akta zakazują jednak wglądu w jej przeszłość i ostrzegają o „obracających się trybikach w jej głowie”, a pytanie „Ile jest pan gotów poświęcić dla zwycięstwa, Kierowniku?” połączone z „Jak wiele… siebie jest pan w stanie porzucić?” brzmi bardziej jak badanie granic przełożonego niż zwykła troska. Przeciw: w filii D-02 otwarcie stawała przed Vergiliusem w obronie Dantego, więc żołnierski ton może być jej autentycznym nawykiem służbowym.
+W kwestiach brzmi jak wzorowa podwładna: „Natychmiast wyruszam do boju.”, „Zgodnie z rozkazem.”, a sukces kwituje słowami: „To zasługa w 99% rozkazów Kierownika, a w 1% moich umiejętności!”. Akta zakazują jednak wglądu w jej przeszłość i każą pilnować, „by poza misją nie było słychać, jak obracają się trybiki w jej głowie”, a pytanie „Ile jest pan gotów poświęcić dla zwycięstwa, Kierowniku?” połączone z „Jak wiele… siebie jest pan w stanie porzucić?” brzmi bardziej jak badanie granic przełożonego niż zwykła troska. Przeciw: w filii D-02 otwarcie stawała przed Vergiliusem w obronie Dantego, więc żołnierski ton może być jej autentycznym nawykiem służbowym.
 }}
 
 ## Słowa
@@ -56,7 +56,7 @@ Kierowniku? Przy pańskich marnych zdolnościach bojowych chodzenie w pojedynkę
 }}
 
 {{opracowanie
-W rozmowie jest zawsze na wezwanie („jeśli Kierownik wezwie, natychmiast porzucę wszystko i się stawię”), ale i ocenia: pyta, ile Kierownik poświęci dla zwycięstwa, strofuje „żółtodziobów, którzy nie powąchali prochu” (z zastrzeżeniem „oczywiście nie mówię o panu, Kierowniku”), a w bezczynności ostrzega, że „przy pańskich marnych zdolnościach bojowych chodzenie w pojedynkę jest niebezpieczne”.
+W rozmowie jest zawsze na wezwanie („jeśli Kierownik wezwie, natychmiast porzucę wszystko i się stawię”), ale i ocenia: pyta, ile Kierownik poświęci dla zwycięstwa, narzeka na misje „z żółtodziobami, którzy nie powąchali prochu” (z zastrzeżeniem „oczywiście nie mówię o panu, Kierowniku”), a w bezczynności ostrzega, że „przy pańskich marnych zdolnościach bojowych chodzenie w pojedynkę jest niebezpieczne”.
 }}
 
 ### W drodze i w boju

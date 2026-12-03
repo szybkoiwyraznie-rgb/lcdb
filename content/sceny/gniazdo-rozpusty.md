@@ -11,7 +11,7 @@ postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff,
 dzielnice: [dystrykt-10]
 miejsca: [mephistopheles, podziemia-kasyna]
 frakcje: [limbus-company, j-corp]
-watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie, przeszlosc-rodion]
 pojecia: [zlote-galezie]
 sekcje_analizy:
   - "Napięcie w autobusie → Napięcie w autobusie"
@@ -19,6 +19,14 @@ sekcje_analizy:
   - "Z podziemi kasyna → Z podziemi kasyna"
 tagi: [autobus, galaz, kasyno, hazard]
 utworzono: 2026-12-02
+interpretacje:
+  - data: "2026-12-03 20:00"
+    fragment: Analiza
+    zmiana: Na Ulicy Lombardów Rodion zdradza wcześniejszą znajomość Jurodiwych („‘Jurodiwi’? A co oni tu…”), a pod wieżą z aut ucina pytania Gregora deklaracją, że postanowiła zapomnieć o przeszłości — to już nie ogólna znajomość Zaułków, lecz własna przeszłość w J Corp.
+    pewnosc_poprzedniego: 50
+    pewnosc: 75
+    poprzednio: |
+      Vergilius mówi o niej pewnie: „Znasz je aż za dobrze. Będziesz tam jak u siebie.” — a ona na samo imię Gniazda milknie, choć dotąd na wszystko odpowiadała żartem. Akta notują „przykre piętno urodzenia w Zaułkach” i zamiłowanie do hazardu, a opis celu rozpięty jest między dwoma biegunami jej życia: „utonąć w pieniądzach albo uschnąć z biedy”. Jeśli była w J Corp. — jako klientka, pracownica albo ktoś, kto tam przegrał — wie więcej, niż mówi. Przeciw: „znasz je aż za dobrze” może znaczyć tylko „znasz takie miejsca z Zaułków”, a milczenie — wstyd za biedę, nie wiedzę.
 
 ---
 
@@ -163,8 +171,8 @@ Autobus wraca z filii w atmosferze, którą narrator zwala na Vergiliusa: „Ile
 Dalej Vergilius nie pozwala podwieźć „szanownego pasażera pod same drzwi filii” i woła: „Charon, postój.”. [[charon|Charon]] pyta: „Co to ‘postój’?”, a po wyjaśnieniu, że „stań”, miele pod nosem: „Stanąć to czerwony. Czerwony, co Charon nie smakuje.” — i „bez ostrzeżenia wdepnęła hamulec”, wysadzając większość Grzeszników z siedzeń. „Energii wam nie brakuje. To dobrze. Wysiadać.”, a [[hong-lu|Hong Lu]] prosi w odpowiedzi o taksówkę.
 }}
 
-{{model pewnosc=50 pytanie="Czy Rodion zna J Corp. z pierwszej ręki?"
-Vergilius mówi o niej pewnie: „Znasz je aż za dobrze. Będziesz tam jak u siebie.” — a ona na samo imię Gniazda milknie, choć dotąd na wszystko odpowiadała żartem. Akta notują „przykre piętno urodzenia w Zaułkach” i zamiłowanie do hazardu, a opis celu rozpięty jest między dwoma biegunami jej życia: „utonąć w pieniądzach albo uschnąć z biedy”. Jeśli była w J Corp. — jako klientka, pracownica albo ktoś, kto tam przegrał — wie więcej, niż mówi. Przeciw: „znasz je aż za dobrze” może znaczyć tylko „znasz takie miejsca z Zaułków”, a milczenie — wstyd za biedę, nie wiedzę.
+{{model pewnosc=75 pytanie="Czy Rodion zna J Corp. z pierwszej ręki?"
+Vergilius mówi o niej pewnie: „Znasz je aż za dobrze. Będziesz tam jak u siebie.” — a ona na samo imię Gniazda milknie, choć dotąd na wszystko odpowiadała żartem. Na [[ulica-lombardow|Ulicy Lombardów]] rozpoznaje z nazwy [[jurodiwi|Jurodiwych]] („‘Jurodiwi’? A co oni tu…”) i pośpiesznie urywa rozmowę na ich temat ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]), a pod [[wieza-samochodow|wieżą z aut]] zbywa pytanie [[gregor|Gregora]] o podobne miejsca słowami: „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[przeszlosc-rodion|Co Rodion zostawiła w J Corp.?]]). Wszystko wskazuje więc na to, że J Corp. i jego Zaułki to jej własna przeszłość, a nie tylko miejsce znane ze słyszenia.
 }}
 
 {{opracowanie

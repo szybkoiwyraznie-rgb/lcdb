@@ -53,3 +53,13 @@ W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją
 {{opracowanie
 W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szczerze mówiąc, to cud, że w ogóle przyjęli cię do naszego biura”. Biuro kupiło „pewien drogi sprzęt”, maski przeciwgazowe, ale nie dla niej. Yuri wie, że „bez żadnych znajomości trudno, żeby biuro mnie doceniło”. Na zarzut tchórzostwa Hopkins odpowiada: „Fikser i tchórzostwo? Nie gadaj bzdur” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Fikser, który ucieka, by przeżyć, nie jest dla niego tchórzem. Vergilius radził, by Fikserów 8. stopnia „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
 }}
+
+## Gorączka w ruinach i Barwny Fikser
+
+{{opracowanie
+Po upadku [[lobotomy-corporation|L Corp.]] zrujnowane [[filie-l-corp|filie]] przyciągają zarówno Syndykaty, jak i [[fikserzy|Fikserów]] spragnionych szybkiego zarobku: [[ishmael|Ishmael]] wspomina, że krążą wśród nich hasła „Lobotomy Dream” i „Enkephalin Rush”, a wielu przypłaca takie wyprawy życiem na pierwszym piętrze ([[smrod-z-podziemi|Smród z podziemi]]). Na drugim biegunie fachu stoi [[vergilius|Vergilius]]: w drodze do [[j-corp|J Corp.]] [[don-quixote|Don Quixote]] wspomina dzień swojego zwerbowania jako zaszczyt wezwania „przez samego Barwnego Fiksera, Szkarłatne Spojrzenie!” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{model pewnosc=80 pytanie="Co oznacza miano Barwnego Fiksera przy przydomku Szkarłatne Spojrzenie?"
+Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 8. stopnia”), które [[vergilius|Vergilius]] lekceważąco zalicza do samego dołu hierarchii ([[slowko-na-stronie|Słówko na stronie]]). Jego własnego przydomku Szkarłatne Spojrzenie ze czcią lub respektem używali dotąd [[pantera|Pantera]] w prologu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) oraz [[hopkins|Hopkins]] pod filią ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a teraz [[don-quixote|Don Quixote]] łączy go wprost z tytułem „Barwnego Fiksera” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Wszystko wskazuje na to, że najwybitniejsi Fikserzy w Mieście otrzymują osobny tytuł oparty na barwie — stąd szkarłat w mianie Vergiliusa.
+}}

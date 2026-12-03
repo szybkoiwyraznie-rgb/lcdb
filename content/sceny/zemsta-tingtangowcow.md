@@ -70,7 +70,7 @@ Nawet Effie zbiła z tropu ta pewna siebie postawa Outis.
 {{opracowanie
 ### Ulica Lombardów
 
-Tingtangowiec zgrywający twardziela wraca z kompanem po zemstę za „najmłodszego braciszka” i urządza Grzesznikom rozprawę: „Myślicie, płotki, że ruszycie naszą rodzinę i ujdzie wam to na sucho?”. Lombardy na ulicy już pozamykały drzwi, żeby nie dać się wciągnąć w zamieszanie — dokładnie tak, jak przewidziała Saude ([[gang-tingtang|Gang Tingtang]]; [[saude|Saude]]).
+Tingtangowiec zgrywający twardziela wraca z kompanem po zemstę za najmłodszego braciszka z guzem na czole („Nasz kochany najmłodszy braciszek ma przez was guza na czole!”) i urządza Grzesznikom rozprawę: „Myślicie, płotki, że ruszycie naszą rodzinę i ujdzie wam to na sucho?”. Lombardy na ulicy już pozamykały drzwi, żeby nie dać się wciągnąć w zamieszanie — dokładnie tak, jak przewidziała Saude ([[gang-tingtang|Gang Tingtang]]; [[saude|Saude]]).
 }}
 
 {{opracowanie

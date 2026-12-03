@@ -6,7 +6,7 @@ rodzaj: dzielnica
 numer_dzielnicy: 10
 frakcja: j-corp
 rozdzial: canto-ii-niekochajaca
-miejsca: [podziemia-kasyna, ulica-lombardow, kasyno-poziom-1]
+miejsca: [podziemia-kasyna, ulica-lombardow, wieza-samochodow, kasyno-poziom-1]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu, meursault, tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
 utworzono: 2026-12-02
 tagi: [miasto]
@@ -21,5 +21,5 @@ Nagłówek drugiego rozdziału osadza podróż w roku 984-01, pod szyldem [[j-co
 ## Zaułki i kasyno
 
 {{opracowanie
-Zanim drużyna wejdzie do kasyna, przemierza tutejsze [[zaulki|Zaułki]]: [[ulica-lombardow|Ulicę Lombardów]], gdzie wycena zastawu zależy od szczęścia danego dnia i gdzie grasują [[gang-tingtang|gang Tingtang]] oraz [[jurodiwi|Jurodiwi]], a dalej złomowisko spiętrzonych wraków samochodów zwane wieżą z aut — „ostatni przystanek hazardzistów” ([[punkt-zbiorki|Punkt zbiórki]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[wejscie-do-kasyna|Wejście do kasyna]]). Po odebraniu szefowi gangu koszul i Kanistra życzeń z [[moc-zyczen|Mocą Życzeń]] oddział dostaje się na [[kasyno-poziom-1|pierwszy poziom kasyna]], gdzie od razu wybucha starcie z ochroniarzami ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
+Zanim drużyna wejdzie do kasyna, przemierza tutejsze [[zaulki|Zaułki]]: [[ulica-lombardow|Ulicę Lombardów]], gdzie wycena zastawu zależy od szczęścia danego dnia i gdzie grasują [[gang-tingtang|gang Tingtang]] oraz [[jurodiwi|Jurodiwi]], a dalej złomowisko spiętrzonych wraków samochodów zwane [[wieza-samochodow|wieżą z aut]], które [[effie|Effie]] określa jako „Ostatni przystanek hazardzistów” ([[punkt-zbiorki|Punkt zbiórki]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[wejscie-do-kasyna|Wejście do kasyna]]). Po odebraniu szefowi gangu koszul i Kanistra życzeń z [[moc-zyczen|Mocą Życzeń]] oddział dostaje się na [[kasyno-poziom-1|pierwszy poziom kasyna]], gdzie od razu wybucha starcie z ochroniarzami ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}

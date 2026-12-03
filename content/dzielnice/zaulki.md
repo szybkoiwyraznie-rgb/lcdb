@@ -5,7 +5,7 @@ tytul: Zaułki
 rodzaj: zaulki
 frakcje: [szczury, g-corp, gang-tingtang, jurodiwi]
 postacie: [rodion, vergilius, ishmael, gregor, hong-lu, saude]
-miejsca: [mephistopheles, ulica-lombardow]
+miejsca: [mephistopheles, ulica-lombardow, wieza-samochodow]
 tagi: [miasto]
 utworzono: 2026-11-27
 interpretacje:
@@ -56,6 +56,6 @@ W Etapie 1-8 w Zaułkach Dystryktu 4 stoją „żołnierze z robaczymi głowami�
 ## Prawa Zaułków Dystryktu 10
 
 {{opracowanie
-W [[dystrykt-10|Dystrykcie 10]] [[saude|Saude]] wykłada [[sinclair|Sinclairowi]] twardą zasadę tutejszych ulic: „Zaułki mają własne prawa. My jesteśmy tu tylko obcymi, którzy przyszli załatwić sprawę i zaraz odejdą, o tak.”. Na [[ulica-lombardow|Ulicy Lombardów]] kupcy płacą opłatę za miejsce lokalnym Syndykatom takim jak [[gang-tingtang|gang Tingtang]], z obawą spoglądają na nasyłających zbirów [[jurodiwi|Jurodiwych]], a na sygnał o bójce zamykają drzwi jeden po drugim ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
+W [[dystrykt-10|Dystrykcie 10]] [[saude|Saude]] wykłada [[sinclair|Sinclairowi]] twardą zasadę tutejszych ulic: „Zaułki mają własne prawa, które splatają się w jedną gęstą sieć, i tak to wszystko się kręci, tak się składa.”, dodając, że „tacy obcy jak my” nieudolnym wtrącaniem się tylko zwrócą na siebie uwagę. Na [[ulica-lombardow|Ulicy Lombardów]] kupcy płacą opłatę za miejsce lokalnym Syndykatom takim jak [[gang-tingtang|gang Tingtang]], z obawą spoglądają na nasyłających zbirów [[jurodiwi|Jurodiwych]], a na sygnał o bójce zamykają drzwi jeden po drugim; dalej, pod samym kasynem, wznosi się [[wieza-samochodow|wieża z aut]] pozostawionych przez spłukanych hazardzistów ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 

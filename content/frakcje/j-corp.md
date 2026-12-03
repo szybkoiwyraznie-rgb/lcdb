@@ -35,5 +35,5 @@ Według [[faust|Faust]] dzisiejsza [[osobliwosc|Osobliwość]] J Corp. wyrosła 
 }}
 
 {{model pewnosc=90 pytanie="Czy J Corp. to korporacja, do której należy Dystrykt 10?"
-Dziesiąta litera alfabetu odpowiada numerowi [[dystrykt-10|Dystryktu 10]], Vergilius mówi o J Corp. wprost jako o „Gnieździe rozpusty”, a objaśnienia o [[miasto-i-gniazda|Mieście i Gniazdach]] oraz [[skrzydla|Skrzydłach]] potwierdzają, że każdym z 26 Dystryktów i jego Gniazdem zarządza megakorporacja dysponująca własną [[osobliwosc|Osobliwością]] — dokładnie taką, jaką Saude rozpoznaje w Kanistrze życzeń J Corp. ([[koszule-tingtangowcow|Koszule tingtangowców]]). J Corp. jest więc niemal na pewno Skrzydłem zarządzającym Gniazdem w Dystrykcie 10.
+Dziesiąta litera alfabetu odpowiada numerowi [[dystrykt-10|Dystryktu 10]], Vergilius zapowiada obszar J Corp. słowami „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy”, a objaśnienia o [[miasto-i-gniazda|Mieście i Gniazdach]] oraz [[skrzydla|Skrzydłach]] potwierdzają, że każdym z 26 Dystryktów i jego Gniazdem zarządza megakorporacja dysponująca własną [[osobliwosc|Osobliwością]] — dokładnie taką, jaką Effie rozpoznaje w Kanistrze życzeń J Corp. ([[koszule-tingtangowcow|Koszule tingtangowców]]). J Corp. jest więc niemal na pewno Skrzydłem zarządzającym Gniazdem w Dystrykcie 10.
 }}

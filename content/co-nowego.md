@@ -1,6 +1,6 @@
 ## 2026-12-03 — Automaty do gry, ochroniarze kasyna
 
-Na [[kasyno-poziom-1|pierwszym poziomie kasyna]] plan przebrania sypie się w jednej chwili: [[don-quixote|Don Quixote]] wrzuca do automatu Monetę na pokaz, [[dante|Dante]] z naklejką [[moc-zyczen|Mocy Życzeń]] na ręce wciska przycisk i rozbija główną wygraną, a strażnicy dostrzegają [[ryoshu|Ryōshū]], która weszła do środka „we własnych ciuchach”. [[faust|Faust]] ogłasza, że „brak planu staje się planem”, i Kierownik wydaje rozkaz do boju: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[automaty-do-gry|Automaty do gry]]).
+Na [[kasyno-poziom-1|pierwszym poziomie kasyna]] plan przebrania sypie się w jednej chwili: [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przy automacie z pozostawioną grą, wciska przycisk dłonią oklejoną [[moc-zyczen|Mocą Życzeń]] i rozbija główną wygraną, a strażnicy dostrzegają [[ryoshu|Ryōshū]], która weszła do środka „we własnych ciuchach”. [[faust|Faust]] ogłasza, że „brak planu staje się planem”, i Kierownik wydaje rozkaz do boju: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[automaty-do-gry|Automaty do gry]]).
 
 W sali automatów ruszają do walki [[wyprezony-ochroniarz-kasyna|Wyprężeni ochroniarze kasyna]] i [[pewny-siebie-ochroniarz-kasyna|Pewni siebie ochroniarze kasyna]]. Spisane dla Kierownika objaśnienia o [[zlote-galezie|Złotych Gałęziach]] potwierdzają, że to spoczywająca w podziemiach upadłych filii Lobotomy Corporation kwintesencja jej technologii i najważniejszy cel wyprawy ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
 
@@ -12,7 +12,7 @@ Z objaśnień o [[lobotomy-corporation|Lobotomy Corporation]] wiadomo już, że 
 
 ## 2026-12-03 — Wieża z aut, Skrzydła
 
-Oddział przebija się przez ludzi [[gang-tingtang|gangu Tingtang]] do wieży z aut — „ostatniego przystanku hazardzistów” i trampoliny, z której gang wybił się na handlu używanymi autami. [[saude|Saude]] i [[effie|Effie]] oprowadzają po stosach wraków z listami pożegnalnymi od rodzin, a gdy kolejny tingtangowiec pyta przybyszów, skąd są, [[don-quixote|Don Quixote]] urywa okrzyk „Jesteśmy z Limbu…!” w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[wieza-z-aut|Wieża z aut]]).
+Oddział przebija się przez ludzi [[gang-tingtang|gangu Tingtang]] do [[wieza-samochodow|wieży z aut]] — miejsca, które [[effie|Effie]] nazywa krótko: „Ostatni przystanek hazardzistów”, i trampoliny, z której gang wybił się na handlu używanymi autami. [[saude|Saude]] i Effie oprowadzają po stosach wraków z listami pożegnalnymi od rodzin, a gdy kolejny tingtangowiec pyta przybyszów, skąd są, [[don-quixote|Don Quixote]] urywa okrzyk „Jesteśmy z Limbu…!” w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[wieza-z-aut|Wieża z aut]]).
 
 Spisane dla Kierownika objaśnienia o [[skrzydla|Skrzydłach]] potwierdzają, że to 26 megakorporacji zarządzających [[gniazda|Gniazdami]] Miasta dzięki swoim [[osobliwosc|Osobliwościom]], a za bezpieczeństwo Gniazda opustoszałego po Złamaniu Skrzydła „nikt nie ręczy”.
 

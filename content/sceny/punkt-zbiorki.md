@@ -11,7 +11,7 @@ postacie: [dante, faust, outis, yi-sang, ishmael, gregor, hong-lu, heathcliff, r
 dzielnice: [dystrykt-10]
 miejsca: [ulica-lombardow]
 frakcje: [limbus-company, j-corp, lcc]
-watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie, przeszlosc-rodion]
 pojecia: [zlote-galezie]
 sekcje_analizy:
   - "Ulica Lombardów → Ulica Lombardów"

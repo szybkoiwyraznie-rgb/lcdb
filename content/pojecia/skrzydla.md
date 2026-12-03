@@ -3,8 +3,8 @@ typ: pojecie
 slug: skrzydla
 tytul: Skrzydła
 rodzaj: inne
-postacie: [ishmael, rodion, yi-sang, gregor, yuri, hopkins]
-frakcje: [lobotomy-corporation, g-corp]
+postacie: [ishmael, rodion, yi-sang, gregor, yuri, hopkins, outis]
+frakcje: [lobotomy-corporation, g-corp, d-corp, j-corp, n-corp]
 tagi: [miasto, l-corp]
 utworzono: 2026-11-28
 interpretacje:
@@ -61,5 +61,5 @@ W filii okazuje się, że Skrzydłem było też [[g-corp|G Corp.]]. [[gregor|Gre
 }}
 
 {{opracowanie
-Objaśnienia spisane dla Kierownika porządkują ustrój Miasta: 26 [[miasto-i-gniazda|Dystryktom i Gniazdom]] odpowiada 26 megakorporacji zwanych Skrzydłami, a każda opiera swoją potęgę na [[osobliwosc|Osobliwości]]. Gdy Skrzydło zostaje złamane, z czasem na jego miejscu wyrasta nowe, lecz w okresie przejściowym za bezpieczeństwo opustoszałego Gniazda „nikt nie ręczy” — co tłumaczy los ludzi z dawnych [[g-corp|G Corp.]] i [[lobotomy-corporation|L Corp.]] ([[dystrykt-10|Dystrykt 10]]).
+Objaśnienia spisane dla Kierownika porządkują ustrój Miasta: 26 [[miasto-i-gniazda|Dystryktom i Gniazdom]] odpowiada 26 megakorporacji zwanych Skrzydłami, a każda opiera swoją potęgę na [[osobliwosc|Osobliwości]]. Gdy Skrzydło zostaje złamane, z czasem na jego miejscu wyrasta nowe, lecz w okresie przejściowym za bezpieczeństwo opustoszałego Gniazda „nikt nie ręczy” — co tłumaczy los ludzi z dawnych [[g-corp|G Corp.]] i [[lobotomy-corporation|L Corp.]] (po [[biale-noce-i-ciemne-dni|Białych Nocach i Ciemnych Dniach]] miejsce Skrzydła Gniazda L wciąż pozostaje puste). Oprócz nich w opowieści padły dotąd nazwy [[d-corp|D Corp.]], [[j-corp|J Corp.]] oraz — mimochodem w ustach [[outis|Outis]] — [[n-corp|N Corp.]] ([[dystrykt-10|Dystrykt 10]]; [[wojna-sie-skonczyla|Wojna się skończyła]]).
 }}

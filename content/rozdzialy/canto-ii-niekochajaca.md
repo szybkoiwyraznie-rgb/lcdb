@@ -12,7 +12,7 @@ epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, k
 dzielnice: [dystrykt-10, zaulki, gniazda]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang, jurodiwi, szczury]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, yi-sang, saude, effie, wlasciciel-lombardu, meursault, tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
-watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie, przeszlosc-rodion]
 tagi: [galaz, kasyno, hazard, autobus, lombard, lcc, tingtang]
 utworzono: 2026-12-02
 ---

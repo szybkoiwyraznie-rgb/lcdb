@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-01-052-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [gregor, yuri, outis, ishmael, heathcliff, rodion, faust, dante]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
-frakcje: [g-corp, limbus-company]
+frakcje: [g-corp, limbus-company, n-corp]
 watki: [wojna-gniazd]
 pojecia: [glebia-jazni]
 sekcje_analizy:
@@ -86,7 +86,7 @@ Chyba wszyscy Grzesznicy też się zorientowali.
 {{opracowanie
 ### Pamiątka po Ayi
 
-[[gregor|Gregor]] woła [[yuri|Yuri]], żeby ruszała, ale ta szuka wypadłej z torby maski. [[outis|Outis]] radzi, żeby ją wyrzuciła: „Tylko obciąża pani oporządzenie”. Yuri odpowiada, że to „pamiątka po pani Ayi”. [[aya|Aya]] zginęła wcześniej na pierwszym piętrze tej samej filii, zabita macką Anomalii ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Maska jest więc po niej — i po raz pierwszy Yuri trzyma się czegoś, co nie jest jej własnym obowiązkiem wobec zmarłych ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+[[gregor|Gregor]] woła [[yuri|Yuri]], żeby ruszała, ale ta szuka wypadłej z torby maski. [[outis|Outis]] radzi, żeby ją wyrzuciła („Tylko obciąża pani oporządzenie.”), a gdy Yuri tłumaczy, że to „pamiątka po pani Ayi”, kwituje jej gest cierpkim porównaniem do [[n-corp|N Corp.]]: „Nie należy pani nawet do N Corp., a robi pani najbardziej bezsensowną rzecz na świecie.”. [[aya|Aya]] zginęła wcześniej na pierwszym piętrze tej samej filii, zabita macką Anomalii ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Maska jest więc po niej — i po raz pierwszy Yuri trzyma się czegoś, co nie jest jej własnym obowiązkiem wobec zmarłych ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie

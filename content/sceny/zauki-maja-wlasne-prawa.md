@@ -11,7 +11,7 @@ postacie: [dante, saude, effie, gregor, ishmael, outis, faust, wlasciciel-lombar
 dzielnice: [dystrykt-10]
 miejsca: [ulica-lombardow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang, jurodiwi]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [zlote-galezie, osobliwosc, moc-zyczen]
 sekcje_analizy:
   - "Zaułki mają własne prawa → Zaułki mają własne prawa"

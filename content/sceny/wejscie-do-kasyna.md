@@ -9,8 +9,9 @@ streszczenie: "Na złomowisku ze stosami spiętrzonych samochodów Grzesznicy cz
 zapis: rozgrywka/zapisy/2026-12-03-068-canto-ii-niekochajaca-etap-2-6.md
 postacie: [dante, don-quixote, sinclair, yi-sang, meursault, rodion, outis, saude, effie, gregor]
 dzielnice: [dystrykt-10]
+miejsca: [wieza-samochodow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [moc-zyczen, zlote-galezie]
 sekcje_analizy:
   - "Wejście do kasyna → Wejście do kasyna"
@@ -70,5 +71,9 @@ Zapadła chwila niezręcznej ciszy.
 {{opracowanie
 ### Wejście do kasyna
 
-Konstrukcje, które [[dante|Dante]] z daleka brał za wieże, z bliska okazują się „stosami samochodów, ułożonych jeden na drugim”. [[saude|Saude]] i [[effie|Effie]] objaśniają tę „ukrytą atrakcję tutejszych zaułków”: to „Ostatni przystanek hazardzistów” oraz „trampolina, z której gang Tingtang wybił się na handlu używanymi autami”. Na karoseriach widnieją napisy od rodzin — [[sinclair|Sinclair]] odczytuje słowo „Tęsknię”, a [[rodion|Rodion]] gasi jego nadzieję, że właściciele wrócą cali i zdrowi, po czym ucina pytania [[gregor|Gregora]] o własną przeszłość („Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.”). Gdy [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] pyta intruzów, skąd się wzięli na terenie gangu, [[don-quixote|Don Quixote]] wykrzykuje „Jesteśmy z Limbu…!” i po nauczce z poprzedniej potyczki urywa w pół słowa — zostawiając zbira w niezręcznej ciszy z pytaniem: „Czemu nie kończysz?!” ([[gang-tingtang|Gang Tingtang]]; [[wieza-z-aut|Wieża z aut]]).
+Konstrukcje, które [[dante|Dante]] z daleka brał za wieże, z bliska okazują się „stosami samochodów, ułożonych jeden na drugim” ([[wieza-samochodow|Wieża z aut]]). [[saude|Saude]] i [[effie|Effie]] objaśniają, że to „ukryta atrakcja tutejszych zaułków”: „Ostatni przystanek hazardzistów” oraz „trampolina, z której gang Tingtang wybił się na handlu używanymi autami”. Na karoseriach widnieją napisy od rodzin — [[sinclair|Sinclair]] odczytuje słowo „Tęsknię”, a [[rodion|Rodion]] gasi jego nadzieję, że właściciele wrócą cali i zdrowi, po czym ucina pytania [[gregor|Gregora]] o własną przeszłość („Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.”; [[przeszlosc-rodion|Co Rodion zostawiła w J Corp.?]]). Gdy [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] pyta intruzów, skąd się wzięli na terenie gangu, [[don-quixote|Don Quixote]] wykrzykuje „Jesteśmy z Limbu…!” i po nauczce z poprzedniej potyczki urywa w pół słowa — zostawiając zbira w niezręcznej ciszy z pytaniem: „Czemu nie kończysz?!” ([[gang-tingtang|Gang Tingtang]]; [[wieza-z-aut|Wieża z aut]]).
+}}
+
+{{model pewnosc=65 pytanie="Dlaczego Don Quixote w ostatniej chwili urywa nazwę Limbus Company?"
+Etap wcześniej, gdy w Zaułkach zaczęła przedstawiać drużynę tym samym okrzykiem „Jesteśmy z Limbu…!”, [[effie|Effie]] rzucił się na nią i zatkał jej usta, tłumacząc, że w operacji pod przykrywką nie wolno rozpowiadać nazwy firmy ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]). Pod [[wieza-samochodow|wieżą z aut]] Don Quixote z rozpędu powtarza dokładnie ten sam początek zdania, lecz tym razem sama chrząka („Ekhm…”) i milknie bez niczyjej interwencji — znak, że nawet ona potrafi zapamiętać zakaz taktyczny, choć dopiero w połowie wykrzyczanego słowa.
 }}

@@ -21,7 +21,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Ishmael zna jej historię ze słyszenia, więc upadek L Corp. to w Mieście znane wydarzenie. Co do niego doprowadziło, opowieść nie mówi.
+Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Spisane później objaśnienia precyzują, że do jej upadku doprowadziły [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]].
 }}
 
 ## Upadłe Skrzydło
