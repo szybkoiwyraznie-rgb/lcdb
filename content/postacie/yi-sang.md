@@ -112,6 +112,10 @@ W lombardzie odrzuca uprzedzenie wobec nazwy gangu: „Zakładać z rozmysłem b
 W Zaułkach pada od tingtangowca, ale przy powtórce sam kładzie drugiego jednym ciosem; przy planie Saude przytakuje, że „przebranie to najlepszy sposób na to, żeby się zlać w tłumie” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+Przy wieży z aut konstatuje jednym zdaniem: „Auta piętrzą się niczym wieże” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

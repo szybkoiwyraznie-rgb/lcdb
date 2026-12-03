@@ -188,6 +188,10 @@ Nie wierzy we „współpracę” z LCC („Mamy po prostu leźć za nimi krok w
 Na Ulicy Lombardów, gdy zbirzy Tingtang wracają po zemstę, komentuje monolog Outis („Nikt aż tak tego nie ujął, Outis…”, „No mówię przecież, że tylko ty tak uważasz…”, „…Ech.”). W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]] — Zamach z Przygnębienia, Dźgnięcie i Siekanie z Lenistwa, a jej słowa wracają do wojny i wspomnień, których nie da się odciąć ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 }}
 
+{{opracowanie
+Wypytuje Rodion o bywanie w takich miejscach i sam przyznaje, że „coś mu się zdaje, że wyszłaby z tego ciekawa historia” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[rodion|Rodion]]).
+}}
+
 ## Relacje
 
 {{opracowanie

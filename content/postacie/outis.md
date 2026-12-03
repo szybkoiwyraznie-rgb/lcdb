@@ -112,6 +112,10 @@ Na Ulicy Lombardów prowadzi monolog, który daje etapowi tytuł: „traktowali�
 W Zaułkach Dystryktu 10 podsumowuje tingtangowca „Odpadkiem, któremu daleko do podstępów… blisko do niedorzeczności”, kończąc wymianę „głowę o ścianę”, a Saude ustawia ją w grupie do przebrania za tingtangowca ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
 }}
 
+{{opracowanie
+Nie zabiera głosu poza jedną kropką — w rozmowie o ostatnim przystanku hazardzistów milczy ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

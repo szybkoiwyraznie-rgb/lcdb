@@ -104,6 +104,10 @@ Dostaje kopertę „sprzątaczka” i protestuje, potem słyszy o „bohaterach�
 W Zaułkach obiecuje „zająć się tym osobiście”, ale Effie zatyka mu „rycerze z Limbus”, a Ishmael odradza wywieszanie billboardu. Przy planie Saude rozgląda się za przebraniem, a Ishmael pyta, czy w ogóle umie leżeć na ziemi ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[effie|Effie]]; [[ishmael|Ishmael]]).
 }}
 
+{{opracowanie
+Przy wieży z aut woła wszystkich do oglądania („Ooo…? Hej, wszyscy! Pójdźcież tu i spójrzcie!”), czyta listy na autach od rodzin, a na wezwanie Tingtangowca odpowiada „Jesteśmy z Limbu…!” — i zanika w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

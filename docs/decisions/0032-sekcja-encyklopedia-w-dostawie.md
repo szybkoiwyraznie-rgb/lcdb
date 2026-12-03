@@ -13,6 +13,10 @@ Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore
 3. **Znacznik rodzaju to etykieta, nie treść.** `niepokryteWierszeZapisu` pomija wiersze `--- NAZWA ---`, bo nie są cytatem do umieszczenia na kartach — podobnie jak puste wiersze i nagłówki.
 4. **Bramka zapisu jak dla notatek.** `tools/sprawdz-zapis.mjs` traktuje `encyklopedia` jak `akta`/`piosenka`/`notatki`: każdy wiersz archiwum (poza znacznikiem i nagłówkami) musi znaleźć się w blokach `:::zapis` kart.
 
+## Uzupełnienie (LC_2_6, 2026-12-03)
+
+Dostawa LC_2_6 przyniosła wpis encyklopedii **bez znacznika** — samodzielny blok `### Skrzydła` z samymi cytatami `> …`, po zestawieniu przeciwników oddzielonym zwykłym `---`. Rozpoznanie rozszerzone: blok `### Tytuł` (nie `### Etap`), którego cała treść to cytaty `> …`, też jest sekcją `encyklopedia` — dzięki temu miękka granica `---` rozdziela go od bloku przeciwników różnego rodzaju. Znacznik `--- ENCYKLOPEDIA ---` pozostaje preferowaną formą; obie formy trafiają do archiwum `…-encyklopedia.md` i na karty pojęć.
+
 ## Konsekwencje
 
 - `npm run dostawa -- <plik> --zapisz` zapisuje sekcje encyklopedii bez zatrzymania; archiwa lądują w `rozgrywka/zapisy/RRRR-MM-DD-NNN-<rdzeń>-encyklopedia.md`.

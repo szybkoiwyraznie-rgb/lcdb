@@ -40,3 +40,8 @@ Cięcie w dół to grzech Żądzy zadany przebiciem, w trzech odsłonach. Cięż
 - [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] — jeden w szeregu i dwóch jako wsparcie przy pozycji 8; trzeci z szeregu pada od Ryōshū.
 }}
 
+{{opracowanie
+- [[wejscie-do-kasyna|Wejście do kasyna]] — przy wejściu do kasyna: dwóch w szeregu i jeden jako wsparcie, wszyscy przy pozycji 9; jeden z nich urządza Grzesznikom przesłuchanie o terenie i wodzu gangu.
+}}
+
+

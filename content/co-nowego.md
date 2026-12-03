@@ -1,3 +1,9 @@
+## 2026-12-03 — Wieża z aut, Skrzydła
+
+Nowa scena [[wejscie-do-kasyna|Wejście do kasyna]] (Etap 2-6): Grzesznicy docierają do wieży z aut — dawnego wejścia do kasyna i trampoliny, z której gang Tingtang wybił się na handel autami. Saude i Effie opowiadają o ostatnim przystanku hazardzistów, Tingtangowiec nielubiący fasoli wzywa ich do odpowiedzi, a Don Quixote kończy przedstawienie zdaniem „Jesteśmy z Limbu…!” w niezręcznej ciszy.
+
+Nowa wiedza encyklopedyczna na karcie [[skrzydla|Skrzydła]]: Skrzydła to 26 megakorporacji zarządzających Gniazdami Miasta, a za bezpieczeństwo Gniazda opustoszałego po Złamaniu „nikt nie ręczy”. Epizod [[wieza-z-aut|Wieża z aut]] otwarty na progu kolejnej walki. Nowe wpisy w [[skarb-u-kresu-piekla|Skarb u kresu piekła]].
+
 ## 2026-12-02 — Jesteśmy z Limbu…, Miasto i Gniazda
 
 Nowa scena [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] (Etap 2-5): w Zaułkach Dystryktu 10 Grzesznicy zamykają niekończącą się falę tingtangowców — Effie ucina Quixote'owi „rycerze z Limbus”, a po walce Saude proponuje przebrania za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi Moc Życzeń.

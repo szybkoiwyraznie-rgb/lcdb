@@ -60,6 +60,10 @@ W lombardzie, gdy właściciel opowiada o grupie „Jurodiwi”, dopowiada za ni
 W Zaułkach pyta, czy wytrącanie przeciwnika z równowagi ma jakiś sens, i zamyka kwestią, czy „to było już wszystko”. Przy planie Saude godzi się na przebranie, jeśli tylko nie trzeba będzie kłamać ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
 }}
 
+{{opracowanie
+Przy wejściu do kasyna ogranicza się do jednego słowa: „Ponuro” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

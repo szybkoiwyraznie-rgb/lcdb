@@ -40,3 +40,8 @@ Ma trzy ciosy. Zamach to grzech Żądzy, bije jednego przeciwnika i wychodzi w t
 - [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] — jeden w szeregu i dwóch jako wsparcie przy pozycji 8; trzeci z szeregu pada od Ryōshū.
 }}
 
+{{opracowanie
+- [[wejscie-do-kasyna|Wejście do kasyna]] — przy wejściu do kasyna: dwóch w szeregu i jeden jako wsparcie, wszyscy przy pozycji 9.
+}}
+
+

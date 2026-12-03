@@ -440,6 +440,30 @@ test('dostawa z „## Część:” przed powtórzonym etapem: nagłówek zostaje
   assert.equal(sekcje[0].tekst.includes('## Część'), false);
 });
 
+test('dostawa LC_2_6: zestawienie bez umiejętności i encyklopedia bez znacznika rozdzielają się miękką granicą', () => {
+  const dostawa = [
+    '### Etap 2-6 · Wieża z aut', '', '*— Po walce —*', '', '**Don Quixote:** Jesteśmy z Limbu…!', '',
+    '---', '',
+    '### Etap 2-6 · Wieża z aut', '',
+    '- **Fala 1:** Tingtangowiec, który chciał być groźny ×2 (poz. 9)', '',
+    '*Opis przy wcześniejszym spotkaniu: Tingtangowiec, który chciał być groźny.*', '',
+    '---', '',
+    '### Skrzydła', '',
+    '> Skrzydła to 26 megakorporacji.', '> Każde dba o swoje Gniazdo.',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'encyklopedia']);
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-12-03', numer: 68 + i, rozdzial: 'canto-ii-niekochajaca' }));
+  assert.equal(nazwy[1], '2026-12-03-069-canto-ii-niekochajaca-etap-2-6-przeciwnicy.md');
+  assert.equal(nazwy[2], '2026-12-03-070-skrzydla-encyklopedia.md');
+  assert.equal(rodzajPoNazwie(nazwy[1]), 'przeciwnicy');
+  assert.equal(rodzajPoNazwie(nazwy[2]), 'encyklopedia');
+  // Kwestie i `*— Po walce —*` wygrywają z regułą encyklopedii.
+  assert.equal(rozpoznajRodzajSekcji('### Coś tam\n\n**Faust:** Raz.\n\n> Cytat.'), 'fabula');
+  // Sam blok `### Etap` z samymi cytatami to nie encyklopedia — etap ma narrację etapu.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 2-6 · Wieża z aut\n\n> Cytat.'), 'nieznany');
+});
+
 test('dostawa: sekcja „--- ENCYKLOPEDIA ---” to nowy rodzaj archiwum (ADR 0032)', () => {
   const dostawa = [
     '### Etap 2-5 · Jesteśmy z Limbu…', '', '*— Przed walką —*', '', '**Effie:** Czekajcie!', '',

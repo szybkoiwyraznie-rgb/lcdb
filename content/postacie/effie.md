@@ -41,3 +41,7 @@ Na Ulicy Lombardów trafia w sam środek zemsty Tingtangowców („Mój Boże…
 {{opracowanie
 W Zaułkach zatyka Don Quixote'owi „rycerze z Limbus” jeszcze przed pierwszym ciosem („chcesz jeszcze wywiesić billboard?”) i zapowiada, że o wydatkach na „fajerwerki” opowie później. Po walce słucha planu Saude co do przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
 }}
+
+{{opracowanie
+Dopowiada jednym zdaniem to, co Saude rozwija: „Ostatni przystanek hazardzistów” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}

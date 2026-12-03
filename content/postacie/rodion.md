@@ -119,6 +119,10 @@ Pyta właściciela o cenę zegarowej głowy Dantego („A ile byś za niego dał
 Wybiera rękawiczki z bydlęcej skóry, wpada w szał na Black Card („Dante! Co to ma znaczyć? Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!”), przerywa właścicielowi opowieść o Jurodiwych i pierwsza woła o odwrót: „Nie powinniśmy się stąd zmywać? Zaraz mogą się tu zwalić tingtangowcy.” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[black-card|Black Card]]; [[jurodiwi|Jurodiwi]]).
 }}
 
+{{opracowanie
+Odmawia opowieści o bywaniu w takich miejscach — „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie” — i dodaje, że trzymałaby się tego, „gdyby nie tacy natręci” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gregor|Gregor]]).
+}}
+
 ## Relacje
 
 {{opracowanie

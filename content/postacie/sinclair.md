@@ -104,6 +104,10 @@ Jako jedyny niepokojąco zerka na bijatykę z właścicielem: „Może… powinn
 Na Ulicy Lombardów znów patrzy na dawną hierarchię: „P-pani Outis zawsze tak na nas patrzyła…” — komentarz do monologu, w którym Outis dzieli świat na odpady i zwycięzców ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[outis|Outis]]).
 }}
 
+{{opracowanie
+Przy wejściu do kasyna czyta z auta napis „Tęsknię” i domyśla się, że jego autorzy „pewnie niedługo po nie wrócą…?”; pyta, czemu tu tyle samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

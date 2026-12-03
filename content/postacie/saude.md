@@ -37,3 +37,7 @@ W drugim lombardzie podaje plan „na łyżeczce” („Proszę sprawdzić dokum
 {{opracowanie
 W Zaułkach Dystryktu 10 odkrywa złomowisko przy wieży z aut i proponuje plan B: przebierać się za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi trochę Mocy Życzeń ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[moc-zyczen|Moc Życzeń]]; [[heathcliff|Heathcliff]]).
 }}
+
+{{opracowanie
+Jako przewodniczka oprowadza po „ukrytej atrakcji zaułków”: dawnym przystanku hazardzistów i trampolinie, z której gang Tingtang wybił się na handel używanymi autami ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
+}}

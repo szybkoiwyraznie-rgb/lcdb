@@ -60,8 +60,15 @@ export function rozpoznajRodzajSekcji(tekst) {
     if (/\bakta\b/i.test(naglowek)) return 'akta';
     if (/\bnotatki\b/i.test(naglowek)) return 'notatki';
   }
-  if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
+  // Zestawienie przeciwników bywa też bez linii umiejętności (LC_2_6: same wiersze `— **Fala N:** …`).
+  if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w) || /^-\s*\*\*(?:Fala|Grupa)\s+\d/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
+  // Encyklopedia bez znacznika (LC_2_6, uzupełnienie ADR 0032): samodzielny blok `### Tytuł`
+  // z samymi cytatami `> …` pod spodem — kwestie i narracja etapu wygrywają wcześniej.
+  if (/^###\s+\S/.test(naglowek) && !ETAP_RE.test(naglowek)) {
+    const reszta = niepuste.slice(1);
+    if (reszta.length > 0 && reszta.every((w) => /^>\s/.test(w) || SEPARATOR_RE.test(w))) return 'encyklopedia';
+  }
   // Wskazówki bez nagłówka (LC_1_3, LC_1_4): ani kwestii, ani narracji `> …`, za to polecenia sterowania
   // albo słownictwo interfejsu („przycisk”, „ekran”).
   if (!wiersze.some((w) => /^>\s/.test(w)) && wiersze.some((w) => STEROWANIE_RE.test(w))) return 'wskazowki';
