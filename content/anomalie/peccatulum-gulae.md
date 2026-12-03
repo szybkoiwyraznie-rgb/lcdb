@@ -22,9 +22,11 @@ Opowieść stawia ją pod znakiem apetytu: Peccatulum Gulae to peccadillo obżar
 ## Ciosy
 
 {{opracowanie
-- **Rozszarpanie zębami** — cięcie, w kolorze Obżarstwa.
-- **Pościg i kąsanie** — cięcie, w kolorze Obżarstwa.
-- **Zachłanny posiłek** — cięcie, w kolorze Obżarstwa.
+- **Rozszarpanie zębami** — cięcie, dwie monety.
+- **Pościg i kąsanie** — cięcie, dwie monety.
+- **Zachłanny posiłek** — cięcie, trzy monety.
+
+Nazwy mówią o żołądku: rozszarpanie, pościg, posiłek — Peccatulum Gulae to żarłoczność po imieniu.
 }}
 
 ## Starcia

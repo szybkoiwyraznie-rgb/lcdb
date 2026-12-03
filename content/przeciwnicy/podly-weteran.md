@@ -20,7 +20,7 @@ Jako jedyny z weteranów ma zdolność, która działa bez jego woli: Ranne wzmo
 ## Ciosy
 
 {{opracowanie
-- **Zamaszysty cios** — cięcie, w kolorze Żądzy.
+- **Zamaszysty cios** — cięcie, dwie monety.
 - **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

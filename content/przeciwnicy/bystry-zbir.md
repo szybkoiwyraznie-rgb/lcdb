@@ -21,7 +21,9 @@ Na pokładzie autobusu bystry zbir jako jedyny z trójki domaga się konkretów,
 ## Ciosy
 
 {{opracowanie
-- **Niezgrabne dźgnięcie** — przebicie, w kolorze Pychy.
+- **Niezgrabne dźgnięcie** — przebicie, jedna moneta.
+
+Bystry jest w nazwie, nie w ciosie: dźgnięcie pozostaje niezgrabne.
 }}
 
 ## Starcia

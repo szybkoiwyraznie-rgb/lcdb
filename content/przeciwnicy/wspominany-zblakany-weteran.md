@@ -21,8 +21,8 @@ Wspominany zbłąkany weteran to drugi z trójki weteranów piętra wspomnień w
 ## Ciosy
 
 {{opracowanie
-- **Zamaszysty cios** — cięcie, w kolorze Obżarstwa.
-- **Seria bloków** — obrona (blok).
+- **Zamaszysty cios** — cięcie, dwie monety.
+- **Seria bloków** — obrona (blok), jedna moneta.
 - **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

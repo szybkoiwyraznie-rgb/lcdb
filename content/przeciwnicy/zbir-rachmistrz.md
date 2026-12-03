@@ -21,7 +21,9 @@ Przed pierwszym starciem Canto I, na pokładzie autobusu, rachmistrz daje pasaż
 ## Ciosy
 
 {{opracowanie
-- **Nieporadne cięcie** — cięcie, w kolorze Pychy.
+- **Nieporadne cięcie** — cięcie, jedna moneta.
+
+Rachmistrz liczy sekundy, ale sam tnie po jednemu i niezgrabnie.
 }}
 
 ## Starcia

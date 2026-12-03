@@ -20,8 +20,8 @@ Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w 
 ## Ciosy
 
 {{opracowanie
-- **Pchnięcie** — przebicie, w kolorze Żądzy.
-- **Szybkie dźgnięcia** — przebicie, w kolorze Żądzy.
+- **Pchnięcie** — przebicie, jedna moneta.
+- **Szybkie dźgnięcia** — przebicie, trzy monety.
 - **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

@@ -21,9 +21,9 @@ Herszta nie da się pomylić z podwładnymi: jako jedyny z zbirów ma trzy ciosy
 ## Ciosy
 
 {{opracowanie
-- **Okładanie** — uderzenie, w kolorze Pychy.
-- **Ciężkie uderzenie** — uderzenie, w kolorze Pychy.
-- **Blok** — obrona (blok).
+- **Okładanie** — uderzenie, dwie monety.
+- **Ciężkie uderzenie** — uderzenie, jedna moneta.
+- **Blok** — obrona (blok), jedna moneta.
 }}
 
 ## Starcia

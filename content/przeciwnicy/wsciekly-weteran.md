@@ -20,7 +20,7 @@ W etapie tym ma najkrótszą listę ciosów z całej szóstki — jeden cios i �
 ## Ciosy
 
 {{opracowanie
-- **Zamaszysty cios** — cięcie, w kolorze Żądzy.
+- **Zamaszysty cios** — cięcie, jedna moneta.
 }}
 
 ## Starcia

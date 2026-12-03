@@ -19,9 +19,11 @@ Ten sam, który na Ulicy Lombardów doliczał opłatę za każdy oddech, wraca z
 ## Ciosy
 
 {{opracowanie
-- **Dłubnięcie** — cięcie, w kolorze Żądzy.
-- **Niecne pchnięcie** — cięcie, w kolorze Żądzy.
-- **Małe życzenie** — cięcie, w kolorze Obżarstwa.
+- **Dłubnięcie** — cięcie, dwie monety.
+- **Niecne pchnięcie** — cięcie, jedna moneta.
+- **Małe życzenie** — cięcie, jedna moneta.
+
+Małe życzenie dobija tak samo jak u towarzyszy z Ulicy Lombardów.
 }}
 
 ## Starcia

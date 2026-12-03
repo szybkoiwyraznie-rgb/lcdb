@@ -20,7 +20,7 @@ Zestawienie podaje mu wyłącznie jedno pchnięcie — bez zasłon i bez drugieg
 ## Ciosy
 
 {{opracowanie
-- **Pchnięcie** — przebicie, w kolorze Żądzy.
+- **Pchnięcie** — przebicie, jedna moneta.
 }}
 
 ## Starcia

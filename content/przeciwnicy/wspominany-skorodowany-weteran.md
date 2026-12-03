@@ -21,8 +21,8 @@ Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapi
 ## Ciosy
 
 {{opracowanie
-- **Zamach** — cięcie, w kolorze Obżarstwa.
-- **Rozpłatanie** — cięcie, w kolorze Obżarstwa.
+- **Zamach** — cięcie, dwie monety.
+- **Rozpłatanie** — cięcie, jedna moneta.
 - **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

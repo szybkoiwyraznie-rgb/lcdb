@@ -22,8 +22,10 @@ Opowieść stawia ją pod znakiem lenistwa: Peccatulum Pigritiae to peccadillo l
 ## Ciosy
 
 {{opracowanie
-- **Toczenie się** — uderzenie, w kolorze Lenistwa.
-- **Gnuśny uścisk** — uderzenie, w kolorze Lenistwa.
+- **Toczenie się** — uderzenie, jedna moneta.
+- **Gnuśny uścisk** — uderzenie, jedna moneta.
+
+Gnuśny uścisk — lenistwo w nazwie: nawet objęcie bez pośpiechu.
 }}
 
 ## Starcia

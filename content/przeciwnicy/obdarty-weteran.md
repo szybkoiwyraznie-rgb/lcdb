@@ -20,8 +20,8 @@ Jako weteran jest szybki: stoi na placu boju, zanim Grzesznicy zdążą się ust
 ## Ciosy
 
 {{opracowanie
-- **Zamach** — cięcie, w kolorze Żądzy.
-- **Rozpłatanie** — cięcie, w kolorze Żądzy.
+- **Zamach** — cięcie, dwie monety.
+- **Rozpłatanie** — cięcie, jedna moneta.
 }}
 
 ## Starcia

@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: tingtangowiec-nielubiacy-fasoli
 tytul: Tingtangowiec nielubiący fasoli
-streszczenie: Tingtangowiec nielubiący fasoli — drugi z zemsty Tingtangowców na Ulicy Lombardów. Tnie Cięciem w dół i Cięciem ciężkim, a Małym życzeniem dobija z Obżarstwa, mimo że fasoli nie cierpi.
+streszczenie: Tingtangowiec nielubiący fasoli — drugi z zemsty Tingtangowców na Ulicy Lombardów. Tnie Cięciem w dół i Cięciem ciężkim, a Małym życzeniem dobija, mimo że fasoli nie cierpi.
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]
 postacie: [outis]
@@ -19,9 +19,11 @@ Drugi z Tingtangowców, którzy wracają na Ulicę Lombardów pomścić najmłod
 ## Ciosy
 
 {{opracowanie
-- **Cięcie w dół** — przebicie, w kolorze Żądzy.
-- **Ciężkie cięcie** — przebicie, w kolorze Żądzy.
-- **Małe życzenie** — przebicie, w kolorze Obżarstwa.
+- **Cięcie w dół** — przebicie, jedna moneta.
+- **Ciężkie cięcie** — przebicie, trzy monety.
+- **Małe życzenie** — przebicie, jedna moneta.
+
+Małe życzenie to jedyny cios, przy którym przydomek bohatera wraca jak bumerang: obżarcie, którego nie cierpi.
 }}
 
 ## Starcia
@@ -35,7 +37,7 @@ Drugi z Tingtangowców, którzy wracają na Ulicę Lombardów pomścić najmłod
 ## Nazwa
 
 {{opracowanie
-„Nielubiący fasoli” to przydomek z zestawienia, nie opowieść: karta nie mówi, dlaczego akurat fasola. Wiadomo tylko, że lubi Małe życzenie z Obżarstwa — i że nieproszony znalazł się na ulicy, na której lombardy pozamykały drzwi.
+„Nielubiący fasoli” to przydomek z zestawienia, nie opowieść: karta nie mówi, dlaczego akurat fasola. Wiadomo tylko, że lubi Małe życzenie — i że nieproszony znalazł się na ulicy, na której lombardy pozamykały drzwi.
 }}
 
 {{opracowanie

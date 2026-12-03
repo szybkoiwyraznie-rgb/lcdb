@@ -22,8 +22,8 @@ Opowieść stawia ją pod znakiem gliny i przepowiedni: lalka z gliny, która zw
 ## Ciosy
 
 {{opracowanie
-- **Pchnięcie** — cięcie, w kolorze Żądzy.
-- **Drapnięcie** — cięcie, w kolorze Żądzy.
+- **Pchnięcie** — cięcie, jedna moneta.
+- **Drapnięcie** — cięcie, dwie monety.
 }}
 
 ## Starcia

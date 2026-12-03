@@ -20,8 +20,8 @@ Zgorzkniały weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia
 ## Ciosy
 
 {{opracowanie
-- **Zamach** — cięcie, w kolorze Żądzy.
-- **Rozpłatanie** — cięcie, w kolorze Żądzy.
+- **Zamach** — cięcie, dwie monety.
+- **Rozpłatanie** — cięcie, jedna moneta.
 - **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

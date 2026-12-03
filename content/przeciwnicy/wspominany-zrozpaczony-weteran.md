@@ -21,8 +21,8 @@ Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-fil
 ## Ciosy
 
 {{opracowanie
-- **Pchnięcie** — przebicie, w kolorze Obżarstwa.
-- **Szybkie dźgnięcia** — przebicie, w kolorze Obżarstwa.
+- **Pchnięcie** — przebicie, jedna moneta.
+- **Szybkie dźgnięcia** — przebicie, cztery monety.
 - **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

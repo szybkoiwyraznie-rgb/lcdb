@@ -125,7 +125,7 @@ Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludz
 - **Szkielet (brama `sprawdzSzkieletPrzeciwnika`).** Tylko te sekcje `##`, tylko w tej kolejności (`SEKCJE_PRZECIWNIKA`):
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
   2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
-  3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, opisane słowami, bez liczb;
+  3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy (ADR 0019 p. 7);
   4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
   5. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
   Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.

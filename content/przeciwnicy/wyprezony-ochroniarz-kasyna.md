@@ -19,9 +19,9 @@ Ochroniarz Kasyna J Corp., który rusza na Grzeszników, gdy automat sypie jackp
 ## Ciosy
 
 {{opracowanie
-- **„Wykryto intruza!”** — uderzenie, w kolorze Pychy.
-- **„Ani drgnij!”** — uderzenie, w kolorze Lenistwa.
-- **„Zaboli!”** — uderzenie, w kolorze Gniewu.
+- **„Wykryto intruza!”** — uderzenie, dwie monety.
+- **„Ani drgnij!”** — uderzenie, jedna moneta.
+- **„Zaboli!”** — uderzenie, trzy monety.
 }}
 
 ## Starcia

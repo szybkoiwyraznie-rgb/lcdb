@@ -21,11 +21,13 @@ Głębiej, na piętrze 3, walczy jego wspominany odpowiednik: [[wspominany-gnija
 ## Ciosy
 
 {{opracowanie
-- **Zawodzenie** — uderzenie, w kolorze Żądzy.
-- **Rozkaz obrony** — uderzenie, w kolorze Przygnębienia.
-- **Rozkaz natarcia** — uderzenie, w kolorze Gniewu.
-- **Twardość** — obrona (blok).
+- **Zawodzenie** — uderzenie, dwie monety.
+- **Rozkaz obrony** — uderzenie, jedna moneta.
+- **Rozkaz natarcia** — uderzenie, jedna moneta.
+- **Twardość** — obrona (blok), jedna moneta.
 - **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+
+Rozkaz obrony i Rozkaz natarcia to dyrektor w formie: najpierw każe swoim zasłaniać siebie, potem każe atakować.
 }}
 
 ## Starcia

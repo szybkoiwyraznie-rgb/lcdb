@@ -19,9 +19,9 @@ Pewny siebie ochroniarz kasyna to drugi z ochroniarzy Kasyna J Corp., którzy ru
 ## Ciosy
 
 {{opracowanie
-- **„Wykryto intruza!”** — uderzenie, w kolorze Pychy.
-- **„Stój, gdzie stoisz!”** — uderzenie, w kolorze Lenistwa.
-- **„Zaboli!”** — uderzenie, w kolorze Gniewu.
+- **„Wykryto intruza!”** — uderzenie, dwie monety.
+- **„Stój, gdzie stoisz!”** — uderzenie, dwie monety.
+- **„Zaboli!”** — uderzenie, trzy monety.
 }}
 
 ## Starcia

@@ -21,12 +21,14 @@ Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanyc
 ## Ciosy
 
 {{opracowanie
-- **Zawodzenie** — uderzenie, w kolorze Przygnębienia.
-- **Rozkaz natarcia** — uderzenie, w kolorze Gniewu.
-- **Fala mentalna** — uderzenie, w kolorze Przygnębienia.
-- **Rozkaz obrony** — uderzenie, w kolorze Przygnębienia.
-- **Twardość** — obrona (blok).
+- **Zawodzenie** — uderzenie, dwie monety.
+- **Rozkaz natarcia** — uderzenie, jedna moneta.
+- **Fala mentalna** — uderzenie, jedna moneta.
+- **Rozkaz obrony** — uderzenie, jedna moneta.
+- **Twardość** — obrona (blok), jedna moneta.
 - **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+
+Rozkaz obrony i Rozkaz natarcia to dyrektor w formie: najpierw każe swoim zasłaniać siebie, potem każe atakować; Fala mentalna to jedyny cios spoza dyscypliny rozkazów.
 }}
 
 ## Starcia

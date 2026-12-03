@@ -19,9 +19,11 @@ Jeden z Tingtangowców, którzy wracają na Ulicę Lombardów po wybryku Don Qui
 ## Ciosy
 
 {{opracowanie
-- **Zamach** — uderzenie, w kolorze Żądzy.
-- **Podłe uderzenie** — uderzenie, w kolorze Żądzy.
-- **Małe życzenie** — uderzenie, w kolorze Obżarstwa.
+- **Zamach** — uderzenie, jedna moneta.
+- **Podłe uderzenie** — uderzenie, dwie monety.
+- **Małe życzenie** — uderzenie, jedna moneta.
+
+Razem tworzą repertuar zbirza, który ćwiczył grozę, a nie taką, która przychodzi sama.
 }}
 
 ## Starcia

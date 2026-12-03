@@ -19,12 +19,12 @@ Wielki szef bandziorów, którego Grzesznicy zastają przy wejściu do kasyna. P
 ## Ciosy
 
 {{opracowanie
-- **Podcięcie gardła** — cięcie, w kolorze Żądzy.
-- **Dźgnięcie** — cięcie, w kolorze Żądzy.
-- **„Spierdalaj!”** — obrona (kontra), w kolorze Żądzy.
-- **Masakra** — przebicie, w kolorze Obżarstwa.
-- **Błyskające życzenie** — cięcie, w kolorze Obżarstwa.
-- **„Ja wam pokażę…!”** — przebicie, w kolorze Zazdrości.
+- **Podcięcie gardła** — cięcie, jedna moneta.
+- **Dźgnięcie** — cięcie, dwie monety.
+- **„Spierdalaj!”** — obrona (kontra), jedna moneta.
+- **Masakra** — przebicie, trzy monety.
+- **Błyskające życzenie** — cięcie, jedna moneta.
+- **„Ja wam pokażę…!”** — przebicie, jedna moneta.
 - **Wielki Szef** — gdy ta jednostka pada, traci wiarę cała jej drużyna.
 - **Chłopaki!** — każde polegnięcie towarzysza dobija jej własne morale.
 }}

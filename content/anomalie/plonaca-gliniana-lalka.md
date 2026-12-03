@@ -22,9 +22,9 @@ Opowieść stawia ją pod znakiem ognia: ta sama glina, tylko podpalona. Płoną
 ## Ciosy
 
 {{opracowanie
-- **Zionięcie ogniem** — uderzenie, w kolorze Gniewu.
-- **Bolesny wypad** — cięcie, w kolorze Żądzy.
-- **Bolesne drapnięcie** — cięcie, w kolorze Żądzy.
+- **Zionięcie ogniem** — uderzenie, jedna moneta.
+- **Bolesny wypad** — cięcie, jedna moneta.
+- **Bolesne drapnięcie** — cięcie, dwie monety.
 }}
 
 ## Starcia

@@ -24,11 +24,13 @@ Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że
 ## Ciosy
 
 {{opracowanie
-- **Nieufność** — przebicie, w kolorze Obżarstwa.
-- **Wyblakła łodyga** — przebicie, w kolorze Obżarstwa.
-- **Korzeniowy kolec** — przebicie, w kolorze Pychy.
-- **Ból wszystkich** — przebicie, w kolorze Pychy.
-- **Owoc marności** — obrona (blok).
+- **Nieufność** — przebicie, dwie monety.
+- **Wyblakła łodyga** — przebicie, jedna moneta.
+- **Korzeniowy kolec** — przebicie, jedna moneta.
+- **Ból wszystkich** — przebicie, jedna moneta.
+- **Owoc marności** — obrona (blok), jedna moneta.
+
+Nazwy jak z obumierającego drzewa: łodyga blednie, kolec wyrasta z korzeni, owoc marnieje.
 }}
 
 {{opracowanie

@@ -20,8 +20,8 @@ Zahartowany weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|
 ## Ciosy
 
 {{opracowanie
-- **Zamaszysty cios** — cięcie, w kolorze Żądzy.
-- **Obrona** — obrona (blok).
+- **Zamaszysty cios** — cięcie, dwie monety.
+- **Obrona** — obrona (blok), jedna moneta.
 - **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 

@@ -22,10 +22,12 @@ Opowieść stawia je pod znakiem złota: jabłko, które rośnie na złoto, i dr
 ## Ciosy
 
 {{opracowanie
-- **Kiełkowanie** — przebicie, w kolorze Obżarstwa.
-- **Złoty owoc** — uderzenie, w kolorze Obżarstwa.
-- **Twarde złoto** — obrona (blok).
+- **Kiełkowanie** — przebicie, dwie monety.
+- **Złoty owoc** — uderzenie, jedna moneta.
+- **Twarde złoto** — obrona (blok), jedna moneta.
 - **Pęknięte złoto** — na początku tury, gdy jest mocno ranny, leczy się.
+
+Nazwy jabłka po kolei: kiełkuje, dojrzewa, twardnieje.
 }}
 
 ## Starcia

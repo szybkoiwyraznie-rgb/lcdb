@@ -20,8 +20,8 @@ Ostry weteran staje do boju w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopn
 ## Ciosy
 
 {{opracowanie
-- **Zamach** — cięcie, w kolorze Żądzy.
-- **Rozpłatanie** — cięcie, w kolorze Żądzy.
+- **Zamach** — cięcie, dwie monety.
+- **Rozpłatanie** — cięcie, jedna moneta.
 - **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
