@@ -49,3 +49,7 @@ Dopowiada jednym zdaniem to, co Saude rozwija: „Ostatni przystanek hazardzist�
 {{opracowanie
 Wydaje Kanister życzeń — Osobliwość J Corp. pożerającą życzenia i magazynującą je jako energię — i powierza go Dante'emu z dwoma powodami: pokerowa twarz zegara oraz niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny” niż Grzesznicy ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[osobliwosc|Osobliwość]]; [[dante|Dante]]).
 }}
+
+{{opracowanie
+Udaje krupierkę przy wymianie żetonów, a po jackpotzie traci wiarę w plan („Ile myśmy się napracowali nad tym planem…”) i popycha Faust, by „zrobiła coś” — geniuszka ma rozwiązania ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[faust|Faust]]).
+}}

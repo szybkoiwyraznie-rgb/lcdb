@@ -124,6 +124,10 @@ Nie znosi wykładu Faust o historii Zaułków („H-historia…? Chcesz to teraz
 Szuka „łeba” szefa gangu, dowiaduje się od tingtangowca, że ten jest „przy wieży z aut” na pobliskim złomowisku, i rusza tam z Hong Lu — plan Saude każe mu tylko nie dać się ponieść w gniewie ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[hong-lu|Hong Lu]]).
 }}
 
+{{opracowanie
+Staje w obronie Grzeszników przed ochroniarzem: „Co się tak napinacie? Wygrać w kasynie to zbrodnia?” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

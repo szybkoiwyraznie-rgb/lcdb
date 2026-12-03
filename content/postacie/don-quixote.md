@@ -108,6 +108,10 @@ W Zaułkach obiecuje „zająć się tym osobiście”, ale Effie zatyka mu „r
 Przy wieży z aut woła wszystkich do oglądania („Ooo…? Hej, wszyscy! Pójdźcież tu i spójrzcie!”), czyta listy na autach od rodzin, a na wezwanie Tingtangowca odpowiada „Jesteśmy z Limbu…!” — i zanika w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
+{{opracowanie
+Na automatach podziwia „błyszczące machiny” i pyta Kierownika, czy widział coś podobnego; gdy napis każe nacisnąć guzik, sama naciska go w jej imieniu — i wygrywa jackpot („Żetony sypią się na nas niczym gwiazdy!”) ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -127,6 +127,10 @@ Odmawia opowieści o bywaniu w takich miejscach — „Postanowiłam zapomnieć 
 Marudzi na zdobytą koszulę tingtangowca — „Śmierdzi potem, krwią… i jeszcze czymś obrzydliwie stęchłym” — i zazdrości Dantemu, że nie ma oczu ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
 }}
 
+{{opracowanie
+Idzie wymienić żetony z Saude i Effie udając krupierów; nazywa Kierownika „jednym z niewielu rozsądnych ludzi, z którymi da się normalnie pogadać” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

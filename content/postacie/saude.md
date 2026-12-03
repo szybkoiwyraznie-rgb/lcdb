@@ -45,3 +45,7 @@ Jako przewodniczka oprowadza po „ukrytej atrakcji zaułków”: dawnym przysta
 {{opracowanie
 Oświadcza, że ona i Effie są z innego działu i prosi, by nie wrzucać ich z Grzesznikami do jednego worka; gdy Ryōshū marudzi, prosi, by ktoś zamknął jej usta; dzieli role: „państwo są tingtangowcami, a my krupierami” ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[lcc|LCC]]).
 }}
+
+{{opracowanie
+Jako krupierka wymienia żetony z Effie i skinia na Grzeszników; chwali Kierownika za naklejki życzeń („z taką ilością życzeń przyklejonych wygra się bez trudu każde rozdanie”) i przypomina, by nie przyciągać uwagi ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[moc-zyczen|Moc Życzeń]]).
+}}

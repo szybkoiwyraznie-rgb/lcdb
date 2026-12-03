@@ -196,6 +196,10 @@ Wypytuje Rodion o bywanie w takich miejscach i sam przyznaje, że „coś mu si�
 Komentuje propozycję Yi Sanga jako „trochę dziwną”, a po walce pierwszy mówi wprost „jesteśmy z Limbus Company” i przyznaje, że od razu mu lżej; cicho dodaje, że kto jest gotów, „że go potnie aż do żeber”, może brać koszulę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
 }}
 
+{{opracowanie
+Ostrzega Don Quixote, by nie gapila się na automaty, i uspokaja Ishmael, by nie zatykała nosa ostentacyjnie; potem odkrywa, że Ryōshū chodzi „we własnych ciuchach” — czyli w ogóle bez przebrania, i wie, że to już po nich ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[ryoshu|Ryōshū]]).
+}}
+
 ## Relacje
 
 {{opracowanie

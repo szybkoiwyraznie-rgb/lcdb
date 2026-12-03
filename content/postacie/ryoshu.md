@@ -103,6 +103,10 @@ Jednym ciosem powala pierwszego tingtangowca w Zaułkach Dystryktu 10 — drugi 
 Domaga się koszuli od Effie („Zamień się ze mną. Dawaj.”), słyszy odmowę — „t-to szyte na miarę” — i odrzuca samo przebranie: „Nie mam ochoty. Takie rzeczy to dla tchórzy.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
+{{opracowanie
+Jedyna bez przebrania — „Nie noszę cudzych łachów” — i tym samym zdradza Grzeszników na oczach ochroniarzy ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[gregor|Gregor]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -139,6 +139,10 @@ Czyta plan z koperty i streści go w myślach, policza Grzeszników, gdy Saude m
 Przyznaje: „Chyba jeszcze nigdy tak bardzo nie chciałem wygrać”. Odbiera od Effie Kanister życzeń — Osobliwość J Corp. — z dwóch powodów: „przy stole do gry najważniejsza jest pokerowa twarz” i niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny”; kiwa ciężkim sercem i przykleja naklejkę-tatuaż na rękę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[effie|Effie]]; [[moc-zyczen|Moc Życzeń]]).
 }}
 
+{{opracowanie
+Przyznaje, że jest tu „pierwszy raz”, „tylko trochę popatrzeć” — i przypadkowym ruchem ręki naciska guzik: jackpot. Gdy plan leży, kiwa głową „Chyba już po nas” i wydaje wyrok: „No to… jak zawsze… Idziemy zabijać i ginąć” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[effie|Effie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

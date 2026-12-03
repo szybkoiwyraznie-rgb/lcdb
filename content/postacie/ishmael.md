@@ -156,6 +156,10 @@ W Zaułkach powala trzeciego tingtangowca „po tych swoich wykrętach”, brzyd
 Przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
+{{opracowanie
+Krytykuje gości kasyna („martwe spojrzenie”, smród „gorszy niż tingtangowcy”), a po jackpotzie nie szczędzi Kierownikowi szeptanego ostrzału: „Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”. Jej przeszywające spojrzenie chce Dantemu dać mysią dziurę ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

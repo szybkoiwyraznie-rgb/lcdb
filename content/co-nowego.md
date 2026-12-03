@@ -1,3 +1,9 @@
+## 2026-12-03 — Automaty do gry, ochroniarze kasyna
+
+Nowa scena [[jackpot-w-kasynie|Jackpot w kasynie]] (Etap 2-8): na pierwszym poziomie kasyna plan przebrania sypie się w jednej chwili — Dante przypadkowo naciska guzik na automacie i wygrywa jackpot, Ryōshū okazuje się jedyną bez przebrania („Nie noszę cudzych łachów”), a Faust uznaje, że „brak planu staje się planem”. Dante wydaje wyrok: „Idziemy zabijać i ginąć”.
+
+Nowe karty przeciwników: [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] i [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]] — ochroniarze J Corp., którzy ruszają na Grzeszników po jackpotzie. Nowe miejsce [[kasyno-poziom-1|Kasyno — poziom 1]]. Encyklopedia na karcie [[zlote-galezie|Złote Gałęzie]]: najważniejszy cel misji w podziemiach upadłych filii L Corp. Nowe wpisy w [[skarb-u-kresu-piekla|Skarb u kresu piekła]].
+
 ## 2026-12-03 — Kanister życzeń, Szef gangu Tingtang
 
 Nowa scena [[koszule-tingtangowcow|Koszule tingtangowców]] (Etap 2-7): Grzesznicy pokonują szefa gangu Tingtang przy wejściu do kasyna, Gregor po raz pierwszy mówi wprost „jesteśmy z Limbus Company”, a Effie powierza Dante'emu [[moc-zyczen|Kanister życzeń]] — Osobliwość J Corp., która pożera życzenia i magazynuje je jako energię. Zdobyte koszuli tingtangowców stają się przebraniem: „państwo są tingtangowcami, a my krupierami”.

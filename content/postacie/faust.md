@@ -145,6 +145,10 @@ Wykłada Moc Życzeń: „kupowanie i sprzedawanie ‘szczęścia’. Jak waluty
 W Zaułkach pyta, czy w walce da się wygrać, gdy przeciwnik jest „jak wodospad”, i rozumie, że wystarczy ustąpić z drogi. Przy planie Saude od razu widzi logistykę przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
 }}
 
+{{opracowanie
+Tłumaczy, że „szczęście działa tu inaczej” — jackpot zaraz po wejściu jest tu rzeczą niemożliwą; gdy plan pada, uznaje, że „brak planu staje się planem”, i przedstawia swój plan: „Trzeba stać się Faust, która wierzy w niepewność” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[osobliwosc|Osobliwość]]).
+}}
+
 ## Relacje
 
 {{opracowanie
