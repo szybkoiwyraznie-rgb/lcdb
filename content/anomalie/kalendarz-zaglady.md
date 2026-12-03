@@ -24,7 +24,7 @@ Są trzy chwile walki, w których Anomalię trzeba uspokoić. Najpierw „Anomal
 ## Ciosy
 
 {{opracowanie
-Sam nie ma czynnych ciosów — ma za to zdolność, która działa bez jego woli, o nazwie Początek Święta Krwi: bitwa przechodzi do następnej fazy po pokonaniu wszystkich Glinianych Lalek Zagłady, które walczą u jego boku. Krew wraca w tej nazwie tak samo jak w zapowiedzi: „Świeża porcja krwi być może zdoła ją uciszyć”.
+- **Początek Święta Krwi** — Bitwa przechodzi do następnej fazy po pokonaniu wszystkich Lalek z Gliny Zagłady.
 }}
 
 ## Starcia

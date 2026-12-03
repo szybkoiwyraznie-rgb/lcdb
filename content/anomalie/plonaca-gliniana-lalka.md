@@ -22,7 +22,9 @@ Opowieść stawia ją pod znakiem ognia: ta sama glina, tylko podpalona. Płoną
 ## Ciosy
 
 {{opracowanie
-Ma trzy ciosy. Zionięcie ogniem to wydech płomienia w stronę przeciwnika — jeden cel, jeden cios, ale przez ogień. Bolesny wypad to upadek całego płonącego ciała na przeciwnika: drugi cios, w którym lala wali w jeden cel. Bolesne drapnięcie to pazury gliny przepuszczone przez ogień — trzeci cios, boleśniejszy od zwykłego drapania.
+- **Zionięcie ogniem** — uderzenie, w kolorze Gniewu.
+- **Bolesny wypad** — cięcie, w kolorze Żądzy.
+- **Bolesne drapnięcie** — cięcie, w kolorze Żądzy.
 }}
 
 ## Starcia

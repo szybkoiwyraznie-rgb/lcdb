@@ -19,7 +19,9 @@ Ochroniarz Kasyna J Corp., który rusza na Grzeszników, gdy automat sypie jackp
 ## Ciosy
 
 {{opracowanie
-Wykryto intruza! to grzech Pychy zadany uderzeniem w dwóch odsłonach — najczęściej wzywany rozkaz. „Ani drgnij!” z Lenistwa bije jedną mocną monetą w pojedynczą tarczę, a „Zaboli!” dobija gniewem trzema monetami. Gdy ochroniarz traci panowanie, po prostu stoi — w turze nic nie robi.
+- **„Wykryto intruza!”** — uderzenie, w kolorze Pychy.
+- **„Ani drgnij!”** — uderzenie, w kolorze Lenistwa.
+- **„Zaboli!”** — uderzenie, w kolorze Gniewu.
 }}
 
 ## Starcia

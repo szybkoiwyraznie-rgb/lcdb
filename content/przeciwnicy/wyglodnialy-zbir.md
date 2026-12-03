@@ -21,7 +21,7 @@ Na pokładzie autobusu ma głos: „Fajny autobusik! Dajcie się przejechać!”
 ## Ciosy
 
 {{opracowanie
-Ma jeden cios: Słaby cios, czyli uderzenie zadane bez siły — stąd „słaby”. Cios wychodzi z grzechu Pychy i bije jednego przeciwnika. Na głodnego przeciwnika słaby cios wystarcza: i tak bije po jednemu.
+- **Słaby cios** — uderzenie, w kolorze Pychy.
 }}
 
 ## Starcia

@@ -21,7 +21,11 @@ Głębiej, na piętrze 3, walczy jego wspominany odpowiednik: [[wspominany-gnija
 ## Ciosy
 
 {{opracowanie
-Ma cztery ciosy. Zawodzenie to jęk wydobywający się z niego samego — grzech Pychy, bije jednego przeciwnika. Rozkaz obrony to zasłona: dyrektor każe swoim zasłonić siebie. Rozkaz natarcia to rozkaz pobudzający do ataku — cios z grzechu Pychy na jeden cel. Twardość to druga zasłona: obrona, która wyłapuje cios przeciwnika. Wspominany odpowiednik ma piąty cios, Fala mentalna — ten dyrektor nie ma.
+- **Zawodzenie** — uderzenie, w kolorze Żądzy.
+- **Rozkaz obrony** — uderzenie, w kolorze Przygnębienia.
+- **Rozkaz natarcia** — uderzenie, w kolorze Gniewu.
+- **Twardość** — obrona (blok).
+- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

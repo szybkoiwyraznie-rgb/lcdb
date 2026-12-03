@@ -19,7 +19,9 @@ Pewny siebie ochroniarz kasyna to drugi z ochroniarzy Kasyna J Corp., którzy ru
 ## Ciosy
 
 {{opracowanie
-Wykryto intruza! to grzech Pychy zadany uderzeniem w dwóch odsłonach — ten sam rozkaz, który wydaje jego kolega. „Stój, gdzie stoisz!” z Lenistwa bije dwiema monetami w pojedynczą tarczę, a „Zaboli!” dobija gniewem trzema monetami. Gdy ochroniarz traci panowanie, po prostu stoi — w turze nic nie robi.
+- **„Wykryto intruza!”** — uderzenie, w kolorze Pychy.
+- **„Stój, gdzie stoisz!”** — uderzenie, w kolorze Lenistwa.
+- **„Zaboli!”** — uderzenie, w kolorze Gniewu.
 }}
 
 ## Starcia

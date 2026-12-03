@@ -22,7 +22,9 @@ Opowieść stawia ją pod znakiem apetytu: Peccatulum Gulae to peccadillo obżar
 ## Ciosy
 
 {{opracowanie
-Ma trzy ciosy. Rozszarpanie zębami to szarpanie kłami — grzech Obżarstwa, bije jednego przeciwnika i wraca jako pierwszy cios w każdym starciu. Pościg i kąsanie to gonitwa za ofiarą: przeciwnik ucieka, a Peccatulum Gulae dopada go i gryzie. Zachłanny posiłek to chciwe pożarcie — ostatni cios, którym anomalia dobija to, co już ma w zębach.
+- **Rozszarpanie zębami** — cięcie, w kolorze Obżarstwa.
+- **Pościg i kąsanie** — cięcie, w kolorze Obżarstwa.
+- **Zachłanny posiłek** — cięcie, w kolorze Obżarstwa.
 }}
 
 ## Starcia

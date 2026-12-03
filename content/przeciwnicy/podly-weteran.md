@@ -20,7 +20,8 @@ Jako jedyny z weteranów ma zdolność, która działa bez jego woli: Ranne wzmo
 ## Ciosy
 
 {{opracowanie
-Ma jeden cios: Zamaszysty cios, czyli uderzenie zadane z rozmachu, z grzechu Żądzy. W etapie [[etap-przewodnicy|Przewodnicy]] bije nim serią — trzy uderzenia po kolei, jedno po drugim, na jeden cel. Nie zasłania się: podły weteran tylko atakuje.
+- **Zamaszysty cios** — cięcie, w kolorze Żądzy.
+- **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

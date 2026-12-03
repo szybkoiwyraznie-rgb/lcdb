@@ -20,7 +20,7 @@ W etapie tym ma najkrótszą listę ciosów z całej szóstki — jeden cios i �
 ## Ciosy
 
 {{opracowanie
-Ma jeden cios: Zamaszysty cios, czyli uderzenie zadane z rozmachu, z grzechu Żądzy. Jeden cel, jedno uderzenie — bez serii i bez zasłony.
+- **Zamaszysty cios** — cięcie, w kolorze Żądzy.
 }}
 
 ## Starcia

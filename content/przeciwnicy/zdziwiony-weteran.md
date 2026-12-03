@@ -20,7 +20,7 @@ Zestawienie podaje mu wyłącznie jedno pchnięcie — bez zasłon i bez drugieg
 ## Ciosy
 
 {{opracowanie
-Ma jeden cios: Pchnięcie, czyli przebicie wychodzące z grzechu Żądzy. W etapie [[etap-trojka|Trójka]] zadaje je w serii — trzy pchnięcia po kolei, jedno po drugim, na jeden cel.
+- **Pchnięcie** — przebicie, w kolorze Żądzy.
 }}
 
 ## Starcia

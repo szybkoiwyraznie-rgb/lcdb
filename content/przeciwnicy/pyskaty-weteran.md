@@ -20,7 +20,9 @@ Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w 
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Pchnięcie to przebicie z grzechu Żądzy, szybkie i jedno celne. Szybkie dźgnięcia to to samo przebicie zadane w serii — trzy dźgnięcia po kolei, jedno po drugim, na jeden cel. Obie rany kłują, obie pochodzą z grzechu Żądzy: pyskaty weteran nie bije z rozmachu, tylko szturcha.
+- **Pchnięcie** — przebicie, w kolorze Żądzy.
+- **Szybkie dźgnięcia** — przebicie, w kolorze Żądzy.
+- **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

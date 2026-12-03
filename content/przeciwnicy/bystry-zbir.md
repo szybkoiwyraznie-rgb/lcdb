@@ -21,7 +21,7 @@ Na pokładzie autobusu bystry zbir jako jedyny z trójki domaga się konkretów,
 ## Ciosy
 
 {{opracowanie
-Ma jeden cios: Niezgrabne dźgnięcie, czyli przebicie zadane bez wprawy — stąd „niezgrabne”. Cios wychodzi z grzechu Żądzy i kłuje jednego przeciwnika. Bystry jest w nazwie, nie w ciosie: dźgnięcie pozostaje niezgrabne.
+- **Niezgrabne dźgnięcie** — przebicie, w kolorze Pychy.
 }}
 
 ## Starcia

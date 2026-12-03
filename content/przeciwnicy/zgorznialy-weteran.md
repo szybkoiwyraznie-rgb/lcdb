@@ -20,7 +20,9 @@ Zgorzkniały weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Zamach to cięcie zadane z rozmachu, z grzechu Żądzy — bije jednego przeciwnika. Rozpłatanie to cięcie przecinające na wylot, też z grzechu Żądzy: jeden cel, jeden cios, ale boleśniejszy od zamachu.
+- **Zamach** — cięcie, w kolorze Żądzy.
+- **Rozpłatanie** — cięcie, w kolorze Żądzy.
+- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

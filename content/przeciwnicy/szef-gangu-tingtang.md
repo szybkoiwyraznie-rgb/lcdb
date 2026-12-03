@@ -19,7 +19,14 @@ Wielki szef bandziorów, którego Grzesznicy zastają przy wejściu do kasyna. P
 ## Ciosy
 
 {{opracowanie
-Podcięcie gardła to grzech Żądzy zadany cięciem w trzech odsłonach. Dźgnięcie z tej samej Żądzy dźga dwiema monetami w pojedynczą tarczę, a „Spierdalaj!” to kontra, którą szef odrzuca ciosem w kontrę. Masakra dobija przebiciem z Obżarstwa trzema monetami, Błyskające życzenie tnie jedną monetą z Obżarstwa, a „Ja wam pokażę…!” wyciąga zazdrość w przebicie. Gdy szef pada, traci wiarę cała jego drużyna („Wielki Szef”), a każde polegnięcie towarzysza dobija jego własne morale („Chłopaki!”).
+- **Podcięcie gardła** — cięcie, w kolorze Żądzy.
+- **Dźgnięcie** — cięcie, w kolorze Żądzy.
+- **„Spierdalaj!”** — obrona (kontra), w kolorze Żądzy.
+- **Masakra** — przebicie, w kolorze Obżarstwa.
+- **Błyskające życzenie** — cięcie, w kolorze Obżarstwa.
+- **„Ja wam pokażę…!”** — przebicie, w kolorze Zazdrości.
+- **Wielki Szef** — gdy ta jednostka pada, traci wiarę cała jej drużyna.
+- **Chłopaki!** — każde polegnięcie towarzysza dobija jej własne morale.
 }}
 
 ## Starcia

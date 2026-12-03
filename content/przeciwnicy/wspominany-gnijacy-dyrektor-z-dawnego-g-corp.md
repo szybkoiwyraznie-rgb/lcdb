@@ -21,7 +21,12 @@ Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanyc
 ## Ciosy
 
 {{opracowanie
-Ma pięć ciosów. Zawodzenie to jęk wydobywający się z niego samego — grzech Pychy, bije jednego przeciwnika. Rozkaz obrony to zasłona: dyrektor każe swoim zasłonić siebie. Rozkaz natarcia to rozkaz pobudzający do ataku — cios z grzechu Pychy na jeden cel. Twardość to druga zasłona: obrona, która wyłapuje cios przeciwnika. Fala mentalna to jedyny cios spoza rozkazów: grzech Pychy, jedno uderzenie prosto w głowę.
+- **Zawodzenie** — uderzenie, w kolorze Przygnębienia.
+- **Rozkaz natarcia** — uderzenie, w kolorze Gniewu.
+- **Fala mentalna** — uderzenie, w kolorze Przygnębienia.
+- **Rozkaz obrony** — uderzenie, w kolorze Przygnębienia.
+- **Twardość** — obrona (blok).
+- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

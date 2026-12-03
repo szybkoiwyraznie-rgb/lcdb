@@ -21,7 +21,9 @@ Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapi
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Zamach to cięcie zadane z rozmachu, z grzechu Żądzy — bije jednego przeciwnika. Rozpłatanie to cięcie przecinające na wylot, też z grzechu Żądzy: jeden cel, jeden cios, ale boleśniejszy od zamachu.
+- **Zamach** — cięcie, w kolorze Obżarstwa.
+- **Rozpłatanie** — cięcie, w kolorze Obżarstwa.
+- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

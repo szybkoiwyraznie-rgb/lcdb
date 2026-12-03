@@ -19,7 +19,9 @@ Drugi z Tingtangowców, którzy wracają na Ulicę Lombardów pomścić najmłod
 ## Ciosy
 
 {{opracowanie
-Cięcie w dół to grzech Żądzy zadany przebiciem, w trzech odsłonach. Ciężkie cięcie z tej samej Żądzy bije trzema monetami na jeden cel. Małe życzenie dobiega z Obżarstwa — i to jedyny cios, przy którym przydomek bohatera wraca jak bumerang: obżarcie, którego nie cierpi.
+- **Cięcie w dół** — przebicie, w kolorze Żądzy.
+- **Ciężkie cięcie** — przebicie, w kolorze Żądzy.
+- **Małe życzenie** — przebicie, w kolorze Obżarstwa.
 }}
 
 ## Starcia

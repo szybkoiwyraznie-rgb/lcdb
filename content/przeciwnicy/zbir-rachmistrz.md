@@ -21,7 +21,7 @@ Przed pierwszym starciem Canto I, na pokładzie autobusu, rachmistrz daje pasaż
 ## Ciosy
 
 {{opracowanie
-Ma jeden cios: Nieporadne cięcie, czyli cięcie zadane bez wprawy — stąd „nieporadne”. Cios wychodzi z grzechu Pychy i bije jednego przeciwnika. Żadnych zasłon, żadnych serii: rachmistrz liczy sekundy, ale sam tnie po jednemu i niezgrabnie.
+- **Nieporadne cięcie** — cięcie, w kolorze Pychy.
 }}
 
 ## Starcia

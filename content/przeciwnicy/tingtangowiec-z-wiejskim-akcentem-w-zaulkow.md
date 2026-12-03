@@ -19,7 +19,9 @@ Ten sam, który na Ulicy Lombardów doliczał opłatę za każdy oddech, wraca z
 ## Ciosy
 
 {{opracowanie
-Dłubnięcie to grzech Żądzy zadany cięciem w trzech odsłonach — jedyny jego cios, który sięga wielu celów naraz, dwiema monetami na tarczę. Niecne pchnięcie z tej samej Żądzy dźga jedną monetą w pojedynczą tarczę, a Małe życzenie dobija z Obżarstwa — dokładnie tak samo jak u towarzyszy z Ulicy Lombardów.
+- **Dłubnięcie** — cięcie, w kolorze Żądzy.
+- **Niecne pchnięcie** — cięcie, w kolorze Żądzy.
+- **Małe życzenie** — cięcie, w kolorze Obżarstwa.
 }}
 
 ## Starcia

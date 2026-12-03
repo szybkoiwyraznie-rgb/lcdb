@@ -20,7 +20,8 @@ Jako weteran jest szybki: stoi na placu boju, zanim Grzesznicy zdążą się ust
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Zamach to cięcie zadane z rozmachu, wychodzi z grzechu Żądzy i bije jednego przeciwnika — w etapie [[etap-mapa|Mapa]] zadaje go w serii. Rozpłatanie to cięcie przecinające na wylot, też z grzechu Żądzy: jeden cel, jeden cios, ale boleśniejszy od zamachu.
+- **Zamach** — cięcie, w kolorze Żądzy.
+- **Rozpłatanie** — cięcie, w kolorze Żądzy.
 }}
 
 ## Starcia

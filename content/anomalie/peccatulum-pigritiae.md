@@ -22,7 +22,8 @@ Opowieść stawia ją pod znakiem lenistwa: Peccatulum Pigritiae to peccadillo l
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Toczenie się to przetaczanie się po podłodze w stronę przeciwnika — grzech Lenistwa, bije jednego przeciwnika. Gnuśny uścisk to objęcie ofiary bez pośpiechu: drugi cios, którym anomalia trzyma w objęciach to, co już dopadła.
+- **Toczenie się** — uderzenie, w kolorze Lenistwa.
+- **Gnuśny uścisk** — uderzenie, w kolorze Lenistwa.
 }}
 
 ## Starcia

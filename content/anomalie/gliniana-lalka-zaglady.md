@@ -22,7 +22,8 @@ Opowieść stawia ją pod znakiem gliny i przepowiedni: lalka z gliny, która zw
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Pchnięcie to przebicie — lalka pcha rękami, w etapie [[etap-filia-d-02|Filia D-02]] robi to dwukrotnie po kolei, jedno po drugim, na jeden cel. Drapnięcie to pazury gliny: jeden cel, jeden cios, ale boleśniejszy od pchnięcia.
+- **Pchnięcie** — cięcie, w kolorze Żądzy.
+- **Drapnięcie** — cięcie, w kolorze Żądzy.
 }}
 
 ## Starcia

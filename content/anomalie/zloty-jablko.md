@@ -22,7 +22,10 @@ Opowieść stawia je pod znakiem złota: jabłko, które rośnie na złoto, i dr
 ## Ciosy
 
 {{opracowanie
-Ma trzy ciosy. Kiełkowanie to pękanie pestki: przeciwnik dostaje w moment, gdy jabłko zaczyna rosnąć — jeden cel, jeden cios. Złoty owoc to spadający owoc: drugi cios, w którym dojrzałe jabłko spada z gałęzi na przeciwnika. Twarde złoto to zastygnięcie w metalu: trzeci cios, w którym jabłko robi się twarde jak złoto i uderza przeciwnika z całej siły.
+- **Kiełkowanie** — przebicie, w kolorze Obżarstwa.
+- **Złoty owoc** — uderzenie, w kolorze Obżarstwa.
+- **Twarde złoto** — obrona (blok).
+- **Pęknięte złoto** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

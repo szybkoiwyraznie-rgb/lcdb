@@ -20,7 +20,9 @@ Zahartowany weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Zamaszysty cios to uderzenie zadane z rozmachu, z grzechu Żądzy — bije jednego przeciwnika. Obrona to zasłona: wyciąga broń po to, by wyłapać cios przeciwnika, a nie zadać własnego.
+- **Zamaszysty cios** — cięcie, w kolorze Żądzy.
+- **Obrona** — obrona (blok).
+- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

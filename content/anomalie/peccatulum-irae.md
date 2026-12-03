@@ -22,7 +22,8 @@ Opowieść stawia ją pod znakiem gniewu: Peccatulum Irae to peccadillo gniewu, 
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Przypalanie to oparzenie zadane samym faktem istnienia — grzech Gniewu, bije jednego przeciwnika i wraca jako pierwszy cios w starciu. Wybuchowy gniew to wybuch złości: drugi cios, w którym cała furia wali w jeden cel naraz.
+- **Przypalanie** — przebicie, w kolorze Gniewu.
+- **Wybuchowy gniew** — przebicie, w kolorze Gniewu.
 }}
 
 ## Starcia

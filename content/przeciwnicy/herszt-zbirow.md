@@ -21,7 +21,9 @@ Herszta nie da się pomylić z podwładnymi: jako jedyny z zbirów ma trzy ciosy
 ## Ciosy
 
 {{opracowanie
-Ma trzy ciosy. Okładanie, czyli bicie z góry, wychodzi z grzechu Pychy i zadaje go w serii — jedno uderzenie po drugim. Ciężkie uderzenie to cios zadany z całej siły, też z grzechu Pychy. Blok to zasłona: obrona, która wyłapuje cios przeciwnika zamiast zadawać własny.
+- **Okładanie** — uderzenie, w kolorze Pychy.
+- **Ciężkie uderzenie** — uderzenie, w kolorze Pychy.
+- **Blok** — obrona (blok).
 }}
 
 ## Starcia

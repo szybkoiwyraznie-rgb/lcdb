@@ -21,7 +21,9 @@ Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-fil
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Pchnięcie to przebicie z grzechu Żądzy, szybkie i jedno celne. Szybkie dźgnięcia to to samo przebicie zadane w serii — trzy dźgnięcia po kolei, jedno po drugim, na jeden cel. Zasłon nie ma: wspominany weteran tylko atakuje.
+- **Pchnięcie** — przebicie, w kolorze Obżarstwa.
+- **Szybkie dźgnięcia** — przebicie, w kolorze Obżarstwa.
+- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

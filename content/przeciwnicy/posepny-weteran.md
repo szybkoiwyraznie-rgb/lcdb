@@ -20,7 +20,9 @@ Posępny weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|Fik
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Pchnięcie to przebicie z grzechu Żądzy, szybkie i jedno celne. Szybkie dźgnięcia to to samo przebicie zadane w serii — trzy dźgnięcia po kolei, jedno po drugim, na jeden cel.
+- **Pchnięcie** — przebicie, w kolorze Żądzy.
+- **Szybkie dźgnięcia** — przebicie, w kolorze Żądzy.
+- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

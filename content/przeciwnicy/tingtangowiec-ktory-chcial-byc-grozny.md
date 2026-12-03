@@ -19,7 +19,9 @@ Jeden z Tingtangowców, którzy wracają na Ulicę Lombardów po wybryku Don Qui
 ## Ciosy
 
 {{opracowanie
-Ma trzy ciosy. Zamach to grzech Żądzy, bije jednego przeciwnika i wychodzi w trzech odsłonach. Podłe uderzenie to drugi cios z Żądzy, również na jeden cel, z dwiema monetami. Małe życzenie dobiega z Obżarstwa — dobija, gdy cel już się chwieje. Razem tworzą repertuar zbirza, który ćwiczył grozę, a nie taką, która przychodzi sama.
+- **Zamach** — uderzenie, w kolorze Żądzy.
+- **Podłe uderzenie** — uderzenie, w kolorze Żądzy.
+- **Małe życzenie** — uderzenie, w kolorze Obżarstwa.
 }}
 
 ## Starcia

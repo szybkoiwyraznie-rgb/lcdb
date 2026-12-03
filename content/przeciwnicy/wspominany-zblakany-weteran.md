@@ -21,7 +21,9 @@ Wspominany zbłąkany weteran to drugi z trójki weteranów piętra wspomnień w
 ## Ciosy
 
 {{opracowanie
-Ma dwa ciosy. Zamaszysty cios to uderzenie zadane z rozmachu, z grzechu Żądzy — bije jednego przeciwnika. Seria bloków to zasłona powtarzana: obrona, która wyłapuje ciosy przeciwnika jeden po drugim, zamiast zadawać własne.
+- **Zamaszysty cios** — cięcie, w kolorze Obżarstwa.
+- **Seria bloków** — obrona (blok).
+- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 }}
 
 ## Starcia

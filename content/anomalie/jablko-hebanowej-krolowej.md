@@ -24,7 +24,11 @@ Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że
 ## Ciosy
 
 {{opracowanie
-Jej ciosy noszą nazwy Nieufność, Wyblakła łodyga, Korzeniowy kolec, Ból wszystkich i Owoc marności.
+- **Nieufność** — przebicie, w kolorze Obżarstwa.
+- **Wyblakła łodyga** — przebicie, w kolorze Obżarstwa.
+- **Korzeniowy kolec** — przebicie, w kolorze Pychy.
+- **Ból wszystkich** — przebicie, w kolorze Pychy.
+- **Owoc marności** — obrona (blok).
 }}
 
 {{opracowanie
