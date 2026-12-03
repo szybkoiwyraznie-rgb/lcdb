@@ -132,12 +132,12 @@ export function powiazaniaStrony(slug) {
   return grupy;
 }
 
-/** Spłaszczona lista wszystkich interpretacji `{{model pewnosc=…}}` z całej kroniki. */
+/** Spłaszczona lista wszystkich interpretacji `{{model pewnosc=…}}` z całej kroniki (z `czasem` karty — patrz strona główna). */
 export function wszystkieHipotezy() {
   const wynik = [];
   for (const s of Object.values(dajDane().strony)) {
     for (const h of s.hipotezy ?? []) {
-      wynik.push({ ...h, slug: s.slug, typ: s.typ, tytulStrony: s.tytul });
+      wynik.push({ ...h, slug: s.slug, typ: s.typ, tytulStrony: s.tytul, czas: s.czas ?? null });
     }
   }
   return wynik.sort((a, b) => b.pewnosc - a.pewnosc || String(a.tytulStrony).localeCompare(String(b.tytulStrony), 'pl'));
@@ -154,10 +154,6 @@ export function progiHipotez() {
     }
   }
   return progi;
-}
-
-export function czasStrony(slug) {
-  return dajStrone(slug)?.czas ?? null;
 }
 
 export function coNowegoCzas() {

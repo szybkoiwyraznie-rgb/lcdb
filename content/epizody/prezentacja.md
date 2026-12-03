@@ -31,5 +31,5 @@ Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]].
 ## Przeciwnicy
 
 {{opracowanie
-Na rozkaz [[vergilius|Vergiliusa]] Grzesznicy wysiadają z autobusu i stają przeciw pięciu chuliganom: jednemu [[chuligan-liczacy-liczby|Liczącemu Liczby]], dwóm [[ostry-chuligan|Ostrym]] i dwóm [[wyglodnialy-chuligan|Wygłodniałym]] ([[szczury|Szczury]]). To pierwsza walka, którą [[dante|Dante]] prowadzi po tym, jak [[faust|Faust]] zaczęła mu objaśniać zasady walki. Vergilius widzi w niej ćwiczenie: „Lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Kończy się ucieczką przeciwników: „wszyscy poza jednym uciekli” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+Na rozkaz [[vergilius|Vergiliusa]] Grzesznicy wysiadają z autobusu i stają przeciw pięciu zbirem: jednemu [[zbir-rachmistrz|Zbir-rachmistrzowi]], dwóm [[bystry-zbir|Bystrym]] i dwóm [[wyglodnialy-zbir|Wygłodniałym]] ([[szczury|Szczury]]). To pierwsza walka, którą [[dante|Dante]] prowadzi po tym, jak [[faust|Faust]] zaczęła mu objaśniać zasady walki. Vergilius widzi w niej ćwiczenie: „Lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Kończy się ucieczką przeciwników: „wszyscy poza jednym uciekli” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}

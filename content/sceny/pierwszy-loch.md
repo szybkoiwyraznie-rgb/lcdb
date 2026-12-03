@@ -178,3 +178,11 @@ Yuri „po cichu” siada na wolnym miejscu. Gregor drapie się w potylicę i te
 {{opracowanie
 Dlaczego Ishmael od pierwszej chwili jest tak niechętna, opowieść nie mówi ([[ishmael|Ishmael]]).
 }}
+
+{{model pewnosc=45 pytanie="Czy Ishmael sama pracowała dla Skrzydła, które zna?"
+Ishmael rozpoznaje „Upadłe Skrzydło” bez tłumaczenia i od razu wie, „jak się to skończyło”. Jej pierwsze zdanie w autobusie to „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” — nie o miejscu, o umowie. Zna Enkefalinę, E.G.O i zasady filii na tyle, żeby ucinać cudze kłótnie, a L Corp. ocenia z marszu: „tu mi się nie podoba wszystko od początku do końca”. Przeciw: to wszystko mogła wyczytać z raportów biura — Fikserka czyta przecież zawczasu.
+}}
+
+{{model pewnosc=50 pytanie="Czy klauzula kontraktu Yuri miała ją zamienić w informatorkę Limbus Company?"
+Kontrakt stipuluje: „Jeśli w starej pracy trafi pani coś grubego, ma to zgłosić firmie”. Zgłoszenie firmy, a nie biura — czyli Limbus dostaje wieści ze starej pracy Yuri, nawet jeśli sama nigdy nie wyjedzie. Vergilius zlecił najem Fikserów w tym konkretnym biurze i wie o wyprawie więcej, niż mówi. Jeśli klauzula działa w obie strony, Yuri jest oknem firmy do L Corp. od dnia podpisu. Przeciw: klauzula może dotyczyć tylko zleceń, a najem Fikserów — zwykłej logistyki wyprawy.
+}}

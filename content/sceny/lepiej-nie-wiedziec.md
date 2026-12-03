@@ -11,7 +11,7 @@ postacie: [yuri, charon, sinclair, rodion, don-quixote, gregor, dante, vergilius
 dzielnice: [zaulki, dystrykt-4, gniazda]
 miejsca: [mephistopheles]
 frakcje: [szczury]
-watki: [czego-laknie-mephistopheles]
+watki: [czego-laknie-mephistopheles, wojna-gniazd]
 sekcje_analizy:
   - "Przód i tył Mefiego → Lekcja czytania mapy"
   - "Nie dziecię → Smarkula"
@@ -139,4 +139,8 @@ Lekcja trwa dalej. Yuri woła: „Nie, tam trzeba było skręcić w prawo!”, a
 ### Głośne paliwo
 
 [[vergilius|Vergilius]] ucina: „Dość tych przepychanek. Z przodu znów wróg”. Tym razem to Herszt zbirów z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Herszt grozi: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[szczury|Szczury]]). Charon mówi o nich jednym słowem: „Werg, paliwo jest głośne”. Dla niej napastnicy są już tym, czym staną się za chwilę ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Vergilius obiecuje: „Zaraz będzie cicho”, i każe wysiadać.
+}}
+
+{{model pewnosc=40 pytanie="Czy Yuri pamięta czasy, gdy Gniazda toczyły wojny?"
+Dante mówi: „Yuri też chyba od młodości nie miała lekko”, a Gregor poprawia: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”. Skoro Gregor przypomina jej wiek właśnie w kontekście wojen Gniazd, mogła je pamiętać — albo nawet w nich dorastać. Yuri zna L Corp. z dawnych lat: nosiła jądra do izolatek i pamięta protokoły, których nikt inny nie pamięta. Opowieść nie mówi, ile lat minęło od ostatniej wojny Gniazd do jej pracy w firmie.
 }}

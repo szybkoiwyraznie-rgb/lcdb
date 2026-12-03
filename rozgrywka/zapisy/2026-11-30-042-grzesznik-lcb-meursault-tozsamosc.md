@@ -22,7 +22,7 @@
 | Słowa kluczowe            | Wstrząs                                                        |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Un, Deux
+#### Umiejętność 1 (×3): One, Two
 
 | Ulepszenie | Grzech   | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -36,7 +36,7 @@ Moneta 2: [Trafienie Awersem] Nakłada 1 [Wstrząs]
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 1 [Wstrząs]  
 Moneta 2: [Przy Trafieniu] Nakłada 1 [Wstrząs]
 
-#### Umiejętność 2 (×2): Wbijająca Pięść
+#### Umiejętność 2 (×2): Pięść jak gwóźdź
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -49,7 +49,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 1 [Wstrząs]
 *Od ulepszenia 2:* [Przy Użyciu] Zyskuje w następnej turze 3 Wzrostu Mocy Obrony  
 Moneta 1: [Przy Trafieniu] Wybuch Wstrząsu
 
-#### Umiejętność 3 (×1): Przerzutnia
+#### Umiejętność 3 (×1): Seria ciosów
 
 | Ulepszenie | Grzech        | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------------- | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -72,13 +72,13 @@ Moneta 4: [Przy Trafieniu] Nakłada +2 Licznika Wstrząsu
 |          1 | Neutral  | obrona: blok |          8 |         +3 |      1 |           +3 |    1 |
 |          4 | Lenistwo | obrona: blok |         10 |         +3 |      1 |           +3 |    1 |
 
-#### Pasywka bojowa: Postanowienie
+#### Pasywka bojowa: Determinacja
 
 *od ulepszenia 1; posiadane 2× Lenistwo*
 
 Na początku walki przy HP poniżej 50% zyskuje 1 Ochrony
 
-#### Pasywka wsparcia: Przykrycie Odwrotu
+#### Pasywka wsparcia: Asekuracja
 
 *od ulepszenia 3; posiadane 3× Lenistwo*
 

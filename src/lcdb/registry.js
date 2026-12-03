@@ -729,7 +729,9 @@ export function rozbierzPrzeciwnikow(tekst) {
       // Zestawienie bez nagłówka etapu (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy):
       // przeciwnicy trafiają do etapu bez numeru, który ustala się z nazwy archiwum (ADR 0019, 0020).
       if (!etap) { etap = { numer: null, tytul: null, przeciwnicy: [] }; etapy.push(etap); }
-      przeciwnik = { nazwa: p[1], umiejetnosci: [] };
+      // „(wariant 2)” w nagłówku to etykieta odmiany tego samego przeciwnika, nie część nazwy
+      // (LC_1_11e) — karta i bramy operują na nazwie bazowej (ADR 0020 p. 10).
+      przeciwnik = { nazwa: p[1].replace(/\s*\(wariant\s+\d+\)$/, ''), umiejetnosci: [] };
       etap.przeciwnicy.push(przeciwnik);
     }
   }
@@ -874,6 +876,14 @@ export function czyArchiwumNotatek(sciezka) {
   return NOTATKI_RE.test(String(sciezka ?? ''));
 }
 
+/** Archiwum encyklopedii gry (ADR 0032): sekcja `--- ENCYKLOPEDIA ---`, nazwa `…-encyklopedia.md`. */
+export const ENCYKLOPEDIA_RE = /-encyklopedia\.md$/;
+
+/** Czy ścieżka to archiwum encyklopedii. */
+export function czyArchiwumEncyklopedii(sciezka) {
+  return ENCYKLOPEDIA_RE.test(String(sciezka ?? ''));
+}
+
 /**
  * Archiwum Tożsamości (ADR 0022): katalog Tożsamości Grzesznika (`## Katalog Identity`). Rozpoznawane po
  * nazwie `…-tozsamosc.md`. Nie jest podstawą sceny. To w większości rachunki walki, których kronika nie
@@ -934,6 +944,7 @@ export function rodzajArchiwum(sciezka) {
   if (czyArchiwumPiosenki(sciezka)) return 'piosenka';
   if (czyArchiwumPrzeciwnikow(sciezka)) return 'przeciwnicy';
   if (czyArchiwumNotatek(sciezka)) return 'notatki';
+  if (czyArchiwumEncyklopedii(sciezka)) return 'encyklopedia';
   if (czyArchiwumTozsamosci(sciezka)) return 'tozsamosc';
   return 'fabula';
 }
@@ -1035,7 +1046,8 @@ export function niepokryteWierszeZapisu(tekstZapisu, bloki = []) {
   return String(tekstZapisu ?? '')
     .split(/\r?\n/)
     .map(normalizujTekst)
-    .filter((w) => w !== '' && !/^<!--[\s\S]*-->$/.test(w) && !/^#{1,6}\s/.test(w))
+    // Znacznik rodzaju sekcji (`--- ENCYKLOPEDIA ---`) to etykieta materiału, nie jego treść (ADR 0032).
+    .filter((w) => w !== '' && !/^<!--[\s\S]*-->$/.test(w) && !/^#{1,6}\s/.test(w) && !/^---\s*\p{L}[^-]*?\s*---$/u.test(w))
     .filter((w) => !uzyte.some((u) => u.includes(w)));
 }
 

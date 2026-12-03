@@ -39,17 +39,18 @@ To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[f
 }}
 
 {{model pewnosc=75 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
-Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń, które zestawienie nazywa [[peccatulum-obzarstwa|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń znanych jako [[peccatulum-gulae|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
 ## Anomalie w Filii D-02
 
 {{opracowanie
-W [[etap-filia-d-02|Filii D-02]] Grzesznicy walczą z pięcioma rodzajami istot, które pełne zestawienie przeciwników podpisuje jako walki z Anomalią albo które opowieść nazywa Anomalią. Każda ma własną stronę w dziale Anomalie:
+W [[etap-filia-d-02|Filii D-02]] Grzesznicy walczą z siedmioma rodzajami istot, które opowieść nazywa Anomalią. Każda ma własną stronę w dziale Anomalie:
 
 - [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
-- [[peccatulum-obzarstwa|Peccatulum Obżarstwa]], [[peccatulum-lenistwa|Peccatulum Lenistwa]] i [[peccatulum-gniewu|Peccatulum Gniewu]], małe grzechy, których nie zna nawet [[yuri|Yuri]];
-- [[lalka-z-gliny-zaglady|Lalka z Gliny Zagłady]] z drugiego piętra.
+- [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]], małe grzechy, których nie zna nawet [[yuri|Yuri]];
+- [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]] i [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] z drugiego piętra;
+- [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]], dwie wielkie Anomalie drugiego i trzeciego piętra.
 }}
 
 ## Jądro Anomalii

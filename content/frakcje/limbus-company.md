@@ -3,7 +3,7 @@ typ: frakcja
 slug: limbus-company
 tytul: Limbus Company
 rodzaj: korporacja
-postacie: [yi-sang, faust, don-quixote, ryoshu, meursault, hong-lu, heathcliff, ishmael, rodion, sinclair, outis, gregor, dante, yuri]
+postacie: [yi-sang, faust, don-quixote, ryoshu, meursault, hong-lu, heathcliff, ishmael, rodion, sinclair, outis, gregor, dante, yuri, saude, effie]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 konteksty: [boska-komedia]
 tagi: [grzesznicy, autobus]

@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: hong-lu
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-30-045-grzesznik-lcb-hong-lu-tozsamosc.md
-streszczenie: Hong Lu jako Grzesznik Limbus Company. Ciosy Cięcie w Dół, Podwójne Uderzenie i Wichr, a na każdą porażkę odpowiedź „Tak bywa”. Słowa paniczyka, który w firmie pierwszy raz poczuł głód i który rodzinę zna jako miejsce, gdzie wbija się nóż w plecy.
+streszczenie: Hong Lu jako Grzesznik Limbus Company. Ciosy Cięcie w dół, Podwójne uderzenie i Wicher, a na każdą porażkę odpowiedź „Tak bywa”. Słowa paniczyka, który w firmie pierwszy raz poczuł głód i który rodzinę zna jako miejsce, gdzie wbija się nóż w plecy.
 pojecia: [tozsamosci]
 konteksty: [sen-czerwonego-pawilonu]
 utworzono: 2026-11-30
@@ -20,11 +20,11 @@ utworzono: 2026-11-30
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[hong-lu|Hong Lu]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]] i [[meursault|Meursaulta]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]). Jak u Meursaulta, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Ciosy Hong Lu to Cięcie w Dół, Podwójne Uderzenie i Wichr. Cięcie w Dół, mimo nazwy, nie tnie, tylko uderza tępo, tak samo jak Wichr. Tnie dopiero Podwójne Uderzenie. Zasłona to Unik, jak u Faust, Don Quixote i Ryōshū. Zdolność, która działa sama, nazywa się Lozlywka, a ta, którą wspiera innych, Bezsensowne Żarty. Uspokaja nią tego z towarzyszy, który najbardziej stracił równowagę. Wśród słów, które go opisują, są „Zatonięcie” i „Rozdarcie”.
+Pierwsza [[tozsamosci|Tożsamość]] [[hong-lu|Hong Lu]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]] i [[meursault|Meursaulta]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]). Jak u Meursaulta, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Ciosy Hong Lu to Cięcie w dół, Podwójne uderzenie i Wicher. Cięcie w dół, mimo nazwy, nie tnie, tylko uderza tępo, tak samo jak Wicher. Tnie dopiero Podwójne uderzenie. Zasłona to Unik, jak u Faust, Don Quixote i Ryōshū. Zdolność, która działa sama, nazywa się Rozrywka, a ta, którą wspiera innych, Błahe żarty. Uspokaja nią tego z towarzyszy, który najbardziej stracił równowagę. Wśród słów, które go opisują, są „Zatonięcie” i „Rozdarcie”.
 }}
 
 {{model
-Bezsensowne Żarty to dobra nazwa dla Hong Lu. W autobusie jego beztroska uwaga o głowie Dantego omal nie skończyła się bójką z Heathcliffem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Na widok weteranów pytał, gdzie tacy ludzie „zwykle sypiają” ([[cudze-wspomnienia|Cudze wspomnienia]]). Jego żarty bywają nie na miejscu, ale według nazwy mają pomagać innym. Opowieść nie mówi, czy Hong Lu żartuje celowo.
+Błahe żarty to dobra nazwa dla Hong Lu. W autobusie jego beztroska uwaga o głowie Dantego omal nie skończyła się bójką z Heathcliffem ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Na widok weteranów pytał, gdzie tacy ludzie „zwykle sypiają” ([[cudze-wspomnienia|Cudze wspomnienia]]). Jego żarty bywają nie na miejscu, ale według nazwy mają pomagać innym. Opowieść nie mówi, czy Hong Lu żartuje celowo.
 }}
 
 ## Słowa

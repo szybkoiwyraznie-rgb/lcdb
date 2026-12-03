@@ -796,6 +796,35 @@ html[data-theme="dark"] .pewnosc {
   margin-bottom: 0;
 }
 
+/* Grupy rozdziałów na listach Przeciwników i Anomalii (ADR 0031). */
+.grupa-listy {
+  margin-bottom: 1.6rem;
+}
+
+.grupa-listy > h2 {
+  font-family: var(--font-tekst);
+  font-size: 1.28rem;
+  margin: 0 0 0.85rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--ramka);
+}
+
+.grupa-listy > h2 a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.grupa-listy > h2 a:hover {
+  color: var(--akcent);
+  text-decoration: underline;
+}
+
+.grupa-listy > h2 .meta {
+  margin-left: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 400;
+}
+
 .karta-naglowek {
   display: flex;
   align-items: baseline;

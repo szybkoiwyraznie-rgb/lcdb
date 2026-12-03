@@ -18,7 +18,7 @@ Właściciel zdecydował (2026-11-30): przeciwnicy i Anomalie dostają dwa głó
 3. **Stały szkielet (brama `sprawdzSzkieletPrzeciwnika`):** tylko te sekcje `##`, tylko w tej kolejności:
    1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
    2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów zebrane z zestawień;
-   3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, opisane słowami, bez liczb (ADR 0019 p. 7);
+   3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, opisane słowami — typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy z przeciwnikiem (ADR 0019 p. 7);
    4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` jak `Podróż` postaci (ADR 0023, 0024). Pod każdą silnik dokłada zwiniętą listę etapów z zestawień, z epizodem i ciosami użytymi w tym etapie;
    5. `Nazwa`: znaczenie imienia (`{{model}}`, `{{kwerenda}}`).
    Dosłownych `{{dostawa}}` nie stawiamy na tych stronach wcale. Słowa ze scen cytujemy w tekście, z linkiem do sceny.

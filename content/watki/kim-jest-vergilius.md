@@ -41,6 +41,10 @@ W autobusie to już nie jest pytanie. Mężczyzna przedstawia się jako Vergiliu
 Nowe pytania dotyczą jego pozycji. Nie należy do Grzeszników — nie słyszy Dantego, a Faust wyraźnie odróżnia „wszystkich”, do których Dante może mówić, od niego. Wie, czym jest Piekło i skarb, ale mówi o nich tylko tyle, ile uważa za stosowne.
 }}
 
+{{model pewnosc=65 pytanie="Czy Vergilius prowadzi wyprawę w imieniu Limbus Company?"
+Vergilius decyduje, dokąd jedzie autobus z Grzesznikami firmy, i to on wyznacza cel: skarb u kresu Piekła. Gdy Faust obiecuje Dantemu wyrycie Aspektu, on mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Z Faust rozmawia jak ze współpracowniczką — „Odmowy nie było w planie” — a przewodników sprowadził sam: „Specjalnie załatwiłem wam nawet przewodników”. Plan, którym zarządza, jest więc planem wyprawy. Opowieść nie mówi jednak wprost, w czyim imieniu działa: nie jest Grzesznikiem, nie słyszy Dantego, a swoich zleceniodawców nie nazywa.
+}}
+
 ## Przewodnik
 
 {{opracowanie
@@ -56,7 +60,7 @@ W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, kt
 ## Szkarłatne Spojrzenie
 
 {{opracowanie
-W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius „specjalnie załatwił” Fikserów jako przewodników, więc ma też w ich świecie znajomości. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
+W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius sam sprowadził przewodników: „Specjalnie załatwiłem wam nawet przewodników”. Ma więc znajomości w świecie Fikserów. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
 }}
 
 ## Jedyny, z kim da się porozmawiać

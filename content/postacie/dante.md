@@ -112,6 +112,37 @@ Gdy macka Anomalii zabija Ayę, Dante widzi łzy Yuri: „Żal mi jej było, ale
 W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają tylko Yuri w masce i Dante. Pociesza ją: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”, choć wie, że „Yuri słyszy tylko tykanie”. Na jej kamienną twarz nie wie, co powiedzieć, „więc postanowiłem milczeć” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przy postaci z głową posągu pyta tylko: „Ofiary z ludzi…?”, a na końcu mówi: „…Chodźmy” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+
+{{opracowanie
+W finale Canto I Dante mówi wprost: „To nie Yuri, Gregor.”, a gdy ręka Gregora zamiera, krzyczy: „Zetnij ją, Gregor.” i „Zetnij!”. Po bitwie oskarża Vergiliusa: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Przy izolatce Dante potwierdza Faust: „Chyba tak… A, czyli to tu?”. Gdy Anomalia połyka Yuri, mówi: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Zegar nie sięga jej ani jej podobnych ([[jednym-kosem|Jednym kęsem]]; [[cofanie-zegara|Cofanie zegara]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Pyta Vergiliusa: „On zawsze jest taki pamiętliwy?”, a potem przyznaje: „Chyba większość z nas pomyślała to samo” — o tym, by złożyć wypowiedzenie ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Właściciel lombardu zatrzymuje wzrok na jego głowie („Ten tu zegarowy łeb to by coś był wart”), Dante ucina pytanie Rodion o cenę („Rodia… Po co pytasz o cenę…”) i gotuje się, gdy Effie nazywa go człowiekiem-zegarem bez budzika ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]; [[effie|Effie]]).
+}}
+
+{{opracowanie
+Czyta plan z koperty i streści go w myślach, policza Grzeszników, gdy Saude mówi o „bohaterach”, i na koniec wydaje rozkaz: „Na razie wszyscy na zewnątrz!”. Tingangowiec wskazuje jego głowę: „Czerwony… zegarowy łeb…” — jedyny taki w okolicy ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+Przyznaje: „Chyba jeszcze nigdy tak bardzo nie chciałem wygrać”. Odbiera od Effie Kanister życzeń — Osobliwość J Corp. — z dwóch powodów: „przy stole do gry najważniejsza jest pokerowa twarz” i niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny”; kiwa ciężkim sercem i przykleja naklejkę-tatuaż na rękę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[effie|Effie]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
+{{opracowanie
+Przyznaje, że jest tu „pierwszy raz”, „tylko trochę popatrzeć” — i przypadkowym ruchem ręki naciska guzik: jackpot. Gdy plan leży, kiwa głową „Chyba już po nas” i wydaje wyrok: „No to… jak zawsze… Idziemy zabijać i ginąć” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[effie|Effie]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -132,6 +163,6 @@ W trującym gazie umierają po kolei Grzesznicy, aż w pomieszczeniu zostają ty
 
 ## Imię
 
-{{model
-Dante Alighieri (1265–1321) jest autorem i zarazem bohaterem [[boska-komedia|Boskiej komedii]] — wędrowcem, który w pierwszych wersach poematu budzi się zagubiony w ciemnym lesie.
+{{kwerenda
+Dante Alighieri (1265–1321) jest autorem i zarazem bohaterem [[boska-komedia|Boskiej komedii]] — wędrowcem, który w pierwszych wersach poematu budzi się zagubiony w ciemnym lesie. {{zrodlo tytul="Dante Alighieri — Wikipedia" adres="https://en.wikipedia.org/wiki/Dante_Alighieri" data="2026-12-01"}}
 }}

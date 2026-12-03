@@ -22,7 +22,7 @@
 | Słowa kluczowe            | Zatonięcie, Rozdarcie                                          |
 | Data aktualizacji         | 20230227                                                       |
 
-#### Umiejętność 1 (×3): Cięcie w Dół
+#### Umiejętność 1 (×3): Cięcie w dół
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -34,7 +34,7 @@
 
 *Od ulepszenia 2:* Moneta 1: [Przy Trafieniu] Nakłada 2 Zatonięcia
 
-#### Umiejętność 2 (×2): Podwójne Uderzenie
+#### Umiejętność 2 (×2): Podwójne uderzenie
 
 | Ulepszenie | Grzech   | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | ------ | ---------: | ---------: | -----: | -----------: | ---: |
@@ -52,7 +52,7 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Rozdarcia
 Moneta 1: [Przy Trafieniu] Nakłada 2 Zatonięcia  
 Moneta 2: [Przy Trafieniu] Nakłada 2 Rozdarcia
 
-#### Umiejętność 3 (×1): Wichr
+#### Umiejętność 3 (×1): Wicher
 
 | Ulepszenie | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ----- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -74,13 +74,13 @@ Moneta 2: [Przy Trafieniu] Nakłada 2 Rozdarcia
 |          1 | Neutral  | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 |          4 | Lenistwo | obrona: unik |          2 |        +10 |      1 |           −2 |    1 |
 
-#### Pasywka bojowa: Lozlywka
+#### Pasywka bojowa: Rozrywka
 
 *od ulepszenia 1; rezonans 2× Lenistwo*
 
 Odzyskuje w następnej turze 6 Poczytalności.
 
-#### Pasywka wsparcia: Bezsensowne Żarty
+#### Pasywka wsparcia: Błahe żarty
 
 *od ulepszenia 3; posiadane 5× Lenistwo*
 

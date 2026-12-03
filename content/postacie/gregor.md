@@ -14,6 +14,11 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-12-01 22:00"
+    fragment: Podróż
+    zmiana: "W finale Canto I Hermann nazywa Gregora „synu” i mówi o zdolności, którą mu dała — trop operującej go dyrektor Hermann zebrał drugi niezależny ślad, a przy szybie Mefistophelesa wisi maska „po dwóch osobach”."
+    poprzednio: |
+      W Etapie 1-11 Grzesznicy wchodzą do Głębi Jaźni Gregora, na pole bitwy Wojny Dymnej, gdzie walczyło też sąsiednie Gniazdo.
   - data: "2026-12-01 20:00"
     fragment: Podróż
     zmiana: W Etapie 1-11 Grzesznicy wchodzą do Głębi Jaźni Gregora, na pole bitwy Wojny Dymnej, gdzie walczyło też sąsiednie Gniazdo.
@@ -150,6 +155,49 @@ Na środkowym froncie opowiada swój koszmar: niebieskie ściany, czerwone jabł
 
 {{opracowanie
 Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.”. Gregor odpowiada: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Gdy Yuri pyta, czy pracowników operowano za zgodą, Gregor pyta ją, czy pracownicy L Corp. zgadzali się na ofiary z ludzi. Yuri przyznaje, że zgoda była w kontrakcie, o którym nie wiedzieli, a Gregor kończy: „…U nas niby było inaczej?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+}}
+
+
+{{opracowanie
+Na koniec Canto I Gregor staje twarzą w twarz z Hermann, która mówi do niego: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takym stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”. Hermann: „Ta zdolność to wcale nie wszystko, co ci dałam.”. To samo zdanie padło po operacji: „Wszystkiego najlepszego z okazji piętnastych urodzin!” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
+}}
+
+{{opracowanie
+Gdy fałszywa Yuri staje prosto, Gregor nie potrafi jej ściąć: ręka zamiera na „Nie chciałam umierać.”, potem trafia w gardło Życzliwego obywatela ze wspomnień. Każe odciąć sobie rękę, a z kikuta „zaczyna odrastać nowa ręka”. Mówi wprost: „Ja nawet nie poszedłem na wojnę z własnej woli…” i „Po prostu żyj, proszę… Przecież nikt z nas nie wpadł w tę tragedię z własnej woli.”.
+}}
+
+{{opracowanie
+W autobusie wiesza przy przedniej szybie Mefistophelesa maskę przeciwgazową: „…Pamiątkę. Pamiątkę po dwóch osobach. Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Po filii jest „z nas wszystkich najcichszy” i wpatruje się w okno. Przy żartach z Vergiliusa odzyskuje humor: „Fakt, strasznie się wtedy nadymał. Ledwie mnie przyjęli, a już prawie zapytałem, czy mogę złożyć wypowiedzenie.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Komentuje podział na trzy czwórki zdaniem o kierownictwie firmy: „Widać na górze w końcu zrozumieli, że liczba to nie wszystko”, a na wyznanie Faust o pierwszym zadaniu odpowiada zdziwieniem: „…Tak to było?” ([[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
+{{opracowanie
+Nie wierzy we „współpracę” z LCC („Mamy po prostu leźć za nimi krok w krok”), pyta, jak zbirzy zamierzają wygrać turniej i czym zapłacić za przebrania, a na imiona Saude i Effie odpowiada wypiekami: „Słuchaj, Ekler i Strucla, tak?”. Przy bitwie z tingtangowcem komentuje właściciela: „Dziadku, przed chwilą nie było ci żal, że nie dostał mocniej?” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
+}}
+
+{{opracowanie
+Na Ulicy Lombardów, gdy zbirzy Tingtang wracają po zemstę, komentuje monolog Outis („Nikt aż tak tego nie ujął, Outis…”, „No mówię przecież, że tylko ty tak uważasz…”, „…Ech.”). W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]] — Zamach z Przygnębienia, Dźgnięcie i Siekanie z Lenistwa, a jej słowa wracają do wojny i wspomnień, których nie da się odciąć ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
+}}
+
+{{opracowanie
+Wypytuje Rodion o bywanie w takich miejscach i sam przyznaje, że „coś mu się zdaje, że wyszłaby z tego ciekawa historia” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[rodion|Rodion]]).
+}}
+
+{{opracowanie
+Komentuje propozycję Yi Sanga jako „trochę dziwną”, a po walce pierwszy mówi wprost „jesteśmy z Limbus Company” i przyznaje, że od razu mu lżej; cicho dodaje, że kto jest gotów, „że go potnie aż do żeber”, może brać koszulę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
+}}
+
+{{opracowanie
+Ostrzega Don Quixote, by nie gapila się na automaty, i uspokaja Ishmael, by nie zatykała nosa ostentacyjnie; potem odkrywa, że Ryōshū chodzi „we własnych ciuchach” — czyli w ogóle bez przebrania, i wie, że to już po nich ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[ryoshu|Ryōshū]]).
 }}
 
 ## Relacje

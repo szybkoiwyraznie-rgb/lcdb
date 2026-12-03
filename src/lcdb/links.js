@@ -90,11 +90,6 @@ export function hrefListy(typ) {
   return lista ? `#/${lista}` : '#/';
 }
 
-/** Href listy przefiltrowanej (np. sceny jednego epizodu, miejsca jednej dzielnicy). */
-export function hrefFiltru(typ, pole, wartosc) {
-  return `${hrefListy(typ)}?${pole}=${encodeURIComponent(wartosc)}`;
-}
-
 /** Href konkretnego boksu na stronie — chip hipotezy prowadzi wprost do niej. */
 export function hrefKotwicy(slug, typ, kotwica, podstrona = null) {
   const baza = podstrona ? hrefPodrozy(slug, podstrona) : hrefDlaSlug(slug, typ);

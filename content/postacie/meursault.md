@@ -50,6 +50,20 @@ Gdy [[ishmael|Ishmael]] ostrzega: „Zaraz, z włączonymi światłami to my si�
 W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli będzie rozkaz, wykonam. Nic więcej” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada w niej: „Zgodnie z przepisami”. Pyta też Kierownika, czy „również tego oczekuje”, by się uśmiechał.
 }}
 
+### Canto II
+
+{{opracowanie
+W lombardzie, gdy właściciel opowiada o grupie „Jurodiwi”, dopowiada za niego jedno słowo, którego staruszku nie umiał znaleźć: „Redystrybucja bogactwa”. Jego jedna kwestia w Canto II jest definicją cudzej idei — i to ona trafia do kroniki obok planu LCC ([[jurodiwi|Jurodiwi]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
+}}
+
+{{opracowanie
+W Zaułkach pyta, czy wytrącanie przeciwnika z równowagi ma jakiś sens, i zamyka kwestią, czy „to było już wszystko”. Przy planie Saude godzi się na przebranie, jeśli tylko nie trzeba będzie kłamać ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
+{{opracowanie
+Przy wejściu do kasyna ogranicza się do jednego słowa: „Ponuro” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

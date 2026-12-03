@@ -1,0 +1,75 @@
+### Etap 2-7 · Kanister życzeń
+
+*Miejsce: Gdzieś w Zaułkach Dystryktu 10*
+
+> Przeczesujemy okolice wieży z aut w poszukiwaniu szefa gangu Tingtang.
+
+*— Przed walką —*
+
+#### Wejście do kasyna
+
+**Szef gangu Tingtang** (*Gang Tingtang*): Hm? Co się dzieje?
+**Tingtangowiec nielubiący fasoli** (*Gang Tingtang*): Szefie! Jacyś tacy wparowali znikąd i nawet nie mówią, skąd są!
+**Szef gangu Tingtang:** Kto was przysłał? Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…
+**Szef gangu Tingtang:** Jak teraz grzecznie przeprosicie i się wyniesiecie, puszczę was w jednym kawałku.
+**Yi Sang:** …Wyniesiemy się, jeśli zechce pan potulnie zdjąć z siebie ubranie.
+**Gregor:** Jak to tak ujmujesz, brzmi to trochę dziwnie.
+**Tingtangowiec nielubiący fasoli:** Szefie… to chyba ci, o których krążą plotki… Co robią jakieś dziwne rzeczy z ludzkim zapachem…
+**Szef gangu Tingtang:** Fuj… obrzydliwe gnoje… Tak nie można żyć, ludzie…
+Teraz ten, kogo nazywali wielkim szefem, patrzy na nas z najszczerszym obrzydzeniem.
+**Dante:** …Chyba jeszcze nigdy tak bardzo nie chciałem wygrać.
+
+*— Po walce —*
+
+**Szef gangu Tingtang** (*Gang Tingtang*): Wy… karaluchy jedne…
+**Szef gangu Tingtang:** Skąd wy się, do diabła, wzięliście… Chyba… już pora powiedzieć…
+**Gregor:** My…
+**Gregor:** jesteśmy z Limbus Company.
+**Gregor:** No, od razu mi lżej.
+**Szef gangu Tingtang:** No dobra… ale… co to, do cholery, jest…!
+**Saude** (*LCCB*): Ach, gwoli ścisłości: ja i Effie jesteśmy z innego działu. Proszę nas z nimi nie wrzucać do jednego worka.
+**Szef gangu Tingtang:** …
+Wśród powodów, dla których ten cały szef padł, niemałą część z pewnością stanowiła furia z bezsilności.
+Chętnie złożyłbym mu wyrazy współczucia.
+**Rodion:** Ale naprawdę musimy to nosić? Śmierdzi potem, krwią… i jeszcze czymś obrzydliwie stęchłym.
+Rodion, marudząc, uniosła zdobytą na tingtangowcu koszulę dwoma palcami, jakby podnosiła z ziemi śmieć.
+**Rodion:** Fuj, są tu nawet włosy… Pierwszy raz zazdroszczę Dantemu, że nie ma oczu.
+**Dante:** Przecież widzę…
+**Effie** (*LCCB*): Wygląda na to… że materiał jest całkiem niezły? Ci tutaj chyba zarabiają lepiej, niż myślałem.
+**Ryōshū:** Zamień się ze mną. Dawaj.
+**Effie:** T-to szyte na miarę, nie da rady.
+**Dante:** …Na metce jest napisane ‘rozmiar uniwersalny’.
+Effie, widząc, że wpatruję się w metkę, nastroszył się.
+**Effie:** Kh… G-gdybyście nie narobili takiego rabanu w lombardzie, nie musielibyśmy się teraz tak męczyć.
+**Hong Lu:** Nic nie szkodzi. Zawsze chciałem chociaż raz włożyć coś takiego. Zupełnie jakbyśmy kręcili film.
+**Ishmael:** Trochę się denerwuję. Dawno nie działałam pod przykrywką.
+**Ryōshū:** Nie mam ochoty. Takie rzeczy to dla tchórzy.
+**Saude:** Przepraszam, czy ktoś mógłby zamknąć tej pani usta?
+**Gregor:** …Jak ktoś jest gotów, że go potnie aż do żeber, to proszę bardzo.
+Na te ciche słowa Gregora Grzesznicy jeden po drugim parsknęli śmiechem.
+Effie i Saude zrobili miny, jakby się zastanawiali, jak to w ogóle rozumieć…
+…ale najwyraźniej uznali, że szkoda na to czasu, bo zaraz się opanowali, a Effie uniósł niewielki pojemnik, chyba wykładany masą perłową.
+**Effie:** …Kanister życzeń, który zdobyliśmy na szefie gangu Tingtang.
+**Effie:** Kierowniku, powierzę ci proste zadanie.
+**Dante:** Jakie…
+**Saude:** Ten gest mówi, że pan nie rozumie, więc należy się panu wyjaśnienie.
+**Effie:** Można powiedzieć, że w tym pojemniku zamknięto Osobliwość J Corp. To narzędzie, które pożera ludzkie ‘życzenia’ i magazynuje je jako energię.
+**Saude:** W odpowiednim momencie wyciska się życzenia w postaci papieru i hop-siup! Mamy jednorazową naklejkę-tatuaż, po której przyklejeniu szczęście rośnie jak na drożdżach.
+**Effie:** Pewnie chciał nazbierać cudzego szczęścia, żeby wygrać grę na najwyższym piętrze… Że też taki szef bandziorów miał coś takiego przy sobie.
+**Effie:** Kierownik… Dante, tak? Zanim wejdziemy do kasyna, ty to przechowasz.
+**Dante:** Na pewno mogę wziąć na siebie coś tak ważnego?
+**Effie:** Gestykulujesz, jakbyś zupełnie nie był pewien, ale mam powód, żeby wybrać właśnie ciebie.
+**Effie:** Po pierwsze. Przy stole do gry najważniejsza jest pokerowa twarz.
+**Effie:** Choćby nie wiem jak dobrze czytali z twarzy, z tarczy zegara nic nie wyczytają.
+**Dante:** …
+**Effie:** Po drugie, myślę, że to, że zostałeś Kierownikiem, ma jakiś powód.
+**Effie:** Mam takie niejasne przeczucie, że jesteś chociaż trochę bardziej przydatny niż ci twoi Grzesznicy.
+Właściwie miał rację.
+Niby przyjęto mnie na stanowisko Kierownika, ale o charyzmie nie było mowy; groźby i lekceważenie ze strony Grzeszników to moja codzienność,
+a poza wskrzeszaniem nie powierzono mi dotąd żadnej porządnej roli.
+Czyż nie jest tak, że kiedy Grzesznicy walczą na pierwszej linii, aż pot z nich leje, ja stoję z tyłu i nerwowo się modlę, żeby nie oberwali w głowę albo w serce?
+Z ciężkim sercem skinąłem głową.
+**Effie:** Dobra. Przyklej to sobie na ręce. Przez chwilę będziesz największym szczęściarzem na świecie.
+**Saude:** A więc państwo są tingtangowcami, a my krupierami. Dajmy z siebie wszystko, każdy w swojej roli.
+I tak, z niezłomnym postanowieniem, że tym razem operacja na pewno się powiedzie,
+otworzyliśmy drzwi kasyna.

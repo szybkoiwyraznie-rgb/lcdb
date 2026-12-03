@@ -41,6 +41,9 @@ export const ZAKAZANE_WZORCE = [
   { re: /\bpr(?:ó|o)g(?:i|ów)? oszołomienia\b/i, powod: 'zakaz parametrów walki' },
   { re: /\bfal(?:a|i|ę|ą)\s+\d/i, powod: 'zakaz mówienia o falach przeciwników' },
   { re: /\bodpornoś(?:ć|ci)\s*[×x]/i, powod: 'zakaz mnożników obrażeń' },
+  // Opisy ciosów przeciwników (ADR 0019 p. 7): kolor grzechu nic nie wnosi (wskazówka właściciela 2026-12-03)
+  { re: /\bw kolorze (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)\b/, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
+  { re: /\bgrzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)\b/, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
   // Katalog Tożsamości (ADR 0022): z katalogu bierzemy opis, kwestie i nazwy — nigdy jego rachunków.
   { re: /\bpasywk\w*/i, powod: 'zakaz żargonu zdolności stałych z katalogu Tożsamości' },
   { re: /\bLicznik(?:a|iem)? Zatonięcia\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
@@ -105,6 +108,8 @@ test('brama języka wykrywa celowo wstrzyknięte terminy techniczne i mechaniczn
     'Na banerze gacha po Uptie odblokowuje się tę postać.',
     'Ma 78 HP i dwa sloty akcji.',
     'Pasywka bojowa działa od drugiego poziomu.',
+    'Zamaszysty cios wychodzi w kolorze Żądzy.',
+    'Dźgnięcie przychodzi z grzechu Żądzy i bije dwiema monetami.',
   ]) {
     assert.ok(
       znajdzNaruszeniaJezyka(probka).length > 0,

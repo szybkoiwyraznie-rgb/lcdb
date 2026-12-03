@@ -85,6 +85,29 @@ Jako pierwszy skarży się na smród filii: „Ugh… Ten zapach… okropny…�
 Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On przecież ostrzegał, żeby nie iść dalej…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+Przy izolatce Sinclair kręci głową na żart Yuri o nauce Charona i „zaraz potem zebrało mu się na wymioty”. W autobusie po wszystkim „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Pyta, czy ostatnia filia „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa szyderstwo o tych, „którzy umieją ruszyć głową” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Jako jedyny niepokojąco zerka na bijatykę z właścicielem: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Jego niepokój zostaje przez Saude sprowadzony do zaułkowego prawa obcych ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
+}}
+
+{{opracowanie
+Na Ulicy Lombardów znów patrzy na dawną hierarchię: „P-pani Outis zawsze tak na nas patrzyła…” — komentarz do monologu, w którym Outis dzieli świat na odpady i zwycięzców ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[outis|Outis]]).
+}}
+
+{{opracowanie
+Przy wejściu do kasyna czyta z auta napis „Tęsknię” i domyśla się, że jego autorzy „pewnie niedługo po nie wrócą…?”; pyta, czemu tu tyle samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -60,6 +60,33 @@ Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna…
 W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. W jej słowach widać, skąd pochodzi: wspomina „Nasz kucharz” i trufle, widok „z mojego pokoju” i ojca, któremu chciałby przedstawić przyjaciół. W firmie „pierwszy raz poczułem, co to głód”. O rodzinie mówi, że „wbijanie sobie noża w plecy to rzecz oczywista~”. Na każdą porażkę odpowiada: „Tak bywa”.
 }}
 
+
+{{opracowanie
+Przy Złotej Gałęzi Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”. Jia Huan odpowiada: „Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.”. Hong Lu stoi w tym samym miejscu co Jia Huan i Gubo — naprzeciw Grzeszników ([[prezent-dla-syna|Prezent dla syna]]; [[jia-huan|Jia Huan]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Na hasło „Wysiadać” protestuje: „Przecież do celu jeszcze kawał drogi… Ach~ Zamówi nam pan taksówkę?” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Tuż przed wyjściem z domu wylosował „wielką pomyślność”, wspomina młodszego brata, który „ciągle oszukiwał i robił na złość”, i chusteczkę ze smokiem, którą właściciel wycenia na „siedem milionów… ahn?”. Jako jedyny cieszy się na spotkanie z działem spoza Grzeszników: „Och! Miło mi państwa poznać!” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+}}
+
+{{opracowanie
+Rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”) i wspomina psa z ozdobą przy obroży: „Aż miło znowu ją zobaczyć!”. Jego szczęście do zakupów z gablot jest częścią planu przebrań LCC ([[plan-na-lyzeczce|Plan na łyżeczce]]).
+}}
+
+{{opracowanie
+Rusza z Heathcliffem „przy tej wieży z aut” na złomowisko, a przy planie Saude wskakuje w przebranie tingtangowca bez mrugnięcia okiem ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[heathcliff|Heathcliff]]).
+}}
+
+{{opracowanie
+Cieszy się przebraniem: „Nic nie szkodzi. Zawsze chciałem chociaż raz włożyć coś takiego. Zupełnie jakbyśmy kręcili film.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -85,6 +85,33 @@ W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-q
 W trującym gazie zaczyna swoje rycerskie „Któż bez trudów stoczył bój…”, ale kończy wymiotami i kaszlem ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+W pogoni przed dłonią z nieba Don Quixote woła: „Cóż tu rozważać! Prawdziwy bohater nie ugnie się przed żadną przeciwnością!” — i zaraz potem grupa biegnie dalej bez planu ([[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Jedyna staje w obronie przewodnika: „Toć był to dzień historyczny! Zostać wezwaną przez samego Barwnego Fiksera, Szkarłatne Spojrzenie! Zaiste, cóż za zaszczyt…” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Dostaje kopertę „sprzątaczka” i protestuje, potem słyszy o „bohaterach” Saude i wystrzeliwuje lancą na tingtangowca: „Grabić bezczelnie cudze kosztowności!”. Cytuje Vergiliusa („karać złoczyńców wolno, lecz wciągać osoby postronne to proszenie się o kłopoty”) i twierdzi, że „Przetom miarkowała siłę!” — sprawiedliwość ważniejsza od rozkazu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[vergilius|Vergilius]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+W Zaułkach obiecuje „zająć się tym osobiście”, ale Effie zatyka mu „rycerze z Limbus”, a Ishmael odradza wywieszanie billboardu. Przy planie Saude rozgląda się za przebraniem, a Ishmael pyta, czy w ogóle umie leżeć na ziemi ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[effie|Effie]]; [[ishmael|Ishmael]]).
+}}
+
+{{opracowanie
+Przy wieży z aut woła wszystkich do oglądania („Ooo…? Hej, wszyscy! Pójdźcież tu i spójrzcie!”), czyta listy na autach od rodzin, a na wezwanie Tingtangowca odpowiada „Jesteśmy z Limbu…!” — i zanika w niezręcznej ciszy ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+Na automatach podziwia „błyszczące machiny” i pyta Kierownika, czy widział coś podobnego; gdy napis każe nacisnąć guzik, sama naciska go w jej imieniu — i wygrywa jackpot („Żetony sypią się na nas niczym gwiazdy!”) ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -101,6 +128,10 @@ W trującym gazie zaczyna swoje rycerskie „Któż bez trudów stoczył bój…
 
 ## Pierwowzór
 
+{{kwerenda
+*Don Quixote* to oryginalne, dawne hiszpańskie zapisanie imienia bohatera powieści Miguela de Cervantesa, wydanej w dwóch częściach w latach 1605–1615. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-01"}}
+}}
+
 {{model
-Don Quixote to oryginalne (dawne hiszpańskie) zapisanie imienia [[don-kichot|Don Kichota]], bohatera powieści Miguela de Cervantesa (1605–1615) — szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
+Don Quixote to imię [[don-kichot|Don Kichota]], szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
 }}

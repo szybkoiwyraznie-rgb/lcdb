@@ -30,5 +30,5 @@ W Etapie 1-6 autobus jedzie dalej przez [[zaulki|Zaułki]] [[dystrykt-4|Dystrykt
 ## Przeciwnicy
 
 {{opracowanie
-Etap kończy się przed starciem. Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). Pierwsza to trzej znajomi chuligani, po jednym z każdego rodzaju: [[chuligan-liczacy-liczby|Chuligan Liczący Liczby]], [[ostry-chuligan|Ostry Chuligan]] i [[wyglodnialy-chuligan|Wygłodniały Chuligan]]. Głos ma tylko Wygłodniały zbir, który chce się przejechać autobusem, więc to najpewniej jeden z Wygłodniałych. Druga grupa to dwóch [[chuligan-z-wielkim-lbem|Chuliganów z Wielkim Łbem]], znanych z poprzedniego etapu, i ktoś nowy: [[obdarty-rozbity-zolnierz|Obdarty Rozbity Żołnierz]]. Ma dwa ciosy, Zamach i Rozcięcie, oba tnące.
+Etap kończy się przed starciem. Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). Pierwsza to trzej znajomi zbiry, po jednym z każdego rodzaju: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Głos ma tylko Wygłodniały zbir, który chce się przejechać autobusem, więc to najpewniej ten sam, który mówił przedtem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch [[herszt-zbirow|Hersztów zbirów]] i ktoś nowy spoza bandy: [[obdarty-weteran|Obdarty weteran]]. Ma dwa ciosy, Zamach i Rozpłatanie, oba tnące.
 }}

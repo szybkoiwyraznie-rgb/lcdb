@@ -100,6 +100,37 @@ Po cofnięciu zegara wzdycha: „Ach~ Od razu lżej”. Zauważa, że Dante trzy
 W trującym gazie zauważa: „Słuchajcie, mnie od dłuższej chwili leci krew z uszu~ To w porządku?”. Hopkinsa pyta: „A czemu ten, co nam to opowiada, ma się świetnie?”, a potem: „Co jest, a my nie mamy takich?” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może dołączysz do Limbus Company jako nowa Grzesznica?”, i nazywa ją „maskotką firmy”. Gdy dłoń z nieba ściga Grzeszników, żartuje, że nie ma ochoty „dźwigać trupów rozgniecionych na papkę”, i przeprasza Dantego. W autobusie „wzdycha z goryczą” i nie odzywa się ani słowem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo J Corp. „znasz je aż za dobrze. Będziesz tam jak u siebie”. Na wymienienie celu — „Gniazdo rozpusty… J Corp.” — Rodion milknie: „Świetnie, teraz nawet Rodion zamilkła.”, tracąc humor po raz pierwszy w rozmowie. Potem odzyskuje go naśladując powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Pyta właściciela o cenę zegarowej głowy Dantego („A ile byś za niego dał, dziadku?”), a gdy lombard robi się za głośny, prosi Kierownika o interwencję: „Aj, ale hałas! Dante~ Ucisz ich jakoś~” ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
+}}
+
+{{opracowanie
+Wybiera rękawiczki z bydlęcej skóry, wpada w szał na Black Card („Dante! Co to ma znaczyć? Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!”), przerywa właścicielowi opowieść o Jurodiwych i pierwsza woła o odwrót: „Nie powinniśmy się stąd zmywać? Zaraz mogą się tu zwalić tingtangowcy.” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[black-card|Black Card]]; [[jurodiwi|Jurodiwi]]).
+}}
+
+{{opracowanie
+Odmawia opowieści o bywaniu w takich miejscach — „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie” — i dodaje, że trzymałaby się tego, „gdyby nie tacy natręci” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gregor|Gregor]]).
+}}
+
+{{opracowanie
+Marudzi na zdobytą koszulę tingtangowca — „Śmierdzi potem, krwią… i jeszcze czymś obrzydliwie stęchłym” — i zazdrości Dantemu, że nie ma oczu ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
+}}
+
+{{opracowanie
+Idzie wymienić żetony z Saude i Effie udając krupierów; nazywa Kierownika „jednym z niewielu rozsądnych ludzi, z którymi da się normalnie pogadać” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

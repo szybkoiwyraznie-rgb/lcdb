@@ -10,6 +10,11 @@ frakcje: [lobotomy-corporation]
 pojecia: [fikserzy]
 tagi: [fikserzy, l-corp, autobus, mapa]
 interpretacje:
+  - data: "2026-12-01 22:00"
+    fragment: Podróż
+    zmiana: "W finale Canto I Anomalia połyka Yuri, wraca jako fałszywa i traci głowę — nie od ręki Gregora. Dante nie potrafi jej wskrzesić, a Gregor wiesza w autobusie maskę „po dwóch osobach”."
+    poprzednio: |
+      W Etapie 1-11 Yuri wspomina zasypywanie filii L Corp. Zdążyła wyjść, a koleżanka Alex została w środku. Portret dostał akapit o ocalałej.
   - data: "2026-11-30 23:30"
     fragment: Portret
     zmiana: W Etapie 1-11 Yuri wspomina zasypywanie filii L Corp. Zdążyła wyjść, a koleżanka Alex została w środku. Portret dostał akapit o ocalałej.
@@ -89,6 +94,15 @@ Przy dawnych zwłokach pracowników L Corp. poprawia się w pół słowa: „To 
 
 {{opracowanie
 Wyjaśnia, że przy niektórych Anomaliach protokół „nakazywał regularnie wyznaczać i składać ofiarę”, i domyśla się: „…I w końcu zaczęliście składać ofiary z ludzi. Tak?”. Na identyfikatorze w dłoni postaci z głową posągu widzi imię Alex. Nie wierzy, że „Alex nigdy by nie zabiła drugiego człowieka, żeby samej przeżyć…”. Zostaje przy niej, gdy inni idą dalej, i mówi: „To nie była twoja wina… Wiesz o tym, prawda?”. Postać prosi: „Zostaw mnie, Yuri…” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+
+{{opracowanie
+W finale Canto I Yuri wraca z Anomalii: „Anomalia połknęła Yuri jednym kęsem”, a Dante przyznaje: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Wraca „wyprostowana”, choć zawsze chodziła przygarbiona. Dante każe Gregorowi ją ściąć: „To nie Yuri, Gregor.”, ale ręka Gregora zamiera na „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.” ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
+}}
+
+{{opracowanie
+„Głowa Yuri spadła na ziemię. To nie Gregor ją ściął.”. Z jej ust „z trudem coś wypluwa” — „jasno lśniąca złota gałązka”. Hermann trąca jej głowę stopą. W autobusie Gregor wiesza maskę „po dwóch osobach” i mówi o siostrze „w wieku Yuri”. Opowieść nie pokazuje, czy ktokolwiek wskrzesił prawdziwą Yuri ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Relacje

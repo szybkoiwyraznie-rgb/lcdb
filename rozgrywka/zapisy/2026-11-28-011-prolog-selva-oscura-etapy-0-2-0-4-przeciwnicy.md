@@ -2,252 +2,112 @@
 
 ### Etap 0-2 · Prezentacja
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×2 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir ×2 (poz. 1)
 
-#### Chuligan Liczący Liczby
+#### Zbir-rachmistrz
 
-*Wystąpienia: ×1 (poz. 1).*
+*Wystąpienia w tej części: ×3 w 3 spotkaniach (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 5–5                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Nieudolna Rąbanka
+##### Umiejętność: Nieporadne cięcie
 
 | Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
 | ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
 |    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
 
-#### Ostry Chuligan
+#### Bystry zbir
 
-*Wystąpienia: ×2 (poz. 1).*
+*Wystąpienia w tej części: ×6 w 3 spotkaniach (poz. 1).*
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 4–4                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Skolcone Pchnięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
-
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 1–1                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 4–4                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Słabiutkie Uderzenie
+##### Umiejętność: Niezgrabne dźgnięcie
 
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Przebicie |          3 |         +2 |      1 |    1 |
+
+#### Wygłodniały zbir
+
+*Wystąpienia w tej części: ×5 w 3 spotkaniach (poz. 1).*
+
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 1–1                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
+
+**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
+**Efekt Paniki:** Nie wykonuje działań w tej turze.
+
+##### Umiejętność: Słaby cios
+
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          2 |         +2 |      2 |    1 |
 
 ### Etap 0-3 · W drogę
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1); Wygłodniały Chuligan ×1 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir (wariant 2) ×1 (poz. 1); Wygłodniały zbir ×1 (poz. 1)
 
-#### Chuligan Liczący Liczby
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir.*
 
-*Wystąpienia: ×1 (poz. 1).*
+#### Wygłodniały zbir (wariant 2)
 
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+*Wystąpienia w tej części: ×1 w 1 spotkaniu (poz. 1).*
 
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Nieudolna Rąbanka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
-
-#### Ostry Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 4–4                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
+| Parametr          | Wartość                                        |
+| ----------------- | ---------------------------------------------- |
+| Poziom            | 1                                              |
+| HP                | 48 (+2 za poziom)                              |
+| Szybkość          | 2–2                                            |
+| Sloty akcji       | start: 1/2 · maks. 2                           |
+| Progi przełamania | 35%                                            |
+| Poczytalność      | Niskie Morale przy SP -10 · Panika przy SP -45 |
+| Typ paniki        | Przytłoczenie                                  |
+| Odporności        | Cięcie ×2                                      |
 
 **Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
 **Efekt Paniki:** Nie wykonuje działań w tej turze.
 
-##### Umiejętność: Skolcone Pchnięcie
+##### Umiejętność: Okładanie
 
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
-
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×1 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 2–2                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Obuch
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          7 |         +2 |      1 |    1 |
-
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×1 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 1–1                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Słabiutkie Uderzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +2 |      2 |    1 |
+| Poz. | Grzech | Typ       | Moc bazowa | Moc monety | Monety | Cele |
+| ---: | ------ | --------- | ---------: | ---------: | -----: | ---: |
+|    1 | Pycha  | Uderzenie |          7 |         +2 |      1 |    1 |
 
 ### Etap 0-4 · Możliwości
 
-- **Fala 1:** Chuligan Liczący Liczby ×1 (poz. 1); Ostry Chuligan ×2 (poz. 1); Wygłodniały Chuligan ×2 (poz. 1)
+- **Fala 1:** Zbir-rachmistrz ×1 (poz. 1); Bystry zbir ×2 (poz. 1); Wygłodniały zbir ×2 (poz. 1)
 
-#### Chuligan Liczący Liczby
-
-*Wystąpienia: ×1 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 5–5                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Nieudolna Rąbanka
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Cięcie |          4 |         +1 |      1 |    1 |
-
-#### Ostry Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 4–4                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Skolcone Pchnięcie
-
-| Poz. | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ------ | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Kłucie |          3 |         +2 |      1 |    1 |
-
-#### Wygłodniały Chuligan
-
-*Wystąpienia: ×2 (poz. 1).*
-
-| Parametr           | Wartość                                        |
-| ------------------ | ---------------------------------------------- |
-| Poziom             | 1                                              |
-| HP                 | 48 (+2 za poziom)                              |
-| Szybkość           | 1–1                                            |
-| Sloty akcji        | start: 1/2 · maks. 2                           |
-| Progi oszołomienia | 35%                                            |
-| Poczytalność       | Niskie Morale przy SP -10 · Panika przy SP -45 |
-| Typ paniki         | Przytłoczenie                                  |
-| Odporności         | Cięcie ×2                                      |
-
-**Efekt Niskiego Morale:** Początek Tury: zyskaj 2 Spadek Mocy Ataku
-**Efekt Paniki:** Nie wykonuje działań w tej turze.
-
-##### Umiejętność: Słabiutkie Uderzenie
-
-| Poz. | Grzech | Typ   | Moc bazowa | Moc monety | Monety | Cele |
-| ---: | ------ | ----- | ---------: | ---------: | -----: | ---: |
-|    1 | Pycha  | Obuch |          2 |         +2 |      2 |    1 |
+*Opis przy wcześniejszym spotkaniu: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir.*

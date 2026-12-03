@@ -11,7 +11,7 @@ postacie: [rodion, gregor, dante, ishmael, heathcliff, sinclair, faust, hong-lu,
 dzielnice: [zaulki, dystrykt-4]
 miejsca: [mephistopheles, filie-l-corp]
 frakcje: [g-corp, lobotomy-corporation]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, wojna-gniazd]
 pojecia: [zlote-galezie, zegarowa-glowa]
 konteksty: [przemiana]
 sekcje_analizy:

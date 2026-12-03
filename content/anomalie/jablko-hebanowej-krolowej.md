@@ -24,11 +24,17 @@ Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że
 ## Ciosy
 
 {{opracowanie
-Jej ciosy noszą nazwy Nieufność, Blady Pęd, Korzeniowy Kolec, Wspólny Ból i Owoc Marności.
+- **Nieufność** — przebicie, dwie monety.
+- **Wyblakła łodyga** — przebicie, jedna moneta.
+- **Korzeniowy kolec** — przebicie, jedna moneta.
+- **Ból wszystkich** — przebicie, jedna moneta.
+- **Owoc marności** — obrona (blok), jedna moneta.
+
+Nazwy mówią o drzewie, które obumiera: łodyga blednie, kolec rośnie z korzeni, owoc marnieje.
 }}
 
 {{opracowanie
-Zestawienie opisuje też dwie chwile, w których któryś z Grzeszników może zmierzyć się z nią wprost. Raz trzeba przekopać ziemię i wyrwać ciernie, bo „nie ma rany, która mogłaby zostać niewykopana”. Kto to zrobi, ten pojmie, „Że choć rana się zagoi, nieufność może zapaść głęboko w jego serce”. Za drugim razem trzeba strącić jabłko. Gdy jabłko „brązowieje, pęka, marszczy się i przyciąga liche istoty”, wtedy „spotyka swoją złotą rozkosz”. Po strąceniu okazuje się, że „została tylko próżność”.
+Są też dwie chwile, w których któryś z Grzeszników może zmierzyć się z nią wprost. Raz trzeba przekopać ziemię i wyrwać ciernie, bo „nie ma rany, która mogłaby zostać niewykopana”. Kto to zrobi, ten pojmie, „Że choć rana się zagoi, nieufność może zapaść głęboko w jego serce”. Za drugim razem trzeba strącić jabłko. Gdy jabłko „brązowieje, pęka, marszczy się i przyciąga liche istoty”, wtedy „spotyka swoją złotą rozkosz”. Po strąceniu okazuje się, że „została tylko próżność”.
 }}
 
 ## Starcia

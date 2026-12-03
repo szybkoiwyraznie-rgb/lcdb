@@ -6,8 +6,8 @@ rozdzial: canto-i-nieprzynalezny
 kolejnosc: 11
 rodzaj: glowny
 status: rozegrane
-sceny: [smrod-z-podziemi, porzucone-robactwo, pioro-upadlego-skrzydla, podwladni-szkarlatnego-spojrzenia, gwiazda-prawdy, ja-zawsze-mialam-szczescie, anomalie-nie-umieraja, jeszcze-jedno-pietro-nizej, nic-sie-nie-skonczylo, trzeba-dalej-zyc, twoja-kolej-losowac, moje-wspomnienia, kroje-jablka, u-nas-niby-bylo-inaczej]
-postacie: [dante, faust, yi-sang, sinclair, outis, rodion, gregor, yuri, ishmael, ryoshu, heathcliff, meursault, hopkins, aya, hong-lu, don-quixote, alex, tomah]
+sceny: [smrod-z-podziemi, porzucone-robactwo, pioro-upadlego-skrzydla, podwladni-szkarlatnego-spojrzenia, gwiazda-prawdy, ja-zawsze-mialam-szczescie, anomalie-nie-umieraja, jeszcze-jedno-pietro-nizej, nic-sie-nie-skonczylo, trzeba-dalej-zyc, twoja-kolej-losowac, moje-wspomnienia, kroje-jablka, u-nas-niby-bylo-inaczej, wojna-sie-skonczyla, ratujcie-mnie, jednym-kosem, prezent-dla-syna, pamiatka-po-dwoch-osobach]
+postacie: [dante, faust, yi-sang, sinclair, outis, rodion, gregor, yuri, ishmael, ryoshu, heathcliff, meursault, hopkins, aya, hong-lu, don-quixote, alex, tomah, hermann, gubo, jia-huan]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp, mephistopheles]
 frakcje: [lobotomy-corporation, g-corp, rozbici-zolnierze, limbus-company]
@@ -78,21 +78,61 @@ W tej części drogi [[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb
 ## Przeciwnicy
 
 {{opracowanie
-Pełne zestawienie przeciwników etapu prowadzi przez loch po kolei: trzy piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
+Filii D-02 prowadzi przez loch po kolei: trzy piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
 }}
 
 {{opracowanie
-Na pierwszym piętrze zaczyna się od trzech walk z [[rozbici-zolnierze|Rozbitymi Żołnierzami]] w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli. Walczą [[zmroczony-rozbity-zolnierz|Zmroczony]], [[zaciety-rozbity-zolnierz|Zacięty]], [[umocniony-rozbity-zolnierz|Umocniony]], [[brudnojezyczny-rozbity-zolnierz|Brudnojęzyczny]] i [[naostrzony-rozbity-zolnierz|Naostrzony Rozbity Żołnierz]], ci sami co przed wejściem do filii. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-obzarstwa|Peccatulum Obżarstwa]], a dalej także z [[peccatulum-lenistwa|Peccatulum Lenistwa]] i [[peccatulum-gniewu|Peccatulum Gniewu]] ([[anomalie|Anomalie]]). Peccatulum Obżarstwa gryzą: zwykłym ugryzieniem, które nazywa się po angielsku Bite, Gonicie i Gryzienie albo Chciwe Żarcie. Peccatulum Lenistwa toczy się i ściska, a Peccatulum Gniewu wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę. Zestawienie nazywa ją [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — tych samych weteranów, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
 }}
 
 {{opracowanie
-Na drugim piętrze, w Poczekalni dla personelu, czeka [[byly-szef-wydzialu-g-corp|Były Szef Wydziału G Corp.]] z trzema Rozbitymi Żołnierzami. To dyrektor, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). W Korytarzach izolatek 4 i 5 Grzesznicy walczą z [[lalka-z-gliny-zaglady|Lalkami z Gliny Zagłady]], raz razem z Peccatulum Gniewu ([[anomalie|Anomalie]]).
+Na drugim piętrze, w Poczekalni dla personelu, czeka [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] z trzema weteranami: Zahartowanym, Posępnym i Zgorzkniałym. To dyrektor, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). W Korytarzach izolatek 4 i 5 Grzesznicy walczą z [[gliniana-lalka-zaglady|Glinianymi Lalkami Zagłady]]. Dalej, w Aneksie kuchennym, gliniane laleczki domagają się ofiary z umierającego człowieka. Piętro kończy się w Bloku Anomalii krytycznych walką z [[kalendarz-zaglady|Kalendarzem Zagłady]], przy którym walczą Gliniane Lalki Zagłady i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W trakcie walki trzeba go trzy razy uspokoić podarunkiem.
 }}
 
 {{opracowanie
-Dalej na drugim piętrze, w Aneksie kuchennym, gliniane laleczki domagają się ofiary z umierającego człowieka. Piętro kończy się w Bloku Anomalii krytycznych walką z [[kalendarz-zaglady|Kalendarzem Zagłady]], przy którym walczą Lalki z Gliny Zagłady i [[plonaca-lalka-z-gliny-zaglady|Płonące Lalki z Gliny Zagłady]]. W trakcie walki trzeba go trzy razy uspokoić podarunkiem.
+Na trzecim piętrze, na Linii obrony 23-7, walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] razem z [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem z dawnego G Corp.]]. Wśród nich dochodzą jeszcze Zgorzkniały i Zahartowany weterani z niższych pięter. W sektorach anomalii znów grasują wszystkie trzy Peccatula, a na samym końcu Linii obrony stoi [[zloty-jablko|Złote Jabłko]] — ostatni boss lochu. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”
+}}
+
+## Pieśń Credit
+
+{{dostawa
+:::zapis
+Stare dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko pył popiołu  
+Biegłem bez wytchnienia  
+Te minione czasy, które cisnęły mi gardło  
+Czy i tęsknić będę za nimi?  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+Z tym, co mi teraz czasu zostało  
+Muszę ruszać krokiem naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Muszę wyglądać niczym świeca  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze
+:::
 }}
 
 {{opracowanie
-Na trzecim piętrze, na Linii obrony 23-7, walczą [[rozpaczajacy-zolnierz-ze-wspomnien|Rozpaczający Żołnierze Ze Wspomnień]] razem z Zaciętymi Rozbitymi Żołnierzami. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”
+Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadna postać w scenie i tekst nie wskazuje śpiewającego. Zaczyna się od słów „Stare dni ganiających za cieniami / Pozostają tylko próżne wspomnienia”, a kończy na „Wszystko dobrze”. Piosenka odchodzi razem z autobusem: Charon odpowiada „Brum-brum.” i „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Rzucono mnie w burzliwe dni” odpowiada wyprawie, na którą Vergilius wysyła Grzeszników razem z Fikserami ([[kim-jest-vergilius|Kim jest Vergilius?]]). „Muszę ruszać krokiem naprzód” brzmi jak odpowiedź Gregora na pytanie, jak uciekać przed dłonią z nieba: „może odpowiedzią jest przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). „Te minione czasy, które cisnęły mi gardło” wraca do jego wspomnień z pola bitwy i plakatu, na którym „Wojna się skończyła” ([[wojna-sie-skonczyla|Wojna się skończyła]]). „Z tym, co mi teraz czasu zostało” pada w świecie, w którym Dante cofa czas, żeby wskrzesić Grzeszników ([[cofanie-zegara|Cofanie zegara]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy piosenka mówi głosem Grzeszników?"
+Śpiewający mówi o starych dniach, o tym, że „cisnęły mi gardło”, i o konieczności patrzenia naprzód: „Muszę ruszać krokiem naprzód / Płonąc, aż we mnie nic nie zostanie”. Pasuje to do kogoś, kto przeszedł przez wojnę i koszmar, jak Grzesznicy w Canto I. Tekst jest jednak w liczbie pojedynczej, a żadna postać nie śpiewa go w scenie. Opowieść nie wskazuje śpiewającego.
 }}

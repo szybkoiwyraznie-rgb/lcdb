@@ -85,6 +85,37 @@ Gdy macka zabija Ayę, pierwsza woła: „Wszyscy, gotowość bojowa”, i prosi
 Na końcu korytarza pierwsza dostrzega postać z głową posągu: „Proszę patrzeć przed siebie, Kierowniku. Tam jest jeszcze jeden taki jak wcześniej”. Gdy wszystko jest jasne, rozstrzyga krótko: „Idziemy. Długo już nie pociągnie” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+
+{{opracowanie
+W finale Canto I Outis komentuje grupę Hermann: „Istny zjazd po latach.”. Na Mefistofelesem broni Dantego przed Vergiliusem: „Na polu bitwy porażki to rzecz normalna. Jeśli celu nie osiągnięto, opracowuje się nowy plan i rusza ponownie.” i „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”. Vergilius przyznaje: „W końcu nie tak całkiem się mylisz.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Rozpoznaje cel z okna: „Chyba nie chodzi o te błyszczące budynki w samym środku tamtej ulicy?” — i Vergilius potwierdza: „Owszem. O jeden z nich.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Przytakuje rozdzieleniu Grzeszników na trzy grupy: „Im większa grupa, tym bardziej rzuca się w oczy”, a operacji, której celem od początku była porażka, odmawia samej nazwy: „Trudno to w ogóle nazwać operacją” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+}}
+
+{{opracowanie
+W lombardzie przyjmuje plan LCC za dobry („Widać, że ktoś tu już pisał porządne plany operacyjne”), a przy awanturze pyta Kierownika o zgodę na interwencję: „Jeśli ten widok razi pana, Kierowniku, czy mam interweniować?”. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-outis|Grzesznik LCB]] ([[plan-na-lyzeczce|Plan na łyżeczce]]).
+}}
+
+{{opracowanie
+Na Ulicy Lombardów prowadzi monolog, który daje etapowi tytuł: „traktowaliście nas jak bezużyteczne wszy”, „choć zgadzam się, że cała reszta to odpady zamarynowane w ściekach”, „wystarczylibyśmy we dwoje”, a na koniec: „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady”. Pyta Kierownika o gotowość: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{opracowanie
+W Zaułkach Dystryktu 10 podsumowuje tingtangowca „Odpadkiem, któremu daleko do podstępów… blisko do niedorzeczności”, kończąc wymianę „głowę o ścianę”, a Saude ustawia ją w grupie do przebrania za tingtangowca ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
+{{opracowanie
+Nie zabiera głosu poza jedną kropką — w rozmowie o ostatnim przystanku hazardzistów milczy ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

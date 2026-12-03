@@ -31,7 +31,13 @@ export function renderHome() {
   const ostatnia = ostatniaScena();
   const sceny = wszystkieSceny().slice(-5).reverse();
   const rozdzialy = listaRozdzialow();
-  const hipotezy = wszystkieHipotezy().slice(0, 5);
+  // Otwarte interpretacje LIFO — od najnowszych: najpierw data ostatniej zmiany karty
+  // w Gicie, przy remisie późniejsza scena w fabule; stabilny porządek zostawia resztę
+  // według pewności (malejąco), więc „dawno rozstrzygnięte” nie siedzą na górze.
+  const kolejnoscSceny = (h) => (h.typ === 'scena' ? dane.strony[h.slug]?.kolejnosc ?? 0 : 0);
+  const hipotezy = wszystkieHipotezy()
+    .sort((a, b) => String(b.czas ?? '').localeCompare(String(a.czas ?? '')) || kolejnoscSceny(b) - kolejnoscSceny(a))
+    .slice(0, 5);
 
   const granicaHtml = ostatnia
     ? `<div class="hero-granica"><span>Dotąd opowiedziane: <a href="${hrefDlaSlug(ostatnia.slug, 'scena')}"><strong>${escapeHtml(ostatnia.tytul)}</strong></a></span><a href="#/chronologia">cała chronologia →</a></div>`

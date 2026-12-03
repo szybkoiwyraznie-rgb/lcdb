@@ -11,7 +11,7 @@ postacie: [rodion, dante, gregor, ishmael, yuri, outis, heathcliff, faust, tomah
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [g-corp]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, wojna-gniazd]
 pojecia: [zlote-galezie, glebia-jazni, anomalie]
 tagi: [loch, wojna, g-corp, pamiec, galaz]
 sekcje_analizy:
@@ -159,4 +159,12 @@ Gregor odsuwa Tomaha i pyta Faust: „Co tu się dzieje, Faust? Przecież to…�
 
 {{opracowanie
 Vergilius nie chciał „rozpowiadać cudzych wspomnień” Gregora i wysłał go na czoło, bo „Dobrze wiesz dlaczego” ([[cudze-wspomnienia|Cudze wspomnienia]]). Teraz te wspomnienia otwierają się same, przed wszystkimi. Vergilius mówił też, że każdy, kto szuka Złotej Gałęzi, „ma pewnie inne życzenie”, i patrzył przy tym na Gregora ([[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy droga do Złotej Gałęzi wiedzie przez serce Gregora, bo to jego życzenie czeka w filii?"
+Vergilius wysyła Gregora na czoło dopiero wtedy, gdy ten zna odpowiedź: „Dobrze wiesz dlaczego” ([[cudze-wspomnienia|Cudze wspomnienia]]), a wcześniej, mówiąc o tym, że każdy ma „inne życzenie”, patrzy właśnie na niego. Faust stwierdza „Zdaje się, że trafiliśmy na właściwą drogę” dopiero w chwili, gdy otwiera się złoty blask wspomnienia Gregora, a „esencja technologii, której szukamy” leży w najgłębszej części tej samej drogi. Możliwe więc, że wyprawa idzie przez serce Gregora nie przypadkiem: to on szuka Gałęzi jak nikt inny. Vergilius może jednak znać tylko przeszłość Gregora, a nie jego życzenie.
+}}
+
+{{model pewnosc=45 pytanie="Czy wspomnienie Tomaha jest już zniekształcone przez serce Gregora?"
+Gregor zaczyna pytać: „T-Tomah! Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?” — i urywa zdanie w połowie słowa, jakby sam nie wiedział, jakie stanowisko zajmuje jego towarzysz. Tomah odpowiada z dumą: „Pracownik szeregowy drugiej klasy!”. Grzesznicy weszli jednak nie w suche archiwum, tylko w „Ścieżkę, która biegnie przez serce pana Gregora”. Możliwe, że serce przestawia role dawnych ludzi Gregora tak, jak pasuje jego opowieści. Przeciw: Gregor mógł po prostu pomylić stanowiska po latach.
 }}

@@ -125,6 +125,41 @@ W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] nie rozumie, co widzi: „S
 W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
 }}
 
+
+{{opracowanie
+Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Jako pierwsza nie wytrzymuje ciszy i pyta: „Chyba należy nam się przynajmniej informacja, dokąd teraz jedziemy?”. Gdy Vergilius wytyka klęskę, kontrastuje poprzednią filię: „Filia Lobotomy, do której ostatnio się zakradliśmy, od dawna stała opuszczona.”, i milknie na cięcie o „żałosnej klapie” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+W lombardzie czyta właścicielom z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście”. Strofuje Hong Lu za próżnowanie, pyta, czemu nikt nie protestuje, kiedy Grzeszników obrażają, i domaga się, by partnerki najpierw się przedstawiły ([[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
+{{opracowanie
+Najpierw protestuje („Za kogo oni nas mają, za głupków?”), potem sama chwali dokumenty LCC („…Te dokumenty od nich. Są doskonałe.”), gardzi tekstami zbirów i kończy awanturę oceną właściciela: „kręgosłupa ma mniej niż trzcina na wietrze”. Przy planie sprawdza trasy i porządek rozpisu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
+}}
+
+{{opracowanie
+Na Ulicy Lombardów rozbija „rodzinę” Tingtangowców („Bo muszą jakoś wycisnąć więź, której nie ma?”), słucha monologu Outis i podsumowuje go w jednym zdaniu: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+W Zaułkach powala trzeciego tingtangowca „po tych swoich wykrętach”, brzydzi się „rodziną” gangu i konstatuje: „koniec końców i tak masz nas za śmieci”. Przy planie Saude pyta, czy przebieranie się za tingtangowców to na pewno najlepszy pomysł ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
+{{opracowanie
+Przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
+{{opracowanie
+Krytykuje gości kasyna („martwe spojrzenie”, smród „gorszy niż tingtangowcy”), a po jackpotzie nie szczędzi Kierownikowi szeptanego ostrzału: „Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”. Jej przeszywające spojrzenie chce Dantemu dać mysią dziurę ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+}}
+
 ## Relacje
 
 {{opracowanie

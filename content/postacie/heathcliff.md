@@ -101,6 +101,33 @@ Przy postaci z głową posągu jako jedyny czyta ślady na zwłokach: „Wszystk
 W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
 }}
 
+
+{{opracowanie
+Gdy Ishmael przewiązuje Yuri węzeł, Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W pogoni za ucieczką nazywa Faust „Jaśnie pani” i pyta, dlaczego „wszystko wie”, a tylko tyle ustaliła. Przy izolatce wątpi: „Wątpię…” — i zaraz wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Liczy na „porządnie się obłowić” i prosi, by go obudzić na dojeździe. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, a na odpowiedź o guziku kwituje: „…Kompletny świr, słowo daję…”. Ostatecznie „tylko odwrócił się i ciężko westchnął” — „Jakby zrozumiał, że zabijaniem nic tu nie wskóra” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Kłóci się z właścicielem o wycenę chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i o „złom na palcu”, obrzuca Saude i Effie obelgami, wytyka Yi Sanga jako „mózgowca” i wybucha na nieobecnego przewodnika: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
+}}
+
+{{opracowanie
+Nie znosi wykładu Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), wkurza go ton Effie („Ale mnie wkurza ten ton…”), a staremu właścicielowi nie dowierza: „Ten stary, no naprawdę…” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[faust|Faust]]).
+}}
+
+{{opracowanie
+Szuka „łeba” szefa gangu, dowiaduje się od tingtangowca, że ten jest „przy wieży z aut” na pobliskim złomowisku, i rusza tam z Hong Lu — plan Saude każe mu tylko nie dać się ponieść w gniewie ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[hong-lu|Hong Lu]]).
+}}
+
+{{opracowanie
+Staje w obronie Grzeszników przed ochroniarzem: „Co się tak napinacie? Wygrać w kasynie to zbrodnia?” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

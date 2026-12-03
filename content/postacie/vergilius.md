@@ -103,6 +103,21 @@ Przed [[filie-l-corp|dawną filią L Corp.]] ucina rozmowy („Koniec pogawędek
 Tuż przed zejściem do filii „dyskretnie” bierze Dantego na stronę, gdy wszyscy witają się z Fikserami. Uprzedza: „to Fikserzy 8. stopnia”, a zaraz dodaje, że to „popychadła z samego dołu”, i radzi: „Proszę ich wykorzystywać, ale nie polegać na nich”. Chwilę wcześniej przedstawiał ich jako doświadczonych przewodników. Dantemu mówi: „Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Życzy mu „szczęścia w boju”, uśmiecha się „krzywo”, klepie go po ramieniu i „powoli” wraca do autobusu ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
+
+{{opracowanie
+W Mefistofelesem wytyka Grzesznikom: „Daliście sobie odebrać Złotą Gałąź sprzed nosa i jeszcze wracacie z podniesionym czołem. Przeceniłem was?”. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie, a Vergilius kontruje: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Na winę Gregora odpowiada: „Wspaniale. Ledwie się poznaliście, a już czuć od was braterstwo broni.”, i dodaje, że krycie wpadek nie przesłoni „braku kompetencji” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Gdy Faust przekazuje wiadomość, że „Sekcja Operacji Specjalnych 4 zespołu After weszła pod ziemię”, Vergilius każe odzyskać „to, co zostało z E.G.O i Anomalii”, ale przyznaje: „Choć to, co najważniejsze, esencję, straciliśmy.”. Outis broni Dantego jako dowódcy, a Vergilius kończy: „Wystarczy. W końcu nie tak całkiem się mylisz.”.
+}}
+
+### Canto II
+
+{{opracowanie
+Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy Ishmael pyta o cel, odpowiada: „Ach, moje przeoczenie. Właśnie się zastanawiałem, czy w ogóle warto wam tłumaczyć zadanie.”. Nazywa Grzeszników „zgrają łamag”, obiecuje, że „Zwłaszcza po naszej Rodion wiele sobie obiecuję”, i oznajmia nowy cel: „Złotą Gałąź trzeba będzie tym razem odbić… …z podziemi kasyna.” w J Corp. Przypomina klęskę („pierwsze zadanie należało do łatwiejszych. Choć oblaliście je z fasonem”), grozi „trzecią zasadą” i przyznaje: „Jestem bardziej wrażliwy, niż na to wyglądam.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
 ## Relacje
 
 {{opracowanie

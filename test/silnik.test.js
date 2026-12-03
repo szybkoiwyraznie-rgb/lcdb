@@ -106,6 +106,16 @@ test('renderer pilnuje czterech warstw pochodzenia, kwerendy ze źródłem i pew
   assert.deepEqual(hipoteza.problemy, []);
   assert.match(hipoteza.html, /rodzaj-interpretacja/);
   assert.match(hipoteza.html, /pewność 75%/);
+  assert.match(hipoteza.html, /<div class="naglowek-fragmentu hipoteza-naglowek"><h4>Czy zegar cofa czas\?<\/h4>/,
+    'boks hipotezy podaje swoje pytanie (ADR 0030)');
+
+  const interpretacjaBezNazwy = renderMarkdown('{{model pewnosc=75\nWniosek.\n}}', { wymagajPoziomu: true });
+  assert.ok(interpretacjaBezNazwy.problemy.some((p) => p.includes('pytanie')),
+    'interpretacja bez pytanie= jest błędem (ADR 0030)');
+
+  const pytanieNaDostawie = renderMarkdown('{{dostawa pytanie="X?"\nTekst.\n}}', { wymagajPoziomu: true });
+  assert.ok(pytanieNaDostawie.problemy.some((p) => p.includes('pytanie')),
+    'pytanie= poza interpretacją jest błędem (ADR 0030)');
 
   const blednaPewnosc = renderMarkdown('{{opracowanie pewnosc=50\nTekst.\n}}', { wymagajPoziomu: true });
   assert.ok(blednaPewnosc.problemy.some((p) => /przysługuje tylko/.test(p)));
@@ -325,6 +335,16 @@ test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigd
   // Liczby nie są nazwami — nigdy nie trafiają do listy.
   assert.ok(!nazwyPrzeciwnikow(tekst).some((n) => /\d/.test(n)));
 
+  // „(wariant 2)” w nagłówku to etykieta odmiany, nie część nazwy (LC_1_11e, ADR 0020 p. 10).
+  const tekstWarianty = [
+    '### Etap 1-2 · Dance Time', '', '#### Zbir-rachmistrz (wariant 2)', '', '##### Umiejętność: Nieporadne cięcie (×3)', '',
+    '#### Peccatulum Gulae (wariant 3)', '',
+  ].join('\n');
+  const warianty = rozbierzPrzeciwnikow(tekstWarianty);
+  assert.deepEqual(warianty[0].przeciwnicy.map((p) => p.nazwa), ['Zbir-rachmistrz', 'Peccatulum Gulae']);
+  assert.deepEqual(warianty[0].przeciwnicy[0].umiejetnosci, ['Nieporadne cięcie']);
+  assert.deepEqual(nazwyPrzeciwnikow(tekstWarianty), ['Zbir-rachmistrz', 'Nieporadne cięcie', 'Peccatulum Gulae']);
+
   // Nazwa musi paść dosłownie (w mianowniku) w treści którejś karty.
   assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A” tnie „Rąbanką”.']), ['Rąbanka', 'Obuch', 'Chuligan B']);
   assert.deepEqual(brakujaceNazwyPrzeciwnikow(tekst, ['„Chuligan A”, „Rąbanka”', '„Chuligan  B” i „Obuch”']), []);
@@ -386,18 +406,81 @@ test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa 
 
 test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)', () => {
   const z = (n) => fs.readFileSync(new URL(`../rozgrywka/zapisy/${n}`, import.meta.url), 'utf8');
+  // Archiwum przeciwników 1-9 (LC_1_9) zastąpione zostało zestawieniem LC_1_11e (ADR 0025);
+  // sekcję przeciwników tego etapu dokładamy tu jako treść zastępczą.
+  const przeciwnicy19 = [
+    '--- DEPLOYMENT ---', '', '### Etap 1-9 · Przewodnicy', '',
+    '- **Fala 1:** Zdziwiony weteran ×2 (poz. 4)', '',
+    '#### Zdziwiony weteran', '', '##### Umiejętność: Pchnięcie (×3)',
+  ].join('\n');
   const archiwa = [
     '2026-11-29-034-canto-i-nieprzynalezny-etap-1-9.md',
-    '2026-11-29-035-canto-i-nieprzynalezny-etap-1-9-przeciwnicy.md',
     '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md',
   ];
-  const sekcje = rozdzielDostawe(archiwa.map(z).join('\n\n---\n\n'));
+  const sekcje = rozdzielDostawe([z(archiwa[0]), przeciwnicy19, z(archiwa[1])].join('\n\n---\n\n'));
   assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'wskazowki']);
   assert.deepEqual(sekcje[2].etapy, ['1-9']);
   assert.equal(sekcje[2].etapyOdziedziczone, true);
   assert.equal(sekcje[0].etapyOdziedziczone, undefined);
   const nazwa = proponowanaNazwaArchiwum(sekcje[2], { data: '2026-11-29', numer: 36, rozdzial: 'canto-i-nieprzynalezny' });
-  assert.equal(nazwa, archiwa[2]);
+  assert.equal(nazwa, '2026-11-29-036-canto-i-nieprzynalezny-etap-1-9-wskazowki.md');
+});
+
+test('dostawa z „## Część:” przed powtórzonym etapem: nagłówek zostaje przy bloku przeciwników (LC_2_2)', () => {
+  const dostawa = [
+    '### Etap 2-2 · Lombard', '', '**Faust:** Idziemy do lombardu.', '', '---', '',
+    '## Część: Canto II (`1-2`)', '', '### Etap 2-2 · Lombard', '',
+    '- **Fala 1:** Zbir-rachmistrz ×1 (poz. 6)', '', '#### Zbir-rachmistrz', '',
+    '##### Umiejętność: Nieporadne cięcie', '',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy']);
+  assert.ok(sekcje[1].tekst.startsWith('## Część: Canto II (`1-2`)'));
+  assert.deepEqual(sekcje[1].etapy, ['2-2']);
+  assert.equal(sekcje[0].tekst.includes('## Część'), false);
+});
+
+test('dostawa LC_2_6: zestawienie bez umiejętności i encyklopedia bez znacznika rozdzielają się miękką granicą', () => {
+  const dostawa = [
+    '### Etap 2-6 · Wieża z aut', '', '*— Po walce —*', '', '**Don Quixote:** Jesteśmy z Limbu…!', '',
+    '---', '',
+    '### Etap 2-6 · Wieża z aut', '',
+    '- **Fala 1:** Tingtangowiec, który chciał być groźny ×2 (poz. 9)', '',
+    '*Opis przy wcześniejszym spotkaniu: Tingtangowiec, który chciał być groźny.*', '',
+    '---', '',
+    '### Skrzydła', '',
+    '> Skrzydła to 26 megakorporacji.', '> Każde dba o swoje Gniazdo.',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'encyklopedia']);
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-12-03', numer: 68 + i, rozdzial: 'canto-ii-niekochajaca' }));
+  assert.equal(nazwy[1], '2026-12-03-069-canto-ii-niekochajaca-etap-2-6-przeciwnicy.md');
+  assert.equal(nazwy[2], '2026-12-03-070-skrzydla-encyklopedia.md');
+  assert.equal(rodzajPoNazwie(nazwy[1]), 'przeciwnicy');
+  assert.equal(rodzajPoNazwie(nazwy[2]), 'encyklopedia');
+  // Kwestie i `*— Po walce —*` wygrywają z regułą encyklopedii.
+  assert.equal(rozpoznajRodzajSekcji('### Coś tam\n\n**Faust:** Raz.\n\n> Cytat.'), 'fabula');
+  // Sam blok `### Etap` z samymi cytatami to nie encyklopedia — etap ma narrację etapu.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 2-6 · Wieża z aut\n\n> Cytat.'), 'nieznany');
+});
+
+test('dostawa: sekcja „--- ENCYKLOPEDIA ---” to nowy rodzaj archiwum (ADR 0032)', () => {
+  const dostawa = [
+    '### Etap 2-5 · Jesteśmy z Limbu…', '', '*— Przed walką —*', '', '**Effie:** Czekajcie!', '',
+    '--- ENCYKLOPEDIA ---', '', '### Miasto i Gniazda', '',
+    '> Żyjemy w ogromnym Mieście podzielonym na 26 Dystryktów.',
+    '> W każdym z nich jest kluczowy obszar zwany Gniazdem.',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'encyklopedia']);
+  assert.equal(sekcje[1].naglowek, '--- ENCYKLOPEDIA ---');
+  const nazwa = proponowanaNazwaArchiwum(sekcje[1], { data: '2026-12-02', numer: 67, rozdzial: 'canto-ii-niekochajaca' });
+  assert.equal(nazwa, '2026-12-02-067-miasto-i-gniazda-encyklopedia.md');
+  assert.equal(rodzajPoNazwie(`rozgrywka/zapisy/${nazwa}`), 'encyklopedia');
+  // Znacznik rodzaju to etykieta, nie treść do zacytowania na kartach.
+  assert.deepEqual(niepokryteWierszeZapisu(sekcje[1].tekst, [
+    '> Żyjemy w ogromnym Mieście podzielonym na 26 Dystryktów.\n> W każdym z nich jest kluczowy obszar zwany Gniazdem.',
+  ]), []);
 });
 
 test('dostawa bez nagłówka etapu: miękka granica „---” między rodzajami i etap domyślny (LC_1_11b, ADR 0020)', async () => {

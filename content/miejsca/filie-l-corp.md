@@ -68,7 +68,7 @@ W filii mieszka też Anomalia, która zabija [[aya|Ayę]] macką wystrzeloną ze
 }}
 
 {{opracowanie
-Pełne zestawienie przeciwników etapu pokazuje plan filii: na pierwszym piętrze Hol Zespołu Kontroli, Strefa izolatek Zespołu Kontroli, Korytarze izolatek 1 i 2 i Łącznik Zespołu Informacji, na drugim Poczekalnia dla personelu i Korytarze izolatek 4 i 5 ([[etap-filia-d-02|Filia D-02]]). Piętro niżej czeka dawny dyrektor z G Corp. ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dalej leżą zwłoki pracowników L Corp. sprzed lat, a w powietrzu wisi gaz z granatu, który kiedyś wydawano pracownikom ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+Etap prowadzi po planie filii: na pierwszym piętrze Hol Zespołu Kontroli, Strefa izolatek Zespołu Kontroli, Korytarze izolatek 1 i 2 i Łącznik Zespołu Informacji, na drugim Poczekalnia dla personelu i Korytarze izolatek 4 i 5 ([[etap-filia-d-02|Filia D-02]]). Piętro niżej czeka dawny dyrektor z G Corp. ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dalej leżą zwłoki pracowników L Corp. sprzed lat, a w powietrzu wisi gaz z granatu, który kiedyś wydawano pracownikom ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie

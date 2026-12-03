@@ -31,7 +31,16 @@ Gdy Grzesznicy wracają na to samo pole, Tomah mówi prawie to samo co wcześnie
 }}
 
 {{model
-Po przemianie Tomaha opowieść kończy się przed walką. Pełne zestawienie przeciwników wymienia w tym miejscu Rozpaczających Żołnierzy Ze Wspomnień ([[rozpaczajacy-zolnierz-ze-wspomnien|Rozpaczający Żołnierz Ze Wspomnień]]). Tomah też jest Żołnierzem ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
+Po przemianie Tomaha opowieść kończy się przed walką. W tym miejscu stoją Wspominani weterani: zrozpaczonego, zbłąkanego i skorodowanego ([[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]]; [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]]; [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]]). Tomah też jest ze wspomnień. Może więc Grzesznicy walczą z nim albo z takimi jak on. Opowieść tego nie pokazała.
+}}
+
+
+{{opracowanie
+Na koniec Canto I Tomah pojawia się po raz trzeci, ale nie zaczyna od rozkazu. Dante przepowiada: „Teraz pewnie wyskoczy Tomah i zacznie nas łapać za kołnierze…”, a Tomah mówi: „…Nie.”, unosi palec i błaga: „Ratujcie mnie. Nie chcę umierać.”. Potem „rozprysnął się nam przed oczami. Nie został po nim nawet ślad” ([[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy trzeci Tomah — ten, który prosi o ratunek — jest najprawdziwszy?"
+W Głębi Jaźni Tomah pojawia się trzy razy: najpierw rozkazem („Oszaleliście? Szybko do schronu!”), potem powtórką z jednym słowem zmienionym („sąsiednie Gniazdo” zamiast „sąsiedniego posterunku”), na koniec błaganiem: „Ratujcie mnie. Nie chcę umierać.” — i znika bez śladu. Serce Gregora przerabia towarzyszy po swojemu, ale ostatnia wersja nie pasuje ani do żołnierza, ani do dumy szeregowego: pasuje do człowieka, który wie, że zaraz zniknie. Jeśli serce dokłada prawdy, to ta prawda jest o Tomahu, nie o polu bitwy.
 }}
 
 ## Relacje

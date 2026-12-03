@@ -93,6 +93,33 @@ Pyta Faust: „Panno Faust, czyż zegar Kierownika nie zdoła przywrócić im ż
 Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym narzędziem. U wszystkich bez wyjątku”, i przypuszcza, że Anomalia uciekła, a nikt nie znał protokołu ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Heathcliff odczyta potem z tych samych śladów, że to ludzie bili ludzi ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+
+{{opracowanie
+Przy Złotej Gałęzi Yi Sang zwraca się do Guba: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Yi Sang nie staje do walki — tylko pyta. Gubo stoi po stronie Hermann ([[prezent-dla-syna|Prezent dla syna]]; [[gubo|Gubo]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Na Ulicy Lombardów kiwa planem Faust jednym zdaniem: „Rozejść się - stosowniejsze to, niźli chodzić gromadą.”. W lombardzie, gdy Heathcliff wskazuje go jako „mózgowca” w obronie przed Saude i Effie, Yi Sang przyjmuje to obojętnie: „Albowiem to przechwałki bez znaczenia”, a na pytanie, czemu znowu zrobił się taki dziwny, odpowiada: „Zawsze taki byłem. To cały Yi Sang.” ([[punkt-zbiorki|Punkt zbiórki]]; [[heathcliff|Heathcliff]]).
+}}
+
+{{opracowanie
+W lombardzie odrzuca uprzedzenie wobec nazwy gangu: „Zakładać z rozmysłem barwione okulary uprzedzeń - to dalekie od ideału.”, a przy środku nasennym Saude odnotowuje: „Środek nasenny…” — słowo, które pada w planie zatrucia szefa kuchni ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+W Zaułkach pada od tingtangowca, ale przy powtórce sam kładzie drugiego jednym ciosem; przy planie Saude przytakuje, że „przebranie to najlepszy sposób na to, żeby się zlać w tłumie” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+Przy wieży z aut konstatuje jednym zdaniem: „Auta piętrzą się niczym wieże” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+}}
+
+{{opracowanie
+Proponuje szefowi gangu „potulnie zdjąć z siebie ubranie” w zamian za spokojne wyniesienie się — i wywołuje niezręczną ciszę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[szef-gangu-tingtang|Szef gangu Tingtang]]).
+}}
+
 ## Relacje
 
 {{opracowanie

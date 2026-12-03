@@ -11,6 +11,7 @@ postacie: [dante, yuri, ishmael, outis, rodion, gregor, heathcliff, sinclair, fa
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [g-corp, rozbici-zolnierze, lobotomy-corporation]
+watki: [wojna-gniazd]
 pojecia: [anomalie, enkefalina, skrzydla]
 tagi: [loch, wojna, g-corp, robactwo]
 sekcje_analizy:

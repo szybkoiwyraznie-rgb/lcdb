@@ -70,7 +70,7 @@ W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Malowanie, Pryskanie, Pociągnięcie Pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
+W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Zamaluj, Chlapnij, Pociągnięcie pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
 }}
 
 {{opracowanie
@@ -83,6 +83,28 @@ Gdy Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia�
 
 {{opracowanie
 Gdy Gregor prosi: „…Ej, pożyczysz papierosa?”, Ryōshū odpowiada: „…Ten jeden raz”. Gregor kładzie pożyczony papieros na piersi zmarłego dyrektora z G Corp., bo nie chciał dzielić się własnym. Ryōshū prycha: „…Phi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Rzuca skrót „W.M.”, a gdy Heathcliff pyta, co to znaczy, tłumaczy: „Wysiadka, matoły. Tyle znaczy.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+{{opracowanie
+Gdy broń tingtangowców wychodzi z pazuchy, proponuje rozwiązanie bez ucieczki: „Ha. Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.” — i przytakuje Effie, że można wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+Jednym ciosem powala pierwszego tingtangowca w Zaułkach Dystryktu 10 — drugi pada od Yi Sanga, trzeci od Ishmael ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+Domaga się koszuli od Effie („Zamień się ze mną. Dawaj.”), słyszy odmowę — „t-to szyte na miarę” — i odrzuca samo przebranie: „Nie mam ochoty. Takie rzeczy to dla tchórzy.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
+{{opracowanie
+Jedyna bez przebrania — „Nie noszę cudzych łachów” — i tym samym zdradza Grzeszników na oczach ochroniarzy ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[gregor|Gregor]]).
 }}
 
 ## Relacje

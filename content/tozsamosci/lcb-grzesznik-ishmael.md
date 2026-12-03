@@ -5,7 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: ishmael
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-12-01-051-grzesznik-lcb-ishmael-tozsamosc.md
-streszczenie: Ishmael jako Grzesznica Limbus Company. Bije tępo, a ciosy nazywają się Hak, Ślizg i Garda. Słowa kogoś, kto ceni rozsądek i efektywność, nie prosi o zrozumienie, a o wrogu mówi jak o statku, który rozbił się o rafy i idzie na dno.
+streszczenie: Ishmael jako Grzesznica Limbus Company. Bije tępo, a ciosy nazywają się Mocny cios, Wślizg i Uderzenie tarczą. Słowa kogoś, kto ceni rozsądek i efektywność, nie prosi o zrozumienie, a o wrogu mówi jak o statku, który rozbił się o rafy i idzie na dno.
 pojecia: [tozsamosci]
 konteksty: [moby-dick]
 utworzono: 2026-12-01
@@ -20,11 +20,11 @@ utworzono: 2026-12-01
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]] i [[heathcliff|Heathcliffa]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]). Jak u trzech ostatnich, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Ishmael uderzają tępo: Hak, Ślizg i Garda. Zasłona to Blok. Zdolność, która działa sama, nazywa się Ostatnie Zrywy. Ishmael walczy z nią zacieklej, gdy sama jest bliska upadku. Tą, którą wspiera innych, jest Postanowienie Przetrwania. Dodaje siły temu z towarzyszy, który jest najbardziej poraniony. Słowo, które ją opisuje, to „Wstrząs”.
+Pierwsza [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]] i [[heathcliff|Heathcliffa]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]). Jak u trzech ostatnich, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Ishmael uderzają tępo: Mocny cios, Wślizg i Uderzenie tarczą. Zasłona to Garda. Zdolność, która działa sama, nazywa się Ostatni zryw. Ishmael walczy z nią zacieklej, gdy sama jest bliska upadku. Tą, którą wspiera innych, jest Wola przetrwania. Dodaje siły temu z towarzyszy, który jest najbardziej poraniony. Słowo, które ją opisuje, to „Wstrząs”.
 }}
 
 {{model
-Hak może być hakiem bosmańskim albo hakiem do ciągnięcia ładunku, a ślizg to ruch po mokrym pokładzie. Akta mówią, że Ishmael „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie” ([[ishmael|Ishmael]]). Nazwy zdolności, Ostatnie Zrywy i Postanowienie Przetrwania, mówią o kimś, kto przetrwał. Ishmael z powieści Melville’a jest jedynym, który ocalał z rejsu ([[moby-dick|Moby Dick]]). Opowieść nie powiedziała jednak, co Ishmael przeżyła.
+Ślizg to ruch po mokrym pokładzie — jedyna z nazw, która pachnie morzem. Akta mówią, że Ishmael „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie” ([[ishmael|Ishmael]]). Nazwy zdolności, Ostatni zryw i Wola przetrwania, mówią o kimś, kto przetrwał. Ishmael z powieści Melville’a jest jedynym, który ocalał z rejsu ([[moby-dick|Moby Dick]]). Opowieść nie powiedziała jednak, co Ishmael przeżyła.
 }}
 
 ## Słowa

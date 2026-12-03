@@ -33,6 +33,7 @@ export const KONCOWKI_ARCHIWOW = {
   notatki: '-notatki',
   przeciwnicy: '-przeciwnicy',
   tozsamosc: '-tozsamosc',
+  encyklopedia: '-encyklopedia',
 };
 
 /**
@@ -51,13 +52,23 @@ export function rozpoznajRodzajSekcji(tekst) {
   // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
   if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
+    // Sekcja encyklopedii gry (`--- ENCYKLOPEDIA ---`): lore świata przedstawionego (ADR 0032).
+    // Tylko znacznik — nagłówek z „encyklopedia” w tytule (np. Notatki Dantego) pozostaje notatką.
+    if (ZNACZNIK_RE.test(naglowek) && /encykloped/i.test(naglowek)) return 'encyklopedia';
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';
     if (/\bnotatki\b/i.test(naglowek)) return 'notatki';
   }
-  if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w))) return 'przeciwnicy';
+  // Zestawienie przeciwników bywa też bez linii umiejętności (LC_2_6: same wiersze `— **Fala N:** …`).
+  if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w) || /^-\s*\*\*(?:Fala|Grupa)\s+\d/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
+  // Encyklopedia bez znacznika (LC_2_6, uzupełnienie ADR 0032): samodzielny blok `### Tytuł`
+  // z samymi cytatami `> …` pod spodem — kwestie i narracja etapu wygrywają wcześniej.
+  if (/^###\s+\S/.test(naglowek) && !ETAP_RE.test(naglowek)) {
+    const reszta = niepuste.slice(1);
+    if (reszta.length > 0 && reszta.every((w) => /^>\s/.test(w) || SEPARATOR_RE.test(w))) return 'encyklopedia';
+  }
   // Wskazówki bez nagłówka (LC_1_3, LC_1_4): ani kwestii, ani narracji `> …`, za to polecenia sterowania
   // albo słownictwo interfejsu („przycisk”, „ekran”).
   if (!wiersze.some((w) => /^>\s/.test(w)) && wiersze.some((w) => STEROWANIE_RE.test(w))) return 'wskazowki';
@@ -121,6 +132,7 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
   // Kawałki między granicami; sąsiednie kawałki tego samego rodzaju rozdzielone tylko miękką
   // granicą łączymy z powrotem (zwykła linia z kresek w środku bloku go nie dzieli).
   const kawalki = [];
+  let zawieszony = null;
   poczatki.forEach(({ start, miekka }, k) => {
     const koniec = k + 1 < poczatki.length ? poczatki[k + 1].start : wiersze.length;
     const tekst = przytnij(wiersze.slice(start, koniec)).tekst;
@@ -128,10 +140,19 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     // Sam znacznik bez treści (LC_1_11d: „--- IDs ---” tuż nad „# Limbus Company — Ishmael: Identity”)
     // to tylko etykieta następnego bloku, a nie osobny materiał. Pomijamy go, gdy po nim coś jeszcze stoi.
     if (ZNACZNIK_RE.test(tekst.trim()) && k + 1 < poczatki.length) return;
+    // `## Część: Canto II (1-2)` (LC_2_2) — nagłówek części bloku przeciwników, nie osobny materiał:
+    // zostaje na czele kolejnej sekcji (jak w archiwach zaczynających się od `--- DEPLOYMENT ---`),
+    // zamiast wisieć jako „nieznany” między powtórzonymi nagłówkami etapu.
+    if (/^##\s+Część:/u.test(tekst.trim()) && k + 1 < poczatki.length) {
+      zawieszony = start;
+      return;
+    }
+    const startZawieszony = zawieszony ?? start;
+    zawieszony = null;
     const rodzaj = rozpoznajRodzajSekcji(tekst);
     const poprzedni = kawalki.at(-1);
     if (miekka && poprzedni && poprzedni.rodzaj === rodzaj) poprzedni.koniec = koniec;
-    else kawalki.push({ start, koniec, rodzaj });
+    else kawalki.push({ start: startZawieszony, koniec, rodzaj });
   });
   const sekcje = [];
   for (const { start, koniec } of kawalki) {
@@ -198,6 +219,10 @@ export function proponowanaNazwaArchiwum(sekcja, { data, numer, rozdzial }) {
   } else if (sekcja.rodzaj === 'akta') {
     const tytul = sekcja.naglowek.replace(/^#\s+/, '').split(/\s+—\s+/).at(-1).replace(/\bakta\b/i, '');
     rdzen = slugify(tytul) || rozdzial;
+  } else if (sekcja.rodzaj === 'encyklopedia') {
+    // `### Miasto i Gniazda` → `miasto-i-gniazda` (ADR 0032).
+    const haslowek = sekcja.tekst.split('\n').find((w) => /^###\s+\S/.test(w));
+    rdzen = (haslowek ? slugify(haslowek.replace(/^###\s+/, '')) : '') || rozdzial;
   } else {
     rdzen = [rozdzial, czescEtapow(sekcja.etapy)].filter(Boolean).join('-');
   }

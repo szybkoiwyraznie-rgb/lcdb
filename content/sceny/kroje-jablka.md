@@ -102,8 +102,8 @@ Nie pamięta, czemu to zrobił: „Może byłem zbyt wyczerpany psychicznie, a m
 Wszystko wskazuje na to, że Gregor przeszedł operację jako piętnastolatek. Najpewniej była to augmentacja biomimetyczna, którą w [[g-corp|G Corp.]] przechodziła „większość pracowników” ([[cudze-wspomnienia|Cudze wspomnienia]]). W [[lepiej-nie-wiedziec|Lepiej nie wiedzieć]] mówił, że „Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”. Teraz wiadomo, że mówił też o sobie. Kobieta życzy mu wszystkiego najlepszego po operacji, jakby to był prezent.
 }}
 
-{{model pewnosc=70 pytanie="Czy kobietą, która operowała Gregora, jest dyrektorka Hermann?"
-W następnej scenie Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. Opowieść nie podaje jednak imienia tej kobiety, a przy operacji mogło być wiele osób.
+{{model pewnosc=90 pytanie="Czy kobietą, która operowała Gregora, jest dyrektorka Hermann?"
+W następnej scenie Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. W finale Canto I Hermann staje przed Grzesznikami i mówi do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” oraz „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]). Dwa tropy spotykają się na tej samej osobie, ale opowieść nie wypowiada wprost zdania, że to ona operowała.
 }}
 
 {{opracowanie

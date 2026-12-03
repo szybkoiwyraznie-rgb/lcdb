@@ -51,6 +51,14 @@ Na widok cofania zegara mówi: „To już p-poziom Osobliwości… Jakie Skrzyd�
 Na dolnym piętrze, gdy Ishmael czuje dziwny zapach, Hopkins mówi: „…Nasze biuro sprawiło sobie ostatnio pewien drogi sprzęt”. Słyszał pogłoski, że „od pewnego piętra wykrywa się coraz wyższe stężenie toksyn”, a teraz ma już na twarzy maskę przeciwgazową. Spokojnie objaśnia, że „przy długotrwałym narażeniu organizm zaczyna bez przerwy krwawić”. Yuri pyta, czemu nie powiedział wcześniej, a on nazywa ją balastem i dodaje o Ayi: „teraz nie żyje, więc co to kogo obchodzi”. Przyznaje, że chciał zobaczyć, co za jedni jeżdżą ze Szkarłatnym Spojrzeniem. Wycofuje się, gdy wyczuwa żądzę mordu: „Ale dzięki wam nieźle się obłowiłem w Enkefalinę”, „w raporcie napiszę, że zaginęliście”, „No to pa” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+{{model pewnosc=65 pytanie="Czy Hopkins zaplanował zdradę przed wejściem do filii?"
+Na dolnym piętrze mówi, że „Nasze biuro sprawiło sobie ostatnio pewien drogi sprzęt” i że słyszał pogłoski o rosnącym stężeniu toksyn „od pewnego piętra” — a maskę przeciwgazową ma już na twarzy, gdy zapach czują inni. Ktoś, kto wchodzi z maską i wyjściowym planem raportu, nie był zaskoczony. Wcześniej zbierał Enkefalinę po walkach i przyznaje: „Ale dzięki wam nieźle się obłowiłem”. Przeciw: mógł dopiero po fakcie połączyć plotki z maską — nie ma sceny, w której planuje na głos.
+}}
+
+{{model pewnosc=50 pytanie="Czy Hopkins raportuje komuś spoza biura?"
+Mówi o „naszym biurze”, ale jego plan wyjścia zakłada raport: „w raporcie napiszę, że zaginęliście”. Kto czyta raporty Fiksera ósmego stopnia? Zbiera Enkefalinę — walutę, którą da się przekazać bez śladu — i patrzy na głowę Dantego „z chciwością”, zastanawiając się, „Jakie Skrzydło może za tym stać”. Myśli kategoriami Skrzydeł, jak ktoś, kto wie, że za każdym zdarzeniem stoi instytucja. Przeciw: to zwykła chciwość i biurokracja Fiksera — raport trafi do biura, nie do spisku.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -118,6 +118,37 @@ Po walce tłumaczy, czym jest [[tlumienie-qliphoth|Tłumienie Qliphoth]] i że o
 W trującym gazie stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposażenia”. Gdy Heathcliff wybucha i pada, wyjaśnia: „Wzburzenie przyspiesza przepływ krwi. Czyli trucizna szybciej się rozchodzi”, i radzi oddychać jak najwolniej ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
+
+{{opracowanie
+W finale Canto I Faust mówi Vergiliusowi: „Jak się okazuje, nieśmiertelność nie jest odpowiedzią na wszystko”. Potem przekazuje Dantego o drugiej grupie polującej na Złotą Gałąź i odczytuje wiadomość o wejściu Sekcji Operacji Specjalnych 4 pod ziemię. „Między Vergiliusem a Faust jakby przebiegało dziwne napięcie…” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{opracowanie
+Gdy dłoń z nieba ściga Grzeszników, Faust słyszy „w przestrzeni umysłu… zbyt wiele zmiennych”, żeby decydować pochopnie, i przyznaje, że natychmiastowego rozwiązania nie ma: „Pewne jest tylko to, że w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej.” ([[ratujcie-mnie|Ratujcie mnie]]).
+}}
+
+### Canto II
+
+{{opracowanie
+Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy”, i zapowiada, że „prócz kasyna przyjdzie nam odwiedzić najrozmaitsze inne miejsca” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
+{{opracowanie
+Na Ulicy Lombardów objaśnia plan przedostania się do kasyna trzema wejściami i trzema czwórkami, przyznaje, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna”, i przedstawia partnerki z [[lcc|LCC]] — Saude i Effie, z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
+}}
+
+{{opracowanie
+Wykłada Moc Życzeń: „kupowanie i sprzedawanie ‘szczęścia’. Jak waluty”, technologię chronioną kulturą Zaułków, z której wyrosła Osobliwość J Corp. Rozpoznaje Black Card („plotki… były prawdziwe”) i broni planu LCC przed uprzedzeniem: „Nazwa nie musi świadczyć o charakterze organizacji.” ([[moc-zyczen|Moc Życzeń]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
+}}
+
+{{opracowanie
+W Zaułkach pyta, czy w walce da się wygrać, gdy przeciwnik jest „jak wodospad”, i rozumie, że wystarczy ustąpić z drogi. Przy planie Saude od razu widzi logistykę przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+}}
+
+{{opracowanie
+Tłumaczy, że „szczęście działa tu inaczej” — jackpot zaraz po wejściu jest tu rzeczą niemożliwą; gdy plan pada, uznaje, że „brak planu staje się planem”, i przedstawia swój plan: „Trzeba stać się Faust, która wierzy w niepewność” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[osobliwosc|Osobliwość]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -138,6 +169,10 @@ W trującym gazie stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposa
 
 ## Pierwowzór
 
+{{kwerenda
+*Faust* to tytułowy bohater dramatu Johanna Wolfganga Goethego, uczony, który zawiera pakt z siłą nieczystą. Pierwsza część dramatu ukazała się w 1808 roku. {{zrodlo tytul="Faust (Goethe) — Wikipedia" adres="https://en.wikipedia.org/wiki/Faust_(Goethe)" data="2026-12-01"}}
+}}
+
 {{model
-Faust to tytułowy bohater dramatu Johanna Wolfganga Goethego, uczony, który zawiera pakt z siłą nieczystą ([[faust-goethego|Faust]]). Autobus Faust nosi imię Mephistophelesa, z którym zawarł pakt bohater Goethego.
+Autobus Faust nosi imię Mephistophelesa, z którym zawarł pakt bohater Goethego ([[faust-goethego|Faust]]).
 }}

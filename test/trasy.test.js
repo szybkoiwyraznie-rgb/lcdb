@@ -45,6 +45,32 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
   }
 });
 
+test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kart', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/'));
+  const start = html.indexOf('<h2>Otwarte interpretacje</h2>');
+  assert.ok(start >= 0, 'sekcja „Otwarte interpretacje” istnieje na stronie głównej');
+  const sekcja = html.slice(start, html.indexOf('</section>', start));
+  const hrefs = [...sekcja.matchAll(/href="(#\/[^"#]*)/g)].map((m) => m[1]);
+  const lista = hrefs.filter((h) => h !== '#/hipotezy');
+  assert.equal(lista.length, 5, 'pięć ostatnich interpretacji (LIFO)');
+
+  const { strony } = globalThis.LCDB_DATA;
+  const czasy = lista.map((h) => strony[h.split('/')[2]]?.czas ?? null);
+  for (let i = 1; i < czasy.length; i += 1) {
+    assert.ok(
+      String(czasy[i - 1] ?? '') >= String(czasy[i] ?? ''),
+      `LIFO: ${czasy[i - 1]} nie jest starsze niż ${czasy[i]} (${lista[i - 1]} → ${lista[i]})`,
+    );
+  }
+  const najnowszy = Object.values(strony)
+    .filter((s) => (s.hipotezy ?? []).length > 0)
+    .map((s) => s.czas ?? '')
+    .sort()
+    .at(-1);
+  assert.equal(czasy[0], najnowszy, 'pierwsza pozycja pochodzi z najświeższej karty z interpretacją');
+});
+
 test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidywalnie', () => {
   zaladuj();
   const postacieHtml = wyrenderujWidok(parsujHash('#/postacie?rola=protagonista'));
@@ -57,6 +83,31 @@ test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidyw
   const brak = parsujHash('#/nie-istnieje/wcale');
   assert.equal(brak.nazwa, '404');
   assert.match(wyrenderujWidok(brak), /Nie ma takiej karty/);
+});
+
+test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
+  const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
+  assert.equal(sekcje.length, 3, 'trzy grupy: Prolog, Canto I, Canto II');
+  const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
+  assert.match(naglowki[0], /Prolog/);
+  assert.match(naglowki[1], /Canto I/);
+  assert.match(naglowki[2], /Canto II/);
+  assert.equal(sekcje.filter((s) => s.includes('bystry-zbir')).length, 3, 'Bystry zbir pokazuje się w każdym rozdziale, w którym walczył');
+
+  const { strony } = globalThis.LCDB_DATA;
+  const wszystkie = Object.values(strony).filter((s) => s.typ === 'przeciwnik');
+  const pokazane = new Set([...html.matchAll(/#\/przeciwnik\/([a-z0-9-]+)/g)].map((m) => m[1]));
+  assert.equal(pokazane.size, wszystkie.length, 'każdy przeciwnik trafia do jakiejś grupy');
+
+  const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
+  assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
+  assert.doesNotMatch(wyrenderujWidok(parsujHash('#/frakcje')), /grupa-listy/, 'pozostałe listy bez grup');
+
+  const filtrHtml = wyrenderujWidok(parsujHash('#/przeciwnicy?frakcje=szczury'));
+  assert.match(filtrHtml, /grupa-listy/, 'filtr frakcji zawęża listę, ale grupy zostają');
+  assert.ok(!filtrHtml.includes('Tingtangowiec nielubiący fasoli'), 'filtr szczurów odrzuca tingtangowców');
 });
 
 test('strona postaci spoza dwunastki ma szkielet Portret → W skrócie → Podróż według rozdziałów (ADR 0024)', () => {

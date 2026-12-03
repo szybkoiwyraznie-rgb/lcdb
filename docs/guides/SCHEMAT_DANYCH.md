@@ -125,7 +125,7 @@ Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludz
 - **Szkielet (brama `sprawdzSzkieletPrzeciwnika`).** Tylko te sekcje `##`, tylko w tej kolejności (`SEKCJE_PRZECIWNIKA`):
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
   2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
-  3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, opisane słowami, bez liczb;
+  3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy (ADR 0019 p. 7);
   4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
   5. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
   Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.
@@ -190,7 +190,8 @@ Każdy boks otwierany jest nagłówkiem `## Tytuł sekcji`, a każdy akapit, lis
 5. **`{{model pewnosc=NN pytanie="…"`** *(gdzie `NN` to liczba całkowita `0`–`100`)* — **interpretacja / hipoteza** (kolor fioletowy), automatycznie zbierana w widoku `#/hipotezy`:
    - `80–100` — wysoka pewność (mocne przesłanki w kilku miejscach tekstu),
    - `50–79` — średnia pewność (najspójniejsze odczytanie dotychczasowych poszlak),
-   - `1–49` — niska pewność (ostrożne pytanie lub jedna z kilku równoprawnych możliwości).
+   - `1–49` — niska pewność (ostrożne pytanie lub jedna z kilku równoprawnych możliwości),
+   - `pytanie=` jest obowiązkowe i staje się nagłówkiem samego boksu — ta sama nazwa, którą pokazują strona główna, `#/hipotezy` i listy boczne (ADR 0030).
 
 Bloków pochodzenia nie wolno zagnieżdżać jeden w drugim; w obrębie jednego boksu `##` układa się je kolejno pod sobą.
 

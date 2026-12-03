@@ -30,5 +30,5 @@ Etap 1-2 rozgrywa się „gdzieś w [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 
 ## Przeciwnicy
 
 {{opracowanie
-Mrugające światła [[mephistopheles|autobusu]] ściągają tych samych trzech chuliganów, z którymi Grzesznicy ćwiczyli w Prologu: [[chuligan-liczacy-liczby|Liczących Liczby]], [[ostry-chuligan|Ostrych]] i [[wyglodnialy-chuligan|Wygłodniałych]] ([[szczury|Szczury]]). Przychodzą w dwóch grupach. Najpierw jest ich czterech: dwóch Liczących Liczby, jeden Ostry i jeden Wygłodniały. Potem pięciu: dwóch Liczących Liczby, dwóch Ostrych i jeden Wygłodniały. Głos ma dwóch z nich: Zbir-rachmistrz, który nie umie doliczyć do trzydziestu, i Bystry zbir, który mu to wytyka ([[zasada-druga|Zasada druga]]). Rozkaz [[vergilius|Vergiliusa]] brzmi: „tylko tyle, żeby nie pomarli”.
+Mrugające światła [[mephistopheles|autobusu]] ściągają bandę z Zaułków: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]] ([[szczury|Szczury]]). Przychodzą w dwóch grupach. Najpierw jest ich czterech: dwóch rachmistrzów, jeden bystry i jeden wyglodniały. Potem pięciu: dwóch rachmistrzów, dwóch bystrych i jeden wyglodniały. Głos ma dwóch z nich: Zbir-rachmistrz, który nie umie doliczyć do trzydziestu, i Bystry zbir, który mu to wytyka ([[zasada-druga|Zasada druga]]). Rozkaz [[vergilius|Vergiliusa]] brzmi: „tylko tyle, żeby nie pomarli”.
 }}
