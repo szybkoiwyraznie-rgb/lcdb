@@ -25,7 +25,7 @@ Opowieść stawia ją pod znakiem gniewu: Peccatulum Irae to peccadillo gniewu, 
 - **Przypalanie** — przebicie, dwie monety.
 - **Wybuchowy gniew** — przebicie, jedna moneta.
 
-Wybuchowy gniew powtarza to, czym Peccatulum jest: gniewem.
+Nazwa ciosu jest wprost o tym, czym on jest: Peccatulum Irae to gniew.
 }}
 
 ## Starcia

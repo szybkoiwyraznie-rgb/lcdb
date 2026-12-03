@@ -23,7 +23,7 @@ Na pokładzie autobusu ma głos: „Fajny autobusik! Dajcie się przejechać!”
 {{opracowanie
 - **Słaby cios** — uderzenie, jedna lub dwie monety.
 
-Na głodnego przeciwnika słaby cios wystarcza: stąd „słaby” w nazwie.
+Wygłodniały bije słabo — stąd „Słaby cios” w nazwie.
 }}
 
 ## Starcia

@@ -28,7 +28,7 @@ Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanyc
 - **Twardość** — obrona (blok), jedna moneta.
 - **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 
-Rozkaz obrony i Rozkaz natarcia to dyrektor w formie: najpierw każe swoim zasłaniać siebie, potem każe atakować; Fala mentalna to jedyny cios spoza dyscypliny rozkazów.
+Dyrektor nic nie robi sam: najpierw każe swoim zasłaniać siebie, potem każe atakować. Fala mentalna to jedyny cios bez rozkazu.
 }}
 
 ## Starcia

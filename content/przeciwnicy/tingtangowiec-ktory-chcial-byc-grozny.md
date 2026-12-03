@@ -23,7 +23,7 @@ Jeden z Tingtangowców, którzy wracają na Ulicę Lombardów po wybryku Don Qui
 - **Podłe uderzenie** — uderzenie, dwie monety.
 - **Małe życzenie** — uderzenie, jedna moneta.
 
-Razem tworzą repertuar zbirza, który ćwiczył grozę, a nie taką, która przychodzi sama.
+Trzy ciosy to repertuar kogoś, kto chciał być groźny i musiał się tego nauczyć.
 }}
 
 ## Starcia

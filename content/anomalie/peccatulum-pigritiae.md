@@ -25,7 +25,7 @@ Opowieść stawia ją pod znakiem lenistwa: Peccatulum Pigritiae to peccadillo l
 - **Toczenie się** — uderzenie, jedna moneta.
 - **Gnuśny uścisk** — uderzenie, jedna moneta.
 
-Gnuśny uścisk — lenistwo w nazwie: nawet objęcie bez pośpiechu.
+Peccatulum Pigritiae to lenistwo, więc i uścisk ma być gnuśny — bez pośpiechu.
 }}
 
 ## Starcia

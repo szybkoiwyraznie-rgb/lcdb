@@ -30,7 +30,7 @@ Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że
 - **Ból wszystkich** — przebicie, jedna moneta.
 - **Owoc marności** — obrona (blok), jedna moneta.
 
-Nazwy jak z obumierającego drzewa: łodyga blednie, kolec wyrasta z korzeni, owoc marnieje.
+Nazwy mówią o drzewie, które obumiera: łodyga blednie, kolec rośnie z korzeni, owoc marnieje.
 }}
 
 {{opracowanie

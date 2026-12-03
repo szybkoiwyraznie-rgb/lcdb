@@ -23,7 +23,7 @@ Na pokładzie autobusu bystry zbir jako jedyny z trójki domaga się konkretów,
 {{opracowanie
 - **Niezgrabne dźgnięcie** — przebicie, jedna moneta.
 
-Bystry jest w nazwie, nie w ciosie: dźgnięcie pozostaje niezgrabne.
+Przydomek „bystry” mówi o nim, nie o ciosie: dźgnięcie pozostaje niezgrabne.
 }}
 
 ## Starcia

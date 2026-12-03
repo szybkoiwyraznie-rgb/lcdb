@@ -22,8 +22,6 @@ Drugi z Tingtangowców, którzy wracają na Ulicę Lombardów pomścić najmłod
 - **Cięcie w dół** — przebicie, jedna moneta.
 - **Ciężkie cięcie** — przebicie, trzy monety.
 - **Małe życzenie** — przebicie, jedna moneta.
-
-Małe życzenie to jedyny cios, przy którym przydomek bohatera wraca jak bumerang: obżarcie, którego nie cierpi.
 }}
 
 ## Starcia

@@ -27,7 +27,7 @@ Opowieść stawia je pod znakiem złota: jabłko, które rośnie na złoto, i dr
 - **Twarde złoto** — obrona (blok), jedna moneta.
 - **Pęknięte złoto** — na początku tury, gdy jest mocno ranny, leczy się.
 
-Nazwy jabłka po kolei: kiełkuje, dojrzewa, twardnieje.
+Nazwy prowadzą jabłko przez całe życie: najpierw kiełkuje, potem dojrzewa, na końcu twardnieje.
 }}
 
 ## Starcia

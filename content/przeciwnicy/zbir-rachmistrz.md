@@ -23,7 +23,7 @@ Przed pierwszym starciem Canto I, na pokładzie autobusu, rachmistrz daje pasaż
 {{opracowanie
 - **Nieporadne cięcie** — cięcie, jedna moneta.
 
-Rachmistrz liczy sekundy, ale sam tnie po jednemu i niezgrabnie.
+Rachmistrz odlicza i gubi liczby („a gdzie 20”) — nic dziwnego, że tnie nieporadnie.
 }}
 
 ## Starcia

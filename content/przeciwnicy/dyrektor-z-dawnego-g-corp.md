@@ -27,7 +27,7 @@ Głębiej, na piętrze 3, walczy jego wspominany odpowiednik: [[wspominany-gnija
 - **Twardość** — obrona (blok), jedna moneta.
 - **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
 
-Rozkaz obrony i Rozkaz natarcia to dyrektor w formie: najpierw każe swoim zasłaniać siebie, potem każe atakować.
+Dyrektor nic nie robi sam: najpierw każe swoim zasłaniać siebie, potem każe atakować.
 }}
 
 ## Starcia

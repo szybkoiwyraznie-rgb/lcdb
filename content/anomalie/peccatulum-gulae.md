@@ -26,7 +26,7 @@ Opowieść stawia ją pod znakiem apetytu: Peccatulum Gulae to peccadillo obżar
 - **Pościg i kąsanie** — cięcie, dwie monety.
 - **Zachłanny posiłek** — cięcie, trzy monety.
 
-Nazwy mówią o żołądku: rozszarpanie, pościg, posiłek — Peccatulum Gulae to żarłoczność po imieniu.
+Wszystkie trzy nazwy krążą wokół jedzenia: rozszarpanie, pościg, posiłek — bo Peccatulum Gulae to żarłoczność.
 }}
 
 ## Starcia
