@@ -20,7 +20,7 @@ utworzono: 2026-12-04
 ## Streszczenie
 
 {{opracowanie
-Etap 2-11 to dalszy ciąg salonu [[los-mariachis|Los Mariachis]] — gra nie dała mu żadnej kwestii dialogowych (etap bez fabuły, wg ADR 0019 uzupełnienia): w pierwszej fali staje czterej [[wesoly-mariachi|Wesoły mariachi]], a w drugiej oddział mierzy się z czterema [[zwawy-mariachi|Żwawymi mariachi]], których repertuar łączy „Zatańczmy~” i „Pojedynek taneczny” z „Tancem namiętności” i „Wesołymi dźgnięciami”.
+Etap 2-11 to dalszy ciąg salonu [[los-mariachis|Los Mariachis]]: najpierw staje czterej [[wesoly-mariachi|Wesoły mariachi]], a następnie oddział mierzy się z czterema [[zwawy-mariachi|Żwawymi mariachi]], których repertuar łączy „Zatańczmy~” i „Pojedynek taneczny” z „Tancem namiętności” i „Wesołymi dźgnięciami”.
 }}
 
 ## Przeciwnicy

@@ -114,6 +114,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** Pierwsze uwagi długości (Podróż Gregora w Canto I, dziennik) kusiły, żeby rozbić pliki: osobny plik na rozdział Podróży, osobny plik archiwum dziennika. Wtedy każda dostawa musiałaby pilnować, do którego pliku dopisać, a hipotezy i wpisy `interpretacje:` straciłyby swoje sekcje.
 - **Zasada:** Źródło zostaje jedno (`## Podróż` z `### <rozdział>`, jeden `co-nowego.md`), a dzieli je build (ADR 0028): karta pokazuje zajawki i odsyła do podstron rozdziałów, dziennik pokazuje najnowsze wpisy i części archiwum. Zajawkę wylicza silnik z pierwszego akapitu, więc ten akapit ma wprowadzać w rolę postaci w rozdziale. Hipoteza spod `### <rozdział>` sama prowadzi na podstronę.
 
+### 1.21. Widoki mówią o świecie i fabule, nigdy o procesie powstawania
+- **Pułapka:** Wpisy „Co nowego", karty i sekcje `zmiana:` wdrażały warsztatowy język redakcji — „dostawa przynosi", „materiały", „hipotezy", „wzrosła pewność", „zrewidowana wersja", odsyłacze do decyzji redakcji. Baza opowiadała wtedy o sobie zamiast o świecie i fabule (właściciel 2026-12-04: „TO JEST ZAKAZANE").
+- **Zasada:** Wszelka widoczna proza mówi wyłącznie o świecie, fabule i objaśnieniach; język procesu (dostawy, materiały, hipotezy, pewność, rewizje, ADR) zostaje w LESSONS, decyzjach redakcji i audytach — nigdy w widokach. Przeredagowania: „hipotezy"→„pytania", „wzrosła pewność, że X"→„X najpewniej…", „rozstrzygnięta hipoteza"→„teraz wiadomo, że…", „dostawa przynosi"→„objaśnienia dopowiadają". Bramka `test/jezyk.test.js` pilnuje wzorców na wyrenderowanych widokach; czasownik „dostawać" (= otrzymywać) i „materiał" w liczbie pojedynczej należą do języka świata i przechodzą. Uwaga techniczna: `\b` w JS bez flagi `u` nie kończy słowa po polskich literach — polskie wzorce pisz z lookaroundami `(?<![\p{L}\p{N}])…(?![\p{L}\p{N}])` i flagą `u`.
+
 ---
 
 ## 2. Pułapki techniczne silnika i środowiska

@@ -13,7 +13,7 @@ tagi: [autobus, mapa]
 interpretacje:
   - data: "2026-11-29 18:00"
     fragment: Podróż
-    zmiana: W Etapie 1-7 narracja stwierdza, że Charon nie ma za grosz orientacji w terenie i zna tylko przód i tył Mefiego — hipoteza rozstrzygnięta.
+    zmiana: W Etapie 1-7 narracja stwierdza, że Charon nie ma za grosz orientacji w terenie i zna tylko przód i tył Mefiego — pytanie rozstrzygnięte.
     pewnosc_poprzedniego: 45
     pewnosc: 95
     poprzednio: |

@@ -11,14 +11,14 @@ utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-04 19:00"
     fragment: Opis
-    zmiana: Encyklopedia dostawy LC_2_10-11 wiąże E.G.O z technologią Lobotomy Corporation — pozyskiwania „z Anomalii broni i pancerzy” i „używania E.G.O Anomalii”; pewność rośnie.
+    zmiana: Objaśnienia wiążą E.G.O z technologią Lobotomy Corporation — pozyskiwania „z Anomalii broni i pancerzy” i „używania E.G.O Anomalii”.
     pewnosc_poprzedniego: 55
     pewnosc: 75
     poprzednio: |
       Ishmael wymienia E.G.O jednym tchem z Enkefaliną, energią L Corp., i z esencją technologii L Corp. Wszystkie trzy zdobycze mają leżeć w dawnych filiach. Można więc przypuszczać, że E.G.O też pochodzi z tej firmy. Ishmael mówi jednak tylko, gdzie je można zdobyć, a nie skąd się wzięło ani czym jest.
   - data: "2026-12-04 19:00"
     fragment: E.G.O Grzeszników
-    zmiana: Encyklopedia przewiduje, że Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” uchodzi za możliwe — pytanie o źródło E.G.O Grzeszników dostaje dwie drogi zamiast jednej.
+    zmiana: Objaśnienia przewidują, że Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” uchodzi za możliwe — pytanie o źródło E.G.O Grzeszników dostaje dwie drogi zamiast jednej.
     pewnosc_poprzedniego: 45
     pewnosc: 65
     poprzednio: |
@@ -39,7 +39,7 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 }}
 
 {{model pewnosc=75 pytanie="Czy E.G.O to coś, co zostało po technologii L Corp.?"
-Encyklopedia z dostawy Etapów 2-10 i 2-11 wiąże E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
+Objaśnienia spisane dla Kierownika wiążą E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
 }}
 
 ## E.G.O Grzeszników
@@ -57,7 +57,7 @@ Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.
 }}
 
 {{model pewnosc=65 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
-Encyklopedia dostawy przewiduje dwie drogi: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” uchodzi za możliwe. Dawnemu pytaniu o znalezione w filiach E.G.O bliżej do tej drugiej drogi: z Anomaliami można wejść w więź i używać ich E.G.O, niekoniecznie „na własność”. Worek na Zwłoki [[heathcliff|Heathcliffa]], który miał Grzesznik zanim w ogóle dotarli do fili, pasuje raczej do pierwszej: E.G.O przejawiane samodzielnie. Drogi się nie wykluczają — opowieść ich jeszcze nie łączy.
+Objaśnienia przewidują dwie drogi: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” uchodzi za możliwe. Dawnemu pytaniu o znalezione w filiach E.G.O bliżej do tej drugiej drogi: z Anomaliami można wejść w więź i używać ich E.G.O, niekoniecznie „na własność”. Worek na Zwłoki [[heathcliff|Heathcliffa]], który miał Grzesznik zanim w ogóle dotarli do fili, pasuje raczej do pierwszej: E.G.O przejawiane samodzielnie. Drogi się nie wykluczają — opowieść ich jeszcze nie łączy.
 }}
 
 ## Z wnętrza Anomalii
@@ -70,5 +70,5 @@ Encyklopedia dostawy przewiduje dwie drogi: Grzesznicy „będą mogli sami prze
 }}
 
 {{opracowanie
-Hasło z zestawienia dostawy Etapów 2-10 i 2-11 łączy pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[uk-2|U.K. 2]]).
+Objaśnienia łączą pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[uk-2|U.K. 2]]).
 }}

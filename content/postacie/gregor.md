@@ -47,7 +47,7 @@ interpretacje:
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Gregora. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
   - data: "2026-11-29 22:00"
     fragment: Podróż
-    zmiana: W scenie „Cudze wspomnienia” Gregora poznają żołnierze-weterani z taką samą robaczą ręką, a Faust mówi, że był w dawnym G Corp. — hipoteza o wojennej przeszłości się wzmocniła, choć opowieść wciąż nie łączy jej wprost z wojną Gniazd.
+    zmiana: W scenie „Cudze wspomnienia” Gregora poznają żołnierze-weterani z taką samą robaczą ręką, a Faust mówi, że był w dawnym G Corp. — o wojennej przeszłości mówi się teraz wyraźniej, choć opowieść wciąż nie łączy jej wprost z wojną Gniazd.
     pewnosc_poprzedniego: 75
     pewnosc: 85
     poprzednio: |

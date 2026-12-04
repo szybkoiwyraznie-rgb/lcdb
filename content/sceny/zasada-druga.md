@@ -21,7 +21,7 @@ tagi: [autobus, zasady, glod, zaulki]
 interpretacje:
   - data: "2026-11-28 22:00"
     fragment: Analiza
-    zmiana: W Etapie 1-3 autobus otwiera paszczę i przeżuwa pokonanych napastników, ułożonych przed nim na wpół przytomnych. Hipoteza o paliwie potwierdziła się.
+    zmiana: W Etapie 1-3 autobus otwiera paszczę i przeżuwa pokonanych napastników, ułożonych przed nim na wpół przytomnych. Teraz wiadomo, że to jego paliwo.
     pewnosc_poprzedniego: 55
     pewnosc: 95
     poprzednio: |

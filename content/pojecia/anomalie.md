@@ -11,7 +11,7 @@ utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-04 09:00"
     fragment: Opis
-    zmiana: Objaśnienia o Lobotomy Corporation potwierdzają, że filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a Anomalie „Wciąż pewnie krążą po zrujnowanych filiach” — pewność wzrasta.
+    zmiana: Objaśnienia o Lobotomy Corporation potwierdzają, że filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a Anomalie „Wciąż pewnie krążą po zrujnowanych filiach”.
     pewnosc_poprzedniego: 75
     pewnosc: 80
     poprzednio: |
@@ -110,5 +110,5 @@ Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporatio
 ## Broń i pancerze z wnętrza
 
 {{opracowanie
-Hasło o [[ego|E.G.O]] z zestawienia dostawy Etapów 2-10 i 2-11 dopowiada, co [[lobotomy-corporation|Lobotomy Corporation]] potrafiła zrobić z Anomaliami obok energii: dysponowała „technologią pozyskiwania z Anomalii broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza” — technologią, która „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. Anomalia była więc dla firmy czymś więcej niż źródłem [[enkefalina|Enkefaliny]]: jej wnętrze dawało się wyciągnąć na zewnątrz jako broń i pancerz ([[uk-2|U.K. 2]]).
+Objaśnienia o [[ego|E.G.O]] dopowiadają, co [[lobotomy-corporation|Lobotomy Corporation]] potrafiła zrobić z Anomaliami obok energii: dysponowała „technologią pozyskiwania z Anomalii broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza” — technologią, która „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. Anomalia była więc dla firmy czymś więcej niż źródłem [[enkefalina|Enkefaliny]]: jej wnętrze dawało się wyciągnąć na zewnątrz jako broń i pancerz ([[uk-2|U.K. 2]]).
 }}

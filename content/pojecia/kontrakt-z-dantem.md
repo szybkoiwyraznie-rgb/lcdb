@@ -52,7 +52,7 @@ W objaśnieniach towarzyszących pierwszemu starciu rozkaz dla Grzeszników wyda
 }}
 
 {{model pewnosc=40 pytanie="Czy łańcuch rozkazu to ten sam łańcuch, który Dante poczuł przy zawarciu kontraktu?"
-Obrazy się zbiegają. Przy kontrakcie Dante czuje, jakby przeszywało go „naraz wiele łańcuchów” — albo jakby to on był na nie nawlekany. Ma też zegar zamiast głowy, czyli mechanizm z zębatek. A rozkaz w walce to łańcuch przeciągnięty między zębatkami przez wszystkich Grzeszników. Można to czytać jako jedną więź widzianą z dwóch stron: od środka, jako ból Dantego, i od zewnątrz, jako sposób wydawania rozkazów. Opowieść nie łączy jednak tych obrazów wprost — stąd niska pewność.
+Obrazy się zbiegają. Przy kontrakcie Dante czuje, jakby przeszywało go „naraz wiele łańcuchów” — albo jakby to on był na nie nawlekany. Ma też zegar zamiast głowy, czyli mechanizm z zębatek. A rozkaz w walce to łańcuch przeciągnięty między zębatkami przez wszystkich Grzeszników. Można to czytać jako jedną więź widzianą z dwóch stron: od środka, jako ból Dantego, i od zewnątrz, jako sposób wydawania rozkazów. Opowieść nie łączy jednak tych obrazów wprost.
 }}
 
 ## Cofnięty zegar

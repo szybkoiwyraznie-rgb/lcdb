@@ -65,7 +65,7 @@ W filii widać, ile Enkefalina jest warta w Mieście. [[ishmael|Ishmael]] mówi:
 }}
 
 {{opracowanie
-Hasło z zestawienia dostawy Etapów 2-10 i 2-11 dopowiada, co weterani [[g-corp|G Corp.]] i [[hopkins|Hopkins]] traktowali jak łup: Enkefalina to „zielona substancja, zwykle w stanie ciekłym”, która „przy wdychaniu wywołuje głębokie ukojenie”. Dawne [[lobotomy-corporation|L Corp.]] „ponoć podawało ją w odpowiednich dawkach pracownikom pod silnym stresem, by podnieść wydajność ich pracy” — ale „w razie przedawkowania albo kontaktu z substancją nieoczyszczoną… Chyba nie kończyło się to dobrze.”. Prąd to więc tylko jeden z zastosowań; drugie — ludzkie — pisze się dawkami i czystością ([[uk-2|U.K. 2]]).
+Objaśnienia dopowiadają, co weterani [[g-corp|G Corp.]] i [[hopkins|Hopkins]] traktowali jak łup: Enkefalina to „zielona substancja, zwykle w stanie ciekłym”, która „przy wdychaniu wywołuje głębokie ukojenie”. Dawne [[lobotomy-corporation|L Corp.]] „ponoć podawało ją w odpowiednich dawkach pracownikom pod silnym stresem, by podnieść wydajność ich pracy” — ale „w razie przedawkowania albo kontaktu z substancją nieoczyszczoną… Chyba nie kończyło się to dobrze.”. Prąd to więc tylko jeden z zastosowań; drugie — ludzkie — pisze się dawkami i czystością ([[uk-2|U.K. 2]]).
 }}
 
 ## Nawiązania literackie i kulturowe
