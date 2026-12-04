@@ -108,6 +108,10 @@ Na Ulicy Lombardów znów patrzy na dawną hierarchię: „P-pani Outis zawsze t
 Przy wejściu do kasyna czyta z auta napis „Tęsknię” i domyśla się, że jego autorzy „pewnie niedługo po nie wrócą…?”; pyta, czemu tu tyle samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
+{{opracowanie
+Szuka dobrej strony nawet po antyklimaksie z żyrandolem („Ale przynajmniej wszyscy są cali!”), a gdy Heathcliff wywrzeszczy na ochroniarzy, szepcze: „P-panie Heathcliffie… to okrutne…” ([[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]; [[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}
+
 ## Relacje
 
 {{opracowanie

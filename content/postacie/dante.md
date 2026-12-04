@@ -143,6 +143,10 @@ Przed starciem z szefem gangu myśli: „…Chyba jeszcze nigdy tak bardzo nie c
 W kasynie przyznaje, że jest w takim miejscu pierwszy raz („M-może tylko trochę popatrzymy?”), a chcąc powstrzymać Don Quixote, przypadkiem naciska guzik na automacie i wygrywa jackpot. Gdy kamuflaż upada, kiwa głową („Mhm… Chyba już po nas. I to porządnie…”) i wydaje rozkaz: „No to… jak zawsze… Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
+{{opracowanie
+Jego „Niezłomne postanowienie rozwiało się w okamgnieniu, a operacja pięknie się posypała”: nie rozumie performansu Ryōshū („Ej, co to miało być?”), nie zauważa samowolki Heathcliffa i słyszy własne „Niedorzeczny… No tak… Ach!”, gdy plan kanistra życzeń przepada. Nad roztrzaskaną ruletką odwraca głowę od wyciekającej Mocy Życzeń — jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -116,6 +116,10 @@ W Zaułkach Dystryktu 10 kwituje porywczość [[heathcliff|Heathcliffa]] zdaniem
 Nie zabiera głosu poza jedną kropką — w rozmowie o ostatnim przystanku hazardzistów milczy ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
+{{opracowanie
+Pyta o źródło Mocy Życzeń i deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika po „niedorzecznym błędzie” winą „odpadów, które zmąciły pański trzeźwy osąd” („Przeprowadziłam niezliczone operacje na znacznie większą skalę.”) ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
 ## Relacje
 
 {{opracowanie

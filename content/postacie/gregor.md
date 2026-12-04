@@ -200,6 +200,10 @@ Komentuje propozycję Yi Sanga wobec szefa gangu jako „trochę dziwną”, po 
 W kasynie upomina Don Quixote, by nie gapiła się na automaty, i prosi Ishmael, by nie zatykała ostentacyjnie nosa; po jackpocie z przerażeniem odkrywa, że Ryōshū weszła do środka „we własnych ciuchach”, czyli w ogóle bez przebrania ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[ryoshu|Ryōshū]]).
 }}
 
+{{opracowanie
+Trafia w sedno performansu Ryōshū: „Dopiero co to wymyśliłaś, co?” — jedyna ocena, przy której jej „…Performans.” brzmi jak przyznanie się do winy ([[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
+}}
+
 ## Relacje
 
 {{opracowanie

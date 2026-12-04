@@ -160,6 +160,10 @@ Przed wejściem do kasyna przyznaje: „Trochę się denerwuję. Dawno nie dzia�
 W środku krytykuje gości kasyna za „martwe spojrzenie” i smród „gorszy niż tingtangowcy”, a po jackpocie smaga Kierownika szeptanym wyrzutem („Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”) i przeszywającym spojrzeniem, przed którym Dante najchętniej zapadłby się pod ziemię ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
 }}
 
+{{opracowanie
+Wyrzuca Ryōshū i wspólnikom, że „Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.”, a po antyklimaksie z żyrandolem ostudza entuzjazm Sinclaira: „…Choć nie wiadomo, jak długo jeszcze.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
+}}
+
 ## Relacje
 
 {{opracowanie

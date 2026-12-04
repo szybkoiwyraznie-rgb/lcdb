@@ -53,3 +53,7 @@ Po pokonaniu [[szef-gangu-tingtang|Szefa gangu Tingtang]] wykręca się przed od
 {{opracowanie
 Na pierwszym poziomie kasyna bezbłędnie wchodzi w rolę krupiera przy wymianie żetonów, ale po przypadkowym jackpocie Dantego i odkryciu, że Ryōshū nie włożyła przebrania, traci wiarę w misterny plan („To niemożliwe… Ile myśmy się napracowali nad tym planem…”) i błaga Faust o ratunek — na co słyszy, że brak planu sam stał się planem ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
+
+{{opracowanie
+Prosi Faust o milczenie w nieodpowiednich momentach: „Faust… w takich chwilach wolałbym, żebyś nic nie mówiła.” — oddział wchodzi na drugi poziom „w żałosnym stylu” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}

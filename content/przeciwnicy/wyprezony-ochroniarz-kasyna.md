@@ -30,4 +30,5 @@ Ochroniarz pilnujący sali kasyna w Dystrykcie 10, który podchodzi do Grzesznik
 
 {{opracowanie
 - [[automaty-do-gry|Automaty do gry]] — na pierwszym poziomie kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]): trzech na początku potyczki i dwóch kolejnych jako wsparcie.
+- [[performans|Performans]] — znów przy pierwszym poziomie kasyna ([[kasyno-poziom-1|Kasyno — poziom 1]]): wśród wsparcia ochrony sali, a po walce żałuje roztrzaskanej ruletki: „T-to przecież… szczęście zbierane przez cały miesiąc…” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
 }}

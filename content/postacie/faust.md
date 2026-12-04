@@ -149,6 +149,10 @@ W Zaułkach na pełne niedowierzania pytanie Effiego, jak wytrzymuje w takim tow
 W kasynie tłumaczy, że „Szczęście działa tu inaczej niż szczęście, jakie zwykle znamy.”, więc trafienie jackpota zaraz po wejściu jest niemożliwe; gdy plan infiltracji upada, oświadcza ze spokojem: „Trzeba stać się Faust, która wierzy w niepewność.”, bo „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
+{{opracowanie
+Kwituje wyrzeczenie się planów przez Saude jednym zdaniem: „Późno to pani zrozumiała.” — na co Effie prosi, żeby „w takich chwilach” nic nie mówiła ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}
+
 ## Relacje
 
 {{opracowanie

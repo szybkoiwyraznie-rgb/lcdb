@@ -120,6 +120,10 @@ Przy wieży z aut konstatuje jednym zdaniem: „Auta piętrzą się niczym wież
 Proponuje [[szef-gangu-tingtang|Szefowi gangu Tingtang]], że drużyna wyniesie się w spokoju, „jeśli zechce pan potulnie zdjąć z siebie ubranie” — przez co bandyci biorą ich za zboczeńców z ulicznych plotek ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
+{{opracowanie
+Oddaje Ryōshū swój sztylet bez żalu: „Wolno pani zabrać go na zawsze.”, „Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.”, a gdy żyrandol rozsypuje się w okruchy, komentuje z charakterystyczną ulotnością: „Ulotnie… w okruchy się rozsypuje.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]).
+}}
+
 ## Relacje
 
 {{opracowanie

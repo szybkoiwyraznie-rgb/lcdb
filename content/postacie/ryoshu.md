@@ -107,6 +107,10 @@ Zamiast wkładać brudną koszulę zbira, żąda od [[effie|Effiego]], by oddał
 Wchodzi do kasyna jako jedyna w swoich zwykłych ubraniach („Nie noszę cudzych łachów.”), dopełniając klęski kamuflażu po jackpocie Dantego ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[gregor|Gregor]]).
 }}
 
+{{opracowanie
+Ma dość „guzdrania”: pożycza od Yi Sanga sztylet („Wolno pani zabrać go na zawsze.”) i ciska nim dokładnie w mocowanie żyrandola — „…Tak wygląda sztuka.”. Narracja podkreśla, że odkąd została Grzesznicą, utraciła część dawnej siły, lecz „wciąż była mistrzynią ostrza”. Na pytanie o sens rzutu odpowiada jednym słowem: „…Performans.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
+}}
+
 ## Relacje
 
 {{opracowanie

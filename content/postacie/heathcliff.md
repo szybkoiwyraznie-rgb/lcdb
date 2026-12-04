@@ -128,6 +128,10 @@ W Zaułkach, mając dość niekończących się potyczek, podchwytuje słowa Meu
 Staje w obronie Grzeszników przed ochroniarzem: „Co się tak napinacie? Wygrać w kasynie to zbrodnia?” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]).
 }}
 
+{{opracowanie
+Ma dość „gadać i tkwić na pierwszym poziomie”: wyprzedza plan i wywrzeszczy na ochroniarzy („Ten blondas tam to żółtodziób, któremu mleko pod nosem jeszcze nie wyschło”), po czym unika pałki Szefa ochrony kasyna — która rozpryskuje ruletkę z kanistrem życzeń. Wymusza na ochronie wybór: „Czy po prostu zwalicie wszystko na nas i puścicie nas na drugi poziom?”, a z wybitym barkiem żąda naprawy: „Co się gapisz? Napraw mnie lepiej.” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

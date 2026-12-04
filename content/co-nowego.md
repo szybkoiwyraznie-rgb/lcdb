@@ -1,3 +1,11 @@
+## 2026-12-04 — Performans, roztrzaskana ruletka
+
+[[ryoshu|Ryōshū]] kończy guzdranie własną sztuką: pożyczony od [[yi-sang|Yi Sanga]] sztylet („Wolno pani zabrać go na zawsze.”) trafia w mocowanie żyrandola, który „nie mogąc znieść takiego wstydu” rozsypuje się w okruchy. Spadł na środek pola bitwy i — nic. „…Performans.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
+
+Po walce [[saude|Saude]] wyjaśnia, że celem jest wygrana w grze na najwyższym piętrze, na którą trzeba zgromadzić [[moc-zyczen|Moc Życzeń]] z ruletki pod wejściem. Plan przejęcia kanistra życzeń przekreśla [[heathcliff|Heathcliff]]: pałka [[szef-ochrony-kasyna|Szefa ochrony kasyna]], która mija jego uchylenie, rozpryskuje ruletkę, a wyciekającą Moc Życzeń Dante słyszy jako głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń”. Saude wyrzeka się planów („Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.”), a [[outis|Outis]] pociesza Kierownika, że „winne są odpady” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+
+Objaśnienia o [[lobotomy-corporation|Lobotomy Corporation]] ujawniają wreszcie, po co zasypano [[filie-l-corp|filie]] firmy: zamykając w nich [[anomalie|Anomalie]] razem z pracownikami. Anomalie nie zginęły — „Wciąż pewnie krążą po zrujnowanych filiach.” Przy pierwszym poziomie kasyna stanęli też [[opanowany-ochroniarz-kasyna|Opanowani ochroniarze kasyna]] — obok dotychczasowej ochrony sali ([[performans|Performans]]).
+
 ## 2026-12-03 — Jurodiwy, Lombard i topór, Imiona antagonistów
 
 Nowa karta [[jurodiwy|Jurodiwych]] zestawia hasło z lombardu z tradycją jurodiwych — „głupców dla Chrystusa”, którzy udawali szaleństwo, by obnażać obłudę możnych. W opowieści Jurodiwi głoszą redystrybucję bogactwa, lecz zamiast sami występować, nasyłają miejscowych zbirów ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).

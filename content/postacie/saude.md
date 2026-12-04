@@ -49,3 +49,7 @@ Po pokonaniu [[szef-gangu-tingtang|Szefa gangu Tingtang]] zaznacza, że ona i Ef
 {{opracowanie
 W kasynie sprawnie wtapia się w obsługę przy wymianie żetonów, ukradkiem kiwa Grzesznikom głową i upewnia się, że [[dante|Dante]] przykleił naklejki życzeń („Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”) — dokładnie w chwili, gdy Kierownik rozbija bank na automacie ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[moc-zyczen|Moc Życzeń]]).
 }}
+
+{{opracowanie
+Przypomina cel („…naszym celem nie jest zdemolowanie pierwszego poziomu kasyna, tylko wygrana w grze na najwyższym piętrze”), wyjaśnia ruletkę pod wejściem i wyje krzykiem niczym w agonii, gdy pałka ochroniarza rozpryskuje kanister życzeń („Ka… kanister życzeń…!”). Podjmuje wtedy decyzję: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[moc-zyczen|Moc Życzeń]]).
+}}

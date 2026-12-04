@@ -9,6 +9,13 @@ miejsca: [filie-l-corp]
 tagi: [anomalie, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-04 09:00"
+    fragment: Opis
+    zmiana: Objaśnienia o Lobotomy Corporation potwierdzają, że filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a Anomalie „Wciąż pewnie krążą po zrujnowanych filiach” — pewność wzrasta.
+    pewnosc_poprzedniego: 75
+    pewnosc: 80
+    poprzednio: |
+      Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń znanych jako [[peccatulum-gulae|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
   - data: "2026-11-30 18:00"
     fragment: Opis
     zmiana: W Etapie 1-11 Yuri nie poznaje stworzeń z filii, a Faust i Yi Sang dopuszczają, że to coś, czego L Corp. nie znało.
@@ -38,8 +45,8 @@ interpretacje:
 To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[filie-l-corp|dawnych filiach L Corp.]] „wciąż się roi od potworów”. [[faust|Faust]] poprawia samo słowo: „Nie potwory, tylko Anomalie”. Nie zaprzecza jednak, że tam są: „Ale to prawda”. Dla Faust Anomalie nie są potworami, tylko czymś, co ma własną, właściwą nazwę. Czym są, opowieść nie mówi ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
-Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń znanych jako [[peccatulum-gulae|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+{{model pewnosc=80 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
+Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń znanych jako [[peccatulum-gulae|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Objaśnienia spisane dla Kierownika domykają obraz: filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a dziś „Wciąż pewnie krążą po zrujnowanych filiach” — dawne Anomalie firmy wciąż tam są.
 }}
 
 ## Anomalie w Filii D-02
@@ -83,4 +90,19 @@ W [[lobotomy-corporation|L Corp.]] z każdą Anomalią postępowano według prot
 
 {{opracowanie
 Yuri wyjaśnia też: „Przy niektórych Anomaliach… protokół postępowania nakazywał regularnie wyznaczać i składać ofiarę”. Co się dzieje bez ofiary, Yuri nie wie, bo „Protokołu zawsze ściśle przestrzegano”. Po zasypaniu filii pracownicy zaczęli składać ofiary z ludzi i losowali je spośród siebie. [[heathcliff|Heathcliff]] odczytuje z ran, że w końcu pozabijali się nawzajem ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+## Zasypywanie filii
+
+{{dostawa
+:::zapis
+> Lobotomy Corporation wytwarzała energię, wykorzystując istoty zwane Anomaliami.
+> Zgodnie z nazwą firma miała ich najróżniejsze rodzaje: od istot tak dziwacznych i przerażających, że trudno uwierzyć w ich istnienie, po takie, które z pozoru wyglądały zwyczajnie, lecz przy niewłaściwym “postępowaniu” z nimi prowadziły do strasznych skutków.
+> Po upadku większość filii zgodnie z przepisami (zapewne niezwykle szczegółowymi, o których pracownicy nawet dobrze nie wiedzieli) zasypano, zamykając w nich Anomalie razem z pracownikami.
+> Minęło sporo czasu, więc pracownicy w środku zapewne już nie żyją. Ale Anomalie - nie. Wciąż pewnie krążą po zrujnowanych filiach.
+:::
+}}
+
+{{opracowanie
+Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporation]] potwierdzają wprost to, co [[yuri|Yuri]] relacjonowała z dnia zamknięcia filii: większość [[filie-l-corp|fili]] zasypano „zgodnie z przepisami (zapewne niezwykle szczegółowymi, o których pracownicy nawet dobrze nie wiedzieli)”, zamykając w nich Anomalie razem z pracownikami — tymi, którzy najpierw losowali z siebie ofiary dla Anomalii, a w końcu się pozabijali ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[twoja-kolej-losowac|Twoja kolej losować]]). Anomalie nie: „Wciąż pewnie krążą po zrujnowanych filiach.” — w zgodzie ze słowami [[faust|Faust]], że „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Dostrzegalne jest też echo protokołu: ostrzeżenie, że przy „niewłaściwym “postępowaniu” z nimi prowadziły do strasznych skutków”, rezonuje z protokołem postępowania, który pracownicy „wkuwali na pamięć do znudzenia” ([[yuri|Yuri]]).
 }}

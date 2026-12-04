@@ -1,0 +1,70 @@
+---
+typ: scena
+slug: tak-wyglada-sztuka
+tytul: Tak wygląda sztuka
+epizod: performans
+numer_sceny: "2-9a"
+kolejnosc: 48
+streszczenie: "Ryōshū, mając dość guzdrania, pożycza od Yi Sanga sztylet „na zawsze” i ciska nim dokładnie w mocowanie żyrandola; choć odkąd została Grzesznicą utraciła część dawnej siły, kołyszący się żyrandol „nie mogąc znieść takiego wstydu” rozsypuje się w okruchy, a ochroniarze sali dają nogi."
+zapis: rozgrywka/zapisy/2026-12-04-077-canto-ii-niekochajaca-etap-2-9.md
+postacie: [dante, ryoshu, yi-sang, ishmael]
+dzielnice: [dystrykt-10]
+miejsca: [kasyno-poziom-1]
+frakcje: [limbus-company, j-corp]
+watki: [skarb-u-kresu-piekla]
+sekcje_analizy:
+  - "Tak wygląda sztuka → Tak wygląda sztuka"
+tagi: [kasyno, j-corp, canto-ii, ryoshu, sztylet]
+utworzono: 2026-12-04
+---
+
+## Treść sceny
+
+{{dostawa
+### Tak wygląda sztuka
+
+:::zapis
+### Etap 2-9 · Performans
+
+*Miejsce: Kasyno - poziom 1*
+
+> Niezłomne postanowienie rozwiało się w okamgnieniu, a operacja pięknie się posypała. Przed nami jeszcze wiele przeszkód, a tymczasem wpadliśmy w oko ochronie kasyna.
+
+*— Przed walką —*
+
+#### Kasyno - poziom 1
+
+**Ryōshū:** Nie mogę patrzeć na to guzdranie.
+**Ryōshū:** Jak długo jeszcze będziecie się użerać z tą zbieraniną gnojków?
+**Ishmael:** Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.
+Ryōshū, usłyszawszy słowa Ishmael, pokręciła głową z miną, która mówiła: patrz i ucz się.
+**Ryōshū:** …Tak wygląda sztuka.
+**Ryōshū:** Ty. Daj no ten nóż.
+**Yi Sang:** Wolno pani zabrać go na zawsze.
+**Yi Sang:** Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.
+**Ryōshū:** Dzięki.
+Ryōshū wzięła sztylet Yi Sanga i cisnęła nim prosto w górę.
+Sztylet trafił dokładnie w mocowanie żyrandola, który natychmiast zaczął się niebezpiecznie kołysać.
+Tak… Ryōshū, odkąd została Grzesznicą, utraciła część dawnej siły.
+Mimo to wciąż była mistrzynią ostrza, która bez trudu przecinała choćby żelazo.
+Choć moje słowa traktowała z mniejszym poważaniem niż przeżutą i wyplutą gumę, cóż, nie miało to znaczenia.
+Wszystkie spojrzenia zwróciły się ku przekrzywionemu, kołyszącemu się żyrandolowi…
+który, nie mogąc znieść takiego wstydu, w końcu…
+**Yi Sang:** Ulotnie… w okruchy się rozsypuje.
+**Wyprężony ochroniarz kasyna** (*Lombard J Corp.*): Hę?
+**Szef ochrony kasyna** (*Lombard J Corp.*): U… uciekać!
+ŁUBUDU!
+:::
+}}
+
+## Analiza
+
+{{opracowanie
+### Tak wygląda sztuka
+
+Rozgardiasz spierania się z ochroną kończy [[ryoshu|Ryōshū]]: „Nie mogę patrzeć na to guzdranie.”. [[ishmael|Ishmael]] kwituje, że „Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.”, a Ryōshū odpowiada pokręceniem głowy z miną „patrz i ucz się” — i prosi [[yi-sang|Yi Sanga]] o sztylet, który ten oddaje bez żalu („Wolno pani zabrać go na zawsze.”, „Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.”). Narracja podkreśla celność: „Sztylet trafił dokładnie w mocowanie żyrandola”, mimo że odkąd została Grzesznicą, „utraciła część dawnej siły” — wciąż jednak „była mistrzynią ostrza, która bez trudu przecinała choćby żelazo”. Kołyszący się żyrandol, „nie mogąc znieść takiego wstydu, w końcu…” rozsypuje się w okruchy ([[yi-sang|Yi Sang]]: „Ulotnie… w okruchy się rozsypuje.”), a ochrona sali krzyczy o ucieczkę ([[performans|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy rzut na żyrandol był zaplanowanym atakiem, czy czystym performansem?"
+Za zaplanowanym atakiem przemawia celność („Sztylet trafił dokładnie w mocowanie żyrandola”) i panika, którą wywołał u ochroniarzy („U… uciekać!”). Przeciw temu — przebieg: żyrandol kręci się dopóty, „nie mogąc znieść takiego wstydu”, a jego upadek na środek pola bitwy niczego nie rozstrzyga („Nic więcej się nie wydarzyło.”); Gregor ocenia zresztą, że „Dopiero co to wymyśliłaś, co?”. Najpewniej Ryōshū wymierzyła celowo, lecz artystyczny popis przeważył nad taktyką — stąd jej jedynie: „…Tak wygląda sztuka.”
+}}

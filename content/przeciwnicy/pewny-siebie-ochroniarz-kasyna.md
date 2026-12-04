@@ -30,4 +30,5 @@ Pewny siebie ochroniarz kasyna to drugi z ochroniarzy pilnujących sali kasyna w
 
 {{opracowanie
 - [[automaty-do-gry|Automaty do gry]] — na pierwszym poziomie kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]): dwóch jako wsparcie u boku Wyprężonych ochroniarzy kasyna.
+- [[performans|Performans]] — znów przy pierwszym poziomie kasyna ([[kasyno-poziom-1|Kasyno — poziom 1]]): wśród wsparcia ochrony sali ([[tak-wyglada-sztuka|Tak wygląda sztuka]]).
 }}
