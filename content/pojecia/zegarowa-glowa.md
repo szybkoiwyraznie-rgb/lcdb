@@ -39,3 +39,7 @@ W Etapie 1-7 [[faust|Faust]] odpowiada na myśl Dantego („Czy to nie to samo?�
 {{opracowanie
 Grzesznicy rozumieją Dantego, ale inni słyszą tylko zegar. W filii Hopkins dziwi się: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Dante pociesza Yuri, wie, że „Yuri słyszy tylko tykanie”, ale „starałem się, jak mogłem, żeby to do niej dotarło”. Yuri odpowiada: „…Wiem” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
+
+{{opracowanie
+Na [[kasyno-poziom-2|drugim poziomie kasyna]] zegarowa głowa przykuje uwagę nawet [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]]: widzi on wskazówki i pyta „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Dla obcych głowa Dantego czyta się więc jak tarcza zegara — z dwiema wskazówkami, których role można od siebie odróżnić ([[ukrece-kark|U.K. — Ukręcę kark]]).
+}}

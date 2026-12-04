@@ -106,3 +106,9 @@ Yuri wyjaśnia też: „Przy niektórych Anomaliach… protokół postępowania 
 {{opracowanie
 Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporation]] potwierdzają wprost to, co [[yuri|Yuri]] relacjonowała z dnia zamknięcia filii: większość [[filie-l-corp|fili]] zasypano „zgodnie z przepisami (zapewne niezwykle szczegółowymi, o których pracownicy nawet dobrze nie wiedzieli)”, zamykając w nich Anomalie razem z pracownikami — tymi, którzy najpierw losowali z siebie ofiary dla Anomalii, a w końcu się pozabijali ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[twoja-kolej-losowac|Twoja kolej losować]]). Anomalie nie: „Wciąż pewnie krążą po zrujnowanych filiach.” — w zgodzie ze słowami [[faust|Faust]], że „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Dostrzegalne jest też echo protokołu: ostrzeżenie, że przy „niewłaściwym “postępowaniu” z nimi prowadziły do strasznych skutków”, rezonuje z protokołem postępowania, który pracownicy „wkuwali na pamięć do znudzenia” ([[yuri|Yuri]]).
 }}
+
+## Broń i pancerze z wnętrza
+
+{{opracowanie
+Hasło o [[ego|E.G.O]] z zestawienia dostawy Etapów 2-10 i 2-11 dopowiada, co [[lobotomy-corporation|Lobotomy Corporation]] potrafiła zrobić z Anomaliami obok energii: dysponowała „technologią pozyskiwania z Anomalii broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza” — technologią, która „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. Anomalia była więc dla firmy czymś więcej niż źródłem [[enkefalina|Enkefaliny]]: jej wnętrze dawało się wyciągnąć na zewnątrz jako broń i pancerz ([[uk-2|U.K. 2]]).
+}}
