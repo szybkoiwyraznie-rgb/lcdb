@@ -16,24 +16,30 @@ test('sieć biegnie od karty do tego, o czym karta deklaruje, że jest — nie w
     karta('d', 'frakcja'),
     karta('e', 'miejsce'),
   ];
-  const { sasiedzi } = zbudujSiecPowiazan(strony);
+  const { deklaruje, roszczenia } = zbudujSiecPowiazan(strony);
   // a deklaruje c polem-relacji; wikilink narracyjny z opracowania NIE buduje krawędzi
-  assert.deepEqual([...sasiedzi.get('a')], ['c']);
+  assert.deepEqual([...deklaruje.get('a')], ['c']);
   // b deklaruje a swoją frakcją (b→a); zwrotnie a NIE dostaje b — nawigacja nie wchodzi do sieci
-  assert.deepEqual([...sasiedzi.get('b')], ['a']);
-  assert.deepEqual([...sasiedzi.get('c')], ['d']);
-  assert.deepEqual([...sasiedzi.get('e')], []);
-  assert.ok(!sasiedzi.has('nieistniejacy'));
+  assert.deepEqual([...deklaruje.get('b')], ['a']);
+  assert.deepEqual([...deklaruje.get('c')], ['d']);
+  assert.deepEqual([...deklaruje.get('e')], []);
+  assert.ok(!deklaruje.has('nieistniejacy'));
+  // bez bloków hipotez nikt o nikim nie roszczy
+  assert.ok([...roszczenia.values()].every((r) => r.size === 0));
 });
 
-test('wikilink z bloku hipotez {{model}} buduje krawędź — twierdzenie karty o [[x]]', () => {
+test('wikilink z bloku hipotez {{model}} buduje krawędź w obie strony — twierdzenie karty o [[x]]', () => {
   const strony = [
     karta('a', 'pojecie', '{{model pewnosc=60 pytanie="Co z [[b]]?"\nPoszlaki o [[b]] i [[nieistniejacy]].\n}}'),
     karta('b', 'postac'),
   ];
-  const { sasiedzi } = zbudujSiecPowiazan(strony);
-  assert.deepEqual([...sasiedzi.get('a')], ['b']);
-  assert.deepEqual([...sasiedzi.get('b')], []);
+  const { deklaruje, roszczenia } = zbudujSiecPowiazan(strony);
+  assert.deepEqual([...deklaruje.get('a')], ['b']);
+  assert.deepEqual([...roszczenia.get('b')], ['a']);
+  // zmiana b (tematu hipotezy) wciąga na listę roszczącą kartę a, choć b nie deklaruje a
+  const wynik = kwerendaPowiazan(strony, ['b'], {});
+  assert.deepEqual(wynik.map((w) => w.slug).sort(), ['a', 'b']);
+  assert.deepEqual(wynik.find((w) => w.slug === 'a').sciezka, ['b']);
 });
 
 test('kwerenda obchodzi sieć BFS-em do zadanej głębokości i zapisuje ścieżki', () => {

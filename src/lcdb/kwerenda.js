@@ -26,34 +26,40 @@ export const WYZWISKA_POWIAZAN = new Set(['rozdzial', 'epizod', 'watek', 'dzienn
 export const GLEBOKOSC_KWERENDY = 1;
 
 /**
- * Sieć powiązań kart: `Map<slug, Set<slug>>` z **powiązań deklaratywnych** — pól-relacji (ADR 0010)
- * i wikilinków z bloków hipotez (`{{model …}}`, ADR 0030). Krawędź biegnie od karty do tego,
- * **o czym karta deklaruje, że jest** (relacje prowadzone są w kronice dwustronnie dla nawigacji,
- * ale kwerenda idzie tylko w tę jedną stronę: zmiana karty może dezaktualizować to, co karta
- * deklaruje — nie to, co o niej piszą cudze karty; kto o niej pisze, widać w odnośnikach kroniki).
- * Wikilinki narracyjne z opracowań nie budują krawędzi: streszczają to samo, co pola, a karta
- * protagonisty łączyłaby się w ten sposób ze setką scen naraz i kwerenda robiłaby się szumem
- * zamiast listą roboczą (ADR 0033). Slugi bez karty w `content/` są pomijane.
+ * Sieć powiązań kart w dwóch mapach:
+ *  - `deklaruje`: `Map<slug, Set<slug>>` — **o czym karta deklaruje, że jest**: pola-relacji
+ *    (ADR 0010) i wikilinki z bloków hipotez (`{{model …}}`, ADR 0030). Krawędź skierowana:
+ *    zmiana karty może dezaktualizować jej deklaracje; kto wypisuje ją w polach, nie wchodzi
+ *    na listę (sceny wyliczają postacie nawigacyjnie — pełny zwrot to szum, ADR 0033).
+ *  - `roszczenia`: `Map<slug, Set<slug>>` — **kto roszczy coś o tym węźle**: karty, których
+ *    bloki hipotez wikilinkują ten slug. Hipoteza to twierdzenie o celu, więc działa w obie
+ *    strony: gdy zmienia się karta albo jej temat, roszczenie może być do dogaszania
+ *    (LESSONS 1.6b). Wikilinki narracyjne z opracowań nie budują krawędzi: streszczają to
+ *    samo, co pola, a karta protagonisty łączyłaby się ze setką scen naraz.
+ * Slugi bez karty w `content/` są pomijane.
  */
 export function zbudujSiecPowiazan(strony) {
   const stronyWGSluga = new Map((strony ?? []).filter((s) => s?.slug).map((s) => [s.slug, s]));
-  const sasiedzi = new Map([...stronyWGSluga.keys()].map((k) => [k, new Set()]));
+  const deklaruje = new Map([...stronyWGSluga.keys()].map((k) => [k, new Set()]));
+  const roszczenia = new Map([...stronyWGSluga.keys()].map((k) => [k, new Set()]));
   for (const s of stronyWGSluga.values()) {
-    const moja = sasiedzi.get(s.slug);
+    const moja = deklaruje.get(s.slug);
     for (const [pole, spec] of Object.entries(POLA_RELACJI)) {
       const wartosc = s[pole];
       if (!wartosc) continue;
       const cele = spec.wiele ? (Array.isArray(wartosc) ? wartosc : [wartosc]) : [wartosc];
-      for (const cel of cele) if (cel !== s.slug && sasiedzi.has(cel)) moja.add(cel);
+      for (const cel of cele) if (cel !== s.slug && deklaruje.has(cel)) moja.add(cel);
     }
     for (const blok of wytnijBloki(s.body ?? '')) {
       if (blok.pochodzenie !== 'model') continue;
       for (const l of parseWikilinks(blok.tresc ?? '')) {
-        if (l.slug !== s.slug && sasiedzi.has(l.slug)) moja.add(l.slug);
+        if (l.slug === s.slug || !deklaruje.has(l.slug)) continue;
+        moja.add(l.slug);
+        roszczenia.get(l.slug).add(s.slug);
       }
     }
   }
-  return { sasiedzi, strony: stronyWGSluga };
+  return { deklaruje, roszczenia, strony: stronyWGSluga };
 }
 
 /** Najświeższy wpis `interpretacje:` karty → data albo `null`. */
@@ -70,7 +76,7 @@ function ostatniaInterpretacja(strona) {
  * `null` przy dystansie 0). Zmienione slugi bez karty w `content/` są pomijane.
  */
 export function kwerendaPowiazan(strony, zmienione = [], { glebokosc = GLEBOKOSC_KWERENDY } = {}) {
-  const { sasiedzi, strony: stronyWGSluga } = zbudujSiecPowiazan(strony);
+  const { deklaruje, roszczenia, strony: stronyWGSluga } = zbudujSiecPowiazan(strony);
   const wynik = new Map();
   const kolejka = [];
 
@@ -85,8 +91,12 @@ export function kwerendaPowiazan(strony, zmienione = [], { glebokosc = GLEBOKOSC
     const slug = kolejka.shift();
     const wpis = wynik.get(slug);
     if (wpis.dystans >= glebokosc) continue;
-    if (WYZWISKA_POWIAZAN.has(wpis.typ)) continue;
-    for (const sasiad of [...(sasiedzi.get(slug) ?? [])].sort()) {
+    // Roszczenia (kto ma hipotezę o tym węźle) wchodzą zawsze — to właśnie one rotują, gdy
+    // węzeł się zmienia. Deklaracje (pola-relacji) rozszerzają zasięg tylko z kart merytorycznych:
+    // wyzwiska (rozdział, epizod, wątek) wymagają sprawdzenia same, ale nie prowadzą dalej (ADR 0033).
+    const sasiadowie = new Set(roszczenia.get(slug) ?? []);
+    if (!WYZWISKA_POWIAZAN.has(wpis.typ)) for (const s of deklaruje.get(slug) ?? []) sasiadowie.add(s);
+    for (const sasiad of [...sasiadowie].sort()) {
       if (wynik.has(sasiad)) continue;
       const s = stronyWGSluga.get(sasiad);
       wynik.set(sasiad, {

@@ -82,7 +82,7 @@ npm run kwerenda -- --od <commit-przed-dostawą> --zapisz docs/audits/RRRR-MM-DD
 - Jeśli nowa scena rozstrzygnęła, zawęziła lub obaliła wcześniejszy blok `{{model pewnosc=…}}`, najpierw przekopiuj jego **dosłowne dotychczasowe brzmienie** do listy `interpretacje:` we frontmatterze (`data: "RRRR-MM-DD GG:MM"`, `fragment: "<Tytuł sekcji ##>"`, `zmiana: "…"`, `pewnosc_poprzedniego: …`, `poprzednio: |`), a dopiero potem zaktualizuj treść sekcji (ADR 0007).
 - Hipotezy nie są obowiązkowe: scena bez otwartej kwestii do przewidzenia nie dostaje hipotezy „na ilość". Nowa hipoteza obok starej, która pyta o to samo — zamiast rewidować starą — to błąd (LESSONS 1.6b).
 - Gdy przegląd stwierdzi, że dostawa zmienia kolejny węzeł, edytuj go i **ponów kwerendę** od nowego commitu — sieć pogłębia się tylko tam, gdzie zmiana faktycznie zaszła.
-- Znamiona DONE wypełnia dopiero `npm run kwerenda -- --sprawdz docs/audits/<plik>.md` z kodem 0: żaden węzeł nie zostaje bez werdyktu.
+- Znamiona DONE wypełnia dopiero `npm run kwerenda -- --sprawdz docs/audits/<plik>.md` z kodem 0: żaden węzeł nie zostaje bez werdyktu, a domknięcie sieci od zapisanego zakresu zmian jest pokryte w całości (punkt stały). Ponowne `--zapisz` na tym samym pliku dopisuje tylko nowe węzły i zachowuje nadane werdykty.
 
 ### Krok 6 — Przesuń granicę fabuły i dopisz dziennik
 - Ustaw `ostatnia_scena` w `rozgrywka/postep.json` na slug ostatniej opracowanej sceny.

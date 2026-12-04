@@ -56,7 +56,16 @@ function werdyktyZAudytu(plik) {
   return {
     zamkniete: pozycje.filter((m) => m[1].toLowerCase() === 'x').map((m) => m[2]),
     otwarte: pozycje.filter((m) => m[1] === ' ').map((m) => m[2]),
+    wszystkie: pozycje.map((m) => m[2]),
   };
+}
+
+/** Slugi zmienionych kart z nagłówka audytu (`Zakres zmian: … zmienione karty: \`a\`, \`b\` …`). */
+function zmienioneZAudytu(plik) {
+  const tekst = fs.readFileSync(plik, 'utf8');
+  const linia = tekst.split('\n').find((l) => l.includes('Zakres zmian:') && l.includes('zmienione karty:'));
+  const m = linia?.match(/zmienione karty: (.+?) ·/) ?? linia?.match(/zmienione karty: (.+)$/);
+  return [...(m?.[1] ?? '').matchAll(/`([a-z0-9-]+)`/g)].map((x) => x[1]);
 }
 
 const sprawdz = opcja('--sprawdz');
@@ -65,14 +74,29 @@ if (sprawdz) {
     console.error(`✗ brak pliku audytu ${sprawdz}`);
     process.exit(1);
   }
-  const { zamkniete, otwarte } = werdyktyZAudytu(sprawdz);
+  const { zamkniete, otwarte, wszystkie } = werdyktyZAudytu(sprawdz);
   console.log(`Audyt ${sprawdz}: ${zamkniete.length} zamkniętych, ${otwarte.length} otwartych.`);
   for (const slug of otwarte.slice(0, 20)) console.log(`  · do sprawdzenia: ${slug}`);
+  // Punkt stały (ADR 0033): domknięcie sieci od zapisanego zakresu zmian musi mieć checkbox na
+  // każdym węźle. Nowe powiązania w treści (albo zmiany dopisane po audycie) widać od razu.
+  const zmienione = zmienioneZAudytu(sprawdz);
+  if (zmienione.length > 0) {
+    const zamkniecie = kwerendaPowiazan(wczytajStrony({ root: ROOT }), zmienione, { glebokosc: Number(opcja('--glebokosc') ?? GLEBOKOSC_KWERENDY) });
+    const brakujace = zamkniecie.filter((w) => !wszystkie.includes(w.slug)).map((w) => w.slug);
+    if (brakujace.length > 0) {
+      console.log(`\n✗ sieć urosła od zapisu audytu: ${brakujace.length} węzł(y) bez checkboxa:`);
+      for (const slug of brakujace.slice(0, 20)) console.log(`  · ${slug}`);
+      console.log('Ponów `npm run kwerenda -- --od <commit> --zapisz ' + sprawdz + '` i nadaj werdykty (ADR 0033).');
+      process.exit(1);
+    }
+    const nadmiarowe = wszystkie.filter((s) => !zamkniecie.some((w) => w.slug === s));
+    if (nadmiarowe.length > 0) console.log(`(informacyjnie: ${nadmiarowe.length} checkbox(ów) poza bieżącym domknięciem sieci — zostają jako nadgorliwe)`);
+  }
   if (otwarte.length > 0) {
     console.log(`✗ kwerenda niekompletna — DONE dopiero po werdykcie na każdym węźle (ADR 0033).`);
     process.exit(1);
   }
-  console.log('✓ kwerenda kompletna — wszystkie węzły mają werdykt (DONE).');
+  console.log('✓ kwerenda kompletna — wszystkie węzły mają werdykt, sieć pokryta w całości (punkt stały, DONE).');
   process.exit(0);
 }
 
@@ -121,6 +145,21 @@ if (zapisz) {
     raport,
     '',
   ].join('\n');
-  fs.writeFileSync(plik, naglowek);
-  console.log(`\n✓ szkielet audytu: ${path.relative(ROOT, plik)}`);
+  if (fs.existsSync(plik)) {
+    // Tryb scalania (punkt stały, ADR 0033): istniejące węzły z werdyktami zostają nietknięte,
+    // dopisujemy tylko bloki NOWYCH węzłów; nagłówek dostaje bieżący zakres zmian.
+    const stary = fs.readFileSync(plik, 'utf8');
+    const istniejace = new Set([...stary.matchAll(/^- \[(?: |x|X)\] `([a-z0-9-]+)`/gm)].map((m) => m[1]));
+    const noweBloki = wiersze.filter((_, i) => !istniejace.has(wpisy[i].slug));
+    const liniaZakresu = stary.split('\n').findIndex((l) => l.includes('Zakres zmian:'));
+    const nowyZakres = `Zakres zmian: \`${doZakresu ? `${od}..${doZakresu}` : `od ${od}`}\` · zmienione karty: ${zmienione.map((s) => `\`${s}\``).join(', ')} · głębokość: ${glebokosc} (ADR 0033).`;
+    const zlepek = liniaZakresu >= 0
+      ? stary.split('\n').map((l, i) => (i === liniaZakresu ? nowyZakres : l)).join('\n').trimEnd() + '\n\n' + noweBloki.join('\n\n') + '\n'
+      : naglowek;
+    fs.writeFileSync(plik, zlepek);
+    console.log(`\n✓ audyt zaktualizowany: ${path.relative(ROOT, plik)} — dopisano ${noweBloki.length} now(ych/y) węzł(y), zachowano ${istniejace.size} checkbox(ów) z werdyktami.`);
+  } else {
+    fs.writeFileSync(plik, naglowek);
+    console.log(`\n✓ szkielet audytu: ${path.relative(ROOT, plik)}`);
+  }
 }
