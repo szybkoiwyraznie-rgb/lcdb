@@ -136,6 +136,10 @@ Ma dość „gadać i tkwić na pierwszym poziomie”: wyprzedza plan i wywrzesz
 Obserwuje tańczącego ze szlochem gościa: „A to znowu co…?”, a o parkiecie mówi bez ogłady: „na balach nadeptałem już na nogi niejednemu nadętemu sztywniakowi”. Ishmael przywoła później jego „pastwiska” nad Sinclairem — „te wszystkie dni, kiedy ten tam Heathcliff tylko się nad tobą pastwił…” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Powitania [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie kasyna]] nie odsyła: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!” ([[serdeczne-powitanie|Serdeczne powitanie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

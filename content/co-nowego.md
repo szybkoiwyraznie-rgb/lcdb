@@ -1,3 +1,9 @@
+## 2026-12-04 — Serdeczne powitanie na poziomie 3
+
+Popis [[sinclair|Sinclaira]] prowadzi drużynę „bez szwanku” na [[kasyno-poziom-3|trzeci poziom kasyna]], gdzie od progu wita ją „inna organizacja, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipa Tieqiu]]. Ich powitanie brzmi jak wyrok: „Kto tu będzie fikał, temu ino gnaty akrobatycznie powykręcamy”, a z powycinanych palców mają wyjść „kamienie do madżonga”. [[heathcliff|Heathcliff]] odpowiada w samym ich tonie: „Nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!”, a [[ishmael|Ishmael]] tylko wzdycha: „Uch… Ale serdeczne powitanie.” ([[serdeczne-powitanie|Serdeczne powitanie]]; [[powitanie-2|Powitanie 2]]).
+
+Objaśnienia z tej samej porcji dopowiadają, jak się zostaje Fikserem w Mieście: „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu”, na wyższy stopień awansuje się przez „gromadzenie osiągnięć”, a biura „szybko powstają i równie szybko znikają” — „biur jest tyle, ilu Fikserów” ([[fikserzy|Fikserzy]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+
 ## 2026-12-04 — Porywający taniec, kult zabawy na poziomie 2
 
 „Zasady” [[los-mariachis|Los Mariachis]] okazują się kultem zabawy: „Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec” ([[zwawy-mariachi|Żwawy mariachi]]), a szlochającego gościa kasyna groźbą „imprezy z gościem w roli piniaty” zmuszają do tańca z marakasami — wciąż szlochając. Lekcja [[don-quixote|Don Quixote]] przegrywa z „brakiem szczerości”: „Taniec to okno duszy.” ([[sublimacja|Sublimacja]]).

@@ -168,6 +168,10 @@ Wyrzuca Ryōshū i wspólnikom, że „Zwykle ci, co tak gadają, nie mają żad
 Podpowiada drogę przez poziom 2: „potrzebujemy chyba tańca tak porywającego, że poruszy ich serca.” — „Sama nie wierzę, że to mówię”. Dla siebie ma tylko: „Pół życia spędziłam na statku.”, a Sinclaira krzepi wspomnieniem dni, „kiedy ten tam Heathcliff tylko się nad tobą pastwił…” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Gościnę [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie kasyna]] przyjmuje jednym westchnieniem: „Uch… Ale serdeczne powitanie.” — groźby o wykręcanych gnatach i kamieniach do madżonga nie wyciągają od niej ani słowa więcej ([[serdeczne-powitanie|Serdeczne powitanie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

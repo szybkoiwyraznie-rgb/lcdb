@@ -155,6 +155,10 @@ Na [[kasyno-poziom-2|drugim poziomie kasyna]] to jego zegarowa głowa staje się
 Poziom 2 przyjmuje drużynę radością i „dziwnymi instrumentami” na stołach; na pytanie o „imprezę z piniatą” odpowiada: „Nie wiem i nie chcę wiedzieć…”. Po walce szuka tancerza i chowa się za pamięcią: „Taniec…? Nawet nie wiem, co to takiego” — „utrata pamięci okazywała się doprawdy wyjątkowo poręczną wymówką”, choć „nie zapomniałem aż tego, czym jest taniec”. Po występie Sinclaira ciekawi go, „jakie burze przeszedł ten wychuchany panicz”, ale postanawia dowiadywać się wszystkiego „powoli” — i ruszają na poziom 3 ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Popis Sinclaira wprowadza drużynę „bez szwanku” na [[kasyno-poziom-3|trzeci poziom kasyna]], gdzie czeka już powitanie „innej organizacji, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipy Tieqiu]]: zapowiedzi gnatów „akrobatycznie powykręcanych” i „kamieni do madżonga” z powycinanych palców ([[serdeczne-powitanie|Serdeczne powitanie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

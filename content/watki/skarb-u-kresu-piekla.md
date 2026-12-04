@@ -78,3 +78,9 @@ W Etapie 1-9 Grzesznicy stają u wejścia do pierwszej [[filie-l-corp|filii]]: �
 {{opracowanie
 W finale [[etap-filia-d-02|Filii D-02]] pierwsza Złota Gałąź wyłania się dopiero po przejściu [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] i śmierci [[yuri|Yuri]], lecz zanim Grzesznicy zdołają ją podnieść, przejmuje ją grupa [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). [[vergilius|Vergilius]] wyznacza wtedy drugi cel w [[dystrykt-10|Dystrykcie 10]]: Gałąź ukrytą w [[podziemia-kasyna|podziemiach kasyna]] w [[j-corp|J Corp.]], gdzie [[faust|Faust]] przyznaje, że pierwsze zadanie od początku zakładało porażkę, a oddział wspólnie z [[saude|Saude]] i [[effie|Effiem]] z [[lcc|LCCB]] przebija się przez [[gang-tingtang|gang Tingtang]] na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[punkt-zbiorki|Punkt zbiórki]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
+
+## Trzeci poziom kasyna
+
+{{opracowanie
+Droga do skarbu w podziemiach kasyna prowadzi piętro wyżej: popis Sinclaira otwiera drużynie [[kasyno-poziom-3|trzeci poziom]], a tam wita ją już „inna organizacja, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipa Tieqiu]]. Pierwsza fala łączy jej członków z ochroną sali, w drugiej ekipa walczy sama ([[powitanie|Powitanie]]; [[powitanie-2|Powitanie 2]]).
+}}

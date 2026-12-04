@@ -60,6 +60,21 @@ W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szcz
 Po upadku [[lobotomy-corporation|L Corp.]] zrujnowane [[filie-l-corp|filie]] przyciągają zarówno Syndykaty, jak i [[fikserzy|Fikserów]] spragnionych szybkiego zarobku: [[ishmael|Ishmael]] wspomina, że krążą wśród nich hasła „Lobotomy Dream” i „Enkephalin Rush”, a wielu przypłaca takie wyprawy życiem na pierwszym piętrze ([[smrod-z-podziemi|Smród z podziemi]]). Na drugim biegunie fachu stoi [[vergilius|Vergilius]]: w drodze do [[j-corp|J Corp.]] [[don-quixote|Don Quixote]] wspomina dzień swojego zwerbowania jako zaszczyt wezwania „przez samego Barwnego Fiksera, Szkarłatne Spojrzenie!” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+## Licencja, stopnie i osiągnięcia
+
+{{dostawa
+:::zapis
+> Fikserami nazywa się tych, którzy zawodowo rozwiązują niezliczone sprawy dziejące się w Mieście i równie liczne zlecenia.
+> Rzecz jasna, nie zostaje się Fikserem, samemu się tak nazywając: licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu.
+> Na zdobyciu licencji się nie kończy. Aby z najniższego szczebla awansować na wyższy stopień, trzeba gromadzić osiągnięcia. (Oczywiście są i tacy, których to nie interesuje).
+> Fikserzy istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem.
+:::
+}}
+
+{{opracowanie
+Objaśnienia dopowiadają, jak się zostaje Fikserem: „nie zostaje się Fikserem, samemu się tak nazywając”, bo „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu” — pełną hierarchię nad biurami opisuje karta [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]. Awans z „najniższego szczebla” na „wyższy stopień” wymaga „gromadzić osiągnięcia”; ósmy stopień [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkinsa]], który [[vergilius|Vergilius]] zalicza do „popychadeł z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]), okazuje się więc podłogą tej drabiny — i podłogą, na której są „i tacy, których to nie interesuje”. Ostatnie zdanie — Fikserzy „istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem” — kładzie kres staremu sporowi między [[don-quixote|Don Quixote]] o „woń szlachetnych bohaterów” a [[ishmael|Ishmaelem]] o „marną pensyjkę”.
+}}
+
 {{model pewnosc=80 pytanie="Co oznacza miano Barwnego Fiksera przy przydomku Szkarłatne Spojrzenie?"
 Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 8. stopnia”), które [[vergilius|Vergilius]] lekceważąco zalicza do samego dołu hierarchii ([[slowko-na-stronie|Słówko na stronie]]). Jego własnego przydomku Szkarłatne Spojrzenie ze czcią lub respektem używali dotąd [[pantera|Pantera]] w prologu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) oraz [[hopkins|Hopkins]] pod filią ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a teraz [[don-quixote|Don Quixote]] łączy go wprost z tytułem „Barwnego Fiksera” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Wszystko wskazuje na to, że najwybitniejsi Fikserzy w Mieście otrzymują osobny tytuł oparty na barwie — stąd szkarłat w mianie Vergiliusa.
 }}
