@@ -72,10 +72,17 @@ Przejrzyj każdą postać, frakcję, dzielnicę, miejsce, pojęcie i wątek wyst
 - Postać ma stały szkielet: Grzesznik `Portret` → `Akta Grzesznika` → `Podróż` → `Relacje` → `Pierwowzór` (ADR 0023), każda inna postać `Portret` → `Podróż` → `Relacje` → `W notatkach Dantego` → `Imię` (ADR 0024). Nowa scena dopisuje akapit do podsekcji `### <oznaczenie rozdziału>` w `Podróży`, a nie nowy boks. Pierwszy akapit podsekcji jest zajawką na karcie (ADR 0028). Dosłowne `{{dostawa}}` wolno postawić tylko w aktach albo w notatkach Dantego. Pilnują tego bramy `sprawdzSzkieletGrzesznika` i `sprawdzSzkieletPostaci`.
 - Przy materiałach pozadialogowych (*Notatki Dantego*, *Logi obserwacyjne Anomalii*, *Akta Grzeszników*, *Opowieści Tożsamości ze Światów Lustrzanych*, *E.G.O*) wydobądź biografię, prawa świata i symbolikę, **odrzucając wszelką mechanikę liczbową** (ADR 0013).
 
-### Krok 5 — Zrewiduj dotychczasowe hipotezy (`interpretacje:`)
-Sprawdź widoki powiązanych postaci i wątków (`wszystkieHipotezy`):
+### Krok 5 — Kwerenda powiązań i rewizja hipotez (`interpretacje:`)
+Zbudowane karty zmieniają wiedzę o tematach, o których mówią inne karty. Od każdej zmiany biegnie kwerenda powiązań (ADR 0033):
+```bash
+npm run kwerenda -- --od <commit-przed-dostawą> --zapisz docs/audits/RRRR-MM-DD-kwerenda-<temat>.md
+```
+- Lista obejmuje (domyślnie jeden krok od każdej zmiany) karty osiągalne po powiązaniach deklaratywnych: pola-relacji i wikilinki z hipotez. Węzły strukturalne (rozdział, epizod, wątek) wymagają sprawdzenia same, ale nie rozszerzają zasięgu.
+- **Na każdym węźle** zapisz werdykt w pliku audytu (zamknij pole `- [ ]`). Węzły z hipotezami albo `interpretacje:` wymagają werdyktu jawnego: aktualizacji albo „bez zmian — dostawa nic nie zmienia w tym temacie". Pozostałe mogą mieć werdykt grupowy z uzasadnieniem wspólnym.
 - Jeśli nowa scena rozstrzygnęła, zawęziła lub obaliła wcześniejszy blok `{{model pewnosc=…}}`, najpierw przekopiuj jego **dosłowne dotychczasowe brzmienie** do listy `interpretacje:` we frontmatterze (`data: "RRRR-MM-DD GG:MM"`, `fragment: "<Tytuł sekcji ##>"`, `zmiana: "…"`, `pewnosc_poprzedniego: …`, `poprzednio: |`), a dopiero potem zaktualizuj treść sekcji (ADR 0007).
-- Zawsze zadaj sobie pytanie kontrolne: *czy ten wniosek wynika z poznanych dotąd scen, czy podpowiada mi go zewnętrzna pamięć o dalszych losach tej postaci?* Jeśli to drugie — usuń go bez wahania (ADR 0006).
+- Hipotezy nie są obowiązkowe: scena bez otwartej kwestii do przewidzenia nie dostaje hipotezy „na ilość". Nowa hipoteza obok starej, która pyta o to samo — zamiast rewidować starą — to błąd (LESSONS 1.6b).
+- Gdy przegląd stwierdzi, że dostawa zmienia kolejny węzeł, edytuj go i **ponów kwerendę** od nowego commitu — sieć pogłębia się tylko tam, gdzie zmiana faktycznie zaszła.
+- Znamiona DONE wypełnia dopiero `npm run kwerenda -- --sprawdz docs/audits/<plik>.md` z kodem 0: żaden węzeł nie zostaje bez werdyktu.
 
 ### Krok 6 — Przesuń granicę fabuły i dopisz dziennik
 - Ustaw `ostatnia_scena` w `rozgrywka/postep.json` na slug ostatniej opracowanej sceny.

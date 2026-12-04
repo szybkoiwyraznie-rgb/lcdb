@@ -12,6 +12,7 @@
     "start": "node tools/serve.mjs",
     "zapis": "node tools/sprawdz-zapis.mjs",
     "dostawa": "node tools/rozdziel-dostawe.mjs",
+    "kwerenda": "node tools/kwerenda.mjs",
     "dlugosc": "node tools/dlugosc.mjs"
   },
   "engines": {

@@ -48,6 +48,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pułapka:** To samo pytanie `{{model pewnosc=…}}` zapisane naraz w analizie sceny i na karcie wątku pojawia się w widoku `#/hipotezy` dwa razy. Przy następnej rewizji łatwo poprawić tylko jedną kopię.
 - **Zasada:** Hipotezę zapisuj raz, na karcie, której dotyczy najszerzej (zwykle wątek albo pojęcie). Scena odsyła do niej wikilinkiem w `{{opracowanie}}`. Przykład: wycie głodnego Mefiego żyje tylko w wątku `czego-laknie-mephistopheles`.
 
+### 1.6b. Kwerenda powiązań po dostawie: hipotezy się dogasz, nie multiplikuje
+- **Pułapka:** Sesja dokleja po jednej hipotezie do każdej nowej sceny „na odhaczenie", a potem je porzuca — dostawa wnosi nową wiedzę o temacie, a stare hipotezy tego tematu gniją z nieaktualną pewnością. Druga pułapka: nowa hipoteza obok starej, która pyta o to samo.
+- **Zasada:** Hipoteza powstaje tylko tam, gdzie pytanie naprawdę zostało otwarte i coś przewiduje (ADR 0006); to samo pytanie żyje raz, na najszerszej karcie (1.6a). Po każdej dostawie sesja biegnie `npm run kwerenda -- --od <commit-przed-dostawą>` i **na każdym węźle listy** zapisuje werdykt w `docs/audits/…kwerenda…md`: aktualizację (z `interpretacje:` wg 1.6) albo „bez zmian". DONE dostawy = `--sprawdz` zwraca kod 0. Hipotezy w zasięgu zmiany trzeba przejrzeć wszystkie — w tym jest sens kwerendy. Scena bez otwartej kwestii nie dostaje hipotezy „na ilość": ustaloną fabułę piszemy w `{{opracowanie}}` (ADR 0033).
+
 ### 1.7. Wskazówki walki: nazwy tak, mechanika nie
 - **Pułapka:** Objaśnienia sterowania wyglądają na czystą mechanikę i łatwo je wyrzucić w całości — a to w nich po raz pierwszy padają nazwy „Grzesznicy” i „Kierownik”, których dialog Etapu 0-1 nie używa. Odwrotny błąd: wkleić je do treści sceny, razem z „panelem dowodzenia” i „umiejętnościami”.
 - **Zasada:** Archiwizuj je osobno (`…-wskazowki.md`), nie wiąż z żadną sceną, a do kart przenoś tylko nazwy, tytuły i obrazy — z jawnym źródłem w zdaniu i z pierwszeństwem fabuły, gdy ta powie coś innego (ADR 0016).

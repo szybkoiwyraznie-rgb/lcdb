@@ -31,7 +31,7 @@ interpretacje:
 }}
 
 {{opracowanie
-Według [[faust|Faust]] dzisiejsza [[osobliwosc|Osobliwość]] J Corp. wyrosła z technologii chroniącej mieszkańców przed przymusowym wydobywaniem [[moc-zyczen|Mocy Życzeń]], czyli handlu „szczęściem” jak walutą ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]). Przykładem tej Osobliwości jest Kanister życzeń odebrany [[gang-tingtang|gangowi Tingtang]]: pojemnik pożera życzenia ludzi i magazynuje je jako energię w formie jednorazowych naklejek-tatuaży ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+Według [[faust|Faust]] dzisiejsza [[osobliwosc|Osobliwość]] J Corp. wyrosła z technologii chroniącej mieszkańców przed przymusowym wydobywaniem [[moc-zyczen|Mocy Życzeń]], czyli handlu „szczęściem” jak walutą ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]). Przykładem tej Osobliwości jest Kanister życzeń odebrany [[gang-tingtang|gangowi Tingtang]]: pojemnik pożera życzenia ludzi i magazynuje je jako energię w formie jednorazowych naklejek-tatuaży ([[koszule-tingtangowcow|Koszule tingtangowców]]). Handel tym „szczęściem” widać też w samym [[kasyno-poziom-1|kasynie]]: przy wejściu na pierwszy poziom stoi ruletka, na której goście „sprawdzają swoje dzisiejsze szczęście i tracą [[moc-zyczen|Moc Życzeń]] albo ją dostają”, a przy niej przymocowany jest kolejny kanister życzeń ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
 }}
 
 {{model pewnosc=90 pytanie="Czy J Corp. to korporacja, do której należy Dystrykt 10?"

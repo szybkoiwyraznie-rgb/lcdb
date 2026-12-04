@@ -43,9 +43,5 @@ My i nasi przeciwnicy przez dłuższą chwilę gapiliśmy się tępo na żyrando
 {{opracowanie
 ### Zdemolowane kasyno — poziom 1
 
-Antyklimaks performansu: „Z ogłuszającym hukiem z całej siły rąbnął o podłogę… No i tyle. Rąbnął.” — obie strony przez dłuższą chwilę gapią się na spadły żyrandol tępo. Na pytanie [[dante|Dantego]] („Ej, co to miało być?”) [[ryoshu|Ryōshū]] odpowiada jednym słowem: „…Performans.”, [[gregor|Gregor]] dorzuca, że „Dopiero co to wymyśliłaś, co?”, [[sinclair|Sinclair]] szuka dobrej strony („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] ostudza: „…Choć nie wiadomo, jak długo jeszcze.” ([[performans|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
-}}
-
-{{model pewnosc=65 pytanie="Czy performans Ryōshū choć coś zmienił w tej walce?"
-Scena podaje dwa tropy: rzut i huk wywołały u ochroniarzy panikę („U… uciekać!”, „ŁUBUDU!”), ale już w następnym ujęciu „My i nasi przeciwnicy przez dłuższą chwilę gapiliśmy się tępo” — walka trwa dalej, a upadek „na sam środek pola bitwy” niczego nie rozstrzyga. Performans przestraszył przeciwników, lecz nie przerwał starcia; pozostaje znakiem charakteru Ryōshū bardziej niż taktycznym posunięciem.
+Antyklimaks performansu: „Z ogłuszającym hukiem z całej siły rąbnął o podłogę… No i tyle. Rąbnął.” — obie strony przez dłuższą chwilę gapią się na spadły żyrandol tępo. Panika, którą rzut wywołał u ochroniarzy („U… uciekać!”), nie przerwała więc starcia: upadek „na sam środek pola bitwy” niczego nie rozstrzyga, a performans pozostaje znakiem charakteru Ryōshū bardziej niż taktycznym posunięciem. Na pytanie [[dante|Dantego]] („Ej, co to miało być?”) [[ryoshu|Ryōshū]] odpowiada jednym słowem: „…Performans.”, [[gregor|Gregor]] dorzuca, że „Dopiero co to wymyśliłaś, co?”, [[sinclair|Sinclair]] szuka dobrej strony („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] ostudza: „…Choć nie wiadomo, jak długo jeszcze.” ([[performans|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
 }}
