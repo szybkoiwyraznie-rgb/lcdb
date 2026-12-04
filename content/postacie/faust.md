@@ -153,6 +153,10 @@ W kasynie tłumaczy, że „Szczęście działa tu inaczej niż szczęście, jak
 Kwituje wyrzeczenie się planów przez Saude jednym zdaniem: „Późno to pani zrozumiała.” — na co Effie prosi, żeby „w takich chwilach” nic nie mówiła ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
 }}
 
+{{opracowanie
+Wchodząc na [[kasyno-poziom-2|drugi poziom kasyna]], od razu koryguje mapę sali: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.” — organizacją tą okazują się [[los-mariachis|Los Mariachis]], których [[wesoly-mariachi|mariachi]] dopominają się o uśmiech, a od zegarowego Kierownika zaczynają głośniej ([[ukrece-kark|U.K. — Ukręcę kark]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -111,6 +111,10 @@ Wchodzi do kasyna jako jedyna w swoich zwykłych ubraniach („Nie noszę cudzyc
 Ma dość „guzdrania”: pożycza od Yi Sanga sztylet („Wolno pani zabrać go na zawsze.”) i ciska nim dokładnie w mocowanie żyrandola — „…Tak wygląda sztuka.”. Narracja podkreśla, że odkąd została Grzesznicą, utraciła część dawnej siły, lecz „wciąż była mistrzynią ostrza”. Na pytanie o sens rzutu odpowiada jednym słowem: „…Performans.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
 }}
 
+{{opracowanie
+Na [[kasyno-poziom-2|drugim poziomie kasyna]] spojrzenia [[wesoly-mariachi|mariachi]] odbiera jako zapowiedź walki: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.” — skrót, o którym mariachi nie słyszeli („Co to jest U.K.?!”). Gdy zaś ci dostrzegają zegarowe wskazówki [[dante|Dantego]], potwierdza gotowość jednym zdaniem: „Oczywiście. Dante.” ([[ukrece-kark|U.K. — Ukręcę kark]]).
+}}
+
 ## Relacje
 
 {{opracowanie

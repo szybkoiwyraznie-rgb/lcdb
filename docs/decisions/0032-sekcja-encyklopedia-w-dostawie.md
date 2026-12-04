@@ -19,6 +19,8 @@ Dostawa LC_2_6 przyniosła wpis encyklopedii **bez znacznika** — samodzielny b
 
 Dostawa LC_2_7 (2026-12-03) potwierdza: hasło o organizacji — `### Lobotomy Corporation` — trafia na kartę, która jest właścicielem tematu (tu: frakcja `lobotomy-corporation`), a nie na pojęcie. Liczy się właściciel tematu, nie typ strony; bramka pokrycia sprawdza wszystkie karty bez względu na typ.
 
+Dostawa LC_2_10-11 (2026-12-04) przynosi **kilka haseł sklejonych w jednym bloku** — `### E.G.O` tuż nad `### Enkefalina`, bez znacznika i bez `---` między nimi. Blok jako całość nie rozpoznaje się jako encyklopedia (drugi nagłówek psuje regułę „samych cytatów”), więc rozdzielacz dostał ścieżkę ratunkową: sekcja `nieznany`, która składa się wyłącznie z ciągu `### Hasło` + cytatów `> …`, rozpada się na osobne sekcje `encyklopedia`, każde z własnym archiwum. Sekcje rozpoznane innym rodzajem (np. akta z wieloma blokami `###` po znaczniku) ścieżka omija.
+
 ## Konsekwencje
 
 - `npm run dostawa -- <plik> --zapisz` zapisuje sekcje encyklopedii bez zatrzymania; archiwa lądują w `rozgrywka/zapisy/RRRR-MM-DD-NNN-<rdzeń>-encyklopedia.md`.

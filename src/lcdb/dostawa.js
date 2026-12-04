@@ -107,6 +107,36 @@ const RODZAJE_ETAPOWE = new Set(['fabula', 'przeciwnicy', 'wskazowki']);
  * Opcja `etapDomyslny` (np. `'1-11'`): etap, do którego należy dostawa bez żadnego nagłówka etapu
  * (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy). Narzędzie bierze go z ostatniej rozegranej sceny.
  */
+/**
+ * Kilka haseł encyklopedii sklejonych w jednym bloku (LC_2_10-11): zwraca granice wpisów
+ * `[{ od, do }]` w podanym wycinku wierszy, gdy sekcja to **wyłącznie** ciąg nagłówków
+ * `### Hasło` (bez „Etap …”) z samymi cytatami `> …` pod każdym z nich; inaczej `null`.
+ * Nagłówki bez treści cytatowej, proza między hasłami i rozdzaje innych rodzajów odrzucają podział.
+ */
+function haslaEncyklopedii(wiersze) {
+  const wpisy = [];
+  let start = null;
+  let czysty = true;
+  for (let i = 0; i <= wiersze.length; i += 1) {
+    const w = wiersze[i];
+    const nowyNaglowek = i < wiersze.length && /^###\s+\S/.test(w) && !ETAP_RE.test(w);
+    if (nowyNaglowek) {
+      if (start !== null) wpisy.push({ od: start, do: i, czysty });
+      start = i;
+      czysty = true;
+    } else if (start === null) {
+      if (w !== undefined && w.trim() !== '' && !SEPARATOR_RE.test(w)) return null;
+    } else if (i === wiersze.length) {
+      wpisy.push({ od: start, do: i, czysty });
+      start = null;
+    } else if (w.trim() !== '' && !/^>\s/.test(w)) {
+      czysty = false;
+    }
+  }
+  if (wpisy.length < 2 || wpisy.some((e) => !e.czysty)) return null;
+  return wpisy;
+}
+
 export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
   const wiersze = String(surowy ?? '').replace(/\r/g, '').replace(/^\uFEFF/, '').split('\n');
   // Granica: nagłówek bloku (GRANICA_RE) albo nagłówek etapu, który w bieżącej sekcji już padł —
@@ -152,6 +182,14 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     const rodzaj = rozpoznajRodzajSekcji(tekst);
     const poprzedni = kawalki.at(-1);
     if (miekka && poprzedni && poprzedni.rodzaj === rodzaj) poprzedni.koniec = koniec;
+    else if (rodzaj === 'nieznany') {
+      // Kilka haseł encyklopedii w jednym bloku (LC_2_10-11: `### E.G.O` nad `### Enkefalina`)
+      // nie rozpoznaje się jako całość; gdy sekcja to wyłącznie ciąg `### Hasło` + cytatów,
+      // rozpada się na osobne hasła. Inne „nieznane” zostają niezgadnięte (ADR 0020).
+      const hasla = haslaEncyklopedii(wiersze.slice(startZawieszony, koniec));
+      if (hasla) hasla.forEach(({ od, do: doHasla }) => kawalki.push({ start: startZawieszony + od, koniec: startZawieszony + doHasla, rodzaj: 'encyklopedia' }));
+      else kawalki.push({ start: startZawieszony, koniec, rodzaj });
+    }
     else kawalki.push({ start: startZawieszony, koniec, rodzaj });
   });
   const sekcje = [];

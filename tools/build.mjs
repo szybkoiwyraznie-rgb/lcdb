@@ -97,7 +97,7 @@ export function zbudujDane({ root = ROOT } = {}) {
   }
   problemy.push(...sprawdzPorzadekEpizodow(epizody, rozdzialy));
   for (const [sciezka, tekst] of zapisy) {
-    if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep));
+    if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep, suroweStrony));
   }
 
   // Każdy przeciwnik z zestawień ma własną kartę, a karta nadąża za zestawieniami (ADR 0026).

@@ -1,3 +1,11 @@
+## 2026-12-04 — U.K., poziom drugi kasyna
+
+Na [[kasyno-poziom-2|drugim poziomie kasyna]] salę kontroluje już nie [[j-corp|J Corp.]], lecz inna organizacja — [[los-mariachis|Los Mariachis]]. Ich [[wesoly-mariachi|mariachi]] zamiast interwencji zaczynają od etykiety: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!”, a przy zegarowej głowie [[dante|Dantego]] machają ręką: „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. [[ryoshu|Ryōshū]] tłumaczy swoje spojrzenie krótko: „Chcesz U.K.?” — „Ukręcę kark. Tyle znaczy.”, i potwierdza gotowość: „Oczywiście. Dante.” ([[ukrece-kark|U.K. — Ukręcę kark]]).
+
+W walce stają dwa repertuary mariachi: [[wesoly-mariachi|Wesoły mariachi]] — z „Zatańczmy~”, „Tancem pokoju”, unikiem „¡Olé!” i „Pojedynkiem tanecznym” — oraz [[zwawy-mariachi|Żwawy mariachi]], który zamiast „Tańca pokoju” tańczy „Taniec namiętności” i dźga „Wesołymi dźgnięciami”. Etap 2-10 łączy ich z ochroną sali ([[wyprezony-ochroniarz-kasyna|Wyprężony]]; [[pewny-siebie-ochroniarz-kasyna|Pewny siebie]]), a Etap 2-11 to czterej Wesoły w pierwszej fali i czterej Żwawy w drugiej ([[uk|U.K.]]; [[uk-2|U.K. 2]]).
+
+Dostawa przynosi też dwa hasła encyklopedyczne. [[ego|E.G.O]]: [[lobotomy-corporation|Lobotomy Corporation]] dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy” opartą „na materializowaniu ich wnętrza”, dziś utraconą; właściwe działy przewidują, że Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. [[enkefalina|Enkefalina]]: zielona substancja, „przy wdychaniu wywołuje głębokie ukojenie”; dawne L Corp. podawało ją pracownikom w dawkach „by podnieść wydajność ich pracy”, ale przedawkowanie i substancja nieoczyszczona „chyba nie kończyły się dobrze” ([[uk-2|U.K. 2]]).
+
 ## 2026-12-04 — Performans, roztrzaskana ruletka
 
 [[ryoshu|Ryōshū]] kończy guzdranie własną sztuką: pożyczony od [[yi-sang|Yi Sanga]] sztylet („Wolno pani zabrać go na zawsze.”) trafia w mocowanie żyrandola, który „nie mogąc znieść takiego wstydu” rozsypuje się w okruchy. Spadł na środek pola bitwy i — nic. „…Performans.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).

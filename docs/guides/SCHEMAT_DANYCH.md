@@ -63,6 +63,7 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   - `kolejnosc` *(wymagane, liczba całkowita ≥ 1, ciągła wewnątrz rozdziału)*.
   - `rodzaj` *(opcjonalne)* — słownik `RODZAJE_EPIZODU`: `glowny`, `poboczny`, `wspomnienie`, `lustro`, `obserwacja`, `spotkanie`.
   - `status` *(opcjonalne)* — `rozegrane`, `w-toku`, `nierozpoczete`.
+  - `etapy_bez_fabuly` *(opcjonalne, lista numerów etapów, np. `["2-11"]`)* — etapy, których gra nie wyposażyła w żadną fabułę; walkę dokumentuje wtedy sekcja `## Przeciwnicy` epizodu, a bramka granicy (ADR 0008, 0019) zwalnia taki etap z wymogu rozegranej sceny. Deklaracja działa tylko, gdy epizod ma `status: rozegrane` i jego `rozdzial` zgadza się z rozdziałem zestawienia (uzupełnienie ADR 0019, LC_2_10-11).
   - Relacje: `sceny` (`scena[]`), `postacie` (`postac[]`), `dzielnice` (`dzielnica[]`), `frakcje` (`frakcja[]`), `miejsca` (`miejsce[]`), `watki` (`watek[]`), `konteksty` (`kontekst[]`), `pojecia` (`pojecie[]`).
 
 ### 3.3. `scena` (`content/sceny/`)

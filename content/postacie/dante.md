@@ -147,6 +147,10 @@ W kasynie przyznaje, że jest w takim miejscu pierwszy raz („M-może tylko tro
 Jego „Niezłomne postanowienie rozwiało się w okamgnieniu, a operacja pięknie się posypała”: nie rozumie performansu Ryōshū („Ej, co to miało być?”), nie zauważa samowolki Heathcliffa i słyszy własne „Niedorzeczny… No tak… Ach!”, gdy plan kanistra życzeń przepada. Nad roztrzaskaną ruletką odwraca głowę od wyciekającej Mocy Życzeń — jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
 }}
 
+{{opracowanie
+Na [[kasyno-poziom-2|drugim poziomie kasyna]] to jego zegarowa głowa staje się problemem większym niż skwaszone gęby: mariachi [[los-mariachis|Los Mariachis]] woła „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Dante próbuje jeszcze zażegnać bójkę z [[ryoshu|Ryōshū]] („może zamiast od razu wszczynać bójkę…”), po czym sam daje sygnał: „…Ryōshū, gotowa?” ([[ukrece-kark|U.K. — Ukręcę kark]]).
+}}
+
 ## Relacje
 
 {{opracowanie

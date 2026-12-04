@@ -359,6 +359,15 @@ test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigd
   assert.equal(zaGranica.length, 1);
   assert.match(zaGranica[0], /etap 0-3/);
   assert.equal(sprawdzGranicePrzeciwnikow(sciezka, 'brak etapów', sceny, { ostatnia_scena: 'b' }).length, 1);
+
+  // Wyjątek na etap bez fabuły (LC_2_10-11): rozegrany epizod tego rozdziału deklaruje etap jawnie.
+  const epizodRozegrany = { typ: 'epizod', slug: 'uk-2', status: 'rozegrane', rozdzial: 'prolog', etapy_bez_fabuly: ['0-3'] };
+  assert.deepEqual(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' }, [epizodRozegrany]), []);
+  // Deklaracja epizodu innego rozdziału albo epizodu nierozegranego nie zwalnia bramki.
+  const zlyRozdzial = { ...epizodRozegrany, rozdzial: 'canto-ii-niekochajaca' };
+  const wToku = { ...epizodRozegrany, status: 'w-toku' };
+  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' }, [zlyRozdzial]).length, 1);
+  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' }, [wToku]).length, 1);
 });
 
 test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któregoś archiwum (ADR 0017)', () => {
@@ -463,6 +472,42 @@ test('dostawa LC_2_6: zestawienie bez umiejętności i encyklopedia bez znacznik
   // Sam blok `### Etap` z samymi cytatami to nie encyklopedia — etap ma narrację etapu.
   assert.equal(rozpoznajRodzajSekcji('### Etap 2-6 · Wieża z aut\n\n> Cytat.'), 'nieznany');
 });
+
+test('dostawa LC_2_10-11: dwa hasła encyklopedii obok siebie dzielą się granicą nagłówka hasła', () => {
+  const dostawa = [
+    '### Etap 2-10 · U.K.', '', '*— Przed walką —*', '', '**Faust:** Atmosfera się zmieniła.', '',
+    '---', '',
+    '### Etap 2-10 · U.K.', '',
+    '- **Fala 1:** Wyprężony ochroniarz kasyna ×2 (poz. 11)', '', '#### Wesoły mariachi', '',
+    '##### Umiejętność: Zatańczmy~ (×2)', '', '---', '',
+    '### Etap 2-11 · U.K. 2', '',
+    '- **Fala 1:** Wesoły mariachi ×4 (poz. 11)', '', '#### Żwawy mariachi', '',
+    '##### Umiejętność: Wesołe dźgnięcia', '', '---', '',
+    '### E.G.O', '',
+    '> Podobno Lobotomy Corporation dysponowała technologią pozyskiwania z Anomalii broni i pancerzy.',
+    '### Enkefalina', '',
+    '> Tak nazywa się energię wytwarzaną przez Lobotomy Corporation.',
+  ].join('\n');
+  const sekcje = rozdzielDostawe(dostawa);
+  assert.deepEqual(sekcje.map((s) => s.rodzaj), ['fabula', 'przeciwnicy', 'encyklopedia', 'encyklopedia']);
+  assert.deepEqual(sekcje[1].etapy, ['2-10', '2-11']);
+  assert.equal(sekcje[2].naglowek, '### E.G.O');
+  assert.equal(sekcje[3].naglowek, '### Enkefalina');
+  assert.ok(sekcje[2].tekst.includes('technologią pozyskiwania z Anomalii'));
+  assert.ok(sekcje[3].tekst.includes('Tak nazywa się energię'));
+  const nazwy = sekcje.map((s, i) => proponowanaNazwaArchiwum(s, { data: '2026-12-04', numer: 80 + i, rozdzial: 'canto-ii-niekochajaca' }));
+  assert.equal(nazwy[2], '2026-12-04-082-e-g-o-encyklopedia.md');
+  assert.equal(nazwy[3], '2026-12-04-083-enkefalina-encyklopedia.md');
+  // Sekcja akta z wieloma blokami `###` (LC_0_4: introdukcje Grzeszników) nie rozpada się na hasła.
+  const akta = ['--- AKTA ---', '', '### Yi Sang', '', '> Cytat.', '', '### Faust', '', '> Cytat.'].join('\n');
+  assert.equal(rozdzielDostawe(akta).map((s) => s.rodzaj).join(','), 'akta');
+  // Proza między hasłami odrzuca podział — sekcja pozostaje niezgadnięta (ADR 0020).
+  const zProza = ['### E.G.O', '', '> Cytat.', 'Tekst prozą.', '### Enkefalina', '', '> Cytat.'].join('\n');
+  assert.equal(rozdzielDostawe(zProza).map((s) => s.rodzaj).join(','), 'nieznany');
+  // Pojedyncze hasło (LC_2_6) dzieli się jak dawniej.
+  assert.equal(rozpoznajRodzajSekcji('### Skrzydła\n\n> Skrzydła to 26 megakorporacji.'), 'encyklopedia');
+});
+
 
 test('dostawa: sekcja „--- ENCYKLOPEDIA ---” to nowy rodzaj archiwum (ADR 0032)', () => {
   const dostawa = [
