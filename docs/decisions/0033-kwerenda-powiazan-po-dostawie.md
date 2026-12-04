@@ -23,10 +23,12 @@ Podejścia rozważone i odrzucone przy projektowaniu zasięgu sieci:
 6. **Dyscyplina hipotez** (steruje też krokiem 5 Pętli Jakości, ADR 0029): hipoteza powstaje tylko, gdy po scenie pytanie pozostaje naprawdę otwarte i coś przewiduje (ADR 0006); to samo pytanie zapisujemy raz, na najszerszej karcie (LESSONS 1.6a); zamiast nowych hipotez tam, gdzie stare już istnieją, **rewidujemy stare** (z `interpretacje:`); kwerenda obowiązkowo odwiedza wszystkie hipotezy w zasięgu zmiany — właśnie po to, żeby nie gnili.
 7. **Hipotezy nie są obowiązkowe.** Scena bez otwartej kwestii do przewidzenia nie dostaje hipotezy „na ilość". Obserwacje, które są częścią ustalonej fabuły, piszemy w `{{opracowanie}}`, nie w `{{model pewnosc=…}}`.
 8. **Kwerenda obejmuje wszystkie rodzaje treści**, nie tylko hipotezy: na liście lądują sceny, epizody, frakcje, miejsca, konteksty, Tożsamości i przeciwnicy, a werdykt na każdym z nich dotyczy całej karty (encyklopedia zacytowana na karcie pojęcia zmienia kartę i jej sąsiedztwo dokładnie tak samo jak hipoteza — przykład: hasło „Anomalie" z LC_2_9).
+9. **Zakres obowiązywania** (decyzja właściciela, 2026-12-04): procedura obowiązuje **od teraz**, bez mocy wstecznej. Objęte są dostawa LC_2_9 (pierwsza pełna kwerenda) oraz LC_2_8, domknięta jednorazowo retrospektywnie (audyt z 2026-12-04, 88 węzłów, dwie naprawy). Starszych dostaw (LC_2_7 i wcześniejsze) nie poddaje się kwerendzie wstecz — ich karty dosięgły dotychczasowe naprawy punktowe Pętli Jakości, a przyszłe dostawy i tak odwiedzą je w zasięgu sieci, gdy powiązania faktycznie się zmienią.
 
 ## Konsekwencje
 
 - Każda dostawa dopisuje do `docs/audits/` plik kwerendy z werdyktami; to on, nie pamięć sesji, dowodzi DONE.
+- Zakres jest zamknięty: audyty kwerendy istnieją dla LC_2_9 i LC_2_8; starsze dostawy pozostają bez nich zgodnie z decyzją 9 — przyszłe sesje nie proponują już retrospektyw.
 - Kwerenda jest tania (sekunda narzędzia), więc rytuał da się wykonać w każdej dostawie; koszt merytoryczny koncentruje się na węzłach z hipotezami — tam, gdzie powinien.
 - Karty postaci pozostają hubami nawigacyjnymi kroniki, ale nie hubami kwerendy: ich narracyjne odsyłacze nie tworzą krawędzi.
 - Testy `test/kwerenda.test.js` pilnują kierunku krawędzi, wyzwisk, głębokości domyślnej i przenoszenia hipotez na listę.
