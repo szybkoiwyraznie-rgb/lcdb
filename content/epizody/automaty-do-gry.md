@@ -24,7 +24,7 @@ utworzono: 2026-12-03
 }}
 
 {{opracowanie
-W Etapie 2-8 drużyna wchodzi na pierwszy poziom kasyna w koszulach tingtangowców, podczas gdy [[saude|Saude]] i [[effie|Effie]] z [[rodion|Rodion]] idą wymienić żetony w przebraniach krupierów. Zanim tamci wrócą, plan znów obraca się w gruzy: [[don-quixote|Don Quixote]] wrzuca Monetę na pokaz do automatu, [[dante|Dante]] wciska przycisk i rozbija główną wygraną, a ochroniarze kasyna dostrzegają [[ryoshu|Ryōshū]], która w ogóle się nie przebrała. [[faust|Faust]] ogłasza, że „brak planu staje się planem”, i Kierownik wydaje rozkaz do walki: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+W Etapie 2-8 drużyna wchodzi na pierwszy poziom kasyna w koszulach tingtangowców, podczas gdy [[saude|Saude]] i [[effie|Effie]] z [[rodion|Rodion]] idą wymienić żetony w przebraniach krupierów. Zanim tamci wrócą, plan znów obraca się w gruzy: w automacie z pozostawioną grą ktoś wrzuca monetę i odchodzi, a [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]], naciska przycisk i rozbija główną wygraną; ochroniarze kasyna dostrzegają [[ryoshu|Ryōshū]], która w ogóle się nie przebrała. [[faust|Faust]] ogłasza, że „brak planu staje się planem”, i Kierownik wydaje rozkaz do walki: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
 ## Przeciwnicy
