@@ -115,6 +115,10 @@ Ma dość „guzdrania”: pożycza od Yi Sanga sztylet („Wolno pani zabrać g
 Na [[kasyno-poziom-2|drugim poziomie kasyna]] spojrzenia [[wesoly-mariachi|mariachi]] odbiera jako zapowiedź walki: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.” — skrót, o którym mariachi nie słyszeli („Co to jest U.K.?!”). Gdy zaś ci dostrzegają zegarowe wskazówki [[dante|Dantego]], potwierdza gotowość jednym zdaniem: „Oczywiście. Dante.” ([[ukrece-kark|U.K. — Ukręcę kark]]).
 }}
 
+{{opracowanie
+Na pytanie o taniec odpowiada w swoim stylu: „Dawno nie tańczyłam z ostrzem. Czemu nie. Wszystkich porozpruwam.” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

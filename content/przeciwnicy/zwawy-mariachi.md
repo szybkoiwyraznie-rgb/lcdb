@@ -28,10 +28,15 @@ utworzono: 2026-12-04
 Repertuar pokrywa się z [[wesoly-mariachi|Wesołymi]] w „Zatańczmy~” i „Pojedynku tanecznym”; miejsce „Tańca pokoju” zajmuje „Taniec namiętności”, a do tego dochodzą „Wesołe dźgnięcia” — seria przebiciowych pchnięć.
 }}
 
+{{opracowanie
+Etap 2-12 daje mu najwięcej słów: „Na poziomie, który trzyma nasza paczka, obowiązuje zasada, której trzeba bezwzględnie przestrzegać. Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec.” — oraz czytanie tańca Sinclaira jak otwartej księgi: „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…! … iskra ocalała w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc! I bal o brzasku, na którym wirują w tańcu płatki popiołu!” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Starcia
 
 ### Canto II
 
 {{opracowanie
 - [[uk-2|U.K. 2]] — na [[kasyno-poziom-2|drugim poziomie kasyna]]: czterej w drugiej fali, po czterech [[wesoly-mariachi|Wesołych mariachi]] w pierwszej.
+- [[sublimacja|Sublimacja]] — pierwsza fala: dwóch obok trzech Wesołych mariachi (wariant 2), a w drugiej trzech obok dwóch [[wesoly-mariachi|Wesołych]].
 }}

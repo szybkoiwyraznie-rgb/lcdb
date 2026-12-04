@@ -87,6 +87,10 @@ W Zaułkach pociesza zniecierpliwionego [[heathcliff|Heathcliffa]] po swojemu: �
 Cieszy się przebraniem: „Nic nie szkodzi. Zawsze chciałem chociaż raz włożyć coś takiego. Zupełnie jakbyśmy kręcili film.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
+{{opracowanie
+Uczył się „sztuki zmieniania masek, choć nauczycieli miałem niewielu. Tylko trzech” — ale „potrzebne są rekwizyty: maski, wachlarze, kosmetyki…”, więc ta droga odpada ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

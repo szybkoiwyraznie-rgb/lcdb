@@ -164,6 +164,10 @@ W środku krytykuje gości kasyna za „martwe spojrzenie” i smród „gorszy 
 Wyrzuca Ryōshū i wspólnikom, że „Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.”, a po antyklimaksie z żyrandolem ostudza entuzjazm Sinclaira: „…Choć nie wiadomo, jak długo jeszcze.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
 }}
 
+{{opracowanie
+Podpowiada drogę przez poziom 2: „potrzebujemy chyba tańca tak porywającego, że poruszy ich serca.” — „Sama nie wierzę, że to mówię”. Dla siebie ma tylko: „Pół życia spędziłam na statku.”, a Sinclaira krzepi wspomnieniem dni, „kiedy ten tam Heathcliff tylko się nad tobą pastwił…” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

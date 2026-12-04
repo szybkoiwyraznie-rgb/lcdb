@@ -131,6 +131,10 @@ Z obrzydzeniem unosi dwoma palcami zdobytą koszulę tingtangowca („Śmierdzi 
 W kasynie idzie wymienić żetony z Saude i Effiem udającymi krupierów i ręczy za Kierownika: „Dantemu możesz zaufać~ To jeden z niewielu rozsądnych ludzi, z którymi da się normalnie pogadać.” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
 }}
 
+{{opracowanie
+Tancerza wypatruje w Sinclairze: „Jako dzieciak trochę wymiatałeś na parkiecie, co?” — szkoła wychodzi („na zajęciach dodatkowych w szkole… uczyłem się podstaw gry na marakasach…”), a ona „równie cicho zaszła Sinclaira od tyłu i objęła go za ramiona”: „No to~ mój Sinclairek ma teraz bardzo~ bardzo~ ważne zadanie.” Na niepewność odpowiada twardo: „Źle pytasz, Sinclair. Tylko ty możesz to zrobić.” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

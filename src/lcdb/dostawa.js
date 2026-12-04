@@ -22,7 +22,7 @@ const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
-const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij|[Pp]rzycisk\p{L}*|[Ee]kran\p{L}*)\s/u;
+const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Pp]ołącz|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij|[Pp]rzycisk\p{L}*|[Ee]kran\p{L}*)\s/u;
 
 /** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
 export const KONCOWKI_ARCHIWOW = {

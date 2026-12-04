@@ -124,6 +124,10 @@ Proponuje [[szef-gangu-tingtang|Szefowi gangu Tingtang]], że drużyna wyniesie 
 Oddaje Ryōshū swój sztylet bez żalu: „Wolno pani zabrać go na zawsze.”, „Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.”, a gdy żyrandol rozsypuje się w okruchy, komentuje z charakterystyczną ulotnością: „Ulotnie… w okruchy się rozsypuje.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]).
 }}
 
+{{opracowanie
+Na pytanie o taniec pozostaje szczery: „Serce moje powiada, że się boi.” — bez dalszych wyjaśnień ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

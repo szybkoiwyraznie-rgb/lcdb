@@ -16,6 +16,14 @@ sekcje_analizy:
   - "U.K. — Ukręcę kark → U.K. — Ukręcę kark"
 tagi: [kasyno, los-mariachis, canto-ii, ryoshu]
 utworzono: 2026-12-04
+interpretacje:
+  - data: "2026-12-04 20:00"
+    fragment: Analiza
+    zmiana: Etap 2-12 pokazuje „zasady” jako szczery kult zabawy — „Hazard jest wyłącznie dla zabawy”, smutek „trzeba wysublimować w taniec”, po tańcu Sinclaira drużynę przepuszczają „W pełni na to zasłużyliście”; czytanie o wypatrywaniu intruzów słabnie.
+    pewnosc_poprzedniego: 55
+    pewnosc: 40
+    poprzednio: |
+      Mariachi łączą w jednym oddechu salonową drobiazgość i twardy alarm: skwaszona gęba to jeszcze temat na żartobliwe „chociaż zasłońcie ją kapeluszem!”, ale zegarowe wskazówki Dantego wywołują „Z tym tu jest gorzej” — a mimo to oddział toczy z mariachi pełne bitwy na obu etapach poziomu (U.K.; U.K. 2). Możliwe więc, że „zasady” tylko odganianie gości bez uśmiechu, a równocześnie są dla kontrolujących poziom sposobem rozpoznawania, kto nie powinien tu być. Opowieść nie rozstrzyga, czy mariachi od początku wiedzą, kto wchodzi.
 ---
 
 ## Treść sceny
@@ -55,6 +63,6 @@ utworzono: 2026-12-04
 [[faust|Faust]] otwiera salon konstatacją: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.” — i rzeczywiście przywita ich nie ochrona [[j-corp|J Corp.]], lecz [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]] z „zasadami na tym poziomie”: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!”. [[ryoshu|Ryōshū]] odbiera ich spojrzenia po swojemu: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.”. [[dante|Dante]] próbuje jeszcze zażegnać bójkę („może zamiast od razu wszczynać bójkę…”), ale mariachi dostrzegają jego zegarową głowę i zaczynają głośniej: „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Kierownik przyjmuje bojową gotowość partnerki: „…Ryōshū, gotowa?” — „Oczywiście. Dante.” ([[uk|U.K.]]; [[kasyno-poziom-2|Kasyno — poziom 2]]; [[los-mariachis|Los Mariachis]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy „zasady” poziomu 2 to salonowa etykieta, czy sposób wypatrywania intruzów?"
-Mariachi łączą w jednym oddechu salonową drobiazgość i twardy alarm: skwaszona gęba to jeszcze temat na żartobliwe „chociaż zasłońcie ją kapeluszem!”, ale zegarowe wskazówki Dantego wywołują „Z tym tu jest gorzej” — a mimo to oddział toczy z mariachi pełne bitwy na obu etapach poziomu ([[uk|U.K.]]; [[uk-2|U.K. 2]]). Możliwe więc, że „zasady” tylko odganianie gości bez uśmiechu, a równocześnie są dla kontrolujących poziom sposobem rozpoznawania, kto nie powinien tu być. Opowieść nie rozstrzyga, czy mariachi od początku wiedzą, kto wchodzi.
+{{model pewnosc=40 pytanie="Czy „zasady” poziomu 2 to salonowa etykieta, czy sposób wypatrywania intruzów?"
+Etap 2-12 pokazuje zasady jako szczere wyznanie, nie etykietę: „Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec” ([[zwawy-mariachi|Żwawy mariachi]]), „Taniec to okno duszy” ([[wesoly-mariachi|Wesoły mariachi]]), a szlochającego gościa groźbą piniaty zmuszają do tańca — i po „porywającym” występie Sinclaira przepuszczają drużynę: „Idźcie. W pełni na to zasłużyliście.” ([[sublimacja|Sublimacja]]). Wygląda więc na salonowy kult zabawy, w którym bójka z Etapu 2-10 wynikła z naruszenia nastroju (skwaszone gęby, zegarowa głowa), a nie ze zorganizowanego wypatrywania intruzów. Jak ta samowola ma się do kontroli [[j-corp|J Corp.]] nad budynkiem, opowieść nie mówi.
 }}

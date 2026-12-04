@@ -28,6 +28,10 @@ Wesoły mariachi to człowiek sali na [[kasyno-poziom-2|drugim poziomie kasyna]]
 Nazwy ciosów trzymają nurt sali: taniec jako wyzwanie („Zatańczmy~”), „Taniec pokoju” i okrzyk „¡Olé!” na unik. Zestawienie notuje mariachi „też jako wsparcie” ([[uk|U.K.]]).
 }}
 
+{{opracowanie
+Etap 2-12 dopowiada kult sali z jego ust: „Taniec to okno duszy” i „Bez czystego, przejrzystego serca nic nie traci sensu tak jak taniec” — odrzucając lekcję [[don-quixote|Don Quixote]] („Ta się nie nada”), a po występie Sinclaira wykrzykuje „Ruch nadgarstka… twarz w zatraceniu… powściągliwy rytm… Doskonałość!” i proponuje: „Ej, nie chcesz do nas dołączyć? Rośnie z ciebie ktoś wielki.” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Starcia
 
 ### Canto II
@@ -35,4 +39,5 @@ Nazwy ciosów trzymają nurt sali: taniec jako wyzwanie („Zatańczmy~”), „
 {{opracowanie
 - [[uk|U.K.]] — na [[kasyno-poziom-2|drugim poziomie kasyna]]: dwóch w pierwszej fali obok [[wyprezony-ochroniarz-kasyna|Wyprężonych ochroniarzy kasyna]], a w drugiej dwóch obok Wyprężonego i [[pewny-siebie-ochroniarz-kasyna|Pewnego siebie ochroniarza kasyna]].
 - [[uk-2|U.K. 2]] — czterej w pierwszej fali, po których w drugiej stają [[zwawy-mariachi|Żwawi mariachi]].
+- [[sublimacja|Sublimacja]] — druga fala: dwóch obok trzech [[zwawy-mariachi|Żwawych mariachi]].
 }}

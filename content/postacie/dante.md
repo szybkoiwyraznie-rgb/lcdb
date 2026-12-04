@@ -151,6 +151,10 @@ Jego „Niezłomne postanowienie rozwiało się w okamgnieniu, a operacja piękn
 Na [[kasyno-poziom-2|drugim poziomie kasyna]] to jego zegarowa głowa staje się problemem większym niż skwaszone gęby: mariachi [[los-mariachis|Los Mariachis]] woła „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Dante próbuje jeszcze zażegnać bójkę z [[ryoshu|Ryōshū]] („może zamiast od razu wszczynać bójkę…”), po czym sam daje sygnał: „…Ryōshū, gotowa?” ([[ukrece-kark|U.K. — Ukręcę kark]]).
 }}
 
+{{opracowanie
+Poziom 2 przyjmuje drużynę radością i „dziwnymi instrumentami” na stołach; na pytanie o „imprezę z piniatą” odpowiada: „Nie wiem i nie chcę wiedzieć…”. Po walce szuka tancerza i chowa się za pamięcią: „Taniec…? Nawet nie wiem, co to takiego” — „utrata pamięci okazywała się doprawdy wyjątkowo poręczną wymówką”, choć „nie zapomniałem aż tego, czym jest taniec”. Po występie Sinclaira ciekawi go, „jakie burze przeszedł ten wychuchany panicz”, ale postanawia dowiadywać się wszystkiego „powoli” — i ruszają na poziom 3 ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -53,3 +53,7 @@ W kasynie sprawnie wtapia się w obsługę przy wymianie żetonów, ukradkiem ki
 {{opracowanie
 Przypomina cel („…naszym celem nie jest zdemolowanie pierwszego poziomu kasyna, tylko wygrana w grze na najwyższym piętrze”), wyjaśnia ruletkę pod wejściem i wyje krzykiem niczym w agonii, gdy pałka ochroniarza rozpryskuje kanister życzeń („Ka… kanister życzeń…!”). Podjmuje wtedy decyzję: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[moc-zyczen|Moc Życzeń]]).
 }}
+
+{{opracowanie
+Pisze „zawczasu notatkę wyjaśniającą, ot co”, a gdy mariachi zachwycają się Sinclairem („Rośnie z ciebie ktoś wielki”), protestuje służbowo: „Ten chłopiec jest pracownikiem naszej firmy. Podkupywanie talentów bez zezwolenia to poważne naruszenie prawa, tak się składa.” ([[sublimacja|Sublimacja]]).
+}}

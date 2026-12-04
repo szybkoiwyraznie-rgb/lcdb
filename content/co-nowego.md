@@ -1,3 +1,11 @@
+## 2026-12-04 — Porywający taniec, kult zabawy na poziomie 2
+
+„Zasady” [[los-mariachis|Los Mariachis]] okazują się kultem zabawy: „Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec” ([[zwawy-mariachi|Żwawy mariachi]]), a szlochającego gościa kasyna groźbą „imprezy z gościem w roli piniaty” zmuszają do tańca z marakasami — wciąż szlochając. Lekcja [[don-quixote|Don Quixote]] przegrywa z „brakiem szczerości”: „Taniec to okno duszy.” ([[sublimacja|Sublimacja]]).
+
+Po walce [[ishmael|Ishmael]] podpowiada „taniec tak porywający, że poruszy ich serca”; bal odpowiedzi całej drużyny (od „sztuki zmieniania masek” [[hong-lu|Hong Lu]] po „Serce moje powiada, że się boi” [[yi-sang|Yi Sanga]]) wygrywa [[sinclair|Sinclair]] — [[rodion|Rodion]] wypatruje w nim dzieciaka z parkietu i zajęć z marakasów, a salon kapituluje: „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”. Mariachi przepuszczają drużynę na trzecie piętro, ostrzegając: „z tymi na górze się nie dogadacie. Oni nie mają pojęcia o zabawie.” ([[sublimacja|Sublimacja]]; [[sinclair|Sinclair]]).
+
+W walce stają trzej [[wesoly-mariachi|Wesoły mariachi (wariant 2)]] i dwaj [[zwawy-mariachi|Żwawy]] w pierwszej fali, a w drugiej dwaj Wesoły i trzej Żwawy. „Zasady” poziomu 2 jako szczery kult zabawy wygrywają z wcześniejszym czytaniem o wypatrywaniu intruzów — hipoteza na [[ukrece-kark|U.K.]] zrewidowana 55→40 ([[uk|U.K.]]; ADR 0007).
+
 ## 2026-12-04 — U.K., poziom drugi kasyna
 
 Na [[kasyno-poziom-2|drugim poziomie kasyna]] salę kontroluje już nie [[j-corp|J Corp.]], lecz inna organizacja — [[los-mariachis|Los Mariachis]]. Ich [[wesoly-mariachi|mariachi]] zamiast interwencji zaczynają od etykiety: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!”, a przy zegarowej głowie [[dante|Dantego]] machają ręką: „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. [[ryoshu|Ryōshū]] tłumaczy swoje spojrzenie krótko: „Chcesz U.K.?” — „Ukręcę kark. Tyle znaczy.”, i potwierdza gotowość: „Oczywiście. Dante.” ([[ukrece-kark|U.K. — Ukręcę kark]]).

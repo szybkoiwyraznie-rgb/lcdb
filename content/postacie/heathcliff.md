@@ -132,6 +132,10 @@ Staje w obronie Grzeszników przed ochroniarzem: „Co się tak napinacie? Wygra
 Ma dość „gadać i tkwić na pierwszym poziomie”: wyprzedza plan i wywrzeszczy na ochroniarzy („Ten blondas tam to żółtodziób, któremu mleko pod nosem jeszcze nie wyschło”), po czym unika pałki Szefa ochrony kasyna — która rozpryskuje ruletkę z kanistrem życzeń. Wymusza na ochronie wybór: „Czy po prostu zwalicie wszystko na nas i puścicie nas na drugi poziom?”, a z wybitym barkiem żąda naprawy: „Co się gapisz? Napraw mnie lepiej.” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
 }}
 
+{{opracowanie
+Obserwuje tańczącego ze szlochem gościa: „A to znowu co…?”, a o parkiecie mówi bez ogłady: „na balach nadeptałem już na nogi niejednemu nadętemu sztywniakowi”. Ishmael przywoła później jego „pastwiska” nad Sinclairem — „te wszystkie dni, kiedy ten tam Heathcliff tylko się nad tobą pastwił…” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

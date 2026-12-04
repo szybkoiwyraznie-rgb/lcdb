@@ -112,6 +112,10 @@ Przy wieży z aut zwołuje wszystkich do oglądania („Ooo…? Hej, wszyscy! P�
 W kasynie zachwyca się automatami („C-cóż to za błyskające machiny?”) i dopytuje Kierownika, czy może nacisnąć guzik; [[dante|Dante]], próbując ją powstrzymać, sam naciska przycisk i rozbija bank, co Don Quixote wita okrzykiem: „Żetony sypią się na nas niczym gwiazdy!” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
+{{opracowanie
+Rzuca wyzwanie: „Jeśli o taniec idzie, jam gotowa dać wam lekcję!” — i zostaje odrzucona: „Ta się nie nada”, „W jej ruchach nie ma szczerości”, „Taniec to okno duszy.” Kwituje: „…Wyście, zaiste, nieco nieokrzesani.” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

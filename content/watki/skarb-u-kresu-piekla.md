@@ -5,9 +5,9 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust, gregor, rodion, yuri, hermann, saude, effie]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, zemsta-tingtangowcow, przebrania-za-tingtangowcow, wejscie-do-kasyna, koszule-tingtangowcow, jackpot-w-kasynie, tak-wyglada-sztuka, zdemolowane-kasyno, roztrzaskana-ruletka, ukrece-kark]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, zemsta-tingtangowcow, przebrania-za-tingtangowcow, wejscie-do-kasyna, koszule-tingtangowcow, jackpot-w-kasynie, tak-wyglada-sztuka, zdemolowane-kasyno, roztrzaskana-ruletka, ukrece-kark, sublimacja]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy, etap-filia-d-02, kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, uk, uk-2]
+epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy, etap-filia-d-02, kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, uk, uk-2, porywajacy-taniec]
 konteksty: [boska-komedia, zlota-galaz]
 pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]

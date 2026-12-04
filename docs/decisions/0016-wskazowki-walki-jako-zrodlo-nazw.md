@@ -23,3 +23,7 @@ Właściciel zdecydował: wskazówki przekazujemy w dostawach, oddzielone od fab
 - Kronika może używać nazw, które świat gry nadaje bohaterom, zanim padną w dialogu — z czytelnym zaznaczeniem, skąd pochodzą.
 - Mechanika nadal nie przecieka do treści: brama języka (ADR 0012) obejmuje wszystko poza `:::zapis`, a wybór cytatów ogranicza p. 4.
 - Archiwum zachowuje komplet dostawy, więc późniejsza sesja może wrócić do wskazówek, gdy fabuła nada im nowy sens.
+
+## Uzupełnienie (LC_2_12, 2026-12-04)
+
+Wskazówki Etapu 2-12 (poziomy Tożsamości) przyszły z nagłówkiem etapu, bez cytatów `>` i bez słów „naciśnij/przycisk/ekran" — rozpoznawanie przewidywało polecenie „połącz umiejętności" (p. 4), ale `STEROWANIE_RE` go nie obejmowało, więc blok wisiał jako „nieznany". Rozpoznawanie rozszerzone o polecenie „połącz" (`[Pp]ołącz`) — wskazówki bez nagłówka i bez kwestii, za to z poleceniem tego typu, trafiają do archiwum `…-wskazowki.md` jak LC_1_3/LC_1_4.

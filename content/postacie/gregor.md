@@ -204,6 +204,10 @@ W kasynie upomina Don Quixote, by nie gapiła się na automaty, i prosi Ishmael,
 Trafia w sedno performansu Ryōshū: „Dopiero co to wymyśliłaś, co?” — jedyna ocena, przy której jej „…Performans.” brzmi jak przyznanie się do winy ([[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
 }}
 
+{{opracowanie
+Przy stole pyta szeptem: „(Ej, a co to za impreza z piniatą?)” — Dante odpowiada, że „Nie wiem i nie chcę wiedzieć…”. Na pytanie o taniec zgadza się warunkowo: „Nie ma sprawy, tyle że ręka może mi się za bardzo podekscytować i rzucić na głowy widzów.” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

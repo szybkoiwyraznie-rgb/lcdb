@@ -57,3 +57,7 @@ Na pierwszym poziomie kasyna bezbłędnie wchodzi w rolę krupiera przy wymianie
 {{opracowanie
 Prosi Faust o milczenie w nieodpowiednich momentach: „Faust… w takich chwilach wolałbym, żebyś nic nie mówiła.” — oddział wchodzi na drugi poziom „w żałosnym stylu” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
 }}
+
+{{opracowanie
+Martwi się o wykonalność: „Coraz trudniej będzie to odkręcić… Co ty robisz, Saude?” — ta już pisze „zawczasu notatkę wyjaśniającą” ([[sublimacja|Sublimacja]]).
+}}

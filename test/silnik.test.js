@@ -504,6 +504,9 @@ test('dostawa LC_2_10-11: dwa hasła encyklopedii obok siebie dzielą się grani
   // Proza między hasłami odrzuca podział — sekcja pozostaje niezgadnięta (ADR 0020).
   const zProza = ['### E.G.O', '', '> Cytat.', 'Tekst prozą.', '### Enkefalina', '', '> Cytat.'].join('\n');
   assert.equal(rozdzielDostawe(zProza).map((s) => s.rodzaj).join(','), 'nieznany');
+  // Wskazówki z poleceniem „połącz” (LC_2_12: poziomy Tożsamości) rozpoznają się bez nagłówka i bez kwestii.
+  const wskazowki22 = ['### Etap 2-12 · Porywający taniec', '', '*Miejsce: Kasyno - poziom 2*', '', 'Każda umiejętność posiada Poziom Ataku.', '', 'Połącz jedną umiejętność.'].join('\n');
+  assert.equal(rozdzielDostawe(wskazowki22).map((s) => s.rodzaj).join(','), 'wskazowki');
   // Pojedyncze hasło (LC_2_6) dzieli się jak dawniej.
   assert.equal(rozpoznajRodzajSekcji('### Skrzydła\n\n> Skrzydła to 26 megakorporacji.'), 'encyklopedia');
 });

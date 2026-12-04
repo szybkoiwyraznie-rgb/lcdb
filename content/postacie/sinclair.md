@@ -112,6 +112,14 @@ Przy wejściu do kasyna czyta z auta napis „Tęsknię” i domyśla się, że 
 Szuka dobrej strony nawet po antyklimaksie z żyrandolem („Ale przynajmniej wszyscy są cali!”), a gdy Heathcliff wywrzeszczy na ochroniarzy, szepcze: „P-panie Heathcliffie… to okrutne…” ([[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]; [[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
 }}
 
+{{opracowanie
+Zostaje tancerzem poziomu 2: Rodion widzi w nim dzieciaka z parkietu („trochę wymiatałeś”), zajęcia dodatkowe potwierdzają marakasy; „Chwilę później Sinclair z namaszczeniem wyszedł na środek.” — i salon kapituluje: „Doskonałość!”, „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, „iskra ocalała w popiele po wielkim pożarze…” ([[wesoly-mariachi|Wesoły mariachi]]; [[zwawy-mariachi|Żwawy mariachi]]). Wychodzi lżejszy: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” ([[sublimacja|Sublimacja]]).
+}
+
+{{model pewnosc=60 pytanie="Co „próbuje się wyrwać” z Sinclaira?"
+Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -120,6 +120,10 @@ Nie zabiera głosu poza jedną kropką — w rozmowie o ostatnim przystanku haza
 Pyta o źródło Mocy Życzeń i deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika po „niedorzecznym błędzie” winą „odpadów, które zmąciły pański trzeźwy osąd” („Przeprowadziłam niezliczone operacje na znacznie większą skalę.”) ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[moc-zyczen|Moc Życzeń]]).
 }}
 
+{{opracowanie
+Dysponuje jednym rytmem: „poranną gimnastyką na apelu, ale jeśli Kierownik sobie życzy, to od zaraz…” ([[sublimacja|Sublimacja]]).
+}}
+
 ## Relacje
 
 {{opracowanie
