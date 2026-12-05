@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-heathcliff
 tytul: LCB Grzesznik
 grzesznik: heathcliff
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-30-048-grzesznik-lcb-heathcliff-tozsamosc.md
 streszczenie: Heathcliff jako Grzesznik Limbus Company. Bije kijem, a ciosy nazywają się Cios kijem, Przyłożenie z góry i Wyładowanie złości. Słowa kogoś, kto nikogo nie słucha, z Kierownikiem gada tylko „na pięści”, a po przegranej pyta, czy to na pewno koniec.
