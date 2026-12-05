@@ -3,23 +3,17 @@ typ: tozsamosc
 slug: sredni-mlot-n-corp-don-quixote
 tytul: Średni Młot N Corp.
 grzesznik: don-quixote
-kolejnosc: 4
+kolejnosc: 2
 zapis: rozgrywka/zapisy/2026-12-05-099-sredni-mlot-n-corp-don-quixote-tozsamosc.md
-streszczenie: "Czwarta Tożsamość Don Quixote — Średni Młot N Corp., która „ani razu nie poddano jej ‘szkoleniu’” i „ani razu nie tknęła konserwy”, a mimo to najbardziej z wszystkich zatraciła się w doktrynie oczyszczania: młotem, gwoździami i słowami Dzierżącej."
+streszczenie: "Tożsamość Don Quixote — Średni Młot N Corp., która „ani razu nie poddano jej ‘szkoleniu’” i „ani razu nie tknęła konserwy”, a mimo to najbardziej z wszystkich zatraciła się w doktrynie oczyszczania: młotem, gwoździami i słowami Dzierżącej."
 pojecia: [tozsamosci, dzierzaca, lustro]
 utworzono: 2026-12-05
 ---
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Czwarta Tożsamość Don Quixote
-:::
-}}
-
 {{opracowanie
-Czwarta [[tozsamosci|Tożsamość]] [[don-quixote|Don Quixote]] zaprowadza ją w szereg [[n-corp|N Corp.]]: do oblepionej zakrzepłą krwią zbroi, gwoździ i [[dzierzaca|Dzierżącej]]. Ciosy Słuszne oczyszczenie, Egzekucja! i Fanatyczny sąd wbijają Gwoździe i budzą Drżenie, a obroną jest Garda. Dwie zdolności, które ma zawsze, to Młotem bić będziesz! — dokłada Licznik Drżenia celom z Gwoździami, a z Fanatyzmem wbija jeszcze więcej Gwoździ — oraz Młot zaślepienia, który doładowuje o 10% obrażeń sojusznika z Fanatyzmem o najniższej Poczytalności: wiara, która uderza razem ([[n-corp|N Corp.]]).
+[[tozsamosci|Tożsamość]] [[don-quixote|Don Quixote]] zaprowadza ją w szereg [[n-corp|N Corp.]]: do oblepionej zakrzepłą krwią zbroi, gwoździ i [[dzierzaca|Dzierżącej]]. Ciosy Słuszne oczyszczenie, Egzekucja! i Fanatyczny sąd wbijają Gwoździe i budzą Drżenie, a obroną jest Garda. Dwie zdolności, które ma zawsze, to Młotem bić będziesz! — dokłada Licznik Drżenia celom z Gwoździami, a z Fanatyzmem wbija jeszcze więcej Gwoździ — oraz Młot zaślepienia, który doładowuje o 10% obrażeń sojusznika z Fanatyzmem o najniższej Poczytalności: wiara, która uderza razem ([[n-corp|N Corp.]]).
 }}
 
 ## Słowa

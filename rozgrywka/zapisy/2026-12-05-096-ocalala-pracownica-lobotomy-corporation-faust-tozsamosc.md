@@ -1,6 +1,5 @@
 ### 00 Ocalała pracownica Lobotomy Corporation — Faust
 
-> Trzecia Tożsamość Faust
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

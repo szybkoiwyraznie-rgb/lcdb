@@ -1,6 +1,5 @@
 ### 00 Średni Młot N Corp. — Don Quixote
 
-> Czwarta Tożsamość Don Quixote
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

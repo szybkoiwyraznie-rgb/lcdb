@@ -5,21 +5,15 @@ tytul: Fikser Biura Trzonowiec
 grzesznik: yi-sang
 kolejnosc: 2
 zapis: rozgrywka/zapisy/2026-12-05-093-fikser-biura-trzonowiec-yi-sang-tozsamosc.md
-streszczenie: "Piąta Tożsamość Yi Sanga — Fikser w biurze Fikserów, który wszystko traktuje jako kontrakt: „By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt”. W historii biura jego przełożoną jest Outis, a biuro zdobywa zlecenie od Skrzydła, od samego R Corp."
+streszczenie: "Tożsamość Yi Sanga — Fikser w biurze Fikserów, który wszystko traktuje jako kontrakt: „By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt”. W historii biura jego przełożoną jest Outis, a biuro zdobywa zlecenie od Skrzydła, od samego R Corp."
 pojecia: [tozsamosci, fikserzy, stowarzyszenia-i-biura, skrzydla]
 utworzono: 2026-12-05
 ---
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Piąta Tożsamość Yi Sanga
-:::
-}}
-
 {{opracowanie
-Piąta [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] przenosi go w głąb zawodu, o którym Dante słyszał dotąd z cudzych relacji: zostaje [[fikserzy|Fikserem]] w [[biuro-trzonowiec|Biurze Trzonowiec]], biurze spośród niezliczonych, o których [[stowarzyszenia-i-biura|Stowarzyszenia i biura]] mówią „biur jest tyle, ilu Fikserów”. Ciosy tej Tożsamości grają z nazwą biura: Spokojnie, Ryzykowne zagranie i Zgrzyt trzonowców — trzonowiec to ząb, i całe biuro zgrzyta pracą jak zębami. Zasłona zostaje Gardą. Dwie zdolności, które ma zawsze, to W takich chwilach… — kara dla wroga, który łamie się pod ciosem — i Sprzątanie bałaganu — praca przy sojuszniku, który pada pierwszy. Sama nazwa służby — Fikser — mówi wszystko: to człowiek zlecenia, nie wyprawy.
+[[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] przenosi go w głąb zawodu, o którym Dante słyszał dotąd z cudzych relacji: zostaje [[fikserzy|Fikserem]] w [[biuro-trzonowiec|Biurze Trzonowiec]], biurze spośród niezliczonych, o których [[stowarzyszenia-i-biura|Stowarzyszenia i biura]] mówią „biur jest tyle, ilu Fikserów”. Ciosy tej Tożsamości grają z nazwą biura: Spokojnie, Ryzykowne zagranie i Zgrzyt trzonowców — trzonowiec to ząb, i całe biuro zgrzyta pracą jak zębami. Zasłona zostaje Gardą. Dwie zdolności, które ma zawsze, to W takich chwilach… — kara dla wroga, który łamie się pod ciosem — i Sprzątanie bałaganu — praca przy sojuszniku, który pada pierwszy. Sama nazwa służby — Fikser — mówi wszystko: to człowiek zlecenia, nie wyprawy.
 }}
 
 ## Słowa

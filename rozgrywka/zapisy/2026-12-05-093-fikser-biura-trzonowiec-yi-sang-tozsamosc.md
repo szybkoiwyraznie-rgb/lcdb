@@ -2,7 +2,6 @@
 
 ### 00 Fikser Biura Trzonowiec — Yi Sang
 
-> Piąta Tożsamość Yi Sanga
 
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |

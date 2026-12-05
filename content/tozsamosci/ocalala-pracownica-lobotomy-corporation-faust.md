@@ -3,23 +3,17 @@ typ: tozsamosc
 slug: ocalala-pracownica-lobotomy-corporation-faust
 tytul: Ocalała pracownica Lobotomy Corporation
 grzesznik: faust
-kolejnosc: 3
+kolejnosc: 2
 zapis: rozgrywka/zapisy/2026-12-05-096-ocalala-pracownica-lobotomy-corporation-faust-tozsamosc.md
-streszczenie: "Trzecia Tożsamość Faust — ocalała pracownica Lobotomy Corporation, która „nie zostało nic”, a straty krążą jej po głowie: utracone prawe oko, koledzy, praca i zaufanie. W jej pytaniach wraca zasypana filia, „moje dzieci” i białe noce z czarnymi jak smoła dniami."
+streszczenie: "Ocalała pracownica Lobotomy Corporation, która „nie zostało nic”, a straty krążą jej po głowie: utracone prawe oko, koledzy, praca i zaufanie. W jej pytaniach wraca zasypana filia, „moje dzieci” i białe noce z czarnymi jak smoła dniami."
 pojecia: [tozsamosci, biale-noce-i-ciemne-dni, skrzydla, anomalie]
 utworzono: 2026-12-05
 ---
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Trzecia Tożsamość Faust
-:::
-}}
-
 {{opracowanie
-Trzecia [[tozsamosci|Tożsamość]] [[faust|Faust]] prowadzi ją w głąb [[lobotomy-corporation|Lobotomy Corporation]]: po upadku Skrzydła zostaje z niej ocalała pracownica, o której historia mówi wprost — „Faust nie zostało nic. Za to straconych rzeczy miała aż nadto.”: „Utracone prawe oko, utraceni koledzy, utracona praca, utracone zaufanie.” ([[filie-l-corp|Filia L Corp.]]). Ciosy trzymają się tego świata: Pojedynczy cios, Głębokie cięcia i Łapanie okazji, a zasłoną jest Unik. Dwie zdolności, które ma zawsze, to Determinacja — „Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu” — i Poparcie, które wzmacnia obronę tego z sojuszników, kto ma najmniej życia: gotowość, która reszcie oddaje ostatnią zapasową rękę.
+[[tozsamosci|Tożsamość]] prowadzi [[faust|Faust]] w głąb [[lobotomy-corporation|Lobotomy Corporation]]: po upadku Skrzydła zostaje z niej ocalała pracownica, o której historia mówi wprost — „Faust nie zostało nic. Za to straconych rzeczy miała aż nadto.”: „Utracone prawe oko, utraceni koledzy, utracona praca, utracone zaufanie.” ([[filie-l-corp|Filia L Corp.]]). Ciosy trzymają się tego świata: Pojedynczy cios, Głębokie cięcia i Łapanie okazji, a zasłoną jest Unik. Dwie zdolności, które ma zawsze, to Determinacja — „Na początku następnej tury przy 4+ Liczniku Oddechu zyskuje 2 Pośpiechu” — i Poparcie, które wzmacnia obronę tego z sojuszników, kto ma najmniej życia: gotowość, która reszcie oddaje ostatnią zapasową rękę.
 }}
 
 ## Słowa
