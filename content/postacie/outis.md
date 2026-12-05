@@ -124,6 +124,11 @@ Pyta o źródło Mocy Życzeń i deklaruje: „W takim razie przy pierwszej okaz
 Dysponuje jednym rytmem: „poranną gimnastyką na apelu, ale jeśli Kierownik sobie życzy, to od zaraz…” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Poucza Gregora o podburzaniu: „…Następnym razem, zanim zaplanujesz akcję podburzania, naucz się najpierw przekonująco grać.” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

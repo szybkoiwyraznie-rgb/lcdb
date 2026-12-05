@@ -123,6 +123,11 @@ Na pytanie o taniec odpowiada w swoim stylu: „Dawno nie tańczyłam z ostrzem.
 Występuje jako „asa w rękawie” drużyny: jej opis, ocenzurowany przez narratora („Najpierw porządnie @#$@#$…”), jest „tak szczegółowy, okrutny i potworny”, że członkowie [[ekipa-tieqiu|Ekipy Tieqiu]] „słuchali z błyszczącymi oczami, a kilku nawet robiło notatki” — „Czarodziejka ozora czy cosik?” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Traci cierpliwość do liczącego dłużnika: „Gadaj po ludzku, bo będzie P.W.P.P.” — i zaciska dłoń na pochwie miecza ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

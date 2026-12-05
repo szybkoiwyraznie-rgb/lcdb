@@ -112,3 +112,7 @@ Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporatio
 {{opracowanie
 Objaśnienia o [[ego|E.G.O]] dopowiadają, co [[lobotomy-corporation|Lobotomy Corporation]] potrafiła zrobić z Anomaliami obok energii: dysponowała „technologią pozyskiwania z Anomalii broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza” — technologią, która „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. Anomalia była więc dla firmy czymś więcej niż źródłem [[enkefalina|Enkefaliny]]: jej wnętrze dawało się wyciągnąć na zewnątrz jako broń i pancerz ([[uk-2|U.K. 2]]).
 }}
+
+{{opracowanie
+Kopalnia pod kasynem trzyma Peccatula jak „zwierzątka domowe”: [[hong-lu|Hong Lu]] słyszy, że „coś się rusza za tymi kratami”, [[faust|Faust]] rozpoznaje „To Peccatula.”, a [[dante|Dante]] pyta wprost: „Myśleli, że da się oswajać Anomalie?” ([[peccatulum-irae|Peccatulum Irae]]; [[kawalek-papieru|Kawałek papieru]]). Faust dopowiada warunki: „Teoretycznie to możliwe. O ile mają inteligencję zbliżoną do ludzkiej i istnieje sprawdzona w wielu eksperymentach metoda postępowania z nimi.” — a strażnicy z „poodgryzanymi palcami” pokazują, że tresć nie zawsze wychodzi.
+}}

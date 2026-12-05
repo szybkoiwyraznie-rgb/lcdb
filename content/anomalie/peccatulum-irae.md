@@ -2,10 +2,10 @@
 typ: anomalia
 slug: peccatulum-irae
 tytul: Peccatulum Irae
-streszczenie: Peccatulum gniewu spotykane na wszystkich trzech piętrach Filii D-02. Przypala i wybucha gniewem. Trzecia z trzech istot grzechu.
-postacie: [dante, yuri]
-miejsca: [filie-l-corp]
-frakcje: [lobotomy-corporation]
+streszczenie: Peccatulum gniewu spotykane na wszystkich trzech piętrach Filii D-02 i trzymane jak „zwierzątko domowe” w kopalni pod kasynem J Corp. Przypala i wybucha gniewem. Trzecia z trzech istot grzechu.
+postacie: [dante, yuri, faust, hong-lu, ishmael, gregor]
+miejsca: [filie-l-corp, kopalnia-pod-kasynem-poziom-1]
+frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp, peccatulum]
 utworzono: 2026-12-01
@@ -17,6 +17,10 @@ utworzono: 2026-12-01
 Peccatulum Irae to trzecia z istot grzechu w etapie [[etap-filia-d-02|Filia D-02]] i jedyna, która staje na drodze drużyny na wszystkich trzech piętrach lochu: na piętrze 1 w Korytarzu izolatek 2 (u boku [[peccatulum-gulae|Peccatulum Gulae]]), na piętrze 2 w Korytarzu izolatek 5 (razem z [[gliniana-lalka-zaglady|Glinianą Lalką Zagłady]]) oraz trzykrotnie na piętrze 3, na Linii obrony 23-7, w różnych układach z [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]].
 
 Jej ciosy łączą żar z furią: przypala i uderza wybuchowym gniewem.
+}}
+
+{{opracowanie
+W [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]] trzymają je jak „zwierzątka domowe”: [[hong-lu|Hong Lu]] słyszy, że „coś się rusza za tymi kratami”, [[faust|Faust]] rozpoznaje „To Peccatula.”, a [[dante|Dante]] pyta wprost: „Myśleli, że da się oswajać Anomalie?” — Faust: „Teoretycznie to możliwe. O ile mają inteligencję zbliżoną do ludzkiej i istnieje sprawdzona w wielu eksperymentach metoda postępowania z nimi.” ([[anomalie|Anomalie]]; [[kawalek-papieru|Kawałek papieru]]). Strażnicy z „poodgryzanymi palcami” pokazują, co tresć robi im samym.
 }}
 
 ## Ciosy
@@ -34,8 +38,15 @@ Nazwa ciosu jest wprost o tym, czym on jest: Peccatulum Irae to gniew.
 
 {{opracowanie
 - [[etap-filia-d-02|Filia D-02]] — na piętrze 1 w Korytarzu izolatek 2 (z Peccatulum Gulae), na piętrze 2 w Korytarzu izolatek 5 (z Glinianą Lalką Zagłady) oraz na piętrze 3 na Linii obrony 23-7 w trzech potyczkach (z oboma pozostałymi Peccatulami, z Peccatulum Gulae i z Peccatulum Pigritiae).
+- [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: „×8 w 4 spotkaniach”; pierwsza fala Spotkania 1 „Wejście do wyrobiska” to trzej za kratami.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+}}
+
+### Canto II
+
+{{opracowanie
+- [[kawalek-papieru|Kawałek papieru]] — sektory [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 1 „Wejście do wyrobiska” na piętrze 1 otwiera walkę z Anomalią trzema w pierwszej fali; w dalszych spotkaniach poziomu staje „×8 w 4 spotkaniach”.
 }}
 
 ## Nazwa

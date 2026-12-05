@@ -124,6 +124,11 @@ Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie 
 Podąża z drużyną za [[rodion|Rodion]]: stoi za drzwiami sali prywatnej, gdy ta gra o [[zlote-galezie|Złotą Gałąź]], a po huku wpada z resztą do środka ([[va-banque|Va banque]]).
 }}
 
+{{opracowanie
+Jakimś cudem powstrzymuje odruch wymiotny przy szczątkach [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]] i jako jedyny rozszyfrowuje Ryōshū: „Chyba… chodzi jej o to, że połamie wszystkie pozostałe palce…” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

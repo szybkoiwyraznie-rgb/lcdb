@@ -65,3 +65,7 @@ Przyznaje wprost: „Zupełnie nie rozumiałam, co sobie myśleli na górze, zbi
 {{opracowanie
 Towarzyszy drużynie na najwyższym piętrze kasyna i stoi za drzwiami sali prywatnej, gdy [[rodion|Rodion]] gra o [[zlote-galezie|Złotą Gałąź]]; po huku wpada z resztą do środka ([[rola-szefa|Rola szefa]]; [[va-banque|Va banque]]).
 }}
+
+{{opracowanie
+Zasypuje [[rodion|Rodion]] pytaniami („…Jak pani wygrała, nie używając nawet Mocy Życzeń?”) i nie może uwierzyć w kawałek papieru: „Osobliwość Mocy Życzeń J Corp. to oficjalna technologia…” ([[moc-zyczen|Moc Życzeń]]). W kopalni temperuje drużynę: „Prawo własności co prawda zdobyliśmy, ale… dla nich, ściśle biorąc, jesteśmy intruzami.” ([[kawalek-papieru|Kawałek papieru]]).
+}}

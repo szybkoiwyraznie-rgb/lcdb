@@ -165,6 +165,11 @@ Wchodząc na [[kasyno-poziom-2|drugi poziom kasyna]], od razu koryguje mapę sal
 Zespół, którego nikt nie rozumiał, zdobywa jej komentarz: „Zapewne nie planowano tego z myślą o tym, żeby ktoś to rozumiał.” — a [[saude|Saude]] słyszy „Gratuluję.” za wreszcie przyjętą akceptację ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Kwituje przepis [[rodion|Rodion]]: „W istocie, to słuszne. Faust też tak uważa.”, w kopalni rozpoznaje „To Peccatula.” i wymienia warunki oswajania Anomalii ([[peccatulum-irae|Peccatulum Irae]]; [[anomalie|Anomalie]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

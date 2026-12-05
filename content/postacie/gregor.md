@@ -216,6 +216,11 @@ Podsumowuje powitanie ekipy: „Hm, oni wszyscy chodzą na te same korepetycje c
 Przypomina [[aida|Aidzie]] zasadę sali: „…hazard jest wyłącznie dla zabawy.” — i słyszy w odpowiedzi: „No. A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
 }}
 
+{{opracowanie
+Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, na to nie mam odpowiedzi.”; zostaje wypchnięty przez [[rodion|Rodion]] przed [[dluznik-zakladnik|Dłużnika-zakładnika]] i odpowiada za wszystko fatalnym aktorstwem — „Propaganda. Niestety nie chwyciła.” — po czym „Przestań… sam się wstydzę…” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

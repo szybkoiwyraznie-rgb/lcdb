@@ -65,3 +65,7 @@ Martwi się o wykonalność: „Coraz trudniej będzie to odkręcić… Co ty ro
 {{opracowanie
 Zna reputację [[ekipa-tieqiu|Ekipy Tieqiu]]: „Ci tu słyną z niewyparzonych gęb”, a „samym ozorem wykończyli kilkudziesięciu ludzi z konkurencyjnych organizacji. Czysto psychicznie…” ([[diabelski-ozor|Diabelski ozór]]).
 }}
+
+{{opracowanie
+Wychwytuje trik Rodion jednym zdaniem: „Czyli… specjalnie go podpuściłaś, żeby wyglądało, że przyklejasz naklejkę życzeń?” ([[kawalek-papieru|Kawałek papieru]]).
+}}

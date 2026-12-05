@@ -132,6 +132,11 @@ Na pytanie o taniec pozostaje szczery: „Serce moje powiada, że się boi.” �
 Oddaje honory zwycięskiemu ozorowi: „Nie sposób nie nazwać tego twórczym. Zaiste, pióro… nie. Język mocniejszy jest od miecza.” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Prosi o przepis na wiarę: „…Kto ma wiarę, tego serce nie musi spadać w przepaść. Jakże taką wiarę zdobyć?” — i słyszy „psie szczekanie”: „…Może lepiej było nie pytać.” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

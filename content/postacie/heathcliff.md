@@ -148,6 +148,11 @@ Dokuczany za „ślepia jak u kundla” i czerep „bułka z samym powietrzem”
 Gdy zza drzwi sali prywatnej dobiega huk, każe: „Cofaj szybko zegar.” — po czym drużyna wpada do środka: drzwi okazują się „wątłą, chybotliwą konstrukcją z ryżowego papieru” ([[va-banque|Va banque]]).
 }}
 
+{{opracowanie
+Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

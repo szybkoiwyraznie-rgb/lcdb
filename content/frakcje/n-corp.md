@@ -4,10 +4,10 @@ slug: n-corp
 tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
-postacie: [outis, yuri]
+postacie: [outis, yuri, don-quixote]
 epizody: [etap-filia-d-02]
 watki: [wojna-gniazd]
-pojecia: [skrzydla]
+pojecia: [skrzydla, dzierzaca]
 tagi: [miasto]
 utworzono: 2026-12-03
 ---
@@ -33,4 +33,10 @@ Skrót „N Corp.” ma dokładnie ten sam kształt co nazwy potwierdzonych [[sk
 
 {{model pewnosc=45 pytanie="Dlaczego Outis kojarzy przywiązanie do pamiątki po zmarłej z N Corp.?"
 Outis zestawia z N Corp. gest Yuri, która w środku zagrożenia zbiera bezużyteczny już przedmiot wyłącznie dlatego, że należał do zabitej towarzyszki („Teraz już się do niczego nie przyda.” — „Przecież to… pamiątka po pani Ayi.”). W oczach doświadczonej wojskowej N Corp. uchodzi więc za wzorzec postępowania pozbawionego praktycznego sensu — być może związanego z kultem ludzkich pamiątek, rytuałami wokół zmarłych albo dogmatycznym odrzucaniem czystej użyteczności. Na jednym zdaniu Outis nie da się jeszcze rozstrzygnąć, czego dokładnie dotyczy ta obsesja.
+}}
+
+## Młoty i doktryna oczyszczania
+
+{{opracowanie
+Lustro pokazuje wnętrze korporacji w działaniu: Fanatyk N Corp. służy jako Młot — Średni, Mały albo Wielki — pod rozkazami Surowego i Dostojnego Inkwizytora („Koniec odpoczynku. Średnie i Małe Młoty, zbiórka w dotychczasowym szyku.”, „Trzeci Młot, naprzód o dwie przecznice. Wyczyścić teren.”). Doktrynę spina [[dzierzaca|Dzierżąca]]: „Zbyt wiele zła na tym świecie… Dzierżąca nie nadąży sama oczyścić go całego, przeto jej pomagam.” — a „zło przebijamy gwoźdźmi, by Dzierżąca mogła się nim posłużyć jako narzędziem, co utoruje drogę sprawiedliwości…”. Konserwy i szkolenia są miarą stażu; rekrutka, która „ani razu” nie kosztowała obu, zatraciła się w doktrynie najbardziej ze wszystkich — [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]: „Podobno najstraszniejsi są ci, którzy wierzą, że zawsze mają rację…”
 }}

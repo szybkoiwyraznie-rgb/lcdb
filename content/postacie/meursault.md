@@ -64,6 +64,11 @@ W Zaułkach na niekończące się potyczki z ludźmi gangu podsuwa rzeczowy wnio
 Na widok spiętrzonych wraków samochodów ogranicza się do jednego słowa: „Ponuro.” ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
+{{opracowanie
+Dopowiada za protezowego szefa: „Skąd to wiedziałaś? Z protezy całego ciała nie da się odczytać nawet wyrazu twarzy.”, a o aktorstwie [[gregor|Gregora]] tylko: „Propaganda. Niestety nie chwyciła.” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

@@ -91,6 +91,11 @@ Cieszy się przebraniem: „Nic nie szkodzi. Zawsze chciałem chociaż raz wło�
 Uczył się „sztuki zmieniania masek, choć nauczycieli miałem niewielu. Tylko trzech” — ale „potrzebne są rekwizyty: maski, wachlarze, kosmetyki…”, więc ta droga odpada ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Słyszy, że „coś się rusza za tymi kratami” („Może trzymają tu zwierzątka domowe?”), dostrzega poodgryzane palce strażników i cudzi się: „…To pewnie teraz modne?” ([[peccatulum-irae|Peccatulum Irae]]; [[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

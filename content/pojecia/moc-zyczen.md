@@ -22,3 +22,7 @@ Wywodzi się z dawnej kultury Zaułków J Corp.: „Żeby nikt nie mógł wydoby
 {{opracowanie
 Na pierwszym poziomie kasyna Moc Życzeń krąży jak żetony: [[saude|Saude]] wyjaśnia, że goście kasyna przy ruletce pod wejściem „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a do ruletki przymocowany jest kanister życzeń. Gdy pałka [[szef-ochrony-kasyna|Szefa ochrony kasyna]] mija uchylającego się [[heathcliff|Heathcliffa]], ruletka rozpryskuje się w drobny mak i „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń” — Dante odwraca od tej sceny głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[kanister-zyczen|Kanister życzeń]]).
 }}
+
+{{opracowanie
+Winda pod kasynem zdejmuje z naklejek aurę: [[rodion|Rodion]] wyjawia, że nigdy jej nie miała — „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni doktryny: „Osobliwość Mocy Życzeń J Corp. to oficjalna technologia, której działanie zostało szeroko udowodnione. Dziesiątki tysięcy ludzi zawiesiło całe życie na Mocy Życzeń…” Rodion odpowiada: „W dzisiejszych czasach nic tak nie przekonuje jak coś, co dodaje pewności siebie.” Winda dowodzi też, że [[gang-tingtang|gang Tingtang]] ma „maszynę do wydobywania Moc Życzeń” — maszynę, o którą toczy się tu bój.
+}}

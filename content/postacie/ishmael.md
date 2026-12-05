@@ -180,6 +180,11 @@ Parska śmiechem, gdy pytanie o dalszą walkę wisi w powietrzu: „…Przecież
 Stoi z drużyną za drzwiami z ryżowego papieru i podsłuchuje ostatnie rozdanie; po huku wpada z resztą do sali ([[va-banque|Va banque]]).
 }}
 
+{{opracowanie
+Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli oszczędnie urządzić sobie skarbców.”, broni prostoty przed [[hong-lu|Hong Lu]] („U ciebie w domu na coś, co trzęsie kratami… mówi się ‘zwierzątko’?”) i żartuje o „świetnych psach stróżujących” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

@@ -167,6 +167,11 @@ Bezradny wobec wojny ozorów pyta: „Co robimy? Jak będziemy się tylko tak bi
 Pożycza [[rodion|Rodionie]] swoje miejsce przy stole: to ona wchodzi do sali prywatnej jako „podejrzana, ale pewna siebie pełnomocniczka szefa gangu Tingtang”, on zaś przyznaje: „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa…” — a po huku widzi już tylko „bryzgi krwi, ślady, które zostały z Szefa Ekipy Tieqiu” ([[rola-szefa|Rola szefa]]; [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
 }}
 
+{{opracowanie
+Winda zdejmuje z niego „rolę szefa”: przyznaje, że „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa…”, a gdy [[rodion|Rodion]] wyjawia przepis na wiarę, pyta szczerze: „Rodia… chyba nie traktujesz tak wszystkiego, co ja mówię?” O [[sonya|Sonyi]]: „Jak na przyjaciela z rodzinnych stron coś między wami dziwnie zgrzytało.” Za kratami kopalni pyta wprost: „Myśleli, że da się oswajać Anomalie?” ([[kawalek-papieru|Kawałek papieru]]; [[peccatulum-irae|Peccatulum Irae]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie

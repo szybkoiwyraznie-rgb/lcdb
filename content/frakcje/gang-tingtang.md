@@ -30,3 +30,7 @@ Kolejne starcia prowadzą drużynę z Ulicy Lombardów przez boczne Zaułki aż 
 {{model pewnosc=55 pytanie="Czy gang Habanero i Rzeźnicy należą do czterech Syndykatów, które wspólnie wylicytowały kasyno?"
 [[saude|Saude]] wyjaśnia na [[ulica-lombardow|Ulicy Lombardów]], że w turnieju na najwyższym piętrze biorą udział „cztery Syndykaty, które wspólnie wylicytowały kasyno” ([[plan-na-lyzeczce|Plan na łyżeczce]]), a pod samym wejściem do budynku [[szef-gangu-tingtang|Szef gangu Tingtang]] odruchowo sprawdza stroje intruzów pod kątem dwóch konkretnych grup: „Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…” ([[koszule-tingtangowcow|Koszule tingtangowców]]). Skoro pilnuje progów kasyna tuż przed rozstrzygającą grą, najpewniej wypatruje właśnie współwłaścicieli i rywali z licytacji — choć mogą to być także mniejsze bandy ścierające się z tingtangowcami o teren w Zaułkach.
 }}
+
+{{opracowanie
+Winda pod kasynem dopowiada, skąd u niego pewność: „Szef gangu Tingtang ma przecież maszynę do wydobywania Moc Życzeń.” — maszynę, na którą [[rodion|Rodion]] stroiła cały plan z naklejką ([[moc-zyczen|Moc Życzeń]]; [[kawalek-papieru|Kawałek papieru]]).
+}}
