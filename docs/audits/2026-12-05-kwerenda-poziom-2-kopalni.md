@@ -6,12 +6,11 @@ Werdykt na **każdym** węźle wypełnia znamiona DONE dostawy. Węzły z hipote
 aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic nie zmienia w tym temacie”.
 
 - [x] `chcesz-oberwach-bolesnie` — anomalia, dystans 0 (zmiana)
-    - hipoteza pewnosc=75: „Czy piosenka kontenerów i boss Montowni podzespołów to ta sama istota?”
-    **Werdykt:** PRZEJRZANO — karta nowa z dostawy: boss Montowni, punkt wyboru maszyny i hipoteza o tożsamości głosu z kontenerów (pewnosc 75) zapisane na karcie.
+    - hipoteza pewnosc=70: „Czy istota, która wyszła z kontenerów, to ta sama, która czeka w Montowni podzespołów?”
+    **Werdykt:** PRZEJRZANO — karta nowa z dostawy: główne starcie piętra, punkt wyboru maszyny i hipoteza o tożsamości istoty z kontenerów (pewnosc 70) na karcie; po uwadze właściciela usunięto kwerendy z wiki gry — wiedza o grze tylko z dostaw (LESSONS 2.15).
 
 - [x] `jestem-mocarny-naprawde` — anomalia, dystans 0 (zmiana)
-    - hipoteza pewnosc=70: „Jak brzmi angielski oryginał nazwy Jestem mocarny! Naprawdę?”
-    **Werdykt:** PRZEJRZANO — karta nowa z dostawy; model nazwy (Grown Powerful! For Realsies?) oparty na kwerendzie nazw rodziny.
+        **Werdykt:** PRZEJRZANO — karta nowa z dostawy: ciosy i starcia z zestawienia; hipoteza o nazwie usunięta po uwadze właściciela — kwerenda sieciowa nie niesie wiedzy o grze (LESSONS 2.15).
 
 - [x] `peccatulum-irae` — anomalia, dystans 0 (zmiana)
     **Werdykt:** PRZEJRZANO — dopisano Spotkanie 9 „Linia produkcyjna 2” w Starciach; reszta karty bez zmian.
@@ -20,8 +19,7 @@ aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic 
     **Werdykt:** PRZEJRZANO — dopisano Spotkanie 8 „Linia produkcyjna 1” w Starciach; reszta karty bez zmian.
 
 - [x] `silniejszy-serio` — anomalia, dystans 0 (zmiana)
-    - hipoteza pewnosc=70: „Jak brzmi angielski oryginał nazwy Silniejszy? Serio?”
-    **Werdykt:** PRZEJRZANO — karta nowa z dostawy; model nazwy (Become Strong? Genuinely?) oparty na kwerendzie nazw rodziny.
+        **Werdykt:** PRZEJRZANO — karta nowa z dostawy: ciosy i starcia z zestawienia; hipoteza o nazwie usunięta po uwadze właściciela — kwerenda sieciowa nie niesie wiedzy o grze (LESSONS 2.15).
 
 - [x] `filia-j-03` — epizod, dystans 0 (zmiana)
     **Werdykt:** PRZEJRZANO — dopisano scenę Wesoła piosenka, miejsce poziom -2, akapit streszczenia i sekcję Przeciwnicy.
@@ -49,7 +47,7 @@ aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic 
 - [x] `wesola-piosenka` — scena, dystans 0 (zmiana)
     - hipoteza pewnosc=65: „Czemu od poziomu -2 nie ma strażników?”
     - hipoteza pewnosc=60: „Czym jest wesoła piosenka kontenerów?”
-    **Werdykt:** PRZEJRZANO — scena nowa z dostawy; dwie hipotezy (strażnicy od poziomu -2, wesoła piosenka) zapisane na karcie.
+    **Werdykt:** PRZEJRZANO — scena nowa z dostawy; dwie hipotezy (strażnicy od poziomu -2, wesoła piosenka) i Nawiązania (film Game of Death z Bruce’em Lee) na karcie.
 
 - [x] `dystrykt-10` — dzielnica, dystans 1 (↳ kopalnia-pod-kasynem-poziom-1)
     **Werdykt:** bez zmian — dostawa nic nie zmienia w tym temacie.

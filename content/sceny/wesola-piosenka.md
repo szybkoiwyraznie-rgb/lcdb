@@ -66,5 +66,15 @@ Na poziomie -1 strażnicy pilnowali skarbców, a „łatwo do samego dna was nie
 }}
 
 {{model pewnosc=60 pytanie="Czym jest wesoła piosenka kontenerów?"
-Piosenka rusza „Ledwie Meursault skończył mówić”, a drzwi otwierają się, gdy „Kontenery skończyły pracę” — śpiew toczy się w rytm pracy linii, jakby fabryka odzywała się sama z siebie, w stylu alarmu A-LARM!!!, który w zestawieniu walki powtarza każda z jej istot. Słowa piosenki opisują fabrykę jej własnym językiem: praca jest „Ale frajda!!!”, a dla wzmocnionych ludzi „Mierć!!!!” nie kończy wstawania z martwych.
+Piosenka rusza „Ledwie Meursault skończył mówić”, a drzwi otwierają się, gdy „Kontenery skończyły pracę” — śpiew toczy się w rytm pracy linii, jakby fabryka odzywała się sama z siebie, w stylu alarmu A-LARM!!!, który niesie ze sobą każda z jej istot. Słowa piosenki opisują fabrykę jej własnym językiem: praca jest „Ale frajda!!!”, a dla wzmocnionych ludzi „Mierć!!!!” nie kończy wstawania z martwych.
+}}
+
+## Nawiązania literackie i kulturowe
+
+{{kwerenda
+„The Game of Death!” to tytuł filmu z Bruce'em Lee — *Game of Death* (po polsku *Gra śmierci*), w którym bohater wędruje w górę pagody, a na każdym piętrze czeka go mocniejszy strażnik; najtrudniejsza walka czeka na szczycie. {{zrodlo tytul="Game of Death — Wikipedia" adres="https://en.wikipedia.org/wiki/Game_of_Death" data="2026-12-05"}}
+}}
+
+{{model pewnosc=55 pytanie="Czy „The Game of Death!” przywołuje film z Bruce'em Lee?"
+Maszyny fabryki śpiewają „The Game of Death!”, a kopalnia schodzi piętro po piętrze ku istotom, które stają coraz większe — jak wieża filmu, w której każde piętro ma swojego strażnika. Opowieść nie mówi jednak wprost, czy piosenka ma przywoływać właśnie ten film.
 }}

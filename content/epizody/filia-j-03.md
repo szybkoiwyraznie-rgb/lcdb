@@ -37,5 +37,5 @@ Poziom -2 traci strażników: zamiast nich pracę przejmuje podziemna fabryka. N
 }}
 
 {{opracowanie
-W Montowni podzespołów czeka boss: [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Wzmocnieni ludzie „wciąż wstają z martwych”, dopóki maszyna fabryki nie ogłosi „Procedura awaryjna nr 3: wstrzymanie pracy obiektu.” i nie stwierdzi: „Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
+W Montowni podzespołów czeka największa istota fabryki: [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Wzmocnieni ludzie „wciąż wstają z martwych”, dopóki maszyna fabryki nie ogłosi „Procedura awaryjna nr 3: wstrzymanie pracy obiektu.” i nie stwierdzi: „Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
 }}

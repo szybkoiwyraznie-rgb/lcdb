@@ -172,7 +172,7 @@ Winda zdejmuje z niego „rolę szefa”: przyznaje, że „Nie miałem poczucia
 }}
 
 {{opracowanie
-Na poziomie -2 zegar nie wdaje się w fabryczne pytania: „Dobra, rozumiem, ale uciekajmy! One śpiewały i pokazywały prosto na nas!” — rozumie wnioski Fausta i każe stąd wychodzić, póki piosenka kontenerów wskazuje prosto na drużynę ([[wesola-piosenka|Wesoła piosenka]]; [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
+Na poziomie -2 zegar przyjmuje wnioski Fausta i każe stąd wychodzić: „Dobra, rozumiem, ale uciekajmy! One śpiewały i pokazywały prosto na nas!” — póki piosenka kontenerów wskazuje prosto na drużynę ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
 }}
 
 
