@@ -13,9 +13,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Herszt zbirów to przywódca bandy z Zaułków. W etapie [[etap-yuri|Yuri]] wchodzi po wzmocnieniu, w etapie [[etap-mapa|Mapa]] prowadzi drugą część potyczki, a w etapie [[etap-trojka|Trójka]] to jego banda przyszła się mścić — herszt grozi wtedy: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W etapie [[etap-szkodniki|Szkodniki]] znów staje do boju. W Canto II, na Ulicy Lombardów, prowadzi wsparcie przy trzech Zbir-rachmistrzach ([[punkt-zbiorki|Punkt zbiórki]]).
+Herszt zbirów to przywódca bandy z Zaułków. W etapie [[etap-yuri|Yuri]] wchodzi po wzmocnieniu, w etapie [[etap-mapa|Mapa]] prowadzi drugą część potyczki, a w etapie [[etap-trojka|Trójka]] to jego banda przyszła się mścić — herszt grozi wtedy: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). W etapie [[etap-szkodniki|Szkodniki]] znów staje do boju. W Canto II, na Ulicy Lombardów, prowadzi wsparcie przy trzech [[zbir-rachmistrz|Zbirach-rachmistrzach]] ([[punkt-zbiorki|Punkt zbiórki]]).
 
-Herszta nie da się pomylić z podwładnymi: jako jedyny z zbirów ma trzy ciosy naraz i jako jedyny potrafi się zasłaniać. To on trzyma bandę przy starym zwyczaju — biorą autobus, bo chcą przejechać się cudzym kosztem.
+Herszta nie da się pomylić z podwładnymi: jako jedyny ze zbirów ma trzy ciosy naraz i jako jedyny potrafi się zasłaniać. To on trzyma bandę przy starym zwyczaju — biorą autobus, bo chcą przejechać się cudzym kosztem.
 }}
 
 ## Ciosy
@@ -31,10 +31,10 @@ Herszta nie da się pomylić z podwładnymi: jako jedyny z zbirów ma trzy ciosy
 ### Canto I
 
 {{opracowanie
-- [[etap-yuri|Yuri]] — w drugiej części potyczki, razem z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
+- [[etap-yuri|Yuri]] — w drugiej części potyczki, razem ze Zbirem-rachmistrzem, Bystrym i Wygłodniałym zbirem.
 - [[etap-mapa|Mapa]] — prowadzi drugą część potyczki z Obdartym weteranem; w pierwszej części potyczki go nie ma.
-- [[etap-trojka|Trójka]] — w pierwszej części potyczki z Bystrym i Wygłodniałym zbirem, w drugiej pojawia się dwukrotnie, z Zdziwionym i Obdartym weteranem. To jego banda przyszła się mścić ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
-- [[etap-szkodniki|Szkodniki]] — z Zbir-rachmistrzem, Bystrym i Wygłodniałym zbirem.
+- [[etap-trojka|Trójka]] — w pierwszej części potyczki z Bystrym i Wygłodniałym zbirem, w drugiej pojawia się dwukrotnie, ze Zdziwionym i Obdartym weteranem. To jego banda przyszła się mścić ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]).
+- [[etap-szkodniki|Szkodniki]] — ze Zbirem-rachmistrzem, Bystrym i Wygłodniałym zbirem.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
@@ -42,7 +42,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 ### Canto II
 
 {{opracowanie
-- [[punkt-zbiorki|Punkt zbiórki]] — dwaj w jednym spotkaniu na Ulicy Lombardów, obaj jako wsparcie przy pozycji 6.
+- [[lombard|Lombard]] — dwaj w jednym spotkaniu na Ulicy Lombardów ([[punkt-zbiorki|Punkt zbiórki]]), obaj jako wsparcie.
 }}
 
 ## Nazwa

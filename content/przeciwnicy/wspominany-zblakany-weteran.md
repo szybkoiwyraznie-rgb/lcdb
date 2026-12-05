@@ -23,7 +23,7 @@ Wspominany zbłąkany weteran to drugi z trójki weteranów piętra wspomnień w
 {{opracowanie
 - **Zamaszysty cios** — cięcie, dwie monety.
 - **Seria bloków** — obrona (blok), jedna moneta.
-- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Skorodowane wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia

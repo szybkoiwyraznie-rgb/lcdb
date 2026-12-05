@@ -87,7 +87,7 @@ export const POLA_DOZWOLONE = {
     'epizody', 'watki', 'dzielnice', 'frakcje', 'postacie', 'status', 'nastepny',
   ],
   epizod: [
-    ...WSPOLNE, 'rozdzial', 'kolejnosc', 'rodzaj', 'status', 'sceny',
+    ...WSPOLNE, 'rozdzial', 'kolejnosc', 'rodzaj', 'status', 'sceny', 'etapy_bez_fabuly',
     'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty', 'pojecia',
   ],
   scena: [
@@ -785,6 +785,11 @@ export function starciaZZestawien(zapisy, strony = []) {
       const etap = e.numer ?? etapZNazwyArchiwum(sciezka);
       if (!etap) continue;
       const scena = scenaEtapu(etap);
+      // Etap bez fabuły (uzupełnienie ADR 0019, LC_2_10-11): rozdział i epizód bierze się
+      // z rozegranego epizodu, który jawnie deklaruje ten etap (`etapy_bez_fabuly`).
+      const epizodBezFabuly = scena ? null : strony.find((s) => s?.typ === 'epizod' && s.status === 'rozegrane'
+        && Array.isArray(s.etapy_bez_fabuly) && s.etapy_bez_fabuly.map(String).includes(String(etap))
+        && String(sciezka).includes(String(s.rozdzial ?? '\u0000'))) ?? null;
       for (const p of e.przeciwnicy) {
         if (!wynik.has(p.nazwa)) wynik.set(p.nazwa, []);
         const lista = wynik.get(p.nazwa);
@@ -792,8 +797,8 @@ export function starciaZZestawien(zapisy, strony = []) {
         if (!st) {
           st = {
             etap,
-            epizod: scena?.epizod ?? null,
-            rozdzial: epizody.get(scena?.epizod)?.rozdzial ?? null,
+            epizod: scena?.epizod ?? epizodBezFabuly?.slug ?? null,
+            rozdzial: epizody.get(scena?.epizod)?.rozdzial ?? epizodBezFabuly?.rozdzial ?? null,
             kolejnosc: scena?.kolejnosc ?? Number.MAX_SAFE_INTEGER,
             ciosy: [],
           };
@@ -846,8 +851,12 @@ export function sprawdzKartyPrzeciwnikow(starcia, strony = []) {
 /**
  * Granica fabuły dla archiwum przeciwników (ADR 0008, 0019): każdy etap z zestawienia musi mieć
  * rozegraną scenę o numerze tego etapu (`numer_sceny` równy numerowi albo z literą, np. `0-4a`).
+ * Wyjątek (uzupełnienie ADR 0019, LC_2_10-11 — pierwszy etap bez dialogu): etap, którego gra nie
+ * wyposażyła w żadną fabułę, może być zadeklarowany jawnie na karcie **rozegranego** epizodu tego
+ * rozdziału (`etapy_bez_fabuly: ["2-11"]`) — walkę dokumentuje wtedy sekcja `## Przeciwnicy`
+ * epizodu, bez sceny i bez cytowania tabel zestawienia.
  */
-export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = null) {
+export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = null, strony = []) {
   const etapy = rozbierzPrzeciwnikow(tekst).map((e) => (e.numer ? e : { ...e, numer: etapZNazwyArchiwum(sciezka) }));
   if (etapy.length === 0) return [`${sciezka}: nie rozpoznano żadnego nagłówka „### Etap N · Tytuł” ani przeciwnika (ADR 0019)`];
   if (etapy.some((e) => !e.numer)) {
@@ -855,10 +864,13 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
   }
   const granica = sceny.find((s) => s.slug === postep?.ostatnia_scena);
   const rozegrane = sceny.filter((s) => granica && typeof s.kolejnosc === 'number' && s.kolejnosc <= granica.kolejnosc);
+  const bezFabuly = new Set((strony ?? [])
+    .filter((s) => s?.typ === 'epizod' && s.status === 'rozegrane' && String(sciezka).includes(String(s.rozdzial ?? '\u0000')))
+    .flatMap((s) => (Array.isArray(s.etapy_bez_fabuly) ? s.etapy_bez_fabuly.map(String) : [])));
   const problemy = [];
   for (const etap of etapy) {
     const wzor = new RegExp(`^${etap.numer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
-    if (!rozegrane.some((s) => wzor.test(String(s.numer_sceny ?? '')))) {
+    if (!rozegrane.some((s) => wzor.test(String(s.numer_sceny ?? ''))) && !bezFabuly.has(String(etap.numer))) {
       problemy.push(`${sciezka}: etap ${etap.numer}${etap.tytul ? ` („${etap.tytul}”)` : ''} nie ma rozegranej sceny — zestawienie przeciwników wyprzedza fabułę (ADR 0008, 0019)`);
     }
   }

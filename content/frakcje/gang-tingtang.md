@@ -3,9 +3,12 @@ typ: frakcja
 slug: gang-tingtang
 tytul: Gang Tingtang
 rodzaj: syndykat
+siedziba: wieza-samochodow
+dzielnice: [dystrykt-10, zaulki]
 postacie: [tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
 epizody: [doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
 watki: [skarb-u-kresu-piekla]
+pojecia: [moc-zyczen, osobliwosc]
 tagi: [tingtang, j-corp, kasyno, zaulki]
 utworzono: 2026-12-02
 ---
@@ -17,5 +20,13 @@ Osławiony gang z Zaułków J Corp., jeden z czterech Syndykatów, które wspól
 }}
 
 {{opracowanie
-W lombardzie na Ulicy Lombardów gang pokazuje się z drugiej strony: dwóch zbirów ściąga z właściciela „opłatę za miejsce” i grozi „szefowi” („Mam przez ciebie oberwać od szefa?”), a gdy Don Quixote powala jednego lancą, drugi wskazuje Dantego: „Czerwony… zegarowy łeb…”. Zbirzy nie mylą się co do twarzy — i to oni zmuszają Grzeszników do ucieczki na zewnątrz ([[don-quixote|Don Quixote]]; [[dante|Dante]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
+W lombardzie na [[ulica-lombardow|Ulicy Lombardów]] gang pokazuje się w praktyce: [[tingtangowiec-z-wiejskim-akcentem|Tingtangowiec z wiejskim akcentem]] ściąga z właściciela opłatę za miejsce i żąda wydania „tamtego” ([[moc-zyczen|Mocy Życzeń]]) zamiast pieniędzy, a gdy [[don-quixote|Don Quixote]] powala go lancą, nadbiegający [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]] słyszy od kompana wskazanie na [[dante|Dantego]]: „Czerwony… zegarowy łeb…” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
+}}
+
+{{opracowanie
+Kolejne starcia prowadzą drużynę z Ulicy Lombardów przez boczne Zaułki aż pod [[wieza-samochodow|wieżę z aut]] — złomowisko zostawionych przez hazardzistów samochodów, na których handlu gang Tingtang wybił się w okolicy. Pod drzwiami kasyna [[szef-gangu-tingtang|Szef gangu Tingtang]] próbuje odgadnąć, kto przysłał intruzów („Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…”), po czym przegrywa starcie wraz ze swoimi ludźmi ([[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcem, który chciał być groźny]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowcem nielubiącym fasoli]] i [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowcem z wiejskim akcentem]]). Grzesznicy odbierają im koszule jako przebranie oraz Kanister życzeń ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[wejscie-do-kasyna|Wejście do kasyna]]; [[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy gang Habanero i Rzeźnicy należą do czterech Syndykatów, które wspólnie wylicytowały kasyno?"
+[[saude|Saude]] wyjaśnia na [[ulica-lombardow|Ulicy Lombardów]], że w turnieju na najwyższym piętrze biorą udział „cztery Syndykaty, które wspólnie wylicytowały kasyno” ([[plan-na-lyzeczce|Plan na łyżeczce]]), a pod samym wejściem do budynku [[szef-gangu-tingtang|Szef gangu Tingtang]] odruchowo sprawdza stroje intruzów pod kątem dwóch konkretnych grup: „Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…” ([[koszule-tingtangowcow|Koszule tingtangowców]]). Skoro pilnuje progów kasyna tuż przed rozstrzygającą grą, najpewniej wypatruje właśnie współwłaścicieli i rywali z licytacji — choć mogą to być także mniejsze bandy ścierające się z tingtangowcami o teren w Zaułkach.
 }}

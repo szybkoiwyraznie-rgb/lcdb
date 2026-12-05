@@ -28,7 +28,7 @@ Jia Huan kończy powitania słowami „No, dość tych powitań.”, klaszcze dw
 }}
 
 {{model pewnosc=45 pytanie="Czy Jia Huan pilnuje Hong Lu w imieniu rodziny?"
-Do Hong Lu mówi: „Szkoda, że rodzina nie widzi cię w tym stanie.”, a Hong Lu odpowiada mu „bracie”. Jia Huan ocenia ubranie, nie powitanie — jak ktoś, kto raportuje stan, a nie jak brat cieszący się ze spotkania. To on kończy rozmowę: „No, dość tych powitań.”. Jeśli pilnuje go w imieniu rodziny, wyprawa do filii jest rodzinna nie tylko dla Hong Lu. Przeciw: to może być zwykłe braterskie złośliwe.
+Do Hong Lu mówi: „Szkoda, że rodzina nie widzi cię w tym stanie.”, a Hong Lu odpowiada mu „bracie”. Jia Huan ocenia ubranie, nie powitanie — jak ktoś, kto raportuje stan, a nie jak brat cieszący się ze spotkania. To on kończy rozmowę: „No, dość tych powitań.”. Jeśli pilnuje go w imieniu rodziny, wyprawa do filii jest rodzinna nie tylko dla Hong Lu. Przeciw: to może być zwykła braterska złośliwość.
 }}
 
 ## Relacje
@@ -39,4 +39,14 @@ Do Hong Lu mówi: „Szkoda, że rodzina nie widzi cię w tym stanie.”, a Hong
 
 {{opracowanie
 **[[hermann|Hermann]], [[gubo|Gubo]].** Stoją z nim w tej samej grupie przy Złotej Gałęzi. To on kończy powitania i odsuwa Grzeszników od rozmowy.
+}}
+
+## Imię
+
+{{kwerenda
+Jia Huan (賈環) to młodszy przyrodni brat Jia Baoyu w *Śnie czerwonego pawilonu* Cao Xueqina. Jest synem konkubiny Zhao, w domu jest pogardzany i nielubiany. Z zazdrości i złośliwości pewnego razu wylewa na Baoyu gorący wosk ze świecy, by go oślepić. {{zrodlo tytul="Dream of the Red Chamber — Wikipedia" adres="https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber" data="2026-12-03"}}
+}}
+
+{{model
+Hong Lu mówi do niego „bracie” i wspomina, że od dziecka nie lubił bawić się z młodszym bratem, bo „ciągle oszukiwał i robił na złość” ([[plan-na-lyzeczce|Plan na łyżeczce]]). Jia Huan ocenia jego ubranie i żałuje w imieniu „rodziny” ([[prezent-dla-syna|Prezent dla syna]]). W powieści Jia Huan to młodszy brat Baoyu, pogardzany syn konkubiny, znany ze złośliwości. W opowieści to Hong Lu mówi o młodszym bracie, a Jia Huan pilnuje go w imieniu rodziny.
 }}

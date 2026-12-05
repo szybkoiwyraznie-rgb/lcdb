@@ -14,7 +14,7 @@ utworzono: 2026-11-30
 ## Opis
 
 {{opracowanie
-Pierwsza Anomalia, z którą Grzesznicy walczą w filii, atakuje bez ostrzeżenia. „Wtem twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). [[aya|Aya]] ginie na miejscu. [[dante|Dante]] widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. [[gregor|Gregor]] wątpi, czy to w ogóle osoba. Zestawienie przeciwników nazywa ją Jabłko Hebanowej Królowej. Ma owoc, dwie łodygi i korzenie.
+Pierwsza Anomalia, z którą Grzesznicy walczą w filii, atakuje bez ostrzeżenia. „Wtem twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). [[aya|Aya]] ginie na miejscu. [[dante|Dante]] widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. [[gregor|Gregor]] wątpi, czy to w ogóle osoba. Nazywa się Jabłko Hebanowej Królowej i ma owoc, dwie łodygi oraz korzenie.
 }}
 
 {{opracowanie

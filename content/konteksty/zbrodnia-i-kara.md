@@ -55,3 +55,34 @@ Akta mówią, że Rodion urodziła się w [[zaulki|Zaułkach]] i że „lubi pie
 {{model
 Raskolnikow żyje w nędzy petersburskiego poddasza. Rodion pochodzi z Zaułków, a akta piszą, że widać po niej „przykre piętno” tego urodzenia. W obu wypadkach bieda i myśl o pieniądzach są tłem postaci. Na tym zestawienie na razie się kończy.
 }}
+
+## Lombard i topór
+
+{{kwerenda
+W powieści Raskolnikow zastawia zegarek ojca (i pierścionek zaręczynowy siostry) w mieszkaniu starej lichwiarki, Alony Iwanowny. Zastaw jest pretekstem do wejścia do jej mieszkania. Jego bronią jest topór — ukradziony z podwórka. {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-03"}}
+}}
+
+{{dostawa
+:::zapis
+**Rodion:** A ile byś za niego dał, dziadku?
+**Dante:** Rodia… Po co pytasz o cenę…
+:::
+}}
+
+{{opracowanie
+W lombardzie [[wlasciciel-lombardu|właściciel]] wycenia zegarową głowę [[dante|Dantego]], a [[rodion|Rodion]] żartuje: „A ile byś za niego dał, dziadku?” ([[plan-na-lyzeczce|Plan na łyżeczce]]). Raskolnikow zastawiał zegarek w mieszkaniu starej lichwiarki. Rodion żartuje z zastawienia zegara — i to w lombardzie, w którym drużyna spotyka się z [[lcc|LCC]].
+}}
+
+{{dostawa
+:::zapis
+Przy trafieniu 50% szansy na nałożenie 1 Krwawienia.
+:::
+}}
+
+{{opracowanie
+Tożsamość [[rodion|Rodion]] walczy toporem: Rąbnięciem z góry, Serią cięć toporem i Rozprawą, a zdolność, która działa sama, nazywa się „Rozłupanie zła” ([[lcb-grzesznik-rodion|Grzesznik LCB]]). Topór z powieści stał się tu jej bronią. Powieść nie powiedziała jeszcze, do czego Raskolnikow użyje swojego topora — i opowieść też tego nie mówi.
+}}
+
+{{model
+Lombard i topór to dwa motywy, które już pojawiły się w opowieści: zastaw zegara i broń z powieści. Rodion żartuje z zastawienia zegarowej głowy Dantego, a jej Tożsamość walczy toporem ze zdolnością „Rozłupanie zła”, która działa sama. Czyn, od którego powieść bierze tytuł, i jego następstwa zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+}}

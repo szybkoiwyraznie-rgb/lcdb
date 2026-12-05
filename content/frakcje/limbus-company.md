@@ -60,5 +60,5 @@ W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i 
 }}
 
 {{opracowanie
-Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company.
+Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}

@@ -15,11 +15,11 @@ utworzono: 2026-12-02
 ## Portret
 
 {{opracowanie
-Saude z LCC przychodzi na spotkanie w lombardzie jako pierwsza i mówi „słodkim, nad wyraz uprzejmym” głosem: „Martwiłam się, Faust. Byliśmy umówieni na czwartą, a minął już kwadrans.”. Faust tłumaczy spóźnienie autobusem, a Saude przechodzi do człowieka-zegara: „Aha, to dlatego wozicie ze sobą nawet takiego człowieka-zegar? Budzika to on chyba nie ma, co?”. Na sam koniec sama się przedstawia: „Proszę dodać jeszcze ‘zespół Before’. Ach, ja jestem Saude, a to Effie, o tak” ([[lcc|LCC]]; [[effie|Effie]]; [[punkt-zbiorki|Punkt zbiórki]]).
+Saude z LCCB odzywa się na spotkaniu w lombardzie jako pierwsza i mówi „słodkim, nad wyraz uprzejmym” głosem: „Martwiłam się, Faust.” oraz wypomina kwadrans spóźnienia („Byliśmy umówieni na czwartą, a minął już kwadrans. Przecież nie zapomniała pani, jak się odczytuje godzinę z zegara, prawda?”). Ostre kpiny zostawia [[effie|Effiemu]], a na końcu przedstawia oboje: „Proszę dodać jeszcze ‘zespół Before’. Ach, ja jestem Saude, a to Effie, o tak.” ([[lcc|LCC]]; [[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
-Na spotkanie przyszła dla Vergiliusa: „Zgodziłam się dołączyć do operacji tylko dlatego, że liczyłam, że chociaż go zobaczę”. Vergiliusa nie ma — i Saude jest tym mniej zdziwiona, im dalej rozmowa zachodzi w obrażanie Grzeszników. Twarz Faust poznaje od dawna („Faust od początku miała jakąś nietęgą minę” to już ton Effie), a sama Saude pilnuje godziny i porządku, nie okazji do zwady ([[vergilius|Vergilius]]; [[faust|Faust]]).
+Na operację zgłosiła się dla [[vergilius|Vergiliusa]]: „Zgodziłam się dołączyć do operacji tylko dlatego, że liczyłam, że chociaż go zobaczę.”. Pilnuje zegarka, dokumentacji i procedur, pod uprzejmym uśmiechem kryjąc coraz większy wysiłek, by zachować spokój przy wybrykach Grzeszników ([[faust|Faust]]).
 }}
 
 ## Podróż
@@ -27,25 +27,41 @@ Na spotkanie przyszła dla Vergiliusa: „Zgodziłam się dołączyć do operacj
 ### Canto II
 
 {{opracowanie
-Saude wchodzi do lombardu na Ulicy Lombardów w środku kłótni o zegarową głowę Dantego i chusteczkę Hong Lu, wyprowadza Faust z zegara („Nie zapomniałam. To po prostu nie ja prowadziłam autobus.”) i dowiaduje się, że pierwsze zadanie Grzeszników „od początku zakładało porażkę”. Z Effie są partnerkami z „zespołu Before”, wysłanymi przez LCC do wspólnej operacji o Złotą Gałąź — i wychodzą z lombardu z tym samym wrażeniem, z jakim weszły: że trafiły do „dzieciaków, co spaprały odbijanie Złotej Gałęzi” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+Saude wchodzi z Effiem do lombardu na Ulicy Lombardów w trakcie rozmowy o zegarowej głowie Dantego i chusteczce Hong Lu, wypomina Faust spóźnienie i słyszy wyjaśnienie, że pierwsze zadanie Grzeszników „od początku zakładało porażkę”. Oboje występują jako partnerzy z „zespołu Before” we wspólnej operacji zdobycia Złotej Gałęzi ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie
-W drugim lombardzie podaje plan „na łyżeczce” („Proszę sprawdzić dokumenty w tej kopercie i zrobić do-o-okładnie tak, jak tam napisano”), tłumaczy zaułkowe prawo obcych i ucina temat Jurodiwych. Po lance Don Quixote stoi w milczeniu, a na koniec każe wychodzić: „każdy lombard, który zwęszy to zamieszanie, zaraz zamknie drzwi” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
+W tym samym lombardzie wykłada plan operacji „na łyżeczce” („Proszę sprawdzić dokumenty w tej kopercie i zrobić do-o-okładnie tak, jak tam napisano.”), objaśnia dosypanie środka nasennego szefowi gangu Tingtang i pilnuje wybierania przebrań z gablot. Gdy do środka wkracza poborca haraczu, powstrzymuje drużynę przed interwencją („Zaułki mają własne prawa, które splatają się w jedną gęstą sieć, i tak to wszystko się kręci, tak się składa.”), a po ataku [[don-quixote|Don Quixote]] ostrzega, że teraz każdy okoliczny lombard zamknie przed nimi drzwi ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 {{opracowanie
-W Zaułkach Dystryktu 10 odkrywa złomowisko przy wieży z aut i proponuje plan B: przebierać się za tingtangowców, żeby wejść na najwyższe piętro i podbierać gangowi trochę Mocy Życzeń ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[moc-zyczen|Moc Życzeń]]; [[heathcliff|Heathcliff]]).
+W Zaułkach Dystryktu 10, widząc zapał [[heathcliff|Heathcliffa]] do rozbicia gangu przy wieży z aut, przekuwa porażkę pierwszego planu w plan B: „przebierzemy się wszyscy za tingtangowców”, żeby wejść grupą na najwyższe piętro i przy okazji podebrać gangowi trochę [[moc-zyczen|Mocy Życzeń]] ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
-Jako przewodniczka oprowadza po „ukrytej atrakcji zaułków”: dawnym przystanku hazardzistów i trampolinie, z której gang Tingtang wybił się na handel używanymi autami ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
+Na złomowisku robi za przewodniczkę po „ukrytej atrakcji tutejszych zaułków” — miejscu, które nazywa „trampoliną, z której gang Tingtang wybił się na handlu używanymi autami” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-Oświadcza, że ona i Effie są z innego działu i prosi, by nie wrzucać ich z Grzesznikami do jednego worka; gdy Ryōshū marudzi, prosi, by ktoś zamknął jej usta; dzieli role: „państwo są tingtangowcami, a my krupierami” ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[lcc|LCC]]).
+Po pokonaniu [[szef-gangu-tingtang|Szefa gangu Tingtang]] zaznacza, że ona i Effie są z innego działu i nie życzą sobie wrzucania do jednego worka z Grzesznikami, prosi o uciszenie [[ryoshu|Ryōshū]], tłumaczy działanie naklejek z Kanistra życzeń i dzieli role przed otwarciem drzwi kasyna: „A więc państwo są tingtangowcami, a my krupierami.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 {{opracowanie
-Jako krupierka wymienia żetony z Effie i skinia na Grzeszników; chwali Kierownika za naklejki życzeń („z taką ilością życzeń przyklejonych wygra się bez trudu każde rozdanie”) i przypomina, by nie przyciągać uwagi ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[moc-zyczen|Moc Życzeń]]).
+W kasynie sprawnie wtapia się w obsługę przy wymianie żetonów, ukradkiem kiwa Grzesznikom głową i upewnia się, że [[dante|Dante]] przykleił naklejki życzeń („Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”) — dokładnie w chwili, gdy Kierownik rozbija bank na automacie ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
+{{opracowanie
+Przypomina cel („…naszym celem nie jest zdemolowanie pierwszego poziomu kasyna, tylko wygrana w grze na najwyższym piętrze”), wyjaśnia ruletkę pod wejściem i wyje krzykiem niczym w agonii, gdy pałka ochroniarza rozpryskuje kanister życzeń („Ka… kanister życzeń…!”). Podjmuje wtedy decyzję: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
+{{opracowanie
+Pisze „zawczasu notatkę wyjaśniającą, ot co”, a gdy mariachi zachwycają się Sinclairem („Rośnie z ciebie ktoś wielki”), protestuje służbowo: „Ten chłopiec jest pracownikiem naszej firmy. Podkupywanie talentów bez zezwolenia to poważne naruszenie prawa, tak się składa.” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Przyznaje wprost: „Zupełnie nie rozumiałam, co sobie myśleli na górze, zbierając państwa w jeden zespół.”, by po „prawdziwym” ozorze [[ryoshu|Ryōshū]] zgodzić się: „Tak jak jest… też nie jest źle.” — „wygląda na to, że wreszcie pani to zaakceptowała” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
+{{opracowanie
+Towarzyszy drużynie na najwyższym piętrze kasyna i stoi za drzwiami sali prywatnej, gdy [[rodion|Rodion]] gra o [[zlote-galezie|Złotą Gałąź]]; po huku wpada z resztą do środka ([[rola-szefa|Rola szefa]]; [[va-banque|Va banque]]).
 }}

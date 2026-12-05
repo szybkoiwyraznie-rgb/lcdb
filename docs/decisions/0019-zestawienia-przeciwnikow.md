@@ -38,3 +38,9 @@ Prawie wszystko to rachunki walki, które ADR 0013 p. 3 każe pomijać całkowic
 - Kronika wie, z kim Grzesznicy walczyli w każdym etapie, także gdy dialog tego nie mówi. Mechanika nadal nie przecieka do treści.
 - Każdy dodatek zostawia ślad na kartach. Pilnuje tego brama nazw, tak jak pokrycie akt i piosenek.
 - Archiwum zachowuje komplet liczb, więc późniejsza decyzja może z nich skorzystać bez nowej dostawy.
+
+## Uzupełnienie (LC_2_10-11, 2026-12-04): etap bez fabuły
+
+Dostawa LC_2_10-11 przyniosła pierwszy etap, którego gra w ogóle nie wyposażyła w dialog: Etap 2-11 „U.K. 2" to wyłącznie zestawienie starć (czterej Wesoły mariachi, potem czterej Żwawy). Punkt 5 („etap musi mieć rozegraną scenę") i punkt 2 („to nie scena") zawiesiłyby wtedy build na zawsze — fabuła dla takiego etapu nigdy nie nadejdzie, a scena opierająca się na zestawieniu jest zakazana (pokrycie wierszami wymusiłoby cytowanie tabel).
+
+Rozstrzygnięcie: etap bez fabuły zostaje **bez sceny**, a jego walkę dokumentuje karta **rozegranego epizodu** w sekcji `## Przeciwnicy` (punkt 6). Bramka granicy zwalnia taki etap, gdy epizod tego samego rozdziału deklaruje go jawnie w frontmatterze: `etapy_bez_fabuly: ["2-11"]` — deklaracja działa tylko przy `status: rozegrane` i zgodnym rozdziale (`sprawdzGranicePrzeciwnikow`, `starciaZZestawien`). Mapowanie zestawień na epizody i rozdziały idzie wtedy przez deklarację zamiast przez scenę; `postep.ostatnia_scena` pozostaje na ostatniej scenie z dialogiem. Zestawienie, które przyjdzie dla etapu, którego fabuła dopiero nadejdzie, nadal zatrzymuje build — deklaracji nie wpisujemy „na zapas".

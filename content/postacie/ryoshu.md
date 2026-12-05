@@ -92,19 +92,35 @@ Rzuca skrót „W.M.”, a gdy Heathcliff pyta, co to znaczy, tłumaczy: „Wysi
 }}
 
 {{opracowanie
-Gdy broń tingtangowców wychodzi z pazuchy, proponuje rozwiązanie bez ucieczki: „Ha. Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.” — i przytakuje Effie, że można wyplenić cały gang ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+Gdy broń tingtangowców wychodzi zza pazuchy, proponuje rozwiązanie bez ucieczki: „Ha. Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.” — i podchwytuje sarkazm Effiego o wyplenieniu całego gangu z korzeniami ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-Jednym ciosem powala pierwszego tingtangowca w Zaułkach Dystryktu 10 — drugi pada od Yi Sanga, trzeci od Ishmael ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+Po starciu w bocznych uliczkach Zaułków kwituje przeciwników z pogardą: „Śmiechu warte. Nic wielkiego.” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
-Domaga się koszuli od Effie („Zamień się ze mną. Dawaj.”), słyszy odmowę — „t-to szyte na miarę” — i odrzuca samo przebranie: „Nie mam ochoty. Takie rzeczy to dla tchórzy.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+Zamiast wkładać brudną koszulę zbira, żąda od [[effie|Effiego]], by oddał jej swój czysty strój („Zamień się ze mną. Dawaj.”), a po jego wymówce odmawia samego przebierania się: „Nie mam ochoty. Takie rzeczy to dla tchórzy.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 {{opracowanie
-Jedyna bez przebrania — „Nie noszę cudzych łachów” — i tym samym zdradza Grzeszników na oczach ochroniarzy ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[gregor|Gregor]]).
+Wchodzi do kasyna jako jedyna w swoich zwykłych ubraniach („Nie noszę cudzych łachów.”), dopełniając klęski kamuflażu po jackpocie Dantego ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[gregor|Gregor]]).
+}}
+
+{{opracowanie
+Ma dość „guzdrania”: pożycza od Yi Sanga sztylet („Wolno pani zabrać go na zawsze.”) i ciska nim dokładnie w mocowanie żyrandola — „…Tak wygląda sztuka.”. Narracja podkreśla, że odkąd została Grzesznicą, utraciła część dawnej siły, lecz „wciąż była mistrzynią ostrza”. Na pytanie o sens rzutu odpowiada jednym słowem: „…Performans.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
+}}
+
+{{opracowanie
+Na [[kasyno-poziom-2|drugim poziomie kasyna]] spojrzenia [[wesoly-mariachi|mariachi]] odbiera jako zapowiedź walki: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.” — skrót, o którym mariachi nie słyszeli („Co to jest U.K.?!”). Gdy zaś ci dostrzegają zegarowe wskazówki [[dante|Dantego]], potwierdza gotowość jednym zdaniem: „Oczywiście. Dante.” ([[ukrece-kark|U.K. — Ukręcę kark]]).
+}}
+
+{{opracowanie
+Na pytanie o taniec odpowiada w swoim stylu: „Dawno nie tańczyłam z ostrzem. Czemu nie. Wszystkich porozpruwam.” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Występuje jako „asa w rękawie” drużyny: jej opis, ocenzurowany przez narratora („Najpierw porządnie @#$@#$…”), jest „tak szczegółowy, okrutny i potworny”, że członkowie [[ekipa-tieqiu|Ekipy Tieqiu]] „słuchali z błyszczącymi oczami, a kilku nawet robiło notatki” — „Czarodziejka ozora czy cosik?” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
 ## Relacje

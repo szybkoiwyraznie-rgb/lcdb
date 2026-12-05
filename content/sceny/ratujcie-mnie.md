@@ -5,7 +5,7 @@ tytul: Ratujcie mnie
 epizod: etap-filia-d-02
 numer_sceny: "1-11p"
 kolejnosc: 35
-streszczenie: "Tomah znów pojawia się przed Grzesznikami i tym razem błaga o ratunek, zanim rozbryzguje się na nic. Od nieba spada ogromna dłoń, która ściga uciekających. Gregor dochodzi do wniosku, że skoro to jego świat, nie wolno uciekać przed ręką „tej osoby”, i proponuje przestać się opierać. Dłoń ich pochwycila, a pole bitwy zmienia się w znajome miejsce."
+streszczenie: "Tomah znów pojawia się przed Grzesznikami i tym razem błaga o ratunek, zanim rozpryskuje się bez śladu. Z nieba spada ogromna dłoń, która ściga uciekających. Gregor dochodzi do wniosku, że skoro to jego świat, nie wolno uciekać przed ręką „tej osoby”, i proponuje przestać się opierać. Dłoń ich pochwyciła, a pole bitwy zmienia się w znajome miejsce."
 zapis: rozgrywka/zapisy/2026-12-01-052-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [dante, tomah, rodion, outis, heathcliff, faust, don-quixote, ishmael, gregor, sinclair, yuri]
 dzielnice: [dystrykt-4]
@@ -112,23 +112,23 @@ To odwrócenie jego roli z [[moje-wspomnienia|Moje wspomnienia]] i [[u-nas-niby-
 {{opracowanie
 ### Dłoń z nieba
 
-Grzesznicy biegną, a z nieba spada „ogromny dłoń”, która ani myśli przestać ich ścigać. [[heathcliff|Heathcliff]] pyta o pomysł, [[faust|Faust]] słyszy „w przestrzeni umysłu… zbyt wiele zmiennych”, żeby decydować pochopnie. [[don-quixote|Don Quixote]] woła, że prawdziwy bohater się nie ugnie, a Rodion nie ma ochoty „dźwigać trupów rozgniecionych na papkę” i przeprasza Dantego. Heathcliff nazywa Faust „Jaśnie pani”, która „wszystko wie”, a ta przyznaje, że natychmiastowego rozwiązania nie ma — tylko tyle, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”.
+Grzesznicy biegną, a z nieba spada ogromna dłoń, która ani myśli przestać ich ścigać. [[heathcliff|Heathcliff]] pyta o pomysł, [[faust|Faust]] słyszy „w przestrzeni umysłu” zbyt wiele zmiennych, żeby decydować pochopnie. [[don-quixote|Don Quixote]] woła, że prawdziwy bohater się nie ugnie, a Rodion nie ma ochoty „dźwigać trupów rozgniecionych na papkę” i przeprasza Dantego. Heathcliff nazywa Faust „Jaśnie pani”, która „wszystko wie”, a ta przyznaje, że natychmiastowego rozwiązania nie ma — tylko tyle, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”.
 }}
 
 {{opracowanie
 ### Ścieżka w sercu
 
-[[yuri|Yuri]] nazywa Gregora „Panie Gregorze?”, a ten staje. „Jeśli to mój świat… Nie możemy uciekać przed tą ręką”. Heathcliff pyta, czy oszalał. Gregor mówi: „Nigdy w życiu niczego nie zrobiłem z własnej woli”, więc „może odpowiedzią jest przestać się opierać”. Dodaje, że paznokcie mają „lakier w taki wzorek” i że „Jeśli to ręka ‘tej osoby’, to nigdy mnie nie wypuści”. Faust mówiła, że to „ścieżka w moim sercu” — a ta „prowadzi w ślepy zaułek”. Wspomina też, że „Ani koszmar, ani droga… nigdy nie wymknęły się spod kontroli tej osoby”. Zanim Dante zdąży zapytać, na ziemię pada cień i dłoń ich pochwycila.
+[[yuri|Yuri]] zwraca się do zatrzymującego się towarzysza: „…Panie Gregorze?”. Gregor odpowiada: „Jeśli to mój świat… Nie możemy uciekać przed tą ręką”. Heathcliff pyta, czy oszalał. Gregor mówi: „Nigdy w życiu niczego nie zrobiłem z własnej woli”, więc „może odpowiedzią jest przestać się opierać”. Zwraca uwagę na paznokcie z lakierem „w taki wzorek” i dodaje: „Jeśli to ręka ‘tej osoby’, to nigdy mnie nie wypuści”. Ścieżka w jego sercu „prowadzi w ślepy zaułek”, bo „Ani koszmar, ani droga… nigdy nie wymknęły się spod kontroli tej osoby”. Zanim Dante zdąży zapytać, na ziemię pada cień i dłoń ich pochwyciła.
 }}
 
 {{model
-Nie wiadomo, do kogo należy ręka z „lakierem w taki wzorek”. Gregor nazywa ją „tej osoby”, a Faust — ścieżką w jego sercu. Opowieść nie podaje imienia. Dłoń ściga Grzeszników tak jak ręka, która walczyła z nimi na Linii obrony.
+Nie wiadomo, do kogo należy ręka z „lakierem w taki wzorek”. Gregor przypisuje ją „tej osobie”, pod której kontrolą pozostawały jego koszmar i droga. Opowieść nie podaje w tej scenie imienia.
 }}
 
 {{model pewnosc=45 pytanie="Czy dłoń z lakierem należy do Hermann?"
-Gregor rozpoznaje rękę: jeśli to ręka „tej osoby”, to nigdy go nie wypuści — a wcześniej wyznaje: „Nigdy w życiu niczego nie zrobiłem z własnej woli”. Faust mówi o ścieżce w sercu, która „nigdy nie wymknęła się spod kontroli tej osoby”. Jedyną taką osobą, która operowała Gregora i dała mu prezent, jest dyrektorka Hermann — operowała go osobiście, nazywa go „synu” i trąca stopą głowę Yuri. Lakier na paznokciach pasuje do kobiety z grupy polującej na Gałęzie. Przeciw: tę samą rękę widzieli na Linii obrony, a tam mogła być częścią Anomalii, tak jak macka, która zabiła Ayę.
+Gregor rozpoznaje wzór lakieru: jeśli to ręka „tej osoby”, to nigdy go nie wypuści — a wcześniej wyznaje: „Nigdy w życiu niczego nie zrobiłem z własnej woli”. Mówi też, że „Ani koszmar, ani droga… nigdy nie wymknęły się spod kontroli tej osoby”. Jedyną kobietą z przeszłości Gregora o takiej władzy nad jego losem jest dyrektorka [[hermann|Hermann]], która osobiście go operowała ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]; [[prezent-dla-syna|Prezent dla syna]]). Przeciw: w Głębi Jaźni obrazy przybierają potworne rozmiary i łączą różne wspomnienia, a opowieść nie pokazuje dłoni Hermann w rzeczywistości.
 }}
 
 {{model pewnosc=60 pytanie="Czy zegar Dantego wyczuwa Złotą Gałąź?"
-Faust nie szuka Gałęzi oczami: mówi, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”. Reakcją Dantego ma więc być ból — ten sam, który czuł już na słowie „Aspekt”, gdy Vergilius obiecywał mu wyrznięcie go za odzyskanie esencji. Jeśli zegar reaguje na obecność Gałęzi, Dante jest żywym kompasem wyprawy, a Faust umie ten kompas odczytywać — dlatego wie, gdzie powinna stać Anomalia, w której gałąź zapuściła korzenie. Opowieść nie mówi, jak Dante odróżnia jeden ból od drugiego.
+Faust nie szuka Gałęzi oczami: mówi, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”. Reakcją Dantego ma więc być fizyczny sygnał w głowie — pokrewny temu, który czuł już na słowie „[[aspekt|Aspekt]]”, gdy [[pantera|Pantera]] wspominała o jego wyryciu przy wymianie głowy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]), a Vergilius obiecywał go wyryć w zamian za odzyskanie esencji ([[zakres-obowiazkow|Zakres obowiązków]]). Jeśli zegar reaguje na obecność Gałęzi, Dante jest żywym kompasem wyprawy, a Faust potrafi ten kompas odczytywać. Opowieść nie mówi jeszcze, jak dokładnie objawia się to wyczuwanie.
 }}

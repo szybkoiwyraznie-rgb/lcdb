@@ -5,7 +5,7 @@ tytul: Jednym kęsem
 epizod: etap-filia-d-02
 numer_sceny: "1-11q"
 kolejnosc: 36
-streszczenie: "Grzesznicy budzą się przed izolatką, w której zapuściła korzenie Złota Gałąź. W walce Anomalia połyka Yuri jednym kęsem, a Dante nie potrafi jej wskrzesić. Gregor rozcinają jabłko Anomalii, żeby wydobyć z niej Yuri całą i zdrową. Czerwie rozpadają się, jabłko drga i Yuri wraca — choć z ustami, które układają jej słowa w innym porządku."
+streszczenie: "Grzesznicy budzą się przed izolatką, w której zapuściła korzenie Złota Gałąź. W walce Anomalia połyka Yuri jednym kęsem, a Dante nie potrafi jej wskrzesić. Gregor raz za razem rozcina jabłko Anomalii, jakby mógł wydobyć z niej Yuri całą i zdrową. Czerwie rozpadają się, jabłko drga i z jego wnętrza odzywa się postać o głosie Yuri — choć układa słowa w innym porządku."
 zapis: rozgrywka/zapisy/2026-12-01-052-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [faust, dante, gregor, yuri, sinclair]
 dzielnice: [dystrykt-4]
@@ -84,23 +84,23 @@ Pole bitwy zmienia się w „Dystrykt 4 - gdzieś w filii L Corp.”. [[faust|Fa
 }}
 
 {{opracowanie
-[[yuri|Yuri]] żartuje po raz ostatni: „Jak wrócimy do autobusu, mogę nauczyć Charon czytać mapę?”. [[gregor|Gregor]] przytakuje: „Charon się ucieszy”, a [[sinclair|Sinclair]] wątpi. Yuri mówi: „He, he. Miło mieć dokąd wracać”. To jej ulubione zdanie z [[etap-yuri|Etapu 1-5]] — i ostatnie, w którym jest sobą.
+[[yuri|Yuri]] żartuje po raz ostatni: „…Jak wrócimy do autobusu, mogę nauczyć Charon czytać mapę?”. [[gregor|Gregor]] przytakuje: „Charon się ucieszy”, a [[sinclair|Sinclair]] wątpi i zaraz zbiera mu się na wymioty. Yuri uśmiecha się: „He, he. Miło mieć dokąd wracać.” — to ostatnie zdanie, w którym mówi własnym głosem, po wspólnym studiowaniu mapy w [[lepiej-nie-wiedziec|Lepiej nie wiedzieć]] i [[wycieczka-krajoznawcza|Wycieczce krajoznawczej]].
 }}
 
 {{opracowanie
 ### Połknięta
 
-W trakcie walki „Anomalia połknęła Yuri jednym kęsem i Yuri zniknęła bez śladu”. Dante mówi wprost: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Zegar Dantego nie sięga jej po raz drugi — najpierw nie cofnął czasu po śmierci Ayi, teraz nie obejmuje połkniętej Yuri ([[cofanie-zegara|Cofanie zegara]]; [[yuri|Yuri]]).
+W trakcie walki „Anomalia połknęła Yuri jednym kęsem i Yuri zniknęła bez śladu…”. Dante mówi wprost: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy.”. Zegar Dantego po raz drugi okazuje się bezradny wobec przewodników spoza dwunastki — najpierw nie cofnął czasu po śmierci Ayi, teraz nie obejmuje połkniętej Yuri ([[cofanie-zegara|Cofanie zegara]]; [[zloty-jablko|Złote Jabłko]]).
 }}
 
 {{opracowanie
-Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabłka, mógł wydobyć ze środka Yuri całą i zdrową”. To samo zdanie zna Tomah: regeneracja i siła, których nie miał nikt inny — „bez skutków ubocznych zabiegu” ([[porzucone-robactwo|Porzucone robactwo]]).
+Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabłka, mógł wydobyć ze środka Yuri całą i zdrową.”. Obraz krojonego jabłka wraca wprost z jego sali operacyjnej w [[kroje-jablka|Kroję jabłka]] — tyle że teraz tnie z rozpaczy, chcąc ocalić towarzyszkę.
 }}
 
 {{opracowanie
 ### Złote światło
 
-„Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło”. Dante pyta: „To… Złota Gałąź?”. Jabłko zaczyna drgać i z niego wraca Yuri: „Przepraszam… czy państwo są… z Limbus Company?”. To jej pierwsze zdanie z [[limbus-company|Etapu 1-5]] — powtórzone po latach. Potem zniekształca własne zdanie: „Jak wrócimy do autobusu, mogę Charon… nauczyć?”. Kolejność słów się sypie, choć „mignęły mi różowe włosy, które tak spodobały się Rodion”.
+„Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło.”. Dante pyta: „To… Złota Gałąź?”. Jabłko zaczyna drgać i z jego środka pada pytanie: „Przepraszam… czy państwo są… z Limbus Company?”. To pierwsze zdanie, jakim Yuri powitała Grzeszników w [[pierwszy-loch|Pierwszym lochu]] ([[etap-yuri|Etap 1-5]]). Zaraz potem szyk jej ostatniej obietnicy rozpada się: „…Jak wrócimy do autobusu, mogę Charon… nauczyć?”, a Dantemu migają przed oczami różowe włosy, które wcześniej chwaliła Rodion.
 }}
 
 {{model

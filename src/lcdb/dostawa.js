@@ -18,11 +18,14 @@ const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|##\s+Katalog\b|---\s*\p{L}[^-]*?\s
 const KATALOG_TOZSAMOSCI_RE = /^##\s+Katalog\s+(?:Identity|Tożsamości)\b/iu;
 // Tytuł katalogu jednego Grzesznika: `# Limbus Company — Don Quixote: Identity` (LC_1_6, LC_1_7).
 const TYTUL_TOZSAMOSCI_RE = /^#\s+.+:\s*(?:Identity|Tożsamości|Tożsamość)\s*$/iu;
+// Katalog bez nagłówka tytułującego (LC_2_16-18): sekcja otwiera się wprost kartą
+// `### NN <tytuł> — <Grzesznik>`, gdzie NN to dwucyfrowa rzadkość Tożsamości.
+const KARTA_TOZSAMOSCI_RE = /^###\s+\d{2}\s+.+—\s*\S/u;
 const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
 const KWESTIA_RE = /^\*\*[^*]+:\*\*/;
-const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij|[Pp]rzycisk\p{L}*|[Ee]kran\p{L}*)\s/u;
+const STEROWANIE_RE = /(?:^|\s)(?:[Nn]aciśnij|[Kk]liknij|[Pp]ołącz|[Dd]otknij|[Dd]otknięcie|[Pp]rzeciągnij|[Pp]rzycisk\p{L}*|[Ee]kran\p{L}*)\s/u;
 
 /** Końcówki nazw archiwów według rodzaju (zgodne z ADR 0016–0019). */
 export const KONCOWKI_ARCHIWOW = {
@@ -51,6 +54,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
   // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
   if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
+  // LC_2_16-18: bez nagłówka tytułującego w ogóle — pierwsza linia to karta `### 00 … — Grzesznik`.
+  if (KARTA_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
     // Sekcja encyklopedii gry (`--- ENCYKLOPEDIA ---`): lore świata przedstawionego (ADR 0032).
     // Tylko znacznik — nagłówek z „encyklopedia” w tytule (np. Notatki Dantego) pozostaje notatką.
@@ -107,6 +112,36 @@ const RODZAJE_ETAPOWE = new Set(['fabula', 'przeciwnicy', 'wskazowki']);
  * Opcja `etapDomyslny` (np. `'1-11'`): etap, do którego należy dostawa bez żadnego nagłówka etapu
  * (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy). Narzędzie bierze go z ostatniej rozegranej sceny.
  */
+/**
+ * Kilka haseł encyklopedii sklejonych w jednym bloku (LC_2_10-11): zwraca granice wpisów
+ * `[{ od, do }]` w podanym wycinku wierszy, gdy sekcja to **wyłącznie** ciąg nagłówków
+ * `### Hasło` (bez „Etap …”) z samymi cytatami `> …` pod każdym z nich; inaczej `null`.
+ * Nagłówki bez treści cytatowej, proza między hasłami i rozdzaje innych rodzajów odrzucają podział.
+ */
+function haslaEncyklopedii(wiersze) {
+  const wpisy = [];
+  let start = null;
+  let czysty = true;
+  for (let i = 0; i <= wiersze.length; i += 1) {
+    const w = wiersze[i];
+    const nowyNaglowek = i < wiersze.length && /^###\s+\S/.test(w) && !ETAP_RE.test(w);
+    if (nowyNaglowek) {
+      if (start !== null) wpisy.push({ od: start, do: i, czysty });
+      start = i;
+      czysty = true;
+    } else if (start === null) {
+      if (w !== undefined && w.trim() !== '' && !SEPARATOR_RE.test(w)) return null;
+    } else if (i === wiersze.length) {
+      wpisy.push({ od: start, do: i, czysty });
+      start = null;
+    } else if (w.trim() !== '' && !/^>\s/.test(w)) {
+      czysty = false;
+    }
+  }
+  if (wpisy.length < 2 || wpisy.some((e) => !e.czysty)) return null;
+  return wpisy;
+}
+
 export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
   const wiersze = String(surowy ?? '').replace(/\r/g, '').replace(/^\uFEFF/, '').split('\n');
   // Granica: nagłówek bloku (GRANICA_RE) albo nagłówek etapu, który w bieżącej sekcji już padł —
@@ -152,6 +187,14 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     const rodzaj = rozpoznajRodzajSekcji(tekst);
     const poprzedni = kawalki.at(-1);
     if (miekka && poprzedni && poprzedni.rodzaj === rodzaj) poprzedni.koniec = koniec;
+    else if (rodzaj === 'nieznany') {
+      // Kilka haseł encyklopedii w jednym bloku (LC_2_10-11: `### E.G.O` nad `### Enkefalina`)
+      // nie rozpoznaje się jako całość; gdy sekcja to wyłącznie ciąg `### Hasło` + cytatów,
+      // rozpada się na osobne hasła. Inne „nieznane” zostają niezgadnięte (ADR 0020).
+      const hasla = haslaEncyklopedii(wiersze.slice(startZawieszony, koniec));
+      if (hasla) hasla.forEach(({ od, do: doHasla }) => kawalki.push({ start: startZawieszony + od, koniec: startZawieszony + doHasla, rodzaj: 'encyklopedia' }));
+      else kawalki.push({ start: startZawieszony, koniec, rodzaj });
+    }
     else kawalki.push({ start: startZawieszony, koniec, rodzaj });
   });
   const sekcje = [];

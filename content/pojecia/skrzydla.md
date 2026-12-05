@@ -3,14 +3,14 @@ typ: pojecie
 slug: skrzydla
 tytul: Skrzydła
 rodzaj: inne
-postacie: [ishmael, rodion, yi-sang, gregor, yuri, hopkins]
-frakcje: [lobotomy-corporation, g-corp]
+postacie: [ishmael, rodion, yi-sang, gregor, yuri, hopkins, outis]
+frakcje: [lobotomy-corporation, g-corp, d-corp, j-corp, n-corp]
 tagi: [miasto, l-corp]
 utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-03 12:00"
     fragment: Opis
-    zmiana: Encyklopedia gry podaje liczbę Skrzydeł — 26 megakorporacji zarządzających Gniazdami; model zawęża niepewność do jednego pytania.
+    zmiana: Objaśnienia spisane dla Kierownika podają liczbę Skrzydeł — 26 megakorporacji zarządzających Gniazdami; otwarte pozostaje pytanie, w którym ze Skrzydeł pracował Yi Sang.
     pewnosc_poprzedniego: 90
     pewnosc: 95
     poprzednio: |
@@ -39,7 +39,7 @@ interpretacje:
 }}
 
 {{model pewnosc=95 pytanie="Czy „Skrzydło” to miano wielkiej korporacji, takiej jak L Corp.?"
-Encyklopedia gry rozstrzyga definicję: Skrzydła to 26 megakorporacji, które zarządzają Gniazdami Miasta, a Złamanie Skrzydła niesie za sobą wydarzenia ogromnej skali ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]; [[porzucone-robactwo|Porzucone robactwo]]). Wciąż otwarte pozostaje tylko, które ze Skrzydeł było domem Yi Sanga — i czy G Corp. i L Corp. to na pewno dwa różne Skrzydła wobec „upadłych” wzmianek ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+Spisane dla Kierownika objaśnienia potwierdzają definicję: Skrzydła to 26 megakorporacji zarządzających [[gniazda|Gniazdami]] Miasta, a Złamanie któregokolwiek z nich niesie za sobą wstrząsy o ogromnej skali ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]; [[porzucone-robactwo|Porzucone robactwo]]). Wciąż niewiadome pozostaje natomiast, które ze Skrzydeł było dawnym miejscem badań [[yi-sang|Yi Sanga]].
 }}
 
 ## Piętno upadłego Skrzydła
@@ -48,7 +48,7 @@ Encyklopedia gry rozstrzyga definicję: Skrzydła to 26 megakorporacji, które z
 W filii okazuje się, że Skrzydłem było też [[g-corp|G Corp.]]. [[gregor|Gregor]] mówi o weteranach, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a kto ich przyjmie, temu „trzeba mu buty lizać”. [[yuri|Yuri]] odpowiada, że w G Corp. i w L Corp. „sytuacja była pewnie podobna”, bo „Złamanie Skrzydła to przecież wielki wstrząs” ([[porzucone-robactwo|Porzucone robactwo]]). [[hopkins|Hopkins]] nazywa Yuri „pióro upadłego Skrzydła”. Biuro Fikserów przyjęło ją, bo znała filie ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Ludzie ze Skrzydła to pióra, a gdy Skrzydło upada, pióra się rozsypują.
 }}
 
-## Encyklopedia gry
+## Dwadzieścia sześć Skrzydeł
 
 {{dostawa
 :::zapis
@@ -61,5 +61,5 @@ W filii okazuje się, że Skrzydłem było też [[g-corp|G Corp.]]. [[gregor|Gre
 }}
 
 {{opracowanie
-Encyklopedia gry spisuje Kierownikowi definicję, której wcześniejsze karty tylko się domyślały: Skrzydła to 26 megakorporacji zarządzających Gniazdami Miasta, a ich technologia — Osobliwość — podnosi jakość życia w całym Mieście. Gdy Skrzydło zostanie złamane, w miejscu jego Gniazda wyrasta nowe, ale za bezpieczeństwo opustoszałego w tym czasie Gniazda „nikt nie ręczy” — stąd piętno, które noszą ludzie upadłych Skrzydeł ([[g-corp|G Corp.]]; [[lobotomy-corporation|L Corp.]]; [[dystrykt-10|Dystrykt 10]]).
+Objaśnienia spisane dla Kierownika porządkują ustrój Miasta: 26 [[miasto-i-gniazda|Dystryktom i Gniazdom]] odpowiada 26 megakorporacji zwanych Skrzydłami, a każda opiera swoją potęgę na [[osobliwosc|Osobliwości]]. Gdy Skrzydło zostaje złamane, z czasem na jego miejscu wyrasta nowe, lecz w okresie przejściowym za bezpieczeństwo opustoszałego Gniazda „nikt nie ręczy” — co tłumaczy los ludzi z dawnych [[g-corp|G Corp.]] i [[lobotomy-corporation|L Corp.]] (po [[biale-noce-i-ciemne-dni|Białych Nocach i Ciemnych Dniach]] miejsce Skrzydła Gniazda L wciąż pozostaje puste). Oprócz nich w opowieści padły dotąd nazwy [[d-corp|D Corp.]], [[j-corp|J Corp.]] oraz — mimochodem w ustach [[outis|Outis]] — [[n-corp|N Corp.]] ([[dystrykt-10|Dystrykt 10]]; [[wojna-sie-skonczyla|Wojna się skończyła]]).
 }}

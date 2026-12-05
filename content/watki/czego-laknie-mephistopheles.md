@@ -30,7 +30,7 @@ interpretacje:
       Grzesznicy mają napastników pokonać, ale nie zabić ([[zasada-druga|Zasada druga]]). Jak napad ma nakarmić Mefiego, opowieść jeszcze nie pokazała.
   - data: "2026-11-28 23:00"
     fragment: Paszcza
-    zmiana: W Etapie 1-4 Faust wyjaśnia, że krew i mięśnie też są paliwem, ale Enkefalinę daje mózg i rdzeń, i to tym więcej, im więcej w nich życia. Hipoteza o żywych ofiarach została rozstrzygnięta.
+    zmiana: W Etapie 1-4 Faust wyjaśnia, że krew i mięśnie też są paliwem, ale Enkefalinę daje mózg i rdzeń, i to tym więcej, im więcej w nich życia. Teraz wiadomo, że liczą się ofiary żywe.
     pewnosc_poprzedniego: 70
     pewnosc: 95
     poprzednio: |

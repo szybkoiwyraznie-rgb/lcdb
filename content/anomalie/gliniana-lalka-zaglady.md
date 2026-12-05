@@ -14,9 +14,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Gliniana Lalka Zagłady to podstawowa anomalia drugiego piętra w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 2 najpierw osobno, w Korytarzach izolatek 4 i 5, potem jako otoczenie Kalendarza Zagłady w Bloku Anomalii krytycznych — nigdy sama. Wcześniej, na piętrze 1, nie staje.
+Gliniana Lalka Zagłady to podstawowa Anomalia drugiego piętra w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 2 w Korytarzu izolatek 5 u boku [[peccatulum-irae|Peccatulum Irae]], w Korytarzu izolatek 4 i dwóch starciach wynikłych z wydarzeń po drodze walczy wyłącznie we własnej gromadzie po trzy lalki, a na końcu piętra tworzy świtę [[kalendarz-zaglady|Kalendarza Zagłady]] w Bloku Anomalii krytycznych. Na piętrze 1 nie staje.
 
-Opowieść stawia ją pod znakiem gliny i przepowiedni: lalka z gliny, która zwiastuje zagładę — i właśnie dlatego tak wiele ich jest: im więcej lalek, tym gęściej zapowiedź. Kalendarz Zagłady walczy w ich otoczeniu, a [[kalendarz-zaglady|Kalendarz Zagłady]] domaga się podarunków, gdy lalki padną.
+Opowieść wiąże ją z gliną i ofiarą: w Aneksie kuchennym gliniane laleczki z nieruchomym uśmiechem domagają się poświęcenia umierającego człowieka, a w Bloku Anomalii krytycznych towarzyszą Kalendarzowi Zagłady.
 }}
 
 ## Ciosy
@@ -31,7 +31,7 @@ Opowieść stawia ją pod znakiem gliny i przepowiedni: lalka z gliny, która zw
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 2: w Korytarzach izolatek 4 i 5 osobno, potem w Bloku Anomalii krytycznych jako otoczenie Kalendarza Zagłady.
+- [[etap-filia-d-02|Filia D-02]] — na piętrze 2: w Korytarzu izolatek 5 razem z Peccatulum Irae, w Korytarzu izolatek 4 oraz dwóch starciach po wyborach w grupie trzech lalek bez innych wrogów, a w Bloku Anomalii krytycznych jako obstawa i wsparcie Kalendarza Zagłady.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}

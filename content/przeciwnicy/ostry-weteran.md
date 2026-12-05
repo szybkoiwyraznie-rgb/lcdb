@@ -22,7 +22,7 @@ Ostry weteran staje do boju w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopn
 {{opracowanie
 - **Zamach** — cięcie, dwie monety.
 - **Rozpłatanie** — cięcie, jedna moneta.
-- **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Ranne wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia

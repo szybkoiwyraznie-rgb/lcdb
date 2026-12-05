@@ -18,7 +18,8 @@ import { fileURLToPath } from 'node:url';
 import { zbudujDane } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
-import { hrefDlaSlug, hrefListy } from '../src/lcdb/links.js';
+import { hrefDlaSlug, hrefListy, hrefPodrozy } from '../src/lcdb/links.js';
+import { rozdzialyPostaci } from '../src/lcdb/render-podroz.js';
 import { TYPY_STRON } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -42,13 +43,31 @@ export const ZAKAZANE_WZORCE = [
   { re: /\bfal(?:a|i|ę|ą)\s+\d/i, powod: 'zakaz mówienia o falach przeciwników' },
   { re: /\bodpornoś(?:ć|ci)\s*[×x]/i, powod: 'zakaz mnożników obrażeń' },
   // Opisy ciosów przeciwników (ADR 0019 p. 7): kolor grzechu nic nie wnosi (wskazówka właściciela 2026-12-03)
-  { re: /\bw kolorze (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)\b/, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
-  { re: /\bgrzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)\b/, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
-  // Katalog Tożsamości (ADR 0022): z katalogu bierzemy opis, kwestie i nazwy — nigdy jego rachunków.
+  { re: /(?<![\p{L}\p{N}])w kolorze (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)(?![\p{L}\p{N}])/u, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
+  { re: /(?<![\p{L}\p{N}])grzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)(?![\p{L}\p{N}])/u, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
+  { re: /(?<![\p{L}\p{N}])z (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)(?![\p{L}\p{N}])/u, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
+  { re: /\bGrzech wyróżniony\b/, powod: 'zakaz parametrów grzechu z katalogu Tożsamości' },
+  // Język procesu powstawania (decyzja właściciela, 2026-12-04): kronika mówi o świecie,
+  // nigdy o sobie — o dostawach, materiałach, hipotezach i ich pewności, rewizjach czy ADR.
+  // Czasownik „dostawać” (= otrzymywać) i „materiał” w lp. należą do języka świata — zostają.
+  { re: /(?<![\p{L}\p{N}])dostaw(?:a|y|ę|ą|ie|e|om|ami|ach)(?![\p{L}\p{N}])|(?<![\p{L}\p{N}])dostawc[\p{L}\p{N}]*/iu, powod: 'zakaz języka „dostawa” — kronika opowiada świat, nie proces (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])hipotez[\p{L}\p{N}]*/iu, powod: 'zakaz języka „hipotez” w prozie widoków (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])(?:wzrosła(?: też)?|rośnie|podniosła się) pewność(?![\p{L}\p{N}])/iu, powod: 'zakaz języka pewności w prozie widoków (właściciel 2026-12-04)' },
+  { re: /pewność (?:rośnie|wzrosła|poprzedniego)(?![\p{L}\p{N}])/iu, powod: 'zakaz języka pewności w prozie widoków (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])(?:niska|niższa|wysoka|wyższa|duża|mała) pewność(?![\p{L}\p{N}])/iu, powod: 'zakaz języka pewności w prozie widoków (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])zrewidowan[\p{L}\p{N}]*/iu, powod: 'zakaz języka rewizji w prozie widoków (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])ADR\s*\d+/iu, powod: 'zakaz odsyłaczy do ADR w widokach (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])encyklopedi[\p{L}\p{N}]*/iu, powod: 'zakaz mówienia o obiekcie gry — zamiast tego „objaśnienia” (właściciel 2026-12-04)' },
+  { re: /(?<![\p{L}\p{N}])materia(?:ły|łów|łom|łami|łach)(?![\p{L}\p{N}])/iu, powod: 'zakaz mówienia o materiałach źródłowych (właściciel 2026-12-04)' },
+  // Katalog Tożsamości i zestawienia (ADR 0019 p. 7, ADR 0022): bez rachunków i etykiet ekranu gry.
   { re: /\bpasywk\w*/i, powod: 'zakaz żargonu zdolności stałych z katalogu Tożsamości' },
-  { re: /\bLicznik(?:a|iem)? Zatonięcia\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
+  { re: /\bEX CLEAR\b/, powod: 'zakaz etykiet sytuacji z ekranu gry' },
+  { re: /\bpoz\.\s*\d+\b/i, powod: 'zakaz poziomów przeciwników z zestawień' },
+  { re: /\b(?:Wzrost|Spadek) Mocy Ataku\b/, powod: 'zakaz statusów walki z katalogu Tożsamości' },
+  { re: /\bLicznik(?:a|iem)? (?:Zatonięcia|Rozerwania|Wstrząsu|Oddechu|Krwawienia|Poparzenia)\b/i, powod: 'zakaz statusów walki z katalogu Tożsamości' },
+  { re: /\bw\s+wariancie\s+(?:pierwszym|drugim|trzecim)\b/i, powod: 'zakaz numerowania wariantów przeciwników z zestawień' },
+  { re: /\bliczby\s+i\s+pozycje\b/i, powod: 'zakaz opisywania rozmieszczenia w tabelach zestawień' },
 ];
-
 
 export function wytnijTekstWidoczny(html) {
   // Dosłowne cytaty z samej gry (<div class="zapis-tekst">…</div>) to materiał źródłowy,
@@ -83,10 +102,17 @@ test('żaden widok kroniki nie używa słownictwa meta, warsztatowego ani growo-
   dane.coNowegoDziennik = wynik.coNowegoDziennik;
   globalThis.LCDB_DATA = dane;
 
+  const podstronyPodrozy = Object.values(dane.strony)
+    .filter((s) => s.typ === 'postac')
+    .flatMap((s) => rozdzialyPostaci(s).rozdzialy.map(({ rozdzial }) => hrefPodrozy(s.slug, rozdzial.slug)));
+  const stronyArchiwum = (dane.coNowegoDziennik?.archiwum ?? []).map((a) => `#/co-nowego/archiwum/${a.numer}`);
+
   const trasy = [
     '#/', '#/chronologia', '#/rozdzialy', '#/grzesznicy', '#/hipotezy', '#/tagi', '#/szukaj', '#/co-nowego', '#/o-bazie',
     ...TYPY_STRON.map((t) => hrefListy(t)),
     ...Object.values(dane.strony).map((s) => hrefDlaSlug(s.slug, s.typ)),
+    ...podstronyPodrozy,
+    ...stronyArchiwum,
   ];
 
   const bledy = [];
@@ -122,10 +148,31 @@ test('brama języka przepuszcza zwykłe polskie słowa', () => {
   for (const probka of [
     'Właściciel mieszkania naciskał o czynsz.',
     'Baza wojskowa G Corp. leżała pod miastem, a w pliku akt brakowało stron.',
-    'Agent biura przyniósł dostawę monet, a gracz w karty przegrał wszystko.',
+    'Agent biura przyniósł skrzynkę monet, a gracz w karty przegrał wszystko.',
     'Rzadkość tego okazu i niskie morale żołnierzy nie dziwiły nikogo.',
     'Rozgrywka między weteranami skończyła się, zanim ktoś zdążył kliknąć zapalniczką.',
+    'Pracownicy dostawali też granaty z gazem toksycznym do obezwładniania Anomalii.',
+    'Firma widzi w nim materiał na pracownika.',
   ]) {
     assert.deepEqual(znajdzNaruszeniaJezyka(probka), [], `brama nie powinna odrzucać zdania: "${probka}"`);
+  }
+});
+
+test('ZAKAZANE_WZORCE obejmują język procesu powstawania (właściciel 2026-12-04)', () => {
+  for (const probka of [
+    'Dostawa objaśnień przyniosła nowe fakty.',
+    'Hipoteza o paliwie się wzmocniła, a nowe hipotezy czekają.',
+    'Wzrosła też pewność, że to nie przypadek.',
+    'Pewność rośnie wraz z kolejnymi scenami.',
+    'Opowieść nie łączy tych obrazów wprost — stąd niska pewność.',
+    'Zrewidowana wersja rozbija wcześniejsze brzmienie.',
+    'Zgodnie z ADR 0017 cytaty pozostają dosłowne.',
+    'Encyklopedia podaje pełny wykaz umiejętności.',
+    'Materiały zebrane z pierwszych rozdziałów mówią coś innego.',
+  ]) {
+    assert.ok(
+      znajdzNaruszeniaJezyka(probka).length > 0,
+      `brama powinna odrzucać język procesu: "${probka}"`,
+    );
   }
 });

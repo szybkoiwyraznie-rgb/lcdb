@@ -8,7 +8,7 @@ rodzaj: powiesc
 dzielo: Sen czerwonego pawilonu
 autor: Cao Xueqin
 rok: "XVIII w. (wydanie drukiem 1791)"
-postacie: [hong-lu]
+postacie: [hong-lu, jia-huan]
 tagi: [pierwowzor, grzesznicy]
 zrodla: [https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber]
 utworzono: 2026-11-29
@@ -56,4 +56,50 @@ Akta mówią, że Hong Lu „nie zaznał niedostatku”, nie zna „niższej” 
 
 {{model
 Powieść Cao Xueqina opisuje życie zamożnego rodu, jego obyczaje i gusty. Hong Lu nosi imię z jej tytułu i według akt wychował się w dostatku. Jego ocena głowy Dantego brzmi jak uwaga kogoś, kto zna się na modzie i ma wyrobiony gust. Więcej o jego pochodzeniu opowieść jeszcze nie powiedziała.
+}}
+
+## Dom z wróżbitami
+
+{{dostawa
+:::zapis
+**Hong Lu:** Ach~ U nas w domu zatrudniano nawet na stałe wróżbitów.
+**Hong Lu:** Tuż przed wyjściem z domu wylosowałem wielką pomyślność. Pewnie zapowiadała, że wszyscy się tak spotkamy.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Hong Lu:** Ach, tę chusteczkę zabrałem, kiedy wychodziłem z domu…
+**Właściciel lombardu:** Oho… Jedwab, a na nim smok wyhaftowany. Ścieg staranny, toż to będzie… siedem milionów… ahn?
+:::
+}}
+
+{{opracowanie
+W lombardzie Hong Lu wspomina dom, w którym „zatrudniano nawet na stałe wróżbitów”, i chusteczkę z wyhaftowanym smokiem, którą zabrał wychodząc z domu — właściciel wycenia ją na siedem milionów ahn ([[plan-na-lyzeczce|Plan na łyżeczce]]). Powieść Cao Xueqina opisuje zamożny ród z rozbudowanym ceremoniałem i służbą. Hong Lu nosi imię z jej tytułu i według akt „nie zaznał niedostatku”.
+}}
+
+## Młodszy brat
+
+{{kwerenda
+Jia Huan (賈環) to młodszy przyrodni brat Jia Baoyu, syn konkubiny Zhao. W domu jest pogardzany, a z zazdrości wylewa na Baoyu gorący wosk ze świecy, by go oślepić. {{zrodlo tytul="Dream of the Red Chamber — Wikipedia" adres="https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber" data="2026-12-03"}}
+}}
+
+{{dostawa
+:::zapis
+**Hong Lu:** Może i tak. Ja też chyba od dziecka nie lubiłem się bawić z młodszym bratem. Ciągle oszukiwał i robił na złość.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Jia Huan** (*???*): Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.
+:::
+}}
+
+{{opracowanie
+Hong Lu wspomina młodszego brata, który „ciągle oszukiwał i robił na złość” ([[plan-na-lyzeczce|Plan na łyżeczce]]). [[jia-huan|Jia Huan]] ocenia jego ubranie i żałuje w imieniu „rodziny” ([[prezent-dla-syna|Prezent dla syna]]). W powieści Jia Huan to młodszy brat Baoyu, pogardzany syn konkubiny, znany ze złośliwości — w tym z wylania gorącego wosku na oczy brata.
+}}
+
+{{model
+W powieści młodszy brat jest tym, który krzywdzi starszego. W opowieści Hong Lu mówi o młodszym bracie jak o kimś, kto robił mu na złość, a Jia Huan pilnuje go w imieniu rodziny. Rola złośliwego brata przeszła więc na Jia Huana, a Hong Lu nosi imię z tytułu powieści.
 }}

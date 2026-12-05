@@ -20,7 +20,7 @@ utworzono: 2026-11-29
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[ryoshu|Ryōshū]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]] i [[don-quixote|Don Quixote]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]). Wszystkie jej ciosy tną, a każdy nazywa się jak ruch malarza: Zamaluj, Chlapnij, czyli farba rozbryzgana po płótnie, i Pociągnięcie pędzla. Zasłona to Unik, jak u Faust i Don Quixote. Zdolność, która działa sama, nazywa się Bezkrytyczna sztuka, a druga, którą wspiera innych, Poganianie. Wśród słów, które ją opisują, jest „Oddech”. Walka jest dla niej malowaniem, a przeciwnik płótnem. Akta mówiły to samo innymi słowami: bezmyślne rozbijanie głów uważa za „cofające sztukę w rozwoju” ([[ryoshu|Ryōshū]]).
+Pierwsza [[tozsamosci|Tożsamość]] [[ryoshu|Ryōshū]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]] i [[don-quixote|Don Quixote]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]). Wszystkie jej ciosy tną, a każdy nazywa się jak ruch malarza: Zamaluj, Chlapnij, czyli farba rozbryzgana po płótnie, i Pociągnięcie pędzla. Zasłona to Unik, jak u Faust i Don Quixote. Zdolność, która działa sama, nazywa się Bezkrytyczna sztuka, a druga, którą wspiera innych, Poganianie. Walka jest dla niej malowaniem, a przeciwnik płótnem. Akta mówiły to samo innymi słowami: bezmyślne rozbijanie głów uważa za „cofające sztukę w rozwoju” ([[ryoshu|Ryōshū]]).
 }}
 
 {{model pewnosc=60 pytanie="Czy Bezkrytyczna sztuka to credo Ryōshū?"

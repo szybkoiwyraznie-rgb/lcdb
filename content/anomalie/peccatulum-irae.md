@@ -2,7 +2,7 @@
 typ: anomalia
 slug: peccatulum-irae
 tytul: Peccatulum Irae
-streszczenie: Peccatulum gniewu z Bloku Anomalii krytycznych na drugim piętrze Filii D-02. Przypala i wybucha gniewem. Trzecia z trzech anomalii grzechu.
+streszczenie: Peccatulum gniewu spotykane na wszystkich trzech piętrach Filii D-02. Przypala i wybucha gniewem. Trzecia z trzech istot grzechu.
 postacie: [dante, yuri]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
@@ -14,9 +14,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Irae to trzecia z anomalii grzechu w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 1, w Korytarzu izolatek 2 — w tym samym korytarzu co Peccatulum Pigritiae, krok po kroku od grzechu do grzechu. Znów wraca na piętrze 3, na Linii obrony 23-7, z obiema siostrami grzechu.
+Peccatulum Irae to trzecia z istot grzechu w etapie [[etap-filia-d-02|Filia D-02]] i jedyna, która staje na drodze drużyny na wszystkich trzech piętrach lochu: na piętrze 1 w Korytarzu izolatek 2 (u boku [[peccatulum-gulae|Peccatulum Gulae]]), na piętrze 2 w Korytarzu izolatek 5 (razem z [[gliniana-lalka-zaglady|Glinianą Lalką Zagłady]]) oraz trzykrotnie na piętrze 3, na Linii obrony 23-7, w różnych układach z [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]].
 
-Opowieść stawia ją pod znakiem gniewu: Peccatulum Irae to peccadillo gniewu, drobny grzeszek furii. To wróg, który płonie, zanim jeszcze uderzy.
+Jej ciosy łączą żar z furią: przypala i uderza wybuchowym gniewem.
 }}
 
 ## Ciosy
@@ -33,7 +33,7 @@ Nazwa ciosu jest wprost o tym, czym on jest: Peccatulum Irae to gniew.
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, dwukrotnie: najpierw z jednym ciosem, potem z dwoma; i na piętrze 3, na Linii obrony 23-7, z Peccatulum Gulae i Peccatulum Pigritiae.
+- [[etap-filia-d-02|Filia D-02]] — na piętrze 1 w Korytarzu izolatek 2 (z Peccatulum Gulae), na piętrze 2 w Korytarzu izolatek 5 (z Glinianą Lalką Zagłady) oraz na piętrze 3 na Linii obrony 23-7 w trzech potyczkach (z oboma pozostałymi Peccatulami, z Peccatulum Gulae i z Peccatulum Pigritiae).
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
@@ -44,6 +44,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
 }}
 
+{{kwerenda
+*Ira* to po łacinie gniew, furia. W teologii chrześcijańskiej *ira* (gniew) jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="Seven deadly sins — Wikipedia" adres="https://en.wikipedia.org/wiki/Seven_deadly_sins" data="2026-12-03"}}
+}}
+
 {{model
-`Irae` to dopełniacz łacińskiego `ira` — gniew, furia. Peccatulum Irae to więc „grzeszek gniewu”, czyli po polsku grzech gniewu — jednego z siedmiu grzechów głównych, tego, co wybucha, zanim zdążysz pomyśleć. W kronice imię zapisujemy zawsze w mianowniku: Peccatulum Irae.
+*Irae* to dopełniacz łacińskiego *ira* — gniew, furia. Peccatulum Irae znaczy więc „grzeszek gniewu” — jeden z siedmiu grzechów głównych.
 }}

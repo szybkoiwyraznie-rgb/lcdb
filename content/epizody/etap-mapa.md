@@ -30,5 +30,5 @@ W Etapie 1-6 autobus jedzie dalej przez [[zaulki|Zaułki]] [[dystrykt-4|Dystrykt
 ## Przeciwnicy
 
 {{opracowanie
-Etap kończy się przed starciem. Zestawienie przeciwników wymienia dwie grupy ([[szczury|Szczury]]). Pierwsza to trzej znajomi zbiry, po jednym z każdego rodzaju: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Głos ma tylko Wygłodniały zbir, który chce się przejechać autobusem, więc to najpewniej ten sam, który mówił przedtem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch [[herszt-zbirow|Hersztów zbirów]] i ktoś nowy spoza bandy: [[obdarty-weteran|Obdarty weteran]]. Ma dwa ciosy, Zamach i Rozpłatanie, oba tnące.
+Etap kończy się przed starciem, w którym nacierają dwie grupy ([[szczury|Szczury]]). Pierwsza to znajoma trójka zbirów, po jednym z każdego rodzaju: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Głos ma tylko Wygłodniały zbir, który chce się przejechać autobusem, więc to najpewniej ten sam, który mówił przedtem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch [[herszt-zbirow|Hersztów zbirów]] i ktoś nowy spoza bandy: [[obdarty-weteran|Obdarty weteran]]. Ma dwa ciosy, Zamach i Rozpłatanie, oba tnące.
 }}

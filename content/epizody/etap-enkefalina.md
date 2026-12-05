@@ -30,5 +30,5 @@ Etap 1-4 odpowiada na pytanie, które [[dante|Dante]] zadaje sobie od lasu: czym
 ## Przeciwnicy
 
 {{opracowanie
-„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Zestawienie przeciwników tego etapu wymienia dwie grupy zbirów, tym razem bez Bystrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj rachmistrze i jeden [[wyglodnialy-zbir|Wygłodniały zbir]], potem dwaj Wygłodniali i jeden rachmistrz. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
+„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). W starciu tego etapu nacierają dwie grupy zbirów, tym razem bez Bystrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj rachmistrze i jeden [[wyglodnialy-zbir|Wygłodniały zbir]], potem dwaj Wygłodniali i jeden rachmistrz. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
 }}

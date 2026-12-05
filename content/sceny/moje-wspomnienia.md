@@ -112,7 +112,7 @@ Gregor niemal odepchnął mężczyznę, żeby się od niego odsunąć, i pospies
 {{opracowanie
 ### Jakby… wtedy…
 
-Grzesznicy schodzą na kolejne piętro [[filie-l-corp|filii]]. [[rodion|Rodion]] zauważa, że jest tu „wyjątkowo dużo czerwi”. [[dante|Dante]] woli już robaki: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać”. Opowieść nie pokazała tej walki, ale pełne zestawienie przeciwników wymienia na końcu drugiego piętra Kalendarz Zagłady z Lalkami z Gliny Zagłady ([[kalendarz-zaglady|Kalendarz Zagłady]]). Rodion jak zwykle dokucza [[gregor|Gregorowi]]: „Prawda, robaczy kumplu?”.
+Grzesznicy schodzą na kolejne piętro [[filie-l-corp|filii]]. [[rodion|Rodion]] zauważa, że jest tu „wyjątkowo dużo czerwi”. [[dante|Dante]] woli już robaki: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać”. Na końcu drugiego piętra drogę zagradzał im [[kalendarz-zaglady|Kalendarz Zagłady]] z [[plonaca-gliniana-lalka|Płonącymi Glinianymi Lalkami]]. Rodion jak zwykle dokucza [[gregor|Gregorowi]]: „Prawda, robaczy kumplu?”.
 }}
 
 {{opracowanie

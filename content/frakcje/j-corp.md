@@ -2,13 +2,22 @@
 typ: frakcja
 slug: j-corp
 tytul: J Corp.
-rodzaj: korporacja
+rodzaj: skrzydlo
 skrot: J Corp.
 dzielnica: dystrykt-10
-epizody: [kasyno, lombard, doskonal-plan]
+epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
+pojecia: [moc-zyczen, osobliwosc, skrzydla]
 watki: [skarb-u-kresu-piekla]
 tagi: [miasto, hazard]
 utworzono: 2026-12-02
+interpretacje:
+  - data: "2026-12-03 19:00"
+    fragment: Opis
+    zmiana: W kolejnych etapach Canto II J Corp. okazuje się Gniazdem i korporacją posiadającą własną Osobliwość związaną z Mocą Życzeń, analogicznie do Skrzydeł zarządzających 26 Dystryktami.
+    pewnosc_poprzedniego: 50
+    pewnosc: 90
+    poprzednio: |
+      Tak jak [[d-corp|D Corp.]] stoi w nagłówku obok Dystryktu 4, tak J Corp. stoi obok Dystryktu 10 — dziesiąta litera alfabetu odpowiada numerowi dzielnicy. Zestawienie z D Corp. podpowiada ten sam wzór, którego kronika domyśliła się już dla prologu. Opowieść nie powiedziała jeszcze, czym jest J Corp. ani kto nią rządzi. Przeciw: wspólny nagłówek może tylko wskazywać, gdzie firma ma swoje podwórko, a nie że dzielnica do niej należy.
 ---
 
 ## Opis
@@ -18,9 +27,13 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Nazwa znana na razie z nagłówka i z ust przewodnika. Nagłówek [[canto-ii-niekochajaca|Canto II]] osadza wydarzenia w [[dystrykt-10|Dystrykcie 10]] pod szyldem J Corp., a Vergilius tak opisuje cel: „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy. J Corp.”. Z okna autobusu widać „te błyszczące budynki w samym środku tamtej ulicy” — z nich jeden jest celem operacji ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+[[skrzydla|Skrzydło]] powiązane w nagłówku drugiego rozdziału z [[dystrykt-10|Dystryktem 10]]. [[vergilius|Vergilius]] zapowiada jego obszar słowami: „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy. J Corp.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Na [[ulica-lombardow|Ulicy Lombardów]] w tutejszych Zaułkach każdy niemal sklep jest zarazem lombardem i punktem wróżb, a kwota wyceny zastawu zależy od tego, jakie klient ma danego dnia szczęście ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy J Corp. to korporacja, do której należy Dystrykt 10?"
-Tak jak [[d-corp|D Corp.]] stoi w nagłówku obok Dystryktu 4, tak J Corp. stoi obok Dystryktu 10 — dziesiąta litera alfabetu odpowiada numerowi dzielnicy. Zestawienie z D Corp. podpowiada ten sam wzór, którego kronika domyśliła się już dla prologu. Opowieść nie powiedziała jeszcze, czym jest J Corp. ani kto nią rządzi. Przeciw: wspólny nagłówek może tylko wskazywać, gdzie firma ma swoje podwórko, a nie że dzielnica do niej należy.
+{{opracowanie
+Według [[faust|Faust]] dzisiejsza [[osobliwosc|Osobliwość]] J Corp. wyrosła z technologii chroniącej mieszkańców przed przymusowym wydobywaniem [[moc-zyczen|Mocy Życzeń]], czyli handlu „szczęściem” jak walutą ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]). Przykładem tej Osobliwości jest Kanister życzeń odebrany [[gang-tingtang|gangowi Tingtang]]: pojemnik pożera życzenia ludzi i magazynuje je jako energię w formie jednorazowych naklejek-tatuaży ([[koszule-tingtangowcow|Koszule tingtangowców]]). Handel tym „szczęściem” widać też w samym [[kasyno-poziom-1|kasynie]]: przy wejściu na pierwszy poziom stoi ruletka, na której goście „sprawdzają swoje dzisiejsze szczęście i tracą [[moc-zyczen|Moc Życzeń]] albo ją dostają”, a przy niej przymocowany jest kolejny kanister życzeń ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}
+
+{{model pewnosc=90 pytanie="Czy J Corp. to korporacja, do której należy Dystrykt 10?"
+Dziesiąta litera alfabetu odpowiada numerowi [[dystrykt-10|Dystryktu 10]], Vergilius zapowiada obszar J Corp. słowami „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy”, a objaśnienia o [[miasto-i-gniazda|Mieście i Gniazdach]] oraz [[skrzydla|Skrzydłach]] potwierdzają, że każdym z 26 Dystryktów i jego Gniazdem zarządza megakorporacja dysponująca własną [[osobliwosc|Osobliwością]] — dokładnie taką, jaką Effie rozpoznaje w Kanistrze życzeń J Corp. ([[koszule-tingtangowcow|Koszule tingtangowców]]). J Corp. jest więc niemal na pewno Skrzydłem zarządzającym Gniazdem w Dystrykcie 10.
 }}

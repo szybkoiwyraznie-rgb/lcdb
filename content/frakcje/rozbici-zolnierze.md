@@ -50,24 +50,20 @@ utworzono: 2026-11-29
 ## Opis
 
 {{opracowanie
-Weterani, których Grzesznicy spotykają od [[etap-mapa|Mapy]] po sam koniec [[etap-filia-d-02|Filii D-02]]. Opowieść nazywa ich „żołnierzami z rozbitych oddziałów” i „żołnierzami z robaczymi głowami”, a sami mówią o sobie jak o armii, która „ledwie przegrała wojnę” ([[cudze-wspomnienia|Cudze wspomnienia]]; [[porzucone-robactwo|Porzucone robactwo]]). Z zestawień znamy ich imiona i ciosy — każdy ma własną stronę.
-}}
-
-{{opracowanie
-Karty członków:
+Weterani, których Grzesznicy spotykają od [[etap-mapa|Mapy]] po sam koniec [[etap-filia-d-02|Filii D-02]]. Opowieść nazywa ich „żołnierzami z rozbitych oddziałów” i „żołnierzami z robaczymi głowami”, a sami mówią o sobie jak o armii, która „ledwie przegrała wojnę” ([[cudze-wspomnienia|Cudze wspomnienia]]; [[porzucone-robactwo|Porzucone robactwo]]). W kolejnych starciach poznajemy ich przydomki i uzbrojenie:
 
 - [[obdarty-weteran|Obdarty weteran]], [[zdziwiony-weteran|Zdziwiony weteran]] i [[podly-weteran|Podły weteran]] — pierwsi, od etapu [[etap-mapa|Mapa]];
-- [[wsciekly-weteran|Wściekły]], [[pyskaty-weteran|Pyskaty]], [[ostry-weteran|Ostry]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały weterani]] — etap [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i wejście do filii;
-- [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony]], [[wspominany-zblakany-weteran|Wspominany zbłąkany]] i [[wspominany-skorodowany-weteran|Wspominany skorodowany weterani]] — Linia obrony 23-7, trzecie piętro filii;
+- [[wsciekly-weteran|Wściekły]], [[pyskaty-weteran|Pyskaty]], [[ostry-weteran|Ostry]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]] weterani — etap [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i wejście do filii;
+- [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony]], [[wspominany-zblakany-weteran|Wspominany zbłąkany]] i [[wspominany-skorodowany-weteran|Wspominany skorodowany]] weterani — Linia obrony 23-7, trzecie piętro filii;
 - [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] i [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]] — dwaj dowódcy, każdy na swoim piętrze.
 }}
 
 ## Przed filią L Corp.
 
 {{opracowanie
-Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej części potyczki stają Zdziwiony i Obdarty weteranowie, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
+Przed [[filie-l-corp|dawną filią L Corp.]] Grzesznicy walczą z weteranami w dwóch etapach. W etapie [[etap-przewodnicy|Przewodnicy]] w pierwszej części potyczki stają Zdziwiony i Obdarty weterani, a w trakcie dochodzi jeszcze Podły i pozostali jako wsparcie. Zbirów z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
 
-W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w pierwszej części potyczki Wściekły, Zdziwiony, Pyskaty i Ostry, a jako wsparcie Podły, Zahartowany, Posępny i Zgorzkniały. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona. Opowieść stawia wtedy przy autobusie „żołnierzy z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]).
+W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w pierwszej części potyczki Wściekły, Zdziwiony, Pyskaty i Ostry, a jako wsparcie Podły, Zahartowany, Posępny i Zgorzkniały. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona. Wcześniej przy autobusie tłoczyli się „żołnierze z robaczymi głowami”, a głos zabierali dwaj z nich, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
 ## W filii L Corp.
@@ -75,9 +71,9 @@ W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] staje ich najwięcej: w
 {{opracowanie
 Na wejściu do filii, w Holu Zespołu Kontroli i Strefie izolatek, stoją najpierw Posępny i Zgorzkniały, potem Zahartowany, Pyskaty i Ostry. To tam [[porzucone-robactwo|Porzucone robactwo]] pokazuje rozmowę przed walką: Podły weteran i Pyskaty weteran z Upadłego G Corp. proponują podział Enkefaliny, a potem nazywają Gregora zdrajcą.
 
-W Poczekalni dla personelu, na drugim piętrze, z Dyrektem z dawnego G Corp. walczą Zahartowany, Posępny i Zgorzkniały. Dyrektor ma Gregorowi za złe dwie rzeczy: „Mało ci było, że sam uciekłeś, to teraz jeszcze zabiłeś dawnych towarzyszy broni, moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+W Poczekalni dla personelu, na drugim piętrze, z Dyrektorem z dawnego G Corp. walczą Zahartowany, Posępny i Zgorzkniały. Dyrektor ma Gregorowi za złe dwie rzeczy: „Mało ci było, że sam uciekłeś, to teraz jeszcze zabiłeś dawnych towarzyszy broni, moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 
-Na Linii obrony 23-7, na trzecim piętrze, przychodzą Wspominani: zrozpaczony, zbłąkany i skorodowany, z Wspominanym gnijącym dyrektorem z dawnego G Corp. i Zgorzkniałymi weteranami. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+Na Linii obrony 23-7, na trzecim piętrze, przychodzą Wspominani: zrozpaczony, zbłąkany i skorodowany, ze Wspominanym gnijącym dyrektorem z dawnego G Corp. oraz Zgorzkniałym i Zahartowanym weteranami. Po drodze w gruzach słychać też głos zmiażdżonego żołnierza ([[etap-filia-d-02|Filia D-02]]).
 }}
 
 {{model pewnosc=95 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"

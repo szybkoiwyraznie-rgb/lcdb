@@ -95,29 +95,41 @@ Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym 
 
 
 {{opracowanie
-Przy Złotej Gałęzi Yi Sang zwraca się do Guba: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Yi Sang nie staje do walki — tylko pyta. Gubo stoi po stronie Hermann ([[prezent-dla-syna|Prezent dla syna]]; [[gubo|Gubo]]).
+Przy Złotej Gałęzi Yi Sang zwraca się do [[gubo|Gubo]]: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Yi Sang nie staje z nim do walki — tylko pyta dawnego znajomego, który stoi dziś po stronie [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Na Ulicy Lombardów kiwa planem Faust jednym zdaniem: „Rozejść się - stosowniejsze to, niźli chodzić gromadą.”. W lombardzie, gdy Heathcliff wskazuje go jako „mózgowca” w obronie przed Saude i Effie, Yi Sang przyjmuje to obojętnie: „Albowiem to przechwałki bez znaczenia”, a na pytanie, czemu znowu zrobił się taki dziwny, odpowiada: „Zawsze taki byłem. To cały Yi Sang.” ([[punkt-zbiorki|Punkt zbiórki]]; [[heathcliff|Heathcliff]]).
+Na Ulicy Lombardów popiera plan Faust jednym zdaniem: „Rozejść się - stosowniejsze to, niźli chodzić gromadą.”. W lombardzie, gdy Heathcliff wskazuje go jako „mózgowca” w obronie przed Saude i Effiem, Yi Sang przyjmuje to obojętnie („Albowiem to przechwałki bez znaczenia.”), a na pytanie, czemu znowu zrobił się taki dziwny, odpowiada: „Zawsze taki byłem. To cały Yi Sang.” ([[punkt-zbiorki|Punkt zbiórki]]; [[heathcliff|Heathcliff]]).
 }}
 
 {{opracowanie
-W lombardzie odrzuca uprzedzenie wobec nazwy gangu: „Zakładać z rozmysłem barwione okulary uprzedzeń - to dalekie od ideału.”, a przy środku nasennym Saude odnotowuje: „Środek nasenny…” — słowo, które pada w planie zatrucia szefa kuchni ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
+W lombardzie odrzuca uprzedzenie wobec nazwy gangu („Zakładać z rozmysłem barwione okulary uprzedzeń - to dalekie od ideału.”), a gdy Saude wspomina o ustalonej z szefem kuchni zasadzce na przywódcę gangu, powtarza w zamyśleniu: „Środek nasenny…” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-W Zaułkach pada od tingtangowca, ale przy powtórce sam kładzie drugiego jednym ciosem; przy planie Saude przytakuje, że „przebranie to najlepszy sposób na to, żeby się zlać w tłumie” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+W Zaułkach na uwagę Faust, że „Życie pełne jest zagadek.”, dopowiada spokojnie: „Toteż można by je nazwać idealnym.” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[faust|Faust]]).
 }}
 
 {{opracowanie
-Przy wieży z aut konstatuje jednym zdaniem: „Auta piętrzą się niczym wieże” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+Przy wieży z aut konstatuje jednym zdaniem: „Auta piętrzą się niczym wieże.” ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
 {{opracowanie
-Proponuje szefowi gangu „potulnie zdjąć z siebie ubranie” w zamian za spokojne wyniesienie się — i wywołuje niezręczną ciszę ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[szef-gangu-tingtang|Szef gangu Tingtang]]).
+Proponuje [[szef-gangu-tingtang|Szefowi gangu Tingtang]], że drużyna wyniesie się w spokoju, „jeśli zechce pan potulnie zdjąć z siebie ubranie” — przez co bandyci biorą ich za zboczeńców z ulicznych plotek ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
+{{opracowanie
+Oddaje Ryōshū swój sztylet bez żalu: „Wolno pani zabrać go na zawsze.”, „Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.”, a gdy żyrandol rozsypuje się w okruchy, komentuje z charakterystyczną ulotnością: „Ulotnie… w okruchy się rozsypuje.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]).
+}}
+
+{{opracowanie
+Na pytanie o taniec pozostaje szczery: „Serce moje powiada, że się boi.” — bez dalszych wyjaśnień ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Oddaje honory zwycięskiemu ozorowi: „Nie sposób nie nazwać tego twórczym. Zaiste, pióro… nie. Język mocniejszy jest od miecza.” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
 ## Relacje

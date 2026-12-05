@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: szef-gangu-tingtang
 tytul: Szef gangu Tingtang
-streszczenie: "Szef gangu Tingtang — boss, który na wejściu do kasyna stawia Grzeszników przed wyborem: przeprosić albo odejść. Tnie Podcięciem gardła, broni się „Spierdalaj!” i dobija Błyskającym życzeniem."
+streszczenie: "Szef gangu Tingtang — przywódca gangu, który przy wejściu do kasyna każe Grzesznikom przeprosić i się wynieść. Tnie Podcięciem gardła, odpowiada kontrą Spierdalaj! i uderza Błyskającym życzeniem."
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]
 postacie: [gregor]
@@ -13,7 +13,7 @@ utworzono: 2026-12-03
 ## Opis
 
 {{opracowanie
-Wielki szef bandziorów, którego Grzesznicy zastają przy wejściu do kasyna. Pyta, kto ich przysłał, i rozpoznaje w nich niegangowców — „ani Habanero ani Rzeźnicy”. Gdy Tingtangowiec nielubiący fasoli donosi o „dziwnych rzeczach z ludzkim zapachem”, szef brzydzi się nimi najszczerszym obrzydzeniem, a po walce dowiaduje się, że stoją za tym ludzie z Limbus Company. Jego koszula trafia w ręce Grzeszników jako przebranie ([[gang-tingtang|Gang Tingtang]]; [[koszule-tingtangowcow|Koszule tingtangowców]]; [[gregor|Gregor]]).
+Wielki szef gangu, którego Grzesznicy zastają w okolicy wieży z aut przed wejściem do kasyna. Pyta, kto ich przysłał, i po ubraniach ocenia: „to nie gang Habanero ani Rzeźnicy”. Gdy [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] szepcze o plotkach na temat ludzi robiących „jakieś dziwne rzeczy z ludzkim zapachem”, szef patrzy na drużynę z najszczerszym obrzydzeniem, a po przegranej dowiaduje się od [[gregor|Gregora]], że stoją przed nim pracownicy Limbus Company — choć sam nie ma pojęcia, co to za firma. Grzesznicy odbierają mu Kanister życzeń i koszule gangu jako przebranie ([[gang-tingtang|Gang Tingtang]]; [[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 ## Ciosy
@@ -21,12 +21,12 @@ Wielki szef bandziorów, którego Grzesznicy zastają przy wejściu do kasyna. P
 {{opracowanie
 - **Podcięcie gardła** — cięcie, jedna moneta.
 - **Dźgnięcie** — cięcie, dwie monety.
-- **„Spierdalaj!”** — obrona (kontra), jedna moneta.
+- **Spierdalaj!** — obrona (kontra), jedna moneta.
 - **Masakra** — przebicie, trzy monety.
 - **Błyskające życzenie** — cięcie, jedna moneta.
-- **„Ja wam pokażę…!”** — przebicie, jedna moneta.
-- **Wielki Szef** — gdy ta jednostka pada, traci wiarę cała jej drużyna.
-- **Chłopaki!** — każde polegnięcie towarzysza dobija jej własne morale.
+- **Ja wam pokażę…!** — przebicie, jedna moneta.
+- **Wielki Szef** — gdy upada, jego ludzie tracą ducha walki.
+- **Chłopaki!** — śmierć każdego podwładnego osłabia jego własnego ducha.
 }}
 
 ## Starcia
@@ -34,5 +34,5 @@ Wielki szef bandziorów, którego Grzesznicy zastają przy wejściu do kasyna. P
 ### Canto II
 
 {{opracowanie
-- [[koszule-tingtangowcow|Koszule tingtangowców]] — jedyny udział: jako wsparcie przy pozycji 11, gdzie pada po walce z Grzesznikami, a jego koszula staje się przebraniem.
+- [[kanister-zyczen|Kanister życzeń]] — jedyne starcie przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): wchodzi do boju jako ostatnie wsparcie po swoich ludziach, a po klęsce traci na rzecz drużyny Kanister życzeń.
 }}

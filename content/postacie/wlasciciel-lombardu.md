@@ -18,7 +18,7 @@ Staruszek, który wygląda na właściciela sklepu na Ulicy Lombardów, wita Grz
 }}
 
 {{opracowanie
-Wycenia z pamięci i bez wahania: chusteczkę Hong Lu — „Jedwab, a na nim smok wyhaftowany. Ścieg staranny, toż to będzie… siedem milionów… ahn?” — a Dantego, gdy tylko na niego spojrzy: „Oho… Ten tu zegarowy łeb to by coś był wart.”. Ceny przy głowie nie podaje; za to Heathcliffa z ringiem z Zaułków zbywa jednym: „z takim złomem na palcu to nic dziwnego… Tsk, tsk.”. O firmie Dantego ani o Grzesznikach nie pyta — „ani Grzesznicy, ani nawet właściciel lombardu nie słuchają, co mówi Faust” ([[hong-lu|Hong Lu]]; [[dante|Dante]]; [[heathcliff|Heathcliff]]; [[faust|Faust]]).
+Taksować potrafi od pierwszego spojrzenia: chusteczkę [[hong-lu|Hong Lu]] wycenia z pamięci („Jedwab, a na nim smok wyhaftowany. Ścieg staranny, toż to będzie… siedem milionów… ahn?”), a na widok [[dante|Dantego]] mruczy: „Oho… Ten tu zegarowy łeb to by coś był wart.”. Przy głowie konkretnej sumy nie podaje, natomiast oburzonego [[heathcliff|Heathcliffa]] z pierścionkiem na palcu zbywa wzgardliwym: „z takim złomem na palcu to nic dziwnego… Tsk, tsk.”. Wyjaśnień [[faust|Faust]] o Limbus Company nawet nie słucha ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 ## Podróż
@@ -26,9 +26,9 @@ Wycenia z pamięci i bez wahania: chusteczkę Hong Lu — „Jedwab, a na nim sm
 ### Canto II
 
 {{opracowanie
-Jego sklep jest punktem zbiórki przed operacją kasyna: Faust prowadzi Grzeszników „do lombardu”, bo „prawie każdy sklep prowadzi tu przy okazji lombard”. W środku przyjmuje dwanaście osób naraz, wycenia zegarową głowę Dantego i chusteczkę Hong Lu, i nie kończy ani wróżby, ani transakcji — w drzwiach zatrzymują go Saude i Effie z LCC. Od tej pory lombard jest w kronice miejscem, w którym plan operacji spotkał się z jej partnerkami ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+Jego sklepik na Ulicy Lombardów służy za punkt zbiórki przed operacją w kasynie. Przyjmuje całą dwunastkę naraz, proponuje wróżenie z kart albo kostek madżonga, zwraca uwagę na zegarową głowę Dantego i wycenia chusteczkę Hong Lu, zanim rozmowę przerywa nadejście [[saude|Saude]] i [[effie|Effiego]] z [[lcc|LCC]] ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
-Sprzedaje przebrania z gablot („Perła naszego lombardu, proszę szanownego pana”), daje się przestraszyć tingtangowcowi, cieszy z lance Don Quixote („Ojej, należało mu się”), ostrzega przed Jurodimi, a przy drugim zbirze natychmiast się wycofuje: „ja o niczym nie wiem. Właśnie miałem przynieść ręcznik na zimny okład” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]; [[don-quixote|Don Quixote]]).
+Na widok [[black-card|Black Card]] kłania się nisko w pas i udostępnia towar w gablotach („Perła naszego lombardu, proszę szanownego pana.”). Chwilę później błaga [[tingtangowiec-z-wiejskim-akcentem|tingtangowca]] o odroczenie opłaty za miejsce, cieszy się z powalenia zbira lancą [[don-quixote|Don Quixote]] („Ojej, należało mu się, a jakże.”), opowiada o rozrabiających w okolicy [[jurodiwi|Jurodiwych]], a gdy wpada drugi bandzior, natychmiast wypiera się wszystkiego: „ja o niczym nie wiem. Właśnie miałem przynieść ręcznik na zimny okład.” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}

@@ -22,7 +22,7 @@ Zgorzkniały weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia
 {{opracowanie
 - **Zamach** — cięcie, dwie monety.
 - **Rozpłatanie** — cięcie, jedna moneta.
-- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia

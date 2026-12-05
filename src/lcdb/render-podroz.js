@@ -48,7 +48,7 @@ function listaScenHtml(sceny, { otwarta = false } = {}) {
 }
 
 /** Rozdziały, w których postać ma Podróż albo sceny — w kolejności opowieści. */
-function rozdzialyPostaci(strona) {
+export function rozdzialyPostaci(strona) {
   const boks = (strona.boksy ?? []).find((b) => b.tytul === 'Podróż');
   const { wstep, podsekcje } = podzielPodroz(boks?.html ?? '');
   const sceny = scenyWgRozdzialow(strona.slug);

@@ -25,6 +25,7 @@ Wymagany jest wyłącznie **Node.js ≥ 22** (brak `npm install` — projekt nie
 npm test            # Wszystkie bramy: silnik, integralność, język, trasy, ładowanie, dokumentacja
 npm run zapis       # Kontrola dosłowności bloków :::zapis względem rozgrywka/zapisy/
 npm run dostawa -- <plik>   # Rozdział dostawy (jeden plik na misję) na archiwa rozgrywka/zapisy/ według treści sekcji (--zapisz)
+npm run kwerenda -- --od <commit>   # Sieć powiązań od zmian dostawy: lista „do sprawdzenia” (ADR 0033); --zapisz <plik> pisze audyt, --sprawdz <plik> pilnuje DONE
 npm run dlugosc     # Raport długości stron: próg uwagi i limit (ADR 0027)
 npm run build       # Build powłoki dist/index.html + dist/data/*.json (publikacja Pages)
 npm run build:single # Jednoplikowe archiwum offline
@@ -61,7 +62,7 @@ tools/                    Skrypty buildu, ładowania treści, serwera podglądu 
 test/                     Automatyczne bramy jakości uruchamiane w Node (node:test)
 docs/
   LESSONS.md              Sprawdzone lekcje i pułapki z pracy nad kroniką
-  decisions/              Rejestr decyzji architektonicznych (ADR 0001–0029)
+  decisions/              Rejestr decyzji architektonicznych (ADR 0001–0032)
   guides/                 Przewodniki: SCHEMAT_DANYCH.md, PRZEPLYW_SCENY.md, ENVIRONMENT.md
   audits/                 Zapisy audytów wcześniejszych PR-ów (gdy wykryto usterki)
   plans/                  Plany większych prac wieloetapowych

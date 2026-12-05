@@ -15,7 +15,7 @@ konteksty: [boska-komedia]
 interpretacje:
   - data: "2026-11-27 21:00"
     fragment: Opis
-    zmiana: Scena „Dwunastu Grzeszników” rozstrzygnęła hipotezę — Vergilius jedzie z przybyszami autobusem i dowodzi wyprawą.
+    zmiana: Scena „Dwunastu Grzeszników” rozstrzygnęła pytanie — Vergilius jedzie z przybyszami autobusem i dowodzi wyprawą.
     pewnosc_poprzedniego: 50
     pewnosc: 100
     poprzednio: |

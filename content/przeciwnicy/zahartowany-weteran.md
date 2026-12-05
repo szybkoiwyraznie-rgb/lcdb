@@ -22,7 +22,7 @@ Zahartowany weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|
 {{opracowanie
 - **Zamaszysty cios** — cięcie, dwie monety.
 - **Obrona** — obrona (blok), jedna moneta.
-- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia

@@ -62,29 +62,33 @@ W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong
 
 
 {{opracowanie
-Przy Złotej Gałęzi Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”. Jia Huan odpowiada: „Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.”. Hong Lu stoi w tym samym miejscu co Jia Huan i Gubo — naprzeciw Grzeszników ([[prezent-dla-syna|Prezent dla syna]]; [[jia-huan|Jia Huan]]).
+Przy Złotej Gałęzi Hong Lu wita stojącego po stronie [[hermann|Hermann]] [[jia-huan|Jia Huana]] słowami: „…Dawno się nie widzieliśmy, bracie.”, na co tamten wytyka mu śmierdzące ubranie i kpi: „Szkoda, że rodzina nie widzi cię w tym stanie.” ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Na hasło „Wysiadać” protestuje: „Przecież do celu jeszcze kawał drogi… Ach~ Zamówi nam pan taksówkę?” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Na rozkaz wysiadki daleko od celu pyta z nadzieją: „Przecież do celu jeszcze kawał drogi… Ach~ Zamówi nam pan taksówkę?” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Tuż przed wyjściem z domu wylosował „wielką pomyślność”, wspomina młodszego brata, który „ciągle oszukiwał i robił na złość”, i chusteczkę ze smokiem, którą właściciel wycenia na „siedem milionów… ahn?”. Jako jedyny cieszy się na spotkanie z działem spoza Grzeszników: „Och! Miło mi państwa poznać!” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+Wspomina, że tuż przed wyjściem z domu wylosował u domowych wróżbitów „wielką pomyślność”, napomyka o młodszym bracie, który „Ciągle oszukiwał i robił na złość.”, i pokazuje jedwabną chusteczkę ze smokiem wycenioną przez właściciela na siedem milionów ahn. Jako jedyny wita [[saude|Saude]] i [[effie|Effiego]] ze szczerą radością: „Och! Miło mi państwa poznać!” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie
-Rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”) i wspomina psa z ozdobą przy obroży: „Aż miło znowu ją zobaczyć!”. Jego szczęście do zakupów z gablot jest częścią planu przebrań LCC ([[plan-na-lyzeczce|Plan na łyżeczce]]).
+W gablocie rozpoznaje rzadką broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”), wspominając z rozrzewnieniem, że rodzinny piesek nosił taką przy obroży na każdym spacerze ([[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
 {{opracowanie
-Rusza z Heathcliffem „przy tej wieży z aut” na złomowisko, a przy planie Saude wskakuje w przebranie tingtangowca bez mrugnięcia okiem ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[heathcliff|Heathcliff]]).
+W Zaułkach pociesza zniecierpliwionego [[heathcliff|Heathcliffa]] po swojemu: „Dopóki jest z nami Kierownik, nie umrzemy ze zmęczenia…” — czym doprowadza go do pasji ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
 Cieszy się przebraniem: „Nic nie szkodzi. Zawsze chciałem chociaż raz włożyć coś takiego. Zupełnie jakbyśmy kręcili film.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+}}
+
+{{opracowanie
+Uczył się „sztuki zmieniania masek, choć nauczycieli miałem niewielu. Tylko trzech” — ale „potrzebne są rekwizyty: maski, wachlarze, kosmetyki…”, więc ta droga odpada ([[sublimacja|Sublimacja]]).
 }}
 
 ## Relacje
