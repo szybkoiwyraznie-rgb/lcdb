@@ -159,6 +159,10 @@ Poziom 2 przyjmuje drużynę radością i „dziwnymi instrumentami” na stoła
 Popis Sinclaira wprowadza drużynę „bez szwanku” na [[kasyno-poziom-3|trzeci poziom kasyna]], gdzie czeka już powitanie „innej organizacji, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipy Tieqiu]]: zapowiedzi gnatów „akrobatycznie powykręcanych” i „kamieni do madżonga” z powycinanych palców ([[serdeczne-powitanie|Serdeczne powitanie]]).
 }}
 
+{{opracowanie
+Bezradny wobec wojny ozorów pyta: „Co robimy? Jak będziemy się tylko tak bić…” — i słyszy o „asie w rękawie” Ishmael ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

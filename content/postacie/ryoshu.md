@@ -119,6 +119,10 @@ Na [[kasyno-poziom-2|drugim poziomie kasyna]] spojrzenia [[wesoly-mariachi|maria
 Na pytanie o taniec odpowiada w swoim stylu: „Dawno nie tańczyłam z ostrzem. Czemu nie. Wszystkich porozpruwam.” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Występuje jako „asa w rękawie” drużyny: jej opis, ocenzurowany przez narratora („Najpierw porządnie @#$@#$…”), jest „tak szczegółowy, okrutny i potworny”, że członkowie [[ekipa-tieqiu|Ekipy Tieqiu]] „słuchali z błyszczącymi oczami, a kilku nawet robiło notatki” — „Czarodziejka ozora czy cosik?” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

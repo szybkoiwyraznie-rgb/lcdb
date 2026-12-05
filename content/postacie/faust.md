@@ -161,6 +161,10 @@ Wchodząc na [[kasyno-poziom-2|drugi poziom kasyna]], od razu koryguje mapę sal
 „Faust zasadniczo nie przepada za tańcem, ale dla dobra operacji chętnie zatańczy.” — i od razu czyta wymagania sali: „Tyle że im nie chodzi o perfekcję. Raczej o coś chwiejnego, nieoszlifowanego, jak surowy kamień…” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Zespół, którego nikt nie rozumiał, zdobywa jej komentarz: „Zapewne nie planowano tego z myślą o tym, żeby ktoś to rozumiał.” — a [[saude|Saude]] słyszy „Gratuluję.” za wreszcie przyjętą akceptację ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

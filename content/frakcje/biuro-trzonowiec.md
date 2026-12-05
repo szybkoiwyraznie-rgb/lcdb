@@ -3,6 +3,7 @@ typ: frakcja
 slug: biuro-trzonowiec
 tytul: Biuro Trzonowiec
 rodzaj: biuro
+postacie: [outis, yi-sang]
 pojecia: [fikserzy, stowarzyszenia-i-biura, skrzydla]
 tagi: [biuro-trzonowiec, fikserzy, miasto, luster]
 utworzono: 2026-12-05

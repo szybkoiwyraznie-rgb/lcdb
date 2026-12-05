@@ -172,6 +172,10 @@ Podpowiada drogę przez poziom 2: „potrzebujemy chyba tańca tak porywającego
 Gościnę [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie kasyna]] przyjmuje jednym westchnieniem: „Uch… Ale serdeczne powitanie.” — groźby o wykręcanych gnatach i kamieniach do madżonga nie wyciągają od niej ani słowa więcej ([[serdeczne-powitanie|Serdeczne powitanie]]).
 }}
 
+{{opracowanie
+Parska śmiechem, gdy pytanie o dalszą walkę wisi w powietrzu: „…Przecież mamy asa w rękawie.” — „Oni jeszcze nie słyszeli ‘prawdziwego’ ozora.” Weteranka marynarskich „ostrych słówek” przyznaje: „Świat, który znałam, był ledwie czubkiem góry lodowej.” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

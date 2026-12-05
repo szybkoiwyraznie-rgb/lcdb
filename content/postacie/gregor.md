@@ -208,6 +208,10 @@ Trafia w sedno performansu Ryōshū: „Dopiero co to wymyśliłaś, co?” — 
 Przy stole pyta szeptem: „(Ej, a co to za impreza z piniatą?)” — Dante odpowiada, że „Nie wiem i nie chcę wiedzieć…”. Na pytanie o taniec zgadza się warunkowo: „Nie ma sprawy, tyle że ręka może mi się za bardzo podekscytować i rzucić na głowy widzów.” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Podsumowuje powitanie ekipy: „Hm, oni wszyscy chodzą na te same korepetycje czy co?” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

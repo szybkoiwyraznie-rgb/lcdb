@@ -57,3 +57,7 @@ Przypomina cel („…naszym celem nie jest zdemolowanie pierwszego poziomu kasy
 {{opracowanie
 Pisze „zawczasu notatkę wyjaśniającą, ot co”, a gdy mariachi zachwycają się Sinclairem („Rośnie z ciebie ktoś wielki”), protestuje służbowo: „Ten chłopiec jest pracownikiem naszej firmy. Podkupywanie talentów bez zezwolenia to poważne naruszenie prawa, tak się składa.” ([[sublimacja|Sublimacja]]).
 }}
+
+{{opracowanie
+Przyznaje wprost: „Zupełnie nie rozumiałam, co sobie myśleli na górze, zbierając państwa w jeden zespół.”, by po „prawdziwym” ozorze [[ryoshu|Ryōshū]] zgodzić się: „Tak jak jest… też nie jest źle.” — „wygląda na to, że wreszcie pani to zaakceptowała” ([[diabelski-ozor|Diabelski ozór]]).
+}}

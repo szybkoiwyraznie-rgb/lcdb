@@ -140,6 +140,10 @@ Obserwuje tańczącego ze szlochem gościa: „A to znowu co…?”, a o parkiec
 Powitania [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie kasyna]] nie odsyła: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!” ([[serdeczne-powitanie|Serdeczne powitanie]]).
 }}
 
+{{opracowanie
+Dokuczany za „ślepia jak u kundla” i czerep „bułka z samym powietrzem” wybucha: „…Wszystkich pozabijam!!”, a po „prawdziwym” ozorze [[ryoshu|Ryōshū]], od którego „co chwila aż się wzdrygał” mimo Zaułków, odmawia jej tytułu: „Nie. To diabelski ozór.” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

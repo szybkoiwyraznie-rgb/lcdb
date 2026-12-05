@@ -61,3 +61,7 @@ Prosi Faust o milczenie w nieodpowiednich momentach: „Faust… w takich chwila
 {{opracowanie
 Martwi się o wykonalność: „Coraz trudniej będzie to odkręcić… Co ty robisz, Saude?” — ta już pisze „zawczasu notatkę wyjaśniającą” ([[sublimacja|Sublimacja]]).
 }}
+
+{{opracowanie
+Zna reputację [[ekipa-tieqiu|Ekipy Tieqiu]]: „Ci tu słyną z niewyparzonych gęb”, a „samym ozorem wykończyli kilkudziesięciu ludzi z konkurencyjnych organizacji. Czysto psychicznie…” ([[diabelski-ozor|Diabelski ozór]]).
+}}

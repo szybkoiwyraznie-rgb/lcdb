@@ -135,6 +135,10 @@ W kasynie idzie wymienić żetony z Saude i Effiem udającymi krupierów i ręcz
 Tancerza wypatruje w Sinclairze: „Jako dzieciak trochę wymiatałeś na parkiecie, co?” — szkoła wychodzi („na zajęciach dodatkowych w szkole… uczyłem się podstaw gry na marakasach…”), a ona „równie cicho zaszła Sinclaira od tyłu i objęła go za ramiona”: „No to~ mój Sinclairek ma teraz bardzo~ bardzo~ ważne zadanie.” Na niepewność odpowiada twardo: „Źle pytasz, Sinclair. Tylko ty możesz to zrobić.” ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Nie wytrzymuje powitania [[ekipa-tieqiu|Ekipy Tieqiu]]: „…Pff. N-no co, przecież to śmieszne. C-czemu się tak na mnie patrzysz~” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie

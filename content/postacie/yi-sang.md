@@ -128,6 +128,10 @@ Oddaje Ryōshū swój sztylet bez żalu: „Wolno pani zabrać go na zawsze.”,
 Na pytanie o taniec pozostaje szczery: „Serce moje powiada, że się boi.” — bez dalszych wyjaśnień ([[sublimacja|Sublimacja]]).
 }}
 
+{{opracowanie
+Oddaje honory zwycięskiemu ozorowi: „Nie sposób nie nazwać tego twórczym. Zaiste, pióro… nie. Język mocniejszy jest od miecza.” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
 ## Relacje
 
 {{opracowanie
