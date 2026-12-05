@@ -1,3 +1,7 @@
+## 2026-12-05 — Imiona, które przywodzą stary świat
+
+Imię Sonyi — mężczyzny, który przewodzi [[jurodiwi|Jurodiwym]] i pyta [[rodion|Rodion]] o powrót — współbrzmi z bohaterką Zbrodni i kary: Zofia/Sofja pochodzi od greckiej „mądrości”, a jej nosicielka w powieści Dostojewskiego jest córką urzędnika z karczmy ([[sonya|Sonya]]; [[jurodiwy|jurodiwi]]). Złote Jabłko z trzeciego piętra lochu zyskało obok [[jablko-hebanowej-krolowej|Jabłka Hebanowej Królowej]] swoje literackie tło: złote jabłko Eris z napisem „dla najpiękniejszej” i ogrody Hesperyd, których strzeże smok Ladon — a w anonimowym owocu tkwi [[zlote-galezie|Złota Gałąź]] ([[zloty-jablko|Złote Jabłko]]).
+
 ## 2026-12-05 — Wyrobisko i brama podziemnej fabryki
 
 Po walce w kopalni poziomu -1 dłużnicy „po prostu w milczeniu machali dalej kilofami: zostało im jeszcze 47 900 000 uderzeń”, a zamieszanie pozwala oddziałowi zejść niżej — „Wychodzi na to, że dłużnicy nam pomogli.” ([[gregor|Gregor]]); [[rodion|Rodion]] kwituje to z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]; [[niewolnik|Niewolnik]]). W dalszych spotkaniach poziomu stają ochroniarze kasyna i Niewolnicy, a „Brama podziemnej fabryki” otwiera walkę z [[peccatulum-pigritiae|Peccatulum Pigritiae]] u boku [[peccatulum-irae|Peccatulum Irae]] ([[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]]; [[anomalie|Anomalie]]).
