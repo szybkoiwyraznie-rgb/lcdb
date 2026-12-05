@@ -507,6 +507,13 @@ test('dostawa LC_2_10-11: dwa hasła encyklopedii obok siebie dzielą się grani
   // Wskazówki z poleceniem „połącz” (LC_2_12: poziomy Tożsamości) rozpoznają się bez nagłówka i bez kwestii.
   const wskazowki22 = ['### Etap 2-12 · Porywający taniec', '', '*Miejsce: Kasyno - poziom 2*', '', 'Każda umiejętność posiada Poziom Ataku.', '', 'Połącz jedną umiejętność.'].join('\n');
   assert.equal(rozdzielDostawe(wskazowki22).map((s) => s.rodzaj).join(','), 'wskazowki');
+  // Katalog Tożsamości bez nagłówka tytułującego (LC_2_16-18) otwiera się kartą `### NN Tytuł — Grzesznik`.
+  const katalog2318 = ['### 00 Ocalała pracownica Lobotomy Corporation — Faust', '', '> Trzecia Tożsamość Faust', '',
+    '#### Umiejętność 1 (×3): Pojedynczy cios', '', '- **Pozyskanie Tożsamości:** Tu Faust. Miło mi.'].join('\n');
+  assert.equal(rozdzielDostawe(katalog2318).map((s) => s.rodzaj).join(','), 'tozsamosc');
+  // Nagłówek etapu i kart przeciwników nie mylą się z kartą Tożsamości.
+  assert.equal(rozpoznajRodzajSekcji('### Etap 2-18 · Zwycięzca\n\n> Narracja.\n\n**Dante:** Rodia, jak poszło?!'), 'fabula');
+  assert.equal(rozpoznajRodzajSekcji('#### Aida\n\n##### Umiejętność: Ostro!'), 'przeciwnicy');
   // Pojedyncze hasło (LC_2_6) dzieli się jak dawniej.
   assert.equal(rozpoznajRodzajSekcji('### Skrzydła\n\n> Skrzydła to 26 megakorporacji.'), 'encyklopedia');
 });

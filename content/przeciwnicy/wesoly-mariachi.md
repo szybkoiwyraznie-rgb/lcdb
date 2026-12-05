@@ -40,4 +40,5 @@ Etap 2-12 dopowiada kult sali z jego ust: „Taniec to okno duszy” i „Bez cz
 - [[uk|U.K.]] — na [[kasyno-poziom-2|drugim poziomie kasyna]]: dwóch w pierwszej fali obok [[wyprezony-ochroniarz-kasyna|Wyprężonych ochroniarzy kasyna]], a w drugiej dwóch obok Wyprężonego i [[pewny-siebie-ochroniarz-kasyna|Pewnego siebie ochroniarza kasyna]].
 - [[uk-2|U.K. 2]] — czterej w pierwszej fali, po których w drugiej stają [[zwawy-mariachi|Żwawi mariachi]].
 - [[sublimacja|Sublimacja]] — druga fala: dwóch obok trzech [[zwawy-mariachi|Żwawych mariachi]].
+- [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — na [[kasyno-najwyzsze-pietro|najwyższym piętrze kasyna]]: dwaj w pierwszej fali obok [[zwawy-mariachi|Żwawych]], a pięcioro kolejnych jako wsparcie u boku [[aida|Aidy]].
 }}

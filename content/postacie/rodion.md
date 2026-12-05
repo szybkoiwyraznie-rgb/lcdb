@@ -139,6 +139,10 @@ Tancerza wypatruje w Sinclairze: „Jako dzieciak trochę wymiatałeś na parkie
 Nie wytrzymuje powitania [[ekipa-tieqiu|Ekipy Tieqiu]]: „…Pff. N-no co, przecież to śmieszne. C-czemu się tak na mnie patrzysz~” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Wysyła drużynę na najwyższe piętro z „pokerową twarzą”: „Tak naprawdę podwędziłam trochę Moc Życzeń w lombardzie.” — naklejką „z której został tylko jeden róg” — i przyjmuje „rolę szefa” [[dante|Dantego]]: „Wejście zawodniczki~” ([[rola-szefa|Rola szefa]]; [[moc-zyczen|Moc Życzeń]]). Przy stole czeka na nią [[sonya|Sonya]] z [[jurodiwi|Jurodiwych]] — „Dawno się nie widzieliśmy, Rodia.”, „To przecież tylko ty jedna nagle odeszłaś.” — a jej cel w grze mieści się w jednym słowie: „…Wygrać.” W ostatnim rozdaniu „idę va banque”, znosi oskarżenie o naklejkę życzeń i wygrywa zakład, po którym [[szef-ekipy-tieqiu|Szef Ekipy Tieqiu]] ginie w prasie ze złomowiska. Wspomnienie Sonyi otwiera jej przeszłość: „że jeśli to znaczy, że wszystkich bogaczy trzeba zgnieść na płasko w tej prasie, to jesteś za” — „…Dokładnie mówiąc, powiedziałam, że trzeba ich ‘zgnieść, aż pękną’.” — a propozycję powrotu do Jurodiwych urywa huk ([[va-banque|Va banque]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Gdy [[sonya|Sonya]] rozkłada karty — „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — bierze [[aida|Aidę]] bez trudu: „Niezależnie od tego, kto wygra, i tak chciałaś się przebić siłą. Tak?”, a na jej „Mam siłę, mam ludzi…” odpowiada: „No dobra. Tym lepiej. Bo mnie też już od dawna nosiło.” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

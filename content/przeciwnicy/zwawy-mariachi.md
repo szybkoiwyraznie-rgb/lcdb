@@ -39,4 +39,5 @@ Etap 2-12 daje mu najwięcej słów: „Na poziomie, który trzyma nasza paczka,
 {{opracowanie
 - [[uk-2|U.K. 2]] — na [[kasyno-poziom-2|drugim poziomie kasyna]]: czterej w drugiej fali, po czterech [[wesoly-mariachi|Wesołych mariachi]] w pierwszej.
 - [[sublimacja|Sublimacja]] — pierwsza fala: dwóch obok trzech Wesołych mariachi (wariant 2), a w drugiej trzech obok dwóch [[wesoly-mariachi|Wesołych]].
+- [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — na [[kasyno-najwyzsze-pietro|najwyższym piętrze kasyna]]: dwaj w pierwszej fali obok [[wesoly-mariachi|Wesołych]], a pięcioro kolejnych jako wsparcie u boku [[aida|Aidy]].
 }}

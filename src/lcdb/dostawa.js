@@ -18,6 +18,9 @@ const GRANICA_RE = /^(?:#\s+\S|##\s+Piosenka:|##\s+Katalog\b|---\s*\p{L}[^-]*?\s
 const KATALOG_TOZSAMOSCI_RE = /^##\s+Katalog\s+(?:Identity|Tożsamości)\b/iu;
 // Tytuł katalogu jednego Grzesznika: `# Limbus Company — Don Quixote: Identity` (LC_1_6, LC_1_7).
 const TYTUL_TOZSAMOSCI_RE = /^#\s+.+:\s*(?:Identity|Tożsamości|Tożsamość)\s*$/iu;
+// Katalog bez nagłówka tytułującego (LC_2_16-18): sekcja otwiera się wprost kartą
+// `### NN <tytuł> — <Grzesznik>`, gdzie NN to dwucyfrowa rzadkość Tożsamości.
+const KARTA_TOZSAMOSCI_RE = /^###\s+\d{2}\s+.+—\s*\S/u;
 const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;
@@ -51,6 +54,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
   // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
   if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
+  // LC_2_16-18: bez nagłówka tytułującego w ogóle — pierwsza linia to karta `### 00 … — Grzesznik`.
+  if (KARTA_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
     // Sekcja encyklopedii gry (`--- ENCYKLOPEDIA ---`): lore świata przedstawionego (ADR 0032).
     // Tylko znacznik — nagłówek z „encyklopedia” w tytule (np. Notatki Dantego) pozostaje notatką.

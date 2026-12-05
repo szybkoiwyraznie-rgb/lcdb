@@ -25,3 +25,9 @@ Właściciel ostrzega przed nimi już po tym, jak Don Quixote powala tingtangowc
 {{opracowanie
 Nazwa brzmi jak echo rosyjskich jurodiwych — „głupców dla Chrystusa”, którzy udawali szaleństwo, by obnażać obłudę możnych ([[jurodiwy|Jurodiwy]]). Jurodiwi z opowieści głoszą to samo hasło — zabrać kupcom i dać biedakom — lecz zamiast sami występować, nasyłają zbirów i zabierają pieniądze.
 }}
+
+## Przy stole licytacji
+
+{{opracowanie
+Z głosem z okolicy przy stole licytacji o [[zlote-galezie|Złotą Gałąź]] zjawia się wreszcie twarz: [[sonya|Sonya]], który „dalej przewodzisz Jurodiwym” ([[rola-szefa|Rola szefa]]). Z jego rozmów wychodzi, że [[rodion|Rodion]] „nagle odeszła” z organizacji, a hierarchia hasła idzie głębiej niż redystrybucja: „Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” — i pieniędzy są niewystarczające, bo „Złota Gałąź potrafi o wiele więcej, Rodia.”. W prasie ze złomowiska wraca stara rozmowa o „proletariuszach”, których „musimy się zjednoczyć, obalić klasę panującą i zbudować nowe społeczeństwo” ([[va-banque|Va banque]]). Przegrana Rodion przyjmowana jest bez sprzeciwu: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — odszedł „i już nie wrócił” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
