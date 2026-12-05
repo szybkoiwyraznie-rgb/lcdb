@@ -4,7 +4,7 @@
 
 import { escapeHtml, badgePewnosci, PROGI_PEWNOSCI } from './markdown.js';
 import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
-import { dajDane, stronyTypu, wszystkieHipotezy, progiHipotez } from './data.js';
+import { dajDane, stronyTypu, wszystkieHipotezy, sortujHipotezyLifo, progiHipotez } from './data.js';
 import { czyGrzesznik } from './registry.js';
 import {
   naglowekStrony, okruszki, stanPusty, nazwaTypu, nazwaRodzaju, odmiana, NAZWY_TYPU, chipTypu,
@@ -216,11 +216,13 @@ export function renderHipotezy(zapytanie = {}) {
   const progi = progiHipotez();
   const progFiltr = zapytanie.prog ?? '';
 
-  const przefiltrowane = wszystkie.filter((h) => {
+  // LIFO — ten sam porządek co „Otwarte interpretacje” na stronie głównej: od najnowszych
+  // kart (data zmiany pliku, remis rozstrzyga późniejsza scena; sortujHipotezyLifo w data.js).
+  const przefiltrowane = sortujHipotezyLifo(wszystkie.filter((h) => {
     if (!progFiltr) return true;
     const prog = PROGI_PEWNOSCI.find((p) => h.pewnosc >= p.od);
     return prog?.id === progFiltr;
-  });
+  }));
 
   const naglowek = naglowekStrony({
     tytul: 'Interpretacje i przypuszczenia',

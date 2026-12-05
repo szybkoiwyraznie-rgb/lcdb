@@ -36,8 +36,9 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 14, '10 działów opowieści + Grzesznicy (ADR 0023) + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
+  assert.equal(kafle.length, 15, '10 działów opowieści + Grzesznicy (ADR 0023) + Tożsamości + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
   assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
+  assert.ok(kafle.includes('#/tozsamosci'), 'kafel Tożsamości na stronie głównej prowadzi do listy Tożsamości');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');
@@ -69,6 +70,38 @@ test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kar
     .sort()
     .at(-1);
   assert.equal(czasy[0], najnowszy, 'pierwsza pozycja pochodzi z najświeższej karty z interpretacją');
+});
+
+test('Podstrona Interpretacje jest LIFO — ta sama kolejność co strona główna', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/hipotezy'));
+  const start = html.indexOf('<ul class="lista-hipotez">');
+  assert.ok(start >= 0, 'lista interpretacji istnieje na podstronie');
+  const koniec = html.indexOf('</ul>', start);
+  const hrefs = [...html.slice(start, koniec).matchAll(/<a class="karta-tytul" href="(#[^"#]*)/g)].map((m) => m[1]);
+  assert.ok(hrefs.length >= 5, 'podstrona ma pełny spis interpretacji');
+
+  const { strony } = globalThis.LCDB_DATA;
+  const czasy = hrefs.map((h) => strony[h.split('/')[2]]?.czas ?? null);
+  for (let i = 1; i < czasy.length; i += 1) {
+    assert.ok(
+      String(czasy[i - 1] ?? '') >= String(czasy[i] ?? ''),
+      `LIFO: ${czasy[i - 1]} nie jest starsze niż ${czasy[i]} (${hrefs[i - 1]} → ${hrefs[i]})`,
+    );
+  }
+
+  // Kolejność podstrony zgodna z zajawką na stronie głównej: te same karty na tych samych pozycjach.
+  const homeHtml = wyrenderujWidok(parsujHash('#/'));
+  const homeStart = homeHtml.indexOf('<h2>Otwarte interpretacje</h2>');
+  const homeSekcja = homeHtml.slice(homeStart, homeHtml.indexOf('</section>', homeStart));
+  const homeSlugi = [...homeSekcja.matchAll(/href="(#[^"#]*)/g)]
+    .map((m) => m[1])
+    .filter((h) => h !== '#/hipotezy')
+    .map((h) => h.split('/')[2]);
+  const podstronaSlugi = hrefs.map((h) => h.split('/')[2]);
+  for (let i = 0; i < homeSlugi.length; i += 1) {
+    assert.equal(podstronaSlugi[i], homeSlugi[i], `pozycja ${i + 1}: podstrona zgadza się ze stroną główną`);
+  }
 });
 
 test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidywalnie', () => {

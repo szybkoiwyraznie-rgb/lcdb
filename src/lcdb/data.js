@@ -143,6 +143,20 @@ export function wszystkieHipotezy() {
   return wynik.sort((a, b) => b.pewnosc - a.pewnosc || String(a.tytulStrony).localeCompare(String(b.tytulStrony), 'pl'));
 }
 
+/**
+ * Porządek LIFO interpretacji: od najnowszych kart — najpierw data ostatniej zmiany
+ * pliku w Gicie, przy remisie późniejsza scena w fabule. Sortowanie stabilne zostawia
+ * resztę według pewności (malejąco), więc „dawno rozstrzygnięte” nie siedzą na górze.
+ * Współdzielony przez stronę główną i podstronę „Interpretacje”, żeby obie mówiły tym samym porządkiem.
+ */
+export function sortujHipotezyLifo(lista) {
+  const dane = dajDane();
+  const kolejnoscSceny = (h) => (h.typ === 'scena' ? dane.strony[h.slug]?.kolejnosc ?? 0 : 0);
+  return [...lista].sort(
+    (a, b) => String(b.czas ?? '').localeCompare(String(a.czas ?? '')) || kolejnoscSceny(b) - kolejnoscSceny(a),
+  );
+}
+
 export function progiHipotez() {
   const progi = { wysoka: 0, srednia: 0, niska: 0 };
   for (const s of Object.values(dajDane().strony)) {
