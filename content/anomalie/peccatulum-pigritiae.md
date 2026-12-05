@@ -2,10 +2,10 @@
 typ: anomalia
 slug: peccatulum-pigritiae
 tytul: Peccatulum Pigritiae
-streszczenie: Peccatulum lenistwa z Bloku Anomalii krytycznych na drugim piętrze Filii D-02. Toczy się po podłodze i obejmuje ofiarę gnuśnym uściskiem. Druga z trzech anomalii grzechu.
+streszczenie: Peccatulum lenistwa z Filii D-02 i kopalni pod kasynem J Corp. Toczy się po podłodze i obejmuje ofiarę gnuśnym uściskiem. Druga z trzech istot grzechu, za bramą podziemnej fabryki u boku Peccatulum Irae.
 postacie: [dante, yuri]
-miejsca: [filie-l-corp]
-frakcje: [lobotomy-corporation]
+miejsca: [filie-l-corp, kopalnia-pod-kasynem-poziom-1]
+frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp, peccatulum]
 utworzono: 2026-12-01
@@ -14,9 +14,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Pigritiae to druga z trójcy anomalii grzechu w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 1, w Korytarzu izolatek 2 — tam, gdzie obok niej stoją Grzesznicy, a nie odwrotnie. Znów wraca na piętrze 3, na Linii obrony 23-7, razem z Peccatulum Gulae i Peccatulum Irae.
+Peccatulum Pigritiae to druga z trójcy istot grzechu w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 1, w Korytarzu izolatek 2, w parze z [[peccatulum-gulae|Peccatulum Gulae]], a następnie wraca dwukrotnie na piętrze 3, na Linii obrony 23-7 — raz z oboma pozostałymi Peccatulami, a raz u boku [[peccatulum-irae|Peccatulum Irae]].
 
-Opowieść stawia ją pod znakiem lenistwa: Peccatulum Pigritiae to peccadillo lenistwa, drobny grzeszek gnuśności. To wróg, który nie goni — czeka, aż ofiara sama do niego dojdzie, i wtedy obejmuje.
+Jej ciosy oddają bezwład i ociężałość: zamiast ścigać ofiarę, toczy się ku niej i zamyka ją w gnuśnym uścisku.
 }}
 
 ## Ciosy
@@ -33,9 +33,15 @@ Peccatulum Pigritiae to lenistwo, więc i uścisk ma być gnuśny — bez pośpi
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, dwukrotnie: najpierw z jednym ciosem, potem z dwoma; i na piętrze 3, na Linii obrony 23-7, z Peccatulum Gulae i Peccatulum Irae.
+- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, w parze z Peccatulum Gulae; oraz na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach (raz z Peccatulum Gulae i Peccatulum Irae, raz z samym Peccatulum Irae).
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+}}
+
+### Canto II
+
+{{opracowanie
+- [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 7 „Brama podziemnej fabryki”, dwie w pierwszej fali u boku [[peccatulum-irae|Peccatulum Irae]].
 }}
 
 ## Nazwa
@@ -44,6 +50,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
 }}
 
+{{kwerenda
+*Pigritia* to po łacinie lenistwo, gnuśność — od przymiotnika *piger*, powolny, gnuśny. W teologii chrześcijańskiej lenistwo duchowe nazywa się *acedia* (gr. ἀκηδία — brak troski). *Pigritia* jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="pigritia — Wiktionary" adres="https://en.wiktionary.org/wiki/pigritia" data="2026-12-03"}} {{zrodlo tytul="Sloth (deadly sin) — Wikipedia" adres="https://en.wikipedia.org/wiki/Sloth_(deadly_sin)" data="2026-12-03"}}
+}}
+
 {{model
-`Pigritiae` to dopełniacz łacińskiego `pigritia` — lenistwo, gnuśność. Peccatulum Pigritiae to więc „grzeszek lenistwa”, czyli po polsku grzech lenistwa — jednego z siedmiu grzechów głównych, tego, co każe usiąść i nie wstać. W kronice imię zapisujemy zawsze w mianowniku: Peccatulum Pigritiae.
+*Pigritiae* to dopełniacz łacińskiego *pigritia* — lenistwo, gnuśność. Peccatulum Pigritiae znaczy więc „grzeszek lenistwa” — jeden z siedmiu grzechów głównych.
 }}

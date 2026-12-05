@@ -23,7 +23,7 @@ tagi: [czas, pamiec, gwiazda, las]
 interpretacje:
   - data: "2026-11-28 20:00"
     fragment: Analiza
-    zmiana: W Etapie 1-1 Vergilius prosi „Dante, proszę cofnąć zegar”, wskrzeszanie to więc cofanie zegara, a Dante robi to świadomie, płacąc bólem — hipoteza potwierdzona.
+    zmiana: W Etapie 1-1 Vergilius prosi „Dante, proszę cofnąć zegar”, wskrzeszanie to więc cofanie zegara, a Dante robi to świadomie, płacąc bólem — pytanie rozstrzygnięte.
     pewnosc_poprzedniego: 75
     pewnosc: 95
     poprzednio: |

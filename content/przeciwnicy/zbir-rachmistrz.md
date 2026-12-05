@@ -52,11 +52,11 @@ W etapach [[etap-trojka|Trójka]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fik
 ### Canto II
 
 {{opracowanie
-- [[punkt-zbiorki|Punkt zbiórki]] — trzej w jednej walce na Ulicy Lombardów, wszyscy na pozycji 6, z Bystrym i Hersztem zbirem jako wsparciem.
+- [[lombard|Lombard]] — trzej w jednej walce na Ulicy Lombardów ([[punkt-zbiorki|Punkt zbiórki]]), z Bystrym zbirem i Hersztem zbirów jako wsparciem.
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Rachmistrz” to ten, kto liczy — i rzeczywiście liczy: sekundy, pozycje, porażki. Zestawienie Prologu nazywa go tak samo: Zbir-rachmistrz — nazwa nie zmienia się przez całą podróż.
+„Rachmistrz” to ten, kto liczy — i rzeczywiście liczy sekundy do odwrotu, choć gubi po drodze dziesiątki. Już od Prologu nosi to samo miano: Zbir-rachmistrz.
 }}

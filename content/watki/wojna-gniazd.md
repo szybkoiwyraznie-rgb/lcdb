@@ -31,7 +31,7 @@ W autobusie [[gregor|Gregor]] zdradza, że [[gniazda|Gniazda]] „toczyły kiedy
 }}
 
 {{model pewnosc=60 pytanie="Czy Wojna Dymna to ta sama wojna, którą Gniazda toczyły ze sobą?"
-W Głębi Jaźni Gregora stoi napis: W samym środku Wojny Dymnej, a Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”. Dawny dyrektor z G Corp. mówi Gregorowi, że „wojna skończyła się dziesięć lat temu”, a weterani — że porzucono ich „ledwie przegraliśmy wojnę”. Wszystkie te wzmianki pasują do jednego konfliktu: Gregor walczył w nim, G Corp. go przegrał, a Gniazdo z sąsiedniego frontu miało w nim swoje miejsce. Opowieść nie łączy jednak wprost nazwy Wojny Dymnej z wojnami, które „Gniazda toczyły kiedyś ze sobą”. Nie wiadomo też, ile takich wojen było i kto z kim walczył.
+W Głębi Jaźni Gregora stoi napis: W samym środku Wojny Dymnej, a Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”. Dawny dyrektor z G Corp. mówi Gregorowi, że „wojna skończyła się dziesięć lat temu”, a weterani — że porzucono ich „ledwie przegraliśmy wojnę”. Wszystkie te wzmianki pasują do jednego konfliktu: Gregor w nim walczył, G Corp. przegrało tę wojnę, a Gniazdo z sąsiedniego frontu miało w niej swoje miejsce. Opowieść nie łączy jednak wprost nazwy Wojny Dymnej z wojnami, które „Gniazda toczyły kiedyś ze sobą”. Nie wiadomo też, ile takich wojen było i kto z kim walczył.
 }}
 
 ## Twarz z plakatów

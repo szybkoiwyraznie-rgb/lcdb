@@ -3,9 +3,9 @@ typ: frakcja
 slug: szczury
 tytul: Szczury
 rodzaj: ugrupowanie
-dzielnice: [zaulki, dystrykt-4]
+dzielnice: [zaulki, dystrykt-4, dystrykt-10]
 postacie: [vergilius, ishmael, dante]
-epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, etap-szkodniki]
+epizody: [prezentacja, w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, etap-szkodniki, lombard]
 tagi: [zaulki]
 interpretacje:
   - data: "2026-12-01 13:00"
@@ -57,15 +57,15 @@ Nazwy ciosów mówią to samo, co nazwy przeciwników: cięcie jest „nieporadn
 }}
 
 {{model pewnosc=80 pytanie="Czy zbiry z trzech starć Prologu to Szczury?"
-Zestawienia nie mówią, do kogo należą zbiry. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Napastnicy tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach zestawienia wymieniają tych samych zbirów. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów bezsensowną przemoc, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
+W samych potyczkach nikt nie przypisuje zbirów do organizacji. Przed pierwszym z tych starć Vergilius widzi jednak za oknem „stare znajome Szczury, co się gnieżdżą w Zaułkach” i każe wszystkim wysiadać ([[zakres-obowiazkow|Zakres obowiązków]]). Napastnicy tego starcia to więc najpewniej właśnie oni. Po walce [[dante|Dante]] martwi się, że „wszyscy poza jednym uciekli”, a Vergilius uspokaja go: „I tak tamtędy jedziemy” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). W dwóch kolejnych starciach wracają dokładnie ci sami zbiry. Nikt ich wtedy nie nazywa, ale [[ishmael|Ishmael]] porównuje do Szczurów bezsensowną przemoc, którą się zajmują. Wszystko wskazuje więc na to, że wciąż chodzi o tę samą bandę z Zaułków.
 }}
 
 ## Zbiry
 
 {{opracowanie
-W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] banda walczy jako Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów; Herszt dopiero w Canto I dochodzi. W etapie [[pora-tanca|Pora tańca]] w autobus wali Zbir-rachmistrz z Bystrym zbirem ([[zasada-druga|Zasada druga]]), a w etapie [[etap-mapa|Mapa]] Wygłodniały zbir chce się „przejechać” autobusem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Pokonanych zbirów autobus przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. Herszt zbirów wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Od etapu [[etap-mapa|Mapa]] walczą przy nich [[rozbici-zolnierze|Rozbici Żołnierze]]. Ostatni raz zbiry walczą w etapie [[etap-szkodniki|Szkodniki]]. Przed filią L Corp. już ich nie ma ([[etap-przewodnicy|Przewodnicy]]).
+W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] banda walczy jako Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir i Herszt zbirów; Herszt dopiero w Canto I dochodzi. W etapie [[pora-tanca|Pora tańca]] w autobus wali Zbir-rachmistrz z Bystrym zbirem ([[zasada-druga|Zasada druga]]), a w etapie [[etap-mapa|Mapa]] Wygłodniały zbir chce się „przejechać” autobusem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Pokonanych zbirów autobus przeżuwa ([[to-byl-moj-wybor|To był mój wybór]]). W etapie [[etap-trojka|Trójka]] banda przychodzi się mścić. Herszt zbirów wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Od etapu [[etap-mapa|Mapa]] walczą przy nich [[rozbici-zolnierze|Rozbici Żołnierze]]. Ostatni raz w Dystrykcie 4 zbiry walczą w etapie [[etap-szkodniki|Szkodniki]] — przed filią L Corp. już ich nie ma ([[etap-przewodnicy|Przewodnicy]]). Trzej z tych samych rodzajów napastników (Zbir-rachmistrz, Bystry zbir i Herszt zbirów) pojawiają się jeszcze w [[dystrykt-10|Dystrykcie 10]] w drodze na [[ulica-lombardow|Ulicę Lombardów]] ([[lombard|Lombard]]).
 }}
 
 {{model pewnosc=65 pytanie="Czy zbiry z Zaułków Dystryktu 4 to również Szczury?"
-W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z Zaułków, z podpisem „Zaułki Dystryktu 4”. Zestawienie etapu 1-2 wymienia trzech zbirów: Zbira-rachmistrza, Bystrym i Wygłodniałego, a zestawienie Prologu używa tych samych nazw — nazwy wracają bez zmian. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina. Mogą to też być jednak po prostu zwykli opryszkowie z Zaułków, tego samego pokroju co Szczury.
+W Etapie 1-2 nikt nie nazywa napastników Szczurami. Narracja przedstawia ich tylko jako zbirów z Zaułków, z podpisem „Zaułki Dystryktu 4”. Do walki stają wtedy Zbir-rachmistrz, Bystry zbir i Wygłodniały zbir — dokładnie te same miana, które nosili napastnicy w Prologu. Dzieje się to w tym samym Dystrykcie i w tych samych Zaułkach, więc najprościej przyjąć, że to ta sama zbieranina albo pospolite określenie drobnych opryszków z Zaułków, bo identycznie nazwani zbiry zastępują później drogę także w Dystrykcie 10 ([[lombard|Lombard]]).
 }}

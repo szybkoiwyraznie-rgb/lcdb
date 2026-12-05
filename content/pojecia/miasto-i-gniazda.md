@@ -18,5 +18,5 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Encyklopedia gry spisuje Kierownikowi podstawy: Miasto liczy 26 Dystryktów, a w każdym z nich Gniazdo — kluczowy obszar — chroni jego mieszkańców wielka korporacja zarządzająca Gniazdem. Granica ochrony jest jednak twarda: nie sięga poza Gniazdo, czyli nie sięga do Zaułków — tam, gdzie Grzesznicy właśnie stoją. Stąd ich sytuacja w Canto II: nikt ich tu nie osłania, ale i nikt ich nie pilnuje ([[dystrykt-10|Dystrykt 10]]; [[skarb-u-kresu-piekla|Skarb u kresu piekła]]).
+Objaśnienia spisane dla [[dante|Kierownika]] porządkują podstawy geografii świata: Miasto dzieli się na 26 Dystryktów, a sercem każdego z nich jest [[gniazda|Gniazdo]], którego mieszkańców chroni zarządzająca nim wielka korporacja ([[skrzydla|Skrzydło]]). Granica tej opieki jest jednak bezwzględna i nie sięga poza obręb Gniazda — do mieszkańców [[zaulki|Zaułków]], gdzie Grzesznicy operują na początku wyprawy w [[dystrykt-10|Dystrykcie 10]] ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
 }}

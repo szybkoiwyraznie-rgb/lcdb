@@ -5,13 +5,13 @@ tytul: Plan na łyżeczce
 epizod: doskonal-plan
 numer_sceny: "2-3a"
 kolejnosc: 41
-streszczenie: "Saude i Effie podają Grzesznikom doskonały plan: turniej na najwyższym piętrze kasyna, podszywanie się pod szefa gangu Tingtang, przebrania z lombardu i Black Card zamiast budżetu. Ishmael chwala dokumenty, Don Quixote protestuje przeciw kopercie sprzątaczki, a w gablotach wybierają kostiumy — gdy z zewnątrz dobiegł donośny głos."
+streszczenie: "Saude i Effie podają Grzesznikom doskonały plan: turniej na najwyższym piętrze kasyna, podszycie się pod szefa gangu Tingtang po podaniu mu środka nasennego, przebrania z lombardu i Black Card zamiast budżetu. Ishmael chwali dokumenty, Don Quixote protestuje przeciw roli sprzątaczki, a gdy wybierają kostiumy z gablot, z zewnątrz dobiega donośny głos."
 zapis: rozgrywka/zapisy/2026-12-02-060-canto-ii-niekochajaca-etap-2-3.md
 postacie: [dante, saude, effie, gregor, ishmael, outis, faust, yi-sang, hong-lu, rodion, don-quixote, wlasciciel-lombardu]
 dzielnice: [dystrykt-10]
 miejsca: [ulica-lombardow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [zlote-galezie, black-card]
 sekcje_analizy:
   - "Na łyżeczce → Na łyżeczce"
@@ -107,13 +107,13 @@ z zewnątrz dobiegł donośny głos.
 }}
 
 {{opracowanie
-Plan w skrócie: wygrać turniej hazardowy na najwyższym piętrze kasyna — „drogę do Złotej Gałęzi otworzy tylko zwycięstwo” — podszywając się pod szefa „gangu Tingtang”, jednego z czterech Syndykatów, które wylicytowały kasyno. Potem zejście do podziemi po [[zlote-galezie|Złotą Gałąź]], a do tego czasu Grzesznicy „przebrani w rzeczy z lombardu” udają gości VIP albo krupierów ([[gang-tingtang|Gang Tingtang]]; [[j-corp|J Corp.]]). Saude ma też plan B: fałszywe dokumenty na ewentualną kontrolę gości, a Effie i Saude przez „miesiące ćwiczyły”, żeby nie odróżnić ich od prawdziwych krupierów — same podsuną dobre karty.
+Plan w skrócie: wygrać turniej hazardowy na najwyższym piętrze kasyna — „drogę do Złotej Gałęzi otworzy tylko zwycięstwo w turnieju na najwyższym piętrze kasyna” — podszywając się pod szefa gangu Tingtang, jednego z czterech Syndykatów, które wspólnie wylicytowały kasyno, po dosypaniu mu środka nasennego do posiłku. Potem zejście do podziemi po [[zlote-galezie|Złotą Gałąź]], a do tego czasu Grzesznicy „przebrani w rzeczy z lombardu” udają gości VIP albo krupierów ([[gang-tingtang|Gang Tingtang]]; [[j-corp|J Corp.]]). Saude przygotowała też fałszywe dokumenty na wypadek kontroli gości, a [[effie|Effie]] i Saude jako podstawieni krupierzy mają sami podsunąć im dobre karty („Miesiącami ćwiczyliśmy, żeby nikt nas nie odróżnił od prawdziwych krupierów.”).
 }}
 
 {{opracowanie
-Zakupy w gablotach idą według kopert: [[hong-lu|Hong Lu]] rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”), wspominając psa z ozdobą przy obroży, [[rodion|Rodion]] — rękawiczki z bydlęcej skóry, a [[don-quixote|Don Quixote]] trafia na kopertę z napisem „sprzątaczka” i protestuje („zaszła tu chyba jakowaś pomyłka!”). Za wszystko płaci Effie kartą bez limitu — Black Card — co wścieka Rodion („Na wołowinę najwyższej klasy nie starczy w budżecie!”), a [[faust|Faust]] kwituje: „A więc plotki, że działy z ponadprzeciętnymi wynikami dostają od firmy karty bez limitu, były prawdziwe” ([[black-card|Black Card]]).
+Zakupy w gablotach idą według kopert: [[hong-lu|Hong Lu]] rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”), wspominając rodzinnego pieska z taką ozdóbką przy obroży, [[rodion|Rodion]] — rękawiczki z bydlęcej skóry, a [[don-quixote|Don Quixote]] trafia na kopertę z napisem ‘sprzątaczka’ i protestuje („zaszła tu chyba jakowaś pomyłka!”). Za wszystko płaci Effie kartą bez limitu — Black Card — co oburza Rodion („Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!”), a [[faust|Faust]] kwituje: „A więc plotki, że działy z ponadprzeciętnymi wynikami dostają od firmy karty bez limitu, były prawdziwe.” ([[black-card|Black Card]]).
 }}
 
 {{model pewnosc=40 pytanie="Czy turniej na najwyższym piętrze jest jedyną drogą do Złotej Gałęzi?"
-Dokumenty LCC mówią wprost: „wygląda na to, że drogę do Złotej Gałęzi otworzy tylko zwycięstwo w turnieju na najwyższym piętrze kasyna” — a Faust nie znalazła w planie alternatywy. Przeciw: to plan jednego działu, nie wyrok świata; kasyno ma trzy wejścia i podziemia, więc „jedyna droga” może być tylko oszczędnością rozpisującą się na warianty, których LCC nie ujawnia Grzesznikom.
+W opisie operacji Dante wyczytuje wprost: „Wygląda na to, że drogę do Złotej Gałęzi otworzy tylko zwycięstwo w turnieju na najwyższym piętrze kasyna.” — a Faust nie zgłasza do planu zastrzeżeń. Przeciw: to założenie planu infiltracyjnego LCCB, nie niepodważalny wyrok; kasyno ma trzy wejścia i podziemia, więc „tylko zwycięstwo” dotyczy ścieżki bez otwartej walki z całym obiektem.
 }}

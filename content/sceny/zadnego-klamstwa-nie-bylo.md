@@ -21,7 +21,7 @@ tagi: [autobus, kontrakt, lustro]
 interpretacje:
   - data: "2026-11-28 17:00"
     fragment: Analiza
-    zmiana: W scenie „Nie są państwo statkiem Tezeusza” Ishmael przyjmuje wyjaśnienia Faust („Więc o to chodziło”), a Vergilius dodaje obietnicę ważniejszych zadań w drodze — hipoteza wzmocniona i poszerzona.
+    zmiana: W scenie „Nie są państwo statkiem Tezeusza” Ishmael przyjmuje wyjaśnienia Faust („Więc o to chodziło”), a Vergilius dodaje obietnicę ważniejszych zadań w drodze — obraz poszerzony.
     pewnosc_poprzedniego: 55
     pewnosc: 70
     poprzednio: |

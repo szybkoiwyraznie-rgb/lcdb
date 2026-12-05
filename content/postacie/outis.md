@@ -87,7 +87,7 @@ Na końcu korytarza pierwsza dostrzega postać z głową posągu: „Proszę pat
 
 
 {{opracowanie
-W finale Canto I Outis komentuje grupę Hermann: „Istny zjazd po latach.”. Na Mefistofelesem broni Dantego przed Vergiliusem: „Na polu bitwy porażki to rzecz normalna. Jeśli celu nie osiągnięto, opracowuje się nowy plan i rusza ponownie.” i „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”. Vergilius przyznaje: „W końcu nie tak całkiem się mylisz.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+W finale Canto I Outis komentuje spotkanie z grupą Hermann słowami: „Istny zjazd po latach.”. W Mephistophelesie broni Dantego przed Vergiliusem: „Na polu bitwy porażki to rzecz normalna. Jeśli celu nie osiągnięto, opracowuje się nowy plan i rusza ponownie.” oraz „Jak na pierwsze dowodzenie Kierownik osiągnął wyniki, w które trudno uwierzyć.”, na co Vergilius ustępuje: „W końcu nie tak całkiem się mylisz.” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
@@ -97,24 +97,37 @@ Rozpoznaje cel z okna: „Chyba nie chodzi o te błyszczące budynki w samym śr
 }}
 
 {{opracowanie
-Przytakuje rozdzieleniu Grzeszników na trzy grupy: „Im większa grupa, tym bardziej rzuca się w oczy”, a operacji, której celem od początku była porażka, odmawia samej nazwy: „Trudno to w ogóle nazwać operacją” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
+Przytakuje rozdzieleniu Grzeszników na trzy grupy („Im większa grupa, tym bardziej rzuca się w oczy.”), a zadaniu, które od początku zakładało porażkę, odmawia samego miana operacji: „Trudno to w ogóle nazwać operacją.” ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie
-W lombardzie przyjmuje plan LCC za dobry („Widać, że ktoś tu już pisał porządne plany operacyjne”), a przy awanturze pyta Kierownika o zgodę na interwencję: „Jeśli ten widok razi pana, Kierowniku, czy mam interweniować?”. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-outis|Grzesznik LCB]] ([[plan-na-lyzeczce|Plan na łyżeczce]]).
+W lombardzie docenia plan LCCB („Widać, że ktoś tu już pisał porządne plany operacyjne.”), dokładając pochlebstwo dla przezorności Dantego, a podczas najścia tingtangowca pyta Kierownika o rozkaz: „Jeśli ten widok razi pana, Kierowniku, czy mam interweniować?”. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-outis|Grzesznik LCB]] ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 {{opracowanie
-Na Ulicy Lombardów prowadzi monolog, który daje etapowi tytuł: „traktowaliście nas jak bezużyteczne wszy”, „choć zgadzam się, że cała reszta to odpady zamarynowane w ściekach”, „wystarczylibyśmy we dwoje”, a na koniec: „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady”. Pyta Kierownika o gotowość: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[zlote-galezie|Złote Gałęzie]]).
+Na Ulicy Lombardów zwraca się do dwójki z LCCB monologiem, który nadaje etapowi tytuł: „Ej, wy dwoje, do tej pory traktowaliście nas jak bezużyteczne wszy, co?”. Choć sama nazywa resztę oddziału „odpadami zamarynowanymi w ściekach” i twierdzi, że z mocą wskrzeszania Kierownika „wystarczylibyśmy we dwoje”, zapowiada nieustępliwość LCB („odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady.”) i melduje gotowość bojową: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
 {{opracowanie
-W Zaułkach Dystryktu 10 podsumowuje tingtangowca „Odpadkiem, któremu daleko do podstępów… blisko do niedorzeczności”, kończąc wymianę „głowę o ścianę”, a Saude ustawia ją w grupie do przebrania za tingtangowca ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+W Zaułkach Dystryktu 10 kwituje porywczość [[heathcliff|Heathcliffa]] zdaniem: „Odpadek, któremu daleko do podstępów i kalkulacji. Za to blisko do niedorzeczności.” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
 Nie zabiera głosu poza jedną kropką — w rozmowie o ostatnim przystanku hazardzistów milczy ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
+
+{{opracowanie
+Pyta o źródło Mocy Życzeń i deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika po „niedorzecznym błędzie” winą „odpadów, które zmąciły pański trzeźwy osąd” („Przeprowadziłam niezliczone operacje na znacznie większą skalę.”) ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
+{{opracowanie
+Dysponuje jednym rytmem: „poranną gimnastyką na apelu, ale jeśli Kierownik sobie życzy, to od zaraz…” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Poucza Gregora o podburzaniu: „…Następnym razem, zanim zaplanujesz akcję podburzania, naucz się najpierw przekonująco grać.” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
 
 ## Relacje
 

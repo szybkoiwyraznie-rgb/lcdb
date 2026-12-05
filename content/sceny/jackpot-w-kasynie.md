@@ -5,7 +5,7 @@ tytul: Jackpot w kasynie
 epizod: automaty-do-gry
 numer_sceny: "2-8"
 kolejnosc: 47
-streszczenie: "Na pierwszym poziomie kasyna Grzesznicy w przebraniach tingtangowców trzymają się planu — do momentu, gdy Dante przypadkowo naciska guzik na automacie i wygrywa jackpot. Ochroniarze J Corp. ruszają na Grzeszników, Ryōshū okazuje się jedyną bez przebrania, a Faust uznaje, że brak planu stał się planem: „Idziemy zabijać i ginąć.”"
+streszczenie: "Na pierwszym poziomie kasyna Grzesznicy w przebraniach tingtangowców nie wzbudzają podejrzeń — do chwili, gdy Dante, chcąc powstrzymać Don Quixote, przypadkiem naciska guzik na automacie i wygrywa jackpot dzięki naklejkom życzeń. Ochrona kasyna żąda dokumentów, Ryōshū stoi w swoich zwykłych ubraniach, a Faust uznaje, że brak planu stał się planem, po czym Dante rzuca: „Idziemy zabijać i ginąć.”."
 zapis: rozgrywka/zapisy/2026-12-03-074-canto-ii-niekochajaca-etap-2-8.md
 postacie: [don-quixote, gregor, ishmael, dante, saude, effie, rodion, heathcliff, faust, ryoshu]
 dzielnice: [dystrykt-10]
@@ -17,6 +17,15 @@ sekcje_analizy:
   - "Kasyno - poziom 1 → Kasyno - poziom 1"
 tagi: [kasyno, j-corp, canto-ii]
 utworzono: 2026-12-03
+interpretacje:
+  - data: "2026-12-05 22:10"
+    fragment: Analiza
+    zmiana: Rodion wyjawia, że wygrała bez żadnej naklejki życzeń, bo „to zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie — jackpot przestał wyglądać na stratę naklejek „potrzebnych” na najwyższym piętrze.
+    pewnosc_poprzedniego: 75
+    pewnosc: 30
+    poprzednio: |
+      Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Wyznanie [[rodion|Rodion]] w windzie podważa jednak samą konieczność naklejek na najwyższym piętrze: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i wygrała, nie mając żadnej ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni oficjalnej technologii, więc pytanie nie znika całkiem — ale „potrzebne na najwyższe piętro” brzmi dziś słabo: turniej mogła rozstrzygnąć wiara i tupet, nie zapas naklejek.
+
 ---
 
 ## Treść sceny
@@ -110,5 +119,13 @@ Dzięki temu chyba wreszcie stało się dla mnie jasne, co mam robić.
 {{opracowanie
 ### Kasyno - poziom 1
 
-Plan działa co do joty: ochroniarze skłaniają głowy na widok strojów, Saude i Effie znikają przy wymianie żetonów jak krupierzy z wieloletnim stażem. Potem Dante przypadkowo naciska guzik na automacie z cudzą monetą — i wygrywa jackpot, którego „zaraz po wejściu” wygrać nie można (Faust). Ishmael nie szczędzi Kierownikowi szeptanego ostrzału, a Greger odkrywa, że Ryōshū w ogóle nie wzięła przebrania („Nie noszę cudzych łachów”). Plan leży: Effie traci wiarę, Faust uznaje, że „brak planu staje się planem”, i w tym świetle Dante wydaje wyrok: „Idziemy zabijać i ginąć” — na ochroniarzy J Corp., którzy ruszają na Grzeszników ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[faust|Faust]]; [[ryoshu|Ryōshū]]).
+Z początku kamuflaż działa bez zarzutu: ochroniarze kasyna z przyzwyczajenia skłaniają głowy na widok strojów tingtangowców, a [[saude|Saude]] i [[effie|Effie]] wtapiają się w tłum przy wymianie żetonów jak krupierzy z wieloletnim stażem. Chwilę później [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przed zabawą przy maszynie, ześlizguje dłoń na guzik automatu z pozostawioną grą — i przez oklejenie naklejkami życzeń natychmiast rozbija bank, choć według [[faust|Faust]] „trafić jackpot zaraz po wejściu - to tutaj rzecz niemożliwa”. [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] podchodzi z żądaniem dokumentów, [[ishmael|Ishmael]] smaga Kierownika szeptanym wyrzutem, a [[gregor|Gregor]] z przerażeniem odkrywa, że [[ryoshu|Ryōshū]] weszła do środka we własnym stroju („Nie noszę cudzych łachów.”). Gdy załamany Effie wzywa Faust na ratunek, ta oświadcza spokojnie, że „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” — a Dante kwituje klęskę infiltracji rozkazem: „Idziemy zabijać i ginąć.” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
+{{model pewnosc=30 pytanie="Czy przypadkowy jackpot na pierwszym poziomie zużył naklejki życzeń potrzebne na najwyższym piętrze?"
+Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Wyznanie [[rodion|Rodion]] w windzie podważa jednak samą konieczność naklejek na najwyższym piętrze: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i wygrała, nie mając żadnej ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni oficjalnej technologii, więc pytanie nie znika całkiem — ale „potrzebne na najwyższe piętro” brzmi dziś słabo: turniej mogła rozstrzygnąć wiara i tupet, nie zapas naklejek.
+}}
+
+{{model pewnosc=80 pytanie="Jak drużyna dotrze teraz do Złotej Gałęzi, skoro plan infiltracji upadł na pierwszym poziomie?"
+Oba plany LCCB — zarówno pierwotny z Ulicy Lombardów, jak i plan B w koszulach [[gang-tingtang|gangu Tingtang]] — miały doprowadzić drużynę bez walki na najwyższe piętro kasyna, skąd zwycięzca gry otrzymuje dostęp do [[podziemia-kasyna|podziemi ze Złotą Gałęzią]] ([[plan-na-lyzeczce|Plan na łyżeczce]]). Deklaracja [[faust|Faust]] („z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną”) oraz rozkaz [[dante|Dantego]] („Idziemy zabijać i ginąć.”) oznaczają porzucenie kamuflażu: oddział będzie musiał przebić się siłą przez kolejne piętra kasyna albo znaleźć bezpośrednie zejście pod ziemię.
 }}

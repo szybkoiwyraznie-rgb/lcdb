@@ -120,34 +120,55 @@ W trującym gazie stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposa
 
 
 {{opracowanie
-W finale Canto I Faust mówi Vergiliusowi: „Jak się okazuje, nieśmiertelność nie jest odpowiedzią na wszystko”. Potem przekazuje Dantego o drugiej grupie polującej na Złotą Gałąź i odczytuje wiadomość o wejściu Sekcji Operacji Specjalnych 4 pod ziemię. „Między Vergiliusem a Faust jakby przebiegało dziwne napięcie…” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Gdy olbrzymia dłoń z nieba ściga Grzeszników w Głębi Jaźni, Faust oświadcza, że „W przestrzeni umysłu Faust krąży w tej chwili zbyt wiele zmiennych.”, by decydować pochopnie, i przyznaje brak natychmiastowego rozwiązania: „Pewne jest tylko to, że w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej.” ([[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
 {{opracowanie
-Gdy dłoń z nieba ściga Grzeszników, Faust słyszy „w przestrzeni umysłu… zbyt wiele zmiennych”, żeby decydować pochopnie, i przyznaje, że natychmiastowego rozwiązania nie ma: „Pewne jest tylko to, że w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej.” ([[ratujcie-mnie|Ratujcie mnie]]).
+Po powrocie do autobusu mówi Vergiliusowi: „Jak się okazuje, nieśmiertelność nie jest odpowiedzią na wszystko.”. Potem przekazuje słowa Dantego o drugiej grupie polującej na Złotą Gałąź i odczytuje wiadomość o wejściu Sekcji Operacji Specjalnych 4 pod ziemię, a „Między Vergiliusem a Faust jakby przebiegało dziwne napięcie…” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy”, i zapowiada, że „prócz kasyna przyjdzie nam odwiedzić najrozmaitsze inne miejsca” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy.”, i zapowiada, że „prócz kasyna przyjdzie nam odwiedzić najrozmaitsze inne miejsca” ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
 }}
 
 {{opracowanie
-Na Ulicy Lombardów objaśnia plan przedostania się do kasyna trzema wejściami i trzema czwórkami, przyznaje, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna”, i przedstawia partnerki z [[lcc|LCC]] — Saude i Effie, z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
+Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, ujawnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
-Wykłada Moc Życzeń: „kupowanie i sprzedawanie ‘szczęścia’. Jak waluty”, technologię chronioną kulturą Zaułków, z której wyrosła Osobliwość J Corp. Rozpoznaje Black Card („plotki… były prawdziwe”) i broni planu LCC przed uprzedzeniem: „Nazwa nie musi świadczyć o charakterze organizacji.” ([[moc-zyczen|Moc Życzeń]]; [[black-card|Black Card]]; [[gang-tingtang|Gang Tingtang]]).
+Broni planu przed uprzedzeniem wobec nazwy gangu („Nazwa nie musi świadczyć o charakterze organizacji.”), potwierdza prawdziwość plotek o [[black-card|Black Card]], a podczas najścia poborcy wykłada [[moc-zyczen|Moc Życzeń]]: „To w pewnym sensie kupowanie i sprzedawanie ‘szczęścia’. Jak waluty.”, z której ochrony wyrosła dzisiejsza [[osobliwosc|Osobliwość]] [[j-corp|J Corp.]]. Po wyskoku Don Quixote zrzeka się odpowiedzialności za dyscyplinę Grzeszników na rzecz Kierownika ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 {{opracowanie
-W Zaułkach pyta, czy w walce da się wygrać, gdy przeciwnik jest „jak wodospad”, i rozumie, że wystarczy ustąpić z drogi. Przy planie Saude od razu widzi logistykę przebrań ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+W Zaułkach na pełne niedowierzania pytanie Effiego, jak wytrzymuje w takim towarzystwie, odpowiada krótko: „Życie pełne jest zagadek.” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[effie|Effie]]).
 }}
 
 {{opracowanie
-Tłumaczy, że „szczęście działa tu inaczej” — jackpot zaraz po wejściu jest tu rzeczą niemożliwą; gdy plan pada, uznaje, że „brak planu staje się planem”, i przedstawia swój plan: „Trzeba stać się Faust, która wierzy w niepewność” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[osobliwosc|Osobliwość]]).
+W kasynie tłumaczy, że „Szczęście działa tu inaczej niż szczęście, jakie zwykle znamy.”, więc trafienie jackpota zaraz po wejściu jest niemożliwe; gdy plan infiltracji upada, oświadcza ze spokojem: „Trzeba stać się Faust, która wierzy w niepewność.”, bo „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
+
+{{opracowanie
+Kwituje wyrzeczenie się planów przez Saude jednym zdaniem: „Późno to pani zrozumiała.” — na co Effie prosi, żeby „w takich chwilach” nic nie mówiła ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}
+
+{{opracowanie
+Wchodząc na [[kasyno-poziom-2|drugi poziom kasyna]], od razu koryguje mapę sali: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.” — organizacją tą okazują się [[los-mariachis|Los Mariachis]], których [[wesoly-mariachi|mariachi]] dopominają się o uśmiech, a od zegarowego Kierownika zaczynają głośniej ([[ukrece-kark|U.K. — Ukręcę kark]]).
+}}
+
+{{opracowanie
+„Faust zasadniczo nie przepada za tańcem, ale dla dobra operacji chętnie zatańczy.” — i od razu czyta wymagania sali: „Tyle że im nie chodzi o perfekcję. Raczej o coś chwiejnego, nieoszlifowanego, jak surowy kamień…” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Zespół, którego nikt nie rozumiał, zdobywa jej komentarz: „Zapewne nie planowano tego z myślą o tym, żeby ktoś to rozumiał.” — a [[saude|Saude]] słyszy „Gratuluję.” za wreszcie przyjętą akceptację ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
+{{opracowanie
+Kwituje przepis [[rodion|Rodion]]: „W istocie, to słuszne. Faust też tak uważa.”, w kopalni rozpoznaje „To Peccatula.” i wymienia warunki oswajania Anomalii ([[peccatulum-irae|Peccatulum Irae]]; [[anomalie|Anomalie]]).
+}}
+
 
 ## Relacje
 

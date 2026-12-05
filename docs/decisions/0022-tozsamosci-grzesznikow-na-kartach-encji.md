@@ -44,3 +44,7 @@ Część materiału to świat i postać: imię Tożsamości, opis, nazwy ciosów
 Od LC_1_6 zbieracz poprzedza katalog tytułem pierwszego stopnia, np. `# Limbus Company — Faust: Identity` nad `## Katalog Identity`. Taki samotny tytuł nie jest osobną sekcją `nieznany`. Należy do bloku, który zapowiada, i trafia do jego archiwum (`rozdzielDostawe`). O rodzaju sekcji rozstrzyga wtedy nagłówek bloku (`rozpoznajRodzajSekcji`). To ten sam rodzaj materiału, więc nie ma nowego ADR. Test: `Katalog Tożsamości (ADR 0022)` w `test/silnik.test.js`.
 
 W LC_1_7 tytuł `# Limbus Company — Don Quixote: Identity` stoi bez `## Katalog Identity` pod spodem. Tytuł pierwszego stopnia kończący się na „: Identity” (albo „: Tożsamości”, „: Tożsamość”) sam rozpoznaje katalog Tożsamości (`TYTUL_TOZSAMOSCI_RE`). Inne tytuły `# …` dalej przechodzą przez zwykłe reguły, a nierozpoznane zatrzymują sesję.
+
+## Uzupełnienie (LC_2_16-18, 2026-12-05)
+
+Katalog Tożsamości Faust przyszedł bez nagłówka tytułującego — sekcja otwiera się wprost kartą „### 00 Ocalała pracownica Lobotomy Corporation — Faust”, a nie „# Limbus Company — Faust: Identity” (LC_1_6/LC_1_7) ani „## Katalog Identity”. Rozpoznawanie brało taką sekcję za fabułę (kwestie z historii biograficznej). Dołączył trzeci sygnał katalogu: pierwsza linia sekcji o kształcie `### NN <tytuł> — <Grzesznik>` (NN = dwucyfrowa rzadkość). Nagłówki etapów (`### Etap N · …`) i karty przeciwników (`#### Nazwa`) tego kształtu nie mają, więc pomyłka im nie grozi.

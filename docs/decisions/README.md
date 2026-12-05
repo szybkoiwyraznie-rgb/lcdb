@@ -42,3 +42,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0030](0030-boks-hipotezy-podaje-wlasne-pytanie.md) | Boks hipotezy podaje własne pytanie: `pytanie=` jako nagłówek boksu i obowiązkowa nazwa interpretacji | przyjęta (2026-12-02) |
 | [0031](0031-listy-przeciwnikow-i-anomalii-grupowane-po-rozdzialach.md) | Listy Przeciwników i Anomalii grupowane po rozdziałach ze `starcia[].rozdzial` | przyjęta (2026-12-02) |
 | [0032](0032-sekcja-encyklopedia-w-dostawie.md) | Sekcja ENCYKLOPEDIA w dostawie: nowy rodzaj archiwum, treść na karcie pojęcia | przyjęta (2026-12-02) |
+| [0033](0033-kwerenda-powiazan-po-dostawie.md) | Kwerenda powiązań po dostawie: deklaracje i roszczenia, iteracja do punktu stałego, DONE po werdyktach na każdym węźle (`npm run kwerenda`) | przyjęta (2026-12-04) |

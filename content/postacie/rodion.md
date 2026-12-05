@@ -6,9 +6,9 @@ rola: grzesznik
 numer_grzesznika: 9
 pierwowzor: Rodion Raskolnikow — bohater „Zbrodni i kary” Dostojewskiego
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
-miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu]
+miejsca: [mephistopheles, ciemny-las, ulica-lombardow, wieza-samochodow, kasyno-poziom-1]
+frakcje: [limbus-company, j-corp, jurodiwi]
+watki: [kim-sa-przybysze-z-autobusu, przeszlosc-rodion]
 pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla, zlote-galezie]
 konteksty: [statek-tezeusza, zbrodnia-i-kara]
 tagi: [autobus]
@@ -108,28 +108,45 @@ Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może d
 ### Canto II
 
 {{opracowanie
-Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo J Corp. „znasz je aż za dobrze. Będziesz tam jak u siebie”. Na wymienienie celu — „Gniazdo rozpusty… J Corp.” — Rodion milknie: „Świetnie, teraz nawet Rodion zamilkła.”, tracąc humor po raz pierwszy w rozmowie. Potem odzyskuje go naśladując powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „J Corp.” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Pyta właściciela o cenę zegarowej głowy Dantego („A ile byś za niego dał, dziadku?”), a gdy lombard robi się za głośny, prosi Kierownika o interwencję: „Aj, ale hałas! Dante~ Ucisz ich jakoś~” ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
+Pyta właściciela o cenę zegarowej głowy Dantego („A ile byś za niego dał, dziadku?”), a gdy w lombardzie robi się za głośno, prosi Kierownika o interwencję: „Aj, ale hałas! Dante~ Ucisz ich jakoś~” ([[punkt-zbiorki|Punkt zbiórki]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
 }}
 
 {{opracowanie
-Wybiera rękawiczki z bydlęcej skóry, wpada w szał na Black Card („Dante! Co to ma znaczyć? Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!”), przerywa właścicielowi opowieść o Jurodiwych i pierwsza woła o odwrót: „Nie powinniśmy się stąd zmywać? Zaraz mogą się tu zwalić tingtangowcy.” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[black-card|Black Card]]; [[jurodiwi|Jurodiwi]]).
+Zwraca uwagę na rękawiczki z bydlęcej skóry, oburza się na widok [[black-card|Black Card]] („Dante! Co to ma znaczyć? Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!”), a gdy właściciel zaczyna opowiadać o [[jurodiwi|Jurodiwych]], gwałtownie ucina rozmowę i ponagla do odwrotu: „Nie powinniśmy się stąd zmywać? Zaraz mogą się tu zwalić tingtangowcy.” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 {{opracowanie
-Odmawia opowieści o bywaniu w takich miejscach — „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie” — i dodaje, że trzymałaby się tego, „gdyby nie tacy natręci” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gregor|Gregor]]).
+Przy spiętrzonych wrakach aut ucina pytania Gregora o bywanie w podobnych miejscach („Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.”) i fuka, że trzymałaby się tego postanowienia, „gdyby nie tacy natręci” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[gregor|Gregor]]).
 }}
 
 {{opracowanie
-Marudzi na zdobytą koszulę tingtangowca — „Śmierdzi potem, krwią… i jeszcze czymś obrzydliwie stęchłym” — i zazdrości Dantemu, że nie ma oczu ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
+Z obrzydzeniem unosi dwoma palcami zdobytą koszulę tingtangowca („Śmierdzi potem, krwią… i jeszcze czymś obrzydliwie stęchłym.”) i pierwszy raz zazdrości Dantemu, że nie ma oczu ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[dante|Dante]]).
 }}
 
 {{opracowanie
-Idzie wymienić żetony z Saude i Effie udając krupierów; nazywa Kierownika „jednym z niewielu rozsądnych ludzi, z którymi da się normalnie pogadać” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+W kasynie idzie wymienić żetony z Saude i Effiem udającymi krupierów i ręczy za Kierownika: „Dantemu możesz zaufać~ To jeden z niewielu rozsądnych ludzi, z którymi da się normalnie pogadać.” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
 }}
+
+{{opracowanie
+Tancerza wypatruje w Sinclairze: „Jako dzieciak trochę wymiatałeś na parkiecie, co?” — szkoła wychodzi („na zajęciach dodatkowych w szkole… uczyłem się podstaw gry na marakasach…”), a ona „równie cicho zaszła Sinclaira od tyłu i objęła go za ramiona”: „No to~ mój Sinclairek ma teraz bardzo~ bardzo~ ważne zadanie.” Na niepewność odpowiada twardo: „Źle pytasz, Sinclair. Tylko ty możesz to zrobić.” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Nie wytrzymuje powitania [[ekipa-tieqiu|Ekipy Tieqiu]]: „…Pff. N-no co, przecież to śmieszne. C-czemu się tak na mnie patrzysz~” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
+{{opracowanie
+Wysyła drużynę na najwyższe piętro z „pokerową twarzą”: „Tak naprawdę podwędziłam trochę Moc Życzeń w lombardzie.” — naklejką „z której został tylko jeden róg” — i przyjmuje „rolę szefa” [[dante|Dantego]]: „Wejście zawodniczki~” ([[rola-szefa|Rola szefa]]; [[moc-zyczen|Moc Życzeń]]). Przy stole czeka na nią [[sonya|Sonya]] z [[jurodiwi|Jurodiwych]] — „Dawno się nie widzieliśmy, Rodia.”, „To przecież tylko ty jedna nagle odeszłaś.” — a jej cel w grze mieści się w jednym słowie: „…Wygrać.” W ostatnim rozdaniu „idę va banque”, znosi oskarżenie o naklejkę życzeń i wygrywa zakład, po którym [[szef-ekipy-tieqiu|Szef Ekipy Tieqiu]] ginie w prasie ze złomowiska. Wspomnienie Sonyi otwiera jej przeszłość: „że jeśli to znaczy, że wszystkich bogaczy trzeba zgnieść na płasko w tej prasie, to jesteś za” — „…Dokładnie mówiąc, powiedziałam, że trzeba ich ‘zgnieść, aż pękną’.” — a propozycję powrotu do Jurodiwych urywa huk ([[va-banque|Va banque]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Gdy [[sonya|Sonya]] rozkłada karty — „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — bierze [[aida|Aidę]] bez trudu: „Niezależnie od tego, kto wygra, i tak chciałaś się przebić siłą. Tak?”, a na jej „Mam siłę, mam ludzi…” odpowiada: „No dobra. Tym lepiej. Bo mnie też już od dawna nosiło.” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
+
+{{opracowanie
+Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.” Na zejście niżej kwituje z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
+}}
+
 
 ## Relacje
 

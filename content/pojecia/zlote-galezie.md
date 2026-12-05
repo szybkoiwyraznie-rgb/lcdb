@@ -3,13 +3,22 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante, rodion, gregor, ishmael]
-frakcje: [lobotomy-corporation, g-corp]
-miejsca: [filie-l-corp]
-watki: [skarb-u-kresu-piekla]
+postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann]
+frakcje: [lobotomy-corporation, g-corp, j-corp]
+miejsca: [filie-l-corp, podziemia-kasyna]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 konteksty: [zlota-galaz]
 tagi: [galaz, l-corp]
 utworzono: 2026-11-28
+interpretacje:
+  - data: "2026-12-05 21:30"
+    fragment: Cel wyprawy
+    zmiana: Na najwyższym piętrze kasyna dojście do skarbu nabiera konkretów — „Zwycięzca zjedzie stąd windą do podziemi, gdzie jest Złota Gałąź.”, a poprzedni właściciel kasyna „jak opętany ryl tunele pod ziemią”.
+    pewnosc_poprzedniego: 50
+    pewnosc: 60
+    poprzednio: |
+      Objaśnienia lokują Złote Gałęzie „w podziemiach upadłych filii” i ostrzegają, że ich „nieskończone możliwości kuszą każdego mieszkańca Miasta, więc nie pójdzie to tak łatwo”. Tymczasem następna Gałąź czeka — według [[vergilius|Vergiliusa]] — „z podziemi kasyna” [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]], a dostęp mają otworzyć wygrane w turnieju ([[podziemia-kasyna|Podziemia kasyna]]; [[plan-na-lyzeczce|Plan na łyżeczce]]). Słowo „odbić” brzmi, jakby Gałąź trzeba było komuś odebrać — pierwszą przejęła przecież grupa [[hermann|Hermann]], a w Filii D-02 Gałąź tkwiła wewnątrz [[zloty-jablko|Złotego Jabłka]]. Najprościej przyjąć, że albo kasyno stoi nad zasypaną filią L Corp., albo Gałąź, którą kiedyś odzyskano, ktoś przeniósł pod kasyno i trzeba ją wybić z rąk nowych właścicieli. Opowieść nie rozstrzyga jeszcze, które czytanie jest słuszne.
+
 ---
 
 ## Opis
@@ -62,13 +71,17 @@ Schodząc do filii, Dante pyta: „I czy zdołamy bez szwanku odbić Złotą Ga�
 Po pierwszej walce z Anomalią [[faust|Faust]] ostrzega: „Im więcej Złotych Gałęzi odzyskamy, tym słabsze będzie to tłumienie”. Chodzi o [[tlumienie-qliphoth|Tłumienie Qliphoth]], siłę, która osłabia Anomalie. Każda odzyskana Gałąź utrudni więc dalszą drogę. [[ishmael|Ishmael]] dodaje: „Czyli później może nie wystarczyć nawet sto razy umrzeć i wstać”. Faust mówi też: „Kiedy tylko znajdziemy Złotą Gałąź, i tak będziemy musieli wrócić”, bo łączność z firmą jest tylko z [[mephistopheles|Mephistophelesa]] ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
-## Przez serce Gregora
+## Przez serce Gregora i utrata pierwszej Gałęzi
 
 {{opracowanie
 Na trzecim piętrze Filii D-02 złoty blask z izolatki przenosi Grzeszników na pole bitwy Wojny Dymnej. [[heathcliff|Heathcliff]] pyta, czy to pułapka. Faust odpowiada: „Nie. Zdaje się, że trafiliśmy na właściwą drogę” i „Niedaleko stąd jest esencja technologii, której szukamy”. Ishmael upewnia się: „Złota Gałąź?”, a Faust potwierdza: „Tak”. Droga do Gałęzi prowadzi przez [[glebia-jazni|Głębię Jaźni]], bo, jak mówi Faust, „weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
-## Encyklopedia gry
+{{opracowanie
+Na końcu Linii obrony Gałąź tkwi wewnątrz [[zloty-jablko|Złotego Jabłka]], a po pożarciu [[yuri|Yuri]] i odcięciu głowy fałszywej postaci wypada z jej ust jako „jasno lśniąca złota gałązka” — „Trochę mniejsza, niż można by sądzić.”. Zanim Grzesznicy zdążą po nią sięgnąć, przejmuje ją grupa [[hermann|Hermann]] („My… potrzebujemy Gałęzi, a wy… potraficie je znajdować.”), a kolejną Złotą Gałąź oddział rusza odbić z [[podziemia-kasyna|podziemi kasyna]] w [[dystrykt-10|Dystrykcie 10]] ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}
+
+## Cel wyprawy
 
 {{dostawa
 :::zapis
@@ -80,5 +93,9 @@ Na trzecim piętrze Filii D-02 złoty blask z izolatki przenosi Grzeszników na 
 }}
 
 {{opracowanie
-Encyklopedia gry stawia Złote Gałęzie w centrum misji: spoczywają w podziemiach upadłych filii Lobotomy Corporation, „niegdyś kwintesencja jej technologii” — gałęzie drzewa lśniące złotym blaskiem. To „najważniejszy cel, który Kierownik ma odzyskać razem z Grzesznikami”, ale kuszą każdego mieszkańca Miasta, więc „nie pójdzie to tak łatwo jak zdjęcie czegoś z półki w sklepie”. Encyklopedia prosi o odzyskanie wszystkich Gałęzi „rozważnymi decyzjami” ([[lobotomy-corporation|Lobotomy Corporation]]; [[filie-l-corp|Filie L Corp.]]; [[skarb-u-kresu-piekla|Skarb u kresu piekła]]).
+Objaśnienia spisane dla Kierownika stawiają Złote Gałęzie w samym centrum misji: to lśniące złotym blaskiem gałęzie drzewa spoczywające w podziemiach upadłych filii [[lobotomy-corporation|Lobotomy Corporation]], „niegdyś kwintesencja jej technologii”. Ich „nieskończone możliwości” kuszą jednak wielu mieszkańców Miasta — stąd rywalizacja z innymi grupami i uprzejme wezwanie firmy, by Kierownik odzyskał wszystkie Gałęzie „dzięki rozważnym decyzjom” ([[filie-l-corp|Filie L Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
+}}
+
+{{model pewnosc=60 pytanie="Czy Złota Gałąź pod kasynem leży w podziemiach dawnej filii L Corp., czy trafiła tam z innego miejsca?"
+Objaśnienia lokują Złote Gałęzie „w podziemiach upadłych filii” i ostrzegają, że ich „nieskończone możliwości kuszą każdego mieszkańca Miasta, więc nie pójdzie to tak łatwo”. Następna Gałąź czeka — według [[vergilius|Vergiliusa]] — „z podziemi kasyna” [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]], a teraz dojście ma konkret: „Zwycięzca zjedzie stąd windą do podziemi, gdzie jest Złota Gałąź.” — tak brzmi stawka gry na najwyższym piętrze, którą prowadzi [[aida|Aida]] ([[rola-szefa|Rola szefa]]; [[podziemia-kasyna|Podziemia kasyna]]). Do tego dochodzi opowieść o poprzednim właścicielu kasyna, który „jak opętany ryl tunele pod ziemią”, po czym „nagle zmarł z nieznanych przyczyn”, a stół objęła po nim czwórka licytantów. Tunele i winda brzmią, jakby pod kasynem było coś, co ktoś długo drążył własnymi rękami — czytanie o zasypanej filii zyskuje grunt; wciąż jednak nie wiadomo, dokąd tunele prowadzą i czy Gałąź, którą kiedyś odzyskano, ktoś tam przeniósł, czy leży tam od upadku firmy.
 }}

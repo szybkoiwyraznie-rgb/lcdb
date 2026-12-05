@@ -4,9 +4,9 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff]
-watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann]
+watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles, polujacy-na-zlote-galezie]
+pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth, glebia-jazni]
 tagi: [loch, l-corp, ruiny]
 utworzono: 2026-11-28
 ---
@@ -73,4 +73,8 @@ Etap prowadzi po planie filii: na pierwszym piętrze Hol Zespołu Kontroli, Stre
 
 {{opracowanie
 Filię zasypano, gdy upadało L Corp., „żeby Anomalie nie wydostały się do Miasta”. Część pracowników została w środku ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Losowali spośród siebie ofiary dla Anomalii i w końcu się pozabijali. Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex, koleżanki Yuri ([[twoja-kolej-losowac|Twoja kolej losować]]).
+}}
+
+{{opracowanie
+Na trzecim piętrze otwarcie drzwi izolatki przenosi oddział w [[glebia-jazni|Głębię Jaźni]] [[gregor|Gregora]] — na linię obrony Wojny Dymnej i ulicę powojennych wspomnień — a na samym końcu podziemi [[zloty-jablko|Złote Jabłko]] pożera Yuri, po czym [[hermann|Hermann]] przejmuje pierwszą Złotą Gałąź ([[moje-wspomnienia|Moje wspomnienia]]; [[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). Ponieważ sieć energetyczna dawnego [[lobotomy-corporation|L Corp.]] obejmowała całe Miasto, podobne zrujnowane filie kryją się pod ziemią w wielu Dystryktach — w tym pod kasynem w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]).
 }}

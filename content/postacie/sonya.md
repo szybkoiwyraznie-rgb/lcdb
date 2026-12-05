@@ -1,0 +1,37 @@
+---
+typ: postac
+slug: sonya
+tytul: Sonya
+rola: antagonista
+przydzial: Jurodiwi
+pierwsze_wystapienie: rola-szefa
+miejsca: [kasyno-najwyzsze-pietro]
+frakcje: [jurodiwi]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
+tagi: [jurodiwi, canto-ii, kasyno]
+utworzono: 2026-12-05
+---
+
+## Portret
+
+{{opracowanie
+Przewodzący [[jurodiwi|Jurodiwym]] i przyjaciel [[rodion|Rodion]] „z rodzinnych stron”. Wchodzi ostatni, co [[aida|Aida]] kwituje żartem o „syndromie głównego bohatera”: „Musisz się spóźnić, żeby wszyscy na ciebie patrzyli, co?” — „Główną bohaterką zawsze jest pani, pani Aido.” ([[rola-szefa|Rola szefa]]). Rodion dowiaduje się od niego, że nadal prowadzi organizację: „Ty… dalej przewodzisz Jurodiwym?” — „Cóż, ‘dalej’… To przecież tylko ty jedna nagle odeszłaś.” Stawka gry to dla niego rzecz głębsza niż pieniądze: „Złota Gałąź potrafi o wiele więcej, Rodia. Mój cel wtedy i teraz pozostaje ten sam. Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+}}
+
+{{opracowanie
+W ostatnim rozdaniu oskarżenie Szefa Ekipy Tieqiu obraca się przeciw niemu: po pustej odsłonie przyznaje mu „obejście stanowcze” — „Dla przegranych jesteśmy wyrozumiali, ale z kimś, kto strzelił kulą w płot, trzeba obejść się stanowczej.” — i to jego prasa ze złomowiska „w naszych Zaułkach” zjada protezowego szefa („Na co komu ręka od protezy.”). Przy prasie wraca wspomnienie wspólnej drogi: „Że my, proletariusze, musimy się zjednoczyć, obalić klasę panującą i zbudować nowe społeczeństwo.”, na co Rodion — twardiej, niż on pamięta — „powiedziałam, że trzeba ich ‘zgnieść, aż pękną’”. Zaproszenie „Rodia, nadal nie chcesz wrócić do Jurodiwych?” urywa się w pół słowa ([[va-banque|Va banque]]).
+}}
+
+{{opracowanie
+Przegrany nie walczy: „obiema dłońmi rozłożył na stole wszystkie karty, które trzymał” — „Gra skończona. Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — „otworzył drzwi, wyszedł i już nie wrócił”, a „w pokoju nagle rozległy się puste oklaski” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
+
+## Podróż
+
+### Canto II
+
+{{opracowanie
+- [[rola-szefa|Rola szefa]] — ostatni z licytantów przy stole o [[zlote-galezie|Złotą Gałąź]]; uśmiecha się łagodnie do [[rodion|Rodion]], „Dawno się nie widzieliśmy, Rodia.”
+- [[va-banque|Va banque]] — po pustej odsłonie przyznaje [[szef-ekipy-tieqiu|Szefowi Ekipy Tieqiu]] „obejście stanowcze”, a przy prasie wspomina wspólne rozmowy „proletariuszy” i pyta o powrót do [[jurodiwi|Jurodiwych]].
+- [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — „obiema dłońmi rozłożył na stole wszystkie karty”: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.”, po czym wychodzi „i już nie wrócił”.
+}}

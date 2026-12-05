@@ -30,7 +30,7 @@ Czeka z Hopkinsem przed [[filie-l-corp|dawną filią L Corp.]], gdy dojeżdża t
 }}
 
 {{opracowanie
-Gdy wszyscy witają się z Ayę i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+Gdy wszyscy witają się z Ayą i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
 }}
 
 {{opracowanie
@@ -51,7 +51,7 @@ Po jej śmierci [[gregor|Gregor]] zabiera jej maskę przeciwgazową. Gdy Hopkins
 
 
 {{opracowanie
-Yuri nosi „pamiątka po pani Ayi” — maskę, którą zgubiła na Linii obrony, i dopiero Ishmael pomaga jej ją zawiązać. Po śmierci Yuri maska trafia do autobusu: Gregor wiesza ją przy przedniej szybie jako „pamiątkę po dwóch osobach” ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Yuri nosi przy sobie „Pamiątkę po pani Ayi…” — jej maskę przeciwgazową, która spada jej na ziemię na trzecim piętrze filii i którą pomaga jej na nowo zawiązać [[ishmael|Ishmael]]. Po śmierci Yuri maska trafia do autobusu: Gregor wiesza ją przy przedniej szybie jako „pamiątkę po dwóch osobach” ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Relacje

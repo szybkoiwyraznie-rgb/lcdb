@@ -17,5 +17,5 @@ Okolica w [[j-corp|J Corp.]], którą Faust opisuje jednym zdaniem: „Ta okolic
 }}
 
 {{opracowanie
-Tuż przed wejściem Faust dzieli Grzeszników na trzy czwórki i rozdaje role w kopertach, a w środku czeka właściciel, który wycenia wszystko, co się rusza — od jedwabnej chusteczki Hong Lu po „zegarowy łeb” Dantego. Etap nosi tytuł Lombard ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Tuż przed wejściem [[faust|Faust]] dzieli Grzeszników na trzy czwórki i rozdaje role w kopertach, a w środku czeka [[wlasciciel-lombardu|właściciel]], który wycenia wszystko wedle dziennego szczęścia — od jedwabnej chusteczki [[hong-lu|Hong Lu]] po „zegarowy łeb” [[dante|Dantego]]. Gdy [[don-quixote|Don Quixote]] powala w sklepie [[tingtangowiec-z-wiejskim-akcentem|tingtangowca]] ściągającego opłatę za miejsce, okoliczne lombardy jeden po drugim zamykają drzwi, a na samej ulicy dochodzi do starcia z pościgiem [[gang-tingtang|gangu Tingtang]] ([[punkt-zbiorki|Punkt zbiórki]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 }}

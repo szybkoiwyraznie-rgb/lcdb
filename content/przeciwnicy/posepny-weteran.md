@@ -22,7 +22,7 @@ Posępny weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|Fik
 {{opracowanie
 - **Pchnięcie** — przebicie, jedna moneta.
 - **Szybkie dźgnięcia** — przebicie, trzy monety.
-- **Wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia

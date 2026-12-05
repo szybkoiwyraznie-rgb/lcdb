@@ -87,17 +87,17 @@ Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On prz
 
 
 {{opracowanie
-Przy izolatce Sinclair kręci głową na żart Yuri o nauce Charona i „zaraz potem zebrało mu się na wymioty”. W autobusie po wszystkim „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charon]], po czym na widok gnijącego korpusu zbiera mu się na wymioty. W autobusie po stracie Yuri „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Pyta, czy ostatnia filia „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa szyderstwo o tych, „którzy umieją ruszyć głową” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Pyta, czy opuszczona filia z poprzedniej wyprawy „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa cierpką uwagę o tych, „którzy umieją ruszyć głową”. W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Jako jedyny niepokojąco zerka na bijatykę z właścicielem: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Jego niepokój zostaje przez Saude sprowadzony do zaułkowego prawa obcych ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[jurodiwi|Jurodiwi]]).
+Jako pierwszy niespokojnie zerka na szarpaninę z właścicielem lombardu i pyta: „Może… powinniśmy pomóc?” — w przeciwieństwie do prychającej Ishmael. Saude studzi jego odruch wykładem o prawach Zaułków ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[saude|Saude]]).
 }}
 
 {{opracowanie
@@ -107,6 +107,27 @@ Na Ulicy Lombardów znów patrzy na dawną hierarchię: „P-pani Outis zawsze t
 {{opracowanie
 Przy wejściu do kasyna czyta z auta napis „Tęsknię” i domyśla się, że jego autorzy „pewnie niedługo po nie wrócą…?”; pyta, czemu tu tyle samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
+
+{{opracowanie
+Szuka dobrej strony nawet po antyklimaksie z żyrandolem („Ale przynajmniej wszyscy są cali!”), a gdy Heathcliff wywrzeszczy na ochroniarzy, szepcze: „P-panie Heathcliffie… to okrutne…” ([[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]; [[roztrzaskana-ruletka|Roztrzaskana ruletka]]).
+}}
+
+{{opracowanie
+Zostaje tancerzem poziomu 2: Rodion widzi w nim dzieciaka z parkietu („trochę wymiatałeś”), zajęcia dodatkowe potwierdzają marakasy; „Chwilę później Sinclair z namaszczeniem wyszedł na środek.” — i salon kapituluje: „Doskonałość!”, „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, „iskra ocalała w popiele po wielkim pożarze…” ([[wesoly-mariachi|Wesoły mariachi]]; [[zwawy-mariachi|Żwawy mariachi]]). Wychodzi lżejszy: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” ([[sublimacja|Sublimacja]]).
+}
+
+{{model pewnosc=60 pytanie="Co „próbuje się wyrwać” z Sinclaira?"
+Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
+}}
+
+{{opracowanie
+Podąża z drużyną za [[rodion|Rodion]]: stoi za drzwiami sali prywatnej, gdy ta gra o [[zlote-galezie|Złotą Gałąź]], a po huku wpada z resztą do środka ([[va-banque|Va banque]]).
+}}
+
+{{opracowanie
+Jakimś cudem powstrzymuje odruch wymiotny przy szczątkach [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]] i jako jedyny rozszyfrowuje Ryōshū: „Chyba… chodzi jej o to, że połamie wszystkie pozostałe palce…” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
 
 ## Relacje
 

@@ -20,11 +20,11 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[gregor|Gregor]] nosi miano Grzesznik LCB — tak samo jak pierwsze Tożsamości pozostałych Grzeszników ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]; [[lcb-grzesznik-sinclair|Sinclair]]; [[lcb-grzesznik-outis|Outis]]). Gregor walczy trzema ciosami: Zamach z Przygnębienia przy awersie nakłada Rozerwanie, Dźgnięcie z Obżarstwa buduje licznik Rozerwania i dokłada wrażliwość na przebicie, a Siekanie z Lenistwa bije dwiema monetami, dobija cel z Rozerwaniem i przy awersie leczy Gregora. Obrona nazywa się Garda. Zdolność, która działa sama, to Przymusowe przetrwanie: Gregor odzyskuje siły na początku starcia. Tą, którą wspiera innych, jest Kod genowy G-0: na początku starcia sojusznik z najniższym zdrowiem dostaje tyle samo. Grzech wyróżniony to Przygnębienie, słowo kluczowe — Rozerwanie.
+Pierwsza [[tozsamosci|Tożsamość]] [[gregor|Gregora]] nosi miano Grzesznik LCB — tak samo jak pierwsze Tożsamości pozostałych Grzeszników ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]; [[lcb-grzesznik-sinclair|Sinclair]]; [[lcb-grzesznik-outis|Outis]]). Gregor walczy trzema ciosami owadziego ramienia: Zamach tnie, Dźgnięcie kłuje i odsłania cel na kolejne pchnięcia, a dwukrotne Siekanie — mimo nazwy również będące pchnięciem — pozwala mu odzyskać część sił na poranionym wrogu. Zasłona nazywa się Garda. Zdolność, która działa sama, to Przymusowe przetrwanie, przywracająca mu nieco sił w boju. Tą, którą wspiera innych, jest Kod genowy G-0: krzepi najbardziej poranionego z towarzyszy.
 }}
 
-{{model pewnosc=45 pytanie="Czy słowa Gregora o wycięciu wspomnień dotyczą wojny, którą G Corp. przegrało?"
-Kwestia czwarta pada bez nazwy: „niektóre wspomnienia można by wyciąć w całości i nie byłoby czego żałować… To jak czekać na koniec wojny, który nigdy nie nadejdzie”. W Canto I Gregor był żołnierzem, którego „też porzucili”, i wojna wisi nad nim jak niedokończona — pasuje do żołnierza, który woli amputację pamięci niż czekanie. Przeciw: zdanie pada w odpowiedzi na Kierownika bez pamięci („Głupio to mówić komuś, kto stracił pamięć”) — to współczucie dla cudzej amnezji, nie confessja; a „niektóre wspomnienia” w rozmowie piątej dotyczą ręki i nogi, z którymi „musiał się pogodzić”.
+{{model pewnosc=45 pytanie="Czy słowa Gregora o wycięciu wspomnień dotyczą wojny dawnego G Corp.?"
+W rozmowie z Kierownikiem rzuca bez nazw własnych: „czasem myślę, że niektóre wspomnienia można by wyciąć w całości i nie byłoby czego żałować” oraz dodaje: „To jak czekać na koniec wojny, który nigdy nie nadejdzie.”. W Canto I okazał się weteranem przegranej Wojny Dymnej, przekształconym przez dawne [[g-corp|G Corp.]], dla którego wojna wciąż trwa w cudzych oskarżeniach i we własnym ciele. Przeciw: zdanie zaczyna się od zastrzeżenia „Głupio to mówić komuś, kto stracił pamięć…” — to próba pocieszenia Dantego w jego amnezji, a nie spowiedź z konkretnej kampanii.
 }}
 
 ## Słowa
@@ -41,7 +41,7 @@ Ciężki dzień, co? Dobra robota.
 }}
 
 {{opracowanie
-Przedstawia się bez ceregieli („Hm… Gregor jestem. No, wołaj śmiało, byle nie wtedy, jak śnię”), ale poranek traktuje po żołniersku: najpierw obiad, potem robota, a wieczorem kiwa głową („Dobra robota”). Każde powitanie to zdanie rzucane przez kogoś, kto przywykł do zmiany warty.
+Przedstawia się bez ceregieli („Hm… Gregor jestem. No, wołaj śmiało, byle nie wtedy, jak śpię.”). Rano rzuca swobodne „Całkiem niezły poranek, co?”, w południe pilnuje posiłku („najpierw obiad, potem robota”), a wieczorem kwituje trudy dnia krótkim „Dobra robota.”. Każde powitanie brzmi jak słowo weterana przywykłego do zmiany warty.
 }}
 
 ### W rozmowie z Kierownikiem
@@ -58,7 +58,7 @@ Hm? Szefie? Gdzieś ty już polazł?
 }}
 
 {{opracowanie
-W rozmowie pyta o szefa firmie („A co nasz szef porabia na co dzień?”), nienawidzi długich czułków i czarnych pancerzyków — „nawet jak wpadną do wody, to widać, że się unoszą i dalej żyją” — i dwukrotnie wraca do rzeczy, których nie da się odciąć: wspomnień („niektóre wspomnienia można by wyciąć w całości”) oraz ręki lub nogi, które „prawie rodziną” się stały. W bezczynności gubi szefa: „Hm? Szefie? Gdzieś ty już polazł?”.
+W rozmowie pyta Dantego o codzienne zwyczaje („A co nasz szef porabia na co dzień?”), wyznaje odrazę do robactwa z długimi czułkami i czarnym pancerzykiem — „nawet jak wpadną do wody, to widać, że się unoszą i dalej żyją” — i dwukrotnie wraca do rzeczy, których nie sposób się pozbyć: wspomnień („niektóre wspomnienia można by wyciąć w całości”) oraz odrastającej owadziej kończyny („Ta ręka, znaczy. Albo raczej noga… Teraz to już prawie rodzina.”). W bezczynności rozgląda się za Kierownikiem: „Hm? Szefie? Gdzieś ty już polazł?”.
 }}
 
 ### W drodze i w boju
@@ -93,5 +93,5 @@ Przepraszam. Dziś jakoś nie mogłem się skupić. Bywają takie dni, nie?
 }}
 
 {{opracowanie
-Zwycięstwo to ulga, nie deklaracja („Uff~ Jakoś wygraliśmy”), a w EX CLEAR odmawia orderu, ale nie papierosów. Porażkę zdejmuje z siebie kalendarzem: „Bywają takie dni, nie?” — żołnierz, który zna wojnę dłużej niż jedną bitwę.
+Zwycięstwo to ulga, nie triumf („Uff~ Jakoś wygraliśmy.”), a po największym zwycięstwie odmawia orderu, za to chętnie przyjąłby papierosy („Order sobie darujmy. Co innego papierosy, tych nie odmówię.”). Porażkę zbywa spokojem starego żołnierza: „Bywają takie dni, nie?”.
 }}

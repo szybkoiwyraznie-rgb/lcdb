@@ -14,14 +14,14 @@ utworzono: 2026-12-01
 {{opracowanie
 Podły weteran pojawia się w etapie [[etap-przewodnicy|Przewodnicy]] — najpierw jako wsparcie w pierwszej części potyczki, potem z pełnym uzbrojeniem: staje w szeregu razem z najwolniejszymi towarzyszami. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] znów przychodzi jako wsparcie, już obok sześciu innych weteranów.
 
-Jako jedyny z weteranów ma zdolność, która działa bez jego woli: Ranne wzmocnione ciało. Gdy podły weteran dostaje obrażeń, ciało staje się twardsze — rany, które powinny go powalić, kończą się tylko siniakiem.
+Jako pierwszy spośród napotkanych weteranów ma zdolność stałą Ranne wzmocnione ciało: gdy odnosi ciężkie rany, jego odmienione ciało stopniowo się zasklepia.
 }}
 
 ## Ciosy
 
 {{opracowanie
 - **Zamaszysty cios** — cięcie, dwie monety.
-- **Ranne wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Ranne wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia
@@ -29,9 +29,9 @@ Jako jedyny z weteranów ma zdolność, która działa bez jego woli: Ranne wzmo
 ### Canto I
 
 {{opracowanie
-- [[etap-przewodnicy|Przewodnicy]] — najpierw jako wsparcie w pierwszej części potyczki, potem z pełnym uzbrojeniem w tej samej potyczce.
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — jako wsparcie w pierwszej części potyczki, obok Zahartowanego, Posępnego i Zgorzkniałego weteranów.
-- [[etap-filia-d-02|Filia D-02]] — na Poczekalni dla personelu prowadzi rozmowę z Gregorem, zanim walka się zacznie; nazywa go zdrajcą i salutował kiedyś jego plakatowi ([[porzucone-robactwo|Porzucone robactwo]]). Zestawienie filii go nie wymienia w tej potyczce.
+- [[etap-przewodnicy|Przewodnicy]] — trzykrotnie jako wsparcie w potyczce u boku Zdziwionego i Obdartego weteranów.
+- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — dwukrotnie jako wsparcie, obok Zahartowanego, Posępnego i Zgorzkniałego weteranów.
+- [[etap-filia-d-02|Filia D-02]] — na pierwszym piętrze filii odzywa się do Gregora przed walką, nazywa go zdrajcą i wspomina z obrzydzeniem, że salutował kiedyś jego plakatowi ([[porzucone-robactwo|Porzucone robactwo]]), choć w samym starciu w Holu Zespołu Kontroli walczą Pyskaty i Ostry weterani.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]] i [[etap-szkodniki|Szkodniki]] nie staje.
 }}

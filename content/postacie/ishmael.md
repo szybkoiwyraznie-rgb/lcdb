@@ -137,28 +137,53 @@ Jako pierwsza nie wytrzymuje ciszy i pyta: „Chyba należy nam się przynajmnie
 }}
 
 {{opracowanie
-W lombardzie czyta właścicielom z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście”. Strofuje Hong Lu za próżnowanie, pyta, czemu nikt nie protestuje, kiedy Grzeszników obrażają, i domaga się, by partnerki najpierw się przedstawiły ([[punkt-zbiorki|Punkt zbiórki]]).
+W lombardzie wyjaśnia reszcie zasady wyceny z przewodnika po [[j-corp|J Corp.]]: „Tutaj to, ile ci zapłacą, zależy od tego, jakie masz danego dnia szczęście.”. Wzdycha nad beztroskim dzieciństwem Hong Lu, pyta, czemu nikt nie protestuje wobec obelg przybyszów z LCCB, i domaga się, by partnerzy najpierw się przedstawili ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
-Najpierw protestuje („Za kogo oni nas mają, za głupków?”), potem sama chwali dokumenty LCC („…Te dokumenty od nich. Są doskonałe.”), gardzi tekstami zbirów i kończy awanturę oceną właściciela: „kręgosłupa ma mniej niż trzcina na wietrze”. Przy planie sprawdza trasy i porządek rozpisu ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[lcc|LCC]]).
+Najpierw oburza się na traktowanie z góry („Za kogo oni nas mają, za głupków?”), lecz po zajrzeniu do koperty sama przyznaje: „…Te dokumenty od nich. Są doskonałe.”. Prycha na oklepane odzywki tingtangowca, a woltę właściciela lombardu kwituje zdaniem: „kręgosłupa ma mniej niż trzcina na wietrze” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie
-Na Ulicy Lombardów rozbija „rodzinę” Tingtangowców („Bo muszą jakoś wycisnąć więź, której nie ma?”), słucha monologu Outis i podsumowuje go w jednym zdaniu: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
+Na Ulicy Lombardów rozbiera na części gangsterskie hasło o „rodzinie” („Bo muszą jakoś wycisnąć więź, której nie ma?”), a szumną tyradę Outis podsumowuje jednym zdaniem: „Brzmiało to bardzo szumnie, ale koniec końców i tak masz nas za śmieci.” ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-W Zaułkach powala trzeciego tingtangowca „po tych swoich wykrętach”, brzydzi się „rodziną” gangu i konstatuje: „koniec końców i tak masz nas za śmieci”. Przy planie Saude pyta, czy przebieranie się za tingtangowców to na pewno najlepszy pomysł ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+W Zaułkach, gdy Effie przypomina, że rozbicie gangu nie trafi do oceny okresowej, drwi z porywczości Heathcliffa: „Ten tam nie jest na tyle bystry, żeby takie rzeczy brać pod uwagę.” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[heathcliff|Heathcliff]]).
 }}
 
 {{opracowanie
-Przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+Przed wejściem do kasyna przyznaje: „Trochę się denerwuję. Dawno nie działałam pod przykrywką.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 {{opracowanie
-Krytykuje gości kasyna („martwe spojrzenie”, smród „gorszy niż tingtangowcy”), a po jackpotzie nie szczędzi Kierownikowi szeptanego ostrzału: „Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”. Jej przeszywające spojrzenie chce Dantemu dać mysią dziurę ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
+W środku krytykuje gości kasyna za „martwe spojrzenie” i smród „gorszy niż tingtangowcy”, a po jackpocie smaga Kierownika szeptanym wyrzutem („Myślałam, że chociaż pan, Kierowniku, ma poczucie odpowiedzialności…”) i przeszywającym spojrzeniem, przed którym Dante najchętniej zapadłby się pod ziemię ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[dante|Dante]]).
 }}
+
+{{opracowanie
+Wyrzuca Ryōshū i wspólnikom, że „Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.”, a po antyklimaksie z żyrandolem ostudza entuzjazm Sinclaira: „…Choć nie wiadomo, jak długo jeszcze.” ([[tak-wyglada-sztuka|Tak wygląda sztuka]]; [[zdemolowane-kasyno|Zdemolowane kasyno — poziom 1]]).
+}}
+
+{{opracowanie
+Podpowiada drogę przez poziom 2: „potrzebujemy chyba tańca tak porywającego, że poruszy ich serca.” — „Sama nie wierzę, że to mówię”. Dla siebie ma tylko: „Pół życia spędziłam na statku.”, a Sinclaira krzepi wspomnieniem dni, „kiedy ten tam Heathcliff tylko się nad tobą pastwił…” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Gościnę [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie kasyna]] przyjmuje jednym westchnieniem: „Uch… Ale serdeczne powitanie.” — groźby o wykręcanych gnatach i kamieniach do madżonga nie wyciągają od niej ani słowa więcej ([[serdeczne-powitanie|Serdeczne powitanie]]).
+}}
+
+{{opracowanie
+Parska śmiechem, gdy pytanie o dalszą walkę wisi w powietrzu: „…Przecież mamy asa w rękawie.” — „Oni jeszcze nie słyszeli ‘prawdziwego’ ozora.” Weteranka marynarskich „ostrych słówek” przyznaje: „Świat, który znałam, był ledwie czubkiem góry lodowej.” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
+{{opracowanie
+Stoi z drużyną za drzwiami z ryżowego papieru i podsłuchuje ostatnie rozdanie; po huku wpada z resztą do sali ([[va-banque|Va banque]]).
+}}
+
+{{opracowanie
+Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli oszczędnie urządzić sobie skarbców.”, broni prostoty przed [[hong-lu|Hong Lu]] („U ciebie w domu na coś, co trzęsie kratami… mówi się ‘zwierzątko’?”) i żartuje o „świetnych psach stróżujących” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
 
 ## Relacje
 

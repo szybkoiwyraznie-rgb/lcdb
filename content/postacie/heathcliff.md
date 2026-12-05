@@ -103,30 +103,55 @@ W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathclif
 
 
 {{opracowanie
-Gdy Ishmael przewiązuje Yuri węzeł, Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W pogoni za ucieczką nazywa Faust „Jaśnie pani” i pyta, dlaczego „wszystko wie”, a tylko tyle ustaliła. Przy izolatce wątpi: „Wątpię…” — i zaraz wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+Gdy Ishmael przewiązuje Yuri węzeł na pasku maski, Heathcliff rzuca zaczepnie: „Co jest? Od kiedy z was takie przyjaciółeczki?”. Podczas ucieczki przed olbrzymią dłonią wytyka Faust, że „wszystko wie”, a niewiele ustaliła, przy izolatce na słowa Yuri o nauczaniu Charon mruczy „Wątpię…” i zaraz na widok gnijącego korpusu wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Liczy na „porządnie się obłowić” i prosi, by go obudzić na dojeździe. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, a na odpowiedź o guziku kwituje: „…Kompletny świr, słowo daję…”. Ostatecznie „tylko odwrócił się i ciężko westchnął” — „Jakby zrozumiał, że zabijaniem nic tu nie wskóra” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Liczy, że w kasynie uda się „porządnie się obłowić”, i prosi, by go obudzić na miejscu. Pyta Vergiliusa: „A jak znowu zawalimy, to co?”, groźbę o zamkniętych drzwiach kwituje mruknięciem „…Kompletny świr, słowo daję…”, a na skrót Ryōshū tylko ciężko wzdycha, rezygnując z bójki ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
-Kłóci się z właścicielem o wycenę chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i o „złom na palcu”, obrzuca Saude i Effie obelgami, wytyka Yi Sanga jako „mózgowca” i wybucha na nieobecnego przewodnika: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
+W lombardzie oburza się wyceną chusteczki („Taki kawałek szmaty tyle kosztuje?!”) i przytykiem do pierścionka na jego palcu, wskazuje Yi Sanga jako „mózgowca” w odpowiedzi na drwiny z LCCB i wybucha na myśl o nieobecnym przewodniku: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!” ([[punkt-zbiorki|Punkt zbiórki]]; [[saude|Saude]]; [[effie|Effie]]).
 }}
 
 {{opracowanie
-Nie znosi wykładu Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), wkurza go ton Effie („Ale mnie wkurza ten ton…”), a staremu właścicielowi nie dowierza: „Ten stary, no naprawdę…” ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[faust|Faust]]).
+Protestuje przeciw wykładowi Faust o historii Zaułków („H-historia…? Chcesz to teraz tutaj wykładać…?”), zżyma się na szyderczy ton Effiego („Ale mnie wkurza ten ton…”) i kręci głową nad tchórzliwą woltą właściciela lombardu („Ten stary, no naprawdę…”) ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[faust|Faust]]).
 }}
 
 {{opracowanie
-Szuka „łeba” szefa gangu, dowiaduje się od tingtangowca, że ten jest „przy wieży z aut” na pobliskim złomowisku, i rusza tam z Hong Lu — plan Saude każe mu tylko nie dać się ponieść w gniewie ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[hong-lu|Hong Lu]]).
+W Zaułkach, mając dość niekończących się potyczek, podchwytuje słowa Meursaulta o rozbiciu „łba” organizacji i potrząsa pobitym tingtangowcem, aż wydusza z niego, że szef gangu jest „przy wieży z aut” ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[meursault|Meursault]]).
 }}
 
 {{opracowanie
 Staje w obronie Grzeszników przed ochroniarzem: „Co się tak napinacie? Wygrać w kasynie to zbrodnia?” ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]).
 }}
+
+{{opracowanie
+Ma dość „gadać i tkwić na pierwszym poziomie”: wyprzedza plan i wywrzeszczy na ochroniarzy („Ten blondas tam to żółtodziób, któremu mleko pod nosem jeszcze nie wyschło”), po czym unika pałki Szefa ochrony kasyna — która rozpryskuje ruletkę z kanistrem życzeń. Wymusza na ochronie wybór: „Czy po prostu zwalicie wszystko na nas i puścicie nas na drugi poziom?”, a z wybitym barkiem żąda naprawy: „Co się gapisz? Napraw mnie lepiej.” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
+}}
+
+{{opracowanie
+Obserwuje tańczącego ze szlochem gościa: „A to znowu co…?”, a o parkiecie mówi bez ogłady: „na balach nadeptałem już na nogi niejednemu nadętemu sztywniakowi”. Ishmael przywoła później jego „pastwiska” nad Sinclairem — „te wszystkie dni, kiedy ten tam Heathcliff tylko się nad tobą pastwił…” ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Powitania [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie kasyna]] nie odsyła: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!” ([[serdeczne-powitanie|Serdeczne powitanie]]).
+}}
+
+{{opracowanie
+Dokuczany za „ślepia jak u kundla” i czerep „bułka z samym powietrzem” wybucha: „…Wszystkich pozabijam!!”, a po „prawdziwym” ozorze [[ryoshu|Ryōshū]], od którego „co chwila aż się wzdrygał” mimo Zaułków, odmawia jej tytułu: „Nie. To diabelski ozór.” ([[diabelski-ozor|Diabelski ozór]]).
+}}
+
+{{opracowanie
+Gdy zza drzwi sali prywatnej dobiega huk, każe: „Cofaj szybko zegar.” — po czym drużyna wpada do środka: drzwi okazują się „wątłą, chybotliwą konstrukcją z ryżowego papieru” ([[va-banque|Va banque]]).
+}}
+
+{{opracowanie
+Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
 
 ## Relacje
 

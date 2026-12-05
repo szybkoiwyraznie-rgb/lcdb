@@ -4,7 +4,7 @@ Status: przyjęta (2026-12-02)
 
 ## Kontekst
 
-Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore świata przedstawionego: wpis „Miasto i Gniazda” opisujący strukturę Miasta, Dystryktów i Gniazd. wcześniejsze rodzaje archiwów (`fabula`, `wskazowki`, `piosenka`, `przeciwnicy`, `akta`, `notatki`, `tozsamosc`) nie miały miejsca na taki materiał — `rozdzielDostawe` zatrzymywał się na nieznanej sekcji i cała dostawa pozostawała niezapisana. Zgodnie z ADR 0020 nowy rodzaj materiału wymaga jawnej decyzji: reguły w `src/lcdb/dostawa.js` i niniejszego ADR.
+Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore świata przedstawionego: wpis „Miasto i Gniazda” opisujący strukturę Miasta, Dystryktów i Gniazd. Wcześniejsze rodzaje archiwów (`fabula`, `wskazowki`, `piosenka`, `przeciwnicy`, `akta`, `notatki`, `tozsamosc`) nie miały miejsca na taki materiał — `rozdzielDostawe` zatrzymywał się na nieznanej sekcji i cała dostawa pozostawała niezapisana. Zgodnie z ADR 0020 nowy rodzaj materiału wymaga jawnej decyzji: reguły w `src/lcdb/dostawa.js` i niniejszego ADR.
 
 ## Decyzja
 
@@ -18,6 +18,8 @@ Dostawa LC_2_5 (2026-12-02) wniosła sekcję `--- ENCYKLOPEDIA ---` z torem lore
 Dostawa LC_2_6 przyniosła wpis encyklopedii **bez znacznika** — samodzielny blok `### Skrzydła` z samymi cytatami `> …`, po zestawieniu przeciwników oddzielonym zwykłym `---`. Rozpoznanie rozszerzone: blok `### Tytuł` (nie `### Etap`), którego cała treść to cytaty `> …`, też jest sekcją `encyklopedia` — dzięki temu miękka granica `---` rozdziela go od bloku przeciwników różnego rodzaju. Znacznik `--- ENCYKLOPEDIA ---` pozostaje preferowaną formą; obie formy trafiają do archiwum `…-encyklopedia.md` i na karty pojęć.
 
 Dostawa LC_2_7 (2026-12-03) potwierdza: hasło o organizacji — `### Lobotomy Corporation` — trafia na kartę, która jest właścicielem tematu (tu: frakcja `lobotomy-corporation`), a nie na pojęcie. Liczy się właściciel tematu, nie typ strony; bramka pokrycia sprawdza wszystkie karty bez względu na typ.
+
+Dostawa LC_2_10-11 (2026-12-04) przynosi **kilka haseł sklejonych w jednym bloku** — `### E.G.O` tuż nad `### Enkefalina`, bez znacznika i bez `---` między nimi. Blok jako całość nie rozpoznaje się jako encyklopedia (drugi nagłówek psuje regułę „samych cytatów”), więc rozdzielacz dostał ścieżkę ratunkową: sekcja `nieznany`, która składa się wyłącznie z ciągu `### Hasło` + cytatów `> …`, rozpada się na osobne sekcje `encyklopedia`, każde z własnym archiwum. Sekcje rozpoznane innym rodzajem (np. akta z wieloma blokami `###` po znaczniku) ścieżka omija.
 
 ## Konsekwencje
 

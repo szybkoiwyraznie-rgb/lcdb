@@ -2,7 +2,7 @@
 typ: anomalia
 slug: peccatulum-gulae
 tytul: Peccatulum Gulae
-streszczenie: Peccatulum obżarstwa z Bloku Anomalii krytycznych na pierwszym piętrze Filii D-02. Rozszarpuje zębami i goni po kąsanie. Pierwsza z trzech anomalii grzechu.
+streszczenie: Peccatulum obżarstwa z pierwszego i trzeciego piętra Filii D-02. Rozszarpuje zębami, ściga i kąsa. Pierwsza z trzech istot grzechu spotykanych w lochu.
 postacie: [dante, yuri]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
@@ -14,9 +14,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Gulae to pierwsza z trzech anomalii grzechu, które stawiają na swojej drodze [[etap-filia-d-02|Filia D-02]]. Pojawia się najpierw na piętrze 1, w Korytarzach izolatek: z pełną kartą wejściową, potem z jednym ciosem, na koniec z dwoma. Zawsze walczy w towarzystwie pozostałych Grzeszników i zawsze jako jedna z pierwszych przeszkód na piętrze. Znów wraca na piętrze 3, na Linii obrony 23-7, razem z dwiema siostrami grzechu.
+Peccatulum Gulae to pierwsza z trzech istot grzechu stających na drodze drużyny w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się najpierw na piętrze 1, w Korytarzu izolatek 1 (w trzech odmianach różniących się zestawem ciosów) oraz w Korytarzu izolatek 2 — już w parze z [[peccatulum-pigritiae|Peccatulum Pigritiae]] albo [[peccatulum-irae|Peccatulum Irae]]. Wraca na piętrze 3, na Linii obrony 23-7, znów u boku pozostałych dwóch Peccatulów.
 
-Opowieść stawia ją pod znakiem apetytu: Peccatulum Gulae to peccadillo obżarstwa, drobny grzeszek chciwości — po łacinie „grzeszek”, po polsku „obżarstwo”. To wróg, który dobiera się do tego, co zostanie na talerzu.
+Wszystkie jej ataki krążą wokół głodu: rozszarpywania zębami, pościgu i zachłannego posiłku.
 }}
 
 ## Ciosy
@@ -34,7 +34,7 @@ Wszystkie trzy nazwy krążą wokół jedzenia: rozszarpanie, pościg, posiłek 
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzach izolatek 1 i 2, trzykrotnie: z pełnym zestawem ciosów, potem z jednym ciosem, na koniec z dwoma; i ponownie na piętrze 3, na Linii obrony 23-7, z Peccatulum Pigritiae i Peccatulum Irae.
+- [[etap-filia-d-02|Filia D-02]] — na piętrze 1: w Korytarzu izolatek 1 (w obu częściach potyczki, w trzech odmianach ciosów) oraz w obu ścieżkach Korytarza izolatek 2 (raz z Peccatulum Pigritiae, raz z Peccatulum Irae); ponownie na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach u boku Peccatulum Pigritiae i Peccatulum Irae.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
@@ -45,6 +45,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
 }}
 
+{{kwerenda
+*Gula* to po łacinie gardło, paszcza, a także łakomstwo. Od niej pochodzi czasownik *gluttire* — połykać zachłannie. W teologii chrześcijańskiej *gula* (obżarstwo) jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="Seven deadly sins — Wikipedia" adres="https://en.wikipedia.org/wiki/Seven_deadly_sins" data="2026-12-03"}}
+}}
+
 {{model
-`Gulae` to dopełniacz łacińskiego `gula` — gardło, paszcza, chciwość. Peccatulum Gulae to więc „grzeszek gardła”, czyli po polsku grzech obżarstwa — jednego z siedmiu grzechów głównych. W kronice imię zapisujemy zawsze w mianowniku: Peccatulum Gulae.
+*Gulae* to dopełniacz łacińskiego *gula* — gardło, paszcza, łakomstwo. Peccatulum Gulae znaczy więc dosłownie „grzeszek gardła”, czyli obżarstwo — jeden z siedmiu grzechów głównych.
 }}

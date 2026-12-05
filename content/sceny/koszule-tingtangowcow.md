@@ -5,12 +5,13 @@ tytul: Koszule tingtangowców
 epizod: kanister-zyczen
 numer_sceny: "2-7"
 kolejnosc: 46
-streszczenie: "Przy wejściu do kasyna Grzesznicy stają twarzą w twarz z szefem gangu Tingtang; po walce Gregor pierwszy mówi wprost „jesteśmy z Limbus Company”, zdobyte koszule tingtangowców stają się przebraniem, a Effie powierza Dante'emu Kanister życzeń — Osobliwość J Corp., która pożera życzenia i magazynuje je jako energię. Saude dzieli role: tingtangowcy i krupierzy — i otwierają drzwi kasyna."
+streszczenie: "Przy wejściu do kasyna Grzesznicy pokonują szefa gangu Tingtang; po walce Gregor wreszcie mówi wprost „jesteśmy z Limbus Company”, zdobyte koszule tingtangowców stają się przebraniem, a Effie powierza Dantemu Kanister życzeń — narzędzie z zamkniętą Osobliwością J Corp., które pożera życzenia i magazynuje je jako energię w naklejkach-tatuażach. Saude dzieli role na tingtangowców i krupierów, po czym drużyna otwiera drzwi kasyna."
 zapis: rozgrywka/zapisy/2026-12-03-071-canto-ii-niekochajaca-etap-2-7.md
 postacie: [yi-sang, gregor, dante, saude, rodion, effie, ryoshu, hong-lu, ishmael]
 dzielnice: [dystrykt-10]
+miejsca: [wieza-samochodow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [moc-zyczen, zlote-galezie, osobliwosc]
 sekcje_analizy:
   - "Wejście do kasyna → Wejście do kasyna"
@@ -107,5 +108,13 @@ otworzyliśmy drzwi kasyna.
 {{opracowanie
 ### Wejście do kasyna
 
-Szef gangu Tingtang stawia Grzeszników przed wyborem: przeprosić albo odejść — Yi Sang proponuje mu „potulnie zdjąć z siebie ubranie”, a Dante przyznaje, że „chyba jeszcze nigdy tak bardzo nie chciał wygrać”. Po walce Gregor pierwszy raz mówi wprost „jesteśmy z Limbus Company” i od razu mu lżej. Zdobyte koszule tingtangowców stają się przebraniem: Ryōshū domaga się swojej, Hong Lu czuje się jak na planie filmu, Ishmael przyznaje tremę pod przykrywką. Effie wręcza Dante'emu Kanister życzeń — Osobliwość J Corp., która pożera życzenia i magazynuje je jako energię — z dwoma powodami: „przy stole do gry najważniejsza jest pokerowa twarz” i niejasne przeczucie, że Kierownik „jest chociaż trochę bardziej przydatny”. Saude dzieli role: „państwo są tingtangowcami, a my krupierami” — i otwierają drzwi kasyna ([[gang-tingtang|Gang Tingtang]]; [[osobliwosc|Osobliwość]]; [[dante|Dante]]; [[kanister-zyczen|Kanister życzeń]]).
+[[szef-gangu-tingtang|Szef gangu Tingtang]] każe intruzom grzecznie przeprosić i się wynieść, na co [[yi-sang|Yi Sang]] proponuje mu rozebranie się po dobroci („…Wyniesiemy się, jeśli zechce pan potulnie zdjąć z siebie ubranie.”), a wzięty za zboczeńca [[dante|Dante]] myśli w duchu: „…Chyba jeszcze nigdy tak bardzo nie chciałem wygrać.”. Po walce [[gregor|Gregor]] po raz pierwszy wypowiada pełną nazwę firmy („jesteśmy z Limbus Company.”), choć [[saude|Saude]] natychmiast odcina LCCB od Grzeszników. Zdobyte pod [[wieza-samochodow|wieżą z aut]], przesiąknięte potem i krwią koszule tingtangowców służą za przebranie: [[ryoshu|Ryōshū]] żąda od [[effie|Effiego]], by zamienił się z nią strojem („Zamień się ze mną. Dawaj.”), a gdy Saude prosi, by ktoś zamknął jej usta, Gregor ostrzega cicho: „…Jak ktoś jest gotów, że go potnie aż do żeber, to proszę bardzo.”. Na koniec Effie powierza Dantemu odebrany szefowi Kanister życzeń — pojemnik z zamkniętą [[osobliwosc|Osobliwością]] [[j-corp|J Corp.]], z którego wyciska się jednorazowe naklejki-tatuaże ze szczęściem — podając dwa powody: „Przy stole do gry najważniejsza jest pokerowa twarz.” (a z tarczy zegara nic nie wyczytają) oraz przeczucie, że Kierownik ma w sobie więcej pożytku niż jego podwładni („jesteś chociaż trochę bardziej przydatny niż ci twoi Grzesznicy”). Saude rozdziela role („A więc państwo są tingtangowcami, a my krupierami.”) i drużyna otwiera drzwi kasyna ([[gang-tingtang|Gang Tingtang]]; [[moc-zyczen|Moc Życzeń]]; [[kanister-zyczen|Kanister życzeń]]).
+}}
+
+{{model pewnosc=45 pytanie="Kim są ludzie z plotek o ludzkim zapachu, z którymi tingtangowcy mylą Grzeszników?"
+Gdy [[yi-sang|Yi Sang]] żąda od szefa gangu zdjęcia ubrania, [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] szepcze z odrazą: „Szefie… to chyba ci, o których krążą plotki… Co robią jakieś dziwne rzeczy z ludzkim zapachem…”, a sam [[szef-gangu-tingtang|Szef gangu Tingtang]] już wcześniej odróżnił przybyszów od dwóch znanych sobie rywali („Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…”). W Zaułkach Dystryktu 10 krąży więc pogłoska o jeszcze innej grupie bądź osobnikach polujących na cudze ubrania i zapach — być może kolejnym syndykacie Zaułków albo czymś pokrewnym [[anomalie|Anomaliom]]. Opowieść nie wyjaśnia jeszcze źródła tej plotki.
+}}
+
+{{model pewnosc=70 pytanie="Dlaczego Effie każe Dantemu przykleić naklejkę życzeń jeszcze przed wejściem do kasyna?"
+[[saude|Saude]] wyraźnie zaznacza, że wyciśnięta z Kanistra życzeń naklejka-tatuaż jest jednorazowa („Mamy jednorazową naklejkę-tatuaż, po której przyklejeniu szczęście rośnie jak na drożdżach.”), a sam [[effie|Effie]] tłumaczy wybór [[dante|Dantego]] tym, że na najwyższym piętrze przy stole do gry przyda się jego zegarowa „pokerowa twarz”. Zaraz potem każe mu jednak nakleić życzenia już pod drzwiami („Przyklej to sobie na ręce. Przez chwilę będziesz największym szczęściarzem na świecie.”). Najpewniej zakładał, że naklejka zacznie działać dopiero przy stole, w którym Dante postawi zakład — nie przewidując, że w jaskrawym kasynie pierwszy przypadkowy kontakt z grą uruchomi zgromadzone szczęście od razu.
 }}

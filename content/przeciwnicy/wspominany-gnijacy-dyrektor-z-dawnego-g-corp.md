@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: wspominany-gnijacy-dyrektor-z-dawnego-g-corp
 tytul: Wspominany gnijący dyrektor z dawnego G Corp.
-streszczenie: Wspominany gnijący dyrektor z dawnego G Corp. z piętra wspomnień Filii D-02. Wydaje rozkazy i bije falą mentalną. Pierwszy z dwóch dyrektorów Canto I.
+streszczenie: Wspominany gnijący dyrektor z dawnego G Corp. z trzeciego piętra Filii D-02. Wydaje rozkazy i bije falą mentalną. Drugi z dwóch dyrektorów spotykanych w filii.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze, g-corp]
 postacie: [tomah]
@@ -13,9 +13,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanych weteranów na piętrze wspomnień w etapie [[etap-filia-d-02|Filia D-02]]. Ma dwa ciosy więcej niż jego podwładni: wydaje rozkazy i atakuje falą mentalną. Wcześniej nie staje — dyrektor pojawia się dopiero tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy.
+Wspominany gnijący dyrektor z dawnego G Corp. przewodzi wspominanym weteranom na trzecim piętrze w etapie [[etap-filia-d-02|Filia D-02]], w scenerii odtwarzanej na Linii obrony 23-7. Ma więcej ciosów niż jego podwładni: wydaje rozkazy i atakuje falą mentalną.
 
-„Wspominany gnijący” znaczy tyle, co „przywoływany z pamięci w stanie rozkładu”: dyrektor pamięta się jako dyrektor, ale ciało gnije. Po nim na tym samym piętrze walczy [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] — ten już nie gnije.
+„Wspominany gnijący” znaczy tyle, co przywołany z cudzej pamięci w stanie rozkładu: dyrektor zachował dowódczy ton, ale jego ciało gnije. Wcześniej, na drugim piętrze filii, stawał żywy [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]].
 }}
 
 ## Ciosy
@@ -26,9 +26,9 @@ Wspominany gnijący dyrektor z dawnego G Corp. to przywódca trójki wspominanyc
 - **Fala mentalna** — uderzenie, jedna moneta.
 - **Rozkaz obrony** — uderzenie, jedna moneta.
 - **Twardość** — obrona (blok), jedna moneta.
-- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Skorodowane wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 
-Dyrektor nic nie robi sam: najpierw każe swoim zasłaniać siebie, potem każe atakować. Fala mentalna to jedyny cios bez rozkazu.
+Dyrektor polega na podwładnych: każe im zasłaniać siebie i nacierać. Fala mentalna to jedyny cios poza zawodzeniem, w którym uderza bez wydawania rozkazu.
 }}
 
 ## Starcia
@@ -36,7 +36,7 @@ Dyrektor nic nie robi sam: najpierw każe swoim zasłaniać siebie, potem każe 
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze wspomnień, przed Wspominanym zrozpaczonym, zbłąkanym i skorodowanym weteranami.
+- [[etap-filia-d-02|Filia D-02]] — na piętrze 3, na Linii obrony 23-7, razem ze Wspominanym zrozpaczonym, zbłąkanym i skorodowanym weteranami.
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
@@ -44,5 +44,5 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 ## Nazwa
 
 {{opracowanie
-„Wspominany gnijący” to stan: dyrektor przywoływany z pamięci i gnijący na oczach pamiętającego. „Z dawnego G Corp.” wskazuje na korporację, która już nie istnieje w tej formie — dyrektor jest jej reliktom, tak jak [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]], który walczy na tym samym piętrze.
+„Wspominany gnijący” opisuje widmo z wojennej pamięci, gnijące w oczach wspominającego. „Z dawnego G Corp.” wskazuje na korporację, która upadła — dyrektor jest jej reliktem, podobnie jak [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] spotkany piętro wyżej przed zejściem w głąb lochu.
 }}

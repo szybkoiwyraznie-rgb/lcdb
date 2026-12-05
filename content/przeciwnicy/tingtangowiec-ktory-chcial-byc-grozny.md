@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: tingtangowiec-ktory-chcial-byc-grozny
 tytul: Tingtangowiec, który chciał być groźny
-streszczenie: Tingtangowiec, który chciał być groźny — wraca na Ulicę Lombardów pomścić najmłodszego braciszka z guzem na czole i grozi Grzesznikom, że „rodzina” im na to nie pozwoli. Bije Zamachem i Podłym uderzeniem, a Małym życzeniem dobija.
+streszczenie: "Tingtangowiec, który chciał być groźny — szeregowiec gangu Tingtang ścigający Grzeszników od Ulicy Lombardów aż po wieżę z aut. Bije Zamachem, Podłym uderzeniem i Małym życzeniem."
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]
 postacie: [outis]
@@ -13,7 +13,7 @@ utworzono: 2026-12-02
 ## Opis
 
 {{opracowanie
-Jeden z Tingtangowców, którzy wracają na Ulicę Lombardów po wybryku Don Quixote. Otwiera zemstę okrzykiem „Gnoje!! Stać mi tam, ale już!” i żąda satysfakcji za „najmłodszego braciszka” z guzem na czole — to jego wersja honoru rodziny, którą Ishmael rozbija zdaniem o więzi, której nie ma. Należy do gangu, który wylicytował kasyno razem z trzema innymi Syndykatami ([[gang-tingtang|Gang Tingtang]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[ishmael|Ishmael]]).
+Jeden z ludzi gangu Tingtang, którzy ruszają w pościg za drużyną na Ulicy Lombardów po wybryku [[don-quixote|Don Quixote]], gdy [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]] żąda odwetu za „najmłodszego braciszka” z guzem na czole. Należy do jednego z czterech Syndykatów, które wspólnie wylicytowały kasyno, i staje na drodze Grzeszników we wszystkich czterech potyczkach z gangiem w Zaułkach Dystryktu 10 ([[gang-tingtang|Gang Tingtang]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[ishmael|Ishmael]]).
 }}
 
 ## Ciosy
@@ -23,7 +23,7 @@ Jeden z Tingtangowców, którzy wracają na Ulicę Lombardów po wybryku Don Qui
 - **Podłe uderzenie** — uderzenie, dwie monety.
 - **Małe życzenie** — uderzenie, jedna moneta.
 
-Trzy ciosy to repertuar kogoś, kto chciał być groźny i musiał się tego nauczyć.
+Trzy ciosy to repertuar kogoś, kto chciał być groźny i podpiera się naklejką życzeń.
 }}
 
 ## Starcia
@@ -31,25 +31,16 @@ Trzy ciosy to repertuar kogoś, kto chciał być groźny i musiał się tego nau
 ### Canto II
 
 {{opracowanie
-- [[zemsta-tingtangowcow|Zemsta Tingtangowców]] — w jednym spotkaniu na Ulicy Lombardów: dwóch w szeregu i jeden jako wsparcie przy pozycji 7.
+- [[wszy|Wszy]] — na Ulicy Lombardów ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]): dwóch na początku potyczki i dwóch kolejnych jako wsparcie.
+- [[jestesmy-z-limbu|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): czterech na początku potyczki.
+- [[wieza-z-aut|Wieża z aut]] — na złomowisku ze spiętrzonymi samochodami ([[wejscie-do-kasyna|Wejście do kasyna]]): dwóch na początku i jeden jako wsparcie.
+- [[kanister-zyczen|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): jeden na początku i dwóch jako wsparcie u boku [[szef-gangu-tingtang|Szefa gangu Tingtang]].
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Chciał być groźny” to życzeniowe imię własne: przydomek mówi o ambicji, nie o skutku. W tym samym starciu Ishmael rozbija całą groźbę „rodziny” jednym zdaniem, a Outis każe Grzesznikom traktować zbirów jak wszy — groźny chciał, a wyszło, jak wyszło.
-}}
-
-{{opracowanie
-- [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]] — jeden w szeregu i dwóch jako wsparcie przy pozycji 8; trzeci z szeregu pada od Ryōshū.
-}}
-
-{{opracowanie
-- [[wejscie-do-kasyna|Wejście do kasyna]] — przy wejściu do kasyna: dwóch w szeregu i jeden jako wsparcie, wszyscy przy pozycji 9.
-}}
-
-{{opracowanie
-- [[koszule-tingtangowcow|Koszule tingtangowców]] — przy wejściu do kasyna: jeden w szeregu i dwóch jako wsparcie, wszyscy przy pozycji 11.
+„Chciał być groźny” brzmi jak ironiczna metryczka: przydomek mówi o ambicji, nie o skutku. W pierwszym starciu [[ishmael|Ishmael]] kwituje gangsterskie gadanie o „rodzinie” jako wyciskanie więzi, której nie ma, a [[outis|Outis]] w ogóle ignoruje zbirów, rozliczając w ich obecności agentów LCCB.
 }}
 
 

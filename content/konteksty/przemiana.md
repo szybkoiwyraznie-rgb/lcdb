@@ -62,3 +62,24 @@ Gregor Samsa staje się owadem raz, jednego ranka. Gregor z autobusu zmienia si�
 {{opracowanie
 W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregor]] opowiada koszmar. Zaczyna jak Kafka: „Miałem chyba kiedyś niespokojny, koszmarny sen”. Kończy zdaniem, które przypomina otwarcie noweli: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. U Kafki ojciec rzuca w syna jabłkami. W koszmarze Gregora z autobusu musiał on przeciąć kołyszące się jabłko, a po operacji usłyszał, że ma odtąd „Kroić jabłka, które masz przed sobą” ([[kroje-jablka|Kroję jabłka]]).
 }}
+
+## Ojciec i syn
+
+{{kwerenda
+Hermann Kafka (1852–1931) był ojcem Franza Kafki, praskim kupcem galanteryjnym. Surowy i autorytatywny, był dla syna postacią dominującą. Franz opisał go w *Liście do ojca* (*Brief an den Vater*, 1919), nigdy nie wysłanym. {{zrodlo tytul="Franz Kafka — Wikipedia" adres="https://en.wikipedia.org/wiki/Franz_Kafka" data="2026-12-03"}}
+}}
+
+{{dostawa
+:::zapis
+**Hermann:** Dbasz o mój prezent, synu?
+**Hermann:** Nie dałam ci go po to, żebyś skończył w takim stanie.
+:::
+}}
+
+{{opracowanie
+Na Linii obrony [[hermann|Hermann]] zwraca się do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” ([[prezent-dla-syna|Prezent dla syna]]). Imię ojca Kafki nosi tu kobieta, dyrektorka, która mówi do Gregora jak matka. W noweli ojciec jest tym, który rzuca w syna jabłkami; w koszmarze Gregora z autobusu jabłka kroi on sam.
+}}
+
+{{model
+Hermann Kafka był ojcem, autorytatywnym kupcem, do którego syn pisał list, którego nigdy nie wysłał. Hermann z opowieści to kobieta, która nazywa Gregora „synu” i mówi o prezencie jak o własnym dziele. Ojciec z noweli staje się tu matką, a syn — obdarowanym.
+}}

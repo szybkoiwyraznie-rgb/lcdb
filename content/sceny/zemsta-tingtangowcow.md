@@ -5,9 +5,9 @@ tytul: Zemsta Tingtangowców
 epizod: wszy
 numer_sceny: "2-4"
 kolejnosc: 43
-streszczenie: "Zbirzy Tingtang wracają na Ulicę Lombardów pomścić najmłodszego brata z guzem na czole. Outis wygłasza monolog, który daje etapowi tytuł — „traktowaliście nas jak bezużyteczne wszy” — i o odpadach, które nie ulegną utylizacji, Ishmael podsumowuje ją zdaniem, że i tak ma ich za śmieci, a gdy broń wychodzi z pazuch, Dante każe iść na zewnątrz."
+streszczenie: "Ludzie z gangu Tingtang gonią drużynę na Ulicy Lombardów, by pomścić najmłodszego braciszka z guzem na czole, a okoliczne lombardy zamykają drzwi. Outis zwraca się do Effiego i Saude tyradą o „bezużytecznych wszach” oraz odpadach, które nie ulegną utylizacji, Ishmael kwituje, że i tak ma ich za śmieci, po czym Outis melduje nadejście nieprzyjaciela."
 zapis: rozgrywka/zapisy/2026-12-02-062-canto-ii-niekochajaca-etap-2-4.md
-postacie: [tingtangowiec-zgrywajacy-twardziela, ishmael, effie, outis, gregor, sinclair]
+postacie: [dante, tingtangowiec-zgrywajacy-twardziela, ishmael, effie, outis, gregor, sinclair]
 dzielnice: [dystrykt-10]
 miejsca: [ulica-lombardow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
@@ -70,17 +70,17 @@ Nawet Effie zbiła z tropu ta pewna siebie postawa Outis.
 {{opracowanie
 ### Ulica Lombardów
 
-Tingtangowiec zgrywający twardziela wraca z kompanem po zemstę za „najmłodszego braciszka” i urządza Grzesznikom rozprawę: „Myślicie, płotki, że ruszycie naszą rodzinę i ujdzie wam to na sucho?”. Lombardy na ulicy już pozamykały drzwi, żeby nie dać się wciągnąć w zamieszanie — dokładnie tak, jak przewidziała Saude ([[gang-tingtang|Gang Tingtang]]; [[saude|Saude]]).
+Tingtangowiec zgrywający twardziela wraca z kompanem po zemstę za najmłodszego braciszka z guzem na czole („Nasz kochany najmłodszy braciszek ma przez was guza na czole!”) i urządza Grzesznikom rozprawę: „Myślicie, płotki, że ruszycie naszą rodzinę i ujdzie wam to na sucho?”. Lombardy na ulicy już pozamykały drzwi, żeby nie dać się wciągnąć w zamieszanie — dokładnie tak, jak przewidziała Saude ([[gang-tingtang|Gang Tingtang]]; [[saude|Saude]]).
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] rozbiera „rodzinę” na czynniki pierwsze („Bo muszą jakoś wycisnąć więź, której nie ma?”), [[effie|Effie]] łapie się za czoło („Mój Boże… Tego nie było w planie…”), a Outis zaczyna monolog, który daje etapowi tytuł: „Ej, wy dwoje, do tej pory traktowaliście nas jak bezużyteczne wszy, co?”. Wylicza, że to właśnie ich dział dostał „doniosłe zadanie odbijania Złotych Gałęzi”, że Kierownik „wskrzesza, który leczy niemal do nieśmiertelności” i że „wystarczylibyśmy we dwoje” — kończąc kalkulację zdaniem, że „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady” ([[zlote-galezie|Złote Gałęzie]]; [[outis|Outis]]).
+[[ishmael|Ishmael]] rozbiera „rodzinę” na czynniki pierwsze („Bo muszą jakoś wycisnąć więź, której nie ma?”), [[effie|Effie]] łapie się za czoło („Mój Boże… Tego nie było w planie…”), a [[outis|Outis]] zwraca się wprost do dwójki z LCCB monologiem, który nadaje etapowi tytuł: „Ej, wy dwoje, do tej pory traktowaliście nas jak bezużyteczne wszy, co?”. Przypomina im, że to właśnie dział LCB dostał „doniosłe zadanie odbijania Złotych Gałęzi”, że Kierownik „posiada zdolność wskrzeszania, która leczy niemal do nieśmiertelności”, i że „wystarczylibyśmy we dwoje” — po czym kończy kalkulację zdaniem: „odpady nie ulegną utylizacji. Odrodzą się po prostu jako te same odpady.” ([[zlote-galezie|Złote Gałęzie]]; [[lcc|LCC]]).
 }}
 
-{{model pewnosc=45 pytanie="Czy Outis naprawdę uważa Grzeszników za odpady?"
-Sama używa metafory bez wahania: „choć zgadzam się, że cała reszta to odpady zamarynowane w ściekach”, a Ishmael odczytuje to wprost: „koniec końców i tak masz nas za śmieci”. Przeciw: to monolog skierowany do zbirów, którzy nazwali Grzeszników wsami — broni działu („czemu to właśnie nasz dział dostał doniosłe zadanie”), kończy pytaniem o gotowość Kierownika, a w Canto I stanęła przed Vergiliusem w obronie Kierownika. To strategia przed walką, nie wyrok o zespole.
+{{model pewnosc=45 pytanie="Czy Outis naprawdę uważa pozostałych Grzeszników za odpady?"
+Sama używa tej metafory bez mrugnięcia okiem: „Choć zgadzam się, że cała reszta to odpady zamarynowane w ściekach…”, a [[gregor|Gregor]] i [[sinclair|Sinclair]] od razu wytykają, że tylko ona tak na nich patrzy; Ishmael podsumowuje to wprost: „koniec końców i tak masz nas za śmieci”. Przeciw: tyrada jest wymierzona w Effiego i Saude („Ej, wy dwoje”), żeby zbić ich z pantałyku i przypomnieć im o wyjątkowej roli LCB oraz mocy [[dante|Dantego]], a kończy się żołnierskim meldunkiem: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?”. Brutalne porównanie służy tu pokazaniu, że drużyny Dantego nie da się wyeliminować w walce na wyniszczenie.
 }}
 
-{{model pewnosc=35 pytanie="Czy Ishmael słusznie podsumowuje Outis słowami „i tak masz nas za śmieci”?"
-Wypowiedź Outis dosłownie dzieli świat na odpady i zwycięzców, a Ishmael tylko odczytuje to, co padło. Przeciw: monolog zaczyna się od „traktowaliście nas jak bezużyteczne wszy” — czyli od pomsty za Grzeszników, nie za siebie — i kończy rozkazem gotowości: „Nadciąga nieprzyjaciel. Czy jest pan gotów, Kierowniku?”.
+{{model pewnosc=35 pytanie="Czy Outis przecenia własną samowystarczalność u boku Kierownika?"
+Deklaruje bez cienia wątpliwości: „Ja nie zaznałam w życiu ani jednej porażki”, dodając, że z mocą wskrzeszania Dantego „wystarczylibyśmy we dwoje”, a „Ten typ, Vergilius, najwyraźniej ma inne zdanie…”. Przeciw: w filii D-02 ginęła i stawała w szeregu na równi z resztą oddziału, a jej przechwałka przed LCCB ma przede wszystkim podbudować autorytet Kierownika i odeprzeć pogardę agentów Działu Sprzątania.
 }}

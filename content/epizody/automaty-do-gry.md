@@ -5,7 +5,7 @@ tytul: Automaty do gry
 rozdzial: canto-ii-niekochajaca
 kolejnosc: 8
 rodzaj: glowny
-status: w-toku
+status: rozegrane
 sceny: [jackpot-w-kasynie]
 postacie: [don-quixote, gregor, ishmael, dante, saude, effie, rodion, heathcliff, faust, ryoshu]
 dzielnice: [dystrykt-10]
@@ -24,5 +24,11 @@ utworzono: 2026-12-03
 }}
 
 {{opracowanie
-Po wielu perypetiach Grzesznicy wchodzą do kasyna z mocnym postanowieniem udawania tingtangowców — i na pierwszym poziomie plan się sypie: Dante przypadkowo wygrywa jackpot, ochroniarze J Corp. ruszają na Grzeszników, a Ryōshū okazuje się jedyną bez przebrania. Faust uznaje, że „brak planu staje się planem”, i Dante wydaje wyrok: „Idziemy zabijać i ginąć”. Etap otwiera walkę na Automatach do gry i zostaje otwarty ([[jackpot-w-kasynie|Jackpot w kasynie]]; [[zlote-galezie|Złote Gałęzie]]; [[dante|Dante]]).
+W Etapie 2-8 drużyna wchodzi na pierwszy poziom kasyna w koszulach tingtangowców, podczas gdy [[saude|Saude]] i [[effie|Effie]] z [[rodion|Rodion]] idą wymienić żetony w przebraniach krupierów. Zanim tamci wrócą, plan znów obraca się w gruzy: w automacie z pozostawioną grą ktoś wrzuca monetę i odchodzi, a [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]], naciska przycisk i rozbija główną wygraną; ochroniarze kasyna dostrzegają [[ryoshu|Ryōshū]], która w ogóle się nie przebrała. [[faust|Faust]] ogłasza, że „brak planu staje się planem”, i Kierownik wydaje rozkaz do walki: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+W sali automatów do gry na Grzeszników ruszają strażnicy sali: najpierw trzej [[wyprezony-ochroniarz-kasyna|Wyprężeni ochroniarze kasyna]], a w charakterze wsparcia dwaj kolejni Wyprężeni oraz dwaj [[pewny-siebie-ochroniarz-kasyna|Pewni siebie ochroniarze kasyna]].
 }}

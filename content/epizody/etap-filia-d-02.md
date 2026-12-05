@@ -36,7 +36,7 @@ Potem Grzesznicy trafiają na stworzenia, których Yuri „nigdy” nie widział
 }}
 
 {{opracowanie
-W tej części drogi [[meursault|Meursault]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada: „Zgodnie z przepisami”.
+W tej części drogi [[meursault|Meursault]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-meursault|Grzesznik LCB]]. Na każde polecenie odpowiada: „Zgodnie z przepisami.”.
 }}
 
 {{opracowanie
@@ -48,7 +48,7 @@ Po walce Faust tłumaczy, że Anomalie osłabia [[tlumienie-qliphoth|Tłumienie 
 }}
 
 {{opracowanie
-W tej części drogi [[hong-lu|Hong Lu]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. Na każdą porażkę odpowiada: „Tak bywa”.
+W tej części drogi [[hong-lu|Hong Lu]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|Grzesznik LCB]]. Na każdą porażkę odpowiada: „Tak bywa.”.
 }}
 
 {{opracowanie
@@ -64,7 +64,7 @@ Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex w 
 }}
 
 {{opracowanie
-W tej części drogi Heathcliff przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Z Kierownikiem chce rozmawiać tylko „na pięści”.
+W tej części drogi Heathcliff przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|Grzesznik LCB]]. Z Kierownikiem chce rozmawiać tylko „na pięści”.
 }}
 
 {{opracowanie
@@ -72,17 +72,21 @@ Piętro niżej [[gregor|Gregor]] słyszy coś, czego nie słyszą inni, i otwier
 }}
 
 {{opracowanie
-W tej części drogi [[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Wroga, który pada, żegna słowami: „Idzie na dno”.
+W tej części drogi [[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|Grzesznik LCB]]. Wroga, który pada, żegna słowami: „Idzie na dno.”.
+}}
+
+{{opracowanie
+We wspomnieniu ulicy po wojnie owadzia ręka Gregora sama przebija gardło Życzliwego obywatela, a po odcięciu odrasta na nowo ([[wojna-sie-skonczyla|Wojna się skończyła]]). Olbrzymia dłoń z nieba rozgniata oddział, aż Gregor przestaje się opierać narzuconym wyborom ([[ratujcie-mnie|Ratujcie mnie]]). Przed izolatką ze Złotą Gałęzią [[zloty-jablko|Złote Jabłko]] pożera Yuri jednym kęsem ([[jednym-kosem|Jednym kęsem]]). Po rozbiciu potwora wyłania się fałszywy ogryzek z głową Yuri; jej głowa spada jednak z obcego cięcia, a z ust wypada Złota Gałąź, którą przejmuje [[hermann|Hermann]] w towarzystwie [[gubo|Gubo]] i [[jia-huan|Jia Huana]] ([[prezent-dla-syna|Prezent dla syna]]). W drodze powrotnej Outis broni Dantego przed Vergiliusem, a Gregor zawiesza przy szybie Mephistophelesa maskę przeciwgazową jako „pamiątkę po dwóch osobach” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Przeciwnicy
 
 {{opracowanie
-Filii D-02 prowadzi przez loch po kolei: trzy piętra, a na każdym kilka sektorów. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie walki muszą się odbyć.
+Filia D-02 prowadzi przez trzy piętra podziemi, podzielone na kolejne sektory. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie potyczki muszą się odbyć.
 }}
 
 {{opracowanie
-Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — tych samych weteranów, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
 }}
 
 {{opracowanie
@@ -90,10 +94,10 @@ Na drugim piętrze, w Poczekalni dla personelu, czeka [[dyrektor-z-dawnego-g-cor
 }}
 
 {{opracowanie
-Na trzecim piętrze, na Linii obrony 23-7, walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] razem z [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem z dawnego G Corp.]]. Wśród nich dochodzą jeszcze Zgorzkniały i Zahartowany weterani z niższych pięter. W sektorach anomalii znów grasują wszystkie trzy Peccatula, a na samym końcu Linii obrony stoi [[zloty-jablko|Złote Jabłko]] — ostatni boss lochu. Tuż dalej słychać głos żołnierza zmiażdżonego pod gruzem, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”
+Na trzecim piętrze, na Linii obrony 23-7, walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] razem ze [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem z dawnego G Corp.]]. Wśród nich dochodzą jeszcze Zgorzkniały i Zahartowany weterani z wyższych pięter. W sektorach anomalii znów grasują wszystkie trzy Peccatula, a na samym końcu Linii obrony stoi [[zloty-jablko|Złote Jabłko]] — Anomalia strzegąca Złotej Gałęzi. Po drodze w gruzach słychać też głos zmiażdżonego żołnierza, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”.
 }}
 
-## Pieśń Credit
+## Pieśń końcowa
 
 {{dostawa
 :::zapis

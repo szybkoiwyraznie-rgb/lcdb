@@ -53,16 +53,21 @@ W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli 
 ### Canto II
 
 {{opracowanie
-W lombardzie, gdy właściciel opowiada o grupie „Jurodiwi”, dopowiada za niego jedno słowo, którego staruszku nie umiał znaleźć: „Redystrybucja bogactwa”. Jego jedna kwestia w Canto II jest definicją cudzej idei — i to ona trafia do kroniki obok planu LCC ([[jurodiwi|Jurodiwi]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
+W lombardzie, gdy właściciel opowiada o grupie [[jurodiwi|Jurodiwych]], dopowiada za niego ścisłe pojęcie, którego staruszek nie potrafił nazwać: „Redystrybucja bogactwa.” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 {{opracowanie
-W Zaułkach pyta, czy wytrącanie przeciwnika z równowagi ma jakiś sens, i zamyka kwestią, czy „to było już wszystko”. Przy planie Saude godzi się na przebranie, jeśli tylko nie trzeba będzie kłamać ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[saude|Saude]]).
+W Zaułkach na niekończące się potyczki z ludźmi gangu podsuwa rzeczowy wniosek: „Rozwiązanie jest proste. Każdej organizacji wystarczy rozbić łeb, a mięso, które go dźwigało, runie.” — co od razu przypada do gustu [[heathcliff|Heathcliffowi]] ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[gang-tingtang|Gang Tingtang]]).
 }}
 
 {{opracowanie
-Przy wejściu do kasyna ogranicza się do jednego słowa: „Ponuro” ([[wejscie-do-kasyna|Wejście do kasyna]]).
+Na widok spiętrzonych wraków samochodów ogranicza się do jednego słowa: „Ponuro.” ([[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
+
+{{opracowanie
+Dopowiada za protezowego szefa: „Skąd to wiedziałaś? Z protezy całego ciała nie da się odczytać nawet wyrazu twarzy.”, a o aktorstwie [[gregor|Gregora]] tylko: „Propaganda. Niestety nie chwyciła.” ([[kawalek-papieru|Kawałek papieru]]).
+}}
+
 
 ## Relacje
 

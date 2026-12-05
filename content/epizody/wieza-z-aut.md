@@ -5,12 +5,13 @@ tytul: Wieża z aut
 rozdzial: canto-ii-niekochajaca
 kolejnosc: 6
 rodzaj: glowny
-status: w-toku
+status: rozegrane
 sceny: [wejscie-do-kasyna]
 postacie: [don-quixote, sinclair, yi-sang, meursault, rodion, outis, saude, effie, gregor]
-dzielnice: [dystrykt-10]
+dzielnice: [dystrykt-10, zaulki]
+miejsca: [wieza-samochodow]
 frakcje: [limbus-company, j-corp, lcc, gang-tingtang]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [moc-zyczen, zlote-galezie]
 tagi: [zaulki, tingtang, kasyno]
 utworzono: 2026-12-03
@@ -24,5 +25,11 @@ utworzono: 2026-12-03
 }}
 
 {{opracowanie
-Plan B rusza: Grzesznicy idą po Moc Życzeń do wieży z aut — dawnego wejścia do kasyna i trampoliny, z której gang Tingtang wybił się na handel używanymi autami. Na miejscu czeka ich stos samochodów z listami od rodzin, rozmowa o ostatnim przystanku hazardzistów i Tingtangowiec nielubiący fasoli, który wzywa ich do odpowiedzi. Don Quixote kończy przedstawienie zdaniem „Jesteśmy z Limbu…!” ciszą i pytaniem „Czemu nie kończysz?!” — etap zawiesza się na progu kolejnej walki ([[wejscie-do-kasyna|Wejście do kasyna]]; [[skarb-u-kresu-piekla|Skarb u kresu piekła]]; [[moc-zyczen|Moc Życzeń]]).
+W Etapie 2-6 oddział przebija się przez ludzi [[gang-tingtang|gangu Tingtang]] do [[wieza-samochodow|wieży z aut]] — spiętrzonych wraków samochodów, które [[effie|Effie]] określa mianem: „Ostatni przystanek hazardzistów”, oraz trampoliny, z której gang wybił się na handlu używanymi autami. Po walce Grzesznicy oglądają listy pożegnalne zostawione na karoseriach, [[rodion|Rodion]] ucina pytania [[gregor|Gregora]] o swoją przeszłość ([[przeszlosc-rodion|Co Rodion zostawiła w J Corp.?]]), a kolejny tingtangowiec pyta przybyszów, skąd się tu wzięli. [[don-quixote|Don Quixote]] urywa okrzyk „Jesteśmy z Limbu…!” w pół słowa, wprawiając samego zbira w konsternację („Czemu nie kończysz?!”) ([[wejscie-do-kasyna|Wejście do kasyna]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]; [[moc-zyczen|Moc Życzeń]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+W starciu przy wieży z aut przeciwko Grzesznikom stają wszystkie trzy znane rodzaje szeregowych członków gangu: najpierw po jednym [[tingtangowiec-nielubiacy-fasoli|Tingtangowcu nielubiącym fasoli]] i [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcu, który chciał być groźny]] oraz dwóch [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowców z wiejskim akcentem]], a w charakterze wsparcia kolejna szóstka z tych samych grup.
 }}

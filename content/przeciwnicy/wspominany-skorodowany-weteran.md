@@ -23,7 +23,7 @@ Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapi
 {{opracowanie
 - **Zamach** — cięcie, dwie monety.
 - **Rozpłatanie** — cięcie, jedna moneta.
-- **Skorodowane wzmocnione ciało** — na początku tury, gdy jest mocno ranny, leczy się.
+- **Skorodowane wzmocnione ciało** — gdy jest mocno ranny, stopniowo odzyskuje siły.
 }}
 
 ## Starcia
