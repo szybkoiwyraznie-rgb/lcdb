@@ -28,4 +28,5 @@ Propozycja [[gregor|Gregora]] — „Nie chodzi nam o pieniądze z tego skarbca�
 
 {{opracowanie
 - [[kawalek-papieru|Kawałek papieru]] — w celi kopalni poziomu -1 liczy dług w ahnach, dopóki [[ryoshu|Ryōshū]] nie zagrozi „P.W.P.P.”; nie odpowiada na propozycję wykupienia, a fatalne aktorstwo Gregora kończy się otwarcem klatek przez rozzłoszczonych strażników.
+- [[przypadek-i-tyle|Przypadek i tyle]] — liczy dalej („…Czterdzieści siedem milionów dziewięćset…”), a dłużnicy „po prostu w milczeniu machali dalej kilofami: zostało im jeszcze 47 900 000 uderzeń”.
 }}

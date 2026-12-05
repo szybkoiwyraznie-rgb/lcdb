@@ -168,7 +168,7 @@ Pożycza [[rodion|Rodionie]] swoje miejsce przy stole: to ona wchodzi do sali pr
 }}
 
 {{opracowanie
-Winda zdejmuje z niego „rolę szefa”: przyznaje, że „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa…”, a gdy [[rodion|Rodion]] wyjawia przepis na wiarę, pyta szczerze: „Rodia… chyba nie traktujesz tak wszystkiego, co ja mówię?” O [[sonya|Sonyi]]: „Jak na przyjaciela z rodzinnych stron coś między wami dziwnie zgrzytało.” Za kratami kopalni pyta wprost: „Myśleli, że da się oswajać Anomalie?” ([[kawalek-papieru|Kawałek papieru]]; [[peccatulum-irae|Peccatulum Irae]]).
+Winda zdejmuje z niego „rolę szefa”: przyznaje, że „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa…”, a gdy [[rodion|Rodion]] wyjawia przepis na wiarę, pyta szczerze: „Rodia… chyba nie traktujesz tak wszystkiego, co ja mówię?” O [[sonya|Sonyi]]: „Jak na przyjaciela z rodzinnych stron coś między wami dziwnie zgrzytało.” Za kratami kopalni pyta wprost: „Myśleli, że da się oswajać Anomalie?” ([[kawalek-papieru|Kawałek papieru]]; [[peccatulum-irae|Peccatulum Irae]]). Po walce „Wykorzystaliśmy zamieszanie i zeszliśmy niżej.”, a [[rodion|Rodion]] kwituje: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
 }}
 
 

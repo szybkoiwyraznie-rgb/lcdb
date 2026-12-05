@@ -144,7 +144,7 @@ Wysyła drużynę na najwyższe piętro z „pokerową twarzą”: „Tak napraw
 }}
 
 {{opracowanie
-Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.”
+Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.” Na zejście niżej kwituje z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
 }}
 
 

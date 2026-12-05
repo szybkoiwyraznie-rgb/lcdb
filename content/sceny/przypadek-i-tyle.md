@@ -1,0 +1,44 @@
+---
+typ: scena
+slug: przypadek-i-tyle
+tytul: Przypadek i tyle
+epizod: filia-j-03
+numer_sceny: "2-19b"
+kolejnosc: 59
+streszczenie: "Dłużnicy „po prostu w milczeniu machali dalej kilofami: zostało im jeszcze 47 900 000 uderzeń”, a zamieszanie pozwala oddziałowi zejść niżej. Gregor: „Wychodzi na to, że dłużnicy nam pomogli.”, Rodion kwituje z obojętną miną: „Przypadek i tyle.”"
+zapis: rozgrywka/zapisy/2026-12-05-100-canto-ii-niekochajaca-etap-2-19.md
+postacie: [dante, rodion, gregor, dluznik-zakladnik]
+dzielnice: [dystrykt-10]
+miejsca: [kopalnia-pod-kasynem-poziom-1]
+frakcje: [limbus-company, j-corp]
+watki: [skarb-u-kresu-piekla]
+sekcje_analizy:
+  - "Przypadek i tyle → Przypadek i tyle"
+tagi: [kasyno, j-corp, canto-ii, rodion]
+utworzono: 2026-12-05
+---
+
+## Treść sceny
+
+{{dostawa
+### Przypadek i tyle
+
+:::zapis
+**Wyprężony ochroniarz kasyna** (*Kasyno J Corp.*): Z-zaraz… czemu one idą w tę stronę? Stać! Stać, mówię!
+**Wyprężony ochroniarz kasyna:** Z-zdejmijcie je ze mnie! Szybko!
+**Dłużnik-zakładnik** (*Kasyno J Corp.*): …Czterdzieści siedem milionów dziewięćset…
+Dłużnicy po prostu w milczeniu machali dalej kilofami: zostało im jeszcze 47 900 000 uderzeń.
+Wykorzystaliśmy zamieszanie i zeszliśmy niżej.
+**Gregor:** Wychodzi na to, że dłużnicy nam pomogli.
+**Rodion:** Przypadek i tyle.
+Tylko Rodion odparła to z obojętną miną.
+:::
+}}
+
+## Analiza
+
+{{opracowanie
+### Przypadek i tyle
+
+[[dluznik-zakladnik|Dłużnicy-zakładnicy]] „po prostu w milczeniu machali dalej kilofami: zostało im jeszcze 47 900 000 uderzeń”, a [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] prosi tylko o uwolnienie: „Z-zdejmijcie je ze mnie! Szybko!” ([[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]]; [[j-corp|J Corp.]]). „Wykorzystaliśmy zamieszanie i zeszliśmy niżej.” — [[gregor|Gregor]] podsumowuje: „Wychodzi na to, że dłużnicy nam pomogli.”, a [[rodion|Rodion]] odparła to z obojętną miną: „Przypadek i tyle.” ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+}}

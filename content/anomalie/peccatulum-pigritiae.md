@@ -2,10 +2,10 @@
 typ: anomalia
 slug: peccatulum-pigritiae
 tytul: Peccatulum Pigritiae
-streszczenie: Peccatulum lenistwa z pierwszego i trzeciego piętra Filii D-02. Toczy się po podłodze i obejmuje ofiarę gnuśnym uściskiem. Druga z trzech istot grzechu.
+streszczenie: Peccatulum lenistwa z Filii D-02 i kopalni pod kasynem J Corp. Toczy się po podłodze i obejmuje ofiarę gnuśnym uściskiem. Druga z trzech istot grzechu, za bramą podziemnej fabryki u boku Peccatulum Irae.
 postacie: [dante, yuri]
-miejsca: [filie-l-corp]
-frakcje: [lobotomy-corporation]
+miejsca: [filie-l-corp, kopalnia-pod-kasynem-poziom-1]
+frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp, peccatulum]
 utworzono: 2026-12-01
@@ -36,6 +36,12 @@ Peccatulum Pigritiae to lenistwo, więc i uścisk ma być gnuśny — bez pośpi
 - [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, w parze z Peccatulum Gulae; oraz na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach (raz z Peccatulum Gulae i Peccatulum Irae, raz z samym Peccatulum Irae).
 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+}}
+
+### Canto II
+
+{{opracowanie
+- [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 7 „Brama podziemnej fabryki”, dwie w pierwszej fali u boku [[peccatulum-irae|Peccatulum Irae]].
 }}
 
 ## Nazwa

@@ -217,7 +217,7 @@ Przypomina [[aida|Aidzie]] zasadę sali: „…hazard jest wyłącznie dla zabaw
 }}
 
 {{opracowanie
-Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, na to nie mam odpowiedzi.”; zostaje wypchnięty przez [[rodion|Rodion]] przed [[dluznik-zakladnik|Dłużnika-zakładnika]] i odpowiada za wszystko fatalnym aktorstwem — „Propaganda. Niestety nie chwyciła.” — po czym „Przestań… sam się wstydzę…” ([[kawalek-papieru|Kawałek papieru]]).
+Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, na to nie mam odpowiedzi.”; zostaje wypchnięty przez [[rodion|Rodion]] przed [[dluznik-zakladnik|Dłużnika-zakładnika]] i odpowiada za wszystko fatalnym aktorstwem — „Propaganda. Niestety nie chwyciła.” — po czym „Przestań… sam się wstydzę…” ([[kawalek-papieru|Kawałek papieru]]). Po walce zauważa zaskoczony: „Wychodzi na to, że dłużnicy nam pomogli.” ([[przypadek-i-tyle|Przypadek i tyle]]).
 }}
 
 
