@@ -19,7 +19,7 @@ utworzono: 2026-12-05
 }}
 
 {{opracowanie
-Piąta [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] przenosi go w głąb zawodu, o którym Dante słyszał dotąd z cudzych relacji: zostaje [[fikserzy|Fikserem]] w [[biuro-trzonowiec|Biurze Trzonowiec]], biurze spośród niezliczonych, o których [[stowarzyszenia-i-biura|Stowarzyszenia i biura]] mówią „biur jest tyle, ilu Fikserów”. Ciosy tej Tożsamości grają z nazwą biura: Spokojnie, Ryzykowne zagranie i Zgrzyt trzonowców — trzonowiec to ząb, i całe biuro zgrzyta pracą jak zębami. Zasłona zostaje Gardą, a sama nazwa służby — Fikser — mówi wszystko: to człowiek zlecenia, nie wyprawy.
+Piąta [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] przenosi go w głąb zawodu, o którym Dante słyszał dotąd z cudzych relacji: zostaje [[fikserzy|Fikserem]] w [[biuro-trzonowiec|Biurze Trzonowiec]], biurze spośród niezliczonych, o których [[stowarzyszenia-i-biura|Stowarzyszenia i biura]] mówią „biur jest tyle, ilu Fikserów”. Ciosy tej Tożsamości grają z nazwą biura: Spokojnie, Ryzykowne zagranie i Zgrzyt trzonowców — trzonowiec to ząb, i całe biuro zgrzyta pracą jak zębami. Zasłona zostaje Gardą. Dwie zdolności, które ma zawsze, to W takich chwilach… — kara dla wroga, który łamie się pod ciosem — i Sprzątanie bałaganu — praca przy sojuszniku, który pada pierwszy. Sama nazwa służby — Fikser — mówi wszystko: to człowiek zlecenia, nie wyprawy.
 }}
 
 ## Słowa
