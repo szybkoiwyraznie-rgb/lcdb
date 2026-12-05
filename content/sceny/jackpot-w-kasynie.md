@@ -17,6 +17,15 @@ sekcje_analizy:
   - "Kasyno - poziom 1 → Kasyno - poziom 1"
 tagi: [kasyno, j-corp, canto-ii]
 utworzono: 2026-12-03
+interpretacje:
+  - data: "2026-12-05 22:10"
+    fragment: Analiza
+    zmiana: Rodion wyjawia, że wygrała bez żadnej naklejki życzeń, bo „to zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie — jackpot przestał wyglądać na stratę naklejek „potrzebnych” na najwyższym piętrze.
+    pewnosc_poprzedniego: 75
+    pewnosc: 30
+    poprzednio: |
+      Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Wyznanie [[rodion|Rodion]] w windzie podważa jednak samą konieczność naklejek na najwyższym piętrze: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i wygrała, nie mając żadnej ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni oficjalnej technologii, więc pytanie nie znika całkiem — ale „potrzebne na najwyższe piętro” brzmi dziś słabo: turniej mogła rozstrzygnąć wiara i tupet, nie zapas naklejek.
+
 ---
 
 ## Treść sceny
@@ -113,8 +122,8 @@ Dzięki temu chyba wreszcie stało się dla mnie jasne, co mam robić.
 Z początku kamuflaż działa bez zarzutu: ochroniarze kasyna z przyzwyczajenia skłaniają głowy na widok strojów tingtangowców, a [[saude|Saude]] i [[effie|Effie]] wtapiają się w tłum przy wymianie żetonów jak krupierzy z wieloletnim stażem. Chwilę później [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przed zabawą przy maszynie, ześlizguje dłoń na guzik automatu z pozostawioną grą — i przez oklejenie naklejkami życzeń natychmiast rozbija bank, choć według [[faust|Faust]] „trafić jackpot zaraz po wejściu - to tutaj rzecz niemożliwa”. [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] podchodzi z żądaniem dokumentów, [[ishmael|Ishmael]] smaga Kierownika szeptanym wyrzutem, a [[gregor|Gregor]] z przerażeniem odkrywa, że [[ryoshu|Ryōshū]] weszła do środka we własnym stroju („Nie noszę cudzych łachów.”). Gdy załamany Effie wzywa Faust na ratunek, ta oświadcza spokojnie, że „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” — a Dante kwituje klęskę infiltracji rozkazem: „Idziemy zabijać i ginąć.” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[moc-zyczen|Moc Życzeń]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy przypadkowy jackpot na pierwszym poziomie zużył naklejki życzeń potrzebne na najwyższym piętrze?"
-Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Tymczasem według [[faust|Faust]] rozbicie banku zaraz po wejściu do kasyna to w [[j-corp|J Corp.]] „rzecz niemożliwa” bez wcześniejszego zgromadzenia ogromnej puli szczęścia. Wygląda więc na to, że naciśnięcie guzika na automacie pochłonęło znaczną część — jeśli nie całość — naklejek życzeń przygotowanych na turniej na najwyższym piętrze, choć sam Kanister życzeń nadal może kryć niewyciśnięty zapas.
+{{model pewnosc=30 pytanie="Czy przypadkowy jackpot na pierwszym poziomie zużył naklejki życzeń potrzebne na najwyższym piętrze?"
+Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Wyznanie [[rodion|Rodion]] w windzie podważa jednak samą konieczność naklejek na najwyższym piętrze: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i wygrała, nie mając żadnej ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni oficjalnej technologii, więc pytanie nie znika całkiem — ale „potrzebne na najwyższe piętro” brzmi dziś słabo: turniej mogła rozstrzygnąć wiara i tupet, nie zapas naklejek.
 }}
 
 {{model pewnosc=80 pytanie="Jak drużyna dotrze teraz do Złotej Gałęzi, skoro plan infiltracji upadł na pierwszym poziomie?"
