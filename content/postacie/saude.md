@@ -61,3 +61,7 @@ Pisze „zawczasu notatkę wyjaśniającą, ot co”, a gdy mariachi zachwycają
 {{opracowanie
 Przyznaje wprost: „Zupełnie nie rozumiałam, co sobie myśleli na górze, zbierając państwa w jeden zespół.”, by po „prawdziwym” ozorze [[ryoshu|Ryōshū]] zgodzić się: „Tak jak jest… też nie jest źle.” — „wygląda na to, że wreszcie pani to zaakceptowała” ([[diabelski-ozor|Diabelski ozór]]).
 }}
+
+{{opracowanie
+Towarzyszy drużynie na najwyższym piętrze kasyna i stoi za drzwiami sali prywatnej, gdy [[rodion|Rodion]] gra o [[zlote-galezie|Złotą Gałąź]]; po huku wpada z resztą do środka ([[rola-szefa|Rola szefa]]; [[va-banque|Va banque]]).
+}}

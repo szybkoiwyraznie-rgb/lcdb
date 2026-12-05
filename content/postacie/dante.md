@@ -163,6 +163,10 @@ Popis Sinclaira wprowadza drużynę „bez szwanku” na [[kasyno-poziom-3|trzec
 Bezradny wobec wojny ozorów pyta: „Co robimy? Jak będziemy się tylko tak bić…” — i słyszy o „asie w rękawie” Ishmael ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Pożycza [[rodion|Rodionie]] swoje miejsce przy stole: to ona wchodzi do sali prywatnej jako „podejrzana, ale pewna siebie pełnomocniczka szefa gangu Tingtang”, on zaś przyznaje: „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa…” — a po huku widzi już tylko „bryzgi krwi, ślady, które zostały z Szefa Ekipy Tieqiu” ([[rola-szefa|Rola szefa]]; [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

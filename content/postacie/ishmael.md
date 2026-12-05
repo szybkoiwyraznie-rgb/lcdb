@@ -176,6 +176,10 @@ Gościnę [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie ka
 Parska śmiechem, gdy pytanie o dalszą walkę wisi w powietrzu: „…Przecież mamy asa w rękawie.” — „Oni jeszcze nie słyszeli ‘prawdziwego’ ozora.” Weteranka marynarskich „ostrych słówek” przyznaje: „Świat, który znałam, był ledwie czubkiem góry lodowej.” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Stoi z drużyną za drzwiami z ryżowego papieru i podsłuchuje ostatnie rozdanie; po huku wpada z resztą do sali ([[va-banque|Va banque]]).
+}}
+
 ## Relacje
 
 {{opracowanie

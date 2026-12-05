@@ -144,6 +144,10 @@ Powitania [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziomie ka
 Dokuczany za „ślepia jak u kundla” i czerep „bułka z samym powietrzem” wybucha: „…Wszystkich pozabijam!!”, a po „prawdziwym” ozorze [[ryoshu|Ryōshū]], od którego „co chwila aż się wzdrygał” mimo Zaułków, odmawia jej tytułu: „Nie. To diabelski ozór.” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Gdy zza drzwi sali prywatnej dobiega huk, każe: „Cofaj szybko zegar.” — po czym drużyna wpada do środka: drzwi okazują się „wątłą, chybotliwą konstrukcją z ryżowego papieru” ([[va-banque|Va banque]]).
+}}
+
 ## Relacje
 
 {{opracowanie

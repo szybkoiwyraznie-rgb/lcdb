@@ -120,6 +120,10 @@ Zostaje tancerzem poziomu 2: Rodion widzi w nim dzieciaka z parkietu („trochę
 Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
 }}
 
+{{opracowanie
+Podąża z drużyną za [[rodion|Rodion]]: stoi za drzwiami sali prywatnej, gdy ta gra o [[zlote-galezie|Złotą Gałąź]], a po huku wpada z resztą do środka ([[va-banque|Va banque]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -212,6 +212,10 @@ Przy stole pyta szeptem: „(Ej, a co to za impreza z piniatą?)” — Dante od
 Podsumowuje powitanie ekipy: „Hm, oni wszyscy chodzą na te same korepetycje czy co?” ([[diabelski-ozor|Diabelski ozór]]).
 }}
 
+{{opracowanie
+Przypomina [[aida|Aidzie]] zasadę sali: „…hazard jest wyłącznie dla zabawy.” — i słyszy w odpowiedzi: „No. A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
+
 ## Relacje
 
 {{opracowanie
