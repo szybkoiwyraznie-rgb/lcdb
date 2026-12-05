@@ -53,6 +53,10 @@ W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli 
 ### Canto II
 
 {{opracowanie
+W [[canto-ii-niekochajaca|Canto II]] Meursault mówi rzadko i zawsze na temat — ta obojętna surowość robi z niego miarkę, którą drużyna mierzy, co widzi: ocenia nazwę pojęcia za staruszka z lombardu, drogę do kasyna i skuteczność aktorstwa, nie dodając do niczego ani tony.
+}}
+
+{{opracowanie
 W lombardzie, gdy właściciel opowiada o grupie [[jurodiwi|Jurodiwych]], dopowiada za niego ścisłe pojęcie, którego staruszek nie potrafił nazwać: „Redystrybucja bogactwa.” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
