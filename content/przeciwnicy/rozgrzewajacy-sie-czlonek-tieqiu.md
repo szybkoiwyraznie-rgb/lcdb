@@ -32,4 +32,5 @@ Jedna z twarzy [[ekipa-tieqiu|Ekipy Tieqiu]], która wita Grzeszników na [[kasy
 {{opracowanie
 - [[serdeczne-powitanie|Serdeczne powitanie]] — na [[kasyno-poziom-3|trzecim poziomie kasyna]]: jeden w pierwszej fali u boku ochroniarzy sali i dwaj kolejni jako wsparcie ([[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]; [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]]).
 - [[powitanie-2|Powitanie 2]] — dwaj w pierwszej fali i czterej jako wsparcie; tym razem bez ochroniarzy sali.
+- [[diabelski-ozor|Diabelski ozór]] — trzej w pierwszej fali i czterej jako wsparcie; grozi „piłkami do kopania” z łbów Grzeszników, a po walce słucha Ryōshū „z błyszczącymi oczami”: „Czarodziejka ozora czy cosik?”
 }}

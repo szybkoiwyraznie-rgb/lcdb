@@ -31,4 +31,5 @@ Pierwszy głos [[ekipa-tieqiu|Ekipy Tieqiu]] na [[kasyno-poziom-3|trzecim poziom
 
 {{opracowanie
 - [[powitanie-2|Powitanie 2]] — na [[kasyno-poziom-3|trzecim poziomie kasyna]]: dwaj w pierwszej fali i trzej jako wsparcie, u boku [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewających się członków Tieqiu]].
+- [[diabelski-ozor|Diabelski ozór]] — znów na trzecim poziomie: dwaj w pierwszej fali i jeden jako wsparcie; ich ozór mierzy się tym razem z „diabelskim ozorem” [[ryoshu|Ryōshū]] („Ja żem się aż ciut zachwycił.”).
 }}
