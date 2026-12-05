@@ -48,6 +48,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 {{opracowanie
 - [[kawalek-papieru|Kawałek papieru]] — sektory [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 1 „Wejście do wyrobiska” na piętrze 1 otwiera walkę z Anomalią trzema w pierwszej fali; w dalszych spotkaniach poziomu staje „×8 w 4 spotkaniach”.
 - Spotkanie 7 „Brama podziemnej fabryki” — dwie w pierwszej fali u boku [[peccatulum-pigritiae|Peccatulum Pigritiae]], za bramą podziemnej fabryki ([[kopalnia-pod-kasynem-poziom-1|kopalnia pod kasynem]]).
+- [[wesola-piosenka|Wesoła piosenka]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]]: Spotkanie 9 „Linia produkcyjna 2”, dwie w pierwszej fali u boku [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]].
 }}
 
 ## Nazwa

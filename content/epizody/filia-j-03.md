@@ -6,10 +6,10 @@ rozdzial: canto-ii-niekochajaca
 kolejnosc: 19
 rodzaj: glowny
 status: rozegrane
-sceny: [kawalek-papieru, przypadek-i-tyle]
+sceny: [kawalek-papieru, przypadek-i-tyle, wesola-piosenka]
 postacie: [dante, rodion, saude, meursault, effie, yi-sang, sinclair, faust, ishmael, gregor, hong-lu, ryoshu, outis, heathcliff, dluznik-zakladnik]
 dzielnice: [dystrykt-10]
-miejsca: [kasyno-najwyzsze-pietro, kopalnia-pod-kasynem-poziom-1]
+miejsca: [kasyno-najwyzsze-pietro, kopalnia-pod-kasynem-poziom-1, kopalnia-pod-kasynem-poziom-2]
 frakcje: [limbus-company, lcc, j-corp, gang-tingtang]
 watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 tagi: [kasyno, j-corp, canto-ii]
@@ -24,4 +24,18 @@ utworzono: 2026-12-05
 
 {{opracowanie
 Etap 2-19 prowadzi drużynę windą w dół — omijając szczątki [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]] — do [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]] poziomu -1, gdzie strażnicy pilnują skarbca i „łatwo do samego dna was nie puścimy”. W drodze [[rodion|Rodion]] wyjawia, że wygrała bez [[moc-zyczen|Moc Życzeń]]: podpuściła szefa [[gang-tingtang|gangu Tingtang]], a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie ([[kawalek-papieru|Kawałek papieru]]). Za kratami kopalni piszczą trzymane jak „zwierzątka domowe” [[peccatulum-irae|Peccatula]], a wśród niewolników z kilofami [[gregor|Gregor]] nieudolnie podburza [[dluznik-zakladnik|Dłużnika-zakładnika]] liczącego dług w ahnach. Po otwarciu klatek dłużnicy machają dalej kilofami — „zostało im jeszcze 47 900 000 uderzeń” — a zamieszanie pozwala oddziałowi zejść niżej ([[przypadek-i-tyle|Przypadek i tyle]]).
+}}
+
+{{opracowanie
+Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+Poziom -2 traci strażników: zamiast nich pracę przejmuje podziemna fabryka. Na Linii produkcyjnej 1 stają dwie istoty [[silniejszy-serio|Silniejszy? Serio?]] w parze z dwoma [[peccatulum-pigritiae|Peccatulum Pigritiae]], na Linii produkcyjnej 2 — dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]] z dwoma [[peccatulum-irae|Peccatulum Irae]], a Salę pstrokatych automatów strzeże nie przeciwnik, tylko Podejrzanie błyszczący automat, który „Gratulacje! Gratulacje!” oddaje za każde wciśnięcie przycisku ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+W Montowni podzespołów czeka boss: [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Wzmocnieni ludzie „wciąż wstają z martwych”, dopóki maszyna fabryki nie ogłosi „Procedura awaryjna nr 3: wstrzymanie pracy obiektu.” i nie stwierdzi: „Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
 }}

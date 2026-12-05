@@ -72,6 +72,10 @@ Na widok spiętrzonych wraków samochodów ogranicza się do jednego słowa: „
 Dopowiada za protezowego szefa: „Skąd to wiedziałaś? Z protezy całego ciała nie da się odczytać nawet wyrazu twarzy.”, a o aktorstwie [[gregor|Gregora]] tylko: „Propaganda. Niestety nie chwyciła.” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+Na poziomie -2 kopalni mierzy halę w dwóch zdaniach: „Kontenery z gładkiego plastiku w rozmaitych kolorach.” — i odmawia im prostoty: zbyt wiele tu obcych rzeczy, by uznać to za „zwykły zakład produkcyjny”. Kontenery „ruszyły z wesołą piosenką”, jakby odpowiedziały na jego pomiar ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
+}}
+
 
 ## Relacje
 
