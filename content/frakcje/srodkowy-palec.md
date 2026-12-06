@@ -43,3 +43,11 @@ utworzono: 2026-12-06
 {{opracowanie
 Środkowy Palec to rodzina, która „zawsze oddaje”: klub pod jej opieką i ludzie w nim to jej „rodzina i jego własność”, a w rodzinie obok Młodszych Braci i Starszych Braci stoją też Starsze Siostry, które chcą „z panem porozmawiać”. Rozlicza ją Księga zemsty — „Od sposobu pomszczenia śmierci towarzysza… po odpłatę za nadepnięcie na stopę na ulicy.” — i jeśli sprawca nie jest jednym z nich, „nic nie jest drobnostką”. W lustrze [[mlodszy-brat-srodkowego-palca-meursault|Młodszego Brata Środkowego Palca]] rodzinę pełni [[meursault|Meursault]] ([[tozsamosci|Tożsamości]]).
 }}
+
+{{opracowanie
+Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-kurokumo|Klan Kurokumo]] jest „organizacja podległa ‘Palcowi’, i to samemu Kciukowi”, który „ponad wszystko ceni dyscyplinę, zasady i hierarchię”, a rangi schodzą od kumicho przez kashirę i zastępcę po wakashu — „Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy Środkowy Palec stoi w porządku syndykatów pod Kciukiem?"
+Klan Kurokumo podlega „Palcowi” — samemu Kciukowi, który ceni dyscyplinę, zasady i hierarchię. Rodzina Środkowego Palca rządzi się własną ręką: Młodsi Bracia „Wspieramy Starszych i siebie nawzajem”, a rozliczenia wiedzie Księga zemsty, nie hierarchia rang. Czy Kciuk stoi także nad Środkowym Palcem — opowieść nie mówi; łączy je zbieżność nazwy i ten sam lustrzany świat syndykatów ([[klan-kurokumo|Klan Kurokumo]]).
+}}

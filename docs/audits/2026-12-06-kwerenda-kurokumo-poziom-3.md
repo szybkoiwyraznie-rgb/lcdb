@@ -1,6 +1,6 @@
 # Kwerenda powiązań po dostawie (2026-12-06)
 
-Zakres zmian: `od 2e05d84` · zmienione karty: `czarujace-rozowe-trzewiki`, `opetane-rozowe-trzewiki`, `stuk-puk-tancz`, `filia-j-03`, `klan-kurokumo`, `kopalnia-pod-kasynem-poziom-2`, `kopalnia-pod-kasynem-poziom-3`, `dante`, `faust`, `hong-lu`, `ishmael`, `sinclair`, `yi-sang`, `coraz-zimniej`, `wakashu-klanu-kurokumo-hong-lu` · głębokość: 1 (ADR 0033).
+Zakres zmian: `od 81c99fa` · zmienione karty: `klan-kurokumo`, `srodkowy-palec`, `mlodszy-brat-srodkowego-palca-meursault` · głębokość: 1 (ADR 0033).
 
 Werdykt na **każdym** węźle wypełnia znamiona DONE dostawy. Węzły z hipotezami wymagają jawnej decyzji:
 aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic nie zmienia w tym temacie”.
@@ -21,7 +21,7 @@ aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic 
     **Werdykt:** PRZEJRZANO — dopisano scenę Coraz zimniej, miejsce poziom -3, akapity streszczenia i Przeciwników (sektor 9).
 
 - [x] `klan-kurokumo` — frakcja, dystans 0 (zmiana)
-    **Werdykt:** PRZEJRZANO — karta nowa z dostawy (historia Hong Lu): syndykat podległy Kciukowi, rangi od kumicho do wakashu; cytaty dosłowne z archiwum 109.
+    **Werdykt:** PRZEJRZANO — karta nowa z dostawy (historia Hong Lu): syndykat podległy Kciukowi, rangi od kumicho do wakashu; cytaty dosłowne z archiwum 109. Uzupełnienie (LESSONS 2.17): dopisano hipotezę pewnosc 50 o wspólnym szczycie ze Środkowym Palcem.
 
 - [x] `kopalnia-pod-kasynem-poziom-2` — miejsce, dystans 0 (zmiana)
     **Werdykt:** PRZEJRZANO — dopisano sektor 9 (Wysunięta baza, Stuk-puk? Tańcz!) i odsyłacz do poziomu -3.
@@ -266,3 +266,15 @@ aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic 
     - hipoteza pewnosc=60: „Czy to zawarcie kontraktu ostatecznie odebrało Dantemu przeszłość?”
     - hipoteza pewnosc=70: „Czy Dante sprzed utraty pamięci miał własny zamiar związany z Aspektem?”
     **Werdykt:** bez zmian — dostawa nic nie zmienia w tym temacie.
+
+- [x] `srodkowy-palec` — frakcja, dystans 0 (zmiana)
+    - hipoteza pewnosc=55: „Czy Środkowy Palec stoi w porządku syndykatów pod Kciukiem?”
+    **Werdykt:** PRZEJRZANO (całe brzmienie, uzupełnienie po uwadze właściciela — LESSONS 2.17): dopisano akapit o syndykatach podległych Palcom (Kurokumo podlega „Palcowi” — Kciukowi; rangi i kary) oraz hipotezę pewnosc 55; wikilinki warstw `{{model` prowadzą graf do Klanu Kurokumo.
+
+- [x] `mlodszy-brat-srodkowego-palca-meursault` — tozsamosc, dystans 0 (zmiana)
+    - hipoteza pewnosc=70: „Czy lojalność Młodszego Brata jest uczuciem, czy regułą?”
+    - hipoteza pewnosc=55: „Czy Księga zemsty Środkowego Palca i kary Kurokumo to jeden porządek Palców?”
+    **Werdykt:** PRZEJRZANO (całe brzmienie, uzupełnienie — LESSONS 2.17): dopisano akapit o zwierciadle Kurokumo (rangi i kary wobec Księgi zemsty) i hipotezę pewnosc 55 o jednym porządku Palców; wikilinki prowadzą do obu frakcji.
+
+- [x] `meursault` — postac, dystans 1 (↳ srodkowy-palec)
+    **Werdykt:** bez zmian — nowa wiedza o Kciuku dotyka rodzin lustrzanych, nie Podróży Meursaulta; hipotezy karty (utrata pamięci, kontrakt) nietknięte.

@@ -148,3 +148,11 @@ Meursault lustrzanego Środkowego Palca wykonuje zemsty punkt po punkcie: „Art
 {{model pewnosc=70 pytanie="Czy lojalność Młodszego Brata jest uczuciem, czy regułą?"
 „Samotność… jest mi obca.” brzmi jak potrzeba rodziny, a jednak historia domyka obraz inaczej: „Zupełnie do nich nie pasował, ale… Dla niego nie miało to najmniejszego znaczenia.” — „Pasował czy nie, po prostu wykonywał zadania tak, jak zapisano je w księdze.” Tuszowanie pomyłek nazywa „moją drobną przyjemnością”, więc bliskość rodziny jest dla niego regułą wykonaną co do punktu, a nie ciepłem; opowieść nie rozstrzyga jednak, co pod tym leży naprawdę.
 }}
+
+{{opracowanie
+Lustrzane światy pokazują obok niego syndykat innego Palca: w [[klan-kurokumo|Klanie Kurokumo]], podległym „Palcowi” — samemu Kciukowi — rangi schodzą od kumicho do wakashu, a „za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” Rodzina Środkowego Palca rozlicza tymczasem punkt po punkcie Księgą zemsty: artykułami i ustępami, aż „zemsta zostanie dopełniona wyłącznie przez odebranie życia.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy Księga zemsty Środkowego Palca i kary Kurokumo to jeden porządek Palców?"
+W Kurokumo „słowo przełożonego jest święte”, a kary spadają palcami, rękami, głowami; w Środkowym Palcu Meursault wylicza winy po artykułach i dopełnia zemsty śmiercią — nawet za westchnienia. Oba lustrzane światy nie zostawiają drobnostki bez rozliczenia, jakby mówili dwoma dialektami tej samej dyscypliny Palców. Opowieść nie mówi jednak, czy mają wspólny szczyt ([[srodkowy-palec|Środkowy Palec]]; [[klan-kurokumo|Klan Kurokumo]]).
+}}
