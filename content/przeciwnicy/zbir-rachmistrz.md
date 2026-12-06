@@ -55,6 +55,12 @@ W etapach [[etap-trojka|Trójka]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fik
 - [[lombard|Lombard]] — trzej w jednej walce na Ulicy Lombardów ([[punkt-zbiorki|Punkt zbiórki]]), z Bystrym zbirem i Hersztem zbirów jako wsparciem.
 }}
 
+### Canto III
+
+{{opracowanie
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): dwie potyczki nieproszonych gości przy autobusie, w pierwszej dwaj rachmistrzowie.
+}}
+
 ## Nazwa
 
 {{opracowanie

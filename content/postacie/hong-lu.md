@@ -100,6 +100,12 @@ W lustrze zjawia się [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] 
 }}
 
 
+### Canto III
+
+{{opracowanie
+W etapie 3-2 pyta Vergiliusa o firmowe zaplecze: „Ach, a może zna pan też tego pana udziałowca z H Corp.?” — „Kiedyś moje młodsze rodzeństwo uparło się, że chce wyłącznie czerwony paszport, i ten pan osobiście nas odwiedził.” Vergilius zbywa: „zwykły przewodnik taki jak ja nie jest w stanie wiedzieć takich rzeczy”, a Hong Lu kwituje: „To niemiłe…” ([[kontrola|Kontrola]]).
+}}
+
 ## Relacje
 
 {{opracowanie

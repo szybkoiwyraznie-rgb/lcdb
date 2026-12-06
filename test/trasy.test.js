@@ -136,7 +136,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote'], 'filtr N Corp.: tylko Średni Młot');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: tylko Południowa Sekcja 6');
+  assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: Południowa Sekcja 4 i 6');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
 });
@@ -145,12 +145,13 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
   const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
-  assert.equal(sekcje.length, 3, 'trzy grupy: Prolog, Canto I, Canto II');
+  assert.equal(sekcje.length, 4, 'cztery grupy: Prolog, Canto I, Canto II, Canto III');
   const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
   assert.match(naglowki[0], /Prolog/);
   assert.match(naglowki[1], /Canto I/);
   assert.match(naglowki[2], /Canto II/);
-  assert.equal(sekcje.filter((s) => s.includes('bystry-zbir')).length, 3, 'Bystry zbir pokazuje się w każdym rozdziale, w którym walczył');
+  assert.match(naglowki[3], /Canto III/);
+  assert.equal(sekcje.filter((s) => s.includes('bystry-zbir')).length, 4, 'Bystry zbir pokazuje się w każdym rozdziale, w którym walczył');
 
   const { strony } = globalThis.LCDB_DATA;
   const wszystkie = Object.values(strony).filter((s) => s.typ === 'przeciwnik');

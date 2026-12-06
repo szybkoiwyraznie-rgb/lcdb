@@ -145,6 +145,9 @@ W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na
 {{opracowanie
 K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
 }}
+{{opracowanie
+W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+}}
 
 ## Relacje
 

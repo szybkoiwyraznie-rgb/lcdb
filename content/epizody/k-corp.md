@@ -6,7 +6,7 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie]
+sceny: [nucenie, kontrola]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
@@ -28,3 +28,8 @@ Etapy wyprawy do K Corp. otwierają trzecie Canto na [[mephistopheles|pokładzie
 {{opracowanie
 W notatkach Dantego, które płyną razem z tym etapem, pięć zdań o firmie: „Limbus Company. Firma, w której pracuję.” — „To słowo… najtrudniej mi wyjaśnić”, „nikt mi niczego nie mówi”, zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB”, a „każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
 }}
+
+{{opracowanie
+W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na przejęzyczeniu — „chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11” — a kończy na punkcie kontrolnym, gdzie Vergilius wysiada z Grzesznikami i każe „porzućcie wszelką nadzieję” na rozróby ([[kontrola|Kontrola]]). Nieproszonych gości przy autobusie (zbiry z Zaułków) oddział załatwia po drodze; Sinclair na kontrolę pochlipywa, uspokajany przez [[rodion|Rodion]] i [[gregor|Gregora]].
+}}
+

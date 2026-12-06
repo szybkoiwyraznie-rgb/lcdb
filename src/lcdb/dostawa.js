@@ -67,6 +67,9 @@ export function rozpoznajRodzajSekcji(tekst) {
     if (/\bakta\b/i.test(naglowek)) return 'akta';
     if (/\bnotatki\b/i.test(naglowek)) return 'notatki';
   }
+  // Notatki Dantego bez znacznika i bez tytułu bloku (LC_3_2: od razu `## Gniazda` z wpisami
+  // `### Zapiski #N - data`) — rozpoznaje charakterystyczny nagłówek wpisu (ADR 0020, 0021).
+  if (wiersze.some((w) => /^###\s+Zapiski\s+#/.test(w))) return 'notatki';
   // Zestawienie przeciwników bywa też bez linii umiejętności (LC_2_6: same wiersze `— **Fala N:** …`).
   if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w) || /^-\s*\*\*(?:Fala|Grupa)\s+\d/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';

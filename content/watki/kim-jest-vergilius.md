@@ -5,14 +5,22 @@ tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, kontrola]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, k-corp]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]
 konteksty: [boska-komedia]
 interpretacje:
+  - data: "2026-12-06 20:10"
+    fragment: Barwny Fikser
+    zmiana: "Notatki Dantego (984.5.3) łączą rangę Barwnego Fiksera z przydomkiem Vergiliusa: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” Dante dowiedział się tego od Tożsamości z Lustra, niezależnie od Pantery, Hopkinsa i Don Quixote."
+    pewnosc_poprzedniego: 80
+    pewnosc: 95
+    poprzednio: |
+      Przydomek Szkarłatne Spojrzenie znali dotąd zabójcy ([[pantera|Pantera]], [[wycieczka-krajoznawcza|Wycieczka krajoznawcza]] — Hopkins) i [[don-quixote|Don Quixote]] łączył go z tytułem Barwnego Fiksera ([[gniazdo-rozpusty|Gniazdo rozpusty]]); pewność była 80 ([[fikserzy|Fikserzy]]).
+
   - data: "2026-11-27 21:00"
     fragment: Opis
     zmiana: Scena „Dwunastu Grzeszników” rozstrzygnęła pytanie — Vergilius jedzie z przybyszami autobusem i dowodzi wyprawą.
@@ -68,3 +76,14 @@ W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie,
 {{opracowanie
 Przed lochem Vergilius pierwszy raz mówi do Dantego jak do kogoś równego. Bierze go na stronę, żeby ostrzec przed Fikserami, których sam sprowadził, i przyznaje: „Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Potem uśmiecha się „krzywo” i wraca do autobusu ([[slowko-na-stronie|Słówko na stronie]]). Zna Fikserów na tyle, by ocenić ich stopień jednym zdaniem. Do Dantego ma zaufanie, którego nie okazuje Grzesznikom.
 }}
+
+## Barwny Fikser
+
+{{opracowanie
+Dante spisuje to, co usłyszał od Tożsamości z Lustra: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.” — z własną niepewnością w „podobno”. Przydomek z ciemnego lasu i „zaszczyt” Hopkinsa dostaje kategorię zawodową ([[fikserzy|Fikserzy]]; [[kontrola|Kontrola]]).
+}}
+
+{{model pewnosc=95 pytanie="Czy Vergilius jest Barwnym Fikserem?"
+Trzy niezależne źródła idą razem: Pantera zna przydomek i nie podejmuje walki, Hopkins — Fikser 8. stopnia — uważa poznanie go za zaszczyt, Don Quixote łączy przydomek z tytułem Barwnego Fiksera, a teraz Dante notuje z Lustra, że Barwny Fikser to osobna ranga i że Vergiliusa nazywają Szkarłatnym Spojrzeniem. „Musi być naprawdę świetny, a do tego sławny” — brzmi jak potwierdzenie tego, co widać w działaniu. Niepewność zostaje jedynie w słowach Dantego („podobno”, „chyba”).
+}}
+

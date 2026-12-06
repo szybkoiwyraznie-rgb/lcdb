@@ -189,6 +189,9 @@ W autobusie, nim [[charon|Charon]] skończy nucić, Dante łapie się na to, że
 {{opracowanie
 Notatki, które zaczyna spisywać w tym samym etapie, stają się jego metodą ratowania pamięci: „Na początek będę po prostu zapisywał wszystko, czego nie ma w mojej pamięci, ilekroć na to natrafię.” Pierwsze hasło o firmie kończy się „górą pieniędzy” i działami bez wspólnego celu ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
 }}
+{{opracowanie
+W etapie 3-2 Dante dowiaduje się o firmie z drugiej strony: „Przejdziemy bez wiz, na podstawie zwolnienia.”, bo „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” ([[kontrola|Kontrola]]). W zapiskach o Gnieździe zostawia też ślad po odrzuceniu: „Raz zapytałem Vergiliusa, czy pochodzę z Gniazda, czy z Zaułków, ale mnie zignorował.” — i po wypoźrzeniu na punkcie kontrolnym czyta towarzystwo Vergiliusa na własną miarę: „Sam nie jesteś szczególnie godny zaufania, więc idę za tobą” ([[kontrola|kontrola]]; [[gniazda|Gniazda]]).
+}}
 
 ## Relacje
 

@@ -34,3 +34,8 @@ Grzesznicy po raz pierwszy niosą zdobytą [[zlote-galezie|Złotą Gałąź]] i 
 
 Razem z etapem przybywają pierwsze „Notatki Dantego”: pięć zdań o firmie, w której pracuje — „To słowo… najtrudniej mi wyjaśnić”, bo „nikt mi niczego nie mówi”, a zdobywanie Złotych Gałęzi okazuje się „tylko celem mojego działu, LCB”; wspólnego celu firmy Dante nie znajduje. „Na początek będę po prostu zapisywał wszystko, czego nie ma w mojej pamięci, ilekroć na to natrafię.” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
+
+{{opracowanie
+Droga do K Corp. zaczyna się od przyłapania przewodnika na słowie: Gregor słyszał o „Zaułkach Dystryktu 11”, a cel brzmi „Gniazdo K Corp.” — „Rzadko mi się zdarza przejęzyczyć.” Wyprawa nie ma wiz, ale ma „zwolnienie”: „Za Limbus Company stoją udziałowcy z najróżniejszych branż”, jak udziałowiec z H Corp., który osobiście odwiedził rodzeństwo Hong Lu po „czerwony paszport”. Nieproszonych gości przy autobusie oddział załatwia po drodze ([[kontrola|Kontrola]]). Na punkcie kontrolnym Sinclair pochlipywa, Vergilius zabrania rozrób słowami „porzućcie wszelką nadzieję” — i wysiada z Grzesznikami pierwszy raz od Prologu: „Bo to jest Gniazdo, Dante” ([[boska-komedia|Boska komedia]]). Notatki Dantego przybierają na objętości: geografia ([[gniazda|Gniazda]]) i zawód [[fikserzy|Fikserów]] — z pytaniem „czy rozmowę z Tożsamością z Lustra można uznać za spotkanie?” i ranga osobna „Barwny Fikser”, pod którą pada przydomek Vergiliusa ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+}}
+
