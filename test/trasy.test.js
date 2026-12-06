@@ -127,7 +127,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(wszystkie.length, oczekiwane.length, 'lista bez filtra pokazuje wszystkie Tożsamości');
 
   assert.match(wszystkieHtml, /Organizacja:/, 'pasek filtrów Tożsamości wg organizacji');
-  for (const slug of ['limbus-company', 'biuro-trzonowiec', 'lobotomy-corporation', 'n-corp', 'stowarzyszenie-seven']) {
+  for (const slug of ['limbus-company', 'biuro-trzonowiec', 'lobotomy-corporation', 'n-corp', 'stowarzyszenie-seven', 'srodkowy-palec']) {
     assert.ok(wszystkieHtml.includes(`#/tozsamosci?frakcje=${slug}`), `przycisk filtra dla ${slug}`);
   }
 
@@ -137,6 +137,8 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote'], 'filtr N Corp.: tylko Średni Młot');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: tylko Południowa Sekcja 6');
+  const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
 });
 
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {

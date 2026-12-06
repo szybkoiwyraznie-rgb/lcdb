@@ -36,5 +36,6 @@ Ciosy brzmią jak polecenia z hali produkcyjnej: Pilnie! pogania, Do roboty… w
 
 {{opracowanie
 - [[wesola-piosenka|Wesoła piosenka]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]]: Spotkanie 8 „Linia produkcyjna 1”, dwie w pierwszej fali u boku [[peccatulum-pigritiae|Peccatulum Pigritiae]]; oraz Spotkanie 12 „Montownia podzespołów”, główne starcie piętra u boku [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]] i [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]].
+- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: na [[kopalnia-pod-kasynem-poziom-2|Sali wesołej ruletki]] (sektor 5) wybór walki zamiast gry stawia dwie; dalej po jednej w Testach bezpieczeństwa i Kontroli jakości (sektor 6) oraz w Obróbce końcowej (sektor 7) u boku [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]] i [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]].
 }}
 

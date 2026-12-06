@@ -27,7 +27,7 @@ Etap 2-19 prowadzi drużynę windą w dół — omijając szczątki [[szef-ekipy
 }}
 
 {{opracowanie
-Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]).
+Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]). Dalsze sektory piętra grają dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie przyjmuje wyzwanie — „Gry to moja specjalność!” — a po trzeciej przegranej krupierów „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” W lustrze [[meursault|Meursault]] zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: „Meursault. Służę Starszemu Bratu. To wszystko.” — a rękę wiedzie mu Księga zemsty, bo „Środkowy Palec zawsze oddaje.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]; [[srodkowy-palec|Środkowy Palec]]).
 }}
 
 ## Przeciwnicy
@@ -38,4 +38,8 @@ Poziom -2 traci strażników: zamiast nich pracę przejmuje podziemna fabryka. N
 
 {{opracowanie
 W Montowni podzespołów czeka największa istota fabryki: [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Wzmocnieni ludzie „wciąż wstają z martwych”, dopóki maszyna fabryki nie ogłosi „Procedura awaryjna nr 3: wstrzymanie pracy obiektu.” i nie stwierdzi: „Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
+}}
+
+{{opracowanie
+Strażników nie ma już wcale. Na Sali wesołej ruletki (sektor 5) gromada wzmocnionych ludzi gra w ruletkę — jeśli Grzesznicy nie podejmą gry, stają dwie [[silniejszy-serio|Silniejszy? Serio?]] i dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; w Agregatach awaryjnych czterej [[niewolnik|Niewolnicy]]. W sektorze 6, w Testach bezpieczeństwa i Kontroli jakości, dochodzą [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], a w sektorze 7 — w Obróbce końcowej, ze [[peccatulum-morositatis|Peccatulum Morositatis]] u boku [[peccatulum-irae|Peccatulum Irae]] — i na Składowisku Odpadów Trzewiki pozostają same ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).
 }}

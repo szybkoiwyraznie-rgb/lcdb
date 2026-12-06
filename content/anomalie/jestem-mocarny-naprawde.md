@@ -36,5 +36,6 @@ Ciosy znów brzmią jak z hali produkcyjnej: Pracowicie! tną w rytmie pracy, Mi
 
 {{opracowanie
 - [[wesola-piosenka|Wesoła piosenka]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]]: Spotkanie 9 „Linia produkcyjna 2”, dwie w pierwszej fali u boku [[peccatulum-irae|Peccatulum Irae]]; oraz Spotkanie 12 „Montownia podzespołów”, główne starcie piętra u boku [[silniejszy-serio|Silniejszy? Serio?]] i [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]].
+- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: na [[kopalnia-pod-kasynem-poziom-2|Sali wesołej ruletki]] (sektor 5) wybór walki zamiast gry stawia dwie; dalej po jednej w Testach bezpieczeństwa i Kontroli jakości (sektor 6) oraz w Obróbce końcowej (sektor 7) u boku [[silniejszy-serio|Silniejszy? Serio?]], [[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]].
 }}
 

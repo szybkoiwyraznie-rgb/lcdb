@@ -1,0 +1,45 @@
+---
+typ: frakcja
+slug: srodkowy-palec
+tytul: Środkowy Palec
+rodzaj: rodzina
+postacie: [meursault]
+tagi: [canto-ii, lustrzane-swiaty]
+utworzono: 2026-12-06
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+**Meursault:** Ponieważ tym klubem zarządza Środkowy Palec. Wszyscy i wszystko pod opieką Środkowego Palca to jego rodzina i jego własność.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Meursault:** Umieraj, żałując, że obraziłeś Środkowy Palec.
+:::
+}}
+
+{{dostawa
+:::zapis
+- **Rozmowa po synchronizacji 2:** Środkowy Palec zawsze oddaje. Jeśli sprawca nie jest jednym z nas, nic nie jest drobnostką.
+:::
+}}
+
+{{dostawa
+:::zapis
+- **Poranne powitanie:** Wstał pan. Przejdźmy razem do salonu. Pozostali Młodsi Bracia, Starsi Bracia i Starsze Siostry chcą z panem porozmawiać.
+:::
+}}
+
+{{dostawa
+:::zapis
+- **Rozmowa po synchronizacji 1:** W Księdze zemsty zapisano wiele rzeczy. Od sposobu pomszczenia śmierci towarzysza… po odpłatę za nadepnięcie na stopę na ulicy. Tym razem stosuje się… artykuł 3, ustęp 1…
+:::
+}}
+
+{{opracowanie
+Środkowy Palec to rodzina, która „zawsze oddaje”: klub pod jej opieką i ludzie w nim to jej „rodzina i jego własność”, a w rodzinie obok Młodszych Braci i Starszych Braci stoją też Starsze Siostry, które chcą „z panem porozmawiać”. Rozlicza ją Księga zemsty — „Od sposobu pomszczenia śmierci towarzysza… po odpłatę za nadepnięcie na stopę na ulicy.” — i jeśli sprawca nie jest jednym z nich, „nic nie jest drobnostką”. W lustrze [[mlodszy-brat-srodkowego-palca-meursault|Młodszego Brata Środkowego Palca]] rodzinę pełni [[meursault|Meursault]] ([[tozsamosci|Tożsamości]]).
+}}
