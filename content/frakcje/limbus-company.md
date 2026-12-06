@@ -62,3 +62,32 @@ W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i 
 {{opracowanie
 Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+
+## Limbus Company
+
+### Zapiski #1 - 984.4.20
+
+- Limbus Company. Firma, w której pracuję.
+
+- To słowo, chyba najściślej ze mną związane, jest… o dziwo, zarazem tym, które najtrudniej mi wyjaśnić.
+
+Dlaczego? Bo nikt mi niczego nie mówi. Nawet do pracy nie przyjąłem się tu chyba z własnej woli.
+
+Na początku myślałem, że ta firma istnieje po to, żeby zdobywać Złote Gałęzie, ale okazuje się, że to tylko cel mojego działu, LCB; trudno uznać go za cel całej firmy.
+
+### Zapiski #2 - 984.4.21
+
+- Każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było.
+
+- Firma ma chyba potężne zaplecze, choćby w postaci góry pieniędzy. Wsparcia nigdy nam nie brakowało, w żadnej sytuacji (choć Rodia ma chyba sporo zastrzeżeń do jedzenia).
+:::
+}}
+
+{{opracowanie
+Dante zapisuje o firmie, w której pracuje: „Limbus Company. Firma, w której pracuję.” — „To słowo, chyba najściślej ze mną związane, jest… o dziwo, zarazem tym, które najtrudniej mi wyjaśnić.” Nie wie nawet, czy „do pracy nie przyjął się tu chyba z własnej woli”, bo „nikt mi niczego nie mówi”. Pierwszy zapis zakładał, że firma „istnieje po to, żeby zdobywać Złote Gałęzie” — i pada: „to tylko cel mojego działu, LCB; trudno uznać go za cel całej firmy.” A w zapisie z dnia następnego: „Każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było.” Firma ma „potężne zaplecze” i „górę pieniędzy” — wsparcia „nigdy nam nie brakowało, w żadnej sytuacji” — a Dante celuje i w drobiazg: „choć Rodia ma chyba sporo zastrzeżeń do jedzenia” ([[rodion|Rodion]]; [[zlote-galezie|Złota Gałąź]]).
+}}

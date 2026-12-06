@@ -140,6 +140,11 @@ Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Cz
 {{opracowanie
 W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
 }}
+### Canto III
+
+{{opracowanie
+K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
+}}
 
 ## Relacje
 

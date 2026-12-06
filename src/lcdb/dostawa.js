@@ -156,8 +156,12 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     const etap = w.match(ETAP_RE)?.[1];
     // Sam tytuł `# …` tuż przed blokiem (LC_1_6: „# Limbus Company — Faust: Identity” nad
     // „## Katalog Identity”) nie jest osobną sekcją — należy do bloku, który zapowiada.
+    // To samo z tytułem hasła tuż po znaczniku notatek (LC_3_1: „--- NOTATKI DANTEGO ---”
+    // nad „# Miasto”) — zapowiada blok notatek Dantego, nie osobną sekcję (ADR 0020, 0021).
     const odPoczatku = wiersze.slice(poczatki.at(-1).start, i).filter((x) => x.trim() !== '' && !SEPARATOR_RE.test(x));
-    const samTytul = odPoczatku.length === 1 && /^#\s+\S/.test(odPoczatku[0]);
+    const samTytul = odPoczatku.length === 1
+      && (/^#\s+\S/.test(odPoczatku[0])
+          || (ZNACZNIK_RE.test(odPoczatku[0]) && /notatk/i.test(odPoczatku[0])));
     if (i > 0 && !samTytul && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
       poczatki.push({ start: i, miekka: false });
       etapyBiezace = new Set();

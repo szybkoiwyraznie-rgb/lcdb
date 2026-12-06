@@ -1,3 +1,9 @@
+## 2026-12-06 — Nucenie i pierwsze zapiski Dantego
+
+Kurtyna opadła nad wesołą, choć zimną komedią: [[charon|Charon]] nuci na [[mephistopheles|pokładzie Mephistophelesa]] pieśń, której świat „jest cichy i bezbarwny” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — a [[vergilius|Vergilius]] wyznacza nowy cel: „Gniazdo K Corp.” w Dystrykcie 11. Od samej wzmianki o nim [[sinclair|Sinclair]] „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — a kończy wymiotami na podłogę autobusu ([[nucenie|Nucenie]]). [[faust|Faust]] nie zaprzecza, że „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.”, a Dante przyłapuje się, że mówi „my”.
+
+[[dante|Dante]] zaczyna spisywać luki pamięci: „Na początek będę po prostu zapisywał wszystko, czego nie ma w mojej pamięci, ilekroć na to natrafię.” Pierwsze hasła dotyczą firmy — „To słowo… najtrudniej mi wyjaśnić”, „nikt mi niczego nie mówi”, a zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+
 ## 2026-12-06 — Nie chcę się jeszcze ogrzać
 
 Na kresie [[kopalnia-pod-kasynem-poziom-3|kopalni]] wznosi się [[lodowy-zamek|lodowy zamek, w którym śpią sąsiedzi]] — zamek „to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi”, a z lodu odpowiadają głosy [[bezlitosna-poborczyni-podatkow|Bezlitosnej poborczyni podatków]] i sąsiada z [[dystrykt-25|Dystryktu 25]]. [[rodion|Rodion]] wyznaje wszystko: „To ja rozłupałam jej głowę. Jak rozcina się brzuch gęsi znoszącej złote jaja, tak ja czysto rozpłatałam staruszce czaszkę.” — bo [[srodkowy-palec|Środkowy Palec]] „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, a sąsiedzi Zaułków „w tej radości skończyli jako trupy ułożone w wieże” ([[przeszlosc-rodion|Przeszłość Rodion]]).

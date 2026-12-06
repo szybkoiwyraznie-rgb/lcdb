@@ -124,8 +124,8 @@ Sonya odwraca się „i ruchem podbródka wskazuje coś za sobą”: „Między 
 Sonya widzi „dziecko” na czole Dantego i mówi Sinclairowi, że ślad odcisnęło „i na tobie”, zapowiadając „wzruszające spotkanie po latach”; Sinclair sam przez chwilę widzi coś na czole Dantego. Brzmi to jak obecność, którą nosi się w sobie — ktoś z przeszłości, czekający na spotkanie; opowieść nie nazywa jednak ani dziecka, ani tego, skąd ślad.
 }}
 
-{{model pewnosc=60 pytanie="Jaki cel ma Limbus Company?"
-Dante przyznaje w myślach, że „ani razu nie zastanawiałem się, jaki cel ma Limbus Company”, a Sonya przyjmuje milczenie za przyzwolenie, że firma „też koniec końców chce lepszego świata”. Odpowiedź Milczącego zegara nie jest odpowiedzią — cel firmy pozostaje nieznany także czytelnikowi; wiemy tylko, że dla Sonyi „lepszy świat” to miara, którą mierzy każdego, kto po Gałąź sięga.
+{{model pewnosc=90 pytanie="Jaki cel ma Limbus Company?"
+Dante przyznawał w myślach, że „ani razu nie zastanawiałem się, jaki cel ma Limbus Company”, a Sonya przyjmowała milczenie za przyzwolenie. Notatki z etapu 3-1 odpowiadają na to samo pytanie piórem samego Dantego: „Każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było.” — a zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB; trudno uznać go za cel całej firmy.” Cel firmy pozostaje więc nieznany wprost i jawnie: firma ma „potężne zaplecze” i wsparcie, „nikt mi niczego nie mówi”. Wiemy tylko, że dla Sonyi „lepszy świat” to miara, którą mierzy każdego, kto po Gałąź sięga ([[limbus-company|Limbus Company]]).
 }}
 
 {{model pewnosc=55 pytanie="Co wstaje z lodowego zamku?"

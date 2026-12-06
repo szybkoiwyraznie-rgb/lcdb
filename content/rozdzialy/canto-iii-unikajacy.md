@@ -1,0 +1,36 @@
+---
+typ: rozdzial
+slug: canto-iii-unikajacy
+tytul: Unikający
+oznaczenie: Canto III
+rodzaj_rozdzialu: canto
+czas_akcji: "984-02"
+numer: 4
+status: w-toku
+epizody: [k-corp]
+frakcje: [limbus-company]
+postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla]
+tagi: [galaz, k-corp, canto-iii]
+utworzono: 2026-12-06
+---
+
+## Streszczenie
+
+{{dostawa
+> Kurtyna opadła nad wesołą, choć zimną komedią.
+> Że teraz nadejdzie tragedia,
+> przeczuwałem jak przez mgłę.
+> Autobus zatrząsł się na wybojach.
+> Za szybą widniała cicha noc.
+}}
+
+{{opracowanie
+Trzecie Canto podróży otwiera się w roku 984-02, na wybojach drogi do K Corp.: kurtyna „opadła nad wesołą, choć zimną komedią” — wyprawa do [[dystrykt-25|Dystryktu 25]] — a bohater „przeczuwał jak przez mgłę”, że teraz nadejdzie tragedia ([[canto-ii-niekochajaca|Canto II]]; [[dante|Dante]]). Na [[mephistopheles|pokładzie Mephistophelesa]] [[charon|Charon]] nuci pieśń, którą Vergilius nazywa cichym i bezbarwnym światem — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — a [[vergilius|Vergilius]] przedstawia cel: „Gniazdo K Corp.” w Dystrykcie 11 ([[nucenie|Nucenie]]).
+}}
+
+{{opracowanie
+Grzesznicy po raz pierwszy niosą zdobytą [[zlote-galezie|Złotą Gałąź]] i prześcigają się w opowieściach o wyczynach w J Corp., ale od samej wzmianki o K Corp. [[sinclair|Sinclair]] zaczyna się trząść — „Zbladł. Obserwuje się też hiperwentylację i dreszcze.”, a kończy wymiotami na podłogę autobusu. Dante odczytuje wzorzec wypraw: zawsze ktoś reaguje nerwowo na miejsce, „bo to miejsce rzeczywiście jest jakoś z tą osobą związane”, i pyta, czy to „ma coś wspólnego z tym, dlaczego trafiliśmy do firmy”. [[faust|Faust]] wychwytuje najpierw zaimek — „…Mówi pan “my”, jak widzę.” — i nie zaprzecza: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.” ([[nucenie|Nucenie]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+
+Razem z etapem przybywają pierwsze „Notatki Dantego”: pięć zdań o firmie, w której pracuje — „To słowo… najtrudniej mi wyjaśnić”, bo „nikt mi niczego nie mówi”, a zdobywanie Złotych Gałęzi okazuje się „tylko celem mojego działu, LCB”; wspólnego celu firmy Dante nie znajduje. „Na początek będę po prostu zapisywał wszystko, czego nie ma w mojej pamięci, ilekroć na to natrafię.” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}

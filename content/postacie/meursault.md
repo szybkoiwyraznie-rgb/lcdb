@@ -79,6 +79,11 @@ Na poziomie -2 kopalni mierzy halę w dwóch zdaniach: „Kontenery z gładkiego
 {{opracowanie
 W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] wymienia pościg na najkrótszą miarę: „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — a na najstraszniejsze domniemanie odpowiada suchym żarem: „Być może tak byłoby lepiej.”
 }}
+### Canto III
+
+{{opracowanie
+Obserwuje Sinclaira jak zawsze od liczb: „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „Od chwili, gdy pan Vergilius wspomniał o K Corp.” — a na pytanie, czemu milczał, odpowiada własnym prawem: „…Ponieważ nie było rozkazu.” ([[nucenie|Nucenie]]).
+}}
 
 ## Relacje
 

@@ -180,6 +180,16 @@ Na poziomie -3 dopowiada wniosek za [[faust|Faust]]: „…To znaczy, że jeste�
 }}
 
 
+### Canto III
+
+{{opracowanie
+W autobusie, nim [[charon|Charon]] skończy nucić, Dante łapie się na to, że „nucił ją w duchu razem z nią” — melodia „wydawała mi się skądś znajoma” ([[nucenie|Nucenie]]). Wyprawa próbuje też jego pamięci inaczej niż przygodą: wobec reakcji Sinclaira na K Corp. pyta Faust o wzorzec — „Czy to ma coś wspólnego z tym, dlaczego trafiliśmy do firmy?” — a Faust wychwytuje zaimek: „…Mówi pan “my”, jak widzę.” ([[faust|Faust]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{opracowanie
+Notatki, które zaczyna spisywać w tym samym etapie, stają się jego metodą ratowania pamięci: „Na początek będę po prostu zapisywał wszystko, czego nie ma w mojej pamięci, ilekroć na to natrafię.” Pierwsze hasło o firmie kończy się „górą pieniędzy” i działami bez wspólnego celu ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+}}
+
 ## Relacje
 
 {{opracowanie

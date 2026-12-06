@@ -121,6 +121,11 @@ Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy I
 {{opracowanie
 Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
 }}
+### Canto III
+
+{{opracowanie
+Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” O nuceniu [[charon|Charon]] mówi jak o świecie: „…cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — i rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Wyprowadza się z niego ostrym rozgraniczeniem: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — „na jego twarzy został tylko blady uśmiech, jakby smutek sprzed chwili był jedynie mgnieniem.” ([[nucenie|Nucenie]]).
+}}
 
 ## Relacje
 
