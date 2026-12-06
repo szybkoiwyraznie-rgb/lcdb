@@ -13,7 +13,7 @@ utworzono: 2026-12-06
 ## Opis
 
 {{opracowanie
-Strażnik trzeciego piętra [[kopalnia-pod-kasynem-poziom-3|kopalni pod kasynem]]: śpiący w lodzie, z którego wstaje, nim oddział dojdzie do zamku. Szybki (2–5), lekki jak lód, na Przebicie słaby — a Uderzenie i oba zimne grzechy bierze podwójnie. Nie okazuje nic — opis zestawienia skraca się do „Część”; nazwa mówi, kim był, nim lód go zatrzymał ([[anomalie|Anomalie]]; [[lodowy-zamek|Lodowy zamek]]).
+„Zamarzający niewolnik z kopalni” — strażnik trzeciego piętra [[kopalnia-pod-kasynem-poziom-3|kopalni pod kasynem]]: śpiący w lodzie, z którego wstaje, nim oddział dojdzie do zamku. Szybki (2–5), lekki jak lód, na Przebicie słaby — a Uderzenie i oba zimne grzechy bierze podwójnie. Nie okazuje nic — opis zestawienia skraca się do „Część”; nazwa mówi, kim był, nim lód go zatrzymał ([[anomalie|Anomalie]]; [[lodowy-zamek|Lodowy zamek]]).
 }}
 
 ## Ciosy

@@ -65,7 +65,7 @@ Rzucono mnie w burzliwe dni
 Mam nadzieję, że pójdę własną drogą  
 Bardzo, bardzo odległe od tej chwili  
 Kiedy spojrzę wstecz na te wspomnienia  
-Oby mi się udało się uśmiechać  
+Oby udało mi się uśmiechać  
 Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
 By dosięgnąć gwiazd jak ptak na nocnym niebie  
 Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
