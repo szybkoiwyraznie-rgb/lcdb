@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu
 tytul: Południowa Sekcja 6 Stowarzyszenia Seven
 grzesznik: ryoshu
+frakcje: [stowarzyszenie-seven]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-12-05-102-poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu-tozsamosc.md
 streszczenie: "Tożsamość Ryōshū — Południowa Sekcja 6 Stowarzyszenia Seven: „Ryōshū na każde pytanie odpowiadała chłodno”, bo „po prostu potrzebne jej było miejsce, gdzie mogłaby pomachać mieczem”. Wszystko, czego dotknęło ostrze, zostawało „obdarte, odcięte, poszatkowane, rozrzucone” — M.S.S.S…"
@@ -13,7 +14,7 @@ utworzono: 2026-12-05
 ## Opis
 
 {{opracowanie
-[[tozsamosci|Tożsamość]] [[ryoshu|Ryōshū]] z [[stowarzyszenia-i-biura|Stowarzyszeń i biur]]: Południowa Sekcja 6 Stowarzyszenia Seven — u nich „Seven zbiera informacje, ale swoich nikomu nie oddaje”, a jej potrzeba jest prosta: „po prostu potrzebne jej było miejsce, gdzie mogłaby pomachać mieczem”. Ciosy tej Tożsamości grają ostrzem: Cięcie, Upper Slash i Zamaszyste cięcie, a obroną jest Kontra. Dwie zdolności, które ma zawsze, to P.N.P. — przy pięciu Obżarstwach zadaje w tej turze o 10% więcej obrażeń Cięcia — oraz Przełamywanie lodów, które każe sojusznikowi o najniższym życiu nakładać o 1 więcej Rozerwania ([[ryoshu|Ryōshū]]).
+[[tozsamosci|Tożsamość]] [[ryoshu|Ryōshū]] z [[stowarzyszenia-i-biura|Stowarzyszeń i biur]]: Południowa Sekcja 6 Stowarzyszenia Seven — u nich „Seven zbiera informacje, ale swoich nikomu nie oddaje”, a jej potrzeba jest prosta: „po prostu potrzebne jej było miejsce, gdzie mogłaby pomachać mieczem”. Ciosy tej Tożsamości grają ostrzem: Slash, Upper Slash i Swash, a obroną jest Kontra. Dwie zdolności, które ma zawsze, to P.N.P. — przy pięciu Obżarstwach zadaje w tej turze o 10% więcej obrażeń Cięcia — oraz Przełamywanie lodów, które każe sojusznikowi o najniższym życiu nakładać o 1 więcej Rozerwania ([[ryoshu|Ryōshū]]).
 }}
 
 ## Słowa

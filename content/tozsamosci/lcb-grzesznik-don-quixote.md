@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-don-quixote
 tytul: LCB Grzesznik
 grzesznik: don-quixote
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-29-030-lcb-grzesznik-don-quixote-tozsamosc.md
 streszczenie: Don Quixote jako Grzesznica Limbus Company — cios Szarża w galopie i słowa wielbicielki Fikserów, która woła „Naprzód, Rosynancie!”.

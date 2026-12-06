@@ -36,8 +36,9 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 14, '10 działów opowieści + Grzesznicy (ADR 0023) + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
+  assert.equal(kafle.length, 15, '10 działów opowieści + Grzesznicy (ADR 0023) + Tożsamości + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
   assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
+  assert.ok(kafle.includes('#/tozsamosci'), 'kafel Tożsamości na stronie głównej prowadzi do listy Tożsamości');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');
@@ -71,6 +72,38 @@ test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kar
   assert.equal(czasy[0], najnowszy, 'pierwsza pozycja pochodzi z najświeższej karty z interpretacją');
 });
 
+test('Podstrona Interpretacje jest LIFO — ta sama kolejność co strona główna', () => {
+  zaladuj();
+  const html = wyrenderujWidok(parsujHash('#/hipotezy'));
+  const start = html.indexOf('<ul class="lista-hipotez">');
+  assert.ok(start >= 0, 'lista interpretacji istnieje na podstronie');
+  const koniec = html.indexOf('</ul>', start);
+  const hrefs = [...html.slice(start, koniec).matchAll(/<a class="karta-tytul" href="(#[^"#]*)/g)].map((m) => m[1]);
+  assert.ok(hrefs.length >= 5, 'podstrona ma pełny spis interpretacji');
+
+  const { strony } = globalThis.LCDB_DATA;
+  const czasy = hrefs.map((h) => strony[h.split('/')[2]]?.czas ?? null);
+  for (let i = 1; i < czasy.length; i += 1) {
+    assert.ok(
+      String(czasy[i - 1] ?? '') >= String(czasy[i] ?? ''),
+      `LIFO: ${czasy[i - 1]} nie jest starsze niż ${czasy[i]} (${hrefs[i - 1]} → ${hrefs[i]})`,
+    );
+  }
+
+  // Kolejność podstrony zgodna z zajawką na stronie głównej: te same karty na tych samych pozycjach.
+  const homeHtml = wyrenderujWidok(parsujHash('#/'));
+  const homeStart = homeHtml.indexOf('<h2>Otwarte interpretacje</h2>');
+  const homeSekcja = homeHtml.slice(homeStart, homeHtml.indexOf('</section>', homeStart));
+  const homeSlugi = [...homeSekcja.matchAll(/href="(#[^"#]*)/g)]
+    .map((m) => m[1])
+    .filter((h) => h !== '#/hipotezy')
+    .map((h) => h.split('/')[2]);
+  const podstronaSlugi = hrefs.map((h) => h.split('/')[2]);
+  for (let i = 0; i < homeSlugi.length; i += 1) {
+    assert.equal(podstronaSlugi[i], homeSlugi[i], `pozycja ${i + 1}: podstrona zgadza się ze stroną główną`);
+  }
+});
+
 test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidywalnie', () => {
   zaladuj();
   const postacieHtml = wyrenderujWidok(parsujHash('#/postacie?rola=protagonista'));
@@ -83,6 +116,29 @@ test('filtry list, wyszukiwarka oraz nieznana ścieżka 404 działają przewidyw
   const brak = parsujHash('#/nie-istnieje/wcale');
   assert.equal(brak.nazwa, '404');
   assert.match(wyrenderujWidok(brak), /Nie ma takiej karty/);
+});
+
+test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzyszenie)', () => {
+  zaladuj();
+  const wszystkieHtml = wyrenderujWidok(parsujHash('#/tozsamosci'));
+  const wszystkie = [...wszystkieHtml.matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  const { strony } = globalThis.LCDB_DATA;
+  const oczekiwane = Object.values(strony).filter((s) => s.typ === 'tozsamosc');
+  assert.equal(wszystkie.length, oczekiwane.length, 'lista bez filtra pokazuje wszystkie Tożsamości');
+
+  assert.match(wszystkieHtml, /Organizacja:/, 'pasek filtrów Tożsamości wg organizacji');
+  for (const slug of ['limbus-company', 'biuro-trzonowiec', 'lobotomy-corporation', 'n-corp', 'stowarzyszenie-seven', 'srodkowy-palec']) {
+    assert.ok(wszystkieHtml.includes(`#/tozsamosci?frakcje=${slug}`), `przycisk filtra dla ${slug}`);
+  }
+
+  const lcb = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=limbus-company')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.equal(lcb.length, 12, 'filtr Limbus Company: dwanaście LCB Grzeszników');
+  const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote'], 'filtr N Corp.: tylko Średni Młot');
+  const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: tylko Południowa Sekcja 6');
+  const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
 });
 
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {

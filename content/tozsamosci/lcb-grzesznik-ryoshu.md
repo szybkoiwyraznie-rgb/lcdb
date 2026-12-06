@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-ryoshu
 tytul: LCB Grzesznik
 grzesznik: ryoshu
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-29-039-lcb-grzesznik-ryoshu-tozsamosc.md
 streszczenie: Ryōshū jako Grzesznica Limbus Company — ciosy Zamaluj, Chlapnij i Pociągnięcie pędzla, słowa artystki, która rusza do walki z hasłem „Pokażę, czym jest sztuka”, a od Kierownika chce tylko zapalniczki.

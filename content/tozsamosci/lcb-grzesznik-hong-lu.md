@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-hong-lu
 tytul: LCB Grzesznik
 grzesznik: hong-lu
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-30-045-grzesznik-lcb-hong-lu-tozsamosc.md
 streszczenie: Hong Lu jako Grzesznik Limbus Company. Ciosy Cięcie w dół, Podwójne uderzenie i Wicher, a na każdą porażkę odpowiedź „Tak bywa”. Słowa paniczyka, który w firmie pierwszy raz poczuł głód i który rodzinę zna jako miejsce, gdzie wbija się nóż w plecy.

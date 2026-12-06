@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-gregor
 tytul: LCB Grzesznik
 grzesznik: gregor
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-12-02-064-grzesznik-lcb-gregor-tozsamosc.md
 streszczenie: "Gregor jako Grzesznik Limbus Company. Zamach, Dźgnięcie i Siekanie, obrona Garda. Słowa żołnierza, który pyta o szefa, nienawidzi długich czułków i przyznaje, że niektóre wspomnienia można by wyciąć w całości."

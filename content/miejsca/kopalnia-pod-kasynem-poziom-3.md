@@ -1,0 +1,34 @@
+---
+typ: miejsce
+slug: kopalnia-pod-kasynem-poziom-3
+tytul: Kopalnia pod kasynem — poziom -3
+rodzaj: miejsce
+dzielnica: dystrykt-10
+frakcja: j-corp
+watki: [skarb-u-kresu-piekla]
+tagi: [kasyno, j-corp, canto-ii]
+utworzono: 2026-12-06
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+#### Kopalnia pod kasynem - poziom -3
+
+**Sinclair:** Robi się coraz zimniej.
+**Sinclair:** Czemu jest tu coraz więcej lodu…?
+**Faust:** Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.
+**Yi Sang:** Wołała mnie pani?
+**Ishmael:** …Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.
+Zostawiwszy westchnienia Ishmael za sobą, zastanowiłem się nad słowami Faust.
+**Dante:** …To znaczy, że jesteśmy blisko Złotej Gałęzi… tak?
+Wydawało mi się, że udzieliłem całkiem wzorowej odpowiedzi.
+**Faust:** Tak, owszem.
+Faust odpowiedziała jednak bez entuzjazmu (choć może tylko w moich uszach tak to zabrzmiało).
+:::
+}}
+
+{{opracowanie
+Poziom -3 [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]] — pierwszy, o którym opowieść mówi przez zimno: „Robi się coraz zimniej.”, „Czemu jest tu coraz więcej lodu…?” ([[coraz-zimniej|Coraz zimniej]]). [[faust|Faust]] czyta z tego, że „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział „jesteśmy blisko Złotej Gałęzi”, a [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] z nadzieją, że „to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+}}

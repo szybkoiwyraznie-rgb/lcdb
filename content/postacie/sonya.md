@@ -35,3 +35,13 @@ Przegrany nie walczy: „obiema dłońmi rozłożył na stole wszystkie karty, k
 - [[va-banque|Va banque]] — po pustej odsłonie przyznaje [[szef-ekipy-tieqiu|Szefowi Ekipy Tieqiu]] „obejście stanowcze”, a przy prasie wspomina wspólne rozmowy „proletariuszy” i pyta o powrót do [[jurodiwi|Jurodiwych]].
 - [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — „obiema dłońmi rozłożył na stole wszystkie karty”: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.”, po czym wychodzi „i już nie wrócił”.
 }}
+
+## Imię
+
+{{kwerenda
+Imię Sonya to rosyjska forma imienia Zofia, wywodzącego się od greckiego σοφία — „mądrość”; wśród pokrewnych form źródło wymienia Sofija, Sofiya i Sofya. Sonya Marmieładowa (Sofja Siemionowna) jest córką pijanego urzędnika Siemiona Marmieładowa, którego Raskolnikow spotyka w karczmie na początku Zbrodni i kary (1866), i należy do głównych postaci tej powieści. {{zrodlo tytul="Sophia (given name) — Wikipedia" adres="https://en.wikipedia.org/wiki/Sophia_(given_name)" data="2026-12-05"}} {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-05"}}
+}}
+
+{{model
+Imię żeńskie nosi w opowieści mężczyzna — ten sam, który przewodzi [[jurodiwi|Jurodiwym]], ugrupowaniu przywodzącemu na myśl głupców dla Chrystusa ([[jurodiwy|jurodiwi]]). Zestawienie z bohaterką Dostojewskiego współbrzmi z tymi obrazami: mądrość imienia i trwanie przy jednym celu mimo nędzy „rodzinnych stron” to cechy, jakie opowieść przypisuje Sonyi z [[j-corp|J Corp.]]. Skąd wzięło się to miano, opowieść jeszcze nie pokazała — na kartę trafia tylko współbrzmienie, bez dalszych losów bohaterki powieści.
+}}

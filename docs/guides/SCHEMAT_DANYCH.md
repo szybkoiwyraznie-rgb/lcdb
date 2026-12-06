@@ -118,7 +118,7 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
   - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — która to Tożsamość tego Grzesznika (1 = pierwsza); silnik pisze „Pierwsza Tożsamość”, „Druga Tożsamość”….
   - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-tozsamosc.md`.
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
-  - Relacje mnogie: `watki`, `konteksty`, `pojecia`.
+  - Relacje mnogie: `frakcje` (organizacja, z której pochodzi Tożsamość lustrzanego świata — LCB, biuro Fikserów, korporacja albo stowarzyszenie; napędza filtr „Organizacja" listy Tożsamości), `watki`, `konteksty`, `pojecia`.
 
 ### 3.12. `przeciwnik` (`content/przeciwnicy/`) i 3.13. `anomalia` (`content/anomalie/`)
 Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludzie i inne istoty (chuligani, żołnierze, dyrektor), `anomalia` to Anomalie i istoty, które zestawienie podpisuje jako walkę z Anomalią. Co to są Anomalie w ogóle, opisuje karta pojęcia `pojecia/anomalie`.

@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: sredni-mlot-n-corp-don-quixote
 tytul: Średni Młot N Corp.
 grzesznik: don-quixote
+frakcje: [n-corp]
 kolejnosc: 2
 zapis: rozgrywka/zapisy/2026-12-05-099-sredni-mlot-n-corp-don-quixote-tozsamosc.md
 streszczenie: "Tożsamość Don Quixote — Średni Młot N Corp., która „ani razu nie poddano jej ‘szkoleniu’” i „ani razu nie tknęła konserwy”, a mimo to najbardziej z wszystkich zatraciła się w doktrynie oczyszczania: młotem, gwoździami i słowami Dzierżącej."

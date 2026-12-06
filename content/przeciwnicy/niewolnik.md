@@ -31,4 +31,5 @@ Niewolnik z kilofem to dla [[j-corp|J Corp.]] żywy licznik długu: „każde ud
 - [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: jeden stoi oko w oko z wypchniętym przez [[rodion|Rodion]] [[gregor|Gregorem]].
 - [[przypadek-i-tyle|Przypadek i tyle]] — po otwarciu klatek dłużnicy machają dalej kilofami: „zostało im jeszcze 47 900 000 uderzeń”.
 - [[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]] — dalsze spotkania poziomu: „×13 w 5 spotkaniach”, m.in. dwaj w pierwszej fali Spotkania 2 „Wyrobisko 1” i trzej w pierwszej fali Spotkania 6.
+- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 13 „Agregaty awaryjne” (sektor 5), czterej.
 }}

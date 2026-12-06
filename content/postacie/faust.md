@@ -169,6 +169,14 @@ Zespół, którego nikt nie rozumiał, zdobywa jej komentarz: „Zapewne nie pla
 Kwituje przepis [[rodion|Rodion]]: „W istocie, to słuszne. Faust też tak uważa.”, w kopalni rozpoznaje „To Peccatula.” i wymienia warunki oswajania Anomalii ([[peccatulum-irae|Peccatulum Irae]]; [[anomalie|Anomalie]]).
 }}
 
+{{opracowanie
+Nad kontenerami poziomu -2 milczy jednym „…”, a po piosence czyta z hali plan kopalni: „Hm… wygląda na to, że od tego odcinka zabrano się do kopania tuneli na dobre.” — „Inaczej nikt nie produkowałby masowo wzmocnionych ludzi…” ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
+}}
+
+{{opracowanie
+Na poziomie -3 odwraca miarę lodu: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” — i potwierdza Dantemu, że „jesteśmy blisko Złotej Gałęzi”, choć „odpowiedziała jednak bez entuzjazmu” ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
 
 ## Relacje
 
