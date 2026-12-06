@@ -60,6 +60,8 @@ export function rozpoznajRodzajSekcji(tekst) {
     // Sekcja encyklopedii gry (`--- ENCYKLOPEDIA ---`): lore świata przedstawionego (ADR 0032).
     // Tylko znacznik — nagłówek z „encyklopedia” w tytule (np. Notatki Dantego) pozostaje notatką.
     if (ZNACZNIK_RE.test(naglowek) && /encykloped/i.test(naglowek)) return 'encyklopedia';
+    // Tekst piosenki pod znacznikiem (LC_2_19f: `--- ENDING SONG ---`) — rodzaj wg ADR 0018.
+    if (ZNACZNIK_RE.test(naglowek) && /pios(ę|e)nka|song/i.test(naglowek)) return 'piosenka';
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';

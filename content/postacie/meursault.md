@@ -76,6 +76,9 @@ Dopowiada za protezowego szefa: „Skąd to wiedziałaś? Z protezy całego cia�
 Na poziomie -2 kopalni mierzy halę w dwóch zdaniach: „Kontenery z gładkiego plastiku w rozmaitych kolorach.” — i odmawia im prostoty: zbyt wiele tu obcych rzeczy, by uznać to za „zwykły zakład produkcyjny”. Kontenery „ruszyły z wesołą piosenką”, jakby odpowiedziały na jego pomiar ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
 }}
 
+{{opracowanie
+W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] wymienia pościg na najkrótszą miarę: „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — a na najstraszniejsze domniemanie odpowiada suchym żarem: „Być może tak byłoby lepiej.”
+}}
 
 ## Relacje
 

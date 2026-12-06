@@ -1,0 +1,133 @@
+---
+typ: scena
+slug: wnetrze-lodowego-zamku
+tytul: Wnętrze lodowego zamku
+epizod: filia-j-03
+numer_sceny: "2-19f"
+kolejnosc: 63
+streszczenie: "W zamku coś pęka („ŁUP!”), tykanie odlicza czas, a zamek „się nie wali, tylko jakby… wstaje” — ciężkie, nie ludzkie kroki gonią oddział do wyjścia. Sonya zatrzymuje goniącego: „Tym zajmę się ja.”, Dante przyznaje milczeniem, że Limbus Company „też koniec końców chce lepszego świata”, a Sonya mówi Dante i Sinclairowi o „dziecku”, które ich odwiedzi, i wskazuje nikłe światło Złotej Gałęzi."
+zapis: rozgrywka/zapisy/2026-12-06-110-canto-ii-niekochajaca-etap-2-19.md
+postacie: [dante, rodion, sonya, sinclair, ishmael, faust, gregor, meursault, heathcliff, ryoshu, yi-sang]
+dzielnice: [dystrykt-10]
+miejsca: [kopalnia-pod-kasynem-poziom-3]
+frakcje: [limbus-company, jurodiwi]
+watki: [skarb-u-kresu-piekla]
+pojecia: [znak]
+sekcje_analizy:
+  - "Wnętrze lodowego zamku → Wnętrze lodowego zamku"
+tagi: [canto-ii]
+utworzono: 2026-12-06
+---
+
+## Treść sceny
+
+{{dostawa
+### Wnętrze lodowego zamku
+
+:::zapis
+#### Wnętrze lodowego zamku
+
+ŁUP!
+**Dante:** Co…
+Zamek zatrząsł się gwałtownie i zewsząd zaczął sypać się gruz.
+**Dante:** J-jeśli tak dalej pójdzie…
+Przez głowę przemyka mi złowieszcza myśl.
+Tykanie brzmiało tak, jakby odliczało nam pozostały czas.
+**Dante:** W… wszyscy uciekać!
+
+#### Lodowy zamek, w którym śpią sąsiedzi
+
+W pośpiechu wydostaliśmy się z zamku.
+**Ishmael:** …Chyba nie mam przywidzeń?
+**Ishmael:** Ten zamek się nie wali, tylko jakby…
+**Faust:** Tak, bez wątpienia wstaje.
+**Gregor:** Nie oglądajcie się! Biegiem!
+**Dante:** Hhh… hhh… No, biegliśmy, ile sił w nogach, ale…
+**Meursault:** Kroki. Nie ludzkie. Ciężkie, ociężałe.
+**Ishmael:** …Wystarczy powiedzieć, że goni nas coś ogromnego!
+**Meursault:** Być może tak byłoby lepiej.
+**Rodion:** D-Dante! Jakoś to załatwiliśmy, to zmywajmy się stąd! Co?
+**Dante:** Z-zaraz! Myślałem tylko o tym, żeby zejść na dół, a co potem…
+**Rodion:** Ach, no weź! To teraz jest problem?!
+**Gregor:** Autobus… gdzie jest autobus?
+**Heathcliff:** Przestańcie pleść bzdury! Na razie biegiem w drugą stronę!
+**Faust:** Zdaje się, że po raz pierwszy słyszę od pana coś logicznego, Heathcliff.
+**Heathcliff:** …Tobie później rozwalę łeb.
+
+
+#### Lodowy zamek, w którym śpią sąsiedzi
+
+**Ishmael:** Tam widać wyjście!
+**Heathcliff:** Kh, ale uparte.
+**Dante:** Żeby się wyrwać, trzeba chyba odwrócić czymś jego uwagę…
+**Ryōshū:** Może rzucić mu jednego? I tak potem wskrzesisz.
+**Sinclair:** Czemu pani na mnie patrzy?!
+**Dante:** …Zaraz, tam…
+**Sonya** (*Jurodiwi*): Tym zajmę się ja.
+**Rodion:** Sonya?! Co ty kombinujesz?
+**Dante:** Rodia! Co ty wygadujesz? Nie jesteśmy w sytuacji, żeby wybrzydzać!
+**Rodion:** Jeszcze nie widziałam, żeby ktoś pomagał bez powodu i niczego przy tym nie kombinował.
+**Sonya:** …
+**Sonya:** Tak jak był dzień, kiedy nie mogłaś wytrzymać i musiałaś podnieść siekierę,
+**Sonya:** tak i we mnie jest chyba jakaś przypadkowa potrzeba, której nie umiem wyjaśnić.
+**Sonya:** Dante, twoja organizacja też koniec końców chce lepszego świata, prawda?
+**Dante:** Y… yhm?
+Czym właściwie jest lepszy świat?
+Dopiero teraz uświadomiłem sobie, że ani razu nie zastanawiałem się, jaki cel ma Limbus Company.
+Na szczęście moje niepewne bąknięcie nie dotarło do Sonyi, więc chyba wziął je za coś w rodzaju odpowiedzi twierdzącej.
+**Sonya:** Milczenie bywa przyzwoleniem. Przyjmę, że tak.
+**Sonya:** I jeszcze… wkrótce tamto dziecko odwiedzi także ciebie.
+**Dante:** Dziecko?
+**Sinclair:** Hę?
+**Sinclair:** Ach… przepraszam. Chyba mi się przywidziało. Przez chwilę na czole tego pana…
+**Sonya:** Tak, mówię o dziecku, które i na tobie odcisnęło ślad. Czeka cię wzruszające spotkanie po latach.
+Sonya odwraca się i ruchem podbródka wskazuje coś za sobą.
+Między zwalonymi bryłami lodu widać było światło. Nikłe, ale wyraźne…
+**Dante:** Złota Gałąź…
+**Sonya:** Ale nie licz, że przy następnym spotkaniu znów najdzie mnie tak życzliwy odruch.
+**Sonya:** Jeśli zobaczę wyraźną drogę do dobrobytu wielu, bez wahania wybiorę drugą stronę.
+Po tych zagadkowych słowach jeden po drugim zaczęli się pojawiać Jurodiwi Sonyi.
+Cóż… może to był moment na jakąś wzruszającą kwestię w stylu ‘Nigdy cię nie zapomnę!’, ale…
+…zanim do tego doszło, pierwsza ruszyła pędem do wyjścia Rodion.
+**Yi Sang:** Panno Rodion. Nie niepokoi to pani?
+**Rodion:** Co?
+**Yi Sang:** Jakkolwiek się rzeczy potoczyły, ów człowiek był przecie pani przyjacielem.
+**Rodion:** Ach~ On ma łeb na karku, na pewno z nawiązką znajdzie sposób, żeby przeżyć.
+**Yi Sang:** …Zaiste, przyjaźń idealna.
+Jakiś czas później…
+Byłem wykończony, ale Vergilius tak groźnie świdrował mnie wzrokiem, że złożyłem krótki raport z dzisiejszej wyprawy.
+
+:::
+}}
+
+## Analiza
+
+{{opracowanie
+### Wnętrze lodowego zamku
+
+Wejście do zamku odlicza czas: „ŁUP!”, „Zamek zatrząsł się gwałtownie i zewsząd zaczął sypać się gruz.”, „Tykanie brzmiało tak, jakby odliczało nam pozostały czas.” ([[dante|Dante]]: „W… wszyscy uciekać!”). Poza murami zamek zaczyna się podnosić: [[ishmael|Ishmael]] „Ten zamek się nie wali, tylko jakby…”, [[faust|Faust]]: „Tak, bez wątpienia wstaje.” — a [[meursault|Meursault]] mierzy pościg najkrótszą miarą: „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — [[ishmael|Ishmael]]: „…Wystarczy powiedzieć, że goni nas coś ogromnego!”, Meursault: „Być może tak byłoby lepiej.” ([[ishmael|Ishmael]]; [[lodowy-zamek|Lodowy zamek]]). Panika domyka obraz: [[gregor|Gregor]] „Autobus… gdzie jest autobus?”, [[heathcliff|Heathcliff]] „Przestańcie pleść bzdury! Na razie biegiem w drugą stronę!”, a [[faust|Faust]]: „Zdaje się, że po raz pierwszy słyszę od pana coś logicznego, Heathcliff.” — „…Tobie później rozwalę łeb.”
+}}
+
+{{opracowanie
+Przy wyjściu [[ryoshu|Ryōshū]] proponuje „Może rzucić mu jednego? I tak potem wskrzesisz.” — i przerażony [[sinclair|Sinclair]] dopytuje „Czemu pani na mnie patrzy?!”. Wtedy [[sonya|Sonya]]: „Tym zajmę się ja.” — [[rodion|Rodion]] nie wierzy: „Sonya?! Co ty kombinujesz?”, a Sonya tłumaczy pomoc własną miarą: „Tak jak był dzień, kiedy nie mogłaś wytrzymać i musiałaś podnieść siekierę, tak i we mnie jest chyba jakaś przypadkowa potrzeba, której nie umiem wyjaśnić.” ([[sonya|Sonya]]; [[jurodiwi|Jurodiwi]]).
+}}
+
+{{opracowanie
+Zanim rozstanie się z drużyną, Sonya zaczepia [[dante|Dantego]] o cel: „Dante, twoja organizacja też koniec końców chce lepszego świata, prawda?” — „Y… yhm?” i wyznanie zegara: „Czym właściwie jest lepszy świat? Dopiero teraz uświadomiłem sobie, że ani razu nie zastanawiałem się, jaki cel ma Limbus Company.” Sonya przyjmuje: „Milczenie bywa przyzwoleniem. Przyjmę, że tak.” — i dorzuca ostrzeżenie z przyszłości: „wkrótce tamto dziecko odwiedzi także ciebie.” — „mówię o dziecku, które i na tobie odcisnęło ślad. Czeka cię wzruszające spotkanie po latach.” Sinclair słyszy coś własnego: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” ([[znak|Znak]]; [[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+Sonya odwraca się „i ruchem podbródka wskazuje coś za sobą”: „Między zwalonymi bryłami lodu widać było światło. Nikłe, ale wyraźne…” — [[dante|Dante]]: „Złota Gałąź…”. Warunek pożegnania zostaje ostrym zapisem: „Ale nie licz, że przy następnym spotkaniu znów najdzie mnie tak życzliwy odruch. Jeśli zobaczę wyraźną drogę do dobrobytu wielu, bez wahania wybiorę drugą stronę.” ([[sonya|Sonya]]; [[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). Jurodiwi wychodzą jeden po drugim, a pierwsza do wyjścia „ruszyła pędem” [[rodion|Rodion]] — [[yi-sang|Yi Sang]] dopytuje o przyjaźń: „Jakkolwiek się rzeczy potoczyły, ów człowiek był przecie pani przyjacielem.” — „On ma łeb na karku, na pewno z nawiązką znajdzie sposób, żeby przeżyć.” — „…Zaiste, przyjaźń idealna.”
+}}
+
+{{model pewnosc=75 pytanie="Czym jest dziecko, które odcisnęło ślad na czole Sinclaira?"
+Sonya widzi „dziecko” na czole Dantego i mówi Sinclairowi, że ślad odcisnęło „i na tobie”, zapowiadając „wzruszające spotkanie po latach”; Sinclair sam przez chwilę widzi coś na czole Dantego. Brzmi to jak obecność, którą nosi się w sobie — ktoś z przeszłości, czekający na spotkanie; opowieść nie nazywa jednak ani dziecka, ani tego, skąd ślad.
+}}
+
+{{model pewnosc=60 pytanie="Jaki cel ma Limbus Company?"
+Dante przyznaje w myślach, że „ani razu nie zastanawiałem się, jaki cel ma Limbus Company”, a Sonya przyjmuje milczenie za przyzwolenie, że firma „też koniec końców chce lepszego świata”. Odpowiedź Milczącego zegara nie jest odpowiedzią — cel firmy pozostaje nieznany także czytelnikowi; wiemy tylko, że dla Sonyi „lepszy świat” to miara, którą mierzy każdego, kto po Gałąź sięga.
+}}
+
+{{model pewnosc=55 pytanie="Co wstaje z lodowego zamku?"
+Zamek „się nie wali, tylko jakby… wstaje”, a za oddziałem idą „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — Sonya zostaje, żeby je zatrzymać. Najpewniej to oni: sąsiedzi Rodion zbudzeni z lodu (Wybudzony sąsiad z zestawienia piętra), którzy śpią „w lodzie zamku” od jej przyjścia. Opowieść nie pokazuje jednak goniącego wprost.
+}}

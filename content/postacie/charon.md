@@ -94,6 +94,12 @@ Na rozkaz „Charon, postój.” Charon pyta: „Co to ‘postój’?”, a po w
 **[[yuri|Yuri]].** Dla niej Różowa, która „ciągle trajkocze” i zasłania ją „dziwnym papierem”. Ostatecznie to Yuri uczy ją czytać mapę.
 }}
 
+### Canto II
+
+{{opracowanie
+Pod koniec [[filia-j-03|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+}}
+
 ## Imię
 
 {{kwerenda

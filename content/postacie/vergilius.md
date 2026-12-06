@@ -118,6 +118,10 @@ Gdy Faust przekazuje wiadomość, że „Sekcja Operacji Specjalnych 4 zespołu 
 Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy Ishmael pyta o cel, odpowiada: „Ach, moje przeoczenie. Właśnie się zastanawiałem, czy w ogóle warto wam tłumaczyć zadanie.”. Nazywa Grzeszników „zgrają łamag”, obiecuje, że „Zwłaszcza po naszej Rodion wiele sobie obiecuję”, i oznajmia nowy cel: „Złotą Gałąź trzeba będzie tym razem odbić… …z podziemi kasyna.” w J Corp. Przypomina klęskę („pierwsze zadanie należało do łatwiejszych. Choć oblaliście je z fasonem”), grozi „trzecią zasadą” i przyznaje: „Jestem bardziej wrażliwy, niż na to wyglądam.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
+}}
+
 ## Relacje
 
 {{opracowanie

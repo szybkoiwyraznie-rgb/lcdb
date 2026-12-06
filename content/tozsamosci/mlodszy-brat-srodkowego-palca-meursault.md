@@ -156,3 +156,7 @@ Lustrzane światy pokazują obok niego syndykat innego Palca: w [[klan-kurokumo|
 {{model pewnosc=55 pytanie="Czy Księga zemsty Środkowego Palca i kary Kurokumo to jeden porządek Palców?"
 W Kurokumo „słowo przełożonego jest święte”, a kary spadają palcami, rękami, głowami; w Środkowym Palcu Meursault wylicza winy po artykułach i dopełnia zemsty śmiercią — nawet za westchnienia. Oba lustrzane światy nie zostawiają drobnostki bez rozliczenia, jakby mówili dwoma dialektami tej samej dyscypliny Palców. Opowieść nie mówi jednak, czy mają wspólny szczyt ([[srodkowy-palec|Środkowy Palec]]; [[klan-kurokumo|Klan Kurokumo]]).
 }}
+
+{{model pewnosc=60 pytanie="Czy reguła rodziny Środkowego Palca z konfesjonału to ta sama pamięć, którą niesie Tożsamość?"
+Konfesjonał [[rodion|Rodion]] przywołuje regułę rodziny: „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny” — i zemsta spada „po punktach”, aż sąsiedzi Zaułków „skończyli jako trupy ułożone w wieże” ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Tożsamość niesie tę samą pamięć jako ciosy: Pamiętamy, Zapisujemy, a obrona to Oddać z nawiązką. Najpewniej lustrzany świat pokazuje, jak rodzina Palca liczy krzywdy — choć opowieść nie mówi, czy poborczyni „z wielką władzą” należała do tej samej rodziny, którą młodszy brat służy.
+}}

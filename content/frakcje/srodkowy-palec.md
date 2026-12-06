@@ -48,6 +48,36 @@ utworzono: 2026-12-06
 Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-kurokumo|Klan Kurokumo]] jest „organizacja podległa ‘Palcowi’, i to samemu Kciukowi”, który „ponad wszystko ceni dyscyplinę, zasady i hierarchię”, a rangi schodzą od kumicho przez kashirę i zastępcę po wakashu — „Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
 }}
 
+## Zemsta rodziny
+
+{{dostawa
+:::zapis
+**Sonya:** Ale panoszyć się mogła tylko dlatego… że ktoś z jej rodzeństwa należał do ‘Środkowego Palca’.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Sonya:** Wiesz? Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Sonya:** Dla nich ważne jest nie to, ‘kto’ to zrobił, tylko to, ‘co’ się dzieje z tymi, którzy ich tkną.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Sonya:** Mieszkańcy Zaułków, uradowani, że pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże.
+:::
+}}
+
+{{opracowanie
+Konfesjonał lodowego zamku pokazuje rodzinę w działaniu: [[rodion|Rodion]] rozłupała głowę poborczyni, która „całe życie tylko łupiła sąsiadów”, a że „ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”, zemsta rodziny spadła na cały Zaułek — sąsiedzi „w tej radości skończyli jako trupy ułożone w wieże” ([[lodowy-zamek|Lodowy zamek]]; [[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Zasada jest ta sama, którą [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat]] odmawia w lustrze: „Środkowy Palec zawsze oddaje” i „nic nie jest drobnostką” — liczy się nie ‘kto’, ale ‘co’ się dzieje z tymi, którzy ich tkną.
+}}
+
 {{model pewnosc=55 pytanie="Czy Środkowy Palec stoi w porządku syndykatów pod Kciukiem?"
 Klan Kurokumo podlega „Palcowi” — samemu Kciukowi, który ceni dyscyplinę, zasady i hierarchię. Rodzina Środkowego Palca rządzi się własną ręką: Młodsi Bracia „Wspieramy Starszych i siebie nawzajem”, a rozliczenia wiedzie Księga zemsty, nie hierarchia rang. Czy Kciuk stoi także nad Środkowym Palcem — opowieść nie mówi; łączy je zbieżność nazwy i ten sam lustrzany świat syndykatów ([[klan-kurokumo|Klan Kurokumo]]).
 }}

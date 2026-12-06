@@ -137,6 +137,10 @@ Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Cz
 }}
 
 
+{{opracowanie
+W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
+}}
+
 ## Relacje
 
 {{opracowanie

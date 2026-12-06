@@ -8,6 +8,7 @@ pierwsze_wystapienie: rola-szefa
 miejsca: [kasyno-najwyzsze-pietro]
 frakcje: [jurodiwi]
 watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
+pojecia: [znak]
 tagi: [jurodiwi, canto-ii, kasyno]
 utworzono: 2026-12-05
 ---
@@ -15,7 +16,7 @@ utworzono: 2026-12-05
 ## Portret
 
 {{opracowanie
-Przewodzący [[jurodiwi|Jurodiwym]] i przyjaciel [[rodion|Rodion]] „z rodzinnych stron”. Wchodzi ostatni, co [[aida|Aida]] kwituje żartem o „syndromie głównego bohatera”: „Musisz się spóźnić, żeby wszyscy na ciebie patrzyli, co?” — „Główną bohaterką zawsze jest pani, pani Aido.” ([[rola-szefa|Rola szefa]]). Rodion dowiaduje się od niego, że nadal prowadzi organizację: „Ty… dalej przewodzisz Jurodiwym?” — „Cóż, ‘dalej’… To przecież tylko ty jedna nagle odeszłaś.” Stawka gry to dla niego rzecz głębsza niż pieniądze: „Złota Gałąź potrafi o wiele więcej, Rodia. Mój cel wtedy i teraz pozostaje ten sam. Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+Przewodzący [[jurodiwi|Jurodiwym]] i przyjaciel [[rodion|Rodion]] „z rodzinnych stron”. Wchodzi ostatni, co [[aida|Aida]] kwituje żartem o „syndromie głównego bohatera”: „Musisz się spóźnić, żeby wszyscy na ciebie patrzyli, co?” — „Główną bohaterką zawsze jest pani, pani Aido.” ([[rola-szefa|Rola szefa]]). Rodion dowiaduje się od niego, że nadal prowadzi organizację: „Ty… dalej przewodzisz Jurodiwym?” — „Cóż, ‘dalej’… To przecież tylko ty jedna nagle odeszłaś.” Stawka gry to dla niego rzecz głębsza niż pieniądze: „Złota Gałąź potrafi o wiele więcej, Rodia. Mój cel wtedy i teraz pozostaje ten sam. Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). Ludzi mierzy przy tym miarą Znaku: bez niego „nie masz w sobie siły, by kogokolwiek prowadzić”, a Rodion, której go brak, nie potrafi Znaku „nawet dostrzec” ([[znak|Znak]]).
 }}
 
 {{opracowanie
@@ -34,6 +35,9 @@ Przegrany nie walczy: „obiema dłońmi rozłożył na stole wszystkie karty, k
 - [[rola-szefa|Rola szefa]] — ostatni z licytantów przy stole o [[zlote-galezie|Złotą Gałąź]]; uśmiecha się łagodnie do [[rodion|Rodion]], „Dawno się nie widzieliśmy, Rodia.”
 - [[va-banque|Va banque]] — po pustej odsłonie przyznaje [[szef-ekipy-tieqiu|Szefowi Ekipy Tieqiu]] „obejście stanowcze”, a przy prasie wspomina wspólne rozmowy „proletariuszy” i pyta o powrót do [[jurodiwi|Jurodiwych]].
 - [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — „obiema dłońmi rozłożył na stole wszystkie karty”: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.”, po czym wychodzi „i już nie wrócił”.
+- [[lodowy-zamek|Lodowy zamek, w którym śpią sąsiedzi]] — czeka przed zamkiem, który „to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi”; proponuje świat, w którym „na ziemi nikt już nie głoduje”, a po odmowie Rodion mówi jej wprost: „ty nie masz Znaku” i „nie masz w sobie siły, by kogokolwiek prowadzić” ([[znak|Znak]]; [[jurodiwi|Jurodiwi]]).
+- [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]] — zostaje sam na sam z tym, co wstaje z lodu: „Tym zajmę się ja.” — i na pożegnanie zapowiada „wzruszające spotkanie po latach” z „dzieckiem, które i na tobie odcisnęło ślad”.
+- [[gdzies-w-zauolkach|Gdzieś w Zaułkach]] — melduje [[hermann|Hermann]], że „Metoda, którą pani podsunęła, okazała się jednak chybiona”, broni przyszłości Rodion i pyta o własną odpowiedzialność: „Nie zbeszta mnie pani?” ([[n-corp|N Corp.]]).
 }}
 
 ## Imię

@@ -48,6 +48,12 @@ Tomah — żołnierz G Corp. z działu konserwacji biomimetyki — nazywa ją �
 Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głosy „???” — „Szukaliście Gałęzi?” i „Okazja, po którą nikt nie sięgnął, po prostu przepada.”. Opowieść nie przypisuje ich żadnej postaci. Hermann przyszła po gałąź i przemawia z góry: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Jeśli jej grupa śledziła poczynania Limbus Company, zjawili się w filii nie przypadkiem. Przeciw: mogła ocenić sytuację dopiero wtedy, gdy zastała Grzeszników przed fałszywym jabłkiem.
 }}
 
+### Canto II
+
+{{opracowanie
+Finał Canto II pokazuje ją tam, gdzie Grzeszników nie ma: „Gdzieś w Zaułkach” przyjmuje meldunek [[sonya|Sonyi]] z rozbitą robotą o [[jurodiwi|Jurodiwych]]. Ocena brzmi jak raport: „Imponujące. Jurodiwy. Mało, że do szczętu wymiotłeś tylu wrogów… to jeszcze spaliłeś wszystkie te pieniądze.” — a za chybioną metodę nie ma besztania: „Od besztania Gałąź nie wyrośnie, prawda?”. Jedyną pochwałę, jaką ma w zanadrzu, odmierza warunkowo: „Gdybyś jeszcze przyniósł Złotą Gałąź, to bym cię nawet pochwaliła.”. O Rodion mówi tak, jak mierzy wszystko inne: „A myślałam, że to jakaś święta, której nie zachwieje nic z zewnątrz… a to taka sama marzycielka jak ty, co?” — i każe to uwzględnić przy „decydowaniu, co dalej”. Stawkę nazywa na koniec: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
 ## Relacje
 
 {{opracowanie

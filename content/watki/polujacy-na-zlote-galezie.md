@@ -58,6 +58,16 @@ Na pokładzie Mephistophelesa Dante pyta [[vergilius|Vergiliusa]] wprost, czy wi
 Na Ulicy Lombardów Faust dokłada do tego wyznanie: „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”. Jeśli pierwszy etap był testem z góry zaplanowanym, to druga grupa i „inne grupy” przy gałęziach mieszczą się w tym samym schemacie kogoś, kto puszcza Grzeszników przed siebie. Vergiliusa na spotkaniu z LCC nie ma — Effie tłumaczy to wstydem, Heathcliff celowością ([[punkt-zbiorki|Punkt zbiórki]]; [[lcc|LCC]]).
 }}
 
+## Gdzieś w Zaułkach
+
+{{opracowanie
+Finał Canto II dokłada pierwszy meldunek z drugiej strony polowania: [[hermann|Hermann]] przyjmuje relację [[sonya|Sonyi]] z rozbitą robotą — Gałęzi nie przyniósł, bo „Metoda, którą pani podsunęła, okazała się jednak chybiona”. Besztania nie ma: „Od besztania Gałąź nie wyrośnie, prawda?” — zamiast tego Hermann nazywa stawkę: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” Polowanie na pojedyncze Gałęzie zamienia się w gonitwę za całym pękiem ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+}}
+
+{{model pewnosc=70 pytanie="Co znaczy „cały pęk” Gałęzi?"
+Hermann oddziela zdobycz pojedynczej Gałęzi od celu: „kto na końcu weźmie do ręki cały pęk”. Liczy się nie to, kto ma którąś Gałąź, ale to, kto zgromadzi wszystkie — i rodzi pytanie, ile Gałęzi w ogóle jest. Opowieść nie mówi, gdzie pęk rośnie ani kto go zbiera; na dziś to wyzwanie rzucone wszystkim, którzy polują ([[zlote-galezie|Złote Gałęzie]]).
+}}
+
 {{model pewnosc=55 pytanie="Czy Hermann wie o zegarze Dantego?"
 Hermann mówi o Grzesznikach pewnie: „Wy… nie umieracie, ale my… będziemy was zabijać” — i zapowiada: „Będziemy się często widywać”. Nie było jej przy żadnym zmartwychwstaniu Grzeszników, a zegar Dantego nie jest rzeczą, o której się mówi otwarcie. Jeśli wie o nieśmiertelności zawczasu, zna plan Vergiliusa albo ma własne oko na autobus. Przeciw: mogła po prostu widzieć, jak po walce stają na nogi — a „często widywać” to groźba kogoś, kto liczy na kolejne spotkania w interesach.
 }}

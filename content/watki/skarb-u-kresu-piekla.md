@@ -84,3 +84,13 @@ W finale [[etap-filia-d-02|Filii D-02]] pierwsza Złota Gałąź wyłania się d
 {{opracowanie
 Droga do skarbu w podziemiach kasyna prowadzi piętro wyżej: popis Sinclaira otwiera drużynie [[kasyno-poziom-3|trzeci poziom]], a tam wita ją już „inna organizacja, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipa Tieqiu]]. Pierwsza fala łączy jej członków z ochroną sali, w drugiej ekipa walczy sama ([[powitanie|Powitanie]]; [[powitanie-2|Powitanie 2]]).
 }}
+
+## Lodowy zamek
+
+{{opracowanie
+Cel spełnia się na kresie [[filia-j-03|Filia J-03]]: „Złota Gałąź jest w tym zamku, Rodia” mówi [[sonya|Sonya]] przed wejściem, a oddział wychodzi z zamku z Gałęzią — „Bądź co bądź przynieśliśmy Złotą Gałąź.” brzmi na [[mephistopheles|Mephistophelesie]] ([[lodowy-zamek|Lodowy zamek]]; [[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Zamek „powstał dla ciebie z rezonansu Złotej Gałęzi” — Gałąź skuliła zamrożone strony [[przeszlosc-rodion|przeszłości Rodion]] w konfesjonał, zanim pozwoliła się zabrać ([[dystrykt-25|Dystrykt 25]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy Gałąź sama stworzyła lodowy zamek?"
+Sonya mówi wprost, że konfesjonał „powstał dla ciebie z rezonansu Złotej Gałęzi”, a zamek „skuł twardy lód… od chwili, gdy postawiłaś tu stopę” — im bliżej Gałęzi, tym częstsze anomalie i tym więcej lodu ([[coraz-zimniej|Coraz zimniej]]). Najprościej przyjąć, że Gałąź rezonowała z przeszłością Rodion i zbudowała z niej konfesjonał. Przeciw: rezonans mógł być tylko kluczem, a lód — dziełem kopalni, która „produkuje” anomalie od pięter.
+}}
