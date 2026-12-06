@@ -132,6 +132,10 @@ Jakimś cudem powstrzymuje odruch wymiotny przy szczątkach [[szef-ekipy-tieqiu|
 Na poziomie -2 kopalni jego przeczucia się sprawdzają: „Mam złe przeczucia…”, a potem dopytuje o to, czego nikt nie widział od wejścia pod ziemię: „Czemu od poziomu -2 nie widać żadnych strażników?” — odpowiedź przynosi piosenka kontenerów ([[wesola-piosenka|Wesoła piosenka]]; [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
 }}
 
+{{opracowanie
+Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Czemu jest tu coraz więcej lodu…?” — a odpowiedź Fausta każe widzieć w częstszych anomaliach dobry znak ([[coraz-zimniej|Coraz zimniej]]; [[kopalnia-pod-kasynem-poziom-3|Kopalnia pod kasynem]]).
+}}
+
 
 ## Relacje
 

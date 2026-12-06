@@ -175,6 +175,10 @@ Winda zdejmuje z niego „rolę szefa”: przyznaje, że „Nie miałem poczucia
 Na poziomie -2 zegar przyjmuje wnioski Fausta i każe stąd wychodzić: „Dobra, rozumiem, ale uciekajmy! One śpiewały i pokazywały prosto na nas!” — póki piosenka kontenerów wskazuje prosto na drużynę ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
 }}
 
+{{opracowanie
+Na poziomie -3 dopowiada wniosek za [[faust|Faust]]: „…To znaczy, że jesteśmy blisko Złotej Gałęzi… tak?” — i myśli, że odpowiedź była „całkiem wzorowa”; Faust potwierdza bez entuzjazmu, a zegar „może tylko w moich uszach” to słyszy ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
 
 ## Relacje
 

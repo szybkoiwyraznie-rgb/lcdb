@@ -6,10 +6,10 @@ rozdzial: canto-ii-niekochajaca
 kolejnosc: 19
 rodzaj: glowny
 status: rozegrane
-sceny: [kawalek-papieru, przypadek-i-tyle, wesola-piosenka]
+sceny: [kawalek-papieru, przypadek-i-tyle, wesola-piosenka, coraz-zimniej]
 postacie: [dante, rodion, saude, meursault, effie, yi-sang, sinclair, faust, ishmael, gregor, hong-lu, ryoshu, outis, heathcliff, dluznik-zakladnik]
 dzielnice: [dystrykt-10]
-miejsca: [kasyno-najwyzsze-pietro, kopalnia-pod-kasynem-poziom-1, kopalnia-pod-kasynem-poziom-2]
+miejsca: [kasyno-najwyzsze-pietro, kopalnia-pod-kasynem-poziom-1, kopalnia-pod-kasynem-poziom-2, kopalnia-pod-kasynem-poziom-3]
 frakcje: [limbus-company, lcc, j-corp, gang-tingtang]
 watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 tagi: [kasyno, j-corp, canto-ii]
@@ -27,7 +27,7 @@ Etap 2-19 prowadzi drużynę windą w dół — omijając szczątki [[szef-ekipy
 }}
 
 {{opracowanie
-Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]). Dalsze sektory piętra grają dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie przyjmuje wyzwanie — „Gry to moja specjalność!” — a po trzeciej przegranej krupierów „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” W lustrze [[meursault|Meursault]] zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: „Meursault. Służę Starszemu Bratu. To wszystko.” — a rękę wiedzie mu Księga zemsty, bo „Środkowy Palec zawsze oddaje.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]; [[srodkowy-palec|Środkowy Palec]]).
+Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]). Dalsze sektory piętra grają dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie przyjmuje wyzwanie — „Gry to moja specjalność!” — a po trzeciej przegranej krupierów „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” W lustrze [[meursault|Meursault]] zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: „Meursault. Służę Starszemu Bratu. To wszystko.” — a rękę wiedzie mu Księga zemsty, bo „Środkowy Palec zawsze oddaje.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]; [[srodkowy-palec|Środkowy Palec]]). Niżej robi się „coraz zimniej”, a [[faust|Faust]] czyta z częstszych anomalii znak: oddział „jesteśmy blisko Złotej Gałęzi”; [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] — „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
 ## Przeciwnicy
@@ -41,5 +41,5 @@ W Montowni podzespołów czeka największa istota fabryki: [[chcesz-oberwach-bol
 }}
 
 {{opracowanie
-Strażników nie ma już wcale. Na Sali wesołej ruletki (sektor 5) gromada wzmocnionych ludzi gra w ruletkę — jeśli Grzesznicy nie podejmą gry, stają dwie [[silniejszy-serio|Silniejszy? Serio?]] i dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; w Agregatach awaryjnych czterej [[niewolnik|Niewolnicy]]. W sektorze 6, w Testach bezpieczeństwa i Kontroli jakości, dochodzą [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], a w sektorze 7 — w Obróbce końcowej, ze [[peccatulum-morositatis|Peccatulum Morositatis]] u boku [[peccatulum-irae|Peccatulum Irae]] — i na Składowisku Odpadów Trzewiki pozostają same ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).
+Strażników nie ma już wcale. Na Sali wesołej ruletki (sektor 5) gromada wzmocnionych ludzi gra w ruletkę — jeśli Grzesznicy nie podejmą gry, stają dwie [[silniejszy-serio|Silniejszy? Serio?]] i dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; w Agregatach awaryjnych czterej [[niewolnik|Niewolnicy]]. W sektorze 6, w Testach bezpieczeństwa i Kontroli jakości, dochodzą [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], a w sektorze 7 — w Obróbce końcowej, ze [[peccatulum-morositatis|Peccatulum Morositatis]] u boku [[peccatulum-irae|Peccatulum Irae]] — i na Składowisku Odpadów Trzewiki pozostają same. W sektorze 9, na Wysuniętej bazie, czeka główna istota piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]] — z dwiema Czarującymi i jedną Opętaną Różową Trzewiką; między jej różowymi wstążkami głos woła „Czego pragniesz?”, „Włóż mnie.”, „Zaniosę cię, dokąd zechcesz.” ([[wesola-piosenka|Wesoła piosenka]]; [[stuk-puk-tancz|Stuk-puk? Tańcz!]]).
 }}

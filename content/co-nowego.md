@@ -1,3 +1,11 @@
+## 2026-12-06 — Coraz zimniej, coraz bliżej
+
+Na [[kopalnia-pod-kasynem-poziom-3|poziomie -3 kopalni]] „Robi się coraz zimniej”, a lodu przybywa — [[faust|Faust]] odwraca miarę: „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział „jesteśmy blisko Złotej Gałęzi” ([[zlote-galezie|Złota Gałąź]]). Potwierdzenie „Tak, owszem.” pada jednak bez entuzjazmu, a [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]]: „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+
+Na Wysuniętej bazie (sektor 9 piętra 2) czeka główna istota piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]] — między różowymi wstążkami, których głos woła: „Czego pragniesz?”, „Włóż mnie.”, „Zaniosę cię, dokąd zechcesz.” Odmowa znaczy „rozsupłać węzeł splątany z żądz”; po porażce „Chyba nie da się już ani myśleć, ani stawiać oporu.” ([[czarujace-rozowe-trzewiki|Różowe Trzewiki]]; [[anomalie|Anomalie]]).
+
+W lustrze [[hong-lu|Hong Lu]] zjawia się [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] — [[klan-kurokumo|Klan Kurokumo]], syndykat podległy Kciukowi, w którym rangi schodzą od kumicho do wakashu, a słowo przełożonego jest tym świętsze, im niżej stoi. Najniższa ranga jednak „Nie “gnojku”, tylko Hong Lu.”, cięcie „zawsze sprawia przyjemność. Tylko cięcie na rozkaz jest jakieś… nudne.”, a kashira trzyma go przy sobie, bo „do ludzi to masz rękę jak nikt…” ([[tozsamosci|Tożsamości]]).
+
 ## 2026-12-06 — Księga zemsty i wesoła ruletka
 
 Piętro 2 [[kopalnia-pod-kasynem-poziom-2|kopalni]] gra dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie stawia się do gry — „Gry to moja specjalność!” — a kulka ma wpadać na coraz wyższe pola: „Czerwone 4!!!”, „Żółte 6!!!”, „Niebieskie 8!!!”. Po każdej przegranej krupier „pada, sypiąc iskrami”, a po trzeciej „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” Na dalszych sektorach dochodzą nowe istoty: [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], które z każdej głębokiej rany tańczą mocniej, oraz [[peccatulum-morositatis|Peccatulum Morositatis]] — grzeszek markotności, u boku [[peccatulum-irae|Peccatulum Irae]] ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).

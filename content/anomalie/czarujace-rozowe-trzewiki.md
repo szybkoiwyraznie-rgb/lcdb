@@ -33,7 +33,7 @@ Ciosy nazywają dramat pragnień: gest stłamszony, pragnienia, które zaciskaj�
 ### Canto II
 
 {{opracowanie
-- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 14 „Testy bezpieczeństwa” (sektor 6), dwie w pierwszej fali u boku [[silniejszy-serio|Silniejszy? Serio?]] i [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; Spotkanie 15 „Kontrola jakości” (sektor 6), jedna; Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-irae|Peccatulum Irae]]; Spotkanie 17 „Składowisko Odpadów” (sektor 7), dwie.
+- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 14 „Testy bezpieczeństwa” (sektor 6), dwie w pierwszej fali u boku [[silniejszy-serio|Silniejszy? Serio?]] i [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; Spotkanie 15 „Kontrola jakości” (sektor 6), jedna; Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-irae|Peccatulum Irae]]; Spotkanie 17 „Składowisko Odpadów” (sektor 7), dwie; oraz Spotkanie 18 „Wysunięta baza” (sektor 9), dwie u boku [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]] i głównej istoty piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]].
 }}
 
 ## Nazwa

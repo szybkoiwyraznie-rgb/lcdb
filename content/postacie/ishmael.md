@@ -184,6 +184,10 @@ Stoi z drużyną za drzwiami z ryżowego papieru i podsłuchuje ostatnie rozdani
 Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli oszczędnie urządzić sobie skarbców.”, broni prostoty przed [[hong-lu|Hong Lu]] („U ciebie w domu na coś, co trzęsie kratami… mówi się ‘zwierzątko’?”) i żartuje o „świetnych psach stróżujących” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” — wysyła go w stronę czegoś jeszcze zimniejszego, choć opowieść nie mówi, dokąd ([[coraz-zimniej|Coraz zimniej]]).
+}}
+
 
 ## Relacje
 

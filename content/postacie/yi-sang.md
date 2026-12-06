@@ -136,6 +136,10 @@ Oddaje honory zwycięskiemu ozorowi: „Nie sposób nie nazwać tego twórczym. 
 Prosi o przepis na wiarę: „…Kto ma wiarę, tego serce nie musi spadać w przepaść. Jakże taką wiarę zdobyć?” — i słyszy „psie szczekanie”: „…Może lepiej było nie pytać.” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
+}}
+
 
 ## Relacje
 
