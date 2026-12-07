@@ -151,6 +151,10 @@ Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]]
 Finał Canto II należy do niej: przed [[lodowy-zamek|lodowym zamkiem]] czeka konfesjonał — „powstał dla ciebie z rezonansu Złotej Gałęzi… by grzesznik okazał skruchę” — i Rodion wyznaje wszystko: siekierę, gęś znoszącą złote jaja, staruchę, która „całe życie tylko łupiła sąsiadów”, [[srodkowy-palec|Środkowy Palec]], który „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, i sąsiadów, którzy „skończyli jako trupy ułożone w wieże” ([[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). [[sonya|Sonya]] proponuje jej świat bez głodu, a na odmowę — „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” — mówi jej, że „nie ma Znaku”, widzącego go „u kilku twoich przyjaciół” ([[znak|Znak]]). W [[wnetrze-lodowego-zamku|wnętrzu zamku]] ucieka z drużyną przed tym, co wstaje z lodu; na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] wyjmuje „kolorowe żetony z kasyna” — „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — dostaje „wybór knajpy w Dystrykcie 10”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju, ale zaraz skrywa je pod błazenadą”. O niej samej [[hermann|Hermann]] powie: „…a to taka sama marzycielka jak ty, co?” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
 }}
 
+{{opracowanie
+Dopiero w finale okazuje się, skąd Rodion pochodzi — i to nie z Dystryktu 10, w którym rozgrywa się całe Canto II. Przed zamkiem rzuca [[sonya|Sonyi]]: „Myślałam, że dalej siedzisz zaszyty w [[dystrykt-25|Dystrykcie 25]]” ([[lodowy-zamek|Lodowy zamek]]), a jej rodzinne strony poznajemy z jednego zdania w lusterku: „W moich stronach był straszny ziąb. W porównaniu z tym tu jest jak w cieplarni.” ([[lcb-grzesznik-rodion|LCB Grzesznik · Rodion]]). Ziąb z rodzinnych stron wraca w lodowym zamku, a „tu jest jak w cieplarni” brzmi gorzko, gdy wiadomo już, że z tego ciepła Rodion wyjechała i nie chce wracać ([[przeszlosc-rodion|Przeszłość Rodion]]).
+}}
+
 
 ## Relacje
 
