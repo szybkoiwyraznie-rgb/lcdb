@@ -29,5 +29,5 @@ W Etapie 2-3 [[saude|Saude]] i [[effie|Effie]] podają Grzesznikom „doskonały
 }}
 
 {{opracowanie
-Po chwili do środka wpada [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]], ocucony kompan wskazuje „czerwony… zegarowy łeb…” Dantego, a właściciel lombardu umywa ręce („ja o niczym nie wiem”). Etap kończy się rozkazem Kierownika: „Na razie wszyscy na zewnątrz!”, wprowadzając do opowieści [[jurodiwi|Jurodiwych]] oraz [[moc-zyczen|Moc Życzeń]], a także pierwszą Tożsamość [[outis|Outis]] — [[lcb-grzesznik-outis|Grzesznik LCB]] ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
+Po chwili do środka wpada [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]], ocucony kompan wskazuje „czerwony… zegarowy łeb…” Dantego, a właściciel lombardu umywa ręce („ja o niczym nie wiem”). Etap kończy się rozkazem Kierownika: „Na razie wszyscy na zewnątrz!”, wprowadzając do opowieści [[jurodiwi|Jurodiwych]] oraz [[moc-zyczen|Moc Życzeń]], a także kolejną Tożsamość [[outis|Outis]] — [[lcb-grzesznik-outis|Grzesznik LCB]] ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
 }}

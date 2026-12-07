@@ -15,14 +15,8 @@ utworzono: 2026-11-28
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Yi Sanga
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] nosi imię LCB Grzesznik. Imię mówi o nim jako o Grzeszniku, a nie o odbiciu z [[lustro|lustrzanego świata]]. Tak jak przy innych Tożsamościach, zebrano przy niej nazwy jego ciosów i słowa, które wypowiada. Ciosy noszą nazwy Odbicie, Pchnięcie na koniec wersu i Przerzutnia. Pierwszy i trzeci to cięcia, drugi to pchnięcie, które kłuje. Zasłonę nazwano Gardą. Dwie zdolności, które ma zawsze, nazywają się Przekaz informacji i Neutralizacja informacji. To nazwy jak z laboratorium, pasujące do Grzesznika, o którym akta piszą: „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]).
+[[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]] nosi imię LCB Grzesznik. Imię mówi o nim jako o Grzeszniku, a nie o odbiciu z [[lustro|lustrzanego świata]]. Tak jak przy innych Tożsamościach, zebrano przy niej nazwy jego ciosów i słowa, które wypowiada. Ciosy noszą nazwy Odbicie, Pchnięcie na koniec wersu i Przerzutnia. Pierwszy i trzeci to cięcia, drugi to pchnięcie, które kłuje. Zasłonę nazwano Gardą. Dwie zdolności, które ma zawsze, nazywają się Przekaz informacji i Neutralizacja informacji. To nazwy jak z laboratorium, pasujące do Grzesznika, o którym akta piszą: „Były najmłodszy główny badacz w Skrzydle” ([[skrzydla|Skrzydła]]).
 }}
 
 {{model

@@ -70,7 +70,7 @@ W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Zamaluj, Chlapnij, Pociągnięcie pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
+W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Zamaluj, Chlapnij, Pociągnięcie pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
 }}
 
 {{opracowanie

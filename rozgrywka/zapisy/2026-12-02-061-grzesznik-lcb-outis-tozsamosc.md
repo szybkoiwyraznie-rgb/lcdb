@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Outis
 
-> Pierwsza Tożsamość Outis
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |

@@ -78,7 +78,7 @@ Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce�
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i cieszy się, że ma „zadatki na wielką Fikserkę”. Rodion, która nazywa ją smarkulą, występuje w nich jako „Panna Rodia”, która „wyszukała wyborną gospodę”.
+W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i cieszy się, że ma „zadatki na wielką Fikserkę”. Rodion, która nazywa ją smarkulą, występuje w nich jako „Panna Rodia”, która „wyszukała wyborną gospodę”.
 }}
 
 {{opracowanie

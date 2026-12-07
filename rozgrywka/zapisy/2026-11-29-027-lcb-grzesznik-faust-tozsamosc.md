@@ -8,8 +8,6 @@
 
 ### 0 LCB Grzesznik — Faust
 
-> Pierwsza Tożsamość Faust
-
 | Parametr                  | Wartość bazowa                                              |
 | ------------------------- | ----------------------------------------------------------- |
 | Rzadkość                  | 0                                                           |

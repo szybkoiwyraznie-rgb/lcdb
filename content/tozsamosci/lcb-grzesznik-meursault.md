@@ -14,14 +14,8 @@ utworzono: 2026-11-30
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Meursaulta
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[meursault|Meursaulta]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]] i [[ryoshu|Ryōshū]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]). Tutaj słowa stoją w odwrotnej kolejności: Grzesznik LCB. Wszystkie ciosy Meursaulta to uderzenia, jak pięścią. Pierwszy nazywa się One, Two — *raz, dwa* — czyli tak, jak się liczy przy ciosach. Dalej są Pięść jak gwóźdź i Seria ciosów. Zasłona nazywa się Garda, jak u boksera. Zdolność, która działa sama, nazywa się Determinacja, a ta, którą wspiera innych, Asekuracja: osłanianie wycofujących się towarzyszy.
+[[tozsamosci|Tożsamość]] [[meursault|Meursaulta]] należy do tej samej serii LCB co Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]] i [[ryoshu|Ryōshū]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]). Tutaj słowa stoją w odwrotnej kolejności: Grzesznik LCB. Wszystkie ciosy Meursaulta to uderzenia, jak pięścią. Pierwszy nazywa się One, Two — *raz, dwa* — czyli tak, jak się liczy przy ciosach. Dalej są Pięść jak gwóźdź i Seria ciosów. Zasłona nazywa się Garda, jak u boksera. Zdolność, która działa sama, nazywa się Determinacja, a ta, którą wspiera innych, Asekuracja: osłanianie wycofujących się towarzyszy.
 }}
 
 ## Słowa

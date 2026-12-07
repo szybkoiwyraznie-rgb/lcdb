@@ -14,14 +14,8 @@ utworzono: 2026-12-02
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Sinclair
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[sinclair|Sinclaira]] nosi miano Grzesznik LCB — tak samo jak pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]], [[heathcliff|Heathcliffa]], [[ishmael|Ishmael]] i [[rodion|Rodion]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]). Wszystkie trzy ciosy Sinclaira to cięcia: Cięcie w dół, kilkukrotna Seria cięć i Szarpiące cięcie. Zasłona nazywa się Kontra, czyli odpowiedź ciosem na cios. Zdolność, która działa sama, to Determinacja — gdy pada ktoś z towarzyszy, ciosy Sinclaira przybierają na sile. Tą, którą wspiera innych, jest Zadra: po stracie kogoś z oddziału dodaje siły najbardziej przybitemu towarzyszowi.
+[[tozsamosci|Tożsamość]] [[sinclair|Sinclaira]] nosi miano Grzesznik LCB — tak samo jak Tożsamości LCB [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]], [[heathcliff|Heathcliffa]], [[ishmael|Ishmael]] i [[rodion|Rodion]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]). Wszystkie trzy ciosy Sinclaira to cięcia: Cięcie w dół, kilkukrotna Seria cięć i Szarpiące cięcie. Zasłona nazywa się Kontra, czyli odpowiedź ciosem na cios. Zdolność, która działa sama, to Determinacja — gdy pada ktoś z towarzyszy, ciosy Sinclaira przybierają na sile. Tą, którą wspiera innych, jest Zadra: po stracie kogoś z oddziału dodaje siły najbardziej przybitemu towarzyszowi.
 }}
 
 {{model pewnosc=55 pytanie="Czy kwestie Sinclaira to głos chłopca, który boi się, że jest nie na miejscu?"

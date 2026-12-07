@@ -14,14 +14,8 @@ utworzono: 2026-12-02
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Rodion
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[rodion|Rodion]] nosi miano Grzesznik LCB — tak samo jak pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]], [[heathcliff|Heathcliffa]] i [[ishmael|Ishmael]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]). Rodion tnie toporem: Rąbnięcie z góry otwiera cięciem z góry, Seria cięć toporem dociąga kilkoma cięciami z rzędu, a Rozprawa uderza mocniej, gdy przeciwnik już krwawi. Obrona nazywa się Kontra. Zdolność, która działa sama, to Rozłupanie zła — przy trafieniu dorzuca ranę. Tą, którą wspiera innych, jest Hazardzistka: wskazuje sojusznika, który trzyma się najlepiej, i pomaga mu zadawać mocniejsze cięcia.
+[[tozsamosci|Tożsamość]] [[rodion|Rodion]] nosi miano Grzesznik LCB — tak samo jak Tożsamości LCB [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]], [[heathcliff|Heathcliffa]] i [[ishmael|Ishmael]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]). Rodion tnie toporem: Rąbnięcie z góry otwiera cięciem z góry, Seria cięć toporem dociąga kilkoma cięciami z rzędu, a Rozprawa uderza mocniej, gdy przeciwnik już krwawi. Obrona nazywa się Kontra. Zdolność, która działa sama, to Rozłupanie zła — przy trafieniu dorzuca ranę. Tą, którą wspiera innych, jest Hazardzistka: wskazuje sojusznika, który trzyma się najlepiej, i pomaga mu zadawać mocniejsze cięcia.
 }}
 
 {{model pewnosc=60 pytanie="Czy kwestie Rodion to głos kogoś, kto traktuje życie jak zakład?"

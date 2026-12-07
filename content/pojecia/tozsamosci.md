@@ -48,8 +48,8 @@ Tożsamości nakłada na Grzeszników [[dante|Dante]]. Faust tłumaczy: „to pa
 Wcześniej Faust mówiła o produkcie ubocznym silnika [[mephistopheles|Mephistophelesa]]: „…dzięki niemu mogą państwo stać się silniejsi”, i wiązała to z wydobywaniem możliwości z Lustra ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Jak dokładnie silnik łączy się z Tożsamościami, opowieść nie wyjaśnia ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
-## Pierwsza Tożsamość
+## Tożsamości Grzeszników LCB
 
 {{opracowanie
-Pierwsza Tożsamość Yi Sanga nosi imię LCB Grzesznik. To imię odnosi się do Yi Sanga jako Grzesznika, a nie do odbicia z lustrzanego świata. Opis nie mówi jednak nic więcej. Słowa tej Tożsamości i nazwy jej ciosów są zebrane na karcie [[yi-sang|Yi Sanga]].
+Grzesznicy zaczynają od Tożsamości wspólnej wszystkim dwunastu — LCB Grzesznik.  To imię odnosi się do Yi Sanga jako Grzesznika, a nie do odbicia z lustrzanego świata. Opis nie mówi jednak nic więcej. Słowa tej Tożsamości i nazwy jej ciosów są zebrane na karcie [[yi-sang|Yi Sanga]].
 }}

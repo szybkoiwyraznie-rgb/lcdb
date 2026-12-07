@@ -101,7 +101,7 @@ Przytakuje rozdzieleniu Grzeszników na trzy grupy („Im większa grupa, tym ba
 }}
 
 {{opracowanie
-W lombardzie docenia plan LCCB („Widać, że ktoś tu już pisał porządne plany operacyjne.”), dokładając pochlebstwo dla przezorności Dantego, a podczas najścia tingtangowca pyta Kierownika o rozkaz: „Jeśli ten widok razi pana, Kierowniku, czy mam interweniować?”. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-outis|Grzesznik LCB]] ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
+W lombardzie docenia plan LCCB („Widać, że ktoś tu już pisał porządne plany operacyjne.”), dokładając pochlebstwo dla przezorności Dantego, a podczas najścia tingtangowca pyta Kierownika o rozkaz: „Jeśli ten widok razi pana, Kierowniku, czy mam interweniować?”. W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-outis|Grzesznik LCB]] ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
 {{opracowanie

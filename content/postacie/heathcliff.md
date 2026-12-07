@@ -98,7 +98,7 @@ Przy postaci z głową posągu jako jedyny czyta ślady na zwłokach: „Wszystk
 }}
 
 {{opracowanie
-W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
+W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
 }}
 
 

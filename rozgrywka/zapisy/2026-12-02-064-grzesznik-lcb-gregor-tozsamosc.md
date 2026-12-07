@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Gregor
 
-> Pierwsza Tożsamość Gregor
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |

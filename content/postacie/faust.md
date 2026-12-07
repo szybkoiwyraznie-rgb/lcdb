@@ -87,7 +87,7 @@ To Faust sprowadza [[yuri|Yuri]]: „To nasz pierwszy loch, więc uznałam, że 
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 {{opracowanie

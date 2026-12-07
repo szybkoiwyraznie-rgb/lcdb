@@ -93,7 +93,7 @@ Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charo
 ### Canto II
 
 {{opracowanie
-Pyta, czy opuszczona filia z poprzedniej wyprawy „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa cierpką uwagę o tych, „którzy umieją ruszyć głową”. W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Pyta, czy opuszczona filia z poprzedniej wyprawy „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa cierpką uwagę o tych, „którzy umieją ruszyć głową”. W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie

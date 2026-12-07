@@ -108,7 +108,7 @@ Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może d
 ### Canto II
 
 {{opracowanie
-Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „J Corp.” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „J Corp.” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie

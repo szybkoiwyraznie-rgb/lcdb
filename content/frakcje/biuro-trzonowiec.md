@@ -12,7 +12,7 @@ utworzono: 2026-12-05
 ## Opis
 
 {{opracowanie
-Biuro [[fikserzy|Fikserów]] z lustrzanego świata, w którym piąta [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]], [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]], pracuje „w godzinach pracy, nie rozglądając się na boki”. Nazwa bierze się od trzonowca — zęba — i gra z nazwą ciosu tej Tożsamości: Zgrzyt trzonowców. O biurze wiadomo z rozmów i z historii jego pracownika: zlecenia przyjmuje się piórem, „by przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt”, a honor mierzy się kontrahentem — „zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane” ([[skrzydla|Skrzydła]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+Biuro [[fikserzy|Fikserów]] z lustrzanego świata, w którym kolejna [[tozsamosci|Tożsamość]] [[yi-sang|Yi Sanga]], [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]], pracuje „w godzinach pracy, nie rozglądając się na boki”. Nazwa bierze się od trzonowca — zęba — i gra z nazwą ciosu tej Tożsamości: Zgrzyt trzonowców. O biurze wiadomo z rozmów i z historii jego pracownika: zlecenia przyjmuje się piórem, „by przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt”, a honor mierzy się kontrahentem — „zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane” ([[skrzydla|Skrzydła]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
 
 {{opracowanie

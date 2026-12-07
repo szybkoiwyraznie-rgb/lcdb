@@ -49,6 +49,9 @@ export const ZAKAZANE_WZORCE = [
   { re: /(?<![\p{L}\p{N}])grzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)(?![\p{L}\p{N}])/u, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
   { re: /(?<![\p{L}\p{N}])z (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)(?![\p{L}\p{N}])/u, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
   { re: /\bGrzech wyróżniony\b/, powod: 'zakaz parametrów grzechu z katalogu Tożsamości' },
+  // Numer porządkowy z katalogu gier jest daną meta (LESSONS 2.14, poprawka właściciela 2026-12-07):
+  // karta tożsamości mówi „kolejna Tożsamość”, nigdy „trzecia Tożsamość”.
+  { re: /(?<![\p{L}\p{N}])(?:Pierwsz|Drug|Trzeci|Czwart|Piąt|Szóst|Siedzim|Ósm|Dziewiąt|Dziesiąt)[\p{L}]*\s+(?:\[\[tozsamosci\|)?Tożsamoś/iu, powod: 'zakaz liczebnika porządkowego Tożsamości (kolejna, nie trzecia)' },
   // Język procesu powstawania (decyzja właściciela, 2026-12-04): kronika mówi o świecie,
   // nigdy o sobie — o dostawach, materiałach, hipotezach i ich pewności, rewizjach czy ADR.
   // Czasownik „dostawać” (= otrzymywać) i „materiał” w lp. należą do języka świata — zostają.
@@ -138,6 +141,7 @@ test('brama języka wykrywa celowo wstrzyknięte terminy techniczne i mechaniczn
     'Pasywka bojowa działa od drugiego poziomu.',
     'Zamaszysty cios wychodzi w kolorze Żądzy.',
     'Dźgnięcie przychodzi z grzechu Żądzy i bije dwiema monetami.',
+    'Trzecia Tożsamość Rodion prowadzi ją do N Corp.',
   ]) {
     assert.ok(
       znajdzNaruszeniaJezyka(probka).length > 0,

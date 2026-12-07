@@ -29,5 +29,5 @@ W Etapie 2-1 Grzesznicy jadą w milczeniu i napięciu, któremu winny jest [[ver
 }}
 
 {{opracowanie
-Autobus staje w [[dystrykt-10|Dystrykcie 10]]: z okna widać „te błyszczące budynki w samym środku tamtej ulicy”, a Vergilius wskazuje jeden z nich jako cel operacji. W tej części drogi [[rodion|Rodion]] przybiera swoją pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]].
+Autobus staje w [[dystrykt-10|Dystrykcie 10]]: z okna widać „te błyszczące budynki w samym środku tamtej ulicy”, a Vergilius wskazuje jeden z nich jako cel operacji. W tej części drogi [[rodion|Rodion]] przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-rodion|Grzesznik LCB]].
 }}

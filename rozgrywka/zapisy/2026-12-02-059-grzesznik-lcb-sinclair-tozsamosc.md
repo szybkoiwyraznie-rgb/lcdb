@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Sinclair
 
-> Pierwsza Tożsamość Sinclair
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |

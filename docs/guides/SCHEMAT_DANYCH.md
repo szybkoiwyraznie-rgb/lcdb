@@ -115,7 +115,7 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
 - **Obowiązkowe sekcje `##`:** `Opis` (dosłowny opis z archiwum, nazwy ciosów, zasłony i zdolności stałych w tekście), `Słowa` (kwestie w blokach `:::zapis`, pogrupowane w podsekcje `###`).
 - **Pola własne:**
   - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`.
-  - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — która to Tożsamość tego Grzesznika (1 = pierwsza); silnik pisze „Pierwsza Tożsamość”, „Druga Tożsamość”….
+  - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — porządek Tożsamości tego Grzesznika na liście (1 = pierwsza w kolejności przybierania); **nigdzie nie jest wypisywany jako liczebnik** — liczebnik z katalogu gier jest daną meta (LESSONS 2.14, właściciel 2026-12-07), a karta i strona Tożsamości mówią po prostu „Tożsamość”.
   - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-tozsamosc.md`.
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
   - Relacje mnogie: `frakcje` (organizacja, z której pochodzi Tożsamość lustrzanego świata — LCB, biuro Fikserów, korporacja albo stowarzyszenie; napędza filtr „Organizacja" listy Tożsamości), `watki`, `konteksty`, `pojecia`.

@@ -14,7 +14,7 @@ utworzono: 2026-12-07
 ## Opis
 
 {{opracowanie
-Trzecia [[tozsamosci|Tożsamość]] [[rodion|Rodion]] prowadzi ją do [[n-corp|N Corp.]], do [[dzierzaca|Dzierżącej]] i jej Młotów. Ciosy nazywają wyrok: Gorliwe wbijanie gwoździ, Fanatyczne oczyszczenie i Żelazny wyrok, a zasłoną jest Kontra. Zdolność, która działa sama, nosi nazwę Radość egzekucji — gdy wróg ginie, Rodion zyskuje Pośpiech i mocniejszy cios, a jeśli zabiła go sama, dostaje jeszcze więcej; wsparcie Wzbierająca wiara daje to samo temu z sojuszników, kto ma najwyższą Poczytalność. Imię stanowiska mówi o miejscu w hierarchii: Średni Młot, czyli stopień wyżej od Małych, o których mówi w rozmowie, i niżej od Wielkich ([[rodion|Rodion]]; [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
+Kolejna [[tozsamosci|Tożsamość]] [[rodion|Rodion]] prowadzi ją do [[n-corp|N Corp.]], do [[dzierzaca|Dzierżącej]] i jej Młotów. Ciosy nazywają wyrok: Gorliwe wbijanie gwoździ, Fanatyczne oczyszczenie i Żelazny wyrok, a zasłoną jest Kontra. Zdolność, która działa sama, nosi nazwę Radość egzekucji — gdy wróg ginie, Rodion zyskuje Pośpiech i mocniejszy cios, a jeśli zabiła go sama, dostaje jeszcze więcej; wsparcie Wzbierająca wiara daje to samo temu z sojuszników, kto ma najwyższą Poczytalność. Imię stanowiska mówi o miejscu w hierarchii: Średni Młot, czyli stopień wyżej od Małych, o których mówi w rozmowie, i niżej od Wielkich ([[rodion|Rodion]]; [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
 }}
 
 {{model pewnosc=60 pytanie="Czy Rodion z tej Tożsamości naprawdę pochodzi z Zaułków?"

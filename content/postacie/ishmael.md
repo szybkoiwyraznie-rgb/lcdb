@@ -122,7 +122,7 @@ W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] nie rozumie, co widzi: „S
 }}
 
 {{opracowanie
-W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
+W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
 }}
 
 

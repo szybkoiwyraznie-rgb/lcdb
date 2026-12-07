@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Meursault
 
-> Pierwsza Tożsamość Meursaulta
-
 | Parametr                  | Wartość bazowa                                                 |
 | ------------------------- | -------------------------------------------------------------- |
 | Rzadkość                  | 0                                                              |

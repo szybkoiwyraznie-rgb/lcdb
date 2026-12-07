@@ -14,7 +14,7 @@ utworzono: 2026-12-07
 ## Opis
 
 {{opracowanie
-Druga [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] przenosi ją do czasów sprzed [[limbus-company|Limbus Company]]: jest Zastępcą kierownika LCCB, czyli prowadzi w boju oddział, który w kronice znamy jako [[lcc|LCC]]. Ciosy trzymają się służby: Odtrącenie, Pociski wstrząsowe i Obezwładnienie, a zasłoną jest Garda. Zdolność, która działa sama, nosi nazwę Wypatrzenie słabości — Ishmael widzi, gdzie przeciwnik ustępuje, i tam uderza; wsparcie Zgodnie z instrukcją wzmacnia tego z sojuszników, kto idzie najwolniej, więc dowódczyni pilnuje końca kolumny. Imię Tożsamości mówi o niej tyle samo co nazwy: zastępca, czyli ta, która przejmuje odpowiedzialność, gdy kierownika nie ma ([[ishmael|Ishmael]]; [[lcb-grzesznik-ishmael|LCB Grzesznik]]).
+Kolejna [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] przenosi ją do czasów sprzed [[limbus-company|Limbus Company]]: jest Zastępcą kierownika LCCB, czyli prowadzi w boju oddział, który w kronice znamy jako [[lcc|LCC]]. Ciosy trzymają się służby: Odtrącenie, Pociski wstrząsowe i Obezwładnienie, a zasłoną jest Garda. Zdolność, która działa sama, nosi nazwę Wypatrzenie słabości — Ishmael widzi, gdzie przeciwnik ustępuje, i tam uderza; wsparcie Zgodnie z instrukcją wzmacnia tego z sojuszników, kto idzie najwolniej, więc dowódczyni pilnuje końca kolumny. Imię Tożsamości mówi o niej tyle samo co nazwy: zastępca, czyli ta, która przejmuje odpowiedzialność, gdy kierownika nie ma ([[ishmael|Ishmael]]; [[lcb-grzesznik-ishmael|LCB Grzesznik]]).
 }}
 
 {{model pewnosc=70 pytanie="Czy Ishmael naprawdę służyła w LCCB przed Limbus Company?"

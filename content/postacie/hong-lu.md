@@ -57,7 +57,7 @@ Ruiny [[filie-l-corp|dawnej filii L Corp.]] wstrząsają nim: „Matko jedyna…
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. W jej słowach widać, skąd pochodzi: wspomina „Nasz kucharz” i trufle, widok „z mojego pokoju” i ojca, któremu chciałby przedstawić przyjaciół. W firmie „pierwszy raz poczułem, co to głód”. O rodzinie mówi, że „wbijanie sobie noża w plecy to rzecz oczywista~”. Na każdą porażkę odpowiada: „Tak bywa”.
+W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-hong-lu|LCB Grzesznik]]. W jej słowach widać, skąd pochodzi: wspomina „Nasz kucharz” i trufle, widok „z mojego pokoju” i ojca, któremu chciałby przedstawić przyjaciół. W firmie „pierwszy raz poczułem, co to głód”. O rodzinie mówi, że „wbijanie sobie noża w plecy to rzecz oczywista~”. Na każdą porażkę odpowiada: „Tak bywa”.
 }}
 
 

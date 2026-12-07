@@ -14,14 +14,8 @@ utworzono: 2026-12-02
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Gregor
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[gregor|Gregora]] nosi miano Grzesznik LCB — tak samo jak pierwsze Tożsamości pozostałych Grzeszników ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]; [[lcb-grzesznik-sinclair|Sinclair]]; [[lcb-grzesznik-outis|Outis]]). Gregor walczy trzema ciosami owadziego ramienia: Zamach tnie, Dźgnięcie kłuje i odsłania cel na kolejne pchnięcia, a dwukrotne Siekanie — mimo nazwy również będące pchnięciem — pozwala mu odzyskać część sił na poranionym wrogu. Zasłona nazywa się Garda. Zdolność, która działa sama, to Przymusowe przetrwanie, przywracająca mu nieco sił w boju. Tą, którą wspiera innych, jest Kod genowy G-0: krzepi najbardziej poranionego z towarzyszy.
+[[tozsamosci|Tożsamość]] [[gregor|Gregora]] nosi miano Grzesznik LCB — tak samo jak Tożsamości LCB pozostałych Grzeszników ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]; [[lcb-grzesznik-sinclair|Sinclair]]; [[lcb-grzesznik-outis|Outis]]). Gregor walczy trzema ciosami owadziego ramienia: Zamach tnie, Dźgnięcie kłuje i odsłania cel na kolejne pchnięcia, a dwukrotne Siekanie — mimo nazwy również będące pchnięciem — pozwala mu odzyskać część sił na poranionym wrogu. Zasłona nazywa się Garda. Zdolność, która działa sama, to Przymusowe przetrwanie, przywracająca mu nieco sił w boju. Tą, którą wspiera innych, jest Kod genowy G-0: krzepi najbardziej poranionego z towarzyszy.
 }}
 
 {{model pewnosc=45 pytanie="Czy słowa Gregora o wycięciu wspomnień dotyczą wojny dawnego G Corp.?"

@@ -19,14 +19,11 @@ import { kolumnaBocznaEncji, metrykaEncji } from './render-encja.js';
 import { generatorIdBoksow } from './spis-boksow.js';
 import { podrozHtml } from './render-podroz.js';
 
-const LICZEBNIKI = ['Pierwsza', 'Druga', 'Trzecia', 'Czwarta', 'Piąta', 'Szósta', 'Siódma', 'Ósma', 'Dziewiąta', 'Dziesiąta',
-  'Jedenasta', 'Dwunasta', 'Trzynasta', 'Czternasta', 'Piętnasta', 'Szesnasta', 'Siedemnasta', 'Osiemnasta', 'Dziewiętnasta', 'Dwudziesta'];
-
-/** „Pierwsza Tożsamość”, „Druga Tożsamość”… (poza słownikiem — „Tożsamość nr N”). */
-export function ktoraTozsamosc(kolejnosc) {
-  const l = LICZEBNIKI[(kolejnosc ?? 0) - 1];
-  return l ? `${l} Tożsamość` : `Tożsamość nr ${kolejnosc}`;
-}
+/**
+ * Tożsamość nie ma numeru porządkowego: liczebnik z katalogu gier jest daną meta (LESSONS 2.14,
+ * właściciel 2026-12-07), a `kolejnosc` służy tylko porządkowaniu listy.
+ */
+export const ETYKIETA_TOZSAMOSCI = 'Tożsamość';
 
 /** Galeria Grzeszników w kolejności numerów: pierwowzór i Tożsamości przy każdym. */
 export function renderGrzesznicy() {
@@ -129,7 +126,6 @@ export function renderGrzesznik(strona) {
   if (tozs.length > 0) {
     czesci.push(boks('Tożsamości', `<ul class="galeria-tozsamosci">
       ${tozs.map((t) => `<li class="karta-tozsamosci">
-        <span class="meta">${escapeHtml(ktoraTozsamosc(t.kolejnosc))}</span>
         <a class="karta-tytul" href="${hrefDlaSlug(t.slug, 'tozsamosc')}">${escapeHtml(t.tytul)}</a>
         ${t.streszczenie ? `<p class="karta-opis">${escapeHtml(t.streszczenie)}</p>` : ''}
       </li>`).join('\n      ')}
@@ -152,7 +148,7 @@ export function renderTozsamosc(strona) {
   const naglowek = naglowekStrony({
     tytul: strona.tytul,
     meta: [
-      escapeHtml(ktoraTozsamosc(strona.kolejnosc)),
+      ETYKIETA_TOZSAMOSCI,
       g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
     ].filter(Boolean).join(' · '),
     sciezka: okruszki([

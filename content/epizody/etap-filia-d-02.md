@@ -36,7 +36,7 @@ Potem Grzesznicy trafiają na stworzenia, których Yuri „nigdy” nie widział
 }}
 
 {{opracowanie
-W tej części drogi [[meursault|Meursault]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-meursault|Grzesznik LCB]]. Na każde polecenie odpowiada: „Zgodnie z przepisami.”.
+W tej części drogi [[meursault|Meursault]] przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-meursault|Grzesznik LCB]]. Na każde polecenie odpowiada: „Zgodnie z przepisami.”.
 }}
 
 {{opracowanie
@@ -48,7 +48,7 @@ Po walce Faust tłumaczy, że Anomalie osłabia [[tlumienie-qliphoth|Tłumienie 
 }}
 
 {{opracowanie
-W tej części drogi [[hong-lu|Hong Lu]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-hong-lu|Grzesznik LCB]]. Na każdą porażkę odpowiada: „Tak bywa.”.
+W tej części drogi [[hong-lu|Hong Lu]] przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-hong-lu|Grzesznik LCB]]. Na każdą porażkę odpowiada: „Tak bywa.”.
 }}
 
 {{opracowanie
@@ -64,7 +64,7 @@ Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex w 
 }}
 
 {{opracowanie
-W tej części drogi Heathcliff przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|Grzesznik LCB]]. Z Kierownikiem chce rozmawiać tylko „na pięści”.
+W tej części drogi Heathcliff przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-heathcliff|Grzesznik LCB]]. Z Kierownikiem chce rozmawiać tylko „na pięści”.
 }}
 
 {{opracowanie
@@ -72,7 +72,7 @@ Piętro niżej [[gregor|Gregor]] słyszy coś, czego nie słyszą inni, i otwier
 }}
 
 {{opracowanie
-W tej części drogi [[ishmael|Ishmael]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|Grzesznik LCB]]. Wroga, który pada, żegna słowami: „Idzie na dno.”.
+W tej części drogi [[ishmael|Ishmael]] przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-ishmael|Grzesznik LCB]]. Wroga, który pada, żegna słowami: „Idzie na dno.”.
 }}
 
 {{opracowanie

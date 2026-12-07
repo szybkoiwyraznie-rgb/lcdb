@@ -47,7 +47,7 @@ Gdy [[ishmael|Ishmael]] ostrzega: „Zaraz, z włączonymi światłami to my si�
 }}
 
 {{opracowanie
-W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli będzie rozkaz, wykonam. Nic więcej” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada w niej: „Zgodnie z przepisami”. Pyta też Kierownika, czy „również tego oczekuje”, by się uśmiechał.
+W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli będzie rozkaz, wykonam. Nic więcej” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada w niej: „Zgodnie z przepisami”. Pyta też Kierownika, czy „również tego oczekuje”, by się uśmiechał.
 }}
 
 ### Canto II

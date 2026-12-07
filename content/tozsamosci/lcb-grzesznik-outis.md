@@ -14,14 +14,8 @@ utworzono: 2026-12-02
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Outis
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[outis|Outis]] nosi miano Grzesznik LCB — tak samo jak pierwsze Tożsamości pozostałych Grzeszników ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]; [[lcb-grzesznik-sinclair|Sinclair]]). Outis wyprowadza trzy ciosy ostrzem: Dobycie ostrza kłuje kilkoma szybkimi pchnięciami, Cięcie od tyłu tnie mocniej, gdy Outis wyprzedza przeciwnika, a Przebijające pchnięcie kłuje najdotkliwiej osłabionego już wroga. Zasłona nazywa się Unik. Zdolność, która działa sama, to Egzekutor — bezlitośnie rani tych, którzy upadli na duchu. Tą, którą wspiera innych, jest Żołnierski duch: dodaje skuteczności najzdrowszemu z towarzyszy przeciw wrogom złamanym na duchu.
+[[tozsamosci|Tożsamość]] [[outis|Outis]] nosi miano Grzesznik LCB — tak samo jak Tożsamości LCB pozostałych Grzeszników ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]; [[lcb-grzesznik-ishmael|Ishmael]]; [[lcb-grzesznik-rodion|Rodion]]; [[lcb-grzesznik-sinclair|Sinclair]]). Outis wyprowadza trzy ciosy ostrzem: Dobycie ostrza kłuje kilkoma szybkimi pchnięciami, Cięcie od tyłu tnie mocniej, gdy Outis wyprzedza przeciwnika, a Przebijające pchnięcie kłuje najdotkliwiej osłabionego już wroga. Zasłona nazywa się Unik. Zdolność, która działa sama, to Egzekutor — bezlitośnie rani tych, którzy upadli na duchu. Tą, którą wspiera innych, jest Żołnierski duch: dodaje skuteczności najzdrowszemu z towarzyszy przeciw wrogom złamanym na duchu.
 }}
 
 {{model pewnosc=40 pytanie="Czy Outis ma wobec Kierownika własny plan, o którym nie mówi?"

@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Ishmael
 
-> Pierwsza Tożsamość Ishmael
-
 | Parametr                  | Wartość bazowa                                                 |
 | ------------------------- | -------------------------------------------------------------- |
 | Rzadkość                  | 0                                                              |

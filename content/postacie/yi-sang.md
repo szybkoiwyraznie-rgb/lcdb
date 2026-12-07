@@ -78,7 +78,7 @@ Wyjaśnienia Faust o silniku, który do rozruchu zużywa [[enkefalina|Enkefalin�
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwnicy to dla niego guzy („Usunę guzy”), pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
+W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwnicy to dla niego guzy („Usunę guzy”), pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
 }}
 
 {{opracowanie

@@ -29,7 +29,7 @@ W Etapie 2-2 Grzesznicy idą bez Vergiliusa na Ulicę Lombardów, gdzie [[faust|
 }}
 
 {{opracowanie
-Pierwsze w Canto II spotkanie z innym działem [[limbus-company|Limbus Company]] zaczyna się od cierpkiej uwagi Effiego pod adresem Grzeszników; w tej części drogi [[sinclair|Sinclair]] przybiera swoją pierwszą Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[lcc|LCC]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
+Pierwsze w Canto II spotkanie z innym działem [[limbus-company|Limbus Company]] zaczyna się od cierpkiej uwagi Effiego pod adresem Grzeszników; w tej części drogi [[sinclair|Sinclair]] przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[lcc|LCC]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
 }}
 
 ## Przeciwnicy

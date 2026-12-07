@@ -185,7 +185,7 @@ Wątpi w partnerski charakter współpracy z LCCB („Mamy po prostu leźć za n
 }}
 
 {{opracowanie
-Na Ulicy Lombardów, gdy zbiry Tingtang gonią drużynę, próbuje tonować tyradę Outis o odpadach („Nikt aż tak tego nie ujął, Outis…”, „No mówię przecież, że tylko ty tak uważasz…”, „…Ech.”). W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]], z ciosami Zamach, Dźgnięcie i Siekanie oraz słowami o wojnie i wspomnieniach, których nie da się wyciąć ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
+Na Ulicy Lombardów, gdy zbiry Tingtang gonią drużynę, próbuje tonować tyradę Outis o odpadach („Nikt aż tak tego nie ujął, Outis…”, „No mówię przecież, że tylko ty tak uważasz…”, „…Ech.”). W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]], z ciosami Zamach, Dźgnięcie i Siekanie oraz słowami o wojnie i wspomnieniach, których nie da się wyciąć ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 }}
 
 {{opracowanie
