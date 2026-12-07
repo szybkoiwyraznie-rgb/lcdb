@@ -30,7 +30,7 @@ Po każdym etapie: `npm test && npm run zapis && npm run build`; dla zmian treś
 - [x] Etap 2 — Canto II 2-1–2-5 (`docs/audits/2026-12-07-audyt-canto-ii-etap-2.md`); źródłowo doprecyzowano, że „tamto” z lombardu nie zostało zidentyfikowane wprost jako Moc Życzeń.
 - [x] Etap 3 — Canto II 2-6–2-12.
 - [x] Etap 4 — Canto II 2-13–2-18 (`docs/audits/2026-12-07-audyt-canto-ii-etapy-3-4.md`).
-- [ ] Etap 5 — finał Canto II 2-19.
-- [ ] Etap 6 — konteksty literackie i kulturowe.
-- [ ] Etap 7 — najsłabsze encje i Tożsamości.
+- [x] Etap 5 — finał Canto II 2-19 (`docs/audits/2026-12-07-kwerenda-etap-5.md`, 38/38): kontekst piniaty, korekta karty Zbrodni i kary, poziom kopalni w `coraz-zimniej`.
+- [x] Etap 6 — konteksty literackie i kulturowe (`docs/audits/2026-12-07-kwerenda-etap-6.md`, 14/14): źródło Don Kichota, kontekst sublimacji w psychologii, opracowanie pieśni końcowej, jawne granice narracyjne.
+- [x] Etap 7 — najsłabsze encje i Tożsamości (`docs/audits/2026-12-07-kwerenda-etap-7.md`, 17/17): pogłębienie Tożsamości Ryōshū i analiz najkrótszych scen finału.
 - [ ] Etap 8 — kontrola końcowa i raport.
