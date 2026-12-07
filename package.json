@@ -13,6 +13,7 @@
     "zapis": "node tools/sprawdz-zapis.mjs",
     "dostawa": "node tools/rozdziel-dostawe.mjs",
     "kwerenda": "node tools/kwerenda.mjs",
+    "przyszlosc": "node tools/przyszlosc.mjs",
     "dlugosc": "node tools/dlugosc.mjs"
   },
   "engines": {

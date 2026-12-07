@@ -40,6 +40,7 @@ Przeczytaj w całości:
 3. [`docs/LESSONS.md`](docs/LESSONS.md) — błędy, które już raz bolały i których nie wolno powtórzyć.
 4. [`docs/decisions/README.md`](docs/decisions/README.md) — spis wszystkich obowiązujących decyzji ADR (oraz pełną treść tych ADR-ów, których dotyka twoje zadanie).
 5. [`docs/guides/SCHEMAT_DANYCH.md`](docs/guides/SCHEMAT_DANYCH.md) oraz [`docs/guides/PRZEPLYW_SCENY.md`](docs/guides/PRZEPLYW_SCENY.md). Pętla Jakości (krok 5) pracuje na treści, więc obowiązują w niej wszystkie reguły tych przewodników. Dostawy fabularne nie są częścią rytuału startowego. Właściciel zleca każdą osobnym poleceniem, a realizujesz ją według `PRZEPLYW_SCENY.md`.
+6. [`rozgrywka/przyszlosc/README.md`](rozgrywka/przyszlosc/README.md) i spis `npm run przyszlosc` — materiał, który wyprzedza opowieść, leży poza bazą i czeka na swój moment (ADR 0034). Spis czytasz na starcie i po każdej nowej scenie; wpis wypuszczasz dopiero wtedy, gdy opowieść dowiodła jego warunku.
 
 ---
 
@@ -124,7 +125,7 @@ Każda domknięta porcja: `npm test && npm run zapis && npm run build`, osobny c
 
 Przed oddaniem odpowiedzi właścicielowi upewnij się, że wszystkie punkty są spełnione:
 
-- [ ] `npm test` przechodzi w 100%.
+- [ ] `npm test` przechodzi w 100%, a `npm run przyszlosc -- --sprawdz` potwierdza, że żaden czekający wpis nie wszedł do kart (ADR 0034).
 - [ ] `npm run zapis` kończy się kodem `0` bez przeredagowanych cytatów.
 - [ ] `npm run build` oraz `npm run build:single -- --out /tmp/lcdb-single.html` przechodzą bez błędów (dzięki czemu `dist/` pod podglądem na żywo ma najświeższy artefakt).
 - [ ] Uwagi długości z buildu (`npm run dlugosc`) są wymienione w raporcie dla właściciela, z propozycją podziału (ADR 0027).
