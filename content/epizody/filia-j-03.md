@@ -83,3 +83,11 @@ Wszystko dobrze, bo mogę żyć dalej
 Wszystko dobrze
 :::
 }}
+
+{{opracowanie
+Pieśń zamyka kronikę Canto II tak samo, jak zamykała Canto I: nie śpiewa jej żadna postać, a tekst nie wskazuje wykonawcy. Wraca ten sam utwór — „Stare dni ganiających za cieniami / Pozostają tylko próżne wspomnienia” — i ta sama końcowa linia: „Wszystko dobrze”. Po zejściu przez kasyno, kopalnię i lodowy zamek powtórzenie brzmi inaczej niż na wyjeździe z Filia D-02: „Biegłem bez wytchnienia” pasuje teraz do [[rodion|Rodion]], która w kasynie szukała „swojego” skarbu, a „W dłoniach został mi tylko pył popiołu” — do [[sonya|Sonyi]], który spalił wszystkie wygrane pieniądze ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy pieśń mówi głosem Rodion?"
+Obrazy „te minione czasy, które cisnęły mi gardło” i „Rzucono mnie w burzliwe dni” układają się w historię kogoś, kto wraca do miejsca z przeszłości i zastaje je obcym — a tak w Canto II wygląda droga [[rodion|Rodion]] przez kasyno, lombard i kopalnię. Kontrargument jest ten sam co w Canto I: tekst jest w pierwszej osobie liczby pojedynczej, a w scenie nie ma śpiewającego; mogłaby to być równie dobrze pieśń całej wyprawy albo [[sonya|Sonyi]]. Opowieść nie wskazuje wykonawcy — dopóki nie wskaże, wolno mówić tylko o zbieżności obrazów, nie o autorstwie.
+}}
