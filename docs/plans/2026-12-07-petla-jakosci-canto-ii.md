@@ -33,4 +33,4 @@ Po każdym etapie: `npm test && npm run zapis && npm run build`; dla zmian treś
 - [x] Etap 5 — finał Canto II 2-19 (`docs/audits/2026-12-07-kwerenda-etap-5.md`, 38/38): kontekst piniaty, korekta karty Zbrodni i kary, poziom kopalni w `coraz-zimniej`.
 - [x] Etap 6 — konteksty literackie i kulturowe (`docs/audits/2026-12-07-kwerenda-etap-6.md`, 14/14): źródło Don Kichota, kontekst sublimacji w psychologii, opracowanie pieśni końcowej, jawne granice narracyjne.
 - [x] Etap 7 — najsłabsze encje i Tożsamości (`docs/audits/2026-12-07-kwerenda-etap-7.md`, 17/17): pogłębienie Tożsamości Ryōshū i analiz najkrótszych scen finału.
-- [x] Etap 8 — kontrola końcowa i raport (`docs/audits/2026-12-07-audyt-pr-11.md`, pomysły 5d w `docs/audits/2026-12-07-audyt-canto-ii-etapy-3-4.md`).
+- [x] Etap 8 — kontrola końcowa i raport (`docs/audits/2026-12-07-audyt-pr-11.md`).

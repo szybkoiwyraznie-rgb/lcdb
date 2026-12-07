@@ -24,7 +24,7 @@ Zanim przejdziesz do lektury i audytu, otwórz PR z bieżącej gałęzi do `main
    `git commit --allow-empty -m "Sesja: plan <krótki opis zadania>"` i wypchnij gałąź: `git push -u origin <bieżąca-gałąź>`.
 2. Treść opisu PR-a przygotuj poza drzewem repozytorium (np. `/tmp/pr_body.md`). Opis zawiera:
    - **Cel sesji**;
-   - **Plan sesji**: lista kroków `[ ]` / `[x]`, domyślnie audyt `3a`–`3d` i Pętla Jakości `5a`–`5d`;
+   - **Plan sesji**: lista kroków `[ ]` / `[x]`, domyślnie audyt `3a`–`3d` i Pętla Jakości `5a`–`5c`;
    - **Audyt poprzedniego scalonego PR-a**: na razie „w toku”, wyniki `3a`–`3d` wpisujesz po kroku 3.
 3. Otwórz PR: `gh pr create --base main --head <bieżąca-gałąź> --title "…" --body-file /tmp/pr_body.md`.
 4. Opis aktualizuj przez `gh api -X PATCH repos/<właściciel>/<repo>/pulls/<nr> -F body=@/tmp/pr_body.md`. `gh pr edit --body-file` w tym środowisku kończy się błędem GraphQL.
@@ -118,10 +118,6 @@ Z listy 5a i 5b wybierz pozycje o największej wartości dla czytelnika i opracu
 
 Każda domknięta porcja: `npm test && npm run zapis && npm run build`, osobny commit i natychmiast `git push origin <bieżąca-gałąź>`. Widoczne wzbogacenia odnotuj krótkim wpisem na górze `content/co-nowego.md`, językiem opowieści. `rozgrywka/postep.json` się nie zmienia.
 
-### (5d) Analiza silnika
-
-Oceń, czy kronice przydałyby się nowe funkcje: zestawienia, katalogi, porównania, podsumowania, osie czasu, wykresy, grafy relacji itp. Pomysły przedstaw w podsumowaniu sesji: co, po co czytelnikowi, na jakich danych i jaki to koszt. **Nie wdrażaj ich.** Wdrożenie wymaga osobnego polecenia właściciela.
-
 ---
 
 ## Krok 6 — Zamknięcie sesji
@@ -132,7 +128,7 @@ Przed oddaniem odpowiedzi właścicielowi upewnij się, że wszystkie punkty są
 - [ ] `npm run zapis` kończy się kodem `0` bez przeredagowanych cytatów.
 - [ ] `npm run build` oraz `npm run build:single -- --out /tmp/lcdb-single.html` przechodzą bez błędów (dzięki czemu `dist/` pod podglądem na żywo ma najświeższy artefakt).
 - [ ] Uwagi długości z buildu (`npm run dlugosc`) są wymienione w raporcie dla właściciela, z propozycją podziału (ADR 0027).
-- [ ] Raport dla właściciela zawiera wyniki audytu `3a`–`3d`, listy z Pętli Jakości (5a, 5b), opis wzbogaceń (5c) i pomysły na silnik (5d).
+- [ ] Raport dla właściciela zawiera wyniki audytu `3a`–`3d`, listy z Pętli Jakości (5a, 5b), opis wzbogaceń (5c).
 - [ ] `git status --short` jest całkowicie czyste, a wszystkie commity są wypchnięte na `origin <bieżąca-gałąź>`.
 - [ ] Opis PR-a na GitHubie (`gh api -X PATCH repos/<właściciel>/<repo>/pulls/<nr> -F body=@/tmp/pr_body.md`) odzwierciedla wykonaną pracę (`[x]`), statystyki i wynik weryfikacji, a `gh pr checks <nr>` nie wykazuje czerwonych zadań CI.
 - [ ] Proces `npm run serve` na `0.0.0.0:3000` nadal działa w tle.

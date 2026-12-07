@@ -20,13 +20,14 @@ ADR 0015 ustalił rytuał sesji: podgląd, jedna gałąź i jeden PR, trzyczęś
 3. **Krok 5 — Pętla Jakości** zamiast pętli A i B. Domyślna praca sesji:
    - **5a:** analiza najsłabszych stron, czyli najpłytszych interpretacji i stron bez kwerendy zewnętrznej o pierwowzorach;
    - **5b:** wytypowanie brakujących stron, kontekstów, hipotez i wątków względem materiału dostaw;
-   - **5c:** wzbogacenie pozycji z 5a i 5b według wszystkich reguł treści i strażnika długości;
-   - **5d:** analiza silnika i pomysły na nowe funkcje (zestawienia, katalogi, porównania, wykresy, grafy) przedstawione w podsumowaniu, bez wdrożenia.
+   - **5c:** wzbogacenie pozycji z 5a i 5b według wszystkich reguł treści i strażnika długości.
+   Punkt 5d (pomysły na nowe funkcje silnika) został usunięty 2026-12-07 na polecenie właściciela — zob. p. 6.
 4. **Dostawa tylko na polecenie.** Przepływ dostawy opisuje `docs/guides/PRZEPLYW_SCENY.md`. Reguły dotąd zapisane w pętli A (nietykalność archiwum z wyjątkiem ADR 0025, szkielety postaci, strażnik długości) przeszły tam.
-5. Pozostałe punkty ADR 0015 (krok 0a, `1 sesja = 1 gałąź = 1 PR`, commit i push po każdym zielonym kroku, zakaz scalania) obowiązują bez zmian.
+5. **Zniesienie 5d (2026-12-07, polecenie właściciela).** Pętla Jakości nie obejmuje już analizy silnika ani pomysłów na nowe funkcje. Właściciel uznał ten punkt za stratę czasu: pomysły lądowały w plikach audytowych, których nie czyta, więc nigdy nie trafiały do niego w użytecznej formie. Pomysł na funkcję silnika zgłasza się wprost w rozmowie albo w opisie PR-a, nie w pliku audytu, i tylko wtedy, gdy właściciel o to zapyta.
+6. Pozostałe punkty ADR 0015 (krok 0a, `1 sesja = 1 gałąź = 1 PR`, commit i push po każdym zielonym kroku, zakaz scalania) obowiązują bez zmian.
 
 ## Konsekwencje
 
-- Numeracja kroków w AGENTS.md: 0a, 0b, 1, 2, 3, 5, 6. Numer 4 jest wolny, bo dawny krok 4 to dziś 0b. Numery 5 i 6 zostały, żeby odwołania właściciela i wcześniejszych opisów PR-ów nadal pasowały.
-- Lista zamknięcia (krok 6) wymaga w raporcie wyników `3a`–`3d`, list z 5a i 5b, opisu wzbogaceń i pomysłów z 5d.
+- Numeracja kroków w AGENTS.md: 0a, 0b, 1, 2, 3, 5, 6. Podpunkt 5d pozostaje wolny i nie wraca. Numer 4 jest wolny, bo dawny krok 4 to dziś 0b. Numery 5 i 6 zostały, żeby odwołania właściciela i wcześniejszych opisów PR-ów nadal pasowały.
+- Lista zamknięcia (krok 6) wymaga w raporcie wyników `3a`–`3d`, list z 5a i 5b oraz opisu wzbogaceń z 5c.
 - Pętla Jakości nie przesuwa `rozgrywka/postep.json` i nie otwiera nowych paczek z Dysku. Pracuje tylko na rozegranym zakresie.

@@ -1,3 +1,7 @@
+## 2026-12-07 — Ta sama fabryka, dwie groźby
+
+Istota, która wyszła z kontenerów w Wesołej piosence, woła „Chcesz w łeb? Boleśnie?” i śpiewa „Ale frajda!!!”, a w Montowni podzespołów staje „Chcesz oberwać? Boleśnie?” — obie noszą dopisek „Siła w tobie już jest?”. Karta stawia je obok siebie i pyta, czy to jedna istota fabryki ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]; [[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem, poziom -2]]).
+
 ## 2026-12-07 — Tajemnicze „tamto” z lombardu
 
 Właściciel lombardu nie chce oddać „tamtego”, lecz jego dokładnej natury nikt nie nazywa. Faust objaśnia Moc Życzeń i technologię J Corp., a późniejszy Kanister życzeń zbliża oba tropy — jednak rozmowa przy ladzie nie stawia między nimi znaku równości ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[moc-zyczen|Moc Życzeń]]; [[gang-tingtang|Gang Tingtang]]).
