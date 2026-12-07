@@ -12,7 +12,7 @@
 
 ## Etapy i commity
 
-1. **Inwentaryzacja i kryteria audytu** — zbudować pełny rejestr archiwum → karta/karty → pokrycie cytatów i nazw; osobno oznaczyć otwarte kwestie, nawiązania i potencjalne encje. Zapisać baseline oraz priorytety, bez zmiany treści. Commit: roadmapa i matryca audytu.
+1. **Inwentaryzacja i kryteria audytu** — zbudować pełny rejestr archiwum → obecna karta/karty → rodzaj kontroli, policzyć sceny i dodatkowe Tożsamości, odnotować baseline jakości oraz kandydatów do głębszego przeglądu. Semantyczne braki, konteksty i werdykty rozstrzygać w etapach 2–7. Commit: roadmapa i matryca źródeł.
 2. **Canto II, etapy 2-1–2-5** — porównać archiwa 055–066 ze scenami, kartami encji, wiedzą i pytaniami; uzupełnić wykryte braki. Commit po zamknięciu kwerendy.
 3. **Canto II, etapy 2-6–2-12** — analogiczny przegląd archiwów 068–086 (w tym wskazówki), domknięcie relacji i luk. Commit po zamknięciu kwerendy.
 4. **Canto II, etapy 2-13–2-18** — przegląd archiwów 087–096 (w tym Tożsamości Yi Sanga i Faust) oraz kart; uzupełnienie braków. Commit po zamknięciu kwerendy.
@@ -26,7 +26,7 @@ Po każdym etapie: `npm test && npm run zapis && npm run build`; dla zmian treś
 ## Postęp
 
 - [x] Etap 0 — roadmapa startowa i zakres ustalone.
-- [ ] Etap 1 — inwentaryzacja i matryca luk.
+- [x] Etap 1 — inwentaryzacja i baseline jakości (`docs/audits/2026-12-07-inwentaryzacja-canto-ii.md`); semantyczny audyt w etapach 2–7.
 - [ ] Etap 2 — Canto II 2-1–2-5.
 - [ ] Etap 3 — Canto II 2-6–2-12.
 - [ ] Etap 4 — Canto II 2-13–2-18.
