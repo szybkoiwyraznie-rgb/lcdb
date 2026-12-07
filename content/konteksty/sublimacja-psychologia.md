@@ -33,3 +33,7 @@ Słowo ma też zwyczajne, chemiczne znaczenie: przejście substancji ze stanu st
 {{opracowanie
 Gdy [[sinclair|Sinclair]] wychodzi na środek z marakasami, mariachi nazywają jego taniec wprost: „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!” — a [[zwawy-mariachi|Żwawy mariachi]] dodaje obraz „iskry ocalała w popiele po wielkim pożarze” ([[sublimacja|Sublimacja]]; [[sinclair|Sinclair]]). To samo słowo, które w psychologii nazywa przetworzenie popędu, tutaj nazywa taniec, w którym ból zostaje pokazany, a nie ukryty.
 }}
+
+{{model
+Opowieść nie mówi, czy mariachi znali Freudowskie znaczenie słowa, ani czy „sublimacja” to ich własne pojęcie, czy tylko nazwa, którą nadaje się tutejszemu tańcowi. Dalsze losy tego pojęcia zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+}}

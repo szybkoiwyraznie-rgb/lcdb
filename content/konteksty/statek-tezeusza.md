@@ -32,3 +32,7 @@ Paradoks tożsamości przekazany przez Plutarcha w *Żywocie Tezeusza*. Ateńczy
 {{opracowanie
 [[faust|Faust]] przywołuje paradoks, by uspokoić [[rodion|Rodion]], która obawia się, że po zapożyczeniu [[tozsamosci|Tożsamości]] i ich wspomnień przestanie być sobą („Jeszcze się okaże, że ja to już nie będę ja?”). Zaprzecza więc temu, że Grzesznicy są jak okręt, któremu po kawałku wymienia się wszystkie deski ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
+
+{{model
+Paradoks nie rozstrzyga, kim jest człowiek po wymianie wszystkich części — pokazuje tylko, że pytanie ma dwie dobre odpowiedzi. Opowieść nie mówi, czy Grzesznicy kiedykolwiek przestaną być sobą; Faust twierdzi, że nie, ale to jej zdanie, nie fakt świata. Dalsze rozstrzygnięcia zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+}}

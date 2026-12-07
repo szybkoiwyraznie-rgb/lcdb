@@ -43,3 +43,7 @@ U Wergiliusza gałąź jest przepustką, która pozwala żywemu wejść do zaśw
 {{opracowanie
 W Etapie 1-5 nazwa pada w samej opowieści. [[vergilius|Vergilius]] mówi o esencji technologii L Corp. z najgłębszej części filii: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego” ([[zlote-galezie|Złote Gałęzie]]; [[pierwszy-loch|Pierwszy loch]]). U Wergiliusza złota gałąź pozwala żywemu zejść do zaświatów. Tu Gałęzie leżą na dnie pierwszego lochu i mają pozwolić Dantemu „wyryć Aspekt”.
 }}
+
+{{model
+Opowieść nie mówi, czym Gałąź jest naprawdę ani co się dzieje z tym, kto ją zerwie — mówi tylko, że leży u kresu Piekła. Dalsze wątki mitologiczne zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+}}

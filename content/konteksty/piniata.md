@@ -36,3 +36,7 @@ Impreza wokół piniaty polega na tym, że rozbicie figury jest punktem kulminac
 {{opracowanie
 Obraz wraca w nazwie ciosu [[aida|Aidy]] z [[los-mariachis|Los Mariachis]]: Impreza z piniatą~! ([[aida|Aida]]). Ta sama sala, która każe smutek „wysublimować w taniec”, mówi więc o zabawie językiem rozbijania figury — i to groźba, nie zaproszenie, skłania gościa do tańca ([[kasyno-poziom-2|Kasyno — poziom 2]]; [[los-mariachis|Los Mariachis]]).
 }}
+
+{{model
+Piniata jest dziś zabawą z kręgu kultury meksykańskiej, znaną też w innych krajach Ameryki Łacińskiej; opowieść nie mówi, skąd trafiła do kasyna [[los-mariachis|Los Mariachis]] ani czy ktokolwiek w niej rzeczywiście kończy jako piniata. Dalsze szczegóły obyczaju zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+}}
