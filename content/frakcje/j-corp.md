@@ -5,7 +5,7 @@ tytul: J Corp.
 rodzaj: skrzydlo
 skrot: J Corp.
 dzielnica: dystrykt-10
-epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
+epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, porywajacy-taniec]
 pojecia: [moc-zyczen, osobliwosc, skrzydla]
 watki: [skarb-u-kresu-piekla]
 tagi: [miasto, hazard]

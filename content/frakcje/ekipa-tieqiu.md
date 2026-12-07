@@ -4,7 +4,7 @@ slug: ekipa-tieqiu
 tytul: Ekipa Tieqiu
 rodzaj: ugrupowanie
 dzielnice: [dystrykt-10]
-epizody: [powitanie, powitanie-2]
+epizody: [powitanie, powitanie-2, ozor, wejscie-zawodniczki, stoj-no]
 watki: [skarb-u-kresu-piekla]
 tagi: [ekipa-tieqiu, kasyno, canto-ii]
 utworzono: 2026-12-04

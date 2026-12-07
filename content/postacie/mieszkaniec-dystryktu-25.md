@@ -20,7 +20,7 @@ Jeden z sąsiadów [[rodion|Rodion]] z [[dystrykt-25|Dystryktu 25]], który prze
 ### Canto II
 
 {{opracowanie
-W konfesjonału lodowego zamku wraca z tym samym głosem z lodu śpiących — jedna z „twarzy, które kochałaś”, jak każe je widzieć [[sonya|Sonya]] ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+W konfesjonale lodowego zamku wraca z tym samym głosem z lodu śpiących — jedna z „twarzy, które kochałaś”, jak każe je widzieć [[sonya|Sonya]] ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
 }}
 
 ## Relacje
