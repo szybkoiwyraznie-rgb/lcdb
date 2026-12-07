@@ -17,7 +17,7 @@ Miejsce następnej operacji, wyznaczone przez Vergiliusa: „Bo Złotą Gałąź
 }}
 
 {{opracowanie
-[[faust|Faust]] zapowiada, że prócz samego kasyna przyjdzie oddziałowi „odwiedzić najrozmaitsze inne miejsca”, a plan [[lcc|LCCB]] precyzuje, że kasyno zostało wspólnie wylicytowane przez cztery lokalne Syndykaty (w tym [[gang-tingtang|gang Tingtang]]), a dostęp do strzeżonych podziemi ma otworzyć wygrana w turnieju na najwyższym piętrze ([[plan-na-lyzeczce|Plan na łyżeczce]]). Jak dotąd drużyna przebiła się dopiero na [[kasyno-poziom-1|pierwszy poziom kasyna]], nie schodząc jeszcze pod ziemię ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+[[faust|Faust]] zapowiada, że prócz samego kasyna przyjdzie oddziałowi „odwiedzić najrozmaitsze inne miejsca”, a plan [[lcc|LCCB]] precyzuje, że kasyno zostało wspólnie wylicytowane przez cztery lokalne Syndykaty (w tym [[gang-tingtang|gang Tingtang]]), a dostęp do strzeżonych podziemi ma otworzyć wygrana w turnieju na najwyższym piętrze ([[plan-na-lyzeczce|Plan na łyżeczce]]). Wtedy drużyna stoi dopiero na [[kasyno-poziom-1|pierwszym poziomie kasyna]] ([[jackpot-w-kasynie|Jackpot w kasynie]]); niżej zejdzie po turnieju na najwyższym piętrze.
 }}
 
 {{opracowanie

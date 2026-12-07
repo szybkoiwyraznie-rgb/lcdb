@@ -48,7 +48,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 ### Canto III
 
 {{opracowanie
-- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): dwie potyczki nieproszonych gości przy autobusie, Herszt prowadzi bandę w obu ([[kontrola|kontrola]]; [[mephistopheles|Mephistopheles]]).
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): dwie potyczki nieproszonych gości przy autobusie, Herszt prowadzi bandę w obu ([[mephistopheles|Mephistopheles]]).
 }}
 
 ## Nazwa
