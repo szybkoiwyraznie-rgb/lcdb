@@ -60,6 +60,20 @@ W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szcz
 Po upadku [[lobotomy-corporation|L Corp.]] zrujnowane [[filie-l-corp|filie]] przyciągają zarówno Syndykaty, jak i [[fikserzy|Fikserów]] spragnionych szybkiego zarobku: [[ishmael|Ishmael]] wspomina, że krążą wśród nich hasła „Lobotomy Dream” i „Enkephalin Rush”, a wielu przypłaca takie wyprawy życiem na pierwszym piętrze ([[smrod-z-podziemi|Smród z podziemi]]). Na drugim biegunie fachu stoi [[vergilius|Vergilius]]: w drodze do [[j-corp|J Corp.]] [[don-quixote|Don Quixote]] wspomina dzień swojego zwerbowania jako zaszczyt wezwania „przez samego Barwnego Fiksera, Szkarłatne Spojrzenie!” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+## Fikser ze Skrzydłem i Fikser niezależny
+
+{{opracowanie
+W etapie 3-8 [[faust|Faust]] dzieli Fikserów według tego, komu służą. [[siegfried|Siegfried]] „należał do tych Fikserów, którzy trzymają ze Skrzydłami” — nazywa to „postawą”, a drugą stronę opisuje przez [[vergilius|Vergiliusa]], który „dążył do tego, by Fikserzy pozostali niezależni” ([[proba-sil|Próba sił]]).
+}}
+
+{{opracowanie
+Cena zależności jest w tym wykładzie konkretna: Fikser, który „podporządkuje się jakiejś wpływowej sile”, traci „nawet te minimalne wartości, których powinien strzec”. Faust dodaje, że niezależny Fikser jest „wobec możnych […] surowszy niż ktokolwiek inny” — i to zdanie tłumaczy zarówno ostrość, z jaką Vergilius wita kolegę z klubu, jak i jego rezerwę wobec Skrzydeł w ogóle ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+}}
+
+{{opracowanie
+Rozmowa pokazuje też, że Fikserzy mają własne środowisko: Siegfried wspomina „Klub Znamienitych Fikserów z Gniazd” i „kilkadziesiąt” zaproszeń wysłanych Vergiliusowi, a ten odpowiada, że „zmienił adres”. Trzymanie ze Skrzydłami nie wyklucza więc towarzyskiego obiegu — dzieli go raczej na tych, którzy na zebrania chodzą, i tych, którzy wolą nie merdać „ogonem” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
 ## Licencja, stopnie i osiągnięcia
 
 {{dostawa

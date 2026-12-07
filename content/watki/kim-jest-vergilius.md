@@ -4,8 +4,8 @@ slug: kim-jest-vergilius
 tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, kontrola]
+postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, kontrola, proba-sil, autograf]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
 epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp]
 frakcje: [zwierzeta-mistrzyni]
@@ -69,6 +69,20 @@ W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, kt
 
 {{opracowanie
 W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius sam sprowadził przewodników: „Specjalnie załatwiłem wam nawet przewodników”. Ma więc znajomości w świecie Fikserów. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
+}}
+
+## Fikser niezależny
+
+{{opracowanie
+Etap 3-8 daje pierwsze wyjaśnienie, na czym polega jego pozycja w fachu — i mówi to [[faust|Faust]]: „Pan Vergilius natomiast dążył do tego, by Fikserzy pozostali niezależni. Uważał, że gdy Fikser podporządkuje się jakiejś wpływowej sile, traci nawet te minimalne wartości, których powinien strzec. Wobec możnych jest bowiem surowszy niż ktokolwiek inny.” ([[proba-sil|Próba sił]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+W tym samym spotkaniu widać, jak ta zasada wygląda w rozmowie. [[siegfried|Siegfried]], Fikser „na pensji u Skrzydła”, zagaduje go jak kolegę z „Klubu Znamienitych Fikserów z Gniazd” i wylicza „kilkadziesiąt” zaproszeń, na co dostaje: „Zmieniłem adres. A poza tym nie mam czasu wiernie merdać ogonem jak ty.” Vergilius nie kryje się ze swoją oceną, nawet gdy rozmówca jest silniejszy i właśnie wyleczył Grzeszników z bólu ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
+}}
+
+{{opracowanie
+Złość nie znika po zniknięciu Siegfrieda. Wracając pierwszy do autobusu, zostawia plecy, „z których dało się wyczytać złość” — choć to nie on został posiekany na kawałki i nie on musiał żebrać o zgodę na przejazd ([[autograf|Autograf]]).
 }}
 
 ## Jedyny, z kim da się porozmawiać

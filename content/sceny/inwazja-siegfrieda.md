@@ -134,3 +134,7 @@ Zachowuje się jak ktoś, kto zobaczył na żywo postać z ulubionej książki: 
 {{model pewnosc=40 pytanie="Kim był Dante, zanim stracił pamięć?"
 Vergilius rzuca o nim „gruba ryba” — tak, że Dante nie umie sobie tego wyobrazić („Ja, którego teraz otwarcie traktują jak sanitariusza, miałbym kiedyś trząść światem…?”). To zdanie mimochodem, bez szczegółów, ale brzmi jak wiedza, a nie domysł: przewodnik wie o przeszłości Dantego więcej, niż mówi. Opowieść nie podała dotąd ani jednego faktu o tym, kim Dante był, ani nie wskazała, skąd Vergilius to wie ([[vergilius|Vergilius]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
 }}
+
+{{opracowanie
+Historia nie kończy się jednak na odejściu Siegfrieda: Grzesznicy wracają do hali i dostają od niego autograf, a potem przed punktem kontrolnym czeka na nich wóz [[lcc|LCC]] ([[autograf|Autograf]]; [[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}

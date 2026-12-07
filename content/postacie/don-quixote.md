@@ -134,6 +134,14 @@ Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolnoś�
 Cenę swojego gestu płaci pierwsza i dosłownie: w chwili, gdy [[faust|Faust]] tłumaczy, co znaczy naruszyć Tabu Skrzydła, „Rozległ się huk i Don Quixote rozpadła się na kilka kawałków.” Dzieje się to w środku zdania o likwidacji bez ostrzegawczego strzału — rycerka, która chciała uwolnić cudzy tłum, sama zostaje rozebrana na części ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]; [[don-kichot|Don Kichot]]).
 }}
 
+{{opracowanie
+Po reedukacji w etapie 3-8 podchodzi do [[siegfried|Siegfrieda]] „cała roztrzęsiona” — mimo że ten przed chwilą posiekał ją na kawałki — i wyznaje: „Fa-fa-fa-fa-fanką twą jestem! Zbieram wszystkie twoje figurki! Co prawda nie limitowane… Ale marzę, by zostać równie wspaniałym Fikserem jak ty!” Autograf, który dostaje, gładzi potem „z najszczęśliwszą miną na świecie”, prosząc [[dante|Dantego]], by uszczypnął ją w policzek ([[proba-sil|Próba sił]]; [[autograf|Autograf]]).
+}}
+
+{{opracowanie
+Wieść o „głąbach, które zrobiły awanturę na kontroli granicznej”, przyjmuje ze spuszczoną głową: „…W-wieść, jak widać, szybko się niesie. Niczym… Rosynant.” Narrator nie rozstrzyga, czy wstydzi się kłopotów, które sprawiła innym, czy „wstydziła się z radości, że wieść o nich się rozeszła” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[code-purple|Code Purple]]).
+}}
+
 ## Relacje
 
 {{opracowanie

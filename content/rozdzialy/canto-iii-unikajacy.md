@@ -8,9 +8,9 @@ czas_akcji: "984-02"
 numer: 4
 status: w-toku
 epizody: [gniazdo-k-corp]
-frakcje: [limbus-company, k-corp]
+frakcje: [limbus-company, k-corp, lcc, n-corp]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius]
 tagi: [galaz, k-corp, canto-iii]
 utworzono: 2026-12-06
 ---
@@ -49,4 +49,8 @@ Etap 3-4 pokazuje, co znaczy Tabu Skrzydła w praktyce: [[faust|Faust]] wykłada
 
 {{opracowanie
 Etap 3-6 domyka walkę w punkcie kontrolnym bez rozstrzygnięcia. Ochrona K Corp. leczy się szybciej, niż Grzesznicy ranią, a [[faust|Faust]] wyjaśnia mechanizm Helapoiesis i mówi wprost, że „w walce nie da się ich pokonać”. [[heathcliff|Heathcliff]] ma dość, [[ryoshu|Ryōshū]] odkłada miecz, [[meursault|Meursault]] stwierdza, że „co się odetnie, to odrasta” — i wtedy przez halę niesie się czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-7 sprowadza do hali [[siegfried|Siegfrieda]] — „wielką gwiazdę K Corp.” i Fiksera „na pensji u Skrzydła” — a etap 3-8 pokazuje, co to znaczy w praktyce: [[vergilius|Vergilius]] wita go jak kolegę z klubu i odprawia jednym zdaniem, a [[faust|Faust]] tłumaczy Dantemu, że Fikser może trzymać ze Skrzydłami albo bronić niezależności fachu. Na koniec pod punktem kontrolnym staje opancerzony wóz [[lcc|LCC]] z [[effie|Effiem]] i [[saude|Saude]], którzy przywożą wieść o ludziach [[n-corp|N Corp.]] wysłanych przed wyprawą ([[proba-sil|Próba sił]]; [[autograf|Autograf]]; [[znana-twarz-na-drodze|Znana twarz na drodze]]; [[fikserzy|Fikserzy]]).
 }}

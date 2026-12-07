@@ -41,3 +41,13 @@ Etap 3-6 zamienia halę w młyn: ochrona punktu kontrolnego leczy się w trakcie
 {{opracowanie
 W etapie 3-7 hala odpraw zamienia się w plan zdjęciowy. [[siegfried|Siegfried]] mówi o zgodzie na zdjęcia i o wywiadzie „za pół godziny”, a walkę traktuje jak pokaz: komplementuje własne trafienia („Nasi fani będą zachwyceni!”) i liczy czas do połowy sekundy. Po wszystkim Vergilius ogłasza, że „przedstawienie chyba skończone” i każe Dantemu cofnąć zegar ([[inwazja-siegfrieda|Siegfried]]).
 }}
+
+## Ostatnie wyjście z hali
+
+{{opracowanie
+Po zakończeniu „Code Purple” komunikat ogłasza „All code, clear”, [[siegfried|Siegfried]] znika „wystrzałem w niebo”, a Grzesznicy odzyskują zgodę na przejazd — „choć trochę to trwało”. Na zewnątrz, przed halą, czeka już opancerzony wóz [[lcc|LCC]], a [[faust|Faust]] nazywa go po właścicielu bez wahania ([[autograf|Autograf]]; [[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+Hala ma więc dwa wyjścia w tej samej scenie: jedno przez formalności i drugie przez ludzi, którzy przyszli po Grzeszników. Kontrola, która zaczynała się od formułki i kolejki, kończy się rozmową z [[effie|Effiem]] i [[saude|Saude]] o „głąbach, które zrobiły awanturę na kontroli granicznej” ([[code-purple|Code Purple]]).
+}}

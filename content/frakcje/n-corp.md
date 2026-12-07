@@ -4,9 +4,9 @@ slug: n-corp
 tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
-postacie: [outis, yuri, don-quixote, rodion, faust]
-epizody: [etap-filia-d-02]
-watki: [wojna-gniazd]
+postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried]
+epizody: [etap-filia-d-02, gniazdo-k-corp]
+watki: [wojna-gniazd, polujacy-na-zlote-galezie]
 pojecia: [skrzydla, dzierzaca, tozsamosci]
 tagi: [miasto]
 utworzono: 2026-12-03
@@ -47,4 +47,18 @@ Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot
 
 {{opracowanie
 Młoty dzielą się na Małe, Średnie i Wielkie, a nad nimi stoją Surowy i Dostojny Inkwizytor; Rodion mówi o sobie jako o tej „stopień wyżej od Małych”. Dzierżąca nie wydaje rozkazów wprost — wystarczy jej głos: „Dzierżąca… Ponieważ Dzierżąca tego pragnie…” — i to on „zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem”. Protezy uważa zaś za coś, czego nie da się usprawiedliwić: „A co ma zrobić ktoś, komu odcięto rękę? … skoro ją odcięto, trzeba rozkoszować się bólem tej chwili.” ([[dzierzaca|Dzierżąca]]).
+}}
+
+## Ludzie wysłani przed wyprawą
+
+{{opracowanie
+W Canto III N Corp. przestaje być nazwą z jednego zdania. Przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] [[effie|Effie]] mówi, że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my.” Skrzydło „oficjalnie się z tym nie afiszowało”, ale „skoro K Corp. ich przepuściło, to może zawarli jakiś układ” — a [[saude|Saude]] dodaje, że droga „nie będzie usłana różami” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+[[faust|Faust]] nie pozwala jednak rozdmuchać tej wieści: skoro N Corp. nie ogłosiło wysłania ludzi, sprawa „może się skończyć na zwykłym starciu interesów”, a „nie można też wykluczyć, że tak naprawdę wcale nie chodzi im o Złotą Gałąź”. [[gregor|Gregor]] zamienia to w obawę praktyczną: „żebyśmy tylko przy okazji nie narazili się kilku Skrzydłom naraz” ([[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
+{{model pewnosc=45 pytanie="Dlaczego N Corp. wysłało ludzi tam, gdzie jedzie wyprawa?"
+Ani Effie, ani Faust nie mówią, czego szuka konkurencja. Wskazówki idą w dwie strony: z jednej strony cel wyprawy „zajęła już jakaś inna grupa”, więc chodzi o to samo miejsce przy Złotej Gałęzi; z drugiej — Faust podsuwa myśl, że N Corp. może wcale nie zależeć na Gałęzi. Opowieść nie pokazała dotąd żadnego przedstawiciela Skrzydła w akcji, więc odpowiedź musi poczekać na scenę ([[wojna-gniazd|Wojna Gniazd]]).
 }}

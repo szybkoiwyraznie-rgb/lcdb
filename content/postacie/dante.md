@@ -208,6 +208,18 @@ Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] Dante pierwszy próbuje
 {{opracowanie
 Etap 3-7 to lekcja pokory zadana mu przez obie strony. Najpierw [[siegfried|Siegfried]] rozbraja Grzeszników, zanim Dante zdąży wydać rozkaz („N-no… nie bardzo wiem, co…”), a [[vergilius|Vergilius]] patrzy na to z zadowoleniem i mówi, że drużyna „musi zrozumieć, czym się kończy rozrabianie w Gnieździe”. Potem pada zdanie o przeszłości: „może i pan był kiedyś… kimś w rodzaju grubej ryby” — i Dante nie umie sobie tego wyobrazić, a „naprawdę chciał zapytać Faust, czy nie ma innego sposobu na odzyskanie pamięci”. Przewodnik nie odpuszcza mu jednak winy za kierowanie („utrata pamięci nie może całkowicie rozgrzeszyć pana z zaniedbań”), więc Dante odpowiada mu własnym rozliczeniem: przypomina sobie urzędników z hali odpraw i przyznaje, że „nie powstrzymywał Don Quixote ze wszystkich sił”. Jego zdanie — „Może odzyskanie głowy wcale nie byłoby takie dobre, Vergiliusie.” — Vergilius kwituje żartem o mikrofonie i uznaje je „za znak, że pan zrozumiał” ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
+{{opracowanie
+Etap 3-8 daje mu najpierw wykład o Fikserach, a potem wiadomość, która psuje resztę dnia. [[faust|Faust]] wyjaśnia mu różnicę postaw [[siegfried|Siegfrieda]] i [[vergilius|Vergiliusa]], a on nie rozumie, skąd tyle chłodu w powitaniu starych znajomych: „Nie wiem, co między nimi zaszło, ale… czy Vergilius nie traktuje go zbyt ostro?” ([[proba-sil|Próba sił]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Pod [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] czeka go niespodzianka: z opancerzonego wozu wysiadają [[effie|Effie]] i [[saude|Saude]], których — po Canto II — spodziewał się raczej w lombardzie. Ich widok boli go „przez chwilę w dołku”: przypomina „poprzednią operację, ta nasza wielka harmonia w zupełnym chaosie”. Saude przyznaje wtedy, że „dział LCB ma swój własny styl”, a [[faust|Faust]] nazywa to, co przywieźli, „przydatnymi informacjami” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+Wiadomość od LCC porządkuje mu obraz wyprawy: przy każdej operacji przy Złotej Gałęzi „ścieraliśmy się z innymi grupami”, a teraz N Corp. wysłało tam „całą masę ludzi”. Faust nie wyklucza, że „tak naprawdę wcale nie chodzi im o Złotą Gałąź”, więc cel wyprawy przestaje być oczywisty także dla niego ([[n-corp|N Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

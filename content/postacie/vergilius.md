@@ -137,6 +137,18 @@ W etapie 3-3 prowadzi odprawę jak wykład: najpierw formułka do wykucia („Na
 W etapie 3-4 przewodnik nie dobywa miecza. Wylicza zawód („Zdołaliście wyparować nawet tę odrobinę nadziei, która jeszcze zalegała na samym dnie”), ogłasza „Ja się wyłączam” i odróżnia odpowiedzialność od udziału: „Mówiłem, że wezmę na siebie odpowiedzialność za to, czego nie da się uniknąć, a nie, że wezmę udział w takich idiotyzmach.” Potem przeciska się między uzbrojonymi strażnikami, opiera o ścianę i zakłada ręce, „jakby postanowił na dobre zostać widzem”. [[ishmael|Ishmael]] przypomina mu obietnicę z drogi, a on odpowiada, że przewodnik, „którego nikt nie słucha”, nie ma po co dobijać się do walki. Na odchodnym zostawia jednak wskazówkę: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu. Coś jak ta pańska zdolność, panie Kierowniku.” ([[tabu|Tabu]]; [[osobliwosc|Osobliwość]]).
 }}
 
+{{opracowanie
+Etap 3-8 dokłada do tego, co o nim wiadomo, dwa konkrety. Pierwszy jest towarzyski: [[siegfried|Siegfried]] zagaduje go jak kolegę z „Klubu Znamienitych Fikserów z Gniazd”, dziwi się, że ten nie bywa na zebraniach, i wylicza „kilkadziesiąt” wysłanych zaproszeń — a Vergilius odpowiada: „Zmieniłem adres. A poza tym nie mam czasu wiernie merdać ogonem jak ty.” ([[proba-sil|Próba sił]]).
+}}
+
+{{opracowanie
+Drugi jest zasadniczy i pochodzi z ust [[faust|Faust]]: „Pan Vergilius natomiast dążył do tego, by Fikserzy pozostali niezależni. Uważał, że gdy Fikser podporządkuje się jakiejś wpływowej sile, traci nawet te minimalne wartości, których powinien strzec. Wobec możnych jest bowiem surowszy niż ktokolwiek inny.” To pierwsze wyjaśnienie, dlaczego traktuje Skrzydła z taką rezerwą i dlaczego romans z K Corp. uważa za rzecz gorszą niż brak pracy ([[fikserzy|Fikserzy]]; [[k-corp|K Corp.]]).
+}}
+
+{{opracowanie
+Po zniknięciu Siegfrieda wraca pierwszy do autobusu. [[dante|Dante]] zastanawia się, czy „od początku wysiadł, bo wiedział, że spotkamy tego całego Siegfrieda”, i tylko plecy przewodnika, „z których dało się wyczytać złość”, nie dają mu spokoju ([[autograf|Autograf]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -199,6 +199,14 @@ W etapie 3-4 Faust mówi krótko i bez złagodzeń: „Naruszenie Tabu jakiegoko
 W etapie 3-6 mówi to, czego nikt nie chce usłyszeć: ochrona punktu kontrolnego leczy się „Helapoiesis”, technologią, która „nieustannie uzupełnia utracone komórki ciała”, a jedna dawka „działa bardzo długo”, bo ochroniarze „dostają zaopatrzenie prosto z Gniazda”. Wniosek wypowiada bez wahania — „Można by powiedzieć, że w walce nie da się ich pokonać.” — i dopiero wtedy, gdy „nawet Faust pokręciła głową”, walka naprawdę staje w miejscu. Chwilę wcześniej przypomina własne ostrzeżenie: „Zadzieranie ze Skrzydłem nie ma sensu.” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}
 
+{{opracowanie
+W etapie 3-8 daje Dantemu wykład o dwóch postawach Fikserów: [[siegfried|Siegfried]] „należał do tych Fikserów, którzy trzymają ze Skrzydłami”, a [[vergilius|Vergilius]] „dążył do tego, by Fikserzy pozostali niezależni”, bo Fikser podporządkowany wpływowej sile „traci nawet te minimalne wartości, których powinien strzec”. Kończy zdaniem, które brzmi jak jej własna ocena, nie referat: „Wobec możnych jest bowiem surowszy niż ktokolwiek inny.” ([[proba-sil|Próba sił]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Przy opancerzonym wozie LCC rozpoznaje pojazd natychmiast („Ten pojazd… należy do LCC, do Działu Sprzątania”), dziwi się, że „zespoły Before” nie są jeszcze na miejscu operacji, i studzi alarm o N Corp.: skoro Skrzydło nie ogłosiło wysłania ludzi, sprawa „może się skończyć na zwykłym starciu interesów”, a „nie można też wykluczyć, że tak naprawdę wcale nie chodzi im o Złotą Gałąź” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

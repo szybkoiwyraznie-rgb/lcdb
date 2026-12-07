@@ -6,13 +6,13 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze]
 etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
-frakcje: [limbus-company, k-corp]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana]
-pojecia: [osobliwosc, tabu-miasta]
+frakcje: [limbus-company, k-corp, lcc, n-corp]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius]
+pojecia: [osobliwosc, tabu-miasta, fikserzy]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06
 ---
@@ -41,6 +41,14 @@ Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergiliu
 
 {{opracowanie
 Etap 3-4 to już nie odprawa, ale cena. [[faust|Faust]] mówi bez osłonek, co znaczy naruszyć Tabu Skrzydła — „…że sprawcę wolno zlikwidować bez ostrzegawczego strzału” — i zanim zdanie wybrzmiewa, [[don-quixote|Don Quixote]] rozpada się na kawałki pod pierwszym ciosem. [[vergilius|Vergilius]] ogłasza, że się wyłącza, i zostaje widzem, rzucając na odchodnym jedyną wskazówkę o terenie: mówi o „pociskach HP”, po których „większość ran goi się w okamgnieniu” ([[tabu|Tabu]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-8 rozgrywa się w dwóch ruchach. Najpierw, gdy Grzesznicy „po dwunastu kolejnych porcjach bólu” są znów w komplecie, [[siegfried|Siegfried]] zagaduje [[vergilius|Vergiliusa]] jak kolegę z klubu i dowiaduje się, że ten „nie ma czasu wiernie merdać ogonem jak ty”; [[faust|Faust]] tłumaczy [[dante|Dantemu]] różnicę postaw między Fikserem trzymającym ze Skrzydłami a Fikserem niezależnym. Zaraz potem [[don-quixote|Don Quixote]] dostaje autograf, komunikat ogłasza „All code, clear”, a Siegfried znika „wystrzałem w niebo” ([[proba-sil|Próba sił]]; [[autograf|Autograf]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Dopiero przed halą okazuje się, że wyprawa nie jest sama. Hamuje opancerzony wóz [[lcc|LCC]], z którego wysiadają [[effie|Effie]] i [[saude|Saude]] — żywi, w innych strojach i z tą samą pewnością siebie. Przywożą dwie wieści: że cel „zajęła już jakaś inna grupa” i że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — możliwe, że za układem z [[k-corp|K Corp.]], a być może wcale nie po Złotą Gałąź. [[dante|Dante]] dowiaduje się przy okazji, że LCC to nie dodatek do operacji, ale ludzie, których nie da się wskrzesić ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
 }}
 
 ## Przeciwnicy

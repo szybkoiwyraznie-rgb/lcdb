@@ -89,3 +89,6 @@ Dla [[ryoshu|Ryōshū]] to walka nie do zniesienia: „Tniesz i tniesz, a rana z
 Kto się śmieje, wyjaśnia dopiero następny etap. Gdy walka staje w miejscu, do hali wpada [[siegfried|Siegfried]] — „wielka gwiazda K Corp.”, który wita zebranych okrzykiem i śmiechem — a [[vergilius|Vergilius]] wita go sucho: „Ach, oczywiście, że raczył przybyć.” To on był tym „wesołym ponad wszelką miarę” głosem, choć w chwili śmiechu nikt jeszcze nie wiedział, kto nadchodzi ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
 }}
 
+{{opracowanie
+Śmiech, którym kończy się ta scena, ma twarz: to [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, który wpada do hali na „Code Purple” i zamawia u niego reedukację Grzeszników ([[inwazja-siegfrieda|Siegfried]]).
+}}

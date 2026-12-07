@@ -71,3 +71,17 @@ Hermann oddziela zdobycz pojedynczej Gałęzi od celu: „kto na końcu weźmie 
 {{model pewnosc=55 pytanie="Czy Hermann wie o zegarze Dantego?"
 Hermann mówi o Grzesznikach pewnie: „Wy… nie umieracie, ale my… będziemy was zabijać” — i zapowiada: „Będziemy się często widywać”. Nie było jej przy żadnym zmartwychwstaniu Grzeszników, a zegar Dantego nie jest rzeczą, o której się mówi otwarcie. Jeśli wie o nieśmiertelności zawczasu, zna plan Vergiliusa albo ma własne oko na autobus. Przeciw: mogła po prostu widzieć, jak po walce stają na nogi — a „często widywać” to groźba kogoś, kto liczy na kolejne spotkania w interesach.
 }}
+
+## Ludzie N Corp. przed wyprawą
+
+{{opracowanie
+Trzecia operacja przynosi pierwszy ślad zorganizowanej konkurencji. [[effie|Effie]] mówi przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]], że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — i że Skrzydło „oficjalnie się z tym nie afiszowało”, choć przeszło przez kontrolę [[k-corp|K Corp.]]. [[saude|Saude]] dodaje, że droga „nie będzie usłana różami, o tak” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobliżu [[zlote-galezie|Złotej Gałęzi]] „szwendały się tam niedobitki [[g-corp|G Corp.]]”, a w kasynie „siedziały najrozmaitsze gangi”. [[faust|Faust]] nie wyklucza jednak, że N Corp. „tak naprawdę wcale nie chodzi o Złotą Gałąź” — konkurencja przy Gałęzi nie musi więc znaczyć konkurencji o Gałąź ([[n-corp|N Corp.]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+}}
+
+{{model pewnosc=45 pytanie="Po co N Corp. wysłało ludzi na miejsce wyprawy?"
+Opowieść daje dwie możliwości i nie rozstrzyga żadnej: ludzie Skrzydła mają zająć to samo miejsce przy [[zlote-galezie|Złotej Gałęzi]] albo szukać czegoś innego, co leży w okolicy. Poszlaka pośrednia: [[effie|Effie]] mówi o „układzie” z [[k-corp|K Corp.]], więc przejście przez kontrolę było uzgodnione — a Skrzydła nie zawierają układów bez powodu ([[wojna-gniazd|Wojna Gniazd]]).
+}}
