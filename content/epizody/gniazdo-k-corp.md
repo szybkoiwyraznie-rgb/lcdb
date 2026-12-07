@@ -6,11 +6,13 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple]
+sceny: [nucenie, kontrola, code-purple, tabu]
+etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
 frakcje: [limbus-company, k-corp]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana]
+pojecia: [osobliwosc, tabu-miasta]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06
 ---
@@ -35,4 +37,18 @@ W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na
 
 {{opracowanie
 Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergilius|Vergilius]] wykłada jedną formułę („Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.”), pozwala wnieść broń i wysłuchuje czterech pytań, z których ostatnie — [[don-quixote|Don Quixote]] o szklaną ścianę — pokazuje tłum ludzi z [[zaulki|Zaułków]] pod strażą. Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza „Code Purple” i „Naruszenie Tabu K185”, wzywa „Thrombocyte” i zamyka halę ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
+
+{{opracowanie
+Etap 3-4 to już nie odprawa, ale cena. [[faust|Faust]] mówi bez osłonek, co znaczy naruszyć Tabu Skrzydła — „…że sprawcę wolno zlikwidować bez ostrzegawczego strzału” — i zanim zdanie wybrzmiewa, [[don-quixote|Don Quixote]] rozpada się na kawałki pod pierwszym ciosem. [[vergilius|Vergilius]] ogłasza, że się wyłącza, i zostaje widzem, rzucając na odchodnym jedyną wskazówkę o terenie: mówi o „pociskach HP”, po których „większość ran goi się w okamgnieniu” ([[tabu|Tabu]]; [[osobliwosc|Osobliwość]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+Etap 3-4 zastaje Grzeszników otoczonych ochroną [[punkt-kontrolny-k-corp|punktu kontrolnego]]. Na przyjezdnych wychodzą [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojni ochroniarze punktu kontrolnego K Corp.]] i [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarze punktu kontrolnego K Corp.]], a w trakcie walki dochodzi ich wsparcie. To ochroniarze Skrzydła, nie zbiry z Zaułków: ciosy nazywają się Szturm, Pacyfikacja i Obezwładnienie celu, a każdy z nich leczy się Pociskami HP — tym, co [[vergilius|Vergilius]] nazwał [[vergilius|Vergilius]] wskazał Dantemu na odchodnym ([[tabu|Tabu]]; [[k-corp|K Corp.]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-5 („Tabu 2”) to dalszy ciąg tego samego starcia i osobnej fabuły nie ma — walkę dokumentuje zestawienie. Do Spokojnych i Milczących dochodzą dwaj nowi: [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|Niewzruszony ochroniarz punktu kontrolnego K Corp.]], który zasłania się Osłoną, i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|Niezawodny ochroniarz punktu kontrolnego K Corp.]], który wznosi Zaporę. Obaj leczą się Pociskami HP, więc przewaga, o której mówił przewodnik, obraca się przeciw Grzesznikom, dopóki nie przebiją leczenia ([[tabu|Tabu]]).
 }}

@@ -36,7 +36,9 @@ export const ZAKAZANE_WZORCE = [
   { re: /\b(?:gacha|uptie|threadspin|lunacy)\b/i, powod: 'zakaz żargonu mechaniki gacha i ulepszeń' },
   { re: /\bskill\s*[123]\b/i, powod: 'zakaz opisywania umiejętności językiem slotów walki' },
   // Parametry walki z zestawień przeciwników (ADR 0013 p. 3, ADR 0019): z zestawień bierzemy tylko nazwy.
-  { re: /\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
+  // „Pociski HP” to nazwa własna Osobliwości K Corp. ze sceny (Vergilius: „Osobliwością K Corp. są pociski HP”) —
+  // wolno ją cytować, bo mówi świat, a nie tabela walki. Sam „HP” jako parametr zostaje zakazany.
+  { re: /(?<!Pocisk(?:i|ów|ami|ach|om) )(?<!pocisk(?:i|ów|ami|ach|om) )\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
   { re: /\bslot(?:y|ów|ach|ami)? akcji\b/i, powod: 'zakaz parametrów walki' },
   { re: /\bmoc(?:y)? (?:bazow\w*|monet\w*)\b/i, powod: 'zakaz rachunków walki (moce, monety)' },
   { re: /\bpr(?:ó|o)g(?:i|ów)? oszołomienia\b/i, powod: 'zakaz parametrów walki' },
