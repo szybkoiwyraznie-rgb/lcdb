@@ -187,6 +187,9 @@ W lustrze zjawia się [[ocalala-pracownica-lobotomy-corporation-faust|Ocalała p
 Na pytanie o wzorzec wypraw odpowiada najpierw jak obserwatorka: „…Mówi pan “my”, jak widzę.” — a potem bez szczegółów: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników. Nie ma jednak potrzeby zaprzeczać…” Heathcliffa poucza bez litości: „słowa Faust plączą się panu nie dlatego, że ktoś tu jest wykształcony, tylko dlatego, że pan jest wyjątkowo niedouczony.” ([[nucenie|Nucenie]]).
 }}
 
+{{opracowanie
+Na punkcie kontrolnym daje drugą, krótszą drogę przez odprawę: „Gdyby ktoś nie był w stanie tego zapamiętać, niech lepiej trzyma język za zębami.” — „Wystarczy po prostu pokazać legitymację pracowniczą.” Gdy [[dante|Dante]] boi się donosu, nie robi nic. Na alarm „Code Purple” potwierdza odczytanie [[yi-sang|Yi Sanga]] jednym zdaniem: „Zapewne mowa o nich. Pasuje do K Corp.” ([[code-purple|Code Purple]]).
+
 ## Relacje
 
 {{opracowanie

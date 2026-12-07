@@ -159,6 +159,9 @@ Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papie
 W etapie 3-2 zarzuca [[ryoshu|Ryōshū]] zbytnią ciekawość: „Co jest? Czemu się na mnie gapisz?” — gdy ta mieli swój plan na kontrolę ([[kontrola|Kontrola]]). W lustrze zjawia się [[poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff|Południowa Sekcja 4 Stowarzyszenia Seven]]: profiler bez szkół, który rozwiązuje sprawy „na czuja” — „jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
 
+{{opracowanie
+Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] widzi to, co zwykle: nierówność i czyjś interes. „Jakie tam tabu może złamać biedota? Chyba tylko takie, że nie wsunęła komu trzeba dość kasy pod stołem.” — mówi zadowolony, że pierwszy raz udało mu się dopiec [[ishmael|Ishmael]]. Na alarm odpowiada radą prostą jak zawsze: „…Trzeba było jej rozwalić łeb, wsadzić do worka na zwłoki i tak przenieść.” ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]).
+
 ## Relacje
 
 {{opracowanie

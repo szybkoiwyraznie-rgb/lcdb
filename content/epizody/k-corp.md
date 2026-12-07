@@ -6,11 +6,11 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola]
+sceny: [nucenie, kontrola, code-purple]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
-miejsca: [mephistopheles]
+miejsca: [mephistopheles, punkt-kontrolny-k-corp]
 frakcje: [limbus-company]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06
 ---
@@ -33,3 +33,6 @@ W notatkach Dantego, które płyną razem z tym etapem, pięć zdań o firmie: �
 W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na przejęzyczeniu — „chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11” — a kończy na punkcie kontrolnym, gdzie Vergilius wysiada z Grzesznikami i każe „porzućcie wszelką nadzieję” na rozróby ([[kontrola|Kontrola]]). Nieproszonych gości przy autobusie (zbiry z Zaułków) oddział załatwia po drodze; Sinclair na kontrolę pochlipywa, uspokajany przez [[rodion|Rodion]] i [[gregor|Gregora]].
 }}
 
+{{opracowanie
+Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergilius|Vergilius]] wykłada jedną formułę („Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.”), pozwala wnieść broń i wysłuchuje czterech pytań, z których ostatnie — [[don-quixote|Don Quixote]] o szklaną ścianę — pokazuje tłum ludzi z [[zaulki|Zaułków]] pod strażą. Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza „Code Purple” i „Naruszenie Tabu K185”, wzywa „Thrombocyte” i zamyka halę ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}

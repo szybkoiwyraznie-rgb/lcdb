@@ -85,6 +85,9 @@ Na rozkaz „Charon, postój.” Charon pyta: „Co to ‘postój’?”, a po w
 W drodze do K Corp. Charon nuci — „… … …”, „W autobusie słychać nucenie Charon.” — i stawia własną miarę radości: „Mhm. Jak jest dobry humor, to się śpiewa.” oraz „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” Choć [[vergilius|Vergilius]] „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.”, świat, który nuci, jest „cichy i bezbarwny” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” ([[nucenie|Nucenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
 
+{{opracowanie
+Do punktu kontrolnego dowozi oddział w dobrym humorze — „Charon w dobrym humorze dojechała w dobrym humorze.” — i na tym kończy się jej rola w tym etapie; dalej [[vergilius|Vergilius]] wysiada z Grzesznikami, a autobus zostaje ([[kontrola|Kontrola]]).
+
 ## Relacje
 
 {{opracowanie

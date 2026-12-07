@@ -145,6 +145,12 @@ W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]
 }}
 
 
+
+### Canto III
+
+{{opracowanie
+Na alarmie „Code Purple” jako pierwszy rozkłada wezwanie na części: „Thrombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.” — a [[faust|Faust]] tylko potwierdza: „Zapewne mowa o nich. Pasuje do K Corp.” ([[code-purple|Code Purple]]).
+
 ## Relacje
 
 {{opracowanie

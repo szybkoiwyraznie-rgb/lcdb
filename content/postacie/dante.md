@@ -193,6 +193,13 @@ Notatki, które zaczyna spisywać w tym samym etapie, stają się jego metodą r
 W etapie 3-2 Dante dowiaduje się o firmie z drugiej strony: „Przejdziemy bez wiz, na podstawie zwolnienia.”, bo „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” ([[kontrola|Kontrola]]). W zapiskach o Gnieździe zostawia też ślad po odrzuceniu: „Raz zapytałem Vergiliusa, czy pochodzę z Gniazda, czy z Zaułków, ale mnie zignorował.” — i po wypoźrzeniu na punkcie kontrolnym czyta towarzystwo Vergiliusa na własną miarę: „Sam nie jesteś szczególnie godny zaufania, więc idę za tobą” ([[kontrola|kontrola]]; [[gniazda|Gniazda]]).
 }}
 
+{{opracowanie
+W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] Dante rzuca złośliwość — „Trzymać gębę na kłódkę i nie robić kłopotów. Nic prostszego.” — i zaraz się jej boi: „W duchu bałem się, że Faust na mnie doniesie, ale… Vergilius na szczęście tylko wpatrywał się w pustkę i nic nie powiedział.” Razem z [[gregor|Gregorem]] opuszcza rękę w tej samej chwili, a wzrok Ishmael czyta jako własną winę: „Ishmael chyba uznała, że skoro ja, któremu ufała, okazałem się takim gamoniem, sama musi brać sprawy w swoje ręce.” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Najwięcej mówi mu to, czego nie da się załatwić: tłum za szklaną ścianą. „Nie wiedziałem, czy to przez ponurą i przytłaczającą atmosferę po drugiej stronie szklanej ściany, czy przez zamieszanie, które właśnie tam wybuchło.” — przyznaje, a chwilę później widzi strażników wlokących człowieka i dziecko, które „nie wie, co robić, i tylko płacze”. Notuje też wzór z własnej podróży: w każdym miejscu, do którego jadą, czyjś strach wyprzedza ich przyjazd ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]; [[tabu-miasta|Tabu Miasta]]).
+
 ## Relacje
 
 {{opracowanie

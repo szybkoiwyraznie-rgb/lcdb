@@ -120,6 +120,16 @@ W lustrze zjawia się [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]: 
 }}
 
 
+
+### Canto III
+
+{{opracowanie
+Ręka podniesiona na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie opada, dopóki [[vergilius|Vergilius]] nie ustąpi: „…Dobrze, Don Quixote. O co chodzi?” Jej pytanie jest jedynym, które prócz praktyki dotyczy świata — „Czemuż służy owa szklana ściana?” — a odpowiedź Rodion i przewodnika nie zadowala jej ani trochę ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
+
 ## Relacje
 
 {{opracowanie

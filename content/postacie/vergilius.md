@@ -130,6 +130,9 @@ Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na
 W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”) potwierdza cel: „Jedziemy do Gniazdo K Corp.” — i poucza firmowe zaplecze: „Przejdziemy bez wiz, na podstawie zwolnienia.”, „Za Limbus Company stoją udziałowcy z najróżniejszych branż.”, a „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[kontrola|Kontrola]]). Przed punktem kontrolnym grozi „porzućcie wszelką nadzieję”, a na nim — pierwszy raz od Prologu — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante. Gdyby ktoś tutaj zrobił coś nieprzewidzianego… Trudno byłoby panu, Dante, wziąć całą odpowiedzialność na siebie.” Na notatkowe pytanie Dantego, czy ten pochodzi z Gniazda czy z Zaułków, odpowiada milczeniem ([[gniazda|Gniazda]]).
 }}
 
+{{opracowanie
+W etapie 3-3 prowadzi odprawę jak wykład: najpierw formułka do wykucia („Nauczcie się tego na pamięć, słowo w słowo”), potem cisza przed pytaniami („Kto ma pytanie, niech najpierw się zastanowi, czy to naprawdę pytanie warte zadania”). Pytań pada cztery i każde zbywa krótko — broń wolno, protezy wolno, „Dokładnie”, a [[ryoshu|Ryōshū]] dostaje osobne zdanie o papierosie, choć ręki nie podniosła. Na pytanie [[don-quixote|Don Quixote]] o szklaną ścianę odpowiada tylko: „…Szklane ściany w budynkach zwykle służą bezpieczeństwu.” — a na diagnozę [[rodion|Rodion]]: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” Gdy wybucha alarm, nie ma go już w kadrze; zostaje urzędnik, drzwi i uzbrojeni ludzie ([[code-purple|Code Purple]]).
+
 ## Relacje
 
 {{opracowanie

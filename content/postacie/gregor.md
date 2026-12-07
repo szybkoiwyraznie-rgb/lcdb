@@ -227,6 +227,13 @@ Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, n
 W etapie 3-2 pierwszy dostrzega nieścisłość celu: „Swoją drogą, wcześniej chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11, a przejęzyczyłeś się z tym K Corp., co?” — i dostaje potwierdzenie: „Dobrze usłyszałeś, Gregor. Jedziemy do Gniazdo K Corp.” ([[kontrola|Kontrola]]). Na punkcie kontrolnym nalega do towarzyszy: „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora.” ([[sinclair|Sinclair]]).
 }}
 
+{{opracowanie
+Na punkcie kontrolnym odpowiada pierwszy i to jego odpowiedź ustawia całą kolejkę: „Ach, przyjechałem w sprawach służbowych z Limbus Company. Proszę sprawdzić legitymację pracowniczą.” Urzędnikowi to wystarcza — „…Sprawdzone. Następny.” Wcześniej razem z [[dante|Dantem]] opuszcza rękę w tej samej chwili, gdy [[vergilius|Vergilius]] zbywa pytanie o protezy ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Widzi za szybą to, co inni przeliczają: „Tam to już nawet nie czekają, tylko po prostu siedzą na podłodze.” — „Widać stoją tak od dobrych paru godzin.” ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+
 ## Relacje
 
 {{opracowanie

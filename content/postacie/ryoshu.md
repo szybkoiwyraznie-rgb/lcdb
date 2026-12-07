@@ -132,6 +132,12 @@ W lustrze zjawia się [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południ
 }}
 
 
+
+### Canto III
+
+{{opracowanie
+Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] zgłasza się po nią [[vergilius|Vergilius]]: „I jeszcze jedno, Ryōshū. Zgaś papierosa, zanim się odezwiesz.” — a ona odpowiada z kamienną miną: „…Nie podnosiłam ręki.” Gdy [[ishmael|Ishmael]] powtarza formułkę do wykucia, grozi jej i urzędnikowi „R.Z.E.Ź.” — bez pośpiechu, jakby to była zwykła uwaga ([[code-purple|Code Purple]]).
+
 ## Relacje
 
 {{opracowanie

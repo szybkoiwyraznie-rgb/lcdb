@@ -129,6 +129,12 @@ Poucza Gregora o podburzaniu: „…Następnym razem, zanim zaplanujesz akcję p
 }}
 
 
+
+### Canto III
+
+{{opracowanie
+W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] to ona pilnuje porządku: „Kierowniku, nasza kolej.” — mówi, gdy [[dante|Dante]] ogląda się za szybę. Wcześniej, w autobusie, jej wspomnienie z misji brzmi jak wyrzut wobec wygód świata: „Kiedy ja maszerowałam na misje, cały prowiant to była szczypta soli w ustach.” ([[code-purple|Code Purple]]; [[nucenie|Nucenie]]).
+
 ## Relacje
 
 {{opracowanie

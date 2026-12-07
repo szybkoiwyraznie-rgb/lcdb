@@ -10,7 +10,7 @@ status: w-toku
 epizody: [k-corp]
 frakcje: [limbus-company]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana]
 tagi: [galaz, k-corp, canto-iii]
 utworzono: 2026-12-06
 ---
@@ -39,3 +39,6 @@ Razem z etapem przybywają pierwsze „Notatki Dantego”: pięć zdań o firmie
 Droga do K Corp. zaczyna się od przyłapania przewodnika na słowie: Gregor słyszał o „Zaułkach Dystryktu 11”, a cel brzmi „Gniazdo K Corp.” — „Rzadko mi się zdarza przejęzyczyć.” Wyprawa nie ma wiz, ale ma „zwolnienie”: „Za Limbus Company stoją udziałowcy z najróżniejszych branż”, jak udziałowiec z H Corp., który osobiście odwiedził rodzeństwo Hong Lu po „czerwony paszport”. Nieproszonych gości przy autobusie oddział załatwia po drodze ([[kontrola|Kontrola]]). Na punkcie kontrolnym Sinclair pochlipywa, Vergilius zabrania rozrób słowami „porzućcie wszelką nadzieję” — i wysiada z Grzesznikami pierwszy raz od Prologu: „Bo to jest Gniazdo, Dante” ([[boska-komedia|Boska komedia]]). Notatki Dantego przybierają na objętości: geografia ([[gniazda|Gniazda]]) i zawód [[fikserzy|Fikserów]] — z pytaniem „czy rozmowę z Tożsamością z Lustra można uznać za spotkanie?” i ranga osobna „Barwny Fikser”, pod którą pada przydomek Vergiliusa ([[kim-jest-vergilius|Kim jest Vergilius?]]).
 }}
 
+{{opracowanie
+Trzeci etap prowadzi oddział do samej hali odpraw [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]]: formuła wyuczona na pamięć działa, broń przechodzi, a za szklaną ścianą czeka tłum ludzi z [[zaulki|Zaułków]], o którym [[rodion|Rodion]] mówi bez złudzeń. Wystarczy jedno zdanie [[don-quixote|Don Quixote]] — „Przybyłam, by słabym wolność przynieść!” — żeby urzędnik ogłosił „Code Purple” i „Naruszenie Tabu K185”, a halę zamknęły stalowe drzwi. Tym razem to nie potyczka przy autobusie, ale porządek Gniazda pokazany w działaniu ([[code-purple|Code Purple]]).
+}}

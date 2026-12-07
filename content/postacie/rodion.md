@@ -158,6 +158,12 @@ Dopiero w finale okazuje się, skąd Rodion pochodzi — i to nie z Dystryktu 10
 }}
 
 
+
+### Canto III
+
+{{opracowanie
+Zna porządek [[gniazda|Gniazd]] z własnej strony szyby. Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] mówi bez ogródek: „mówiąc po ludzku, to strefa dla ludzi z Zaułków. Każde Gniazdo robi to po swojemu, ale tak czy siak, wjechać do innego Gniazda bez porządnej wizy jest strasznie, ale to strasznie trudno.” I sama łączy ten widok z napadem na autobus: „Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” Jej pytania w kolejce są praktyczne — o broń i o „dziwaczną rękę Grega i odjazdową zegarową głowę Dantego” ([[code-purple|Code Purple]]; [[zaulki|Zaułki]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+
 ## Relacje
 
 {{opracowanie

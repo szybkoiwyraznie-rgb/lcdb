@@ -189,6 +189,16 @@ Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadziej�
 }}
 
 
+
+### Canto III
+
+{{opracowanie
+Na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] nerwy robią z niej przewodniczkę: mówi szybciej, zadaje coraz więcej pytań („Pana Dantego przecież nikt tam nie zrozumie, to co wtedy?”), a potem odpowiada za [[vergilius|Vergiliusa]] i klasyfikuje zegarową głowę Kierownika: „nie jako broń, tylko jako proteza, więc przeszłaby nawet na wizie turystycznej. Mimo że ma moc wskrzeszania.” Dante czyta to jako pokłosie kasyna — „skoro ja, któremu ufała, okazałem się takim gamoniem, sama musi brać sprawy w swoje ręce” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Widzi więcej niż inni i mówi o tym pierwsza: „Chyba coś się tam stało.” — „ktoś chyba naruszył Tabu Skrzydła”. Na drwinę [[heathcliff|Heathcliffa]] odpowiada tylko „…Drwisz ze mnie?”, a gdy [[don-quixote|Don Quixote]] wywołuje alarm, kwituje plan Heathcliffa trzeźwo: „Nie sądzę, żeby to wiele zmieniło.” ([[tabu-miasta|Tabu Miasta]]).
+
 ## Relacje
 
 {{opracowanie

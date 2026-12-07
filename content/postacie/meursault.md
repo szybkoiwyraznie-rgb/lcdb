@@ -91,6 +91,9 @@ W lustrze zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Ś
 Obserwuje Sinclaira jak zawsze od liczb: „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „Od chwili, gdy pan Vergilius wspomniał o K Corp.” — a na pytanie, czemu milczał, odpowiada własnym prawem: „…Ponieważ nie było rozkazu.” ([[nucenie|Nucenie]]).
 }}
 
+{{opracowanie
+Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] liczy to, co da się policzyć: „Dużo uzbrojonych strażników. Trzy razy więcej niż tutaj.” ([[code-purple|Code Purple]]).
+
 ## Relacje
 
 {{opracowanie
