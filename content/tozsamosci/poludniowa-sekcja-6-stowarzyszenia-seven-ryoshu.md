@@ -76,6 +76,22 @@ Machanie mieczem jest dla niej nudą, jeśli „ciągle tak samo”, a według j
 Na etap wchodzi słowami „Pokażę, co to sztuka.”, atakuje: „Czas to załatwić. Matoły.”, pokonanych kwituje skrótem „S.S.S.”, a przegraną znosi rzeczowo: „To dzieło… chyba było nieudane.” Po zwycięstwie zostaje jej morał: „No, oto właśnie… S.S.S. Szermierka, szczyt sztuki.”
 }}
 
+{{opracowanie
+Jej mowa jest skrócona do pierwszych liter — i za każdym skrótem stoi całe zdanie, które dopiero trzeba rozszyfrować. Poranne powitanie odwraca oczekiwania: „Poranny trening? Niby czemu? Będę machać mieczem, jak mi się podoba.”, a popołudnie ociąga się jednym „D.L.O.P. Dziś się lenię, obiad pas.” Wieczór wraca do jej rzemiosła: „Kiedy zapada zmrok, ukryte informacje wychylają łby. Wtedy wystarczy ściąć im karki.” — obraz, w którym zbieranie informacji i cięcie są tym samym gestem.
+}}
+
+{{opracowanie
+Skróty układają się w cały słownik tej Ryōshū: K.D.T.S. to wyjaśnione wprost „Kapujesz, Dante? To sztuka.”, S.S.S. znaczy „Szermierka, szczyt sztuki”, a M.S.S.S. pada nad bryłą mięsa, w którą obróciła przeciwnika. Pozostałe — D.L.O.P., P.W.P.P., W.D.L.N.C. — zostają bez rozwinięcia w tekście; czytelnik dostaje je tak, jak je słyszy, i sam musi zgadnąć, co kryją. Tak mówi ktoś, kto według własnych słów „przewidział” wszystko i nie zamierza tłumaczyć się dwa razy.
+}}
+
+{{opracowanie
+W relacjach z Kierownikiem nie ma ani cienia służalczości: „Phi, i tak wiadomo, dokąd polazłeś.”, „Phi, przewidziałam to.”, a przy nieudanej próbie rzuca „Wiesz, Dante? Liczę na ciebie.” — kredyt zaufania podany tonem wyrzutu. Jego zegarową głowę traktuje jak dzieło sztuki najwyższej klasy: „Twoja głowa to naprawdę… technika, o jakiej nie słyszałam. Jakby kiedyś trzeba ją było ściąć, oddaj ją mnie, nie innym matołom.” ([[dante|Dante]]). Ta sama duma brzmi w „Według moich informacji… wszyscy oprócz mnie to matoły.” i w marzeniu: „Kiedyś stworzę własną szermierkę.” — a zaraz potem w propozycji: „Ej, nie zostałbyś przy okazji moim sparingpartnerem?”
+}}
+
+{{model
+Tożsamość układa Ryōshū w trzy warstwy, które w historii biura rozdziela narracja: rzemieślnik obsesyjnie szlifujący „szczyt sztuki”, profiler, dla którego informacja jest towarem (zasada Sekcji: „Seven zbiera informacje, ale swoich nikomu nie oddaje”), i artystka, która każde cięcie nazywa dziełem. Wolno przypuszczać, że „miejsce, gdzie mogłaby pomachać mieczem” wybrała właśnie dlatego, że Sekcja nie kazała jej niczego tłumaczyć — a oszczędność słów, którą narrator bierze za chłód, jest po prostu jej sposobem mówienia. Opowieść nie mówi jednak, dlaczego Ryōshū wybrała Sekcję 6 ani co robiła, zanim do niej trafiła.
+}}
+
 ## Historia: Południowa Sekcja 6 Stowarzyszenia Seven
 
 {{dostawa
