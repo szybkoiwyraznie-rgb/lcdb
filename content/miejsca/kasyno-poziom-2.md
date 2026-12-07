@@ -30,3 +30,7 @@ Drugi poziom kasyna w [[dystrykt-10|Dystrykcie 10]], na który Grzesznicy wchodz
 {{opracowanie
 Sala przynależy do kultu zabawy: „W przeciwieństwie do poziomu 1 panuje tu wyjątkowo radosna atmosfera”, a „na każdym stole leżą jakieś dziwne instrumenty” — marakasy, z którymi szlochający gość kasyna, przegnany groźbą „imprezy z gościem w roli piniaty”, tańczy „wciąż szlochając”. Po występie Sinclaira mariachi przepuszczają drużynę na trzecie piętro („Idźcie. W pełni na to zasłużyliście.”) ([[sublimacja|Sublimacja]]).
 }}
+
+{{opracowanie
+Drugi poziom ma własnego gospodarza i własne prawo wejścia. [[los-mariachis|Los Mariachis]] trzymają salę „na poziomie, który trzyma nasza paczka”, a [[zwawy-mariachi|Żwawy mariachi]] zapowiada: „obowiązuje zasada, której trzeba bezwzględnie przestrzegać.” Nie chodzi o grę ani o pieniądze — chodzi o minę: kto się nie uśmiecha, dostaje propozycję, od której nie ma taniej alternatywy ([[sublimacja|Sublimacja]]). Jedyne wyjście z piętra prowadzi więc przez występ, nie przez walkę — i to po występie [[sinclair|Sinclaira]] mariachi mówią: „Piękny występ. Chcecie się dostać na najwyższe piętro, tak?” oraz „Idźcie. W pełni na to zasłużyliście.” Piętro jest więc rodzajem przesłuchania: organizacja, która je trzyma, ocenia, czy ktoś zasługuje na schody wyżej.
+}}
