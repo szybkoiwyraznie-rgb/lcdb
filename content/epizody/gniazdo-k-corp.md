@@ -1,7 +1,7 @@
 ---
 typ: epizod
-slug: k-corp
-tytul: K Corp.
+slug: gniazdo-k-corp
+tytul: Gniazdo K Corp.
 rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
@@ -9,7 +9,7 @@ status: rozegrane
 sceny: [nucenie, kontrola, code-purple]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
-frakcje: [limbus-company]
+frakcje: [limbus-company, k-corp]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06

@@ -4,7 +4,7 @@ slug: dystrykt-11
 tytul: Dystrykt 11
 rodzaj: dzielnica
 numer_dzielnicy: 11
-frakcje: [limbus-company]
+frakcje: [k-corp, limbus-company]
 miejsca: [punkt-kontrolny-k-corp]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
 watki: [strefa-za-szklana-sciana]

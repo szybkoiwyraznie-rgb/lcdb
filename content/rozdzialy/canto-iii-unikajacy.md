@@ -7,8 +7,8 @@ rodzaj_rozdzialu: canto
 czas_akcji: "984-02"
 numer: 4
 status: w-toku
-epizody: [k-corp]
-frakcje: [limbus-company]
+epizody: [gniazdo-k-corp]
+frakcje: [limbus-company, k-corp]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana]
 tagi: [galaz, k-corp, canto-iii]

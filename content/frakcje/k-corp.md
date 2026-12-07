@@ -1,0 +1,37 @@
+---
+typ: frakcja
+slug: k-corp
+tytul: K Corp.
+rodzaj: skrzydlo
+skrot: K Corp.
+siedziba: punkt-kontrolny-k-corp
+dzielnica: dystrykt-11
+epizody: [gniazdo-k-corp]
+postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault]
+watki: [strefa-za-szklana-sciana]
+pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda]
+tagi: [miasto, skrzydlo, canto-iii]
+utworzono: 2026-12-07
+---
+
+## Opis
+
+{{opracowanie
+Skrzydło zarządzające Gniazdem w [[dystrykt-11|Dystrykcie 11]] i cel wyprawy trzeciej Pieśni: „Tym razem celem jest… Gniazdo K Corp.” Korporacja widzi się w nazwie punktu odpraw — urzędnik podaje się jako „*K Corp.*”, a komunikat wita „wszystkich odwiedzających K Corp.” Wjazd na jej teren jest kontrolowany: „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[nucenie|Nucenie]]; [[kontrola|Kontrola]]).
+}}
+
+{{opracowanie
+Na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] K Corp. pokazuje, jak działa jej porządek. Urzędnik zadaje „tylko bardzo proste pytania” i powtarza je tym samym płaskim tonem, dopóki odpowiedź mieści się w formułce; na zerwanie porządku odpowiada alarmem „Code Purple, Code Purple. Naruszenie Tabu K185 na miejscu.” i wezwaniem wsparcia „Thrombocyte”. Komunikat podaje przy tym własne nazwy miejsc: „Hala Obiegu 2, stanowisko kontrolne 14.” ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+Nazwy jednostek zdradzają, czym Skrzydło się zajmuje. [[yi-sang|Yi Sang]] rozkłada wezwanie na greckie człony — „Thrombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.” — a [[faust|Faust]] potwierdza: „Zapewne mowa o nich. Pasuje do K Corp.” Kronika nie mówi jednak, czy K Corp. naprawdę leczy, czy tylko tak nazywa swoje oddziały; [[dante|Dante]] notuje zresztą, że „Firma ma chyba potężne zaplecze” ([[skrzydla|Skrzydła]]).
+}}
+
+{{opracowanie
+Przez teren K Corp. przechodzi się dzięki firmowemu zapleczu, nie dzięki wizom: „Przejdziemy bez wiz, na podstawie zwolnienia.” — mówi [[vergilius|Vergilius]] i dodaje, że „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” Za szklaną ścianą hali odpraw czekają tymczasem ci, dla których takiego zwolnienia nie ma ([[limbus-company|Limbus Company]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
+
+{{model pewnosc=60 pytanie="Czy K Corp. zajmuje się krwią i leczeniem?"
+Jedyne poszlaki to nazwy: jednostki „Thrombocyte” i „Leukocyte” biorą miano od płytek krwi i białych krwinek, a Faust uznaje, że „pasuje do K Corp.” Dodatkowo halę odpraw dzieli szklana ściana, przez którą nic nie słychać — jak w miejscu, gdzie bada się i segreguje ludzi. Opowieść nie pokazała dotąd ani jednego zabiegu, lekarza czy produktu tej korporacji, więc wniosek trzyma się dwóch słów i jednego skinienia głowy ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[skrzydla|Skrzydła]]).
+}}

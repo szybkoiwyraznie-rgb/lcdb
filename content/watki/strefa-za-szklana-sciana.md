@@ -7,7 +7,7 @@ stan: otwarty
 postacie: [don-quixote, rodion, vergilius, ishmael, heathcliff, dante]
 sceny: [code-purple]
 rozdzialy: [canto-iii-unikajacy]
-epizody: [k-corp]
+epizody: [gniazdo-k-corp]
 frakcje: [limbus-company]
 pojecia: [tabu-miasta]
 tagi: [canto-iii, k-corp, granica]

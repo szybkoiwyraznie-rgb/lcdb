@@ -2,7 +2,7 @@
 typ: scena
 slug: code-purple
 tytul: Code Purple
-epizod: k-corp
+epizod: gniazdo-k-corp
 numer_sceny: "3-3"
 kolejnosc: 68
 streszczenie: "Na punkcie kontrolnym K Corp. Vergilius każe Grzesznikom odpowiadać jedną formułą — „Przyjechałem w sprawach służbowych Limbus Company…” — i brać broń bez pytania. Don Quixote widzi za szklaną ścianą ludzi z Zaułków, których strażnicy wloką ze skutymi rękami, i zamiast odpowiedzi woła: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza Code Purple i wzywa wsparcie Thrombocyte."

@@ -4,6 +4,7 @@ slug: punkt-kontrolny-k-corp
 tytul: Punkt kontrolny K Corp.
 rodzaj: punkt kontrolny
 dzielnica: dystrykt-11
+frakcja: k-corp
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
 watki: [strefa-za-szklana-sciana]
 pojecia: [tabu-miasta, skrzydla]
