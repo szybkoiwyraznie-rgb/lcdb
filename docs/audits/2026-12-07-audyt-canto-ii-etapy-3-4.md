@@ -44,3 +44,14 @@ Karty frakcji deklarowały `epizody` tylko z pierwszej połowy rozdziału, przez
 ## Bramy i długość
 
 `npm test` 78/78, `npm run zapis` ✓, `npm run build` ✓. Uwagi długości bez zmian: `lodowy-zamek` — strona 16 320 znaków (próg uwagi 14 400), podsekcja „Lodowy zamek, w którym śpią sąsiedzi” 9 174 znaki (próg 7 200); limitu nie przekroczono. Kwerenda powiązań ADR 0033 domknięta na 65 węzłach (punkt stały).
+
+## Pomysły na silnik (5d — bez wdrażania)
+
+Zapisane wyłącznie jako obserwacje z pracy nad treścią; nic z tego nie zostało zaimplementowane.
+
+1. **Kontrola kolizji slugów między typami.** Kontekst `sublimacja` kolidował ze sceną `sublimacja`; builder zgłosił to dopiero przy walidacji relacji (`ma typ "scena", oczekiwano "kontekst"`), po zapisaniu pliku. Przydałby się osobny niezmiennik: „slug unikalny w całym `content/`”.
+2. **Niedomknięte bloki `{{opracowanie}}`.** Dwa razy zdarzyło się, że doklejany akapit zjadł zamykające `}}`; build przechodził, a render scalał akapity. Niezmiennik „liczba `{{x` = liczba `}}`” na plik dałby natychmiastowy sygnał.
+3. **Kotwica do wstawek.** Dopisywanie akapitów do istniejących sekcji odbywało się przez dopasowanie tekstu — przy zmianie sformułowania trzeba szukać nowej kotwicy. Marker w rodzaju `<!-- koniec: Analiza -->` usunąłby kruchość.
+4. **Raport „karta bez cytatu”** — lista kart, w których każde `{{opracowanie}}` odwołuje się do sceny, ale żadne nie zawiera cytatu w cudzysłowie. Dziś takie karty wyłapuje się ręcznie.
+
+Wszystkie cztery to kandydaci do ADR, nie do bieżącej sesji.
