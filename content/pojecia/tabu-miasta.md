@@ -43,3 +43,13 @@ Drugie Tabu w kronice ma numer i adres. Na [[punkt-kontrolny-k-corp|punkcie kont
 {{opracowanie
 Numer przy Tabu zmienia to, co dotąd o nim wiedzieliśmy. [[lew|Lew]] mówił o „żadnym Tabu Miasta” jako o zbiorze, którego nie wolno naruszyć nawet zabójcy. Teraz widać, że zbiór ma pozycje: K185 jest jedną z nich, a litera i liczba wskazują na spisany katalog. Zakaz dotyczy przy tym nie tylko słów — wystarczy próba zmiany porządku Gniazda. [[ishmael|Ishmael]] czyta to krótko: „ktoś chyba naruszył Tabu Skrzydła”, więc K Corp. ma tu własne Tabu, pilnowane na jego terenie ([[k-corp|K Corp.]]; [[skrzydla|Skrzydła]]).
 }}
+
+## Tabu w praktyce
+
+{{opracowanie
+Następna scena pokazuje, jak K Corp. pilnuje swojego Tabu. Gdy [[faust|Faust]] zaczyna tłumaczyć, „co oznacza naruszenie Tabu jakiegokolwiek Skrzydła”, rozlega się huk i [[don-quixote|Don Quixote]] „rozpadła się na kilka kawałków”. Zdanie kończy się dopiero po tym ciosie: „…że sprawcę wolno zlikwidować bez ostrzegawczego strzału.” Przepis nie jest więc tylko spisany — jest wykonywany w chwili naruszenia, rękami ochrony [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]] ([[tabu|Tabu]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy likwidacja sprawcy Tabu dotyczy całej drużyny, a nie tylko tego, kto naruszył zakaz?"
+Faust mówi o „sprawcy” w liczbie pojedynczej, ale narrator dopowiada, że „nasza zuchwałość miała zostać odpokutowana dopiero wtedy, gdy rozbiorą na części wszystkich Grzeszników”, bo strażnicy otaczają cały oddział. Cios spada przy tym na [[don-quixote|Don Quixote]], choć formułkę złamała ona sama — więc odpowiedzialność najpewniej rozciąga się na wszystkich, którzy z naruszycielem przyszli. Opowieść nie mówi, czy taki los spotkałby też kogoś postronnego ([[k-corp|K Corp.]]).
+}}

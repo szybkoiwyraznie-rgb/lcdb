@@ -29,3 +29,7 @@ Kontrola ma swoje słowa i swoje procedury. Na zerwanie porządku odpowiada alar
 {{model pewnosc=70 pytanie="Jak działa podział hali na dwie strony?"
 Szklana ściana nie jest murem więziennym — po obu stronach stoją kolejki, a ludzie za szybą czekają na swoją sprawę. Różnica jest w straży i w tym, że nikt po ich stronie niczego nie załatwia: siedzą na podłodze od godzin. Wygląda więc na to, że hala rozdziela tych, których Gniazdo wpuszcza od razu, od tych, których sprawę trzeba najpierw rozstrzygnąć — a rozstrzygnięcie może wypaść odmownie ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
 }}
+
+{{opracowanie
+Hala ma też drugie życie — pole bitwy. W etapie 3-4, po alarmie z poprzedniej sceny, strażnicy zaciskają krąg, [[don-quixote|Don Quixote]] rozpada się na kawałki pod pierwszym ciosem, a [[vergilius|Vergilius]] odchodzi od walki i opiera się o ścianę. Punkt kontrolny przestaje być kontrolą, a staje się maszyną do wyrównywania rachunków: urzędnik ogłasza przepis, ochrona go wykonuje, a jedyną pociechą dla przyjezdnych jest wskazówka, że rany ochroniarzy goją się w okamgnieniu ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]).
+}}

@@ -5,7 +5,7 @@ tytul: Strefa za szklaną ścianą
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [don-quixote, rodion, vergilius, ishmael, heathcliff, dante]
-sceny: [code-purple]
+sceny: [code-purple, tabu]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
 frakcje: [limbus-company]
@@ -30,4 +30,8 @@ Trzeci moment przychodzi chwilę później: strażnicy wloką kogoś ze skutymi 
 
 {{model pewnosc=70 pytanie="Dlaczego Gniazdo K Corp. trzyma ludzi z Zaułków za szklaną ścianą?"
 Tłum nie jest aresztowany — siedzi, czeka i nikt go nie pilnuje poza strażnikami, których jest trzy razy więcej niż przy kolejce. [[vergilius|Vergilius]] mówi o „problemie, którego nie jesteśmy w stanie rozwiązać”, więc nie chodzi o jedną sprawę, ale o stały porządek. Najpewniej to poczekalnia dla tych, którym odmówiono wjazdu i którzy nie mają dokąd wrócić, albo dla tych, których sprawę Gniazdo rozpatruje bez końca. Opowieść nie mówi, kto tam trafia ani jak długo czeka ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[gniazda|Gniazda]]).
+}}
+
+{{opracowanie
+Cena za spojrzenie na drugą stronę szyby spada w następnej scenie. [[don-quixote|Don Quixote]] nie zdążyła niczego zmienić — za jej „Uwolnij tych ludzi!” ochroniarze wychodzą na Halę Obiegu i rozbierają ją na kawałki, a [[faust|Faust]] tłumaczy, że tak właśnie kończy się naruszenie Tabu Skrzydła. Szklana ściana zostaje więc tam, gdzie była, a widok za nią kosztował drużynę pierwszą krew ([[tabu|Tabu]]).
 }}

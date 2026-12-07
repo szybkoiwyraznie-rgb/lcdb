@@ -35,3 +35,7 @@ Przez teren K Corp. przechodzi się dzięki firmowemu zapleczu, nie dzięki wizo
 {{model pewnosc=60 pytanie="Czy K Corp. zajmuje się krwią i leczeniem?"
 Jedyne poszlaki to nazwy: jednostki „Thrombocyte” i „Leukocyte” biorą miano od płytek krwi i białych krwinek, a Faust uznaje, że „pasuje do K Corp.” Dodatkowo halę odpraw dzieli szklana ściana, przez którą nic nie słychać — jak w miejscu, gdzie bada się i segreguje ludzi. Opowieść nie pokazała dotąd ani jednego zabiegu, lekarza czy produktu tej korporacji, więc wniosek trzyma się dwóch słów i jednego skinienia głowy ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[skrzydla|Skrzydła]]).
 }}
+
+{{opracowanie
+Cena porządku pokazuje się w etapie 3-4, w którym [[don-quixote|Don Quixote]] rozpada się na kawałki. [[faust|Faust]] tłumaczy, że naruszenie Tabu jakiegokolwiek Skrzydła znaczy, iż „sprawcę wolno zlikwidować bez ostrzegawczego strzału”, a K Corp. wykonuje to natychmiast rękami ochrony z hali odpraw. [[vergilius|Vergilius]] zostaje widzem i mówi, co chroni pracowników Skrzydła: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu.” To pierwsza rzecz, którą Skrzydło robi w tej opowieści, zamiast tylko się nazywać — leczy swoich ludzi, zanim jeszcze padnie jedno słowo o tym, czym handluje ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]; [[osobliwosc|Osobliwość]]).
+}}

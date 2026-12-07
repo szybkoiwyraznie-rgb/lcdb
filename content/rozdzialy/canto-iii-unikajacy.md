@@ -42,3 +42,7 @@ Droga do K Corp. zaczyna się od przyłapania przewodnika na słowie: Gregor sł
 {{opracowanie
 Trzeci etap prowadzi oddział do samej hali odpraw [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]]: formuła wyuczona na pamięć działa, broń przechodzi, a za szklaną ścianą czeka tłum ludzi z [[zaulki|Zaułków]], o którym [[rodion|Rodion]] mówi bez złudzeń. Wystarczy jedno zdanie [[don-quixote|Don Quixote]] — „Przybyłam, by słabym wolność przynieść!” — żeby urzędnik ogłosił „Code Purple” i „Naruszenie Tabu K185”, a halę zamknęły stalowe drzwi. Tym razem to nie potyczka przy autobusie, ale porządek Gniazda pokazany w działaniu ([[code-purple|Code Purple]]).
 }}
+
+{{opracowanie
+Etap 3-4 pokazuje, co znaczy Tabu Skrzydła w praktyce: [[faust|Faust]] wykłada przepis („sprawcę wolno zlikwidować bez ostrzegawczego strzału”), [[don-quixote|Don Quixote]] rozpada się na kawałki, a [[vergilius|Vergilius]] ogłasza, że się wyłącza, i zostaje widzem. Canto III przestaje być wyprawą po Złotą Gałąź, a staje się rachunkiem za jeden odruch litości ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]).
+}}
