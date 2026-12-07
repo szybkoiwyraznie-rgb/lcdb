@@ -20,7 +20,7 @@ Osławiony gang z Zaułków J Corp., jeden z czterech Syndykatów, które wspól
 }}
 
 {{opracowanie
-W lombardzie na [[ulica-lombardow|Ulicy Lombardów]] gang pokazuje się w praktyce: [[tingtangowiec-z-wiejskim-akcentem|Tingtangowiec z wiejskim akcentem]] ściąga z właściciela opłatę za miejsce i żąda wydania „tamtego” ([[moc-zyczen|Mocy Życzeń]]) zamiast pieniędzy, a gdy [[don-quixote|Don Quixote]] powala go lancą, nadbiegający [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]] słyszy od kompana wskazanie na [[dante|Dantego]]: „Czerwony… zegarowy łeb…” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[wlasciciel-lombardu|Właściciel lombardu]]).
+W lombardzie na [[ulica-lombardow|Ulicy Lombardów]] gang pokazuje się w praktyce: [[tingtangowiec-z-wiejskim-akcentem|Tingtangowiec z wiejskim akcentem]] ściąga z właściciela opłatę za miejsce i żąda wydania nienazwanego „tamtego” zamiast pieniędzy. Rozmowa odsłania wkrótce obecność Mocy Życzeń w tej okolicy, ale nie potwierdza wprost, że to właśnie jej dotyczy żądanie zbira. Gdy [[don-quixote|Don Quixote]] powala go lancą, nadbiegający [[tingtangowiec-zgrywajacy-twardziela|Tingtangowiec zgrywający twardziela]] słyszy od kompana wskazanie na [[dante|Dantego]]: „Czerwony… zegarowy łeb…” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[wlasciciel-lombardu|Właściciel lombardu]]; [[moc-zyczen|Moc Życzeń]]).
 }}
 
 {{opracowanie

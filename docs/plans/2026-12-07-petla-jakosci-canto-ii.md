@@ -27,7 +27,7 @@ Po każdym etapie: `npm test && npm run zapis && npm run build`; dla zmian treś
 
 - [x] Etap 0 — roadmapa startowa i zakres ustalone.
 - [x] Etap 1 — inwentaryzacja i baseline jakości (`docs/audits/2026-12-07-inwentaryzacja-canto-ii.md`); semantyczny audyt w etapach 2–7.
-- [ ] Etap 2 — Canto II 2-1–2-5.
+- [x] Etap 2 — Canto II 2-1–2-5 (`docs/audits/2026-12-07-audyt-canto-ii-etap-2.md`); źródłowo doprecyzowano, że „tamto” z lombardu nie zostało zidentyfikowane wprost jako Moc Życzeń.
 - [ ] Etap 3 — Canto II 2-6–2-12.
 - [ ] Etap 4 — Canto II 2-13–2-18.
 - [ ] Etap 5 — finał Canto II 2-19.
