@@ -18,7 +18,7 @@ tagi: [canto-iii, k-corp, osobliwosc]
 interpretacje:
   - data: "2026-12-07 21:30"
     fragment: Analiza
-    zmiana: Etap 3-7 rozstrzygnął, kto się śmieje — do hali wpada Siegfried, „wielka gwiazda K Corp.”, witający się okrzykiem i śmiechem „ponad wszelką miarę”; hipoteza o nieznanym głosie przestaje być potrzebna.
+    zmiana: Etap 3-7 wyjaśnił, kto się śmieje — do hali wpada Siegfried, „wielka gwiazda K Corp.”, witający się okrzykiem i śmiechem „ponad wszelką miarę”; pytanie o nieznany głos przestaje być potrzebne.
     pewnosc_poprzedniego: 55
     pewnosc: 95
     poprzednio: |

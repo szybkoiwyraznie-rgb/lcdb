@@ -1,3 +1,13 @@
+## 2026-12-07 — Siegfried
+
+Do hali odpraw wpada z impetem [[siegfried|Siegfried]] — „wielka gwiazda K Corp.”, „etatowiec na pensji u Skrzydła”. Wita się z [[vergilius|Vergiliusem]] jak ze starym znajomym, mówi o zgodzie na zdjęcia i o wywiadzie „za pół godziny”, a potem, na prośbę przewodnika o „porządną, ognistą reedukację”, rozbraja Grzeszników w niecałą minutę: „Ha! 46,5 sekundy! Oto kolejny dzień, w którym w imię sprawiedliwości ocaliłem świat!!” ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
+
+Jedna osoba nie boi się i nie drwi: [[don-quixote|Don Quixote]] wita go okrzykiem „Ooooo!!!” i nie potrafi dokończyć zdania — rozpoznaje w nim kogoś, kogo zna z opowieści. [[ryoshu|Ryōshū]] kwituje krótko: „Gnój… piekielnie silny.”
+
+[[vergilius|Vergilius]] patrzy na wszystko „z widocznym zadowoleniem” i mówi, że Grzesznicy „muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca”. Zaraz potem zwraca się do [[dante|Dantego]]: „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby”. Dante nie umie sobie tego wyobrazić i chce zapytać [[faust|Faust]] o inny sposób odzyskania pamięci, ale przewodnik nie odpuszcza mu winy za kierowanie — a Dante odpowiada rozliczeniem: „Może odzyskanie głowy wcale nie byłoby takie dobre, Vergiliusie.”
+
+Dantemu przybywa też słownik własnej firmy: [[lcb|LCB]] to „Limbus Company Bus”, „Dział Autobusowy”, który zbiera [[zlote-galezie|Złote Gałęzie]] pod filiami L Corp. — ale „nie wysyłają nas wyłącznie po Złote Gałęzie”. Osobno zapisuje, co wie o [[grzesznicy|Grzesznikach]]: to ludzie, z którymi zawarł kontrakt, tylko ich może wskrzeszać, i może ci, którzy potrafią rezonować ze Złotymi Gałęziami.
+
 ## 2026-12-07 — Pociski HP
 
 Walka w hali odpraw nie posuwa się nigdzie. Ochroniarze [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]] leczą się szybciej, niż Grzesznicy ranią, a [[faust|Faust]] nazywa wreszcie mechanizm: „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” Jedna dawka „działa bardzo długo”, bo ochrona „dostaje zaopatrzenie prosto z Gniazda” — i dlatego „w walce nie da się ich pokonać” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).

@@ -91,8 +91,8 @@ Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów
 Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
-{{model pewnosc=80 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
-Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego”. Zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. Możliwe, że zna przeszłość każdego z Grzeszników, ale opowieść pokazała to na razie tylko przy Gregorze.
+{{model pewnosc=90 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
+Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego” — zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. W etapie 3-7 ta wiedza wychodzi poza Grzeszników: o [[dante|Dantem]] mówi „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby”. Najpewniej więc zna przeszłość całej dwunastki, choć o każdym mówi tylko wtedy, gdy mu się to przyda ([[inwazja-siegfrieda|Siegfried]]).
 }}
 
 {{opracowanie
