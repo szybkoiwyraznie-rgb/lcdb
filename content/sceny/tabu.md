@@ -89,6 +89,4 @@ Vergilius nie dobywa miecza i nie odchodzi. Najpierw wylicza zawód („Zdołali
 Ostatnie zdanie przewodnika jest jednak wskazówką, nie żalem: mówi o „pociskach HP” K Corp. — pociskach, po których „większość ran goi się w okamgnieniu” — i dodaje: „Coś jak ta pańska zdolność, panie Kierowniku.” Zestawia więc [[osobliwosc|Osobliwość]] Skrzydła ze zdolnością [[dante|Dantego]] do [[cofanie-zegara|cofania zegara]]: jedno i drugie leczy, ale tylko jedno kosztuje ból. Ktoś, kogo nikt nie słucha, „nie dobywa miecza” — jak sam to nazywa, zuchwalstwem byłoby, gdyby przewodnik udawał wojownika ([[vergilius|Vergilius]]; [[kim-jest-vergilius|Kim jest Vergilius?]]).
 }}
 
-{{model pewnosc=60 pytanie="Czym są pociski HP, o których mówi Vergilius?"
-Vergilius nazywa je „pociskami HP” i mówi, że po nich „większość ran goi się w okamgnieniu”, a zaraz potem dodaje: „Coś jak ta pańska zdolność, panie Kierowniku.” Słowo „Osobliwość” jest w Mieście nazwą własną technologii Skrzydeł ([[osobliwosc|Osobliwość]]), a nie zwykłym porównaniem — więc przewodnik najpewniej widzi między nimi pokrewieństwo, nie tożsamość. Czego dokładnie miałby dotyczyć ten związek, opowieść nie mówi ([[k-corp|K Corp.]]; [[cofanie-zegara|Cofanie zegara]]).
-}}
+
