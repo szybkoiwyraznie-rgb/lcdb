@@ -63,7 +63,7 @@ Zwycięstwo Rodion ma swój rachunek: „popatrzcie no na to~” — „kolorowe
 }}
 
 {{opracowanie
-Werdykt należy do Charona: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — „Ech, akurat takie porównanie…” ([[gregor|Gregor]]). [[vergilius|Vergilius]] ustępuje: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” — „Dobra. Brum-brum.” A pod bielszeniem zostaje rana finału: „Za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju, ale zaraz skrywa je pod błazenadą. Bez śladu.” — „…ja to wymiatam, co?” ([[charon|Charon]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+Werdykt należy do Charona: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — „Ech, akurat takie porównanie…” ([[gregor|Gregor]]). Po rozmowie o zamiarach Sonyi stół wypełniają żetony, a perspektywa uczty pozwala Rodion odzyskać uwagę drużyny i skierować ją ku temu, co można zrobić teraz: wybrać knajpę i świętować powrót. [[vergilius|Vergilius]] powierza jej ten wybór: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” — „Dobra. Brum-brum.” Lecz zmiana tematu nie zamyka tego, co przed chwilą przerwała. Narracja odsłania kontrast między szerokim uśmiechem a drżącym spojrzeniem, a końcowe „…ja to wymiatam, co?” brzmi jak prośba, by ktoś potwierdził jej zwycięstwo — choć w pokoju wszyscy właśnie wracają do niej i jej pomysłu. Niepokój zostaje bez nazwy ([[charon|Charon]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
 }}
 
 {{model pewnosc=60 pytanie="Co gnębi Rodion po odmowie Sonyi?"

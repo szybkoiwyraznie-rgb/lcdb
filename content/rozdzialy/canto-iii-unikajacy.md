@@ -26,7 +26,7 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Trzecie Canto podróży otwiera się w roku 984-02, na wybojach drogi do K Corp.: kurtyna „opadła nad wesołą, choć zimną komedią” — wyprawa do [[dystrykt-25|Dystryktu 25]] — a bohater „przeczuwał jak przez mgłę”, że teraz nadejdzie tragedia ([[canto-ii-niekochajaca|Canto II]]; [[dante|Dante]]). Na [[mephistopheles|pokładzie Mephistophelesa]] [[charon|Charon]] nuci pieśń, którą Vergilius nazywa cichym i bezbarwnym światem — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — a [[vergilius|Vergilius]] przedstawia cel: „Gniazdo K Corp.” w Dystrykcie 11 ([[nucenie|Nucenie]]).
+Trzecia Pieśń rozpoczyna się w roku 984-02, w drodze do K Corp. w Dystrykcie 11. Słowa „Kurtyna opadła nad wesołą, choć zimną komedią” zamykają poprzednią odsłonę, a narrator „przeczuwał jak przez mgłę”, że teraz nadejdzie tragedia ([[canto-ii-niekochajaca|Canto II]]; [[dante|Dante]]). Na [[mephistopheles|pokładzie Mephistophelesa]] [[charon|Charon]] nuci pieśń, którą Vergilius nazywa cichym i bezbarwnym światem — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — a [[vergilius|Vergilius]] przedstawia cel: „Gniazdo K Corp.” w Dystrykcie 11 ([[nucenie|Nucenie]]).
 }}
 
 {{opracowanie

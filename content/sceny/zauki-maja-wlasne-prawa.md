@@ -149,7 +149,7 @@ Do lombardu wchodzi [[tingtangowiec-z-wiejskim-akcentem|Tingtangowiec z wiejskim
 }}
 
 {{opracowanie
-[[faust|Faust]] wyjaśnia, o jakie dobro toczy się spór: w J Corp. istnieje „dobro cenniejsze od pieniędzy” — technologia pozwalająca wydobywać z ludzi [[moc-zyczen|Moc Życzeń]], opisana przez nią słowami: „To w pewnym sensie kupowanie i sprzedawanie ‘szczęścia’. Jak waluty.”. Żeby nikt nie wydobywał jej siłą, powstała technologia zabezpieczeń, z której wyrosła dzisiejsza [[osobliwosc|Osobliwość]] J Corp. pozwalająca „zamknąć na klucz cokolwiek”. [[heathcliff|Heathcliff]] protestuje przeciw wykładowi z historii, [[effie|Effie]] szydzi („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a Faust kwituje spokojnie: „Uwzględniłam to w swoich przewidywaniach.”.
+Gdy [[gregor|Gregor]] pyta o nienazwane „tamto”, [[faust|Faust]] nie wskazuje go wprost, lecz objaśnia, że w J Corp. istnieje „dobro cenniejsze od pieniędzy”: technologia pozwalająca wydobywać z ludzi [[moc-zyczen|Moc Życzeń]], opisana słowami: „To w pewnym sensie kupowanie i sprzedawanie ‘szczęścia’. Jak waluty.”. Żeby nikt nie wydobywał jej siłą, powstała technologia zabezpieczeń, z której wyrosła dzisiejsza [[osobliwosc|Osobliwość]] J Corp. pozwalająca „zamknąć na klucz cokolwiek”. [[heathcliff|Heathcliff]] protestuje przeciw wykładowi z historii, [[effie|Effie]] szydzi („ciężko ci pewnie tłumaczyć tym tutaj wszystko jak dzieciom”), a Faust kwituje spokojnie: „Uwzględniłam to w swoich przewidywaniach.”.
 }}
 
 {{model pewnosc=30 pytanie="Czy wielka pomyślność Hong Lu ma coś wspólnego z Mocą Życzeń J Corp.?"
