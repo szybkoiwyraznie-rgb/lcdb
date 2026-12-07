@@ -21,7 +21,9 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Spisane później objaśnienia precyzują, że do jej upadku doprowadziły [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]].
+Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Spisane później objaśnienia precyzują, że do jej upadku doprowadziły [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]] i że „po wstrząsających wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami firma upadła, a miejsce Skrzydła Gniazda L wciąż pozostaje puste”.
+
+Objaśnienia tłumaczą też, skąd w ogóle biorą się filie: „Ponieważ sieć energetyczna dawnego L Corp. obejmowała całe Miasto, jego filie powstały w wielu miejscach.” Firma była więc nie tylko Skrzydłem jednego Gniazda, ale i elektrownią całego Miasta — i dlatego jej ruiny trafiają się także tam, gdzie L Corp. nigdy nie zarządzała: pod kasynem [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]; [[filie-l-corp|Filie L Corp.]]). Przewodnik mówi o tym samym innymi słowami: „Złota Gałąź to potężne źródło energii, w którym skupia się wiele technologii”, a energia przyciąga pieniądze i ludzi ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 ## Upadłe Skrzydło
