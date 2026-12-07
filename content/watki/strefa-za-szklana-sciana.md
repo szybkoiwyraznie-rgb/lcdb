@@ -43,3 +43,9 @@ Walka, która wybuchła po tym zdaniu, nie odmienia losu ludzi za szybą. Etapy 
 {{opracowanie
 W etapie 3-7 [[dante|Dante]] wraca myślami do tego, co widział za szybą: do urzędników, którzy „nawet wtedy, gdy na ich oczach rozdzielano rodzinę, traktowali to jak zwykłą procedurę i nie okazali ani krzty współczucia”. To wspomnienie jest dla niego argumentem w rozmowie z Vergiliusem — przyznaje, że sam „nie powstrzymywał Don Quixote ze wszystkich sił”, więc wina za awanturę „ściśle biorąc” leży po jego stronie ([[inwazja-siegfrieda|Siegfried]]).
 }}
+
+## Po drugiej stronie szyby, po drugiej stronie drogi
+
+{{opracowanie
+Hala odpraw ma dwa końce. Za szklaną ścianą czekają ludzie z [[zaulki|Zaułków]], których nikt nie pyta o cel przyjazdu — a przed halą, po zakończeniu „Code Purple”, czeka opancerzony wóz [[lcc|LCC]] z ludźmi, którzy mają przepustki i rozkazy. Różnicę widać najlepiej w jednym zdaniu [[saude|Saude]]: „Kto, jeśli nie ma zapasowych żyć, ośmieliłby się robić awanturę już na kontroli granicznej…” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[code-purple|Code Purple]]).
+}}

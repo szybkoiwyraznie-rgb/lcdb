@@ -103,3 +103,11 @@ Objaśnienia lokują Złote Gałęzie „w podziemiach upadłych filii” i ostr
 {{opracowanie
 Finał Canto II dokłada do pojęcia rachunek nadrzędny: [[hermann|Hermann]] oddziela zdobycz pojedynczej Gałęzi od celu — „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). Gałęzi jest więc wiele, a stawką polowania pozostaje ich zebranie w jeden pęk.
 }}
+
+{{opracowanie
+Trzecia wyprawa pokazuje, że przy Gałęzi bywa tłoczno. Przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] [[effie|Effie]] mówi, że cel „zajęła już jakaś inna grupa”, a „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my”. Wcześniej wzorzec był mniejszy: przy pierwszej operacji w pobliżu Gałęzi „szwendały się tam niedobitki [[g-corp|G Corp.]]”, a w kasynie „siedziały najrozmaitsze gangi” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+[[faust|Faust]] nie wyklucza jednak, że N Corp. „tak naprawdę wcale nie chodzi o Złotą Gałąź” — czyli przy jednym miejscu mogą się spotkać dwa różne cele, a Gałąź nie musi być tym, o który gra konkurencja ([[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}

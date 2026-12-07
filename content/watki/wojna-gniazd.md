@@ -72,3 +72,9 @@ W Zaułkach weterani z owadzimi głowami rozpoznają Gregora, bo jego twarz był
 {{opracowanie
 Piętro niżej w filii dawny dyrektor poznaje w Gregorze swojego kierownika działu i wyrzuca mu ucieczkę: dla niego wojna wciąż trwa, a „wyrok dla zdrajcy jest zawsze ten sam” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). W Głębi Jaźni [[outis|Outis]] rozpoznaje czas po flagach i melduje, że stoi się na siedemdziesiątym dniu Wojny Dymnej ([[moje-wspomnienia|Moje wspomnienia]]). Na koniec [[tomah|Tomah]] salutuje Gregorowi jak dawnemu przełożonemu, a ten wyznaje wprost: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
 }}
+
+## Skrzydła, które się przepuszczają
+
+{{opracowanie
+Trzecia wyprawa pokazuje, że stosunki między Skrzydłami bywają handlowe, nie tylko wojenne. [[effie|Effie]] mówi, że ludzie [[n-corp|N Corp.]] przeszli przez kontrolę [[k-corp|K Corp.]], choć Skrzydło „oficjalnie się z tym nie afiszowało”, i dodaje: „skoro K Corp. ich przepuściło, to może zawarli jakiś układ”. [[faust|Faust]] nie widzi w tym jeszcze wojny: „może się to skończyć na zwykłym starciu interesów”, a „nie można też wykluczyć, że tak naprawdę wcale nie chodzi im o Złotą Gałąź” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[skrzydla|Skrzydła]]).
+}}

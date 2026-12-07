@@ -7,8 +7,8 @@ skrot: K Corp.
 siedziba: punkt-kontrolny-k-corp
 dzielnica: dystrykt-11
 epizody: [gniazdo-k-corp]
-postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault]
-watki: [strefa-za-szklana-sciana]
+postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried]
+watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie]
 pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc]
 tagi: [miasto, skrzydlo, canto-iii]
 utworzono: 2026-12-07
@@ -46,4 +46,8 @@ Etap 3-6 pokazuje Osobliwość Skrzydła w działaniu, bez pośredników. [[faus
 
 {{opracowanie
 Skrzydło ma też swoją twarz. [[siegfried|Siegfried]] przybywa na „Code Purple” jako „wielka gwiazda K Corp.”, „etatowiec na pensji u Skrzydła”, i mówi o sobie jak o bohaterze („Oto kolejny dzień, w którym w imię sprawiedliwości ocaliłem świat!!”). Narrator opisuje go językiem opowieści dla dzieci, a [[don-quixote|Don Quixote]] wita go entuzjastycznym „Ooooo!!!” — jedyna osoba w hali, która nie boi się i nie drwi ([[inwazja-siegfrieda|Siegfried]]).
+}}
+
+{{opracowanie
+Przez kontrolę Skrzydła przechodzi nie tylko Limbus Company. [[effie|Effie]] mówi, że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi”, a „skoro K Corp. ich przepuściło, to może zawarli jakiś układ” — czyli przepustka bywa towarem w obrocie między Skrzydłami, nie tylko firmowym zwolnieniem ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
 }}

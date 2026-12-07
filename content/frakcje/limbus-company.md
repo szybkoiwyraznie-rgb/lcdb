@@ -4,7 +4,7 @@ slug: limbus-company
 tytul: Limbus Company
 rodzaj: korporacja
 postacie: [yi-sang, faust, don-quixote, ryoshu, meursault, hong-lu, heathcliff, ishmael, rodion, sinclair, outis, gregor, dante, yuri, saude, effie]
-watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, polujacy-na-zlote-galezie]
 konteksty: [boska-komedia]
 tagi: [grzesznicy, autobus]
 utworzono: 2026-11-27
@@ -88,3 +88,6 @@ Na początku myślałem, że ta firma istnieje po to, żeby zdobywać Złote Ga�
 :::
 }}
 
+{{opracowanie
+[[lcc|LCC]] okazuje się pełną nazwą działu wsparcia: „Limbus Company Clear” — „Dział Sprzątania”, który powstał podobno „po to, żeby wspierać działania Działu Autobusowego”. Dante notuje przy tym rzecz, która odróżnia go od Grzeszników: „W przeciwieństwie do Grzeszników tych ludzi nie potrafię wskrzesić, pewnie dlatego tak dbają o uzbrojenie i pancerze.” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
