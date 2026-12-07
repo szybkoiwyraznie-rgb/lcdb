@@ -24,7 +24,7 @@
 - [x] **Etap 6 — dodatkowe Tożsamości (093, 096, 099, 102, 106, 109, 119) i LCB Tożsamości z zakresu (056, 059, 061, 064).** Karty Tożsamości: co z archiwum nie weszło na kartę.
 - [x] **Etap 7 — konteksty literackie i kulturowe.** Echa w archiwach Canto II bez karty kontekstu; istniejące karty kontekstów bez pokrycia w archiwum.
 - [x] **Etap 8 — najsłabsze encje.** Strony o najniższym wypełnieniu limitu i najpłytszym opracowaniu w zakresie Canto II; uzupełnienie.
-- [ ] **Etap 9 — kontrola końcowa i raport dla właściciela.**
+- [x] **Etap 9 — kontrola końcowa i raport dla właściciela.**
 
 ## Postęp
 
@@ -34,6 +34,7 @@
 - **Etap 3** — Dystrykt 25 w karcie Rodion (luka I zamknięta), różnica wersu pieśni w `epizody/filia-j-03`. Commit `9a7aca6`.
 - **Etap 4** — Filia J-03 pod kasynem w `miejsca/filie-l-corp`, sprostowanie o „Wergu” w karcie Vergiliusa. Commit `0f0edc0`.
 - **Etap 5** — zlecenie N Corp. dla Jurodiwych (nowa sekcja w karcie frakcji), spalone pieniądze, pytanie Vergiliusa, warunek „kiedy wolno mi będzie się ogrzać” w karcie Rodion, cel Limbus Company w finale, poprawiony błąd w cytacie pieśni i sprostowane „jeden wers” → „jedno słowo”. Notatka: `docs/audits/2026-12-07-audyt-petla-2-5.md`.
+- **Etap 9** — kontrola końcowa: `npm test` 78/78, `npm run zapis` 174/174, `npm run build` 364,6 KB; raport dla właściciela: `docs/audits/2026-12-07-raport-petla-jakosci-2.md`.
 - **Etap 8** — pięć najsłabszych kart w zakresie: trzy poziomy kasyna, podziemia kasyna i Black Card. Notatka: `docs/audits/2026-12-07-audyt-petla-2-8.md`.
 - **Etap 7** — siedem kart kontekstów zyskuje brakujące echa Canto II: znamię Kaina w *Demianie*, sąd, którego nie ma (*Don Kichot*), rzeź jako dzieło (*Obraz piekła*), pakt jako zapis (*Faust*), jurodiwy, któremu płacą, sprzeciw przewodnika (*Boska komedia*) i „cały pęk” (*Złota gałąź*). Notatka: `docs/audits/2026-12-07-audyt-petla-2-7.md`.
 - **Etap 6** — R Corp. w kartach Skrzydeł, pięć Tożsamości dopisanych do życiorysów Grzeszników, druga Sekcja Seven, „tamta sprawa” w Biurze Trzonowiec, Księga zemsty jako rejestr, sąd w karcie Średniego Młota. Notatka: `docs/audits/2026-12-07-audyt-petla-2-6.md`.
