@@ -42,6 +42,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 
 {{opracowanie
 - [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 7 „Brama podziemnej fabryki”, dwie w pierwszej fali u boku [[peccatulum-irae|Peccatulum Irae]].
+- [[wesola-piosenka|Wesoła piosenka]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]]: Spotkanie 8 „Linia produkcyjna 1”, dwie w pierwszej fali u boku [[silniejszy-serio|Silniejszy? Serio?]].
 }}
 
 ## Nazwa

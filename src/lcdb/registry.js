@@ -120,7 +120,7 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
   tozsamosc: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',

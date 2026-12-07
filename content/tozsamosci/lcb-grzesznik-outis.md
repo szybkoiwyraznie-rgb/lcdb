@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-outis
 tytul: LCB Grzesznik
 grzesznik: outis
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-12-02-061-grzesznik-lcb-outis-tozsamosc.md
 streszczenie: "Outis jako Grzesznica Limbus Company. Dobycie ostrza, Cięcie od tyłu i Przebijające pchnięcie, obrona Unik. Słowa oficera: rozkaz, strategia i pochwały rozłożone na 99% Kierownika i 1% własnych umiejętności."

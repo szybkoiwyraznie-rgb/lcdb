@@ -50,6 +50,12 @@ Wygłodniały bije słabo — stąd „Słaby cios” w nazwie.
 W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
+### Canto III
+
+{{opracowanie
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): dochodzi w drugiej potyczce nieproszonych gości przy autobusie.
+}}
+
 ## Nazwa
 
 {{opracowanie

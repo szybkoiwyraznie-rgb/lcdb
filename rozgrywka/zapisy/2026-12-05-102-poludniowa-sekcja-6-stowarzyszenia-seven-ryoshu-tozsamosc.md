@@ -14,7 +14,7 @@
 | Słowa kluczowe            | Rozerwanie                                                            |
 | Data aktualizacji         | 20230227                                                              |
 
-#### Umiejętność 1 (×3): Cięcie
+#### Umiejętność 1 (×3): Slash
 
 | Ulepszenie | Grzech   | Typ       | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | -------- | --------- | ---------: | ---------: | -----: | -----------: | ---: |
@@ -41,7 +41,7 @@ Moneta 1: [Trafienie Awersem] Nakłada 2 Spadku Poziomu Obrony
 [Wygrane Starcie] Zyskuje w następnej turze 1 Wzrost Mocy Ataku  
 Moneta 1: [Przy Trafieniu] Nakłada 2 Spadku Poziomu Obrony
 
-#### Umiejętność 3 (×1): Zamaszyste cięcie
+#### Umiejętność 3 (×1): Swash
 
 | Ulepszenie | Grzech | Typ    | Moc bazowa | Moc monety | Monety | Poziom ataku | Cele |
 | ---------: | ------ | ------ | ---------: | ---------: | -----: | -----------: | ---: |

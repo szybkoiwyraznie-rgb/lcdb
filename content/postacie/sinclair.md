@@ -128,6 +128,26 @@ Podąża z drużyną za [[rodion|Rodion]]: stoi za drzwiami sali prywatnej, gdy 
 Jakimś cudem powstrzymuje odruch wymiotny przy szczątkach [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]] i jako jedyny rozszyfrowuje Ryōshū: „Chyba… chodzi jej o to, że połamie wszystkie pozostałe palce…” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+Na poziomie -2 kopalni jego przeczucia się sprawdzają: „Mam złe przeczucia…”, a potem dopytuje o to, czego nikt nie widział od wejścia pod ziemię: „Czemu od poziomu -2 nie widać żadnych strażników?” — odpowiedź przynosi piosenka kontenerów ([[wesola-piosenka|Wesoła piosenka]]; [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
+}}
+
+{{opracowanie
+Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Czemu jest tu coraz więcej lodu…?” — a odpowiedź Fausta każe widzieć w częstszych anomaliach dobry znak ([[coraz-zimniej|Coraz zimniej]]; [[kopalnia-pod-kasynem-poziom-3|Kopalnia pod kasynem]]).
+}}
+
+
+{{opracowanie
+W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
+}}
+### Canto III
+
+{{opracowanie
+K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
+}}
+{{opracowanie
+W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+}}
 
 ## Relacje
 

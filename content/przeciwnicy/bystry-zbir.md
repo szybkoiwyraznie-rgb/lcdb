@@ -56,6 +56,12 @@ W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 
 - [[lombard|Lombard]] — dwaj w jednym spotkaniu na Ulicy Lombardów ([[punkt-zbiorki|Punkt zbiórki]]), obaj jako wsparcie.
 }}
 
+### Canto III
+
+{{opracowanie
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): piątek nieproszonych gości przy autobusie — rachmistrz, Bystry zbir i Herszt zbirów, a w drugiej potyczce dochodzi [[wyglodnialy-zbir|Wygłodniały zbir]].
+}}
+
 ## Nazwa
 
 {{opracowanie

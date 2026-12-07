@@ -73,3 +73,14 @@ Gdy [[vergilius|Vergilius]] wspomina o [[aspekt|Aspekcie]], Dante znów czuje b�
 {{model pewnosc=70 pytanie="Czy Dante sprzed utraty pamięci miał własny zamiar związany z Aspektem?"
 Dante wnioskuje to z własnej reakcji: słowo „Aspekt” wywołuje „przeczucie, które przetrwało pod wymazaną pamięcią” ([[zakres-obowiazkow|Zakres obowiązków]]), a teraz ból głowy i pytanie, co „zamierzało zrobić” tamto „ja”. Faust nie zaprzecza. Mówi tylko: „Kiedy przyjdzie pora, wszystkiego się pan dowie”. W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”, jakby wyrycie czegoś było jego planem ([[aspekt|Aspekt]]). Wszystko to wskazuje, że Aspekt był dla dawnego Dantego celem, a nie tylko nagrodą obiecaną przez firmę. Czym był ten zamiar, opowieść nie mówi.
 }}
+
+## Zapiski
+
+{{opracowanie
+Etap 3-1 przynosi nowy ruch w wątku: Dante przestaje tylko reagować na przebłyski — sam zaczyna spisywać luki. „Nie wiem nawet, od czego zacząć. Nic dziwnego, skoro nie pamiętam nawet, jak wiele zapomniałem. Na początek będę po prostu zapisywał wszystko, czego nie ma w mojej pamięci, ilekroć na to natrafię.” Notatki stają się rachunkiem strat, a nie tylko kadrem przebłysków — pierwsze hasła dotyczą firmy i Miasta ([[miasto-i-gniazda|Miasto i Gniazda]]; [[limbus-company|Limbus Company]]).
+}}
+
+{{model pewnosc=60 pytanie="Czy spisywanie luk pamięci zwróci Dante jego przeszłość?"
+Dante nie pamięta „jak wiele zapomniałem” — więc zapisywanie jest miarą braku, nie lekiem. Wzorzec Faust pozostaje w mocy: „Nie trzeba na siłę sobie przypominać. Kiedy przyjdzie pora, wszystkiego się pan dowie.” Notatki mogą poskładać wiedzę o Mieście i firmie, ale o własnej przeszłości Dante nic w nich nie napisze — dopóki opowieść nie da dowodu, pamięć zostaje poza zapisem ([[aspekt|Aspekt]]).
+}}
+

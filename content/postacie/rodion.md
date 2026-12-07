@@ -147,6 +147,10 @@ Wysyła drużynę na najwyższe piętro z „pokerową twarzą”: „Tak napraw
 Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.” Na zejście niżej kwituje z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
 }}
 
+{{opracowanie
+Finał Canto II należy do niej: przed [[lodowy-zamek|lodowym zamkiem]] czeka konfesjonał — „powstał dla ciebie z rezonansu Złotej Gałęzi… by grzesznik okazał skruchę” — i Rodion wyznaje wszystko: siekierę, gęś znoszącą złote jaja, staruchę, która „całe życie tylko łupiła sąsiadów”, [[srodkowy-palec|Środkowy Palec]], który „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, i sąsiadów, którzy „skończyli jako trupy ułożone w wieże” ([[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). [[sonya|Sonya]] proponuje jej świat bez głodu, a na odmowę — „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” — mówi jej, że „nie ma Znaku”, widzącego go „u kilku twoich przyjaciół” ([[znak|Znak]]). W [[wnetrze-lodowego-zamku|wnętrzu zamku]] ucieka z drużyną przed tym, co wstaje z lodu; na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] wyjmuje „kolorowe żetony z kasyna” — „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — dostaje „wybór knajpy w Dystrykcie 10”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju, ale zaraz skrywa je pod błazenadą”. O niej samej [[hermann|Hermann]] powie: „…a to taka sama marzycielka jak ty, co?” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+}}
+
 
 ## Relacje
 
@@ -173,5 +177,5 @@ Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiod
 }}
 
 {{model
-Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem.
+Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem. Konfesjonał dopowiada resztę: siekiera i lichwiarka, pytanie „W końcu ktoś musiał to zrobić. Nie?” i wieża trupów jako cena zbrodni — pierwowzór przestał być tylko imieniem, biedą i myślą o pieniądzach ([[lodowy-zamek|Lodowy zamek]]).
 }}

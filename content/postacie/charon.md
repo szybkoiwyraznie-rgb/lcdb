@@ -79,6 +79,11 @@ Gdy Gregor wiesza maskę przy przedniej szybie, Charon pyta: „Robaczy jegomoś
 {{opracowanie
 Na rozkaz „Charon, postój.” Charon pyta: „Co to ‘postój’?”, a po wyjaśnieniu mówi: „Stanąć to czerwony. Czerwony, co Charon nie smakuje.” — i „bez ostrzeżenia wdepnęła hamulec”, wysadzając Grzeszników z siedzeń. Vergilius żartuje potem, że „Może Charon nagle zapomni, który guzik otwiera drzwi”, a Charon kwituje: „Guzik, czerwony. Niesmaczny kolor.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
+### Canto III
+
+{{opracowanie
+W drodze do K Corp. Charon nuci — „… … …”, „W autobusie słychać nucenie Charon.” — i stawia własną miarę radości: „Mhm. Jak jest dobry humor, to się śpiewa.” oraz „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” Choć [[vergilius|Vergilius]] „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.”, świat, który nuci, jest „cichy i bezbarwny” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” ([[nucenie|Nucenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
 
 ## Relacje
 
@@ -92,6 +97,12 @@ Na rozkaz „Charon, postój.” Charon pyta: „Co to ‘postój’?”, a po w
 
 {{opracowanie
 **[[yuri|Yuri]].** Dla niej Różowa, która „ciągle trajkocze” i zasłania ją „dziwnym papierem”. Ostatecznie to Yuri uczy ją czytać mapę.
+}}
+
+### Canto II
+
+{{opracowanie
+Pod koniec [[filia-j-03|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 ## Imię

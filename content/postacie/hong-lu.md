@@ -95,6 +95,16 @@ Uczył się „sztuki zmieniania masek, choć nauczycieli miałem niewielu. Tylk
 Słyszy, że „coś się rusza za tymi kratami” („Może trzymają tu zwierzątka domowe?”), dostrzega poodgryzane palce strażników i cudzi się: „…To pewnie teraz modne?” ([[peccatulum-irae|Peccatulum Irae]]; [[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+W lustrze zjawia się [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] — najniższa ranga syndykatu podległego Kciukowi, w której Hong Lu prostuje szefa: „Nie “gnojku”, tylko Hong Lu.”, cięcie robi „zawsze… przyjemność” („Tylko cięcie na rozkaz jest jakieś… nudne.”), a tylko Dantego różni od pozostałych: „Lubię pana, panie Dante, bo nie oczekuje pan, że będę się kłaniać.” ([[klan-kurokumo|Klan Kurokumo]]; [[dante|Dante]]).
+}}
+
+
+### Canto III
+
+{{opracowanie
+W etapie 3-2 pyta Vergiliusa o firmowe zaplecze: „Ach, a może zna pan też tego pana udziałowca z H Corp.?” — „Kiedyś moje młodsze rodzeństwo uparło się, że chce wyłącznie czerwony paszport, i ten pan osobiście nas odwiedził.” Vergilius zbywa: „zwykły przewodnik taki jak ja nie jest w stanie wiedzieć takich rzeczy”, a Hong Lu kwituje: „To niemiłe…” ([[kontrola|Kontrola]]).
+}}
 
 ## Relacje
 

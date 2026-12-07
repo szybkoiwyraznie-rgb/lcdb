@@ -26,6 +26,12 @@ Właściciel ostrzega przed nimi już po tym, jak Don Quixote powala tingtangowc
 Nazwa brzmi jak echo rosyjskich jurodiwych — „głupców dla Chrystusa”, którzy udawali szaleństwo, by obnażać obłudę możnych ([[jurodiwy|Jurodiwy]]). Jurodiwi z opowieści głoszą to samo hasło — zabrać kupcom i dać biedakom — lecz zamiast sami występować, nasyłają zbirów i zabierają pieniądze.
 }}
 
+## Gdzieś w Zaułkach
+
+{{opracowanie
+Po kresie zamku organizacja dostaje ocenę od obu stron. Z jednej strony zamek konfesjonału: pod sektorami śpią „twarze, które kochałaś”, a z lodu odpowiadają głosy [[bezlitosna-poborczyni-podatkow|Bezlitosnej poborczyni podatków]] i sąsiada z Dystryktu 25 — pamięć o tym, jak organizacja czekała „na właściwy moment”, aż „mały Iwan jadł resztki wygrzebane ze śmieci, ani nawet wtedy, kiedy się nimi udławił i umarł” ([[lodowy-zamek|Lodowy zamek]]; [[dystrykt-25|Dystrykt 25]]). Z drugiej — [[hermann|Hermann]], która kwituje zakończenie wyprawy: „Mało, że do szczętu wymiotłeś tylu wrogów… to jeszcze spaliłeś wszystkie te pieniądze.” [[sonya|Sonya]] odpowiada w duchu organizacji: „Przecież pani wie, Hermann, że pieniądze nigdy nie były moim przyjacielem.” — i sam ocenia, że „Metoda, którą pani podsunęła, okazała się jednak chybiona”. Organizacja zostaje przy zleceniu — „zadania”, którego „nie wykonałem” — bo Gałęzie mają znaczyć więcej niż jedno drzewo ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+}}
+
 ## Przy stole licytacji
 
 {{opracowanie

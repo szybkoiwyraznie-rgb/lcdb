@@ -5,7 +5,7 @@
 import { escapeHtml, badgePewnosci } from './markdown.js';
 import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
 import {
-  dajDane, listaRozdzialow, wszystkieSceny, ostatniaScena, wszystkieHipotezy,
+  dajDane, listaRozdzialow, wszystkieSceny, ostatniaScena, wszystkieHipotezy, sortujHipotezyLifo,
 } from './data.js';
 import { odmiana, nazwaTypu } from './render.js';
 
@@ -15,6 +15,7 @@ const KAFLE_DZIALOW = [
   { typ: 'scena', opis: 'Dosłowne rozmowy, zdarzenia i ich odczytanie' },
   { typ: 'watek', opis: 'Pytania, obietnice i tajemnice biegnące przez rozdziały' },
   { typ: 'grzesznicy', href: '#/grzesznicy', tytul: 'Grzesznicy', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
+  { typ: 'tozsamosc', opis: 'Możliwości z lustrzanych światów, które Grzesznicy przybierają' },
   { typ: 'postac', opis: 'Przewodnicy, Fikserzy i mieszkańcy Miasta' },
   { typ: 'frakcja', opis: 'Skrzydła, stowarzyszenia Fikserów, biura i syndykaty' },
   { typ: 'przeciwnik', opis: 'Chuligani, żołnierze i wszyscy, z którymi Grzesznicy stanęli do walki' },
@@ -31,13 +32,8 @@ export function renderHome() {
   const ostatnia = ostatniaScena();
   const sceny = wszystkieSceny().slice(-5).reverse();
   const rozdzialy = listaRozdzialow();
-  // Otwarte interpretacje LIFO — od najnowszych: najpierw data ostatniej zmiany karty
-  // w Gicie, przy remisie późniejsza scena w fabule; stabilny porządek zostawia resztę
-  // według pewności (malejąco), więc „dawno rozstrzygnięte” nie siedzą na górze.
-  const kolejnoscSceny = (h) => (h.typ === 'scena' ? dane.strony[h.slug]?.kolejnosc ?? 0 : 0);
-  const hipotezy = wszystkieHipotezy()
-    .sort((a, b) => String(b.czas ?? '').localeCompare(String(a.czas ?? '')) || kolejnoscSceny(b) - kolejnoscSceny(a))
-    .slice(0, 5);
+  // Otwarte interpretacje LIFO — ten sam porządek co podstrona „Interpretacje” (data.js).
+  const hipotezy = sortujHipotezyLifo(wszystkieHipotezy()).slice(0, 5);
 
   const granicaHtml = ostatnia
     ? `<div class="hero-granica"><span>Dotąd opowiedziane: <a href="${hrefDlaSlug(ostatnia.slug, 'scena')}"><strong>${escapeHtml(ostatnia.tytul)}</strong></a></span><a href="#/chronologia">cała chronologia →</a></div>`

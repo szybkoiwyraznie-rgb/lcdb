@@ -153,6 +153,12 @@ Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papie
 }}
 
 
+### Canto III
+
+{{opracowanie
+W etapie 3-2 zarzuca [[ryoshu|Ryōshū]] zbytnią ciekawość: „Co jest? Czemu się na mnie gapisz?” — gdy ta mieli swój plan na kontrolę ([[kontrola|Kontrola]]). W lustrze zjawia się [[poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff|Południowa Sekcja 4 Stowarzyszenia Seven]]: profiler bez szkół, który rozwiązuje sprawy „na czuja” — „jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+}}
+
 ## Relacje
 
 {{opracowanie

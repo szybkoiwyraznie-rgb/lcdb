@@ -118,6 +118,18 @@ Gdy Faust przekazuje wiadomość, że „Sekcja Operacji Specjalnych 4 zespołu 
 Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy Ishmael pyta o cel, odpowiada: „Ach, moje przeoczenie. Właśnie się zastanawiałem, czy w ogóle warto wam tłumaczyć zadanie.”. Nazywa Grzeszników „zgrają łamag”, obiecuje, że „Zwłaszcza po naszej Rodion wiele sobie obiecuję”, i oznajmia nowy cel: „Złotą Gałąź trzeba będzie tym razem odbić… …z podziemi kasyna.” w J Corp. Przypomina klęskę („pierwsze zadanie należało do łatwiejszych. Choć oblaliście je z fasonem”), grozi „trzecią zasadą” i przyznaje: „Jestem bardziej wrażliwy, niż na to wyglądam.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+{{opracowanie
+Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
+}}
+### Canto III
+
+{{opracowanie
+Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” O nuceniu [[charon|Charon]] mówi jak o świecie: „…cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — i rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Wyprowadza się z niego ostrym rozgraniczeniem: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — „na jego twarzy został tylko blady uśmiech, jakby smutek sprzed chwili był jedynie mgnieniem.” ([[nucenie|Nucenie]]).
+}}
+{{opracowanie
+W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”) potwierdza cel: „Jedziemy do Gniazdo K Corp.” — i poucza firmowe zaplecze: „Przejdziemy bez wiz, na podstawie zwolnienia.”, „Za Limbus Company stoją udziałowcy z najróżniejszych branż.”, a „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[kontrola|Kontrola]]). Przed punktem kontrolnym grozi „porzućcie wszelką nadzieję”, a na nim — pierwszy raz od Prologu — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante. Gdyby ktoś tutaj zrobił coś nieprzewidzianego… Trudno byłoby panu, Dante, wziąć całą odpowiedzialność na siebie.” Na notatkowe pytanie Dantego, czy ten pochodzi z Gniazda czy z Zaułków, odpowiada milczeniem ([[gniazda|Gniazda]]).
+}}
+
 ## Relacje
 
 {{opracowanie

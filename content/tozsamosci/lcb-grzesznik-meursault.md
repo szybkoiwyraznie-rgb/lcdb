@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-meursault
 tytul: LCB Grzesznik
 grzesznik: meursault
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-30-042-grzesznik-lcb-meursault-tozsamosc.md
 streszczenie: Meursault jako Grzesznik Limbus Company. Ciosy Pięść jak gwóźdź i Seria ciosów, a na każde polecenie odpowiedź „Zgodnie z przepisami”. Słowa człowieka, który żyje według regulaminu i pyta Kierownika, czy ma się uśmiechać.

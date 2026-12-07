@@ -53,6 +53,10 @@ W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli 
 ### Canto II
 
 {{opracowanie
+W [[canto-ii-niekochajaca|Canto II]] Meursault mówi rzadko i zawsze na temat — ta obojętna surowość robi z niego miarkę, którą drużyna mierzy, co widzi: ocenia nazwę pojęcia za staruszka z lombardu, drogę do kasyna i skuteczność aktorstwa, nie dodając do niczego ani tony.
+}}
+
+{{opracowanie
 W lombardzie, gdy właściciel opowiada o grupie [[jurodiwi|Jurodiwych]], dopowiada za niego ścisłe pojęcie, którego staruszek nie potrafił nazwać: „Redystrybucja bogactwa.” ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
 
@@ -68,6 +72,18 @@ Na widok spiętrzonych wraków samochodów ogranicza się do jednego słowa: „
 Dopowiada za protezowego szefa: „Skąd to wiedziałaś? Z protezy całego ciała nie da się odczytać nawet wyrazu twarzy.”, a o aktorstwie [[gregor|Gregora]] tylko: „Propaganda. Niestety nie chwyciła.” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+Na poziomie -2 kopalni mierzy halę w dwóch zdaniach: „Kontenery z gładkiego plastiku w rozmaitych kolorach.” — i odmawia im prostoty: zbyt wiele tu obcych rzeczy, by uznać to za „zwykły zakład produkcyjny”. Kontenery „ruszyły z wesołą piosenką”, jakby odpowiedziały na jego pomiar ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
+}}
+
+{{opracowanie
+W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] wymienia pościg na najkrótszą miarę: „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — a na najstraszniejsze domniemanie odpowiada suchym żarem: „Być może tak byłoby lepiej.”
+}}
+### Canto III
+
+{{opracowanie
+Obserwuje Sinclaira jak zawsze od liczb: „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „Od chwili, gdy pan Vergilius wspomniał o K Corp.” — a na pytanie, czemu milczał, odpowiada własnym prawem: „…Ponieważ nie było rozkazu.” ([[nucenie|Nucenie]]).
+}}
 
 ## Relacje
 

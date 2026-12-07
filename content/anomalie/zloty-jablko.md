@@ -44,6 +44,14 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 
 ## Nazwa
 
+{{kwerenda
+W mitologii greckiej złote jabłko budzi niezgodę na weselu Peleusa i Tetydy: niezaproszona bogini niezgody Eris rzuca na stół jabłko z napisem „dla najpiękniejszej”, o które spierają się Hera, Atena i Afrodyta. Złote jabłka rosną też w ogrodzie Hesperyd, gdzie strzeże ich smok Ladon, a przywiezienie jednego z nich jest jedną z prac Heraklesa. {{zrodlo tytul="Golden apple — Wikipedia" adres="https://en.wikipedia.org/wiki/Golden_apple" data="2026-12-05"}}
+}}
+
+{{model
+Złoto owocu, w którym tkwi [[zlote-galezie|Złota Gałąź]] — cel całej wyprawy ([[jednym-kosem|Jednym kęsem]]) — współbrzmi z tymi obrazami: jabłko z ogrodu Hesperyd samo kusi swym blaskiem, a jabłko Eris łączy wartość ze sporem o to, komu się należy. Opowieść nie wyjaśniła jednak, skąd ta nazwa ani czy mit o złotym jabłku ma z tym czymś wspólnego.
+}}
+
 {{opracowanie
 „Złote Jabłko” to opis, który stał się imieniem: jabłko, które rośnie na złoto. Skąd wzięło się na trzecim piętrze i czy ma coś wspólnego z [[jablko-hebanowej-krolowej|Jabłkiem Hebanowej Królowej]], opowieść nie mówi — wiadomo tylko, że oba jabłka rosną w tej samej filii, na różnych piętrach, a każde ma swój moment.
 }}

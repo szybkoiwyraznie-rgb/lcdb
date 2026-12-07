@@ -169,6 +169,19 @@ Zespół, którego nikt nie rozumiał, zdobywa jej komentarz: „Zapewne nie pla
 Kwituje przepis [[rodion|Rodion]]: „W istocie, to słuszne. Faust też tak uważa.”, w kopalni rozpoznaje „To Peccatula.” i wymienia warunki oswajania Anomalii ([[peccatulum-irae|Peccatulum Irae]]; [[anomalie|Anomalie]]).
 }}
 
+{{opracowanie
+Nad kontenerami poziomu -2 milczy jednym „…”, a po piosence czyta z hali plan kopalni: „Hm… wygląda na to, że od tego odcinka zabrano się do kopania tuneli na dobre.” — „Inaczej nikt nie produkowałby masowo wzmocnionych ludzi…” ([[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]).
+}}
+
+{{opracowanie
+Na poziomie -3 odwraca miarę lodu: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” — i potwierdza Dantemu, że „jesteśmy blisko Złotej Gałęzi”, choć „odpowiedziała jednak bez entuzjazmu” ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
+### Canto III
+
+{{opracowanie
+Na pytanie o wzorzec wypraw odpowiada najpierw jak obserwatorka: „…Mówi pan “my”, jak widzę.” — a potem bez szczegółów: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników. Nie ma jednak potrzeby zaprzeczać…” Heathcliffa poucza bez litości: „słowa Faust plączą się panu nie dlatego, że ktoś tu jest wykształcony, tylko dlatego, że pan jest wyjątkowo niedouczony.” ([[nucenie|Nucenie]]).
+}}
 
 ## Relacje
 

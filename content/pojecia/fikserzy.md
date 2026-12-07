@@ -75,6 +75,54 @@ Po upadku [[lobotomy-corporation|L Corp.]] zrujnowane [[filie-l-corp|filie]] prz
 Objaśnienia dopowiadają, jak się zostaje Fikserem: „nie zostaje się Fikserem, samemu się tak nazywając”, bo „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu” — pełną hierarchię nad biurami opisuje karta [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]. Awans z „najniższego szczebla” na „wyższy stopień” wymaga „gromadzić osiągnięcia”; ósmy stopień [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkinsa]], który [[vergilius|Vergilius]] zalicza do „popychadeł z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]), okazuje się więc podłogą tej drabiny — i podłogą, na której są „i tacy, których to nie interesuje”. Ostatnie zdanie — Fikserzy „istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem” — kładzie kres staremu sporowi między [[don-quixote|Don Quixote]] o „woń szlachetnych bohaterów” a [[ishmael|Ishmaelem]] o „marną pensyjkę”.
 }}
 
-{{model pewnosc=80 pytanie="Co oznacza miano Barwnego Fiksera przy przydomku Szkarłatne Spojrzenie?"
-Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 8. stopnia”), które [[vergilius|Vergilius]] lekceważąco zalicza do samego dołu hierarchii ([[slowko-na-stronie|Słówko na stronie]]). Jego własnego przydomku Szkarłatne Spojrzenie ze czcią lub respektem używali dotąd [[pantera|Pantera]] w prologu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) oraz [[hopkins|Hopkins]] pod filią ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a teraz [[don-quixote|Don Quixote]] łączy go wprost z tytułem „Barwnego Fiksera” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Wszystko wskazuje na to, że najwybitniejsi Fikserzy w Mieście otrzymują osobny tytuł oparty na barwie — stąd szkarłat w mianie Vergiliusa.
+{{model pewnosc=95 pytanie="Co oznacza miano Barwnego Fiksera przy przydomku Szkarłatne Spojrzenie?"
+Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 8. stopnia”), które [[vergilius|Vergilius]] lekceważąco zalicza do samego dołu hierarchii ([[slowko-na-stronie|Słówko na stronie]]). Jego własnego przydomku Szkarłatne Spojrzenie ze czcią lub respektem używali dotąd [[pantera|Pantera]] w prologu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) oraz [[hopkins|Hopkins]] pod filią ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a teraz [[don-quixote|Don Quixote]] łączy go wprost z tytułem „Barwnego Fiksera” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Wszystko wskazuje na to, że najwybitniejsi Fikserzy w Mieście otrzymują osobny tytuł oparty na barwie — stąd szkarłat w mianie Vergiliusa. Notatki Dantego (984.5.3) zapisują to niezależnie, od Tożsamości z Lustra: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” ([[kontrola|Kontrola]]).
+}}
+
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+## Fikserzy
+
+### Zapiski #1 - 984.4.26
+
+- Coś w rodzaju wolnych strzelców, którzy załatwiają różne sprawy w Mieście albo pomagają je załatwić.
+
+- Rzecz jasna nie z dobroci serca ani w ramach wolontariatu. To świat, który kręci się wyłącznie wokół pieniędzy. Choć trudno mi zaręczyć, że nie ma Fikserów, którzy działają inaczej… (Chyba?)
+
+- Fikserzy, o których słyszałem i których spotkałem (czy rozmowę z Tożsamością z Lustra można uznać za spotkanie?), byli tak różni, że trudno ich jakoś podsumować. Może to dość popularny zawód?
+
+### Zapiski #2 - 984.5.3
+
+- Z rozmów z kilkoma Tożsamościami związanymi z Fikserami wynika, że nie każdy, kto chce, może nim zostać: jest coś w rodzaju egzaminu na licencję.
+
+- Fikserów dzieli się chyba według stopni. 9. stopień jest najniższy, a 1. najwyższy…
+
+- Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.
+:::
+}}
+
+{{opracowanie
+Notatka zapisuje zawód tak, jak Dante go widzi: „Coś w rodzaju wolnych strzelców”, „To świat, który kręci się wyłącznie wokół pieniędzy. Choć trudno mi zaręczyć, że nie ma Fikserów, którzy działają inaczej… (Chyba?)” — i puentuje o lustrze: „czy rozmowę z Tożsamością z Lustra można uznać za spotkanie?” ([[lustro|Lustro]]; [[tozsamosci|Tożsamości]]).
+}}
+
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #2 - 984.5.3
+
+- Z rozmów z kilkoma Tożsamościami związanymi z Fikserami wynika, że nie każdy, kto chce, może nim zostać: jest coś w rodzaju egzaminu na licencję.
+
+- Fikserów dzieli się chyba według stopni. 9. stopień jest najniższy, a 1. najwyższy…
+
+- Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.
+:::
+}}
+
+{{opracowanie
+Dalsze zapiski potwierdzają hierarchię stopni: „nie każdy, kto chce, może nim zostać: jest coś w rodzaju egzaminu na licencję”, „9. stopień jest najniższy, a 1. najwyższy…” — a na szczycie zostaje ranga osobna: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.” ([[vergilius|Vergilius]]; [[fikserzy|Fikserzy]]).
 }}

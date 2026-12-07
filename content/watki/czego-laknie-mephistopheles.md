@@ -5,8 +5,8 @@ tytul: Czego łaknie Mephistopheles?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri]
-sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
+sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko, na-pokladzie-mephistophelesa]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
 epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
@@ -166,3 +166,6 @@ Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|
 W Etapie 1-7 w Zaułkach wiedzą już, co robi autobus. Herszt zbirów przychodzi pomścić kumpli: „Wpakowaliście moich kumpli do autobusu”. [[charon|Charon]] mówi o nim po prostu: „Werg, paliwo jest głośne”, a [[vergilius|Vergilius]] obiecuje, że „zaraz będzie cicho” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Każdy napad kończy się teraz kolejnym posiłkiem. Mefi sam przyciąga sobie jedzenie. Po walce Dante pyta o budowę autobusu („Zwłaszcza ta… »paszcza« z boku”), a [[faust|Faust]] mówi tylko, że budowa trwała „dokładnie tyle, ile przewidywano” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
+{{opracowanie
+Finał Canto II dopowiada apetyt prosto: po wyprawie [[charon|Charon]] przysłuchuje się kłótni o nagrodę i melduje „Mefi też chyba chce. Świeże mięsko. Soczyste.” — a autobus rusza na ucztę w Dystrykcie 10 ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Autobus nie napastuje tylko uciekinierów z Zaułków — na jego posiłek składa się wszystko, co oddział po sobie zostawia.
+}}

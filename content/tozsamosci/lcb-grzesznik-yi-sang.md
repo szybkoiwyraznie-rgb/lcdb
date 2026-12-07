@@ -3,6 +3,7 @@ typ: tozsamosc
 slug: lcb-grzesznik-yi-sang
 tytul: LCB Grzesznik
 grzesznik: yi-sang
+frakcje: [limbus-company]
 kolejnosc: 1
 zapis: rozgrywka/zapisy/2026-11-28-024-lcb-grzesznik-yi-sang-tozsamosc.md
 streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy Odbicie i Przerzutnia, słowa o lustrze, guzach i zegarze Kierownika.

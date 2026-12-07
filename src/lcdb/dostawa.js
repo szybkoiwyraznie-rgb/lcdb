@@ -60,11 +60,16 @@ export function rozpoznajRodzajSekcji(tekst) {
     // Sekcja encyklopedii gry (`--- ENCYKLOPEDIA ---`): lore świata przedstawionego (ADR 0032).
     // Tylko znacznik — nagłówek z „encyklopedia” w tytule (np. Notatki Dantego) pozostaje notatką.
     if (ZNACZNIK_RE.test(naglowek) && /encykloped/i.test(naglowek)) return 'encyklopedia';
+    // Tekst piosenki pod znacznikiem (LC_2_19f: `--- ENDING SONG ---`) — rodzaj wg ADR 0018.
+    if (ZNACZNIK_RE.test(naglowek) && /pios(ę|e)nka|song/i.test(naglowek)) return 'piosenka';
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';
     if (/\bnotatki\b/i.test(naglowek)) return 'notatki';
   }
+  // Notatki Dantego bez znacznika i bez tytułu bloku (LC_3_2: od razu `## Gniazda` z wpisami
+  // `### Zapiski #N - data`) — rozpoznaje charakterystyczny nagłówek wpisu (ADR 0020, 0021).
+  if (wiersze.some((w) => /^###\s+Zapiski\s+#/.test(w))) return 'notatki';
   // Zestawienie przeciwników bywa też bez linii umiejętności (LC_2_6: same wiersze `— **Fala N:** …`).
   if (wiersze.some((w) => /^#####\s+Umiejętność:/.test(w) || /^-\s*\*\*(?:Fala|Grupa)\s+\d/.test(w))) return 'przeciwnicy';
   if (wiersze.some((w) => KWESTIA_RE.test(w) || /^\*— (?:Przed walką|Po walce) —\*$/.test(w.trim()))) return 'fabula';
@@ -154,8 +159,12 @@ export function rozdzielDostawe(surowy, { etapDomyslny = null } = {}) {
     const etap = w.match(ETAP_RE)?.[1];
     // Sam tytuł `# …` tuż przed blokiem (LC_1_6: „# Limbus Company — Faust: Identity” nad
     // „## Katalog Identity”) nie jest osobną sekcją — należy do bloku, który zapowiada.
+    // To samo z tytułem hasła tuż po znaczniku notatek (LC_3_1: „--- NOTATKI DANTEGO ---”
+    // nad „# Miasto”) — zapowiada blok notatek Dantego, nie osobną sekcję (ADR 0020, 0021).
     const odPoczatku = wiersze.slice(poczatki.at(-1).start, i).filter((x) => x.trim() !== '' && !SEPARATOR_RE.test(x));
-    const samTytul = odPoczatku.length === 1 && /^#\s+\S/.test(odPoczatku[0]);
+    const samTytul = odPoczatku.length === 1
+      && (/^#\s+\S/.test(odPoczatku[0])
+          || (ZNACZNIK_RE.test(odPoczatku[0]) && /notatk/i.test(odPoczatku[0])));
     if (i > 0 && !samTytul && (GRANICA_RE.test(w) || (etap && etapyBiezace.has(etap)))) {
       poczatki.push({ start: i, miekka: false });
       etapyBiezace = new Set();
