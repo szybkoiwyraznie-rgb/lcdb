@@ -49,4 +49,13 @@ utworzono: 2026-12-04
 ### Serdeczne powitanie
 
 Narrator dziękuje [[sinclair|Sinclairowi]]: „Dzięki zdumiewającemu popisowi Sinclaira bez szwanku dostaliśmy się na poziom 3” — tańcem z marakasami z [[sublimacja|Sublimacji]] drużyna wchodzi na [[kasyno-poziom-3|trzeci poziom kasyna]] bez przebrań, które na pierwszym piętrze rozpadły się po jackpocie. Wita ją tam „inna organizacja, z wyglądu wyjątkowo groźni” — w dialogu zyskuje już nazwę: [[ekipa-tieqiu|Ekipa Tieqiu]]. Oba głosy zaczynają od pytania o cudzą obecność („A to co znowu za jedni?”, „Wiecie wy w ogóle, gdzieście się wgramolili?”), a potem przechodzą do zapowiedzi: „Kto tu będzie fikał, temu ino gnaty akrobatycznie powykręcamy” i „A potem potniemy wam palce na kosteczki i zrobimy z nich kamienie do madżonga”. [[ishmael|Ishmael]] przyjmuje to suchym westchnieniem: „Uch… Ale serdeczne powitanie.”, a [[heathcliff|Heathcliff]] odpowiada w samym ich tonie: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!”.
+
+}}
+
+{{opracowanie
+Groźba jest tu starannie zbudowana: dwa głosy pytają najpierw o prawo do obecności („A to co znowu za jedni?”, „Wiecie wy w ogóle, gdzieście się wgramolili?”), dopiero potem grożą — i to w kolejności od ciała do rzemiosła. „Gnaty akrobatycznie powykręcamy” brzmi jeszcze jak zwykła bijatyka; dopiero „potniemy wam palce na kosteczki i zrobimy z nich kamienie do madżonga” wprowadza obraz warsztatu, w którym z ludzi robi się sprzęt do gry. Sala, do której wchodzi oddział, jest wszak kasynem — a [[ekipa-tieqiu|Ekipa Tieqiu]] mówi o ludzkim ciele językiem przedmiotów stołowych.
+}}
+
+{{opracowanie
+Odpowiedzi dobierają ton do gospodarza. [[ishmael|Ishmael]] przyjmuje groźbę westchnieniem („Uch… Ale serdeczne powitanie.”) — ironią, nie strachem — a [[heathcliff|Heathcliff]] wchodzi w ich rejestr bez wahania: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!”. To zestawienie ustawia cały trzeci poziom: gościnność Tieqiu jest zaczepką, a odpowiedź Grzeszników — przyjęciem zaproszenia ([[powitanie|Powitanie]]; [[kasyno-poziom-3|Kasyno — poziom 3]]).
 }}

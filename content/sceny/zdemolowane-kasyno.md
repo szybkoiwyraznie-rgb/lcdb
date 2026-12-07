@@ -45,3 +45,11 @@ My i nasi przeciwnicy przez dłuższą chwilę gapiliśmy się tępo na żyrando
 
 Antyklimaks performansu: „Z ogłuszającym hukiem z całej siły rąbnął o podłogę… No i tyle. Rąbnął.” — obie strony przez dłuższą chwilę gapią się na spadły żyrandol tępo. Panika, którą rzut wywołał u ochroniarzy („U… uciekać!”), nie przerwała więc starcia: upadek „na sam środek pola bitwy” niczego nie rozstrzyga, a performans pozostaje znakiem charakteru Ryōshū bardziej niż taktycznym posunięciem. Na pytanie [[dante|Dantego]] („Ej, co to miało być?”) [[ryoshu|Ryōshū]] odpowiada jednym słowem: „…Performans.”, [[gregor|Gregor]] dorzuca, że „Dopiero co to wymyśliłaś, co?”, [[sinclair|Sinclair]] szuka dobrej strony („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] ostudza: „…Choć nie wiadomo, jak długo jeszcze.” ([[performans|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
 }}
+
+{{opracowanie
+To „No i tyle. Rąbnął.” jest ważniejsze niż sam upadek: buduje całą scenę na zawiedzionym oczekiwaniu. [[ryoshu|Ryōshū]] sama podała się za artystkę („…Tak wygląda sztuka.”), a jej publiczność — ochroniarze, Grzesznicy i przeciwnicy — dostała jeden huk i ciszę. Komizm wynika stąd, że ceremoniał „performansu” nie znajduje żadnego skutku poza kurzem: nikt nie zostaje ranny, nikt nie ucieka, żyrandol leży „na samym środku pola bitwy” i przeszkadza obu stronom.
+}}
+
+{{opracowanie
+[[gregor|Gregor]] nazywa rzecz po imieniu: „Dopiero co to wymyśliłaś, co?” — czyli akt nie był planem, lecz kaprysem. [[sinclair|Sinclair]] ratuje sytuację pocieszeniem („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] dorzuca ostrzeżenie w tym samym oddechu („…Choć nie wiadomo, jak długo jeszcze.”). Jej zdanie zostaje w mocy na dalszą drogę: cały pierwszy poziom, wygrana i ruletka, rozsypią się równie przypadkowo jak ten żyrandol ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]). Performans Ryōshū jest więc zapowiedzią tego, jak ta wyprawa działa — nie według planu, tylko według cudzego kaprysu i przypadku ([[performans|Performans]]).
+}}
