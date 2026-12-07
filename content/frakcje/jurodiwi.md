@@ -47,3 +47,13 @@ Jurodiwi są jednym z czworga współwłaścicieli kasyna: [[aida|Aida]] wymieni
 {{opracowanie
 Przed [[lodowy-zamek|lodowym zamkiem]] [[sonya|Sonya]] zdradza jeszcze jedną przewagę: „Ja i moi ludzie od dawna znaliśmy skrót, który tu prowadzi. Dowiedzieliśmy się o nim od tutejszych nieuczciwych typów. O miejscu, w którym pogrzebano wielką siłę dla wielkiej sprawy.” — i przyznaje, że Jurodiwi dotarli tylko „w pobliże miejsca”, nie widząc drogi dalej ([[lodowy-zamek|Lodowy zamek]]). Skrót tłumaczy, dlaczego Sonya czeka na miejscu, choć Grzesznicy schodzili kopalnią: dwie drogi do tej samej Gałęzi, jedna przez robotę i krew, druga przez miejscowe układy.
 }}
+
+## Zlecenie z N Corp.
+
+{{opracowanie
+Finał Canto II pokazuje, po czyjej stronie stoi organizacja: [[sonya|Sonya]] melduje się [[hermann|Hermann]] — i to wprost jako wykonawca jej polecenia. „Nie zbeszta mnie pani? Przecież nie wykonałem zadania, które mi pani zleciła.” Hermann nie karze, bo liczy inaczej: „Od besztania Gałąź nie wyrośnie, prawda? Nic nie szkodzi. Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” Jurodiwi są więc ruchem, który ma swoje hasła o uciśnionych i wyzysku — „Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” — a jednocześnie przyjmuje zlecenia od [[n-corp|N Corp.]] i rozlicza się z nich przed jej przedstawicielką. Obie rzeczy nie muszą sobie przeczyć: Hermann chwali go właśnie za to, że „do szczętu wymiotłeś tylu wrogów”, a on odpowiada zdaniem, które spina oba porządki — „pieniądze nigdy nie były moim przyjacielem”.
+}}
+
+{{opracowanie
+Sama rozmowa pokazuje też, jak wyglądała metoda. Hermann mówi o „metodzie, którą pani podsunęła”, a Sonya przyznaje, że pokazał [[rodion|Rodion]] „tamten świat” — „świat ideału, który mnie oczarował” — i że „to nie jest ktoś, kogo da się skusić paroma słowami”. Skrucha jest prawdziwa i bezbronna: „Chyba trochę liczyłem, że jak dawniej pójdzie za mną. Nie, chyba raczej dobrze, że nic się nie zmieniło.” Na koniec Hermann odkłada decyzję: „Wezmę to pod uwagę, kiedy będziemy decydować, co dalej.” — a wcześniej przyznaje, że brała Rodion za kogoś innego: „myślałam, że to jakaś święta, której nie zachwieje nic z zewnątrz… a to taka sama marzycielka jak ty”. Jurodiwi są więc dla N Corp. narzędziem z własnym ogniem — pożytecznym dopóty, dopóki sam chce iść ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[hermann|Hermann]]).
+}}

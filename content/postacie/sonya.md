@@ -49,3 +49,11 @@ Imię Sonya to rosyjska forma imienia Zofia, wywodzącego się od greckiego σο
 {{model
 Imię żeńskie nosi w opowieści mężczyzna — ten sam, który przewodzi [[jurodiwi|Jurodiwym]], ugrupowaniu przywodzącemu na myśl głupców dla Chrystusa ([[jurodiwy|jurodiwi]]). Zestawienie z bohaterką Dostojewskiego współbrzmi z tymi obrazami: mądrość imienia i trwanie przy jednym celu mimo nędzy „rodzinnych stron” to cechy, jakie opowieść przypisuje Sonyi z [[j-corp|J Corp.]]. Skąd wzięło się to miano, opowieść jeszcze nie pokazała — na kartę trafia tylko współbrzmienie, bez dalszych losów bohaterki powieści.
 }}
+
+{{opracowanie
+Po zamku jego droga prowadzi nie do Jurodiwych, a do [[hermann|Hermann]] z [[n-corp|N Corp.]] — i to ona jest zleceniodawczynią zadania: „Nie zbeszta mnie pani? Przecież nie wykonałem zadania, które mi pani zleciła.” Zlecenie dotyczyło [[zlote-galezie|Złotej Gałęzi]] („Gdybyś jeszcze przyniósł Złotą Gałąź, to bym cię nawet pochwaliła.”), a metoda — pokazanie [[rodion|Rodion]] „tamtego świata” — była „metodą, którą pani podsunęła”. Hermann ocenia go bez gniewu, bo ważniejsze jest dla niej, „kto na końcu weźmie do ręki cały pęk” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+}}
+
+{{model pewnosc=60 pytanie="Czy Jurodiwi wiedzą, że ich przywódca pracuje dla N Corp.?"
+Rozmowa w Zaułkach odbywa się bez świadków: Sonya mówi Hermann „pani”, przyjmuje ocenę i tłumaczy się z zadania, a o organizacji mówi w trzeciej osobie. Wcześniej przy stole licytacji i przed zamkiem nie ma ani jednego zdania, które łączyłoby [[jurodiwi|Jurodiwych]] z [[n-corp|N Corp.]] — hasła o wyzysku brzmią szczerze i bez zastrzeżeń. Najpewniej więc zlecenie zna tylko on, ale opowieść nie mówi, kto jeszcze o nim wie ani czy organizacja w ogóle je dostała.
+}}

@@ -89,7 +89,7 @@ Pieśń zamyka kronikę Canto II tak samo, jak zamykała Canto I: nie śpiewa je
 }}
 
 {{opracowanie
-Tekst przyszedł osobnym plikiem, bez podpisu i bez sceny — jak piosenka z zamknięcia Canto I. Różni się od tamtej jednym wersem: Canto I kończyło „Oby mi się udało się uśmiechać” z powtórzonym „się”, a tutaj śpiewa „Oby udało mi się uśmiechać”. Powtórzenie zniknęło, więc obie wersje nie są identyczne — i nie da się orzec, czy to poprawka, czy dwa zapisy tej samej pieśni ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Tekst przyszedł osobnym plikiem, bez podpisu i bez sceny — jak piosenka z zamknięcia Canto I. Obie wersje są tym samym utworem: na dwadzieścia pięć wersów różni je jedno słowo, w wersie o uśmiechu — tam „Oby mi się udało się uśmiechać”, tutaj „Oby udało mi się uśmiechać”. Reszta, od „Stare dni ganiających za cieniami” po „Wszystko dobrze”, stoi bez zmian, więc pieśń wraca w Canto II jako ten sam tekst, a nie nowa pieśń ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 {{model pewnosc=45 pytanie="Czy pieśń mówi głosem Rodion?"
