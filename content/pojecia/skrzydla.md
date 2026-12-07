@@ -62,6 +62,8 @@ W filii okazuje się, że Skrzydłem było też [[g-corp|G Corp.]]. [[gregor|Gre
 
 {{opracowanie
 Objaśnienia spisane dla Kierownika porządkują ustrój Miasta: 26 [[miasto-i-gniazda|Dystryktom i Gniazdom]] odpowiada 26 megakorporacji zwanych Skrzydłami, a każda opiera swoją potęgę na [[osobliwosc|Osobliwości]]. Gdy Skrzydło zostaje złamane, z czasem na jego miejscu wyrasta nowe, lecz w okresie przejściowym za bezpieczeństwo opustoszałego Gniazda „nikt nie ręczy” — co tłumaczy los ludzi z dawnych [[g-corp|G Corp.]] i [[lobotomy-corporation|L Corp.]] (po [[biale-noce-i-ciemne-dni|Białych Nocach i Ciemnych Dniach]] miejsce Skrzydła Gniazda L wciąż pozostaje puste). Oprócz nich w opowieści padły dotąd nazwy [[d-corp|D Corp.]], [[j-corp|J Corp.]] oraz — mimochodem w ustach [[outis|Outis]] — [[n-corp|N Corp.]] ([[dystrykt-10|Dystrykt 10]]; [[wojna-sie-skonczyla|Wojna się skończyła]]).
+
+Piąta nazwa nie ma jeszcze własnej karty, a mówi o hierarchii więcej niż pozostałe: w lustrzanym świecie [[fikser-biura-trzonowiec-yi-sang|Fiksera Biura Trzonowiec]] [[yi-sang|Yi Sang]] wymienia zlecenie „od Skrzydła, od samego R Corp.” — i tłumaczy, co ono znaczy: „Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane.” Skrzydło jest więc nie tylko zarządcą [[gniazda|Gniazda]], ale i najwyższym zleceniodawcą w Mieście: kontrakt od niego to miara, do której dorównują lata pracy biura. R Corp. występuje wyłącznie w tym jednym wspomnieniu — nikt z nim nie rozmawia, nie wiadomo, w którym Gnieździe siedzi ani czym się zajmuje.
 }}
 
 {{opracowanie

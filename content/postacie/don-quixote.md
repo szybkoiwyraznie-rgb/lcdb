@@ -115,6 +115,10 @@ W kasynie zachwyca się automatami („C-cóż to za błyskające machiny?”) i
 {{opracowanie
 Rzuca wyzwanie: „Jeśli o taniec idzie, jam gotowa dać wam lekcję!” — i zostaje odrzucona: „Ta się nie nada”, „W jej ruchach nie ma szczerości”, „Taniec to okno duszy.” Kwituje: „…Wyście, zaiste, nieco nieokrzesani.” ([[sublimacja|Sublimacja]]).
 }}
+{{opracowanie
+W lustrze zjawia się [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]: rekrutka, której „ani razu nie poddano ‘szkoleniu’”, a jednak „od razu tak zatraciła się w doktrynie”, że Młoty z długim stażem zamierają. Jej marzenie sprzed zbroi brzmi jak zdanie z ulubionych opowieści: „Gdyby gdzieś w Mieście istniał sąd, chciałaby spuszczać na zło młot sprawiedliwości… sędziowski młotek.” ([[n-corp|N Corp.]]; [[dzierzaca|Dzierżąca]]).
+}}
+
 
 ## Relacje
 

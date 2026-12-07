@@ -79,6 +79,12 @@ Na poziomie -2 kopalni mierzy halę w dwóch zdaniach: „Kontenery z gładkiego
 {{opracowanie
 W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] wymienia pościg na najkrótszą miarę: „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — a na najstraszniejsze domniemanie odpowiada suchym żarem: „Być może tak byłoby lepiej.”
 }}
+
+{{opracowanie
+W lustrze zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: wykonuje zemsty „punkt po punkcie” z Księgi, a na tłumaczenie sprawcy, że nie wiedział, odpowiada bez wahania: „Twoja niewiedza nie usprawiedliwia szkód, jakie wyrządziłeś Środkowemu Palcowi.” ([[srodkowy-palec|Środkowy Palec]]).
+}}
+
+
 ### Canto III
 
 {{opracowanie

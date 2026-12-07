@@ -127,6 +127,10 @@ Występuje jako „asa w rękawie” drużyny: jej opis, ocenzurowany przez narr
 Traci cierpliwość do liczącego dłużnika: „Gadaj po ludzku, bo będzie P.W.P.P.” — i zaciska dłoń na pochwie miecza ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+W lustrze zjawia się [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południowa Sekcja 6 Stowarzyszenia Seven]]: na pytanie, po co w ogóle siedzi w Seven, odpowiada dwoma słowami — „Nic. Spec.” — i właśnie ta oszczędność zwraca uwagę organizacji, której zasadą jest ‘Asymetria informacji’ ([[stowarzyszenie-seven|Stowarzyszenie Seven]]).
+}}
+
 
 ## Relacje
 

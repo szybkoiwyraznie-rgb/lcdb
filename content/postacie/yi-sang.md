@@ -140,6 +140,10 @@ Prosi o przepis na wiarę: „…Kto ma wiarę, tego serce nie musi spadać w pr
 Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
 }}
 
+{{opracowanie
+W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]] — urzędnik, który „w godzinach pracy nie rozgląda się na boki, tylko pracuje”, a mimo to martwi się: „skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę…”. Jego biuro zdobyło właśnie zlecenie „od Skrzydła, od samego R Corp.”, a przełożoną — „Siostrę” z rozmów — okazuje się [[outis|Outis]], której wyjścia służbowe kończą się pijaństwem ([[biuro-trzonowiec|Biuro Trzonowiec]]).
+}}
+
 
 ## Relacje
 

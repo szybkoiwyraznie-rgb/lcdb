@@ -18,3 +18,7 @@ Biuro [[fikserzy|Fikserów]] z lustrzanego świata, w którym piąta [[tozsamosc
 {{opracowanie
 Biuro właśnie stanęło przed „nadzwyczaj doniosłym” zleceniem: „ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że jego biuro ma już spore uznanie” ([[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]]). Za sprawami biura stoi [[outis|Outis]] jako przełożona Yi Sanga — „w walce jest świetna i zleceń też potrafi nanosić”, choć z jej rozmów „biła nieporadność w prowadzeniu spraw”, a wyjścia służbowe kończą się pijaństwem. Rynek wokół jest chudy, jak mówi samo biuro: „Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.” — biura, które „same szukają pracy” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
+
+{{opracowanie
+Historia pracownika mówi o konkretnym zleceniu, którego nie widać w żadnej rozmowie: Outis wychodzi „na wyjście służbowe”, a przed wyjściem upomina: „Yi Sang, «tamta sprawa», którą przyniosłam przedwczoraj, też już niedługo, więc zanim się do niej zabierzemy, pozamykaj wszystkie zaległe zlecenia.” Sprawa jest więc starsza niż dzień, w którym się nią zajmą, i leży odłogiem, dopóki nie zamkną się drobniejsze kontrakty. Yi Sang odpowiada na to jednym „…Czyż mogłoby być inaczej?” — i wraca do porządkowania dokumentów, czyli do jedynej pracy, którą w biurze widać. Tymczasem nowe zlecenie „od Skrzydła, od samego R Corp.” zmienia rangę biura, ale nie zmienia jego rytmu: „krok po kroku dokładał cegiełkę do cegiełki”, aż „jego biuro ma już spore uznanie”.
+}}

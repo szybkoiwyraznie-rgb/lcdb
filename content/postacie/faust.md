@@ -176,6 +176,10 @@ Nad kontenerami poziomu -2 milczy jednym „…”, a po piosence czyta z hali p
 {{opracowanie
 Na poziomie -3 odwraca miarę lodu: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” — i potwierdza Dantemu, że „jesteśmy blisko Złotej Gałęzi”, choć „odpowiedziała jednak bez entuzjazmu” ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
 }}
+{{opracowanie
+W lustrze zjawia się [[ocalala-pracownica-lobotomy-corporation-faust|Ocalała pracownica Lobotomy Corporation]]: po upadku Skrzydła zostają jej „utracone prawe oko, utraceni koledzy, utracona praca, utracone zaufanie”, a po ulicach chodzi z nadajnikiem i meldunkiem „Zadanie wykonane. Wracam.” Jej pytanie „Kiedy wreszcie zapomną, że pracowałam w upadłym Skrzydle?” dotyka tego, o czym Faust z autobusu nigdy nie mówi ([[lobotomy-corporation|L Corp.]]).
+}}
+
 
 ### Canto III
 
