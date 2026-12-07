@@ -8,6 +8,7 @@ frakcje: [los-mariachis]
 postacie: [rodion, dante, gregor]
 miejsca: [kasyno-najwyzsze-pietro]
 watki: [skarb-u-kresu-piekla]
+konteksty: [piniata]
 tagi: [kasyno, los-mariachis, canto-ii]
 utworzono: 2026-12-05
 ---

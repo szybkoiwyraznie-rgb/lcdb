@@ -10,6 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-04-084-canto-ii-niekochajaca-etap-2-12.md
 postacie: [dante, gregor, heathcliff, don-quixote, effie, saude, ishmael, hong-lu, yi-sang, ryoshu, outis, rodion, meursault, faust, sinclair]
 dzielnice: [dystrykt-10]
 miejsca: [kasyno-poziom-2]
+konteksty: [piniata]
 frakcje: [limbus-company, j-corp, los-mariachis, lcc]
 watki: [skarb-u-kresu-piekla]
 sekcje_analizy:

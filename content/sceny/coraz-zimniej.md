@@ -44,7 +44,7 @@ Faust odpowiedziała jednak bez entuzjazmu (choć może tylko w moich uszach tak
 {{opracowanie
 ### Coraz zimniej
 
-Zejście trwa: na poziomie -3 [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]] [[sinclair|Sinclair]] czuje „Robi się coraz zimniej.” i dopytuje: „Czemu jest tu coraz więcej lodu…?” — a [[faust|Faust]] odwraca miarę: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” [[dante|Dante]] dopowiada wniosek za nią: „…To znaczy, że jesteśmy blisko Złotej Gałęzi… tak?” — i słyszy „Tak, owszem.”, tylko że „Faust odpowiedziała jednak bez entuzjazmu (choć może tylko w moich uszach tak to zabrzmiało)” ([[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). W tym samym oddechu [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] — „Wołała mnie pani?” — i dopytuje: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.”
+Zejście trwa: na poziomie -3 [[kopalnia-pod-kasynem-poziom-3|kopalni pod kasynem]] [[sinclair|Sinclair]] czuje „Robi się coraz zimniej.” i dopytuje: „Czemu jest tu coraz więcej lodu…?” — a [[faust|Faust]] odwraca miarę: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” [[dante|Dante]] dopowiada wniosek za nią: „…To znaczy, że jesteśmy blisko Złotej Gałęzi… tak?” — i słyszy „Tak, owszem.”, tylko że „Faust odpowiedziała jednak bez entuzjazmu (choć może tylko w moich uszach tak to zabrzmiało)” ([[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). W tym samym oddechu [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] — „Wołała mnie pani?” — i dopytuje: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.”
 }}
 
 {{model pewnosc=60 pytanie="Czemu Faust odpowiada bez entuzjazmu?"

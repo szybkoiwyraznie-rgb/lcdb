@@ -6,6 +6,7 @@ rodzaj: syndykat
 dzielnice: [dystrykt-10]
 epizody: [uk, uk-2, porywajacy-taniec, wejscie-zawodniczki, stoj-no, zwyciezca]
 watki: [skarb-u-kresu-piekla]
+konteksty: [piniata]
 tagi: [los-mariachis, kasyno, j-corp, canto-ii]
 utworzono: 2026-12-04
 ---
