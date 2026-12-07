@@ -46,3 +46,7 @@ Trzeci etap prowadzi oddział do samej hali odpraw [[punkt-kontrolny-k-corp|punk
 {{opracowanie
 Etap 3-4 pokazuje, co znaczy Tabu Skrzydła w praktyce: [[faust|Faust]] wykłada przepis („sprawcę wolno zlikwidować bez ostrzegawczego strzału”), [[don-quixote|Don Quixote]] rozpada się na kawałki, a [[vergilius|Vergilius]] ogłasza, że się wyłącza, i zostaje widzem. Canto III przestaje być wyprawą po Złotą Gałąź, a staje się rachunkiem za jeden odruch litości ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]).
 }}
+
+{{opracowanie
+Etap 3-6 domyka walkę w punkcie kontrolnym bez rozstrzygnięcia. Ochrona K Corp. leczy się szybciej, niż Grzesznicy ranią, a [[faust|Faust]] wyjaśnia mechanizm Helapoiesis i mówi wprost, że „w walce nie da się ich pokonać”. [[heathcliff|Heathcliff]] ma dość, [[ryoshu|Ryōshū]] odkłada miecz, [[meursault|Meursault]] stwierdza, że „co się odetnie, to odrasta” — i wtedy przez halę niesie się czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
+}}

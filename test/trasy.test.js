@@ -138,7 +138,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote'], 'filtr N Corp.: tylko Średni Młot');
+  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: Południowa Sekcja 4 i 6');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);

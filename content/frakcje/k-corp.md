@@ -9,7 +9,7 @@ dzielnica: dystrykt-11
 epizody: [gniazdo-k-corp]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault]
 watki: [strefa-za-szklana-sciana]
-pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda]
+pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc]
 tagi: [miasto, skrzydlo, canto-iii]
 utworzono: 2026-12-07
 ---
@@ -38,4 +38,8 @@ Jedyne poszlaki to nazwy: jednostki „Thrombocyte” i „Leukocyte” biorą m
 
 {{opracowanie
 Cena porządku pokazuje się w etapie 3-4, w którym [[don-quixote|Don Quixote]] rozpada się na kawałki. [[faust|Faust]] tłumaczy, że naruszenie Tabu jakiegokolwiek Skrzydła znaczy, iż „sprawcę wolno zlikwidować bez ostrzegawczego strzału”, a K Corp. wykonuje to natychmiast rękami ochrony z hali odpraw. [[vergilius|Vergilius]] zostaje widzem i mówi, co chroni pracowników Skrzydła: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu.” To pierwsza rzecz, którą Skrzydło robi w tej opowieści, zamiast tylko się nazywać — leczy swoich ludzi, zanim jeszcze padnie jedno słowo o tym, czym handluje ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-6 pokazuje Osobliwość Skrzydła w działaniu, bez pośredników. [[faust|Faust]] nazywa technologię po imieniu — „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” — i dodaje, że ochroniarze „dostają zaopatrzenie prosto z Gniazda”, a jedna dawka „działa bardzo długo”. Wniosek brzmi jak wyrok: „Można by powiedzieć, że w walce nie da się ich pokonać.” Grzesznicy przekonują się o tym na własnej skórze: [[ryoshu|Ryōshū]] odkłada miecz, [[heathcliff|Heathcliff]] wyzywa „najbardziej bezsensowną rzecz na świecie”, a [[meursault|Meursault]] stwierdza, że „co się odetnie, to odrasta” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}

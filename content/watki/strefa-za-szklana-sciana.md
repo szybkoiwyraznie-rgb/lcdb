@@ -5,11 +5,11 @@ tytul: Strefa za szklaną ścianą
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [don-quixote, rodion, vergilius, ishmael, heathcliff, dante]
-sceny: [code-purple, tabu]
+sceny: [code-purple, tabu, pociski-hp]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
 frakcje: [limbus-company]
-pojecia: [tabu-miasta]
+pojecia: [tabu-miasta, osobliwosc]
 tagi: [canto-iii, k-corp, granica]
 utworzono: 2026-12-07
 ---
@@ -34,4 +34,8 @@ Tłum nie jest aresztowany — siedzi, czeka i nikt go nie pilnuje poza strażni
 
 {{opracowanie
 Cena za spojrzenie na drugą stronę szyby spada w następnej scenie. [[don-quixote|Don Quixote]] nie zdążyła niczego zmienić — za jej „Uwolnij tych ludzi!” ochroniarze wychodzą na Halę Obiegu i rozbierają ją na kawałki, a [[faust|Faust]] tłumaczy, że tak właśnie kończy się naruszenie Tabu Skrzydła. Szklana ściana zostaje więc tam, gdzie była, a widok za nią kosztował drużynę pierwszą krew ([[tabu|Tabu]]).
+}}
+
+{{opracowanie
+Walka, która wybuchła po tym zdaniu, nie odmienia losu ludzi za szybą. Etapy 3-5 i 3-6 toczą się w tej samej hali, a ochrona leczy się szybciej, niż Grzesznicy ranią — „Co się odetnie, to odrasta” — więc nikt nawet nie zbliża się do szklanej ściany. Kiedy walka staje w miejscu i [[faust|Faust]] przyznaje, że ochroniarzy „w walce nie da się pokonać”, przez halę niesie się czyjś śmiech, a narrator notuje tylko, że był „wesoły ponad wszelką miarę” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}

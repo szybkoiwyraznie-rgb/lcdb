@@ -6,7 +6,7 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp]
 etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
@@ -46,9 +46,13 @@ Etap 3-4 to już nie odprawa, ale cena. [[faust|Faust]] mówi bez osłonek, co z
 ## Przeciwnicy
 
 {{opracowanie
-Etap 3-4 zastaje Grzeszników otoczonych ochroną [[punkt-kontrolny-k-corp|punktu kontrolnego]]. Na przyjezdnych wychodzą [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojni ochroniarze punktu kontrolnego K Corp.]] i [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarze punktu kontrolnego K Corp.]], a w trakcie walki dochodzi ich wsparcie. To ochroniarze Skrzydła, nie zbiry z Zaułków: ciosy nazywają się Szturm, Pacyfikacja i Obezwładnienie celu, a każdy z nich leczy się Pociskami HP — tym, co [[vergilius|Vergilius]] nazwał [[vergilius|Vergilius]] wskazał Dantemu na odchodnym ([[tabu|Tabu]]; [[k-corp|K Corp.]]; [[osobliwosc|Osobliwość]]).
+Etap 3-4 zastaje Grzeszników otoczonych ochroną [[punkt-kontrolny-k-corp|punktu kontrolnego]]. Na przyjezdnych wychodzą [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojni ochroniarze punktu kontrolnego K Corp.]] i [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarze punktu kontrolnego K Corp.]], a w trakcie walki dochodzi ich wsparcie. To ochroniarze Skrzydła, nie zbiry z Zaułków: ciosy nazywają się Szturm, Pacyfikacja i Obezwładnienie celu, a każdy z nich leczy się Pociskami HP — tym, co [[vergilius|Vergilius]] nazwał Osobliwością K Corp. ([[tabu|Tabu]]; [[k-corp|K Corp.]]; [[osobliwosc|Osobliwość]]).
 }}
 
 {{opracowanie
 Etap 3-5 („Tabu 2”) to dalszy ciąg tego samego starcia i osobnej fabuły nie ma — walkę dokumentuje zestawienie. Do Spokojnych i Milczących dochodzą dwaj nowi: [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|Niewzruszony ochroniarz punktu kontrolnego K Corp.]], który zasłania się Osłoną, i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|Niezawodny ochroniarz punktu kontrolnego K Corp.]], który wznosi Zaporę. Obaj leczą się Pociskami HP, więc przewaga, o której mówił przewodnik, obraca się przeciw Grzesznikom, dopóki nie przebiją leczenia ([[tabu|Tabu]]).
+}}
+
+{{opracowanie
+Etap 3-6 wraca do tej samej czwórki i kończy się bez rozstrzygnięcia. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] tłumaczy, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i w walce ochroniarzy Skrzydła „nie da się pokonać”. Zwrotkę przynosi dopiero czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]).
 }}

@@ -7,7 +7,7 @@ dzielnica: dystrykt-11
 frakcja: k-corp
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
 watki: [strefa-za-szklana-sciana]
-pojecia: [tabu-miasta, skrzydla]
+pojecia: [tabu-miasta, skrzydla, osobliwosc, technologia]
 tagi: [canto-iii, k-corp, granica]
 utworzono: 2026-12-07
 ---
@@ -32,4 +32,8 @@ Szklana ściana nie jest murem więziennym — po obu stronach stoją kolejki, a
 
 {{opracowanie
 Hala ma też drugie życie — pole bitwy. W etapie 3-4, po alarmie z poprzedniej sceny, strażnicy zaciskają krąg, [[don-quixote|Don Quixote]] rozpada się na kawałki pod pierwszym ciosem, a [[vergilius|Vergilius]] odchodzi od walki i opiera się o ścianę. Punkt kontrolny przestaje być kontrolą, a staje się maszyną do wyrównywania rachunków: urzędnik ogłasza przepis, ochrona go wykonuje, a jedyną pociechą dla przyjezdnych jest wskazówka, że rany ochroniarzy goją się w okamgnieniu ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+Etap 3-6 zamienia halę w młyn: ochrona punktu kontrolnego leczy się w trakcie walki Pociskami HP, więc każda rana wraca. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] wyjaśnia, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i że ochroniarzy Skrzydła „w walce nie da się pokonać”. To ta sama hala, w której urzędnik ogłaszał „Code Purple” — tylko teraz jej porządek widać nie w przepisie, a w ciele ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}

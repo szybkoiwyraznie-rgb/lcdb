@@ -189,9 +189,14 @@ Na pytanie o wzorzec wypraw odpowiada najpierw jak obserwatorka: „…Mówi pan
 
 {{opracowanie
 Na punkcie kontrolnym daje drugą, krótszą drogę przez odprawę: „Gdyby ktoś nie był w stanie tego zapamiętać, niech lepiej trzyma język za zębami.” — „Wystarczy po prostu pokazać legitymację pracowniczą.” Gdy [[dante|Dante]] boi się donosu, nie robi nic. Na alarm „Code Purple” potwierdza odczytanie [[yi-sang|Yi Sanga]] jednym zdaniem: „Zapewne mowa o nich. Pasuje do K Corp.” ([[code-purple|Code Purple]]).
+}}
 
 {{opracowanie
 W etapie 3-4 Faust mówi krótko i bez złagodzeń: „Naruszenie Tabu jakiegokolwiek Skrzydła oznacza…”, a gdy [[don-quixote|Don Quixote]] rozpada się na kawałki pod ciosem, kończy zdanie: „…że sprawcę wolno zlikwidować bez ostrzegawczego strzału.” Dante czyta jej twarz, nie słowa — „Skoro Faust, która zwykle mówi, patrząc gdzieś w pustkę, spogląda komuś prosto w oczy, to znaczy, że palnąłem coś wyjątkowo niemądrego” ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+W etapie 3-6 mówi to, czego nikt nie chce usłyszeć: ochrona punktu kontrolnego leczy się „Helapoiesis”, technologią, która „nieustannie uzupełnia utracone komórki ciała”, a jedna dawka „działa bardzo długo”, bo ochroniarze „dostają zaopatrzenie prosto z Gniazda”. Wniosek wypowiada bez wahania — „Można by powiedzieć, że w walce nie da się ich pokonać.” — i dopiero wtedy, gdy „nawet Faust pokręciła głową”, walka naprawdę staje w miejscu. Chwilę wcześniej przypomina własne ostrzeżenie: „Zadzieranie ze Skrzydłem nie ma sensu.” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}
 
 ## Relacje

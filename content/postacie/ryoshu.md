@@ -137,6 +137,10 @@ W lustrze zjawia się [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południ
 
 {{opracowanie
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] zgłasza się po nią [[vergilius|Vergilius]]: „I jeszcze jedno, Ryōshū. Zgaś papierosa, zanim się odezwiesz.” — a ona odpowiada z kamienną miną: „…Nie podnosiłam ręki.” Gdy [[ishmael|Ishmael]] powtarza formułkę do wykucia, grozi jej i urzędnikowi „R.Z.E.Ź.” — bez pośpiechu, jakby to była zwykła uwaga ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Walka z ochroną K Corp. jest dla niej nie do zniesienia, bo tnie na darmo: „Tniesz i tniesz, a rana zrasta się, zanim zdąży porządnie popłynąć krew. Dla Ryōshū nie mogło być gorszej walki.” Odkłada więc miecz i wymachuje samą pochwą „z kwaśną miną, najbardziej udręczoną, jaką u niej kiedykolwiek widziałem”, mamrocząc tylko: „Taak… Bywa i taka sztuka…” ([[pociski-hp|Pociski HP]]).
 
 ## Relacje
 

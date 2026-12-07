@@ -161,6 +161,10 @@ W etapie 3-2 zarzuca [[ryoshu|Ryōshū]] zbytnią ciekawość: „Co jest? Czemu
 
 {{opracowanie
 Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] widzi to, co zwykle: nierówność i czyjś interes. „Jakie tam tabu może złamać biedota? Chyba tylko takie, że nie wsunęła komu trzeba dość kasy pod stołem.” — mówi zadowolony, że pierwszy raz udało mu się dopiec [[ishmael|Ishmael]]. Na alarm odpowiada radą prostą jak zawsze: „…Trzeba było jej rozwalić łeb, wsadzić do worka na zwłoki i tak przenieść.” ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+W etapie 3-6 pierwsza pęka jego cierpliwość, „i tak wisząca na włosku”, gdy śmiertelne rany ochrony K Corp. goją się po jednym pocisku. Wybucha wprost: „Mam dość! Robimy najbardziej bezsensowną rzecz na świecie! Kapujecie?!” Nikt się z nim nie spiera — [[faust|Faust]] przypomina tylko, że „zadzieranie ze Skrzydłem nie ma sensu”, a [[rodion|Rodion]] dodaje ironicznie, że „ten bezsens będzie widać tak na bieżąco” ([[pociski-hp|Pociski HP]]).
 
 ## Relacje
 

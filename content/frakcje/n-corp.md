@@ -4,10 +4,10 @@ slug: n-corp
 tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
-postacie: [outis, yuri, don-quixote]
+postacie: [outis, yuri, don-quixote, rodion, faust]
 epizody: [etap-filia-d-02]
 watki: [wojna-gniazd]
-pojecia: [skrzydla, dzierzaca]
+pojecia: [skrzydla, dzierzaca, tozsamosci]
 tagi: [miasto]
 utworzono: 2026-12-03
 ---
@@ -39,4 +39,12 @@ Outis zestawia z N Corp. gest Yuri, która w środku zagrożenia zbiera bezużyt
 
 {{opracowanie
 Lustro pokazuje wnętrze korporacji w działaniu: Fanatyk N Corp. służy jako Młot — Średni, Mały albo Wielki — pod rozkazami Surowego i Dostojnego Inkwizytora („Koniec odpoczynku. Średnie i Małe Młoty, zbiórka w dotychczasowym szyku.”, „Trzeci Młot, naprzód o dwie przecznice. Wyczyścić teren.”). Doktrynę spina [[dzierzaca|Dzierżąca]]: „Zbyt wiele zła na tym świecie… Dzierżąca nie nadąży sama oczyścić go całego, przeto jej pomagam.” — a „zło przebijamy gwoźdźmi, by Dzierżąca mogła się nim posłużyć jako narzędziem, co utoruje drogę sprawiedliwości…”. Konserwy i szkolenia są miarą stażu; rekrutka, która „ani razu” nie kosztowała obu, zatraciła się w doktrynie najbardziej ze wszystkich — [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]: „Podobno najstraszniejsi są ci, którzy wierzą, że zawsze mają rację…”
+}}
+
+{{opracowanie
+Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to [[rodion|Rodion]], która „całe życie usilnie udawała, że nie czuje smrodu, który bije z ulic”, dopóki nie spotkała Dzierżącej. Stopień zawdzięcza pobożności („Bo byłam najpobożniejsza spośród Małych!”), a pierwszą noc w nowej roli wspomina jako oczyszczenie rodzinnego miasta: „Tej nocy mieszkańcy Zaułków zmienili się w wieże z trupów.” Obie Tożsamości — Średni Młot [[don-quixote|Don Quixote]] i Średni Młot Rodion — powtarzają ten sam werset: „Ale z tobą postanowię przymierze moje” (Rozdział 6, wiersz 18) ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]; [[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+Młoty dzielą się na Małe, Średnie i Wielkie, a nad nimi stoją Surowy i Dostojny Inkwizytor; Rodion mówi o sobie jako o tej „stopień wyżej od Małych”. Dzierżąca nie wydaje rozkazów wprost — wystarczy jej głos: „Dzierżąca… Ponieważ Dzierżąca tego pragnie…” — i to on „zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem”. Protezy uważa zaś za coś, czego nie da się usprawiedliwić: „A co ma zrobić ktoś, komu odcięto rękę? … skoro ją odcięto, trzeba rozkoszować się bólem tej chwili.” ([[dzierzaca|Dzierżąca]]).
 }}

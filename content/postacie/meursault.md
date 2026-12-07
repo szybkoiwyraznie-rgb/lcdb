@@ -93,6 +93,10 @@ Obserwuje Sinclaira jak zawsze od liczb: „Zbladł. Obserwuje się też hiperwe
 
 {{opracowanie
 Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] liczy to, co da się policzyć: „Dużo uzbrojonych strażników. Trzy razy więcej niż tutaj.” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+W etapie 3-6 zamyka bezradność walki dwoma zdaniami, bez jednego zbędnego słowa: „Co się odetnie, to odrasta. Trudno prowadzić walkę.” Gdy [[heathcliff|Heathcliff]] wybucha, on już wie, że to nie zmęczenie, tylko mechanizm ([[pociski-hp|Pociski HP]]).
 
 ## Relacje
 
