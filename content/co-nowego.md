@@ -1,3 +1,11 @@
+## 2026-12-07 — Szklana ściana i Code Purple
+
+Na [[punkt-kontrolny-k-corp|punkcie kontrolnym K Corp.]] [[vergilius|Vergilius]] każe wykuc na pamięć jedno zdanie: „Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.” Broń przechodzi bez pytania, zegarowa głowa Kierownika jest „klasyfikowana nie jako broń, tylko jako proteza”, a [[don-quixote|Don Quixote]] trzyma rękę w górze tak długo, aż przewodnik ustąpi — i pyta o jedyną rzecz, której nikt nie wyjaśnił: „Czemuż służy owa szklana ściana?” Za nią, na drugiej połowie hali, siedzi na podłodze tłum ludzi z [[zaulki|Zaułków]]; [[rodion|Rodion]] mówi wprost, że to „strefa dla ludzi z Zaułków”, a Vergilius ucina: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” ([[code-purple|Code Purple]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+
+Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu — „Przybyłam, by słabym wolność przynieść!” — i nie woła o uwolnienie zatrzymanych. Urzędnik ogłasza „Code Purple” i „Naruszenie Tabu K185 na miejscu”, wzywa „Thrombocyte”, a stalowe drzwi zamykają się z łoskotem. [[yi-sang|Yi Sang]] rozkłada wezwanie na greckie człony: płytki krwi i białe krwinki ([[tabu-miasta|Tabu Miasta]]; [[don-kichot|Don Kichot]]).
+
+Dantemu przybywa w zapiskach mały słownik Miasta: [[syndykaty|Syndykaty]] — „niemal każda grupa działająca razem to Syndykat” — [[zaulki|Zaułki]], w których „wszędzie są tak samo kręte, tak samo poplątane i tak samo ponure”, i [[technologia|Technologia Miasta]], obejmująca „od dwóch zazębionych kół zębatych po zaglądanie w lustro i nakładanie Tożsamości”.
+
 ## 2026-12-07 — Ta sama fabryka, dwie groźby
 
 Istota, która wyszła z kontenerów w Wesołej piosence, woła „Chcesz w łeb? Boleśnie?” i śpiewa „Ale frajda!!!”, a w Montowni podzespołów staje „Chcesz oberwać? Boleśnie?” — obie noszą dopisek „Siła w tobie już jest?”. Karta stawia je obok siebie i pyta, czy to jedna istota fabryki ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]; [[wesola-piosenka|Wesoła piosenka]]; [[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem, poziom -2]]).
