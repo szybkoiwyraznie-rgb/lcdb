@@ -1,3 +1,7 @@
+## 2026-12-07 — Żetony nie uciszają niepokoju
+
+Na pokładzie [[mephistopheles|Mephistophelesa]] [[rodion|Rodion]] przerywa rozmowę o Sonyi żetonami z kasyna i prośbą o stek, lecz pod szerokim uśmiechem jej spojrzenie „drżało od jakiegoś głębokiego niepokoju”. Gdy pyta „…ja to wymiatam, co?”, zwycięstwo nie brzmi już jak odpowiedź na wszystko ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+
 ## 2026-12-06 — Zwolnienie i Barwny Fikser
 
 Droga do Gniazdo K Corp. zaczyna się od przyłapania przewodnika na słowie: [[gregor|Gregor]] słyszał o „Zaułkach Dystryktu 11”, a cel brzmi „Gniazdo K Corp.” — „Rzadko mi się zdarza przejęzyczyć.” ([[kontrola|Kontrola]]). Wiz nie ma nikt, ale jest „zwolnienie”: „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” — jak udziałowiec z H Corp., który osobiście odwiedził rodzeństwo [[hong-lu|Hong Lu]] po „czerwony paszport”. Nieproszonych gości przy autobusie oddział załatwia po drodze, a na punkcie kontrolnym [[vergilius|Vergilius]] zabrania rozrób słowami „porzućcie wszelką nadzieję” — i wysiada z Grzesznikami pierwszy raz od Prologu: „Bo to jest Gniazdo, Dante.” [[sinclair|Sinclair]] pochlipywa w kolejce, uspokajany szeptami.
