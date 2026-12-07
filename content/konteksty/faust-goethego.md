@@ -57,3 +57,17 @@ Imię diabła z dramatu nosi tu autobus. Faust wyjaśnia, że Mephistopheles to 
 {{model
 W dramacie Mefistofeles służy Faustowi na mocy paktu i ma za to swoją cenę. Tu Faust nie wezwała Mefistofelesa, tylko go zbudowała. Autobus wozi ją i pozostałych Grzeszników, a w zamian trzeba go karmić ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
+
+## Pakt i zapis
+
+{{kwerenda
+Faust Goethego zawiera pakt z Mefistofelesem w formie pisemnej: uczony zobowiązuje się oddać duszę, jeśli choć raz powie do chwili „trwaj, jesteś piękna”. Wcześniej, w scenie studium, bezskutecznie próbuje przetłumaczyć pierwsze zdanie Ewangelii Jana — *In principio erat Verbum* — i kolejno zastępuje „Słowo” przez „Sens”, a potem „Moc”; zanim skończy, ma w ręku własną wersję tekstu. {{zrodlo tytul="Faust (Goethe) — Wikipedia" adres="https://en.wikipedia.org/wiki/Faust_(Goethe)" data="2026-12-07"}}
+}}
+
+{{opracowanie
+Biuro Trzonowiec z lustrzanego świata [[fikser-biura-trzonowiec-yi-sang|Yi Sanga]] stoi na tym samym geście: „By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt” — „prosty układ między dwiema stronami”. W Mieście pakt nie potrzebuje szatana, wystarczy pióro i podpis, a zobowiązanie ma moc samą w sobie. Podobny ruch robi [[don-quixote|Don Quixote]] w [[sredni-mlot-n-corp-don-quixote|Średnim Młocie]]: nosi przy sobie odpis „słów, które zostawiła Dzierżąca”, bo „w księdze nie mogłabym przecież wszędzie nosić przy sobie” oryginału, i czyta z niego „Rozdział 6, wiersz 18”. Faust Goethego przepisywał Ewangelię na własną rękę; te dwie postaci przepisują na własną rękę święte teksty swoich światów ([[biuro-trzonowiec|Biuro Trzonowiec]]; [[dzierzaca|Dzierżąca]]).
+}}
+
+{{model
+Wspólny jest sam mechanizm: tekst, który zobowiązuje, i człowiek, który go podpisuje albo przepisuje — z pełną wiarą, że od tej chwili jest związany. Różnica jest w tym, kto go rozlicza. Faust ma Mefistofelesa i piekło, Yi Sang ma przełożoną i drobniejsze kontrakty, Don Quixote — własny wyrok. Opowieść nie mówi, czy któryś z tych zapisów ma moc taką jak pakt niemieckiego uczonego; zostaje przy kształcie gestu.
+}}

@@ -84,3 +84,13 @@ W pieśni XV wędrowiec spotyka swojego dawnego nauczyciela, Brunetta Latiniego,
 {{opracowanie
 Właśnie tymi obrazami posługuje się [[faust|Faust]]. Pierwsze, co mówi do Dantego, to „nie chybi pan portu chwały”, a hasłem [[kontrakt-z-dantem|kontraktu]] staje się „Idź za swoją gwiazdą”. W poemacie to rada nauczyciela dla ucznia; w lesie te same słowa zawiązują więź między Dantem a przybyszami z [[mephistopheles|autobusu]]. Zestawia się z nimi także pytanie [[pantera|Pantery]], „gdzie jest twoja gwiazda” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
+
+## Przewodnik, który się sprzeciwia (Piekło, pieśń XXX)
+
+{{kwerenda
+W trzydziestej pieśni *Piekła* Dante spotyka mistrza Adama z Brescii, który za fałszowanie monet został spalony na stosie. Wędrowiec słucha jego opowieści z ciekawością, a Wergiliusz karci go ostro — „Or pur mira, che per poco è che teco non mi riso” („A teraz patrz, bo o mało nie zacznę się z tobą śmiać”) — i przypomina, że nie wolno litować się nad potępionymi. Dante milknie ze wstydu, a przewodnik pozwala mu mówić dalej dopiero po chwili. {{zrodlo tytul="Inferno, Canto XXX — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-xxx" data="2026-12-07"}}
+}}
+
+{{opracowanie
+[[vergilius|Vergilius]] z kroniki robi to samo, tylko w drugą stronę: zamiast karcić ciekawość, sam ją zgłasza. Po powrocie z [[filia-j-03|Filii J-03]] mówi: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — i to jemu przerywa [[rodion|Rodion]], a nie on przerywa Kierownikowi. Różnica jest znacząca: Wergiliusz z poematu pilnuje, żeby wędrowiec nie litował się nad potępionymi, a Wergilius z autobusu chce wiedzieć, o co naprawdę chodziło człowiekowi, którego właśnie zostawił w lodzie. Obaj traktują „zamiary” jako rzecz do ustalenia, ale pierwszy jako granicę, drugi jako otwarte pytanie ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
+}}
