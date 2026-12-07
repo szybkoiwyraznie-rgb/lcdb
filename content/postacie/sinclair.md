@@ -10,7 +10,7 @@ miejsca: [mephistopheles]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [enkefalina]
-konteksty: [demian]
+konteksty: [demian, sublimacja-psychologia]
 tagi: [grzesznicy, mapa]
 utworzono: 2026-11-27
 ---

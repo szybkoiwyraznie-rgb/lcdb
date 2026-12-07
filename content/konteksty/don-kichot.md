@@ -15,8 +15,12 @@ utworzono: 2026-11-29
 
 ## Opis
 
+{{kwerenda
+*Przemyślny szlachcic Don Kichot z Manchy* (hiszp. *El ingenioso hidalgo don Quijote de la Mancha*) to powieść Miguela de Cervantesa, wydana w dwóch częściach w latach 1605 i 1615. Bohater, ubogi szlachcic z La Manchy, po lekturze romansów rycerskich obwołuje się błędnym rycerzem i wyrusza w świat „bronić pokrzywdzonych”, a wiatraki bierze za olbrzymów. Imię Don Kichota stało się przysłowiowe dla idealisty, który widzi świat takim, jakim jest w książkach. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-07"}}
+}}
+
 {{model
-Powieść Miguela de Cervantesa (część pierwsza 1605, druga 1615) o ubogim szlachcicu z La Manchy. Naczytał się romansów rycerskich, uznał się za błędnego rycerza i wyruszył w świat bronić pokrzywdzonych. Dosiada wychudzonej szkapy, którą nazwał Rosynantem, a wiatraki bierze za olbrzymów. Imię Don Kichota stało się symbolem idealisty, który widzi świat takim, jaki jest w książkach.
+Z tej powieści opowieść wzięła przede wszystkim rycerski język Grzesznicy i jej wiarę w „Fiksera sprawiedliwości” — nie zaś fabułę samego Don Kichota, której kronika nie opowiada.
 }}
 
 ## Rosynant

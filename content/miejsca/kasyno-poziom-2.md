@@ -6,6 +6,7 @@ rodzaj: miejsce
 dzielnica: dystrykt-10
 frakcja: los-mariachis
 watki: [skarb-u-kresu-piekla]
+konteksty: [sublimacja-psychologia]
 tagi: [kasyno, los-mariachis, canto-ii]
 utworzono: 2026-12-04
 ---
