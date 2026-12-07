@@ -47,3 +47,17 @@ Starając się w miarę możności nie deptać żałosnych szczątków szefa Eki
 {{opracowanie
 W Etapie 2-19 zwycięska drużyna wsie tu do windy: „Starając się w miarę możności nie deptać żałosnych szczątków” [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], zjeżdża „do podziemi” — do [[kopalnia-pod-kasynem-poziom-1|kopalni poziomu -1]]. W drodze [[rodion|Rodion]] wyjawia, że wygrała bez [[moc-zyczen|Moc Życzeń]] ([[kawalek-papieru|Kawałek papieru]]).
 }}
+
+## Reguły stołu
+
+{{opracowanie
+Zanim ktokolwiek siada, [[aida|Aida]] odczytuje reguły i to one nadają sens temu, co dzieje się później. Po pierwsze: „W trakcie gry żadnych sztuczek. Kogo złapią, ten od razu odpada.” Po drugie: „nie wolno też używać niczego, co ma związek z [[moc-zyczen|Moczą Życzeń]].” Po trzecie: „Gramy w sumie trzy partie, wygrywa ten, kto zgarnie najwięcej żetonów.” — a nagrodą jest zjazd windą: „Zwycięzca zjedzie stąd windą do podziemi, gdzie jest Złota Gałąź.” ([[rola-szefa|Rola szefa]]).
+}}
+
+{{opracowanie
+Druga reguła jest najważniejsza dla całej rozgrywki, bo to ona czyni trik [[rodion|Rodion]] ryzykiem, a nie oszustwem bez stawki. Gdyby wolno było grać Mocą Życzeń, naklejka z lombardu rozstrzygnęłaby wszystko w jednej partii. Skoro nie wolno, Rodion rozgrywa stół bez niej i mówi o tym wprost dopiero przy windzie: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). Zakaz obejmuje więc nie tylko sam przedmiot, ale i całą jego obietnicę — dlatego złapanie z naklejką przy nadgarstku jest równoznaczne z odpadnięciem.
+}}
+
+{{opracowanie
+Trzeciej regule podporządkowana jest dramaturgia sali: „trzy partie” znaczą trzy rozdania napięcia, a ostatnie z nich to „va banque” — cała stawka naraz. [[aida|Aida]] prowadzi grę jak gospodarz, nie jak gracz, i pilnuje, by przegrany odchodził natychmiast: „Dla przegranych jesteśmy wyrozumiali, ale z kimś, kto strzelił kulą w płot, trzeba obejść się stanowczej.” — co w praktyce oznacza prasę ze złomowiska ([[va-banque|Va banque]]).
+}}

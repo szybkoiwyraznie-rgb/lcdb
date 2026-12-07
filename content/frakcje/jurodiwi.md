@@ -37,3 +37,13 @@ Po kresie zamku organizacja dostaje ocenę od obu stron. Z jednej strony zamek k
 {{opracowanie
 Z głosem z okolicy przy stole licytacji o [[zlote-galezie|Złotą Gałąź]] zjawia się wreszcie twarz: [[sonya|Sonya]], który „dalej przewodzisz Jurodiwym” ([[rola-szefa|Rola szefa]]). Z jego rozmów wychodzi, że [[rodion|Rodion]] „nagle odeszła” z organizacji, a hierarchia hasła idzie głębiej niż redystrybucja: „Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” — i pieniędzy są niewystarczające, bo „Złota Gałąź potrafi o wiele więcej, Rodia.”. W prasie ze złomowiska wraca stara rozmowa o „proletariuszach”, których „musimy się zjednoczyć, obalić klasę panującą i zbudować nowe społeczeństwo” ([[va-banque|Va banque]]). Przegrana Rodion przyjmowana jest bez sprzeciwu: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — odszedł „i już nie wrócił” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
 }}
+
+## Czwartka przy stole i skrót do zamku
+
+{{opracowanie
+Jurodiwi są jednym z czworga współwłaścicieli kasyna: [[aida|Aida]] wymienia przy stole „Sonya, Aida, Ekipa Tieqiu i… podejrzana, ale pewna siebie pełnomocniczka szefa gangu Tingtang” ([[rola-szefa|Rola szefa]]). Organizacja, która w Zaułkach nasyła zbirów po haracze, siedzi więc przy tym samym stole co gangi i syndykaty — i to jest miara, jak bardzo odeszła od „pomagania ludziom na ulicy”, o czym [[rodion|Rodion]] mówi w konfesjonale.
+}}
+
+{{opracowanie
+Przed [[lodowy-zamek|lodowym zamkiem]] [[sonya|Sonya]] zdradza jeszcze jedną przewagę: „Ja i moi ludzie od dawna znaliśmy skrót, który tu prowadzi. Dowiedzieliśmy się o nim od tutejszych nieuczciwych typów. O miejscu, w którym pogrzebano wielką siłę dla wielkiej sprawy.” — i przyznaje, że Jurodiwi dotarli tylko „w pobliże miejsca”, nie widząc drogi dalej ([[lodowy-zamek|Lodowy zamek]]). Skrót tłumaczy, dlaczego Sonya czeka na miejscu, choć Grzesznicy schodzili kopalnią: dwie drogi do tej samej Gałęzi, jedna przez robotę i krew, druga przez miejscowe układy.
+}}

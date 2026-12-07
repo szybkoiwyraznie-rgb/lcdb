@@ -15,8 +15,8 @@
 
 ## Etapy
 
-- [ ] **Etap 0** — roadmapa, aktualizacja PR, baseline (długości, kwerendy).
-- [ ] **Etap 1 — encyklopedie (067, 070, 073, 076, 079, 082, 083, 089, 090).** Dziewięć krótkich archiwów, które są *głosem firmy* o świecie: Miasto i Gniazda, Skrzydła, L Corp., Złote Gałęzie, Anomalie, E.G.O, Enkefalina, Fikserzy, Stowarzyszenia i biura. Sprawdzić, czy każde zdanie znalazło miejsce na karcie i czy karty nie mówią więcej, niż encyklopedia. Uzupełnić karty pojęć i relacje między nimi.
+- [x] **Etap 0** — roadmapa, aktualizacja PR, baseline (długości, kwerendy).
+- [x] **Etap 1 — encyklopedie (067, 070, 073, 076, 079, 082, 083, 089, 090).** Dziewięć krótkich archiwów, które są *głosem firmy* o świecie: Miasto i Gniazda, Skrzydła, L Corp., Złote Gałęzie, Anomalie, E.G.O, Enkefalina, Fikserzy, Stowarzyszenia i biura. Sprawdzić, czy każde zdanie znalazło miejsce na karcie i czy karty nie mówią więcej, niż encyklopedia. Uzupełnić karty pojęć i relacje między nimi.
 - [ ] **Etap 2 — Canto II 2-1 do 2-5 (055, 057, 060, 062, 065 + przeciwnicy 058, 063, 066).** Kasyno, lombard, pierwsze wejście, Tingtangowie, Dział Sprzątania. Kto wchodzi do kroniki, czego się dowiadujemy o J Corp. i o zasadach kasyna.
 - [ ] **Etap 3 — Canto II 2-6 do 2-12 (068, 071, 074, 077, 080, 084 + przeciwnicy i wskazówki).** Wnętrze kasyna, piętra, gry, kopalnia pod kasynem.
 - [ ] **Etap 4 — Canto II 2-13 do 2-18 (087, 091, 094 + przeciwnicy).** Finał kasyna, lodowy zamek, przeszłość Rodion.
@@ -28,4 +28,5 @@
 
 ## Postęp
 
-(zapisywany na bieżąco)
+- **Etap 0** — notatka z lektury `docs/audits/2026-12-07-audyt-petla-2-0.md`: 20 luk rozpisanych, 12 wybranych do naprawy.
+- **Etap 1** — sześć kart pojęć uzupełnionych (Skrzydła, Miasto i Gniazda, L Corp., Anomalie, Fikserzy, Stowarzyszenia i biura). Commit `fca070f`.

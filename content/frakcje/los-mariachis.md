@@ -24,3 +24,13 @@ Zasad uśmiechu nie tłumaczą — ich uwaga obraca się za to głośniej ku tem
 {{opracowanie
 Etap 2-12 dopowiada kult sali: „Taniec to okno duszy” i „Bez czystego, przejrzystego serca nic nie traci sensu tak jak taniec”; to on odrzuca lekcję [[don-quixote|Don Quixote]] („Ta się nie nada”, „W jej ruchach nie ma szczerości”), grozi szlochającemu gościowi „imprezą z gościem w roli piniaty” i wykrzyka „Doskonałość!” po tańcu Sinclaira. Wyższe piętro ostrzega: „z tymi na górze się nie dogadacie. Oni nie mają pojęcia o zabawie.” ([[sublimacja|Sublimacja]]).
 }}
+
+## Czwartka przy stole
+
+{{opracowanie
+Na [[kasyno-najwyzsze-pietro|najwyższym piętrze]] okazuje się, że Los Mariachis są jednym z czterech współwłaścicieli kasyna. [[aida|Aida]] wymienia „czworo z prawem do wspólnej licytacji kasyna: Sonya, Aida, Ekipa Tieqiu i… podejrzana, ale pewna siebie pełnomocniczka szefa gangu Tingtang” ([[rola-szefa|Rola szefa]]). Mariachis dzierżą więc [[kasyno-poziom-2|drugi poziom]] nie jako najemna ochrona, lecz jako współwłaściciele: to wyjaśnia, dlaczego na ich piętrze „hazard jest wyłącznie dla zabawy” — gospodarz, który każe gościom tańczyć, rządzi u siebie, a nie pilnuje cudzego ([[sublimacja|Sublimacja]]).
+}}
+
+{{opracowanie
+Aida reprezentuje ich przy stole jako jedyna osoba z organizacji, która mówi. Po przegranej nie zgadza się z werdyktem i sięga po ludzi — „Skoro przyprowadziłaś przyjaciół, to ja też przedstawię wam paru moich.” — a na zarzut [[gregor|Gregora]], że przecież „hazard jest wyłącznie dla zabawy”, odpowiada śmiechem: „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]). Zasada zabawy obowiązuje więc tak długo, jak długo wygrywają.
+}}
