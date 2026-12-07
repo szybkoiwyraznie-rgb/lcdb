@@ -141,7 +141,7 @@ W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”
 }}
 
 {{opracowanie
-**[[charon|Charon]].** Jedyna, która mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać.
+**[[charon|Charon]].** Mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać. Do końca Canto II jest jedyną osobą, która tak się do niego zwraca — aż na pokładzie [[na-pokladzie-mephistophelesa|Mephistophelesa]] [[rodion|Rodion]] rzuca zuchwale: „No i jak, Werg? Misja się udała, to chyba wreszcie należy nam się soczysty stek z polędwicy najwyższej klasy?” — a po zgodzie na wybór knajpy dodaje: „No, teraz gadamy, Werg.” Przewodnik, który trzyma Grzeszników zasadami i wzrokiem, pozwala na to jedno zdrobnienie tylko wtedy, gdy sam jest w dobrym humorze.
 }}
 
 {{opracowanie

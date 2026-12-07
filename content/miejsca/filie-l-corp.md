@@ -78,3 +78,17 @@ Filię zasypano, gdy upadało L Corp., „żeby Anomalie nie wydostały się do 
 {{opracowanie
 Na trzecim piętrze otwarcie drzwi izolatki przenosi oddział w [[glebia-jazni|Głębię Jaźni]] [[gregor|Gregora]] — na linię obrony Wojny Dymnej i ulicę powojennych wspomnień — a na samym końcu podziemi [[zloty-jablko|Złote Jabłko]] pożera Yuri, po czym [[hermann|Hermann]] przejmuje pierwszą Złotą Gałąź ([[moje-wspomnienia|Moje wspomnienia]]; [[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). Ponieważ sieć energetyczna dawnego [[lobotomy-corporation|L Corp.]] obejmowała całe Miasto, podobne zrujnowane filie kryją się pod ziemią w wielu Dystryktach — w tym pod kasynem w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]).
 }}
+
+## Filia J-03 pod kasynem
+
+{{opracowanie
+Archiwum finału Canto II nazywa miejsce po raz pierwszy po imieniu: „Etap 2-19 · Filia J-03”. Filia leży więc pod [[kasyno-najwyzsze-pietro|najwyższym piętrem kasyna]] w [[dystrykt-10|Dystrykcie 10]], a schodzi się do niej windą, którą wygrywa się przy stole ([[rola-szefa|Rola szefa]]). Numer 03 odróżnia ją od pierwszej filii z Canto I i od [[lobotomy-corporation|L Corp.]] w Gnieździe L — i pokazuje, że filii jest więcej niż dwie.
+}}
+
+{{opracowanie
+Droga w dół dzieli się na trzy piętra [[kopalnia-pod-kasynem-poziom-1|kopalni]] i dopiero na ich kresie stoi zamek z Gałęzią. Poziom -1 to jeszcze skarbiec: strażnicy, kilofy i [[dluznik-zakladnik|dłużnicy]] ([[kawalek-papieru|Kawałek papieru]]). Od poziomu -2 nie ma już strażników, bo skarbiec się skończył, a zaczyna się fabryka: kontenery, linie produkcyjne i istoty, które machiną każą „Musisz nabrać siły.” ([[wesola-piosenka|Wesoła piosenka]]; [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]). Na poziomie -3 mróz wygania resztę załogi, a zamek [[lodowy-zamek|wstaje]] z lodu, gdy tylko ktoś wyniesie Gałąź ([[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
+}}
+
+{{opracowanie
+Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma w niej protokołu z ofiarami i nikt nie losował tu imion. Zamiast tego ktoś ją zorganizował jak zakład: hale, sektory, oznaczenia linii i procedury awaryjne ogłaszane głosem maszyny. Ktoś też kazał jej produkować — „od tego odcinka zabrano się do kopania tuneli na dobre”, mówi [[faust|Faust]] ([[wesola-piosenka|Wesoła piosenka]]). Filia J-03 nie jest więc ruiną, którą się przeszukuje: to fabryka, która wciąż pracuje.
+}}
