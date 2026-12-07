@@ -16,6 +16,14 @@ sekcje_analizy:
   - "Przedstawienie → Przedstawienie"
   - "Reedukacja → Reedukacja"
 tagi: [canto-iii, k-corp, siegfried]
+interpretacje:
+  - data: "2026-12-07 23:40"
+    fragment: Analiza
+    zmiana: Etap 3-8 rozstrzygnął pytanie — Don Quixote wyznaje Siegfriedowi, że zbiera jego figurki i chce zostać takim Fikserem jak on, a po walce prosi o autograf; pewność 55 → 80.
+    pewnosc_poprzedniego: 55
+    pewnosc: 80
+    poprzednio: |
+      Zachowuje się jak ktoś, kto zobaczył na żywo postać z ulubionej książki: krzyczy, jąka się i nie potrafi dokończyć zdania. Siegfried nazywa siebie bohaterem walczącym „w imię sprawiedliwości”, a narrator pisze o nim językiem opowieści dla dzieci („tak właśnie wygląda prawdziwy bohater”). Najpewniej więc Don Quixote zna go jako legendę z czytanek, nie jako pracownika K Corp. — opowieść nie mówi jednak, skąd go zna i czy spotkała go już wcześniej ([[don-kichot|Don Kichot]]; [[k-corp|K Corp.]]).
 utworzono: 2026-12-07
 ---
 
@@ -127,8 +135,8 @@ Vergilius patrzy na to „z widocznym zadowoleniem” i mówi, że Grzesznicy �
 Siegfried kończy przedstawienie własnym podsumowaniem — „46,5 sekundy! Oto kolejny dzień, w którym w imię sprawiedliwości ocaliłem świat!!” — a Vergilius ogłasza, że „przedstawienie chyba skończone” i każe Dantemu cofnąć zegar. Nikt nie komentuje tego, co się właśnie stało, poza samym Siegfriedem; Grzesznicy są martwi, a lekcja trwała krócej niż zapowiedź ([[cofanie-zegara|Cofanie zegara]]).
 }}
 
-{{model pewnosc=55 pytanie="Kogo rozpoznała w Siegfriedzie Don Quixote?"
-Zachowuje się jak ktoś, kto zobaczył na żywo postać z ulubionej książki: krzyczy, jąka się i nie potrafi dokończyć zdania. Siegfried nazywa siebie bohaterem walczącym „w imię sprawiedliwości”, a narrator pisze o nim językiem opowieści dla dzieci („tak właśnie wygląda prawdziwy bohater”). Najpewniej więc Don Quixote zna go jako legendę z czytanek, nie jako pracownika K Corp. — opowieść nie mówi jednak, skąd go zna i czy spotkała go już wcześniej ([[don-kichot|Don Kichot]]; [[k-corp|K Corp.]]).
+{{model pewnosc=80 pytanie="Kogo rozpoznała w Siegfriedzie Don Quixote?"
+Zachowuje się jak ktoś, kto zobaczył na żywo postać z ulubionej książki: krzyczy, jąka się i nie potrafi dokończyć zdania. Siegfried nazywa siebie bohaterem walczącym „w imię sprawiedliwości”, a narrator pisze o nim językiem opowieści dla dzieci („tak właśnie wygląda prawdziwy bohater”). Etap 3-8 potwierdza to wprost: rycerka wyznaje mu, że „zbiera wszystkie twoje figurki” i „marzy, by zostać równie wspaniałym Fikserem jak ty”, a autograf traktuje jak skarb ([[autograf|Autograf]]). Don Quixote zna go więc jako gwiazdę Fikserów, nie jako pracownika K Corp. — opowieść nie mówi tylko, skąd go zna ([[don-kichot|Don Kichot]]; [[k-corp|K Corp.]]).
 }}
 
 {{model pewnosc=40 pytanie="Kim był Dante, zanim stracił pamięć?"
