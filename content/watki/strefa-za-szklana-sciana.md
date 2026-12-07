@@ -1,0 +1,33 @@
+---
+typ: watek
+slug: strefa-za-szklana-sciana
+tytul: Strefa za szklaną ścianą
+rodzaj_watku: tajemnica
+stan: otwarty
+postacie: [don-quixote, rodion, vergilius, ishmael, heathcliff, dante]
+sceny: [code-purple]
+rozdzialy: [canto-iii-unikajacy]
+epizody: [k-corp]
+frakcje: [limbus-company]
+pojecia: [tabu-miasta]
+tagi: [canto-iii, k-corp, granica]
+utworzono: 2026-12-07
+---
+
+## Opis
+
+{{opracowanie
+Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]] czeka tłum, „który trudno było zliczyć”. [[gregor|Gregor]] zauważa, że ci ludzie „już nawet nie czekają, tylko po prostu siedzą na podłodze” i stoją tak „od dobrych paru godzin”, a [[meursault|Meursault]] liczy strażników: „Trzy razy więcej niż tutaj.” [[rodion|Rodion]] nazywa to, co widzi, po imieniu: „mówiąc po ludzku, to strefa dla ludzi z Zaułków”. [[vergilius|Vergilius]] zamyka temat zdaniem „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Wątek ma drugą stronę, tę wcześniejszą. [[rodion|Rodion]] wiąże tłum ze szklaną ścianą z napadem, od którego zaczęła się droga do Gniazda: „Jak myślicie, czemu tamci napadli na nas pod punktem kontrolnym, i to ryzykując życie? Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” Wjazd do Gniazda bez wizy jest więc „strasznie, ale to strasznie trudny”, a kto nie ma zwolnienia, próbuje szczęścia bronią ([[kontrola|Kontrola]]; [[zaulki|Zaułki]]; [[gniazda|Gniazda]]).
+}}
+
+{{opracowanie
+Trzeci moment przychodzi chwilę później: strażnicy wloką kogoś ze skutymi rękami, a przed nim idzie „małe dziecko, które nie wie, co robić, i tylko płacze”. [[ishmael|Ishmael]] domyśla się „Tabu Skrzydła”, [[heathcliff|Heathcliff]] drwi z biedy, ale widok dziecka trafia w [[don-quixote|Don Quixote]] — i to on wywołuje cały alarm. Za szklaną ścianą dzieje się więc coś, czego przyjezdni nie mają prawa ani obejrzeć, ani zatrzymać ([[tabu-miasta|Tabu Miasta]]; [[don-kichot|Don Kichot]]).
+}}
+
+{{model pewnosc=70 pytanie="Dlaczego Gniazdo K Corp. trzyma ludzi z Zaułków za szklaną ścianą?"
+Tłum nie jest aresztowany — siedzi, czeka i nikt go nie pilnuje poza strażnikami, których jest trzy razy więcej niż przy kolejce. [[vergilius|Vergilius]] mówi o „problemie, którego nie jesteśmy w stanie rozwiązać”, więc nie chodzi o jedną sprawę, ale o stały porządek. Najpewniej to poczekalnia dla tych, którym odmówiono wjazdu i którzy nie mają dokąd wrócić, albo dla tych, których sprawę Gniazdo rozpatruje bez końca. Opowieść nie mówi, kto tam trafia ani jak długo czeka ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[gniazda|Gniazda]]).
+}}

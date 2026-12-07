@@ -1,0 +1,32 @@
+---
+typ: dzielnica
+slug: dystrykt-11
+tytul: Dystrykt 11
+rodzaj: dzielnica
+numer_dzielnicy: 11
+frakcje: [limbus-company]
+miejsca: [punkt-kontrolny-k-corp]
+postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
+watki: [strefa-za-szklana-sciana]
+rozdzial: canto-iii-unikajacy
+tagi: [canto-iii, k-corp, miasto]
+utworzono: 2026-12-07
+---
+
+## Opis
+
+{{opracowanie
+Dzielnica, w której leży Gniazdo [[k-corp|K Corp.]] i do której jedzie autobus trzeciej Pieśni. Cel wyprawy pada na pokładzie [[mephistopheles|Mephistophelesa]] — „Tym razem celem jest… Gniazdo K Corp.” — a [[heathcliff|Heathcliff]] odpowiada: „A, Dystrykt 11? Dzięki tej robocie zwiedzam miejsca, do których w życiu bym nie trafił.” ([[nucenie|Nucenie]]).
+}}
+
+{{opracowanie
+Do Gniazda wjeżdża się przez [[punkt-kontrolny-k-corp|punkt kontrolny]]: „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” — mówi [[vergilius|Vergilius]], zanim oddział w ogóle dojedzie na miejsce. Po drodze autobus odpiera „nieproszonych gości”, którzy według [[rodion|Rodion]] chcieli wejść do Gniazda siłą: „Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” ([[kontrola|Kontrola]]).
+}}
+
+{{opracowanie
+Wjazd nie kończy się na kolejce. Za szklaną ścianą hali odpraw czeka tłum ludzi z [[zaulki|Zaułków]], a ludzie w kolejce po stronie przyjezdnych są podpisani w zapisie jako „Ludzie w kolejce (*Dystrykt 11*)” — więc nie wszyscy tutejsi są mieszkańcami Gniazda ([[code-purple|Code Purple]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
+
+{{model pewnosc=60 pytanie="Czy Dystrykt 11 jest rodzinnym dystryktem Sinclaira?"
+Cel wyprawy wskazuje na [[sinclair|Sinclaira]] jak każda poprzednia trasa na swojego Grzesznika: chłopiec blednie już na wzmiankę o K Corp., a [[faust|Faust]] nie zaprzecza, że cele podróży „są w pewnej mierze związane z losami poszczególnych Grzeszników” ([[nucenie|Nucenie]]). Opowieść nie powiedziała jednak, skąd Sinclair pochodzi — mówi tylko, że [[heathcliff|Heathcliff]] cieszy się z „miejsca, do których w życiu bym nie trafił”, i to o tym dystrykcie ([[k-corp|K Corp.]]).
+}}

@@ -1,0 +1,30 @@
+---
+typ: miejsce
+slug: punkt-kontrolny-k-corp
+tytul: Punkt kontrolny K Corp.
+rodzaj: punkt kontrolny
+dzielnica: dystrykt-11
+postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
+watki: [strefa-za-szklana-sciana]
+pojecia: [tabu-miasta, skrzydla]
+tagi: [canto-iii, k-corp, granica]
+utworzono: 2026-12-07
+---
+
+## Opis
+
+{{opracowanie
+Hala odpraw przed Gniazdem [[k-corp|K Corp.]], w której każdy wjeżdżający musi podać „przynależność i cel przyjazdu”. Kolejka „szybko się przesuwa”, a urzędnik za kontuarem zadaje „tylko bardzo proste pytania” tym samym płaskim tonem — „z obojętnym wzrokiem zerkał raz na twarz, raz na legitymację (choć sądząc po tempie, był to raczej odruch z przyzwyczajenia niż prawdziwe sprawdzanie)” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Hala jest przedzielona szklaną ścianą „w głębi hali odpraw”, która dzieli wnętrze „mniej więcej na pół” i nie przepuszcza nawet dźwięku. Po stronie przyjezdnych stoją ci, którzy mają wizę albo zwolnienie; po drugiej — tłum ludzi z [[zaulki|Zaułków]], który „nawet nie czeka, tylko po prostu siedzi na podłodze” od „dobrych paru godzin”, pod strażą „trzy razy więcej” liczniejszą niż przy kolejce ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
+
+{{opracowanie
+Kontrola ma swoje słowa i swoje procedury. Na zerwanie porządku odpowiada alarmem: „Code Purple, Code Purple. Naruszenie Tabu K185 na miejscu.” — wezwaniem „Thrombocyte” i komunikatem o „Hali Obiegu 2, stanowisku kontrolnym 14”. Wtedy „grube stalowe drzwi zatrzaskiwały się z łoskotem, wśród niezrozumiałych komunikatów i bezlitośnie wyjących syren”, a na przyjezdnych patrzą „ludzie w groźnie wyglądających uniformach” ([[tabu-miasta|Tabu Miasta]]; [[kontrola|Kontrola]]).
+}}
+
+{{model pewnosc=70 pytanie="Jak działa podział hali na dwie strony?"
+Szklana ściana nie jest murem więziennym — po obu stronach stoją kolejki, a ludzie za szybą czekają na swoją sprawę. Różnica jest w straży i w tym, że nikt po ich stronie niczego nie załatwia: siedzą na podłodze od godzin. Wygląda więc na to, że hala rozdziela tych, których Gniazdo wpuszcza od razu, od tych, których sprawę trzeba najpierw rozstrzygnąć — a rozstrzygnięcie może wypaść odmownie ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
