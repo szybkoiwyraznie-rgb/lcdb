@@ -176,3 +176,7 @@ W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piek
 {{model
 Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale Werg i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
 }}
+
+{{opracowanie
+W etapie 3-7 przewodnik spotyka kogoś ze swojej przeszłości. Wita [[siegfried|Siegfrieda]] sucho — „Ach, oczywiście, że raczył przybyć. Wielka gwiazda K Corp.” — i od razu odcina się od Grzeszników („To nie przyjaciele. Przepraszam za zamieszanie.”), a potem zamawia u niego „porządną, ognistą reedukację”. Gdy walka się kończy, przyznaje, po co to wszystko: „Muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca.” Zaraz potem mówi jednak Dantemu coś, czego nie mówił dotąd nikomu: „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby” — i nie odpuszcza mu winy za kierowanie drużyną ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}

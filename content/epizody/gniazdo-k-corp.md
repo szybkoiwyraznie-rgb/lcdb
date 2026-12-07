@@ -6,7 +6,7 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda]
 etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
@@ -55,4 +55,8 @@ Etap 3-5 („Tabu 2”) to dalszy ciąg tego samego starcia i osobnej fabuły ni
 
 {{opracowanie
 Etap 3-6 wraca do tej samej czwórki i kończy się bez rozstrzygnięcia. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] tłumaczy, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i w walce ochroniarzy Skrzydła „nie da się pokonać”. Zwrotkę przynosi dopiero czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]).
+}}
+
+{{opracowanie
+Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę K Corp.”, który wpada na wezwanie „Code Purple” i rozbraja Grzeszników w niecałą minutę. To nie walka o nic: [[vergilius|Vergilius]] prosi go wprost o „porządną, ognistą reedukację”, a potem patrzy „z widocznym zadowoleniem” i tłumaczy, że Grzesznicy „muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca” ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
 }}

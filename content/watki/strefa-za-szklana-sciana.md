@@ -39,3 +39,7 @@ Cena za spojrzenie na drugą stronę szyby spada w następnej scenie. [[don-quix
 {{opracowanie
 Walka, która wybuchła po tym zdaniu, nie odmienia losu ludzi za szybą. Etapy 3-5 i 3-6 toczą się w tej samej hali, a ochrona leczy się szybciej, niż Grzesznicy ranią — „Co się odetnie, to odrasta” — więc nikt nawet nie zbliża się do szklanej ściany. Kiedy walka staje w miejscu i [[faust|Faust]] przyznaje, że ochroniarzy „w walce nie da się pokonać”, przez halę niesie się czyjś śmiech, a narrator notuje tylko, że był „wesoły ponad wszelką miarę” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}
+
+{{opracowanie
+W etapie 3-7 [[dante|Dante]] wraca myślami do tego, co widział za szybą: do urzędników, którzy „nawet wtedy, gdy na ich oczach rozdzielano rodzinę, traktowali to jak zwykłą procedurę i nie okazali ani krzty współczucia”. To wspomnienie jest dla niego argumentem w rozmowie z Vergiliusem — przyznaje, że sam „nie powstrzymywał Don Quixote ze wszystkich sił”, więc wina za awanturę „ściśle biorąc” leży po jego stronie ([[inwazja-siegfrieda|Siegfried]]).
+}}

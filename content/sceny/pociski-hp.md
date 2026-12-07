@@ -15,6 +15,14 @@ sekcje_analizy:
   - "Bezsens → Bezsens"
   - "Helapoiesis → Helapoiesis"
 tagi: [canto-iii, k-corp, osobliwosc]
+interpretacje:
+  - data: "2026-12-07 21:30"
+    fragment: Analiza
+    zmiana: Etap 3-7 rozstrzygnął, kto się śmieje — do hali wpada Siegfried, „wielka gwiazda K Corp.”, witający się okrzykiem i śmiechem „ponad wszelką miarę”; hipoteza o nieznanym głosie przestaje być potrzebna.
+    pewnosc_poprzedniego: 55
+    pewnosc: 95
+    poprzednio: |
+      Głos nie ma imienia, tylko podpis „???”, a narrator zaznacza tylko, że śmiech jest „wesoły ponad wszelką miarę” i niesie się echem. W hali odpraw stoją w tym momencie tylko ochroniarze i Grzesznicy, a żadna znana postać nie mówiła dotąd takim tonem — najpewniej więc ktoś nowy, kto przyszedł z zewnątrz albo czekał na ten moment. Opowieść nie mówi jeszcze, po czyjej stronie stanie ([[k-corp|K Corp.]]; [[limbus-company|Limbus Company]]).
 utworzono: 2026-12-07
 ---
 
@@ -77,6 +85,7 @@ Scena zaczyna się od rozczarowania, nie od ciosu. „Nawet jeśli z trudem zada
 Dla [[ryoshu|Ryōshū]] to walka nie do zniesienia: „Tniesz i tniesz, a rana zrasta się, zanim zdąży porządnie popłynąć krew. Dla Ryōshū nie mogło być gorszej walki.” Odkłada więc miecz i wymachuje samą pochwą „z kwaśną miną, najbardziej udręczoną, jaką u niej kiedykolwiek widziałem” — artystka cięcia spotyka się z czymś, co cięcia nie przyjmuje. [[faust|Faust]] tłumaczy mechanizm: „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” Jedna dawka „działa bardzo długo”, a ochroniarze „dostają zaopatrzenie prosto z Gniazda” — więc wniosek jest jednoznaczny: „Można by powiedzieć, że w walce nie da się ich pokonać.” Gdy nawet ona „pokręciła głową”, przez halę niesie się czyjś śmiech: „Mua-ha-ha-ha-ha!!! Oto pośród zamętu zjawiam się ja!!” — „wesoły ponad wszelką miarę”, choć nikt jeszcze nie mówi, kto się śmieje ([[osobliwosc|Osobliwość]]; [[technologia|Technologia Miasta]]; [[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
 }}
 
-{{model pewnosc=55 pytanie="Kto się śmieje na końcu etapu 3-6?"
-Głos nie ma imienia, tylko podpis „???”, a narrator zaznacza tylko, że śmiech jest „wesoły ponad wszelką miarę” i niesie się echem. W hali odpraw stoją w tym momencie tylko ochroniarze i Grzesznicy, a żadna znana postać nie mówiła dotąd takim tonem — najpewniej więc ktoś nowy, kto przyszedł z zewnątrz albo czekał na ten moment. Opowieść nie mówi jeszcze, po czyjej stronie stanie ([[k-corp|K Corp.]]; [[limbus-company|Limbus Company]]).
+{{opracowanie
+Kto się śmieje, wyjaśnia dopiero następny etap. Gdy walka staje w miejscu, do hali wpada [[siegfried|Siegfried]] — „wielka gwiazda K Corp.”, który wita zebranych okrzykiem i śmiechem — a [[vergilius|Vergilius]] wita go sucho: „Ach, oczywiście, że raczył przybyć.” To on był tym „wesołym ponad wszelką miarę” głosem, choć w chwili śmiechu nikt jeszcze nie wiedział, kto nadchodzi ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
 }}
+

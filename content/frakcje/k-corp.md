@@ -43,3 +43,7 @@ Cena porządku pokazuje się w etapie 3-4, w którym [[don-quixote|Don Quixote]]
 {{opracowanie
 Etap 3-6 pokazuje Osobliwość Skrzydła w działaniu, bez pośredników. [[faust|Faust]] nazywa technologię po imieniu — „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” — i dodaje, że ochroniarze „dostają zaopatrzenie prosto z Gniazda”, a jedna dawka „działa bardzo długo”. Wniosek brzmi jak wyrok: „Można by powiedzieć, że w walce nie da się ich pokonać.” Grzesznicy przekonują się o tym na własnej skórze: [[ryoshu|Ryōshū]] odkłada miecz, [[heathcliff|Heathcliff]] wyzywa „najbardziej bezsensowną rzecz na świecie”, a [[meursault|Meursault]] stwierdza, że „co się odetnie, to odrasta” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}
+
+{{opracowanie
+Skrzydło ma też swoją twarz. [[siegfried|Siegfried]] przybywa na „Code Purple” jako „wielka gwiazda K Corp.”, „etatowiec na pensji u Skrzydła”, i mówi o sobie jak o bohaterze („Oto kolejny dzień, w którym w imię sprawiedliwości ocaliłem świat!!”). Narrator opisuje go językiem opowieści dla dzieci, a [[don-quixote|Don Quixote]] wita go entuzjastycznym „Ooooo!!!” — jedyna osoba w hali, która nie boi się i nie drwi ([[inwazja-siegfrieda|Siegfried]]).
+}}

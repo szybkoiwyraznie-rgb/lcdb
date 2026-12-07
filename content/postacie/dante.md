@@ -204,6 +204,10 @@ Najwięcej mówi mu to, czego nie da się załatwić: tłum za szklaną ścianą
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] Dante pierwszy próbuje zatrzymać lawinę: „Jeszcze nikt nie ucierpiał. Nie da się tego załatwić rozmową?” Odpowiedź [[faust|Faust]] przychodzi razem z hukiem — [[don-quixote|Don Quixote]] rozpada się na kawałki — a narrator notuje, że „nasza zuchwałość miała zostać odpokutowana dopiero wtedy, gdy rozbiorą na części wszystkich Grzeszników”. Wołanie „Zaczekaj…!” zostaje zignorowane, „pewnie nikt go nawet nie usłyszał”, a strażnicy zaciskają krąg i zostaje mu tylko czekać na własną [[cofanie-zegara|zdolność]] ([[tabu|Tabu]]).
 }}
 
+
+{{opracowanie
+Etap 3-7 to lekcja pokory zadana mu przez obie strony. Najpierw [[siegfried|Siegfried]] rozbraja Grzeszników, zanim Dante zdąży wydać rozkaz („N-no… nie bardzo wiem, co…”), a [[vergilius|Vergilius]] patrzy na to z zadowoleniem i mówi, że drużyna „musi zrozumieć, czym się kończy rozrabianie w Gnieździe”. Potem pada zdanie o przeszłości: „może i pan był kiedyś… kimś w rodzaju grubej ryby” — i Dante nie umie sobie tego wyobrazić, a „naprawdę chciał zapytać Faust, czy nie ma innego sposobu na odzyskanie pamięci”. Przewodnik nie odpuszcza mu jednak winy za kierowanie („utrata pamięci nie może całkowicie rozgrzeszyć pana z zaniedbań”), więc Dante odpowiada mu własnym rozliczeniem: przypomina sobie urzędników z hali odpraw i przyznaje, że „nie powstrzymywał Don Quixote ze wszystkich sił”. Jego zdanie — „Może odzyskanie głowy wcale nie byłoby takie dobre, Vergiliusie.” — Vergilius kwituje żartem o mikrofonie i uznaje je „za znak, że pan zrozumiał” ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
 ## Relacje
 
 {{opracowanie

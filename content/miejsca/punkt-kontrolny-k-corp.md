@@ -37,3 +37,7 @@ Hala ma też drugie życie — pole bitwy. W etapie 3-4, po alarmie z poprzednie
 {{opracowanie
 Etap 3-6 zamienia halę w młyn: ochrona punktu kontrolnego leczy się w trakcie walki Pociskami HP, więc każda rana wraca. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] wyjaśnia, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i że ochroniarzy Skrzydła „w walce nie da się pokonać”. To ta sama hala, w której urzędnik ogłaszał „Code Purple” — tylko teraz jej porządek widać nie w przepisie, a w ciele ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
 }}
+
+{{opracowanie
+W etapie 3-7 hala odpraw zamienia się w plan zdjęciowy. [[siegfried|Siegfried]] mówi o zgodzie na zdjęcia i o wywiadzie „za pół godziny”, a walkę traktuje jak pokaz: komplementuje własne trafienia („Nasi fani będą zachwyceni!”) i liczy czas do połowy sekundy. Po wszystkim Vergilius ogłasza, że „przedstawienie chyba skończone” i każe Dantemu cofnąć zegar ([[inwazja-siegfrieda|Siegfried]]).
+}}
