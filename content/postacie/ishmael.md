@@ -199,6 +199,10 @@ Na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] nerwy robią z niej przewodnicz
 {{opracowanie
 Widzi więcej niż inni i mówi o tym pierwsza: „Chyba coś się tam stało.” — „ktoś chyba naruszył Tabu Skrzydła”. Na drwinę [[heathcliff|Heathcliffa]] odpowiada tylko „…Drwisz ze mnie?”, a gdy [[don-quixote|Don Quixote]] wywołuje alarm, kwituje plan Heathcliffa trzeźwo: „Nie sądzę, żeby to wiele zmieniło.” ([[tabu-miasta|Tabu Miasta]]).
 
+{{opracowanie
+W etapie 3-4 to ona przytrzymuje przewodnika przy słowie: „Przecież przed chwilą pan mówił, że idzie z nami, bo sam Kierownik nie wystarczy?!” — i słyszy w odpowiedzi, że odpowiedzialność to nie udział. Kiedy [[don-quixote|Don Quixote]] rozsypuje się na kawałki, a strażnicy zaciskają krąg, Ishmael nie ma już nic do dodania ([[tabu|Tabu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

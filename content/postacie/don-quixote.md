@@ -130,6 +130,10 @@ Ręka podniesiona na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie o
 {{opracowanie
 Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
 
+{{opracowanie
+Cenę swojego gestu płaci pierwsza i dosłownie: w chwili, gdy [[faust|Faust]] tłumaczy, co znaczy naruszyć Tabu Skrzydła, „Rozległ się huk i Don Quixote rozpadła się na kilka kawałków.” Dzieje się to w środku zdania o likwidacji bez ostrzegawczego strzału — rycerka, która chciała uwolnić cudzy tłum, sama zostaje rozebrana na części ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]; [[don-kichot|Don Kichot]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -200,6 +200,10 @@ W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] Dante rzuca złośliw
 {{opracowanie
 Najwięcej mówi mu to, czego nie da się załatwić: tłum za szklaną ścianą. „Nie wiedziałem, czy to przez ponurą i przytłaczającą atmosferę po drugiej stronie szklanej ściany, czy przez zamieszanie, które właśnie tam wybuchło.” — przyznaje, a chwilę później widzi strażników wlokących człowieka i dziecko, które „nie wie, co robić, i tylko płacze”. Notuje też wzór z własnej podróży: w każdym miejscu, do którego jadą, czyjś strach wyprzedza ich przyjazd ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]; [[tabu-miasta|Tabu Miasta]]).
 
+{{opracowanie
+Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] Dante pierwszy próbuje zatrzymać lawinę: „Jeszcze nikt nie ucierpiał. Nie da się tego załatwić rozmową?” Odpowiedź [[faust|Faust]] przychodzi razem z hukiem — [[don-quixote|Don Quixote]] rozpada się na kawałki — a narrator notuje, że „nasza zuchwałość miała zostać odpokutowana dopiero wtedy, gdy rozbiorą na części wszystkich Grzeszników”. Wołanie „Zaczekaj…!” zostaje zignorowane, „pewnie nikt go nawet nie usłyszał”, a strażnicy zaciskają krąg i zostaje mu tylko czekać na własną [[cofanie-zegara|zdolność]] ([[tabu|Tabu]]).
+}}
+
 ## Relacje
 
 {{opracowanie
