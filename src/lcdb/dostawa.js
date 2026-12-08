@@ -95,6 +95,47 @@ export function etapySekcji(tekst) {
   return etapy;
 }
 
+/**
+ * Etapy z zestawienia przeciwników, dla których dostawa NIE przyniosła fabuły (ADR 0037).
+ * Brak fabuły jest deklaracją „ten etap nie ma fabuły”: takie etapy dopisuje się do
+ * `etapy_bez_fabuly` epizodu, a treść zestawienia jest w pełni używalna.
+ *
+ * Zwraca `[{ etap, epizod, rozdzial }]` — po jednym wpisie na etap, w kolejności występowania.
+ * `epizod` to ostatni rozegrany epizod rozdziału (zestawienie idzie za fabułą dostawy), a gdy takiego
+ * nie ma — pierwszy epizod rozdziału. Epizod już deklarujący etap jest pomijany, podobnie etap,
+ * który jest w `etapyZestawienia` (już zarchiwizowane zestawienie, czyli etap obsłużony).
+ */
+export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null, etapyZestawienia = [] } = {}) {
+  const wynik = [];
+  const znane = (etapyZestawienia ?? []).map(String);
+  const sceny = (strony ?? []).filter((s) => s?.typ === 'scena');
+  const maScene = (etap) => sceny.some((s) => String(s.numer_sceny ?? '').replace(/[a-z]$/, '') === String(etap));
+  const epizody = (strony ?? []).filter((s) => s?.typ === 'epizod');
+  const deklaruje = (epizod, etap) => Array.isArray(epizod?.etapy_bez_fabuly)
+    && epizod.etapy_bez_fabuly.map(String).includes(String(etap));
+
+  // Epizod „na końcu” zestawienia: ostatni epizod rozdziału, do którego należy dostawa.
+  const rozdzialWlasciwy = rozdzial ?? null;
+  const epizodyRozdzialu = epizody
+    .filter((e) => !rozdzialWlasciwy || e.rozdzial === rozdzialWlasciwy)
+    .sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
+  const domyslny = [...epizodyRozdzialu].reverse()
+    .find((e) => e.status === 'rozegrane') ?? epizodyRozdzialu[0] ?? null;
+
+  for (const sekcja of sekcje ?? []) {
+    if (sekcja?.rodzaj !== 'przeciwnicy') continue;
+    for (const etap of sekcja.etapy ?? []) {
+      if (maScene(etap)) continue;
+      if (znane.includes(String(etap))) continue;
+      const epizod = domyslny;
+      if (epizod && deklaruje(epizod, etap)) continue;
+      if (wynik.some((w) => w.etap === etap)) continue;
+      wynik.push({ etap, epizod: epizod?.slug ?? null, rozdzial: epizod?.rozdzial ?? rozdzialWlasciwy });
+    }
+  }
+  return wynik;
+}
+
 /** Przycina puste wiersze z początku i końca sekcji; wynik kończy się jednym znakiem nowej linii. */
 function przytnij(wiersze) {
   let od = 0;

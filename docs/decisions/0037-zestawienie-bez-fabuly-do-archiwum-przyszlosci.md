@@ -14,7 +14,8 @@ Do tej pory ten przypadek obsługiwał ADR 0019 p. 6 (etap zapisany w `etapy_bez
 2. **Deklaracja na epizodzie.** Etap trafia do `etapy_bez_fabuly` rozegranego epizodu tego rozdziału (ADR 0019 p. 6) — tak jak etap 3-12 w `gniazdo-k-corp`.
 3. **Treść deploymentu jest w pełni używalna.** Nazwy przeciwników, ich umiejętności, pasywki i liczebność wchodzą do bazy bez czekania na scenę: karta przeciwnika z sekcją `### <rozdział>` w `## Starcia`, akapit w `## Przeciwnicy` karty epizodu i wzmianka na karcie frakcji — z zaznaczeniem, że etap rozgrywa się wyłącznie jako walka. Deployment jest pełnoprawnym źródłem, nie zapowiedzią.
 4. **Bramy bez wyjątków.** `sprawdzGranicePrzeciwnikow` (ADR 0008, 0019), `starciaZZestawien` i `sprawdzKartyPrzeciwnikow` (ADR 0026) przechodzą na tym układzie bez zmian w kodzie: deklaracja daje rozdział i epizód, karta daje tytuł, a lista Przeciwników grupuje po rozdziale.
-5. **Archiwum przyszłości dotyczy tylko materiału fabularnego.** `rozgrywka/przyszlosc/` zostaje dla treści, które wyprzedzają opowieść w **czasie** (notatki Dantego o miejscach, do których wyprawa nie doszła — ADR 0034). Deploymentu tam nie odkładamy, bo nie ma czego wypuszczać: jego moment to etap bez fabuły, a nie późniejsza scena.
+5. **Narzędzie wskazuje deklaracje.** `npm run dostawa` wypisuje po rozpakowaniu dostawy każdy etap zestawienia, dla którego nie ma sceny: `✓ etapy 3-12 → dopisz do etapy_bez_fabuly epizodu „gniazdo-k-corp”`. Etap już obsłużony (zarchiwizowane zestawienie z tym etapem) i etap z deklaracją nie wracają w kolejnych dostawach. Wykrywanie siedzi w `etapyBezFabuli` (`src/lcdb/dostawa.js`), a test w `test/silnik.test.js` pilnuje obu przypadków.
+6. **Archiwum przyszłości dotyczy tylko materiału fabularnego.** `rozgrywka/przyszlosc/` zostaje dla treści, które wyprzedzają opowieść w **czasie** (notatki Dantego o miejscach, do których wyprawa nie doszła — ADR 0034). Deploymentu tam nie odkładamy, bo nie ma czego wypuszczać: jego moment to etap bez fabuły, a nie późniejsza scena.
 
 ## Konsekwencje
 
@@ -25,5 +26,5 @@ Do tej pory ten przypadek obsługiwał ADR 0019 p. 6 (etap zapisany w `etapy_bez
 ## Odesłania
 
 - ADR 0008, 0019 (p. 6), 0026 — obowiązują bez zmian; ta decyzja mówi, jak czytać dostawę, a nie jak zmieniać bramy.
-- ADR 0034 — zakres zawężony do materiału fabularnego (p. 5 wyżej).
+- ADR 0034 — zakres zawężony do materiału fabularnego (p. 6 wyżej).
 - `docs/guides/PRZEPLYW_SCENY.md` krok 8, `rozgrywka/README.md`, `docs/LESSONS.md` 2.31.

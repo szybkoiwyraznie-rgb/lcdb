@@ -17,7 +17,7 @@ import {
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
-import { rozdzielDostawe, rozpoznajRodzajSekcji, proponowanaNazwaArchiwum, rozdzialDostawy } from '../src/lcdb/dostawa.js';
+import { rozdzielDostawe, rozpoznajRodzajSekcji, proponowanaNazwaArchiwum, rozdzialDostawy, etapyBezFabuli } from '../src/lcdb/dostawa.js';
 import { rodzajArchiwum as rodzajPoNazwie } from '../src/lcdb/registry.js';
 import fs from 'node:fs';
 import { generatorIdBoksow, spisBoksowHtml } from '../src/lcdb/spis-boksow.js';
@@ -411,6 +411,30 @@ test('dostawa mieszana (ADR 0020): sekcje rozpoznaje się po treści, a archiwa 
   // Blok, którego nie umiemy nazwać, nie jest zgadywany.
   assert.equal(rozpoznajRodzajSekcji('# Limbus Company — Coś nowego\n\nTekst bez kwestii.'), 'nieznany');
   assert.deepEqual(rozdzielDostawe('\n\n').length, 0);
+});
+
+test('deployment bez fabuły wskazuje etap do etapy_bez_fabuly, a nie do archiwum przyszłości (ADR 0037)', () => {
+  // Dostawa LC_3_11-12: fabuła do 3-11, zestawienie przeciwników do 3-11 i 3-12.
+  const sekcje = [
+    { rodzaj: 'fabula', etapy: ['3-11'] },
+    { rodzaj: 'przeciwnicy', etapy: ['3-11', '3-12'] },
+  ];
+  const strony = [
+    { typ: 'scena', slug: 'wolanie-z-krotkofalowki', numer_sceny: '3-11', kolejnosc: 79, epizod: 'gniazdo-k-corp' },
+    { typ: 'epizod', slug: 'gniazdo-k-corp', rozdzial: 'canto-iii-unikajacy', kolejnosc: 1, status: 'rozegrane', etapy_bez_fabuly: ['3-5'] },
+  ];
+  const bez = etapyBezFabuli(sekcje, strony, { rozdzial: 'canto-iii-unikajacy' });
+  assert.deepEqual(bez, [{ etap: '3-12', epizod: 'gniazdo-k-corp', rozdzial: 'canto-iii-unikajacy' }]);
+
+  // Deklaracja na epizodzie zamyka temat — nie ma czego dopisywać.
+  const zDeklaracja = [{ ...strony[1], etapy_bez_fabuly: ['3-5', '3-12'] }, strony[0]];
+  assert.deepEqual(etapyBezFabuli(sekcje, zDeklaracja, { rozdzial: 'canto-iii-unikajacy' }), []);
+
+  // Etap już zarchiwizowanego zestawienia jest obsłużony, więc ostrzeżenie nie wraca przy każdej dostawie.
+  assert.deepEqual(etapyBezFabuli(sekcje, strony, { rozdzial: 'canto-iii-unikajacy', etapyZestawienia: ['3-11', '3-12'] }), []);
+
+  // Etap z fabułą w tej samej dostawie nie jest etapem bez fabuły.
+  assert.deepEqual(etapyBezFabuli([{ rodzaj: 'przeciwnicy', etapy: ['3-11'] }], strony, { rozdzial: 'canto-iii-unikajacy' }), []);
 });
 
 test('wskazówki bez własnego nagłówka etapu dziedziczą etap poprzedniej sekcji (LC_1_9)', () => {
