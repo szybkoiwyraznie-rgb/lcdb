@@ -14,7 +14,7 @@ utworzono: 2026-12-04
 ## Opis
 
 {{opracowanie
-Organizacja, która — według [[faust|Faust]] — kontroluje [[kasyno-poziom-2|drugi poziom kasyna]]: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.”. Jej ludzie na sali to [[wesoly-mariachi|mariachi]], stojący w strojach mariachi i hołdujący „zasadom na tym poziomie”: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!” ([[ukrece-kark|U.K. — Ukręcę kark]]).
+Organizacja, która — według [[faust|Faust]] — kontroluje [[kasyno-poziom-2|drugi poziom kasyna]]: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.”. Jej ludzie na sali to [[wesoly-mariachi|Wesoły mariachi]] i [[zwawy-mariachi|Żwawy mariachi]], stojący w strojach mariachi i hołdujący „zasadom na tym poziomie”: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!” ([[ukrece-kark|U.K. — Ukręcę kark]]).
 }}
 
 {{opracowanie
@@ -33,4 +33,10 @@ Na [[kasyno-najwyzsze-pietro|najwyższym piętrze]] okazuje się, że Los Mariac
 
 {{opracowanie
 Aida reprezentuje ich przy stole jako jedyna osoba z organizacji, która mówi. Po przegranej nie zgadza się z werdyktem i sięga po ludzi — „Skoro przyprowadziłaś przyjaciół, to ja też przedstawię wam paru moich.” — a na zarzut [[gregor|Gregora]], że przecież „hazard jest wyłącznie dla zabawy”, odpowiada śmiechem: „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]). Zasada zabawy obowiązuje więc tak długo, jak długo wygrywają.
+}}
+
+## Gdzie działa
+
+{{opracowanie
+Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}

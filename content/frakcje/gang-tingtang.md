@@ -33,3 +33,9 @@ Kolejne starcia prowadzą drużynę z Ulicy Lombardów przez boczne Zaułki aż 
 {{opracowanie
 Winda pod kasynem dopowiada, skąd u niego pewność: „Szef gangu Tingtang ma przecież maszynę do wydobywania Moc Życzeń.” — maszynę, na którą [[rodion|Rodion]] stroiła cały plan z naklejką ([[moc-zyczen|Moc Życzeń]]; [[kawalek-papieru|Kawałek papieru]]).
 }}
+
+## Gdzie działa
+
+{{opracowanie
+Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}

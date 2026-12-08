@@ -124,7 +124,15 @@ for (const w of wpisy) {
   const etykieta = `- [ ] \`${w.slug}\` — ${w.typ}, dystans ${w.dystans} (${skad})`;
   const hipotezy = w.hipotezy.map((h) => `    - hipoteza pewnosc=${h.pewnosc}${h.pytanie ? `: „${h.pytanie}”` : ` (${h.sekcja})`}${h.pewnosc > 0 ? '' : ''}`);
   const interp = w.ostatnia_interpretacja ? `    - ostatnia interpretacje: ${w.ostatnia_interpretacja}` : '';
-  wiersze.push([etykieta, ...hipotezy, interp].filter(Boolean).join('\n'));
+  // ADR 0036: karta deklaruje relację polem, ale nie mówi o niej w treści — przegląd musi
+  // zobaczyć konkretne slugi, inaczej werdykt „bez zmian” przechodzi obok brakującego akapitu.
+  const czlonkowie = w.brakujacyCzlonkowie?.length
+    ? [`    - **brak wzmianki o członkach frakcji (${w.brakujacyCzlonkowie.length}):** ${w.brakujacyCzlonkowie.map((c) => `\`${c.slug}\``).join(', ')}`]
+    : [];
+  const powiazania = w.brakujacePowiazania?.length
+    ? [`    - **brak wzmianki o powiązaniach z pól (${w.brakujacePowiazania.length}):** ${w.brakujacePowiazania.map((p) => `\`${p.pole}:${p.slug}\``).join(', ')}`]
+    : [];
+  wiersze.push([etykieta, ...hipotezy, interp, ...czlonkowie, ...powiazania].filter(Boolean).join('\n'));
 }
 const raport = wiersze.join('\n\n');
 console.log(raport);

@@ -51,3 +51,9 @@ Skrzydło ma też swoją twarz. [[siegfried|Siegfried]] przybywa na „Code Purp
 {{opracowanie
 Przez kontrolę Skrzydła przechodzi nie tylko Limbus Company. [[effie|Effie]] mówi, że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi”, a „skoro K Corp. ich przepuściło, to może zawarli jakiś układ” — czyli przepustka bywa towarem w obrocie między Skrzydłami, nie tylko firmowym zwolnieniem ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
 }}
+
+## Ochrona punktu kontrolnego
+
+{{opracowanie
+Hala Obiegu 2 ma własną zmianę: [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|spokojnego]], [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|milczącego]], [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|niewzruszonego]] i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|niezawodnego]] ochroniarza, którzy zamykają przejścia i odpowiadają na alarm „Code Purple”. Ich spokój jest częścią procedury — nikt tu nie podnosi głosu, dopóki Tabu nie zostanie naruszone ([[code-purple|Code Purple]]).
+}}

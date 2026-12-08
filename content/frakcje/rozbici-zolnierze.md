@@ -83,3 +83,9 @@ W Etapie 1-8 Grzeszników zatrzymali „żołnierze z robaczymi głowami”, wet
 {{model pewnosc=80 pytanie="Czy Rozbici Żołnierze pilnują filii L Corp.?"
 Yuri zauważyła w Etapie 1-8, że weterani „chyba próbowali nie dopuścić nas do filii Lobotomy”. Przed filią weterani czekali przy samym wejściu i przychodzili coraz liczniej. W środku weterani dziwią się, że „Ci przy wejściu ich nie załatwili”, bo „Mówili, że w okolicy jesteśmy tylko my”. Przy wejściu stała więc straż, która miała nie wpuszczać obcych. Weterani są w filii dla [[enkefalina|Enkefaliny]], którą „Piętro niżej” można zebrać „bez trudu” ([[porzucone-robactwo|Porzucone robactwo]]). Nie pilnują filii dla kogoś innego. Pilnują łupu dla siebie.
 }}
+
+## Gdzie działają
+
+{{opracowanie
+Weterani trzymają się ruin dawnego G Corp. w [[dystrykt-4|Dystrykcie 4]] — tam, gdzie stoi Filia D-02 i gdzie Gregor walczył w Wojnie Dymnej. Dla nich wojna nie skończyła się nigdzie indziej, tylko tam ([[g-corp|G Corp.]]; [[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}

@@ -29,3 +29,9 @@ Sama nazwa działa na [[sinclair|Sinclaira]] jak uderzenie: „Na dźwięk nazwy
 {{opracowanie
 Calw to także rodzinne miasto Hermanna Hessego, autora *Demiana*, z którego pochodzi [[sinclair|Sinclair]] — bohater tej opowieści nosi nazwisko narratora powieści, a jego twórca urodził się właśnie tutaj ([[demian|Demian]]).
 }}
+
+## Gdzie to jest
+
+{{opracowanie
+Miasteczko leży w Gnieździe [[k-corp|K Corp.]], w [[dystrykt-11|Dystrykcie 11]] — tam też wiedzie leśna droga, którą autobus wjeżdża między drzewa. Sam K Corp. nie jest gospodarzem Calw: miasto ma własne bramy, a spokój pilnują dopiero oddziały, które stanęły na drodze ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]).
+}}

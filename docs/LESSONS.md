@@ -253,3 +253,11 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada:** karta frakcji wymienia **każdą** Tożsamość, która deklaruje ją w `frakcje:` — inaczej jednostronna relacja gubi się w czytaniu (graf ją zna, czytelnik nie). Pilnuje tego nowy test w `test/integralnosc.test.js`.
 - **Ta sama klasa błędu przy nowych kartach:** `limbus-company` nie wymieniała ani jednej z czternastu Tożsamości swoich Grzeszników, a `lobotomy-corporation` — Ocalałej pracownicy Faust. Obie dostały sekcję `## W Światach Lustrzanych`.
 - **Diagnoza przy okazji:** brak jest systemowy, nie jednostkowy — dlatego zamiast poprawić jedną kartę, sprawdzam całą bazę skryptem (Tożsamości × frakcje) i dokładam bramę.
+
+## 2.30. Kwerenda sprawdzała sąsiedztwo, nie treść — i dlatego przepuściła pustą kartę
+
+- **Objaw (2026-12-08).** Właściciel zapytał, czemu karta Nagel und Hammer milczy o Rodion. Kwerenda po LC_3_10 odwiedziła wprawdzie `n-corp` i samą Tożsamość, ale nie `nagel-und-hammer` — a węzły, które trafiły na listę, dostawały werdykt „PRZEJRZANO — bez zmian” bez pytania, czego karta nie mówi.
+- **Przyczyna pierwsza: asymetria członkostwa.** Przynależność deklarowała karta członka (`frakcje:`), a karta organizacji nie dostawała krawędzi zwrotnej. Nowa Tożsamość nie pojawiała się więc w sąsiedztwie swojej frakcji. Naprawa: `czyCzlonkostwo` w `src/lcdb/kwerenda.js` — symetria dla Postaci, Tożsamości, Przeciwników i Anomalii; sceny, epizody i wątki zostają skierowane (ADR 0036).
+- **Przyczyna druga: lista bez pytania.** Kwerenda wypisuje teraz `brak wzmianki o członkach frakcji` i `brak wzmianki o powiązaniach z pól` (`czlonkowieBezWzmianki`, `powiazaniaBezWzmianki`). Węzeł z takim dopiskiem nie może dostać werdyktu „bez zmian”.
+- **Skala, jaką to odsłoniło:** 50 kart-deklaracji bez wzmianki w prozie — 15 Anomalii L Corp., 18 członków J Corp., 9 postaci i cała obsada Limbus Company, 4 ochroniarzy K Corp., a także osiem miejsc, które nie mówiły, w jakiej dzielnicy leżą, i dwie dzielnice bez swojego Skrzydła.
+- **Wniosek:** bramy mają pytać „czy karta mówi to, co deklaruje?”, nie „czy karta leży obok zmiany?”. Sama krawędź w grafie nie jest treścią — dopiero zdanie w prozie jest.

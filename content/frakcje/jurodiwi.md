@@ -57,3 +57,9 @@ Finał Canto II pokazuje, po czyjej stronie stoi organizacja: [[sonya|Sonya]] me
 {{opracowanie
 Sama rozmowa pokazuje też, jak wyglądała metoda. Hermann mówi o „metodzie, którą pani podsunęła”, a Sonya przyznaje, że pokazał [[rodion|Rodion]] „tamten świat” — „świat ideału, który mnie oczarował” — i że „to nie jest ktoś, kogo da się skusić paroma słowami”. Skrucha jest prawdziwa i bezbronna: „Chyba trochę liczyłem, że jak dawniej pójdzie za mną. Nie, chyba raczej dobrze, że nic się nie zmieniło.” Na koniec Hermann odkłada decyzję: „Wezmę to pod uwagę, kiedy będziemy decydować, co dalej.” — a wcześniej przyznaje, że brała Rodion za kogoś innego: „myślałam, że to jakaś święta, której nie zachwieje nic z zewnątrz… a to taka sama marzycielka jak ty”. Jurodiwi są więc dla N Corp. narzędziem z własnym ogniem — pożytecznym dopóty, dopóki sam chce iść ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[hermann|Hermann]]).
 }}
+
+## Gdzie działa
+
+{{opracowanie
+Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}

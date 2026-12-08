@@ -30,3 +30,7 @@ Wjazd nie kończy się na kolejce. Za szklaną ścianą hali odpraw czeka tłum 
 {{model pewnosc=60 pytanie="Czy Dystrykt 11 jest rodzinnym dystryktem Sinclaira?"
 Cel wyprawy wskazuje na [[sinclair|Sinclaira]] jak każda poprzednia trasa na swojego Grzesznika: chłopiec blednie już na wzmiankę o K Corp., a [[faust|Faust]] nie zaprzecza, że cele podróży „są w pewnej mierze związane z losami poszczególnych Grzeszników” ([[nucenie|Nucenie]]). Opowieść nie powiedziała jednak, skąd Sinclair pochodzi — mówi tylko, że [[heathcliff|Heathcliff]] cieszy się z „miejsca, do których w życiu bym nie trafił”, i to o tym dystrykcie ([[k-corp|K Corp.]]).
 }}
+
+{{opracowanie
+Dystrykt ma też swoje Skrzydło: [[k-corp|K Corp.]] zarządza tutejszym Gniazdem, a na jego granicy stoi punkt odpraw, przez który przechodzi każdy wjeżdżający ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[calw|Calw]]). To tutaj dociera autobus [[limbus-company|Limbus Company]], żeby szukać przejścia do filii L Corp.
+}}

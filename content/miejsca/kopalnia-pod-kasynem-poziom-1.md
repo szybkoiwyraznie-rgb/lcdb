@@ -92,3 +92,9 @@ Inaczej przecież nie otworzyliby na oścież zamkniętych klatek.
 {{opracowanie
 Poziom -1 pod [[kasyno-najwyzsze-pietro|kasynem]], dokąd „Zwycięzca zjedzie stąd windą do podziemi” ([[podziemia-kasyna|Podziemia kasyna]]). W jaskini „bez przerwy niosło się echo kilofów”, a strażnicy pilnują skarbców — [[ishmael|Ishmael]]: „Nawet przy kopaniu tuneli nie zapomnieli oszczędnie urządzić sobie skarbców.” — co drużynie brzmi jak ostrzeżenie: „łatwo do samego dna was nie puścimy”. [[saude|Saude]] temperuje: „Prawo własności co prawda zdobyliśmy, ale… nie mamy nic na potwierdzenie tożsamości, więc dla nich, ściśle biorąc, jesteśmy intruzami.” Za kratami trzymają [[peccatulum-irae|Peccatula]], a pracują tu [[dluznik-zakladnik|Dłużnicy-zakładnicy]] — „niewolnicy z kilofami”, którym „każde uderzenie kilofem to jeden ahn” liczy się do spłaty długu i powrotu do rodziny ([[kawalek-papieru|Kawałek papieru]]; [[j-corp|J Corp.]]). Dalsze spotkania poziomu wiodą przez „Wyrobisko 1” do „Bramy podziemnej fabryki”, gdzie stają [[peccatulum-pigritiae|Peccatula Pigritiae]] u boku [[peccatulum-irae|Peccatulum Irae]], a [[niewolnik|Niewolnicy]] z kilofami tną Rąbnięciem z góry i Ukośną linią śmierci ([[niewolnik|Niewolnik]]; [[przypadek-i-tyle|Przypadek i tyle]]). Niżej otwiera się [[kopalnia-pod-kasynem-poziom-2|poziom -2]] — już bez strażników: kontenery podziemnej fabryki „ruszyły z wesołą piosenką” ([[wesola-piosenka|Wesoła piosenka]]).
 }}
+
+## Gdzie to jest
+
+{{opracowanie
+Kopalnia leży pod [[podziemia-kasyna|podziemiami kasyna]] w [[dystrykt-10|Dystrykcie 10]], na terenie [[j-corp|J Corp.]] — piętra schodzą w dół od [[podziemia-kasyna|podziemia kasyna]]. Długi spłacane są tu pracą przy kilofie, a strażnicy pilnują skarbca Skrzydła ([[kawalek-papieru|Kawałek papieru]]; [[j-corp|J Corp.]]).
+}}

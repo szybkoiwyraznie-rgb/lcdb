@@ -25,3 +25,9 @@ Przy stole na [[kasyno-najwyzsze-pietro|najwyższym piętrze]] okazuje się, że
 {{opracowanie
 Ich koniec jest najokrutniejszy w Canto II, bo sprowadza go reguła stołu, a nie walka. Szef oskarża Rodion o naklejkę życzeń przy nadgarstku i stawia własne odpadnięcie — a gdy oskarżenie okazuje się puste, „Dla przegranych jesteśmy wyrozumiali, ale z kimś, kto strzelił kulą w płot, trzeba obejść się stanowczej.” Rzuca go do prasy ze złomowiska: „patrz, jak cieknie olej i płyn mózgowy… Bleh.” ([[va-banque|Va banque]]). Protezowe ciało, które miało być mocniejsze od nowych, kończy w maszynie na złom.
 }}
+
+## Gdzie działa
+
+{{opracowanie
+Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+}}

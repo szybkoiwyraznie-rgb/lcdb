@@ -63,6 +63,16 @@ W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i 
 Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
+## Załoga i obsada autobusu
+
+{{opracowanie
+Firmę nosi nie tylko dwanaścioro Grzeszników. W autobusie jadą też ci, którzy wyprawę prowadzą i obsługują: [[dante|Dante]] z zegarem zamiast głowy, [[vergilius|Vergilius]] jako przewodnik, któremu Grzesznicy podlegają, i [[charon|Charon]], kierująca [[mephistopheles|Mephistophelesem]]. Do obsady doszła również załoga LCC: [[saude|Saude]] i [[effie|Effie]] — krupierzy, planiści i łącznicy wyprawy ([[kierownik-i-przewodnik|Kierownik i przewodnik]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
+}}
+
+{{opracowanie
+Każdy z Grzeszników ma w firmie swoją rolę, a opowieść nazywa ich po imieniu w scenach: [[don-quixote|Don Quixote]], [[faust|Faust]], [[gregor|Gregor]], [[heathcliff|Heathcliff]], [[hong-lu|Hong Lu]], [[ishmael|Ishmael]], [[meursault|Meursault]], [[outis|Outis]], [[rodion|Rodion]], [[ryoshu|Ryōshū]], [[sinclair|Sinclair]] i [[yi-sang|Yi Sang]]. Wspólny mundur nie czyni z nich jednej drużyny — rozmowy w autobusie pokazują, jak różne mają wobec siebie plany ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+}}
+
 ## Tożsamości Grzeszników
 
 {{opracowanie

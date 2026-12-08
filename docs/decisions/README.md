@@ -45,3 +45,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0033](0033-kwerenda-powiazan-po-dostawie.md) | Kwerenda powiązań po dostawie: deklaracje i roszczenia, iteracja do punktu stałego, DONE po werdyktach na każdym węźle (`npm run kwerenda`) | przyjęta (2026-12-04) |
 | [0034](0034-archiwum-przyszlosci.md) | Archiwum przyszłości: materiał wyprzedzający opowieść leży poza bazą, z warunkiem wypuszczenia i przeglądem co sesję (`npm run przyszlosc`) | przyjęta (2026-12-07) |
 | [0035](0035-prog-karty-dla-organizacji.md) | Próg karty dla nazwanej organizacji: dwa niezależne źródła albo pole relacji; jedna wzmianka zostaje sekcją na karcie nadrzędnej | przyjęta (2026-12-08) |
+| [0036](0036-kwerenda-mowi-czego-brakuje.md) | Kwerenda mówi, czego brakuje na karcie: członkostwo dwukierunkowe, wypisane braki wzmianek i brama domykająca katalog | przyjęta (2026-12-08) |

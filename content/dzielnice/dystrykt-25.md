@@ -70,3 +70,7 @@ utworzono: 2026-12-06
 {{opracowanie
 Dystrykt 25 to rodzinne strony [[rodion|Rodion]]: „W moich stronach był straszny ziąb. W porównaniu z tym tu jest jak w cieplarni” ([[lcb-grzesznik-rodion|LCB Grzesznik · Rodion]]) — i tu [[sonya|Sonya]] „siedzisz zaszyty” po odejściu z Zaułków ([[lodowy-zamek|Lodowy zamek]]). Pamięć dystryktu to poborca: [[bezlitosna-poborczyni-podatkow|Bezlitosna poborczyni podatków]] „z wielką władzą” wyceniała na grosze „nawet wspomnienia” sąsiadów, a jej cios spadł na Zaułki przez rodzeństwo w [[srodkowy-palec|Środkowym Palcu]]. Ten sam chłód powraca w lodowym zamku nad kopalnią [[j-corp|J Corp.]].
 }}
+
+{{opracowanie
+W Dystrykcie 25 działa [[jurodiwi|Jurodiwi]] — organizacja, która w lustrzanych światach rekrutuje z Zaułków i prowadzi własną wojnę z Miastem ([[sonya|Sonya]]; [[jurodiwi|Jurodiwi]]).
+}}

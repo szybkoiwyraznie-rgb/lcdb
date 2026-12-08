@@ -51,3 +51,9 @@ Po zakończeniu „Code Purple” komunikat ogłasza „All code, clear”, [[si
 {{opracowanie
 Hala ma więc dwa wyjścia w tej samej scenie: jedno przez formalności i drugie przez ludzi, którzy przyszli po Grzeszników. Kontrola, która zaczynała się od formułki i kolejki, kończy się rozmową z [[effie|Effiem]] i [[saude|Saude]] o „głąbach, które zrobiły awanturę na kontroli granicznej” ([[code-purple|Code Purple]]).
 }}
+
+## Gdzie to jest
+
+{{opracowanie
+Hala odpraw stoi na granicy Gniazda [[k-corp|K Corp.]] w [[dystrykt-11|Dystrykcie 11]] — każdy, kto chce wejść na teren Skrzydła, musi tu podać przynależność i cel przyjazdu. Za szklaną ścianą zaczyna się już samo Gniazdo ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}

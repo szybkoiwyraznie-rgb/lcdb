@@ -24,3 +24,9 @@ Miejsce pierwszego etapu podróży. Dante pisze: „Byłem pośrodku czarnego la
 {{model
 Las, w którym gubi się droga, to obraz z pierwszych wersów [[boska-komedia|Boskiej komedii]] — tytuł prologu, *Selva Oscura*, przytacza go dosłownie po włosku.
 }}
+
+## Gdzie to jest
+
+{{opracowanie
+Las leży na skraju Miasta, w [[dystrykt-4|Dystrykcie 4]] — tam, gdzie kończy się droga, a zaczynają drzewa „o głębokiej zieleni, jakich nie uświadczy się w Zaułkach”. Autobus wjeżdża w niego z Zaułków, a pierwszy etap wyprawy rozgrywa się właśnie tu ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
+}}

@@ -61,3 +61,9 @@ Druga reguła jest najważniejsza dla całej rozgrywki, bo to ona czyni trik [[r
 {{opracowanie
 Trzeciej regule podporządkowana jest dramaturgia sali: „trzy partie” znaczą trzy rozdania napięcia, a ostatnie z nich to „va banque” — cała stawka naraz. [[aida|Aida]] prowadzi grę jak gospodarz, nie jak gracz, i pilnuje, by przegrany odchodził natychmiast: „Dla przegranych jesteśmy wyrozumiali, ale z kimś, kto strzelił kulą w płot, trzeba obejść się stanowczej.” — co w praktyce oznacza prasę ze złomowiska ([[va-banque|Va banque]]).
 }}
+
+## Gdzie to jest
+
+{{opracowanie
+Najwyższe piętro wieży stoi w [[dystrykt-10|Dystrykcie 10]], w [[zaulki|Zaułkach]] [[j-corp|J Corp.]], a salę kontroluje [[los-mariachis|Los Mariachis]] — stąd zasada kapelusza i cała oprawa turnieju. Wyżej prowadzą już tylko schody do wyjścia, niżej winda do [[kasyno-poziom-3|trzeciego poziomu]] ([[wejscie-zawodniczki|Wejście zawodniczki]]).
+}}
