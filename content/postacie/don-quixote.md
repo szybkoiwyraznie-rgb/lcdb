@@ -164,6 +164,10 @@ Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. V
 **[[ryoshu|Ryōshū]].** Jedyna, na którą Don Quixote rzuciła się z wyrokiem w imię sprawiedliwości — i za to sama została ukarana.
 }}
 
+{{opracowanie
+**[[sinclair|Sinclair]].** W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+}}
+
 ## Pierwowzór
 
 {{kwerenda

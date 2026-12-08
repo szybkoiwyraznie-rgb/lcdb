@@ -234,6 +234,10 @@ Na punkcie kontrolnym odpowiada pierwszy i to jego odpowiedź ustawia całą kol
 {{opracowanie
 Widzi za szybą to, co inni przeliczają: „Tam to już nawet nie czekają, tylko po prostu siedzą na podłodze.” — „Widać stoją tak od dobrych paru godzin.” ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
 
+{{opracowanie
+W etapie 3-10 bierze na siebie rolę, której nikt inny nie chce: negocjatora. Gdy [[n-corp|Inkwizytorzy]] zamykają drogę do [[calw|Calw]], ogłasza „Wycieczka…! To jest autobus wycieczkowy.”, a narrator notuje, że Grzesznicy „w mgnieniu oka zmienieni w turystów, wymienili w milczeniu spojrzenia”. Próbuje dalej — „Dobra. Powiedzcie, jak, to nie ma sprawy.” — i płaci za to upokorzeniem: „Drżące kąciki jego ust wyglądały nad wyraz żałośnie”, a [[rodion|Rodion]] dopowiada o „ambicjach kabaretowych” ([[droga-do-calw|Droga do Calw]]).
+}}
+
 ## Relacje
 
 {{opracowanie

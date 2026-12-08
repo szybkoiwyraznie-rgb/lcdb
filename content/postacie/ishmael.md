@@ -203,6 +203,10 @@ Widzi więcej niż inni i mówi o tym pierwsza: „Chyba coś się tam stało.�
 W etapie 3-4 to ona przytrzymuje przewodnika przy słowie: „Przecież przed chwilą pan mówił, że idzie z nami, bo sam Kierownik nie wystarczy?!” — i słyszy w odpowiedzi, że odpowiedzialność to nie udział. Kiedy [[don-quixote|Don Quixote]] rozsypuje się na kawałki, a strażnicy zaciskają krąg, Ishmael nie ma już nic do dodania ([[tabu|Tabu]]).
 }}
 
+{{opracowanie
+W etapie 3-10 tłumaczy Grzesznikom, czym różni się Gniazdo od Zaułków: „Między Gniazdami a Zaułkami jest przepaść. A do tego każde Gniazdo ma własną kulturę i historię.” Na drodze do [[calw|Calw]] rozbiera też język przeciwnika — „N Corp… Ależ zawile mówicie, że pracujecie dla Nagel und Hammer.” ([[wjazd-do-calw|Wjazd do Calw]]; [[wojna-gniazd|Wojna Gniazd]]).
+}}
+
 ## Relacje
 
 {{opracowanie

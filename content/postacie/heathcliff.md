@@ -166,6 +166,10 @@ Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] widzi to, co 
 {{opracowanie
 W etapie 3-6 pierwsza pęka jego cierpliwość, „i tak wisząca na włosku”, gdy śmiertelne rany ochrony K Corp. goją się po jednym pocisku. Wybucha wprost: „Mam dość! Robimy najbardziej bezsensowną rzecz na świecie! Kapujecie?!” Nikt się z nim nie spiera — [[faust|Faust]] przypomina tylko, że „zadzieranie ze Skrzydłem nie ma sensu”, a [[rodion|Rodion]] dodaje ironicznie, że „ten bezsens będzie widać tak na bieżąco” ([[pociski-hp|Pociski HP]]).
 
+{{opracowanie
+Na drodze do [[calw|Calw]] pierwszy zrywa przedstawienie: gdy Inkwizytor żąda głowy Dantego, wybucha — „Słucham, słucham i co to za brednie? Ej, nawet jak wyglądamy na frajerów, to myślicie, że to łykniemy?” — i to on, a nie Kierownik, odpowiada za wszystkich: „Żałosne zera, tsk. Kto tu mi każe klękać?”. [[dante|Dante]] notuje własne zdziwienie: „Heathcliff… aż tak się za mną…”, a odpowiedzią jest tylko szyderstwo ([[droga-do-calw|Droga do Calw]]).
+}}
+
 ## Relacje
 
 {{opracowanie

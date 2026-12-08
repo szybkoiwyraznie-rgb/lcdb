@@ -232,6 +232,10 @@ Po zdaniu o „umowie, którą zawarliśmy tamtego dnia” zostaje mu pytanie, k
 W notatkach spisuje przy okazji to, czego dowiedział się o Gałęziach i o autobusie: że Gałąź to „mały, złociście lśniący przedmiot w kształcie gałązki”, że po zdobyciu „idzie do centrali”, a za Tylnymi Drzwiami otwierają się [[tozsamosci|Lochy Lustra]] ([[zlote-galezie|Złote Gałęzie]]; [[tozsamosci|Tożsamości]]).
 }}
 
+{{opracowanie
+W etapie 3-10 pierwszy raz widzi Gniazdo od środka i pierwszy raz jest celem, a nie obserwatorem: Inkwizytor wskazuje na niego i mówi „Zetnijcie głowę temu bezbożnemu podróżnemu”. Reaguje jak człowiek, nie jak Kierownik — „J… ja?!” — i dopiero po chwili orientuje się, że [[heathcliff|Heathcliff]] staje w jego obronie ([[droga-do-calw|Droga do Calw]]; [[heathcliff|Heathcliff]]).
+}}
+
 ## Relacje
 
 {{opracowanie

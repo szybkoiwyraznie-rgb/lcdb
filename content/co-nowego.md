@@ -1,3 +1,15 @@
+## 2026-12-08 — Na drodze do Calw
+
+Wyprawa rusza wreszcie przez samo Gniazdo. [[ishmael|Ishmael]] tłumaczy, że „między Gniazdami a Zaułkami jest przepaść”, a pasażerowie za oknami „wyglądają, jakby nie mieli w życiu żadnych zmartwień”. Cel pada z ust [[vergilius|Vergiliusa]]: „Naszym celem jest miasteczko Calw w Gnieździe K Corp.”, gdzie ma być przejście do filii Lobotomy — ale filię „zajmuje już trzecia strona”, więc Dział Sprzątania wysłał zwiad, a [[faust|Faust]] dopowiada, że „pan Effie i pani Saude zapewne też z nimi są” ([[wjazd-do-calw|Wjazd do Calw]]).
+
+Na dźwięk nazwy Calw [[sinclair|Sinclair]] znowu drży — „Zupełnie jakby coś go ścigało…”. Chwilę później w tylną szybę wbija się olbrzymi gwóźdź, [[charon|Charon]] melduje „Werg, Mefi jest ranny. Charon smutna.”, a Vergilius każe wszystkim wysiadać ([[calw|Calw]]; [[mephistopheles|Mephistopheles]]).
+
+Na drodze stoją Inkwizytorzy Nagel und Hammer z [[n-corp|N Corp.]] — „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”. Ogłaszają, że „trwa oczyszczanie wyznawców herezji”. [[gregor|Gregor]] ratuje sytuację farsą („Wycieczka…! To jest autobus wycieczkowy.”), ale sąd kończy się żądaniem głowy Dantego i klęknięcia przed młotem. Gdy [[heathcliff|Heathcliff]] odmawia, werdykt jest gotowy: „Rozumiem. Zatem jesteście heretykami.” ([[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+
+Dantemu przybywa przy tym wiedzy o samym autobusie. Za Tylnymi Drzwiami są nie tylko Lochy Lustra: [[lochy-wydobywcze|Lochy Wydobywcze]] („biletów doświadczenia” po lewej, „nici” po prawej) dają surowce kosztem Enkefaliny, a [[lustrzana-kolej-refrakcyjna|Lustrzana Kolej Refrakcyjna]] to pociąg, który rusza tylko z całą dwunastką i wiezie przez stacje, na których czekają Anomalie. [[faust|Faust]] nazywa to „serią miejsc albo symulacji”, które mają podnosić umiejętności jego i Grzeszników ([[tozsamosci|Tożsamości]]).
+
+W tej samej porcji przychodzi nowa Tożsamość [[sinclair|Sinclaira]]: Południowa Sekcja 6 Stowarzyszenia Zwei, w której jest tarczą klienta. Jej historia pokazuje egzamin wstępny, na którym ważną personą okazuje się [[don-quixote|Don Quixote]] — i to ona przypomina mu credo: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+
 ## 2026-12-08 — Umowa z tamtego dnia
 
 Powrót do autobusu nie kończy sprawy awantury na kontroli granicznej. Na Grzeszników czekają [[vergilius|Vergilius]] „z lodowatą miną” i nadąsana [[charon|Charon]]: „Spóźnieni. Charon policzyła do stu, a was dalej nie było.” Wystarcza jedno słowo przewodnika i obietnica cukierka, żeby kierowczyni „bez gadania klapnęła na fotel” ([[rachunek-za-awanture|Rachunek za awanturę]]).

@@ -6,13 +6,13 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw]
 etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow]
-pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
+pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06
 ---
@@ -57,6 +57,14 @@ Ostatni etap wyprawy rozgrywa się już w [[mephistopheles|autobusie]], bez walk
 
 {{opracowanie
 Potem chwyta ją za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia” — a jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”. Don Quixote kiwa głową bez słowa, a Dante zostaje z pytaniem, jaką umowę zawarli. Kara obejmuje wszystkich: „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”, a „z tej pracy się nie odchodzi” ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+Po karze w autobusie wyprawa rusza wreszcie do celu: „Naszym celem jest miasteczko Calw w Gnieździe K Corp. Według informacji gdzieś tam znajduje się przejście prowadzące do filii Lobotomy.” [[ishmael|Ishmael]] tłumaczy różnicę między Gniazdem a Zaułkami, a [[vergilius|Vergilius]] ostrzega, że filię „zajmuje już trzecia strona” — dlatego Dział Sprzątania wysłał zwiad. Na dźwięk nazwy Calw [[sinclair|Sinclair]] znowu drży ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+Pod bramami miasteczka drogę zamykają [[n-corp|N Corp.]] — Inkwizytorzy Nagel und Hammer. [[gregor|Gregor]] udaje turystę, ale sąd kończy się żądaniem głowy Dantego, a odmowa [[heathcliff|Heathcliffa]] wystarcza, żeby uznać wszystkich za heretyków. Scena kończy się atakiem, a etap 3-10 zostaje rozegrany jako starcie z Usłużnym Inkwizytorem N Corp. ([[droga-do-calw|Droga do Calw]]; [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]; [[herezja|Herezja]]).
 }}
 
 ## Przeciwnicy

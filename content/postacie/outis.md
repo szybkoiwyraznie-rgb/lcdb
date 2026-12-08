@@ -135,6 +135,10 @@ Poucza Gregora o podburzaniu: „…Następnym razem, zanim zaplanujesz akcję p
 {{opracowanie
 W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] to ona pilnuje porządku: „Kierowniku, nasza kolej.” — mówi, gdy [[dante|Dante]] ogląda się za szybę. Wcześniej, w autobusie, jej wspomnienie z misji brzmi jak wyrzut wobec wygód świata: „Kiedy ja maszerowałam na misje, cały prowiant to była szczypta soli w ustach.” ([[code-purple|Code Purple]]; [[nucenie|Nucenie]]).
 
+{{opracowanie
+Na drodze do [[calw|Calw]] trzyma formę urzędniczą: „Atakujecie bez wypowiedzenia wojny. Nieuprzejme. Wypadałoby chociaż podać, skąd jesteście.” W autobusie jako pierwsza wiąże gwóźdź z meldunkiem zwiadu LCC — „Celowali dokładnie w nas. To pewnie ci, o których mówił zespół Before… ludzie z N Corp.” ([[droga-do-calw|Droga do Calw]]; [[n-corp|N Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

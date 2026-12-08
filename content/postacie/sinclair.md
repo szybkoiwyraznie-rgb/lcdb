@@ -150,6 +150,14 @@ W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słych
 }}
 
 {{opracowanie
+W etapie 3-10 jego lęk dostaje wreszcie nazwę. Gdy [[vergilius|Vergilius]] podaje cel — „miasteczko Calw w Gnieździe K Corp.” — chłopiec reaguje natychmiast: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. Pierwszy raz od Prologu widać, że boi się nie samej walki, ale miejsca. Gdy w oddali pojawia się dym, pyta tylko: „Czemu… tam… dym…”, a [[rodion|Rodion]] woła go po imieniu ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+W tym samym etapie dostaje Tożsamość, która odwraca jego rolę: w Południowej Sekcji 6 Stowarzyszenia Zwei jest tarczą, a nie tym, kogo trzeba osłaniać. Historia Tożsamości pokazuje egzamin wstępny, na którym ważną personą okazuje się [[don-quixote|Don Quixote]], i jego własne zdanie z próby: „Tak… Przecież jesteśmy tarczą klienta.” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+}}
+
+{{opracowanie
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie ma ani jednej kwestii — jest tylko chłopiec, który przechodzi przez kolejkę i nie podnosi ręki. Cała jego obecność w tym etapie mieści się w tym, co działo się chwilę wcześniej, na pokładzie ([[nucenie|Nucenie]]; [[code-purple|Code Purple]]).
 
 ## Relacje

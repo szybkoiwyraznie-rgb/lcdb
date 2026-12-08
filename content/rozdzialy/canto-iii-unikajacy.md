@@ -10,7 +10,7 @@ status: w-toku
 epizody: [gniazdo-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
 tagi: [galaz, k-corp, canto-iii]
 utworzono: 2026-12-06
 ---
@@ -57,4 +57,8 @@ Etap 3-7 sprowadza do hali [[siegfried|Siegfrieda]] — „wielką gwiazdę K Co
 
 {{opracowanie
 Odsłonę zamyka scena w [[mephistopheles|autobusie]], w której rachunek za awanturę spada na [[don-quixote|Don Quixote]]. [[vergilius|Vergilius]] żąda „przepraszam” i planu, a potem przypomina jej „umowę, którą zawarliśmy tamtego dnia” i wykłada wszystkim warunki pracy: firma „to nie miejsce na samorealizację”, a „z tej pracy się nie odchodzi” ([[rachunek-za-awanture|Rachunek za awanturę]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+Etap 3-10 wyprowadza wyprawę z autobusu: najpierw jazda przez środek Gniazda do miasteczka [[calw|Calw]], potem gwóźdź w tylną szybę i Inkwizytorzy [[n-corp|N Corp.]] na drodze. Padają dwa nowe cele — przejście do filii Lobotomy i raport zwiadu LCC — a [[sinclair|Sinclair]] po raz pierwszy boi się nazwy miejsca, nie walki ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
 }}

@@ -4,10 +4,10 @@ slug: n-corp
 tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
-postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried]
+postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried, gregor, heathcliff, ishmael]
 epizody: [etap-filia-d-02, gniazdo-k-corp]
-watki: [wojna-gniazd, polujacy-na-zlote-galezie]
-pojecia: [skrzydla, dzierzaca, tozsamosci]
+watki: [wojna-gniazd, polujacy-na-zlote-galezie, umowa-grzesznikow, inkwizycja-n-corp]
+pojecia: [skrzydla, dzierzaca, tozsamosci, herezja]
 tagi: [miasto]
 utworzono: 2026-12-03
 ---
@@ -61,4 +61,18 @@ W Canto III N Corp. przestaje być nazwą z jednego zdania. Przed [[punkt-kontro
 
 {{model pewnosc=45 pytanie="Dlaczego N Corp. wysłało ludzi tam, gdzie jedzie wyprawa?"
 Ani Effie, ani Faust nie mówią, czego szuka konkurencja. Wskazówki idą w dwie strony: z jednej strony cel wyprawy „zajęła już jakaś inna grupa”, więc chodzi o to samo miejsce przy Złotej Gałęzi; z drugiej — Faust podsuwa myśl, że N Corp. może wcale nie zależeć na Gałęzi. Opowieść nie pokazała dotąd żadnego przedstawiciela Skrzydła w akcji, więc odpowiedź musi poczekać na scenę ([[wojna-gniazd|Wojna Gniazd]]).
+}}
+
+## Inkwizytorzy
+
+{{opracowanie
+Skrzydło pokazuje w Canto III twarz, którą dotąd znaliśmy tylko z Tożsamości: Nagel und Hammer, „zwane też Gwoździem i Młotem”. Na drodze do [[calw|Calw]] jego ludzie są „od stóp do głów zakuci w pancerz, niegdyś zapewne śnieżnobiały, a teraz wyblakły”, i mówią językiem kazania — „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”. Uzasadnieniem jest „oczyszczanie wyznawców herezji” ([[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+To ta sama doktryna, którą nosi Średni Młot N Corp. w Świecie Lustrzanym [[don-quixote|Don Quixote]] i [[rodion|Rodion]]. Różnica jest jednak zasadnicza: w lustrze był to pojedynczy Fikser z młotem, a tu oddział, który zamyka drogę do Gniazda i żąda ofiary z głowy Kierownika ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]; [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]).
+}}
+
+{{opracowanie
+W etapie 3-10 N Corp. pojawia się też jako strona, która „zajmuje już” filię Lobotomy — [[vergilius|Vergilius]] mówi o „trzeciej stronie”, a [[outis|Outis]] od razu wiąże atak z meldunkiem zwiadu: „Celowali dokładnie w nas. To pewnie ci, o których mówił zespół Before… ludzie z N Corp.” ([[wjazd-do-calw|Wjazd do Calw]]).
 }}

@@ -207,6 +207,10 @@ W etapie 3-8 daje Dantemu wykład o dwóch postawach Fikserów: [[siegfried|Sieg
 Przy opancerzonym wozie LCC rozpoznaje pojazd natychmiast („Ten pojazd… należy do LCC, do Działu Sprzątania”), dziwi się, że „zespoły Before” nie są jeszcze na miejscu operacji, i studzi alarm o N Corp.: skoro Skrzydło nie ogłosiło wysłania ludzi, sprawa „może się skończyć na zwykłym starciu interesów”, a „nie można też wykluczyć, że tak naprawdę wcale nie chodzi im o Złotą Gałąź” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
 }}
 
+{{opracowanie
+W etapie 3-10 mówi o zwiadzie jak o rozkazie już wydanym („Wysłano Sekcję Obserwacji Wstępnej 3 z zespołu Before”), a po gwoździu w szybie ocenia autobus jak konstruktor: „Takiego przyspieszenia nie testowałam, ale wygląda na to, że szyby trzeba będzie trochę wzmocnić.” Na drodze do [[calw|Calw]] tłumaczy nazwę wroga — „…Zwanego też Gwoździem i Młotem.” ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]).
+}}
+
 ## Relacje
 
 {{opracowanie

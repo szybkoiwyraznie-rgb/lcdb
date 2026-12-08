@@ -1,0 +1,31 @@
+---
+typ: miejsce
+slug: calw
+tytul: Calw
+rodzaj: miasteczko
+dzielnica: dystrykt-11
+frakcja: k-corp
+postacie: [dante, vergilius, sinclair, rodion, gregor, ishmael, faust, heathcliff, outis, charon]
+watki: [wojna-gniazd, polujacy-na-zlote-galezie]
+pojecia: [herezja]
+tagi: [canto-iii, k-corp, gniazdo]
+utworzono: 2026-12-08
+---
+
+## Opis
+
+{{opracowanie
+Miasteczko w Gnieździe [[k-corp|K Corp.]], do którego zmierza autobus. [[vergilius|Vergilius]] podaje je jako cel: „Naszym celem jest miasteczko Calw w Gnieździe K Corp. Według informacji gdzieś tam znajduje się przejście prowadzące do filii Lobotomy.” Do bram prowadzi leśna droga — pierwsza w tej opowieści droga przez Gniazdo, z „drzewami o głębokiej zieleni, jakich nie uświadczy się w Zaułkach” ([[wjazd-do-calw|Wjazd do Calw]]; [[filie-l-corp|Filie L Corp.]]).
+}}
+
+{{opracowanie
+Nad Calw wisi jednak dym, a filię „zajmuje już trzecia strona”. Droga do miasteczka jest zamknięta przez [[n-corp|N Corp.]] — zakutych w pancerze Inkwizytorów Nagel und Hammer, którzy „oczyszczają wyznawców herezji” ([[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Sama nazwa działa na [[sinclair|Sinclaira]] jak uderzenie: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. To pierwsze miejsce w kronice nazwane po imieniu, zanim jeszcze ktokolwiek do niego dotarł — i pierwsze, które wywołuje reakcję u kogoś z Grzeszników ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+Calw to także rodzinne miasto Hermanna Hessego, autora *Demiana*, z którego pochodzi [[sinclair|Sinclair]] — bohater tej opowieści nosi nazwisko narratora powieści, a jego twórca urodził się właśnie tutaj ([[demian|Demian]]).
+}}

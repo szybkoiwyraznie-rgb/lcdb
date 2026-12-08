@@ -233,3 +233,10 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada.** O wypuszczeniu decyduje `warunek` z wpisu, nie data. Zapiski o Lochach weszły na kartę `tozsamosci`, a wpis `003` czeka dalej — tylko na przeobrażenie w statek. W pliku wpisu dopisujemy wtedy zdanie o „częściowym wycieku” i o tym, co jeszcze zostało do udowodnienia.
 - **Pułapka.** Wpis czekający porównujemy z kartami po **każdym** wierszu (`npm run przyszlosc`). Jeśli wypuszczamy część hasła, reszta zostaje w `## Zapis` i dalej obowiązuje zakaz cytowania — nie wycinamy połowy wpisu „dla porządku”, tylko opisujemy w `## Notatka`, co już przeszło.
 - **Druga pułapka: powtórzone hasło.** Notatki o Złotych Gałęziach (984.4.26 i 984.5.3) przyszły drugi raz. Archiwum zapisujemy w całości (`…-136-…-notatki.md`), ale na karcie cytujemy **cały blok raz**, bo karta wcześniej nie miała sekcji `## W notatkach Dantego` — nie dublujemy zapisków, które już stoją gdzie indziej (LESSONS 2.24).
+
+## 2.27. Tabele walki z katalogu Tożsamości nie idą do kroniki
+
+- **Objaw (LC_3_10, 2026-12-08).** Katalog Tożsamości przyszedł razem z tabelami parametrów (HP, Moc bazowa, Monety). Wklejenie ich w `:::zapis` na kartę `tozsamosc` przeszło bramę dosłowności, ale wywaliło bramę języka: „HP”, „Moc bazowa”, „EX CLEAR” to zakazane parametry i etykiety ekranu gry. Wcześniejsze karty Tożsamości cytują **tylko kwestie i opis**, nie tabele.
+- **Zasada.** Z katalogu Tożsamości cytujemy: opis, kwestie, historię. Tabele umiejętności streszczamy prozą („Okładanie i Obezwładnienie nakładają Drżenie”), bez liczb, statusów i nazw typów ciosów z tabeli.
+- **Objaw pokrewny.** „Pasywka” i statusy typu „Wzrost Mocy Ataku” są zakazane również w prozie opracowania — pisać „zdolność działająca sama”, „bije mocniej”.
+- **Brama dosłowności a archiwum.** Jeśli z archiwum Tożsamości nie da się zacytować wszystkich wierszy bez tabel, to nie błąd karty: `npm run zapis` wymaga cytatu **każdego** wiersza, więc archiwum trzeba przyciąć przy dostawie (`--zapisz` bierze sekcję w całości) albo świadomie zaakceptować `✗` w tej pozycji — dotąd zawsze kończyło się przycięciem.

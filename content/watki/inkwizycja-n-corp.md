@@ -1,0 +1,34 @@
+---
+typ: watek
+slug: inkwizycja-n-corp
+tytul: Inkwizycja N Corp.
+rodzaj_watku: glowny
+stan: otwarty
+postacie: [dante, gregor, heathcliff, outis, sinclair]
+sceny: [droga-do-calw, wjazd-do-calw]
+rozdzialy: [canto-iii-unikajacy]
+epizody: [gniazdo-k-corp]
+pojecia: [herezja, dzierzaca]
+tagi: [n-corp, inkwizycja, k-corp]
+utworzono: 2026-12-08
+---
+
+## Opis
+
+{{opracowanie
+Na drodze do [[calw|Calw]] wyprawę zatrzymuje oddział [[n-corp|N Corp.]], który nazywa siebie Inkwizytorami Nagel und Hammer — „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”. Uzasadnienie jest religijne: „Trwa oczyszczanie wyznawców herezji, dlatego dalej przejść nie możecie.” Pancerze są „niegdyś zapewne śnieżnobiałe, a teraz wyblakłe” — doktryna jest starsza niż ten konflikt ([[droga-do-calw|Droga do Calw]]).
+}}
+
+{{opracowanie
+Sąd nie szuka winy, tylko posłuszeństwa. Inkwizytor żąda „dowodu czystości”: głowy Dantego złożonej przed młotem i porzucenia „nieczystego pojazdu”. Gdy [[heathcliff|Heathcliff]] odmawia, werdykt zapada natychmiast — „Rozumiem. Zatem jesteście heretykami.” — i oddział „jak jeden mąż” zajmuje pozycje. Każda odpowiedź, grzeczna czy harda, prowadzi do tego samego miejsca ([[herezja|Herezja]]; [[dante|Dante]]).
+}}
+
+## Pytania
+
+{{model pewnosc=55 pytanie="Czy Inkwizycja N Corp. działa w Calw na własną rękę?"
+Inkwizytorzy mówią o „oczyszczaniu wyznawców herezji” i zamykają drogę do miasteczka, w którym jest przejście do filii Lobotomy. "trzecia strona" zajmująca filię może być właśnie nimi — [[outis|Outis]] od razu wiąże gwóźdź z meldunkiem zwiadu o ludziach N Corp. Jeśli tak, wyprawa wchodzi w spór, który nie dotyczy Złotej Gałęzi, a samego Gniazda. Opowieść nie mówi, kto wydał Inkwizytorom rozkaz ([[wjazd-do-calw|Wjazd do Calw]]; [[wojna-gniazd|Wojna Gniazd]]).
+}}
+
+{{model pewnosc=40 pytanie="Dlaczego Inkwizycja uznała za heretyka właśnie Dantego?"
+Wskazanie pada na Kierownika, choć w grupie są Grzesznicy z bronią i [[gregor|Gregor]] z protezą. Może chodzić o to, że Dante nie mówi i wygląda obco („bezbożny podróżny”), a może o to, że Inkwizycja rozpoznaje w nim coś, czego inni nie widzą — na przykład zegar zamiast głowy. Opowieść nie daje powodowi żadnego uzasadnienia ([[dante|Dante]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
