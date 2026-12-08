@@ -220,6 +220,18 @@ Pod [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] czeka go niespodzianka
 Wiadomość od LCC porządkuje mu obraz wyprawy: przy każdej operacji przy Złotej Gałęzi „ścieraliśmy się z innymi grupami”, a teraz N Corp. wysłało tam „całą masę ludzi”. Faust nie wyklucza, że „tak naprawdę wcale nie chodzi im o Złotą Gałąź”, więc cel wyprawy przestaje być oczywisty także dla niego ([[n-corp|N Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
 }}
 
+{{opracowanie
+W etapie 3-9 widzi coś, czego nie da się wytłumaczyć szybkością: „Nie mam przecież powiek, którymi mógłbym mrugnąć, więc musiałem widzieć wszystko wyraźnie, a jednak…” — a [[don-quixote|Don Quixote]] leży już z ramieniem pod butem [[vergilius|Vergiliusa]]. Notuje, że nikt się nie wtrąca, „chyba bardziej dlatego, że wszystko wskazywało na to, iż wtrącanie się niczego nie poprawi”, niż z powodu winy rycerki ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+Po zdaniu o „umowie, którą zawarliśmy tamtego dnia” zostaje mu pytanie, którego nie umie odłożyć: „Żeby jednym słowem zamknąć usta samej Don Quixote… Jaką umowę oni właściwie zawarli?” To drugi raz, gdy przewodnik zamyka komuś usta czymś, czego Dante nie zna — wcześniej podobnie zamilkł przy [[kontrakt-z-dantem|kontrakcie]] ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+W notatkach spisuje przy okazji to, czego dowiedział się o Gałęziach i o autobusie: że Gałąź to „mały, złociście lśniący przedmiot w kształcie gałązki”, że po zdobyciu „idzie do centrali”, a za Tylnymi Drzwiami otwierają się [[tozsamosci|Lochy Lustra]] ([[zlote-galezie|Złote Gałęzie]]; [[tozsamosci|Tożsamości]]).
+}}
+
 ## Relacje
 
 {{opracowanie

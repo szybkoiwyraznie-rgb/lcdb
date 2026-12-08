@@ -111,3 +111,42 @@ Trzecia wyprawa pokazuje, że przy Gałęzi bywa tłoczno. Przed [[punkt-kontrol
 {{opracowanie
 [[faust|Faust]] nie wyklucza jednak, że N Corp. „tak naprawdę wcale nie chodzi o Złotą Gałąź” — czyli przy jednym miejscu mogą się spotkać dwa różne cele, a Gałąź nie musi być tym, o który gra konkurencja ([[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
 }}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+
+## Złote Gałęzie
+
+### Zapiski #1 - 984.4.26
+
+- Mały, złociście lśniący przedmiot w kształcie gałązki.
+
+- Nie wydaje mi się, żeby to była prawdziwa gałąź. Ilekroć się zbliżam, czuję coś jakby kłujący ból głowy…
+
+- Trudno też uwierzyć, że ta cała harówka jest po to, żeby zbierać pozłacane patyki.
+
+### Zapiski #2 - 984.5.3
+
+- Grzesznicy, zbliżając się do tego przedmiotu, czują chyba dziwną siłę, coś jak zawroty głowy.
+
+Nazywa się to też rezonansem; może działa to podobnie jak bóle głowy, które czułem.
+
+- Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.
+
+Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
+:::
+}}
+
+{{opracowanie
+Dante opisuje Gałąź pierwszy raz od środka: „Mały, złociście lśniący przedmiot w kształcie gałązki”, który nie wygląda mu na „prawdziwą gałąź”, a przy zbliżaniu się wywołuje „coś jakby kłujący ból głowy”. Zbiera je z niechęcią — „Trudno też uwierzyć, że ta cała harówka jest po to, żeby zbierać pozłacane patyki.” — a mimo to zapisuje, co widzi ([[prezent-dla-syna|Prezent dla syna]]; [[zlota-galaz|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Drugi zapisek łączy to, co czuje on sam, z tym, co czują Grzesznicy: „zbliżając się do tego przedmiotu, czują chyba dziwną siłę, coś jak zawroty głowy”, co „nazywa się to też rezonansem”. To ta sama siła, o której mówiły notatki o [[grzesznicy|Grzesznikach]], a Dante podejrzewa, że działa „podobnie jak bóle głowy, które czułem” — czyli że Gałąź reaguje na niego tak samo jak na dwunastkę ([[glebia-jazni|Głębia Jaźni]]).
+}}
+
+{{opracowanie
+Trzeci zapisek dotyczy losu zdobyczy: „Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.” Na pytanie odpowiada tylko: „Idzie do centrali”. Praca Grzeszników kończy się więc na zdobyciu — dalsza droga Gałęzi jest poza autobusem ([[limbus-company|Limbus Company]]).
+}}

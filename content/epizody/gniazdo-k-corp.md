@@ -6,13 +6,13 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia]
 etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius]
-pojecia: [osobliwosc, tabu-miasta, fikserzy]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow]
+pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06
 ---
@@ -49,6 +49,14 @@ Etap 3-8 rozgrywa się w dwóch ruchach. Najpierw, gdy Grzesznicy „po dwunastu
 
 {{opracowanie
 Dopiero przed halą okazuje się, że wyprawa nie jest sama. Hamuje opancerzony wóz [[lcc|LCC]], z którego wysiadają [[effie|Effie]] i [[saude|Saude]] — żywi, w innych strojach i z tą samą pewnością siebie. Przywożą dwie wieści: że cel „zajęła już jakaś inna grupa” i że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — możliwe, że za układem z [[k-corp|K Corp.]], a być może wcale nie po Złotą Gałąź. [[dante|Dante]] dowiaduje się przy okazji, że LCC to nie dodatek do operacji, ale ludzie, których nie da się wskrzesić ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+Ostatni etap wyprawy rozgrywa się już w [[mephistopheles|autobusie]], bez walki. [[vergilius|Vergilius]] czeka na Grzeszników „z lodowatą miną”, a [[charon|Charon]] liczy minuty spóźnienia; w przejściu zostaje sama [[don-quixote|Don Quixote]] i to na niej przewodnik wyładowuje rachunek za awanturę na punkcie kontrolnym. Przerywa jej pierwszą wymówkę („Nie. Źle.”), wylicza trzy poprzednie szaleństwa i żąda nie wyjaśnień, a „przepraszam” plus planu na przyszłość ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+Potem chwyta ją za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia” — a jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”. Don Quixote kiwa głową bez słowa, a Dante zostaje z pytaniem, jaką umowę zawarli. Kara obejmuje wszystkich: „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”, a „z tej pracy się nie odchodzi” ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
 
 ## Przeciwnicy

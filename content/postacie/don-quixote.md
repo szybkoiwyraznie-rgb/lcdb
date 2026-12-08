@@ -142,6 +142,14 @@ Po reedukacji w etapie 3-8 podchodzi do [[siegfried|Siegfrieda]] „cała roztrz
 Wieść o „głąbach, które zrobiły awanturę na kontroli granicznej”, przyjmuje ze spuszczoną głową: „…W-wieść, jak widać, szybko się niesie. Niczym… Rosynant.” Narrator nie rozstrzyga, czy wstydzi się kłopotów, które sprawiła innym, czy „wstydziła się z radości, że wieść o nich się rozeszła” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[code-purple|Code Purple]]).
 }}
 
+{{opracowanie
+Etap 3-9 to jej rachunek za awanturę. W [[mephistopheles|autobusie]] zostaje sama w przejściu, gdy reszta „po cichu rozpełzła się na swoje miejsca”, a na żądanie wyjaśnień odpowiada od razu powodem, nie przeprosinami („Jam… nie mogła obojętnie minąć uciskanych słabych, przeto-”) — i słyszy „Nie. Źle.” [[vergilius|Vergilius]] wylicza trzy poprzednie szaleństwa i żąda „przepraszam” oraz planu, a gdy rycerka broni się, że „przecie od początku żądasz z góry ustalonej odpowiedzi”, słyszy, że „firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz” ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. Vergilius chwyta ją za kołnierz i pyta, czy pamięta „dzień, w którym przyjmowano cię do firmy”, przypominając „umowę, którą zawarliśmy tamtego dnia” — i mówi do niej per „pani Don Quixote”. Jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”, a ona, patrząc w nie, „po chwili bez słowa tylko kiwnęła głową”. Po tej scenie „zawsze dumna i rozpromieniona” rycerka „zwiesza nos na kwintę i podkula ogon” — jedno zdanie wystarczyło, żeby uciąć jej zapędy ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
 ## Relacje
 
 {{opracowanie

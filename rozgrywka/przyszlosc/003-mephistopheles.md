@@ -38,4 +38,6 @@ Skoro ma nawet funkcję, dzięki której w środku jest więcej miejsca, niż si
 
 ## Notatka
 
+Uwaga na częściowy wyciek: notatki z 984.5.18 i 984.5.19 o Lochach Lustra (Tylne Drzwi, moc silnika, koszt Enkefaliny) weszły na kartę [[tozsamosci]] przy dostawie LC_3_9, bo opowiadają o mechanice używanej od Canto I, nie o przyszłym zdarzeniu. Ten wpis czeka więc wyłącznie na przeobrażenie w statek i na zdanie o „dodawaniu funkcji”.
+
 Dwa zapiski o autobusie (984.5.17 i 984.5.29) trzymamy razem: pierwszy opisuje silnik Faust, Tożsamości, Tylne Drzwi i „dodawanie funkcji”, drugi mówi, że funkcja przyszła — Mephistopheles „naprawdę się przeobraził i teraz jest statkiem unoszącym się na wodzie”. Wypuść oba, gdy opowieść pokaże statek; sam wpis z 984.5.17 nie wystarczy, bo mówi o autobusie, którego jeszcze nie przeobrażono.

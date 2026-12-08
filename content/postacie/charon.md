@@ -87,6 +87,10 @@ W drodze do K Corp. Charon nuci — „… … …”, „W autobusie słychać 
 
 {{opracowanie
 Do punktu kontrolnego dowozi oddział w dobrym humorze — „Charon w dobrym humorze dojechała w dobrym humorze.” — i na tym kończy się jej rola w tym etapie; dalej [[vergilius|Vergilius]] wysiada z Grzesznikami, a autobus zostaje ([[kontrola|Kontrola]]).
+}}
+
+{{opracowanie
+Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do stu, a was dalej nie było.” Chce jeszcze coś dodać, ale [[vergilius|Vergilius]] kładzie jej dłoń na ramieniu i daje znak wzrokiem, więc zostaje jej tylko meldunek: „Werg, Charon zapamięta tę chwilę, melduje.” Obietnica cukierka wystarcza, żeby „bez gadania klapnęła na fotel kierowcy” — pierwszy raz widać, że przewodnik traktuje ją inaczej niż Grzeszników ([[rachunek-za-awanture|Rachunek za awanturę]]).
 
 ## Relacje
 

@@ -149,6 +149,14 @@ Drugi jest zasadniczy i pochodzi z ust [[faust|Faust]]: „Pan Vergilius natomia
 Po zniknięciu Siegfrieda wraca pierwszy do autobusu. [[dante|Dante]] zastanawia się, czy „od początku wysiadł, bo wiedział, że spotkamy tego całego Siegfrieda”, i tylko plecy przewodnika, „z których dało się wyczytać złość”, nie dają mu spokoju ([[autograf|Autograf]]).
 }}
 
+{{opracowanie
+Etap 3-9 pokazuje go w roli, której dotąd tylko się domyślano: egzekwuje regulamin. Gdy Grzesznicy wracają do autobusu, czeka „z lodowatą miną”, a [[charon|Charon]] ucisza jednym słowem i obietnicą cukierka. [[don-quixote|Don Quixote]] wysłuchuje jego wyliczenia („Coś podobnego zdarzyło się już trzy razy”) i zdania, które brzmi jak credo firmy: „Firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz.” Kara jest fizyczna — ramię rycerki pod jego butem — i publiczna ([[rachunek-za-awanture|Rachunek za awanturę]]; [[limbus-company|Limbus Company]]).
+}}
+
+{{opracowanie
+Najostrzejsze narzędzie zostawia na koniec: chwyta Don Quixote za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia”, a jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”. Sama umowa pozostaje nieznana — [[dante|Dante]] notuje tylko pytanie: „Jaką umowę oni właściwie zawarli?”. Potem przewodnik wykłada warunki pracy wszystkim: „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”, a kto łamie regulamin, ma policzyć koszty — „Będziecie myśleć, że lepiej umrzeć, ale nie umrzecie; zamarzy wam się wolny zawód, ale z tej pracy się nie odchodzi.” ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]; [[grzesznicy|Grzesznicy]]).
+}}
+
 ## Relacje
 
 {{opracowanie

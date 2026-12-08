@@ -129,3 +129,7 @@ Rozstanie ma posmak zapowiedzi: [[effie|Effie]] żałuje, że nie ma [[vergilius
 {{model pewnosc=50 pytanie="Po co N Corp. wysłało ludzi tam, gdzie jedzie wyprawa?"
 [[effie|Effie]] mówi o „całej masie ludzi” wysłanych kilka tygodni temu „tam, dokąd jedziemy my”, i o możliwym układzie z [[k-corp|K Corp.]], które ich przepuściło. [[faust|Faust]] nie wyklucza, że „wcale nie chodzi im o Złotą Gałąź” — a wcześniej opowieść pokazała, że przy każdej operacji w pobliżu Gałęzi kręciły się inne grupy (niedobitki [[g-corp|G Corp.]], gangi w kasynie). Skoro N Corp. idzie tą samą drogą co Limbus Company, celem może być wszystko, co leży w okolicy — od [[zlote-galezie|Złotej Gałęzi]] po coś, czego ta wyprawa jeszcze nie nazwała.
 }}
+
+{{opracowanie
+Dalszy ciąg rozgrywa się już w [[mephistopheles|autobusie]]: [[vergilius|Vergilius]] czeka na Grzeszników „z lodowatą miną” i żąda rachunku za awanturę na punkcie kontrolnym od [[don-quixote|Don Quixote]] ([[rachunek-za-awanture|Rachunek za awanturę]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}

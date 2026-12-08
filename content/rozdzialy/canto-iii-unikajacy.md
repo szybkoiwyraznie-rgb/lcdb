@@ -10,7 +10,7 @@ status: w-toku
 epizody: [gniazdo-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
-watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow]
 tagi: [galaz, k-corp, canto-iii]
 utworzono: 2026-12-06
 ---
@@ -53,4 +53,8 @@ Etap 3-6 domyka walkę w punkcie kontrolnym bez rozstrzygnięcia. Ochrona K Corp
 
 {{opracowanie
 Etap 3-7 sprowadza do hali [[siegfried|Siegfrieda]] — „wielką gwiazdę K Corp.” i Fiksera „na pensji u Skrzydła” — a etap 3-8 pokazuje, co to znaczy w praktyce: [[vergilius|Vergilius]] wita go jak kolegę z klubu i odprawia jednym zdaniem, a [[faust|Faust]] tłumaczy Dantemu, że Fikser może trzymać ze Skrzydłami albo bronić niezależności fachu. Na koniec pod punktem kontrolnym staje opancerzony wóz [[lcc|LCC]] z [[effie|Effiem]] i [[saude|Saude]], którzy przywożą wieść o ludziach [[n-corp|N Corp.]] wysłanych przed wyprawą ([[proba-sil|Próba sił]]; [[autograf|Autograf]]; [[znana-twarz-na-drodze|Znana twarz na drodze]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Odsłonę zamyka scena w [[mephistopheles|autobusie]], w której rachunek za awanturę spada na [[don-quixote|Don Quixote]]. [[vergilius|Vergilius]] żąda „przepraszam” i planu, a potem przypomina jej „umowę, którą zawarliśmy tamtego dnia” i wykłada wszystkim warunki pracy: firma „to nie miejsce na samorealizację”, a „z tej pracy się nie odchodzi” ([[rachunek-za-awanture|Rachunek za awanturę]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
