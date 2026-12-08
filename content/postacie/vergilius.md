@@ -157,6 +157,10 @@ Etap 3-9 pokazuje go w roli, której dotąd tylko się domyślano: egzekwuje reg
 Najostrzejsze narzędzie zostawia na koniec: chwyta Don Quixote za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia”, a jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”. Sama umowa pozostaje nieznana — [[dante|Dante]] notuje tylko pytanie: „Jaką umowę oni właściwie zawarli?”. Potem przewodnik wykłada warunki pracy wszystkim: „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”, a kto łamie regulamin, ma policzyć koszty — „Będziecie myśleć, że lepiej umrzeć, ale nie umrzecie; zamarzy wam się wolny zawód, ale z tej pracy się nie odchodzi.” ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]; [[grzesznicy|Grzesznicy]]).
 }}
 
+{{opracowanie
+W etapie 3-11, gdy [[sinclair|Sinclair]] żąda zawrócenia, przewodnik nie tłumaczy i nie uspokaja — ucisza go po nazwisku: „Emilu Sinclairze. Dość tych bzdur…”. Kiedy [[outis|Outis]] uderza chłopca w brzuch, przyznaje jej rację bez wahania („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a wcześniej, gdy [[rodion|Rodion]] wypomina mu bierność, odpowiada zdaniem, które słyszała już cała wyprawa: „moja pomoc nic by nie znaczyła”. Jego autorytet działa tu wyłącznie jako hamulec — nie zatrzymuje Sinclaira, tylko jego krzyk ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
 ## Relacje
 
 {{opracowanie

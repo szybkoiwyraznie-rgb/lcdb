@@ -79,3 +79,7 @@ Przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] wysiada z opancerzon
 {{opracowanie
 Przynosi najpoważniejszą wiadomość tej sceny: cel „zajęła już jakaś inna grupa”, a „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my.” Dodaje, że Skrzydło „oficjalnie się z tym nie afiszowało”, ale „skoro K Corp. ich przepuściło, to może zawarli jakiś układ”. Na koniec pyta od niechcenia o „jakieś głąby”, które „zrobiły awanturę na kontroli granicznej K Corp.” — i nie dostaje odpowiedzi ([[n-corp|N Corp.]]; [[k-corp|K Corp.]]).
 }}
+
+{{opracowanie
+W etapie 3-11 jego imię wraca przez krótkofalówkę i wtedy przestaje być imieniem człowieka. [[gregor|Gregor]] woła „Effie, tu autobus. Jak tam u was sytuacja?”, a odpowiedź brzmi jak kazanie Inkwizycji: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[ishmael|Ishmael]] pyta wprost, „czy to w ogóle był ludzki głos?”, więc w opowieści zostaje otwarte, czy Effie jeszcze mówi, czy mówi przez niego coś innego ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+}}

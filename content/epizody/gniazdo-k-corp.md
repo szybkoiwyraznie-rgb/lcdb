@@ -6,10 +6,10 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki]
 etapy_bez_fabuly: ["3-5"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
-miejsca: [mephistopheles, punkt-kontrolny-k-corp]
+miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
 pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja]
@@ -83,4 +83,8 @@ Etap 3-6 wraca do tej samej czwórki i kończy się bez rozstrzygnięcia. [[heat
 
 {{opracowanie
 Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę K Corp.”, który wpada na wezwanie „Code Purple” i rozbraja Grzeszników w niecałą minutę. To nie walka o nic: [[vergilius|Vergilius]] prosi go wprost o „porządną, ognistą reedukację”, a potem patrzy „z widocznym zadowoleniem” i tłumaczy, że Grzesznicy „muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca” ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
+}}
+
+{{opracowanie
+Etap 3-11 ma jedną scenę i dzieje się już w autobusie. Z krótkofalówki odzywa się zwiad [[lcc|LCC]], ale jego głos kończy meldunek kazaniem („Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[sinclair|Sinclair]] rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko i pierwszy raz żąda zawrócenia. [[outis|Outis]] ucisza go ciosem w brzuch, [[vergilius|Vergilius]] przyznaje jej rację, a walkę z drugą falą Inkwizycji — [[posluszny-inkwizytor-n-corp|Posłusznym Inkwizytorem N Corp.]] obok Usłużnego — dokumentuje zestawienie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}

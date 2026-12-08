@@ -139,6 +139,10 @@ W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] to ona pilnuje porzą
 Na drodze do [[calw|Calw]] trzyma formę urzędniczą: „Atakujecie bez wypowiedzenia wojny. Nieuprzejme. Wypadałoby chociaż podać, skąd jesteście.” W autobusie jako pierwsza wiąże gwóźdź z meldunkiem zwiadu LCC — „Celowali dokładnie w nas. To pewnie ci, o których mówił zespół Before… ludzie z N Corp.” ([[droga-do-calw|Droga do Calw]]; [[n-corp|N Corp.]]).
 }}
 
+{{opracowanie
+W etapie 3-11 daje pokaz dyscypliny, którego nikt jej nie zlecił: gdy [[sinclair|Sinclair]] żąda zawrócenia, ona ze spokojną miną otrzepywała dłonie i referuje rzeczowo: „Zadałam tylko cios w brzuch, taki, żeby na chwilę stracił przytomność.” [[vergilius|Vergilius]] przyznaje jej rację („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a ona idzie o krok dalej: „Tchórze są na polu walki zbędni. Nie można go po prostu wyrzucić z autobusu i jechać dalej?” Dopiero zdanie [[dante|Dantego]] — „To chyba… lekka przesada.” — zamyka sprawę, a Outis odpowiada „z niezadowoleniem”, patrząc „z góry na leżącego Sinclaira”: „…Skoro Kierownik tak mówi.” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

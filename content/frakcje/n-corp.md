@@ -76,3 +76,7 @@ To ta sama doktryna, którą nosi Średni Młot N Corp. w Świecie Lustrzanym [[
 {{opracowanie
 W etapie 3-10 N Corp. pojawia się też jako strona, która „zajmuje już” filię Lobotomy — [[vergilius|Vergilius]] mówi o „trzeciej stronie”, a [[outis|Outis]] od razu wiąże atak z meldunkiem zwiadu: „Celowali dokładnie w nas. To pewnie ci, o których mówił zespół Before… ludzie z N Corp.” ([[wjazd-do-calw|Wjazd do Calw]]).
 }}
+
+{{opracowanie
+Druga fala pod Calw pokazuje, że to nie jedna banda, a hierarchia stopni: na drodze stają [[usluzny-inkwizytor-n-corp|Usłużny]] i [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]], a [[posluszny-inkwizytor-n-corp|Posłuszny]] walczy dopiero w drugiej fali, po Usłużnym. Nazwy stopni mówią o wierności, nie o sile — stąd [[meursault|Meursault]] nazywa Nagel und Hammer „Skrzydłem, które ponad wszystko ceni doświadczenie” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}

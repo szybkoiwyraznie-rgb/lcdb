@@ -4,8 +4,8 @@ slug: inkwizycja-n-corp
 tytul: Inkwizycja N Corp.
 rodzaj_watku: glowny
 stan: otwarty
-postacie: [dante, gregor, heathcliff, outis, sinclair]
-sceny: [droga-do-calw, wjazd-do-calw]
+postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion]
+sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
 pojecia: [herezja, dzierzaca]
@@ -31,4 +31,24 @@ Inkwizytorzy mówią o „oczyszczaniu wyznawców herezji” i zamykają drogę 
 
 {{model pewnosc=40 pytanie="Dlaczego Inkwizycja uznała za heretyka właśnie Dantego?"
 Wskazanie pada na Kierownika, choć w grupie są Grzesznicy z bronią i [[gregor|Gregor]] z protezą. Może chodzić o to, że Dante nie mówi i wygląda obco („bezbożny podróżny”), a może o to, że Inkwizycja rozpoznaje w nim coś, czego inni nie widzą — na przykład zegar zamiast głowy. Opowieść nie daje powodowi żadnego uzasadnienia ([[dante|Dante]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+## Głos z krótkofalówki
+
+{{dostawa
+:::zapis
+**Effie?** (*LCCB*): …Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.
+:::
+}}
+
+{{opracowanie
+W etapie 3-11 Inkwizycja po raz pierwszy mówi nie przez usta Inkwizytora, ale przez sprzęt [[lcc|LCCB]]. Z krótkofalówki pada meldunek, który zaczyna się jak meldunek zwiadu, a kończy kazaniem: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[gregor|Gregor]] woła do mikrofonu „Effie, tu autobus”, a [[ishmael|Ishmael]] pyta to, czego nikt nie chce powiedzieć głośno: „czy to w ogóle był ludzki głos?” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}
+
+{{opracowanie
+[[sinclair|Sinclair]] rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko, i traktuje kazanie jak wezwanie pod własnym adresem: „Ona na mnie czeka. To była wiadomość, wezwanie dla mnie!” Wątek sądu zmienia więc adresata — nie chodzi już o głowę [[dante|Dantego]], ale o chłopca, którego Inkwizycja pamięta lepiej niż on sam siebie ([[calw|Calw]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+[[meursault|Meursault]] mówi wtedy o [[nagel-und-hammer|Nagel und Hammer]] zdanie, którego nie wypowiedział żaden Inkwizytor: „Skrzydło, które ponad wszystko ceni doświadczenie.” Dla Młotów doświadczeniem jest to, co przechodzi przez sąd i zostaje oczyszczone — dlatego ich oferta brzmi jak obietnica, a nie groźba ([[n-corp|N Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
 }}

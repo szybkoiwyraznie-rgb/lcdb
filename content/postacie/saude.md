@@ -83,3 +83,7 @@ Przywozi wieść z rejestru kontroli: „kilka tygodni temu N Corp. wysłało tu
 {{opracowanie
 Jej pożegnanie nie jest żartem: „Szkoda. Tym razem tak chciałam chociaż się przywitać…”, a na pytanie [[dante|Dantego]] odpowiada: „To nie całkiem żart, tak się składa.” Chodzi o [[vergilius|Vergiliusa]], którego brakuje jej bardziej niż samej operacji ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
 }}
+
+{{opracowanie
+W etapie 3-11 rozbrzmiewa jej imię, choć jej samej nie ma w kadrze: głos z krótkofalówki zaczyna jak meldunek zwiadu — „Tu… Saude…” — i zaraz przechodzi w kazanie Inkwizycji o brzemieniu grzechu i oczyszczeniu. Nikt nie odpowiada, bo nikt nie wie, czy to jeszcze [[effie|Effie]] i Saude, czy coś, co przejęło ich łączność ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}

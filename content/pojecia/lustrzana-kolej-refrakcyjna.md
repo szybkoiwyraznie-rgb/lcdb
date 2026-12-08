@@ -73,3 +73,53 @@ Rzeczywiście, skoro wrogowie, których już spotkaliśmy, na przykład Kromer, 
 {{opracowanie
 Zapiski z dwóch dni układają się w jedną instrukcję obsługi: pociąg rusza tylko z całą dwunastką, na każdej stacji walka czeka na wyjście z wagonu, a na końcu trasy można wysiąść tam, skąd wraca się do autobusu. Wartość wyprawy okazuje się materialna — [[faust|Faust]] wynosi ze skrzyni przy wyjściu „stos surowców” ([[tozsamosci|Tożsamości]]).
 }}
+
+{{dostawa
+:::zapis
+## Lustrzana Kolej Refrakcyjna, linia 1
+
+### Zapiski #1 - 984.5.20
+
+- Stacja, na której już byliśmy, ale teraz jest zamknięta.
+
+- Miejsce skąpane w niebieskawej poświacie.
+
+- Spotkaliśmy wrogów, z którymi już walczyliśmy, ale też Anomalie, których nie widzieliśmy w żadnej filii.
+
+- Spotkaliśmy też Anomalie, z którymi mogliśmy wchodzić w interakcje w Lochach Lustra. Według Faust przestrzenie Anomalii, z którymi w Lochach Lustra dało się porozumieć albo coś zrobić, to ich wewnętrzne obrazy, ich światy.
+
+Może pociąg dojechał do jednego z tych światów.
+
+- To może jednak nie symulacja…
+
+:::
+}}
+
+{{opracowanie
+Linia 1 prowadzi na stację „skąpaną w niebieskawej poświacie” — tę samą, na której wyprawa już była, ale teraz zamkniętą. Wrogowie się powtarzają, Anomalie nie: Dante notuje, że spotkali „Anomalie, których nie widzieliśmy w żadnej filii”, a także te, „z którymi mogliśmy wchodzić w interakcje w Lochach Lustra”. Według [[faust|Faust]] przestrzenie takich Anomalii „to ich wewnętrzne obrazy, ich światy”, więc pociąg mógł dojechać do jednego z nich — i Dante pierwszy raz pisze to, czego wcześniej nie umiał rozstrzygnąć: „To może jednak nie symulacja…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
+{{dostawa
+:::zapis
+## Lustrzana Kolej Refrakcyjna, linia 2
+
+### Zapiski #1 - 984.5.21
+
+- W przeciwieństwie do linii 1 stacja jest w zielonkawej poświacie. Pewnie każda linia o innym numerze ma inny kolor.
+
+- Tym razem też spotkaliśmy Anomalie, które widzieliśmy w Lochach Lustra, ale z którymi jeszcze nie walczyliśmy.
+
+- Do stacji końcowej dotarliśmy przez dużo mniej stacji niż na linii 1, więc wszyscy wiwatowali, ale kiedy Yi Sang, spojrzawszy na jakiś symbol wyryty na stacji, stwierdził, że to chyba linia okrężna, którą trzeba objechać wiele razy, posypały się narzekania kilku Grzeszników.
+
+- Przy każdym okrążeniu mijaliśmy te same stacje, ale pojawiały się też nowe.
+
+- Przy czwartym okrążeniu Heathcliff zaczął wrzeszczeć, jak długo jeszcze mamy krążyć, bo on zaraz padnie trupem. Paru Grzeszników się zaniepokoiło, ale na szczęście uspokoili się, kiedy Yi Sang powiedział, że z oznaczeń wynika chyba, że piąte okrążenie będzie ostatnie.
+
+- Po piątym okrążeniu w skrzyni rzeczy znalezionych było sporo różnych surowców. Pewnie od linii zależy, jak przebiega jazda, tak jak tym razem.
+
+:::
+}}
+
+{{opracowanie
+Linia 2 zmienia kolor poświaty na zielonkawy i Dante od razu zgaduje regułę: „Pewnie każda linia o innym numerze ma inny kolor.” Tu przeciwnicy są nowi — wrogowie, „których widzieliśmy w Lochach Lustra, ale z którymi jeszcze nie walczyliśmy” — a stacja końcowa przychodzi szybciej niż na linii 1. Radość psuje [[yi-sang|Yi Sang]], odczytując symbol wyryty na peronie jako znak „linii okrężnej, którą trzeba objechać wiele razy”; przy czwartym okrążeniu [[heathcliff|Heathcliff]] „zaczął wrzeszczeć, jak długo jeszcze mamy krążyć, bo on zaraz padnie trupem”, a uspokaja go dopiero zapowiedź, że piąte okrążenie będzie ostatnie. Po piątym w skrzyni leży „sporo różnych surowców” — „Pewnie od linii zależy, jak przebiega jazda”. Droga się zmienia, nagroda nie ([[tozsamosci|Tożsamości]]; [[faust|Faust]]).
+}}

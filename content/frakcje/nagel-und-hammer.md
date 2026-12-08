@@ -4,7 +4,7 @@ slug: nagel-und-hammer
 tytul: Nagel und Hammer
 rodzaj: ugrupowanie
 skrot: Nagel und Hammer
-postacie: [don-quixote, rodion, dante, heathcliff, gregor]
+postacie: [don-quixote, rodion, dante, heathcliff, gregor, meursault, sinclair, outis, vergilius, faust, ishmael, ryoshu]
 watki: [inkwizycja-n-corp]
 pojecia: [herezja, dzierzaca, tozsamosci, fikserzy]
 tagi: [n-corp, inkwizycja, wiara]
@@ -18,7 +18,7 @@ Zbrojne ramię wiary [[n-corp|N Corp.]] — „zwane też Gwoździem i Młotem�
 }}
 
 {{opracowanie
-W kronice ma dwa oblicza i oba są lustrzane. Na drodze do [[calw|Calw]] stoi jako oddział: „ludzie od stóp do głów zakuci w pancerze, niegdyś zapewne śnieżnobiałe, a teraz wyblakłe”, którzy zamykają drogę „oczyszczaniem wyznawców herezji”. W Świecie Lustrzanym jest hierarchią jednostek: Młoty Małe, Średnie i Wielkie, a nad nimi Surowy i Dostojny Inkwizytor ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]; [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]).
+W kronice ma dwa oblicza i oba są lustrzane. Na drodze do [[calw|Calw]] stoi jako oddział: „ludzie od stóp do głów zakuci w pancerze, niegdyś zapewne śnieżnobiałe, a teraz wyblakłe”, którzy zamykają drogę „oczyszczaniem wyznawców herezji”. W Świecie Lustrzanym jest hierarchią jednostek: Młoty Małe, Średnie i Wielkie, a nad nimi Surowy i Dostojny Inkwizytor. W piechocie stoją obok siebie [[usluzny-inkwizytor-n-corp|Usłużny]] i [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]] — im dalej w szyk, tym głośniejsza w nazwie wierność, a nie siła ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
 }}
 
 ## Hierarchia Młotów
@@ -57,6 +57,22 @@ Drugi stopień dowodzenia, Dostojny Inkwizytor, mówi o ludziach jak o egzemplar
 {{opracowanie
 Stopień zdobywa się pobożnością, nie sprawnością. [[rodion|Rodion]] w Świecie Lustrzanym opowiada to bez wahania: „Średnim Młotem zostałam niedawno. Bo byłam najpobożniejsza spośród Małych!” — czyli między Małym a Średnim Młotem rozstrzyga żarliwość, a nie liczba oczyszczonych rejonów. [[don-quixote|Don Quixote]] trafiła do tej samej hierarchii inną drogą: „ani razu nie poddano jej ‘szkoleniu’”, a mimo to doszła do stopnia Średniego Młota — więc w tym porządku brak szkolenia i brak konserwy nie przeszkadzają w awansie, jeśli wiara jest wystarczająco głośna ([[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]]; [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
 }}
+}}
+
+## Druga fala
+
+{{dostawa
+:::zapis
+**Inkwizytor** (*Nagel und Hammer*): Jesteśmy Inkwizytorami. Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech.
+:::
+}}
+
+{{opracowanie
+Po pierwszym starciu pod [[calw|Calw]] formacja nie znika — w etapie 3-11 na drogę wychodzi druga fala, w której obok [[usluzny-inkwizytor-n-corp|Usłużnego Inkwizytora]] walczy [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]] Stopnie noszą tu nazwy posłuszeństwa, nie broni: posłuszny idzie za usłużnym, a różni ich miejsce w szyku ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}
+
+{{opracowanie
+[[meursault|Meursault]] dodaje Młotom to, czego nie mówi żaden Inkwizytor: „Nagel und Hammer… Skrzydło, które ponad wszystko ceni doświadczenie.” W tym samym autobusie, w którym [[sinclair|Sinclair]] rozpoznaje gwizd kreatury z rodzinnego miasteczka, to zdanie brzmi jak wyrok na samo pojęcie doświadczenia — Młoty cenią je tylko wtedy, gdy kończy się oczyszczeniem ([[n-corp|N Corp.]]; [[herezja|Herezja]]).
 }}
 
 ## Dzierżąca i głos
@@ -104,3 +120,12 @@ Formacja jest zbrojna i liczna — [[vergilius|Vergilius]] każe wysiadać wszys
 {{model pewnosc=45 pytanie="Czy Nagel und Hammer to zakon, oddział Skrzydła, czy osobna organizacja?"
 Inkwizytorzy mówią o sobie jak o formacji z własnym godłem i stopniami (Młoty, Inkwizytorzy Surowi i Dostojni), a [[ishmael|Ishmael]] pointuje, że „pracujecie dla Nagel und Hammer” — czyli dla kogoś, kto ich zatrudnia. [[faust|Faust]] tłumaczy nazwę jak nazwę własną. Opowieść nie mówi, czy Nagel und Hammer podlega N Corp. bezpośrednio, czy jest organizacją, dla której Skrzydło jest tylko zapleczem ([[n-corp|N Corp.]]; [[dzierzaca|Dzierżąca]]).
 }}
+
+## Starcia
+
+{{opracowanie
+- [[droga-do-calw|Droga do Calw]] (etap 3-10) — oddział zamyka drogę do miasteczka i sądzi Grzeszników; walkę dokumentuje [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]
+- [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]] (etap 3-11) — druga fala pod bramami; [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]]
+- W Świecie Lustrzanym formacja występuje jako hierarchia [[tozsamosci|Tożsamości]]: [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] i [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]
+}}
+

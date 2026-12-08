@@ -30,6 +30,10 @@ Sama nazwa działa na [[sinclair|Sinclaira]] jak uderzenie: „Na dźwięk nazwy
 Calw to także rodzinne miasto Hermanna Hessego, autora *Demiana*, z którego pochodzi [[sinclair|Sinclair]] — bohater tej opowieści nosi nazwisko narratora powieści, a jego twórca urodził się właśnie tutaj ([[demian|Demian]]).
 }}
 
+{{opracowanie
+Pod bramami miasteczka Calw przestaje być celem podróży, a staje się adresem. Kazanie Inkwizycji nadchodzi przez krótkofalówkę LCC — „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni” — i to wystarcza, żeby [[sinclair|Sinclair]] rozpoznał w nim gwizd „tej kreatury”, która wymordowała jego miasteczko. Miasteczko jest więc miejscem, do którego ktoś wraca, choć nikt z wyprawy jeszcze w nim nie był ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
 ## Gdzie to jest
 
 {{opracowanie

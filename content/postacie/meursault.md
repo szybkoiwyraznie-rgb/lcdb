@@ -98,6 +98,10 @@ Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] liczy to, co 
 {{opracowanie
 W etapie 3-6 zamyka bezradność walki dwoma zdaniami, bez jednego zbędnego słowa: „Co się odetnie, to odrasta. Trudno prowadzić walkę.” Gdy [[heathcliff|Heathcliff]] wybucha, on już wie, że to nie zmęczenie, tylko mechanizm ([[pociski-hp|Pociski HP]]).
 
+{{opracowanie
+W etapie 3-11 mówi o wrogach jak o instytucji i to on nazywa ich wartość: „Nagel und Hammer… Skrzydło, które ponad wszystko ceni doświadczenie.” Na pytanie [[dante|Dantego]] dopowiada formułą, którą wyraźnie skądś zna: „Człowiekowi przeznaczone jest doświadczać i działać na miarę własnej wartości… Tak mówią o doświadczeniu.” Reszta rozmowy o sądzie i herezji go nie zajmuje — odpowiada tylko wtedy, gdy trzeba podać definicję ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

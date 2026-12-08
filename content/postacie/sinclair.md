@@ -6,9 +6,9 @@ rola: grzesznik
 numer_grzesznika: 10
 pierwowzor: Emil Sinclair — narrator „Demiana” Hessego
 pierwsze_wystapienie: dwunastu-grzesznikow
-miejsca: [mephistopheles]
+miejsca: [mephistopheles, calw]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, inkwizycja-n-corp]
 pojecia: [enkefalina]
 konteksty: [demian, sublimacja-psychologia]
 tagi: [grzesznicy, mapa]
@@ -159,6 +159,14 @@ W tym samym etapie dostaje Tożsamość, która odwraca jego rolę: w Południow
 
 {{opracowanie
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie ma ani jednej kwestii — jest tylko chłopiec, który przechodzi przez kolejkę i nie podnosi ręki. Cała jego obecność w tym etapie mieści się w tym, co działo się chwilę wcześniej, na pokładzie ([[nucenie|Nucenie]]; [[code-purple|Code Purple]]).
+
+{{opracowanie
+W etapie 3-11 strach pierwszy raz zamienia się w sprzeciw. Gdy z krótkofalówki pada kazanie Inkwizycji, Sinclair rozpoznaje w nim gwizd: „Przecież słychać było gwizd! Na samym końcu… cichutko…”, a potem mówi wprost, że to „ta kreatura” przyszła „żeby wymordować całe nasze miasteczko”. Prosi o zawrócenie — „Nie chcę tam jechać, zawróćmy, proszę. Jeszcze nie jest za późno, wystarczy obrócić kierownicę…” — i to jest pierwszy raz, gdy odmawia całej wyprawie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+Odpowiedź dostaje natychmiast i bez dyskusji: [[outis|Outis]] „zadała tylko cios w brzuch, taki, żeby na chwilę stracił przytomność”, [[vergilius|Vergilius]] przyznaje jej rację („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a [[dante|Dante]] notuje, że chłopiec „był strachliwy, ale nigdy dotąd się nie sprzeciwiał” i że nie jest w stanie odpowiedzieć „nawet gdybym zapytał”. Po odzyskaniu przytomności Sinclair mówi już tylko: „Prze… praszam. Ja też idę. Nie mogę być kulą u nogi.” — a nikt nie pyta, przed czym go ostrzegł ([[outis|Outis]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+}}
 
 ## Relacje
 
