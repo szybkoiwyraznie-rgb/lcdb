@@ -11,7 +11,7 @@ tagi: [grzesznicy, limbus-company, kontrakt]
 interpretacje:
   - data: "2026-12-08 21:10"
     fragment: Warunki pracy
-    zmiana: Etap 3-9 dodał „umowę, którą zawarliśmy tamtego dnia” i zdanie „z tej pracy się nie odchodzi”; hipoteza o mianie podniesiona 50 → 60.
+    zmiana: Etap 3-9 dodał „umowę, którą zawarliśmy tamtego dnia” i zdanie „z tej pracy się nie odchodzi”; pytanie o miano podniesione 50 → 60.
     pewnosc_poprzedniego: 50
     pewnosc: 60
     poprzednio: |
