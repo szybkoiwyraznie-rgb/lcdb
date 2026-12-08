@@ -16,7 +16,7 @@ Posłuszny Inkwizytor N Corp. to drugi stopień piechoty [[nagel-und-hammer|Nage
 }}
 
 {{opracowanie
-Walka pokazuje, że imię stopnia mówi o posłuszeństwie, nie o sile. Posłuszny trzyma się rozkazów z tej samej litanii co reszta: „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”, a jego ciosy noszą nazwy czynności z kazania — Stukanie, Młotkowanie, Przybijanie gwoździem i Sąd nad herezją. Stukanie brzmi jak pukanie do drzwi, którymi Inkwizycja chce wejść — i jest jedynym ciosem oddziału, który niczego nie łamie, a tylko obwieszcza przybycie. Dopóki oddział stoi, bije równo; gdy pada towarzysz, „Szlachetna to ofiara” dodaje mu sił, więc druga fala jest groźniejsza od pierwszej ([[herezja|Herezja]]; [[n-corp|N Corp.]]).
+Walka pokazuje, że imię stopnia mówi o posłuszeństwie, nie o sile. Posłuszny trzyma się rozkazów z tej samej litanii co reszta: „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”, a jego ciosy noszą nazwy czynności z kazania — Stukanie, Młotkowanie i Przybijanie gwoździem. Stukanie brzmi jak pukanie do drzwi, którymi Inkwizycja chce wejść — i jest jedynym ciosem oddziału, który niczego nie łamie, a tylko obwieszcza przybycie. Dopóki oddział stoi, bije równo; gdy pada towarzysz, „Szlachetna to ofiara” dodaje mu sił, więc druga fala jest groźniejsza od pierwszej ([[herezja|Herezja]]; [[n-corp|N Corp.]]).
 }}
 
 ## Starcia

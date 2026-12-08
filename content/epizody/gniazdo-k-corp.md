@@ -7,7 +7,7 @@ kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
 sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki]
-etapy_bez_fabuly: ["3-5"]
+etapy_bez_fabuly: ["3-5", "3-12"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
@@ -87,4 +87,8 @@ Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę
 
 {{opracowanie
 Etap 3-11 ma jedną scenę i dzieje się już w autobusie. Z krótkofalówki odzywa się zwiad [[lcc|LCC]], ale jego głos kończy meldunek kazaniem („Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[sinclair|Sinclair]] rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko i pierwszy raz żąda zawrócenia. [[outis|Outis]] ucisza go ciosem w brzuch, [[vergilius|Vergilius]] przyznaje jej rację, a walkę z drugą falą Inkwizycji — [[posluszny-inkwizytor-n-corp|Posłusznym Inkwizytorem N Corp.]] obok Usłużnego — dokumentuje zestawienie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Etap 3-12 („Inkwizytorzy 3”) nie ma w opowieści żadnej sceny, więc rozgrywa się tylko jako walka, bez fabuły. Trzecia fala jest najszersza z wszystkich: [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]] otwierają szyk, a razem z nimi wchodzi [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — najwyższy stopień piechoty, wyłącznie jako wsparcie. Wszystkich obowiązuje ta sama zasada oddziału — „Szlachetna to ofiara”, czyli siła za poległego towarzysza — więc starcie z Inkwizycją nie kończy się na drugiej fali ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
 }}

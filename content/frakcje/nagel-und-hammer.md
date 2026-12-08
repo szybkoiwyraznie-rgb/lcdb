@@ -18,7 +18,7 @@ Zbrojne ramię wiary [[n-corp|N Corp.]] — „zwane też Gwoździem i Młotem�
 }}
 
 {{opracowanie
-W kronice ma dwa oblicza i oba są lustrzane. Na drodze do [[calw|Calw]] stoi jako oddział: „ludzie od stóp do głów zakuci w pancerze, niegdyś zapewne śnieżnobiałe, a teraz wyblakłe”, którzy zamykają drogę „oczyszczaniem wyznawców herezji”. W Świecie Lustrzanym jest hierarchią jednostek: Młoty Małe, Średnie i Wielkie, a nad nimi Surowy i Dostojny Inkwizytor. W piechocie stoją obok siebie [[usluzny-inkwizytor-n-corp|Usłużny]] i [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]] — im dalej w szyk, tym głośniejsza w nazwie wierność, a nie siła ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
+W kronice ma dwa oblicza i oba są lustrzane. Na drodze do [[calw|Calw]] stoi jako oddział: „ludzie od stóp do głów zakuci w pancerze, niegdyś zapewne śnieżnobiałe, a teraz wyblakłe”, którzy zamykają drogę „oczyszczaniem wyznawców herezji”. W Świecie Lustrzanym jest hierarchią jednostek: Młoty Małe, Średnie i Wielkie, a nad nimi Surowy i Dostojny Inkwizytor. W piechocie stoją obok siebie [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — im dalej w szyk, tym głośniejsza w nazwie wierność, a nie siła ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
 }}
 
 ## Hierarchia Młotów
@@ -125,7 +125,8 @@ Inkwizytorzy mówią o sobie jak o formacji z własnym godłem i stopniami (Mło
 
 {{opracowanie
 - [[droga-do-calw|Droga do Calw]] (etap 3-10) — oddział zamyka drogę do miasteczka i sądzi Grzeszników; walkę dokumentuje [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]
-- [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]] (etap 3-11) — druga fala pod bramami; [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]]
+- [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]] (etap 3-11) — druga fala pod bramami ([[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]])
+- etap 3-12, trzecia fala — walka bez fabuły; [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] wchodzi jako wsparcie
 - W Świecie Lustrzanym formacja występuje jako hierarchia [[tozsamosci|Tożsamości]]: [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] i [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]
 }}
 

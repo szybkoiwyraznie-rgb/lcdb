@@ -78,5 +78,5 @@ W etapie 3-10 N Corp. pojawia się też jako strona, która „zajmuje już” f
 }}
 
 {{opracowanie
-Druga fala pod Calw pokazuje, że to nie jedna banda, a hierarchia stopni: na drodze stają [[usluzny-inkwizytor-n-corp|Usłużny]] i [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]], a [[posluszny-inkwizytor-n-corp|Posłuszny]] walczy dopiero w drugiej fali, po Usłużnym. Nazwy stopni mówią o wierności, nie o sile — stąd [[meursault|Meursault]] nazywa Nagel und Hammer „Skrzydłem, które ponad wszystko ceni doświadczenie” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+Druga fala pod Calw pokazuje, że to nie jedna banda, a hierarchia stopni: na drodze stają [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]], a każdy z nich wchodzi w innej fali: Usłużny otwiera, Posłuszny idzie za nim, Oddany wspiera dopiero trzecią. Nazwy stopni mówią o wierności, nie o sile — stąd [[meursault|Meursault]] nazywa Nagel und Hammer „Skrzydłem, które ponad wszystko ceni doświadczenie” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}
