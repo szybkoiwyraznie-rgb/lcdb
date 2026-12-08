@@ -47,6 +47,38 @@ Rozkazy padają jak komenda wojskowa i tak samo brzmią nazwy: „Średnie i Ma�
 
 {{opracowanie
 Drugi stopień dowodzenia, Dostojny Inkwizytor, mówi o ludziach jak o egzemplarzach: o jednej z Młotów opowiada, że „odkąd była Małym Młotem, ani razu nie poddano jej ‘szkoleniu’”, a jej buty nazywa „jej towarzyszami w wymierzaniu sprawiedliwości”. W tym samym oddziale „ani razu nie tknęła konserwy” brzmi jak zarzut, nie jak pochwała — wspólnota Młotów mierzy się więc uczestnictwem w tym samym życiu, także jego najpodlejszą częścią ([[don-quixote|Don Quixote]]).
+
+{{dostawa
+:::zapis
+- **Rozmowa 3:** Średnim Młotem zostałam niedawno. Bo byłam najpobożniejsza spośród Małych! Ufu, jestem z siebie taka dumna…
+:::
+}}
+
+{{opracowanie
+Stopień zdobywa się pobożnością, nie sprawnością. [[rodion|Rodion]] w Świecie Lustrzanym opowiada to bez wahania: „Średnim Młotem zostałam niedawno. Bo byłam najpobożniejsza spośród Małych!” — czyli między Małym a Średnim Młotem rozstrzyga żarliwość, a nie liczba oczyszczonych rejonów. [[don-quixote|Don Quixote]] trafiła do tej samej hierarchii inną drogą: „ani razu nie poddano jej ‘szkoleniu’”, a mimo to doszła do stopnia Średniego Młota — więc w tym porządku brak szkolenia i brak konserwy nie przeszkadzają w awansie, jeśli wiara jest wystarczająco głośna ([[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]]; [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
+}}
+}}
+
+## Dzierżąca i głos
+
+{{dostawa
+:::zapis
+**Faust** (*Dzierżąca*): Proszę tak uczynić.
+:::
+}}
+
+{{opracowanie
+Wiara Młotów ma postać i głos. W historii [[sredni-mlot-n-corp-rodion|Rodion]] prośbę o oczyszczenie rodzinnego miasta przyjmuje „Dzierżąca”, której kwestię archiwum przypisuje [[faust|Faust]] — czyli w tym Świecie Lustrzanym Faust jest tą, której Młoty służą. To odwrócenie ról z autobusu: tam Faust jest Grzesznicą w załodze [[mephistopheles|Mephistophelesa]], tu stoi po stronie czczonej.
+}}
+
+{{dostawa
+:::zapis
+**Rodion:** Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem.
+:::
+}}
+
+{{opracowanie
+Dzierżąca nie dowodzi rozkazem — wystarcza jej głos. „Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem”, a Młot słyszy go nawet wtedy, gdy nikt nie mówi: „Dzierżąca… Ponieważ Dzierżąca tego pragnie…” ([[dzierzaca|Dzierżąca]]). Dlatego jej polecenie brzmi tak krótko: „Proszę tak uczynić.” — i wystarcza, żeby tej samej nocy mieszkańcy Zaułków „zmienili się w wieże z trupów”.
 }}
 
 ## Droga do Calw
@@ -59,6 +91,10 @@ Drugi stopień dowodzenia, Dostojny Inkwizytor, mówi o ludziach jak o egzemplar
 
 {{opracowanie
 Na drodze do [[calw|Calw]] Nagel und Hammer występuje jako formacja, która nie negocjuje. [[gregor|Gregor]] próbuje farsy („Wycieczka…! To jest autobus wycieczkowy.”), a Inkwizytor odpowiada warunkiem nie do spełnienia: „Zetnijcie głowę temu bezbożnemu podróżnemu”, „klęknijcie przed naszym młotem” i zostawcie „ten nieczysty pojazd”. Odmowa [[heathcliff|Heathcliffa]] zamyka sprawę jednym zdaniem: „Rozumiem. Zatem jesteście heretykami.” ([[herezja|Herezja]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+}}
+
+{{opracowanie
+Dwie [[tozsamosci|Tożsamości]] pokazują tę hierarchię od środka: [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]] [[don-quixote|Don Quixote]] i [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] [[rodion|Rodion]]. Obie stoją na tym samym stopniu i obie powtarzają ten sam werset — „Ale z tobą postanowię przymierze moje” z „Rozdziału 6, wiersza 18” — więc wspólnota wiary trzyma je razem mocniej niż stopnie ([[dzierzaca|Dzierżąca]]).
 }}
 
 {{opracowanie

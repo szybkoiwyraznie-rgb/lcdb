@@ -63,6 +63,16 @@ W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i 
 Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
+## Tożsamości Grzeszników
+
+{{opracowanie
+W Światach Lustrzanych dwanaścioro Grzeszników rozchodzi się po Mieście, ale część z nich zostaje przy firmie. [[lcb-grzesznik-don-quixote|Don Quixote]], [[lcb-grzesznik-faust|Faust]], [[lcb-grzesznik-gregor|Gregor]], [[lcb-grzesznik-heathcliff|Heathcliff]], [[lcb-grzesznik-hong-lu|Hong Lu]], [[lcb-grzesznik-ishmael|Ishmael]], [[lcb-grzesznik-meursault|Meursault]], [[lcb-grzesznik-outis|Outis]], [[lcb-grzesznik-rodion|Rodion]], [[lcb-grzesznik-ryoshu|Ryōshū]], [[lcb-grzesznik-sinclair|Sinclair]] i [[lcb-grzesznik-yi-sang|Yi Sang]] noszą tam Tożsamość „LCB Grzesznik” — czyli tę samą, którą mają w autobusie ([[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+Dwie z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lccb-ishmael|Zastępca kierownika LCCB]] przenosi [[ishmael|Ishmael]] do [[lcc|LCC]] sprzed wyprawy, a [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]] wysyła [[sinclair|Sinclaira]] na egzamin do [[stowarzyszenie-zwei|Zwei]]. W obu przypadkach firma znika z tła — lustro pokazuje Grzesznika w mundurze kogoś innego.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

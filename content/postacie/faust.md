@@ -229,6 +229,10 @@ W etapie 3-10 mówi o zwiadzie jak o rozkazie już wydanym („Wysłano Sekcję 
 **[[yi-sang|Yi Sang]].** Jedyny, przy którym mówi o Lustrze jak przy kimś, kto rozumie — zaczyna zdanie, on je kończy.
 }}
 
+{{opracowanie
+**[[dzierzaca|Dzierżąca]].** W Świecie Lustrzanym to ona jest Dzierżącą, której służą Młoty [[nagel-und-hammer|Nagel und Hammer]] — jej kwestię „Proszę tak uczynić.” słyszy [[rodion|Rodion]], gdy prosi o zgodę na oczyszczenie rodzinnego miasta. Lustro odwraca więc jej miejsce z autobusu: tam jest Grzesznicą w załodze, tu stoi po stronie czczonej.
+}}
+
 ## Pierwowzór
 
 {{kwerenda

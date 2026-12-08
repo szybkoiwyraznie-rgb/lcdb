@@ -96,3 +96,9 @@ Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] lic
 {{opracowanie
 Objaśnienia spisane dla Kierownika nazywają wprost katastrofę, którą [[ishmael|Ishmael]] określała dotąd półsłówkiem „tamto”: Lobotomy Corporation, dawne [[skrzydla|Skrzydło]] Gniazda L zaopatrujące całe Miasto w prąd, upadło po wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami, a miejsce Skrzydła Gniazda L „wciąż pozostaje puste”. Ponieważ jej sieć energetyczna oplatała całe Miasto, zrujnowane [[filie-l-corp|filie]] przetrwały w różnych Dystryktach — pełne cennych pozostałości, a zarazem „tego, co najgroźniejsze” ([[anomalie|Anomalie]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
+
+## W Światach Lustrzanych
+
+{{opracowanie
+Firma wraca w Tożsamości [[ocalala-pracownica-lobotomy-corporation-faust|Ocalała pracownica Lobotomy Corporation]], w której [[faust|Faust]] jest jedną z tych, którzy przeżyli upadek Skrzydła. To ten sam czas, który kronika zna z ruin filii: „pióro upadłego Skrzydła”, ludzi bez Gniazda i pracowników, którzy zostali przy swoich filiach ([[faust|Faust]]; [[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
