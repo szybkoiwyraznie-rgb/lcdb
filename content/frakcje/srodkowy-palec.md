@@ -45,7 +45,7 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-kurokumo|Klan Kurokumo]] jest „organizacja podległa ‘Palcowi’, i to samemu Kciukowi”, który „ponad wszystko ceni dyscyplinę, zasady i hierarchię”, a rangi schodzą od kumicho przez kashirę i zastępcę po wakashu — „Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
+Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-kurokumo|Klan Kurokumo]] jest „organizacja podległa ‘Palcowi’, i to samemu [[kciuk|Kciukowi]]”, który „ponad wszystko ceni dyscyplinę, zasady i hierarchię”, a rangi schodzą od kumicho przez kashirę i zastępcę po wakashu — „Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
 }}
 
 ## Zemsta rodziny

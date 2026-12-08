@@ -240,3 +240,9 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Zasada.** Z katalogu Tożsamości cytujemy: opis, kwestie, historię. Tabele umiejętności streszczamy prozą („Okładanie i Obezwładnienie nakładają Drżenie”), bez liczb, statusów i nazw typów ciosów z tabeli.
 - **Objaw pokrewny.** „Pasywka” i statusy typu „Wzrost Mocy Ataku” są zakazane również w prozie opracowania — pisać „zdolność działająca sama”, „bije mocniej”.
 - **Brama dosłowności a archiwum.** Jeśli z archiwum Tożsamości nie da się zacytować wszystkich wierszy bez tabel, to nie błąd karty: `npm run zapis` wymaga cytatu **każdego** wiersza, więc archiwum trzeba przyciąć przy dostawie (`--zapisz` bierze sekcję w całości) albo świadomie zaakceptować `✗` w tej pozycji — dotąd zawsze kończyło się przycięciem.
+
+## 2.28. Nazwa w cudzej historii nie tworzy karty — ale dwie wzmianki już tak
+
+- **Objaw (2026-12-08, LC_3_10).** Stowarzyszenie Zwei weszło do kroniki historią Tożsamości Sinclaira, a ja wpisałem je tylko w relacje tej karty. [[Stowarzyszenie Seven]] miało kartę od tygodni z tego samego rodzaju materiału. Właściciel zapytał wprost: „czemu nie stworzyłeś stron dla Stowarzyszeń, których przedstawicieli już mamy?”. Audyt wykazał pięć takich organizacji: Zwei, Hana, Kciuk, Nagel und Hammer, R Corp. — każda z materiałem, żadna z relacją, więc każda poza grafem i poza kwerendą.
+- **Zasada:** próg karty organizacji to **dwa niezależne źródła albo pole relacji** (ADR 0035). Jedna wzmianka zostaje sekcją na karcie nadrzędnej. Karta bez sceny musi wskazać źródło (Światy Lustrzane, Notatki) i osobnym akapitem powiedzieć, czego opowieść jeszcze nie mówi.
+- **Pułapka:** zakładając kartę organizacji, dopisz linki w kartach, które już o niej mówiły — inaczej powstaje „nazwa bez karty” z drugiej strony, a karta `skrzydla` nadal będzie pisać „piąta nazwa nie ma jeszcze własnej karty”.

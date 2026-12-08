@@ -13,7 +13,7 @@ utworzono: 2026-12-05
 ## Opis
 
 {{opracowanie
-Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]] — „wielkich organizacji zarządzających Fikserami”, którym sprawy Miasta przydziela się „zgodnie z ich specjalnością” — a zarazem stowarzyszenie, z którym kronika ma do czynienia przez lustrzany świat: w Południowej Sekcji 6 służy w nim [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południowa Sekcja 6 Stowarzyszenia Seven]], Tożsamość [[ryoshu|Ryōshū]]. Stawia ją w świetle zasady organizacji: „Seven zbiera informacje, ale swoich nikomu nie oddaje. Taka panowała u nich zasada.”
+Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]] — „wielkich organizacji zarządzających Fikserami”, obok [[stowarzyszenie-zwei|Zwei]] i pod okiem [[stowarzyszenie-hana|Hany]], którym sprawy Miasta przydziela się „zgodnie z ich specjalnością” — a zarazem stowarzyszenie, z którym kronika ma do czynienia przez lustrzany świat: w Południowej Sekcji 6 służy w nim [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południowa Sekcja 6 Stowarzyszenia Seven]], Tożsamość [[ryoshu|Ryōshū]]. Stawia ją w świetle zasady organizacji: „Seven zbiera informacje, ale swoich nikomu nie oddaje. Taka panowała u nich zasada.”
 }}
 
 {{opracowanie

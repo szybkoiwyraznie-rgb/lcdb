@@ -14,7 +14,7 @@ utworzono: 2026-12-08
 ## Opis
 
 {{opracowanie
-[[tozsamosci|Tożsamość]] [[sinclair|Sinclaira]] z Południowej Sekcji 6 [[stowarzyszenia-i-biura|Stowarzyszenia Zwei]] — Fikser, który nie uderza najmocniej, tylko zasłania. Ciosy mówią to samo co kwestie: Okładanie i Obezwładnienie to uderzenia nakładające Drżenie, Mocny cios kończy wymianę, a obrona nazywa się Garda. Drżenie jest słowem kluczowym całej Tożsamości — dwie pierwsze umiejętności nakładają je niemal każdą monetą, a Mocny cios wywołuje jego wybuch ([[fikserzy|Fikserzy]]).
+[[tozsamosci|Tożsamość]] [[sinclair|Sinclaira]] z Południowej Sekcji 6 [[stowarzyszenie-zwei|Stowarzyszenia Zwei]] — Fikser, który nie uderza najmocniej, tylko zasłania. Ciosy mówią to samo co kwestie: Okładanie i Obezwładnienie to uderzenia nakładające Drżenie, Mocny cios kończy wymianę, a obrona nazywa się Garda. Drżenie jest słowem kluczowym całej Tożsamości — dwie pierwsze umiejętności nakładają je niemal każdą monetą, a Mocny cios wywołuje jego wybuch ([[fikserzy|Fikserzy]]).
 }}
 
 {{opracowanie

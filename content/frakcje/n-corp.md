@@ -66,7 +66,7 @@ Ani Effie, ani Faust nie mówią, czego szuka konkurencja. Wskazówki idą w dwi
 ## Inkwizytorzy
 
 {{opracowanie
-Skrzydło pokazuje w Canto III twarz, którą dotąd znaliśmy tylko z Tożsamości: Nagel und Hammer, „zwane też Gwoździem i Młotem”. Na drodze do [[calw|Calw]] jego ludzie są „od stóp do głów zakuci w pancerz, niegdyś zapewne śnieżnobiały, a teraz wyblakły”, i mówią językiem kazania — „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”. Uzasadnieniem jest „oczyszczanie wyznawców herezji” ([[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
+Skrzydło pokazuje w Canto III twarz, którą dotąd znaliśmy tylko z Tożsamości: [[nagel-und-hammer|Nagel und Hammer]], „zwane też Gwoździem i Młotem”. Na drodze do [[calw|Calw]] jego ludzie są „od stóp do głów zakuci w pancerz, niegdyś zapewne śnieżnobiały, a teraz wyblakły”, i mówią językiem kazania — „Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech”. Uzasadnieniem jest „oczyszczanie wyznawców herezji” ([[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
 }}
 
 {{opracowanie

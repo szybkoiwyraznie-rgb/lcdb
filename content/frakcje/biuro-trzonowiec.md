@@ -16,7 +16,7 @@ Biuro [[fikserzy|Fikserów]] z lustrzanego świata, w którym kolejna [[tozsamos
 }}
 
 {{opracowanie
-Biuro właśnie stanęło przed „nadzwyczaj doniosłym” zleceniem: „ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że jego biuro ma już spore uznanie” ([[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]]). Za sprawami biura stoi [[outis|Outis]] jako przełożona Yi Sanga — „w walce jest świetna i zleceń też potrafi nanosić”, choć z jej rozmów „biła nieporadność w prowadzeniu spraw”, a wyjścia służbowe kończą się pijaństwem. Rynek wokół jest chudy, jak mówi samo biuro: „Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.” — biura, które „same szukają pracy” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+Biuro właśnie stanęło przed „nadzwyczaj doniosłym” zleceniem: „ostatnio udało się zdobyć zlecenie od Skrzydła, od samego [[r-corp|R Corp.]], to znaczy pewnie, że jego biuro ma już spore uznanie” ([[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]]). Za sprawami biura stoi [[outis|Outis]] jako przełożona Yi Sanga — „w walce jest świetna i zleceń też potrafi nanosić”, choć z jej rozmów „biła nieporadność w prowadzeniu spraw”, a wyjścia służbowe kończą się pijaństwem. Rynek wokół jest chudy, jak mówi samo biuro: „Wiele biur w tym mieście potrafi czekać dniami, nie ujrzawszy ani jednego porządnego kontraktu.” — biura, które „same szukają pracy” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
 
 {{opracowanie
