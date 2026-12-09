@@ -79,6 +79,86 @@ Widziałem, jak wokół Guida gromadzą się inni Inkwizytorzy.
 Guido stoi za nimi niewzruszony.
 …Nic więcej, a jednak wszyscy Grzesznicy czują się przytłoczeni.
 Otaczała go wrogość, gwałtowna i ciężka.
+
+*— Po walce —*
+
+**Ishmael:** …Ciężki przeciwnik. Uciekajmy, zanim ten typ całkiem dojdzie do siebie.
+**Outis:** Hańbiące gadanie. Żołnierz, który ma przewagę, nie podwija ogona przed wrogiem.
+**Ishmael:** Naprawdę to teraz pora na żołnierski honor?
+**Dante:** Chyba Ishmael ma rację. Na nasze siły to za mocny przeciwnik.
+**Outis:** …Wycofujemy się.
+Outis z niechętną miną cofnęła się o krok.
+**Dante:** Sinclair, co ta cała Kromer miała na myśli, mówiąc “tam, gdzie dobrze wiesz”?
+**Sinclair:** To… znaczy…
+Sinclair wciąż się trząsł, jakby strach zawładnął nim bez reszty.
+Ale w tym zgrzytaniu zębami było chyba coś jeszcze: gniew, silniejszy niż strach.
+Nagle w mojej głowie zakwitła pewna myśl.
+**Dante:** Teraz już musisz nam powiedzieć, Sinclair.
+**Dante:** Jedna twoja opowieść może zmniejszyć liczbę naszych śmierci o połowę.
+**Outis:** Wzrośnie też szansa powodzenia operacji. Liczę na przydatne informacje.
+…Tak chyba powinien postąpić Kierownik.
+Sinclair, słysząc moje słowa, gwałtownie pokręcił głową, wziął głęboki oddech i z trudem otworzył usta.
+**Sinclair:** …U mnie w domu. Kromer na pewno tam jest.
+**Heathcliff:** Ty, znasz tego gnoja?
+**Heathcliff:** Cholera, tak się darła tym swoim rechotem, że łeb mi pęka.
+**Sinclair:** …Poznaliśmy się w szkole.
+**Rodion:** Ojej, przyjaźniliście się? Jak to koleżanka, to może dałoby się jej przemówić do rozsądku…
+**Sinclair:** To nie żadna koleżanka. Kromer zabiła moją rodzinę.
+**Rodion:** …
+**Rodion:** Przepraszam.
+Jedna z protezowych głów wiszących na drzewie bardzo powoli obróciła się w naszą stronę.
+Światełka sączące się z protezy co jakiś czas mrugały jak choinkowe lampki.
+**Czyjaś protetyczna głowa** (*Mieszkańcy Calw*): Sin… cla… i… r. Szszt… szszszt…
+**Czyjaś protetyczna głowa:** Czemu… wró… ciłeś…
+**Rodion:** …Sinclair, to twoi sąsiedzi?
+zapytała Rodion, patrząc na rozbite na kawałki protezy.
+**Sinclair:** Chyba tak… Wolałbym, żeby to nie byli oni…
+odpowiedział Sinclair, wpatrując się posępnie w przewody, z których z trzaskiem sypały się iskry.
+Głowa, która z trudem wydobywała z siebie słowa, wkrótce zamilkła, wydając już tylko gęsty szum.
+A potem rozbrzmiewa pieśń.
+**Czyjaś protetyczna głowa:** Cicha noc…
+Ze wszystkich zawieszonych głów płynie ta sama pieśń.
+Kolęda dobywająca się z najróżniejszych głów, z których zostały już tylko skorupy, opada razem z płomieniami.
+**Czyjaś protetyczna głowa:** Święta noc…
+**Ishmael:** Czyli dla nich heretycy to… po prostu ludzie z protezami.
+**Faust:** Choć protezy pojawiły się w Mieście już dość dawno temu…
+**Faust:** wciąż wielu ludzi patrzy na ich właścicieli jak na coś obcego.
+**Sinclair:** …Nasze miasteczko.
+**Sinclair:** Nasze miasteczko… nazywano nawet “świętym miejscem przemysłu protetycznego K Corp.” Większość mieszkańców wytwarzała najwyższej klasy podzespoły do protez.
+**Sinclair:** Kromer od dawna miała nasze miasteczko na oku.
+**Gregor:** Twoja rodzina też…
+**Sinclair:** Tak, mój ojciec był prezesem młodej firmy produkującej protezy.
+**Sinclair:** Dlatego…
+**Ishmael:** Nie.
+**Ishmael:** Moim zdaniem ci ludzie nie mają żadnej wzniosłej ideologii.
+**Ishmael:** To po prostu… po prostu szaleńcy, którzy zachłysnęli się obłędem i przemocą.
+Ishmael ucięła sprawę jak nożem.
+Sinclair długo patrzył na choinki, na których zawieszono jego sąsiadów, aż w końcu odwrócił się do mnie.
+**Sinclair:** Kierowniku, od dawna chciałem pana o coś zapytać.
+**Dante:** O co?
+**Sinclair:** Jak… jak pan się z tym czuje?
+**Dante:** Z czym?
+**Sinclair:** Tak.
+**Sinclair:** Jak to jest mieć protezę zamiast głowy.
+Nikt nigdy nie zadał mi takiego pytania, więc przez chwilę nie wiedziałem, co powiedzieć.
+Problem w tym, że nie mam pojęcia, jak się czułem, zanim dostałem protezę.
+**Dante:** Hmm… No…
+**Sinclair:** Ach! To, yyy… Ja się nie czepiam, naprawdę.
+**Sinclair:** …T-to pewnie było niegrzeczne pytanie. Przepraszam.
+**Dante:** Nie, nic się nie stało.
+Inni Grzesznicy rzucali pod moim adresem rzeczy tysiąc razy bardziej niegrzeczne, więc co tam.
+**Sinclair:** Rozumiem…
+**Sinclair:** Zawsze byłem ciekaw, jak to jest, kiedy w miejscu głowy jest coś innego…
+**Sinclair:** Rodzina mówiła, że to nic innego niż założyć kapelusz albo zegarek…
+**Sinclair:** ale ja, choćbym nie wiem jak się starał, nie potrafiłem sobie tego wyobrazić.
+**Sinclair:** I tylko dzięki temu jako jedyny przeżyłem.
+**Dante:** Byłeś pewnie jeszcze dzieckiem, nic dziwnego, że bałeś się zabiegu. Nie musisz mieć z tego powodu wyrzutów sumienia.
+**Sinclair:** To nie tak…
+**Sinclair:** Wcale nie o to chodzi…
+**Sinclair:** Nie jestem takim niewiniątkiem, za jakie pan mnie ma, Dante…
+Sinclair cicho zwiesił głowę.
+Gorączkowo szukałem odpowiedzi, ale nie przychodziły mi do głowy żadne sensowne słowa pocieszenia.
+Ulicę wypełniał tylko nieprzyjemny trzask i syk iskier.
 :::
 }}
 

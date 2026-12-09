@@ -28,6 +28,10 @@ Według Faust z taką głową „pamięć nie może być w całości”. Przez t
 Sam Dante wraca do tego w Canto I. Nie wie, jak wyglądało jego życie, „zanim wymieniono mi głowę” ([[to-byl-moj-wybor|To był mój wybór]]). Pantera mówiła do niego „zdążyłeś wymienić głowę”, jakby zrobił to sam, a Dante mówi w stronie biernej, jakby zrobił to ktoś inny. Nic jednak nie pamięta, więc nie wiadomo, czy to wspomnienie, czy domysł.
 }}
 
+{{opracowanie
+W etapie 3-15 pytanie o głowę wraca z ust [[hong-lu|Hong Lu]], który zastanawia się, czy „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante”. [[rodion|Rodion]] odpowiada na to życzeniem, a nie odpowiedzią — „Może po prostu nie odzyskuj głowy i zostań już przy tej, co?” — i dodaje własny strach: „Pewnie tak nie będzie, ale co, jak Dante odzyska prawdziwą głowę i nagle okaże się strasznym draniem?” [[faust|Faust]] zamyka sprawę słowami „Najwyższa klauzula tajności”, więc Dante zostaje z przypuszczeniem, „że prawdziwy »Dante« jest gdzieś ukryty, a jego rolę przejęło coś tak zaawansowanego, że wierzy, że samo potrafi myśleć” ([[oczyszczenie|Oczyszczenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
 {{model pewnosc=45 pytanie="Czy zegarowa głowa była sposobem na ukrycie czegoś przed napastnikami?"
 Faust mówi o ukryciu głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
 }}

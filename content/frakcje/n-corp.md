@@ -90,3 +90,7 @@ Na rynku [[calw|Calw]] Skrzydło pokazuje trzeci szczebel swojej inkwizycji: [[k
 {{opracowanie
 To pierwszy raz, gdy N Corp. mówi w tej opowieści językiem gospodarza, a nie formacji: miasteczko jest „świętą ziemią, na której Nagel und Hammer sprawuje sąd”, dekoracje są „moje”, a wyrok brzmi „Wesołych Świąt!”. Hierarchia zostaje jednak ta sama — Dzierżąca na górze, Młoty w środku, heretycy pod młotem ([[nagel-und-hammer|Nagel und Hammer]]; [[dzierzaca|Dzierżąca]]).
 }}
+
+{{opracowanie
+W etapie 3-15 [[meursault|Meursault]] odsłania własną kartę i przy okazji mówi o Skrzydle więcej niż cała dotychczasowa opowieść: „…Byłem pracownikiem N Corp.”, a zapytany, czy pracował „z tymi tam”, prostuje: „Z nimi nie pracowałem. Ale z punktu widzenia przynależności, tak.” Do tego dokłada wykładnię, której słucha się jak regulaminu: „Kiedy Kierownik każe działać, działam.” N Corp. okazuje się więc nie tylko formacją na drodze, ale i miejscem pracy, z którego wychodzi się z nawykiem posłuszeństwa ([[oczyszczenie|Oczyszczenie]]; [[meursault|Meursault]]).
+}}

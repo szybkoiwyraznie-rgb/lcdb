@@ -211,6 +211,10 @@ Przy opancerzonym wozie LCC rozpoznaje pojazd natychmiast („Ten pojazd… nale
 W etapie 3-10 mówi o zwiadzie jak o rozkazie już wydanym („Wysłano Sekcję Obserwacji Wstępnej 3 z zespołu Before”), a po gwoździu w szybie ocenia autobus jak konstruktor: „Takiego przyspieszenia nie testowałam, ale wygląda na to, że szyby trzeba będzie trochę wzmocnić.” Na drodze do [[calw|Calw]] tłumaczy nazwę wroga — „…Zwanego też Gwoździem i Młotem.” ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]).
 }}
 
+{{opracowanie
+W etapie 3-15 zamyka drogę do wiedzy o przeszłości Dantego jednym zdaniem: „…To informacje poufne. Najwyższa klauzula tajności.” Nie odmawia wprost — zasłania się tajemnicą firmy, choć wcześniej to ona mówiła Dantemu, że „kiedy przyjdzie pora, wszystkiego się pan dowie”. Dante notuje po tym własny wniosek: „A nawet gdybym zapytał Faust, nie wiem, czy usłyszę odpowiedź, a gdybym usłyszał, nie umiałbym ocenić, czy to prawda.” ([[oczyszczenie|Oczyszczenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
 ## Relacje
 
 {{opracowanie

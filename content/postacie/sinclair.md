@@ -172,6 +172,10 @@ Odpowiedź dostaje natychmiast i bez dyskusji: [[outis|Outis]] „zadała tylko 
 Na rynku [[calw|Calw]] trafia wreszcie na to, przed czym ostrzegał. Słyszy kolędę i mówi: „Tamtego dnia też… Leżało tyle śniegu… i słychać było tę piosenkę…”, a [[kromer|Kromer]] wita go jak swoje: „Ha, ha, ha! No proszę! Mój Sinclair wrócił?” i wzywa: „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!”. Chłopiec nie odpowiada — Dante słyszy tylko, jak zgrzyta zębami, i nie umie rozpoznać, „czy rodzi go strach, czy nienawiść” ([[swieta-noc|Święta noc]]; [[calw|Calw]]). Podróż zamyka się więc w tym samym miejscu, od którego zaczęła: w miasteczku, z którego Sinclair pochodzi i do którego bał się wrócić ([[nucenie|Nucenie]]).
 }}
 
+{{opracowanie
+Dokończenie sceny 3-13 pada już po walce i zmienia wszystko, co Sinclair powiedział wcześniej. Gdy [[dante|Dante]] pyta go o zdanie Kromer, chłopiec wyznaje: „Kromer zabiła moją rodzinę.” Rodion, która chwilę wcześniej żartowała z „koleżanki”, mówi tylko „Przepraszam”. Sinclair tłumaczy potem, skąd wzięła się niechęć do protez — miasteczko „nazywano nawet »świętym miejscem przemysłu protetycznego K Corp.«”, a „mój ojciec był prezesem młodej firmy produkującej protezy”. Na końcu pyta Dantego o rzecz, której nikt nie śmiał nazwać: „Jak to jest mieć protezę zamiast głowy”, i dodaje: „I tylko dzięki temu jako jedyny przeżyłem” ([[swieta-noc|Święta noc]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -170,6 +170,10 @@ W etapie 3-6 pierwsza pęka jego cierpliwość, „i tak wisząca na włosku”,
 Na drodze do [[calw|Calw]] pierwszy zrywa przedstawienie: gdy Inkwizytor żąda głowy Dantego, wybucha — „Słucham, słucham i co to za brednie? Ej, nawet jak wyglądamy na frajerów, to myślicie, że to łykniemy?” — i to on, a nie Kierownik, odpowiada za wszystkich: „Żałosne zera, tsk. Kto tu mi każe klękać?”. [[dante|Dante]] notuje własne zdziwienie: „Heathcliff… aż tak się za mną…”, a odpowiedzią jest tylko szyderstwo ([[droga-do-calw|Droga do Calw]]).
 }}
 
+{{opracowanie
+W etapie 3-15 jako jedyny zamienia rozmowę o herezji w żądanie deklaracji. Przyznaje, że „na tego naszego Kierownika mówię »Zegarowy Łeb«, ale nie uważam, że trzeba mu uciąć łeb i spalić go na stosie”, i odcina się od języka Młotów: „Gadają ładnie o jakimś oczyszczeniu i inne bzdety, a ja widzę tylko świrów, którym trzeba było wymówki, żeby mordować ludzi”. Kiedy [[meursault|Meursault]] odpowiada mu składem własnego ciała, twarz Heathcliffa „wykrzywiła się malowniczo” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

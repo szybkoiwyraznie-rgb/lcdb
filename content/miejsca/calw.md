@@ -38,6 +38,9 @@ Pod bramami miasteczka Calw przestaje być celem podróży, a staje się adresem
 Wnętrze miasteczka okazuje się gorsze niż zapowiedź. Dym, który przez szyby autobusu był „bladą smugą”, „spowijał już gęsto całe miasteczko”, a na drzewach „wisiały całymi gronami najróżniejsze narządy i części mechaniczne” — dekoracje [[kromer|Kromer]]. [[meursault|Meursault]] podsumowuje krótko: „…W pobliżu brak ocalałych.” Calw nie jest więc miasteczkiem, które trzeba uratować; jest miasteczkiem, które już zostało oczyszczone ([[swieta-noc|Święta noc]]).
 }}
 
+{{opracowanie
+Dopiero po walce miasteczko mówi, czym było, zanim je oczyszczono. [[sinclair|Sinclair]] tłumaczy, że Calw „nazywano nawet »świętym miejscem przemysłu protetycznego K Corp.«”, bo „większość mieszkańców wytwarzała najwyższej klasy podzespoły do protez”, a jego ojciec „był prezesem młodej firmy produkującej protezy”. W kącie miasteczka protezy leżą więc „jak na wysypisku śmieci”, [[inkwizycja-n-corp|Inkwizycja]] przebija gwoździami tych, „w których świadomość jeszcze nie zgasła”, polewa olejem i podpala, a [[ishmael|Ishmael]] podsumowuje: „Mówią o oczyszczeniu, a stworzyli piekło.” ([[swieta-noc|Święta noc]]; [[oczyszczenie|Oczyszczenie]]).
+}}
 ## Gdzie to jest
 
 {{opracowanie

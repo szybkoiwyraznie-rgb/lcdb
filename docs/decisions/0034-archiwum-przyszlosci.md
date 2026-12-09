@@ -28,3 +28,7 @@ Pominięcie zostawiało jeszcze jeden problem: `npm run zapis` liczy pokrycie wi
 - Archiwum przyszłości rośnie i jest przeglądane co sesję; `npm run przyszlosc` jest jedynym miejscem, w którym wolno ten tekst wypisać.
 - `docs/guides/PRZEPLYW_SCENY.md` krok 1 i `rozgrywka/README.md` opisują wyprowadzkę wpisów; `AGENTS.md` nakazuje lekturę spisu przy starcie.
 - ADR 0021 p. 8 traci moc w części „nie są archiwizowane” — zastępuje go ta decyzja; reszta ADR 0021 (pokrycie, miejsce cytatu, pierwszeństwo fabuły) obowiązuje bez zmian.
+
+## Uzupełnienie (2026-12-09, LC_3_15)
+
+Notatki jednej dostawy mogą należeć do dwóch miejsc naraz. Wpis rozdziela się wtedy **na wierszu**: część, która opisuje rzeczy widoczne w rozegranej opowieści, zostaje w `rozgrywka/zapisy/…-notatki.md` i wolno ją cytować na karcie; reszta — zwłaszcza to, o czym Dante pisze „nie wiem, czy powinienem to zapisywać” — przenosi się w całości tutaj, z `warunek` i `stan: czeka`. Kryterium jest wiedza bohaterów, nie data wpisu ani hasło: zapiski o pociskach HP i ampułkach idą na kartę K Corp., a zapiski o Płaczącym Czymś i Zaperyferiach zostają w archiwum przyszłości (LESSONS 2.32).

@@ -106,6 +106,10 @@ W lustrze zjawia się [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] 
 W etapie 3-2 pyta Vergiliusa o firmowe zaplecze: „Ach, a może zna pan też tego pana udziałowca z H Corp.?” — „Kiedyś moje młodsze rodzeństwo uparło się, że chce wyłącznie czerwony paszport, i ten pan osobiście nas odwiedził.” Vergilius zbywa: „zwykły przewodnik taki jak ja nie jest w stanie wiedzieć takich rzeczy”, a Hong Lu kwituje: „To niemiłe…” ([[kontrola|Kontrola]]).
 }}
 
+{{opracowanie
+W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułować: „Czy pana Dantego naprawdę można uważać za »człowieka«”, bo „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante?”. [[outis|Outis]] oburza się, [[ishmael|Ishmael]] nie chce dyskutować, a on dodaje życzliwie: „Ale mnie się podoba pan Dante taki, jaki jest teraz, z zegarem zamiast głowy.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
 ## Relacje
 
 {{opracowanie

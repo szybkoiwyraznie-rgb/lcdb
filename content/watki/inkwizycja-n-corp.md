@@ -66,3 +66,7 @@ To zdanie przestawia cały wątek. Dotąd Inkwizycja zatrzymywała drogę i sąd
 {{opracowanie
 Hierarchia też się wyjaśnia. Guido nie jest podwładnym Kromer — ona pyta go o zdanie, proponuje pomoc i ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Oboje są więc sługami Dzierżącej, a różni ich tylko zakres: ona mówi do miasta, on wskazuje winnych ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
 }}
+
+{{opracowanie
+W etapie 3-15 sąd przestaje być widowiskiem, a staje się obrzędem. Inkwizytorzy przebijają piersi gwoździami tym, „w których świadomość jeszcze nie zgasła”, polewają stos protez olejem i podpalają, mówiąc „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”. [[meursault|Meursault]] nazywa to tym, czym Nagel und Hammer zawsze się zajmowało — „wykładnią człowieczeństwa” — a [[ishmael|Ishmael]] mówi krótko: „Mówią o oczyszczeniu, a stworzyli piekło.” Kryterium herezji okazuje się przy tym cielesne: dla Inkwizycji heretycy to „po prostu ludzie z protezami” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
+}}

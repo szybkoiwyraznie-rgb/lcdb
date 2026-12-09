@@ -74,6 +74,10 @@ Gdy [[vergilius|Vergilius]] wspomina o [[aspekt|Aspekcie]], Dante znów czuje b�
 Dante wnioskuje to z własnej reakcji: słowo „Aspekt” wywołuje „przeczucie, które przetrwało pod wymazaną pamięcią” ([[zakres-obowiazkow|Zakres obowiązków]]), a teraz ból głowy i pytanie, co „zamierzało zrobić” tamto „ja”. Faust nie zaprzecza. Mówi tylko: „Kiedy przyjdzie pora, wszystkiego się pan dowie”. W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”, jakby wyrycie czegoś było jego planem ([[aspekt|Aspekt]]). Wszystko to wskazuje, że Aspekt był dla dawnego Dantego celem, a nie tylko nagrodą obiecaną przez firmę. Czym był ten zamiar, opowieść nie mówi.
 }}
 
+{{opracowanie
+W etapie 3-15 wątek dostaje odpowiedź, której nikt nie chciał: droga do przeszłości wiedzie przez [[faust|Faust]], a Faust odmawia. „…To informacje poufne. Najwyższa klauzula tajności.” Dante notuje wtedy własny wniosek, dla niego najsmutniejszy w całej dotychczasowej wyprawie: „A nawet gdybym zapytał Faust, nie wiem, czy usłyszę odpowiedź, a gdybym usłyszał, nie umiałbym ocenić, czy to prawda.” Do tego [[hong-lu|Hong Lu]] pyta głośno, czy jego słowa nie pochodzą czasem od zegara, a [[rodion|Rodion]] prosi, żeby nie odzyskiwał głowy — „zostań już przy tej, co?” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
 ## Zapiski
 
 {{opracowanie

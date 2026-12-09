@@ -238,6 +238,10 @@ Widzi za szybą to, co inni przeliczają: „Tam to już nawet nie czekają, tyl
 W etapie 3-10 bierze na siebie rolę, której nikt inny nie chce: negocjatora. Gdy [[n-corp|Inkwizytorzy]] zamykają drogę do [[calw|Calw]], ogłasza „Wycieczka…! To jest autobus wycieczkowy.”, a narrator notuje, że Grzesznicy „w mgnieniu oka zmienieni w turystów, wymienili w milczeniu spojrzenia”. Próbuje dalej — „Dobra. Powiedzcie, jak, to nie ma sprawy.” — i płaci za to upokorzeniem: „Drżące kąciki jego ust wyglądały nad wyraz żałośnie”, a [[rodion|Rodion]] dopowiada o „ambicjach kabaretowych” ([[droga-do-calw|Droga do Calw]]).
 }}
 
+{{opracowanie
+W Świecie Lustrzanym dostaje Tożsamość, która robi z niego Fiksera [[stowarzyszenie-liu|Stowarzyszenia Liu]] — w Południowej Sekcji 6, z pięścią, z której leci ogień. Historia pokazuje go po służbie: rozkłada ośmiu młodziaków, a temu, którego oszczędził, tłumaczy cierpliwie różnicę między „starym dziadem” a „doświadczonym”, dopóki nie pada słowo „kurdupel”. Wtedy pięść bucha płomieniem, a Gregor wyjmuje papierosa i przytka końcówkę do własnej dłoni: „No… przynajmniej nie trzeba szukać zapalniczki.” ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

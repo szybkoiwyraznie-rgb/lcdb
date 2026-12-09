@@ -57,3 +57,37 @@ Przez kontrolę Skrzydła przechodzi nie tylko Limbus Company. [[effie|Effie]] m
 {{opracowanie
 Hala Obiegu 2 ma własną zmianę: [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|spokojnego]], [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|milczącego]], [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|niewzruszonego]] i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|niezawodnego]] ochroniarza, którzy zamykają przejścia i odpowiadają na alarm „Code Purple”. Ich spokój jest częścią procedury — nikt tu nie podnosi głosu, dopóki Tabu nie zostanie naruszone ([[code-purple|Code Purple]]).
 }}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+## K Corp.
+
+### Zapiski #1 - 984.4.22
+
+- Gniazdo w Dystrykcie 11.
+
+- Sądząc po strażnikach z punktu kontrolnego, którzy w tamtej bitwie (wolałbym jej nie pamiętać) bez końca odnosili rany i dochodzili do siebie… Osobliwością K Corp. jest chyba zdolność ciągłego leczenia, nie, raczej regeneracji ran.
+
+Faust nazwała tę technologię Helapoiesis, ale w Mieście mówi się podobno po prostu o pociskach HP albo ampułkach HP.
+
+Przez to wszyscy Grzesznicy wyginęli, a ja omal nie zemdlałem, przyjmując naraz ból ich wszystkich…
+
+Z drugiej strony to dzięki tym ampułkom HP moja roztopiona dolna połowa ciała wróciła do idealnego stanu.
+
+- Z tego, co wiem, na tej zdolności K Corp. robi przeróżne interesy.
+
+### Zapiski #2 - 984.4.23
+
+- Sądząc z tego, co mówił Samjo, poznany przy sprawie Baru u Eunbong, K Corp. rozwija chyba też technologie spożywcze oparte na Osobliwości.
+:::
+}}
+
+{{opracowanie
+Zapiski z 984.4.22 i 984.4.23 to pierwsze miejsce, w którym Dante nazywa Osobliwość [[k-corp|K Corp.]] po imieniu: „zdolność ciągłego leczenia, nie, raczej regeneracji ran”, znana w Mieście jako pociski i ampułki. Technologię nazwała [[faust|Faust]] — Helapoiesis — a Dante notuje przy okazji własne doświadczenie: dzięki tym ampułkom „roztopiona dolna połowa ciała wróciła do idealnego stanu”. Skrzydło „robi przeróżne interesy” na tej zdolności i rozwija „technologie spożywcze oparte na Osobliwości” ([[osobliwosc|Osobliwość]]; [[tabu|Tabu]]).
+}}
+
+{{opracowanie
+Zapiski urywają się w miejscu, w którym Dante sam się waha: notuje, że „dziwiło” go rozmieszczenie po całym Gnieździe dronów filmujących cierpiących, i że „miało to swój powód” — ale nie pisze, jaki. To wahanie jest ważniejsze niż treść: notatki z tych dni mówią o Skrzydle więcej, niż Dante był gotów zapisać, i dalszy ciąg zostaje na razie poza kartą ([[dante|Dante]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+}}

@@ -236,6 +236,10 @@ W notatkach spisuje przy okazji to, czego dowiedział się o Gałęziach i o aut
 W etapie 3-10 pierwszy raz widzi Gniazdo od środka i pierwszy raz jest celem, a nie obserwatorem: Inkwizytor wskazuje na niego i mówi „Zetnijcie głowę temu bezbożnemu podróżnemu”. Reaguje jak człowiek, nie jak Kierownik — „J… ja?!” — i dopiero po chwili orientuje się, że [[heathcliff|Heathcliff]] staje w jego obronie ([[droga-do-calw|Droga do Calw]]; [[heathcliff|Heathcliff]]).
 }}
 
+{{opracowanie
+W etapie 3-15 pytanie o własną głowę wraca z cudzych ust. [[hong-lu|Hong Lu]] pyta, czy „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante”, a [[rodion|Rodion]] radzi: „Może po prostu nie odzyskuj głowy i zostań już przy tej, co?” [[faust|Faust]] na pytanie o jego przeszłość odpowiada „Najwyższa klauzula tajności”, więc Dante przyznaje przed sobą: „Nie mam jak się dowiedzieć, jaki byłem kiedyś”. Reszta jest żartem, jedyną odpowiedzią, na jaką go stać — „Jak znajdę swoją prawdziwą głowę, to może powieszę ten zegar na ścianie.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
 ## Relacje
 
 {{opracowanie

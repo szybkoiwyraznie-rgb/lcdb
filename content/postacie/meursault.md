@@ -102,6 +102,10 @@ W etapie 3-6 zamyka bezradność walki dwoma zdaniami, bez jednego zbędnego sł
 W etapie 3-11 mówi o wrogach jak o instytucji i to on nazywa ich wartość: „Nagel und Hammer… Skrzydło, które ponad wszystko ceni doświadczenie.” Na pytanie [[dante|Dantego]] dopowiada formułą, którą wyraźnie skądś zna: „Człowiekowi przeznaczone jest doświadczać i działać na miarę własnej wartości… Tak mówią o doświadczeniu.” Reszta rozmowy o sądzie i herezji go nie zajmuje — odpowiada tylko wtedy, gdy trzeba podać definicję ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
 }}
 
+{{opracowanie
+W etapie 3-15 mówi o sobie pierwszy raz w całej kronice — i robi to przy stosie palonych protez, gdy [[gregor|Gregor]] pyta, skąd tak dobrze zna [[n-corp|N Corp.]]: „…Byłem pracownikiem N Corp.” Różnicę precyzuje jak urzędnik: „Z nimi nie pracowałem. Ale z punktu widzenia przynależności, tak.” Kiedy [[heathcliff|Heathcliff]] żąda deklaracji, odpowiada definicją obowiązku — „Zasada brzmi: pracownik działa zgodnie z poleceniami”, „Kiedy Kierownik każe działać, działam” — a na zarzut, że niczym się nie różni od palonych heretyków, odpowiada składem: „białko 16%, woda 60%, związki mineralne 7%” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

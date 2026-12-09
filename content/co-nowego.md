@@ -1,3 +1,17 @@
+## 2026-12-09 — Oczyszczenie
+
+Za rogiem rynku [[calw|Calw]] stoją protezy „piętrzące się jak na wysypisku śmieci”, a między nimi wciąż żyją ci, „w których świadomość jeszcze nie zgasła”. [[inkwizycja-n-corp|Inkwizycja]] przebija im piersi gwoździami, polewa stos olejem i podpala: „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”. [[ishmael|Ishmael]] mówi to, co widzi każdy: „Mówią o oczyszczeniu, a stworzyli piekło.” ([[oczyszczenie|Oczyszczenie]]; [[nagel-und-hammer|Nagel und Hammer]]).
+
+[[meursault|Meursault]] mówi o sobie pierwszy raz w całej kronice. Na pytanie [[gregor|Gregora]], skąd tyle wie o N Corp., odpowiada: „…Byłem pracownikiem N Corp.”, a potem prostuje: „Z nimi nie pracowałem. Ale z punktu widzenia przynależności, tak.” Kiedy [[heathcliff|Heathcliff]] żąda deklaracji, dostaje regulamin: „pracownik działa zgodnie z poleceniami”, a na zarzut, że niczym się nie różni od palonych heretyków — skład: „białko 16%, woda 60%, związki mineralne 7%” ([[meursault|Meursault]]; [[n-corp|N Corp.]]).
+
+[[hong-lu|Hong Lu]] pyta wtedy, czy [[dante|Dantego]] „naprawdę można uważać za »człowieka«”, bo „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante?” [[rodion|Rodion]] odpowiada najcieplej i najgorzej zarazem: „Może po prostu nie odzyskuj głowy i zostań już przy tej, co?” A [[faust|Faust]] zamyka drogę do odpowiedzi: „…To informacje poufne. Najwyższa klauzula tajności.” Dante notuje wtedy własny wniosek — „nie mam jak się dowiedzieć, jaki byłem kiedyś” — i zbywa sprawę żartem o powieszeniu zegara na ścianie ([[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+
+Dokończenie poprzedniej sceny pada już po walce, na tym samym rynku. [[sinclair|Sinclair]] wyznaje wreszcie, kim jest dla niego [[kromer|Kromer]]: „Kromer zabiła moją rodzinę.” Miasteczko nazywano „świętym miejscem przemysłu protetycznego K Corp.”, a jego ojciec „był prezesem młodej firmy produkującej protezy”. Na końcu chłopiec pyta Dantego, „jak to jest mieć protezę zamiast głowy”, i dodaje zdanie, które zostaje w czytelniku dłużej niż kolęda z protezowych głów: „I tylko dzięki temu jako jedyny przeżyłem” ([[swieta-noc|Święta noc]]; [[calw|Calw]]).
+
+Notatki Dantego o K Corp. rozdzielają się przy tym na dwa miejsca. To, co dotyczy Skrzydła — Helapoiesis, pociski i ampułki, interesy na Osobliwości — stoi na karcie [[k-corp|K Corp.]], a to, czego Dante nie był pewien, czy wolno mu zapisać, czeka w archiwum przyszłości pod hasłem „Płaczące Coś” i nie wchodzi na żadną kartę, dopóki opowieść go nie ujawni ([[osobliwosc|Osobliwość]]).
+
+W tej samej porcji przychodzi Tożsamość [[gregor|Gregora]] z Południowej Sekcji 6 [[stowarzyszenie-liu|Stowarzyszenia Liu]]. Gregor bije ogniem bez zapalniczki, papierosa zapala od własnej pięści, a historię tej Tożsamości streszcza jedno zdanie: rozkłada ośmiu młodziaków, wysłuchuje, że jest „starym dziadem” i „kurduplem”, i odpowiada płomieniem — „No… przynajmniej nie trzeba szukać zapalniczki.” ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
+
 ## 2026-12-09 — Święta noc
 
 Autobus dociera wreszcie do [[calw|Calw]]. Dym, który przez szyby był tylko bladą smugą, „spowijał już gęsto całe miasteczko”, [[ishmael|Ishmael]] nazywa je „niezłym pobojowiskiem”, a na drzewach „wisiały całymi gronami najróżniejsze narządy i części mechaniczne”. [[meursault|Meursault]] mówi jedno zdanie, które zamyka sprawę: „…W pobliżu brak ocalałych.” ([[swieta-noc|Święta noc]]).

@@ -36,3 +36,7 @@ Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, 
 {{opracowanie
 Pierwsze spotkanie z Kromer w ciele przypada na rynek [[calw|Calw]], gdzie ogłasza się „Filantropką, która kocha czystość, i tą, która dzierży młot”. Przedstawia miasteczko jako „świętą ziemię, na której Nagel und Hammer sprawuje sąd”, proponuje Grzesznikom grzywnę za zawrócenie i oddaje walkę Guidowi, zostawiając sobie jedyne zdanie, które naprawdę należy do niej: „A zatem wszystkim: Wesołych Świąt!” ([[swieta-noc|Święta noc]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}
+
+{{opracowanie
+Po walce jej imię przestaje być zagadką, którą Sinclair dusi w sobie od etapu 3-10. Na pytanie Dantego chłopiec odpowiada bez ogródek: „Kromer zabiła moją rodzinę.” Wcześniej Kromer wzywała go do siebie — „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” — a on wyjaśnia, że poznali się w szkole. Za miasteczkiem stoi przy tym konkretny rachunek: Calw było „świętym miejscem przemysłu protetycznego K Corp.”, a ojciec Sinclaira był prezesem firmy produkującej protezy ([[swieta-noc|Święta noc]]; [[calw|Calw]]).
+}}
