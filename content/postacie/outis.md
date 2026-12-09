@@ -143,6 +143,10 @@ Na drodze do [[calw|Calw]] trzyma formę urzędniczą: „Atakujecie bez wypowie
 W etapie 3-11 daje pokaz dyscypliny, którego nikt jej nie zlecił: gdy [[sinclair|Sinclair]] żąda zawrócenia, ona ze spokojną miną otrzepywała dłonie i referuje rzeczowo: „Zadałam tylko cios w brzuch, taki, żeby na chwilę stracił przytomność.” [[vergilius|Vergilius]] przyznaje jej rację („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a ona idzie o krok dalej: „Tchórze są na polu walki zbędni. Nie można go po prostu wyrzucić z autobusu i jechać dalej?” Dopiero zdanie [[dante|Dantego]] — „To chyba… lekka przesada.” — zamyka sprawę, a Outis odpowiada „z niezadowoleniem”, patrząc „z góry na leżącego Sinclaira”: „…Skoro Kierownik tak mówi.” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
 }}
 
+{{opracowanie
+Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej strony niż autobus: na sądzie wojskowym, gdzie przewodniczący zapewnia ją, że posiedzenie „nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania”, a ona myśli „Akurat” i rozumie, że zwycięzca „potrzebuje usprawiedliwienia”, więc firma pozbędzie się „kogoś, na kogo łatwo wskazać palcem”. Jej zgoda na to brzmi jednym słowem: „…Rozumiem.” ([[g-corp|G Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
+}}
+
 ## Relacje
 
 {{opracowanie

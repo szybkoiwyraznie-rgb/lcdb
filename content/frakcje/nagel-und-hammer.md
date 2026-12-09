@@ -4,7 +4,7 @@ slug: nagel-und-hammer
 tytul: Nagel und Hammer
 rodzaj: ugrupowanie
 skrot: Nagel und Hammer
-postacie: [don-quixote, rodion, dante, heathcliff, gregor, meursault, sinclair, outis, vergilius, faust, ishmael, ryoshu]
+postacie: [don-quixote, rodion, dante, heathcliff, gregor, meursault, sinclair, outis, vergilius, faust, ishmael, ryoshu, kromer]
 watki: [inkwizycja-n-corp]
 pojecia: [herezja, dzierzaca, tozsamosci, fikserzy]
 tagi: [n-corp, inkwizycja, wiara]
@@ -126,6 +126,8 @@ Inkwizytorzy mówią o sobie jak o formacji z własnym godłem i stopniami (Mło
 {{opracowanie
 - [[droga-do-calw|Droga do Calw]] (etap 3-10) — oddział zamyka drogę do miasteczka i sądzi Grzeszników; walkę dokumentuje [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]
 - [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]] (etap 3-11) — druga fala pod bramami ([[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]])
+- [[swieta-noc|Święta noc]] (etap 3-13) — sąd na rynku [[calw|Calw]]: [[kromer|Kromer]] ogłasza „świętą ziemię”, [[guido-wytrwaly|Guido Wytrwały]] wskazuje nieczystego, a piechota liczy cztery nowe stopnie ([[inkwizytor-oprawca-n-corp|oprawca]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|opętany obsesją]], [[rozradowany-inkwizytor-n-corp|rozradowany]])
+- etap 3-14 — walka bez fabuły, ta sama formacja bez Guido
 - etap 3-12, trzecia fala — walka bez fabuły; [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] wchodzi jako wsparcie
 - W Świecie Lustrzanym formacja występuje jako hierarchia [[tozsamosci|Tożsamości]]: [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] i [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]
 }}

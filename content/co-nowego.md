@@ -1,3 +1,15 @@
+## 2026-12-09 — Święta noc
+
+Autobus dociera wreszcie do [[calw|Calw]]. Dym, który przez szyby był tylko bladą smugą, „spowijał już gęsto całe miasteczko”, [[ishmael|Ishmael]] nazywa je „niezłym pobojowiskiem”, a na drzewach „wisiały całymi gronami najróżniejsze narządy i części mechaniczne”. [[meursault|Meursault]] mówi jedno zdanie, które zamyka sprawę: „…W pobliżu brak ocalałych.” ([[swieta-noc|Święta noc]]).
+
+Z głośników leci kolęda i każdy słyszy w niej coś innego: [[heathcliff|Heathcliff]] śnieg („zawsze, jak sypało śniegiem jak cholera…”), [[gregor|Gregor]] wojnę, na której „puszczali to, żeby podnieść żołnierzom morale”, [[sinclair|Sinclair]] — „Tamtego dnia też… Leżało tyle śniegu… i słychać było tę piosenkę…”. [[dante|Dante]] nie pamięta niczego i czuje tylko „szczypanie, jak przed płaczem” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+
+Gospodyni miasteczka przedstawia się przez mikrofon: „Nazywam się Kromer. Filantropka, która kocha czystość, i ta, która dzierży młot.” Calw nazywa „świętą ziemią, na której Nagel und Hammer sprawuje sąd”, proponuje grzywnę za zawrócenie i życzy wszystkim wesołych świąt ([[kromer|Kromer]]; [[nagel-und-hammer|Nagel und Hammer]]).
+
+Groźniejszy jest jednak ten, kto milczy. [[guido-wytrwaly|Guido Wytrwały]] — olbrzym w masce — lustruje Grzeszników i wydaje wyrok: „Jest tu nieczysty, a z nim jego poplecznicy. A także… dziecię, o którym mówiła Dzierżąca.” Sinclair zgrzyta zębami, a Kromer dodaje: „Mój Sinclair wrócił?” i wzywa go, „gdzie dobrze wiesz” ([[inkwizycja-n-corp|Inkwizycja N Corp.]]; [[dzierzaca|Dzierżąca]]).
+
+W tej samej porcji przychodzi Tożsamość [[outis|Outis]] z czasów G Corp. — [[dyrektor-g-corp-outis|Dyrektor G Corp.]] Na sądzie wojskowym przewodniczący zapewnia ją, że wojna skończyła się „waszym zwycięstwem”, a posiedzenie „nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania”. Outis myśli „Akurat” i rozumie mechanizm: zwycięzca „potrzebuje usprawiedliwienia”, więc firma pozbędzie się „kogoś, na kogo łatwo wskazać palcem”. Odpowiada jednym słowem: „…Rozumiem.” ([[g-corp|G Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
+
 ## 2026-12-08 — Głos z krótkofalówki
 
 Druga fala Inkwizycji zamyka drogę pod [[calw|Calw]], a pierwszy cios przychodzi nie z młota, tylko ze sprzętu. Kiedy Grzesznicy wracają do autobusu, z krótkofalówki odzywa się zwiad [[lcc|LCC]] — „Tu… Saude…” — i [[gregor|Gregor]] odpowiada służbowo: „Effie, tu autobus. Jak tam u was sytuacja?” Odpowiedź nie jest meldunkiem: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[ishmael|Ishmael]] pyta wtedy to, czego nikt nie chce powiedzieć głośno: „czy to w ogóle był ludzki głos?” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).

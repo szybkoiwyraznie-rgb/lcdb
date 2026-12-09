@@ -102,12 +102,15 @@ export function etapySekcji(tekst) {
  *
  * Zwraca `[{ etap, epizod, rozdzial }]` — po jednym wpisie na etap, w kolejności występowania.
  * `epizod` to ostatni rozegrany epizod rozdziału (zestawienie idzie za fabułą dostawy), a gdy takiego
- * nie ma — pierwszy epizod rozdziału. Epizod już deklarujący etap jest pomijany, podobnie etap,
- * który jest w `etapyZestawienia` (już zarchiwizowane zestawienie, czyli etap obsłużony).
+ * nie ma — pierwszy epizod rozdziału. Epizod już deklarujący etap jest pomijany, a także etap,
+ * dla którego fabuła jest w tej samej dostawie (scena może jeszcze nie mieć karty).
  */
-export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null, etapyZestawienia = [] } = {}) {
+export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null } = {}) {
   const wynik = [];
-  const znane = (etapyZestawienia ?? []).map(String);
+  const etapyZFabula = (sekcje ?? [])
+    .filter((s) => s?.rodzaj === 'fabula')
+    .flatMap((s) => s.etapy ?? [])
+    .map(String);
   const sceny = (strony ?? []).filter((s) => s?.typ === 'scena');
   const maScene = (etap) => sceny.some((s) => String(s.numer_sceny ?? '').replace(/[a-z]$/, '') === String(etap));
   const epizody = (strony ?? []).filter((s) => s?.typ === 'epizod');
@@ -125,8 +128,9 @@ export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null, etapyZest
   for (const sekcja of sekcje ?? []) {
     if (sekcja?.rodzaj !== 'przeciwnicy') continue;
     for (const etap of sekcja.etapy ?? []) {
+      // Fabuła z TEJ SAMEJ dostawy też się liczy — scena może jeszcze nie mieć karty.
+      if (etapyZFabula.includes(String(etap))) continue;
       if (maScene(etap)) continue;
-      if (znane.includes(String(etap))) continue;
       const epizod = domyslny;
       if (epizod && deklaruje(epizod, etap)) continue;
       if (wynik.some((w) => w.etap === etap)) continue;

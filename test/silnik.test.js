@@ -430,8 +430,16 @@ test('deployment bez fabuły wskazuje etap do etapy_bez_fabuly, a nie do archiwu
   const zDeklaracja = [{ ...strony[1], etapy_bez_fabuly: ['3-5', '3-12'] }, strony[0]];
   assert.deepEqual(etapyBezFabuli(sekcje, zDeklaracja, { rozdzial: 'canto-iii-unikajacy' }), []);
 
-  // Etap już zarchiwizowanego zestawienia jest obsłużony, więc ostrzeżenie nie wraca przy każdej dostawie.
-  assert.deepEqual(etapyBezFabuli(sekcje, strony, { rozdzial: 'canto-iii-unikajacy', etapyZestawienia: ['3-11', '3-12'] }), []);
+  // Fabuła z tej samej dostawy liczy się nawet wtedy, gdy scena nie ma jeszcze karty
+  // (LC_3_13-14: zestawienie 3-13 i 3-14, fabuła tylko 3-13).
+  const dwuetapowe = [
+    { rodzaj: 'fabula', etapy: ['3-13'] },
+    { rodzaj: 'przeciwnicy', etapy: ['3-13', '3-14'] },
+  ];
+  assert.deepEqual(
+    etapyBezFabuli(dwuetapowe, strony, { rozdzial: 'canto-iii-unikajacy' }),
+    [{ etap: '3-14', epizod: 'gniazdo-k-corp', rozdzial: 'canto-iii-unikajacy' }],
+  );
 
   // Etap z fabułą w tej samej dostawie nie jest etapem bez fabuły.
   assert.deepEqual(etapyBezFabuli([{ rodzaj: 'przeciwnicy', etapy: ['3-11'] }], strony, { rozdzial: 'canto-iii-unikajacy' }), []);

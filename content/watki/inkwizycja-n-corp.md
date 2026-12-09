@@ -4,8 +4,8 @@ slug: inkwizycja-n-corp
 tytul: Inkwizycja N Corp.
 rodzaj_watku: glowny
 stan: otwarty
-postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion]
-sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki]
+postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer]
+sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki, swieta-noc]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
 pojecia: [herezja, dzierzaca]
@@ -51,4 +51,18 @@ W etapie 3-11 Inkwizycja po raz pierwszy mówi nie przez usta Inkwizytora, ale p
 
 {{opracowanie
 [[meursault|Meursault]] mówi wtedy o [[nagel-und-hammer|Nagel und Hammer]] zdanie, którego nie wypowiedział żaden Inkwizytor: „Skrzydło, które ponad wszystko ceni doświadczenie.” Dla Młotów doświadczeniem jest to, co przechodzi przez sąd i zostaje oczyszczone — dlatego ich oferta brzmi jak obietnica, a nie groźba ([[n-corp|N Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
+}}
+
+## Kromer i Guido
+
+{{opracowanie
+W [[calw|Calw]] wątek dostaje twarz i drugą twarz. [[kromer|Kromer]] nazywa miasteczko „świętą ziemią, na której Nagel und Hammer sprawuje sąd” i wita Grzeszników kolędą oraz ofertą grzywny, a [[guido-wytrwaly|Guido Wytrwały]] — olbrzym w masce, stojący za oddziałem — wydaje wyrok bez podnoszenia głosu: „Jest tu nieczysty, a z nim jego poplecznicy. A także… dziecię, o którym mówiła Dzierżąca.” ([[swieta-noc|Święta noc]]).
+}}
+
+{{opracowanie
+To zdanie przestawia cały wątek. Dotąd Inkwizycja zatrzymywała drogę i sądziła napotkanych; teraz okazuje się, że w Calw na kogoś czekała — i tym kimś jest [[sinclair|Sinclair]], nazwany przez Guidona „dziecięciem, o którym mówiła Dzierżąca”. Kromer dodaje: „Mój Sinclair wrócił?” i wzywa go, „gdzie dobrze wiesz”. Sąd z etapów 3-10 i 3-11 był więc przystankiem, nie celem ([[dzierzaca|Dzierżąca]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Hierarchia też się wyjaśnia. Guido nie jest podwładnym Kromer — ona pyta go o zdanie, proponuje pomoc i ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Oboje są więc sługami Dzierżącej, a różni ich tylko zakres: ona mówi do miasta, on wskazuje winnych ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
 }}

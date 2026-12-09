@@ -168,6 +168,10 @@ W etapie 3-11 strach pierwszy raz zamienia się w sprzeciw. Gdy z krótkofalówk
 Odpowiedź dostaje natychmiast i bez dyskusji: [[outis|Outis]] „zadała tylko cios w brzuch, taki, żeby na chwilę stracił przytomność”, [[vergilius|Vergilius]] przyznaje jej rację („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a [[dante|Dante]] notuje, że chłopiec „był strachliwy, ale nigdy dotąd się nie sprzeciwiał” i że nie jest w stanie odpowiedzieć „nawet gdybym zapytał”. Po odzyskaniu przytomności Sinclair mówi już tylko: „Prze… praszam. Ja też idę. Nie mogę być kulą u nogi.” — a nikt nie pyta, przed czym go ostrzegł ([[outis|Outis]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
+{{opracowanie
+Na rynku [[calw|Calw]] trafia wreszcie na to, przed czym ostrzegał. Słyszy kolędę i mówi: „Tamtego dnia też… Leżało tyle śniegu… i słychać było tę piosenkę…”, a [[kromer|Kromer]] wita go jak swoje: „Ha, ha, ha! No proszę! Mój Sinclair wrócił?” i wzywa: „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!”. Chłopiec nie odpowiada — Dante słyszy tylko, jak zgrzyta zębami, i nie umie rozpoznać, „czy rodzi go strach, czy nienawiść” ([[swieta-noc|Święta noc]]; [[calw|Calw]]). Podróż zamyka się więc w tym samym miejscu, od którego zaczęła: w miasteczku, z którego Sinclair pochodzi i do którego bał się wrócić ([[nucenie|Nucenie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

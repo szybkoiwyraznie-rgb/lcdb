@@ -1,0 +1,28 @@
+---
+typ: przeciwnik
+slug: rozradowany-inkwizytor-n-corp
+tytul: Rozradowany Inkwizytor N Corp.
+streszczenie: "Młot, dla którego oczyszczanie jest radością: młot władzy, twarda wiara i „Jedność”, która spina oddział w jedną formację."
+frakcje: [n-corp]
+postacie: [dante, sinclair]
+tagi: [canto-iii, n-corp, wiara]
+utworzono: 2026-12-09
+---
+
+## Opis
+
+{{opracowanie
+Rozradowany Inkwizytor N Corp. dostaje od zestawienia z [[calw|Calw]] nazwę, która brzmi jak oksymoron w zakonie zbudowanym na sądzie: „Rozradowany”. Jego broń to „Młot władzy”, wiara jest „Twarda”, a trzecia umiejętność nazywa się „Jedność” — czyli to, co w tym oddziale zastępuje wspólnotę.
+}}
+
+{{opracowanie
+W parze z [[opetany-obsesja-inkwizytor-n-corp|Opętanym obsesją Inkwizytorem N Corp.]] dopełnia obraz Młotów z etapu 3-13: jeden wzywa do „Zbiórki”, drugi ogłasza „Jedność”. Obaj mają „Ciężki sąd nad herezją”, więc koniec walki z nimi jest równie ciężki jak jej początek.
+}}
+
+## Starcia
+
+### Canto III
+
+{{opracowanie
+- Etap 3-13, jedna kopia jako wsparcie — etap bez fabuły, więc walka jest jedynym, co o nim wiadomo.
+}}

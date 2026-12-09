@@ -18,7 +18,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { rozdzielDostawe, proponowanaNazwaArchiwum, rozdzialDostawy, etapyBezFabuli, etapySekcji } from '../src/lcdb/dostawa.js';
+import { rozdzielDostawe, proponowanaNazwaArchiwum, rozdzialDostawy, etapyBezFabuli } from '../src/lcdb/dostawa.js';
 import { wczytajStrony, wczytajZapisy, wczytajPostep } from './content-loader.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -87,11 +87,7 @@ for (const s of sekcje) {
 // Deployment bez fabuły to etap bez fabuły (ADR 0037): wypisz deklaracje do frontmattera,
 // żeby nie trzeba było ich zgadywać ani odkładać etapu do archiwum przyszłości.
 const stronyBiezace = wczytajStrony({ root: ROOT });
-// Etapy już obsłużone: zarchiwizowane zestawienia przeciwników (nie tylko te z tej dostawy).
-const etapyZestawienia = [...istniejace]
-  .filter(([k]) => k.endsWith('-przeciwnicy.md'))
-  .flatMap(([, t]) => etapySekcji(t));
-const bezFabuli = etapyBezFabuli(sekcje, stronyBiezace, { rozdzial, etapyZestawienia });
+const bezFabuli = etapyBezFabuli(sekcje, stronyBiezace, { rozdzial });
 if (bezFabuli.length > 0) {
   const wgEpizodu = new Map();
   for (const w of bezFabuli) {

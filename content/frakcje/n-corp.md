@@ -4,7 +4,7 @@ slug: n-corp
 tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
-postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried, gregor, heathcliff, ishmael]
+postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried, gregor, heathcliff, ishmael, kromer]
 epizody: [etap-filia-d-02, gniazdo-k-corp]
 watki: [wojna-gniazd, polujacy-na-zlote-galezie, umowa-grzesznikow, inkwizycja-n-corp]
 pojecia: [skrzydla, dzierzaca, tozsamosci, herezja]
@@ -79,4 +79,14 @@ W etapie 3-10 N Corp. pojawia się też jako strona, która „zajmuje już” f
 
 {{opracowanie
 Druga fala pod Calw pokazuje, że to nie jedna banda, a hierarchia stopni: na drodze stają [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]], a każdy z nich wchodzi w innej fali: Usłużny otwiera, Posłuszny idzie za nim, Oddany wspiera dopiero trzecią. Nazwy stopni mówią o wierności, nie o sile — stąd [[meursault|Meursault]] nazywa Nagel und Hammer „Skrzydłem, które ponad wszystko ceni doświadczenie” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+## W Calw
+
+{{opracowanie
+Na rynku [[calw|Calw]] Skrzydło pokazuje trzeci szczebel swojej inkwizycji: [[kromer|Kromer]] — „Filantropka, która kocha czystość, i ta, która dzierży młot” — i [[guido-wytrwaly|Guido Wytrwały]], olbrzym w masce, który rozpoznaje w [[dante|Dantem]] „nieczystego”, a w [[sinclair|Sinclairze]] „dziecię, o którym mówiła Dzierżąca”. Za nimi stoi piechota w czterech nowych stopniach: [[inkwizytor-oprawca-n-corp|Inkwizytor-oprawca N Corp.]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|opętany obsesją]] i [[rozradowany-inkwizytor-n-corp|rozradowany]] ([[swieta-noc|Święta noc]]).
+}}
+
+{{opracowanie
+To pierwszy raz, gdy N Corp. mówi w tej opowieści językiem gospodarza, a nie formacji: miasteczko jest „świętą ziemią, na której Nagel und Hammer sprawuje sąd”, dekoracje są „moje”, a wyrok brzmi „Wesołych Świąt!”. Hierarchia zostaje jednak ta sama — Dzierżąca na górze, Młoty w środku, heretycy pod młotem ([[nagel-und-hammer|Nagel und Hammer]]; [[dzierzaca|Dzierżąca]]).
 }}

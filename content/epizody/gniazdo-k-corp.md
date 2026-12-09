@@ -6,8 +6,8 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki]
-etapy_bez_fabuly: ["3-5", "3-12"]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc]
+etapy_bez_fabuly: ["3-5", "3-12", "3-14"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
@@ -87,6 +87,10 @@ Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę
 
 {{opracowanie
 Etap 3-11 ma jedną scenę i dzieje się już w autobusie. Z krótkofalówki odzywa się zwiad [[lcc|LCC]], ale jego głos kończy meldunek kazaniem („Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[sinclair|Sinclair]] rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko i pierwszy raz żąda zawrócenia. [[outis|Outis]] ucisza go ciosem w brzuch, [[vergilius|Vergilius]] przyznaje jej rację, a walkę z drugą falą Inkwizycji — [[posluszny-inkwizytor-n-corp|Posłusznym Inkwizytorem N Corp.]] obok Usłużnego — dokumentuje zestawienie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Etapy 3-13 („Święta noc”) i 3-14 („Święta noc 2”) mają jedną scenę — rynek [[calw|Calw]] — i jedną formację. W pierwszej fali stają [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]], a jako wsparcie dochodzą cztery nowe stopnie: [[inkwizytor-oprawca-n-corp|Inkwizytor-oprawca N Corp.]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|Inkwizytor N Corp. biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|Opętany obsesją Inkwizytor N Corp.]] i [[rozradowany-inkwizytor-n-corp|Rozradowany Inkwizytor N Corp.]]. W etapie 3-13 dołącza do nich [[guido-wytrwaly|Guido Wytrwały]] — olbrzym w masce, który w scenie wydaje wyrok ([[swieta-noc|Święta noc]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}
 
 {{opracowanie

@@ -34,6 +34,10 @@ Calw to także rodzinne miasto Hermanna Hessego, autora *Demiana*, z którego po
 Pod bramami miasteczka Calw przestaje być celem podróży, a staje się adresem. Kazanie Inkwizycji nadchodzi przez krótkofalówkę LCC — „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni” — i to wystarcza, żeby [[sinclair|Sinclair]] rozpoznał w nim gwizd „tej kreatury”, która wymordowała jego miasteczko. Miasteczko jest więc miejscem, do którego ktoś wraca, choć nikt z wyprawy jeszcze w nim nie był ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}
 
+{{opracowanie
+Wnętrze miasteczka okazuje się gorsze niż zapowiedź. Dym, który przez szyby autobusu był „bladą smugą”, „spowijał już gęsto całe miasteczko”, a na drzewach „wisiały całymi gronami najróżniejsze narządy i części mechaniczne” — dekoracje [[kromer|Kromer]]. [[meursault|Meursault]] podsumowuje krótko: „…W pobliżu brak ocalałych.” Calw nie jest więc miasteczkiem, które trzeba uratować; jest miasteczkiem, które już zostało oczyszczone ([[swieta-noc|Święta noc]]).
+}}
+
 ## Gdzie to jest
 
 {{opracowanie
