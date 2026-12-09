@@ -7,7 +7,7 @@ rodzaj: powiesc
 dzielo: "Demian. Historia młodości Emila Sinclaira"
 autor: Hermann Hesse
 rok: 1919
-postacie: [sinclair]
+postacie: [sinclair, kromer]
 tagi: [pierwowzor, grzesznicy]
 zrodla: [https://en.wikipedia.org/wiki/Demian]
 utworzono: 2026-11-29
@@ -48,7 +48,7 @@ Emil Sinclair Hessego to chłopiec z porządnego domu, który odkrywa, że świa
 ## Znamię Kaina
 
 {{kwerenda
-W *Demianie* Emil Sinclair po raz pierwszy słyszy od kolegi, Maxa Demiana, wykład o znamię Kaina — opowieść biblijną czyta nie jako historię pierwszego mordercy, lecz jako historię człowieka, który nosi na czole widoczny znak. Według tej lektury znak nie jest piętnem za zbrodnię, a wyróżnieniem: odstrasza innych i każe im zostawić nosiciela w spokoju. Kain jest więc dla Demiana silniejszy od brata nie przez występek, a przez to, że ma odwagę być sobą. {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-12-07"}}
+W *Demianie* Emil Sinclair po raz pierwszy słyszy od kolegi, Maxa Demiana, wykład o „znamieniu Kaina” — opowieść biblijną czyta nie jako historię pierwszego mordercy, lecz jako historię człowieka, który nosi na czole widoczny znak. Według tej lektury znak nie jest piętnem za zbrodnię, a wyróżnieniem: odstrasza innych i każe im zostawić nosiciela w spokoju. Kain jest więc dla Demiana silniejszy od brata nie przez występek, a przez to, że ma odwagę być sobą. {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-12-07"}}
 }}
 
 {{opracowanie
@@ -57,4 +57,14 @@ W kronice znak trafia na czoło dokładnie tak samo: [[sonya|Sonya]] mówi [[rod
 
 {{model
 Zbieżność jest wyraźna, ale niepełna. Wspólne: znak na czole, który odciska się sam, oddziela nosiciela od innych i jest czytelny tylko dla tych, którzy sami go noszą — Sinclair widzi go u Dantego, choć nie potrafi go nazwać. Różne: w *Demianie* znak jest piętnem, które świat czyta jako zbrodnię, w kronice — przepustką do prowadzenia ludzi. Opowieść nie mówi, czy jej Znak ma coś wspólnego z biblijnym Kainem, więc zostaje przy współbrzmieniu obrazu, bez rozstrzygania źródła.
+}}
+
+## Kromer
+
+{{kwerenda
+W *Demianie* Franz Kromer jest chłopcem z tej samej szkoły co Emil Sinclair, synem krawca. Gdy Sinclair chce się popisać przed kolegami, zmyśla historię o kradzieży jabłek z sadu; Kromer bierze ją za prawdę i zaczyna go szantażować, żądając pieniędzy. Sinclair kradnie monety z domu i opróżnia skarbonkę, a lęk przed Kromerem wciąga go w kłamstwo tak głębokie, że boi się własnego ojca i śni o nożu. Dopiero Demian odsuwa Kromera od niego — zna jego historię i każe mu przestać. {{zrodlo tytul="Demian — CliffsNotes (rozdział 1)" adres="https://www.cliffsnotes.com/literature/d/demian/summary-and-analysis/chapter-1" data="2026-12-09"}}
+}}
+
+{{model pewnosc=60 pytanie="Czym Kromer z powieści jest dla Kromer z Calw?"
+Zbieżne jest samo nazwisko i rola źródła strachu: u Hessego Kromer terroryzuje chłopca znacznie młodszego od siebie, w opowieści — kobieta dowodzi sądem nad miasteczkiem Sinclaira i przyznaje się do zabicia jego rodziny. Różni się wszystko inne: płeć, wiek, władza i motyw. Powieść zostawia też pytanie o czystość, które u Kromer z Calw jest tytułem („Filantropka, która kocha czystość”). Opowieść nie mówi, czy zestawienie jest zamierzone, więc karta łączy tylko nazwisko ([[kromer|Kromer]]).
 }}

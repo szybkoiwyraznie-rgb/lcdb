@@ -98,7 +98,7 @@ Zresztą nawet gdybym się przykładał, przy takim obrocie spraw wypadałoby j�
 **Sonya:** …Rozumiem.
 
 :::
-}
+}}
 
 ## Analiza
 

@@ -29,12 +29,16 @@ Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, 
 }}
 
 
+{{model pewnosc=55 pytanie="Po której stronie stoi Kromer w Inkwizycji — dowodzi czy wykonuje cudze polecenia?"
+Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).
+}}
+
 ## Podróż
 
 ### Canto III
 
 {{opracowanie
-Pierwsze spotkanie z Kromer w ciele przypada na rynek [[calw|Calw]], gdzie ogłasza się „Filantropką, która kocha czystość, i tą, która dzierży młot”. Przedstawia miasteczko jako „świętą ziemię, na której Nagel und Hammer sprawuje sąd”, proponuje Grzesznikom grzywnę za zawrócenie i oddaje walkę Guidowi, zostawiając sobie jedyne zdanie, które naprawdę należy do niej: „A zatem wszystkim: Wesołych Świąt!” ([[swieta-noc|Święta noc]]; [[nagel-und-hammer|Nagel und Hammer]]).
+Na rynek [[calw|Calw]] Kromer nie wychodzi — całe spotkanie odbywa się przez głośniki. Gdy Sinclair mówi potem, że „Kromer na pewno tam jest”, ma na myśli swój dom, nie rynek; tam też każą jej szukać jej własne słowa: „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” ([[swieta-noc|Święta noc]]).
 }}
 
 {{opracowanie

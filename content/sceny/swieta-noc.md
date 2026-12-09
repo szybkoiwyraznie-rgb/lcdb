@@ -12,6 +12,9 @@ miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
 pojecia: [herezja, dzierzaca, tozsamosci]
+sekcje_analizy:
+  - "Przed walką → Przed walką"
+  - "Po walce → Po walce"
 tagi: [canto-iii, calw, kromer, n-corp]
 utworzono: 2026-12-09
 ---
@@ -19,9 +22,17 @@ utworzono: 2026-12-09
 ## Treść sceny
 
 {{dostawa
-### Święta noc
+### Przed walką
 
 :::zapis
+### Etap 3-13 · Święta noc
+
+*Miejsce: W Calw*
+
+> Dotarliśmy do celu, do miasteczka Calw. Skądś dobiega znajoma piosenka, a na drzewach gęsto wiszą potworne ozdoby.
+
+*— Przed walką —*
+
 #### Calw - rynek
 
 Dym, który przez szyby autobusu widzieliśmy tylko jako bladą smugę, spowijał już gęsto całe miasteczko.
@@ -80,6 +91,11 @@ Guido stoi za nimi niewzruszony.
 …Nic więcej, a jednak wszyscy Grzesznicy czują się przytłoczeni.
 Otaczała go wrogość, gwałtowna i ciężka.
 
+:::
+
+### Po walce
+
+:::zapis
 *— Po walce —*
 
 **Ishmael:** …Ciężki przeciwnik. Uciekajmy, zanim ten typ całkiem dojdzie do siebie.
@@ -164,7 +180,8 @@ Ulicę wypełniał tylko nieprzyjemny trzask i syk iskier.
 
 ## Analiza
 
-{{dostawa
+### Przed walką
+
 {{opracowanie
 Po dwóch etapach drogi wyprawa staje wreszcie w [[calw|Calw]] — i miasteczko okazuje się tym, czego zapowiedzią była blada smuga dymu. [[ishmael|Ishmael]] nazywa je „niezłym pobojowiskiem”, [[meursault|Meursault]] stwierdza krótko: „…W pobliżu brak ocalałych.”, a na drzewach, „jakby ktoś chciał je przystroić”, wiszą „całymi gronami najróżniejsze narządy i części mechaniczne”. [[rodion|Rodion]] mówi to, czego nikt nie chce powiedzieć („Fuj… To już chyba przegięcie, nie?”), a [[ryoshu|Ryōshū]] ocenia dekorację jak dzieło sztuki: „Klasyka… Nie. Kicz.” ([[droga-do-calw|Droga do Calw]]).
 }}
@@ -184,4 +201,17 @@ Prawdziwą groźbą nie jest jednak ona, a milczenie obok. Guido — „olbrzym�
 {{opracowanie
 W tym jednym zdaniu widać całą hierarchię Nagel und Hammer: Dzierżąca jest tą, której się mówi, „nieczysty” jest tym, kogo się wbija, a Sinclair — „dziecię, o którym mówiła Dzierżąca” — kimś, kogo się szukało. Kromer nazywa Guida po imieniu i pyta go o zdanie, więc nie jest jego przełożoną, a raczej kimś, kto ma prawo go zagadnąć; i ona też ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” ([[inkwizycja-n-corp|Inkwizycja N Corp.]]; [[n-corp|N Corp.]]).
 }}
+
+### Po walce
+
+{{opracowanie
+Dopiero po starciu opowieść mówi, po co Inkwizycja przyszła do [[calw|Calw]]. [[sinclair|Sinclair]] odpowiada na pytanie [[dante|Dantego]] bez ogródek — „Kromer zabiła moją rodzinę.” — i dodaje rachunek: miasteczko nazywano „świętym miejscem przemysłu protetycznego K Corp.”, a jego ojciec „był prezesem młodej firmy produkującej protezy”. [[kromer|Kromer]] „od dawna miała nasze miasteczko na oku”. Sąd nad protezami nie jest więc przypadkiem ani konsekwencją obecności wyprawy: to zbrodnia, która wydarzyła się wcześniej, a Grzesznicy weszli w jej niedomkniętą resztę ([[herezja|Herezja]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+Wyznanie zmienia sens pytania, które Sinclair zadał chwilę wcześniej: „jak to jest mieć protezę zamiast głowy”. Nie było to pytanie z ciekawości — chłopiec pytał o cenę, którą zapłacił jako jedyny ocalały z rodziny. Dante nie umie na nie odpowiedzieć, bo „nie mam pojęcia, jak się czułem, zanim dostałem protezę”, i właśnie ta wspólna niepamięć zbliża ich bardziej niż pocieszenie, którego Sinclair nie przyjmuje: „Nie jestem takim niewiniątkiem, za jakie pan mnie ma” ([[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{model pewnosc=45 pytanie="Dlaczego Kromer zostawiła Sinclaira przy życiu?"
+Skoro Inkwizycja zabiła rodzinę Sinclaira, a jego samego szuka przez cały etap, ocalenie musi mieć powód — proteza zamiast głowy („I tylko dzięki temu jako jedyny przeżyłem”) albo rola, którą Kromer wyznacza mu słowami „Mój Sinclair wrócił?”. Opowieść nie mówi, czy to litość, rachunek, czy jeszcze inny plan ([[swieta-noc|Święta noc]]).
 }}

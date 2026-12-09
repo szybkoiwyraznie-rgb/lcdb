@@ -19,7 +19,8 @@ import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './mod
 import {
   zbudujRejestr, walidujStrone, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
   sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika,
-  sprawdzPorzadekEpizodow, resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
+  sprawdzPorzadekEpizodow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
+  resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
 import { parseWikilinks } from '../src/lcdb/links.js';
 import { renderMarkdown, parsujAtrybutyBloku, nazwaBlokuOtwarcia } from '../src/lcdb/markdown.js';
@@ -96,6 +97,7 @@ export function zbudujDane({ root = ROOT } = {}) {
     problemy.push(...sprawdzGraniceFabuly(sceny, postep));
   }
   problemy.push(...sprawdzPorzadekEpizodow(epizody, rozdzialy));
+  problemy.push(...sprawdzEtapyBezFabuli(epizody, sceny));
   for (const [sciezka, tekst] of zapisy) {
     if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep, suroweStrony));
   }
@@ -109,6 +111,7 @@ export function zbudujDane({ root = ROOT } = {}) {
     const sciezka = sc.zapis ? `rozgrywka/zapisy/${path.basename(sc.zapis)}` : null;
     const tekstZapisu = sciezka ? zapisy.get(sciezka) ?? null : null;
     problemy.push(...sprawdzWiernoscSceny(sc, tekstZapisu));
+    problemy.push(...sprawdzZagniezdzoneWarstwy(sc));
   }
   for (const s of suroweStrony) {
     if (s.problem || s.typ === 'scena') continue;

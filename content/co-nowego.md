@@ -1,3 +1,11 @@
+## 2026-12-09 — Kromer z powieści
+
+Karta *Demiana* mówi wreszcie o nazwisku, które w opowieści nosi [[kromer|Kromer]]: u Hessego Franz Kromer to chłopiec z tej samej szkoły co Emil Sinclair, syn krawca, który szantażem o zmyśloną kradzież jabłek wciąga młodszego kolegę w kłamstwo i strach. Zbieżne jest tylko nazwisko i rola źródła lęku — w Calw Kromer jest dorosłą kobietą, która dowodzi sądem i przyznaje się do zabicia rodziny Sinclaira. Reszta, płeć, wiek i władza, została odwrócona, a opowieść nie mówi, czy to zamierzone, więc karta łączy je ostrożnie, jako pytanie ([[demian|Demian]]).
+
+Kromer z Calw nie wychodzi na rynek: całe spotkanie odbywa się przez głośniki, a jej własne słowa — „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” — każą szukać jej w domu Sinclaira, nie wśród dekoracji. Karta dodaje też pytanie, którego opowieść nie zamyka: po której stronie Inkwizycji stoi Kromer, skoro pyta Guida o zdanie i oddaje mu walkę.
+
+[[swieta-noc|Święta noc]] ma wreszcie analizę części po walce: wyznanie Sinclaira („Kromer zabiła moją rodzinę”) i rachunek miasteczka — protezy, ojciec-prezes, zemsta, która wydarzyła się przed przyjazdem wyprawy. Scena dzieli się teraz na „Przed walką” i „Po walce”, jak [[code-purple|Code Purple]], a każde z pytań ma swoją analizę.
+
 ## 2026-12-09 — Odwaga
 
 Po walce w [[calw|Calw]] nie ma już wroga na pierwszym planie. [[ishmael|Ishmael]] mówi tylko, jak „przemknąć niezauważeni przez pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry: „nie mam takiego doświadczenia w walce jak inni”, „tamci będą mi raz po raz przebijać serce”, „mimo to… wytrzyma pan to?”. To inny strach niż zwykle — narrator nazywa go strachem, „któremu towarzyszy jego własny rodzaj odwagi” ([[odwaga|Odwaga]]).

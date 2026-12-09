@@ -5,7 +5,7 @@ tytul: Inkwizycja N Corp.
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer]
-sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki, swieta-noc]
+sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
 pojecia: [herezja, dzierzaca]

@@ -52,6 +52,11 @@ export const ZAKAZANE_WZORCE = [
   // Numer porządkowy z katalogu gier jest daną meta (LESSONS 2.14, poprawka właściciela 2026-12-07):
   // karta tożsamości mówi „kolejna Tożsamość”, nigdy „trzecia Tożsamość”.
   { re: /(?<![\p{L}\p{N}])(?:Pierwsz|Drug|Trzeci|Czwart|Piąt|Szóst|Siedzim|Ósm|Dziewiąt|Dziesiąt)[\p{L}]*\s+(?:\[\[tozsamosci\|)?Tożsamoś/iu, powod: 'zakaz liczebnika porządkowego Tożsamości (kolejna, nie trzecia)' },
+  // Ta sama zasada dla Grzesznika w rodzaju męskim („jego drugi Grzesznik LCB”), bo kartę
+  // Tożsamości otwiera imię Grzesznika, a nie słowo „Tożsamość”. Zaimek dzierżawczy w wzorcu
+  // odsiewa zwykłe opowiadanie („jest pierwszym Grzesznikiem, który głośno mówi”), które liczy
+  // ludzi w scenie, a nie pozycje w katalogu.
+  { re: /(?:jego|jej|swój|swoj[\p{L}]*|swoich|ich)\s+(?:Pierwsz|Drug|Trzeci|Czwart|Piąt|Szóst|Siedzim|Ósm|Dziewiąt|Dziesiąt)[\p{L}]*\s+(?:\[\[grzesznicy\|)?Grzesznik/iu, powod: 'zakaz liczebnika porządkowego Grzesznika (kolejny, nie trzeci)' },
   // Język procesu powstawania (decyzja właściciela, 2026-12-04): kronika mówi o świecie,
   // nigdy o sobie — o dostawach, materiałach, hipotezach i ich pewności, rewizjach czy ADR.
   // Czasownik „dostawać” (= otrzymywać) i „materiał” w lp. należą do języka świata — zostają.
@@ -142,6 +147,8 @@ test('brama języka wykrywa celowo wstrzyknięte terminy techniczne i mechaniczn
     'Zamaszysty cios wychodzi w kolorze Żądzy.',
     'Dźgnięcie przychodzi z grzechu Żądzy i bije dwiema monetami.',
     'Trzecia Tożsamość Rodion prowadzi ją do N Corp.',
+    'To jego drugi Grzesznik LCB.',
+    'Jej pierwszym Grzesznikiem był LCB Grzesznik.',
   ]) {
     assert.ok(
       znajdzNaruszeniaJezyka(probka).length > 0,

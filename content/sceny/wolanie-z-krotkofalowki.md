@@ -92,7 +92,6 @@ Po chwili Sinclair odzyskał przytomność i pustym, niczego niewyrażającym wz
 
 ## Analiza
 
-{{dostawa
 {{opracowanie
 Po walce na drodze nikt nie ma złudzeń, że Inkwizycja była tylko przystankiem. [[vergilius|Vergilius]] wita Grzeszników „beztrosko”, a [[rodion|Rodion]] wypomina mu bierność; przewodnik odpowiada zdaniem, które słyszała już cała wyprawa: „moja pomoc nic by nie znaczyła”. Pierwsze pytanie zadaje [[ishmael|Ishmael]] — „nazwali nas wyznawcami herezji. Na jakiej podstawie?” — i [[dante|Dante]] odpowiada bez ogródek: „Chyba przede wszystkim patrzyli na mnie.” Wyrok nie potrzebował dowodu, tylko zegara zamiast głowy ([[n-corp|N Corp.]]; [[herezja|Herezja]]).
 
@@ -107,5 +106,4 @@ Jego sprzeciw jest krótki i upokarzający. „Czy… nie możemy po prostu zawr
 Dante notuje przy tym rzecz, która nie mieści się w żadnym raporcie: „Sinclair był strachliwy, ale nigdy dotąd się nie sprzeciwiał. Pierwszy raz odmawiał tak stanowczo i ciągle nie dawało mi to spokoju… ale wyglądało na to, że nie jest w stanie odpowiedzieć, nawet gdybym zapytał, więc musiałem milczeć, i to też mnie gryzło.” Kierownik, który nie może zadać pytania, jest tu bezradny tak samo jak chłopiec, któremu odmówiono prawa do strachu.
 
 Scena kończy się zdaniem, które Sinclair wypowiada już spokojnie: „Prze… praszam. Ja też idę. Nie mogę być kulą u nogi.” Nikt go nie przeprasza, nikt nie pyta, co znaczył gwizd — a on wstaje i idzie walczyć z czymś, co go zna po imieniu ([[nagel-und-hammer|Nagel und Hammer]]; [[droga-do-calw|Droga do Calw]]).
-}}
 }}

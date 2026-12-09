@@ -21,13 +21,15 @@ utworzono: 2026-12-09
 {{dostawa
 ### Odwaga
 
+:::zapis
+### Etap 3-16 · Odwaga
+
 *Miejsce: W Calw*
 
 > Żal patrzeć, jak rozpaczliwie Sinclair stara się stłumić strach. Patrząc na mnie, przypomina sobie dawnego przyjaciela.
 
 *— Przed walką —*
 
-:::zapis
 #### Calw - rynek
 
 **Ishmael:** No dobrze, co teraz? Jeśli będziemy się poruszać po cichu, przemkniemy niezauważeni przez pozostałych Inkwizytorów.
@@ -61,7 +63,6 @@ Sinclair był już daleko przede mną.
 
 ## Analiza
 
-{{dostawa
 {{opracowanie
 Ta scena nie ma wroga na pierwszym planie. [[ishmael|Ishmael]] mówi tylko, jak przejść obok „pozostałych Inkwizytorów”, a cała rozmowa rozgrywa się w strachu jednego człowieka. [[sinclair|Sinclair]] przeprasza z góry — za to, że „nie mam takiego doświadczenia w walce jak inni”, że „tamci będą mi raz po raz przebijać serce” — i pyta Dantego, czy to wytrzyma. Nie pyta o taktykę ani o rozkazy, tylko o cudzą cierpliwość ([[calw|Calw]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
@@ -80,5 +81,4 @@ Odpowiedź, którą Sinclair daje zamiast tego, jest wyznaniem: „…Zgadzam si
 
 {{opracowanie
 Scena kończy się tym, czego Dante nie dopilnował: „nie zdążyłem zapytać, co w końcu odpowiedział temu przyjacielowi… Sinclair był już daleko przede mną.” Kronika zostawia więc dwie rzeczy otwarte naraz — kim był przyjaciel i co odpowiedział. To zawieszenie jest celowe: opowieść nie tłumaczy go jeszcze, a bohater nie ma na to czasu, bo Inkwizycja czeka ([[herezja|Herezja]]).
-}}
 }}
