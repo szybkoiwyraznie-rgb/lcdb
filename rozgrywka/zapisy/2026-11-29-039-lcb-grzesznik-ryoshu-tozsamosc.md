@@ -6,8 +6,6 @@
 
 ### 0 LCB Grzesznik — Ryōshū
 
-> Pierwsza Tożsamość Ryōshū
-
 | Parametr                  | Wartość bazowa                                              |
 | ------------------------- | ----------------------------------------------------------- |
 | Rzadkość                  | 0                                                           |

@@ -78,7 +78,7 @@ Wyjaśnienia Faust o silniku, który do rozruchu zużywa [[enkefalina|Enkefalin�
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwnicy to dla niego guzy („Usunę guzy”), pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
+W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-yi-sang|LCB Grzesznik]]. Jego słowa wracają do tych samych obrazów: przeciwnicy to dla niego guzy („Usunę guzy”), pokonanego kwituje „Lustro guza pękło”, a po poległym towarzyszu przypomina Dantemu: „Pański zegar będzie musiał ruszyć” ([[cofanie-zegara|Cofanie zegara]]).
 }}
 
 {{opracowanie
@@ -140,6 +140,16 @@ Prosi o przepis na wiarę: „…Kto ma wiarę, tego serce nie musi spadać w pr
 Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
 }}
 
+{{opracowanie
+W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]] — urzędnik, który „w godzinach pracy nie rozgląda się na boki, tylko pracuje”, a mimo to martwi się: „skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę…”. Jego biuro zdobyło właśnie zlecenie „od Skrzydła, od samego R Corp.”, a przełożoną — „Siostrę” z rozmów — okazuje się [[outis|Outis]], której wyjścia służbowe kończą się pijaństwem ([[biuro-trzonowiec|Biuro Trzonowiec]]).
+}}
+
+
+
+### Canto III
+
+{{opracowanie
+Na alarmie „Code Purple” jako pierwszy rozkłada wezwanie na części: „Thrombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.” — a [[faust|Faust]] tylko potwierdza: „Zapewne mowa o nich. Pasuje do K Corp.” ([[code-purple|Code Purple]]).
 
 ## Relacje
 

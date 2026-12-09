@@ -21,7 +21,7 @@ Głos z przeszłości [[rodion|Rodion]]: [[dystrykt-25|Dystrykt 25]] „z wielk�
 ### Canto II
 
 {{opracowanie
-W konfesjonału lodowego zamku Sonya przywołuje ją jako miarę zbrodni: „starucha, która całe życie tylko łupiła sąsiadów” — „To ja rozłupałam jej głowę.” mówi Rodion, „Jak rozcina się brzuch gęsi znoszącej złote jaja” — a z lodu poborczyni odpowiada samym gardłem wyrzutu: „Biedactwo z tej Rodion. Pewnie ci się zdaje, że jesteś jakimś wielkim zbawcą… Choćbyś nie wiem jak hardo żądała moich pieniędzy, nic to nie zmieni. Wy też jesteście tylko wszami, niczym się nie różnicie od tych żebraków z Zaułków.” ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+W konfesjonale lodowego zamku Sonya przywołuje ją jako miarę zbrodni: „starucha, która całe życie tylko łupiła sąsiadów” — „To ja rozłupałam jej głowę.” mówi Rodion, „Jak rozcina się brzuch gęsi znoszącej złote jaja” — a z lodu poborczyni odpowiada samym gardłem wyrzutu: „Biedactwo z tej Rodion. Pewnie ci się zdaje, że jesteś jakimś wielkim zbawcą… Choćbyś nie wiem jak hardo żądała moich pieniędzy, nic to nie zmieni. Wy też jesteście tylko wszami, niczym się nie różnicie od tych żebraków z Zaułków.” ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
 }}
 
 {{opracowanie

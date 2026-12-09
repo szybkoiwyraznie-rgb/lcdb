@@ -14,14 +14,8 @@ utworzono: 2026-11-30
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Hong Lu
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[hong-lu|Hong Lu]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]] i [[meursault|Meursaulta]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]). Jak u Meursaulta, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Ciosy Hong Lu to Cięcie w dół, Podwójne uderzenie i Wicher. Cięcie w dół, mimo nazwy, nie tnie, tylko uderza tępo, tak samo jak Wicher. Tnie dopiero Podwójne uderzenie. Zasłona to Unik, jak u Faust, Don Quixote i Ryōshū. Zdolność, która działa sama, nazywa się Rozrywka, a ta, którą wspiera innych, Błahe żarty. Uspokaja nią tego z towarzyszy, który najbardziej stracił równowagę.
+[[tozsamosci|Tożsamość]] [[hong-lu|Hong Lu]] należy do tej samej serii LCB co Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]] i [[meursault|Meursaulta]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]). Jak u Meursaulta, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Ciosy Hong Lu to Cięcie w dół, Podwójne uderzenie i Wicher. Cięcie w dół, mimo nazwy, nie tnie, tylko uderza tępo, tak samo jak Wicher. Tnie dopiero Podwójne uderzenie. Zasłona to Unik, jak u Faust, Don Quixote i Ryōshū. Zdolność, która działa sama, nazywa się Rozrywka, a ta, którą wspiera innych, Błahe żarty. Uspokaja nią tego z towarzyszy, który najbardziej stracił równowagę.
 }}
 
 {{model

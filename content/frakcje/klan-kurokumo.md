@@ -47,7 +47,7 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Klan Kurokumo to syndykat podległy Palcowi — samemu Kciukowi, który ponad wszystko ceni dyscyplinę, zasady i hierarchię, także w rangach swoich Syndykatów: od kumicho przez kashirę i zastępcę po wakashu, a słowo przełożonego jest tym świętsze, im niżej stoi. Za nieposłuszeństwo według słów opowieści obcina się palce, ręce, a nawet głowy. Wakashu Hong Lu — najniższy z rang — jednak nie tylko unika tego losu, lecz prowadzi ludzi: „Upatrzyłem już sobie przydatnych ludzi. Biorę ich i załatwiam sprawę jak zwykle, tak?” — bo kashira przyznaje: „do ludzi to masz rękę jak nikt…”, a do zleceń dorzuca mu jeszcze „sprawę grzecznych form”. W lustrze [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] klan pełni [[hong-lu|Hong Lu]] ([[tozsamosci|Tożsamości]]).
+Klan Kurokumo to syndykat podległy Palcowi — samemu [[kciuk|Kciukowi]], który ponad wszystko ceni dyscyplinę, zasady i hierarchię, także w rangach swoich Syndykatów: od kumicho przez kashirę i zastępcę po wakashu, a słowo przełożonego jest tym świętsze, im niżej stoi. Za nieposłuszeństwo według słów opowieści obcina się palce, ręce, a nawet głowy. Wakashu Hong Lu — najniższy z rang — jednak nie tylko unika tego losu, lecz prowadzi ludzi: „Upatrzyłem już sobie przydatnych ludzi. Biorę ich i załatwiam sprawę jak zwykle, tak?” — bo kashira przyznaje: „do ludzi to masz rękę jak nikt…”, a do zleceń dorzuca mu jeszcze „sprawę grzecznych form”. W lustrze [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] klan pełni [[hong-lu|Hong Lu]] ([[tozsamosci|Tożsamości]]).
 }}
 
 {{model pewnosc=50 pytanie="Czy Klan Kurokumo i rodzina Środkowego Palca mają wspólny szczyt?"

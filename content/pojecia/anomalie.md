@@ -104,7 +104,7 @@ Yuri wyjaśnia też: „Przy niektórych Anomaliach… protokół postępowania 
 }}
 
 {{opracowanie
-Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporation]] potwierdzają wprost to, co [[yuri|Yuri]] relacjonowała z dnia zamknięcia filii: większość [[filie-l-corp|fili]] zasypano „zgodnie z przepisami (zapewne niezwykle szczegółowymi, o których pracownicy nawet dobrze nie wiedzieli)”, zamykając w nich Anomalie razem z pracownikami — tymi, którzy najpierw losowali z siebie ofiary dla Anomalii, a w końcu się pozabijali ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[twoja-kolej-losowac|Twoja kolej losować]]). Anomalie nie: „Wciąż pewnie krążą po zrujnowanych filiach.” — w zgodzie ze słowami [[faust|Faust]], że „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Dostrzegalne jest też echo protokołu: ostrzeżenie, że przy „niewłaściwym “postępowaniu” z nimi prowadziły do strasznych skutków”, rezonuje z protokołem postępowania, który pracownicy „wkuwali na pamięć do znudzenia” ([[yuri|Yuri]]).
+Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporation]] potwierdzają wprost to, co [[yuri|Yuri]] relacjonowała z dnia zamknięcia filii: większość [[filie-l-corp|fili]] zasypano „zgodnie z przepisami (zapewne niezwykle szczegółowymi, o których pracownicy nawet dobrze nie wiedzieli)”, zamykając w nich Anomalie razem z pracownikami — tymi, którzy najpierw losowali z siebie ofiary dla Anomalii, a w końcu się pozabijali ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[twoja-kolej-losowac|Twoja kolej losować]]). Uwaga na jedno słowo: zasypano „większość filii”, nie wszystkie. Kronika zna już filię, której nie zasypano — ta pod kasynem w [[dystrykt-10|Dystrykcie 10]] stoi otworem i schodzi się do niej windą z najwyższego piętra ([[podziemia-kasyna|Podziemia kasyna]]). Anomalie nie: „Wciąż pewnie krążą po zrujnowanych filiach.” — w zgodzie ze słowami [[faust|Faust]], że „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Dostrzegalne jest też echo protokołu: ostrzeżenie, że przy „niewłaściwym “postępowaniu” z nimi prowadziły do strasznych skutków”, rezonuje z protokołem postępowania, który pracownicy „wkuwali na pamięć do znudzenia” ([[yuri|Yuri]]).
 }}
 
 ## Broń i pancerze z wnętrza
@@ -115,4 +115,40 @@ Objaśnienia o [[ego|E.G.O]] dopowiadają, co [[lobotomy-corporation|Lobotomy Co
 
 {{opracowanie
 Kopalnia pod kasynem trzyma Peccatula jak „zwierzątka domowe”: [[hong-lu|Hong Lu]] słyszy, że „coś się rusza za tymi kratami”, [[faust|Faust]] rozpoznaje „To Peccatula.”, a [[dante|Dante]] pyta wprost: „Myśleli, że da się oswajać Anomalie?” ([[peccatulum-irae|Peccatulum Irae]]; [[kawalek-papieru|Kawałek papieru]]). Faust dopowiada warunki: „Teoretycznie to możliwe. O ile mają inteligencję zbliżoną do ludzkiej i istnieje sprawdzona w wielu eksperymentach metoda postępowania z nimi.” — a strażnicy z „poodgryzanymi palcami” pokazują, że tresć nie zawsze wychodzi.
+}}
+
+## Czym jest Anomalia
+
+{{dostawa
+:::zapis
+## Anomalie
+
+### Zapiski #1 - 984.4.30
+
+- Wciąż chyba nie umiem powiedzieć, czym właściwie jest Anomalia.
+
+- Ogólnie (przynajmniej te, które dotąd spotkałem) to istoty o wyglądzie zupełnie niepodobnym do ludzi czy zwierząt i o niestworzonych zdolnościach…
+
+Myślę, że chodzi o istoty, których kształt i moce są dosłownie “anomalią”: czymś, co nie mieści się w żadnej normie.
+
+### Zapiski #2 - 984.5.1
+
+- Gdy pytam Faust, zawsze słyszę tylko: “Anomalia to po prostu Anomalia. Proszę nie próbować definiować jej według żadnych norm”, więc trudno o konkretniejszą odpowiedź…
+
+### Zapiski #3 - 984.5.5
+
+- W dawnym L Corp. Anomalie dzielono podobno na pięć klas.
+
+Yuri mówiła, że kiedyś w L Corp. klasy przyznawano według wydajności pozyskiwania energii.
+
+Limbus Company chyba dzieli je według tych samych klas.
+:::
+}}
+
+{{opracowanie
+Dante próbuje zamknąć [[anomalie|Anomalie]] w jednym zdaniu i przyznaje, że nie umie: „Wciąż chyba nie umiem powiedzieć, czym właściwie jest Anomalia.” Jego własna próba brzmi ostrożnie — to „istoty o wyglądzie zupełnie niepodobnym do ludzi czy zwierząt i o niestworzonych zdolnościach”, których kształt i moce „są dosłownie »anomalią«: czymś, co nie mieści się w żadnej normie”. Odpowiedź [[faust|Faust]] zamyka drogę do definicji: „Anomalia to po prostu Anomalia. Proszę nie próbować definiować jej według żadnych norm.” Wpis z 5 maja dokłada jednak konkret: w dawnym [[lobotomy-corporation|L Corp.]] Anomalie dzielono „na pięć klas”, a klasy przyznawano „według wydajności pozyskiwania energii” — i [[limbus-company|Limbus Company]] „chyba dzieli je według tych samych klas” ([[yuri|Yuri]]; [[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy podział Anomalii na pięć klas obowiązuje także dziś?"
+Dante notuje go z zastrzeżeniem: „podobno” i „chyba”, a wiedzę o nim ma od [[yuri|Yuri]], która w L Corp. pracowała, zanim Skrzydło upadło. Skoro klasy przyznawano według ilości pozyskiwanej energii, a [[anomalie|Anomalie]] „nie umierają” i dalej dają energię, podział najpewniej przetrwał razem z nimi — ale opowieść nie pokazała dotąd żadnej Anomalii z przypisaną klasą ([[enkefalina|Enkefalina]]; [[skrzydla|Skrzydła]]).
 }}

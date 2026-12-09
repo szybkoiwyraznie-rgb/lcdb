@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Heathcliff
 
-> Pierwsza Tożsamość Heathcliffa
-
 | Parametr                  | Wartość bazowa                                                 |
 | ------------------------- | -------------------------------------------------------------- |
 | Rzadkość                  | 0                                                              |

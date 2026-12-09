@@ -6,8 +6,6 @@
 
 ### 0 LCB Grzesznik — Don Quixote
 
-> Pierwsza Tożsamość Don Quixote
-
 | Parametr                  | Wartość bazowa                                              |
 | ------------------------- | ----------------------------------------------------------- |
 | Rzadkość                  | 0                                                           |

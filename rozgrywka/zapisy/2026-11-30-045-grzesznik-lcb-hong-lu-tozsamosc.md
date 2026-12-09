@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Hong Lu
 
-> Pierwsza Tożsamość Hong Lu
-
 | Parametr                  | Wartość bazowa                                                 |
 | ------------------------- | -------------------------------------------------------------- |
 | Rzadkość                  | 0                                                              |

@@ -25,3 +25,7 @@ utworzono: 2026-12-04
 {{opracowanie
 Trzeci poziom kasyna w [[dystrykt-10|Dystrykcie 10]], na który drużyna wchodzi „bez szwanku” dzięki „zdumiewającemu popisowi Sinclaira” ([[sublimacja|Sublimacja]]). Gościnę przygotowała tu „inna organizacja, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipa Tieqiu]]: w pierwszym starciu poziomu jej członkowie stają obok ochroniarzy sali ([[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]; [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]]), a w [[powitanie-2|drugim powitaniu]] sami trzymają salę ([[powitanie|Powitanie]]).
 }}
+
+{{opracowanie
+Trzeci poziom nie ma już gości — ma tylko gospodarzy. Przez całą salę ciągną się starcia z [[ekipa-tieqiu|Ekipą Tieqiu]], a broń tamtejsza jest jedna: mowa. [[effie|Effie]] mówi, że członkowie Tieqiu „słyną z niewyparzonych gęb” i że „samym ozorem wykończyli kilkudziesięciu ludzi z konkurencyjnych organizacji. Czysto psychicznie…” — i to nie przenośnia, bo jeden z nich chwali się: „Jak żem przed chwilą jednemu łeb rozłupał, to krzyknąłem do środka, a tam ino echo.” Przełomem piętra jest więc nie cios, a odpowiedź: występ [[don-quixote|Don Quixote]], po którym Tieqiu, „zupełnie nie po swojemu, słuchali z błyszczącymi oczami, a kilku nawet robiło notatki” ([[diabelski-ozor|Diabelski ozór]]). Dopiero wtedy droga na górę staje otworem — i dopiero tam zaczyna się stół, o który naprawdę chodzi.
+}}

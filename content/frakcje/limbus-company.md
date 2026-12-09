@@ -4,7 +4,7 @@ slug: limbus-company
 tytul: Limbus Company
 rodzaj: korporacja
 postacie: [yi-sang, faust, don-quixote, ryoshu, meursault, hong-lu, heathcliff, ishmael, rodion, sinclair, outis, gregor, dante, yuri, saude, effie]
-watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, polujacy-na-zlote-galezie]
 konteksty: [boska-komedia]
 tagi: [grzesznicy, autobus]
 utworzono: 2026-11-27
@@ -63,6 +63,26 @@ W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i 
 Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
 }}
 
+## Załoga i obsada autobusu
+
+{{opracowanie
+Firmę nosi nie tylko dwanaścioro Grzeszników. W autobusie jadą też ci, którzy wyprawę prowadzą i obsługują: [[dante|Dante]] z zegarem zamiast głowy, [[vergilius|Vergilius]] jako przewodnik, któremu Grzesznicy podlegają, i [[charon|Charon]], kierująca [[mephistopheles|Mephistophelesem]]. Do obsady doszła również załoga LCC: [[saude|Saude]] i [[effie|Effie]] — krupierzy, planiści i łącznicy wyprawy ([[kierownik-i-przewodnik|Kierownik i przewodnik]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
+}}
+
+{{opracowanie
+Każdy z Grzeszników ma w firmie swoją rolę, a opowieść nazywa ich po imieniu w scenach: [[don-quixote|Don Quixote]], [[faust|Faust]], [[gregor|Gregor]], [[heathcliff|Heathcliff]], [[hong-lu|Hong Lu]], [[ishmael|Ishmael]], [[meursault|Meursault]], [[outis|Outis]], [[rodion|Rodion]], [[ryoshu|Ryōshū]], [[sinclair|Sinclair]] i [[yi-sang|Yi Sang]]. Wspólny mundur nie czyni z nich jednej drużyny — rozmowy w autobusie pokazują, jak różne mają wobec siebie plany ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]).
+}}
+
+## Tożsamości Grzeszników
+
+{{opracowanie
+W Światach Lustrzanych dwanaścioro Grzeszników rozchodzi się po Mieście, ale część z nich zostaje przy firmie. [[lcb-grzesznik-don-quixote|Don Quixote]], [[lcb-grzesznik-faust|Faust]], [[lcb-grzesznik-gregor|Gregor]], [[lcb-grzesznik-heathcliff|Heathcliff]], [[lcb-grzesznik-hong-lu|Hong Lu]], [[lcb-grzesznik-ishmael|Ishmael]], [[lcb-grzesznik-meursault|Meursault]], [[lcb-grzesznik-outis|Outis]], [[lcb-grzesznik-rodion|Rodion]], [[lcb-grzesznik-ryoshu|Ryōshū]], [[lcb-grzesznik-sinclair|Sinclair]] i [[lcb-grzesznik-yi-sang|Yi Sang]] noszą tam Tożsamość „LCB Grzesznik” — czyli tę samą, którą mają w autobusie ([[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+Dwie z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lccb-ishmael|Zastępca kierownika LCCB]] przenosi [[ishmael|Ishmael]] do [[lcc|LCC]] sprzed wyprawy, a [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]] wysyła [[sinclair|Sinclaira]] na egzamin do [[stowarzyszenie-zwei|Zwei]]. W obu przypadkach firma znika z tła — lustro pokazuje Grzesznika w mundurze kogoś innego.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa
@@ -89,5 +109,5 @@ Na początku myślałem, że ta firma istnieje po to, żeby zdobywać Złote Ga�
 }}
 
 {{opracowanie
-Dante zapisuje o firmie, w której pracuje: „Limbus Company. Firma, w której pracuję.” — „To słowo, chyba najściślej ze mną związane, jest… o dziwo, zarazem tym, które najtrudniej mi wyjaśnić.” Nie wie nawet, czy „do pracy nie przyjął się tu chyba z własnej woli”, bo „nikt mi niczego nie mówi”. Pierwszy zapis zakładał, że firma „istnieje po to, żeby zdobywać Złote Gałęzie” — i pada: „to tylko cel mojego działu, LCB; trudno uznać go za cel całej firmy.” A w zapisie z dnia następnego: „Każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było.” Firma ma „potężne zaplecze” i „górę pieniędzy” — wsparcia „nigdy nam nie brakowało, w żadnej sytuacji” — a Dante celuje i w drobiazg: „choć Rodia ma chyba sporo zastrzeżeń do jedzenia” ([[rodion|Rodion]]; [[zlote-galezie|Złota Gałąź]]).
+[[lcc|LCC]] okazuje się pełną nazwą działu wsparcia: „Limbus Company Clear” — „Dział Sprzątania”, który powstał podobno „po to, żeby wspierać działania Działu Autobusowego”. Dante notuje przy tym rzecz, która odróżnia go od Grzeszników: „W przeciwieństwie do Grzeszników tych ludzi nie potrafię wskrzesić, pewnie dlatego tak dbają o uzbrojenie i pancerze.” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
 }}

@@ -1,0 +1,53 @@
+---
+typ: frakcja
+slug: lcb
+tytul: LCB
+skrot: LCB
+rodzaj: wydzial
+postacie: [dante, vergilius]
+epizody: [gniazdo-k-corp]
+watki: [kim-sa-przybysze-z-autobusu, polujacy-na-zlote-galezie]
+pojecia: [grzesznicy, zlote-galezie]
+tagi: [lcb, limbus-company, grzesznicy]
+utworzono: 2026-12-07
+---
+
+## Opis
+
+{{dostawa
+:::zapis
+## LCB
+
+### Zapiski #1 - 984.4.20
+
+- Limbus Company Bus.
+
+- Podobno mówi się na niego Dział Autobusowy.
+
+Mam wrażenie, że nazwy wymyślano tu na odczepnego, ale inne działy chyba nie wypadają wiele lepiej.
+
+- Wygląda na to, że chodzi o mnie i o tych… Grzeszników? (wciąż nie mogę przywyknąć do tego słowa), którzy siedzą tam z tyłu.
+
+Naszym zadaniem ma być zbieranie Złotych Gałęzi zakopanych pod filiami L Corp., Lobotomy czegoś tam.
+
+Nie wiem, czym są Złote Gałęzie, ale z tego, jak o nich mówią, to chyba jakieś namacalne przedmioty w kształcie gałęzi. (Kiedy się dowiem, muszę to zapisać osobno.)
+
+### Zapiski #2 - 984.4.21
+
+- Nie wysyłają nas wyłącznie po Złote Gałęzie.
+
+Tak czy inaczej, trafiamy wszędzie tam, gdzie do następnego celu potrzebne są zdolności Grzeszników albo moje.
+
+- Coraz bardziej mnie ciekawi, jak powstała ta firma i dlaczego padło akurat na mnie i na Grzeszników, ale Faust nic nie mówi. Twierdzi, że mam za niski poziom dostępu i na razie nic się na to nie poradzi, ale wyraźnie wie więcej.
+
+Dlaczego Grzesznik wie o firmie więcej niż ja, Kierownik…?
+:::
+}}
+
+{{opracowanie
+Dział [[limbus-company|Limbus Company]], do którego należą Dante i Grzesznicy, ma nazwę rozwiniętą w skrót: „Limbus Company Bus”, a „podobno mówi się na niego Dział Autobusowy” ([[mephistopheles|Mephistopheles]]). Dante notuje, że nazwy w firmie „wymyślano tu na odczepnego, ale inne działy chyba nie wypadają wiele lepiej”. Jego dział zbiera [[zlote-galezie|Złote Gałęzie]] „zakopane pod filiami L Corp., Lobotomy czegoś tam”, choć on sam nie wie jeszcze, czym Gałęzie są — domyśla się tylko „namacalnych przedmiotów w kształcie gałęzi”. Drugi zapisek poprawia pierwszy: „Nie wysyłają nas wyłącznie po Złote Gałęzie. Tak czy inaczej, trafiamy wszędzie tam, gdzie do następnego celu potrzebne są zdolności Grzeszników albo moje.” Na pytanie, „jak powstała ta firma i dlaczego padło akurat na mnie i na Grzeszników”, [[faust|Faust]] odpowiada, że ma „za niski poziom dostępu” — „ale wyraźnie wie więcej” ([[grzesznicy|Grzesznicy]]; [[limbus-company|Limbus Company]]).
+}}
+
+{{model pewnosc=45 pytanie="Po co LCB jeździ tam, gdzie nie ma Złotej Gałęzi?"
+Dante pisze, że dział bywa wysyłany „wszędzie tam, gdzie do następnego celu potrzebne są zdolności Grzeszników albo moje” — więc trasa autobusu nie jest wyznaczana wyłącznie przez Gałęzie. Opowieść pokazała dotąd jedną taką okoliczność: postój na [[punkt-kontrolny-k-corp|punkcie kontrolnym K Corp.]], gdzie sprawdzono dokumenty firmy, a nie szukano skarbu. Reszta celu pozostaje nieznana.
+}}

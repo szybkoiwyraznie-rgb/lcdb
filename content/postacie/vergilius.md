@@ -91,8 +91,8 @@ Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów
 Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
-{{model pewnosc=80 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
-Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego”. Zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. Możliwe, że zna przeszłość każdego z Grzeszników, ale opowieść pokazała to na razie tylko przy Gregorze.
+{{model pewnosc=90 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
+Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego” — zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. W etapie 3-7 ta wiedza wychodzi poza Grzeszników: o [[dante|Dantem]] mówi „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby”. Najpewniej więc zna przeszłość całej dwunastki, choć o każdym mówi tylko wtedy, gdy mu się to przyda ([[inwazja-siegfrieda|Siegfried]]).
 }}
 
 {{opracowanie
@@ -130,6 +130,37 @@ Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na
 W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”) potwierdza cel: „Jedziemy do Gniazdo K Corp.” — i poucza firmowe zaplecze: „Przejdziemy bez wiz, na podstawie zwolnienia.”, „Za Limbus Company stoją udziałowcy z najróżniejszych branż.”, a „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[kontrola|Kontrola]]). Przed punktem kontrolnym grozi „porzućcie wszelką nadzieję”, a na nim — pierwszy raz od Prologu — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante. Gdyby ktoś tutaj zrobił coś nieprzewidzianego… Trudno byłoby panu, Dante, wziąć całą odpowiedzialność na siebie.” Na notatkowe pytanie Dantego, czy ten pochodzi z Gniazda czy z Zaułków, odpowiada milczeniem ([[gniazda|Gniazda]]).
 }}
 
+{{opracowanie
+W etapie 3-3 prowadzi odprawę jak wykład: najpierw formułka do wykucia („Nauczcie się tego na pamięć, słowo w słowo”), potem cisza przed pytaniami („Kto ma pytanie, niech najpierw się zastanowi, czy to naprawdę pytanie warte zadania”). Pytań pada cztery i każde zbywa krótko — broń wolno, protezy wolno, „Dokładnie”, a [[ryoshu|Ryōshū]] dostaje osobne zdanie o papierosie, choć ręki nie podniosła. Na pytanie [[don-quixote|Don Quixote]] o szklaną ścianę odpowiada tylko: „…Szklane ściany w budynkach zwykle służą bezpieczeństwu.” — a na diagnozę [[rodion|Rodion]]: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” Gdy wybucha alarm, nie ma go już w kadrze; zostaje urzędnik, drzwi i uzbrojeni ludzie ([[code-purple|Code Purple]]).
+
+{{opracowanie
+W etapie 3-4 przewodnik nie dobywa miecza. Wylicza zawód („Zdołaliście wyparować nawet tę odrobinę nadziei, która jeszcze zalegała na samym dnie”), ogłasza „Ja się wyłączam” i odróżnia odpowiedzialność od udziału: „Mówiłem, że wezmę na siebie odpowiedzialność za to, czego nie da się uniknąć, a nie, że wezmę udział w takich idiotyzmach.” Potem przeciska się między uzbrojonymi strażnikami, opiera o ścianę i zakłada ręce, „jakby postanowił na dobre zostać widzem”. [[ishmael|Ishmael]] przypomina mu obietnicę z drogi, a on odpowiada, że przewodnik, „którego nikt nie słucha”, nie ma po co dobijać się do walki. Na odchodnym zostawia jednak wskazówkę: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu. Coś jak ta pańska zdolność, panie Kierowniku.” ([[tabu|Tabu]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-8 dokłada do tego, co o nim wiadomo, dwa konkrety. Pierwszy jest towarzyski: [[siegfried|Siegfried]] zagaduje go jak kolegę z „Klubu Znamienitych Fikserów z Gniazd”, dziwi się, że ten nie bywa na zebraniach, i wylicza „kilkadziesiąt” wysłanych zaproszeń — a Vergilius odpowiada: „Zmieniłem adres. A poza tym nie mam czasu wiernie merdać ogonem jak ty.” ([[proba-sil|Próba sił]]).
+}}
+
+{{opracowanie
+Drugi jest zasadniczy i pochodzi z ust [[faust|Faust]]: „Pan Vergilius natomiast dążył do tego, by Fikserzy pozostali niezależni. Uważał, że gdy Fikser podporządkuje się jakiejś wpływowej sile, traci nawet te minimalne wartości, których powinien strzec. Wobec możnych jest bowiem surowszy niż ktokolwiek inny.” To pierwsze wyjaśnienie, dlaczego traktuje Skrzydła z taką rezerwą i dlaczego romans z K Corp. uważa za rzecz gorszą niż brak pracy ([[fikserzy|Fikserzy]]; [[k-corp|K Corp.]]).
+}}
+
+{{opracowanie
+Po zniknięciu Siegfrieda wraca pierwszy do autobusu. [[dante|Dante]] zastanawia się, czy „od początku wysiadł, bo wiedział, że spotkamy tego całego Siegfrieda”, i tylko plecy przewodnika, „z których dało się wyczytać złość”, nie dają mu spokoju ([[autograf|Autograf]]).
+}}
+
+{{opracowanie
+Etap 3-9 pokazuje go w roli, której dotąd tylko się domyślano: egzekwuje regulamin. Gdy Grzesznicy wracają do autobusu, czeka „z lodowatą miną”, a [[charon|Charon]] ucisza jednym słowem i obietnicą cukierka. [[don-quixote|Don Quixote]] wysłuchuje jego wyliczenia („Coś podobnego zdarzyło się już trzy razy”) i zdania, które brzmi jak credo firmy: „Firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz.” Kara jest fizyczna — ramię rycerki pod jego butem — i publiczna ([[rachunek-za-awanture|Rachunek za awanturę]]; [[limbus-company|Limbus Company]]).
+}}
+
+{{opracowanie
+Najostrzejsze narzędzie zostawia na koniec: chwyta Don Quixote za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia”, a jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”. Sama umowa pozostaje nieznana — [[dante|Dante]] notuje tylko pytanie: „Jaką umowę oni właściwie zawarli?”. Potem przewodnik wykłada warunki pracy wszystkim: „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”, a kto łamie regulamin, ma policzyć koszty — „Będziecie myśleć, że lepiej umrzeć, ale nie umrzecie; zamarzy wam się wolny zawód, ale z tej pracy się nie odchodzi.” ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]; [[grzesznicy|Grzesznicy]]).
+}}
+
+{{opracowanie
+W etapie 3-11, gdy [[sinclair|Sinclair]] żąda zawrócenia, przewodnik nie tłumaczy i nie uspokaja — ucisza go po nazwisku: „Emilu Sinclairze. Dość tych bzdur…”. Kiedy [[outis|Outis]] uderza chłopca w brzuch, przyznaje jej rację bez wahania („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a wcześniej, gdy [[rodion|Rodion]] wypomina mu bierność, odpowiada zdaniem, które słyszała już cała wyprawa: „moja pomoc nic by nie znaczyła”. Jego autorytet działa tu wyłącznie jako hamulec — nie zatrzymuje Sinclaira, tylko jego krzyk ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -141,7 +172,7 @@ W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”
 }}
 
 {{opracowanie
-**[[charon|Charon]].** Jedyna, która mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać.
+**[[charon|Charon]].** Mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać. Do końca Canto II jest jedyną osobą, która tak się do niego zwraca — aż na pokładzie [[na-pokladzie-mephistophelesa|Mephistophelesa]] [[rodion|Rodion]] rzuca zuchwale: „No i jak, Werg? Misja się udała, to chyba wreszcie należy nam się soczysty stek z polędwicy najwyższej klasy?” — a po zgodzie na wybór knajpy dodaje: „No, teraz gadamy, Werg.” Przewodnik, który trzyma Grzeszników zasadami i wzrokiem, pozwala na to jedno zdrobnienie tylko wtedy, gdy sam jest w dobrym humorze.
 }}
 
 {{opracowanie
@@ -168,4 +199,8 @@ W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piek
 
 {{model
 Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale Werg i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
+}}
+
+{{opracowanie
+W etapie 3-7 przewodnik spotyka kogoś ze swojej przeszłości. Wita [[siegfried|Siegfrieda]] sucho — „Ach, oczywiście, że raczył przybyć. Wielka gwiazda K Corp.” — i od razu odcina się od Grzeszników („To nie przyjaciele. Przepraszam za zamieszanie.”), a potem zamawia u niego „porządną, ognistą reedukację”. Gdy walka się kończy, przyznaje, po co to wszystko: „Muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca.” Zaraz potem mówi jednak Dantemu coś, czego nie mówił dotąd nikomu: „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby” — i nie odpuszcza mu winy za kierowanie drużyną ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}

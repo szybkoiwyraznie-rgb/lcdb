@@ -15,14 +15,8 @@ utworzono: 2026-11-29
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Don Quixote
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[don-quixote|Don Quixote]] nosi to samo imię co pierwsze Tożsamości [[yi-sang|Yi Sanga]] i [[faust|Faust]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]). Wszystkie trzy ciosy to ruch rycerza z kopią: zwykłe Pchnięcie kopią, które kłuje, potem Szarża w galopie, w której najpierw nabiera rozpędu, i trzeci, nazwany jak okrzyk: Za sprawiedliwość! Zasłona nazywa się Unik, tak jak u Faust. Dwie zdolności, które działają same, nazywają się Sprawiedliwa kara i Doping. Słowo „sprawiedliwość” wraca w nazwach dwa razy, tak jak w jej mowie: „Przemoc bez przyczyny nie zazna przebaczenia!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
+[[tozsamosci|Tożsamość]] [[don-quixote|Don Quixote]] nosi to samo imię co Tożsamości LCB pozostałych Grzeszników: [[yi-sang|Yi Sanga]] i [[faust|Faust]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]). Wszystkie trzy ciosy to ruch rycerza z kopią: zwykłe Pchnięcie kopią, które kłuje, potem Szarża w galopie, w której najpierw nabiera rozpędu, i trzeci, nazwany jak okrzyk: Za sprawiedliwość! Zasłona nazywa się Unik, tak jak u Faust. Dwie zdolności, które działają same, nazywają się Sprawiedliwa kara i Doping. Słowo „sprawiedliwość” wraca w nazwach dwa razy, tak jak w jej mowie: „Przemoc bez przyczyny nie zazna przebaczenia!” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]).
 }}
 
 ## Słowa

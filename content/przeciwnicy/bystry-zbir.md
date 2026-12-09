@@ -59,7 +59,7 @@ W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 
 ### Canto III
 
 {{opracowanie
-- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): piątek nieproszonych gości przy autobusie — rachmistrz, Bystry zbir i Herszt zbirów, a w drugiej potyczce dochodzi [[wyglodnialy-zbir|Wygłodniały zbir]].
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[gniazdo-k-corp|Gniazdo K Corp.]]): piątka nieproszonych gości przy autobusie — rachmistrz, Bystry zbir i Herszt zbirów, a w drugiej potyczce dochodzi [[wyglodnialy-zbir|Wygłodniały zbir]].
 }}
 
 ## Nazwa

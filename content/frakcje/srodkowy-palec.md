@@ -45,7 +45,7 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-kurokumo|Klan Kurokumo]] jest „organizacja podległa ‘Palcowi’, i to samemu Kciukowi”, który „ponad wszystko ceni dyscyplinę, zasady i hierarchię”, a rangi schodzą od kumicho przez kashirę i zastępcę po wakashu — „Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
+Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-kurokumo|Klan Kurokumo]] jest „organizacja podległa ‘Palcowi’, i to samemu [[kciuk|Kciukowi]]”, który „ponad wszystko ceni dyscyplinę, zasady i hierarchię”, a rangi schodzą od kumicho przez kashirę i zastępcę po wakashu — „Im niżej, tym bardziej słowo przełożonego jest święte, a za nieposłuszeństwo podobno obcina się palce, ręce, a nawet głowy.” ([[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]]).
 }}
 
 ## Zemsta rodziny
@@ -80,4 +80,14 @@ Konfesjonał lodowego zamku pokazuje rodzinę w działaniu: [[rodion|Rodion]] ro
 
 {{model pewnosc=55 pytanie="Czy Środkowy Palec stoi w porządku syndykatów pod Kciukiem?"
 Klan Kurokumo podlega „Palcowi” — samemu Kciukowi, który ceni dyscyplinę, zasady i hierarchię. Rodzina Środkowego Palca rządzi się własną ręką: Młodsi Bracia „Wspieramy Starszych i siebie nawzajem”, a rozliczenia wiedzie Księga zemsty, nie hierarchia rang. Czy Kciuk stoi także nad Środkowym Palcem — opowieść nie mówi; łączy je zbieżność nazwy i ten sam lustrzany świat syndykatów ([[klan-kurokumo|Klan Kurokumo]]).
+}}
+
+{{opracowanie
+Młodszy Brat pokazuje, jak rodzina liczy krzywdę, i to nie z pamięci, a z księgi. Zemsta idzie „punkt po punkcie”: „Artykuł 3, ustęp 4… kolumna G. Trzy ciosy w brzuch zadane częścią ciała. Wykonane.” — „Artykuł 11, ustęp 1, kolumna A. Jeden cios w dolną część twarzy, siła dowolna… Wykonane.” — „Artykuł 7, ustęp 157, kolumna C… wariant piąty. Prawą rękę pozostawić do wysokości barku… Oddzielić od reszty ciała. Wykonane.” Księga ma więc artykuły, ustępy, kolumny i warianty — a wykonawca melduje każde cięcie osobnym słowem, jakby podpisywał pozycję w rejestrze. Co więcej, lista rośnie w trakcie: „Przed przybyciem tutaj przekazano mi, że ciążą na tobie mniej więcej trzy winy. Okazało się, że jest ich znacznie więcej.” Wystarczy więc godzina obserwacji — „Zanim przystąpiłem do zemsty, obserwowałem cię przez mniej więcej godzinę.” — by dopisać sprawcy paragrafy, o których nikt nie doniósł. Niewiedza nie chroni: „Twoja niewiedza nie usprawiedliwia szkód, jakie wyrządziłeś Środkowemu Palcowi.” Nawet westchnienie Starszego Brata jest pozycją w księdze („Starszy Brat aż dwukrotnie westchnął z niezadowoleniem.”), a całość kończy się „wyłącznie przez odebranie życia.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]).
+}}
+
+## Poborcy
+
+{{opracowanie
+Palec ściąga swoje także na własnym terenie. Na korytarzach Dystryktu 10 drogę zastępuje [[bezlitosna-poborczyni-podatkow|Bezlitosna poborczyni podatków]] — urzędniczka z listą i pałką, która egzekwuje „składkę” od tych, którzy nie mają czym zapłacić. Jej obecność mówi więcej o rodzinie niż Księga zemsty: Palec nie tylko rozlicza krzywdy, ale i pobiera opłaty z każdego, kto żyje na jego ziemi ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]).
 }}

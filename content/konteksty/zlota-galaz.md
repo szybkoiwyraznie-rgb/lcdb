@@ -43,3 +43,17 @@ U Wergiliusza gałąź jest przepustką, która pozwala żywemu wejść do zaśw
 {{opracowanie
 W Etapie 1-5 nazwa pada w samej opowieści. [[vergilius|Vergilius]] mówi o esencji technologii L Corp. z najgłębszej części filii: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego” ([[zlote-galezie|Złote Gałęzie]]; [[pierwszy-loch|Pierwszy loch]]). U Wergiliusza złota gałąź pozwala żywemu zejść do zaświatów. Tu Gałęzie leżą na dnie pierwszego lochu i mają pozwolić Dantemu „wyryć Aspekt”.
 }}
+
+{{model
+Opowieść nie mówi, czym Gałąź jest naprawdę ani co się dzieje z tym, kto ją zerwie — mówi tylko, że leży u kresu Piekła. Dalsze wątki mitologiczne zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+}}
+
+## Pęk, nie jedna gałąź
+
+{{opracowanie
+W finale Canto II Gałąź okazuje się rzeczą, o którą rywalizuje kilka stron naraz, i to rywalizacja o cały zbiór, nie o jeden przedmiot. [[sonya|Sonya]] mówi o „Złotej Gałęzi, z którą zarezonowałaś”, a [[hermann|Hermann]] — nie o jednej: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” To zdanie zmienia sens mitologicznego pierwowzoru: u Wergiliusza gałąź jest jednorazową przepustką dla jednego wędrowca, w kronice jest plonem, o który prowadzi się politykę. W tym samym finale okazuje się też, że Gałąź nie tylko wskazuje drogę — ona „rezonuje” z człowiekiem: zamek „powstał dla ciebie z rezonansu Złotej Gałęzi” ([[lodowy-zamek|Lodowy zamek]]), a [[dante|Dante]] bierze ją w rękę dopiero na końcu ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+}}
+
+{{model
+Trzy rzeczy z poematu zostają zachowane w odwróceniu: gałąź jest złota, daje przejście przez świat umarłych i jest znakiem przychylności — tyle że tutaj przychylność nie należy do bogów, a do tego, kto Gałęzi uzbiera najwięcej. Nowe jest słowo „pęk”: brzmi jak zbiór, plon, a nie jak pojedynczy dar. Opowieść nie mówi, ile Gałęzi istnieje ani czy wszystkie są do siebie podobne poza mocą.
+}}

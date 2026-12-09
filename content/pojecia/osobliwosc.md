@@ -3,9 +3,9 @@ typ: pojecie
 slug: osobliwosc
 tytul: Osobliwość
 rodzaj: osobliwosc
-postacie: [ishmael, hopkins]
-frakcje: [lobotomy-corporation]
-tagi: [miasto, energia]
+postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, rodion]
+frakcje: [lobotomy-corporation, k-corp]
+tagi: [miasto, energia, canto-iii]
 utworzono: 2026-11-28
 ---
 
@@ -25,4 +25,22 @@ Słowo pada raz, w ustach [[ishmael|Ishmael]]: [[lobotomy-corporation|L Corp.]] 
 
 {{opracowanie
 [[hopkins|Hopkins]] używa tego słowa jak miary. Na widok cofania zegara mówi: „To już p-poziom Osobliwości… Jakie Skrzydło może za tym stać…” ([[gwiazda-prawdy|Gwiazda prawdy]]). Dla Fiksera Osobliwość to więc technologia, za którą może stać któreś ze [[skrzydla|Skrzydeł]]. Zegar Dantego robi na nim takie wrażenie, że od razu myśli o Skrzydle.
+}}
+
+## Osobliwość K Corp.
+
+{{opracowanie
+W Canto III [[vergilius|Vergilius]] nazywa po imieniu to, co chroni pracowników Skrzydła: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu.” — i dodaje: „Coś jak ta pańska zdolność, panie Kierowniku.” Ochroniarze hali odpraw noszą przy sobie aktywację tych pocisków i leczą się nimi w trakcie walki, więc [[don-quixote|Don Quixote]], [[ishmael|Ishmael]] i reszta mają naprzeciw siebie przeciwnika, który nie ustępuje po pierwszym trafieniu ([[tabu|Tabu]]; [[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
+}}
+
+{{model pewnosc=60 pytanie="Co łączy pociski HP K Corp. ze zdolnością Dantego?"
+Vergilius zestawia jedno z drugim w jednym zdaniu, a słowo „Osobliwość” jest w Mieście nazwą własną technologii Skrzydeł — nie zwykłym porównaniem. [[dante|Dante]] cofa [[cofanie-zegara|zegar]] i płaci za to bólem; pociski K Corp. leczą, nic nie kosztując. Najpewniej więc przewodnik mówi o pokrewieństwie skutku, nie źródła, i wie o tym więcej, niż zdradza ([[k-corp|K Corp.]]; [[vergilius|Vergilius]]).
+}}
+
+{{opracowanie
+W etapie 3-6 ochrona punktu kontrolnego pokazuje, jak Osobliwość działa w praktyce, a [[faust|Faust]] nazywa jej mechanizm: „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” Jedna dawka „działa bardzo długo”, a ochroniarze „dostają zaopatrzenie prosto z Gniazda”, więc „w walce nie da się ich pokonać”. [[ryoshu|Ryōshū]] odkłada miecz, bo „rana zrasta się, zanim zdąży porządnie popłynąć krew”, [[heathcliff|Heathcliff]] woła, że „robimy najbardziej bezsensowną rzecz na świecie”, a [[meursault|Meursault]] podsumowuje: „Co się odetnie, to odrasta.” ([[pociski-hp|Pociski HP]]; [[k-corp|K Corp.]]; [[technologia|Technologia Miasta]]).
+}}
+
+{{model pewnosc=60 pytanie="Po co K Corp. handluje leczeniem, jeśli jego Osobliwość sama leczy pracowników?"
+Pociski HP trafiają najpierw do ochrony Skrzydła, ale jednostki noszą nazwy od płytek krwi i białych krwinek, a hala odpraw przesiewa ludzi z Zaułków za szklaną ścianą — jakby leczenie było towarem, a dostęp do niego przepustką. Opowieść pokazała dotąd tylko jedną stronę Osobliwości: tę, która trzyma przy życiu ludzi Skrzydła. Nie mówi jeszcze nic o cenie, jaką płaci ktoś spoza Gniazda ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
 }}

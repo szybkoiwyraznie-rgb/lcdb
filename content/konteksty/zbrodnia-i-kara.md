@@ -11,6 +11,12 @@ postacie: [rodion]
 tagi: [pierwowzor, grzesznicy, zaulki]
 zrodla: [https://en.wikipedia.org/wiki/Rodion_Raskolnikov]
 utworzono: 2026-11-29
+interpretacje:
+  - data: "2026-12-07 12:00"
+    fragment: Lombard i topór
+    zmiana: Scena „Lodowy zamek” odsłoniła zbrodnię w całości — siekiera, starucha-poborczyni podatków, Środkowy Palec jako mściciel i sąsiedzi „ułożone w wieże”. Karta przestaje twierdzić, że czyn pozostaje nienazwany.
+    poprzednio: |
+      Lombard i topór to dwa motywy, które już pojawiły się w opowieści: zastaw zegara i broń z powieści. Rodion żartuje z zastawienia zegarowej głowy Dantego, a jej Tożsamość walczy toporem ze zdolnością „Rozłupanie zła”, która działa sama. Czyn, od którego powieść bierze tytuł, i jego następstwa zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
 ---
 
 ## Opis
@@ -84,5 +90,27 @@ Tożsamość [[rodion|Rodion]] walczy toporem: Rąbnięciem z góry, Serią cię
 }}
 
 {{model
-Lombard i topór to dwa motywy, które już pojawiły się w opowieści: zastaw zegara i broń z powieści. Rodion żartuje z zastawienia zegarowej głowy Dantego, a jej Tożsamość walczy toporem ze zdolnością „Rozłupanie zła”, która działa sama. Czyn, od którego powieść bierze tytuł, i jego następstwa zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+Lombard i topór to dwa motywy, które wcześniej łączyły Rodion z Raskolnikowem: zastaw zegara i broń z powieści. Rodion żartuje z zastawienia zegarowej głowy Dantego, a jej Tożsamość walczy toporem ze zdolnością „Rozłupanie zła”, która działa sama.
+}}
+
+## Siekiera i lichwiarka
+
+{{opracowanie
+W konfesjonale lodowego zamku [[rodion|Rodion]] opowiada wreszcie wszystko: „Tamtego dnia też większość sąsiadów głodowała pewnie od ponad czterech dni”, a ona „wiedziała o kasie, w której było tyle pieniędzy, że nasi sąsiedzi mogliby się objadać do mdłości przez trzy dni i trzy noce, a nikt nie zauważyłby ubytku.” — i przyznaje: „To ja rozłupałam jej głowę.” Ofiarą była „starucha, która całe życie tylko łupiła sąsiadów”, [[bezlitosna-poborczyni-podatkow|poborczyni podatków]] z [[dystrykt-25|Dystryktu 25]], której rodzeństwo należało do [[srodkowy-palec|Środkowego Palca]] ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+}}
+
+{{opracowanie
+Motyw siekiery nie jest tu ozdobą: Rodion sama nazywa cenę. Narzędziem zbrodni jest „leżąca przed nim siekiera”, po którą sięga „ktoś, kto bez wahania” ją podniesie, a sąsiedzi, którzy „pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże” — bo Środkowy Palec „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”. Opowieść zestawia więc obraz kasy pełnej pieniędzy z obrazem trupów ułożonych w wieże, a Sonya dodaje sąd: „Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” ([[lodowy-zamek|Lodowy zamek]]; [[srodkowy-palec|Środkowy Palec]]).
+}}
+
+{{kwerenda
+Powieść Dostojewskiego stawia zbrodnię Raskolnikowa w tym samym układzie: skrajna bieda, stara lichwiarka Alona Iwanowna i topór jako narzędzie. {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-07"}}
+}}
+
+{{model
+Obraz złotej gęsi, którym Rodion nazywa swoją ofiarę, pochodzi nie z powieści, lecz z bajki o gęsi znoszącej złote jaja (Ezop, potem La Fontaine): głupiec rozpłatuje ptaka, przez chciwość tracąc źródło zysku. W scenie zamku to porównanie odwraca się przeciw Rodion — to ona „rozpłatała złotą gęś”, a jej sąsiedzi zapłacili za to życiem.
+}}
+
+{{model
+W tym miejscu powieść i opowieść rozchodzą się w szczegółach: u Dostojewskiego zbrodnia jest rozliczeniem teorii „nadczłowieka”, u Rodion — rozliczeniem biedy i dumy, którą Sonya nazywa wprost („nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem”). Dalsze losy Raskolnikowa — śledztwo, wyznanie i kara — pozostają poza kroniką, dopóki opowieść do nich nie dotrze.
 }}

@@ -69,3 +69,17 @@ Zna reputację [[ekipa-tieqiu|Ekipy Tieqiu]]: „Ci tu słyną z niewyparzonych 
 {{opracowanie
 Wychwytuje trik Rodion jednym zdaniem: „Czyli… specjalnie go podpuściłaś, żeby wyglądało, że przyklejasz naklejkę życzeń?” ([[kawalek-papieru|Kawałek papieru]]).
 }}
+
+### Canto III
+
+{{opracowanie
+Przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] wysiada z opancerzonego wozu LCC i od progu narzeka na czas: „No nie, czemu to tyle trwało? Trzy razy objechaliśmy całą okolicę w kółko.” Tłumaczy, że „reszta pewnie już dotarła”, a oni zostali, bo mieli „przydatne informacje” — i nie odpuszcza sobie drwiny, pytając [[dante|Dantego]], czy „widzi, jak mu drży ta wskazówka godzinowa” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+Przynosi najpoważniejszą wiadomość tej sceny: cel „zajęła już jakaś inna grupa”, a „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my.” Dodaje, że Skrzydło „oficjalnie się z tym nie afiszowało”, ale „skoro K Corp. ich przepuściło, to może zawarli jakiś układ”. Na koniec pyta od niechcenia o „jakieś głąby”, które „zrobiły awanturę na kontroli granicznej K Corp.” — i nie dostaje odpowiedzi ([[n-corp|N Corp.]]; [[k-corp|K Corp.]]).
+}}
+
+{{opracowanie
+W etapie 3-11 jego imię wraca przez krótkofalówkę i wtedy przestaje być imieniem człowieka. [[gregor|Gregor]] woła „Effie, tu autobus. Jak tam u was sytuacja?”, a odpowiedź brzmi jak kazanie Inkwizycji: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[ishmael|Ishmael]] pyta wprost, „czy to w ogóle był ludzki głos?”, więc w opowieści zostaje otwarte, czy Effie jeszcze mówi, czy mówi przez niego coś innego ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+}}

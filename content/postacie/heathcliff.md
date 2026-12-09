@@ -98,7 +98,7 @@ Przy postaci z głową posągu jako jedyny czyta ślady na zwłokach: „Wszystk
 }}
 
 {{opracowanie
-W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
+W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-heathcliff|LCB Grzesznik]]. Bije w niej kijem, a Kierownikowi mówi: „Między nami nie trzeba długich gadek. Chyba że na pięści”.
 }}
 
 
@@ -157,6 +157,25 @@ Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papie
 
 {{opracowanie
 W etapie 3-2 zarzuca [[ryoshu|Ryōshū]] zbytnią ciekawość: „Co jest? Czemu się na mnie gapisz?” — gdy ta mieli swój plan na kontrolę ([[kontrola|Kontrola]]). W lustrze zjawia się [[poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff|Południowa Sekcja 4 Stowarzyszenia Seven]]: profiler bez szkół, który rozwiązuje sprawy „na czuja” — „jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+}}
+
+{{opracowanie
+Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] widzi to, co zwykle: nierówność i czyjś interes. „Jakie tam tabu może złamać biedota? Chyba tylko takie, że nie wsunęła komu trzeba dość kasy pod stołem.” — mówi zadowolony, że pierwszy raz udało mu się dopiec [[ishmael|Ishmael]]. Na alarm odpowiada radą prostą jak zawsze: „…Trzeba było jej rozwalić łeb, wsadzić do worka na zwłoki i tak przenieść.” ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+W etapie 3-6 pierwsza pęka jego cierpliwość, „i tak wisząca na włosku”, gdy śmiertelne rany ochrony K Corp. goją się po jednym pocisku. Wybucha wprost: „Mam dość! Robimy najbardziej bezsensowną rzecz na świecie! Kapujecie?!” Nikt się z nim nie spiera — [[faust|Faust]] przypomina tylko, że „zadzieranie ze Skrzydłem nie ma sensu”, a [[rodion|Rodion]] dodaje ironicznie, że „ten bezsens będzie widać tak na bieżąco” ([[pociski-hp|Pociski HP]]).
+
+{{opracowanie
+Na drodze do [[calw|Calw]] pierwszy zrywa przedstawienie: gdy Inkwizytor żąda głowy Dantego, wybucha — „Słucham, słucham i co to za brednie? Ej, nawet jak wyglądamy na frajerów, to myślicie, że to łykniemy?” — i to on, a nie Kierownik, odpowiada za wszystkich: „Żałosne zera, tsk. Kto tu mi każe klękać?”. [[dante|Dante]] notuje własne zdziwienie: „Heathcliff… aż tak się za mną…”, a odpowiedzią jest tylko szyderstwo ([[droga-do-calw|Droga do Calw]]).
+}}
+
+{{opracowanie
+W etapie 3-15 jako jedyny zamienia rozmowę o herezji w żądanie deklaracji. Przyznaje, że „na tego naszego Kierownika mówię »Zegarowy Łeb«, ale nie uważam, że trzeba mu uciąć łeb i spalić go na stosie”, i odcina się od języka Młotów: „Gadają ładnie o jakimś oczyszczeniu i inne bzdety, a ja widzę tylko świrów, którym trzeba było wymówki, żeby mordować ludzi”. Kiedy [[meursault|Meursault]] odpowiada mu składem własnego ciała, twarz Heathcliffa „wykrzywiła się malowniczo” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathcliff nie wypowiada w tej scenie: „Zgadzam się z panem Heathcliffem”. W ustach chłopca oznacza ono, że to Heathcliff pierwszy powiedział, iż nawet z protezą zamiast głowy [[dante|Dante]] byłby tym samym człowiekiem — zdanie, które wcześniej wisiało w powietrzu jako odpowiedź na pytanie Sinclaira. Heathcliff nie zabiera tu głosu, ale jego sąd o ludziach okazuje się jednym z argumentów, które trzymają chłopca w szeregu ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
 }}
 
 ## Relacje

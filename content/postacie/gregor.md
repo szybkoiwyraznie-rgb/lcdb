@@ -185,7 +185,7 @@ Wątpi w partnerski charakter współpracy z LCCB („Mamy po prostu leźć za n
 }}
 
 {{opracowanie
-Na Ulicy Lombardów, gdy zbiry Tingtang gonią drużynę, próbuje tonować tyradę Outis o odpadach („Nikt aż tak tego nie ujął, Outis…”, „No mówię przecież, że tylko ty tak uważasz…”, „…Ech.”). W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]], z ciosami Zamach, Dźgnięcie i Siekanie oraz słowami o wojnie i wspomnieniach, których nie da się wyciąć ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
+Na Ulicy Lombardów, gdy zbiry Tingtang gonią drużynę, próbuje tonować tyradę Outis o odpadach („Nikt aż tak tego nie ujął, Outis…”, „No mówię przecież, że tylko ty tak uważasz…”, „…Ech.”). W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-gregor|Grzesznik LCB]], z ciosami Zamach, Dźgnięcie i Siekanie oraz słowami o wojnie i wspomnieniach, których nie da się wyciąć ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]).
 }}
 
 {{opracowanie
@@ -225,6 +225,21 @@ Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, n
 
 {{opracowanie
 W etapie 3-2 pierwszy dostrzega nieścisłość celu: „Swoją drogą, wcześniej chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11, a przejęzyczyłeś się z tym K Corp., co?” — i dostaje potwierdzenie: „Dobrze usłyszałeś, Gregor. Jedziemy do Gniazdo K Corp.” ([[kontrola|Kontrola]]). Na punkcie kontrolnym nalega do towarzyszy: „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora.” ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+Na punkcie kontrolnym odpowiada pierwszy i to jego odpowiedź ustawia całą kolejkę: „Ach, przyjechałem w sprawach służbowych z Limbus Company. Proszę sprawdzić legitymację pracowniczą.” Urzędnikowi to wystarcza — „…Sprawdzone. Następny.” Wcześniej razem z [[dante|Dantem]] opuszcza rękę w tej samej chwili, gdy [[vergilius|Vergilius]] zbywa pytanie o protezy ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Widzi za szybą to, co inni przeliczają: „Tam to już nawet nie czekają, tylko po prostu siedzą na podłodze.” — „Widać stoją tak od dobrych paru godzin.” ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+
+{{opracowanie
+W etapie 3-10 bierze na siebie rolę, której nikt inny nie chce: negocjatora. Gdy [[n-corp|Inkwizytorzy]] zamykają drogę do [[calw|Calw]], ogłasza „Wycieczka…! To jest autobus wycieczkowy.”, a narrator notuje, że Grzesznicy „w mgnieniu oka zmienieni w turystów, wymienili w milczeniu spojrzenia”. Próbuje dalej — „Dobra. Powiedzcie, jak, to nie ma sprawy.” — i płaci za to upokorzeniem: „Drżące kąciki jego ust wyglądały nad wyraz żałośnie”, a [[rodion|Rodion]] dopowiada o „ambicjach kabaretowych” ([[droga-do-calw|Droga do Calw]]).
+}}
+
+{{opracowanie
+W Świecie Lustrzanym dostaje Tożsamość, która robi z niego Fiksera [[stowarzyszenie-liu|Stowarzyszenia Liu]] — w Południowej Sekcji 6, z pięścią, z której leci ogień. Historia pokazuje go po służbie: rozkłada ośmiu młodziaków, a temu, którego oszczędził, tłumaczy cierpliwie różnicę między „starym dziadem” a „doświadczonym”, dopóki nie pada słowo „kurdupel”. Wtedy pięść bucha płomieniem, a Gregor wyjmuje papierosa i przytka końcówkę do własnej dłoni: „No… przynajmniej nie trzeba szukać zapalniczki.” ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
 }}
 
 ## Relacje

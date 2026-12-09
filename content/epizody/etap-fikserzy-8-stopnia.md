@@ -28,7 +28,7 @@ W Etapie 1-10 [[vergilius|Vergilius]] bierze [[dante|Dantego]] na stronę, gdy w
 }}
 
 {{opracowanie
-W tej części drogi [[ryoshu|Ryōshū]] przybiera pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|Grzesznik LCB]]. Jej ciosy nazywają się jak ruchy malarza.
+W tej części drogi [[ryoshu|Ryōshū]] przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-ryoshu|Grzesznik LCB]]. Jej ciosy nazywają się jak ruchy malarza.
 }}
 
 ## Przeciwnicy

@@ -15,14 +15,8 @@ utworzono: 2026-11-29
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Faust
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[faust|Faust]] nosi to samo imię co pierwsza Tożsamość [[yi-sang|Yi Sanga]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]). Ciosy noszą nazwy Cięcie w dół, Cięcie w górę i Wiercące pchnięcie. Choć dwa pierwsze nazywają się cięciami, oba to uderzenia obuchem. Trzeci to pchnięcie, które kłuje. Zasłona nazywa się Unik, więc Faust nie przyjmuje ciosu, tylko schodzi mu z drogi. Dwie zdolności, które działają same, nazywają się Analiza i Obserwacja. U Yi Sanga były to Przekaz informacji i Neutralizacja informacji. U Faust nazwy też brzmią jak z laboratorium, ale opisują badacza, który najpierw patrzy, a dopiero potem działa.
+[[tozsamosci|Tożsamość]] [[faust|Faust]] nosi to samo imię co Tożsamość LCB [[yi-sang|Yi Sanga]]: LCB Grzesznik ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]). Ciosy noszą nazwy Cięcie w dół, Cięcie w górę i Wiercące pchnięcie. Choć dwa pierwsze nazywają się cięciami, oba to uderzenia obuchem. Trzeci to pchnięcie, które kłuje. Zasłona nazywa się Unik, więc Faust nie przyjmuje ciosu, tylko schodzi mu z drogi. Dwie zdolności, które działają same, nazywają się Analiza i Obserwacja. U Yi Sanga były to Przekaz informacji i Neutralizacja informacji. U Faust nazwy też brzmią jak z laboratorium, ale opisują badacza, który najpierw patrzy, a dopiero potem działa.
 }}
 
 ## Słowa

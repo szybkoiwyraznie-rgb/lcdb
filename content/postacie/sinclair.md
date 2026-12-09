@@ -6,11 +6,11 @@ rola: grzesznik
 numer_grzesznika: 10
 pierwowzor: Emil Sinclair — narrator „Demiana” Hessego
 pierwsze_wystapienie: dwunastu-grzesznikow
-miejsca: [mephistopheles]
+miejsca: [mephistopheles, calw]
 frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, inkwizycja-n-corp]
 pojecia: [enkefalina]
-konteksty: [demian]
+konteksty: [demian, sublimacja-psychologia]
 tagi: [grzesznicy, mapa]
 utworzono: 2026-11-27
 ---
@@ -93,7 +93,7 @@ Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charo
 ### Canto II
 
 {{opracowanie
-Pyta, czy opuszczona filia z poprzedniej wyprawy „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa cierpką uwagę o tych, „którzy umieją ruszyć głową”. W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Pyta, czy opuszczona filia z poprzedniej wyprawy „to był wyjątkowy przypadek?”, i słyszy od Vergiliusa cierpką uwagę o tych, „którzy umieją ruszyć głową”. W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-sinclair|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
@@ -147,6 +147,41 @@ K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł.
 }}
 {{opracowanie
 W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+}}
+
+{{opracowanie
+W etapie 3-10 jego lęk dostaje wreszcie nazwę. Gdy [[vergilius|Vergilius]] podaje cel — „miasteczko Calw w Gnieździe K Corp.” — chłopiec reaguje natychmiast: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. Pierwszy raz od Prologu widać, że boi się nie samej walki, ale miejsca. Gdy w oddali pojawia się dym, pyta tylko: „Czemu… tam… dym…”, a [[rodion|Rodion]] woła go po imieniu ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+W tym samym etapie dostaje Tożsamość, która odwraca jego rolę: w Południowej Sekcji 6 Stowarzyszenia Zwei jest tarczą, a nie tym, kogo trzeba osłaniać. Historia Tożsamości pokazuje egzamin wstępny, na którym ważną personą okazuje się [[don-quixote|Don Quixote]], i jego własne zdanie z próby: „Tak… Przecież jesteśmy tarczą klienta.” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+}}
+
+{{opracowanie
+Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie ma ani jednej kwestii — jest tylko chłopiec, który przechodzi przez kolejkę i nie podnosi ręki. Cała jego obecność w tym etapie mieści się w tym, co działo się chwilę wcześniej, na pokładzie ([[nucenie|Nucenie]]; [[code-purple|Code Purple]]).
+
+{{opracowanie
+W etapie 3-11 strach pierwszy raz zamienia się w sprzeciw. Gdy z krótkofalówki pada kazanie Inkwizycji, Sinclair rozpoznaje w nim gwizd: „Przecież słychać było gwizd! Na samym końcu… cichutko…”, a potem mówi wprost, że to „ta kreatura” przyszła „żeby wymordować całe nasze miasteczko”. Prosi o zawrócenie — „Nie chcę tam jechać, zawróćmy, proszę. Jeszcze nie jest za późno, wystarczy obrócić kierownicę…” — i to jest pierwszy raz, gdy odmawia całej wyprawie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+Odpowiedź dostaje natychmiast i bez dyskusji: [[outis|Outis]] „zadała tylko cios w brzuch, taki, żeby na chwilę stracił przytomność”, [[vergilius|Vergilius]] przyznaje jej rację („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a [[dante|Dante]] notuje, że chłopiec „był strachliwy, ale nigdy dotąd się nie sprzeciwiał” i że nie jest w stanie odpowiedzieć „nawet gdybym zapytał”. Po odzyskaniu przytomności Sinclair mówi już tylko: „Prze… praszam. Ja też idę. Nie mogę być kulą u nogi.” — a nikt nie pyta, przed czym go ostrzegł ([[outis|Outis]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+}}
+
+{{opracowanie
+Na rynku [[calw|Calw]] trafia wreszcie na to, przed czym ostrzegał. Słyszy kolędę i mówi: „Tamtego dnia też… Leżało tyle śniegu… i słychać było tę piosenkę…”, a [[kromer|Kromer]] wita go jak swoje: „Ha, ha, ha! No proszę! Mój Sinclair wrócił?” i wzywa: „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!”. Chłopiec nie odpowiada — Dante słyszy tylko, jak zgrzyta zębami, i nie umie rozpoznać, „czy rodzi go strach, czy nienawiść” ([[swieta-noc|Święta noc]]; [[calw|Calw]]). Podróż zamyka się więc w tym samym miejscu, od którego zaczęła: w miasteczku, z którego Sinclair pochodzi i do którego bał się wrócić ([[nucenie|Nucenie]]).
+}}
+
+{{opracowanie
+Dokończenie sceny 3-13 pada już po walce i zmienia wszystko, co Sinclair powiedział wcześniej. Gdy [[dante|Dante]] pyta go o zdanie Kromer, chłopiec wyznaje: „Kromer zabiła moją rodzinę.” Rodion, która chwilę wcześniej żartowała z „koleżanki”, mówi tylko „Przepraszam”. Sinclair tłumaczy potem, skąd wzięła się niechęć do protez — miasteczko „nazywano nawet »świętym miejscem przemysłu protetycznego K Corp.«”, a „mój ojciec był prezesem młodej firmy produkującej protezy”. Na końcu pyta Dantego o rzecz, której nikt nie śmiał nazwać: „Jak to jest mieć protezę zamiast głowy”, i dodaje: „I tylko dzięki temu jako jedyny przeżyłem” ([[swieta-noc|Święta noc]]).
+}}
+
+{{opracowanie
+W etapie 3-16 strach zmienia kierunek. Sinclair przeprasza z góry, że „nie mam takiego doświadczenia w walce jak inni” i że „tamci będą mi raz po raz przebijać serce”, i pyta [[dante|Dantego]], czy to wytrzyma — a potem mówi, co go trzyma: „Zgadzam się z panem Heathcliffem. Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” Odpowiedź na pytanie z poprzedniej sceny jest więc łagodniejsza, niż się zapowiadało ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+{{opracowanie
+Pytanie Dantego — „Boisz się, Sinclair?” — trafia w dawne wspomnienie: „Po prostu przypomniał mi się przyjaciel, który dawno temu zapytał mnie o to samo.” Sinclair nie mówi, kim był ten przyjaciel ani co mu wtedy odpowiedział, a narrator nie zdąża dopytać, bo chłopiec „był już daleko przede mną”. Motyw przyjaciela z młodości czeka więc w kronice jako luka, nie jako trop ([[dante|Dante]]; [[odwaga|Odwaga]]).
 }}
 
 ## Relacje

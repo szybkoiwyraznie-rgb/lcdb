@@ -74,9 +74,9 @@ Rachunek niepowodzenia prowadzi [[sonya|Sonya]] samodzielnie: „Pokazałem Rodi
 }}
 
 {{model pewnosc=80 pytanie="Kto zlecił Sonyi zadanie ze Złotą Gałęzią?"
-Sonya melduje Hermann wprost: „nie wykonałem zadania, które mi pani zleciła”, a metoda pokazywania „tamtego świata” była „metoda, którą pani podsunęła”. Zleceniedawcą zadania Gałęzi była więc Hermann — a raczyszka idzie dalej: N Corp. interesuje nie jedna Gałąź, ale „kto na końcu weźmie do ręki cały pęk”.
+Sonya melduje Hermann wprost: „nie wykonałem zadania, które mi pani zleciła”, a metoda pokazywania „tamtego świata” była „metoda, którą pani podsunęła”. Zleceniodawczynią zadania z Gałęzią była więc Hermann — a rachuba idzie dalej: N Corp. interesuje nie jedna Gałąź, ale „kto na końcu weźmie do ręki cały pęk”.
 }}
 
 {{model pewnosc=65 pytanie="Dlaczego Rodia nie przyjmie świata idealnego?"
-Sonya sam wskazuje powód: taki świat „wydałby się jej chyba nudny, bo nie mogłaby się w nim upewnić, że jest wyjątkowa” — to samo słowo, które Sonya rzucił jej w konfesjonału („Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem”). Zbieżność obu wyjaśnień — konfesjonału i rozmowy z Hermann — każe przyjąć, że Rodion potrzebuje świata, który jeszcze stawia opór.
+Sonya sam wskazuje powód: taki świat „wydałby się jej chyba nudny, bo nie mogłaby się w nim upewnić, że jest wyjątkowa” — to samo słowo, które Sonya rzucił jej w konfesjonale („Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem”). Zbieżność obu wyjaśnień — konfesjonału i rozmowy z Hermann — każe przyjąć, że Rodion potrzebuje świata, który jeszcze stawia opór.
 }}

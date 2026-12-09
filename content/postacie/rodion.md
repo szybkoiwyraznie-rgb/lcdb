@@ -108,7 +108,7 @@ Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może d
 ### Canto II
 
 {{opracowanie
-Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „J Corp.” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „J Corp.” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
@@ -149,8 +149,24 @@ Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]]
 
 {{opracowanie
 Finał Canto II należy do niej: przed [[lodowy-zamek|lodowym zamkiem]] czeka konfesjonał — „powstał dla ciebie z rezonansu Złotej Gałęzi… by grzesznik okazał skruchę” — i Rodion wyznaje wszystko: siekierę, gęś znoszącą złote jaja, staruchę, która „całe życie tylko łupiła sąsiadów”, [[srodkowy-palec|Środkowy Palec]], który „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, i sąsiadów, którzy „skończyli jako trupy ułożone w wieże” ([[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). [[sonya|Sonya]] proponuje jej świat bez głodu, a na odmowę — „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” — mówi jej, że „nie ma Znaku”, widzącego go „u kilku twoich przyjaciół” ([[znak|Znak]]). W [[wnetrze-lodowego-zamku|wnętrzu zamku]] ucieka z drużyną przed tym, co wstaje z lodu; na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] wyjmuje „kolorowe żetony z kasyna” — „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — dostaje „wybór knajpy w Dystrykcie 10”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju, ale zaraz skrywa je pod błazenadą”. O niej samej [[hermann|Hermann]] powie: „…a to taka sama marzycielka jak ty, co?” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+
+Na konfesjonał odpowiada nie tylko skruchą, ale i warunkiem: „Sama nie wiem czemu… Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie. Zostanę tu, dopóki nie znajdę odpowiedzi, kiedy wolno mi będzie się ogrzać.” — i to zdanie łączy ją z zamkiem, który „od chwili, gdy postawiłaś tu stopę” skuł się lodem. Zauważa też, co [[sonya|Sonya]] wiedział wcześniej: „Ty od początku wiedziałeś, że puszczą mi nerwy i sama pójdę to załatwić, co?” Odpowiedź, której nie dostaje od Sonyi, dostaje od [[vergilius|Vergiliusa]]: „Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…”.
 }}
 
+{{opracowanie
+Dopiero w finale okazuje się, skąd Rodion pochodzi — i to nie z Dystryktu 10, w którym rozgrywa się całe Canto II. Przed zamkiem rzuca [[sonya|Sonyi]]: „Myślałam, że dalej siedzisz zaszyty w [[dystrykt-25|Dystrykcie 25]]” ([[lodowy-zamek|Lodowy zamek]]), a jej rodzinne strony poznajemy z jednego zdania w lusterku: „W moich stronach był straszny ziąb. W porównaniu z tym tu jest jak w cieplarni.” ([[lcb-grzesznik-rodion|LCB Grzesznik · Rodion]]). Ziąb z rodzinnych stron wraca w lodowym zamku, a „tu jest jak w cieplarni” brzmi gorzko, gdy wiadomo już, że z tego ciepła Rodion wyjechała i nie chce wracać ([[przeszlosc-rodion|Przeszłość Rodion]]).
+}}
+
+
+
+### Canto III
+
+{{opracowanie
+Zna porządek [[gniazda|Gniazd]] z własnej strony szyby. Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] mówi bez ogródek: „mówiąc po ludzku, to strefa dla ludzi z Zaułków. Każde Gniazdo robi to po swojemu, ale tak czy siak, wjechać do innego Gniazda bez porządnej wizy jest strasznie, ale to strasznie trudno.” I sama łączy ten widok z napadem na autobus: „Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” Jej pytania w kolejce są praktyczne — o broń i o „dziwaczną rękę Grega i odjazdową zegarową głowę Dantego” ([[code-purple|Code Purple]]; [[zaulki|Zaułki]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
+
+{{opracowanie
+W etapie 3-6 komentuje bezsensowną walkę jednym zdaniem, które zna z Zaułków: „Nie myślałam tylko, że ten bezsens będzie widać tak na bieżąco~” Jej własna Tożsamość z Lustra idzie tymczasem w przeciwną stronę — [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to Rodion, która w [[dzierzaca|Dzierżącej]] znalazła ukojenie, a w ludziach z Zaułków heretyków do oczyszczenia ([[pociski-hp|Pociski HP]]; [[tozsamosci|Tożsamości]]).
 
 ## Relacje
 

@@ -14,14 +14,8 @@ utworzono: 2026-11-30
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Heathcliffa
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[heathcliff|Heathcliffa]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]] i [[hong-lu|Hong Lu]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]). Jak u Meursaulta i Hong Lu, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Heathcliffa uderzają tępo: Cios kijem, Przyłożenie z góry i Wyładowanie złości. Zasłona to Kontra, czyli odpowiedź ciosem na cios, a nie unik. Zdolność, która działa sama, nazywa się Ressentiment. Heathcliff uderza z nią mocniej w tych, którzy są od niego wytrzymalsi. Tą, którą wspiera innych, jest Z czystej złości. Dodaje siły ciosom najsłabszego z towarzyszy.
+[[tozsamosci|Tożsamość]] [[heathcliff|Heathcliffa]] należy do tej samej serii LCB co Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]] i [[hong-lu|Hong Lu]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]). Jak u Meursaulta i Hong Lu, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Heathcliffa uderzają tępo: Cios kijem, Przyłożenie z góry i Wyładowanie złości. Zasłona to Kontra, czyli odpowiedź ciosem na cios, a nie unik. Zdolność, która działa sama, nazywa się Ressentiment. Heathcliff uderza z nią mocniej w tych, którzy są od niego wytrzymalsi. Tą, którą wspiera innych, jest Z czystej złości. Dodaje siły ciosom najsłabszego z towarzyszy.
 }}
 
 {{opracowanie

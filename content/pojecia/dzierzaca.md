@@ -9,6 +9,10 @@ tagi: [n-corp, wiara, canto-ii]
 utworzono: 2026-12-05
 ---
 
+{{opracowanie
+Postać ma w Świecie Lustrzanym twarz. W historii [[sredni-mlot-n-corp-rodion|Rodion]] prośbę o oczyszczenie rodzinnego miasta przyjmuje Dzierżąca, a archiwum przypisuje jej kwestię [[faust|Faust]]: „Proszę tak uczynić.” Młoty mówią o niej jak o żywej osobie, która słyszy i odpowiada — i której głos słychać także wtedy, gdy nikt nie mówi: „Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli”. Kwestię Faust-Dzierżącej cytuje też karta [[nagel-und-hammer|Nagel und Hammer]] ([[faust|Faust]]).
+}}
+
 ## Opis
 
 {{opracowanie

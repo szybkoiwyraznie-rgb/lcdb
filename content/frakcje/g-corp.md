@@ -105,11 +105,15 @@ Po walce [[outis|Outis]] mówi, że weterani „Całe życie byli żołnierzami�
 ## Dyrektor
 
 {{opracowanie
-Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Na drugim piętrze stoi obok niego trzech weteranów: Zahartowany, Posępny i Zgorzkniały ([[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]; [[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Piętro niżej w Filii D-02 Grzesznicy spotykają weterana z odznaką, która „choć stara, wciąż lśniła”. Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp. Na drugim piętrze stoi obok niego trzech weteranów: [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]] ([[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]; [[etap-filia-d-02|Filia D-02]]). Do [[gregor|Gregora]] zwraca się: „…Kierownik działu Gregor?”, i mówi: „…Byłem twoim dyrektorem”. G Corp. miało więc działy z kierownikami i dyrektorów nad nimi, jak każda firma, a jednocześnie było armią ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 {{opracowanie
 Gregor mówi, że „wojna skończyła się dziesięć lat temu”. Dyrektor odpowiada: „Nic się nie skończyło” i „My wciąż stoimy w samym jej środku”. Dla porzuconych żołnierzy wojna G Corp. trwa dalej: dyrektor wciąż ma „moich ludzi”, a zdrajcę wciąż czeka ten sam wyrok co „Na polu bitwy”. Umierając, mówi, że wszyscy, i on, i Gregor, są „tylko… obrzydliwym robactwem…” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+}}
+
+{{opracowanie
+Ten sam dyrektor wraca na trzecim piętrze jako [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|wspominany gnijący dyrektor]] — już nie żywy człowiek z odznaką, lecz wspomnienie, które wydaje rozkazy i bije falą mentalną. Obok niego stają wtedy [[wspominany-skorodowany-weteran|wspominany skorodowany]], [[wspominany-zblakany-weteran|zblakany]] i [[wspominany-zrozpaczony-weteran|zrozpaczony weteran]], czyli ta sama kompania, tylko oglądana przez pamięć ([[etap-filia-d-02|Filia D-02]]).
 }}
 
 ## Wojna Dymna
@@ -124,4 +128,18 @@ Na polu bitwy salutuje Gregorowi [[tomah|Tomah]] z działu konserwacji biomimety
 
 {{opracowanie
 Gregor wspomina też niebieski pokój, ludzi w niebieskich kitlach i jabłko, które musiał przeciąć, zanim kobiecy głos ogłosił: „Operacja się powiodła”. Było to w jego piętnaste urodziny ([[kroje-jablka|Kroję jabłka]]). Jeśli to była operacja w G Corp., to firma operowała także dzieci. Opowieść nie mówi wprost, gdzie była ta sala.
+}}
+
+## Sąd wojskowy
+
+{{opracowanie
+Historia Tożsamości [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje, jak firma zamykała wojnę od środka. Na sali sądowej przewodniczący wylicza sojuszników G Corp. — „F Corp. i E Corp.”, a po wahaniu także „Dawne L Corp.” — i ogłasza, że „wojna się skończyła. I to waszym zwycięstwem”, bo firma „zgodnie z planem uzyskała z produktów ubocznych dymu energię na najbliższe dziesięciolecia” ([[dyrektor-g-corp-outis|Dyrektor G Corp.]]).
+}}
+
+{{opracowanie
+Sąd nie sądzi, tylko uspokaja: „To posiedzenie nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania. Czy to jasne?” [[outis|Outis]] myśli wtedy „Akurat” — bo rozumie mechanizm lepiej niż sędzia: zwycięzca w wojnie, „w której tak zawile splatały się interesy wielu Skrzydeł”, „potrzebuje usprawiedliwienia”, więc „firma wybierze… strategię umacniania wizerunku nieskazitelnego zwycięzcy przez pozbycie się kogoś, na kogo łatwo wskazać palcem”. Zdanie „Ja bym tak zrobiła” domyka sprawę: wiedziała, że to ona ([[wojna-gniazd|Wojna Gniazd]]; [[skrzydla|Skrzydła]]).
+}}
+
+{{opracowanie
+Dla porównania: weterani z Filii D-02 mówią, że „nic się nie skończyło”, a dyrektor z odznaką twierdzi, że wciąż stoją „w samym jej środku”. Oficjalna wersja G Corp. i pamięć jej żołnierzy to dwie różne wojny — jedna wygrana i rozliczona, druga trwająca do dziś ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]; [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]).
 }}

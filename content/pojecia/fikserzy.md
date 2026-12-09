@@ -60,6 +60,20 @@ W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szcz
 Po upadku [[lobotomy-corporation|L Corp.]] zrujnowane [[filie-l-corp|filie]] przyciągają zarówno Syndykaty, jak i [[fikserzy|Fikserów]] spragnionych szybkiego zarobku: [[ishmael|Ishmael]] wspomina, że krążą wśród nich hasła „Lobotomy Dream” i „Enkephalin Rush”, a wielu przypłaca takie wyprawy życiem na pierwszym piętrze ([[smrod-z-podziemi|Smród z podziemi]]). Na drugim biegunie fachu stoi [[vergilius|Vergilius]]: w drodze do [[j-corp|J Corp.]] [[don-quixote|Don Quixote]] wspomina dzień swojego zwerbowania jako zaszczyt wezwania „przez samego Barwnego Fiksera, Szkarłatne Spojrzenie!” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
+## Fikser ze Skrzydłem i Fikser niezależny
+
+{{opracowanie
+W etapie 3-8 [[faust|Faust]] dzieli Fikserów według tego, komu służą. [[siegfried|Siegfried]] „należał do tych Fikserów, którzy trzymają ze Skrzydłami” — nazywa to „postawą”, a drugą stronę opisuje przez [[vergilius|Vergiliusa]], który „dążył do tego, by Fikserzy pozostali niezależni” ([[proba-sil|Próba sił]]).
+}}
+
+{{opracowanie
+Cena zależności jest w tym wykładzie konkretna: Fikser, który „podporządkuje się jakiejś wpływowej sile”, traci „nawet te minimalne wartości, których powinien strzec”. Faust dodaje, że niezależny Fikser jest „wobec możnych […] surowszy niż ktokolwiek inny” — i to zdanie tłumaczy zarówno ostrość, z jaką Vergilius wita kolegę z klubu, jak i jego rezerwę wobec Skrzydeł w ogóle ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+}}
+
+{{opracowanie
+Rozmowa pokazuje też, że Fikserzy mają własne środowisko: Siegfried wspomina „Klub Znamienitych Fikserów z Gniazd” i „kilkadziesiąt” zaproszeń wysłanych Vergiliusowi, a ten odpowiada, że „zmienił adres”. Trzymanie ze Skrzydłami nie wyklucza więc towarzyskiego obiegu — dzieli go raczej na tych, którzy na zebrania chodzą, i tych, którzy wolą nie merdać „ogonem” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
 ## Licencja, stopnie i osiągnięcia
 
 {{dostawa
@@ -72,7 +86,7 @@ Po upadku [[lobotomy-corporation|L Corp.]] zrujnowane [[filie-l-corp|filie]] prz
 }}
 
 {{opracowanie
-Objaśnienia dopowiadają, jak się zostaje Fikserem: „nie zostaje się Fikserem, samemu się tak nazywając”, bo „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu” — pełną hierarchię nad biurami opisuje karta [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]. Awans z „najniższego szczebla” na „wyższy stopień” wymaga „gromadzić osiągnięcia”; ósmy stopień [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkinsa]], który [[vergilius|Vergilius]] zalicza do „popychadeł z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]), okazuje się więc podłogą tej drabiny — i podłogą, na której są „i tacy, których to nie interesuje”. Ostatnie zdanie — Fikserzy „istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem” — kładzie kres staremu sporowi między [[don-quixote|Don Quixote]] o „woń szlachetnych bohaterów” a [[ishmael|Ishmaelem]] o „marną pensyjkę”.
+Objaśnienia dopowiadają, jak się zostaje Fikserem: „nie zostaje się Fikserem, samemu się tak nazywając”, bo „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu” — pełną hierarchię nad biurami opisuje karta [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]. Awans z „najniższego szczebla” na „wyższy stopień” wymaga „gromadzić osiągnięcia”; ósmy stopień [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkinsa]], który [[vergilius|Vergilius]] zalicza do „popychadeł z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]), okazuje się więc podłogą tej drabiny — i podłogą, na której są „i tacy, których to nie interesuje”. Ostatnie zdanie — Fikserzy „istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem” — kładzie kres staremu sporowi między [[don-quixote|Don Quixote]] o „woń szlachetnych bohaterów” a [[ishmael|Ishmaelem]] o „marną pensyjkę”. Spisane dla Kierownika objaśnienia dopowiadają też nawiasem, że awans nie jest obowiązkowy: „(Oczywiście są i tacy, których to nie interesuje).” Ktoś, kto raz dostał licencję, może zostać na swoim stopniu do końca — i właśnie tak wyglądają [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]], ósmy stopień bez ambicji wyżej ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
 {{model pewnosc=95 pytanie="Co oznacza miano Barwnego Fiksera przy przydomku Szkarłatne Spojrzenie?"

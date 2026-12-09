@@ -21,7 +21,9 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Spisane później objaśnienia precyzują, że do jej upadku doprowadziły [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]].
+Firma, która pozyskiwała [[enkefalina|Enkefalinę]], czyli energię, na której jeździ [[mephistopheles|Mephistopheles]]. [[faust|Faust]] nazywa ją pełną nazwą, a [[ishmael|Ishmael]] skrótem „L Corp.”. Ishmael słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Dziś mówi się o niej „dawne L Corp.”: „po upadku L Corp., zostały z niej tylko ruiny”, a o Enkefalinie Faust mówi: „Dlatego dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Spisane później objaśnienia precyzują, że do jej upadku doprowadziły [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]] i że „po wstrząsających wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami firma upadła, a miejsce Skrzydła Gniazda L wciąż pozostaje puste”.
+
+Objaśnienia tłumaczą też, skąd w ogóle biorą się filie: „Ponieważ sieć energetyczna dawnego L Corp. obejmowała całe Miasto, jego filie powstały w wielu miejscach.” Firma była więc nie tylko Skrzydłem jednego Gniazda, ale i elektrownią całego Miasta — i dlatego jej ruiny trafiają się także tam, gdzie L Corp. nigdy nie zarządzała: pod kasynem [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]; [[filie-l-corp|Filie L Corp.]]). Przewodnik mówi o tym samym innymi słowami: „Złota Gałąź to potężne źródło energii, w którym skupia się wiele technologii”, a energia przyciąga pieniądze i ludzi ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 ## Upadłe Skrzydło
@@ -93,4 +95,66 @@ Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] lic
 
 {{opracowanie
 Objaśnienia spisane dla Kierownika nazywają wprost katastrofę, którą [[ishmael|Ishmael]] określała dotąd półsłówkiem „tamto”: Lobotomy Corporation, dawne [[skrzydla|Skrzydło]] Gniazda L zaopatrujące całe Miasto w prąd, upadło po wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami, a miejsce Skrzydła Gniazda L „wciąż pozostaje puste”. Ponieważ jej sieć energetyczna oplatała całe Miasto, zrujnowane [[filie-l-corp|filie]] przetrwały w różnych Dystryktach — pełne cennych pozostałości, a zarazem „tego, co najgroźniejsze” ([[anomalie|Anomalie]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.23
+
+- Lobotomy Corporation.
+
+- Upadłe Skrzydło, którego miejsce wciąż stoi puste. Gniazdo w Dystrykcie 12.
+
+Było to chyba centrum wydarzeń zwanych Białymi Nocami i Ciemnymi Dniami, o których wie całe Miasto (oprócz mnie… a może po prostu zapomniałem…?).
+
+Wszystkie filie, w których zostały Złote Gałęzie, za którymi się uganiamy, należały chyba do dawnego L Corp.
+:::
+}}
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.28
+
+- Nazwa dawnego L Corp., które ponoć kiedyś istniało. Podobno produkowało energię.
+
+- Anomalie, takie jak te, które dotąd spotkaliśmy, rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę.
+
+- Skoro eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto, musiała to być naprawdę potężna firma…
+
+- Pewnego dnia z siedziby głównej wystrzelił ponoć oślepiający snop światła i firma po prostu splajtowała.
+
+Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która potem gdzieś zniknęła, a ponieważ miejsce Skrzydła wciąż stoi puste, w całym obszarze panuje podobno istne pandemonium.
+
+- Gdy tylko zniknęła siedziba główna, wszystkie filie w całym Mieście przestały działać i zostały zasypane.
+:::
+}}
+
+{{opracowanie
+Notatki z 984.4.23 i 984.4.28 są pierwszym miejscem, w którym Dante układa wiedzę o Skrzydle w jedno: [[lobotomy-corporation|Lobotomy Corporation]] to „upadłe Skrzydło, którego miejsce wciąż stoi puste”, z Gniazdem w Dystrykcie 12, i „chyba centrum wydarzeń zwanych [[biale-noce-i-ciemne-dni|Białymi Nocami i Ciemnymi Dniami]]”. Sam przy tym zaznacza lukę w pamięci — „o których wie całe Miasto (oprócz mnie… a może po prostu zapomniałem…?)” ([[dante|Dante]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{opracowanie
+Druga zapiska dodaje do tego mechanizm, którego wcześniej nie nazywała żadna scena. Anomalie „rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę” — Dante notuje więc to samo, co wcześniej usłyszał od Faust o jądrach, ale już jako regułę firmy. Do tego dokłada potęgę i upadek: energię „eksportowało do innych firm i Skrzydeł… czyli niemal na całe Miasto”, a „pewnego dnia z siedziby głównej wystrzelił ponoć oślepiający snop światła i firma po prostu splajtowała” ([[enkefalina|Enkefalina]]; [[anomalie|Anomalie]]).
+}}
+
+{{model pewnosc=50 pytanie="Czy wieża, która pojawiła się w miejscu siedziby głównej L Corp., ma związek z jej upadkiem?"
+Zapiska mówi ostrożnie, bo powtarza cudze opowieści: „Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która potem gdzieś zniknęła”. Światło, splajtowanie, wieża i pandemonium w opuszczonym Gnieździe tworzą jeden ciąg, ale Dante sam nie widział żadnego z tych rzeczy i nie twierdzi, że były przyczyną. Kronika nie łączy wieży z żadnym innym zjawiskiem — ani ze [[zlote-galezie|Złotymi Gałęziami]], ani z [[osobliwosc|Osobliwością]] Skrzydła.
+}}
+
+## Anomalie z filii
+
+{{opracowanie
+Wszystko, co Grzesznicy spotkali w filiach i kopalniach pod kasynem, było niegdyś własnością tej firmy — dlatego istoty z jej ruinianych pięter noszą jej piętno. W [[filia-j-03|Filii J-03]] drogę zamyka [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], a dalej idą [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-irae|Peccatulum Irae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] i [[kalendarz-zaglady|Kalendarz Zagłady]], a na trzecim piętrze [[zloty-jablko|Złote Jabłko]].
+}}
+
+{{opracowanie
+Ta sama technologia przeżyła firmę w [[podziemia-kasyna|podziemiach kasyna]] J Corp.: w fabryce na poziomie -2 stoją [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]], [[silniejszy-serio|Silniejszy? Serio?]], [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], [[stuk-puk-tancz|Stuk-puk? Tańcz!]] oraz [[czarujace-rozowe-trzewiki|Czarujące Różowe Trzewiki]] z [[opetane-rozowe-trzewiki|opętanymi siostrami]]. Że to spadek po L Corp., mówi samo ich zachowanie: obezwładnione wracają do jądra, a energia z ich ciał wciąż napędza Miasto ([[anomalie|Anomalie]]; [[anomalie-nie-umieraja|Anomalie nie umierają]]).
+}}
+
+## W Światach Lustrzanych
+
+{{opracowanie
+Firma wraca w Tożsamości [[ocalala-pracownica-lobotomy-corporation-faust|Ocalała pracownica Lobotomy Corporation]], w której [[faust|Faust]] jest jedną z tych, którzy przeżyli upadek Skrzydła. To ten sam czas, który kronika zna z ruin filii: „pióro upadłego Skrzydła”, ludzi bez Gniazda i pracowników, którzy zostali przy swoich filiach ([[faust|Faust]]; [[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}

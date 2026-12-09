@@ -193,6 +193,57 @@ Notatki, które zaczyna spisywać w tym samym etapie, stają się jego metodą r
 W etapie 3-2 Dante dowiaduje się o firmie z drugiej strony: „Przejdziemy bez wiz, na podstawie zwolnienia.”, bo „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” ([[kontrola|Kontrola]]). W zapiskach o Gnieździe zostawia też ślad po odrzuceniu: „Raz zapytałem Vergiliusa, czy pochodzę z Gniazda, czy z Zaułków, ale mnie zignorował.” — i po wypoźrzeniu na punkcie kontrolnym czyta towarzystwo Vergiliusa na własną miarę: „Sam nie jesteś szczególnie godny zaufania, więc idę za tobą” ([[kontrola|kontrola]]; [[gniazda|Gniazda]]).
 }}
 
+{{opracowanie
+W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] Dante rzuca złośliwość — „Trzymać gębę na kłódkę i nie robić kłopotów. Nic prostszego.” — i zaraz się jej boi: „W duchu bałem się, że Faust na mnie doniesie, ale… Vergilius na szczęście tylko wpatrywał się w pustkę i nic nie powiedział.” Razem z [[gregor|Gregorem]] opuszcza rękę w tej samej chwili, a wzrok Ishmael czyta jako własną winę: „Ishmael chyba uznała, że skoro ja, któremu ufała, okazałem się takim gamoniem, sama musi brać sprawy w swoje ręce.” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Najwięcej mówi mu to, czego nie da się załatwić: tłum za szklaną ścianą. „Nie wiedziałem, czy to przez ponurą i przytłaczającą atmosferę po drugiej stronie szklanej ściany, czy przez zamieszanie, które właśnie tam wybuchło.” — przyznaje, a chwilę później widzi strażników wlokących człowieka i dziecko, które „nie wie, co robić, i tylko płacze”. Notuje też wzór z własnej podróży: w każdym miejscu, do którego jadą, czyjś strach wyprzedza ich przyjazd ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]; [[tabu-miasta|Tabu Miasta]]).
+
+{{opracowanie
+Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] Dante pierwszy próbuje zatrzymać lawinę: „Jeszcze nikt nie ucierpiał. Nie da się tego załatwić rozmową?” Odpowiedź [[faust|Faust]] przychodzi razem z hukiem — [[don-quixote|Don Quixote]] rozpada się na kawałki — a narrator notuje, że „nasza zuchwałość miała zostać odpokutowana dopiero wtedy, gdy rozbiorą na części wszystkich Grzeszników”. Wołanie „Zaczekaj…!” zostaje zignorowane, „pewnie nikt go nawet nie usłyszał”, a strażnicy zaciskają krąg i zostaje mu tylko czekać na własną [[cofanie-zegara|zdolność]] ([[tabu|Tabu]]).
+}}
+
+
+{{opracowanie
+Etap 3-7 to lekcja pokory zadana mu przez obie strony. Najpierw [[siegfried|Siegfried]] rozbraja Grzeszników, zanim Dante zdąży wydać rozkaz („N-no… nie bardzo wiem, co…”), a [[vergilius|Vergilius]] patrzy na to z zadowoleniem i mówi, że drużyna „musi zrozumieć, czym się kończy rozrabianie w Gnieździe”. Potem pada zdanie o przeszłości: „może i pan był kiedyś… kimś w rodzaju grubej ryby” — i Dante nie umie sobie tego wyobrazić, a „naprawdę chciał zapytać Faust, czy nie ma innego sposobu na odzyskanie pamięci”. Przewodnik nie odpuszcza mu jednak winy za kierowanie („utrata pamięci nie może całkowicie rozgrzeszyć pana z zaniedbań”), więc Dante odpowiada mu własnym rozliczeniem: przypomina sobie urzędników z hali odpraw i przyznaje, że „nie powstrzymywał Don Quixote ze wszystkich sił”. Jego zdanie — „Może odzyskanie głowy wcale nie byłoby takie dobre, Vergiliusie.” — Vergilius kwituje żartem o mikrofonie i uznaje je „za znak, że pan zrozumiał” ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+{{opracowanie
+Etap 3-8 daje mu najpierw wykład o Fikserach, a potem wiadomość, która psuje resztę dnia. [[faust|Faust]] wyjaśnia mu różnicę postaw [[siegfried|Siegfrieda]] i [[vergilius|Vergiliusa]], a on nie rozumie, skąd tyle chłodu w powitaniu starych znajomych: „Nie wiem, co między nimi zaszło, ale… czy Vergilius nie traktuje go zbyt ostro?” ([[proba-sil|Próba sił]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Pod [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] czeka go niespodzianka: z opancerzonego wozu wysiadają [[effie|Effie]] i [[saude|Saude]], których — po Canto II — spodziewał się raczej w lombardzie. Ich widok boli go „przez chwilę w dołku”: przypomina „poprzednią operację, ta nasza wielka harmonia w zupełnym chaosie”. Saude przyznaje wtedy, że „dział LCB ma swój własny styl”, a [[faust|Faust]] nazywa to, co przywieźli, „przydatnymi informacjami” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+Wiadomość od LCC porządkuje mu obraz wyprawy: przy każdej operacji przy Złotej Gałęzi „ścieraliśmy się z innymi grupami”, a teraz N Corp. wysłało tam „całą masę ludzi”. Faust nie wyklucza, że „tak naprawdę wcale nie chodzi im o Złotą Gałąź”, więc cel wyprawy przestaje być oczywisty także dla niego ([[n-corp|N Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
+{{opracowanie
+W etapie 3-9 widzi coś, czego nie da się wytłumaczyć szybkością: „Nie mam przecież powiek, którymi mógłbym mrugnąć, więc musiałem widzieć wszystko wyraźnie, a jednak…” — a [[don-quixote|Don Quixote]] leży już z ramieniem pod butem [[vergilius|Vergiliusa]]. Notuje, że nikt się nie wtrąca, „chyba bardziej dlatego, że wszystko wskazywało na to, iż wtrącanie się niczego nie poprawi”, niż z powodu winy rycerki ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+Po zdaniu o „umowie, którą zawarliśmy tamtego dnia” zostaje mu pytanie, którego nie umie odłożyć: „Żeby jednym słowem zamknąć usta samej Don Quixote… Jaką umowę oni właściwie zawarli?” To drugi raz, gdy przewodnik zamyka komuś usta czymś, czego Dante nie zna — wcześniej podobnie zamilkł przy [[kontrakt-z-dantem|kontrakcie]] ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+W notatkach spisuje przy okazji to, czego dowiedział się o Gałęziach i o autobusie: że Gałąź to „mały, złociście lśniący przedmiot w kształcie gałązki”, że po zdobyciu „idzie do centrali”, a za Tylnymi Drzwiami otwierają się [[tozsamosci|Lochy Lustra]] ([[zlote-galezie|Złote Gałęzie]]; [[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+W etapie 3-10 pierwszy raz widzi Gniazdo od środka i pierwszy raz jest celem, a nie obserwatorem: Inkwizytor wskazuje na niego i mówi „Zetnijcie głowę temu bezbożnemu podróżnemu”. Reaguje jak człowiek, nie jak Kierownik — „J… ja?!” — i dopiero po chwili orientuje się, że [[heathcliff|Heathcliff]] staje w jego obronie ([[droga-do-calw|Droga do Calw]]; [[heathcliff|Heathcliff]]).
+}}
+
+{{opracowanie
+W etapie 3-15 pytanie o własną głowę wraca z cudzych ust. [[hong-lu|Hong Lu]] pyta, czy „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante”, a [[rodion|Rodion]] radzi: „Może po prostu nie odzyskuj głowy i zostań już przy tej, co?” [[faust|Faust]] na pytanie o jego przeszłość odpowiada „Najwyższa klauzula tajności”, więc Dante przyznaje przed sobą: „Nie mam jak się dowiedzieć, jaki byłem kiedyś”. Reszta jest żartem, jedyną odpowiedzią, na jaką go stać — „Jak znajdę swoją prawdziwą głowę, to może powieszę ten zegar na ścianie.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{opracowanie
+W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair]] prosi z góry o wyrozumiałość na własne śmierci, Dante pyta: „Boisz się, Sinclair?” — i sam nie wie, czy powiedział coś nie tak. Chłopiec odpowiada, że przypomniało mu się przyjaciel, który dawno temu zapytał go o to samo, a narrator notuje własną porażkę: „nie zdążyłem zapytać, co w końcu odpowiedział temu przyjacielowi… Sinclair był już daleko przede mną” ([[odwaga|Odwaga]]).
+}}
+
 ## Relacje
 
 {{opracowanie

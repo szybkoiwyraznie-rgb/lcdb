@@ -1,0 +1,48 @@
+---
+typ: miejsce
+slug: calw
+tytul: Calw
+rodzaj: miasteczko
+dzielnica: dystrykt-11
+frakcja: k-corp
+postacie: [dante, vergilius, sinclair, rodion, gregor, ishmael, faust, heathcliff, outis, charon]
+watki: [wojna-gniazd, polujacy-na-zlote-galezie]
+pojecia: [herezja]
+tagi: [canto-iii, k-corp, gniazdo]
+utworzono: 2026-12-08
+---
+
+## Opis
+
+{{opracowanie
+Miasteczko w Gnieździe [[k-corp|K Corp.]], do którego zmierza autobus. [[vergilius|Vergilius]] podaje je jako cel: „Naszym celem jest miasteczko Calw w Gnieździe K Corp. Według informacji gdzieś tam znajduje się przejście prowadzące do filii Lobotomy.” Do bram prowadzi leśna droga — pierwsza w tej opowieści droga przez Gniazdo, z „drzewami o głębokiej zieleni, jakich nie uświadczy się w Zaułkach” ([[wjazd-do-calw|Wjazd do Calw]]; [[filie-l-corp|Filie L Corp.]]).
+}}
+
+{{opracowanie
+Nad Calw wisi jednak dym, a filię „zajmuje już trzecia strona”. Droga do miasteczka jest zamknięta przez [[n-corp|N Corp.]] — zakutych w pancerze Inkwizytorów Nagel und Hammer, którzy „oczyszczają wyznawców herezji” ([[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Sama nazwa działa na [[sinclair|Sinclaira]] jak uderzenie: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. To pierwsze miejsce w kronice nazwane po imieniu, zanim jeszcze ktokolwiek do niego dotarł — i pierwsze, które wywołuje reakcję u kogoś z Grzeszników ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+Calw to także rodzinne miasto Hermanna Hessego, autora *Demiana*, z którego pochodzi [[sinclair|Sinclair]] — bohater tej opowieści nosi nazwisko narratora powieści, a jego twórca urodził się właśnie tutaj ([[demian|Demian]]).
+}}
+
+{{opracowanie
+Pod bramami miasteczka Calw przestaje być celem podróży, a staje się adresem. Kazanie Inkwizycji nadchodzi przez krótkofalówkę LCC — „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni” — i to wystarcza, żeby [[sinclair|Sinclair]] rozpoznał w nim gwizd „tej kreatury”, która wymordowała jego miasteczko. Miasteczko jest więc miejscem, do którego ktoś wraca, choć nikt z wyprawy jeszcze w nim nie był ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Wnętrze miasteczka okazuje się gorsze niż zapowiedź. Dym, który przez szyby autobusu był „bladą smugą”, „spowijał już gęsto całe miasteczko”, a na drzewach „wisiały całymi gronami najróżniejsze narządy i części mechaniczne” — dekoracje [[kromer|Kromer]]. [[meursault|Meursault]] podsumowuje krótko: „…W pobliżu brak ocalałych.” Calw nie jest więc miasteczkiem, które trzeba uratować; jest miasteczkiem, które już zostało oczyszczone ([[swieta-noc|Święta noc]]).
+}}
+
+{{opracowanie
+Dopiero po walce miasteczko mówi, czym było, zanim je oczyszczono. [[sinclair|Sinclair]] tłumaczy, że Calw „nazywano nawet »świętym miejscem przemysłu protetycznego K Corp.«”, bo „większość mieszkańców wytwarzała najwyższej klasy podzespoły do protez”, a jego ojciec „był prezesem młodej firmy produkującej protezy”. W kącie miasteczka protezy leżą więc „jak na wysypisku śmieci”, [[inkwizycja-n-corp|Inkwizycja]] przebija gwoździami tych, „w których świadomość jeszcze nie zgasła”, polewa olejem i podpala, a [[ishmael|Ishmael]] podsumowuje: „Mówią o oczyszczeniu, a stworzyli piekło.” ([[swieta-noc|Święta noc]]; [[oczyszczenie|Oczyszczenie]]).
+}}
+## Gdzie to jest
+
+{{opracowanie
+Miasteczko leży w Gnieździe [[k-corp|K Corp.]], w [[dystrykt-11|Dystrykcie 11]] — tam też wiedzie leśna droga, którą autobus wjeżdża między drzewa. Sam K Corp. nie jest gospodarzem Calw: miasto ma własne bramy, a spokój pilnują dopiero oddziały, które stanęły na drodze ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]).
+}}

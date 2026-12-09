@@ -6,8 +6,6 @@
 
 ### 0 LCB Grzesznik — Yi Sang
 
-> Pierwsza Tożsamość Yi Sanga
-
 | Parametr                  | Wartość bazowa                                              |
 | ------------------------- | ----------------------------------------------------------- |
 | Rzadkość                  | 0                                                           |

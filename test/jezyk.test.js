@@ -36,7 +36,9 @@ export const ZAKAZANE_WZORCE = [
   { re: /\b(?:gacha|uptie|threadspin|lunacy)\b/i, powod: 'zakaz żargonu mechaniki gacha i ulepszeń' },
   { re: /\bskill\s*[123]\b/i, powod: 'zakaz opisywania umiejętności językiem slotów walki' },
   // Parametry walki z zestawień przeciwników (ADR 0013 p. 3, ADR 0019): z zestawień bierzemy tylko nazwy.
-  { re: /\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
+  // „Pociski HP” to nazwa własna Osobliwości K Corp. ze sceny (Vergilius: „Osobliwością K Corp. są pociski HP”) —
+  // wolno ją cytować, bo mówi świat, a nie tabela walki. Sam „HP” jako parametr zostaje zakazany.
+  { re: /(?<!Pocisk(?:i|ów|ami|ach|om) )(?<!pocisk(?:i|ów|ami|ach|om) )\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
   { re: /\bslot(?:y|ów|ach|ami)? akcji\b/i, powod: 'zakaz parametrów walki' },
   { re: /\bmoc(?:y)? (?:bazow\w*|monet\w*)\b/i, powod: 'zakaz rachunków walki (moce, monety)' },
   { re: /\bpr(?:ó|o)g(?:i|ów)? oszołomienia\b/i, powod: 'zakaz parametrów walki' },
@@ -47,6 +49,9 @@ export const ZAKAZANE_WZORCE = [
   { re: /(?<![\p{L}\p{N}])grzech(?:u)? (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku|Gniew|Pycha|Obżarstwo|Lenistwo|Zazdrość|Przygnębienie|Smutek)(?![\p{L}\p{N}])/u, powod: 'zakaz fabularnego tłumaczenia grzechów w opisach ciosów' },
   { re: /(?<![\p{L}\p{N}])z (?:Żądzy|Gniewu|Pychy|Obżarstwa|Lenistwa|Zazdrości|Przygnębienia|Smutku)(?![\p{L}\p{N}])/u, powod: 'zakaz wymieniania kolorów grzechów w opisach ciosów' },
   { re: /\bGrzech wyróżniony\b/, powod: 'zakaz parametrów grzechu z katalogu Tożsamości' },
+  // Numer porządkowy z katalogu gier jest daną meta (LESSONS 2.14, poprawka właściciela 2026-12-07):
+  // karta tożsamości mówi „kolejna Tożsamość”, nigdy „trzecia Tożsamość”.
+  { re: /(?<![\p{L}\p{N}])(?:Pierwsz|Drug|Trzeci|Czwart|Piąt|Szóst|Siedzim|Ósm|Dziewiąt|Dziesiąt)[\p{L}]*\s+(?:\[\[tozsamosci\|)?Tożsamoś/iu, powod: 'zakaz liczebnika porządkowego Tożsamości (kolejna, nie trzecia)' },
   // Język procesu powstawania (decyzja właściciela, 2026-12-04): kronika mówi o świecie,
   // nigdy o sobie — o dostawach, materiałach, hipotezach i ich pewności, rewizjach czy ADR.
   // Czasownik „dostawać” (= otrzymywać) i „materiał” w lp. należą do języka świata — zostają.
@@ -136,6 +141,7 @@ test('brama języka wykrywa celowo wstrzyknięte terminy techniczne i mechaniczn
     'Pasywka bojowa działa od drugiego poziomu.',
     'Zamaszysty cios wychodzi w kolorze Żądzy.',
     'Dźgnięcie przychodzi z grzechu Żądzy i bije dwiema monetami.',
+    'Trzecia Tożsamość Rodion prowadzi ją do N Corp.',
   ]) {
     assert.ok(
       znajdzNaruszeniaJezyka(probka).length > 0,

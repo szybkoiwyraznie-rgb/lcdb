@@ -22,7 +22,7 @@ Starcie toczy się przy maszynie, która odpytuje pracowników: „Czy kochasz M
 }}
 
 {{model pewnosc=70 pytanie="Czy istota, która wyszła z kontenerów, to ta sama, która czeka w Montowni podzespołów?"
-Z kontenerów wychyla się istota podpisana Chcesz w łeb? Bolaśnie? (*Siła w tobie już jest?*), śpiewająca „Ale frajda!!!”, „The Game of Death!” i „Mierć!!!!”; w Montowni podzespołów staje Chcesz oberwać? Boleśnie?, której ciosy nazywają Ale frajda!! i Ka☆ra — ta sama przyśpiewka, którą zanosiły kontenery. Fabuła nie łączy obu nazw wprost, ale wspólna piosenka, wspólny alarm A-LARM!!! i wspólna radość z pracy mówią, że to najpewniej jedna istota fabryki.
+Z kontenerów wychyla się istota podpisana Chcesz w łeb? Boleśnie?, śpiewająca „Ale frajda!!!”, „The Game of Death!” i „Mierć!!!!”; w Montowni podzespołów staje Chcesz oberwać? Boleśnie?, której ciosy nazywają Ale frajda!! i Ka☆ra — ta sama przyśpiewka, którą zanosiły kontenery. Obie noszą też dopisek Siła w tobie już jest?. Fabuła nie łączy obu nazw wprost, ale wspólna piosenka, wspólny alarm A-LARM!!! i wspólna radość z pracy mówią, że to najpewniej jedna istota fabryki.
 }}
 
 ## Ciosy

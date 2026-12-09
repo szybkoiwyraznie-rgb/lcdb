@@ -87,7 +87,7 @@ To Faust sprowadza [[yuri|Yuri]]: „To nasz pierwszy loch, więc uznałam, że 
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 {{opracowanie
@@ -176,11 +176,43 @@ Nad kontenerami poziomu -2 milczy jednym „…”, a po piosence czyta z hali p
 {{opracowanie
 Na poziomie -3 odwraca miarę lodu: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” — i potwierdza Dantemu, że „jesteśmy blisko Złotej Gałęzi”, choć „odpowiedziała jednak bez entuzjazmu” ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
 }}
+{{opracowanie
+W lustrze zjawia się [[ocalala-pracownica-lobotomy-corporation-faust|Ocalała pracownica Lobotomy Corporation]]: po upadku Skrzydła zostają jej „utracone prawe oko, utraceni koledzy, utracona praca, utracone zaufanie”, a po ulicach chodzi z nadajnikiem i meldunkiem „Zadanie wykonane. Wracam.” Jej pytanie „Kiedy wreszcie zapomną, że pracowałam w upadłym Skrzydle?” dotyka tego, o czym Faust z autobusu nigdy nie mówi ([[lobotomy-corporation|L Corp.]]).
+}}
+
 
 ### Canto III
 
 {{opracowanie
 Na pytanie o wzorzec wypraw odpowiada najpierw jak obserwatorka: „…Mówi pan “my”, jak widzę.” — a potem bez szczegółów: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników. Nie ma jednak potrzeby zaprzeczać…” Heathcliffa poucza bez litości: „słowa Faust plączą się panu nie dlatego, że ktoś tu jest wykształcony, tylko dlatego, że pan jest wyjątkowo niedouczony.” ([[nucenie|Nucenie]]).
+}}
+
+{{opracowanie
+Na punkcie kontrolnym daje drugą, krótszą drogę przez odprawę: „Gdyby ktoś nie był w stanie tego zapamiętać, niech lepiej trzyma język za zębami.” — „Wystarczy po prostu pokazać legitymację pracowniczą.” Gdy [[dante|Dante]] boi się donosu, nie robi nic. Na alarm „Code Purple” potwierdza odczytanie [[yi-sang|Yi Sanga]] jednym zdaniem: „Zapewne mowa o nich. Pasuje do K Corp.” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+W etapie 3-4 Faust mówi krótko i bez złagodzeń: „Naruszenie Tabu jakiegokolwiek Skrzydła oznacza…”, a gdy [[don-quixote|Don Quixote]] rozpada się na kawałki pod ciosem, kończy zdanie: „…że sprawcę wolno zlikwidować bez ostrzegawczego strzału.” Dante czyta jej twarz, nie słowa — „Skoro Faust, która zwykle mówi, patrząc gdzieś w pustkę, spogląda komuś prosto w oczy, to znaczy, że palnąłem coś wyjątkowo niemądrego” ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+W etapie 3-6 mówi to, czego nikt nie chce usłyszeć: ochrona punktu kontrolnego leczy się „Helapoiesis”, technologią, która „nieustannie uzupełnia utracone komórki ciała”, a jedna dawka „działa bardzo długo”, bo ochroniarze „dostają zaopatrzenie prosto z Gniazda”. Wniosek wypowiada bez wahania — „Można by powiedzieć, że w walce nie da się ich pokonać.” — i dopiero wtedy, gdy „nawet Faust pokręciła głową”, walka naprawdę staje w miejscu. Chwilę wcześniej przypomina własne ostrzeżenie: „Zadzieranie ze Skrzydłem nie ma sensu.” ([[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+W etapie 3-8 daje Dantemu wykład o dwóch postawach Fikserów: [[siegfried|Siegfried]] „należał do tych Fikserów, którzy trzymają ze Skrzydłami”, a [[vergilius|Vergilius]] „dążył do tego, by Fikserzy pozostali niezależni”, bo Fikser podporządkowany wpływowej sile „traci nawet te minimalne wartości, których powinien strzec”. Kończy zdaniem, które brzmi jak jej własna ocena, nie referat: „Wobec możnych jest bowiem surowszy niż ktokolwiek inny.” ([[proba-sil|Próba sił]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Przy opancerzonym wozie LCC rozpoznaje pojazd natychmiast („Ten pojazd… należy do LCC, do Działu Sprzątania”), dziwi się, że „zespoły Before” nie są jeszcze na miejscu operacji, i studzi alarm o N Corp.: skoro Skrzydło nie ogłosiło wysłania ludzi, sprawa „może się skończyć na zwykłym starciu interesów”, a „nie można też wykluczyć, że tak naprawdę wcale nie chodzi im o Złotą Gałąź” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+W etapie 3-10 mówi o zwiadzie jak o rozkazie już wydanym („Wysłano Sekcję Obserwacji Wstępnej 3 z zespołu Before”), a po gwoździu w szybie ocenia autobus jak konstruktor: „Takiego przyspieszenia nie testowałam, ale wygląda na to, że szyby trzeba będzie trochę wzmocnić.” Na drodze do [[calw|Calw]] tłumaczy nazwę wroga — „…Zwanego też Gwoździem i Młotem.” ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]).
+}}
+
+{{opracowanie
+W etapie 3-15 zamyka drogę do wiedzy o przeszłości Dantego jednym zdaniem: „…To informacje poufne. Najwyższa klauzula tajności.” Nie odmawia wprost — zasłania się tajemnicą firmy, choć wcześniej to ona mówiła Dantemu, że „kiedy przyjdzie pora, wszystkiego się pan dowie”. Dante notuje po tym własny wniosek: „A nawet gdybym zapytał Faust, nie wiem, czy usłyszę odpowiedź, a gdybym usłyszał, nie umiałbym ocenić, czy to prawda.” ([[oczyszczenie|Oczyszczenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
 
 ## Relacje
@@ -199,6 +231,10 @@ Na pytanie o wzorzec wypraw odpowiada najpierw jak obserwatorka: „…Mówi pan
 
 {{opracowanie
 **[[yi-sang|Yi Sang]].** Jedyny, przy którym mówi o Lustrze jak przy kimś, kto rozumie — zaczyna zdanie, on je kończy.
+}}
+
+{{opracowanie
+**[[dzierzaca|Dzierżąca]].** W Świecie Lustrzanym to ona jest Dzierżącą, której służą Młoty [[nagel-und-hammer|Nagel und Hammer]] — jej kwestię „Proszę tak uczynić.” słyszy [[rodion|Rodion]], gdy prosi o zgodę na oczyszczenie rodzinnego miasta. Lustro odwraca więc jej miejsce z autobusu: tam jest Grzesznicą w załodze, tu stoi po stronie czczonej.
 }}
 
 ## Pierwowzór

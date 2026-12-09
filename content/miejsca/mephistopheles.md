@@ -128,3 +128,13 @@ W Etapie 1-1 autobus przejeżdża przez przeszkodę, po której Charon musi zmy�
 {{opracowanie
 W filii L Corp. Grzesznicy znajdują jajo Anomalii, które ma zabrać osobny dział [[limbus-company|Limbus Company]]. [[rodion|Rodion]] pyta, czemu Faust od razu go nie wezwie. [[faust|Faust]] odpowiada: „Łączność… jest możliwa z Mephistophelesa”. Autobus jest więc jedynym miejscem, z którego Grzesznicy mogą się porozumieć z firmą. Faust uspokaja, że po znalezieniu Złotej Gałęzi „i tak będziemy musieli wrócić, czy się to komuś podoba, czy nie” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
+
+## Tylne Drzwi
+
+{{opracowanie
+Dante rozróżnia w autobusie dwa przejścia: drewniane drzwi „Korytarza, którym chodzimy na co dzień” i „zimny, ciężki metal” korytarza prowadzącego do Lochu Lustra. Lochy stoją za Tylnymi Drzwiami, a „są kontrolowane i stabilizowane mocą silnika Mephistophelesa” — to kolejna funkcja, która bierze się z silnika Faust ([[tozsamosci|Tożsamości]]; [[faust|Faust]]).
+}}
+
+{{opracowanie
+Drzwi przybywa wraz z rozwojem autobusu: „Na początku były tylko drzwi do jednego Lochu Lustra, a pozostałe stały zamknięte, ale teraz otworzyły się kolejne i można iść w dwa miejsca.” Faust zapowiada, kiedy się otworzą, więc obowiązują „jakieś warunki albo terminy” ([[tozsamosci|Tożsamości]]).
+}}

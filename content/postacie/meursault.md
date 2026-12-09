@@ -47,7 +47,7 @@ Gdy [[ishmael|Ishmael]] ostrzega: „Zaraz, z włączonymi światłami to my si�
 }}
 
 {{opracowanie
-W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli będzie rozkaz, wykonam. Nic więcej” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W tej części drogi poznajemy jego pierwszą Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada w niej: „Zgodnie z przepisami”. Pyta też Kierownika, czy „również tego oczekuje”, by się uśmiechał.
+W filii mówi pierwszy raz od dawna, gdy Heathcliff ponagla do walki: „Jeśli będzie rozkaz, wykonam. Nic więcej” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). W tej części drogi poznajemy jego pierwszą własną Tożsamość, [[lcb-grzesznik-meursault|LCB Grzesznik]]. Na każde polecenie odpowiada w niej: „Zgodnie z przepisami”. Pyta też Kierownika, czy „również tego oczekuje”, by się uśmiechał.
 }}
 
 ### Canto II
@@ -79,10 +79,35 @@ Na poziomie -2 kopalni mierzy halę w dwóch zdaniach: „Kontenery z gładkiego
 {{opracowanie
 W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] wymienia pościg na najkrótszą miarę: „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — a na najstraszniejsze domniemanie odpowiada suchym żarem: „Być może tak byłoby lepiej.”
 }}
+
+{{opracowanie
+W lustrze zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: wykonuje zemsty „punkt po punkcie” z Księgi, a na tłumaczenie sprawcy, że nie wiedział, odpowiada bez wahania: „Twoja niewiedza nie usprawiedliwia szkód, jakie wyrządziłeś Środkowemu Palcowi.” ([[srodkowy-palec|Środkowy Palec]]).
+}}
+
+
 ### Canto III
 
 {{opracowanie
 Obserwuje Sinclaira jak zawsze od liczb: „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „Od chwili, gdy pan Vergilius wspomniał o K Corp.” — a na pytanie, czemu milczał, odpowiada własnym prawem: „…Ponieważ nie było rozkazu.” ([[nucenie|Nucenie]]).
+}}
+
+{{opracowanie
+Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] liczy to, co da się policzyć: „Dużo uzbrojonych strażników. Trzy razy więcej niż tutaj.” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+W etapie 3-6 zamyka bezradność walki dwoma zdaniami, bez jednego zbędnego słowa: „Co się odetnie, to odrasta. Trudno prowadzić walkę.” Gdy [[heathcliff|Heathcliff]] wybucha, on już wie, że to nie zmęczenie, tylko mechanizm ([[pociski-hp|Pociski HP]]).
+
+{{opracowanie
+W etapie 3-11 mówi o wrogach jak o instytucji i to on nazywa ich wartość: „Nagel und Hammer… Skrzydło, które ponad wszystko ceni doświadczenie.” Na pytanie [[dante|Dantego]] dopowiada formułą, którą wyraźnie skądś zna: „Człowiekowi przeznaczone jest doświadczać i działać na miarę własnej wartości… Tak mówią o doświadczeniu.” Reszta rozmowy o sądzie i herezji go nie zajmuje — odpowiada tylko wtedy, gdy trzeba podać definicję ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+W etapie 3-15 mówi o sobie pierwszy raz w całej kronice — i robi to przy stosie palonych protez, gdy [[gregor|Gregor]] pyta, skąd tak dobrze zna [[n-corp|N Corp.]]: „…Byłem pracownikiem N Corp.” Różnicę precyzuje jak urzędnik: „Z nimi nie pracowałem. Ale z punktu widzenia przynależności, tak.” Kiedy [[heathcliff|Heathcliff]] żąda deklaracji, odpowiada definicją obowiązku — „Zasada brzmi: pracownik działa zgodnie z poleceniami”, „Kiedy Kierownik każe działać, działam” — a na zarzut, że niczym się nie różni od palonych heretyków, odpowiada składem: „białko 16%, woda 60%, związki mineralne 7%” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Notatka Dantego z 984.4.22 przywołuje Meursaulta jako świadka wewnętrznego porządku [[n-corp|N Corp.]]: „Z rozmowy z Meursaultem wnioskuję, że w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty”, a „Inkwizytorzy”, których Grzesznicy spotkali, „przynajmniej za czasów, gdy pracował tam Meursault, nie rzucali się w oczy i nie stanowili głównego nurtu”. Z jego słów wynika więc, że sąd nad [[calw|Calw]] jest nowszą i poboczną twarzą firmy, a nie jej codziennością ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
 }}
 
 ## Relacje

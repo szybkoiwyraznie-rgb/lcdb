@@ -70,7 +70,7 @@ W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Zamaluj, Chlapnij, Pociągnięcie pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
+W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-ryoshu|LCB Grzesznik]]. Jej ciosy nazywają się jak ruchy malarza: Zamaluj, Chlapnij, Pociągnięcie pędzla. Przed atakiem zapowiada: „Pokażę, czym jest sztuka”. Dantemu radzi nosić przy sobie zapalniczkę, jeśli chce się z nią trzymać. W porażce mówi: „S.N.Ż.D. Sztuka nie wyszła, ale życie jest długie”.
 }}
 
 {{opracowanie
@@ -127,6 +127,20 @@ Występuje jako „asa w rękawie” drużyny: jej opis, ocenzurowany przez narr
 Traci cierpliwość do liczącego dłużnika: „Gadaj po ludzku, bo będzie P.W.P.P.” — i zaciska dłoń na pochwie miecza ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+W lustrze zjawia się [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południowa Sekcja 6 Stowarzyszenia Seven]]: na pytanie, po co w ogóle siedzi w Seven, odpowiada dwoma słowami — „Nic. Spec.” — i właśnie ta oszczędność zwraca uwagę organizacji, której zasadą jest ‘Asymetria informacji’ ([[stowarzyszenie-seven|Stowarzyszenie Seven]]).
+}}
+
+
+
+### Canto III
+
+{{opracowanie
+Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] zgłasza się po nią [[vergilius|Vergilius]]: „I jeszcze jedno, Ryōshū. Zgaś papierosa, zanim się odezwiesz.” — a ona odpowiada z kamienną miną: „…Nie podnosiłam ręki.” Gdy [[ishmael|Ishmael]] powtarza formułkę do wykucia, grozi jej i urzędnikowi „R.Z.E.Ź.” — bez pośpiechu, jakby to była zwykła uwaga ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Walka z ochroną K Corp. jest dla niej nie do zniesienia, bo tnie na darmo: „Tniesz i tniesz, a rana zrasta się, zanim zdąży porządnie popłynąć krew. Dla Ryōshū nie mogło być gorszej walki.” Odkłada więc miecz i wymachuje samą pochwą „z kwaśną miną, najbardziej udręczoną, jaką u niej kiedykolwiek widziałem”, mamrocząc tylko: „Taak… Bywa i taka sztuka…” ([[pociski-hp|Pociski HP]]).
 
 ## Relacje
 

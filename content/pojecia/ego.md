@@ -42,6 +42,28 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 Objaśnienia spisane dla Kierownika wiążą E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
 }}
 
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #2 - 984.5.28
+
+- W filiach Lobotomy zostało chyba E.G.O, specjalne wyposażenie, którego używano przy zarządzaniu Anomaliami.
+
+- Broń i pancerze E.G.O wydobywa się z Anomalii, którymi zarządzano, i z nich wytwarza, więc ich używanie wiąże się chyba z pewnym ryzykiem i warunkami. Noszone E.G.O chyba mocno wpływa też na nastrój i sposób mówienia.
+
+- Skoro wykorzystują cechy Anomalii, dla nas, którzy jeszcze nieraz będziemy zaglądać do filii Lobotomy, to pewnie bardzo kłopotliwe wyposażenie.
+:::
+}}
+
+{{opracowanie
+Zapiska z 984.5.28 dopowiada to, czego scena nie mówiła: E.G.O zostało w filiach jako „specjalne wyposażenie, którego używano przy zarządzaniu Anomaliami”. Broń i pancerze „wydobywa się z Anomalii, którymi zarządzano, i z nich wytwarza”, więc używanie ich „wiąże się chyba z pewnym ryzykiem i warunkami”, a noszone E.G.O „chyba mocno wpływa też na nastrój i sposób mówienia” ([[anomalie|Anomalie]]; [[lobotomy-corporation|L Corp.]]).
+}}
+
+{{opracowanie
+Dante zapisuje przy tym własny wniosek, który brzmi jak ostrzeżenie dla wyprawy: „Skoro wykorzystują cechy Anomalii, dla nas, którzy jeszcze nieraz będziemy zaglądać do filii Lobotomy, to pewnie bardzo kłopotliwe wyposażenie.” To pierwsze miejsce w kronice, w którym E.G.O ma cenę — nie tylko moc, ale i skutek uboczny ([[filie-l-corp|Filie L Corp.]]; [[dante|Dante]]).
+}}
+
 ## E.G.O Grzeszników
 
 {{opracowanie

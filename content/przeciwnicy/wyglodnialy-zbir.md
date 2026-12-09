@@ -53,7 +53,7 @@ W etapach [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 
 ### Canto III
 
 {{opracowanie
-- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): dochodzi w drugiej potyczce nieproszonych gości przy autobusie.
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[gniazdo-k-corp|Gniazdo K Corp.]]): dochodzi w drugiej potyczce nieproszonych gości przy autobusie.
 }}
 
 ## Nazwa

@@ -46,3 +46,13 @@ Właściciel lombardu nie umie streścić nauki Jurodiwych dokładniej niż „J
 {{opracowanie
 Właściciel ostrzega przed nimi dopiero po tym, jak [[don-quixote|Don Quixote]] powala tingtangowca. Jurodiwi są na razie głosem z okolicy, nie postacią z planu — nikt nie widział ich samych, tylko ich zbirów ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
 }}
+
+## Jurodiwy, któremu płacą
+
+{{opracowanie
+Dalsze losy [[jurodiwi|Jurodiwych]] odchodzą od pierwowzoru jeszcze dalej niż zbirzy po haracze. Założyciel organizacji, [[sonya|Sonya]], nie tylko głosi „Rozbić ucisk i wyzysk, nie dopuścić do gromadzenia bogactwa…” — on przyjmuje zlecenie od [[n-corp|N Corp.]] i rozlicza się z niego przed [[hermann|Hermann]]: „nie wykonałem zadania, które mi pani zleciła”. Jurodiwy z tradycji obnażał możnych i nie miał nad sobą pana; jurodiwy z kroniki obnaża możnych w imieniu możniejszej od siebie. Hermann chwali go przy tym za to, co w oczach jurodiwego byłoby grzechem — „do szczętu wymiotłeś tylu wrogów”. Pada i druga różnica: prawdziwy jurodiwy wyrzeka się dóbr, a ten „spalił wszystkie te pieniądze”, czyli zrobił z łupem to, co robi się z rzeczą bez wartości — dla samego gestu ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+}}
+
+{{model
+Bliskość z pierwowzorem zostaje w słowach i w geście: mowa o uciśnionych, o redystrybucji, o „nowym społeczeństwie”, które trzeba zbudować. Różnica jest w tym, komu się służy i co się z łupem robi. Sonya mówi o sobie jak o kimś, kto „przeszukał tysiące książek, dziesiątki tysięcy dokumentów” i spotykał się „z ludźmi w całym Mieście” — to portret działacza i czytelnika, nie błogosławionego szaleńca, który chodzi boso i mówi przypowieściami. Opowieść nie rozstrzyga, czy Sonya sam nazywa się jurodiwym, czy tylko organizacja nosi tę nazwę.
+}}

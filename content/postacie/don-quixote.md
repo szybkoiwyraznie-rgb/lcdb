@@ -78,7 +78,7 @@ Gdy [[charon|Charon]] mówi, że prowadzi autobus „tam, dokąd wiedzie serce�
 }}
 
 {{opracowanie
-W tej części drogi poznajemy jej pierwszą Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i cieszy się, że ma „zadatki na wielką Fikserkę”. Rodion, która nazywa ją smarkulą, występuje w nich jako „Panna Rodia”, która „wyszukała wyborną gospodę”.
+W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-don-quixote|LCB Grzesznik]]. Jej słowa pokazują wielbicielkę [[fikserzy|Fikserów]], która zbiera ich „edycje limitowane” i rozdaje przypinki. Wyrusza z okrzykiem „Naprzód, Rosynancie!” i cieszy się, że ma „zadatki na wielką Fikserkę”. Rodion, która nazywa ją smarkulą, występuje w nich jako „Panna Rodia”, która „wyszukała wyborną gospodę”.
 }}
 
 {{opracowanie
@@ -115,6 +115,40 @@ W kasynie zachwyca się automatami („C-cóż to za błyskające machiny?”) i
 {{opracowanie
 Rzuca wyzwanie: „Jeśli o taniec idzie, jam gotowa dać wam lekcję!” — i zostaje odrzucona: „Ta się nie nada”, „W jej ruchach nie ma szczerości”, „Taniec to okno duszy.” Kwituje: „…Wyście, zaiste, nieco nieokrzesani.” ([[sublimacja|Sublimacja]]).
 }}
+{{opracowanie
+W lustrze zjawia się [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]: rekrutka, której „ani razu nie poddano ‘szkoleniu’”, a jednak „od razu tak zatraciła się w doktrynie”, że Młoty z długim stażem zamierają. Jej marzenie sprzed zbroi brzmi jak zdanie z ulubionych opowieści: „Gdyby gdzieś w Mieście istniał sąd, chciałaby spuszczać na zło młot sprawiedliwości… sędziowski młotek.” ([[n-corp|N Corp.]]; [[dzierzaca|Dzierżąca]]).
+}}
+
+
+
+### Canto III
+
+{{opracowanie
+Ręka podniesiona na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie opada, dopóki [[vergilius|Vergilius]] nie ustąpi: „…Dobrze, Don Quixote. O co chodzi?” Jej pytanie jest jedynym, które prócz praktyki dotyczy świata — „Czemuż służy owa szklana ściana?” — a odpowiedź Rodion i przewodnika nie zadowala jej ani trochę ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
+
+{{opracowanie
+Cenę swojego gestu płaci pierwsza i dosłownie: w chwili, gdy [[faust|Faust]] tłumaczy, co znaczy naruszyć Tabu Skrzydła, „Rozległ się huk i Don Quixote rozpadła się na kilka kawałków.” Dzieje się to w środku zdania o likwidacji bez ostrzegawczego strzału — rycerka, która chciała uwolnić cudzy tłum, sama zostaje rozebrana na części ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]; [[don-kichot|Don Kichot]]).
+}}
+
+{{opracowanie
+Po reedukacji w etapie 3-8 podchodzi do [[siegfried|Siegfrieda]] „cała roztrzęsiona” — mimo że ten przed chwilą posiekał ją na kawałki — i wyznaje: „Fa-fa-fa-fa-fanką twą jestem! Zbieram wszystkie twoje figurki! Co prawda nie limitowane… Ale marzę, by zostać równie wspaniałym Fikserem jak ty!” Autograf, który dostaje, gładzi potem „z najszczęśliwszą miną na świecie”, prosząc [[dante|Dantego]], by uszczypnął ją w policzek ([[proba-sil|Próba sił]]; [[autograf|Autograf]]).
+}}
+
+{{opracowanie
+Wieść o „głąbach, które zrobiły awanturę na kontroli granicznej”, przyjmuje ze spuszczoną głową: „…W-wieść, jak widać, szybko się niesie. Niczym… Rosynant.” Narrator nie rozstrzyga, czy wstydzi się kłopotów, które sprawiła innym, czy „wstydziła się z radości, że wieść o nich się rozeszła” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Etap 3-9 to jej rachunek za awanturę. W [[mephistopheles|autobusie]] zostaje sama w przejściu, gdy reszta „po cichu rozpełzła się na swoje miejsca”, a na żądanie wyjaśnień odpowiada od razu powodem, nie przeprosinami („Jam… nie mogła obojętnie minąć uciskanych słabych, przeto-”) — i słyszy „Nie. Źle.” [[vergilius|Vergilius]] wylicza trzy poprzednie szaleństwa i żąda „przepraszam” oraz planu, a gdy rycerka broni się, że „przecie od początku żądasz z góry ustalonej odpowiedzi”, słyszy, że „firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz” ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. Vergilius chwyta ją za kołnierz i pyta, czy pamięta „dzień, w którym przyjmowano cię do firmy”, przypominając „umowę, którą zawarliśmy tamtego dnia” — i mówi do niej per „pani Don Quixote”. Jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”, a ona, patrząc w nie, „po chwili bez słowa tylko kiwnęła głową”. Po tej scenie „zawsze dumna i rozpromieniona” rycerka „zwiesza nos na kwintę i podkula ogon” — jedno zdanie wystarczyło, żeby uciąć jej zapędy ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
 
 ## Relacje
 
@@ -128,6 +162,10 @@ Rzuca wyzwanie: „Jeśli o taniec idzie, jam gotowa dać wam lekcję!” — i 
 
 {{opracowanie
 **[[ryoshu|Ryōshū]].** Jedyna, na którą Don Quixote rzuciła się z wyrokiem w imię sprawiedliwości — i za to sama została ukarana.
+}}
+
+{{opracowanie
+**[[sinclair|Sinclair]].** W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
 }}
 
 ## Pierwowzór

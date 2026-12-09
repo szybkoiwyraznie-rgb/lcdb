@@ -1,14 +1,17 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-import { zbudujSiecPowiazan, kwerendaPowiazan, WYZWISKA_POWIAZAN, GLEBOKOSC_KWERENDY } from '../src/lcdb/kwerenda.js';
+import {
+  zbudujSiecPowiazan, kwerendaPowiazan, czlonkowieBezWzmianki, powiazaniaBezWzmianki,
+  WYZWISKA_POWIAZAN, GLEBOKOSC_KWERENDY,
+} from '../src/lcdb/kwerenda.js';
 
 /** Karta testowa: tylko slug, typ, tytuł, wybrane pola-relacji i ciało. */
 function karta(slug, typ, tresc = '', pola = {}) {
   return { slug, typ, tytul: slug, body: tresc, ...pola };
 }
 
-test('sieć biegnie od karty do tego, o czym karta deklaruje, że jest — nie w stronę zwrotną', () => {
+test('sieć biegnie od karty do tego, o czym karta deklaruje, że jest — poza członkostwem, które działa w obie strony', () => {
   const strony = [
     karta('a', 'pojecie', 'Narracja o [[b|B]], hipoteza osobno.', { postacie: ['c'] }),
     karta('b', 'postac', '', { frakcje: ['a'] }),
@@ -19,13 +22,30 @@ test('sieć biegnie od karty do tego, o czym karta deklaruje, że jest — nie w
   const { deklaruje, roszczenia } = zbudujSiecPowiazan(strony);
   // a deklaruje c polem-relacji; wikilink narracyjny z opracowania NIE buduje krawędzi
   assert.deepEqual([...deklaruje.get('a')], ['c']);
-  // b deklaruje a swoją frakcją (b→a); zwrotnie a NIE dostaje b — nawigacja nie wchodzi do sieci
+  // b deklaruje a swoją frakcją (b→a); „a” nie jest frakcją, więc symetria członkostwa
+  // (ADR 0036) jej nie dotyczy i krawędź zwrotna nie powstaje
   assert.deepEqual([...deklaruje.get('b')], ['a']);
   assert.deepEqual([...deklaruje.get('c')], ['d']);
+  // d jest frakcją, więc członkostwo c działa w obie strony: karta frakcji musi wiedzieć
+  // o swoim członku, inaczej nowa Tożsamość ginie jej z oczu
+  assert.deepEqual([...deklaruje.get('d')], ['c']);
   assert.deepEqual([...deklaruje.get('e')], []);
   assert.ok(!deklaruje.has('nieistniejacy'));
   // bez bloków hipotez nikt o nikim nie roszczy
   assert.ok([...roszczenia.values()].every((r) => r.size === 0));
+});
+
+test('zmiana karty frakcji wciąga na listę jej członków, a zmiana członka — jego frakcję', () => {
+  const strony = [
+    karta('frakcja-x', 'frakcja', '', { postacie: ['czlonek'] }),
+    karta('czlonek', 'tozsamosc', '', { frakcje: ['frakcja-x'] }),
+    karta('obcy', 'postac'),
+  ];
+  assert.deepEqual(kwerendaPowiazan(strony, ['czlonek'], {}).map((w) => w.slug).sort(), ['czlonek', 'frakcja-x']);
+  assert.deepEqual(kwerendaPowiazan(strony, ['frakcja-x'], {}).map((w) => w.slug).sort(), ['czlonek', 'frakcja-x']);
+  // pole inne niż frakcja zostaje skierowane: miejsce nie ściąga z powrotem karty, która je wymienia
+  const kierunek = [karta('miejsce-y', 'miejsce'), karta('karta-z', 'postac', '', { miejsca: ['miejsce-y'] })];
+  assert.deepEqual(kwerendaPowiazan(kierunek, ['miejsce-y'], {}).map((w) => w.slug), ['miejsce-y']);
 });
 
 test('wikilink z bloku hipotez {{model}} buduje krawędź w obie strony — twierdzenie karty o [[x]]', () => {
@@ -103,4 +123,36 @@ test('wielokrotne zmiany łączą się w jedną listę bez duplikatów; domyśln
   // zmieniony slug bez karty w content/ jest pomijany
   const puste = kwerendaPowiazan(strony, ['a', 'zespol'], {});
   assert.ok(puste.every((w) => w.slug !== 'zespol'));
+});
+
+test('karta frakcji dostaje na liście nazwy członków, których nie wymienia w treści', () => {
+  const strony = [
+    karta('frakcja-x', 'frakcja', 'Mówi o [[czlonek-a|A]], a o B milczy.', { postacie: ['czlonek-a'] }),
+    karta('czlonek-a', 'tozsamosc', '', { frakcje: ['frakcja-x'] }),
+    karta('czlonek-b', 'tozsamosc', '', { frakcje: ['frakcja-x'] }),
+    karta('przechodzien', 'postac', '', { frakcje: ['inna-frakcja'] }),
+  ];
+  assert.deepEqual(czlonkowieBezWzmianki(strony[0], strony).map((c) => c.slug), ['czlonek-b']);
+  // lista trafia do wpisu kwerendy, żeby przegląd wiedział, czego szukać — nie tylko że węzeł istnieje
+  const wpis = kwerendaPowiazan(strony, ['frakcja-x'], {}).find((w) => w.slug === 'frakcja-x');
+  assert.deepEqual(wpis.brakujacyCzlonkowie.map((c) => c.slug), ['czlonek-b']);
+  // karta bez członków bez wzmianki nie dostaje pola (audyt zostaje czysty)
+  const pelna = [{ ...strony[0], body: '[[czlonek-a]] i [[czlonek-b]]' }, ...strony.slice(1)];
+  assert.deepEqual(czlonkowieBezWzmianki(pelna[0], pelna), []);
+});
+
+test('karta, która deklaruje przynależność polem, musi ją wymienić w treści', () => {
+  const strony = [
+    karta('miejsce-a', 'miejsce', 'Bez słowa o okolicy.', { frakcje: ['frakcja-x'], dzielnice: ['dzielnica-y'] }),
+    karta('frakcja-x', 'frakcja'),
+    karta('dzielnica-y', 'dzielnica'),
+    karta('miejsce-b', 'miejsce', 'Leży w [[dzielnica-y|dzielnicy]] i należy do [[frakcja-x|firmy]].', { frakcje: ['frakcja-x'], dzielnice: ['dzielnica-y'] }),
+  ];
+  assert.deepEqual(powiazaniaBezWzmianki(strony[0], strony).map((p) => `${p.pole}:${p.slug}`).sort(),
+    ['dzielnice:dzielnica-y', 'frakcje:frakcja-x']);
+  assert.deepEqual(powiazaniaBezWzmianki(strony[3], strony), []);
+  // karty przeciwników i Postaci wymieniają frakcje i dzielnice jak spis, nie jak własną
+  // przynależność — kontrola ich nie dotyczy
+  const nawigacja = [karta('przeciwnik-a', 'przeciwnik', 'Bez wyliczanki.', { frakcje: ['frakcja-x'] }), strony[1]];
+  assert.deepEqual(powiazaniaBezWzmianki(nawigacja[0], nawigacja), []);
 });

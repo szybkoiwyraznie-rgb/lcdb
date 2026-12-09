@@ -27,10 +27,15 @@ W lombardzie na [[ulica-lombardow|Ulicy Lombardów]] gang pokazuje się w prakty
 Kolejne starcia prowadzą drużynę z Ulicy Lombardów przez boczne Zaułki aż pod [[wieza-samochodow|wieżę z aut]] — złomowisko zostawionych przez hazardzistów samochodów, na których handlu gang Tingtang wybił się w okolicy. Pod drzwiami kasyna [[szef-gangu-tingtang|Szef gangu Tingtang]] próbuje odgadnąć, kto przysłał intruzów („Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…”), po czym przegrywa starcie wraz ze swoimi ludźmi ([[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcem, który chciał być groźny]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowcem nielubiącym fasoli]] i [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowcem z wiejskim akcentem]]). Grzesznicy odbierają im koszule jako przebranie oraz Kanister życzeń ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]; [[wejscie-do-kasyna|Wejście do kasyna]]; [[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy gang Habanero i Rzeźnicy należą do czterech Syndykatów, które wspólnie wylicytowały kasyno?"
-[[saude|Saude]] wyjaśnia na [[ulica-lombardow|Ulicy Lombardów]], że w turnieju na najwyższym piętrze biorą udział „cztery Syndykaty, które wspólnie wylicytowały kasyno” ([[plan-na-lyzeczce|Plan na łyżeczce]]), a pod samym wejściem do budynku [[szef-gangu-tingtang|Szef gangu Tingtang]] odruchowo sprawdza stroje intruzów pod kątem dwóch konkretnych grup: „Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…” ([[koszule-tingtangowcow|Koszule tingtangowców]]). Skoro pilnuje progów kasyna tuż przed rozstrzygającą grą, najpewniej wypatruje właśnie współwłaścicieli i rywali z licytacji — choć mogą to być także mniejsze bandy ścierające się z tingtangowcami o teren w Zaułkach.
+{{model pewnosc=75 pytanie="Kim są gang Habanero i Rzeźnicy, których szef Tingtang wymienia pod drzwiami kasyna?"
+[[szef-gangu-tingtang|Szef gangu Tingtang]] odruchowo sprawdza stroje intruzów pod kątem dwóch nazw: „Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…” ([[koszule-tingtangowcow|Koszule tingtangowców]]). Nie mogą to być pozostali licytanci: tych czworo wylicza [[aida|Aida]] po imieniu — [[sonya|Sonya]], ona sama, [[ekipa-tieqiu|Ekipa Tieqiu]] i pełnomocniczka Tingtangów ([[rola-szefa|Rola szefa]]). Habanero i Rzeźnicy to więc sąsiedzi z tej samej ulicy, których szef zna na tyle dobrze, by odróżnić ich po ubraniu — mniejsze bandy Zaułków, z którymi Tingtangowie dzielą teren. Opowieść nie mówi o nich nic więcej i żadna z tych nazw nie wraca.
 }}
-
 {{opracowanie
 Winda pod kasynem dopowiada, skąd u niego pewność: „Szef gangu Tingtang ma przecież maszynę do wydobywania Moc Życzeń.” — maszynę, na którą [[rodion|Rodion]] stroiła cały plan z naklejką ([[moc-zyczen|Moc Życzeń]]; [[kawalek-papieru|Kawałek papieru]]).
+}}
+
+## Gdzie działa
+
+{{opracowanie
+Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}

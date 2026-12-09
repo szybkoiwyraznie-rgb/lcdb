@@ -21,3 +21,9 @@ Robocze miano trójki zabójców — [[pantera|Pantery]], [[lew|Lwa]] i [[wilk|W
 {{opracowanie
 Ponad trójką stoi „mistrzyni”. Wilk przypomina: „Mamy trzymać się jej nauk”, a Lew wyjaśnia, że jej zamiar mieści się w granicach [[tabu-miasta|Tabu Miasta]]. Polecenia są więc przekazywane z góry, a trójka dba o to, by robota nie wyszła poza dozwolone ramy.
 }}
+
+## Gdzie działają
+
+{{opracowanie
+Zwierzęta wybrały [[ciemny-las|ciemny las]] na skraju [[dystrykt-4|Dystryktu 4]], bo „tu nikt nie przychodzi i nikt nas nie zobaczy”. Ich pani wysyła je na autobus, który właśnie tamtędy przejeżdża ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]).
+}}

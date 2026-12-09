@@ -51,3 +51,19 @@ Najwyraźniej Gniazda toczyły kiedyś ze sobą wojny.
 {{opracowanie
 Dante spisuje pierwszą lekcję geografii: „Miasto dzieli się na wiele obszarów, a każdy z nich zawsze dzieli się na Gniazdo i Zaułki.” Gniazdo to „w praktyce miejsce, którym zarządza i które chroni wielka korporacja zwana Skrzydłem, de facto gospodarz całego obszaru”, a „Na Zaułki Skrzydło nie ma chyba aż takiego wpływu. Chyba?” — niepewność zostaje na karcie razem z nim ([[skrzydla|Skrzydło]]; [[zaulki|Zaułki]]). Wpis kończy pytanie o samego siebie: „Raz zapytałem Vergiliusa, czy pochodzę z Gniazda, czy z Zaułków, ale mnie zignorował.” — ([[vergilius|Vergilius]]; [[dante|Dante]]).
 }}
+
+{{dostawa
+:::zapis
+- Chyba tak nazywa się miejsca, które pełnią w Mieście rolę centrów.
+
+- Miasto dzieli się na wiele obszarów, a każdy z nich zawsze dzieli się na Gniazdo i Zaułki.
+
+- Gniazdo to w praktyce miejsce, którym zarządza i które chroni wielka korporacja zwana Skrzydłem, de facto gospodarz całego obszaru. Na Zaułki Skrzydło nie ma chyba aż takiego wpływu. Chyba?
+
+- Raz zapytałem Vergiliusa, czy pochodzę z Gniazda, czy z Zaułków, ale mnie zignorował.
+:::
+}}
+
+{{opracowanie
+Ten sam wpis przybywa do notatek Dantego drugi raz, w porządku, w którym hasła układają się w mały słownik Miasta: [[syndykaty|Syndykaty]], [[zaulki|Zaułki]], [[technologia|Technologia Miasta]]. Nic w nim nie zmienia wcześniejszego odczytania — Dante notuje więc własną lekturę kilka razy, dla porządku, a nie dla nowych faktów ([[code-purple|Code Purple]]).
+}}

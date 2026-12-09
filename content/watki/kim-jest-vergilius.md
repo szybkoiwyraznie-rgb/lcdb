@@ -4,10 +4,10 @@ slug: kim-jest-vergilius
 tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, kontrola]
+postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, k-corp]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]
@@ -49,8 +49,8 @@ W autobusie to już nie jest pytanie. Mężczyzna przedstawia się jako Vergiliu
 Nowe pytania dotyczą jego pozycji. Nie należy do Grzeszników — nie słyszy Dantego, a Faust wyraźnie odróżnia „wszystkich”, do których Dante może mówić, od niego. Wie, czym jest Piekło i skarb, ale mówi o nich tylko tyle, ile uważa za stosowne.
 }}
 
-{{model pewnosc=65 pytanie="Czy Vergilius prowadzi wyprawę w imieniu Limbus Company?"
-Vergilius decyduje, dokąd jedzie autobus z Grzesznikami firmy, i to on wyznacza cel: skarb u kresu Piekła. Gdy Faust obiecuje Dantemu wyrycie Aspektu, on mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Z Faust rozmawia jak ze współpracowniczką — „Odmowy nie było w planie” — a przewodników sprowadził sam: „Specjalnie załatwiłem wam nawet przewodników”. Plan, którym zarządza, jest więc planem wyprawy. Opowieść nie mówi jednak wprost, w czyim imieniu działa: nie jest Grzesznikiem, nie słyszy Dantego, a swoich zleceniodawców nie nazywa.
+{{model pewnosc=70 pytanie="Czy Vergilius prowadzi wyprawę w imieniu Limbus Company?"
+Vergilius decyduje, dokąd jedzie autobus z Grzesznikami firmy, i to on wyznacza cel: skarb u kresu Piekła. Gdy Faust obiecuje Dantemu wyrycie Aspektu, on mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Z Faust rozmawia jak ze współpracowniczką — „Odmowy nie było w planie” — a przewodników sprowadził sam: „Specjalnie załatwiłem wam nawet przewodników”. Plan, którym zarządza, jest więc planem wyprawy. Opowieść nie mówi jednak wprost, w czyim imieniu działa: nie jest Grzesznikiem, nie słyszy Dantego, a swoich zleceniodawców nie nazywa. Etap 3-9 pokazuje, że ma też władzę nad umowami Grzeszników z firmą — mówi o „umowie, którą zawarliśmy tamtego dnia”, a firma ma „gotową odpowiedź” na każde pytanie ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
 
 ## Przewodnik
@@ -71,6 +71,20 @@ W Etapie 1-1 Vergilius pokazuje, czego boją się Grzesznicy. Ci sami ludzie, kt
 W lesie [[pantera|Pantera]] rozpoznała go po przydomku, Szkarłatne Spojrzenie, i zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). W Etapie 1-9 ten sam przydomek pada z ust [[hopkins|Hopkinsa]], Fiksera ósmego stopnia, który wiele słyszał o Vergiliusie i uważa poznanie go za „zaszczyt” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przydomek znają więc nie tylko zabójcy, lecz także [[fikserzy|Fikserzy]], a dla nich to sława. Vergilius sam sprowadził przewodników: „Specjalnie załatwiłem wam nawet przewodników”. Ma więc znajomości w świecie Fikserów. Sam o sobie mówi tylko tyle, że gdyby zszedł z Grzesznikami do filii, byłaby to dla nich „wycieczka krajoznawcza”. Za co jest sławny, opowieść wciąż nie mówi.
 }}
 
+## Fikser niezależny
+
+{{opracowanie
+Etap 3-8 daje pierwsze wyjaśnienie, na czym polega jego pozycja w fachu — i mówi to [[faust|Faust]]: „Pan Vergilius natomiast dążył do tego, by Fikserzy pozostali niezależni. Uważał, że gdy Fikser podporządkuje się jakiejś wpływowej sile, traci nawet te minimalne wartości, których powinien strzec. Wobec możnych jest bowiem surowszy niż ktokolwiek inny.” ([[proba-sil|Próba sił]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+W tym samym spotkaniu widać, jak ta zasada wygląda w rozmowie. [[siegfried|Siegfried]], Fikser „na pensji u Skrzydła”, zagaduje go jak kolegę z „Klubu Znamienitych Fikserów z Gniazd” i wylicza „kilkadziesiąt” zaproszeń, na co dostaje: „Zmieniłem adres. A poza tym nie mam czasu wiernie merdać ogonem jak ty.” Vergilius nie kryje się ze swoją oceną, nawet gdy rozmówca jest silniejszy i właśnie wyleczył Grzeszników z bólu ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
+}}
+
+{{opracowanie
+Złość nie znika po zniknięciu Siegfrieda. Wracając pierwszy do autobusu, zostawia plecy, „z których dało się wyczytać złość” — choć to nie on został posiekany na kawałki i nie on musiał żebrać o zgodę na przejazd ([[autograf|Autograf]]).
+}}
+
 ## Jedyny, z kim da się porozmawiać
 
 {{opracowanie
@@ -87,3 +101,12 @@ Dante spisuje to, co usłyszał od Tożsamości z Lustra: „Jest też chyba oso
 Trzy niezależne źródła idą razem: Pantera zna przydomek i nie podejmuje walki, Hopkins — Fikser 8. stopnia — uważa poznanie go za zaszczyt, Don Quixote łączy przydomek z tytułem Barwnego Fiksera, a teraz Dante notuje z Lustra, że Barwny Fikser to osobna ranga i że Vergiliusa nazywają Szkarłatnym Spojrzeniem. „Musi być naprawdę świetny, a do tego sławny” — brzmi jak potwierdzenie tego, co widać w działaniu. Niepewność zostaje jedynie w słowach Dantego („podobno”, „chyba”).
 }}
 
+## Umowa z tamtego dnia
+
+{{opracowanie
+Trzecia Pieśń kończy się sceną, w której Vergilius pokazuje, po co jest przewodnikiem. Po powrocie do autobusu wymierza karę [[don-quixote|Don Quixote]] — i robi to publicznie, bez podniesionego głosu: „Kazałem ci się tłumaczyć, a nie bronić swoich przekonań.” Gdy rycerka próbuje się jeszcze bronić, chwyta ją za kołnierz i pyta, czy pamięta „dzień, w którym przyjmowano cię do firmy”, a potem mówi o „umowie, którą zawarliśmy tamtego dnia” ([[rachunek-za-awanture|Rachunek za awanturę]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+W tym momencie jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle” — ta sama czerwień, którą znali zabójcy w lesie i którą boją się Grzesznicy. Do tego dochodzi zdanie o firmie: „Firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz.” Wychodzi z tego obraz człowieka, który nie tylko prowadzi wyprawę, ale też pilnuje umowy łączącej Grzeszników z firmą — i to ona daje mu władzę większą niż sama groźba ([[umowa-grzesznikow|Umowa z tamtego dnia]]; [[zasada-pierwsza|Zasada pierwsza]]).
+}}

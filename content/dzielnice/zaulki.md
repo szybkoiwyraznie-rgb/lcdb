@@ -59,3 +59,26 @@ W Etapie 1-8 w Zaułkach Dystryktu 4 stoją „żołnierze z robaczymi głowami�
 W [[dystrykt-10|Dystrykcie 10]] [[saude|Saude]] wykłada [[sinclair|Sinclairowi]] twardą zasadę tutejszych ulic: „Zaułki mają własne prawa, które splatają się w jedną gęstą sieć, i tak to wszystko się kręci, tak się składa.”, dodając, że „tacy obcy jak my” nieudolnym wtrącaniem się tylko zwrócą na siebie uwagę. Na [[ulica-lombardow|Ulicy Lombardów]] kupcy płacą opłatę za miejsce lokalnym Syndykatom takim jak [[gang-tingtang|gang Tingtang]], z obawą spoglądają na nasyłających zbirów [[jurodiwi|Jurodiwych]], a na sygnał o bójce zamykają drzwi jeden po drugim; dalej, pod samym kasynem, wznosi się [[wieza-samochodow|wieża z aut]] pozostawionych przez spłukanych hazardzistów ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]; [[zemsta-tingtangowcow|Zemsta Tingtangowców]]; [[wejscie-do-kasyna|Wejście do kasyna]]).
 }}
 
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+## Zaułki
+
+### Zapiski #1 - 984.4.23
+
+- Chyba wszystkie obszary poza Gniazdem, czyli poza terenem Skrzydła.
+
+Mieszkają tu głównie ci, których nie stać na życie w Gnieździe.
+
+- “Zaułki” to tylko nazwa: w środku ciasno upchnięto wszelkiej maści restauracje, firmy, osiedla, szkoły, kursy i tak dalej.
+
+Ale, jak przystało na zaułki, wszędzie są tak samo kręte, tak samo poplątane i tak samo ponure.
+
+Ciekawe, że w jakich Zaułkach bym nie był (a byłem raptem w trzech), granica między Zaułkami a Gniazdem jest wyraźna.
+:::
+}}
+
+{{opracowanie
+Dante porządkuje granicę od drugiej strony: „Chyba wszystkie obszary poza Gniazdem, czyli poza terenem Skrzydła.” — i dodaje, kto tam mieszka: „Mieszkają tu głównie ci, których nie stać na życie w Gnieździe.” Nazwa nic nie obiecuje: „»Zaułki« to tylko nazwa: w środku ciasno upchnięto wszelkiej maści restauracje, firmy, osiedla, szkoły, kursy i tak dalej.” — a „wszędzie są tak samo kręte, tak samo poplątane i tak samo ponure”. Najciekawsza jest jednak obserwacja z podróży: „w jakich Zaułkach bym nie był (a byłem raptem w trzech), granica między Zaułkami a Gniazdem jest wyraźna” ([[gniazda|Gniazda]]; [[skrzydla|Skrzydła]]).
+}}

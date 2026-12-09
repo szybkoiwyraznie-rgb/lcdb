@@ -21,6 +21,8 @@ Skrócona ściąga techniczna dla sesji pracujących w repozytorium `lcdb`. Szer
 npm test                                           # Uruchamia równolegle wszystkie zestawy test/*.test.js
 npm run zapis                                      # Sprawdza dosłowność :::zapis i pokrycie rozgrywka/zapisy/
 npm run dostawa -- /tmp/lc/<plik> [--zapisz]          # Rozdziela dostawę mieszaną na archiwa według treści sekcji (ADR 0020)
+npm run kwerenda -- --od <commit> [--zapisz <plik>] # Kwerenda powiązań po dostawie; `--sprawdz <plik>` domyka audyt (ADR 0033)
+npm run przyszlosc [-- --sprawdz]                  # Spis wpisów wyprzedzających opowieść; bramka, czy któryś nie wszedł do kart (ADR 0034)
 npm run dlugosc [-- --wszystko]                    # Raport długości stron i sekcji względem progów (ADR 0027)
 npm run build                                      # Buduje powłokę dist/index.html + dist/data/*.json
 npm run build:single -- --out dist/jeden-plik.html # Buduje jednoplikowe archiwum offline (tryb calosc)

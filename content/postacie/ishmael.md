@@ -122,7 +122,7 @@ W [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] nie rozumie, co widzi: „S
 }}
 
 {{opracowanie
-W tej części drogi przybiera pierwszą Tożsamość, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
+W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-ishmael|LCB Grzesznik]]. Przedstawia się w niej tak jak w autobusie: „Mówcie mi Ishmael”, a o pokonanym wrogu mówi: „Wróg rozbity o rafy”.
 }}
 
 
@@ -188,6 +188,28 @@ Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli
 Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” — wysyła go w stronę czegoś jeszcze zimniejszego, choć opowieść nie mówi, dokąd ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
+
+
+### Canto III
+
+{{opracowanie
+Na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] nerwy robią z niej przewodniczkę: mówi szybciej, zadaje coraz więcej pytań („Pana Dantego przecież nikt tam nie zrozumie, to co wtedy?”), a potem odpowiada za [[vergilius|Vergiliusa]] i klasyfikuje zegarową głowę Kierownika: „nie jako broń, tylko jako proteza, więc przeszłaby nawet na wizie turystycznej. Mimo że ma moc wskrzeszania.” Dante czyta to jako pokłosie kasyna — „skoro ja, któremu ufała, okazałem się takim gamoniem, sama musi brać sprawy w swoje ręce” ([[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Widzi więcej niż inni i mówi o tym pierwsza: „Chyba coś się tam stało.” — „ktoś chyba naruszył Tabu Skrzydła”. Na drwinę [[heathcliff|Heathcliffa]] odpowiada tylko „…Drwisz ze mnie?”, a gdy [[don-quixote|Don Quixote]] wywołuje alarm, kwituje plan Heathcliffa trzeźwo: „Nie sądzę, żeby to wiele zmieniło.” ([[tabu-miasta|Tabu Miasta]]).
+
+{{opracowanie
+W etapie 3-4 to ona przytrzymuje przewodnika przy słowie: „Przecież przed chwilą pan mówił, że idzie z nami, bo sam Kierownik nie wystarczy?!” — i słyszy w odpowiedzi, że odpowiedzialność to nie udział. Kiedy [[don-quixote|Don Quixote]] rozsypuje się na kawałki, a strażnicy zaciskają krąg, Ishmael nie ma już nic do dodania ([[tabu|Tabu]]).
+}}
+
+{{opracowanie
+W etapie 3-10 tłumaczy Grzesznikom, czym różni się Gniazdo od Zaułków: „Między Gniazdami a Zaułkami jest przepaść. A do tego każde Gniazdo ma własną kulturę i historię.” Na drodze do [[calw|Calw]] rozbiera też język przeciwnika — „N Corp… Ależ zawile mówicie, że pracujecie dla Nagel und Hammer.” ([[wjazd-do-calw|Wjazd do Calw]]; [[wojna-gniazd|Wojna Gniazd]]).
+}}
+
+{{opracowanie
+W etapie 3-16 Ishmael przejmuje planowanie po walce: „Jeśli będziemy się poruszać po cichu, przemkniemy niezauważeni przez pozostałych Inkwizytorów.” To zdanie stawia ją w roli tej, która wie, jak przejść przez miasto pełne Młotów — tak samo jak wtedy, gdy pierwsza rozpoznawała ruiny filii ([[odwaga|Odwaga]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+}}
 
 ## Relacje
 

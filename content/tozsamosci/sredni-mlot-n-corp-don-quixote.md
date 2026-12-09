@@ -6,7 +6,7 @@ grzesznik: don-quixote
 frakcje: [n-corp]
 kolejnosc: 2
 zapis: rozgrywka/zapisy/2026-12-05-099-sredni-mlot-n-corp-don-quixote-tozsamosc.md
-streszczenie: "Tożsamość Don Quixote — Średni Młot N Corp., która „ani razu nie poddano jej ‘szkoleniu’” i „ani razu nie tknęła konserwy”, a mimo to najbardziej z wszystkich zatraciła się w doktrynie oczyszczania: młotem, gwoździami i słowami Dzierżącej."
+streszczenie: "Tożsamość Don Quixote — Średni Młot N Corp., która „ani razu nie poddano jej ‘szkoleniu’” i „ani razu nie tknęła konserwy”, a mimo to najbardziej z wszystkich zatraciła się w doktrynie oczyszczania [[nagel-und-hammer|Nagel und Hammer]]: młotem, gwoździami i słowami Dzierżącej."
 pojecia: [tozsamosci, dzierzaca, lustro]
 utworzono: 2026-12-05
 ---
@@ -124,6 +124,10 @@ Podobno najstraszniejsi są ci, którzy wierzą, że zawsze mają rację…
 No tak, pewnie coś w tym jest.
 Kto wie, może Don Quixote po prostu chciała wierzyć tylko w to, w co chciała wierzyć.
 :::
+}}
+
+{{opracowanie
+Sama historia zapowiada marzenie sprzed zbroi: „Don Quixote miała marzenie, jeszcze zanim przywdziała ciężką zbroję oblepioną zakrzepłą krwią. Gdyby gdzieś w Mieście istniał sąd, chciałaby spuszczać na zło młot sprawiedliwości… sędziowski młotek.” Do tego dochodzi „wielki talent do czytania w skupieniu” — i nawyk, że „gdy w nic się akurat nie wpatruje, gada bez przerwy”. W obozie widać, co z tego wyrosło: nie ma sądu, więc sąd wydaje ona, a między jednym rozkazem a drugim odpoczynek nazywa „owocemnym”, bo pozwala „chłonąć słowa Dzierżącej”. Zapytana o buty, nie zdejmuje ich, bo pod pancerzem nosi trampki — „Mówi, że to jej towarzysze w wymierzaniu sprawiedliwości.” Dwa Młoty z długim stażem patrzą za nią i nie mają odpowiedzi: „Nigdy dotąd nie widzieli rekruta, który bez szkolenia i bez dni spędzonych na jedzeniu konserw z doświadczeniem od razu tak zatraciłby się w doktrynie. Pewnie ich to zmroziło.” Sąd, którego nie było w Mieście, stoi więc w jednej głowie — i to wystarcza, żeby „wszystkie rany i hałasy świata zgromadziły się w tym jednym miejscu”.
 }}
 
 {{opracowanie

@@ -90,6 +90,31 @@ test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istni
   }
 });
 
+test('każda Tożsamość deklaruje frakcję, która wymienia ją na swojej karcie', () => {
+  const { dane } = przygotujPelneDane();
+  const frakcje = new Set(Object.values(dane.strony).filter((s) => s.typ === 'frakcja').map((f) => f.slug));
+  // Wiki w treści renderują się jako <a class="wikilink" data-slug="…">; tekstyStron ma już zdjęte znaczniki,
+  // więc szukamy w HTML-u kart frakcji.
+  const htmlKarty = (slug) => {
+    const strona = dane.strony[slug] ?? {};
+    const czesci = strona.boksy ?? strona.sekcje ?? [];
+    return czesci.map((b) => b.html ?? '').join(' ');
+  };
+  const brak = [];
+  for (const t of Object.values(dane.strony)) {
+    if (t.typ !== 'tozsamosc') continue;
+    for (const slugFrakcji of t.frakcje ?? []) {
+      if (!frakcje.has(slugFrakcji)) continue; // martwy slug łapie build
+      const html = htmlKarty(slugFrakcji);
+      // Wiki renderują się jako <a href="#/<typ>/<slug>">; typ bierzemy z indeksu strony docelowej.
+      const typ = dane.strony[t.slug]?.typ;
+      const href = hrefDlaSlug(t.slug, typ);
+      if (!html.includes(`href="${href}"`)) brak.push(`${t.slug} → ${slugFrakcji}`);
+    }
+  }
+  assert.deepEqual(brak, []);
+});
+
 test('wpisy historii interpretacji z polem poprzednio są widoczne na wyrenderowanej karcie', () => {
   const { dane } = przygotujPelneDane();
   const zRewizja = Object.values(dane.strony).filter(

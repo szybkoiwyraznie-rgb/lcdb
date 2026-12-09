@@ -1,0 +1,63 @@
+---
+typ: frakcja
+slug: stowarzyszenie-zwei
+tytul: Stowarzyszenie Zwei
+rodzaj: stowarzyszenie
+skrot: Zwei
+postacie: [don-quixote, sinclair, ishmael]
+watki: [kim-jest-vergilius]
+pojecia: [stowarzyszenia-i-biura, fikserzy, tozsamosci]
+tagi: [fikserzy, miasto, luster]
+utworzono: 2026-12-08
+---
+
+## Opis
+
+{{opracowanie
+Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]] Miasta — organizacji, którym „sprawy dziejące się w Mieście przydziela się zgodnie z ich specjalnością”, a one rozdzielają je między [[fikserzy|Fikserów]]. Kronika zna je na razie wyłącznie ze Świata Lustrzanego: w Południowej Sekcji 6 służy [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]], a ważną personą, której ma strzec na egzaminie, okazuje się [[don-quixote|Don Quixote]] ([[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+Zwei wychodzi na kartach nie przez walkę, a przez zasadę zawodu. Jego credo pada w chwili wahania: „Stać tak bezczynnie to wbrew credo Zwei!”, a kandydat odpowiada własnym zdaniem z egzaminu — „Jesteśmy tarczą klienta.” Tarcza jest tu nazwą pracy, nie ozdobą: ciosy tej Tożsamości nakładają Drżenie i osłaniają towarzyszy, a zdolność bojowa „Twoja tarcza” daje ochronę postaciom stojącym obok ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+Do tego dochodzi drugie, mniej chwalebne oblicze instytucji. Kwestia powitalna brzmi: „Dobrze się pan wyspał? Słucham? Czemu wstałem tak wcześnie? Zwei zawsze tak mają.” — więc czujność jest tu nawykiem, a nie postawą. W walce Zwei mówi krótko i zbiorowo: „Obronię was ze wszystkich sił!”, „Proszę za mną!”, „Być tarczą, która się nie cofa.”
+}}
+
+## Egzamin wstępny
+
+{{dostawa
+:::zapis
+Sinclair podchodził do egzaminu wstępnego do Stowarzyszenia.
+Najpierw przechodzi się szkolenie w Stowarzyszeniu, a potem na uproszczonym zleceniu sprawdza się, czy kandydat nadaje się na Fiksera pracującego bezpośrednio dla Stowarzyszenia.
+:::
+}}
+
+{{opracowanie
+Egzamin jest dwustopniowy: najpierw „szkolenie w Stowarzyszeniu”, potem „uproszczone zlecenie”, na którym sprawdza się, czy kandydat „nadaje się na Fiksera pracującego bezpośrednio dla Stowarzyszenia”. Zlecenie polega na strzeżeniu ważnej persony — a persona okazuje się [[don-quixote|Don Quixote]], która przynosi kandydatowi herbatę z mlekiem i wplątuje się w awanturę ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+}}
+
+## Miejsce w hierarchii
+
+{{dostawa
+:::zapis
+…Wie o tym każdy w Mieście: stopniami i licencjami Fikserów zarządza Stowarzyszenie Hana.
+Co nie znaczy, że Hana sama przeprowadza wszystkie egzaminy.
+Każde Stowarzyszenie samo organizuje egzaminy, a wyniki zgłasza Hanie.
+:::
+}}
+
+{{opracowanie
+Zwei nie stoi na szczycie porządku. „Stopniami i licencjami Fikserów zarządza [[stowarzyszenie-hana|Stowarzyszenie Hana]]”, ale „nie znaczy, że Hana sama przeprowadza wszystkie egzaminy” — „każde Stowarzyszenie samo organizuje egzaminy, a wyniki zgłasza Hanie”. Układ jest więc dwupiętrowy: Hana trzyma licencje i stopnie, Zwei rekrutuje i szkoli pod własnym szyldem, a wynik wędruje w górę ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]; [[fikserzy|Fikserzy]]).
+}}
+
+## W Światach Lustrzanych
+
+{{opracowanie
+Zwei pojawia się w dwóch Tożsamościach naraz, i to w tej samej sekcji. [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] jest w niej kandydatem na Fiksera, a [[don-quixote|Don Quixote]] — „ważną personą”, której egzaminowany ma strzec. Lustro pokazuje więc dwie strony tej samej instytucji: tę, która zdaje, i tę, którą się ochrania.
+}}
+
+{{model pewnosc=50 pytanie="Czym Zwei zajmuje się poza egzaminowaniem kandydatów?"
+Opowieść pokazuje wyłącznie egzamin i codzienną czujność jego członków. Specjalność Stowarzyszenia — to, czym Zwei różni się od [[stowarzyszenie-seven|Seven]], które „zbiera informacje, ale swoich nikomu nie oddaje” — nigdzie nie pada. Kwestia „Zwei zawsze tak mają” o wstawaniu przed świtem sugeruje raczej służbę zmianową niż konkretne rzemiosło ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+}}

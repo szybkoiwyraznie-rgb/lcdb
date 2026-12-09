@@ -58,7 +58,7 @@ W etapach [[etap-trojka|Trójka]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fik
 ### Canto III
 
 {{opracowanie
-- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[k-corp|K Corp.]]): dwie potyczki nieproszonych gości przy autobusie, w pierwszej dwaj rachmistrzowie.
+- [[kontrola|Kontrola]] — droga do punktu kontrolnego K Corp. ([[gniazdo-k-corp|Gniazdo K Corp.]]): dwie potyczki nieproszonych gości przy autobusie, w pierwszej dwaj rachmistrzowie.
 }}
 
 ## Nazwa

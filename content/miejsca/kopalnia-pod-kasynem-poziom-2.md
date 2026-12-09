@@ -24,15 +24,15 @@ Ledwie Meursault skończył mówić, złowieszczo pstrokate kontenery ruszyły z
 **Sinclair:** Czemu od poziomu -2 nie widać żadnych strażników?
 Zanim ktokolwiek zdążył powiedzieć ‘cóż…’, poznaliśmy odpowiedź.
 Kontenery skończyły pracę, drzwi się otworzyły, a w środku…
-**Chcesz w łeb? Bolaśnie?** (*Siła w tobie już jest?*): A. A.
-**Chcesz w łeb? Bolaśnie?:** Ale frajda!!!
-**Chcesz w łeb? Bolaśnie?:** A~
-**Chcesz w łeb? Bolaśnie?:** Ale zabawa!!!
-**Chcesz w łeb? Bolaśnie?:** The Game of Death!
+**Chcesz w łeb? Boleśnie?** (*Siła w tobie już jest?*): A. A.
+**Chcesz w łeb? Boleśnie?:** Ale frajda!!!
+**Chcesz w łeb? Boleśnie?:** A~
+**Chcesz w łeb? Boleśnie?:** Ale zabawa!!!
+**Chcesz w łeb? Boleśnie?:** The Game of Death!
 **Faust:** …
-**Chcesz w łeb? Bolaśnie?:** Mierć.
-**Chcesz w łeb? Bolaśnie?:** Mierć!!
-**Chcesz w łeb? Bolaśnie?:** Mierć!!!! Mierć!!!! Mierć!!!!
+**Chcesz w łeb? Boleśnie?:** Mierć.
+**Chcesz w łeb? Boleśnie?:** Mierć!!
+**Chcesz w łeb? Boleśnie?:** Mierć!!!! Mierć!!!! Mierć!!!!
 **Faust:** Hm… wygląda na to, że od tego odcinka zabrano się do kopania tuneli na dobre.
 **Faust:** Inaczej nikt nie produkowałby masowo wzmocnionych ludzi…
 **Dante:** Dobra, rozumiem, ale uciekajmy! One śpiewały i pokazywały prosto na nas!
@@ -49,4 +49,10 @@ Piętro prowadzi przez Linia produkcyjna 1 i Linia produkcyjna 2, gdzie stają [
 
 {{opracowanie
 Dalsze sektory piętra: w sektorze 5, na Sali wesołej ruletki, „ogromna ruletka” czeka w towarzystwie gromady wzmocnionych ludzi, które recytuje „Ach. Jak. Wesoło. Jak. Radośnie.” i „The Game of Dea. th!” — [[rodion|Rodion]] triumfalnie stawia się do gry: „Gry to moja specjalność!”. Kulka ma wpadać na coraz wyższe pola — „Czerwone 4!!!”, „Żółte 6!!!”, „Niebieskie 8!!!” — a po każdej przegranej Wzmocniony krupier „pada, sypiąc iskrami”; po trzeciej „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?”, a wśród szczątków coś błyszczy. Przy porażce gromada rzuca „prezent” i znika: „Koniec gry! Masz prezent!” Kto nie chce grać, może od razu walczyć — Agregaty awaryjne stawiają czterech [[niewolnik|Niewolników]]. W sektorach 6 i 7 czekają Testy bezpieczeństwa, Kontrola jakości, Obróbka końcowa i Składowisko Odpadów — tam dochodzą [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]] oraz [[peccatulum-morositatis|Peccatulum Morositatis]], a w sektorze 9, na Wysuniętej bazie, główne starcie piętra z [[stuk-puk-tancz|Stuk-puk? Tańcz!]] ([[filia-j-03|Filia J-03]]; [[anomalie|Anomalie]]). Niżej otwiera się [[kopalnia-pod-kasynem-poziom-3|poziom -3]] — tam „Robi się coraz zimniej” i przybywa lodu ([[coraz-zimniej|Coraz zimniej]]).
+}}
+
+## Gdzie to jest
+
+{{opracowanie
+Kopalnia leży pod [[podziemia-kasyna|podziemiami kasyna]] w [[dystrykt-10|Dystrykcie 10]], na terenie [[j-corp|J Corp.]] — piętra schodzą w dół od [[kopalnia-pod-kasynem-poziom-1|pierwszy poziom kopalni]]. Długi spłacane są tu pracą przy kilofie, a strażnicy pilnują skarbca Skrzydła ([[kawalek-papieru|Kawałek papieru]]; [[j-corp|J Corp.]]).
 }}

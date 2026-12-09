@@ -14,14 +14,8 @@ utworzono: 2026-12-01
 
 ## Opis
 
-{{dostawa
-:::zapis
-> Pierwsza Tożsamość Ishmael
-:::
-}}
-
 {{opracowanie
-Pierwsza [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] należy do tej samej serii co pierwsze Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]] i [[heathcliff|Heathcliffa]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]). Jak u trzech ostatnich, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Ishmael uderzają tępo: Mocny cios, Wślizg i Uderzenie tarczą. Zasłona to Garda. Zdolność, która działa sama, nazywa się Ostatni zryw. Ishmael walczy z nią zacieklej, gdy sama jest bliska upadku. Tą, którą wspiera innych, jest Wola przetrwania. Dodaje siły temu z towarzyszy, który jest najbardziej poraniony.
+[[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] należy do tej samej serii LCB co Tożsamości [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[ryoshu|Ryōshū]], [[meursault|Meursaulta]], [[hong-lu|Hong Lu]] i [[heathcliff|Heathcliffa]] ([[lcb-grzesznik-yi-sang|Yi Sang]]; [[lcb-grzesznik-faust|Faust]]; [[lcb-grzesznik-don-quixote|Don Quixote]]; [[lcb-grzesznik-ryoshu|Ryōshū]]; [[lcb-grzesznik-meursault|Meursault]]; [[lcb-grzesznik-hong-lu|Hong Lu]]; [[lcb-grzesznik-heathcliff|Heathcliff]]). Jak u trzech ostatnich, słowa stoją tu w odwrotnej kolejności: Grzesznik LCB. Wszystkie trzy ciosy Ishmael uderzają tępo: Mocny cios, Wślizg i Uderzenie tarczą. Zasłona to Garda. Zdolność, która działa sama, nazywa się Ostatni zryw. Ishmael walczy z nią zacieklej, gdy sama jest bliska upadku. Tą, którą wspiera innych, jest Wola przetrwania. Dodaje siły temu z towarzyszy, który jest najbardziej poraniony.
 }}
 
 {{model

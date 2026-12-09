@@ -1,0 +1,102 @@
+---
+typ: epizod
+slug: gniazdo-k-corp
+tytul: Gniazdo K Corp.
+rozdzial: canto-iii-unikajacy
+kolejnosc: 1
+rodzaj: glowny
+status: rozegrane
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga]
+etapy_bez_fabuly: ["3-5", "3-12", "3-14"]
+postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
+miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
+frakcje: [limbus-company, k-corp, lcc, n-corp]
+watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
+pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja]
+tagi: [canto-iii, k-corp]
+utworzono: 2026-12-06
+---
+
+## Streszczenie
+
+{{dostawa
+> Vergilius przedstawia cel tej operacji. Wszyscy są w świetnych humorach, tylko jeden z Grzeszników zaczyna reagować dziwnie niespokojnie…
+}}
+
+{{opracowanie
+Etapy wyprawy do K Corp. otwierają trzecie Canto na [[mephistopheles|pokładzie Mephistophelesa]]: [[charon|Charon]] nuci melodię, która „jest cichy i bezbarwny” świat — „Utknęła w długim, długim tunelu” — a [[vergilius|Vergilius]] wyznacza cel: „Gniazdo K Corp.” w Dystrykcie 11. Pierwszą Złotą Gałąź Grzesznicy świętują opowieściami o wyczynach w J Corp.; [[sinclair|Sinclair]] od samej wzmianki o K Corp. blednie, łapie oddech i wymiotuje na podłogę autobusu. [[faust|Faust]] nie zaprzecza, że „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników”, a Dante przyłapuje się na tym, że mówi „my” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{opracowanie
+W notatkach Dantego, które płyną razem z tym etapem, pięć zdań o firmie: „Limbus Company. Firma, w której pracuję.” — „To słowo… najtrudniej mi wyjaśnić”, „nikt mi niczego nie mówi”, zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB”, a „każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+}}
+
+{{opracowanie
+W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na przejęzyczeniu — „chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11” — a kończy na punkcie kontrolnym, gdzie Vergilius wysiada z Grzesznikami i każe „porzućcie wszelką nadzieję” na rozróby ([[kontrola|Kontrola]]). Nieproszonych gości przy autobusie (zbiry z Zaułków) oddział załatwia po drodze; Sinclair na kontrolę pochlipywa, uspokajany przez [[rodion|Rodion]] i [[gregor|Gregora]].
+}}
+
+{{opracowanie
+Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergilius|Vergilius]] wykłada jedną formułę („Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.”), pozwala wnieść broń i wysłuchuje czterech pytań, z których ostatnie — [[don-quixote|Don Quixote]] o szklaną ścianę — pokazuje tłum ludzi z [[zaulki|Zaułków]] pod strażą. Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza „Code Purple” i „Naruszenie Tabu K185”, wzywa „Thrombocyte” i zamyka halę ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
+
+{{opracowanie
+Etap 3-4 to już nie odprawa, ale cena. [[faust|Faust]] mówi bez osłonek, co znaczy naruszyć Tabu Skrzydła — „…że sprawcę wolno zlikwidować bez ostrzegawczego strzału” — i zanim zdanie wybrzmiewa, [[don-quixote|Don Quixote]] rozpada się na kawałki pod pierwszym ciosem. [[vergilius|Vergilius]] ogłasza, że się wyłącza, i zostaje widzem, rzucając na odchodnym jedyną wskazówkę o terenie: mówi o „pociskach HP”, po których „większość ran goi się w okamgnieniu” ([[tabu|Tabu]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-8 rozgrywa się w dwóch ruchach. Najpierw, gdy Grzesznicy „po dwunastu kolejnych porcjach bólu” są znów w komplecie, [[siegfried|Siegfried]] zagaduje [[vergilius|Vergiliusa]] jak kolegę z klubu i dowiaduje się, że ten „nie ma czasu wiernie merdać ogonem jak ty”; [[faust|Faust]] tłumaczy [[dante|Dantemu]] różnicę postaw między Fikserem trzymającym ze Skrzydłami a Fikserem niezależnym. Zaraz potem [[don-quixote|Don Quixote]] dostaje autograf, komunikat ogłasza „All code, clear”, a Siegfried znika „wystrzałem w niebo” ([[proba-sil|Próba sił]]; [[autograf|Autograf]]; [[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+Dopiero przed halą okazuje się, że wyprawa nie jest sama. Hamuje opancerzony wóz [[lcc|LCC]], z którego wysiadają [[effie|Effie]] i [[saude|Saude]] — żywi, w innych strojach i z tą samą pewnością siebie. Przywożą dwie wieści: że cel „zajęła już jakaś inna grupa” i że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — możliwe, że za układem z [[k-corp|K Corp.]], a być może wcale nie po Złotą Gałąź. [[dante|Dante]] dowiaduje się przy okazji, że LCC to nie dodatek do operacji, ale ludzie, których nie da się wskrzesić ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+Ostatni etap wyprawy rozgrywa się już w [[mephistopheles|autobusie]], bez walki. [[vergilius|Vergilius]] czeka na Grzeszników „z lodowatą miną”, a [[charon|Charon]] liczy minuty spóźnienia; w przejściu zostaje sama [[don-quixote|Don Quixote]] i to na niej przewodnik wyładowuje rachunek za awanturę na punkcie kontrolnym. Przerywa jej pierwszą wymówkę („Nie. Źle.”), wylicza trzy poprzednie szaleństwa i żąda nie wyjaśnień, a „przepraszam” plus planu na przyszłość ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+Potem chwyta ją za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia” — a jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”. Don Quixote kiwa głową bez słowa, a Dante zostaje z pytaniem, jaką umowę zawarli. Kara obejmuje wszystkich: „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”, a „z tej pracy się nie odchodzi” ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+Po karze w autobusie wyprawa rusza wreszcie do celu: „Naszym celem jest miasteczko Calw w Gnieździe K Corp. Według informacji gdzieś tam znajduje się przejście prowadzące do filii Lobotomy.” [[ishmael|Ishmael]] tłumaczy różnicę między Gniazdem a Zaułkami, a [[vergilius|Vergilius]] ostrzega, że filię „zajmuje już trzecia strona” — dlatego Dział Sprzątania wysłał zwiad. Na dźwięk nazwy Calw [[sinclair|Sinclair]] znowu drży ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+Pod bramami miasteczka drogę zamykają [[n-corp|N Corp.]] — Inkwizytorzy Nagel und Hammer. [[gregor|Gregor]] udaje turystę, ale sąd kończy się żądaniem głowy Dantego, a odmowa [[heathcliff|Heathcliffa]] wystarcza, żeby uznać wszystkich za heretyków. Scena kończy się atakiem, a etap 3-10 zostaje rozegrany jako starcie z Usłużnym Inkwizytorem N Corp. ([[droga-do-calw|Droga do Calw]]; [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]; [[herezja|Herezja]]).
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+Etap 3-4 zastaje Grzeszników otoczonych ochroną [[punkt-kontrolny-k-corp|punktu kontrolnego]]. Na przyjezdnych wychodzą [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojni ochroniarze punktu kontrolnego K Corp.]] i [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarze punktu kontrolnego K Corp.]], a w trakcie walki dochodzi ich wsparcie. To ochroniarze Skrzydła, nie zbiry z Zaułków: ciosy nazywają się Szturm, Pacyfikacja i Obezwładnienie celu, a każdy z nich leczy się Pociskami HP — tym, co [[vergilius|Vergilius]] nazwał Osobliwością K Corp. ([[tabu|Tabu]]; [[k-corp|K Corp.]]; [[osobliwosc|Osobliwość]]).
+}}
+
+{{opracowanie
+Etap 3-5 („Tabu 2”) to dalszy ciąg tego samego starcia i osobnej fabuły nie ma — walkę dokumentuje zestawienie. Do Spokojnych i Milczących dochodzą dwaj nowi: [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|Niewzruszony ochroniarz punktu kontrolnego K Corp.]], który zasłania się Osłoną, i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|Niezawodny ochroniarz punktu kontrolnego K Corp.]], który wznosi Zaporę. Obaj leczą się Pociskami HP, więc przewaga, o której mówił przewodnik, obraca się przeciw Grzesznikom, dopóki nie przebiją leczenia ([[tabu|Tabu]]).
+}}
+
+{{opracowanie
+Etap 3-6 wraca do tej samej czwórki i kończy się bez rozstrzygnięcia. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] tłumaczy, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i w walce ochroniarzy Skrzydła „nie da się pokonać”. Zwrotkę przynosi dopiero czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]).
+}}
+
+{{opracowanie
+Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę K Corp.”, który wpada na wezwanie „Code Purple” i rozbraja Grzeszników w niecałą minutę. To nie walka o nic: [[vergilius|Vergilius]] prosi go wprost o „porządną, ognistą reedukację”, a potem patrzy „z widocznym zadowoleniem” i tłumaczy, że Grzesznicy „muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca” ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
+}}
+
+{{opracowanie
+Etap 3-11 ma jedną scenę i dzieje się już w autobusie. Z krótkofalówki odzywa się zwiad [[lcc|LCC]], ale jego głos kończy meldunek kazaniem („Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[sinclair|Sinclair]] rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko i pierwszy raz żąda zawrócenia. [[outis|Outis]] ucisza go ciosem w brzuch, [[vergilius|Vergilius]] przyznaje jej rację, a walkę z drugą falą Inkwizycji — [[posluszny-inkwizytor-n-corp|Posłusznym Inkwizytorem N Corp.]] obok Usłużnego — dokumentuje zestawienie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Etapy 3-13 („Święta noc”) i 3-14 („Święta noc 2”) mają jedną scenę — rynek [[calw|Calw]] — i jedną formację. W pierwszej fali stają [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]], a jako wsparcie dochodzą cztery nowe stopnie: [[inkwizytor-oprawca-n-corp|Inkwizytor-oprawca N Corp.]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|Inkwizytor N Corp. biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|Opętany obsesją Inkwizytor N Corp.]] i [[rozradowany-inkwizytor-n-corp|Rozradowany Inkwizytor N Corp.]]. W etapie 3-13 dołącza do nich [[guido-wytrwaly|Guido Wytrwały]] — olbrzym w masce, który w scenie wydaje wyrok ([[swieta-noc|Święta noc]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Etap 3-12 („Inkwizytorzy 3”) nie ma w opowieści żadnej sceny, więc rozgrywa się tylko jako walka, bez fabuły. Trzecia fala jest najszersza z wszystkich: [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]] otwierają szyk, a razem z nimi wchodzi [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — najwyższy stopień piechoty, wyłącznie jako wsparcie. Wszystkich obowiązuje ta sama zasada oddziału — „Szlachetna to ofiara”, czyli siła za poległego towarzysza — więc starcie z Inkwizycją nie kończy się na drugiej fali ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+Etap 3-16 („Odwaga”) nie ma wroga w fabule, tylko rozmowę: [[ishmael|Ishmael]] mówi, jak przejść obok „pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry za własne śmierci i pyta [[dante|Dantego]], czy to wytrzyma. Padają dwa zdania, które zostają na dłużej: „Boisz się, Sinclair?” i „Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” Do walki staje pierwsza fala z nowym stopniem — [[inkwizytor-sadysta-n-corp|Inkwizytorem-sadystą N Corp.]] jako wsparciem ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}

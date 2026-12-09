@@ -69,3 +69,21 @@ Towarzyszy drużynie na najwyższym piętrze kasyna i stoi za drzwiami sali pryw
 {{opracowanie
 Zasypuje [[rodion|Rodion]] pytaniami („…Jak pani wygrała, nie używając nawet Mocy Życzeń?”) i nie może uwierzyć w kawałek papieru: „Osobliwość Mocy Życzeń J Corp. to oficjalna technologia…” ([[moc-zyczen|Moc Życzeń]]). W kopalni temperuje drużynę: „Prawo własności co prawda zdobyliśmy, ale… dla nich, ściśle biorąc, jesteśmy intruzami.” ([[kawalek-papieru|Kawałek papieru]]).
 }}
+
+### Canto III
+
+{{opracowanie
+Pod [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] wysiada z opancerzonego wozu LCC razem z [[effie|Effiem]] — i to ona przyznaje drużynie pierwszy komplement: „Żartowałam, ot co. Umiejętnościom państwa wciąż sporo brakuje, ale postanowiłam przyznać, że dział LCB ma swój własny styl.” Stroje krupierów tłumaczy krótko („Tamto to było przebranie do infiltracji kasyna, tak się składa. Choć ostatecznie na nic się nie zdało”), a Effiego ucisza, gdy ten drwi z drżącej wskazówki zegara Dantego ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+Przywozi wieść z rejestru kontroli: „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my.” Dodaje, że droga „nie będzie usłana różami, o tak”, i jako jedyna mówi wprost, że pracownicy LCC „nie mają zapasowych żyć” — pyta więc z udawanym żalem, „kto, jeśli nie ma zapasowych żyć, ośmieliłby się robić awanturę już na kontroli granicznej” ([[n-corp|N Corp.]]; [[code-purple|Code Purple]]).
+}}
+
+{{opracowanie
+Jej pożegnanie nie jest żartem: „Szkoda. Tym razem tak chciałam chociaż się przywitać…”, a na pytanie [[dante|Dantego]] odpowiada: „To nie całkiem żart, tak się składa.” Chodzi o [[vergilius|Vergiliusa]], którego brakuje jej bardziej niż samej operacji ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+}}
+
+{{opracowanie
+W etapie 3-11 rozbrzmiewa jej imię, choć jej samej nie ma w kadrze: głos z krótkofalówki zaczyna jak meldunek zwiadu — „Tu… Saude…” — i zaraz przechodzi w kazanie Inkwizycji o brzemieniu grzechu i oczyszczeniu. Nikt nie odpowiada, bo nikt nie wie, czy to jeszcze [[effie|Effie]] i Saude, czy coś, co przejęło ich łączność ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}

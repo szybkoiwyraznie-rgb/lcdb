@@ -6,8 +6,6 @@
 
 ### 0 Grzesznik LCB — Rodion
 
-> Pierwsza Tożsamość Rodion
-
 | Parametr                  | Wartość bazowa                                                        |
 | ------------------------- | --------------------------------------------------------------------- |
 | Rzadkość                  | 0                                                                     |

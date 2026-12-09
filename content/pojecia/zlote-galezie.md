@@ -103,3 +103,64 @@ Objaśnienia lokują Złote Gałęzie „w podziemiach upadłych filii” i ostr
 {{opracowanie
 Finał Canto II dokłada do pojęcia rachunek nadrzędny: [[hermann|Hermann]] oddziela zdobycz pojedynczej Gałęzi od celu — „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). Gałęzi jest więc wiele, a stawką polowania pozostaje ich zebranie w jeden pęk.
 }}
+
+{{opracowanie
+Trzecia wyprawa pokazuje, że przy Gałęzi bywa tłoczno. Przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] [[effie|Effie]] mówi, że cel „zajęła już jakaś inna grupa”, a „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my”. Wcześniej wzorzec był mniejszy: przy pierwszej operacji w pobliżu Gałęzi „szwendały się tam niedobitki [[g-corp|G Corp.]]”, a w kasynie „siedziały najrozmaitsze gangi” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+[[faust|Faust]] nie wyklucza jednak, że N Corp. „tak naprawdę wcale nie chodzi o Złotą Gałąź” — czyli przy jednym miejscu mogą się spotkać dwa różne cele, a Gałąź nie musi być tym, o który gra konkurencja ([[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+
+## Złote Gałęzie
+
+### Zapiski #1 - 984.4.26
+
+- Mały, złociście lśniący przedmiot w kształcie gałązki.
+
+- Nie wydaje mi się, żeby to była prawdziwa gałąź. Ilekroć się zbliżam, czuję coś jakby kłujący ból głowy…
+
+- Trudno też uwierzyć, że ta cała harówka jest po to, żeby zbierać pozłacane patyki.
+
+### Zapiski #2 - 984.5.3
+
+- Grzesznicy, zbliżając się do tego przedmiotu, czują chyba dziwną siłę, coś jak zawroty głowy.
+
+Nazywa się to też rezonansem; może działa to podobnie jak bóle głowy, które czułem.
+
+- Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.
+
+Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
+:::
+}}
+
+{{dostawa
+:::zapis
+Wszystkie filie, w których zostały Złote Gałęzie, za którymi się uganiamy, należały chyba do dawnego L Corp.
+:::
+}}
+
+{{opracowanie
+Notatka z 984.4.23 wiąże Gałęzie z jednym właścicielem: „Wszystkie filie, w których zostały [[zlote-galezie|Złote Gałęzie]], za którymi się uganiamy, należały chyba do dawnego [[lobotomy-corporation|L Corp.]]” To pierwsze miejsce, w którym Dante mówi o Gałęziach w liczbie mnogiej i przypisuje je jednej firmie, a nie jednemu lochowi. Wcześniej cel wyprawy był pojedynczy — „Pierwszy loch” — a teraz wiadomo, że filii L Corp. jest więcej niż jedna i w każdej może leżeć Gałąź ([[filie-l-corp|Filie L Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
+{{opracowanie
+Ta sama zapiska ustawia cel wyprawy w czasie przeszłym Skrzydła: Gałęzie „zostały” w filiach, czyli przetrwały firmę, która je wytworzyła. Dante nie wie jeszcze, czym Gałąź jest — pisze o niej jak o „pozłacanych patykach” — ale przynajmniej wie, gdzie ich szukać. Zagadka pochodzenia Gałęzi zostaje więc otwarta, a pewne jest tylko miejsce ([[osobliwosc|Osobliwość]]; [[zlota-galaz|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Dante opisuje Gałąź pierwszy raz od środka: „Mały, złociście lśniący przedmiot w kształcie gałązki”, który nie wygląda mu na „prawdziwą gałąź”, a przy zbliżaniu się wywołuje „coś jakby kłujący ból głowy”. Zbiera je z niechęcią — „Trudno też uwierzyć, że ta cała harówka jest po to, żeby zbierać pozłacane patyki.” — a mimo to zapisuje, co widzi ([[prezent-dla-syna|Prezent dla syna]]; [[zlota-galaz|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Drugi zapisek łączy to, co czuje on sam, z tym, co czują Grzesznicy: „zbliżając się do tego przedmiotu, czują chyba dziwną siłę, coś jak zawroty głowy”, co „nazywa się to też rezonansem”. To ta sama siła, o której mówiły notatki o [[grzesznicy|Grzesznikach]], a Dante podejrzewa, że działa „podobnie jak bóle głowy, które czułem” — czyli że Gałąź reaguje na niego tak samo jak na dwunastkę ([[glebia-jazni|Głębia Jaźni]]).
+}}
+
+{{opracowanie
+Trzeci zapisek dotyczy losu zdobyczy: „Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.” Na pytanie odpowiada tylko: „Idzie do centrali”. Praca Grzeszników kończy się więc na zdobyciu — dalsza droga Gałęzi jest poza autobusem ([[limbus-company|Limbus Company]]).
+}}
