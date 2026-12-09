@@ -94,3 +94,45 @@ To pierwszy raz, gdy N Corp. mówi w tej opowieści językiem gospodarza, a nie 
 {{opracowanie
 W etapie 3-15 [[meursault|Meursault]] odsłania własną kartę i przy okazji mówi o Skrzydle więcej niż cała dotychczasowa opowieść: „…Byłem pracownikiem N Corp.”, a zapytany, czy pracował „z tymi tam”, prostuje: „Z nimi nie pracowałem. Ale z punktu widzenia przynależności, tak.” Do tego dokłada wykładnię, której słucha się jak regulaminu: „Kiedy Kierownik każe działać, działam.” N Corp. okazuje się więc nie tylko formacją na drodze, ale i miejscem pracy, z którego wychodzi się z nawykiem posłuszeństwa ([[oczyszczenie|Oczyszczenie]]; [[meursault|Meursault]]).
 }}
+
+{{opracowanie
+Etap 3-16 dokłada do piechoty stopień, którego nazwa mówi o przyjemności, nie o wierności: [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]] staje w pierwszej fali jako wsparcie obok Oddanych, oprawców, biegłych w przesłuchaniach, opętanych obsesją i rozradowanych. Sąd nad [[calw|Calw]] trwa więc dalej i rośnie w stopniach, choć fabuła pokazuje już tylko samą walkę ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.22
+
+- Nagel und Hammer. Gwóźdź i Młot. Gniazdo w Dystrykcie 14.
+
+- Z rozmowy z Meursaultem wnioskuję, że w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty.
+
+Ci pobrzękujący płytowymi zbrojami “Inkwizytorzy”, z którymi się zetknęliśmy, przynajmniej za czasów, gdy pracował tam Meursault, nie rzucali się w oczy i nie stanowili głównego nurtu.
+
+- W odróżnieniu od organizacji, którą dowodzi Kromer, N Corp. jako całość, choć sztywne, wygląda jak zwyczajna wielka korporacja.
+:::
+}}
+
+{{dostawa
+:::zapis
+### Zapiski #2 - 984.4.24
+
+- Nie wiem, czym N Corp. właściwie się zajmuje, ale paru Grzeszników chyba coś o nim wie.
+
+…Szkoda tylko, że wszyscy, co do jednego, nabierają wody w usta.
+:::
+}}
+
+{{opracowanie
+Notatki z 984.4.22 i 984.4.24 są pierwszym miejscem, w którym Dante nazywa N Corp. miejscem i dzieli jego ludzi. Skrzydło ma Gniazdo „w Dystrykcie 14”, a Nagel und Hammer jest tylko jego częścią: „Z rozmowy z Meursaultem wnioskuję, że w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty.” To rozróżnienie tłumaczy, dlaczego Inkwizycja może być równocześnie wszędzie i „nie stanowić głównego nurtu” ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Druga połowa zapiski ustawia Kromer w innym miejscu niż Skrzydło: „W odróżnieniu od organizacji, którą dowodzi Kromer, N Corp. jako całość, choć sztywne, wygląda jak zwyczajna wielka korporacja.” Dante odbiera więc Inkwizycji monopol na N Corp. — Skrzydło jest firmą, a sąd nad Calw organizacją, która się pod nim schowała ([[kromer|Kromer]]; [[calw|Calw]]).
+}}
+
+{{model pewnosc=45 pytanie="Czym N Corp. zajmuje się jako firma, jeśli nie Inkwizycją?"
+Dante przyznaje wprost, że nie wie: „Nie wiem, czym N Corp. właściwie się zajmuje”, i dodaje, że „paru Grzeszników chyba coś o nim wie”, ale „wszyscy, co do jednego, nabierają wody w usta”. Opowieść zna na razie tylko ludzi Skrzydła — Meursaulta, który tam pracował, i Inkwizycję, która działa w jego imieniu — więc [[osobliwosc|Osobliwość]] N Corp. zostaje poza kartą.
+}}

@@ -139,6 +139,20 @@ Kiedy zapytałem, powiedział tylko: “Idzie do centrali”.
 :::
 }}
 
+{{dostawa
+:::zapis
+Wszystkie filie, w których zostały Złote Gałęzie, za którymi się uganiamy, należały chyba do dawnego L Corp.
+:::
+}}
+
+{{opracowanie
+Notatka z 984.4.23 wiąże Gałęzie z jednym właścicielem: „Wszystkie filie, w których zostały [[zlote-galezie|Złote Gałęzie]], za którymi się uganiamy, należały chyba do dawnego [[lobotomy-corporation|L Corp.]]” To pierwsze miejsce, w którym Dante mówi o Gałęziach w liczbie mnogiej i przypisuje je jednej firmie, a nie jednemu lochowi. Wcześniej cel wyprawy był pojedynczy — „Pierwszy loch” — a teraz wiadomo, że filii L Corp. jest więcej niż jedna i w każdej może leżeć Gałąź ([[filie-l-corp|Filie L Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
+}}
+
+{{opracowanie
+Ta sama zapiska ustawia cel wyprawy w czasie przeszłym Skrzydła: Gałęzie „zostały” w filiach, czyli przetrwały firmę, która je wytworzyła. Dante nie wie jeszcze, czym Gałąź jest — pisze o niej jak o „pozłacanych patykach” — ale przynajmniej wie, gdzie ich szukać. Zagadka pochodzenia Gałęzi zostaje więc otwarta, a pewne jest tylko miejsce ([[osobliwosc|Osobliwość]]; [[zlota-galaz|Złota Gałąź]]).
+}}
+
 {{opracowanie
 Dante opisuje Gałąź pierwszy raz od środka: „Mały, złociście lśniący przedmiot w kształcie gałązki”, który nie wygląda mu na „prawdziwą gałąź”, a przy zbliżaniu się wywołuje „coś jakby kłujący ból głowy”. Zbiera je z niechęcią — „Trudno też uwierzyć, że ta cała harówka jest po to, żeby zbierać pozłacane patyki.” — a mimo to zapisuje, co widzi ([[prezent-dla-syna|Prezent dla syna]]; [[zlota-galaz|Złota Gałąź]]).
 }}

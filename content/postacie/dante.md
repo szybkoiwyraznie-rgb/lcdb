@@ -240,6 +240,10 @@ W etapie 3-10 pierwszy raz widzi Gniazdo od środka i pierwszy raz jest celem, a
 W etapie 3-15 pytanie o własną głowę wraca z cudzych ust. [[hong-lu|Hong Lu]] pyta, czy „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante”, a [[rodion|Rodion]] radzi: „Może po prostu nie odzyskuj głowy i zostań już przy tej, co?” [[faust|Faust]] na pytanie o jego przeszłość odpowiada „Najwyższa klauzula tajności”, więc Dante przyznaje przed sobą: „Nie mam jak się dowiedzieć, jaki byłem kiedyś”. Reszta jest żartem, jedyną odpowiedzią, na jaką go stać — „Jak znajdę swoją prawdziwą głowę, to może powieszę ten zegar na ścianie.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
 
+{{opracowanie
+W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair]] prosi z góry o wyrozumiałość na własne śmierci, Dante pyta: „Boisz się, Sinclair?” — i sam nie wie, czy powiedział coś nie tak. Chłopiec odpowiada, że przypomniało mu się przyjaciel, który dawno temu zapytał go o to samo, a narrator notuje własną porażkę: „nie zdążyłem zapytać, co w końcu odpowiedział temu przyjacielowi… Sinclair był już daleko przede mną” ([[odwaga|Odwaga]]).
+}}
+
 ## Relacje
 
 {{opracowanie

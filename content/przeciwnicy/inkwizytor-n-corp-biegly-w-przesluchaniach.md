@@ -24,5 +24,6 @@ W hierarchii Młotów to dowód, że Inkwizycja nie dzieli pracy na walkę i prz
 ### Canto III
 
 {{opracowanie
+- Etap 3-16, jedna kopia w pierwszej fali i jedna jako wsparcie ([[odwaga|Odwaga]]).
 - Etapy 3-13 i 3-14, po jednej kopii jako wsparcie — etapy bez fabuły, więc walka jest jedynym, co o nich wiadomo.
 }}

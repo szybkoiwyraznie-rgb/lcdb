@@ -24,6 +24,7 @@ Trzy stopnie różni nazwa czynności, którą kończą spór, nie siła. U mło
 ### Canto III
 
 {{opracowanie
+- Etap 3-16, dwie kopie w pierwszej fali na rynku [[calw|Calw]] — etap bez fabuły poza rozmową o odwadze, więc walka jest jedynym, co o niej wiadomo ([[odwaga|Odwaga]]).
 - Etap 3-12, trzecia fala — jedna kopia jako wsparcie obok [[usluzny-inkwizytor-n-corp|Usłużnych]] i [[posluszny-inkwizytor-n-corp|Posłusznych Inkwizytorów N Corp.]] Deployment nie ma dla tego etapu fabuły, więc walka jest jedynym, co o nim wiadomo ([[calw|Calw]]; [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
 }}
 

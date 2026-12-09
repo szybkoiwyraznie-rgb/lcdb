@@ -47,6 +47,28 @@ Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] mówi:
 [[ishmael|Ishmael]] nazywa L Corp. Upadłym Skrzydłem i mówi Yuri: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” ([[skrzydla|Skrzydła]]). Nikt na pokładzie nie opisuje, jak filie wyglądają.
 }}
 
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+- Gdy tylko zniknęła siedziba główna, wszystkie filie w całym Mieście przestały działać i zostały zasypane.
+:::
+}}
+
+{{dostawa
+:::zapis
+- W filiach Lobotomy zostało chyba E.G.O, specjalne wyposażenie, którego używano przy zarządzaniu Anomaliami.
+:::
+}}
+
+{{opracowanie
+Dwie zapiski Dantego mówią o filiach w skali całego Miasta, a nie jednego lochu. Pierwsza: „Gdy tylko zniknęła siedziba główna, wszystkie filie w całym Mieście przestały działać i zostały zasypane” — więc to, co Grzesznicy widzieli w Filii D-02, powtórzyło się wszędzie naraz, jednym ruchem firmy, a nie wypadkiem w jednym budynku ([[lobotomy-corporation|L Corp.]]; [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]]).
+}}
+
+{{opracowanie
+Druga: „W filiach Lobotomy zostało chyba E.G.O, specjalne wyposażenie, którego używano przy zarządzaniu Anomaliami”. [[ego|E.G.O]] jest więc tym, co po filiach zostało — razem z [[zlote-galezie|Złotymi Gałęziami]] i [[enkefalina|Enkefaliną]]. Dante pisze to ostrożnie („chyba”), bo nie widział magazynów, tylko wyciąga wniosek z tego, co Grzesznicy już znaleźli ([[pierwszy-loch|Pierwszy loch]]; [[anomalie|Anomalie]]).
+}}
+
 ## Przed filią
 
 {{opracowanie

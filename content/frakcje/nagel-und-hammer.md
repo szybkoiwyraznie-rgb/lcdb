@@ -127,6 +127,7 @@ Inkwizytorzy mówią o sobie jak o formacji z własnym godłem i stopniami (Mło
 - [[droga-do-calw|Droga do Calw]] (etap 3-10) — oddział zamyka drogę do miasteczka i sądzi Grzeszników; walkę dokumentuje [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]
 - [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]] (etap 3-11) — druga fala pod bramami ([[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]])
 - [[swieta-noc|Święta noc]] (etap 3-13) — sąd na rynku [[calw|Calw]]: [[kromer|Kromer]] ogłasza „świętą ziemię”, [[guido-wytrwaly|Guido Wytrwały]] wskazuje nieczystego, a piechota liczy cztery nowe stopnie ([[inkwizytor-oprawca-n-corp|oprawca]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|opętany obsesją]], [[rozradowany-inkwizytor-n-corp|rozradowany]])
+- [[odwaga|Odwaga]] (etap 3-16) — pierwsza fala pod [[calw|Calw]] z nowym stopniem: [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]] wchodzi jako wsparcie obok Oddanych, oprawców, biegłych w przesłuchaniach, opętanych obsesją i rozradowanych
 - [[oczyszczenie|Oczyszczenie]] (etap 3-15) — sąd nad protezami: gwoździe, olej i „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”; [[meursault|Meursault]] nazywa to „wykładnią człowieczeństwa”, a [[ishmael|Ishmael]] — piekłem
 - etap 3-14 — walka bez fabuły, ta sama formacja bez Guido
 - etap 3-12, trzecia fala — walka bez fabuły; [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] wchodzi jako wsparcie

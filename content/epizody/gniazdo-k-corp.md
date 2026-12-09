@@ -6,7 +6,7 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga]
 etapy_bez_fabuly: ["3-5", "3-12", "3-14"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
@@ -95,4 +95,8 @@ Etapy 3-13 („Święta noc”) i 3-14 („Święta noc 2”) mają jedną scen�
 
 {{opracowanie
 Etap 3-12 („Inkwizytorzy 3”) nie ma w opowieści żadnej sceny, więc rozgrywa się tylko jako walka, bez fabuły. Trzecia fala jest najszersza z wszystkich: [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]] otwierają szyk, a razem z nimi wchodzi [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — najwyższy stopień piechoty, wyłącznie jako wsparcie. Wszystkich obowiązuje ta sama zasada oddziału — „Szlachetna to ofiara”, czyli siła za poległego towarzysza — więc starcie z Inkwizycją nie kończy się na drugiej fali ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
+}}
+
+{{opracowanie
+Etap 3-16 („Odwaga”) nie ma wroga w fabule, tylko rozmowę: [[ishmael|Ishmael]] mówi, jak przejść obok „pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry za własne śmierci i pyta [[dante|Dantego]], czy to wytrzyma. Padają dwa zdania, które zostają na dłużej: „Boisz się, Sinclair?” i „Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” Do walki staje pierwsza fala z nowym stopniem — [[inkwizytor-sadysta-n-corp|Inkwizytorem-sadystą N Corp.]] jako wsparciem ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}

@@ -24,5 +24,6 @@ Razem z [[rozradowany-inkwizytor-n-corp|Rozradowanym Inkwizytorem N Corp.]] twor
 ### Canto III
 
 {{opracowanie
+- Etap 3-16, jedna kopia jako wsparcie pierwszej fali ([[odwaga|Odwaga]]).
 - Etap 3-13, jedna kopia jako wsparcie — etap bez fabuły, więc walka jest jedynym, co o nim wiadomo.
 }}

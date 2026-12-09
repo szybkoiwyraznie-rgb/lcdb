@@ -106,6 +106,10 @@ W etapie 3-11 mówi o wrogach jak o instytucji i to on nazywa ich wartość: „
 W etapie 3-15 mówi o sobie pierwszy raz w całej kronice — i robi to przy stosie palonych protez, gdy [[gregor|Gregor]] pyta, skąd tak dobrze zna [[n-corp|N Corp.]]: „…Byłem pracownikiem N Corp.” Różnicę precyzuje jak urzędnik: „Z nimi nie pracowałem. Ale z punktu widzenia przynależności, tak.” Kiedy [[heathcliff|Heathcliff]] żąda deklaracji, odpowiada definicją obowiązku — „Zasada brzmi: pracownik działa zgodnie z poleceniami”, „Kiedy Kierownik każe działać, działam” — a na zarzut, że niczym się nie różni od palonych heretyków, odpowiada składem: „białko 16%, woda 60%, związki mineralne 7%” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
 }}
 
+{{opracowanie
+Notatka Dantego z 984.4.22 przywołuje Meursaulta jako świadka wewnętrznego porządku [[n-corp|N Corp.]]: „Z rozmowy z Meursaultem wnioskuję, że w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty”, a „Inkwizytorzy”, których Grzesznicy spotkali, „przynajmniej za czasów, gdy pracował tam Meursault, nie rzucali się w oczy i nie stanowili głównego nurtu”. Z jego słów wynika więc, że sąd nad [[calw|Calw]] jest nowszą i poboczną twarzą firmy, a nie jej codziennością ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
+}}
+
 ## Relacje
 
 {{opracowanie

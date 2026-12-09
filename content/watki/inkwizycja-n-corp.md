@@ -70,3 +70,7 @@ Hierarchia też się wyjaśnia. Guido nie jest podwładnym Kromer — ona pyta g
 {{opracowanie
 W etapie 3-15 sąd przestaje być widowiskiem, a staje się obrzędem. Inkwizytorzy przebijają piersi gwoździami tym, „w których świadomość jeszcze nie zgasła”, polewają stos protez olejem i podpalają, mówiąc „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”. [[meursault|Meursault]] nazywa to tym, czym Nagel und Hammer zawsze się zajmowało — „wykładnią człowieczeństwa” — a [[ishmael|Ishmael]] mówi krótko: „Mówią o oczyszczeniu, a stworzyli piekło.” Kryterium herezji okazuje się przy tym cielesne: dla Inkwizycji heretycy to „po prostu ludzie z protezami” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
 }}
+
+{{opracowanie
+W etapie 3-16 sąd trwa, ale fabuła pokazuje już tylko jego kulisy. [[ishmael|Ishmael]] planuje, jak „przemknąć niezauważeni przez pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] liczy się z tym, że „tamci będą mi raz po raz przebijać serce”. W walce pojawia się nowy stopień — [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]] — a pytanie o to, kto tu naprawdę sądzi, zostaje bez odpowiedzi ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}

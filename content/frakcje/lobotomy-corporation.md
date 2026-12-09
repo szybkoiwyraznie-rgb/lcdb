@@ -97,6 +97,52 @@ Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] lic
 Objaśnienia spisane dla Kierownika nazywają wprost katastrofę, którą [[ishmael|Ishmael]] określała dotąd półsłówkiem „tamto”: Lobotomy Corporation, dawne [[skrzydla|Skrzydło]] Gniazda L zaopatrujące całe Miasto w prąd, upadło po wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami, a miejsce Skrzydła Gniazda L „wciąż pozostaje puste”. Ponieważ jej sieć energetyczna oplatała całe Miasto, zrujnowane [[filie-l-corp|filie]] przetrwały w różnych Dystryktach — pełne cennych pozostałości, a zarazem „tego, co najgroźniejsze” ([[anomalie|Anomalie]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.23
+
+- Lobotomy Corporation.
+
+- Upadłe Skrzydło, którego miejsce wciąż stoi puste. Gniazdo w Dystrykcie 12.
+
+Było to chyba centrum wydarzeń zwanych Białymi Nocami i Ciemnymi Dniami, o których wie całe Miasto (oprócz mnie… a może po prostu zapomniałem…?).
+
+Wszystkie filie, w których zostały Złote Gałęzie, za którymi się uganiamy, należały chyba do dawnego L Corp.
+:::
+}}
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.28
+
+- Nazwa dawnego L Corp., które ponoć kiedyś istniało. Podobno produkowało energię.
+
+- Anomalie, takie jak te, które dotąd spotkaliśmy, rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę.
+
+- Skoro eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto, musiała to być naprawdę potężna firma…
+
+- Pewnego dnia z siedziby głównej wystrzelił ponoć oślepiający snop światła i firma po prostu splajtowała.
+
+Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która potem gdzieś zniknęła, a ponieważ miejsce Skrzydła wciąż stoi puste, w całym obszarze panuje podobno istne pandemonium.
+
+- Gdy tylko zniknęła siedziba główna, wszystkie filie w całym Mieście przestały działać i zostały zasypane.
+:::
+}}
+
+{{opracowanie
+Notatki z 984.4.23 i 984.4.28 są pierwszym miejscem, w którym Dante układa wiedzę o Skrzydle w jedno: [[lobotomy-corporation|Lobotomy Corporation]] to „upadłe Skrzydło, którego miejsce wciąż stoi puste”, z Gniazdem w Dystrykcie 12, i „chyba centrum wydarzeń zwanych [[biale-noce-i-ciemne-dni|Białymi Nocami i Ciemnymi Dniami]]”. Sam przy tym zaznacza lukę w pamięci — „o których wie całe Miasto (oprócz mnie… a może po prostu zapomniałem…?)” ([[dante|Dante]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{opracowanie
+Druga zapiska dodaje do tego mechanizm, którego wcześniej nie nazywała żadna scena. Anomalie „rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę” — Dante notuje więc to samo, co wcześniej usłyszał od Faust o jądrach, ale już jako regułę firmy. Do tego dokłada potęgę i upadek: energię „eksportowało do innych firm i Skrzydeł… czyli niemal na całe Miasto”, a „pewnego dnia z siedziby głównej wystrzelił ponoć oślepiający snop światła i firma po prostu splajtowała” ([[enkefalina|Enkefalina]]; [[anomalie|Anomalie]]).
+}}
+
+{{model pewnosc=50 pytanie="Czy wieża, która pojawiła się w miejscu siedziby głównej L Corp., ma związek z jej upadkiem?"
+Zapiska mówi ostrożnie, bo powtarza cudze opowieści: „Mówią, że tam, gdzie stała, pojawiło się coś jakby… wieża, która potem gdzieś zniknęła”. Światło, splajtowanie, wieża i pandemonium w opuszczonym Gnieździe tworzą jeden ciąg, ale Dante sam nie widział żadnego z tych rzeczy i nie twierdzi, że były przyczyną. Kronika nie łączy wieży z żadnym innym zjawiskiem — ani ze [[zlote-galezie|Złotymi Gałęziami]], ani z [[osobliwosc|Osobliwością]] Skrzydła.
+}}
+
 ## Anomalie z filii
 
 {{opracowanie

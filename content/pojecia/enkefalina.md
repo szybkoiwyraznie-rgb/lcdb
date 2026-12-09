@@ -32,6 +32,28 @@ utworzono: 2026-11-28
 Enkefalina to energia, na której jeździ [[mephistopheles|Mephistopheles]]. Według [[faust|Faust]] pozyskiwała ją [[lobotomy-corporation|Lobotomy Corporation]]. [[ishmael|Ishmael]] słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Po upadku L Corp. „zostały z niej tylko ruiny”, więc, jak mówi Faust, „dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+- Anomalie, takie jak te, które dotąd spotkaliśmy, rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę.
+:::
+}}
+
+{{dostawa
+:::zapis
+- Skoro eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto, musiała to być naprawdę potężna firma…
+:::
+}}
+
+{{opracowanie
+Notatka z 984.4.28 mówi to, czego wcześniej nie powiedziała żadna scena: Enkefalina nie była produktem ubocznym filii, a celem całej firmy. [[anomalie|Anomalie]] „rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę” — czyli to samo, co [[faust|Faust]] nazywa energią pozyskiwaną przez [[lobotomy-corporation|L Corp.]], było efektem pracy na żywych Anomaliach, nie na ludziach z [[filie-l-corp|filii]] ([[pierwszy-loch|Pierwszy loch]]).
+}}
+
+{{opracowanie
+Skala robi z Enkefaliny towar, nie paliwo: firma „eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto”, więc [[mephistopheles|Mephistopheles]] je dziś to, czym kiedyś stało całe Miasto. Dante notuje przy tym wniosek, który tłumaczy, dlaczego po upadku L Corp. Enkefaliny brakuje: eksport się skończył, a źródło — izolatki z Anomaliami — zostało zasypane ([[skrzydla|Skrzydła]]; [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]]).
+}}
+
 ## Z ciała
 
 {{opracowanie

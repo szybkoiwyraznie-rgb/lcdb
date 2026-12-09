@@ -174,6 +174,10 @@ Na drodze do [[calw|Calw]] pierwszy zrywa przedstawienie: gdy Inkwizytor żąda 
 W etapie 3-15 jako jedyny zamienia rozmowę o herezji w żądanie deklaracji. Przyznaje, że „na tego naszego Kierownika mówię »Zegarowy Łeb«, ale nie uważam, że trzeba mu uciąć łeb i spalić go na stosie”, i odcina się od języka Młotów: „Gadają ładnie o jakimś oczyszczeniu i inne bzdety, a ja widzę tylko świrów, którym trzeba było wymówki, żeby mordować ludzi”. Kiedy [[meursault|Meursault]] odpowiada mu składem własnego ciała, twarz Heathcliffa „wykrzywiła się malowniczo” ([[oczyszczenie|Oczyszczenie]]; [[herezja|Herezja]]).
 }}
 
+{{opracowanie
+W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathcliff nie wypowiada w tej scenie: „Zgadzam się z panem Heathcliffem”. W ustach chłopca oznacza ono, że to Heathcliff pierwszy powiedział, iż nawet z protezą zamiast głowy [[dante|Dante]] byłby tym samym człowiekiem — zdanie, które wcześniej wisiało w powietrzu jako odpowiedź na pytanie Sinclaira. Heathcliff nie zabiera tu głosu, ale jego sąd o ludziach okazuje się jednym z argumentów, które trzymają chłopca w szeregu ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
 ## Relacje
 
 {{opracowanie

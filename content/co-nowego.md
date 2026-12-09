@@ -1,3 +1,17 @@
+## 2026-12-09 — Odwaga
+
+Po walce w [[calw|Calw]] nie ma już wroga na pierwszym planie. [[ishmael|Ishmael]] mówi tylko, jak „przemknąć niezauważeni przez pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry: „nie mam takiego doświadczenia w walce jak inni”, „tamci będą mi raz po raz przebijać serce”, „mimo to… wytrzyma pan to?”. To inny strach niż zwykle — narrator nazywa go strachem, „któremu towarzyszy jego własny rodzaj odwagi” ([[odwaga|Odwaga]]).
+
+[[dante|Dante]] odpowiada pytaniem: „Boisz się, Sinclair?” Chłopiec odwraca głowę „z niedowierzaniem” i mówi, że przypomniał mu się „przyjaciel, który dawno temu zapytał mnie o to samo”. Potem wyznaje coś, co w poprzedniej scenie było tylko pytaniem: „Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” A narrator nie zdąża dopytać o przyjaciela — „Sinclair był już daleko przede mną” ([[sinclair|Sinclair]]; [[zegarowa-glowa|Zegarowa głowa]]).
+
+Do walki staje pierwsza fala z nowym stopniem: [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]], jedyny w piechocie, którego nazwa mówi o przyjemności — „Radość egzekucji” każe mu bić mocniej po każdym pokonanym.
+
+Notatki Dantego przynoszą w tej samej porcji dwa adresy i jedną historię. Dawny [[lobotomy-corporation|L Corp.]] miał Gniazdo w [[dystrykt-12|Dystrykcie 12]], a [[n-corp|N Corp.]] i [[nagel-und-hammer|Nagel und Hammer]] — w [[dystrykt-14|Dystrykcie 14]]. Dante notuje też, że Anomalie „rozprowadzano w postaci jaj, a potem trzymano w izolatkach firmy i zarządzano nimi, żeby wytwarzać energię… Enkefalinę”, że „pewnego dnia z siedziby głównej wystrzelił ponoć oślepiający snop światła i firma po prostu splajtowała”, a tam, gdzie stała, „pojawiło się coś jakby… wieża” ([[enkefalina|Enkefalina]]; [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]]).
+
+W kwestii N Corp. notatka dzieli firmę na dwoje: „w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty”, a „Inkwizytorzy” za czasów [[meursault|Meursaulta]] „nie rzucali się w oczy i nie stanowili głównego nurtu”. Samo Skrzydło, „choć sztywne, wygląda jak zwyczajna wielka korporacja” — inaczej niż organizacja, którą dowodzi [[kromer|Kromer]] ([[herezja|Herezja]]; [[nagel-und-hammer|Nagel und Hammer]]).
+
+E.G.O dostaje wreszcie cenę: broń i pancerze „wydobywa się z Anomalii, którymi zarządzano, i z nich wytwarza”, więc noszone E.G.O „chyba mocno wpływa też na nastrój i sposób mówienia”. Dante nazywa je „bardzo kłopotliwym wyposażeniem” dla tych, którzy „jeszcze nieraz będziemy zaglądać do filii Lobotomy” ([[ego|E.G.O]]).
+
 ## 2026-12-09 — Oczyszczenie
 
 Za rogiem rynku [[calw|Calw]] stoją protezy „piętrzące się jak na wysypisku śmieci”, a między nimi wciąż żyją ci, „w których świadomość jeszcze nie zgasła”. [[inkwizycja-n-corp|Inkwizycja]] przebija im piersi gwoździami, polewa stos olejem i podpala: „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”. [[ishmael|Ishmael]] mówi to, co widzi każdy: „Mówią o oczyszczeniu, a stworzyli piekło.” ([[oczyszczenie|Oczyszczenie]]; [[nagel-und-hammer|Nagel und Hammer]]).

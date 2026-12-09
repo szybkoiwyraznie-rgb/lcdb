@@ -284,3 +284,17 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Objaw (LC_3_15, 2026-12-09).** Prośba brzmiała „zwróć uwagę na dokończenie sceny 3_14, które poprzednio umknęło”. W pliku dostawy nie było osobnego etapu 3-14 — była fabuła 3-13 z blokiem `*— Po walce —*`, a 3-14 to etap bez fabuły. Dokończenie dotyczyło więc sceny 3-13 (`swieta-noc`), nie nowej sceny.
 - **Zasada:** numer w prośbie traktuj jako wskazówkę, nie jako klucz. Sprawdź, gdzie w pliku dostawy leży brakujący blok, i dopisz go do sceny, której archiwum jest w nim cytowane. Nowa scena powstaje tylko wtedy, gdy dostawa ma własną sekcję fabuły z własnym numerem.
 - **Druga pułapka tej samej dostawy:** przy przenoszeniu bloków między archiwami łatwo podmienić plik treści 3-13 na plik 3-15 i wskazać `zapis:` na nieistniejący plik. Po każdej zmianie numerów archiwów uruchom `npm run zapis` — brama „brak archiwum zapisu” wyłapie to od razu.
+
+## 2.34. Blok `{{model}}` domknięty jednym `}` chowa się przed walidatorem, ale nie przed czytelnikiem
+
+- **Objaw (LC_3_16, 2026-12-09).** Cztery nowe bloki `{{model pewnosc=… pytanie="…"}` zostały domknięte pojedynczym `}` zamiast `}}`. Brama zgłosiła tylko „fragment treści bez pochodzenia — zaznacz blokiem…”, bez wskazania, o który blok chodzi, a oko czytało treść jako poprawną, bo nagłówek się zgadzał.
+- **Dlaczego to groźne:** niedomknięty blok wygląda w pliku jak zamknięty. `nazwaBlokuOtwarcia` zwraca wtedy `null`, więc parser widzi zwykły akapit — z pytaniem i treścią — i traci informację, że to hipoteza z pewnością. Cicha utrata pochodzenia jest gorsza niż błąd składni.
+- **Jak to złapać szybko:** przy każdym nowym bloku `{{model}}` sprawdź `grep -n '{{model' — linia musi kończyć się `"` (bez `}`), a domknięcie `}}` stać w osobnej linii. Diagnostykę „który blok?” najprościej zrobić renderem przyrostowym: dla `n = 1…N` renderuj pierwsze `n` linii sekcji i wypisz te, po których liczba problemów rośnie.
+- **Wniosek:** walidator nie zastąpi nawyku — nowy blok `{{model}}` kosztuje jedno `grep` i jedno spojrzenie na domknięcie.
+
+## 2.35. Miejsce po upadłym Skrzydle to nie „świeża katastrofa” — notatki podają mechanizm, a nie datę
+
+- **Objaw (LC_3_16, 2026-12-09).** Karta Białych Nocy miała blok `{{model pewnosc=60}}` twierdzący, że katastrofa była „najpewniej bardzo świeża — być może związana z samą technologią energetyczną L Corp.”. Notatki z 984.4.28 mówią dokładniej: snop światła z siedziby głównej, splajtowanie, wieża, która zniknęła, i zasypanie wszystkich filii.
+- **Pokusa, której trzeba unikać:** podmienić stary blok po cichu. To interpretacja z hipotezą i pewnością — należy jej się `interpretacje:` (ADR 0007), a stary tekst zostaje w zwijanym *Poprzednia wersja*.
+- **Co faktycznie się zmieniło:** mechanizm (światło → splajtowanie → wieża → zasypanie filii) jest teraz znany, ale data i przyczyna nie. Pewność rośnie ostrożnie (60 → 70), bo Dante powtarza cudze opowieści („ponoć”, „mówią”), a nie widział żadnego z tych zdarzeń.
+- **Wniosek:** nowa notatka może **zawęzić** hipotezę bez jej rozstrzygania. Zawężenie też jest zmianą interpretacji i wymaga wpisu w `interpretacje:`, nawet gdy brzmienie sekcji prawie się nie zmienia.

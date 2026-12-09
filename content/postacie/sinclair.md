@@ -176,6 +176,14 @@ Na rynku [[calw|Calw]] trafia wreszcie na to, przed czym ostrzegał. Słyszy kol
 Dokończenie sceny 3-13 pada już po walce i zmienia wszystko, co Sinclair powiedział wcześniej. Gdy [[dante|Dante]] pyta go o zdanie Kromer, chłopiec wyznaje: „Kromer zabiła moją rodzinę.” Rodion, która chwilę wcześniej żartowała z „koleżanki”, mówi tylko „Przepraszam”. Sinclair tłumaczy potem, skąd wzięła się niechęć do protez — miasteczko „nazywano nawet »świętym miejscem przemysłu protetycznego K Corp.«”, a „mój ojciec był prezesem młodej firmy produkującej protezy”. Na końcu pyta Dantego o rzecz, której nikt nie śmiał nazwać: „Jak to jest mieć protezę zamiast głowy”, i dodaje: „I tylko dzięki temu jako jedyny przeżyłem” ([[swieta-noc|Święta noc]]).
 }}
 
+{{opracowanie
+W etapie 3-16 strach zmienia kierunek. Sinclair przeprasza z góry, że „nie mam takiego doświadczenia w walce jak inni” i że „tamci będą mi raz po raz przebijać serce”, i pyta [[dante|Dantego]], czy to wytrzyma — a potem mówi, co go trzyma: „Zgadzam się z panem Heathcliffem. Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” Odpowiedź na pytanie z poprzedniej sceny jest więc łagodniejsza, niż się zapowiadało ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+{{opracowanie
+Pytanie Dantego — „Boisz się, Sinclair?” — trafia w dawne wspomnienie: „Po prostu przypomniał mi się przyjaciel, który dawno temu zapytał mnie o to samo.” Sinclair nie mówi, kim był ten przyjaciel ani co mu wtedy odpowiedział, a narrator nie zdąża dopytać, bo chłopiec „był już daleko przede mną”. Motyw przyjaciela z młodości czeka więc w kronice jako luka, nie jako trop ([[dante|Dante]]; [[odwaga|Odwaga]]).
+}}
+
 ## Relacje
 
 {{opracowanie
