@@ -1,3 +1,13 @@
+## 2026-12-10 — Filia K-02
+
+Tunel z piwnicy Sinclairów prowadzi do filii Lobotomy w [[dystrykt-11|Dystrykcie 11]], w której Inkwizycja urządziła sobie bazę: „wszędzie walały się narzędzia tortur, a także strzępy ciała i części maszyn, jak te, które widzieliśmy w miasteczku”. Na oczach wyprawy oprawca i biegły w przesłuchaniach prowadzą „dochodzenie” z torturowaną protezą — czy potrafi płakać, skoro „szczery płacz świadczy o człowieczeństwie”. Warunek wyjścia brzmi: „Jeśli wyłupimy ci oko, a w jego miejscu będzie żywe ciało, wypuścimy cię”. [[rodion|Rodion]] przerywa to jednym „Hop-siup!” i wzrusza ramionami: „No co? Też chciałam raz się wykazać” ([[filia-k-02|Filia K-02]]).
+
+Po walce z kąta odzywa się [[saude|Saude]] — ranna, nie może wstać, i pyta o Effiego. Nikt nie umie odpowiedzieć; [[hong-lu|Hong Lu]] mówi cicho „…Tak, żyje”, a „żaden z Grzeszników nie sprostował jego odpowiedzi”. Narrator dopowiada, że Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”.
+
+Trzy nowe stowarzyszenia dostają karty. [[stowarzyszenie-cinq|Cinq]] bierze zlecenia na „pojedynki jeden na jednego”, [[stowarzyszenie-devyat|Devyat']] zajmuje się transportem i doręczeniami, a [[stowarzyszenie-dieci|Dieci]] gromadzi wiedzę i płaci nią za siłę — „im trudniejsza i cenniejsza wiedza, tym większą siłę daje, ale w zamian za tę siłę wiedza chyba wyparowuje”. Do kroniki wchodzą też dwa Peccatula z filii: [[peccatulum-superbiae|Superbiae]] i [[peccatulum-luxuriae|Luxuriae]].
+
+[[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Południowej Sekcji 4 Zwei]] mówi wreszcie, czym Zwei się zajmuje: „Jesteśmy tarczą klienta”. W [[historia-faust|Historii Fausta]] dowodzi ochroną terenu z terminala, a [[ishmael|Ishmael]] prowadzi notes i zapisuje każdą jej reakcję — na westchnienie Faust odpowiada „Nie. Faust po prostu na chwilę odetchnęła mocniej”.
+
 ## 2026-12-10 — Podziemny korytarz
 
 Dom Sinclaira jest spalony, ale pod nim biegnie tunel, którego wcześniej nie było. Chłopiec prowadzi wyprawę do piwnicy „jak igłę kompasu ciągnie na północ” i mówi wprost, po co Grzesznicy są wożeni: „żeby używać nas jako kompasów, które wskazują Gałęzie”. [[faust|Faust]] potwierdza, że tunel „zbudowali wysłannicy N Corp., kiedy zajęli to miejsce”, a na pytanie [[dante|Dantego]] odpowiada tylko: „po prostu nie wolno mi nic powiedzieć” ([[podziemny-korytarz|Podziemny korytarz]]).

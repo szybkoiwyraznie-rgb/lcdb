@@ -61,3 +61,11 @@ Zwei pojawia się w dwóch Tożsamościach naraz, i to w tej samej sekcji. [[pol
 {{model pewnosc=50 pytanie="Czym Zwei zajmuje się poza egzaminowaniem kandydatów?"
 Opowieść pokazuje wyłącznie egzamin i codzienną czujność jego członków. Specjalność Stowarzyszenia — to, czym Zwei różni się od [[stowarzyszenie-seven|Seven]], które „zbiera informacje, ale swoich nikomu nie oddaje” — nigdzie nie pada. Kwestia „Zwei zawsze tak mają” o wstawaniu przed świtem sugeruje raczej służbę zmianową niż konkretne rzemiosło ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
+
+{{opracowanie
+Specjalność Zwei nazywa wreszcie Tożsamość [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Fausta z Południowej Sekcji 4]]: „Jesteśmy tarczą klienta”. Jej ciosy nazywają się od służby — Patrol, Ochrona klienta, Prawo i porządek — a obroną jest Garda, więc Zwei nie egzekwuje prawa, tylko obstawia ludzi i teren. W [[historia-faust|Historii Fausta]] widać to w praktyce: trzy Sekcje naraz, 4, 5 i 6, dowodzone z terminala, a Faust przechodzi do „ochrony bezpośredniej”, gdy klient zostaje otoczony.
+}}
+
+{{opracowanie
+Ta sama historia pokazuje hierarchię, której karta wcześniej nie miała. Faust rozdziela zadania jak dowódca zmiany, a [[ishmael|Ishmael]] prowadzi notes i zapisuje wszystko, co się dzieje „podczas ochrony terenu”. Zwei okazuje się więc organizacją służbową z podziałem na Sekcje i z obowiązkiem raportowania — nie zbiorem pojedynczych Fikserów, którzy akurat ustawili się do egzaminu ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]; [[sinclair|Sinclair]]).
+}}

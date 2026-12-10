@@ -52,6 +52,12 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 - [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-morositatis|Peccatulum Morositatis]] i obu Różowych Trzewików ([[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych]]).
 }}
 
+### Canto III
+
+{{opracowanie
+- [[filia-k-02|Filia K-02]] — Spotkanie 1 „Wejście do piwnicy” (piętro 1, sektor 1), dwie w pierwszej fali obok [[peccatulum-superbiae|Peccatulum Superbiae]]; Spotkanie 2 ta sama trójka w innym układzie. Zestawienie: ×13 w 8 spotkaniach, także jako wsparcie.
+}}
+
 ## Nazwa
 
 {{kwerenda

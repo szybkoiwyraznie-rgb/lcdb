@@ -87,3 +87,11 @@ Jej pożegnanie nie jest żartem: „Szkoda. Tym razem tak chciałam chociaż si
 {{opracowanie
 W etapie 3-11 rozbrzmiewa jej imię, choć jej samej nie ma w kadrze: głos z krótkofalówki zaczyna jak meldunek zwiadu — „Tu… Saude…” — i zaraz przechodzi w kazanie Inkwizycji o brzemieniu grzechu i oczyszczeniu. Nikt nie odpowiada, bo nikt nie wie, czy to jeszcze [[effie|Effie]] i Saude, czy coś, co przejęło ich łączność ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
 }}
+
+{{opracowanie
+W [[filia-k-02|Filii K-02]] Saude żyje — i to jest pierwsza wiadomość, którą przynosi ta scena. Leży „bezsilnie oparta o ścianę”, cała w poszarpanych ranach, „jakby obgryzały ją Peccatula”, nie może wstać, a mówienie sprawia jej ogromny ból. [[gregor|Gregor]] woła ją po imieniu, [[ishmael|Ishmael]] pyta, czy da radę wstać ([[lcc|LCC]]).
+}}
+
+{{opracowanie
+Jej pierwsze słowa nie dotyczą jej samej: „Effie… co z…”, „Żyje, prawda? Spotkali go… państwo… na zewnątrz…?”. Nikt w wyprawie nie umie odpowiedzieć — [[dante|Dante]] przyznaje, że nikt „nie mógłby się odważyć” opowiedzieć o stanie Effiego i o tym, „że musieliśmy własnymi rękami odebrać mu życie”. Odpowiada [[hong-lu|Hong Lu]]: „…Tak, żyje”, a „żaden z Grzeszników nie sprostował jego odpowiedzi”. Saude dostaje kłamstwo, które ma ją oszczędzić, i nikt nie pyta, czy tego chciała ([[effie|Effie]]; [[pozoga-2|Pożoga 2]]).
+}}

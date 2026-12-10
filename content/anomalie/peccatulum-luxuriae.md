@@ -1,0 +1,30 @@
+---
+typ: anomalia
+slug: peccatulum-luxuriae
+tytul: Peccatulum Luxuriae
+streszczenie: "Peccatulum żądzy: najwolniejsze z trójki w filii K-02, ale bije najmocniej — jedno uderzenie z góry i dwa pchnięcia. Odporne na Żądzę i Obżarstwo, zabójczo wrażliwe na Pychę i Zazdrość."
+postacie: [dante, rodion, saude]
+miejsca: [filie-l-corp]
+frakcje: [lobotomy-corporation]
+pojecia: [anomalie]
+tagi: [anomalie, l-corp, peccatulum, canto-iii]
+utworzono: 2026-12-10
+---
+
+## Opis
+
+{{opracowanie
+Peccatulum Luxuriae jest najwolniejsze z trzech istot grzechu w [[filia-k-02|filii K-02]] — ma szybkość 1–3, gdy Irae ma 2–5, a Superbiae 3–5 — ale nadrabia siłą ciosu. **Rąbnięcie z góry** to jedno uderzenie z bazową mocą 1 i aż +8 do monety, więc pojedynczy cios boli bardziej niż dwa słabsze; **Przeszywająca żądza** dokłada dwa pchnięcia. Przełamuje się przy 50% sił ([[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+Jego odporności mówią o tym samym, co nazwa: jest odporne na Żądzę i Obżarstwo, a zabójczo wrażliwe na Pychę i Zazdrość. W zestawieniu 3-22 pojawia się ×19 w 12 spotkaniach i bywa wsparciem — najczęściej ze wszystkich trzech Peccatulów, co pasuje do istoty, która nie atakuje pierwsza, tylko czeka ([[peccatulum-superbiae|Peccatulum Superbiae]]).
+}}
+
+## Starcia
+
+### Canto III
+
+{{opracowanie
+- [[filia-k-02|Filia K-02]] — Spotkanie 2 (piętro 1, sektor 1), jedna w pierwszej fali obok Peccatulum Irae i Superbiae. Zestawienie: ×19 w 12 spotkaniach, także jako wsparcie.
+}}
