@@ -18,7 +18,7 @@ Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]] Miasta — organizacji, który
 }}
 
 {{opracowanie
-Zwei wychodzi na kartach nie przez walkę, a przez zasadę zawodu. Jego credo pada w chwili wahania: „Stać tak bezczynnie to wbrew credo Zwei!”, a kandydat odpowiada własnym zdaniem z egzaminu — „Jesteśmy tarczą klienta.” Tarcza jest tu nazwą pracy, nie ozdobą: ciosy tej Tożsamości nakładają Drżenie i osłaniają towarzyszy, a zdolność bojowa „Twoja tarcza” daje ochronę postaciom stojącym obok ([[sinclair|Sinclair]]).
+Zwei wychodzi na kartach nie przez walkę, a przez zasadę zawodu. Jego credo pada w chwili wahania: „Stać tak bezczynnie to wbrew credo Zwei!”, a kandydat odpowiada własnym zdaniem z egzaminu — „Jesteśmy tarczą klienta.” To zdanie jest zarazem nazwą specjalności stowarzyszenia. Tarcza jest tu nazwą pracy, nie ozdobą: ciosy tej Tożsamości nakładają Drżenie i osłaniają towarzyszy, a zdolność bojowa „Twoja tarcza” daje ochronę postaciom stojącym obok ([[sinclair|Sinclair]]).
 }}
 
 {{opracowanie
@@ -55,11 +55,11 @@ Zwei nie stoi na szczycie porządku. „Stopniami i licencjami Fikserów zarząd
 ## W Światach Lustrzanych
 
 {{opracowanie
-Zwei pojawia się w dwóch Tożsamościach naraz, i to w tej samej sekcji. [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] jest w niej kandydatem na Fiksera, a [[don-quixote|Don Quixote]] — „ważną personą”, której egzaminowany ma strzec. Lustro pokazuje więc dwie strony tej samej instytucji: tę, która zdaje, i tę, którą się ochrania.
+Zwei występuje w kronice w dwóch Tożsamościach, i to w tej samej Sekcji 6. [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] jest w niej kandydatem na Fiksera, a [[don-quixote|Don Quixote]] — „ważną personą”, której egzaminowany ma strzec. Trzecia, [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Sekcji 4]], pokazuje to samo stowarzyszenie od strony dowodzenia ochroną. Lustro pokazuje więc dwie strony tej samej instytucji: tę, która zdaje, i tę, którą się ochrania.
 }}
 
-{{model pewnosc=50 pytanie="Czym Zwei zajmuje się poza egzaminowaniem kandydatów?"
-Opowieść pokazuje wyłącznie egzamin i codzienną czujność jego członków. Specjalność Stowarzyszenia — to, czym Zwei różni się od [[stowarzyszenie-seven|Seven]], które „zbiera informacje, ale swoich nikomu nie oddaje” — nigdzie nie pada. Kwestia „Zwei zawsze tak mają” o wstawaniu przed świtem sugeruje raczej służbę zmianową niż konkretne rzemiosło ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+{{model pewnosc=40 pytanie="Czy „tarcza klienta” to cała specjalność Zwei, czy tylko jeden z rodzajów zleceń?"
+Zdanie „Jesteśmy tarczą klienta” pada jako credo i jako meldunek bojowy, więc dotyczy całej formacji — ale opowieść pokazuje Zwei wyłącznie przy ochronie: egzamin, patrol terenu, obstawa klienta. Nie wiadomo, czy stowarzyszenie przyjmuje też inne zlecenia i czy Sekcje różnią się specjalnością, czy tylko numerem ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
 
 {{opracowanie

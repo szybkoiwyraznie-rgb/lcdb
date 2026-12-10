@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair
 tytul: Południowa Sekcja 6 Stowarzyszenia Zwei
 grzesznik: sinclair
-frakcje: [limbus-company]
+frakcje: [stowarzyszenie-zwei, limbus-company]
 kolejnosc: 2
 zapis: rozgrywka/zapisy/2026-12-08-139-poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair-tozsamosc.md
 streszczenie: "Tożsamość Sinclaira — Południowa Sekcja 6 Stowarzyszenia Zwei, w której jest tarczą klienta: Okładanie, Obezwładnienie i Mocny cios nakładają Drżenie, Garda zasłania, a zdolności działające same chronią sojuszników. Jej historia pokazuje egzamin wstępny, na którym ważną personą okazuje się Don Quixote."
