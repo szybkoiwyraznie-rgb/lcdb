@@ -44,3 +44,11 @@ Na rynek [[calw|Calw]] Kromer nie wychodzi — całe spotkanie odbywa się przez
 {{opracowanie
 Po walce jej imię przestaje być zagadką, którą Sinclair dusi w sobie od etapu 3-10. Na pytanie Dantego chłopiec odpowiada bez ogródek: „Kromer zabiła moją rodzinę.” Wcześniej Kromer wzywała go do siebie — „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” — a on wyjaśnia, że poznali się w szkole. Za miasteczkiem stoi przy tym konkretny rachunek: Calw było „świętym miejscem przemysłu protetycznego K Corp.”, a ojciec Sinclaira był prezesem firmy produkującej protezy ([[swieta-noc|Święta noc]]; [[calw|Calw]]).
 }}
+
+{{opracowanie
+W [[pozoga-2|Pożodze 2]] Kromer jest już tylko celem. Sinclair biegnie za nią w ogień, ale ona znika w rezydencji, a drogę zastępują jej podwładni — więc cała scena rozgrywa się z Guido, nie z nią. To jedyne miejsce w Canto III, w którym Kromer wychodzi z kadru i nie mówi ani słowa: jej imię pada wyłącznie wtedy, gdy Sinclair ślubuje „nie daruję jej…” i mówi, że „pójdzie do domu… i tej suce… wbiję kołek…” ([[calw|Calw]]; [[dzierzaca|Dzierżąca]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy Kromer była w płonącej rezydencji, gdy Guido walczył na dziedzińcu?"
+Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła ani co tam robiła. Ponieważ 3-17 kończyła się jej wejściem w ogień i zdaniem „To ja tu dzierżę”, można przypuszczać, że scena 3-18 dzieje się równolegle z jej własną wyprawą w głąb domu — ale opowieść tego nie potwierdza i nie pokazuje ani jednego kadru z jej wnętrza ([[pozoga|Pożoga]]).
+}}

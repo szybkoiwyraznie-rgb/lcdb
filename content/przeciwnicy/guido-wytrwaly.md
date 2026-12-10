@@ -32,4 +32,9 @@ W zestawieniu z etapu 3-13 wychodzi jego rola w formacji. Guido stoi za innymi I
 {{opracowanie
 - Etap 3-13, jedna kopia jako wsparcie w pierwszej fali na rynku [[calw|Calw]] — jedyne spotkanie z nim w zestawieniu; etap bez fabuły, więc walka jest wszystkim, co o nim wiadomo.
 - W fali stoi obok czterech nowych stopni Młotów (oprawca, biegły w przesłuchaniach, opętany obsesją, rozradowany) i pary Usłużny–Posłuszny, więc jego „Zbiórka” i „Młoty moje…!” mają kogo zbierać.
+- Etap 3-18 przynosi jego **wariant 2**: poziom 7, wytrzymalszy i szybszy niż w 3-13, z trzema miejscami na ciosy zamiast dwóch. Zestaw ciosów jest ten sam (Wbicie kołka, Wbicie, Niezłomna wiara), ale dochodzą trzy nowe: **Głupota…!** (kontra), **Wypełnijcie wielkie dzieło…!** i **Zostańcie… obmyci z grzechu!**, a najbardziej zabójcza jest **Zagłada heretyków** — dwa uderzenia przebiciem z bazową mocą 11. Zdolności stałe mówią o nim więcej niż liczby: „Młot Dzierżącego” trzyma sojuszników przy poczytalności, dopóki żyje, a po jego pokonaniu odbiera im poczytalność; „Będziesz kuć” daje +50% obrażeń, gdy ma Fanatyzm; „Zawziętość” po spadku sił poniżej połowy usuwa wszystkie negatywne efekty i co turę dokłada Fanatyzm oraz wzrost mocy ataku i obrony ([[pozoga-2|Pożoga 2]]).
+
+{{opracowanie
+Wariant 2 nie jest inną postacią, tylko tym samym Guido po odsłonie, której 3-13 nie pokazał: kaznodzieją, który najpierw dzieli grzechy („Grzech czczenia heretyka lżejszy jest niźli grzech herezji”), potem grozi, że „przybije was gwoździem i złoży najdalej od ziemi”, a na koniec przegrywa. Nazwy ciosów układają się w jego kazanie: najpierw „Wbicie”, potem „Wypełnijcie wielkie dzieło…!”, a na końcu „Zagłada heretyków”. Zdolność „Młot Dzierżącego” tłumaczy też, dlaczego Grzesznicy po jego upadku tracą poczytalność — oddział, który go słuchał, traci oparcie ([[dzierzaca|Dzierżąca]]; [[herezja|Herezja]]).
+}}
 }}

@@ -1,3 +1,13 @@
+## 2026-12-10 — Pożoga 2 i Zły sen
+
+[[sinclair|Sinclair]] nie czeka na rozkaz: rzuca się w ogień za [[kromer|Kromer]] i po drodze „roztrzaskuje głowę temu, kto go pochwycił”, choć dotąd „w szyku niemal zawsze trzymał się samego końca”. [[guido-wytrwaly|Guido]] wchodzi bez rany i zamiast walczyć, wygłasza kazanie: trupy na gwoździach „z nieczystymi ciałami wtargnęły w samo serce świętego obrzędu”, a Grzesznicy mogą dostąpić skruchy, bo „grzech czczenia heretyka lżejszy jest niźli grzech herezji”. Adresatem jest [[dante|Dante]] — „waszmość, który nosisz głowę heretyka” ([[pozoga-2|Pożoga 2]]).
+
+Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga jego zwłoki włócznią, mówi „wszystkich… pozabijam…”, a [[don-quixote|Don Quixote]] tłucze go pięściami, aż wraca do zmysłów — metodą „dawnych druhów”. Wyznanie, które kończy scenę, jest najcichsze w Canto III: „Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” ([[sinclair|Sinclair]]).
+
+W zestawieniu są dwa nowe stopnie — Usłużny i Posłuszny Inkwizytor N Corp. — oraz wariant 2 [[guido-wytrwaly|Guido]]: mocniejszy, z nowymi ciosami i zdolnością stałą „Młot Dzierżącego”, po której pokonaniu sojusznicy tracą 45 Poczytalności. Etap 3-19 „Zły sen” przyszedł bez fabuły, tylko jako zestawienie (Oddany ×3 i sadysta ×3).
+
+Notatki z tej porcji dotyczą T Corp., U Corp. i W Corp. — trzech Skrzydeł, do których wyprawa jeszcze nie dotarła (Dystrykty 20, 21 i 23, kamerton rezonansowy, pociąg Warp). Wyprzedzają więc opowieść i czekają w archiwum przyszłości jako wpisy 007–009; na kartach nie ma z nich ani wiersza.
+
 ## 2026-12-10 — Pożoga
 
 Dom Sinclaira płonie, a Inkwizycja urządziła na jego dziedzińcu wystawę: na gwoździe „wysokie jak tyczki” nabito protezy, a trzy groby rodziny leżą rozgrzebane. [[kromer|Kromer]] wychodzi z ognia i pyta, czy „tak starannie zakopywać ciała, które nawet nie gniją” — wyjaśnienia nie udziela. [[effie|Effie]] leży z protezami zamiast kończyn; [[faust|Faust]] liczy mu „średnio dwa dni” do zgonu, a [[outis|Outis]] proponuje śmierć bez bólu. [[gregor|Gregor]] i [[ishmael|Ishmael]] spuszczają głowy — zgoda jest milczeniem ([[pozoga|Pożoga]]).
