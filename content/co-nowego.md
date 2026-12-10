@@ -1,3 +1,11 @@
+## 2026-12-10 — Pożoga
+
+Dom Sinclaira płonie, a Inkwizycja urządziła na jego dziedzińcu wystawę: na gwoździe „wysokie jak tyczki” nabito protezy, a trzy groby rodziny leżą rozgrzebane. [[kromer|Kromer]] wychodzi z ognia i pyta, czy „tak starannie zakopywać ciała, które nawet nie gniją” — wyjaśnienia nie udziela. [[effie|Effie]] leży z protezami zamiast kończyn; [[faust|Faust]] liczy mu „średnio dwa dni” do zgonu, a [[outis|Outis]] proponuje śmierć bez bólu. [[gregor|Gregor]] i [[ishmael|Ishmael]] spuszczają głowy — zgoda jest milczeniem ([[pozoga|Pożoga]]).
+
+[[sinclair|Sinclair]] mówi po raz pierwszy, co czuje: „Ty musisz zginąć. Tak. Chyba tak będzie słusznie.” Kromer się śmieje, a potem pada zdanie, którego nikt wcześniej nie wypowiedział: „Tak było zawsze”. Wejście [[guido-wytrwaly|Guida]] odbiera scenie finał — Grzesznicy dali z siebie wszystko, a olbrzym idzie „bez śladu żadnej rany”. Kromer wchodzi w ogień ze słowami „To ja tu dzierżę” ([[dzierzaca|Dzierżąca]]).
+
+Nowy stopień piechoty: [[nieustraszony-inkwizytor-n-corp|Nieustraszony Inkwizytor N Corp.]] — przebija gwoździem, uderza „Młotem władzy”, a po śmierci sojusznika bije mocniej („Szlachetna to ofiara”). Notatki Dantego przynoszą w tej samej porcji dwa adresy: Gniazdo [[r-corp|R Corp.]] w [[dystrykt-18|Dystrykcie 18]] oraz pierwszy opis R Corp. jako Skrzydła usług zbrojnych, z „4. Stadem” Królików, Reniferów i Nosorożców. Drugi zapisek mówi ogólnie o Skrzydłach: „Każde Skrzydło ma własną, unikatową technologię zwaną Osobliwością”, a ludzi w nim nazywa się „chyba Piórami” ([[skrzydla|Skrzydła]]).
+
 ## 2026-12-09 — Kromer z powieści
 
 Karta *Demiana* mówi wreszcie o nazwisku, które w opowieści nosi [[kromer|Kromer]]: u Hessego Franz Kromer to chłopiec z tej samej szkoły co Emil Sinclair, syn krawca, który szantażem o zmyśloną kradzież jabłek wciąga młodszego kolegę w kłamstwo i strach. Zbieżne jest tylko nazwisko i rola źródła lęku — w Calw Kromer jest dorosłą kobietą, która dowodzi sądem i przyznaje się do zabicia rodziny Sinclaira. Reszta, płeć, wiek i władza, została odwrócona, a opowieść nie mówi, czy to zamierzone, więc karta łączy je ostrożnie, jako pytanie ([[demian|Demian]]).

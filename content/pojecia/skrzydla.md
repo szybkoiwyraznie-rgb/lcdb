@@ -73,3 +73,30 @@ Notatki Dantego dokładają do tego spisu dwa adresy, których wcześniej nie zn
 {{opracowanie
 Hasło mówi o Skrzydłach dwa zdania, których nie da się zamienić na żadną scenę, bo dotyczą całego Miasta naraz. Pierwsze chwali: każde Skrzydło „dzięki zdumiewającej technologii zwanej [[osobliwosc|Osobliwością]] podnosi jakość życia w całym Mieście i dba o pomyślność swojego Gniazda”. To zdanie firmy o samej sobie — i zarazem miara, którą Canto II wystawia na próbę: [[j-corp|J Corp.]] „dba o pomyślność swojego Gniazda”, a kto stoi o krok dalej, na [[ulica-lombardow|Ulicy Lombardów]], ten oddaje zastaw za cenę zależną od szczęścia dnia ([[punkt-zbiorki|Punkt zbiórki]]). Drugie zdanie obiecuje następstwo: „W miejscu złamanego Skrzydła prędzej czy później wyrasta nowe.” Puste Gniazdo L jest więc stanem przejściowym, nie końcem — a skoro tak, ktoś na miejscu [[lobotomy-corporation|L Corp.]] w końcu się pojawi.
 }}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.21
+
+- Chyba chodzi o firmę, która ma najbardziej zaawansowaną technologię w swoim obszarze i właściwie nim rządzi.
+
+Niby nazywa się to firmą, ale im więcej słyszę, tym bardziej przypomina mi to organ władzy.
+
+(Jak się nad tym zastanowić, Limbus Company też nie bardzo pasuje do słownikowej definicji firmy. Choćby dlatego, że ciągle tylko jeździmy autobusem.)
+
+- Każde Skrzydło ma własną, unikatową technologię zwaną Osobliwością, a za zarobione na niej pieniądze (i za zabójcze podatki) utrzymuje luksusowy obszar zwany Gniazdem.
+
+- Ludzi, którzy żyją w Skrzydle, nazywa się chyba Piórami.
+:::
+}}
+
+{{opracowanie
+Zapiski z 984.4.21 są pierwszym miejscem, w którym Dante próbuje zdefiniować Skrzydło własnymi słowami — i od razu się cofa: „Chyba chodzi o firmę, która ma najbardziej zaawansowaną technologię w swoim obszarze i właściwie nim rządzi”. „Niby nazywa się to firmą — pisze dalej — ale im więcej słyszę, tym bardziej przypomina mi to organ władzy”. Notatka urywa się na własnym wątpliwości, i to jest jej najważniejsza treść: nawet Kierownik nie wie, czym właściwie jest Skrzydło ([[miasto-i-gniazda|Miasto i Gniazda]]).
+}}
+
+{{opracowanie
+Dwie rzeczy zostają z tego zapisku jako wiedza, nie domysł. Pierwsza: „Każde Skrzydło ma własną, unikatową technologię zwaną [[osobliwosc|Osobliwością]], a za zarobione na niej pieniądze (i za zabójcze podatki) utrzymuje luksusowy obszar zwany Gniazdem”. Druga: „Ludzi, którzy żyją w Skrzydle, nazywa się chyba Piórami”. Pióra wracają w tej kronice dwa razy — Yuri jest „piórem upadłego Skrzydła”, a Gregor mówi o piętnie, którego „nie da się zmyć”. Notatka Dantego łączy więc metaforę z ustrojem: Skrzydło ma pióra, a gdy upada, pióra się rozsypują ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
