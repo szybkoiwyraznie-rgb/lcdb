@@ -3,7 +3,7 @@ typ: scena
 slug: historia-yi-sanga
 tytul: Historia Yi Sanga
 epizod: gniazdo-k-corp
-numer_sceny: "3-20"
+numer_sceny: "3-20b"
 kolejnosc: 86
 streszczenie: "Na placu Południowej Sekcji 6 Stowarzyszenia Seven Yi Sang poprawia kolegę, który broni się rapierem, jakby był Zwei: cienka klinga nie da tej samej obrony co masywna broń. Mówi, że sam zapożyczył tylko podstawy techniki Cinq, i zostawia mu radę — nie kopiuj cudzego stylu, bo taki przejrzy każdy."
 zapis: rozgrywka/zapisy/2026-12-10-163-canto-iii-unikajacy-etapy-3-20-3-21.md

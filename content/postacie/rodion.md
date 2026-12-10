@@ -195,3 +195,11 @@ Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiod
 {{model
 Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem. Konfesjonał dopowiada resztę: siekiera i lichwiarka, pytanie „W końcu ktoś musiał to zrobić. Nie?” i wieża trupów jako cena zbrodni — pierwowzór przestał być tylko imieniem, biedą i myślą o pieniądzach ([[lodowy-zamek|Lodowy zamek]]).
 }}
+
+{{opracowanie
+W [[pozoga-2|Pożodze 2]] to Rodion zostaje przy Sinclairze, gdy reszta nie wie, co zrobić. „Tylko Rodion w milczeniu poklepywała go po plecach”, a kiedy chłopiec mówi „Ja… wszystkich… pozabijam…”, ona odpowiada: „Dobra, Młody. Wystarczy, już dobrze…”. Nie ma tu ani jednego zdania o tym, co czuje — tylko gest i krótka reprymenda, która brzmi jak coś, co mówiła już wiele razy ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+W [[filia-k-02|Filii K-02]] reaguje inaczej niż ktokolwiek inny w wyprawie. Gdy Inkwizytorzy chcą wyłupić oko torturowanej protezie, żeby sprawdzić, czy potrafi płakać, przerywa to jednym „…Hop-siup!”, a potem wzrusza ramionami: „No co? Też chciałam raz się wykazać”. Scena nie komentuje tego ani słowem, a Rodion nie tłumaczy się z niczego — ani przed sobą, ani przed [[dante|Dantem]] ([[nagel-und-hammer|Nagel und Hammer]]).
+}}

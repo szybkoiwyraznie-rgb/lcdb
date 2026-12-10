@@ -79,3 +79,21 @@ Dział dzieli się „chyba na dwa zespoły”: Before (LCCB), który „przygot
 {{opracowanie
 O swej robocie opowiedzieli mu [[effie|Effie]] i [[saude|Saude]] z Sekcji Obserwacji Wstępnej zespołu Before. Najgorzej płacą właśnie tam — Effie dodaje to „z westchnieniem” — a Dante dopisuje własne podejrzenie: skoro „ludzi jest tam dużo więcej niż w innych sekcjach”, to „traktuje się ich jak siłę roboczą do zużycia”. Chciał dopytać o każdą sekcję, ale przeszkodziła [[don-quixote|Don Quixote]] i „sprawa rozeszła się po kościach” ([[effie|Effie]]; [[saude|Saude]]).
 }}
+
+## Canto III
+
+{{opracowanie
+Dział wchodzi w Canto III dwa razy i za każdym razem traci ludzi. Najpierw [[effie|Effie]] i [[saude|Saude]] wysiadają z opancerzonego wozu przed punktem kontrolnym K Corp., żeby ostrzec wyprawę o N Corp. Potem Effie znika — jego głos w krótkofalówce brzmi już jak kazanie Inkwizycji („…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[ishmael|Ishmael]] pyta, „czy to w ogóle był ludzki głos” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}
+
+{{opracowanie
+Na dziedzińcu posiadłości Sinclairów Effie leży „ledwie żywy”, z odciętymi kończynami i powykręcanymi protezami w ich miejsce; [[faust|Faust]] liczy mu „średnio dwa dni” do zgonu, a [[outis|Outis]] proponuje śmierć bez bólu. Nikt nie mówi „tak” — [[gregor|Gregor]] i [[ishmael|Ishmael]] spuszczają głowy, i to milczenie jest zgodą. Effie umiera na rozkaz, którego nikt nie wypowiedział ([[pozoga|Pożoga]]).
+}}
+
+{{opracowanie
+Saude przeżywa dłużej. W filii pod domem Sinclairów leży ranna i pyta, czy Effie żyje, a [[hong-lu|Hong Lu]] odpowiada jej „…Tak, żyje”. Żaden z Grzeszników tego nie prostuje; narrator dopowiada, że Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”. LCC traci więc jednego pracownika, a drugiemu wyprawa kłamie w twarz ([[filia-k-02|Filia K-02]]; [[saude|Saude]]).
+}}
+
+{{model pewnosc=40 pytanie="Czy Saude przeżyje Canto III?"
+W filii jest ranna tak, że nie może wstać, a scenę kończy atak Peccatul — więc jej los zależy od walki, której opowieść nie pokazuje. Notatki Dantego mówią o śmierci obojga, ale pochodzą z wpisu, który wyprzedza fabułę i czeka w archiwum przyszłości, dopóki scena tego nie potwierdzi ([[saude|Saude]]).
+}}

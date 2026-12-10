@@ -3,7 +3,7 @@ typ: scena
 slug: historia-faust
 tytul: Historia Faust
 epizod: gniazdo-k-corp
-numer_sceny: "3-22"
+numer_sceny: "3-22b"
 kolejnosc: 88
 streszczenie: "Faust koordynuje ochronę terenu z terminala: rozdziela zadania między Sekcje 4, 5 i 6 Zwei, a Ishmael prowadzi notes i drażni ją, zapisując każdą jej reakcję. Gdy klient zostaje otoczony, Faust ogłasza ochronę bezpośrednią, narzuca płaszcz Zwei i rusza do walki ze słowami „Faust rozpoczyna zadanie ochrony”."
 zapis: rozgrywka/zapisy/2026-12-10-168-poludniowa-sekcja-4-stowarzyszenia-zwei-faust-historia.md

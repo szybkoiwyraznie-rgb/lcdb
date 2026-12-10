@@ -28,7 +28,7 @@ Korporacja wspomniana dotąd tylko raz, mimochodem, w [[glebia-jazni|Głębi Ja�
 }}
 
 {{model pewnosc=85 pytanie="Czy N Corp. jest jednym z 26 Skrzydeł Miasta?"
-Skrót „N Corp.” ma dokładnie ten sam kształt co nazwy potwierdzonych [[skrzydla|Skrzydeł]]: [[d-corp|D Corp.]], [[g-corp|G Corp.]], [[j-corp|J Corp.]] i dawnego [[lobotomy-corporation|L Corp.]]. Skoro w Mieście działa 26 megakorporacji zarządzających kolejnymi [[miasto-i-gniazda|Dystryktami i Gniazdami]], czternasta litera alfabetu najpewniej oznacza Skrzydło powiązane z czternastym Dystryktem. Opowieść nie pokazała jednak jeszcze ani jego obszaru, ani jego [[osobliwosc|Osobliwości]].
+Skrót „N Corp.” ma dokładnie ten sam kształt co nazwy potwierdzonych [[skrzydla|Skrzydeł]]: [[d-corp|D Corp.]], [[g-corp|G Corp.]], [[j-corp|J Corp.]] i dawnego [[lobotomy-corporation|L Corp.]]. Skoro w Mieście działa 26 megakorporacji zarządzających kolejnymi [[miasto-i-gniazda|Dystryktami i Gniazdami]], czternasta litera alfabetu najpewniej oznacza Skrzydło powiązane z czternastym Dystryktem. Notatki Dantego potwierdzają adres — „Gniazdo w Dystrykcie 14” — ale ani jednej sceny w tym Gnieździe opowieść nie pokazała, podobnie jak jego [[osobliwosc|Osobliwości]] ([[dystrykt-14|Dystrykt 14]]).
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego Outis kojarzy przywiązanie do pamiątki po zmarłej z N Corp.?"
