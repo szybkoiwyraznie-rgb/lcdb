@@ -1,3 +1,11 @@
+## 2026-12-10 — Podziemny korytarz
+
+Dom Sinclaira jest spalony, ale pod nim biegnie tunel, którego wcześniej nie było. Chłopiec prowadzi wyprawę do piwnicy „jak igłę kompasu ciągnie na północ” i mówi wprost, po co Grzesznicy są wożeni: „żeby używać nas jako kompasów, które wskazują Gałęzie”. [[faust|Faust]] potwierdza, że tunel „zbudowali wysłannicy N Corp., kiedy zajęli to miejsce”, a na pytanie [[dante|Dantego]] odpowiada tylko: „po prostu nie wolno mi nic powiedzieć” ([[podziemny-korytarz|Podziemny korytarz]]).
+
+Obok sceny przyszły dwie rzeczy, które wcześniej były tylko tłem. Notatki porządkują świat [[fikserzy|Fikserów]]: biuro to każda firma zakładana przez Fiksera („albo założyć jednoosobowe biuro”), Stowarzyszenia mają „ściśle określoną specjalizację”, a ich członkowie „chyba nie mogą sami wybierać, czym się zajmą” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]). Osobne hasło dostają [[warsztaty|Warsztaty]] — miejsca, w których powstaje broń i pancerz, a które „w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz”.
+
+Do kroniki wchodzi [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sang z Południowej Sekcji 6]]: ciosy Flèche, Riposta i Moulinet nakładają Rozerwanie, a zdolności stałe nazywają się „Obserwacja” i „Analiza”. W [[historia-yi-sanga|Historii Yi Sanga]] uczy kolegę, że cienki rapier nie zastąpi masywnej broni Zwei, i zostawia mu zasadę, według której sam walczy: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć”.
+
 ## 2026-12-10 — Pożoga 2 i Zły sen
 
 [[sinclair|Sinclair]] nie czeka na rozkaz: rzuca się w ogień za [[kromer|Kromer]] i po drodze „roztrzaskuje głowę temu, kto go pochwycił”, choć dotąd „w szyku niemal zawsze trzymał się samego końca”. [[guido-wytrwaly|Guido]] wchodzi bez rany i zamiast walczyć, wygłasza kazanie: trupy na gwoździach „z nieczystymi ciałami wtargnęły w samo serce świętego obrzędu”, a Grzesznicy mogą dostąpić skruchy, bo „grzech czczenia heretyka lżejszy jest niźli grzech herezji”. Adresatem jest [[dante|Dante]] — „waszmość, który nosisz głowę heretyka” ([[pozoga-2|Pożoga 2]]).

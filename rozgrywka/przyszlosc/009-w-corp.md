@@ -2,7 +2,7 @@
 typ: przyszlosc
 wpis: 9
 haslo: W Corp.
-zrodlo: "rozgrywka/zapisy/2026-12-10-159-canto-iii-unikajacy-notatki.md (LC_3_18-19, wycięte do tego katalogu)"
+zrodlo: "LC_3_18-19 — Notatki Dantego (archiwum notatek wycofane w całości do tego katalogu)"
 data_w_opowiesci: "984.5.6"
 powod: "Wyprawa jeszcze nie dotarła do Dystryktu 23; Dante pisze „w samym W Corp. jeszcze nie byłem”, a zapiski o pociągu Warp są zbierane z rozmów z Tożsamościami."
 warunek: "Scena albo zapis pokazują W Corp., pociąg Warp, Dystrykt 23 albo podróż tym środkiem transportu."

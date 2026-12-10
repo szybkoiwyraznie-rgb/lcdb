@@ -23,3 +23,11 @@ Tę zasadę historia jej służby nazywa wprost: Asymetria informacji. „To te�
 {{opracowanie
 Druga Sekcja Seven w kronice ma inną specjalność niż pilnowanie informacji: Południowa Sekcja 4 zatrudnia [[poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff|Heathcliffa]] i każe mu prowadzić śledztwa „na czuja”. Stanowisko nazwano tam słowem, którego on sam nie znosi — „Dali mi na stanowisko jakieś trudne słowo, profiler czy coś, i każą codziennie pisać raporty, aż mi odbija.” Praca Sekcji wygląda więc na dwa różne rzemiosła: Sekcja 6 zbiera i zatrzymuje cudze informacje, a Sekcja 4 z gotowych poszlak wyciąga sprawcę i domyka sprawę osobiście — „A jak się przychodzi tak osobiście ich rozwalić, to też człowiek się odstresuje.” Obie podlegają tej samej nazwie i tej samej zasadzie asymetrii: robotę widać dopiero po fakcie, a raporty zostają w środku ([[heathcliff|Heathcliff]]; [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południowa Sekcja 6 Stowarzyszenia Seven]]).
 }}
+
+{{opracowanie
+Sekcja 6 zatrudnia też [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sanga]] — i dopiero ta Tożsamość pokazuje, na czym polega „zbieranie informacji”. Jej ciosy nakładają Rozerwanie, a dwie zdolności stałe nazywają się wprost „Obserwacja” i „Analiza”: najpierw badanie, potem przewaga. Yi Sang tłumaczy przy tym metodę całej organizacji, gdy uczy kolegę z Sekcji: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć” ([[historia-yi-sanga|Historia Yi Sanga]]).
+}}
+
+{{opracowanie
+Różnica między sekcjami rysuje się więc w trzech wariantach tej samej nazwy. Sekcja 6 [[ryoshu|Ryōshū]] tnie i milczy, Sekcja 6 Yi Sanga obserwuje i analizuje, a Sekcja 4 [[heathcliff|Heathcliffa]] prowadzi śledztwa „na czuja”. Żadna z nich nie mówi o sobie inaczej niż przez robotę — co pasuje do zasady „Seven zbiera informacje, ale swoich nikomu nie oddaje” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+}}

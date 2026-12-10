@@ -2,7 +2,7 @@
 typ: przyszlosc
 wpis: 8
 haslo: U Corp.
-zrodlo: "rozgrywka/zapisy/2026-12-10-159-canto-iii-unikajacy-notatki.md (LC_3_18-19, wycięte do tego katalogu)"
+zrodlo: "LC_3_18-19 — Notatki Dantego (archiwum notatek wycofane w całości do tego katalogu)"
 data_w_opowiesci: "984.5.26"
 powod: "Wyprawa stoi w Calw i nie dotarła nad Wielkie Jezioro; notatka mówi wprost o przerobieniu Mephistophelesa na statek i o statku potrzebnym do poruszania się po U Corp."
 warunek: "Scena albo zapis pokazują U Corp., Wielkie Jezioro, kamerton rezonansowy albo Mephistophelesa jako statek."

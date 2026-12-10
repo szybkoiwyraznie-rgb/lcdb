@@ -2,7 +2,7 @@
 typ: przyszlosc
 wpis: 7
 haslo: T Corp.
-zrodlo: "rozgrywka/zapisy/2026-12-10-159-canto-iii-unikajacy-notatki.md (LC_3_18-19, wycięte do tego katalogu)"
+zrodlo: "LC_3_18-19 — Notatki Dantego (archiwum notatek wycofane w całości do tego katalogu)"
 data_w_opowiesci: "984.5.26"
 powod: "Wyprawa stoi w Calw w Canto III i nie dotarła do Dystryktu 20; Dante notuje, że „w samym Gnieździe T Corp. nie byłem” i zna je tylko pośrednio, przez rezonans ze Złotą Gałęzią."
 warunek: "Scena albo zapis pokazują Gniazdo T Corp. w Dystrykcie 20, wyprawę w nim albo technologię związaną z czasem w użyciu."
