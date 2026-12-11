@@ -219,7 +219,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'zastepca-kierownika-lccb-ishmael',
   ].sort(), 'Season 1: Orientation — pięć Tożsamości');
 
-  assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage'), ['mlodszy-brat-srodkowego-palca-meursault'], 'Season 3: Bon Voyage');
+  assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
+    ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
     ['fikser-biura-trzonowiec-yi-sang'], 'Season 2: Reminiscence');
 

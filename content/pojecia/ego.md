@@ -64,6 +64,46 @@ Zapiska z 984.5.28 dopowiada to, czego scena nie mówiła: E.G.O zostało w fili
 Dante zapisuje przy tym własny wniosek, który brzmi jak ostrzeżenie dla wyprawy: „Skoro wykorzystują cechy Anomalii, dla nas, którzy jeszcze nieraz będziemy zaglądać do filii Lobotomy, to pewnie bardzo kłopotliwe wyposażenie.” To pierwsze miejsce w kronice, w którym E.G.O ma cenę — nie tylko moc, ale i skutek uboczny ([[filie-l-corp|Filie L Corp.]]; [[dante|Dante]]).
 }}
 
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.5.2
+
+- Extermination of Geometrical Organ (co to w ogóle znaczy?)
+
+- Podobno był to produkt uboczny, który dawne L Corp. pozyskiwało przy okazji wytwarzania Enkefaliny z Anomalii, którymi zarządzało.
+
+- Ponoć firma robiła z wytworzonego E.G.O broń i pancerze dla swoich pracowników, ale to chyba trochę inne zastosowanie E.G.O niż to, które widziałem i którego doświadczyłem.
+
+### Zapiski #2 - 984.5.4
+
+- Przynajmniej E.G.O, którego używają nasi Grzesznicy, działa chyba tak, że przyswajają sobie emocje czy jaźń Anomalii, która jest jego nośnikiem, i używają ich jak własnych.
+
+Sam tego nie doświadczyłem, ale…
+
+- Według ich relacji przypomina to uczucie, kiedy cudze poglądy nas poruszą albo kiedy wcielamy je we własne życie.
+
+### Zapiski #3 - 984.5.5
+
+- …Tyle że kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować.
+
+Przez to Grzesznicy już kilka razy zginęli…
+
+A mnie bolało jak cholera.
+:::
+}}
+
+{{opracowanie
+Dwa zapiski późniejsze domykają pytanie o źródło. E.G.O to skrót od „Extermination of Geometrical Organ”, a Dante zapisuje go z własnym pytaniem w nawiasie — „co to w ogóle znaczy?”. Definicja jest jednak konkretna: „produkt uboczny, który dawne [[lobotomy-corporation|L Corp.]] pozyskiwało przy okazji wytwarzania [[enkefalina|Enkefaliny]] z [[anomalie|Anomalii]], którymi zarządzało”, a firma „robiła z wytworzonego E.G.O broń i pancerze dla swoich pracowników”. To pierwsze wyjaśnienie, skąd technologia w ogóle się wzięła — dotąd kronika wiedziała tylko, że leży w filiach ([[filie-l-corp|Filie L Corp.]]).
+}}
+
+{{opracowanie
+Drugi zapisek mówi, czym E.G.O Grzeszników różni się od tamtego: „przyswajają sobie emocje czy jaźń Anomalii, która jest jego nośnikiem, i używają ich jak własnych”. Dante nie doświadczył tego sam, więc opiera się na relacjach — a te porównują to do „uczucia, kiedy cudze poglądy nas poruszą albo kiedy wcielamy je we własne życie”. Trzeci zapisek jest ostrzeżeniem: „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować. Przez to Grzesznicy już kilka razy zginęli… A mnie bolało jak cholera.” Po raz pierwszy Dante mówi wprost, że go to boli ([[grzesznicy|Grzesznicy]]; [[tozsamosci|Tożsamości]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy skorodowanie nośnika zabija samo z siebie?"
+Zapiski mówią, że „nośnik potrafi skorodować”, a Grzesznicy „już kilka razy zginęli” — ale Dante dodaje, że bolało go to dlatego, że ich wskrzeszał. Nie wiadomo więc, czy skorodowanie zabija samo z siebie, czy tylko odbiera panowanie nad sobą i kończy się śmiercią w walce. Kartoteka Inkwizycji zna przecież „skorodowanych” jako osobną kategorię więźniów, a w lochach pod Calw są dla nich osobne izolatki ([[herezja|Herezja]]; [[anomalie|Anomalie]]).
+}}
+
 ## E.G.O Grzeszników
 
 {{opracowanie

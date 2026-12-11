@@ -4,7 +4,7 @@ slug: lcc
 tytul: LCC
 skrot: LCC
 rodzaj: wydzial
-postacie: [saude, effie, ishmael]
+postacie: [saude, effie, ishmael, ryoshu]
 epizody: [lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, ozor, zwyciezca, gniazdo-k-corp]
 watki: [skarb-u-kresu-piekla]
 tagi: [lcc, limbus-company, canto-ii]
@@ -73,7 +73,7 @@ Dante zapisuje, że LCC to „Limbus Company Clear”, zwane „Działem Sprząt
 }}
 
 {{opracowanie
-Dział dzieli się „chyba na dwa zespoły”: Before (LCCB), który „przygotowuje teren, zanim przyjedziemy”, i After (LCCA), który „sprząta po nas, choćby to, co porozbijaliśmy” — a w obu jest „po kilka sekcji”. Dante notuje z własną niepewnością („chyba”), bo sam ich jeszcze nie spotkał i zna podział tylko ze „strzępów rozmów telefonicznych Vergiliusa” ([[lcc|LCC]]).
+W Świecie Lustrzanym tę samą robotę nosi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — [[ryoshu|Ryōshū]] pilnująca amunicji i czekająca na „zabawną robotę”. Dział dzieli się „chyba na dwa zespoły”: Before (LCCB), który „przygotowuje teren, zanim przyjedziemy”, i After (LCCA), który „sprząta po nas, choćby to, co porozbijaliśmy” — a w obu jest „po kilka sekcji”. Dante notuje z własną niepewnością („chyba”), bo sam ich jeszcze nie spotkał i zna podział tylko ze „strzępów rozmów telefonicznych Vergiliusa” ([[lcc|LCC]]).
 }}
 
 {{opracowanie

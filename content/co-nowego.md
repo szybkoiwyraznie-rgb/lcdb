@@ -1,3 +1,15 @@
+## 2026-12-11 — Loch pod Calw: zamknięte drzwi i skrzynie
+
+Zestawienie trzeciego etapu 3-22 dokłada do lochu cztery nowe spotkania i trzy wydarzenia, w których wybór waży więcej niż walka. Za „szczelnie zamkniętymi drzwiami” stal jest tak gruba, że trzeba albo napierać siłą — „Kgh… Drzwi lekko drżą, ale siły chyba za mało” — albo znaleźć cegłę, którą ktoś zostawił w murze obok. W „Pokoju pełnym skrzyń” jest tylko jeden klucz z miękkiego kruszcu: „Raz otworzy, a drugi raz już nie posłuży”. W pierwszej skrzyni leży stary hełm, w drugiej połamany młot, w trzeciej zardzewiały gwóźdź — a wybór należy do Kierownika ([[lochy-wydobywcze|Lochy wydobywcze]]).
+
+Najcięższe jest wydarzenie „Ten, kto sądzi sędziów”. [[sinclair|Sinclair]] patrzy na tortury ludzi z protezami „oczyma pełnymi strachu i gniewu”, a Kierownik może albo go powstrzymać, albo pozwolić mu działać. Jeśli Sinclair dostanie zgodę, mówi zdumiony: „Byłem pewien, że mnie pan powstrzyma…”, a potem staje naprzeciw Inkwizytora i odbija jego młot halabardą.
+
+W zestawieniu debiutują cztery stopnie Młotów: [[pracy-naprzod-inkwizytor-n-corp|Prący naprzód Inkwizytor]] i [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]] — para, która w pierwszej fali stoi zawsze razem — oraz [[pelzajacy-inkwizytor-n-corp|Pełzający Inkwizytor]], który po czwartym trafieniu wpada w Szał i przestaje się cofać.
+
+Do kroniki wchodzi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — [[ryoshu|Ryōshū]] na szkoleniu ideowym, z długopisem w zębach i strzelbą, która „rozwiązuje też najróżniejsze problemy”. Obok niej siedzi [[ishmael|Ishmael]] i odpowiada na jej skargi: „Nie po to się tu zatrudniłyśmy, żeby było zabawnie”. Ryōshū nie zgadza się „nawet częściowo”: „Ja pracuję dla zabawy”.
+
+Notatki porządkują Zaułki: [[klan-kurokumo|Klan Kurokumo]] żyje z haraczu „w zamian za ochronę, raczej na papierze” i jest w sporze z [[rod-ostrza|Rodem Ostrza]] — nową kartą szermierzy, którzy „raczej nie trzymają się razem”. Najważniejsze są jednak trzy zapiski o [[ego|E.G.O]]: to „Extermination of Geometrical Organ”, produkt uboczny wytwarzania Enkefaliny, a Grzesznicy przyswajają sobie cudzą jaźń — i „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować”.
+
 ## 2026-12-11 — Ostatni strzał
 
 [[guido-wytrwaly|Guido]] wraca — „Niedaleko rozległ się znajomy, złowróżbny dźwięk wleczonego po ziemi gwoździa” — i tym razem nie ma z nim rozmowy. [[outis|Outis]] proponuje bez emocji, by „dobijanie dla pewności weszło do podstawowego planu walki”, a Guido chwyta [[dante|Dantego]] za szyję i podnosi. Dante, który cofnął już zegar, wie, że przegrał: „Większość Grzeszników była ciężko ranna albo martwa”.

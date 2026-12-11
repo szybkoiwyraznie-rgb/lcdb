@@ -13,6 +13,10 @@ utworzono: 2026-11-27
 ## Opis
 
 {{opracowanie
+W Świecie Lustrzanym [[ryoshu|Ryōshū]] nosi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — stopień w zespole Before, który toruje drogę zamiast walczyć w pierwszym szeregu.
+}}
+
+{{opracowanie
 Firma, do której należy autobus — akta Grzeszników mówią o [[mephistopheles|Mephistophelesie]] jako o autobusie Limbus Company („silnik Mephistophelesa, autobusu Limbus Company”). Akta pisze sama firma: mówi o sobie „my” i „nasza firma”, a do [[dante|Kierownika]] zwraca się per „pan”. Wynika z nich, że to firma wybrała Kierownika („Kierownika, którego wybraliśmy”), że Grzesznicy są jej aktywami (o [[hong-lu|Hong Lu]]: „stał się aktywem naszej firmy”), a w kłopotach z nimi akta odsyłają do działu kadr („prosimy o kontakt z działem kadr”). [[sinclair|Sinclair]] mówi o swoim udziale w wyprawie: „To moja pierwsza praca w korporacji…”.
 }}
 

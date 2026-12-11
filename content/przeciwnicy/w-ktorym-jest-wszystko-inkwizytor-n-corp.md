@@ -1,0 +1,35 @@
+---
+typ: przeciwnik
+slug: w-ktorym-jest-wszystko-inkwizytor-n-corp
+tytul: Inkwizytor, w Którym Jest Wszystko
+streszczenie: "Inkwizytor, który zapamiętuje każdą ranę i każde słowo: jego tułów pulsuje Instynktami jak drugim sercem, a im dłużej trwa walka, tym trudniej go zatrzymać."
+frakcje: [n-corp]
+postacie: [dante]
+watki: [inkwizycja-n-corp]
+pojecia: [herezja]
+tagi: [canto-iii, n-corp, inkwizycja, loch]
+utworzono: 2026-12-11
+---
+
+## Opis
+
+{{opracowanie
+„Inkwizytor, w Którym Jest Wszystko” to najbardziej obciążona nazwa w całym zestawieniu — nie stopień, nie funkcja, tylko pojemność. Stoi w pierwszej fali spotkań pierwszego piętra obok [[pracy-naprzod-inkwizytor-n-corp|Prącego naprzód Inkwizytora]] i razem z nim pojawia się sześć razy, w pięciu spotkaniach. Jeśli tamten napiera, ten gromadzi: ma najwięcej wytrzymałości z całej pary, i tułów zamiast jednej kończyny, jakby był zbudowany z tego, co po drodze zebrał.
+}}
+
+{{opracowanie
+Jego zestaw zdolności czyta się jak katalog naśladowania. „Upiorne oczy” i „Nieudolne naśladownictwo” to spojrzenie i kontra, „Poprawienie skorupy” leczy, a „Wybuch kości” uderza dwa razy. Cztery zdolności stałe — „Pulsujące ramiona”, „Okaleczone ramiona”, „Odrastająca skorupa” i „Oczy pełne szału” — działają na ten sam Licznik Instynktów, więc walka z nim to liczenie, ile razy udało się go trafić, i czekanie, aż przestanie się regenerować. Przy czterech Instynktach wybiera atak, przy trzech lub mniej zamyka się w obronie ([[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{model pewnosc=40 pytanie="Co dokładnie „jest w nim wszystko”? "
+Nazwa nie mówi, czym jest to „wszystko” — czy chodzi o grzechy, które inkwizytor nosi w sobie, o ludzi, których wchłonął, czy o Instynkty, których licznikiem się posługuje. W zestawieniu nie ma żadnego opisu fabularnego, tylko tabela i zdolności stałe, więc odpowiedź musi zostać w sferze domysłu. Kronika zna Inkwizycję jako organizację, która „sądzi sędziów”, ale ten stopień nie pojawia się w żadnej scenie z imienia ([[herezja|Herezja]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+## Starcia
+
+### Canto III
+
+{{opracowanie
+- Etap 3-22, pierwsze spotkanie pierwszego piętra: ×1, poziom 24, w parze z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]].
+- W tej części lochu występuje ×6 w pięciu spotkaniach (poziomy 24, 25, 26 i 29).
+}}
