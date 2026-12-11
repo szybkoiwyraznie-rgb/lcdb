@@ -134,3 +134,13 @@ Objaśnienia przewidują dwie drogi: Grzesznicy „będą mogli sami przejawiać
 {{opracowanie
 Objaśnienia łączą pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[uk-2|U.K. 2]]).
 }}
+
+## Korozja
+
+{{opracowanie
+W [[korozja-ego|Korozji E.G.O]] Faust nazywa to, co dzieje się z Inkwizytorami na szóstym piętrze lochu: „To Korozja E.G.O.”. [[gregor|Gregor]] rozpoznaje stan po sobie — „Chodzi o ten paskudny stan…?” — a [[ishmael|Ishmael]] przyznaje, że zdarzało się jej to w walce, „kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało”. Faust poprawia tylko metaforę: to „coś innego niż przeżuwanie i połykanie… ale zważywszy, że stan ten zżera samą istotę, to całkiem trafne określenie” ([[korozja-ego|Korozja E.G.O]]).
+}}
+
+{{opracowanie
+Najgorsze jest to, że korozja nie musi być karą. Faust mówi, że to miejsce „inaczej niż poprzednie piętro, chyba nie służy wyłącznie do torturowania protez”, tylko „dobrowolnie wywołuje się u siebie Korozję”. To odwraca sens zdania z notatek Dantego: „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować” — więc skorodowany Inkwizytor nie jest ofiarą, tylko kimś, kto wszedł w cudzą jaźń tak głęboko, że przestał być sobą ([[nagel-und-hammer|Nagel und Hammer]]).
+}}

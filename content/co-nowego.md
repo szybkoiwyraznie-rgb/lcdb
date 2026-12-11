@@ -1,3 +1,15 @@
+## 2026-12-11 — Korozja E.G.O
+
+Szóste piętro lochu pod Calw nie jest salą tortur. Faust od razu to zauważa: „inaczej niż poprzednie piętro, chyba nie służy wyłącznie do torturowania protez… to miejsce, gdzie dobrowolnie wywołuje się u siebie Korozję”. Wyprawa słyszy najpierw zwierzę — „Jakby gdzieś łaziło jakieś zwierzę” — a potem widzi ludzi z wybitymi emblematami Inkwizycji, którzy przestali być ludźmi. Ishmael rozpoznaje znak, nie stworzenie: „to nie Anomalie. Mają wybite emblematy…”.
+
+[[ishmael|Ishmael]] przyznaje przy tym rzecz, o której nigdy nie mówiła: „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało”. [[faust|Faust]] poprawia tylko metaforę — to „coś innego niż przeżuwanie i połykanie”, ale „stan ten zżera samą istotę”.
+
+Najmocniejsze jest jednak wyznanie [[dante|Dantego]], pierwsze takie w Canto III. Patrzy na skorodowanego Inkwizytora i liczy: oni tracą własne ja, goniąc za Złotą Gałęzią, której „czy w ogóle zostanie użyta w imię ich wartości” nie wiedzą — a on sam „działam, nie wiedząc, do czego doprowadzi Złota Gałąź, to ja także niczym się nie różnię od tych szpetnych skorodowanych”.
+
+Zestawienie zamyka piętro walką bossową z [[czworonozna-bestia|Czworonożną Bestią]] — istotą o tych samych zdolnościach stałych co Pełzający Inkwizytor, która poniżej połowy życia wchodzi w Szał co turę. Wpada też [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] — [[meursault|Meursault]] w biurze, gdzie „większość stukotu klawiatur… dobiega chyba właśnie stąd”, i z przekonaniem, że „to zupełnie oczywiste, że bierze całą pracę na siebie”.
+
+Notatki domykają trzy rachunki świata: co to [[enkefalina|Enkefalina]] (zielone paliwo L Corp., które Mephistopheles wyciąga z ludzi), czym jest [[interpretacja-anomalii|Interpretacja Anomalii]] (wzmacnianie E.G.O przez rozsupływanie jądra Anomalii) i czym jest [[nic|Nić]] („wszystkie możliwości splecione w nici” — przedmiot, od którego mętnieje w głowie).
+
 ## 2026-12-11 — Loch pod Calw: zamknięte drzwi i skrzynie
 
 Zestawienie trzeciego etapu 3-22 dokłada do lochu cztery nowe spotkania i trzy wydarzenia, w których wybór waży więcej niż walka. Za „szczelnie zamkniętymi drzwiami” stal jest tak gruba, że trzeba albo napierać siłą — „Kgh… Drzwi lekko drżą, ale siły chyba za mało” — albo znaleźć cegłę, którą ktoś zostawił w murze obok. W „Pokoju pełnym skrzyń” jest tylko jeden klucz z miękkiego kruszcu: „Raz otworzy, a drugi raz już nie posłuży”. W pierwszej skrzyni leży stary hełm, w drugiej połamany młot, w trzeciej zardzewiały gwóźdź — a wybór należy do Kierownika ([[lochy-wydobywcze|Lochy wydobywcze]]).

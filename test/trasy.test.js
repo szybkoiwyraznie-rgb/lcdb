@@ -221,8 +221,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
-  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
-    ['fikser-biura-trzonowiec-yi-sang'], 'Season 2: Reminiscence');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]').sort(),
+    ['fikser-biura-trzonowiec-yi-sang', 'fikser-warsztatu-rozany-klucz-meursault'].sort(), 'Season 2: Reminiscence — dwie Tożsamości');
 
   // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
   const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');

@@ -13,6 +13,10 @@ utworzono: 2026-11-27
 ## Opis
 
 {{opracowanie
+W Świecie Lustrzanym [[meursault|Meursault]] nosi [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] — człowieka, na którego biurze spoczywa cała papierkowa robota warsztatu.
+}}
+
+{{opracowanie
 W Świecie Lustrzanym [[ryoshu|Ryōshū]] nosi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — stopień w zespole Before, który toruje drogę zamiast walczyć w pierwszym szeregu.
 }}
 
