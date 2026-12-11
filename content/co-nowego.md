@@ -1,3 +1,15 @@
+## 2026-12-11 — Kościół pod Calw: obrzędy i pieczęcie
+
+Drugie piętro lochu pod [[calw|Calw]] wchodzi do kościoła i okazuje się, że Inkwizycja nie zamyka drzwi na klucz — zamyka je na obrzęd. Nad pierwszymi drzwiami stoi napis „Stań twarzą w twarz z lękiem i trwogą, dowiedź swych uczuć. Napełnij misę łzami”, nad następnymi — „Przebij ciało kolcami i bólem odpokutuj swe winy”. W obu przypadkach trzeba wybrać Grzesznika i patrzeć, jak płaci.
+
+[[dante|Dante]] nie osładza tego ani razu. Po „Obrzędzie konfrontacji” pisze: „Źrenice Grzesznika wciąż drżą. Postanawiam nie pytać, co się tam ukazało.” Po „Obrzędzie skruchy” — „Salę wypełnia krzyk”, a nagrodą jest pomarańczowa pieczęć i „nadziany na kolce Grzesznik”. Pieczęcie z obu obrzędów okazują się przepustką: przy Bramie 3 Inkwizytorzy o „osobliwym wyglądzie” mówią „To. Miejsce. Tylko dla… wyjąt. Kowych” i przyjmują dowody milczeniem — albo walką.
+
+Kościół ma też własną faunę. W „Wejściu do kościoła” stają dwie [[wijaca-sie-bestia|Wijące się Bestie]] — Anomalie bez nóg, które oplatają ramionami i słabną, im dłużej biją. Na końcu drogi czeka [[wijacy-sie-inkwizytor|Wijący się Inkwizytor]]: boss z Licznikiem Instynktów, który przy 4+ każe mu używać tylko ciosów agresywnych, a przy 0 — tylko obrony. Im dłużej trwa walka, tym mniej się broni.
+
+Do kroniki wchodzi [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] — [[heathcliff|Heathcliff]] w najniższym stopniu hierarchii Młotów. Jego historia nie jest historią nawrócenia: „Nie tego chciałem. Nie wiedziałem, że przyjdzie mi robić takie rzeczy. Chciałem tylko… żeby mi się udało”. Potem jest obrzęd, puszka „białawej papki” i zdanie, które tłumaczy wszystko: „I za każdym razem wspomnienia jakby powoli się topią…”. Po każdym posiłku Heathcliff urywa się w połowie zdania — „Heretyków oczyś… Ech. Co ja przed chwilą powiedziałem?”.
+
+Notatki domykają dwa rachunki. [[wymazywanie-pamieci|Wymazywanie pamięci]] to technologia, którą Dante zna z własnego ciała: wie, że wszedł do pokoju i z niego wyszedł, ale nie pamięta niczego pomiędzy — i pyta, „dlaczego tylko mnie nie wymazano pamięci”. [[bilet-szkoleniowy|Bilet szkoleniowy]] tłumaczy, dlaczego Tożsamość rośnie siłą, a nie nauką: „Przy wzmocnieniu biletami wzmacnia się samą Tożsamość: jej ramę, szkielet… silniejsze staje się chyba tylko ciało, nie duch”.
+
 ## 2026-12-11 — Drugie piętro lochu: pieczęć N Corp. i pociąg Warp
 
 Druga partia zestawienia 3-22 prowadzi wyprawę przez drugie piętro lochu pod [[calw|Calw]] — cztery spotkania i trzy wydarzenia, w których żadne wyjście nie jest czyste. W „Korytarzu podziemnego kościoła” Peccatula stają trzy naraz, w największym zgrupowaniu, jakie loch zanotował: „Walka z Anomalią” to dwie [[peccatulum-irae|Peccatulum Irae]] i jedna [[peccatulum-luxuriae|Luxuriae]] na poziomie 25. Chwilę później cała fala składa się wyłącznie z [[oddany-inkwizytor-n-corp|Oddanych Inkwizytorów N Corp.]] — trzech, gdy w Calw chodzili po dwóch.

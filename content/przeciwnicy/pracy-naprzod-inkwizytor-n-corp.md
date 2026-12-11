@@ -33,5 +33,6 @@ Karta nie podaje rangi, jak przy innych Inkwizytorach („Oddany”, „Posłusz
 - Etap 3-22, pierwsze spotkanie pierwszego piętra: ×1, poziom 24, w parze z [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytorem, w Którym Jest Wszystko]].
 - W tej części lochu występuje ×6 w czterech spotkaniach (poziomy 24 i 26).
 - Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 2, „Komnata krzyków”) — walka po uwolnieniu ludzi z protezami (Wydarzenie „[Ra. Tun. Ku. Ra. Tun.]”): ×1, poziom 26, w parze z [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytorem, w Którym Jest Wszystko]]. Para powtarza się z pierwszego piętra tego samego lochu, tylko o dwa poziomy wyżej ([[sinclair|Sinclair]]).
+- Etap 3-22, drugie piętro: Spotkanie 18 „Walka z Anomalią” (sektor 5, „Wejście do kościoła”) — ×2, poziom 24, obok dwóch [[wijaca-sie-bestia|Wijących się Bestii]]; Spotkanie 19 „Walka z bossem” (sektor 6, „Zakrystia”) — ×2, poziom 26, obok dwóch [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytorów, w Których Jest Wszystko]]. W tej części lochu występuje ×4 w dwóch spotkaniach, zawsze po dwa ([[n-corp|N Corp.]]).
 
 }}

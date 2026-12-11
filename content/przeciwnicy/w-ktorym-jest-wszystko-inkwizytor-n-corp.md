@@ -33,5 +33,6 @@ Nazwa nie mówi, czym jest to „wszystko” — czy chodzi o grzechy, które in
 - Etap 3-22, pierwsze spotkanie pierwszego piętra: ×1, poziom 24, w parze z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]].
 - W tej części lochu występuje ×6 w pięciu spotkaniach (poziomy 24, 25, 26 i 29).
 - Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 2, „Komnata krzyków”) — walka po uwolnieniu ludzi z protezami (Wydarzenie „[Ra. Tun. Ku. Ra. Tun.]”): ×1, poziom 26, w parze z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]]. Jeśli Sinclair zostanie z ludźmi sam, walki nie ma wcale — Inkwizycja wchodzi tylko wtedy, gdy Grzesznicy zdążą przeciąć sznury ([[sinclair|Sinclair]]; [[pieczec-n-corp|Pieczęć N Corp.]]).
+- Etap 3-22, drugie piętro: Spotkanie 19 „Walka z bossem” (sektor 6, „Zakrystia”) — ×2, poziom 26, w parze z dwoma [[pracy-naprzod-inkwizytor-n-corp|Prącymi naprzód]]. To jedyne spotkanie bossowe drugiego piętra poza finałem i pierwszy raz, gdy staje podwójnie ([[n-corp|N Corp.]]).
 
 }}

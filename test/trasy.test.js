@@ -182,7 +182,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: oba Średnie Młoty');
+  assert.deepEqual(ncorp, ['maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang'], 'filtr Seven: Południowa Sekcja 4 i 6 (Ryōshū, Yi Sang)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
@@ -213,11 +213,12 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
     'dyrektor-g-corp-outis',
+    'maly-mlot-n-corp-heathcliff',
     'ocalala-pracownica-lobotomy-corporation-faust',
     'sredni-mlot-n-corp-don-quixote',
     'sredni-mlot-n-corp-rodion',
     'zastepca-kierownika-lccb-ishmael',
-  ].sort(), 'Season 1: Orientation — pięć Tożsamości');
+  ].sort(), 'Season 1: Orientation — sześć Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');

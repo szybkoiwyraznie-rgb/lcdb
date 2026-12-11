@@ -32,4 +32,6 @@ Ma tułów i progi przełamania jak jednostka ludzka, ale atakuje jak zwierzę i
 {{opracowanie
 - Etap 3-22, spotkanie w „Izolatkach dla skorodowanych”: ×1, poziom 24, razem z [[peccatulum-irae|Peccatulum Irae]] ×2.
 - W tej części lochu występuje ×9 w sześciu spotkaniach (poziomy 24–28).
+- Etap 3-22, drugie piętro: walka po wyborze „Rozwiązać to siłą” w wydarzeniu „Obrzęd ostateczny” (sektor 8, Brama 3) — ×2, poziom 27, obok [[czworonozna-bestia|Czworonożnej Bestii]]. Ta sama para co na pierwszym piętrze, tylko o trzy poziomy wyżej ([[n-corp|N Corp.]]).
+
 }}

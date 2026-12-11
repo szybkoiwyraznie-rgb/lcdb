@@ -46,6 +46,10 @@ Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot
 }}
 
 {{opracowanie
+Trzeci Młot w kronice jest Mały i nie umie powiedzieć, jak się tu znalazł. [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] to [[heathcliff|Heathcliff]] w najniższym stopniu hierarchii — ten, o którym Rodion mówi „stopień wyżej od Małych”. Jego historia zaczyna się od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?”; pomiędzy jest obrzęd, puszka „białawej papki” i wspomnienia, które „jakby powoli się topią”. N Corp. pokazuje w nim to, czego nie pokazały Średnie Młoty: nie nawrócenie, tylko wymazywanie ([[wymazywanie-pamieci|Wymazywanie pamięci]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
 Młoty dzielą się na Małe, Średnie i Wielkie, a nad nimi stoją Surowy i Dostojny Inkwizytor; Rodion mówi o sobie jako o tej „stopień wyżej od Małych”. Dzierżąca nie wydaje rozkazów wprost — wystarczy jej głos: „Dzierżąca… Ponieważ Dzierżąca tego pragnie…” — i to on „zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem”. Protezy uważa zaś za coś, czego nie da się usprawiedliwić: „A co ma zrobić ktoś, komu odcięto rękę? … skoro ją odcięto, trzeba rozkoszować się bólem tej chwili.” ([[dzierzaca|Dzierżąca]]).
 }}
 

@@ -95,6 +95,10 @@ Trzy z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lc
 Trzecia idzie w przeciwną stronę: [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu W Corp.]] zostawia [[hong-lu|Hong Lu]] w [[w-corp|W Corp.]], a mimo to karta wymienia Limbus Company obok Skrzydła — bo to Tożsamość „z firmy, ale nie dla firmy”. Hong Lu mówi wprost, że „nie czerpał z pracy żadnej satysfakcji”, a jego historia kończy się na 2. poziomie, gdy towarzysz awansował dalej. W Światach Lustrzanych Limbus Company nie jest więc jedynym pracodawcą Grzesznika: bywa tym, do którego się wraca po sprzątaniu cudzych pociągów ([[nic|Nici]]).
 }}
 
+{{opracowanie
+Czwarta robi to samo z [[heathcliff|Heathcliffem]]: [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] wsadza go w mundur [[n-corp|N Corp.]] i każe recytować doktrynę, a on sam pyta „Jak ja się w to wszystko wplątałem?”. Historia nie mówi, że wybrał — mówi, że wybiegł z domu, przysięgając, że nigdy nie wróci, a potem obudził się w szeregu Młotów. W Światach Lustrzanych Limbus Company bywa więc nie tylko innym pracodawcą, ale i jedynym miejscem, do którego Grzesznik chce wrócić ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

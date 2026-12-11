@@ -26,4 +26,6 @@ Razem z [[rozradowany-inkwizytor-n-corp|Rozradowanym Inkwizytorem N Corp.]] twor
 {{opracowanie
 - Etap 3-16, jedna kopia jako wsparcie pierwszej fali ([[odwaga|Odwaga]]).
 - Etap 3-13, jedna kopia jako wsparcie — etap bez fabuły, więc walka jest jedynym, co o nim wiadomo.
+- Etap 3-22, drugie piętro: Spotkanie 20 (sektor 6, „Strefa centralna”, TRUDNA walka) — ×1 jako wsparcie, poziom 27; Spotkanie 21 (sektor 6, „Droga do ołtarza”) — ×2 w pierwszej fali. To dwa jedyne spotkania z nim w kronice, oba na tym samym piętrze ([[n-corp|N Corp.]]).
+
 }}
