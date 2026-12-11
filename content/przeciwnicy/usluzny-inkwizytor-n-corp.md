@@ -26,4 +26,6 @@ W boju trzyma się gwoździa: Wbicie to trzy monety przebicia pod Pychę, Przybi
 {{opracowanie
 - [[droga-do-calw|Droga do Calw]] (etap 3-10) — trzy egzemplarze w pierwszej fali, a trzy kolejne jako wsparcie; pierwszy oddział, który zamyka drogę do miasteczka ([[calw|Calw]]).
 - Występuje też w dalszych spotkaniach Canto III — zestawienie podaje ×36 w 16 spotkaniach, na poziomach 20–27.
+- Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 2, „Zamknięta modlitewnia”) — Spotkanie 16: ×1, obok jednego [[posluszny-inkwizytor-n-corp|Posłusznego]] i jednego [[inkwizytor-sadysta-n-corp|sadysty]]. Trójka różnych stopni w jednej fali, bez wsparcia — szyk, w jakim Inkwizycja wchodzi do zamkniętej komnaty ([[n-corp|N Corp.]]).
+
 }}

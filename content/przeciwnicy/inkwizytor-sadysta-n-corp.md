@@ -26,4 +26,6 @@ Dwie zdolności, które ma zawsze, nazywają się „Szlachetna to ofiara” i �
 {{opracowanie
 - Etap 3-16, jedna kopia jako wsparcie pierwszej fali na rynku [[calw|Calw]] — razem z [[oddany-inkwizytor-n-corp|Oddanym]], [[inkwizytor-oprawca-n-corp|oprawcą]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|biegłym w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|opętanym obsesją]] i [[rozradowany-inkwizytor-n-corp|rozradowanym]] Inkwizytorem N Corp. ([[odwaga|Odwaga]]).
 - Zestawienie podaje go też w spotkaniach na wyższych poziomach, ale kronika zna tylko to jedno starcie.
+- Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 2, „Zamknięta modlitewnia”) — Spotkanie 16: ×1, w fali razem z [[usluzny-inkwizytor-n-corp|Usłużnym]] i [[posluszny-inkwizytor-n-corp|Posłusznym]]. W Calw sadysta był wsparciem pierwszej fali; w lochu staje w pierwszym rzędzie, obok dwóch zwykłych stopni ([[n-corp|N Corp.]]; [[pieczec-n-corp|Pieczęć N Corp.]]).
+
 }}

@@ -6,7 +6,9 @@ zrodlo: "LC_3_18-19 — Notatki Dantego (archiwum notatek wycofane w całości d
 data_w_opowiesci: "984.5.6"
 powod: "Wyprawa jeszcze nie dotarła do Dystryktu 23; Dante pisze „w samym W Corp. jeszcze nie byłem”, a zapiski o pociągu Warp są zbierane z rozmów z Tożsamościami."
 warunek: "Scena albo zapis pokazują W Corp., pociąg Warp, Dystrykt 23 albo podróż tym środkiem transportu."
-stan: czeka
+stan: wypuszczone
+karta: w-corp
+wypuszczono: 2026-12-11
 utworzono: 2026-12-10
 ---
 
@@ -56,4 +58,4 @@ I za każdym razem trzeba to wszystko fizycznie uprzątnąć.
 
 ## Notatka
 
-Notatka dotyczy Skrzydła, do którego wyprawa jeszcze nie dotarła. Cytat wolno przenieść na kartę w sekcji  dopiero wtedy, gdy warunek padnie w fabule (ADR 0034 p. 7, ADR 0021).
+Wypuszczono 2026-12-11: dostawa 3-22e przyniosła Tożsamość [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu W Corp. — Hong Lu]], a wraz z nią zapiski, które mówią o W Corp. wprost (Skrzydło, Dystrykt 23, pociąg Warp, sprzątanie pasażerów). Warunek „scena albo zapis pokazują W Corp., pociąg Warp, Dystrykt 23” jest spełniony po stronie zapisu: cytat jest teraz dosłownie na karcie [[w-corp]].

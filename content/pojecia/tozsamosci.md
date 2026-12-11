@@ -58,9 +58,46 @@ Grzesznicy zaczynają od Tożsamości wspólnej wszystkim dwunastu — LCB Grzes
 
 {{dostawa
 :::zapis
+### Zapiski #1 - 984.4.24
+
+- Technologia, która spośród wielu możliwości nakłada na człowieka inną jego możliwość.
+
+- Wiem, że Yi Sang brał udział w jej tworzeniu, ale o co go nie zapytam, recytuje jednym ciągiem rzeczy nie do zrozumienia, więc raczej nie zapiszę tu nic przydatnego.
+
+- Same Tożsamości odnajduje się za pomocą silnika Mephistophelesa. Nie wiem dokładnie, jak to działa, ale nie da się chyba ot tak znaleźć i utrwalić Tożsamości, której się chce. Czasem po wielu próbach i błędach trafia się na nową Tożsamość któregoś z Grzeszników.
+
+### Zapiski #2 - 984.4.25
+
+- Nie potrafię dokładnie opisać słowami, jak używa się Tożsamości… (To raczej dzieje się samo, nie wiem kiedy).
+
+Gdy zsynchronizuję wydobytą Tożsamość z LCB-PDA i szybą autobusu, nawiązuje się jakaś rozmowa czy więź.
+
+Kiedy przywołuję w myślach Tożsamość Grzesznika, z którym się zestroiłem, czuję, że coś nas łączy, jakbym rozmawiał z nim jak zwykle… a w chwili, gdy Grzesznik i ja bez słów się zgadzamy, rozlega się brzęk tłuczonego szkła i Tożsamość nakłada się na Grzesznika.
+
+…Nie umiem tego lepiej opisać.
+
+- Grzesznik z nałożoną Tożsamością wygląda zupełnie inaczej niż zwykle. Chodzi nie tylko o strój czy broń: zmienia się też charakter, czasem tak bardzo, że przechodzą mnie ciarki, czy to na pewno ten Grzesznik, którego znam.
+
+Na szczęście, kiedy przestaje się używać Tożsamości, chyba wracają do siebie. Ale gdy używa się jej długo, czasem zostają drobne skutki uboczne albo echo i charakter Tożsamości daje o sobie znać.
+:::
+}}
+
+{{opracowanie
+Zapiski mówią to, czego karta dotąd nie ujmowała w jednym miejscu: Tożsamość to „technologia, która spośród wielu możliwości nakłada na człowieka inną jego możliwość”. Dante wie, że [[yi-sang|Yi Sang]] „brał udział w jej tworzeniu”, ale nie potrafi nic z niego wydobyć — ten „recytuje jednym ciągiem rzeczy nie do zrozumienia”. Samo odnajdywanie Tożsamości odbywa się przez silnik [[mephistopheles|Mephistophelesa]] i „nie da się chyba ot tak znaleźć i utrwalić Tożsamości, której się chce” ([[synchronizacja-tozsamosci|Synchronizacja Tożsamości]]).
+}}}}
+
+{{opracowanie
+Drugi zapisek opisuje doświadczenie, nie mechanizm. Dante „nie potrafi dokładnie opisać słowami, jak używa się Tożsamości”, bo „to raczej dzieje się samo”. Momenty są dwa: „gdy zsynchronizuję wydobytą Tożsamość z LCB-PDA i szybą autobusu, nawiązuje się jakaś rozmowa czy więź”, a potem — „w chwili, gdy Grzesznik i ja bez słów się zgadzamy, rozlega się brzęk tłuczonego szkła i Tożsamość nakłada się na Grzesznika”. Efekt jest nie tylko wizualny: „zmienia się też charakter, czasem tak bardzo, że przechodzą mnie ciarki, czy to na pewno ten Grzesznik, którego znam” ([[grzesznicy|Grzesznicy]]).
+}}}}
+
+{{opracowanie
+Trzecia rzecz jest ostrzeżeniem, które tłumaczy, dlaczego Tożsamości nie nakłada się na stałe: „kiedy przestaje się używać Tożsamości, chyba wracają do siebie. Ale gdy używa się jej długo, czasem zostają drobne skutki uboczne albo echo i charakter Tożsamości daje o sobie znać”. To ten sam mechanizm, który w lochu pod Calw prowadzi do [[korozja-ego|Korozji E.G.O]] — stanu, w którym cudza jaźń zjada własną ([[ego|E.G.O]]).
+}}}}
 
 ## Lochy Lustra
 
+{{dostawa
+:::zapis
 ### Zapiski #1 - 984.5.18
 
 - Lochy, do których wchodzi się przez Tylne Drzwi.

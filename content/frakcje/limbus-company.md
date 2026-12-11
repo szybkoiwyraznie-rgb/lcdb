@@ -88,7 +88,11 @@ W Światach Lustrzanych dwanaścioro Grzeszników rozchodzi się po Mieście, al
 }}
 
 {{opracowanie
-Dwie z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lccb-ishmael|Zastępca kierownika LCCB]] przenosi [[ishmael|Ishmael]] do [[lcc|LCC]] sprzed wyprawy, a [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]] wysyła [[sinclair|Sinclaira]] na egzamin do [[stowarzyszenie-zwei|Zwei]]. W obu przypadkach firma znika z tła — lustro pokazuje Grzesznika w mundurze kogoś innego.
+Trzy z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lccb-ishmael|Zastępca kierownika LCCB]] przenosi [[ishmael|Ishmael]] do [[lcc|LCC]] sprzed wyprawy, a [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]] wysyła [[sinclair|Sinclaira]] na egzamin do [[stowarzyszenie-zwei|Zwei]]. W obu przypadkach firma znika z tła — lustro pokazuje Grzesznika w mundurze kogoś innego.
+}}
+
+{{opracowanie
+Trzecia idzie w przeciwną stronę: [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu W Corp.]] zostawia [[hong-lu|Hong Lu]] w [[w-corp|W Corp.]], a mimo to karta wymienia Limbus Company obok Skrzydła — bo to Tożsamość „z firmy, ale nie dla firmy”. Hong Lu mówi wprost, że „nie czerpał z pracy żadnej satysfakcji”, a jego historia kończy się na 2. poziomie, gdy towarzysz awansował dalej. W Światach Lustrzanych Limbus Company nie jest więc jedynym pracodawcą Grzesznika: bywa tym, do którego się wraca po sprzątaniu cudzych pociągów ([[nic|Nici]]).
 }}
 
 ## W notatkach Dantego

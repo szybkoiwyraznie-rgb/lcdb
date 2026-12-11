@@ -26,6 +26,8 @@ Trzy stopnie różni nazwa czynności, którą kończą spór, nie siła. U mło
 {{opracowanie
 - Etap 3-16, dwie kopie w pierwszej fali na rynku [[calw|Calw]] — etap bez fabuły poza rozmową o odwadze, więc walka jest jedynym, co o niej wiadomo ([[odwaga|Odwaga]]).
 - Etap 3-12, trzecia fala — jedna kopia jako wsparcie obok [[usluzny-inkwizytor-n-corp|Usłużnych]] i [[posluszny-inkwizytor-n-corp|Posłusznych Inkwizytorów N Corp.]] Deployment nie ma dla tego etapu fabuły, więc walka jest jedynym, co o nim wiadomo ([[calw|Calw]]; [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+- Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 0, „Korytarz podziemnego kościoła”) — Spotkanie 14: ×3, poziom 26, cała fala złożona wyłącznie z Oddanych. Trzy kopie naraz to więcej, niż oddział wystawia gdziekolwiek indziej w tej kronice — w Calw chodził po dwóch ([[n-corp|N Corp.]]; [[pieczec-n-corp|Pieczęć N Corp.]]).
+
 }}
 
 ## Nazwa
