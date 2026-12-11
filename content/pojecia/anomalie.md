@@ -60,6 +60,16 @@ W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nie
 - [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]], dwie wielkie Anomalie drugiego i trzeciego piętra.
 }}
 
+## Anomalie w lochu pod Calw
+
+{{opracowanie
+Loch pod [[calw|Calw]] nie jest filią L Corp., ale Anomalii mu nie brakuje. W zestawieniu etapu 3-22 pojawiają się cztery: [[czworonozna-bestia|Czworonożna Bestia]], jedyna w tym lochu istota bossowa (×2 w strefie zamkniętej szóstego sektora, łącznie pięć razy w czterech spotkaniach), oraz trzy Peccatula — [[peccatulum-luxuriae|Luxuriae]] w strefie więziennej czwartego sektora, [[peccatulum-superbiae|Superbiae]] obok niej, i [[peccatulum-irae|Irae]] w izolatkach dla skorodowanych. To ten sam ród istot, który kronika zna z Filii D-02, ale w innym miejscu i pod innym gospodarzem.
+}}}}
+
+{{opracowanie
+Różnica jest w tym, kto je trzyma. W Filii D-02 Anomalie zamknięto „razem z pracownikami”, a Faust mówiła, że na każdym piętrze „powinna rządzić jakaś Anomalia”. W Calw piętro dzieli się na dwie strefy: pierwsza to „miejsce, gdzie dobrowolnie wywołuje się u siebie Korozję”, druga — izolatki i strefa zamknięta — należy do istot, które nikogo nie słuchają. Inkwizycja sądzi ludzi, a z Anomaliami po prostu walczy ([[korozja-ego|Korozja E.G.O]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}}}
+
 ## Jądro Anomalii
 
 {{dostawa

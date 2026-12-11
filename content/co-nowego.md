@@ -6,7 +6,7 @@ Szóste piętro lochu pod Calw nie jest salą tortur. Faust od razu to zauważa:
 
 Najmocniejsze jest jednak wyznanie [[dante|Dantego]], pierwsze takie w Canto III. Patrzy na skorodowanego Inkwizytora i liczy: oni tracą własne ja, goniąc za Złotą Gałęzią, której „czy w ogóle zostanie użyta w imię ich wartości” nie wiedzą — a on sam „działam, nie wiedząc, do czego doprowadzi Złota Gałąź, to ja także niczym się nie różnię od tych szpetnych skorodowanych”.
 
-Zestawienie zamyka piętro walką bossową z [[czworonozna-bestia|Czworonożną Bestią]] — istotą o tych samych zdolnościach stałych co Pełzający Inkwizytor, która poniżej połowy życia wchodzi w Szał co turę. Wpada też [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] — [[meursault|Meursault]] w biurze, gdzie „większość stukotu klawiatur… dobiega chyba właśnie stąd”, i z przekonaniem, że „to zupełnie oczywiste, że bierze całą pracę na siebie”.
+Zestawienie zamyka piętro walką bossową z [[czworonozna-bestia|Czworonożną Bestią]] — nową Anomalią, która poniżej połowy życia wchodzi w Szał co turę. Wpada też [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] — [[meursault|Meursault]] w biurze, gdzie „większość stukotu klawiatur… dobiega chyba właśnie stąd”, i z przekonaniem, że „to zupełnie oczywiste, że bierze całą pracę na siebie”.
 
 Notatki domykają trzy rachunki świata: co to [[enkefalina|Enkefalina]] (zielone paliwo L Corp., które Mephistopheles wyciąga z ludzi), czym jest [[interpretacja-anomalii|Interpretacja Anomalii]] (wzmacnianie E.G.O przez rozsupływanie jądra Anomalii) i czym jest [[nic|Nić]] („wszystkie możliwości splecione w nici” — przedmiot, od którego mętnieje w głowie).
 

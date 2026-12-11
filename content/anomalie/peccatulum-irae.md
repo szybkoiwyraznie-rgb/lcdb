@@ -58,6 +58,10 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 - [[filia-k-02|Filia K-02]] — Spotkanie 1 „Wejście do piwnicy” (piętro 1, sektor 1), dwie w pierwszej fali obok [[peccatulum-superbiae|Peccatulum Superbiae]]; Spotkanie 2 ta sama trójka w innym układzie. Zestawienie: ×13 w 8 spotkaniach, także jako wsparcie.
 }}
 
+{{opracowanie
+- Loch pod [[calw|Calw]], etap 3-22: spotkanie 9 w „Izolatkach dla skorodowanych” (piętro 1, sektor 5) — ×2, poziom 24, obok Pełzającego Inkwizytora. W zestawieniu tej części występuje ×4 w czterech spotkaniach, zawsze jako wsparcie.
+}}
+
 ## Nazwa
 
 {{kwerenda
