@@ -5,6 +5,7 @@ tytul: Fikser Biura Trzonowiec
 grzesznik: yi-sang
 frakcje: [biuro-trzonowiec]
 kolejnosc: 2
+przypisanie: "Season 2: Reminiscence [Special Attendance Check Event]"
 zapis: rozgrywka/zapisy/2026-12-05-093-fikser-biura-trzonowiec-yi-sang-tozsamosc.md
 streszczenie: "Tożsamość Yi Sanga — Fikser w biurze Fikserów, który wszystko traktuje jako kontrakt: „By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt”. W historii biura jego przełożoną jest Outis, a biuro zdobywa zlecenie od Skrzydła, od samego R Corp."
 pojecia: [tozsamosci, fikserzy, stowarzyszenia-i-biura, skrzydla]

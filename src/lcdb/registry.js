@@ -120,7 +120,7 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
   tozsamosc: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
@@ -602,6 +602,9 @@ export function walidujStrone(strona, ctx) {
       }
       if (typeof strona.zapis !== 'string' || !TOZSAMOSC_RE.test(strona.zapis)) {
         p.push(`${gdzie}: Tożsamość wymaga pola "zapis" ze ścieżką do archiwum …-tozsamosc.md (ADR 0022, 0023)`);
+      }
+      if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
+        p.push(`${gdzie}: Tożsamość wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard", „Season 1: Orientation") — ADR 0039`);
       }
       break;
     }

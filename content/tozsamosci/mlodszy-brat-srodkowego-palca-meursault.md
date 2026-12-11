@@ -5,6 +5,7 @@ tytul: Młodszy Brat Środkowego Palca
 grzesznik: meursault
 frakcje: [srodkowy-palec]
 kolejnosc: 2
+przypisanie: "Season 3: Bon Voyage"
 zapis: rozgrywka/zapisy/2026-12-06-106-mlodszy-brat-srodkowego-palca-meursault-tozsamosc.md
 streszczenie: "Tożsamość Meursault — Młodszy Brat Środkowego Palca: „Służę Starszemu Bratu. To wszystko.”, a rękę wiedzie mu Księga zemsty — „Tym razem stosuje się… artykuł 3, ustęp 1…”. Obserwuje dokładnie: „Okazało się, że jest ich znacznie więcej.” Ciosy nazywają rodzinne więzi: Pamiętamy, Łańcuchy lojalności, Zapisujemy, a obrona to Oddać z nawiązką."
 pojecia: [tozsamosci]

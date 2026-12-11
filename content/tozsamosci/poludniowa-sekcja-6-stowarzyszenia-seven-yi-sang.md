@@ -5,6 +5,7 @@ tytul: Południowa Sekcja 6 Stowarzyszenia Seven
 grzesznik: yi-sang
 frakcje: [stowarzyszenie-seven]
 kolejnosc: 2
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-10-162-poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang-tozsamosc.md
 streszczenie: "Tożsamość Yi Sanga z Południowej Sekcji 6 Stowarzyszenia Seven: badacz, który zamiast walczyć, obserwuje i wyciąga wnioski. Trzy ciosy szermiercze — Flèche, Riposta i Moulinet — nakładają Rozerwanie, a obroną jest Garda, więc każdy atak w niego kończy się ripostą."
 pojecia: [tozsamosci, stowarzyszenia-i-biura]

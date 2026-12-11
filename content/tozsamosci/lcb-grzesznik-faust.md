@@ -5,6 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: faust
 frakcje: [limbus-company]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-11-29-027-lcb-grzesznik-faust-tozsamosc.md
 streszczenie: Faust jako Grzesznica Limbus Company — ciosy Cięcie w dół i Wiercące pchnięcie, zdolności Analiza i Obserwacja, słowa geniusza, który zna wszystkie odpowiedzi.
 watki: [gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu]

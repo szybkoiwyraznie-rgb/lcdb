@@ -145,6 +145,45 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
 });
 
+test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const html = wyrenderujWidok(parsujHash('#/tozsamosci'));
+  assert.match(html, /Przypisanie:/, 'pasek filtrów Tożsamości wg przypisania');
+
+  // Każda Tożsamość deklaruje przypisanie — inaczej filtr gubiłby karty.
+  const tozsamosci = Object.values(strony).filter((s) => s.typ === 'tozsamosc');
+  for (const t of tozsamosci) {
+    assert.ok(typeof t.przypisanie === 'string' && t.przypisanie.length > 0, `${t.slug} deklaruje przypisanie`);
+  }
+
+  const slugi = (zapytanie) => [...wyrenderujWidok(parsujHash(`#/tozsamosci?${zapytanie}`))
+    .matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+
+  // Standard: dwanaście Tożsamości LCB bazowych plus te wypuszczone w podstawie.
+  const standard = slugi('przypisanie=Standard');
+  const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
+  assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
+  assert.equal(standard.length, 19, 'dziewiętnaście Tożsamości z podstawy');
+
+  const orientation = slugi('przypisanie=Season 1: Orientation');
+  assert.deepEqual(orientation.sort(), [
+    'dyrektor-g-corp-outis',
+    'ocalala-pracownica-lobotomy-corporation-faust',
+    'sredni-mlot-n-corp-don-quixote',
+    'sredni-mlot-n-corp-rodion',
+    'zastepca-kierownika-lccb-ishmael',
+  ].sort(), 'Season 1: Orientation — pięć Tożsamości');
+
+  assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage'), ['mlodszy-brat-srodkowego-palca-meursault'], 'Season 3: Bon Voyage');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
+    ['fikser-biura-trzonowiec-yi-sang'], 'Season 2: Reminiscence');
+
+  // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
+  const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');
+  assert.equal(sevenStandard.length, 3, 'Seven: wszystkie trzy Tożsamości z podstawy');
+});
+
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));

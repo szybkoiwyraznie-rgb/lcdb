@@ -36,7 +36,7 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
-  tozsamosc: [{ pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }],
+  tozsamosc: [{ pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
   przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
@@ -63,6 +63,23 @@ function sortujListe(typ, elementy) {
   });
 }
 
+/**
+ * Kolejność przypisań na pasku filtra: Standard (podstawa, dostępna od początku) przed
+ * sezonami, a sezony po numerze. Wszystko inne — na końcu, alfabetycznie.
+ */
+function porownajPrzypisanie(a, b) {
+  const ranga = (w) => {
+    const t = String(w);
+    if (t === 'Standard') return [0, 0, t];
+    const m = t.match(/^Season\s+(\d+)/);
+    if (m) return [1, Number(m[1]), t];
+    return [2, 0, t];
+  };
+  const [ga, na, ta] = ranga(a);
+  const [gb, nb, tb] = ranga(b);
+  return ga - gb || na - nb || ta.localeCompare(tb, 'pl');
+}
+
 function pasekFiltrow(typ, wszystkie, zapytanie) {
   const definicje = POLA_FILTRU[typ] ?? [];
   if (definicje.length === 0 || wszystkie.length < 2) return '';
@@ -73,7 +90,8 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
     const wartosci = [...new Set(wszystkie.flatMap((s) => {
       const w = s[pole];
       return Array.isArray(w) ? w : [w];
-    }).filter(Boolean))];
+    }).filter(Boolean))]
+      .sort((a, b) => (pole === 'przypisanie' ? porownajPrzypisanie(a, b) : String(a).localeCompare(String(b), 'pl')));
     if (wartosci.length < 2) continue;
     const aktywna = zapytanie[pole] ?? '';
     const linkWszystkie = hrefListy(typ);
@@ -95,6 +113,7 @@ function podtytulKarty(strona) {
   const czesci = [];
   if (strona.numer_grzesznika !== undefined) czesci.push(`Grzesznik nr ${strona.numer_grzesznika}`);
   if (strona.typ === 'tozsamosc' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
+  if (strona.typ === 'tozsamosc' && strona.przypisanie) czesci.push(strona.przypisanie);
   if (strona.rola) czesci.push(nazwaRodzaju(strona.rola));
   if (strona.rodzaj) czesci.push(nazwaRodzaju(strona.rodzaj));
   if (strona.rodzaj_watku) czesci.push(nazwaRodzaju(strona.rodzaj_watku));

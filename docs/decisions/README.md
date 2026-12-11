@@ -48,3 +48,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0036](0036-kwerenda-mowi-czego-brakuje.md) | Kwerenda mówi, czego brakuje na karcie: członkostwo dwukierunkowe, wypisane braki wzmianek i brama domykająca katalog | przyjęta (2026-12-08) |
 | [0037](0037-zestawienie-bez-fabuly-do-archiwum-przyszlosci.md) | Brak fabuły w dostawie to deklaracja: deployment etapu bez fabuły wchodzi do bazy w całości (`etapy_bez_fabuly`) | przyjęta (2026-12-08) |
 | [0038](0038-trzy-kategorie-danych-o-tozsamosci.md) | Trzy kategorie danych o Tożsamości: ciosy i nazwy, odzywki, fabuła Tożsamości — każda w swojej sekcji, fabuła nigdy jako scena Canto | przyjęta (2026-12-10) |
+| [0039](0039-przypisanie-tozsamosci.md) | Przypisanie Tożsamości: moment wejścia do gry (`Standard`, `Season N: …`) jako wymagane pole, filtr listy i metryka strony | przyjęta (2026-12-10) |

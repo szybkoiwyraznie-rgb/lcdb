@@ -5,6 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: ishmael
 frakcje: [limbus-company]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-01-051-grzesznik-lcb-ishmael-tozsamosc.md
 streszczenie: Ishmael jako Grzesznica Limbus Company. Bije tępo, a ciosy nazywają się Mocny cios, Wślizg i Uderzenie tarczą. Słowa kogoś, kto ceni rozsądek i efektywność, nie prosi o zrozumienie, a o wrogu mówi jak o statku, który rozbił się o rafy i idzie na dno.
 pojecia: [tozsamosci]

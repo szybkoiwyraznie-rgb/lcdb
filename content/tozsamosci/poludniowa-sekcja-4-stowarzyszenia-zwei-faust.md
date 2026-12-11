@@ -5,6 +5,7 @@ tytul: Południowa Sekcja 4 Stowarzyszenia Zwei
 grzesznik: faust
 frakcje: [stowarzyszenie-zwei]
 kolejnosc: 3
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-10-167-poludniowa-sekcja-4-stowarzyszenia-zwei-faust-tozsamosc.md
 streszczenie: "Tożsamość Faust z Południowej Sekcji 4 Stowarzyszenia Zwei: ochrona klienta i patrol. Trzy ciosy — Patrol, Ochrona klienta i Prawo i porządek — budują jej obronę, a Garda domyka wymianę. Faust mówi o sobie w trzeciej osobie i nie znosi, gdy ktoś ją obserwuje."
 pojecia: [tozsamosci, stowarzyszenia-i-biura]

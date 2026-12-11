@@ -5,6 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: rodion
 frakcje: [limbus-company]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-02-056-grzesznik-lcb-rodion-tozsamosc.md
 streszczenie: "Rodion jako Grzesznica Limbus Company. Tnie toporem Rąbnięciem z góry i Serią cięć toporem, sądzi Rozprawą, a w obronie staje Kontrą. Słowa kogoś, kto kocha pieniądze i dobrą zabawę — na powitanie prosi o śniadanie, w rozmowie wyznaje, że kto kocha pieniądze, zawsze wygrywa, a w boju czeka na nagrodę."
 pojecia: [tozsamosci]
