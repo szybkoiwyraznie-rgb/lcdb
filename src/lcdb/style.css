@@ -229,12 +229,16 @@ a:hover {
 
 .menu-rozwijane {
   position: absolute;
-  top: calc(100% + 0.35rem);
+  /* Panel przylega do grupy (bez szczeliny), a odstęp wizualny robi przezroczysty
+     bufor w ::before. Szczelina `top: 100% + X` przerywała :hover — kursor wjeżdżał
+     w puste miejsce, które nie należało do grupy, i menu znikało w drodze do opcji. */
+  top: 100%;
   left: 0;
   z-index: 50;
   min-width: 12rem;
   display: none;
   flex-direction: column;
+  margin-top: 0.35rem;
   padding: 0.35rem;
   background: var(--tlo-karty);
   border: 1px solid var(--ramka);
@@ -242,6 +246,19 @@ a:hover {
   box-shadow: var(--cien);
 }
 
+/* Przezroczysty most nad marginesem: łapie kursor i utrzymuje :hover grupy.
+   Bez niego kursor wjeżdżający w odstęp opuszcza grupę i panel znika w połowie drogi. */
+.menu-rozwijane::before {
+  content: '';
+  position: absolute;
+  top: -0.4rem;
+  /* Szerszy niż panel, żeby kursor idący po skosie też trafiał w grupę. */
+  left: -0.5rem;
+  right: -0.5rem;
+  height: 0.4rem;
+}
+
+/* Panel otwarty klikiem trzyma się także wtedy, gdy kursor zjedzie na chwilę obok. */
 .menu-grupa.otwarta .menu-rozwijane {
   display: flex;
 }
@@ -251,15 +268,19 @@ a:hover {
   white-space: nowrap;
 }
 
-/* Na urządzeniach z kursorem wystarczy najechanie, żeby zajrzeć do grupy. */
+/* Na urządzeniach z kursorem najechanie samo otwiera panel — ale TYLKO gdy grupa nie
+   została świadomie zamknięta klikiem. Bez tego warunku panel otwarty kursorem nie dawał
+   się zamknąć: :hover trzymał go widocznym mimo usunięcia klasy .otwarta.
+   Klasa `zamknieta` jest ustawiana przez skrypt i zdejmowana przy opuszczeniu grupy. */
 @media (hover: hover) {
-  .menu-grupa:hover .menu-rozwijane {
+  .menu-grupa:not(.zamknieta):hover .menu-rozwijane {
     display: flex;
   }
 }
 
-/* Klawiatura: fokus na przycisku albo w liście trzyma ją otwartą. */
-.menu-grupa:focus-within .menu-rozwijane {
+/* Klawiatura: fokus na przycisku albo w liście trzyma ją otwartą — ale tak samo
+   jak przy :hover, świadome zamknięcie klikiem ma pierwszeństwo. */
+.menu-grupa:not(.zamknieta):focus-within .menu-rozwijane {
   display: flex;
 }
 

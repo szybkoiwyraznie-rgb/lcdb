@@ -52,6 +52,26 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
   }
 });
 
+test('rozwijane menu belki nie ma martwej szczeliny i nie blokuje się kursorem (ADR 0040)', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'src', 'lcdb', 'style.css'), 'utf8');
+  const panel = (css.match(/\.menu-rozwijane \{([\s\S]*?)\}/) || [])[1] ?? '';
+  // Panel musi przylegać do grupy. Szczelina `top: 100% + X` przerywała :hover — kursor
+  // wjeżdżał w puste miejsce poza grupą i panel znikał w drodze do opcji.
+  assert.doesNotMatch(panel, /top:\s*calc\(100%/, 'panel nie może zaczynać się poniżej grupy');
+  assert.match(panel, /top:\s*100%/, 'panel przylega do grupy');
+  // Odstęp wizualny nadrabia przezroczysty most łapiący kursor.
+  assert.match(css, /\.menu-rozwijane::before \{[\s\S]*?top:\s*-[\d.]+rem/, 'most nad marginesem łapie kursor');
+
+  // :hover i :focus-within nie mogą trzymać panelu wbrew zamknięciu klikiem.
+  assert.match(css, /\.menu-grupa:not\(\.zamknieta\):hover \.menu-rozwijane/, ':hover respektuje zamknięcie');
+  assert.match(css, /\.menu-grupa:not\(\.zamknieta\):focus-within \.menu-rozwijane/, ':focus-within respektuje zamknięcie');
+
+  // Skrypt musi zdejmować blokadę po opuszczeniu grupy, inaczej panel przestałby się otwierać.
+  const main = fs.readFileSync(path.join(ROOT, 'src', 'lcdb', 'main.js'), 'utf8');
+  assert.match(main, /'mouseout'/, 'blokada zdejmowana po opuszczeniu grupy');
+  assert.match(main, /zamknijGrupe\(grupa, \{ naStale: true \}\)/, 'klik w przycisk otwartej grupy zamyka ją na stałe');
+});
+
 test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 0040)', () => {
   zaladuj();
   // Cała nawigacja: MENU (17 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
