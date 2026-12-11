@@ -8,21 +8,46 @@ import { hrefDlaSlug } from './links.js';
 import { czasBazy, dajDane } from './data.js';
 
 /** Główne pozycje nawigacji — kolejność odpowiada strukturze opowieści i świata Miasta (ADR 0004). */
+/**
+ * Jedna lista działów dla obu nawigacji: górnej belki na podstronach i kafli na stronie głównej.
+ * Zestaw jest sumą obu dawnych (belka miała 13 pozycji, kafle 15) — 17 linków, bez dubli.
+ * Kolejność jest porządkiem czytania: najpierw szkielet opowieści (chronologia, rozdziały,
+ * epizody, sceny, wątki), potem ludzie i organizacje, potem świat, na końcu odczytania.
+ * `typ` służy kaflom (liczba pozycji, klasa CSS), `klucz` — podświetleniu w belce.
+ */
 export const MENU = [
-  { href: '#/chronologia', etykieta: 'Chronologia', klucz: 'chronologia' },
-  { href: '#/rozdzialy', etykieta: 'Rozdziały', klucz: 'rozdzial' },
-  { href: '#/grzesznicy', etykieta: 'Grzesznicy', klucz: 'grzesznicy' },
-  { href: '#/watki', etykieta: 'Wątki', klucz: 'watek' },
-  { href: '#/postacie', etykieta: 'Postacie', klucz: 'postac' },
-  { href: '#/frakcje', etykieta: 'Frakcje', klucz: 'frakcja' },
-  { href: '#/przeciwnicy', etykieta: 'Przeciwnicy', klucz: 'przeciwnik' },
-  { href: '#/anomalie', etykieta: 'Anomalie', klucz: 'anomalia' },
-  { href: '#/dzielnice', etykieta: 'Dzielnice', klucz: 'dzielnica' },
-  { href: '#/miejsca', etykieta: 'Miejsca', klucz: 'miejsce' },
-  { href: '#/konteksty', etykieta: 'Konteksty', klucz: 'kontekst' },
-  { href: '#/pojecia', etykieta: 'Pojęcia', klucz: 'pojecie' },
-  { href: '#/hipotezy', etykieta: 'Interpretacje', klucz: 'hipotezy' },
+  { href: '#/chronologia', etykieta: 'Chronologia', klucz: 'chronologia', typ: 'chronologia', opis: 'Pieśń po pieśni, od prologu do ostatniej opowiedzianej sceny', grupa: 'Opowieść' },
+  { href: '#/rozdzialy', etykieta: 'Rozdziały', klucz: 'rozdzial', typ: 'rozdzial', grupa: 'Opowieść', opis: 'Pieśni, interludia i krótkie opowieści z drogi przez Miasto' },
+  { href: '#/epizody', etykieta: 'Epizody', klucz: 'epizod', typ: 'epizod', grupa: 'Opowieść', opis: 'Kolejne przystanki i zamknięte etapy podróży' },
+  { href: '#/sceny', etykieta: 'Sceny', klucz: 'scena', typ: 'scena', grupa: 'Opowieść', opis: 'Dosłowne rozmowy, zdarzenia i ich odczytanie' },
+  { href: '#/watki', etykieta: 'Wątki', klucz: 'watek', typ: 'watek', grupa: 'Opowieść', opis: 'Pytania, obietnice i tajemnice biegnące przez rozdziały' },
+  { href: '#/grzesznicy', etykieta: 'Grzesznicy', klucz: 'grzesznicy', typ: 'grzesznicy', grupa: 'Ludzie', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
+  { href: '#/tozsamosci', etykieta: 'Tożsamości', klucz: 'grzesznicy', typ: 'tozsamosc', grupa: 'Ludzie', opis: 'Możliwości z lustrzanych światów, które Grzesznicy przybierają' },
+  { href: '#/postacie', etykieta: 'Postacie', klucz: 'postac', typ: 'postac', grupa: 'Ludzie', opis: 'Przewodnicy, Fikserzy i mieszkańcy Miasta' },
+  { href: '#/frakcje', etykieta: 'Frakcje', klucz: 'frakcja', typ: 'frakcja', grupa: 'Ludzie', opis: 'Skrzydła, stowarzyszenia Fikserów, biura i syndykaty' },
+  { href: '#/przeciwnicy', etykieta: 'Przeciwnicy', klucz: 'przeciwnik', typ: 'przeciwnik', grupa: 'Zagrożenia', opis: 'Chuligani, żołnierze i wszyscy, z którymi Grzesznicy stanęli do walki' },
+  { href: '#/anomalie', etykieta: 'Anomalie', klucz: 'anomalia', typ: 'anomalia', grupa: 'Zagrożenia', opis: 'Istoty z filii L Corp., każda z własnym imieniem i naturą' },
+  { href: '#/dzielnice', etykieta: 'Dzielnice', klucz: 'dzielnica', typ: 'dzielnica', grupa: 'Świat', opis: 'Dzielnice Miasta, Gniazda, Zaułki i pogranicze' },
+  { href: '#/miejsca', etykieta: 'Miejsca', klucz: 'miejsce', typ: 'miejsce', grupa: 'Świat', opis: 'Autobus, filie, warsztaty i zaułki poznane po drodze' },
+  { href: '#/konteksty', etykieta: 'Konteksty', klucz: 'kontekst', typ: 'kontekst', grupa: 'Świat', opis: 'Dzieła literackie, mity i idee odbite w opowieści' },
+  { href: '#/pojecia', etykieta: 'Pojęcia', klucz: 'pojecie', typ: 'pojecie', grupa: 'Świat', opis: 'Zjawiska, osobliwości i prawa rządzące Miastem' },
+  { href: '#/hipotezy', etykieta: 'Interpretacje', klucz: 'hipotezy', typ: 'hipotezy', grupa: 'Odczytania', opis: 'Odczytania i przypuszczenia opatrzone miarą pewności' },
+  { href: '#/tagi', etykieta: 'Motywy', klucz: 'tagi', typ: 'tagi', grupa: 'Odczytania', opis: 'Powracające obrazy i słowa, które łączą odległe sceny' },
 ];
+
+/**
+ * Pozycje MENU zebrane w grupy rozwijane w górnej belce. 17 płaskich linków nie mieści się
+ * w jednej linii (potrzeba ~1800 px przy 1240 px szerokości), a zawinięta belka zjada
+ * pół ekranu na telefonie. Grupy trzymają cały zestaw — nic nie ubywa, tylko zwija się.
+ */
+export const GRUPY_MENU = ['Opowieść', 'Ludzie', 'Zagrożenia', 'Świat', 'Odczytania'];
+
+export function menuZgrupowane() {
+  return GRUPY_MENU.map((grupa) => ({
+    grupa,
+    pozycje: MENU.filter((m) => m.grupa === grupa),
+  })).filter((g) => g.pozycje.length > 0);
+}
 
 export const NAZWY_TYPU = {
   rozdzial: { j: 'Rozdział', m: 'Rozdziały', o: ['rozdział', 'rozdziały', 'rozdziałów'] },
@@ -279,9 +304,11 @@ export function stopkaHtml() {
   <div class="stopka-wewn">
     <span>Limbus Company — kronika opowieści · tylko to, co już wybrzmiało</span>
     <nav aria-label="Informacje o kronice">
+      <a href="#/szukaj">Szukaj</a>
       <a href="#/co-nowego">Ostatnio opowiedziane</a>
       <a href="#/tagi">Motywy</a>
       <a href="#/o-bazie">Jak czytać kronikę</a>
+      <button type="button" class="przycisk-ikona stopka-motyw" data-przelacznik-motywu title="Przełącz motyw jasny / ciemny" aria-label="Przełącz motyw">◐</button>
       ${czas ? `<span class="meta">aktualizacja ${escapeHtml(czas)}</span>` : ''}
     </nav>
   </div>

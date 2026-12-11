@@ -49,3 +49,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0037](0037-zestawienie-bez-fabuly-do-archiwum-przyszlosci.md) | Brak fabuły w dostawie to deklaracja: deployment etapu bez fabuły wchodzi do bazy w całości (`etapy_bez_fabuly`) | przyjęta (2026-12-08) |
 | [0038](0038-trzy-kategorie-danych-o-tozsamosci.md) | Trzy kategorie danych o Tożsamości: ciosy i nazwy, odzywki, fabuła Tożsamości — każda w swojej sekcji, fabuła nigdy jako scena Canto | przyjęta (2026-12-10) |
 | [0039](0039-przypisanie-tozsamosci.md) | Przypisanie Tożsamości: moment wejścia do gry (`Standard`, `Season N: …`) jako wymagane pole, filtr listy i metryka strony | przyjęta (2026-12-10) |
+| [0040](0040-jedna-nawigacja.md) | Jedna nawigacja: `MENU` jako wspólne źródło belki i kafli; strona główna bez belki, podstrony bez kafli, belka w pięciu rozwijanych grupach | przyjęta (2026-12-10) |

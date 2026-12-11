@@ -4,6 +4,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -36,14 +37,37 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 15, '10 działów opowieści + Grzesznicy (ADR 0023) + Tożsamości + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
+  // Kafle i górna belka to jeden zestaw linków (ADR 0040): strona główna nie ma belki,
+  // więc kafle muszą pokryć dokładnie wszystkie pozycje MENU — bez dubli i bez braków.
+  assert.deepEqual([...kafle].sort(), [...MENU.map((m) => m.href)].sort(),
+    'kafle strony głównej = pełny zestaw działów z MENU');
+  assert.equal(new Set(kafle).size, kafle.length, 'żaden kafel się nie dubluje');
   assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
   assert.ok(kafle.includes('#/tozsamosci'), 'kafel Tożsamości na stronie głównej prowadzi do listy Tożsamości');
+  assert.ok(kafle.includes('#/epizody') && kafle.includes('#/sceny'), 'kafle Epizodów i Scen — działów, których belka wcześniej nie miała');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');
     assert.ok(wyrenderujWidok(dop).length > 50);
   }
+});
+
+test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 0040)', () => {
+  zaladuj();
+  // Cała nawigacja: MENU (17 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
+  assert.equal(MENU.length, 17, 'menu ma pełny zestaw: 17 działów');
+  const hrefs = MENU.map((m) => m.href);
+  assert.equal(new Set(hrefs).size, hrefs.length, 'żadna pozycja menu się nie dubluje');
+
+  // Na stronie głównej nie ma odnośników menu w treści poza kaflami — sprawdzamy, że kafle pokrywają MENU.
+  const home = wyrenderujWidok(parsujHash('#/'));
+  for (const href of hrefs) {
+    assert.ok(home.includes(`href="${href}"`), `strona główna linkuje do ${href}`);
+  }
+
+  // Wersja jednoplikowa buduje belkę raz; na stronie głównej ukrywa ją skrypt.
+  const html = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'), 'utf8');
+  assert.match(html, /naglowekEl\.hidden = naStronieGlownej/, 'skrypt ukrywa belkę na stronie głównej');
 });
 
 test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kart', () => {

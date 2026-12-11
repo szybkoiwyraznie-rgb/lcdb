@@ -4,7 +4,7 @@
 
 import { parsujHash } from './router.js';
 import { zainicjujDane, zapewnijDaneWidoku } from './ladowanie.js';
-import { MENU, nieZnalesc, tytulStrony, nazwaTypu, stopkaHtml } from './render.js';
+import { MENU, menuZgrupowane, nieZnalesc, tytulStrony, nazwaTypu, stopkaHtml } from './render.js';
 import { dajStrone } from './data.js';
 import { escapeHtml } from './markdown.js';
 import { renderHome } from './render-home.js';
@@ -104,6 +104,7 @@ function aktywnyKluczMenu(dopasowanie) {
   if (nazwa === 'chronologia' || nazwa === 'scena' || nazwa === 'epizod') return 'chronologia';
   if (nazwa === 'rozdzialy' || nazwa === 'rozdzial') return 'rozdzial';
   if (nazwa === 'hipotezy') return 'hipotezy';
+  if (nazwa === 'tagi') return 'tagi';
   if (nazwa === 'grzesznicy') return 'grzesznicy';
   if ((nazwa === 'lista' || nazwa === 'encja') && parametry.typ === 'tozsamosc') return 'grzesznicy';
   if ((nazwa === 'encja' || nazwa === 'podroz') && (parametry.typ ?? 'postac') === 'postac' && czyGrzesznik(dajStrone(parametry.slug))) return 'grzesznicy';
@@ -119,11 +120,20 @@ function nawigacjaHtml(aktywny) {
       <span class="marka-tekst">Limbus Company <small>kronika opowieści</small></span>
     </a>
     <nav class="menu-glowne" aria-label="Główne działy">
-      ${MENU.map((m) => `<a href="${m.href}" class="${m.klucz === aktywny ? 'aktywny' : ''}">${escapeHtml(m.etykieta)}</a>`).join('')}
+      ${menuZgrupowane().map(({ grupa, pozycje }) => {
+        const aktywnaGrupa = pozycje.some((m) => m.klucz === aktywny);
+        // Grupa z aktywną stroną dostaje wyróżnienie, a jej pierwsza pozycja — podkreślenie.
+        return `<div class="menu-grupa${aktywnaGrupa ? ' aktywna' : ''}">
+        <button type="button" class="menu-grupa-przycisk" aria-expanded="false" aria-haspopup="true">${escapeHtml(grupa)}<span class="menu-strzalka" aria-hidden="true">▾</span></button>
+        <div class="menu-rozwijane" role="menu">
+          ${pozycje.map((m) => `<a role="menuitem" href="${m.href}" class="${m.klucz === aktywny ? 'aktywny' : ''}">${escapeHtml(m.etykieta)}</a>`).join('')}
+        </div>
+      </div>`;
+      }).join('')}
     </nav>
     <div class="pasek-akcje">
       <a class="przycisk-ikona" href="#/szukaj" title="Szukaj w kronice" aria-label="Szukaj w kronice">⌕</a>
-      <button type="button" class="przycisk-ikona" id="przelacznik-motywu" title="Przełącz motyw jasny / ciemny" aria-label="Przełącz motyw">◐</button>
+      <button type="button" class="przycisk-ikona" data-przelacznik-motywu title="Przełącz motyw jasny / ciemny" aria-label="Przełącz motyw">◐</button>
     </div>
   </div>`;
 }
@@ -171,9 +181,39 @@ async function uruchomPrzegladarke() {
   async function odswiez() {
     const biezacy = ++numerNawigacji;
     const dopasowanie = parsujHash(globalThis.location.hash);
+    // Na stronie głównej nawigację zastępują kafle działów, więc belka jest ukryta —
+    // jeden zestaw linków w jednym miejscu, bez dublowania. Na podstronach jest tylko belka.
+    const naStronieGlownej = dopasowanie.nazwa === 'home';
     if (naglowekEl) {
-      naglowekEl.innerHTML = nawigacjaHtml(aktywnyKluczMenu(dopasowanie));
-      naglowekEl.querySelector('#przelacznik-motywu')?.addEventListener('click', () => {
+      naglowekEl.hidden = naStronieGlownej;
+      naglowekEl.innerHTML = naStronieGlownej ? '' : nawigacjaHtml(aktywnyKluczMenu(dopasowanie));
+    }
+    // Rozwijane grupy menu: klik otwiera, klik obok albo Escape zamyka. Bez JavaScriptu
+    // CSS pokazuje listę po najechaniu i po fokusie klawiatury (patrz style.css).
+    for (const grupa of d.querySelectorAll('.menu-grupa')) {
+      const przycisk = grupa.querySelector('.menu-grupa-przycisk');
+      przycisk?.addEventListener('click', (ev) => {
+        ev.stopPropagation();
+        const otwarta = grupa.classList.contains('otwarta');
+        for (const inna of d.querySelectorAll('.menu-grupa.otwarta')) {
+          inna.classList.remove('otwarta');
+          inna.querySelector('.menu-grupa-przycisk')?.setAttribute('aria-expanded', 'false');
+        }
+        if (!otwarta) {
+          grupa.classList.add('otwarta');
+          przycisk.setAttribute('aria-expanded', 'true');
+        }
+      });
+    }
+    d.addEventListener('click', () => {
+      for (const grupa of d.querySelectorAll('.menu-grupa.otwarta')) {
+        grupa.classList.remove('otwarta');
+        grupa.querySelector('.menu-grupa-przycisk')?.setAttribute('aria-expanded', 'false');
+      }
+    });
+    // Przełącznik motywu bywa w belce (podstrony) albo w stopce (strona główna bez belki).
+    for (const przycisk of d.querySelectorAll('[data-przelacznik-motywu]')) {
+      przycisk.addEventListener('click', () => {
         const nastepny = d.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
         zastosujMotyw(nastepny);
       });
