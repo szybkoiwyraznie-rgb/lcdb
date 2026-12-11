@@ -1,3 +1,13 @@
+## 2026-12-11 — Ostatni strzał
+
+[[guido-wytrwaly|Guido]] wraca — „Niedaleko rozległ się znajomy, złowróżbny dźwięk wleczonego po ziemi gwoździa” — i tym razem nie ma z nim rozmowy. [[outis|Outis]] proponuje bez emocji, by „dobijanie dla pewności weszło do podstawowego planu walki”, a Guido chwyta [[dante|Dantego]] za szyję i podnosi. Dante, który cofnął już zegar, wie, że przegrał: „Większość Grzeszników była ciężko ranna albo martwa”.
+
+Ratunek przychodzi od najmniej prawdopodobnej strony. [[sinclair|Sinclair]], „ledwie przytomny”, wstaje i wbija Guido gwóźdź w plecy — „nie wiadomo, skąd wziął tyle siły”. Inkwizytor odwraca się i odpowiada doktryną: „Dzierżąca rzekła niegdyś… że i ty mógłbyś być tym, który dzierży. Wszelako… dzierżysz nie w tę stronę”. Sinclair mówi tylko: „Nie… Już nie będę uciekał”, a [[saude|Saude]] komentuje: „…Dobra odpowiedź, panie Sinclairze”. Zanim toczy się dalej, wyjaśnia się, po co wcześniej mierzyła z pistoletu w Dantego: „Obiecali… że jeśli pomogę… się pana pozbyć… wypuszczą Effiego żywego…”. Jej strzał kończy Guido ([[ostatni-strzal|Ostatni strzał]]).
+
+Potem kłamstwo z [[filia-k-02|Filii K-02]] pęka: „Effie jednak… nie żyje, prawda? Kiepsko państwu idzie kłamanie”. Saude odrzuca pomoc, mówi, że „ledwie się ruszam”, i zostaje osłaniać odwrót. Ostatnia wymiana należy do niej i [[faust|Faust]], a dotyczy [[vergilius|Vergiliusa]]: „Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie i mówi „Tak”. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej.”
+
+Do kroniki wchodzi [[stowarzyszenie-shi|Stowarzyszenie Shi]] — „wyspecjalizowane w zleceniach na zabójstwa”, gdzie „wynajęcie Fiksera ze Stowarzyszenia kosztuje majątek” — a wraz z nim [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote|Don Quixote jako dyrektorka Południowej Sekcji 5]]: fikserka, której uśmiech jest „sposobem na życie, który obrała, żeby móc zabijać”. Wpis przyszłości o śmierci Effiego i Saude zostaje wypuszczony na kartę [[lcc|LCC]].
+
 ## 2026-12-10 — Filia K-02
 
 Tunel z piwnicy Sinclairów prowadzi do filii Lobotomy w [[dystrykt-11|Dystrykcie 11]], w której Inkwizycja urządziła sobie bazę: „wszędzie walały się narzędzia tortur, a także strzępy ciała i części maszyn, jak te, które widzieliśmy w miasteczku”. Na oczach wyprawy oprawca i biegły w przesłuchaniach prowadzą „dochodzenie” z torturowaną protezą — czy potrafi płakać, skoro „szczery płacz świadczy o człowieczeństwie”. Warunek wyjścia brzmi: „Jeśli wyłupimy ci oko, a w jego miejscu będzie żywe ciało, wypuścimy cię”. [[rodion|Rodion]] przerywa to jednym „Hop-siup!” i wzrusza ramionami: „No co? Też chciałam raz się wykazać” ([[filia-k-02|Filia K-02]]).

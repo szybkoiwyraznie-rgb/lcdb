@@ -95,3 +95,15 @@ W [[filia-k-02|Filii K-02]] Saude żyje — i to jest pierwsza wiadomość, któ
 {{opracowanie
 Jej pierwsze słowa nie dotyczą jej samej: „Effie… co z…”, „Żyje, prawda? Spotkali go… państwo… na zewnątrz…?”. Nikt w wyprawie nie umie odpowiedzieć — [[dante|Dante]] przyznaje, że nikt „nie mógłby się odważyć” opowiedzieć o stanie Effiego i o tym, „że musieliśmy własnymi rękami odebrać mu życie”. Odpowiada [[hong-lu|Hong Lu]]: „…Tak, żyje”, a „żaden z Grzeszników nie sprostował jego odpowiedzi”. Saude dostaje kłamstwo, które ma ją oszczędzić, i nikt nie pyta, czy tego chciała ([[effie|Effie]]; [[pozoga-2|Pożoga 2]]).
 }}
+
+{{opracowanie
+W [[ostatni-strzal|Ostatnim strzale]] kłamstwo z Filii K-02 pęka w jednym zdaniu i to Saude je przecina: „Effie jednak… nie żyje, prawda?”. Nie jest zaskoczona, jest rozczarowana wykonaniem — „Kiepsko państwom idzie kłamanie. Jak już kłamać, to chociaż z przekonującą miną”. Wcześniej, gdy mierzyła z pistoletu w [[dante|Dantego]], wyjawiła, po co to robi: obiecano jej, że jeśli pomoże „się pana pozbyć”, wypuszczą Effiego żywego. LCC kupiło jej życie [[effie|Effiego]] za głowę Kierownika i nie dotrzymało słowa ([[lcc|LCC]]).
+}}
+
+{{opracowanie
+Gdy [[gregor|Gregor]] i [[ishmael|Ishmael]] próbują ją ratować — opaska uciskowa, tamowanie krwawienia — Saude odrzuca pomoc bez patosu: „Co państwo opowiadają? Ja się ledwie ruszam”. I dodaje powód, którego nie da się obalić: Inkwizytorzy będą tu wracać, a wyprawa musi schodzić dalej. „Zostanę tutaj i ich zatrzymam. Proszę iść.” Mówi o tym jak o scenie z teatru — „Ach… wiedzą państwo, jaka to żałosna scena? A tak ładnie mi się wszystko ułożyło” — a [[faust|Faust]] prosi ją tylko o jedno: żeby przekazała pozdrowienia [[vergilius|Vergiliusowi]]. Saude odpowiada, iż ma mu przekazać, „żeby kiedyś wpadł się przywitać”, i pyta, czy Faust wie, co ma na myśli. Faust milknie i mówi „Tak”. Zostaje na tyłach, osłaniając odwrót, i umiera. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej. Przez długi czas nikt się nie odzywał.”
+}}
+
+{{model pewnosc=50 pytanie="Co Saude miała na myśli, mówiąc „żeby kiedyś wpadł się przywitać”?"
+Zna Vergiliusa na tyle, że przyszła na spotkanie w kasynie właśnie dla niego, a wcześniej żałowała, że „tym razem tak chciałam chociaż się przywitać…”. Pozdrowienie brzmi więc jak prywatna wiadomość, nie służbowa — zaproszenie do rozmowy, która nigdy się nie odbędzie, albo aluzja do czegoś, czego opowieść jeszcze nie pokazała. Faust rozumie ją bez wyjaśnień, ale odpowiada jednym słowem, więc czytelnik zostaje z tym samym domysłem ([[vergilius|Vergilius]]).
+}}

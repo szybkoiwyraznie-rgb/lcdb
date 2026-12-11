@@ -16,6 +16,14 @@ sekcje_analizy:
   - "Przed walką → Przed walką"
   - "Po walce → Po walce"
 tagi: [canto-iii, l-corp, filia, n-corp, saude]
+interpretacje:
+  - data: "2026-12-11 12:00"
+    fragment: Analiza
+    zmiana: W Ostatnim strzale (3-22b) Saude umiera — zostaje na tyłach, żeby zatrzymać Inkwizytorów, i mówi o sobie „ledwie się ruszam”. Pytanie rozstrzygnięte.
+    pewnosc_poprzedniego: 40
+    pewnosc: 100
+    poprzednio: |
+      Jest ranna tak, że nie może wstać, a scenę kończy atak Peccatul — więc jej los zależy od walki, której nie widzimy. Archiwum nie mówi, co dzieje się dalej, a wpis o LCC wciąż czeka na potwierdzenie śmierci obojga.
 utworzono: 2026-12-10
 ---
 
@@ -130,6 +138,6 @@ Ostatnie zdanie należy do [[outis|Outis]] i jest jedynym, które nie liczy się
 Narrator mówi, że odpowiedział „cicho”, a nie że się zawahał — więc kłamstwo wygląda na decyzję, nie na odruch. Opowieść nie pokazuje jednak ani jego twarzy, ani tego, czy później żałuje; wiadomo tylko, że nikt go nie poprawił, choć wszyscy znali prawdę ([[hong-lu|Hong Lu]]).
 }}
 
-{{model pewnosc=40 pytanie="Czy Saude przeżyje?"
-Jest ranna tak, że nie może wstać, a scenę kończy atak Peccatul — więc jej los zależy od walki, której nie widzimy. Archiwum nie mówi, co dzieje się dalej, a wpis o LCC wciąż czeka na potwierdzenie śmierci obojga ([[saude|Saude]]; [[effie|Effie]]).
+{{model pewnosc=100 pytanie="Czy Saude przeżyje?"
+Nie — i rozstrzyga to dopiero [[ostatni-strzal|Ostatni strzał]]. W tej scenie Saude jest ranna tak, że nie może wstać, a jej los zależy od walki, której nie widzimy; tam jednak dostaje odpowiedź: Saude dochodzi do siebie na tyle, by stanąć i strzelić [[guido-wytrwaly|Guido]] w głowę, ale przyznaje, że „ledwie się ruszam”, i zostaje na tyłach, żeby zatrzymać Inkwizytorów. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej” ([[saude|Saude]]; [[effie|Effie]]).
 }}

@@ -80,6 +80,10 @@ Dział dzieli się „chyba na dwa zespoły”: Before (LCCB), który „przygot
 O swej robocie opowiedzieli mu [[effie|Effie]] i [[saude|Saude]] z Sekcji Obserwacji Wstępnej zespołu Before. Najgorzej płacą właśnie tam — Effie dodaje to „z westchnieniem” — a Dante dopisuje własne podejrzenie: skoro „ludzi jest tam dużo więcej niż w innych sekcjach”, to „traktuje się ich jak siłę roboczą do zużycia”. Chciał dopytać o każdą sekcję, ale przeszkodziła [[don-quixote|Don Quixote]] i „sprawa rozeszła się po kościach” ([[effie|Effie]]; [[saude|Saude]]).
 }}
 
+{{opracowanie
+Zdanie o ich śmierci leżało w Zapiskach od początku, ale dopiero teraz opowieść je domknęła: [[saude|Saude]] umiera w [[ostatni-strzal|Ostatnim strzale]], po tym jak przyznaje, że wiedziała o śmierci Effiego, i zostaje osłaniać odwrót. Notatka nie mówi, jak zginął Effie — mówi tylko „podczas operacji”, a Saude w scenie potwierdza, że LCC obiecało jej wypuścić go żywego i nie dotrzymało słowa. To pierwszy raz, kiedy zapis Dantego i scena mówią to samo jednym zdaniem ([[limbus-company|Limbus Company]]).
+}}
+
 ## Canto III
 
 {{opracowanie

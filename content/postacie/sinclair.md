@@ -207,3 +207,7 @@ Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919
 {{model
 Młodość, łagodność i żądza mordu, której według akt Sinclair „sam nie jest świadom”, przypominają to rozdarcie.
 }}
+
+{{opracowanie
+W [[ostatni-strzal|Ostatnim strzale]] domyka swój łuk czynem, nie słowem. Leży „na ziemi, ledwie przytomny”, a gdy [[guido-wytrwaly|Guido]] dusi [[dante|Dantego]], wstaje i wbija mu gwóźdź w plecy — narrator sam nie umie wyjaśnić skąd: „nie wiadomo, skąd wziął tyle siły”. Zapytany, czy ucieknie, odpowiada: „Nie… Już nie będę uciekał”, a [[saude|Saude]] ocenia to krótko: „…Dobra odpowiedź, panie Sinclairze”. To ten sam chłopiec, który w [[pozoga-2|Pożodze 2]] mówił „Ja… wszystkich… pozabijam…” — ale teraz nie zabija z gniewu, tylko żeby kogoś ocalić ([[odwaga|Odwaga]]; [[ostatni-strzal|Ostatni strzał]]).
+}}

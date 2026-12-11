@@ -37,4 +37,11 @@ W zestawieniu z etapu 3-13 wychodzi jego rola w formacji. Guido stoi za innymi I
 {{opracowanie
 Wariant 2 nie jest inną postacią, tylko tym samym Guido po odsłonie, której 3-13 nie pokazał: kaznodzieją, który najpierw dzieli grzechy („Grzech czczenia heretyka lżejszy jest niźli grzech herezji”), potem grozi, że „przybije was gwoździem i złoży najdalej od ziemi”, a na koniec przegrywa. Nazwy ciosów układają się w jego kazanie: najpierw „Wbicie”, potem „Wypełnijcie wielkie dzieło…!”, a na końcu „Zagłada heretyków”. Zdolność „Młot Dzierżącego” tłumaczy też, dlaczego Grzesznicy po jego upadku tracą poczytalność — oddział, który go słuchał, traci oparcie ([[dzierzaca|Dzierżąca]]; [[herezja|Herezja]]).
 }}
+
+{{opracowanie
+Guido nie ginie w [[filia-k-02|Filii K-02]] — wraca po walce, gdy „większość Grzeszników była ciężko ranna albo martwa”, i dusi [[dante|Dantego]] jedną ręką. Zatrzymuje go [[sinclair|Sinclair]], wbijając mu gwóźdź w plecy, a zabija [[saude|Saude]] strzałem w głowę. Przed śmiercią Guido nie błaga — wykłada doktrynę: „Dzierżąca rzekła niegdyś… że i ty mógłbyś być tym, który dzierży. Wszelako… dzierżysz nie w tę stronę”. To zdanie jest całym jego światem: heretykiem jest ten, czyja moc działa w złą stronę, nie ten, kto sprzeciwia się [[nagel-und-hammer|Nagel und Hammer]] ([[herezja|Herezja]]; [[dzierzaca|Dzierżąca]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy „Młot nie przestanie was ścigać” to groźba, czy wyrok na samego siebie?"
+Guido mówi o Młocie jak o rzeczy, która działa dalej bez niego — i rzeczywiście, Inkwizycja wróci w tej samej scenie, a Saude zostaje, żeby ją zatrzymać. Z drugiej strony Nagel und Hammer to organizacja, którą Guido reprezentuje do końca, więc zdanie może być po prostu ostatnim kazaniem. Opowieść nie pokazuje, kto po nim przyjdzie — tylko że ktoś przychodzi ([[nagel-und-hammer|Nagel und Hammer]]).
 }}
