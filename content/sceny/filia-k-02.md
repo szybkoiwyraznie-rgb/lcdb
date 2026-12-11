@@ -4,7 +4,7 @@ slug: filia-k-02
 tytul: Filia K-02
 epizod: gniazdo-k-corp
 numer_sceny: "3-22"
-kolejnosc: 87
+kolejnosc: 86
 streszczenie: "Tunel prowadzi do filii Lobotomy w Dystrykcie 11, w której Inkwizycja urządziła sobie salę tortur. Na oczach wyprawy oprawca i biegły w przesłuchaniach badają „torturowaną protezę” — czy potrafi płakać — i chcą wyłupić jej oko, żeby to sprawdzić. Rodion kończy to jednym ciosem, a z kąta odzywa się Saude i pyta o Effiego; Hong Lu odpowiada jej „Tak, żyje”, a nikt tego nie prostuje."
 zapis: rozgrywka/zapisy/2026-12-10-164-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, rodion, gregor, ishmael, hong-lu, outis, saude]

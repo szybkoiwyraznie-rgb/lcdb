@@ -6,7 +6,7 @@ Po walce z kąta odzywa się [[saude|Saude]] — ranna, nie może wstać, i pyta
 
 Trzy nowe stowarzyszenia dostają karty. [[stowarzyszenie-cinq|Cinq]] bierze zlecenia na „pojedynki jeden na jednego”, [[stowarzyszenie-devyat|Devyat']] zajmuje się transportem i doręczeniami, a [[stowarzyszenie-dieci|Dieci]] gromadzi wiedzę i płaci nią za siłę — „im trudniejsza i cenniejsza wiedza, tym większą siłę daje, ale w zamian za tę siłę wiedza chyba wyparowuje”. Do kroniki wchodzą też dwa Peccatula z filii: [[peccatulum-superbiae|Superbiae]] i [[peccatulum-luxuriae|Luxuriae]].
 
-[[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Południowej Sekcji 4 Zwei]] mówi wreszcie, czym Zwei się zajmuje: „Jesteśmy tarczą klienta”. W [[historia-faust|Historii Fausta]] dowodzi ochroną terenu z terminala, a [[ishmael|Ishmael]] prowadzi notes i zapisuje każdą jej reakcję — na westchnienie Faust odpowiada „Nie. Faust po prostu na chwilę odetchnęła mocniej”.
+[[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Południowej Sekcji 4 Zwei]] mówi wreszcie, czym Zwei się zajmuje: „Jesteśmy tarczą klienta”. W karcie Tożsamości [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Fausta z Południowej Sekcji 4]] dowodzi ochroną terenu z terminala, a [[ishmael|Ishmael]] prowadzi notes i zapisuje każdą jej reakcję — na westchnienie Faust odpowiada „Nie. Faust po prostu na chwilę odetchnęła mocniej”.
 
 ## 2026-12-10 — Podziemny korytarz
 
@@ -14,7 +14,7 @@ Dom Sinclaira jest spalony, ale pod nim biegnie tunel, którego wcześniej nie b
 
 Obok sceny przyszły dwie rzeczy, które wcześniej były tylko tłem. Notatki porządkują świat [[fikserzy|Fikserów]]: biuro to każda firma zakładana przez Fiksera („albo założyć jednoosobowe biuro”), Stowarzyszenia mają „ściśle określoną specjalizację”, a ich członkowie „chyba nie mogą sami wybierać, czym się zajmą” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]). Osobne hasło dostają [[warsztaty|Warsztaty]] — miejsca, w których powstaje broń i pancerz, a które „w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz”.
 
-Do kroniki wchodzi [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sang z Południowej Sekcji 6]]: ciosy Flèche, Riposta i Moulinet nakładają Rozerwanie, a zdolności stałe nazywają się „Obserwacja” i „Analiza”. W [[historia-yi-sanga|Historii Yi Sanga]] uczy kolegę, że cienki rapier nie zastąpi masywnej broni Zwei, i zostawia mu zasadę, według której sam walczy: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć”.
+Do kroniki wchodzi [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sang z Południowej Sekcji 6]]: ciosy Flèche, Riposta i Moulinet nakładają Rozerwanie, a zdolności stałe nazywają się „Obserwacja” i „Analiza”. W karcie Tożsamości [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sanga z Południowej Sekcji 6]] uczy kolegę, że cienki rapier nie zastąpi masywnej broni Zwei, i zostawia mu zasadę, według której sam walczy: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć”.
 
 ## 2026-12-10 — Pożoga 2 i Zły sen
 

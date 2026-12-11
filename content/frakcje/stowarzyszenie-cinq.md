@@ -12,7 +12,7 @@ utworzono: 2026-12-10
 ## Opis
 
 {{opracowanie
-Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]], o którym kronika wiedziała dotąd tylko tyle, że [[yi-sang|Yi Sang]] "posługuje się techniką Cinq" ([[historia-yi-sanga|Historia Yi Sanga]]). Notatka [[dante|Dantego]] z 984.5.1 mówi, czym się zajmuje: „zlecenia na pojedynki jeden na jednego”. W Mieście, gdzie „zdarza się to rzadko”, spory wciąż rozstrzyga się „uczciwym pojedynkiem”, a Cinq wysyła kogoś w czyimś zastępstwie — „gdy ktoś przyjął wyzwanie (albo musi je rzucić), a każdy widzi, że zostanie rozszarpany na strzępy”.
+Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]], o którym kronika wiedziała dotąd tylko tyle, że [[yi-sang|Yi Sang]] "posługuje się techniką Cinq" (historia tej Tożsamości). Notatka [[dante|Dantego]] z 984.5.1 mówi, czym się zajmuje: „zlecenia na pojedynki jeden na jednego”. W Mieście, gdzie „zdarza się to rzadko”, spory wciąż rozstrzyga się „uczciwym pojedynkiem”, a Cinq wysyła kogoś w czyimś zastępstwie — „gdy ktoś przyjął wyzwanie (albo musi je rzucić), a każdy widzi, że zostanie rozszarpany na strzępy”.
 }}
 
 {{opracowanie

@@ -25,7 +25,7 @@ Druga Sekcja Seven w kronice ma inną specjalność niż pilnowanie informacji: 
 }}
 
 {{opracowanie
-Sekcja 6 zatrudnia też [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sanga]] — i dopiero ta Tożsamość pokazuje, na czym polega „zbieranie informacji”. Jej ciosy nakładają Rozerwanie, a dwie zdolności stałe nazywają się wprost „Obserwacja” i „Analiza”: najpierw badanie, potem przewaga. Yi Sang tłumaczy przy tym metodę całej organizacji, gdy uczy kolegę z Sekcji: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć” ([[historia-yi-sanga|Historia Yi Sanga]]).
+Sekcja 6 zatrudnia też [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sanga]] — i dopiero ta Tożsamość pokazuje, na czym polega „zbieranie informacji”. Jej ciosy nakładają Rozerwanie, a dwie zdolności stałe nazywają się wprost „Obserwacja” i „Analiza”: najpierw badanie, potem przewaga. Yi Sang tłumaczy przy tym metodę całej organizacji, gdy uczy kolegę z Sekcji: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć” (historia tej Tożsamości).
 }}
 
 {{opracowanie

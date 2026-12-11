@@ -63,7 +63,7 @@ Zdanie „Jesteśmy tarczą klienta” pada jako credo i jako meldunek bojowy, w
 }}
 
 {{opracowanie
-Specjalność Zwei nazywa wreszcie Tożsamość [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Fausta z Południowej Sekcji 4]]: „Jesteśmy tarczą klienta”. Jej ciosy nazywają się od służby — Patrol, Ochrona klienta, Prawo i porządek — a obroną jest Garda, więc Zwei nie egzekwuje prawa, tylko obstawia ludzi i teren. W [[historia-faust|Historii Fausta]] widać to w praktyce: trzy Sekcje naraz, 4, 5 i 6, dowodzone z terminala, a Faust przechodzi do „ochrony bezpośredniej”, gdy klient zostaje otoczony.
+Specjalność Zwei nazywa wreszcie Tożsamość [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Fausta z Południowej Sekcji 4]]: „Jesteśmy tarczą klienta”. Jej ciosy nazywają się od służby — Patrol, Ochrona klienta, Prawo i porządek — a obroną jest Garda, więc Zwei nie egzekwuje prawa, tylko obstawia ludzi i teren. W historii tej Tożsamości widać to w praktyce: trzy Sekcje naraz, 4, 5 i 6, dowodzone z terminala, a Faust przechodzi do „ochrony bezpośredniej”, gdy klient zostaje otoczony.
 }}
 
 {{opracowanie
