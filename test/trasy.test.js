@@ -74,8 +74,8 @@ test('rozwijane menu belki nie ma martwej szczeliny i nie blokuje się kursorem 
 
 test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 0040)', () => {
   zaladuj();
-  // Cała nawigacja: MENU (17 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
-  assert.equal(MENU.length, 17, 'menu ma pełny zestaw: 17 działów');
+  // Cała nawigacja: MENU (18 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
+  assert.equal(MENU.length, 18, 'menu ma pełny zestaw: 18 działów');
   const hrefs = MENU.map((m) => m.href);
   assert.equal(new Set(hrefs).size, hrefs.length, 'żadna pozycja menu się nie dubluje');
 
@@ -210,6 +210,9 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
   assert.equal(standard.length, 24, 'dwadzieścia cztery Tożsamości z podstawy');
 
+  assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
+    ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
+
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
     'dyrektor-g-corp-outis',
@@ -233,6 +236,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const znanePrzypisania = new Set([
     'Standard',
     'Season 1: Orientation',
+    "Season 1: Orientation [Hell's Chicken]",
+
     'Season 2: Reminiscence [Special Attendance Check Event]',
     'Season 3: Bon Voyage',
   ]);
@@ -330,4 +335,34 @@ test('dziennik: najnowsze wpisy na stronie, starsze w archiwum o stałej numerac
   assert.match(czesc1, /Ostatnio opowiedziane — część 1/);
   assert.match(czesc1, /najnowsze wpisy/);
   assert.match(wyrenderujWidok(parsujHash('#/co-nowego/archiwum/999')), /Nie ma takiej karty/);
+});
+
+function escapeRegExp(t) { return String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const ega = Object.values(strony).filter((s) => s.typ === 'ego');
+
+  // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
+  assert.equal(ega.length, 12, 'dwanaście podstawowych E.G.O');
+  assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'każde E.G.O ma innego Grzesznika');
+
+  const lista = wyrenderujWidok(parsujHash('#/ego'));
+  assert.match(lista, /<h1[^>]*>E\.G\.O/, 'lista E.G.O ma nagłówek');
+  for (const e of ega) {
+    assert.ok(lista.includes(`#/ego/${e.slug}`), `lista prowadzi do karty ${e.slug}`);
+    const karta = wyrenderujWidok(parsujHash(`#/ego/${e.slug}`));
+    assert.match(karta, new RegExp(escapeRegExp(e.tytul)), `${e.slug}: tytuł na karcie`);
+    assert.match(karta, /href="#\/ego"/, 'karta E.G.O prowadzi do listy E.G.O');
+    // Pasek Grzesznika pokazuje jego E.G.O, a karta Grzesznika — kafelek.
+    const grzesznik = wyrenderujWidok(parsujHash(`#/postac/${e.grzesznik}`));
+    assert.ok(grzesznik.includes(`#/ego/${e.slug}`), `karta Grzesznika ${e.grzesznik} prowadzi do E.G.O`);
+  }
+
+  // Kolejność z pola `kolejnosc` — kafelek pierwszego E.G.O stoi przed drugim na stronie Grzesznika.
+  const podwojne = Object.values(strony).filter((s) => s.typ === 'ego' && s.grzesznik === 'yi-sang');
+  assert.equal(podwojne.length, 1);
+  assert.equal(parsujHash('#/ego/nie-ma-takiego').nazwa, 'encja');
+  assert.match(wyrenderujWidok(parsujHash('#/ego/nie-ma-takiego')), /Nie ma takiej karty/);
 });

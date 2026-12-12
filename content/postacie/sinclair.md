@@ -222,7 +222,17 @@ Scena kończy się wyrokiem, nie śmiercią. Kromer nie zabija go, tylko mówi: 
 {{opracowanie
 Dopiero po tym wszystkim wraca do autobusu — i ta Tożsamość jest jego odpowiedzią na Calw. [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] to Sinclair, który „wrócił z ksiąg jako ostatni” i uczy się spawać, żeby „być na coś przydatnym”. Człowiek, który w dzieciństwie bał się protez, pracuje teraz przy maszynach i przerabia broń własnymi rękami. Kronika nie mówi, czy to ironia, czy lekarstwo — ale zestawienie jest zbyt dokładne, żeby było przypadkiem ([[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]; [[protezy|Protezy]]).
 }}
+{{opracowanie
+Finał Canto jest jego finałem, choć nie wygrywa go własnymi rękami. Kromer mówi mu, że „to wszystko twoja wina”, a on odpowiada zdaniem, które nosi w sobie od Wigilii: „Moja rodzina zginęła przeze mnie… Powiedziałem coś, czego nie wolno było mówić…”. Broń wypada mu z ręki i „już nie zmierza ku Kromer” — dopóki Dante nie krzyknie z ziemi: „Nie oczami, trzeba patrzeć sercem!” ([[uraz-kromer|Uraza Kromer]]).
+}}
 
+{{opracowanie
+Ratuje go [[demian|Demian]], który mówi o nim rzeczy, których Sinclair sam by o sobie nie powiedział: „Sam zmieniłeś swój los, Sinclair. Na razie nie jesteś ani tchórzem, ani bohaterem… Kto się kogoś boi… ten oddał mu władzę nad sobą… Dlatego sprawiłem, że ta cała Kromer zniknęła”. Sinclair traci przytomność, „zanim zdążył odpowiedzieć” — więc cała ta rozmowa dzieje się nad nim, nie z nim ([[demian|Demian]]).
+}}
+
+{{opracowanie
+Budzi się na wpół roztopiony, w ramionach Dantego, który mówi mu, że „to był drobny błąd, jaki każdy mógł popełnić. Nie dawaj się temu tak spętać”. Pierwsza rzecz, jaką Sinclair dostaje po Wigilii, nie jest odpowiedzią na pytanie o winę — jest zdaniem, które tę winę unieważnia bez zaprzeczania jej ([[dante|Dante]]; [[cofanie-zegara|Cofanie zegara]]).
+}}
 
 ## Relacje
 

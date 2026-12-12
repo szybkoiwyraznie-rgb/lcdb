@@ -8,9 +8,9 @@
  */
 
 import { escapeHtml } from './markdown.js';
-import { hrefDlaSlug, HREF_GRZESZNICY } from './links.js';
+import { hrefDlaSlug, hrefListy, HREF_GRZESZNICY } from './links.js';
 import {
-  dajStrone, wystapieniaStrony, listaGrzesznikow, tozsamosciGrzesznika,
+  dajStrone, wystapieniaStrony, listaGrzesznikow, tozsamosciGrzesznika, egoGrzesznika,
 } from './data.js';
 import {
   naglowekStrony, okruszki, stanPusty, ukladDwuKolumn, odmiana, historiaInterpretacjiHtml,
@@ -24,6 +24,7 @@ import { podrozHtml } from './render-podroz.js';
  * właściciel 2026-12-07), a `kolejnosc` służy tylko porządkowaniu listy.
  */
 export const ETYKIETA_TOZSAMOSCI = 'Tożsamość';
+export const ETYKIETA_EGO = 'E.G.O';
 
 /** Galeria Grzeszników w kolejności numerów: pierwowzór i Tożsamości przy każdym. */
 export function renderGrzesznicy() {
@@ -59,7 +60,7 @@ export function renderGrzesznicy() {
 }
 
 /** Pasek Grzesznika: skróty sekcji, jego Tożsamości, poprzedni i następny Grzesznik. */
-export function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc = null } = {}) {
+export function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc = null, aktywneEgo = null } = {}) {
   const lista = listaGrzesznikow();
   const i = lista.findIndex((x) => x.slug === g.slug);
   const poprz = i > 0 ? lista[i - 1] : lista.at(-1);
@@ -73,6 +74,12 @@ export function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc =
       ? `<span class="chip chip-tozsamosc aktywny" aria-current="page">${escapeHtml(t.tytul)}</span>`
       : `<a class="chip chip-tozsamosc" href="${hrefDlaSlug(t.slug, 'tozsamosc')}">${escapeHtml(t.tytul)}</a>`)).join(' ')}</div>`
     : '';
+  const ega = egoGrzesznika(g.slug);
+  const egoHtml = ega.length > 0
+    ? `<div class="pasek-grzesznika-tozsamosci"><span class="filtr-etykieta">E.G.O:</span> ${ega.map((t) => (t.slug === aktywneEgo
+      ? `<span class="chip chip-tozsamosc aktywny" aria-current="page">${escapeHtml(t.tytul)}</span>`
+      : `<a class="chip chip-tozsamosc" href="${hrefDlaSlug(t.slug, 'ego')}">${escapeHtml(t.tytul)}</a>`)).join(' ')}</div>`
+    : '';
   const sasiedzi = lista.length > 1
     ? `<div class="pasek-grzesznika-sasiedzi">
         <a href="${hrefDlaSlug(poprz.slug, 'postac')}" rel="prev">← ${escapeHtml(poprz.tytul)}</a>
@@ -83,6 +90,7 @@ export function pasekGrzesznika(g, { sekcje = [], hrefStrony, aktywnaTozsamosc =
   return `<nav class="pasek-grzesznika boks" aria-label="Nawigacja Grzesznika">
     ${skroty}
     ${tozsHtml}
+    ${egoHtml}
     ${sasiedzi}
   </nav>`;
 }
@@ -132,6 +140,16 @@ export function renderGrzesznik(strona) {
     </ul>`, { historia: false }));
   }
 
+  const ega = egoGrzesznika(strona.slug);
+  if (ega.length > 0) {
+    czesci.push(boks('E.G.O', `<ul class="galeria-tozsamosci">
+      ${ega.map((t) => `<li class="karta-tozsamosci">
+        <a class="karta-tytul" href="${hrefDlaSlug(t.slug, 'ego')}">${escapeHtml(t.tytul)}</a>
+        ${t.streszczenie ? `<p class="karta-opis">${escapeHtml(t.streszczenie)}</p>` : ''}
+      </li>`).join('\n      ')}
+    </ul>`, { historia: false }));
+  }
+
   czesci.push(boks('Podróż', podrozHtml(strona), { klasa: 'boks-podroz' }));
   if (boksy.has('Relacje')) czesci.push(boks('Relacje', boksy.get('Relacje').html));
   if (boksy.has('Pierwowzór')) czesci.push(boks('Pierwowzór', boksy.get('Pierwowzór').html));
@@ -168,6 +186,36 @@ export function renderTozsamosc(strona) {
     </section>`;
   }).join('\n');
   const pasek = g ? pasekGrzesznika(g, { hrefStrony: href, aktywnaTozsamosc: strona.slug }) : '';
+  return `${naglowek}${ukladDwuKolumn(`${pasek}${boksyHtml}`, kolumnaBocznaEncji(strona, ''))}`;
+}
+
+/** Strona jednego E.G.O: opis i kwestie, nad nimi pasek jego Grzesznika. */
+export function renderEgo(strona) {
+  const g = dajStrone(strona.grzesznik);
+  const href = hrefDlaSlug(strona.slug, 'ego');
+  const naglowek = naglowekStrony({
+    tytul: strona.tytul,
+    meta: [
+      ETYKIETA_EGO,
+      g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
+      strona.przypisanie ? escapeHtml(strona.przypisanie) : '',
+    ].filter(Boolean).join(' · '),
+    sciezka: okruszki([
+      { etykieta: 'E.G.O', href: hrefListy('ego') },
+      ...(g ? [{ etykieta: g.tytul, href: hrefDlaSlug(g.slug, 'postac') }] : []),
+      { etykieta: strona.tytul },
+    ]),
+  });
+  const dajId = generatorIdBoksow();
+  const boksyHtml = (strona.boksy ?? []).map((b) => {
+    const id = b.tytul ? dajId(b.tytul) : null;
+    return `<section class="boks"${id ? ` id="${escapeHtml(id)}"` : ''}>
+      ${b.tytul ? `<h2>${escapeHtml(b.tytul)}</h2>` : ''}
+      ${b.html}
+      ${b.tytul ? historiaInterpretacjiHtml(strona, b.tytul) : ''}
+    </section>`;
+  }).join('\n');
+  const pasek = g ? pasekGrzesznika(g, { hrefStrony: href, aktywneEgo: strona.slug }) : '';
   return `${naglowek}${ukladDwuKolumn(`${pasek}${boksyHtml}`, kolumnaBocznaEncji(strona, ''))}`;
 }
 

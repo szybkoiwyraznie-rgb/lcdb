@@ -20,6 +20,7 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
    - `content/konteksty/<slug>.md` → `typ: kontekst`
    - `content/pojecia/<slug>.md` → `typ: pojecie`
    - `content/tozsamosci/<slug>.md` → `typ: tozsamosc`
+   - `content/ego/<slug>.md` → `typ: ego`
    - `content/przeciwnicy/<slug>.md` → `typ: przeciwnik`
    - `content/anomalie/<slug>.md` → `typ: anomalia`
 2. **Jedna przestrzeń nazw `slug`:** każdy `slug` jest unikalny w całej kronice, pasuje do wzorca `^[a-z0-9]+(?:-[a-z0-9]+)*$` (małe litery ASCII, cyfry, myślniki) i zgadza się z nazwą pliku `<slug>.md`.
@@ -121,7 +122,19 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
   - Relacje mnogie: `frakcje` (organizacja, z której pochodzi Tożsamość lustrzanego świata — LCB, biuro Fikserów, korporacja albo stowarzyszenie; napędza filtr „Organizacja" listy Tożsamości), `watki`, `konteksty`, `pojecia`.
 
-### 3.12. `przeciwnik` (`content/przeciwnicy/`) i 3.13. `anomalia` (`content/anomalie/`)
+### 3.12. `ego` (`content/ego/`)
+Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzesznika jest kafelek w galerii „E.G.O"; opis, kwestie i szkielet Przebudzenia stoją tutaj. Strona pokazuje pasek jej Grzesznika (skróty, Tożsamości, E.G.O, poprzedni i następny Grzesznik).
+- **Obowiązkowe sekcje `##`:** `Opis` (czym jest Przebudzenie, co mówi o Grzeszniku, nazwy Przebudzenia i Pasywki w tekście), `Kwestie` (słowa Aktywacji i Wyzwolenia w bloku `:::zapis`).
+- **Pola własne:**
+  - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`;
+  - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — porządek E.G.O tego Grzesznika; nigdzie nie wypisywany jako liczebnik;
+  - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-ego.md`;
+  - `przypisanie` *(wymagane)* — moment wejścia do gry, dosłownie jak podaje katalog (`Standard` i nazwy wydarzeń, ADR 0039);
+  - `grzech` *(opcjonalne)* — grzech Przebudzenia, jednym słowem (pycha, żądza, obżarstwo, smutek, gniew, zazdrość, szybkość);
+  - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka;
+  - Relacje mnogie: `frakcje`, `watki`, `konteksty`, `pojecia`.
+
+### 3.13. `przeciwnik` (`content/przeciwnicy/`) i 3.14. `anomalia` (`content/anomalie/`)
 Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludzie i inne istoty (chuligani, żołnierze, dyrektor), `anomalia` to Anomalie i istoty, które zestawienie podpisuje jako walkę z Anomalią. Co to są Anomalie w ogóle, opisuje karta pojęcia `pojecia/anomalie`.
 - **`tytul`** to nazwa przeciwnika w mianowniku, dokładnie jak w zestawieniu. Brama `sprawdzKartyPrzeciwnikow` zatrzymuje build, gdy imię z zestawień nie ma karty o tym tytule albo dwie karty noszą ten sam tytuł.
 - **Szkielet (brama `sprawdzSzkieletPrzeciwnika`).** Tylko te sekcje `##`, tylko w tej kolejności (`SEKCJE_PRZECIWNIKA`):

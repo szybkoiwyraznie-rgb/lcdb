@@ -21,7 +21,7 @@ import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
 export const TYPY_STRON = [
   'rozdzial', 'epizod', 'scena', 'watek',
   'postac', 'frakcja', 'dzielnica', 'miejsce',
-  'kontekst', 'pojecie', 'tozsamosc',
+  'kontekst', 'pojecie', 'tozsamosc', 'ego',
   'przeciwnik', 'anomalia',
 ];
 
@@ -122,6 +122,9 @@ export const POLA_DOZWOLONE = {
   tozsamosc: [
     ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
+  ego: [
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'grzech', 'frakcje', 'watki', 'konteksty', 'pojecia',
+  ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
   ],
@@ -165,6 +168,7 @@ export const SEKCJE_WYMAGANE = {
   kontekst: ['Opis'],
   pojecie: ['Opis'],
   tozsamosc: ['Opis', 'Słowa'],
+  ego: ['Opis', 'Kwestie'],
   przeciwnik: ['Opis', 'Starcia'],
   anomalia: ['Opis', 'Starcia'],
 };
@@ -608,6 +612,26 @@ export function walidujStrone(strona, ctx) {
       }
       break;
     }
+    case 'ego': {
+      if (typeof strona.grzesznik !== 'string' || strona.grzesznik === '') {
+        p.push(`${gdzie}: E.G.O wymaga pola "grzesznik" — czyje E.G.O (ADR 0041)`);
+      } else if (ctx.bySlug?.get(strona.grzesznik) && !czyGrzesznik(ctx.bySlug.get(strona.grzesznik))) {
+        p.push(`${gdzie}: "grzesznik" → "${strona.grzesznik}" nie jest postacią z rolą grzesznik (ADR 0041)`);
+      }
+      if (!Number.isInteger(strona.kolejnosc) || strona.kolejnosc < 1) {
+        p.push(`${gdzie}: E.G.O wymaga całkowitego "kolejnosc" ≥ 1 (kolejność na stronie Grzesznika) — ADR 0041`);
+      }
+      if (typeof strona.zapis !== 'string' || !EGO_RE.test(strona.zapis)) {
+        p.push(`${gdzie}: E.G.O wymaga pola "zapis" ze ścieżką do archiwum …-ego.md (ADR 0041)`);
+      }
+      if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
+        p.push(`${gdzie}: E.G.O wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard") — ADR 0039, 0041`);
+      }
+      if (typeof strona.streszczenie !== 'string' || strona.streszczenie.trim() === '') {
+        p.push(`${gdzie}: E.G.O wymaga krótkiego "streszczenie"`);
+      }
+      break;
+    }
     default:
       break;
   }
@@ -936,6 +960,55 @@ export function czyArchiwumTozsamosci(sciezka) {
   return TOZSAMOSC_RE.test(String(sciezka ?? ''));
 }
 
+/**
+ * Archiwum E.G.O (ADR 0041): sekcja `--- EGOs ---` dostawy. Rozpoznawane po nazwie `…-ego.md`.
+ * Jedna karta E.G.O ma nagłówek `### <nazwa>` + wiersz rzadkości, podpis `*Podstawowe E.G.O <Grzesznika>*`,
+ * kwestie bojowe (`- **Aktywacja E.G.O:** …`) i nazwy zdolności (`#### Przebudzenie: <nazwa>`,
+ * `#### Pasywka: <nazwa>`). Na kartę trafiają dosłownie kwestie E.G.O, a jako nazwy — imię E.G.O,
+ * imię Grzesznika z podpisu i nazwy jego Przebudzenia oraz Pasywki.
+ */
+export const EGO_RE = /-ego\.md$/;
+const EGO_NAGLOWEK_RE = /^###\s+\S/;
+const EGO_GRZESZNIK_RE = /^\*Podstawowe E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Pasywka):\s+(.+?)\s*$/;
+const EGO_KWESTIA_RE = /^-\s+\*\*(?:Aktywacja|Wyzwolenie) E\.G\.O:\*\*\s+\S/;
+
+export function czyArchiwumEgo(sciezka) {
+  return EGO_RE.test(String(sciezka ?? ''));
+}
+
+/** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka] }]`. */
+export function rozbierzEgo(tekst) {
+  const karty = [];
+  let biezaca = null;
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    const t = wiersz.match(EGO_NAGLOWEK_RE);
+    if (t) { biezaca = { nazwa: wiersz.replace(/^###\s+/, '').trim(), grzesznik: null, nazwy: [] }; karty.push(biezaca); continue; }
+    if (!biezaca) continue;
+    const g = wiersz.match(EGO_GRZESZNIK_RE);
+    if (g) { biezaca.grzesznik = g[1]; continue; }
+    const n = wiersz.match(EGO_NAZWA_RE);
+    if (n && !biezaca.nazwy.includes(n[1])) biezaca.nazwy.push(n[1]);
+  }
+  return karty;
+}
+
+/** Nazwy z archiwum E.G.O (imiona E.G.O, Grzesznicy, Przebudzenia) bez wzmianki na żadnej karcie. */
+export function brakujaceNazwyEgo(tekst, tresciKart = []) {
+  const tresci = [...tresciKart].map(normalizujTekst);
+  const nazwy = [...new Set(rozbierzEgo(tekst).flatMap((t) => [t.nazwa, ...(t.grzesznik ? [t.grzesznik] : []), ...t.nazwy]))];
+  return nazwy.filter((n) => !tresci.some((k) => k.includes(normalizujTekst(n))));
+}
+
+/** Wiersze archiwum E.G.O, które muszą trafić dosłownie na kartę: same słowa kwestii i wyzwolenia. */
+export function wierszeEgoDoKart(tekst) {
+  const wynik = [];
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    if (EGO_KWESTIA_RE.test(wiersz)) wynik.push(wiersz.replace(/^-\s+\*\*[^*]+:\*\*\s+/, ''));
+  }
+  return wynik.join('\n');
+}
+
 /** Rozbiór archiwum Tożsamości: `[{ nazwa, grzesznik, nazwy: [umiejętności…] }]`, bez liczb. */
 export function rozbierzTozsamosci(tekst) {
   const tozsamosci = [];
@@ -983,6 +1056,7 @@ export function rodzajArchiwum(sciezka) {
   if (czyArchiwumNotatek(sciezka)) return 'notatki';
   if (czyArchiwumEncyklopedii(sciezka)) return 'encyklopedia';
   if (czyArchiwumTozsamosci(sciezka)) return 'tozsamosc';
+  if (czyArchiwumEgo(sciezka)) return 'ego';
   return 'fabula';
 }
 
@@ -992,6 +1066,7 @@ export function rodzajArchiwum(sciezka) {
  */
 export function niepokryteWierszeKart(sciezka, tekst, blokiKart = []) {
   if (czyArchiwumTozsamosci(sciezka)) return niepokryteWierszeZapisu(wierszeTozsamosciDoKart(tekst), blokiKart);
+  if (czyArchiwumEgo(sciezka)) return niepokryteWierszeZapisu(wierszeEgoDoKart(tekst), blokiKart);
   const brak = niepokryteWierszeZapisu(tekst, blokiKart);
   if (!czyArchiwumPiosenki(sciezka)) return brak;
   return brak.filter((w) => !METADANE_PIOSENKI_RE.test(w));
@@ -1242,7 +1317,7 @@ export function odsylaczeStrony(strona) {
 export function policzStatystyki(strony) {
   const s = {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, przeciwnik: 0, anomalia: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, ego: 0, przeciwnik: 0, anomalia: 0,
     grzesznik: 0, powiazania: 0,
   };
   for (const p of strony) {

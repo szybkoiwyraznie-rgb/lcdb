@@ -17,7 +17,7 @@ W Świecie Lustrzanym [[meursault|Meursault]] nosi [[fikser-warsztatu-rozany-klu
 }}
 
 {{opracowanie
-W Świecie Lustrzanym [[ryoshu|Ryōshū]] nosi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — stopień w zespole Before, który toruje drogę zamiast walczyć w pierwszym szeregu.
+W Świecie Lustrzanym [[ryoshu|Ryōshū]] prowadzi lokal R.P.M. w Zaułkach Dystryktu 23 — paszteciki z ludzkiego mięsa, w których [[gregor|Gregor]] jest pomocą kuchenną i zbiera po łbie, ucząc się gotować ([[pomoc-kuchenna-r-p-m-gregor|Pomoc kuchenna R.P.M.]]). W tym samym Świecie próbuje też [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — stopień w zespole Before, który toruje drogę zamiast walczyć w pierwszym szeregu.
 }}
 
 {{opracowanie

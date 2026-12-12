@@ -114,6 +114,8 @@ function podtytulKarty(strona) {
   if (strona.numer_grzesznika !== undefined) czesci.push(`Grzesznik nr ${strona.numer_grzesznika}`);
   if (strona.typ === 'tozsamosc' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
   if (strona.typ === 'tozsamosc' && strona.przypisanie) czesci.push(strona.przypisanie);
+  if (strona.typ === 'ego' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
+  if (strona.typ === 'ego' && strona.przypisanie) czesci.push(strona.przypisanie);
   if (strona.rola) czesci.push(nazwaRodzaju(strona.rola));
   if (strona.rodzaj) czesci.push(nazwaRodzaju(strona.rodzaj));
   if (strona.rodzaj_watku) czesci.push(nazwaRodzaju(strona.rodzaj_watku));

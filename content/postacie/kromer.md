@@ -28,6 +28,13 @@ Jej żarty są dokładnie tak groźne, jak wyglądają dekoracje. [[calw|Calw]] 
 Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, są tam jacyś heretycy?”), oferuje mu pomoc i ustępuje, gdy ten odpowiada: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Dzierżąca jest więc kimś, kogo Kromer zna i na kogo się powołuje, ale nie ona sama ([[dzierzaca|Dzierżąca]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
+{{opracowanie
+W finale mówi o sobie bez osłony: „Nazywasz mnie potworem, prawda? Hu, hu… Nieważne. Uroda jest grzechem…”. A potem wyjaśnia, po co jej Sinclair — że widziała przyszłość, w której razem chodzą po Gniazdach i „siekamy na kawałki wszystkich heretyków, gdzie tylko się zalęgli”. To nie jest plan zemsty, to wspólne życie, którego Sinclair nigdy nie wybrał, a które Kromer traktuje jako fakt ([[uraz-kromer|Uraza Kromer]]).
+}}
+
+{{opracowanie
+Kiedy przegrywa, nie ucieka i nie błaga. Mówi do Sinclaira: „No… Sinclair. Rozedrzyj mnie i wypij. Jeśli potrafisz… chi, chi.”. Jej ciało staje się wzgórzem mięsa i kwasu, a ona nadal mówi o sobie jak o miejscu. To, co zostaje po niej, nie jest trupem — jest krajobrazem, który potem topi się i osuwa, odsłaniając Złotą Gałąź ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+}}
 
 {{model pewnosc=55 pytanie="Po której stronie stoi Kromer w Inkwizycji — dowodzi czy wykonuje cudze polecenia?"
 Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).

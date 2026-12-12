@@ -12,7 +12,7 @@ postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, ou
 miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
-pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja]
+pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja, ego]
 tagi: [canto-iii, k-corp]
 utworzono: 2026-12-06
 ---
@@ -99,4 +99,27 @@ Etap 3-12 („Inkwizytorzy 3”) nie ma w opowieści żadnej sceny, więc rozgry
 
 {{opracowanie
 Etap 3-16 („Odwaga”) nie ma wroga w fabule, tylko rozmowę: [[ishmael|Ishmael]] mówi, jak przejść obok „pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry za własne śmierci i pyta [[dante|Dantego]], czy to wytrzyma. Padają dwa zdania, które zostają na dłużej: „Boisz się, Sinclair?” i „Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” Do walki staje pierwsza fala z nowym stopniem — [[inkwizytor-sadysta-n-corp|Inkwizytorem-sadystą N Corp.]] jako wsparciem ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Finał Canto rozgrywa się pod [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzem Trupów]]. [[kromer|Kromer]] zabiera Sinclairowi drugą monetę i wyznaje, że to on był jej kluczem: „to ty byłeś moim kluczem”, bo widziała przyszłość, w której razem wyrzynają heretyków po Gniazdach. Gdy Sinclair poddaje się jej głosowi, [[dante|Dante]] krzyczy „Nie oczami, trzeba patrzeć sercem!”, a z mgły przychodzi [[demian|Demian]] — „sprawiłem, że ta cała Kromer zniknęła” — i wzgórze mięsa topi się, odsłaniając Złotą Gałąź ([[uraz-kromer|Uraza Kromer]]).
+}}
+
+{{opracowanie
+Sinclair przeżywa, a Dante czołga się do niego „resztką ciała” i mówi to, czego nie umiał powiedzieć przez całe Canto: „Może to i była twoja wina, Sinclair. No i co z tego… Nie dawaj się temu tak spętać”. Demian żegna się warunkowo — „Kiedy Sinclair mocno uwierzy w siłę serca i wzbije się w górę… wtedy wrócę” — i znika, zanim ktokolwiek zdąży zapytać, kim jest ([[demian|Demian]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{opracowanie
+Powrót jest celowo cichy: „Odbiliśmy Złotą Gałąź, ale ponieśliśmy klęskę. Mimo to w autobusie było weselej niż zwykle, jakby wszyscy na siłę starali się o tym nie myśleć”. [[vergilius|Vergilius]] kupuje szaszłyki „dokładnie na liczbę osób”, [[charon|Charon]] nuci kolędę, a [[don-quixote|Don Quixote]] pyta o pozwolenie na jedzenie. Dante rezygnuje z mowy, bo „sam powiedziałem Sinclairowi, żeby nie dawał się spętać obecnej porażce” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+}}
+
+{{opracowanie
+Canto zamyka piosenka, która wraca tu po raz drugi — ta sama melodia, którą [[charon|Charon]] nucila w autobusie. Zaczyna się od „Stare dni ganiających za cieniami”, a kończy na „Wszystko dobrze”. Jedna linia różni się od wersji z Canto I — zamiast „Oby naprawdę dało się uśmiechać” pada w niej życzenie zapisane wprost ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+}}
+
+{{dostawa
+:::zapis
+Kiedy spojrzę wstecz na te wspomnienia
+Oby mi się udało się uśmiechać
+:::
 }}

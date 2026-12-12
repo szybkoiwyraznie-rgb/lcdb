@@ -23,6 +23,7 @@ export const MENU = [
   { href: '#/watki', etykieta: 'Wątki', klucz: 'watek', typ: 'watek', grupa: 'Opowieść', opis: 'Pytania, obietnice i tajemnice biegnące przez rozdziały' },
   { href: '#/grzesznicy', etykieta: 'Grzesznicy', klucz: 'grzesznicy', typ: 'grzesznicy', grupa: 'Ludzie', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
   { href: '#/tozsamosci', etykieta: 'Tożsamości', klucz: 'grzesznicy', typ: 'tozsamosc', grupa: 'Ludzie', opis: 'Możliwości z lustrzanych światów, które Grzesznicy przybierają' },
+  { href: '#/ego', etykieta: 'E.G.O', klucz: 'ego', typ: 'ego', grupa: 'Ludzie', opis: 'Przebudzenia Grzeszników: dwanaście podstawowych E.G.O i ich głosy' },
   { href: '#/postacie', etykieta: 'Postacie', klucz: 'postac', typ: 'postac', grupa: 'Ludzie', opis: 'Przewodnicy, Fikserzy i mieszkańcy Miasta' },
   { href: '#/frakcje', etykieta: 'Frakcje', klucz: 'frakcja', typ: 'frakcja', grupa: 'Ludzie', opis: 'Skrzydła, stowarzyszenia Fikserów, biura i syndykaty' },
   { href: '#/przeciwnicy', etykieta: 'Przeciwnicy', klucz: 'przeciwnik', typ: 'przeciwnik', grupa: 'Zagrożenia', opis: 'Chuligani, żołnierze i wszyscy, z którymi Grzesznicy stanęli do walki' },
@@ -61,6 +62,7 @@ export const NAZWY_TYPU = {
   kontekst: { j: 'Kontekst', m: 'Konteksty', o: ['kontekst', 'konteksty', 'kontekstów'] },
   pojecie: { j: 'Pojęcie', m: 'Pojęcia', o: ['pojęcie', 'pojęcia', 'pojęć'] },
   tozsamosc: { j: 'Tożsamość', m: 'Tożsamości', o: ['Tożsamość', 'Tożsamości', 'Tożsamości'] },
+  ego: { j: 'E.G.O', m: 'E.G.O', o: ['E.G.O', 'E.G.O', 'E.G.O'] },
   przeciwnik: { j: 'Przeciwnik', m: 'Przeciwnicy', o: ['przeciwnik', 'przeciwników', 'przeciwników'] },
   anomalia: { j: 'Anomalia', m: 'Anomalie', o: ['Anomalia', 'Anomalie', 'Anomalii'] },
 };

@@ -36,6 +36,7 @@ export const KONCOWKI_ARCHIWOW = {
   notatki: '-notatki',
   przeciwnicy: '-przeciwnicy',
   tozsamosc: '-tozsamosc',
+  ego: '-ego',
   encyklopedia: '-encyklopedia',
 };
 
@@ -62,6 +63,8 @@ export function rozpoznajRodzajSekcji(tekst) {
     if (ZNACZNIK_RE.test(naglowek) && /encykloped/i.test(naglowek)) return 'encyklopedia';
     // Tekst piosenki pod znacznikiem (LC_2_19f: `--- ENDING SONG ---`) — rodzaj wg ADR 0018.
     if (ZNACZNIK_RE.test(naglowek) && /pios(ę|e)nka|song/i.test(naglowek)) return 'piosenka';
+    // Blok E.G.O pod znacznikiem (LC_3_22k: `--- EGOs ---`) — karty E.G.O według ADR 0041.
+    if (ZNACZNIK_RE.test(naglowek) && /^\s*EGOs?\s*$|E\.G\.O/i.test(naglowek.replace(/^-+|-+$/g, '').trim())) return 'ego';
     if (/tutorial|teksty z misji|wskazówk/i.test(naglowek)) return 'wskazowki';
     if (/deployment|przeciwni/i.test(naglowek)) return 'przeciwnicy';
     if (/\bakta\b/i.test(naglowek)) return 'akta';
@@ -316,6 +319,12 @@ export function proponowanaNazwaArchiwum(sekcja, { data, numer, rozdzial }) {
   } else if (sekcja.rodzaj === 'akta') {
     const tytul = sekcja.naglowek.replace(/^#\s+/, '').split(/\s+—\s+/).at(-1).replace(/\bakta\b/i, '');
     rdzen = slugify(tytul) || rozdzial;
+  } else if (sekcja.rodzaj === 'ego') {
+    // `--- EGOs ---` + `### Z Lotu Wrony` → `z-lotu-wrony-ego`; dwanaście kart → `ego-podstawowe`.
+    const karty = sekcja.tekst.split('\n').filter((w) => /^###\s+\S/.test(w));
+    rdzen = karty.length === 1
+      ? slugify(karty[0].replace(/^###\s+/, ''))
+      : (karty.length > 1 ? 'ego-podstawowe' : rozdzial);
   } else if (sekcja.rodzaj === 'encyklopedia') {
     // `### Miasto i Gniazda` → `miasto-i-gniazda` (ADR 0032).
     const haslowek = sekcja.tekst.split('\n').find((w) => /^###\s+\S/.test(w));

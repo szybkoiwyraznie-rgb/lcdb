@@ -12,7 +12,7 @@ import { renderChronologia } from './chronologia.js';
 import { renderRozdzialy, renderRozdzial, renderEpizod } from './render-epizod.js';
 import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
-import { renderGrzesznicy, renderGrzesznik, renderTozsamosc, pasekGrzesznika } from './render-grzesznicy.js';
+import { renderGrzesznicy, renderGrzesznik, renderTozsamosc, renderEgo, pasekGrzesznika } from './render-grzesznicy.js';
 import { renderPodrozRozdzialu, oznaczenieRozdzialu } from './render-podroz.js';
 import { hrefPodrozy } from './links.js';
 import { renderPostac } from './render-postac.js';
@@ -58,6 +58,7 @@ export function wyrenderujWidok(dopasowanie) {
       if (en && en.typ === parametry.typ && czyGrzesznik(en)) return renderGrzesznik(en);
       if (en && en.typ === 'postac' && parametry.typ === 'postac') return renderPostac(en);
       if (en && en.typ === 'tozsamosc' && parametry.typ === 'tozsamosc') return renderTozsamosc(en);
+      if (en && en.typ === 'ego' && parametry.typ === 'ego') return renderEgo(en);
       if (en && czyKartaPrzeciwnika(en) && en.typ === parametry.typ) return renderPrzeciwnik(en);
       return renderEncja(parametry.typ, parametry.slug);
     }
