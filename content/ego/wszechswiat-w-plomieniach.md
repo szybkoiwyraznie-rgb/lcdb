@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[ryoshu|Ryōshū]] mówi skrótami, które są jej znakiem firmowym: „S.W.D.A. (Spalić wszystko - dla artyzmu.)” i zaraz potem „S.W.D.A. (Spalić wszystko - dla Arai.)”. Ten sam skrót, dwa różne powody — sztuka i osoba, dla której się pali.
+[[ryoshu|Ryōshū]] dwa razy rozwija te same cztery litery. W obu wezwaniach chce spalić wszystko. Dopiero ostatnie słowo zdradza, czemu ma służyć ogień. W miejscu artyzmu za drugim razem pada imię Arai.
 }}
 
 {{opracowanie
-Przebudzenie podpala wroga i zostawia Oparzenie, a pasywna „Sztuka” nagradza zabijanie: każdy trup to kolejna warstwa farby. E.G.O, które traktuje walkę jak kompozycję.
+Ogień parzy, a poparzony przeciwnik staje się bardziej podatny na kolejne ciosy. Sztuka wystawia na podobne ryzyko samą Ryōshū. Im więcej wrogów przed chwilą pokonała, tym dotkliwiej uderza i tym boleśniej odczuwa każde trafienie.
 }}
 
 ## Kwestie

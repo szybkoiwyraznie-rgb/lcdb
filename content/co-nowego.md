@@ -1,3 +1,9 @@
+## 2026-12-12 — Kto jedzie przez tunel?
+
+W drodze do Gniazda [[vergilius|Vergilius]] mówił, że [[charon|Charon]] utknęła w tunelu. W drodze powrotnej Dante patrzy na Sinclaira i mówi już o nich wszystkich: „Jeśli jedziemy przez długi tunel…” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+
+[[cudze-ancuchy|Cudze Łańcuchy]] krępują także Meursaulta. [[emiter-wyobrazen|Emiter Wyobrażeń]] dodaje otuchy tym, którzy najbardziej jej potrzebują. A [[worek-na-zwloki|Heathcliff w szale]] wylicza, co zamierza wlec za sobą aż do piekła.
+
 ## 2026-12-12 — Uraza Kromer i dwanaście E.G.O
 
 Canto III kończy się tam, gdzie zaczęła się jego stawka. [[kromer|Kromer]] zabiera Sinclairowi drugą monetę i mówi wprost: „Sinclair, wiesz, dlaczego tak grzecznie oddałam ci klucz do piwnicy? Otóż nie dlatego, że już znalazłam to miejsce, ani nie dlatego, że dorobiłam sobie klucz. Tylko dlatego, że to ty byłeś moim kluczem”. Widziała przyszłość, w której razem idą przez Gniazda i „siekamy na kawałki wszystkich heretyków” — i próbowała tę przyszłość odegrać z nim jeszcze raz ([[uraz-kromer|Uraza Kromer]]).

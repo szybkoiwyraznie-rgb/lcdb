@@ -8,7 +8,7 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 konteksty: [boska-komedia]
-watki: [czego-laknie-mephistopheles]
+watki: [czego-laknie-mephistopheles, kim-jest-vergilius]
 tagi: [autobus, mapa]
 interpretacje:
   - data: "2026-11-29 18:00"
@@ -91,6 +91,10 @@ Do punktu kontrolnego dowozi oddział w dobrym humorze — „Charon w dobrym hu
 
 {{opracowanie
 Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do stu, a was dalej nie było.” Chce jeszcze coś dodać, ale [[vergilius|Vergilius]] kładzie jej dłoń na ramieniu i daje znak wzrokiem, więc zostaje jej tylko meldunek: „Werg, Charon zapamięta tę chwilę, melduje.” Obietnica cukierka wystarcza, żeby „bez gadania klapnęła na fotel kierowcy” — pierwszy raz widać, że przewodnik traktuje ją inaczej niż Grzeszników ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
+
+{{opracowanie
+W drodze powrotnej Charon znów nuci. Tym razem [[gregor|Gregor]] poznaje świąteczną melodię i przypomina jej, że do Bożego Narodzenia jeszcze daleko. Charon sama wyznacza dzień świąt, tak jak w drodze do Gniazda sama rozstrzygała, kiedy jest wesoła. Wtedy sprzeciwiła się wspomnieniu Vergiliusa, teraz wystarcza jej jedno zdanie przeciw całemu kalendarzowi: „Jak Charon czuje, że są święta, to są.” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
 }}
 
 ## Relacje

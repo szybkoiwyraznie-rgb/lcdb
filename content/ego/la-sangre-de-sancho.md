@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[don-quixote|Don Quixote]] woła do „mości Barwnego Fiksera”, dosiada Rosynanta i rusza po sprawiedliwość: „Gnaj, Rosynancie! Sprawiedliwość zwycięży!”. Potem powtarza ten sam okrzyk drugi raz, „raz za razem, aż sięgniemy…”. Krew Sancho jest tu nie przemocą, tylko rycerskim obowiązkiem.
+[[don-quixote|Don Quixote]] za każdym razem woła Rosynanta. Zmienia się za to cel wyprawy. Raz nadarza się sposobność do służby u Barwnego Fiksera, raz chodzi o zwycięstwo sprawiedliwości. Najdłuższa droga prowadzi do marzenia: „Gnajmy, Rosynancie! Raz za razem, aż sięgniemy marzenia!”
 }}
 
 {{opracowanie
-Przebudzenie jest wielokrotne i kosztuje życie — Don Quixote płaci własną krwią za każde dodatkowe cięcie, a pasywna „Nadmierna pasja” podnosi jej moc, dopóki jest ranna. Im bardziej krwawi, tym mocniej wierzy.
+Krew traci przeciwnik, a Don Quixote odzyskuje siły. Nadmierna pasja podtrzymuje ją właśnie wtedy, gdy trafia kogoś, kto już krwawi.
 }}
 
 ## Kwestie

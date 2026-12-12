@@ -5,7 +5,7 @@ tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, nucenie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia, szaszlyki-na-pokladzie]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
 epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp]
 frakcje: [zwierzeta-mistrzyni]
@@ -109,4 +109,14 @@ Trzecia Pieśń kończy się sceną, w której Vergilius pokazuje, po co jest pr
 
 {{opracowanie
 W tym momencie jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle” — ta sama czerwień, którą znali zabójcy w lesie i którą boją się Grzesznicy. Do tego dochodzi zdanie o firmie: „Firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz.” Wychodzi z tego obraz człowieka, który nie tylko prowadzi wyprawę, ale też pilnuje umowy łączącej Grzeszników z firmą — i to ona daje mu władzę większą niż sama groźba ([[umowa-grzesznikow|Umowa z tamtego dnia]]; [[zasada-pierwsza|Zasada pierwsza]]).
+}}
+
+## Piosenka Charon
+
+{{opracowanie
+W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej to [[dante|Dante]] podejmuje rozmowę o tunelu. Przewodnik słucha i tym razem nie przypomina mu, gdzie kończą się obowiązki Kierownika ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy Vergilius milknie, bo sam pamięta smutek, którego Charon już nie pamięta?"
+Za pierwszym razem Dante dostrzega w jego oczach samotność. Za drugim widzi, jak Vergilius siedzi z nietkniętym szaszłykiem, gdy Charon droczy się z Gregorem. Może trudno mu przyłączyć się do zabawy, bo tylko on słyszy w tej melodii dawny smutek. Ale to Dante łączy milczenie z piosenką. Za drugim razem wracają przecież po klęsce, o której nikt nie chce mówić.
 }}

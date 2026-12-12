@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[yi-sang|Yi Sang]] rozbija klatkę i odlatuje — E.G.O, w którym wrona z jego herbu staje się ruchem. „Chwilę sposobności… odroczę…!”, „Czymże według ciebie jest ideał?”, a potem, krótko: „Rozbić klatkę,”, „i być wolnym.”. Kwestie są podzielone na pół, jakby mówił je ktoś, kto najpierw odkłada decyzję, a potem ją podejmuje.
+[[yi-sang|Yi Sang]] najpierw chce odroczyć sposobność, potem pyta rozmówcę o ideał. Kiedy wreszcie mówi o wolności, nazywa też przeszkodę, którą trzeba usunąć. Między „Rozbić klatkę,” a „i być wolnym.” zostaje krótka pauza.
 }}
 
 {{opracowanie
-Przebudzenie tnie jednym cięciem za cenę własnej krwi — po trafieniu Yi Sang traci dziesięć punktów poczytalności — a pasywna „Milczenie” nagradza spokój: dopóki Yi Sang nie straci ducha, jego ataki są mocniejsze. E.G.O o wolności, którą trzeba opłacić własnym opanowaniem.
+Po trafieniu to towarzysze Yi Sanga nabierają rozpędu, a przeciwnik słabnie. Z samym Yi Sangiem bywa na odwrót. Milczenie krępuje go, gdy zostanie ranny, ale pozwala mu dotkliwiej ugodzić w słaby punkt przeciwnika.
 }}
 
 ## Kwestie

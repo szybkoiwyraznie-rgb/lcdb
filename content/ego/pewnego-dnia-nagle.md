@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[gregor|Gregor]] patrzy na własną rękę: „Moja ręka… zmieniła się.”. To wszystko. Żadnego okrzyku, żadnego imienia — tylko zdziwienie kogoś, kto właśnie zauważył, że przestał być sobą.
+„Moja ręka… zmieniła się.” [[gregor|Gregor]] nazywa rękę swoją, ale o przemianie mówi jak o czymś, co przydarzyło się jej samej. Po każdym ciosie może zostać inny ślad. Może to być oparzenie, krwawienie, drżenie, rozerwanie albo zatonięcie.
 }}
 
 {{opracowanie
-Przebudzenie Gregora jest chaosem: losowe obrażenia, jeden cel, cena w krwi — a pasywna „Niekontrolowana przemiana” sprawia, że po każdym użyciu zmienia się jego statystyka. E.G.O, które nie słucha właściciela, bo właściciel też już nie jest pewien, kim jest.
+Niekontrolowana przemiana chroni Gregora i przywraca mu siły, gdy jest już ciężko ranny. Cenę za ten ratunek mogą zapłacić po obu stronach. Jeden z jego towarzyszy i jeden z przeciwników łatwiej tracą wtedy panowanie nad sobą.
 }}
 
 ## Kwestie

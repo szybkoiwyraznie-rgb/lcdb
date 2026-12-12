@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[meursault|Meursault]] mówi trzy razy o tym, co go wiąże — najpierw rzeczowo do Kierownika: „Związałem przeciwnika. Na krótko obniży to jego skuteczność bojową, Kierowniku.”, potem jakby do siebie: „Tak wiele rzeczy zaciska się wokół mnie…”, a na końcu z przekąsem: „Choćby niezliczone spojrzenia bez końca mnie osaczały… ja chętnie…!”. Dwa pierwsze są bierne, trzecie jest już zgodą — i to ona zmienia sens karty.
+„Związałem przeciwnika.” Tak zaczyna się meldunek, który [[meursault|Meursault]] składa Kierownikowi. W następnym zdaniu o więzach zmienia się podmiot: „Tak wiele rzeczy zaciska się wokół mnie…”
 }}
 
 {{opracowanie
-Przebudzenie wiąże cel i odbiera mu szybkość, a pasywna „Odmowa osądu” sprawia, że Meursault nie traci ducha za cudze grzechy. E.G.O człowieka, który nie osądza — ani siebie, ani innych.
+Oba zdania są prawdziwe równocześnie. Cudze Łańcuchy krępują obydwu i obu odbierają siłę. Odmowa osądu chroni Meursaulta, gdy wielu przeciwników naraz zwraca się przeciwko niemu. W jego słowach podobnie osaczają go cudze spojrzenia.
 }}
 
 ## Kwestie

@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Jedna kwestia, cała [[rodion|Rodion]]: „Nie mogłam wszystkiego cofnąć…”. Nie „nie chciałam”, nie „nie umiałam” — nie mogłam. E.G.O kogoś, kto już wie, że cofanie ma granicę.
+„Nie mogłam wszystkiego cofnąć…” [[rodion|Rodion]] zostawia niedopowiedziane, co jeszcze dało się odwrócić. Słowo „wszystkiego” zostawia jej odrobinę miejsca między naprawieniem całej krzywdy a zupełną bezradnością.
 }}
 
 {{opracowanie
-Przebudzenie jest kosztowne i uderza w jednego wroga, a pasywna „Zerwanie” sprawia, że Rodion traci życie, kiedy atakuje — bo każdy cios to kolejna rzecz, której nie da się cofnąć.
+Po uderzeniu przeciwnik krwawi. Rodion łatwiej za to odzyskać równowagę. Zerwanie sprawia, że trudniej wytrącić ją z tego spokoju. Może dojść do siebie, choć tego, co zrobiła, cofnąć nie potrafi.
 }}
 
 ## Kwestie
