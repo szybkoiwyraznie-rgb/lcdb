@@ -13,7 +13,7 @@ import {
 import {
   policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
-  czyArchiwumPiosenki, niepokryteWierszeKart,
+  czyArchiwumPiosenki, niepokryteWierszeKart, sprawdzZagniezdzoneWarstwy, sprawdzEtapyBezFabuli,
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
 } from '../src/lcdb/registry.js';
 import { historiaInterpretacjiHtml } from '../src/lcdb/render.js';
@@ -854,4 +854,38 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   assert.match(p, /przeciwnik „Nowy” z zestawień nie ma własnej karty/);
   assert.match(p, /ostry-2: tytuł „Ostry” nosi już karta ostry/);
   assert.match(p, /ostry: według zestawień przeciwnik walczy w rozdziale „Canto I”, a w "## Starcia" brak podsekcji "### Canto I"/);
+});
+
+test('brama zagnieżdżonych warstw łapie blok otwarty w środku innego bloku (ADR 0005)', () => {
+  const zle = {
+    slug: 'scena-x',
+    body: ['## Analiza', '', '{{dostawa', '{{opracowanie', 'Akapit.', '}}', '}}'].join('\n'),
+  };
+  const p = sprawdzZagniezdzoneWarstwy(zle);
+  assert.equal(p.length, 1);
+  assert.match(p[0], /opracowanie.*w środku \{\{dostawa\}/);
+
+  // Ten sam układ w bloku :::zapis jest cytatem archiwum i nie podlega bramie.
+  const cytat = { slug: 'scena-y', body: [':::zapis', '{{dostawa', '{{opracowanie', '}}', ':::'].join('\n') };
+  assert.deepEqual(sprawdzZagniezdzoneWarstwy(cytat), []);
+
+  const dobre = { slug: 'scena-z', body: ['{{dostawa', 'A.', '}}', '', '{{opracowanie', 'B.', '}}'].join('\n') };
+  assert.deepEqual(sprawdzZagniezdzoneWarstwy(dobre), []);
+});
+
+test('brama etapów bez fabuły sprawdza deklarację w obie strony (ADR 0037)', () => {
+  const epizod = { slug: 'epizod-x', etapy_bez_fabuly: ['3-5', '3-14'] };
+  const sceny = [{ epizod: 'epizod-x', numer_sceny: '3-14' }, { epizod: 'epizod-x', numer_sceny: '3-16b' }];
+  const p = sprawdzEtapyBezFabuli([epizod], sceny);
+  assert.equal(p.length, 1);
+  assert.match(p[0], /etap 3-14 .* ma scenę/);
+  // 3-5 nie ma sceny, 3-16b nie jest zadeklarowany — żadnych fałszywych trafień.
+  assert.deepEqual(sprawdzEtapyBezFabuli([{ slug: 'e2', etapy_bez_fabuly: ['3-5'] }], sceny), []);
+  assert.deepEqual(sprawdzEtapyBezFabuli([{ slug: 'e3' }], sceny), []);
+});
+
+test('archiwum historii Tożsamości musi mieć końcówkę -tozsamosc, inaczej wypada z bramy kart (ADR 0022)', () => {
+  // Historia Tożsamości bez końcówki nazwy jest czytana jako archiwum etapu i ginie z pokrycia kart.
+  assert.equal(rodzajArchiwum('rozgrywka/zapisy/2026-12-07-126-canto-iii-unikajacy-etapy-3-4-3-5.md'), 'fabula');
+  assert.equal(rodzajArchiwum('rozgrywka/zapisy/2026-12-07-126-zastepca-kierownika-lccb-ishmael-historia-tozsamosc.md'), 'tozsamosc');
 });

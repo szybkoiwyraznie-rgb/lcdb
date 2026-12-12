@@ -49,3 +49,45 @@ Liu pojawia się w jednej Tożsamości. Gregor jest w niej Fikserem Południowej
 {{opracowanie
 Opowieść nie pokazała dotąd nikogo z Liu poza tą jedną Tożsamością — ani sceny, ani kwestii w autobusie, ani hasła w objaśnieniach. Nie wiadomo, w którym Gnieździe Liu siedzi, kto nim kieruje i czym różni się od innych Stowarzyszeń; jedyne pewne rzeczy to nazwa, numer Sekcji i to, że jego Fikserzy noszą broń z Warsztatu.
 }}
+
+## Zapiski Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.28
+
+- Stowarzyszenie wyspecjalizowane w zleceniach na walki grupowe.
+
+- Wprawdzie “mało który Fikser w Mieście zdoła ujść bitewnej zawierusze” (cytuję Don Quixote)…
+
+- Stowarzyszenie Liu wyróżnia chyba to, że każdy jego członek jest wyszkolony do walki z wieloma przeciwnikami naraz.
+
+### Zapiski #2 - 984.4.29
+
+- Według Don Quixote (dodała też: “Nowicjuszowi niełacno je odróżnić!”) Stowarzyszenie Cinq, stowarzyszenie pojedynków, zajmuje się sprawami jeden na jednego, a Stowarzyszenie Liu starciami wielu na wielu. Jak się nad tym zastanowić, większości Tożsamości z Liu bardziej niż na działaniu w pojedynkę zależało na pracy zespołowej i zgraniu.
+
+I wyglądały przy tym na dość niefrasobliwe…
+
+- Gregor w Tożsamości ze Stowarzyszenia Liu też mówił, że walki z pięcioma, sześcioma naraz to była u nich codzienność. (Oczywiście nie zapomniał się pochwalić, że wszystkich rozłożył na łopatki).
+
+### Zapiski #3 - 984.4.30
+
+- Warto odnotować, że z każdej ich broni buchają płomienie.
+
+- Harmonia i przepływ… Kiedy zapytałem, czemu używają broni, która miota ogień, usłyszałem różne odpowiedzi.
+
+Szczerze mówiąc, miałem wrażenie, że owijają w bawełnę. Moim zdaniem chodzi o to, że w walce z wieloma przeciwnikami ogień pozwala dosięgnąć też tych wokół celu. W końcu ogień się rozprzestrzenia.
+:::
+}}
+
+{{opracowanie
+Zapiski mówią o Liu to, czego nie mówiła dotąd żadna karta: to stowarzyszenie od walk grupowych, a nie od pojedynków. Notatka rozróżnia je od [[stowarzyszenie-cinq|Cinq]] — „Cinq, stowarzyszenie pojedynków, zajmuje się sprawami jeden na jednego, a Stowarzyszenie Liu starciami wielu na wielu” — i od razu dodaje, co to znaczy dla ludzi: „większości Tożsamości z Liu bardziej niż na działaniu w pojedynkę zależało na pracy zespołowej i zgraniu”. Gregor potwierdza to z drugiej strony, chwaląc się walką z pięcioma, sześcioma naraz.
+}}
+
+{{opracowanie
+Trzecia notatka jest najbardziej nieufna. Dante słyszy od Liu różne wyjaśnienia, czemu ich broń miota ogień — „Harmonia i przepływ…” — i sam przyznaje: „miałem wrażenie, że owijają w bawełnę”. Jego własna odpowiedź jest praktyczna: ogień dosięga tych, którzy stoją wokół celu, więc w walce z wieloma przeciwnikami rozprzestrzenia się sam. To jedyne miejsce w kronice, gdzie [[stowarzyszenie-liu|Liu]] mówi o taktyce, a nie o sobie ([[fikserzy|Fikserzy]]).
+}}
+
+{{model pewnosc=40 pytanie="Czy ogień Liu to technika, czy tajemnica handlowa?"
+Dante pyta wprost, a odpowiedzi są wymijające: „Harmonia i przepływ…”. Jego wniosek o rozprzestrzenianiu się ognia tłumaczy, po co im taka broń, ale nie odpowiada, skąd się bierze. Skoro [[stowarzyszenie-seven|Seven]] „swoich informacji nikomu nie oddaje”, może i Liu broni swojej recepty — ale opowieść tego nie mówi, a notatka kończy się na domyśle Dantego, nie na wyjaśnieniu ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+}}

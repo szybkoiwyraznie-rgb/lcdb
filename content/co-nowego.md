@@ -1,3 +1,145 @@
+## 2026-12-12 — Uliczka w południowym słońcu
+
+Sinclair budzi się „pośrodku uliczki rozgrzanej w samo południe palącym słońcem”, otępiały, i po raz pierwszy widzi [[demian|Demiana]] tak, jak go naprawdę widzi: bez kroków, bez cienia, bez świata, do którego należy. „Dlaczego wszystko przychodzi samotnie i bezgłośnie, w ciszy, jakby nie należało do żadnego świata?” — pyta sam siebie, i sam sobie odpowiada wyliczeniem: „Śmierć rodziny, świat zła, rozpacz… I ty też.”
+
+Demian nie zaprzecza. Pyta tylko „Boisz się, Sinclair?”, i mówi dwa zdania, które są obietnicą i groźbą naraz: „Kiedyś rozbijesz to wszystko i wyrwiesz się w górę” oraz „Ja… chcę zobaczyć ciebie całego, wydobytego na wierzch”. A potem Sinclair czuje chłód — „jakbym wgryzał się w zimne wnętrze niedopieczonego indyka” — i znów traci przytomność.
+
+Do kroniki wchodzi [[poludniowa-sekcja-4-stowarzyszenia-cinq-outis|Południowa Sekcja 4 Stowarzyszenia Cinq]] — [[outis|Outis]] jako szpadzistka, która całą walkę trzyma dystans „odmierzan[y] linijką” i mówi o sobie bez fałszywej skromności. Opisuje ją dziennikarka, którą Outis oprowadza po zaułkach: notuje „Chyba bardzo sztywna” i „Chyba też bardzo dumna z siebie”, a potem przekreśla drugą uwagę — bo „nie była to żadna przechwałka, tylko po prostu stwierdzenie faktu”. Karta [[stowarzyszenie-cinq|Stowarzyszenia Cinq]] dostaje pierwszą sekcję o Światach Lustrzanych, a [[limbus-company|Limbus Company]] — akapit o tym, że Outis poza firmą nie dowodzi nikim.
+
+## 2026-12-12 — Szyb wentylacyjny i Wigilia
+
+Dwie sceny, które zamykają wspomnienie Sinclaira — i całe Canto III w tym miejscu, w którym kończy się niewiedza.
+
+Najpierw [[szyb-wentylacyjny|Szyb wentylacyjny]]: Sinclair kradnie rodzicom klucz, schodzi z [[kromer|Kromer]] do piwnicy i czołga się wąskim kanałem, „aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury”. W połowie drogi wie, że to ostatnia szansa, żeby zawrócić — i nie zawraca, bo „nagle ogarnęła mnie zła ciekawość”. To, co widzą, nie ma nazwy: „Czy można to nazwać po prostu potworem? Na to wydawało się zbyt rozumne, a na człowieka było w nim coś głęboko, okropnie nie tak.” Kromer patrzy na to „upojona”, a nazajutrz dziękuje mu za „coś tak cennego” i wciska do ręki dwie dziwne monety.
+
+Potem [[wigilia|Wigilia]]: Sinclair idzie do domu wyspowiadać się i wrócić do rodziny, a zastaje „raj, który obrócił się w ruinę”. [[guido-wytrwaly|Guido]] rozbija głowę jego ojca, a Kromer tłumaczy się z tego jak z drobnej przewiny: „Bo jestem filantropką, która kocha ludzi!”. Nie zabija go jednak — wyjmuje mu z kieszeni jedną z dwóch monet i mówi: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię.”
+
+Do kroniki wchodzi [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] — Sinclair, który „wrócił z ksiąg jako ostatni” i nocami spawa broń, żeby „być na coś przydatnym”. Stocznia okazuje się drugim wydziałem [[biuro-trzonowiec|Trzonowca]], obok biura kontraktów, w którym pracuje Yi Sang: ta sama nazwa, to samo stowarzyszenie, dwie różne prace. Do tego finałowe akapity na kartach [[kromer|Kromer]], [[sinclair|Sinclair]], [[demian|Demian]] i [[calw|Calw]]. Do tego dziewięć kart Inkwizytorów i Anomalii dostaje wpisy o Spotkaniach 28–30 — ostatnim z nich jest „Trudna walka” z czterema różnymi Inkwizytorami naraz.
+
+## 2026-12-12 — Klasa
+
+Drugie wspomnienie z Głębi Jaźni Sinclaira nie dotyczy już obrzędu, tylko domu. „W naszej rodzinie obowiązywała zasada, że co rano jemy razem śniadanie… To był ciepły czas” — a potem „w tym świecie zaczęło coś zgrzytać od dnia, kiedy przy stole usiadła po zabiegu także moja siostra. Od kiedy głowę ojca zastąpiło coś obcego z blachy, kabli i obwodów”. Sinclair pyta, dlaczego używa się [[protezy|protez]], i dostaje odpowiedź, której nie umie odeprzeć: „Ludzkie ciało jest przestarzałe… Wszystko to jest bezgranicznie nieefektywne”.
+
+Wtedy wchodzi [[kromer|Kromer]] — nie z argumentem, tylko z nazwaniem uczucia: „ten zabieg z protezą… tak naprawdę ci się nie podoba, co?”. A potem z układem: „Tak jak ja spełnie twoją prośbę, tak ty będziesz musiał spełnić moją”. Sinclair kiwa głową dwa razy i nie pyta, co będzie musiał zrobić.
+
+Do równoległej klasy przychodzi [[demian|Demian]] — chłopiec, który „jakby unosił się w powietrzu, zawieszony nad wszystkim”, i na którego czole Sinclair przez chwilę widzi „coś tajemniczego i czerwonego”. Opowiada sen o drabinie, z której widać „Gniazda, Zaułki, a nawet Peryferia”, i o tym, że potem „w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza”. I mówi zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno”.
+
+Sinclair nie umie z tego skorzystać. „Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie” — więc o Kromer i o strachu przed zabiegiem nie mówi Demianowi nic, choć tamten pyta. Scena kończy się prośbą Kromer o klucz do piwnicy i zdaniem, które wie tylko widz: „I tak w samym sercu naszego domu zaczął się świat zła.”
+
+Do kroniki wchodzą trzy karty: [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Południowa Sekcja 5 Stowarzyszenia Zwei]] — [[rodion|Rodion]] na ławce w czarnych okularach, z [[heathcliff|Heathcliffem]] udającym przechodnia z gazetą; [[peryferia|Peryferia]] i [[protezy|Protezy]]. Karta [[demian|Demiana]] dostaje nowy akapit o szkole, a [[sinclair|Sinclair]] — trzy akapity o domu i o milczeniu.
+
+## 2026-12-12 — Bezkresne Wzgórze Trupów
+
+Trzecie piętro lochu pod [[calw|Calw]] nie zaczyna się od drzwi, tylko od widoku: „Widzę bezkresne wzgórza trupów. Inkwizytorzy jak jeden mąż wznosili ręce ku górze, jakby oddawali komuś świętą cześć. Na najwyższym ze wzgórz stała Kromer.” Wszyscy wyciągają ręce ku [[zlote-galezie|Złotej Gałęzi]] na ołtarzu, a [[faust|Faust]] mówi to jedno słowo, którego nikt się nie spodziewał: „…Modlą się.”
+
+To [[glebia-jazni|Głębia Jaźni]] [[sinclair|Sinclaira]] — i on nie jest tu gościem, tylko panem, który nie chce nikogo wpuszczać: „N-nie… Nie chcę, żeby ktoś to oglądał, m-moje wspomnienia są…”. Napięcie rozładowuje szkolny dzwonek, który [[heathcliff|Heathcliff]] rozpoznaje, „jakby swędział go od tego łeb”, a [[gregor|Gregor]] kwituje: „Widać nasz młody nie cierpiał szkoły”. Potem Kromer mówi do niego jednym zdaniem: „Masz trafić w moją garść”, a po chwili drugim: „Przyniosłeś monetę?”.
+
+Wspomnienie przenosi nas do szkolnej przerwy i jest to scena o tym, jak rodzi się zdrada. Sinclair słyszy „A ty co masz?” i odpowiada tajemnicą ojca: „Mój tata… podpisał umowę z P Corp.” — bo „dobrze wiedziałem, że w tej samej chwili zostanę odtrącony”. Sam nie rozstrzyga, czy zrobił to ze strachu, czy z dumy: „Duma. Smakowała całkiem słodko.” A potem podchodzi Kromer — dziewczynka, której imienia ledwie pamiętał — i mówi: „Ty… pomyślałeś to sobie, prawda? Że to obrzydliwe. […] Bo… ja myślę tak samo jak ty.”
+
+Do kroniki wchodzą cztery nowe karty: [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południowa Sekcja 5 Stowarzyszenia Shi]] — [[ishmael|Ishmael]] jako Fikserka od czarnej roboty, która słyszy przez drzwi, jak jej dyrektorka broni podopiecznych, i wraca bez słowa; [[p-corp|P Corp.]] — Skrzydło znane tylko z jednej umowy; [[noc-walpurgii|Noc Walpurgii]] — pora, w której „można wydobywać Tożsamości i E.G.O, których zwykle wydobyć się nie da”; oraz [[biblioteka|Biblioteka]] — miejsce, o którym Fikserzy ze Stoczni Trzonowiec mówią, że „wrócili z książki”. Notatki o potworach dopisane do karty [[anomalie|Anomalii]], bo Dante sam siebie poprawia: „to wśród potworów są Anomalie. To może potwory to szersza kategoria?”.
+
+## 2026-12-11 — Kościół pod Calw: obrzędy i pieczęcie
+
+Drugie piętro lochu pod [[calw|Calw]] wchodzi do kościoła i okazuje się, że Inkwizycja nie zamyka drzwi na klucz — zamyka je na obrzęd. Nad pierwszymi drzwiami stoi napis „Stań twarzą w twarz z lękiem i trwogą, dowiedź swych uczuć. Napełnij misę łzami”, nad następnymi — „Przebij ciało kolcami i bólem odpokutuj swe winy”. W obu przypadkach trzeba wybrać Grzesznika i patrzeć, jak płaci.
+
+[[dante|Dante]] nie osładza tego ani razu. Po „Obrzędzie konfrontacji” pisze: „Źrenice Grzesznika wciąż drżą. Postanawiam nie pytać, co się tam ukazało.” Po „Obrzędzie skruchy” — „Salę wypełnia krzyk”, a nagrodą jest pomarańczowa pieczęć i „nadziany na kolce Grzesznik”. Pieczęcie z obu obrzędów okazują się przepustką: przy Bramie 3 Inkwizytorzy o „osobliwym wyglądzie” mówią „To. Miejsce. Tylko dla… wyjąt. Kowych” i przyjmują dowody milczeniem — albo walką.
+
+Kościół ma też własną faunę. W „Wejściu do kościoła” stają dwie [[wijaca-sie-bestia|Wijące się Bestie]] — Anomalie bez nóg, które oplatają ramionami i słabną, im dłużej biją. Na końcu drogi czeka [[wijacy-sie-inkwizytor|Wijący się Inkwizytor]]: boss z Licznikiem Instynktów, który przy 4+ każe mu używać tylko ciosów agresywnych, a przy 0 — tylko obrony. Im dłużej trwa walka, tym mniej się broni.
+
+Do kroniki wchodzi [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] — [[heathcliff|Heathcliff]] w najniższym stopniu hierarchii Młotów. Jego historia nie jest historią nawrócenia: „Nie tego chciałem. Nie wiedziałem, że przyjdzie mi robić takie rzeczy. Chciałem tylko… żeby mi się udało”. Potem jest obrzęd, puszka „białawej papki” i zdanie, które tłumaczy wszystko: „I za każdym razem wspomnienia jakby powoli się topią…”. Po każdym posiłku Heathcliff urywa się w połowie zdania — „Heretyków oczyś… Ech. Co ja przed chwilą powiedziałem?”.
+
+Notatki domykają dwa rachunki. [[wymazywanie-pamieci|Wymazywanie pamięci]] to technologia, którą Dante zna z własnego ciała: wie, że wszedł do pokoju i z niego wyszedł, ale nie pamięta niczego pomiędzy — i pyta, „dlaczego tylko mnie nie wymazano pamięci”. [[bilet-szkoleniowy|Bilet szkoleniowy]] tłumaczy, dlaczego Tożsamość rośnie siłą, a nie nauką: „Przy wzmocnieniu biletami wzmacnia się samą Tożsamość: jej ramę, szkielet… silniejsze staje się chyba tylko ciało, nie duch”.
+
+## 2026-12-11 — Drugie piętro lochu: pieczęć N Corp. i pociąg Warp
+
+Druga partia zestawienia 3-22 prowadzi wyprawę przez drugie piętro lochu pod [[calw|Calw]] — cztery spotkania i trzy wydarzenia, w których żadne wyjście nie jest czyste. W „Korytarzu podziemnego kościoła” Peccatula stają trzy naraz, w największym zgrupowaniu, jakie loch zanotował: „Walka z Anomalią” to dwie [[peccatulum-irae|Peccatulum Irae]] i jedna [[peccatulum-luxuriae|Luxuriae]] na poziomie 25. Chwilę później cała fala składa się wyłącznie z [[oddany-inkwizytor-n-corp|Oddanych Inkwizytorów N Corp.]] — trzech, gdy w Calw chodzili po dwóch.
+
+Najważniejsze jest jednak to, co leży w kącie zamkniętej modlitewni. „Kh, co tak cuchnie…” — [[dante|Dante]] pisze, że Grzesznicy „zatykali nosy i krzywili się”, a wśród wijącej się grzywy martwego Inkwizytora dostrzegł „coś błyszczącego”. [[pieczec-n-corp|Pieczęć N Corp.]] jest kluczem, nie bronią: przy Bramie 2 rozżarzona droga blokuje przejście, a „gdy przyłożyłem pieczęć do tabliczki, rozżarzona droga w mgnieniu oka ostygła”. Alternatywą jest przejście boso — z wyborem Grzesznika, który ma to zrobić. [[don-quixote|Don Quixote]] odmawia jednym zdaniem: „Boso nie pójdę, zaiste!”.
+
+W „Komnacie krzyków” wybór dotyczy [[sinclair|Sinclaira]], nie taktyki. Z zamkniętego pokoju dobiega „urywany, mechaniczny dźwięk”, a za plecami szczęk żelaza. Jeśli Grzesznicy uwolnią ludzi z protezami, Sinclair „natychmiast wbiegł do środka” i walki nie da się uniknąć — wchodzi [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]] z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]], obaj na poziomie 26. Jeśli zostawią ludzi, Sinclair „wyglądał na wstrząśniętego”, ale nikt nie ginie.
+
+Do kroniki wchodzą dwie karty: [[pieczec-n-corp|Pieczęć N Corp.]] — przedmiot znaleziony na trupie, który otwiera drogę, i [[w-corp|W Corp.]] — Skrzydło z Dystryktu 23, o którym Dante wiedział dotąd tylko z plotek. Razem z nim wchodzi [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu]]: [[hong-lu|Hong Lu]] w mundurze, w którym „sprzątanie jest walką”, a „nietypowi pasażerowie” to ludzie, którzy stracili rozum w pociągu Warp. Jego historia dopowiada, że do W Corp. trafił decyzją starszyzny rodu i że „nie czerpał z pracy żadnej satysfakcji”. Wpis przyszłości o W Corp. zostaje wypuszczony — zapiski Dantego o pociągu Warp stoją teraz na karcie Skrzydła.
+
+[[synchronizacja-tozsamosci|Synchronizacja Tożsamości]] dostaje własną kartę: to „dopasowanie Tożsamości, możliwości przyniesionej z innego świata, do obecnego Grzesznika” za pomocą [[nic|nici]], a przy pełnym zsynchronizowaniu „Grzesznik naprawdę staje się taki sam jak ten z tamtego świata”. Notatki mówią też, czego nikt wcześniej nie powiedział wprost: „Limbus Company chodzi tylko o siłę bojową Grzeszników, więc to, co stanie się z tamtym światem albo z Tożsamością po dalszej synchronizacji, chyba nikogo nie obchodzi”.
+
+## 2026-12-11 — Korozja E.G.O
+
+Szóste piętro lochu pod Calw nie jest salą tortur. Faust od razu to zauważa: „inaczej niż poprzednie piętro, chyba nie służy wyłącznie do torturowania protez… to miejsce, gdzie dobrowolnie wywołuje się u siebie Korozję”. Wyprawa słyszy najpierw zwierzę — „Jakby gdzieś łaziło jakieś zwierzę” — a potem widzi ludzi z wybitymi emblematami Inkwizycji, którzy przestali być ludźmi. Ishmael rozpoznaje znak, nie stworzenie: „to nie Anomalie. Mają wybite emblematy…”.
+
+[[ishmael|Ishmael]] przyznaje przy tym rzecz, o której nigdy nie mówiła: „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało”. [[faust|Faust]] poprawia tylko metaforę — to „coś innego niż przeżuwanie i połykanie”, ale „stan ten zżera samą istotę”.
+
+Najmocniejsze jest jednak wyznanie [[dante|Dantego]], pierwsze takie w Canto III. Patrzy na skorodowanego Inkwizytora i liczy: oni tracą własne ja, goniąc za Złotą Gałęzią, której „czy w ogóle zostanie użyta w imię ich wartości” nie wiedzą — a on sam „działam, nie wiedząc, do czego doprowadzi Złota Gałąź, to ja także niczym się nie różnię od tych szpetnych skorodowanych”.
+
+Zestawienie zamyka piętro walką bossową z [[czworonozna-bestia|Czworonożną Bestią]] — nową Anomalią, która poniżej połowy życia wchodzi w Szał co turę. Wpada też [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] — [[meursault|Meursault]] w biurze, gdzie „większość stukotu klawiatur… dobiega chyba właśnie stąd”, i z przekonaniem, że „to zupełnie oczywiste, że bierze całą pracę na siebie”.
+
+Notatki domykają trzy rachunki świata: co to [[enkefalina|Enkefalina]] (zielone paliwo L Corp., które Mephistopheles wyciąga z ludzi), czym jest [[interpretacja-anomalii|Interpretacja Anomalii]] (wzmacnianie E.G.O przez rozsupływanie jądra Anomalii) i czym jest [[nic|Nić]] („wszystkie możliwości splecione w nici” — przedmiot, od którego mętnieje w głowie).
+
+## 2026-12-11 — Loch pod Calw: zamknięte drzwi i skrzynie
+
+Zestawienie trzeciego etapu 3-22 dokłada do lochu cztery nowe spotkania i trzy wydarzenia, w których wybór waży więcej niż walka. Za „szczelnie zamkniętymi drzwiami” stal jest tak gruba, że trzeba albo napierać siłą — „Kgh… Drzwi lekko drżą, ale siły chyba za mało” — albo znaleźć cegłę, którą ktoś zostawił w murze obok. W „Pokoju pełnym skrzyń” jest tylko jeden klucz z miękkiego kruszcu: „Raz otworzy, a drugi raz już nie posłuży”. W pierwszej skrzyni leży stary hełm, w drugiej połamany młot, w trzeciej zardzewiały gwóźdź — a wybór należy do Kierownika ([[lochy-wydobywcze|Lochy wydobywcze]]).
+
+Najcięższe jest wydarzenie „Ten, kto sądzi sędziów”. [[sinclair|Sinclair]] patrzy na tortury ludzi z protezami „oczyma pełnymi strachu i gniewu”, a Kierownik może albo go powstrzymać, albo pozwolić mu działać. Jeśli Sinclair dostanie zgodę, mówi zdumiony: „Byłem pewien, że mnie pan powstrzyma…”, a potem staje naprzeciw Inkwizytora i odbija jego młot halabardą.
+
+W zestawieniu debiutują cztery stopnie Młotów: [[pracy-naprzod-inkwizytor-n-corp|Prący naprzód Inkwizytor]] i [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]] — para, która w pierwszej fali stoi zawsze razem — oraz [[pelzajacy-inkwizytor-n-corp|Pełzający Inkwizytor]], który po czwartym trafieniu wpada w Szał i przestaje się cofać.
+
+Do kroniki wchodzi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — [[ryoshu|Ryōshū]] na szkoleniu ideowym, z długopisem w zębach i strzelbą, która „rozwiązuje też najróżniejsze problemy”. Obok niej siedzi [[ishmael|Ishmael]] i odpowiada na jej skargi: „Nie po to się tu zatrudniłyśmy, żeby było zabawnie”. Ryōshū nie zgadza się „nawet częściowo”: „Ja pracuję dla zabawy”.
+
+Notatki porządkują Zaułki: [[klan-kurokumo|Klan Kurokumo]] żyje z haraczu „w zamian za ochronę, raczej na papierze” i jest w sporze z [[rod-ostrza|Rodem Ostrza]] — nową kartą szermierzy, którzy „raczej nie trzymają się razem”. Najważniejsze są jednak trzy zapiski o [[ego|E.G.O]]: to „Extermination of Geometrical Organ”, produkt uboczny wytwarzania Enkefaliny, a Grzesznicy przyswajają sobie cudzą jaźń — i „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować”.
+
+## 2026-12-11 — Ostatni strzał
+
+[[guido-wytrwaly|Guido]] wraca — „Niedaleko rozległ się znajomy, złowróżbny dźwięk wleczonego po ziemi gwoździa” — i tym razem nie ma z nim rozmowy. [[outis|Outis]] proponuje bez emocji, by „dobijanie dla pewności weszło do podstawowego planu walki”, a Guido chwyta [[dante|Dantego]] za szyję i podnosi. Dante, który cofnął już zegar, wie, że przegrał: „Większość Grzeszników była ciężko ranna albo martwa”.
+
+Ratunek przychodzi od najmniej prawdopodobnej strony. [[sinclair|Sinclair]], „ledwie przytomny”, wstaje i wbija Guido gwóźdź w plecy — „nie wiadomo, skąd wziął tyle siły”. Inkwizytor odwraca się i odpowiada doktryną: „Dzierżąca rzekła niegdyś… że i ty mógłbyś być tym, który dzierży. Wszelako… dzierżysz nie w tę stronę”. Sinclair mówi tylko: „Nie… Już nie będę uciekał”, a [[saude|Saude]] komentuje: „…Dobra odpowiedź, panie Sinclairze”. Zanim toczy się dalej, wyjaśnia się, po co wcześniej mierzyła z pistoletu w Dantego: „Obiecali… że jeśli pomogę… się pana pozbyć… wypuszczą Effiego żywego…”. Jej strzał kończy Guido ([[ostatni-strzal|Ostatni strzał]]).
+
+Potem kłamstwo z [[filia-k-02|Filii K-02]] pęka: „Effie jednak… nie żyje, prawda? Kiepsko państwu idzie kłamanie”. Saude odrzuca pomoc, mówi, że „ledwie się ruszam”, i zostaje osłaniać odwrót. Ostatnia wymiana należy do niej i [[faust|Faust]], a dotyczy [[vergilius|Vergiliusa]]: „Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie i mówi „Tak”. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej.”
+
+Do kroniki wchodzi [[stowarzyszenie-shi|Stowarzyszenie Shi]] — „wyspecjalizowane w zleceniach na zabójstwa”, gdzie „wynajęcie Fiksera ze Stowarzyszenia kosztuje majątek” — a wraz z nim [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote|Don Quixote jako dyrektorka Południowej Sekcji 5]]: fikserka, której uśmiech jest „sposobem na życie, który obrała, żeby móc zabijać”. Wpis przyszłości o śmierci Effiego i Saude zostaje wypuszczony na kartę [[lcc|LCC]].
+
+## 2026-12-10 — Filia K-02
+
+Tunel z piwnicy Sinclairów prowadzi do filii Lobotomy w [[dystrykt-11|Dystrykcie 11]], w której Inkwizycja urządziła sobie bazę: „wszędzie walały się narzędzia tortur, a także strzępy ciała i części maszyn, jak te, które widzieliśmy w miasteczku”. Na oczach wyprawy oprawca i biegły w przesłuchaniach prowadzą „dochodzenie” z torturowaną protezą — czy potrafi płakać, skoro „szczery płacz świadczy o człowieczeństwie”. Warunek wyjścia brzmi: „Jeśli wyłupimy ci oko, a w jego miejscu będzie żywe ciało, wypuścimy cię”. [[rodion|Rodion]] przerywa to jednym „Hop-siup!” i wzrusza ramionami: „No co? Też chciałam raz się wykazać” ([[filia-k-02|Filia K-02]]).
+
+Po walce z kąta odzywa się [[saude|Saude]] — ranna, nie może wstać, i pyta o Effiego. Nikt nie umie odpowiedzieć; [[hong-lu|Hong Lu]] mówi cicho „…Tak, żyje”, a „żaden z Grzeszników nie sprostował jego odpowiedzi”. Narrator dopowiada, że Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”.
+
+Trzy nowe stowarzyszenia dostają karty. [[stowarzyszenie-cinq|Cinq]] bierze zlecenia na „pojedynki jeden na jednego”, [[stowarzyszenie-devyat|Devyat']] zajmuje się transportem i doręczeniami, a [[stowarzyszenie-dieci|Dieci]] gromadzi wiedzę i płaci nią za siłę — „im trudniejsza i cenniejsza wiedza, tym większą siłę daje, ale w zamian za tę siłę wiedza chyba wyparowuje”. Do kroniki wchodzą też dwa Peccatula z filii: [[peccatulum-superbiae|Superbiae]] i [[peccatulum-luxuriae|Luxuriae]].
+
+[[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Południowej Sekcji 4 Zwei]] mówi wreszcie, czym Zwei się zajmuje: „Jesteśmy tarczą klienta”. W karcie Tożsamości [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Fausta z Południowej Sekcji 4]] dowodzi ochroną terenu z terminala, a [[ishmael|Ishmael]] prowadzi notes i zapisuje każdą jej reakcję — na westchnienie Faust odpowiada „Nie. Faust po prostu na chwilę odetchnęła mocniej”.
+
+## 2026-12-10 — Podziemny korytarz
+
+Dom Sinclaira jest spalony, ale pod nim biegnie tunel, którego wcześniej nie było. Chłopiec prowadzi wyprawę do piwnicy „jak igłę kompasu ciągnie na północ” i mówi wprost, po co Grzesznicy są wożeni: „żeby używać nas jako kompasów, które wskazują Gałęzie”. [[faust|Faust]] potwierdza, że tunel „zbudowali wysłannicy N Corp., kiedy zajęli to miejsce”, a na pytanie [[dante|Dantego]] odpowiada tylko: „po prostu nie wolno mi nic powiedzieć” ([[podziemny-korytarz|Podziemny korytarz]]).
+
+Obok sceny przyszły dwie rzeczy, które wcześniej były tylko tłem. Notatki porządkują świat [[fikserzy|Fikserów]]: biuro to każda firma zakładana przez Fiksera („albo założyć jednoosobowe biuro”), Stowarzyszenia mają „ściśle określoną specjalizację”, a ich członkowie „chyba nie mogą sami wybierać, czym się zajmą” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]). Osobne hasło dostają [[warsztaty|Warsztaty]] — miejsca, w których powstaje broń i pancerz, a które „w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz”.
+
+Do kroniki wchodzi [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sang z Południowej Sekcji 6]]: ciosy Flèche, Riposta i Moulinet nakładają Rozerwanie, a zdolności stałe nazywają się „Obserwacja” i „Analiza”. W karcie Tożsamości [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sanga z Południowej Sekcji 6]] uczy kolegę, że cienki rapier nie zastąpi masywnej broni Zwei, i zostawia mu zasadę, według której sam walczy: „Zapożyczyć wystarczy podstawy. Wierna kopia cudzego stylu to styl, który zna każdy, a taki łatwo przejrzeć”.
+
+## 2026-12-10 — Pożoga 2 i Zły sen
+
+[[sinclair|Sinclair]] nie czeka na rozkaz: rzuca się w ogień za [[kromer|Kromer]] i po drodze „roztrzaskuje głowę temu, kto go pochwycił”, choć dotąd „w szyku niemal zawsze trzymał się samego końca”. [[guido-wytrwaly|Guido]] wchodzi bez rany i zamiast walczyć, wygłasza kazanie: trupy na gwoździach „z nieczystymi ciałami wtargnęły w samo serce świętego obrzędu”, a Grzesznicy mogą dostąpić skruchy, bo „grzech czczenia heretyka lżejszy jest niźli grzech herezji”. Adresatem jest [[dante|Dante]] — „waszmość, który nosisz głowę heretyka” ([[pozoga-2|Pożoga 2]]).
+
+Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga jego zwłoki włócznią, mówi „wszystkich… pozabijam…”, a [[don-quixote|Don Quixote]] tłucze go pięściami, aż wraca do zmysłów — metodą „dawnych druhów”. Wyznanie, które kończy scenę, jest najcichsze w Canto III: „Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” ([[sinclair|Sinclair]]).
+
+W zestawieniu są dwa nowe stopnie — Usłużny i Posłuszny Inkwizytor N Corp. — oraz wariant 2 [[guido-wytrwaly|Guido]]: mocniejszy, z nowymi ciosami i zdolnością stałą „Młot Dzierżącego”, po której pokonaniu sojusznicy tracą 45 Poczytalności. Etap 3-19 „Zły sen” przyszedł bez fabuły, tylko jako zestawienie (Oddany ×3 i sadysta ×3).
+
+Notatki z tej porcji dotyczą T Corp., U Corp. i W Corp. — trzech Skrzydeł, do których wyprawa jeszcze nie dotarła (Dystrykty 20, 21 i 23, kamerton rezonansowy, pociąg Warp). Wyprzedzają więc opowieść i czekają w archiwum przyszłości jako wpisy 007–009; na kartach nie ma z nich ani wiersza.
+
+## 2026-12-10 — Pożoga
+
+Dom Sinclaira płonie, a Inkwizycja urządziła na jego dziedzińcu wystawę: na gwoździe „wysokie jak tyczki” nabito protezy, a trzy groby rodziny leżą rozgrzebane. [[kromer|Kromer]] wychodzi z ognia i pyta, czy „tak starannie zakopywać ciała, które nawet nie gniją” — wyjaśnienia nie udziela. [[effie|Effie]] leży z protezami zamiast kończyn; [[faust|Faust]] liczy mu „średnio dwa dni” do zgonu, a [[outis|Outis]] proponuje śmierć bez bólu. [[gregor|Gregor]] i [[ishmael|Ishmael]] spuszczają głowy — zgoda jest milczeniem ([[pozoga|Pożoga]]).
+
+[[sinclair|Sinclair]] mówi po raz pierwszy, co czuje: „Ty musisz zginąć. Tak. Chyba tak będzie słusznie.” Kromer się śmieje, a potem pada zdanie, którego nikt wcześniej nie wypowiedział: „Tak było zawsze”. Wejście [[guido-wytrwaly|Guida]] odbiera scenie finał — Grzesznicy dali z siebie wszystko, a olbrzym idzie „bez śladu żadnej rany”. Kromer wchodzi w ogień ze słowami „To ja tu dzierżę” ([[dzierzaca|Dzierżąca]]).
+
+Nowy stopień piechoty: [[nieustraszony-inkwizytor-n-corp|Nieustraszony Inkwizytor N Corp.]] — przebija gwoździem, uderza „Młotem władzy”, a po śmierci sojusznika bije mocniej („Szlachetna to ofiara”). Notatki Dantego przynoszą w tej samej porcji dwa adresy: Gniazdo [[r-corp|R Corp.]] w [[dystrykt-18|Dystrykcie 18]] oraz pierwszy opis R Corp. jako Skrzydła usług zbrojnych, z „4. Stadem” Królików, Reniferów i Nosorożców. Drugi zapisek mówi ogólnie o Skrzydłach: „Każde Skrzydło ma własną, unikatową technologię zwaną Osobliwością”, a ludzi w nim nazywa się „chyba Piórami” ([[skrzydla|Skrzydła]]).
+
+## 2026-12-09 — Kromer z powieści
+
+Karta *Demiana* mówi wreszcie o nazwisku, które w opowieści nosi [[kromer|Kromer]]: u Hessego Franz Kromer to chłopiec z tej samej szkoły co Emil Sinclair, syn krawca, który szantażem o zmyśloną kradzież jabłek wciąga młodszego kolegę w kłamstwo i strach. Zbieżne jest tylko nazwisko i rola źródła lęku — w Calw Kromer jest dorosłą kobietą, która dowodzi sądem i przyznaje się do zabicia rodziny Sinclaira. Reszta, płeć, wiek i władza, została odwrócona, a opowieść nie mówi, czy to zamierzone, więc karta łączy je ostrożnie, jako pytanie ([[demian|Demian]]).
+
+Kromer z Calw nie wychodzi na rynek: całe spotkanie odbywa się przez głośniki, a jej własne słowa — „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” — każą szukać jej w domu Sinclaira, nie wśród dekoracji. Karta dodaje też pytanie, którego opowieść nie zamyka: po której stronie Inkwizycji stoi Kromer, skoro pyta Guida o zdanie i oddaje mu walkę.
+
+[[swieta-noc|Święta noc]] ma wreszcie analizę części po walce: wyznanie Sinclaira („Kromer zabiła moją rodzinę”) i rachunek miasteczka — protezy, ojciec-prezes, zemsta, która wydarzyła się przed przyjazdem wyprawy. Scena dzieli się teraz na „Przed walką” i „Po walce”, jak [[code-purple|Code Purple]], a każde z pytań ma swoją analizę.
+
 ## 2026-12-09 — Odwaga
 
 Po walce w [[calw|Calw]] nie ma już wroga na pierwszym planie. [[ishmael|Ishmael]] mówi tylko, jak „przemknąć niezauważeni przez pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry: „nie mam takiego doświadczenia w walce jak inni”, „tamci będą mi raz po raz przebijać serce”, „mimo to… wytrzyma pan to?”. To inny strach niż zwykle — narrator nazywa go strachem, „któremu towarzyszy jego własny rodzaj odwagi” ([[odwaga|Odwaga]]).

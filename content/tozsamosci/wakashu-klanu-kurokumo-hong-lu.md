@@ -5,6 +5,7 @@ tytul: Wakashu Klanu Kurokumo
 grzesznik: hong-lu
 frakcje: [klan-kurokumo]
 kolejnosc: 2
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-06-109-wakashu-klanu-kurokumo-hong-lu-tozsamosc.md
 streszczenie: "Tożsamość Hong Lu — Wakashu Klanu Kurokumo: „Mogę wykonać każdy pański rozkaz~ Byle nie oczekiwał pan jeszcze uległości~”. Cięcie „zawsze sprawia przyjemność. Tylko cięcie na rozkaz jest jakieś… nudne.”, a kashira przyznaje: „do ludzi to masz rękę jak nikt”. Ciosy tną chmury: Rozcięcie, Rozcięcie chmur, Oberwanie chmury."
 pojecia: [tozsamosci]

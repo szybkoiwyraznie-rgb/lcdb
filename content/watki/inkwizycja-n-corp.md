@@ -5,7 +5,7 @@ tytul: Inkwizycja N Corp.
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer]
-sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki, swieta-noc]
+sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
 pojecia: [herezja, dzierzaca]
@@ -73,4 +73,12 @@ W etapie 3-15 sąd przestaje być widowiskiem, a staje się obrzędem. Inkwizyto
 
 {{opracowanie
 W etapie 3-16 sąd trwa, ale fabuła pokazuje już tylko jego kulisy. [[ishmael|Ishmael]] planuje, jak „przemknąć niezauważeni przez pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] liczy się z tym, że „tamci będą mi raz po raz przebijać serce”. W walce pojawia się nowy stopień — [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]] — a pytanie o to, kto tu naprawdę sądzi, zostaje bez odpowiedzi ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+W etapie 3-22b wątek zamyka jedną postać, ale nie sprawę. [[guido-wytrwaly|Guido]] wraca po walce i dusi [[dante|Dantego]], powtarzając, że „reszta… zostanie… oczyszczona”, a [[sinclair|Sinclair]] — „dziecię, o którym mówiła Dzierżąca” — wbija mu gwóźdź w plecy. Guido umiera od strzału [[saude|Saude]], ale jego ostatnie zdanie nie jest błaganiem: „Młot nie przestanie was ścigać…”. I ma rację: Saude zostaje na tyłach, żeby zatrzymać nadchodzących Inkwizytorów, i umiera tam, a wyprawa schodzi dalej ([[ostatni-strzal|Ostatni strzał]]).
+}}
+
+{{opracowanie
+To domyka pytanie, które wątek stawiał od [[swieta-noc|Świętej nocy]]: kto tu naprawdę sądzi. Guido sądził do końca — i jego wyrok nie był ostatnim słowem, bo Młot działa dalej bez niego. Jego zdanie do Sinclaira, „dzierżysz nie w tę stronę”, pokazuje też, że kryterium herezji nie jest czyn, ale kierunek mocy: ten sam chłopiec, którego Dzierżąca wskazała jako kandydata, staje się heretykiem w chwili, gdy użyje jej daru przeciw jej sługom ([[dzierzaca|Dzierżąca]]; [[herezja|Herezja]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}

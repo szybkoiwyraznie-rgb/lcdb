@@ -150,6 +150,7 @@ export function renderTozsamosc(strona) {
     meta: [
       ETYKIETA_TOZSAMOSCI,
       g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
+      strona.przypisanie ? escapeHtml(strona.przypisanie) : '',
     ].filter(Boolean).join(' · '),
     sciezka: okruszki([
       { etykieta: 'Grzesznicy', href: HREF_GRZESZNICY },

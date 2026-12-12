@@ -26,4 +26,7 @@ W parze z [[opetany-obsesja-inkwizytor-n-corp|Opętanym obsesją Inkwizytorem N 
 {{opracowanie
 - Etap 3-16, jedna kopia jako wsparcie pierwszej fali ([[odwaga|Odwaga]]).
 - Etap 3-13, jedna kopia jako wsparcie — etap bez fabuły, więc walka jest jedynym, co o nim wiadomo.
+- Etap 3-22, drugie piętro: Spotkanie 20 (sektor 6, „Strefa centralna”) — ×1 jako wsparcie, poziom 27; Spotkanie 21 (sektor 6, „Droga do ołtarza”) — ×2 w pierwszej fali, obok dwóch [[opetany-obsesja-inkwizytor-n-corp|opętanych obsesją]] i jednego [[nieustraszony-inkwizytor-n-corp|Nieustraszonego]]; Spotkanie 23 (sektor 8, „Wnętrze kościoła”) — ×1, razem z [[usluzny-inkwizytor-n-corp|Usłużnym]] i [[posluszny-inkwizytor-n-corp|Posłusznym]] ([[n-corp|N Corp.]]).
+- Etap 3-22, trzecie piętro: Spotkanie 30 „Trudna walka” (sektor 6, „Plac obrzędów”) — ×2 jako wsparcie, poziom 28, obok dwóch [[opetany-obsesja-inkwizytor-n-corp|Opętanych obsesją]] ([[wigilia|Wigilia]]).
+
 }}

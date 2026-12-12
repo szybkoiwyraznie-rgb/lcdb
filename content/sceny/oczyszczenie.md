@@ -22,6 +22,12 @@ utworzono: 2026-12-09
 ### Oczyszczenie
 
 :::zapis
+### Etap 3-15 · Oczyszczenie
+
+*Miejsce: W Calw*
+
+> W kącie miasteczka protezy piętrzą się jak na wysypisku. Nagle zastanawiam się, czym właściwie jest moje prawdziwe ja.
+
 #### Calw - rynek
 
 W jednym kącie miasteczka piętrzą się protezy, jak na wysypisku śmieci.
@@ -92,7 +98,6 @@ No co, przecież to prawda.
 
 ## Analiza
 
-{{dostawa
 {{opracowanie
 Scena zaczyna się od tego, co w poprzedniej było tylko dekoracją: protezy leżą tu „jak na wysypisku śmieci”, a między nimi wciąż żyją ci, „w których świadomość jeszcze nie zgasła”. Inkwizycja nie zabija ich od razu — przebija piersi gwoździami, polewa olejem i podpala, mówiąc „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”. [[ishmael|Ishmael]] podsumowuje to jednym zdaniem: „Mówią o oczyszczeniu, a stworzyli piekło.” ([[calw|Calw]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}
@@ -115,5 +120,4 @@ Na zarzut, że „niczym się nie różni od tych, co sobie łby na puszki powym
 
 {{opracowanie
 [[faust|Faust]] zamyka drogę do odpowiedzi jednym zdaniem: „…To informacje poufne. Najwyższa klauzula tajności.” Dante notuje wtedy rzecz, która jest chyba najsmutniejszym wnioskiem tego etapu: „A nawet gdybym zapytał Faust, nie wiem, czy usłyszę odpowiedź, a gdybym usłyszał, nie umiałbym ocenić, czy to prawda.” Jego żart o powieszeniu zegara na ścianie jest jedyną odpowiedzią, na jaką go stać — i Ishmael przyjmuje go wzruszeniem ramion ([[faust-wie-wszystko|Faust wie wszystko]]; [[tozsamosci|Tożsamości]]).
-}}
 }}

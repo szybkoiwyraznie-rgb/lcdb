@@ -120,7 +120,7 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
   tozsamosc: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
@@ -603,6 +603,9 @@ export function walidujStrone(strona, ctx) {
       if (typeof strona.zapis !== 'string' || !TOZSAMOSC_RE.test(strona.zapis)) {
         p.push(`${gdzie}: Tożsamość wymaga pola "zapis" ze ścieżką do archiwum …-tozsamosc.md (ADR 0022, 0023)`);
       }
+      if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
+        p.push(`${gdzie}: Tożsamość wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard", „Season 1: Orientation") — ADR 0039`);
+      }
       break;
     }
     default:
@@ -882,6 +885,28 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
  * Rozpoznawane po nazwie `…-notatki.md`. Nie jest podstawą sceny; jak akta (ADR 0017) każdy wiersz
  * musi trafić dosłownie do bloku `:::zapis` na karcie encji, której dotyczy hasło.
  */
+/**
+ * Deklaracja `etapy_bez_fabuly` w drugą stronę (ADR 0037 p. 2).
+ *
+ * Deklaracja mówi „ta faza nie ma fabuły” i zwalnia etap z wymogu sceny. Etap, który **ma** scenę,
+ * nie może stać w deklaracji — inaczej karta epizodu twierdzi, że opowieść go nie pokazała,
+ * choć scena istnieje (tak stało się z etapem 3-16 w `gniazdo-k-corp`).
+ */
+export function sprawdzEtapyBezFabuli(epizody = [], sceny = []) {
+  const problemy = [];
+  const numerBezLitery = (n) => String(n ?? '').replace(/[a-z]$/, '');
+  for (const epizod of epizody) {
+    if (!Array.isArray(epizod?.etapy_bez_fabuly)) continue;
+    for (const etap of epizod.etapy_bez_fabuly) {
+      const maScene = sceny.some((s) => s.epizod === epizod.slug && numerBezLitery(s.numer_sceny) === String(etap));
+      if (maScene) {
+        problemy.push(`${epizod.slug}: etap ${etap} jest zadeklarowany w „etapy_bez_fabuly”, a ma scenę — deklaracja mówi, że fabuły nie ma (ADR 0037)`);
+      }
+    }
+  }
+  return problemy;
+}
+
 export const NOTATKI_RE = /-notatki\.md$/;
 
 export function czyArchiwumNotatek(sciezka) {
@@ -1004,6 +1029,37 @@ export function sprawdzWiernoscCytatow(strona, teksty = []) {
       problemy.push(`${strona.slug}: cytat :::zapis ${indeks + 1} nie jest dosłownym fragmentem żadnego archiwum w rozgrywka/zapisy/ (ADR 0017)`);
     }
   }
+  return problemy;
+}
+
+/**
+ * Bloki pochodzenia nie zagnieżdżają się (ADR 0005 p. 5).
+ *
+ * Gdy `{{dostawa` otwiera się i pod nim stoi `{{opracowanie}}`, parser widzi dwie warstwy i dziś
+ * renderuje je poprawnie, ale każda kolejna zmiana w takim układzie wypuszcza treść bez pochodzenia
+ * i nikt tego nie widzi w podglądzie (tak było w analizie scen 3-11, 3-13, 3-15 i 3-16).
+ * Brama pilnuje układu w źródle, bo tylko źródło wie, że blok miał się skończyć.
+ */
+export function sprawdzZagniezdzoneWarstwy(strona) {
+  const problemy = [];
+  const linie = String(strona?.body ?? '').split(/\r?\n/);
+  let wZapisie = false;
+  let otwarty = null;
+  linie.forEach((linia, indeks) => {
+    const t = linia.trim();
+    if (/^:::/.test(t)) { wZapisie = !wZapisie; return; }
+    if (wZapisie) return;
+    const m = nazwaBlokuOtwarcia(t);
+    if (m) {
+      if (otwarty) {
+        problemy.push(`${strona.slug}: ${indeks + 1} — blok {{${m[1]}}} otwarty w środku {{${otwarty.pochodzenie}}} (linia ${otwarty.linia}); bloki pochodzenia się nie zagnieżdżają (ADR 0005)`);
+        return;
+      }
+      otwarty = { pochodzenie: m[1], linia: indeks + 1 };
+      return;
+    }
+    if (t === '}}') otwarty = null;
+  });
   return problemy;
 }
 

@@ -117,6 +117,7 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
   - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`.
   - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — porządek Tożsamości tego Grzesznika na liście (1 = pierwsza w kolejności przybierania); **nigdzie nie jest wypisywany jako liczebnik** — liczebnik z katalogu gier jest daną meta (LESSONS 2.14, właściciel 2026-12-07), a karta i strona Tożsamości mówią po prostu „Tożsamość”.
   - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-tozsamosc.md`.
+  - `przypisanie` *(wymagane)* — moment wejścia Tożsamości do gry, dosłownie jak podaje katalog: `Standard` (podstawa, dostępna od początku) albo nazwa sezonu z numerem, np. `Season 1: Orientation`, `Season 2: Reminiscence [Special Attendance Check Event]`, `Season 3: Bon Voyage`. Napędza filtr „Przypisanie" listy Tożsamości i wiersz metryki na stronie Tożsamości (ADR 0039).
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
   - Relacje mnogie: `frakcje` (organizacja, z której pochodzi Tożsamość lustrzanego świata — LCB, biuro Fikserów, korporacja albo stowarzyszenie; napędza filtr „Organizacja" listy Tożsamości), `watki`, `konteksty`, `pojecia`.
 

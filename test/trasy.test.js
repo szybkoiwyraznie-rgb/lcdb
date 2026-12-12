@@ -4,6 +4,7 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -36,14 +37,57 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 15, '10 działów opowieści + Grzesznicy (ADR 0023) + Tożsamości + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
+  // Kafle i górna belka to jeden zestaw linków (ADR 0040): strona główna nie ma belki,
+  // więc kafle muszą pokryć dokładnie wszystkie pozycje MENU — bez dubli i bez braków.
+  assert.deepEqual([...kafle].sort(), [...MENU.map((m) => m.href)].sort(),
+    'kafle strony głównej = pełny zestaw działów z MENU');
+  assert.equal(new Set(kafle).size, kafle.length, 'żaden kafel się nie dubluje');
   assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
   assert.ok(kafle.includes('#/tozsamosci'), 'kafel Tożsamości na stronie głównej prowadzi do listy Tożsamości');
+  assert.ok(kafle.includes('#/epizody') && kafle.includes('#/sceny'), 'kafle Epizodów i Scen — działów, których belka wcześniej nie miała');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');
     assert.ok(wyrenderujWidok(dop).length > 50);
   }
+});
+
+test('rozwijane menu belki nie ma martwej szczeliny i nie blokuje się kursorem (ADR 0040)', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'src', 'lcdb', 'style.css'), 'utf8');
+  const panel = (css.match(/\.menu-rozwijane \{([\s\S]*?)\}/) || [])[1] ?? '';
+  // Panel musi przylegać do grupy. Szczelina `top: 100% + X` przerywała :hover — kursor
+  // wjeżdżał w puste miejsce poza grupą i panel znikał w drodze do opcji.
+  assert.doesNotMatch(panel, /top:\s*calc\(100%/, 'panel nie może zaczynać się poniżej grupy');
+  assert.match(panel, /top:\s*100%/, 'panel przylega do grupy');
+  // Odstęp wizualny nadrabia przezroczysty most łapiący kursor.
+  assert.match(css, /\.menu-rozwijane::before \{[\s\S]*?top:\s*-[\d.]+rem/, 'most nad marginesem łapie kursor');
+
+  // :hover i :focus-within nie mogą trzymać panelu wbrew zamknięciu klikiem.
+  assert.match(css, /\.menu-grupa:not\(\.zamknieta\):hover \.menu-rozwijane/, ':hover respektuje zamknięcie');
+  assert.match(css, /\.menu-grupa:not\(\.zamknieta\):focus-within \.menu-rozwijane/, ':focus-within respektuje zamknięcie');
+
+  // Skrypt musi zdejmować blokadę po opuszczeniu grupy, inaczej panel przestałby się otwierać.
+  const main = fs.readFileSync(path.join(ROOT, 'src', 'lcdb', 'main.js'), 'utf8');
+  assert.match(main, /'mouseout'/, 'blokada zdejmowana po opuszczeniu grupy');
+  assert.match(main, /zamknijGrupe\(grupa, \{ naStale: true \}\)/, 'klik w przycisk otwartej grupy zamyka ją na stałe');
+});
+
+test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 0040)', () => {
+  zaladuj();
+  // Cała nawigacja: MENU (17 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
+  assert.equal(MENU.length, 17, 'menu ma pełny zestaw: 17 działów');
+  const hrefs = MENU.map((m) => m.href);
+  assert.equal(new Set(hrefs).size, hrefs.length, 'żadna pozycja menu się nie dubluje');
+
+  // Na stronie głównej nie ma odnośników menu w treści poza kaflami — sprawdzamy, że kafle pokrywają MENU.
+  const home = wyrenderujWidok(parsujHash('#/'));
+  for (const href of hrefs) {
+    assert.ok(home.includes(`href="${href}"`), `strona główna linkuje do ${href}`);
+  }
+
+  // Wersja jednoplikowa buduje belkę raz; na stronie głównej ukrywa ją skrypt.
+  const html = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'), 'utf8');
+  assert.match(html, /naglowekEl\.hidden = naStronieGlownej/, 'skrypt ukrywa belkę na stronie głównej');
 });
 
 test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kart', () => {
@@ -138,11 +182,67 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: oba Średnie Młoty');
+  assert.deepEqual(ncorp, ['maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: Południowa Sekcja 4 i 6');
+  assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang'], 'filtr Seven: Południowa Sekcja 4 i 6 (Ryōshū, Yi Sang)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
+});
+
+test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const html = wyrenderujWidok(parsujHash('#/tozsamosci'));
+  assert.match(html, /Przypisanie:/, 'pasek filtrów Tożsamości wg przypisania');
+
+  // Każda Tożsamość deklaruje przypisanie — inaczej filtr gubiłby karty.
+  const tozsamosci = Object.values(strony).filter((s) => s.typ === 'tozsamosc');
+  for (const t of tozsamosci) {
+    assert.ok(typeof t.przypisanie === 'string' && t.przypisanie.length > 0, `${t.slug} deklaruje przypisanie`);
+  }
+
+  const slugi = (zapytanie) => [...wyrenderujWidok(parsujHash(`#/tozsamosci?${zapytanie}`))
+    .matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+
+  // Standard: dwanaście Tożsamości LCB bazowych plus te wypuszczone w podstawie.
+  const standard = slugi('przypisanie=Standard');
+  const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
+  assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
+  assert.equal(standard.length, 24, 'dwadzieścia cztery Tożsamości z podstawy');
+
+  const orientation = slugi('przypisanie=Season 1: Orientation');
+  assert.deepEqual(orientation.sort(), [
+    'dyrektor-g-corp-outis',
+    'maly-mlot-n-corp-heathcliff',
+    'ocalala-pracownica-lobotomy-corporation-faust',
+    'sredni-mlot-n-corp-don-quixote',
+    'sredni-mlot-n-corp-rodion',
+    'zastepca-kierownika-lccb-ishmael',
+  ].sort(), 'Season 1: Orientation — sześć Tożsamości');
+
+  assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
+    ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]').sort(),
+    ['fikser-biura-trzonowiec-yi-sang', 'fikser-stoczni-trzonowiec-sinclair', 'fikser-warsztatu-rozany-klucz-meursault'].sort(),
+    'Season 2: Reminiscence [Special Attendance Check Event] — trzy Tożsamości');
+
+  // Nazwa przypisania jest dosłowna (ADR 0039), ale nie dowolna: literówka tworzy nową grupę,
+  // a testy list nie zauważą jej, dopóki nie sprawdzą każdej grupy osobno. Dlatego zbiór nazw
+  // jest zamknięty na to, co podaje katalog. S.E.A i zwykła pula sezonowa to osobne wydarzenia
+  // tego samego sezonu — jeśli dojdą, dopisz je tutaj świadomie, nie przez przeoczenie.
+  const znanePrzypisania = new Set([
+    'Standard',
+    'Season 1: Orientation',
+    'Season 2: Reminiscence [Special Attendance Check Event]',
+    'Season 3: Bon Voyage',
+  ]);
+  for (const t of tozsamosci) {
+    assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);
+  }
+
+  // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
+  const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');
+  assert.equal(sevenStandard.length, 3, 'Seven: wszystkie trzy Tożsamości z podstawy');
 });
 
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {

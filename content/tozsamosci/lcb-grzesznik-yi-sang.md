@@ -5,6 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: yi-sang
 frakcje: [limbus-company]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-11-28-024-lcb-grzesznik-yi-sang-tozsamosc.md
 streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy Odbicie i Przerzutnia, słowa o lustrze, guzach i zegarze Kierownika.
 watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]

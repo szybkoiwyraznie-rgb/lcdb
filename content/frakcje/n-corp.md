@@ -28,7 +28,7 @@ Korporacja wspomniana dotąd tylko raz, mimochodem, w [[glebia-jazni|Głębi Ja�
 }}
 
 {{model pewnosc=85 pytanie="Czy N Corp. jest jednym z 26 Skrzydeł Miasta?"
-Skrót „N Corp.” ma dokładnie ten sam kształt co nazwy potwierdzonych [[skrzydla|Skrzydeł]]: [[d-corp|D Corp.]], [[g-corp|G Corp.]], [[j-corp|J Corp.]] i dawnego [[lobotomy-corporation|L Corp.]]. Skoro w Mieście działa 26 megakorporacji zarządzających kolejnymi [[miasto-i-gniazda|Dystryktami i Gniazdami]], czternasta litera alfabetu najpewniej oznacza Skrzydło powiązane z czternastym Dystryktem. Opowieść nie pokazała jednak jeszcze ani jego obszaru, ani jego [[osobliwosc|Osobliwości]].
+Skrót „N Corp.” ma dokładnie ten sam kształt co nazwy potwierdzonych [[skrzydla|Skrzydeł]]: [[d-corp|D Corp.]], [[g-corp|G Corp.]], [[j-corp|J Corp.]] i dawnego [[lobotomy-corporation|L Corp.]]. Skoro w Mieście działa 26 megakorporacji zarządzających kolejnymi [[miasto-i-gniazda|Dystryktami i Gniazdami]], czternasta litera alfabetu najpewniej oznacza Skrzydło powiązane z czternastym Dystryktem. Notatki Dantego potwierdzają adres — „Gniazdo w Dystrykcie 14” — ale ani jednej sceny w tym Gnieździe opowieść nie pokazała, podobnie jak jego [[osobliwosc|Osobliwości]] ([[dystrykt-14|Dystrykt 14]]).
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego Outis kojarzy przywiązanie do pamiątki po zmarłej z N Corp.?"
@@ -43,6 +43,10 @@ Lustro pokazuje wnętrze korporacji w działaniu: Fanatyk N Corp. służy jako M
 
 {{opracowanie
 Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to [[rodion|Rodion]], która „całe życie usilnie udawała, że nie czuje smrodu, który bije z ulic”, dopóki nie spotkała Dzierżącej. Stopień zawdzięcza pobożności („Bo byłam najpobożniejsza spośród Małych!”), a pierwszą noc w nowej roli wspomina jako oczyszczenie rodzinnego miasta: „Tej nocy mieszkańcy Zaułków zmienili się w wieże z trupów.” Obie Tożsamości — Średni Młot [[don-quixote|Don Quixote]] i Średni Młot Rodion — powtarzają ten sam werset: „Ale z tobą postanowię przymierze moje” (Rozdział 6, wiersz 18) ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]; [[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+Trzeci Młot w kronice jest Mały i nie umie powiedzieć, jak się tu znalazł. [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] to [[heathcliff|Heathcliff]] w najniższym stopniu hierarchii — ten, o którym Rodion mówi „stopień wyżej od Małych”. Jego historia zaczyna się od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?”; pomiędzy jest obrzęd, puszka „białawej papki” i wspomnienia, które „jakby powoli się topią”. N Corp. pokazuje w nim to, czego nie pokazały Średnie Młoty: nie nawrócenie, tylko wymazywanie ([[wymazywanie-pamieci|Wymazywanie pamięci]]; [[herezja|Herezja]]).
 }}
 
 {{opracowanie

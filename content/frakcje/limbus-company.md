@@ -13,6 +13,14 @@ utworzono: 2026-11-27
 ## Opis
 
 {{opracowanie
+W Świecie Lustrzanym [[meursault|Meursault]] nosi [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] — człowieka, na którego biurze spoczywa cała papierkowa robota warsztatu.
+}}
+
+{{opracowanie
+W Świecie Lustrzanym [[ryoshu|Ryōshū]] nosi [[zastepca-kierownika-lccb-ryoshu|Zastępca kierownika LCCB]] — stopień w zespole Before, który toruje drogę zamiast walczyć w pierwszym szeregu.
+}}
+
+{{opracowanie
 Firma, do której należy autobus — akta Grzeszników mówią o [[mephistopheles|Mephistophelesie]] jako o autobusie Limbus Company („silnik Mephistophelesa, autobusu Limbus Company”). Akta pisze sama firma: mówi o sobie „my” i „nasza firma”, a do [[dante|Kierownika]] zwraca się per „pan”. Wynika z nich, że to firma wybrała Kierownika („Kierownika, którego wybraliśmy”), że Grzesznicy są jej aktywami (o [[hong-lu|Hong Lu]]: „stał się aktywem naszej firmy”), a w kłopotach z nimi akta odsyłają do działu kadr („prosimy o kontakt z działem kadr”). [[sinclair|Sinclair]] mówi o swoim udziale w wyprawie: „To moja pierwsza praca w korporacji…”.
 }}
 
@@ -80,7 +88,31 @@ W Światach Lustrzanych dwanaścioro Grzeszników rozchodzi się po Mieście, al
 }}
 
 {{opracowanie
-Dwie z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lccb-ishmael|Zastępca kierownika LCCB]] przenosi [[ishmael|Ishmael]] do [[lcc|LCC]] sprzed wyprawy, a [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]] wysyła [[sinclair|Sinclaira]] na egzamin do [[stowarzyszenie-zwei|Zwei]]. W obu przypadkach firma znika z tła — lustro pokazuje Grzesznika w mundurze kogoś innego.
+Trzy z nich mówią jednak o firmie więcej niż imię. [[zastepca-kierownika-lccb-ishmael|Zastępca kierownika LCCB]] przenosi [[ishmael|Ishmael]] do [[lcc|LCC]] sprzed wyprawy, a [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]] wysyła [[sinclair|Sinclaira]] na egzamin do [[stowarzyszenie-zwei|Zwei]]. W obu przypadkach firma znika z tła — lustro pokazuje Grzesznika w mundurze kogoś innego.
+}}
+
+{{opracowanie
+Trzecia idzie w przeciwną stronę: [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu W Corp.]] zostawia [[hong-lu|Hong Lu]] w [[w-corp|W Corp.]], a mimo to karta wymienia Limbus Company obok Skrzydła — bo to Tożsamość „z firmy, ale nie dla firmy”. Hong Lu mówi wprost, że „nie czerpał z pracy żadnej satysfakcji”, a jego historia kończy się na 2. poziomie, gdy towarzysz awansował dalej. W Światach Lustrzanych Limbus Company nie jest więc jedynym pracodawcą Grzesznika: bywa tym, do którego się wraca po sprzątaniu cudzych pociągów ([[nic|Nici]]).
+}}
+
+{{opracowanie
+Szósta zostawia [[rodion|Rodion]] w [[stowarzyszenie-zwei|Stowarzyszeniu Zwei]] jako [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Południową Sekcję 5]] — i jest to Tożsamość, w której ktoś wreszcie mówi, że praca mu się podoba: „No~ I ta misja poszła gładko! Skoczymy po drodze na piwko?”. Historia dopowiada jednak, że ochronę „powierzono jej tylko dlatego, że umie udawać i wszędzie się wkręcić… a wcale nie dlatego, że sama tego chciała” ([[stowarzyszenie-zwei|Stowarzyszenie Zwei]]).
+}}
+
+{{opracowanie
+Do tego dochodzi jeszcze [[sinclair|Sinclair]] w wydziale stoczni [[biuro-trzonowiec|Trzonowca]] — [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]. To Tożsamość, w której Sinclair nie jest niczyim uczniem: sam stoi za ladą warsztatu, przyjmuje łodzie do naprawy i nocami przerabia własną broń. I jedyna, w której mówi o jedzeniu: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!” ([[biuro-trzonowiec|Trzonowiec]]).
+}}
+
+{{opracowanie
+[[outis|Outis]] dostaje przy tym własne miejsce poza firmą: [[poludniowa-sekcja-4-stowarzyszenia-cinq-outis|Południowa Sekcja 4 Stowarzyszenia Cinq]] — jako szpadzistka, która całą walkę trzyma dystans „odmierzan[y] linijką”. To Tożsamość nietypowa, bo Outis nie dowodzi w niej nikim: jest jednym z Fikserów Cinq i mówi o tym bez fałszywej skromności. A dziennikarka, która ją opisuje, musi przekreślić notatkę o dumie — „bo nie była to żadna przechwałka, tylko po prostu stwierdzenie faktu” ([[stowarzyszenie-cinq|Stowarzyszenie Cinq]]).
+}}
+
+{{opracowanie
+Piąta przenosi [[ishmael|Ishmael]] do [[stowarzyszenie-shi|Stowarzyszenia Shi]] jako [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południową Sekcję 5]] — i tam po raz pierwszy widać, że bycie Fikserem nie jest awansem, tylko zmianą zleceniodawcy. Ishmael bierze „na ochotnika” roboty, „przed którymi każdy się wzbrania”, a jej historia kończy się podsłuchem pod drzwiami dyrektorki i powrotem bez słowa ([[stowarzyszenie-shi|Stowarzyszenie Shi]]).
+}}
+
+{{opracowanie
+Czwarta robi to samo z [[heathcliff|Heathcliffem]]: [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] wsadza go w mundur [[n-corp|N Corp.]] i każe recytować doktrynę, a on sam pyta „Jak ja się w to wszystko wplątałem?”. Historia nie mówi, że wybrał — mówi, że wybiegł z domu, przysięgając, że nigdy nie wróci, a potem obudził się w szeregu Młotów. W Światach Lustrzanych Limbus Company bywa więc nie tylko innym pracodawcą, ale i jedynym miejscem, do którego Grzesznik chce wrócić ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
 }}
 
 ## W notatkach Dantego

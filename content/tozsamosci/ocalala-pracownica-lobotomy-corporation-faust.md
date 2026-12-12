@@ -5,6 +5,7 @@ tytul: Ocalała pracownica Lobotomy Corporation
 grzesznik: faust
 frakcje: [lobotomy-corporation]
 kolejnosc: 2
+przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-05-096-ocalala-pracownica-lobotomy-corporation-faust-tozsamosc.md
 streszczenie: "Ocalała pracownica Lobotomy Corporation, która „nie zostało nic”, a straty krążą jej po głowie: utracone prawe oko, koledzy, praca i zaufanie. W jej pytaniach wraca zasypana filia, „moje dzieci” i białe noce z czarnymi jak smoła dniami."
 pojecia: [tozsamosci, biale-noce-i-ciemne-dni, skrzydla, anomalie]

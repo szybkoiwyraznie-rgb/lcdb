@@ -26,6 +26,7 @@ npm test            # Wszystkie bramy: silnik, integralność, język, trasy, ł
 npm run zapis       # Kontrola dosłowności bloków :::zapis względem rozgrywka/zapisy/
 npm run dostawa -- <plik>   # Rozdział dostawy (jeden plik na misję) na archiwa rozgrywka/zapisy/ według treści sekcji (--zapisz)
 npm run kwerenda -- --od <commit>   # Sieć powiązań od zmian dostawy: lista „do sprawdzenia” (ADR 0033); --zapisz <plik> pisze audyt, --sprawdz <plik> pilnuje DONE
+npm run przyszlosc  # Spis wpisów wyprzedzających opowieść; --sprawdz pilnuje, czy któryś nie wszedł do kart (ADR 0034)
 npm run dlugosc     # Raport długości stron: próg uwagi i limit (ADR 0027)
 npm run build       # Build powłoki dist/index.html + dist/data/*.json (publikacja Pages)
 npm run build:single # Jednoplikowe archiwum offline
@@ -42,6 +43,7 @@ ENVIRONMENT.md            Środowisko wykonawcze, komendy, podgląd na żywo, CI
 rozgrywka/
   postep.json             Twarda granica rozegranej fabuły (ostatnia_scena)
   zapisy/                 Nietykalne archiwum zapisów poznanych scen (.md)
+  przyszlosc/             Wpisy wyprzedzające opowieść — poza buildem, do czasu spełnienia warunku (ADR 0034)
 content/
   co-nowego.md            Dziennik kolejnych odsłon podróży
   rozdzialy/              Prolog, Pieśni (Canto), Interludia (Intervallo), krótkie opowieści
@@ -62,7 +64,7 @@ tools/                    Skrypty buildu, ładowania treści, serwera podglądu 
 test/                     Automatyczne bramy jakości uruchamiane w Node (node:test)
 docs/
   LESSONS.md              Sprawdzone lekcje i pułapki z pracy nad kroniką
-  decisions/              Rejestr decyzji architektonicznych (ADR 0001–0032)
+  decisions/              Rejestr decyzji architektonicznych (ADR 0001–0037)
   guides/                 Przewodniki: SCHEMAT_DANYCH.md, PRZEPLYW_SCENY.md, ENVIRONMENT.md
   audits/                 Zapisy audytów wcześniejszych PR-ów (gdy wykryto usterki)
   plans/                  Plany większych prac wieloetapowych

@@ -184,6 +184,46 @@ W etapie 3-16 strach zmienia kierunek. Sinclair przeprasza z góry, że „nie m
 Pytanie Dantego — „Boisz się, Sinclair?” — trafia w dawne wspomnienie: „Po prostu przypomniał mi się przyjaciel, który dawno temu zapytał mnie o to samo.” Sinclair nie mówi, kim był ten przyjaciel ani co mu wtedy odpowiedział, a narrator nie zdąża dopytać, bo chłopiec „był już daleko przede mną”. Motyw przyjaciela z młodości czeka więc w kronice jako luka, nie jako trop ([[dante|Dante]]; [[odwaga|Odwaga]]).
 }}
 
+{{opracowanie
+W [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]] jego przeszłość przestaje być luką. Piętro się otwiera, a narrator pisze wprost: „Wszyscy, prócz jednego. Prócz tego, który powinien być panem tej Głębi Jaźni”. Sinclair protestuje — „N-nie… Nie chcę, żeby ktoś to oglądał, m-moje wspomnienia są…” — ale „wola kogoś, kto nie jest tu panem, niczego nie znaczyła”. To pierwszy raz, kiedy kronika pokazuje jego wspomnienie bez jego zgody i pierwszy, w którym widzimy je z zewnątrz, nie z jego opowieści ([[glebia-jazni|Głębia Jaźni]]).
+}}
+
+{{opracowanie
+Wspomnienie jest szkolne i dotyczy rzeczy, której Sinclair nigdy nikomu nie wybaczył: wyjawił tajemnicę ojca. „Mój tata… podpisał umowę z P Corp.” — powiedział to, bo „dobrze wiedziałem, że w tej samej chwili zostanę odtrącony”, jeśli nie odpowie na pytanie „A ty co masz?”. Sam nie rozstrzyga, czy zrobił to ze strachu, czy z dumy: „A może był to impuls, w którym mieszały się dziecinna chwilowa przechwałka i nikczemna chęć, by błyszczeć wśród rówieśników”. A chwilę później: „Duma. Smakowała całkiem słodko” ([[p-corp|P Corp.]]; [[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+}}
+
+{{opracowanie
+Najważniejsza jest w tym wszystkim Kromer — i to ona nadaje wspomnieniu sens. Podchodzi do niego pierwsza, choć „ledwie pamiętałem, jak się nazywa”, i mówi to, czego nie powiedział nikomu: „Ty… pomyślałeś to sobie, prawda? Że to obrzydliwe”. Potem wyjaśnia: „Bo… ja myślę tak samo jak ty. Ludzie, którzy nadają na tych samych falach, wiele widzą”. Kronika po raz pierwszy pokazuje, że ich relacja nie zaczęła się od nienawiści, tylko od rozpoznania — i że Sinclair nie umiał wtedy odróżnić bycia zrozumianym od bycia wykorzystanym ([[kromer|Kromer]]).
+}}
+
+{{opracowanie
+W [[klasa|Klasie]] wspomnienie idzie dalej i pokazuje, kiedy dom przestał być domem. „W naszej rodzinie obowiązywała zasada, że co rano jemy razem śniadanie… To był ciepły czas” — a potem „w tym świecie zaczęło coś zgrzytać od dnia, kiedy przy stole usiadła po zabiegu także moja siostra. Od kiedy głowę ojca zastąpiło coś obcego z blachy, kabli i obwodów”. Wspólne posiłki „stały się raczej czymś niewygodnym, czasem, kiedy mówiło się coraz mniej” ([[klasa|Klasa]]; [[protezy|Protezy]]).
+}}
+
+{{opracowanie
+Wtedy pojawia się [[demian|Demian]] — i to on, nie Kromer, mówi rzeczy, których Sinclair nie zapomni. „Wspinam się w pewnym śnie po bardzo długiej drabinie… widzę jak na dłoni cały świat. Gniazda, Zaułki, a nawet Peryferia. A potem patrzę w dół i tym razem w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza.” I drugie zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili” ([[demian|Demian]]; [[peryferia|Peryferia]]).
+}}
+
+{{opracowanie
+Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca pierwszej lepszej koleżance, przed kimś, kto mógłby zrozumieć, milczy — i to jest jego prawdziwa tragedia ([[sinclair|Sinclair]]).
+}}
+{{opracowanie
+W [[szyb-wentylacyjny|Szybie wentylacyjnym]] Sinclair po raz pierwszy mówi o sobie bez usprawiedliwienia. Zatrzymuje się w połowie drogi i wie, że to ostatnia szansa: „Jeśli została mi ostatnia szansa, żeby zawrócić, to była właśnie ta chwila”. I przyznaje, dlaczego nie zawraca: „Ale nagle ogarnęła mnie zła ciekawość. Po raz pierwszy poczułem, że wkraczam do tego samego świata, w którym żyją złoczyńcy”. To nie Kromer go tam zaciągnęła — wszedł sam, bo chciał zobaczyć ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
+}}
+
+{{opracowanie
+Potem jest Wigilia i zdanie, które przekreśla cały jego plan powrotu do rodziny: „A potem zobaczyłem raj, który obrócił się w ruinę”. Matka, ojciec i siostra nie żyją, a ostatnie, co słyszy, to ich głosy zniekształcone — „Sin… Sincl… Sin, Sin, Sinsinsin…”. Wcześniej bał się, że „nie jestem już w tym samym świecie co oni”; teraz okazuje się, że to oni wyszli z jego świata, i to nie z jego winy ([[wigilia|Wigilia]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+Scena kończy się wyrokiem, nie śmiercią. Kromer nie zabija go, tylko mówi: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię”. Sinclair traci przytomność „wśród dzwonienia w uszach, tupotu butów i zawrotów głowy” — i to jest cała jego odpowiedź na Kromer, na Demiana i na siebie samego z klasy, który myślał, że „wystarczy powiedzieć prawdę” ([[wigilia|Wigilia]]; [[kromer|Kromer]]).
+}}
+
+{{opracowanie
+Dopiero po tym wszystkim wraca do autobusu — i ta Tożsamość jest jego odpowiedzią na Calw. [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] to Sinclair, który „wrócił z ksiąg jako ostatni” i uczy się spawać, żeby „być na coś przydatnym”. Człowiek, który w dzieciństwie bał się protez, pracuje teraz przy maszynach i przerabia broń własnymi rękami. Kronika nie mówi, czy to ironia, czy lekarstwo — ale zestawienie jest zbyt dokładne, żeby było przypadkiem ([[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]; [[protezy|Protezy]]).
+}}
+
+
 ## Relacje
 
 {{opracowanie
@@ -206,4 +246,8 @@ Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919
 
 {{model
 Młodość, łagodność i żądza mordu, której według akt Sinclair „sam nie jest świadom”, przypominają to rozdarcie.
+}}
+
+{{opracowanie
+W [[ostatni-strzal|Ostatnim strzale]] domyka swój łuk czynem, nie słowem. Leży „na ziemi, ledwie przytomny”, a gdy [[guido-wytrwaly|Guido]] dusi [[dante|Dantego]], wstaje i wbija mu gwóźdź w plecy — narrator sam nie umie wyjaśnić skąd: „nie wiadomo, skąd wziął tyle siły”. Zapytany, czy ucieknie, odpowiada: „Nie… Już nie będę uciekał”, a [[saude|Saude]] ocenia to krótko: „…Dobra odpowiedź, panie Sinclairze”. To ten sam chłopiec, który w [[pozoga-2|Pożodze 2]] mówił „Ja… wszystkich… pozabijam…” — ale teraz nie zabija z gniewu, tylko żeby kogoś ocalić ([[odwaga|Odwaga]]; [[ostatni-strzal|Ostatni strzał]]).
 }}

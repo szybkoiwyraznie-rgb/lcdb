@@ -189,6 +189,101 @@ a:hover {
   font-weight: 600;
 }
 
+/* Rozwijane grupy w belce: 17 działów nie mieści się w jednej linii, więc zwijają się
+   w pięć grup. Lista otwiera się klikiem, najechaniem i fokusem klawiatury. */
+.menu-grupa {
+  position: relative;
+}
+
+.menu-grupa-przycisk {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.25rem 0.45rem;
+  border: 0;
+  border-radius: 4px;
+  background: none;
+  font: inherit;
+  color: var(--tekst);
+  cursor: pointer;
+  transition: background 0.15s, color 0.15s;
+}
+
+.menu-grupa-przycisk:hover,
+.menu-grupa.aktywna .menu-grupa-przycisk,
+.menu-grupa.otwarta .menu-grupa-przycisk {
+  color: var(--akcent);
+  background: var(--akcent-tlo);
+  font-weight: 600;
+}
+
+.menu-strzalka {
+  font-size: 0.7em;
+  opacity: 0.65;
+  transition: transform 0.15s;
+}
+
+.menu-grupa.otwarta .menu-strzalka {
+  transform: rotate(180deg);
+}
+
+.menu-rozwijane {
+  position: absolute;
+  /* Panel przylega do grupy (bez szczeliny), a odstęp wizualny robi przezroczysty
+     bufor w ::before. Szczelina `top: 100% + X` przerywała :hover — kursor wjeżdżał
+     w puste miejsce, które nie należało do grupy, i menu znikało w drodze do opcji. */
+  top: 100%;
+  left: 0;
+  z-index: 50;
+  min-width: 12rem;
+  display: none;
+  flex-direction: column;
+  margin-top: 0.35rem;
+  padding: 0.35rem;
+  background: var(--tlo-karty);
+  border: 1px solid var(--ramka);
+  border-radius: 6px;
+  box-shadow: var(--cien);
+}
+
+/* Przezroczysty most nad marginesem: łapie kursor i utrzymuje :hover grupy.
+   Bez niego kursor wjeżdżający w odstęp opuszcza grupę i panel znika w połowie drogi. */
+.menu-rozwijane::before {
+  content: '';
+  position: absolute;
+  top: -0.4rem;
+  /* Szerszy niż panel, żeby kursor idący po skosie też trafiał w grupę. */
+  left: -0.5rem;
+  right: -0.5rem;
+  height: 0.4rem;
+}
+
+/* Panel otwarty klikiem trzyma się także wtedy, gdy kursor zjedzie na chwilę obok. */
+.menu-grupa.otwarta .menu-rozwijane {
+  display: flex;
+}
+
+.menu-rozwijane a {
+  padding: 0.35rem 0.5rem;
+  white-space: nowrap;
+}
+
+/* Na urządzeniach z kursorem najechanie samo otwiera panel — ale TYLKO gdy grupa nie
+   została świadomie zamknięta klikiem. Bez tego warunku panel otwarty kursorem nie dawał
+   się zamknąć: :hover trzymał go widocznym mimo usunięcia klasy .otwarta.
+   Klasa `zamknieta` jest ustawiana przez skrypt i zdejmowana przy opuszczeniu grupy. */
+@media (hover: hover) {
+  .menu-grupa:not(.zamknieta):hover .menu-rozwijane {
+    display: flex;
+  }
+}
+
+/* Klawiatura: fokus na przycisku albo w liście trzyma ją otwartą — ale tak samo
+   jak przy :hover, świadome zamknięcie klikiem ma pierwszeństwo. */
+.menu-grupa:not(.zamknieta):focus-within .menu-rozwijane {
+  display: flex;
+}
+
 .pasek-akcje {
   display: flex;
   align-items: center;

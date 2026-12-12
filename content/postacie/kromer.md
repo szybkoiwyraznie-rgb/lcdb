@@ -29,14 +29,50 @@ Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, 
 }}
 
 
+{{model pewnosc=55 pytanie="Po której stronie stoi Kromer w Inkwizycji — dowodzi czy wykonuje cudze polecenia?"
+Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).
+}}
+
 ## Podróż
 
 ### Canto III
 
 {{opracowanie
-Pierwsze spotkanie z Kromer w ciele przypada na rynek [[calw|Calw]], gdzie ogłasza się „Filantropką, która kocha czystość, i tą, która dzierży młot”. Przedstawia miasteczko jako „świętą ziemię, na której Nagel und Hammer sprawuje sąd”, proponuje Grzesznikom grzywnę za zawrócenie i oddaje walkę Guidowi, zostawiając sobie jedyne zdanie, które naprawdę należy do niej: „A zatem wszystkim: Wesołych Świąt!” ([[swieta-noc|Święta noc]]; [[nagel-und-hammer|Nagel und Hammer]]).
+Na rynek [[calw|Calw]] Kromer nie wychodzi — całe spotkanie odbywa się przez głośniki. Gdy Sinclair mówi potem, że „Kromer na pewno tam jest”, ma na myśli swój dom, nie rynek; tam też każą jej szukać jej własne słowa: „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” ([[swieta-noc|Święta noc]]).
 }}
 
 {{opracowanie
 Po walce jej imię przestaje być zagadką, którą Sinclair dusi w sobie od etapu 3-10. Na pytanie Dantego chłopiec odpowiada bez ogródek: „Kromer zabiła moją rodzinę.” Wcześniej Kromer wzywała go do siebie — „Przyjdź do mnie, Sinclair! Czekam tam, gdzie dobrze wiesz!” — a on wyjaśnia, że poznali się w szkole. Za miasteczkiem stoi przy tym konkretny rachunek: Calw było „świętym miejscem przemysłu protetycznego K Corp.”, a ojciec Sinclaira był prezesem firmy produkującej protezy ([[swieta-noc|Święta noc]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+W [[pozoga-2|Pożodze 2]] Kromer jest już tylko celem. Sinclair biegnie za nią w ogień, ale ona znika w rezydencji, a drogę zastępują jej podwładni — więc cała scena rozgrywa się z Guido, nie z nią. To jedyne miejsce w Canto III, w którym Kromer wychodzi z kadru i nie mówi ani słowa: jej imię pada wyłącznie wtedy, gdy Sinclair ślubuje „nie daruję jej…” i mówi, że „pójdzie do domu… i tej suce… wbiję kołek…” ([[calw|Calw]]; [[dzierzaca|Dzierżąca]]).
+}}
+
+{{opracowanie
+Na trzecim piętrze lochu, w [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]], Kromer wreszcie staje twarzą w twarz — ale nie jako przeciwnik, tylko jako kapłanka. „Na najwyższym ze wzgórz stała Kromer. Ona także wyciągała ręce jak do modlitwy, ku Złotej Gałęzi spoczywającej na ołtarzu”. Mówi do Inkwizytorów, którzy powtarzają jej zdania jak litanię („Dzierżąca przemawia”, „Wstrętni są i nieczyści”), i obiecuje im nieśmiertelność: „Póki mamy złotą ofiarę, będziecie powstawać bez końca!” ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Dla [[sinclair|Sinclaira]] ma jedno zdanie i jedno żądanie: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”, a potem „Przyniosłeś monetę?”. To nie jest groźba — to warunek, który zna tylko ona i on. Scena urywa się przed odpowiedzią, więc nie wiadomo, czy Sinclair przyniósł monetę i co miałby z nią zrobić; wiadomo tylko, że Kromer traktuje go jak uczestnika obrzędu, nie jak wroga ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+Dzieciństwo Kromer wreszcie ma scenę. To ona prowadzi Sinclaira przez piwnicę — „Długo czołgaliśmy się szybem, aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury” — i to ona pierwsza wyczuwa, że coś jest przed nimi: „Też to czujesz? Tam przed nami coś jest…!”. Sinclair chce zawrócić, ona nie. Kiedy on się cofa, ona zostaje i patrzy „upojona, jak ktoś, kto w zachwicie stanął przed czymś wielkim, czymś na całe życie” ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
+}}
+
+{{opracowanie
+Nazajutrz nie ma w niej ani śladu strachu: „Sinclair, wielkie dzięki, że pokazałeś mi coś tak cennego”. Wciska mu do ręki dwie dziwne monety i każe je nosić zawsze przy sobie — a potem, gdy Sinclair prosi o klucz do piwnicy, parska: „Pfu, ha, ha, ha!!! A ja myślałam, co ty tak się męczysz, żeby wydusić… Dobra, oddam. Klucz nie jest nam już potrzebny, Sinclair”. To zdanie jest pierwszym miejscem, w którym mówi o sobie w liczbie mnogiej ([[szyb-wentylacyjny|Szyb wentylacyjny]]; [[znak|Znak]]).
+}}
+
+{{opracowanie
+Na Wigilii widzimy, co znaczyło „nam”. Kromer stoi nad ciałami rodziny Sinclaira z młotem oblepionym krwią i mówi: „Zostaw ich, Guido. To taki instynkt przetrwania nieczystości. Albo nie… raczej po prostu boją się, że odetną im prąd. Ha, ha!”. Potem tłumaczy się Sinclairowi jak z drobnej przewiny: „Wiesz, od zawsze nie mogłam znieść, jak się choć trochę zadawałam z takimi brudasami. Czułam się taka nieczysta. Bo jestem filantropką, która kocha ludzi!” ([[wigilia|Wigilia]]).
+}}
+
+{{opracowanie
+Ale nie zabija jego. „Ale ty jesteś moim bohaterem, Sinclair” — mówi, wyjmując z jego kieszeni jedną z dwóch monet — „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię”. Kara, którą mu wymierza, jest trwaniem, nie śmiercią, a ostatnia kwestia Kromer jest pozorem opieki: „Hej! Zabierzcie to dziecko w bezpieczne miejsce! Jak ktoś go tknie, to ze mną będzie miał do czynienia” ([[wigilia|Wigilia]]; [[kromer|Kromer]]).
+}}
+
+{{model pewnosc=45 pytanie="Czy Kromer była w płonącej rezydencji, gdy Guido walczył na dziedzińcu?"
+Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła ani co tam robiła. Ponieważ 3-17 kończyła się jej wejściem w ogień i zdaniem „To ja tu dzierżę”, można przypuszczać, że scena 3-18 dzieje się równolegle z jej własną wyprawą w głąb domu — ale opowieść tego nie potwierdza i nie pokazuje ani jednego kadru z jej wnętrza ([[pozoga|Pożoga]]).
 }}

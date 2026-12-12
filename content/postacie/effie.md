@@ -83,3 +83,11 @@ Przynosi najpoważniejszą wiadomość tej sceny: cel „zajęła już jakaś in
 {{opracowanie
 W etapie 3-11 jego imię wraca przez krótkofalówkę i wtedy przestaje być imieniem człowieka. [[gregor|Gregor]] woła „Effie, tu autobus. Jak tam u was sytuacja?”, a odpowiedź brzmi jak kazanie Inkwizycji: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[ishmael|Ishmael]] pyta wprost, „czy to w ogóle był ludzki głos?”, więc w opowieści zostaje otwarte, czy Effie jeszcze mówi, czy mówi przez niego coś innego ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
+
+{{opracowanie
+W [[pozoga|Pożodze]] Effie jest już na dziedzińcu — „ledwie żywy”, z odciętymi rękami i nogami, w miejsce których „wciśnięto na siłę powykręcane protezy kończyn”. Nie potrafi wydusić ani słowa; [[gregor|Gregor]] woła go po imieniu, [[sinclair|Sinclair]] krzyczy „Panie Effie!!!”, a [[faust|Faust]] podaje rachunek: od tej chwili do zgonu „upływa średnio dwa dni”, a ból „będzie się zwielokrotniał”. To wyjaśnia, czym była jego kwestia przez krótkofalówkę — Inkwizycja trzymała go już wtedy ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+}}
+
+{{opracowanie
+Propozycję wyjścia składa [[outis|Outis]]: „znam sposób, by odebrać człowiekowi życie możliwie bez bólu”. Nikt jej nie przerywa — Dante patrzy na Gregora i [[ishmael|Ishmael]], a oni „spuścili głowy i mocno zagryźli wargi”. Effie umiera więc na rozkaz, którego nikt nie wypowiedział, i to jest cała scena jego śmierci: LCC traci człowieka, a wyprawa nie dostaje nawet ciała do pochówku ([[lcc|LCC]]; [[cofanie-zegara|Cofanie zegara]]).
+}}

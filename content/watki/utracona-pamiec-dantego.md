@@ -5,7 +5,7 @@ tytul: Utracona pamięć Dantego
 rodzaj_watku: egzystencjalny
 stan: otwarty
 postacie: [dante, faust, vergilius, rodion]
-sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch]
+sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
 epizody: [pantera-lew-i-wilk, prezentacja, poklad-autobusu, etap-yuri]
 pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy]

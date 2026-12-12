@@ -26,3 +26,11 @@ Problem jest realny, a nie estetyczny: nazwa bez karty nie ma relacji, więc nie
 - H Corp. pozostaje bez karty: jedno wspomnienie o udziałowcu w anegdocie Hong Lu nie spełnia progu — mieszka na karcie `limbus-company` i w scenie `kontrola`.
 - Klub Znamienitych Fikserów pozostaje bez karty (jedna wzmianka), zgodnie z punktem 2.
 - Krok 4 `docs/guides/PRZEPLYW_SCENY.md` dostaje odesłanie do tego progu, żeby przy kolejnej dostawie nie trzeba było wracać do uznaniowości.
+
+## Uzupełnienie 2026-12-12: wydział nie jest osobną organizacją
+
+Dostawa LC_3_22i postawiła pytanie, którego próg z punktu 1 nie rozstrzygał: czy „Biuro Trzonowiec” i „Stocznia Trzonowiec” to dwie organizacje (dwie karty), czy dwa wydziały jednej. Właściciel rozstrzygnął, że **dwa wydziały tej samej organizacji** — tak jak Sekcje 4, 5 i 6 Stowarzyszenia Zwei, które w kronice są prozą na jednej karcie, a nie osobnymi frakcjami.
+
+Zasada dopisana do punktu 2: gdy nazwa wspólna jest organizacją, a różnią się tylko człony po niej (`Trzonowiec: Biuro / Stocznia`, `Zwei: Sekcja 4 / 5 / 6`), karta jest **jedna**, a wydziały dostają sekcję `## Wydziały` z akapitami `**Nazwa.**` — po jednym na wydział. Osobna karta należy się dopiero wtedy, gdy wydział spełnia próg z punktu 1 **samodzielnie** i gdy ma własny slug, którego nie da się sprowadzić do członu wspólnego.
+
+Konsekwencja tej dostawy: karta `stocznia-trzonowiec` została usunięta, jej treść przeniesiona do sekcji `## Wydziały` na karcie `biuro-trzonowiec`, a `Tag` wydziału (`stocznia-trzonowiec`) został w tagach karty-matki. Tożsamość `fikser-stoczni-trzonowiec-sinclair` deklaruje w `frakcje` tylko `biuro-trzonowiec` — bo tam mieszka organizacja, do której należy.

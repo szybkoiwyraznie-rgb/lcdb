@@ -5,6 +5,7 @@ tytul: Dyrektor G Corp.
 grzesznik: outis
 frakcje: [g-corp]
 kolejnosc: 2
+przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-09-146-dyrektor-g-corp-outis-tozsamosc.md
 streszczenie: "Outis jako kierownik działu G Corp., świeżo po wojnie, na sądzie wojskowym, który ma ją uspokoić, a nie osądzić. Rozkaz, Rozkaz natarcia, Okrzyk bojowy i obrona Garda — słowa kogoś, kto dowodził ludźmi, zanim zaczął słuchać rozkazów."
 pojecia: [tozsamosci]

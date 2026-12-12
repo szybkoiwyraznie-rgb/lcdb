@@ -91,7 +91,7 @@ Niestety drzwi okazały się wątłą, chybotliwą konstrukcją z ryżowego papi
 I wszyscy, jak staliśmy, wpadliśmy prosto do sali gry.
 
 :::
-}
+}}
 
 ## Analiza
 

@@ -52,7 +52,7 @@ Za to w pokoju nagle rozległy się puste oklaski.
 **Rodion:** No dobra. Tym lepiej.
 **Rodion:** Bo mnie też już od dawna nosiło.
 :::
-}
+}}
 
 ## Analiza
 
