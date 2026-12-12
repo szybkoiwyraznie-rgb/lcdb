@@ -21,7 +21,7 @@ import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
 export const TYPY_STRON = [
   'rozdzial', 'epizod', 'scena', 'watek',
   'postac', 'frakcja', 'dzielnica', 'miejsce',
-  'kontekst', 'pojecie', 'tozsamosc',
+  'kontekst', 'pojecie', 'tozsamosc', 'ego',
   'przeciwnik', 'anomalia',
 ];
 
@@ -120,7 +120,10 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
   tozsamosc: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+  ],
+  ego: [
+    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
@@ -165,6 +168,7 @@ export const SEKCJE_WYMAGANE = {
   kontekst: ['Opis'],
   pojecie: ['Opis'],
   tozsamosc: ['Opis', 'Słowa'],
+  ego: ['Opis', 'Kwestie'],
   przeciwnik: ['Opis', 'Starcia'],
   anomalia: ['Opis', 'Starcia'],
 };
@@ -603,6 +607,29 @@ export function walidujStrone(strona, ctx) {
       if (typeof strona.zapis !== 'string' || !TOZSAMOSC_RE.test(strona.zapis)) {
         p.push(`${gdzie}: Tożsamość wymaga pola "zapis" ze ścieżką do archiwum …-tozsamosc.md (ADR 0022, 0023)`);
       }
+      if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
+        p.push(`${gdzie}: Tożsamość wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard", „Season 1: Orientation") — ADR 0039`);
+      }
+      break;
+    }
+    case 'ego': {
+      if (typeof strona.grzesznik !== 'string' || strona.grzesznik === '') {
+        p.push(`${gdzie}: E.G.O wymaga pola "grzesznik" — czyje E.G.O (ADR 0041)`);
+      } else if (ctx.bySlug?.get(strona.grzesznik) && !czyGrzesznik(ctx.bySlug.get(strona.grzesznik))) {
+        p.push(`${gdzie}: "grzesznik" → "${strona.grzesznik}" nie jest postacią z rolą grzesznik (ADR 0041)`);
+      }
+      if (!Number.isInteger(strona.kolejnosc) || strona.kolejnosc < 1) {
+        p.push(`${gdzie}: E.G.O wymaga całkowitego "kolejnosc" ≥ 1 (kolejność na stronie Grzesznika) — ADR 0041`);
+      }
+      if (typeof strona.zapis !== 'string' || !EGO_RE.test(strona.zapis)) {
+        p.push(`${gdzie}: E.G.O wymaga pola "zapis" ze ścieżką do archiwum …-ego.md (ADR 0041)`);
+      }
+      if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
+        p.push(`${gdzie}: E.G.O wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard") — ADR 0039, 0041`);
+      }
+      if (typeof strona.streszczenie !== 'string' || strona.streszczenie.trim() === '') {
+        p.push(`${gdzie}: E.G.O wymaga krótkiego "streszczenie"`);
+      }
       break;
     }
     default:
@@ -882,6 +909,28 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
  * Rozpoznawane po nazwie `…-notatki.md`. Nie jest podstawą sceny; jak akta (ADR 0017) każdy wiersz
  * musi trafić dosłownie do bloku `:::zapis` na karcie encji, której dotyczy hasło.
  */
+/**
+ * Deklaracja `etapy_bez_fabuly` w drugą stronę (ADR 0037 p. 2).
+ *
+ * Deklaracja mówi „ta faza nie ma fabuły” i zwalnia etap z wymogu sceny. Etap, który **ma** scenę,
+ * nie może stać w deklaracji — inaczej karta epizodu twierdzi, że opowieść go nie pokazała,
+ * choć scena istnieje (tak stało się z etapem 3-16 w `gniazdo-k-corp`).
+ */
+export function sprawdzEtapyBezFabuli(epizody = [], sceny = []) {
+  const problemy = [];
+  const numerBezLitery = (n) => String(n ?? '').replace(/[a-z]$/, '');
+  for (const epizod of epizody) {
+    if (!Array.isArray(epizod?.etapy_bez_fabuly)) continue;
+    for (const etap of epizod.etapy_bez_fabuly) {
+      const maScene = sceny.some((s) => s.epizod === epizod.slug && numerBezLitery(s.numer_sceny) === String(etap));
+      if (maScene) {
+        problemy.push(`${epizod.slug}: etap ${etap} jest zadeklarowany w „etapy_bez_fabuly”, a ma scenę — deklaracja mówi, że fabuły nie ma (ADR 0037)`);
+      }
+    }
+  }
+  return problemy;
+}
+
 export const NOTATKI_RE = /-notatki\.md$/;
 
 export function czyArchiwumNotatek(sciezka) {
@@ -909,6 +958,55 @@ const TOZSAMOSC_KWESTIA_RE = /^-\s+\*\*[^*]+:\*\*\s+\S/;
 
 export function czyArchiwumTozsamosci(sciezka) {
   return TOZSAMOSC_RE.test(String(sciezka ?? ''));
+}
+
+/**
+ * Archiwum E.G.O (ADR 0041): sekcja `--- EGOs ---` dostawy. Rozpoznawane po nazwie `…-ego.md`.
+ * Jedna karta E.G.O ma nagłówek `### <nazwa>` + wiersz rzadkości, podpis `*Podstawowe E.G.O <Grzesznika>*`,
+ * kwestie bojowe (`- **Aktywacja E.G.O:** …`) i nazwy zdolności (`#### Przebudzenie: <nazwa>`,
+ * `#### Pasywka: <nazwa>`). Na kartę trafiają dosłownie kwestie E.G.O, a jako nazwy — imię E.G.O,
+ * imię Grzesznika z podpisu i nazwy jego Przebudzenia oraz Pasywki.
+ */
+export const EGO_RE = /-ego\.md$/;
+const EGO_NAGLOWEK_RE = /^###\s+\S/;
+const EGO_GRZESZNIK_RE = /^\*Podstawowe E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Pasywka):\s+(.+?)\s*$/;
+const EGO_KWESTIA_RE = /^-\s+\*\*(?:Aktywacja|Wyzwolenie) E\.G\.O:\*\*\s+\S/;
+
+export function czyArchiwumEgo(sciezka) {
+  return EGO_RE.test(String(sciezka ?? ''));
+}
+
+/** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka] }]`. */
+export function rozbierzEgo(tekst) {
+  const karty = [];
+  let biezaca = null;
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    const t = wiersz.match(EGO_NAGLOWEK_RE);
+    if (t) { biezaca = { nazwa: wiersz.replace(/^###\s+/, '').trim(), grzesznik: null, nazwy: [] }; karty.push(biezaca); continue; }
+    if (!biezaca) continue;
+    const g = wiersz.match(EGO_GRZESZNIK_RE);
+    if (g) { biezaca.grzesznik = g[1]; continue; }
+    const n = wiersz.match(EGO_NAZWA_RE);
+    if (n && !biezaca.nazwy.includes(n[1])) biezaca.nazwy.push(n[1]);
+  }
+  return karty;
+}
+
+/** Nazwy z archiwum E.G.O (imiona E.G.O, Grzesznicy, Przebudzenia) bez wzmianki na żadnej karcie. */
+export function brakujaceNazwyEgo(tekst, tresciKart = []) {
+  const tresci = [...tresciKart].map(normalizujTekst);
+  const nazwy = [...new Set(rozbierzEgo(tekst).flatMap((t) => [t.nazwa, ...(t.grzesznik ? [t.grzesznik] : []), ...t.nazwy]))];
+  return nazwy.filter((n) => !tresci.some((k) => k.includes(normalizujTekst(n))));
+}
+
+/** Wiersze archiwum E.G.O, które muszą trafić dosłownie na kartę: same słowa kwestii i wyzwolenia. */
+export function wierszeEgoDoKart(tekst) {
+  const wynik = [];
+  for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
+    if (EGO_KWESTIA_RE.test(wiersz)) wynik.push(wiersz.replace(/^-\s+\*\*[^*]+:\*\*\s+/, ''));
+  }
+  return wynik.join('\n');
 }
 
 /** Rozbiór archiwum Tożsamości: `[{ nazwa, grzesznik, nazwy: [umiejętności…] }]`, bez liczb. */
@@ -958,6 +1056,7 @@ export function rodzajArchiwum(sciezka) {
   if (czyArchiwumNotatek(sciezka)) return 'notatki';
   if (czyArchiwumEncyklopedii(sciezka)) return 'encyklopedia';
   if (czyArchiwumTozsamosci(sciezka)) return 'tozsamosc';
+  if (czyArchiwumEgo(sciezka)) return 'ego';
   return 'fabula';
 }
 
@@ -967,6 +1066,7 @@ export function rodzajArchiwum(sciezka) {
  */
 export function niepokryteWierszeKart(sciezka, tekst, blokiKart = []) {
   if (czyArchiwumTozsamosci(sciezka)) return niepokryteWierszeZapisu(wierszeTozsamosciDoKart(tekst), blokiKart);
+  if (czyArchiwumEgo(sciezka)) return niepokryteWierszeZapisu(wierszeEgoDoKart(tekst), blokiKart);
   const brak = niepokryteWierszeZapisu(tekst, blokiKart);
   if (!czyArchiwumPiosenki(sciezka)) return brak;
   return brak.filter((w) => !METADANE_PIOSENKI_RE.test(w));
@@ -1004,6 +1104,37 @@ export function sprawdzWiernoscCytatow(strona, teksty = []) {
       problemy.push(`${strona.slug}: cytat :::zapis ${indeks + 1} nie jest dosłownym fragmentem żadnego archiwum w rozgrywka/zapisy/ (ADR 0017)`);
     }
   }
+  return problemy;
+}
+
+/**
+ * Bloki pochodzenia nie zagnieżdżają się (ADR 0005 p. 5).
+ *
+ * Gdy `{{dostawa` otwiera się i pod nim stoi `{{opracowanie}}`, parser widzi dwie warstwy i dziś
+ * renderuje je poprawnie, ale każda kolejna zmiana w takim układzie wypuszcza treść bez pochodzenia
+ * i nikt tego nie widzi w podglądzie (tak było w analizie scen 3-11, 3-13, 3-15 i 3-16).
+ * Brama pilnuje układu w źródle, bo tylko źródło wie, że blok miał się skończyć.
+ */
+export function sprawdzZagniezdzoneWarstwy(strona) {
+  const problemy = [];
+  const linie = String(strona?.body ?? '').split(/\r?\n/);
+  let wZapisie = false;
+  let otwarty = null;
+  linie.forEach((linia, indeks) => {
+    const t = linia.trim();
+    if (/^:::/.test(t)) { wZapisie = !wZapisie; return; }
+    if (wZapisie) return;
+    const m = nazwaBlokuOtwarcia(t);
+    if (m) {
+      if (otwarty) {
+        problemy.push(`${strona.slug}: ${indeks + 1} — blok {{${m[1]}}} otwarty w środku {{${otwarty.pochodzenie}}} (linia ${otwarty.linia}); bloki pochodzenia się nie zagnieżdżają (ADR 0005)`);
+        return;
+      }
+      otwarty = { pochodzenie: m[1], linia: indeks + 1 };
+      return;
+    }
+    if (t === '}}') otwarty = null;
+  });
   return problemy;
 }
 
@@ -1186,7 +1317,7 @@ export function odsylaczeStrony(strona) {
 export function policzStatystyki(strony) {
   const s = {
     rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
-    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, przeciwnik: 0, anomalia: 0,
+    dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, ego: 0, przeciwnik: 0, anomalia: 0,
     grzesznik: 0, powiazania: 0,
   };
   for (const p of strony) {

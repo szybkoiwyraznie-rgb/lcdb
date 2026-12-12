@@ -5,6 +5,7 @@ tytul: Zastępca kierownika LCCB
 grzesznik: ishmael
 frakcje: [lcc, limbus-company]
 kolejnosc: 2
+przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-07-125-zastepca-kierownika-lccb-ishmael-tozsamosc.md
 streszczenie: "Tożsamość Ishmael — Zastępca kierownika LCCB: dowódczyni oddziału LCCB, która wchodzi do strefy operacyjnej z tarczą, gdy innym kończy się amunicja — „Tu Ishmael, dołączam w strefie operacyjnej BA21”. Ciosy nazywają służbę: Odtrącenie, Pociski wstrząsowe i Obezwładnienie, obrona to Garda; zdolności Wypatrzenie słabości i Zgodnie z instrukcją."
 pojecia: [tozsamosci]

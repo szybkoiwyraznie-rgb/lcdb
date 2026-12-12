@@ -213,3 +213,7 @@ Heathcliff to imię bohatera *Wichrowych Wzgórz* Emily Brontë (1847), znajdy p
 {{model
 Porywczość i „uczulenie” na tych, którzy się wywyższają, zbliżają Grzesznika do jego imiennika.
 }}
+
+{{opracowanie
+W [[ostatni-strzal|Ostatnim strzale]] nie ma go w kadrze — jest tylko we wspomnieniu [[dante|Dantego]], który w uścisku [[guido-wytrwaly|Guido]] myśli: „Przypomniał mi się Heathcliff, który kiedyś groźnie dopytywał, czy nie da się jakoś sprawdzić, co właściwie siedzi w tym zegarze. Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…”. To pierwszy raz, kiedy Dante żałuje, że ktoś z Grzeszników tego nie widzi — a nie że ktoś to widzi ([[zegarowa-glowa|Zegarowa głowa]]; [[ostatni-strzal|Ostatni strzał]]).
+}}

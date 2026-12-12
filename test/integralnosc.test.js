@@ -90,6 +90,26 @@ test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istni
   }
 });
 
+test('Tożsamość z organizacją w slugu deklaruje tę organizację w frakcjach (filtr listy)', () => {
+  const { dane } = przygotujPelneDane();
+  const frakcje = Object.values(dane.strony).filter((s) => s.typ === 'frakcja').map((f) => f.slug);
+  // Slug typu `poludniowa-sekcja-4-stowarzyszenia-zwei-faust` mówi, do kogo Tożsamość należy.
+  // Bez tego pola filtr listy Tożsamości po organizacji ją pomija, choć karta frakcji ją wymienia.
+  const brak = [];
+  for (const t of Object.values(dane.strony)) {
+    if (t.typ !== 'tozsamosc') continue;
+    // Pomijamy „lcb-grzesznik-*”: to Tożsamość domyślna, a karta LCB nie wymienia swoich Tożsamości (konwencja).
+    if (/^lcb-grzesznik-/.test(t.slug)) continue;
+    const deklarowane = new Set(t.frakcje ?? []);
+    for (const f of frakcje) {
+      const rdzen = f.replace(/^stowarzyszenie-/, '').replace(/^biuro-/, '');
+      if (rdzen.length < 4) continue;
+      if (t.slug.includes(rdzen) && !deklarowane.has(f)) brak.push(`${t.slug} → brak frakcji ${f}`);
+    }
+  }
+  assert.deepEqual(brak, []);
+});
+
 test('każda Tożsamość deklaruje frakcję, która wymienia ją na swojej karcie', () => {
   const { dane } = przygotujPelneDane();
   const frakcje = new Set(Object.values(dane.strony).filter((s) => s.typ === 'frakcja').map((f) => f.slug));

@@ -41,6 +41,11 @@ export function listaGrzesznikow() {
 }
 
 /** Tożsamości jednego Grzesznika w kolejności pola `kolejnosc` (ADR 0023). */
+/** E.G.O danego Grzesznika, w kolejności z karty (pole `kolejnosc`). */
+export function egoGrzesznika(slug) {
+  return stronyTypu('ego').filter((t) => t.grzesznik === slug).sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
+}
+
 export function tozsamosciGrzesznika(slug) {
   return stronyTypu('tozsamosc').filter((t) => t.grzesznik === slug).sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
 }

@@ -91,6 +91,7 @@ Do punktu kontrolnego dowozi oddział w dobrym humorze — „Charon w dobrym hu
 
 {{opracowanie
 Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do stu, a was dalej nie było.” Chce jeszcze coś dodać, ale [[vergilius|Vergilius]] kładzie jej dłoń na ramieniu i daje znak wzrokiem, więc zostaje jej tylko meldunek: „Werg, Charon zapamięta tę chwilę, melduje.” Obietnica cukierka wystarcza, żeby „bez gadania klapnęła na fotel kierowcy” — pierwszy raz widać, że przewodnik traktuje ją inaczej niż Grzeszników ([[rachunek-za-awanture|Rachunek za awanturę]]).
+}}
 
 ## Relacje
 

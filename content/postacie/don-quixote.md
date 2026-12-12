@@ -177,3 +177,11 @@ Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. V
 {{model
 Don Quixote to imię [[don-kichot|Don Kichota]], szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
 }}
+
+{{opracowanie
+W [[pozoga-2|Pożodze 2]] ratuje Sinclaira przed nim samym, i to w sposób, którego nikt się nie spodziewał: gdy chłopiec dźga włócznią zwłoki i mówi „Ja… wszystkich… pozabijam…”, Don Quixote powala go i „zaczęła okładać pięściami twarz leżącego”. [[ryoshu|Ryōshū]] kwituje to „szczenięcymi przepychankami”, a ona tłumaczy się własnym doświadczeniem: „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy”, a „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — Sinclair wraca do zmysłów ([[calw|Calw]]).
+}}
+
+{{model pewnosc=50 pytanie="Czy Don Quixote naprawdę wierzy, że bicie po twarzy leczy?"
+Mówi o tym jak o sprawdzonej praktyce „dawnych druhów”, ale scena nie mówi, skąd ją zna ani czy to wspomnienie z jej własnej historii, czy element jej rycerskiej legendy. [[ishmael|Ishmael]] odpowiada ironią („Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”), której nikt nie rozwija — więc opowieść zostawia zarówno metodę, jak i jej źródło bez wyjaśnienia ([[vergilius|Vergilius]]).
+}}

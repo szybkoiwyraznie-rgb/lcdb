@@ -5,6 +5,7 @@ tytul: LCB Grzesznik
 grzesznik: sinclair
 frakcje: [limbus-company]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-02-059-grzesznik-lcb-sinclair-tozsamosc.md
 streszczenie: "Sinclair jako Grzesznik Limbus Company. Tnie Cięciem w dół, Serią cięć i Szarpiącym cięciem, w obronie staje Kontrą. Słowa nieśmiałego chłopaka, który przedstawia się z numerem, pyta, czy wszystko robi dobrze, i w zwycięstwie przypomina sobie mamę."
 pojecia: [tozsamosci]

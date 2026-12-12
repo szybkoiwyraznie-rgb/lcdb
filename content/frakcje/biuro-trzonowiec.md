@@ -3,9 +3,9 @@ typ: frakcja
 slug: biuro-trzonowiec
 tytul: Biuro Trzonowiec
 rodzaj: biuro
-postacie: [outis, yi-sang]
+postacie: [outis, yi-sang, sinclair]
 pojecia: [fikserzy, stowarzyszenia-i-biura, skrzydla]
-tagi: [biuro-trzonowiec, fikserzy, miasto, luster]
+tagi: [biuro-trzonowiec, stocznia-trzonowiec, fikserzy, miasto, luster, canto-iii]
 utworzono: 2026-12-05
 ---
 
@@ -21,4 +21,30 @@ Biuro właśnie stanęło przed „nadzwyczaj doniosłym” zleceniem: „ostatn
 
 {{opracowanie
 Historia pracownika mówi o konkretnym zleceniu, którego nie widać w żadnej rozmowie: Outis wychodzi „na wyjście służbowe”, a przed wyjściem upomina: „Yi Sang, «tamta sprawa», którą przyniosłam przedwczoraj, też już niedługo, więc zanim się do niej zabierzemy, pozamykaj wszystkie zaległe zlecenia.” Sprawa jest więc starsza niż dzień, w którym się nią zajmą, i leży odłogiem, dopóki nie zamkną się drobniejsze kontrakty. Yi Sang odpowiada na to jednym „…Czyż mogłoby być inaczej?” — i wraca do porządkowania dokumentów, czyli do jedynej pracy, którą w biurze widać. Tymczasem nowe zlecenie „od Skrzydła, od samego R Corp.” zmienia rangę biura, ale nie zmienia jego rytmu: „krok po kroku dokładał cegiełkę do cegiełki”, aż „jego biuro ma już spore uznanie”.
+}}
+
+## Wydziały
+
+{{opracowanie
+Trzonowiec ma dwa wydziały i oba weszły do kroniki przez Tożsamość Grzesznika, tak jak Sekcje [[stowarzyszenie-zwei|Zwei]] wchodzą przez kolejnych Fikserów. Pierwszy to **Biuro** — wydział kontraktów, w którym pracuje [[fikser-biura-trzonowiec-yi-sang|Yi Sang]] pod [[outis|Outis]]. Drugi to **Stocznia** — wydział rzemiosła, w którym pracuje [[fikser-stoczni-trzonowiec-sinclair|Sinclair]]. Ta sama nazwa, to samo stowarzyszenie, dwie zupełnie różne prace ([[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+**Stocznia.** [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] to [[sinclair|Sinclair]] w warsztacie nad mielizną, „na której nie pali się ani jedno światło”. Praca jest tu rzemiosłem, nie walką: klienci przychodzą „oddać łódź do naprawy”, a on uczy się spawania, lutowania i czytania schematów obwodów „z karteczki”, którą rozpisał mu ktoś z pracy. Efekt jest mierny — „Broń najwyraźniej nie dała się przerobić tak, jak Sinclair sobie wymyślił” — i to jest pierwsza rzecz, którą wydział mówi o sobie sam ([[technologia|Technologia]]).
+}}
+
+{{opracowanie
+**Stocznia — jedzenie.** Drugie, co o niej wiadomo, to śmieciokraby. Załoga łowi je i je, a Sinclair mówi o nich jak o jedynym dostępnym mięsie: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!”. Wydział rzemiosła jest więc jednocześnie odpowiedzią na pytanie, co się je w miejscu bez Gniazda i bez pieniędzy ([[sinclair|Sinclair]]).
+}}
+
+{{opracowanie
+**Stocznia — hierarchia.** Sinclair nie jest tu ani dowódcą, ani uczniem w sensie [[stowarzyszenie-zwei|Zwei]]: ma „przywódczynię”, która „walczyła o wiele skuteczniej”, i kogoś z załogi, kto „miał o wiele zręczniejsze ręce”. Jego miejsce w wydziale jest więc miejscem najmniej przydatnego — i dlatego pracuje w nocy, „bo tylko w ten sposób może się na coś przydać”. To jedyny wydział Trzonowca, w którym kronika pokazuje zmęczenie ([[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]).
+}}
+
+{{opracowanie
+Nazwa wydziału jest przy tym żartem samym w sobie: trzonowiec to ząb, a stocznia nie ma z zębem nic wspólnego poza tym, że się w niej zgrzyta, szlifuje i spawa. Jeśli Biuro bierze z trzonowca „Zgrzyt trzonowców” jako nazwę ciosu, Stocznia bierze z niego całą swoją pracę ([[biuro-trzonowiec|Trzonowiec]]).
+}}
+
+{{model pewnosc=55 pytanie="Czy Biuro i Stocznia to dwa wydziały jednego Trzonowca, czy dwie instytucje o tej samej nazwie?"
+Kronika nie mówi tego wprost, ale mówi to nazwa: oba wydziały występują w Tożsamościach jako „Fikser Biura Trzonowiec” i „Fikser Stoczni Trzonowiec”, więc „Trzonowiec” jest organizacją, a „Biuro” i „Stocznia” — jej częściami. Za tym idzie też podział pracy: Biuro ma kontrakty i przełożoną z zewnątrz, Stocznia ma mieliznę i załogę. Nie wiadomo natomiast, czy wydziały wiedzą o sobie nawzajem — [[sinclair|Sinclair]] w Stoczni mówi o „ludziach z innych stoczni w okolicy”, ale o żadnym biurze nie wspomina ([[fikserzy|Fikserzy]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}

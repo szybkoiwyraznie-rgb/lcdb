@@ -182,3 +182,11 @@ Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej str
 {{model
 Grzesznica o imieniu „Nikt” ma przeszłość, w którą według akt wgląd jest zabroniony.
 }}
+
+{{opracowanie
+W [[filia-k-02|Filii K-02]] jest jedyną osobą, która nie liczy się z ranną [[saude|Saude]]. Kiedy wyprawa właśnie skłamała jej w twarz o [[effie|Effim]], Outis przerywa: „Dość pogaduszek”, „Chyba znowu pełzną tu te dziwne stwory”. To ta sama zimna skuteczność, którą wykazała na dziedzińcu, proponując śmierć bez bólu — tyle że tam nikt nie musiał się z nią spierać ([[pozoga|Pożoga]]).
+}}
+
+{{opracowanie
+W [[filia-k-02|Filii K-02]] widać też granicę jej metody. Kiedy [[rodion|Rodion]] kończy „dochodzenie” Inkwizycji jednym ciosem, Outis nie komentuje tego ani słowem — jej pierwsze zdanie po walce dotyczy wyłącznie Saude i nadciągających Peccatul. Zimna skuteczność, którą pokazała na dziedzińcu, działa na wroga; na cudze cierpienie nie ma już w niej miejsca ([[nagel-und-hammer|Nagel und Hammer]]).
+}}

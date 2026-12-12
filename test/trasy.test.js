@@ -4,10 +4,12 @@
 
 import test from 'node:test';
 import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { zbudujDane } from '../tools/build.mjs';
+import { zbudujDane, zbudujArtefakt } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
 import { MENU } from '../src/lcdb/render.js';
@@ -36,13 +38,64 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
-  assert.equal(kafle.length, 15, '10 działów opowieści + Grzesznicy (ADR 0023) + Tożsamości + Przeciwnicy i Anomalie (ADR 0026) + Interpretacje');
+  // Kafle i górna belka to jeden zestaw linków (ADR 0040): strona główna nie ma belki,
+  // więc kafle muszą pokryć dokładnie wszystkie pozycje MENU — bez dubli i bez braków.
+  assert.deepEqual([...kafle].sort(), [...MENU.map((m) => m.href)].sort(),
+    'kafle strony głównej = pełny zestaw działów z MENU');
+  assert.equal(new Set(kafle).size, kafle.length, 'żaden kafel się nie dubluje');
   assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
   assert.ok(kafle.includes('#/tozsamosci'), 'kafel Tożsamości na stronie głównej prowadzi do listy Tożsamości');
+  assert.ok(kafle.includes('#/epizody') && kafle.includes('#/sceny'), 'kafle Epizodów i Scen — działów, których belka wcześniej nie miała');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');
     assert.ok(wyrenderujWidok(dop).length > 50);
+  }
+});
+
+test('rozwijane menu belki nie ma martwej szczeliny i nie blokuje się kursorem (ADR 0040)', () => {
+  const css = fs.readFileSync(path.join(ROOT, 'src', 'lcdb', 'style.css'), 'utf8');
+  const panel = (css.match(/\.menu-rozwijane \{([\s\S]*?)\}/) || [])[1] ?? '';
+  // Panel musi przylegać do grupy. Szczelina `top: 100% + X` przerywała :hover — kursor
+  // wjeżdżał w puste miejsce poza grupą i panel znikał w drodze do opcji.
+  assert.doesNotMatch(panel, /top:\s*calc\(100%/, 'panel nie może zaczynać się poniżej grupy');
+  assert.match(panel, /top:\s*100%/, 'panel przylega do grupy');
+  // Odstęp wizualny nadrabia przezroczysty most łapiący kursor.
+  assert.match(css, /\.menu-rozwijane::before \{[\s\S]*?top:\s*-[\d.]+rem/, 'most nad marginesem łapie kursor');
+
+  // :hover i :focus-within nie mogą trzymać panelu wbrew zamknięciu klikiem.
+  assert.match(css, /\.menu-grupa:not\(\.zamknieta\):hover \.menu-rozwijane/, ':hover respektuje zamknięcie');
+  assert.match(css, /\.menu-grupa:not\(\.zamknieta\):focus-within \.menu-rozwijane/, ':focus-within respektuje zamknięcie');
+
+  // Skrypt musi zdejmować blokadę po opuszczeniu grupy, inaczej panel przestałby się otwierać.
+  const main = fs.readFileSync(path.join(ROOT, 'src', 'lcdb', 'main.js'), 'utf8');
+  assert.match(main, /'mouseout'/, 'blokada zdejmowana po opuszczeniu grupy');
+  assert.match(main, /zamknijGrupe\(grupa, \{ naStale: true \}\)/, 'klik w przycisk otwartej grupy zamyka ją na stałe');
+});
+
+test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 0040)', () => {
+  zaladuj();
+  // Cała nawigacja: MENU (18 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
+  assert.equal(MENU.length, 18, 'menu ma pełny zestaw: 18 działów');
+  const hrefs = MENU.map((m) => m.href);
+  assert.equal(new Set(hrefs).size, hrefs.length, 'żadna pozycja menu się nie dubluje');
+
+  // Na stronie głównej nie ma odnośników menu w treści poza kaflami — sprawdzamy, że kafle pokrywają MENU.
+  const home = wyrenderujWidok(parsujHash('#/'));
+  for (const href of hrefs) {
+    assert.ok(home.includes(`href="${href}"`), `strona główna linkuje do ${href}`);
+  }
+
+  // Wersja jednoplikowa buduje belkę raz; na stronie głównej ukrywa ją skrypt.
+  // Build idzie do katalogu tymczasowego: `npm test` w CI biegnie przed `npm run build`,
+  // więc `dist/` może jeszcze nie istnieć, a test nie może zależeć od cudzego artefaktu.
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lcdb-powloka-'));
+  try {
+    const { plik } = zbudujArtefakt({ root: ROOT, outDir: tmp, single: false });
+    const html = fs.readFileSync(plik, 'utf8');
+    assert.match(html, /naglowekEl\.hidden = naStronieGlownej/, 'skrypt ukrywa belkę na stronie głównej');
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
   }
 });
 
@@ -138,11 +191,73 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: oba Średnie Młoty');
+  // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
+  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu'], 'filtr Seven: Południowa Sekcja 4 i 6');
+  assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Ryōshū, Heathcliff)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
+});
+
+test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const html = wyrenderujWidok(parsujHash('#/tozsamosci'));
+  assert.match(html, /Przypisanie:/, 'pasek filtrów Tożsamości wg przypisania');
+
+  // Każda Tożsamość deklaruje przypisanie — inaczej filtr gubiłby karty.
+  const tozsamosci = Object.values(strony).filter((s) => s.typ === 'tozsamosc');
+  for (const t of tozsamosci) {
+    assert.ok(typeof t.przypisanie === 'string' && t.przypisanie.length > 0, `${t.slug} deklaruje przypisanie`);
+  }
+
+  const slugi = (zapytanie) => [...wyrenderujWidok(parsujHash(`#/tozsamosci?${zapytanie}`))
+    .matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+
+  // Standard: dwanaście Tożsamości LCB bazowych plus te wypuszczone w podstawie.
+  const standard = slugi('przypisanie=Standard');
+  const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
+  assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
+  assert.equal(standard.length, 24, 'dwadzieścia cztery Tożsamości z podstawy');
+
+  assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
+    ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
+
+  const orientation = slugi('przypisanie=Season 1: Orientation');
+  assert.deepEqual(orientation.sort(), [
+    'dyrektor-g-corp-outis',
+    'maly-mlot-n-corp-heathcliff',
+    'ocalala-pracownica-lobotomy-corporation-faust',
+    'sredni-mlot-n-corp-don-quixote',
+    'sredni-mlot-n-corp-rodion',
+    'zastepca-kierownika-lccb-ishmael',
+  ].sort(), 'Season 1: Orientation — sześć Tożsamości');
+
+  assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
+    ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]').sort(),
+    ['fikser-biura-trzonowiec-yi-sang', 'fikser-stoczni-trzonowiec-sinclair', 'fikser-warsztatu-rozany-klucz-meursault'].sort(),
+    'Season 2: Reminiscence [Special Attendance Check Event] — trzy Tożsamości');
+
+  // Nazwa przypisania jest dosłowna (ADR 0039), ale nie dowolna: literówka tworzy nową grupę,
+  // a testy list nie zauważą jej, dopóki nie sprawdzą każdej grupy osobno. Dlatego zbiór nazw
+  // jest zamknięty na to, co podaje katalog. S.E.A i zwykła pula sezonowa to osobne wydarzenia
+  // tego samego sezonu — jeśli dojdą, dopisz je tutaj świadomie, nie przez przeoczenie.
+  const znanePrzypisania = new Set([
+    'Standard',
+    'Season 1: Orientation',
+    "Season 1: Orientation [Hell's Chicken]",
+
+    'Season 2: Reminiscence [Special Attendance Check Event]',
+    'Season 3: Bon Voyage',
+  ]);
+  for (const t of tozsamosci) {
+    assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);
+  }
+
+  // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
+  const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');
+  assert.equal(sevenStandard.length, 3, 'Seven: wszystkie trzy Tożsamości z podstawy');
 });
 
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
@@ -230,4 +345,67 @@ test('dziennik: najnowsze wpisy na stronie, starsze w archiwum o stałej numerac
   assert.match(czesc1, /Ostatnio opowiedziane — część 1/);
   assert.match(czesc1, /najnowsze wpisy/);
   assert.match(wyrenderujWidok(parsujHash('#/co-nowego/archiwum/999')), /Nie ma takiej karty/);
+});
+
+function escapeRegExp(t) { return String(t).replace(/[.*+?^${}()|[\]\\]/g, '\\$&'); }
+
+test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const ega = Object.values(strony).filter((s) => s.typ === 'ego');
+
+  // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
+  assert.equal(ega.length, 12, 'dwanaście podstawowych E.G.O');
+  assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'każde E.G.O ma innego Grzesznika');
+
+  const lista = wyrenderujWidok(parsujHash('#/ego'));
+  assert.match(lista, /<h1[^>]*>E\.G\.O/, 'lista E.G.O ma nagłówek');
+  for (const e of ega) {
+    assert.ok(lista.includes(`#/ego/${e.slug}`), `lista prowadzi do karty ${e.slug}`);
+    const karta = wyrenderujWidok(parsujHash(`#/ego/${e.slug}`));
+    assert.match(karta, new RegExp(escapeRegExp(e.tytul)), `${e.slug}: tytuł na karcie`);
+    assert.match(karta, /href="#\/ego"/, 'karta E.G.O prowadzi do listy E.G.O');
+    // Pasek Grzesznika pokazuje jego E.G.O, a karta Grzesznika — kafelek.
+    const grzesznik = wyrenderujWidok(parsujHash(`#/postac/${e.grzesznik}`));
+    assert.ok(grzesznik.includes(`#/ego/${e.slug}`), `karta Grzesznika ${e.grzesznik} prowadzi do E.G.O`);
+  }
+
+  // Kolejność z pola `kolejnosc` — kafelek pierwszego E.G.O stoi przed drugim na stronie Grzesznika.
+  const podwojne = Object.values(strony).filter((s) => s.typ === 'ego' && s.grzesznik === 'yi-sang');
+  assert.equal(podwojne.length, 1);
+  assert.equal(parsujHash('#/ego/nie-ma-takiego').nazwa, 'encja');
+  assert.match(wyrenderujWidok(parsujHash('#/ego/nie-ma-takiego')), /Nie ma takiej karty/);
+});
+
+test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też wg Grzesznika', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const ega = Object.values(strony).filter((s) => s.typ === 'ego');
+  const html = wyrenderujWidok(parsujHash('#/ego'));
+
+  // Jawny filtr Grzesznika i momentu wydania (ADR 0041).
+  assert.match(html, /Grzesznik:/, 'pasek filtrów E.G.O po Grzeszniku');
+  assert.match(html, /Przypisanie:/, 'pasek filtrów E.G.O po przypisaniu');
+  const slugi = (zapytanie) => [...wyrenderujWidok(parsujHash(`#/ego?${zapytanie}`))
+    .matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);
+
+  // Dwanaście E.G.O = dwanaście różnych Grzeszników, więc filtr zawęża do jednej karty.
+  for (const e of ega) {
+    assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`), [e.slug], `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
+  }
+  assert.equal(slugi('przypisanie=Standard').length, 12, 'wszystkie dwanaście to Standard');
+  assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 1, 'filtry łączą się w zapytaniu');
+
+  // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
+  const kolejnosc = [...html.matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.deepEqual(kolejnosc, ega.slice().sort((a, b) => strony[a.grzesznik].numer_grzesznika - strony[b.grzesznik].numer_grzesznika).map((e) => e.slug),
+    'karty E.G.O w kolejności Grzeszników');
+
+  // Tożsamości: ten sam filtr Grzesznika, obok organizacji i przypisania.
+  const tozs = wyrenderujWidok(parsujHash('#/tozsamosci'));
+  assert.match(tozs, /Grzesznik:/, 'pasek filtrów Tożsamości po Grzeszniku');
+  const grzesznikTozs = [...wyrenderujWidok(parsujHash('#/tozsamosci?grzesznik=gregor'))
+    .matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.ok(grzesznikTozs.includes('pomoc-kuchenna-r-p-m-gregor'), 'filtr Grzesznika Tożsamości zwraca Gregora');
+  assert.ok(grzesznikTozs.every((slug) => strony[slug].grzesznik === 'gregor'), 'żadna obca Tożsamość nie przecieka');
 });

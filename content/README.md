@@ -17,7 +17,7 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 | `dzielnice/` | `dzielnica` | Geografia wielkiej skali: Dystrykty Miasta (`numer_dzielnicy: 1–26`), Gniazda, Zaułki i inne obszary |
 | `miejsca/` | `miejsce` | Konkretne miejsca: autobus *Mephistopheles*, ciemny las, stacje, budynki, warsztaty |
 | `konteksty/` | `kontekst` | Pierwowzory literackie, mitologiczne, filozoficzne i religijne (*Boska komedia*, *Eneida*, statek Tezeusza…) — wyłącznie w zakresie motywów już obecnych w poznanych scenach |
-| `tozsamosci/` | `tozsamosc` | Tożsamości Grzeszników zapożyczone z Lustra: opis i słowa dosłownie, nazwy ciosów, bez liczb (pola `grzesznik`, `kolejnosc`, `zapis` — ADR 0022, 0023) |
+| `tozsamosci/` | `tozsamosc` | Tożsamości Grzeszników zapożyczone z Lustra: opis i słowa dosłownie, nazwy ciosów, bez liczb (pola `grzesznik`, `kolejnosc`, `zapis`, `przypisanie` — ADR 0022, 0023, 0039) |
 | `przeciwnicy/` | `przeciwnik` | Przeciwnicy z pełnych zestawień, jeden na stronę: Opis, Ciosy, Starcia, Nazwa; tytuł równy imieniu z zestawienia, etapy i epizody wylicza build (ADR 0026) |
 | `anomalie/` | `anomalia` | Anomalie, z którymi walczyli Grzesznicy, jedna na stronę, z tym samym szkieletem co przeciwnicy (ADR 0026) |
 | `pojecia/` | `pojecie` | Zjawiska i pojęcia świata poznane w opowieści: kontrakt z Dantem, cofanie zegara, Lustro, Tożsamości, prawa i tabu Miasta |

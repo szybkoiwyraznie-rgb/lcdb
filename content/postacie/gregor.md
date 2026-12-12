@@ -242,6 +242,10 @@ W etapie 3-10 bierze na siebie rolę, której nikt inny nie chce: negocjatora. G
 W Świecie Lustrzanym dostaje Tożsamość, która robi z niego Fiksera [[stowarzyszenie-liu|Stowarzyszenia Liu]] — w Południowej Sekcji 6, z pięścią, z której leci ogień. Historia pokazuje go po służbie: rozkłada ośmiu młodziaków, a temu, którego oszczędził, tłumaczy cierpliwie różnicę między „starym dziadem” a „doświadczonym”, dopóki nie pada słowo „kurdupel”. Wtedy pięść bucha płomieniem, a Gregor wyjmuje papierosa i przytka końcówkę do własnej dłoni: „No… przynajmniej nie trzeba szukać zapalniczki.” ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
 }}
 
+{{opracowanie
+W finale Canto siedzi w autobusie, który „na siłę” udaje wesoły, i czepia się rzeczy najmniejszej: „Charon, przecież do Bożego Narodzenia jeszcze kawał czasu?”. Charon odpowiada „Nie psuj Charon zabawy, robaczy jegomościu”, a Gregor obrusza się nie o kolędę, tylko o to, jak go nazywa: „Robaczy… Ej, a ja raz porządnie zwróciłem się do ciebie po imieniu!”. Rodion podjudza go, żeby mówił do niej „pani kierowco”, i Gregor rezygnuje z walki jednym „Kh…”. To jego cała rola w tej scenie — ktoś, kto pilnuje form, kiedy wszystkim innym już nie zależy ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

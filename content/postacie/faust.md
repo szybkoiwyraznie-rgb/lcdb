@@ -215,6 +215,10 @@ W etapie 3-10 mówi o zwiadzie jak o rozkazie już wydanym („Wysłano Sekcję 
 W etapie 3-15 zamyka drogę do wiedzy o przeszłości Dantego jednym zdaniem: „…To informacje poufne. Najwyższa klauzula tajności.” Nie odmawia wprost — zasłania się tajemnicą firmy, choć wcześniej to ona mówiła Dantemu, że „kiedy przyjdzie pora, wszystkiego się pan dowie”. Dante notuje po tym własny wniosek: „A nawet gdybym zapytał Faust, nie wiem, czy usłyszę odpowiedź, a gdybym usłyszał, nie umiałbym ocenić, czy to prawda.” ([[oczyszczenie|Oczyszczenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
 
+{{opracowanie
+W [[korozja-ego|Korozji E.G.O]] to ona rozpoznaje stan przeciwników i nazywa go pierwsza: „To Korozja E.G.O.”. Potem wyjaśnia dwa razy — najpierw Gregorowi, że „stan ten zżera samą istotę”, potem całej wyprawie, że to piętro „inaczej niż poprzednie, chyba nie służy wyłącznie do torturowania protez”, tylko „dobrowolnie wywołuje się u siebie Korozję”. Mówi to bez emocji, jak wykład, w którym najważniejsze jest rozróżnienie, nie ostrzeżenie ([[ego|E.G.O]]; [[korozja-ego|Korozja E.G.O]]).
+}}
+
 ## Relacje
 
 {{opracowanie

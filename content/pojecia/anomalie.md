@@ -60,6 +60,16 @@ W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nie
 - [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]], dwie wielkie Anomalie drugiego i trzeciego piętra.
 }}
 
+## Anomalie w lochu pod Calw
+
+{{opracowanie
+Loch pod [[calw|Calw]] nie jest filią L Corp., ale Anomalii mu nie brakuje. W zestawieniu etapu 3-22 pojawiają się cztery: [[czworonozna-bestia|Czworonożna Bestia]], jedyna w tym lochu istota bossowa (×2 w strefie zamkniętej szóstego sektora, łącznie pięć razy w czterech spotkaniach), oraz trzy Peccatula — [[peccatulum-luxuriae|Luxuriae]] w strefie więziennej czwartego sektora, [[peccatulum-superbiae|Superbiae]] obok niej, i [[peccatulum-irae|Irae]] w izolatkach dla skorodowanych. To ten sam ród istot, który kronika zna z Filii D-02, ale w innym miejscu i pod innym gospodarzem.
+}}}}
+
+{{opracowanie
+Różnica jest w tym, kto je trzyma. W Filii D-02 Anomalie zamknięto „razem z pracownikami”, a Faust mówiła, że na każdym piętrze „powinna rządzić jakaś Anomalia”. W Calw piętro dzieli się na dwie strefy: pierwsza to „miejsce, gdzie dobrowolnie wywołuje się u siebie Korozję”, druga — izolatki i strefa zamknięta — należy do istot, które nikogo nie słuchają. Inkwizycja sądzi ludzi, a z Anomaliami po prostu walczy ([[korozja-ego|Korozja E.G.O]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}}}
+
 ## Jądro Anomalii
 
 {{dostawa
@@ -152,3 +162,49 @@ Dante próbuje zamknąć [[anomalie|Anomalie]] w jednym zdaniu i przyznaje, że 
 {{model pewnosc=55 pytanie="Czy podział Anomalii na pięć klas obowiązuje także dziś?"
 Dante notuje go z zastrzeżeniem: „podobno” i „chyba”, a wiedzę o nim ma od [[yuri|Yuri]], która w L Corp. pracowała, zanim Skrzydło upadło. Skoro klasy przyznawano według ilości pozyskiwanej energii, a [[anomalie|Anomalie]] „nie umierają” i dalej dają energię, podział najpewniej przetrwał razem z nimi — ale opowieść nie pokazała dotąd żadnej Anomalii z przypisaną klasą ([[enkefalina|Enkefalina]]; [[skrzydla|Skrzydła]]).
 }}
+## Potwory
+
+{{opracowanie
+Dante odkrywa w notatkach, że jego własna klasyfikacja była zbyt wąska: „Myślałem, że wszystkie potwory to Anomalie albo Zniekształcenia, ale wygląda na to, że to wśród potworów są Anomalie. To może potwory to szersza kategoria?”. Odwrócenie jest istotne — nie „Anomalia to rodzaj potwora”, tylko „potwór to szersza kategoria, w której Anomalia jest jednym z przypadków”. Odpowiedzi nie ma, jest tylko pytanie zapisane pytajnikiem ([[anomalie|Anomalie]]; [[ego|E.G.O]]).
+}}}}
+
+{{opracowanie
+Przykład, który Dante podaje, jest przyziemny: „Agresywne i groźne stworzenia, takie jak śmieciokraby, to podobno typowy przykład potworów, które nie są Anomaliami”. To stworzenia, o których „nie widuje się ich zbyt często, ale tu i ówdzie w Mieście pojawiają się podobno jak w strasznych opowieściach czy legendach” — czyli funkcjonują jak folklor, nie jak zagrożenie ze skanera. Lokalizacja jest podwójna i to ona psuje klasyfikację: „Na Peryferiach i na Wielkim Jeziorze jest ich podobno mnóstwo… Czyli potwory są i w Mieście, i poza nim; nie wiem, jak to sklasyfikować” ([[miasto-i-gniazda|Miasto i Gniazda]]).
+}}}}
+
+{{model pewnosc=50 pytanie="Czy „potwór” to kategoria biologiczna, czy potoczna?"
+Dante słyszy to słowo od innych i od razu próbuje je usystematyzować, ale jego jedyny przykład — śmieciokraby — jest opisany językiem legend, nie taksonomii. Możliwe więc, że „potwór” nie jest terminem świata, tylko słowem, którym ludzie Miasta nazywają wszystko, czego nie umieją nazwać — a Anomalia to podzbiór, który ktoś kiedyś sklasyfikował. Kronika nie mówi, kto miałby tego dokonać ([[anomalie|Anomalie]]; [[technologia|Technologia]]).
+}}}}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.5.30
+
+- Myślałem, że wszystkie potwory to Anomalie albo Zniekształcenia, ale wygląda na to, że to wśród potworów są Anomalie. To może potwory to szersza kategoria?
+
+- Agresywne i groźne stworzenia, takie jak śmieciokraby, to podobno typowy przykład potworów, które nie są Anomaliami.
+
+- Nie widuje się ich zbyt często, ale tu i ówdzie w Mieście pojawiają się podobno jak w strasznych opowieściach czy legendach.
+
+- Na Peryferiach i na Wielkim Jeziorze jest ich podobno mnóstwo…
+
+- Czyli potwory są i w Mieście, i poza nim; nie wiem, jak to sklasyfikować.
+:::
+}}
+## Peryferia
+
+
+
+{{opracowanie
+Wpis jest starszy niż notatka o potworach i to on ją zapowiada: Dante słyszał, że „na Peryferiach są podobno potwory”, i rozumował tak samo jak później przy śmieciokrabach — „skoro nawet Ishmael i Outis, które spotkały już Anomalie, mówią o potworach, to chyba istnieje tam coś innego niż Anomalie”. Definicja Peryferii jest przy tym czysto kartograficzna: „Przestrzeń poza obszarem, na którym na mapie rozmieszczone są Gniazda, nazywa się podobno Peryferiami”. To nie kraina, tylko to, co zostaje poza mapą ([[miasto-i-gniazda|Miasto i Gniazda]]).
+}}}}
+
+{{opracowanie
+Dwa zdania na końcu są ważniejsze niż cała reszta wpisu. Pierwsze: „Filii Lobotomy poza Miastem raczej nie ma, więc chyba nie będziemy mieli powodu tam jechać” — czyli Peryferia są na razie miejscem, do którego się nie jedzie. Drugie: „…Przypomniałem sobie, że Ishmael mówiła, że Wielkie Jezioro to też część Peryferii”. W tym jednym zdaniu Peryferia przestają być tłem i stają się celem, który już gdzieś w planach istnieje ([[ishmael|Ishmael]]; Wielkie Jezioro).
+}}}}
+
+{{model pewnosc=50 pytanie="Czy „potwory” na Peryferiach to to samo, co śmieciokraby z notatki o potworach?"
+Dante łączy oba zapiski sam, ale tego nie rozstrzyga: w jednym mówi o „potworach innych niż Anomalie”, w drugim podaje śmieciokraby jako „typowy przykład potworów, które nie są Anomaliami”. Śmieciokraby występują jednak pod U Corp., na Wielkim Jeziorze — a Wielkie Jezioro „to też część Peryferii”. Związek jest więc prawdopodobny, ale oparty na geografii, nie na opisie ([[anomalie|Anomalie]]; Wielkie Jezioro).
+}}}}

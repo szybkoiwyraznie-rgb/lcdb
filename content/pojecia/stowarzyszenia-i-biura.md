@@ -30,3 +30,49 @@ Kronika zna też Stowarzyszenie Seven: w Południowej Sekcji 6 obowiązuje zasad
 {{model pewnosc=70 pytanie="Czy Stowarzyszenie Hana stoi ponad wszystkimi pozostałymi Stowarzyszeniami Miasta?"
 Hasło stawia Hanę w miejscu, którego nie zajmuje żadna inna nazwa w kronice: „ich osią jest Stowarzyszenie Hana, które nadzoruje wszystkich Fikserów”. „Oś” i „wszystkich” mówią o jednej organizacji nad całym porządkiem, a nie o jeszcze jednym stowarzyszeniu obok [[stowarzyszenie-seven|Seven]]. Opowieść nie pokazuje jednak nikogo z Hany ani nie mówi, kto w niej stoi, więc wniosek trzyma się jednego zdania ze spisanych objaśnień.
 }}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+## Biura
+
+### Zapiski #1 - 984.4.28
+
+- Chyba tak nazywa się wszystkie firmy czy przedsiębiorstwa (albo zakłady?) zakładane przez Fikserów.
+
+- Nawet jeśli nie otwiera się porządnej firmy, żeby pracować jako Fikser, trzeba podobno albo gdzieś należeć, albo założyć jednoosobowe biuro.
+
+### Zapiski #2 - 984.4.29
+
+- Biura też bywają chyba różnego rodzaju.
+
+- Kiedy przypominam sobie Zaułki Dystryktu 4 (teren D Corp.), biuro, do którego należały poznane tam Yuri i Aya, było chyba najpospolitszym rodzajem biura Fikserów.
+
+- Tak czy inaczej, Fikserzy, biura i Stowarzyszenia działają podobnie: za pieniądze załatwiają to, czego chce zleceniodawca.
+
+### Zapiski #3 - 984.5.26
+
+- Tak jak przypuszczałem, Fikserzy oprócz Stowarzyszeń należą też do biur. Biura, podobnie jak sami Fikserzy, mają chyba różne specjalizacje.
+
+## Stowarzyszenia
+
+### Zapiski #1 - 984.4.27
+
+- Chyba tak nazywa się duże organizacje, które zarządzają Fikserami.
+
+- Może dlatego, że Fikserzy pracują tak swobodnie i przy tak różnych zleceniach, każde Stowarzyszenie ma chyba ściśle określoną specjalizację.
+
+Jest ich podobno całkiem sporo… Kilka spotkałem nawet w Tożsamościach Grzeszników i w lustrzanych światach.
+
+- Największa różnica w porównaniu ze zwykłymi Fikserami: członkowie Stowarzyszeń chyba nie mogą sami wybierać, czym się zajmą.
+:::
+}}
+
+{{opracowanie
+Zapiski z 984.4.27–984.5.26 domykają to, co wcześniej było domysłem [[dante|Dantego]]. Biuro to „wszystkie firmy czy przedsiębiorstwa (albo zakłady?) zakładane przez Fikserów” — i żeby pracować jako Fikser, „trzeba podobno albo gdzieś należeć, albo założyć jednoosobowe biuro”. W Zaułkach [[dystrykt-4|Dystryktu 4]] (teren [[d-corp|D Corp.]]) biuro [[yuri|Yuri]] i [[aya|Aya]] okazało się „najpospolitszym rodzajem biura Fikserów”, a cała trójka — Fikserzy, biura i Stowarzyszenia — „działa podobnie: za pieniądze załatwiają to, czego chce zleceniodawca” ([[fikserzy|Fikserzy]]).
+}}
+
+{{opracowanie
+O Stowarzyszeniach notatka mówi to, czego nie mówi żadna scena: to „duże organizacje, które zarządzają Fikserami”, a każde ma „chyba ściśle określoną specjalizację”, bo Fikserzy „pracują tak swobodnie i przy tak różnych zleceniach”. Dante zauważa przy tym własną perspektywę: „Kilka spotkałem nawet w Tożsamościach Grzeszników i w lustrzanych światach” — i wyciąga z tego jedyną różnicę, która je odróżnia od biur: „członkowie Stowarzyszeń chyba nie mogą sami wybierać, czym się zajmą” ([[lustro|Lustro]]; [[stowarzyszenie-seven|Stowarzyszenie Seven]]).
+}}

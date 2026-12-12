@@ -242,3 +242,7 @@ Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwi
 {{model
 Ishmael przedstawia się w autobusie niemal tym samym zdaniem: „Mówcie mi Ishmael”. Uwaga akt, że „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie”, przywołuje rejs, o którym opowiada narrator Melville’a.
 }}
+
+{{opracowanie
+W [[korozja-ego|Korozji E.G.O]] przyznaje rzecz, której nie mówiła wcześniej nigdy: korozja jej się zdarzała. „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Mówi to spokojnie, jak o rzeczy znanej, i to właśnie ten spokój jest najdziwniejszy — w lochu pełnym ludzi, którzy dali się zjeść własnemu E.G.O, Ishmael opowiada o tym jak o zmęczeniu ([[ego|E.G.O]]).
+}}

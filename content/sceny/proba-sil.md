@@ -45,7 +45,6 @@ Dziwnie było patrzeć, jak siedzą cicho, inaczej niż zwykle, jakby ktoś utar
 :::
 }
 
-{{dostawa
 ### Dwie postawy
 
 :::zapis

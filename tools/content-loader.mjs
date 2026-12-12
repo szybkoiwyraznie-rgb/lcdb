@@ -21,6 +21,7 @@ export const KATALOGI = [
   ['konteksty', 'kontekst'],
   ['pojecia', 'pojecie'],
   ['tozsamosci', 'tozsamosc'],
+  ['ego', 'ego'],
   ['przeciwnicy', 'przeciwnik'],
   ['anomalie', 'anomalia'],
 ];

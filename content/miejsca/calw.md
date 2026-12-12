@@ -46,3 +46,17 @@ Dopiero po walce miasteczko mówi, czym było, zanim je oczyszczono. [[sinclair|
 {{opracowanie
 Miasteczko leży w Gnieździe [[k-corp|K Corp.]], w [[dystrykt-11|Dystrykcie 11]] — tam też wiedzie leśna droga, którą autobus wjeżdża między drzewa. Sam K Corp. nie jest gospodarzem Calw: miasto ma własne bramy, a spokój pilnują dopiero oddziały, które stanęły na drodze ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]).
 }}
+
+## Dom Sinclaira
+
+{{opracowanie
+Dom stoi w Calw i ma piwnicę, której nie zna nawet jego właścicielka: „Kromer zaprowadziła mnie do wąskiego szybu wentylacyjnego w piwnicy. Długo czołgaliśmy się szybem, aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury”. To ten sam dom, w którym „co rano jemy razem śniadanie” — i to jest cała różnica między rajem a wejściem do podziemia: kilka metrów i jedna ściana ([[szyb-wentylacyjny|Szyb wentylacyjny]]; [[klasa|Klasa]]).
+}}}}
+
+{{opracowanie
+Wigilia kończy się w tym samym miejscu, ale już bez domu. „Zwykle już przy bramie powinienem był usłyszeć robota-psa, który zawsze witał mnie szczekaniem, ale dom tonął w cichej nocy”. Potem „raj, który obrócił się w ruinę”: ciała na podłodze, „odłamki maszyn, krew i strzępy ciała wylatują w powietrze i spadają z powrotem na podłogę”. Calw przestaje być miasteczkiem, a staje się sceną zbrodni, którą Dante ogląda dopiero po fakcie ([[wigilia|Wigilia]]; [[swieta-noc|Święta noc]]).
+}}}}
+
+{{model pewnosc=50 pytanie="Czy piwnica Sinclaira jest tym samym miejscem, które widzimy w lochu pod Calw?"
+Kronika zestawia dwa zejścia pod ziemię: szyb wentylacyjny w domu i „Plac obrzędów” na trzecim piętrze lochu. Oba są pod Calw, oba prowadzą do Inkwizycji, oba mają „ciemny, gryzący zapach”. Ale tekst nie mówi, czy to jedno miejsce, czy dwa różne — a różnica jest istotna, bo gdyby to była ta sama piwnica, Kromer weszła do lochu przez dom Sinclaira ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]; [[filia-k-02|Filia K-02]]).
+}}

@@ -121,22 +121,3 @@ Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 
 {{opracowanie
 Notatka zapisuje zawód tak, jak Dante go widzi: „Coś w rodzaju wolnych strzelców”, „To świat, który kręci się wyłącznie wokół pieniędzy. Choć trudno mi zaręczyć, że nie ma Fikserów, którzy działają inaczej… (Chyba?)” — i puentuje o lustrze: „czy rozmowę z Tożsamością z Lustra można uznać za spotkanie?” ([[lustro|Lustro]]; [[tozsamosci|Tożsamości]]).
 }}
-
-
-## W notatkach Dantego
-
-{{dostawa
-:::zapis
-### Zapiski #2 - 984.5.3
-
-- Z rozmów z kilkoma Tożsamościami związanymi z Fikserami wynika, że nie każdy, kto chce, może nim zostać: jest coś w rodzaju egzaminu na licencję.
-
-- Fikserów dzieli się chyba według stopni. 9. stopień jest najniższy, a 1. najwyższy…
-
-- Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.
-:::
-}}
-
-{{opracowanie
-Dalsze zapiski potwierdzają hierarchię stopni: „nie każdy, kto chce, może nim zostać: jest coś w rodzaju egzaminu na licencję”, „9. stopień jest najniższy, a 1. najwyższy…” — a na szczycie zostaje ranga osobna: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.” ([[vergilius|Vergilius]]; [[fikserzy|Fikserzy]]).
-}}

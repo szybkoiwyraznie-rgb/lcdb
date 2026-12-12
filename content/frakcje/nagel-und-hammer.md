@@ -61,14 +61,8 @@ Stopień zdobywa się pobożnością, nie sprawnością. [[rodion|Rodion]] w Św
 
 ## Druga fala
 
-{{dostawa
-:::zapis
-**Inkwizytor** (*Nagel und Hammer*): Jesteśmy Inkwizytorami. Gwoździem, który przebija bezbożnych, i młotem, który biciem poskramia grzech.
-:::
-}}
-
 {{opracowanie
-Po pierwszym starciu pod [[calw|Calw]] formacja nie znika — w etapie 3-11 na drogę wychodzi druga fala, w której obok [[usluzny-inkwizytor-n-corp|Usłużnego Inkwizytora]] walczy [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]] Stopnie noszą tu nazwy posłuszeństwa, nie broni: posłuszny idzie za usłużnym, a różni ich miejsce w szyku ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+W etapie 3-11 formacja wraca, ale nie przez nowe hasło — przez nowe stopnie. Na drodze stają [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]] i [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]], a nazwy mówią o posłuszeństwie, nie o broni: posłuszny idzie za usłużnym, a różni ich miejsce w szyku. Żaden z nich nie wygłasza w tym etapie kwestii o Gwoździu i Młocie — ta należy do pierwszego starcia ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
 }}
 
 {{opracowanie

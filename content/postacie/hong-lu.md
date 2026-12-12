@@ -129,3 +129,7 @@ W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułowa�
 {{model
 Hong Lu (紅樓) to *czerwony pawilon* z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
 }}
+
+{{opracowanie
+W [[filia-k-02|Filii K-02]] pada zdanie, które zmienia bieg sceny. Gdy ranna [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, wszyscy wahają się, co powiedzieć — a „…Tak, żyje” mówi cicho właśnie Hong Lu. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”, a Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”. To jedyne miejsce w Canto III, w którym Hong Lu kłamie, i opowieść nie mówi, czy zrobił to z litości, czy dlatego, że nie umiał inaczej ([[lcc|LCC]]).
+}}

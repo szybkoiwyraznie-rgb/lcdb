@@ -27,4 +27,4 @@ Do tej pory ten przypadek obsługiwał ADR 0019 p. 6 (etap zapisany w `etapy_bez
 
 - ADR 0008, 0019 (p. 6), 0026 — obowiązują bez zmian; ta decyzja mówi, jak czytać dostawę, a nie jak zmieniać bramy.
 - ADR 0034 — zakres zawężony do materiału fabularnego (p. 6 wyżej).
-- `docs/guides/PRZEPLYW_SCENY.md` krok 8, `rozgrywka/README.md`, `docs/LESSONS.md` 2.31.
+- `docs/guides/PRZEPLYW_SCENY.md` krok 1 (zestawienia przeciwników) i krok 7, `rozgrywka/README.md`, `docs/LESSONS.md` 2.31.

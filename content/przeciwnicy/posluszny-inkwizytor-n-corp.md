@@ -26,4 +26,7 @@ Walka pokazuje, że imię stopnia mówi o posłuszeństwie, nie o sile. Posłusz
 {{opracowanie
 - Etap 3-11, druga fala — dwa egzemplarze obok dwóch Usłużnych; pod [[calw|bramami Calw]] oddział Inkwizycji nie kończy się na pierwszym starciu ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
 - Zestawienie podaje go też na dalszych etapach Canto III — od etapu 3-12 wchodzi w skład trzeciej fali jako wsparcie.
+- Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 2, „Zamknięta modlitewnia”) — Spotkanie 16: ×1, w fali razem z [[usluzny-inkwizytor-n-corp|Usłużnym]] i [[inkwizytor-sadysta-n-corp|sadystą]]. Po raz pierwszy w kronice Posłuszny staje bez wsparcia i bez trzeciej fali za plecami ([[n-corp|N Corp.]]).
+- Etap 3-22, drugie piętro: Spotkanie 23 (sektor 8, „Wnętrze kościoła”) — ×1, poziom 27, razem z [[rozradowany-inkwizytor-n-corp|rozradowanym]] i [[usluzny-inkwizytor-n-corp|Usłużnym]]. Fala stoi tuż przed Obrzędem ostatecznym przy Bramie 3 ([[n-corp|N Corp.]]).
+
 }}

@@ -5,6 +5,7 @@ tytul: Południowa Sekcja 4 Stowarzyszenia Seven
 grzesznik: heathcliff
 frakcje: [stowarzyszenie-seven]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-06-119-poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff-tozsamosc.md
 streszczenie: "Tożsamość Heathcliffa — Południowa Sekcja 4 Stowarzyszenia Seven: profiler bez szkół, który zgaduje sprawców „na czuja” — „jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.” Ciosy nazywają rzemiosło: Intuicja, Domknięcie sprawy, Analiza dowodów z miejsca; zdolności Instynktowne rozszyfrowanie i Łączenie poszlak."
 pojecia: [tozsamosci, stowarzyszenia-i-biura]

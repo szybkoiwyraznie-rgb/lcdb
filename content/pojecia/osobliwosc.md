@@ -44,3 +44,35 @@ W etapie 3-6 ochrona punktu kontrolnego pokazuje, jak Osobliwość działa w pra
 {{model pewnosc=60 pytanie="Po co K Corp. handluje leczeniem, jeśli jego Osobliwość sama leczy pracowników?"
 Pociski HP trafiają najpierw do ochrony Skrzydła, ale jednostki noszą nazwy od płytek krwi i białych krwinek, a hala odpraw przesiewa ludzi z Zaułków za szklaną ścianą — jakby leczenie było towarem, a dostęp do niego przepustką. Opowieść pokazała dotąd tylko jedną stronę Osobliwości: tę, która trzyma przy życiu ludzi Skrzydła. Nie mówi jeszcze nic o cenie, jaką płaci ktoś spoza Gniazda ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
 }}
+
+## W notatkach Dantego
+
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.5.2
+
+- W skrócie: jakaś niesamowita technologia, którą dysponuje Skrzydło.
+
+- Ciekawiło mnie, czym różni się od zwykłej technologii Miasta…
+
+Chyba najlepiej uznać ją za technologię na wyłączność, z której może korzystać tylko dane Skrzydło.
+
+### Zapiski #2 - 984.5.4
+
+- Ich cechą jest chyba też to, że trudno je wyjaśnić logiką czy fizyką klasyczną; człowiek tylko się zastanawia: jak to w ogóle działa?
+
+Faust mówi, że w moim obecnym stanie nie ma potrzeby na siłę tego rozumieć, ale…
+
+Mięso, które z chlupotem odrasta na uciętej ręce, i szczęście, które rośnie od przyklejenia naklejki, to chyba nie są zjawiska, nad którymi można przejść do porządku dziennego.
+
+- …Chwila, to moja głowa też jest Osobliwością?
+:::
+}}
+
+{{opracowanie
+Zapiska domyka definicję, która w karcie wisiała od Canto I: Osobliwość to „technologia na wyłączność, z której może korzystać tylko dane Skrzydło”. Dante próbuje ją odróżnić od zwykłej technologii Miasta i przyznaje, że „trudno je wyjaśnić logiką czy fizyką klasyczną; człowiek tylko się zastanawia: jak to w ogóle działa?”. Przykłady, które podaje, są wybrane celowo: „Mięso, które z chlupotem odrasta na uciętej ręce, i szczęście, które rośnie od przyklejenia naklejki” ([[skrzydla|Skrzydła]]; [[technologia|Technologia]]).
+}}
+
+{{opracowanie
+Ostatnie zdanie jest najlepsze: „…Chwila, to moja głowa też jest Osobliwością?”. Dante po raz pierwszy łączy dwa fakty, które znał osobno — że Osobliwość jest technologią Skrzydła i że jego własna głowa nie działa jak nic, co zna. Odpowiedzi nie ma; Faust mówi tylko, że „w moim obecnym stanie nie ma potrzeby na siłę tego rozumieć” ([[zegarowa-glowa|Zegarowa głowa]]; [[faust|Faust]]).
+}}

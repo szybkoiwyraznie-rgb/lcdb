@@ -7,24 +7,7 @@ import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
 import {
   dajDane, listaRozdzialow, wszystkieSceny, ostatniaScena, wszystkieHipotezy, sortujHipotezyLifo,
 } from './data.js';
-import { odmiana, nazwaTypu } from './render.js';
-
-const KAFLE_DZIALOW = [
-  { typ: 'rozdzial', opis: 'Pieśni, interludia i krótkie opowieści z drogi przez Miasto' },
-  { typ: 'epizod', opis: 'Kolejne przystanki i zamknięte etapy podróży' },
-  { typ: 'scena', opis: 'Dosłowne rozmowy, zdarzenia i ich odczytanie' },
-  { typ: 'watek', opis: 'Pytania, obietnice i tajemnice biegnące przez rozdziały' },
-  { typ: 'grzesznicy', href: '#/grzesznicy', tytul: 'Grzesznicy', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
-  { typ: 'tozsamosc', opis: 'Możliwości z lustrzanych światów, które Grzesznicy przybierają' },
-  { typ: 'postac', opis: 'Przewodnicy, Fikserzy i mieszkańcy Miasta' },
-  { typ: 'frakcja', opis: 'Skrzydła, stowarzyszenia Fikserów, biura i syndykaty' },
-  { typ: 'przeciwnik', opis: 'Chuligani, żołnierze i wszyscy, z którymi Grzesznicy stanęli do walki' },
-  { typ: 'anomalia', opis: 'Istoty z filii L Corp., każda z własnym imieniem i naturą' },
-  { typ: 'dzielnica', opis: 'Dzielnice Miasta, Gniazda, Zaułki i pogranicze' },
-  { typ: 'miejsce', opis: 'Autobus, filie, warsztaty i zaułki poznane po drodze' },
-  { typ: 'kontekst', opis: 'Dzieła literackie, mity i idee odbite w opowieści' },
-  { typ: 'pojecie', opis: 'Zjawiska, osobliwości i prawa rządzące Miastem' },
-];
+import { MENU, odmiana } from './render.js';
 
 export function renderHome() {
   const dane = dajDane();
@@ -51,23 +34,25 @@ export function renderHome() {
   </form>
 </section>`;
 
+  // Kafle i górna belka biorą ten sam zestaw linków z MENU — na stronie głównej nie ma belki,
+  // więc kafle muszą pokryć wszystkie działy. Liczba przy kaflu to pozycje w dziale.
+  const liczbaDla = (typ) => {
+    if (typ === 'hipotezy') return wszystkieHipotezy().length;
+    if (typ === 'tagi') return Object.keys(dane.tagi ?? {}).length;
+    // Chronologia to widok całej osi czasu, nie dział z własnymi kartami — liczy opowiedziane sceny.
+    if (typ === 'chronologia') return st.scena ?? 0;
+    if (typ === 'grzesznicy') return st.grzesznik ?? 0;
+    // Grzesznicy mają własny dział (ADR 0023), więc kafel postaci liczy pozostałych.
+    if (typ === 'postac') return (st.postac ?? 0) - (st.grzesznik ?? 0);
+    return st[typ] ?? 0;
+  };
   const kafle = `<section class="sekcja-home" aria-label="Działy kroniki">
   <div class="siatka-kafli">
-    ${KAFLE_DZIALOW.map(({ typ, opis, href, tytul }) => {
-      // Grzesznicy mają własny dział (ADR 0023), więc kafel postaci liczy pozostałych.
-      const ile = typ === 'postac' ? (st.postac ?? 0) - (st.grzesznik ?? 0) : (typ === 'grzesznicy' ? st.grzesznik ?? 0 : st[typ] ?? 0);
-      const odm = tytul ?? nazwaTypu(typ, true);
-      return `<a class="kafel kafel-${typ}" href="${href ?? hrefListy(typ)}">
-        <span class="kafel-liczba">${ile}</span>
-        <strong class="kafel-tytul">${escapeHtml(odm)}</strong>
+    ${MENU.map(({ href, etykieta, typ, opis }) => `<a class="kafel kafel-${typ}" href="${href}">
+        <span class="kafel-liczba">${liczbaDla(typ)}</span>
+        <strong class="kafel-tytul">${escapeHtml(etykieta)}</strong>
         <span class="kafel-opis">${escapeHtml(opis)}</span>
-      </a>`;
-    }).join('\n    ')}
-    <a class="kafel kafel-hipotezy" href="#/hipotezy">
-      <span class="kafel-liczba">${wszystkieHipotezy().length}</span>
-      <strong class="kafel-tytul">Interpretacje</strong>
-      <span class="kafel-opis">Odczytania i przypuszczenia opatrzone miarą pewności</span>
-    </a>
+      </a>`).join('\n    ')}
   </div>
 </section>`;
 

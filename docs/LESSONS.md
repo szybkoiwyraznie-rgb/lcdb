@@ -298,3 +298,21 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Pokusa, której trzeba unikać:** podmienić stary blok po cichu. To interpretacja z hipotezą i pewnością — należy jej się `interpretacje:` (ADR 0007), a stary tekst zostaje w zwijanym *Poprzednia wersja*.
 - **Co faktycznie się zmieniło:** mechanizm (światło → splajtowanie → wieża → zasypanie filii) jest teraz znany, ale data i przyczyna nie. Pewność rośnie ostrożnie (60 → 70), bo Dante powtarza cudze opowieści („ponoć”, „mówią”), a nie widział żadnego z tych zdarzeń.
 - **Wniosek:** nowa notatka może **zawęzić** hipotezę bez jej rozstrzygania. Zawężenie też jest zmianą interpretacji i wymaga wpisu w `interpretacje:`, nawet gdy brzmienie sekcji prawie się nie zmienia.
+
+## 2.36. Historia Tożsamości to nie scena Canto — trzy kategorie materiału wyglądają podobnie
+
+- **Objaw (LC_3_22, 2026-12-10).** Fabułę Tożsamości Faust i Yi Sanga (odpowiednio: dowodzenie ochroną z terminala, nauka kolegi z Sekcji) zapisałem jako sceny Canto III — z numerami `3-22b` i `3-20b`, wpisem w `sceny:` epizodu i w `postep.json`. Właściciel: „Wstawiłeś historię Tożsamości Faust do fabuły Canto III. Jaki to ma związek???”.
+- **Dlaczego to trudne do zauważenia:** materiał o Tożsamości przychodzi w trzech rodzajach o podobnej formie (dialog z narracją, wypowiedzi mówiących postaci) i tylko jeden z nich jest fabułą rozdziału. Blok historii ma nagłówek `## <Tożsamość>: historia <postać>` i wygląda jak każda inna scenka z archiwum.
+- **Rozstrzygnięcie:** czy w bloku dzieje się coś, co zmienia bieg wyprawy (autobus, trasa, decyzje Grzeszników)? Jeśli nie — to materiał Tożsamości, nie scena. Fabuła Tożsamości idzie do sekcji `## Historia` karty Tożsamości i **nigdy** nie dostaje numeru etapu ani wpisu w `postep.json` (ADR 0038).
+- **Drugi objaw tej samej pomyłki:** archiwum etapu zawierające wyłącznie fabułę Tożsamości (LC_3_20/3_21). Wtedy nie ma czego wpisać jako scenę etapu — cały blok jest materiałem Tożsamości, a etap nie ma fabuły (ADR 0037).
+- **Trzy kategorie i ich miejsca:** (a) ciosy i nazwy → `## Opis`, bez tabel i liczb (ADR 0022 p. 7); (b) odzywki → `## Słowa`; (c) fabuła Tożsamości → `## Historia`.
+- **Wniosek:** nowy materiał o Tożsamości dziel **przed** zapisem, nie po. Zły podział kosztuje przenumerowanie scen, wpis w `postep.json` i przepinanie odwołań w kartach frakcji.
+
+## 2.37. Rozwijane menu: szczelina pod przyciskiem zjada kliknięcia
+
+- **Objaw (2026-12-10).** Po grupowaniu belki w rozwijane menu (ADR 0040) właściciel zgłosił: „jak najeżdżam np. na Ludzie albo na Zagrożenia to rozwija mi się dane menu, ale jak zjeżdżam niżej, żeby kliknąć w konkretną opcję to menu znika”.
+- **Przyczyna.** Panel miał `top: calc(100% + 0.35rem)`. Ten odstęp to **puste miejsce, które nie należy do grupy** — kursor wjeżdżał w nie, `:hover` grupy przestawał działać i panel znikał, zanim kursor dotarł do listy.
+- **Naprawa.** Panel przylega (`top: 100%`), a odstęp wizualny robi `margin-top` plus przezroczysty `::before` nad marginesem, który łapie kursor jako część grupy.
+- **Drugi błąd, ukryty za pierwszym.** Gdy panel otwierało samo `:hover`, klik w przycisk **nie mógł go zamknąć**: kursor stał nad grupą, więc `:hover` trzymał panel widoczny mimo usunięcia klasy. Naprawa: `:not(.zamknieta):hover` i `:not(.zamknieta):focus-within` — świadome zamknięcie ma pierwszeństwo, a `zamknieta` zdejmuje `mouseout` po opuszczeniu grupy.
+- **Trzeci błąd przy okazji.** Nasłuchy `document.addEventListener` dopinane w funkcji odświeżania mnożyły się z każdą nawigacją. Delegacja zdarzeń należy do jednorazowej inicjalizacji, nigdy do pętli renderowania.
+- **Wniosek:** przy każdym menu rozwijanym sprawdź trzy rzeczy — czy między przyciskiem a panelem nie ma martwej szczeliny, czy zamknięcie klikiem wygrywa z `:hover`/`:focus-within` i czy nasłuchy nie są dopinane w pętli.

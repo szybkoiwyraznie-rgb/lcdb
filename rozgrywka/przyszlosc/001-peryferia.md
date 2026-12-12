@@ -6,7 +6,9 @@ zrodlo: "LC_3_4-5 — Notatki Dantego (archiwum 124 wycofane w całości do tego
 data_w_opowiesci: "984.5.29"
 powod: "Wyprawa stoi na punkcie kontrolnym K Corp. w Dystrykcie 11; opowieść nie wyszła jeszcze z Miasta ani nie nazwała Peryferii."
 warunek: "Scena albo zapis pokazują Peryferia, wyprawę poza Miastem albo potwory inne niż Anomalie."
-stan: czeka
+stan: wypuszczone
+karta: anomalie
+wypuszczono: 2026-12-12
 utworzono: 2026-12-07
 ---
 
@@ -26,4 +28,4 @@ utworzono: 2026-12-07
 
 ## Notatka
 
-Dante notuje, że poza obszarem Gniazd leżą Peryferia, że są tam „potwory” inne niż Anomalie i że Wielkie Jezioro też do nich należy. Notatka łączy ten wpis z wpisem o Wielkim Jeziorze — wypuszczaj je razem, bo drugi odsyła do pierwszego.
+Wypuszczono 2026-12-12: notatki 3-22g (984.5.30) spełniły warunek po stronie zapisu — Dante pisze tam wprost o „potworach, które nie są Anomaliami” (śmieciokraby) i o tym, że „na Peryferiach i na Wielkim Jeziorze jest ich podobno mnóstwo”. Karta [[anomalie]] cytuje teraz cały wpis. Wpis 002 (Wielkie Jezioro) i 008 (U Corp.) czekają dalej — opowieść nie wyszła jeszcze z Miasta.

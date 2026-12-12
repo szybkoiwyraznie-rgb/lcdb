@@ -5,6 +5,7 @@ tytul: Południowa Sekcja 6 Stowarzyszenia Liu
 grzesznik: gregor
 frakcje: [stowarzyszenie-liu]
 kolejnosc: 2
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-09-150-poludniowa-sekcja-6-stowarzyszenia-liu-gregor-tozsamosc.md
 streszczenie: "Gregor jako Fikser Południowej Sekcji 6 Stowarzyszenia Liu: Pchnięcie w jeden punkt, Nawała i Doskonały cios dłonią nakładają Oparzenie, a pięść zapala się sama. Historia pokazuje, jak bije ośmiu młodziaków, którzy nazwali go starym kurduplem."
 pojecia: [tozsamosci, fikserzy]

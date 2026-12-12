@@ -54,6 +54,32 @@ Notatka z 984.4.28 mówi to, czego wcześniej nie powiedziała żadna scena: Enk
 Skala robi z Enkefaliny towar, nie paliwo: firma „eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto”, więc [[mephistopheles|Mephistopheles]] je dziś to, czym kiedyś stało całe Miasto. Dante notuje przy tym wniosek, który tłumaczy, dlaczego po upadku L Corp. Enkefaliny brakuje: eksport się skończył, a źródło — izolatki z Anomaliami — zostało zasypane ([[skrzydla|Skrzydła]]; [[biale-noce-i-ciemne-dni|Białe Noce i Ciemne Dni]]).
 }}
 
+{{dostawa
+:::zapis
+### Zapiski #1 - 984.4.29
+
+- Chyba tak nazywa się fluorescencyjnie zielone paliwo, które produkowała Lobotomy Corporation.
+
+- W Mephistophelesie też jest urządzenie, które przerabia ludzi na Enkefalinę; tak chyba nazywa się płyn, który wypełnia rury.
+
+- Enkefalina nie musi zostawać w rurach: zależnie od naszego wyboru można ją przelać do czegoś wygodniejszego do przechowywania. Przede wszystkim do skrzynek i modułów.
+
+### Zapiski #2 - 984.5.1
+
+- Skrzynek na Enkefalinę używano chyba już w dawnym L Corp.: na spodzie niektórych wciąż widać logo L Corp.
+
+- Według ostrzeżenia na boku niektórzy podobno to wdychają, żeby mieć halucynacje… Co trzeba mieć w głowie, żeby coś takiego robić?
+:::
+}}
+
+{{opracowanie
+Zapiski domykają to, co w karcie było tylko domysłem. Enkefalina to „fluorescencyjnie zielone paliwo, które produkowała [[lobotomy-corporation|Lobotomy Corporation]]”, a w [[mephistopheles|Mephistophelesie]] jest „urządzenie, które przerabia ludzi na Enkefalinę” — i to ten płyn „wypełnia rury”. Dante notuje przy tym coś praktycznego: paliwo „nie musi zostawać w rurach”, można je przelać „do skrzynek i modułów”, a na spodzie niektórych skrzynek „wciąż widać logo L Corp.”, więc rozwiązanie jest starsze niż autobus ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles]]).
+}}
+
+{{opracowanie
+Drugi zapisek ma ostrzeżenie, które brzmi jak anegdota: „Według ostrzeżenia na boku niektórzy podobno to wdychają, żeby mieć halucynacje… Co trzeba mieć w głowie, żeby coś takiego robić?”. Dante nie komentuje tego dalej — ale to jedyne miejsce w kronice, gdzie Enkefalina jest czymś więcej niż paliwem: substancją, po którą ktoś sięga świadomie ([[glebia-jazni|Głębia jaźni]]).
+}}
+
 ## Z ciała
 
 {{opracowanie

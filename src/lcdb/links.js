@@ -54,6 +54,7 @@ export const TRASY = {
   kontekst: 'kontekst',
   pojecie: 'pojecie',
   tozsamosc: 'tozsamosc',
+  ego: 'ego',
   przeciwnik: 'przeciwnik',
   anomalia: 'anomalia',
 };
@@ -71,6 +72,7 @@ export const LISTY = {
   kontekst: 'konteksty',
   pojecie: 'pojecia',
   tozsamosc: 'tozsamosci',
+  ego: 'ego',
   przeciwnik: 'przeciwnicy',
   anomalia: 'anomalie',
 };

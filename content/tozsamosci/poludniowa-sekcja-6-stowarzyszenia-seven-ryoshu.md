@@ -5,6 +5,7 @@ tytul: Południowa Sekcja 6 Stowarzyszenia Seven
 grzesznik: ryoshu
 frakcje: [stowarzyszenie-seven]
 kolejnosc: 1
+przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-05-102-poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu-tozsamosc.md
 streszczenie: "Tożsamość Ryōshū — Południowa Sekcja 6 Stowarzyszenia Seven: „Ryōshū na każde pytanie odpowiadała chłodno”, bo „po prostu potrzebne jej było miejsce, gdzie mogłaby pomachać mieczem”. Wszystko, czego dotknęło ostrze, zostawało „obdarte, odcięte, poszatkowane, rozrzucone” — M.S.S.S…"
 pojecia: [tozsamosci, stowarzyszenia-i-biura]

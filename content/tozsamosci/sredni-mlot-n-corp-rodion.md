@@ -5,6 +5,7 @@ tytul: Średni Młot N Corp.
 grzesznik: rodion
 frakcje: [n-corp]
 kolejnosc: 2
+przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-07-130-sredni-mlot-n-corp-rodion-tozsamosc.md
 streszczenie: "Tożsamość Rodion — Średni Młot N Corp.: nawrócona ochrzczona, która w Głosie Dzierżącej znalazła ukojenie, a w Zaułkach rodzinnego miasta — heretyków do oczyszczenia. Młot, gwoździe i wyrok: „Odpokutuj śmiercią.”, „Zwycięstwo wiary.”"
 pojecia: [tozsamosci, dzierzaca, lustro]

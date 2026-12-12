@@ -22,6 +22,7 @@ const OPISY_LIST = {
   kontekst: 'Literackie, mitologiczne i filozoficzne echa słyszalne w historii.',
   pojecie: 'Zjawiska, Anomalie, osobliwości i pojęcia świata przedstawionego.',
   tozsamosc: 'Tożsamości, które przybierają Grzesznicy — każda na osobnej stronie, przy swoim Grzeszniku.',
+  ego: 'Przebudzenia Grzeszników — podstawowe E.G.O, po jednym na Grzesznika, z głosem, którym mówią w walce. Czym E.G.O jest w ogóle, opisuje <a href="#/pojecie/ego">karta pojęcia</a>.',
   przeciwnik: 'Wszyscy, z którymi Grzesznicy stanęli do walki, każdy na osobnej stronie: kim jest, jak walczy i gdzie go spotkali. Istoty z filii L Corp. mają <a href="#/anomalie">własny dział</a>.',
   anomalia: 'Anomalie i istoty z filii L Corp., z którymi walczyli Grzesznicy, każda na osobnej stronie. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
 };
@@ -36,12 +37,25 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
-  tozsamosc: [{ pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }],
+  tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
+  ego: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
   przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
+function numerGrzesznika(slug) {
+  const g = dajDane().strony[slug];
+  return g?.numer_grzesznika ?? 999;
+}
+
 function sortujListe(typ, elementy) {
   return [...elementy].sort((a, b) => {
+    // Tożsamości i E.G.O idą w kolejności Grzeszników, a w obrębie jednego Grzesznika — po `kolejnosc`.
+    if ((typ === 'tozsamosc' || typ === 'ego') && a.grzesznik !== b.grzesznik) {
+      return numerGrzesznika(a.grzesznik) - numerGrzesznika(b.grzesznik);
+    }
+    if (typ === 'ego' && a.grzesznik === b.grzesznik) {
+      return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
+    }
     if (typ === 'scena') return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
     if (typ === 'rozdzial') return (a.numer ?? 0) - (b.numer ?? 0);
     if (typ === 'epizod') {
@@ -63,6 +77,23 @@ function sortujListe(typ, elementy) {
   });
 }
 
+/**
+ * Kolejność przypisań na pasku filtra: Standard (podstawa, dostępna od początku) przed
+ * sezonami, a sezony po numerze. Wszystko inne — na końcu, alfabetycznie.
+ */
+function porownajPrzypisanie(a, b) {
+  const ranga = (w) => {
+    const t = String(w);
+    if (t === 'Standard') return [0, 0, t];
+    const m = t.match(/^Season\s+(\d+)/);
+    if (m) return [1, Number(m[1]), t];
+    return [2, 0, t];
+  };
+  const [ga, na, ta] = ranga(a);
+  const [gb, nb, tb] = ranga(b);
+  return ga - gb || na - nb || ta.localeCompare(tb, 'pl');
+}
+
 function pasekFiltrow(typ, wszystkie, zapytanie) {
   const definicje = POLA_FILTRU[typ] ?? [];
   if (definicje.length === 0 || wszystkie.length < 2) return '';
@@ -73,8 +104,15 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
     const wartosci = [...new Set(wszystkie.flatMap((s) => {
       const w = s[pole];
       return Array.isArray(w) ? w : [w];
-    }).filter(Boolean))];
-    if (wartosci.length < 2) continue;
+    }).filter(Boolean))]
+      .sort((a, b) => {
+        if (pole === 'przypisanie') return porownajPrzypisanie(a, b);
+        // Grzesznicy w kolejności z karty, nie alfabetycznie — tak jak w dziale Grzeszników.
+        if (pole === 'grzesznik') return numerGrzesznika(a) - numerGrzesznika(b);
+        return String(a).localeCompare(String(b), 'pl');
+      });
+    // Przypisanie pokazujemy nawet przy jednej wartości: filtr, który znika, wygląda jak brak filtra.
+    if (wartosci.length < 2 && pole !== 'przypisanie') continue;
     const aktywna = zapytanie[pole] ?? '';
     const linkWszystkie = hrefListy(typ);
     const przyciski = [
@@ -95,6 +133,9 @@ function podtytulKarty(strona) {
   const czesci = [];
   if (strona.numer_grzesznika !== undefined) czesci.push(`Grzesznik nr ${strona.numer_grzesznika}`);
   if (strona.typ === 'tozsamosc' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
+  if (strona.typ === 'tozsamosc' && strona.przypisanie) czesci.push(strona.przypisanie);
+  if (strona.typ === 'ego' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
+  if (strona.typ === 'ego' && strona.przypisanie) czesci.push(strona.przypisanie);
   if (strona.rola) czesci.push(nazwaRodzaju(strona.rola));
   if (strona.rodzaj) czesci.push(nazwaRodzaju(strona.rodzaj));
   if (strona.rodzaj_watku) czesci.push(nazwaRodzaju(strona.rodzaj_watku));

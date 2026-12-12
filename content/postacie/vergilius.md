@@ -204,3 +204,7 @@ Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mów
 {{opracowanie
 W etapie 3-7 przewodnik spotyka kogoś ze swojej przeszłości. Wita [[siegfried|Siegfrieda]] sucho — „Ach, oczywiście, że raczył przybyć. Wielka gwiazda K Corp.” — i od razu odcina się od Grzeszników („To nie przyjaciele. Przepraszam za zamieszanie.”), a potem zamawia u niego „porządną, ognistą reedukację”. Gdy walka się kończy, przyznaje, po co to wszystko: „Muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca.” Zaraz potem mówi jednak Dantemu coś, czego nie mówił dotąd nikomu: „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby” — i nie odpuszcza mu winy za kierowanie drużyną ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
 }}
+
+{{opracowanie
+W [[ostatni-strzal|Ostatnim strzale]] pojawia się tylko z imienia, ale scena kończy się właśnie nim. [[faust|Faust]] obiecuje umierającej [[saude|Saude]]: „Przekażę panu Vergiliusowi pozdrowienia”, a Saude odpowiada: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie i mówi tylko „Tak” — więc wiadomość dochodzi, ale jej treści nikt nie wyjaśnia. Dla Saude Vergilius był powodem, żeby przyjść do kasyna, i żalem, że „tym razem tak chciałam chociaż się przywitać…” ([[lcc|LCC]]; [[saude|Saude]]).
+}}
