@@ -96,6 +96,10 @@ Trzecia idzie w przeciwną stronę: [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|
 }}
 
 {{opracowanie
+Piąta przenosi [[ishmael|Ishmael]] do [[stowarzyszenie-shi|Stowarzyszenia Shi]] jako [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południową Sekcję 5]] — i tam po raz pierwszy widać, że bycie Fikserem nie jest awansem, tylko zmianą zleceniodawcy. Ishmael bierze „na ochotnika” roboty, „przed którymi każdy się wzbrania”, a jej historia kończy się podsłuchem pod drzwiami dyrektorki i powrotem bez słowa ([[stowarzyszenie-shi|Stowarzyszenie Shi]]).
+}}
+
+{{opracowanie
 Czwarta robi to samo z [[heathcliff|Heathcliffem]]: [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] wsadza go w mundur [[n-corp|N Corp.]] i każe recytować doktrynę, a on sam pyta „Jak ja się w to wszystko wplątałem?”. Historia nie mówi, że wybrał — mówi, że wybiegł z domu, przysięgając, że nigdy nie wróci, a potem obudził się w szeregu Młotów. W Światach Lustrzanych Limbus Company bywa więc nie tylko innym pracodawcą, ale i jedynym miejscem, do którego Grzesznik chce wrócić ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
 }}
 

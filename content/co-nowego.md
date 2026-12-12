@@ -1,3 +1,13 @@
+## 2026-12-12 — Bezkresne Wzgórze Trupów
+
+Trzecie piętro lochu pod [[calw|Calw]] nie zaczyna się od drzwi, tylko od widoku: „Widzę bezkresne wzgórza trupów. Inkwizytorzy jak jeden mąż wznosili ręce ku górze, jakby oddawali komuś świętą cześć. Na najwyższym ze wzgórz stała Kromer.” Wszyscy wyciągają ręce ku [[zlote-galezie|Złotej Gałęzi]] na ołtarzu, a [[faust|Faust]] mówi to jedno słowo, którego nikt się nie spodziewał: „…Modlą się.”
+
+To [[glebia-jazni|Głębia Jaźni]] [[sinclair|Sinclaira]] — i on nie jest tu gościem, tylko panem, który nie chce nikogo wpuszczać: „N-nie… Nie chcę, żeby ktoś to oglądał, m-moje wspomnienia są…”. Napięcie rozładowuje szkolny dzwonek, który [[heathcliff|Heathcliff]] rozpoznaje, „jakby swędział go od tego łeb”, a [[gregor|Gregor]] kwituje: „Widać nasz młody nie cierpiał szkoły”. Potem Kromer mówi do niego jednym zdaniem: „Masz trafić w moją garść”, a po chwili drugim: „Przyniosłeś monetę?”.
+
+Wspomnienie przenosi nas do szkolnej przerwy i jest to scena o tym, jak rodzi się zdrada. Sinclair słyszy „A ty co masz?” i odpowiada tajemnicą ojca: „Mój tata… podpisał umowę z P Corp.” — bo „dobrze wiedziałem, że w tej samej chwili zostanę odtrącony”. Sam nie rozstrzyga, czy zrobił to ze strachu, czy z dumy: „Duma. Smakowała całkiem słodko.” A potem podchodzi Kromer — dziewczynka, której imienia ledwie pamiętał — i mówi: „Ty… pomyślałeś to sobie, prawda? Że to obrzydliwe. […] Bo… ja myślę tak samo jak ty.”
+
+Do kroniki wchodzą cztery nowe karty: [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południowa Sekcja 5 Stowarzyszenia Shi]] — [[ishmael|Ishmael]] jako Fikserka od czarnej roboty, która słyszy przez drzwi, jak jej dyrektorka broni podopiecznych, i wraca bez słowa; [[p-corp|P Corp.]] — Skrzydło znane tylko z jednej umowy; [[noc-walpurgii|Noc Walpurgii]] — pora, w której „można wydobywać Tożsamości i E.G.O, których zwykle wydobyć się nie da”; oraz [[biblioteka|Biblioteka]] — miejsce, o którym Fikserzy ze Stoczni Trzonowiec mówią, że „wrócili z książki”. Notatki o potworach dopisane do karty [[anomalie|Anomalii]], bo Dante sam siebie poprawia: „to wśród potworów są Anomalie. To może potwory to szersza kategoria?”.
+
 ## 2026-12-11 — Kościół pod Calw: obrzędy i pieczęcie
 
 Drugie piętro lochu pod [[calw|Calw]] wchodzi do kościoła i okazuje się, że Inkwizycja nie zamyka drzwi na klucz — zamyka je na obrzęd. Nad pierwszymi drzwiami stoi napis „Stań twarzą w twarz z lękiem i trwogą, dowiedź swych uczuć. Napełnij misę łzami”, nad następnymi — „Przebij ciało kolcami i bólem odpokutuj swe winy”. W obu przypadkach trzeba wybrać Grzesznika i patrzeć, jak płaci.

@@ -184,6 +184,18 @@ W etapie 3-16 strach zmienia kierunek. Sinclair przeprasza z góry, że „nie m
 Pytanie Dantego — „Boisz się, Sinclair?” — trafia w dawne wspomnienie: „Po prostu przypomniał mi się przyjaciel, który dawno temu zapytał mnie o to samo.” Sinclair nie mówi, kim był ten przyjaciel ani co mu wtedy odpowiedział, a narrator nie zdąża dopytać, bo chłopiec „był już daleko przede mną”. Motyw przyjaciela z młodości czeka więc w kronice jako luka, nie jako trop ([[dante|Dante]]; [[odwaga|Odwaga]]).
 }}
 
+{{opracowanie
+W [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]] jego przeszłość przestaje być luką. Piętro się otwiera, a narrator pisze wprost: „Wszyscy, prócz jednego. Prócz tego, który powinien być panem tej Głębi Jaźni”. Sinclair protestuje — „N-nie… Nie chcę, żeby ktoś to oglądał, m-moje wspomnienia są…” — ale „wola kogoś, kto nie jest tu panem, niczego nie znaczyła”. To pierwszy raz, kiedy kronika pokazuje jego wspomnienie bez jego zgody i pierwszy, w którym widzimy je z zewnątrz, nie z jego opowieści ([[glebia-jazni|Głębia Jaźni]]).
+}}
+
+{{opracowanie
+Wspomnienie jest szkolne i dotyczy rzeczy, której Sinclair nigdy nikomu nie wybaczył: wyjawił tajemnicę ojca. „Mój tata… podpisał umowę z P Corp.” — powiedział to, bo „dobrze wiedziałem, że w tej samej chwili zostanę odtrącony”, jeśli nie odpowie na pytanie „A ty co masz?”. Sam nie rozstrzyga, czy zrobił to ze strachu, czy z dumy: „A może był to impuls, w którym mieszały się dziecinna chwilowa przechwałka i nikczemna chęć, by błyszczeć wśród rówieśników”. A chwilę później: „Duma. Smakowała całkiem słodko” ([[p-corp|P Corp.]]; [[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+}}
+
+{{opracowanie
+Najważniejsza jest w tym wszystkim Kromer — i to ona nadaje wspomnieniu sens. Podchodzi do niego pierwsza, choć „ledwie pamiętałem, jak się nazywa”, i mówi to, czego nie powiedział nikomu: „Ty… pomyślałeś to sobie, prawda? Że to obrzydliwe”. Potem wyjaśnia: „Bo… ja myślę tak samo jak ty. Ludzie, którzy nadają na tych samych falach, wiele widzą”. Kronika po raz pierwszy pokazuje, że ich relacja nie zaczęła się od nienawiści, tylko od rozpoznania — i że Sinclair nie umiał wtedy odróżnić bycia zrozumianym od bycia wykorzystanym ([[kromer|Kromer]]).
+}}
+
 ## Relacje
 
 {{opracowanie

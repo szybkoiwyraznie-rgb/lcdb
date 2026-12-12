@@ -49,6 +49,14 @@ Po walce jej imię przestaje być zagadką, którą Sinclair dusi w sobie od eta
 W [[pozoga-2|Pożodze 2]] Kromer jest już tylko celem. Sinclair biegnie za nią w ogień, ale ona znika w rezydencji, a drogę zastępują jej podwładni — więc cała scena rozgrywa się z Guido, nie z nią. To jedyne miejsce w Canto III, w którym Kromer wychodzi z kadru i nie mówi ani słowa: jej imię pada wyłącznie wtedy, gdy Sinclair ślubuje „nie daruję jej…” i mówi, że „pójdzie do domu… i tej suce… wbiję kołek…” ([[calw|Calw]]; [[dzierzaca|Dzierżąca]]).
 }}
 
+{{opracowanie
+Na trzecim piętrze lochu, w [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]], Kromer wreszcie staje twarzą w twarz — ale nie jako przeciwnik, tylko jako kapłanka. „Na najwyższym ze wzgórz stała Kromer. Ona także wyciągała ręce jak do modlitwy, ku Złotej Gałęzi spoczywającej na ołtarzu”. Mówi do Inkwizytorów, którzy powtarzają jej zdania jak litanię („Dzierżąca przemawia”, „Wstrętni są i nieczyści”), i obiecuje im nieśmiertelność: „Póki mamy złotą ofiarę, będziecie powstawać bez końca!” ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Dla [[sinclair|Sinclaira]] ma jedno zdanie i jedno żądanie: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”, a potem „Przyniosłeś monetę?”. To nie jest groźba — to warunek, który zna tylko ona i on. Scena urywa się przed odpowiedzią, więc nie wiadomo, czy Sinclair przyniósł monetę i co miałby z nią zrobić; wiadomo tylko, że Kromer traktuje go jak uczestnika obrzędu, nie jak wroga ([[sinclair|Sinclair]]).
+}}
+
 {{model pewnosc=45 pytanie="Czy Kromer była w płonącej rezydencji, gdy Guido walczył na dziedzińcu?"
 Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła ani co tam robiła. Ponieważ 3-17 kończyła się jej wejściem w ogień i zdaniem „To ja tu dzierżę”, można przypuszczać, że scena 3-18 dzieje się równolegle z jej własną wyprawą w głąb domu — ale opowieść tego nie potwierdza i nie pokazuje ani jednego kadru z jej wnętrza ([[pozoga|Pożoga]]).
 }}
