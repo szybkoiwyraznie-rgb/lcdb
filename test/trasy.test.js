@@ -218,7 +218,9 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 24, 'dwadzieścia cztery Tożsamości z podstawy');
+  assert.equal(standard.length, 25, 'dwadzieścia pięć Tożsamości z podstawy');
+  assert.deepEqual(slugi('frakcje=stowarzyszenie-dieci&przypisanie=Standard'),
+    ['poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang'], 'Yi Sang z Dieci należy do podstawy, nie do wydarzenia');
 
   assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
     ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
@@ -264,12 +266,16 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
   const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
-  assert.equal(sekcje.length, 4, 'cztery grupy: Prolog, Canto I, Canto II, Canto III');
+  assert.equal(sekcje.length, 5, 'Prolog, trzy Canto i Intervallo I');
   const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
   assert.match(naglowki[0], /Prolog/);
   assert.match(naglowki[1], /Canto I/);
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
+  assert.match(naglowki[4], /Intervallo I/);
+  for (const rodzaj of ['skolowany', 'zagubiony', 'oszolomiony', 'oslupialy']) {
+    assert.ok(sekcje[4].includes(`${rodzaj}-ochroniarz-punktu-kontrolnego-k-corp`), `Intervallo I: ${rodzaj}`);
+  }
   assert.equal(sekcje.filter((s) => s.includes('bystry-zbir')).length, 4, 'Bystry zbir pokazuje się w każdym rozdziale, w którym walczył');
 
   const { strony } = globalThis.LCDB_DATA;

@@ -110,6 +110,12 @@ W etapie 3-15 mówi o sobie pierwszy raz w całej kronice — i robi to przy sto
 Notatka Dantego z 984.4.22 przywołuje Meursaulta jako świadka wewnętrznego porządku [[n-corp|N Corp.]]: „Z rozmowy z Meursaultem wnioskuję, że w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty”, a „Inkwizytorzy”, których Grzesznicy spotkali, „przynajmniej za czasów, gdy pracował tam Meursault, nie rzucali się w oczy i nie stanowili głównego nurtu”. Z jego słów wynika więc, że sąd nad [[calw|Calw]] jest nowszą i poboczną twarzą firmy, a nie jej codziennością ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Potrafi powiedzieć, co odróżnia [[znieksztalcenie|Zniekształcenie]] od Anomalii. Widział to kilka razy. O miejscach ani okolicznościach tych spotkań nie mówi nic. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
 ## Relacje
 
 {{opracowanie

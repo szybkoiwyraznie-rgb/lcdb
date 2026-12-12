@@ -244,6 +244,12 @@ W etapie 3-15 pytanie o własną głowę wraca z cudzych ust. [[hong-lu|Hong Lu]
 W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair]] prosi z góry o wyrozumiałość na własne śmierci, Dante pyta: „Boisz się, Sinclair?” — i sam nie wie, czy powiedział coś nie tak. Chłopiec odpowiada, że przypomniało mu się przyjaciel, który dawno temu zapytał go o to samo, a narrator notuje własną porażkę: „nie zdążyłem zapytać, co w końcu odpowiedział temu przyjacielowi… Sinclair był już daleko przede mną” ([[odwaga|Odwaga]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Przygląda się obcemu, który ściągnął na nich kurogłowych, po czym schował się właśnie za nim. Później dostrzega, że Yi Sang drgnął, choć pośród protestów i rozmów o jedzeniu nikt inny o to nie pyta. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
 ## Relacje
 
 {{opracowanie

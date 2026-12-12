@@ -147,6 +147,12 @@ W etapie 3-11 daje pokaz dyscypliny, którego nikt jej nie zlecił: gdy [[sincla
 Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej strony niż autobus: na sądzie wojskowym, gdzie przewodniczący zapewnia ją, że posiedzenie „nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania”, a ona myśli „Akurat” i rozumie, że zwycięzca „potrzebuje usprawiedliwienia”, więc firma pozbędzie się „kogoś, na kogo łatwo wskazać palcem”. Jej zgoda na to brzmi jednym słowem: „…Rozumiem.” ([[g-corp|G Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Samjo wspomina, jak Grzesznicy śmiali się z konającego towarzysza. Outis z dumą odpowiada, że nie oszczędza się nawet swoich, jeśli przeszkadzają. Dante słyszy w słowach Samjo coś zupełnie innego niż pochwałę. ([[dwie-smazalnie|Dwie smażalnie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

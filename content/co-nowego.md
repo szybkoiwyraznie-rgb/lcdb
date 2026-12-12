@@ -1,3 +1,11 @@
+## 2026-12-12 — Hell’s Chicken: złote udka
+
+W [[intervallo-i-hell-s-chicken|Intervallo I]] [[samjo|Samjo]] trafia [[kamien-samjo|kamieniem]] w kurzą głowę i chowa się za Dantem. Dopiero po walce wręcza wizytówkę. Po obu stronach ulicy stoją [[dwie-smazalnie|dwie smażalnie]]. Jedna przejęła wszystkich gości drugiej. Teraz ulicą rządzą [[surowe-kury|surowe kury]].
+
+Samjo obiecuje [[dozywotni-karnet|dożywotni karnet]], choć właściciel lokalu usiłuje zaprotestować. Faust przyjmuje zlecenie. Rozpoznała [[znieksztalcenie|Zniekształcenie]].
+
+W innym świecie [[poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang|Yi Sang]] przechodzi w bibliotece Dieci od litery A do C. Po drodze znajduje dwa tematy na całe życie: architekturę i ciało.
+
 ## 2026-12-12 — Kto jedzie przez tunel?
 
 W drodze do Gniazda [[vergilius|Vergilius]] mówił, że [[charon|Charon]] utknęła w tunelu. W drodze powrotnej Dante patrzy na Sinclaira i mówi już o nich wszystkich: „Jeśli jedziemy przez długi tunel…” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).

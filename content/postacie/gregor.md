@@ -246,6 +246,12 @@ W Świecie Lustrzanym dostaje Tożsamość, która robi z niego Fiksera [[stowar
 W finale Canto siedzi w autobusie, który „na siłę” udaje wesoły, i czepia się rzeczy najmniejszej: „Charon, przecież do Bożego Narodzenia jeszcze kawał czasu?”. Charon odpowiada „Nie psuj Charon zabawy, robaczy jegomościu”, a Gregor obrusza się nie o kolędę, tylko o to, jak go nazywa: „Robaczy… Ej, a ja raz porządnie zwróciłem się do ciebie po imieniu!”. Rodion podjudza go, żeby mówił do niej „pani kierowco”, i Gregor rezygnuje z walki jednym „Kh…”. To jego cała rola w tej scenie — ktoś, kto pilnuje form, kiedy wszystkim innym już nie zależy ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Chce przeczekać zamieszanie, dopóki kurogłowi zostawiają ich w spokoju. Nieznajomy zgadza się z nim i podnosi kamień. Po walce wystarczy, że nazwie Gregora kolegą okularnikiem, by ten zamiast żądać wyjaśnień zaczął go przepraszać. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -121,3 +121,9 @@ Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 
 {{opracowanie
 Notatka zapisuje zawód tak, jak Dante go widzi: „Coś w rodzaju wolnych strzelców”, „To świat, który kręci się wyłącznie wokół pieniędzy. Choć trudno mi zaręczyć, że nie ma Fikserów, którzy działają inaczej… (Chyba?)” — i puentuje o lustrze: „czy rozmowę z Tożsamością z Lustra można uznać za spotkanie?” ([[lustro|Lustro]]; [[tozsamosci|Tożsamości]]).
 }}
+
+## Doradcy
+
+{{opracowanie
+W [[lcd|LCD]] pracują Fikserzy, których specjalnością jest doradzanie w sprawach [[znieksztalcenie|Zniekształcenia]]. [[faust|Faust]] wspomina o nich, gdy przyjmuje zlecenie przed Barem u Eunbong.
+}}

@@ -76,3 +76,9 @@ Zapiski z 984.4.27–984.5.26 domykają to, co wcześniej było domysłem [[dant
 {{opracowanie
 O Stowarzyszeniach notatka mówi to, czego nie mówi żadna scena: to „duże organizacje, które zarządzają Fikserami”, a każde ma „chyba ściśle określoną specjalizację”, bo Fikserzy „pracują tak swobodnie i przy tak różnych zleceniach”. Dante zauważa przy tym własną perspektywę: „Kilka spotkałem nawet w Tożsamościach Grzeszników i w lustrzanych światach” — i wyciąga z tego jedyną różnicę, która je odróżnia od biur: „członkowie Stowarzyszeń chyba nie mogą sami wybierać, czym się zajmą” ([[lustro|Lustro]]; [[stowarzyszenie-seven|Stowarzyszenie Seven]]).
 }}
+
+## Biblioteka Dieci
+
+{{opracowanie
+[[stowarzyszenie-dieci|Dieci]] przygarnia również tych, którzy nie mają się gdzie podziać. [[poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang|Yi Sang z Południowej Sekcji 4]] sam trafił tam jako dziecko. Zanim zaczął przyjmować zadania, w bibliotece nauczył się patrzeć na ludzkie ciało jak na budowlę.
+}}

@@ -1,0 +1,24 @@
+---
+typ: rozdzial
+slug: intervallo-i-hell-s-chicken
+tytul: Hell’s Chicken
+oznaczenie: Intervallo I
+rodzaj_rozdzialu: intervallo
+czas_akcji: "984-03"
+numer: 5
+status: w-toku
+epizody: [kurczaki-w-gniezdzie]
+dzielnice: [dystrykt-11]
+frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
+postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote]
+watki: [surowe-kury]
+utworzono: 2026-12-12
+---
+
+## Streszczenie
+
+{{opracowanie
+Po powrocie z [[calw|Calw]] Grzesznicy trafiają do śródmieścia Gniazda K Corp. Przed jedną smażalnią stoi kolejka, przed drugą ludzie rzucają się do ucieczki. Między nimi krąży [[samjo|Samjo]], który potrafi wywołać bójkę jednym kamieniem i zakończyć spór o zapłatę kawałkiem kurczaka.
+
+[[ishmael|Ishmael]] przypomina o Złotych Gałęziach. Tym razem jednak [[faust|Faust]] przyjmuje zlecenie w sprawie człowieka, któremu posłuszna jest cała armia surowych kur. Tak zaczyna się spotkanie ze [[znieksztalcenie|Zniekształceniem]].
+}}

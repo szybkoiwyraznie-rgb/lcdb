@@ -5,7 +5,7 @@ tytul: Dystrykt 11
 rodzaj: dzielnica
 numer_dzielnicy: 11
 frakcje: [k-corp, limbus-company]
-miejsca: [punkt-kontrolny-k-corp]
+miejsca: [punkt-kontrolny-k-corp, bodhisattwa-chicken, bar-u-eunbong]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
 watki: [strefa-za-szklana-sciana]
 rozdzial: canto-iii-unikajacy
@@ -33,4 +33,10 @@ Cel wyprawy wskazuje na [[sinclair|Sinclaira]] jak każda poprzednia trasa na sw
 
 {{opracowanie
 Dystrykt ma też swoje Skrzydło: [[k-corp|K Corp.]] zarządza tutejszym Gniazdem, a na jego granicy stoi punkt odpraw, przez który przechodzi każdy wjeżdżający ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[calw|Calw]]). To tutaj dociera autobus [[limbus-company|Limbus Company]], żeby szukać przejścia do filii L Corp.
+}}
+
+## Śródmieście Gniazda
+
+{{opracowanie
+W jednym z zaułków naprzeciw [[bar-u-eunbong|Baru u Eunbong]] kilka miesięcy temu otwarto [[bodhisattwa-chicken|Bodhisattwa Chicken]]. Na tej samej ulicy Grzesznicy spotykają [[samjo|Samjo]] i rozpoznają pracowników ochrony K Corp. pod kurzymi głowami.
 }}

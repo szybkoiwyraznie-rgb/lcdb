@@ -9,7 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [ego]
+pojecia: [ego, syndykaty]
 konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
@@ -176,6 +176,12 @@ W etapie 3-15 jako jedyny zamienia rozmowę o herezji w żądanie deklaracji. Pr
 
 {{opracowanie
 W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathcliff nie wypowiada w tej scenie: „Zgadzam się z panem Heathcliffem”. W ustach chłopca oznacza ono, że to Heathcliff pierwszy powiedział, iż nawet z protezą zamiast głowy [[dante|Dante]] byłby tym samym człowiekiem — zdanie, które wcześniej wisiało w powietrzu jako odpowiedź na pytanie Sinclaira. Heathcliff nie zabiera tu głosu, ale jego sąd o ludziach okazuje się jednym z argumentów, które trzymają chłopca w szeregu ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+### Intervallo I
+
+{{opracowanie
+Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z Syndykatu chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
 ## Relacje

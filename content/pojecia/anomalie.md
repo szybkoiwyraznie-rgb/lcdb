@@ -208,3 +208,9 @@ Dwa zdania na końcu są ważniejsze niż cała reszta wpisu. Pierwsze: „Filii
 {{model pewnosc=50 pytanie="Czy „potwory” na Peryferiach to to samo, co śmieciokraby z notatki o potworach?"
 Dante łączy oba zapiski sam, ale tego nie rozstrzyga: w jednym mówi o „potworach innych niż Anomalie”, w drugim podaje śmieciokraby jako „typowy przykład potworów, które nie są Anomaliami”. Śmieciokraby występują jednak pod U Corp., na Wielkim Jeziorze — a Wielkie Jezioro „to też część Peryferii”. Związek jest więc prawdopodobny, ale oparty na geografii, nie na opisie ([[anomalie|Anomalie]]; Wielkie Jezioro).
 }}}}
+
+## Co zostaje po śmierci
+
+{{opracowanie
+[[hong-lu|Hong Lu]] pyta, czy człowiek po [[znieksztalcenie|Zniekształceniu]] przypomina Anomalię. [[meursault|Meursault]] odpowiada, że różnicę widać po śmierci. Anomalia obraca się w jajo, przemieniony człowiek może umrzeć ostatecznie ([[dozywotni-karnet|Dożywotni karnet]]).
+}}

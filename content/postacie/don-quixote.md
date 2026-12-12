@@ -150,6 +150,12 @@ Etap 3-9 to jej rachunek za awanturę. W [[mephistopheles|autobusie]] zostaje sa
 Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. Vergilius chwyta ją za kołnierz i pyta, czy pamięta „dzień, w którym przyjmowano cię do firmy”, przypominając „umowę, którą zawarliśmy tamtego dnia” — i mówi do niej per „pani Don Quixote”. Jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”, a ona, patrząc w nie, „po chwili bez słowa tylko kiwnęła głową”. Po tej scenie „zawsze dumna i rozpromieniona” rycerka „zwiesza nos na kwintę i podkula ogon” — jedno zdanie wystarczyło, żeby uciąć jej zapędy ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Nie umie wybrać jednego smaku. Samjo daje jej na wybór całe życie. Po degustacji upomina się o bezpieczeństwo przechodniów, wciąż przeżuwając kurczaka. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
 ## Relacje
 
 {{opracowanie

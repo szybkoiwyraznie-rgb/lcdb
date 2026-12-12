@@ -211,6 +211,12 @@ W etapie 3-10 tłumaczy Grzesznikom, czym różni się Gniazdo od Zaułków: „
 W etapie 3-16 Ishmael przejmuje planowanie po walce: „Jeśli będziemy się poruszać po cichu, przemkniemy niezauważeni przez pozostałych Inkwizytorów.” To zdanie stawia ją w roli tej, która wie, jak przejść przez miasto pełne Młotów — tak samo jak wtedy, gdy pierwsza rozpoznawała ruiny filii ([[odwaga|Odwaga]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Najpierw po krzykach uciekających poznaje, ile warte jest przypuszczenie Sinclaira o maskotkach. Potem jako jedyna upomina się o cel wyprawy. Na zgodę Faust reaguje takim niedowierzaniem, że Gregor zauważa, jak mocno ściska buławę. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
 ## Relacje
 
 {{opracowanie

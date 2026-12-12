@@ -110,6 +110,12 @@ W etapie 3-2 pyta Vergiliusa o firmowe zaplecze: „Ach, a może zna pan też te
 W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułować: „Czy pana Dantego naprawdę można uważać za »człowieka«”, bo „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante?”. [[outis|Outis]] oburza się, [[ishmael|Ishmael]] nie chce dyskutować, a on dodaje życzliwie: „Ale mnie się podoba pan Dante taki, jaki jest teraz, z zegarem zamiast głowy.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Dostrzega pewną postawę Samjo przy rzucie i wydobywa z niego wspomnienie o dawnym marzeniu. Kiedy słyszy o Zniekształceniu, przyznaje, że nie rozumie wyjaśnienia. Jego pytanie o Anomalie skłania Meursaulta do podania konkretnej różnicy. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
 ## Relacje
 
 {{opracowanie

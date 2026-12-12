@@ -1,0 +1,32 @@
+---
+typ: epizod
+slug: kurczaki-w-gniezdzie
+tytul: Kurczaki w Gnieździe
+rozdzial: intervallo-i-hell-s-chicken
+kolejnosc: 1
+rodzaj: glowny
+status: rozegrane
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet]
+etapy_bez_fabuly: ["2"]
+postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote]
+miejsca: [bodhisattwa-chicken, bar-u-eunbong]
+dzielnice: [dystrykt-11]
+frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
+watki: [surowe-kury]
+pojecia: [znieksztalcenie, anomalie]
+utworzono: 2026-12-12
+---
+
+## Streszczenie
+
+{{opracowanie
+[[kamien-samjo|Kamień]] ściąga na Grzeszników ochroniarzy z kurami na głowach. Dopiero po walce wychodzi na jaw, kim jest rzucający i co łączy [[dwie-smazalnie|dwie smażalnie]]. Przy degustacji zapada decyzja. Samjo obiecuje [[dozywotni-karnet|dożywotni karnet]], a Faust chce zbadać Zniekształcenie.
+}}
+
+## Przeciwnicy
+
+{{opracowanie
+Przed smażalnią staje czterech [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowanych ochroniarzy punktu kontrolnego K Corp.]] W kolejnym starciu jest ich dwóch. Towarzyszą im dwaj [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubieni]] i jeden [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony]].
+
+Nadciągają posiłki: jeszcze dwaj Zagubieni, dwaj Oszołomieni i jeden [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały]]. Razem z tymi, którzy byli tu od początku drugiego starcia, to dziesięciu ludzi.
+}}

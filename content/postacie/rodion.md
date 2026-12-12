@@ -168,6 +168,12 @@ Zna porządek [[gniazda|Gniazd]] z własnej strony szyby. Na punkcie kontrolnym 
 {{opracowanie
 W etapie 3-6 komentuje bezsensowną walkę jednym zdaniem, które zna z Zaułków: „Nie myślałam tylko, że ten bezsens będzie widać tak na bieżąco~” Jej własna Tożsamość z Lustra idzie tymczasem w przeciwną stronę — [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to Rodion, która w [[dzierzaca|Dzierżącej]] znalazła ukojenie, a w ludziach z Zaułków heretyków do oczyszczenia ([[pociski-hp|Pociski HP]]; [[tozsamosci|Tożsamości]]).
 
+### Intervallo I
+
+{{opracowanie
+Rozpoznaje drogi olej po zapachu, a dożywotni karnet sprawdza dwoma pytaniami. Czy dadzą bez ograniczeń? Czy także na wynos? Potem, gdy Don Quixote z pełnymi ustami upomina się o bezpieczeństwo ludzi, Rodion ściera jej sos z twarzy. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
 ## Relacje
 
 {{opracowanie

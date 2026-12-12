@@ -6,7 +6,8 @@ oznaczenie: Canto III
 rodzaj_rozdzialu: canto
 czas_akcji: "984-02"
 numer: 4
-status: w-toku
+status: rozegrane
+nastepny: intervallo-i-hell-s-chicken
 epizody: [gniazdo-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
@@ -61,4 +62,8 @@ Odsłonę zamyka scena w [[mephistopheles|autobusie]], w której rachunek za awa
 
 {{opracowanie
 Etap 3-10 wyprowadza wyprawę z autobusu: najpierw jazda przez środek Gniazda do miasteczka [[calw|Calw]], potem gwóźdź w tylną szybę i Inkwizytorzy [[n-corp|N Corp.]] na drodze. Padają dwa nowe cele — przejście do filii Lobotomy i raport zwiadu LCC — a [[sinclair|Sinclair]] po raz pierwszy boi się nazwy miejsca, nie walki ([[wjazd-do-calw|Wjazd do Calw]]; [[droga-do-calw|Droga do Calw]]; [[herezja|Herezja]]).
+}}
+
+{{opracowanie
+W [[calw|Calw]] Sinclair wraca do domu i do wspomnienia Wigilii. Kiedy [[uraz-kromer|Kromer]] próbuje odegrać tamtą noc na nowo, rozstrzygnięcie przynosi przybycie Demiana. Grzesznicy wracają ze Złotą Gałęzią, lecz Dante nazywa wyprawę klęską. W [[szaszlyki-na-pokladzie|autobusie]] zamiast mowy Kierownika słychać śmiech i nucenie Charon.
 }}

@@ -219,6 +219,12 @@ W etapie 3-15 zamyka drogę do wiedzy o przeszłości Dantego jednym zdaniem: �
 W [[korozja-ego|Korozji E.G.O]] to ona rozpoznaje stan przeciwników i nazywa go pierwsza: „To Korozja E.G.O.”. Potem wyjaśnia dwa razy — najpierw Gregorowi, że „stan ten zżera samą istotę”, potem całej wyprawie, że to piętro „inaczej niż poprzednie, chyba nie służy wyłącznie do torturowania protez”, tylko „dobrowolnie wywołuje się u siebie Korozję”. Mówi to bez emocji, jak wykład, w którym najważniejsze jest rozróżnienie, nie ostrzeżenie ([[ego|E.G.O]]; [[korozja-ego|Korozja E.G.O]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Od początku zapowiada spotkanie z klientem. Dopiero kiedy przyjmuje zlecenie, wyjaśnia, co widzi po drugiej stronie ulicy. Rozpoznaje [[znieksztalcenie|Zniekształcenie]] i zdradza Dantemu, że firma zatrudnia w [[lcd|LCD]] doradców od podobnych przypadków. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
 ## Relacje
 
 {{opracowanie

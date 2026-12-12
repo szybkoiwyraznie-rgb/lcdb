@@ -234,6 +234,12 @@ Ratuje go [[demian|Demian]], który mówi o nim rzeczy, których Sinclair sam by
 Budzi się na wpół roztopiony, w ramionach Dantego, który mówi mu, że „to był drobny błąd, jaki każdy mógł popełnić. Nie dawaj się temu tak spętać”. Pierwsza rzecz, jaką Sinclair dostaje po Wigilii, nie jest odpowiedzią na pytanie o winę — jest zdaniem, które tę winę unieważnia bez zaprzeczania jej ([[dante|Dante]]; [[cofanie-zegara|Cofanie zegara]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Chciałby widzieć w kurogłowych urocze maskotki. Gdy Gregor obwinia o ich gniew pozostawione przez niego skrzydełko, Sinclair ma gotową odpowiedź. Rodion zjadła je do czysta. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
 ## Relacje
 
 {{opracowanie
