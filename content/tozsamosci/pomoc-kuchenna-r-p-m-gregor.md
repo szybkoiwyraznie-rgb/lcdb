@@ -21,10 +21,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Jego ciosy nazywają się jak praca w kuchni — „Świeżość przede wszystkim”, „Świeży jesteś?”, „Rozbiór składnika” — a obrona to po prostu „Garda”. Krwawienie zostaje po każdym cięciu, a samo miejsce mówi za siebie: Syndykat, Zaułki, R.P.M. Gregor w tej Tożsamości jest rzeźnikiem, który nauczył się mówić o ludziach jak o towarze ([[tozsamosci|Tożsamości]]).
+}}
 
 {{opracowanie
 Dwie rzeczy trzymają go przy życiu dłużej, niż powinien. Pierwsza to „Zapakowane placki” — odzyskuje siły na początku walki, jakby ktoś podrzucił mu jedzenie w przerwie. Druga to „Pomoc w kuchni”: na początku walki najsłabszy sojusznik odzyskuje część życia, a leczenie „Improwizacji w kuchni” [[ryoshu|Ryōshū]] rośnie. Gregor jest w tej karcie nie tylko rzeźnikiem, ale i kimś, kto podaje — i to jedyna czułość, na jaką go w tym lokalu stać.
-}}
 }}}}
 
 {{opracowanie
