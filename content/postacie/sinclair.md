@@ -207,6 +207,22 @@ Wtedy pojawia się [[demian|Demian]] — i to on, nie Kromer, mówi rzeczy, któ
 {{opracowanie
 Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca pierwszej lepszej koleżance, przed kimś, kto mógłby zrozumieć, milczy — i to jest jego prawdziwa tragedia ([[sinclair|Sinclair]]).
 }}
+{{opracowanie
+W [[szyb-wentylacyjny|Szybie wentylacyjnym]] Sinclair po raz pierwszy mówi o sobie bez usprawiedliwienia. Zatrzymuje się w połowie drogi i wie, że to ostatnia szansa: „Jeśli została mi ostatnia szansa, żeby zawrócić, to była właśnie ta chwila”. I przyznaje, dlaczego nie zawraca: „Ale nagle ogarnęła mnie zła ciekawość. Po raz pierwszy poczułem, że wkraczam do tego samego świata, w którym żyją złoczyńcy”. To nie Kromer go tam zaciągnęła — wszedł sam, bo chciał zobaczyć ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
+}}
+
+{{opracowanie
+Potem jest Wigilia i zdanie, które przekreśla cały jego plan powrotu do rodziny: „A potem zobaczyłem raj, który obrócił się w ruinę”. Matka, ojciec i siostra nie żyją, a ostatnie, co słyszy, to ich głosy zniekształcone — „Sin… Sincl… Sin, Sin, Sinsinsin…”. Wcześniej bał się, że „nie jestem już w tym samym świecie co oni”; teraz okazuje się, że to oni wyszli z jego świata, i to nie z jego winy ([[wigilia|Wigilia]]; [[calw|Calw]]).
+}}
+
+{{opracowanie
+Scena kończy się wyrokiem, nie śmiercią. Kromer nie zabija go, tylko mówi: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię”. Sinclair traci przytomność „wśród dzwonienia w uszach, tupotu butów i zawrotów głowy” — i to jest cała jego odpowiedź na Kromer, na Demiana i na siebie samego z klasy, który myślał, że „wystarczy powiedzieć prawdę” ([[wigilia|Wigilia]]; [[kromer|Kromer]]).
+}}
+
+{{opracowanie
+Dopiero po tym wszystkim wraca do autobusu — i ta Tożsamość jest jego odpowiedzią na Calw. [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] to Sinclair, który „wrócił z ksiąg jako ostatni” i uczy się spawać, żeby „być na coś przydatnym”. Człowiek, który w dzieciństwie bał się protez, pracuje teraz przy maszynach i przerabia broń własnymi rękami. Kronika nie mówi, czy to ironia, czy lekarstwo — ale zestawienie jest zbyt dokładne, żeby było przypadkiem ([[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]; [[protezy|Protezy]]).
+}}
+
 
 ## Relacje
 

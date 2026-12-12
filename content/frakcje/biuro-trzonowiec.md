@@ -22,3 +22,7 @@ Biuro właśnie stanęło przed „nadzwyczaj doniosłym” zleceniem: „ostatn
 {{opracowanie
 Historia pracownika mówi o konkretnym zleceniu, którego nie widać w żadnej rozmowie: Outis wychodzi „na wyjście służbowe”, a przed wyjściem upomina: „Yi Sang, «tamta sprawa», którą przyniosłam przedwczoraj, też już niedługo, więc zanim się do niej zabierzemy, pozamykaj wszystkie zaległe zlecenia.” Sprawa jest więc starsza niż dzień, w którym się nią zajmą, i leży odłogiem, dopóki nie zamkną się drobniejsze kontrakty. Yi Sang odpowiada na to jednym „…Czyż mogłoby być inaczej?” — i wraca do porządkowania dokumentów, czyli do jedynej pracy, którą w biurze widać. Tymczasem nowe zlecenie „od Skrzydła, od samego R Corp.” zmienia rangę biura, ale nie zmienia jego rytmu: „krok po kroku dokładał cegiełkę do cegiełki”, aż „jego biuro ma już spore uznanie”.
 }}
+
+{{opracowanie
+Nazwa „trzonowiec” wraca jeszcze raz, po drugiej stronie rzemiosła: [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] to [[sinclair|Sinclair]] w warsztacie, który łata łodzie i przerabia broń na mieliźnie. Biuro i stocznia nie mają wspólnej historii w kronice — łączy je słowo, nie kontrakt. Trzonowiec jest zębem, który zgrzyta, i warsztatem, w którym się zgrzyta: dwa sposoby na to samo słowo ([[stocznia-trzonowiec|Stocznia Trzonowiec]]).
+}}

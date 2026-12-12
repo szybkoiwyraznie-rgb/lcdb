@@ -77,6 +77,14 @@ Jego pogląd na Peryferia jest przeciwieństwem świata Sinclaira: „świat nie
 Opowieść podaje imię, wygląd i poglądy, ale nie mówi, skąd Demian wie o Peryferiach ani dlaczego Kromer „udawała, że mnie nie zna” w dni, kiedy przychodził. W powieści Hessego Demian jest przewodnikiem, który popycha Sinclaira ku sobie samemu; w Calw jest chłopcem, który mówi rzeczy zbyt dorosłe na ucznia i znika z kadru przed piwnicą. Czy jest tu tym samym przewodnikiem, czy tylko postacią o tym imieniu — karta zostawia otwarte ([[klasa|Klasa]]; [[kromer|Kromer]]).
 }}
 
+{{opracowanie
+W [[szyb-wentylacyjny|Szybie wentylacyjnym]] Demian robi coś, czego nie robi nikt inny w kronice: mówi o przyszłym bólu w czasie przyszłym, jakby go znał. „Sinclair, może jeszcze spaść na ciebie wiele trudnych, bolesnych rzeczy, jedna po drugiej. Ale nie wolno ci się poddać. Bo ten ból sprawi, że wyrośniesz na kogoś jeszcze piękniejszego”. A gdy Sinclair nie rozumie — „No… ale nie bardzo to rozumiem, Demian” — odpowiada: „Sam się dowiedz. A potem powiedz mi, jaka jest odpowiedź” ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
+}}
+
+{{opracowanie
+I właśnie wtedy okazuje się, że wie o kluczu: „Czyli w końcu dałeś Kromer ten klucz”. Sinclair pyta „Skąd wiesz?”, a narrator dodaje: „Demian potrafił odgadnąć wszystko, nawet to, czego mu nie powiedziałem. Kiedy raz go o to zapytałem, powiedział tylko: »Wystarczy uważnie przyglądać się ludziom«”. To jedyne wyjaśnienie jego wiedzy w całej kronice — i jest to wyjaśnienie, które niczego nie wyjaśnia. Demian wiedział o Wigilii i nie powiedział ani słowa, a Sinclair notuje: „Do dziś się nad tym zastanawiam” ([[wigilia|Wigilia]]; [[znak|Znak]]).
+}}
+
 ## Kromer
 
 {{kwerenda

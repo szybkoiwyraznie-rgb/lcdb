@@ -1,3 +1,13 @@
+## 2026-12-12 — Szyb wentylacyjny i Wigilia
+
+Dwie sceny, które zamykają wspomnienie Sinclaira — i całe Canto III w tym miejscu, w którym kończy się niewiedza.
+
+Najpierw [[szyb-wentylacyjny|Szyb wentylacyjny]]: Sinclair kradnie rodzicom klucz, schodzi z [[kromer|Kromer]] do piwnicy i czołga się wąskim kanałem, „aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury”. W połowie drogi wie, że to ostatnia szansa, żeby zawrócić — i nie zawraca, bo „nagle ogarnęła mnie zła ciekawość”. To, co widzą, nie ma nazwy: „Czy można to nazwać po prostu potworem? Na to wydawało się zbyt rozumne, a na człowieka było w nim coś głęboko, okropnie nie tak.” Kromer patrzy na to „upojona”, a nazajutrz dziękuje mu za „coś tak cennego” i wciska do ręki dwie dziwne monety.
+
+Potem [[wigilia|Wigilia]]: Sinclair idzie do domu wyspowiadać się i wrócić do rodziny, a zastaje „raj, który obrócił się w ruinę”. [[guido-wytrwaly|Guido]] rozbija głowę jego ojca, a Kromer tłumaczy się z tego jak z drobnej przewiny: „Bo jestem filantropką, która kocha ludzi!”. Nie zabija go jednak — wyjmuje mu z kieszeni jedną z dwóch monet i mówi: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię.”
+
+Do kroniki wchodzą trzy karty: [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] — Sinclair, który „wrócił z ksiąg jako ostatni” i nocami spawa broń, żeby „być na coś przydatnym”; [[stocznia-trzonowiec|Stocznia Trzonowiec]], gdzie się te łodzie naprawia; oraz finałowe akapity na kartach [[kromer|Kromer]], [[sinclair|Sinclair]], [[demian|Demian]] i [[calw|Calw]]. Do tego dziewięć kart Inkwizytorów i Anomalii dostaje wpisy o Spotkaniach 28–30 — ostatnim z nich jest „Trudna walka” z czterema różnymi Inkwizytorami naraz.
+
 ## 2026-12-12 — Klasa
 
 Drugie wspomnienie z Głębi Jaźni Sinclaira nie dotyczy już obrzędu, tylko domu. „W naszej rodzinie obowiązywała zasada, że co rano jemy razem śniadanie… To był ciepły czas” — a potem „w tym świecie zaczęło coś zgrzytać od dnia, kiedy przy stole usiadła po zabiegu także moja siostra. Od kiedy głowę ojca zastąpiło coś obcego z blachy, kabli i obwodów”. Sinclair pyta, dlaczego używa się [[protezy|protez]], i dostaje odpowiedź, której nie umie odeprzeć: „Ludzkie ciało jest przestarzałe… Wszystko to jest bezgranicznie nieefektywne”.

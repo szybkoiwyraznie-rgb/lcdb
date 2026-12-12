@@ -100,6 +100,10 @@ Szósta zostawia [[rodion|Rodion]] w [[stowarzyszenie-zwei|Stowarzyszeniu Zwei]]
 }}
 
 {{opracowanie
+Do tego dochodzi jeszcze [[sinclair|Sinclair]] w [[stocznia-trzonowiec|Stoczni Trzonowiec]] — [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]. To Tożsamość, w której Sinclair nie jest niczyim uczniem: sam stoi za ladą warsztatu, przyjmuje łodzie do naprawy i nocami przerabia własną broń. I jedyna, w której mówi o jedzeniu: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!” ([[stocznia-trzonowiec|Stocznia Trzonowiec]]).
+}}
+
+{{opracowanie
 Piąta przenosi [[ishmael|Ishmael]] do [[stowarzyszenie-shi|Stowarzyszenia Shi]] jako [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południową Sekcję 5]] — i tam po raz pierwszy widać, że bycie Fikserem nie jest awansem, tylko zmianą zleceniodawcy. Ishmael bierze „na ochotnika” roboty, „przed którymi każdy się wzbrania”, a jej historia kończy się podsłuchem pod drzwiami dyrektorki i powrotem bez słowa ([[stowarzyszenie-shi|Stowarzyszenie Shi]]).
 }}
 

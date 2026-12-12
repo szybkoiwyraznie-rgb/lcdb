@@ -27,4 +27,6 @@ Zestawienie nazywa go Inkwizytor-oprawca N Corp. i wymienia cztery ciosy: Brutal
 - Etap 3-16, jedna kopia w pierwszej fali i jedna jako wsparcie ([[odwaga|Odwaga]]).
 - Etap 3-13, jedna kopia jako wsparcie w pierwszej fali na rynku [[calw|Calw]] — etap bez fabuły, więc walka jest jedynym, co o nim wiadomo.
 - Zestawienie pokazuje go też w etapie 3-14.
+- Etap 3-22, trzecie piętro: Spotkanie 30 „Trudna walka” (sektor 6, „Plac obrzędów”) — ×1, poziom 28, w składzie czterech różnych Inkwizytorów plus trzy wsparcia ([[wigilia|Wigilia]]).
+
 }}

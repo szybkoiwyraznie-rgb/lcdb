@@ -57,6 +57,22 @@ Na trzecim piętrze lochu, w [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trup
 Dla [[sinclair|Sinclaira]] ma jedno zdanie i jedno żądanie: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”, a potem „Przyniosłeś monetę?”. To nie jest groźba — to warunek, który zna tylko ona i on. Scena urywa się przed odpowiedzią, więc nie wiadomo, czy Sinclair przyniósł monetę i co miałby z nią zrobić; wiadomo tylko, że Kromer traktuje go jak uczestnika obrzędu, nie jak wroga ([[sinclair|Sinclair]]).
 }}
 
+{{opracowanie
+Dzieciństwo Kromer wreszcie ma scenę. To ona prowadzi Sinclaira przez piwnicę — „Długo czołgaliśmy się szybem, aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury” — i to ona pierwsza wyczuwa, że coś jest przed nimi: „Też to czujesz? Tam przed nami coś jest…!”. Sinclair chce zawrócić, ona nie. Kiedy on się cofa, ona zostaje i patrzy „upojona, jak ktoś, kto w zachwicie stanął przed czymś wielkim, czymś na całe życie” ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
+}}
+
+{{opracowanie
+Nazajutrz nie ma w niej ani śladu strachu: „Sinclair, wielkie dzięki, że pokazałeś mi coś tak cennego”. Wciska mu do ręki dwie dziwne monety i każe je nosić zawsze przy sobie — a potem, gdy Sinclair prosi o klucz do piwnicy, parska: „Pfu, ha, ha, ha!!! A ja myślałam, co ty tak się męczysz, żeby wydusić… Dobra, oddam. Klucz nie jest nam już potrzebny, Sinclair”. To zdanie jest pierwszym miejscem, w którym mówi o sobie w liczbie mnogiej ([[szyb-wentylacyjny|Szyb wentylacyjny]]; [[znak|Znak]]).
+}}
+
+{{opracowanie
+Na Wigilii widzimy, co znaczyło „nam”. Kromer stoi nad ciałami rodziny Sinclaira z młotem oblepionym krwią i mówi: „Zostaw ich, Guido. To taki instynkt przetrwania nieczystości. Albo nie… raczej po prostu boją się, że odetną im prąd. Ha, ha!”. Potem tłumaczy się Sinclairowi jak z drobnej przewiny: „Wiesz, od zawsze nie mogłam znieść, jak się choć trochę zadawałam z takimi brudasami. Czułam się taka nieczysta. Bo jestem filantropką, która kocha ludzi!” ([[wigilia|Wigilia]]).
+}}
+
+{{opracowanie
+Ale nie zabija jego. „Ale ty jesteś moim bohaterem, Sinclair” — mówi, wyjmując z jego kieszeni jedną z dwóch monet — „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię”. Kara, którą mu wymierza, jest trwaniem, nie śmiercią, a ostatnia kwestia Kromer jest pozorem opieki: „Hej! Zabierzcie to dziecko w bezpieczne miejsce! Jak ktoś go tknie, to ze mną będzie miał do czynienia” ([[wigilia|Wigilia]]; [[kromer|Kromer]]).
+}}
+
 {{model pewnosc=45 pytanie="Czy Kromer była w płonącej rezydencji, gdy Guido walczył na dziedzińcu?"
 Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła ani co tam robiła. Ponieważ 3-17 kończyła się jej wejściem w ogień i zdaniem „To ja tu dzierżę”, można przypuszczać, że scena 3-18 dzieje się równolegle z jej własną wyprawą w głąb domu — ale opowieść tego nie potwierdza i nie pokazuje ani jednego kadru z jej wnętrza ([[pozoga|Pożoga]]).
 }}

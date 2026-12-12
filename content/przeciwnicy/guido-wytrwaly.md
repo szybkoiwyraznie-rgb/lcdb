@@ -45,3 +45,11 @@ Guido nie ginie w [[filia-k-02|Filii K-02]] — wraca po walce, gdy „większo�
 {{model pewnosc=45 pytanie="Czy „Młot nie przestanie was ścigać” to groźba, czy wyrok na samego siebie?"
 Guido mówi o Młocie jak o rzeczy, która działa dalej bez niego — i rzeczywiście, Inkwizycja wróci w tej samej scenie, a Saude zostaje, żeby ją zatrzymać. Z drugiej strony Nagel und Hammer to organizacja, którą Guido reprezentuje do końca, więc zdanie może być po prostu ostatnim kazaniem. Opowieść nie pokazuje, kto po nim przyjdzie — tylko że ktoś przychodzi ([[nagel-und-hammer|Nagel und Hammer]]).
 }}
+
+{{opracowanie
+W [[wigilia|Wigilii]] Guido jest już nie przesłuchującym, tylko wykonawcą, i mówi o ofiarach jak o rzeczach: „Że też te nieludzkie twory, zapatrzone w człowieczeństwo, szafują fałszywymi uczuciami”. Sinclair widzi tylko „dziwaczną postać w zardzewiałej srebrnej zbroi”, która uderza jego ojca w głowę — i nie łączy jej od razu z olbrzymem z rynku. To ten sam miecz, tylko bez twarzy ([[wigilia|Wigilia]]; [[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Jego rola na Wigilii jest mniejsza, niż się wydaje: to nie on decyduje o życiu Sinclaira. Kromer mówi mu „Zostaw ich, Guido” i on słucha. Najgroźniejszy człowiek w Calw okazuje się czyimś narzędziem — a jedyną osobą, której nikt nie rozkazuje, jest Kromer ([[kromer|Kromer]]).
+}}
