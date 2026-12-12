@@ -6,7 +6,7 @@ Najpierw [[szyb-wentylacyjny|Szyb wentylacyjny]]: Sinclair kradnie rodzicom kluc
 
 Potem [[wigilia|Wigilia]]: Sinclair idzie do domu wyspowiadać się i wrócić do rodziny, a zastaje „raj, który obrócił się w ruinę”. [[guido-wytrwaly|Guido]] rozbija głowę jego ojca, a Kromer tłumaczy się z tego jak z drobnej przewiny: „Bo jestem filantropką, która kocha ludzi!”. Nie zabija go jednak — wyjmuje mu z kieszeni jedną z dwóch monet i mówi: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię.”
 
-Do kroniki wchodzą trzy karty: [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] — Sinclair, który „wrócił z ksiąg jako ostatni” i nocami spawa broń, żeby „być na coś przydatnym”; [[stocznia-trzonowiec|Stocznia Trzonowiec]], gdzie się te łodzie naprawia; oraz finałowe akapity na kartach [[kromer|Kromer]], [[sinclair|Sinclair]], [[demian|Demian]] i [[calw|Calw]]. Do tego dziewięć kart Inkwizytorów i Anomalii dostaje wpisy o Spotkaniach 28–30 — ostatnim z nich jest „Trudna walka” z czterema różnymi Inkwizytorami naraz.
+Do kroniki wchodzi [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] — Sinclair, który „wrócił z ksiąg jako ostatni” i nocami spawa broń, żeby „być na coś przydatnym”. Stocznia okazuje się drugim wydziałem [[biuro-trzonowiec|Trzonowca]], obok biura kontraktów, w którym pracuje Yi Sang: ta sama nazwa, to samo stowarzyszenie, dwie różne prace. Do tego finałowe akapity na kartach [[kromer|Kromer]], [[sinclair|Sinclair]], [[demian|Demian]] i [[calw|Calw]]. Do tego dziewięć kart Inkwizytorów i Anomalii dostaje wpisy o Spotkaniach 28–30 — ostatnim z nich jest „Trudna walka” z czterema różnymi Inkwizytorami naraz.
 
 ## 2026-12-12 — Klasa
 

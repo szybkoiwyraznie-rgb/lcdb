@@ -3,20 +3,20 @@ typ: tozsamosc
 slug: fikser-stoczni-trzonowiec-sinclair
 tytul: Fikser Stoczni Trzonowiec
 grzesznik: sinclair
-frakcje: [stocznia-trzonowiec, biuro-trzonowiec, limbus-company]
+frakcje: [biuro-trzonowiec, limbus-company]
 kolejnosc: 34
-przypisanie: "Season 2: Reminiscence [S.E.A]"
+przypisanie: "Season 2: Reminiscence [Special Attendance Check Event]"
 zapis: rozgrywka/zapisy/2026-12-12-198-fikser-stoczni-trzonowiec-sinclair-tozsamosc.md
 streszczenie: "Sinclair jako Fikser w stoczni Trzonowiec: nocami spawa i przerabia broń, żeby łowić śmieciokraby, a we dnie obsługuje klientów, którzy przychodzą oddać łódź do naprawy. Wszystko robi z jednego powodu — żeby się na coś przydać."
 pojecia: [tozsamosci, fikserzy]
-tagi: [grzesznicy, tozsamosci, stocznia-trzonowiec, fikserzy, canto-iii]
+tagi: [grzesznicy, tozsamosci, biuro-trzonowiec, fikserzy, canto-iii]
 utworzono: 2026-12-12
 ---
 
 ## Opis
 
 {{opracowanie
-[[sinclair|Sinclair]] w tej Tożsamości nie jest już chłopcem z Calw ani kandydatem na Fiksera — jest człowiekiem, który „z ksiąg wrócił jako ostatni” i przeżył tylko dlatego, że ktoś go znalazł. Narrator mówi to bez ozdób: „Sam wrócił z ksiąg jako ostatni i odnaleziono go przed śmiercią głodową tylko dzięki szczęściu”. Stocznia przyjęła go, bo trzeba było pracować, a nie dlatego, że umiał — „umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne” ([[stocznia-trzonowiec|Stocznia Trzonowiec]]).
+[[sinclair|Sinclair]] w tej Tożsamości nie jest już chłopcem z Calw ani kandydatem na Fiksera — jest człowiekiem, który „z ksiąg wrócił jako ostatni” i przeżył tylko dlatego, że ktoś go znalazł. Narrator mówi to bez ozdób: „Sam wrócił z ksiąg jako ostatni i odnaleziono go przed śmiercią głodową tylko dzięki szczęściu”. Stocznia przyjęła go, bo trzeba było pracować, a nie dlatego, że umiał — „umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne” ([[biuro-trzonowiec|Trzonowiec]]).
 }}}}
 
 {{opracowanie
@@ -24,15 +24,15 @@ Jego odpowiedzią na to jest rzemiosło, i to rzemiosło gorsze niż u innych. �
 }}}}
 
 {{opracowanie
-Broń drży, i to jest cały jego styl walki. „Zaciekły atak” nakłada Drżenie na siebie i na cel, „Spokojnie…” tym samym cięciem dokłada go więcej, a „Ryzykowne zagranie” wybucha nim w twarz — „Przy mniej niż 10 Licznika Drżenia zyskuje 10 Drżenia i wywołuje na sobie [Wybuch Drżenia]”. Dwie zdolności, które ma zawsze, też są o drżeniu: bojowa „Niestabilna moc” sprawia, że przy trafieniu awersem przy 10+ Drżenia efekty monet nakładają o 1 więcej, a wsparcie „Zmodyfikowana moc” daje to samo jednemu sojusznikowi. Obrona nazywa się „Cholerne kraby…!” i daje Ochronę przed Rozerwaniami, więc nawet blok jest w tej Tożsamości skargą na pracę ([[stocznia-trzonowiec|Stocznia Trzonowiec]]; [[peccatulum-irae|Peccatulum Irae]]).
+Broń drży, i to jest cały jego styl walki. „Zaciekły atak” nakłada Drżenie na siebie i na cel, „Spokojnie…” tym samym cięciem dokłada go więcej, a „Ryzykowne zagranie” wybucha nim w twarz — „Przy mniej niż 10 Licznika Drżenia zyskuje 10 Drżenia i wywołuje na sobie [Wybuch Drżenia]”. Dwie zdolności, które ma zawsze, też są o drżeniu: bojowa „Niestabilna moc” sprawia, że przy trafieniu awersem przy 10+ Drżenia efekty monet nakładają o 1 więcej, a wsparcie „Zmodyfikowana moc” daje to samo jednemu sojusznikowi. Obrona nazywa się „Cholerne kraby…!” i daje Ochronę przed Rozerwaniami, więc nawet blok jest w tej Tożsamości skargą na pracę ([[biuro-trzonowiec|Trzonowiec]]; [[peccatulum-irae|Peccatulum Irae]]).
 }}}}
 
 {{opracowanie
-Najsmutniejsze jest to, do czego doprowadziła go praca: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!”. Człowiek, który w dzieciństwie zgorszył się protezą ojca, uczy się jeść kraby z morza, którego nie ma, i mówić o tym lekko. A kwestia po pokonaniu wroga — „Teraz wracam dokończyć zaległą robotę” — brzmi, jakby praca była jedyną rzeczą, jaka mu została ([[sinclair|Sinclair]]; [[stocznia-trzonowiec|Stocznia Trzonowiec]]).
+Najsmutniejsze jest to, do czego doprowadziła go praca: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!”. Człowiek, który w dzieciństwie zgorszył się protezą ojca, uczy się jeść kraby z morza, którego nie ma, i mówić o tym lekko. A kwestia po pokonaniu wroga — „Teraz wracam dokończyć zaległą robotę” — brzmi, jakby praca była jedyną rzeczą, jaka mu została ([[sinclair|Sinclair]]; [[biuro-trzonowiec|Trzonowiec]]).
 }}}}
 
 {{model pewnosc=45 pytanie="Czy ta Tożsamość jest wspomnieniem Sinclaira, czy sceną z innego Świata Lustrzanego?"
-Historia mówi o rzeczach, których kronika nie opowiada: o powrocie „z ksiąg”, o uratowaniu przed śmiercią głodową, o przodownicy i załodze. To brzmi jak przeszłość gdzie indziej, nie jak Calw — a jednak jego odpowiedzi wracają do domu: „muszę ćwiczyć, choćby po to, żeby wrócić tam, gdzie mieszkałem”. Możliwe, że to przyszłość po Calw, a może los równoległy, w którym Sinclair nie spotkał [[kromer|Kromer]] — tekst tego nie rozstrzyga ([[tozsamosci|Tożsamości]]; [[stocznia-trzonowiec|Stocznia Trzonowiec]]).
+Historia mówi o rzeczach, których kronika nie opowiada: o powrocie „z ksiąg”, o uratowaniu przed śmiercią głodową, o przodownicy i załodze. To brzmi jak przeszłość gdzie indziej, nie jak Calw — a jednak jego odpowiedzi wracają do domu: „muszę ćwiczyć, choćby po to, żeby wrócić tam, gdzie mieszkałem”. Możliwe, że to przyszłość po Calw, a może los równoległy, w którym Sinclair nie spotkał [[kromer|Kromer]] — tekst tego nie rozstrzyga ([[tozsamosci|Tożsamości]]; [[biuro-trzonowiec|Trzonowiec]]).
 }}}}
 
 ## Słowa

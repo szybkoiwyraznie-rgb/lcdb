@@ -223,7 +223,22 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]').sort(),
-    ['fikser-biura-trzonowiec-yi-sang', 'fikser-warsztatu-rozany-klucz-meursault'].sort(), 'Season 2: Reminiscence — dwie Tożsamości');
+    ['fikser-biura-trzonowiec-yi-sang', 'fikser-stoczni-trzonowiec-sinclair', 'fikser-warsztatu-rozany-klucz-meursault'].sort(),
+    'Season 2: Reminiscence [Special Attendance Check Event] — trzy Tożsamości');
+
+  // Nazwa przypisania jest dosłowna (ADR 0039), ale nie dowolna: literówka tworzy nową grupę,
+  // a testy list nie zauważą jej, dopóki nie sprawdzą każdej grupy osobno. Dlatego zbiór nazw
+  // jest zamknięty na to, co podaje katalog. S.E.A i zwykła pula sezonowa to osobne wydarzenia
+  // tego samego sezonu — jeśli dojdą, dopisz je tutaj świadomie, nie przez przeoczenie.
+  const znanePrzypisania = new Set([
+    'Standard',
+    'Season 1: Orientation',
+    'Season 2: Reminiscence [Special Attendance Check Event]',
+    'Season 3: Bon Voyage',
+  ]);
+  for (const t of tozsamosci) {
+    assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);
+  }
 
   // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
   const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');

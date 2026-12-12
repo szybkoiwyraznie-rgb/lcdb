@@ -100,7 +100,7 @@ Szósta zostawia [[rodion|Rodion]] w [[stowarzyszenie-zwei|Stowarzyszeniu Zwei]]
 }}
 
 {{opracowanie
-Do tego dochodzi jeszcze [[sinclair|Sinclair]] w [[stocznia-trzonowiec|Stoczni Trzonowiec]] — [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]. To Tożsamość, w której Sinclair nie jest niczyim uczniem: sam stoi za ladą warsztatu, przyjmuje łodzie do naprawy i nocami przerabia własną broń. I jedyna, w której mówi o jedzeniu: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!” ([[stocznia-trzonowiec|Stocznia Trzonowiec]]).
+Do tego dochodzi jeszcze [[sinclair|Sinclair]] w wydziale stoczni [[biuro-trzonowiec|Trzonowca]] — [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]]. To Tożsamość, w której Sinclair nie jest niczyim uczniem: sam stoi za ladą warsztatu, przyjmuje łodzie do naprawy i nocami przerabia własną broń. I jedyna, w której mówi o jedzeniu: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!” ([[biuro-trzonowiec|Trzonowiec]]).
 }}
 
 {{opracowanie
