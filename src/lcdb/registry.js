@@ -5,6 +5,7 @@
  * testy integralności i przeglądarka (backlinki, tagi, listy).
  */
 
+import { podzielNaBoksy } from './scena-sekcje.js';
 import { SLUG_RE, hrefDlaSlug, slugify } from './links.js';
 import {
   nazwaBlokuOtwarcia, parsujAtrybutyBloku, POCHODZENIA, RODZAJE_TRESCI,
@@ -627,9 +628,6 @@ export function walidujStrone(strona, ctx) {
       if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
         p.push(`${gdzie}: E.G.O wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard") — ADR 0039, 0041`);
       }
-      if (typeof strona.streszczenie !== 'string' || strona.streszczenie.trim() === '') {
-        p.push(`${gdzie}: E.G.O wymaga krótkiego "streszczenie"`);
-      }
       break;
     }
     default:
@@ -969,22 +967,23 @@ export function czyArchiwumTozsamosci(sciezka) {
  */
 export const EGO_RE = /-ego\.md$/;
 const EGO_NAGLOWEK_RE = /^###\s+\S/;
-const EGO_GRZESZNIK_RE = /^\*Podstawowe E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
 const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Pasywka):\s+(.+?)\s*$/;
-const EGO_KWESTIA_RE = /^-\s+\*\*(?:Aktywacja|Wyzwolenie) E\.G\.O:\*\*\s+\S/;
+const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
 
 export function czyArchiwumEgo(sciezka) {
   return EGO_RE.test(String(sciezka ?? ''));
 }
 
-/** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka] }]`. */
+/** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka], kwestie }]`. */
 export function rozbierzEgo(tekst) {
   const karty = [];
   let biezaca = null;
   for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
     const t = wiersz.match(EGO_NAGLOWEK_RE);
-    if (t) { biezaca = { nazwa: wiersz.replace(/^###\s+/, '').trim(), grzesznik: null, nazwy: [] }; karty.push(biezaca); continue; }
+    if (t) { biezaca = { nazwa: wiersz.replace(/^###\s+/, '').trim(), grzesznik: null, nazwy: [], kwestie: [] }; karty.push(biezaca); continue; }
     if (!biezaca) continue;
+    if (EGO_KWESTIA_RE.test(wiersz)) biezaca.kwestie.push(wiersz.trim());
     const g = wiersz.match(EGO_GRZESZNIK_RE);
     if (g) { biezaca.grzesznik = g[1]; continue; }
     const n = wiersz.match(EGO_NAZWA_RE);
@@ -993,11 +992,43 @@ export function rozbierzEgo(tekst) {
   return karty;
 }
 
-/** Nazwy z archiwum E.G.O (imiona E.G.O, Grzesznicy, Przebudzenia) bez wzmianki na żadnej karcie. */
-export function brakujaceNazwyEgo(tekst, tresciKart = []) {
-  const tresci = [...tresciKart].map(normalizujTekst);
-  const nazwy = [...new Set(rozbierzEgo(tekst).flatMap((t) => [t.nazwa, ...(t.grzesznik ? [t.grzesznik] : []), ...t.nazwy]))];
-  return nazwy.filter((n) => !tresci.some((k) => k.includes(normalizujTekst(n))));
+/** ADR 0041: cudza karta ani wzmianka w dzienniku nie zastępują własnego cytatu. */
+export function sprawdzKartyEgo(zapisy, strony) {
+  const problemy = [];
+  const karty = strony.filter((s) => s.typ === 'ego');
+  const pozostale = new Set(karty);
+  for (const [plik, tekst] of zapisy) {
+    if (!czyArchiwumEgo(plik)) continue;
+    const wpisy = rozbierzEgo(tekst);
+    if (!wpisy.length) problemy.push(`${plik}: brak wpisów E.G.O`);
+    for (const wpis of wpisy) {
+      const gdzie = `${plik}: ${wpis.nazwa}`;
+      const karta = karty.find((k) => k.zapis === plik && k.tytul === wpis.nazwa);
+      if (!karta) { problemy.push(`${gdzie}: brak karty E.G.O`); continue; }
+      pozostale.delete(karta);
+      const podpis = slugify(wpis.grzesznik ?? '');
+      // Podpis bywa w dopełniaczu (Yi Sanga, Meursaulta, Heathcliffa).
+      if (!podpis || ![karta.grzesznik, `${karta.grzesznik}a`].includes(podpis)) {
+        problemy.push(`${gdzie}: niezgodny Grzesznik (${wpis.grzesznik})`);
+      }
+      const boksy = podzielNaBoksy(karta.body);
+      const opis = boksy.find((b) => b.tytul === 'Opis');
+      const proza = opis?.bloki.map((b) => b.tresc).join('\n') ?? '';
+      if (!proza) problemy.push(`${gdzie}: brak opisu`);
+      for (const nazwa of [wpis.grzesznik, ...wpis.nazwy]) {
+        if (nazwa && ![karta.tytul, karta.streszczenie, proza].some((t) => normalizujTekst(t).includes(nazwa))) {
+          problemy.push(`${gdzie}: brak nazwy ${nazwa}`);
+        }
+      }
+      const cytaty = boksy.filter((b) => b.tytul === 'Kwestie').flatMap((b) => b.bloki)
+        .filter((b) => b.otwarcie === '{{dostawa').flatMap((b) => wytnijBlokiZapisu(b.tresc));
+      if (!wpis.kwestie.length || cytaty.join('\n').trim() !== wpis.kwestie.join('\n')) {
+        problemy.push(`${gdzie}: niezgodne cytaty w sekcji Kwestie`);
+      }
+    }
+  }
+  for (const k of pozostale) problemy.push(`${k.slug}: brak odrębnego wpisu w ${k.zapis}`);
+  return problemy;
 }
 
 /** Wiersze archiwum E.G.O, które muszą trafić dosłownie na kartę: same słowa kwestii i wyzwolenia. */
@@ -1151,6 +1182,7 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   if (czyArchiwumNotatek(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum notatek "${strona.zapis}" — Notatki Dantego trafiają na karty encji (ADR 0021)`];
   }
+  if (czyArchiwumEgo(strona.zapis)) return [`${gdzie}: scena nie może opierać się na archiwum E.G.O (ADR 0041)`];
   if (czyArchiwumTozsamosci(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum Tożsamości "${strona.zapis}" — opis, kwestie i nazwy trafiają na karty encji (ADR 0022)`];
   }

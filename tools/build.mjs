@@ -17,7 +17,7 @@ import {
 } from './content-loader.mjs';
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
-  zbudujRejestr, walidujStrone, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
+  zbudujRejestr, walidujStrone, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
   sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika,
   sprawdzPorzadekEpizodow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
   resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
@@ -104,6 +104,7 @@ export function zbudujDane({ root = ROOT } = {}) {
 
   // Każdy przeciwnik z zestawień ma własną kartę, a karta nadąża za zestawieniami (ADR 0026).
   const poprawne = suroweStrony.filter((s) => !s.problem);
+  problemy.push(...sprawdzKartyEgo(zapisy, poprawne));
   const starcia = starciaZZestawien(zapisy, poprawne);
   problemy.push(...sprawdzKartyPrzeciwnikow(starcia, poprawne));
 

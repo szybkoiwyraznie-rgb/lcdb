@@ -124,6 +124,8 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
 
 ### 3.12. `ego` (`content/ego/`)
 Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzesznika jest kafelek w galerii „E.G.O"; opis, kwestie i szkielet Przebudzenia stoją tutaj. Strona pokazuje pasek jej Grzesznika (skróty, Tożsamości, E.G.O, poprzedni i następny Grzesznik).
+
+`npm run zapis` i build porównują osobno każdą kartę z wpisem o tym samym tytule we wskazanym archiwum. W `## Kwestie` cytujemy w `{{dostawa` i `:::zapis` wszystkie wiersze Aktywacji, Wyzwolenia i E.G.O w szale, z etykietami w kolejności katalogu.
 - **Obowiązkowe sekcje `##`:** `Opis` (czym jest Przebudzenie, co mówi o Grzeszniku, nazwy Przebudzenia i Pasywki w tekście), `Kwestie` (słowa Aktywacji i Wyzwolenia w bloku `:::zapis`).
 - **Pola własne:**
   - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`;

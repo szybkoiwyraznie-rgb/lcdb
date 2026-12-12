@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { wczytajStrony, wczytajZapisy } from './content-loader.mjs';
 import {
-  sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
+  sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
   brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow, etapZNazwyArchiwum, brakujaceNazwyTozsamosci, rozbierzTozsamosci,
 } from '../src/lcdb/registry.js';
 
@@ -42,6 +42,10 @@ for (const s of wybrane) {
 
 // Cytaty :::zapis na kartach encji muszą być dosłowne względem któregoś archiwum (ADR 0017).
 if (!filtr) {
+  const bledyEgo = sprawdzKartyEgo(zapisy, karty);
+  problemow += bledyEgo.length;
+  for (const x of bledyEgo) console.log(`✗ ${x}`);
+  if (!bledyEgo.length) console.log('✓ E.G.O — nazwy i kwestie na właściwych kartach (ADR 0041)');
   let cytatow = 0;
   for (const k of karty) {
     const p = sprawdzWiernoscCytatow(k, tekstyCytatow(zapisy));
@@ -67,6 +71,7 @@ for (const s of strony) {
 
 for (const [sciezka, tekst] of zapisy) {
   const rodzaj = rodzajArchiwum(sciezka);
+  if (rodzaj === 'ego') continue; // Kontrola całego katalogu powyżej, niezależnie od scen.
   if (rodzaj === 'wskazowki') {
     console.log(`✓ ${sciezka} — archiwum wskazówek, poza pokryciem scen (ADR 0016)`);
     continue;

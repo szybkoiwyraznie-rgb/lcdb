@@ -11,7 +11,7 @@ import {
   renderMarkdown, POCHODZENIA, RODZAJE_TRESCI, POZIOMY_WYCOFANE, czyPewnosc,
 } from '../src/lcdb/markdown.js';
 import {
-  policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
+  sprawdzKartyEgo, policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
   czyArchiwumPiosenki, niepokryteWierszeKart, sprawdzZagniezdzoneWarstwy, sprawdzEtapyBezFabuli,
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
@@ -888,4 +888,24 @@ test('archiwum historii Tożsamości musi mieć końcówkę -tozsamosc, inaczej 
   // Historia Tożsamości bez końcówki nazwy jest czytana jako archiwum etapu i ginie z pokrycia kart.
   assert.equal(rodzajArchiwum('rozgrywka/zapisy/2026-12-07-126-canto-iii-unikajacy-etapy-3-4-3-5.md'), 'fabula');
   assert.equal(rodzajArchiwum('rozgrywka/zapisy/2026-12-07-126-zastepca-kierownika-lccb-ishmael-historia-tozsamosc.md'), 'tozsamosc');
+});
+
+test('E.G.O: każda karta odpowiada własnemu wpisowi, również kwestie w szale (ADR 0041)', () => {
+  const zapis = 'rozgrywka/zapisy/x-ego.md';
+  const kwestia = '- **E.G.O w szale:** Słowa.';
+  const wpis = `### Worek\nStandard\n*Podstawowe E.G.O Heathcliffa*\n${kwestia}\n#### Przebudzenie: Worek\n#### Pasywka: Przekora`;
+  const drugi = wpis.replace('Podstawowe', 'Podstawowy Sprzęt').replace('Heathcliffa', 'Gregor')
+    .replaceAll('Worek', 'Ręka').replace('E.G.O w szale', 'Aktywacja E.G.O');
+  const zapisy = new Map([[zapis, `${wpis}\n${drugi}`]]);
+  const body = `## Opis\n{{opracowanie\nPrzekora Heathcliffa\n}}\n## Kwestie\n{{dostawa\n:::zapis\n${kwestia}\n:::\n}}`;
+  const a = { typ: 'ego', tytul: 'Worek', grzesznik: 'heathcliff', zapis, body };
+  const b = { ...a, tytul: 'Ręka', grzesznik: 'gregor', body: body.replace('Heathcliffa', 'Gregor').replace('E.G.O w szale', 'Aktywacja E.G.O') };
+  assert.deepEqual(sprawdzKartyEgo(zapisy, [a, b]), []);
+  for (const zmiana of [
+    { grzesznik: 'gregor' }, { zapis: 'brak-ego.md' }, { body: b.body },
+    { body: body.replace('Przekora', '') }, { body: body.replace('Kwestie', 'Inne') },
+    { body: body.replace(kwestia, '') },
+  ]) assert.ok(sprawdzKartyEgo(zapisy, [{ ...a, ...zmiana }, b]).length);
+  assert.ok(sprawdzKartyEgo(zapisy, [a]).length);
+  assert.ok(sprawdzWiernoscSceny({ typ: 'scena', zapis, body }, wpis).some((x) => x.includes('0041')));
 });
