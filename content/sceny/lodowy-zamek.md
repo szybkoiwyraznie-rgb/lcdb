@@ -16,6 +16,7 @@ konteksty: [zbrodnia-i-kara]
 pojecia: [znak]
 sekcje_analizy:
   - "Konfesjonał → Lodowy zamek, w którym śpią sąsiedzi"
+  - "Wyznanie Rodion → Wyznanie Rodion"
 tagi: [canto-ii, rodion, zbrodnia-i-kara]
 utworzono: 2026-12-06
 ---
@@ -83,6 +84,11 @@ Kiedy staliśmy jak skuci mrozem i tylko na niego patrzyliśmy, Rodion powoli wy
 **Rodion:** …Chwila. Mogę już przestać?
 **Sonya:** To miejsce to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi.
 **Sonya:** A konfesjonał istnieje przede wszystkim po to, by grzesznik okazał skruchę.
+:::
+
+### Wyznanie Rodion
+
+:::zapis
 **Bezlitosna poborczyni podatków:** ... ....... ... .... ....... .. ....
 **Rodion:** Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…
 **Sonya:** Ale Rodia…
@@ -171,6 +177,8 @@ Sonya odwraca zarzut w pomiar zamku: „To miejsce było kiedyś tylko trochę d
 {{opracowanie
 Zasada Sonyi: „musimy poczekać na właściwy moment” — a Rodion liczy ceny czekania: „ten ‘moment’… nie przyszedł, kiedy najmłodszy z Jurodiwych… mały Iwan jadł resztki wygrzebane ze śmieci, ani nawet wtedy, kiedy się nimi udławił i umarł.” Sonya: „Mówię o redystrybucji bogactwa. A na drodze ku temu zawsze zdarzają się drobne zgrzyty.” Rodion: „Drobne? Przecież zaczynaliśmy po to, żeby pomagać właśnie drobnym ludziom.” — dzielnica potrzebowała „kogoś, kto bez wahania podniesie leżącą przed nim siekierę.” Sonya nazywa to miejsce: „To miejsce to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi. A konfesjonał istnieje przede wszystkim po to, by grzesznik okazał skruchę.” ([[zlote-galezie|Złota Gałąź]]).
 }}
+
+### Wyznanie Rodion
 
 {{opracowanie
 Wyznanie pada w całości: „Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…” — Sonya: „…przecież wiedziałaś, że starucha, która całe życie tylko łupiła sąsiadów, nie jest kimś, kto nagle wszystkich ogarnie miłością i odda swoje pieniądze. Gdybyś myślała inaczej, nie brałabyś ze sobą siekiery.” A [[rodion|Rodion]]: „Tak. To ja rozłupałam jej głowę. Jak rozcina się brzuch gęsi znoszącej złote jaja, tak ja czysto rozpłatałam staruszce czaszkę. W końcu ktoś musiał to zrobić. Nie?” — „A w tym brzuchu naprawdę było pełno złotych jaj.” [[sonya|Sonya]] domyka kontekst: starucha „była poborczynią podatków z wielką władzą w Dystrykcie 25”, a „panoszyć się mogła tylko dlatego… że ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”; „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny.” Zemsta rodziny spadła na Zaułki: „Mieszkańcy Zaułków, uradowani, że pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże. Zupełnie jak te wieże z aut przed kasynem.” ([[srodkowy-palec|Środkowy Palec]]; [[przeszlosc-rodion|Przeszłość Rodion]]).

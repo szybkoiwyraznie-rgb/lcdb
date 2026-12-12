@@ -14,6 +14,7 @@ watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie, ego, herezja]
 sekcje_analizy:
   - "Uraza Kromer → Uraza Kromer"
+  - "Przybycie Demiana i rozmowa z Dantem → Przybycie Demiana i rozmowa z Dantem"
 tagi: [canto-iii, sinclair, kromer, final, boss, zlota-galez]
 utworzono: 2026-12-12
 ---
@@ -110,6 +111,11 @@ Czując wyraźnie kształt ciała, które się rozpuszcza…
 **Dante:** Nie oczami, trzeba patrzeć sercem!
 Wołam do Sinclaira ostatkiem głosu.
 **Dante:** Tylko wtedy… zobaczysz to, co najważniejsze.
+:::
+
+### Przybycie Demiana i rozmowa z Dantem
+
+:::zapis
 **???:** Tylko wtedy… zobaczysz to, co najważniejsze.
 Wtedy
 ktoś cicho się zbliżył.
@@ -220,6 +226,8 @@ Jej argument jest prosty i dlatego straszny: „Sinclair, tak naprawdę się ba�
 {{opracowanie
 Ratuje go nie moc, tylko głos. Dante, który sam się roztapia i wie, że „wiedziałem, że tak skończę: zginę, bawiąc się byle jak w żałosnego Kierownika”, krzyczy „Nie oczami, trzeba patrzeć sercem! Tylko wtedy… zobaczysz to, co najważniejsze”. To odwrócenie zdania Demiana z klasy — tam prawda była o świecie, tu jest o patrzeniu ([[dante|Dante]]; [[demian|Demian]]).
 }}
+
+### Przybycie Demiana i rozmowa z Dantem
 
 {{opracowanie
 I wtedy przychodzi ktoś, kogo kronika zapowiadała od pierwszego wejrzenia przez okno. „Poruszał się bardzo lekko, jakby unosił się w powietrzu… Wyglądał jak ktoś, kto zrzucił z siebie cały ciężar świata, a zarazem z każdym jego krokiem powietrze zdawało się przygniatać wszystkich wokół”. Demian powtarza zdanie Dantego jak echo i dodaje własne: „Jeśli zobaczysz to, co najważniejsze… nie będziesz musiał zabijać samego siebie przez płytkie groźby i oszustwa” ([[demian|Demian]]).
