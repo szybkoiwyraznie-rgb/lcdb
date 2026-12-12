@@ -1,3 +1,11 @@
+## 2026-12-12 — Uliczka w południowym słońcu
+
+Sinclair budzi się „pośrodku uliczki rozgrzanej w samo południe palącym słońcem”, otępiały, i po raz pierwszy widzi [[demian|Demiana]] tak, jak go naprawdę widzi: bez kroków, bez cienia, bez świata, do którego należy. „Dlaczego wszystko przychodzi samotnie i bezgłośnie, w ciszy, jakby nie należało do żadnego świata?” — pyta sam siebie, i sam sobie odpowiada wyliczeniem: „Śmierć rodziny, świat zła, rozpacz… I ty też.”
+
+Demian nie zaprzecza. Pyta tylko „Boisz się, Sinclair?”, i mówi dwa zdania, które są obietnicą i groźbą naraz: „Kiedyś rozbijesz to wszystko i wyrwiesz się w górę” oraz „Ja… chcę zobaczyć ciebie całego, wydobytego na wierzch”. A potem Sinclair czuje chłód — „jakbym wgryzał się w zimne wnętrze niedopieczonego indyka” — i znów traci przytomność.
+
+Do kroniki wchodzi [[poludniowa-sekcja-4-stowarzyszenia-cinq-outis|Południowa Sekcja 4 Stowarzyszenia Cinq]] — [[outis|Outis]] jako szpadzistka, która całą walkę trzyma dystans „odmierzan[y] linijką” i mówi o sobie bez fałszywej skromności. Opisuje ją dziennikarka, którą Outis oprowadza po zaułkach: notuje „Chyba bardzo sztywna” i „Chyba też bardzo dumna z siebie”, a potem przekreśla drugą uwagę — bo „nie była to żadna przechwałka, tylko po prostu stwierdzenie faktu”. Karta [[stowarzyszenie-cinq|Stowarzyszenia Cinq]] dostaje pierwszą sekcję o Światach Lustrzanych, a [[limbus-company|Limbus Company]] — akapit o tym, że Outis poza firmą nie dowodzi nikim.
+
 ## 2026-12-12 — Szyb wentylacyjny i Wigilia
 
 Dwie sceny, które zamykają wspomnienie Sinclaira — i całe Canto III w tym miejscu, w którym kończy się niewiedza.

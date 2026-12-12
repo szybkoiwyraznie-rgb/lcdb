@@ -29,5 +29,6 @@ Jego odporności mówią o tym samym, co nazwa: jest odporne na Żądzę i Obża
 - [[filia-k-02|Filia K-02]] — Spotkanie 2 (piętro 1, sektor 1), jedna w pierwszej fali obok Peccatulum Irae i Superbiae. Zestawienie: ×19 w 12 spotkaniach, także jako wsparcie.
 - Loch pod [[calw|Calw]], etap 3-22 (piętro 2) — Spotkanie 13 „Walka z Anomalią” (sektor 0, „Korytarz podziemnego kościoła”): ×1, poziom 25, obok dwóch [[peccatulum-irae|Peccatulum Irae]]; Spotkanie 15 (sektor 1): ×1, poziom 25, obok dwóch [[peccatulum-superbiae|Peccatulum Superbiae]]. Po raz pierwszy Luxuriae staje sama w parze z Superbiae, bez Irae ([[pieczec-n-corp|Pieczęć N Corp.]]).
 - Etap 3-22, trzecie piętro: Spotkanie 27 „Walka z Anomalią” (sektor 3, „Plac obrzędów”) — ×1 w pierwszej fali i ×1 jako wsparcie, poziom 28, obok dwóch [[peccatulum-irae|Peccatulum Irae]] i dwóch [[peccatulum-superbiae|Superbiae]]. Pierwszy raz w tym lochu Peccatula stają w szyku mieszanym, wszystkie trzy rodzaje naraz ([[klasa|Klasa]]).
+- Etap 3-22, trzecie piętro: Spotkanie 31 „Walka z Anomalią” (sektor 7, „Plac obrzędów”) — ×3, poziom 29, obok [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytora, w Którym Jest Wszystko]]. Trzy sztuki w jednej fali to największa grupa Luxuriae w kronice ([[uliczka-w-poludniowym-sloncu|Uliczka w południowym słońcu]]).
 
 }}

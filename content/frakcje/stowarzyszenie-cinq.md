@@ -23,6 +23,20 @@ Druga część zapisku mówi o tym, czego stowarzyszenie nie robi: pojedynków j
 Notatka mówi o zleceniu, nie o wyroku: ktoś przyjmuje wyzwanie (albo musi je rzucić), a Cinq kogoś w tym zastępuje. Opowieść nie pokazała ani jednego pojedynku, więc nie wiadomo, czy rozstrzyga on spór prawnie, czy tylko rozrywa ludzi na strzępy za pieniądze ([[stowarzyszenie-cinq|Cinq]]).
 }}
 
+## W Światach Lustrzanych
+
+{{opracowanie
+W kronice Cinq występuje na razie raz i od strony najnudniejszej z możliwych: przez wywiad. [[outis|Outis]] w Tożsamości [[poludniowa-sekcja-4-stowarzyszenia-cinq-outis|Południowa Sekcja 4 Stowarzyszenia Cinq]] prowadzi dziennikarkę zaułkami, „ponad pół godziny”, i odpowiada jej „na prawie wszystkie pytania” — a dziennikarka notuje gęsto, w przeciwieństwie do „kilku marnych linijek z poprzedniego wywiadu”. Rozmówczyni porównuje Cinq z [[stowarzyszenie-zwei|Zwei]]: tam wywiad był pusty, tu jest materiał.
+}}
+
+{{opracowanie
+Ważniejsze od wywiadu jest to, co mówi o samym stowarzyszeniu. Outis wspomina „dyrektor Sekcji 5 Południa… Don Quixote”, a więc Cinq dzieli się na Sekcje i ma dyrektorów, tak jak Zwei — i tak jak tam, Sekcja 4 i Sekcja 5 są osobnymi jednostkami z własnym zwierzchnikiem. O „naszym dyrektorze Sekcji 4” mówi z kolei: „Gdy z rapierem w dłoni staje do pojedynku, aż ciarki przechodzą”, i dodaje, że „taki styl walki niełatwo byłoby skopiować” ([[don-quixote|Don Quixote]]).
+}}
+
+{{opracowanie
+Notatki Dantego mówią o zleceniach, a Outis mówi o codzienności: „Patrol… to nie jest. W zaułkach zawsze znajdą się chętni na pojedynek w zastępstwie, więc po prostu krążę w celach handlowych”. Stowarzyszenie od pojedynków okazuje się więc stowarzyszeniem, które na pojedynki **czeka** — i łazi po zaułkach, żeby kogoś znaleźć ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

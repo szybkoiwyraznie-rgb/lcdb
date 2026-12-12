@@ -208,7 +208,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 23, 'dwadzieścia trzy Tożsamości z podstawy');
+  assert.equal(standard.length, 24, 'dwadzieścia cztery Tożsamości z podstawy');
 
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [

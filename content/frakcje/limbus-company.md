@@ -104,6 +104,10 @@ Do tego dochodzi jeszcze [[sinclair|Sinclair]] w wydziale stoczni [[biuro-trzono
 }}
 
 {{opracowanie
+[[outis|Outis]] dostaje przy tym własne miejsce poza firmą: [[poludniowa-sekcja-4-stowarzyszenia-cinq-outis|Południowa Sekcja 4 Stowarzyszenia Cinq]] — jako szpadzistka, która całą walkę trzyma dystans „odmierzan[y] linijką”. To Tożsamość nietypowa, bo Outis nie dowodzi w niej nikim: jest jednym z Fikserów Cinq i mówi o tym bez fałszywej skromności. A dziennikarka, która ją opisuje, musi przekreślić notatkę o dumie — „bo nie była to żadna przechwałka, tylko po prostu stwierdzenie faktu” ([[stowarzyszenie-cinq|Stowarzyszenie Cinq]]).
+}}
+
+{{opracowanie
 Piąta przenosi [[ishmael|Ishmael]] do [[stowarzyszenie-shi|Stowarzyszenia Shi]] jako [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południową Sekcję 5]] — i tam po raz pierwszy widać, że bycie Fikserem nie jest awansem, tylko zmianą zleceniodawcy. Ishmael bierze „na ochotnika” roboty, „przed którymi każdy się wzbrania”, a jej historia kończy się podsłuchem pod drzwiami dyrektorki i powrotem bez słowa ([[stowarzyszenie-shi|Stowarzyszenie Shi]]).
 }}
 

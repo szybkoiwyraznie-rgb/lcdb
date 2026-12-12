@@ -42,4 +42,6 @@ Obie są Anomaliami z tego samego lochu, obie mają „ramię” jako osobną cz
 {{opracowanie
 - Etap 3-22, spotkanie 18 „Walka z Anomalią” (piętro 2, sektor 5, „Wejście do kościoła”): ×2, poziom 24, obok dwóch [[pracy-naprzod-inkwizytor-n-corp|Prących naprzód Inkwizytorów]].
 - W zestawieniu tej części występuje ×5 w dwóch spotkaniach (poziomy 24 i 29). Drugie z nich to walka po wyborze „Rozwiązać to siłą” w Obrzędzie ostatecznym — tam staje po jednej, razem z [[czworonozna-bestia|Czworonożną Bestią]].
+- Etap 3-22, trzecie piętro: Spotkanie 32 „Walka z Anomalią” (sektor 8, „Plac obrzędów”) — ×3, poziom 29, bez wsparcia. Pierwsze spotkanie w kronice, w którym ta sama Anomalia staje trzy razy naraz ([[uliczka-w-poludniowym-sloncu|Uliczka w południowym słońcu]]).
+
 }}
