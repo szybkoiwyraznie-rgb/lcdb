@@ -1,3 +1,15 @@
+## 2026-12-12 — Klasa
+
+Drugie wspomnienie z Głębi Jaźni Sinclaira nie dotyczy już obrzędu, tylko domu. „W naszej rodzinie obowiązywała zasada, że co rano jemy razem śniadanie… To był ciepły czas” — a potem „w tym świecie zaczęło coś zgrzytać od dnia, kiedy przy stole usiadła po zabiegu także moja siostra. Od kiedy głowę ojca zastąpiło coś obcego z blachy, kabli i obwodów”. Sinclair pyta, dlaczego używa się [[protezy|protez]], i dostaje odpowiedź, której nie umie odeprzeć: „Ludzkie ciało jest przestarzałe… Wszystko to jest bezgranicznie nieefektywne”.
+
+Wtedy wchodzi [[kromer|Kromer]] — nie z argumentem, tylko z nazwaniem uczucia: „ten zabieg z protezą… tak naprawdę ci się nie podoba, co?”. A potem z układem: „Tak jak ja spełnie twoją prośbę, tak ty będziesz musiał spełnić moją”. Sinclair kiwa głową dwa razy i nie pyta, co będzie musiał zrobić.
+
+Do równoległej klasy przychodzi [[demian|Demian]] — chłopiec, który „jakby unosił się w powietrzu, zawieszony nad wszystkim”, i na którego czole Sinclair przez chwilę widzi „coś tajemniczego i czerwonego”. Opowiada sen o drabinie, z której widać „Gniazda, Zaułki, a nawet Peryferia”, i o tym, że potem „w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza”. I mówi zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno”.
+
+Sinclair nie umie z tego skorzystać. „Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie” — więc o Kromer i o strachu przed zabiegiem nie mówi Demianowi nic, choć tamten pyta. Scena kończy się prośbą Kromer o klucz do piwnicy i zdaniem, które wie tylko widz: „I tak w samym sercu naszego domu zaczął się świat zła.”
+
+Do kroniki wchodzą trzy karty: [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Południowa Sekcja 5 Stowarzyszenia Zwei]] — [[rodion|Rodion]] na ławce w czarnych okularach, z [[heathcliff|Heathcliffem]] udającym przechodnia z gazetą; [[peryferia|Peryferia]] i [[protezy|Protezy]]. Karta [[demian|Demiana]] dostaje nowy akapit o szkole, a [[sinclair|Sinclair]] — trzy akapity o domu i o milczeniu.
+
 ## 2026-12-12 — Bezkresne Wzgórze Trupów
 
 Trzecie piętro lochu pod [[calw|Calw]] nie zaczyna się od drzwi, tylko od widoku: „Widzę bezkresne wzgórza trupów. Inkwizytorzy jak jeden mąż wznosili ręce ku górze, jakby oddawali komuś świętą cześć. Na najwyższym ze wzgórz stała Kromer.” Wszyscy wyciągają ręce ku [[zlote-galezie|Złotej Gałęzi]] na ołtarzu, a [[faust|Faust]] mówi to jedno słowo, którego nikt się nie spodziewał: „…Modlą się.”

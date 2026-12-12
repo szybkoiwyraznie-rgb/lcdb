@@ -196,6 +196,18 @@ Wspomnienie jest szkolne i dotyczy rzeczy, której Sinclair nigdy nikomu nie wyb
 Najważniejsza jest w tym wszystkim Kromer — i to ona nadaje wspomnieniu sens. Podchodzi do niego pierwsza, choć „ledwie pamiętałem, jak się nazywa”, i mówi to, czego nie powiedział nikomu: „Ty… pomyślałeś to sobie, prawda? Że to obrzydliwe”. Potem wyjaśnia: „Bo… ja myślę tak samo jak ty. Ludzie, którzy nadają na tych samych falach, wiele widzą”. Kronika po raz pierwszy pokazuje, że ich relacja nie zaczęła się od nienawiści, tylko od rozpoznania — i że Sinclair nie umiał wtedy odróżnić bycia zrozumianym od bycia wykorzystanym ([[kromer|Kromer]]).
 }}
 
+{{opracowanie
+W [[klasa|Klasie]] wspomnienie idzie dalej i pokazuje, kiedy dom przestał być domem. „W naszej rodzinie obowiązywała zasada, że co rano jemy razem śniadanie… To był ciepły czas” — a potem „w tym świecie zaczęło coś zgrzytać od dnia, kiedy przy stole usiadła po zabiegu także moja siostra. Od kiedy głowę ojca zastąpiło coś obcego z blachy, kabli i obwodów”. Wspólne posiłki „stały się raczej czymś niewygodnym, czasem, kiedy mówiło się coraz mniej” ([[klasa|Klasa]]; [[protezy|Protezy]]).
+}}
+
+{{opracowanie
+Wtedy pojawia się [[demian|Demian]] — i to on, nie Kromer, mówi rzeczy, których Sinclair nie zapomni. „Wspinam się w pewnym śnie po bardzo długiej drabinie… widzę jak na dłoni cały świat. Gniazda, Zaułki, a nawet Peryferia. A potem patrzę w dół i tym razem w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza.” I drugie zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili” ([[demian|Demian]]; [[peryferia|Peryferia]]).
+}}
+
+{{opracowanie
+Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca pierwszej lepszej koleżance, przed kimś, kto mógłby zrozumieć, milczy — i to jest jego prawdziwa tragedia ([[sinclair|Sinclair]]).
+}}
+
 ## Relacje
 
 {{opracowanie

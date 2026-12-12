@@ -96,6 +96,10 @@ Trzecia idzie w przeciwną stronę: [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|
 }}
 
 {{opracowanie
+Szósta zostawia [[rodion|Rodion]] w [[stowarzyszenie-zwei|Stowarzyszeniu Zwei]] jako [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Południową Sekcję 5]] — i jest to Tożsamość, w której ktoś wreszcie mówi, że praca mu się podoba: „No~ I ta misja poszła gładko! Skoczymy po drodze na piwko?”. Historia dopowiada jednak, że ochronę „powierzono jej tylko dlatego, że umie udawać i wszędzie się wkręcić… a wcale nie dlatego, że sama tego chciała” ([[stowarzyszenie-zwei|Stowarzyszenie Zwei]]).
+}}
+
+{{opracowanie
 Piąta przenosi [[ishmael|Ishmael]] do [[stowarzyszenie-shi|Stowarzyszenia Shi]] jako [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Południową Sekcję 5]] — i tam po raz pierwszy widać, że bycie Fikserem nie jest awansem, tylko zmianą zleceniodawcy. Ishmael bierze „na ochotnika” roboty, „przed którymi każdy się wzbrania”, a jej historia kończy się podsłuchem pod drzwiami dyrektorki i powrotem bez słowa ([[stowarzyszenie-shi|Stowarzyszenie Shi]]).
 }}
 

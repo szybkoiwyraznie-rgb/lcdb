@@ -59,6 +59,24 @@ W kronice znak trafia na czoło dokładnie tak samo: [[sonya|Sonya]] mówi [[rod
 Zbieżność jest wyraźna, ale niepełna. Wspólne: znak na czole, który odciska się sam, oddziela nosiciela od innych i jest czytelny tylko dla tych, którzy sami go noszą — Sinclair widzi go u Dantego, choć nie potrafi go nazwać. Różne: w *Demianie* znak jest piętnem, które świat czyta jako zbrodnię, w kronice — przepustką do prowadzenia ludzi. Opowieść nie mówi, czy jej Znak ma coś wspólnego z biblijnym Kainem, więc zostaje przy współbrzmieniu obrazu, bez rozstrzygania źródła.
 }}
 
+## Demian w Calw
+
+{{opracowanie
+Demian wchodzi wreszcie do opowieści własnym imieniem — w [[klasa|Klasie]] jest „niejakim »Demianem«”, nowym uczniem równoległej klasy. Sinclair opisuje go od pierwszej chwili inaczej niż kogokolwiek: „Nowy zawsze był otoczony ludźmi, ale miałem wrażenie, że tak naprawdę nie lubi nikogo”; „w moich oczach Demian jakby unosił się w powietrzu, zawieszony nad wszystkim”. Uśmiech, którym obdarza kolegów, jest „dziwny, dojrzały, a zarazem samotny” ([[klasa|Klasa]]).
+}}
+
+{{opracowanie
+Dwa szczegóły łączą go z kartą kontekstu. Pierwszy to znamię: „Przez chwilę wydało mi się, że na jego czole zalśniło coś tajemniczego i czerwonego. Przywidziało mi się?” — a kronika zna [[znak|Znak]] właśnie jako rzecz noszoną na czole i czytaną przez świat jako piętno. Drugi to sen z drabiną i zgaszonymi światłami Miasta: „Cicha śmierć, w której nic się nie porusza. Tak. To śmierć sama w sobie”. To pierwszy raz, kiedy ktoś w tej opowieści mówi o końcu Miasta bez emocji ([[znak|Znak]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+}}
+
+{{opracowanie
+Jego pogląd na Peryferia jest przeciwieństwem świata Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili. Myślisz, że w tym Gnieździe jest wolność i miłość? Peryferia są bogatsze niż to miejsce”. Sinclair słucha tego „przestraszony”, bo „na Peryferia nikomu nie wolno było chodzić i nikt nie mógł tam dotrzeć” — a Demian mówi o nich jak o czymś, co widział ([[peryferia|Peryferia]]).
+}}
+
+{{model pewnosc=50 pytanie="Czy Demian w Calw jest tym samym Demianem, którego Sinclair zna ze snu o drabinie?"
+Opowieść podaje imię, wygląd i poglądy, ale nie mówi, skąd Demian wie o Peryferiach ani dlaczego Kromer „udawała, że mnie nie zna” w dni, kiedy przychodził. W powieści Hessego Demian jest przewodnikiem, który popycha Sinclaira ku sobie samemu; w Calw jest chłopcem, który mówi rzeczy zbyt dorosłe na ucznia i znika z kadru przed piwnicą. Czy jest tu tym samym przewodnikiem, czy tylko postacią o tym imieniu — karta zostawia otwarte ([[klasa|Klasa]]; [[kromer|Kromer]]).
+}}
+
 ## Kromer
 
 {{kwerenda

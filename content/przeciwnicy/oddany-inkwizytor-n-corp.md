@@ -29,6 +29,7 @@ Trzy stopnie różni nazwa czynności, którą kończą spór, nie siła. U mło
 - Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 0, „Korytarz podziemnego kościoła”) — Spotkanie 14: ×3, poziom 26, cała fala złożona wyłącznie z Oddanych. Trzy kopie naraz to więcej, niż oddział wystawia gdziekolwiek indziej w tej kronice — w Calw chodził po dwóch ([[n-corp|N Corp.]]; [[pieczec-n-corp|Pieczęć N Corp.]]).
 - Etap 3-22, drugie piętro: Spotkanie 17 (sektor 5, „Wnętrze kościoła”) — ×2, poziom 27, obok [[inkwizytor-sadysta-n-corp|sadysty]]; Spotkanie 20 (sektor 6, „Strefa centralna”) — ×2 w pierwszej fali i ×2 jako wsparcie. W tej części lochu występuje ×6 w trzech spotkaniach, zawsze poziom 27 ([[n-corp|N Corp.]]).
 - Etap 3-22, trzecie piętro: Spotkanie 25 (sektor 1, „Plac obrzędów”) — ×3, poziom 28. Pierwsza walka nowego piętra i zarazem pierwszy raz, gdy Oddani stają sami, w trzeciej kopii na fali ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+- Etap 3-22, trzecie piętro: Spotkanie 26 (sektor 2, „Plac obrzędów”) — ×2, poziom 28, obok [[inkwizytor-sadysta-n-corp|sadysty]]. W tej części lochu występuje ×8 w czterech spotkaniach ([[klasa|Klasa]]).
 
 }}
 

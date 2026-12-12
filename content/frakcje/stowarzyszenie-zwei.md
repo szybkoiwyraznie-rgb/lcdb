@@ -55,7 +55,11 @@ Zwei nie stoi na szczycie porządku. „Stopniami i licencjami Fikserów zarząd
 ## W Światach Lustrzanych
 
 {{opracowanie
-Zwei występuje w kronice w dwóch Tożsamościach, i to w tej samej Sekcji 6. [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] jest w niej kandydatem na Fiksera, a [[don-quixote|Don Quixote]] — „ważną personą”, której egzaminowany ma strzec. Trzecia, [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Sekcji 4]], pokazuje to samo stowarzyszenie od strony dowodzenia ochroną. Lustro pokazuje więc dwie strony tej samej instytucji: tę, która zdaje, i tę, którą się ochrania.
+Zwei występuje w kronice w czterech Tożsamościach, i dwie z nich siedzą w tej samej Sekcji 6. [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] jest w niej kandydatem na Fiksera, a [[don-quixote|Don Quixote]] — „ważną personą”, której egzaminowany ma strzec. Trzecia, [[poludniowa-sekcja-4-stowarzyszenia-zwei-faust|Faust z Sekcji 4]], pokazuje to samo stowarzyszenie od strony dowodzenia ochroną. Lustro pokazuje więc dwie strony tej samej instytucji: tę, która zdaje, i tę, którą się ochrania.
+}}
+
+{{opracowanie
+Czwarta i piąta zmieniają obraz, bo pokazują Sekcję 5 i pracę, której Zwei nie afiszuje. [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Rodion z Południowej Sekcji 5]] siedzi na ławce w czarnych okularach i udaje przechodnia, a [[heathcliff|Heathcliff]] obok niej czyta gazetę „rozkładając ręce na całą szerokość”. To „ochrona osób wyznaczonych” — usługa „dla ludzi, którzy potrzebują ochrony, ale nie chcą, by ktoś wkraczał w ich codzienność”. Zwei nie tylko obstawia więc klienta widocznie: czasem stowarzyszenie jest tym, czego klient nie widzi ([[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Południowa Sekcja 5 Stowarzyszenia Zwei]]).
 }}
 
 {{model pewnosc=40 pytanie="Czy „tarcza klienta” to cała specjalność Zwei, czy tylko jeden z rodzajów zleceń?"

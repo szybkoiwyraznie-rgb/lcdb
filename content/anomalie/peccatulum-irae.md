@@ -57,6 +57,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 {{opracowanie
 - [[filia-k-02|Filia K-02]] — Spotkanie 1 „Wejście do piwnicy” (piętro 1, sektor 1), dwie w pierwszej fali obok [[peccatulum-superbiae|Peccatulum Superbiae]]; Spotkanie 2 ta sama trójka w innym układzie. Zestawienie: ×13 w 8 spotkaniach, także jako wsparcie.
 - Loch pod [[calw|Calw]], etap 3-22 (piętro 2, sektor 0, „Korytarz podziemnego kościoła”) — Spotkanie 13 „Walka z Anomalią”: ×2, poziom 25, obok jednej [[peccatulum-luxuriae|Peccatulum Luxuriae]]. Trzy kopie na pierwszej fali to największe zgrupowanie Peccatulów zanotowane w tym lochu ([[pieczec-n-corp|Pieczęć N Corp.]]).
+- Etap 3-22, trzecie piętro: Spotkanie 27 „Walka z Anomalią” (sektor 3, „Plac obrzędów”) — ×2, poziom 28, obok [[peccatulum-luxuriae|Luxuriae]] i dwóch [[peccatulum-superbiae|Superbiae]]. To pierwsze spotkanie w kronice, w którym stają wszystkie trzy rodzaje Peccatulów naraz ([[klasa|Klasa]]).
 
 }}
 
