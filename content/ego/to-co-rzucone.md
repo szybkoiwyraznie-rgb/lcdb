@@ -5,7 +5,6 @@ tytul: To, co Rzucone
 grzesznik: rodion
 kolejnosc: 7
 przypisanie: "Standard"
-grzech: smutek
 streszczenie: "To, co Rzucone — podstawowe E.G.O Rodion."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

@@ -5,7 +5,6 @@ tytul: Emiter Wyobrażeń
 grzesznik: faust
 kolejnosc: 2
 przypisanie: "Standard"
-grzech: smutek
 streszczenie: "Emiter Wyobrażeń — podstawowe E.G.O Faust."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

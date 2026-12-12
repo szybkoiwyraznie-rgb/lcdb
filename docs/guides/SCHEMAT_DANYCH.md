@@ -130,7 +130,6 @@ Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzes
   - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — porządek E.G.O tego Grzesznika; nigdzie nie wypisywany jako liczebnik;
   - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-ego.md`;
   - `przypisanie` *(wymagane)* — moment wejścia do gry, dosłownie jak podaje katalog (`Standard` i nazwy wydarzeń, ADR 0039);
-  - `grzech` *(opcjonalne)* — grzech Przebudzenia, jednym słowem (pycha, żądza, obżarstwo, smutek, gniew, zazdrość, szybkość);
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka;
   - Relacje mnogie: `frakcje`, `watki`, `konteksty`, `pojecia`.
 

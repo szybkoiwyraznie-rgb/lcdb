@@ -5,7 +5,6 @@ tytul: Cudze Łańcuchy
 grzesznik: meursault
 kolejnosc: 1
 przypisanie: "Standard"
-grzech: smutek
 streszczenie: "Cudze Łańcuchy — podstawowe E.G.O Meursaulta."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]
@@ -16,7 +15,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[meursault|Meursault]] mówi trzy razy o tym, co go wiąże: „Związałem przeciwnika. Na krótko obniży to je[go moc]…”, „Tak wiele rzeczy zaciska się wokół mnie…”, „Choćby niezliczone spojrzenia bez końca mnie [krępowały]…”. Zawsze w stronie biernej: to nie on trzyma łańcuchy, to one trzymają jego.
+[[meursault|Meursault]] mówi trzy razy o tym, co go wiąże — najpierw rzeczowo do Kierownika: „Związałem przeciwnika. Na krótko obniży to jego skuteczność bojową, Kierowniku.”, potem jakby do siebie: „Tak wiele rzeczy zaciska się wokół mnie…”, a na końcu z przekąsem: „Choćby niezliczone spojrzenia bez końca mnie osaczały… ja chętnie…!”. Dwa pierwsze są bierne, trzecie jest już zgodą — i to ona zmienia sens karty.
 }}
 
 {{opracowanie

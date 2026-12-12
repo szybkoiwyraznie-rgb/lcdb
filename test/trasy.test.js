@@ -182,9 +182,10 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(ncorp, ['maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-don-quixote', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
+  // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
+  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(seven, ['poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang'], 'filtr Seven: Południowa Sekcja 4 i 6 (Ryōshū, Yi Sang)');
+  assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Ryōshū, Heathcliff)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
 });
@@ -365,4 +366,37 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   assert.equal(podwojne.length, 1);
   assert.equal(parsujHash('#/ego/nie-ma-takiego').nazwa, 'encja');
   assert.match(wyrenderujWidok(parsujHash('#/ego/nie-ma-takiego')), /Nie ma takiej karty/);
+});
+
+test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też wg Grzesznika', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const ega = Object.values(strony).filter((s) => s.typ === 'ego');
+  const html = wyrenderujWidok(parsujHash('#/ego'));
+
+  // Jawny filtr Grzesznika i momentu wydania (ADR 0041).
+  assert.match(html, /Grzesznik:/, 'pasek filtrów E.G.O po Grzeszniku');
+  assert.match(html, /Przypisanie:/, 'pasek filtrów E.G.O po przypisaniu');
+  const slugi = (zapytanie) => [...wyrenderujWidok(parsujHash(`#/ego?${zapytanie}`))
+    .matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);
+
+  // Dwanaście E.G.O = dwanaście różnych Grzeszników, więc filtr zawęża do jednej karty.
+  for (const e of ega) {
+    assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`), [e.slug], `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
+  }
+  assert.equal(slugi('przypisanie=Standard').length, 12, 'wszystkie dwanaście to Standard');
+  assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 1, 'filtry łączą się w zapytaniu');
+
+  // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
+  const kolejnosc = [...html.matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.deepEqual(kolejnosc, ega.slice().sort((a, b) => strony[a.grzesznik].numer_grzesznika - strony[b.grzesznik].numer_grzesznika).map((e) => e.slug),
+    'karty E.G.O w kolejności Grzeszników');
+
+  // Tożsamości: ten sam filtr Grzesznika, obok organizacji i przypisania.
+  const tozs = wyrenderujWidok(parsujHash('#/tozsamosci'));
+  assert.match(tozs, /Grzesznik:/, 'pasek filtrów Tożsamości po Grzeszniku');
+  const grzesznikTozs = [...wyrenderujWidok(parsujHash('#/tozsamosci?grzesznik=gregor'))
+    .matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
+  assert.ok(grzesznikTozs.includes('pomoc-kuchenna-r-p-m-gregor'), 'filtr Grzesznika Tożsamości zwraca Gregora');
+  assert.ok(grzesznikTozs.every((slug) => strony[slug].grzesznik === 'gregor'), 'żadna obca Tożsamość nie przecieka');
 });

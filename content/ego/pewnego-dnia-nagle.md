@@ -5,7 +5,6 @@ tytul: Pewnego dnia, nagle
 grzesznik: gregor
 kolejnosc: 6
 przypisanie: "Standard"
-grzech: gniew
 streszczenie: "Pewnego dnia, nagle — podstawowe E.G.O Gregor."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

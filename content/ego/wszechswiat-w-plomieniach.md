@@ -5,7 +5,6 @@ tytul: Wszechświat w Płomieniach
 grzesznik: ryoshu
 kolejnosc: 11
 przypisanie: "Standard"
-grzech: pycha
 streszczenie: "Wszechświat w Płomieniach — podstawowe E.G.O Ryōshū."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

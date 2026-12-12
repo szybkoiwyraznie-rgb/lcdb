@@ -5,7 +5,6 @@ tytul: Wbity Harpun
 grzesznik: ishmael
 kolejnosc: 9
 przypisanie: "Standard"
-grzech: gniew
 streszczenie: "Wbity Harpun — podstawowe E.G.O Ishmael."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

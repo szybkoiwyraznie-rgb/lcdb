@@ -5,7 +5,6 @@ tytul: Kraina Złudzeń
 grzesznik: hong-lu
 kolejnosc: 4
 przypisanie: "Standard"
-grzech: pycha
 streszczenie: "Kraina Złudzeń — podstawowe E.G.O Hong Lu."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]
@@ -16,7 +15,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[hong-lu|Hong Lu]] zaprasza: „Zajrzyjmy do świata złudzeń.”. I dodaje dwa zdania o ogniu: „Nawet piekielne ognie gasną w końcu, gdy je z[gaszą]…”, „Choćby i daremne było zmywać wszelką nietrwałość…”. W jego głosie nie ma groźby — jest uprzejme zaproszenie do miejsca, którego nie ma.
+[[hong-lu|Hong Lu]] zaczyna od zdania, które brzmi jak zaproszenie do zabawy: „Zajrzyjmy do świata złudzeń.”. Potem mówi o ogniu — „Nawet piekielne ognie gasną w końcu, gdy je zmyć.” — a kończy zdaniem, które jest już wyznaniem: „Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.”. W jego głosie nie ma groźby — jest uprzejmość kogoś, kto naprawdę chce tam wejść.
 }}
 
 {{opracowanie

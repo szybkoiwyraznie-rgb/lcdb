@@ -5,7 +5,6 @@ tytul: La Sangre de Sancho
 grzesznik: don-quixote
 kolejnosc: 5
 przypisanie: "Standard"
-grzech: gniew
 streszczenie: "La Sangre de Sancho — podstawowe E.G.O Don Quixote."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

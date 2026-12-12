@@ -5,7 +5,6 @@ tytul: To Páthos Máthos
 grzesznik: outis
 kolejnosc: 8
 przypisanie: "Standard"
-grzech: pycha
 streszczenie: "To Páthos Máthos — podstawowe E.G.O Outis."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

@@ -22,6 +22,7 @@ const OPISY_LIST = {
   kontekst: 'Literackie, mitologiczne i filozoficzne echa słyszalne w historii.',
   pojecie: 'Zjawiska, Anomalie, osobliwości i pojęcia świata przedstawionego.',
   tozsamosc: 'Tożsamości, które przybierają Grzesznicy — każda na osobnej stronie, przy swoim Grzeszniku.',
+  ego: 'Przebudzenia Grzeszników — podstawowe E.G.O, po jednym na Grzesznika, z głosem, którym mówią w walce. Czym E.G.O jest w ogóle, opisuje <a href="#/pojecie/ego">karta pojęcia</a>.',
   przeciwnik: 'Wszyscy, z którymi Grzesznicy stanęli do walki, każdy na osobnej stronie: kim jest, jak walczy i gdzie go spotkali. Istoty z filii L Corp. mają <a href="#/anomalie">własny dział</a>.',
   anomalia: 'Anomalie i istoty z filii L Corp., z którymi walczyli Grzesznicy, każda na osobnej stronie. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
 };
@@ -36,12 +37,25 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
-  tozsamosc: [{ pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
+  tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
+  ego: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
   przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
+function numerGrzesznika(slug) {
+  const g = dajDane().strony[slug];
+  return g?.numer_grzesznika ?? 999;
+}
+
 function sortujListe(typ, elementy) {
   return [...elementy].sort((a, b) => {
+    // Tożsamości i E.G.O idą w kolejności Grzeszników, a w obrębie jednego Grzesznika — po `kolejnosc`.
+    if ((typ === 'tozsamosc' || typ === 'ego') && a.grzesznik !== b.grzesznik) {
+      return numerGrzesznika(a.grzesznik) - numerGrzesznika(b.grzesznik);
+    }
+    if (typ === 'ego' && a.grzesznik === b.grzesznik) {
+      return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
+    }
     if (typ === 'scena') return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
     if (typ === 'rozdzial') return (a.numer ?? 0) - (b.numer ?? 0);
     if (typ === 'epizod') {
@@ -91,8 +105,14 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
       const w = s[pole];
       return Array.isArray(w) ? w : [w];
     }).filter(Boolean))]
-      .sort((a, b) => (pole === 'przypisanie' ? porownajPrzypisanie(a, b) : String(a).localeCompare(String(b), 'pl')));
-    if (wartosci.length < 2) continue;
+      .sort((a, b) => {
+        if (pole === 'przypisanie') return porownajPrzypisanie(a, b);
+        // Grzesznicy w kolejności z karty, nie alfabetycznie — tak jak w dziale Grzeszników.
+        if (pole === 'grzesznik') return numerGrzesznika(a) - numerGrzesznika(b);
+        return String(a).localeCompare(String(b), 'pl');
+      });
+    // Przypisanie pokazujemy nawet przy jednej wartości: filtr, który znika, wygląda jak brak filtra.
+    if (wartosci.length < 2 && pole !== 'przypisanie') continue;
     const aktywna = zapytanie[pole] ?? '';
     const linkWszystkie = hrefListy(typ);
     const przyciski = [

@@ -5,7 +5,6 @@ tytul: Z Lotu Wrony
 grzesznik: yi-sang
 kolejnosc: 12
 przypisanie: "Standard"
-grzech: pycha
 streszczenie: "Z Lotu Wrony — podstawowe E.G.O Yi Sanga."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]

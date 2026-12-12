@@ -5,7 +5,6 @@ tytul: Gałąź Drzewa Poznania
 grzesznik: sinclair
 kolejnosc: 3
 przypisanie: "Standard"
-grzech: obzarstwo
 streszczenie: "Gałąź Drzewa Poznania — podstawowe E.G.O Sinclair."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]
