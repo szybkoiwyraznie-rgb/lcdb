@@ -5,10 +5,11 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
-import { zbudujDane } from '../tools/build.mjs';
+import { zbudujDane, zbudujArtefakt } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
 import { MENU } from '../src/lcdb/render.js';
@@ -86,8 +87,16 @@ test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 
   }
 
   // Wersja jednoplikowa buduje belkę raz; na stronie głównej ukrywa ją skrypt.
-  const html = fs.readFileSync(path.join(ROOT, 'dist', 'index.html'), 'utf8');
-  assert.match(html, /naglowekEl\.hidden = naStronieGlownej/, 'skrypt ukrywa belkę na stronie głównej');
+  // Build idzie do katalogu tymczasowego: `npm test` w CI biegnie przed `npm run build`,
+  // więc `dist/` może jeszcze nie istnieć, a test nie może zależeć od cudzego artefaktu.
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'lcdb-powloka-'));
+  try {
+    const { plik } = zbudujArtefakt({ root: ROOT, outDir: tmp, single: false });
+    const html = fs.readFileSync(plik, 'utf8');
+    assert.match(html, /naglowekEl\.hidden = naStronieGlownej/, 'skrypt ukrywa belkę na stronie głównej');
+  } finally {
+    fs.rmSync(tmp, { recursive: true, force: true });
+  }
 });
 
 test('Otwarte interpretacje na stronie głównej są LIFO — od najnowszych kart', () => {
