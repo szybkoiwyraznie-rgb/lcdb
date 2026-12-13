@@ -4,7 +4,7 @@ slug: wigilia
 tytul: Wigilia
 epizod: gniazdo-k-corp
 numer_sceny: "3-22j"
-kolejnosc: 92
+kolejnosc: 93
 streszczenie: "Wigilia: Sinclair wraca do domu, żeby się wyspowiadać i wrócić do rodziny — a zastaje raj obrócony w ruinę. Kromer stoi nad ciałami jego bliskich z młotem, a potem darowuje mu życie i wkłada do ręki własną monetę: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc.”"
 zapis: rozgrywka/zapisy/2026-12-12-196-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, kromer, dante]

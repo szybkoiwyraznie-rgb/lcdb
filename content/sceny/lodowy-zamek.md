@@ -5,18 +5,17 @@ tytul: Lodowy zamek, w którym śpią sąsiedzi
 epizod: filia-j-03
 numer_sceny: "2-19e"
 kolejnosc: 62
-streszczenie: "Przed olbrzymim lodowym zamkiem Sonya stawia Rodion przed konfesjonałem, który „powstał dla ciebie z rezonansu Złotej Gałęzi”: wyznanie o siekierze i lichwiarce z Dystryktu 25, o Środkowym Palcu, o twarzach sąsiadów śpiących w lodzie — i oferta świata bez głodu, którą Rodion odrzuca: „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.”"
+streszczenie: "Sonya wskazuje Rodion twarze sąsiadów w lodzie. Wraca spór o to, czy głodni mogli czekać na właściwy moment."
 zapis: rozgrywka/zapisy/2026-12-06-110-canto-ii-niekochajaca-etap-2-19.md
 postacie: [dante, rodion, sonya, bezlitosna-poborczyni-podatkow, mieszkaniec-dystryktu-25]
 dzielnice: [dystrykt-25, dystrykt-10]
 miejsca: [kopalnia-pod-kasynem-poziom-3]
-frakcje: [limbus-company, jurodiwi, srodkowy-palec]
+frakcje: [limbus-company, jurodiwi]
 watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 konteksty: [zbrodnia-i-kara]
-pojecia: [znak]
+pojecia: [zlote-galezie]
 sekcje_analizy:
   - "Konfesjonał → Lodowy zamek, w którym śpią sąsiedzi"
-  - "Wyznanie Rodion → Wyznanie Rodion"
 tagi: [canto-ii, rodion, zbrodnia-i-kara]
 utworzono: 2026-12-06
 ---
@@ -85,81 +84,6 @@ Kiedy staliśmy jak skuci mrozem i tylko na niego patrzyliśmy, Rodion powoli wy
 **Sonya:** To miejsce to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi.
 **Sonya:** A konfesjonał istnieje przede wszystkim po to, by grzesznik okazał skruchę.
 :::
-
-### Wyznanie Rodion
-
-:::zapis
-**Bezlitosna poborczyni podatków:** ... ....... ... .... ....... .. ....
-**Rodion:** Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…
-**Sonya:** Ale Rodia…
-**Sonya:** …przecież wiedziałaś, że starucha, która całe życie tylko łupiła sąsiadów,
-**Sonya:** nie jest kimś, kto nagle wszystkich ogarnie miłością i odda swoje pieniądze.
-**Sonya:** Gdybyś myślała inaczej, nie brałabyś ze sobą siekiery.
-**Bezlitosna poborczyni podatków:** Biedactwo z tej Rodion. Pewnie ci się zdaje, że jesteś jakimś wielkim zbawcą…
-**Bezlitosna poborczyni podatków:** Choćbyś nie wiem jak hardo żądała moich pieniędzy, nic to nie zmieni.
-**Bezlitosna poborczyni podatków:** Wy też jesteście tylko wszami, niczym się nie różnicie od tych żebraków z Zaułków.
-**Rodion:** Tak.
-**Rodion:** To ja rozłupałam jej głowę.
-**Rodion:** Jak rozcina się brzuch gęsi znoszącej złote jaja, tak ja czysto rozpłatałam staruszce czaszkę.
-**Rodion:** W końcu ktoś musiał to zrobić. Nie?
-**Rodion:** Bajka o złotej gęsi opowiada o głupcu, który przez własną chciwość sam pozbawił się szansy,
-**Rodion:** ale my byliśmy biedakami tak wygłodniałymi, że nawet jej wyjedzony mózg by nas nie nasycił.
-**Rodion:** A w tym brzuchu naprawdę było pełno złotych jaj.
-**Sonya:** Tak, ta staruszka była poborczynią podatków z wielką władzą w Dystrykcie 25.
-**Sonya:** Ale panoszyć się mogła tylko dlatego… że ktoś z jej rodzeństwa należał do ‘Środkowego Palca’.
-**Rodion:** Ja… podniosłam siekierę dla sąsiadów, którzy umierali z głodu. Co w tym złego?
-**Sonya:** Nie, zrobiłaś tego dla siebie.
-**Sonya:** Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.
-**Sonya:** Wiesz? Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny.
-**Sonya:** Dla nich ważne jest nie to, ‘kto’ to zrobił, tylko to, ‘co’ się dzieje z tymi, którzy ich tkną.
-**Sonya:** Mieszkańcy Zaułków, uradowani, że pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże.
-**Sonya:** Zupełnie jak te wieże z aut przed kasynem.
-**Sonya:** Wiem, ile od tamtego dnia przeżyłaś bólu i jak przytłaczało cię poczucie winy.
-**Sonya:** Kiedy zrozumiałaś, że niczym się nie różnisz od głupca, który rozpłatał złotą gęś.
-**Rodion:** Od tamtego dnia… nic już nie wydawało mi się naprawdę moje.
-**Rodion:** Wszystko przeze mnie…
-**Sonya:** Już dobrze, Rodia.
-**Sonya:** Wiesz, Rodia…
-**Sonya:** Żeby zmienić świat, przeszukałem tysiące książek, dziesiątki tysięcy dokumentów…
-**Sonya:** …i spotykałem się z ludźmi w całym Mieście.
-**Sonya:** Świat, w którym uciśnieni wyzwolą się wreszcie spod wyzysku klasy panującej i zdobędą prawdziwą wolność.
-**Sonya:** Chciałem zbudować taki świat.
-**Sonya:** Ale odpowiedź nie leżała w ‘zmienianiu’. Źle zapisanej strony nie da się już cofnąć.
-**Sonya:** Spójrz uważnie. Oto świat, do którego możemy dojść, ty i ja.
-**Sonya:** Świat, który można zbudować… dzięki Złotej Gałęzi, z którą zarezonowałaś.
-**Sonya:** Niechaj na ziemi nikt już nie głoduje.
-**Sonya:** Niechaj każdy ma prawo do rozkoszy ducha i umysłu.
-**Sonya:** …Jeśli pójdziesz ze mną, dam ci ten świat w prezencie.
-**Sonya:** Tak, jakby od początku nic się nie wydarzyło.
-**Rodion:** Ach.
-**Rodion:** Któż by to zrozumiał.
-**Rodion:** Ten świat, którego zakosztowałam ledwie przez chwilę, był zbyt piękny, by mógł być prawdą.
-**Rodion:** Widziałam go tylko przez moment, a nie chciałam zapomnieć tej chwili ani na moment.
-**Rodion:** Gdyby to był sen, chciałabym się z niego nigdy nie obudzić, a nawet zostać mieszkanką tego śnionego świata.
-**Rodion:** A jednak…
-**Rodion:** Przepraszam, ale i tak odmawiam.
-**Rodion:** Sama nie wiem czemu…
-**Rodion:** Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.
-**Rodion:** Zostanę tu, dopóki nie znajdę odpowiedzi, kiedy wolno mi będzie się ogrzać.
-**Rodion:** I jeszcze, Sonya…
-**Rodion:** Ty od początku wiedziałeś, że puszczą mi nerwy i sama pójdę to załatwić, co?
-**Sonya:** …
-**Sonya:** Rodia, trudno ci będzie to zrozumieć, ale ty nie masz Znaku.
-**Sonya:** Przyszedłem z nadzieją, że go masz, a tymczasem widzę go u kilku twoich przyjaciół.
-**Rodion:** Znaku? O czym ty…
-**Sonya:** Co więcej, ty nie potrafisz Znaku nawet dostrzec. To znaczy… że nie masz w sobie siły, by kogokolwiek prowadzić.
-**Sonya:** Ale ja jestem inny. Dlatego dla lepszego świata…
-**Rodion:** Jasne, coś podobnego mówiłeś już chyba przy tamtym stole zawalonym książkami.
-**Rodion:** …Dlatego nie mogę iść z tobą.
-**Rodion:** Bo gadaniem przy stole sąsiadów i tak się nie nakarmi.
-**Rodion:** Sam przecież wiesz…
-**Rodion:** …że taka hultajka jak ja nie da się prowadzić molowi książkowemu. Ha, ha!
-**Sonya:** …
-**Sonya:** Złota Gałąź jest w tym zamku, Rodia.
-**Sonya:** Obyś bezpiecznie odnalazła to, czego szukasz.
-Minęliśmy więc Sonyę i weszliśmy do lodowego zamku, który nam wskazał.
-
-:::
 }}
 
 ## Analiza
@@ -176,38 +100,6 @@ Sonya odwraca zarzut w pomiar zamku: „To miejsce było kiedyś tylko trochę d
 
 {{opracowanie
 Zasada Sonyi: „musimy poczekać na właściwy moment” — a Rodion liczy ceny czekania: „ten ‘moment’… nie przyszedł, kiedy najmłodszy z Jurodiwych… mały Iwan jadł resztki wygrzebane ze śmieci, ani nawet wtedy, kiedy się nimi udławił i umarł.” Sonya: „Mówię o redystrybucji bogactwa. A na drodze ku temu zawsze zdarzają się drobne zgrzyty.” Rodion: „Drobne? Przecież zaczynaliśmy po to, żeby pomagać właśnie drobnym ludziom.” — dzielnica potrzebowała „kogoś, kto bez wahania podniesie leżącą przed nim siekierę.” Sonya nazywa to miejsce: „To miejsce to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi. A konfesjonał istnieje przede wszystkim po to, by grzesznik okazał skruchę.” ([[zlote-galezie|Złota Gałąź]]).
-}}
-
-### Wyznanie Rodion
-
-{{opracowanie
-Wyznanie pada w całości: „Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…” — Sonya: „…przecież wiedziałaś, że starucha, która całe życie tylko łupiła sąsiadów, nie jest kimś, kto nagle wszystkich ogarnie miłością i odda swoje pieniądze. Gdybyś myślała inaczej, nie brałabyś ze sobą siekiery.” A [[rodion|Rodion]]: „Tak. To ja rozłupałam jej głowę. Jak rozcina się brzuch gęsi znoszącej złote jaja, tak ja czysto rozpłatałam staruszce czaszkę. W końcu ktoś musiał to zrobić. Nie?” — „A w tym brzuchu naprawdę było pełno złotych jaj.” [[sonya|Sonya]] domyka kontekst: starucha „była poborczynią podatków z wielką władzą w Dystrykcie 25”, a „panoszyć się mogła tylko dlatego… że ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”; „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny.” Zemsta rodziny spadła na Zaułki: „Mieszkańcy Zaułków, uradowani, że pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże. Zupełnie jak te wieże z aut przed kasynem.” ([[srodkowy-palec|Środkowy Palec]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
-}}
-
-{{opracowanie
-Sonya każe jej nazwać winę: „Nie, zrobiłaś tego dla siebie. Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” — i czyta jej ból: „Wiem, ile od tamtego dnia przeżyłaś bólu i jak przytłaczało cię poczucie winy.” A [[rodion|Rodion]] przyznaje: „Od tamtego dnia… nic już nie wydawało mi się naprawdę moje. Wszystko przeze mnie…”. Potem Sonya rozwija własną drogę: „Żeby zmienić świat, przeszukałem tysiące książek, dziesiątki tysięcy dokumentów…”, ale „odpowiedź nie leżała w ‘zmienianiu’. Źle zapisanej strony nie da się już cofnąć.” — „Oto świat, do którego możemy dojść, ty i ja. Świat, który można zbudować… dzięki Złotej Gałęzi, z którą zarezonowałaś. Niechaj na ziemi nikt już nie głoduje. Niechaj każdy ma prawo do rozkoszy ducha i umysłu.” — „Jeśli pójdziesz ze mną, dam ci ten świat w prezencie. Tak, jakby od początku nic się nie wydarzyło.” ([[zlote-galezie|Złota Gałąź]]).
-}}
-
-{{opracowanie
-Odmowa brzmi jak żal za światem: „Ten świat, którego zakosztowałam ledwie przez chwilę, był zbyt piękny, by mógł być prawdą… Gdyby to był sen, chciałabym się z niego nigdy nie obudzić.” — „A jednak… Przepraszam, ale i tak odmawiam. Sama nie wiem czemu… Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie. Zostanę tu, dopóki nie znajdę odpowiedzi, kiedy wolno mi będzie się ogrzać.” Dopowiada za nim podejrzenie: „Ty od początku wiedziałeś, że puszczą mi nerwy i sama pójdę to załatwić, co?” — a Sonya odsłania kolejną przepaść: „Rodia, trudno ci będzie to zrozumieć, ale ty nie masz Znaku. Przyszedłem z nadzieją, że go masz, a tymczasem widzę go u kilku twoich przyjaciół.” — „ty nie potrafisz Znaku nawet dostrzec. To znaczy… że nie masz w sobie siły, by kogokolwiek prowadzić.” Rodion odpowiada ironią hultajki: „taka hultajka jak ja nie da się prowadzić molowi książkowemu. Ha, ha!” ([[znak|Znak]]; [[sonya|Sonya]]).
-}}
-
-{{opracowanie
-Pożegnanie bez czułości: „Złota Gałąź jest w tym zamku, Rodia. Obyś bezpiecznie odnalazła to, czego szukasz.” — „Minęliśmy więc Sonyę i weszliśmy do lodowego zamku, który nam wskazał.” ([[zlote-galezie|Złota Gałąź]]).
-}}
-
-## Nawiązania literackie i kulturowe
-
-{{kwerenda
-Siekiera zadana lichwiarce, która „całe życie tylko łupiła sąsiadów”, dzielone „porządne mięso” i waga, na której leżą nawet wspomnienia — to zarys fabuły Zbrodni i kary Fiodora Dostojewskiego, w której Rodion Raskolnikow rozłupuje toporem głowę lichwiarki Alony Iwanownej, a pytanie „ktoś musiał to zrobić” rozgryza dopiero skrucha. Imiona bohaterów kroniki mówią same: Rodion i Sonya. {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-06"}}
-}}
-
-{{kwerenda
-Gęś, która znosi złote jaja, a zostaje rozpłata przez chciwego właściciela, który chce dostać cały zapas naraz — bajka znana od Ezopa i w zbiorach braci Grimm; morał głosi, że chciwość pozbawia nawet tego, co już było. {{zrodlo tytul="The Goose that Laid the Golden Eggs — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs" data="2026-12-06"}}
-}}
-
-{{model pewnosc=75 pytanie="Czy zbrodnia Rodion powtarza ruch Raskolnikowa?"
-Rodion rozłupuje głowę lichwiarki siekierą i wtedy dzieli jej majątek sąsiadom; Raskolnikow toporem zabija lichwiarkę, a łupy chowa — podobieństwo idzie dalej: obie zbrodnie wychodzą z idei „ktoś musiał to zrobić”, obie kończą się wyrzutem i chorobą duszy. Kronika dodaje własny element zemsty Środkowego Palca, którego u Dostojewskiego nie ma — zbieżność zostaje nawiązaniem, nie kopią.
 }}
 
 {{model pewnosc=70 pytanie="Kto śpi w lodzie zamku?"

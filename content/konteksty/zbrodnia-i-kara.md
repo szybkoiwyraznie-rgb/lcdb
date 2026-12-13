@@ -96,11 +96,11 @@ Lombard i topór to dwa motywy, które wcześniej łączyły Rodion z Raskolniko
 ## Siekiera i lichwiarka
 
 {{opracowanie
-W konfesjonale lodowego zamku [[rodion|Rodion]] opowiada wreszcie wszystko: „Tamtego dnia też większość sąsiadów głodowała pewnie od ponad czterech dni”, a ona „wiedziała o kasie, w której było tyle pieniędzy, że nasi sąsiedzi mogliby się objadać do mdłości przez trzy dni i trzy noce, a nikt nie zauważyłby ubytku.” — i przyznaje: „To ja rozłupałam jej głowę.” Ofiarą była „starucha, która całe życie tylko łupiła sąsiadów”, [[bezlitosna-poborczyni-podatkow|poborczyni podatków]] z [[dystrykt-25|Dystryktu 25]], której rodzeństwo należało do [[srodkowy-palec|Środkowego Palca]] ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+W konfesjonale lodowego zamku [[rodion|Rodion]] opowiada wreszcie wszystko: „Tamtego dnia też większość sąsiadów głodowała pewnie od ponad czterech dni”, a ona „wiedziała o kasie, w której było tyle pieniędzy, że nasi sąsiedzi mogliby się objadać do mdłości przez trzy dni i trzy noce, a nikt nie zauważyłby ubytku.” — i przyznaje: „To ja rozłupałam jej głowę.” Ofiarą była „starucha, która całe życie tylko łupiła sąsiadów”, [[bezlitosna-poborczyni-podatkow|poborczyni podatków]] z [[dystrykt-25|Dystryktu 25]], której rodzeństwo należało do [[srodkowy-palec|Środkowego Palca]] ([[wyznanie-rodion|Wyznanie Rodion]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
 }}
 
 {{opracowanie
-Motyw siekiery nie jest tu ozdobą: Rodion sama nazywa cenę. Narzędziem zbrodni jest „leżąca przed nim siekiera”, po którą sięga „ktoś, kto bez wahania” ją podniesie, a sąsiedzi, którzy „pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże” — bo Środkowy Palec „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”. Opowieść zestawia więc obraz kasy pełnej pieniędzy z obrazem trupów ułożonych w wieże, a Sonya dodaje sąd: „Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” ([[lodowy-zamek|Lodowy zamek]]; [[srodkowy-palec|Środkowy Palec]]).
+Motyw siekiery nie jest tu ozdobą: Rodion sama nazywa cenę. Narzędziem zbrodni jest „leżąca przed nim siekiera”, po którą sięga „ktoś, kto bez wahania” ją podniesie, a sąsiedzi, którzy „pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże” — bo Środkowy Palec „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”. Opowieść zestawia więc obraz kasy pełnej pieniędzy z obrazem trupów ułożonych w wieże, a Sonya dodaje sąd: „Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” ([[wyznanie-rodion|Wyznanie Rodion]]; [[srodkowy-palec|Środkowy Palec]]).
 }}
 
 {{kwerenda

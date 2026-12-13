@@ -3,8 +3,8 @@ typ: scena
 slug: szaszlyki-na-pokladzie
 tytul: Szaszłyki na pokładzie
 epizod: gniazdo-k-corp
-numer_sceny: "3-22m"
-kolejnosc: 95
+numer_sceny: "3-22n"
+kolejnosc: 97
 streszczenie: "Po walce autobus wraca w atmosferze udawanej radości: Vergilius kupił szaszłyki dla wszystkich, Charon nuci kolędę, Don Quixote pyta o pozwolenie na jedzenie. Dante chce wygłosić mowę o przegranej operacji i rezygnuje — „postanowiłem po prostu odbić to sobie przy następnej operacji”. Patrząc na Sinclaira, Dante wraca myślą do słów Vergiliusa o Charon w tunelu."
 zapis: rozgrywka/zapisy/2026-12-12-202-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, vergilius, charon, sinclair, gregor, rodion, hong-lu, yi-sang, meursault, outis, ishmael, heathcliff, ryoshu, don-quixote]

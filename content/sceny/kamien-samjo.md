@@ -4,7 +4,7 @@ slug: kamien-samjo
 tytul: Kamień Samjo
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "1a"
-kolejnosc: 96
+kolejnosc: 98
 streszczenie: "Obcy zachwala kurczaki, prowokuje kurogłowych i chowa się za Dantem."
 zapis: rozgrywka/zapisy/2026-12-12-207-intervallo-i-hell-s-chicken-etap-1.md
 postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo]

@@ -4,7 +4,7 @@ slug: dwie-smazalnie
 tytul: Dwie smażalnie
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "1b"
-kolejnosc: 97
+kolejnosc: 99
 streszczenie: "Samjo pokazuje wizytówkę. Właściciel Bodhisattwa Chicken oskarża konkurenta z przeciwka."
 zapis: rozgrywka/zapisy/2026-12-12-207-intervallo-i-hell-s-chicken-etap-1.md
 postacie: [gregor, meursault, samjo, heathcliff, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, ishmael]

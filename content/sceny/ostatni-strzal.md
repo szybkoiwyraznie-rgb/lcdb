@@ -4,7 +4,7 @@ slug: ostatni-strzal
 tytul: Ostatni strzał
 epizod: gniazdo-k-corp
 numer_sceny: "3-22b"
-kolejnosc: 87
+kolejnosc: 88
 streszczenie: "Guido wraca i dusi Dantego; ratuje go Sinclair, wbijając mu gwóźdź w plecy. Guido mówi Sinclairowi, że „dzierży nie w tę stronę”, a Saude strzela mu w głowę. Potem Saude przyznaje, że wiedziała o śmierci Effiego, i zostaje, by osłaniać odwrót przed Inkwizytorami — umiera, a wyprawa rusza dalej w milczeniu."
 zapis: rozgrywka/zapisy/2026-12-11-172-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, sinclair, saude, outis, gregor, ishmael, faust, heathcliff]

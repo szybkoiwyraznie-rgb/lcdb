@@ -4,7 +4,7 @@ slug: kuchnia-przetrwania
 tytul: Kuchnia przetrwania
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "3d"
-kolejnosc: 102
+kolejnosc: 104
 streszczenie: "Ryōshū i Gregor zajmują kuchnię. Zanim podadzą pierwsze danie, Dante słyszy coś poza stukiem noży i bulgotem zupy."
 zapis: rozgrywka/zapisy/2026-12-12-210-intervallo-i-hell-s-chicken-etap-3.md
 postacie: [dante, sinclair, ryoshu, gregor, yi-sang]

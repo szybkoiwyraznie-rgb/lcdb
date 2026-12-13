@@ -5,7 +5,7 @@ tytul: Co czeka u kresu Piekła?
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [vergilius, dante, faust, gregor, rodion, yuri, hermann, saude, effie]
-sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, zemsta-tingtangowcow, przebrania-za-tingtangowcow, wejscie-do-kasyna, koszule-tingtangowcow, jackpot-w-kasynie, tak-wyglada-sztuka, zdemolowane-kasyno, roztrzaskana-ruletka, ukrece-kark, sublimacja]
+sceny: [zakres-obowiazkow, kierownik-i-przewodnik, czys-gotow-dzielic-bol, pierwszy-loch, cudze-wspomnienia, wycieczka-krajoznawcza, prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, zemsta-tingtangowcow, przebrania-za-tingtangowcow, wejscie-do-kasyna, koszule-tingtangowcow, jackpot-w-kasynie, tak-wyglada-sztuka, zdemolowane-kasyno, roztrzaskana-ruletka, ukrece-kark, sublimacja, lodowy-zamek, wyznanie-rodion]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
 epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-przewodnicy, etap-filia-d-02, kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, uk, uk-2, porywajacy-taniec]
 konteksty: [boska-komedia, zlota-galaz]
@@ -88,7 +88,7 @@ Droga do skarbu w podziemiach kasyna prowadzi piętro wyżej: popis Sinclaira ot
 ## Lodowy zamek
 
 {{opracowanie
-Cel spełnia się na kresie [[filia-j-03|Filia J-03]]: „Złota Gałąź jest w tym zamku, Rodia” mówi [[sonya|Sonya]] przed wejściem, a oddział wychodzi z zamku z Gałęzią — „Bądź co bądź przynieśliśmy Złotą Gałąź.” brzmi na [[mephistopheles|Mephistophelesie]] ([[lodowy-zamek|Lodowy zamek]]; [[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Zamek „powstał dla ciebie z rezonansu Złotej Gałęzi” — Gałąź skuliła zamrożone strony [[przeszlosc-rodion|przeszłości Rodion]] w konfesjonał, zanim pozwoliła się zabrać ([[dystrykt-25|Dystrykt 25]]).
+Cel spełnia się na kresie [[filia-j-03|Filia J-03]]: „Złota Gałąź jest w tym zamku, Rodia” mówi [[sonya|Sonya]] przed wejściem, a oddział wychodzi z zamku z Gałęzią — „Bądź co bądź przynieśliśmy Złotą Gałąź.” brzmi na [[mephistopheles|Mephistophelesie]] ([[wyznanie-rodion|Wyznanie Rodion]]; [[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Zamek „powstał dla ciebie z rezonansu Złotej Gałęzi” — Gałąź skuliła zamrożone strony [[przeszlosc-rodion|przeszłości Rodion]] w konfesjonał, zanim pozwoliła się zabrać ([[dystrykt-25|Dystrykt 25]]).
 }}
 
 {{model pewnosc=80 pytanie="Czy Gałąź sama stworzyła lodowy zamek?"

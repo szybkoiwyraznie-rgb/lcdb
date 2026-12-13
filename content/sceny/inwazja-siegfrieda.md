@@ -4,7 +4,7 @@ slug: inwazja-siegfrieda
 tytul: Siegfried
 epizod: gniazdo-k-corp
 numer_sceny: "3-7"
-kolejnosc: 71
+kolejnosc: 72
 streszczenie: "Do hali odpraw wpada z impetem Siegfried, „wielka gwiazda K Corp.”, i wita się z Vergiliusem jak ze starym znajomym. Zanim Grzesznicy zdążą zrozumieć, co się dzieje, rozbraja ich w niecałą minutę. Don Quixote rozpoznaje w nim bohatera, o którym czytała w książkach, a Dante słyszy od Vergiliusa, że kiedyś sam był „kimś w rodzaju grubej ryby” — i że utrata pamięci nie rozgrzesza go z zaniedbań."
 zapis: rozgrywka/zapisy/2026-12-07-131-canto-iii-unikajacy-etap-3-7.md
 postacie: [dante, vergilius, siegfried, heathcliff, meursault, faust, ryoshu, outis, don-quixote]

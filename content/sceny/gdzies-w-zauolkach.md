@@ -3,8 +3,8 @@ typ: scena
 slug: gdzies-w-zauolkach
 tytul: Gdzieś w Zaułkach
 epizod: filia-j-03
-numer_sceny: "2-19h"
-kolejnosc: 65
+numer_sceny: "2-19i"
+kolejnosc: 66
 streszczenie: "Hermann z N Corp. ocenia pracę Sonyi: „Mało, że do szczętu wymiotłeś tylu wrogów… to jeszcze spaliłeś wszystkie te pieniądze.” Sonya melduje, że „Metoda, którą pani podsunęła, okazała się jednak chybiona”, bo Rodia „nie pragnęła świata, w którym wszystko jest idealne i doskonałe”; Hermann nie beszta — „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.”"
 zapis: rozgrywka/zapisy/2026-12-06-112-canto-ii-niekochajaca-etap-2-19.md
 postacie: [hermann, sonya]

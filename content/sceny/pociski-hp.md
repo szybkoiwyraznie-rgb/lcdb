@@ -4,7 +4,7 @@ slug: pociski-hp
 tytul: Pociski HP
 epizod: gniazdo-k-corp
 numer_sceny: "3-6"
-kolejnosc: 70
+kolejnosc: 71
 streszczenie: "Walka z ochroną K Corp. nie posuwa się nigdzie: każda zadana rana zrasta się po jednym pocisku leczącym K Corp. Heathcliff jako pierwszy traci cierpliwość, Ryōshū odkłada miecz z kwaśną miną, a Faust wykłada, że Helapoiesis nieustannie uzupełnia utracone komórki i że w walce ochroniarzy Skrzydła nie da się pokonać. W chwili, gdy nawet ona kręci głową, przez halę niesie się czyjś wesoły śmiech."
 zapis: rozgrywka/zapisy/2026-12-07-127-canto-iii-unikajacy-etap-3-6.md
 postacie: [dante, heathcliff, faust, rodion, meursault, ryoshu]

@@ -4,7 +4,7 @@ slug: bezkresne-wzgorze-trupow
 tytul: Bezkresne Wzgórze Trupów
 epizod: gniazdo-k-corp
 numer_sceny: "3-22g"
-kolejnosc: 89
+kolejnosc: 90
 streszczenie: "Trzecie piętro lochu otwiera się na Głębię Jaźni Sinclaira: bezkresne wzgórza trupów, Kromer na najwyższym z nich i modlitwa Inkwizycji do Złotej Gałęzi. Kromer każe Sinclairowi „trafić w moją garść”, a wspomnienie przenosi go do szkolnej przerwy, w której wyjawił tajemnicę ojca — i poznał Kromer."
 zapis: rozgrywka/zapisy/2026-12-12-189-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, sinclair, kromer, faust, gregor, ishmael, heathcliff, don-quixote]

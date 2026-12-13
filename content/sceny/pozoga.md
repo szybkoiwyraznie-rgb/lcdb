@@ -4,7 +4,7 @@ slug: pozoga
 tytul: Pożoga
 epizod: gniazdo-k-corp
 numer_sceny: "3-17"
-kolejnosc: 83
+kolejnosc: 84
 streszczenie: "Wyprawa staje przed płonącą posiadłością Sinclairów: na dziedzińcu sterczą gwoździe z nabitymi protezami, a trzy groby rodziny są rozkopane. Kromer wychodzi z pożaru i pokazuje, co zrobiła z Effiem; Outis kończy jego cierpienie na rozkaz Dantego. Sinclair pierwszy raz mówi, że Kromer musi zginąć — ale ta odchodzi w ogień ze słowami „To ja tu dzierżę”."
 zapis: rozgrywka/zapisy/2026-12-10-154-canto-iii-unikajacy-etap-3-17.md
 postacie: [dante, sinclair, kromer, ishmael, outis, gregor, faust, yi-sang, effie]

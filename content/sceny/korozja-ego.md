@@ -4,7 +4,7 @@ slug: korozja-ego
 tytul: Korozja E.G.O
 epizod: gniazdo-k-corp
 numer_sceny: "3-22c"
-kolejnosc: 88
+kolejnosc: 89
 streszczenie: "Na szóstym piętrze lochu wyprawa spotyka ludzi, których emblematy zdradzają Inkwizycję, ale którzy przestali być ludźmi — to Korozja E.G.O. Faust wyjaśnia, że to miejsce służy dobrowolnemu wywoływaniu korozji, a Dante po raz pierwszy przyznaje, że nie różni się od skorodowanych, bo działa, nie wiedząc, do czego doprowadzi Złota Gałąź."
 zapis: rozgrywka/zapisy/2026-12-11-179-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, heathcliff, gregor, ishmael, faust]

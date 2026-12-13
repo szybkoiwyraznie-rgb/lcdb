@@ -4,7 +4,7 @@ slug: szyb-wentylacyjny
 tytul: Szyb wentylacyjny
 epizod: gniazdo-k-corp
 numer_sceny: "3-22i"
-kolejnosc: 91
+kolejnosc: 92
 streszczenie: "Sinclair kradnie rodzicom klucz i schodzi z Kromer do piwnicy, gdzie w wąskim szybie wentylacyjnym czeka coś, czego nie da się nazwać potworem. Kromer patrzy na to upojona, a nazajutrz wręcza mu dwie dziwne monety i oddaje klucz — bo „nie jest nam już potrzebny”."
 zapis: rozgrywka/zapisy/2026-12-12-196-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, kromer, dante]

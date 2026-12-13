@@ -4,7 +4,7 @@ slug: uliczka-w-poludniowym-sloncu
 tytul: Uliczka w południowym słońcu
 epizod: gniazdo-k-corp
 numer_sceny: "3-22k"
-kolejnosc: 93
+kolejnosc: 94
 streszczenie: "Sinclair budzi się na rozgrzanej uliczce i po raz pierwszy widzi Demiana tak, jak go naprawdę widzi: bez kroków, bez cienia, bez świata, do którego należy. Demian mówi dwa zdania o jego przyszłości — „Kiedyś rozbijesz to wszystko i wyrwiesz się w górę”, „chcę zobaczyć ciebie całego, wydobytego na wierzch” — i Sinclair traci przytomność z zimna."
 zapis: rozgrywka/zapisy/2026-12-12-199-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, dante]

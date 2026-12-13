@@ -65,5 +65,5 @@ Etap 3-10 wyprowadza wyprawę z autobusu: najpierw jazda przez środek Gniazda d
 }}
 
 {{opracowanie
-W [[calw|Calw]] Sinclair wraca do domu i do wspomnienia Wigilii. Kiedy [[uraz-kromer|Kromer]] próbuje odegrać tamtą noc na nowo, rozstrzygnięcie przynosi przybycie Demiana. Grzesznicy wracają ze Złotą Gałęzią, lecz Dante nazywa wyprawę klęską. W [[szaszlyki-na-pokladzie|autobusie]] zamiast mowy Kierownika słychać śmiech i nucenie Charon.
+W [[calw|Calw]] Sinclair wraca do domu i do wspomnienia Wigilii. Kiedy [[uraz-kromer|Kromer]] próbuje odegrać tamtą noc na nowo, rozstrzygnięcie przynosi [[przybycie-demiana|przybycie Demiana]]. Grzesznicy wracają ze Złotą Gałęzią, lecz Dante nazywa wyprawę klęską. W [[szaszlyki-na-pokladzie|autobusie]] zamiast mowy Kierownika słychać śmiech i nucenie Charon.
 }}

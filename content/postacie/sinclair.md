@@ -227,7 +227,7 @@ Finał Canto jest jego finałem, choć nie wygrywa go własnymi rękami. Kromer 
 }}
 
 {{opracowanie
-Ratuje go [[demian|Demian]], który mówi o nim rzeczy, których Sinclair sam by o sobie nie powiedział: „Sam zmieniłeś swój los, Sinclair. Na razie nie jesteś ani tchórzem, ani bohaterem… Kto się kogoś boi… ten oddał mu władzę nad sobą… Dlatego sprawiłem, że ta cała Kromer zniknęła”. Sinclair traci przytomność, „zanim zdążył odpowiedzieć” — więc cała ta rozmowa dzieje się nad nim, nie z nim ([[demian|Demian]]).
+[[przybycie-demiana|Demian przychodzi Sinclairowi z pomocą]]. Zaczyna zdanie o strachu, a Sinclair je kończy: „…ten oddał mu władzę nad sobą…”. Dopiero kiedy Demian mówi o nowych narodzinach świata, Sinclair traci przytomność. Wtedy Demian zwraca się do Dantego.
 }}
 
 {{opracowanie

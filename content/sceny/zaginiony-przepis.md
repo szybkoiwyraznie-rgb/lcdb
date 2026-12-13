@@ -4,7 +4,7 @@ slug: zaginiony-przepis
 tytul: Zaginiony przepis
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "3b"
-kolejnosc: 100
+kolejnosc: 102
 streszczenie: "Outis uwalnia Heathcliffa. Z opowieści, którą słyszał w swojej głowie, Dante wyławia trop zaginionego przepisu."
 zapis: rozgrywka/zapisy/2026-12-12-210-intervallo-i-hell-s-chicken-etap-3.md
 postacie: [heathcliff, outis, meursault, rodion, dante, ishmael, sinclair, faust, hong-lu]

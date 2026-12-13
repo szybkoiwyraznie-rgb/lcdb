@@ -4,7 +4,7 @@ slug: klasa
 tytul: Klasa
 epizod: gniazdo-k-corp
 numer_sceny: "3-22h"
-kolejnosc: 90
+kolejnosc: 91
 streszczenie: "Ciąg dalszy wspomnienia Sinclaira: proteza siostry i ojca zmieniają domowe śniadania w milczenie, a Kromer proponuje układ — ona pomoże mu uniknąć zabiegu, on spełni jej prośbę. Do równoległej klasy przychodzi Demian, który mówi o śnie z drabiną i o Peryferiach, a Kromer żąda klucza do piwnicy."
 zapis: rozgrywka/zapisy/2026-12-12-193-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, kromer, dante]

@@ -4,7 +4,7 @@ slug: pozoga-2
 tytul: Pożoga 2
 epizod: gniazdo-k-corp
 numer_sceny: "3-18"
-kolejnosc: 84
+kolejnosc: 85
 streszczenie: "Sinclair rzuca się w ogień za Kromer, ale drogę zastępują mu Inkwizytorzy. Guido, wciąż bez rany, wygłasza kazanie o skrusze i heretyckiej głowie Dantego, po czym pada — a Sinclair dźga jego zwłoki włócznią. Don Quixote tłucze go pięściami, aż chłopiec wraca do zmysłów i wyznaje, że każdego ranka budzi się z myślą, że zobaczy znajomy sufit domu."
 zapis: rozgrywka/zapisy/2026-12-10-157-canto-iii-unikajacy-etap-3-18.md
 postacie: [dante, sinclair, heathcliff, gregor, ishmael, rodion, ryoshu, don-quixote, kromer]

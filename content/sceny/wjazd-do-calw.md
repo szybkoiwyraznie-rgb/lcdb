@@ -4,7 +4,7 @@ slug: wjazd-do-calw
 tytul: Wjazd do Calw
 epizod: gniazdo-k-corp
 numer_sceny: "3-10a"
-kolejnosc: 77
+kolejnosc: 78
 streszczenie: "Autobus jedzie przez środek Gniazda K Corp. do miasteczka Calw, gdzie ma być przejście do filii Lobotomy — ale filię zajmuje już trzecia strona, więc Dział Sprzątania wysłał zwiad. Na dźwięk nazwy Calw Sinclair zaczyna drżeć, a na leśnej drodze w tylną szybę wbija się olbrzymi gwóźdź; Charon melduje, że Mefi jest ranny, i Vergilius każe wszystkim wysiadać."
 zapis: rozgrywka/zapisy/2026-12-08-137-canto-iii-unikajacy-etap-3-10.md
 postacie: [dante, vergilius, charon, rodion, gregor, ishmael, sinclair, faust, heathcliff, outis]

@@ -6,7 +6,7 @@ rozdzial: canto-ii-niekochajaca
 kolejnosc: 19
 rodzaj: glowny
 status: rozegrane
-sceny: [kawalek-papieru, przypadek-i-tyle, wesola-piosenka, coraz-zimniej, lodowy-zamek, wnetrze-lodowego-zamku, na-pokladzie-mephistophelesa, gdzies-w-zauolkach]
+sceny: [kawalek-papieru, przypadek-i-tyle, wesola-piosenka, coraz-zimniej, lodowy-zamek, wyznanie-rodion, wnetrze-lodowego-zamku, na-pokladzie-mephistophelesa, gdzies-w-zauolkach]
 postacie: [dante, rodion, saude, meursault, effie, yi-sang, sinclair, faust, ishmael, gregor, hong-lu, ryoshu, outis, heathcliff, dluznik-zakladnik, sonya, vergilius, charon, hermann, bezlitosna-poborczyni-podatkow, mieszkaniec-dystryktu-25]
 dzielnice: [dystrykt-10]
 miejsca: [kasyno-najwyzsze-pietro, kopalnia-pod-kasynem-poziom-1, kopalnia-pod-kasynem-poziom-2, kopalnia-pod-kasynem-poziom-3]
@@ -31,7 +31,7 @@ Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasy
 }}
 
 {{opracowanie
-Kres kopalni wiedzie przez [[lodowy-zamek|lodowy zamek, w którym śpią sąsiedzi]]: konfesjonał [[sonya|Sonyi]] i wyznanie [[rodion|Rodion]] — siekiera, gęś znosząca złote jaja, poborczyni [[dystrykt-25|Dystryktu 25]] i rodzeństwo w [[srodkowy-palec|Środkowym Palcu]], sąsiedzi, którzy „skończyli jako trupy ułożone w wieże” — kończy się odmową: „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” Rodion dowiaduje się przy tym, że „nie ma Znaku”, który Sonya widzi „u kilku twoich przyjaciół” ([[znak|Znak]]; [[przeszlosc-rodion|Przeszłość Rodion]]). We [[wnetrze-lodowego-zamku|wnętrzu zamku]] zamek wstaje, a kroki „Nie ludzkie. Ciężkie, ociężałe.” gonią oddział do wyjścia — [[sonya|Sonya]] zostaje: „Tym zajmę się ja.”, i zapowiada „dziecko, które i na tobie odcisnęło ślad”. Na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] Rodion zgarnia żetony z rozbitego banku, [[charon|Charon]] domaga się „świeżego mięska”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju”. Z [[gdzies-w-zauolkach|Zaułków]] dobiega dalszy ciąg: [[sonya|Sonya]] melduje [[hermann|Hermann]] chybioną metodę, a ta mierzy stawkę — „kto na końcu weźmie do ręki cały pęk.” ([[n-corp|N Corp.]]; [[jurodiwi|Jurodiwi]]).
+Kres kopalni wiedzie przez [[lodowy-zamek|lodowy zamek, w którym śpią sąsiedzi]]: konfesjonał [[sonya|Sonyi]] i [[wyznanie-rodion|wyznanie Rodion]] — siekiera, gęś znosząca złote jaja, poborczyni [[dystrykt-25|Dystryktu 25]] i rodzeństwo w [[srodkowy-palec|Środkowym Palcu]], sąsiedzi, którzy „skończyli jako trupy ułożone w wieże” — kończy się odmową: „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” Rodion dowiaduje się przy tym, że „nie ma Znaku”, który Sonya widzi „u kilku twoich przyjaciół” ([[znak|Znak]]; [[przeszlosc-rodion|Przeszłość Rodion]]). We [[wnetrze-lodowego-zamku|wnętrzu zamku]] zamek wstaje, a kroki „Nie ludzkie. Ciężkie, ociężałe.” gonią oddział do wyjścia — [[sonya|Sonya]] zostaje: „Tym zajmę się ja.”, i zapowiada „dziecko, które i na tobie odcisnęło ślad”. Na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] Rodion zgarnia żetony z rozbitego banku, [[charon|Charon]] domaga się „świeżego mięska”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju”. Z [[gdzies-w-zauolkach|Zaułków]] dobiega dalszy ciąg: [[sonya|Sonya]] melduje [[hermann|Hermann]] chybioną metodę, a ta mierzy stawkę — „kto na końcu weźmie do ręki cały pęk.” ([[n-corp|N Corp.]]; [[jurodiwi|Jurodiwi]]).
 }}
 
 ## Przeciwnicy

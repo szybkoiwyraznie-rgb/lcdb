@@ -3,8 +3,8 @@ typ: scena
 slug: wnetrze-lodowego-zamku
 tytul: Wnętrze lodowego zamku
 epizod: filia-j-03
-numer_sceny: "2-19f"
-kolejnosc: 63
+numer_sceny: "2-19g"
+kolejnosc: 64
 streszczenie: "W zamku coś pęka („ŁUP!”), tykanie odlicza czas, a zamek „się nie wali, tylko jakby… wstaje” — ciężkie, nie ludzkie kroki gonią oddział do wyjścia. Sonya zatrzymuje goniącego: „Tym zajmę się ja.”, Dante przyznaje milczeniem, że Limbus Company „też koniec końców chce lepszego świata”, a Sonya mówi Dante i Sinclairowi o „dziecku”, które ich odwiedzi, i wskazuje nikłe światło Złotej Gałęzi."
 zapis: rozgrywka/zapisy/2026-12-06-110-canto-ii-niekochajaca-etap-2-19.md
 postacie: [dante, rodion, sonya, sinclair, ishmael, faust, gregor, meursault, heathcliff, ryoshu, yi-sang]

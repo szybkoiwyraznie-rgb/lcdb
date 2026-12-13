@@ -4,7 +4,7 @@ slug: odwaga
 tytul: Odwaga
 epizod: gniazdo-k-corp
 numer_sceny: "3-16"
-kolejnosc: 82
+kolejnosc: 83
 streszczenie: "Sinclair przeprasza z góry, że będzie ginął raz po raz, i pyta Dantego, czy to wytrzyma. Dante odpowiada pytaniem „Boisz się, Sinclair?” — i słyszy, że dawno temu zapytał go o to samo przyjaciel."
 zapis: rozgrywka/zapisy/2026-12-09-151-canto-iii-unikajacy-etap-3-16.md
 postacie: [dante, sinclair, ishmael]

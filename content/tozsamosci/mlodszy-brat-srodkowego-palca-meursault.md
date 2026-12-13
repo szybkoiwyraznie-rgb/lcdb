@@ -159,5 +159,5 @@ W Kurokumo „słowo przełożonego jest święte”, a kary spadają palcami, r
 }}
 
 {{model pewnosc=60 pytanie="Czy reguła rodziny Środkowego Palca z konfesjonału to ta sama pamięć, którą niesie Tożsamość?"
-Konfesjonał [[rodion|Rodion]] przywołuje regułę rodziny: „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny” — i zemsta spada „po punktach”, aż sąsiedzi Zaułków „skończyli jako trupy ułożone w wieże” ([[lodowy-zamek|Lodowy zamek]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Tożsamość niesie tę samą pamięć jako ciosy: Pamiętamy, Zapisujemy, a obrona to Oddać z nawiązką. Najpewniej lustrzany świat pokazuje, jak rodzina Palca liczy krzywdy — choć opowieść nie mówi, czy poborczyni „z wielką władzą” należała do tej samej rodziny, którą młodszy brat służy.
+Konfesjonał [[rodion|Rodion]] przywołuje regułę rodziny: „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny” — i zemsta spada „po punktach”, aż sąsiedzi Zaułków „skończyli jako trupy ułożone w wieże” ([[wyznanie-rodion|Wyznanie Rodion]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Tożsamość niesie tę samą pamięć jako ciosy: Pamiętamy, Zapisujemy, a obrona to Oddać z nawiązką. Najpewniej lustrzany świat pokazuje, jak rodzina Palca liczy krzywdy — choć opowieść nie mówi, czy poborczyni „z wielką władzą” należała do tej samej rodziny, którą młodszy brat służy.
 }}

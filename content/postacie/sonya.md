@@ -35,7 +35,8 @@ Przegrany nie walczy: „obiema dłońmi rozłożył na stole wszystkie karty, k
 - [[rola-szefa|Rola szefa]] — ostatni z licytantów przy stole o [[zlote-galezie|Złotą Gałąź]]; uśmiecha się łagodnie do [[rodion|Rodion]], „Dawno się nie widzieliśmy, Rodia.”
 - [[va-banque|Va banque]] — po pustej odsłonie przyznaje [[szef-ekipy-tieqiu|Szefowi Ekipy Tieqiu]] „obejście stanowcze”, a przy prasie wspomina wspólne rozmowy „proletariuszy” i pyta o powrót do [[jurodiwi|Jurodiwych]].
 - [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — „obiema dłońmi rozłożył na stole wszystkie karty”: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.”, po czym wychodzi „i już nie wrócił”.
-- [[lodowy-zamek|Lodowy zamek, w którym śpią sąsiedzi]] — czeka przed zamkiem, który „to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi”; proponuje świat, w którym „na ziemi nikt już nie głoduje”, a po odmowie Rodion mówi jej wprost: „ty nie masz Znaku” i „nie masz w sobie siły, by kogokolwiek prowadzić” ([[znak|Znak]]; [[jurodiwi|Jurodiwi]]).
+- [[lodowy-zamek|Lodowy zamek, w którym śpią sąsiedzi]] — czeka przed zamkiem, który „to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi”.
+- [[wyznanie-rodion|Wyznanie Rodion]] — proponuje świat, w którym „na ziemi nikt już nie głoduje”, a po odmowie Rodion mówi jej wprost: „ty nie masz Znaku” i „nie masz w sobie siły, by kogokolwiek prowadzić” ([[znak|Znak]]; [[jurodiwi|Jurodiwi]]).
 - [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]] — zostaje sam na sam z tym, co wstaje z lodu: „Tym zajmę się ja.” — i na pożegnanie zapowiada „wzruszające spotkanie po latach” z „dzieckiem, które i na tobie odcisnęło ślad”.
 - [[gdzies-w-zauolkach|Gdzieś w Zaułkach]] — melduje [[hermann|Hermann]], że „Metoda, którą pani podsunęła, okazała się jednak chybiona”, broni przyszłości Rodion i pyta o własną odpowiedzialność: „Nie zbeszta mnie pani?” ([[n-corp|N Corp.]]).
 }}

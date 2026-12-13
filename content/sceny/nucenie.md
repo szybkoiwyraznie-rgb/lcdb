@@ -4,7 +4,7 @@ slug: nucenie
 tytul: Nucenie
 epizod: gniazdo-k-corp
 numer_sceny: "3-1"
-kolejnosc: 66
+kolejnosc: 67
 streszczenie: "Na Mephistophelesie Charon nuci melodię, która „jest cicha i bezbarwna” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” Vergilius wyznacza cel: „Gniazdo K Corp.”, a Sinclair od samego wspomnienia o K Corp. blednie i wymiotuje na podłogę autobusu; Faust potwierdza wzorzec: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.”"
 zapis: rozgrywka/zapisy/2026-12-06-114-canto-iii-unikajacy-etap-3-1.md
 miejsca: [mephistopheles]

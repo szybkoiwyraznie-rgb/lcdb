@@ -4,7 +4,7 @@ slug: kurza-glowa-heathcliffa
 tytul: Kurza głowa Heathcliffa
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "3a"
-kolejnosc: 99
+kolejnosc: 101
 streszczenie: "Surowa kura pożycza sobie ciało Heathcliffa. Dante obawia się nakręcić zegar."
 zapis: rozgrywka/zapisy/2026-12-12-210-intervallo-i-hell-s-chicken-etap-3.md
 postacie: [dante, faust, ryoshu, sinclair, heathcliff, ishmael, rodion, don-quixote, hong-lu]

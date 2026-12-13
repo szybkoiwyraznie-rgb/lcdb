@@ -4,7 +4,7 @@ slug: znana-twarz-na-drodze
 tytul: Znana twarz na drodze
 epizod: gniazdo-k-corp
 numer_sceny: "3-8c"
-kolejnosc: 74
+kolejnosc: 75
 streszczenie: "Przed punktem kontrolnym hamuje opancerzony wóz LCC, a z niego wysiadają Effie i Saude — żywi, w innych strojach i z tą samą pewnością siebie. Stroje krupierów były „przebraniem do infiltracji kasyna”, a Saude przyznaje wreszcie, że „dział LCB ma swój własny styl”. Para z Sekcji Obserwacji Wstępnej przynosi wieść: cel wyprawy zajął ktoś inny, a kilka tygodni temu N Corp. wysłało tam „całą masę ludzi” — być może za układem z K Corp., a może wcale nie po Złotą Gałąź. Effie pyta jeszcze o „głąby, które zrobiły awanturę na kontroli granicznej”, a Don Quixote spuszcza głowę."
 zapis: rozgrywka/zapisy/2026-12-07-133-canto-iii-unikajacy-etap-3-8.md
 postacie: [dante, effie, saude, faust, gregor, rodion, hong-lu, ishmael, outis, don-quixote, vergilius]

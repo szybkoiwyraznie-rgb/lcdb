@@ -4,7 +4,7 @@ slug: podziemny-korytarz
 tytul: Podziemny korytarz
 epizod: gniazdo-k-corp
 numer_sceny: "3-20"
-kolejnosc: 85
+kolejnosc: 86
 streszczenie: "Sinclair prowadzi wyprawę do piwnicy spalonego domu, gdzie otwiera się tunel, którego wcześniej nie było — chłopiec wyczuł go „jak igła kompasu północ” i mówi wprost, że Grzesznicy są wożeni jako kompasy wskazujące Gałęzie. Faust potwierdza, że tunel wykopali wysłannicy N Corp., po czym ucina pytanie Dantego: „po prostu nie wolno mi nic powiedzieć”."
 zapis: rozgrywka/zapisy/2026-12-10-159-canto-iii-unikajacy-etap-3-20.md
 postacie: [dante, sinclair, heathcliff, faust]

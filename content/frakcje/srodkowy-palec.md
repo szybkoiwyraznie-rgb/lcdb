@@ -75,7 +75,7 @@ Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-
 }}
 
 {{opracowanie
-Konfesjonał lodowego zamku pokazuje rodzinę w działaniu: [[rodion|Rodion]] rozłupała głowę poborczyni, która „całe życie tylko łupiła sąsiadów”, a że „ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”, zemsta rodziny spadła na cały Zaułek — sąsiedzi „w tej radości skończyli jako trupy ułożone w wieże” ([[lodowy-zamek|Lodowy zamek]]; [[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Zasada jest ta sama, którą [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat]] odmawia w lustrze: „Środkowy Palec zawsze oddaje” i „nic nie jest drobnostką” — liczy się nie ‘kto’, ale ‘co’ się dzieje z tymi, którzy ich tkną.
+Konfesjonał lodowego zamku pokazuje rodzinę w działaniu: [[rodion|Rodion]] rozłupała głowę poborczyni, która „całe życie tylko łupiła sąsiadów”, a że „ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”, zemsta rodziny spadła na cały Zaułek — sąsiedzi „w tej radości skończyli jako trupy ułożone w wieże” ([[wyznanie-rodion|Wyznanie Rodion]]; [[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Zasada jest ta sama, którą [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat]] odmawia w lustrze: „Środkowy Palec zawsze oddaje” i „nic nie jest drobnostką” — liczy się nie ‘kto’, ale ‘co’ się dzieje z tymi, którzy ich tkną.
 }}
 
 {{model pewnosc=55 pytanie="Czy Środkowy Palec stoi w porządku syndykatów pod Kciukiem?"

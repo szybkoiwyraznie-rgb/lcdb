@@ -4,7 +4,7 @@ slug: dozywotni-karnet
 tytul: Dożywotni karnet
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "1c"
-kolejnosc: 98
+kolejnosc: 100
 streszczenie: "Samjo obiecuje dożywotni poczęstunek. Faust przyjmuje zlecenie z innego powodu: rozpoznaje Zniekształcenie."
 zapis: rozgrywka/zapisy/2026-12-12-207-intervallo-i-hell-s-chicken-etap-1.md
 postacie: [wlasciciel-bodhisattwa-chicken, samjo, yi-sang, dante, heathcliff, don-quixote, ishmael, rodion, faust, gregor, hong-lu, meursault]

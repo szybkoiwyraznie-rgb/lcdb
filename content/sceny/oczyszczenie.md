@@ -4,7 +4,7 @@ slug: oczyszczenie
 tytul: Oczyszczenie
 epizod: gniazdo-k-corp
 numer_sceny: "3-15"
-kolejnosc: 81
+kolejnosc: 82
 streszczenie: "W kącie Calw piętrzą się protezy jak na wysypisku, a Inkwizycja polewa je olejem i podpala — „Nasiąknij ludzkim olejem, ciało heretyka”. Meursault przyznaje pierwszy raz, że był pracownikiem N Corp. i że działa według rozkazu, Hong Lu pyta, czy Dante jest jeszcze człowiekiem, a Faust odmawia informacji o jego przeszłości."
 zapis: rozgrywka/zapisy/2026-12-09-147-canto-iii-unikajacy-etap-3-15.md
 postacie: [dante, ishmael, meursault, gregor, heathcliff, hong-lu, outis, rodion, faust]

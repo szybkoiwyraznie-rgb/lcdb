@@ -4,7 +4,7 @@ slug: kontrola
 tytul: Kontrola
 epizod: gniazdo-k-corp
 numer_sceny: "3-2"
-kolejnosc: 67
+kolejnosc: 68
 streszczenie: "Gregor przyłapuje Vergiliusa na przejęzyczeniu — „chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11” — ale Vergilius potwierdza Gniazdo K Corp.: „Przejdziemy bez wiz, na podstawie zwolnienia”, bo „Za Limbus Company stoją udziałowcy z najróżniejszych branż”. Na punkcie kontrolnym Sinclair pochlipywa, a Vergilius — pierwszy raz — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante.”"
 zapis: rozgrywka/zapisy/2026-12-06-116-canto-iii-unikajacy-etap-3-2.md
 miejsca: [mephistopheles]

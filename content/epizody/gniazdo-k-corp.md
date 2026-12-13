@@ -6,7 +6,7 @@ rozdzial: canto-iii-unikajacy
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, podziemny-korytarz, filia-k-02, ostatni-strzal, korozja-ego, moje-wspomnienia, bezkresne-wzgorze-trupow, klasa, szyb-wentylacyjny, wigilia, uliczka-w-poludniowym-sloncu, uraz-kromer, szaszlyki-na-pokladzie]
+sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, podziemny-korytarz, filia-k-02, ostatni-strzal, korozja-ego, moje-wspomnienia, bezkresne-wzgorze-trupow, klasa, szyb-wentylacyjny, wigilia, uliczka-w-poludniowym-sloncu, uraz-kromer, przybycie-demiana, szaszlyki-na-pokladzie]
 etapy_bez_fabuly: ["3-5", "3-12", "3-14", "3-19", "3-21"]
 postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
@@ -102,7 +102,7 @@ Etap 3-16 („Odwaga”) nie ma wroga w fabule, tylko rozmowę: [[ishmael|Ishmae
 }}
 
 {{opracowanie
-Finał Canto rozgrywa się pod [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzem Trupów]]. [[kromer|Kromer]] zabiera Sinclairowi drugą monetę i wyznaje, że to on był jej kluczem: „to ty byłeś moim kluczem”, bo widziała przyszłość, w której razem wyrzynają heretyków po Gniazdach. Gdy Sinclair poddaje się jej głosowi, [[dante|Dante]] krzyczy „Nie oczami, trzeba patrzeć sercem!”, a z mgły przychodzi [[demian|Demian]] — „sprawiłem, że ta cała Kromer zniknęła” — i wzgórze mięsa topi się, odsłaniając Złotą Gałąź ([[uraz-kromer|Uraza Kromer]]).
+Finał Canto rozgrywa się pod [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzem Trupów]]. [[kromer|Kromer]] zabiera Sinclairowi drugą monetę i wyznaje, że to on był jej kluczem: „to ty byłeś moim kluczem”, bo widziała przyszłość, w której razem wyrzynają heretyków po Gniazdach. Gdy Sinclair poddaje się jej głosowi, [[dante|Dante]] krzyczy „Nie oczami, trzeba patrzeć sercem!”, a z mgły przychodzi [[demian|Demian]] — „sprawiłem, że ta cała Kromer zniknęła” — i wzgórze mięsa topi się, odsłaniając Złotą Gałąź ([[uraz-kromer|Uraza Kromer]]; [[przybycie-demiana|Przybycie Demiana i rozmowa z Dantem]]).
 }}
 
 {{opracowanie

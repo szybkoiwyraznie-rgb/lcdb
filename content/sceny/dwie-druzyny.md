@@ -4,7 +4,7 @@ slug: dwie-druzyny
 tytul: Dwie drużyny
 epizod: kurczaki-w-gniezdzie
 numer_sceny: "3c"
-kolejnosc: 101
+kolejnosc: 103
 streszczenie: "Gregor i Ryōshū spierają się o to, kto powinien gotować. Rodion zamienia spór w wybór drużyn."
 zapis: rozgrywka/zapisy/2026-12-12-210-intervallo-i-hell-s-chicken-etap-3.md
 postacie: [gregor, heathcliff, don-quixote, hong-lu, yi-sang, meursault, ryoshu, rodion, outis, ishmael, faust, sinclair, dante]

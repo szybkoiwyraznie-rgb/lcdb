@@ -4,7 +4,7 @@ slug: autograf
 tytul: Autograf
 epizod: gniazdo-k-corp
 numer_sceny: "3-8b"
-kolejnosc: 73
+kolejnosc: 74
 streszczenie: "Don Quixote wyznaje Siegfriedowi, że „zbiera wszystkie twoje figurki” i marzy, by zostać równie wspaniałym Fikserem — i dostaje autograf. Komunikat ogłasza koniec „Code Purple” („All code, clear”), Siegfried znika wystrzałem w niebo, a Grzesznicy odzyskują zgodę na przejazd po dwunastu kolejnych porcjach bólu. Vergilius wrócił pierwszy do autobusu, a jedyne, co niepokoi Dantego, to złość wyczytana z jego pleców."
 zapis: rozgrywka/zapisy/2026-12-07-133-canto-iii-unikajacy-etap-3-8.md
 postacie: [dante, don-quixote, siegfried, gregor, vergilius]

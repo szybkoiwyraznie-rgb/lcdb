@@ -43,7 +43,7 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-[[sonya|Sonya]] wymaga „Znaku” od przywódcy: bez niego nie ma „siły, by kogokolwiek prowadzić” — i dlatego [[rodion|Rodion]], która „nie ma Znaku” i „nie potrafi Znaku nawet dostrzec”, odchodzi z jego planów. Znak jest jednak czymś, co się nosi: Sonya mówi o „dziecku, które i na tobie odcisnęło ślad” — [[dante|Dante]] ma ślad na czole, [[sinclair|Sinclair]] sam przez chwilę widzi na nim coś i przeprasza. Kto nosi Znak, ten go nie wybiera — ślad odciska się sam ([[lodowy-zamek|Lodowy zamek]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
+[[sonya|Sonya]] wymaga „Znaku” od przywódcy: bez niego nie ma „siły, by kogokolwiek prowadzić” — i dlatego [[rodion|Rodion]], która „nie ma Znaku” i „nie potrafi Znaku nawet dostrzec”, odchodzi z jego planów. Znak jest jednak czymś, co się nosi: Sonya mówi o „dziecku, które i na tobie odcisnęło ślad” — [[dante|Dante]] ma ślad na czole, [[sinclair|Sinclair]] sam przez chwilę widzi na nim coś i przeprasza. Kto nosi Znak, ten go nie wybiera — ślad odciska się sam ([[wyznanie-rodion|Wyznanie Rodion]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
 }}
 
 {{model pewnosc=60 pytanie="Czym jest Znak i komu Sonya go widział przy Rodion?"

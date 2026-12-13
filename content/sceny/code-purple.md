@@ -4,7 +4,7 @@ slug: code-purple
 tytul: Code Purple
 epizod: gniazdo-k-corp
 numer_sceny: "3-3"
-kolejnosc: 68
+kolejnosc: 69
 streszczenie: "Na punkcie kontrolnym K Corp. Vergilius każe Grzesznikom odpowiadać jedną formułą — „Przyjechałem w sprawach służbowych Limbus Company…” — i brać broń bez pytania. Don Quixote widzi za szklaną ścianą ludzi z Zaułków, których strażnicy wloką ze skutymi rękami, i zamiast odpowiedzi woła: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza Code Purple i wzywa wsparcie Thrombocyte."
 zapis: rozgrywka/zapisy/2026-12-07-120-canto-iii-unikajacy-etap-3-3.md
 postacie: [dante, vergilius, ishmael, faust, rodion, gregor, ryoshu, don-quixote, outis, heathcliff, meursault, yi-sang]

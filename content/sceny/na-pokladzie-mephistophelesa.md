@@ -3,8 +3,8 @@ typ: scena
 slug: na-pokladzie-mephistophelesa
 tytul: Na pokładzie Mephistophelesa
 epizod: filia-j-03
-numer_sceny: "2-19g"
-kolejnosc: 64
+numer_sceny: "2-19h"
+kolejnosc: 65
 streszczenie: "Raport z wyprawy Vergiliusowi: „Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu” — Rodion wybrzmiewa żalem, że „czemu wszystkich bardziej obchodzi Sonya niż ja?”, wysypuje żetony z rozbitego banku, a Charon domaga się „świeżego mięska”. Wybór knajpy w Dystrykcie 10 powierzają Rodion — „Za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju.”"
 zapis: rozgrywka/zapisy/2026-12-06-110-canto-ii-niekochajaca-etap-2-19.md
 postacie: [dante, vergilius, rodion, charon, gregor]
