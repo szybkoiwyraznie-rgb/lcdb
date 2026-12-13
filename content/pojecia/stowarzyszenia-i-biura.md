@@ -5,6 +5,7 @@ tytul: Stowarzyszenia i biura
 rodzaj: obyczaj
 postacie: [yuri, aya, hopkins, vergilius, don-quixote, dante]
 tagi: [fikserzy, miasto]
+frakcje: [biuro-hak]
 utworzono: 2026-12-04
 ---
 
@@ -85,4 +86,10 @@ O Stowarzyszeniach notatka mówi to, czego nie mówi żadna scena: to „duże o
 
 {{opracowanie
 [[stowarzyszenie-dieci|Dieci]] przygarnia również tych, którzy nie mają się gdzie podziać. [[poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang|Yi Sang z Południowej Sekcji 4]] sam trafił tam jako dziecko. Zanim zaczął przyjmować zadania, w bibliotece nauczył się patrzeć na ludzkie ciało jak na budowlę.
+}}
+
+## Wizytówki bez adresatów
+
+{{opracowanie
+W [[biuro-hak|Biurze Hak]] Meursault porównuje liczbę biur do liczby Syndykatów. Rozumie, czemu szef szukał ludzi, którzy wyróżnią go na tle konkurencji. [[fikser-biura-hak-hong-lu|Hong Lu]] zauważa, że ich pracę można rozpoznać na pierwszy rzut oka, a nazwy biura i tak nikt nie zapamięta.
 }}

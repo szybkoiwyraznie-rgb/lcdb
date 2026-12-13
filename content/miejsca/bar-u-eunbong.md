@@ -4,7 +4,7 @@ slug: bar-u-eunbong
 tytul: Bar u Eunbong
 rodzaj: smażalnia
 dzielnica: dystrykt-11
-postacie: [wlasciciel-baru-u-eunbong, samjo, gregor, heathcliff, don-quixote, hong-lu, yi-sang, meursault, ryoshu, rodion, outis, ishmael, faust, sinclair, dante]
+postacie: [wlasciciel-baru-u-eunbong, samjo, gregor, heathcliff, don-quixote, hong-lu, yi-sang, meursault, ryoshu, rodion, outis, ishmael, faust, sinclair, dante, mama-wlasciciela-baru-u-eunbong]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie]
 utworzono: 2026-12-12
@@ -32,4 +32,10 @@ Po zapachu pleśni i stęchlizny [[meursault|Meursault]] ocenia, że kuchnia spr
 
 {{opracowanie
 [[kwadraty-piec-centymetrow|Meursault i Outis]] przejmują kuchnię na dwa różne sposoby. Dante nie potrafi powiedzieć, kiedy czapka Gregora trafiła na głowę Meursaulta. Po drugiej Sinclair z krzykiem rzuca fartuchem.
+}}
+
+## Drzwi przed gospodarzem
+
+{{opracowanie
+Po ostatniej degustacji [[sinclair|Sinclair]] dostrzega przed właścicielem coś na kształt drzwi. Dopiero co [[dante|Dante]] pokazał im obraz jego matki. Sam gospodarz jeszcze nie powiedział, o czym zapomniał ([[dwie-wskazowki|Dwie wskazówki]]).
 }}

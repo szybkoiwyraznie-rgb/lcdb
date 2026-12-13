@@ -54,3 +54,9 @@ Gdy Heathcliff pyta, czy wpadli w pułapkę, Faust odpowiada: „Nie. Zdaje się
 {{model
 Złota Gałąź jest blisko, a blask, który przeniósł Grzeszników, był złoty. Może to Gałąź otworzyła drogę do serca Gregora. Opowieść nie mówi jednak, czym jest złoty blask ani dlaczego droga prowadzi akurat przez Gregora. [[vergilius|Vergilius]] patrzył na Gregora, gdy mówił, że każdy, kto szuka Gałęzi, „ma pewnie inne życzenie” ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
+
+## Drzwi w barze
+
+{{model pewnosc=60 pytanie="Czy drzwi przed właścicielem Baru u Eunbong prowadzą do jego Głębi Jaźni?"
+W [[dwie-wskazowki|kuchni]] najpierw pojawia się obraz matki, a dopiero potem Sinclair zauważa drzwi. W [[za-chrupiacym-zapachem|lochu wyobrażeń]] nawet przy stole trwa spór o prawdziwego kurczaka. Podobnie jak u Gregora, drogę mogłoby wytyczać to, co dla gospodarza ważne. Nikt jednak nie nazywa tego miejsca Głębią Jaźni ani nie wskazuje tam Złotej Gałęzi.
+}}

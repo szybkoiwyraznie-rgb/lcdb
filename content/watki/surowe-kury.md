@@ -4,8 +4,8 @@ slug: surowe-kury
 tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow]
+postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki]
 epizody: [kurczaki-w-gniezdzie]
 rozdzialy: [intervallo-i-hell-s-chicken]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
@@ -44,4 +44,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Tym razem [[oranze-zamiast-kartofli|rozkaz]] można usłyszeć. Na „Gkh!” wszystkie kury ruszają naraz. Gregor podważa długość [[to-nie-koniec|przekładu Dantego]], ale do rozpoznania, kto dał sygnał do ataku, tłumacz nie był potrzebny. W kuchni nadal nie ma ochroniarzy, na których można by sprawdzić zasięg rozkazu.
+}}
+
+## Odmowa bez rozkazu
+
+{{opracowanie
+Po [[dwie-wskazowki|daniu Meursaulta]] gospodarz znów odmawia, ale tym razem kury nie ruszają do ataku. Dopiero po następnej potrawie Dante zauważa, że przemiana słabnie. Brak ataku wyprzedza więc chwilę, w której właściciel woła matkę.
 }}

@@ -1,3 +1,9 @@
+## 2026-12-12 — Dwie wskazówki
+
+Meursault podaje danie jak z książki kucharskiej. Outis układa na talerzu [[dwie-wskazowki|dwie wskazówki]]. Dopiero kiedy gospodarz woła [[mama-wlasciciela-baru-u-eunbong|matkę]], Sinclair dostrzega drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] można pogodzić dwóch smakoszy i pomóc kurczęciu na parkiecie.
+
+W Zaułkach [[fikser-biura-hak-hong-lu|Hong Lu]] rozważa, jak długo utrzyma się [[biuro-hak|Biuro Hak]]. Tymczasem Meursault dostaje od szefa wiadomość o [[biblioteka|Bibliotece]].
+
 ## 2026-12-12 — To nie koniec
 
 [[oranze-zamiast-kartofli|Don Quixote]] zastępuje ziemniaki pomarańczami. Heathcliff znajduje degustatora, a ten po jednym kęsie zaczyna [[to-nie-koniec|mówić do rymu]]. Zanim ucichnie spór przy drugim stanowisku, czapka Gregora ma już [[kwadraty-piec-centymetrow|nowego właściciela]].

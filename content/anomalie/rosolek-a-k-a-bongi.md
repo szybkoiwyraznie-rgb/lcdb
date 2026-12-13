@@ -1,12 +1,12 @@
 ---
-typ: przeciwnik
+typ: anomalia
 slug: rosolek-a-k-a-bongi
 tytul: Rosołek a.k.a. Bongi
 streszczenie: "Surowy kurczak, który chodzi, gdacze i potrafi przemówić za człowieka."
-miejsca: [bar-u-eunbong]
+miejsca: [bar-u-eunbong, za-chrupiacym-zapachem]
 postacie: [heathcliff, sinclair]
 watki: [surowe-kury]
-pojecia: [znieksztalcenie]
+pojecia: [znieksztalcenie, anomalie]
 utworzono: 2026-12-12
 ---
 
@@ -14,6 +14,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Spacerujący kurczak Bongi wygląda jak to, co pracownicy K Corp. mieli na głowach. Na widok Grzeszników zaatakowane kury podskakują tak wysoko, że jedna zakrywa całą twarz [[kurza-glowa-heathcliffa|Heathcliffa]]. Kiedy znów może mówić, nazywa je rosołkami. [[sinclair|Sinclair]] nie jest pewien, czy dobrze usłyszał.
+}}
+
+{{model pewnosc=50 pytanie="Czy rosołki są Anomaliami także poza lochem?"
+Za parkietem [[za-chrupiacym-zapachem|lochu wyobrażeń]] spotkania z samymi rosołkami noszą nazwę „Walka z Anomalią”. W barze [[pogrzeb-w-ustach|Dante]] mówi jednak o zniekształconych surowych kurach. Nie widzieliśmy, żeby po obezwładnieniu którejś z nich zostało jądro. Sama nazwa starcia nie przesądza, skąd wzięło się stado w kuchni.
 }}
 
 ## Ciosy
@@ -40,4 +44,8 @@ Po [[pogrzeb-w-ustach|degustacji]] nadbiega pięć kur, a dwie następne towarzy
 
 {{opracowanie
 Na [[oranze-zamiast-kartofli|krótki rozkaz gospodarza]] stado rzuca się na Grzeszników. W pierwszym z dwóch starć Master Chicken Chef na dziesięć kur aż sześć należy do trzeciej odmiany. W następnym są tylko dwie takie kury. Za każdym razem trzy rosołki czwartej odmiany wzmacniają pozostałe ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+}}
+
+{{opracowanie
+Za [[za-chrupiacym-zapachem|parkietem]] każda z trzech dróg prowadzi do dwóch par kur. Na pierwszej spotykają się odmiany druga i trzecia, na kolejnej pierwsza i trzecia, na ostatniej pierwsza i druga. W siódmym sektorze staje po jednym rosołku z każdej odmiany, także czwartej.
 }}

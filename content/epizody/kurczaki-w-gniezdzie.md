@@ -6,14 +6,14 @@ rozdzial: intervallo-i-hell-s-chicken
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki]
 etapy_bez_fabuly: ["2", "4", "6", "8"]
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote]
-miejsca: [bodhisattwa-chicken, bar-u-eunbong]
+postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote, mama-wlasciciela-baru-u-eunbong]
+miejsca: [bodhisattwa-chicken, bar-u-eunbong, za-chrupiacym-zapachem]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
 watki: [surowe-kury, wojna-gniazd]
-pojecia: [znieksztalcenie, anomalie, zegarowa-glowa, zlote-galezie]
+pojecia: [znieksztalcenie, anomalie, zegarowa-glowa, zlote-galezie, glebia-jazni, ego]
 utworzono: 2026-12-12
 ---
 
@@ -35,6 +35,10 @@ Gospodarz próbuje obu dań, a [[pogrzeb-w-ustach|Dante słyszy w głowie jego w
 [[oranze-zamiast-kartofli|Don Quixote]] wreszcie gotuje. Właściciel odmawia degustacji, a [[to-nie-koniec|Meursault]] po jednym kęsie wygłasza tak szczegółową krytykę, że sam dostaje czapkę kucharza. Przy drugim stanowisku [[kwadraty-piec-centymetrow|Sinclair oddaje pole Outis]].
 }}
 
+{{opracowanie
+[[dwie-wskazowki|Dwie ostatnie szanse]] przypadają Meursaultowi i Outis. Dopiero po drugim daniu gospodarz woła matkę. Sinclair zauważa drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] czekają automat, spór przy kubełku kurczaka i bal.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -53,4 +57,8 @@ W starciu Danie z kurczaka, poproszę najpierw rusza pięć rosołków. Późnie
 
 {{opracowanie
 W obu starciach Master Chicken Chef piątce [[rosolek-a-k-a-bongi|rosołków]] przychodzi z pomocą pięć kolejnych. W pierwszym nie ma ani jednej kury drugiej odmiany, w drugim są już wszystkie cztery odmiany.
+}}
+
+{{opracowanie
+W [[za-chrupiacym-zapachem|lochu wyobrażeń]] trzy drogi przez drugi sektor prowadzą do różnych czwórek ochroniarzy K Corp. Na każdej są dwie pary. W czwartym sektorze staje po jednym z każdego rodzaju. Za parkietem podobny układ powtarza się z rosołkami: trzy drogi po dwie pary i wreszcie czwórka różnych kur.
 }}

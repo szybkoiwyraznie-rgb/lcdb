@@ -234,6 +234,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
     ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
 
+  assert.deepEqual(slugi('frakcje=biuro-hak&przypisanie=Walpurgisnacht%20-%20I'),
+    ['fikser-biura-hak-hong-lu'], 'Hong Lu należy do Biura Hak, nie do Warsztatu Union');
   assert.deepEqual(slugi('frakcje=lobotomy-corporation&przypisanie=Walpurgisnacht%20-%20II'),
     ['lobotomy-e-g-o-latarnia-don-quixote'], 'Latarnia to Tożsamość z Walpurgisnacht');
   const orientation = slugi('przypisanie=Season 1: Orientation');
@@ -258,6 +260,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   // Osobne pule sezonowe i wydarzenia zachowują dosłowne nazwy z katalogu (ADR 0039).
   const znanePrzypisania = new Set([
     'Standard',
+    'Walpurgisnacht - I',
     'Walpurgisnacht - II',
     'Season 1: Orientation',
     "Season 1: Orientation [Hell's Chicken]",
@@ -286,7 +289,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
-  assert.equal((sekcje[4].match(/#\/przeciwnik\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'cztery odmiany Bongiego mają jedną kartę');
+  assert.ok(!sekcje[4].includes('rosolek-a-k-a-bongi'), 'Bongi trafia do Anomalii, bez drugiej karty');
   for (const rodzaj of ['skolowany', 'zagubiony', 'oszolomiony', 'oslupialy']) {
     assert.ok(sekcje[4].includes(`${rodzaj}-ochroniarz-punktu-kontrolnego-k-corp`), `Intervallo I: ${rodzaj}`);
   }
@@ -298,6 +301,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.equal(pokazane.size, wszystkie.length, 'każdy przeciwnik trafia do jakiejś grupy');
 
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
+  assert.equal((anomalieHtml.match(/#\/anomalia\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'cztery odmiany Bongiego mają jedną kartę');
+  assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
   assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
   assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
   const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));

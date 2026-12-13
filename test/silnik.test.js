@@ -832,6 +832,16 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   assert.match(zle, /"### Epilog" w "## Starcia" nie jest oznaczeniem/);
   assert.match(zle, /blok \{\{dostawa\}\} w sekcji "## Opis"/);
 
+  // W lochu bez nagłówka etapu i opisów tylko fale zdradzają przeciwników.
+  const loch = '### Rozdz. 3.5 — Loch\n\n- **Fala 1:** A (wariant 2) ×2 (poz. 25); A ×1 (poz. 25); B ×1 (poz. 25) (wsparcie)';
+  const plik = 'rozgrywka/zapisy/2026-12-12-220-intervallo-etap-9-przeciwnicy.md';
+  assert.deepEqual(nazwyPrzeciwnikow(loch), ['A', 'B']);
+  assert.deepEqual(nazwyPrzeciwnikow(`${loch}\n#### A\n##### Umiejętność: Cios`), ['A', 'Cios', 'B']);
+  assert.ok(sprawdzGranicePrzeciwnikow(plik, loch, [], null).length);
+  const dziewiaty = [{ typ: 'scena', slug: 's9', numer_sceny: '9a', kolejnosc: 9, epizod: 'e9' }];
+  assert.deepEqual(sprawdzGranicePrzeciwnikow(plik, loch, dziewiaty, { ostatnia_scena: 's9' }), []);
+  assert.equal(starciaZZestawien(new Map([[plik, loch]]), dziewiaty).get('B')[0].etap, '9');
+
   // Starcia z zestawień: etap → scena → epizod → rozdział, ciosy bez powtórzeń, w kolejności opowieści.
   const strony = [
     ...rozdzialy,

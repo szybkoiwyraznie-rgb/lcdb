@@ -41,3 +41,9 @@ Utrata nadziei albo przekonania, na którym człowiek opierał całe życie, mo�
 {{opracowanie
 [[faust|Faust]] szukałaby w głosie przemienionego powtarzających się wzorców i melodii. Na odczytanie mowy właściciela Baru u Eunbong potrzebowałaby ponad siedemdziesięciu godzin. Tymczasem [[dante|Dante]] potrafi od razu przekazać jego uwagi do obu dań. Zrozumienie nie wystarcza do pojednania. Gospodarz atakuje razem z kurami ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
 }}
+
+## Pierwsze ustępstwo
+
+{{opracowanie
+[[dwie-wskazowki|Po ostatniej degustacji]] Dante słyszy opowieść o matce gospodarza. Kiedy właściciel sam ją woła, Kierownik dostrzega osłabienie przemiany, a Sinclair widzi drzwi. Nadal nie wiadomo, czy Outis odtworzyła dawny przepis. Nie pada też stwierdzenie, że przemiana całkowicie ustąpiła.
+}}

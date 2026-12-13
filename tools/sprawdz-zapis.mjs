@@ -78,7 +78,13 @@ for (const [sciezka, tekst] of zapisy) {
   }
   if (rodzaj === 'przeciwnicy') {
     const brak = brakujaceNazwyPrzeciwnikow(tekst, wszystkie.filter((k) => !k.problem).map((k) => k.body));
-    const etapy = rozbierzPrzeciwnikow(tekst).map((e) => e.numer ?? etapZNazwyArchiwum(sciezka)).join(', ');
+    const numery = rozbierzPrzeciwnikow(tekst).map((e) => e.numer ?? etapZNazwyArchiwum(sciezka));
+    if (!numery.length || numery.some((n) => !n)) {
+      problemow += 1;
+      console.log(`✗ ${sciezka}: nie rozpoznano etapu zestawienia przeciwników`);
+      continue;
+    }
+    const etapy = numery.join(', ');
     if (brak.length > 0) {
       problemow += brak.length;
       console.log(`\n✗ ${sciezka}: ${brak.length} nazw(y) przeciwników bez wzmianki na żadnej karcie (ADR 0019):`);

@@ -252,6 +252,10 @@ Z tłumacza Ryōshū staje się kucharzem. Ma poprawić postawę, pokroić wszys
 Żądania doradców potrafi powtórzyć jednym tchem, choć nie sposób im sprostać. Rzuca fartuch. Kiedy Outis nazywa go słabym, z zamkniętymi oczami proponuje, żeby sama spróbowała ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Pierwszy zwraca uwagę pozostałych na coś podobnego do drzwi przed gospodarzem. Pyta, czy mają przez nie przejść ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -220,3 +220,9 @@ Dante łączy oba zapiski sam, ale tego nie rozstrzyga: w jednym mówi o „potw
 {{opracowanie
 W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku pracownicy L Corp.]] opieka nad Anomalią obejmuje nawet sprawdzanie natężenia światła. Ucieczkę [[latarnia|Latarni]] można przeoczyć. Dopiero po powrocie uciekiniera do izolatki słychać alarm o Próbie. Tym razem uszkodzeniu ulega kilka izolatek naraz.
 }}
+
+## Kurczaki w lochu wyobrażeń
+
+{{opracowanie
+Na trzech drogach [[za-chrupiacym-zapachem|za parkietem]] przeciwnikami są wyłącznie [[rosolek-a-k-a-bongi|rosołki]]. Każde z tych spotkań nosi nazwę „Walka z Anomalią”. W [[bar-u-eunbong|barze]] stado towarzyszyło Zniekształceniu właściciela. Nie wiadomo, czy oba określenia dotyczą tych samych istot.
+}}

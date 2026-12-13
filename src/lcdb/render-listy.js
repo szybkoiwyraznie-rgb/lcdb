@@ -24,7 +24,7 @@ const OPISY_LIST = {
   tozsamosc: 'Tożsamości, które przybierają Grzesznicy — każda na osobnej stronie, przy swoim Grzeszniku.',
   ego: 'Przebudzenia Grzeszników — podstawowe E.G.O, po jednym na Grzesznika, z głosem, którym mówią w walce. Czym E.G.O jest w ogóle, opisuje <a href="#/pojecie/ego">karta pojęcia</a>.',
   przeciwnik: 'Wszyscy, z którymi Grzesznicy stanęli do walki, każdy na osobnej stronie: kim jest, jak walczy i gdzie go spotkali. Istoty z filii L Corp. mają <a href="#/anomalie">własny dział</a>.',
-  anomalia: 'Anomalie i istoty z filii L Corp. poznane przez Grzeszników podczas wyprawy lub w Światach Lustrzanych. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
+  anomalia: 'Anomalie ze Światów Lustrzanych i wyprawy oraz istoty spotkane w walkach z Anomaliami. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
 };
 
 const POLA_FILTRU = {

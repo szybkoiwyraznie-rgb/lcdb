@@ -82,3 +82,9 @@ Ciekawe, że w jakich Zaułkach bym nie był (a byłem raptem w trzech), granica
 {{opracowanie
 Dante porządkuje granicę od drugiej strony: „Chyba wszystkie obszary poza Gniazdem, czyli poza terenem Skrzydła.” — i dodaje, kto tam mieszka: „Mieszkają tu głównie ci, których nie stać na życie w Gnieździe.” Nazwa nic nie obiecuje: „»Zaułki« to tylko nazwa: w środku ciasno upchnięto wszelkiej maści restauracje, firmy, osiedla, szkoły, kursy i tak dalej.” — a „wszędzie są tak samo kręte, tak samo poplątane i tak samo ponure”. Najciekawsza jest jednak obserwacja z podróży: „w jakich Zaułkach bym nie był (a byłem raptem w trzech), granica między Zaułkami a Gniazdem jest wyraźna” ([[gniazda|Gniazda]]; [[skrzydla|Skrzydła]]).
 }}
+
+## Zapach prostego ludu
+
+{{opracowanie
+[[fikser-biura-hak-hong-lu|Hong Lu z Biura Hak]] zsuwa maskę, żeby lepiej poczuć zapach śmieci, spalin i kurzu. Kojarzą mu się z ludźmi spoza rodzinnego domu. Jego towarzysze od lat chodzą tymi samymi ulicami, ale Meursault nie podziela zachwytu.
+}}

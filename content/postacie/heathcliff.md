@@ -196,6 +196,10 @@ Razem z Meursaultem łapie gospodarza. Gorzej idzie mu z patelnią. Chce pokaza�
 O kartofle upomina się, gdy tylko słyszy, że Don Quixote wyrzuciła je z dania. Obiera je tak sprawnie, że Meursault nagradza go za sam kąt obierania. Mówi, że dla nędzarza nóż to luksus, a metalowa łyżka wystarczy ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Gdy gospodarz odrzuca nawet danie Meursaulta, chce, żeby ktoś zdarł mu maskę. Chwilę później w obrazie przekazanym przez Dantego o tę samą maskę pyta matka właściciela ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

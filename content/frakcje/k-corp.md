@@ -104,3 +104,9 @@ Zapiski urywają się w miejscu, w którym Dante sam się waha: notuje, że „d
 {{opracowanie
 [[samjo|Samjo]] reprezentuje [[dzial-ulepszania-zasobow-zywnosci|Dział Ulepszania Zasobów Żywności]]. Na tej samej ulicy pojawia się ochrona punktu kontrolnego, tym razem z kurami na głowach. Wśród kurogłowych są: [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowany ochroniarz punktu kontrolnego K Corp.]]; [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubiony ochroniarz punktu kontrolnego K Corp.]]; [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony ochroniarz punktu kontrolnego K Corp.]]; [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały ochroniarz punktu kontrolnego K Corp.]]. Ich obecność zaskakuje nawet Dantego, który rozpoznaje pracowników Skrzydła ([[kamien-samjo|Kamień Samjo]]).
 }}
+
+## W lochu wyobrażeń
+
+{{opracowanie
+Ochroniarze z kurami na głowach pojawiają się też [[za-chrupiacym-zapachem|za automatem]]. Na trzech drogach przez drugi sektor zmienia się skład patroli. Dopiero za stołem biesiadników do Skołowanego, Zagubionego i Oszołomionego dołącza [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały]].
+}}

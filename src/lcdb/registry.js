@@ -753,28 +753,51 @@ export function rozbierzPrzeciwnikow(tekst) {
   const etapy = [];
   let etap = null;
   let przeciwnik = null;
+  const nazwaBazowa = (nazwa) => nazwa.trim().replace(/\s*\(wariant\s+\d+\)$/, '');
+  // W kolejnych spotkaniach opis może już nie wracać. Fale uzupełniają
+  // brakujące nazwy, nie zastępują opisów odmian ani ich ciosów.
+  let fale = new Set();
+  function zakonczEtap() {
+    for (const p of etap.przeciwnicy) fale.delete(p.nazwa);
+    for (const nazwa of fale) etap.przeciwnicy.push({ nazwa, umiejetnosci: [] });
+    etapy.push(etap);
+    fale = new Set();
+  }
   for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
     const e = wiersz.match(ETAP_PRZECIWNIKOW_RE);
-    if (e) { etap = { numer: e[1], tytul: e[2], przeciwnicy: [] }; etapy.push(etap); przeciwnik = null; continue; }
+    if (e) {
+      if (etap) zakonczEtap();
+      etap = { numer: e[1], tytul: e[2], przeciwnicy: [] };
+      przeciwnik = null;
+      continue;
+    }
+    const fala = wiersz.match(/^- \*\*Fala \d+:\*\*\s+(.+)$/);
+    if (fala) {
+      for (const wpis of fala[1].split(';')) {
+        const nazwa = wpis.match(/^(.+?)\s+×\d+/);
+        if (!nazwa) continue;
+        etap ??= { numer: null, tytul: null, przeciwnicy: [] };
+        fale.add(nazwaBazowa(nazwa[1]));
+      }
+      przeciwnik = null;
+      continue;
+    }
     const u = wiersz.match(UMIEJETNOSC_RE);
     if (u) { if (przeciwnik && !przeciwnik.umiejetnosci.includes(u[1])) przeciwnik.umiejetnosci.push(u[1]); continue; }
     const p = wiersz.match(PRZECIWNIK_RE);
     if (p) {
-      // Zestawienie bez nagłówka etapu (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy):
-      // przeciwnicy trafiają do etapu bez numeru, który ustala się z nazwy archiwum (ADR 0019, 0020).
-      if (!etap) { etap = { numer: null, tytul: null, przeciwnicy: [] }; etapy.push(etap); }
-      // „(wariant 2)” w nagłówku to etykieta odmiany tego samego przeciwnika, nie część nazwy
-      // (LC_1_11e) — karta i bramy operują na nazwie bazowej (ADR 0020 p. 10).
-      przeciwnik = { nazwa: p[1].replace(/\s*\(wariant\s+\d+\)$/, ''), umiejetnosci: [] };
+      etap ??= { numer: null, tytul: null, przeciwnicy: [] };
+      przeciwnik = { nazwa: nazwaBazowa(p[1]), umiejetnosci: [] };
       etap.przeciwnicy.push(przeciwnik);
     }
   }
+  if (etap) zakonczEtap();
   return etapy;
 }
 
 /** Etap zapisany w nazwie archiwum (`…-etap-1-11-przeciwnicy.md` → `1-11`) albo `null`. */
 export function etapZNazwyArchiwum(sciezka) {
-  return String(sciezka ?? '').match(/-etap-(\d+-\d+)-/)?.[1] ?? null;
+  return String(sciezka ?? '').match(/-etap-(\d+(?:-\d+)?)-/)?.[1] ?? null;
 }
 
 /** Wszystkie nazwy z archiwum przeciwników (przeciwnicy i ich umiejętności), bez powtórzeń. */
@@ -808,6 +831,10 @@ export function brakujaceNazwyPrzeciwnikow(tekst, tresciKart = []) {
 export function starciaZZestawien(zapisy, strony = []) {
   const sceny = strony.filter((s) => s?.typ === 'scena').sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
   const epizody = new Map(strony.filter((s) => s?.typ === 'epizod').map((e) => [e.slug, e]));
+  const poczatekEpizodu = new Map();
+  for (const scena of sceny) {
+    if (!poczatekEpizodu.has(scena.epizod)) poczatekEpizodu.set(scena.epizod, scena.kolejnosc);
+  }
   const scenaEtapu = (etap) => {
     const wzor = new RegExp(`^${String(etap).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
     return sceny.find((s) => wzor.test(String(s.numer_sceny ?? ''))) ?? null;
@@ -833,7 +860,7 @@ export function starciaZZestawien(zapisy, strony = []) {
             etap,
             epizod: scena?.epizod ?? epizodBezFabuly?.slug ?? null,
             rozdzial: epizody.get(scena?.epizod)?.rozdzial ?? epizodBezFabuly?.rozdzial ?? null,
-            kolejnosc: scena?.kolejnosc ?? Number.MAX_SAFE_INTEGER,
+            kolejnosc: poczatekEpizodu.get(scena?.epizod ?? epizodBezFabuly?.slug) ?? Number.MAX_SAFE_INTEGER,
             ciosy: [],
           };
           lista.push(st);
@@ -843,7 +870,8 @@ export function starciaZZestawien(zapisy, strony = []) {
     }
   }
   for (const lista of wynik.values()) {
-    lista.sort((a, b) => a.kolejnosc - b.kolejnosc);
+    // W epizodzie ze scenami przeplatanymi walkami (1, 2, 3…) liczy się numer etapu.
+    lista.sort((a, b) => a.kolejnosc - b.kolejnosc || a.etap.localeCompare(b.etap, 'pl', { numeric: true }));
     for (const st of lista) delete st.kolejnosc;
   }
   return wynik;

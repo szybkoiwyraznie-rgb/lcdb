@@ -165,6 +165,10 @@ Dostrzega nierówne kawałki mięsa i zgarbione plecy kucharza. Obie rzeczy każ
 Przyjmuje wyzwanie Sinclaira. Zaczyna od lekcji dobierania składników, a kończy na rozpoznawaniu nawyków żywieniowych po wzroście, kolorze włosów i stanie dłoni. Ishmael od razu kwestionuje jej rozpoznanie ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Zużywa ostatnią szansę. Na talerzu układa wskazówki godzinową i minutową z szacunku dla Kierownika. Gdy Rodion pyta, co wyróżniało jej danie, Outis już wydaje rozkaz wymarszu ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

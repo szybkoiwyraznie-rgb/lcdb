@@ -10,7 +10,7 @@ status: w-toku
 epizody: [kurczaki-w-gniezdzie]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote]
+postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote, mama-wlasciciela-baru-u-eunbong]
 watki: [surowe-kury]
 utworzono: 2026-12-12
 ---
@@ -33,4 +33,8 @@ W [[bar-u-eunbong|Barze u Eunbong]] Heathcliff odzyskuje twarz, ale jeszcze prze
 
 {{opracowanie
 [[oranze-zamiast-kartofli|Następne danie]] kosztuje drużynę kolejną szansę, choć gospodarz nawet go nie próbuje. Heathcliff wpycha porcję do ust [[to-nie-koniec|Meursaultowi]]. Niedługo potem czapka Gregora jest już na głowie degustatora. U rywali [[kwadraty-piec-centymetrow|Outis]] przyjmuje wyzwanie Sinclaira.
+}}
+
+{{opracowanie
+Kurczak Meursaulta nie przechodzi próby, ale stado już nie atakuje. Po daniu Outis gospodarz przypomina sobie [[mama-wlasciciela-baru-u-eunbong|matkę]]. [[dwie-wskazowki|Zniekształcenie słabnie]], a przed właścicielem baru pojawiają się drzwi. Outis daje rozkaz, by wejść.
 }}

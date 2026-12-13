@@ -229,6 +229,10 @@ Kiedy na Sinclaira spadają kolejne polecenia, pyta pozostałych, czy zamiast do
 Dowiaduje się, że Sinclair wziął na serio jej żart o siłowaniu się z Heathcliffem. Gdy Outis przypisuje jej szorstkie dłonie złej diecie, przypomina o latach pracy na statku ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Po wysłuchaniu długiej oceny dania Meursaulta porównuje gospodarza do przewodniczącego jury. Na widok hołdu, jaki Outis składa Kierownikowi na talerzu, tylko wzdycha ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

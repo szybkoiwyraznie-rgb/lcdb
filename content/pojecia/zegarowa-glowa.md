@@ -71,3 +71,9 @@ Zwykle to inni muszą usłyszeć słowa w tykaniu zegara. W [[bar-u-eunbong|Barz
 {{opracowanie
 [[gregor|Gregor]] zauważa, że [[to-nie-koniec|przekład Dantego]] jest podejrzanie długi w porównaniu z tym, co wydusił z siebie gospodarz. Kierownik odpowiada pytaniem o jedzenie. Nie tłumaczy, czy słyszy poszczególne słowa, czy sam ubiera w zdania to, co zrozumiał.
 }}
+
+## Zamiast słów
+
+{{opracowanie
+[[outis|Outis]] oddaje Kierownikowi honor, układając na talerzu dwie wskazówki. Chwilę później to [[dante|Dante]] posługuje się obrazem. Tym razem zamiast przekładać ocenę potrawy zdanie po zdaniu, pokazuje załodze [[dwie-wskazowki|matkę gospodarza]]. Sam opisuje to jako swój wybór.
+}}

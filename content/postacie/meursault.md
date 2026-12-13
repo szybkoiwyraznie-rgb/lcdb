@@ -132,6 +132,10 @@ Zmuszony do degustacji wylicza wady dania, a potem wyjaśnia własną oszczędno
 [[kwadraty-piec-centymetrow|W czapce Gregora]] sam wydaje takie polecenia, jakich według akt potrzebuje. Zamiast gwiazdki Don Quixote mają być kwadraty o boku pięciu centymetrów. Dante nigdy jeszcze nie widział u niego takiej charyzmy.
 }}
 
+{{opracowanie
+Jego kurczak wygląda jak na zdjęciu z książki kucharskiej. Po długiej degustacji gospodarz nie potrafi wskazać wady smaku, zapachu ani podania, a jednak odrzuca potrawę. Meursault uznaje porażkę bez żalu ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -262,6 +262,10 @@ Słyszy w głowie, co mówi gospodarz. Musi tłumaczyć Ryōshū, że uwagi o po
 Kiedy Gregor kwestionuje długość przekładu, odpowiada pytaniem o to, kto spróbował dania przed podaniem. Milczenie czterech kucharzy wystarcza mu za odpowiedź ([[to-nie-koniec|To nie koniec]]).
 }}
 
+{{opracowanie
+Po porażce Meursaulta zauważa, że kury nie atakują. Po daniu Outis rezygnuje ze zwykłego tłumaczenia. Pokazuje obraz matki i po chwili woła, że Zniekształcenie słabnie ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -186,6 +186,10 @@ Danie Sinclaira wydaje jej się mdłe. Woli słodsze, więc młody kucharz zaczy
 Sama zgłasza się do oceny, gdy Outis kończy oględziny dłoni Ishmael. Zamiast uwag o diecie słyszy, że za głośno krzyczy ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Podczas gdy Sinclair pyta o drogę, ją wciąż interesuje sam kurczak. Chce wiedzieć, co Outis zrobiła inaczej. Zamiast odpowiedzi słyszy rozkaz ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie

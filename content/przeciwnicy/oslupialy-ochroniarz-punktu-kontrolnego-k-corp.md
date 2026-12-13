@@ -5,7 +5,7 @@ tytul: Osłupiały ochroniarz punktu kontrolnego K Corp.
 streszczenie: "Pojawia się dopiero z posiłkami. Spośród ochroniarzy, którzy dołączają do walki, tylko on nie ma swojego odpowiednika w pierwszym szeregu."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
-miejsca: [bodhisattwa-chicken]
+miejsca: [bodhisattwa-chicken, za-chrupiacym-zapachem]
 watki: [surowe-kury]
 utworzono: 2026-12-12
 ---
@@ -28,4 +28,8 @@ Obrona zachowała dawną nazwę. Zamiast słów słychać teraz Kigigiik i Kiigi
 
 {{opracowanie
 Pojawia się dopiero z posiłkami. Spośród ochroniarzy, którzy dołączają do walki, tylko on nie ma swojego odpowiednika w pierwszym szeregu. ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+}}
+
+{{opracowanie
+[[za-chrupiacym-zapachem|Za chrupiącym zapachem]]. Na żadnej z trzech dróg przez drugi sektor nie pojawia się Osłupiały. W czwartym sektorze spotykają się wszyscy czterej: Skołowany, Zagubiony, Oszołomiony i Osłupiały.
 }}

@@ -3,7 +3,7 @@ typ: pojecie
 slug: warsztaty
 tytul: Warsztaty
 tagi: [miasto, fikserzy, warsztaty]
-frakcje: [warsztat-rozany-klucz]
+frakcje: [warsztat-rozany-klucz, warsztat-union]
 interpretacje:
   - data: "2026-12-12 23:30"
     fragment: Opis
@@ -45,4 +45,10 @@ Zakres pracy opisują dwa zdania: warsztaty „zajmują się chyba głównie wyt
 
 {{opracowanie
 [[warsztat-rozany-klucz|Różany Klucz]] znamy także z innej strony. W historii [[fikser-warsztatu-rozany-klucz-meursault|Meursaulta]] słychać przede wszystkim stukot klawiatury. Zanim nowe narzędzie trafi do sprzedaży, Fikser musi zgłosić je do oceny i dopilnować rejestracji w Stowarzyszeniu Tres.
+}}
+
+## Zakup za pensję
+
+{{opracowanie
+W [[fikser-biura-hak-hong-lu|historii Hong Lu]] pojawia się drugi Warsztat znany z nazwy: [[warsztat-union|Union]]. Tym razem widać rzecz od strony kupującego. Hong Lu może już zapłacić za sprzęt, a teraz odkłada na lepszy.
 }}

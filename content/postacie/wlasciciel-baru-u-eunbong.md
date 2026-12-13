@@ -37,6 +37,10 @@ Heathcliff i Meursault chwytają go, a Grzesznicy sadzają do degustacji. Wedłu
 Sam opis składników wystarcza, żeby wydał stadu rozkaz. Według Don Quixote nie wziął nawet kęsa, a jednak liczba spadła ([[oranze-zamiast-kartofli|Oranże zamiast kartofli]], [[to-nie-koniec|To nie koniec]]).
 }}
 
+{{opracowanie
+Nad daniem Meursaulta długo się zastanawia. Po potrawie Outis przypomina sobie [[mama-wlasciciela-baru-u-eunbong|matkę]] i to, że smażąc kurczaki, o czymś ważnym zapomniał. Woła ją. Przed nim pojawia się coś na kształt drzwi ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -45,4 +49,8 @@ O tym, że stracił wszystkich klientów, mówi człowiek, który ich przejął.
 
 {{opracowanie
 Dopiero [[dante|Dante]] potrafi przekazać jego słowa. Gospodarz ocenia potrawy, lecz o przepisie ani o utracie gości nadal nie mówi.
+}}
+
+{{opracowanie
+W obrazie, którym [[dante|Dante]] zastępuje przekład, [[mama-wlasciciela-baru-u-eunbong|matka]] karci go za załamywanie się. Po ostatniej degustacji woła właśnie ją.
 }}

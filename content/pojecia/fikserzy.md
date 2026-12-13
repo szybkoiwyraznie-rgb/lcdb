@@ -5,6 +5,7 @@ tytul: Fikserzy
 rodzaj: obyczaj
 postacie: [don-quixote, dante, yuri, ishmael, aya, hopkins, vergilius, faust]
 tagi: [fikserzy, miasto]
+frakcje: [biuro-hak]
 utworzono: 2026-11-27
 ---
 
@@ -126,4 +127,10 @@ Notatka zapisuje zawód tak, jak Dante go widzi: „Coś w rodzaju wolnych strze
 
 {{opracowanie
 W [[lcd|LCD]] pracują Fikserzy, których specjalnością jest doradzanie w sprawach [[znieksztalcenie|Zniekształcenia]]. [[faust|Faust]] wspomina o nich, gdy przyjmuje zlecenie przed Barem u Eunbong.
+}}
+
+## Z Syndykatu do biura
+
+{{opracowanie
+[[fikser-biura-hak-hong-lu|Hong Lu]] ze zdziwieniem odkrywa, że jako Fikser ma mniej swobody niż dawniej. W [[biuro-hak|Biurze Hak]] nie wolno zabijać bez powodu. Meursault skarży się z kolei, że za dodatkowe ofiary nikt mu nie dopłacił.
 }}

@@ -5,7 +5,7 @@ tytul: Oszołomiony ochroniarz punktu kontrolnego K Corp.
 streszczenie: "Z początku jest sam wśród Skołowanych i Zagubionych. Dołączają do niego dwaj kolejni."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
-miejsca: [bodhisattwa-chicken]
+miejsca: [bodhisattwa-chicken, za-chrupiacym-zapachem]
 watki: [surowe-kury]
 utworzono: 2026-12-12
 ---
@@ -28,4 +28,8 @@ Obrona zachowała dawną nazwę. Zamiast słów słychać teraz Kigik! i Kiik!.
 
 {{opracowanie
 Z początku jest sam wśród Skołowanych i Zagubionych. Dołączają do niego dwaj kolejni. ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+}}
+
+{{opracowanie
+[[za-chrupiacym-zapachem|Za chrupiącym zapachem]]. W drugim sektorze dwóch Oszołomionych można spotkać z parą Skołowanych albo Zagubionych. W czwartym sektorze spotykają się wszyscy czterej: Skołowany, Zagubiony, Oszołomiony i Osłupiały.
 }}
