@@ -142,8 +142,9 @@ Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludz
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
   2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
   3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy (ADR 0019 p. 7);
-  4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
-  5. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
+  4. `Starcia` *(obowiązkowa poza poniższym wyjątkiem)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
+  5. `W Światach Lustrzanych` (tylko `anomalia`): opis spotkania z odsyłaczem do Tożsamości. Jeśli to jedyne źródło i nie ma starcia w wyprawie, pomiń `Starcia`.
+  6. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
   Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.
 - **Pola własne:**
   - `streszczenie` *(opcjonalne, tekst)*: jedno–dwa zdania do kafelka na liście;

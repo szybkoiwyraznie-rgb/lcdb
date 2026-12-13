@@ -221,6 +221,10 @@ Najpierw po krzykach uciekających poznaje, ile warte jest przypuszczenie Sincla
 Za młodu na statku najadła się konserw do obrzydzenia. Kiedy Gregor zapewnia, że zawsze dobrze się rozumieli, Ishmael nie potrafi spojrzeć mu w oczy. Powoli przechodzi do Ryōshū. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Kiedy na Sinclaira spadają kolejne polecenia, pyta pozostałych, czy zamiast doradzać nie mogliby mu pomóc ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

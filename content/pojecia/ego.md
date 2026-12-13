@@ -9,6 +9,12 @@ frakcje: [lobotomy-corporation]
 tagi: [ego, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-12 22:00"
+    fragment: Opis
+    zmiana: Don Quixote z centrali L Corp. nosi sprzęt o nazwie swojej Anomalii.
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Objaśnienia spisane dla Kierownika wiążą E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
   - data: "2026-12-04 19:00"
     fragment: Opis
     zmiana: Objaśnienia wiążą E.G.O z technologią Lobotomy Corporation — pozyskiwania „z Anomalii broni i pancerzy” i „używania E.G.O Anomalii”.
@@ -38,8 +44,8 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 [[ishmael|Ishmael]] wymienia E.G.O jako trzecią zdobycz, którą można znaleźć w [[filie-l-corp|filiach L Corp.]], obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]]: „Trzy pieczenie na jednym ogniu”. Zdobyć je można, „jak dopisze szczęście”, czyli niełatwo. [[dante|Dante]] słyszy to słowo pierwszy raz. Nie dopytuje, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy E.G.O to coś, co zostało po technologii L Corp.?"
-Objaśnienia spisane dla Kierownika wiążą E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
+{{model pewnosc=85 pytanie="Czy E.G.O to coś, co zostało po technologii L Corp.?"
+Objaśnienia przypisują [[lobotomy-corporation|Lobotomy Corporation]] technologię pozyskiwania z Anomalii broni i pancerzy. W innym świecie [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] używa sprzętu E.G.O o tej samej nazwie co jej podopieczny, [[latarnia|Latarnia]]. Nawet w porze obiadu odzywa się cudzy apetyt. To mocna poszlaka, że sprzęt zachowuje coś z istoty, od której pochodzi. Dziennik nie opisuje samego wytwarzania ani nie tłumaczy pochodzenia każdego E.G.O Grzeszników.
 }}
 
 ## W notatkach Dantego

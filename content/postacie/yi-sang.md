@@ -161,6 +161,10 @@ Ku zdumieniu Rodion słyszał już o modnej smażalni. Później [[samjo|Samjo]]
 Pozwala się wybrać. Ryōshū oddaje go Gregorowi, więc Yi Sang trafia do drużyny bez zrobienia choćby kroku. W kuchni przyjmuje pierwszą prośbę Gregora. Ma otworzyć puszkę. ([[kuchnia-przetrwania|Kuchnia przetrwania]]).
 }}
 
+{{opracowanie
+W liczbach widzi dwie wykorzystane szanse z pięciu. Kiedy Gregor rozważa powierzenie mu gotowania, Heathcliff przypomina, że niedawno tylko Yi Sang wyszedł bez szwanku po wypiciu przeterminowanego mleka ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

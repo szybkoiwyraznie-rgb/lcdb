@@ -124,7 +124,8 @@ export function renderPrzeciwnik(strona) {
   const metryka = metrykaPrzeciwnika(strona);
   if (metryka) czesci.push(sekcja('W skrócie', metryka, { historia: false }));
   if (boksy.has('Ciosy')) czesci.push(sekcja('Ciosy', boksy.get('Ciosy').html));
-  czesci.push(sekcja('Starcia', starciaHtml(strona, boksy.get('Starcia')), { klasa: 'boks-podroz' }));
+  if (boksy.has('Starcia')) czesci.push(sekcja('Starcia', starciaHtml(strona, boksy.get('Starcia')), { klasa: 'boks-podroz' }));
+  if (boksy.has('W Światach Lustrzanych')) czesci.push(sekcja('W Światach Lustrzanych', boksy.get('W Światach Lustrzanych').html));
   if (boksy.has('Nazwa')) czesci.push(sekcja('Nazwa', boksy.get('Nazwa').html));
 
   const boczna = kolumnaBocznaEncji(strona, spisBoksowHtml(spis, href));

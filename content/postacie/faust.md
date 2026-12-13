@@ -229,6 +229,10 @@ Od początku zapowiada spotkanie z klientem. Dopiero kiedy przyjmuje zlecenie, w
 Opisuje wstrząs, po którym człowiek może wypuścić z rąk własne ja. Wie, że trzeba skłonić go do odsłonięcia serca. Pomysł Dantego, żeby odtworzyć przepis, uznaje za bliski odpowiedzi. Kiedy przychodzi do wyboru kucharza, postanawia zaryzykować i staje za Ryōshū. ([[zaginiony-przepis|Zaginiony przepis]]).
 }}
 
+{{opracowanie
+Spodziewa się długiego badania melodii i powtórzeń w głosie przemienionego. Kiedy Dante zaczyna go rozumieć bez przygotowania, podsuwa możliwą przyczynę: rezonans zebranych Złotych Gałęzi z głową Kierownika ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

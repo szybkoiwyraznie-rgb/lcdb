@@ -244,6 +244,10 @@ Chciałby widzieć w kurogłowych urocze maskotki. Gdy Gregor obwinia o ich gnie
 Nie rozumie potrzeby podziału na drużyny, za to bez trudu rozwija skróty Ryōshū. Po jej groźbie wybiera jej stronę. W kuchni to jemu przypada zadanie podania kury. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Z tłumacza Ryōshū staje się kucharzem. Ma poprawić postawę, pokroić wszystko równo i dosłodzić potrawę. Kiedy rozgląda się za cukrem, Faust upomina się jeszcze o większy ogień ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

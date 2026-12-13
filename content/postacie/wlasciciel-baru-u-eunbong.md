@@ -29,8 +29,16 @@ Grzesznicy najpierw słyszą o nim od [[wlasciciel-bodhisattwa-chicken|konkurent
 Zanim sam zdąży powiedzieć, co się stało, Heathcliff powtarza strzępy zasłyszanej historii. Kiedy gospodarz zgubił przepis, stracił gości. Dopiero później miał zacząć dziwnie się zachowywać. Nie wiadomo, czy tak samo zapamiętał to sam właściciel. ([[zaginiony-przepis|Zaginiony przepis]]).
 }}
 
+{{opracowanie
+Heathcliff i Meursault chwytają go, a Grzesznicy sadzają do degustacji. Według Dantego gospodarz porównuje smak dania Ryōshū do pogrzebu, a Gregora pyta o kubeł na odpadki. Po obu próbach rusza na nich razem z kurami ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
+}}
+
 ## Relacje
 
 {{opracowanie
 O tym, że stracił wszystkich klientów, mówi człowiek, który ich przejął. Właściciel baru nie przedstawia własnej wersji zdarzeń.
+}}
+
+{{opracowanie
+Dopiero [[dante|Dante]] potrafi przekazać jego słowa. Gospodarz ocenia potrawy, lecz o przepisie ani o utracie gości nadal nie mówi.
 }}

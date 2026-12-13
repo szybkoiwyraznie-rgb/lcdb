@@ -1,3 +1,9 @@
+## 2026-12-12 — Dwa dania, dwa wyroki
+
+Sinclair tłumaczy Ryōshū, a [[pogrzeb-w-ustach|Dante tłumaczy gospodarza]]. Gorzej, że Ryōshū nie wierzy w niewinność tłumacza. Kiedy do kuchni wkracza [[tata-bongi|Tata Bongi]], na stole są już dwie odrzucone potrawy. [[piec-szans|Kto ugotuje następną?]]
+
+W dzienniku [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] kwitnie [[latarnia|Latarnia]]. Jak znaleźć uciekiniera, kiedy nie odzywa się alarm?
+
 ## 2026-12-12 — Przepis, który pamięta kura
 
 [[kurza-glowa-heathcliffa|Heathcliff]] odzyskuje głos i skarży się na smak bulionu. Jeszcze przez chwilę mówi o kurach „nas”. To od niego Dante dowiaduje się o [[zaginiony-przepis|zaginionym przepisie]]. By otworzyć serce właściciela baru, trzeba będzie coś ugotować.

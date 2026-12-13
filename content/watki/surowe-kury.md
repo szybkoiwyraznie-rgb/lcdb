@@ -4,12 +4,12 @@ slug: surowe-kury
 tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania]
+postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans]
 epizody: [kurczaki-w-gniezdzie]
 rozdzialy: [intervallo-i-hell-s-chicken]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
-pojecia: [znieksztalcenie]
+pojecia: [znieksztalcenie, zegarowa-glowa, zlote-galezie]
 interpretacje:
   - data: "2026-12-12 21:00"
     fragment: Opis
@@ -34,4 +34,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 [[wlasciciel-bodhisattwa-chicken|Sąsiad]] powołuje się na obfitość porcji u siebie. W słowach, które wciąż słyszy w głowie Heathcliff, goście znikają wraz z przepisem. [[dante|Dante]] postanawia sprawdzić ten drugi trop. [[dwie-druzyny|Dwie drużyny]] zabierają się do gotowania, choć nikt nie zna oryginału.
+}}
+
+## Głos gospodarza i głos stada
+
+{{opracowanie
+[[pogrzeb-w-ustach|Po degustacji]] właściciel rzuca się na Grzeszników razem z kurami. Nie widać, by musiał im wydać rozkaz. Później to [[piec-szans|sama kura]] upomina się o porządek w kuchni, przynajmniej według Dantego. Gospodarz i stado mają czego bronić wspólnie, ale nie wiadomo, na ile samodzielnie działa każda z kur.
 }}

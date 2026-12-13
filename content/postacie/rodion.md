@@ -178,6 +178,10 @@ Rozpoznaje drogi olej po zapachu, a dożywotni karnet sprawdza dwoma pytaniami. 
 Chwilę po tym, jak Faust mówi o burzeniu muru wokół serca, proponuje Gregorowi postawienie muru między nimi. Staje po stronie Ryōshū i z zapałem wypytuje Ishmael, komu powierzyłaby gotowanie. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Danie Sinclaira wydaje jej się mdłe. Woli słodsze, więc młody kucharz zaczyna gorączkowo szukać cukru ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

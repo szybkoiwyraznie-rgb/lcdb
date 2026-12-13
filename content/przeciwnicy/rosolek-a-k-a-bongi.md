@@ -19,7 +19,11 @@ Spacerujący kurczak Bongi wygląda jak to, co pracownicy K Corp. mieli na głow
 ## Ciosy
 
 {{opracowanie
-Po głosie można rozróżnić trzy odmiany. Jedna uderza z okrzykami Kokokokok i Kokok, a przy uniku wydaje z siebie Kghhk. U drugiej słychać Koookok i Kokokok, przy uniku Kghk. Ostatnia uderza przy Kghhk! i Kghok!, a uskakuje przy Kghk!
+Po głosie można rozróżnić pierwsze trzy odmiany. Jedna uderza z okrzykami Kokokokok i Kokok, a przy uniku wydaje z siebie Kghhk. U drugiej słychać Koookok i Kokokok, przy uniku Kghk. Trzecia uderza przy Kghhk! i Kghok!, a uskakuje przy Kghk!
+}}
+
+{{opracowanie
+Czwarta odmiana przy Kghk uderza raz, przy Kghuuok dwa razy, a przy Khk! robi unik. Jak inne rosołki, Spacerujący kurczak Bongi nadweręża poczytalność przeciwnika. Kiedy Kurczak Bongi nabiera sił, całe stado zyskuje lepszą ochronę i uderza mocniej.
 }}
 
 ## Starcia
@@ -28,4 +32,8 @@ Po głosie można rozróżnić trzy odmiany. Jedna uderza z okrzykami Kokokokok 
 
 {{opracowanie
 W [[kuchnia-przetrwania|kuchni Baru u Eunbong]] Grzesznicy mierzą się z ośmioma rosołkami dwóch odmian. W kolejnym starciu czterem kurom przychodzi na pomoc pięć następnych. Dwie z nich należą do trzeciej odmiany ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+}}
+
+{{opracowanie
+Po [[pogrzeb-w-ustach|degustacji]] nadbiega pięć kur, a dwie następne towarzyszą [[tata-bongi|Tacie Bongi]]. W kolejnym starciu zjawia się już dziesięć kur, w tym pięć jako posiłki. Po jednej z każdej piątki należy do czwartej odmiany.
 }}

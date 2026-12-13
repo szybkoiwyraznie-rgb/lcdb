@@ -120,6 +120,10 @@ Potrafi powiedzieć, co odróżnia [[znieksztalcenie|Zniekształcenie]] od Anoma
 Przechodzi tam, gdzie jest mniej ludzi. Samym tym gestem wzrusza Gregora, który zdążył już przypisać mu zupełnie inne pobudki. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Po złapaniu gospodarza z Heathcliffem ocenia warunki, w jakich ma powstać następny posiłek. Pleśń i stęchlizna skłaniają go do wniosku, że bezpieczniej byłoby gotować na dworze ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

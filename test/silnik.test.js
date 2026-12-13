@@ -818,6 +818,12 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   // Szkielet: Opis → Ciosy → Starcia (### rozdział) → Nazwa; bez {{dostawa}}.
   const ok = { typ: 'przeciwnik', slug: 'x', tytul: 'X', body: '## Opis\n\n## Ciosy\n\n## Starcia\n\n### Prolog\n\n## Nazwa\n' };
   assert.deepEqual(sprawdzSzkieletPrzeciwnika(ok, { bySlug }), []);
+  const lustro = { typ: 'anomalia', slug: 'kwiat', body: '## Opis\n\n## W Światach Lustrzanych\n\n{{opracowanie\n[[badacz]]\n}}' };
+  assert.ok(sprawdzSzkieletPrzeciwnika(lustro, { bySlug }).some((x) => x.includes('Tożsamości')));
+  const zBadaczem = new Map(bySlug).set('badacz', { typ: 'tozsamosc' });
+  assert.deepEqual(sprawdzSzkieletPrzeciwnika(lustro, { bySlug: zBadaczem }), []);
+  assert.ok(sprawdzSzkieletPrzeciwnika({ ...lustro, typ: 'przeciwnik' }, { bySlug: zBadaczem }).length);
+  assert.ok(sprawdzSzkieletPrzeciwnika({ ...lustro, body: '## Opis\n' }, { bySlug }).length);
   const zle = sprawdzSzkieletPrzeciwnika({
     typ: 'anomalia', slug: 'y', body: '## Starcia\n\n### Epilog\n\n## Opis\n\n{{dostawa\n:::zapis\nA\n:::\n}}\n\n## Wygląd\n',
   }, { bySlug }).join('\n');

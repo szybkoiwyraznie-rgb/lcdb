@@ -160,7 +160,15 @@ Nie umie wybrać jednego smaku. Samjo daje jej na wybór całe życie. Po degust
 Chciała kiedyś przebrać się razem z Heathcliffem za Fikserów Płonącego Zachodu. Teraz obawia się, że z kurzą głową naraziłby się na śmiech. Przy wyborze kucharza przypomina sobie [[szaszlyki-na-pokladzie|szaszłyki w autobusie]]. Blednie, ale tego, co zrobiła wtedy Ryōshū, nie chce opisać. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Trzy razy odchrząkuje, zanim Gregor ją zauważy. Z początku prosi nieśmiało, z rękami za plecami. Dopiero kiedy Gregor odsyła ją jak dziecko, głośno domaga się takiej samej szansy, jaką u rywali dostał Sinclair ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
+
+{{opracowanie
+Za [[gregor|Gregorem]] chowa się przed perspektywą jedzenia specjałów Ryōshū. Kiedy już znajdzie się w jego drużynie, chce sama stanąć przy kuchni. Tym razem musi przekonać właśnie jego, że można jej powierzyć odpowiedzialne zadanie ([[dwie-druzyny|Dwie drużyny]], [[piec-szans|Pięć szans]]).
+}}
 
 {{opracowanie
 **[[ishmael|Ishmael]].** Jej naturalna przeciwniczka: Don Quixote widzi w walce sprawiedliwość i bohaterów, Ishmael — bezsensowną przemoc, a o Fikserach mówi: „Co najwyżej zalatuje od nich marną pensyjką”. Dwa razy ucisza ją w pół słowa.

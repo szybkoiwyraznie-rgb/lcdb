@@ -228,6 +228,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
     ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
 
+  assert.deepEqual(slugi('frakcje=lobotomy-corporation&przypisanie=Walpurgisnacht%20-%20II'),
+    ['lobotomy-e-g-o-latarnia-don-quixote'], 'Latarnia to Tożsamość z Walpurgisnacht');
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
     'dyrektor-g-corp-outis',
@@ -250,6 +252,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   // tego samego sezonu — jeśli dojdą, dopisz je tutaj świadomie, nie przez przeoczenie.
   const znanePrzypisania = new Set([
     'Standard',
+    'Walpurgisnacht - II',
     'Season 1: Orientation',
     "Season 1: Orientation [Hell's Chicken]",
 
@@ -276,7 +279,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
-  assert.equal((sekcje[4].match(/#\/przeciwnik\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'trzy odmiany Bongiego mają jedną kartę');
+  assert.equal((sekcje[4].match(/#\/przeciwnik\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'cztery odmiany Bongiego mają jedną kartę');
   for (const rodzaj of ['skolowany', 'zagubiony', 'oszolomiony', 'oslupialy']) {
     assert.ok(sekcje[4].includes(`${rodzaj}-ochroniarz-punktu-kontrolnego-k-corp`), `Intervallo I: ${rodzaj}`);
   }
@@ -289,6 +292,10 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
 
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
   assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
+  assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
+  const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));
+  assert.match(latarnia, /W Światach Lustrzanych[\s\S]*#\/tozsamosc\/lobotomy-e-g-o-latarnia-don-quixote/);
+  assert.doesNotMatch(latarnia, /<h2>Starcia<\/h2>|Pierwsze starcie/);
   assert.doesNotMatch(wyrenderujWidok(parsujHash('#/frakcje')), /grupa-listy/, 'pozostałe listy bez grup');
 
   const filtrHtml = wyrenderujWidok(parsujHash('#/przeciwnicy?frakcje=szczury'));

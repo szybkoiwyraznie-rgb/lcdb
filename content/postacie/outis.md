@@ -157,6 +157,10 @@ Samjo wspomina, jak Grzesznicy śmiali się z konającego towarzysza. Outis z du
 Uderzeniami próbuje przywrócić Heathcliffowi przytomność. Potem ciągnie za kurzą głowę, przekonana, że w razie czego Kierownik naprawi szkody. Nie czeka, aż Dante skończy protestować. ([[zaginiony-przepis|Zaginiony przepis]]).
 }}
 
+{{opracowanie
+Dostrzega nierówne kawałki mięsa i zgarbione plecy kucharza. Obie rzeczy każe Sinclairowi poprawić od razu ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

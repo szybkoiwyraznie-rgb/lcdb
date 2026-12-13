@@ -188,6 +188,10 @@ Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|S
 Chciał jak najprędzej rozprawić się z kurami. Po odzyskaniu przytomności czuje w ustach bulion i mówi „nas”, jakby wciąż należał do stada. Z tego splątania zostaje mu w pamięci coś, czego nie powiedział im sąsiad gospodarza. Gospodarz miał zgubić tajny przepis. ([[zaginiony-przepis|Zaginiony przepis]]).
 }}
 
+{{opracowanie
+Razem z Meursaultem łapie gospodarza. Gorzej idzie mu z patelnią. Chce pokazać, co umie zrobić z jajkiem, lecz zaskoczony gorącem roztrzaskuje patelnię o ścianę ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

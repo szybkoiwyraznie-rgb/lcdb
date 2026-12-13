@@ -6,14 +6,14 @@ rozdzial: intervallo-i-hell-s-chicken
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania]
-etapy_bez_fabuly: ["2", "4"]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans]
+etapy_bez_fabuly: ["2", "4", "6"]
 postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote]
 miejsca: [bodhisattwa-chicken, bar-u-eunbong]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
 watki: [surowe-kury, wojna-gniazd]
-pojecia: [znieksztalcenie, anomalie]
+pojecia: [znieksztalcenie, anomalie, zegarowa-glowa, zlote-galezie]
 utworzono: 2026-12-12
 ---
 
@@ -27,6 +27,10 @@ utworzono: 2026-12-12
 [[kurza-glowa-heathcliffa|Kura na twarzy Heathcliffa]] zabiera mu głos, lecz zostawia wspomnienie o [[zaginiony-przepis|zaginionym przepisie]]. Jeśli właścicielowi da się pomóc dobrym posiłkiem, pozostaje wybrać kucharza. Po podziale na [[dwie-druzyny|dwie drużyny]] do kuchni ruszają oboje rywale.
 }}
 
+{{opracowanie
+Gospodarz próbuje obu dań, a [[pogrzeb-w-ustach|Dante słyszy w głowie jego werdykt]]. Załoga znów musi bronić się przed stadem. Po starciu [[piec-szans|Yi Sang odczytuje liczby]] i w kuchni zaczyna się poszukiwanie następców Gregora i Ryōshū.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -37,4 +41,8 @@ Nadciągają posiłki: jeszcze dwaj Zagubieni, dwaj Oszołomieni i jeden [[oslup
 
 {{opracowanie
 W Hell’s Chicken i Hell’s Chicken 2 Grzesznikom stawia opór [[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]]. Za każdym razem najpierw pojawiają się cztery kury. W pierwszym starciu dołączają do nich cztery kolejne, w drugim pięć.
+}}
+
+{{opracowanie
+W starciu Danie z kurczaka, poproszę najpierw rusza pięć rosołków. Później [[tata-bongi|Tata Bongi]] występuje z dwoma kolejnymi. W następnym starciu pięciu rosołkom przychodzi na pomoc jeszcze pięć. Wśród nich jest już czwarta odmiana [[rosolek-a-k-a-bongi|Bongiego]].
 }}

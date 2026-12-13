@@ -5,7 +5,7 @@ tytul: Złote Gałęzie
 rodzaj: przedmiot
 postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann]
 frakcje: [lobotomy-corporation, g-corp, j-corp]
-miejsca: [filie-l-corp, podziemia-kasyna]
+miejsca: [filie-l-corp, podziemia-kasyna, bar-u-eunbong]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 konteksty: [zlota-galaz]
 tagi: [galaz, l-corp]
@@ -163,4 +163,10 @@ Drugi zapisek łączy to, co czuje on sam, z tym, co czują Grzesznicy: „zbli�
 
 {{opracowanie
 Trzeci zapisek dotyczy losu zdobyczy: „Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.” Na pytanie odpowiada tylko: „Idzie do centrali”. Praca Grzeszników kończy się więc na zdobyciu — dalsza droga Gałęzi jest poza autobusem ([[limbus-company|Limbus Company]]).
+}}
+
+## Rezonans po powrocie
+
+{{opracowanie
+Choć odzyskane Gałęzie trafiają do centrali, [[faust|Faust]] właśnie z nimi próbuje powiązać to, co dzieje się w [[pogrzeb-w-ustach|kuchni Baru u Eunbong]]. Przypuszcza, że mogą rezonować z [[zegarowa-glowa|głową Dantego]]. Wrzaski gospodarza zagłuszają resztę rozmowy. Nie wiadomo, czy odległość od Gałęzi ma tu znaczenie.
 }}

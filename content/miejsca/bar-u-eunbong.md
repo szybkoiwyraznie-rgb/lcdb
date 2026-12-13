@@ -21,3 +21,9 @@ Smażalnia w śródmieściu Gniazda [[dystrykt-11|Dystryktu 11]]. Kurczakownia p
 {{opracowanie
 Kuchnia, od dawna zaniedbana i spustoszona przez kury, jest pełna naczyń porozrzucanych po podłodze. [[gregor|Gregor]] i [[ryoshu|Ryōshū]] rozkopują je na boki, żeby zrobić sobie miejsce. Po chwili ze środka słychać bulgot zupy i dźwięk, który niepokoi [[kuchnia-przetrwania|Dantego]].
 }}
+
+## Patelnia na ścianie
+
+{{opracowanie
+Po zapachu pleśni i stęchlizny [[meursault|Meursault]] ocenia, że kuchnia sprawia wrażenie, jakby nikt nie sprzątał w niej od co najmniej stu czterdziestu dni. Proponuje gotować na zewnątrz. Chwilę wcześniej Heathcliff rzucił rozgrzaną patelnią i roztrzaskał ją o ścianę. Właśnie w tej kuchni [[piec-szans|Dante słyszy protest rosołków]].
+}}

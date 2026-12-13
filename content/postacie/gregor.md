@@ -256,6 +256,10 @@ Chce przeczekać zamieszanie, dopóki kurogłowi zostawiają ich w spokoju. Niez
 Do gotowania zgłasza się z wojennym doświadczeniem. Pamięta płaczących ze wzruszenia żołnierzy. Gdy sam jest bliski łez, przyczyną okazuje się Meursault, który wybrał jego kuchnię wyłącznie dla wyrównania liczebności obu drużyn. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Pyta Dantego, od kiedy człowiek bez pamięci jest wybrednym krytykiem kulinarnym. Sam czeka na opinię gospodarza z taką nadzieją, że bierze milczenie Kierownika za zapowiedź sukcesu. Po niepowodzeniu szuka zastępstwa, aż wreszcie sam sobie dodaje otuchy ([[pogrzeb-w-ustach|Pogrzeb w ustach]], [[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

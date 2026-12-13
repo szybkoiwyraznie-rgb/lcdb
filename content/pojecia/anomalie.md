@@ -214,3 +214,9 @@ Dante łączy oba zapiski sam, ale tego nie rozstrzyga: w jednym mówi o „potw
 {{opracowanie
 [[hong-lu|Hong Lu]] pyta, czy człowiek po [[znieksztalcenie|Zniekształceniu]] przypomina Anomalię. [[meursault|Meursault]] odpowiada, że różnicę widać po śmierci. Anomalia obraca się w jajo, przemieniony człowiek może umrzeć ostatecznie ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
+
+## Pusta izolatka
+
+{{opracowanie
+W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku pracownicy L Corp.]] opieka nad Anomalią obejmuje nawet sprawdzanie natężenia światła. Ucieczkę [[latarnia|Latarni]] można przeoczyć. Dopiero po powrocie uciekiniera do izolatki słychać alarm o Próbie. Tym razem uszkodzeniu ulega kilka izolatek naraz.
+}}

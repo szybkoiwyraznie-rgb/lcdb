@@ -4,7 +4,7 @@ slug: zegarowa-glowa
 tytul: Zegarowa głowa
 rodzaj: inne
 postacie: [dante, pantera, lew, wilk, faust, hopkins, yuri]
-miejsca: [ciemny-las]
+miejsca: [ciemny-las, bar-u-eunbong]
 watki: [utracona-pamiec-dantego]
 tagi: [pamiec, czas]
 utworzono: 2026-11-27
@@ -58,4 +58,10 @@ Na [[kasyno-poziom-2|drugim poziomie kasyna]] zegarowa głowa przykuje uwagę na
 
 {{opracowanie
 „Pański zegar nie jest zegarem, tak jak pociąg Warp wcale nie wykonuje warpu.” Tak mówi [[agent-porzadkowy-2-poziomu-w-corp-faust|Faust pracująca w W Corp.]]. Podważa obie nazwy, lecz nie wyjaśnia, czym w takim razie jest głowa Dantego.
+}}
+
+## Po drugiej stronie rozmowy
+
+{{opracowanie
+Zwykle to inni muszą usłyszeć słowa w tykaniu zegara. W [[bar-u-eunbong|Barze u Eunbong]] role się odwracają. Kiedy gospodarz wydaje z siebie niezrozumiałe dźwięki, Dante słyszy w głowie całe zdania. Później próbuje nawet [[piec-szans|przetłumaczyć gdakanie]]. W tym drugim wypadku sam zastrzega, że może się mylić.
 }}

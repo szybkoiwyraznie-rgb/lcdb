@@ -152,6 +152,10 @@ Na wieść o baseballowych ambicjach nieznajomego proponuje mu własną odmianę
 „Gotowanie… to robienie tego, co każą język i miecz.” Wygłasza to zdanie bez jednego skrótu, ku zdumieniu Sinclaira. Niedługo potem to właśnie jego woła do pomocy w kuchni. Don Quixote na wspomnienie jej sposobu przyrządzania szaszłyka chowa się za Gregorem. ([[dwie-druzyny|Dwie drużyny]]).
 }}
 
+{{opracowanie
+Jej danie kojarzy się Dantemu ze sztuką najnowszą, a gospodarzowi, jeśli wierzyć przekładowi, z pogrzebem. Kiedy Kierownik próbuje się bronić, że tylko tłumaczy, Ryōshū grozi już obu naraz ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
+}}
+
 ## Relacje
 
 {{opracowanie

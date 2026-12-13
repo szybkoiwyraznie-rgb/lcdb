@@ -254,6 +254,10 @@ Przygląda się obcemu, który ściągnął na nich kurogłowych, po czym schowa
 Rozszyfrowuje P.W. i dostaje od Ryōshū potwierdzenie. Zaraz potem przychodzi mu do głowy pytanie, którego wolałby nie sprawdzać na sobie. Czy nakręcając zegar dla Heathcliffa, przejąłby też kurzą głowę? ([[kurza-glowa-heathcliffa|Kurza głowa Heathcliffa]]).
 }}
 
+{{opracowanie
+Słyszy w głowie, co mówi gospodarz. Musi tłumaczyć Ryōshū, że uwagi o pogrzebie nie pochodzą od niego. Później, gdy przekłada również gniewne gdakanie, sam nie jest już tak pewien, czy dobrze zrozumiał ([[pogrzeb-w-ustach|Pogrzeb w ustach]], [[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

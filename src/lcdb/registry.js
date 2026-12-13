@@ -6,7 +6,7 @@
  */
 
 import { podzielNaBoksy } from './scena-sekcje.js';
-import { SLUG_RE, hrefDlaSlug, slugify } from './links.js';
+import { SLUG_RE, hrefDlaSlug, slugify, parseWikilinks } from './links.js';
 import {
   nazwaBlokuOtwarcia, parsujAtrybutyBloku, POCHODZENIA, RODZAJE_TRESCI,
   ZRODLO_RE, czyPewnosc,
@@ -171,7 +171,7 @@ export const SEKCJE_WYMAGANE = {
   tozsamosc: ['Opis', 'Słowa'],
   ego: ['Opis', 'Kwestie'],
   przeciwnik: ['Opis', 'Starcia'],
-  anomalia: ['Opis', 'Starcia'],
+  anomalia: ['Opis'], // Drugą sekcję wyznacza źródło spotkania (ADR 0026).
 };
 
 /**
@@ -290,14 +290,23 @@ export function sprawdzSzkieletPostaci(strona, ctx = {}) {
 /** Brama szkieletu strony przeciwnika i Anomalii (ADR 0026). */
 export function sprawdzSzkieletPrzeciwnika(strona, ctx = {}) {
   if (!czyKartaPrzeciwnika(strona)) return [];
-  return sprawdzSzkieletKarty(strona, ctx, {
-    sekcjeSzkieletu: SEKCJE_PRZECIWNIKA,
-    wymagane: SEKCJE_PRZECIWNIKA_WYMAGANE,
+  // Dziennik Tożsamości nie jest starciem załogi. Rzeczywiste zestawienia
+  // nadal wymagają własnych podsekcji rozdziałów w sprawdzKartyPrzeciwnikow.
+  const lustro = 'W Światach Lustrzanych';
+  const opis = strona.typ === 'anomalia' && podzielNaSekcje(strona.body).find((s) => s.tytul === lustro);
+  const szkielet = opis ? ['Opis', 'Ciosy', 'Starcia', lustro, 'Nazwa'] : SEKCJE_PRZECIWNIKA;
+  const problemy = sprawdzSzkieletKarty(strona, ctx, {
+    sekcjeSzkieletu: szkielet,
+    wymagane: opis ? ['Opis', lustro] : SEKCJE_PRZECIWNIKA_WYMAGANE,
     dostawaWolna: [],
     nazwa: strona.typ === 'anomalia' ? 'strony Anomalii' : 'strony przeciwnika',
     adr: 'ADR 0026',
     sekcjaRozdzialow: 'Starcia',
   });
+  if (opis && !parseWikilinks(opis.tresc).some(({ slug }) => !ctx.bySlug || ctx.bySlug.get(slug)?.typ === 'tozsamosc')) {
+    problemy.push(`${strona.slug}: sekcja „${lustro}” wymaga odsyłacza do Tożsamości (ADR 0026)`);
+  }
+  return problemy;
 }
 
 /** Pola wpisu historii interpretacji (ADR 0007). */

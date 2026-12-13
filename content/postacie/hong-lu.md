@@ -120,6 +120,10 @@ Dostrzega pewną postawę Samjo przy rzucie i wydobywa z niego wspomnienie o daw
 Zapytany o stratę, która mogłaby nim wstrząsnąć, nie znajduje odpowiedzi. Jedną sugestię Heathcliffa odrzuca od razu. Nie można było odebrać mu kieszonkowego, bo zawsze mógł wydawać pieniądze, kiedy chciał. ([[zaginiony-przepis|Zaginiony przepis]]).
 }}
 
+{{opracowanie
+Na pytanie o doświadczenie w kuchni odpowiada wspomnieniem wielkiej jadalni na drugim piętrze rodzinnego domu. Jako dziecko zakradał się tam, żeby wyprosić słodycze. O gotowaniu nie mówi ani słowa ([[piec-szans|Pięć szans]]).
+}}
+
 ## Relacje
 
 {{opracowanie

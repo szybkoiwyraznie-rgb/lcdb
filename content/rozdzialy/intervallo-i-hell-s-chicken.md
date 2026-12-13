@@ -26,3 +26,7 @@ Po powrocie z [[calw|Calw]] Grzesznicy trafiają do śródmieścia Gniazda K Cor
 {{opracowanie
 W [[bar-u-eunbong|Barze u Eunbong]] Heathcliff odzyskuje twarz, ale jeszcze przez chwilę mówi o kurach tak, jakby do nich należał. Z tego, co usłyszał, Dante układa plan. Zamiast walczyć z właścicielem, spróbują odtworzyć jego [[zaginiony-przepis|tajny przepis]]. Gregor i Ryōshū są zgodni co do jednego: żadne z nich nie odda drugiemu [[kuchnia-przetrwania|kuchni]].
 }}
+
+{{opracowanie
+[[pogrzeb-w-ustach|Dante rozumie właściciela]]. To zła wiadomość dla obojga kucharzy. Gospodarz porównuje danie Ryōshū do pogrzebu, a Gregora pyta, czy nie przyniósł jedzenia ze śmietnika. Według Yi Sanga zmarnowali dwie z [[piec-szans|pięciu szans]]. Teraz gotuje Sinclair, a Don Quixote usiłuje doprosić się o to samo.
+}}

@@ -153,8 +153,16 @@ Wszystko, co Grzesznicy spotkali w filiach i kopalniach pod kasynem, było niegd
 Ta sama technologia przeżyła firmę w [[podziemia-kasyna|podziemiach kasyna]] J Corp.: w fabryce na poziomie -2 stoją [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]], [[silniejszy-serio|Silniejszy? Serio?]], [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], [[stuk-puk-tancz|Stuk-puk? Tańcz!]] oraz [[czarujace-rozowe-trzewiki|Czarujące Różowe Trzewiki]] z [[opetane-rozowe-trzewiki|opętanymi siostrami]]. Że to spadek po L Corp., mówi samo ich zachowanie: obezwładnione wracają do jądra, a energia z ich ciał wciąż napędza Miasto ([[anomalie|Anomalie]]; [[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
+{{opracowanie
+W [[filia-k-02|filii K-02]] pod Calw do znanych już Peccatulum dołączają [[peccatulum-luxuriae|Peccatulum Luxuriae]] i [[peccatulum-superbiae|Peccatulum Superbiae]]. Na pierwszym piętrze obie istoty występują u boku [[peccatulum-irae|Peccatulum Irae]].
+}}
+
 ## W Światach Lustrzanych
 
 {{opracowanie
 Firma wraca w Tożsamości [[ocalala-pracownica-lobotomy-corporation-faust|Ocalała pracownica Lobotomy Corporation]], w której [[faust|Faust]] jest jedną z tych, którzy przeżyli upadek Skrzydła. To ten sam czas, który kronika zna z ruin filii: „pióro upadłego Skrzydła”, ludzi bez Gniazda i pracowników, którzy zostali przy swoich filiach ([[faust|Faust]]; [[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+}}
+
+{{opracowanie
+W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku Don Quixote]] centrala wciąż pracuje. W Zespole Szkoleniowym pod kierunkiem Outis nowi pracownicy znikają tak szybko, że trudno zapamiętać ich twarze. Don Quixote odprowadza [[latarnia|Latarnię]] do izolatki. Później, gdy przygląda się przesyłaniu PE-BOXÓW, rozlega się alarm o Próbie. Outis jest zajęta w izolatce. Z uszkodzonych pomieszczeń wydostaje się między innymi dawny podopieczny Don Quixote, panicz Kosmos, od którego dostała odznakę w kształcie serca.
 }}

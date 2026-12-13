@@ -35,3 +35,9 @@ Utrata nadziei albo przekonania, na którym człowiek opierał całe życie, mo�
 
 [[zaginiony-przepis|Utracony przepis]] podsuwa Dantemu pomysł, by odtworzyć danie. Faust nazywa tę odpowiedź bliską. Nikt nie wie jeszcze, czy wystarczy trafić w dawny smak.
 }}
+
+## Język
+
+{{opracowanie
+[[faust|Faust]] szukałaby w głosie przemienionego powtarzających się wzorców i melodii. Na odczytanie mowy właściciela Baru u Eunbong potrzebowałaby ponad siedemdziesięciu godzin. Tymczasem [[dante|Dante]] potrafi od razu przekazać jego uwagi do obu dań. Zrozumienie nie wystarcza do pojednania. Gospodarz atakuje razem z kurami ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
+}}
