@@ -4,16 +4,34 @@ slug: stowarzyszenie-liu
 tytul: Stowarzyszenie Liu
 rodzaj: stowarzyszenie
 skrot: Liu
-postacie: [gregor]
+postacie: [gregor, meursault, dante, don-quixote]
 pojecia: [stowarzyszenia-i-biura, fikserzy, tozsamosci]
 tagi: [fikserzy, miasto, luster]
+interpretacje:
+  - data: "2026-12-12 23:00"
+    fragment: Zapiski Dantego
+    zmiana: Meursault wprost objaśnia nowicjuszowi rolę ćwiczeń i sprzętu.
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Dante pyta wprost, a odpowiedzi są wymijające: „Harmonia i przepływ…”. Jego wniosek o rozprzestrzenianiu się ognia tłumaczy, po co im taka broń, ale nie odpowiada, skąd się bierze. Skoro [[stowarzyszenie-seven|Seven]] „swoich informacji nikomu nie oddaje”, może i Liu broni swojej recepty — ale opowieść tego nie mówi, a notatka kończy się na domyśle Dantego, nie na wyjaśnieniu ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+  - data: "2026-12-12 23:00"
+    fragment: Czym Liu się zajmuje
+    zmiana: Dante nazywa specjalność Liu, a obaj Fikserzy z Sekcji 6 posługują się ogniem.
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Oba źródła pokazują ogień: ciosy Tożsamości podpalają, pięść bucha płomieniem, a Gregor zapala od niej papierosa. Specjalności nie nazywa jednak żadne zdanie — a przy [[stowarzyszenie-seven|Seven]] kronika wie, że „zbiera informacje, ale swoich nikomu nie oddaje”, i przy [[stowarzyszenie-zwei|Zwei]], że egzaminuje kandydatów. Dla Liu takiego zdania nie ma, więc ogień zostaje cechą jednego Fiksera, a nie opisem instytucji ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+  - data: "2026-12-12 23:00"
+    fragment: W Światach Lustrzanych
+    zmiana: Obok Gregora znamy już Meursaulta i jego ucznia oraz zapiski o zleceniach grupowych.
+    poprzednio: |
+      Opowieść nie pokazała dotąd nikogo z Liu poza tą jedną Tożsamością — ani sceny, ani kwestii w autobusie, ani hasła w objaśnieniach. Nie wiadomo, w którym Gnieździe Liu siedzi, kto nim kieruje i czym różni się od innych Stowarzyszeń; jedyne pewne rzeczy to nazwa, numer Sekcji i to, że jego Fikserzy noszą broń z Warsztatu.
 utworzono: 2026-12-09
 ---
 
 ## Opis
 
 {{opracowanie
-Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]] Miasta, obok [[stowarzyszenie-seven|Seven]], [[stowarzyszenie-zwei|Zwei]] i [[stowarzyszenie-hana|Hany]], która nadzoruje wszystkie pozostałe. Kronika zna je na razie wyłącznie ze Świata Lustrzanego: w Południowej Sekcji 6 służy [[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Gregor]], Fikser, któremu ogień idzie z pięści ([[tozsamosci|Tożsamości]]).
+Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]] Miasta, obok [[stowarzyszenie-seven|Seven]], [[stowarzyszenie-zwei|Zwei]] i [[stowarzyszenie-hana|Hany]], która nadzoruje wszystkie pozostałe. Według zapisków [[dante|Dantego]] przyjmuje zlecenia na walki grupowe. Wśród [[tozsamosci|Tożsamości]] z Południowej Sekcji 6 jest [[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Gregor]], Fikser, któremu ogień idzie z pięści.
 }}
 
 {{opracowanie
@@ -36,18 +54,18 @@ Pod tą samą nazwą idzie też styl służby, którego nie powstydziłby się �
 Historia tej Tożsamości nie mówi, po co Gregor rozłożył ośmiu młodziaków ani czy dostawał za to zlecenie. Mówi tylko, że „sobie spokojnie przechodzi” i że zaczepiony odpowiada pięścią, a potem wraca do papierosa. To obraz Fiksera po godzinach, nie opis pracy Sekcji.
 }}
 
-{{model pewnosc=40 pytanie="Czy Stowarzyszenie Liu specjalizuje się w ogniu?"
-Oba źródła pokazują ogień: ciosy Tożsamości podpalają, pięść bucha płomieniem, a Gregor zapala od niej papierosa. Specjalności nie nazywa jednak żadne zdanie — a przy [[stowarzyszenie-seven|Seven]] kronika wie, że „zbiera informacje, ale swoich nikomu nie oddaje”, i przy [[stowarzyszenie-zwei|Zwei]], że egzaminuje kandydatów. Dla Liu takiego zdania nie ma, więc ogień zostaje cechą jednego Fiksera, a nie opisem instytucji ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+{{opracowanie
+Specjalnością Liu jest walka grupowa. Ogień, który [[dante|Dante]] zauważył u wszystkich, może w niej pomagać. W przypadku [[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursaulta]] widać dokładnie to, o czym pisze Kierownik: płomień potrafi dosięgnąć także ludzi wokół celu. Nie wiadomo, czy sami Fikserzy tak tłumaczą wybór sprzętu.
 }}
 
 ## W Światach Lustrzanych
 
 {{opracowanie
-Liu pojawia się w jednej Tożsamości. Gregor jest w niej Fikserem Południowej Sekcji 6, bije ogniem, mówi o sobie „stary” i poprawia to na „doświadczony”, a kwestie dobiera do tego, co robi w autobusie: prosi o papierosa, narzeka na robotę i pyta „Gdzie poszedłeś, szefie?”. Sekcja 6 nie jest przy tym wyjątkiem — [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Ryōshū]] i [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] też służą w Szóstkach swoich Stowarzyszeń, więc numer Sekcji nie jest cechą jednej organizacji ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
+Gregor jako Fikser Południowej Sekcji 6 bije ogniem, mówi o sobie „stary” i poprawia to na „doświadczony”, a kwestie dobiera do tego, co robi w autobusie: prosi o papierosa, narzeka na robotę i pyta „Gdzie poszedłeś, szefie?”. Sekcja 6 nie jest przy tym wyjątkiem — [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Ryōshū]] i [[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Sinclair]] też służą w Szóstkach swoich Stowarzyszeń, więc numer Sekcji nie jest cechą jednej organizacji ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
 }}
 
 {{opracowanie
-Opowieść nie pokazała dotąd nikogo z Liu poza tą jedną Tożsamością — ani sceny, ani kwestii w autobusie, ani hasła w objaśnieniach. Nie wiadomo, w którym Gnieździe Liu siedzi, kto nim kieruje i czym różni się od innych Stowarzyszeń; jedyne pewne rzeczy to nazwa, numer Sekcji i to, że jego Fikserzy noszą broń z Warsztatu.
+[[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] z tej samej Sekcji poświęca wolny czas na treningi z innymi. Początkującemu podaje rękę i tłumaczy, co przed chwilą zobaczył. Gregor na podobne zdumienie zaczepiającego go młodzika odpowiada kpiną. Tylko jeden z tych młodych ludzi przyszedł do Liu po naukę.
 }}
 
 ## Zapiski Dantego
@@ -85,9 +103,9 @@ Zapiski mówią o Liu to, czego nie mówiła dotąd żadna karta: to stowarzysze
 }}
 
 {{opracowanie
-Trzecia notatka jest najbardziej nieufna. Dante słyszy od Liu różne wyjaśnienia, czemu ich broń miota ogień — „Harmonia i przepływ…” — i sam przyznaje: „miałem wrażenie, że owijają w bawełnę”. Jego własna odpowiedź jest praktyczna: ogień dosięga tych, którzy stoją wokół celu, więc w walce z wieloma przeciwnikami rozprzestrzenia się sam. To jedyne miejsce w kronice, gdzie [[stowarzyszenie-liu|Liu]] mówi o taktyce, a nie o sobie ([[fikserzy|Fikserzy]]).
+Trzecia notatka jest najbardziej nieufna. Dante słyszy od Liu różne wyjaśnienia, czemu ich broń miota ogień — „Harmonia i przepływ…” — i sam przyznaje: „miałem wrażenie, że owijają w bawełnę”. Jego własna odpowiedź jest praktyczna: ogień dosięga tych, którzy stoją wokół celu, więc w walce z wieloma przeciwnikami rozprzestrzenia się sam. To domysł Kierownika, a nie odpowiedź [[fikserzy|Fikserów]].
 }}
 
-{{model pewnosc=40 pytanie="Czy ogień Liu to technika, czy tajemnica handlowa?"
-Dante pyta wprost, a odpowiedzi są wymijające: „Harmonia i przepływ…”. Jego wniosek o rozprzestrzenianiu się ognia tłumaczy, po co im taka broń, ale nie odpowiada, skąd się bierze. Skoro [[stowarzyszenie-seven|Seven]] „swoich informacji nikomu nie oddaje”, może i Liu broni swojej recepty — ale opowieść tego nie mówi, a notatka kończy się na domyśle Dantego, nie na wyjaśnieniu ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+{{model pewnosc=80 pytanie="Czy w Liu rozpalenia ognia można się nauczyć?"
+[[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] tłumaczy nowicjuszowi, że sprzęt sam nie wystarcza. Na koniec zaleca pilniejszy trening. To wskazuje na umiejętność, którą można rozwijać. Nadal nie wiemy, czy Liu zdradza osobom postronnym, jak działa jego wyposażenie.
 }}

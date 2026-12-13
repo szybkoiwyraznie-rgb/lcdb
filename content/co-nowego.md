@@ -1,3 +1,9 @@
+## 2026-12-12 — To nie koniec
+
+[[oranze-zamiast-kartofli|Don Quixote]] zastępuje ziemniaki pomarańczami. Heathcliff znajduje degustatora, a ten po jednym kęsie zaczyna [[to-nie-koniec|mówić do rymu]]. Zanim ucichnie spór przy drugim stanowisku, czapka Gregora ma już [[kwadraty-piec-centymetrow|nowego właściciela]].
+
+W [[stowarzyszenie-liu|Południowej Sekcji 6 Liu]] to nowicjusz słucha wykładu [[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursaulta]]. Im dłużej słucha, tym bardziej przekrzywia głowę.
+
 ## 2026-12-12 — Dwa dania, dwa wyroki
 
 Sinclair tłumaczy Ryōshū, a [[pogrzeb-w-ustach|Dante tłumaczy gospodarza]]. Gorzej, że Ryōshū nie wierzy w niewinność tłumacza. Kiedy do kuchni wkracza [[tata-bongi|Tata Bongi]], na stole są już dwie odrzucone potrawy. [[piec-szans|Kto ugotuje następną?]]

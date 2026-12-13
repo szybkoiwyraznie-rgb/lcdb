@@ -156,6 +156,10 @@ Na wieść o baseballowych ambicjach nieznajomego proponuje mu własną odmianę
 Jej danie kojarzy się Dantemu ze sztuką najnowszą, a gospodarzowi, jeśli wierzyć przekładowi, z pogrzebem. Kiedy Kierownik próbuje się bronić, że tylko tłumaczy, Ryōshū grozi już obu naraz ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
 }}
 
+{{opracowanie
+W jej drużynie o zmianie kucharza decydują tym razem sami Grzesznicy. Sinclair zdejmuje fartuch i rzuca wyzwanie Outis. Ryōshū nie zabiera w tym sporze głosu ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

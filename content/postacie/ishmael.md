@@ -225,6 +225,10 @@ Za młodu na statku najadła się konserw do obrzydzenia. Kiedy Gregor zapewnia,
 Kiedy na Sinclaira spadają kolejne polecenia, pyta pozostałych, czy zamiast doradzać nie mogliby mu pomóc ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Dowiaduje się, że Sinclair wziął na serio jej żart o siłowaniu się z Heathcliffem. Gdy Outis przypisuje jej szorstkie dłonie złej diecie, przypomina o latach pracy na statku ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

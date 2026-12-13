@@ -164,6 +164,10 @@ Chciała kiedyś przebrać się razem z Heathcliffem za Fikserów Płonącego Za
 Trzy razy odchrząkuje, zanim Gregor ją zauważy. Z początku prosi nieśmiało, z rękami za plecami. Dopiero kiedy Gregor odsyła ją jak dziecko, głośno domaga się takiej samej szansy, jaką u rywali dostał Sinclair ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Wreszcie może gotować. Dodaje ulubioną czekoladę, a nielubiane ziemniaki zastępuje pomarańczami. Kiedy trzeba znaleźć ochotnika do degustacji, zgłasza się sama. Zamyka już oczy, ale Heathcliff wybiera innego degustatora ([[oranze-zamiast-kartofli|Oranże zamiast kartofli]], [[to-nie-koniec|To nie koniec]]).
+}}
+
 ## Relacje
 
 {{opracowanie

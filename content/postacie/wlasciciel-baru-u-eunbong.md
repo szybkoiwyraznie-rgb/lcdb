@@ -33,6 +33,10 @@ Zanim sam zdąży powiedzieć, co się stało, Heathcliff powtarza strzępy zas�
 Heathcliff i Meursault chwytają go, a Grzesznicy sadzają do degustacji. Według Dantego gospodarz porównuje smak dania Ryōshū do pogrzebu, a Gregora pyta o kubeł na odpadki. Po obu próbach rusza na nich razem z kurami ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
 }}
 
+{{opracowanie
+Sam opis składników wystarcza, żeby wydał stadu rozkaz. Według Don Quixote nie wziął nawet kęsa, a jednak liczba spadła ([[oranze-zamiast-kartofli|Oranże zamiast kartofli]], [[to-nie-koniec|To nie koniec]]).
+}}
+
 ## Relacje
 
 {{opracowanie

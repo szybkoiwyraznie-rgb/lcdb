@@ -37,3 +37,7 @@ W [[kuchnia-przetrwania|kuchni Baru u Eunbong]] Grzesznicy mierzą się z ośmio
 {{opracowanie
 Po [[pogrzeb-w-ustach|degustacji]] nadbiega pięć kur, a dwie następne towarzyszą [[tata-bongi|Tacie Bongi]]. W kolejnym starciu zjawia się już dziesięć kur, w tym pięć jako posiłki. Po jednej z każdej piątki należy do czwartej odmiany.
 }}
+
+{{opracowanie
+Na [[oranze-zamiast-kartofli|krótki rozkaz gospodarza]] stado rzuca się na Grzeszników. W pierwszym z dwóch starć Master Chicken Chef na dziesięć kur aż sześć należy do trzeciej odmiany. W następnym są tylko dwie takie kury. Za każdym razem trzy rosołki czwartej odmiany wzmacniają pozostałe ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+}}

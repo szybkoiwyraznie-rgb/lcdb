@@ -182,6 +182,10 @@ Chwilę po tym, jak Faust mówi o burzeniu muru wokół serca, proponuje Gregoro
 Danie Sinclaira wydaje jej się mdłe. Woli słodsze, więc młody kucharz zaczyna gorączkowo szukać cukru ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Sama zgłasza się do oceny, gdy Outis kończy oględziny dłoni Ishmael. Zamiast uwag o diecie słyszy, że za głośno krzyczy ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

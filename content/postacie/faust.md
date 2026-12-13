@@ -233,6 +233,10 @@ Opisuje wstrząs, po którym człowiek może wypuścić z rąk własne ja. Wie, 
 Spodziewa się długiego badania melodii i powtórzeń w głosie przemienionego. Kiedy Dante zaczyna go rozumieć bez przygotowania, podsuwa możliwą przyczynę: rezonans zebranych Złotych Gałęzi z głową Kierownika ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
 }}
 
+{{opracowanie
+Próbuje obliczyć, jakie szanse miałby Sinclair w starciu z Heathcliffem na rękę. Sinclair ucisza ją, a kiedy później Outis wytyka jej siwe włosy, sama Faust urywa w pół zdania ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -161,6 +161,10 @@ Uderzeniami próbuje przywrócić Heathcliffowi przytomność. Potem ciągnie za
 Dostrzega nierówne kawałki mięsa i zgarbione plecy kucharza. Obie rzeczy każe Sinclairowi poprawić od razu ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Przyjmuje wyzwanie Sinclaira. Zaczyna od lekcji dobierania składników, a kończy na rozpoznawaniu nawyków żywieniowych po wzroście, kolorze włosów i stanie dłoni. Ishmael od razu kwestionuje jej rozpoznanie ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

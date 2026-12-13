@@ -14,6 +14,13 @@ frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie, anomalie, fikserzy, zlote-galezie]
 sekcje_analizy: ["Dożywotni karnet → Dożywotni karnet"]
+interpretacje:
+  - data: "2026-12-12 23:00"
+    fragment: Analiza
+    zmiana: Meursault wprost łączy imię Yi Sanga z ideałem, ale nie znamy zamiaru Samjo.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Po słowach „Dalekie od ideału.” odzywa się [[yi-sang|Yi Sang]]. Dante zauważa jego poruszenie. Dla człowieka, który pyta „Czymże według ciebie jest ideał?” w słowach [[z-lotu-wrony|Z Lotu Wrony]], jedno słowo mogło mieć szczególną wagę. Samjo mógł jednak zwyczajnie oceniać położenie właściciela.
 utworzono: 2026-12-12
 ---
 
@@ -105,5 +112,5 @@ Przyglądałem się w milczeniu, jak Rodion wyciera Don Quixote buzię.
 }}
 
 {{model pewnosc=55 pytanie="Czy Samjo chciał zwrócić uwagę Yi Sanga słowami o ideale?"
-Po słowach „Dalekie od ideału.” odzywa się [[yi-sang|Yi Sang]]. Dante zauważa jego poruszenie. Dla człowieka, który pyta „Czymże według ciebie jest ideał?” w słowach [[z-lotu-wrony|Z Lotu Wrony]], jedno słowo mogło mieć szczególną wagę. Samjo mógł jednak zwyczajnie oceniać położenie właściciela.
+Po słowach „Dalekie od ideału.” Dante zauważa poruszenie Yi Sanga. O ideał pyta też sam Grzesznik w [[z-lotu-wrony|Z Lotu Wrony]]. Później [[to-nie-koniec|Meursault]] wprost zestawia jego imię z dziwnością i ideałem. Łatwiej więc zrozumieć reakcję Yi Sanga. To wciąż nie dowodzi, że Samjo miał na myśli coś więcej niż położenie gospodarza.
 }}

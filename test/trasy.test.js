@@ -218,7 +218,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 26, 'dwadzieścia sześć Tożsamości z podstawy');
+  assert.equal(standard.length, 27, 'dwadzieścia siedem Tożsamości z podstawy');
+  assert.deepEqual(slugi('frakcje=stowarzyszenie-liu&przypisanie=Standard').sort(), [
+    'poludniowa-sekcja-6-stowarzyszenia-liu-gregor', 'poludniowa-sekcja-6-stowarzyszenia-liu-meursault',
+  ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
   assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
     'agent-porzadkowy-2-poziomu-w-corp-faust', 'agent-porzadkowy-2-poziomu-w-corp-hong-lu',
   ], 'dwie odrębne Tożsamości o tym samym tytule w W Corp.');

@@ -31,6 +31,10 @@ Kronika zna też Stowarzyszenie Seven: w Południowej Sekcji 6 obowiązuje zasad
 Hasło stawia Hanę w miejscu, którego nie zajmuje żadna inna nazwa w kronice: „ich osią jest Stowarzyszenie Hana, które nadzoruje wszystkich Fikserów”. „Oś” i „wszystkich” mówią o jednej organizacji nad całym porządkiem, a nie o jeszcze jednym stowarzyszeniu obok [[stowarzyszenie-seven|Seven]]. Opowieść nie pokazuje jednak nikogo z Hany ani nie mówi, kto w niej stoi, więc wniosek trzyma się jednego zdania ze spisanych objaśnień.
 }}
 
+{{opracowanie
+[[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] pokazuje Południową Sekcję 6 Liu od strony nowicjusza. Wspólny trening wypełnia mu wolny czas. W przeciwieństwie do [[stowarzyszenie-cinq|Cinq]], które przyjmuje zlecenia na pojedynki, [[stowarzyszenie-liu|Liu]] przygotowuje ludzi do walk grupowych.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

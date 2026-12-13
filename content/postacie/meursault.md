@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
+Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Przy pierwszym spotkaniu mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
 }}
 
 ## Akta Grzesznika
@@ -124,7 +124,19 @@ Przechodzi tam, gdzie jest mniej ludzi. Samym tym gestem wzrusza Gregora, który
 Po złapaniu gospodarza z Heathcliffem ocenia warunki, w jakich ma powstać następny posiłek. Pleśń i stęchlizna skłaniają go do wniosku, że bezpieczniej byłoby gotować na dworze ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Zmuszony do degustacji wylicza wady dania, a potem wyjaśnia własną oszczędność słów. Zbyt wiele szczegółów utrudnia ludziom zrozumienie sedna. Przyjmuje propozycję Hong Lu, chociaż nie przepada za pomocnikami ([[to-nie-koniec|To nie koniec]]).
+}}
+
+{{opracowanie
+[[kwadraty-piec-centymetrow|W czapce Gregora]] sam wydaje takie polecenia, jakich według akt potrzebuje. Zamiast gwiazdki Don Quixote mają być kwadraty o boku pięciu centymetrów. Dante nigdy jeszcze nie widział u niego takiej charyzmy.
+}}
+
 ## Relacje
+
+{{opracowanie
+[[heathcliff|Heathcliff]] wpycha mu do ust nieudaną potrawę i po chwili podejrzewa, że degustatora coś opętało. Później właśnie na pochwale Meursaulta tak mu zależy. Wystarczy, że szef kuchni doceni jego wprawę przy obieraniu kartofli ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
 
 {{opracowanie
 **[[dante|Dante]].** Uprzejmy wobec Kierownika, ale tak, że Dante czuje w tej uprzejmości pustkę.

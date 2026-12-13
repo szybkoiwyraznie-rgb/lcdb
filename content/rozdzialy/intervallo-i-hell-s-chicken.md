@@ -30,3 +30,7 @@ W [[bar-u-eunbong|Barze u Eunbong]] Heathcliff odzyskuje twarz, ale jeszcze prze
 {{opracowanie
 [[pogrzeb-w-ustach|Dante rozumie właściciela]]. To zła wiadomość dla obojga kucharzy. Gospodarz porównuje danie Ryōshū do pogrzebu, a Gregora pyta, czy nie przyniósł jedzenia ze śmietnika. Według Yi Sanga zmarnowali dwie z [[piec-szans|pięciu szans]]. Teraz gotuje Sinclair, a Don Quixote usiłuje doprosić się o to samo.
 }}
+
+{{opracowanie
+[[oranze-zamiast-kartofli|Następne danie]] kosztuje drużynę kolejną szansę, choć gospodarz nawet go nie próbuje. Heathcliff wpycha porcję do ust [[to-nie-koniec|Meursaultowi]]. Niedługo potem czapka Gregora jest już na głowie degustatora. U rywali [[kwadraty-piec-centymetrow|Outis]] przyjmuje wyzwanie Sinclaira.
+}}

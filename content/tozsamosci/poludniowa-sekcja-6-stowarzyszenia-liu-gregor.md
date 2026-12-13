@@ -7,24 +7,31 @@ frakcje: [stowarzyszenie-liu]
 kolejnosc: 2
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-09-150-poludniowa-sekcja-6-stowarzyszenia-liu-gregor-tozsamosc.md
-streszczenie: "Gregor jako Fikser Południowej Sekcji 6 Stowarzyszenia Liu: Pchnięcie w jeden punkt, Nawała i Doskonały cios dłonią nakładają Oparzenie, a pięść zapala się sama. Historia pokazuje, jak bije ośmiu młodziaków, którzy nazwali go starym kurduplem."
+streszczenie: "Gregor jako Fikser Południowej Sekcji 6 Stowarzyszenia Liu: Pchnięcie w jeden punkt, Nawała i Doskonały cios dłonią nakładają Oparzenie, a od pięści Gregor zapala papierosa. Historia pokazuje, jak bije ośmiu młodziaków, którzy nazwali go starym kurduplem."
 pojecia: [tozsamosci, fikserzy]
 tagi: [grzesznicy, tozsamosci, fikserzy]
+interpretacje:
+  - data: "2026-12-12 23:00"
+    fragment: Opis
+    zmiana: Meursault z tej samej Sekcji przypisuje płomień sprzętowi Liu, nie wyjątkowej właściwości protezy.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Kwestie mówią o protezie bez ogródek: „Czy proteza nie przeszkadza? Ani trochę. Nawet nie wiesz, jak bardzo brak czucia pomaga w walce. Skoro nie zna bólu, moja ręka jest niezniszczalna.”, a w historii Gregor zapala papierosa od własnej pięści. Nie pada jednak słowo o tym, skąd ogień bierze się w protezie — czy to modyfikacja z Warsztatu, czy coś, co Gregor dostał wcześniej ([[gregor|Gregor]]; [[fikserzy|Fikserzy]]).
 utworzono: 2026-12-09
 ---
 
 ## Opis
 
 {{opracowanie
-Tożsamość [[gregor|Gregora]] z Południowej Sekcji 6 [[stowarzyszenie-liu|Stowarzyszenia Liu]] — Fikser, który bije ogniem bez zapalniczki. Wszystkie trzy ciosy robią jedno: podpalają. Pchnięcie w jeden punkt wypala cel dwoma uderzeniami, Nawała dokłada Oparzenie jeszcze raz i sprawia, że im mocniej cel płonie, tym boleśniej przyjmuje następne ciosy, a Doskonały cios dłonią domyka wymianę serią uderzeń. Obrona nazywa się Garda, a pięść płonie sama — stąd papieros zapalany od własnej dłoni.
+Tożsamość [[gregor|Gregora]] z Południowej Sekcji 6 [[stowarzyszenie-liu|Stowarzyszenia Liu]] — Fikser, który bije ogniem bez zapalniczki. Wszystkie trzy ciosy robią jedno: podpalają. Pchnięcie w jeden punkt wypala cel dwoma uderzeniami, Nawała dokłada Oparzenie jeszcze raz i sprawia, że im mocniej cel płonie, tym boleśniej przyjmuje następne ciosy, a Doskonały cios dłonią domyka wymianę serią uderzeń. Obrona nazywa się Garda, a od płonącej pięści Gregor zapala papierosa.
 }}
 
 {{opracowanie
 Dwie zdolności, które ma zawsze, nazywają się „Zapalenie” i „Pędzące serce”. Pierwsza sprawia, że każdy dłuższy atak podpala cel, druga pozwala najwolniejszemu sojusznikowi bić mocniej po serii uderzeń. To Tożsamość, która nie zabija jednym ciosem, tylko podpala i czeka — i w kwestiach mówi to samo: „Nie znoszę pierwszej linii. Gdyby się dało, wolałbym na luzie siedzieć z tyłu i od niechcenia ciskać ogniem.”
 }}
 
-{{model pewnosc=45 pytanie="Czy ogień Gregora to proteza, czy coś więcej?"
-Kwestie mówią o protezie bez ogródek: „Czy proteza nie przeszkadza? Ani trochę. Nawet nie wiesz, jak bardzo brak czucia pomaga w walce. Skoro nie zna bólu, moja ręka jest niezniszczalna.”, a w historii Gregor zapala papierosa od własnej pięści. Nie pada jednak słowo o tym, skąd ogień bierze się w protezie — czy to modyfikacja z Warsztatu, czy coś, co Gregor dostał wcześniej ([[gregor|Gregor]]; [[fikserzy|Fikserzy]]).
+{{model pewnosc=75 pytanie="Czy Gregor zawdzięcza ogień wyposażeniu Liu?"
+Sam podkreśla, że proteza nie czuje bólu. Nie mówi, że to dzięki niej zapala papierosa. [[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] pokazuje podobny płomień na rękawicy, a Dante odnotowuje tę cechę u wszystkich w [[stowarzyszenie-liu|Liu]]. Nie wiemy, gdzie kończy się proteza Gregora, a zaczyna wyposażenie Sekcji.
 }}
 
 ## Słowa

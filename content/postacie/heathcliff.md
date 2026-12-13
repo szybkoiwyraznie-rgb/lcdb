@@ -192,6 +192,10 @@ Chciał jak najprędzej rozprawić się z kurami. Po odzyskaniu przytomności cz
 Razem z Meursaultem łapie gospodarza. Gorzej idzie mu z patelnią. Chce pokazać, co umie zrobić z jajkiem, lecz zaskoczony gorącem roztrzaskuje patelnię o ścianę ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+O kartofle upomina się, gdy tylko słyszy, że Don Quixote wyrzuciła je z dania. Obiera je tak sprawnie, że Meursault nagradza go za sam kąt obierania. Mówi, że dla nędzarza nóż to luksus, a metalowa łyżka wystarczy ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

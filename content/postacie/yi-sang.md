@@ -165,6 +165,10 @@ Pozwala się wybrać. Ryōshū oddaje go Gregorowi, więc Yi Sang trafia do dru�
 W liczbach widzi dwie wykorzystane szanse z pięciu. Kiedy Gregor rozważa powierzenie mu gotowania, Heathcliff przypomina, że niedawno tylko Yi Sang wyszedł bez szwanku po wypiciu przeterminowanego mleka ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Zarzut, że rozmija się z ideałem, przyjmuje bez obrony. Znacznie trudniej pogodzić mu się z losem ziemniaka, na którym dostrzega kwiat. Próbuje jeszcze przekonać Meursaulta, że spalenie to może tylko ludzki wymysł ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

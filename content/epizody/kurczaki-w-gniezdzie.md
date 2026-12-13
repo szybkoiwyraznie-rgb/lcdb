@@ -6,8 +6,8 @@ rozdzial: intervallo-i-hell-s-chicken
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans]
-etapy_bez_fabuly: ["2", "4", "6"]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow]
+etapy_bez_fabuly: ["2", "4", "6", "8"]
 postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote]
 miejsca: [bodhisattwa-chicken, bar-u-eunbong]
 dzielnice: [dystrykt-11]
@@ -31,6 +31,10 @@ utworzono: 2026-12-12
 Gospodarz próbuje obu dań, a [[pogrzeb-w-ustach|Dante słyszy w głowie jego werdykt]]. Załoga znów musi bronić się przed stadem. Po starciu [[piec-szans|Yi Sang odczytuje liczby]] i w kuchni zaczyna się poszukiwanie następców Gregora i Ryōshū.
 }}
 
+{{opracowanie
+[[oranze-zamiast-kartofli|Don Quixote]] wreszcie gotuje. Właściciel odmawia degustacji, a [[to-nie-koniec|Meursault]] po jednym kęsie wygłasza tak szczegółową krytykę, że sam dostaje czapkę kucharza. Przy drugim stanowisku [[kwadraty-piec-centymetrow|Sinclair oddaje pole Outis]].
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -45,4 +49,8 @@ W Hell’s Chicken i Hell’s Chicken 2 Grzesznikom stawia opór [[rosolek-a-k-a
 
 {{opracowanie
 W starciu Danie z kurczaka, poproszę najpierw rusza pięć rosołków. Później [[tata-bongi|Tata Bongi]] występuje z dwoma kolejnymi. W następnym starciu pięciu rosołkom przychodzi na pomoc jeszcze pięć. Wśród nich jest już czwarta odmiana [[rosolek-a-k-a-bongi|Bongiego]].
+}}
+
+{{opracowanie
+W obu starciach Master Chicken Chef piątce [[rosolek-a-k-a-bongi|rosołków]] przychodzi z pomocą pięć kolejnych. W pierwszym nie ma ani jednej kury drugiej odmiany, w drugim są już wszystkie cztery odmiany.
 }}

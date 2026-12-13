@@ -27,3 +27,9 @@ Kuchnia, od dawna zaniedbana i spustoszona przez kury, jest pełna naczyń poroz
 {{opracowanie
 Po zapachu pleśni i stęchlizny [[meursault|Meursault]] ocenia, że kuchnia sprawia wrażenie, jakby nikt nie sprzątał w niej od co najmniej stu czterdziestu dni. Proponuje gotować na zewnątrz. Chwilę wcześniej Heathcliff rzucił rozgrzaną patelnią i roztrzaskał ją o ścianę. Właśnie w tej kuchni [[piec-szans|Dante słyszy protest rosołków]].
 }}
+
+## Dwa stanowiska
+
+{{opracowanie
+[[kwadraty-piec-centymetrow|Meursault i Outis]] przejmują kuchnię na dwa różne sposoby. Dante nie potrafi powiedzieć, kiedy czapka Gregora trafiła na głowę Meursaulta. Po drugiej Sinclair z krzykiem rzuca fartuchem.
+}}

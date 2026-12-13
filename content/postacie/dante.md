@@ -258,6 +258,10 @@ Rozszyfrowuje P.W. i dostaje od Ryōshū potwierdzenie. Zaraz potem przychodzi m
 Słyszy w głowie, co mówi gospodarz. Musi tłumaczyć Ryōshū, że uwagi o pogrzebie nie pochodzą od niego. Później, gdy przekłada również gniewne gdakanie, sam nie jest już tak pewien, czy dobrze zrozumiał ([[pogrzeb-w-ustach|Pogrzeb w ustach]], [[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Kiedy Gregor kwestionuje długość przekładu, odpowiada pytaniem o to, kto spróbował dania przed podaniem. Milczenie czterech kucharzy wystarcza mu za odpowiedź ([[to-nie-koniec|To nie koniec]]).
+}}
+
 ## Relacje
 
 {{opracowanie

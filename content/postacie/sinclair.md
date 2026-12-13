@@ -248,6 +248,10 @@ Nie rozumie potrzeby podziału na drużyny, za to bez trudu rozwija skróty Ryō
 Z tłumacza Ryōshū staje się kucharzem. Ma poprawić postawę, pokroić wszystko równo i dosłodzić potrawę. Kiedy rozgląda się za cukrem, Faust upomina się jeszcze o większy ogień ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Żądania doradców potrafi powtórzyć jednym tchem, choć nie sposób im sprostać. Rzuca fartuch. Kiedy Outis nazywa go słabym, z zamkniętymi oczami proponuje, żeby sama spróbowała ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

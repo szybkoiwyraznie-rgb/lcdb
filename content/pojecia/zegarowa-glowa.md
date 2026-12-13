@@ -65,3 +65,9 @@ Na [[kasyno-poziom-2|drugim poziomie kasyna]] zegarowa głowa przykuje uwagę na
 {{opracowanie
 Zwykle to inni muszą usłyszeć słowa w tykaniu zegara. W [[bar-u-eunbong|Barze u Eunbong]] role się odwracają. Kiedy gospodarz wydaje z siebie niezrozumiałe dźwięki, Dante słyszy w głowie całe zdania. Później próbuje nawet [[piec-szans|przetłumaczyć gdakanie]]. W tym drugim wypadku sam zastrzega, że może się mylić.
 }}
+
+## Ile mieści się w sylabie
+
+{{opracowanie
+[[gregor|Gregor]] zauważa, że [[to-nie-koniec|przekład Dantego]] jest podejrzanie długi w porównaniu z tym, co wydusił z siebie gospodarz. Kierownik odpowiada pytaniem o jedzenie. Nie tłumaczy, czy słyszy poszczególne słowa, czy sam ubiera w zdania to, co zrozumiał.
+}}

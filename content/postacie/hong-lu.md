@@ -124,6 +124,10 @@ Zapytany o stratę, która mogłaby nim wstrząsnąć, nie znajduje odpowiedzi. 
 Na pytanie o doświadczenie w kuchni odpowiada wspomnieniem wielkiej jadalni na drugim piętrze rodzinnego domu. Jako dziecko zakradał się tam, żeby wyprosić słodycze. O gotowaniu nie mówi ani słowa ([[piec-szans|Pięć szans]]).
 }}
 
+{{opracowanie
+Zanim Meursault dobierze się do niego, klaszcze i proponuje zmianę szefa kuchni. Później tak długo zachowuje powagę przy opowieści o ziemniakach spadających z drzewa, że Heathcliff musi poczekać na wyjaśnienie, że to żart ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie
