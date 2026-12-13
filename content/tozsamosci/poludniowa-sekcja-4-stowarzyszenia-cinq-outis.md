@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: poludniowa-sekcja-4-stowarzyszenia-cinq-outis
 tytul: Południowa Sekcja 4 Stowarzyszenia Cinq
 grzesznik: outis
-frakcje: [stowarzyszenie-cinq, limbus-company]
+frakcje: [stowarzyszenie-cinq]
 kolejnosc: 35
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-12-201-poludniowa-sekcja-4-stowarzyszenia-cinq-outis-tozsamosc.md

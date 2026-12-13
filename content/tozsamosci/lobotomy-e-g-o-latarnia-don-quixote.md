@@ -7,7 +7,7 @@ frakcje: [lobotomy-corporation]
 kolejnosc: 3
 przypisanie: "Walpurgisnacht - II"
 zapis: rozgrywka/zapisy/2026-12-12-215-lobotomy-e-g-o-latarnia-don-quixote-tozsamosc.md
-streszczenie: "W piętnastym dniu dziennika Don Quixote szuka uciekiniera. Zamiast alarmu ma pustą izolatkę i zgłoszenia o zaginięciach."
+streszczenie: "Don Quixote z Zespołu Szkoleniowego szuka Latarni, przydzielonej jej Anomalii. Zamiast alarmu ma pustą izolatkę i zgłoszenia o zaginięciach."
 pojecia: [tozsamosci, anomalie, ego]
 utworzono: 2026-12-12
 ---
@@ -15,7 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[don-quixote|Don Quixote]] z Zespołu Szkoleniowego [[lobotomy-corporation|Lobotomy Corporation]] oferuje Dantemu schronienie za swoimi plecami. Według szefowej zespołu, Outis, ma szczególny talent do roli przynęty. O pochwałę zabiega też u pani Hod. Na obiad sama nie ma ochoty, ale małe ząbki przy niej wciąż się wiercą.
+[[don-quixote|Don Quixote]] pracuje w Zespole Szkoleniowym [[lobotomy-corporation|Lobotomy Corporation]]. W dzienniku przedstawia się jako opiekunka [[latarnia|Latarni]], Anomalii O-04-84. Latarnia to także nazwa jej sprzętu [[ego|E.G.O]].
+}}
+
+{{opracowanie
+„Przeto gdy grozi niebezpieczeństwo, chowaj się za mną.” Taką radę daje Kierownikowi. Według szefowej zespołu, Outis, ma szczególny talent do roli przynęty. O pochwałę zabiega też u pani Hod. Na obiad sama nie ma ochoty, ale małe ząbki przy niej wciąż się wiercą.
 }}
 
 {{opracowanie
@@ -35,7 +39,7 @@ Czyż nie teraz właśnie najpiękniej świeci latarnia?
 :::
 }}
 
-### Rozmowy z Dantem
+### Rozmowy z Kierownikiem
 
 {{dostawa
 :::zapis
@@ -114,7 +118,7 @@ Na tym kończę dzisiejszy dziennik!
 }}
 
 {{opracowanie
-Cztery dni po przydziale do zespołu Don Quixote wciąż poprawia samą siebie. Gdy pisze o [[latarnia|Latarni]], numer zastępuje słowem „panicz”. Gdy pisze o Outis, robi odwrotnie. Zamiast imienia ma być stanowisko. Nawet w prywatnym dzienniku pilnuje, żeby do Anomalii odnosić się jak do przyjaciela, a do koleżanki jak do przełożonej.
+Cztery dni po przydziale do zespołu Don Quixote wciąż poprawia samą siebie. Gdy pisze o [[latarnia|Latarni]], numer zastępuje słowem „panicz”. Gdy pisze o Outis, robi odwrotnie. Zamiast imienia ma być stanowisko. Nawet w prywatnym dzienniku pilnuje, żeby do Anomalii odnosić się jak do przyjaciela, a do Outis jak do przełożonej. Do przyjaciół zalicza też panicza Kosmosa, którym dawniej się opiekowała.
 }}
 
 {{model pewnosc=70 pytanie="Co się dzieje z nowicjuszami, których Don Quixote widuje tylko raz?"

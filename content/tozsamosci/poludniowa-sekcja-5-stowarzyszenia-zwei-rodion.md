@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: poludniowa-sekcja-5-stowarzyszenia-zwei-rodion
 tytul: Południowa Sekcja 5 Stowarzyszenia Zwei
 grzesznik: rodion
-frakcje: [stowarzyszenie-zwei, limbus-company]
+frakcje: [stowarzyszenie-zwei]
 kolejnosc: 33
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-12-195-poludniowa-sekcja-5-stowarzyszenia-zwei-rodion-tozsamosc.md

@@ -190,6 +190,9 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
     && [...(s.frakcje ?? [])].includes('limbus-company'));
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
+  assert.deepEqual(lcb.filter((slug) => !slug.startsWith('lcb-grzesznik-')).sort(), [
+    'zastepca-kierownika-lccb-ishmael', 'zastepca-kierownika-lccb-ryoshu',
+  ], 'organizacja dotyczy Tożsamości, nie zatrudnienia Grzesznika w autobusie');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
   assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
@@ -245,20 +248,21 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
-  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]').sort(),
-    ['fikser-biura-trzonowiec-yi-sang', 'fikser-stoczni-trzonowiec-sinclair', 'fikser-warsztatu-rozany-klucz-meursault'].sort(),
-    'Season 2: Reminiscence [Special Attendance Check Event] — trzy Tożsamości');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
+    ['fikser-biura-trzonowiec-yi-sang']);
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
+  assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence'),
+    ['fikser-warsztatu-rozany-klucz-meursault']);
+  assert.deepEqual(slugi('frakcje=r-p-m'), ['pomoc-kuchenna-r-p-m-gregor']);
 
-  // Nazwa przypisania jest dosłowna (ADR 0039), ale nie dowolna: literówka tworzy nową grupę,
-  // a testy list nie zauważą jej, dopóki nie sprawdzą każdej grupy osobno. Dlatego zbiór nazw
-  // jest zamknięty na to, co podaje katalog. S.E.A i zwykła pula sezonowa to osobne wydarzenia
-  // tego samego sezonu — jeśli dojdą, dopisz je tutaj świadomie, nie przez przeoczenie.
+  // Osobne pule sezonowe i wydarzenia zachowują dosłowne nazwy z katalogu (ADR 0039).
   const znanePrzypisania = new Set([
     'Standard',
     'Walpurgisnacht - II',
     'Season 1: Orientation',
     "Season 1: Orientation [Hell's Chicken]",
-
+    'Season 2: Reminiscence',
+    'Season 2: Reminiscence [S.E.A]',
     'Season 2: Reminiscence [Special Attendance Check Event]',
     'Season 3: Bon Voyage',
   ]);

@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: maly-mlot-n-corp-heathcliff
 tytul: Mały Młot N Corp.
 grzesznik: heathcliff
-frakcje: [n-corp, limbus-company]
+frakcje: [n-corp]
 kolejnosc: 31
 przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-11-188-maly-mlot-n-corp-heathcliff-tozsamosc.md

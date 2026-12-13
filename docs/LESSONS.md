@@ -316,3 +316,8 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Drugi błąd, ukryty za pierwszym.** Gdy panel otwierało samo `:hover`, klik w przycisk **nie mógł go zamknąć**: kursor stał nad grupą, więc `:hover` trzymał panel widoczny mimo usunięcia klasy. Naprawa: `:not(.zamknieta):hover` i `:not(.zamknieta):focus-within` — świadome zamknięcie ma pierwszeństwo, a `zamknieta` zdejmuje `mouseout` po opuszczeniu grupy.
 - **Trzeci błąd przy okazji.** Nasłuchy `document.addEventListener` dopinane w funkcji odświeżania mnożyły się z każdą nawigacją. Delegacja zdarzeń należy do jednorazowej inicjalizacji, nigdy do pętli renderowania.
 - **Wniosek:** przy każdym menu rozwijanym sprawdź trzy rzeczy — czy między przyciskiem a panelem nie ma martwej szczeliny, czy zamknięcie klikiem wygrywa z `:hover`/`:focus-within` i czy nasłuchy nie są dopinane w pętli.
+
+## 2.38. Organizacja i rozmówca Tożsamości (2026-12-12)
+
+- Filtr organizacji wskazuje miejsce pracy tej wersji postaci. Sprawdź podpisy mówiących, przedstawienie się i tagi. Gdy brakuje karty organizacji, dodaj ją zamiast przypisywać Fiksera do Limbus Company. Sprawdź też dosłowną nazwę sezonu, nie kopiuj wydarzenia z sąsiedniej karty.
+- Rozdzielaj wypowiedzi od historii. Sam zwrot „Kierowniku” nie podaje imienia ani nie umieszcza słuchacza w zdarzeniach z dziennika. Nazwa E.G.O może powtarzać nazwę Anomalii. O tym, kto się kim opiekuje, mówi tekst dziennika.

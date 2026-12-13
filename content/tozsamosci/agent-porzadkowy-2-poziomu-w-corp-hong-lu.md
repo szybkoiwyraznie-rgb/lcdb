@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: agent-porzadkowy-2-poziomu-w-corp-hong-lu
 tytul: Agent porządkowy 2. poziomu W Corp.
 grzesznik: hong-lu
-frakcje: [w-corp, limbus-company]
+frakcje: [w-corp]
 kolejnosc: 30
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-11-184-agent-porzadkowy-2-poziomu-w-corp-hong-lu-tozsamosc.md

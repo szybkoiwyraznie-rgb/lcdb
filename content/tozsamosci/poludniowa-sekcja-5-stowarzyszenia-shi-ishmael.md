@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: poludniowa-sekcja-5-stowarzyszenia-shi-ishmael
 tytul: Południowa Sekcja 5 Stowarzyszenia Shi
 grzesznik: ishmael
-frakcje: [stowarzyszenie-shi, limbus-company]
+frakcje: [stowarzyszenie-shi]
 kolejnosc: 32
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-12-191-poludniowa-sekcja-5-stowarzyszenia-shi-ishmael-tozsamosc.md

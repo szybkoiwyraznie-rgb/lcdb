@@ -35,7 +35,7 @@ Jeśli nie lubi pan ciemności, mogę rozjaśnić otoczenie. Mój płomień jest
 :::
 }}
 
-### Rozmowy z Dantem
+### Rozmowy z Kierownikiem
 
 {{dostawa
 :::zapis
@@ -103,5 +103,5 @@ Uczniowi najpierw podaje rękę, dopiero potem udziela lekcji. Gdy nowicjusz nad
 }}
 
 {{model pewnosc=70 pytanie="Co Meursault rozumie przez właściwą porę?"
-Dantemu obiecuje, że kiedy nadejdzie pora, znajdą [[zlote-galezie|Złotą Gałąź]], a pamięć wróci w naturalnym momencie. Nowicjuszowi tłumaczy jednak, że sam upływ czasu nie wystarczy. „Żaden płomień nie wznieca się sam.” Może dlatego własne miejsce w Sekcji 6 przyjmuje tak spokojnie, a mimo to wciąż chce ćwiczyć.
+Kierownikowi mówi, że kiedy nadejdzie pora, znajdą [[zlote-galezie|Złotą Gałąź]], a pamięć wróci w naturalnym momencie. Nowicjuszowi tłumaczy jednak, że sam upływ czasu nie wystarczy. „Żaden płomień nie wznieca się sam.” Może dlatego własne miejsce w Sekcji 6 przyjmuje tak spokojnie, a mimo to wciąż chce ćwiczyć.
 }}

@@ -3,7 +3,7 @@ typ: tozsamosc
 slug: pomoc-kuchenna-r-p-m-gregor
 tytul: Pomoc kuchenna R.P.M.
 grzesznik: gregor
-frakcje: [limbus-company]
+frakcje: [r-p-m]
 kolejnosc: 36
 przypisanie: "Season 1: Orientation [Hell's Chicken]"
 zapis: rozgrywka/zapisy/2026-12-12-205-pomoc-kuchenna-r-p-m-gregor-tozsamosc.md

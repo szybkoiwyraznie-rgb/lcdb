@@ -9,6 +9,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { wczytajStrony, wczytajZapisy } from '../tools/content-loader.mjs';
 import { zbudujDane } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
@@ -87,6 +88,18 @@ test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istni
         );
       }
     }
+  }
+});
+
+test('Tożsamości zachowują dosłowne przypisanie z samodzielnego wpisu katalogu', () => {
+  const zapisy = wczytajZapisy({ root: ROOT });
+  for (const t of wczytajStrony({ root: ROOT })) {
+    if (t.typ !== 'tozsamosc') continue;
+    const zapis = zapisy.get(t.zapis) ?? '';
+    // Starsze zestawienia zbiorcze nie mają osobnego wiersza pod nagłówkiem pliku.
+    const nazwa = zapis.match(/^### [^\n]+\r?\n(Standard|Season [^\r\n]+|Walpurgisnacht [^\r\n]+)\r?\n/)?.[1];
+    if (t.slug === 'fikser-warsztatu-rozany-klucz-meursault') assert.equal(nazwa, 'Season 2: Reminiscence');
+    if (nazwa) assert.equal(t.przypisanie, nazwa, t.slug);
   }
 });
 

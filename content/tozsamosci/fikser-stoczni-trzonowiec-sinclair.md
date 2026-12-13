@@ -3,9 +3,9 @@ typ: tozsamosc
 slug: fikser-stoczni-trzonowiec-sinclair
 tytul: Fikser Stoczni Trzonowiec
 grzesznik: sinclair
-frakcje: [biuro-trzonowiec, limbus-company]
+frakcje: [biuro-trzonowiec]
 kolejnosc: 34
-przypisanie: "Season 2: Reminiscence [Special Attendance Check Event]"
+przypisanie: "Season 2: Reminiscence [S.E.A]"
 zapis: rozgrywka/zapisy/2026-12-12-198-fikser-stoczni-trzonowiec-sinclair-tozsamosc.md
 streszczenie: "Sinclair jako Fikser w stoczni Trzonowiec: nocami spawa i przerabia broń, żeby łowić śmieciokraby, a we dnie obsługuje klientów, którzy przychodzą oddać łódź do naprawy. Wszystko robi z jednego powodu — żeby się na coś przydać."
 pojecia: [tozsamosci, fikserzy]
