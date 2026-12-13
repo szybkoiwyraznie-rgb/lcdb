@@ -141,6 +141,10 @@ Objaśnienia przewidują dwie drogi: Grzesznicy „będą mogli sami przejawiać
 Objaśnienia łączą pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[uk-2|U.K. 2]]).
 }}
 
+{{opracowanie
+W zapisku z 984.5.4 Dante zastrzega, że opisuje E.G.O Grzeszników. To oni według niego „przyswajają sobie emocje czy jaźń Anomalii”. Dwa dni wcześniej odróżniał od ich doświadczeń sprzęt pracowników L Corp. [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote z Zespołu Szkoleniowego]] daje powód, żeby porównać oba przypadki. Gdy opowiada o [[latarnia|Latarni]], to Anomalia wabi i połyka. Gdy walczy, tak samo mówi o sobie. Z jej dziennika nie dowiemy się, czy sama odczuwa tę zmianę tak jak Grzesznicy.
+}}
+
 ## Korozja
 
 {{opracowanie

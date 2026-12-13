@@ -26,6 +26,12 @@ utworzono: 2026-12-12
 Ochrupię waćpana! i Błyskająca przynęta ściągają na nią uwagę. Za zawołaniem Wiru-wiru, mniam-mniam! idą kolejne ukąszenia. Osłaniają ją Szczękające zęby. Gdy prowokuje przeciwników, Chrup-chrup, mniam daje jej przewagę w starciu. Lśni latarenka pomaga odzyskać siły towarzyszowi, który najskuteczniej ściąga na siebie wrogów.
 }}
 
+{{model pewnosc=80 pytanie="W jakim sensie Don Quixote jest uosobieniem Latarni?"
+W dzienniku [[latarnia|Latarnia]] kusi przechodniów kwiatem i według Don Quixote połyka nowicjuszy. W walce to ona woła: „Ja! Będę przednią przynętą!” Błyskającą przynętą ściąga na siebie uwagę, a po zwycięstwie chwali się: „Wszak połknęłam ich czysto!” Odwraca przy tym los zwabionych. Kogoś, kto stanie za jej plecami, chce ocalić.
+
+Najdalej idzie pytanie: „Czy ja… zawsze świeciłam…” Don Quixote mówi już o świetle jak o właściwości własnego ciała. Być może wraz ze sprzętem [[ego|E.G.O]] przejmuje coś z zachowania podopiecznego. A jednak przy obiedzie wciąż odróżnia swój apetyt od apetytu małych ząbków. Sama nie jest głodna. One się wiercą.
+}}
+
 ## Słowa
 
 ### Powitania
