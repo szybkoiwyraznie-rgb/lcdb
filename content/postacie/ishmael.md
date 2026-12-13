@@ -217,6 +217,10 @@ W etapie 3-16 Ishmael przejmuje planowanie po walce: „Jeśli będziemy się po
 Najpierw po krzykach uciekających poznaje, ile warte jest przypuszczenie Sinclaira o maskotkach. Potem jako jedyna upomina się o cel wyprawy. Na zgodę Faust reaguje takim niedowierzaniem, że Gregor zauważa, jak mocno ściska buławę. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Za młodu na statku najadła się konserw do obrzydzenia. Kiedy Gregor zapewnia, że zawsze dobrze się rozumieli, Ishmael nie potrafi spojrzeć mu w oczy. Powoli przechodzi do Ryōshū. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

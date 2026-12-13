@@ -218,7 +218,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 25, 'dwadzieścia pięć Tożsamości z podstawy');
+  assert.equal(standard.length, 26, 'dwadzieścia sześć Tożsamości z podstawy');
+  assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
+    'agent-porzadkowy-2-poziomu-w-corp-faust', 'agent-porzadkowy-2-poziomu-w-corp-hong-lu',
+  ], 'dwie odrębne Tożsamości o tym samym tytule w W Corp.');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-dieci&przypisanie=Standard'),
     ['poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang'], 'Yi Sang z Dieci należy do podstawy, nie do wydarzenia');
 
@@ -273,6 +276,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
+  assert.equal((sekcje[4].match(/#\/przeciwnik\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'trzy odmiany Bongiego mają jedną kartę');
   for (const rodzaj of ['skolowany', 'zagubiony', 'oszolomiony', 'oslupialy']) {
     assert.ok(sekcje[4].includes(`${rodzaj}-ochroniarz-punktu-kontrolnego-k-corp`), `Intervallo I: ${rodzaj}`);
   }

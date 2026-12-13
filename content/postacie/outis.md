@@ -153,6 +153,10 @@ Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej str
 Samjo wspomina, jak Grzesznicy śmiali się z konającego towarzysza. Outis z dumą odpowiada, że nie oszczędza się nawet swoich, jeśli przeszkadzają. Dante słyszy w słowach Samjo coś zupełnie innego niż pochwałę. ([[dwie-smazalnie|Dwie smażalnie]]).
 }}
 
+{{opracowanie
+Uderzeniami próbuje przywrócić Heathcliffowi przytomność. Potem ciągnie za kurzą głowę, przekonana, że w razie czego Kierownik naprawi szkody. Nie czeka, aż Dante skończy protestować. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
 ## Relacje
 
 {{opracowanie

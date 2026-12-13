@@ -250,6 +250,10 @@ W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair
 Przygląda się obcemu, który ściągnął na nich kurogłowych, po czym schował się właśnie za nim. Później dostrzega, że Yi Sang drgnął, choć pośród protestów i rozmów o jedzeniu nikt inny o to nie pyta. ([[kamien-samjo|Kamień Samjo]]).
 }}
 
+{{opracowanie
+Rozszyfrowuje P.W. i dostaje od Ryōshū potwierdzenie. Zaraz potem przychodzi mu do głowy pytanie, którego wolałby nie sprawdzać na sobie. Czy nakręcając zegar dla Heathcliffa, przejąłby też kurzą głowę? ([[kurza-glowa-heathcliffa|Kurza głowa Heathcliffa]]).
+}}
+
 ## Relacje
 
 {{opracowanie

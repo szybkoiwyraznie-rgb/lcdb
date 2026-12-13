@@ -4,7 +4,7 @@ slug: osobliwosc
 tytul: Osobliwość
 rodzaj: osobliwosc
 postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, rodion]
-frakcje: [lobotomy-corporation, k-corp]
+frakcje: [lobotomy-corporation, k-corp, w-corp]
 tagi: [miasto, energia, canto-iii]
 utworzono: 2026-11-28
 ---
@@ -75,4 +75,10 @@ Zapiska domyka definicję, która w karcie wisiała od Canto I: Osobliwość to 
 
 {{opracowanie
 Ostatnie zdanie jest najlepsze: „…Chwila, to moja głowa też jest Osobliwością?”. Dante po raz pierwszy łączy dwa fakty, które znał osobno — że Osobliwość jest technologią Skrzydła i że jego własna głowa nie działa jak nic, co zna. Odpowiedzi nie ma; Faust mówi tylko, że „w moim obecnym stanie nie ma potrzeby na siłę tego rozumieć” ([[zegarowa-glowa|Zegarowa głowa]]; [[faust|Faust]]).
+}}
+
+## Zakup cudzej technologii
+
+{{opracowanie
+Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która nie zdołała zostać Skrzydłem, miała Osobliwość wartą kupienia. [[w-corp|W Corp.]] nabyło ją tanio. Faust rozważa również możliwość przywracania wcześniej zapisanego stanu, ale w tej sprawie opiera się na pogłoskach.
 }}

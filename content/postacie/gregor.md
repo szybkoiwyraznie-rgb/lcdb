@@ -252,6 +252,10 @@ W finale Canto siedzi w autobusie, który „na siłę” udaje wesoły, i czepi
 Chce przeczekać zamieszanie, dopóki kurogłowi zostawiają ich w spokoju. Nieznajomy zgadza się z nim i podnosi kamień. Po walce wystarczy, że nazwie Gregora kolegą okularnikiem, by ten zamiast żądać wyjaśnień zaczął go przepraszać. ([[kamien-samjo|Kamień Samjo]]).
 }}
 
+{{opracowanie
+Do gotowania zgłasza się z wojennym doświadczeniem. Pamięta płaczących ze wzruszenia żołnierzy. Gdy sam jest bliski łez, przyczyną okazuje się Meursault, który wybrał jego kuchnię wyłącznie dla wyrównania liczebności obu drużyn. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

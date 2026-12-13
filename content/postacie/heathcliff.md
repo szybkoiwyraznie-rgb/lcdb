@@ -184,6 +184,10 @@ W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathclif
 Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z Syndykatu chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Chciał jak najprędzej rozprawić się z kurami. Po odzyskaniu przytomności czuje w ustach bulion i mówi „nas”, jakby wciąż należał do stada. Z tego splątania zostaje mu w pamięci coś, czego nie powiedział im sąsiad gospodarza. Gospodarz miał zgubić tajny przepis. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
 ## Relacje
 
 {{opracowanie

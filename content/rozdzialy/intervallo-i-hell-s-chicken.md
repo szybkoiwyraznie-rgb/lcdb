@@ -22,3 +22,7 @@ Po powrocie z [[calw|Calw]] Grzesznicy trafiają do śródmieścia Gniazda K Cor
 
 [[ishmael|Ishmael]] przypomina o Złotych Gałęziach. Tym razem jednak [[faust|Faust]] przyjmuje zlecenie w sprawie człowieka, któremu posłuszna jest cała armia surowych kur. Tak zaczyna się spotkanie ze [[znieksztalcenie|Zniekształceniem]].
 }}
+
+{{opracowanie
+W [[bar-u-eunbong|Barze u Eunbong]] Heathcliff odzyskuje twarz, ale jeszcze przez chwilę mówi o kurach tak, jakby do nich należał. Z tego, co usłyszał, Dante układa plan. Zamiast walczyć z właścicielem, spróbują odtworzyć jego [[zaginiony-przepis|tajny przepis]]. Gregor i Ryōshū są zgodni co do jednego: żadne z nich nie odda drugiemu [[kuchnia-przetrwania|kuchni]].
+}}

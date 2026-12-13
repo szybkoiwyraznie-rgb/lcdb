@@ -25,6 +25,10 @@ Człowiek, którego niewyraźnemu mamrotaniu towarzyszy jeden bardzo czytelny ge
 Grzesznicy najpierw słyszą o nim od [[wlasciciel-bodhisattwa-chicken|konkurenta]], dopiero potem widzą go po [[dwie-smazalnie|drugiej stronie ulicy]]. Faust potwierdza przypuszczenie Dantego, że właściciel uległ [[znieksztalcenie|Zniekształceniu]].
 }}
 
+{{opracowanie
+Zanim sam zdąży powiedzieć, co się stało, Heathcliff powtarza strzępy zasłyszanej historii. Kiedy gospodarz zgubił przepis, stracił gości. Dopiero później miał zacząć dziwnie się zachowywać. Nie wiadomo, czy tak samo zapamiętał to sam właściciel. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
 ## Relacje
 
 {{opracowanie

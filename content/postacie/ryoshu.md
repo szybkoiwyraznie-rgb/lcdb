@@ -148,6 +148,10 @@ Walka z ochroną K Corp. jest dla niej nie do zniesienia, bo tnie na darmo: „T
 Na wieść o baseballowych ambicjach nieznajomego proponuje mu własną odmianę tej gry. Jej gniew musi poczekać. Kurogłowi są już przy nich. ([[kamien-samjo|Kamień Samjo]]).
 }}
 
+{{opracowanie
+„Gotowanie… to robienie tego, co każą język i miecz.” Wygłasza to zdanie bez jednego skrótu, ku zdumieniu Sinclaira. Niedługo potem to właśnie jego woła do pomocy w kuchni. Don Quixote na wspomnienie jej sposobu przyrządzania szaszłyka chowa się za Gregorem. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

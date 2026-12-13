@@ -225,6 +225,10 @@ W [[korozja-ego|Korozji E.G.O]] to ona rozpoznaje stan przeciwników i nazywa go
 Od początku zapowiada spotkanie z klientem. Dopiero kiedy przyjmuje zlecenie, wyjaśnia, co widzi po drugiej stronie ulicy. Rozpoznaje [[znieksztalcenie|Zniekształcenie]] i zdradza Dantemu, że firma zatrudnia w [[lcd|LCD]] doradców od podobnych przypadków. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Opisuje wstrząs, po którym człowiek może wypuścić z rąk własne ja. Wie, że trzeba skłonić go do odsłonięcia serca. Pomysł Dantego, żeby odtworzyć przepis, uznaje za bliski odpowiedzi. Kiedy przychodzi do wyboru kucharza, postanawia zaryzykować i staje za Ryōshū. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
 ## Relacje
 
 {{opracowanie

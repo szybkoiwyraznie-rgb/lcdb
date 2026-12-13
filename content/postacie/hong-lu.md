@@ -116,6 +116,10 @@ W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułowa�
 Dostrzega pewną postawę Samjo przy rzucie i wydobywa z niego wspomnienie o dawnym marzeniu. Kiedy słyszy o Zniekształceniu, przyznaje, że nie rozumie wyjaśnienia. Jego pytanie o Anomalie skłania Meursaulta do podania konkretnej różnicy. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Zapytany o stratę, która mogłaby nim wstrząsnąć, nie znajduje odpowiedzi. Jedną sugestię Heathcliffa odrzuca od razu. Nie można było odebrać mu kieszonkowego, bo zawsze mógł wydawać pieniądze, kiedy chciał. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
 ## Relacje
 
 {{opracowanie

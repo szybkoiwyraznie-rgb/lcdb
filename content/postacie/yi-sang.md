@@ -157,6 +157,10 @@ Na alarmie „Code Purple” jako pierwszy rozkłada wezwanie na części: „Th
 Ku zdumieniu Rodion słyszał już o modnej smażalni. Później [[samjo|Samjo]] mówi „Dalekie od ideału.” i Dante zauważa, że Yi Sang drgnął. Na pytanie Kierownika odpowiada tylko pomrukiem. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Pozwala się wybrać. Ryōshū oddaje go Gregorowi, więc Yi Sang trafia do drużyny bez zrobienia choćby kroku. W kuchni przyjmuje pierwszą prośbę Gregora. Ma otworzyć puszkę. ([[kuchnia-przetrwania|Kuchnia przetrwania]]).
+}}
+
 ## Relacje
 
 {{opracowanie

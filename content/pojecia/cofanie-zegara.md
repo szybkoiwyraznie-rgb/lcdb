@@ -62,3 +62,9 @@ Na pytanie [[yi-sang|Yi Sanga]], czy zegar przywróci życie Fikserom, Faust odp
 {{opracowanie
 Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Grzesznicy umierają od trucizny jeden po drugim. Dante mówi: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Hopkins nie wie o tej furtce. Odchodzi w przekonaniu, że Grzesznicy umrą: „Uduszenie to wstyd, więc w raporcie napiszę, że zaginęliście”.
 }}
+
+## Kto ponosi ryzyko
+
+{{opracowanie
+[[kurza-glowa-heathcliffa|Przed barem]] Dante boi się, że nakręcając zegar, sam skończy z kurą na głowie. [[outis|Outis]] tak ufa jego zdolnościom, że gotowa jest zedrzeć Heathcliffowi skórę z twarzy. Dante protestuje. Ostatecznie Heathcliff odzyskuje głos bez pomocy zegara, a pytanie o przeniesienie przemiany pozostaje otwarte.
+}}

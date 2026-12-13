@@ -240,6 +240,10 @@ Budzi się na wpół roztopiony, w ramionach Dantego, który mówi mu, że „to
 Chciałby widzieć w kurogłowych urocze maskotki. Gdy Gregor obwinia o ich gniew pozostawione przez niego skrzydełko, Sinclair ma gotową odpowiedź. Rodion zjadła je do czysta. ([[kamien-samjo|Kamień Samjo]]).
 }}
 
+{{opracowanie
+Nie rozumie potrzeby podziału na drużyny, za to bez trudu rozwija skróty Ryōshū. Po jej groźbie wybiera jej stronę. W kuchni to jemu przypada zadanie podania kury. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

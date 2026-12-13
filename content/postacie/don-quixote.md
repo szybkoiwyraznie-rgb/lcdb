@@ -156,6 +156,10 @@ Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. V
 Nie umie wybrać jednego smaku. Samjo daje jej na wybór całe życie. Po degustacji upomina się o bezpieczeństwo przechodniów, wciąż przeżuwając kurczaka. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Chciała kiedyś przebrać się razem z Heathcliffem za Fikserów Płonącego Zachodu. Teraz obawia się, że z kurzą głową naraziłby się na śmiech. Przy wyborze kucharza przypomina sobie [[szaszlyki-na-pokladzie|szaszłyki w autobusie]]. Blednie, ale tego, co zrobiła wtedy Ryōshū, nie chce opisać. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

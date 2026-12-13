@@ -174,6 +174,10 @@ W etapie 3-6 komentuje bezsensowną walkę jednym zdaniem, które zna z Zaułkó
 Rozpoznaje drogi olej po zapachu, a dożywotni karnet sprawdza dwoma pytaniami. Czy dadzą bez ograniczeń? Czy także na wynos? Potem, gdy Don Quixote z pełnymi ustami upomina się o bezpieczeństwo ludzi, Rodion ściera jej sos z twarzy. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Chwilę po tym, jak Faust mówi o burzeniu muru wokół serca, proponuje Gregorowi postawienie muru między nimi. Staje po stronie Ryōshū i z zapałem wypytuje Ishmael, komu powierzyłaby gotowanie. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

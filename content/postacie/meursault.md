@@ -116,6 +116,10 @@ Notatka Dantego z 984.4.22 przywołuje Meursaulta jako świadka wewnętrznego po
 Potrafi powiedzieć, co odróżnia [[znieksztalcenie|Zniekształcenie]] od Anomalii. Widział to kilka razy. O miejscach ani okolicznościach tych spotkań nie mówi nic. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
+{{opracowanie
+Przechodzi tam, gdzie jest mniej ludzi. Samym tym gestem wzrusza Gregora, który zdążył już przypisać mu zupełnie inne pobudki. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
 ## Relacje
 
 {{opracowanie

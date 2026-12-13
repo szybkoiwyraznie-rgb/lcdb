@@ -1,3 +1,11 @@
+## 2026-12-12 — Przepis, który pamięta kura
+
+[[kurza-glowa-heathcliffa|Heathcliff]] odzyskuje głos i skarży się na smak bulionu. Jeszcze przez chwilę mówi o kurach „nas”. To od niego Dante dowiaduje się o [[zaginiony-przepis|zaginionym przepisie]]. By otworzyć serce właściciela baru, trzeba będzie coś ugotować.
+
+[[dwie-druzyny|Gregor i Ryōshū]] dzielą między siebie Grzeszników. Gdy już przepędzą [[rosolek-a-k-a-bongi|rosołki]], w [[kuchnia-przetrwania|kuchni]] słychać noże, bulgot zupy i skwierczenie papierosów.
+
+W innym świecie [[agent-porzadkowy-2-poziomu-w-corp-faust|Faust]] włącza nagrywanie. Co takiego dzieje się między odjazdem pociągu Warp a chwilą, gdy pasażerowie wysiadają przekonani, że podróż była krótka?
+
 ## 2026-12-12 — Hell’s Chicken: złote udka
 
 W [[intervallo-i-hell-s-chicken|Intervallo I]] [[samjo|Samjo]] trafia [[kamien-samjo|kamieniem]] w kurzą głowę i chowa się za Dantem. Dopiero po walce wręcza wizytówkę. Po obu stronach ulicy stoją [[dwie-smazalnie|dwie smażalnie]]. Jedna przejęła wszystkich gości drugiej. Teraz ulicą rządzą [[surowe-kury|surowe kury]].

@@ -47,3 +47,15 @@ Grzesznicy rozumieją Dantego, ale inni słyszą tylko zegar. W filii Hopkins dz
 {{opracowanie
 Na [[kasyno-poziom-2|drugim poziomie kasyna]] zegarowa głowa przykuje uwagę nawet [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]]: widzi on wskazówki i pyta „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Dla obcych głowa Dantego czyta się więc jak tarcza zegara — z dwiema wskazówkami, których role można od siebie odróżnić ([[ukrece-kark|U.K. — Ukręcę kark]]).
 }}
+
+## Dwie głowy
+
+{{opracowanie
+[[ryoshu|Ryōshū]] kwituje obawę Dantego przed zamianą zegara na kurę krótkim J. D. Dla niej to jeden diabeł. [[kurza-glowa-heathcliffa|Heathcliff]] pod kurzą głową traci jednak własny głos, a Dante pod zegarem nadal mówi do Grzeszników.
+}}
+
+## Porównanie Faust
+
+{{opracowanie
+„Pański zegar nie jest zegarem, tak jak pociąg Warp wcale nie wykonuje warpu.” Tak mówi [[agent-porzadkowy-2-poziomu-w-corp-faust|Faust pracująca w W Corp.]]. Podważa obie nazwy, lecz nie wyjaśnia, czym w takim razie jest głowa Dantego.
+}}
