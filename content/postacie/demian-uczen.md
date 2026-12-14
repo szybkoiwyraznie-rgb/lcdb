@@ -8,7 +8,7 @@ pierwsze_wystapienie: klasa
 miejsca: [calw]
 watki: [inkwizycja-n-corp, gdzie-jest-gwiazda]
 pojecia: [znak, zegarowa-glowa, peryferia]
-konteksty: [demian]
+konteksty: [demian, maly-ksiaze]
 utworzono: 2026-12-12
 ---
 

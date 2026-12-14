@@ -12,7 +12,7 @@ miejsca: [calw]
 frakcje: [limbus-company, lcc, k-corp]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie, gdzie-jest-gwiazda, kim-jest-vergilius, ciezar-winy]
 pojecia: [zlote-galezie, cofanie-zegara, osobliwosc, zegarowa-glowa, fikserzy]
-konteksty: [demian]
+konteksty: [demian, maly-ksiaze]
 sekcje_analizy:
   - "Przybycie Demiana i rozmowa z Dantem → Przybycie Demiana i rozmowa z Dantem"
 tagi: [canto-iii, sinclair, kromer, final, boss, zlota-galez]
@@ -169,4 +169,10 @@ Dante mówi chłopcu, żeby nie pozwolił się spętać własnemu błędowi. Pot
 
 {{opracowanie
 Zniknięcie Kromer widzi także [[dante|Dante]]. Opisuje ruch dłoni Demiana i zniknięcie górnej połowy jej ciała. Dopiero po odejściu chłopca zaczynają topnieć wzgórza. Nie wiemy, jak dokonał tego gestem.
+}}
+
+## Nawiązania literackie i kulturowe
+
+{{model
+W tej rozmowie spotykają się dwie książki. Zdanie o strachu z [[demian|powieści Hessego]] kończy za Demiana Sinclair. Zdanie o patrzeniu sercem z [[maly-ksiaze|Małego Księcia]] powtarza za Dantem Demian. W pierwszym chodzi o to, komu oddaje się nad sobą władzę. W drugim o to, czego nie widzą oczy. Dopiero kiedy Demian mówi o oswajaniu, staje się jasne, o co poprosi Dantego.
 }}

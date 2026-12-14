@@ -26,6 +26,7 @@ interpretacje:
     zmiana: "Kromer tłumaczy zwrot klucza, nie wręczenie monet."
     poprzednio: |
       Scena zaczyna się tam, gdzie poprzednia się urwała, ale stawka jest już inna. Kromer przeszukuje kieszeń płaszcza Sinclaira i zabiera drugą monetę: „No, nadszedł czas. Sinclair. Zabieram drugą monetę… twoją ostatnią szansę”. I od razu mówi, po co dała mu pierwszą: „Sinclair, wiesz, dlaczego tak grzecznie oddałam ci klucz do piwnicy? Otóż nie dlatego, że już znalazłam to miejsce, ani nie dlatego, że dorobiłam sobie klucz. Tylko dlatego, że to ty byłeś moim kluczem” ([[szyb-wentylacyjny|Szyb wentylacyjny]]; [[klasa|Klasa]]).
+konteksty: [maly-ksiaze]
 utworzono: 2026-12-12
 ---
 
@@ -150,4 +151,8 @@ Jej argument jest prosty i dlatego straszny: „Sinclair, tak naprawdę się ba�
 
 {{opracowanie
 Ratuje go nie moc, tylko głos. Dante, który sam się roztapia i wie, że „wiedziałem, że tak skończę: zginę, bawiąc się byle jak w żałosnego Kierownika”, krzyczy „Nie oczami, trzeba patrzeć sercem! Tylko wtedy… zobaczysz to, co najważniejsze”. To odwrócenie zdania Demiana z klasy — tam prawda była o świecie, tu jest o patrzeniu ([[dante|Dante]]; [[demian|Demian]]).
+}}
+
+{{opracowanie
+Ostatnie słowa Dantego zaraz usłyszymy [[przybycie-demiana|po raz drugi]]. Dopiero w ustach chłopca w szaliku rada, żeby patrzeć sercem, połączy się z drugim słowem z [[maly-ksiaze|rozmowy z lisem]]: „oswajać”.
 }}

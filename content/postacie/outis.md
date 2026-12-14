@@ -10,7 +10,7 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [tozsamosci]
-konteksty: [odyseja]
+konteksty: [odyseja, agamemnon]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"

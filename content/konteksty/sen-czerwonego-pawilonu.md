@@ -10,7 +10,7 @@ autor: Cao Xueqin
 rok: "XVIII w. (wydanie drukiem 1791)"
 postacie: [hong-lu, jia-huan]
 tagi: [pierwowzor, grzesznicy]
-zrodla: [https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber]
+zrodla: [https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber, https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/005.md, https://www.gutenberg.org/ebooks/9603]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Młodszy brat"
@@ -113,4 +113,14 @@ W [[punkt-zbiorki|lombardzie]] Hong Lu wspomina młodszego brata, który oszukiw
 
 {{model
 W powieści znamy miejsce Jia Huana wśród dzieci jednego ojca. Hong Lu zostawia nam dwa osobne wspomnienia złośliwości: oszustwo przy zabawie i uwagę o zapachu ubrania. Imię rozmówcy podsuwa skojarzenie z młodszym bratem Baoyu, ale nie wystarcza, by z obu opowieści zrobić jedną.
+}}
+
+## Za bramą złudzeń
+
+{{kwerenda
+W piątym rozdziale Jia Baoyu zasypia. We śnie podąża za przewodniczką do bramy z napisem 太虚幻境. Po bokach widnieją dwa wersy. Pierwszy ostrzega, że gdy fałsz uchodzi za prawdę, prawda także staje się fałszem. Później drogę zagradza chłopcu ciemna woda bez mostu. Przewodniczka woła, żeby zawrócił. Z wody dobiega huk, a stwory wciągają Baoyu w głębinę. Chłopiec woła o ratunek. {{zrodlo tytul="Cao Xueqin, 紅樓夢, rozdz. V, tekst chiński" adres="https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/005.md" data="2026-12-12"}} {{zrodlo tytul="Hung Lou Meng, księga I, rozdz. V, przeł. H. Bencraft Joly, Project Gutenberg 9603" adres="https://www.gutenberg.org/ebooks/9603" data="2026-12-12"}}
+}}
+
+{{model
+„Zajrzyjmy do świata złudzeń”. W [[kraina-zludzen|Krainie Złudzeń]] Hong Lu zaprasza do środka, jakby to on znał drogę. Kiedy woda sięga po Baoyu, chłopiec potrzebuje pomocy. U Hong Lu tonie przeciwnik, a otuchy może nabrać ktoś z towarzyszy. Podobieństwo nazwy i obrazu wody nie wystarcza, żeby rozpoznać w obu opowieściach tę samą krainę.
 }}

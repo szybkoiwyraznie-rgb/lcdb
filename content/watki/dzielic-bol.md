@@ -10,6 +10,7 @@ rozdzialy: [canto-i-nieprzynalezny, canto-iii-unikajacy, canto-iv-niezmienny]
 epizody: [brum-brum, etap-filia-d-02, gniazdo-k-corp, klient-i-galaz]
 pojecia: [cofanie-zegara, protezy, herezja]
 tagi: [bol, czlowieczenstwo]
+konteksty: [agamemnon]
 utworzono: 2026-12-12
 ---
 

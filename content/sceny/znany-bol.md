@@ -14,6 +14,7 @@ frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation]
 watki: [kamery-w-gniezdzie, dzielic-bol]
 pojecia: [anomalie, znieksztalcenie, cofanie-zegara]
 sekcje_analizy: ["Znany ból → Znany ból"]
+konteksty: [agamemnon]
 utworzono: 2026-12-12
 ---
 
@@ -100,4 +101,8 @@ Zaczyna od odłamka, który omal go nie trafił. W jednym zdaniu stawia jednak o
 
 {{opracowanie
 [[zasada-pierwsza|Przy Sinclairze]] Dante liczył, ilu ludzi będzie musiał wskrzesić, jeśli pozwoli, by awantura trwała. Teraz Sinclair pyta o tych, których zegar w ogóle nie przywróci. Właśnie ich zabrakłoby w rachunku Outis.
+}}
+
+{{opracowanie
+Outis nie musi pytać Sinclaira, jak się czuł. Pamięta nawet, kogo wołał. To wspomnienie pozwala zrozumieć, co dla niej może znaczyć [[agamemnon|nauka przez cierpienie]].
 }}

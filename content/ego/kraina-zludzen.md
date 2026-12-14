@@ -9,6 +9,7 @@ streszczenie: "Kraina Złudzeń — podstawowe E.G.O Hong Lu."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]
 tagi: [ego, podstawowe-ego, hong-lu]
+konteksty: [sen-czerwonego-pawilonu]
 utworzono: 2026-12-12
 ---
 
@@ -20,6 +21,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 W Krainie Złudzeń przeciwnik tonie, a Hong Lu odzyskuje spokój. Zmarszczki na wodzie rozchodzą się dalej. Już na początku starcia mogą dodać otuchy temu z towarzyszy, któremu najbardziej jej brakuje.
+}}
+
+{{model
+W [[sen-czerwonego-pawilonu|śnie Jia Baoyu]] chłopiec idzie za przewodniczką. Hong Lu od razu mówi „zajrzyjmy”, jakby sam chciał kogoś poprowadzić. A przecież jego ostatnie słowa nie dotyczą ucieczki w sen. Chce się rzucić właśnie „w ten burzliwy świat”.
 }}
 
 ## Kwestie

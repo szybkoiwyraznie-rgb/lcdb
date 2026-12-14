@@ -9,6 +9,7 @@ streszczenie: "To Páthos Máthos — podstawowe E.G.O Outis."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]
 tagi: [ego, podstawowe-ego, outis]
+konteksty: [agamemnon]
 utworzono: 2026-12-12
 ---
 
@@ -20,6 +21,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Strzał z przyłożenia rozrywa cel. Gdy Outis zabije przeciwnika, jeden z jej towarzyszy może uderzyć mocniej. Taktyczna perfekcja zależy za to od tego, czego uda się uniknąć samej Outis. Im dłużej nikt jej nie trafia, tym groźniejsze są jej ciosy.
+}}
+
+{{model
+[[odyseja|Imię Outis]] przychodzi z opowieści o podróżnym, ale jej E.G.O przypomina słowa innego greckiego poety. Chór z [[agamemnon|Agamemnona]] śpiewa o nauce przez cierpienie. Outis wie, że po kolejnej śmierci zostaje także [[znany-bol|strach przed znanym bólem]].
 }}
 
 ## Kwestie

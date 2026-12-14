@@ -10,7 +10,7 @@ miejsca: [mephistopheles, calw]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, inkwizycja-n-corp]
 pojecia: [enkefalina]
-konteksty: [demian, sublimacja-psychologia]
+konteksty: [demian, sublimacja-psychologia, maly-ksiaze]
 tagi: [grzesznicy, mapa]
 interpretacje:
   - data: "2026-12-12 23:59"

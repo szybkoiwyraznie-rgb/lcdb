@@ -9,6 +9,7 @@ streszczenie: "Gałąź Drzewa Poznania — podstawowe E.G.O Sinclair."
 zapis: rozgrywka/zapisy/2026-12-12-206-ego-podstawowe-ego.md
 pojecia: [ego]
 tagi: [ego, podstawowe-ego, sinclair]
+konteksty: [ksiega-rodzaju]
 utworzono: 2026-12-12
 ---
 
@@ -20,6 +21,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo przywrócić mu równowagę i osłonić go. Niestabilność ujawnia się, kiedy w jednym ciągu ciosów moneta odwraca się na drugą stronę. Sinclair traci wtedy opanowanie, lecz uderza dotkliwiej.
+}}
+
+{{model
+[[ksiega-rodzaju|W ogrodzie]] nie wolno było jeść z drzewa poznania. W [[mozliwosci|pieśni odjazdu]] ktoś jednak sięga po owoc. Sinclair chciałby coś odciąć. Oba gesty zaczynają się od wyciągnięcia ręki, a prowadzą w przeciwne strony.
 }}
 
 ## Kwestie

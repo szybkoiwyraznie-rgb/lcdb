@@ -7,6 +7,7 @@ miejsca: [spustoszone-ulice-k-corp]
 postacie: [dante, sinclair]
 pojecia: [anomalie, lochy-lustra]
 watki: [kamery-w-gniezdzie]
+konteksty: [boska-komedia]
 utworzono: 2026-12-12
 ---
 
@@ -42,4 +43,8 @@ Gdy dronów już nie widać, Grzesznicy mierzą się z samym Bykiem. [[koniec-pe
 
 {{model
 W nazwach ciosów słychać już nie tylko rozpędzone zwierzę. Smutek się przelewa, płacz i krzyk są gorące. Przydomek Łzawiący nasuwa pytanie, czy na ulicę kapią łzy. Sam Dante mówi tylko o barwie płynu.
+}}
+
+{{model
+W [[boska-komedia|Piekle Dantego]] spiżowy byk pożycza głos od cierpiącego człowieka. Z daleka można by pomyśleć, że cierpi sam metal. Tutaj [[niebieskawa-ciecz|Gregor]] słyszy przede wszystkim ludzi, którzy przyszli popatrzeć.
 }}

@@ -21,6 +21,11 @@ tagi: [canto-iii, k-corp, don-quixote]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Rycerz zmienia los skazańców. O losie rodziny za szybą nie mamy podobnej wiadomości. Porównanie wydzielono z opisu powieści."
+    poprzednio: |
+      W *Don Kichocie* Cervantesa błędny rycerz uwalnia skazańców prowadzonych na galery, bo wierzy, że „bronić pokrzywdzonych” każe mu prawo rycerskie — a uwolnieni, zapytani, czy wdzięczność każe im stanąć po jego stronie, odpowiadają kamieniami. Scena na punkcie kontrolnym powtarza ten układ co do gestu: [[don-quixote|Don Quixote]] chce „słabym wolność przynieść”, a jej wystąpienie ściąga na drużynę alarm i uzbrojonych ludzi. Tak jak w powieści, rycerska mowa nie zmienia niczyjego losu, tylko odmienia los mówiącego. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-07"}} ([[don-kichot|Don Kichot]])
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
     zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
     pewnosc_poprzedniego: 70
     pewnosc: 55
@@ -37,6 +42,7 @@ interpretacje:
     zmiana: "Rodion nie wiąże tej odprawy ze swoim dzieciństwem."
     poprzednio: |
       Ściana dzieli halę odpraw na pół, a za nią [[rodion|Rodion]] rozpoznaje to, co zna z własnego dzieciństwa: „mówiąc po ludzku, to strefa dla ludzi z Zaułków”. Tłum siedzi na podłodze od godzin, pilnuje go „trzy razy więcej” strażników niż przed szybą, a przewodnik odpowiada na to zdaniem, które zamyka rozmowę: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” Rodion wiąże z tym miejsce, w którym [[kontrola|Kontrola]] się zaczęła — napad na autobus: „Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” ([[zaulki|Zaułki]]; [[gniazda|Gniazda]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+konteksty: [don-kichot]
 utworzono: 2026-12-07
 ---
 
@@ -231,7 +237,11 @@ Don Quixote odpowiada nie tak, jak kazał przewodnik: „Przybyłam, by słabym 
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-W *Don Kichocie* Cervantesa błędny rycerz uwalnia skazańców prowadzonych na galery, bo wierzy, że „bronić pokrzywdzonych” każe mu prawo rycerskie — a uwolnieni, zapytani, czy wdzięczność każe im stanąć po jego stronie, odpowiadają kamieniami. Scena na punkcie kontrolnym powtarza ten układ co do gestu: [[don-quixote|Don Quixote]] chce „słabym wolność przynieść”, a jej wystąpienie ściąga na drużynę alarm i uzbrojonych ludzi. Tak jak w powieści, rycerska mowa nie zmienia niczyjego losu, tylko odmienia los mówiącego. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-07"}} ([[don-kichot|Don Kichot]])
+W powieści Cervantesa strażnik pozwala Don Kichotowi wypytać samych skazańców, dlaczego idą na galery. Rycerz prosi eskortę o zdjęcie kajdan, a po odmowie sam przystępuje do działania. Ludziom udaje się uwolnić. {{zrodlo tytul="Miguel de Cervantes, Don Kichot, część I, rozdz. XXII, przeł. John Ormsby" adres="https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby" data="2026-12-12"}}
+}}
+
+{{model
+[[don-kichot|Rycerz]] może porozmawiać z ludźmi, którym chce pomóc. Don Quixote od ojca i dziecka oddziela szyba. Odpowiedzieć może jej tylko urzędnik, a ten znowu pyta, po co przyjechała. W chwili alarmu wciąż nie wiemy nawet, za co zatrzymano ojca.
 }}
 
 {{opracowanie

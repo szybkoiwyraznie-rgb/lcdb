@@ -11,10 +11,15 @@ postacie: [dante, vergilius, faust, charon, ishmael, rodion, yi-sang, outis, gre
 frakcje: [szczury]
 miejsca: [mephistopheles, ciemny-las]
 watki: [czego-laknie-mephistopheles, kim-jest-vergilius, skarb-u-kresu-piekla, kim-sa-przybysze-z-autobusu]
-konteksty: [statek-tezeusza, lustro-yi-sanga, boska-komedia]
+konteksty: [statek-tezeusza, lustro-yi-sanga, boska-komedia, ksiega-rodzaju]
 pojecia: [lustro, tozsamosci, kontrakt-z-dantem]
 tagi: [lustro, tozsamosc, przewodnik, pieklo]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń odjazdu"
+    zmiana: "W 206 wraca obraz gałęzi. Oddzielono nawiązanie do Rdz 2–3 od pytania, kto śpiewa."
+    poprzednio: |
+      „Zakazany owoc” to obraz z Księgi Rodzaju: owoc z drzewa poznania dobra i zła, którego zjedzenie wygnało pierwszych ludzi z raju.
   - data: "2026-12-12 23:59"
     fragment: "Pieśń odjazdu"
     zmiana: "W odróżnieniu od pieśni końcowej tu zmienia się liczba mówiących. Wskrzeszanie nie jest w autobusie wzajemne."
@@ -94,5 +99,5 @@ Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe je
 }}
 
 {{model
-„Zakazany owoc” to obraz z Księgi Rodzaju: owoc z drzewa poznania dobra i zła, którego zjedzenie wygnało pierwszych ludzi z raju.
+„Z wyciągniętej gałęzi ukradłem coś”. Dwa wersy dalej dowiadujemy się, co z niej zniknęło. Zakaz przypomina [[ksiega-rodzaju|ogród z Księgi Rodzaju]], gałąź wraca w nazwie [[galaz-drzewa-poznania|E.G.O Sinclaira]]. Nie wiadomo, kto w pieśni mówi „ukradłem”.
 }}

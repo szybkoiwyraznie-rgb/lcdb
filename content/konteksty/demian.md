@@ -128,6 +128,10 @@ Po lekcji o Kainie Max Demian proponuje Emilowi, by zaczął od strachu ludzi pr
 Demian z książki próbuje sobie wyobrazić, jaką twarz trzeba mieć, żeby ludzie opowiadali o znamieniu. Sinclair z Calw ma przed sobą twarz kolegi i zastanawia się, czy cokolwiek na niej zobaczył.
 }}
 
+{{model
+Jeden szczegół łatwo przypisać najstarszej opowieści. W [[ksiega-rodzaju|Księdze Rodzaju]] czytamy, przed czym znak ma chronić Kaina. O tym, gdzie go widać, rozmawiają dopiero chłopcy u Hessego.
+}}
+
 ## Demian w Calw
 
 {{opracowanie
@@ -182,4 +186,10 @@ Na kartce znalezionej w książce Emil czyta o ptaku, który wydobywa się z jaj
 
 {{opracowanie
 „Sinclair. Twój świat pękł”. Na uliczce brzmi to jak opis tego, co chłopca już spotkało. Dopiero kiedy Sinclair traci przytomność, [[demian-uczen|Demian]] mówi [[dante|Dantemu]], że skorupkę trzeba rozbić samemu. Te słowa słyszy więc człowiek, któremu za chwilę powierzy opiekę nad Sinclairem.
+}}
+
+## Co słyszy Dante
+
+{{model
+[[przybycie-demiana|Przy ołtarzu]] Demian łączy strach z władzą, a zaraz potem zaczyna mówić o oswajaniu. Pierwszą myśl odnajdziemy w rozmowie Maxa i Emila o Kromerze. Za drugą trzeba pójść do [[maly-ksiaze|innej książki]], w której nauczycielem chłopca jest lis.
 }}

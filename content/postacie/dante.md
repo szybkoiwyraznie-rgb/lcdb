@@ -9,7 +9,7 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 dzielnica: dystrykt-4
 miejsca: [ciemny-las, mephistopheles, filie-l-corp]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
-konteksty: [boska-komedia]
+konteksty: [boska-komedia, maly-ksiaze]
 pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, enkefalina, zlote-galezie, ego]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]

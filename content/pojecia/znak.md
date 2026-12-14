@@ -7,7 +7,7 @@ postacie: [sonya, rodion, sinclair, dante, demian-uczen]
 frakcje: [jurodiwi, n-corp]
 watki: [skarb-u-kresu-piekla]
 tagi: [canto-ii]
-konteksty: [demian]
+konteksty: [demian, ksiega-rodzaju]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Opis"

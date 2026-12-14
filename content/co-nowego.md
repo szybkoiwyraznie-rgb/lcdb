@@ -1,3 +1,7 @@
+## 2026-12-12 — Kto kogo oswaja?
+
+W Calw [[maly-ksiaze|sekret lisa]] przechodzi z ust Dantego do ust Demiana. Na ulicach Gniazda [[outis|Outis]] pamięta, co krzyczał umierający Sinclair. Jej słowa o znanym bólu brzmią jak odpowiedź chórowi z [[agamemnon|Agamemnona]]. A skąd wśród wrzasków gapiów wziął się [[boska-komedia|głos spiżowego byka]]?
+
 ## 2026-12-12 — Kto mówi „dla siebie”?
 
 W [[zbrodnia-i-kara|powieści]] Rodion mówi Soni, że zabił dla siebie. W [[wyznanie-rodion|lodowym zamku]] to Sonya mówi tak do Rodii. Także [[przemiana|jabłko Gregora]], [[demian|strach Sinclaira]] i [[boska-komedia|gwiazda Dantego]] inaczej wyglądają, gdy posłuchać, kto o nich opowiada.

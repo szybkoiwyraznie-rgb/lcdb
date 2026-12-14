@@ -4,10 +4,10 @@ slug: boska-komedia
 tytul: Boska komedia
 tytul_en: Divina Commedia
 rodzaj: poemat
-dzielo: "Boska komedia — Piekło (pieśni I, III, IV, XV i XXX)"
+dzielo: "Boska komedia — Piekło (pieśni I, III, IV, XV, XXVII i XXX)"
 autor: Dante Alighieri
 rok: "ok. 1304–1321"
-postacie: [dante, faust, pantera, lew, wilk, charon, vergilius, rodion, sonya]
+postacie: [dante, faust, pantera, lew, wilk, charon, vergilius, rodion, sonya, gregor]
 frakcje: [limbus-company]
 miejsca: [ciemny-las, mephistopheles]
 pojecia: [kontrakt-z-dantem]
@@ -118,6 +118,16 @@ Brunetto Latini mówi wędrowcowi, że jeśli pójdzie za swoją gwiazdą, nie c
 
 {{opracowanie
 [[pantera|Pantera]] też pyta o [[gdzie-jest-gwiazda|gwiazdę]]. Jemu przydałaby się odpowiedź na pytanie „gdzie”. Faust wystarcza, że Dante potrafi powtórzyć za nią, co ma zrobić.
+}}
+
+## Głos byka (Piekło, pieśń XXVII)
+
+{{kwerenda
+Z płomienia dobiega zrazu niewyraźny dźwięk. Dante porównuje go do ryku sycylijskiego byka. Choć byk był ze spiżu, w głosie cierpiącego człowieka tak wyraźnie słychać było ból, że zdawało się, iż to sam byk cierpi. Dopiero po tym porównaniu z płomienia dochodzą zrozumiałe słowa. {{zrodlo tytul="Dante Alighieri, Piekło XXVII, 4–18, przeł. H. W. Longfellow" adres="https://standardebooks.org/ebooks/dante-alighieri/the-divine-comedy/henry-wadsworth-longfellow" data="2026-12-12"}}
+}}
+
+{{model
+[[spizowy-byk-lzawiacy|Spiżowy Byk]] na ulicy Gniazda nosi przydomek „Łzawiący”. „Gorący krzyk”, „Gorący płacz”, „Przelewający się smutek”. Nazwy podpowiadają, że to zwierzę cierpi. Ale kiedy [[niebieskawa-ciecz|Gregor]] próbuje uchwycić, co tym razem jest inaczej, mówi o wrzasku gapiów. Znów trudno oddzielić głos byka od ludzkich głosów.
 }}
 
 ## Przewodnik, który się sprzeciwia (Piekło, pieśń XXX)
