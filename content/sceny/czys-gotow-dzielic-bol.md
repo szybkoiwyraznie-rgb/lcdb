@@ -21,6 +21,14 @@ sekcje_analizy:
   - "Drzwi i gwiazdy → Drzwi widzi tylko pan"
   - "Za drzwiami → Czerwone drzwi"
 tagi: [autobus, bol, zegar, galaz]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Głosy po obrocie zegara wskazują troje zabitych. Nie widzimy kolejnych ciosów."
+    pewnosc_poprzedniego: 70
+    pewnosc: 85
+    poprzednio: |
+      Narracja liczy troje zabitych, ale ich nie wymienia. Po wskrzeszeniu pierwsi odzywają się Heathcliff i Ishmael. Ryōshū pyta Heathcliffa, „jak to jest, kiedy łeb ci odetną, a potem przyrośnie”, a ten od razu idzie w jej stronę. To ona ucięła mu głowę i pewnie zabiła też Ishmael. Trzecią ofiarą byłaby sama Ryōshū, na którą rzuciła się Don Quixote. Wtedy w czwórce sprzątaczy wyznaczonej przez Vergiliusa są troje zabitych i Don Quixote, która zabiła. Opowieść nie mówi tego jednak wprost.
 utworzono: 2026-11-28
 ---
 
@@ -198,8 +206,8 @@ Dante zaczepia [[gregor|Gregora]], pierwszego Grzesznika, na którego padł wzro
 Od uwag [[heathcliff|Heathcliffa]] o gadulstwie Don Quixote zaczyna się kłótnia z [[ishmael|Ishmael]]. Dante zastanawia się, czy to „pora, by okazać powagę Kierownika”, ale zdąży powiedzieć tylko „Moi drodzy, nadmierne emocje…”. [[ryoshu|Ryōshū]] ucisza oboje po swojemu („Kark skręcić - ucichną”), a Don Quixote rzuca się na nią, by wymierzyć „sprawiedliwość”. Krew chlapie na ubranie [[rodion|Rodion]], która martwi się tylko o pranie. Dante podsumowuje: „Nie dotarliśmy jeszcze do celu, a już troje nie żyje. I to z rąk swoich”. Vergilius traktuje to jak wybryk: „Wy czworo. W tym miesiącu sprzątacie autobus”. Nikt nie patrzy na leżących, bo wszyscy są pewni, że „ci tutaj i tak ożyją”. Nie wie tego tylko Dante, który ma ich wskrzesić.
 }}
 
-{{model pewnosc=70 pytanie="Kto zginął w kłótni?"
-Narracja liczy troje zabitych, ale ich nie wymienia. Po wskrzeszeniu pierwsi odzywają się Heathcliff i Ishmael. Ryōshū pyta Heathcliffa, „jak to jest, kiedy łeb ci odetną, a potem przyrośnie”, a ten od razu idzie w jej stronę. To ona ucięła mu głowę i pewnie zabiła też Ishmael. Trzecią ofiarą byłaby sama Ryōshū, na którą rzuciła się Don Quixote. Wtedy w czwórce sprzątaczy wyznaczonej przez Vergiliusa są troje zabitych i Don Quixote, która zabiła. Opowieść nie mówi tego jednak wprost.
+{{model pewnosc=85 pytanie="Czy zginęli Heathcliff, Ishmael i Ryōshū?"
+Po wskrzeszeniu odzywają się kolejno Heathcliff, Ishmael i Ryōshū. Pierwsza dwójka urwała kłótnię niemal równocześnie. Ryōshū zadrwiła z nich, po czym Don zapowiedziała karę. Don jeszcze przed obrotem zegara protestuje przeciwko sprzątaniu. To pozwala wskazać troje pozostałych, choć Vergilius karze czworo i nikogo nie wywołuje po imieniu.
 }}
 
 {{opracowanie

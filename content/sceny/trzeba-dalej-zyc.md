@@ -5,7 +5,7 @@ tytul: Trzeba dalej żyć
 epizod: etap-filia-d-02
 numer_sceny: "1-11j"
 kolejnosc: 29
-streszczenie: "Wśród dawnych zwłok pracowników L Corp. wybuchł granat z gazem toksycznym. Hopkins przyznaje, że wiedział o truciźnie, zakłada maskę, wyśmiewa Yuri i zostawia wszystkich na śmierć z kieszeniami pełnymi Enkefaliny. Gregor oddaje Yuri maskę po Ayi. Yuri wraca myślami do dnia, w którym zasypano filię, a ona uciekła bez Alex. Gregor mówi, że przeżycie to tutaj grzech, ale trzeba dalej żyć, i umiera jak pozostali Grzesznicy. Gdy trucizna się rozwiewa, Yuri pomaga Dantemu zanieść ich do wskrzeszenia."
+streszczenie: "Yuri podejrzewa, że wśród zwłok pracowników L Corp. wybuchł granat z gazem toksycznym. Hopkins przyznaje, że wiedział o truciźnie, zakłada maskę, wyśmiewa Yuri i zostawia wszystkich na śmierć z kieszeniami pełnymi Enkefaliny. Gregor oddaje Yuri maskę po Ayi. Yuri wraca myślami do dnia, w którym zasypano filię, a ona uciekła bez Alex. Gregor mówi, że przeżycie to tutaj grzech, ale trzeba dalej żyć, i umiera jak pozostali Grzesznicy. Gdy trucizna się rozwiewa, Yuri pomaga Dantemu zanieść ich do wskrzeszenia."
 zapis: rozgrywka/zapisy/2026-11-30-046-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [yuri, hopkins, gregor, dante, ishmael, sinclair, yi-sang, heathcliff, rodion, don-quixote, faust, aya, alex]
 dzielnice: [dystrykt-4]
@@ -21,6 +21,17 @@ sekcje_analizy:
   - "Zasypywanie obiektu → Trzy minuty"
   - "Grzech. Tutaj owszem → Grzech"
   - "Tylko tykanie → Kamienna twarz"
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Yuri rozpoznaje sprzęt, ale wybuch granatu przedstawia jako przypuszczenie."
+    poprzednio: |
+      Yuri rozpoznaje źródło: to „granat z gazem toksycznym do obezwładniania Anomalii, kiedyś wydawali je pracownikom”. Między zwłokami któryś wybuchł. Hopkins ma już na twarzy maskę przeciwgazową. [[faust|Faust]] stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposażenia”. Heathcliff krzyczy na Hopkinsa: „Ty gnoju, wiedziałeś od początku?”, i urywa w pół słowa, osuwając się na ziemię. Faust tłumaczy, że „Wzburzenie przyspiesza przepływ krwi. Czyli trucizna szybciej się rozchodzi”, i radzi oddychać jak najwolniej.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Odpowiedź Yuri nie wystarcza do rozpoznania mowy. Demian wyklucza regułę obejmującą wszystkich obcych."
+    poprzednio: |
+      W pomieszczeniu zostają tylko Yuri w masce i Dante. Dante mówi: „Eee… n-nie martw się tak. Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”. Wie jednak, że „Yuri słyszy tylko tykanie”. Grzesznicy go rozumieją, ale inni słyszą tylko [[zegarowa-glowa|zegar]]. W walce z Anomalią jego rozkaz przekazała [[outis|Outis]], a Hopkins się dziwił: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Yuri mimo to odpowiada: „…Wiem”. Nie mówi, gdzie jest to „tam, gdzie wcześniej”. W lochu zegar działa dopiero dzięki gwieździe, którą Dante odszukał w ciemności ([[gwiazda-prawdy|Gwiazda prawdy]]).
 utworzono: 2026-11-30
 ---
 
@@ -168,7 +179,7 @@ Dalej nie ma już śladów weteranów. [[sinclair|Sinclair]] przypomina: „On p
 }}
 
 {{opracowanie
-Yuri rozpoznaje źródło: to „granat z gazem toksycznym do obezwładniania Anomalii, kiedyś wydawali je pracownikom”. Między zwłokami któryś wybuchł. Hopkins ma już na twarzy maskę przeciwgazową. [[faust|Faust]] stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposażenia”. Heathcliff krzyczy na Hopkinsa: „Ty gnoju, wiedziałeś od początku?”, i urywa w pół słowa, osuwając się na ziemię. Faust tłumaczy, że „Wzburzenie przyspiesza przepływ krwi. Czyli trucizna szybciej się rozchodzi”, i radzi oddychać jak najwolniej.
+Yuri rozpoznaje sprzęt: to „granat z gazem toksycznym do obezwładniania Anomalii, kiedyś wydawali je pracownikom”. Przypuszcza, że któryś wybuchł między zwłokami. Hopkins ma już na twarzy maskę przeciwgazową. [[faust|Faust]] stwierdza: „Nie przydzielono nam żadnego dodatkowego wyposażenia”. Heathcliff krzyczy na Hopkinsa: „Ty gnoju, wiedziałeś od początku?”, i urywa w pół słowa, osuwając się na ziemię. Faust tłumaczy, że „Wzburzenie przyspiesza przepływ krwi. Czyli trucizna szybciej się rozchodzi”, i radzi oddychać jak najwolniej.
 }}
 
 {{opracowanie
@@ -222,7 +233,7 @@ Gregor nie kończy na grzechu: „Ale… ech… i co z tego…”, „Trzeba dal
 {{opracowanie
 ### Tylko tykanie
 
-W pomieszczeniu zostają tylko Yuri w masce i Dante. Dante mówi: „Eee… n-nie martw się tak. Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”. Wie jednak, że „Yuri słyszy tylko tykanie”. Grzesznicy go rozumieją, ale inni słyszą tylko [[zegarowa-glowa|zegar]]. W walce z Anomalią jego rozkaz przekazała [[outis|Outis]], a Hopkins się dziwił: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Yuri mimo to odpowiada: „…Wiem”. Nie mówi, gdzie jest to „tam, gdzie wcześniej”. W lochu zegar działa dopiero dzięki gwieździe, którą Dante odszukał w ciemności ([[gwiazda-prawdy|Gwiazda prawdy]]).
+Dante jest pewien, że Yuri słyszy tylko tykanie. A jednak na jego pocieszenie odpowiada: „…Wiem”. Widziała już, jak przy [[gwiazda-prawdy|gwieździe]] znikają rany, a Gregor zapewnił ją, że jego towarzysze mają jak przeżyć. Może więc wiedzieć, co trzeba zrobić, bez rozumienia słów. Kiedy w [[przybycie-demiana|Calw]] ktoś spoza załogi usłyszy Dantego, różnica będzie wyraźna.
 }}
 
 {{opracowanie

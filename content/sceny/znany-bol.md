@@ -97,3 +97,7 @@ Każdy rzuca jakąś uwagę i rusza przed siebie.
 {{model pewnosc=75 pytanie="Czy Heathcliff chce pomóc także obcym ludziom?"
 Zaczyna od odłamka, który omal go nie trafił. W jednym zdaniu stawia jednak obok siebie załogę i ludzi na ulicy. Kiedy Dante decyduje się interweniować, Heathcliff przyznaje, że nawet wbrew niemu ruszyłby sam.
 }}
+
+{{opracowanie
+[[zasada-pierwsza|Przy Sinclairze]] Dante liczył, ilu ludzi będzie musiał wskrzesić, jeśli pozwoli, by awantura trwała. Teraz Sinclair pyta o tych, których zegar w ogóle nie przywróci. Właśnie ich zabrakłoby w rachunku Outis.
+}}

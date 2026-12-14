@@ -13,6 +13,11 @@ pojecia: [lustro, osobliwosc, skrzydla, ego, fikserzy]
 konteksty: [moby-dick]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Ishmael zapowiada lekcję po powrocie. Sam powrót przypada już po śmierci Yuri."
+    poprzednio: |
+      Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -127,7 +132,7 @@ W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-ishma
 
 
 {{opracowanie
-Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+Outis widzi w masce po Ayi zbędny ciężar. Ishmael zauważa, że Yuri źle zawiązała węzeł. „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.” Przy szybie [[pamiatka-po-dwoch-osobach|wracającego autobusu]] kołysze się sama maska. Dante widzi smutek na twarzy milczącej Ishmael ([[wojna-sie-skonczyla|Wojna się skończyła]]).
 }}
 
 ### Canto II

@@ -95,3 +95,7 @@ Charon rusza z radosnym „Jupi”, a na pytanie Vergiliusa o samopoczucie meldu
 {{model
 W [[boska-komedia|Boskiej komedii]] Wergiliusz jest dla Dantego przewodnikiem przez zaświaty — to on prowadzi i wybiera drogę. Vergilius nazywa się „przewodnikiem” wprost i zastrzega sobie decyzję, „dokąd jedziemy”.
 }}
+
+{{opracowanie
+Przy następnym [[pierwszy-loch|westchnieniu w autobusie]] Vergilius odpowie tak celnie, jakby słyszał słowa. Dante nie może przywyknąć do ludzi, przewodnik radzi szybko przywyknąć. Ale [[slowko-na-stronie|przed filią]] Dante także kiwa głową, a [[pamiatka-po-dwoch-osobach|po powrocie]] pytanie o konkurentów przekazuje Faust. Trafna odpowiedź i wierny przekład to dwie różne rzeczy.
+}}

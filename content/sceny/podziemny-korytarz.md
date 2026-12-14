@@ -16,6 +16,13 @@ tagi: [canto-iii, calw, n-corp, tunel]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Gregor także wyprzedza grupę. Kierunek marszu, rezonans i wyczucie Dantego to różne poszlaki."
+    pewnosc_poprzedniego: 60
+    pewnosc: 45
+    poprzednio: |
+      Sinclair mówi „Wozicie nas”, w liczbie mnogiej, ale opowieść pokazała ten zmysł wyłącznie u niego — i to w miejscu, które zna z dzieciństwa. Nie wiadomo, czy „kompasem” jest każdy Grzesznik, czy tylko ten, kto ma osobisty związek z Gałęzią; Faust nie potwierdza ani nie zaprzecza ([[zlote-galezie|Złote Gałęzie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Faust odróżnia informacje o przejściu od wyjaśnienia roli Grzeszników."
     poprzednio: |
       Warto zauważyć, co scena robi z napięciem. Nie ma tu walki, nie ma Kromer, nie ma Guido — jest tylko otwarcie drzwi i kilka zdań w ciemnym korytarzu. A jednak Faust zapowiada wprost: „skoro to tunel tylko dla nich, zapewne spotkamy po drodze wrogów”. Scena jest więc oddechem przed etapami 3-20 i 3-21, w których tunel okaże się pełen Inkwizytorów ([[pozoga-2|Pożoga 2]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
@@ -103,8 +110,8 @@ Po materiale Faust ocenia, że tunel powstał niedawno. Przypuszcza, że wykopal
 O drodze Faust mówi chętnie. O tym, dlaczego właśnie Sinclair potrafi ją wskazać, milczy. W [[zakres-obowiazkow|autobusie]] poręczyła Dantemu, że będzie mógł wyryć Aspekt. Wciąż jednak nie wiemy, co firma musi zrobić z Gałęziami, by dotrzymać tej obietnicy.
 }}
 
-{{model pewnosc=60 pytanie="Czy każdego Grzesznika ciągnie do Złotych Gałęzi, czy tylko Sinclaira?"
-Sinclair mówi „Wozicie nas”, w liczbie mnogiej, ale opowieść pokazała ten zmysł wyłącznie u niego — i to w miejscu, które zna z dzieciństwa. Nie wiadomo, czy „kompasem” jest każdy Grzesznik, czy tylko ten, kto ma osobisty związek z Gałęzią; Faust nie potwierdza ani nie zaprzecza ([[zlote-galezie|Złote Gałęzie]]).
+{{model pewnosc=45 pytanie="Czy każdy Grzesznik potrafi wskazać drogę do Gałęzi?"
+W D-02 [[moje-wspomnienia|Gregor]] usłyszał coś przed innymi i ruszył ku złotemu światłu. W [[lodowy-zamek|zamku]] to Rodion miała zarezonować z Gałęzią, ale drogę wskazał Sonya. Teraz Sinclair sam prowadzi, choć tunelu nie pamięta. Ma podstawy, by pytać o innych. Nie ma jeszcze przykładu, w którym dwóch Grzeszników niezależnie wskazało tę samą Gałąź.
 }}
 
 {{model pewnosc=45 pytanie="Dlaczego Faust nie może powiedzieć więcej?"

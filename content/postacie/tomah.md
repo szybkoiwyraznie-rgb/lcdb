@@ -9,6 +9,13 @@ miejsca: [filie-l-corp]
 frakcje: [g-corp]
 pojecia: [glebia-jazni]
 tagi: [wojna, g-corp, pamiec]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Nie można ustalić autentyczności historycznego Tomaha na podstawie trzech odsłon Głębi."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      W Głębi Jaźni Tomah staje przed drużyną trzy razy: najpierw z naglącym rozkazem („Oszaleliście? Szybko do schronu!”), potem z niemal identyczną kwestią zakończoną owadzią przemianą, a na końcu z bezbronnym błaganiem: „Ratujcie mnie. Nie chcę umierać.” — po czym znika bez śladu. Serce Gregora przekształca dawnych podkomendnych w potwory z poczucia winy, lecz ostatnie słowa nie pasują ani do propagandy G Corp., ani do groźnego wroga: brzmią jak lęk zwykłego żołnierza przed śmiercią na froncie. Przeciw: cała przestrzeń należy do Głębi Jaźni Gregora, więc także to błaganie może wyrażać rozpacz samego wspominającego, a nie zapamiętane słowa Tomaha.
 utworzono: 2026-12-01
 ---
 
@@ -39,8 +46,8 @@ Po przemianie Tomaha opowieść kończy się przed walką. W tym miejscu stoją 
 Pod koniec Canto I Tomah pojawia się po raz trzeci, ale nie zaczyna już od rozkazu. Dante przewiduje: „Teraz pewnie wyskoczy Tomah i zacznie nas łapać za kołnierze…”, a Tomah mówi cicho: „…Nie.”, drżącym głosem błaga: „Ratujcie mnie. Nie chcę umierać.” — po czym rozpryskuje się przed oczami Grzeszników bez śladu ([[ratujcie-mnie|Ratujcie mnie]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy trzeci Tomah — ten, który prosi o ratunek — jest najprawdziwszy?"
-W Głębi Jaźni Tomah staje przed drużyną trzy razy: najpierw z naglącym rozkazem („Oszaleliście? Szybko do schronu!”), potem z niemal identyczną kwestią zakończoną owadzią przemianą, a na końcu z bezbronnym błaganiem: „Ratujcie mnie. Nie chcę umierać.” — po czym znika bez śladu. Serce Gregora przekształca dawnych podkomendnych w potwory z poczucia winy, lecz ostatnie słowa nie pasują ani do propagandy G Corp., ani do groźnego wroga: brzmią jak lęk zwykłego żołnierza przed śmiercią na froncie. Przeciw: cała przestrzeń należy do Głębi Jaźni Gregora, więc także to błaganie może wyrażać rozpacz samego wspominającego, a nie zapamiętane słowa Tomaha.
+{{opracowanie
+Za pierwszym razem Tomah ratuje ludzi, za drugim chce odesłać Gregora na czoło, za trzecim sam woła o pomoc. Za każdym razem inaczej rozumie, co powinien zrobić kierownik. Ostatnie „Nie chcę umierać” wróci w [[prezent-dla-syna|głosach spod izolatki]]. To ważny ślad tego, co Gregor słyszy w innych, ale nie sposób odtworzyć z niego ostatnich chwil prawdziwego Tomaha.
 }}
 
 ## Relacje

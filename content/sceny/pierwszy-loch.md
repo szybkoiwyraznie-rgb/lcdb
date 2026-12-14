@@ -23,6 +23,25 @@ sekcje_analizy:
   - "Kontrakt → Na kontrakcie"
   - "Przywyknąć → Gość zajął miejsce"
 tagi: [autobus, loch, galaz, l-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Już przy mapie Yuri i Ishmael są po tej samej stronie sporu."
+    poprzednio: |
+      Dlaczego Ishmael od pierwszej chwili jest tak niechętna, opowieść nie mówi ([[ishmael|Ishmael]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Ishmael pyta o pracę Yuri, lecz nie powołuje się na własne zatrudnienie w Skrzydle."
+    pewnosc_poprzedniego: 45
+    pewnosc: 25
+    poprzednio: |
+      Ishmael rozpoznaje „Upadłe Skrzydło” bez tłumaczenia i od razu wie, „jak się to skończyło”. Jej pierwsze zdanie w autobusie to „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” — nie o miejscu, o umowie. Zna Enkefalinę, E.G.O i zasady filii na tyle, żeby ucinać cudze kłótnie, a L Corp. ocenia z marszu: „tu mi się nie podoba wszystko od początku do końca”. Przeciw: to wszystko mogła wyczytać z raportów biura — Fikserka czyta przecież zawczasu.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pytanie Ishmael o awans nie jest cytatem z umowy. Yuri mówi o szansie na jej przedłużenie."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Kontrakt stipuluje: „Jeśli w starej pracy trafi pani coś grubego, ma to zgłosić firmie”. Zgłoszenie firmy, a nie biura — czyli Limbus dostaje wieści ze starej pracy Yuri, nawet jeśli sama nigdy nie wyjedzie. Vergilius zlecił najem Fikserów w tym konkretnym biurze i wie o wyprawie więcej, niż mówi. Jeśli klauzula działa w obie strony, Yuri jest oknem firmy do L Corp. od dnia podpisu. Przeciw: klauzula może dotyczyć tylko zleceń, a najem Fikserów — zwykłej logistyki wyprawy.
 utworzono: 2026-11-28
 ---
 
@@ -176,13 +195,13 @@ Yuri „po cichu” siada na wolnym miejscu. Gregor drapie się w potylicę i te
 }}
 
 {{opracowanie
-Dlaczego Ishmael od pierwszej chwili jest tak niechętna, opowieść nie mówi ([[ishmael|Ishmael]]).
+Gregor słyszy w pytaniach Ishmael przytyki. Sama Ishmael mówi o wszystkim, co jej się tu nie podoba. Wystarczy, że [[tam-dokad-wiedzie-serce|Yuri rozłoży mapę]], a obie jednocześnie złapią się za czoło. Jeszcze nie wiemy, czy Ishmael ma coś przeciwko Yuri, czy przeciwko wyprawie, na którą zabrano je obie.
 }}
 
-{{model pewnosc=45 pytanie="Czy Ishmael sama pracowała dla Skrzydła, które zna?"
-Ishmael rozpoznaje „Upadłe Skrzydło” bez tłumaczenia i od razu wie, „jak się to skończyło”. Jej pierwsze zdanie w autobusie to „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano” — nie o miejscu, o umowie. Zna Enkefalinę, E.G.O i zasady filii na tyle, żeby ucinać cudze kłótnie, a L Corp. ocenia z marszu: „tu mi się nie podoba wszystko od początku do końca”. Przeciw: to wszystko mogła wyczytać z raportów biura — Fikserka czyta przecież zawczasu.
+{{model pewnosc=25 pytanie="Czy Ishmael sama pracowała dla Skrzydła, które zna?"
+Ishmael zna wartość E.G.O i natychmiast myśli o tym, jak kończą ludzie z upadłego Skrzydła. Kiedy jednak [[cudze-wspomnienia|rozpoznaje nazwę G Corp.]], dopiero od Faust dowiaduje się, skąd pochodzi Gregor. Może znać losy obu firm z opowieści. O własnej pracy mówi dużo konkretniej, gdy [[wojna-sie-skonczyla|wspomina statek]].
 }}
 
-{{model pewnosc=50 pytanie="Czy klauzula kontraktu Yuri miała ją zamienić w informatorkę Limbus Company?"
-Kontrakt stipuluje: „Jeśli w starej pracy trafi pani coś grubego, ma to zgłosić firmie”. Zgłoszenie firmy, a nie biura — czyli Limbus dostaje wieści ze starej pracy Yuri, nawet jeśli sama nigdy nie wyjedzie. Vergilius zlecił najem Fikserów w tym konkretnym biurze i wie o wyprawie więcej, niż mówi. Jeśli klauzula działa w obie strony, Yuri jest oknem firmy do L Corp. od dnia podpisu. Przeciw: klauzula może dotyczyć tylko zleceń, a najem Fikserów — zwykłej logistyki wyprawy.
+{{opracowanie
+Ishmael podsuwa Yuri własną wersję umowy. Z czasem [[pioro-upadlego-skrzydla|Hopkins]] rzeczywiście rozliczy przewodniczkę z tego, co wie o dawnej pracy. Chce jednak, żeby przeprowadziła biuro przez filię i rozpoznała Anomalie. O obowiązku donoszenia Limbus Company nikt nie mówi.
 }}

@@ -12,6 +12,13 @@ tagi: [miasto, wojna]
 utworzono: 2026-11-29
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Weterani z robaczymi głowami"
+    zmiana: "Podpisy w filii potwierdzają przynależność dwóch rozmówców. Przy autobusie widzimy podobieństwo, nie listę jednostki."
+    pewnosc_poprzedniego: 95
+    pewnosc: 90
+    poprzednio: |
+      Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem ([[porzucone-robactwo|Porzucone robactwo]]). Piętro niżej ich dyrektor mówi o zabitych „moich ludzi” i „dawnych towarzyszy broni” Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Byli więc żołnierzami G Corp. i dalej słuchają dawnego dyrektora. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+  - data: "2026-12-12 23:59"
     fragment: "Opis"
     zmiana: "Weterani występują pod nazwą Upadłego G Corp. Nie znamy pełnej przyczyny upadku."
     pewnosc_poprzedniego: 95
@@ -94,8 +101,8 @@ Przy autobusie tłoczą się żołnierze z robaczymi głowami.
 W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: Wściekły weteran i Zdziwiony weteran. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
-Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem ([[porzucone-robactwo|Porzucone robactwo]]). Piętro niżej ich dyrektor mówi o zabitych „moich ludzi” i „dawnych towarzyszy broni” Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Byli więc żołnierzami G Corp. i dalej słuchają dawnego dyrektora. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+{{model pewnosc=90 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
+[[cudze-wspomnienia|Przy autobusie]] Wściekły weteran rozpoznaje w ręce Gregora podobieństwo do własnej. W filii [[porzucone-robactwo|Podły i Pyskaty]] mają już wyraźny podpis Upadłego G Corp. i pytają, co się stało ze strażą przy wejściu. Ich [[nic-sie-nie-skonczylo|dyrektor]] nazywa zabitych swoimi ludźmi. Dobrze to tłumaczy wspólne pochodzenie obu grup, choć nie dowodzi, że każdy zmodyfikowany weteran z Zaułków służył w tej samej jednostce.
 }}
 
 ## Upadłe G Corp.

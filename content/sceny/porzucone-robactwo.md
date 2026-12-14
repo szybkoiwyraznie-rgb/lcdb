@@ -19,6 +19,14 @@ sekcje_analizy:
   - "Podział łupu → Po dobroci"
   - "Zdrajca z plakatu → Zdrajca z plakatu"
   - "Piętno nie do zmycia → Piętno upadłego Skrzydła"
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Relacja weterana nie wystarcza, by nazwać każde owadzie wzmocnienie skutkiem ubocznym."
+    pewnosc_poprzedniego: 60
+    pewnosc: 50
+    poprzednio: |
+      Gregor mówił: „Ja jestem wyjątkiem. U większości owadzie części wyrastają zawsze na głowie” ([[g-corp|G Corp.]]). Pyskaty weteran twierdzi, że Gregor żył „bez skutków ubocznych zabiegu” dzięki „przywilejom”. Wynika z tego, że robacze głowy to właśnie te skutki, a ręka Gregora to coś, co dostał jako twarz z plakatów. Gregor nie potwierdza tego i nie zaprzecza, a akta mówią, że i jego ciało zmienia się pod wpływem emocji.
 utworzono: 2026-11-30
 ---
 
@@ -135,8 +143,8 @@ Z ciemności odzywa się Podły weteran, a obok niego Pyskaty weteran. Obaj są 
 Pyskaty wyrzuca Gregorowi, że „dzięki tym swoim żałosnym przywilejom” żył „bez skutków ubocznych zabiegu” i udawał „normalnego człowieka”. „A my nie”. „Nas porzucili, ledwie przegraliśmy wojnę”. Gregor odpowiada cicho: „…Mnie też porzucili. Czy nie wszystkich żołnierzy to spotyka?”. Zaraz potem prowokuje: „Tylko że wy, jak widać, postanowiliście żyć jak porzucone robactwo, co?”. Outis upomina: „Hej! Prowokowanie wroga nic dobrego nie przyniesie!”, a Gregor odpowiada: „Skoro sama byłaś w wojsku, to wiesz”.
 }}
 
-{{model pewnosc=60 pytanie="Czy owadzie głowy weteranów to skutki uboczne zabiegu?"
-Gregor mówił: „Ja jestem wyjątkiem. U większości owadzie części wyrastają zawsze na głowie” ([[g-corp|G Corp.]]). Pyskaty weteran twierdzi, że Gregor żył „bez skutków ubocznych zabiegu” dzięki „przywilejom”. Wynika z tego, że robacze głowy to właśnie te skutki, a ręka Gregora to coś, co dostał jako twarz z plakatów. Gregor nie potwierdza tego i nie zaprzecza, a akta mówią, że i jego ciało zmienia się pod wpływem emocji.
+{{model pewnosc=50 pytanie="Czy owadzie głowy weteranów to skutki uboczne zabiegu?"
+Pyskaty weteran wytyka Gregorowi, że mógł uchodzić za zwykłego człowieka. Sam Gregor mówi, że u większości owadzie części wyrastają na głowie. Trudno byłoby je ukryć. Ale [[moje-wspomnienia|Tomah]] ceni sobie wzmocnione nogi. Z samej widoczności zmian nie wynika, które z nich zaplanowano, a które pojawiły się wbrew intencjom firmy.
 }}
 
 {{opracowanie

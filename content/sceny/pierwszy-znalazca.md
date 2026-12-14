@@ -95,3 +95,7 @@ Na pytanie, komu przypadnie Gałąź, jest prosta odpowiedź. Na pytanie, po co 
 {{model pewnosc=80 pytanie="Czy klient oferuje prawo do Gałęzi, żeby pozyskać Grzeszników?"
 Gregor tak rozumie zapłatę. Vergilius poprawia go tylko w sprawie tego, kto pierwszy wystąpił z propozycją. Skoro [[k-corp|K Corp.]] wcześnie zainteresowała się Gałęziami, prawo do jednej z nich byłoby cenne. Nie słyszeliśmy jeszcze warunków od samego klienta.
 }}
+
+{{opracowanie
+Na początku podróży [[pierwszy-loch|Vergilius radził Dantemu przywyknąć do załogi]]. Teraz to jemu trudno przywyknąć do odpowiadania na tykanie. Faust przypomina, że Kierownik czeka na głos. W [[kierownik-i-przewodnik|pierwszej rozmowie o hierarchii]] sama przemilczała jego protest.
+}}

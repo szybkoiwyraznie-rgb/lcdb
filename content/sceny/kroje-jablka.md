@@ -20,6 +20,13 @@ sekcje_analizy:
   - "Piętnaste urodziny → Piętnaste urodziny"
   - "Ohydny szkodnik → Kroję jabłka"
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Tomah wprost przypisuje zabieg Hermann. Nierozpoznany pozostaje głos po próbie z jabłkiem."
+    pewnosc_poprzedniego: 90
+    pewnosc: 85
+    poprzednio: |
+      W następnej scenie Tomah mówi o Gregorze: „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. W finale Canto I Hermann staje przed Grzesznikami i mówi do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” oraz „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]). Dwa tropy spotykają się na tej samej osobie, ale opowieść nie wypowiada wprost zdania, że to ona operowała.
   - data: "2026-12-01 22:00"
     fragment: Analiza
     zmiana: "W finale Canto I Hermann staje przed Gregorem, nazywa go „synu” i pyta o swój „prezent” — trop operacji z piętnastych urodzin zyskuje potwierdzenie z jej własnych ust."
@@ -110,8 +117,8 @@ Nie pamięta, czemu to zrobił: „Może byłem zbyt wyczerpany psychicznie, a m
 Wszystko wskazuje na to, że Gregor przeszedł operację jako piętnastolatek. Najpewniej była to augmentacja biomimetyczna, którą w [[g-corp|G Corp.]] przechodziła „większość pracowników” ([[cudze-wspomnienia|Cudze wspomnienia]]). W [[lepiej-nie-wiedziec|Lepiej nie wiedzieć]] mówił, że „Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”. Teraz wiadomo, że mówił też o sobie. Kobieta życzy mu wszystkiego najlepszego po operacji, jakby to był prezent.
 }}
 
-{{model pewnosc=90 pytanie="Czy kobietą, która operowała Gregora, jest dyrektorka Hermann?"
-W następnej scenie Tomah mówi o Gregorze: „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Głos ze wspomnienia mówi w rodzaju żeńskim („Wiedziałam”) i cieszy się, że „Operacja się powiodła”. Pasuje to do kogoś, kto operację przeprowadził. W finale Canto I Hermann staje przed Grzesznikami i mówi do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” oraz „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]). Dwa tropy spotykają się na tej samej osobie, ale opowieść nie wypowiada wprost zdania, że to ona operowała.
+{{model pewnosc=85 pytanie="Czy to Hermann składa Gregorowi życzenia po przecięciu jabłka?"
+[[u-nas-niby-bylo-inaczej|Tomah]] mówi: „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”. W niebieskim pokoju kobieta ogłasza powodzenie operacji i składa życzenia. Kiedy sama [[prezent-dla-syna|Hermann]] zapyta o prezent, Gregor będzie wiedział, o czym mowa. Wszystko to pasuje do jednego głosu, ale przy próbie byli też inni ludzie w kitlach.
 }}
 
 {{opracowanie

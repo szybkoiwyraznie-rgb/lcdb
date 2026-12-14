@@ -5,7 +5,7 @@ tytul: Moje wspomnienia
 epizod: etap-filia-d-02
 numer_sceny: "1-11l"
 kolejnosc: 31
-streszczenie: "Na trzecim piętrze Gregor słyszy coś, czego nie słyszą inni, i jak zahipnotyzowany otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Faust mówi, że w pobliżu jest Złota Gałąź. Tomah, dawny podwładny z G Corp., salutuje Gregorowi jak kierownikowi, a Faust wyjaśnia, że to Głębia Jaźni: weszli do wnętrza serca Gregora."
+streszczenie: "Na trzecim piętrze Gregor słyszy coś, czego nie słyszą inni, i jak zahipnotyzowany rusza ku otwartym drzwiom izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Faust mówi, że w pobliżu jest Złota Gałąź. Tomah, dawny podwładny z G Corp., salutuje Gregorowi jak kierownikowi, a Faust wyjaśnia, że to Głębia Jaźni: weszli do wnętrza serca Gregora."
 zapis: rozgrywka/zapisy/2026-12-01-049-canto-i-nieprzynalezny-etap-1-11.md
 postacie: [rodion, dante, gregor, ishmael, yuri, outis, heathcliff, faust, tomah]
 dzielnice: [dystrykt-4]
@@ -19,6 +19,19 @@ sekcje_analizy:
   - "Siedemdziesiąty dzień → Pole bitwy"
   - "Pan kierownik Gregor → Tomah"
   - "Wnętrze serca → Głębia Jaźni"
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Vergilius wspomina o życzeniach dopiero po walce. Późniejszy konfesjonał nie wymaga świadomego życzenia."
+    pewnosc_poprzedniego: 55
+    pewnosc: 35
+    poprzednio: |
+      Vergilius wysyła Gregora na czoło dopiero wtedy, gdy ten zna odpowiedź: „Dobrze wiesz dlaczego” ([[cudze-wspomnienia|Cudze wspomnienia]]), a wcześniej, mówiąc o tym, że każdy ma „inne życzenie”, patrzy właśnie na niego. Faust stwierdza „Zdaje się, że trafiliśmy na właściwą drogę” dopiero w chwili, gdy otwiera się złoty blask wspomnienia Gregora, a „esencja technologii, której szukamy” leży w najgłębszej części tej samej drogi. Możliwe więc, że wyprawa idzie przez serce Gregora nie przypadkiem: to on szuka Gałęzi jak nikt inny. Vergilius może jednak znać tylko przeszłość Gregora, a nie jego życzenie.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Dante cofa własne spostrzeżenie o drzwiach."
+    poprzednio: |
+      Gregor nie słucha. Pyta: „…Nie słyszycie czegoś od dłuższej chwili?”. [[ishmael|Ishmael]] myśli, że chodzi o burczenie w brzuchu Rodion, którą nazywa zdrobniale Rodią. Gregor, „który dotąd nie wysuwał się na czoło”, idzie nagle przodem i „jak zahipnotyzowany” otwiera drzwi. [[yuri|Yuri]] ostrzega: „Zaraz, tam jest izolatka Anomalii…!”. Gregor mówi tylko: „Jakby… wtedy…”. Za drzwiami rozlewa się „złoty blask”, a Gregor patrzy w niego „jak urzeczony”.
 utworzono: 2026-12-01
 ---
 
@@ -116,7 +129,7 @@ Grzesznicy schodzą na kolejne piętro [[filie-l-corp|filii]]. [[rodion|Rodion]]
 }}
 
 {{opracowanie
-Gregor nie słucha. Pyta: „…Nie słyszycie czegoś od dłuższej chwili?”. [[ishmael|Ishmael]] myśli, że chodzi o burczenie w brzuchu Rodion, którą nazywa zdrobniale Rodią. Gregor, „który dotąd nie wysuwał się na czoło”, idzie nagle przodem i „jak zahipnotyzowany” otwiera drzwi. [[yuri|Yuri]] ostrzega: „Zaraz, tam jest izolatka Anomalii…!”. Gregor mówi tylko: „Jakby… wtedy…”. Za drzwiami rozlewa się „złoty blask”, a Gregor patrzy w niego „jak urzeczony”.
+Gregor pyta, czy inni też coś słyszą. [[ishmael|Ishmael]] słyszy burczenie w brzuchu Rodion. On idzie przodem. Dante najpierw widzi, jak Gregor otwiera drzwi, po ostrzeżeniu [[yuri|Yuri]] poprawia się: „Nie. Drzwi były już otwarte”. Zostaje pewność, że Gregor pierwszy ruszył ku izolatce. Kto ją otworzył, umyka nawet temu, kto patrzy.
 }}
 
 {{opracowanie
@@ -161,10 +174,14 @@ Gregor odsuwa Tomaha i pyta Faust: „Co tu się dzieje, Faust? Przecież to…�
 Vergilius nie chciał „rozpowiadać cudzych wspomnień” Gregora i wysłał go na czoło, bo „Dobrze wiesz dlaczego” ([[cudze-wspomnienia|Cudze wspomnienia]]). Teraz te wspomnienia otwierają się same, przed wszystkimi. Vergilius mówił też, że każdy, kto szuka Złotej Gałęzi, „ma pewnie inne życzenie”, i patrzył przy tym na Gregora ([[zlote-galezie|Złote Gałęzie]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy droga do Złotej Gałęzi wiedzie przez serce Gregora, bo to jego życzenie czeka w filii?"
-Vergilius wysyła Gregora na czoło dopiero wtedy, gdy ten zna odpowiedź: „Dobrze wiesz dlaczego” ([[cudze-wspomnienia|Cudze wspomnienia]]), a wcześniej, mówiąc o tym, że każdy ma „inne życzenie”, patrzy właśnie na niego. Faust stwierdza „Zdaje się, że trafiliśmy na właściwą drogę” dopiero w chwili, gdy otwiera się złoty blask wspomnienia Gregora, a „esencja technologii, której szukamy” leży w najgłębszej części tej samej drogi. Możliwe więc, że wyprawa idzie przez serce Gregora nie przypadkiem: to on szuka Gałęzi jak nikt inny. Vergilius może jednak znać tylko przeszłość Gregora, a nie jego życzenie.
+{{model pewnosc=35 pytanie="Czy droga do Złotej Gałęzi wiedzie przez serce Gregora, bo to jego życzenie czeka w filii?"
+Zanim pod filią padnie słowo o życzeniach, [[cudze-wspomnienia|Vergilius]] już posłał Gregora przodem. Wewnątrz Gregor sam wyrywa się ku światłu. Później [[lodowy-zamek|Sonya]] powie Rodion, że konfesjonał powstał dla niej z rezonansu Gałęzi. Jeśli podobnie było tu, Gałąź mogła odpowiedzieć na coś, co Gregor wolałby zostawić za sobą. Nie słyszymy, żeby prosił o powrót na front.
 }}
 
 {{model pewnosc=45 pytanie="Czy wspomnienie Tomaha jest już zniekształcone przez serce Gregora?"
 Gregor zaczyna pytać: „T-Tomah! Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?” — i urywa zdanie w połowie słowa, jakby sam nie wiedział, jakie stanowisko zajmuje jego towarzysz. Tomah odpowiada z dumą: „Pracownik szeregowy drugiej klasy!”. Grzesznicy weszli jednak nie w suche archiwum, tylko w „Ścieżkę, która biegnie przez serce pana Gregora”. Możliwe, że serce przestawia role dawnych ludzi Gregora tak, jak pasuje jego opowieści. Przeciw: Gregor mógł po prostu pomylić stanowiska po latach.
+}}
+
+{{opracowanie
+W [[podziemny-korytarz|piwnicy w Calw]] Sinclair nazwie siebie i pozostałych kompasami. Gregor nie umie nawet nazwać tego, co słyszy. A kiedy trzeba ocenić, czy Gałąź wciąż jest blisko, [[ratujcie-mnie|Faust obserwuje Dantego]], nie Gregora.
 }}

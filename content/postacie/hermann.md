@@ -7,6 +7,31 @@ pierwsze_wystapienie: prezent-dla-syna
 miejsca: [filie-l-corp]
 pojecia: [zlote-galezie, anomalie]
 tagi: [g-corp, galaz, wrog]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Stopnie firmy i wojska nakładają się. Tytuł dyrektorki nie oznacza kierowania całym Skrzydłem."
+    pewnosc_poprzedniego: 60
+    pewnosc: 75
+    poprzednio: |
+      Tomah — żołnierz G Corp. z działu konserwacji biomimetyki — nazywa ją „dyrektorka Hermann, najlepsza z najlepszych” i chce, by Gregor walczył „ze sztandarem G Corp.”. Zna ją z czasów służby, a operację Gregora przedstawia jako jej osobiste dzieło. Hermann mówi o wszczepionej zdolności jak o własnym podarunku i przychodzi po Złote Gałęzie na czele nowej grupy („My… potrzebujemy Gałęzi, a wy… potraficie je znajdować.”). Opowieść nie podaje jednak, czym zajmuje się obecnie po upadku dawnego G Corp.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Hermann odróżnia pokazaną zdolność od reszty prezentu. Operacja nie musi wyczerpywać daru."
+    pewnosc_poprzedniego: 65
+    pewnosc: 80
+    poprzednio: |
+      W koszmarze operacji kobiecy głos cieszy się: „Nareszcie się udało. Wiedziałam. Operacja się powiodła”, a potem składa życzenia: „Ach, właśnie. Wszystkiego najlepszego z okazji piętnastych urodzin!”. Tomah mówi wprost, że operowała go „osobiście dyrektorka Hermann”. Na Linii obrony Hermann pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” — prezent był więc dany przy okazji, która miała znaczenie. Jeśli dniem operacji były piętnaste urodziny, zdolność jest prezentem urodzinowym od Hermann. Przeciw: prezent mógł być czymś innym, danym później — „Ta zdolność to wcale nie wszystko, co ci dałam.”.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Tomah podaje tytuł, nie zakres władzy Hermann w firmie."
+    poprzednio: |
+      Nie wiadomo, kim jest Hermann dla Gregora ani jaką zdolność mu dała. Tomah nazywał ją dyrektorką G Corp., a ona sama mówi o „prezencie” i „zdolności”. Opowieść nie podaje jej stanowiska ani przeszłości.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Głos ogłasza powodzenie operacji dopiero po próbie z jabłkiem."
+    poprzednio: |
+      Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Przed operacją Gregor słyszy kobiecy głos: „Nareszcie się udało. Wiedziałam. Operacja się powiodła” i życzenia urodzinowe ([[kroje-jablka|Kroję jabłka]]).
 utworzono: 2026-12-01
 ---
 
@@ -25,7 +50,7 @@ Wcześniej w tym samym miejscu odzywały się głosy „???”: „Zatrzymać si
 ### Canto I
 
 {{opracowanie
-Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Przed operacją Gregor słyszy kobiecy głos: „Nareszcie się udało. Wiedziałam. Operacja się powiodła” i życzenia urodzinowe ([[kroje-jablka|Kroję jabłka]]).
+Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Po przecięciu jabłka Gregor słyszy kobiecy głos: „Nareszcie się udało. Wiedziałam. Operacja się powiodła” i życzenia urodzinowe ([[kroje-jablka|Kroję jabłka]]).
 }}
 
 {{opracowanie
@@ -33,15 +58,15 @@ Na Linii obrony 23-7 staje twarzą w twarz z Grzesznikami i zwraca się do Grego
 }}
 
 {{model
-Nie wiadomo, kim jest Hermann dla Gregora ani jaką zdolność mu dała. Tomah nazywał ją dyrektorką G Corp., a ona sama mówi o „prezencie” i „zdolności”. Opowieść nie podaje jej stanowiska ani przeszłości.
+W Głębi Gregora słyszymy tytuł dyrektorki. Przed izolatką słyszymy „synu”. Pierwsze słowo pada z ust żołnierza w świecie, który według Faust może odbiegać od faktów. Drugie wypowiada sama Hermann, ale nie wyjaśnia, czy mówi o pokrewieństwie.
 }}
 
-{{model pewnosc=65 pytanie="Czy prezent Hermann to sama operacja z piętnastych urodzin Gregora?"
-W koszmarze operacji kobiecy głos cieszy się: „Nareszcie się udało. Wiedziałam. Operacja się powiodła”, a potem składa życzenia: „Ach, właśnie. Wszystkiego najlepszego z okazji piętnastych urodzin!”. Tomah mówi wprost, że operowała go „osobiście dyrektorka Hermann”. Na Linii obrony Hermann pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.” — prezent był więc dany przy okazji, która miała znaczenie. Jeśli dniem operacji były piętnaste urodziny, zdolność jest prezentem urodzinowym od Hermann. Przeciw: prezent mógł być czymś innym, danym później — „Ta zdolność to wcale nie wszystko, co ci dałam.”.
+{{model pewnosc=80 pytanie="Czy mówiąc o prezencie, Hermann wraca do piętnastych urodzin Gregora?"
+Życzenia padają, gdy przecięte jabłko spada i słychać, że operacja się powiodła. W [[prezent-dla-syna|rozmowie przy izolatce]] Hermann pyta o prezent, a Gregor odpowiada, że nigdy o niego nie prosił. Tak samo mówił o modyfikacji. Urodziny łączą obie sceny, choć nie wiemy, co jeszcze zostało pod opakowaniem.
 }}
 
-{{model pewnosc=60 pytanie="Czy Hermann była dyrektorką G Corp.?"
-Tomah — żołnierz G Corp. z działu konserwacji biomimetyki — nazywa ją „dyrektorka Hermann, najlepsza z najlepszych” i chce, by Gregor walczył „ze sztandarem G Corp.”. Zna ją z czasów służby, a operację Gregora przedstawia jako jej osobiste dzieło. Hermann mówi o wszczepionej zdolności jak o własnym podarunku i przychodzi po Złote Gałęzie na czele nowej grupy („My… potrzebujemy Gałęzi, a wy… potraficie je znajdować.”). Opowieść nie podaje jednak, czym zajmuje się obecnie po upadku dawnego G Corp.
+{{model pewnosc=75 pytanie="Czy Hermann zajmowała stanowisko dyrektorskie w dawnym G Corp.?"
+[[tomah|Tomah]] łączy operację Gregora z dyrektorką Hermann i służbą pod sztandarem G Corp. Poza Głębią [[nic-sie-nie-skonczylo|dawny przełożony Gregora]] również nazywa siebie dyrektorem. Daje to podstawy, by umieścić Hermann w tej samej hierarchii, nie na samym jej szczycie.
 }}
 
 {{model pewnosc=40 pytanie="Czy wyprawa Hermann dowiedziała się o Grzesznikach, zanim ich zobaczyła?"

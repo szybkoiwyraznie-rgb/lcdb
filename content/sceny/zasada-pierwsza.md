@@ -141,3 +141,7 @@ Dante rozstrzyga sam. Nie wie, „na czym właściwie polega bycie Kierownikiem�
 {{opracowanie
 W autobusie wystarcza spojrzenie przewodnika. Po awanturze w Gnieździe K Corp. [[umowa-z-tamtego-dnia|Vergilius przypomina Don Quixote o umowie]]. Następnie ostrzega wszystkich, że z tej pracy nie można odejść i że nawet śmierć nie będzie wyjściem. Nie zdradza, co dokładnie obiecał Don Quixote.
 }}
+
+{{opracowanie
+Kiedy Dante postanawia przestać opisywać ból, łatwo przeoczyć, że następnym razem znów go poczuje. W [[znany-bol|Gnieździe K Corp.]] sam do tego wróci. Tym razem Outis odradza walkę, a Dante nie musi nikogo wskrzeszać, żeby przerwać awanturę. Może nie interweniować i właśnie dlatego jego zgoda kosztuje więcej niż słowa.
+}}

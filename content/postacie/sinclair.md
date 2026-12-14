@@ -14,6 +14,11 @@ konteksty: [demian, sublimacja-psychologia]
 tagi: [grzesznicy, mapa]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Blady uśmiech należy do Yuri. Narracja nie wiąże mdłości Sinclaira z widokiem korpusu."
+    poprzednio: |
+      Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charon]], po czym na widok gnijącego korpusu zbiera mu się na wymioty. W autobusie po stracie Yuri „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+  - data: "2026-12-12 23:59"
     fragment: Podróż
     zmiana: Wspomnienia z Calw nadają porównaniu mariachi konkretny kontekst, nie potwierdzając ich wiedzy o rodzinie.
     pewnosc_poprzedniego: 60
@@ -99,7 +104,7 @@ Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On prz
 
 
 {{opracowanie
-Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charon]], po czym na widok gnijącego korpusu zbiera mu się na wymioty. W autobusie po stracie Yuri „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Kiedy Gregor zapewnia Yuri, że [[charon|Charon]] ucieszy się z kolejnej lekcji, Sinclair kręci głową: „Wątpię…”. Sam już [[lepiej-nie-wiedziec|próbował uczyć ją razem z Yuri]]. Zaraz zbiera mu się na wymioty. W drodze powrotnej, już bez Yuri, cicho płacze ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II

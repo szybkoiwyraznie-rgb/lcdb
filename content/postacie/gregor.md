@@ -16,6 +16,26 @@ tagi: [autobus, wojna]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Kolejność nie pozwala przypisać zatrzymania ręki tym słowom."
+    poprzednio: |
+      W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego ręka zamiera przed fałszywym ogryzkiem z jej głową na słowa „Nie chciałam umierać.”. Chwilę później staje twarzą w twarz z [[hermann|Hermann]], która pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”, a Hermann zapowiada: „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Cywilka osuwa się po ścianie po odcięciu ręki. Nie ma przebicia gardła. O życie prosi Gregor."
+    poprzednio: |
+      W głębi własnych wspomnień jego owadzia ręka żyje własnym życiem i przebija gardło Życzliwego obywatela ze wspomnień; Gregor błaga towarzyszy, by mu ją odcięli, lecz z kikuta „zaczyna odrastać nowa ręka”. Wyrzuca wtedy z siebie: „Ja nawet nie poszedłem na wojnę z własnej woli…”, a [[yuri|Yuri]] prosi: „Po prostu żyj, proszę… Przecież nikt z nas nie wpadł w tę tragedię z własnej woli.” ([[wojna-sie-skonczyla|Wojna się skończyła]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Gregor chwali znalezienie pracy, zanim pozna jej warunki."
+    poprzednio: |
+      **[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dante poprawia się: drzwi były już otwarte."
+    poprzednio: |
+      Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Pole bitwy ma nazwę. Relację między nazwami wojen ocenia osobno wątek Wojny Gniazd."
     pewnosc_poprzedniego: 95
     poprzednio: |
@@ -152,7 +172,7 @@ Gdy Hopkins zostawia ich w trującym gazie, Gregor wyjmuje maskę przeciwgazową
 }}
 
 {{opracowanie
-Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” staje przy otwartych drzwiach izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
 {{opracowanie
@@ -165,11 +185,11 @@ Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najleps
 
 
 {{opracowanie
-W głębi własnych wspomnień jego owadzia ręka żyje własnym życiem i przebija gardło Życzliwego obywatela ze wspomnień; Gregor błaga towarzyszy, by mu ją odcięli, lecz z kikuta „zaczyna odrastać nowa ręka”. Wyrzuca wtedy z siebie: „Ja nawet nie poszedłem na wojnę z własnej woli…”, a [[yuri|Yuri]] prosi: „Po prostu żyj, proszę… Przecież nikt z nas nie wpadł w tę tragedię z własnej woli.” ([[wojna-sie-skonczyla|Wojna się skończyła]]).
+We wspomnieniu jego ręka zatrzymuje się tuż przed gardłem cywilki. Nie potrafi jej cofnąć, potrafi za to zażądać, by mu ją odcięto. Odcięta odrasta. Kiedy wraca pytanie [[yuri|Yuri]], czy grzechem było przeżyć, to Gregor ją prosi: „Po prostu żyj, proszę…”. Sam przed chwilą przyznał, że nawet na wojnę nie poszedł z własnej woli ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 {{opracowanie
-W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego ręka zamiera przed fałszywym ogryzkiem z jej głową na słowa „Nie chciałam umierać.”. Chwilę później staje twarzą w twarz z [[hermann|Hermann]], która pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”, a Hermann zapowiada: „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
+W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego ręka zamiera, zanim z ust postaci o twarzy Yuri padnie „Nie chciałam umierać”. Chwilę później staje twarzą w twarz z [[hermann|Hermann]], która pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”, a Hermann zapowiada: „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
 }}
 
 {{opracowanie
@@ -306,7 +326,7 @@ Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak poci
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+**[[yuri|Yuri]].** Zagaduje ją życzliwie, ale o tym, że liczy na przedłużenie kontraktu, dowiaduje się dopiero po pytaniu Ishmael. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie

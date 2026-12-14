@@ -124,3 +124,7 @@ Faust powtarza: „Faust jest geniuszem. Wie wszystko o Mieście”. [[heathclif
 
 Dante wzdycha: „Czemu oni są tacy pokręceni…”. [[gregor|Gregor]] chichocze: „Widzę, że myślimy podobnie, szefie”. Gregor rozmawiał z Dantem o wojnie, a teraz staje po jego stronie. Autobus znów rusza.
 }}
+
+{{opracowanie
+„Odpowiada na pytania” brzmi jak zachęta, żeby pytać śmielej. W filii [[jeszcze-jedno-pietro-nizej|Yuri]] potrafi nawet wskazać, kto mógł dostarczyć Faust wiadomości. Ale w [[podziemny-korytarz|Calw]] Sinclair pyta wprost, a Faust i tak go mija. W autobusie mówiła o tym, kiedy chce zabrać głos. W piwnicy mówi o tym, kiedy jej wolno.
+}}

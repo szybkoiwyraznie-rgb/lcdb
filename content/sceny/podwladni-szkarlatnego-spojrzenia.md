@@ -18,6 +18,12 @@ sekcje_analizy:
   - "Wypchane kieszenie → Kieszenie"
 utworzono: 2026-11-30
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Hopkins przyznaje, że znał pogłoski o toksynach. Nie trzeba zgadywać tego z wypchanych kieszeni."
+    pewnosc_poprzedniego: 85
+    poprzednio: |
+      Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, a Aya od razu to tuszuje. Później Hopkins sam przyznaje, że wiedział więcej, niż mówił. Słyszał pogłoski, że „od pewnego piętra wykrywa się coraz wyższe stężenie toksyn”, a jego biuro kupiło maski, i nikogo nie ostrzegł. Wie też, kim są Grzesznicy: „Skoro to wy jeździcie ze Szkarłatnym Spojrzeniem, chciałem zobaczyć, co z was za jedni…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przejęzyczenie zdradziło więc, że Hopkins traktował wyprawę jako wyprawę Vergiliusa. Nie wiadomo tylko, czy wiedział coś jeszcze ponad to.
   - data: "2026-11-30 23:30"
     fragment: Analiza
     zmiana: W scenie „Trzeba dalej żyć” Hopkins przyznaje, że wiedział o truciźnie na dolnym piętrze i miał maskę, a przyszedł, bo chciał zobaczyć, co za jedni jeżdżą ze Szkarłatnym Spojrzeniem.
@@ -62,8 +68,8 @@ Kieszenie miał chyba wypchane, ale postanowiłem nie dawać po sobie poznać, �
 [[aya|Aya]] od razu zbywa sprawę: „Ojej, nasz Hopkins się przejęzyczył… Przeproszę za niego~ He, he”. Zaraz potem zmienia temat i dogryza Hopkinsowi: „Ale czemu tak się guzdrzesz, Hopkins?”. Zamiast tłumaczyć, co miał na myśli, Aya ściąga uwagę na co innego. Słowo „przejęzyczył” znaczy jednak tylko tyle, że Hopkins powiedział coś, czego nie chciał. Nie znaczy, że skłamał.
 }}
 
-{{model pewnosc=85 pytanie="Czy Hopkins wie o wyprawie więcej, niż mówi?"
-Hopkins mówi o Grzesznikach jak o „podwładnych Szkarłatnego Spojrzenia”, a Aya od razu to tuszuje. Później Hopkins sam przyznaje, że wiedział więcej, niż mówił. Słyszał pogłoski, że „od pewnego piętra wykrywa się coraz wyższe stężenie toksyn”, a jego biuro kupiło maski, i nikogo nie ostrzegł. Wie też, kim są Grzesznicy: „Skoro to wy jeździcie ze Szkarłatnym Spojrzeniem, chciałem zobaczyć, co z was za jedni…” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Przejęzyczenie zdradziło więc, że Hopkins traktował wyprawę jako wyprawę Vergiliusa. Nie wiadomo tylko, czy wiedział coś jeszcze ponad to.
+{{opracowanie
+Co Hopkins miał w kieszeniach, Dante jeszcze nie sprawdza. [[trzeba-dalej-zyc|Kiedy w powietrzu pojawia się trucizna]], Fikser ma już maskę. Przyznaje, że słyszał o rosnącym stężeniu toksyn i że dzięki Grzesznikom zdobył Enkefalinę. To dwie różne przewagi. O zagrożeniu wiedział dość, żeby się zabezpieczyć. Ile zdołał wynieść, wciąż wie tylko on.
 }}
 
 {{opracowanie

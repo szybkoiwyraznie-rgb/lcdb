@@ -13,6 +13,11 @@ pojecia: [ego, syndykaty]
 konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przy izolatce to Sinclair mówi i to jemu zbiera się na wymioty."
+    poprzednio: |
+      Gdy Ishmael przewiązuje Yuri węzeł na pasku maski, Heathcliff rzuca zaczepnie: „Co jest? Od kiedy z was takie przyjaciółeczki?”. Podczas ucieczki przed olbrzymią dłonią wytyka Faust, że „wszystko wie”, a niewiele ustaliła, przy izolatce na słowa Yuri o nauczaniu Charon mruczy „Wątpię…” i zaraz na widok gnijącego korpusu wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -103,7 +108,7 @@ W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-heath
 
 
 {{opracowanie
-Gdy Ishmael przewiązuje Yuri węzeł na pasku maski, Heathcliff rzuca zaczepnie: „Co jest? Od kiedy z was takie przyjaciółeczki?”. Podczas ucieczki przed olbrzymią dłonią wytyka Faust, że „wszystko wie”, a niewiele ustaliła, przy izolatce na słowa Yuri o nauczaniu Charon mruczy „Wątpię…” i zaraz na widok gnijącego korpusu wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
+Po radzie Ishmael dla Yuri Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W czasie ucieczki przed dłonią domaga się od Faust natychmiastowej odpowiedzi. Pod izolatką wątpi w radość Charon już nie on, lecz [[sinclair|Sinclair]] ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
 }}
 
 ### Canto II

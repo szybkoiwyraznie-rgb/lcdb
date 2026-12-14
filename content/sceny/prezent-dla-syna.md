@@ -21,6 +21,46 @@ sekcje_analizy:
   - "Opakowanie i prezent → Prezent dla syna"
   - "Koszmar, kiedy budzisz się → Koszmar, kiedy budzisz się"
 tagi: [g-corp, anomalie, galaz, smierc, zdrada]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Odrośnięcie ręki oglądamy we wspomnieniu, przed rozmową z Hermann. To Tomah wymienia regenerację."
+    pewnosc_poprzedniego: 70
+    pewnosc: 60
+    poprzednio: |
+      „Ta zdolność to wcale nie wszystko, co ci dałam” pada w chwili, gdy ręka Gregora odrasta po odcięciu, a Hermann dodaje: „opakowanie wypadałoby zerwać do końca”. Regeneracja i owadzia kończyna wyglądają więc jak zewnętrzna warstwa „prezentu”, pod którą kryje się coś jeszcze nienazwanego. Przeciw: Hermann może mówić ogólnie o całym zabiegu modyfikacji i wychowaniu Gregora w G Corp., nie o osobnym, uśpionym darze.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Postać mówi o niechcianej śmierci. Prośbę o oszczędzenie życia wypowiada cywilka."
+    pewnosc_poprzedniego: 50
+    pewnosc: 55
+    poprzednio: |
+      Dante patrzy na wróconą Yuri i mówi wprost: „To nie Yuri, Gregor.” — a ręka Gregora zamiera dopiero wtedy, gdy postać szepcze: „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.”. Wciąż ma przekręcone zdania i stoi wyprostowana, choć Yuri zawsze chodziła przygarbiona. Słowa o śmierci pasują jednak do jej ostatnich minut w filii: „To grzech, że przeżyłam?” — i do Alex, która wołała, żeby jej nie zostawiać. Jeśli to nie Yuri, to czyje wspomnienie mówi jej ustami? A jeśli Yuri — dlaczego Dante jej nie poznaje?
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Hermann mówi o zdolności grupy, nie o sposobie odnajdywania Gałęzi."
+    poprzednio: |
+      Hermann przedstawia się: „Będziemy się często widywać. Bo widzicie… My… potrzebujemy Gałęzi, a wy… potraficie je znajdować. Wy… nie umieracie, ale my… będziemy was zabijać.”. Trąca stopą głowę Yuri. Dodaje: „Oczywiście nie teraz.” i „Złotą Gałąź bezpiecznie zabierzemy sami.”. To pierwsze imię w tej historii, które pada z ust wroga, i pierwsza grupa, która poluje na Złote Gałęzie razem z Grzesznikami ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pytanie o Gałąź pada po cięciu. Narracja nie podaje imienia sprawcy."
+    poprzednio: |
+      Z tłumu odzywa się „???: Panie kierowniku Gregor, zawsze pana podziwiałem!”, a Gregor: „Nie podziwiaj mnie… Ja nawet nie poszedłem na wojnę z własnej woli…”. Później „???:” pyta: „Szukaliście Gałęzi?” i komentuje: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Głowa Yuri spada na ziemię — „To nie Gregor ją ściął.”. Z jej ust „z trudem coś wypluwa” — „jasno lśniąca złota gałązka”.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Scena zmienia miejsce i osobę. Nie pokazuje ciosu wymierzonego przez Gregora w gardło kobiety."
+    poprzednio: |
+      Zamiast w Yuri, robacza ręka trafia w gardło „Życzliwego obywatela (Ktoś ze wspomnień)”: „Ja nie ch-chcę umierać!”. To ten sam głos, który w poprzedniej scenie pytał Gregora o zdrowie. Obok stoi „Strażnik (Ktoś ze wspomnień)”: „Puść tę kobietę! Albo odpowiem siłą!”. Gregor krzyczy: „Moja ręka… Odetnijcie mi rękę! Szybko!” i „Tnijcie, mówię!”.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Dyrektor groził egzekucją, nie amputacją. To Gregor za chwilę zażąda odcięcia ręki."
+    poprzednio: |
+      Dante każe: „Zetnij ją, Gregor.”, a potem, „żeby Gregor teraz się nie rozpadł”, krzyczy: „Zetnij!”. Gregor krzyczy: „A-aaaaa!!!”. Przypomina to scenę z [[nic-sie-nie-skonczylo|Nic się nie skończyło]] — tam dyrektor chciał uciąć jego rękę, tu Dante chce uciąć fałszywą Yuri. Gregor nie potrafi uderzyć.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Dante dostrzega postawę, Gregor waha się przed wypowiedzią postaci."
+    poprzednio: |
+      Yuri „patrzyła nieruchomo na Gregora. Wyprostowana”. Odkąd ją poznaliśmy, „zawsze chodziła przygarbiona. Jakby obowiązkiem ocalałej było dźwigać jeszcze ciężar zmarłych kolegów”. [[dante|Dante]] mówi: „To nie Yuri, Gregor.”, a [[gregor|Gregor]] przytakuje: „…Tak. Też tak myślę.”. Ręka wydłuża się w stronę Yuri, ale „po chwili zamiera” na słowa: „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.”.
 utworzono: 2026-12-01
 
 ---
@@ -132,17 +172,17 @@ Po jakimś czasie…
 {{opracowanie
 ### To nie Yuri
 
-Yuri „patrzyła nieruchomo na Gregora. Wyprostowana”. Odkąd ją poznaliśmy, „zawsze chodziła przygarbiona. Jakby obowiązkiem ocalałej było dźwigać jeszcze ciężar zmarłych kolegów”. [[dante|Dante]] mówi: „To nie Yuri, Gregor.”, a [[gregor|Gregor]] przytakuje: „…Tak. Też tak myślę.”. Ręka wydłuża się w stronę Yuri, ale „po chwili zamiera” na słowa: „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.”.
+[[dante|Dante]] pamięta przygarbione plecy Yuri. Postać stoi prosto. „To nie Yuri, Gregor.” Gregor przytakuje i wyciąga rękę. Zanim usłyszy „Nie chciałam umierać”, ręka już zamarła. Rozpoznać różnicę okazuje się łatwiej niż zadać cios.
 }}
 
 {{opracowanie
-Dante każe: „Zetnij ją, Gregor.”, a potem, „żeby Gregor teraz się nie rozpadł”, krzyczy: „Zetnij!”. Gregor krzyczy: „A-aaaaa!!!”. Przypomina to scenę z [[nic-sie-nie-skonczylo|Nic się nie skończyło]] — tam dyrektor chciał uciąć jego rękę, tu Dante chce uciąć fałszywą Yuri. Gregor nie potrafi uderzyć.
+Dante dwa razy każe ciąć. Między jednym rozkazem a drugim „Nie chciałam” zmienia się w „Nikt z nas nie chciał”. Kierownik nie jest pewien, czy tak powinien dowodzić. Wie, że chce ocalić Gregora. W [[kroje-jablka|niebieskim pokoju]] też ktoś żądał od Gregora przecięcia jabłka i obiecywał w ten sposób wyjście z koszmaru.
 }}
 
 {{opracowanie
 ### Ręka nie słucha
 
-Zamiast w Yuri, robacza ręka trafia w gardło „Życzliwego obywatela (Ktoś ze wspomnień)”: „Ja nie ch-chcę umierać!”. To ten sam głos, który w poprzedniej scenie pytał Gregora o zdrowie. Obok stoi „Strażnik (Ktoś ze wspomnień)”: „Puść tę kobietę! Albo odpowiem siłą!”. Gregor krzyczy: „Moja ręka… Odetnijcie mi rękę! Szybko!” i „Tnijcie, mówię!”.
+„Ja nie ch-chcę umierać!” Teraz mówi kobieta ze wspomnienia, przedstawiona tak samo jak osoba, która [[wojna-sie-skonczyla|zapytała Gregora o zdrowie]]. Ręka zatrzymała się tuż przed jej gardłem. Gregor szarpie, ale nie może jej cofnąć. „Tnijcie, mówię!” Tym razem to on wydaje rozkaz. Chce, żeby odcięto mu rękę.
 }}
 
 {{opracowanie
@@ -152,7 +192,7 @@ Odcięta ręka spada, a z kikuta „zaczyna odrastać nowa ręka”, która „z
 {{opracowanie
 ### Żyj, proszę
 
-Z tłumu odzywa się „???: Panie kierowniku Gregor, zawsze pana podziwiałem!”, a Gregor: „Nie podziwiaj mnie… Ja nawet nie poszedłem na wojnę z własnej woli…”. Później „???:” pyta: „Szukaliście Gałęzi?” i komentuje: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Głowa Yuri spada na ziemię — „To nie Gregor ją ściął.”. Z jej ust „z trudem coś wypluwa” — „jasno lśniąca złota gałązka”.
+Na wyznanie podziwu Gregor odpowiada, że nie poszedł na wojnę z własnej woli. Gdy znów słyszy pytanie Yuri o winę, prosi ją, żeby żyła. Ktoś inny widzi w jego zatrzymaniu zmarnowaną okazję. Głowa spada, z ust wypada złota gałązka i dopiero teraz pada pytanie, czy tego szukali. Dante wie, kto nie ciął: „To nie Gregor ją ściął”.
 }}
 
 {{opracowanie
@@ -162,7 +202,7 @@ Yuri mówi: „To co niby miałam zrobić? To grzech, że przeżyłam?”, a Gre
 {{opracowanie
 ### Jestem Hermann
 
-Hermann przedstawia się: „Będziemy się często widywać. Bo widzicie… My… potrzebujemy Gałęzi, a wy… potraficie je znajdować. Wy… nie umieracie, ale my… będziemy was zabijać.”. Trąca stopą głowę Yuri. Dodaje: „Oczywiście nie teraz.” i „Złotą Gałąź bezpiecznie zabierzemy sami.”. To pierwsze imię w tej historii, które pada z ust wroga, i pierwsza grupa, która poluje na Złote Gałęzie razem z Grzesznikami ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+[[hermann|Hermann]] widzi w załodze świetnych poszukiwaczy: „My… potrzebujemy Gałęzi, a wy… potraficie je znajdować”. Wystarczy zaczekać, aż Grzesznicy wykonają tę część pracy. Później, gdy [[podziemny-korytarz|Sinclair nazwie ich kompasami]], będzie pytał o intencje własnej firmy. Tu o użyteczności drużyny otwarcie mówi konkurentka. To wciąż za mało, żeby rozstrzygnąć, kto i jak wyczuwa Gałąź.
 }}
 
 {{opracowanie
@@ -175,8 +215,8 @@ Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo o
 Hermann zwraca się do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor: „Nigdy… o to nie prosiłem… ani razu…”. Hermann: „Ale opakowanie wypadałoby zerwać do końca.” i „Ta zdolność to wcale nie wszystko, co ci dałam.”. „Synu” pada wprost, a zdolność jest jej darem. Tomah mówił wcześniej o Gregorze: „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]; [[kroje-jablka|Kroję jabłka]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy zdolnością, którą Hermann dała Gregorowi, jest jego regeneracja?"
-„Ta zdolność to wcale nie wszystko, co ci dałam” pada w chwili, gdy ręka Gregora odrasta po odcięciu, a Hermann dodaje: „opakowanie wypadałoby zerwać do końca”. Regeneracja i owadzia kończyna wyglądają więc jak zewnętrzna warstwa „prezentu”, pod którą kryje się coś jeszcze nienazwanego. Przeciw: Hermann może mówić ogólnie o całym zabiegu modyfikacji i wychowaniu Gregora w G Corp., nie o osobnym, uśpionym darze.
+{{model pewnosc=60 pytanie="Czy zdolnością, którą Hermann dała Gregorowi, jest jego regeneracja?"
+[[u-nas-niby-bylo-inaczej|Tomah]] zachwala regenerację i zaraz wymienia operującą Gregora dyrektorkę. Przy cywilce widać, co taka zdolność oznacza dla Gregora. Nie może pozbyć się ręki nawet wtedy, gdy chce ocalić kogoś przed nią. [[hermann|Hermann]] mówi potem o zdolności w liczbie pojedynczej, ale równie dobrze może mieć na myśli samą przemianę kończyny.
 }}
 
 {{model pewnosc=75 pytanie="Czy Jia Huan należy do rodziny Hong Lu?"
@@ -189,6 +229,6 @@ Hong Lu mówi do niego „bracie”, a Jia Huan: „Szkoda, że rodzina nie widz
 Jia Huan: „No, dość tych powitań.” i klaszcze dwa razy. „I przed oczami zapadła czerń. Jak po długim… koszmarze, kiedy budzisz się o świcie.”. Grzesznicy wracają do autobusu, a wątek Złotej Gałęzi zostaje w rękach Hermann.
 }}
 
-{{model pewnosc=50 pytanie="Czy postać, która wróciła z Anomalii, mówi prawdę, gdy prosi, żeby jej nie zabijać?"
-Dante patrzy na wróconą Yuri i mówi wprost: „To nie Yuri, Gregor.” — a ręka Gregora zamiera dopiero wtedy, gdy postać szepcze: „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.”. Wciąż ma przekręcone zdania i stoi wyprostowana, choć Yuri zawsze chodziła przygarbiona. Słowa o śmierci pasują jednak do jej ostatnich minut w filii: „To grzech, że przeżyłam?” — i do Alex, która wołała, żeby jej nie zostawiać. Jeśli to nie Yuri, to czyje wspomnienie mówi jej ustami? A jeśli Yuri — dlaczego Dante jej nie poznaje?
+{{model pewnosc=55 pytanie="Czy Gregor słyszy w głosie spod izolatki także dawnych towarzyszy?"
+Najpierw [[ratujcie-mnie|Tomah]] woła, że nie chce umierać. Potem postać o twarzy Yuri przemawia w liczbie mnogiej, a zaraz potem kobieta ze wspomnień błaga o życie. Gregor mógł usłyszeć w jednym głosie wszystkich, których nie zdołał osłonić. Ale powtórzenie słów łączy te osoby także dla nas. Nie dowodzi, że Gregor słyszy w nich to samo.
 }}

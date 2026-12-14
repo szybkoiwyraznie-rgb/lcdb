@@ -9,6 +9,11 @@ miejsca: [filie-l-corp]
 watki: [skarb-u-kresu-piekla]
 tagi: [pamiec, galaz]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Dante koryguje przypuszczenie o otwarciu drzwi. Nie poznajemy mechanizmu przejścia."
+    poprzednio: |
+      W [[filie-l-corp|filii L Corp.]] [[gregor|Gregor]] otwiera drzwi izolatki Anomalii i patrzy w „rozlewający się złoty blask”. Grzesznicy stają nagle na polu bitwy Wojny Dymnej, którą Gregor przeżył. Gregor mówi, że to jego wspomnienia. [[faust|Faust]] poprawia: „Ściśle mówiąc, Głębia Jaźni”, czyli „Ścieżka, która biegnie przez pańskie serce” ([[moje-wspomnienia|Moje wspomnienia]]). Jaźń to człowiek sam w sobie, jego wnętrze. Głębia Jaźni to najgłębsza część tego wnętrza.
   - data: "2026-12-12 23:55"
     fragment: Drzwi w barze
     zmiana: Dante rozpoznaje cudze wspomnienia po przejściu przez loch.
@@ -31,7 +36,7 @@ utworzono: 2026-12-01
 }}
 
 {{opracowanie
-W [[filie-l-corp|filii L Corp.]] [[gregor|Gregor]] otwiera drzwi izolatki Anomalii i patrzy w „rozlewający się złoty blask”. Grzesznicy stają nagle na polu bitwy Wojny Dymnej, którą Gregor przeżył. Gregor mówi, że to jego wspomnienia. [[faust|Faust]] poprawia: „Ściśle mówiąc, Głębia Jaźni”, czyli „Ścieżka, która biegnie przez pańskie serce” ([[moje-wspomnienia|Moje wspomnienia]]). Jaźń to człowiek sam w sobie, jego wnętrze. Głębia Jaźni to najgłębsza część tego wnętrza.
+W [[filie-l-corp|filii L Corp.]] [[gregor|Gregor]] staje przed otwartymi drzwiami izolatki Anomalii i patrzy w „rozlewający się złoty blask”. Grzesznicy stają nagle na polu bitwy Wojny Dymnej, którą Gregor przeżył. Gregor mówi, że to jego wspomnienia. [[faust|Faust]] poprawia: „Ściśle mówiąc, Głębia Jaźni”, czyli „Ścieżka, która biegnie przez pańskie serce” ([[moje-wspomnienia|Moje wspomnienia]]). Jaźń to człowiek sam w sobie, jego wnętrze. Głębia Jaźni to najgłębsza część tego wnętrza.
 }}
 
 ## Serce, nie wspomnienia
@@ -60,6 +65,10 @@ Gdy Heathcliff pyta, czy wpadli w pułapkę, Faust odpowiada: „Nie. Zdaje się
 
 {{model
 Złota Gałąź jest blisko, a blask, który przeniósł Grzeszników, był złoty. Może to Gałąź otworzyła drogę do serca Gregora. Opowieść nie mówi jednak, czym jest złoty blask ani dlaczego droga prowadzi akurat przez Gregora. [[vergilius|Vergilius]] patrzył na Gregora, gdy mówił, że każdy, kto szuka Gałęzi, „ma pewnie inne życzenie” ([[cudze-wspomnienia|Cudze wspomnienia]]).
+}}
+
+{{opracowanie
+W [[lodowy-zamek|lodowym zamku]] Sonya wiąże powstanie konfesjonału dla Rodion z rezonansem Gałęzi. W filii Faust nazywa drogę przez serce Gregora, w zamku Sonya tłumaczy, skąd wzięło się miejsce spotkania. Żadne z nich nie mówi, że każda Głębia jest konfesjonałem.
 }}
 
 ## Drzwi w barze
