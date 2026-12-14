@@ -3,7 +3,7 @@
  * historia interpretacji oraz legenda kolorów pochodzenia.
  */
 
-import { escapeHtml, badgePewnosci } from './markdown.js';
+import { escapeHtml, badgePewnosci, parsujAtrybutyBloku, ZRODLO_RE } from './markdown.js';
 import { hrefDlaSlug } from './links.js';
 import { czasBazy, dajDane } from './data.js';
 
@@ -265,7 +265,13 @@ export function historiaInterpretacjiHtml(strona, tytulSekcji) {
 
   const pozycje = wpisy.map((w) => {
     const pewnoscStara = w.pewnosc_poprzedniego !== undefined ? badgePewnosci(w.pewnosc_poprzedniego) : '';
+    // Dawne źródło jest częścią cytatu, nie przypisem do aktualnej wersji.
     const akapity = w.poprzednio
+      .replace(ZRODLO_RE, (_, atrybuty) => {
+        const z = parsujAtrybutyBloku(atrybuty);
+        const opis = [z.get('tytul'), z.get('data'), z.get('adres')].filter(Boolean).join(', ');
+        return `(dawne źródło: ${opis})`;
+      })
       .split(/\n{2,}/)
       .map((a) => `<p>${escapeHtml(a.trim())}</p>`)
       .join('\n');

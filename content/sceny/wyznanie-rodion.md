@@ -17,6 +17,23 @@ pojecia: [znak, zlote-galezie]
 sekcje_analizy:
   - "Wyznanie Rodion → Wyznanie Rodion"
 tagi: [canto-ii, rodion, zbrodnia-i-kara]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Zmiana mówiącego jest uchwytna. Ani rozdział całego majątku, ani wspólna pobudka nie wynikają z rozmowy."
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Rodion rozłupuje głowę lichwiarki siekierą i wtedy dzieli jej majątek sąsiadom; Raskolnikow toporem zabija lichwiarkę, a łupy chowa — podobieństwo idzie dalej: obie zbrodnie wychodzą z idei „ktoś musiał to zrobić”, obie kończą się wyrzutem i chorobą duszy. Kronika dodaje własny element zemsty Środkowego Palca, którego u Dostojewskiego nie ma — zbieżność zostaje nawiązaniem, nie kopią.
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Sprawdzono konkretną wersję bajki zamiast utożsamiać ją ze Złotą gęsią Grimmów."
+    poprzednio: |
+      Gęś, która znosi złote jaja, a zostaje rozpłata przez chciwego właściciela, który chce dostać cały zapas naraz — bajka znana od Ezopa i w zbiorach braci Grimm; morał głosi, że chciwość pozbawia nawet tego, co już było. {{zrodlo tytul="The Goose that Laid the Golden Eggs — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs" data="2026-12-06"}}
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Mięso i waga nie są streszczeniem powieści. W V.4 można wskazać wspólne słowo i zmianę mówiącego."
+    poprzednio: |
+      Siekiera zadana lichwiarce, która „całe życie tylko łupiła sąsiadów”, dzielone „porządne mięso” i waga, na której leżą nawet wspomnienia — to zarys fabuły Zbrodni i kary Fiodora Dostojewskiego, w której Rodion Raskolnikow rozłupuje toporem głowę lichwiarki Alony Iwanownej, a pytanie „ktoś musiał to zrobić” rozgryza dopiero skrucha. Imiona bohaterów kroniki mówią same: Rodion i Sonya. {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-06"}}
 utworzono: 2026-12-12
 ---
 
@@ -126,13 +143,13 @@ W [[kawalek-papieru|kopalni]] Rodion mówiła o dłużnikach „jak wszy”. Ter
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-Siekiera zadana lichwiarce, która „całe życie tylko łupiła sąsiadów”, dzielone „porządne mięso” i waga, na której leżą nawet wspomnienia — to zarys fabuły Zbrodni i kary Fiodora Dostojewskiego, w której Rodion Raskolnikow rozłupuje toporem głowę lichwiarki Alony Iwanownej, a pytanie „ktoś musiał to zrobić” rozgryza dopiero skrucha. Imiona bohaterów kroniki mówią same: Rodion i Sonya. {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-06"}}
+W rozmowie z Sonią Raskolnikow pyta, co chciał o sobie wiedzieć, kiedy zabijał. Czy jest wszą jak inni, czy człowiekiem zdolnym przekroczyć granicę? Sam mówi, że zrobił to dla siebie. {{zrodlo tytul="Fiodor Dostojewski, Zbrodnia i kara, V.4, przeł. C. Garnett" adres="https://standardebooks.org/ebooks/fyodor-dostoevsky/crime-and-punishment/constance-garnett" data="2026-12-12"}}
 }}
 
 {{kwerenda
-Gęś, która znosi złote jaja, a zostaje rozpłata przez chciwego właściciela, który chce dostać cały zapas naraz — bajka znana od Ezopa i w zbiorach braci Grimm; morał głosi, że chciwość pozbawia nawet tego, co już było. {{zrodlo tytul="The Goose that Laid the Golden Eggs — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Goose_that_Laid_the_Golden_Eggs" data="2026-12-06"}}
+W bajce Ezopa małżonkowie zabijają gęś, która codziennie znosi złote jajo. Spodziewają się, że cała jest ze złota. W środku wygląda jednak jak każda inna gęś. {{zrodlo tytul="Ezop, The Goose That Laid the Golden Eggs, Project Gutenberg 11339" adres="https://www.gutenberg.org/ebooks/11339" data="2026-12-12"}}
 }}
 
-{{model pewnosc=75 pytanie="Czy zbrodnia Rodion powtarza ruch Raskolnikowa?"
-Rodion rozłupuje głowę lichwiarki siekierą i wtedy dzieli jej majątek sąsiadom; Raskolnikow toporem zabija lichwiarkę, a łupy chowa — podobieństwo idzie dalej: obie zbrodnie wychodzą z idei „ktoś musiał to zrobić”, obie kończą się wyrzutem i chorobą duszy. Kronika dodaje własny element zemsty Środkowego Palca, którego u Dostojewskiego nie ma — zbieżność zostaje nawiązaniem, nie kopią.
+{{opracowanie
+W [[zbrodnia-i-kara|powieści]] Raskolnikow sam sięga po porównanie do wszy. W zamku to poborczyni nazywa wszami tych, którzy chcą jej pieniędzy. Również zarzut, że Rodia działała dla siebie, wypowiada ktoś inny. Co u Raskolnikowa jest sporem z samym sobą, tu słychać w głosach trojga ludzi.
 }}

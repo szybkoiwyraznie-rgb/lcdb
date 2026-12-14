@@ -7,6 +7,24 @@ miejsca: [kopalnia-pod-kasynem-poziom-2]
 frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nazwa"
+    zmiana: "Oba warianty dzielą nazwy ciosów. Wymuszony taniec pokazuje baśń, a nie opis spotkania."
+    pewnosc_poprzedniego: 65
+    pewnosc: 55
+    poprzednio: |
+      Trzewiki, które same niosą kogoś w tańcu, pragnienia, które zaciskają się jak pęta i rozkwitają z każdej rany, oraz cios nazwany Różany taniec zgadzają się z andersenowskim przymusem tańca, którego nie da się przerwać, a tylko ściąć z nóg. Nazwa mówi o czarowaniu i opętaniu, ale opowieść nie mówi wprost o Andersenie — zbieżność zostaje domysłem.
+  - data: "2026-12-12 23:59"
+    fragment: "Ciosy"
+    zmiana: "Same nazwy nie wskazują, kto nosi trzewiki i czy tańczy z własnej woli."
+    poprzednio: |
+      Ciosy nazywają dramat pragnień: gest stłamszony, pragnienia, które zaciskają się jak pęta, i taniec — różany, przymusowy. Zdolności, które ma zawsze, to Chwiejne pragnienia — gdy ciało chwieje się od ran, pragnienia rozkwitają i zmieniają jego ruch — oraz Pętające pragnienia, które z każdej kolejnej, głębokiej rany robi następne okrążenie tego rozkwitu ([[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Nazwa"
+    zmiana: "W baśni dziewczynka traci władzę nad kierunkiem tańca. Nie ma tańczącej pary na trzewikach."
+    poprzednio: |
+      *Czerwone trzewiki* to baśń Hansa Christiana Andersena (1845): magiczne trzewiki z tańczącą parą, które zmuszają noszącą do tańca — w kościele, na cmentarzu, po polach — aż trzeba je ściąć, żeby wyrwać się z przymusu. {{zrodlo tytul="The Red Shoes (fairy tale) — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Red_Shoes_(fairy_tale)" data="2026-12-06"}}
 utworzono: 2026-12-06
 ---
 
@@ -25,7 +43,7 @@ Jedna z dwóch Różowych Trzewików — istot, które od sektora 6 dołączają
 }}
 
 {{opracowanie
-Ciosy nazywają dramat pragnień: gest stłamszony, pragnienia, które zaciskają się jak pęta, i taniec — różany, przymusowy. Zdolności, które ma zawsze, to Chwiejne pragnienia — gdy ciało chwieje się od ran, pragnienia rozkwitają i zmieniają jego ruch — oraz Pętające pragnienia, które z każdej kolejnej, głębokiej rany robi następne okrążenie tego rozkwitu ([[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]]).
+„Stłamszony gest”, „Zaciskające się pragnienia”, „Różany taniec”. Ktoś próbuje się poruszyć, coś go krępuje, a na końcu ruch wraca jako taniec. Tak można odczytać kolejność nazw.
 }}
 
 ## Starcia
@@ -39,9 +57,9 @@ Ciosy nazywają dramat pragnień: gest stłamszony, pragnienia, które zaciskaj�
 ## Nazwa
 
 {{kwerenda
-*Czerwone trzewiki* to baśń Hansa Christiana Andersena (1845): magiczne trzewiki z tańczącą parą, które zmuszają noszącą do tańca — w kościele, na cmentarzu, po polach — aż trzeba je ściąć, żeby wyrwać się z przymusu. {{zrodlo tytul="The Red Shoes (fairy tale) — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Red_Shoes_(fairy_tale)" data="2026-12-06"}}
+W *Czerwonych trzewikach* Hansa Christiana Andersena Karen chciałaby skręcić w prawo, lecz trzewiki tańczą w lewo. O tym, dokąd trafi dziewczynka, decydują odtąd jej buty. {{zrodlo tytul="H. C. Andersen, The Red Shoes, Project Gutenberg 27200" adres="https://www.gutenberg.org/ebooks/27200" data="2026-12-12"}}
 }}
 
-{{model pewnosc=65 pytanie="Czy Różowe Trzewiki przywołują andersenowskie czerwone trzewiki?"
-Trzewiki, które same niosą kogoś w tańcu, pragnienia, które zaciskają się jak pęta i rozkwitają z każdej rany, oraz cios nazwany Różany taniec zgadzają się z andersenowskim przymusem tańca, którego nie da się przerwać, a tylko ściąć z nóg. Nazwa mówi o czarowaniu i opętaniu, ale opowieść nie mówi wprost o Andersenie — zbieżność zostaje domysłem.
+{{model pewnosc=55 pytanie="Czy Różowe Trzewiki przywołują andersenowskie czerwone trzewiki?"
+U Andersena Karen nie może postawić kroku w wybraną stronę. Tu obok „Różanego tańca” pojawia się „Stłamszony gest”. To zestawienie nasuwa myśl o utracie władzy nad ruchem. Trzewiki są jednak różowe, nie czerwone, a w kopalni nikt nie opowiada o dziewczynce.
 }}

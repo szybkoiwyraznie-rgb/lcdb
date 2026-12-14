@@ -16,6 +16,21 @@ pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja,
 tagi: [canto-iii, k-corp]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
+    zmiana: "Dante opisuje gwarny autobus. Nie podaje tytułu melodii Charon."
+    poprzednio: |
+      Powrót jest celowo cichy: „Odbiliśmy Złotą Gałąź, ale ponieśliśmy klęskę. Mimo to w autobusie było weselej niż zwykle, jakby wszyscy na siłę starali się o tym nie myśleć”. [[vergilius|Vergilius]] kupuje szaszłyki „dokładnie na liczbę osób”, [[charon|Charon]] nuci kolędę, a [[don-quixote|Don Quixote]] pyta o pozwolenie na jedzenie. Dante rezygnuje z mowy, bo „sam powiedziałem Sinclairowi, żeby nie dawał się spętać obecnej porażce” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
+    zmiana: "W 202 Dante zdążył zapytać. Demian odchodzi przed rozmową Kierownika z Sinclairem. Link prowadzi do postaci."
+    poprzednio: |
+      Sinclair przeżywa, a Dante czołga się do niego „resztką ciała” i mówi to, czego nie umiał powiedzieć przez całe Canto: „Może to i była twoja wina, Sinclair. No i co z tego… Nie dawaj się temu tak spętać”. Demian żegna się warunkowo — „Kiedy Sinclair mocno uwierzy w siłę serca i wzbije się w górę… wtedy wrócę” — i znika, zanim ktokolwiek zdąży zapytać, kim jest ([[demian|Demian]]; [[zlote-galezie|Złote Gałęzie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
+    zmiana: "W 203 zmienia się drugi wers o uśmiechu, nie pierwszy. Nie znamy melodii na podstawie słów."
+    poprzednio: |
+      Canto zamyka piosenka, która wraca tu po raz drugi — ta sama melodia, którą [[charon|Charon]] nucila w autobusie. Zaczyna się od „Stare dni ganiających za cieniami”, a kończy na „Wszystko dobrze”. Jedna linia różni się od wersji z Canto I — zamiast „Oby naprawdę dało się uśmiechać” pada w niej życzenie zapisane wprost ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+  - data: "2026-12-12 23:59"
     fragment: "Streszczenie"
     zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
     poprzednio: |
@@ -112,15 +127,17 @@ Finał Canto rozgrywa się pod [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzem T
 }}
 
 {{opracowanie
-Sinclair przeżywa, a Dante czołga się do niego „resztką ciała” i mówi to, czego nie umiał powiedzieć przez całe Canto: „Może to i była twoja wina, Sinclair. No i co z tego… Nie dawaj się temu tak spętać”. Demian żegna się warunkowo — „Kiedy Sinclair mocno uwierzy w siłę serca i wzbije się w górę… wtedy wrócę” — i znika, zanim ktokolwiek zdąży zapytać, kim jest ([[demian|Demian]]; [[zlote-galezie|Złote Gałęzie]]).
+„O czym ty mówisz? Kim jesteś?” Dante pyta, a [[demian-uczen|Demian]] odpowiada powitaniem. Zanim odejdzie, powierza mu opiekę nad Sinclairem. Gdy [[zlote-galezie|Złota Gałąź]] wyłania się ze wzgórz, Dante czołga się do chłopca. „Może to i była twoja wina, Sinclair”. Nazywa jego błąd drobnym i prosi: „Nie dawaj się temu tak spętać” ([[przybycie-demiana|Przybycie Demiana]]).
 }}
 
 {{opracowanie
-Powrót jest celowo cichy: „Odbiliśmy Złotą Gałąź, ale ponieśliśmy klęskę. Mimo to w autobusie było weselej niż zwykle, jakby wszyscy na siłę starali się o tym nie myśleć”. [[vergilius|Vergilius]] kupuje szaszłyki „dokładnie na liczbę osób”, [[charon|Charon]] nuci kolędę, a [[don-quixote|Don Quixote]] pyta o pozwolenie na jedzenie. Dante rezygnuje z mowy, bo „sam powiedziałem Sinclairowi, żeby nie dawał się spętać obecnej porażce” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+[[szaszlyki-na-pokladzie|W drodze powrotnej]] autobus rozbrzmiewa wiwatami [[don-quixote|Don Quixote]]. [[vergilius|Vergilius]] kupił wszystkim szaszłyki i właśnie pozwolił jej wziąć jeden. To Dante milczy. Miał wygłosić mowę, ale przypomniał sobie własną radę dla Sinclaira.
 }}
 
+## Pieśń końcowa
+
 {{opracowanie
-Canto zamyka piosenka, która wraca tu po raz drugi — ta sama melodia, którą [[charon|Charon]] nucila w autobusie. Zaczyna się od „Stare dni ganiających za cieniami”, a kończy na „Wszystko dobrze”. Jedna linia różni się od wersji z Canto I — zamiast „Oby naprawdę dało się uśmiechać” pada w niej życzenie zapisane wprost ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Po Calw wracają słowa znane z [[etap-filia-d-02|pierwszej]] i [[filia-j-03|drugiej wyprawy]]. W każdej z trzech pieśni najpierw pada „Oby naprawdę dało się uśmiechać”. Dopiero przy drugim życzeniu słychać drobną różnicę. Kiedy [[charon|Charon]] nuci w autobusie, nie słyszymy słów. Gregorowi jej melodia przypomina święta.
 }}
 
 {{dostawa

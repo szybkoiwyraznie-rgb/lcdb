@@ -1,3 +1,7 @@
+## 2026-12-12 — Kto mówi „dla siebie”?
+
+W [[zbrodnia-i-kara|powieści]] Rodion mówi Soni, że zabił dla siebie. W [[wyznanie-rodion|lodowym zamku]] to Sonya mówi tak do Rodii. Także [[przemiana|jabłko Gregora]], [[demian|strach Sinclaira]] i [[boska-komedia|gwiazda Dantego]] inaczej wyglądają, gdy posłuchać, kto o nich opowiada.
+
 ## 2026-12-12 — Kto dzieli ból?
 
 [[dzielic-bol|Sinclair]] spodziewa się, że przebiją mu serce, a pyta Dantego, czy to wytrzyma. W Calw role się odwrócą. Teraz Kierownik będzie szukał słów, które pozwolą chłopcu [[ciezar-winy|unieść własną winę]]. Gregor znalazł takie słowa dla Yuri, kiedy sam ledwo oddychał.

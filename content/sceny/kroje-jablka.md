@@ -22,6 +22,11 @@ sekcje_analizy:
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Po przebudzeniu Gregor przechodzi do czasu teraźniejszego. Nie kończy na nazwaniu siebie szkodnikiem."
+    poprzednio: |
+      Gregor zaczyna od snu: „Miałem chyba kiedyś niespokojny, koszmarny sen”. Kończy na tym, że przemienił się „w ohydnego szkodnika”. Całe pierwsze zdanie Przemiany mówi o Gregorze Samsie, który budzi się z niespokojnych snów. Może krojenie jabłek, „które masz przed sobą”, to obraz pracy, którą kazano mu wykonywać po operacji. Opowieść tego nie wyjaśnia.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Tomah wprost przypisuje zabieg Hermann. Nierozpoznany pozostaje głos po próbie z jabłkiem."
     pewnosc_poprzedniego: 90
     pewnosc: 85
@@ -132,5 +137,5 @@ Teraz kroi jabłka: „Jedne były twarde, inne mączyste, miękkie, soczyste”
 }}
 
 {{model
-Gregor zaczyna od snu: „Miałem chyba kiedyś niespokojny, koszmarny sen”. Kończy na tym, że przemienił się „w ohydnego szkodnika”. Całe pierwsze zdanie Przemiany mówi o Gregorze Samsie, który budzi się z niespokojnych snów. Może krojenie jabłek, „które masz przed sobą”, to obraz pracy, którą kazano mu wykonywać po operacji. Opowieść tego nie wyjaśnia.
+W [[przemiana|Przemianie]] jabłko zatrzymuje Gregora w miejscu. Tutaj po przecięciu owocu można wreszcie wyjść. A jednak właśnie wtedy zaczyna się ta część koszmaru, która nie kończy się po przebudzeniu. Krótkie „Kroję jabłka” brzmi tak, jakby polecenie sprzed lat wciąż obowiązywało.
 }}

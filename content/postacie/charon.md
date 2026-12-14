@@ -13,6 +13,16 @@ tagi: [autobus, mapa]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Brak wspomnienia nie jest zaprzeczeniem. Gregor nie wymienia tytułu."
+    poprzednio: |
+      W drodze powrotnej Charon znów nuci. Tym razem [[gregor|Gregor]] poznaje świąteczną melodię i przypomina jej, że do Bożego Narodzenia jeszcze daleko. Charon sama wyznacza dzień świąt, tak jak w drodze do Gniazda sama rozstrzygała, kiedy jest wesoła. Wtedy sprzeciwiła się wspomnieniu Vergiliusa, teraz wystarcza jej jedno zdanie przeciw całemu kalendarzowi: „Jak Charon czuje, że są święta, to są.” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "W 114 Vergilius mówi o wrażeniu, Charon odpowiada słowami."
+    poprzednio: |
+      W [[nucenie|drodze do K Corp.]] nuci. Kiedy [[vergilius|Vergilius]] przypomina jej, że dawniej nuciła tę piosenkę ze smutku, odpowiada: „Charon nie pamięta.” Co do dzisiejszego nastroju nie ma wątpliwości. Już na pierwsze pytanie o dobry humor kiwa głową. O tunelu mówi przewodnik, nie ona.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Charon odróżnia własny nastrój od wspomnienia przewodnika."
     poprzednio: |
       W drodze do K Corp. Charon nuci — „… … …”, „W autobusie słychać nucenie Charon.” — i stawia własną miarę radości: „Mhm. Jak jest dobry humor, to się śpiewa.” oraz „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” Choć [[vergilius|Vergilius]] „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.”, świat, który nuci, jest „cichy i bezbarwny” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” ([[nucenie|Nucenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
@@ -113,7 +123,7 @@ Na prośbę Rodion o stek Vergilius odpowiada pytaniem do Charon. Kierowczyni [[
 ### Canto III
 
 {{opracowanie
-W [[nucenie|drodze do K Corp.]] nuci. Kiedy [[vergilius|Vergilius]] przypomina jej, że dawniej nuciła tę piosenkę ze smutku, odpowiada: „Charon nie pamięta.” Co do dzisiejszego nastroju nie ma wątpliwości. Już na pierwsze pytanie o dobry humor kiwa głową. O tunelu mówi przewodnik, nie ona.
+[[nucenie|W drodze do K Corp.]] Charon wyjaśnia: „Jak jest dobry humor, to się śpiewa”. [[vergilius|Vergilius]] sądził, że dawniej nuciła tę piosenkę, kiedy było jej smutno. Charon nie pamięta. O tunelu mówi przewodnik, nie ona.
 }}
 
 {{opracowanie
@@ -125,7 +135,7 @@ Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do 
 }}
 
 {{opracowanie
-W drodze powrotnej Charon znów nuci. Tym razem [[gregor|Gregor]] poznaje świąteczną melodię i przypomina jej, że do Bożego Narodzenia jeszcze daleko. Charon sama wyznacza dzień świąt, tak jak w drodze do Gniazda sama rozstrzygała, kiedy jest wesoła. Wtedy sprzeciwiła się wspomnieniu Vergiliusa, teraz wystarcza jej jedno zdanie przeciw całemu kalendarzowi: „Jak Charon czuje, że są święta, to są.” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+[[szaszlyki-na-pokladzie|W drodze powrotnej]] Charon znów nuci. [[gregor|Gregor]] przypomina jej, że do Bożego Narodzenia daleko. „Jak Charon czuje, że są święta, to są”. O tym, jaki ma dziś nastrój, Charon wie więcej niż przewodnik i kalendarz razem wzięci.
 }}
 
 ### Intervallo I

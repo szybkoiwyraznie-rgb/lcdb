@@ -24,6 +24,11 @@ sekcje_analizy:
 tagi: [pamiec, gwiazda, kontrakt, las]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Kolejność w 001 jest odwrócona. Faust używa imienia, ale nie wiadomo, czy je nadaje."
+    poprzednio: |
+      Scena jest gęsto utkana z odniesień do [[boska-komedia|Boskiej komedii]]. Tytuł rozdziału (*Selva Oscura*) i zdanie „Zgubiłem drogę w czarnym, ciemnym lesie” odsyłają do pierwszych wersów *Piekła*. Trójka napastników — pantera, lew i wilk — odpowiada trzem bestiom, które w pieśni I zagradzają wędrowcowi drogę. Pierwsze słowa [[faust|Faust]] oraz hasło kontraktu „Idź za swoją gwiazdą” powtarzają radę z pieśni XV, a sam bohater otrzymuje imię autora poematu.
+  - data: "2026-12-12 23:59"
     fragment: "Analiza"
     zmiana: "Pierwsze luki występują przed kontraktem. Nie każda gwiazdka musi zastępować to samo słowo."
     pewnosc_poprzedniego: 70
@@ -221,7 +226,7 @@ Najwięcej mówi zmiana w ciągu kilku chwil. Najpierw Dante nie chce zdradzić 
 ## Nawiązania literackie i kulturowe
 
 {{model
-Scena jest gęsto utkana z odniesień do [[boska-komedia|Boskiej komedii]]. Tytuł rozdziału (*Selva Oscura*) i zdanie „Zgubiłem drogę w czarnym, ciemnym lesie” odsyłają do pierwszych wersów *Piekła*. Trójka napastników — pantera, lew i wilk — odpowiada trzem bestiom, które w pieśni I zagradzają wędrowcowi drogę. Pierwsze słowa [[faust|Faust]] oraz hasło kontraktu „Idź za swoją gwiazdą” powtarzają radę z pieśni XV, a sam bohater otrzymuje imię autora poematu.
+*Selva Oscura*, a zaraz potem Pantera, Lew i Wilk. Jak na początku [[boska-komedia|Boskiej komedii]] wędrowiec gubi drogę w lesie i spotyka trzy bestie. [[faust|Faust]] sięga znacznie dalej, do pieśni XV. Zaczyna od portu chwały, a kończy słowami „Idź za swoją gwiazdą”. W poemacie Brunetto mówi najpierw o gwieździe. Tutaj właśnie te słowa Dante ma powtórzyć.
 
 Imię przewodniczki i słowo „kontrakt” przywołują z kolei [[faust-goethego|Fausta Goethego]] — dramat o pakcie, który oddaje człowieka cudzej władzy.
 }}

@@ -16,6 +16,17 @@ pojecia: [anomalie, enkefalina, skrzydla, cofanie-zegara, zlote-galezie, tozsamo
 tagi: [loch, l-corp, g-corp, anomalie, zdrada]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "Ten sam tekst zamyka dwa różne rozdziały. Odczytanie przy masce nie wskazuje wykonawcy."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Śpiewający mówi o starych dniach, o tym, że „cisnęły mi gardło”, i o konieczności patrzenia naprzód: „Muszę ruszać krokiem naprzód / Płonąc, aż we mnie nic nie zostanie”. Pasuje to do kogoś, kto przeszedł przez wojnę i koszmar, jak Grzesznicy w Canto I. Tekst jest jednak w liczbie pojedynczej, a żadna postać nie śpiewa go w scenie. Opowieść nie wskazuje śpiewającego.
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "Zestawiono konkretne słowa Gregora z zakończeniem 053 zamiast przypisywać wykonawcę na podstawie wojny."
+    poprzednio: |
+      Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Rzucono mnie w burzliwe dni” odpowiada wyprawie, na którą Vergilius wysyła Grzeszników razem z Fikserami ([[kim-jest-vergilius|Kim jest Vergilius?]]). „Muszę ruszać krokiem naprzód” brzmi jak odpowiedź Gregora na pytanie, jak uciekać przed dłonią z nieba: „może odpowiedzią jest przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). „Te minione czasy, które cisnęły mi gardło” wraca do jego wspomnień z pola bitwy i plakatu, na którym „Wojna się skończyła” ([[wojna-sie-skonczyla|Wojna się skończyła]]). „Z tym, co mi teraz czasu zostało” pada w świecie, w którym Dante cofa czas, żeby wskrzesić Grzeszników ([[cofanie-zegara|Cofanie zegara]]).
+  - data: "2026-12-12 23:59"
     fragment: "Przeciwnicy"
     zmiana: "Macka pojawia się przed walką z Jabłkiem. Nikt nie nazywa wtedy napastnika."
     poprzednio: |
@@ -160,9 +171,9 @@ Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadn
 }}
 
 {{opracowanie
-Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Rzucono mnie w burzliwe dni” odpowiada wyprawie, na którą Vergilius wysyła Grzeszników razem z Fikserami ([[kim-jest-vergilius|Kim jest Vergilius?]]). „Muszę ruszać krokiem naprzód” brzmi jak odpowiedź Gregora na pytanie, jak uciekać przed dłonią z nieba: „może odpowiedzią jest przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). „Te minione czasy, które cisnęły mi gardło” wraca do jego wspomnień z pola bitwy i plakatu, na którym „Wojna się skończyła” ([[wojna-sie-skonczyla|Wojna się skończyła]]). „Z tym, co mi teraz czasu zostało” pada w świecie, w którym Dante cofa czas, żeby wskrzesić Grzeszników ([[cofanie-zegara|Cofanie zegara]]).
+„Wszystko dobrze, bo mogę żyć dalej”. W [[trzeba-dalej-zyc|trującym gazie]] Gregor mówił Yuri, że trzeba dalej żyć. Teraz sam wraca do autobusu, a przy szybie kołysze się jej maska. Jak trudno przy tym widoku powtórzyć ostatnie dwa słowa pieśni.
 }}
 
-{{model pewnosc=45 pytanie="Czy piosenka mówi głosem Grzeszników?"
-Śpiewający mówi o starych dniach, o tym, że „cisnęły mi gardło”, i o konieczności patrzenia naprzód: „Muszę ruszać krokiem naprzód / Płonąc, aż we mnie nic nie zostanie”. Pasuje to do kogoś, kto przeszedł przez wojnę i koszmar, jak Grzesznicy w Canto I. Tekst jest jednak w liczbie pojedynczej, a żadna postać nie śpiewa go w scenie. Opowieść nie wskazuje śpiewającego.
+{{opracowanie
+Te same słowa o minionych czasach i kroku naprzód wrócą [[filia-j-03|po wyjściu z lodowego zamku]]. Tam nie będzie przy nich wspomnienia wojny. Będzie Rodia, która jeszcze nie chce się ogrzać.
 }}

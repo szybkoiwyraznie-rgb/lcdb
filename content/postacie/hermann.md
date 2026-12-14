@@ -9,6 +9,11 @@ pojecia: [zlote-galezie, anomalie]
 tagi: [g-corp, galaz, wrog]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Imię"
+    zmiana: "Imię pochodzi z biografii, jabłka z opowiadania. Nie utożsamiono głosu z Hermann."
+    poprzednio: |
+      Hermann z opowieści to kobieta, dyrektorka, która nazywa Gregora „synu” ([[prezent-dla-syna|Prezent dla syna]]). Imię ojca Kafki nosi tu postać matczyna: autorytatywna, władcza, mówiąca o „prezencie” i „zdolności” jak o własnym dziele. Odwrócenie jest podwójne — ojciec staje się matką, a syn, który w noweli budzi się jako owad, tu dostaje od „matki” zdolność i prezent.
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Usunięto podwójną kropkę po nazwie firmy."
     poprzednio: |
@@ -51,6 +56,7 @@ interpretacje:
       Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Przed operacją Gregor słyszy kobiecy głos: „Nareszcie się udało. Wiedziałam. Operacja się powiodła” i życzenia urodzinowe ([[kroje-jablka|Kroję jabłka]]).
 frakcje: [n-corp]
 watki: [polujacy-na-zlote-galezie]
+konteksty: [przemiana]
 utworzono: 2026-12-01
 ---
 
@@ -123,5 +129,5 @@ Hermann Kafka (1852–1931) to ojciec Franza Kafki, praski kupiec galanteryjny. 
 }}
 
 {{model
-Hermann z opowieści to kobieta, dyrektorka, która nazywa Gregora „synu” ([[prezent-dla-syna|Prezent dla syna]]). Imię ojca Kafki nosi tu postać matczyna: autorytatywna, władcza, mówiąca o „prezencie” i „zdolności” jak o własnym dziele. Odwrócenie jest podwójne — ojciec staje się matką, a syn, który w noweli budzi się jako owad, tu dostaje od „matki” zdolność i prezent.
+Dyrektorka nosi imię ojca pisarza. Sama zwraca się do [[gregor|Gregora]] słowem „synu”. Z ojcem bohatera [[przemiana|Przemiany]] można ją zestawić przez jabłko, choć głos, który gratuluje Gregorowi po przecięciu owocu, pozostaje bez imienia.
 }}

@@ -14,6 +14,13 @@ konteksty: [faust-goethego]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Słowa"
+    zmiana: "Nieprzywiązywanie się do sukcesu nie odwraca zakładu. Zakład dotyczy pragnienia zatrzymania chwili."
+    pewnosc_poprzedniego: 45
+    pewnosc: 40
+    poprzednio: |
+      Bohater dramatu Goethego, uczony, który przestudiował wszystko i wciąż nic nie wie, zakłada się z Mefistofelesem ([[faust-goethego|Faust]]). Przegra, jeśli kiedykolwiek zechce zatrzymać chwilę, bo będzie tak piękna. Faust z autobusu jest jego odwrotnością w obu sprawach. Mówi: „znam wszystkie odpowiedzi”, i żadnej chwili nie chce zatrzymać: „Proszę nie przywiązywać się do sukcesu”, „Czy jest jakiś powód, by się z tego cieszyć?”. Może to celowe odbicie pierwowzoru. Może też po prostu chłód geniusza, o którym mówią akta. Opowieść tego nie rozstrzyga.
+  - data: "2026-12-12 23:59"
+    fragment: "Słowa"
     zmiana: "Wspomnienie dawnego hobby nie daje drugiej przesłanki do utożsamienia gwiazd."
     pewnosc_poprzedniego: 40
     poprzednio: |
@@ -98,6 +105,6 @@ Nie wiązałam z tym wielkich nadziei.
 Sukces i porażkę traktuje tak samo: do pierwszego nie należy się „przywiązywać”, drugiej nie należy „rozpamiętywać”. Po zwycięstwie pyta, czy jest „jakiś powód, by się z tego cieszyć”. Po największym przyznaje tylko, że wynik był „nieco powyżej oczekiwań”. Porażkę kwituje tak jak po pierwszej przegranej walce w Prologu, gdy mówiła „Nie mówiłam, że wygramy” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]): „Nie wiązałam z tym wielkich nadziei”.
 }}
 
-{{model pewnosc=45 pytanie="Czy słowa Faust odwracają zakład bohatera Goethego?"
-Bohater dramatu Goethego, uczony, który przestudiował wszystko i wciąż nic nie wie, zakłada się z Mefistofelesem ([[faust-goethego|Faust]]). Przegra, jeśli kiedykolwiek zechce zatrzymać chwilę, bo będzie tak piękna. Faust z autobusu jest jego odwrotnością w obu sprawach. Mówi: „znam wszystkie odpowiedzi”, i żadnej chwili nie chce zatrzymać: „Proszę nie przywiązywać się do sukcesu”, „Czy jest jakiś powód, by się z tego cieszyć?”. Może to celowe odbicie pierwowzoru. Może też po prostu chłód geniusza, o którym mówią akta. Opowieść tego nie rozstrzyga.
+{{model pewnosc=40 pytanie="Czy pewność Faust co do własnej wiedzy jest odpowiedzią na zwątpienie uczonego?"
+„Znam wszystkie odpowiedzi” brzmi jak przechwałka w sam raz na przekór rozczarowanemu uczonemu z [[faust-goethego|dramatu Goethego]]. Ale czy wobec pięknej chwili oboje zachowaliby się inaczej? Uczony ryzykuje przegraną, gdyby zapragnął ją zatrzymać. Grzesznica radzi nie przywiązywać się do sukcesu. Pod tym akurat mógłby się podpisać.
 }}

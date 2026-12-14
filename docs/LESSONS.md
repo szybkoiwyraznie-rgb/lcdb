@@ -327,3 +327,8 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 Sam poprawny cytat nie dowodzi, że na karcie znalazła się cała historia. Na kartach Ishmael z Shi i Rodion z Zwei (191 i 195) zamiast tekstu został `$hist`. Build i `npm run zapis` porównują teraz historię wraz z nagłówkiem z właściwym archiwum, także gdy historia ma osobny plik (125 i 126). Nie kopiuj historii do sceny.
 
 Sprawdzaj domknięcia warstw przed renderowaniem, na wszystkich typach kart. Pojedynczy nawias zamykający lub cztery zamiast dwóch potrafił ukryć następne pytanie w indeksie, mimo że było widoczne w źródle. Składnia wewnątrz `:::zapis` pozostaje dosłowna.
+
+## 2.40. Przypis w poprzedniej wersji (2026-12-12)
+
+- **Pułapka:** dosłowny akapit kwerendy w `interpretacje[].poprzednio` zawiera także `{{zrodlo …}}`. Po zmianach w „Wesołej piosence” test wszystkich tras wykrył surową dyrektywę, choć sam build przechodził.
+- **Zasada:** nie obcinać przypisu z archiwalnego brzmienia. W widoku historii pokazać tytuł, datę i adres jako tekst dawnego źródła, bez włączania go do aktualnych przypisów i bez renderowania HTML z cytatu. Regresja w `test/silnik.test.js` obejmuje dwa źródła, kolejność atrybutów i znaki specjalne.

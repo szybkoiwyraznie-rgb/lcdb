@@ -17,6 +17,24 @@ sekcje_analizy:
 tagi: [kasyno, j-corp, canto-ii]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Wspólny tytuł nie wystarcza do utożsamienia układu pięter i intencji śpiewających."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Maszyny fabryki śpiewają „The Game of Death!”, a kopalnia schodzi piętro po piętrze ku istotom, które stają coraz większe — jak wieża filmu, w której każde piętro ma swojego strażnika. Opowieść nie mówi jednak wprost, czy piosenka ma przywoływać właśnie ten film.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Kontenery ruszają przy muzyce. Słowa słychać po otwarciu drzwi z ust podpisanej postaci."
+    pewnosc_poprzedniego: 60
+    pewnosc: 45
+    poprzednio: |
+      Piosenka rusza „Ledwie Meursault skończył mówić”, a drzwi otwierają się, gdy „Kontenery skończyły pracę” — śpiew toczy się w rytm pracy linii, jakby fabryka odzywała się sama z siebie, w stylu alarmu A-LARM!!!, który niesie ze sobą każda z jej istot. Słowa piosenki opisują fabrykę jej własnym językiem: praca jest „Ale frajda!!!”, a dla wzmocnionych ludzi „Mierć!!!!” nie kończy wstawania z martwych.
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Do porównania wystarcza tytuł. Nie przypisano każdemu piętru silniejszego strażnika."
+    poprzednio: |
+      „The Game of Death!” to tytuł filmu z Bruce'em Lee — *Game of Death* (po polsku *Gra śmierci*), w którym bohater wędruje w górę pagody, a na każdym piętrze czeka go mocniejszy strażnik; najtrudniejsza walka czeka na szczycie. {{zrodlo tytul="Game of Death — Wikipedia" adres="https://en.wikipedia.org/wiki/Game_of_Death" data="2026-12-05"}}
+  - data: "2026-12-12 23:59"
     fragment: "Analiza"
     zmiana: "Faust wnioskuje o pracy w tunelach. Związek między wzmocnionymi ludźmi a brakiem strażników pozostaje domysłem."
     pewnosc_poprzedniego: 65
@@ -73,16 +91,16 @@ Po „Wykorzystaliśmy zamieszanie i zeszliśmy niżej.” ([[przypadek-i-tyle|P
 W [[kawalek-papieru|skarbcu]] ochrona miała pod kluczem stworzenia, których nie potrafiła opanować. Niżej nie widać już strażników, a z kontenerów wychodzą wzmocnieni ludzie i od razu wskazują załogę. Sama ich obecność może odstraszać intruzów. Faust wiąże jednak masową produkcję z kopaniem tuneli, nie z pilnowaniem wejścia.
 }}
 
-{{model pewnosc=60 pytanie="Czym jest wesoła piosenka kontenerów?"
-Piosenka rusza „Ledwie Meursault skończył mówić”, a drzwi otwierają się, gdy „Kontenery skończyły pracę” — śpiew toczy się w rytm pracy linii, jakby fabryka odzywała się sama z siebie, w stylu alarmu A-LARM!!!, który niesie ze sobą każda z jej istot. Słowa piosenki opisują fabrykę jej własnym językiem: praca jest „Ale frajda!!!”, a dla wzmocnionych ludzi „Mierć!!!!” nie kończy wstawania z martwych.
+{{model pewnosc=45 pytanie="Czy wesołą piosenkę od początku śpiewają zamknięci w środku ludzie?"
+Wesołą piosenkę słychać, gdy kontenery ruszają. „Ale frajda!!!” pada już po otwarciu drzwi. Może [[chcesz-oberwach-bolesnie|istota w środku]] śpiewała od początku. Dante zauważa, że śpiewający wskazują na nich. Nie mówi, skąd dobiegała muzyka przed otwarciem drzwi.
 }}
 
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-„The Game of Death!” to tytuł filmu z Bruce'em Lee — *Game of Death* (po polsku *Gra śmierci*), w którym bohater wędruje w górę pagody, a na każdym piętrze czeka go mocniejszy strażnik; najtrudniejsza walka czeka na szczycie. {{zrodlo tytul="Game of Death — Wikipedia" adres="https://en.wikipedia.org/wiki/Game_of_Death" data="2026-12-05"}}
+*Game of Death* to angielski tytuł filmu z Bruce’em Lee. {{zrodlo tytul="Game of Death — Wikipedia" adres="https://en.wikipedia.org/wiki/Game_of_Death" data="2026-12-05"}}
 }}
 
-{{model pewnosc=55 pytanie="Czy „The Game of Death!” przywołuje film z Bruce'em Lee?"
-Maszyny fabryki śpiewają „The Game of Death!”, a kopalnia schodzi piętro po piętrze ku istotom, które stają coraz większe — jak wieża filmu, w której każde piętro ma swojego strażnika. Opowieść nie mówi jednak wprost, czy piosenka ma przywoływać właśnie ten film.
+{{opracowanie
+„The Game of Death!” pada między okrzykami o zabawie a wołaniem „Mierć!”. Słowa przypominają tytuł filmu, lecz nawet bez tego skojarzenia łączą dwie rzeczy, które dla śpiewających najwyraźniej do siebie pasują. Dante widzi, na kogo wskazują, i woli uciekać.
 }}

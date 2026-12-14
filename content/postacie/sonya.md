@@ -13,6 +13,11 @@ tagi: [jurodiwi, canto-ii, kasyno]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Imię"
+    zmiana: "Konkretny odpowiednik rozmowy w V.4 zastępuje przypisanie cech na podstawie etymologii."
+    poprzednio: |
+      Imię żeńskie nosi w opowieści mężczyzna — ten sam, który przewodzi [[jurodiwi|Jurodiwym]], ugrupowaniu przywodzącemu na myśl głupców dla Chrystusa ([[jurodiwy|jurodiwi]]). Zestawienie z bohaterką Dostojewskiego współbrzmi z tymi obrazami: mądrość imienia i trwanie przy jednym celu mimo nędzy „rodzinnych stron” to cechy, jakie opowieść przypisuje Sonyi z [[j-corp|J Corp.]]. Skąd wzięło się to miano, opowieść jeszcze nie pokazała — na kartę trafia tylko współbrzmienie, bez dalszych losów bohaterki powieści.
+  - data: "2026-12-12 23:59"
+    fragment: "Imię"
     zmiana: "W Zaułkach słyszymy tylko dwoje rozmówców. Nie znamy warunków współpracy ani listy wtajemniczonych."
     pewnosc_poprzedniego: 60
     pewnosc: 30
@@ -23,6 +28,7 @@ interpretacje:
     zmiana: "Hermann podsunęła metodę i chciała Gałęzi. Nie cytuje pełnego polecenia."
     poprzednio: |
       Po zamku jego droga prowadzi nie do Jurodiwych, a do [[hermann|Hermann]] z [[n-corp|N Corp.]] — i to ona jest zleceniodawczynią zadania: „Nie zbeszta mnie pani? Przecież nie wykonałem zadania, które mi pani zleciła.” Zlecenie dotyczyło [[zlote-galezie|Złotej Gałęzi]] („Gdybyś jeszcze przyniósł Złotą Gałąź, to bym cię nawet pochwaliła.”), a metoda — pokazanie [[rodion|Rodion]] „tamtego świata” — była „metodą, którą pani podsunęła”. Hermann ocenia go bez gniewu, bo ważniejsze jest dla niej, „kto na końcu weźmie do ręki cały pęk” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+konteksty: [zbrodnia-i-kara]
 utworzono: 2026-12-05
 ---
 
@@ -79,5 +85,5 @@ Imię Sonya to rosyjska forma imienia Zofia, wywodzącego się od greckiego σο
 }}
 
 {{model
-Imię żeńskie nosi w opowieści mężczyzna — ten sam, który przewodzi [[jurodiwi|Jurodiwym]], ugrupowaniu przywodzącemu na myśl głupców dla Chrystusa ([[jurodiwy|jurodiwi]]). Zestawienie z bohaterką Dostojewskiego współbrzmi z tymi obrazami: mądrość imienia i trwanie przy jednym celu mimo nędzy „rodzinnych stron” to cechy, jakie opowieść przypisuje Sonyi z [[j-corp|J Corp.]]. Skąd wzięło się to miano, opowieść jeszcze nie pokazała — na kartę trafia tylko współbrzmienie, bez dalszych losów bohaterki powieści.
+W [[zbrodnia-i-kara|powieści]] Sonia słucha, jak Rodion próbuje wyjaśnić, dlaczego zabił. W [[wyznanie-rodion|lodowym zamku]] imię Soni nosi mężczyzna. Nie czeka, aż Rodia sama podważy własne usprawiedliwienie. Robi to za nią.
 }}

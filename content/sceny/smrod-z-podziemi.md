@@ -19,6 +19,14 @@ sekcje_analizy:
   - "Złotko, ty się boisz robaków? → Greg i robaki"
   - "Żyła złota → Lobotomy Dream"
   - "Nie w stylu Yi Sanga → Kapitan"
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Żyła złota uzasadnia porównanie, nie wskazuje Kalifornii ani konkretnej gorączki historycznej."
+    pewnosc_poprzedniego: 70
+    pewnosc: 65
+    poprzednio: |
+      Ishmael sama nazywa filię „prawdziwą żyłą złota”. „Rush” brzmi jak angielskie *gold rush*, a „Dream” jak *California Dream*, marzenie, które w czasach gorączki złota obiecywało szybkie bogactwo każdemu ([[enkefalina|Enkefalina]]). Yi Sang ma rację, że angielszczyzna coś zaciera. Pod chwytliwymi hasłami kryją się trupy w podziemiach.
 utworzono: 2026-11-30
 ---
 
@@ -128,8 +136,8 @@ Na widok zwłok [[gregor|Gregor]] mówi tylko: „…Pospieszmy się”. [[rodio
 [[ishmael|Ishmael]] tłumaczy, skąd te trupy: „To miejsce stało się teraz prawdziwą żyłą złota, więc zjeżdża się tu każdy byle kto”. Wśród Fikserów i Syndykatów krążą hasła Lobotomy Dream i Enkephalin Rush. Chodzi o [[enkefalina|Enkefalinę]], którą da się wydobyć z ruin. [[ryoshu|Ryōshū]] skraca je po swojemu: „L.D., E.R.… Zgrabne skróty…”. Yi Sang pyta, czy „taka angielszczyzna nie zaciera pierwotnego sensu”.
 }}
 
-{{model pewnosc=70 pytanie="Czy Lobotomy Dream i Enkephalin Rush naśladują amerykańską gorączkę złota?"
-Ishmael sama nazywa filię „prawdziwą żyłą złota”. „Rush” brzmi jak angielskie *gold rush*, a „Dream” jak *California Dream*, marzenie, które w czasach gorączki złota obiecywało szybkie bogactwo każdemu ([[enkefalina|Enkefalina]]). Yi Sang ma rację, że angielszczyzna coś zaciera. Pod chwytliwymi hasłami kryją się trupy w podziemiach.
+{{model pewnosc=65 pytanie="Czy „Enkephalin Rush” to gorączka złota w dawnych filiach?"
+Ishmael najpierw nazywa filię „żyłą złota”. Zaraz potem w „Enkephalin Rush” miejsce złota z angielskiego *gold rush* zajmuje [[enkefalina|Enkefalina]]. Może oba hasła kuszą obietnicą szybkiego wzbogacenia. Yi Sang słyszy w nich raczej sposób na zatarcie sensu. U ich stóp leżą jeszcze ciepłe zwłoki.
 }}
 
 {{opracowanie

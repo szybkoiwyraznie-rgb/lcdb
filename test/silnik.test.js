@@ -196,6 +196,17 @@ test('walidacja specyficznych pól Limbus Company oraz twardej granicy fabuły',
   assert.ok(wiernosc.some((p) => /nie jest dosłownym fragmentem/.test(p)));
 });
 
+test('historia zachowuje dane dawnych źródeł jako tekst, bez aktywnych znaczników', () => {
+  const poprzednio = 'Dawny opis. {{zrodlo tytul="A & B" adres="https://example.org/a" data="2026-11-26"}}\n\n'
+    + '{{zrodlo adres="https://example.org/b" data="2026-11-27" tytul="<i>Drugi</i>"}}';
+  const wpis = { data: '2026-11-28 12:00', fragment: 'Opis', zmiana: 'Korekta.', poprzednio };
+  const html = historiaInterpretacjiHtml({ interpretacje: [wpis] }, 'Opis');
+  assert.ok(html.includes('A &amp; B, 2026-11-26, https://example.org/a'));
+  assert.ok(html.includes('&lt;i&gt;Drugi&lt;/i&gt;, 2026-11-27, https://example.org/b'));
+  assert.doesNotMatch(html, /\{\{zrodlo|<a |<i>/);
+  assert.equal(wpis.poprzednio, poprzednio);
+});
+
 test('historiaInterpretacjiHtml oraz spisBoksowHtml renderują ślad rewizji i szybkie menu boksów', () => {
   const strona = {
     interpretacje: [

@@ -15,6 +15,22 @@ watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 tagi: [kasyno, j-corp, canto-ii]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "Po 053, 111 i 203 można porównać uśmiechy, ale nie przypisać słów Rodion."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Obrazy „te minione czasy, które cisnęły mi gardło” i „Rzucono mnie w burzliwe dni” układają się w historię kogoś, kto wraca do miejsca z przeszłości i zastaje je obcym — a tak w Canto II wygląda droga [[rodion|Rodion]] przez kasyno, lombard i kopalnię. Kontrargument jest ten sam co w Canto I: tekst jest w pierwszej osobie liczby pojedynczej, a w scenie nie ma śpiewającego; mogłaby to być równie dobrze pieśń całej wyprawy albo [[sonya|Sonyi]]. Opowieść nie wskazuje wykonawcy — dopóki nie wskaże, wolno mówić tylko o zbieżności obrazów, nie o autorstwie.
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "053 i 111 mają identyczne słowa. Odmienny szyk pojawia się dopiero w 203."
+    poprzednio: |
+      Tekst przyszedł osobnym plikiem, bez podpisu i bez sceny — jak piosenka z zamknięcia Canto I. Obie wersje są tym samym utworem: na dwadzieścia pięć wersów różni je jedno słowo, w wersie o uśmiechu — tam „Oby mi się udało się uśmiechać”, tutaj „Oby udało mi się uśmiechać”. Reszta, od „Stare dni ganiających za cieniami” po „Wszystko dobrze”, stoi bez zmian, więc pieśń wraca w Canto II jako ten sam tekst, a nie nowa pieśń ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "Wers nie jest nowy. Skojarzenie z Sonyą nie identyfikuje głosu."
+    poprzednio: |
+      Pieśń zamyka kronikę Canto II tak samo, jak zamykała Canto I: nie śpiewa jej żadna postać, a tekst nie wskazuje wykonawcy. Wraca ten sam utwór — „Stare dni ganiających za cieniami / Pozostają tylko próżne wspomnienia” — i ta sama końcowa linia: „Wszystko dobrze”. Po zejściu przez kasyno, kopalnię i lodowy zamek powtórzenie brzmi inaczej niż na wyjeździe z Filia D-02: „Biegłem bez wytchnienia” pasuje teraz do [[rodion|Rodion]], która w kasynie szukała „swojego” skarbu, a „W dłoniach został mi tylko pył popiołu” — do [[sonya|Sonyi]], który spalił wszystkie wygrane pieniądze ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+  - data: "2026-12-12 23:59"
     fragment: "Streszczenie"
     zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
     poprzednio: |
@@ -91,13 +107,13 @@ Wszystko dobrze
 }}
 
 {{opracowanie
-Pieśń zamyka kronikę Canto II tak samo, jak zamykała Canto I: nie śpiewa jej żadna postać, a tekst nie wskazuje wykonawcy. Wraca ten sam utwór — „Stare dni ganiających za cieniami / Pozostają tylko próżne wspomnienia” — i ta sama końcowa linia: „Wszystko dobrze”. Po zejściu przez kasyno, kopalnię i lodowy zamek powtórzenie brzmi inaczej niż na wyjeździe z Filia D-02: „Biegłem bez wytchnienia” pasuje teraz do [[rodion|Rodion]], która w kasynie szukała „swojego” skarbu, a „W dłoniach został mi tylko pył popiołu” — do [[sonya|Sonyi]], który spalił wszystkie wygrane pieniądze ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+„W dłoniach został mi tylko pył popiołu”. Po wyprawie do lodowego zamku te słowa łatwo przypisać [[sonya|Sonyi]]. [[gdzies-w-zauolkach|Hermann]] wypomina mu przecież, że spalił pieniądze. Tyle że popiół był już w pieśni po [[etap-filia-d-02|pierwszej filii]].
 }}
 
 {{opracowanie
-Tekst przyszedł osobnym plikiem, bez podpisu i bez sceny — jak piosenka z zamknięcia Canto I. Obie wersje są tym samym utworem: na dwadzieścia pięć wersów różni je jedno słowo, w wersie o uśmiechu — tam „Oby mi się udało się uśmiechać”, tutaj „Oby udało mi się uśmiechać”. Reszta, od „Stare dni ganiających za cieniami” po „Wszystko dobrze”, stoi bez zmian, więc pieśń wraca w Canto II jako ten sam tekst, a nie nowa pieśń ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+„Oby udało mi się uśmiechać”. Po obu wyprawach życzenie brzmi tak samo. W [[na-pokladzie-mephistophelesa|autobusie]] Rodia uśmiecha się szeroko, lecz Dante przez chwilę dostrzega w jej spojrzeniu niepokój.
 }}
 
-{{model pewnosc=45 pytanie="Czy pieśń mówi głosem Rodion?"
-Obrazy „te minione czasy, które cisnęły mi gardło” i „Rzucono mnie w burzliwe dni” układają się w historię kogoś, kto wraca do miejsca z przeszłości i zastaje je obcym — a tak w Canto II wygląda droga [[rodion|Rodion]] przez kasyno, lombard i kopalnię. Kontrargument jest ten sam co w Canto I: tekst jest w pierwszej osobie liczby pojedynczej, a w scenie nie ma śpiewającego; mogłaby to być równie dobrze pieśń całej wyprawy albo [[sonya|Sonyi]]. Opowieść nie wskazuje wykonawcy — dopóki nie wskaże, wolno mówić tylko o zbieżności obrazów, nie o autorstwie.
+{{opracowanie
+Po [[szaszlyki-na-pokladzie|powrocie z Calw]] Dante będzie patrzył na niepewny śmiech Sinclaira. I znów na koniec usłyszymy życzenie, żeby umieć się uśmiechać.
 }}

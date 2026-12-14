@@ -33,6 +33,7 @@ interpretacje:
     zmiana: "Rodion sama wskazuje, kiedy zabrała żetony. Nie podaje wartości ani sposobu opłacenia posiłku."
     poprzednio: |
       Zwycięstwo Rodion ma swój rachunek: „popatrzcie no na to~” — „kolorowe żetony z kasyna”: „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — [[dante|Dante]]: „Zdumiewa mnie samo to, że w takim zamieszaniu przyszło ci do głowy coś podwędzić.” Domaga się nagrody: „Wystarczy wpaść do dowolnego kasyna w okolicy i je wymienić, a od ręki dostanie się gotówkę.” — „soczysty stek z polędwicy najwyższej klasy?” ([[rodion|Rodion]]; [[kasyno-najwyzsze-pietro|kasyno]]).
+konteksty: [boska-komedia]
 utworzono: 2026-12-06
 ---
 

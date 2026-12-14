@@ -10,6 +10,13 @@ tagi: [canto-ii]
 konteksty: [demian]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "W rozdziale II Max odrzuca obraz pieczęci na czole. Powiązanie opiera się na spojrzeniu, nie na barwie."
+    pewnosc_poprzedniego: 65
+    pewnosc: 55
+    poprzednio: |
+      W [[demian|powieści Hessego]] szkolny kolega Sinclaira odczytuje znamię jako wyróżnienie. W Calw to właśnie [[demian-uczen|na czole kolegi]] Sinclair widzi coś niezwykłego. Podobieństwo obrazu nie przesądza, co Sonya nazywa Znakiem.
+  - data: "2026-12-12 23:59"
     fragment: Opis
     zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
     pewnosc_poprzedniego: 65
@@ -69,8 +76,8 @@ utworzono: 2026-12-06
 W [[wnetrze-lodowego-zamku|lodowym zamku]] zaczyna mówić o czole, ale nie kończy myśli. W [[klasa|klasie]] widzi czerwony błysk na czole [[demian-uczen|Demiana]]. W obu wypadkach natychmiast wątpi we własny wzrok. Sam Sonya nie opisuje wyglądu Znaku.
 }}
 
-{{model pewnosc=65 pytanie="Czy czerwony błysk przywodzi na myśl znamię Kaina?"
-W [[demian|powieści Hessego]] szkolny kolega Sinclaira odczytuje znamię jako wyróżnienie. W Calw to właśnie [[demian-uczen|na czole kolegi]] Sinclair widzi coś niezwykłego. Podobieństwo obrazu nie przesądza, co Sonya nazywa Znakiem.
+{{model pewnosc=55 pytanie="Czy czerwony błysk przywodzi na myśl znamię Kaina?"
+W [[demian|powieści]] Max Demian wyobraża sobie ledwie uchwytną śmiałość spojrzenia. W [[klasa|klasie]] Sinclair widzi na czole [[demian-uczen|kolegi]] błysk, który sam tłumaczy sobie słońcem. Może w obu historiach ważniejsze jest to, kto dostrzega odmienność drugiego człowieka. Nie wiemy, po czym Sonya rozpoznaje Znak.
 }}
 
 ## Gwizd Kromer
