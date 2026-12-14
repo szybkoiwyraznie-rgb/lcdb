@@ -266,6 +266,10 @@ Kiedy Gregor kwestionuje długość przekładu, odpowiada pytaniem o to, kto spr
 Po porażce Meursaulta zauważa, że kury nie atakują. Po daniu Outis rezygnuje ze zwykłego tłumaczenia. Pokazuje obraz matki i po chwili woła, że Zniekształcenie słabnie ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Widzi obrazy, których sam nigdy nie przeżył. Bierze je za wspomnienia gospodarza. Tym razem słyszy nawet początek przepisu, którego kucharz nie umie już odtworzyć ([[podkladka-pod-ramen|Podkładka pod ramen]]).
+}}
+
 ## Relacje
 
 {{opracowanie

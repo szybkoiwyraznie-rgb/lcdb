@@ -190,6 +190,10 @@ Sama zgłasza się do oceny, gdy Outis kończy oględziny dłoni Ishmael. Zamias
 Podczas gdy Sinclair pyta o drogę, ją wciąż interesuje sam kurczak. Chce wiedzieć, co Outis zrobiła inaczej. Zamiast odpowiedzi słyszy rozkaz ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Miała już o tej porze obgryzać udka. Po otwarciu pudełka nie traci jeszcze nadziei. Może coś znajdzie w brzuchu maskotki? ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -136,6 +136,10 @@ Zmuszony do degustacji wylicza wady dania, a potem wyjaśnia własną oszczędno
 Jego kurczak wygląda jak na zdjęciu z książki kucharskiej. Po długiej degustacji gospodarz nie potrafi wskazać wady smaku, zapachu ani podania, a jednak odrzuca potrawę. Meursault uznaje porażkę bez żalu ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Prostuje uwagę Charon. Oprócz oczu maskotka ma jeszcze kończyny i tułów ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

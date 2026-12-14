@@ -161,6 +161,12 @@ Najostrzejsze narzędzie zostawia na koniec: chwyta Don Quixote za kołnierz i p
 W etapie 3-11, gdy [[sinclair|Sinclair]] żąda zawrócenia, przewodnik nie tłumaczy i nie uspokaja — ucisza go po nazwisku: „Emilu Sinclairze. Dość tych bzdur…”. Kiedy [[outis|Outis]] uderza chłopca w brzuch, przyznaje jej rację bez wahania („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a wcześniej, gdy [[rodion|Rodion]] wypomina mu bierność, odpowiada zdaniem, które słyszała już cała wyprawa: „moja pomoc nic by nie znaczyła”. Jego autorytet działa tu wyłącznie jako hamulec — nie zatrzymuje Sinclaira, tylko jego krzyk ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Oświadcza, że wystarczy mu raport Faust. Opowieść Don Quixote przestał śledzić na samym początku. Wystarczy jednak jedno zdanie Charon o nowym pasażerze, żeby zabronił wyrzucania maskotki ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

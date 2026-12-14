@@ -6,14 +6,14 @@ rozdzial: intervallo-i-hell-s-chicken
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo]
 etapy_bez_fabuly: ["2", "4", "6", "8"]
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote, mama-wlasciciela-baru-u-eunbong]
-miejsca: [bodhisattwa-chicken, bar-u-eunbong, za-chrupiacym-zapachem]
+postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
+miejsca: [bodhisattwa-chicken, bar-u-eunbong, za-chrupiacym-zapachem, mephistopheles]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
 watki: [surowe-kury, wojna-gniazd]
-pojecia: [znieksztalcenie, anomalie, zegarowa-glowa, zlote-galezie, glebia-jazni, ego]
+pojecia: [znieksztalcenie, anomalie, zegarowa-glowa, zlote-galezie, glebia-jazni, ego, spalarka-pojec, maskotka-bongi, osobliwosc]
 utworzono: 2026-12-12
 ---
 
@@ -39,6 +39,14 @@ Gospodarz próbuje obu dań, a [[pogrzeb-w-ustach|Dante słyszy w głowie jego w
 [[dwie-wskazowki|Dwie ostatnie szanse]] przypadają Meursaultowi i Outis. Dopiero po drugim daniu gospodarz woła matkę. Sinclair zauważa drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] czekają automat, spór przy kubełku kurczaka i bal.
 }}
 
+{{opracowanie
+[[podkladka-pod-ramen|Szpieg]] odnalazł przepis, a konkurent wrzucił go do [[spalarka-pojec|spalarki pojęć]]. Outis dowiaduje się, że [[spalarka-i-szyld|Eunbong to imię matki]]. Dopiero wspomnienie [[kupony-na-pizze|kuponów na pizzę]] pozwala gospodarzowi opowiedzieć, dla kogo gotował. Wraca do dawnej postaci i daje załodze pudełko.
+}}
+
+{{opracowanie
+W autobusie zostaje [[pasazer-z-pluszu|nowy pasażer]]. Po drugiej stronie ulicy [[raport-samjo|Samjo]] zapowiada dyrektorowi Dongrangowi gości.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -61,4 +69,8 @@ W obu starciach Master Chicken Chef piątce [[rosolek-a-k-a-bongi|rosołków]] p
 
 {{opracowanie
 W [[za-chrupiacym-zapachem|lochu wyobrażeń]] trzy drogi przez drugi sektor prowadzą do różnych czwórek ochroniarzy K Corp. Na każdej są dwie pary. W czwartym sektorze staje po jednym z każdego rodzaju. Za parkietem podobny układ powtarza się z rosołkami: trzy drogi po dwie pary i wreszcie czwórka różnych kur.
+}}
+
+{{opracowanie
+Ósmego sektora pilnuje [[tata-bongi|Tata Bongi]] albo na trudniejszej drodze [[ostry-tata-bongi|Ostry Tata Bongi]]. Przy każdym stoją trzy rosołki, a cztery kolejne czekają w odwodzie.
 }}

@@ -3,7 +3,7 @@ typ: przeciwnik
 slug: tata-bongi
 tytul: Tata Bongi
 streszczenie: "Towarzyszą mu dwa rosołki. To, ile kur przeżyje, decyduje o jego sile."
-miejsca: [bar-u-eunbong]
+miejsca: [bar-u-eunbong, za-chrupiacym-zapachem]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie]
 utworzono: 2026-12-12
@@ -31,4 +31,8 @@ Szczęśliwy kurczak odzyskuje siły dzięki każdej surowej kurze w walce. Dop�
 
 {{opracowanie
 Dopiero po pierwszej piątce [[rosolek-a-k-a-bongi|rosołków]] pojawia się Tata Bongi z dwoma kolejnymi. [[pogrzeb-w-ustach|Dante]] wspomina, że razem z kurami ruszył na nich właściciel baru. Nie nazywa go jednak Tatą Bongi.
+}}
+
+{{opracowanie
+Na końcu [[za-chrupiacym-zapachem|lochu]] towarzyszą mu trzy rosołki, a w odwodzie czekają cztery. Na trudniejszej drodze zastępuje go [[ostry-tata-bongi|Ostry Tata Bongi]].
 }}

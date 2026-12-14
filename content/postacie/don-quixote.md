@@ -168,6 +168,10 @@ Trzy razy odchrząkuje, zanim Gregor ją zauważy. Z początku prosi nieśmiało
 Wreszcie może gotować. Dodaje ulubioną czekoladę, a nielubiane ziemniaki zastępuje pomarańczami. Kiedy trzeba znaleźć ochotnika do degustacji, zgłasza się sama. Zamyka już oczy, ale Heathcliff wybiera innego degustatora ([[oranze-zamiast-kartofli|Oranże zamiast kartofli]], [[to-nie-koniec|To nie koniec]]).
 }}
 
+{{opracowanie
+Waha się, czy wypada przyjąć jedyny skarb gospodarza. Potem tak przejmuje się opowiadaniem o nim, że milczenie Vergiliusa bierze za oznakę wzruszenia ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

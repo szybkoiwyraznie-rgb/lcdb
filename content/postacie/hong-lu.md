@@ -128,6 +128,10 @@ Na pytanie o doświadczenie w kuchni odpowiada wspomnieniem wielkiej jadalni na 
 Zanim Meursault dobierze się do niego, klaszcze i proponuje zmianę szefa kuchni. Później tak długo zachowuje powagę przy opowieści o ziemniakach spadających z drzewa, że Heathcliff musi poczekać na wyjaśnienie, że to żart ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Słysząc o powrocie do stanu sprzed wynalezienia autobusu, pyta, czy czas się cofa. Yi Sang rozdziela dla niego przeszłość i to, co po niej zostaje ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
 ## Relacje
 
 {{opracowanie

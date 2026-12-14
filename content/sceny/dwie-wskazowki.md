@@ -14,6 +14,13 @@ frakcje: [lcb]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie, zegarowa-glowa]
 sekcje_analizy: ["Jak z książki kucharskiej → Jak z książki kucharskiej", "Dwie wskazówki → Dwie wskazówki"]
+interpretacje:
+  - data: "2026-12-12 23:55"
+    fragment: Analiza
+    zmiana: Syn sam nazywa troskę i poprawia wspomnienie matki.
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      W [[kwadraty-piec-centymetrow|kuchni]] Outis pouczała Sinclaira, że przez grymaszenie nie rośnie, a Ishmael próbowała wytłumaczyć, skąd ma szorstkie dłonie. W obrazie matki wraca ten sam ton. Syn pamięta wyrzuty zamiast pocieszenia i to, jak wybrednie jadła kurczaka. Podobieństwo jest wyraźne, ale nie wiemy, co poczuł w smaku ani o czym zapomniał podczas smażenia.
 utworzono: 2026-12-12
 ---
 
@@ -103,6 +110,6 @@ Na ostatnim talerzu są wskazówki zegara. [[outis|Outis]] pomyślała o Kierown
 Dante uprzedza, że sam wybrał obraz zamiast kolejnego przekładu. [[mama-wlasciciela-baru-u-eunbong|Matkę]] poznajemy więc przez syna i przez jego tłumacza. Dopiero o drzwiach mówi ktoś inny. Widzi je [[sinclair|Sinclair]], a Outis odpowiada na jego pytanie rozkazem. Pytanie Rodion o samą potrawę pozostaje bez odpowiedzi.
 }}
 
-{{model pewnosc=75 pytanie="Czy właściciel rozpoznał w daniu Outis troskę swojej matki?"
-W [[kwadraty-piec-centymetrow|kuchni]] Outis pouczała Sinclaira, że przez grymaszenie nie rośnie, a Ishmael próbowała wytłumaczyć, skąd ma szorstkie dłonie. W obrazie matki wraca ten sam ton. Syn pamięta wyrzuty zamiast pocieszenia i to, jak wybrednie jadła kurczaka. Podobieństwo jest wyraźne, ale nie wiemy, co poczuł w smaku ani o czym zapomniał podczas smażenia.
+{{model pewnosc=90 pytanie="Czy właściciel rozpoznał w daniu Outis troskę swojej matki?"
+Outis strofowała Sinclaira za grymaszenie. Podobnie mówi matka w obrazie, który Dante przekazuje przy degustacji. Po walce [[kupony-na-pizze|syn sam mówi o trosce]] i przypomina sobie, dla kogo gotował. Nie wiemy, czy przypomniał mu to smak, wygląd dania czy słowa kucharki.
 }}

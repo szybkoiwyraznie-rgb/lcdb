@@ -237,6 +237,10 @@ Spodziewa się długiego badania melodii i powtórzeń w głosie przemienionego.
 Próbuje obliczyć, jakie szanse miałby Sinclair w starciu z Heathcliffem na rękę. Sinclair ucisza ją, a kiedy później Outis wytyka jej siwe włosy, sama Faust urywa w pół zdania ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Dopuszcza, że wstrząs odebrał właścicielowi część wspomnień. Kiedy Yi Sang używa jej własnego wynalazku jako przykładu, uściśla, że skutek i zasięg spalarki zależą od ceny ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
 ## Relacje
 
 {{opracowanie

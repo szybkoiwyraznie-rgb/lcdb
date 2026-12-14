@@ -49,3 +49,7 @@ Na [[oranze-zamiast-kartofli|krótki rozkaz gospodarza]] stado rzuca się na Grz
 {{opracowanie
 Za [[za-chrupiacym-zapachem|parkietem]] każda z trzech dróg prowadzi do dwóch par kur. Na pierwszej spotykają się odmiany druga i trzecia, na kolejnej pierwsza i trzecia, na ostatniej pierwsza i druga. W siódmym sektorze staje po jednym rosołku z każdej odmiany, także czwartej.
 }}
+
+{{opracowanie
+W [[za-chrupiacym-zapachem|ósmym sektorze]] najpierw pojawiają się odmiany druga, trzecia i czwarta. Na pomoc przychodzi po jednym rosołku każdej odmiany. Tak samo jest przy [[ostry-tata-bongi|Ostrym Tacie Bongim]]. [[maskotka-bongi|Pasażer Charon]] nosi to samo imię, ale jest z pluszu.
+}}

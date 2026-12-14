@@ -221,7 +221,11 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 27, 'dwadzieścia siedem Tożsamości z podstawy');
+  assert.equal(standard.length, 28, 'dwadzieścia osiem Tożsamości z podstawy');
+  assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
+    'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
+    'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
+  ], 'Shi: dyrektorka i dwie odrębne Tożsamości Sekcji 5');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-liu&przypisanie=Standard').sort(), [
     'poludniowa-sekcja-6-stowarzyszenia-liu-gregor', 'poludniowa-sekcja-6-stowarzyszenia-liu-meursault',
   ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
@@ -306,6 +310,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
 
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
   assert.equal((anomalieHtml.match(/#\/anomalia\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'cztery odmiany Bongiego mają jedną kartę');
+  assert.deepEqual(strony['tata-bongi'].starcia.map((st) => st.etap), ['5', '9']);
+  assert.deepEqual(strony['ostry-tata-bongi'].starcia.map((st) => st.etap), ['9']);
   assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
   assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
   assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);

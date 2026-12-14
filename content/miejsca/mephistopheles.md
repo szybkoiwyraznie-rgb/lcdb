@@ -138,3 +138,9 @@ Dante rozróżnia w autobusie dwa przejścia: drewniane drzwi „Korytarza, któ
 {{opracowanie
 Drzwi przybywa wraz z rozwojem autobusu: „Na początku były tylko drzwi do jednego Lochu Lustra, a pozostałe stały zamknięte, ale teraz otworzyły się kolejne i można iść w dwa miejsca.” Faust zapowiada, kiedy się otworzą, więc obowiązują „jakieś warunki albo terminy” ([[tozsamosci|Tożsamości]]).
 }}
+
+## Nowy pasażer
+
+{{opracowanie
+[[maskotka-bongi|Bongi]] zawisł w autobusie zamiast obiecanego karnetu. Kiedy Heathcliff chciał się go pozbyć, [[pasazer-z-pluszu|Charon]] wzięła go w obronę.
+}}

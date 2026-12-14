@@ -14,6 +14,13 @@ frakcje: [k-corp, limbus-company, lcb]
 watki: [surowe-kury]
 pojecia: []
 sekcje_analizy: ["Kamień Samjo → Kamień Samjo"]
+interpretacje:
+  - data: "2026-12-12 23:55"
+    fragment: Analiza
+    zmiana: Samjo ujawnia, że oceniał załogę dla dyrektora.
+    pewnosc_poprzedniego: 85
+    poprzednio: |
+      Trafia wprost w głowę, choć utrzymuje, że się pomylił. Zaraz potem potrafi dokładnie opisać, jak Grzesznicy traktowali konającego towarzysza. Mógł chcieć zobaczyć ich w działaniu przed złożeniem oferty. Równie dobrze mógł po prostu chcieć, żeby oczyścili mu drogę do lokalu ([[dwie-smazalnie|Dwie smażalnie]]).
 utworzono: 2026-12-12
 ---
 
@@ -104,8 +111,8 @@ Zanim zdążyłem cokolwiek powiedzieć, kurogłowi rzucili się na nas.
 Gdy kurza głowa jest już tuż przed nimi, [[gregor|Gregor]] szuka winnego wśród swoich. Sinclair spokojnie odtwarza losy niedojedzonego skrzydełka aż do ostatniego kęsa Rodion. Tymczasem człowiek, którego wszyscy widzieli z kamieniem w dłoni, zdążył się schować za Kierownikiem.
 }}
 
-{{model pewnosc=85 pytanie="Czy Samjo sprowokował starcie, żeby sprawdzić Grzeszników?"
-Trafia wprost w głowę, choć utrzymuje, że się pomylił. Zaraz potem potrafi dokładnie opisać, jak Grzesznicy traktowali konającego towarzysza. Mógł chcieć zobaczyć ich w działaniu przed złożeniem oferty. Równie dobrze mógł po prostu chcieć, żeby oczyścili mu drogę do lokalu ([[dwie-smazalnie|Dwie smażalnie]]).
+{{model pewnosc=90 pytanie="Czy Samjo sprowokował starcie, żeby sprawdzić Grzeszników?"
+Po rzucie Samjo szczegółowo opisywał zachowanie Grzeszników. W [[raport-samjo|rozmowie z Dongrangiem]] sam porównuje pierwsze wrażenie z tym, co myśli o nich po wszystkim. Wiemy już, że ich oceniał. Nadal nie powiedział, czy właśnie w tym celu rzucił kamieniem.
 }}
 
 ## Nawiązania literackie i kulturowe

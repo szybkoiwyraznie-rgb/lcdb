@@ -160,6 +160,10 @@ Jej danie kojarzy się Dantemu ze sztuką najnowszą, a gospodarzowi, jeśli wie
 W jej drużynie o zmianie kucharza decydują tym razem sami Grzesznicy. Sinclair zdejmuje fartuch i rzuca wyzwanie Outis. Ryōshū nie zabiera w tym sporze głosu ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Po ujawnieniu kradzieży oznajmia, że sąsiad nie podobał jej się od początku. Tym razem nikt nie rozwija ani Z.P.W.L., ani jej późniejszego Z.O ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -82,3 +82,9 @@ Ostatnie zdanie jest najlepsze: „…Chwila, to moja głowa też jest Osobliwo�
 {{opracowanie
 Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która nie zdołała zostać Skrzydłem, miała Osobliwość wartą kupienia. [[w-corp|W Corp.]] nabyło ją tanio. Faust rozważa również możliwość przywracania wcześniej zapisanego stanu, ale w tej sprawie opiera się na pogłoskach.
 }}
+
+## Cena zapomnienia
+
+{{opracowanie
+[[spalarka-pojec|Spalarka pojęć]] pozwala unicestwić technologię. Faust uzależnia skutek i zasięg spalarki Osobliwości od ceny. Nie wymienia producenta.
+}}

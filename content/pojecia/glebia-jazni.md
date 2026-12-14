@@ -8,6 +8,13 @@ frakcje: [g-corp]
 miejsca: [filie-l-corp]
 watki: [skarb-u-kresu-piekla]
 tagi: [pamiec, galaz]
+interpretacje:
+  - data: "2026-12-12 23:55"
+    fragment: Drzwi w barze
+    zmiana: Dante rozpoznaje cudze wspomnienia po przejściu przez loch.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      W [[dwie-wskazowki|kuchni]] najpierw pojawia się obraz matki, a dopiero potem Sinclair zauważa drzwi. W [[za-chrupiacym-zapachem|lochu wyobrażeń]] nawet przy stole trwa spór o prawdziwego kurczaka. Podobnie jak u Gregora, drogę mogłoby wytyczać to, co dla gospodarza ważne. Nikt jednak nie nazywa tego miejsca Głębią Jaźni ani nie wskazuje tam Złotej Gałęzi.
 utworzono: 2026-12-01
 ---
 
@@ -57,6 +64,6 @@ Złota Gałąź jest blisko, a blask, który przeniósł Grzeszników, był zło
 
 ## Drzwi w barze
 
-{{model pewnosc=60 pytanie="Czy drzwi przed właścicielem Baru u Eunbong prowadzą do jego Głębi Jaźni?"
-W [[dwie-wskazowki|kuchni]] najpierw pojawia się obraz matki, a dopiero potem Sinclair zauważa drzwi. W [[za-chrupiacym-zapachem|lochu wyobrażeń]] nawet przy stole trwa spór o prawdziwego kurczaka. Podobnie jak u Gregora, drogę mogłoby wytyczać to, co dla gospodarza ważne. Nikt jednak nie nazywa tego miejsca Głębią Jaźni ani nie wskazuje tam Złotej Gałęzi.
+{{model pewnosc=70 pytanie="Czy drzwi przed właścicielem Baru u Eunbong prowadzą do jego Głębi Jaźni?"
+Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet przy stole trwa spór o kurczaka. Teraz przez Dantego [[podkladka-pod-ramen|przepływają obrazy kradzieży]], której sam nie widział. Podobnie jak u Gregora, droga zdaje się prowadzić w cudzą pamięć. Nikt jednak nie nazywa tego miejsca Głębią Jaźni ani nie wskazuje tam Złotej Gałęzi.
 }}

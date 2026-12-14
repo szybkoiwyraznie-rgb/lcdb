@@ -97,6 +97,12 @@ Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do 
 W drodze powrotnej Charon znów nuci. Tym razem [[gregor|Gregor]] poznaje świąteczną melodię i przypomina jej, że do Bożego Narodzenia jeszcze daleko. Charon sama wyznacza dzień świąt, tak jak w drodze do Gniazda sama rozstrzygała, kiedy jest wesoła. Wtedy sprzeciwiła się wspomnieniu Vergiliusa, teraz wystarcza jej jedno zdanie przeciw całemu kalendarzowi: „Jak Charon czuje, że są święta, to są.” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Kiedy Heathcliff ściska pluszaka, Charon nazywa go pasażerem. Podobają jej się oczy. Vergilius rozstrzyga, że Bongi zostaje ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

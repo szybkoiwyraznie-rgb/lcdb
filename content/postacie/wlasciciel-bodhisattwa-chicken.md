@@ -25,6 +25,10 @@ Wymizerowany, ledwie wstał z łóżka i powłóczy nogami. O kurczakach swojej 
 [[dwie-smazalnie|Opowiada Grzesznikom]], jak kury zaczęły wdzierać się do środka i niszczyć sprzęty. Dolicza do tego ludzi z kurami na głowach. Martwi go rozmiar strat.
 }}
 
+{{opracowanie
+Wysłał szpiega po przepis sąsiada, a potem zniszczył go w spalarce pojęć. Tłumaczył się żądaniami centrali. Teraz, kiedy sąsiad może na nowo otworzyć bar, znów obawia się, że nie wyrobi normy ([[raport-samjo|Raport Samjo]]).
+}}
+
 ## Relacje
 
 {{opracowanie

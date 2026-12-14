@@ -3,13 +3,13 @@ typ: watek
 slug: surowe-kury
 tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
-stan: otwarty
-postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki]
+stan: zamkniety
+postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo]
 epizody: [kurczaki-w-gniezdzie]
 rozdzialy: [intervallo-i-hell-s-chicken]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
-pojecia: [znieksztalcenie, zegarowa-glowa, zlote-galezie]
+pojecia: [znieksztalcenie, zegarowa-glowa, zlote-galezie, spalarka-pojec, maskotka-bongi, osobliwosc]
 interpretacje:
   - data: "2026-12-12 21:00"
     fragment: Opis
@@ -50,4 +50,10 @@ Tym razem [[oranze-zamiast-kartofli|rozkaz]] można usłyszeć. Na „Gkh!” ws
 
 {{opracowanie
 Po [[dwie-wskazowki|daniu Meursaulta]] gospodarz znów odmawia, ale tym razem kury nie ruszają do ataku. Dopiero po następnej potrawie Dante zauważa, że przemiana słabnie. Brak ataku wyprzedza więc chwilę, w której właściciel woła matkę.
+}}
+
+## Koniec zlecenia
+
+{{opracowanie
+[[oranze-zamiast-kartofli|Stado ruszało na rozkaz gospodarza]]. O tym, co doprowadziło go do rozpaczy, mówi teraz także [[raport-samjo|Samjo]]. Przepis ukradł i zniszczył właściciel sąsiedniego lokalu. Kiedy kucharz przypomina sobie, [[kupony-na-pizze|dla kogo chciał gotować]], odzyskuje dawną postać. Samjo osobiście potwierdza rozwiązanie Zniekształcenia. Nadal nie widzieliśmy, czy rozkazy działały tak samo na ochroniarzy.
 }}

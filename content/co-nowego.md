@@ -1,3 +1,9 @@
+## 2026-12-12 — Kupony na pizzę
+
+[[podkladka-pod-ramen|Przepis]] znika nawet z pamięci kucharza. Zostają szyld z imieniem [[mama-wlasciciela-baru-u-eunbong|Eunbong]] i wspomnienie [[kupony-na-pizze|dziesięciu kuponów]]. Charon bierze pod opiekę [[pasazer-z-pluszu|nowego pasażera]], a [[raport-samjo|Samjo]] zapowiada gości dyrektorowi Dongrangowi.
+
+W Południowej Sekcji 5 Shi Ishmael grozi skargą na [[poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff|Heathcliffa]]. Dopiero gdy odchodzi, Heathcliff przyznaje jej rację.
+
 ## 2026-12-12 — Dwie wskazówki
 
 Meursault podaje danie jak z książki kucharskiej. Outis układa na talerzu [[dwie-wskazowki|dwie wskazówki]]. Dopiero kiedy gospodarz woła [[mama-wlasciciela-baru-u-eunbong|matkę]], Sinclair dostrzega drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] można pogodzić dwóch smakoszy i pomóc kurczęciu na parkiecie.

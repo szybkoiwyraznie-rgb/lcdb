@@ -14,6 +14,13 @@ frakcje: [lcb]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie, cofanie-zegara]
 sekcje_analizy: ["Zaginiony przepis → Zaginiony przepis"]
+interpretacje:
+  - data: "2026-12-12 23:55"
+    fragment: Analiza
+    zmiana: Wspomnienia gospodarza i obawa konkurenta wyjaśniają utratę klientów.
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Taką kolejność zachował w pamięci Heathcliff. Właściciel z [[dwie-smazalnie|drugiej strony ulicy]] przypisywał odpływ gości jakości własnych kurczaków. Obie rzeczy mogły się zbiec. Gospodarz Baru u Eunbong jeszcze nie powiedział, co utracił najpierw.
 utworzono: 2026-12-12
 ---
 
@@ -86,6 +93,6 @@ Ale Outis już ciągnęła kurzą głowę Heathcliffa ze wszystkich sił.
 Faust zaczyna wyjaśnienie od dobra i zła, po czym wybiera słowo „serce”. Na przykładzie [[hong-lu|Hong Lu]] pokazuje, że można stracić coś, na czym opierało się całe poczucie własnego ja. Heathcliff potrafi wyobrazić sobie u niego tylko utratę kieszonkowego. Hong Lu nigdy go nie dostawał, bo pieniędzy mógł używać do woli. Co byłoby dla niego takim wstrząsem, nie odpowiada.
 }}
 
-{{model pewnosc=70 pytanie="Czy utrata przepisu poprzedziła odejście klientów?"
-Taką kolejność zachował w pamięci Heathcliff. Właściciel z [[dwie-smazalnie|drugiej strony ulicy]] przypisywał odpływ gości jakości własnych kurczaków. Obie rzeczy mogły się zbiec. Gospodarz Baru u Eunbong jeszcze nie powiedział, co utracił najpierw.
+{{model pewnosc=85 pytanie="Czy utrata przepisu poprzedziła odejście klientów?"
+Heathcliff zapamiętał najpierw utratę przepisu. Gospodarz dodaje, że [[spalarka-i-szyld|zapomnieli także klienci]]. Sąsiad sam się obawia, że kiedy bar się otworzy, [[raport-samjo|goście do niego wrócą]]. Trudno już wyjaśnić całą zmianę powodzeniem nowego lokalu, choć nikt nie powiedział, kiedy odszedł pierwszy gość.
 }}

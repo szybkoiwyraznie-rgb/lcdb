@@ -233,6 +233,10 @@ Dowiaduje się, że Sinclair wziął na serio jej żart o siłowaniu się z Heat
 Po wysłuchaniu długiej oceny dania Meursaulta porównuje gospodarza do przewodniczącego jury. Na widok hołdu, jaki Outis składa Kierownikowi na talerzu, tylko wzdycha ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Nie wierzy w odzyskanie przepisu. Kiedy gospodarz odzyskuje dawną postać, pyta, czym taktyka Outis różniła się od obsztorcowania człowieka i zaatakowania go znienacka ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
 ## Relacje
 
 {{opracowanie

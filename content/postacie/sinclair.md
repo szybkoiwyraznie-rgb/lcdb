@@ -256,6 +256,10 @@ Z tłumacza Ryōshū staje się kucharzem. Ma poprawić postawę, pokroić wszys
 Pierwszy zwraca uwagę pozostałych na coś podobnego do drzwi przed gospodarzem. Pyta, czy mają przez nie przejść ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Niedawno z zamkniętymi oczami proponował Outis, żeby gotowała sama. Teraz słyszy, że tylko on i ona wyczuli pewną subtelność. Dziękuje jej z przejęciem ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
 ## Relacje
 
 {{opracowanie

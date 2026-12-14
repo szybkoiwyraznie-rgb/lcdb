@@ -169,6 +169,10 @@ W liczbach widzi dwie wykorzystane szanse z pięciu. Kiedy Gregor rozważa powie
 Zarzut, że rozmija się z ideałem, przyjmuje bez obrony. Znacznie trudniej pogodzić mu się z losem ziemniaka, na którym dostrzega kwiat. Próbuje jeszcze przekonać Meursaulta, że spalenie to może tylko ludzki wymysł ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Tłumaczy Hong Lu, że po spaleniu pojęcia nie cofa się czas. Wybiera przykład, który wszyscy mają przed oczami na co dzień. Z autobusu mogłyby nie zostać ani części, ani zdjęcia, ani wspomnienia jego wynalazczyni ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
 ## Relacje
 
 {{opracowanie

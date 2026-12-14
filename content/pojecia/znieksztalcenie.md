@@ -8,6 +8,11 @@ frakcje: [limbus-company, lcd]
 miejsca: [bar-u-eunbong]
 watki: [surowe-kury]
 interpretacje:
+  - data: "2026-12-12 23:55"
+    fragment: Pierwsze ustępstwo
+    zmiana: Doprecyzowanie po rozstrzygnięciu sprawy w barze.
+    poprzednio: |
+      [[dwie-wskazowki|Po ostatniej degustacji]] Dante słyszy opowieść o matce gospodarza. Kiedy właściciel sam ją woła, Kierownik dostrzega osłabienie przemiany, a Sinclair widzi drzwi. Nadal nie wiadomo, czy Outis odtworzyła dawny przepis. Nie pada też stwierdzenie, że przemiana całkowicie ustąpiła.
   - data: "2026-12-12 21:00"
     fragment: Opis
     zmiana: Faust podaje wyjaśnienie w Barze u Eunbong.
@@ -45,5 +50,11 @@ Utrata nadziei albo przekonania, na którym człowiek opierał całe życie, mo�
 ## Pierwsze ustępstwo
 
 {{opracowanie
-[[dwie-wskazowki|Po ostatniej degustacji]] Dante słyszy opowieść o matce gospodarza. Kiedy właściciel sam ją woła, Kierownik dostrzega osłabienie przemiany, a Sinclair widzi drzwi. Nadal nie wiadomo, czy Outis odtworzyła dawny przepis. Nie pada też stwierdzenie, że przemiana całkowicie ustąpiła.
+[[dwie-wskazowki|Po ostatniej degustacji]] Dante słyszy opowieść o matce gospodarza. Kiedy właściciel sam ją woła, Kierownik dostrzega osłabienie przemiany, a Sinclair widzi drzwi. Do powrotu gospodarza do dawnej postaci dojdzie dopiero po walce.
+}}
+
+## Powrót
+
+{{opracowanie
+[[kupony-na-pizze|Kucharz wraca do dawnej postaci]], chociaż nikt nie odtworzył przepisu. Przypomina sobie, dla kogo chciał gotować. Outis przypisuje powodzenie swojej taktyce, ale Ishmael pamięta przede wszystkim napaść. [[raport-samjo|Samjo]] potwierdza wynik, nie rozstrzyga tego sporu.
 }}

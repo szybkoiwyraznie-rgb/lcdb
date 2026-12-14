@@ -198,3 +198,9 @@ Głośne ostrzeżenie stawia Grzesznika przed próbą zręczności. Nieśmiały 
 {{opracowanie
 Na każdej z trzech dróg przez szósty sektor stoją cztery [[rosolek-a-k-a-bongi|rosołki]] dwóch odmian. W siódmym sektorze po raz pierwszy na tej drodze spotykają się wszystkie cztery odmiany.
 }}
+
+## Ósmy sektor
+
+{{opracowanie
+Na końcu drogi staje [[tata-bongi|Tata Bongi]]. Na trudniejszej drodze jego miejsce zajmuje [[ostry-tata-bongi|Ostry Tata Bongi]]. Każdemu towarzyszą trzy różne rosołki, a kolejne cztery przychodzą na pomoc.
+}}

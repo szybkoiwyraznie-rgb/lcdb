@@ -110,3 +110,9 @@ Zapiski urywają się w miejscu, w którym Dante sam się waha: notuje, że „d
 {{opracowanie
 Ochroniarze z kurami na głowach pojawiają się też [[za-chrupiacym-zapachem|za automatem]]. Na trzech drogach przez drugi sektor zmienia się skład patroli. Dopiero za stołem biesiadników do Skołowanego, Zagubionego i Oszołomionego dołącza [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały]].
 }}
+
+## Goście dyrektora
+
+{{opracowanie
+Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. Nie znamy jeszcze celu spotkania.
+}}

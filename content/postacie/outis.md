@@ -169,6 +169,10 @@ Przyjmuje wyzwanie Sinclaira. Zaczyna od lekcji dobierania składników, a końc
 Zużywa ostatnią szansę. Na talerzu układa wskazówki godzinową i minutową z szacunku dla Kierownika. Gdy Rodion pyta, co wyróżniało jej danie, Outis już wydaje rozkaz wymarszu ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Beszta gospodarza za nazwę baru. Po usłyszeniu, że Eunbong to imię jego matki, natychmiast znajduje zaletę szyldu. Całe zajście nazywa potem operacją wojskową. W połowie słowa powstrzymuje się przed nazwaniem Sinclaira żółtodziobem i chwali go ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
 ## Relacje
 
 {{opracowanie

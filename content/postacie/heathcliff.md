@@ -200,6 +200,10 @@ O kartofle upomina się, gdy tylko słyszy, że Don Quixote wyrzuciła je z dani
 Gdy gospodarz odrzuca nawet danie Meursaulta, chce, żeby ktoś zdarł mu maskę. Chwilę później w obrazie przekazanym przez Dantego o tę samą maskę pyta matka właściciela ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Pyta gospodarza, co może zaoferować w zamian za obiecany po drugiej stronie ulicy karnet. Na widok pluszaka ma już własne zastosowanie dla spalarki pojęć ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

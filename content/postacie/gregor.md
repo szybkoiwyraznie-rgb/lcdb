@@ -264,6 +264,10 @@ Pyta Dantego, od kiedy człowiek bez pamięci jest wybrednym krytykiem kulinarny
 Wątpi, czy właściciel mógł w kilku sylabach zawrzeć cały wywód Dantego. Na pytanie, czy sam spróbował dania, nie znajduje ani jednej. Czapkę oddaje Meursaultowi, a w zgubionym przepisie szuka miejsca na serce i wysiłek ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 
+{{opracowanie
+Zaczyna pytać o spalarkę. Na widok miny Ishmael woli już nie kończyć zdania ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
 ## Relacje
 
 {{opracowanie

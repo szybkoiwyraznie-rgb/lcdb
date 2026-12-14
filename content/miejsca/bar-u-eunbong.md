@@ -39,3 +39,9 @@ Po zapachu pleśni i stęchlizny [[meursault|Meursault]] ocenia, że kuchnia spr
 {{opracowanie
 Po ostatniej degustacji [[sinclair|Sinclair]] dostrzega przed właścicielem coś na kształt drzwi. Dopiero co [[dante|Dante]] pokazał im obraz jego matki. Sam gospodarz jeszcze nie powiedział, o czym zapomniał ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
+
+## Imię na szyldzie
+
+{{opracowanie
+[[spalarka-i-szyld|Eunbong]] to imię matki kucharza. Zabrakło przepisu, którego używał jako podkładki pod ramen, ale kucharz wierzy już, że może otworzyć bar ponownie.
+}}

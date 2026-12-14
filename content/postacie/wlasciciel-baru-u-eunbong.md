@@ -8,6 +8,17 @@ pierwsze_wystapienie: dwie-smazalnie
 miejsca: [bar-u-eunbong]
 dzielnica: dystrykt-11
 watki: [surowe-kury]
+interpretacje:
+  - data: "2026-12-12 23:55"
+    fragment: Relacje
+    zmiana: Doprecyzowanie po rozstrzygnięciu sprawy w barze.
+    poprzednio: |
+      Dopiero [[dante|Dante]] potrafi przekazać jego słowa. Gospodarz ocenia potrawy, lecz o przepisie ani o utracie gości nadal nie mówi.
+  - data: "2026-12-12 23:55"
+    fragment: Relacje
+    zmiana: Doprecyzowanie po rozstrzygnięciu sprawy w barze.
+    poprzednio: |
+      O tym, że stracił wszystkich klientów, mówi człowiek, który ich przejął. Właściciel baru nie przedstawia własnej wersji zdarzeń.
 utworzono: 2026-12-12
 ---
 
@@ -41,14 +52,18 @@ Sam opis składników wystarcza, żeby wydał stadu rozkaz. Według Don Quixote 
 Nad daniem Meursaulta długo się zastanawia. Po potrawie Outis przypomina sobie [[mama-wlasciciela-baru-u-eunbong|matkę]] i to, że smażąc kurczaki, o czymś ważnym zapomniał. Woła ją. Przed nim pojawia się coś na kształt drzwi ([[dwie-wskazowki|Dwie wskazówki]]).
 }}
 
+{{opracowanie
+Chciał ugotować coś, co zjadłaby ze smakiem nawet jego matka. Wspomina ubóstwo i zbierane przez nią kupony, a potem przypomina sobie, że chodziło o pizzę. Wraca do dawnej postaci. Wierzy, że może zacząć od nowa, choć nie odzyskał przepisu ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-O tym, że stracił wszystkich klientów, mówi człowiek, który ich przejął. Właściciel baru nie przedstawia własnej wersji zdarzeń.
+[[wlasciciel-bodhisattwa-chicken|Sąsiad]] najpierw przypisuje przejęcie klientów zaletom własnych kurczaków. Dopiero w [[podkladka-pod-ramen|obrazie z przeszłości]] przyznaje się do wysłania szpiega. Sam gospodarz mówi, że zniknęły nawet wspomnienia jego gości.
 }}
 
 {{opracowanie
-Dopiero [[dante|Dante]] potrafi przekazać jego słowa. Gospodarz ocenia potrawy, lecz o przepisie ani o utracie gości nadal nie mówi.
+[[dante|Dante]] najpierw tłumaczy jego uwagi o jedzeniu. Później widzi cudze wspomnienia i słyszy, jak gospodarz zapomina przepis w połowie zdania.
 }}
 
 {{opracowanie
