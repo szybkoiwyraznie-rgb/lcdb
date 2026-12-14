@@ -1,0 +1,23 @@
+# Roadmapa Pętli Jakości — druga runda po 4-6
+
+**Wznowienie: etap I.** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
+
+Po przerwie przeczytaj [instrukcję](../../AGENTS.md), sprawdź granicę i ostatni zapis poniżej. Zacznij od pierwszej niezakończonej pozycji. Jeśli przybyły sceny, rozdziel ustalenia do 4-6 od nowej dostawy. Nie przeliczaj identyfikatorów starego audytu po zmianie liczby pytań.
+
+## Kolejność i kryteria zakończenia
+
+- [ ] **I. Hipotezy przekrojowo.** Spisać wszystkie 329 pytań z kartą i pewnością. Zestawić powtórzenia, sprzeczne przesłanki i różnice ocen, zwłaszcza kontrakt, Gałęzie, wiedzę Faust i Dantego. Każde pytanie otrzymuje decyzję: pozostaje, korekta, rozstrzygnięte albo konkretny etap dalszej lektury. Zmiany uzasadnić materiałem, nie średnią procentów. Porównać wynik z indeksem.
+- [ ] **II. Powrót do pierwszych rozdziałów.** Przeczytać kolejno Prolog, Canto I i II. Zestawić pamięć i pozycję Dantego, działania Faust, napastników, przewodnika, wojnę Gregora, obietnice i konkurencję o Gałęzie z późniejszymi scenami. Odnotować zakres lektury, poprawić karty w obu kierunkach. Nie przypisywać bohaterom późniejszej wiedzy.
+- [ ] **III. Relacje.** Przejrzeć portrety i podróże całej obsady. Szczególnie Gregor–Rodion, Ishmael–Heathcliff, Don–Sinclair, Faust–Dante, Outis–Dante, Vergilius–Charon i Yi Sang wobec grupy. Dla każdej osi porównać co najmniej dwie sytuacje i perspektywy obu stron lub wskazać brak podstaw do wniosku o zmianie.
+- [ ] **IV. Powracające motywy.** Ból, człowieczeństwo, pamięć, wolna wola, gwiazdy i światło, głód i pożeranie, odrodzenie, wina i odpowiedzialność. Dla każdego wskazać sceny, różnicę lub kontrprzykład i decyzję: połączenie istniejących kart, nowy wątek albo rezygnacja. Podobieństwo nie dowodzi wspólnego mechanizmu.
+- [ ] **V. Literatura i kultura.** Przemiana, Zbrodnia i kara, Demian, Boska komedia. Sprawdzić źródła i zestawić nie tylko analogie, ale też odwrócenia ról i symboli. Oddzielić kwerendę ze źródłem od własnej interpretacji. Nie przewidywać dalszej fabuły na podstawie książki.
+- [ ] **VI. Redakcja.** Wyszukać analizy streszczające zamiast wyjaśniać, powtarzane akapity, słabe cytaty, nadmierną pewność, schematyczny język i zbędne linki. Zestawić listę kandydatów z decyzjami i poprawić najgorsze przypadki. Zachować potrzebne różnice perspektywy.
+- [ ] **VII. Kontrola końcowa.** Porównać zmienione twierdzenia z archiwami, indeks z pytaniami, odsyłacze w obu kierunkach i poprzednie wersje z historią. Zamknąć lub jawnie opisać pozostałe wątpliwości. Sprawdzić oba wydania, zapis, przyszłość, testy, długość, podgląd i CI.
+
+## Przekazanie między sesjami
+
+Każdą porcję zapisz w dzienniku: zakres, audyt, wynik, następny krok. Przy zmianie odczytania zachowaj dosłowną poprzednią wersję w `interpretacje:` (ADR 0007); `:::zapis` pozostaje nienaruszony. Widoczne zmiany odnotuj w „Co nowego”. Po każdej porcji `npm test && npm run zapis && npm run build`, osobny commit i push na bieżącą gałąź. Przy zamykaniu sesji zastosuj krok 6 instrukcji, także w połowie etapu.
+
+### Dziennik
+
+- 2026-12-12 — plan zapisany. Audyt odnosi się do stanu po pierwszej Pętli, nie do początku PR #14.

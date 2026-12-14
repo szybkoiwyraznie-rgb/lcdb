@@ -81,3 +81,4 @@ docs/
 - **Obróbka nowej dostawy rozgrywki krok po kroku:** [`docs/guides/PRZEPLYW_SCENY.md`](docs/guides/PRZEPLYW_SCENY.md).
 - **Rejestr decyzji architektonicznych (ADR):** [`docs/decisions/README.md`](docs/decisions/README.md).
 - **Zebrane doświadczenia i pułapki:** [`docs/LESSONS.md`](docs/LESSONS.md).
+- **[Roadmapa Pętli Jakości](docs/plans/2026-12-12-petla-jakosci.md)** — postęp i zadania do wznowienia.
