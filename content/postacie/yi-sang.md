@@ -189,6 +189,10 @@ W [[sam-oddech|obrazie z początku opowieści]] tylko on jest jeszcze przytomny.
 Kiedy Faust nazywa go utalentowanym, przystaje i patrzy gdzieś poza Dantego. Mówi, że dawno przestał trzepotać skrzydłami. Chwilę później bez trudu rozpoznaje urządzenie, o które pyta Ryōshū ([[talent-i-geniusz|Talent i geniusz]]).
 }}
 
+{{opracowanie
+Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest szczelina, przez którą da się zajrzeć do jej legowiska ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

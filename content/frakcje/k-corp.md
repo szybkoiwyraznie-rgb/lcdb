@@ -128,3 +128,9 @@ Według [[pierwszy-znalazca|Vergiliusa]] K Corp. wcześnie zrozumiała znaczenie
 {{opracowanie
 Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. Nie wiemy, czy taką samą pracę wykonują ludzie, których załoga widzi w Gnieździe.
 }}
+
+## Koszt interwencji
+
+{{opracowanie
+Na [[dron-filmujacy-k-corp|dronach]] widać znak K Corp. [[niebieskawa-ciecz|Rodion]] obawia się rachunku. Faust chce powołać się w raporcie na uzasadnioną obronę. Nie wiadomo, jak firma przyjmie to wyjaśnienie.
+}}

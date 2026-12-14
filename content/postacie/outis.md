@@ -185,6 +185,10 @@ Jak zwykle chce zwolnić Kierownika z nocnej warty. Rodion nazywa ją adiutantk�
 Twierdzi, że każda śmierć osłabia Grzeszników, bo wiedzą już, jak będzie bolało. Kiedy Dante odrzuca jej radę, zapewnia go, że miała na względzie tylko jego dobro ([[znany-bol|Znany ból]]).
 }}
 
+{{opracowanie
+Przypomina Kierownikowi, że ostrzegała go przed ceną walki. Zaraz potem sama każe wszystkim szykować się do starcia ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

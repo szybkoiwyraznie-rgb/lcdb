@@ -152,6 +152,10 @@ Wylicza, ile drogi zostało do celu i ile należałoby jeszcze przejechać ze wz
 Przyznaje rację Outis, gdy ta proponuje czekać. Kiedy Dante wybiera inaczej, Meursault od razu deklaruje, że wykona polecenie ([[znany-bol|Znany ból]]).
 }}
 
+{{opracowanie
+Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki na kolei ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

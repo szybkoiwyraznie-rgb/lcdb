@@ -290,6 +290,10 @@ Trzyma Faust za rękę, kiedy razem wyciągają Heathcliffa. Po powrocie pyta o 
 Zna cenę obrotu zegara i nie potrafi się do niej przyzwyczaić. Kiedy Outis radzi czekać, postanawia jednak ruszyć na pomoc. Faust zastanawia się, co powie o tej decyzji po odzyskaniu pamięci ([[znany-bol|Znany ból]]).
 }}
 
+{{opracowanie
+Rozpoznaje Anomalię, którą widywał w Lochach Lustra. Nigdy z nią nie walczył. Gdy pada Heathcliff, Kierownik już nie rozważa, czy warto obracać zegar. Chce wygrać i wrócić ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -24,3 +24,7 @@ utworzono: 2026-12-12
 {{opracowanie
 Dante postanawia [[znany-bol|pomóc ludziom na ulicy]]. Faust wyróżnia Yi Sanga spośród Grzeszników, lecz ten nie chce słuchać o [[talent-i-geniusz|talencie]]. Do Anomalii wciąż nie sposób podejść. [[dziesiec-metrow|Drony]] każą wszystkim się cofnąć.
 }}
+
+{{opracowanie
+Kiedy udaje się usunąć drony, [[dante|Dante]] rozpoznaje Anomalię z [[lochy-lustra|Lochów Lustra]]. Teraz widzi z bliska, jak sączy się z niej [[niebieskawa-ciecz|niebieskawa ciecz]]. Heathcliff pada na ziemię. Outis nie próbuje już odwieść Kierownika od walki.
+}}

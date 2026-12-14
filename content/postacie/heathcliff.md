@@ -220,6 +220,10 @@ Na uwagę Rodion o nocnych burzach nawet się nie odgryza. Zostaje przed pokojem
 Pyta, czy to znowu Zniekształcenie jak w smażalni. Po tym, jak odłamek o mało go nie trafił, nie zamierza stać z boku. Mówi, że poszedłby nawet bez zgody Kierownika ([[znany-bol|Znany ból]]).
 }}
 
+{{opracowanie
+Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie. Gdy Sinclair ostrzega go przed czymś w górze, Heathcliff pada na ziemię ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

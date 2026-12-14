@@ -80,3 +80,9 @@ Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z na
 {{opracowanie
 [[znany-bol|Outis]] twierdzi, że z każdą śmiercią walczy się gorzej, bo najtrudniej pokonać strach przed bólem, który już się zna. Dante sam nie potrafi przywyknąć do obracania zegara. Mimo to decyduje, że podejmą ryzyko.
 }}
+
+## Po ostrzeżeniu Outis
+
+{{opracowanie
+Kiedy [[niebieskawa-ciecz|Heathcliff pada]], Outis przypomina Dantemu, że go ostrzegała. Kierownik myśli już o sprowadzaniu martwych z powrotem. Nie mówi, że przestało boleć. Mówi, że pora wygrać i wracać.
+}}

@@ -1,3 +1,9 @@
+## 2026-12-12 — Niebieskawa ciecz
+
+Wśród dronów na ulicy pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk]]. Dante pamięta spotkania w [[lochy-lustra|Lochach Lustra]], a Sinclair pierwszy dostrzega [[niebieskawa-ciecz|krople nieznanego płynu]].
+
+W zespole Before [[zastepca-kierownika-lccb-rodion|Rodion]] przygotowuje drogę Grzesznikom. Wolałaby choć raz sama wsiąść do ich autobusu.
+
 ## 2026-12-12 — Niezmienny
 
 [[sam-oddech|Yi Sang]] ostatkiem sił prosi Dantego o obrót zegara. Jak Anomalia trafiła do serca Gniazda? W drodze do [[pierwszy-znalazca|klienta]] załoga musi zdecydować, czy interweniować. [[dziesiec-metrow|Kamery K Corp.]] są już na miejscu.

@@ -3,7 +3,7 @@ typ: pojecie
 slug: anomalie
 tytul: Anomalie
 rodzaj: anomalia
-postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex]
+postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex, dante, sinclair]
 frakcje: [lobotomy-corporation]
 miejsca: [filie-l-corp, spustoszone-ulice-k-corp]
 tagi: [anomalie, l-corp]
@@ -232,4 +232,10 @@ Na trzech drogach [[za-chrupiacym-zapachem|za parkietem]] przeciwnikami są wył
 
 {{opracowanie
 [[znany-bol|Heathcliff]] przypomina przypadek kucharza, lecz Dante jest pewien, że tym razem wyczuwa Anomalię. Faust potwierdza tę zdolność Kierownika. Nie potwierdza ucieczki z filii. [[sam-oddech|Wśród rannych]] Dante nadal zadaje sobie pytanie, jak Anomalia znalazła się na ulicy.
+}}
+
+## Obraz duszy
+
+{{opracowanie
+[[dante|Dante]] kilkakrotnie widział w [[lochy-lustra|Lochach Lustra]] Anomalię, z którą dopiero na ulicach Gniazda przyszło mu walczyć. Według Faust oglądał przez szczelinę obraz jej duszy i legowisko. Rozpoznanie nie wystarcza, żeby wyjaśnić [[niebieskawa-ciecz|niezwykłą zajadłość]] napotkanych stworzeń.
 }}

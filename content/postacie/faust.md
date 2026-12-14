@@ -253,6 +253,10 @@ Na postoju dogląda silnika, który nazywa [[zapiski-dantego|dziełem swojego ż
 Staje przy Dantem, gdy reszta rusza w stronę Anomalii. Ciekawi ją, jak Kierownik zareaguje po odzyskaniu wspomnień. Zapytana o własny talent, oddaje to słowo Yi Sangowi. Siebie nazywa geniuszem ([[talent-i-geniusz|Talent i geniusz]]).
 }}
 
+{{opracowanie
+Obiecuje Rodion pomoc przy raporcie. Dantemu tłumaczy, co widział przez szczeliny w Lochach Lustra. O cieczy na ulicy potrafi na razie powiedzieć tylko tyle, że lepiej jej nie dotykać ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

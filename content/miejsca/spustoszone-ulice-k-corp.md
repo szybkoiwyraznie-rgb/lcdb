@@ -22,3 +22,9 @@ W samym sercu [[dystrykt-11|Gniazda]] [[k-corp|K Corp.]] zamiast spodziewanego s
 {{opracowanie
 Między Grzesznikami a [[anomalie|Anomalią]] ustawiają się [[dziesiec-metrow|drony]]. To tutaj w pierwszym obrazie, który [[sam-oddech|Dante]] próbuje zrozumieć, pył i dym przesłaniają mu widok, a Yi Sang ostatkiem sił prosi o obrót zegara.
 }}
+
+## Wśród gapiów
+
+{{opracowanie
+[[gregor|Gregor]] słyszy krzyki gapiów. Wśród trzech kamer pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk]]. Po starciu uwagę Grzeszników przyciąga [[niebieskawa-ciecz|niebieskawy płyn]].
+}}

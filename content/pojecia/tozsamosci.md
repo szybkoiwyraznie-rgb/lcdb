@@ -131,3 +131,7 @@ Za Lochami stoi silnik autobusu: „Według Faust lochy dostępne przez Tylne Dr
 {{opracowanie
 W mgle za drzwiami „ma się wrażenie, że idzie się przez kosmos” — to pierwszy obraz wnętrza Lochu, jaki Dante zapisuje. Wcześniej opowieść pokazała tylko skutek: Grzesznicy wracają z Tożsamościami i „nadpisaną” pamięcią ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
+
+{{opracowanie
+Nie każda Anomalia napotkana w [[lochy-lustra|Lochach Lustra]] rzuca się do walki. Po spotkaniu w Gnieździe [[niebieskawa-ciecz|Faust]] tłumaczy Dantemu, co można zobaczyć przez wąską szczelinę.
+}}

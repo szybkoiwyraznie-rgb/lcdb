@@ -191,7 +191,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
   assert.deepEqual(lcb.filter((slug) => !slug.startsWith('lcb-grzesznik-')).sort(), [
-    'zastepca-kierownika-lccb-ishmael', 'zastepca-kierownika-lccb-ryoshu',
+    'zastepca-kierownika-lccb-ishmael', 'zastepca-kierownika-lccb-rodion', 'zastepca-kierownika-lccb-ryoshu',
   ], 'organizacja dotyczy Tożsamości, nie zatrudnienia Grzesznika w autobusie');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
@@ -250,7 +250,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'sredni-mlot-n-corp-don-quixote',
     'sredni-mlot-n-corp-rodion',
     'zastepca-kierownika-lccb-ishmael',
-  ].sort(), 'Season 1: Orientation — sześć Tożsamości');
+    'zastepca-kierownika-lccb-rodion',
+  ].sort(), 'Season 1: Orientation — siedem Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
@@ -317,6 +318,11 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.equal(pokazane.size, wszystkie.length, 'każdy przeciwnik trafia do jakiejś grupy');
 
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
+  assert.match(anomalieHtml, /Canto IV[\s\S]*#\/anomalia\/spizowy-byk-lzawiacy/);
+  assert.ok(!pokazane.has('spizowy-byk-lzawiacy'));
+  const etapyDrona = (slug) => strony[slug].starcia.map((st) => st.etap);
+  assert.deepEqual(etapyDrona('dron-filmujacy-k-corp'), ['4-2', '4-3', '4-4', '4-5']);
+  assert.deepEqual(etapyDrona('dron-aresztujacy-k-corp'), ['4-2', '4-4', '4-5']);
   assert.equal((anomalieHtml.match(/#\/anomalia\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'cztery odmiany Bongiego mają jedną kartę');
   assert.deepEqual(strony['tata-bongi'].starcia.map((st) => st.etap), ['5', '9']);
   assert.deepEqual(strony['ostry-tata-bongi'].starcia.map((st) => st.etap), ['9']);

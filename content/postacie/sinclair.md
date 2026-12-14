@@ -272,6 +272,10 @@ Odmawia kolejnej partii szachów z Don Quixote. Podejrzewał, że przy przegrane
 Najpierw pyta Outis o ginących na ulicy ludzi. Potem jako pierwszy zauważa, że właśnie na nich skupiają się kamery. Kiedy sam znajduje się w niebezpieczeństwie, jedna nie przestaje go filmować ([[dziesiec-metrow|Dziesięć metrów]]).
 }}
 
+{{opracowanie
+Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by spojrzał w górę. Nie udaje mu się zapobiec upadkowi towarzysza ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

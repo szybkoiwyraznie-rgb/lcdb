@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: dron-aresztujacy-k-corp
 tytul: Dron aresztujący K Corp.
-streszczenie: "Jedyna taka maszyna wśród czterech dronów filmujących na ulicach Gniazda."
+streszczenie: "Najpierw jeden wśród czterech dronów filmujących. Później to drony aresztujące przeważają."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [spustoszone-ulice-k-corp]
@@ -13,7 +13,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Jedyna taka maszyna wśród czterech dronów filmujących na ulicach Gniazda. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
+W pierwszej grupie tylko jeden dron aresztujący towarzyszy czterem filmującym. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
 }}
 
 ## Ciosy
@@ -28,4 +28,8 @@ Jedyna taka maszyna wśród czterech dronów filmujących na ulicach Gniazda. Me
 
 {{opracowanie
 Razem z czterema [[dron-filmujacy-k-corp|dronami filmującymi]] staje na drodze Grzeszników. Nie wiadomo, która z pięciu maszyn prosi o odsunięcie się od miejsca katastrofy ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
+{{opracowanie
+Po spotkaniu ze [[spizowy-byk-lzawiacy|Spiżowym Bykiem]] w kolejnych dwóch piątkach maszyn są najpierw trzy drony aresztujące, a potem cztery ([[klient-i-galaz|Klient i Gałąź]]).
 }}

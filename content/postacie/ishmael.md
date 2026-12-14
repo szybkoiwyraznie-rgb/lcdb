@@ -249,6 +249,10 @@ Najpierw razem z Rodion zabiera Outis, zanim ta zdąży przejąć wartę. Potem 
 Najpierw spodziewa się pomocy dronów, potem uznaje, że przyleciały filmować zamieszki. Gdy słyszy żądanie odsunięcia się o dziesięć metrów, pyta, co taki odstęp da na pobojowisku ([[dziesiec-metrow|Dziesięć metrów]]).
 }}
 
+{{opracowanie
+Pierwsza mówi, że z Anomalią jest coś nie tak. Gdy Heathcliff pada, uprzedza Kierownika, że czeka go dużo pracy ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

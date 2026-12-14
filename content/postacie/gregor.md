@@ -280,6 +280,10 @@ Próbuje się dowiedzieć, czy przestrzeń za Tylnymi Drzwiami to Osobliwość. 
 Początkowo tłumaczy zainteresowanie kamer umierającymi upodobaniami widzów. Traci pewność, gdy maszyny odcinają drogę tym, którzy chcą pomóc ([[dziesiec-metrow|Dziesięć metrów]]).
 }}
 
+{{opracowanie
+Powątpiewa, czy widzieli już dość Anomalii, by wiedzieć, co jest dla nich zwykłe. Jedną różnicę słyszy od razu. Tym razem wokół krzyczą gapie ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

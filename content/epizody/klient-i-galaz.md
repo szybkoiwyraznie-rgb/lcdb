@@ -6,12 +6,13 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow]
+etapy_bez_fabuly: ["4-4", "4-5"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie]
-pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy]
+pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
 ---
@@ -26,8 +27,16 @@ utworzono: 2026-12-12
 [[uciekajacy-swiadek|Mieszkaniec Gniazda]] ostrzega ich przed czymś, co nie przypomina człowieka. [[znany-bol|Outis]] wolałaby poczekać, ale Dante decyduje, że ruszą na pomoc. Faust zastanawia się, co o tym wyborze pomyśli, [[talent-i-geniusz|kiedy odzyska pamięć]]. Tymczasem Sinclair zauważa, że [[dziesiec-metrow|kamera]] ustawicznie go śledzi.
 }}
 
+{{opracowanie
+Po walce z dronami [[niebieskawa-ciecz|Sinclair dostrzega niebieskawą ciecz]]. Dante rozpoznaje Anomalię, którą widywał przez szczeliny w Lochach Lustra. Gdy Heathcliff pada, Outis zarządza gotowość bojową.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
-[[dron-filmujacy-k-corp|Dron filmujący K Corp.]] pojawia się w dwóch odmianach. Obok trzech jednakowych maszyn leci czwarta, która potrafi też blokować ruchy. Piąty jest [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]]
+W pierwszym starciu [[dron-filmujacy-k-corp|Dron filmujący K Corp.]] pojawia się w dwóch odmianach. Obok trzech jednakowych maszyn leci czwarta, która potrafi też blokować ruchy. Piąty jest [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]]
+}}
+
+{{opracowanie
+W następnym starciu obok trzech dronów filmujących trzeciej odmiany pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawiący]]. Potem jeszcze dwukrotnie drogę zagradza pięć maszyn. Najpierw trzem aresztującym towarzyszą dwa filmujące drugiej odmiany. W ostatniej piątce został już tylko jeden filmujący, a pozostałe cztery to drony aresztujące.
 }}

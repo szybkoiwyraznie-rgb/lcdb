@@ -4,12 +4,12 @@ slug: kamery-w-gniezdzie
 tytul: Co filmują drony K Corp.?
 stan: otwarty
 rodzaj_watku: tajemnica
-postacie: [dante, faust, sinclair, gregor, meursault, ishmael, heathcliff, uciekajacy-obywatel]
+postacie: [dante, faust, sinclair, gregor, meursault, ishmael, heathcliff, uciekajacy-obywatel, rodion, outis, yi-sang]
 rozdzialy: [canto-iv-niezmienny]
 epizody: [klient-i-galaz]
-sceny: [sam-oddech, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow]
+sceny: [sam-oddech, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz]
 frakcje: [k-corp, lcc, lcb]
-pojecia: [anomalie, znieksztalcenie]
+pojecia: [anomalie, znieksztalcenie, lochy-lustra]
 utworzono: 2026-12-12
 ---
 
@@ -27,4 +27,10 @@ W [[spustoszone-ulice-k-corp|sercu Gniazda]] pojawia się Anomalia, o której [[
 
 {{model pewnosc=60 pytanie="Czy obrazy umierających są komuś potrzebne bardziej niż widok samej Anomalii?"
 Don Quixote spodziewa się, że kamery zainteresują się także nimi. Tymczasem dopiero gdy Sinclair jest w niebezpieczeństwie, zauważa, że sam znalazł się w kadrze. Gregor ma proste wyjaśnienie. Sensacja przyciąga widzów. Nie wiemy jednak, czy ktokolwiek nadaje te zdjęcia publicznie.
+}}
+
+## Obok Byka
+
+{{opracowanie
+Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Znak na maszynach potwierdza, do kogo należą. Nie mówi, gdzie trafiają nagrania. [[niebieskawa-ciecz|Po walce]] Rodion bardziej martwi się tym, do kogo trafi rachunek.
 }}

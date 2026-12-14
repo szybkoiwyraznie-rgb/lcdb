@@ -3,8 +3,8 @@ typ: pojecie
 slug: grzesznicy
 tytul: Grzesznicy
 rodzaj: obyczaj
-postacie: [dante, vergilius, faust]
-frakcje: [limbus-company]
+postacie: [dante, vergilius, faust, rodion]
+frakcje: [limbus-company, lcc]
 miejsca: [mephistopheles]
 watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
 tagi: [grzesznicy, limbus-company, kontrakt]
@@ -67,4 +67,10 @@ Etap 3-9 dopisuje do miana Grzeszników to, co [[vergilius|Vergilius]] mówi im 
 
 {{opracowanie
 Zdanie „nie umrzecie” łączy się z tym, co Dante zapisał wcześniej: tylko Grzeszników może wskrzeszać, cofając zegar. Kara w firmie nie kończy się więc śmiercią — trwa dalej ([[cofanie-zegara|Cofanie zegara]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
+}}
+
+## Kto może wsiąść
+
+{{opracowanie
+[[zastepca-kierownika-lccb-rodion|Rodion z LCCB]] wie, że sama chęć podróży nie wystarczy. W jej świecie Grzesznicy muszą rezonować z Zegarowym Łbem. Dante we własnych zapiskach zastanawia się nad rezonansem ze [[zlote-galezie|Złotymi Gałęziami]]. W obu wypadkach mowa o Grzesznikach, lecz za każdym razem o innej więzi.
 }}

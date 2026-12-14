@@ -206,6 +206,10 @@ Prosi Heathcliffa, żeby się uspokoił przed wejściem do pokoju. Kiedy za jego
 Dopytuje, co mają zrobić, gdyby nie dało się usunąć przeszkody. Słyszy odpowiedź o obracaniu zegara do skutku. Sama wyręcza przewodnika i każe wszystkim wysiadać ([[wszyscy-wysiadac|Wszyscy wysiadać]]).
 }}
 
+{{opracowanie
+Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, że spróbuje przedstawić sprawę jako obronę, by Rodion uznała ją za najlepszą ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

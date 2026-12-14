@@ -91,6 +91,10 @@ W Światach Lustrzanych dwanaścioro Grzeszników rozchodzi się po Mieście, al
 W innych Światach Lustrzanych [[zastepca-kierownika-lccb-ishmael|Ishmael]] i [[zastepca-kierownika-lccb-ryoshu|Ryōshū]] pełnią funkcję zastępcy kierownika w LCCB. Nadal pracują dla Limbus Company, ale w zespole Before, który przygotowuje drogę załodze autobusu ([[lcc|LCC]]).
 }}
 
+{{opracowanie
+[[zastepca-kierownika-lccb-rodion|Rodion w LCCB]] wie, że jej dział ma wspierać dwunastkę z [[lcb|autobusu]]. Do zadań jej ludzi należy wstępne rozpoznanie izolatki. Sama chciałaby zamienić się miejscami z tymi, dla których przygotowuje przejście.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa
