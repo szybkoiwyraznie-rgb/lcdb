@@ -5,8 +5,9 @@ tytul: Anomalie
 rodzaj: anomalia
 postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex]
 frakcje: [lobotomy-corporation]
-miejsca: [filie-l-corp]
+miejsca: [filie-l-corp, spustoszone-ulice-k-corp]
 tagi: [anomalie, l-corp]
+watki: [kamery-w-gniezdzie]
 utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-04 09:00"
@@ -225,4 +226,10 @@ W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku pracownicy L Corp.]] opieka na
 
 {{opracowanie
 Na trzech drogach [[za-chrupiacym-zapachem|za parkietem]] przeciwnikami są wyłącznie [[rosolek-a-k-a-bongi|rosołki]]. Każde z tych spotkań nosi nazwę „Walka z Anomalią”. W [[bar-u-eunbong|barze]] stado towarzyszyło Zniekształceniu właściciela. Nie wiadomo, czy oba określenia dotyczą tych samych istot.
+}}
+
+## W sercu Gniazda
+
+{{opracowanie
+[[znany-bol|Heathcliff]] przypomina przypadek kucharza, lecz Dante jest pewien, że tym razem wyczuwa Anomalię. Faust potwierdza tę zdolność Kierownika. Nie potwierdza ucieczki z filii. [[sam-oddech|Wśród rannych]] Dante nadal zadaje sobie pytanie, jak Anomalia znalazła się na ulicy.
 }}

@@ -7,6 +7,7 @@ rodzaj_rozdzialu: intervallo
 czas_akcji: "984-03"
 numer: 5
 status: rozegrane
+nastepny: minis-i
 epizody: [kurczaki-w-gniezdzie]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]

@@ -170,6 +170,12 @@ Po ujawnieniu kradzieży oznajmia, że sąsiad nie podobał jej się od początk
 Gdy Gregor mówi o zwykłym korytarzu, odpowiada mu skrótem N. W. Po powrocie Faust i Dantego znów wypowiada nazwę i te same dwie litery. Tym razem nawet się nie zatrzymuje ([[punkt-startu|Punkt startu]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Pyta o latającą maszynę, która od dawna działa jej na nerwy. Gdy dron filmuje Sinclaira, Ryōshū mówi o widowni bez duszy ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

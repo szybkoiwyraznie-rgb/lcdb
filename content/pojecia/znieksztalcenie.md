@@ -58,3 +58,9 @@ Utrata nadziei albo przekonania, na którym człowiek opierał całe życie, mo�
 {{opracowanie
 [[kupony-na-pizze|Kucharz wraca do dawnej postaci]], chociaż nikt nie odtworzył przepisu. Przypomina sobie, dla kogo chciał gotować. Outis przypisuje powodzenie swojej taktyce, ale Ishmael pamięta przede wszystkim napaść. [[raport-samjo|Samjo]] potwierdza wynik, nie rozstrzyga tego sporu.
 }}
+
+## Poza barem
+
+{{opracowanie
+[[heathcliff|Heathcliff]] pyta o Zniekształcenie na widok spustoszeń w Gnieździe. [[znany-bol|Dante rozpoznaje Anomalię]]. W barze potrafił zrozumieć słowa gospodarza, tutaj odróżnia oba zjawiska bez rozmowy.
+}}

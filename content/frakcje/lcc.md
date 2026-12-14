@@ -5,8 +5,8 @@ tytul: LCC
 skrot: LCC
 rodzaj: wydzial
 postacie: [saude, effie, ishmael, ryoshu]
-epizody: [lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, ozor, zwyciezca, gniazdo-k-corp]
-watki: [skarb-u-kresu-piekla]
+epizody: [lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, ozor, zwyciezca, gniazdo-k-corp, klient-i-galaz]
+watki: [skarb-u-kresu-piekla, kamery-w-gniezdzie]
 tagi: [lcc, limbus-company, canto-ii]
 utworzono: 2026-12-02
 ---
@@ -100,4 +100,10 @@ Saude przeżywa dłużej. W filii pod domem Sinclairów leży ranna i pyta, czy 
 
 {{model pewnosc=40 pytanie="Czy Saude przeżyje Canto III?"
 W filii jest ranna tak, że nie może wstać, a scenę kończy atak Peccatul — więc jej los zależy od walki, której opowieść nie pokazuje. Notatki Dantego mówią o śmierci obojga, ale pochodzą z wpisu, który wyprzedza fabułę i czeka w archiwum przyszłości, dopóki scena tego nie potwierdzi ([[saude|Saude]]).
+}}
+
+## Brak raportu
+
+{{opracowanie
+Gdyby [[znany-bol|Anomalia w Gnieździe]] uciekła z filii, [[faust|Faust]] spodziewałaby się wiadomości najpóźniej przed rozpoczęciem operacji. Wątpi, by LCC mogło przeoczyć ucieczkę. To ocena Faust. Nie wiemy, skąd wzięła się Anomalia.
 }}

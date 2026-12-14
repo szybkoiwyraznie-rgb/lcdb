@@ -178,6 +178,12 @@ Waha się, czy wypada przyjąć jedyny skarb gospodarza. Potem tak przejmuje si�
 Hamowania liczy po tym, ile razy Heathcliff uderzył nosem o fotel. Na postoju chce znów zagrać w szachy. Sinclair pamięta, kto pomagał jej ostatnio ([[selerze-otworz-sie|Selerze, otwórz się]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Od chwili, gdy dowiaduje się o kliencie, widzi już przed sobą sławę Fikserki. Obiecuje ochronę pierwszemu napotkanemu człowiekowi. Ishmael nie pozwala jej dokończyć ([[uciekajacy-swiadek|Uciekający świadek]]).
+}}
+
 ## Relacje
 
 {{opracowanie

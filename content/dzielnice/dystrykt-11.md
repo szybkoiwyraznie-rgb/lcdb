@@ -5,7 +5,7 @@ tytul: Dystrykt 11
 rodzaj: dzielnica
 numer_dzielnicy: 11
 frakcje: [k-corp, limbus-company]
-miejsca: [punkt-kontrolny-k-corp, bodhisattwa-chicken, bar-u-eunbong]
+miejsca: [punkt-kontrolny-k-corp, bodhisattwa-chicken, bar-u-eunbong, spustoszone-ulice-k-corp]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, outis, ryoshu, yi-sang, faust]
 watki: [strefa-za-szklana-sciana]
 rozdzial: canto-iii-unikajacy
@@ -39,4 +39,10 @@ Dystrykt ma też swoje Skrzydło: [[k-corp|K Corp.]] zarządza tutejszym Gniazde
 
 {{opracowanie
 W jednym z zaułków naprzeciw [[bar-u-eunbong|Baru u Eunbong]] kilka miesięcy temu otwarto [[bodhisattwa-chicken|Bodhisattwa Chicken]]. Na tej samej ulicy Grzesznicy spotykają [[samjo|Samjo]] i rozpoznają pracowników ochrony K Corp. pod kurzymi głowami.
+}}
+
+## W samym sercu Gniazda
+
+{{opracowanie
+[[uciekajacy-swiadek|Uciekający mieszkaniec]] ostrzega załogę przed czymś, co nie przypomina człowieka. Na [[spustoszone-ulice-k-corp|ulicach]] giną ludzie, a kamery każą przechodniom odsunąć się o dziesięć metrów.
 }}

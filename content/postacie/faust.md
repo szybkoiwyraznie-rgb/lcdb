@@ -247,6 +247,12 @@ Dopuszcza, że wstrząs odebrał właścicielowi część wspomnień. Kiedy Yi S
 Na postoju dogląda silnika, który nazywa [[zapiski-dantego|dziełem swojego życia]]. Gdy za linią zakazu znika Heathcliff, przyznaje, że sama może podzielić jego los. Bierze Dantego za rękę i bez wahania wybiera drogę inną niż ta, z której dochodzi krzyk ([[piate-drzwi-po-lewej|Piąte drzwi po lewej]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Staje przy Dantem, gdy reszta rusza w stronę Anomalii. Ciekawi ją, jak Kierownik zareaguje po odzyskaniu wspomnień. Zapytana o własny talent, oddaje to słowo Yi Sangowi. Siebie nazywa geniuszem ([[talent-i-geniusz|Talent i geniusz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

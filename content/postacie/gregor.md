@@ -274,6 +274,12 @@ Zaczyna pytać o spalarkę. Na widok miny Ishmael woli już nie kończyć zdania
 Próbuje się dowiedzieć, czy przestrzeń za Tylnymi Drzwiami to Osobliwość. Słyszy tylko, że Korytarz jest Korytarzem. Na dalsze pytania brakuje mu sił ([[selerze-otworz-sie|Selerze, otwórz się]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Początkowo tłumaczy zainteresowanie kamer umierającymi upodobaniami widzów. Traci pewność, gdy maszyny odcinają drogę tym, którzy chcą pomóc ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

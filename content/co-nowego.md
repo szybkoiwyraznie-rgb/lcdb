@@ -1,3 +1,9 @@
+## 2026-12-12 — Niezmienny
+
+[[sam-oddech|Yi Sang]] ostatkiem sił prosi Dantego o obrót zegara. Jak Anomalia trafiła do serca Gniazda? W drodze do [[pierwszy-znalazca|klienta]] załoga musi zdecydować, czy interweniować. [[dziesiec-metrow|Kamery K Corp.]] są już na miejscu.
+
+W [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] zostały trzy komplety E.G.O. [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]] od założenia jednego z nich raz po raz wybucha śmiechem wbrew sobie.
+
 ## 2026-12-12 — Punkt startu
 
 [[zapiski-dantego|Dante]] wreszcie może robić notatki w [[lcb-pda|LCB-PDA]]. Wkrótce ma do zapisania osobliwą drogę. Zza linii zakazu w [[korytarz-autobusu|Korytarzu]] dobiega krzyk Heathcliffa. Faust słyszy go równie dobrze jak Dante, ale [[piate-drzwi-po-lewej|biegnie w inną stronę]].

@@ -179,6 +179,12 @@ Beszta gospodarza za nazwę baru. Po usłyszeniu, że Eunbong to imię jego matk
 Jak zwykle chce zwolnić Kierownika z nocnej warty. Rodion nazywa ją adiutantką i z pomocą Ishmael zabiera za Tylne Drzwi, zanim Outis zdąży się pożegnać ([[selerze-otworz-sie|Selerze, otwórz się]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Twierdzi, że każda śmierć osłabia Grzeszników, bo wiedzą już, jak będzie bolało. Kiedy Dante odrzuca jej radę, zapewnia go, że miała na względzie tylko jego dobro ([[znany-bol|Znany ból]]).
+}}
+
 ## Relacje
 
 {{opracowanie

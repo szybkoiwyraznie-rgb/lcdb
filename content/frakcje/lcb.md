@@ -5,7 +5,7 @@ tytul: LCB
 skrot: LCB
 rodzaj: wydzial
 postacie: [dante, vergilius]
-epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, nocny-postoj]
+epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, nocny-postoj, klient-i-galaz]
 watki: [kim-sa-przybysze-z-autobusu, polujacy-na-zlote-galezie]
 pojecia: [grzesznicy, zlote-galezie, znieksztalcenie, lcb-pda, tylne-drzwi]
 tagi: [lcb, limbus-company, grzesznicy]
@@ -63,4 +63,10 @@ Dział [[limbus-company|Limbus Company]], do którego należą Dante i Grzesznic
 
 {{opracowanie
 Do [[czwarte-hamowanie|zatrzymania autobusu]] wystarczy decyzja Charon. Do rozpoczęcia wypoczynku potrzeba zgody [[dante|Kierownika]]. Dopiero gdy zatwierdzi zakończenie pracy, Faust ogłasza najwyżej dwanaście godzin przerwy. Na noc zostaje jeszcze warta ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+## Klient
+
+{{opracowanie
+Po sprawie [[dozywotni-karnet|baru]] Dante mówi o pierwszym zleceniu. Tym razem [[pierwszy-znalazca|Faust]] zapowiada klienta jeszcze przed przyjazdem, a stawką układu ma być Gałąź. Nie pada imię zleceniodawcy.
 }}

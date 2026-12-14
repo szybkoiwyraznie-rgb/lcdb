@@ -5,12 +5,19 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, uraz-kromer, przybycie-demiana]
-rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [etap-filia-d-02, kasyno, lombard]
-frakcje: [g-corp, limbus-company]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, uraz-kromer, przybycie-demiana, pierwszy-znalazca]
+rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny]
+epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz]
+frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp]
 pojecia: [zlote-galezie, anomalie]
 tagi: [galaz, hermann, zdrada, g-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Gdzieś w Zaułkach
+    zmiana: Vergilius wyjaśnia zasadę pierwszeństwa i możliwość kolejnych znalezisk w jednym Gnieździe.
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Hermann oddziela zdobycz pojedynczej Gałęzi od celu: „kto na końcu weźmie do ręki cały pęk”. Liczy się nie to, kto ma którąś Gałąź, ale to, kto zgromadzi wszystkie — i rodzi pytanie, ile Gałęzi w ogóle jest. Opowieść nie mówi, gdzie pęk rośnie ani kto go zbiera; na dziś to wyzwanie rzucone wszystkim, którzy polują ([[zlote-galezie|Złote Gałęzie]]).
 utworzono: 2026-12-01
 ---
 
@@ -64,8 +71,8 @@ Na Ulicy Lombardów Faust dokłada do tego wyznanie: „Pierwsze zadanie od pocz
 Finał Canto II dokłada pierwszy meldunek z drugiej strony polowania: [[hermann|Hermann]] przyjmuje relację [[sonya|Sonyi]] z rozbitą robotą — Gałęzi nie przyniósł, bo „Metoda, którą pani podsunęła, okazała się jednak chybiona”. Besztania nie ma: „Od besztania Gałąź nie wyrośnie, prawda?” — zamiast tego Hermann nazywa stawkę: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” Polowanie na pojedyncze Gałęzie zamienia się w gonitwę za całym pękiem ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
 }}
 
-{{model pewnosc=70 pytanie="Co znaczy „cały pęk” Gałęzi?"
-Hermann oddziela zdobycz pojedynczej Gałęzi od celu: „kto na końcu weźmie do ręki cały pęk”. Liczy się nie to, kto ma którąś Gałąź, ale to, kto zgromadzi wszystkie — i rodzi pytanie, ile Gałęzi w ogóle jest. Opowieść nie mówi, gdzie pęk rośnie ani kto go zbiera; na dziś to wyzwanie rzucone wszystkim, którzy polują ([[zlote-galezie|Złote Gałęzie]]).
+{{model pewnosc=85 pytanie="Co znaczy „cały pęk” Gałęzi?"
+[[hermann|Hermann]] pytała, kto ostatecznie weźmie do ręki cały pęk. [[pierwszy-znalazca|Vergilius]] mówi teraz, że pierwszeństwo wystarcza do objęcia pojedynczej Gałęzi, a w granicach jednego Skrzydła można szukać dalej. Kto chce zebrać wszystkie, musi liczyć się także z ich wcześniejszymi znalazcami. Nadal nie znamy liczby Gałęzi.
 }}
 
 {{model pewnosc=55 pytanie="Czy Hermann wie o zegarze Dantego?"

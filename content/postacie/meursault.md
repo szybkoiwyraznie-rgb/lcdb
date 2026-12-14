@@ -146,6 +146,12 @@ Prostuje uwagę Charon. Oprócz oczu maskotka ma jeszcze kończyny i tułów ([[
 Wylicza, ile drogi zostało do celu i ile należałoby jeszcze przejechać ze względu na harmonogram. Charon wystarcza do podjęcia decyzji jedna przesłanka. Chce jej się spać ([[czwarte-hamowanie|Czwarte hamowanie]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Przyznaje rację Outis, gdy ta proponuje czekać. Kiedy Dante wybiera inaczej, Meursault od razu deklaruje, że wykona polecenie ([[znany-bol|Znany ból]]).
+}}
+
 ## Relacje
 
 {{opracowanie

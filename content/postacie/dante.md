@@ -280,6 +280,16 @@ Chce przepisać do [[lcb-pda|LCB-PDA]] notatki z kartek. Gdyby jeszcze raz zmien
 Trzyma Faust za rękę, kiedy razem wyciągają Heathcliffa. Po powrocie pyta o pościg, a dostaje lekcję czytania mapy. [[punkt-startu|Zapisuje]] to, czego się dowiedział.
 }}
 
+### Canto IV
+
+{{opracowanie
+[[sam-oddech|Pośród dymu]] słyszy jeszcze głos Yi Sanga. Próbując zrozumieć, skąd w Gnieździe wzięła się Anomalia, wraca myślą do rozmowy o kliencie.
+}}
+
+{{opracowanie
+Zna cenę obrotu zegara i nie potrafi się do niej przyzwyczaić. Kiedy Outis radzi czekać, postanawia jednak ruszyć na pomoc. Faust zastanawia się, co powie o tej decyzji po odzyskaniu pamięci ([[znany-bol|Znany ból]]).
+}}
+
 ## Relacje
 
 {{opracowanie

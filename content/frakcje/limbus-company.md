@@ -14,6 +14,7 @@ interpretacje:
     poprzednio: |
       Trzecia idzie w przeciwną stronę: [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu W Corp.]] zostawia [[hong-lu|Hong Lu]] w [[w-corp|W Corp.]], a mimo to karta wymienia Limbus Company obok Skrzydła — bo to Tożsamość „z firmy, ale nie dla firmy”. Hong Lu mówi wprost, że „nie czerpał z pracy żadnej satysfakcji”, a jego historia kończy się na 2. poziomie, gdy towarzysz awansował dalej. W Światach Lustrzanych Limbus Company nie jest więc jedynym pracodawcą Grzesznika: bywa tym, do którego się wraca po sprzątaniu cudzych pociągów ([[nic|Nici]]).
       Czwarta robi to samo z [[heathcliff|Heathcliffem]]: [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] wsadza go w mundur [[n-corp|N Corp.]] i każe recytować doktrynę, a on sam pyta „Jak ja się w to wszystko wplątałem?”. Historia nie mówi, że wybrał — mówi, że wybiegł z domu, przysięgając, że nigdy nie wróci, a potem obudził się w szeregu Młotów. W Światach Lustrzanych Limbus Company bywa więc nie tylko innym pracodawcą, ale i jedynym miejscem, do którego Grzesznik chce wrócić ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
+epizody: [klient-i-galaz]
 utworzono: 2026-11-27
 ---
 
@@ -123,4 +124,10 @@ Na początku myślałem, że ta firma istnieje po to, żeby zdobywać Złote Ga�
 
 {{opracowanie
 [[faust|Faust]] rozróżnia dwie sprawy. [[lcb|Załoga autobusu]] przyjmuje zlecenie Samjo, a [[lcd|LCD]] zatrudnia Fikserów doradzających w sprawach [[znieksztalcenie|Zniekształcenia]]. Samo istnienie tego niewielkiego działu wystarcza jej za dowód zainteresowania firmy tym, co spotkało właściciela baru.
+}}
+
+## Warunki zlecenia
+
+{{opracowanie
+W drodze przez Gniazdo K Corp. [[pierwszy-znalazca|Vergilius]] mówi, że z propozycją wystąpiła druga strona. Stawką jest Złota Gałąź. Przewodnik ostrzega przed zrażeniem klienta, ale nie odpowiada na pytanie, do czego firmie potrzebne są Gałęzie.
 }}

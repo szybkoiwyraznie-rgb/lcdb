@@ -243,6 +243,12 @@ Nie wierzy w odzyskanie przepisu. Kiedy gospodarz odzyskuje dawną postać, pyta
 Najpierw razem z Rodion zabiera Outis, zanim ta zdąży przejąć wartę. Potem wchodzi przez te same drzwi co Rodion, ale według Faust powinna trafić do własnego pokoju ([[jedne-drzwi|Jedne drzwi]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Najpierw spodziewa się pomocy dronów, potem uznaje, że przyleciały filmować zamieszki. Gdy słyszy żądanie odsunięcia się o dziesięć metrów, pyta, co taki odstęp da na pobojowisku ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

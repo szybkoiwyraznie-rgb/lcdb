@@ -170,3 +170,9 @@ Trzeci zapisek dotyczy losu zdobyczy: „Gdy już odzyskamy Złotą Gałąź, Ve
 {{opracowanie
 Choć odzyskane Gałęzie trafiają do centrali, [[faust|Faust]] właśnie z nimi próbuje powiązać to, co dzieje się w [[pogrzeb-w-ustach|kuchni Baru u Eunbong]]. Przypuszcza, że mogą rezonować z [[zegarowa-glowa|głową Dantego]]. Wrzaski gospodarza zagłuszają resztę rozmowy. Nie wiadomo, czy odległość od Gałęzi ma tu znaczenie.
 }}
+
+## Prawo znalazcy
+
+{{opracowanie
+Według [[vergilius|Vergiliusa]] Gałęzie odkryto niedawno. Własność nie jest jasno uregulowana. W praktyce liczy się [[pierwszy-znalazca|pierwszeństwo odkrycia]]. Jedna zdobycz na terenie Skrzydła nie wyklucza następnej. Gdy Dante pyta o zastosowanie znalezisk, słyszy tylko, jak gałąź wyrasta z pnia.
+}}

@@ -5,7 +5,7 @@ tytul: Lobotomy Corporation
 rodzaj: skrzydlo
 skrot: L Corp.
 postacie: [faust, ishmael, yuri, gregor, rodion, hopkins, yi-sang, alex, heathcliff]
-epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy, etap-filia-d-02]
+epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy, etap-filia-d-02, klient-i-galaz]
 pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego, tlumienie-qliphoth]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
@@ -165,4 +165,10 @@ Firma wraca w Tożsamości [[ocalala-pracownica-lobotomy-corporation-faust|Ocala
 
 {{opracowanie
 W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku Don Quixote]] centrala wciąż pracuje. W Zespole Szkoleniowym pod kierunkiem Outis nowi pracownicy znikają tak szybko, że trudno zapamiętać ich twarze. Don Quixote odprowadza [[latarnia|Latarnię]] do izolatki. Później, gdy przygląda się przesyłaniu PE-BOXÓW, rozlega się alarm o Próbie. Outis jest zajęta w izolatce. Z uszkodzonych pomieszczeń wydostaje się między innymi dawny podopieczny Don Quixote, panicz Kosmos, od którego dostała odznakę w kształcie serca.
+}}
+
+## Pozostałości w filii
+
+{{opracowanie
+W [[lobotomy-e-g-o-chlupot-ishmael|historii Ishmael]] po zamknięciu filii pozostają dokumenty i trzy komplety wyposażenia. Dawni pracownicy L Corp. mieli do dyspozycji dwie postaci sprzętu wydobytego z Anomalii: E.G.O Weapon i E.G.O Suit. Tym razem korzystają z niego członkowie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]].
 }}

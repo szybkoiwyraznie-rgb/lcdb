@@ -74,3 +74,9 @@ Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z na
 {{opracowanie
 [[punkt-startu|Faust prosi o cofnięcie zegara]], kiedy Heathcliff jest nieprzytomny. Zapytana o jego stan, obawia się przede wszystkim szkód psychicznych. Nikt nie stwierdza zgonu. Nie słyszymy też od Heathcliffa, co pamięta po powrocie.
 }}
+
+## Pamięć bólu
+
+{{opracowanie
+[[znany-bol|Outis]] twierdzi, że z każdą śmiercią walczy się gorzej, bo najtrudniej pokonać strach przed bólem, który już się zna. Dante sam nie potrafi przywyknąć do obracania zegara. Mimo to decyduje, że podejmą ryzyko.
+}}

@@ -173,6 +173,12 @@ Oświadcza, że wystarczy mu raport Faust. Opowieść Don Quixote przestał śle
 Przeciąga się i wzdycha. Cały autobus milknie. Przewodnik porównuje załogę do psów reagujących na dzwonek i zaprasza niezadowolonych do biura w tylnym wagonie ([[czwarte-hamowanie|Czwarte hamowanie]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Udziela szczegółowej odpowiedzi na pytanie o własność Gałęzi. Kiedy Faust przekłada pytanie o ich przeznaczenie, przewodnik równie szczegółowo objaśnia, czym jest gałąź drzewa ([[pierwszy-znalazca|Pierwszy znalazca]]).
+}}
+
 ## Relacje
 
 {{opracowanie

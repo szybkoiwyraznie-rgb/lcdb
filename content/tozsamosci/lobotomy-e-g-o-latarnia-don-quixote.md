@@ -9,6 +9,15 @@ przypisanie: "Walpurgisnacht - II"
 zapis: rozgrywka/zapisy/2026-12-12-215-lobotomy-e-g-o-latarnia-don-quixote-tozsamosc.md
 streszczenie: "Don Quixote z Zespołu Szkoleniowego szuka Latarni, przydzielonej jej Anomalii. Zamiast alarmu ma pustą izolatkę i zgłoszenia o zaginięciach."
 pojecia: [tozsamosci, anomalie, ego]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Ishmael sama wiąże zmianę zachowania z chwilą założenia Chlupotu.
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      W dzienniku [[latarnia|Latarnia]] kusi przechodniów kwiatem i według Don Quixote połyka nowicjuszy. W walce to ona woła: „Ja! Będę przednią przynętą!” Błyskającą przynętą ściąga na siebie uwagę, a po zwycięstwie chwali się: „Wszak połknęłam ich czysto!” Odwraca przy tym los zwabionych. Kogoś, kto stanie za jej plecami, chce ocalić.
+
+      Najdalej idzie pytanie: „Czy ja… zawsze świeciłam…” Don Quixote mówi już o świetle jak o właściwości własnego ciała. Być może wraz ze sprzętem [[ego|E.G.O]] przejmuje coś z zachowania podopiecznego. A jednak przy obiedzie wciąż odróżnia swój apetyt od apetytu małych ząbków. Sama nie jest głodna. One się wiercą.
 utworzono: 2026-12-12
 ---
 
@@ -26,10 +35,12 @@ utworzono: 2026-12-12
 Ochrupię waćpana! i Błyskająca przynęta ściągają na nią uwagę. Za zawołaniem Wiru-wiru, mniam-mniam! idą kolejne ukąszenia. Osłaniają ją Szczękające zęby. Gdy prowokuje przeciwników, Chrup-chrup, mniam daje jej przewagę w starciu. Lśni latarenka pomaga odzyskać siły towarzyszowi, który najskuteczniej ściąga na siebie wrogów.
 }}
 
-{{model pewnosc=80 pytanie="W jakim sensie Don Quixote jest uosobieniem Latarni?"
+{{model pewnosc=90 pytanie="W jakim sensie Don Quixote jest uosobieniem Latarni?"
 W dzienniku [[latarnia|Latarnia]] kusi przechodniów kwiatem i według Don Quixote połyka nowicjuszy. W walce to ona woła: „Ja! Będę przednią przynętą!” Błyskającą przynętą ściąga na siebie uwagę, a po zwycięstwie chwali się: „Wszak połknęłam ich czysto!” Odwraca przy tym los zwabionych. Kogoś, kto stanie za jej plecami, chce ocalić.
 
 Najdalej idzie pytanie: „Czy ja… zawsze świeciłam…” Don Quixote mówi już o świetle jak o właściwości własnego ciała. Być może wraz ze sprzętem [[ego|E.G.O]] przejmuje coś z zachowania podopiecznego. A jednak przy obiedzie wciąż odróżnia swój apetyt od apetytu małych ząbków. Sama nie jest głodna. One się wiercą.
+
+[[lobotomy-e-g-o-chlupot-ishmael|Ishmael]] z innego świata sama zauważa, że od założenia Chlupotu śmieje się wbrew sobie. Jej historia mówi też, co z Anomalii trafia do sprzętu. Tym bardziej prawdopodobne, że u Don Quixote podobieństwo do Latarni sięga dalej niż wygląd. Nadal pozostaje pracownicą, która opiekuje się O-04-84.
 }}
 
 ## Słowa

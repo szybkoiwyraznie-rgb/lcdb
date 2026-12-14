@@ -179,6 +179,16 @@ Tłumaczy Hong Lu, że po spaleniu pojęcia nie cofa się czas. Wybiera przykła
 Zaprzecza, jakoby Don Quixote prosiła go o podpowiedzi przy szachownicy. Sam nie mógł patrzeć na jej ruchy. Sinclair wolałby chyba pozostać przy pierwszej wersji ([[selerze-otworz-sie|Selerze, otwórz się]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+W [[sam-oddech|obrazie z początku opowieści]] tylko on jest jeszcze przytomny. Przypomina Dantemu o zegarze, zanim i jego dosięgnie Anomalia.
+}}
+
+{{opracowanie
+Kiedy Faust nazywa go utalentowanym, przystaje i patrzy gdzieś poza Dantego. Mówi, że dawno przestał trzepotać skrzydłami. Chwilę później bez trudu rozpoznaje urządzenie, o które pyta Ryōshū ([[talent-i-geniusz|Talent i geniusz]]).
+}}
+
 ## Relacje
 
 {{opracowanie

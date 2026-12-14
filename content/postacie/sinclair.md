@@ -266,6 +266,12 @@ Niedawno z zamkniętymi oczami proponował Outis, żeby gotowała sama. Teraz s�
 Odmawia kolejnej partii szachów z Don Quixote. Podejrzewał, że przy przegranej prosi o pomoc Yi Sanga. Jeszcze mniej podoba mu się wyjaśnienie, że Yi Sang pomaga z własnej inicjatywy ([[selerze-otworz-sie|Selerze, otwórz się]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Najpierw pyta Outis o ginących na ulicy ludzi. Potem jako pierwszy zauważa, że właśnie na nich skupiają się kamery. Kiedy sam znajduje się w niebezpieczeństwie, jedna nie przestaje go filmować ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
 ## Relacje
 
 {{opracowanie

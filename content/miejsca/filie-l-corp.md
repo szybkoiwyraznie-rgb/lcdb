@@ -4,7 +4,7 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann, sinclair]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles, polujacy-na-zlote-galezie]
 pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth, glebia-jazni]
 tagi: [loch, l-corp, ruiny]
@@ -113,4 +113,10 @@ Droga w dół dzieli się na trzy piętra [[kopalnia-pod-kasynem-poziom-1|kopaln
 
 {{opracowanie
 Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma w niej protokołu z ofiarami i nikt nie losował tu imion. Zamiast tego ktoś ją zorganizował jak zakład: hale, sektory, oznaczenia linii i procedury awaryjne ogłaszane głosem maszyny. Ktoś też kazał jej produkować — „od tego odcinka zabrano się do kopania tuneli na dobre”, mówi [[faust|Faust]] ([[wesola-piosenka|Wesoła piosenka]]). Filia J-03 nie jest więc ruiną, którą się przeszukuje: to fabryka, która wciąż pracuje.
+}}
+
+## Rozgałęzienia
+
+{{opracowanie
+[[pierwszy-znalazca|Przewodnik]] wyjaśnia, że filie rozrastają się dosłownie jak gałęzie. [[sinclair|Sinclair]] przypomina sobie połączenie z piwnicą własnego domu. Faust mówi, że większość filii zamknięto tuż po upadku firmy. Nie zna raportu o ucieczce Anomalii na ulice Gniazda.
 }}

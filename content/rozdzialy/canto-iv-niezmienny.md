@@ -1,0 +1,26 @@
+---
+typ: rozdzial
+slug: canto-iv-niezmienny
+tytul: Niezmienny
+oznaczenie: Canto IV
+rodzaj_rozdzialu: canto
+czas_akcji: "984-05"
+numer: 7
+status: w-toku
+epizody: [klient-i-galaz]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp]
+watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie]
+dzielnice: [dystrykt-11]
+utworzono: 2026-12-12
+---
+
+## Streszczenie
+
+{{opracowanie
+[[sam-oddech|Wśród dymu i pyłu]] tylko Yi Sang jest jeszcze w stanie przypomnieć Dantemu o zegarze. Jak do tego doszło? Kierownik wraca myślą do rozmowy o [[pierwszy-znalazca|pierwszym kliencie]]. Zanim zdążyli do niego dotrzeć, na ulicach Gniazda K Corp. wybuchła panika.
+}}
+
+{{opracowanie
+Dante postanawia [[znany-bol|pomóc ludziom na ulicy]]. Faust wyróżnia Yi Sanga spośród Grzeszników, lecz ten nie chce słuchać o [[talent-i-geniusz|talencie]]. Do Anomalii wciąż nie sposób podejść. [[dziesiec-metrow|Drony]] każą wszystkim się cofnąć.
+}}

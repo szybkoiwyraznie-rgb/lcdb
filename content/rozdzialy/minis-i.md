@@ -6,6 +6,7 @@ oznaczenie: Minis I
 rodzaj_rozdzialu: opowiadanie
 numer: 6
 status: rozegrane
+nastepny: canto-iv-niezmienny
 epizody: [nocny-postoj]
 postacie: [dante, faust, charon, vergilius, heathcliff, don-quixote, meursault, ishmael, hong-lu, outis, rodion, gregor, ryoshu, sinclair, yi-sang]
 frakcje: [lcb, limbus-company]

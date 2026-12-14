@@ -281,6 +281,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);
   }
 
+  assert.deepEqual(slugi('frakcje=sojusz-wyzwolenia-techniki&przypisanie=Season 2: Reminiscence'),
+    ['lobotomy-e-g-o-chlupot-ishmael'], 'Chlupot: członkini Sojuszu w sezonie 2');
+  assert.deepEqual(strony['lobotomy-e-g-o-chlupot-ishmael'].frakcje, ['sojusz-wyzwolenia-techniki'],
+    'producent wyposażenia i przeciwnik nie są organizacjami Ishmael');
   // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
   const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');
   assert.equal(sevenStandard.length, 3, 'Seven: wszystkie trzy Tożsamości z podstawy');
@@ -290,13 +294,17 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
   const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
-  assert.equal(sekcje.length, 5, 'Prolog, trzy Canto i Intervallo I');
+  assert.equal(sekcje.length, 6, 'Prolog, cztery Canto i Intervallo I, bez Minis I');
   const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
   assert.match(naglowki[0], /Prolog/);
   assert.match(naglowki[1], /Canto I/);
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
+  assert.match(naglowki[5], /Canto IV/);
+  for (const dron of ['dron-filmujacy-k-corp', 'dron-aresztujacy-k-corp']) {
+    assert.equal(sekcje[5].split(`#/przeciwnik/${dron}`).length - 1, 1, `jedna karta dla odmian: ${dron}`);
+  }
   assert.ok(!sekcje[4].includes('rosolek-a-k-a-bongi'), 'Bongi trafia do Anomalii, bez drugiej karty');
   for (const rodzaj of ['skolowany', 'zagubiony', 'oszolomiony', 'oslupialy']) {
     assert.ok(sekcje[4].includes(`${rodzaj}-ochroniarz-punktu-kontrolnego-k-corp`), `Intervallo I: ${rodzaj}`);

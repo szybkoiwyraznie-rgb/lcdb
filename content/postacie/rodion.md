@@ -200,6 +200,12 @@ Miała już o tej porze obgryzać udka. Po otwarciu pudełka nie traci jeszcze n
 Prosi Heathcliffa, żeby się uspokoił przed wejściem do pokoju. Kiedy za jego drzwiami grzmi, ona nie może spać ([[grzmoty-za-sciana|Grzmoty za ścianą]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Dopytuje, co mają zrobić, gdyby nie dało się usunąć przeszkody. Słyszy odpowiedź o obracaniu zegara do skutku. Sama wyręcza przewodnika i każe wszystkim wysiadać ([[wszyscy-wysiadac|Wszyscy wysiadać]]).
+}}
+
 ## Relacje
 
 {{opracowanie

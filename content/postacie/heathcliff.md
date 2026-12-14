@@ -214,6 +214,12 @@ Na uwagę Rodion o nocnych burzach nawet się nie odgryza. Zostaje przed pokojem
 [[piate-drzwi-po-lewej|Faust i Dante]] znajdują go, gdy próbuje odczołgać się od czegoś w ciemności. Wynoszą go nieprzytomnego. Faust obawia się o jego stan psychiczny.
 }}
 
+### Canto IV
+
+{{opracowanie
+Pyta, czy to znowu Zniekształcenie jak w smażalni. Po tym, jak odłamek o mało go nie trafił, nie zamierza stać z boku. Mówi, że poszedłby nawet bez zgody Kierownika ([[znany-bol|Znany ból]]).
+}}
+
 ## Relacje
 
 {{opracowanie

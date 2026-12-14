@@ -138,6 +138,12 @@ Słysząc o powrocie do stanu sprzed wynalezienia autobusu, pyta, czy czas się 
 Śmieszy go, że akurat Ishmael radzi Charon być bardziej elastyczną. Sam nie mówi, co w tym zabawnego. Wyręcza go Heathcliff ([[czwarte-hamowanie|Czwarte hamowanie]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Pyta o kolejny cel podróży jak o wycieczkę. Nawet po wyjściu z autobusu, gdy inni z napięciem rozglądają się po ulicy, ciekawi go, jak często zdarzają się tu zamieszki ([[uciekajacy-swiadek|Uciekający świadek]]).
+}}
+
 ## Relacje
 
 {{opracowanie

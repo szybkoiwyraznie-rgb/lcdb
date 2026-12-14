@@ -6,9 +6,9 @@ rodzaj: skrzydlo
 skrot: K Corp.
 siedziba: punkt-kontrolny-k-corp
 dzielnica: dystrykt-11
-epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie]
+epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, klient-i-galaz]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried, samjo]
-watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie]
+watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie, kamery-w-gniezdzie]
 pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc]
 tagi: [miasto, skrzydlo, canto-iii]
 interpretacje:
@@ -115,4 +115,16 @@ Ochroniarze z kurami na głowach pojawiają się też [[za-chrupiacym-zapachem|z
 
 {{opracowanie
 Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. Nie znamy jeszcze celu spotkania.
+}}
+
+## Kamery na ulicy
+
+{{opracowanie
+Według [[pierwszy-znalazca|Vergiliusa]] K Corp. wcześnie zrozumiała znaczenie Złotych Gałęzi. W drodze do klienta załoga napotyka w Gnieździe [[dron-filmujacy-k-corp|drony filmujące]] i [[dron-aresztujacy-k-corp|drona aresztującego]]. Jeden z aparatów zapewnia o bezpieczeństwie obywateli, podczas gdy [[dziesiec-metrow|Heathcliff]] widzi ginących pracowników.
+}}
+
+## Pracownicy ekscyzji
+
+{{opracowanie
+Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. Nie wiemy, czy taką samą pracę wykonują ludzie, których załoga widzi w Gnieździe.
 }}

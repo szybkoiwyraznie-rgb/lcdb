@@ -109,6 +109,12 @@ Kiedy Heathcliff ściska pluszaka, Charon nazywa go pasażerem. Podobają jej si
 Z radia wie, że senny kierowca powinien natychmiast przestać prowadzić. Każde słowo tej rady traktuje poważnie. Z zaklęciem przy Tylnych Drzwiach pozwala sobie na więcej swobody ([[czwarte-hamowanie|Czwarte hamowanie]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Melduje Vergiliusowi, że droga jest zatkana, i pyta, czy zawrócić. Zanim dostanie odpowiedź, o szybę uderza ciało mężczyzny ([[wszyscy-wysiadac|Wszyscy wysiadać]]).
+}}
+
 ## Relacje
 
 {{opracowanie
