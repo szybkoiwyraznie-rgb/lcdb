@@ -284,6 +284,10 @@ Początkowo tłumaczy zainteresowanie kamer umierającymi upodobaniami widzów. 
 Powątpiewa, czy widzieli już dość Anomalii, by wiedzieć, co jest dla nich zwykłe. Jedną różnicę słyszy od razu. Tym razem wokół krzyczą gapie ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak pocieszyć Don Quixote. Przekonuje ją, że [[strona-czterdziesta-druga|spotkanie po długiej rozłące]] wzrusza bardziej.
+}}
+
 ## Relacje
 
 {{opracowanie

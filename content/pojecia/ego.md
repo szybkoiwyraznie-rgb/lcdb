@@ -3,12 +3,18 @@ typ: pojecie
 slug: ego
 tytul: E.G.O
 rodzaj: ego
-postacie: [ishmael, dante, heathcliff, ryoshu]
+postacie: [ishmael, dante, heathcliff, ryoshu, sinclair]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation, sojusz-wyzwolenia-techniki]
 tagi: [ego, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: W notatkach Dantego
+    zmiana: Sinclair nadal pisze i osiąga wyniki, choć jego E.G.O już go zmienia.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Zapiski mówią, że „nośnik potrafi skorodować”, a Grzesznicy „już kilka razy zginęli” — ale Dante dodaje, że bolało go to dlatego, że ich wskrzeszał. Nie wiadomo więc, czy skorodowanie zabija samo z siebie, czy tylko odbiera panowanie nad sobą i kończy się śmiercią w walce. Kartoteka Inkwizycji zna przecież „skorodowanych” jako osobną kategorię więźniów, a w lochach pod Calw są dla nich osobne izolatki ([[herezja|Herezja]]; [[anomalie|Anomalie]]).
   - data: "2026-12-12 23:59"
     fragment: E.G.O Grzeszników
     zmiana: Znaleziony komplet nosi członkini Sojuszu, a nie pasażerka autobusu.
@@ -118,8 +124,8 @@ Dwa zapiski późniejsze domykają pytanie o źródło. E.G.O to skrót od „Ex
 Drugi zapisek mówi, czym E.G.O Grzeszników różni się od tamtego: „przyswajają sobie emocje czy jaźń Anomalii, która jest jego nośnikiem, i używają ich jak własnych”. Dante nie doświadczył tego sam, więc opiera się na relacjach — a te porównują to do „uczucia, kiedy cudze poglądy nas poruszą albo kiedy wcielamy je we własne życie”. Trzeci zapisek jest ostrzeżeniem: „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować. Przez to Grzesznicy już kilka razy zginęli… A mnie bolało jak cholera.” Po raz pierwszy Dante mówi wprost, że go to boli ([[grzesznicy|Grzesznicy]]; [[tozsamosci|Tożsamości]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy skorodowanie nośnika zabija samo z siebie?"
-Zapiski mówią, że „nośnik potrafi skorodować”, a Grzesznicy „już kilka razy zginęli” — ale Dante dodaje, że bolało go to dlatego, że ich wskrzeszał. Nie wiadomo więc, czy skorodowanie zabija samo z siebie, czy tylko odbiera panowanie nad sobą i kończy się śmiercią w walce. Kartoteka Inkwizycji zna przecież „skorodowanych” jako osobną kategorię więźniów, a w lochach pod Calw są dla nich osobne izolatki ([[herezja|Herezja]]; [[anomalie|Anomalie]]).
+{{model pewnosc=35 pytanie="Czy skorodowanie nośnika zabija samo z siebie?"
+[[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair]] wciąż pracuje, choć korozja już postępuje. W [[herezja|lochu pod Calw]] trzymano skorodowanych w izolatkach. Sam początek przemiany nie oznacza więc natychmiastowej śmierci. Zapiski Dantego o wskrzeszaniu Grzeszników nie rozstrzygają, czy w końcu zabija ich sama korozja, czy giną w walce, tracąc nad sobą panowanie.
 }}
 
 ## E.G.O Grzeszników
@@ -169,4 +175,8 @@ W [[korozja-ego|Korozji E.G.O]] Faust nazywa to, co dzieje się z Inkwizytorami 
 
 {{opracowanie
 Najgorsze jest to, że korozja nie musi być karą. Faust mówi, że to miejsce „inaczej niż poprzednie piętro, chyba nie służy wyłącznie do torturowania protez”, tylko „dobrowolnie wywołuje się u siebie Korozję”. To odwraca sens zdania z notatek Dantego: „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować” — więc skorodowany Inkwizytor nie jest ofiarą, tylko kimś, kto wszedł w cudzą jaźń tak głęboko, że przestał być sobą ([[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+W historii [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclaira z Sojuszu]] pada wyraźne zastrzeżenie: „Większość E.G.O z natury próbuje skorodować użytkownika.” W jego przypadku korozja postępuje mimo dobrej zgodności. Po kilku walkach siedzi przy świecach i bez ustanku zapisuje talizmany, jakby spełniał wolę Anomalii.
 }}

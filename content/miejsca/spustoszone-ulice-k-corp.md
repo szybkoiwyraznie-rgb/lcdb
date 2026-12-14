@@ -28,3 +28,9 @@ Między Grzesznikami a [[anomalie|Anomalią]] ustawiają się [[dziesiec-metrow|
 {{opracowanie
 [[gregor|Gregor]] słyszy krzyki gapiów. Wśród trzech kamer pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk]]. Po starciu uwagę Grzeszników przyciąga [[niebieskawa-ciecz|niebieskawy płyn]].
 }}
+
+## Po walce
+
+{{opracowanie
+Gdy znikają drony, [[spizowy-byk-lzawiacy|Byk]] zostaje sam. Po [[koniec-petli|poskromieniu Anomalii]] załoga opuszcza ulicę. Nie wiadomo, co stało się z gapiami.
+}}

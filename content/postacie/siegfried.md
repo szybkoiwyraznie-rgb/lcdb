@@ -8,7 +8,7 @@ pseudonim: [Wielka gwiazda K Corp.]
 pierwsze_wystapienie: inwazja-siegfrieda
 miejsca: [punkt-kontrolny-k-corp]
 frakcje: [k-corp]
-watki: [utracona-pamiec-dantego, kim-jest-vergilius]
+watki: [utracona-pamiec-dantego, kim-jest-vergilius, kamery-w-gniezdzie]
 tagi: [canto-iii, k-corp, fikser]
 utworzono: 2026-12-07
 ---
@@ -33,6 +33,12 @@ Etap 3-8 pokazuje go w rozmowie z [[vergilius|Vergiliusem]], zanim jeszcze padni
 [[don-quixote|Don Quixote]] wyznaje mu, że „zbiera wszystkie twoje figurki” i „marzy, by zostać równie wspaniałym Fikserem jak ty”. Odpowiada śmiechem i autografem, a po komunikacie o końcu „Code Purple” znika „wystrzałem w niebo”, żegnając się „do zobaczenia, gdzieś, kiedyś” ([[autograf|Autograf]]).
 }}
 
+### Canto IV
+
+{{opracowanie
+Tym razem go nie ma. [[strona-czterdziesta-druga|Don Quixote]] czekała na niego, bo chciała mu pokazać, jak ratuje ludzi. Vergilius spodziewałby się go tam z innego powodu. Przy tylu świadkach K Corp. zwykle wysyła swoją gwiazdę.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -45,4 +51,8 @@ Etap 3-8 pokazuje go w rozmowie z [[vergilius|Vergiliusem]], zanim jeszcze padni
 
 {{opracowanie
 **[[faust|Faust]].** Zna jego miejsce w firmie i jego postawę: to ona tłumaczy Dantemu, że Siegfried „należał do tych Fikserów, którzy trzymają ze Skrzydłami”, a [[vergilius|Vergilius]] stał po drugiej stronie sporu ([[proba-sil|Próba sił]]).
+}}
+
+{{opracowanie
+Don Quixote zna jego autobiografię, Bohater winien śmiać się do końca, tak dobrze, że potrafi wskazać [[strona-czterdziesta-druga|miejsce obietnicy pomocy słabym]] co do wiersza.
 }}

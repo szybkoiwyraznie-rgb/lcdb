@@ -4,10 +4,10 @@ slug: kamery-w-gniezdzie
 tytul: Co filmują drony K Corp.?
 stan: otwarty
 rodzaj_watku: tajemnica
-postacie: [dante, faust, sinclair, gregor, meursault, ishmael, heathcliff, uciekajacy-obywatel, rodion, outis, yi-sang]
+postacie: [dante, faust, sinclair, gregor, meursault, ishmael, heathcliff, uciekajacy-obywatel, rodion, outis, yi-sang, vergilius, don-quixote, hong-lu, siegfried]
 rozdzialy: [canto-iv-niezmienny]
 epizody: [klient-i-galaz]
-sceny: [sam-oddech, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz]
+sceny: [sam-oddech, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga]
 frakcje: [k-corp, lcc, lcb]
 pojecia: [anomalie, znieksztalcenie, lochy-lustra]
 utworzono: 2026-12-12
@@ -33,4 +33,10 @@ Don Quixote spodziewa się, że kamery zainteresują się także nimi. Tymczasem
 
 {{opracowanie
 Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Znak na maszynach potwierdza, do kogo należą. Nie mówi, gdzie trafiają nagrania. [[niebieskawa-ciecz|Po walce]] Rodion bardziej martwi się tym, do kogo trafi rachunek.
+}}
+
+## Widownia bez gwiazdy
+
+{{opracowanie
+[[strona-czterdziesta-druga|Don Quixote]] wypatrywała Siegfrieda na próżno. Vergilius mówi, że zwykle przy tylu gapiach K Corp. wysyła właśnie jego. Dante podejrzewa, że tym razem nikt nie miał zauważyć zdarzenia. Przewodnik nie mówi, czy tak było.
 }}

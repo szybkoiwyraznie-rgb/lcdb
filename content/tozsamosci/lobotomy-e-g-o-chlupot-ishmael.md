@@ -9,6 +9,13 @@ przypisanie: "Season 2: Reminiscence"
 zapis: rozgrywka/zapisy/2026-12-12-228-lobotomy-e-g-o-chlupot-ishmael-tozsamosc.md
 streszczenie: "Ishmael wolałaby komplet z talizmanami. Zamiast niego dostaje lepkie skrzydełka, zadziwiająco lekką pałkę i śmiech, którego sama nie poznaje."
 pojecia: [ego, tozsamosci, anomalie]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Historia
+    zmiana: Sinclair z Sojuszu przejmuje zachowanie Anomalii po kilku walkach w znalezionym sprzęcie.
+    pewnosc_poprzedniego: 85
+    poprzednio: |
+      Ishmael sama datuje początek dziwnego śmiechu na chwilę założenia sprzętu. Wraca też ochota na nalewkę z wróżek. Podobnie [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] dziwi się własnemu światłu. Nie znamy jednak nazwy Anomalii, z której pochodzi Chlupot, ani przyczyny, dla której Ishmael mówi o załodze.
 utworzono: 2026-12-12
 ---
 
@@ -123,6 +130,6 @@ Towarzysze wokół zaśmiewają się na ten widok, a Ishmael płonie ze wstydu, 
 Najpierw Ishmael prosi towarzyszy, żeby się nie śmiali. Potem sama nie może powstrzymać śmiechu. Zaskakuje ją lekkość pałki, ale dopiero kiedy słyszy własną obietnicę grogu dla załogi, zasłania sobie usta. Narrator urywa na przestrodze. Nie mówi, co spotka ich później.
 }}
 
-{{model pewnosc=85 pytanie="Czy Chlupot zmienia także sposób mówienia Ishmael?"
-Ishmael sama datuje początek dziwnego śmiechu na chwilę założenia sprzętu. Wraca też ochota na nalewkę z wróżek. Podobnie [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] dziwi się własnemu światłu. Nie znamy jednak nazwy Anomalii, z której pochodzi Chlupot, ani przyczyny, dla której Ishmael mówi o załodze.
+{{model pewnosc=90 pytanie="Czy Chlupot zmienia także sposób mówienia Ishmael?"
+Ishmael sama datuje początek dziwnego śmiechu na chwilę założenia sprzętu. Wraca też ochota na nalewkę z wróżek. [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] dziwi się własnemu światłu. Historia [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclaira]] porównuje korozję do przejmowania cudzych słów i gestów. Ishmael słyszy u siebie tę zmianę, ale sama nie nazywa jej korozją.
 }}

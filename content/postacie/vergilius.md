@@ -179,6 +179,10 @@ Przeciąga się i wzdycha. Cały autobus milknie. Przewodnik porównuje załogę
 Udziela szczegółowej odpowiedzi na pytanie o własność Gałęzi. Kiedy Faust przekłada pytanie o ich przeznaczenie, przewodnik równie szczegółowo objaśnia, czym jest gałąź drzewa ([[pierwszy-znalazca|Pierwszy znalazca]]).
 }}
 
+{{opracowanie
+[[niewygodne-pytania|Przyznaje]], że niewiele wiedzą o Anomaliach. Don Quixote przypomina mu o kimś, kogo spodziewałby się wśród gapiów. Choć inaczej niż ona tłumaczy sobie zwyczaje Siegfrieda, radzi jej [[strona-czterdziesta-druga|nie porzucać wiary w bohatera]].
+}}
+
 ## Relacje
 
 {{opracowanie

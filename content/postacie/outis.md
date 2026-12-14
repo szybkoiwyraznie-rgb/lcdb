@@ -189,6 +189,10 @@ Twierdzi, że każda śmierć osłabia Grzeszników, bo wiedzą już, jak będzi
 Przypomina Kierownikowi, że ostrzegała go przed ceną walki. Zaraz potem sama każe wszystkim szykować się do starcia ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiaduje się, na czyje przybycie tamta liczyła ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
+}}
+
 ## Relacje
 
 {{opracowanie

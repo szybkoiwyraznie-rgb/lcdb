@@ -294,6 +294,10 @@ Zna cenę obrotu zegara i nie potrafi się do niej przyzwyczaić. Kiedy Outis ra
 Rozpoznaje Anomalię, którą widywał w Lochach Lustra. Nigdy z nią nie walczył. Gdy pada Heathcliff, Kierownik już nie rozważa, czy warto obracać zegar. Chce wygrać i wrócić ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec walki]]. Zaskakuje go szczerość [[niewygodne-pytania|Vergiliusa]]. Dopiero brak Siegfrieda podsuwa mu myśl, że komuś mogło zależeć na dyskrecji.
+}}
+
 ## Relacje
 
 {{opracowanie

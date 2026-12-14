@@ -3,7 +3,7 @@ typ: pojecie
 slug: anomalie
 tytul: Anomalie
 rodzaj: anomalia
-postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex, dante, sinclair]
+postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex, dante, sinclair, vergilius]
 frakcje: [lobotomy-corporation]
 miejsca: [filie-l-corp, spustoszone-ulice-k-corp]
 tagi: [anomalie, l-corp]
@@ -238,4 +238,16 @@ Na trzech drogach [[za-chrupiacym-zapachem|za parkietem]] przeciwnikami są wył
 
 {{opracowanie
 [[dante|Dante]] kilkakrotnie widział w [[lochy-lustra|Lochach Lustra]] Anomalię, z którą dopiero na ulicach Gniazda przyszło mu walczyć. Według Faust oglądał przez szczelinę obraz jej duszy i legowisko. Rozpoznanie nie wystarcza, żeby wyjaśnić [[niebieskawa-ciecz|niezwykłą zajadłość]] napotkanych stworzeń.
+}}
+
+## Wiedza o Anomaliach
+
+{{opracowanie
+Według [[niewygodne-pytania|Vergiliusa]] niemal nikt w Mieście nie wiedział nawet o ich istnieniu. Sam też nie potrafi odpowiedzieć na pytania z wyprawy do Gniazda K Corp.
+}}
+
+## Cudza wola
+
+{{opracowanie
+[[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair z Sojuszu]] bez końca kreśli zaklęcia. Jego zachowanie przypomina spełnianie woli Anomalii, z której pochodzi [[ego|E.G.O]]. Nie poznajemy jej imienia.
 }}

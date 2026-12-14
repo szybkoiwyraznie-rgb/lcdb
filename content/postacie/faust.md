@@ -257,6 +257,10 @@ Staje przy Dantem, gdy reszta rusza w stronę Anomalii. Ciekawi ją, jak Kierown
 Obiecuje Rodion pomoc przy raporcie. Dantemu tłumaczy, co widział przez szczeliny w Lochach Lustra. O cieczy na ulicy potrafi na razie powiedzieć tylko tyle, że lepiej jej nie dotykać ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliusowi relację Kierownika, ale jego zdziwienie szczerością przewodnika zachowuje dla siebie ([[niewygodne-pytania|Niewygodne pytania]]).
+}}
+
 ## Relacje
 
 {{opracowanie

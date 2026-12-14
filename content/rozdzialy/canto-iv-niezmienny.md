@@ -28,3 +28,7 @@ Dante postanawia [[znany-bol|pomóc ludziom na ulicy]]. Faust wyróżnia Yi Sang
 {{opracowanie
 Kiedy udaje się usunąć drony, [[dante|Dante]] rozpoznaje Anomalię z [[lochy-lustra|Lochów Lustra]]. Teraz widzi z bliska, jak sączy się z niej [[niebieskawa-ciecz|niebieskawa ciecz]]. Heathcliff pada na ziemię. Outis nie próbuje już odwieść Kierownika od walki.
 }}
+
+{{opracowanie
+Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [[niewygodne-pytania|Vergilius przyznaje]], że firmie brakuje wiedzy o Anomaliach. Dopiero zawód Don Quixote naprowadza go na pytanie, dlaczego wśród tylu gapiów [[strona-czterdziesta-druga|zabrakło Siegfrieda]].
+}}

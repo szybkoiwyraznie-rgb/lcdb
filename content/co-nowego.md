@@ -1,3 +1,9 @@
+## 2026-12-12 — Powrót
+
+Po [[koniec-petli|walce z Bykiem]] Dante ma do Vergiliusa [[niewygodne-pytania|kilka pytań]]. Don Quixote ma za to gotową odpowiedź. Wie nawet, [[strona-czterdziesta-druga|na której stronie]] Siegfried obiecał spieszyć słabym na ratunek.
+
+W ciasnym pokoju [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair z Sojuszu]] kreśli czerwone znaki na żółtym papierze. Sam nie potrafi oderwać talizmanów, które nosi.
+
 ## 2026-12-12 — Niebieskawa ciecz
 
 Wśród dronów na ulicy pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk]]. Dante pamięta spotkania w [[lochy-lustra|Lochach Lustra]], a Sinclair pierwszy dostrzega [[niebieskawa-ciecz|krople nieznanego płynu]].

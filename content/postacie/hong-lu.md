@@ -144,6 +144,10 @@ Słysząc o powrocie do stanu sprzed wynalezienia autobusu, pyta, czy czas się 
 Pyta o kolejny cel podróży jak o wycieczkę. Nawet po wyjściu z autobusu, gdy inni z napięciem rozglądają się po ulicy, ciekawi go, jak często zdarzają się tu zamieszki ([[uciekajacy-swiadek|Uciekający świadek]]).
 }}
 
+{{opracowanie
+Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że właśnie z jego talentu do widowisk korzysta [[k-corp|K Corp.]] podczas [[strona-czterdziesta-druga|publicznych występów]].
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -253,6 +253,10 @@ Najpierw spodziewa się pomocy dronów, potem uznaje, że przyleciały filmować
 Pierwsza mówi, że z Anomalią jest coś nie tak. Gdy Heathcliff pada, uprzedza Kierownika, że czeka go dużo pracy ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak ciął ich jedną ręką, a drugą robił sobie zdjęcia ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -135,3 +135,9 @@ Na początku myślałem, że ta firma istnieje po to, żeby zdobywać Złote Ga�
 {{opracowanie
 W drodze przez Gniazdo K Corp. [[pierwszy-znalazca|Vergilius]] mówi, że z propozycją wystąpiła druga strona. Stawką jest Złota Gałąź. Przewodnik ostrzega przed zrażeniem klienta, ale nie odpowiada na pytanie, do czego firmie potrzebne są Gałęzie.
 }}
+
+## Pytania po powrocie
+
+{{opracowanie
+[[niewygodne-pytania|Vergilius]] liczy na to, że Faust razem z innymi działami wyjaśni zachowanie Anomalii. Nie wymienia żadnego działu z nazwy. Dante zastanawia się, skąd Faust weźmie na to czas.
+}}

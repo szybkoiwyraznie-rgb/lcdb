@@ -134,3 +134,9 @@ Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Soju
 {{opracowanie
 Na [[dron-filmujacy-k-corp|dronach]] widać znak K Corp. [[niebieskawa-ciecz|Rodion]] obawia się rachunku. Faust chce powołać się w raporcie na uzasadnioną obronę. Nie wiadomo, jak firma przyjmie to wyjaśnienie.
 }}
+
+## Kiedy przyjeżdża gwiazda
+
+{{opracowanie
+Według [[vergilius|Vergiliusa]] Skrzydło zwykle wysyła [[siegfried|Siegfrieda]] tam, gdzie ma widownię. Na [[spustoszone-ulice-k-corp|ulicach Gniazda]] widownia już była. [[strona-czterdziesta-druga|Dante podejrzewa]], że tym razem firmie nie zależało na rozgłosie.
+}}

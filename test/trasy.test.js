@@ -282,8 +282,9 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);
   }
 
-  assert.deepEqual(slugi('frakcje=sojusz-wyzwolenia-techniki&przypisanie=Season 2: Reminiscence'),
-    ['lobotomy-e-g-o-chlupot-ishmael'], 'Chlupot: członkini Sojuszu w sezonie 2');
+  assert.deepEqual(slugi('frakcje=sojusz-wyzwolenia-techniki&przypisanie=Season 2: Reminiscence').sort(),
+    ['lobotomy-e-g-o-chlupot-ishmael', 'lobotomy-e-g-o-czerwony-arkusz-sinclair'], 'Obie Tożsamości Sojuszu w sezonie 2');
+  assert.deepEqual(strony['lobotomy-e-g-o-czerwony-arkusz-sinclair'].frakcje, ['sojusz-wyzwolenia-techniki']);
   assert.deepEqual(strony['lobotomy-e-g-o-chlupot-ishmael'].frakcje, ['sojusz-wyzwolenia-techniki'],
     'producent wyposażenia i przeciwnik nie są organizacjami Ishmael');
   // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
@@ -320,6 +321,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
   assert.match(anomalieHtml, /Canto IV[\s\S]*#\/anomalia\/spizowy-byk-lzawiacy/);
   assert.ok(!pokazane.has('spizowy-byk-lzawiacy'));
+  assert.deepEqual(strony['spizowy-byk-lzawiacy'].starcia.map((st) => st.etap), ['4-3', '4-6']);
   const etapyDrona = (slug) => strony[slug].starcia.map((st) => st.etap);
   assert.deepEqual(etapyDrona('dron-filmujacy-k-corp'), ['4-2', '4-3', '4-4', '4-5']);
   assert.deepEqual(etapyDrona('dron-aresztujacy-k-corp'), ['4-2', '4-4', '4-5']);

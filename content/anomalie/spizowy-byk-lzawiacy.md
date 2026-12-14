@@ -34,6 +34,10 @@ Tułów lepiej znosi cięcia i pchnięcia niż uderzenia. Całkowite obezwładni
 Na [[klient-i-galaz|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmujacy-k-corp|drony filmujące K Corp.]]. Nie wiadomo, czy maszyny i Anomalia mają wspólny cel.
 }}
 
+{{opracowanie
+Gdy dronów już nie widać, Grzesznicy mierzą się z samym Bykiem. [[koniec-petli|Faust ogłasza, że Anomalia została poskromiona]]. Dante nie podaje, ilu towarzyszy musiał wskrzesić.
+}}
+
 ## Nazwa
 
 {{model

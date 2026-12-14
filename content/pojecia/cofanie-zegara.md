@@ -86,3 +86,9 @@ Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z na
 {{opracowanie
 Kiedy [[niebieskawa-ciecz|Heathcliff pada]], Outis przypomina Dantemu, że go ostrzegała. Kierownik myśli już o sprowadzaniu martwych z powrotem. Nie mówi, że przestało boleć. Mówi, że pora wygrać i wracać.
 }}
+
+## Pętla bólu
+
+{{opracowanie
+[[koniec-petli|Po walce z Bykiem]] Dante wspomina całą pętlę bólu. W krótkim meldunku Faust o powodzeniu nie ma miejsca na to, ile razy umierali i wracali jego towarzysze.
+}}

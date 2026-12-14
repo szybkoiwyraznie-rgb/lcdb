@@ -184,6 +184,10 @@ Hamowania liczy po tym, ile razy Heathcliff uderzył nosem o fotel. Na postoju c
 Od chwili, gdy dowiaduje się o kliencie, widzi już przed sobą sławę Fikserki. Obiecuje ochronę pierwszemu napotkanemu człowiekowi. Ishmael nie pozwala jej dokończyć ([[uciekajacy-swiadek|Uciekający świadek]]).
 }}
 
+{{opracowanie
+Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na granicy]] zapamiętała, że mają się zobaczyć, kiedy sama zostanie wspaniałą Fikserką. Gdy słyszy, że bohater lubi publiczność, w jego obronie przywołuje [[strona-czterdziesta-druga|piąty wiersz strony 42]] autobiografii.
+}}
+
 ## Relacje
 
 {{opracowanie

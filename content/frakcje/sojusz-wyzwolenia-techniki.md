@@ -19,3 +19,9 @@ W [[lobotomy-e-g-o-chlupot-ishmael|historii Ishmael]] do Sojuszu należą także
 {{opracowanie
 W dawnej [[filie-l-corp|filii]] zostały trzy komplety [[ego|E.G.O]]. Sinclair wyczytuje z dokumentów, że każdego rodzaju było niewiele już na początku. Rodia radzi Ishmael, żeby następnym razem szybciej wybierała. Sama Ishmael wolałaby coś z talizmanami.
 }}
+
+## Cena zgodności
+
+{{opracowanie
+[[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair]] nosi sprzęt z talizmanami, taki, o jakim marzyła [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]]. Po kilku walkach postępuje korozja. Opowieść o nim kończy się obawą, że Sojusz będzie zwlekał ze zdjęciem E.G.O, bo Sinclair jest z nim zgodny i osiąga dobre wyniki. Nie słyszymy decyzji przełożonych.
+}}
