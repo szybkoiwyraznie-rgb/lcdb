@@ -167,6 +167,12 @@ W etapie 3-11, gdy [[sinclair|Sinclair]] żąda zawrócenia, przewodnik nie tłu
 Oświadcza, że wystarczy mu raport Faust. Opowieść Don Quixote przestał śledzić na samym początku. Wystarczy jednak jedno zdanie Charon o nowym pasażerze, żeby zabronił wyrzucania maskotki ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Przeciąga się i wzdycha. Cały autobus milknie. Przewodnik porównuje załogę do psów reagujących na dzwonek i zaprasza niezadowolonych do biura w tylnym wagonie ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

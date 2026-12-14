@@ -260,6 +260,12 @@ Pierwszy zwraca uwagę pozostałych na coś podobnego do drzwi przed gospodarzem
 Niedawno z zamkniętymi oczami proponował Outis, żeby gotowała sama. Teraz słyszy, że tylko on i ona wyczuli pewną subtelność. Dziękuje jej z przejęciem ([[kupony-na-pizze|Kupony na pizzę]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Odmawia kolejnej partii szachów z Don Quixote. Podejrzewał, że przy przegranej prosi o pomoc Yi Sanga. Jeszcze mniej podoba mu się wyjaśnienie, że Yi Sang pomaga z własnej inicjatywy ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
 ## Relacje
 
 {{opracowanie

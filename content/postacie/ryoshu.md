@@ -164,6 +164,12 @@ W jej drużynie o zmianie kucharza decydują tym razem sami Grzesznicy. Sinclair
 Po ujawnieniu kradzieży oznajmia, że sąsiad nie podobał jej się od początku. Tym razem nikt nie rozwija ani Z.P.W.L., ani jej późniejszego Z.O ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Gdy Gregor mówi o zwykłym korytarzu, odpowiada mu skrótem N. W. Po powrocie Faust i Dantego znów wypowiada nazwę i te same dwie litery. Tym razem nawet się nie zatrzymuje ([[punkt-startu|Punkt startu]]).
+}}
+
 ## Relacje
 
 {{opracowanie

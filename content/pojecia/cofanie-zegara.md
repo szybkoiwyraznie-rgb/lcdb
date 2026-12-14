@@ -4,8 +4,8 @@ slug: cofanie-zegara
 tytul: Cofanie zegara
 rodzaj: zjawisko
 postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya, ishmael, yuri, yi-sang]
-miejsca: [mephistopheles, filie-l-corp]
-watki: [gdzie-jest-gwiazda]
+miejsca: [mephistopheles, filie-l-corp, korytarz-autobusu]
+watki: [gdzie-jest-gwiazda, za-linia-zakazu]
 tagi: [zegar, bol, czas]
 utworzono: 2026-11-28
 ---
@@ -67,4 +67,10 @@ Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z na
 
 {{opracowanie
 [[kurza-glowa-heathcliffa|Przed barem]] Dante boi się, że nakręcając zegar, sam skończy z kurą na głowie. [[outis|Outis]] tak ufa jego zdolnościom, że gotowa jest zedrzeć Heathcliffowi skórę z twarzy. Dante protestuje. Ostatecznie Heathcliff odzyskuje głos bez pomocy zegara, a pytanie o przeniesienie przemiany pozostaje otwarte.
+}}
+
+## Po powrocie z Korytarza
+
+{{opracowanie
+[[punkt-startu|Faust prosi o cofnięcie zegara]], kiedy Heathcliff jest nieprzytomny. Zapytana o jego stan, obawia się przede wszystkim szkód psychicznych. Nikt nie stwierdza zgonu. Nie słyszymy też od Heathcliffa, co pamięta po powrocie.
 }}

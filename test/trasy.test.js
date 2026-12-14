@@ -448,3 +448,12 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   assert.ok(grzesznikTozs.includes('pomoc-kuchenna-r-p-m-gregor'), 'filtr Grzesznika Tożsamości zwraca Gregora');
   assert.ok(grzesznikTozs.every((slug) => strony[slug].grzesznik === 'gregor'), 'żadna obca Tożsamość nie przecieka');
 });
+
+test('Minis I ma osobną Podróż Dantego po Intervallo I', () => {
+  zaladuj();
+  const podroz = wyrenderujWidok(parsujHash('#/postac/dante/minis-i'));
+  assert.match(podroz, /<h1>Dante — Minis I<\/h1>/);
+  assert.match(podroz, /rel="prev">← Intervallo I</);
+  assert.match(podroz, /LCB-PDA/);
+  assert.match(podroz, /punkt-startu/);
+});

@@ -1,3 +1,7 @@
+## 2026-12-12 — Punkt startu
+
+[[zapiski-dantego|Dante]] wreszcie może robić notatki w [[lcb-pda|LCB-PDA]]. Wkrótce ma do zapisania osobliwą drogę. Zza linii zakazu w [[korytarz-autobusu|Korytarzu]] dobiega krzyk Heathcliffa. Faust słyszy go równie dobrze jak Dante, ale [[piate-drzwi-po-lewej|biegnie w inną stronę]].
+
 ## 2026-12-12 — Kupony na pizzę
 
 [[podkladka-pod-ramen|Przepis]] znika nawet z pamięci kucharza. Zostają szyld z imieniem [[mama-wlasciciela-baru-u-eunbong|Eunbong]] i wspomnienie [[kupony-na-pizze|dziesięciu kuponów]]. Charon bierze pod opiekę [[pasazer-z-pluszu|nowego pasażera]], a [[raport-samjo|Samjo]] zapowiada gości dyrektorowi Dongrangowi.

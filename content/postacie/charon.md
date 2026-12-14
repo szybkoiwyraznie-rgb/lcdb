@@ -103,6 +103,12 @@ W drodze powrotnej Charon znów nuci. Tym razem [[gregor|Gregor]] poznaje świą
 Kiedy Heathcliff ściska pluszaka, Charon nazywa go pasażerem. Podobają jej się oczy. Vergilius rozstrzyga, że Bongi zostaje ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Z radia wie, że senny kierowca powinien natychmiast przestać prowadzić. Każde słowo tej rady traktuje poważnie. Z zaklęciem przy Tylnych Drzwiach pozwala sobie na więcej swobody ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

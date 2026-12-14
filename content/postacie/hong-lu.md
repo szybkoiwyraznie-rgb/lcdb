@@ -132,6 +132,12 @@ Zanim Meursault dobierze się do niego, klaszcze i proponuje zmianę szefa kuchn
 Słysząc o powrocie do stanu sprzed wynalezienia autobusu, pyta, czy czas się cofa. Yi Sang rozdziela dla niego przeszłość i to, co po niej zostaje ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Śmieszy go, że akurat Ishmael radzi Charon być bardziej elastyczną. Sam nie mówi, co w tym zabawnego. Wyręcza go Heathcliff ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
 ## Relacje
 
 {{opracowanie

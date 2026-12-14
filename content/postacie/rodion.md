@@ -194,6 +194,12 @@ Podczas gdy Sinclair pyta o drogę, ją wciąż interesuje sam kurczak. Chce wie
 Miała już o tej porze obgryzać udka. Po otwarciu pudełka nie traci jeszcze nadziei. Może coś znajdzie w brzuchu maskotki? ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Prosi Heathcliffa, żeby się uspokoił przed wejściem do pokoju. Kiedy za jego drzwiami grzmi, ona nie może spać ([[grzmoty-za-sciana|Grzmoty za ścianą]]).
+}}
+
 ## Relacje
 
 {{opracowanie

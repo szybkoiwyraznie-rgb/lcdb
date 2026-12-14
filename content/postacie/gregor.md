@@ -268,6 +268,12 @@ Wątpi, czy właściciel mógł w kilku sylabach zawrzeć cały wywód Dantego. 
 Zaczyna pytać o spalarkę. Na widok miny Ishmael woli już nie kończyć zdania ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Próbuje się dowiedzieć, czy przestrzeń za Tylnymi Drzwiami to Osobliwość. Słyszy tylko, że Korytarz jest Korytarzem. Na dalsze pytania brakuje mu sił ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
 ## Relacje
 
 {{opracowanie

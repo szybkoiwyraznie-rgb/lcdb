@@ -5,9 +5,9 @@ tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, nucenie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia, szaszlyki-na-pokladzie]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, nucenie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia, szaszlyki-na-pokladzie, czwarte-hamowanie]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy, minis-i]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp, nocny-postoj]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]
@@ -119,4 +119,10 @@ W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[ch
 
 {{model pewnosc=55 pytanie="Czy Vergilius milknie, bo sam pamięta smutek, którego Charon już nie pamięta?"
 Za pierwszym razem Dante dostrzega w jego oczach samotność. Za drugim widzi, jak Vergilius siedzi z nietkniętym szaszłykiem, gdy Charon droczy się z Gregorem. Może trudno mu przyłączyć się do zabawy, bo tylko on słyszy w tej melodii dawny smutek. Ale to Dante łączy milczenie z piosenką. Za drugim razem wracają przecież po klęsce, o której nikt nie chce mówić.
+}}
+
+## Dźwięk dzwonka
+
+{{opracowanie
+Wystarczy, że przewodnik [[czwarte-hamowanie|westchnie]], żeby urwała się kłótnia. Heathcliff czeka na awanturę, Vergilius tłumaczy, że zesztywniały mu kości. Sam zwraca uwagę na to, jak dobrze załoga nauczyła się reagować na najdrobniejszy sygnał. Gdy zaprasza do biura, nikt nie zgłasza pretensji.
 }}

@@ -77,3 +77,9 @@ Zwykle to inni muszą usłyszeć słowa w tykaniu zegara. W [[bar-u-eunbong|Barz
 {{opracowanie
 [[outis|Outis]] oddaje Kierownikowi honor, układając na talerzu dwie wskazówki. Chwilę później to [[dante|Dante]] posługuje się obrazem. Tym razem zamiast przekładać ocenę potrawy zdanie po zdaniu, pokazuje załodze [[dwie-wskazowki|matkę gospodarza]]. Sam opisuje to jako swój wybór.
 }}
+
+## Westchnienie
+
+{{opracowanie
+[[jedne-drzwi|Faust]] poznaje, kiedy Dante ma jeszcze pytanie, choć na tarczy nie ma oczu ani ust. W drugą stronę jest trudniej. Kiedy Kierownik sam chce okazać frustrację [[punkt-startu|westchnieniem]], z zegara nie wydobywa się powietrze.
+}}

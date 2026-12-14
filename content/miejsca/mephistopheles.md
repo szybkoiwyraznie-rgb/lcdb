@@ -4,8 +4,8 @@ slug: mephistopheles
 tytul: Mephistopheles
 rodzaj: autobus
 postacie: [faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, dante, charon, vergilius, sinclair, don-quixote, hong-lu, ryoshu, meursault]
-watki: [kim-sa-przybysze-z-autobusu, skarb-u-kresu-piekla, czego-laknie-mephistopheles]
-pojecia: [lustro, tozsamosci, cofanie-zegara, enkefalina]
+watki: [kim-sa-przybysze-z-autobusu, skarb-u-kresu-piekla, czego-laknie-mephistopheles, za-linia-zakazu]
+pojecia: [lustro, tozsamosci, cofanie-zegara, enkefalina, tylne-drzwi, lcb-pda]
 tagi: [autobus]
 frakcja: limbus-company
 konteksty: [faust-goethego, boska-komedia]
@@ -132,6 +132,10 @@ W filii L Corp. Grzesznicy znajdują jajo Anomalii, które ma zabrać osobny dzi
 ## Tylne Drzwi
 
 {{opracowanie
+Za przejściem, które zajmuje cały tył autobusu, widać [[korytarz-autobusu|Korytarz]]. Vergilius zaprasza niezadowolonych do biura w tylnym wagonie. Nikt z załogi nie korzysta przy nim z zaproszenia ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
+{{opracowanie
 Dante rozróżnia w autobusie dwa przejścia: drewniane drzwi „Korytarza, którym chodzimy na co dzień” i „zimny, ciężki metal” korytarza prowadzącego do Lochu Lustra. Lochy stoją za Tylnymi Drzwiami, a „są kontrolowane i stabilizowane mocą silnika Mephistophelesa” — to kolejna funkcja, która bierze się z silnika Faust ([[tozsamosci|Tożsamości]]; [[faust|Faust]]).
 }}
 
@@ -143,4 +147,10 @@ Drzwi przybywa wraz z rozwojem autobusu: „Na początku były tylko drzwi do je
 
 {{opracowanie
 [[maskotka-bongi|Bongi]] zawisł w autobusie zamiast obiecanego karnetu. Kiedy Heathcliff chciał się go pozbyć, [[pasazer-z-pluszu|Charon]] wzięła go w obronę.
+}}
+
+## Dwa przeglądy
+
+{{opracowanie
+[[faust|Faust]] wykorzystuje postoje na doglądanie silnika. W tym samym czasie zmienia się coś na ekranie [[lcb-pda|urządzenia Kierownika]]. Kiedy inni idą spać, Dante ma jeszcze wartę. [[selerze-otworz-sie|Outis]] chętnie by go wyręczyła.
 }}

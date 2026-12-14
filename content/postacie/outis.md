@@ -173,6 +173,12 @@ Zużywa ostatnią szansę. Na talerzu układa wskazówki godzinową i minutową 
 Beszta gospodarza za nazwę baru. Po usłyszeniu, że Eunbong to imię jego matki, natychmiast znajduje zaletę szyldu. Całe zajście nazywa potem operacją wojskową. W połowie słowa powstrzymuje się przed nazwaniem Sinclaira żółtodziobem i chwali go ([[kupony-na-pizze|Kupony na pizzę]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Jak zwykle chce zwolnić Kierownika z nocnej warty. Rodion nazywa ją adiutantką i z pomocą Ishmael zabiera za Tylne Drzwi, zanim Outis zdąży się pożegnać ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
 ## Relacje
 
 {{opracowanie

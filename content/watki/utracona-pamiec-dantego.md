@@ -5,12 +5,19 @@ tytul: Utracona pamięć Dantego
 rodzaj_watku: egzystencjalny
 stan: otwarty
 postacie: [dante, faust, vergilius, rodion]
-sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [pantera-lew-i-wilk, prezentacja, poklad-autobusu, etap-yuri]
-pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy]
+sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie, zapiski-dantego, punkt-startu]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, minis-i]
+epizody: [pantera-lew-i-wilk, prezentacja, poklad-autobusu, etap-yuri, nocny-postoj]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lcb-pda]
 konteksty: [boska-komedia]
 tagi: [pamiec]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Zapiski
+    zmiana: Dante sam wyjaśnia, przed czym się ubezpiecza.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Przed kontraktem Dante tracił wspomnienia stopniowo — ostatnie słowa, które mu się zacierały, padały jeszcze w trakcie napaści. Po kontrakcie mówi już, że nie pamięta „nic”. Najprościej połączyć oba wyjaśnienia: zegarowa głowa sprawia, że pamięć jest niepełna, a kontrakt domknął to, co jeszcze zostało. Opowieść nie mówi jednak, czy to cena kontraktu, czy tylko zbieżność w czasie.
 utworzono: 2026-11-27
 ---
 
@@ -34,8 +41,8 @@ Opowieść zaczyna się od bohatera, który nie wie, kim był. W scenie [[kontra
 W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] Dante sam wskazuje inną przyczynę niż Faust: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości”. Po jednej stronie stoi więc zegarowa głowa, z którą według Faust „pamięć nie może być w całości”. Po drugiej — chwila zawarcia [[kontrakt-z-dantem|kontraktu]], po której, według Dantego, przeszłość zniknęła całkowicie.
 }}
 
-{{model pewnosc=60 pytanie="Czy to zawarcie kontraktu ostatecznie odebrało Dantemu przeszłość?"
-Przed kontraktem Dante tracił wspomnienia stopniowo — ostatnie słowa, które mu się zacierały, padały jeszcze w trakcie napaści. Po kontrakcie mówi już, że nie pamięta „nic”. Najprościej połączyć oba wyjaśnienia: zegarowa głowa sprawia, że pamięć jest niepełna, a kontrakt domknął to, co jeszcze zostało. Opowieść nie mówi jednak, czy to cena kontraktu, czy tylko zbieżność w czasie.
+{{model pewnosc=25 pytanie="Czy spisywanie luk pamięci zwróci Dante jego przeszłość?"
+Kiedy Faust pyta o [[zapiski-dantego|zapiski]], Dante mówi o nieznanych słowach. Dopiero w myślach przyznaje, że boi się zapomnieć drugi raz. Zapisuje nawet to, czego nie zrozumiał, jak [[punkt-startu|wskazówkę o mapie]]. W ten sposób ocala wspomnienia powstałe po przebudzeniu w lesie. Nie wiemy, czy wśród nich znajdzie klucz do wcześniejszych.
 }}
 
 ## W autobusie

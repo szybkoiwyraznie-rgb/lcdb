@@ -172,6 +172,12 @@ Wreszcie może gotować. Dodaje ulubioną czekoladę, a nielubiane ziemniaki zas
 Waha się, czy wypada przyjąć jedyny skarb gospodarza. Potem tak przejmuje się opowiadaniem o nim, że milczenie Vergiliusa bierze za oznakę wzruszenia ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Hamowania liczy po tym, ile razy Heathcliff uderzył nosem o fotel. Na postoju chce znów zagrać w szachy. Sinclair pamięta, kto pomagał jej ostatnio ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
 ## Relacje
 
 {{opracowanie

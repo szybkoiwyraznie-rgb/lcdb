@@ -173,6 +173,12 @@ Zarzut, że rozmija się z ideałem, przyjmuje bez obrony. Znacznie trudniej pog
 Tłumaczy Hong Lu, że po spaleniu pojęcia nie cofa się czas. Wybiera przykład, który wszyscy mają przed oczami na co dzień. Z autobusu mogłyby nie zostać ani części, ani zdjęcia, ani wspomnienia jego wynalazczyni ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Zaprzecza, jakoby Don Quixote prosiła go o podpowiedzi przy szachownicy. Sam nie mógł patrzeć na jej ruchy. Sinclair wolałby chyba pozostać przy pierwszej wersji ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
 ## Relacje
 
 {{opracowanie

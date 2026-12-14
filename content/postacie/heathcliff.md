@@ -204,6 +204,16 @@ Gdy gospodarz odrzuca nawet danie Meursaulta, chce, żeby ktoś zdarł mu maskę
 Pyta gospodarza, co może zaoferować w zamian za obiecany po drugiej stronie ulicy karnet. Na widok pluszaka ma już własne zastosowanie dla spalarki pojęć ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Na uwagę Rodion o nocnych burzach nawet się nie odgryza. Zostaje przed pokojem dłużej niż inni. Dopiero opór Faust sprawia, że chce sam sprawdzić, co kryje się za linią zakazu ([[grzmoty-za-sciana|Grzmoty za ścianą]]).
+}}
+
+{{opracowanie
+[[piate-drzwi-po-lewej|Faust i Dante]] znajdują go, gdy próbuje odczołgać się od czegoś w ciemności. Wynoszą go nieprzytomnego. Faust obawia się o jego stan psychiczny.
+}}
+
 ## Relacje
 
 {{opracowanie

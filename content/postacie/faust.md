@@ -241,6 +241,12 @@ Próbuje obliczyć, jakie szanse miałby Sinclair w starciu z Heathcliffem na r�
 Dopuszcza, że wstrząs odebrał właścicielowi część wspomnień. Kiedy Yi Sang używa jej własnego wynalazku jako przykładu, uściśla, że skutek i zasięg spalarki zależą od ceny ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Na postoju dogląda silnika, który nazywa [[zapiski-dantego|dziełem swojego życia]]. Gdy za linią zakazu znika Heathcliff, przyznaje, że sama może podzielić jego los. Bierze Dantego za rękę i bez wahania wybiera drogę inną niż ta, z której dochodzi krzyk ([[piate-drzwi-po-lewej|Piąte drzwi po lewej]]).
+}}
+
 ## Relacje
 
 {{opracowanie

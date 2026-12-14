@@ -237,6 +237,12 @@ Po wysłuchaniu długiej oceny dania Meursaulta porównuje gospodarza do przewod
 Nie wierzy w odzyskanie przepisu. Kiedy gospodarz odzyskuje dawną postać, pyta, czym taktyka Outis różniła się od obsztorcowania człowieka i zaatakowania go znienacka ([[kupony-na-pizze|Kupony na pizzę]]).
 }}
 
+### Minis I
+
+{{opracowanie
+Najpierw razem z Rodion zabiera Outis, zanim ta zdąży przejąć wartę. Potem wchodzi przez te same drzwi co Rodion, ale według Faust powinna trafić do własnego pokoju ([[jedne-drzwi|Jedne drzwi]]).
+}}
+
 ## Relacje
 
 {{opracowanie
