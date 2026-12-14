@@ -11,7 +11,7 @@ postacie: [sinclair, heathcliff, dante, faust, ishmael, gregor, rodion, outis, d
 miejsca: [spustoszone-ulice-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation]
-watki: [kamery-w-gniezdzie]
+watki: [kamery-w-gniezdzie, dzielic-bol]
 pojecia: [anomalie, znieksztalcenie, cofanie-zegara]
 sekcje_analizy: ["Znany ból → Znany ból"]
 utworzono: 2026-12-12

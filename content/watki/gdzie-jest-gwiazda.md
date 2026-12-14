@@ -12,6 +12,31 @@ frakcje: [zwierzeta-mistrzyni]
 konteksty: [boska-komedia]
 pojecia: [kontrakt-z-dantem, zegarowa-glowa, cofanie-zegara]
 tagi: [gwiazda]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Gwiazda prawdy"
+    zmiana: "Oddzielono światło dostępne wszystkim od pytania o poszukiwany cel."
+    pewnosc_poprzedniego: 50
+    pewnosc: 50
+    poprzednio: |
+      Pantera pytała, „gdzie jest twoja gwiazda”, jakby gwiazda należała do Dantego i dało się ją znaleźć. Faust każe mu odszukać gwiazdę, która „kryje się w ciemności”, i to właśnie Dante ją znajduje. Pasuje to do siebie. Faust nie łączy jednak gwiazdy prawdy z pytaniem Pantery, a Dante nie pamięta, czego szukali napastnicy.
+  - data: "2026-12-12 23:59"
+    fragment: "Gwiazda prawdy"
+    zmiana: "Zamknięcie oczu nie dowodzi, że gwiazda znajduje się wewnątrz Dantego."
+    poprzednio: |
+      Teraz gwiazda jest czymś, co Dante ma w sobie i co trzeba w nim odszukać. Pantera chciała ją „odnaleźć”, a Dante przysięgał, że nie powie, gdzie jest. Faust mówiła wcześniej, że gwiazdy na jego niebie „jeszcze nie zgasły”. Wszystkie te wzmianki mówią o czymś ukrytym w ciemności, co można znaleźć.
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Słowo po pytaniu Pantery jest zatarte. Poszukiwanie nie przesądza o materialności celu."
+    pewnosc_poprzedniego: 55
+    pewnosc: 45
+    poprzednio: |
+      Pantera pyta „gdzie jest” gwiazda i martwi się, że nie dowie się, „jak to odnaleźć” — mówi więc o czymś, co ma położenie i da się znaleźć, a nie o metaforze. Odpowiedź Dantego zastępuje to słowo zatarciem. To, czego szukają napastnicy, mogło więc być jednym z pierwszych wspomnień, które Dante stracił. Czy ta „gwiazda” ma coś wspólnego z gwiazdą z hasła kontraktu — nie wiadomo.
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Odmienne pytanie i polecenie nie przesądzają o dwóch przeciwnych znaczeniach."
+    poprzednio: |
+      W jednej scenie słowo „gwiazda” pada w dwóch przeciwnych znaczeniach. Dla [[pantera|Pantery]] to coś, co ofiara ukrywa i co trzeba „odnaleźć”. [[dante|Dante]] przysięga, że nigdy nie zdradzi, gdzie to jest — po czym sam przestaje to pamiętać. Dla [[faust|Faust]] i dla samego Dantego gwiazda jest punktem odniesienia w ciemności: nie bał się: „Bo wystarczyło… podnieść głowę i odnaleźć gwiazdę”. Hasło „Idź za swoją gwiazdą” zawiera [[kontrakt-z-dantem|kontrakt]].
 utworzono: 2026-11-27
 ---
 
@@ -27,11 +52,11 @@ Cholera, gdzie właściwie był ***? Wspomnienia gasną za szybko…
 }}
 
 {{opracowanie
-W jednej scenie słowo „gwiazda” pada w dwóch przeciwnych znaczeniach. Dla [[pantera|Pantery]] to coś, co ofiara ukrywa i co trzeba „odnaleźć”. [[dante|Dante]] przysięga, że nigdy nie zdradzi, gdzie to jest — po czym sam przestaje to pamiętać. Dla [[faust|Faust]] i dla samego Dantego gwiazda jest punktem odniesienia w ciemności: nie bał się: „Bo wystarczyło… podnieść głowę i odnaleźć gwiazdę”. Hasło „Idź za swoją gwiazdą” zawiera [[kontrakt-z-dantem|kontrakt]].
+[[pantera|Pantera]] pyta, gdzie jest gwiazda Dantego. [[dante|Dante]] zaczyna od odmowy, ale zanim dokończy zdanie, sam już nie umie sobie przypomnieć odpowiedzi. Chwilę później potrafi za to powtórzyć za [[faust|Faust]] słowa [[kontrakt-z-dantem|kontraktu]]: „Idź za swoją gwiazdą”.
 }}
 
-{{model pewnosc=55 pytanie="Czy „gwiazda”, o którą pyta Pantera, to konkretna rzecz lub osoba, której szukają zleceniodawcy zabójców?"
-Pantera pyta „gdzie jest” gwiazda i martwi się, że nie dowie się, „jak to odnaleźć” — mówi więc o czymś, co ma położenie i da się znaleźć, a nie o metaforze. Odpowiedź Dantego zastępuje to słowo zatarciem. To, czego szukają napastnicy, mogło więc być jednym z pierwszych wspomnień, które Dante stracił. Czy ta „gwiazda” ma coś wspólnego z gwiazdą z hasła kontraktu — nie wiadomo.
+{{model pewnosc=45 pytanie="Czy Pantera szukał gwiazdy w konkretnym miejscu?"
+Pantera żałuje, że od ofiary nie dowie się, „jak to odnaleźć”. Może liczył na wskazanie miejsca. Ale sam Dante też mówi o odnalezieniu gwiazdy. Jemu wystarczyło podnieść głowę. Nie wiemy nawet, jakiego słowa użył w urwanej odpowiedzi.
 }}
 
 ## Gwiazdy na niebie Dantego
@@ -61,11 +86,11 @@ W filii L Corp. [[faust|Faust]] każe Dantemu odszukać gwiazdę, która „kryj
 }}
 
 {{opracowanie
-Teraz gwiazda jest czymś, co Dante ma w sobie i co trzeba w nim odszukać. Pantera chciała ją „odnaleźć”, a Dante przysięgał, że nie powie, gdzie jest. Faust mówiła wcześniej, że gwiazdy na jego niebie „jeszcze nie zgasły”. Wszystkie te wzmianki mówią o czymś ukrytym w ciemności, co można znaleźć.
+Kiedy Dante pytał o drzwi, Faust powiedziała, że widzi je tylko on. Teraz pyta o światło i słyszy: „Nie. Dzięki panu teraz widzą je wszyscy”. Do poszukiwań wystarczyło, żeby zamknął oczy jeden człowiek. Z wyniku korzystają także ci, którzy drzwi nie widzą.
 }}
 
-{{model pewnosc=50 pytanie="Czy gwiazda prawdy jest tą samą gwiazdą, o którą pytała Pantera?"
-Pantera pytała, „gdzie jest twoja gwiazda”, jakby gwiazda należała do Dantego i dało się ją znaleźć. Faust każe mu odszukać gwiazdę, która „kryje się w ciemności”, i to właśnie Dante ją znajduje. Pasuje to do siebie. Faust nie łączy jednak gwiazdy prawdy z pytaniem Pantery, a Dante nie pamięta, czego szukali napastnicy.
+{{model pewnosc=50 pytanie="Czy w filii Dante odnalazł gwiazdę, o którą pytał Pantera?"
+W lesie Pantera pyta o „twoją gwiazdę”. W filii Faust znowu zwraca się do Dantego, choć światła potrzebuje cała drużyna. Może od początku tylko on potrafił wskazać drogę do tej gwiazdy. Faust ani razu nie wspomina przy tym o napastnikach.
 }}
 
 ## Piękna gwiazda

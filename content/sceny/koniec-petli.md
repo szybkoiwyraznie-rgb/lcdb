@@ -11,7 +11,7 @@ postacie: [faust, dante]
 miejsca: [spustoszone-ulice-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [lcb, limbus-company, k-corp]
-watki: [kamery-w-gniezdzie]
+watki: [kamery-w-gniezdzie, dzielic-bol]
 pojecia: [anomalie, cofanie-zegara]
 sekcje_analizy: ["Koniec pętli → Koniec pętli"]
 utworzono: 2026-12-12

@@ -32,6 +32,7 @@ interpretacje:
     zmiana: "Odpowiedź Yuri nie wystarcza do rozpoznania mowy. Demian wyklucza regułę obejmującą wszystkich obcych."
     poprzednio: |
       W pomieszczeniu zostają tylko Yuri w masce i Dante. Dante mówi: „Eee… n-nie martw się tak. Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę”. Wie jednak, że „Yuri słyszy tylko tykanie”. Grzesznicy go rozumieją, ale inni słyszą tylko [[zegarowa-glowa|zegar]]. W walce z Anomalią jego rozkaz przekazała [[outis|Outis]], a Hopkins się dziwił: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Yuri mimo to odpowiada: „…Wiem”. Nie mówi, gdzie jest to „tam, gdzie wcześniej”. W lochu zegar działa dopiero dzięki gwieździe, którą Dante odszukał w ciemności ([[gwiazda-prawdy|Gwiazda prawdy]]).
+watki: [ciezar-winy]
 utworzono: 2026-11-30
 ---
 

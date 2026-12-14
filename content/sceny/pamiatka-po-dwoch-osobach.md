@@ -23,6 +23,18 @@ tagi: [autobus, galaz, wina, odjazd]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Maska wypadła z torby Yuri. Gregor nie mówi, co stało się z jego siostrą."
+    pewnosc_poprzedniego: 55
+    pewnosc: 55
+    poprzednio: |
+      Maska przeciwgazowa należała najpierw do [[aya|Ayi]], a po jej śmierci nosiła ją [[yuri|Yuri]] jako „pamiątkę po pani Ayi” — obie zginęły w filii D-02 ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]; [[jednym-kosem|Jednym kęsem]]). Wieszając maskę przy szybie, Gregor nazywa ją „Pamiątką po dwóch osobach” i zaraz dodaje: „Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Dosłownie maska została po dwóch poległych przewodniczkach, ale dopowiedzenie w czasie przeszłym zdradza, że śmierć Yuri otworzyła w Gregorze także dawną stratę siostry.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Wcześniejszy opis i pytanie wskazywały różne pary osób. Yuri mówi wprost o Ayi."
+    poprzednio: |
+      Nie wiadomo, kogo obejmuje „pamiątka po dwóch osobach”. Gregor wymienia siostrę „w wieku Yuri”, a nie imiona. Przy szybie wisi maska, którą Yuri nosiła po Ayi. Opowieść nie rozstrzyga, czy chodzi o siostrę i Yuri, czy o siostrę i Ayę.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Oddzielono przewidywanie zagrożenia od wiedzy o grupie Hermann i zamiaru testowania załogi."
     pewnosc_poprzedniego: 65
     pewnosc: 50
@@ -149,7 +161,7 @@ Gregor „wyjął coś zza pazuchy i powiesił przy przedniej szybie”. [[charo
 }}
 
 {{model
-Nie wiadomo, kogo obejmuje „pamiątka po dwóch osobach”. Gregor wymienia siostrę „w wieku Yuri”, a nie imiona. Przy szybie wisi maska, którą Yuri nosiła po Ayi. Opowieść nie rozstrzyga, czy chodzi o siostrę i Yuri, czy o siostrę i Ayę.
+Kiedy [[wojna-sie-skonczyla|maska wypadła z torby]], Yuri martwiła się o pamiątkę po Ayi. Teraz Gregor wiesza maskę na widoku. Charon ma prowadzić autobus, patrząc przez tę samą szybę.
 }}
 
 {{opracowanie
@@ -163,7 +175,7 @@ Dante podejrzewa, że Vergilius wiedział. Przewodnik zamiast zaprzeczyć, przyp
 }}
 
 {{model pewnosc=55 pytanie="Kogo obejmuje „pamiątka po dwóch osobach” — Ayę i Yuri czy Yuri i siostrę Gregora?"
-Maska przeciwgazowa należała najpierw do [[aya|Ayi]], a po jej śmierci nosiła ją [[yuri|Yuri]] jako „pamiątkę po pani Ayi” — obie zginęły w filii D-02 ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]; [[jednym-kosem|Jednym kęsem]]). Wieszając maskę przy szybie, Gregor nazywa ją „Pamiątką po dwóch osobach” i zaraz dodaje: „Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Dosłownie maska została po dwóch poległych przewodniczkach, ale dopowiedzenie w czasie przeszłym zdradza, że śmierć Yuri otworzyła w Gregorze także dawną stratę siostry.
+Najprościej pomyśleć o [[aya|Ayi]] i [[yuri|Yuri]]. Gregor sam [[trzeba-dalej-zyc|przyniósł maskę]] jednej z nich po śmierci drugiej. Tyle że zaraz po słowach o dwóch osobach wspomina siostrę w wieku Yuri. Może właśnie je dwie ma przed oczami. Nie wymienia obu imion ani nie mówi, co się stało z siostrą.
 }}
 
 {{opracowanie

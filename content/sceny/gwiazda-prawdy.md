@@ -11,7 +11,7 @@ postacie: [faust, dante, ishmael, yuri, gregor, rodion, aya, hopkins, yi-sang]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
-watki: [gdzie-jest-gwiazda]
+watki: [gdzie-jest-gwiazda, dzielic-bol]
 pojecia: [cofanie-zegara, zegarowa-glowa, osobliwosc, skrzydla]
 tagi: [loch, gwiazda, zegar, bol]
 sekcje_analizy:
@@ -21,6 +21,11 @@ sekcje_analizy:
   - "Tylko na Grzeszników → Tylko na Grzeszników"
 utworzono: 2026-11-30
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W lesie Pantera mówi o sobie w rodzaju męskim."
+    poprzednio: |
+      Gwiazda ma konkretny cel: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Przy zejściu Faust ostrzegała, że w filii „kto tu zginie, ten nie wróci do życia nawet po walce” ([[smrod-z-podziemi|Smród z podziemi]]). Loch odcinał Grzeszników od mocy Dantego, a gwiazda ją przywraca. Hasło kontraktu brzmiało: „Idź za swoją gwiazdą”. Czy to ta sama gwiazda, o którą pytała Pantera, opowieść nie mówi ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
     zmiana: "Dante widzi kieszenie i zasłania głowę. Hopkins nie podejmuje próby zabrania zegara."
@@ -104,7 +109,7 @@ Gwiazda nie zostaje w Dantem. „Kiedy otworzy pan oczy, gwiazda, która była t
 }}
 
 {{opracowanie
-Gwiazda ma konkretny cel: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Przy zejściu Faust ostrzegała, że w filii „kto tu zginie, ten nie wróci do życia nawet po walce” ([[smrod-z-podziemi|Smród z podziemi]]). Loch odcinał Grzeszników od mocy Dantego, a gwiazda ją przywraca. Hasło kontraktu brzmiało: „Idź za swoją gwiazdą”. Czy to ta sama gwiazda, o którą pytała Pantera, opowieść nie mówi ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+Gwiazda ma konkretny cel: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Przy zejściu Faust ostrzegała, że w filii „kto tu zginie, ten nie wróci do życia nawet po walce” ([[smrod-z-podziemi|Smród z podziemi]]). Loch odcinał Grzeszników od mocy Dantego, a gwiazda ją przywraca. Hasło kontraktu brzmiało: „Idź za swoją gwiazdą”. Czy to ta sama gwiazda, o którą pytał Pantera, opowieść nie mówi ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 {{opracowanie

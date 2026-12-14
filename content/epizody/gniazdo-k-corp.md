@@ -14,6 +14,12 @@ frakcje: [limbus-company, k-corp, lcc, n-corp]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
 pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja, ego]
 tagi: [canto-iii, k-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
+    poprzednio: |
+      Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergilius|Vergilius]] wykłada jedną formułę („Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.”), pozwala wnieść broń i wysłuchuje czterech pytań, z których ostatnie — [[don-quixote|Don Quixote]] o szklaną ścianę — pokazuje tłum ludzi z [[zaulki|Zaułków]] pod strażą. Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza „Code Purple” i „Naruszenie Tabu K185”, wzywa „Thrombocyte” i zamyka halę ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
 utworzono: 2026-12-06
 ---
 
@@ -36,7 +42,7 @@ W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na
 }}
 
 {{opracowanie
-Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergilius|Vergilius]] wykłada jedną formułę („Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.”), pozwala wnieść broń i wysłuchuje czterech pytań, z których ostatnie — [[don-quixote|Don Quixote]] o szklaną ścianę — pokazuje tłum ludzi z [[zaulki|Zaułków]] pod strażą. Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza „Code Purple” i „Naruszenie Tabu K185”, wzywa „Thrombocyte” i zamyka halę ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+Etap 3-3 rozgrywa się już w [[punkt-kontrolny-k-corp|hali odpraw]]. [[vergilius|Vergilius]] wykłada jedną formułę („Przyjechałem w sprawach służbowych Limbus Company, proszę sprawdzić moją wizę służbową.”), pozwala wnieść broń i wysłuchuje czterech pytań, z których ostatnie — [[don-quixote|Don Quixote]] o szklaną ścianę — pokazuje tłum ludzi z [[zaulki|Zaułków]] pod strażą. Kontrola idzie „jak po maśle”, dopóki rycerka nie odpowiada po swojemu: „Przybyłam, by słabym wolność przynieść!” Urzędnik jeszcze raz pyta o cel przyjazdu, choć Don Quixote żąda już uwolnienia ludzi. Po jej zapowiedzi, że sama się tym zajmie, ogłasza „Code Purple” i „Naruszenie Tabu K185”, wzywa „Thrombocyte” i zamyka halę ([[code-purple|Code Purple]]; [[tabu-miasta|Tabu Miasta]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
 }}
 
 {{opracowanie

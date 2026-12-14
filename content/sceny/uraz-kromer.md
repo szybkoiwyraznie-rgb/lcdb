@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-12-202-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, kromer, dante, outis, faust, ishmael, heathcliff]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
-watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
+watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie, dzielic-bol, ciezar-winy]
 pojecia: [zlote-galezie, ego, herezja]
 sekcje_analizy:
   - "Uraza Kromer → Uraza Kromer"

@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-12-202-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, vergilius, charon, sinclair, gregor, rodion, hong-lu, yi-sang, meursault, outis, ishmael, heathcliff, ryoshu, don-quixote]
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [utracona-pamiec-dantego, kim-jest-vergilius, umowa-grzesznikow]
+watki: [utracona-pamiec-dantego, kim-jest-vergilius, umowa-grzesznikow, ciezar-winy]
 pojecia: [ego, cofanie-zegara]
 sekcje_analizy:
   - "Szaszłyki na pokładzie → Szaszłyki na pokładzie"

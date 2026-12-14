@@ -5,10 +5,10 @@ tytul: Inkwizycja N Corp.
 rodzaj_watku: glowny
 stan: otwarty
 postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer, saude, demian-uczen]
-sceny: [wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, ostatni-strzal, korozja-ego, bezkresne-wzgorze-trupow, wigilia, uraz-kromer, przybycie-demiana, klasa, szyb-wentylacyjny, uliczka-w-poludniowym-sloncu]
+sceny: [wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, ostatni-strzal, korozja-ego, bezkresne-wzgorze-trupow, wigilia, uraz-kromer, przybycie-demiana, klasa, szyb-wentylacyjny, uliczka-w-poludniowym-sloncu, filia-k-02]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
-pojecia: [herezja, dzierzaca, protezy, zlote-galezie, zegarowa-glowa, cofanie-zegara]
+pojecia: [herezja, dzierzaca, protezy, zlote-galezie, zegarowa-glowa, cofanie-zegara, tozsamosci]
 tagi: [n-corp, inkwizycja, k-corp]
 interpretacje:
   - data: "2026-12-12 23:59"
@@ -115,4 +115,14 @@ Guido żądał, by Grzesznicy wyrzekli się powrotu do życia. Tymczasem [[bezkr
 
 {{model pewnosc=75 pytanie="Kto ma prawo obiecywać powrót do życia?"
 Dla Guida powrót Grzeszników jest oszustwem. Dla ludzi Kromer obietnica powrotu to powód, żeby pójść na śmierć. Być może o tym, co uznają za cud, decyduje dla nich przede wszystkim to, komu mają być posłuszni. Nie wiemy, czy złota ofiara działa tak jak zegar.
+}}
+
+## Kto ma się narodzić na nowo
+
+{{opracowanie
+Na [[bezkresne-wzgorze-trupow|wzgórzu]] Kromer obiecuje swoim ludziom, że będą powstawać bez końca. [[uraz-kromer|Od Sinclaira]] żąda czegoś innego. Ma przyjąć całą winę, żeby móc narodzić się na nowo. [[przybycie-demiana|Demian]] mówi o nowych narodzinach świata, a o chłopcu mówi, że skorupkę musi rozbić sam. Kromer zapraszała go do swojej garści.
+}}
+
+{{opracowanie
+[[nie-sa-panstwo-statkiem-tezeusza|Faust]] także użyła słowa „odrodzenie”. Odpowiadała na pytanie Outis o metamorfozę, gdy tłumaczyła, jak Dante będzie nakładał na Grzeszników [[tozsamosci|możliwości z innych światów]]. Nie oczekiwała od nich wyznania winy.
 }}

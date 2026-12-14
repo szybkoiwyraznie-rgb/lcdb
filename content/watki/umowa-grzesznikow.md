@@ -5,7 +5,7 @@ tytul: Umowa z tamtego dnia
 rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [vergilius, don-quixote, dante, ishmael, faust, sinclair]
-sceny: [zasada-pierwsza, rachunek-za-awanture, umowa-z-tamtego-dnia, zadnego-klamstwa-nie-bylo, to-byl-moj-wybor]
+sceny: [zasada-pierwsza, rachunek-za-awanture, umowa-z-tamtego-dnia, zadnego-klamstwa-nie-bylo, to-byl-moj-wybor, odwaga]
 rozdzialy: [canto-iii-unikajacy, prolog-selva-oscura, canto-i-nieprzynalezny]
 epizody: [gniazdo-k-corp, w-droge, poklad-autobusu, brum-brum]
 pojecia: [grzesznicy, kontrakt-z-dantem]
@@ -48,4 +48,8 @@ W etapie 3-9 [[vergilius|Vergilius]] zamyka usta [[don-quixote|Don Quixote]] jed
 
 {{model pewnosc=55 pytanie="Czy Don Quixote i Vergilius zawarli też osobistą umowę?"
 Gdy [[umowa-z-tamtego-dnia|Vergilius]] przypomina Don Quixote dzień przyjęcia do pracy, przechodzi na wyjątkowo grzeczną formę i mówi do niej po imieniu. Dopiero potem zwraca się do reszty. Być może obok wspólnego zakazu odejścia Don złożyła mu osobną obietnicę. Nie znamy jej słów.
+}}
+
+{{opracowanie
+Do słów „To był mój wybór” [[to-byl-moj-wybor|Sinclair]] dodaje pytanie, czy do wszystkiego się przyzwyczai. [[odwaga|W Calw]] sam zgłasza gotowość, by iść dalej mimo strachu. Teraz o wytrzymałość pyta już kogoś innego. Jak wiele zniesie Dante, jeśli przyjdzie mu raz za razem wskrzeszać Sinclaira?
 }}

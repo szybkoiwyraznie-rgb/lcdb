@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-10-154-canto-iii-unikajacy-etap-3-17.md
 postacie: [dante, sinclair, kromer, ishmael, outis, gregor, faust, yi-sang, effie]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer, lcc]
-watki: [inkwizycja-n-corp]
+watki: [inkwizycja-n-corp, dzielic-bol]
 pojecia: [herezja, dzierzaca, cofanie-zegara]
 tagi: [canto-iii, calw, kromer, sinclair]
 interpretacje:

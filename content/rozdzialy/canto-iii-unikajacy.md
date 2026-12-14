@@ -13,6 +13,12 @@ frakcje: [limbus-company, k-corp, lcc, n-corp]
 postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang, demian-uczen]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
 tagi: [galaz, k-corp, canto-iii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
+    poprzednio: |
+      Trzeci etap prowadzi oddział do samej hali odpraw [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]]: formuła wyuczona na pamięć działa, broń przechodzi, a za szklaną ścianą czeka tłum ludzi z [[zaulki|Zaułków]], o którym [[rodion|Rodion]] mówi bez złudzeń. Wystarczy jedno zdanie [[don-quixote|Don Quixote]] — „Przybyłam, by słabym wolność przynieść!” — żeby urzędnik ogłosił „Code Purple” i „Naruszenie Tabu K185”, a halę zamknęły stalowe drzwi. Tym razem to nie potyczka przy autobusie, ale porządek Gniazda pokazany w działaniu ([[code-purple|Code Purple]]).
 utworzono: 2026-12-06
 ---
 
@@ -41,7 +47,7 @@ Droga do K Corp. zaczyna się od przyłapania przewodnika na słowie: Gregor sł
 }}
 
 {{opracowanie
-Trzeci etap prowadzi oddział do samej hali odpraw [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]]: formuła wyuczona na pamięć działa, broń przechodzi, a za szklaną ścianą czeka tłum ludzi z [[zaulki|Zaułków]], o którym [[rodion|Rodion]] mówi bez złudzeń. Wystarczy jedno zdanie [[don-quixote|Don Quixote]] — „Przybyłam, by słabym wolność przynieść!” — żeby urzędnik ogłosił „Code Purple” i „Naruszenie Tabu K185”, a halę zamknęły stalowe drzwi. Tym razem to nie potyczka przy autobusie, ale porządek Gniazda pokazany w działaniu ([[code-purple|Code Purple]]).
+[[code-purple|W hali odpraw]] Grzesznicy mijają urzędnika jeden po drugim. [[don-quixote|Don Quixote]] widzi, jak za szybą rozdzielają rodzinę. Żąda uwolnienia ludzi i słyszy to samo pytanie, które usłyszeli jej towarzysze. Kiedy zapowiada, że sama się tym zajmie, rozlega się alarm. Stalowe drzwi zamykają się przed wszystkimi.
 }}
 
 {{opracowanie

@@ -5,7 +5,7 @@ tytul: Cofanie zegara
 rodzaj: zjawisko
 postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya, ishmael, yuri, yi-sang]
 miejsca: [mephistopheles, filie-l-corp, korytarz-autobusu]
-watki: [gdzie-jest-gwiazda, za-linia-zakazu]
+watki: [gdzie-jest-gwiazda, za-linia-zakazu, dzielic-bol]
 tagi: [zegar, bol, czas]
 utworzono: 2026-11-28
 ---

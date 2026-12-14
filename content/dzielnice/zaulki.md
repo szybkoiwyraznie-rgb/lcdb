@@ -9,6 +9,12 @@ miejsca: [mephistopheles, ulica-lombardow, wieza-samochodow]
 tagi: [miasto]
 utworzono: 2026-11-27
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Własne prawa Zaułków według Saude i zapiski Dantego o szkołach podważają prostą opozycję ładu i bezprawia."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      W ustroju każdego z 26 Dystryktów Gniazdo stanowi chronione przez [[skrzydla|Skrzydło]] serce dzielnicy, natomiast Zaułki leżą w jego cieniu poza zasięgiem korporacyjnej ochrony ([[miasto-i-gniazda|Miasto i Gniazda]]). Stąd kontrast między bogactwem Gniazda a bezprawiem Zaułków, gdzie rządzą lokalne bandy, Syndykaty i niepisane reguły przetrwania ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
   - data: "2026-12-03 19:00"
     fragment: Opis
     zmiana: Objaśnienia Miasto i Gniazda wprost przeciwstawiają chronione przez korporację Gniazdo niechronionym Zaułkom poza jego granicą.
@@ -24,8 +30,8 @@ interpretacje:
 Część Miasta, którą [[vergilius|Vergilius]] wskazuje jako siedlisko [[szczury|Szczurów]] („co się gnieżdżą w Zaułkach”). Akta Grzeszników piszą o [[rodion|Rodion]], że widać po niej „przykre piętno urodzenia w Zaułkach” — Zaułki są więc dla firmy miejscem, z którego pochodzenie jest skazą. Spisane dla Kierownika objaśnienia o [[miasto-i-gniazda|Mieście i Gniazdach]] stawiają granicę wprost: ochrona wielkiej korporacji zarządzającej [[gniazda|Gniazdem]] nie sięga poza jego obręb — do mieszkańców Zaułków.
 }}
 
-{{model pewnosc=95 pytanie="Czy Zaułki są przeciwieństwem Gniazda?"
-W ustroju każdego z 26 Dystryktów Gniazdo stanowi chronione przez [[skrzydla|Skrzydło]] serce dzielnicy, natomiast Zaułki leżą w jego cieniu poza zasięgiem korporacyjnej ochrony ([[miasto-i-gniazda|Miasto i Gniazda]]). Stąd kontrast między bogactwem Gniazda a bezprawiem Zaułków, gdzie rządzą lokalne bandy, Syndykaty i niepisane reguły przetrwania ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]).
+{{opracowanie
+[[code-purple|Przy odprawie]] wystarczy szyba, by rozpoznać, kto czeka dłużej. Rodion nazywa tę część hali strefą dla ludzi z Zaułków. W samych Zaułkach Dante znajduje też szkoły, firmy i restauracje. A [[saude|Saude]] właśnie tam ostrzega Sinclaira, jak łatwo złamać któreś z miejscowych praw.
 }}
 
 ## Zbiry z Zaułków Dystryktu 4

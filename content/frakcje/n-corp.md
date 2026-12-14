@@ -11,6 +11,11 @@ pojecia: [skrzydla, dzierzaca, tozsamosci, herezja, zlote-galezie, protezy]
 tagi: [miasto]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Młoty i doktryna oczyszczania"
+    zmiana: "Obrzęd i skarga Małego Młota nie dają podstaw do rozpoznania celowego wymazania."
+    poprzednio: |
+      Trzeci z nich jest Małym Młotem i nie umie powiedzieć, jak się tu znalazł. [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] to [[heathcliff|Heathcliff]] w najniższym stopniu hierarchii — ten, o którym Rodion mówi „stopień wyżej od Małych”. Jego historia zaczyna się od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?”; pomiędzy jest obrzęd, puszka „białawej papki” i wspomnienia, które „jakby powoli się topią”. N Corp. pokazuje w nim to, czego nie pokazały Średnie Młoty: nie nawrócenie, tylko wymazywanie ([[wymazywanie-pamieci|Wymazywanie pamięci]]; [[herezja|Herezja]]).
+  - data: "2026-12-12 23:59"
     fragment: Ludzie wysłani przed wyprawą
     zmiana: Pod ołtarzem Grzesznicy widzą Gałąź, a Kromer mówi, że ma złożyć ofiarę. To nie rozkaz zarządu N Corp.
     pewnosc_poprzedniego: 45
@@ -81,7 +86,7 @@ Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot
 }}
 
 {{opracowanie
-Trzeci z nich jest Małym Młotem i nie umie powiedzieć, jak się tu znalazł. [[maly-mlot-n-corp-heathcliff|Mały Młot N Corp.]] to [[heathcliff|Heathcliff]] w najniższym stopniu hierarchii — ten, o którym Rodion mówi „stopień wyżej od Małych”. Jego historia zaczyna się od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?”; pomiędzy jest obrzęd, puszka „białawej papki” i wspomnienia, które „jakby powoli się topią”. N Corp. pokazuje w nim to, czego nie pokazały Średnie Młoty: nie nawrócenie, tylko wymazywanie ([[wymazywanie-pamieci|Wymazywanie pamięci]]; [[herezja|Herezja]]).
+[[maly-mlot-n-corp-heathcliff|Mały Młot Heathcliff]] spodziewa się, że znów każą mu uczyć się z książki i nakarmią go białawą papką. Za każdym razem wspomnienia „jakby powoli się topią”. Słowa o [[herezja|heretykach]] przychodzą mu jednak bez trudu. Nie wiadomo, czy ktoś z góry wybrał, co ma [[wymazywanie-pamieci|zapomnieć]].
 }}
 
 {{opracowanie

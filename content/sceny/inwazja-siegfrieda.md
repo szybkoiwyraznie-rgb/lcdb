@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-07-131-canto-iii-unikajacy-etap-3-7.md
 postacie: [dante, vergilius, siegfried, heathcliff, meursault, faust, ryoshu, outis, don-quixote]
 miejsca: [punkt-kontrolny-k-corp]
 frakcje: [limbus-company, k-corp]
-watki: [strefa-za-szklana-sciana, utracona-pamiec-dantego]
+watki: [strefa-za-szklana-sciana, utracona-pamiec-dantego, ciezar-winy]
 pojecia: [cofanie-zegara]
 sekcje_analizy:
   - "Przedstawienie → Przedstawienie"

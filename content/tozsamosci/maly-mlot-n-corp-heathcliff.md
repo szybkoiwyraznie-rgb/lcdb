@@ -7,9 +7,37 @@ frakcje: [n-corp]
 kolejnosc: 31
 przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-11-188-maly-mlot-n-corp-heathcliff-tozsamosc.md
-streszczenie: "Heathcliff jako Mały Młot N Corp.: fanatyk, który nie pamięta, jak się w to wplątał. Recytuje doktrynę, myli maskę Grzesznika z heretykiem i po każdym posiłku traci chwilę życia — bo w N Corp. wspomnienia zmywa się papką."
+streszczenie: "Heathcliff jako Mały Młot N Corp. bez wahania kończy hasło przełożonego. Chwilę później już nie wie, co powiedział."
 pojecia: [tozsamosci, herezja, wymazywanie-pamieci]
 tagi: [grzesznicy, tozsamosci, n-corp, canto-iii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Historia"
+    zmiana: "W 188 nie ma przebudzenia w mundurze. Hasło pada przed opisanym w czasie przyszłym posiłkiem."
+    poprzednio: |
+      Ostatnie trzy zdania są lustrem pierwszych trzech. Heathcliff zaczyna od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?” — między jednym a drugim nie ma wydarzenia, jest tylko obrzęd i papka. Historia nie pokazuje ani jednej sceny, w której Heathcliff postanawia zostać Młotem; pokazuje człowieka, który budzi się w mundurze i nie pamięta, kiedy go włożył ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Żal nie rozstrzyga o zgodzie, a przerwa w opowiadaniu nie musi być luką w pamięci."
+    pewnosc_poprzedniego: 50
+    pewnosc: 50
+    poprzednio: |
+      Historia mówi „Chciałem tylko… żeby mi się udało” i „Jak ja się w to wszystko wplątałem?” — czyli nie pamięta momentu wstąpienia, a nie, że go nie było. Obok stoi [[sredni-mlot-n-corp-don-quixote|Średni Młot Don Quixote]], która zatraciła się w doktrynie najzupełniej świadomie, i Rodion, którą „nawróciła” Dzierżąca. Heathcliff jest jedynym Młotem w kronice, który nie umie powiedzieć, dlaczego nim został — i to może być skutek wymazywania, nie niewiedzy ([[n-corp|N Corp.]]; [[wymazywanie-pamieci|Wymazywanie pamięci]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Pamięta także ucieczkę. Nie znamy ceny powrotu."
+    poprzednio: |
+      Jedyne, co zostało nietknięte, to Catherine. „Własna śmierć” nie kończy się modlitwą ani hasłem, tylko imieniem: „Cholera… Catherine…”. A zdanie po ostatniej wygranej — „Jak tak dalej pójdzie… kiedyś będę mógł wrócić, prawda?” — mówi, że cała ta służba jest ceną za powrót. W N Corp. wspomnienia zmywa się papką, więc jedyne, czego nie da się wymazać, to to, po co się tu przyszło ([[heathcliff|Heathcliff]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Pomyłka dotyczy cudzej maski. Nie każda rozmowa kończy się utratą wątku."
+    poprzednio: |
+      Kwestie pokazują ten sam mechanizm od środka. Po każdej rozmowie Heathcliff urywa się w połowie zdania i pyta siebie: „Heretyków oczyś… Ech. Co ja przed chwilą powiedziałem?”, „Oczyścić. Tak… to szło?”, a po przyjęciu maski Grzesznika omal nie zabija sojusznika: „Heret…! Ach, szlag… Nie możesz gdzieś zostawiać tej maski? Pomyliłem się i omal cię nie zabiłem!”. Doktryna weszła mu w usta głębiej niż pamięć — potrafi wyrecytować hasło („…zostaną oczyszczeni”), zanim zrozumie, co powiedział ([[n-corp|N Corp.]]; [[herezja|Herezja]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "W 188 widać powrót z dowódcą. Kolejny obrzęd dopiero ma się odbyć."
+    poprzednio: |
+      To Tożsamość człowieka, który nie wie, jak się w tym znalazł. Historia zaczyna się od zdania „Nie tego chciałem” i od razu wyjaśnia, że chciał tylko, „żeby mi się udało”: tego dnia „to, co rzuciła Cathy” tak go zabolało, „że wybiegłem, przysięgając, że nigdy nie wrócę. Tylko tyle.” Potem jest już tylko obrzęd — wkuwanie księgi „od której łeb pęka”, puszka z „białawą papką” i to zdanie, które jest całą grozą tej karty: „I za każdym razem wspomnienia jakby powoli się topią…” ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
 utworzono: 2026-12-11
 ---
 
@@ -20,19 +48,19 @@ utworzono: 2026-12-11
 }}
 
 {{opracowanie
-To Tożsamość człowieka, który nie wie, jak się w tym znalazł. Historia zaczyna się od zdania „Nie tego chciałem” i od razu wyjaśnia, że chciał tylko, „żeby mi się udało”: tego dnia „to, co rzuciła Cathy” tak go zabolało, „że wybiegłem, przysięgając, że nigdy nie wrócę. Tylko tyle.” Potem jest już tylko obrzęd — wkuwanie księgi „od której łeb pęka”, puszka z „białawą papką” i to zdanie, które jest całą grozą tej karty: „I za każdym razem wspomnienia jakby powoli się topią…” ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
+[[heathcliff|Heathcliff]] pamięta dzień, kiedy po słowach Cathy wybiegł z domu. Przysięgał, że nigdy nie wróci. Teraz na wezwanie Wielkiego Młota odpowiada „Tak jest!”, ale sam siebie pyta, jak się w to wszystko wplątał.
 }}
 
 {{opracowanie
-Kwestie pokazują ten sam mechanizm od środka. Po każdej rozmowie Heathcliff urywa się w połowie zdania i pyta siebie: „Heretyków oczyś… Ech. Co ja przed chwilą powiedziałem?”, „Oczyścić. Tak… to szło?”, a po przyjęciu maski Grzesznika omal nie zabija sojusznika: „Heret…! Ach, szlag… Nie możesz gdzieś zostawiać tej maski? Pomyliłem się i omal cię nie zabiłem!”. Doktryna weszła mu w usta głębiej niż pamięć — potrafi wyrecytować hasło („…zostaną oczyszczeni”), zanim zrozumie, co powiedział ([[n-corp|N Corp.]]; [[herezja|Herezja]]).
+Na widok maski omal nie zabija rozmówcy. Wystarczyła chwila, żeby wziął go za [[herezja|heretyka]]. Przy słowach o oczyszczeniu zdarza mu się dla odmiany zawahać. Pyta, czy dobrze zapamiętał formułę.
 }}
 
 {{opracowanie
-Jedyne, co zostało nietknięte, to Catherine. „Własna śmierć” nie kończy się modlitwą ani hasłem, tylko imieniem: „Cholera… Catherine…”. A zdanie po ostatniej wygranej — „Jak tak dalej pójdzie… kiedyś będę mógł wrócić, prawda?” — mówi, że cała ta służba jest ceną za powrót. W N Corp. wspomnienia zmywa się papką, więc jedyne, czego nie da się wymazać, to to, po co się tu przyszło ([[heathcliff|Heathcliff]]).
+Umierając, wymawia imię Catherine. A po zwycięstwie pyta: „Jak tak dalej pójdzie… kiedyś będę mógł wrócić, prawda?”. Jak daleko mu teraz do tamtej przysięgi. Nikt nie odpowiada, dokąd miałby wrócić ani na jakich warunkach.
 }}
 
 {{model pewnosc=50 pytanie="Czy Heathcliff trafił do N Corp. dobrowolnie?"
-Historia mówi „Chciałem tylko… żeby mi się udało” i „Jak ja się w to wszystko wplątałem?” — czyli nie pamięta momentu wstąpienia, a nie, że go nie było. Obok stoi [[sredni-mlot-n-corp-don-quixote|Średni Młot Don Quixote]], która zatraciła się w doktrynie najzupełniej świadomie, i Rodion, którą „nawróciła” Dzierżąca. Heathcliff jest jedynym Młotem w kronice, który nie umie powiedzieć, dlaczego nim został — i to może być skutek wymazywania, nie niewiedzy ([[n-corp|N Corp.]]; [[wymazywanie-pamieci|Wymazywanie pamięci]]).
+„Nie tego chciałem” może powiedzieć także ktoś, kto sam się zgłosił, a dopiero później poznał swoje obowiązki. Heathcliff pamięta kłótnię z Cathy i dręczy go myśl o kolejnym obrzędzie. O tym, co zaszło między ucieczką a pierwszym rozkazem, nie opowiada.
 }}
 
 ## Słowa
@@ -134,5 +162,5 @@ Gwóźdź dostaje w tej historii własny opis i jest to najstraszniejsze zdanie 
 }}
 
 {{opracowanie
-Ostatnie trzy zdania są lustrem pierwszych trzech. Heathcliff zaczyna od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?” — między jednym a drugim nie ma wydarzenia, jest tylko obrzęd i papka. Historia nie pokazuje ani jednej sceny, w której Heathcliff postanawia zostać Młotem; pokazuje człowieka, który budzi się w mundurze i nie pamięta, kiedy go włożył ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
+Wielki Młot każe mu pozbyć się zbędnych myśli akurat wtedy, kiedy Heathcliff zastanawia się, co zbiera się w gwoździu. Nie kończy tej myśli. Za to słowa przełożonego umie dokończyć bez namysłu. Sam wiąże kłopoty z [[wymazywanie-pamieci|pamięcią]] z jedzeniem, choć tym razem dopiero zapowiedziano obrzęd.
 }}

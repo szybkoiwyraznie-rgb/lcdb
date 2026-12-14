@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-09-147-canto-iii-unikajacy-etap-3-15.md
 postacie: [dante, ishmael, meursault, gregor, heathcliff, hong-lu, outis, rodion, faust]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
-watki: [inkwizycja-n-corp, utracona-pamiec-dantego]
+watki: [inkwizycja-n-corp, utracona-pamiec-dantego, dzielic-bol]
 pojecia: [herezja, tozsamosci, protezy]
 tagi: [canto-iii, calw, meursault, dante]
 utworzono: 2026-12-09

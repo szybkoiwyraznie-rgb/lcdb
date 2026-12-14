@@ -24,6 +24,12 @@ tagi: [autobus, bol, zegar, galaz]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Pytania o tożsamość gwiazdy skupiono w wątku. Tutaj Faust objaśnia widoczność drzwi."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Gwiazda wraca w trzecim znaczeniu. Pantera pytała, „gdzie jest” gwiazda Dantego. Kontrakt mówi „Idź za swoją gwiazdą”. Teraz Faust wiąże gwiazdy z tym, że Dante w ogóle widzi drzwi. Wszystkie trzy znaczenia łączy to, że gwiazda jest czymś, co Dante ma, a inni nie. Opowieść nie mówi jednak, czy chodzi o to samo ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Głosy po obrocie zegara wskazują troje zabitych. Nie widzimy kolejnych ciosów."
     pewnosc_poprzedniego: 70
     pewnosc: 85
@@ -216,8 +222,8 @@ Po wskrzeszeniu odzywają się kolejno Heathcliff, Ishmael i Ryōshū. Pierwsza 
 „Dante, proszę cofnąć zegar” — mówi Vergilius, a Dante nie wie, o co chodzi. Vergilius wzdycha i odnotowuje: „A więc tak u pana wygląda zdziwiona mina. Zapamiętam”. Uczy się czytać twarz, która nie jest twarzą. Wyjaśnić ma [[faust|Faust]]: chodzi o to, co Dante zrobił „już pierwszego dnia”, choć wtedy „zadziałał instynkt” ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). Każe mu zamknąć oczy i mówi: „W istocie drzwi są wszędzie. Ale widzi je tylko pan. Albowiem na pańskim niebie gwiazdy jeszcze nie zgasły” ([[cofanie-zegara|Cofanie zegara]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy gwiazdy na „niebie” Dantego to ta sama gwiazda, o którą pytała Pantera, i ta z hasła kontraktu?"
-Gwiazda wraca w trzecim znaczeniu. Pantera pytała, „gdzie jest” gwiazda Dantego. Kontrakt mówi „Idź za swoją gwiazdą”. Teraz Faust wiąże gwiazdy z tym, że Dante w ogóle widzi drzwi. Wszystkie trzy znaczenia łączy to, że gwiazda jest czymś, co Dante ma, a inni nie. Opowieść nie mówi jednak, czy chodzi o to samo ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+{{opracowanie
+W [[kontrakt-w-ciemnym-lesie|lesie]] Dante miał iść za jedną gwiazdą. Tu Faust mówi o wielu, tłumacząc, dlaczego tylko on widzi drzwi. Kiedy w [[gwiazda-prawdy|filii]] wróci do jednej [[gdzie-jest-gwiazda|gwiazdy]], jej blask zobaczą także inni.
 }}
 
 {{opracowanie

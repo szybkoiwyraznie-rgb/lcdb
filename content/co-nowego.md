@@ -1,3 +1,7 @@
+## 2026-12-12 — Kto dzieli ból?
+
+[[dzielic-bol|Sinclair]] spodziewa się, że przebiją mu serce, a pyta Dantego, czy to wytrzyma. W Calw role się odwrócą. Teraz Kierownik będzie szukał słów, które pozwolą chłopcu [[ciezar-winy|unieść własną winę]]. Gregor znalazł takie słowa dla Yuri, kiedy sam ledwo oddychał.
+
 ## 2026-12-12 — Co usłyszała Saude?
 
 W [[filia-k-02|filii]] Saude pyta, czy Effie żyje. Odpowiada tylko [[hong-lu|Hong Lu]]. W [[ostatni-strzal|ostatniej rozmowie]] sama podpowiada inną odpowiedź: „Effie jednak… nie żyje, prawda?”. Kłamstwo wypomina całej grupie.

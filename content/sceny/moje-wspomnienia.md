@@ -22,6 +22,12 @@ sekcje_analizy:
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Sprostowanie Gregora dotyczy stanowiska. Nie widać, żeby Tomah zmienił rolę."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Gregor zaczyna pytać: „T-Tomah! Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?” — i urywa zdanie w połowie słowa, jakby sam nie wiedział, jakie stanowisko zajmuje jego towarzysz. Tomah odpowiada z dumą: „Pracownik szeregowy drugiej klasy!”. Grzesznicy weszli jednak nie w suche archiwum, tylko w „Ścieżkę, która biegnie przez serce pana Gregora”. Możliwe, że serce przestawia role dawnych ludzi Gregora tak, jak pasuje jego opowieści. Przeciw: Gregor mógł po prostu pomylić stanowiska po latach.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Vergilius wspomina o życzeniach dopiero po walce. Późniejszy konfesjonał nie wymaga świadomego życzenia."
     pewnosc_poprzedniego: 55
     pewnosc: 35
@@ -178,8 +184,8 @@ Vergilius nie chciał „rozpowiadać cudzych wspomnień” Gregora i wysłał g
 Zanim pod filią padnie słowo o życzeniach, [[cudze-wspomnienia|Vergilius]] już posłał Gregora przodem. Wewnątrz Gregor sam wyrywa się ku światłu. Później [[lodowy-zamek|Sonya]] powie Rodion, że konfesjonał powstał dla niej z rezonansu Gałęzi. Jeśli podobnie było tu, Gałąź mogła odpowiedzieć na coś, co Gregor wolałby zostawić za sobą. Nie słyszymy, żeby prosił o powrót na front.
 }}
 
-{{model pewnosc=45 pytanie="Czy wspomnienie Tomaha jest już zniekształcone przez serce Gregora?"
-Gregor zaczyna pytać: „T-Tomah! Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?” — i urywa zdanie w połowie słowa, jakby sam nie wiedział, jakie stanowisko zajmuje jego towarzysz. Tomah odpowiada z dumą: „Pracownik szeregowy drugiej klasy!”. Grzesznicy weszli jednak nie w suche archiwum, tylko w „Ścieżkę, która biegnie przez serce pana Gregora”. Możliwe, że serce przestawia role dawnych ludzi Gregora tak, jak pasuje jego opowieści. Przeciw: Gregor mógł po prostu pomylić stanowiska po latach.
+{{opracowanie
+[[tomah|Tomah]] przedstawia się nazwą działu. Gregor zaczyna od „zastępcą kier…”, zaraz się poprawia i dopiero wtedy słyszy pełną odpowiedź: „Pracownik szeregowy drugiej klasy!”. Wahanie pamięta się łatwiej niż trafną poprawkę. Na tej podstawie trudno orzec, czy [[glebia-jazni|Głębia]] cokolwiek zmieniła.
 }}
 
 {{opracowanie

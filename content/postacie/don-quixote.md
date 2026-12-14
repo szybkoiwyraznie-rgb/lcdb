@@ -15,6 +15,11 @@ tagi: [grzesznicy, fikserzy]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
+    poprzednio: |
+      Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Po przeniesieniu do podróży zostawiono różnicę tonu, bez powtarzania wspomnienia."
     poprzednio: |
       Don pamięta siebie po drugiej stronie takiej interwencji. O dawnych druhach opowiada dopiero wtedy, gdy przestaje bić Sinclaira i prosi go o wybaczenie. Jej „Bywa, zdaje się” zostawia więcej miejsca na wątpliwość niż wcześniejsza zapowiedź prostego sposobu na otrzeźwienie.
@@ -150,7 +155,7 @@ Ręka podniesiona na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie o
 }}
 
 {{opracowanie
-Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
+Na słowa „Przybyłam, by słabym wolność przynieść!” urzędnik patrzy na nią z osłupieniem. Na żądanie uwolnienia ludzi odpowiada znów pytaniem o cel przyjazdu. Dla Don Quixote to już dość czekania. „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” Zaraz potem słyszy [[code-purple|alarm]].
 }}
 
 {{opracowanie

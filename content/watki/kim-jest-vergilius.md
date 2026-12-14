@@ -15,6 +15,18 @@ konteksty: [boska-komedia]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Piosenka Charon"
+    zmiana: "Vergilius sam zastrzega niepewność. Dante wnioskuje z jego wyglądu."
+    pewnosc_poprzedniego: 55
+    pewnosc: 45
+    poprzednio: |
+      Za pierwszym razem Dante dostrzega w jego oczach samotność. Za drugim widzi, jak Vergilius siedzi z nietkniętym szaszłykiem, gdy Charon droczy się z Gregorem. Może trudno mu przyłączyć się do zabawy, bo tylko on słyszy w tej melodii dawny smutek. Ale to Dante łączy milczenie z piosenką. Za drugim razem wracają przecież po klęsce, o której nikt nie chce mówić.
+  - data: "2026-12-12 23:59"
+    fragment: "Piosenka Charon"
+    zmiana: "Charon nie podaje innej wersji wspomnienia. W 114 i po Calw zmienia się rozpoznanie melodii przez Dantego."
+    poprzednio: |
+      W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej [[dante|Dante]] patrzy na Sinclaira i sam pyta o tunel. Przewodnik milczy. To Rodion odpowiada na pytanie, a nikt nie przekłada go Vergiliusowi ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Piosenka Charon"
     zmiana: "Po pytaniu Dantego nie słychać przekładu. Nie wiemy, czy przewodnik zna treść pytania."
     poprzednio: |
       W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej to [[dante|Dante]] podejmuje rozmowę o tunelu. Przewodnik słucha i tym razem nie przypomina mu, gdzie kończą się obowiązki Kierownika ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
@@ -131,11 +143,11 @@ W tym momencie jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwy
 ## Piosenka Charon
 
 {{opracowanie
-W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej [[dante|Dante]] patrzy na Sinclaira i sam pyta o tunel. Przewodnik milczy. To Rodion odpowiada na pytanie, a nikt nie przekłada go Vergiliusowi ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+[[nucenie|W drodze do Gniazda]] Vergiliusowi wydaje się, że Charon nuciła tę piosenkę, kiedy było jej smutno. „Charon nie pamięta”. Dante od początku nuci razem z nią w duchu, ale dopiero [[szaszlyki-na-pokladzie|w drodze powrotnej]] sądzi, że rozpoznaje piosenkę. Gregorowi kojarzy się z Bożym Narodzeniem.
 }}
 
-{{model pewnosc=55 pytanie="Czy Vergilius milknie, bo sam pamięta smutek, którego Charon już nie pamięta?"
-Za pierwszym razem Dante dostrzega w jego oczach samotność. Za drugim widzi, jak Vergilius siedzi z nietkniętym szaszłykiem, gdy Charon droczy się z Gregorem. Może trudno mu przyłączyć się do zabawy, bo tylko on słyszy w tej melodii dawny smutek. Ale to Dante łączy milczenie z piosenką. Za drugim razem wracają przecież po klęsce, o której nikt nie chce mówić.
+{{model pewnosc=45 pytanie="Czy to piosenka Charon odbiera Vergiliusowi ochotę do zabawy?"
+Dante widział już samotność w oczach przewodnika, kiedy ten opowiadał o tunelu. Teraz Charon droczy się z Gregorem, a Vergilius nawet nie tknął szaszłyka. Może przy tej melodii wciąż myśli o smutku Charon. Ale wracają też po ciężkiej wyprawie. Dante patrzy na Sinclaira i pyta na głos, czy w tunelu wystarczy poczekać na ranek.
 }}
 
 ## Dźwięk dzwonka

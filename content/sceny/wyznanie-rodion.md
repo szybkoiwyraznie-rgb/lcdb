@@ -11,7 +11,7 @@ postacie: [dante, rodion, sonya, bezlitosna-poborczyni-podatkow]
 dzielnice: [dystrykt-25, dystrykt-10]
 miejsca: [kopalnia-pod-kasynem-poziom-3]
 frakcje: [limbus-company, jurodiwi, srodkowy-palec]
-watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
+watki: [skarb-u-kresu-piekla, przeszlosc-rodion, ciezar-winy, czego-laknie-mephistopheles]
 konteksty: [zbrodnia-i-kara]
 pojecia: [znak, zlote-galezie]
 sekcje_analizy:

@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-10-164-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, rodion, gregor, ishmael, hong-lu, outis, saude]
 miejsca: [filie-l-corp]
 frakcje: [limbus-company, n-corp, nagel-und-hammer, lcc]
-watki: [inkwizycja-n-corp]
+watki: [inkwizycja-n-corp, dzielic-bol]
 pojecia: [herezja, anomalie]
 sekcje_analizy:
   - "Przed walką → Przed walką"

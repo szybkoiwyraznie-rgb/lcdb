@@ -11,6 +11,13 @@ streszczenie: Faust jako Grzesznica Limbus Company — ciosy Cięcie w dół i W
 watki: [gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu]
 pojecia: [tozsamosci]
 konteksty: [faust-goethego]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Słowa"
+    zmiana: "Wspomnienie dawnego hobby nie daje drugiej przesłanki do utożsamienia gwiazd."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Gwiazda wraca przy Faust od pierwszej chwili. W ciemnym lesie kazała Dantemu powtórzyć „Idź za swoją gwiazdą”, a później powiedziała mu, że „na pańskim niebie gwiazdy jeszcze nie zgasły” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]; [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Teraz mówi: „niegdyś lubiłam obserwować gwiazdy”. Może to tylko dawne zamiłowanie. Słowo „niegdyś” sugeruje jednak, że Faust czegoś już nie robi albo już nie może. Zbieżność z gwiazdą, za którą ma iść Dante, każe ją zapamiętać ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]). Opowieść nie łączy tych gwiazd ze sobą.
 utworzono: 2026-11-29
 ---
 
@@ -37,8 +44,8 @@ Nie zadaję sobie trudu, by mieć hobby, ale niegdyś lubiłam obserwować gwiaz
 Przedstawia się jednym zdaniem, w którym imię od razu łączy z oceną siebie: „Geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. W autobusie mówiła o sobie podobnie, a akta przyznały, że „nie ma w tym przesady” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Rano dziwi się, że nie wszyscy budzą się po trzech godzinach snu. Po południu znów mówi o sobie w trzeciej osobie, jak w autobusie („Dla Faust nic nie jest trudem”), a słońce traktuje jak zabieg: „czynność pożyteczną”. Wieczorem przyznaje się do jedynej rzeczy, którą robiła dla przyjemności: „niegdyś lubiłam obserwować gwiazdy”.
 }}
 
-{{model pewnosc=40 pytanie="Czy gwiazdy, które Faust obserwowała, łączą się z gwiazdą Dantego?"
-Gwiazda wraca przy Faust od pierwszej chwili. W ciemnym lesie kazała Dantemu powtórzyć „Idź za swoją gwiazdą”, a później powiedziała mu, że „na pańskim niebie gwiazdy jeszcze nie zgasły” ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]; [[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Teraz mówi: „niegdyś lubiłam obserwować gwiazdy”. Może to tylko dawne zamiłowanie. Słowo „niegdyś” sugeruje jednak, że Faust czegoś już nie robi albo już nie może. Zbieżność z gwiazdą, za którą ma iść Dante, każe ją zapamiętać ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]). Opowieść nie łączy tych gwiazd ze sobą.
+{{opracowanie
+„Niegdyś lubiłam obserwować gwiazdy”. O własnym upodobaniu Faust mówi w czasie przeszłym. Gdy mówi o [[gdzie-jest-gwiazda|niebie Dantego]], zależy jej na tym, co wciąż można na nim zobaczyć. Nie mówi, co sama widziała, kiedy patrzyła w niebo.
 }}
 
 ### W rozmowie z Kierownikiem

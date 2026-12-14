@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-12-202-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, kromer, dante, demian-uczen]
 miejsca: [calw]
 frakcje: [limbus-company, lcc, k-corp]
-watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie, gdzie-jest-gwiazda, kim-jest-vergilius]
+watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie, gdzie-jest-gwiazda, kim-jest-vergilius, ciezar-winy]
 pojecia: [zlote-galezie, cofanie-zegara, osobliwosc, zegarowa-glowa, fikserzy]
 konteksty: [demian]
 sekcje_analizy:
