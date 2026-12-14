@@ -15,6 +15,11 @@ pojecia: [herezja, dzierzaca, cofanie-zegara]
 tagi: [canto-iii, calw, kromer, sinclair]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Dante nie cytuje rozkazu. Wcześniej załoga widziała śmierć Ayi."
+    poprzednio: |
+      [[effie|Effie]] jest pierwszym człowiekiem z zewnątrz, którego śmierć Grzesznicy widzą z bliska. Faust podaje rachunek bez ozdób — „od chwili obecnej do zgonu upływa średnio dwa dni”, a ból „będzie się zwielokrotniał” — i to [[outis|Outis]] proponuje wyjście: „znam sposób, by odebrać człowiekowi życie możliwie bez bólu”. Kluczowa jest jednak reakcja, nie propozycja: Dante patrzy na [[gregor|Gregora]] i [[ishmael|Ishmael]], a oni „jakby się umówili, spuścili głowy i mocno zagryźli wargi”. Nikt nie mówi „tak” — zgoda jest milczeniem, i to ono jest rozkazem ([[cofanie-zegara|Cofanie zegara]]).
+  - data: "2026-12-12 23:59"
     fragment: Analiza
     zmiana: Guido sam określa swoją rolę. Nie ma podstaw do wyliczania kosztu regeneracji.
     pewnosc_poprzedniego: 45
@@ -147,7 +152,7 @@ To, co Kromer zrobiła z dziedzińcem, jest czytelne bez słów. Na „wysokie j
 }}
 
 {{opracowanie
-[[effie|Effie]] jest pierwszym człowiekiem z zewnątrz, którego śmierć Grzesznicy widzą z bliska. Faust podaje rachunek bez ozdób — „od chwili obecnej do zgonu upływa średnio dwa dni”, a ból „będzie się zwielokrotniał” — i to [[outis|Outis]] proponuje wyjście: „znam sposób, by odebrać człowiekowi życie możliwie bez bólu”. Kluczowa jest jednak reakcja, nie propozycja: Dante patrzy na [[gregor|Gregora]] i [[ishmael|Ishmael]], a oni „jakby się umówili, spuścili głowy i mocno zagryźli wargi”. Nikt nie mówi „tak” — zgoda jest milczeniem, i to ono jest rozkazem ([[cofanie-zegara|Cofanie zegara]]).
+[[outis|Outis]] prosi o rozkaz, a Dante patrzy na [[gregor|Gregora]] i [[ishmael|Ishmael]]. Oboje spuszczają głowy. „Wiedziałem, co to znaczy.” Nie przytacza własnej odpowiedzi. Dopiero kiedy [[filia-k-02|Saude zapyta o Effiego]], opowie o jego śmierci w imieniu całej grupy.
 }}
 
 {{opracowanie

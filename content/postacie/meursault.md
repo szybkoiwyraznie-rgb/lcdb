@@ -160,6 +160,10 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 ## Relacje
 
 {{opracowanie
+**[[outis|Outis]].** W [[znany-bol|Gnieździe]] uważa, że rozsądniej posłuchać jej i zaczekać. Kiedy Dante decyduje, że poskromią Anomalię, Meursault odpowiada: „Skoro taka decyzja, wykonam.” Outis jeszcze [[niebieskawa-ciecz|przypomni]], że ostrzegała.
+}}
+
+{{opracowanie
 [[heathcliff|Heathcliff]] wpycha mu do ust nieudaną potrawę i po chwili podejrzewa, że degustatora coś opętało. Później właśnie na pochwale Meursaulta tak mu zależy. Wystarczy, że szef kuchni doceni jego wprawę przy obieraniu kartofli ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
 }}
 

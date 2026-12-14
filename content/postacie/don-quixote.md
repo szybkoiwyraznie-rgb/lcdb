@@ -14,6 +14,16 @@ konteksty: [don-kichot]
 tagi: [grzesznicy, fikserzy]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Po przeniesieniu do podróży zostawiono różnicę tonu, bez powtarzania wspomnienia."
+    poprzednio: |
+      Don pamięta siebie po drugiej stronie takiej interwencji. O dawnych druhach opowiada dopiero wtedy, gdy przestaje bić Sinclaira i prosi go o wybaczenie. Jej „Bywa, zdaje się” zostawia więcej miejsca na wątpliwość niż wcześniejsza zapowiedź prostego sposobu na otrzeźwienie.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wypowiedź Don nie rozstrzyga, czy jej działanie pomogło."
+    poprzednio: |
+      W [[pozoga-2|Pożodze 2]] ratuje Sinclaira przed nim samym, i to w sposób, którego nikt się nie spodziewał: gdy chłopiec dźga włócznią zwłoki i mówi „Ja… wszystkich… pozabijam…”, Don Quixote powala go i „zaczęła okładać pięściami twarz leżącego”. [[ryoshu|Ryōshū]] kwituje to „szczenięcymi przepychankami”, a ona tłumaczy się własnym doświadczeniem: „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy”, a „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — Sinclair wraca do zmysłów ([[calw|Calw]]).
+  - data: "2026-12-12 23:59"
     fragment: "Pierwowzór"
     zmiana: "Don sama wskazuje źródło pomysłu. Nie pada twierdzenie o leczeniu."
     pewnosc_poprzedniego: 50
@@ -163,6 +173,14 @@ Etap 3-9 to jej rachunek za awanturę. W [[mephistopheles|autobusie]] zostaje sa
 Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. Vergilius chwyta ją za kołnierz i pyta, czy pamięta „dzień, w którym przyjmowano cię do firmy”, przypominając „umowę, którą zawarliśmy tamtego dnia” — i mówi do niej per „pani Don Quixote”. Jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”, a ona, patrząc w nie, „po chwili bez słowa tylko kiwnęła głową”. Po tej scenie „zawsze dumna i rozpromieniona” rycerka „zwiesza nos na kwintę i podkula ogon” — jedno zdanie wystarczyło, żeby uciąć jej zapędy ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
 
+{{opracowanie
+W [[pozoga-2|Calw]] inni boją się podejść do Sinclaira. Don powala go i bije po twarzy. Później opowiada, że jej dawni druhowie postępowali z nią tak samo. Na pytanie [[ishmael|Ishmael]], czy w takim razie przyjaźni się również z Vergiliusem, nie udaje jej się dokończyć odpowiedzi.
+}}
+
+{{opracowanie
+Zanim podchodzi do Sinclaira, zapowiada prosty sposób na otrzeźwienie. Po wszystkim mówi już mniej pewnie: „Bywa, zdaje się, że jeno w ten sposób można wrócić do zmysłów.”
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -231,12 +249,4 @@ Za [[gregor|Gregorem]] chowa się przed perspektywą jedzenia specjałów Ryōsh
 
 {{model
 Don Quixote to imię [[don-kichot|Don Kichota]], szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
-}}
-
-{{opracowanie
-W [[pozoga-2|Pożodze 2]] ratuje Sinclaira przed nim samym, i to w sposób, którego nikt się nie spodziewał: gdy chłopiec dźga włócznią zwłoki i mówi „Ja… wszystkich… pozabijam…”, Don Quixote powala go i „zaczęła okładać pięściami twarz leżącego”. [[ryoshu|Ryōshū]] kwituje to „szczenięcymi przepychankami”, a ona tłumaczy się własnym doświadczeniem: „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy”, a „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — Sinclair wraca do zmysłów ([[calw|Calw]]).
-}}
-
-{{opracowanie
-Don pamięta siebie po drugiej stronie takiej interwencji. O dawnych druhach opowiada dopiero wtedy, gdy przestaje bić Sinclaira i prosi go o wybaczenie. Jej „Bywa, zdaje się” zostawia więcej miejsca na wątpliwość niż wcześniejsza zapowiedź prostego sposobu na otrzeźwienie.
 }}

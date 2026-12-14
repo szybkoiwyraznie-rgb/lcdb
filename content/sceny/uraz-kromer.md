@@ -15,6 +15,17 @@ pojecia: [zlote-galezie, ego, herezja]
 sekcje_analizy:
   - "Uraza Kromer → Uraza Kromer"
 tagi: [canto-iii, sinclair, kromer, final, boss, zlota-galez]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "To Sinclair żałował, że nie zadał pytania. Wspólne polowanie jest wersją Kromer."
+    poprzednio: |
+      Wyznała wtedy „Kim byli ci jej »my«” — i teraz odpowiada. „Ja znam sposób, żeby zajrzeć w mnóstwo przyszłości, które mogą się wydarzyć. I w jednej z nich widziałam, jak razem chodzimy po wszystkich Gniazdach i siekamy na kawałki wszystkich heretyków, gdzie tylko się zalęgli”. To nie jest groźba, to opis wspólnego życia, którego Sinclair nigdy nie wybrał. Kromer przejęła cudzą wersję jego losu i traktuje ją jako fakt ([[kromer|Kromer]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Kromer tłumaczy zwrot klucza, nie wręczenie monet."
+    poprzednio: |
+      Scena zaczyna się tam, gdzie poprzednia się urwała, ale stawka jest już inna. Kromer przeszukuje kieszeń płaszcza Sinclaira i zabiera drugą monetę: „No, nadszedł czas. Sinclair. Zabieram drugą monetę… twoją ostatnią szansę”. I od razu mówi, po co dała mu pierwszą: „Sinclair, wiesz, dlaczego tak grzecznie oddałam ci klucz do piwnicy? Otóż nie dlatego, że już znalazłam to miejsce, ani nie dlatego, że dorobiłam sobie klucz. Tylko dlatego, że to ty byłeś moim kluczem” ([[szyb-wentylacyjny|Szyb wentylacyjny]]; [[klasa|Klasa]]).
 utworzono: 2026-12-12
 ---
 
@@ -118,11 +129,11 @@ Wołam do Sinclaira ostatkiem głosu.
 ### Uraza Kromer
 
 {{opracowanie
-Scena zaczyna się tam, gdzie poprzednia się urwała, ale stawka jest już inna. Kromer przeszukuje kieszeń płaszcza Sinclaira i zabiera drugą monetę: „No, nadszedł czas. Sinclair. Zabieram drugą monetę… twoją ostatnią szansę”. I od razu mówi, po co dała mu pierwszą: „Sinclair, wiesz, dlaczego tak grzecznie oddałam ci klucz do piwnicy? Otóż nie dlatego, że już znalazłam to miejsce, ani nie dlatego, że dorobiłam sobie klucz. Tylko dlatego, że to ty byłeś moim kluczem” ([[szyb-wentylacyjny|Szyb wentylacyjny]]; [[klasa|Klasa]]).
+W [[wigilia|Wigilię]] Kromer sięgnęła do kieszeni szkolnej koszuli. Teraz przeszukuje płaszcz. „Zabieram drugą monetę… twoją ostatnią szansę.” Sinclair pyta, dlaczego wybrała właśnie jego. W odpowiedzi Kromer wraca do [[szyb-wentylacyjny|klucza do piwnicy]], który tak łatwo mu oddała. „Tylko dlatego, że to ty byłeś moim kluczem.”
 }}
 
 {{opracowanie
-Wyznała wtedy „Kim byli ci jej »my«” — i teraz odpowiada. „Ja znam sposób, żeby zajrzeć w mnóstwo przyszłości, które mogą się wydarzyć. I w jednej z nich widziałam, jak razem chodzimy po wszystkich Gniazdach i siekamy na kawałki wszystkich heretyków, gdzie tylko się zalęgli”. To nie jest groźba, to opis wspólnego życia, którego Sinclair nigdy nie wybrał. Kromer przejęła cudzą wersję jego losu i traktuje ją jako fakt ([[kromer|Kromer]]).
+W szkole Sinclair nie zapytał, kim byli ci jej „my”. Teraz [[kromer|Kromer]] opowiada o innej parze: o sobie i o nim. W jednej z możliwych przyszłości wspólnie polują na heretyków. Im dobitniej zapewnia go, że był wtedy wolny, tym głośniej Sinclair protestuje.
 }}
 
 {{opracowanie

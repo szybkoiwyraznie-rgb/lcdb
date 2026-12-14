@@ -1,3 +1,7 @@
+## 2026-12-12 — Co usłyszała Saude?
+
+W [[filia-k-02|filii]] Saude pyta, czy Effie żyje. Odpowiada tylko [[hong-lu|Hong Lu]]. W [[ostatni-strzal|ostatniej rozmowie]] sama podpowiada inną odpowiedź: „Effie jednak… nie żyje, prawda?”. Kłamstwo wypomina całej grupie.
+
 ## 2026-12-12 — Kto podpowiada przy szachownicy?
 
 [[sinclair|Sinclair]] odmawia [[don-quixote|Don Quixote]] kolejnej partii. [[yi-sang|Yi Sang]] próbuje ją bronić i tylko pogarsza sprawę. Wcześniej, przy [[dwie-druzyny|wyborze kucharza]], sam wolał zostawić decyzję innym.
@@ -236,7 +240,7 @@ Do kroniki wchodzi [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sang z 
 
 [[sinclair|Sinclair]] nie czeka na rozkaz: rzuca się w ogień za [[kromer|Kromer]] i po drodze „roztrzaskuje głowę temu, kto go pochwycił”, choć dotąd „w szyku niemal zawsze trzymał się samego końca”. [[guido-wytrwaly|Guido]] wchodzi bez rany i zamiast walczyć, wygłasza kazanie: trupy na gwoździach „z nieczystymi ciałami wtargnęły w samo serce świętego obrzędu”, a Grzesznicy mogą dostąpić skruchy, bo „grzech czczenia heretyka lżejszy jest niźli grzech herezji”. Adresatem jest [[dante|Dante]] — „waszmość, który nosisz głowę heretyka” ([[pozoga-2|Pożoga 2]]).
 
-Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga jego zwłoki włócznią, mówi „wszystkich… pozabijam…”, a [[don-quixote|Don Quixote]] tłucze go pięściami, aż wraca do zmysłów — metodą „dawnych druhów”. Wyznanie, które kończy scenę, jest najcichsze w Canto III: „Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” ([[sinclair|Sinclair]]).
+Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga zwłoki jednego z Inkwizytorów. [[don-quixote|Don Quixote]] powala go i bije. Kiedy zaczyna opowiadać o swoich dawnych druhach, Sinclair płacze. W końcu mówi o domu: „Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” ([[sinclair|Sinclair]]).
 
 W zestawieniu są dwa nowe stopnie — Usłużny i Posłuszny Inkwizytor N Corp. — oraz wariant 2 [[guido-wytrwaly|Guido]]: mocniejszy, z nowymi ciosami i zdolnością stałą „Młot Dzierżącego”, po której pokonaniu sojusznicy tracą 45 Poczytalności. Etap 3-19 „Zły sen” przyszedł bez fabuły, tylko jako zestawienie (Oddany ×3 i sadysta ×3).
 

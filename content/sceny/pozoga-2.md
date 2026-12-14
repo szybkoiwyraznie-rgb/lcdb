@@ -5,7 +5,7 @@ tytul: Pożoga 2
 epizod: gniazdo-k-corp
 numer_sceny: "3-18"
 kolejnosc: 85
-streszczenie: "Sinclair rzuca się w ogień za Kromer, ale drogę zastępują mu Inkwizytorzy. Guido, wciąż bez rany, wygłasza kazanie o skrusze i heretyckiej głowie Dantego, po czym pada — a Sinclair dźga jego zwłoki włócznią. Don Quixote tłucze go pięściami, aż chłopiec wraca do zmysłów i wyznaje, że każdego ranka budzi się z myślą, że zobaczy znajomy sufit domu."
+streszczenie: "Guido pada. Nikt nie sprawdza, czy oddycha. Sinclair dźga zwłoki Inkwizytora. Don Quixote próbuje go otrzeźwić pięściami. Chłopiec opowiada, co chciałby zobaczyć co rano po przebudzeniu."
 zapis: rozgrywka/zapisy/2026-12-10-157-canto-iii-unikajacy-etap-3-18.md
 postacie: [dante, sinclair, heathcliff, gregor, ishmael, rodion, ryoshu, don-quixote, kromer]
 miejsca: [calw]
@@ -17,6 +17,11 @@ sekcje_analizy:
   - "Po walce → Po walce"
 tagi: [canto-iii, calw, kromer, sinclair, guido]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Nie utożsamiono martwego Inkwizytora z Guidem. Płacz słychać jeszcze przed interwencją Don."
+    poprzednio: |
+      Reakcja Sinclaira jest gwałtowna i przesadzona: „raz po raz dźgał włócznią zwłoki”, a trup jest „tak zmasakrowany, że trudno było rozpoznać kształt”. [[rodion|Rodion]] próbuje go uspokoić, ale chłopiec „poza trupem przed sobą nic nie widzi i nie słyszy” i mówi: „Ja… wszystkich… pozabijam…”. To nie jest już wyznanie woli, jak w Pożodze („Ty musisz zginąć”), ale rozpad — i nikt nie chce podejść, „bo było widać, że jest zupełnie zaślepiony” ([[sinclair|Sinclair]]).
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
     zmiana: "Zestawiono dwa powroty do domu zamiast porównywać głośność wyznań i tytuły etapów."
@@ -191,7 +196,7 @@ Guido „runął z ciężkim łoskotem”, ale nikt nie ma siły sprawdzić, czy
 }}
 
 {{opracowanie
-Reakcja Sinclaira jest gwałtowna i przesadzona: „raz po raz dźgał włócznią zwłoki”, a trup jest „tak zmasakrowany, że trudno było rozpoznać kształt”. [[rodion|Rodion]] próbuje go uspokoić, ale chłopiec „poza trupem przed sobą nic nie widzi i nie słyszy” i mówi: „Ja… wszystkich… pozabijam…”. To nie jest już wyznanie woli, jak w Pożodze („Ty musisz zginąć”), ale rozpad — i nikt nie chce podejść, „bo było widać, że jest zupełnie zaślepiony” ([[sinclair|Sinclair]]).
+Dante nie wie, czy Guido jeszcze oddycha. O Inkwizytorze, którego zwłoki raz po raz dźga włócznią [[sinclair|Sinclair]], mówi wprost, że już nie żyje. Nie pada imię. Rodion próbuje uspokoić chłopca. Dopiero między jednym a drugim oddechem Dante słyszy, że Sinclair szlocha.
 }}
 
 {{opracowanie

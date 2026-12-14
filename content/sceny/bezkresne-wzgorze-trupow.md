@@ -15,6 +15,12 @@ sekcje_analizy:
   - "Bezkresne Wzgórze Trupów → Bezkresne Wzgórze Trupów"
   - "Rozwrzeszczana klasa → Rozwrzeszczana klasa"
 tagi: [canto-iii, n-corp, kromer, sinclair, glebia-jazni]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pytanie z chwili obecnej ma odpowiedź i we wspomnieniu, i po powrocie na wzgórze."
+    poprzednio: |
+      Puenta jest pytaniem, nie rozkazem: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”. A potem, po raz drugi, spokojniej: „Przyniosłeś monetę?”. Moneta to nie broń ani zapłata — to przedmiot z dzieciństwa, który wraca jako warunek. Scena urywa się przed odpowiedzią i przechodzi we wspomnienie, co znaczy, że odpowiedź jest w przeszłości, nie w teraźniejszości ([[sinclair|Sinclair]]).
 utworzono: 2026-12-12
 ---
 
@@ -154,7 +160,7 @@ Jego protest jest bezsilny i scena mówi to wprost: „N-nie… Nie chcę, żeby
 }}
 
 {{opracowanie
-Puenta jest pytaniem, nie rozkazem: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”. A potem, po raz drugi, spokojniej: „Przyniosłeś monetę?”. Moneta to nie broń ani zapłata — to przedmiot z dzieciństwa, który wraca jako warunek. Scena urywa się przed odpowiedzią i przechodzi we wspomnienie, co znaczy, że odpowiedź jest w przeszłości, nie w teraźniejszości ([[sinclair|Sinclair]]).
+„Masz trafić w moją garść”, mówi Kromer. Inkwizytorzy odpowiadają, że chcą być narzędziem w jej ręku. [[sinclair|Sinclair]] nie powtarza za nimi. Po jego „J-ja…” Kromer pyta o monetę. Zanim zobaczymy, jak [[uraz-kromer|sięga do kieszeni płaszcza]], Sinclair przypomni sobie, skąd miał [[szyb-wentylacyjny|dwie monety]].
 }}
 
 {{model pewnosc=55 pytanie="Czy Kromer naprawdę „przejrzała” Sinclaira, czy tylko dobrze zagrała?"

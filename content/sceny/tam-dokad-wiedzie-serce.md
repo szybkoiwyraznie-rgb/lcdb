@@ -19,6 +19,14 @@ sekcje_analizy:
   - "Wspólne westchnienie → Dokąd wiedzie serce"
   - "Deser → Deser dla Mephistophelesa"
 tagi: [autobus, mapa, l-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Obojętność na widok kości nie dowodzi wcześniejszej znajomości pojazdu. L Corp. i Limbus Company to różne firmy."
+    pewnosc_poprzedniego: 45
+    pewnosc: 30
+    poprzednio: |
+      Dante zauważa, że na autobus patrzy „spokojnie”, „jakby znała ten widok”, a na resztki kości w zębach Mefiego — „obojętnie”. Ktoś, kto nigdy nie widział paszczy, nie przechodzi obok niej bez drgnięcia. Yuri pracowała kiedyś w L Corp. i wie o filiach więcej, niż mówi — mogła znać też firmowe pojazdy albo ich legendę. Przeciw: „jakby znała” to tylko porównanie narracji, a spokój Fikserki ósmego stopnia może być po prostu doświadczeniem.
 utworzono: 2026-11-29
 ---
 
@@ -101,6 +109,6 @@ Yuri ma mapę, a mimo to autobus jedzie, jak chce. Na pytanie, skąd pasażerowi
 Spór przerywa „przeszkoda”. Charon pyta tak jak w Etapie 1-1: „Brum-brum?”. Tym razem [[vergilius|Vergilius]] ją powstrzymuje: „Nie, Charon. Zaczekaj”. Na drodze stoi Wygłodniały zbir z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który woła: „Hej! Fajny autobusik! Dajcie się przejechać!”. Vergilius widzi w nim coś innego: „pora na deser dla Mephistophelesa”. Ludzie z Zaułków napełnili już „brzuszek Mefiego” przed przyjęciem gościa ([[pierwszy-loch|Pierwszy loch]]). Teraz Vergilius mówi: „Trzeba go jeszcze dokarmić”. Przejechanie zbira nic by autobusowi nie dało, więc Vergilius każe wysiadać ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Etap kończy się przed walką.
 }}
 
-{{model pewnosc=45 pytanie="Czy Yuri zna Mephistophelesa, zanim wsiada do autobusu?"
-Dante zauważa, że na autobus patrzy „spokojnie”, „jakby znała ten widok”, a na resztki kości w zębach Mefiego — „obojętnie”. Ktoś, kto nigdy nie widział paszczy, nie przechodzi obok niej bez drgnięcia. Yuri pracowała kiedyś w L Corp. i wie o filiach więcej, niż mówi — mogła znać też firmowe pojazdy albo ich legendę. Przeciw: „jakby znała” to tylko porównanie narracji, a spokój Fikserki ósmego stopnia może być po prostu doświadczeniem.
+{{model pewnosc=30 pytanie="Czy Yuri zna Mephistophelesa, zanim wsiada do autobusu?"
+Dantemu wydaje się, że Yuri zna ten widok. Mogła już widzieć Mefiego przy pracy. Równie dobrze po tym, co przeżyła w [[trzeba-dalej-zyc|filii]], resztki w zębach autobusu mogły nie zrobić na niej wrażenia. Zaskakuje ją dopiero odpowiedź kierowczyni na pytanie o drogę.
 }}

@@ -15,6 +15,16 @@ tagi: [grzesznicy, mapa]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Relacje"
+    zmiana: "Tłumaczenie skrótów nie oznacza zgodności poglądów."
+    poprzednio: |
+      **[[ryoshu|Ryōshū]].** Stoją obok siebie przy karmieniu autobusu — on z niepokojem, ona z zadowoleniem.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Rozdzielono interwencję Sinclaira i działanie Saude. Dante nie pyta, tylko prosi o ucieczkę."
+    poprzednio: |
+      W [[ostatni-strzal|Ostatnim strzale]] domyka swój łuk czynem, nie słowem. Leży „na ziemi, ledwie przytomny”, a gdy [[guido-wytrwaly|Guido]] dusi [[dante|Dantego]], wstaje i wbija mu gwóźdź w plecy — narrator sam nie umie wyjaśnić skąd: „nie wiadomo, skąd wziął tyle siły”. Zapytany, czy ucieknie, odpowiada: „Nie… Już nie będę uciekał”, a [[saude|Saude]] ocenia to krótko: „…Dobra odpowiedź, panie Sinclairze”. To ten sam chłopiec, który w [[pozoga-2|Pożodze 2]] mówił „Ja… wszystkich… pozabijam…” — ale teraz nie zabija z gniewu, tylko żeby kogoś ocalić ([[odwaga|Odwaga]]; [[ostatni-strzal|Ostatni strzał]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
     zmiana: "Troska działa w obie strony. Pytanie w Calw pada przed walką."
     poprzednio: |
       **[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
@@ -213,6 +223,10 @@ Pytanie Dantego — „Boisz się, Sinclair?” — trafia w dawne wspomnienie: 
 }}
 
 {{opracowanie
+W [[ostatni-strzal|filii]] Sinclair uwalnia [[dante|Dantego]] z rąk Guida. Jeszcze chwilę wcześniej ledwie przytomny, teraz stoi za plecami Inkwizytora i łapie oddech. Na wezwanie Dantego, żeby uciekał, odpowiada: „Nie… Już nie będę uciekał.” [[saude|Saude]] chwali jego odpowiedź. To ona zabija Guida.
+}}
+
+{{opracowanie
 W [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]] jego przeszłość przestaje być luką. Piętro się otwiera, a narrator pisze wprost: „Wszyscy, prócz jednego. Prócz tego, który powinien być panem tej Głębi Jaźni”. Sinclair protestuje — „N-nie… Nie chcę, żeby ktoś to oglądał, m-moje wspomnienia są…” — ale „wola kogoś, kto nie jest tu panem, niczego nie znaczyła”. To pierwszy raz, kiedy kronika pokazuje jego wspomnienie bez jego zgody i pierwszy, w którym widzimy je z zewnątrz, nie z jego opowieści ([[glebia-jazni|Głębia Jaźni]]).
 }}
 
@@ -307,6 +321,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 ## Relacje
 
 {{opracowanie
+**[[kromer|Kromer]].** Łatwiej mu poprosić ją o [[szyb-wentylacyjny|zwrot klucza]], niż zapytać, komu nie będzie już potrzebny. Na wzgórzu wreszcie pyta: „Dlaczego… akurat ja…”. Słyszy, że to on był jej kluczem. Kiedy opowiada o ich wspólnej przyszłości, [[uraz-kromer|zarzuca jej kłamstwo]]. Gdy jednak zaczyna mówić o śmierci rodziny, sam się obwinia. Kromer podchwytuje te słowa.
+}}
+
+{{opracowanie
 **[[don-quixote|Don Quixote]].** Po tym, jak [[pozoga-2|powala go i bije]], Sinclair płacze i zaczyna opowiadać o domu. Nie mówi, co myśli o jej sposobie przywracania przytomności. Za to na zaproszenie do [[selerze-otworz-sie|następnej partii szachów]] ma gotową odpowiedź. Nie zagra, bo gdy Don przegrywa, prosi Yi Sanga o podpowiedzi. Yi Sang twierdzi, że sam nie mógł się powstrzymać.
 }}
 
@@ -323,7 +341,7 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 }}
 
 {{opracowanie
-**[[ryoshu|Ryōshū]].** Stoją obok siebie przy karmieniu autobusu — on z niepokojem, ona z zadowoleniem.
+**[[ryoshu|Ryōshū]].** Na widok karmienia autobusu reagują zupełnie inaczej. Za to jej [[pogrzeb-w-ustach|skróty]] rozumie tak dobrze, że tłumaczy je innym. W [[dziesiec-metrow|Gnieździe]] to on pyta, czemu dron wciąż go filmuje. Ryōshū odpowiada bez skrótu: „…Nie lubię widowni bez duszy.”
 }}
 
 ## Pierwowzór
@@ -334,8 +352,4 @@ Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919
 
 {{model
 Młodość, łagodność i żądza mordu, której według akt Sinclair „sam nie jest świadom”, przypominają to rozdarcie.
-}}
-
-{{opracowanie
-W [[ostatni-strzal|Ostatnim strzale]] domyka swój łuk czynem, nie słowem. Leży „na ziemi, ledwie przytomny”, a gdy [[guido-wytrwaly|Guido]] dusi [[dante|Dantego]], wstaje i wbija mu gwóźdź w plecy — narrator sam nie umie wyjaśnić skąd: „nie wiadomo, skąd wziął tyle siły”. Zapytany, czy ucieknie, odpowiada: „Nie… Już nie będę uciekał”, a [[saude|Saude]] ocenia to krótko: „…Dobra odpowiedź, panie Sinclairze”. To ten sam chłopiec, który w [[pozoga-2|Pożodze 2]] mówił „Ja… wszystkich… pozabijam…” — ale teraz nie zabija z gniewu, tylko żeby kogoś ocalić ([[odwaga|Odwaga]]; [[ostatni-strzal|Ostatni strzał]]).
 }}

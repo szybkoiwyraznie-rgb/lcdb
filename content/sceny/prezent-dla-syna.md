@@ -24,6 +24,13 @@ tagi: [g-corp, anomalie, galaz, smierc, zdrada]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Najpierw Hong Lu wita go jak brata. Odpowiedź dotyczy rodziny. Gubo nie jest świadkiem pokrewieństwa."
+    pewnosc_poprzedniego: 75
+    pewnosc: 75
+    poprzednio: |
+      Hong Lu mówi do niego „bracie”, a Jia Huan: „Szkoda, że rodzina nie widzi cię w tym stanie”. Yi Sang zna Gubo z przeszłości i nazywa go „przyjacielu mój”. Opowieść nie podaje jeszcze dokładnego stopnia pokrewieństwa ani nazwiska rodu.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Odrośnięcie ręki oglądamy we wspomnieniu, przed rozmową z Hermann. To Tomah wymienia regenerację."
     pewnosc_poprzedniego: 70
     pewnosc: 60
@@ -220,7 +227,7 @@ Hermann zwraca się do Gregora: „Dbasz o mój prezent, synu? Nie dałam ci go 
 }}
 
 {{model pewnosc=75 pytanie="Czy Jia Huan należy do rodziny Hong Lu?"
-Hong Lu mówi do niego „bracie”, a Jia Huan: „Szkoda, że rodzina nie widzi cię w tym stanie”. Yi Sang zna Gubo z przeszłości i nazywa go „przyjacielu mój”. Opowieść nie podaje jeszcze dokładnego stopnia pokrewieństwa ani nazwiska rodu.
+Samo „bracie” można by usłyszeć jako poufałe powitanie. Ale [[jia-huan|Jia Huan]] odpowiada uwagą o rodzinie, jakby obaj doskonale wiedzieli, o kim mowa. To przemawia za wspólnym domem. Żaden z nich nie wymienia rodziców.
 }}
 
 {{opracowanie

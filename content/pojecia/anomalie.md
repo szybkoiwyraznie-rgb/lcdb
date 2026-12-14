@@ -11,6 +11,11 @@ watki: [kamery-w-gniezdzie]
 utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Anomalie w Filii D-02"
+    zmiana: "W chwili śmierci Ayi nikt nie podaje nazwy napastnika."
+    poprzednio: |
+      - [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
+  - data: "2026-12-12 23:59"
     fragment: Opis
     zmiana: Objaśnienia o zasypaniu filii i świadectwo Yuri rozstrzygają pytanie o obecność Anomalii.
     pewnosc_poprzedniego: 80
@@ -77,7 +82,7 @@ To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[f
 {{opracowanie
 W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nieludzkich istot — od właściwych Anomalii z izolatek po stworzenia pokrewne lub nieznane [[yuri|Yuri]]:
 
-- [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
+- [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], z którym Grzesznicy walczą po śmierci [[aya|Ayi]]. Po walce zostaje jajo;
 - [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]], małe grzechy, o których Faust mówi jako o istotach wywodzących się z Anomalii bądź odrębnym gatunku;
 - [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]] i [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] z drugiego piętra;
 - [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]], dwie wielkie Anomalie drugiego i trzeciego piętra.

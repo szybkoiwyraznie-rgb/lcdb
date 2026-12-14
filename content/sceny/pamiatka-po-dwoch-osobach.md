@@ -20,6 +20,14 @@ sekcje_analizy:
   - "Pamiątka po dwóch osobach → Pamiątka po dwóch osobach"
   - "Odjazd → Brum-brum"
 tagi: [autobus, galaz, wina, odjazd]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Oddzielono przewidywanie zagrożenia od wiedzy o grupie Hermann i zamiaru testowania załogi."
+    pewnosc_poprzedniego: 65
+    pewnosc: 50
+    poprzednio: |
+      Dante stawia sprawę wprost: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?”. Vergilius nie zaprzecza — odpowiada pytaniem: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Wcześniej sam kazał nie polegać na wynajętych Fikserach ([[slowko-na-stronie|Słówko na stronie]]), a między nim a Faust „jakby przebiegało dziwne napięcie”. Najprościej przyjąć, że liczył się z obecnością konkurencji i chciał sprawdzić Grzeszników w boju. Przeciw: mógł wiedzieć tylko ogólnie o zagrożeniach w ruinach filii, a nie konkretnie o grupie Hermann.
 utworzono: 2026-12-01
 
 ---
@@ -150,8 +158,8 @@ Nie wiadomo, kogo obejmuje „pamiątka po dwóch osobach”. Gregor wymienia si
 Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.”. Vergilius: „…Dobrze, ruszajmy.”. Charon: „Brum-brum.”. „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.”. Canto I kończy się odjazdem z maską przy szybie — tak jak zaczęło się jazdą ([[brum-brum|Brum-brum]]).
 }}
 
-{{model pewnosc=65 pytanie="Czy Vergilius wiedział o drugiej grupie i wystawił Grzeszników na próbę?"
-Dante stawia sprawę wprost: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?”. Vergilius nie zaprzecza — odpowiada pytaniem: „Po co wysyłać aż dwanaście osób tam, gdzie nic nie grozi? I to jeszcze wynajmując dodatkowo Fikserów.”. Wcześniej sam kazał nie polegać na wynajętych Fikserach ([[slowko-na-stronie|Słówko na stronie]]), a między nim a Faust „jakby przebiegało dziwne napięcie”. Najprościej przyjąć, że liczył się z obecnością konkurencji i chciał sprawdzić Grzeszników w boju. Przeciw: mógł wiedzieć tylko ogólnie o zagrożeniach w ruinach filii, a nie konkretnie o grupie Hermann.
+{{model pewnosc=50 pytanie="Czy Vergilius spodziewał się konkurencji w pierwszej filii?"
+Dante podejrzewa, że Vergilius wiedział. Przewodnik zamiast zaprzeczyć, przypomina o liczebności oddziału i wynajętych Fikserach. [[punkt-zbiorki|Później Faust]] mówi, że pierwsze zadanie zakładało porażkę. To wystarczy, żeby podejrzewać, że spodziewali się rywali. Sam Vergilius mówi jednak tylko o niebezpieczeństwie, którego w ruinach nie brakowało i bez Hermann.
 }}
 
 {{model pewnosc=55 pytanie="Kogo obejmuje „pamiątka po dwóch osobach” — Ayę i Yuri czy Yuri i siostrę Gregora?"

@@ -18,6 +18,14 @@ sekcje_analizy:
   - "Na każdym piętrze → Piętro niżej"
   - "Faust wie wszystko → Skąd ty to wiesz"
   - "Oczyścić każde piętro → Czas spojrzeć na gwiazdę"
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Yuri mówi o zwyczajach Before ze szkolenia, nie o raporcie, który widziała w ręku Faust."
+    pewnosc_poprzedniego: 60
+    pewnosc: 55
+    poprzednio: |
+      Gdy Gregor pyta, skąd Faust wie o piętrach, Yuri wskazuje rozpoznanie zespołu Before, a Faust tego nie prostuje. Część tego, co Faust „wie”, pochodzi więc z działów Limbus Company. Akta firmy przyznają jednak o Faust: „nie wiemy, jak z niego korzystać” ([[faust|Faust]]), a Faust zna też rzeczy, których żaden zespół nie mógł rozpoznać, na przykład drzwi, które widzi tylko Dante ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Dojścia tłumaczą więc tylko część jej wiedzy.
 utworzono: 2026-11-30
 ---
 
@@ -74,8 +82,8 @@ Zeszliśmy jeszcze jedno piętro niżej.
 Gregor wyciąga wniosek: „…Czyli wiesz to tylko dlatego, że masz swoje dojścia”. Faust nie zaprzecza, tylko odpowiada: „Faust nie powiedziała nic nieprawdziwego”. Nie mówi, że wie wszystko sama z siebie. Mówi tylko, że nie skłamała. Tak samo odpowiadała Ishmael w sporze o kontrakt: „żadnego kłamstwa nie było” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Faust pilnuje, by nie skłamać, ale nie mówi wszystkiego.
 }}
 
-{{model pewnosc=60 pytanie="Czy „Faust wie wszystko” znaczy po prostu, że Faust ma dostęp do wiedzy firmy?"
-Gdy Gregor pyta, skąd Faust wie o piętrach, Yuri wskazuje rozpoznanie zespołu Before, a Faust tego nie prostuje. Część tego, co Faust „wie”, pochodzi więc z działów Limbus Company. Akta firmy przyznają jednak o Faust: „nie wiemy, jak z niego korzystać” ([[faust|Faust]]), a Faust zna też rzeczy, których żaden zespół nie mógł rozpoznać, na przykład drzwi, które widzi tylko Dante ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Dojścia tłumaczą więc tylko część jej wiedzy.
+{{model pewnosc=55 pytanie="Czy Faust zna układ filii z rozpoznania Before?"
+Yuri pamięta ze szkolenia, że Before prowadzi rozpoznanie. Gregor podejrzewa więc, że Faust ma dojścia. W [[znana-twarz-na-drodze|drodze do Calw]] rzeczywiście słyszymy od Effiego, czego zespół dowiedział się z rejestru. Tutaj jednak Faust mówi, ile pięter filie mają „zwykle”. Mogła znać ogólną zasadę, nawet jeśli nie dostała opisu tej konkretnej filii.
 }}
 
 {{opracowanie

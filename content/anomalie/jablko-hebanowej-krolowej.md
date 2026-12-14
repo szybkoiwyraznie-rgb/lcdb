@@ -2,7 +2,7 @@
 typ: anomalia
 slug: jablko-hebanowej-krolowej
 tytul: Jabłko Hebanowej Królowej
-streszczenie: Pierwsza Anomalia, z którą Grzesznicy walczą w Filii D-02. Zabija Ayę mackami ze ściany. Po walce zostaje po niej jajo, jądro Anomalii.
+streszczenie: Pierwsza Anomalia, z którą Grzesznicy walczą w Filii D-02. Starcie następuje tuż po śmierci Ayi. Po walce zostaje po niej jajo, jądro Anomalii.
 postacie: [aya, gregor, dante, faust, yuri, ishmael]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]

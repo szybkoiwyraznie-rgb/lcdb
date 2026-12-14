@@ -11,6 +11,11 @@ tagi: [fikserzy, l-corp, loch]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Zamiast powtarzać opis Hopkinsa, zestawiono dwie odpowiedzi na polecenie Vergiliusa."
+    poprzednio: |
+      Gdy wszyscy witają się z Ayą i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Ishmael udziela rady. Nie widzimy jej przy wiązaniu maski."
     poprzednio: |
       Yuri nosi przy sobie „Pamiątkę po pani Ayi…” — jej maskę przeciwgazową, która spada jej na ziemię na trzecim piętrze filii i którą pomaga jej na nowo zawiązać [[ishmael|Ishmael]]. Po śmierci Yuri maska trafia do autobusu: Gregor wiesza ją przy przedniej szybie jako „pamiątkę po dwóch osobach” ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
@@ -36,7 +41,7 @@ Czeka z Hopkinsem przed [[filie-l-corp|dawną filią L Corp.]], gdy dojeżdża t
 }}
 
 {{opracowanie
-Gdy wszyscy witają się z Ayą i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+[[hopkins|Hopkins]] obiecuje, że spiszą się na medal. Aya obiecuje mniej: „Postaram się, jak umiem~”. Oboje słyszą, że mają pomóc w nagłych sytuacjach. Tylko Dante słyszy [[slowko-na-stronie|zastrzeżenie przewodnika]].
 }}
 
 {{opracowanie

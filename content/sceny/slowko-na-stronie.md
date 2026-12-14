@@ -18,6 +18,26 @@ sekcje_analizy:
   - "Nie polegać → Wykorzystywać, nie polegać"
   - "Jedyny rozmówca → Szczęścia w boju"
 tagi: [fikserzy, l-corp, loch]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rozdzielono miejsce w hierarchii i ocenę przewodnika. Skalę podają późniejsze zapiski."
+    poprzednio: |
+      Vergilius uprzedza: „to Fikserzy 8. stopnia”. Dante nie wie, co to znaczy, więc Vergilius wyjaśnia: „…Czyli popychadła z samego dołu” ([[fikserzy|Fikserzy]]). Stopień Fiksera mówi więc o jego pozycji, a ósmy jest najniższy albo jednym z najniższych. Etap wcześniej Vergilius zapewniał, że ci Fikserzy „mają doświadczenie” i „poradzą sobie w nagłych sytuacjach”. Faust mówiła o nich: „Doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Teraz, gdy nikt nie słucha, Vergilius ocenia ich zupełnie inaczej. [[ishmael|Ishmael]] mówiła, że „zalatuje od nich marną pensyjką”, a jej słowa pasują do popychadeł lepiej niż marzenia [[don-quixote|Don Quixote]] o szlachetnych bohaterach ([[pierwszy-loch|Pierwszy loch]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Nie polegać na kimś to nie to samo co podejrzewać zdradę. Stopień nie dowodzi nieuczciwości."
+    pewnosc_poprzedniego: 50
+    pewnosc: 55
+    poprzednio: |
+      Vergilius sam „załatwił” przewodników, a potem ostrzega przed nimi Dantego. Może po prostu tak postępuje się z Fikserami najniższego stopnia: są potrzebni, bo znają filie, ale nie są godni zaufania, bo pracują za marną pensyjkę i dla kogoś innego. Może też wiedzieć o nich coś, czego nie mówi. Ishmael podejrzewała etap wcześniej, że Vergilius ma „coś jeszcze w zanadrzu” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Opowieść tego nie rozstrzyga.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Zaimek wskazuje na nowo przybyłych, choć stopień i biuro łączą całą trójkę."
+    pewnosc_poprzedniego: 60
+    pewnosc: 40
+    poprzednio: |
+      Vergilius mówi ogólnie o Fikserach 8. stopnia, a nie tylko o Ayi i Hopkinsie. [[yuri|Yuri]] też jest Fikserką 8. stopnia i pochodzi z tego samego biura. Ostrzeżenie padło, gdy wszyscy witali się z nowymi przewodnikami, więc myśli Vergiliusa krążą najpewniej wokół nich. Słowa „wykorzystywać, ale nie polegać” pasują jednak do całej trójki przewodników. Vergilius nie wyłączył z nich Yuri.
 utworzono: 2026-11-29
 ---
 
@@ -75,11 +95,11 @@ Vergilius uśmiechnął się krzywo, poklepał mnie po ramieniu i powoli ruszył
 {{opracowanie
 ### Popychadła z samego dołu
 
-Vergilius uprzedza: „to Fikserzy 8. stopnia”. Dante nie wie, co to znaczy, więc Vergilius wyjaśnia: „…Czyli popychadła z samego dołu” ([[fikserzy|Fikserzy]]). Stopień Fiksera mówi więc o jego pozycji, a ósmy jest najniższy albo jednym z najniższych. Etap wcześniej Vergilius zapewniał, że ci Fikserzy „mają doświadczenie” i „poradzą sobie w nagłych sytuacjach”. Faust mówiła o nich: „Doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Teraz, gdy nikt nie słucha, Vergilius ocenia ich zupełnie inaczej. [[ishmael|Ishmael]] mówiła, że „zalatuje od nich marną pensyjką”, a jej słowa pasują do popychadeł lepiej niż marzenia [[don-quixote|Don Quixote]] o szlachetnych bohaterach ([[pierwszy-loch|Pierwszy loch]]).
+Przy całej załodze [[vergilius|Vergilius]] zachwala doświadczenie Ayi i Hopkinsa. Sam na sam z Dantem nazywa ich „popychadłami z samego dołu”. Nie cofa tego, co mówił o znajomości filii. Ostrzega, żeby na nich nie polegać. Dopiero z [[fikserzy|zapisków Kierownika]] dowiadujemy się, że ósmy stopień jest przedostatni.
 }}
 
-{{model pewnosc=60 pytanie="Czy ostrzeżenie Vergiliusa dotyczy także Yuri?"
-Vergilius mówi ogólnie o Fikserach 8. stopnia, a nie tylko o Ayi i Hopkinsie. [[yuri|Yuri]] też jest Fikserką 8. stopnia i pochodzi z tego samego biura. Ostrzeżenie padło, gdy wszyscy witali się z nowymi przewodnikami, więc myśli Vergiliusa krążą najpewniej wokół nich. Słowa „wykorzystywać, ale nie polegać” pasują jednak do całej trójki przewodników. Vergilius nie wyłączył z nich Yuri.
+{{model pewnosc=40 pytanie="Czy ostrzeżenie Vergiliusa dotyczy także Yuri?"
+[[yuri|Yuri]] jest z tego samego biura i ma ten sam stopień. Ale [[wycieczka-krajoznawcza|przed chwilą]] Vergilius oddzielił jej zadanie od roli pozostałych dwojga. To ona poprowadzi grupę od schodów. Teraz odwołuje Dantego na bok, kiedy wszyscy witają się z nowymi. Mógł mieć na myśli tylko Ayę i Hopkinsa.
 }}
 
 {{opracowanie
@@ -88,8 +108,8 @@ Vergilius mówi ogólnie o Fikserach 8. stopnia, a nie tylko o Ayi i Hopkinsie. 
 „Proszę ich wykorzystywać, ale nie polegać na nich”. Dante przekłada to na własne słowa: „Chcesz powiedzieć, że nie można im ufać”, i kiwa głową, że rozumie. Vergilius sam przedstawił Fikserów jako przewodników, „Specjalnie” ich załatwił i kazał Grzesznikom: „spiszcie się”. Teraz każe Dantemu ich używać, ale nie liczyć na nich. Przewodnik to dla niego narzędzie.
 }}
 
-{{model pewnosc=50 pytanie="Dlaczego Vergilius sprowadził Fikserów, którym każe nie ufać?"
-Vergilius sam „załatwił” przewodników, a potem ostrzega przed nimi Dantego. Może po prostu tak postępuje się z Fikserami najniższego stopnia: są potrzebni, bo znają filie, ale nie są godni zaufania, bo pracują za marną pensyjkę i dla kogoś innego. Może też wiedzieć o nich coś, czego nie mówi. Ishmael podejrzewała etap wcześniej, że Vergilius ma „coś jeszcze w zanadrzu” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Opowieść tego nie rozstrzyga.
+{{model pewnosc=55 pytanie="Czy Vergilius chce, żeby Dante sam podejmował decyzje mimo obecności Fikserów?"
+[[wycieczka-krajoznawcza|Przed filią]] przewodnik mówi, że przydadzą się w nagłych sytuacjach. Może nie chce, żeby Dante pomylił pomoc z przejęciem odpowiedzialności. To Kierownik będzie musiał decydować, co robić, gdy zawiodą. Ostrzeżenie pada przed zdradą Hopkinsa, ale Vergilius nie wskazuje go imiennie.
 }}
 
 {{opracowanie

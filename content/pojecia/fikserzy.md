@@ -8,6 +8,16 @@ tagi: [fikserzy, miasto]
 frakcje: [biuro-hak]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Pióro w biurze"
+    zmiana: "Hopkins mówi za siebie, nie przedstawia decyzji biura o podziale sprzętu."
+    poprzednio: |
+      W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szczerze mówiąc, to cud, że w ogóle przyjęli cię do naszego biura”. Biuro kupiło „pewien drogi sprzęt”, maski przeciwgazowe, ale nie dla niej. Yuri wie, że „bez żadnych znajomości trudno, żeby biuro mnie doceniło”. Na zarzut tchórzostwa Hopkins odpowiada: „Fikser i tchórzostwo? Nie gadaj bzdur” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Fikser, który ucieka, by przeżyć, nie jest dla niego tchórzem. Vergilius radził, by Fikserów 8. stopnia „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Popychadła z samego dołu"
+    zmiana: "W zapiskach 118 najniższy stopień to dziewiąty, nie ósmy."
+    poprzednio: |
+      W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystkich. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]). Stopień mówi więc o pozycji Fiksera, a ósmy leży na samym dole. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają właśnie ten stopień. Obraz Fikserów jako obrońców Miasta, który maluje [[don-quixote|Don Quixote]], oddala się jeszcze bardziej. Bliższe prawdy są słowa [[ishmael|Ishmael]], że „zalatuje od nich marną pensyjką”.
+  - data: "2026-12-12 23:59"
     fragment: Licencja, stopnie i osiągnięcia
     zmiana: Don Quixote używa tytułu wprost. Dante zastrzega niepewność przy opisie hierarchii, nie przytaczając zasad nadawania barw.
     pewnosc_poprzedniego: 95
@@ -54,7 +64,7 @@ Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]]
 ## Popychadła z samego dołu
 
 {{opracowanie
-W cztery oczy [[vergilius|Vergilius]] ocenia Fikserów inaczej niż przy wszystkich. Fikserzy 8. stopnia to według niego „popychadła z samego dołu”, których należy „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]). Stopień mówi więc o pozycji Fiksera, a ósmy leży na samym dole. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają właśnie ten stopień. Obraz Fikserów jako obrońców Miasta, który maluje [[don-quixote|Don Quixote]], oddala się jeszcze bardziej. Bliższe prawdy są słowa [[ishmael|Ishmael]], że „zalatuje od nich marną pensyjką”.
+W [[slowko-na-stronie|rozmowie z Dantem]] Vergilius mówi o „popychadłach z samego dołu”. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają ósmy stopień, choć w zapiskach Kierownika poniżej ósmego jest jeszcze dziewiąty. Więcej niż o samej skali ta uwaga mówi o tym, ile zaufania przewodnik radzi w nich pokładać.
 }}
 
 ## Pióro w biurze
@@ -64,7 +74,7 @@ W filii widać, jak wygląda biuro Yuri od środka. [[hopkins|Hopkins]] pyta ją
 }}
 
 {{opracowanie
-W trującym gazie Hopkins pokazuje, ile znaczy Yuri w biurze. Mówi jej: „Szczerze mówiąc, to cud, że w ogóle przyjęli cię do naszego biura”. Biuro kupiło „pewien drogi sprzęt”, maski przeciwgazowe, ale nie dla niej. Yuri wie, że „bez żadnych znajomości trudno, żeby biuro mnie doceniło”. Na zarzut tchórzostwa Hopkins odpowiada: „Fikser i tchórzostwo? Nie gadaj bzdur” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Fikser, który ucieka, by przeżyć, nie jest dla niego tchórzem. Vergilius radził, by Fikserów 8. stopnia „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+W [[trzeba-dalej-zyc|trującym gazie]] Hopkins nazywa Yuri balastem. Gdyby ją uprzedził o zagrożeniu, zużyłaby drogi sprzęt. Sam przy tym wspomina, że Aya chciała się nią opiekować. Ten sam stopień, to samo biuro, a jak różnie traktowali koleżankę.
 }}
 
 ## Gorączka w ruinach i Barwny Fikser

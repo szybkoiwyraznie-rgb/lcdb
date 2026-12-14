@@ -15,6 +15,16 @@ tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Inkwizytorzy kwestionują zdolność płaczu i chcą sprawdzić pochodzenie gruczołów."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] reaguje inaczej niż ktokolwiek inny w wyprawie. Gdy Inkwizytorzy chcą wyłupić oko torturowanej protezie, żeby sprawdzić, czy potrafi płakać, przerywa to jednym „…Hop-siup!”, a potem wzrusza ramionami: „No co? Też chciałam raz się wykazać”. Scena nie komentuje tego ani słowem, a Rodion nie tłumaczy się z niczego — ani przed sobą, ani przed [[dante|Dantem]] ([[nagel-und-hammer|Nagel und Hammer]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Słowa pocieszenia padają w trakcie opowieści o domu, a nie bezpośrednio po groźbie."
+    poprzednio: |
+      W [[pozoga-2|Pożodze 2]] to Rodion zostaje przy Sinclairze, gdy reszta nie wie, co zrobić. „Tylko Rodion w milczeniu poklepywała go po plecach”, a kiedy chłopiec mówi „Ja… wszystkich… pozabijam…”, ona odpowiada: „Dobra, Młody. Wystarczy, już dobrze…”. Nie ma tu ani jednego zdania o tym, co czuje — tylko gest i krótka reprymenda, która brzmi jak coś, co mówiła już wiele razy ([[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Rodion pokazuje róg naklejki. Pusty nadgarstek i blef nie oznaczają, że nigdy jej nie miała."
     poprzednio: |
       Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.” Na zejście niżej kwituje z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
@@ -174,6 +184,14 @@ Zna porządek [[gniazda|Gniazd]] z własnej strony szyby. Na punkcie kontrolnym 
 W etapie 3-6 komentuje bezsensowną walkę jednym zdaniem, które zna z Zaułków: „Nie myślałam tylko, że ten bezsens będzie widać tak na bieżąco~” Jej własna Tożsamość z Lustra idzie tymczasem w przeciwną stronę — [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to Rodion, która w [[dzierzaca|Dzierżącej]] znalazła ukojenie, a w ludziach z Zaułków heretyków do oczyszczenia ([[pociski-hp|Pociski HP]]; [[tozsamosci|Tożsamości]]).
 }}
 
+{{opracowanie
+W [[pozoga-2|Calw]] Rodion najpierw pyta, czy nie rozdzielić Don i [[sinclair|Sinclaira]]. Kiedy chłopiec opowiada o Młotach w rodzinnym miasteczku, próbuje mu przerwać. Sinclair mówi dalej, o tym, co ma nadzieję zobaczyć po przebudzeniu. Rodion już nic nie mówi. Poklepuje go po plecach.
+}}
+
+{{opracowanie
+W [[filia-k-02|filii]] Inkwizytorzy zarzucają więźniowi, że nie uronił ani łzy. Kiedy zapewnia, że umie płakać, chcą sprawdzić, czy ma żywe gruczoły łzowe. Rodion przerywa im, zanim zdążą to zrobić. „No co? Też chciałam raz się wykazać.”
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -219,6 +237,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 ## Relacje
 
 {{opracowanie
+**[[sonya|Sonya]].** Przy stole potrafi go pokonać. Trudniej wydobyć z niego odpowiedź. Kiedy [[wyznanie-rodion|pyta, czy przewidział]], że sama chwyci za siekierę, Sonya milczy, a potem mówi o Znaku. Jej wystarcza wspomnienie innego stołu, zawalonego książkami. Przy nim też mówił o lepszym świecie, a sąsiedzi nadal głodowali.
+}}
+
+{{opracowanie
 **[[gregor|Gregor]].** „Greg, za blisko się ze sobą trzymaliśmy. Dzisiaj postawmy między nami mur.” Tym murem jest [[dwie-druzyny|wybór kucharza]]. Rodion już się opowiedziała za Ryōshū i próbuje jeszcze przeciągnąć na jej stronę Ishmael. W [[smrod-z-podziemi|filii]] trudniej jej było wyczuć granicę żartu. Słyszała, że Gregor nie chce oglądać martwego robaka, a i tak mu go pokazała.
 }}
 
@@ -246,12 +268,4 @@ Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiod
 
 {{model
 Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem. Konfesjonał dopowiada resztę: siekiera i lichwiarka, pytanie „W końcu ktoś musiał to zrobić. Nie?” i wieża trupów jako cena zbrodni — pierwowzór przestał być tylko imieniem, biedą i myślą o pieniądzach ([[wyznanie-rodion|Wyznanie Rodion]]).
-}}
-
-{{opracowanie
-W [[pozoga-2|Pożodze 2]] to Rodion zostaje przy Sinclairze, gdy reszta nie wie, co zrobić. „Tylko Rodion w milczeniu poklepywała go po plecach”, a kiedy chłopiec mówi „Ja… wszystkich… pozabijam…”, ona odpowiada: „Dobra, Młody. Wystarczy, już dobrze…”. Nie ma tu ani jednego zdania o tym, co czuje — tylko gest i krótka reprymenda, która brzmi jak coś, co mówiła już wiele razy ([[sinclair|Sinclair]]).
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] reaguje inaczej niż ktokolwiek inny w wyprawie. Gdy Inkwizytorzy chcą wyłupić oko torturowanej protezie, żeby sprawdzić, czy potrafi płakać, przerywa to jednym „…Hop-siup!”, a potem wzrusza ramionami: „No co? Też chciałam raz się wykazać”. Scena nie komentuje tego ani słowem, a Rodion nie tłumaczy się z niczego — ani przed sobą, ani przed [[dante|Dantem]] ([[nagel-und-hammer|Nagel und Hammer]]).
 }}

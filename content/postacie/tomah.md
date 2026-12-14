@@ -11,6 +11,11 @@ pojecia: [glebia-jazni]
 tagi: [wojna, g-corp, pamiec]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Tytuł kierownika nie ustala bezpośredniej podległości ani awansu Tomaha."
+    poprzednio: |
+      **[[gregor|Gregor]].** Jego dawny kierownik. Tomah salutuje mu i chce go widzieć na czele, „ze sztandarem G Corp.”. Gregor mówi do niego: „…Ty.”, a potem niemal go odpycha. Gregor pyta: „Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?”. Pamięta go chyba na wyższym stanowisku niż to, które Tomah zajmuje we wspomnieniu ([[moje-wspomnienia|Moje wspomnienia]]).
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Nie można ustalić autentyczności historycznego Tomaha na podstawie trzech odsłon Głębi."
     pewnosc_poprzedniego: 55
@@ -53,7 +58,7 @@ Za pierwszym razem Tomah ratuje ludzi, za drugim chce odesłać Gregora na czoł
 ## Relacje
 
 {{opracowanie
-**[[gregor|Gregor]].** Jego dawny kierownik. Tomah salutuje mu i chce go widzieć na czele, „ze sztandarem G Corp.”. Gregor mówi do niego: „…Ty.”, a potem niemal go odpycha. Gregor pyta: „Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?”. Pamięta go chyba na wyższym stanowisku niż to, które Tomah zajmuje we wspomnieniu ([[moje-wspomnienia|Moje wspomnienia]]).
+**[[gregor|Gregor]].** Rozpoznaje w nim kierownika i salutuje. Gregorowi trudniej ustalić, kogo ma przed sobą. „Ty jesteś zastępcą kier… nie, szeregowym pracownikiem?” Tomah podaje stanowisko i dział. Nie mówi, komu podlegał ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
 {{opracowanie

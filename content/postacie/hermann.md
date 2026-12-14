@@ -10,6 +10,18 @@ tagi: [g-corp, galaz, wrog]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Usunięto podwójną kropkę po nazwie firmy."
+    poprzednio: |
+      W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp.]]. [[sonya|Sonya]] nie przynosi Gałęzi i spodziewa się nagany. Hermann odpowiada: „Od besztania Gałąź nie wyrośnie, prawda?”. Sama też czegoś się dowiedziała. Brała Rodion za świętą, a po rozmowie nazywa ją marzycielką i zamierza to uwzględnić przy kolejnej decyzji.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Niepodpisany głos nie może służyć za wypowiedź Hermann. Własne słowa świadczą o wiedzy, ale nie datują jej zdobycia."
+    pewnosc_poprzedniego: 40
+    pewnosc: 40
+    poprzednio: |
+      Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głosy „???” — „Szukaliście Gałęzi?” i „Okazja, po którą nikt nie sięgnął, po prostu przepada.”. Opowieść nie przypisuje ich żadnej postaci. Hermann przyszła po gałąź i przemawia z góry: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Jeśli jej grupa śledziła poczynania Limbus Company, zjawili się w filii nie przypadkiem. Przeciw: mogła ocenić sytuację dopiero wtedy, gdy zastała Grzeszników przed fałszywym jabłkiem.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Podpis odróżnia obecną przynależność od dawnego stanowiska. Hermann sama zmienia ocenę Rodion."
     poprzednio: |
       Finał Canto II pokazuje ją tam, gdzie Grzeszników nie ma: „Gdzieś w Zaułkach” przyjmuje meldunek [[sonya|Sonyi]] z rozbitą robotą o [[jurodiwi|Jurodiwych]]. Ocena brzmi jak raport: „Imponujące. Jurodiwy. Mało, że do szczętu wymiotłeś tylu wrogów… to jeszcze spaliłeś wszystkie te pieniądze.” — a za chybioną metodę nie ma besztania: „Od besztania Gałąź nie wyrośnie, prawda?”. Jedyną pochwałę, jaką ma w zanadrzu, odmierza warunkowo: „Gdybyś jeszcze przyniósł Złotą Gałąź, to bym cię nawet pochwaliła.”. O Rodion mówi tak, jak mierzy wszystko inne: „A myślałam, że to jakaś święta, której nie zachwieje nic z zewnątrz… a to taka sama marzycielka jak ty, co?” — i każe to uwzględnić przy „decydowaniu, co dalej”. Stawkę nazywa na koniec: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[zlote-galezie|Złota Gałąź]]).
@@ -77,16 +89,20 @@ W Głębi Gregora słyszymy tytuł dyrektorki. Przed izolatką słyszymy „synu
 }}
 
 {{model pewnosc=40 pytanie="Czy wyprawa Hermann dowiedziała się o Grzesznikach, zanim ich zobaczyła?"
-Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głosy „???” — „Szukaliście Gałęzi?” i „Okazja, po którą nikt nie sięgnął, po prostu przepada.”. Opowieść nie przypisuje ich żadnej postaci. Hermann przyszła po gałąź i przemawia z góry: „Zatrzymać się na samym końcu, z owocem w zasięgu ręki. Doprawdy godne pożałowania.”. Jeśli jej grupa śledziła poczynania Limbus Company, zjawili się w filii nie przypadkiem. Przeciw: mogła ocenić sytuację dopiero wtedy, gdy zastała Grzeszników przed fałszywym jabłkiem.
+[[prezent-dla-syna|Przy izolatce]] Hermann już wie, że Grzesznicy potrafią znajdować Gałęzie i że można ich zabijać wielokrotnie. Mogła więc wcześniej zbierać o nich wiadomości. Ale pierwsze głosy dobiegają spoza pola widzenia Dantego. Nie wiemy, jak długo grupa obserwowała walkę ani kto pierwszy zapytał o Gałąź.
 }}
 
 ### Canto II
 
 {{opracowanie
-W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp.]]. [[sonya|Sonya]] nie przynosi Gałęzi i spodziewa się nagany. Hermann odpowiada: „Od besztania Gałąź nie wyrośnie, prawda?”. Sama też czegoś się dowiedziała. Brała Rodion za świętą, a po rozmowie nazywa ją marzycielką i zamierza to uwzględnić przy kolejnej decyzji.
+W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp.]] [[sonya|Sonya]] nie przynosi Gałęzi i spodziewa się nagany. Hermann odpowiada: „Od besztania Gałąź nie wyrośnie, prawda?”. Sama też czegoś się dowiedziała. Brała Rodion za świętą, a po rozmowie nazywa ją marzycielką i zamierza to uwzględnić przy kolejnej decyzji.
 }}
 
 ## Relacje
+
+{{opracowanie
+**[[sonya|Sonya]].** Pyta o brakującą Gałąź, ale zamiast nagany wysłuchuje jego oceny Rodion. [[gdzies-w-zauolkach|Sonya przypomina jej]], że to ona podsunęła mu metodę, która zawiodła.
+}}
 
 {{opracowanie
 **[[gregor|Gregor]].** Nazywa go „synu” i mówi o prezencie, którego „nie dała mu po to, żeby skończył w takim stanie”. Tomah twierdził, że to ona operowała Gregora. Gregor odpowiada, że nigdy o to nie prosił.

@@ -21,6 +21,14 @@ sekcje_analizy:
   - "Pięć nowych twarzy → Fikserka i reszta szeregu"
   - "Przeprosiny i geniusz → Outis i Faust"
 tagi: [grzesznicy, autobus, pamiec]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Porównanie stylu nie zastępuje podpisu przy pierwszej kwestii."
+    pewnosc_poprzedniego: 70
+    pewnosc: 70
+    poprzednio: |
+      Kwestia jest podpisana tylko „???”, ale jej archaiczny styl („tyś jest”, „Jakżem długo na ciebie czekała”) i żeńska forma pasują wyłącznie do Don Quixote, która chwilę później mówi tym samym tonem („Jam jest Don Quixote!”, „kto zacz”). Podobnie „Ej, koleś, komu opyliłeś łeb?” powtarza potem niemal dosłownie Gregor. Zapis nie przypisuje jednak tych kwestii wprost.
 utworzono: 2026-11-27
 ---
 
@@ -238,7 +246,7 @@ W lesie walczyło siedmioro, w autobusie jest dwanaścioro. Pięcioro Dante pozn
 }}
 
 {{model pewnosc=70 pytanie="Czy głos, który woła „Jakżem długo na ciebie czekała!”, należał do Don Quixote?"
-Kwestia jest podpisana tylko „???”, ale jej archaiczny styl („tyś jest”, „Jakżem długo na ciebie czekała”) i żeńska forma pasują wyłącznie do Don Quixote, która chwilę później mówi tym samym tonem („Jam jest Don Quixote!”, „kto zacz”). Podobnie „Ej, koleś, komu opyliłeś łeb?” powtarza potem niemal dosłownie Gregor. Zapis nie przypisuje jednak tych kwestii wprost.
+„Tyś jest” i „Jakżem długo na ciebie czekała!” brzmią podobnie do późniejszych słów [[don-quixote|Don Quixote]]: „Jam jest Don Quixote!” i „Pytasz, kto zacz Fikser?”. Także Gregor powtarza później pytanie o sprzedaną głowę. To podpowiedzi, jak rozpoznać głosy, zanim padną imiona.
 }}
 
 ## Nawiązania literackie i kulturowe

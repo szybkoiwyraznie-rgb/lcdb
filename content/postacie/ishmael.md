@@ -14,6 +14,11 @@ konteksty: [moby-dick]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przywrócono zastrzeżenie Ishmael zamiast pewnej diagnozy."
+    poprzednio: |
+      W [[korozja-ego|Korozji E.G.O]] przyznaje rzecz, której nie mówiła wcześniej nigdy: korozja jej się zdarzała. „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Mówi to spokojnie, jak o rzeczy znanej, i to właśnie ten spokój jest najdziwniejszy — w lochu pełnym ludzi, którzy dali się zjeść własnemu E.G.O, Ishmael opowiada o tym jak o zmęczeniu ([[ego|E.G.O]]).
+  - data: "2026-12-12 23:59"
     fragment: "Portret"
     zmiana: "Rozdzielono wiedzę o Skrzydle i doświadczenie ze statku bez oceniania reszty grupy."
     poprzednio: |
@@ -244,6 +249,10 @@ W etapie 3-10 tłumaczy Grzesznikom, czym różni się Gniazdo od Zaułków: „
 W etapie 3-16 Ishmael przejmuje planowanie po walce: „Jeśli będziemy się poruszać po cichu, przemkniemy niezauważeni przez pozostałych Inkwizytorów.” To zdanie stawia ją w roli tej, która wie, jak przejść przez miasto pełne Młotów — tak samo jak wtedy, gdy pierwsza rozpoznawała ruiny filii ([[odwaga|Odwaga]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
+{{opracowanie
+Po emblematach rozpoznaje w spotkanych istotach ludzi Inkwizycji. Kiedy mowa o [[korozja-ego|korozji]], przypomina sobie własne doświadczenie z walki: „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Nie jest pewna, czy to było to samo.
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -320,8 +329,4 @@ Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwi
 
 {{model
 Ishmael przedstawia się w autobusie niemal tym samym zdaniem: „Mówcie mi Ishmael”. Uwaga akt, że „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie”, przywołuje rejs, o którym opowiada narrator Melville’a.
-}}
-
-{{opracowanie
-W [[korozja-ego|Korozji E.G.O]] przyznaje rzecz, której nie mówiła wcześniej nigdy: korozja jej się zdarzała. „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Mówi to spokojnie, jak o rzeczy znanej, i to właśnie ten spokój jest najdziwniejszy — w lochu pełnym ludzi, którzy dali się zjeść własnemu E.G.O, Ishmael opowiada o tym jak o zmęczeniu ([[ego|E.G.O]]).
 }}

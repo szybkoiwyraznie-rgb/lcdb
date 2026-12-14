@@ -20,6 +20,13 @@ sekcje_analizy:
   - "Rozruch i jazda → Hybryda"
 tagi: [autobus, glod, enkefalina, zaulki]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Meursault komentuje światła w drugiej zasadzie. Rozpoznanie zamiaru zasadzki nie dowodzi znajomości silnika."
+    pewnosc_poprzedniego: 60
+    pewnosc: 60
+    poprzednio: |
+      Nikt z Grzeszników nie dziwi się wyjaśnieniom Faust. Rodion zazdrości autobusowi posiłku, Outis kieruje karmieniem, Meursault już w etapie „Pora tańca” wiedział, że zasadzka to „zamiar”, a Charon od początku mówiła o głodzie Mefiego. Tylko Sinclair głośno się niepokoił, a Ishmael wie o Enkefalinie tyle, ile „słyszała”, i dopytuje. Najprościej przyjąć, że przynajmniej część Grzeszników jeździ tym autobusem dość długo, by znać jego zwyczaje, a nowy jest tu tylko Dante. Opowieść nie mówi jednak, od kiedy Grzesznicy są w autobusie.
   - data: "2026-11-28 23:30"
     fragment: Analiza
     zmiana: Etap 1-5 wyjaśnia, że filie, o których mówiła Faust, to dawne filie Lobotomy Corporation.
@@ -109,8 +116,8 @@ Mephistopheles potrafi jednak wydobyć Enkefalinę „z ciała siłą”. Dante 
 Faust uprzedza kolejne pytanie Dantego: „To czemu nie karmić go samymi tymi częściami?”. Odpowiada, że „krew i mięśnie również nadają się na paliwo”. Enkefalina jest potrzebna „do rozruchu i ciągu”, a pozostała „materia biologiczna” do „jazdy ze stałą prędkością”. Dzięki temu Enkefalinę można zużywać „możliwie najwolniej”. [[yi-sang|Yi Sang]] podsumowuje: „Hybryda, rzekłbym”. Mephistopheles nie marnuje więc niczego z ciała: mózg i rdzeń dają energię rzadką i cenną, a reszta zwykłe paliwo. Faust mówi jeszcze, że „większość paliwa będziemy pozyskiwać z filii” i że nie zawsze da się je uzupełniać w ten sposób. Dante jednak przestaje słuchać („Niewiele z tego wchodziło mi do głowy”), a w tym etapie opowieść nie mówi, o jakie filie chodzi. Wyjaśnia to dopiero następny etap: „Udajemy się do dawnych filii Lobotomy Corporation… czyli dawnego L Corp.” ([[pierwszy-loch|Pierwszy loch]]). Faust kwituje swoją pracę słowami „Dla Faust nic nie jest trudem”. Mówi o sobie w trzeciej osobie, jak wtedy, gdy nazwała autobus „opus magnum, w które Faust włożyła serce i duszę”. [[gregor|Gregor]] odpowiada za wszystkich: „Bo to my tu harujemy…”. Zaraz potem woła do Dantego „Szefie!”, bo nadchodzi kolejna banda.
 }}
 
-{{model pewnosc=60 pytanie="Czy Grzesznicy wiedzieli, czym karmi się Mephistopheles, zanim Dante zapytał?"
-Nikt z Grzeszników nie dziwi się wyjaśnieniom Faust. Rodion zazdrości autobusowi posiłku, Outis kieruje karmieniem, Meursault już w etapie „Pora tańca” wiedział, że zasadzka to „zamiar”, a Charon od początku mówiła o głodzie Mefiego. Tylko Sinclair głośno się niepokoił, a Ishmael wie o Enkefalinie tyle, ile „słyszała”, i dopytuje. Najprościej przyjąć, że przynajmniej część Grzeszników jeździ tym autobusem dość długo, by znać jego zwyczaje, a nowy jest tu tylko Dante. Opowieść nie mówi jednak, od kiedy Grzesznicy są w autobusie.
+{{model pewnosc=60 pytanie="Czy część załogi już przed zasadzką wiedziała, co zjada autobus?"
+[[zasada-druga|Meursault]] rozumie, po co zostawić włączone światła. Rodion zazdrości autobusowi posiłku, zanim Dante spyta o krew i białko. Przynajmniej część załogi mogła wiedzieć wcześniej, co trafia do paszczy. Ale pytanie o to, z czego właściwie autobus czerpie energię, zadaje dopiero Dante. Yi Sang nazywa napęd hybrydą już po wyjaśnieniu Faust.
 }}
 
 ## Nawiązania literackie i kulturowe

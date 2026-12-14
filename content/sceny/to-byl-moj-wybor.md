@@ -18,6 +18,14 @@ sekcje_analizy:
   - "Mefi je → Paszcza"
   - "Pod przymusem → To był mój wybór"
 tagi: [autobus, glod, wybor, zaulki]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Późniejsze oskarżenie Kromer nie jest wyznaniem Sinclaira. Rozdzielono wybór i cenę pracy."
+    pewnosc_poprzedniego: 60
+    pewnosc: 50
+    poprzednio: |
+      Słowa Sinclaira mówią o wyborze, a wszystko wokół nich mówi o wątpliwościach. Spuszcza głowę, jakby trafiono w „czuły punkt”. Zamienia stwierdzenie w pytanie („Do wszystkiego się przyzwyczaję… prawda?”), a Dante ma wrażenie, że Sinclair powtarza to sobie „albo komuś innemu”. W autobusie przedstawiał się jako ktoś, dla kogo to „pierwsza praca w korporacji” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Najprostsze odczytanie jest takie, że Sinclair wybrał tę pracę, nie wiedząc, z czym się wiąże, a teraz próbuje się z tym pogodzić. Nie wiadomo jednak, dlaczego ją wybrał ani kim jest ten ktoś inny, do którego mogą być skierowane jego słowa.
 utworzono: 2026-11-28
 ---
 
@@ -87,6 +95,6 @@ Sinclair odpowiada inaczej, niż Dante się spodziewał: „Tak, ma pan rację. 
 [[don-quixote|Don Quixote]] przerywa rozmowę: „I bez zatrudnienia bym to uczyniła!”. Dla niej walka z niegodziwcami jest powołaniem, a nie pracą. Nie mówi przy tym ani słowa o tym, co autobus robi z pokonanymi. Zaraz potem dostrzega, że „znów nadciąga zgraja”, i etap przechodzi w kolejną walkę.
 }}
 
-{{model pewnosc=60 pytanie="Czy Sinclair żałuje wyboru, do którego się przyznaje?"
-Słowa Sinclaira mówią o wyborze, a wszystko wokół nich mówi o wątpliwościach. Spuszcza głowę, jakby trafiono w „czuły punkt”. Zamienia stwierdzenie w pytanie („Do wszystkiego się przyzwyczaję… prawda?”), a Dante ma wrażenie, że Sinclair powtarza to sobie „albo komuś innemu”. W autobusie przedstawiał się jako ktoś, dla kogo to „pierwsza praca w korporacji” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Najprostsze odczytanie jest takie, że Sinclair wybrał tę pracę, nie wiedząc, z czym się wiąże, a teraz próbuje się z tym pogodzić. Nie wiadomo jednak, dlaczego ją wybrał ani kim jest ten ktoś inny, do którego mogą być skierowane jego słowa.
+{{model pewnosc=50 pytanie="Czy Sinclair żałuje wyboru, do którego się przyznaje?"
+Sinclair spuszcza głowę i pyta, czy się przyzwyczai. Może żałuje, że się zgodził. W [[odwaga|Calw]] nadal boi się tego, co ich czeka, a mimo to sam idzie przodem. Dopiero [[uraz-kromer|Kromer]] mówi mu, że chciał wszystko rzucić. To jej słowa, nie jego.
 }}

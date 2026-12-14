@@ -12,6 +12,12 @@ watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 konteksty: [obraz-piekla]
 pojecia: [ego]
 tagi: [grzesznicy]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Zamiast samego kontrastu przy karmieniu autobusu pokazano, jak rozmawiają."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** Stoją obok siebie przy karmieniu autobusu: ona z zadowoleniem, on z niepokojem — dwa skrajne sposoby patrzenia na to samo.
 utworzono: 2026-11-27
 ---
 
@@ -188,7 +194,7 @@ Pyta o latającą maszynę, która od dawna działa jej na nerwy. Gdy dron filmu
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** Stoją obok siebie przy karmieniu autobusu: ona z zadowoleniem, on z niepokojem — dwa skrajne sposoby patrzenia na to samo.
+**[[sinclair|Sinclair]].** W [[dwie-druzyny|kuchni]] rzuca mu „Z.P.N.B.”. Sinclair rozwija skrót, jeszcze pytająco. Kiedy później Ryōshū ucisza Dantego samym [[pogrzeb-w-ustach|„M.Z.”]], Sinclair już bez wahania tłumaczy jej słowa Kierownikowi.
 }}
 
 ## Pierwowzór

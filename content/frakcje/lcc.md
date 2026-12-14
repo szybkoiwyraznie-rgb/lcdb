@@ -10,6 +10,21 @@ watki: [skarb-u-kresu-piekla, kamery-w-gniezdzie]
 tagi: [lcc, limbus-company, canto-ii]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Canto III"
+    zmiana: "Oddzielono reakcje świadków od rozkazu, którego nie słyszymy."
+    poprzednio: |
+      Na dziedzińcu posiadłości Sinclairów Effie leży „ledwie żywy”, z odciętymi kończynami i powykręcanymi protezami w ich miejsce; [[faust|Faust]] liczy mu „średnio dwa dni” do zgonu, a [[outis|Outis]] proponuje śmierć bez bólu. Nikt nie mówi „tak” — [[gregor|Gregor]] i [[ishmael|Ishmael]] spuszczają głowy, i to milczenie jest zgodą. Effie umiera na rozkaz, którego nikt nie wypowiedział ([[pozoga|Pożoga]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Canto III"
+    zmiana: "Saude poprawia Faust. Pozdrowienia nie są jej prośbą."
+    poprzednio: |
+      [[saude|Saude]] nie daje się zabrać z filii. Prosi Faust o przekazanie pozdrowień Vergiliusowi. To ostatnia wiadomość, jaką załoga ma dla niego od niej ([[ostatni-strzal|Ostatni strzał]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Canto III"
+    zmiana: "Pierwsze słowa należą do Effiego, a dalszy głos budzi wątpliwość."
+    poprzednio: |
+      O losie obojga pracowników załoga dowiaduje się stopniowo. Najpierw [[effie|Effie]] i [[saude|Saude]] wysiadają z opancerzonego wozu przed punktem kontrolnym K Corp., żeby ostrzec wyprawę o N Corp. Potem Effie znika — jego głos w krótkofalówce brzmi już jak kazanie Inkwizycji („…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[ishmael|Ishmael]] pyta, „czy to w ogóle był ludzki głos” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+  - data: "2026-12-12 23:59"
     fragment: Canto III
     zmiana: Zapiski Dantego potwierdzają śmierć obojga pracowników podczas operacji.
     pewnosc_poprzedniego: 40
@@ -109,11 +124,11 @@ Dante zapisał również, że [[effie|Effie]] i [[saude|Saude]] zginęli podczas
 ## Canto III
 
 {{opracowanie
-O losie obojga pracowników załoga dowiaduje się stopniowo. Najpierw [[effie|Effie]] i [[saude|Saude]] wysiadają z opancerzonego wozu przed punktem kontrolnym K Corp., żeby ostrzec wyprawę o N Corp. Potem Effie znika — jego głos w krótkofalówce brzmi już jak kazanie Inkwizycji („…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[ishmael|Ishmael]] pyta, „czy to w ogóle był ludzki głos” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+Przed [[znana-twarz-na-drodze|punktem kontrolnym]] Effie relacjonuje, co oboje znaleźli w rejestrze, a Saude dopowiada, co to oznacza dla wyprawy. Później z [[wolanie-z-krotkofalowki|krótkofalówki]] słychać głos Effiego i imię Saude. Po słowach o oczyszczeniu [[ishmael|Ishmael]] pyta, czy to wciąż on.
 }}
 
 {{opracowanie
-Na dziedzińcu posiadłości Sinclairów Effie leży „ledwie żywy”, z odciętymi kończynami i powykręcanymi protezami w ich miejsce; [[faust|Faust]] liczy mu „średnio dwa dni” do zgonu, a [[outis|Outis]] proponuje śmierć bez bólu. Nikt nie mówi „tak” — [[gregor|Gregor]] i [[ishmael|Ishmael]] spuszczają głowy, i to milczenie jest zgodą. Effie umiera na rozkaz, którego nikt nie wypowiedział ([[pozoga|Pożoga]]).
+Na [[pozoga|dziedzińcu]] Grzesznicy znajdują ciężko rannego Effiego. Faust mówi o dwóch dniach narastającego bólu. Outis prosi Kierownika o rozkaz. Gregor i Ishmael spuszczają głowy. Po słowach pożegnania słychać tylko szelest kołnierza Outis.
 }}
 
 {{opracowanie
@@ -121,7 +136,7 @@ Saude przeżywa dłużej. W filii pod domem Sinclairów leży ranna i pyta, czy 
 }}
 
 {{opracowanie
-[[saude|Saude]] nie daje się zabrać z filii. Prosi Faust o przekazanie pozdrowień Vergiliusowi. To ostatnia wiadomość, jaką załoga ma dla niego od niej ([[ostatni-strzal|Ostatni strzał]]).
+Kiedy [[saude|Saude]] zostaje w filii, Faust proponuje, że przekaże Vergiliusowi pozdrowienia. „Jakie tam pozdrowienia.” Saude chce, żeby to on [[ostatni-strzal|wpadł się przywitać]]. Nie wiadomo, czy prośba do niego dotarła.
 }}
 
 ## Brak raportu

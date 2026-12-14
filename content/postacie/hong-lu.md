@@ -12,6 +12,12 @@ watki: [kim-sa-przybysze-z-autobusu]
 dzielnice: [zaulki]
 konteksty: [sen-czerwonego-pawilonu]
 tagi: [grzesznicy]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Cichy głos nie zdradza przyczyny kłamstwa. Saude zwraca się do całej grupy."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] pada zdanie, które zmienia bieg sceny. Gdy ranna [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, wszyscy wahają się, co powiedzieć — a „…Tak, żyje” mówi cicho właśnie Hong Lu. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”, a Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”. To jedyne miejsce w Canto III, w którym Hong Lu kłamie, i opowieść nie mówi, czy zrobił to z litości, czy dlatego, że nie umiał inaczej ([[lcc|LCC]]).
 utworzono: 2026-11-27
 ---
 
@@ -110,6 +116,10 @@ W etapie 3-2 pyta Vergiliusa o firmowe zaplecze: „Ach, a może zna pan też te
 W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułować: „Czy pana Dantego naprawdę można uważać za »człowieka«”, bo „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante?”. [[outis|Outis]] oburza się, [[ishmael|Ishmael]] nie chce dyskutować, a on dodaje życzliwie: „Ale mnie się podoba pan Dante taki, jaki jest teraz, z zegarem zamiast głowy.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]).
 }}
 
+{{opracowanie
+Gdy w [[filia-k-02|filii]] [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, Hong Lu jako jedyny odpowiada. „…Tak, żyje.” Reszta milczy. Saude [[ostatni-strzal|wypomni kłamstwo]] całej grupie.
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -151,6 +161,10 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 ## Relacje
 
 {{opracowanie
+**[[jia-huan|Jia Huan]].** Przy [[prezent-dla-syna|Gałęzi]] wita go jak brata. Jia Huan wytyka mu zapach ubrania i żałuje, że rodzina tego nie widzi. Rozmowa kończy się, zanim Hong Lu zdąży opowiedzieć cokolwiek o sobie.
+}}
+
+{{opracowanie
 **[[heathcliff|Heathcliff]].** Pierwsze spięcie w autobusie: beztroska uwaga Hong Lu i gniew Heathcliffa, który ma „uczulenie” na tych, co się wywyższają. To dokładnie ten rodzaj urazy, przed którym ostrzegają akta.
 }}
 
@@ -166,8 +180,4 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 
 {{model
 Hong Lu (紅樓) to *czerwony pawilon* z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] pada zdanie, które zmienia bieg sceny. Gdy ranna [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, wszyscy wahają się, co powiedzieć — a „…Tak, żyje” mówi cicho właśnie Hong Lu. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”, a Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”. To jedyne miejsce w Canto III, w którym Hong Lu kłamie, i opowieść nie mówi, czy zrobił to z litości, czy dlatego, że nie umiał inaczej ([[lcc|LCC]]).
 }}

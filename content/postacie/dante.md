@@ -15,6 +15,16 @@ tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dante zalicza siebie do odpowiedzialnych za kłamstwo. Saude sama mówi, że go nie słyszy."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] widzi coś, czego nie da się odesłać do Inkwizycji jako całości: dwóch ludzi prowadzi „dochodzenie”, czy torturowana proteza potrafi płakać, a potem zgadza się, że „szczery płacz świadczy o człowieczeństwie” i trzeba „odchylić powiekę”. Dante notuje to bez komentarza. Chwilę później staje przed wyborem, którego nie da się dobrze rozstrzygnąć: ranna [[saude|Saude]] pyta o [[effie|Effiego]], a on przyznaje, że nikt „nie mógłby się odważyć” powiedzieć jej prawdy ([[herezja|Herezja]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Spojrzenie poprzedza wyjaśnienie Faust. Jej milczenie nie potwierdza celu rekrutacji."
+    poprzednio: |
+      W [[podziemny-korytarz|Podziemnym korytarzu]] [[sinclair|Sinclair]] mówi mu w twarz, po co Grzesznicy są wożeni — „żeby używać nas jako kompasów, które wskazują Gałęzie” — i pyta „…Przecież o to chodzi, prawda?”. [[faust|Faust]] nie odpowiada, a kiedy Dante patrzy na nią po jej „po prostu nie wolno mi nic powiedzieć”, słyszy „Proszę tak na mnie nie patrzeć”. Po raz pierwszy ktoś nazywa wprost to, czego Dante domyślał się od Canto I ([[zlote-galezie|Złote Gałęzie]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
+  - data: "2026-12-12 23:59"
     fragment: "Relacje"
     zmiana: "W Gnieździe to rozpoznanie Dantego jest dla Faust podstawą odpowiedzi."
     poprzednio: |
@@ -261,6 +271,14 @@ W etapie 3-15 pytanie o własną głowę wraca z cudzych ust. [[hong-lu|Hong Lu]
 W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair]] prosi z góry o wyrozumiałość na własne śmierci, Dante pyta: „Boisz się, Sinclair?” — i sam nie wie, czy powiedział coś nie tak. Chłopiec odpowiada, że przypomniało mu się przyjaciel, który dawno temu zapytał go o to samo, a narrator notuje własną porażkę: „nie zdążyłem zapytać, co w końcu odpowiedział temu przyjacielowi… Sinclair był już daleko przede mną” ([[odwaga|Odwaga]]).
 }}
 
+{{opracowanie
+W [[podziemny-korytarz|podziemnym korytarzu]] [[sinclair|Sinclair]] porównuje się do igły kompasu. Kiedy pyta, czy właśnie po to firma wozi ich ze sobą, Faust zaczyna mówić o budowie tunelu. Dante tylko na nią patrzy. Dopiero wtedy słyszy, że nie wolno jej nic powiedzieć.
+}}
+
+{{opracowanie
+W [[filia-k-02|filii]] [[hong-lu|Hong Lu]] odpowiada Saude za wszystkich. Dante milczy, ale pisze o winie w liczbie mnogiej. Kiedy później [[ostatni-strzal|Saude]] mówi o obietnicy uwolnienia Effiego, Dante próbuje się do niej odezwać. Saude przypomina mu, że nie słyszy jego słów.
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -345,12 +363,4 @@ Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec 
 
 {{kwerenda
 Dante Alighieri (1265–1321) jest autorem i zarazem bohaterem [[boska-komedia|Boskiej komedii]] — wędrowcem, który w pierwszych wersach poematu budzi się zagubiony w ciemnym lesie. {{zrodlo tytul="Dante Alighieri — Wikipedia" adres="https://en.wikipedia.org/wiki/Dante_Alighieri" data="2026-12-01"}}
-}}
-
-{{opracowanie
-W [[podziemny-korytarz|Podziemnym korytarzu]] [[sinclair|Sinclair]] mówi mu w twarz, po co Grzesznicy są wożeni — „żeby używać nas jako kompasów, które wskazują Gałęzie” — i pyta „…Przecież o to chodzi, prawda?”. [[faust|Faust]] nie odpowiada, a kiedy Dante patrzy na nią po jej „po prostu nie wolno mi nic powiedzieć”, słyszy „Proszę tak na mnie nie patrzeć”. Po raz pierwszy ktoś nazywa wprost to, czego Dante domyślał się od Canto I ([[zlote-galezie|Złote Gałęzie]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] widzi coś, czego nie da się odesłać do Inkwizycji jako całości: dwóch ludzi prowadzi „dochodzenie”, czy torturowana proteza potrafi płakać, a potem zgadza się, że „szczery płacz świadczy o człowieczeństwie” i trzeba „odchylić powiekę”. Dante notuje to bez komentarza. Chwilę później staje przed wyborem, którego nie da się dobrze rozstrzygnąć: ranna [[saude|Saude]] pyta o [[effie|Effiego]], a on przyznaje, że nikt „nie mógłby się odważyć” powiedzieć jej prawdy ([[herezja|Herezja]]).
 }}

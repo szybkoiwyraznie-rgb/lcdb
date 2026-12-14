@@ -14,6 +14,11 @@ konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wspomnienie należy do Dantego. Nie ma potrzeby rozstrzygać, czy to pierwszy taki żart."
+    poprzednio: |
+      W [[ostatni-strzal|Ostatnim strzale]] nie ma go w kadrze — jest tylko we wspomnieniu [[dante|Dantego]], który w uścisku [[guido-wytrwaly|Guido]] myśli: „Przypomniał mi się Heathcliff, który kiedyś groźnie dopytywał, czy nie da się jakoś sprawdzić, co właściwie siedzi w tym zegarze. Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…”. To pierwszy raz, kiedy Dante żałuje, że ktoś z Grzeszników tego nie widzi — a nie że ktoś to widzi ([[zegarowa-glowa|Zegarowa głowa]]; [[ostatni-strzal|Ostatni strzał]]).
+  - data: "2026-12-12 23:59"
     fragment: "Portret"
     zmiana: "Przy Guido spór schodzi na dalszy plan."
     poprzednio: |
@@ -209,6 +214,10 @@ W etapie 3-15 jako jedyny zamienia rozmowę o herezji w żądanie deklaracji. Pr
 W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathcliff nie wypowiada w tej scenie: „Zgadzam się z panem Heathcliffem”. W ustach chłopca oznacza ono, że to Heathcliff pierwszy powiedział, iż nawet z protezą zamiast głowy [[dante|Dante]] byłby tym samym człowiekiem — zdanie, które wcześniej wisiało w powietrzu jako odpowiedź na pytanie Sinclaira. Heathcliff nie zabiera tu głosu, ale jego sąd o ludziach okazuje się jednym z argumentów, które trzymają chłopca w szeregu ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
 }}
 
+{{opracowanie
+W [[ostatni-strzal|uścisku Guida]] Dante przypomina sobie, jak Heathcliff chciał sprawdzić, co mieści się w zegarze. „Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…” Tym razem to Kierownik kończy w myślach żart, który zaczął Heathcliff.
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -289,8 +298,4 @@ Heathcliff to imię bohatera *Wichrowych Wzgórz* Emily Brontë (1847), znajdy p
 
 {{model
 Porywczość i „uczulenie” na tych, którzy się wywyższają, zbliżają Grzesznika do jego imiennika.
-}}
-
-{{opracowanie
-W [[ostatni-strzal|Ostatnim strzale]] nie ma go w kadrze — jest tylko we wspomnieniu [[dante|Dantego]], który w uścisku [[guido-wytrwaly|Guido]] myśli: „Przypomniał mi się Heathcliff, który kiedyś groźnie dopytywał, czy nie da się jakoś sprawdzić, co właściwie siedzi w tym zegarze. Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…”. To pierwszy raz, kiedy Dante żałuje, że ktoś z Grzeszników tego nie widzi — a nie że ktoś to widzi ([[zegarowa-glowa|Zegarowa głowa]]; [[ostatni-strzal|Ostatni strzał]]).
 }}

@@ -54,14 +54,14 @@ Przegrany nie walczy: „obiema dłońmi rozłożył na stole wszystkie karty, k
 - [[gdzies-w-zauolkach|Gdzieś w Zaułkach]] — melduje [[hermann|Hermann]], że „Metoda, którą pani podsunęła, okazała się jednak chybiona”, broni przyszłości Rodion i pyta o własną odpowiedzialność: „Nie zbeszta mnie pani?” ([[n-corp|N Corp.]]).
 }}
 
-## Imię
+## Relacje
 
-{{kwerenda
-Imię Sonya to rosyjska forma imienia Zofia, wywodzącego się od greckiego σοφία — „mądrość”; wśród pokrewnych form źródło wymienia Sofija, Sofiya i Sofya. Sonya Marmieładowa (Sofja Siemionowna) jest córką pijanego urzędnika Siemiona Marmieładowa, którego Raskolnikow spotyka w karczmie na początku Zbrodni i kary (1866), i należy do głównych postaci tej powieści. {{zrodlo tytul="Sophia (given name) — Wikipedia" adres="https://en.wikipedia.org/wiki/Sophia_(given_name)" data="2026-12-05"}} {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-05"}}
+{{opracowanie
+**[[rodion|Rodion]].** Po [[nie-wnosze-sprzeciwu|przegranej]] uznaje jej zwycięstwo bez sprzeciwu. Przed [[wyznanie-rodion|zamkiem]] pokazuje Rodii świat bez głodu. Rodion nie chce dać się prowadzić. Później Sonya mówi Hermann, że w doskonałym świecie Rodia nie mogłaby się upewnić, że jest wyjątkowa. Zaraz dodaje: „Tak mi się wydaje.”
 }}
 
-{{model
-Imię żeńskie nosi w opowieści mężczyzna — ten sam, który przewodzi [[jurodiwi|Jurodiwym]], ugrupowaniu przywodzącemu na myśl głupców dla Chrystusa ([[jurodiwy|jurodiwi]]). Zestawienie z bohaterką Dostojewskiego współbrzmi z tymi obrazami: mądrość imienia i trwanie przy jednym celu mimo nędzy „rodzinnych stron” to cechy, jakie opowieść przypisuje Sonyi z [[j-corp|J Corp.]]. Skąd wzięło się to miano, opowieść jeszcze nie pokazała — na kartę trafia tylko współbrzmienie, bez dalszych losów bohaterki powieści.
+{{opracowanie
+**[[hermann|Hermann]].** W [[gdzies-w-zauolkach|Zaułkach]] przyznaje, że nie wykonał zlecenia. Świat, który pokazał Rodii, jego samego oczarował. Dopiero teraz mówi, kto doradził mu, by spróbował ją w ten sposób przekonać.
 }}
 
 {{opracowanie
@@ -70,4 +70,14 @@ Przed [[wnetrze-lodowego-zamku|wyjściem]] pomaga Rodion. Potem [[gdzies-w-zauol
 
 {{model pewnosc=30 pytanie="Czy Jurodiwi wiedzą o zleceniu Hermann dla Sonyi?"
 [[jurodiwi|Jurodiwi]] znają skrót i pojawiają się, gdy Sonya zostaje przy zamku. Musieli wiedzieć, gdzie go szukać. Ale szukać Gałęzi mogli przecież także dla sprawy, o której opowiadał przy stole. Nikt z nich nie wspomina [[hermann|Hermann]]. O jej zleceniu słyszymy dopiero w [[gdzies-w-zauolkach|Zaułkach]].
+}}
+
+## Imię
+
+{{kwerenda
+Imię Sonya to rosyjska forma imienia Zofia, wywodzącego się od greckiego σοφία — „mądrość”; wśród pokrewnych form źródło wymienia Sofija, Sofiya i Sofya. Sonya Marmieładowa (Sofja Siemionowna) jest córką pijanego urzędnika Siemiona Marmieładowa, którego Raskolnikow spotyka w karczmie na początku Zbrodni i kary (1866), i należy do głównych postaci tej powieści. {{zrodlo tytul="Sophia (given name) — Wikipedia" adres="https://en.wikipedia.org/wiki/Sophia_(given_name)" data="2026-12-05"}} {{zrodlo tytul="Crime and Punishment — Wikipedia" adres="https://en.wikipedia.org/wiki/Crime_and_Punishment" data="2026-12-05"}}
+}}
+
+{{model
+Imię żeńskie nosi w opowieści mężczyzna — ten sam, który przewodzi [[jurodiwi|Jurodiwym]], ugrupowaniu przywodzącemu na myśl głupców dla Chrystusa ([[jurodiwy|jurodiwi]]). Zestawienie z bohaterką Dostojewskiego współbrzmi z tymi obrazami: mądrość imienia i trwanie przy jednym celu mimo nędzy „rodzinnych stron” to cechy, jakie opowieść przypisuje Sonyi z [[j-corp|J Corp.]]. Skąd wzięło się to miano, opowieść jeszcze nie pokazała — na kartę trafia tylko współbrzmienie, bez dalszych losów bohaterki powieści.
 }}

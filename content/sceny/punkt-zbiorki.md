@@ -20,6 +20,13 @@ tagi: [lombard, lcc, kasyno, galaz]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Żart o wstydzie nie jest świadectwem motywów przewodnika. Nieobecność powtarza się przy drugim spotkaniu."
+    pewnosc_poprzedniego: 55
+    pewnosc: 45
+    poprzednio: |
+      Saude przyszła na spotkanie „tylko dlatego, że liczyłam, że chociaż go zobaczę”, a Vergiliusa nie ma — co Effie kwituje wprost: „Pewnie też się wstydził.”. Heathcliff podejrzewa celowość: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!”. Przeciw: przewodnik już przy wysiadaniu z autobusu zapowiedział, że zobaczy ich dopiero wtedy, „kiedy będziecie już trzymać Złotą Gałąź w rękach”, więc nieobecność na odprawie może być zwykłym podziałem ról — pilnuje Mephistophelesa i czeka na wynik.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
     poprzednio: |
       W drzwiach pojawiają się partnerzy z operacji. Pierwszy głos jest „słodki, nad wyraz uprzejmy” („Martwiłam się, Faust.”; „Byliśmy umówieni na czwartą, a minął już kwadrans.”), drugi „nie zadawał sobie nawet trudu, by ukryć pogardę” — drwi z „człowieka-zegar” i z porażki w filii: „Te dzieciaki, co spaprały odbijanie Złotej Gałęzi.”, „Mówili, że macie w drużynie jednego z najwybitniejszych geniuszy w Mieście, więc wszyscy wiele sobie po was obiecywali.” oraz „Nic dziwnego… Faust od początku miała jakąś nietęgą minę.”. Saude pyta o [[vergilius|Vergiliusa]]: „Zgodziłam się dołączyć do operacji tylko dlatego, że liczyłam, że chociaż go zobaczę.”, Effie dorzuca „Pewnie też się wstydził.”, a Heathcliff wybucha: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!”. Wcześniej w tej samej wymianie zdań Faust ujawnia, że pierwsze zadanie od początku zakładało porażkę. Na koniec przybysze przedstawiają się jako „zespół Before” — „Ach, ja jestem Saude, a to Effie, o tak.” — i tylko [[hong-lu|Hong Lu]] wita ich szczerze („Och! Miło mi państwa poznać!”), gdy reszta mierzy oboje wzrokiem „w połowie lodowatym, w połowie czujnym” ([[saude|Saude]]; [[effie|Effie]]; [[lcc|LCC]]).
@@ -184,6 +191,6 @@ Staruszek ocenia wszystko, na czym zatrzyma wzrok: o Dantem mówi „Oho… Ten 
 Staruszek zatrzymuje wzrok na Dantem od razu i mówi: „Oho… Ten tu zegarowy łeb to by coś był wart.” — a gdy Rodion pyta o cenę, rozmowę zagłusza ogólny harmider. Przy okazji chusteczki Hong Lu wycenia haft dokładnie: „siedem milionów… ahn?”, więc potrafi oszacować rzadkie wyroby na pierwszy rzut oka. Przeciw: w J Corp. wycena to chleb powszedni lombardzisty, „coś był wart” to zwykła odzywka handlarza na widok osobliwej protezy, a brak kwoty wynika po prostu z tego, że Hong Lu wyciąga w tej chwili chusteczkę.
 }}
 
-{{model pewnosc=55 pytanie="Czy Vergilius celowo trzyma się z dala od wspólnej operacji z LCC?"
-Saude przyszła na spotkanie „tylko dlatego, że liczyłam, że chociaż go zobaczę”, a Vergiliusa nie ma — co Effie kwituje wprost: „Pewnie też się wstydził.”. Heathcliff podejrzewa celowość: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!”. Przeciw: przewodnik już przy wysiadaniu z autobusu zapowiedział, że zobaczy ich dopiero wtedy, „kiedy będziecie już trzymać Złotą Gałąź w rękach”, więc nieobecność na odprawie może być zwykłym podziałem ról — pilnuje Mephistophelesa i czeka na wynik.
+{{model pewnosc=45 pytanie="Czy Vergilius celowo trzyma się z dala od wspólnej operacji z LCC?"
+Vergilius już [[gniazdo-rozpusty|przy wysiadaniu]] mówił, że liczy na spotkanie dopiero z Gałęzią w rękach. W [[znana-twarz-na-drodze|drodze do Calw]] Effie znów zauważa jego nieobecność. Przewodnik może celowo zostawiać odprawy innym. Samo rozczarowanie Saude nie wystarcza, żeby uznać, że unika właśnie jej.
 }}

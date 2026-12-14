@@ -16,6 +16,12 @@ konteksty: [demian]
 sekcje_analizy:
   - "Szyb wentylacyjny → Szyb wentylacyjny"
 tagi: [canto-iii, sinclair, kromer, demian, glebia-jazni, piwnica]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pytanie należy do Sinclaira. Późniejsze wyjaśnienie dotyczy zwrotu klucza."
+    poprzednio: |
+      Dwa pytania, które kończą scenę, są jedynymi, których Sinclair nigdy nie zada głośno: „Kim byli ci jej »my«” i „Dlaczego powiedziała, że klucz nie jest już potrzebny, jak zamierza spełnić moją prośbę…”. Odpowiedź pozna dopiero za kilka stron, na Wigilii, i będzie to odpowiedź gorsza, niż potrafi sobie wyobrazić. Scena kończy się więc wyznaniem, a nie cliffhangerem: „Żałuję i przeklinam swoją głupotę, przez którą nie zapytałem ani słowem” ([[kromer|Kromer]]; [[wigilia|Wigilia]]).
 utworzono: 2026-12-12
 ---
 
@@ -141,7 +147,7 @@ Rozmowa o kluczu jest zbudowana jak scena komediowa, która nagle przestaje być
 }}
 
 {{opracowanie
-Dwa pytania, które kończą scenę, są jedynymi, których Sinclair nigdy nie zada głośno: „Kim byli ci jej »my«” i „Dlaczego powiedziała, że klucz nie jest już potrzebny, jak zamierza spełnić moją prośbę…”. Odpowiedź pozna dopiero za kilka stron, na Wigilii, i będzie to odpowiedź gorsza, niż potrafi sobie wyobrazić. Scena kończy się więc wyznaniem, a nie cliffhangerem: „Żałuję i przeklinam swoją głupotę, przez którą nie zapytałem ani słowem” ([[kromer|Kromer]]; [[wigilia|Wigilia]]).
+„Kim byli ci jej »my«” — zastanawia się po czasie [[sinclair|Sinclair]]. W [[wigilia|Wigilię]] zobaczy u boku Kromer Guida. Na [[uraz-kromer|wzgórzu]] usłyszy, dlaczego oddała mu klucz. To wciąż nie mówi, kogo miała na myśli, gdy oznajmiła, że nie jest już potrzebny.
 }}
 
 {{opracowanie

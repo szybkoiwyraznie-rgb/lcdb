@@ -16,6 +16,11 @@ pojecia: [anomalie, enkefalina, skrzydla, cofanie-zegara, zlote-galezie, tozsamo
 tagi: [loch, l-corp, g-corp, anomalie, zdrada]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
+    zmiana: "Macka pojawia się przed walką z Jabłkiem. Nikt nie nazywa wtedy napastnika."
+    poprzednio: |
+      Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+  - data: "2026-12-12 23:59"
     fragment: "Streszczenie"
     zmiana: "Dłoń chwyta oddział. Ręka Gregora zatrzymuje się przed gardłem cywilki, a wspomnienie powraca przy drugim zawahaniu."
     poprzednio: |
@@ -107,7 +112,7 @@ Filia D-02 prowadzi przez trzy piętra podziemi, podzielone na kolejne sektory. 
 }}
 
 {{opracowanie
-Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]]. To z nim Grzesznicy walczą zaraz po śmierci Ayi. Nikt nie rozpoznaje go po samej macce.
 }}
 
 {{opracowanie

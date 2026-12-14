@@ -14,6 +14,16 @@ konteksty: [odyseja]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Ostrzeżenie przed wrogiem nie dowodzi obojętności."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] widać też granicę jej metody. Kiedy [[rodion|Rodion]] kończy „dochodzenie” Inkwizycji jednym ciosem, Outis nie komentuje tego ani słowem — jej pierwsze zdanie po walce dotyczy wyłącznie Saude i nadciągających Peccatul. Zimna skuteczność, którą pokazała na dziedzińcu, działa na wroga; na cudze cierpienie nie ma już w niej miejsca ([[nagel-und-hammer|Nagel und Hammer]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przed oceną reakcji na Saude trzeba uwzględnić pożegnanie z Effiem."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] jest jedyną osobą, która nie liczy się z ranną [[saude|Saude]]. Kiedy wyprawa właśnie skłamała jej w twarz o [[effie|Effim]], Outis przerywa: „Dość pogaduszek”, „Chyba znowu pełzną tu te dziwne stwory”. To ta sama zimna skuteczność, którą wykazała na dziedzińcu, proponując śmierć bez bólu — tyle że tam nikt nie musiał się z nią spierać ([[pozoga|Pożoga]]).
+  - data: "2026-12-12 23:59"
     fragment: "Portret"
     zmiana: "Gregor podaje dodatkową wiadomość, ale nie wymienia stopnia."
     poprzednio: |
@@ -158,6 +168,14 @@ W etapie 3-11 daje pokaz dyscypliny, którego nikt jej nie zlecił: gdy [[sincla
 Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej strony niż autobus: na sądzie wojskowym, gdzie przewodniczący zapewnia ją, że posiedzenie „nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania”, a ona myśli „Akurat” i rozumie, że zwycięzca „potrzebuje usprawiedliwienia”, więc firma pozbędzie się „kogoś, na kogo łatwo wskazać palcem”. Jej zgoda na to brzmi jednym słowem: „…Rozumiem.” ([[g-corp|G Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
 }}
 
+{{opracowanie
+Na [[pozoga|dziedzińcu]] Outis nie pyta, czy [[effie|Effie]] przeżyje. Faust zdążyła już powiedzieć, jak długo będzie cierpiał. Outis prosi [[dante|Dantego]] o rozkaz. Kierownik szuka odpowiedzi na twarzach Gregora i Ishmael. Nie słyszymy rozkazu, tylko pożegnanie Outis: „…Odpoczywaj w spokoju.”
+}}
+
+{{opracowanie
+Kiedy Hong Lu zapewnia [[saude|Saude]], że Effie żyje, Outis nie zaprzecza. Ucina [[filia-k-02|rozmowę]] ostrzeżeniem. Zaraz potem nadciągają Peccatula. O poczuciu winy mówi Dante. Outis nie mówi, co czuje.
+}}
+
 ### Intervallo I
 
 {{opracowanie
@@ -238,12 +256,4 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 
 {{model
 Grzesznica o imieniu „Nikt” ma przeszłość, w którą według akt wgląd jest zabroniony.
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] jest jedyną osobą, która nie liczy się z ranną [[saude|Saude]]. Kiedy wyprawa właśnie skłamała jej w twarz o [[effie|Effim]], Outis przerywa: „Dość pogaduszek”, „Chyba znowu pełzną tu te dziwne stwory”. To ta sama zimna skuteczność, którą wykazała na dziedzińcu, proponując śmierć bez bólu — tyle że tam nikt nie musiał się z nią spierać ([[pozoga|Pożoga]]).
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] widać też granicę jej metody. Kiedy [[rodion|Rodion]] kończy „dochodzenie” Inkwizycji jednym ciosem, Outis nie komentuje tego ani słowem — jej pierwsze zdanie po walce dotyczy wyłącznie Saude i nadciągających Peccatul. Zimna skuteczność, którą pokazała na dziedzińcu, działa na wroga; na cudze cierpienie nie ma już w niej miejsca ([[nagel-und-hammer|Nagel und Hammer]]).
 }}

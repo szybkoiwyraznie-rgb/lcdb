@@ -15,6 +15,11 @@ konteksty: [boska-komedia]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Odpowiedź Faust nie jest potwierdzeniem doręczenia."
+    poprzednio: |
+      W [[ostatni-strzal|Ostatnim strzale]] pojawia się tylko z imienia, ale scena kończy się właśnie nim. [[faust|Faust]] obiecuje umierającej [[saude|Saude]]: „Przekażę panu Vergiliusowi pozdrowienia”, a Saude odpowiada: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie i mówi tylko „Tak” — więc wiadomość dochodzi, ale jej treści nikt nie wyjaśnia. Dla Saude Vergilius był powodem, żeby przyjść do kasyna, i żalem, że „tym razem tak chciałam chociaż się przywitać…” ([[lcc|LCC]]; [[saude|Saude]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Przywrócono Dantemu myśl o własnej pamięci i zestawiono obie rozmowy."
     poprzednio: |
       Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” O nuceniu [[charon|Charon]] mówi jak o świecie: „…cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — i rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Wyprowadza się z niego ostrym rozgraniczeniem: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — „na jego twarzy został tylko blady uśmiech, jakby smutek sprzed chwili był jedynie mgnieniem.” ([[nucenie|Nucenie]]).
@@ -166,6 +171,10 @@ W etapie 3-4 przewodnik nie dobywa miecza. Wylicza zawód („Zdołaliście wypa
 }}
 
 {{opracowanie
+W etapie 3-7 przewodnik spotyka kogoś ze swojej przeszłości. Wita [[siegfried|Siegfrieda]] sucho — „Ach, oczywiście, że raczył przybyć. Wielka gwiazda K Corp.” — i od razu odcina się od Grzeszników („To nie przyjaciele. Przepraszam za zamieszanie.”), a potem zamawia u niego „porządną, ognistą reedukację”. Gdy walka się kończy, przyznaje, po co to wszystko: „Muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca.” Zaraz potem mówi jednak Dantemu coś, czego nie mówił dotąd nikomu: „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby” — i nie odpuszcza mu winy za kierowanie drużyną ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+}}
+
+{{opracowanie
 Etap 3-8 dokłada do tego, co o nim wiadomo, dwa konkrety. Pierwszy jest towarzyski: [[siegfried|Siegfried]] zagaduje go jak kolegę z „Klubu Znamienitych Fikserów z Gniazd”, dziwi się, że ten nie bywa na zebraniach, i wylicza „kilkadziesiąt” wysłanych zaproszeń — a Vergilius odpowiada: „Zmieniłem adres. A poza tym nie mam czasu wiernie merdać ogonem jak ty.” ([[proba-sil|Próba sił]]).
 }}
 
@@ -187,6 +196,10 @@ Najostrzejsze narzędzie zostawia na koniec: chwyta Don Quixote za kołnierz i p
 
 {{opracowanie
 W etapie 3-11, gdy [[sinclair|Sinclair]] żąda zawrócenia, przewodnik nie tłumaczy i nie uspokaja — ucisza go po nazwisku: „Emilu Sinclairze. Dość tych bzdur…”. Kiedy [[outis|Outis]] uderza chłopca w brzuch, przyznaje jej rację bez wahania („Tym razem trafiłaś w takt. O mało sam bym nie wkroczył”), a wcześniej, gdy [[rodion|Rodion]] wypomina mu bierność, odpowiada zdaniem, które słyszała już cała wyprawa: „moja pomoc nic by nie znaczyła”. Jego autorytet działa tu wyłącznie jako hamulec — nie zatrzymuje Sinclaira, tylko jego krzyk ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+}}
+
+{{opracowanie
+Na [[ostatni-strzal|pożegnanie]] [[saude|Saude]] odrzuca propozycję pozdrowień. Chce, żeby to Vergilius wpadł się przywitać. Faust mówi, że rozumie. Nie widzimy, czy przekazała mu wiadomość.
 }}
 
 ### Intervallo I
@@ -249,12 +262,4 @@ W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piek
 
 {{model
 Tu Vergilius zapowiada Dantemu wędrówkę przez Piekło. [[charon|Charon]] mówi do niego poufale Werg i to od niego zna cel podróży. Przewodnik i przewoźnik z poematu jadą więc jednym autobusem.
-}}
-
-{{opracowanie
-W etapie 3-7 przewodnik spotyka kogoś ze swojej przeszłości. Wita [[siegfried|Siegfrieda]] sucho — „Ach, oczywiście, że raczył przybyć. Wielka gwiazda K Corp.” — i od razu odcina się od Grzeszników („To nie przyjaciele. Przepraszam za zamieszanie.”), a potem zamawia u niego „porządną, ognistą reedukację”. Gdy walka się kończy, przyznaje, po co to wszystko: „Muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca.” Zaraz potem mówi jednak Dantemu coś, czego nie mówił dotąd nikomu: „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby” — i nie odpuszcza mu winy za kierowanie drużyną ([[inwazja-siegfrieda|Siegfried]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
-}}
-
-{{opracowanie
-W [[ostatni-strzal|Ostatnim strzale]] pojawia się tylko z imienia, ale scena kończy się właśnie nim. [[faust|Faust]] obiecuje umierającej [[saude|Saude]]: „Przekażę panu Vergiliusowi pozdrowienia”, a Saude odpowiada: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie i mówi tylko „Tak” — więc wiadomość dochodzi, ale jej treści nikt nie wyjaśnia. Dla Saude Vergilius był powodem, żeby przyjść do kasyna, i żalem, że „tym razem tak chciałam chociaż się przywitać…” ([[lcc|LCC]]; [[saude|Saude]]).
 }}

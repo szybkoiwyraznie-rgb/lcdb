@@ -18,6 +18,13 @@ tagi: [canto-ii, rodion]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "To Rodion odmawia Sonyi. Dante zauważa niepokój, ale jego przyczyny nie podaje."
+    pewnosc_poprzedniego: 60
+    pewnosc: 55
+    poprzednio: |
+      Sama nazwała pożegnany świat zbyt pięknym na prawdę i wybrała „podrżeć w tym zimnie”, a na Mephistophelesie jej spojrzenie „drżało od jakiegoś głębokiego niepokoju” — schowany pod błazenadą. Najpewniej to echo konfesjonału: wyznanie o siekierze, twarze sąsiadów w lodzie i Znak, którego nie ma. Opowieść nie nazywa tego niepokoju wprost.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Rozdzielono wypowiedzi Charon, Gregora i Vergiliusa oraz chwilę, w której Rodion zmienia temat."
     poprzednio: |
       Werdykt należy do Charona: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — „Ech, akurat takie porównanie…” ([[gregor|Gregor]]). Po rozmowie o zamiarach Sonyi stół wypełniają żetony, a perspektywa uczty pozwala Rodion odzyskać uwagę drużyny i skierować ją ku temu, co można zrobić teraz: wybrać knajpę i świętować powrót. [[vergilius|Vergilius]] powierza jej ten wybór: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” — „Dobra. Brum-brum.” Lecz zmiana tematu nie zamyka tego, co przed chwilą przerwała: po zaproszeniu do knajpy Rodion urywa zdanie („Jednak…”) i dopiero po chwili pyta „…ja to wymiatam, co?”, a narracja odsłania kontrast między szerokim uśmiechem a spojrzeniem, które „drżało od jakiegoś głębokiego niepokoju”. Pytanie brzmi jak prośba, by ktoś potwierdził jej zwycięstwo — niepokój zostaje bez nazwy ([[charon|Charon]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
@@ -77,6 +84,6 @@ Wykończony Dante składa „krótki raport z dzisiejszej wyprawy” pod groźny
 O stek prosi Rodion. Vergilius pyta [[charon|Charon]], a ona odpowiada w imieniu Mefiego. To Gregor wzdycha na dźwięk słów o świeżym mięsie. Wybór lokalu przewodnik oddaje Rodion. Tyle wystarczy, żeby urwać rozmowę o zamiarach Sonyi. Nie wystarczy, żeby uspokoić samą Rodię. Pytanie „…ja to wymiatam, co?” pada dopiero po chwili wahania.
 }}
 
-{{model pewnosc=60 pytanie="Co gnębi Rodion po odmowie Sonyi?"
-Sama nazwała pożegnany świat zbyt pięknym na prawdę i wybrała „podrżeć w tym zimnie”, a na Mephistophelesie jej spojrzenie „drżało od jakiegoś głębokiego niepokoju” — schowany pod błazenadą. Najpewniej to echo konfesjonału: wyznanie o siekierze, twarze sąsiadów w lodzie i Znak, którego nie ma. Opowieść nie nazywa tego niepokoju wprost.
+{{model pewnosc=55 pytanie="Co niepokoi Rodion po rozstaniu z Sonyą?"
+[[wyznanie-rodion|Przed zamkiem]] Rodion wybrała zimno. Teraz na wzmiankę o zamiarach Sonyi zmienia temat, a Dante dostrzega niepokój za uśmiechem. Mogą wracać do niej twarze sąsiadów. Może ją też niepokoić pytanie, które przerwała przewodnikowi: dlaczego Sonya w końcu im pomógł?
 }}

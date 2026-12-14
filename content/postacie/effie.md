@@ -9,6 +9,17 @@ miejsca: [ulica-lombardow]
 frakcje: [lcc, limbus-company]
 watki: [skarb-u-kresu-piekla]
 tagi: [lcc, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dante potwierdza śmierć. Nie opisuje pochówku ani nie przytacza rozkazu."
+    poprzednio: |
+      Propozycję wyjścia składa [[outis|Outis]]: „znam sposób, by odebrać człowiekowi życie możliwie bez bólu”. Nikt jej nie przerywa — Dante patrzy na Gregora i [[ishmael|Ishmael]], a oni „spuścili głowy i mocno zagryźli wargi”. Effie umiera więc na rozkaz, którego nikt nie wypowiedział, i to jest cała scena jego śmierci: LCC traci człowieka, a wyprawa nie dostaje nawet ciała do pochówku ([[lcc|LCC]]; [[cofanie-zegara|Cofanie zegara]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Rozróżniono podpis Effie i późniejszy Effie ze znakiem zapytania."
+    poprzednio: |
+      W etapie 3-11 jego imię wraca przez krótkofalówkę i wtedy przestaje być imieniem człowieka. [[gregor|Gregor]] woła „Effie, tu autobus. Jak tam u was sytuacja?”, a odpowiedź brzmi jak kazanie Inkwizycji: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[ishmael|Ishmael]] pyta wprost, „czy to w ogóle był ludzki głos?”, więc w opowieści zostaje otwarte, czy Effie jeszcze mówi, czy mówi przez niego coś innego ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 utworzono: 2026-12-02
 ---
 
@@ -81,7 +92,7 @@ Przynosi najpoważniejszą wiadomość tej sceny: cel „zajęła już jakaś in
 }}
 
 {{opracowanie
-W etapie 3-11 jego imię wraca przez krótkofalówkę i wtedy przestaje być imieniem człowieka. [[gregor|Gregor]] woła „Effie, tu autobus. Jak tam u was sytuacja?”, a odpowiedź brzmi jak kazanie Inkwizycji: „…Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni.” [[ishmael|Ishmael]] pyta wprost, „czy to w ogóle był ludzki głos?”, więc w opowieści zostaje otwarte, czy Effie jeszcze mówi, czy mówi przez niego coś innego ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+[[wolanie-z-krotkofalowki|Przez trzaski]] przebijają się dwa słowa Effiego: „Tu…” i „Saude…”. Gregor odpowiada po imieniu. Po zapowiedzi oczyszczenia powtarza to samo imię, ale już ze znakiem zapytania.
 }}
 
 {{opracowanie
@@ -89,5 +100,11 @@ W [[pozoga|Pożodze]] Effie jest już na dziedzińcu — „ledwie żywy”, z o
 }}
 
 {{opracowanie
-Propozycję wyjścia składa [[outis|Outis]]: „znam sposób, by odebrać człowiekowi życie możliwie bez bólu”. Nikt jej nie przerywa — Dante patrzy na Gregora i [[ishmael|Ishmael]], a oni „spuścili głowy i mocno zagryźli wargi”. Effie umiera więc na rozkaz, którego nikt nie wypowiedział, i to jest cała scena jego śmierci: LCC traci człowieka, a wyprawa nie dostaje nawet ciała do pochówku ([[lcc|LCC]]; [[cofanie-zegara|Cofanie zegara]]).
+[[outis|Outis]] prosi o rozkaz. Dante spogląda na Gregora i Ishmael, oboje spuszczają głowy. Po słowach „…Odpoczywaj w spokoju” słyszy już tylko szelest kołnierza Outis. Dopiero kiedy [[filia-k-02|Saude pyta o Effiego]], Dante nazywa to, co zrobili: „musieliśmy własnymi rękami odebrać mu życie”.
+}}
+
+## Relacje
+
+{{opracowanie
+**[[saude|Saude]].** Kiedy w [[sublimacja|kasynie]] Effie zastanawia się, jak odkręcić zamieszanie, Saude już pisze wyjaśnienie. Przy [[znana-twarz-na-drodze|kolejnym spotkaniu]] znów mówią na zmianę. On pyta, kto narozrabiał na granicy, ona podpowiada, że sprawcy muszą mieć zapasowe życia.
 }}

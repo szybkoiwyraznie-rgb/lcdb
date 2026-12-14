@@ -328,6 +328,14 @@ Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak poci
 ## Relacje
 
 {{opracowanie
+**[[hermann|Hermann]].** To, o czym [[u-nas-niby-bylo-inaczej|Tomah]] opowiada z podziwem, Gregor pamięta jako coś, czego nie chciał. Gdy Hermann pyta, czy dba o jej [[prezent-dla-syna|prezent]], znów musi to powiedzieć. Ona nazywa go synem. On ani razu w tej rozmowie nie nazywa jej matką.
+}}
+
+{{opracowanie
+**[[tomah|Tomah]].** Najpierw to Tomah łapie ich za kołnierze i każe biec do [[moje-wspomnienia|schronu]]. Kiedy chce zabrać Gregora na czoło oddziału, kierownik wreszcie odpowiada na pochwały: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Za [[ratujcie-mnie|trzecim razem]] Dante już czeka na rozkaz. Zamiast niego słyszy prośbę o ratunek.
+}}
+
+{{opracowanie
 **[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, a gdy Dantemu wymyka się „Robaczy jegom…”, tylko go poprawia: „Powtórzę: nazywam się Gregor”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest pokręcona.
 }}
 
