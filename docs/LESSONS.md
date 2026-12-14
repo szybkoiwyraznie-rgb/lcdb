@@ -332,3 +332,8 @@ Sprawdzaj domknięcia warstw przed renderowaniem, na wszystkich typach kart. Poj
 
 - **Pułapka:** dosłowny akapit kwerendy w `interpretacje[].poprzednio` zawiera także `{{zrodlo …}}`. Po zmianach w „Wesołej piosence” test wszystkich tras wykrył surową dyrektywę, choć sam build przechodził.
 - **Zasada:** nie obcinać przypisu z archiwalnego brzmienia. W widoku historii pokazać tytuł, datę i adres jako tekst dawnego źródła, bez włączania go do aktualnych przypisów i bez renderowania HTML z cytatu. Regresja w `test/silnik.test.js` obejmuje dwa źródła, kolejność atrybutów i znaki specjalne.
+
+## 2.41. Tag nie jest relacją (2026-12-12)
+
+- **Pułapka:** `kasyno` jest i tagiem, i identyfikatorem epizodu. Przeglądanie wszystkich pól karty w obu kierunkach dodawało do powiązań również trafienia w `tagi` i `rodzaj`. Wszystkie odsyłacze były klikalne, więc sam test tras tego nie wykrywał.
+- **Zasada:** kierunek i odwrotność wyznaczać z `odsylaczeStrony` (ADR 0010). Sprawdzać równość zbiorów, nie tylko obecność oczekiwanych celów. Po dodaniu typu karty sprawdzać również listę grup w kolumnie bocznej: brakowało na niej E.G.O, choć relacje istniały w danych. Regresja w `test/integralnosc.test.js`.
