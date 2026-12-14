@@ -11,7 +11,7 @@ import {
   renderMarkdown, POCHODZENIA, RODZAJE_TRESCI, POZIOMY_WYCOFANE, czyPewnosc,
 } from '../src/lcdb/markdown.js';
 import {
-  sprawdzKartyEgo, policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
+  sprawdzHistorieTozsamosci, sprawdzKartyEgo, policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
   czyArchiwumPiosenki, niepokryteWierszeKart, sprawdzZagniezdzoneWarstwy, sprawdzEtapyBezFabuli,
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
@@ -878,7 +878,8 @@ test('brama zagnieżdżonych warstw łapie blok otwarty w środku innego bloku (
     body: ['## Analiza', '', '{{dostawa', '{{opracowanie', 'Akapit.', '}}', '}}'].join('\n'),
   };
   const p = sprawdzZagniezdzoneWarstwy(zle);
-  assert.equal(p.length, 1);
+  assert.equal(p.length, 2);
+  assert.match(p[1], /błędne zamknięcie/);
   assert.match(p[0], /opracowanie.*w środku \{\{dostawa\}/);
 
   // Ten sam układ w bloku :::zapis jest cytatem archiwum i nie podlega bramie.
@@ -924,4 +925,30 @@ test('E.G.O: każda karta odpowiada własnemu wpisowi, również kwestie w szale
   ]) assert.ok(sprawdzKartyEgo(zapisy, [{ ...a, ...zmiana }, b]).length);
   assert.ok(sprawdzKartyEgo(zapisy, [a]).length);
   assert.ok(sprawdzWiernoscSceny({ typ: 'scena', zapis, body }, wpis).some((x) => x.includes('0041')));
+});
+
+
+test('warstwy poza scenami: podwójne zamknięcie nie może ukryć kolejnej hipotezy', () => {
+  for (const koniec of ['}', '}}}}', '']) {
+    const strona = { slug: 'opis', body: `{{opracowanie\nTekst.\n${koniec}\n{{model pewnosc=50\nTeza.\n}}` };
+    assert.ok(sprawdzZagniezdzoneWarstwy(strona).length);
+  }
+  assert.match(sprawdzZagniezdzoneWarstwy({ slug: 'opis', body: '{{opracowanie\nTekst.' })[0], /niezamknięta/);
+});
+
+test('Tożsamość wymaga całej własnej historii, nie zastępnika ani cytatu z innej karty (ADR 0038)', () => {
+  const zapis = 'rozgrywka/zapisy/2026-12-12-195-zwei-rodion-tozsamosc.md';
+  const tekst = '## Zwei: historia Rodion\n\nHej~\nCzego?';
+  const archiwum = new Map([[zapis, `### 00 Zwei — Rodion\n${tekst}`]]);
+  const karta = (t) => ({ typ: 'tozsamosc', slug: 'zwei-rodion', zapis,
+    body: `## Historia\n\n{{dostawa\n:::zapis\n${t}\n:::\n}}` });
+  assert.deepEqual(sprawdzHistorieTozsamosci(archiwum, [karta(tekst)]), []);
+  const osobna = new Map([[zapis.replace('-tozsamosc.md', '-historia-tozsamosc.md'), tekst]]);
+  assert.deepEqual(sprawdzHistorieTozsamosci(osobna, [karta(tekst)]), []);
+  assert.equal(sprawdzHistorieTozsamosci(osobna, [{ ...karta(tekst), slug: 'inna' }]).length, 1);
+  assert.deepEqual(sprawdzHistorieTozsamosci(new Map([[zapis, '### 0 LCB — Rodion']]), []), []);
+  for (const karty of [[], [karta('$hist')], [karta('Hej~\nCzego?')], [karta(tekst.slice(0, -1))],
+    [{ ...karta(tekst), zapis: 'obca.md' }], [{ ...karta(tekst), body: karta(tekst).body.replace('Historia', 'Opis') }]]) {
+    assert.equal(sprawdzHistorieTozsamosci(archiwum, karty).length, 1);
+  }
 });

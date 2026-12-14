@@ -6,6 +6,18 @@ rodzaj: obyczaj
 postacie: [don-quixote, dante, yuri, ishmael, aya, hopkins, vergilius, faust]
 tagi: [fikserzy, miasto]
 frakcje: [biuro-hak]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Licencja, stopnie i osiągnięcia
+    zmiana: Don Quixote używa tytułu wprost. Dante zastrzega niepewność przy opisie hierarchii, nie przytaczając zasad nadawania barw.
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 8. stopnia”), które [[vergilius|Vergilius]] lekceważąco zalicza do samego dołu hierarchii ([[slowko-na-stronie|Słówko na stronie]]). Jego własnego przydomku Szkarłatne Spojrzenie ze czcią lub respektem używali dotąd [[pantera|Pantera]] w prologu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) oraz [[hopkins|Hopkins]] pod filią ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a teraz [[don-quixote|Don Quixote]] łączy go wprost z tytułem „Barwnego Fiksera” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Wszystko wskazuje na to, że najwybitniejsi Fikserzy w Mieście otrzymują osobny tytuł oparty na barwie — stąd szkarłat w mianie Vergiliusa. Notatki Dantego (984.5.3) zapisują to niezależnie, od Tożsamości z Lustra: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” ([[kontrola|Kontrola]]).
+  - data: "2026-12-12 23:59"
+    fragment: Licencja, stopnie i osiągnięcia
+    zmiana: Zapiski z 984.5.3 wskazują dziewiąty stopień jako najniższy. Ósmy stopień nie świadczy o braku ambicji.
+    poprzednio: |
+      Objaśnienia dopowiadają, jak się zostaje Fikserem: „nie zostaje się Fikserem, samemu się tak nazywając”, bo „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu” — pełną hierarchię nad biurami opisuje karta [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]. Awans z „najniższego szczebla” na „wyższy stopień” wymaga „gromadzić osiągnięcia”; ósmy stopień [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkinsa]], który [[vergilius|Vergilius]] zalicza do „popychadeł z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]), okazuje się więc podłogą tej drabiny — i podłogą, na której są „i tacy, których to nie interesuje”. Ostatnie zdanie — Fikserzy „istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem” — kładzie kres staremu sporowi między [[don-quixote|Don Quixote]] o „woń szlachetnych bohaterów” a [[ishmael|Ishmaelem]] o „marną pensyjkę”. Spisane dla Kierownika objaśnienia dopowiadają też nawiasem, że awans nie jest obowiązkowy: „(Oczywiście są i tacy, których to nie interesuje).” Ktoś, kto raz dostał licencję, może zostać na swoim stopniu do końca — i właśnie tak wyglądają [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]], ósmy stopień bez ambicji wyżej ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 utworzono: 2026-11-27
 ---
 
@@ -87,11 +99,11 @@ Rozmowa pokazuje też, że Fikserzy mają własne środowisko: Siegfried wspomin
 }}
 
 {{opracowanie
-Objaśnienia dopowiadają, jak się zostaje Fikserem: „nie zostaje się Fikserem, samemu się tak nazywając”, bo „licencję Fiksera trzeba uzyskać w biurze uprawnionym przez Stowarzyszenie albo bezpośrednio w Stowarzyszeniu” — pełną hierarchię nad biurami opisuje karta [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]. Awans z „najniższego szczebla” na „wyższy stopień” wymaga „gromadzić osiągnięcia”; ósmy stopień [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkinsa]], który [[vergilius|Vergilius]] zalicza do „popychadeł z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]), okazuje się więc podłogą tej drabiny — i podłogą, na której są „i tacy, których to nie interesuje”. Ostatnie zdanie — Fikserzy „istnieją po to, by rozwiązywać problemy Miasta, ale nie jest tajemnicą, że czasem sami stają się problemem” — kładzie kres staremu sporowi między [[don-quixote|Don Quixote]] o „woń szlachetnych bohaterów” a [[ishmael|Ishmaelem]] o „marną pensyjkę”. Spisane dla Kierownika objaśnienia dopowiadają też nawiasem, że awans nie jest obowiązkowy: „(Oczywiście są i tacy, których to nie interesuje).” Ktoś, kto raz dostał licencję, może zostać na swoim stopniu do końca — i właśnie tak wyglądają [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]], ósmy stopień bez ambicji wyżej ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
+Licencję wydaje Stowarzyszenie albo upoważnione biuro. Awans wymaga osiągnięć, ale nie wszystkim na nim zależy. [[slowko-na-stronie|Vergilius]] lekceważy ósmy stopień Fikserów z biura Yuri. Z zapisków Dantego wynika jednak, że niżej jest jeszcze dziewiąty. Nie wiemy, jakie plany na przyszłość mieli [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]].
 }}
 
-{{model pewnosc=95 pytanie="Co oznacza miano Barwnego Fiksera przy przydomku Szkarłatne Spojrzenie?"
-Szeregowi najemnicy z biura [[yuri|Yuri]] noszą oznaczenie liczbowe („Fikser 8. stopnia”), które [[vergilius|Vergilius]] lekceważąco zalicza do samego dołu hierarchii ([[slowko-na-stronie|Słówko na stronie]]). Jego własnego przydomku Szkarłatne Spojrzenie ze czcią lub respektem używali dotąd [[pantera|Pantera]] w prologu ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) oraz [[hopkins|Hopkins]] pod filią ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]), a teraz [[don-quixote|Don Quixote]] łączy go wprost z tytułem „Barwnego Fiksera” ([[gniazdo-rozpusty|Gniazdo rozpusty]]). Wszystko wskazuje na to, że najwybitniejsi Fikserzy w Mieście otrzymują osobny tytuł oparty na barwie — stąd szkarłat w mianie Vergiliusa. Notatki Dantego (984.5.3) zapisują to niezależnie, od Tożsamości z Lustra: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” ([[kontrola|Kontrola]]).
+{{model pewnosc=75 pytanie="Czy barwa oznacza rangę poza numerowaną skalą?"
+Dante wymienia stopnie od dziewiątego do pierwszego, a potem z wahaniem dopisuje osobną rangę. [[gniazdo-rozpusty|Don Quixote]] nie podaje numeru, kiedy z dumą mówi o [[kim-jest-vergilius|Szkarłatnym Spojrzeniu]]. Jej słowa potwierdzają tytuł Vergiliusa, lecz nie tłumaczą, kto go nadaje ani na jakich zasadach.
 }}
 
 

@@ -1086,6 +1086,33 @@ export function wierszeEgoDoKart(tekst) {
   return wynik.join('\n');
 }
 
+/** ADR 0038: pełna historia z nagłówkiem należy do właściwej karty, nie do scen. */
+export function sprawdzHistorieTozsamosci(zapisy, strony) {
+  const problemy = [];
+  const karty = strony.filter((s) => s.typ === 'tozsamosc');
+  for (const [plik, tekst] of zapisy) {
+    if (!czyArchiwumTozsamosci(plik)) continue;
+    const poczatek = tekst.search(/^## .+: historia .+/m);
+    if (poczatek < 0) continue; // np. podstawowe Tożsamości LCB
+    const historia = tekst.slice(poczatek).replace(/\r\n/g, '\n').trim();
+    // Starsze osobne archiwum (125 i 126) ma w nazwie pełny slug karty.
+    const osobna = plik.match(/[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]+-(.+)-historia-tozsamosc\.md$/);
+    const przypisane = karty.filter((s) => osobna ? s.slug === osobna[1] : s.zapis === plik);
+    if (przypisane.length !== 1) {
+      problemy.push(`${plik}: historia wymaga jednej karty Tożsamości, znaleziono ${przypisane.length} (ADR 0038)`);
+      continue;
+    }
+    const [karta] = przypisane;
+    const cytaty = podzielNaBoksy(karta.body).filter((b) => /^Historia(?:$|:)/.test(b.tytul))
+      .flatMap((b) => b.bloki).filter((b) => b.otwarcie === '{{dostawa')
+      .flatMap((b) => wytnijBlokiZapisu(b.tresc));
+    if (cytaty.length !== 1 || cytaty[0].replace(/\r\n/g, '\n').trim() !== historia) {
+      problemy.push(`${karta.slug}: sekcja Historia wymaga pełnego :::zapis z nagłówkiem z ${plik} (ADR 0038)`);
+    }
+  }
+  return problemy;
+}
+
 /** Rozbiór archiwum Tożsamości: `[{ nazwa, grzesznik, nazwy: [umiejętności…] }]`, bez liczb. */
 export function rozbierzTozsamosci(tekst) {
   const tozsamosci = [];
@@ -1210,8 +1237,14 @@ export function sprawdzZagniezdzoneWarstwy(strona) {
       otwarty = { pochodzenie: m[1], linia: indeks + 1 };
       return;
     }
-    if (t === '}}') otwarty = null;
+    if (/^\}+$/.test(t)) {
+      if (t !== '}}' || !otwarty) {
+        problemy.push(`${strona.slug}: ${indeks + 1} — błędne zamknięcie warstwy: ${t} (ADR 0005)`);
+      }
+      otwarty = null;
+    }
   });
+  if (otwarty) problemy.push(`${strona.slug}: ${otwarty.linia} — niezamknięta warstwa ${otwarty.pochodzenie} (ADR 0005)`);
   return problemy;
 }
 

@@ -141,6 +141,7 @@ Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] zgłasza się po nią [
 
 {{opracowanie
 Walka z ochroną K Corp. jest dla niej nie do zniesienia, bo tnie na darmo: „Tniesz i tniesz, a rana zrasta się, zanim zdąży porządnie popłynąć krew. Dla Ryōshū nie mogło być gorszej walki.” Odkłada więc miecz i wymachuje samą pochwą „z kwaśną miną, najbardziej udręczoną, jaką u niej kiedykolwiek widziałem”, mamrocząc tylko: „Taak… Bywa i taka sztuka…” ([[pociski-hp|Pociski HP]]).
+}}
 
 ### Intervallo I
 

@@ -81,7 +81,38 @@ Czyżbym była za szybka?
 ## Historia
 
 {{dostawa
-$hist
+:::zapis
+## Południowa Sekcja 5 Stowarzyszenia Shi: historia Ishmael
+
+**Ishmael** (*Sekcja 5 Stowarzyszenia Shi*): Jednak muszę coś powiedzieć…
+Ishmael zagryzała wargi i mamrotała pod nosem.
+Prawdę mówiąc, w jej sercu od dawna wzbierała frustracja.
+Dyrektorka forsowała nierealne cele, a kolega miał charakter, który zupełnie nie pasował do stylu Stowarzyszenia.
+**Ishmael:** Ugh…
+Poprawiając bandaż na świeżo otwartej ranie, Ishmael cicho jęknęła. Choć pewnie nie tylko z tego powodu.
+Gdyby tylko zwierzyła się ze swoich trosk, w Mieście znalazłoby się sporo ludzi, którzy by ją zrozumieli.
+Dziesiątki przejść, które spotkały ją w Mieście, i cały ten czas tułaczki.
+Nawet po zdobyciu licencji Fiksera tkwiła na samym dole i wykonywała tylko czarną robotę, więc to wszystko musiało jej się wydawać nieefektywne i niesprawiedliwe.
+A czarna robota wcale nie była łatwa.
+Fikserzy niby brudzą sobie ręce krwią, ale nawet wśród nich są zlecenia, przed którymi każdy się wzbrania.
+Ishmael, poowijana bandażami tu i ówdzie, brała właśnie takie zlecenia na ochotnika.
+Kto wie, może to wyłącznie dzięki temu trafiła teraz do Stowarzyszenia Shi.
+Kiedy ledwie żywa wróciła z zadania, na którym życie wisiało na włosku, przy szpitalnym łóżku czekał na nią list z propozycją przyjęcia do Stowarzyszenia Shi.
+**Ishmael:** Choć nie sądziłam, że trafię na taką dyrektorkę…
+Kiedy tak wzdychała, z sąsiedniego pokoju dobiegł głośny krzyk.
+**Don Quixote** (*Sekcja 5 Stowarzyszenia Shi*): …mówię przecież!!
+Był to krzyk, jakiego Ishmael nigdy jeszcze nie słyszała u swojej dyrektorki: pełen szczerego gniewu.
+**Don Quixote:** Moi podopieczni harują w pocie czoła, a wy wciąż ślecie takie rozkazy?! Oto, co rzekłam!
+Ishmael wstrzymała oddech i przyłożyła ucho do drzwi gabinetu dyrektorki. Teraz słyszała rozmowę jeszcze wyraźniej.
+**Don Quixote:** Mnie też nie w smak prawić im kazania! Wiecie wy, jak mnie trzewia skręcają, gdy marnymi słówkami muszę ich zagrzewać: hej-hop, do roboty?!
+**Ishmael:** …
+Rozdrażnienie Ishmael szybko ustąpiło zamyśleniu.
+Cicho odsunęła ucho od drzwi i wróciła tam, skąd przyszła.
+Myślała, że jest już Fikserką, która coś niecoś wie, a wcale się nie zmieniła.
+Z takimi myślami Ishmael…
+**Ishmael:** Fuu…
+…tylko ciężko westchnęła.
+:::
 }}
 
 {{opracowanie

@@ -9,13 +9,35 @@ konteksty: [demian]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
 pojecia: [herezja, zlote-galezie, protezy]
 tagi: [canto-iii, n-corp, boss, kromer, wzgorze-trupow]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Demian wyjaśnia jej zamiar i przypisuje go samej Kromer.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Zmienia się w krajobraz, mówi o sobie jak o miejscu („rozedrzyj mnie i wypij”), a jej ciało działa inaczej niż wcześniej. Z drugiej strony nadal używa imienia Sinclaira i nadal chce, żeby do niej przyszedł. Nie wiadomo więc, czy to ona przeobrażona, czy coś, co używa jej wspomnień — a kronika nie daje sceny, w której ktoś to nazywa ([[zloty-jablko|Złote Jabłko]]; [[anomalie|Anomalie]]).
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Skutek zwycięstwa nie dowodzi, że jedynym celem Kromer było zabijanie.
+    poprzednio: |
+      Czwarta, „Rozkosz egzekucji”, mówi o niej więcej niż cały jej monolog: „po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze”. To nie jest mechanika odwagi, to mechanika nagrody za zabijanie. Kromer nie walczy, żeby przeżyć — walczy, żeby mieć kogo zabić ([[kromer|Kromer]]).
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Archiwum 204 wymienia cztery zdolności i odróżnia próg odwagi od stopniowego osłabienia Kromer.
+    poprzednio: |
+      Ma trzy Słowa — Znaki. Pierwsze i drugie to jej głos: „Groza gwizdania” osłabia Sinclaira, dopóki nie zbierze trzech Znaków, a „Odwaga silniejsza od strachu” nagradza go, gdy je zbierze. Mechanika jest więc streszczeniem dramatu: dopóki Sinclair wierzy Kromer, jest słabszy; kiedy przestaje, jest silniejszy. Trzecia moc — „Trzeba przyjąć ból!” — leczy ją, ale tylko wtedy, gdy któraś jej część krwawi lub jest oparzona, i słabnie z każdym Znakiem ([[znak|Znak]]).
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Przemiana w opowieści nie wyznacza początku całego starcia.
+    poprzednio: |
+      Kromer staje do walki dopiero wtedy, gdy przestaje być kobietą z młotem. „Nagle Kromer wydała z siebie upiorny śmiech i znieruchomiała”, a chwilę potem mówi: „Aaach…! Zaczęło się… Nareszcie nadszedł czas, kiedy spełni się moja ostateczna uraza!”. To, czym walczy, to wzgórze: „Wzgórze z mięsa wydzielało silny kwas i nogi Sinclaira bezwładnie się rozpuściły” ([[uraz-kromer|Uraza Kromer]]).
 utworzono: 2026-12-12
 ---
 
 ## Opis
 
 {{opracowanie
-Kromer staje do walki dopiero wtedy, gdy przestaje być kobietą z młotem. „Nagle Kromer wydała z siebie upiorny śmiech i znieruchomiała”, a chwilę potem mówi: „Aaach…! Zaczęło się… Nareszcie nadszedł czas, kiedy spełni się moja ostateczna uraza!”. To, czym walczy, to wzgórze: „Wzgórze z mięsa wydzielało silny kwas i nogi Sinclaira bezwładnie się rozpuściły” ([[uraz-kromer|Uraza Kromer]]).
+[[kromer|Kromer]] czeka na Sinclaira przy [[bezkresne-wzgorze-trupow|ołtarzu]]. W [[uraz-kromer|chwili przemiany]] nadal mówi do niego po imieniu. Teraz jednak już samo zbliżenie się do niej kosztuje go nogi. Rozpuszcza je kwas wydzielany przez wzgórze.
 }}
 
 {{opracowanie
@@ -23,15 +45,15 @@ Jej wyrok jest cielesny i eucharystyczny zarazem: „No… Sinclair. Rozedrzyj m
 }}
 
 {{opracowanie
-Ma trzy Słowa — Znaki. Pierwsze i drugie to jej głos: „Groza gwizdania” osłabia Sinclaira, dopóki nie zbierze trzech Znaków, a „Odwaga silniejsza od strachu” nagradza go, gdy je zbierze. Mechanika jest więc streszczeniem dramatu: dopóki Sinclair wierzy Kromer, jest słabszy; kiedy przestaje, jest silniejszy. Trzecia moc — „Trzeba przyjąć ból!” — leczy ją, ale tylko wtedy, gdy któraś jej część krwawi lub jest oparzona, i słabnie z każdym Znakiem ([[znak|Znak]]).
+Groza gwizdania i Odwaga silniejsza od strachu opisują dwie reakcje [[sinclair|Sinclaira]]. Dopóki nie zgromadzi trzech Znaków, gwizd go paraliżuje. Gdy ma ich dość, łatwiej mu się bronić i atakować. Im więcej Znaków, tym mniej siły Kromer odzyskuje dzięki cierpieniu. Nie wiadomo, czy [[znak|Sonya]] miał na myśli te same Znaki.
 }}
 
 {{opracowanie
-Czwarta, „Rozkosz egzekucji”, mówi o niej więcej niż cały jej monolog: „po pokonaniu wroga zyskuje 2 Pośpiechu i 5 Wzrost Obrażeń w następnej turze”. To nie jest mechanika odwagi, to mechanika nagrody za zabijanie. Kromer nie walczy, żeby przeżyć — walczy, żeby mieć kogo zabić ([[kromer|Kromer]]).
+Rozkosz egzekucji przynosi Kromer jeszcze więcej siły i pośpiechu, gdy pokona przeciwnika. Dla pozostałych najgroźniejsza okazuje się więc chwila tuż po śmierci towarzysza.
 }}
 
-{{model pewnosc=50 pytanie="Czy Kromer w tej walce jest jeszcze sobą?"
-Zmienia się w krajobraz, mówi o sobie jak o miejscu („rozedrzyj mnie i wypij”), a jej ciało działa inaczej niż wcześniej. Z drugiej strony nadal używa imienia Sinclaira i nadal chce, żeby do niej przyszedł. Nie wiadomo więc, czy to ona przeobrażona, czy coś, co używa jej wspomnień — a kronika nie daje sceny, w której ktoś to nazywa ([[zloty-jablko|Złote Jabłko]]; [[anomalie|Anomalie]]).
+{{model pewnosc=80 pytanie="Czy po przemianie Kromer nadal realizuje własny zamiar?"
+Wciąż wzywa Sinclaira do siebie. [[przybycie-demiana|Demian]] przypisuje jej zarówno pragnienie zostania bogiem, jak i starania o powtórzenie Wigilii. Jej słowa sprzed przemiany i po niej układają się w jeden plan, choć nie wiadomo, co z niej ocalało.
 }}
 
 ## Ciosy

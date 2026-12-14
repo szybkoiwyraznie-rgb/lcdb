@@ -167,6 +167,7 @@ Zna porządek [[gniazda|Gniazd]] z własnej strony szyby. Na punkcie kontrolnym 
 
 {{opracowanie
 W etapie 3-6 komentuje bezsensowną walkę jednym zdaniem, które zna z Zaułków: „Nie myślałam tylko, że ten bezsens będzie widać tak na bieżąco~” Jej własna Tożsamość z Lustra idzie tymczasem w przeciwną stronę — [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to Rodion, która w [[dzierzaca|Dzierżącej]] znalazła ukojenie, a w ludziach z Zaułków heretyków do oczyszczenia ([[pociski-hp|Pociski HP]]; [[tozsamosci|Tożsamości]]).
+}}
 
 ### Intervallo I
 

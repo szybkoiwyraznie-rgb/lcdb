@@ -321,3 +321,9 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 
 - Filtr organizacji wskazuje miejsce pracy tej wersji postaci. Sprawdź podpisy mówiących, przedstawienie się i tagi. Gdy brakuje karty organizacji, dodaj ją zamiast przypisywać Fiksera do Limbus Company. Sprawdź też dosłowną nazwę sezonu, nie kopiuj wydarzenia z sąsiedniej karty.
 - Rozdzielaj wypowiedzi od historii. Sam zwrot „Kierowniku” nie podaje imienia ani nie umieszcza słuchacza w zdarzeniach z dziennika. Nazwa E.G.O może powtarzać nazwę Anomalii. O tym, kto się kim opiekuje, mówi tekst dziennika.
+
+## 2.39. Widoczność hipotez i kompletność historii (2026-12-12)
+
+Sam poprawny cytat nie dowodzi, że na karcie znalazła się cała historia. Na kartach Ishmael z Shi i Rodion z Zwei (191 i 195) zamiast tekstu został `$hist`. Build i `npm run zapis` porównują teraz historię wraz z nagłówkiem z właściwym archiwum, także gdy historia ma osobny plik (125 i 126). Nie kopiuj historii do sceny.
+
+Sprawdzaj domknięcia warstw przed renderowaniem, na wszystkich typach kart. Pojedynczy nawias zamykający lub cztery zamiast dwóch potrafił ukryć następne pytanie w indeksie, mimo że było widoczne w źródle. Składnia wewnątrz `:::zapis` pozostaje dosłowna.

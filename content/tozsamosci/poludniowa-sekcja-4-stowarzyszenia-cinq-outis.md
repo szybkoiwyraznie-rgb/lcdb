@@ -17,19 +17,19 @@ utworzono: 2026-12-12
 
 {{opracowanie
 [[outis|Outis]] w Tożsamości Południowa Sekcja 4 Stowarzyszenia Cinq nie jest dowódcą ani uczniem — jest szpadzistką Sekcji 4, i mówi o tym bez ozdób: „ja, Outis, śmiem twierdzić, że moje umiejętności w niczym im nie ustępują”. To zdanie brzmi jak przechwałka, dopóki nie zobaczy się jej w walce: „Jakby odmierzała go linijką, przez cały czas walki dystans ani na moment się nie zmieniał”. Cała jej Tożsamość jest o dystansie ([[fikserzy|Fikserzy]]).
-}}}}
+}}
 
 {{opracowanie
 Ciosy nazywają się po francusku i po szermiersku: „Marche” (krok), „Punition” (kara), „Balestra Fente” (wypad z balestry), obrona „Retraite” (odwrót). Wszystkie trzy ataki kręcą się wokół Oddechu, który zamienia się w Pośpiech, i to jest mechaniczna strona tego, co narrator opisuje jako „o oddech wcześniej była już poza zasięgiem”. Jej wyróżnionym grzechem jest pycha — i jest to jedyna Tożsamość w kronice, która ma ten grzech w nazwie swojej zdolności ([[stowarzyszenie-cinq|Stowarzyszenie Cinq]]).
-}}}}
+}}
 
 {{opracowanie
 Dwie zdolności stałe też mówią o szermierce: bojowa „Zbicie” daje Pośpiech przy skutecznym uniku, a wsparcie „Rada mentora” pomaga temu sojusznikowi, który jest najszybszy. Jej rozmowy są o pojedynku i o etykiecie. „W walce każdy ruch ma znaczenie… ale ja uważam, że najważniejsze jest jedno starcie. To jedno, w które wkłada się szczere postanowienie, by przebić przeciwnika na wylot”. O walce z wieloma mówi z góry: „jeśli będą nadciągać gęsiego wąskim zaułkiem, poradzę sobie z każdą ich liczbą”. Porażkę przyjmuje z godnością, „bo przyjęcie wyniku z godnością to także etykieta pojedynkującego się” ([[calw|Calw]]; [[herezja|Herezja]]).
-}}}}
+}}
 
 {{model pewnosc=50 pytanie="Czy duma Outis jest wadą, czy tylko stylem?"
 Kwestie mówią o dumie wprost i bez wstydu („Zawsze w gotowości”, „Hmf, przewidywalne”, „Oto moje zwycięstwo”), a grzech wyróżniony to Pycha. Ale historia broni jej: dziennikarka przekreśla notatkę o dumie, bo „nie była to żadna przechwałka, tylko po prostu stwierdzenie faktu”. Możliwe więc, że Cinq nie karze dumy, ale jej nie wybacza — a Outis jest w tym stowarzyszeniu właśnie dlatego, że ma powód, by nią być ([[stowarzyszenie-cinq|Stowarzyszenie Cinq]]; [[outis|Outis]]).
-}}}}
+}}
 
 ## Słowa
 
@@ -83,6 +83,8 @@ Przyjęcie wyniku z godnością to także etykieta pojedynkującego się… praw
 
 {{dostawa
 :::zapis
+## Południowa Sekcja 4 Stowarzyszenia Cinq: historia Outis
+
 **Outis** (*Sekcja 4 Stowarzyszenia Cinq*): Rozumiem. Była już pani na wywiadzie w Sekcji 5.
 **Dziennikarka** (*???*): Tak… Bardzo energiczna osoba.
 **Outis:** Dyrektor Sekcji 5 Południa… Don Quixote, jeśli się nie mylę. Słyszałam o niej niejedno.

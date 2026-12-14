@@ -1,3 +1,11 @@
+## 2026-12-12 — Szkarłatne Spojrzenie
+
+[[kim-jest-vergilius|Vergilius]] budzi zachwyt Hopkinsa i Don Quixote. Co właściwie wiadomo o [[fikserzy|Barwnych Fikserach]]? A w zapiskach Dantego [[r-corp|R Corp.]] występuje po obu stronach umowy.
+
+## 2026-12-12 — Chłopiec w niebieskim szaliku
+
+[[demian-uczen|Demian]] słyszy [[zegarowa-glowa|głos Dantego]]. Sinclair pamięta czerwony błysk, a Sonya mówi o [[znak|Znaku]]. Czy każdy z nich widzi to samo? W Lustrze [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Ishmael]] przystaje pod drzwiami gabinetu, a [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Rodion]] próbuje nie rzucać się w oczy.
+
 ## 2026-12-12 — Kto dzierży młot?
 
 Na rynku [[guido-wytrwaly|Guido]] mówi o Dzierżącej. Pod płonącym domem [[pozoga|zwraca się do niej wprost]]. W świecie [[sredni-mlot-n-corp-rodion|Rodion]] ten sam tytuł nosi ktoś inny.

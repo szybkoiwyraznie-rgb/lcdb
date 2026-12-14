@@ -3,10 +3,29 @@ typ: pojecie
 slug: znak
 tytul: Znak
 rodzaj: zjawisko
-postacie: [sonya, rodion, sinclair, dante]
+postacie: [sonya, rodion, sinclair, dante, demian-uczen]
 frakcje: [jurodiwi, n-corp]
 watki: [skarb-u-kresu-piekla]
 tagi: [canto-ii]
+konteksty: [demian]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    pewnosc_poprzedniego: 65
+    poprzednio: |
+      W *[[demian|Demianie]]* znamię Kaina jest znakiem noszonym na czole, którego świat odczytuje jako piętno, a nosiciel odbiera jako wyróżnienie — i to [[sinclair|Sinclair]], bohater tej opowieści, „przez chwilę na czole” [[dante|Dantego]] coś widzi. W kronice Znak także pada na czole: [[sonya|Sonya]] zapowiada „dziecko, które i na tobie odcisnęło ślad”, i każe szukać go „u kilku twoich przyjaciół”. Współbrzmienie jest silne: znak, który oddziela nosiciela i prowadzi go własną drogą. Przeciw: Znak Sonyi daje „siłę, by kogokolwiek prowadzić” — czego znamię Kaina nie obiecuje, a opowieść mówi o Znaku jak o czymś, co się nosi od dziecka, nie jak o ranie.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Znak łączy dwie rzeczy: władzę prowadzenia ludzi i „dziecko” na czole, które odcisnęło ślad. Sonya widzi go „u kilku twoich przyjaciół” Rodion i „i na tobie” Dantego — najpewniej na czole, bo tam Sinclair coś dostrzega. Co dokładnie jest Znakiem — rana, towarzysz, przeznaczenie — opowieść nie mówi; wiemy tylko, że bez niego nie prowadzi się nikogo i że Znaku nie da się zdobyć, bo ślad odciska się bez pytania.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    poprzednio: |
+      [[sonya|Sonya]] wymaga „Znaku” od przywódcy: bez niego nie ma „siły, by kogokolwiek prowadzić” — i dlatego [[rodion|Rodion]], która „nie ma Znaku” i „nie potrafi Znaku nawet dostrzec”, odchodzi z jego planów. Znak jest jednak czymś, co się nosi: Sonya mówi o „dziecku, które i na tobie odcisnęło ślad” — [[dante|Dante]] ma ślad na czole, [[sinclair|Sinclair]] sam przez chwilę widzi na nim coś i przeprasza. Kto nosi Znak, ten go nie wybiera — ślad odciska się sam ([[wyznanie-rodion|Wyznanie Rodion]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
 utworzono: 2026-12-06
 ---
 
@@ -43,13 +62,19 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-[[sonya|Sonya]] wymaga „Znaku” od przywódcy: bez niego nie ma „siły, by kogokolwiek prowadzić” — i dlatego [[rodion|Rodion]], która „nie ma Znaku” i „nie potrafi Znaku nawet dostrzec”, odchodzi z jego planów. Znak jest jednak czymś, co się nosi: Sonya mówi o „dziecku, które i na tobie odcisnęło ślad” — [[dante|Dante]] ma ślad na czole, [[sinclair|Sinclair]] sam przez chwilę widzi na nim coś i przeprasza. Kto nosi Znak, ten go nie wybiera — ślad odciska się sam ([[wyznanie-rodion|Wyznanie Rodion]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
+[[wyznanie-rodion|Sonya]] twierdzi, że Rodion ani nie ma Znaku, ani nie potrafi go dostrzec. Sam widzi go u kilku jej przyjaciół. Nie wymienia ich imion. To on łączy zdolność widzenia Znaku z siłą potrzebną do prowadzenia ludzi.
 }}
 
-{{model pewnosc=60 pytanie="Czym jest Znak i komu Sonya go widział przy Rodion?"
-Znak łączy dwie rzeczy: władzę prowadzenia ludzi i „dziecko” na czole, które odcisnęło ślad. Sonya widzi go „u kilku twoich przyjaciół” Rodion i „i na tobie” Dantego — najpewniej na czole, bo tam Sinclair coś dostrzega. Co dokładnie jest Znakiem — rana, towarzysz, przeznaczenie — opowieść nie mówi; wiemy tylko, że bez niego nie prowadzi się nikogo i że Znaku nie da się zdobyć, bo ślad odciska się bez pytania.
+{{model pewnosc=55 pytanie="Czy Sinclair potrafi dostrzec Znak?"
+W [[wnetrze-lodowego-zamku|lodowym zamku]] zaczyna mówić o czole, ale nie kończy myśli. W [[klasa|klasie]] widzi czerwony błysk na czole [[demian-uczen|Demiana]]. W obu wypadkach natychmiast wątpi we własny wzrok. Sam Sonya nie opisuje wyglądu Znaku.
 }}
 
-{{model pewnosc=65 pytanie="Czy Znak na czole to znamię Kaina?"
-W *[[demian|Demianie]]* znamię Kaina jest znakiem noszonym na czole, którego świat odczytuje jako piętno, a nosiciel odbiera jako wyróżnienie — i to [[sinclair|Sinclair]], bohater tej opowieści, „przez chwilę na czole” [[dante|Dantego]] coś widzi. W kronice Znak także pada na czole: [[sonya|Sonya]] zapowiada „dziecko, które i na tobie odcisnęło ślad”, i każe szukać go „u kilku twoich przyjaciół”. Współbrzmienie jest silne: znak, który oddziela nosiciela i prowadzi go własną drogą. Przeciw: Znak Sonyi daje „siłę, by kogokolwiek prowadzić” — czego znamię Kaina nie obiecuje, a opowieść mówi o Znaku jak o czymś, co się nosi od dziecka, nie jak o ranie.
+{{model pewnosc=65 pytanie="Czy czerwony błysk przywodzi na myśl znamię Kaina?"
+W [[demian|powieści Hessego]] szkolny kolega Sinclaira odczytuje znamię jako wyróżnienie. W Calw to właśnie [[demian-uczen|na czole kolegi]] Sinclair widzi coś niezwykłego. Podobieństwo obrazu nie przesądza, co Sonya nazywa Znakiem.
+}}
+
+## Gwizd Kromer
+
+{{opracowanie
+W [[kromer-boss|starciu z Kromer]] trzy Znaki wystarczają, by miejsce strachu zajęła odwaga. [[sinclair|Sinclair]] może wtedy stawić jej czoło. Sonya mówił o prowadzeniu innych, nie o liczbie Znaków.
 }}

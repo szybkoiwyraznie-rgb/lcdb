@@ -7,9 +7,31 @@ rodzaj: powiesc
 dzielo: "Demian. Historia młodości Emila Sinclaira"
 autor: Hermann Hesse
 rok: 1919
-postacie: [sinclair, kromer]
+postacie: [sinclair, kromer, demian-uczen]
 tagi: [pierwowzor, grzesznicy]
 zrodla: [https://en.wikipedia.org/wiki/Demian]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Demian w Calw
+    zmiana: Znajomość sprawy klucza nie dowodzi przewidzenia zbrodni.
+    poprzednio: |
+      I właśnie wtedy okazuje się, że wie o kluczu: „Czyli w końcu dałeś Kromer ten klucz”. Sinclair pyta „Skąd wiesz?”, a narrator dodaje: „Demian potrafił odgadnąć wszystko, nawet to, czego mu nie powiedziałem. Kiedy raz go o to zapytałem, powiedział tylko: »Wystarczy uważnie przyglądać się ludziom«”. To jedyne wyjaśnienie jego wiedzy w całej kronice — i jest to wyjaśnienie, które niczego nie wyjaśnia. Demian wiedział o Wigilii i nie powiedział ani słowa, a Sinclair notuje: „Do dziś się nad tym zastanawiam” ([[wigilia|Wigilia]]; [[znak|Znak]]).
+  - data: "2026-12-12 23:59"
+    fragment: Demian w Calw
+    zmiana: W finale obaj wracają do wspólnej rozmowy. Postać oddzielono od powieści.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Opowieść podaje imię, wygląd i poglądy, ale nie mówi, skąd Demian wie o Peryferiach ani dlaczego Kromer „udawała, że mnie nie zna” w dni, kiedy przychodził. W powieści Hessego Demian jest przewodnikiem, który popycha Sinclaira ku sobie samemu; w Calw jest chłopcem, który mówi rzeczy zbyt dorosłe na ucznia i znika z kadru przed piwnicą. Czy jest tu tym samym przewodnikiem, czy tylko postacią o tym imieniu — karta zostawia otwarte ([[klasa|Klasa]]; [[kromer|Kromer]]).
+  - data: "2026-12-12 23:59"
+    fragment: Znamię Kaina
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    poprzednio: |
+      Zbieżność jest wyraźna, ale niepełna. Wspólne: znak na czole, który odciska się sam, oddziela nosiciela od innych i jest czytelny tylko dla tych, którzy sami go noszą — Sinclair widzi go u Dantego, choć nie potrafi go nazwać. Różne: w *Demianie* znak jest piętnem, które świat czyta jako zbrodnię, w kronice — przepustką do prowadzenia ludzi. Opowieść nie mówi, czy jej Znak ma coś wspólnego z biblijnym Kainem, więc zostaje przy współbrzmieniu obrazu, bez rozstrzygania źródła.
+  - data: "2026-12-12 23:59"
+    fragment: Znamię Kaina
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    poprzednio: |
+      W kronice znak trafia na czoło dokładnie tak samo: [[sonya|Sonya]] mówi [[rodion|Rodion]], że „nie ma Znaku”, a widzi go „u kilku twoich przyjaciół”, i zapowiada „dziecko, które i na tobie odcisnęło ślad” — [[sinclair|Sinclair]] zaś przez chwilę widzi coś „na czole tego pana”, czyli [[dante|Dantego]] ([[znak|Znak]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]). Ważniejsza od samego znaku jest jednak różnica w jego cenie: u Hessego znak oddziela nosiciela od świata i czyni go samotnym, a u Sonyi jest warunkiem władzy — bez niego „nie masz w sobie siły, by kogokolwiek prowadzić”. Rodion odmawia wejścia w świat, który oferuje jej Sonya, i zostaje bez znaku, we własnym zimnie.
 utworzono: 2026-11-29
 ---
 
@@ -52,11 +74,11 @@ W *Demianie* Emil Sinclair po raz pierwszy słyszy od kolegi, Maxa Demiana, wyk�
 }}
 
 {{opracowanie
-W kronice znak trafia na czoło dokładnie tak samo: [[sonya|Sonya]] mówi [[rodion|Rodion]], że „nie ma Znaku”, a widzi go „u kilku twoich przyjaciół”, i zapowiada „dziecko, które i na tobie odcisnęło ślad” — [[sinclair|Sinclair]] zaś przez chwilę widzi coś „na czole tego pana”, czyli [[dante|Dantego]] ([[znak|Znak]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]). Ważniejsza od samego znaku jest jednak różnica w jego cenie: u Hessego znak oddziela nosiciela od świata i czyni go samotnym, a u Sonyi jest warunkiem władzy — bez niego „nie masz w sobie siły, by kogokolwiek prowadzić”. Rodion odmawia wejścia w świat, który oferuje jej Sonya, i zostaje bez znaku, we własnym zimnie.
+[[klasa|W szkolnym wspomnieniu]] Sinclair dostrzega na czole [[demian-uczen|Demiana]] czerwony błysk. Sam zastanawia się, czy to nie słońce. [[sonya|Sonya]] mówi o [[znak|Znaku]], ale nie podaje ani jego barwy, ani miejsca, w którym go widać.
 }}
 
 {{model
-Zbieżność jest wyraźna, ale niepełna. Wspólne: znak na czole, który odciska się sam, oddziela nosiciela od innych i jest czytelny tylko dla tych, którzy sami go noszą — Sinclair widzi go u Dantego, choć nie potrafi go nazwać. Różne: w *Demianie* znak jest piętnem, które świat czyta jako zbrodnię, w kronice — przepustką do prowadzenia ludzi. Opowieść nie mówi, czy jej Znak ma coś wspólnego z biblijnym Kainem, więc zostaje przy współbrzmieniu obrazu, bez rozstrzygania źródła.
+W powieści Demian proponuje inną lekturę znanej historii. W Calw to Sinclair próbuje odczytać coś z twarzy Demiana. Ta zamiana ról łączy oba obrazy nawet wtedy, gdy nie wiemy, czy błysk jest znamieniem.
 }}
 
 ## Demian w Calw
@@ -66,15 +88,15 @@ Demian wchodzi wreszcie do opowieści własnym imieniem — w [[klasa|Klasie]] j
 }}
 
 {{opracowanie
-Dwa szczegóły łączą go z kartą kontekstu. Pierwszy to znamię: „Przez chwilę wydało mi się, że na jego czole zalśniło coś tajemniczego i czerwonego. Przywidziało mi się?” — a kronika zna [[znak|Znak]] właśnie jako rzecz noszoną na czole i czytaną przez świat jako piętno. Drugi to sen z drabiną i zgaszonymi światłami Miasta: „Cicha śmierć, w której nic się nie porusza. Tak. To śmierć sama w sobie”. To pierwszy raz, kiedy ktoś w tej opowieści mówi o końcu Miasta bez emocji ([[znak|Znak]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+W szkole Demian opowiada o drabinie, z której widać świat aż po [[peryferia|Peryferia]]. Potem w całym Mieście gasną światła. Na [[uliczka-w-poludniowym-sloncu|uliczce]] mówi już o końcu świata jednego człowieka: „Sinclair. Twój świat pękł.”
 }}
 
 {{opracowanie
 Jego pogląd na Peryferia jest przeciwieństwem świata Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili. Myślisz, że w tym Gnieździe jest wolność i miłość? Peryferia są bogatsze niż to miejsce”. Sinclair słucha tego „przestraszony”, bo „na Peryferia nikomu nie wolno było chodzić i nikt nie mógł tam dotrzeć” — a Demian mówi o nich jak o czymś, co widział ([[peryferia|Peryferia]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy Demian w Calw jest tym samym Demianem, którego Sinclair zna ze snu o drabinie?"
-Opowieść podaje imię, wygląd i poglądy, ale nie mówi, skąd Demian wie o Peryferiach ani dlaczego Kromer „udawała, że mnie nie zna” w dni, kiedy przychodził. W powieści Hessego Demian jest przewodnikiem, który popycha Sinclaira ku sobie samemu; w Calw jest chłopcem, który mówi rzeczy zbyt dorosłe na ucznia i znika z kadru przed piwnicą. Czy jest tu tym samym przewodnikiem, czy tylko postacią o tym imieniu — karta zostawia otwarte ([[klasa|Klasa]]; [[kromer|Kromer]]).
+{{opracowanie
+[[przybycie-demiana|Przy ołtarzu]] Sinclair rozpoznaje szkolnego kolegę. Demian odwołuje się do ich dawnej rozmowy o strachu, a Sinclair kończy za niego zdanie. Wspólna pamięć łączy chłopca w szaliku z uczniem z Calw.
 }}
 
 {{opracowanie
@@ -82,7 +104,7 @@ W [[szyb-wentylacyjny|Szybie wentylacyjnym]] Demian robi coś, czego nie robi ni
 }}
 
 {{opracowanie
-I właśnie wtedy okazuje się, że wie o kluczu: „Czyli w końcu dałeś Kromer ten klucz”. Sinclair pyta „Skąd wiesz?”, a narrator dodaje: „Demian potrafił odgadnąć wszystko, nawet to, czego mu nie powiedziałem. Kiedy raz go o to zapytałem, powiedział tylko: »Wystarczy uważnie przyglądać się ludziom«”. To jedyne wyjaśnienie jego wiedzy w całej kronice — i jest to wyjaśnienie, które niczego nie wyjaśnia. Demian wiedział o Wigilii i nie powiedział ani słowa, a Sinclair notuje: „Do dziś się nad tym zastanawiam” ([[wigilia|Wigilia]]; [[znak|Znak]]).
+Sinclair nie zdradził mu, że oddał Kromer klucz. Demian twierdzi, że wystarczy uważnie przyglądać się ludziom. Nie mówi, czy wiedział, co wydarzy się w [[wigilia|Wigilię]].
 }}
 
 ## Kromer

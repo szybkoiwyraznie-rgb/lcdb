@@ -43,7 +43,6 @@ Dziwnie było patrzeć, jak siedzą cicho, inaczej niż zwykle, jakby ktoś utar
 **Dante:** Nie wiem, co między nimi zaszło, ale… czy Vergilius nie traktuje go zbyt ostro?
 
 :::
-}
 
 ### Dwie postawy
 

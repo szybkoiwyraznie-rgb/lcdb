@@ -7,21 +7,48 @@ skrot: R Corp.
 watki: [wojna-gniazd]
 pojecia: [skrzydla, fikserzy, osobliwosc]
 tagi: [miasto, skrzydla, zlecenia]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: W notatkach Dantego
+    zmiana: Dante opisuje usługi wojskowe w zapiskach z 984.5.7, a z rozmów z Tożsamościami zna podział 4. Stada.
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      [[lobotomy-corporation|L Corp.]] produkowała energię, [[j-corp|J Corp.]] pilnowała szczęścia, [[k-corp|K Corp.]] sprzedawała zdrowie, a [[n-corp|N Corp.]] objawia się przez wiarę. O R Corp. wiadomo tylko, że zleca i że jego kontrakt jest nobilitacją — co pasuje do Skrzydła, które sprzedaje siłę albo ochronę. Opowieść nie dała ani jednej poszlaki o jego Osobliwości.
+  - data: "2026-12-12 23:59"
+    fragment: W notatkach Dantego
+    zmiana: Dante opisuje usługi wojskowe w zapiskach z 984.5.7, a z rozmów z Tożsamościami zna podział 4. Stada.
+    poprzednio: |
+      Drugi zapisek wchodzi w strukturę Skrzydła: R Corp. dzieli się na „4. Stado” i trzy zespoły — Królików, Reniferów i Nosorożców. Króliki to „wszechstronni bojownicy do różnych operacji”, Reniferom „po jakimś zabiegu wyrosło na głowie poroże, którym zamieniają siłę umysłu w fizyczne uderzenie” (i dlatego „ciągle łupie ich w głowie”), a Nosorożce, których Dante nie spotkał, „specjalizuje się chyba w rozwalaniu wszystkiego dookoła”.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Dante opisuje usługi wojskowe w zapiskach z 984.5.7, a z rozmów z Tożsamościami zna podział 4. Stada.
+    poprzednio: |
+      Opowieść do etapu 3-17 nie pokazała R Corp. w żadnej scenie — wyprawa nigdy nie dotarła do jego Gniazda, a wszystko, co o nim wiadomo, pochodzi z notatek [[dante|Dantego]] i ze wspomnień [[tozsamosci|Tożsamości]]. Z dwudziestu sześciu [[skrzydla|Skrzydeł]] to jedno z tych, o których wiadomo przede wszystkim to, że jego podpis coś znaczy.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Dante opisuje usługi wojskowe w zapiskach z 984.5.7, a z rozmów z Tożsamościami zna podział 4. Stada.
+    poprzednio: |
+      Dla biura takie zlecenie jest miarą pozycji. „Ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że jego biuro ma już spore uznanie” — więc Skrzydło jest najwyższym zleceniodawcą w Mieście, a kontrakt od niego zamyka drogę od dołu drabiny [[fikserzy|Fikserów]] do samej góry.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Dante opisuje usługi wojskowe w zapiskach z 984.5.7, a z rozmów z Tożsamościami zna podział 4. Stada.
+    poprzednio: |
+      Skrzydło Miasta, które w kronice występuje wyłącznie jako zleceniodawca. W Świecie Lustrzanym [[fikser-biura-trzonowiec-yi-sang|Fiksera Biura Trzonowiec]] [[yi-sang|Yi Sang]] mówi o zleceniu „od Skrzydła, od samego [[skrzydla|R Corp.]]” i tłumaczy, co ono znaczy: „Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane.” ([[biuro-trzonowiec|Biuro Trzonowiec]]).
 utworzono: 2026-12-08
 ---
 
 ## Opis
 
 {{opracowanie
-Skrzydło Miasta, które w kronice występuje wyłącznie jako zleceniodawca. W Świecie Lustrzanym [[fikser-biura-trzonowiec-yi-sang|Fiksera Biura Trzonowiec]] [[yi-sang|Yi Sang]] mówi o zleceniu „od Skrzydła, od samego [[skrzydla|R Corp.]]” i tłumaczy, co ono znaczy: „Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia. Zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane.” ([[biuro-trzonowiec|Biuro Trzonowiec]]).
+[[skrzydla|Skrzydło]] z Gniazdem w [[dystrykt-18|Dystrykcie 18]]. Według [[dante|Dantego]] R Corp. oferuje usługi wojskowe przypominające najemnictwo. [[outis|Outis]] zwraca uwagę na doświadczenie i nastawienie żołnierzy. [[gregor|Gregor]] wie, jak niezwykłe jest już samo to, że nie wpadają w panikę.
 }}
 
 {{opracowanie
-Dla biura takie zlecenie jest miarą pozycji. „Ostatnio udało się zdobyć zlecenie od Skrzydła, od samego R Corp., to znaczy pewnie, że jego biuro ma już spore uznanie” — więc Skrzydło jest najwyższym zleceniodawcą w Mieście, a kontrakt od niego zamyka drogę od dołu drabiny [[fikserzy|Fikserów]] do samej góry.
+W [[fikser-biura-trzonowiec-yi-sang|historii Yi Sanga]] role się odwracają. To R Corp. zleca pracę [[biuro-trzonowiec|Biuru Trzonowiec]]. Dla Fiksera taki kontrakt oznacza, że Skrzydło uznało umiejętności jego biura.
 }}
 
 {{opracowanie
-Opowieść do etapu 3-17 nie pokazała R Corp. w żadnej scenie — wyprawa nigdy nie dotarła do jego Gniazda, a wszystko, co o nim wiadomo, pochodzi z notatek [[dante|Dantego]] i ze wspomnień [[tozsamosci|Tożsamości]]. Z dwudziestu sześciu [[skrzydla|Skrzydeł]] to jedno z tych, o których wiadomo przede wszystkim to, że jego podpis coś znaczy.
+Wyprawa nie odwiedziła Gniazda R Corp. Wiadomości o jego żołnierzach pochodzą z rozmów w autobusie, w tym z [[tozsamosci|Tożsamościami]].
 }}
 
 ## W notatkach Dantego
@@ -65,13 +92,13 @@ Notatki Dantego z 984.5.7 i 984.5.9 mówią o R Corp. więcej niż wszystkie wcz
 }}
 
 {{opracowanie
-Drugi zapisek wchodzi w strukturę Skrzydła: R Corp. dzieli się na „4. Stado” i trzy zespoły — Królików, Reniferów i Nosorożców. Króliki to „wszechstronni bojownicy do różnych operacji”, Reniferom „po jakimś zabiegu wyrosło na głowie poroże, którym zamieniają siłę umysłu w fizyczne uderzenie” (i dlatego „ciągle łupie ich w głowie”), a Nosorożce, których Dante nie spotkał, „specjalizuje się chyba w rozwalaniu wszystkiego dookoła”.
+W skład 4. Stada wchodzą trzy zespoły. Króliki podejmują się rozmaitych zadań. Renifery skarżą się na ból głowy po zabiegu, dzięki któremu wyrosło im poroże. O Nosorożcach Dante wie najmniej, bo nie spotkał żadnego z nich.
 }}
 
 {{opracowanie
-Dante notuje to wszystko z rozmów z [[tozsamosci|Tożsamościami]] z R Corp., nie z własnej podróży — więc R Corp. wchodzi do kroniki nie jako miejsce, które odwiedziliśmy, ale jako świat, do którego zaglądaliśmy przez Lustro. To pierwszy raz, kiedy notatka Dantego mówi o Skrzydle, którego wyprawa nigdy nie widziała ([[lustro|Lustro]]; [[lustrzana-kolej-refrakcyjna|Lustrzana kolej refrakcyjna]]).
+U Reniferów siła umysłu zamienia się w fizyczne uderzenie. Dante opisuje skutek zabiegu, ale nie nazywa go [[osobliwosc|Osobliwością]] R Corp.
 }}
 
-{{model pewnosc=40 pytanie="Czym R Corp. różni się od innych Skrzydeł, które kronika już zna?"
-[[lobotomy-corporation|L Corp.]] produkowała energię, [[j-corp|J Corp.]] pilnowała szczęścia, [[k-corp|K Corp.]] sprzedawała zdrowie, a [[n-corp|N Corp.]] objawia się przez wiarę. O R Corp. wiadomo tylko, że zleca i że jego kontrakt jest nobilitacją — co pasuje do Skrzydła, które sprzedaje siłę albo ochronę. Opowieść nie dała ani jednej poszlaki o jego Osobliwości.
+{{opracowanie
+Dla Dantego różnica tkwi w tym, co trafia do klienta. Zamiast kolejnego udogodnienia R Corp. oferuje usługi ludzi, którzy potrafią zachować zimną krew na froncie.
 }}

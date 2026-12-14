@@ -10,7 +10,7 @@ status: rozegrane
 nastepny: intervallo-i-hell-s-chicken
 epizody: [gniazdo-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
-postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang]
+postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang, demian-uczen]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
 tagi: [galaz, k-corp, canto-iii]
 utworzono: 2026-12-06

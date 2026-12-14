@@ -78,6 +78,9 @@ Akcja nieudana. Wszyscy wykitowali i nic z tego nie wyszło. Tsk, to wspaniałe 
 ## Historia
 
 {{dostawa
+:::zapis
+## Zastępca kierownika LCCB: historia Ryōshū
+
 **Prowadzący szkolenie** (*LCCB*): Proszę państwa, nowi pracownicy. Powtarzam to już któryś raz, ale…
 **Prowadzący szkolenie:** Celem tego szkolenia jest wzmocnienie gotowości psychicznej do walki, więc bardzo proszę o współpracę.
 **Ryōshū** (*Zastępca kierownika LCCB*): …
@@ -125,6 +128,7 @@ Coś zabrała ona, coś zabrano jej, a Ryōshū z zadowoloną miną zaciągnęł
 **Ryōshū:** Celem było znalezienie jakichś współrzędnych… Jak im zaniosę je razem z workami na zwłoki tych byłych starszych kolegów, to pewnie nieźle mnie potraktują.
 **Ryōshū:** Odtąd… będą mnie przydzielać tylko do zabawnej roboty, nie? Hm.
 Uśmiechnęła się szeroko, jakby wszystko poszło po jej myśli, wypluła dopalony niedopałek i ruszyła dalej w głąb budynku.
+:::
 }}
 
 {{opracowanie

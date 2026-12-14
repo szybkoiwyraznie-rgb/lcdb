@@ -17,7 +17,7 @@ utworzono: 2026-12-12
 
 {{opracowanie
 [[gregor|Gregor]] w tej Tożsamości jest pomocnikiem w lokalu, który w Zaułkach Dystryktu 23 robi paszteciki z ludzkiego mięsa. Pracuje u [[ryoshu|Ryōshū]], a jego kwestie mówią o pracy więcej niż nazwa: „Rano lokal zamknięty. …To pora, kiedy zdobywamy składniki”, „…Nie kręć się o tej porze przed lokalem. …Omal cię nie wziąłem za składnik”. „Składnik” jest w tej karcie słowem na człowieka ([[syndykaty|Syndykaty]]; [[ryoshu|Ryōshū]]).
-}}}}
+}}
 
 {{opracowanie
 Jego ciosy nazywają się jak praca w kuchni — „Świeżość przede wszystkim”, „Świeży jesteś?”, „Rozbiór składnika” — a obrona to po prostu „Garda”. Krwawienie zostaje po każdym cięciu, a samo miejsce mówi za siebie: Syndykat, Zaułki, R.P.M. Gregor w tej Tożsamości jest rzeźnikiem, który nauczył się mówić o ludziach jak o towarze ([[tozsamosci|Tożsamości]]).
@@ -25,15 +25,15 @@ Jego ciosy nazywają się jak praca w kuchni — „Świeżość przede wszystki
 
 {{opracowanie
 Dwie rzeczy trzymają go przy życiu dłużej, niż powinien. Pierwsza to „Zapakowane placki” — odzyskuje siły na początku walki, jakby ktoś podrzucił mu jedzenie w przerwie. Druga to „Pomoc w kuchni”: na początku walki najsłabszy sojusznik odzyskuje część życia, a leczenie „Improwizacji w kuchni” [[ryoshu|Ryōshū]] rośnie. Gregor jest w tej karcie nie tylko rzeźnikiem, ale i kimś, kto podaje — i to jedyna czułość, na jaką go w tym lokalu stać.
-}}}}
+}}
 
 {{opracowanie
 Jego humor jest obrzydliwy i celowo swojski: „Że niby powinienem gasić papierosa przy gotowaniu…? Przecież to najlepsza przyprawa, co ty gadasz…?”, „Paszteciki, że palce lizać… zjadłbym”. To ten sam Gregor, który w autobusie narzeka na „robaczego jegomościa” — tylko w kuchni jego narzekanie stało się fachowym językiem ([[charon|Charon]]).
-}}}}
+}}
 
 {{model pewnosc=55 pytanie="Czy Gregor naprawdę chce przejąć lokal po Ryōshū?"
 Historia kończy się zdaniem, którego nikt nie słucha: „Ciągle mnie wkurza i co chwila grozi, że mnie wyleje, aż mnie szlag trafia… ale jako nauczycielka gotowania nie jest zła… więc na razie trzeba jej słuchać. Na razie.”, a narrator dopytuje: „Co zamierza zrobić, kiedy to »na razie« minie?”. Ofiara podsuwa mu myśl („powinien pan sprzątnąć tę, co tam na górze firmuje wszystko swoim imieniem”), a Gregor odpowiada „Ho, ho… To niezły pomysł, co?” — ale to może być tylko kpina z przerażonego człowieka ([[ryoshu|Ryōshū]]; [[limbus-company|Limbus Company]]).
-}}}}
+}}
 
 ## Słowa
 
@@ -87,6 +87,8 @@ Ugh… To pewnie było niesmaczne mięso.
 
 {{dostawa
 :::zapis
+## Pomoc kuchenna R.P.M.: historia Gregora
+
 **Ciamajdowaty zbir** (*???*): Haa, ha… Mam cię! Ty gnoju! Dawaj wszystko, co masz!
 Gregor został zapędzony w ślepy zaułek. Naprzeciw stał ktoś, kto go ścigał.
 Poprawił chwyt na długim mieczu, trzymanym oburącz, i powoli wyrównywał oddech. Wyglądał, jakby lada chwila miał rozpłatać Gregora na dwoje.

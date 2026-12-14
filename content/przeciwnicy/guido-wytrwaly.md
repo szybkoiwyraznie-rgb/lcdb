@@ -11,6 +11,12 @@ tagi: [canto-iii, n-corp, inkwizycja, calw]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: Starcia
+    zmiana: Zestawienie obu wypowiedzi Guida rozdziela jego własny los od groźby pościgu.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Guido mówi o Młocie jak o rzeczy, która działa dalej bez niego — i rzeczywiście, Inkwizycja wróci w tej samej scenie, a Saude zostaje, żeby ją zatrzymać. Z drugiej strony Nagel und Hammer to organizacja, którą Guido reprezentuje do końca, więc zdanie może być po prostu ostatnim kazaniem. Opowieść nie pokazuje, kto po nim przyjdzie — tylko że ktoś przychodzi ([[nagel-und-hammer|Nagel und Hammer]]).
+  - data: "2026-12-12 23:59"
+    fragment: Starcia
     zmiana: Rozróżniono upadek na dziedzińcu i śmierć po powrocie w filii.
     poprzednio: |
       Guido nie ginie w [[filia-k-02|Filii K-02]] — wraca po walce, gdy „większość Grzeszników była ciężko ranna albo martwa”, i dusi [[dante|Dantego]] jedną ręką. Zatrzymuje go [[sinclair|Sinclair]], wbijając mu gwóźdź w plecy, a zabija [[saude|Saude]] strzałem w głowę. Przed śmiercią Guido nie błaga — wykłada doktrynę: „Dzierżąca rzekła niegdyś… że i ty mógłbyś być tym, który dzierży. Wszelako… dzierżysz nie w tę stronę”. To zdanie jest całym jego światem: heretykiem jest ten, czyja moc działa w złą stronę, nie ten, kto sprzeciwia się [[nagel-und-hammer|Nagel und Hammer]] ([[herezja|Herezja]]; [[dzierzaca|Dzierżąca]]).
@@ -62,8 +68,8 @@ Młot Dzierżącego działa na jego własny oddział. Dopóki Guido żyje, jego 
 Dante nie sprawdził, czy Guido oddychał po upadku na dziedzińcu. [[ostatni-strzal|W filii]] to on sam nie może zaczerpnąć tchu w uścisku Inkwizytora. [[sinclair|Sinclair]] uwalnia go, a [[saude|Saude]] oddaje ostatni strzał. Guido pada i już się nie porusza.
 }}
 
-{{model pewnosc=45 pytanie="Czy „Młot nie przestanie was ścigać” to groźba, czy wyrok na samego siebie?"
-Guido mówi o Młocie jak o rzeczy, która działa dalej bez niego — i rzeczywiście, Inkwizycja wróci w tej samej scenie, a Saude zostaje, żeby ją zatrzymać. Z drugiej strony Nagel und Hammer to organizacja, którą Guido reprezentuje do końca, więc zdanie może być po prostu ostatnim kazaniem. Opowieść nie pokazuje, kto po nim przyjdzie — tylko że ktoś przychodzi ([[nagel-und-hammer|Nagel und Hammer]]).
+{{model pewnosc=70 pytanie="Kogo Guido nazywa Młotem w ostatniej groźbie?"
+W [[pozoga-2|Pożodze]] przedstawia się słowami „Jam jest Młot.” Po [[ostatni-strzal|strzale Saude]] grozi, że Młot nie przestanie ich ścigać. Skoro sam upada i już się nie porusza, mówi zapewne w imieniu pozostałych [[nagel-und-hammer|Inkwizytorów]].
 }}
 
 {{opracowanie

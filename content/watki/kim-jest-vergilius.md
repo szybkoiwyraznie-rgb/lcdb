@@ -4,15 +4,27 @@ slug: kim-jest-vergilius
 tytul: Kim jest Vergilius?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie]
-sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, nucenie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia, szaszlyki-na-pokladzie, czwarte-hamowanie]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy, minis-i]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp, nocny-postoj]
-frakcje: [zwierzeta-mistrzyni]
+postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie, don-quixote, rodion]
+sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, nucenie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia, szaszlyki-na-pokladzie, czwarte-hamowanie, gniazdo-rozpusty, przybycie-demiana, pierwszy-znalazca]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy, minis-i, canto-ii-niekochajaca, canto-iv-niezmienny]
+epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp, nocny-postoj, kasyno, klient-i-galaz]
+frakcje: [zwierzeta-mistrzyni, limbus-company]
 pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]
 konteksty: [boska-komedia]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Barwny Fikser
+    zmiana: Don Quixote używa tytułu wprost. Dante zastrzega niepewność przy opisie hierarchii, nie przytaczając zasad nadawania barw.
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Trzy niezależne źródła idą razem: Pantera zna przydomek i nie podejmuje walki, Hopkins — Fikser 8. stopnia — uważa poznanie go za zaszczyt, Don Quixote łączy przydomek z tytułem Barwnego Fiksera, a teraz Dante notuje z Lustra, że Barwny Fikser to osobna ranga i że Vergiliusa nazywają Szkarłatnym Spojrzeniem. „Musi być naprawdę świetny, a do tego sławny” — brzmi jak potwierdzenie tego, co widać w działaniu. Niepewność zostaje jedynie w słowach Dantego („podobno”, „chyba”).
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Rozmowy z Rodion, Don Quixote i Dantem odróżniają funkcję w wyprawie od warunków zatrudnienia.
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Vergilius decyduje, dokąd jedzie autobus z Grzesznikami firmy, i to on wyznacza cel: skarb u kresu Piekła. Gdy Faust obiecuje Dantemu wyrycie Aspektu, on mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Z Faust rozmawia jak ze współpracowniczką — „Odmowy nie było w planie” — a przewodników sprowadził sam: „Specjalnie załatwiłem wam nawet przewodników”. Plan, którym zarządza, jest więc planem wyprawy. Opowieść nie mówi jednak wprost, w czyim imieniu działa: nie jest Grzesznikiem, nie słyszy Dantego, a swoich zleceniodawców nie nazywa. Etap 3-9 pokazuje, że ma też władzę nad umowami Grzeszników z firmą — mówi o „umowie, którą zawarliśmy tamtego dnia”, a firma ma „gotową odpowiedź” na każde pytanie ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
   - data: "2026-12-06 20:10"
     fragment: Barwny Fikser
     zmiana: "Notatki Dantego (984.5.3) łączą rangę Barwnego Fiksera z przydomkiem Vergiliusa: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” Dante dowiedział się tego od Tożsamości z Lustra, niezależnie od Pantery, Hopkinsa i Don Quixote."
@@ -49,14 +61,14 @@ W autobusie to już nie jest pytanie. Mężczyzna przedstawia się jako Vergiliu
 Nowe pytania dotyczą jego pozycji. Nie należy do Grzeszników — nie słyszy Dantego, a Faust wyraźnie odróżnia „wszystkich”, do których Dante może mówić, od niego. Wie, czym jest Piekło i skarb, ale mówi o nich tylko tyle, ile uważa za stosowne.
 }}
 
-{{model pewnosc=70 pytanie="Czy Vergilius prowadzi wyprawę w imieniu Limbus Company?"
-Vergilius decyduje, dokąd jedzie autobus z Grzesznikami firmy, i to on wyznacza cel: skarb u kresu Piekła. Gdy Faust obiecuje Dantemu wyrycie Aspektu, on mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Z Faust rozmawia jak ze współpracowniczką — „Odmowy nie było w planie” — a przewodników sprowadził sam: „Specjalnie załatwiłem wam nawet przewodników”. Plan, którym zarządza, jest więc planem wyprawy. Opowieść nie mówi jednak wprost, w czyim imieniu działa: nie jest Grzesznikiem, nie słyszy Dantego, a swoich zleceniodawców nie nazywa. Etap 3-9 pokazuje, że ma też władzę nad umowami Grzeszników z firmą — mówi o „umowie, którą zawarliśmy tamtego dnia”, a firma ma „gotową odpowiedź” na każde pytanie ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
+{{opracowanie
+W [[gniazdo-rozpusty|autobusie]] Rodion naśladuje powitanie Vergiliusa w Limbus Company. Sam przewodnik przypomina Don Quixote o [[umowa-z-tamtego-dnia|umowie]], a gdy Dante pyta o zamiary firmy, [[pierwszy-znalazca|bierze na siebie obowiązek wyjaśnienia]]. Wiadomo więc, w jakiej roli towarzyszy załodze [[limbus-company|Limbus Company]]. Nadal nie wiadomo, komu zdaje sprawę z podróży.
 }}
 
 ## Przewodnik
 
 {{opracowanie
-W Etapie 0-4 Vergilius sam określa swoją pozycję. Jest „przewodnikiem”: decyduje, „dokąd jedziemy i jak torujemy drogę”, a Dante ma tylko „kierować” Grzesznikami ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Nadal nie mówi, w czyim imieniu prowadzi wyprawę. Znamienne jest też jego milczenie, gdy [[rodion|Rodion]] pyta, czy po zapożyczeniu Tożsamości „ja to już nie będę ja” — odpowiada za niego Faust ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+W Etapie 0-4 Vergilius sam określa swoją pozycję. Jest „przewodnikiem”: decyduje, „dokąd jedziemy i jak torujemy drogę”, a Dante ma tylko „kierować” Grzesznikami ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Wtedy jeszcze nie wymienia zleceniodawcy. Znamienne jest też jego milczenie, gdy [[rodion|Rodion]] pyta, czy po zapożyczeniu Tożsamości „ja to już nie będę ja” — odpowiada za niego Faust ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
 ## Póki jeszcze proszę
@@ -97,8 +109,8 @@ Przed lochem Vergilius pierwszy raz mówi do Dantego jak do kogoś równego. Bie
 Dante spisuje to, co usłyszał od Tożsamości z Lustra: „Jest też chyba osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem. Musi być naprawdę świetny, a do tego sławny.” — z własną niepewnością w „podobno”. Przydomek z ciemnego lasu i „zaszczyt” Hopkinsa dostaje kategorię zawodową ([[fikserzy|Fikserzy]]; [[kontrola|Kontrola]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy Vergilius jest Barwnym Fikserem?"
-Trzy niezależne źródła idą razem: Pantera zna przydomek i nie podejmuje walki, Hopkins — Fikser 8. stopnia — uważa poznanie go za zaszczyt, Don Quixote łączy przydomek z tytułem Barwnego Fiksera, a teraz Dante notuje z Lustra, że Barwny Fikser to osobna ranga i że Vergiliusa nazywają Szkarłatnym Spojrzeniem. „Musi być naprawdę świetny, a do tego sławny” — brzmi jak potwierdzenie tego, co widać w działaniu. Niepewność zostaje jedynie w słowach Dantego („podobno”, „chyba”).
+{{opracowanie
+[[gniazdo-rozpusty|Don Quixote]] łączy tytuł z przydomkiem w jednym zdaniu: „Zostać wezwaną przez samego Barwnego Fiksera, Szkarłatne Spojrzenie!” Gdy [[przybycie-demiana|do Calw dociera pomoc]], ktoś z przybyłych zazdrości załodze właśnie Barwnego Fiksera i znajomości w K Corp. Nie podaje jego imienia.
 }}
 
 ## Umowa z tamtego dnia

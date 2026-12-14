@@ -3,10 +3,16 @@ typ: pojecie
 slug: zegarowa-glowa
 tytul: Zegarowa głowa
 rodzaj: inne
-postacie: [dante, pantera, lew, wilk, faust, hopkins, yuri]
+postacie: [dante, pantera, lew, wilk, faust, hopkins, yuri, demian-uczen]
 miejsca: [ciemny-las, bar-u-eunbong]
 watki: [utracona-pamiec-dantego]
 tagi: [pamiec, czas]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: W finale Canto III Demian sam odpowiada na pytanie Dantego o słyszenie jego głosu.
+    poprzednio: |
+      Grzesznicy rozumieją Dantego, ale inni słyszą tylko zegar. W filii Hopkins dziwi się: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Dante pociesza Yuri, wie, że „Yuri słyszy tylko tykanie”, ale „starałem się, jak mogłem, żeby to do niej dotarło”. Yuri odpowiada: „…Wiem” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 utworzono: 2026-11-27
 ---
 
@@ -41,7 +47,7 @@ W Etapie 1-7 [[faust|Faust]] odpowiada na myśl Dantego („Czy to nie to samo?�
 }}
 
 {{opracowanie
-Grzesznicy rozumieją Dantego, ale inni słyszą tylko zegar. W filii Hopkins dziwi się: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Dante pociesza Yuri, wie, że „Yuri słyszy tylko tykanie”, ale „starałem się, jak mogłem, żeby to do niej dotarło”. Yuri odpowiada: „…Wiem” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+Grzesznicy rozumieją Dantego, ale inni zwykle słyszą tylko zegar. W filii Hopkins dziwi się: „To tykanie da się zrozumieć…?” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). Gdy Dante pociesza Yuri, wie, że „Yuri słyszy tylko tykanie”, ale „starałem się, jak mogłem, żeby to do niej dotarło”. Yuri odpowiada: „…Wiem” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). [[przybycie-demiana|W Calw]] pojawia się wyjątek. [[demian-uczen|Demian]] odpowiada Dantemu bez tłumacza i potwierdza, że słyszy jego głos.
 }}
 
 {{opracowanie

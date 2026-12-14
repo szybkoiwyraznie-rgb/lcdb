@@ -15,6 +15,13 @@ pojecia: [fikserzy]
 sekcje_analizy:
   - "Na pokładzie Mephistophelesa → Na pokładzie Mephistophelesa"
 tagi: [canto-iii, k-corp, calw, sinclair]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Archiwa 193 i 196 wyjaśniają związek Sinclaira z miasteczkiem.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Chłopiec drży na dźwięk nazwy miasteczka, choć nie był tam w tej opowieści ani razu — a wcześniej reagował tak samo na samą myśl o K Corp. W aktach napisano, że „bywa, że ma w oczach żądzę mordu, której sam nie jest świadom”. Calw leży w Gnieździe K Corp. i prowadzi do filii Lobotomy, więc nazwa może być dla niego wspomnieniem domu albo miejsca, z którego uciekł. Opowieść nie powiedziała jeszcze, co go tam spotkało ([[sinclair|Sinclair]]; [[k-corp|K Corp.]]).
 utworzono: 2026-12-08
 ---
 
@@ -85,6 +92,6 @@ Na dźwięk nazwy Calw [[sinclair|Sinclair]] „znów zaczął drżeć na całym
 Atak przychodzi z zaskoczenia i celuje w sam autobus: „z ogromnym hukiem wbił się w tylną szybę olbrzymi gwóźdź”. [[outis|Outis]] od razu wiąże go z meldunkiem zwiadu — „Celowali dokładnie w nas. To pewnie ci, o których mówił zespół Before… ludzie z N Corp.” — a [[charon|Charon]] mówi o szkodzie ciele: „Werg, Mefi jest ranny. Charon smutna.” decyzja [[vergilius|Vergiliusa]] jest natychmiastowa: „Jeśli nie staniemy, będą kontynuować.” ([[n-corp|N Corp.]]; [[mephistopheles|Mephistopheles]]).
 }}
 
-{{model pewnosc=55 pytanie="Dlaczego sama nazwa Calw tak działa na Sinclaira?"
-Chłopiec drży na dźwięk nazwy miasteczka, choć nie był tam w tej opowieści ani razu — a wcześniej reagował tak samo na samą myśl o K Corp. W aktach napisano, że „bywa, że ma w oczach żądzę mordu, której sam nie jest świadom”. Calw leży w Gnieździe K Corp. i prowadzi do filii Lobotomy, więc nazwa może być dla niego wspomnieniem domu albo miejsca, z którego uciekł. Opowieść nie powiedziała jeszcze, co go tam spotkało ([[sinclair|Sinclair]]; [[k-corp|K Corp.]]).
+{{opracowanie
+[[sinclair|Sinclair]] wraca do rodzinnego [[calw|Calw]]. Gdy na dźwięk nazwy miasteczka znów zaczyna drżeć, reszta załogi nie zna jeszcze historii klucza. Dopiero [[wigilia|wspomnienie Wigilii]] pokazuje, co zastał wtedy w domu.
 }}

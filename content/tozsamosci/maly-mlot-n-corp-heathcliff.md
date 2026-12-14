@@ -17,23 +17,23 @@ utworzono: 2026-12-11
 
 {{opracowanie
 [[heathcliff|Heathcliff]] w Tożsamości Małego Młota [[n-corp|N Corp.]] należy do najniższego stopnia hierarchii Młotów — tego samego, o którym [[sredni-mlot-n-corp-rodion|Rodion]] mówi „stopień wyżej od Małych”. Jego uzbrojeniem jest gwóźdź i młot, a słowem kluczowym Krwawienie; pierwszy cios nazywa się „Nieporadne wbijanie gwoździ”, jakby nawet technika była nauką, której nie ogarnął. Drugi — „Oczy…szczam!” — jest jedynym w jego zestawie, który brzmi jak on, a nie jak doktryna, a trzeci, „Wątła kara”, brzmi jak przyznanie się do winy ([[tozsamosci|Tożsamości]]).
-}}}}
+}}
 
 {{opracowanie
 To Tożsamość człowieka, który nie wie, jak się w tym znalazł. Historia zaczyna się od zdania „Nie tego chciałem” i od razu wyjaśnia, że chciał tylko, „żeby mi się udało”: tego dnia „to, co rzuciła Cathy” tak go zabolało, „że wybiegłem, przysięgając, że nigdy nie wrócę. Tylko tyle.” Potem jest już tylko obrzęd — wkuwanie księgi „od której łeb pęka”, puszka z „białawą papką” i to zdanie, które jest całą grozą tej karty: „I za każdym razem wspomnienia jakby powoli się topią…” ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
-}}}}
+}}
 
 {{opracowanie
 Kwestie pokazują ten sam mechanizm od środka. Po każdej rozmowie Heathcliff urywa się w połowie zdania i pyta siebie: „Heretyków oczyś… Ech. Co ja przed chwilą powiedziałem?”, „Oczyścić. Tak… to szło?”, a po przyjęciu maski Grzesznika omal nie zabija sojusznika: „Heret…! Ach, szlag… Nie możesz gdzieś zostawiać tej maski? Pomyliłem się i omal cię nie zabiłem!”. Doktryna weszła mu w usta głębiej niż pamięć — potrafi wyrecytować hasło („…zostaną oczyszczeni”), zanim zrozumie, co powiedział ([[n-corp|N Corp.]]; [[herezja|Herezja]]).
-}}}}
+}}
 
 {{opracowanie
 Jedyne, co zostało nietknięte, to Catherine. „Własna śmierć” nie kończy się modlitwą ani hasłem, tylko imieniem: „Cholera… Catherine…”. A zdanie po ostatniej wygranej — „Jak tak dalej pójdzie… kiedyś będę mógł wrócić, prawda?” — mówi, że cała ta służba jest ceną za powrót. W N Corp. wspomnienia zmywa się papką, więc jedyne, czego nie da się wymazać, to to, po co się tu przyszło ([[heathcliff|Heathcliff]]).
-}}}}
+}}
 
 {{model pewnosc=50 pytanie="Czy Heathcliff trafił do N Corp. dobrowolnie?"
 Historia mówi „Chciałem tylko… żeby mi się udało” i „Jak ja się w to wszystko wplątałem?” — czyli nie pamięta momentu wstąpienia, a nie, że go nie było. Obok stoi [[sredni-mlot-n-corp-don-quixote|Średni Młot Don Quixote]], która zatraciła się w doktrynie najzupełniej świadomie, i Rodion, którą „nawróciła” Dzierżąca. Heathcliff jest jedynym Młotem w kronice, który nie umie powiedzieć, dlaczego nim został — i to może być skutek wymazywania, nie niewiedzy ([[n-corp|N Corp.]]; [[wymazywanie-pamieci|Wymazywanie pamięci]]).
-}}}}
+}}
 
 ## Słowa
 
@@ -86,16 +86,18 @@ Nie, nie! J-jak tak wrócę… Ugh!
 
 {{opracowanie
 Karta notuje dwie zdolności stałe i obie brzmią jak cena, nie jak nagroda. „Cholera…” ma dwa warianty: od ulepszenia 2, gdy ginie sojusznik, Heathcliff na początku następnej tury traci 10 Poczytalności i zyskuje 1 Wzrost Mocy Uderzenia; od ulepszenia 4 dochodzi warunek — „jeżeli w drużynie, włącznie z tą jednostką, przetrwa 4 lub więcej Fanatyków N Corp.”, jego ciosy stają się mocniejsze. Im więcej swoich umiera, tym mocniej bije, ale tym mniej mu zostaje w głowie. To ta sama zdolność w dwóch progach, nie dwie osobne ([[tozsamosci|Tożsamości]]).
-}}}}
+}}
 
 {{opracowanie
 Druga jest wsparciem i brzmi jak szkolny obowiązek: „Recytacja” — „1 Sojusznik z najwyższą Szybkością nakłada o 1 więcej Gwoździa”. Heathcliff nie dostaje nic; dostaje sojusznik, i tylko ten najszybszy. Nawet w pomaganiu Mały Młot jest narzędziem cudzej nauki ([[dzierzaca|Dzierżąca]]).
-}}}}
+}}
 
 ## Historia
 
 {{dostawa
 :::zapis
+## Mały Młot N Corp.: historia Heathcliffa
+
 Nie tego chciałem.
 Nie wiedziałem, że przyjdzie mi robić takie rzeczy.
 Chciałem tylko… żeby mi się udało.
@@ -125,12 +127,12 @@ Co ja… przed chwilą powiedziałem?
 
 {{opracowanie
 „Dowodzący inkwizytor” jest oznaczony jako Wielki Młot N Corp. — jeden z tych, których w Calw słychać było w rozkazach („Średnie i Małe Młoty, zbiórka w dotychczasowym szyku”). Rozmawia z Heathcliffem bez imienia, po stopniu: „Ty tam, Mały Młocie.” To nie przeoczenie — w hierarchii Młotów stopień zastępuje nazwisko, a Heathcliff odpowiada „…A! Tak jest!” tak, jakby zapomniał, że ma własne ([[n-corp|N Corp.]]).
-}}}}
+}}
 
 {{opracowanie
 Gwóźdź dostaje w tej historii własny opis i jest to najstraszniejsze zdanie w Tożsamości: „W środku ma chyba przezroczyste okienko, a jak się go wbije w człowieka, to coś się w nim zbiera i zbiera. Zupełnie jak ludzka…”. Heathcliff nie kończy myśli — urywa ją, bo „O czym myślisz?” pada zbyt szybko. To ten sam gwóźdź, którym Inkwizycja w lochu pod Calw „przebija zło, by Dzierżąca mogła się nim posłużyć jako narzędziem” ([[dzierzaca|Dzierżąca]]; [[nagel-und-hammer|Nagel und Hammer]]).
-}}}}
+}}
 
 {{opracowanie
 Ostatnie trzy zdania są lustrem pierwszych trzech. Heathcliff zaczyna od „Nie tego chciałem”, a kończy na „Co ja… przed chwilą powiedziałem?” — między jednym a drugim nie ma wydarzenia, jest tylko obrzęd i papka. Historia nie pokazuje ani jednej sceny, w której Heathcliff postanawia zostać Młotem; pokazuje człowieka, który budzi się w mundurze i nie pamięta, kiedy go włożył ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
-}}}}
+}}

@@ -7,7 +7,7 @@ numer_sceny: "3-22i"
 kolejnosc: 92
 streszczenie: "Sinclair kradnie rodzicom klucz i schodzi z Kromer do piwnicy, gdzie w wąskim szybie wentylacyjnym czeka coś, czego nie da się nazwać potworem. Kromer patrzy na to upojona, a nazajutrz wręcza mu dwie dziwne monety i oddaje klucz — bo „nie jest nam już potrzebny”."
 zapis: rozgrywka/zapisy/2026-12-12-196-canto-iii-unikajacy-etap-3-22.md
-postacie: [sinclair, kromer, dante]
+postacie: [sinclair, kromer, dante, demian-uczen]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
@@ -129,7 +129,7 @@ Kromer reaguje odwrotnie niż on i to jest cała różnica między nimi. Sinclai
 }}
 
 {{opracowanie
-Dwie monety to pierwszy przedmiot, którego znaczenia scena jeszcze nie tłumaczy, ale już je obiecuje. Kromer „wcisnęła mi do ręki dwie dziwne monety” i każe je nosić zawsze przy sobie. Sinclair „nie mogłem nie skinąć głową” — znowu, tak jak w klasie, zgadza się bez słowa. I od tej pory „co noc widok zza szybu wentylacyjnego dręczył mnie jak koszmar, a ja zacząłem odruchowo unikać Kromer” ([[znak|Znak]]; [[kromer|Kromer]]).
+Kromer wręcza Sinclairowi dwie monety w podziękowaniu za to, co zobaczyła w szybie. Potem odbiera je po jednej. Pierwszą wyciąga z kieszeni szkolnej koszuli w [[wigilia|Wigilię]], drugą z płaszcza, kiedy [[uraz-kromer|nazywa Sinclaira swoim kluczem]].
 }}
 
 {{opracowanie
@@ -145,11 +145,11 @@ Dwa pytania, które kończą scenę, są jedynymi, których Sinclair nigdy nie z
 }}
 
 {{opracowanie
-Demian pojawia się na samym końcu i mówi znowu rzeczy, których nie powinien wiedzieć. „Czyli w końcu dałeś Kromer ten klucz”. Sinclair pyta „Skąd wiesz?”, a narrator odpowiada za niego: „Demian potrafił odgadnąć wszystko, nawet to, czego mu nie powiedziałem”. I wtedy pada obietnica, która brzmi jak pocieszenie, a jest programem: „może jeszcze spaść na ciebie wiele trudnych, bolesnych rzeczy, jedna po drugiej. Ale nie wolno ci się poddać. Bo ten ból sprawi, że wyrośniesz na kogoś jeszcze piękniejszego” ([[demian|Demian]]).
+Demian pojawia się na samym końcu i mówi znowu rzeczy, których nie powinien wiedzieć. „Czyli w końcu dałeś Kromer ten klucz”. Sinclair pyta „Skąd wiesz?”, a narrator odpowiada za niego: „Demian potrafił odgadnąć wszystko, nawet to, czego mu nie powiedziałem”. I wtedy pada obietnica, która brzmi jak pocieszenie, a jest programem: „może jeszcze spaść na ciebie wiele trudnych, bolesnych rzeczy, jedna po drugiej. Ale nie wolno ci się poddać. Bo ten ból sprawi, że wyrośniesz na kogoś jeszcze piękniejszego” ([[demian-uczen|Demian]]).
 }}
 
 {{opracowanie
-To zdanie ma drugie dno, którego Sinclair nie słyszy: Demian mówi o bólu w przyszłości, jakby wiedział, że coś się już stało. „Skoro tak, to dlaczego nie wspomniał mi ani słowem? Do dziś się nad tym zastanawiam” — notuje dorosły Sinclair, i to „do dziś” jest jedynym miejscem w całym wspomnieniu, w którym słychać, ile czasu minęło. Demian wiedział o Wigilii i nie powiedział. Scena nie rozstrzyga, czy nie mógł, czy nie chciał ([[demian|Demian]]; [[wigilia|Wigilia]]).
+To zdanie ma drugie dno, którego Sinclair nie słyszy: Demian mówi o bólu w przyszłości, jakby wiedział, że coś się już stało. „Skoro tak, to dlaczego nie wspomniał mi ani słowem? Do dziś się nad tym zastanawiam” — notuje dorosły Sinclair, i to „do dziś” jest jedynym miejscem w całym wspomnieniu, w którym słychać, ile czasu minęło. Demian wiedział o Wigilii i nie powiedział. Scena nie rozstrzyga, czy nie mógł, czy nie chciał ([[demian-uczen|Demian]]; [[wigilia|Wigilia]]).
 }}
 
 {{model pewnosc=45 pytanie="Co Sinclair naprawdę zobaczył w szybie wentylacyjnym?"

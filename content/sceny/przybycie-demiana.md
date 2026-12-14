@@ -7,15 +7,42 @@ numer_sceny: "3-22m"
 kolejnosc: 96
 streszczenie: "Demian powtarza słowa Dantego, jednym gestem powstrzymuje Kromer i powierza Kierownikowi opiekę nad Sinclairem. Gdy wzgórza się topią, odsłaniają Złotą Gałąź."
 zapis: rozgrywka/zapisy/2026-12-12-202-canto-iii-unikajacy-etap-3-22.md
-postacie: [sinclair, kromer, dante]
+postacie: [sinclair, kromer, dante, demian-uczen]
 miejsca: [calw]
 frakcje: [limbus-company, lcc, k-corp]
-watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [zlote-galezie, cofanie-zegara, osobliwosc]
+watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie, gdzie-jest-gwiazda, kim-jest-vergilius]
+pojecia: [zlote-galezie, cofanie-zegara, osobliwosc, zegarowa-glowa, fikserzy]
 konteksty: [demian]
 sekcje_analizy:
   - "Przybycie Demiana i rozmowa z Dantem → Przybycie Demiana i rozmowa z Dantem"
 tagi: [canto-iii, sinclair, kromer, final, boss, zlota-galez]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Rozważania o winie nie są wypowiedziane do Sinclaira.
+    poprzednio: |
+      Ostatnie zdanie jest wyznaniem Kierownika, nie zwycięzcy: „To, że każde z nas postanowiło wsiąść do tego autobusu, dźwigając własne grzechy. To, że ja, bez głowy i bez pamięci, zostałem obarczony rolą Kierownika”. Canto III kończy się więc nie na pokonaniu Kromer, ale na tym, że Dante po raz pierwszy mówi, co go boli — i mówi to do kogoś, kto jeszcze oddycha ([[grzesznicy|Grzesznicy]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Demian mówi o odtworzeniu dawnej sytuacji, nie o fałszywości wspomnienia.
+    poprzednio: |
+      Demian tłumaczy Dantemu, co zrobiła Kromer, i mówi przy tym rzecz, która zmienia sens piwnicy: „Kromer… chciała zostać bogiem, takim, jakiego podobno wierzyli kiedyś ludzie. A Sinclair o mało nie został jej nawozem… Kromer bardzo się postarała. Na różne sposoby próbowała odtworzyć dokładnie tę samą sytuację, w której Sinclair stracił pierwszą monetę”. Cała Wigilia była rekonstrukcją — inscenizacją, nie wspomnieniem ([[wigilia|Wigilia]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Sinclair sam kończy zdanie. Rozdzielenie głosów zmienia sens rozmowy.
+    poprzednio: |
+      Potem mówi rzeczy, których dotąd nie mówił nikomu. „Sam zmieniłeś swój los, Sinclair. Na razie nie jesteś ani tchórzem, ani bohaterem… Kto się kogoś boi… ten oddał mu władzę nad sobą… A ja… nie chcę, żeby oswajał cię ktoś inny. Dlatego sprawiłem, że ta cała Kromer zniknęła”. Sinclair wygrywa walkę, ale nie własnymi rękami — i to jest najważniejsza różnica w całym Canto ([[kromer|Kromer]]; [[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Pierwsze kwestie należą do niepodpisanego głosu, nie do Dantego.
+    poprzednio: |
+      Dante kończy zdanie i słyszy je ponownie, tym razem z ust chłopca w niebieskim szaliku. „Poruszał się bardzo lekko, jakby unosił się w powietrzu… Wyglądał jak ktoś, kto zrzucił z siebie cały ciężar świata, a zarazem z każdym jego krokiem powietrze zdawało się przygniatać wszystkich wokół”. Demian powtarza zdanie Dantego jak echo i dodaje własne: „Jeśli zobaczysz to, co najważniejsze… nie będziesz musiał zabijać samego siebie przez płytkie groźby i oszustwa” ([[demian-uczen|Demian]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Świadectwo Dantego wyklucza, że jedynie Demian przestał ją widzieć.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Demian mówi „sprawiłem, że ta cała Kromer zniknęła”, a wzgórze mięsa „zaczęły się topić i powoli osuwać”, odsłaniając Złotą Gałąź. To brzmi jak unicestwienie. Ale Sinclair nigdy nie zadał ciosu, a Kronika nie pokazuje, żeby Kromer umarła — pokazuje, że zniknęła, razem ze światem Sinclaira, który „także powoli się roztapia”. Możliwe, że Demian nie pokonał Kromer, tylko odebrał jej prawo do bycia w tej historii ([[kromer|Kromer]]; [[zlote-galezie|Złota Gałąź]]).
 utworzono: 2026-12-12
 ---
 
@@ -113,15 +140,15 @@ I tak, w ponurej atmosferze, zakończyła się nasza trzecia operacja.
 ### Przybycie Demiana i rozmowa z Dantem
 
 {{opracowanie
-Dante kończy zdanie i słyszy je ponownie, tym razem z ust chłopca w niebieskim szaliku. „Poruszał się bardzo lekko, jakby unosił się w powietrzu… Wyglądał jak ktoś, kto zrzucił z siebie cały ciężar świata, a zarazem z każdym jego krokiem powietrze zdawało się przygniatać wszystkich wokół”. Demian powtarza zdanie Dantego jak echo i dodaje własne: „Jeśli zobaczysz to, co najważniejsze… nie będziesz musiał zabijać samego siebie przez płytkie groźby i oszustwa” ([[demian|Demian]]).
+Zanim Sinclair wymówi imię [[demian-uczen|Demiana]], Dante opisuje jego krok. Chłopiec sam wydaje się niemal nieważki, ale wokół niego powietrze przygniata pozostałych. W [[klasa|szkole]] Sinclair miał wrażenie, że nowy uczeń unosi się nad kolegami. Teraz podobny obraz wraca w oczach innego świadka.
 }}
 
 {{opracowanie
-Potem mówi rzeczy, których dotąd nie mówił nikomu. „Sam zmieniłeś swój los, Sinclair. Na razie nie jesteś ani tchórzem, ani bohaterem… Kto się kogoś boi… ten oddał mu władzę nad sobą… A ja… nie chcę, żeby oswajał cię ktoś inny. Dlatego sprawiłem, że ta cała Kromer zniknęła”. Sinclair wygrywa walkę, ale nie własnymi rękami — i to jest najważniejsza różnica w całym Canto ([[kromer|Kromer]]; [[sinclair|Sinclair]]).
+„Kto się kogoś boi…” zaczyna Demian. „…ten oddał mu władzę nad sobą…” kończy [[sinclair|Sinclair]]. Demian przyznaje, że to on sprawił, że Kromer zniknęła. A jednak to koledze przypisuje zmianę jego losu.
 }}
 
 {{opracowanie
-Demian tłumaczy Dantemu, co zrobiła Kromer, i mówi przy tym rzecz, która zmienia sens piwnicy: „Kromer… chciała zostać bogiem, takim, jakiego podobno wierzyli kiedyś ludzie. A Sinclair o mało nie został jej nawozem… Kromer bardzo się postarała. Na różne sposoby próbowała odtworzyć dokładnie tę samą sytuację, w której Sinclair stracił pierwszą monetę”. Cała Wigilia była rekonstrukcją — inscenizacją, nie wspomnieniem ([[wigilia|Wigilia]]).
+Według Demiana [[kromer|Kromer]] chciała zostać bogiem. Próbowała odtworzyć okoliczności, w których Sinclair stracił pierwszą monetę. Pierwowzorem jest więc [[wigilia|Wigilia w rodzinnym domu]], a powtórzeniem to, co urządziła teraz, choć do Bożego Narodzenia zostało jeszcze sporo czasu.
 }}
 
 {{opracowanie
@@ -129,7 +156,7 @@ Zdanie o „podróbce” jest gorzkie i celowo dwuznaczne: „To ironia, że w k
 }}
 
 {{opracowanie
-Jego pożegnanie jest warunkowe i dlatego trzyma napięcie dalej: „Kiedy Sinclair mocno uwierzy w siłę serca i wzbije się w górę… Kiedy nadejdzie dzień, w którym stanie się jednym z piękną gwiazdą… wtedy wrócę. Do tego czasu zaopiekuj się Sinclairem, Dante”. Na pytanie Dantego, czy słyszy jego głos, odpowiada: „Bo tego, co najważniejsze, nie widać oczami ani nie słychać uszami” ([[demian|Demian]]; [[sinclair|Sinclair]]).
+[[demian-uczen|Demian]] prosi Dantego, żeby opiekował się Sinclairem. Zapowiada powrót, gdy chłopiec stanie się jednym z [[gdzie-jest-gwiazda|piękną gwiazdą]]. Dopiero wtedy Dante pyta ze zdumieniem, czy Demian go słyszy. „Słyszę każde ćwierkanie, Dante. Twój głos też, rzecz jasna.”
 }}
 
 {{opracowanie
@@ -137,9 +164,9 @@ Finał nie jest triumfem. Dante czołga się do Sinclaira „resztką ciała, sa
 }}
 
 {{opracowanie
-Ostatnie zdanie jest wyznaniem Kierownika, nie zwycięzcy: „To, że każde z nas postanowiło wsiąść do tego autobusu, dźwigając własne grzechy. To, że ja, bez głowy i bez pamięci, zostałem obarczony rolą Kierownika”. Canto III kończy się więc nie na pokonaniu Kromer, ale na tym, że Dante po raz pierwszy mówi, co go boli — i mówi to do kogoś, kto jeszcze oddycha ([[grzesznicy|Grzesznicy]]).
+Dante mówi chłopcu, żeby nie pozwolił się spętać własnemu błędowi. Potem już w myślach włącza w ten rachunek siebie i [[grzesznicy|Grzeszników]]. Każde z nich wsiadło do autobusu z własnymi grzechami. Rozważania przerywa tupot nadbiegających ludzi.
 }}
 
-{{model pewnosc=50 pytanie="Czy Demian naprawdę zniszczył Kromer, czy tylko przestał ją widzieć?"
-Demian mówi „sprawiłem, że ta cała Kromer zniknęła”, a wzgórze mięsa „zaczęły się topić i powoli osuwać”, odsłaniając Złotą Gałąź. To brzmi jak unicestwienie. Ale Sinclair nigdy nie zadał ciosu, a Kronika nie pokazuje, żeby Kromer umarła — pokazuje, że zniknęła, razem ze światem Sinclaira, który „także powoli się roztapia”. Możliwe, że Demian nie pokonał Kromer, tylko odebrał jej prawo do bycia w tej historii ([[kromer|Kromer]]; [[zlote-galezie|Złota Gałąź]]).
+{{opracowanie
+Zniknięcie Kromer widzi także [[dante|Dante]]. Opisuje ruch dłoni Demiana i zniknięcie górnej połowy jej ciała. Dopiero po odejściu chłopca zaczynają topnieć wzgórza. Nie wiemy, jak dokonał tego gestem.
 }}

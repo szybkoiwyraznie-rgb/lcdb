@@ -11,7 +11,7 @@ postacie: [dante, hong-lu, faust, yi-sang, ishmael, don-quixote, vergilius, greg
 miejsca: [mephistopheles]
 dzielnice: [dystrykt-11]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp]
-watki: [polujacy-na-zlote-galezie]
+watki: [polujacy-na-zlote-galezie, kim-jest-vergilius]
 pojecia: [zlote-galezie, skrzydla, fikserzy]
 sekcje_analizy: ["Pierwszy znalazca → Pierwszy znalazca"]
 utworzono: 2026-12-12

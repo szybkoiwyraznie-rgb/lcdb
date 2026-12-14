@@ -92,5 +92,5 @@ W drodze do Gniazda Vergilius powiedział o Charon: „Utknęła w długim, dłu
 }}
 
 {{model pewnosc=45 pytanie="Czy Grzesznicy wiedzą, co Dante zobaczył pod Wzgórzem?"
-Nikt w autobusie nie mówi o Demianie ani o tym, co Dante usłyszał od niego. Rozmowa toczy się wokół jedzenia, kolędy i szaszłyków, jakby Wigilia była zwykłą porażką. Możliwe, że Grzesznicy nic nie wiedzą, bo Dante im nie powiedział; a możliwe, że wiedzą i właśnie dlatego „wszyscy na siłę starali się o tym nie myśleć”. Scena nie rozstrzyga, a milczenie Dantego o Demianie jest w niej jedyną rzeczą, której nikt nie nazywa ([[demian|Demian]]; [[grzesznicy|Grzesznicy]]).
+Nikt w autobusie nie mówi o Demianie ani o tym, co Dante usłyszał od niego. Rozmowa toczy się wokół jedzenia, kolędy i szaszłyków, jakby Wigilia była zwykłą porażką. Możliwe, że Grzesznicy nic nie wiedzą, bo Dante im nie powiedział; a możliwe, że wiedzą i właśnie dlatego „wszyscy na siłę starali się o tym nie myśleć”. Scena nie rozstrzyga, a milczenie Dantego o Demianie jest w niej jedyną rzeczą, której nikt nie nazywa ([[demian-uczen|Demian]]; [[grzesznicy|Grzesznicy]]).
 }}

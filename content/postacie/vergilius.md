@@ -26,7 +26,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Przewodnik wyprawy. Zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Imię podaje dopiero w autobusie: „Nazywam się Vergilius…”. Wcześniej opowieść nazywa go tylko po wyglądzie: mężczyzna o czerwonych oczach. [[pantera|Pantera]] i [[wilk|Wilk]] rozpoznają go od razu, a Pantera nazywa go Szkarłatnym Spojrzeniem.
+Przewodnik wyprawy [[limbus-company|Limbus Company]]. [[gniazdo-rozpusty|Don Quixote]] nazywa go [[fikserzy|Barwnym Fikserem]]. Zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Imię podaje dopiero w autobusie: „Nazywam się Vergilius…”. Wcześniej opowieść nazywa go tylko po wyglądzie: mężczyzna o czerwonych oczach. [[pantera|Pantera]] i [[wilk|Wilk]] rozpoznają go od razu, a Pantera nazywa go Szkarłatnym Spojrzeniem.
 }}
 
 {{opracowanie
@@ -132,6 +132,7 @@ W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”
 
 {{opracowanie
 W etapie 3-3 prowadzi odprawę jak wykład: najpierw formułka do wykucia („Nauczcie się tego na pamięć, słowo w słowo”), potem cisza przed pytaniami („Kto ma pytanie, niech najpierw się zastanowi, czy to naprawdę pytanie warte zadania”). Pytań pada cztery i każde zbywa krótko — broń wolno, protezy wolno, „Dokładnie”, a [[ryoshu|Ryōshū]] dostaje osobne zdanie o papierosie, choć ręki nie podniosła. Na pytanie [[don-quixote|Don Quixote]] o szklaną ścianę odpowiada tylko: „…Szklane ściany w budynkach zwykle służą bezpieczeństwu.” — a na diagnozę [[rodion|Rodion]]: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” Gdy wybucha alarm, nie ma go już w kadrze; zostaje urzędnik, drzwi i uzbrojeni ludzie ([[code-purple|Code Purple]]).
+}}
 
 {{opracowanie
 W etapie 3-4 przewodnik nie dobywa miecza. Wylicza zawód („Zdołaliście wyparować nawet tę odrobinę nadziei, która jeszcze zalegała na samym dnie”), ogłasza „Ja się wyłączam” i odróżnia odpowiedzialność od udziału: „Mówiłem, że wezmę na siebie odpowiedzialność za to, czego nie da się uniknąć, a nie, że wezmę udział w takich idiotyzmach.” Potem przeciska się między uzbrojonymi strażnikami, opiera o ścianę i zakłada ręce, „jakby postanowił na dobre zostać widzem”. [[ishmael|Ishmael]] przypomina mu obietnicę z drogi, a on odpowiada, że przewodnik, „którego nikt nie słucha”, nie ma po co dobijać się do walki. Na odchodnym zostawia jednak wskazówkę: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu. Coś jak ta pańska zdolność, panie Kierowniku.” ([[tabu|Tabu]]; [[osobliwosc|Osobliwość]]).

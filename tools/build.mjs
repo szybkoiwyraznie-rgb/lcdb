@@ -17,7 +17,7 @@ import {
 } from './content-loader.mjs';
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
-  zbudujRejestr, walidujStrone, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
+  zbudujRejestr, walidujStrone, sprawdzHistorieTozsamosci, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
   sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika,
   sprawdzPorzadekEpizodow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
   resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
@@ -87,6 +87,7 @@ export function zbudujDane({ root = ROOT } = {}) {
   for (const s of suroweStrony) {
     if (s.problem) continue;
     problemy.push(...walidujStrone(s, { bySlug }));
+    problemy.push(...sprawdzZagniezdzoneWarstwy(s));
   }
 
   const sceny = suroweStrony.filter((s) => s.typ === 'scena' && !s.problem);
@@ -105,6 +106,7 @@ export function zbudujDane({ root = ROOT } = {}) {
   // Każdy przeciwnik z zestawień ma własną kartę, a karta nadąża za zestawieniami (ADR 0026).
   const poprawne = suroweStrony.filter((s) => !s.problem);
   problemy.push(...sprawdzKartyEgo(zapisy, poprawne));
+  problemy.push(...sprawdzHistorieTozsamosci(zapisy, poprawne));
   const starcia = starciaZZestawien(zapisy, poprawne);
   problemy.push(...sprawdzKartyPrzeciwnikow(starcia, poprawne));
 
@@ -112,7 +114,6 @@ export function zbudujDane({ root = ROOT } = {}) {
     const sciezka = sc.zapis ? `rozgrywka/zapisy/${path.basename(sc.zapis)}` : null;
     const tekstZapisu = sciezka ? zapisy.get(sciezka) ?? null : null;
     problemy.push(...sprawdzWiernoscSceny(sc, tekstZapisu));
-    problemy.push(...sprawdzZagniezdzoneWarstwy(sc));
   }
   for (const s of suroweStrony) {
     if (s.problem || s.typ === 'scena') continue;

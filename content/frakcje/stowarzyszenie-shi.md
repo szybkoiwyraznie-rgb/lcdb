@@ -63,3 +63,9 @@ Dante zaznacza, że wynajęcie Fiksera ze Stowarzyszenia kosztuje majątek. O kl
 {{model pewnosc=65 pytanie="Czy cena jest jedyną różnicą między Shi a biurami z zaułków?"
 [[poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff|Heathcliff]] uważa, że wystarczy brak świadków. Ishmael chce go za to zgłosić przełożonemu. Dyskrecja ma więc w sekcji znaczenie już podczas pracy. Czy właśnie za nią płaci klient, trudno rozstrzygnąć bez porównania z warunkami tańszych biur.
 }}
+
+## Za drzwiami gabinetu
+
+{{opracowanie
+[[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Ishmael]] chce poskarżyć się na nierealne wymagania dyrektorki. Za drzwiami słyszy, jak [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote|Don Quixote]] sama protestuje przeciw rozkazom, które musi przekazywać podwładnym. Ishmael odchodzi bez słowa.
+}}

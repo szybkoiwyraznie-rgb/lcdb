@@ -11,8 +11,8 @@ postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff,
 dzielnice: [dystrykt-10]
 miejsca: [mephistopheles, podziemia-kasyna]
 frakcje: [limbus-company, j-corp]
-watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie, przeszlosc-rodion]
-pojecia: [zlote-galezie]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie, przeszlosc-rodion, kim-jest-vergilius]
+pojecia: [zlote-galezie, fikserzy]
 sekcje_analizy:
   - "Napięcie w autobusie → Napięcie w autobusie"
   - "J Corp. → J Corp."
@@ -20,6 +20,12 @@ sekcje_analizy:
 tagi: [autobus, galaz, kasyno, hazard]
 utworzono: 2026-12-02
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Wspólna przeszłość z Sonyą jest już znana. Nie wiadomo, kiedy Rodion zaczęła spodziewać się spotkania.
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Vergilius mówi o niej pewnie: „Znasz je aż za dobrze. Będziesz tam jak u siebie.” — a ona na samo imię Gniazda milknie, choć dotąd na wszystko odpowiadała żartem. Na [[ulica-lombardow|Ulicy Lombardów]] rozpoznaje z nazwy [[jurodiwi|Jurodiwych]] („‘Jurodiwi’? A co oni tu…”) i pośpiesznie urywa rozmowę na ich temat ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]), a pod [[wieza-samochodow|wieżą z aut]] zbywa pytanie [[gregor|Gregora]] o podobne miejsca słowami: „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[przeszlosc-rodion|Co Rodion zostawiła w J Corp.?]]). Wszystko wskazuje więc na to, że J Corp. i jego Zaułki to jej własna przeszłość, a nie tylko miejsce znane ze słyszenia.
   - data: "2026-12-03 20:00"
     fragment: Analiza
     zmiana: Na Ulicy Lombardów Rodion zdradza wcześniejszą znajomość Jurodiwych („‘Jurodiwi’? A co oni tu…”), a pod wieżą z aut ucina pytania Gregora deklaracją, że postanowiła zapomnieć o przeszłości — to już nie ogólna znajomość Zaułków, lecz własna przeszłość w J Corp.
@@ -171,8 +177,8 @@ Autobus wraca z filii w atmosferze, którą narrator zwala na Vergiliusa: „Ile
 Dalej Vergilius nie pozwala podwieźć „szanownego pasażera pod same drzwi filii” i woła: „Charon, postój.”. [[charon|Charon]] pyta: „Co to ‘postój’?”, a po wyjaśnieniu, że „stań”, miele pod nosem: „Stanąć to czerwony. Czerwony, co Charon nie smakuje.” — i „bez ostrzeżenia wdepnęła hamulec”, wysadzając większość Grzeszników z siedzeń. „Energii wam nie brakuje. To dobrze. Wysiadać.”, a [[hong-lu|Hong Lu]] prosi w odpowiedzi o taksówkę.
 }}
 
-{{model pewnosc=75 pytanie="Czy Rodion zna J Corp. z pierwszej ręki?"
-Vergilius mówi o niej pewnie: „Znasz je aż za dobrze. Będziesz tam jak u siebie.” — a ona na samo imię Gniazda milknie, choć dotąd na wszystko odpowiadała żartem. Na [[ulica-lombardow|Ulicy Lombardów]] rozpoznaje z nazwy [[jurodiwi|Jurodiwych]] („‘Jurodiwi’? A co oni tu…”) i pośpiesznie urywa rozmowę na ich temat ([[zauki-maja-wlasne-prawa|Zaułki mają własne prawa]]), a pod [[wieza-samochodow|wieżą z aut]] zbywa pytanie [[gregor|Gregora]] o podobne miejsca słowami: „Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[przeszlosc-rodion|Co Rodion zostawiła w J Corp.?]]). Wszystko wskazuje więc na to, że J Corp. i jego Zaułki to jej własna przeszłość, a nie tylko miejsce znane ze słyszenia.
+{{model pewnosc=80 pytanie="Co Rodion przypomina sobie na dźwięk nazwy J Corp.?"
+[[zauki-maja-wlasne-prawa|Na Ulicy Lombardów]] urywa zdanie o Jurodiwych. [[wyznanie-rodion|W lodowym zamku]] wraca z Sonyą do śmierci sąsiadów. Może więc już w autobusie obawia się spotkania z dawnym przyjacielem. Nie mówi, czy spodziewała się go akurat w kasynie.
 }}
 
 {{opracowanie

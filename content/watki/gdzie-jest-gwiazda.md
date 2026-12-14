@@ -4,10 +4,10 @@ slug: gdzie-jest-gwiazda
 tytul: Gdzie jest gwiazda?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [dante, pantera, faust, hopkins]
-sceny: [kontrakt-w-ciemnym-lesie, czys-gotow-dzielic-bol, gwiazda-prawdy, jeszcze-jedno-pietro-nizej]
-rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [pantera-lew-i-wilk, brum-brum, etap-filia-d-02]
+postacie: [dante, pantera, faust, hopkins, demian-uczen, sinclair]
+sceny: [kontrakt-w-ciemnym-lesie, czys-gotow-dzielic-bol, gwiazda-prawdy, jeszcze-jedno-pietro-nizej, przybycie-demiana]
+rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
+epizody: [pantera-lew-i-wilk, brum-brum, etap-filia-d-02, gniazdo-k-corp]
 frakcje: [zwierzeta-mistrzyni]
 konteksty: [boska-komedia]
 pojecia: [kontrakt-z-dantem, zegarowa-glowa, cofanie-zegara]
@@ -66,4 +66,10 @@ Teraz gwiazda jest czymś, co Dante ma w sobie i co trzeba w nim odszukać. Pant
 
 {{model pewnosc=50 pytanie="Czy gwiazda prawdy jest tą samą gwiazdą, o którą pytała Pantera?"
 Pantera pytała, „gdzie jest twoja gwiazda”, jakby gwiazda należała do Dantego i dało się ją znaleźć. Faust każe mu odszukać gwiazdę, która „kryje się w ciemności”, i to właśnie Dante ją znajduje. Pasuje to do siebie. Faust nie łączy jednak gwiazdy prawdy z pytaniem Pantery, a Dante nie pamięta, czego szukali napastnicy.
+}}
+
+## Piękna gwiazda
+
+{{opracowanie
+[[przybycie-demiana|W Calw]] o gwieździe mówi [[demian-uczen|Demian]]. Tym razem to nie Dante ma jej szukać. Chłopiec zapowiada, że wróci, kiedy Sinclair się z nią zjednoczy. Nie nazywa jej gwiazdą prawdy ani nie wspomina poszukiwań Pantery.
 }}

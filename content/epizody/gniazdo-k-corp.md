@@ -8,7 +8,7 @@ rodzaj: glowny
 status: rozegrane
 sceny: [nucenie, kontrola, code-purple, tabu, pociski-hp, inwazja-siegfrieda, proba-sil, autograf, znana-twarz-na-drodze, rachunek-za-awanture, umowa-z-tamtego-dnia, wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, podziemny-korytarz, filia-k-02, ostatni-strzal, korozja-ego, moje-wspomnienia, bezkresne-wzgorze-trupow, klasa, szyb-wentylacyjny, wigilia, uliczka-w-poludniowym-sloncu, uraz-kromer, przybycie-demiana, szaszlyki-na-pokladzie]
 etapy_bez_fabuly: ["3-5", "3-12", "3-14", "3-19", "3-21"]
-postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust]
+postacie: [dante, vergilius, charon, rodion, gregor, heathcliff, don-quixote, outis, ishmael, ryoshu, sinclair, meursault, faust, demian-uczen]
 miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]

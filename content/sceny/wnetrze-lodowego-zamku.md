@@ -5,7 +5,7 @@ tytul: Wnętrze lodowego zamku
 epizod: filia-j-03
 numer_sceny: "2-19g"
 kolejnosc: 64
-streszczenie: "W zamku coś pęka („ŁUP!”), tykanie odlicza czas, a zamek „się nie wali, tylko jakby… wstaje” — ciężkie, nie ludzkie kroki gonią oddział do wyjścia. Sonya zatrzymuje goniącego: „Tym zajmę się ja.”, Dante przyznaje milczeniem, że Limbus Company „też koniec końców chce lepszego świata”, a Sonya mówi Dante i Sinclairowi o „dziecku”, które ich odwiedzi, i wskazuje nikłe światło Złotej Gałęzi."
+streszczenie: "Z lodu dobiegają ciężkie kroki. Sonya bierze milczenie Dantego za zgodę, zapowiada spotkanie po latach i wskazuje Złotą Gałąź."
 zapis: rozgrywka/zapisy/2026-12-06-110-canto-ii-niekochajaca-etap-2-19.md
 postacie: [dante, rodion, sonya, sinclair, ishmael, faust, gregor, meursault, heathcliff, ryoshu, yi-sang]
 dzielnice: [dystrykt-10]
@@ -16,6 +16,19 @@ pojecia: [znak]
 sekcje_analizy:
   - "Wnętrze lodowego zamku → Wnętrze lodowego zamku"
 tagi: [canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Milczenie odczytuje Sonya. Dante nie potwierdza wspólnego celu firmy.
+    pewnosc_poprzedniego: 90
+    poprzednio: |
+      Dante przyznawał w myślach, że „ani razu nie zastanawiałem się, jaki cel ma Limbus Company”, a Sonya przyjmowała milczenie za przyzwolenie. Notatki z etapu 3-1 odpowiadają na to samo pytanie piórem samego Dantego: „Każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było.” — a zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB; trudno uznać go za cel całej firmy.” Cel firmy pozostaje więc nieznany wprost i jawnie: firma ma „potężne zaplecze” i wsparcie, „nikt mi niczego nie mówi”. Wiemy tylko, że dla Sonyi „lepszy świat” to miara, którą mierzy każdego, kto po Gałąź sięga ([[limbus-company|Limbus Company]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Sonya widzi „dziecko” na czole Dantego i mówi Sinclairowi, że ślad odcisnęło „i na tobie”, zapowiadając „wzruszające spotkanie po latach”; Sinclair sam przez chwilę widzi coś na czole Dantego. Brzmi to jak obecność, którą nosi się w sobie — ktoś z przeszłości, czekający na spotkanie; opowieść nie nazywa jednak ani dziecka, ani tego, skąd ślad.
 utworzono: 2026-12-06
 ---
 
@@ -120,12 +133,12 @@ Zanim rozstanie się z drużyną, Sonya zaczepia [[dante|Dantego]] o cel: „Dan
 Sonya odwraca się „i ruchem podbródka wskazuje coś za sobą”: „Między zwalonymi bryłami lodu widać było światło. Nikłe, ale wyraźne…” — [[dante|Dante]]: „Złota Gałąź…”. Warunek pożegnania zostaje ostrym zapisem: „Ale nie licz, że przy następnym spotkaniu znów najdzie mnie tak życzliwy odruch. Jeśli zobaczę wyraźną drogę do dobrobytu wielu, bez wahania wybiorę drugą stronę.” ([[sonya|Sonya]]; [[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). Jurodiwi wychodzą jeden po drugim, a pierwsza do wyjścia „ruszyła pędem” [[rodion|Rodion]] — [[yi-sang|Yi Sang]] dopytuje o przyjaźń: „Jakkolwiek się rzeczy potoczyły, ów człowiek był przecie pani przyjacielem.” — „On ma łeb na karku, na pewno z nawiązką znajdzie sposób, żeby przeżyć.” — „…Zaiste, przyjaźń idealna.”
 }}
 
-{{model pewnosc=75 pytanie="Czym jest dziecko, które odcisnęło ślad na czole Sinclaira?"
-Sonya widzi „dziecko” na czole Dantego i mówi Sinclairowi, że ślad odcisnęło „i na tobie”, zapowiadając „wzruszające spotkanie po latach”; Sinclair sam przez chwilę widzi coś na czole Dantego. Brzmi to jak obecność, którą nosi się w sobie — ktoś z przeszłości, czekający na spotkanie; opowieść nie nazywa jednak ani dziecka, ani tego, skąd ślad.
+{{opracowanie
+Sonya zapowiada czyjąś wizytę. Między jego słowami o dziecku a wzmianką o śladzie odzywa się Sinclair. Nie kończy zdania o czole. Kiedy w [[klasa|szkolnym wspomnieniu]] opisuje podobną chwilę, wskazuje już konkretną osobę, [[demian-uczen|Demiana]]. Czy to właśnie o nim mówił Sonya, nie wiadomo.
 }}
 
-{{model pewnosc=90 pytanie="Jaki cel ma Limbus Company?"
-Dante przyznawał w myślach, że „ani razu nie zastanawiałem się, jaki cel ma Limbus Company”, a Sonya przyjmowała milczenie za przyzwolenie. Notatki z etapu 3-1 odpowiadają na to samo pytanie piórem samego Dantego: „Każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było.” — a zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB; trudno uznać go za cel całej firmy.” Cel firmy pozostaje więc nieznany wprost i jawnie: firma ma „potężne zaplecze” i wsparcie, „nikt mi niczego nie mówi”. Wiemy tylko, że dla Sonyi „lepszy świat” to miara, którą mierzy każdego, kto po Gałąź sięga ([[limbus-company|Limbus Company]]).
+{{opracowanie
+Dante zastanawia się, czym właściwie jest lepszy świat. Sonya nie słyszy jego niepewnej odpowiedzi. Później w [[limbus-company|zapiskach o firmie]] Kierownik odróżnia zbieranie Gałęzi przez [[lcb|swój dział]] od celu całej firmy, którego nadal nie zna.
 }}
 
 {{model pewnosc=55 pytanie="Co wstaje z lodowego zamku?"

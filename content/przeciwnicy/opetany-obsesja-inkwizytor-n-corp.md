@@ -12,7 +12,7 @@ utworzono: 2026-12-09
 ## Opis
 
 {{opracowanie
-Opętany obsesją Inkwizytor N Corp. walczy w [[calw|Calw]] obok [[rozradowany-inkwizytor-n-corp|Rozradowanego Inkwizytora]]. Nazwy Przebijający gwóźdź i Twarda wiara łączą jego służbę z wyznaniem wiary. Zbiórka brzmi jak wezwanie do oddziału, ale przeciwnik odczuwa ją jako dwa pchnięcia.
+Opętany obsesją Inkwizytor N Corp. walczy w [[calw|Calw]] obok [[rozradowany-inkwizytor-n-corp|Rozradowanego Inkwizytora]]. Nazwy Przebijający gwóźdź i Twarda wiara łączą jego służbę z wyznaniem wiary. Zbiórka brzmi jak wezwanie do oddziału, choć to także nazwa ataku Inkwizytora.
 }}
 
 {{opracowanie

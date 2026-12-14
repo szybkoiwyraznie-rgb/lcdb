@@ -78,15 +78,18 @@ Tym razem pasażerowie trochę za bardzo szaleli…
 
 {{opracowanie
 Karta notuje dwie zdolności stałe i obie brzmią jak wyciąg z instrukcji, nie z arsenału: „Wprawa w sprzątaniu” i „Instrukcja sprzątania pociągu”. Pierwsza ma dwa warianty — od ulepszenia 2 daje 2 Pośpiechu w następnej turze, gdy na początku walki Licznik Ładunku wynosi 5 lub więcej; od ulepszenia 4 próg zostaje ten sam, ale przy 10+ Licznikach dochodzi jeszcze 1 Pośpiech. To nie dwie zdolności, tylko ta sama umiejętność w dwóch progach — w źródle stoi dwa razy, bo tak rośnie wraz z ulepszeniem ([[tozsamosci|Tożsamości]]).
-}}}}
+}}
 
 {{opracowanie
 Druga zdolność jest wsparciem i działa na sojusznika, nie na Hong Lu: „Sojusznik z najniższą Szybkością zyskuje 2 Pośpiechu w następnej turze, jeżeli na początku walki ma 5+ Licznika Ładunku”. To jedyne miejsce, w którym agent porządkowy robi coś dla kogoś innego — i robi to według kolejności w instrukcji, a nie według tego, kto potrzebuje pomocy. Najwolniejszy dostaje tempo, bo tak każe procedura ([[hong-lu|Hong Lu]]; [[w-corp|W Corp.]]).
-}}}}
+}}
 
 ## Historia
 
 {{dostawa
+:::zapis
+## Agent porządkowy 2. poziomu W Corp.: historia Hong Lu
+
 **Hong Lu** (*Agent porządkowy W Corp.*): Ach~ Ale było pyszne! Gdzie pójdziemy następnym razem?
 **Ryōshū** (*Agent porządkowy W Corp.*): W.J. Dziś poszłam z tobą z kaprysu i tyle. Następnym razem radź sobie sam.
 **Hong Lu:** Szkoda~
@@ -114,6 +117,7 @@ Osoba, która przyszła do firmy razem z nim, już zdobyła uznanie za swoje wyb
 **Hong Lu:** Haa~ Trudno. To może na kolację poszukam jakiegoś miejsca, gdzie dobrze się je w pojedynkę?
 Ale Hong Lu zdaje się to w ogóle nie obchodzić.
 Bo nie potrzebował uznania ani go nie pragnął… tak przynajmniej się wydaje.
+:::
 }}
 
 {{opracowanie

@@ -77,6 +77,9 @@ Sprawy… się skomplikowały.
 ## Historia
 
 {{dostawa
+:::zapis
+## Fikser Warsztatu Różany Klucz: historia Meursaulta
+
 **Rozzłoszczony pracownik** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
 **Meursault** (*Warsztat Różany Klucz*): W toku. Zakończenie planowane za około 3 godziny.
 **Naciągający pracownik** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
@@ -117,6 +120,7 @@ Fikser warsztatowy to zasadniczo… ktoś, kto jak kowal ma do czynienia raczej 
 Ale u Meursaulta wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.
 **Meursault:** …Tak, słucham. Biuro Warsztatu Różany Klucz, Meursault. Proszę mówić.
 A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że Meursault bierze na siebie całą papierkową robotę.
+:::
 }}
 
 {{opracowanie

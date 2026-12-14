@@ -4,10 +4,16 @@ slug: skrzydla
 tytul: Skrzydła
 rodzaj: inne
 postacie: [ishmael, rodion, yi-sang, gregor, yuri, hopkins, outis]
-frakcje: [lobotomy-corporation, g-corp, d-corp, j-corp, n-corp]
+frakcje: [lobotomy-corporation, g-corp, d-corp, j-corp, n-corp, k-corp, r-corp]
 tagi: [miasto, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Objaśnienia dla Kierownika definiują Skrzydła wprost. Pytanie o dawnego pracodawcę Yi Sanga jest osobną sprawą.
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Spisane dla Kierownika objaśnienia potwierdzają definicję: Skrzydła to 26 megakorporacji zarządzających [[gniazda|Gniazdami]] Miasta, a Złamanie któregokolwiek z nich niesie za sobą wstrząsy o ogromnej skali ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]; [[porzucone-robactwo|Porzucone robactwo]]). Wciąż niewiadome pozostaje natomiast, które ze Skrzydeł było dawnym miejscem badań [[yi-sang|Yi Sanga]].
   - data: "2026-12-03 12:00"
     fragment: Opis
     zmiana: Objaśnienia spisane dla Kierownika podają liczbę Skrzydeł — 26 megakorporacji zarządzających Gniazdami; otwarte pozostaje pytanie, w którym ze Skrzydeł pracował Yi Sang.
@@ -38,8 +44,8 @@ interpretacje:
 [[ishmael|Ishmael]] nazywa [[lobotomy-corporation|L Corp.]] Upadłym Skrzydłem, a [[rodion|Rodion]] odpowiada „Skrzydło nie Skrzydło” ([[pierwszy-loch|Pierwszy loch]]). Obie mówią o tym słowie jak o czymś oczywistym, czego nie trzeba nikomu tłumaczyć. Wcześniej pojawiło się ono tylko w aktach [[yi-sang|Yi Sanga]]: „Były najmłodszy główny badacz w Skrzydle”. Akta nie mówią, w którym.
 }}
 
-{{model pewnosc=95 pytanie="Czy „Skrzydło” to miano wielkiej korporacji, takiej jak L Corp.?"
-Spisane dla Kierownika objaśnienia potwierdzają definicję: Skrzydła to 26 megakorporacji zarządzających [[gniazda|Gniazdami]] Miasta, a Złamanie któregokolwiek z nich niesie za sobą wstrząsy o ogromnej skali ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]; [[porzucone-robactwo|Porzucone robactwo]]). Wciąż niewiadome pozostaje natomiast, które ze Skrzydeł było dawnym miejscem badań [[yi-sang|Yi Sanga]].
+{{opracowanie
+[[lobotomy-corporation|L Corp.]] należała do dwudziestu sześciu megakorporacji zarządzających [[gniazda|Gniazdami]]. Po upadku Skrzydła jego Gniazdo zostaje bez opieki, zanim zajmie się nim następca. [[wycieczka-krajoznawcza|Ishmael]] dziwi się, jak szybko filia popadła w ruinę.
 }}
 
 ## Piętno upadłego Skrzydła
@@ -100,3 +106,8 @@ Zapiski z 984.4.21 są pierwszym miejscem, w którym Dante próbuje zdefiniować
 Dwie rzeczy zostają z tego zapisku jako wiedza, nie domysł. Pierwsza: „Każde Skrzydło ma własną, unikatową technologię zwaną [[osobliwosc|Osobliwością]], a za zarobione na niej pieniądze (i za zabójcze podatki) utrzymuje luksusowy obszar zwany Gniazdem”. Druga: „Ludzi, którzy żyją w Skrzydle, nazywa się chyba Piórami”. Pióra wracają w tej kronice dwa razy — Yuri jest „piórem upadłego Skrzydła”, a Gregor mówi o piętnie, którego „nie da się zmyć”. Notatka Dantego łączy więc metaforę z ustrojem: Skrzydło ma pióra, a gdy upada, pióra się rozsypują ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]).
 }}
 
+## Co sprzedaje Skrzydło
+
+{{opracowanie
+[[k-corp|K Corp.]] dostarcza ampułki, które pozwalają odbudować ciało. [[r-corp|R Corp.]] oferuje usługi wojskowe, a wśród ich zalet Gregor wymienia niezwykłe opanowanie żołnierzy. Dante zna już ofertę obu firm. Nie znaczy to, że potrafi wyjaśnić działanie ich [[osobliwosc|Osobliwości]].
+}}

@@ -18,6 +18,13 @@ sekcje_analizy:
   - "Prośba i groźba → Póki jeszcze proszę"
   - "Wola Kierownika → Słuszna decyzja"
 tagi: [autobus, bol, zegar, przewodnik]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Po awanturze Vergilius odwołuje się wprost do regulaminu pracy i umowy.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Grzesznicy, którzy przed chwilą zabijali się bez wahania, zamierają pod jednym spojrzeniem Vergiliusa. Jego groźba („będziecie mnie błagać, żebym was zabił”) jest dla nich wiarygodna, a Heathcliff, choć wściekły, „nie śmie mu się postawić”. Śmierć ich nie przeraża, skoro Dante cofa zegar. Boją się więc czegoś, co Vergilius może zrobić poza nią. W lesie [[pantera|Pantera]] i [[wilk|Wilk]] cofnęli się na widok jego czerwieni („Czerwień…? Dlaczego?”) ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). Co to za władza, opowieść nie mówi ([[kim-jest-vergilius|Kim jest Vergilius?]]).
 utworzono: 2026-11-28
 ---
 
@@ -131,6 +138,6 @@ Sprzeciwia się tylko [[outis|Outis]]: „Przy zatrudnieniu wyraźnie mi powiedz
 Dante rozstrzyga sam. Nie wie, „na czym właściwie polega bycie Kierownikiem”, ale czuje, że nie może dopuścić, „by awantura jeszcze urosła”. Liczy przy tym chłodno: „Wskrzeszenie jednego powinno boleć mniej niż wskrzeszenie całej dwunastki”. Powstrzymuje Outis — „Cofnę zegar. Wszystko w porządku” — a Vergilius gasi blask oczu słowami „Słuszna decyzja”. Outis ustępuje: „…Skoro taka wola Kierownika”. Pierwszą decyzją Dantego jako Kierownika jest zgoda na ból, żeby chronić podwładną. Postanawia też: „więcej nie będę opisywać bólu”, bo „i tak trudno go oddać słowami”. Sinclair dziękuje mu i kłania się nisko.
 }}
 
-{{model pewnosc=55 pytanie="Czy Vergilius ma realną władzę nad Grzesznikami, której się boją, a nie tylko autorytet przewodnika?"
-Grzesznicy, którzy przed chwilą zabijali się bez wahania, zamierają pod jednym spojrzeniem Vergiliusa. Jego groźba („będziecie mnie błagać, żebym was zabił”) jest dla nich wiarygodna, a Heathcliff, choć wściekły, „nie śmie mu się postawić”. Śmierć ich nie przeraża, skoro Dante cofa zegar. Boją się więc czegoś, co Vergilius może zrobić poza nią. W lesie [[pantera|Pantera]] i [[wilk|Wilk]] cofnęli się na widok jego czerwieni („Czerwień…? Dlaczego?”) ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). Co to za władza, opowieść nie mówi ([[kim-jest-vergilius|Kim jest Vergilius?]]).
+{{opracowanie
+W autobusie wystarcza spojrzenie przewodnika. Po awanturze w Gnieździe K Corp. [[umowa-z-tamtego-dnia|Vergilius przypomina Don Quixote o umowie]]. Następnie ostrzega wszystkich, że z tej pracy nie można odejść i że nawet śmierć nie będzie wyjściem. Nie zdradza, co dokładnie obiecał Don Quixote.
 }}

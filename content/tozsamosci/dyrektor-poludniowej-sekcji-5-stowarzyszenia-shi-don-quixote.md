@@ -77,6 +77,9 @@ Już nie wiem. Księżyc zachodzi… Czy sprawiedliwość naprawdę kiedyś się
 ## Historia
 
 {{dostawa
+:::zapis
+## Dyrektor Południowej Sekcji 5 Stowarzyszenia Shi: historia Don Quixote
+
 Don Quixote zawsze wybuchała gromkim śmiechem i jak nikt lubiła głupie żarty, ale nie teraz.
 Prawdę mówiąc, wcale nie taka była jej natura.
 Może uśmiechy dla innych i zjednywanie sobie ludzi były tylko sposobem na życie, który obrała, żeby móc zabijać.
@@ -87,6 +90,7 @@ Ale wystarczy, że zrobi kilka kroków i dołączy do towarzyszy, a jej twarz zn
 Pojawi się szelmowski uśmiech i żarciki rzucane mimochodem.
 Pewnie nikt nie wie,
 jak ona wygląda, kiedy wykonuje zadania w pojedynkę.
+:::
 }}
 
 {{opracowanie

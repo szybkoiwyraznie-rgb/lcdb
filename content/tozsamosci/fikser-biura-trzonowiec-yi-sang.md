@@ -92,6 +92,8 @@ Walka mówi jego zawodowym językiem: cios Ryzykowne zagranie ma odpowiedniki w 
 
 {{dostawa
 :::zapis
+## Fikser Biura Trzonowiec: historia Yi Sanga
+
 **Yi Sang** (*Molar Office*): Znowu pani wychodzi?
 **Outis** (*Molar Office*): “Znowu”…? Nie podoba mi się ten ton. To wyjście służbowe. Zrozumiano?
 **Yi Sang:** Skoro każde wyjście służbowe kończy się pijaństwem, czyż mogę nie mieć się na baczności?

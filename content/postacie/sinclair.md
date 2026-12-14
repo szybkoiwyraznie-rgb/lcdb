@@ -12,6 +12,18 @@ watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, inkwizycja-n-c
 pojecia: [enkefalina]
 konteksty: [demian, sublimacja-psychologia]
 tagi: [grzesznicy, mapa]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Podróż
+    zmiana: Wspomnienia z Calw nadają porównaniu mariachi konkretny kontekst, nie potwierdzając ich wiedzy o rodzinie.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
+  - data: "2026-12-12 23:59"
+    fragment: Podróż
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    poprzednio: |
+      W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
 utworzono: 2026-11-27
 ---
 
@@ -114,10 +126,10 @@ Szuka dobrej strony nawet po antyklimaksie z żyrandolem („Ale przynajmniej ws
 
 {{opracowanie
 Zostaje tancerzem poziomu 2: Rodion widzi w nim dzieciaka z parkietu („trochę wymiatałeś”), zajęcia dodatkowe potwierdzają marakasy; „Chwilę później Sinclair z namaszczeniem wyszedł na środek.” — i salon kapituluje: „Doskonałość!”, „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, „iskra ocalała w popiele po wielkim pożarze…” ([[wesoly-mariachi|Wesoły mariachi]]; [[zwawy-mariachi|Żwawy mariachi]]). Wychodzi lżejszy: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” ([[sublimacja|Sublimacja]]).
-}
+}}
 
-{{model pewnosc=60 pytanie="Co „próbuje się wyrwać” z Sinclaira?"
-Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
+{{model pewnosc=80 pytanie="Co znajduje ujście w tańcu Sinclaira?"
+W [[sublimacja|tańcu Sinclaira]] mariachi widzą w nim iskrę ocalałą po pożarze. Sinclair mówi, że po tańcu jest mu lżej. Dopiero opowieść o [[wigilia|Wigilii]] pozwala skojarzyć ich słowa ze stratą rodziny i strachem przed Kromer. Sam Sinclair nie nazywa wtedy na parkiecie tego bólu.
 }}
 
 {{opracowanie
@@ -138,7 +150,7 @@ Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Cz
 
 
 {{opracowanie
-W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
+W [[wnetrze-lodowego-zamku|lodowym zamku]] urywa zdanie o czole. Nie wymienia imienia. Gdy wspomina [[klasa|szkołę]], opisuje czerwony błysk na czole [[demian-uczen|Demiana]]. W obu wypadkach podejrzewa, że coś mu się przywidziało ([[znak|Znak]]).
 }}
 ### Canto III
 
@@ -159,6 +171,7 @@ W tym samym etapie dostaje Tożsamość, która odwraca jego rolę: w Południow
 
 {{opracowanie
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie ma ani jednej kwestii — jest tylko chłopiec, który przechodzi przez kolejkę i nie podnosi ręki. Cała jego obecność w tym etapie mieści się w tym, co działo się chwilę wcześniej, na pokładzie ([[nucenie|Nucenie]]; [[code-purple|Code Purple]]).
+}}
 
 {{opracowanie
 W etapie 3-11 strach pierwszy raz zamienia się w sprzeciw. Gdy z krótkofalówki pada kazanie Inkwizycji, Sinclair rozpoznaje w nim gwizd: „Przecież słychać było gwizd! Na samym końcu… cichutko…”, a potem mówi wprost, że to „ta kreatura” przyszła „żeby wymordować całe nasze miasteczko”. Prosi o zawrócenie — „Nie chcę tam jechać, zawróćmy, proszę. Jeszcze nie jest za późno, wystarczy obrócić kierownicę…” — i to jest pierwszy raz, gdy odmawia całej wyprawie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[calw|Calw]]).
@@ -201,7 +214,7 @@ W [[klasa|Klasie]] wspomnienie idzie dalej i pokazuje, kiedy dom przestał być 
 }}
 
 {{opracowanie
-Wtedy pojawia się [[demian|Demian]] — i to on, nie Kromer, mówi rzeczy, których Sinclair nie zapomni. „Wspinam się w pewnym śnie po bardzo długiej drabinie… widzę jak na dłoni cały świat. Gniazda, Zaułki, a nawet Peryferia. A potem patrzę w dół i tym razem w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza.” I drugie zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili” ([[demian|Demian]]; [[peryferia|Peryferia]]).
+Wtedy pojawia się [[demian-uczen|Demian]] — i to on, nie Kromer, mówi rzeczy, których Sinclair nie zapomni. „Wspinam się w pewnym śnie po bardzo długiej drabinie… widzę jak na dłoni cały świat. Gniazda, Zaułki, a nawet Peryferia. A potem patrzę w dół i tym razem w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza.” I drugie zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili” ([[demian|Demian]]; [[peryferia|Peryferia]]).
 }}
 
 {{opracowanie
@@ -277,6 +290,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 }}
 
 ## Relacje
+
+{{opracowanie
+**[[demian-uczen|Demian]].** W szkole wstydził się opowiedzieć mu o Kromer. W filii wystarcza początek zdania o strachu, żeby [[przybycie-demiana|Sinclair sam je dokończył]].
+}}
 
 {{opracowanie
 **[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
