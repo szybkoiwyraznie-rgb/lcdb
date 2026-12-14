@@ -14,6 +14,13 @@ watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie]
 sekcje_analizy:
   - "Nucenie → Nucenie"
 tagi: [canto-iii, k-corp, sinclair, charon]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Wjazd do Calw i Wigilia wyjaśniają, dokąd wraca Sinclair."
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Vergilius ledwie wymawia cel wyprawy, a Sinclair „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — i kończy wymiotami. Wzorzec znany z wypraw: „każdy… ktoś z nas reaguje jakoś nerwowo”, bo „to miejsce rzeczywiście jest jakoś z tą osobą związane” — i Faust „nie ma potrzeby zaprzeczać”, że „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.” Najpewniej przeszłość Sinclaira dotknęła K Corp. albo Dystryktu 11 — opowieść mówi tylko o objawach, nie o rani.
 utworzono: 2026-12-06
 ---
 
@@ -154,8 +161,8 @@ Przy [[sinclair|Sinclairu]] odbiór zawodzi: „Zbladł. Obserwuje się też hip
 „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane” — to ruch Heraklita z Efezu, którego fragment przetrwał w brzmieniu „Out of discord comes the fairest harmony”: najpiękniejsza harmonia rodzi się ze sprzeczności, jak struna i łuk, gdzie napięcie czyni dźwięk. {{zrodlo tytul="Heraclitus — Wikiquote (fr. DK B8)" adres="https://en.wikiquote.org/wiki/Heraclitus" data="2026-12-06"}}
 }}
 
-{{model pewnosc=70 pytanie="Co K Corp. czyni Sinclairowi?"
-Vergilius ledwie wymawia cel wyprawy, a Sinclair „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — i kończy wymiotami. Wzorzec znany z wypraw: „każdy… ktoś z nas reaguje jakoś nerwowo”, bo „to miejsce rzeczywiście jest jakoś z tą osobą związane” — i Faust „nie ma potrzeby zaprzeczać”, że „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.” Najpewniej przeszłość Sinclaira dotknęła K Corp. albo Dystryktu 11 — opowieść mówi tylko o objawach, nie o rani.
+{{opracowanie
+Dla reszty załogi K Corp. to kolejny przystanek. Dla [[sinclair|Sinclaira]] to powrót do [[calw|Calw]]. Na [[wjazd-do-calw|nazwę miasteczka]] reaguje podobnie. Dopiero [[wigilia|wspomnienie rodzinnego domu]] pozwala zrozumieć, dlaczego sama zapowiedź podróży tak nim wstrząsa.
 }}
 
 {{model pewnosc=60 pytanie="Czym jest pieśń, którą nuci Charon?"

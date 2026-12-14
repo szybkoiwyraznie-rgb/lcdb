@@ -19,6 +19,13 @@ sekcje_analizy:
   - "Łódź na przeprawę → Mefi"
   - "Cena ożywienia → Cofnięty zegar"
 tagi: [pieklo, czas, aspekt]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Akta Faust wprost przypisują jej opracowanie silnika autobusu Limbus Company."
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Faust mówi o autobusie: „Imię pojazdu… I napędzającego go silnika. A zarazem moje opus magnum”. Vergilius dopowiada: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. Jeśli silnik jest jej dziełem, Faust zna Mefiego od środka — i to ona wozi Grzeszników przez Piekło, nie Los. Możliwe też, że „opus magnum” to tylko dumne określenie firmy, a Faust projektowała tylko jego część. Opowieść nie mówi, kto zbudował autobus.
 utworzono: 2026-11-27
 ---
 
@@ -108,8 +115,8 @@ Faust przyznaje, że w pierwszej walce „wiele pominęła”. Gdyby wszystkie w
 Vergilius stawia warunek: „Jeśli chce pan odzyskać pamięć i głowę, będzie mnie pan musiał słuchać”. Na odmowę nie ma planu: „Odmowy nie było w planie”. Ktoś więc dysponuje pamięcią i głową jako walutą — i każe za nie posłuszeństwo. Dante komunikuje się z nim tylko przez Faust, która powtarza jego pytania i czyta jego wahanie. Jeśli Vergilius nie słyszy Dantego wprost, tym bardziej nie wiadomo, co wie o tym, co pamięta. Przeciw: klucz do pamięci może mieć nie Vergilius, tylko Aspekt, o którym mowa pada w tym samym zdaniu.
 }}
 
-{{model pewnosc=60 pytanie="Czy Mephistopheles jest naprawdę dziełem Faust, a nie pojazdem firmy?"
-Faust mówi o autobusie: „Imię pojazdu… I napędzającego go silnika. A zarazem moje opus magnum”. Vergilius dopowiada: „Trudno o stosowniejszą łódź na przeprawę przez Piekło”. Jeśli silnik jest jej dziełem, Faust zna Mefiego od środka — i to ona wozi Grzeszników przez Piekło, nie Los. Możliwe też, że „opus magnum” to tylko dumne określenie firmy, a Faust projektowała tylko jego część. Opowieść nie mówi, kto zbudował autobus.
+{{opracowanie
+[[faust|Faust]] opracowała silnik [[mephistopheles|Mephistophelesa]]. Pojazd należy do [[limbus-company|Limbus Company]]. Kiedy Faust nazywa swoje dzieło, daje silnikowi i autobusowi to samo imię. Nie mówi, które pozostałe części również zaprojektowała.
 }}
 
 ## Nawiązania literackie i kulturowe

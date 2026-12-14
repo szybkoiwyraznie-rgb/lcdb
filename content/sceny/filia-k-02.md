@@ -17,6 +17,12 @@ sekcje_analizy:
   - "Po walce → Po walce"
 tagi: [canto-iii, l-corp, filia, n-corp, saude]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Ostatni strzał pokazuje rozstanie. Wynik operacji potwierdza wpis Dantego o LCC."
+    pewnosc_poprzedniego: 100
+    poprzednio: |
+      Nie — i rozstrzyga to dopiero [[ostatni-strzal|Ostatni strzał]]. W tej scenie Saude jest ranna tak, że nie może wstać, a jej los zależy od walki, której nie widzimy; tam jednak dostaje odpowiedź: Saude dochodzi do siebie na tyle, by stanąć i strzelić [[guido-wytrwaly|Guido]] w głowę, ale przyznaje, że „ledwie się ruszam”, i zostaje na tyłach, żeby zatrzymać Inkwizytorów. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej” ([[saude|Saude]]; [[effie|Effie]]).
   - data: "2026-12-11 12:00"
     fragment: Analiza
     zmiana: W Ostatnim strzale (3-22b) Saude umiera — zostaje na tyłach, żeby zatrzymać Inkwizytorów, i mówi o sobie „ledwie się ruszam”. Pytanie rozstrzygnięte.
@@ -138,6 +144,6 @@ Ostatnie zdanie należy do [[outis|Outis]] i jest jedynym, które nie liczy się
 Narrator mówi, że odpowiedział „cicho”, a nie że się zawahał — więc kłamstwo wygląda na decyzję, nie na odruch. Opowieść nie pokazuje jednak ani jego twarzy, ani tego, czy później żałuje; wiadomo tylko, że nikt go nie poprawił, choć wszyscy znali prawdę ([[hong-lu|Hong Lu]]).
 }}
 
-{{model pewnosc=100 pytanie="Czy Saude przeżyje?"
-Nie — i rozstrzyga to dopiero [[ostatni-strzal|Ostatni strzał]]. W tej scenie Saude jest ranna tak, że nie może wstać, a jej los zależy od walki, której nie widzimy; tam jednak dostaje odpowiedź: Saude dochodzi do siebie na tyle, by stanąć i strzelić [[guido-wytrwaly|Guido]] w głowę, ale przyznaje, że „ledwie się ruszam”, i zostaje na tyłach, żeby zatrzymać Inkwizytorów. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej” ([[saude|Saude]]; [[effie|Effie]]).
+{{opracowanie
+[[saude|Saude]] przeżyje ten atak. W [[ostatni-strzal|Ostatnim strzale]] ocali jeszcze Dantego przed Guidem i zostanie, żeby osłaniać pozostałych. Załoga zostawia ją umierającą. O śmierci obojga pracowników podczas operacji Dante pisze w [[lcc|zapiskach o LCC]].
 }}

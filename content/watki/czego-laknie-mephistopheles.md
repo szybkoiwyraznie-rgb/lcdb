@@ -13,6 +13,12 @@ pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Paszcza"
+    zmiana: "Faust rozróżnia wydajność i konieczność. W drodze z Yuri Mefi pożera również trupy."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Kilka szczegółów wskazywało, że liczy się, by ofiary żyły: rozkaz „tylko tyle, żeby nie pomarli”, „na wpół przytomne ciała” i to, że „z jakiegoś powodu nie dobijamy ich od razu”. Przed paszczą leżeli jednak także ludzie „już pocięci na kawałki”. W Etapie 1-4 Faust to rozstrzyga. Mefi nie musi jeść wyłącznie żywych, bo „krew i mięśnie również nadają się na paliwo”. Żywi dają jednak najwięcej: [[enkefalina|Enkefalinę]] „wydobywa się wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Właściwa odpowiedź na pytanie brzmi więc: nie musi, ale żywi są najlepszym paliwem.
   - data: "2026-11-28 17:00"
     fragment: Opis
     zmiana: W scenie „Nie są państwo statkiem Tezeusza” Faust wyjaśnia, co wydobywa się z lustrzanych światów i kto to nakłada — pytanie, jak Grzesznicy korzystają z możliwości, przestało być całkiem otwarte.
@@ -101,8 +107,8 @@ W końcu paszcza otwiera się na całą szerokość, a autobus zaczyna dosłowni
 W Etapie 1-3 głód Mefiego zostaje nazwany wprost. Pokonanych zbirów z [[zaulki|Zaułków]] układa się na wpół przytomnych przed autobusem. Jego bok rozchyla się w paszczę, a autobus zaczyna „dosłownie przeżuwać ludzi. Łapczywie, w pośpiechu” ([[to-byl-moj-wybor|To był mój wybór]]). Jedzeniem, którego brakowało, i paliwem, o którym mówił [[vergilius|Vergilius]], są ludzie. Słowo „spożywa”, które [[faust|Faust]] ujęła w cudzysłów, okazuje się dosłowne. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Nikt z Limbus Company niczego nie tłumaczy.
 }}
 
-{{model pewnosc=95 pytanie="Czy Mefi musi jeść ludzi żywych?"
-Kilka szczegółów wskazywało, że liczy się, by ofiary żyły: rozkaz „tylko tyle, żeby nie pomarli”, „na wpół przytomne ciała” i to, że „z jakiegoś powodu nie dobijamy ich od razu”. Przed paszczą leżeli jednak także ludzie „już pocięci na kawałki”. W Etapie 1-4 Faust to rozstrzyga. Mefi nie musi jeść wyłącznie żywych, bo „krew i mięśnie również nadają się na paliwo”. Żywi dają jednak najwięcej: [[enkefalina|Enkefalinę]] „wydobywa się wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Właściwa odpowiedź na pytanie brzmi więc: nie musi, ale żywi są najlepszym paliwem.
+{{opracowanie
+[[tam-dokad-wiedzie-serce|Yuri patrzy spokojnie]], jak autobus pożera trupy. Mefi nie potrzebuje więc wyłącznie żywych ofiar. [[im-wiecej-w-nich-zycia|Faust]] tłumaczy różnicę: krew i mięśnie też nadają się na paliwo, ale przy wydobywaniu [[enkefalina|Enkefaliny]] z mózgu i rdzenia kręgowego liczy się to, ile życia w nich zostało.
 }}
 
 ## Enkefalina

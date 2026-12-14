@@ -9,6 +9,12 @@ miejsca: [ulica-lombardow]
 frakcje: [lcc, limbus-company]
 watki: [skarb-u-kresu-piekla]
 tagi: [lcc, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Archiwum 172 rozróżnia propozycję Faust i prośbę Saude. Śmierć obojga potwierdza notatka o LCC."
+    poprzednio: |
+      Gdy [[gregor|Gregor]] i [[ishmael|Ishmael]] próbują ją ratować — opaska uciskowa, tamowanie krwawienia — Saude odrzuca pomoc bez patosu: „Co państwo opowiadają? Ja się ledwie ruszam”. I dodaje powód, którego nie da się obalić: Inkwizytorzy będą tu wracać, a wyprawa musi schodzić dalej. „Zostanę tutaj i ich zatrzymam. Proszę iść.” Mówi o tym jak o scenie z teatru — „Ach… wiedzą państwo, jaka to żałosna scena? A tak ładnie mi się wszystko ułożyło” — a [[faust|Faust]] prosi ją tylko o jedno: żeby przekazała pozdrowienia [[vergilius|Vergiliusowi]]. Saude odpowiada, iż ma mu przekazać, „żeby kiedyś wpadł się przywitać”, i pyta, czy Faust wie, co ma na myśli. Faust milknie i mówi „Tak”. Zostaje na tyłach, osłaniając odwrót, i umiera. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej. Przez długi czas nikt się nie odzywał.”
 utworzono: 2026-12-02
 ---
 
@@ -101,7 +107,7 @@ W [[ostatni-strzal|Ostatnim strzale]] kłamstwo z Filii K-02 pęka w jednym zdan
 }}
 
 {{opracowanie
-Gdy [[gregor|Gregor]] i [[ishmael|Ishmael]] próbują ją ratować — opaska uciskowa, tamowanie krwawienia — Saude odrzuca pomoc bez patosu: „Co państwo opowiadają? Ja się ledwie ruszam”. I dodaje powód, którego nie da się obalić: Inkwizytorzy będą tu wracać, a wyprawa musi schodzić dalej. „Zostanę tutaj i ich zatrzymam. Proszę iść.” Mówi o tym jak o scenie z teatru — „Ach… wiedzą państwo, jaka to żałosna scena? A tak ładnie mi się wszystko ułożyło” — a [[faust|Faust]] prosi ją tylko o jedno: żeby przekazała pozdrowienia [[vergilius|Vergiliusowi]]. Saude odpowiada, iż ma mu przekazać, „żeby kiedyś wpadł się przywitać”, i pyta, czy Faust wie, co ma na myśli. Faust milknie i mówi „Tak”. Zostaje na tyłach, osłaniając odwrót, i umiera. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej. Przez długi czas nikt się nie odzywał.”
+Gregor i Ishmael chcą zatamować krwawienie. Saude odmawia. Spodziewa się kolejnych Inkwizytorów i zamierza ich zatrzymać. To [[faust|Faust]] oferuje, że przekaże Vergiliusowi pozdrowienia. Saude poprawia ją: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?” Faust odpowiada po chwili. Załoga rusza dalej w milczeniu. [[lcc|Dante zapisze]], że Saude i Effie zginęli podczas operacji.
 }}
 
 {{model pewnosc=50 pytanie="Co Saude miała na myśli, mówiąc „żeby kiedyś wpadł się przywitać”?"

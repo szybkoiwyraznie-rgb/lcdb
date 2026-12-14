@@ -374,10 +374,14 @@ test('Podróż na podstronach rozdziałów: karta ma zajawki, podstrona całą t
   assert.match(pod, /pasek-grzesznika/, 'Grzesznik ma na podstronie swój pasek');
 
   // Hipoteza z Podróży prowadzi na podstronę, a jej kotwica tam jest.
-  const hip = dane.strony.gregor.hipotezy.find((h) => h.pytanie === 'Czy Gregor walczył w wojnie Gniazd?');
-  assert.equal(hip.podstrona, 'canto-i-nieprzynalezny');
-  assert.ok(pod.includes(`id="${hip.kotwica}"`));
-  assert.match(wyrenderujWidok(parsujHash('#/hipotezy')), new RegExp(`#/postac/gregor/canto-i-nieprzynalezny#${hip.kotwica}`));
+  // Rozstrzygnięcie pojedynczego pytania nie powinno zmieniać testu tras.
+  const cel = Object.values(dane.strony).find((s) => s.typ === 'postac'
+    && s.hipotezy?.some((h) => h.podstrona === 'canto-i-nieprzynalezny'));
+  assert.ok(cel, 'przykład hipotezy w Podróży z Canto I');
+  const hip = cel.hipotezy.find((h) => h.podstrona === 'canto-i-nieprzynalezny');
+  const link = `#/postac/${cel.slug}/${hip.podstrona}#${hip.kotwica}`;
+  assert.ok(wyrenderujWidok(parsujHash(link)).includes(`id="${hip.kotwica}"`));
+  assert.ok(wyrenderujWidok(parsujHash('#/hipotezy')).includes(link));
   // Hipoteza spoza Podróży zostaje na karcie.
   const zKarty = Object.values(dane.strony).flatMap((s) => s.hipotezy ?? []).filter((h) => !h.podstrona);
   assert.ok(zKarty.length > 0);

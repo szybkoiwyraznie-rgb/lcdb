@@ -18,6 +18,13 @@ sekcje_analizy:
   - "Węzeł z okrętu → Maskotka firmy"
   - "Plakat, który oddycha → Komiczna poza"
 tagi: [pamiec, wojna, g-corp, przyjazn]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Propozycja Rodion nie prowadzi do przyjęcia Yuri. Finał ujawnia granicę zegara, nie procedurę naboru."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Rodion proponuje: „może dołączysz do Limbus Company jako nowa Grzesznica?”, sama przyznając, że to „decyzja Vergiliusa albo kogoś wyżej”. Faust odpowiada dwuznacznie: „Hm… Kto wie.” — a o każdej z dwunastu osób w autobusie decyduje ktoś nad Vergiliusem. Yuri ma już węzeł od Ishmael, „który się nie rozwiązuje”. Z drugiej strony ma własny kontrakt Fiksera, a zegar Dantego działa wyłącznie na dwunastu Grzeszników ([[gwiazda-prawdy|Gwiazda prawdy]]). Opowieść nie rozstrzyga.
 utworzono: 2026-12-01
 
 ---
@@ -117,6 +124,6 @@ Nie wiadomo, czy przebłysk metra to wspomnienie z codziennego życia Gregora po
 Po walce odzywają się obcy: „Tym gnojom z G Corp. trzeba poucinać łby. Wszystkim co do jednego.”, a drugi pyta uprzejmie: „Przepraszam, dobrze się pan czuje?”. Gregor od razu wie, do kogo wymierzone było splunięcie, i myśli: „Przecież… byłem w metrze?”. Wygląda to jak powojenna scena z miejskiego metra, gdzie rozpoznawalnego z plakatów żołnierza przegranego Skrzydła spotyka uliczna pogarda ([[g-corp|G Corp.]]). Opowieść nie podaje jednak, kiedy dokładnie wydarzyła się ta scena.
 }}
 
-{{model pewnosc=40 pytanie="Czy Yuri mogłaby dołączyć na stałe do Grzeszników?"
-Rodion proponuje: „może dołączysz do Limbus Company jako nowa Grzesznica?”, sama przyznając, że to „decyzja Vergiliusa albo kogoś wyżej”. Faust odpowiada dwuznacznie: „Hm… Kto wie.” — a o każdej z dwunastu osób w autobusie decyduje ktoś nad Vergiliusem. Yuri ma już węzeł od Ishmael, „który się nie rozwiązuje”. Z drugiej strony ma własny kontrakt Fiksera, a zegar Dantego działa wyłącznie na dwunastu Grzeszników ([[gwiazda-prawdy|Gwiazda prawdy]]). Opowieść nie rozstrzyga.
+{{opracowanie
+[[rodion|Rodion]] żartuje o nowej Grzesznicy, ale sama nie może jej przyjąć. W [[jednym-kosem|chwili próby]] różnica między towarzyszką podróży a Grzesznicą staje się dla Dantego boleśnie konkretna. [[yuri|Yuri]] jest poza zasięgiem zegara. Nie dowiadujemy się, kto mógłby zmienić warunki jej umowy.
 }}

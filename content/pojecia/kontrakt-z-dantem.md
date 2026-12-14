@@ -10,6 +10,12 @@ konteksty: [boska-komedia, faust-goethego]
 tagi: [kontrakt, gwiazda, czas, grzesznicy]
 utworzono: 2026-11-27
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Godzina, którą wskaże Dante"
+    zmiana: "Faust ogranicza działanie zegara do Grzeszników, a Dante nie może ocalić Yuri."
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Po walce przybysze padają jeden po drugim, a chwilę później, gdy Dantego rozrywa ból, ich ciała „przedziwnie odzyskiwały dawny kształt”. Nieznajomy o czerwonych oczach mówi przy tym o czasie, „który da się cofnąć”. Słowa Faust o sercach, które „będą bić, czy staną”, zależnie od godziny wskazanej przez Dantego, nabierają więc dosłownego sensu: przez kontrakt czas przybyszów da się cofnąć — a płaci za to Dante własnym cierpieniem („Odtąd będzie piekielnie bolało”). Nie wiadomo jeszcze, czy Dante może to robić z własnej woli. Wiadomo za to, że kontrakt nie obiecuje zwycięstwa — Faust: „Nie mówiłam, że wygramy”.
   - data: "2026-11-27 18:00"
     fragment: Godzina, którą wskaże Dante
     zmiana: Scena „Czas, który da się cofnąć” pokazała, że polegli przybysze odzyskują dawny kształt, gdy Dante cierpi — słowa o sercach zależnych od jego godziny okazały się bliższe dosłowności.
@@ -41,8 +47,8 @@ Faust mówi: „Dante, od tej chwili należymy do pańskiego czasu”. To, czy i
 
 ## Godzina, którą wskaże Dante
 
-{{model pewnosc=75 pytanie="Czy kontrakt daje Dantemu władzę nad życiem i śmiercią przybyszów?"
-Po walce przybysze padają jeden po drugim, a chwilę później, gdy Dantego rozrywa ból, ich ciała „przedziwnie odzyskiwały dawny kształt”. Nieznajomy o czerwonych oczach mówi przy tym o czasie, „który da się cofnąć”. Słowa Faust o sercach, które „będą bić, czy staną”, zależnie od godziny wskazanej przez Dantego, nabierają więc dosłownego sensu: przez kontrakt czas przybyszów da się cofnąć — a płaci za to Dante własnym cierpieniem („Odtąd będzie piekielnie bolało”). Nie wiadomo jeszcze, czy Dante może to robić z własnej woli. Wiadomo za to, że kontrakt nie obiecuje zwycięstwa — Faust: „Nie mówiłam, że wygramy”.
+{{opracowanie
+[[gwiazda-prawdy|Faust]] wyznacza granicę jednym zdaniem: „Zegar działa tylko na Grzeszników.” [[jednym-kosem|Przy Yuri]] Dante zna już tę granicę i nie potrafi jej przekroczyć. Kontrakt pozwala mu przywracać życie towarzyszom, nie każdemu, kto z nimi podróżuje.
 }}
 
 ## Łańcuch i zębatki

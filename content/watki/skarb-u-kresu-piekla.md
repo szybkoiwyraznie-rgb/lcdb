@@ -11,6 +11,14 @@ epizody: [prezentacja, mozliwosci, brum-brum, etap-yuri, etap-szkodniki, etap-pr
 konteksty: [boska-komedia, zlota-galaz]
 pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Lodowy zamek"
+    zmiana: "Sonya nazywa rezonans, nie przypisuje Gałęzi samodzielnego wyboru wspomnień."
+    pewnosc_poprzedniego: 80
+    pewnosc: 75
+    poprzednio: |
+      Sonya mówi wprost, że konfesjonał „powstał dla ciebie z rezonansu Złotej Gałęzi”, a zamek „skuł twardy lód… od chwili, gdy postawiłaś tu stopę” — im bliżej Gałęzi, tym częstsze anomalie i tym więcej lodu ([[coraz-zimniej|Coraz zimniej]]). Najprościej przyjąć, że Gałąź rezonowała z przeszłością Rodion i zbudowała z niej konfesjonał. Przeciw: rezonans mógł być tylko kluczem, a lód — dziełem kopalni, która „produkuje” anomalie od pięter.
 utworzono: 2026-11-27
 ---
 
@@ -91,6 +99,6 @@ Droga do skarbu w podziemiach kasyna prowadzi piętro wyżej: popis Sinclaira ot
 Cel spełnia się na kresie [[filia-j-03|Filia J-03]]: „Złota Gałąź jest w tym zamku, Rodia” mówi [[sonya|Sonya]] przed wejściem, a oddział wychodzi z zamku z Gałęzią — „Bądź co bądź przynieśliśmy Złotą Gałąź.” brzmi na [[mephistopheles|Mephistophelesie]] ([[wyznanie-rodion|Wyznanie Rodion]]; [[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Zamek „powstał dla ciebie z rezonansu Złotej Gałęzi” — Gałąź skuliła zamrożone strony [[przeszlosc-rodion|przeszłości Rodion]] w konfesjonał, zanim pozwoliła się zabrać ([[dystrykt-25|Dystrykt 25]]).
 }}
 
-{{model pewnosc=80 pytanie="Czy Gałąź sama stworzyła lodowy zamek?"
-Sonya mówi wprost, że konfesjonał „powstał dla ciebie z rezonansu Złotej Gałęzi”, a zamek „skuł twardy lód… od chwili, gdy postawiłaś tu stopę” — im bliżej Gałęzi, tym częstsze anomalie i tym więcej lodu ([[coraz-zimniej|Coraz zimniej]]). Najprościej przyjąć, że Gałąź rezonowała z przeszłością Rodion i zbudowała z niej konfesjonał. Przeciw: rezonans mógł być tylko kluczem, a lód — dziełem kopalni, która „produkuje” anomalie od pięter.
+{{model pewnosc=75 pytanie="Dlaczego w lodzie widać właśnie sąsiadów Rodion?"
+[[lodowy-zamek|Sonya]] mówi o konfesjonale powstałym dla Rodion z rezonansu Gałęzi. [[coraz-zimniej|Lodu przybywa]] w drodze do niej, ale dopiero Rodion potrafi rozpoznać twarze. Być może Gałąź pozwala wspomnieniom przybrać kształt, a to, co widzą pozostali, zależy od osoby, z którą rezonuje.
 }}

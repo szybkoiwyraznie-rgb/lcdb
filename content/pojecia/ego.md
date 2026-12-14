@@ -10,6 +10,12 @@ tagi: [ego, l-corp]
 utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Historia Chlupotu potwierdza pochodzenie wyposażenia Lobotomy, nie wszystkich E.G.O."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Historia [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]] mówi wprost o wydobywaniu z Anomalii ich najgłębszej istoty. W [[lobotomy-corporation|Lobotomy Corporation]] powstawały w ten sposób E.G.O Weapon i E.G.O Suit. Po zasypaniu filii z pozostałych kompletów korzystają ludzie spoza firmy. Nie dowodzi to, że w taki sam sposób powstało każde E.G.O Grzeszników.
+  - data: "2026-12-12 23:59"
     fragment: W notatkach Dantego
     zmiana: Sinclair nadal pisze i osiąga wyniki, choć jego E.G.O już go zmienia.
     pewnosc_poprzedniego: 55
@@ -62,8 +68,8 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 [[ishmael|Ishmael]] wymienia E.G.O jako trzecią zdobycz, którą można znaleźć w [[filie-l-corp|filiach L Corp.]], obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]]: „Trzy pieczenie na jednym ogniu”. Zdobyć je można, „jak dopisze szczęście”, czyli niełatwo. [[dante|Dante]] słyszy to słowo pierwszy raz. Nie dopytuje, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy E.G.O to coś, co zostało po technologii L Corp.?"
-Historia [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]] mówi wprost o wydobywaniu z Anomalii ich najgłębszej istoty. W [[lobotomy-corporation|Lobotomy Corporation]] powstawały w ten sposób E.G.O Weapon i E.G.O Suit. Po zasypaniu filii z pozostałych kompletów korzystają ludzie spoza firmy. Nie dowodzi to, że w taki sam sposób powstało każde E.G.O Grzeszników.
+{{opracowanie
+[[lobotomy-e-g-o-chlupot-ishmael|Historia Ishmael]] opisuje wydobywanie z Anomalii ich najgłębszej istoty. W ten sposób [[lobotomy-corporation|Lobotomy Corporation]] uzyskiwała broń i pancerze. Ludzie spoza firmy wciąż używają tego wyposażenia. Nie wynika z tego, że każde E.G.O Grzeszników powstało w laboratorium Lobotomy.
 }}
 
 ## W notatkach Dantego

@@ -16,6 +16,13 @@ sekcje_analizy:
   - "Kto dzierży → Kto dzierży"
   - "Odejście Saude → Odejście Saude"
 tagi: [canto-iii, n-corp, saude, sinclair, guido, smierc]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Prywatny sens prośby pozostaje na karcie Saude. W scenie ważna jest zamiana pozdrowień na zaproszenie."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Zna Vergiliusa na tyle, że przyszła na spotkanie w kasynie właśnie dla niego ([[lcc|LCC]]), więc pozdrowienie brzmi jak prywatna wiadomość, nie służbowa — być może zaproszenie do rozmowy, która nigdy się nie odbędzie, albo aluzja do czegoś, czego opowieść jeszcze nie pokazała. Faust rozumie ją bez wyjaśnień, ale odpowiada jednym słowem, więc czytelnik zostaje z tym samym domysłem ([[vergilius|Vergilius]]).
 utworzono: 2026-12-11
 ---
 
@@ -170,8 +177,6 @@ Kłamstwo z [[filia-k-02|Filii K-02]] rozpada się w jednym zdaniu: „Effie jed
 Ostatnia wymiana jest z [[faust|Faust]] i dotyczy [[vergilius|Vergiliusa]]. „Przekażę panu Vergiliusowi pozdrowienia” — mówi Faust, a Saude odpowiada: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie, a potem mówi tylko „Tak”. Scena kończy się zdaniem, które zamyka wątek LCC w tym Canto: „Zostawiliśmy umierającą Saude i ruszyliśmy dalej”.
 }}
 
-{{model pewnosc=50 pytanie="Co Saude miała na myśli, mówiąc „żeby kiedyś wpadł się przywitać”?"
-
-Zna Vergiliusa na tyle, że przyszła na spotkanie w kasynie właśnie dla niego ([[lcc|LCC]]), więc pozdrowienie brzmi jak prywatna wiadomość, nie służbowa — być może zaproszenie do rozmowy, która nigdy się nie odbędzie, albo aluzja do czegoś, czego opowieść jeszcze nie pokazała. Faust rozumie ją bez wyjaśnień, ale odpowiada jednym słowem, więc czytelnik zostaje z tym samym domysłem ([[vergilius|Vergilius]]).
-
+{{opracowanie
+Faust sama proponuje pozdrowienia. Saude prosi o coś trudniejszego: żeby to [[vergilius|Vergilius]] przyszedł się przywitać. Na pytanie, czy rozumie, Faust odpowiada twierdząco, lecz nie powtarza sensu prośby. [[saude|Wcześniejsze słowa Saude]] pozwalają usłyszeć w niej coś więcej niż uprzejmość.
 }}

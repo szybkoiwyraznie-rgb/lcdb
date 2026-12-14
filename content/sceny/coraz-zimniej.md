@@ -15,6 +15,14 @@ watki: [skarb-u-kresu-piekla]
 sekcje_analizy:
   - "Coraz zimniej → Coraz zimniej"
 tagi: [kasyno, j-corp, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Sonya pamięta grotę sprzed przybycia Rodion. Nie znamy zasięgu przemiany."
+    pewnosc_poprzedniego: 55
+    pewnosc: 75
+    poprzednio: |
+      Faust wiąże częstsze anomalie ze zbliżaniem się do [[zlote-galezie|Złotej Gałęzi]], więc lód najpewniej jest śladem tych anomalii — czymś, co niesie zimno na coraz niższe poziomy kopalni. Samo zimno nie zostało jednak przez nikogo nazwane ani wytłumaczone; opowieść daje tylko Sinclairowe „Czemu jest tu coraz więcej lodu…?” i Faustowy „sęk”.
 utworzono: 2026-12-06
 ---
 
@@ -51,8 +59,8 @@ Zejście trwa: na poziomie -3 [[kopalnia-pod-kasynem-poziom-3|kopalni pod kasyne
 Dante uważa, że udzielił „całkiem wzorowej odpowiedzi”, a Faust potwierdza: „Tak, owszem.” — ale bez entuzjazmu, i to tylko „może w moich uszach”. Potwierdzenie bez ciepła brzmi, jakby jej myśl była już przy czymś dalszym — przy tym, co ma dopiero nadejść, o czym „zrobi się jeszcze zimniej” — a nie przy pochvale Kierownika. Opowieść nie mówi jednak wprost, o czym Faust myśli.
 }}
 
-{{model pewnosc=55 pytanie="Czemu na poziomie -3 przybywa lodu?"
-Faust wiąże częstsze anomalie ze zbliżaniem się do [[zlote-galezie|Złotej Gałęzi]], więc lód najpewniej jest śladem tych anomalii — czymś, co niesie zimno na coraz niższe poziomy kopalni. Samo zimno nie zostało jednak przez nikogo nazwane ani wytłumaczone; opowieść daje tylko Sinclairowe „Czemu jest tu coraz więcej lodu…?” i Faustowy „sęk”.
+{{model pewnosc=75 pytanie="Czy lód w kopalni pojawił się razem z zamkiem?"
+[[lodowy-zamek|Sonya]] pamięta grotę pokrytą szronem. Według niego zamieniła się w zamek dopiero po przybyciu Rodion. Możliwe, że lód napotkany wcześniej w kopalni jest pierwszym śladem tej samej zmiany. Sonya nie mówi, jak daleko poza grotę sięga jej wpływ.
 }}
 
 {{model pewnosc=55 pytanie="Do czego Ishmael woła Yi Sanga?"

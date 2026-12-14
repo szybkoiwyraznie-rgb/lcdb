@@ -1,3 +1,7 @@
+## 2026-12-12 — Co można cofnąć?
+
+[[gwiazda-prawdy|W filii]] Faust wyjaśnia, kogo obejmuje zegar. Przy [[jednym-kosem|Yuri]] Dante przekonuje się, co ta granica oznacza. A w [[przybycie-demiana|Calw]] to jego trzeba najpierw ocalić, żeby pozostali mogli wrócić.
+
 ## 2026-12-12 — Szkarłatne Spojrzenie
 
 [[kim-jest-vergilius|Vergilius]] budzi zachwyt Hopkinsa i Don Quixote. Co właściwie wiadomo o [[fikserzy|Barwnych Fikserach]]? A w zapiskach Dantego [[r-corp|R Corp.]] występuje po obu stronach umowy.

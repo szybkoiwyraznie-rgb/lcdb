@@ -11,6 +11,12 @@ konteksty: [boska-komedia]
 watki: [czego-laknie-mephistopheles, kim-jest-vergilius]
 tagi: [autobus, mapa]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Charon sama objaśnia swoje dwa kierunki. Nie trzeba przypisywać jej znajomości mapy."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Yuri była pewna, że Charon „nie umie czytać mapy i myli kierunki”. Dalsza droga przyznaje jej rację: Charon „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). „Przeczucie Charon” nie było więc żadną tajemną wiedzą. Autobus dojeżdżał dotąd do celu, bo kierunek podawał Werg, a Charon jechała po prostu przed siebie. Właściwa odpowiedź brzmi: nie, Charon drogi nie zna.
   - data: "2026-11-29 18:00"
     fragment: Podróż
     zmiana: W Etapie 1-7 narracja stwierdza, że Charon nie ma za grosz orientacji w terenie i zna tylko przód i tył Mefiego — pytanie rozstrzygnięte.
@@ -57,8 +63,8 @@ To Charon wie, dlaczego autobus stoi: „Nie ma jedzenia. Mefi głodny”. Na po
 Na pytanie [[yuri|Yuri]], skąd wiadomo, „którędy jechać”, autobus tylko „przyspiesza”, a Charon odpowiada: „Przeczucie. Przeczucie Charon”. Mapę nazywa „dziwnym papierem”, a Yuri Różową, która „ciągle trajkocze”: „A ja znam drogę”. Na mapę zerka tylko „na chwilę”, po czym mówi: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży”. Gdy na drodze znów staje „przeszkoda”, pyta jak poprzednio: „Brum-brum?”. Tym razem Vergilius odpowiada: „Nie, Charon. Zaczekaj”. Przeszkodą jest zbir, w którym Vergilius widzi „deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy Charon naprawdę zna drogę?"
-Yuri była pewna, że Charon „nie umie czytać mapy i myli kierunki”. Dalsza droga przyznaje jej rację: Charon „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). „Przeczucie Charon” nie było więc żadną tajemną wiedzą. Autobus dojeżdżał dotąd do celu, bo kierunek podawał Werg, a Charon jechała po prostu przed siebie. Właściwa odpowiedź brzmi: nie, Charon drogi nie zna.
+{{opracowanie
+[[lepiej-nie-wiedziec|Charon wyjaśnia Yuri]]: „Charon zna tylko dwa kierunki. Przód Mefiego i tył Mefiego.” Umie prowadzić [[mephistopheles|autobus]], ale wybranie drogi zostawia przewodnikowi. Dla Fikserki, która właśnie przyjrzała się mapie, to dwa zupełnie różne zadania.
 }}
 
 {{opracowanie

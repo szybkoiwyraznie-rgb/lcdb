@@ -14,6 +14,12 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Pole bitwy ma nazwę. Relację między nazwami wojen ocenia osobno wątek Wojny Gniazd."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Weterani G Corp. poznają jego twarz i mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). W [[glebia-jazni|Głębi Jaźni]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”, a Gregor pyta: „Cz-czemu znowu…” ([[moje-wspomnienia|Moje wspomnienia]]). Tomah krzyczy, że ludzie „z sąsiedniego Gniazda” nie mogą już chodzić bez laski, a Yuri pyta: „W tamtym Gnieździe wszyscy pracownicy… przeszli operację?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Gregor walczył więc w Wojnie Dymnej, a G Corp. miało w niej swoje Gniazdo. Opowieść nie mówi jednak wprost, czy Wojna Dymna to ta sama wojna, którą Gniazda „toczyły kiedyś ze sobą”.
   - data: "2026-12-01 22:00"
     fragment: Podróż
     zmiana: "W finale Canto I Hermann nazywa Gregora „synu” i mówi o zdolności, którą mu dała — trop operującej go dyrektor Hermann zebrał drugi niezależny ślad, a przy szybie Mefistophelesa wisi maska „po dwóch osobach”."
@@ -125,8 +131,8 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 Gdy Vergilius oznajmia, że nie zejdzie z nimi do filii, bo byłaby to „wycieczka krajoznawcza”, Gregor tłumaczy to po swojemu: „…Krótko mówiąc: idźcie, dajcie się porządnie obić i posiekać” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy Gregor walczył w wojnie Gniazd?"
-Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Weterani G Corp. poznają jego twarz i mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). W [[glebia-jazni|Głębi Jaźni]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”, a Gregor pyta: „Cz-czemu znowu…” ([[moje-wspomnienia|Moje wspomnienia]]). Tomah krzyczy, że ludzie „z sąsiedniego Gniazda” nie mogą już chodzić bez laski, a Yuri pyta: „W tamtym Gnieździe wszyscy pracownicy… przeszli operację?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Gregor walczył więc w Wojnie Dymnej, a G Corp. miało w niej swoje Gniazdo. Opowieść nie mówi jednak wprost, czy Wojna Dymna to ta sama wojna, którą Gniazda „toczyły kiedyś ze sobą”.
+{{opracowanie
+W [[moje-wspomnienia|pamięci Gregora]] wyprawa trafia w sam środek Wojny Dymnej. [[u-nas-niby-bylo-inaczej|Tomah]] mówi o ludziach z sąsiedniego Gniazda. Gregor sam pamięta, jak [[dwie-druzyny|gotował dla towarzyszy broni]]. Czy to ta wojna, o której wcześniej mówił ogólnie, wspominając [[wojna-gniazd|walczące Gniazda]], pozostaje osobnym pytaniem.
 }}
 
 {{opracowanie

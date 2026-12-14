@@ -17,6 +17,13 @@ pojecia: [zlote-galezie]
 sekcje_analizy:
   - "Konfesjonał → Lodowy zamek, w którym śpią sąsiedzi"
 tagi: [canto-ii, rodion, zbrodnia-i-kara]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Sonya i Rodion rozpoznają w lodzie sąsiadów. Pytanie o naturę obrazu pozostaje odrębne."
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Sonya każe spojrzeć na „twarze tych, którzy śpią w lodzie” — „twarze, które kochałaś”: z lodu odzywa się Bezlitosna poborczyni podatków i Mieszkaniec Dystryktu 25, a zestawienie walki piętra nazywa strażników zamku Wybudzonymi sąsiadami. Najpewniej w lodzie śpią ludzie z przeszłości Rodion — jej sąsiedzi z Zaułków Dystryktu 25 — wzbudzeni przez rezonans Gałęzi.
 utworzono: 2026-12-06
 ---
 
@@ -102,6 +109,6 @@ Sonya odwraca zarzut w pomiar zamku: „To miejsce było kiedyś tylko trochę d
 Zasada Sonyi: „musimy poczekać na właściwy moment” — a Rodion liczy ceny czekania: „ten ‘moment’… nie przyszedł, kiedy najmłodszy z Jurodiwych… mały Iwan jadł resztki wygrzebane ze śmieci, ani nawet wtedy, kiedy się nimi udławił i umarł.” Sonya: „Mówię o redystrybucji bogactwa. A na drodze ku temu zawsze zdarzają się drobne zgrzyty.” Rodion: „Drobne? Przecież zaczynaliśmy po to, żeby pomagać właśnie drobnym ludziom.” — dzielnica potrzebowała „kogoś, kto bez wahania podniesie leżącą przed nim siekierę.” Sonya nazywa to miejsce: „To miejsce to rodzaj konfesjonału, który powstał dla ciebie z rezonansu Złotej Gałęzi. A konfesjonał istnieje przede wszystkim po to, by grzesznik okazał skruchę.” ([[zlote-galezie|Złota Gałąź]]).
 }}
 
-{{model pewnosc=70 pytanie="Kto śpi w lodzie zamku?"
-Sonya każe spojrzeć na „twarze tych, którzy śpią w lodzie” — „twarze, które kochałaś”: z lodu odzywa się Bezlitosna poborczyni podatków i Mieszkaniec Dystryktu 25, a zestawienie walki piętra nazywa strażników zamku Wybudzonymi sąsiadami. Najpewniej w lodzie śpią ludzie z przeszłości Rodion — jej sąsiedzi z Zaułków Dystryktu 25 — wzbudzeni przez rezonans Gałęzi.
+{{opracowanie
+Sonya prosi Rodion, żeby przyjrzała się twarzom. To on przypomina jej, że kochała tych ludzi, a zarazem patrzyła na nich z góry. W [[wyznanie-rodion|wyznaniu Rodion]] wraca los sąsiadów. Rozpoznanie twarzy nie oznacza jeszcze, że zmarli wrócili do życia.
 }}

@@ -11,6 +11,12 @@ watki: [skarb-u-kresu-piekla]
 tagi: [miasto, wojna]
 utworzono: 2026-11-29
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Weterani występują pod nazwą Upadłego G Corp. Nie znamy pełnej przyczyny upadku."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      O obu firmach mówiło się „dawne”. W filii weterani z G Corp. występują jako Upadłe G Corp. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
   - data: "2026-12-01 12:00"
     fragment: Weterani z robaczymi głowami
     zmiana: "W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia w filii weteranów (Zahartowanego, Posępnego i Zgorzkniałego) u boku Dyrektora z dawnego G Corp."
@@ -55,8 +61,8 @@ Ishmael zmarszczyła brwi, jakby coś sobie przypomniała, ale przełknęła sł
 Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią jako o dawnym G Corp. („Gregor, ty byłeś z dawnego G Corp.?”), tak jak o upadłym [[lobotomy-corporation|L Corp.]] mówi się „dawne L Corp.”. Faust mówi: „W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. To zabieg, po którym ciało upodabnia się do owada. Przeszedł go także [[gregor|Gregor]], który ma robaczą rękę. Ishmael słyszy o tym pierwszy raz i chce coś powiedzieć o tym, co się działo „wtedy” w G Corp., ale milknie ([[cudze-wspomnienia|Cudze wspomnienia]]). Czym G Corp. się zajmowało i dlaczego jest dawne, opowieść nie mówi.
 }}
 
-{{model pewnosc=95 pytanie="Czy G Corp. upadło tak jak L Corp.?"
-O obu firmach mówiło się „dawne”. W filii weterani z G Corp. występują jako Upadłe G Corp. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
+{{opracowanie
+G Corp. było [[skrzydla|Skrzydłem]] i upadło. [[porzucone-robactwo|Yuri i Gregor]] porównują los pracowników obu dawnych firm. Łączy ich piętno, które utrudnia znalezienie pracy. Weterani wiążą porzucenie z przegraną wojną, ale nie wyjaśniają, co dokładnie doprowadziło do upadku samej korporacji.
 }}
 
 ## Augmentacja biomimetyczna

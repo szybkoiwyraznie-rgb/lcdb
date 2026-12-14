@@ -13,6 +13,13 @@ konteksty: [boska-komedia]
 tagi: [pamiec]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Dwa wyjaśnienia"
+    zmiana: "Utrata pamięci zaczyna się przed kontraktem. Jak w portrecie Dantego, następstwo nie przesądza o cenie."
+    pewnosc_poprzedniego: 60
+    pewnosc: 40
+    poprzednio: |
+      Przed kontraktem Dante tracił wspomnienia stopniowo — ostatnie słowa, które mu się zacierały, padały jeszcze w trakcie napaści. Po kontrakcie mówi już, że nie pamięta „nic”. Najprościej połączyć oba wyjaśnienia: zegarowa głowa sprawia, że pamięć jest niepełna, a kontrakt domknął to, co jeszcze zostało. Opowieść nie mówi jednak, czy to cena kontraktu, czy tylko zbieżność w czasie.
+  - data: "2026-12-12 23:59"
     fragment: Zapiski
     zmiana: Dante sam wyjaśnia, przed czym się ubezpiecza.
     pewnosc_poprzedniego: 60
@@ -41,8 +48,8 @@ Opowieść zaczyna się od bohatera, który nie wie, kim był. W scenie [[kontra
 W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] Dante sam wskazuje inną przyczynę niż Faust: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości”. Po jednej stronie stoi więc zegarowa głowa, z którą według Faust „pamięć nie może być w całości”. Po drugiej — chwila zawarcia [[kontrakt-z-dantem|kontraktu]], po której, według Dantego, przeszłość zniknęła całkowicie.
 }}
 
-{{model pewnosc=60 pytanie="Czy to zawarcie kontraktu ostatecznie odebrało Dantemu przeszłość?"
-Przed kontraktem Dante tracił wspomnienia stopniowo — ostatnie słowa, które mu się zacierały, padały jeszcze w trakcie napaści. Po kontrakcie mówi już, że nie pamięta „nic”. Najprościej połączyć oba wyjaśnienia: zegarowa głowa sprawia, że pamięć jest niepełna, a kontrakt domknął to, co jeszcze zostało. Opowieść nie mówi jednak, czy to cena kontraktu, czy tylko zbieżność w czasie.
+{{model pewnosc=40 pytanie="Czy kontrakt pogłębił luki w pamięci Dantego?"
+W [[kontrakt-w-ciemnym-lesie|lesie]] słowa urywają się, zanim dochodzi do zawarcia umowy. [[dante|Dante]] później nie potrafi już odtworzyć swojego dawnego życia. Kontrakt mógł pogłębić utratę pamięci, ale Faust wskazuje inną przyczynę, [[zegarowa-glowa|wymianę głowy]]. Nie wiemy, ile Dante pamiętał tuż przed zawarciem umowy.
 }}
 
 ## W autobusie

@@ -24,6 +24,20 @@ sekcje_analizy:
   - "Wyjątek → Na głowie"
   - "Inne życzenia → Każdy ma inne życzenie"
 tagi: [autobus, wojna, galaz]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W filii Gregor mówi weteranowi, że ten salutował jego plakatowi."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Gregor mówi: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Może to tylko wykręt i żart w jego stylu. Mogło jednak też tak być naprawdę: jego twarz mogła być znana wśród żołnierzy z robaczymi rękami, bo była na plakatach. Ishmael ucina rozmowę, zanim Gregor zdąży coś dodać, a sam Gregor nie zaprzecza, że ich zna. Kim był, opowieść nie mówi.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Weterani w filii noszą podpis Upadłego G Corp. i wspominają ludzi przy wejściu. Rozpoznanie oddziału jest lepiej uzasadnione niż każdego przechodnia."
+    pewnosc_poprzedniego: 70
+    pewnosc: 90
+    poprzednio: |
+      Faust mówi, że augmentację biomimetyczną przechodziła „większość pracowników” dawnego G Corp., a ludzie za oknem mają owadzie głowy, czyli skutek tego samego zabiegu, o który pytała Ishmael. Narracja nazywa ich „żołnierzami”, a ci, którzy się odzywają, to weterani. Weterani rozpoznają rękę Gregora jako „taką samą rękę jak my”, a jeden z nich jego twarz. Pracownicy G Corp. byliby więc żołnierzami, a ci z Zaułków przeżyli jakąś wojnę. Nikt jednak nie mówi wprost, że to ludzie z G Corp., ani że G Corp. prowadziło wojnę.
 utworzono: 2026-11-29
 ---
 
@@ -168,12 +182,12 @@ Vergilius stwierdza, że „oni też zamierzają przeszkodzić nam w podróży�
 Przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Gregor wzdycha: „Nie przepadam za chodzeniem na czele”. Wściekły weteran od razu dostrzega jego rękę: „Czemu masz taką samą rękę jak my?”. Zdziwiony weteran przygląda mu się dłużej: „Zaraz… Znajoma gęba”. Gregor odpowiada wymijająco: „Pomieszkiwałem głównie na plakatach i w czasopismach”. Dante pyta wprost: „Gregor, znasz ich?”. Za Gregora odpowiada Ishmael: „To chyba nieważne, Kierowniku. Nie pora na wspominki”. Wściekły weteran przyznaje: „Ta ręka nie daje mi spokoju…”, ale i tak zagradza drogę: „dalej nie przejdziecie”. Dante uznaje, że „nie da się tego załatwić rozmową”.
 }}
 
-{{model pewnosc=70 pytanie="Czy żołnierze z owadzimi głowami to dawni pracownicy G Corp.?"
-Faust mówi, że augmentację biomimetyczną przechodziła „większość pracowników” dawnego G Corp., a ludzie za oknem mają owadzie głowy, czyli skutek tego samego zabiegu, o który pytała Ishmael. Narracja nazywa ich „żołnierzami”, a ci, którzy się odzywają, to weterani. Weterani rozpoznają rękę Gregora jako „taką samą rękę jak my”, a jeden z nich jego twarz. Pracownicy G Corp. byliby więc żołnierzami, a ci z Zaułków przeżyli jakąś wojnę. Nikt jednak nie mówi wprost, że to ludzie z G Corp., ani że G Corp. prowadziło wojnę.
+{{model pewnosc=90 pytanie="Czy weterani z ulicy należą do tej samej grupy co strażnicy filii?"
+[[porzucone-robactwo|Weterani w filii]] pytają, jak Grzesznicy minęli ludzi przy wejściu. To łączy [[rozbici-zolnierze|rozbite oddziały]] z dawnym [[g-corp|G Corp.]] mocniej niż sam wygląd. Nie daje jednak pewności, że każdy człowiek z owadzią głową na ulicy służył w tej samej jednostce.
 }}
 
-{{model pewnosc=50 pytanie="Dlaczego weterani znają twarz Gregora?"
-Gregor mówi: „…Pomieszkiwałem głównie na plakatach i w czasopismach”. Może to tylko wykręt i żart w jego stylu. Mogło jednak też tak być naprawdę: jego twarz mogła być znana wśród żołnierzy z robaczymi rękami, bo była na plakatach. Ishmael ucina rozmowę, zanim Gregor zdąży coś dodać, a sam Gregor nie zaprzecza, że ich zna. Kim był, opowieść nie mówi.
+{{opracowanie
+Żart Gregora o mieszkaniu na plakatach nabiera znaczenia w [[porzucone-robactwo|rozmowie z weteranem]]. „Przecież nie salutowałeś mi w twarz, tylko plakatowi.” Można było rozpoznać [[gregor|Gregora]], nie spotkawszy go wcześniej na ulicy. Dla jednego to powód do żartu, dla drugiego wspomnienie, którego dziś się wstydzi.
 }}
 
 {{opracowanie

@@ -20,6 +20,14 @@ sekcje_analizy:
   - "Nie psuć zabawy → Faust nie psuje zabawy"
   - "Myślimy podobnie → Pokręceni"
 tagi: [autobus, mapa]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W Jednych drzwiach Faust ma do dyspozycji spojrzenie Dantego i pamięć wcześniejszych rozmów."
+    pewnosc_poprzedniego: 35
+    pewnosc: 30
+    poprzednio: |
+      Faust sama tłumaczy, że do odpowiedzi nie potrzebowała „tykania”, bo „wie wszystko”. Można to wziąć dosłownie: Faust zna Dantego tak dobrze, że przewiduje jego myśli, jak wcześniej uprzedzała jego pytania o Enkefalinę ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Myśl „czy to nie to samo” jest zresztą łatwa do zgadnięcia. Możliwe też, że Faust ma do głowy Dantego dostęp, którego nie mają inni. To ona jedyna rozumie go od pierwszej chwili ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Opowieść tego nie rozstrzyga.
 utworzono: 2026-11-29
 ---
 
@@ -95,8 +103,8 @@ Po walce [[yuri|Yuri]] od razu wraca do lekcji: „No dobrze, wróćmy do mapy�
 Dante pyta, czy [[mephistopheles|autobus]] zbudowano „specjalnie dla Limbus Company”. [[faust|Faust]] poprawia: „Ściślej rzecz biorąc, wyłącznie dla nas”. Dante tylko pomyślał „Czy to nie to samo?”, a Faust już odpowiada: „Myśli pan sobie zapewne: czy to nie to samo”. Dante się dziwi, bo nie zamierzał „mówić tego na głos”, i zastanawia się, czy „zegar się zepsuł”. Faust wyjaśnia: „Tyle wiem i bez tykania. Faust bowiem wie wszystko”. Dotąd Faust rozumiała tykanie [[zegarowa-glowa|zegarowej głowy]] Dantego i przekazywała jego słowa innym. Tym razem odpowiada na coś, czego Dante w ogóle nie powiedział.
 }}
 
-{{model pewnosc=35 pytanie="Czy Faust słyszy myśli Dantego?"
-Faust sama tłumaczy, że do odpowiedzi nie potrzebowała „tykania”, bo „wie wszystko”. Można to wziąć dosłownie: Faust zna Dantego tak dobrze, że przewiduje jego myśli, jak wcześniej uprzedzała jego pytania o Enkefalinę ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Myśl „czy to nie to samo” jest zresztą łatwa do zgadnięcia. Możliwe też, że Faust ma do głowy Dantego dostęp, którego nie mają inni. To ona jedyna rozumie go od pierwszej chwili ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Opowieść tego nie rozstrzyga.
+{{model pewnosc=30 pytanie="Czy Faust słyszy myśli Dantego?"
+Faust odgaduje myśl Kierownika, zanim usłyszy tykanie. To mocniejsza poszlaka niż wtedy, gdy [[im-wiecej-w-nich-zycia|uprzedza pytanie o paliwo]]. Ale przy [[jedne-drzwi|drzwiach]] wystarczy jej obserwować, gdzie Dante patrzy. Być może i tu przewidziała najprostszy zarzut rozmówcy. Samo trafienie w pytanie nie dowodzi dostępu do jego myśli.
 }}
 
 {{opracowanie

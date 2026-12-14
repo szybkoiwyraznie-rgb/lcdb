@@ -21,6 +21,12 @@ tagi: [autobus, galaz, kasyno, hazard]
 utworzono: 2026-12-02
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W Zaułkach Sonya składa meldunek Hermann. To potwierdza powiązanie, nie wcześniejszą wiedzę Faust."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Faust mówi ogólnie: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy.”. To samo zdanie przywołuje rywalkę, która już raz dopadła Grzeszników: w Canto I „Była tam inna grupa, która poluje na Złote Gałęzie”, a jej liderka obiecała: „Będziemy się często widywać.”. Skoro każda kolejna gałąź ma swoją grupę, J Corp. może być właśnie tym miejscem, w którym obie wyprawy spotkają się po raz drugi. Przeciw: Faust ostrzega przed wieloma grupami naraz, a tamta mogła pójść gdzie indziej — „często widywać” to zapowiedź spotkań, nie konkretnego adresu.
+  - data: "2026-12-12 23:59"
     fragment: Analiza
     zmiana: Wspólna przeszłość z Sonyą jest już znana. Nie wiadomo, kiedy Rodion zaczęła spodziewać się spotkania.
     pewnosc_poprzedniego: 75
@@ -199,6 +205,6 @@ Dante pyta: „On zawsze jest taki pamiętliwy?”. Rodion podrzuca Vergiliusowi
 Na rozkaz „Charon, postój.” Charon odpowiada pytaniem: „Co to ‘postój’?”, po czym „bez ostrzeżenia wdepnęła hamulec” — staje więc dokładnie w chwili, gdy nie wolno. Czerwony guzik jest dla niej „niesmacznym kolorem”, a Vergilius żartuje tak, jakby to podejrzewał: „Może Charon nagle zapomni, który guzik otwiera drzwi, i już się nie otworzą.”. Jeśli kaprysy kierowczyni nie są przypadkiem, cel podoba jej się mniej niż dotychczasowe przystanki. Przeciw: Charon zawsze tak ma — kolory smakuje po swojemu, a nagłe hamowanie pasuje do jej stylu bardziej niż do odmowy.
 }}
 
-{{model pewnosc=55 pytanie="Czy „inne grupy” z ostrzeżenia Faust to ta sama grupa, która zabrała Grzesznikom gałąź?"
-Faust mówi ogólnie: „Dlatego w kolejnych miejscach, do których się udamy, najpewniej zastaniemy już inne grupy.”. To samo zdanie przywołuje rywalkę, która już raz dopadła Grzeszników: w Canto I „Była tam inna grupa, która poluje na Złote Gałęzie”, a jej liderka obiecała: „Będziemy się często widywać.”. Skoro każda kolejna gałąź ma swoją grupę, J Corp. może być właśnie tym miejscem, w którym obie wyprawy spotkają się po raz drugi. Przeciw: Faust ostrzega przed wieloma grupami naraz, a tamta mogła pójść gdzie indziej — „często widywać” to zapowiedź spotkań, nie konkretnego adresu.
+{{opracowanie
+[[rola-szefa|Przy stole]] Rodion spotyka się z Sonyą, nie z ludźmi znanymi z pierwszej filii. Dopiero [[gdzies-w-zauolkach|meldunek Sonyi]] łączy obie wyprawy. Z zadania tłumaczy się przed [[hermann|Hermann]]. Nie wiemy, czy Faust znała ten związek, gdy przestrzegała przed konkurencją.
 }}

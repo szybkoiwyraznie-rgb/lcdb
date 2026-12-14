@@ -16,6 +16,13 @@ pojecia: [moc-zyczen]
 sekcje_analizy:
   - "Roztrzaskana ruletka → Roztrzaskana ruletka"
 tagi: [kasyno, j-corp, canto-ii, ruletka, heathcliff]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rozbito kanister, który miał zastąpić utracony zapas. To dwie różne straty."
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Saude ironizuje, że „Moc Życzeń, którą z takim trudem zdobyliśmy, w jednej chwili przepadła z niedorzecznego powodu”, a kanister przy ruletce — planowane przez Outis uzupełnienie zapasów — rozsypuje się „bez końca” wyciekającą Mocą Życzeń. Wygląda więc na to, że drużyna straciła i zdobyte wcześniej zasoby, i łatwe źródło uzupełnienia przed turniejem na najwyższym piętrze; razem z nim przepadło „szczęście zbierane przez cały miesiąc” gości kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 utworzono: 2026-12-04
 ---
 
@@ -92,8 +99,8 @@ I tak, w żałosnym stylu, weszliśmy na drugi poziom.
 Po walce [[saude|Saude]] przypomina cel: nie „zdemolowanie pierwszego poziomu kasyna”, lecz „wygrana w grze na najwyższym piętrze”, do której „potrzebujemy odpowiedniej ilości Mocy Życzeń”. Wskazuje ruletkę pod wejściem, na której goście kasyna „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a [[outis|Outis]] deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika, że „winne są odpady, które zmąciły pański trzeźwy osąd”. Plan przerywa samowolka [[heathcliff|Heathcliffa]]: wywrzeszczawszy na ochroniarzy („Ten blondas tam to żółtodziób…”, „a ten cały Kierownik ma tak namieszane w pamięci…”), unika pałki [[szef-ochrony-kasyna|Szefa ochrony kasyna]], która rozpryskuje ruletkę w drobny mak. Z żałośnie roztrzaskanej ruletki „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń”, a Dante odwraca głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń”. Słowna wymiana ciosów kończy się wybitym barkiem Heathcliffa („Co się gapisz? Napraw mnie lepiej.”), wyrzeczeniem się planów przez Saude („Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.”) i konstatacją [[faust|Faust]]: „Późno to pani zrozumiała.” ([[performans|Performans]]; [[moc-zyczen|Moc Życzeń]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
 }}
 
-{{model pewnosc=60 pytanie="Ile straciła drużyna przez roztrzaskaną ruletkę?"
-Saude ironizuje, że „Moc Życzeń, którą z takim trudem zdobyliśmy, w jednej chwili przepadła z niedorzecznego powodu”, a kanister przy ruletce — planowane przez Outis uzupełnienie zapasów — rozsypuje się „bez końca” wyciekającą Mocą Życzeń. Wygląda więc na to, że drużyna straciła i zdobyte wcześniej zasoby, i łatwe źródło uzupełnienia przed turniejem na najwyższym piętrze; razem z nim przepadło „szczęście zbierane przez cały miesiąc” gości kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+{{opracowanie
+[[jackpot-w-kasynie|Przy automacie]] drużyna traci zgromadzone szczęście. Przy ruletce traci okazję do uzupełnienia zapasu. Właśnie dlatego [[rola-szefa|na najwyższym piętrze]] Dante martwi się o Moc Życzeń, choć udało im się tam dotrzeć.
 }}
 
 {{model pewnosc=70 pytanie="Co zmienia wyrzeczenie się planów przez Saude?"

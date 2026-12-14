@@ -1,12 +1,12 @@
 # Roadmapa Pętli Jakości — druga runda po 4-6
 
-**Wznowienie: etap I.** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
+**Wznowienie: etap II, Prolog (001–011).** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
 
 Po przerwie przeczytaj [instrukcję](../../AGENTS.md), sprawdź granicę i ostatni zapis poniżej. Zacznij od pierwszej niezakończonej pozycji. Jeśli przybyły sceny, rozdziel ustalenia do 4-6 od nowej dostawy. Nie przeliczaj identyfikatorów starego audytu po zmianie liczby pytań.
 
 ## Kolejność i kryteria zakończenia
 
-- [ ] **I. Hipotezy przekrojowo.** Spisać wszystkie 329 pytań z kartą i pewnością. Zestawić powtórzenia, sprzeczne przesłanki i różnice ocen, zwłaszcza kontrakt, Gałęzie, wiedzę Faust i Dantego. Każde pytanie otrzymuje decyzję: pozostaje, korekta, rozstrzygnięte albo konkretny etap dalszej lektury. Zmiany uzasadnić materiałem, nie średnią procentów. Porównać wynik z indeksem.
+- [x] **I. Hipotezy przekrojowo.** Spisać wszystkie 329 pytań z kartą i pewnością. Zestawić powtórzenia, sprzeczne przesłanki i różnice ocen, zwłaszcza kontrakt, Gałęzie, wiedzę Faust i Dantego. Każde pytanie otrzymuje decyzję: pozostaje, korekta, rozstrzygnięte albo konkretny etap dalszej lektury. Zmiany uzasadnić materiałem, nie średnią procentów. Porównać wynik z indeksem.
 - [ ] **II. Powrót do pierwszych rozdziałów.** Przeczytać kolejno Prolog, Canto I i II. Zestawić pamięć i pozycję Dantego, działania Faust, napastników, przewodnika, wojnę Gregora, obietnice i konkurencję o Gałęzie z późniejszymi scenami. Odnotować zakres lektury, poprawić karty w obu kierunkach. Nie przypisywać bohaterom późniejszej wiedzy.
 - [ ] **III. Relacje.** Przejrzeć portrety i podróże całej obsady. Szczególnie Gregor–Rodion, Ishmael–Heathcliff, Don–Sinclair, Faust–Dante, Outis–Dante, Vergilius–Charon i Yi Sang wobec grupy. Dla każdej osi porównać co najmniej dwie sytuacje i perspektywy obu stron lub wskazać brak podstaw do wniosku o zmianie.
 - [ ] **IV. Powracające motywy.** Ból, człowieczeństwo, pamięć, wolna wola, gwiazdy i światło, głód i pożeranie, odrodzenie, wina i odpowiedzialność. Dla każdego wskazać sceny, różnicę lub kontrprzykład i decyzję: połączenie istniejących kart, nowy wątek albo rezygnacja. Podobieństwo nie dowodzi wspólnego mechanizmu.
@@ -21,3 +21,4 @@ Każdą porcję zapisz w dzienniku: zakres, audyt, wynik, następny krok. Przy z
 ### Dziennik
 
 - 2026-12-12 — plan zapisany. Audyt odnosi się do stanu po pierwszej Pętli, nie do początku PR #14.
+- 2026-12-12 — [I: 329 decyzji](../audits/2026-12-12-petla-ii-hipotezy.md). 23 pytania wycofane, 7 zmienionych, indeks 306/306. W II sprawdzić zwłaszcza H054–055, H084, H092, H112, H165, H313–314 i H329. Identyfikatory odnoszą się do stanu sprzed korekt.

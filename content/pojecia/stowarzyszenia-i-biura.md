@@ -6,6 +6,13 @@ rodzaj: obyczaj
 postacie: [yuri, aya, hopkins, vergilius, don-quixote, dante]
 tagi: [fikserzy, miasto]
 frakcje: [biuro-hak]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Nadzór nad Fikserami jest zapisany w objaśnieniach. Pytanie o władzę nad innymi organizacjami ma osobne miejsce na karcie Hany."
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Hasło stawia Hanę w miejscu, którego nie zajmuje żadna inna nazwa w kronice: „ich osią jest Stowarzyszenie Hana, które nadzoruje wszystkich Fikserów”. „Oś” i „wszystkich” mówią o jednej organizacji nad całym porządkiem, a nie o jeszcze jednym stowarzyszeniu obok [[stowarzyszenie-seven|Seven]]. Opowieść nie pokazuje jednak nikogo z Hany ani nie mówi, kto w niej stoi, więc wniosek trzyma się jednego zdania ze spisanych objaśnień.
 utworzono: 2026-12-04
 ---
 
@@ -29,8 +36,8 @@ Objaśnienia porządkują hierarchię [[fikserzy|Fikserów]]: „Stowarzyszenia 
 Kronika zna też Stowarzyszenie Seven: w Południowej Sekcji 6 obowiązuje zasada „Seven zbiera informacje, ale swoich nikomu nie oddaje”, a lusterko pokazuje tam służbę [[ryoshu|Ryōshū]] ([[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Południowa Sekcja 6 Stowarzyszenia Seven]]). Stowarzyszeń w kronice przybywa szybciej niż scen: [[stowarzyszenie-liu|Liu]] wchodzi przez Tożsamość [[gregor|Gregora]], który w Południowej Sekcji 6 bije ogniem z pięści i mówi o sobie „doświadczony” ([[poludniowa-sekcja-6-stowarzyszenia-liu-gregor|Południowa Sekcja 6 Stowarzyszenia Liu]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy Stowarzyszenie Hana stoi ponad wszystkimi pozostałymi Stowarzyszeniami Miasta?"
-Hasło stawia Hanę w miejscu, którego nie zajmuje żadna inna nazwa w kronice: „ich osią jest Stowarzyszenie Hana, które nadzoruje wszystkich Fikserów”. „Oś” i „wszystkich” mówią o jednej organizacji nad całym porządkiem, a nie o jeszcze jednym stowarzyszeniu obok [[stowarzyszenie-seven|Seven]]. Opowieść nie pokazuje jednak nikogo z Hany ani nie mówi, kto w niej stoi, więc wniosek trzyma się jednego zdania ze spisanych objaśnień.
+{{opracowanie
+[[stowarzyszenie-hana|Hana]] nadzoruje Fikserów i zarządza ich licencjami oraz stopniami. To wyjaśnia, jak może istnieć wspólna skala ocen dla ludzi pracujących w różnych biurach. Nie mówi, kto wydaje polecenia dyrektorom poszczególnych Stowarzyszeń.
 }}
 
 {{opracowanie
