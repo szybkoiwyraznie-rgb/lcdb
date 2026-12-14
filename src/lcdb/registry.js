@@ -56,6 +56,15 @@ export const ROLE_POSTACI = [
   'grzesznik', 'protagonista', 'przewodnik', 'sojusznik', 'antagonista', 'drugoplanowa', 'narrator', 'istota', 'inne',
 ];
 
+/** Dwa spolszczenia z ADR 0039, także dla dawnych odsyłaczy i kontroli archiwów. */
+export function nazwaPrzypisania(nazwa) {
+  if (nazwa === 'Season 2: Reminiscence [Special Attendance Check Event]') {
+    return 'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]';
+  }
+  if (nazwa === 'Season 2: Reminiscence [S.E.A]') return 'Season 2: Reminiscence [M.O.R.Z.E.]';
+  return nazwa;
+}
+
 /** Rodzaj frakcji / organizacji w Mieście. */
 export const RODZAJE_FRAKCJI = [
   'skrzydlo', 'korporacja', 'stowarzyszenie', 'biuro', 'syndykat', 'wydzial', 'warsztat', 'ugrupowanie', 'rodzina', 'inne',

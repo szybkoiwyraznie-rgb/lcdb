@@ -5,7 +5,7 @@
 import { escapeHtml, badgePewnosci, PROGI_PEWNOSCI } from './markdown.js';
 import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
 import { dajDane, stronyTypu, wszystkieHipotezy, sortujHipotezyLifo, progiHipotez } from './data.js';
-import { czyGrzesznik } from './registry.js';
+import { czyGrzesznik, nazwaPrzypisania } from './registry.js';
 import {
   naglowekStrony, okruszki, stanPusty, nazwaTypu, nazwaRodzaju, odmiana, NAZWY_TYPU, chipTypu,
 } from './render.js';
@@ -215,6 +215,9 @@ function grupyRozdzialowHtml(elementy) {
 }
 
 export function renderLista(typ, zapytanie = {}) {
+  if (zapytanie.przypisanie) {
+    zapytanie = { ...zapytanie, przypisanie: nazwaPrzypisania(zapytanie.przypisanie) };
+  }
   // Grzesznicy mają własny dział (ADR 0023) — lista postaci pokazuje pozostałych.
   const wszystkie = sortujListe(typ, stronyTypu(typ).filter((s) => !czyGrzesznik(s)));
   const przefiltrowane = wszystkie.filter((s) => {

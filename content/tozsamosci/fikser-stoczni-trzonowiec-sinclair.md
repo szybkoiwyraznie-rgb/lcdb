@@ -5,7 +5,7 @@ tytul: Fikser Stoczni Trzonowiec
 grzesznik: sinclair
 frakcje: [biuro-trzonowiec]
 kolejnosc: 34
-przypisanie: "Season 2: Reminiscence [S.E.A]"
+przypisanie: "Season 2: Reminiscence [M.O.R.Z.E.]"
 zapis: rozgrywka/zapisy/2026-12-12-198-fikser-stoczni-trzonowiec-sinclair-tozsamosc.md
 streszczenie: "Sinclair jako Fikser w stoczni Trzonowiec: nocami spawa i przerabia broń, żeby łowić śmieciokraby, a we dnie obsługuje klientów, którzy przychodzą oddać łódź do naprawy. Wszystko robi z jednego powodu — żeby się na coś przydać."
 pojecia: [tozsamosci, fikserzy]

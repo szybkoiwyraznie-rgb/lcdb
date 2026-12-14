@@ -250,6 +250,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]'),
+    ['fikser-biura-trzonowiec-yi-sang']);
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [M.O.R.Z.E.]'), ['fikser-stoczni-trzonowiec-sinclair']);
+  // Odsyłacze sprzed spolszczenia prowadzą do tych samych grup.
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
     ['fikser-biura-trzonowiec-yi-sang']);
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
@@ -257,7 +261,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     ['fikser-warsztatu-rozany-klucz-meursault']);
   assert.deepEqual(slugi('frakcje=r-p-m'), ['pomoc-kuchenna-r-p-m-gregor']);
 
-  // Osobne pule sezonowe i wydarzenia zachowują dosłowne nazwy z katalogu (ADR 0039).
+  // Osobne pule sezonowe i wydarzenia uwzględniają spolszczenia nazw (ADR 0039).
   const znanePrzypisania = new Set([
     'Standard',
     'Walpurgisnacht - I',
@@ -265,8 +269,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'Season 1: Orientation',
     "Season 1: Orientation [Hell's Chicken]",
     'Season 2: Reminiscence',
-    'Season 2: Reminiscence [S.E.A]',
-    'Season 2: Reminiscence [Special Attendance Check Event]',
+    'Season 2: Reminiscence [M.O.R.Z.E.]',
+    'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]',
     'Season 3: Bon Voyage',
   ]);
   for (const t of tozsamosci) {

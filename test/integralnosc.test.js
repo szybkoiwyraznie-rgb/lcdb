@@ -15,7 +15,7 @@ import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
 import { hrefDlaSlug, hrefListy, hrefPodrozy } from '../src/lcdb/links.js';
 import { rozdzialyPostaci } from '../src/lcdb/render-podroz.js';
-import { TYPY_STRON } from '../src/lcdb/registry.js';
+import { TYPY_STRON, nazwaPrzypisania } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -91,7 +91,7 @@ test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istni
   }
 });
 
-test('Tożsamości zachowują dosłowne przypisanie z samodzielnego wpisu katalogu', () => {
+test('Tożsamości zachowują przypisanie z katalogu z uwzględnieniem spolszczeń', () => {
   const zapisy = wczytajZapisy({ root: ROOT });
   for (const t of wczytajStrony({ root: ROOT })) {
     if (t.typ !== 'tozsamosc') continue;
@@ -99,7 +99,7 @@ test('Tożsamości zachowują dosłowne przypisanie z samodzielnego wpisu katalo
     // Starsze zestawienia zbiorcze nie mają osobnego wiersza pod nagłówkiem pliku.
     const nazwa = zapis.match(/^### [^\n]+\r?\n(Standard|Season [^\r\n]+|Walpurgisnacht [^\r\n]+)\r?\n/)?.[1];
     if (t.slug === 'fikser-warsztatu-rozany-klucz-meursault') assert.equal(nazwa, 'Season 2: Reminiscence');
-    if (nazwa) assert.equal(t.przypisanie, nazwa, t.slug);
+    if (nazwa) assert.equal(t.przypisanie, nazwaPrzypisania(nazwa), t.slug);
   }
 });
 
