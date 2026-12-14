@@ -15,6 +15,11 @@ tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
+    poprzednio: |
+      Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” — wysyła go w stronę czegoś jeszcze zimniejszego, choć opowieść nie mówi, dokąd ([[coraz-zimniej|Coraz zimniej]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Ishmael zapowiada lekcję po powrocie. Sam powrót przypada już po śmierci Yuri."
     poprzednio: |
       Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
@@ -190,7 +195,7 @@ Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli
 }}
 
 {{opracowanie
-Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” — wysyła go w stronę czegoś jeszcze zimniejszego, choć opowieść nie mówi, dokąd ([[coraz-zimniej|Coraz zimniej]]).
+[[yi-sang|Yi Sang]] pyta, czy ktoś go wołał. Ishmael odpowiada westchnieniem. Po wojnie na słowa z [[diabelski-ozor|Tieqiu]] ledwie jedno pytanie towarzysza wystarcza, żeby znów zabrała głos. Tym razem sama żartuje, że od jego dowcipu w kopalni jeszcze się ochłodzi ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
 

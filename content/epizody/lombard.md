@@ -14,6 +14,12 @@ frakcje: [limbus-company, j-corp, lcc]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie, tozsamosci]
 tagi: [lombard, lcc, galaz]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    poprzednio: |
+      W Etapie 2-2 Grzesznicy idą bez Vergiliusa na Ulicę Lombardów, gdzie [[faust|Faust]] dzieli oddział na trzy czwórki, rozdaje role w kopertach i zdradza, że poprzednie zadanie w filii L Corp. „od początku zakładało porażkę”. Na miejscu lombard okazuje się zarazem punktem wróżb, a w drzwiach stają [[saude|Saude]] i [[effie|Effie]] z działu [[lcc|LCCB]] — partnerzy wyznaczeni do wspólnej operacji ([[punkt-zbiorki|Punkt zbiórki]]).
 utworzono: 2026-12-02
 ---
 
@@ -25,7 +31,7 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-W Etapie 2-2 Grzesznicy idą bez Vergiliusa na Ulicę Lombardów, gdzie [[faust|Faust]] dzieli oddział na trzy czwórki, rozdaje role w kopertach i zdradza, że poprzednie zadanie w filii L Corp. „od początku zakładało porażkę”. Na miejscu lombard okazuje się zarazem punktem wróżb, a w drzwiach stają [[saude|Saude]] i [[effie|Effie]] z działu [[lcc|LCCB]] — partnerzy wyznaczeni do wspólnej operacji ([[punkt-zbiorki|Punkt zbiórki]]).
+W Etapie 2-2 Grzesznicy idą bez Vergiliusa na Ulicę Lombardów, gdzie [[faust|Faust]] dzieli oddział na trzy czwórki, rozdaje role w kopertach i w odpowiedzi na docinki mówi, że poprzednie zadanie w filii L Corp. „od początku zakładało porażkę”. Na miejscu lombard okazuje się zarazem punktem wróżb, a w drzwiach stają [[saude|Saude]] i [[effie|Effie]] z działu [[lcc|LCCB]] — partnerzy wyznaczeni do wspólnej operacji ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie

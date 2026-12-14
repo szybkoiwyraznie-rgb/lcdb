@@ -8,6 +8,11 @@ watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, polujacy-na-zl
 konteksty: [boska-komedia]
 tagi: [grzesznicy, autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Zespoły After i Before"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    poprzednio: |
+      Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
   - data: "2026-12-12 23:30"
     fragment: Tożsamości Grzeszników
     zmiana: Praca Grzesznika w autobusie nie dowodzi, że jego lustrzany odpowiednik pracuje dla Limbus Company albo zamierza do niej wrócić.
@@ -68,7 +73,7 @@ W filii L Corp. okazuje się, że Limbus Company to coś więcej niż autobus i 
 }}
 
 {{opracowanie
-Nazwy mówią same za siebie: zespół Before idzie przed Grzesznikami i rozpoznaje teren, a zespół After przychodzi po nich i sprząta. Yuri słyszała o obu na szkoleniu, więc jej biuro przygotowuje ludzi do pracy dla Limbus Company. W [[canto-ii-niekochajaca|Canto II]] Grzesznicy poznają dwoje agentów zespołu Before z [[lcc|LCC, Działu Sprzątania]] — [[saude|Saude]] i [[effie|Effiego]] — oraz dowiadują się od Faust, że ich pierwsze zadanie w filii L Corp. „od początku zakładało porażkę” jako sprawdzian możliwości oddziału, podczas gdy wydziały o ponadprzeciętnych wynikach otrzymują od firmy karty [[black-card|Black Card]] bez limitu ([[punkt-zbiorki|Punkt zbiórki]]; [[plan-na-lyzeczce|Plan na łyżeczce]]).
+Yuri słyszała na szkoleniu o rozpoznaniu Before i odbiorze Anomalii przez After. Po stracie pierwszej Gałęzi przychodzi [[pamiatka-po-dwoch-osobach|wiadomość o wejściu After do podziemi]]. Przy kolejnej operacji [[lcc|Before]] działa razem z Grzesznikami. Faust tłumaczy to obawą zarządu o dalsze plany. Dopiero w odpowiedzi na drwiny [[punkt-zbiorki|przedstawia pierwszą porażkę jako sprawdzian]]. Nikt z zarządu nie zabiera głosu.
 }}
 
 ## Załoga i obsada autobusu

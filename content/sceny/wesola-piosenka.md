@@ -15,6 +15,14 @@ watki: [skarb-u-kresu-piekla]
 sekcje_analizy:
   - "Wesoła piosenka → Wesoła piosenka"
 tagi: [kasyno, j-corp, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Faust wnioskuje o pracy w tunelach. Związek między wzmocnionymi ludźmi a brakiem strażników pozostaje domysłem."
+    pewnosc_poprzedniego: 65
+    pewnosc: 40
+    poprzednio: |
+      Na poziomie -1 strażnicy pilnowali skarbców, a „łatwo do samego dna was nie puścimy” brzmiało jak ostrzeżenie ([[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]]). Na poziomie -2 strażników nie widać wcale — zamiast nich pracę przejęły kontenery i istoty fabryki. Najprostsze czytanie: skarbiec kończy się na poziomie -1, więc poniżej nie ma już czego pilnować; dno kopalni strzeże sama fabryka i jej produkty.
 utworzono: 2026-12-05
 ---
 
@@ -61,8 +69,8 @@ Po „Wykorzystaliśmy zamieszanie i zeszliśmy niżej.” ([[przypadek-i-tyle|P
 [[faust|Faust]] najpierw milczy jednym „…”, a po piosence czyta z hali przyszłość kopalni: „Hm… wygląda na to, że od tego odcinka zabrano się do kopania tuneli na dobre.” — „Inaczej nikt nie produkowałby masowo wzmocnionych ludzi…”. Poniżej bramy podziemnej fabryki ([[kawalek-papieru|Kawałek papieru]]) kopalnia już nie wydobywa skarbca: produkuje ludzi, którym maszyna kazuje „Musisz nabrać siły.” i którzy „wciąż wstają z martwych” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). [[dante|Dante]] nie wdaje się w fabryczne pytania: „Dobra, rozumiem, ale uciekajmy! One śpiewały i pokazywały prosto na nas!” — a dalej piętro 2 rozstawia Linia produkcyjna 1, Linia produkcyjna 2, Sala pstrokatych automatów i Montownia podzespołów ([[silniejszy-serio|Silniejszy? Serio?]]; [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]).
 }}
 
-{{model pewnosc=65 pytanie="Czemu od poziomu -2 nie ma strażników?"
-Na poziomie -1 strażnicy pilnowali skarbców, a „łatwo do samego dna was nie puścimy” brzmiało jak ostrzeżenie ([[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]]). Na poziomie -2 strażników nie widać wcale — zamiast nich pracę przejęły kontenery i istoty fabryki. Najprostsze czytanie: skarbiec kończy się na poziomie -1, więc poniżej nie ma już czego pilnować; dno kopalni strzeże sama fabryka i jej produkty.
+{{model pewnosc=40 pytanie="Czy wzmocnieni ludzie zastępują na drugim poziomie ochronę?"
+W [[kawalek-papieru|skarbcu]] ochrona miała pod kluczem stworzenia, których nie potrafiła opanować. Niżej nie widać już strażników, a z kontenerów wychodzą wzmocnieni ludzie i od razu wskazują załogę. Sama ich obecność może odstraszać intruzów. Faust wiąże jednak masową produkcję z kopaniem tuneli, nie z pilnowaniem wejścia.
 }}
 
 {{model pewnosc=60 pytanie="Czym jest wesoła piosenka kontenerów?"

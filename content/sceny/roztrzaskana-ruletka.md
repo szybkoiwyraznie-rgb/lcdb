@@ -19,6 +19,12 @@ tagi: [kasyno, j-corp, canto-ii, ruletka, heathcliff]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "W 094 Saude sama mówi, że niedawno byłaby przeciwna oddaniu roli Rodion."
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Dotąd to Saude dyktowała przebieg operacji — „doskonały plan” na łyżeczce, plan B z przebraniami i instrukcje przed drzwiami kasyna ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[koszule-tingtangowcow|Koszule tingtangowców]]). Teraz rezygnuje: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” — co [[faust|Faust]] kwituje („Późno to pani zrozumiała.”). Oddział najpewniej pójdzie na wyższe piętra bez planu, w duchu wcześniejszego rozkazu Dantego: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Rozbito kanister, który miał zastąpić utracony zapas. To dwie różne straty."
     pewnosc_poprzedniego: 60
     poprzednio: |
@@ -103,6 +109,6 @@ Po walce [[saude|Saude]] przypomina cel: nie „zdemolowanie pierwszego poziomu 
 [[jackpot-w-kasynie|Przy automacie]] drużyna traci zgromadzone szczęście. Przy ruletce traci okazję do uzupełnienia zapasu. Właśnie dlatego [[rola-szefa|na najwyższym piętrze]] Dante martwi się o Moc Życzeń, choć udało im się tam dotrzeć.
 }}
 
-{{model pewnosc=70 pytanie="Co zmienia wyrzeczenie się planów przez Saude?"
-Dotąd to Saude dyktowała przebieg operacji — „doskonały plan” na łyżeczce, plan B z przebraniami i instrukcje przed drzwiami kasyna ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[koszule-tingtangowcow|Koszule tingtangowców]]). Teraz rezygnuje: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” — co [[faust|Faust]] kwituje („Późno to pani zrozumiała.”). Oddział najpewniej pójdzie na wyższe piętra bez planu, w duchu wcześniejszego rozkazu Dantego: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+{{opracowanie
+Po ruletce Saude zarzeka się, że o planie już nie piśnie. Na [[sublimacja|drugim poziomie]] nadal pilnuje interesu firmy, gdy mariachi chcą zatrzymać Sinclaira. Po [[diabelski-ozor|występie Ryōshū]] przyznaje, że ten skład wcale nie jest taki zły. Gdy [[rola-szefa|Rodion prosi o rolę szefa]], Saude wie już, że dawniej by zaprotestowała. Zmienia zdanie o tym, komu pozwolić działać, nie o tym, dla kogo pracuje.
 }}

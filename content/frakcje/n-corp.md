@@ -4,8 +4,8 @@ slug: n-corp
 tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
-postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried, gregor, heathcliff, ishmael, kromer, meursault, sinclair, dante]
-epizody: [etap-filia-d-02, gniazdo-k-corp]
+postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried, gregor, heathcliff, ishmael, kromer, meursault, sinclair, dante, hermann]
+epizody: [etap-filia-d-02, gniazdo-k-corp, filia-j-03]
 watki: [wojna-gniazd, polujacy-na-zlote-galezie, umowa-grzesznikow, inkwizycja-n-corp]
 pojecia: [skrzydla, dzierzaca, tozsamosci, herezja, zlote-galezie, protezy]
 tagi: [miasto]
@@ -86,6 +86,10 @@ Trzeci z nich jest Małym Młotem i nie umie powiedzieć, jak się tu znalazł. 
 
 {{opracowanie
 Lustrzana [[sredni-mlot-n-corp-rodion|Rodion]] przypisuje awans własnej pobożności. Gdy mówi o [[dzierzaca|Dzierżącej]], ma na myśli Faust. W [[calw|Calw]] załoga spotyka inną kobietę noszącą ten tytuł.
+}}
+
+{{opracowanie
+W [[gdzies-w-zauolkach|rozmowie z Sonyą]] przy imieniu [[hermann|Hermann]] widnieje N Corp. To pierwsza tak wyraźna wskazówka, dla kogo dziś pracuje kobieta, którą [[u-nas-niby-bylo-inaczej|Tomah]] pamięta z wojny. Sonya mówi o zadaniu od niej, nie o przyjęciu do Skrzydła. Nie wiadomo też, czy ludzie, którzy pojechali do Calw, podlegali Hermann.
 }}
 
 ## Ludzie wysłani przed wyprawą

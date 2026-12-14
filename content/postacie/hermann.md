@@ -10,6 +10,11 @@ tagi: [g-corp, galaz, wrog]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "Podpis odróżnia obecną przynależność od dawnego stanowiska. Hermann sama zmienia ocenę Rodion."
+    poprzednio: |
+      Finał Canto II pokazuje ją tam, gdzie Grzeszników nie ma: „Gdzieś w Zaułkach” przyjmuje meldunek [[sonya|Sonyi]] z rozbitą robotą o [[jurodiwi|Jurodiwych]]. Ocena brzmi jak raport: „Imponujące. Jurodiwy. Mało, że do szczętu wymiotłeś tylu wrogów… to jeszcze spaliłeś wszystkie te pieniądze.” — a za chybioną metodę nie ma besztania: „Od besztania Gałąź nie wyrośnie, prawda?”. Jedyną pochwałę, jaką ma w zanadrzu, odmierza warunkowo: „Gdybyś jeszcze przyniósł Złotą Gałąź, to bym cię nawet pochwaliła.”. O Rodion mówi tak, jak mierzy wszystko inne: „A myślałam, że to jakaś święta, której nie zachwieje nic z zewnątrz… a to taka sama marzycielka jak ty, co?” — i każe to uwzględnić przy „decydowaniu, co dalej”. Stawkę nazywa na koniec: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[zlote-galezie|Złota Gałąź]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Stopnie firmy i wojska nakładają się. Tytuł dyrektorki nie oznacza kierowania całym Skrzydłem."
     pewnosc_poprzedniego: 60
     pewnosc: 75
@@ -32,6 +37,8 @@ interpretacje:
     zmiana: "Głos ogłasza powodzenie operacji dopiero po próbie z jabłkiem."
     poprzednio: |
       Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najlepsza z najlepszych”, i chce go widzieć na czele „ze sztandarem G Corp.” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Przed operacją Gregor słyszy kobiecy głos: „Nareszcie się udało. Wiedziałam. Operacja się powiodła” i życzenia urodzinowe ([[kroje-jablka|Kroję jabłka]]).
+frakcje: [n-corp]
+watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-01
 ---
 
@@ -76,7 +83,7 @@ Na Linii obrony, zanim grupa stanie naprzeciw Grzeszników, odzywają się głos
 ### Canto II
 
 {{opracowanie
-Finał Canto II pokazuje ją tam, gdzie Grzeszników nie ma: „Gdzieś w Zaułkach” przyjmuje meldunek [[sonya|Sonyi]] z rozbitą robotą o [[jurodiwi|Jurodiwych]]. Ocena brzmi jak raport: „Imponujące. Jurodiwy. Mało, że do szczętu wymiotłeś tylu wrogów… to jeszcze spaliłeś wszystkie te pieniądze.” — a za chybioną metodę nie ma besztania: „Od besztania Gałąź nie wyrośnie, prawda?”. Jedyną pochwałę, jaką ma w zanadrzu, odmierza warunkowo: „Gdybyś jeszcze przyniósł Złotą Gałąź, to bym cię nawet pochwaliła.”. O Rodion mówi tak, jak mierzy wszystko inne: „A myślałam, że to jakaś święta, której nie zachwieje nic z zewnątrz… a to taka sama marzycielka jak ty, co?” — i każe to uwzględnić przy „decydowaniu, co dalej”. Stawkę nazywa na koniec: „Gdziekolwiek teraz są Gałęzie… ważniejsze jest, kto na końcu weźmie do ręki cały pęk.” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]; [[zlote-galezie|Złota Gałąź]]).
+W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp.]]. [[sonya|Sonya]] nie przynosi Gałęzi i spodziewa się nagany. Hermann odpowiada: „Od besztania Gałąź nie wyrośnie, prawda?”. Sama też czegoś się dowiedziała. Brała Rodion za świętą, a po rozmowie nazywa ją marzycielką i zamierza to uwzględnić przy kolejnej decyzji.
 }}
 
 ## Relacje

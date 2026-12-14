@@ -119,6 +119,10 @@ Odmowa brzmi jak żal za światem: „Ten świat, którego zakosztowałam ledwie
 Pożegnanie bez czułości: „Złota Gałąź jest w tym zamku, Rodia. Obyś bezpiecznie odnalazła to, czego szukasz.” — „Minęliśmy więc Sonyę i weszliśmy do lodowego zamku, który nam wskazał.” ([[zlote-galezie|Złota Gałąź]]).
 }}
 
+{{opracowanie
+W [[kawalek-papieru|kopalni]] Rodion mówiła o dłużnikach „jak wszy”. Teraz słyszymy, kogo poborczyni nazwała wszami: Rodię i ludzi, dla których chciała pieniędzy. Sonya zarzuca jej, że patrzyła na sąsiadów z góry. Przy skarbcu nie potrzebujemy jednak jego komentarza. Rodion rozpoznaje cudzą krzywdę, a jednak potrafi powtórzyć język kobiety, którą za nią obwinia.
+}}
+
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda

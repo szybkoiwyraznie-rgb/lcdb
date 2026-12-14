@@ -13,6 +13,12 @@ miejsca: [kasyno-najwyzsze-pietro, kopalnia-pod-kasynem-poziom-1, kopalnia-pod-k
 frakcje: [limbus-company, lcc, j-corp, gang-tingtang, jurodiwi, srodkowy-palec, n-corp]
 watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 tagi: [kasyno, j-corp, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
+    poprzednio: |
+      Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]). Dalsze sektory piętra grają dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie przyjmuje wyzwanie — „Gry to moja specjalność!” — a po trzeciej przegranej krupierów „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” W lustrze [[meursault|Meursault]] zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: „Meursault. Służę Starszemu Bratu. To wszystko.” — a rękę wiedzie mu Księga zemsty, bo „Środkowy Palec zawsze oddaje.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]; [[srodkowy-palec|Środkowy Palec]]). Niżej robi się „coraz zimniej”, a [[faust|Faust]] czyta z częstszych anomalii znak: oddział „jesteśmy blisko Złotej Gałęzi”; [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] — „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]).
 utworzono: 2026-12-05
 ---
 
@@ -27,7 +33,7 @@ Etap 2-19 prowadzi drużynę windą w dół — omijając szczątki [[szef-ekipy
 }}
 
 {{opracowanie
-Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]). Dalsze sektory piętra grają dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie przyjmuje wyzwanie — „Gry to moja specjalność!” — a po trzeciej przegranej krupierów „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” W lustrze [[meursault|Meursault]] zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: „Meursault. Służę Starszemu Bratu. To wszystko.” — a rękę wiedzie mu Księga zemsty, bo „Środkowy Palec zawsze oddaje.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]; [[srodkowy-palec|Środkowy Palec]]). Niżej robi się „coraz zimniej”, a [[faust|Faust]] czyta z częstszych anomalii znak: oddział „jesteśmy blisko Złotej Gałęzi”; [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] — „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]).
+Zejście trwa: na poziomie -2 ([[kopalnia-pod-kasynem-poziom-2|Kopalnia pod kasynem]]) kończą się strażnicy, a kontenery „ruszyły z wesołą piosenką” — [[faust|Faust]] czyta z tego, że „od tego odcinka zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi” ([[wesola-piosenka|Wesoła piosenka]]). Dalsze sektory piętra grają dalej: na Sali wesołej ruletki [[rodion|Rodion]] triumfalnie przyjmuje wyzwanie — „Gry to moja specjalność!” — a po trzeciej przegranej krupierów „Razem z nim rozsypuje się cała gromada wzmocnionych ludzi. Czyżby wygrana…?” W lustrze [[meursault|Meursault]] zjawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]: „Meursault. Służę Starszemu Bratu. To wszystko.” — a rękę wiedzie mu Księga zemsty, bo „Środkowy Palec zawsze oddaje.” ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]; [[srodkowy-palec|Środkowy Palec]]). Niżej robi się „coraz zimniej”, a [[faust|Faust]] czyta z częstszych anomalii znak bliskości Gałęzi. [[ishmael|Ishmael]] wzdycha na myśl, że pytanie [[yi-sang|Yi Sanga]] mogło być żartem ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
 {{opracowanie

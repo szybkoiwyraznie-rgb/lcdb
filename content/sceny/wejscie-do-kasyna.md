@@ -16,6 +16,14 @@ pojecia: [moc-zyczen, zlote-galezie]
 sekcje_analizy:
   - "Wejście do kasyna → Wejście do kasyna"
 tagi: [zaulki, tingtang, kasyno]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pierwszy raz Effie ucisza Don, drugi raz urywa sama. Początki odpowiedzi nie są identyczne."
+    pewnosc_poprzedniego: 65
+    pewnosc: 85
+    poprzednio: |
+      Etap wcześniej, gdy w Zaułkach zaczęła przedstawiać drużynę tym samym okrzykiem „Jesteśmy z Limbu…!”, [[effie|Effie]] rzucił się na nią i zatkał jej usta, tłumacząc, że w operacji pod przykrywką nie wolno rozpowiadać nazwy firmy ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]). Pod [[wieza-samochodow|wieżą z aut]] Don Quixote z rozpędu powtarza dokładnie ten sam początek zdania, lecz tym razem sama chrząka („Ekhm…”) i milknie bez niczyjej interwencji — znak, że nawet ona potrafi zapamiętać zakaz taktyczny, choć dopiero w połowie wykrzyczanego słowa.
 utworzono: 2026-12-03
 ---
 
@@ -74,6 +82,10 @@ Zapadła chwila niezręcznej ciszy.
 Konstrukcje, które [[dante|Dante]] z daleka brał za wieże, z bliska okazują się „stosami samochodów, ułożonych jeden na drugim” ([[wieza-samochodow|Wieża z aut]]). [[saude|Saude]] i [[effie|Effie]] objaśniają, że to „ukryta atrakcja tutejszych zaułków”: „Ostatni przystanek hazardzistów” oraz „trampolina, z której gang Tingtang wybił się na handlu używanymi autami”. Na karoseriach widnieją napisy od rodzin — [[sinclair|Sinclair]] odczytuje słowo „Tęsknię”, a [[rodion|Rodion]] gasi jego nadzieję, że właściciele wrócą cali i zdrowi, po czym ucina pytania [[gregor|Gregora]] o własną przeszłość („Postanowiłam zapomnieć o przeszłości i patrzeć tylko przed siebie.”; [[przeszlosc-rodion|Co Rodion zostawiła w J Corp.?]]). Gdy [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] pyta intruzów, skąd się wzięli na terenie gangu, [[don-quixote|Don Quixote]] wykrzykuje „Jesteśmy z Limbu…!” i po nauczce z poprzedniej potyczki urywa w pół słowa — zostawiając zbira w niezręcznej ciszy z pytaniem: „Czemu nie kończysz?!” ([[gang-tingtang|Gang Tingtang]]; [[wieza-z-aut|Wieża z aut]]).
 }}
 
-{{model pewnosc=65 pytanie="Dlaczego Don Quixote w ostatniej chwili urywa nazwę Limbus Company?"
-Etap wcześniej, gdy w Zaułkach zaczęła przedstawiać drużynę tym samym okrzykiem „Jesteśmy z Limbu…!”, [[effie|Effie]] rzucił się na nią i zatkał jej usta, tłumacząc, że w operacji pod przykrywką nie wolno rozpowiadać nazwy firmy ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]). Pod [[wieza-samochodow|wieżą z aut]] Don Quixote z rozpędu powtarza dokładnie ten sam początek zdania, lecz tym razem sama chrząka („Ekhm…”) i milknie bez niczyjej interwencji — znak, że nawet ona potrafi zapamiętać zakaz taktyczny, choć dopiero w połowie wykrzyczanego słowa.
+{{model pewnosc=85 pytanie="Dlaczego Don Quixote w ostatniej chwili urywa nazwę Limbus Company?"
+[[przebrania-za-tingtangowcow|Na ulicy]] Effie zatyka Don usta, gdy przedstawia drużynę jako rycerzy z Limbus. Przy wieży wystarczy jej własne „Jesteśmy z Limbu…!”. Zamiast podać nazwę, chrząka. Wygląda na to, że zapamiętała ostrzeżenie. [[koszule-tingtangowcow|Gregor]] po walce dokończy przedstawianie się z wyraźną ulgą.
+}}
+
+{{opracowanie
+Sinclair czyta na samochodzie „Tęsknię” i wyobraża sobie powrót. Rodion odrzuca tę możliwość, zanim Saude opowie o handlu autami. Później [[wyznanie-rodion|Sonya porówna te wieże]] do ciał sąsiadów. Dopiero on wypowiada porównanie. Przy samochodach Rodion mówi tylko, że postanowiła zapomnieć.
 }}

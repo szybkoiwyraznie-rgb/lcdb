@@ -11,12 +11,19 @@ postacie: [dante, rodion, sonya, sinclair, ishmael, faust, gregor, meursault, he
 dzielnice: [dystrykt-10]
 miejsca: [kopalnia-pod-kasynem-poziom-3]
 frakcje: [limbus-company, jurodiwi]
-watki: [skarb-u-kresu-piekla]
+watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 pojecia: [znak]
 sekcje_analizy:
   - "Wnętrze lodowego zamku → Wnętrze lodowego zamku"
 tagi: [canto-ii]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Faust mówi o wstawaniu zamku, a nie o przebudzeniu sąsiadów. Skład wcześniejszej walki nie nazywa ścigającego."
+    pewnosc_poprzedniego: 55
+    pewnosc: 70
+    poprzednio: |
+      Zamek „się nie wali, tylko jakby… wstaje”, a za oddziałem idą „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — Sonya zostaje, żeby je zatrzymać. Najpewniej to oni: sąsiedzi Rodion zbudzeni z lodu (Wybudzony sąsiad z zestawienia piętra), którzy śpią „w lodzie zamku” od jej przyjścia. Opowieść nie pokazuje jednak goniącego wprost.
   - data: "2026-12-12 23:59"
     fragment: Analiza
     zmiana: Milczenie odczytuje Sonya. Dante nie potwierdza wspólnego celu firmy.
@@ -141,6 +148,6 @@ Sonya zapowiada czyjąś wizytę. Między jego słowami o dziecku a wzmianką o 
 Dante zastanawia się, czym właściwie jest lepszy świat. Sonya nie słyszy jego niepewnej odpowiedzi. Później w [[limbus-company|zapiskach o firmie]] Kierownik odróżnia zbieranie Gałęzi przez [[lcb|swój dział]] od celu całej firmy, którego nadal nie zna.
 }}
 
-{{model pewnosc=55 pytanie="Co wstaje z lodowego zamku?"
-Zamek „się nie wali, tylko jakby… wstaje”, a za oddziałem idą „Kroki. Nie ludzkie. Ciężkie, ociężałe.” — Sonya zostaje, żeby je zatrzymać. Najpewniej to oni: sąsiedzi Rodion zbudzeni z lodu (Wybudzony sąsiad z zestawienia piętra), którzy śpią „w lodzie zamku” od jej przyjścia. Opowieść nie pokazuje jednak goniącego wprost.
+{{model pewnosc=70 pytanie="Czy za drużyną rusza sam lodowy zamek?"
+Ishmael myśli, że zamek wcale się nie wali. Faust kończy za nią: „Tak, bez wątpienia wstaje”. Meursault słyszy ciężkie kroki, Ishmael mówi o czymś ogromnym. Najprościej połączyć jeden ruch z drugim. W [[filia-j-03|walce w zamku]] występują Wybudzeni sąsiedzi i zamarzający niewolnicy, ale nikt nie rozpoznaje ich w tym, co rusza w pościg.
 }}

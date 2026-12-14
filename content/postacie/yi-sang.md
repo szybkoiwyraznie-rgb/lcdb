@@ -14,6 +14,11 @@ pojecia: [lustro, tozsamosci, enkefalina, skrzydla, cofanie-zegara]
 konteksty: [lustro-yi-sanga]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
+    poprzednio: |
+      Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -137,7 +142,7 @@ Prosi o przepis na wiarę: „…Kto ma wiarę, tego serce nie musi spadać w pr
 }}
 
 {{opracowanie
-Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
+Gdy Faust mówi o coraz częstszych anomaliach, Yi Sang pyta: „Wołała mnie pani?”. [[ishmael|Ishmael]] ma nadzieję, że nie żartował. W zimnej kopalni to ona dopowiada puentę: „Bo od niego zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
 {{opracowanie

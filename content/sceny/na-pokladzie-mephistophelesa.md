@@ -15,6 +15,17 @@ watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 sekcje_analizy:
   - "Na pokładzie Mephistophelesa → Na pokładzie Mephistophelesa"
 tagi: [canto-ii, rodion]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rozdzielono wypowiedzi Charon, Gregora i Vergiliusa oraz chwilę, w której Rodion zmienia temat."
+    poprzednio: |
+      Werdykt należy do Charona: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — „Ech, akurat takie porównanie…” ([[gregor|Gregor]]). Po rozmowie o zamiarach Sonyi stół wypełniają żetony, a perspektywa uczty pozwala Rodion odzyskać uwagę drużyny i skierować ją ku temu, co można zrobić teraz: wybrać knajpę i świętować powrót. [[vergilius|Vergilius]] powierza jej ten wybór: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” — „Dobra. Brum-brum.” Lecz zmiana tematu nie zamyka tego, co przed chwilą przerwała: po zaproszeniu do knajpy Rodion urywa zdanie („Jednak…”) i dopiero po chwili pyta „…ja to wymiatam, co?”, a narracja odsłania kontrast między szerokim uśmiechem a spojrzeniem, które „drżało od jakiegoś głębokiego niepokoju”. Pytanie brzmi jak prośba, by ktoś potwierdził jej zwycięstwo — niepokój zostaje bez nazwy ([[charon|Charon]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rodion sama wskazuje, kiedy zabrała żetony. Nie podaje wartości ani sposobu opłacenia posiłku."
+    poprzednio: |
+      Zwycięstwo Rodion ma swój rachunek: „popatrzcie no na to~” — „kolorowe żetony z kasyna”: „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — [[dante|Dante]]: „Zdumiewa mnie samo to, że w takim zamieszaniu przyszło ci do głowy coś podwędzić.” Domaga się nagrody: „Wystarczy wpaść do dowolnego kasyna w okolicy i je wymienić, a od ręki dostanie się gotówkę.” — „soczysty stek z polędwicy najwyższej klasy?” ([[rodion|Rodion]]; [[kasyno-najwyzsze-pietro|kasyno]]).
 utworzono: 2026-12-06
 ---
 
@@ -59,11 +70,11 @@ Wykończony Dante składa „krótki raport z dzisiejszej wyprawy” pod groźny
 }}
 
 {{opracowanie
-Zwycięstwo Rodion ma swój rachunek: „popatrzcie no na to~” — „kolorowe żetony z kasyna”: „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — [[dante|Dante]]: „Zdumiewa mnie samo to, że w takim zamieszaniu przyszło ci do głowy coś podwędzić.” Domaga się nagrody: „Wystarczy wpaść do dowolnego kasyna w okolicy i je wymienić, a od ręki dostanie się gotówkę.” — „soczysty stek z polędwicy najwyższej klasy?” ([[rodion|Rodion]]; [[kasyno-najwyzsze-pietro|kasyno]]).
+Żetony wysypane na stół nie pochodzą z wygranej Rodion przy [[rola-szefa|prywatnym stole]]. Zgarnęła je, gdy [[jackpot-w-kasynie|Dante rozbił bank na automacie]]. Chwilę wcześniej zapewniała Saude, że Kierownikowi można zaufać. Teraz ma po tej wpadce coś, co można wymienić na gotówkę, i świetny moment, żeby upomnieć się o kolację.
 }}
 
 {{opracowanie
-Werdykt należy do Charona: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — „Ech, akurat takie porównanie…” ([[gregor|Gregor]]). Po rozmowie o zamiarach Sonyi stół wypełniają żetony, a perspektywa uczty pozwala Rodion odzyskać uwagę drużyny i skierować ją ku temu, co można zrobić teraz: wybrać knajpę i świętować powrót. [[vergilius|Vergilius]] powierza jej ten wybór: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” — „Dobra. Brum-brum.” Lecz zmiana tematu nie zamyka tego, co przed chwilą przerwała: po zaproszeniu do knajpy Rodion urywa zdanie („Jednak…”) i dopiero po chwili pyta „…ja to wymiatam, co?”, a narracja odsłania kontrast między szerokim uśmiechem a spojrzeniem, które „drżało od jakiegoś głębokiego niepokoju”. Pytanie brzmi jak prośba, by ktoś potwierdził jej zwycięstwo — niepokój zostaje bez nazwy ([[charon|Charon]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+O stek prosi Rodion. Vergilius pyta [[charon|Charon]], a ona odpowiada w imieniu Mefiego. To Gregor wzdycha na dźwięk słów o świeżym mięsie. Wybór lokalu przewodnik oddaje Rodion. Tyle wystarczy, żeby urwać rozmowę o zamiarach Sonyi. Nie wystarczy, żeby uspokoić samą Rodię. Pytanie „…ja to wymiatam, co?” pada dopiero po chwili wahania.
 }}
 
 {{model pewnosc=60 pytanie="Co gnębi Rodion po odmowie Sonyi?"

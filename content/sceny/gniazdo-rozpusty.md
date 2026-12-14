@@ -22,6 +22,19 @@ utworzono: 2026-12-02
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Rodion spodziewała się raczej zastać Sonyę w Dystrykcie 25. W J Corp. rozpoznaje realia hazardu."
+    pewnosc_poprzedniego: 80
+    pewnosc: 55
+    poprzednio: |
+      [[zauki-maja-wlasne-prawa|Na Ulicy Lombardów]] urywa zdanie o Jurodiwych. [[wyznanie-rodion|W lodowym zamku]] wraca z Sonyą do śmierci sąsiadów. Może więc już w autobusie obawia się spotkania z dawnym przyjacielem. Nie mówi, czy spodziewała się go akurat w kasynie.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Charon hamuje na polecenie Vergiliusa. Nie mówi, że nie chce jechać do J Corp."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Na rozkaz „Charon, postój.” Charon odpowiada pytaniem: „Co to ‘postój’?”, po czym „bez ostrzeżenia wdepnęła hamulec” — staje więc dokładnie w chwili, gdy nie wolno. Czerwony guzik jest dla niej „niesmacznym kolorem”, a Vergilius żartuje tak, jakby to podejrzewał: „Może Charon nagle zapomni, który guzik otwiera drzwi, i już się nie otworzą.”. Jeśli kaprysy kierowczyni nie są przypadkiem, cel podoba jej się mniej niż dotychczasowe przystanki. Przeciw: Charon zawsze tak ma — kolory smakuje po swojemu, a nagłe hamowanie pasuje do jej stylu bardziej niż do odmowy.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "W Zaułkach Sonya składa meldunek Hermann. To potwierdza powiązanie, nie wcześniejszą wiedzę Faust."
     pewnosc_poprzedniego: 55
     poprzednio: |
@@ -183,8 +196,8 @@ Autobus wraca z filii w atmosferze, którą narrator zwala na Vergiliusa: „Ile
 Dalej Vergilius nie pozwala podwieźć „szanownego pasażera pod same drzwi filii” i woła: „Charon, postój.”. [[charon|Charon]] pyta: „Co to ‘postój’?”, a po wyjaśnieniu, że „stań”, miele pod nosem: „Stanąć to czerwony. Czerwony, co Charon nie smakuje.” — i „bez ostrzeżenia wdepnęła hamulec”, wysadzając większość Grzeszników z siedzeń. „Energii wam nie brakuje. To dobrze. Wysiadać.”, a [[hong-lu|Hong Lu]] prosi w odpowiedzi o taksówkę.
 }}
 
-{{model pewnosc=80 pytanie="Co Rodion przypomina sobie na dźwięk nazwy J Corp.?"
-[[zauki-maja-wlasne-prawa|Na Ulicy Lombardów]] urywa zdanie o Jurodiwych. [[wyznanie-rodion|W lodowym zamku]] wraca z Sonyą do śmierci sąsiadów. Może więc już w autobusie obawia się spotkania z dawnym przyjacielem. Nie mówi, czy spodziewała się go akurat w kasynie.
+{{model pewnosc=55 pytanie="Czy na dźwięk nazwy J Corp. Rodion wraca myślą do własnych wizyt w kasynach?"
+Zanim milknie, słyszy o ludziach, którzy toną w pieniądzach albo usychają z biedy. Przy [[wejscie-do-kasyna|wieżach z aut]] umie dopowiedzieć, w jakim stanie wracają przegrani. Gregorowi mówi, że postanowiła zapomnieć. Mogła więc przypomnieć sobie dawne wizyty w takich miejscach. Spotkania z Sonyą raczej się nie spodziewała. [[lodowy-zamek|Przed zamkiem]] mówi mu, że sądziła, iż wciąż siedzi w Dystrykcie 25.
 }}
 
 {{opracowanie
@@ -201,8 +214,8 @@ Vergilius objaśnia stawkę: „Złota Gałąź to potężne źródło energii, 
 Dante pyta: „On zawsze jest taki pamiętliwy?”. Rodion podrzuca Vergiliusowi jego własne „Witajcie w Limbus Company. Jestem waszym przewodnikiem, nazywam się Vergilius.”, Gregor przyznaje, że „Ledwie mnie przyjęli, a już prawie zapytałem, czy mogę złożyć wypowiedzenie”, a [[don-quixote|Don Quixote]] broni przewodnika jako „Barwnego Fiksera, Szkarłatne Spojrzenie”. Vergilius grozi „trzecią zasadą”, potem sam się wycofuje: „Jestem bardziej wrażliwy, niż na to wyglądam.”. Na pożegnanie życzy im, by trzymali „Złotą Gałąź w rękach”. [[heathcliff|Heathcliff]] pyta, co będzie przy kolejnej porażce, a odpowiedź pada w stronę Charon: „Może Charon nagle zapomni, który guzik otwiera drzwi, i już się nie otworzą.”. Charon: „Guzik, czerwony. Niesmaczny kolor.”. Na koniec [[ryoshu|Ryōshū]] tłumaczy Heathcliffowi skrót: „W.M.” to „Wysiadka, matoły. Tyle znaczy.”, a Heathcliff „tylko odwrócił się i ciężko westchnął” — „Jakby zrozumiał, że zabijaniem nic tu nie wskóra”.
 }}
 
-{{model pewnosc=55 pytanie="Czy Charon nie chce jechać do J Corp.?"
-Na rozkaz „Charon, postój.” Charon odpowiada pytaniem: „Co to ‘postój’?”, po czym „bez ostrzeżenia wdepnęła hamulec” — staje więc dokładnie w chwili, gdy nie wolno. Czerwony guzik jest dla niej „niesmacznym kolorem”, a Vergilius żartuje tak, jakby to podejrzewał: „Może Charon nagle zapomni, który guzik otwiera drzwi, i już się nie otworzą.”. Jeśli kaprysy kierowczyni nie są przypadkiem, cel podoba jej się mniej niż dotychczasowe przystanki. Przeciw: Charon zawsze tak ma — kolory smakuje po swojemu, a nagłe hamowanie pasuje do jej stylu bardziej niż do odmowy.
+{{opracowanie
+Na „postój” Charon reaguje pytaniem, na „stań” natychmiast hamuje. Potem bez namysłu podaje kolor guzika, o którym według przewodnika mogłaby zapomnieć. Czerwony jej nie smakuje, ale wie, co oznacza. W [[na-pokladzie-mephistophelesa|drodze powrotnej]] Vergilius znów zwróci się do niej przy całej załodze. Tym razem naprawdę poczeka na jej opinię.
 }}
 
 {{opracowanie

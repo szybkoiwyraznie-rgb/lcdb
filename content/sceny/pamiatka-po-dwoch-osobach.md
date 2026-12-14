@@ -157,3 +157,7 @@ Dante stawia sprawę wprost: „Była tam inna grupa, która poluje na Złote Ga
 {{model pewnosc=55 pytanie="Kogo obejmuje „pamiątka po dwóch osobach” — Ayę i Yuri czy Yuri i siostrę Gregora?"
 Maska przeciwgazowa należała najpierw do [[aya|Ayi]], a po jej śmierci nosiła ją [[yuri|Yuri]] jako „pamiątkę po pani Ayi” — obie zginęły w filii D-02 ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]; [[jednym-kosem|Jednym kęsem]]). Wieszając maskę przy szybie, Gregor nazywa ją „Pamiątką po dwóch osobach” i zaraz dodaje: „Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Dosłownie maska została po dwóch poległych przewodniczkach, ale dopowiedzenie w czasie przeszłym zdradza, że śmierć Yuri otworzyła w Gregorze także dawną stratę siostry.
 }}
+
+{{opracowanie
+„Przeceniłem was?” Po tej odprawie tym dziwniej zabrzmi w [[punkt-zbiorki|lombardzie]] wyjaśnienie Faust, że pierwsze zadanie od początku zakładało porażkę. Tutaj mówi tylko, że nieśmiertelność nie wystarcza. Gregor bierze winę na siebie, a Outis broni dowodzenia Dantego. Nikt z nich nie pociesza się wynikiem sprawdzianu.
+}}

@@ -13,6 +13,11 @@ pojecia: [aspekt, zlote-galezie]
 tagi: [pieklo]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Pierwsza utracona Gałąź i droga do kasyna"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    poprzednio: |
+      W finale [[etap-filia-d-02|Filii D-02]] pierwsza Złota Gałąź wyłania się dopiero po przejściu [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] i śmierci [[yuri|Yuri]], lecz zanim Grzesznicy zdołają ją podnieść, przejmuje ją grupa [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). [[vergilius|Vergilius]] wyznacza wtedy drugi cel w [[dystrykt-10|Dystrykcie 10]]: Gałąź ukrytą w [[podziemia-kasyna|podziemiach kasyna]] w [[j-corp|J Corp.]], gdzie [[faust|Faust]] przyznaje, że pierwsze zadanie od początku zakładało porażkę, a oddział wspólnie z [[saude|Saude]] i [[effie|Effiem]] z [[lcc|LCCB]] przebija się przez [[gang-tingtang|gang Tingtang]] na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[punkt-zbiorki|Punkt zbiórki]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
+  - data: "2026-12-12 23:59"
     fragment: "Lodowy zamek"
     zmiana: "Sonya nazywa rezonans, nie przypisuje Gałęzi samodzielnego wyboru wspomnień."
     pewnosc_poprzedniego: 80
@@ -84,7 +89,7 @@ W Etapie 1-9 Grzesznicy stają u wejścia do pierwszej [[filie-l-corp|filii]]: �
 ## Pierwsza utracona Gałąź i droga do kasyna
 
 {{opracowanie
-W finale [[etap-filia-d-02|Filii D-02]] pierwsza Złota Gałąź wyłania się dopiero po przejściu [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] i śmierci [[yuri|Yuri]], lecz zanim Grzesznicy zdołają ją podnieść, przejmuje ją grupa [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). [[vergilius|Vergilius]] wyznacza wtedy drugi cel w [[dystrykt-10|Dystrykcie 10]]: Gałąź ukrytą w [[podziemia-kasyna|podziemiach kasyna]] w [[j-corp|J Corp.]], gdzie [[faust|Faust]] przyznaje, że pierwsze zadanie od początku zakładało porażkę, a oddział wspólnie z [[saude|Saude]] i [[effie|Effiem]] z [[lcc|LCCB]] przebija się przez [[gang-tingtang|gang Tingtang]] na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[punkt-zbiorki|Punkt zbiórki]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
+W finale [[etap-filia-d-02|Filii D-02]] pierwsza Złota Gałąź wyłania się dopiero po przejściu [[glebia-jazni|Głębi Jaźni]] [[gregor|Gregora]] i śmierci [[yuri|Yuri]], lecz zanim Grzesznicy zdołają ją podnieść, przejmuje ją grupa [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]). [[vergilius|Vergilius]] wyznacza wtedy drugi cel w [[dystrykt-10|Dystrykcie 10]]: Gałąź ukrytą w [[podziemia-kasyna|podziemiach kasyna]] w [[j-corp|J Corp.]], gdzie [[faust|Faust]] przedstawia porażkę w filii jako część planu, a oddział wspólnie z [[saude|Saude]] i [[effie|Effiem]] z [[lcc|LCCB]] przebija się przez [[gang-tingtang|gang Tingtang]] na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]; [[punkt-zbiorki|Punkt zbiórki]]; [[jackpot-w-kasynie|Jackpot w kasynie]]).
 }}
 
 ## Trzeci poziom kasyna

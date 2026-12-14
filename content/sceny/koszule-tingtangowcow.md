@@ -16,6 +16,14 @@ pojecia: [moc-zyczen, zlote-galezie, osobliwosc]
 sekcje_analizy:
   - "Wejście do kasyna → Wejście do kasyna"
 tagi: [zaulki, tingtang, kasyno]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Effie wyjaśnia wybór gracza, nie moment użycia naklejki. Oczekiwania potwierdza rozmowa przy wymianie żetonów."
+    pewnosc_poprzedniego: 70
+    pewnosc: 75
+    poprzednio: |
+      [[saude|Saude]] wyraźnie zaznacza, że wyciśnięta z Kanistra życzeń naklejka-tatuaż jest jednorazowa („Mamy jednorazową naklejkę-tatuaż, po której przyklejeniu szczęście rośnie jak na drożdżach.”), a sam [[effie|Effie]] tłumaczy wybór [[dante|Dantego]] tym, że na najwyższym piętrze przy stole do gry przyda się jego zegarowa „pokerowa twarz”. Zaraz potem każe mu jednak nakleić życzenia już pod drzwiami („Przyklej to sobie na ręce. Przez chwilę będziesz największym szczęściarzem na świecie.”). Najpewniej zakładał, że naklejka zacznie działać dopiero przy stole, w którym Dante postawi zakład — nie przewidując, że w jaskrawym kasynie pierwszy przypadkowy kontakt z grą uruchomi zgromadzone szczęście od razu.
 utworzono: 2026-12-03
 ---
 
@@ -115,6 +123,6 @@ otworzyliśmy drzwi kasyna.
 Gdy [[yi-sang|Yi Sang]] żąda od szefa gangu zdjęcia ubrania, [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] szepcze z odrazą: „Szefie… to chyba ci, o których krążą plotki… Co robią jakieś dziwne rzeczy z ludzkim zapachem…”, a sam [[szef-gangu-tingtang|Szef gangu Tingtang]] już wcześniej odróżnił przybyszów od dwóch znanych sobie rywali („Po ciuchach widzę, że to nie gang Habanero ani Rzeźnicy…”). W Zaułkach Dystryktu 10 krąży więc pogłoska o jeszcze innej grupie bądź osobnikach polujących na cudze ubrania i zapach — być może kolejnym syndykacie Zaułków albo czymś pokrewnym [[anomalie|Anomaliom]]. Opowieść nie wyjaśnia jeszcze źródła tej plotki.
 }}
 
-{{model pewnosc=70 pytanie="Dlaczego Effie każe Dantemu przykleić naklejkę życzeń jeszcze przed wejściem do kasyna?"
-[[saude|Saude]] wyraźnie zaznacza, że wyciśnięta z Kanistra życzeń naklejka-tatuaż jest jednorazowa („Mamy jednorazową naklejkę-tatuaż, po której przyklejeniu szczęście rośnie jak na drożdżach.”), a sam [[effie|Effie]] tłumaczy wybór [[dante|Dantego]] tym, że na najwyższym piętrze przy stole do gry przyda się jego zegarowa „pokerowa twarz”. Zaraz potem każe mu jednak nakleić życzenia już pod drzwiami („Przyklej to sobie na ręce. Przez chwilę będziesz największym szczęściarzem na świecie.”). Najpewniej zakładał, że naklejka zacznie działać dopiero przy stole, w którym Dante postawi zakład — nie przewidując, że w jaskrawym kasynie pierwszy przypadkowy kontakt z grą uruchomi zgromadzone szczęście od razu.
+{{model pewnosc=75 pytanie="Czy Before zakładało, że Dante zachowa całe szczęście aż do turnieju?"
+[[saude|Saude]] upewnia się [[jackpot-w-kasynie|tuż po wejściu]], że Dante ma już naklejki. Spodziewa się wygranej w każdym rozdaniu. Widocznie oboje liczą, że po drodze Kierownik nie zagra. Dopiero przy [[rola-szefa|stole]] Aida ogłosi zakaz. Nie wiadomo, czy Before o nim wiedziało ani czy wcześniejsze przyklejenie miało utrudnić kontrolę.
 }}

@@ -9,6 +9,14 @@ postacie: [dante, don-quixote, sinclair, yi-sang, meursault, rodion, outis, saud
 watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 pojecia: [moc-zyczen, osobliwosc]
 tagi: [zaulki, tingtang, kasyno, hazard, j-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Teren gangu Tingtang"
+    zmiana: "Brak świadectwa, że od konkretnych hazardzistów kupiono organy."
+    pewnosc_poprzedniego: 55
+    pewnosc: 45
+    poprzednio: |
+      [[rodion|Rodion]] ostrzega [[sinclair|Sinclaira]], że właściciele aut przy wieży „raczej nie w takim stanie” wrócili z kasyna, „żeby cało i zdrowo paść w ramiona rodziny~”, a chwilę później [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] rzuca od niechcenia: „Organami to nie my handlujemy… Hmm, ale za oczy w tak rzadkim kolorze to by sporo dali…”. Słowo „my” z akcentem odróżniającym gang Tingtang od innych grup oraz znajomość cen za rzadkie oczy sugerują, że obok handlu używanymi autami wokół kasyna działa osobny proceder handlu organami dłużników — być może w rękach któregoś z rywalizujących syndykatów wspomnianych przez [[szef-gangu-tingtang|Szefa gangu Tingtang]] (gangu Habanero albo Rzeźników). Sama nazwa „Rzeźnicy” pasuje do tego procederu, ale opowieść nie mówi jeszcze o nich nic poza jednym zdaniem szefa.
 utworzono: 2026-12-03
 ---
 
@@ -43,6 +51,6 @@ Na karoseriach widnieją pożegnalne wiadomości od rodzin — [[sinclair|Sincla
 Okolica wieży z aut i drzwi kasyna stanowi siedzibę [[gang-tingtang|gangu Tingtang]]. Pilnujący jej [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] pyta intruzów, czy przyszli sprzedać samochód, i zaznacza przy tym: „Organami to nie my handlujemy… Hmm, ale za oczy w tak rzadkim kolorze to by sporo dali…” ([[wejscie-do-kasyna|Wejście do kasyna]]). Tutaj też Grzesznicy odnajdują [[szef-gangu-tingtang|Szefa gangu Tingtang]], odbierają jego ludziom koszule służące za przebranie, a samemu szefowi — Kanister życzeń z zamkniętą [[osobliwosc|Osobliwością]] J Corp. i [[moc-zyczen|Mocą Życzeń]], po czym otwierają prowadzące stąd drzwi na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[kanister-zyczen|Kanister życzeń]]).
 }}
 
-{{model pewnosc=55 pytanie="Kto w Zaułkach Dystryktu 10 skupuje organy spłukanych hazardzistów?"
-[[rodion|Rodion]] ostrzega [[sinclair|Sinclaira]], że właściciele aut przy wieży „raczej nie w takim stanie” wrócili z kasyna, „żeby cało i zdrowo paść w ramiona rodziny~”, a chwilę później [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] rzuca od niechcenia: „Organami to nie my handlujemy… Hmm, ale za oczy w tak rzadkim kolorze to by sporo dali…”. Słowo „my” z akcentem odróżniającym gang Tingtang od innych grup oraz znajomość cen za rzadkie oczy sugerują, że obok handlu używanymi autami wokół kasyna działa osobny proceder handlu organami dłużników — być może w rękach któregoś z rywalizujących syndykatów wspomnianych przez [[szef-gangu-tingtang|Szefa gangu Tingtang]] (gangu Habanero albo Rzeźników). Sama nazwa „Rzeźnicy” pasuje do tego procederu, ale opowieść nie mówi jeszcze o nich nic poza jednym zdaniem szefa.
+{{model pewnosc=45 pytanie="Czy hazardziści po utracie samochodu sprzedają też części ciała?"
+[[wejscie-do-kasyna|Przy wieżach]] Rodion wątpi, żeby przegrani mogli wrócić do rodzin cali i zdrowi. Tingtangowiec odżegnuje się od handlu organami, ale od razu szacuje, ile można dostać za oczy. To pozwala podejrzewać, że w okolicy znaleźliby się kupcy. Nie znamy ani sprzedawcy, ani losu autora napisu „Tęsknię”.
 }}

@@ -124,3 +124,7 @@ Zakupy w gablotach idą według kopert: [[hong-lu|Hong Lu]] rozpoznaje broszkę 
 {{opracowanie
 Wygrana ma dać prawo zjazdu windą. [[rola-szefa|Aida przedstawia warunki]], ale gdy [[nie-wnosze-sprzeciwu|Rodion wygrywa]], nie zamierza oddać Gałęzi za jedną partię. [[lodowy-zamek|Sonya]] znał zresztą skrót w pobliże Gałęzi. Wygrana otwiera drogę do windy, nie jest jedyną drogą pod ziemię.
 }}
+
+{{opracowanie
+Faust dopiero co powiązała wspólną operację z obawą zarządu przed drugą porażką. A [[effie|Effie]] i [[saude|Saude]] ćwiczyli role od miesięcy. Ich przygotowanie widać [[jackpot-w-kasynie|przy wejściu]]: nawet sposób chodzenia przekonuje Dantego, że ma przed sobą doświadczonych krupierów. Koperty można rozdać w chwilę. Tego kroku nie dało się nauczyć między dwiema odprawami.
+}}

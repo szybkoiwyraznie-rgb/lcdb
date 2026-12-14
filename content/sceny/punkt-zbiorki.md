@@ -5,7 +5,7 @@ tytul: Punkt zbiórki
 epizod: lombard
 numer_sceny: "2-2"
 kolejnosc: 40
-streszczenie: "Faust dzieli Grzeszników na trzy czwórki i tłumaczy plan przedostania się do kasyna trzema wejściami, a punkt zbiórki okazuje się lombardem na Ulicy Lombardów. W środku właściciel ocenia, że zegarowa głowa Dantego „coś by była warta”, chusteczkę Hong Lu wycenia na siedem milionów ahn, a w drzwiach stają Saude i Effie z LCC — partnerzy we wspólnej operacji po pierwszym zadaniu, które od początku zakładało porażkę."
+streszczenie: "Faust przedstawia trzy wejścia do kasyna. W lombardzie dołączają Saude i Effie. Kiedy słyszy drwiny z przegranej w filii, Faust odpowiada, że od początku zakładano porażkę."
 zapis: rozgrywka/zapisy/2026-12-02-057-canto-ii-niekochajaca-etap-2-2.md
 postacie: [dante, faust, outis, yi-sang, ishmael, gregor, hong-lu, heathcliff, rodion, saude, effie, wlasciciel-lombardu]
 dzielnice: [dystrykt-10]
@@ -17,6 +17,19 @@ sekcje_analizy:
   - "Ulica Lombardów → Ulica Lombardów"
   - "Lombard → Lombard"
 tagi: [lombard, lcc, kasyno, galaz]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    poprzednio: |
+      W drzwiach pojawiają się partnerzy z operacji. Pierwszy głos jest „słodki, nad wyraz uprzejmy” („Martwiłam się, Faust.”; „Byliśmy umówieni na czwartą, a minął już kwadrans.”), drugi „nie zadawał sobie nawet trudu, by ukryć pogardę” — drwi z „człowieka-zegar” i z porażki w filii: „Te dzieciaki, co spaprały odbijanie Złotej Gałęzi.”, „Mówili, że macie w drużynie jednego z najwybitniejszych geniuszy w Mieście, więc wszyscy wiele sobie po was obiecywali.” oraz „Nic dziwnego… Faust od początku miała jakąś nietęgą minę.”. Saude pyta o [[vergilius|Vergiliusa]]: „Zgodziłam się dołączyć do operacji tylko dlatego, że liczyłam, że chociaż go zobaczę.”, Effie dorzuca „Pewnie też się wstydził.”, a Heathcliff wybucha: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!”. Wcześniej w tej samej wymianie zdań Faust ujawnia, że pierwsze zadanie od początku zakładało porażkę. Na koniec przybysze przedstawiają się jako „zespół Before” — „Ach, ja jestem Saude, a to Effie, o tak.” — i tylko [[hong-lu|Hong Lu]] wita ich szczerze („Och! Miło mi państwa poznać!”), gdy reszta mierzy oboje wzrokiem „w połowie lodowatym, w połowie czujnym” ([[saude|Saude]]; [[effie|Effie]]; [[lcc|LCC]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    pewnosc_poprzedniego: 50
+    pewnosc: 35
+    poprzednio: |
+      Faust mówi wprost: „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, a teraz zarząd, który „obawia się, że dalsze plany firmy poważnie na tym ucierpią”, dokłada do Grzeszników jednostkę, która w infiltracji „przewyższają nas bez wątpienia”. Jeśli pierwsza operacja była testem, wspólna z bardziej doświadczonymi agentami może być drugim: z bliska widać, jak każdy z osobna radzi sobie pod cudzym nadzorem. Przeciw: LCC to realne wsparcie infiltracyjne, a nie sondowanie — o sprawdzianie Faust mówi w czasie przeszłym, jako o zamkniętym etapie rozpoznania własnych ludzi.
 utworzono: 2026-12-02
 ---
 
@@ -149,8 +162,8 @@ Dlatego tym razem ma być „operacja wspólna” — z „jednostką specjalną
 Na pytanie Gregora Faust tłumaczy, skąd nazwa okolicy: „Ta okolica nazywana jest wręcz Ulicą Lombardów, bo prawie każdy sklep prowadzi tu przy okazji lombard.”, a cel wskazuje jednym zdaniem: „Tamten sklep to punkt zbiórki. Wchodzimy.” ([[ulica-lombardow|Ulica Lombardów]]; [[j-corp|J Corp.]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy wspólna operacja z LCC to druga próba zarządu dla Grzeszników?"
-Faust mówi wprost: „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, a teraz zarząd, który „obawia się, że dalsze plany firmy poważnie na tym ucierpią”, dokłada do Grzeszników jednostkę, która w infiltracji „przewyższają nas bez wątpienia”. Jeśli pierwsza operacja była testem, wspólna z bardziej doświadczonymi agentami może być drugim: z bliska widać, jak każdy z osobna radzi sobie pod cudzym nadzorem. Przeciw: LCC to realne wsparcie infiltracyjne, a nie sondowanie — o sprawdzianie Faust mówi w czasie przeszłym, jako o zamkniętym etapie rozpoznania własnych ludzi.
+{{model pewnosc=35 pytanie="Czy zarząd po porażce w D-02 postanowił ponownie sprawdzić Grzeszników u boku Before?"
+Jeśli w D-02 sprawdzano ludzi, teraz zarząd ma powód, by przyjrzeć się im przy pracy z [[lcc|Before]]. Ale Faust przytacza tylko obawę o dalsze plany firmy. [[plan-na-lyzeczce|Effie]] ćwiczył rolę krupiera miesiącami. Przygotowania do kasyna sięgają więc dalej niż pretensje [[pamiatka-po-dwoch-osobach|po stracie pierwszej Gałęzi]]. Nie wiemy, kiedy zapadła decyzja o wspólnej operacji.
 }}
 
 {{opracowanie
@@ -164,7 +177,7 @@ Staruszek ocenia wszystko, na czym zatrzyma wzrok: o Dantem mówi „Oho… Ten 
 }}
 
 {{opracowanie
-W drzwiach pojawiają się partnerzy z operacji. Pierwszy głos jest „słodki, nad wyraz uprzejmy” („Martwiłam się, Faust.”; „Byliśmy umówieni na czwartą, a minął już kwadrans.”), drugi „nie zadawał sobie nawet trudu, by ukryć pogardę” — drwi z „człowieka-zegar” i z porażki w filii: „Te dzieciaki, co spaprały odbijanie Złotej Gałęzi.”, „Mówili, że macie w drużynie jednego z najwybitniejszych geniuszy w Mieście, więc wszyscy wiele sobie po was obiecywali.” oraz „Nic dziwnego… Faust od początku miała jakąś nietęgą minę.”. Saude pyta o [[vergilius|Vergiliusa]]: „Zgodziłam się dołączyć do operacji tylko dlatego, że liczyłam, że chociaż go zobaczę.”, Effie dorzuca „Pewnie też się wstydził.”, a Heathcliff wybucha: „Ten gnój specjalnie wysadził nas tak daleko? Bo się nas wstydził?!”. Wcześniej w tej samej wymianie zdań Faust ujawnia, że pierwsze zadanie od początku zakładało porażkę. Na koniec przybysze przedstawiają się jako „zespół Before” — „Ach, ja jestem Saude, a to Effie, o tak.” — i tylko [[hong-lu|Hong Lu]] wita ich szczerze („Och! Miło mi państwa poznać!”), gdy reszta mierzy oboje wzrokiem „w połowie lodowatym, w połowie czujnym” ([[saude|Saude]]; [[effie|Effie]]; [[lcc|LCC]]).
+[[saude|Saude]] wypomina Faust kwadrans spóźnienia. [[effie|Effie]] pyta, czy człowiek z zegarem zamiast głowy nie ma budzika. Kiedy mowa schodzi na zawiedzione nadzieje pokładane w geniuszu Faust, Heathcliff wskazuje też na Yi Sanga. Chce bronić drużyny. Yi Sang nie podejmuje obrony. Faust robi coś innego: podważa samą miarę sukcesu. Jeśli chodziło o sprawdzenie każdego z osobna, porażka mogła spełnić swoje zadanie. Gregor jest zaskoczony, Outis protestuje.
 }}
 
 {{model pewnosc=35 pytanie="Czy właściciel lombardu zna wartość zegarowej głowy Dantego?"

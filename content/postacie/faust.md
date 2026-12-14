@@ -14,6 +14,11 @@ konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
 pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefalina, anomalie, zlote-galezie]
 tagi: [kontrakt, gwiazda]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    poprzednio: |
+      Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, ujawnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: Karta zaliczała Faust do Grzeszników tylko na podstawie objaśnień do walki i opisywała ją jako przewodniczkę Dantego. W autobusie przedstawia się w szeregu dwanaściorga, a akta nazywają ją Grzesznicą nr 2 — rola zmieniona z „przewodnik” na „grzesznik”.
@@ -134,7 +139,7 @@ Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych mi
 }}
 
 {{opracowanie
-Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, ujawnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
+Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, w odpowiedzi na drwiny zapewnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie

@@ -1,3 +1,7 @@
+## 2026-12-12 — Co zobaczyli na nadgarstku Rodion?
+
+Załodze [[rola-szefa|pokazała róg naklejki]]. Przeciwnikowi wystarczył [[va-banque|jeden gest]]. Dopiero w windzie Rodion pyta swoich, czy oni też dali się nabrać. Później w Zaułkach [[gdzies-w-zauolkach|Sonya tłumaczy Hermann]], w czym sam się pomylił.
+
 ## 2026-12-12 — Lekcja, na którą zabrakło czasu
 
 [[wojna-sie-skonczyla|Ishmael]] chce nauczyć Yuri wiązać węzeł. [[jednym-kosem|Yuri]] chce jeszcze raz pokazać Charon mapę. Obie lekcje mają się odbyć po powrocie. Przy szybie autobusu kołysze się [[pamiatka-po-dwoch-osobach|maska po Ayi]].
@@ -406,7 +410,7 @@ Z [[gdzies-w-zauolkach|Zaułków]] dobiega ostatni ciąg: [[hermann|Hermann]] pr
 
 ## 2026-12-06 — Coraz zimniej, coraz bliżej
 
-Na [[kopalnia-pod-kasynem-poziom-3|poziomie -3 kopalni]] „Robi się coraz zimniej”, a lodu przybywa — [[faust|Faust]] odwraca miarę: „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział „jesteśmy blisko Złotej Gałęzi” ([[zlote-galezie|Złota Gałąź]]). Potwierdzenie „Tak, owszem.” pada jednak bez entuzjazmu, a [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]]: „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+Na [[kopalnia-pod-kasynem-poziom-3|poziomie -3 kopalni]] „Robi się coraz zimniej”, a lodu przybywa — [[faust|Faust]] odwraca miarę: „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział jest blisko Gałęzi ([[zlote-galezie|Złota Gałąź]]). W odpowiedzi Faust Dante nie słyszy entuzjazmu. [[ishmael|Ishmael]] komentuje pytanie [[yi-sang|Yi Sanga]]: „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
 
 Na Wysuniętej bazie (sektor 9 piętra 2) czeka główna istota piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]] — między różowymi wstążkami, których głos woła: „Czego pragniesz?”, „Włóż mnie.”, „Zaniosę cię, dokąd zechcesz.” Odmowa znaczy „rozsupłać węzeł splątany z żądz”; po porażce „Chyba nie da się już ani myśleć, ani stawiać oporu.” ([[czarujace-rozowe-trzewiki|Różowe Trzewiki]]; [[anomalie|Anomalie]]).
 
