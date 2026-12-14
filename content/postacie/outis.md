@@ -13,6 +13,16 @@ pojecia: [tozsamosci]
 konteksty: [odyseja]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Gregor podaje dodatkową wiadomość, ale nie wymienia stopnia."
+    poprzednio: |
+      Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Sprzeciw, przyjęcie decyzji i własna ocena ryzyka nie są lojalnością bez zastrzeżeń."
+    poprzednio: |
+      **[[dante|Dante]].** Najpierw pogarda, potem lojalność bez zastrzeżeń — Outis jest jedyną Grzesznicą, która stawia słowo Kierownika ponad słowem Vergiliusa.
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -30,7 +40,7 @@ Grzesznica o ostrym języku i wyraźnym poczuciu porządku. Na pierwszy widok Da
 }}
 
 {{opracowanie
-Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
+Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. [[porzucone-robactwo|Gregor]] wspomina jej służbę w wojsku. Ona sama mówi, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
 }}
 
 ## Akta Grzesznika
@@ -197,7 +207,7 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Najpierw pogarda, potem lojalność bez zastrzeżeń — Outis jest jedyną Grzesznicą, która stawia słowo Kierownika ponad słowem Vergiliusa.
+**[[dante|Dante]].** W [[zasada-pierwsza|autobusie]] broni przed Vergiliusem tego, co odczytała jako odmowę Kierownika. W [[znany-bol|Gnieździe]] sama próbuje odwieść go od walki. Po upadku Heathcliffa przypomina, że ostrzegała, i w tym samym oddechu [[niebieskawa-ciecz|stawia oddział w gotowości]]. Potrafi wykonać decyzję, której nie popiera.
 }}
 
 {{opracowanie

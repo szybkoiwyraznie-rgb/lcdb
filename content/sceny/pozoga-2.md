@@ -18,6 +18,22 @@ sekcje_analizy:
 tagi: [canto-iii, calw, kromer, sinclair, guido]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Zestawiono dwa powroty do domu zamiast porównywać głośność wyznań i tytuły etapów."
+    poprzednio: |
+      Wyznanie, które kończy scenę, jest najcichsze w całym Canto III. Sinclair mówi, że „z dnia na dzień stracił wszystko”, że Młoty „jeszcze nie występowali pod nazwą Nagel und Hammer” i „zaczęli przybywać do miasteczka jeden po drugim” — a potem: „Do dziś czasem myślę, że może jeszcze się nie obudziłem ze złego snu. Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” Tytuł etapu („Zły sen” należy do 3-19, ale ta scena go zapowiada) przestaje być metaforą: to codzienny poranek człowieka, który stracił dom ([[swieta-noc|Święta noc]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Kolejność zdarzeń nie dowodzi skuteczności bicia. Pytanie Ishmael wraca niżej."
+    poprzednio: |
+      Rozwiązaniem okazuje się przemoc, nie rozmowa: [[don-quixote|Don Quixote]] powala Sinclaira i „zaczęła okładać pięściami twarz leżącego”, a [[ryoshu|Ryōshū]] kwituje: „Zostaw. Szczenięce przepychanki.” Don Quixote tłumaczy potem, że „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy” i że „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — ale zaraz potem [[ishmael|Ishmael]] pyta z ironią: „Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”, a Don Quixote zostaje z otwartymi ustami. Scena zamienia dramat w śmiech, zanim zdąży zrobić z niego morał.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pytanie o wybór między Sinclairem a Ishmael nie ma podstaw. To Sinclair traci panowanie nad sobą."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Don Quixote tłumaczy to własnym doświadczeniem („dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”), ale opowieść nie mówi, czy to jej własny pomysł, czy nauka wyniesiona z przeszłości. Scena zostawia też ironiczne pytanie Ishmael o Vergiliusa, którego nikt nie wyjaśnia ([[don-quixote|Don Quixote]]).
+  - data: "2026-12-12 23:59"
     fragment: Analiza
     zmiana: Powrót Guida w filii rozstrzyga pytanie o jego los po starciu na dziedzińcu.
     pewnosc_poprzedniego: 50
@@ -179,17 +195,17 @@ Reakcja Sinclaira jest gwałtowna i przesadzona: „raz po raz dźgał włóczni
 }}
 
 {{opracowanie
-Rozwiązaniem okazuje się przemoc, nie rozmowa: [[don-quixote|Don Quixote]] powala Sinclaira i „zaczęła okładać pięściami twarz leżącego”, a [[ryoshu|Ryōshū]] kwituje: „Zostaw. Szczenięce przepychanki.” Don Quixote tłumaczy potem, że „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy” i że „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — ale zaraz potem [[ishmael|Ishmael]] pyta z ironią: „Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”, a Don Quixote zostaje z otwartymi ustami. Scena zamienia dramat w śmiech, zanim zdąży zrobić z niego morał.
+[[don-quixote|Don Quixote]] powala Sinclaira i bije go po twarzy. Gdy przestaje, pyta, czy wrócił do zmysłów. Słyszy tylko „Ugh, ukh…”. Przeprasza i opowiada, jak ją samą bili dawni druhowie. Sinclair nie odpowiada na przeprosiny. Płacze.
 }}
 
 {{opracowanie
-Wyznanie, które kończy scenę, jest najcichsze w całym Canto III. Sinclair mówi, że „z dnia na dzień stracił wszystko”, że Młoty „jeszcze nie występowali pod nazwą Nagel und Hammer” i „zaczęli przybywać do miasteczka jeden po drugim” — a potem: „Do dziś czasem myślę, że może jeszcze się nie obudziłem ze złego snu. Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” Tytuł etapu („Zły sen” należy do 3-19, ale ta scena go zapowiada) przestaje być metaforą: to codzienny poranek człowieka, który stracił dom ([[swieta-noc|Święta noc]]).
+Z początku Sinclair mówi o tym, co zrobi Kromer, kiedy dotrze do domu. Potem mówi, czego sam co rano wypatruje, zanim jeszcze otworzy oczy: „może tym razem… zobaczę znajomy sufit naszego domu”. W obu wypowiedziach wraca w to samo miejsce. Tylko w drugiej wciąż może się tam obudzić, jakby nic się nie stało.
 }}
 
 {{opracowanie
 Dante nie sprawdza, czy Guido pod hełmem jeszcze oddycha. Wątpliwość okazuje się uzasadniona. W [[ostatni-strzal|Ostatnim strzale]] Inkwizytor wraca i chwyta Kierownika za gardło. Dopiero po strzale Saude pada i już się nie porusza.
 }}
 
-{{model pewnosc=40 pytanie="Dlaczego Don Quixote bije Sinclaira, a nie na przykład Ishmael?"
-Don Quixote tłumaczy to własnym doświadczeniem („dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”), ale opowieść nie mówi, czy to jej własny pomysł, czy nauka wyniesiona z przeszłości. Scena zostawia też ironiczne pytanie Ishmael o Vergiliusa, którego nikt nie wyjaśnia ([[don-quixote|Don Quixote]]).
+{{opracowanie
+[[rodion|Rodion]] pyta, czy ich rozdzielić. [[ryoshu|Ryōshū]] nazywa to szczenięcymi przepychankami. Dopiero po słowach Don o dawnych druhach Ishmael pyta, czy wobec tego przyjaźni się też z [[vergilius|Vergiliusem]]. W [[rachunek-za-awanture|autobusie]] to Vergilius cisnął Don przed siebie i chwycił ją za kołnierz.
 }}

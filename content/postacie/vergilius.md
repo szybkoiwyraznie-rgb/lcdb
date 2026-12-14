@@ -13,6 +13,33 @@ przydzial: Przedstawia Dantemu zakres obowiązków Kierownika i prowadzi wypraw�
 frakcje: [szczury]
 konteksty: [boska-komedia]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przywrócono Dantemu myśl o własnej pamięci i zestawiono obie rozmowy."
+    poprzednio: |
+      Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” O nuceniu [[charon|Charon]] mówi jak o świecie: „…cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — i rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Wyprowadza się z niego ostrym rozgraniczeniem: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — „na jego twarzy został tylko blady uśmiech, jakby smutek sprzed chwili był jedynie mgnieniem.” ([[nucenie|Nucenie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Zna część historii Gregora i warunki umowy Don. To nie wystarcza, by przyjąć znajomość dwunastu życiorysów."
+    pewnosc_poprzedniego: 90
+    pewnosc: 55
+    poprzednio: |
+      Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego” — zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. W etapie 3-7 ta wiedza wychodzi poza Grzeszników: o [[dante|Dantem]] mówi „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby”. Najpewniej więc zna przeszłość całej dwunastki, choć o każdym mówi tylko wtedy, gdy mu się to przyda ([[inwazja-siegfrieda|Siegfried]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Nie znamy warunków używania zdrobnienia. Charon i przewodnik inaczej pamiętają melodię."
+    poprzednio: |
+      **[[charon|Charon]].** Mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać. Do końca Canto II jest jedyną osobą, która tak się do niego zwraca — aż na pokładzie [[na-pokladzie-mephistophelesa|Mephistophelesa]] [[rodion|Rodion]] rzuca zuchwale: „No i jak, Werg? Misja się udała, to chyba wreszcie należy nam się soczysty stek z polędwicy najwyższej klasy?” — a po zgodzie na wybór knajpy dodaje: „No, teraz gadamy, Werg.” Przewodnik, który trzyma Grzeszników zasadami i wzrokiem, pozwala na to jedno zdrobnienie tylko wtedy, gdy sam jest w dobrym humorze.
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Przeprosiny padają w tej samej scenie, w której egzekwuje dyscyplinę od Don."
+    poprzednio: |
+      Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on, „bez dyskusji”. Najczęściej nie musi nawet mówić: Grzeszników ucisza jedno jego „czerwone spojrzenie”. Nie słyszy Dantego, bo od jego zegarowej głowy dochodzi go tylko tykanie. Porozumiewa się z nim gestami albo przez [[faust|Faust]]. Zna okolicę, drogę i cel podróży, ale mówi o nich tylko tyle, ile uzna za potrzebne. Mówi też o sprawach, o których nikt inny nie wspomina: „Tego nurtu nie da się zatrzymać” i „…czasu, który da się cofnąć”.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Rozdzielono dostęp do pytania i decyzję o odpowiedzi."
+    poprzednio: |
+      **[[faust|Faust]].** Jego jedyne ucho na słowa Dantego. Gdy Faust zaczyna objaśniać za dużo, ucina: „na to wyjaśnienie nie pora”.
   - data: "2026-11-27 21:00"
     fragment: Portret
     zmiana: W autobusie mężczyzna o czerwonych oczach sam podaje imię — Vergilius. Karta przyjmuje je jako tytuł, a dotychczasowe określenia zostają jako pseudonimy.
@@ -30,7 +57,7 @@ Przewodnik wyprawy [[limbus-company|Limbus Company]]. [[gniazdo-rozpusty|Don Qui
 }}
 
 {{opracowanie
-Mówi krótko i rozkazami. Nie prosi o zgodę i nie tłumaczy się z decyzji. O tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on, „bez dyskusji”. Najczęściej nie musi nawet mówić: Grzeszników ucisza jedno jego „czerwone spojrzenie”. Nie słyszy Dantego, bo od jego zegarowej głowy dochodzi go tylko tykanie. Porozumiewa się z nim gestami albo przez [[faust|Faust]]. Zna okolicę, drogę i cel podróży, ale mówi o nich tylko tyle, ile uzna za potrzebne. Mówi też o sprawach, o których nikt inny nie wspomina: „Tego nurtu nie da się zatrzymać” i „…czasu, który da się cofnąć”.
+Najczęściej wydaje krótkie rozkazy. Przy Charon potrafi się zatrzymać, [[rachunek-za-awanture|przeprosić]] i obiecać jej cukierka. O tym, „dokąd jedziemy i jak torujemy drogę”, decyduje on, „bez dyskusji”. Czasem nie musi nawet mówić: Grzeszników ucisza jedno jego „czerwone spojrzenie”. Nie słyszy Dantego, bo od jego zegarowej głowy dochodzi go tylko tykanie. Porozumiewa się z nim gestami albo przez [[faust|Faust]]. Zna okolicę, drogę i cel podróży, ale mówi o nich tylko tyle, ile uzna za potrzebne. Mówi też o sprawach, o których nikt inny nie wspomina: „Tego nurtu nie da się zatrzymać” i „…czasu, który da się cofnąć”.
 }}
 
 ## Podróż
@@ -91,8 +118,8 @@ Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów
 Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
-{{model pewnosc=90 pytanie="Czy Vergilius zna przeszłość Grzeszników?"
-Vergilius nie chce rozpowiadać „cudzych wspomnień” i mówi Gregorowi: „Dobrze wiesz dlaczego” — zna więc przeszłość Gregora i wie, że łączy go coś z ludźmi za oknem. W etapie 3-7 ta wiedza wychodzi poza Grzeszników: o [[dante|Dantem]] mówi „teraz pan tego nie pamięta, ale może i pan był kiedyś… kimś w rodzaju grubej ryby”. Najpewniej więc zna przeszłość całej dwunastki, choć o każdym mówi tylko wtedy, gdy mu się to przyda ([[inwazja-siegfrieda|Siegfried]]).
+{{model pewnosc=55 pytanie="Czy Vergilius z góry zna związek każdego Grzesznika z trasą?"
+Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce.
 }}
 
 {{opracowanie
@@ -124,7 +151,7 @@ Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sony�
 ### Canto III
 
 {{opracowanie
-Wyprawę otwiera zwierzeniem: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” O nuceniu [[charon|Charon]] mówi jak o świecie: „…cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — i rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Wyprowadza się z niego ostrym rozgraniczeniem: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — „na jego twarzy został tylko blady uśmiech, jakby smutek sprzed chwili był jedynie mgnieniem.” ([[nucenie|Nucenie]]).
+W [[nucenie|drodze do K Corp.]] mówi, że [[charon|Charon]] utknęła w długim tunelu. To Dante porównuje jej los i los przewodnika z własnym zapomnianym życiem. Nie wypowiada tej myśli na głos. Vergilius sam urywa rozmowę: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” [[szaszlyki-na-pokladzie|W drodze powrotnej]] Dante patrzy na Sinclaira i pyta o tunel. Vergilius milczy, a odpowiada Rodion.
 }}
 {{opracowanie
 W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”) potwierdza cel: „Jedziemy do Gniazdo K Corp.” — i poucza firmowe zaplecze: „Przejdziemy bez wiz, na podstawie zwolnienia.”, „Za Limbus Company stoją udziałowcy z najróżniejszych branż.”, a „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[kontrola|Kontrola]]). Przed punktem kontrolnym grozi „porzućcie wszelką nadzieję”, a na nim — pierwszy raz od Prologu — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante. Gdyby ktoś tutaj zrobił coś nieprzewidzianego… Trudno byłoby panu, Dante, wziąć całą odpowiedzialność na siebie.” Na notatkowe pytanie Dantego, czy ten pochodzi z Gniazda czy z Zaułków, odpowiada milczeniem ([[gniazda|Gniazda]]).
@@ -191,11 +218,11 @@ Udziela szczegółowej odpowiedzi na pytanie o własność Gałęzi. Kiedy Faust
 }}
 
 {{opracowanie
-**[[faust|Faust]].** Jego jedyne ucho na słowa Dantego. Gdy Faust zaczyna objaśniać za dużo, ucina: „na to wyjaśnienie nie pora”.
+**[[faust|Faust]].** Po [[pamiatka-po-dwoch-osobach|powrocie z filii]] przekazuje mu zarzut Dantego, że przemilczał obecność konkurencji. Gdy później [[pierwszy-znalazca|przekłada pytanie o Gałęzie]], Vergilius odpowiada wykładem o drzewach. Słyszy pytanie dzięki Faust. Za unik odpowiada sam.
 }}
 
 {{opracowanie
-**[[charon|Charon]].** Mówi do niego poufale Werg. To on wyznacza jej kierunek i on mówi, kiedy ma ruszać, a kiedy zaczekać. Do końca Canto II jest jedyną osobą, która tak się do niego zwraca — aż na pokładzie [[na-pokladzie-mephistophelesa|Mephistophelesa]] [[rodion|Rodion]] rzuca zuchwale: „No i jak, Werg? Misja się udała, to chyba wreszcie należy nam się soczysty stek z polędwicy najwyższej klasy?” — a po zgodzie na wybór knajpy dodaje: „No, teraz gadamy, Werg.” Przewodnik, który trzyma Grzeszników zasadami i wzrokiem, pozwala na to jedno zdrobnienie tylko wtedy, gdy sam jest w dobrym humorze.
+**[[charon|Charon]].** „Werg” mówi do niego także [[na-pokladzie-mephistophelesa|Rodion]]. Różnicę lepiej słychać, kiedy Charon [[nucenie|nuci]]. Vergilius kojarzy tę melodię z jej smutkiem. Charon nie pamięta, żeby wtedy śpiewała. To o niej opowiada Dantemu obrazem długiego tunelu, po czym sam urywa zwierzenia.
 }}
 
 {{opracowanie

@@ -14,6 +14,31 @@ konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Przy Guido spór schodzi na dalszy plan."
+    poprzednio: |
+      Jedyne, co go powstrzymuje, to zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i ta kłótnia nie gaśnie.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Ostrzeżenie w Gnieździe uzupełnia pierwsze starcie."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** Jego ofiara: zabity za to, że stanął w obronie Kierownika.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Brak podstaw do wyłączności. Zmiana zachowania nie przesądza o zgodzie."
+    poprzednio: |
+      **[[vergilius|Vergilius]].** Jedyny, przed którym się cofa.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Początkowe groźby nie wyczerpują stosunku do Dantego po spotkaniu z Młotami."
+    poprzednio: |
+      **[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą robotę.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Oboje potrafią złapać drugie na słowie."
+    poprzednio: |
+      **[[ishmael|Ishmael]].** Najdłuższa kłótnia w autobusie: ona wytyka mu, że jest „najgłośniejszy” i „prostak z gęby i z charakteru”, on każde jej słowo bierze do siebie.
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Przy izolatce to Sinclair mówi i to jemu zbiera się na wymioty."
     poprzednio: |
@@ -35,7 +60,7 @@ Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwali
 }}
 
 {{opracowanie
-Jedyne, co go powstrzymuje, to zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i ta kłótnia nie gaśnie.
+Potrafi go powstrzymać zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i nawet gdy oboje bronią Dantego przed [[pozoga-2|Guidem]], każde robi to po swojemu.
 }}
 
 ## Akta Grzesznika
@@ -233,19 +258,19 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 ## Relacje
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Najdłuższa kłótnia w autobusie: ona wytyka mu, że jest „najgłośniejszy” i „prostak z gęby i z charakteru”, on każde jej słowo bierze do siebie.
+**[[ishmael|Ishmael]].** Wyłapuje, kiedy jej słowa rozmijają się z zachowaniem. Przy [[code-purple|bramie]] wystarcza uwaga o łapówce, żeby zapytać, czemu tak ją obchodzi coś, co kazała zignorować. Po [[zaginiony-przepis|powrocie do ludzkiej postaci]] sam się wystawia na podobny żart. Ishmael słyszy, że o kurach powiedział „my”.
 }}
 
 {{opracowanie
-**[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą robotę.
+**[[dante|Dante]].** W [[zasada-pierwsza|autobusie]] grozi mu i zabija Sinclaira, który próbuje go powstrzymać. W [[pozoga-2|Calw]] sam występuje przeciw komuś, kto obraża Dantego. Nadal mówi „Zegarowy Łeb”. Sinclair [[odwaga|powołuje się na niego]], kiedy zapewnia Kierownika, że z protezą zamiast głowy byłby tym samym człowiekiem.
 }}
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Jedyny, przed którym się cofa.
+**[[vergilius|Vergilius]].** Pod jego spojrzeniem potrafi urwać awanturę. Przy [[faust-wie-wszystko|kłótni nad mapą]] zamyka oczy, choć już zacisnął dłoń na pałce. Ale kiedy przewodnik zostaje w autobusie [[wycieczka-krajoznawcza|przed filią]], pyta go wprost: „Sam będziesz sobie leżał do góry brzuchem?”.
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** Jego ofiara: zabity za to, że stanął w obronie Kierownika.
+**[[sinclair|Sinclair]].** Zabija go, gdy ten próbuje [[zasada-pierwsza|osłonić Dantego]]. Później sam pada, ledwie usłyszy od Sinclaira: „Co? Panie Heathcliffie, nad panem!” ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
 {{opracowanie

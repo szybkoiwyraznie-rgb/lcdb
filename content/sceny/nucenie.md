@@ -17,6 +17,35 @@ tagi: [canto-iii, k-corp, sinclair, charon]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "O utracie własnej pamięci myśli Dante. Powrót do tunelu nie potwierdza trwałej odmowy przyjaźni."
+    pewnosc_poprzedniego: 55
+    pewnosc: 45
+    poprzednio: |
+      „Ach, dosyć tych osobistych zwierzeń, Dante. Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — pada tuż po wyznaniu o tunelu Charon i „moim własnym życiu, którego nie pamiętam”. Można przyjąć, że przewodnik broni dystansu, bo prowadzi ludzi przez rzeczy, które sam nosi — opowieść nie mówi jednak, czy to zasada, czy pancerz.
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Na powrocie pojawia się trop świąteczny. Rozpoznanie melodii i jej osobiste znaczenie to różne pytania."
+    pewnosc_poprzedniego: 60
+    pewnosc: 50
+    poprzednio: |
+      Vergilius nazywa ją światem: „cichy i bezbarwny… Utknęła w długim, długim tunelu i nie może się z niego wydostać.” Charon sama odpowiada dwoma zdaniami: „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” — choć Vergilius „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.” Najpewniej to melodia z okrutnych wspomnień, które „tlą się jak knot” — śpiewana od tej strony pamięci, której nie ma.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rozróżniono chwilę obserwacji Meursaulta i późniejszy wniosek Dantego."
+    poprzednio: |
+      Przy [[sinclair|Sinclairu]] odbiór zawodzi: „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — od „Od chwili, gdy pan Vergilius wspomniał o K Corp.”, o czym [[meursault|Meursault]] zamilkł „Ponieważ nie było rozkazu.”. [[dante|Dante]] rusza dalej węzłem wszystkich wypraw: „Faust, za każdym razem, kiedy Vergilius mówi, dokąd jedziemy, ktoś z nas reaguje jakoś nerwowo. A kiedy już dojedziemy, okazuje się, że to miejsce rzeczywiście jest jakoś z tą osobą związane.” — „Czy to ma coś wspólnego z tym, dlaczego trafiliśmy do firmy?” [[faust|Faust]] wychwytuje najpierw sam zaimek: „…Mówi pan “my”, jak widzę.” — a potem potwierdza wzorzec bez szczegółów: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.” — „Nie ma jednak potrzeby zaprzeczać…” Posłowie zostaje bez komentarza: Sinclair „zaczął wymiotować na podłogę autobusu”.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W zapisie 114 między wypowiedziami Vergiliusa wraca narracja Dantego."
+    poprzednio: |
+      Twierdzenie, że Charon nie pamięta, Vergilius przyjmuje — ale twarz zdradza mu ciemność „barwa, po którą sięgnąłby bez wahania każdy, kto chciałby oddać kolorem samotność”. I wyznanie: „…Świat, który nuci teraz Charon, jest cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — po czym rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Na końcu odrzuca poufałość: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]; [[charon|Charon]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Znajome brzmienie nie dowodzi odzyskania wspomnienia. Charon odpowiada na uwagę o smutku."
+    poprzednio: |
+      Zachód słońca, autobus na wybojach i nucenie [[charon|Charon]]: „Melodia wydawała mi się skądś znajoma i nim się spostrzegłem, nuciłem ją w duchu razem z nią.” — [[dante|Dante]] podchwytuje melodię nieświadomie, jakby śpiewała go w nim pamięć, której nie ma. [[vergilius|Vergilius]] prawdziwy przedmiot krzywd nazywa od razu: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” A na pytanie o dobry humor pada odpowiedź, która wraca w całej kronice jak refren: „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.”
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
     zmiana: "Wjazd do Calw i Wigilia wyjaśniają, dokąd wraca Sinclair."
     pewnosc_poprzedniego: 70
     poprzednio: |
@@ -140,11 +169,11 @@ Dopiero wtedy w autobusie zrobiło się cicho.
 {{opracowanie
 ### Nucenie
 
-Zachód słońca, autobus na wybojach i nucenie [[charon|Charon]]: „Melodia wydawała mi się skądś znajoma i nim się spostrzegłem, nuciłem ją w duchu razem z nią.” — [[dante|Dante]] podchwytuje melodię nieświadomie, jakby śpiewała go w nim pamięć, której nie ma. [[vergilius|Vergilius]] prawdziwy przedmiot krzywd nazywa od razu: „Najpiękniejsza muzyka rodzi się z tego, co na świecie złamane. Ironiczne prawo.” — „Tyle że to nie im dane jest w pełni zasmakować własnej pieśni… Jakże to niesprawiedliwe.” A na pytanie o dobry humor pada odpowiedź, która wraca w całej kronice jak refren: „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.”
+[[dante|Dante]] nuci w duchu razem z [[charon|Charon]]. Melodia wydaje mu się znajoma. [[vergilius|Vergilius]] pamięta nawet, kiedy ją słyszał, choć sam zaznacza: „Wydawało mi się”. Kojarzy ją ze smutkiem. Charon odpowiada, że nie pamięta, i zaraz dodaje, że śpiewa tylko wtedy, kiedy jest wesoła.
 }}
 
 {{opracowanie
-Twierdzenie, że Charon nie pamięta, Vergilius przyjmuje — ale twarz zdradza mu ciemność „barwa, po którą sięgnąłby bez wahania każdy, kto chciałby oddać kolorem samotność”. I wyznanie: „…Świat, który nuci teraz Charon, jest cichy i bezbarwny. Utknęła w długim, długim tunelu i nie może się z niego wydostać.” — po czym rzuca most między dwie luki pamięci: „Tak jak gdzieś istnieje moje własne życie, którego nie pamiętam, tak i Charon, i Vergilius musieli mieć swoje okrutne wspomnienia, tlące się jak knot.” Na końcu odrzuca poufałość: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]; [[charon|Charon]]).
+O długim tunelu mówi Vergilius. O [[utracona-pamiec-dantego|życiu, którego nie pamięta]], myśli Dante. Z własnej luki w pamięci próbuje sobie wyobrazić, co mogą pamiętać tamci dwoje. Nawet samotność w oczach przewodnika widzi tylko przez mgnienie. Zaraz tłumaczy ją sobie światłem zachodzącego słońca.
 }}
 
 {{opracowanie
@@ -152,7 +181,7 @@ Grzesznicy świętują pierwszą Złotą Gałąź, a cel nowej wyprawy pada kró
 }}
 
 {{opracowanie
-Przy [[sinclair|Sinclairu]] odbiór zawodzi: „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — od „Od chwili, gdy pan Vergilius wspomniał o K Corp.”, o czym [[meursault|Meursault]] zamilkł „Ponieważ nie było rozkazu.”. [[dante|Dante]] rusza dalej węzłem wszystkich wypraw: „Faust, za każdym razem, kiedy Vergilius mówi, dokąd jedziemy, ktoś z nas reaguje jakoś nerwowo. A kiedy już dojedziemy, okazuje się, że to miejsce rzeczywiście jest jakoś z tą osobą związane.” — „Czy to ma coś wspólnego z tym, dlaczego trafiliśmy do firmy?” [[faust|Faust]] wychwytuje najpierw sam zaimek: „…Mówi pan “my”, jak widzę.” — a potem potwierdza wzorzec bez szczegółów: „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników.” — „Nie ma jednak potrzeby zaprzeczać…” Posłowie zostaje bez komentarza: Sinclair „zaczął wymiotować na podłogę autobusu”.
+[[meursault|Meursault]] od chwili, gdy pada nazwa K Corp., widzi, że [[sinclair|Sinclair]] blednie i drży. Milczy, bo nie dostał rozkazu. Kierownik dostrzega wreszcie coś, co łączy ten wyjazd z poprzednimi. Za każdym razem któreś z nich reaguje na samą nazwę miejsca. Zanim [[faust|Faust]] potwierdzi związek tras z losami Grzeszników, zwraca mu uwagę na jedno słowo: „…Mówi pan »my«, jak widzę.”
 }}
 
 ## Nawiązania literackie i kulturowe
@@ -165,10 +194,10 @@ Przy [[sinclair|Sinclairu]] odbiór zawodzi: „Zbladł. Obserwuje się też hip
 Dla reszty załogi K Corp. to kolejny przystanek. Dla [[sinclair|Sinclaira]] to powrót do [[calw|Calw]]. Na [[wjazd-do-calw|nazwę miasteczka]] reaguje podobnie. Dopiero [[wigilia|wspomnienie rodzinnego domu]] pozwala zrozumieć, dlaczego sama zapowiedź podróży tak nim wstrząsa.
 }}
 
-{{model pewnosc=60 pytanie="Czym jest pieśń, którą nuci Charon?"
-Vergilius nazywa ją światem: „cichy i bezbarwny… Utknęła w długim, długim tunelu i nie może się z niego wydostać.” Charon sama odpowiada dwoma zdaniami: „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” — choć Vergilius „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.” Najpewniej to melodia z okrutnych wspomnień, które „tlą się jak knot” — śpiewana od tej strony pamięci, której nie ma.
+{{model pewnosc=50 pytanie="Czy Charon już w drodze do Gniazda nuci świąteczną piosenkę?"
+[[szaszlyki-na-pokladzie|W drodze powrotnej]] Dante znów słyszy znajomą melodię. Tym razem wydaje mu się, że ją rozpoznaje, a Gregor zaczyna rozmowę o Bożym Narodzeniu. Być może Charon już w drodze do Gniazda nuciła tę samą świąteczną piosenkę. Dante nie podaje tytułu. Równie dobrze mógł rozpoznać dopiero drugą melodię.
 }}
 
-{{model pewnosc=55 pytanie="Dlaczego Vergilius odmawia przyjaźni?"
-„Ach, dosyć tych osobistych zwierzeń, Dante. Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” — pada tuż po wyznaniu o tunelu Charon i „moim własnym życiu, którego nie pamiętam”. Można przyjąć, że przewodnik broni dystansu, bo prowadzi ludzi przez rzeczy, które sam nosi — opowieść nie mówi jednak, czy to zasada, czy pancerz.
+{{model pewnosc=45 pytanie="Dlaczego Vergilius urywa zwierzenia o Charon?"
+[[slowko-na-stronie|Przed filią]] sam bierze Dantego na stronę. Mówi nawet, że może tylko z nim da się normalnie porozmawiać. Wtedy jednak ostrzegał go przed Fikserami. Teraz zaczął mówić o Charon i sam sobie przerwał. Może łatwiej mu dopuścić Kierownika do spraw służbowych niż do własnych zmartwień. Możliwe też, że nie chce mówić za Charon, skoro inaczej zapamiętali tę piosenkę.
 }}

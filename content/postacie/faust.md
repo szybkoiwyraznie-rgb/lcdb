@@ -15,6 +15,21 @@ pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefal
 tagi: [kontrakt, gwiazda]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Nie każdy brak odpowiedzi świadczy o zatajonej wiedzy."
+    poprzednio: |
+      Pierwsza osoba, która wysiada z [[mephistopheles|autobusu]], i ta, która zawsze wie więcej, niż mówi. Mówi o sobie w rodzaju żeńskim, z chłodną uprzejmością, zwraca się do Dantego per „pan”, a o sobie samej lubi mówić w trzeciej osobie: „Dla Faust nic nie jest trudem”. O sobie mówi: „Geniusz, jakiego spotyka się może raz w życiu” — i akta przyznają, że „nie ma w tym przesady”. To ona zbudowała silnik Mephistophelesa i nazywa autobus swoim „opus magnum”.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "W obu scenach pośredniczy, ale nie zawsze tak samo."
+    poprzednio: |
+      **[[vergilius|Vergilius]].** Jedyna, przez którą Vergilius słyszy Dantego — i jedyna, która może zdecydować, czego nie usłyszy.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Granica objaśnień nie pokrywa się z granicą współpracy."
+    poprzednio: |
+      **[[dante|Dante]].** Prowadzi go od pierwszej chwili, ale nigdy nie mówi wszystkiego. Odpowiada tylko na pytania, czasem na takie, których Dante nie zadał na głos. Wie o nim więcej niż on sam: o gwiazdach „na pańskim niebie” i o drzwiach, o których mówi: „Ale widzi je tylko pan”.
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
     poprzednio: |
@@ -32,7 +47,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Pierwsza osoba, która wysiada z [[mephistopheles|autobusu]], i ta, która zawsze wie więcej, niż mówi. Mówi o sobie w rodzaju żeńskim, z chłodną uprzejmością, zwraca się do Dantego per „pan”, a o sobie samej lubi mówić w trzeciej osobie: „Dla Faust nic nie jest trudem”. O sobie mówi: „Geniusz, jakiego spotyka się może raz w życiu” — i akta przyznają, że „nie ma w tym przesady”. To ona zbudowała silnik Mephistophelesa i nazywa autobus swoim „opus magnum”.
+Pierwsza wysiada z [[mephistopheles|autobusu]]. Często sama decyduje, ile powie Dantemu. Mówi o sobie w rodzaju żeńskim, z chłodną uprzejmością, zwraca się do Dantego per „pan”, a o sobie samej lubi mówić w trzeciej osobie: „Dla Faust nic nie jest trudem”. O sobie mówi: „Geniusz, jakiego spotyka się może raz w życiu” — i akta przyznają, że „nie ma w tym przesady”. To ona zbudowała silnik Mephistophelesa i nazywa autobus swoim „opus magnum”.
 }}
 
 {{opracowanie
@@ -269,11 +284,11 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Prowadzi go od pierwszej chwili, ale nigdy nie mówi wszystkiego. Odpowiada tylko na pytania, czasem na takie, których Dante nie zadał na głos. Wie o nim więcej niż on sam: o gwiazdach „na pańskim niebie” i o drzwiach, o których mówi: „Ale widzi je tylko pan”.
+**[[dante|Dante]].** Przy [[jedne-drzwi|Tylnych Drzwiach]] radzi mu nie interesować się tym, co leży dalej. Kiedy w głębi Korytarza ginie z oczu Heathcliff, sama [[piate-drzwi-po-lewej|prosi Dantego o rękę]]. Wie, którędy biec, ale wprost przyznaje, że sama nie zdąży go wyciągnąć. Dante ma trzymać klamkę i ciągnąć.
 }}
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Jedyna, przez którą Vergilius słyszy Dantego — i jedyna, która może zdecydować, czego nie usłyszy.
+**[[vergilius|Vergilius]].** Na [[kierownik-i-przewodnik|protest Dantego]] odpowiada przewodnikowi: „Nic szczególnego”. Kiedy jednak Vergilius każe wszystkim siedzieć cicho, to Faust [[pierwszy-znalazca|upomina się o głos]] dla Kierownika. Dopiero potem przekłada jego pytanie o przeznaczenie Gałęzi.
 }}
 
 {{opracowanie

@@ -14,6 +14,11 @@ tagi: [czas]
 konteksty: [boska-komedia]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Piosenka Charon"
+    zmiana: "Po pytaniu Dantego nie słychać przekładu. Nie wiemy, czy przewodnik zna treść pytania."
+    poprzednio: |
+      W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej to [[dante|Dante]] podejmuje rozmowę o tunelu. Przewodnik słucha i tym razem nie przypomina mu, gdzie kończą się obowiązki Kierownika ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+  - data: "2026-12-12 23:59"
     fragment: Barwny Fikser
     zmiana: Don Quixote używa tytułu wprost. Dante zastrzega niepewność przy opisie hierarchii, nie przytaczając zasad nadawania barw.
     pewnosc_poprzedniego: 95
@@ -126,7 +131,7 @@ W tym momencie jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwy
 ## Piosenka Charon
 
 {{opracowanie
-W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej to [[dante|Dante]] podejmuje rozmowę o tunelu. Przewodnik słucha i tym razem nie przypomina mu, gdzie kończą się obowiązki Kierownika ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+W drodze do Gniazda [[vergilius|Vergilius]] pamięta tę samą piosenkę co [[charon|Charon]], ale inaczej pamięta nastrój, w jakim ją nuciła. Kiedy mówi Dantemu o tunelu, w którym utknęła, sam urywa zwierzenia. W drodze powrotnej [[dante|Dante]] patrzy na Sinclaira i sam pyta o tunel. Przewodnik milczy. To Rodion odpowiada na pytanie, a nikt nie przekłada go Vergiliusowi ([[nucenie|Nucenie]]; [[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
 }}
 
 {{model pewnosc=55 pytanie="Czy Vergilius milknie, bo sam pamięta smutek, którego Charon już nie pamięta?"

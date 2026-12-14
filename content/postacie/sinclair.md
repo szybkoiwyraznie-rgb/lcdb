@@ -14,6 +14,16 @@ konteksty: [demian, sublimacja-psychologia]
 tagi: [grzesznicy, mapa]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Troska działa w obie strony. Pytanie w Calw pada przed walką."
+    poprzednio: |
+      **[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Od pierwszej śmierci do ostrzeżenia w 4-6. Nie ma deklaracji przebaczenia."
+    poprzednio: |
+      **[[heathcliff|Heathcliff]].** Zabił go za obronę Kierownika.
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Blady uśmiech należy do Yuri. Narracja nie wiąże mdłości Sinclaira z widokiem korpusu."
     poprzednio: |
@@ -297,15 +307,19 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 ## Relacje
 
 {{opracowanie
+**[[don-quixote|Don Quixote]].** Po tym, jak [[pozoga-2|powala go i bije]], Sinclair płacze i zaczyna opowiadać o domu. Nie mówi, co myśli o jej sposobie przywracania przytomności. Za to na zaproszenie do [[selerze-otworz-sie|następnej partii szachów]] ma gotową odpowiedź. Nie zagra, bo gdy Don przegrywa, prosi Yi Sanga o podpowiedzi. Yi Sang twierdzi, że sam nie mógł się powstrzymać.
+}}
+
+{{opracowanie
 **[[demian-uczen|Demian]].** W szkole wstydził się opowiedzieć mu o Kromer. W filii wystarcza początek zdania o strachu, żeby [[przybycie-demiana|Sinclair sam je dokończył]].
 }}
 
 {{opracowanie
-**[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
+**[[dante|Dante]].** W [[zasada-pierwsza|autobusie]] prosi, żeby oszczędzić Kierownikowi bólu. Ginie za to i Dante znów musi cofnąć zegar. W [[odwaga|Calw]] Sinclair z góry przeprasza za to, ile razy może zginąć. Pyta, czy Dante wytrzyma. W odpowiedzi słyszy pytanie o własny strach, takie samo, jakie zadał mu kiedyś przyjaciel.
 }}
 
 {{opracowanie
-**[[heathcliff|Heathcliff]].** Zabił go za obronę Kierownika.
+**[[heathcliff|Heathcliff]].** W [[zasada-pierwsza|autobusie]] ginie z jego ręki. W [[odwaga|Calw]] przyznaje mu rację w sprawie człowieczeństwa Dantego i po raz pierwszy w tej rozmowie odnosi tę myśl do własnej rodziny. W [[niebieskawa-ciecz|Gnieździe]] dostrzega zagrożenie nad głową Heathcliffa i woła do niego. Ostrzeżenie przychodzi za późno.
 }}
 
 {{opracowanie

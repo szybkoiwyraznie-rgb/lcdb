@@ -14,6 +14,28 @@ konteksty: [moby-dick]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Rozdzielono wiedzę o Skrzydle i doświadczenie ze statku bez oceniania reszty grupy."
+    poprzednio: |
+      Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Odróżniono docinki o pracy od niechęci do osoby. Później Ishmael sama proponuje pomoc."
+    pewnosc_poprzedniego: 55
+    pewnosc: 55
+    poprzednio: |
+      Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o Upadłym Skrzydle, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Obietnica pomocy przeczy stałej wrogości. Nie widzimy samej lekcji."
+    poprzednio: |
+      **[[yuri|Yuri]].** Od pierwszej chwili wroga, choć Yuri niczym jej nie zawiniła.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Nie zawsze ona zaczyna. Wobec Guido oboje stają po stronie Dantego."
+    poprzednio: |
+      **[[heathcliff|Heathcliff]].** Kłócą się od pierwszego dnia; to ona zaczyna, on nie umie odpuścić.
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
     poprzednio: |
@@ -40,7 +62,7 @@ Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sc
 }}
 
 {{opracowanie
-Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
+W autobusie objaśnia, co wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. O morzu mówi z własnego doświadczenia. Pamięta nawet [[dwie-druzyny|smak konserw]], którymi żywiła się na statku. Akta stawiają ją za wzór rozsądku, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
 }}
 
 ## Akta Grzesznika
@@ -95,8 +117,8 @@ Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], dopytuje: „C
 Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa Upadłym Skrzydłem — „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). Wymienia trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na zachwyt Don Quixote nad Fikserami wzdycha: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”, a na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=55 pytanie="Dlaczego Ishmael od początku jest wroga wobec Yuri?"
-Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o Upadłym Skrzydle, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
+{{model pewnosc=55 pytanie="Co tak drażni Ishmael, kiedy wypytuje Yuri o kontrakt?"
+Na pytanie Gregora, co jej się nie podoba, odpowiada, że wszystko. Wypytuje o warunki kontraktu i powrót do ruin, choć to [[yuri|Yuri]] musi się z nich tłumaczyć. Bardziej niż sama przewodniczka może ją drażnić to, za jaką obietnicę Fikserka wraca do miejsca, z którego ledwie uszła. Późniejsza troska o pamiątkę po Ayi pasuje do takiej lektury, ale Ishmael sama nie wyjaśnia zmiany tonu.
 }}
 
 {{opracowanie
@@ -271,7 +293,7 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 ## Relacje
 
 {{opracowanie
-**[[heathcliff|Heathcliff]].** Kłócą się od pierwszego dnia; to ona zaczyna, on nie umie odpuścić.
+**[[heathcliff|Heathcliff]].** Przy [[code-purple|kontroli]] radzi nie zwracać uwagi na zamieszanie. Kiedy Heathcliff wspomina o łapówce, sama pyta: „…Drwisz ze mnie?”. W [[pozoga-2|Calw]] oboje słyszą, jak Guido mówi o głowie heretyka. Tym razem to Dante żartuje, a żadne z nich się nie śmieje. Ishmael tłumaczy Kierownikowi, że Guido odmawia mu człowieczeństwa. Heathcliff odpowiada wprost Guidowi.
 }}
 
 {{opracowanie
@@ -283,7 +305,7 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Od pierwszej chwili wroga, choć Yuri niczym jej nie zawiniła.
+**[[yuri|Yuri]].** Wypomina jej, że dla kontraktu zdecydowała się [[pierwszy-loch|wrócić do ruin]]. Kiedy z torby Yuri wypada maska po Ayi, Ishmael zauważa źle zawiązany węzeł. [[wojna-sie-skonczyla|Obiecuje lekcję]] po powrocie do autobusu.
 }}
 
 {{opracowanie

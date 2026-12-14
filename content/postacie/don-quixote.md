@@ -12,6 +12,18 @@ pojecia: [fikserzy]
 watki: [kim-sa-przybysze-z-autobusu]
 konteksty: [don-kichot]
 tagi: [grzesznicy, fikserzy]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Pierwowzór"
+    zmiana: "Don sama wskazuje źródło pomysłu. Nie pada twierdzenie o leczeniu."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Mówi o tym jak o sprawdzonej praktyce „dawnych druhów”, ale scena nie mówi, skąd ją zna ani czy to wspomnienie z jej własnej historii, czy element jej rycerskiej legendy. [[ishmael|Ishmael]] odpowiada ironią („Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”), której nikt nie rozwija — więc opowieść zostawia zarówno metodę, jak i jej źródło bez wyjaśnienia ([[vergilius|Vergilius]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Oddzielono spotkania w autobusie od historii Zwei."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
 utworzono: 2026-11-27
 ---
 
@@ -208,7 +220,7 @@ Za [[gregor|Gregorem]] chowa się przed perspektywą jedzenia specjałów Ryōsh
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+**[[sinclair|Sinclair]].** W [[pozoga-2|Calw]] próbuje go otrzeźwić pięściami. Przeprasza i opowiada, że jej dawni druhowie robili z nią to samo. Później proponuje mu [[selerze-otworz-sie|kolejną partię szachów]]. Z jego odmowy dowiadujemy się, jak wyglądają ich wieczory w autobusie. W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
 }}
 
 ## Pierwowzór
@@ -225,6 +237,6 @@ Don Quixote to imię [[don-kichot|Don Kichota]], szlachcica, który naczytawszy 
 W [[pozoga-2|Pożodze 2]] ratuje Sinclaira przed nim samym, i to w sposób, którego nikt się nie spodziewał: gdy chłopiec dźga włócznią zwłoki i mówi „Ja… wszystkich… pozabijam…”, Don Quixote powala go i „zaczęła okładać pięściami twarz leżącego”. [[ryoshu|Ryōshū]] kwituje to „szczenięcymi przepychankami”, a ona tłumaczy się własnym doświadczeniem: „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy”, a „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — Sinclair wraca do zmysłów ([[calw|Calw]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy Don Quixote naprawdę wierzy, że bicie po twarzy leczy?"
-Mówi o tym jak o sprawdzonej praktyce „dawnych druhów”, ale scena nie mówi, skąd ją zna ani czy to wspomnienie z jej własnej historii, czy element jej rycerskiej legendy. [[ishmael|Ishmael]] odpowiada ironią („Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”), której nikt nie rozwija — więc opowieść zostawia zarówno metodę, jak i jej źródło bez wyjaśnienia ([[vergilius|Vergilius]]).
+{{opracowanie
+Don pamięta siebie po drugiej stronie takiej interwencji. O dawnych druhach opowiada dopiero wtedy, gdy przestaje bić Sinclaira i prosi go o wybaczenie. Jej „Bywa, zdaje się” zostawia więcej miejsca na wątpliwość niż wcześniejsza zapowiedź prostego sposobu na otrzeźwienie.
 }}

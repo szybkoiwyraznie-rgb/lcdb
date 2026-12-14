@@ -15,6 +15,16 @@ konteksty: [lustro-yi-sanga]
 tagi: [autobus]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Rozmowy z Kierownikiem mają też inne tematy."
+    poprzednio: |
+      **[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Wyznanie o autobusie nie wyczerpuje jego osobistych wypowiedzi."
+    poprzednio: |
+      Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Drugi to czas i zegar Dantego, który „nie zna spoczynku”. O sobie powiedział dotąd jedno osobiste zdanie: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]).
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
     poprzednio: |
@@ -36,7 +46,7 @@ Przybysz z [[mephistopheles|autobusu]], który mówi zdaniami brzmiącymi jak ur
 }}
 
 {{opracowanie
-Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Drugi to czas i zegar Dantego, który „nie zna spoczynku”. O sobie powiedział dotąd jedno osobiste zdanie: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]).
+Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Drugi to czas i zegar Dantego, który „nie zna spoczynku”. O własnym miejscu wśród Grzeszników mówi: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]).
 }}
 
 ## Akta Grzesznika
@@ -202,7 +212,15 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
+**[[sinclair|Sinclair]] i [[don-quixote|Don Quixote]].** Przy [[dwie-druzyny|podziale na drużyny]] Yi Sang pozwala innym zdecydować, gdzie trafi. Przy cudzej [[selerze-otworz-sie|szachownicy]] nie umie już stać z boku. Tłumaczy Sinclairowi, że nie mógł bezczynnie patrzeć na tak fatalne ruchy. „T-to jeszcze gorzej!”
+}}
+
+{{opracowanie
+**[[gubo|Gubo]].** „Gubo… przyjacielu mój. Taką drogę wybrałeś?” [[prezent-dla-syna|Odpowiedź]] jest równie krótka jak pytanie. Gubo nie wypiera się wyboru. Dodaje, że dróg zostało niewiele. Nie mówi, skąd się znają.
+}}
+
+{{opracowanie
+**[[dante|Dante]].** Yi Sang często wraca w rozmowach z nim do czasu i pamięci: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
 }}
 
 {{opracowanie

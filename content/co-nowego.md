@@ -1,3 +1,7 @@
+## 2026-12-12 — Kto podpowiada przy szachownicy?
+
+[[sinclair|Sinclair]] odmawia [[don-quixote|Don Quixote]] kolejnej partii. [[yi-sang|Yi Sang]] próbuje ją bronić i tylko pogarsza sprawę. Wcześniej, przy [[dwie-druzyny|wyborze kucharza]], sam wolał zostawić decyzję innym.
+
 ## 2026-12-12 — Co zobaczyli na nadgarstku Rodion?
 
 Załodze [[rola-szefa|pokazała róg naklejki]]. Przeciwnikowi wystarczył [[va-banque|jeden gest]]. Dopiero w windzie Rodion pyta swoich, czy oni też dali się nabrać. Później w Zaułkach [[gdzies-w-zauolkach|Sonya tłumaczy Hermann]], w czym sam się pomylił.

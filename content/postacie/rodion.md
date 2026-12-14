@@ -219,6 +219,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 ## Relacje
 
 {{opracowanie
+**[[gregor|Gregor]].** „Greg, za blisko się ze sobą trzymaliśmy. Dzisiaj postawmy między nami mur.” Tym murem jest [[dwie-druzyny|wybór kucharza]]. Rodion już się opowiedziała za Ryōshū i próbuje jeszcze przeciągnąć na jej stronę Ishmael. W [[smrod-z-podziemi|filii]] trudniej jej było wyczuć granicę żartu. Słyszała, że Gregor nie chce oglądać martwego robaka, a i tak mu go pokazała.
+}}
+
+{{opracowanie
 **[[sinclair|Sinclair]].** Woła na niego „młody”.
 }}
 

@@ -15,6 +15,16 @@ tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "W Gnieździe to rozpoznanie Dantego jest dla Faust podstawą odpowiedzi."
+    poprzednio: |
+      **[[faust|Faust]].** Pierwsza nazwała go Dantem i prowadzi go przez wszystko, czego nie rozumie: kontrakt, Lustro, cofanie zegara, Enkefalinę. Odpowiada mu, czasem nawet na myśli, ale nigdy nie mówi wszystkiego.
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Pierwszy zwrot po imieniu nie oznacza nadania imienia."
+    poprzednio: |
+      Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Imię **Dante** nadaje mu dopiero [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce wszyscy mówią do niego „Kierowniku”.
+  - data: "2026-12-12 23:59"
     fragment: Portret
     zmiana: W finale Canto III Demian sam odpowiada na pytanie Dantego o słyszenie jego głosu.
     poprzednio: |
@@ -25,7 +35,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Imię **Dante** nadaje mu dopiero [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce wszyscy mówią do niego „Kierowniku”.
+Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Po imieniu **Dante** pierwsza zwraca się do niego [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce Grzesznicy mówią do niego „Kierowniku”.
 }}
 
 {{opracowanie
@@ -308,11 +318,15 @@ Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec 
 ## Relacje
 
 {{opracowanie
+**[[outis|Outis]].** Kiedy kręci głową, [[zasada-pierwsza|Outis bierze to za odmowę]] i staje między nim a przewodnikiem. Dante powstrzymuje ją ruchem ręki i zgadza się cofnąć zegar. W [[znany-bol|Gnieździe]] już wie, ile bólu może go kosztować każda śmierć. Wysłuchuje jej ostrzeżenia i mimo to decyduje się walczyć.
+}}
+
+{{opracowanie
 **[[demian-uczen|Demian]].** Kierownik nie wie, kim jest chłopiec, który powierza mu opiekę nad [[sinclair|Sinclairem]]. Najpierw jednak dziwi się, że rozmawiają bez pomocy Faust.
 }}
 
 {{opracowanie
-**[[faust|Faust]].** Pierwsza nazwała go Dantem i prowadzi go przez wszystko, czego nie rozumie: kontrakt, Lustro, cofanie zegara, Enkefalinę. Odpowiada mu, czasem nawet na myśli, ale nigdy nie mówi wszystkiego.
+**[[faust|Faust]].** W lesie powtarza za nią słowa kontraktu. W [[nucenie|autobusie]] sam dostrzega, że cele podróży mają coś wspólnego z przeszłością kolejnych pasażerów. Faust potwierdza związek, ale nie wyjaśnia doboru załogi. Za to w [[znany-bol|Gnieździe]] to ona powołuje się na jego rozpoznanie Anomalii. Dante wie, z czym mają do czynienia, choć nie umie wyjaśnić, skąd to wie.
 }}
 
 {{opracowanie

@@ -1,6 +1,6 @@
 # Roadmapa Pętli Jakości — druga runda po 4-6
 
-**Wznowienie: etap III, relacje 45 postaci.** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
+**Wznowienie: IIIb, dalsza lektura podróży i relacji 45 postaci.** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
 
 Po przerwie przeczytaj [instrukcję](../../AGENTS.md), sprawdź granicę i ostatni zapis poniżej. Zacznij od pierwszej niezakończonej pozycji. Jeśli przybyły sceny, rozdziel ustalenia do 4-6 od nowej dostawy. Nie przeliczaj identyfikatorów starego audytu po zmianie liczby pytań.
 
@@ -25,3 +25,4 @@ Każdą porcję zapisz w dzienniku: zakres, audyt, wynik, następny krok. Przy z
 - 2026-12-12 — [IIa: Prolog](../audits/2026-12-12-petla-ii-lektura.md). Następnie IIb (Canto I), IIc (Canto II). H329 dotyczy innego pościgu niż w Prologu. W IIb zacznij od 012, przejdź przez filię D-02 do 052 i sprawdź 054.
 - 2026-12-12 — [IIb: Canto I](../audits/2026-12-12-petla-ii-lektura.md). 31 scen, indeks 301/301. IIc: 055–113, szczególnie wersja Faust o planowanej porażce, kompetencje Before, wejście do kasyna i rezonans. W VI odróżnić komentarze `{{model` bez pewności od pytań indeksu.
 - 2026-12-12 — [IIc: Canto II](../audits/2026-12-12-petla-ii-lektura.md). Zakończono II. [Sieć I–II](../audits/2026-12-12-petla-ii-siec.md) 309/309. Indeks 294/294. W III zacząć od porównania rozdziałów portretów i podróży z relacjami, nie od dopisywania scen. W V przy Jurodiwym oddzielić zlecenie od niepotwierdzonej zapłaty.
+- 2026-12-12 — [IIIa: siedem osi relacji](../audits/2026-12-12-petla-iii-relacje.md). Korekty na 12 kartach postaci, w dwóch scenach i wątku przewodnika. Indeks 292/292. Etap III otwarty: dalsze pary i lista pytań w audycie.

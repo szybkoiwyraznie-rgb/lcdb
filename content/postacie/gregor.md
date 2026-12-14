@@ -15,6 +15,16 @@ konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Obok żartów Rodion widać, kiedy Gregor protestuje i kiedy sam liczy na jej towarzystwo."
+    poprzednio: |
+      **[[rodion|Rodion]].** Nazywa go Gregiem i złotkiem. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Nie trzeba porównywać go z całą załogą, żeby pokazać, jak łagodzi spory."
+    poprzednio: |
+      Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Kolejność nie pozwala przypisać zatrzymania ręki tym słowom."
     poprzednio: |
@@ -88,7 +98,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Zna życie z pracy na zlecenie. W autobusie próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 ## Akta Grzesznika
@@ -338,7 +348,7 @@ Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak poci
 }}
 
 {{opracowanie
-**[[rodion|Rodion]].** Nazywa go Gregiem i złotkiem. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+**[[rodion|Rodion]].** W [[smrod-z-podziemi|filii]] daje jej do zrozumienia, że nie chce mieć pod nosem martwego robala. Na próżno. Jej śmiech cichnie dopiero po jego krzyku. Później sam daje jej znać, kiedy ma dość. Za [[nucenie|siódmym razem]] przerywa opowieść o zwycięskiej karcie i pyta o cel podróży. A gdy Rodion wybiera [[dwie-druzyny|kuchnię Ryōshū]], to Gregor chce wiedzieć, czemu tak łatwo przyszło jej stanąć po przeciwnej stronie.
 }}
 
 {{opracowanie
