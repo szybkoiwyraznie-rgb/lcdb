@@ -3,8 +3,8 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann]
-frakcje: [lobotomy-corporation, g-corp, j-corp]
+postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann, kromer, sinclair]
+frakcje: [lobotomy-corporation, g-corp, j-corp, nagel-und-hammer]
 miejsca: [filie-l-corp, podziemia-kasyna, bar-u-eunbong]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 konteksty: [zlota-galaz]
@@ -175,4 +175,10 @@ Choć odzyskane Gałęzie trafiają do centrali, [[faust|Faust]] właśnie z nim
 
 {{opracowanie
 Według [[vergilius|Vergiliusa]] Gałęzie odkryto niedawno. Własność nie jest jasno uregulowana. W praktyce liczy się [[pierwszy-znalazca|pierwszeństwo odkrycia]]. Jedna zdobycz na terenie Skrzydła nie wyklucza następnej. Gdy Dante pyta o zastosowanie znalezisk, słyszy tylko, jak gałąź wyrasta z pnia.
+}}
+
+## Złota ofiara
+
+{{opracowanie
+Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust mówi, że ktoś zdążył już z nią zarezonować. [[inkwizycja-n-corp|Kromer]] obiecuje swoim ludziom kolejne powroty do życia. Gdy [[przybycie-demiana|Demian]] ją powstrzymuje, wzgórza topnieją i znów widać Gałąź.
 }}

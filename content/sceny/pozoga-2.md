@@ -11,11 +11,18 @@ postacie: [dante, sinclair, heathcliff, gregor, ishmael, rodion, ryoshu, don-qui
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp]
-pojecia: [herezja, dzierzaca]
+pojecia: [herezja, dzierzaca, zegarowa-glowa, cofanie-zegara]
 sekcje_analizy:
   - "Przed walką → Przed walką"
   - "Po walce → Po walce"
 tagi: [canto-iii, calw, kromer, sinclair, guido]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Powrót Guida w filii rozstrzyga pytanie o jego los po starciu na dziedzińcu.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Narrator sam zostawia wątpliwość („naszły mnie wątpliwości, czy naprawdę wyzionął ducha”), a w tym samym zestawieniu Guido występuje jako „wariant 2” — mocniejszy niż w 3-13 — więc postać najpewniej wraca. Opowieść nie potwierdza jednak ani śmierci, ani powrotu, a sekcja „Po walce” mówi tylko o zwłokach, których nikt nie sprawdził ([[guido-wytrwaly|Guido Wytrwały]]).
 utworzono: 2026-12-10
 ---
 
@@ -179,8 +186,8 @@ Rozwiązaniem okazuje się przemoc, nie rozmowa: [[don-quixote|Don Quixote]] pow
 Wyznanie, które kończy scenę, jest najcichsze w całym Canto III. Sinclair mówi, że „z dnia na dzień stracił wszystko”, że Młoty „jeszcze nie występowali pod nazwą Nagel und Hammer” i „zaczęli przybywać do miasteczka jeden po drugim” — a potem: „Do dziś czasem myślę, że może jeszcze się nie obudziłem ze złego snu. Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” Tytuł etapu („Zły sen” należy do 3-19, ale ta scena go zapowiada) przestaje być metaforą: to codzienny poranek człowieka, który stracił dom ([[swieta-noc|Święta noc]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy Guido rzeczywiście zginął w 3-18?"
-Narrator sam zostawia wątpliwość („naszły mnie wątpliwości, czy naprawdę wyzionął ducha”), a w tym samym zestawieniu Guido występuje jako „wariant 2” — mocniejszy niż w 3-13 — więc postać najpewniej wraca. Opowieść nie potwierdza jednak ani śmierci, ani powrotu, a sekcja „Po walce” mówi tylko o zwłokach, których nikt nie sprawdził ([[guido-wytrwaly|Guido Wytrwały]]).
+{{opracowanie
+Dante nie sprawdza, czy Guido pod hełmem jeszcze oddycha. Wątpliwość okazuje się uzasadniona. W [[ostatni-strzal|Ostatnim strzale]] Inkwizytor wraca i chwyta Kierownika za gardło. Dopiero po strzale Saude pada i już się nie porusza.
 }}
 
 {{model pewnosc=40 pytanie="Dlaczego Don Quixote bije Sinclaira, a nie na przykład Ishmael?"

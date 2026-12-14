@@ -83,3 +83,9 @@ Zwykle to inni muszą usłyszeć słowa w tykaniu zegara. W [[bar-u-eunbong|Barz
 {{opracowanie
 [[jedne-drzwi|Faust]] poznaje, kiedy Dante ma jeszcze pytanie, choć na tarczy nie ma oczu ani ust. W drugą stronę jest trudniej. Kiedy Kierownik sam chce okazać frustrację [[punkt-startu|westchnieniem]], z zegara nie wydobywa się powietrze.
 }}
+
+## Ten sam człowiek
+
+{{opracowanie
+Na granicy zegar zostaje [[code-purple|uznany za protezę]]. Dla [[pozoga-2|Guida]] to powód, by odmówić Dantemu człowieczeństwa. [[odwaga|Sinclair]] dochodzi do przeciwnego wniosku. Nawet gdyby Kierownik miał [[protezy|protezę]] zamiast głowy, pozostałby sobą.
+}}

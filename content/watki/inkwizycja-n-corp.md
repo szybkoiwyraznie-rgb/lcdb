@@ -4,12 +4,36 @@ slug: inkwizycja-n-corp
 tytul: Inkwizycja N Corp.
 rodzaj_watku: glowny
 stan: otwarty
-postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer]
-sceny: [droga-do-calw, wjazd-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, uraz-kromer, przybycie-demiana]
+postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer, saude]
+sceny: [wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, ostatni-strzal, korozja-ego, bezkresne-wzgorze-trupow, wigilia, uraz-kromer, przybycie-demiana]
 rozdzialy: [canto-iii-unikajacy]
 epizody: [gniazdo-k-corp]
-pojecia: [herezja, dzierzaca]
+pojecia: [herezja, dzierzaca, protezy, zlote-galezie, zegarowa-glowa, cofanie-zegara]
 tagi: [n-corp, inkwizycja, k-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Pytania
+    zmiana: Guido wskazuje głowę Dantego. Nic nie mówi o milczeniu Kierownika ani o rzekomej protezie Gregora.
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Wskazanie pada na Kierownika, choć w grupie są Grzesznicy z bronią i [[gregor|Gregor]] z protezą. Może chodzić o to, że Dante nie mówi i wygląda obco („bezbożny podróżny”), a może o to, że Inkwizycja rozpoznaje w nim coś, czego inni nie widzą — na przykład zegar zamiast głowy. Opowieść nie daje powodowi żadnego uzasadnienia ([[dante|Dante]]; [[zegarowa-glowa|Zegarowa głowa]]).
+  - data: "2026-12-12 23:59"
+    fragment: Pytania
+    zmiana: Oddzielono potwierdzone dowództwo Kromer od nieznanego zakresu zlecenia firmy.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Inkwizytorzy mówią o „oczyszczaniu wyznawców herezji” i zamykają drogę do miasteczka, w którym jest przejście do filii Lobotomy. "trzecia strona" zajmująca filię może być właśnie nimi — [[outis|Outis]] od razu wiąże gwóźdź z meldunkiem zwiadu o ludziach N Corp. Jeśli tak, wyprawa wchodzi w spór, który nie dotyczy Złotej Gałęzi, a samego Gniazda. Opowieść nie mówi, kto wydał Inkwizytorom rozkaz ([[wjazd-do-calw|Wjazd do Calw]]; [[wojna-gniazd|Wojna Gniazd]]).
+  - data: "2026-12-12 23:59"
+    fragment: Kromer i Guido
+    zmiana: Guido mówi o możliwości, nie o przekazaniu Sinclairowi nadprzyrodzonego daru.
+    poprzednio: |
+      To domyka pytanie, które wątek stawiał od [[swieta-noc|Świętej nocy]]: kto tu naprawdę sądzi. Guido sądził do końca — i jego wyrok nie był ostatnim słowem, bo Młot działa dalej bez niego. Jego zdanie do Sinclaira, „dzierżysz nie w tę stronę”, pokazuje też, że kryterium herezji nie jest czyn, ale kierunek mocy: ten sam chłopiec, którego Dzierżąca wskazała jako kandydata, staje się heretykiem w chwili, gdy użyje jej daru przeciw jej sługom ([[dzierzaca|Dzierżąca]]; [[herezja|Herezja]]; [[nagel-und-hammer|Nagel und Hammer]]).
+  - data: "2026-12-12 23:59"
+    fragment: Kromer i Guido
+    zmiana: W Pożodze Guido dwukrotnie zwraca się do Kromer tytułem Dzierżącej. Zapiski z 984.4.22 potwierdzają, że dowodzi organizacją.
+    poprzednio: |
+      Hierarchia też się wyjaśnia. Guido nie jest podwładnym Kromer — ona pyta go o zdanie, proponuje pomoc i ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Oboje są więc sługami Dzierżącej, a różni ich tylko zakres: ona mówi do miasta, on wskazuje winnych ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
+frakcje: [n-corp, nagel-und-hammer]
 utworzono: 2026-12-08
 ---
 
@@ -25,12 +49,12 @@ Sąd nie szuka winy, tylko posłuszeństwa. Inkwizytor żąda „dowodu czystoś
 
 ## Pytania
 
-{{model pewnosc=55 pytanie="Czy Inkwizycja N Corp. działa w Calw na własną rękę?"
-Inkwizytorzy mówią o „oczyszczaniu wyznawców herezji” i zamykają drogę do miasteczka, w którym jest przejście do filii Lobotomy. "trzecia strona" zajmująca filię może być właśnie nimi — [[outis|Outis]] od razu wiąże gwóźdź z meldunkiem zwiadu o ludziach N Corp. Jeśli tak, wyprawa wchodzi w spór, który nie dotyczy Złotej Gałęzi, a samego Gniazda. Opowieść nie mówi, kto wydał Inkwizytorom rozkaz ([[wjazd-do-calw|Wjazd do Calw]]; [[wojna-gniazd|Wojna Gniazd]]).
+{{model pewnosc=55 pytanie="Czy kierownictwo N Corp. zleciło Kromer sąd w Calw?"
+[[effie|Effie]] słyszał o ludziach wysłanych przez firmę. [[n-corp|Dante]] odróżnia jednak całą korporację od organizacji Kromer. Jej osobiste plany wobec [[uraz-kromer|Sinclaira]] znamy znacznie lepiej niż polecenia, z którymi wyruszyła. Nie znamy nikogo, kto wydałby jej taki rozkaz.
 }}
 
-{{model pewnosc=40 pytanie="Dlaczego Inkwizycja uznała za heretyka właśnie Dantego?"
-Wskazanie pada na Kierownika, choć w grupie są Grzesznicy z bronią i [[gregor|Gregor]] z protezą. Może chodzić o to, że Dante nie mówi i wygląda obco („bezbożny podróżny”), a może o to, że Inkwizycja rozpoznaje w nim coś, czego inni nie widzą — na przykład zegar zamiast głowy. Opowieść nie daje powodowi żadnego uzasadnienia ([[dante|Dante]]; [[zegarowa-glowa|Zegarowa głowa]]).
+{{opracowanie
+Na rynku Guido wskazuje [[dante|Dantego]] jako nieczystego. Na [[pozoga-2|dziedzińcu]] dopowiada, co widzi: „Waszmość, który nosisz głowę heretyka.” Pamięta śmiertelne obrażenia Grzeszników, a teraz widzi ich żywych. Ich powrót nazywa fałszywym cudem, z którego mają się wyrwać. Tak rozdziela [[herezja|herezję]] Kierownika od winy tych, którzy za nim idą.
 }}
 
 ## Głos z krótkofalówki
@@ -64,7 +88,7 @@ To zdanie przestawia cały wątek. Dotąd Inkwizycja zatrzymywała drogę i sąd
 }}
 
 {{opracowanie
-Hierarchia też się wyjaśnia. Guido nie jest podwładnym Kromer — ona pyta go o zdanie, proponuje pomoc i ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Oboje są więc sługami Dzierżącej, a różni ich tylko zakres: ona mówi do miasta, on wskazuje winnych ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
+[[pozoga|Pod domem Sinclaira]] Guido prosi Kromer o wybaczenie i nazywa ją [[dzierzaca|Dzierżącą]]. To ona powierzyła mu zadanie. On zaś w [[pozoga-2|kazaniu na dziedzińcu]] mówi o sobie, że jest jej narzędziem.
 }}
 
 {{opracowanie
@@ -80,5 +104,15 @@ W etapie 3-22b wątek zamyka jedną postać, ale nie sprawę. [[guido-wytrwaly|G
 }}
 
 {{opracowanie
-To domyka pytanie, które wątek stawiał od [[swieta-noc|Świętej nocy]]: kto tu naprawdę sądzi. Guido sądził do końca — i jego wyrok nie był ostatnim słowem, bo Młot działa dalej bez niego. Jego zdanie do Sinclaira, „dzierżysz nie w tę stronę”, pokazuje też, że kryterium herezji nie jest czyn, ale kierunek mocy: ten sam chłopiec, którego Dzierżąca wskazała jako kandydata, staje się heretykiem w chwili, gdy użyje jej daru przeciw jej sługom ([[dzierzaca|Dzierżąca]]; [[herezja|Herezja]]; [[nagel-und-hammer|Nagel und Hammer]]).
+Guido mówi, że Sinclair sam mógłby dzierżyć. Kiedy jednak chłopiec broni Dantego, Inkwizytor nazywa go heretykiem. Zmieniła się nie budowa ciała Sinclaira, lecz to, przeciw komu wystąpił ([[ostatni-strzal|Ostatni strzał]]).
+}}
+
+## Złota ofiara
+
+{{opracowanie
+Guido żądał, by Grzesznicy wyrzekli się powrotu do życia. Tymczasem [[bezkresne-wzgorze-trupow|przed ołtarzem]] sama Kromer obiecuje swoim ludziom: „Póki mamy złotą ofiarę, będziecie powstawać bez końca!” [[przybycie-demiana|Demian]] kładzie kres jej planom. Pozostaje pytanie o udział [[polujacy-na-zlote-galezie|N Corp. w poszukiwaniu Gałęzi]].
+}}
+
+{{model pewnosc=75 pytanie="Kto ma prawo obiecywać powrót do życia?"
+Dla Guida powrót Grzeszników jest oszustwem. Dla ludzi Kromer obietnica powrotu to powód, żeby pójść na śmierć. Być może o tym, co uznają za cud, decyduje dla nich przede wszystkim to, komu mają być posłuszni. Nie wiemy, czy złota ofiara działa tak jak zegar.
 }}

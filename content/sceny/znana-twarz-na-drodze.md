@@ -17,6 +17,13 @@ sekcje_analizy:
   - "Masa ludzi → Masa ludzi"
   - "Awantura → Awantura"
 tagi: [canto-iii, lcc, n-corp, effie, saude]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Pod ołtarzem Grzesznicy widzą Gałąź, a Kromer mówi, że ma złożyć ofiarę. To nie rozkaz zarządu N Corp.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      [[effie|Effie]] mówi o „całej masie ludzi” wysłanych kilka tygodni temu „tam, dokąd jedziemy my”, i o możliwym układzie z [[k-corp|K Corp.]], które ich przepuściło. [[faust|Faust]] nie wyklucza, że „wcale nie chodzi im o Złotą Gałąź” — a wcześniej opowieść pokazała, że przy każdej operacji w pobliżu Gałęzi kręciły się inne grupy (niedobitki [[g-corp|G Corp.]], gangi w kasynie). Skoro N Corp. idzie tą samą drogą co Limbus Company, celem może być wszystko, co leży w okolicy — od [[zlote-galezie|Złotej Gałęzi]] po coś, czego ta wyprawa jeszcze nie nazwała.
 utworzono: 2026-12-07
 ---
 
@@ -126,8 +133,8 @@ Na koniec [[effie|Effie]] pyta od niechcenia o „jakieś głąby”, które „
 Rozstanie ma posmak zapowiedzi: [[effie|Effie]] żałuje, że nie ma [[vergilius|Vergiliusa]], a [[saude|Saude]] przyznaje, że „nie całkiem żartem” chciałaby go zapytać, „czy nie wolałby wziąć nas zamiast was”. Effie kończy życzeniem: „O ile dotrzecie tam w jednym kawałku” ([[vergilius|Vergilius]]; [[lcc|LCC]]).
 }}
 
-{{model pewnosc=50 pytanie="Po co N Corp. wysłało ludzi tam, gdzie jedzie wyprawa?"
-[[effie|Effie]] mówi o „całej masie ludzi” wysłanych kilka tygodni temu „tam, dokąd jedziemy my”, i o możliwym układzie z [[k-corp|K Corp.]], które ich przepuściło. [[faust|Faust]] nie wyklucza, że „wcale nie chodzi im o Złotą Gałąź” — a wcześniej opowieść pokazała, że przy każdej operacji w pobliżu Gałęzi kręciły się inne grupy (niedobitki [[g-corp|G Corp.]], gangi w kasynie). Skoro N Corp. idzie tą samą drogą co Limbus Company, celem może być wszystko, co leży w okolicy — od [[zlote-galezie|Złotej Gałęzi]] po coś, czego ta wyprawa jeszcze nie nazwała.
+{{opracowanie
+W rejestrze Effie znalazł ślad przejazdu. Układ z K Corp. to jego domysł. Dopiero [[bezkresne-wzgorze-trupow|w głębi filii]] załoga zastaje ludzi Kromer przy Gałęzi. Nadal nie wiadomo, jakie zadanie wyznaczyło im [[n-corp|Skrzydło]].
 }}
 
 {{opracowanie

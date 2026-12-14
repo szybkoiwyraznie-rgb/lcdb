@@ -1,3 +1,9 @@
+## 2026-12-12 — Kto dzierży młot?
+
+Na rynku [[guido-wytrwaly|Guido]] mówi o Dzierżącej. Pod płonącym domem [[pozoga|zwraca się do niej wprost]]. W świecie [[sredni-mlot-n-corp-rodion|Rodion]] ten sam tytuł nosi ktoś inny.
+
+Guido nazywa powrót Grzeszników fałszywym cudem. Co w takim razie [[inkwizycja-n-corp|Kromer obiecuje swoim ludziom]] przy ołtarzu?
+
 ## 2026-12-12 — Powrót
 
 Po [[koniec-petli|walce z Bykiem]] Dante ma do Vergiliusa [[niewygodne-pytania|kilka pytań]]. Don Quixote ma za to gotową odpowiedź. Wie nawet, [[strona-czterdziesta-druga|na której stronie]] Siegfried obiecał spieszyć słabym na ratunek.

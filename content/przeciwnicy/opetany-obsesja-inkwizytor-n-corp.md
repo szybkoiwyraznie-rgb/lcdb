@@ -12,7 +12,7 @@ utworzono: 2026-12-09
 ## Opis
 
 {{opracowanie
-Opętany obsesją Inkwizytor N Corp. — bo tak brzmi pełna nazwa w zestawieniu z [[calw|Calw]] — to stopień, który czyta się jak diagnoza, nie jak ranga: u tego Inkwizytora każdy cios jest wyznaniem wiary. „Przebijający gwóźdź” i „Twarda wiara” to dwie strony tego samego — broń i przekonanie, że broń jest dowodem. Zamiast kazania ma „Zbiórkę”: wzywa innych, a nie przekonuje ich słowem.
+Opętany obsesją Inkwizytor N Corp. walczy w [[calw|Calw]] obok [[rozradowany-inkwizytor-n-corp|Rozradowanego Inkwizytora]]. Nazwy Przebijający gwóźdź i Twarda wiara łączą jego służbę z wyznaniem wiary. Zbiórka brzmi jak wezwanie do oddziału, ale przeciwnik odczuwa ją jako dwa pchnięcia.
 }}
 
 {{opracowanie

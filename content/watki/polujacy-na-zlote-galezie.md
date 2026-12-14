@@ -4,14 +4,20 @@ slug: polujacy-na-zlote-galezie
 tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
-postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, uraz-kromer, przybycie-demiana, pierwszy-znalazca]
-rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny]
-epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz]
-frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp]
+postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca]
+rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy]
+epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp]
+frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp, n-corp, nagel-und-hammer]
 pojecia: [zlote-galezie, anomalie]
 tagi: [galaz, hermann, zdrada, g-corp]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Ludzie N Corp. przed wyprawą
+    zmiana: Pod ołtarzem Grzesznicy widzą Gałąź, a Kromer mówi, że ma złożyć ofiarę. To nie rozkaz zarządu N Corp.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Opowieść daje dwie możliwości i nie rozstrzyga żadnej: ludzie Skrzydła mają zająć to samo miejsce przy [[zlote-galezie|Złotej Gałęzi]] albo szukać czegoś innego, co leży w okolicy. Poszlaka pośrednia: [[effie|Effie]] mówi o „układzie” z [[k-corp|K Corp.]], więc przejście przez kontrolę było uzgodnione — a Skrzydła nie zawierają układów bez powodu ([[wojna-gniazd|Wojna Gniazd]]).
   - data: "2026-12-12 23:59"
     fragment: Gdzieś w Zaułkach
     zmiana: Vergilius wyjaśnia zasadę pierwszeństwa i możliwość kolejnych znalezisk w jednym Gnieździe.
@@ -89,6 +95,6 @@ Trzecia operacja przynosi pierwszy ślad zorganizowanej konkurencji. [[effie|Eff
 Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobliżu [[zlote-galezie|Złotej Gałęzi]] „szwendały się tam niedobitki [[g-corp|G Corp.]]”, a w kasynie „siedziały najrozmaitsze gangi”. [[faust|Faust]] nie wyklucza jednak, że N Corp. „tak naprawdę wcale nie chodzi o Złotą Gałąź” — konkurencja przy Gałęzi nie musi więc znaczyć konkurencji o Gałąź ([[n-corp|N Corp.]]; [[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
 }}
 
-{{model pewnosc=45 pytanie="Po co N Corp. wysłało ludzi na miejsce wyprawy?"
-Opowieść daje dwie możliwości i nie rozstrzyga żadnej: ludzie Skrzydła mają zająć to samo miejsce przy [[zlote-galezie|Złotej Gałęzi]] albo szukać czegoś innego, co leży w okolicy. Poszlaka pośrednia: [[effie|Effie]] mówi o „układzie” z [[k-corp|K Corp.]], więc przejście przez kontrolę było uzgodnione — a Skrzydła nie zawierają układów bez powodu ([[wojna-gniazd|Wojna Gniazd]]).
+{{model pewnosc=65 pytanie="Czy N Corp. wysłało ludzi właśnie po Gałąź?"
+[[znana-twarz-na-drodze|Effie]] sprawdził, że ludzie firmy pojechali tam przed załogą. [[bezkresne-wzgorze-trupow|Kromer]] stoi przed Gałęzią na ołtarzu i oskarża przybyszów, że chcą jej odebrać ofiarę. To silny powód, by podejrzewać wspólny cel obu wypraw. Ale według [[przybycie-demiana|Demiana]] Kromer sama chciała zostać bogiem. Nie znamy polecenia, jakie dostała od firmy.
 }}

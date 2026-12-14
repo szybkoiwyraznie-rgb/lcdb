@@ -11,7 +11,7 @@ postacie: [dante, ishmael, meursault, gregor, heathcliff, hong-lu, outis, rodion
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, utracona-pamiec-dantego]
-pojecia: [herezja, tozsamosci]
+pojecia: [herezja, tozsamosci, protezy]
 tagi: [canto-iii, calw, meursault, dante]
 utworzono: 2026-12-09
 ---

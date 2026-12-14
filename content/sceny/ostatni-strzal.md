@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-11-172-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, sinclair, saude, outis, gregor, ishmael, faust, heathcliff]
 frakcje: [limbus-company, n-corp, nagel-und-hammer, lcc]
 watki: [inkwizycja-n-corp]
-pojecia: [herezja]
+pojecia: [herezja, dzierzaca]
 sekcje_analizy:
   - "Powrót Guida → Powrót Guida"
   - "Kto dzierży → Kto dzierży"

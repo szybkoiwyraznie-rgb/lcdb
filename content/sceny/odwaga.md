@@ -11,7 +11,7 @@ postacie: [dante, sinclair, ishmael]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, utracona-pamiec-dantego]
-pojecia: [herezja, tozsamosci]
+pojecia: [herezja, tozsamosci, protezy, zegarowa-glowa]
 tagi: [canto-iii, calw, sinclair]
 utworzono: 2026-12-09
 ---

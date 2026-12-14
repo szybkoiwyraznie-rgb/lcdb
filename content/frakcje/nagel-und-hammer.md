@@ -5,9 +5,27 @@ tytul: Nagel und Hammer
 rodzaj: ugrupowanie
 skrot: Nagel und Hammer
 postacie: [don-quixote, rodion, dante, heathcliff, gregor, meursault, sinclair, outis, vergilius, faust, ishmael, ryoshu, kromer]
-watki: [inkwizycja-n-corp]
-pojecia: [herezja, dzierzaca, tozsamosci, fikserzy]
+watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
+pojecia: [herezja, dzierzaca, tozsamosci, fikserzy, zlote-galezie, protezy]
 tagi: [n-corp, inkwizycja, wiara]
+epizody: [gniazdo-k-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Droga do Calw
+    zmiana: Meursault odróżnia pracę w firmie od służby w Inkwizycji. Dante w zapiskach z 984.4.22 wskazuje organizację dowodzoną przez Kromer.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Inkwizytorzy mówią o sobie jak o formacji z własnym godłem i stopniami (Młoty, Inkwizytorzy Surowi i Dostojni), a [[ishmael|Ishmael]] pointuje, że „pracujecie dla Nagel und Hammer” — czyli dla kogoś, kto ich zatrudnia. [[faust|Faust]] tłumaczy nazwę jak nazwę własną. Opowieść nie mówi, czy Nagel und Hammer podlega N Corp. bezpośrednio, czy jest organizacją, dla której Skrzydło jest tylko zapleczem ([[n-corp|N Corp.]]; [[dzierzaca|Dzierżąca]]).
+  - data: "2026-12-12 23:59"
+    fragment: Dzierżąca i głos
+    zmiana: Odróżniono lustrzaną Faust od Kromer dowodzącej w Calw.
+    poprzednio: |
+      Dzierżąca nie dowodzi rozkazem — wystarcza jej głos. „Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem”, a Młot słyszy go nawet wtedy, gdy nikt nie mówi: „Dzierżąca… Ponieważ Dzierżąca tego pragnie…” ([[dzierzaca|Dzierżąca]]). Dlatego jej polecenie brzmi tak krótko: „Proszę tak uczynić.” — i wystarcza, żeby tej samej nocy mieszkańcy Zaułków „zmienili się w wieże z trupów”.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Meursault odróżnia pracę w firmie od służby w Inkwizycji. Dante w zapiskach z 984.4.22 wskazuje organizację dowodzoną przez Kromer.
+    poprzednio: |
+      W kronice ma dwa oblicza i oba są lustrzane. Na drodze do [[calw|Calw]] stoi jako oddział: „ludzie od stóp do głów zakuci w pancerze, niegdyś zapewne śnieżnobiałe, a teraz wyblakłe”, którzy zamykają drogę „oczyszczaniem wyznawców herezji”. W Świecie Lustrzanym jest hierarchią jednostek: Młoty Małe, Średnie i Wielkie, a nad nimi Surowy i Dostojny Inkwizytor. W piechocie stoją obok siebie [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — im dalej w szyk, tym głośniejsza w nazwie wierność, a nie siła ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
 utworzono: 2026-12-08
 ---
 
@@ -18,7 +36,7 @@ Zbrojne ramię wiary [[n-corp|N Corp.]] — „zwane też Gwoździem i Młotem�
 }}
 
 {{opracowanie
-W kronice ma dwa oblicza i oba są lustrzane. Na drodze do [[calw|Calw]] stoi jako oddział: „ludzie od stóp do głów zakuci w pancerze, niegdyś zapewne śnieżnobiałe, a teraz wyblakłe”, którzy zamykają drogę „oczyszczaniem wyznawców herezji”. W Świecie Lustrzanym jest hierarchią jednostek: Młoty Małe, Średnie i Wielkie, a nad nimi Surowy i Dostojny Inkwizytor. W piechocie stoją obok siebie [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — im dalej w szyk, tym głośniejsza w nazwie wierność, a nie siła ([[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
+[[wolanie-z-krotkofalowki|Meursault]] tak nazywa całe Skrzydło. Na drodze do [[calw|Calw]] tym samym imieniem przedstawiają się ludzie w pancerzach. [[n-corp|Dante]] rozróżnia w zapiskach firmę i organizację, którą kieruje [[kromer|Kromer]].
 }}
 
 ## Hierarchia Młotów
@@ -46,7 +64,8 @@ Rozkazy padają jak komenda wojskowa i tak samo brzmią nazwy: „Średnie i Ma�
 }}
 
 {{opracowanie
-Drugi stopień dowodzenia, Dostojny Inkwizytor, mówi o ludziach jak o egzemplarzach: o jednej z Młotów opowiada, że „odkąd była Małym Młotem, ani razu nie poddano jej ‘szkoleniu’”, a jej buty nazywa „jej towarzyszami w wymierzaniu sprawiedliwości”. W tym samym oddziale „ani razu nie tknęła konserwy” brzmi jak zarzut, nie jak pochwała — wspólnota Młotów mierzy się więc uczestnictwem w tym samym życiu, także jego najpodlejszą częścią ([[don-quixote|Don Quixote]]).
+Dostojny Inkwizytor wspomina, że [[sredni-mlot-n-corp-don-quixote|Don Quixote]] nie potrzebowała szkolenia. Sam nosi miano Wielkiego Młota.
+}}
 
 {{dostawa
 :::zapis
@@ -55,8 +74,7 @@ Drugi stopień dowodzenia, Dostojny Inkwizytor, mówi o ludziach jak o egzemplar
 }}
 
 {{opracowanie
-Stopień zdobywa się pobożnością, nie sprawnością. [[rodion|Rodion]] w Świecie Lustrzanym opowiada to bez wahania: „Średnim Młotem zostałam niedawno. Bo byłam najpobożniejsza spośród Małych!” — czyli między Małym a Średnim Młotem rozstrzyga żarliwość, a nie liczba oczyszczonych rejonów. [[don-quixote|Don Quixote]] trafiła do tej samej hierarchii inną drogą: „ani razu nie poddano jej ‘szkoleniu’”, a mimo to doszła do stopnia Średniego Młota — więc w tym porządku brak szkolenia i brak konserwy nie przeszkadzają w awansie, jeśli wiara jest wystarczająco głośna ([[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]]; [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]).
-}}
+[[sredni-mlot-n-corp-rodion|Rodion]] tłumaczy własny awans pobożnością. [[maly-mlot-n-corp-heathcliff|Heathcliff]] nie potrafi nawet powiedzieć, jak znalazł się wśród Małych Młotów.
 }}
 
 ## Druga fala
@@ -88,7 +106,7 @@ Wiara Młotów ma postać i głos. W historii [[sredni-mlot-n-corp-rodion|Rodion
 }}
 
 {{opracowanie
-Dzierżąca nie dowodzi rozkazem — wystarcza jej głos. „Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli i napełnia mnie właściwym nastawieniem”, a Młot słyszy go nawet wtedy, gdy nikt nie mówi: „Dzierżąca… Ponieważ Dzierżąca tego pragnie…” ([[dzierzaca|Dzierżąca]]). Dlatego jej polecenie brzmi tak krótko: „Proszę tak uczynić.” — i wystarcza, żeby tej samej nocy mieszkańcy Zaułków „zmienili się w wieże z trupów”.
+Rodion wystarcza krótka odpowiedź Faust. Tymczasem w [[pozoga|Calw]] to [[kromer|Kromer]] wydaje rozkazy i to do niej Guido mówi „o Dzierżąca”. Obie kobiety łączy [[dzierzaca|tytuł]], ale każda nosi go w innym świecie.
 }}
 
 ## Droga do Calw
@@ -111,20 +129,16 @@ Dwie [[tozsamosci|Tożsamości]] pokazują tę hierarchię od środka: [[sredni-
 Formacja jest zbrojna i liczna — [[vergilius|Vergilius]] każe wysiadać wszystkim, bo „jeśli nie staniemy, będą kontynuować”, a atak rozpoczął się gwoździem wbitem w tylną szybę [[mephistopheles|autobusu]]. To pierwszy raz, gdy [[n-corp|N Corp.]] występuje w opowieści ciałem, a nie nazwą z meldunku ([[droga-do-calw|Droga do Calw]]; [[wjazd-do-calw|Wjazd do Calw]]).
 }}
 
-{{model pewnosc=45 pytanie="Czy Nagel und Hammer to zakon, oddział Skrzydła, czy osobna organizacja?"
-Inkwizytorzy mówią o sobie jak o formacji z własnym godłem i stopniami (Młoty, Inkwizytorzy Surowi i Dostojni), a [[ishmael|Ishmael]] pointuje, że „pracujecie dla Nagel und Hammer” — czyli dla kogoś, kto ich zatrudnia. [[faust|Faust]] tłumaczy nazwę jak nazwę własną. Opowieść nie mówi, czy Nagel und Hammer podlega N Corp. bezpośrednio, czy jest organizacją, dla której Skrzydło jest tylko zapleczem ([[n-corp|N Corp.]]; [[dzierzaca|Dzierżąca]]).
+{{opracowanie
+W [[oczyszczenie|Oczyszczeniu]] Meursault wspomina pracowników, którzy potępiali korzystanie z protez. Nie pamięta jednak z czasów swojej pracy niczego podobnego do sądu w Calw. O tym, że Inkwizytorzy nie stanowili wtedy głównego nurtu, pisze także [[n-corp|Dante]].
 }}
 
 ## Starcia
 
 {{opracowanie
-- [[droga-do-calw|Droga do Calw]] (etap 3-10) — oddział zamyka drogę do miasteczka i sądzi Grzeszników; walkę dokumentuje [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]]
-- [[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]] (etap 3-11) — druga fala pod bramami ([[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]])
-- [[swieta-noc|Święta noc]] (etap 3-13) — sąd na rynku [[calw|Calw]]: [[kromer|Kromer]] ogłasza „świętą ziemię”, [[guido-wytrwaly|Guido Wytrwały]] wskazuje nieczystego, a piechota liczy cztery nowe stopnie ([[inkwizytor-oprawca-n-corp|oprawca]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|opętany obsesją]], [[rozradowany-inkwizytor-n-corp|rozradowany]])
-- [[odwaga|Odwaga]] (etap 3-16) — pierwsza fala pod [[calw|Calw]] z nowym stopniem: [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]] wchodzi jako wsparcie obok Oddanych, oprawców, biegłych w przesłuchaniach, opętanych obsesją i rozradowanych
-- [[oczyszczenie|Oczyszczenie]] (etap 3-15) — sąd nad protezami: gwoździe, olej i „Nasiąknij ludzkim olejem, ciało heretyka. Skoro w proch wrócić nie możesz, rozwiej się choć jako dym”; [[meursault|Meursault]] nazywa to „wykładnią człowieczeństwa”, a [[ishmael|Ishmael]] — piekłem
-- etap 3-14 — walka bez fabuły, ta sama formacja bez Guido
-- etap 3-12, trzecia fala — walka bez fabuły; [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] wchodzi jako wsparcie
-- W Świecie Lustrzanym formacja występuje jako hierarchia [[tozsamosci|Tożsamości]]: [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] i [[sredni-mlot-n-corp-don-quixote|Średni Młot N Corp.]]
+Na [[droga-do-calw|drodze do Calw]] pojawiają się [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]]. Na [[swieta-noc|rynku]] obok [[guido-wytrwaly|Guida Wytrwałego]] stają [[inkwizytor-oprawca-n-corp|oprawca]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|opętany obsesją]] i [[rozradowany-inkwizytor-n-corp|rozradowany]].
 }}
 
+{{opracowanie
+W drodze do domu Sinclaira załoga napotyka też [[inkwizytor-sadysta-n-corp|Inkwizytora-sadystę]] i [[nieustraszony-inkwizytor-n-corp|Nieustraszonego Inkwizytora N Corp.]]. W filii [[ostatni-strzal|Saude powstrzymuje Guida]], ale nie kończy to pościgu. U kresu drogi Grzesznicy muszą zmierzyć się z [[kromer-boss|samą Dzierżącą]].
+}}

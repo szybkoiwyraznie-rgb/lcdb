@@ -13,6 +13,24 @@ frakcje: [limbus-company, n-corp, nagel-und-hammer, lcc]
 watki: [inkwizycja-n-corp]
 pojecia: [herezja, dzierzaca, cofanie-zegara]
 tagi: [canto-iii, calw, kromer, sinclair]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Guido sam określa swoją rolę. Nie ma podstaw do wyliczania kosztu regeneracji.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Wcześniej Guido zatrzymał walkę, bo „sił mi zabrakło”, choć Kromer każe mu „zająć się resztą”. Albo regeneracja jest kosztowna i odbiera mu siły na tyle, że musi odejść, albo walka w 3-13 była dla niego tylko próbą, a nie zadaniem. Opowieść nie mówi, czy Guido jest posłusznym narzędziem, czy kimś, kto sam decyduje, kiedy bić ([[swieta-noc|Święta noc]]; [[guido-wytrwaly|Guido Wytrwały]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Późniejsze wspomnienie Wigilii i słowa Kromer na wzgórzu pozwalają odczytać powtarzający się gest.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Zdanie pada w odpowiedzi na groźbę Sinclaira i brzmi jak wspomnienie, nie jak groźba. Skoro znali się ze szkoły, a Kromer „od dawna miała nasze miasteczko na oku”, może mówić o dawnym układaniu się ról między nimi — o tym, że to ona zawsze wygrywała. Opowieść nie pokazuje żadnej sceny z przeszłości, więc zostaje tylko to, co mówi teraz ([[swieta-noc|Święta noc]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Brak widocznych ran nie dowodzi niezwyciężoności. Ostatni strzał pokazuje kres pościgu Guida.
+    poprzednio: |
+      Wejście [[guido-wytrwaly|Guida]] odbiera tej scenie finał. Grzesznicy „dali z siebie wszystko”, a olbrzym idzie „bez śladu żadnej rany” — i to on, nie Kromer, okazuje się niezwyciężony. Dialog dwojga Inkwizytorów odsłania przy tym hierarchię, którą dotąd tylko przeczuwaliśmy: Guido nazywa Kromer „o Dzierżąca”, ona strofuje go jak podwładnego („Trzeba być zawsze czujnym”), a on przyjmuje naganę z pokorą. Na końcu Kromer wchodzi w ogień ze zdaniem, które zamyka wszystko do tej pory powiedziane: „To ja tu dzierżę” ([[dzierzaca|Dzierżąca]]; [[n-corp|N Corp.]]).
 utworzono: 2026-12-10
 ---
 
@@ -139,13 +157,13 @@ Zanim padnie pierwsze słowo, na dziedzińcu staje pierwsza fala piechoty — w 
 }}
 
 {{opracowanie
-Wejście [[guido-wytrwaly|Guida]] odbiera tej scenie finał. Grzesznicy „dali z siebie wszystko”, a olbrzym idzie „bez śladu żadnej rany” — i to on, nie Kromer, okazuje się niezwyciężony. Dialog dwojga Inkwizytorów odsłania przy tym hierarchię, którą dotąd tylko przeczuwaliśmy: Guido nazywa Kromer „o Dzierżąca”, ona strofuje go jak podwładnego („Trzeba być zawsze czujnym”), a on przyjmuje naganę z pokorą. Na końcu Kromer wchodzi w ogień ze zdaniem, które zamyka wszystko do tej pory powiedziane: „To ja tu dzierżę” ([[dzierzaca|Dzierżąca]]; [[n-corp|N Corp.]]).
+[[guido-wytrwaly|Guido]] wraca bez widocznych ran. Dante przypuszcza, że zdążył się zregenerować. Kromer interesuje tylko to, dlaczego nie wykonał zadania. Prosząc o wybaczenie, Guido nazywa ją [[dzierzaca|Dzierżącą]]. Ten sam tytuł powtarza po naganie.
 }}
 
-{{model pewnosc=55 pytanie="Co Kromer miała na myśli, mówiąc „Tak było zawsze”?"
-Zdanie pada w odpowiedzi na groźbę Sinclaira i brzmi jak wspomnienie, nie jak groźba. Skoro znali się ze szkoły, a Kromer „od dawna miała nasze miasteczko na oku”, może mówić o dawnym układaniu się ról między nimi — o tym, że to ona zawsze wygrywała. Opowieść nie pokazuje żadnej sceny z przeszłości, więc zostaje tylko to, co mówi teraz ([[swieta-noc|Święta noc]]).
+{{model pewnosc=85 pytanie="Co Kromer miała na myśli, mówiąc „Tak było zawsze”?"
+Sinclair grozi, że ściśnie ją w garści. Kromer odwraca jego słowa: „To ja tu dzierżę.” Podczas [[wigilia|Wigilii]] to ona wyznacza mu, jak ma żyć i czego ma się bać. Na [[bezkresne-wzgorze-trupow|wzgórzu]] znów woła go do swojej garści. Chodzi chyba o władzę nad nim, nie tylko o przewagę w walce.
 }}
 
-{{model pewnosc=45 pytanie="Dlaczego Guido nie wykończył Grzeszników w etapie 3-13?"
-Wcześniej Guido zatrzymał walkę, bo „sił mi zabrakło”, choć Kromer każe mu „zająć się resztą”. Albo regeneracja jest kosztowna i odbiera mu siły na tyle, że musi odejść, albo walka w 3-13 była dla niego tylko próbą, a nie zadaniem. Opowieść nie mówi, czy Guido jest posłusznym narzędziem, czy kimś, kto sam decyduje, kiedy bić ([[swieta-noc|Święta noc]]; [[guido-wytrwaly|Guido Wytrwały]]).
+{{opracowanie
+Guido podaje przyczynę: „Albowiem sił mi zabrakło.” Nie wiadomo, jak odzyskał sprawność. O swojej roli mówi za to wprost podczas [[pozoga-2|następnego spotkania]]. Uważa się za narzędzie wierne Dzierżącej.
 }}

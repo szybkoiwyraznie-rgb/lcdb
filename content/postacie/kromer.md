@@ -9,8 +9,25 @@ pierwsze_wystapienie: swieta-noc
 miejsca: [calw]
 frakcje: [n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [herezja, dzierzaca]
+pojecia: [herezja, dzierzaca, protezy, zlote-galezie]
 tagi: [canto-iii, n-corp, inkwizycja, calw]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: Rozdzielono los Kromer od opisu topniejących wzgórz po przybyciu Demiana.
+    poprzednio: |
+      Kiedy przegrywa, nie ucieka i nie błaga. Mówi do Sinclaira: „No… Sinclair. Rozedrzyj mnie i wypij. Jeśli potrafisz… chi, chi.”. Jej ciało staje się wzgórzem mięsa i kwasu, a ona nadal mówi o sobie jak o miejscu. To, co zostaje po niej, nie jest trupem — jest krajobrazem, który potem topi się i osuwa, odsłaniając Złotą Gałąź ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: W Pożodze Guido dwukrotnie zwraca się do Kromer tytułem Dzierżącej. Zapiski z 984.4.22 potwierdzają, że dowodzi organizacją.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: W Pożodze Guido dwukrotnie zwraca się do Kromer tytułem Dzierżącej. Zapiski z 984.4.22 potwierdzają, że dowodzi organizacją.
+    poprzednio: |
+      Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, są tam jacyś heretycy?”), oferuje mu pomoc i ustępuje, gdy ten odpowiada: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Dzierżąca jest więc kimś, kogo Kromer zna i na kogo się powołuje, ale nie ona sama ([[dzierzaca|Dzierżąca]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 utworzono: 2026-12-09
 ---
 
@@ -25,7 +42,7 @@ Jej żarty są dokładnie tak groźne, jak wyglądają dekoracje. [[calw|Calw]] 
 }}
 
 {{opracowanie
-Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, są tam jacyś heretycy?”), oferuje mu pomoc i ustępuje, gdy ten odpowiada: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Dzierżąca jest więc kimś, kogo Kromer zna i na kogo się powołuje, ale nie ona sama ([[dzierzaca|Dzierżąca]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+Kiedy [[guido-wytrwaly|Guido]] proponuje, że zajmie się Grzesznikami, zwraca się do niej tytułem [[dzierzaca|Dzierżącej]]. Później to przed nią tłumaczy się z porażki. Kromer udziela mu nagany, a on odpowiada: „Zapamiętam to sobie, o Dzierżąca.” ([[pozoga|Pożoga]]).
 }}
 
 {{opracowanie
@@ -33,11 +50,11 @@ W finale mówi o sobie bez osłony: „Nazywasz mnie potworem, prawda? Hu, hu…
 }}
 
 {{opracowanie
-Kiedy przegrywa, nie ucieka i nie błaga. Mówi do Sinclaira: „No… Sinclair. Rozedrzyj mnie i wypij. Jeśli potrafisz… chi, chi.”. Jej ciało staje się wzgórzem mięsa i kwasu, a ona nadal mówi o sobie jak o miejscu. To, co zostaje po niej, nie jest trupem — jest krajobrazem, który potem topi się i osuwa, odsłaniając Złotą Gałąź ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+Kiedy [[kromer-boss|staje do walki]], wciąż próbuje narzucić Sinclairowi własną wersję jego losu. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. Dopiero gdy wzgórza zaczynają się topić, Grzesznicy widzą przed sobą [[zlote-galezie|Złotą Gałąź]].
 }}
 
-{{model pewnosc=55 pytanie="Po której stronie stoi Kromer w Inkwizycji — dowodzi czy wykonuje cudze polecenia?"
-Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).
+{{opracowanie
+[[dante|Dante]] odróżnia w [[n-corp|zapiskach o N Corp.]] organizację, którą dowodzi Kromer, od całej firmy. Na [[bezkresne-wzgorze-trupow|wzgórzu]] widać, jak daleko sięga jej władza nad [[inkwizycja-n-corp|Inkwizytorami]]. Na rozkaz, by szli na śmierć, odpowiadają, że największą radością jest być narzędziem w jej ręku.
 }}
 
 ## Podróż
@@ -53,7 +70,7 @@ Po walce jej imię przestaje być zagadką, którą Sinclair dusi w sobie od eta
 }}
 
 {{opracowanie
-W [[pozoga-2|Pożodze 2]] Kromer jest już tylko celem. Sinclair biegnie za nią w ogień, ale ona znika w rezydencji, a drogę zastępują jej podwładni — więc cała scena rozgrywa się z Guido, nie z nią. To jedyne miejsce w Canto III, w którym Kromer wychodzi z kadru i nie mówi ani słowa: jej imię pada wyłącznie wtedy, gdy Sinclair ślubuje „nie daruję jej…” i mówi, że „pójdzie do domu… i tej suce… wbiję kołek…” ([[calw|Calw]]; [[dzierzaca|Dzierżąca]]).
+Kromer wchodzi do płonącego domu. Gdy Sinclair próbuje do niej dotrzeć, na [[pozoga-2|dziedzińcu]] zastępuje mu drogę Guido.
 }}
 
 {{opracowanie
