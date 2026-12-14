@@ -15,6 +15,11 @@ tagi: [gwiazda]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Gwiazda prawdy"
+    zmiana: "001. Zachowano pytanie Pantery bez zmiany formy słów. Ocena bez zmian."
+    poprzednio: |
+      W lesie Pantera pyta o „twoją gwiazdę”. W filii Faust znowu zwraca się do Dantego, choć światła potrzebuje cała drużyna. Może od początku tylko on potrafił wskazać drogę do tej gwiazdy. Faust ani razu nie wspomina przy tym o napastnikach.
+  - data: "2026-12-12 23:59"
+    fragment: "Gwiazda prawdy"
     zmiana: "Oddzielono światło dostępne wszystkim od pytania o poszukiwany cel."
     pewnosc_poprzedniego: 50
     pewnosc: 50
@@ -90,7 +95,7 @@ Kiedy Dante pytał o drzwi, Faust powiedziała, że widzi je tylko on. Teraz pyt
 }}
 
 {{model pewnosc=50 pytanie="Czy w filii Dante odnalazł gwiazdę, o którą pytał Pantera?"
-W lesie Pantera pyta o „twoją gwiazdę”. W filii Faust znowu zwraca się do Dantego, choć światła potrzebuje cała drużyna. Może od początku tylko on potrafił wskazać drogę do tej gwiazdy. Faust ani razu nie wspomina przy tym o napastnikach.
+W lesie Pantera pyta Dantego: „Pewnie nie zdradzisz nam, gdzie jest twoja gwiazda?” W filii Faust znowu zwraca się do Dantego, choć światła potrzebuje cała drużyna. Może od początku tylko on potrafił wskazać drogę do tej gwiazdy. Faust ani razu nie wspomina przy tym o napastnikach.
 }}
 
 ## Piękna gwiazda

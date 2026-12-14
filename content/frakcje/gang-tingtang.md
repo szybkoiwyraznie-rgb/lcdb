@@ -12,6 +12,11 @@ pojecia: [moc-zyczen, osobliwosc]
 tagi: [tingtang, j-corp, kasyno, zaulki]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Gdzie działa"
+    zmiana: "Zamiast wspólnego opisu trzech grup: miejsca spotkań i rozpoznawalny strój w 071 i 074."
+    poprzednio: |
+      Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+  - data: "2026-12-12 23:59"
     fragment: "Opis"
     zmiana: "Szef rozpoznaje stroje przy wejściu, ale nie wyjaśnia, co łączy dwa wymienione gangi z jego własnym."
     pewnosc_poprzedniego: 75
@@ -45,5 +50,5 @@ Winda pod kasynem dopowiada, skąd u niego pewność: „Szef gangu Tingtang ma 
 ## Gdzie działa
 
 {{opracowanie
-Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+W [[dystrykt-10|Dystrykcie 10]] można ich spotkać na [[ulica-lombardow|Ulicy Lombardów]] i pod [[wieza-samochodow|wieżą z aut]]. W [[jackpot-w-kasynie|kasynie]] wystarczy założyć ich koszule, żeby ochroniarze kłaniali się obcym.
 }}

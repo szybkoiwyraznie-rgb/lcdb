@@ -19,6 +19,11 @@ tagi: [canto-iii, n-corp, saude, sinclair, guido, smierc]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Zachowano formę, której używa Guido."
+    poprzednio: |
+      Guido rozpoznaje w Sinclairze kogoś, kto według Dzierżącej sam mógłby „dzierżyć”. Zarzuca mu, że robi to „nie w tę stronę”. Po [[uraz-kromer|słowach Kromer]] łatwiej uchwycić różnicę. W przyszłości, którą opisuje, Sinclair walczy u jej boku. Tutaj przychodzi na ratunek człowiekowi, którego Guido nazwał heretykiem.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Rozdzielono adresata odmowy od osoby, która ją komentuje."
     poprzednio: |
       Odpowiedź Sinclaira jest odmową: „Nie… Już nie będę uciekał”. A strzał, który kończy Guido, pada z ręki Saude — nie Grzesznika. To ona mówi „…Dobra odpowiedź, panie Sinclairze”, jakby oceniała go z pozycji kogoś, kto wie, ile taka deklaracja kosztuje. Guido umiera z przepowiednią, nie z błaganiem: „Młot nie przestanie was ścigać…”
@@ -196,7 +201,7 @@ Kiedy mówi o obietnicy, mogła już podejrzewać, że Effie nie żyje. Późnie
 }}
 
 {{opracowanie
-Guido rozpoznaje w Sinclairze kogoś, kto według Dzierżącej sam mógłby „dzierżyć”. Zarzuca mu, że robi to „nie w tę stronę”. Po [[uraz-kromer|słowach Kromer]] łatwiej uchwycić różnicę. W przyszłości, którą opisuje, Sinclair walczy u jej boku. Tutaj przychodzi na ratunek człowiekowi, którego Guido nazwał heretykiem.
+Guido rozpoznaje w Sinclairze kogoś, kto według Dzierżącej mógłby być „tym, który dzierży”. Zarzuca mu, że robi to „nie w tę stronę”. Po [[uraz-kromer|słowach Kromer]] łatwiej uchwycić różnicę. W przyszłości, którą opisuje, Sinclair walczy u jej boku. Tutaj przychodzi na ratunek człowiekowi, którego Guido nazwał heretykiem.
 }}
 
 {{opracowanie

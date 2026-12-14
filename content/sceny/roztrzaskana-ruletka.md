@@ -19,6 +19,11 @@ tagi: [kasyno, j-corp, canto-ii, ruletka, heathcliff]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "077. Ochroniarz podaje czas zbierania szczęścia, Dante tylko wyobraża sobie głos. Pominięto powtórny opis utraty zapasu."
+    poprzednio: |
+      Po walce [[saude|Saude]] przypomina cel: nie „zdemolowanie pierwszego poziomu kasyna”, lecz „wygrana w grze na najwyższym piętrze”, do której „potrzebujemy odpowiedniej ilości Mocy Życzeń”. Wskazuje ruletkę pod wejściem, na której goście kasyna „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a [[outis|Outis]] deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika, że „winne są odpady, które zmąciły pański trzeźwy osąd”. Plan przerywa samowolka [[heathcliff|Heathcliffa]]: wywrzeszczawszy na ochroniarzy („Ten blondas tam to żółtodziób…”, „a ten cały Kierownik ma tak namieszane w pamięci…”), unika pałki [[szef-ochrony-kasyna|Szefa ochrony kasyna]], która rozpryskuje ruletkę w drobny mak. Z żałośnie roztrzaskanej ruletki „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń”, a Dante odwraca głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń”. Słowna wymiana ciosów kończy się wybitym barkiem Heathcliffa („Co się gapisz? Napraw mnie lepiej.”), wyrzeczeniem się planów przez Saude („Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.”) i konstatacją [[faust|Faust]]: „Późno to pani zrozumiała.” ([[performans|Performans]]; [[moc-zyczen|Moc Życzeń]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "W 094 Saude sama mówi, że niedawno byłaby przeciwna oddaniu roli Rodion."
     pewnosc_poprzedniego: 70
     poprzednio: |
@@ -102,7 +107,7 @@ I tak, w żałosnym stylu, weszliśmy na drugi poziom.
 {{opracowanie
 ### Roztrzaskana ruletka
 
-Po walce [[saude|Saude]] przypomina cel: nie „zdemolowanie pierwszego poziomu kasyna”, lecz „wygrana w grze na najwyższym piętrze”, do której „potrzebujemy odpowiedniej ilości Mocy Życzeń”. Wskazuje ruletkę pod wejściem, na której goście kasyna „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a [[outis|Outis]] deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika, że „winne są odpady, które zmąciły pański trzeźwy osąd”. Plan przerywa samowolka [[heathcliff|Heathcliffa]]: wywrzeszczawszy na ochroniarzy („Ten blondas tam to żółtodziób…”, „a ten cały Kierownik ma tak namieszane w pamięci…”), unika pałki [[szef-ochrony-kasyna|Szefa ochrony kasyna]], która rozpryskuje ruletkę w drobny mak. Z żałośnie roztrzaskanej ruletki „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń”, a Dante odwraca głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń”. Słowna wymiana ciosów kończy się wybitym barkiem Heathcliffa („Co się gapisz? Napraw mnie lepiej.”), wyrzeczeniem się planów przez Saude („Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.”) i konstatacją [[faust|Faust]]: „Późno to pani zrozumiała.” ([[performans|Performans]]; [[moc-zyczen|Moc Życzeń]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
+Dla [[outis|Outis]] przy ruletce liczy się przymocowany do niej kanister. Dla ochroniarza ginie tu „szczęście zbierane przez cały miesiąc”. [[dante|Dante]] wyobraża sobie nawet, co powiedziałyby niedoszłe naklejki. Tylko [[heathcliff|Heathcliff]] wraca z czymś, co Kierownik potrafi naprawić od ręki. Z wybitym barkiem.
 }}
 
 {{opracowanie

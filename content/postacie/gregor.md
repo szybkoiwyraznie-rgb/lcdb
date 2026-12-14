@@ -15,6 +15,11 @@ konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "114 i 116. Gregor nie usłyszał od przewodnika dwóch różnych adresów."
+    poprzednio: |
+      W etapie 3-2 pierwszy dostrzega nieścisłość celu: „Swoją drogą, wcześniej chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11, a przejęzyczyłeś się z tym K Corp., co?” — i dostaje potwierdzenie: „Dobrze usłyszałeś, Gregor. Jedziemy do Gniazdo K Corp.” ([[kontrola|Kontrola]]). Na punkcie kontrolnym nalega do towarzyszy: „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora.” ([[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
     fragment: "Relacje"
     zmiana: "Obok żartów Rodion widać, kiedy Gregor protestuje i kiedy sam liczy na jej towarzystwo."
     poprzednio: |
@@ -260,7 +265,7 @@ Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, n
 ### Canto III
 
 {{opracowanie
-W etapie 3-2 pierwszy dostrzega nieścisłość celu: „Swoją drogą, wcześniej chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11, a przejęzyczyłeś się z tym K Corp., co?” — i dostaje potwierdzenie: „Dobrze usłyszałeś, Gregor. Jedziemy do Gniazdo K Corp.” ([[kontrola|Kontrola]]). Na punkcie kontrolnym nalega do towarzyszy: „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora.” ([[sinclair|Sinclair]]).
+[[kontrola|Przed odprawą]] próbuje podsunąć Vergiliusowi inny cel podróży. Gdyby chodziło o Zaułki, nie musieliby wjeżdżać do Gniazda. W kolejce razem z Rodion uspokaja [[sinclair|Sinclaira]]. Kiedy Dante pyta, co się dzieje, oboje tylko kręcą głowami.
 }}
 
 {{opracowanie

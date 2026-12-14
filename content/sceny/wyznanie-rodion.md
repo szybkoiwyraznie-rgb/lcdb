@@ -19,6 +19,26 @@ sekcje_analizy:
 tagi: [canto-ii, rodion, zbrodnia-i-kara]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "110. Zamiast oceny pożegnania wskazano, na które pytanie Sonya nie odpowiada."
+    poprzednio: |
+      Pożegnanie bez czułości: „Złota Gałąź jest w tym zamku, Rodia. Obyś bezpiecznie odnalazła to, czego szukasz.” — „Minęliśmy więc Sonyę i weszliśmy do lodowego zamku, który nam wskazał.” ([[zlote-galezie|Złota Gałąź]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "110. Rodion odmawia mimo zachwytu. Nie podaje jednoznacznego powodu."
+    poprzednio: |
+      Odmowa brzmi jak żal za światem: „Ten świat, którego zakosztowałam ledwie przez chwilę, był zbyt piękny, by mógł być prawdą… Gdyby to był sen, chciałabym się z niego nigdy nie obudzić.” — „A jednak… Przepraszam, ale i tak odmawiam. Sama nie wiem czemu… Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie. Zostanę tu, dopóki nie znajdę odpowiedzi, kiedy wolno mi będzie się ogrzać.” Dopowiada za nim podejrzenie: „Ty od początku wiedziałeś, że puszczą mi nerwy i sama pójdę to załatwić, co?” — a Sonya odsłania kolejną przepaść: „Rodia, trudno ci będzie to zrozumieć, ale ty nie masz Znaku. Przyszedłem z nadzieją, że go masz, a tymczasem widzę go u kilku twoich przyjaciół.” — „ty nie potrafisz Znaku nawet dostrzec. To znaczy… że nie masz w sobie siły, by kogokolwiek prowadzić.” Rodion odpowiada ironią hultajki: „taka hultajka jak ja nie da się prowadzić molowi książkowemu. Ha, ha!” ([[znak|Znak]]; [[sonya|Sonya]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "110. Rozróżniono odpowiedzialność za następstwa i zarzut dotyczący pobudek."
+    poprzednio: |
+      Sonya każe jej nazwać winę: „Nie, zrobiłaś tego dla siebie. Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” — i czyta jej ból: „Wiem, ile od tamtego dnia przeżyłaś bólu i jak przytłaczało cię poczucie winy.” A [[rodion|Rodion]] przyznaje: „Od tamtego dnia… nic już nie wydawało mi się naprawdę moje. Wszystko przeze mnie…”. Potem Sonya rozwija własną drogę: „Żeby zmienić świat, przeszukałem tysiące książek, dziesiątki tysięcy dokumentów…”, ale „odpowiedź nie leżała w ‘zmienianiu’. Źle zapisanej strony nie da się już cofnąć.” — „Oto świat, do którego możemy dojść, ty i ja. Świat, który można zbudować… dzięki Złotej Gałęzi, z którą zarezonowałaś. Niechaj na ziemi nikt już nie głoduje. Niechaj każdy ma prawo do rozkoszy ducha i umysłu.” — „Jeśli pójdziesz ze mną, dam ci ten świat w prezencie. Tak, jakby od początku nic się nie wydarzyło.” ([[zlote-galezie|Złota Gałąź]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "110. Życzenie Rodion nie przesądza o jej wcześniejszych oczekiwaniach."
+    poprzednio: |
+      Wyznanie pada w całości: „Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…” — Sonya: „…przecież wiedziałaś, że starucha, która całe życie tylko łupiła sąsiadów, nie jest kimś, kto nagle wszystkich ogarnie miłością i odda swoje pieniądze. Gdybyś myślała inaczej, nie brałabyś ze sobą siekiery.” A [[rodion|Rodion]]: „Tak. To ja rozłupałam jej głowę. Jak rozcina się brzuch gęsi znoszącej złote jaja, tak ja czysto rozpłatałam staruszce czaszkę. W końcu ktoś musiał to zrobić. Nie?” — „A w tym brzuchu naprawdę było pełno złotych jaj.” [[sonya|Sonya]] domyka kontekst: starucha „była poborczynią podatków z wielką władzą w Dystrykcie 25”, a „panoszyć się mogła tylko dlatego… że ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”; „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny.” Zemsta rodziny spadła na Zaułki: „Mieszkańcy Zaułków, uradowani, że pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże. Zupełnie jak te wieże z aut przed kasynem.” ([[srodkowy-palec|Środkowy Palec]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+  - data: "2026-12-12 23:59"
     fragment: "Nawiązania literackie i kulturowe"
     zmiana: "Zmiana mówiącego jest uchwytna. Ani rozdział całego majątku, ani wspólna pobudka nie wynikają z rozmowy."
     pewnosc_poprzedniego: 75
@@ -121,19 +141,19 @@ Minęliśmy więc Sonyę i weszliśmy do lodowego zamku, który nam wskazał.
 ### Wyznanie Rodion
 
 {{opracowanie
-Wyznanie pada w całości: „Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…” — Sonya: „…przecież wiedziałaś, że starucha, która całe życie tylko łupiła sąsiadów, nie jest kimś, kto nagle wszystkich ogarnie miłością i odda swoje pieniądze. Gdybyś myślała inaczej, nie brałabyś ze sobą siekiery.” A [[rodion|Rodion]]: „Tak. To ja rozłupałam jej głowę. Jak rozcina się brzuch gęsi znoszącej złote jaja, tak ja czysto rozpłatałam staruszce czaszkę. W końcu ktoś musiał to zrobić. Nie?” — „A w tym brzuchu naprawdę było pełno złotych jaj.” [[sonya|Sonya]] domyka kontekst: starucha „była poborczynią podatków z wielką władzą w Dystrykcie 25”, a „panoszyć się mogła tylko dlatego… że ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”; „Środkowy Palec… nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny.” Zemsta rodziny spadła na Zaułki: „Mieszkańcy Zaułków, uradowani, że pierwszy raz w życiu żują porządne mięso, w tej radości skończyli jako trupy ułożone w wieże. Zupełnie jak te wieże z aut przed kasynem.” ([[srodkowy-palec|Środkowy Palec]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
+„Gdyby ta starucha chociaż na sam koniec zmieniła zdanie…” [[sonya|Sonya]] odpowiada Rodii, że w takim razie nie zabrałaby siekiery. Jedno z nich mówi o ostatniej szansie na zmianę decyzji, drugie o tym, na co Rodion przygotowała się zanim spotkała poborczynię.
 }}
 
 {{opracowanie
-Sonya każe jej nazwać winę: „Nie, zrobiłaś tego dla siebie. Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” — i czyta jej ból: „Wiem, ile od tamtego dnia przeżyłaś bólu i jak przytłaczało cię poczucie winy.” A [[rodion|Rodion]] przyznaje: „Od tamtego dnia… nic już nie wydawało mi się naprawdę moje. Wszystko przeze mnie…”. Potem Sonya rozwija własną drogę: „Żeby zmienić świat, przeszukałem tysiące książek, dziesiątki tysięcy dokumentów…”, ale „odpowiedź nie leżała w ‘zmienianiu’. Źle zapisanej strony nie da się już cofnąć.” — „Oto świat, do którego możemy dojść, ty i ja. Świat, który można zbudować… dzięki Złotej Gałęzi, z którą zarezonowałaś. Niechaj na ziemi nikt już nie głoduje. Niechaj każdy ma prawo do rozkoszy ducha i umysłu.” — „Jeśli pójdziesz ze mną, dam ci ten świat w prezencie. Tak, jakby od początku nic się nie wydarzyło.” ([[zlote-galezie|Złota Gałąź]]).
+[[rodion|Rodion]] mówi, że podniosła siekierę dla głodujących. Sonya przypomina jej, że sąsiedzi wreszcie jedli mięso, kiedy dosięgła ich zemsta [[srodkowy-palec|Środkowego Palca]]. Dopiero po obrazie ciał ułożonych jak [[wieza-samochodow|samochody przed kasynem]] pada „Wszystko przeze mnie…”. Rodia bierze na siebie skutki odwetu. Nie mówi, że chciała dowieść własnej wyjątkowości.
 }}
 
 {{opracowanie
-Odmowa brzmi jak żal za światem: „Ten świat, którego zakosztowałam ledwie przez chwilę, był zbyt piękny, by mógł być prawdą… Gdyby to był sen, chciałabym się z niego nigdy nie obudzić.” — „A jednak… Przepraszam, ale i tak odmawiam. Sama nie wiem czemu… Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie. Zostanę tu, dopóki nie znajdę odpowiedzi, kiedy wolno mi będzie się ogrzać.” Dopowiada za nim podejrzenie: „Ty od początku wiedziałeś, że puszczą mi nerwy i sama pójdę to załatwić, co?” — a Sonya odsłania kolejną przepaść: „Rodia, trudno ci będzie to zrozumieć, ale ty nie masz Znaku. Przyszedłem z nadzieją, że go masz, a tymczasem widzę go u kilku twoich przyjaciół.” — „ty nie potrafisz Znaku nawet dostrzec. To znaczy… że nie masz w sobie siły, by kogokolwiek prowadzić.” Rodion odpowiada ironią hultajki: „taka hultajka jak ja nie da się prowadzić molowi książkowemu. Ha, ha!” ([[znak|Znak]]; [[sonya|Sonya]]).
+Sonya ofiarowuje jej świat bez głodu. „Tak, jakby od początku nic się nie wydarzyło”. Rodion chciałaby w nim zamieszkać, a jednak woli jeszcze trochę pomarznąć. Sama nie umie powiedzieć dlaczego. Wie za to, jakiej odpowiedzi szuka: „kiedy wolno mi będzie się ogrzać”.
 }}
 
 {{opracowanie
-Pożegnanie bez czułości: „Złota Gałąź jest w tym zamku, Rodia. Obyś bezpiecznie odnalazła to, czego szukasz.” — „Minęliśmy więc Sonyę i weszliśmy do lodowego zamku, który nam wskazał.” ([[zlote-galezie|Złota Gałąź]]).
+Na pytanie, czy przewidział jej czyn, Sonya odpowiada po chwili milczenia, że Rodia nie ma [[znak|Znaku]]. Z tego wywodzi, że nie potrafi nikogo prowadzić. Rodion odwraca jego słowa. O tym, czy sama da się komuś prowadzić, wciąż może zdecydować.
 }}
 
 {{opracowanie

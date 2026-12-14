@@ -14,6 +14,21 @@ konteksty: [demian, sublimacja-psychologia, maly-ksiaze]
 tagi: [grzesznicy, mapa]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "137. Nazwa miasteczka i widok dymu wywołują kolejne reakcje, nie wykluczają wcześniejszego lęku przed miejscem."
+    poprzednio: |
+      W etapie 3-10 jego lęk dostaje wreszcie nazwę. Gdy [[vergilius|Vergilius]] podaje cel — „miasteczko Calw w Gnieździe K Corp.” — chłopiec reaguje natychmiast: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. Pierwszy raz od Prologu widać, że boi się nie samej walki, ale miejsca. Gdy w oddali pojawia się dym, pyta tylko: „Czemu… tam… dym…”, a [[rodion|Rodion]] woła go po imieniu ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "116. Z perspektywy Dantego znamy gesty, nie rozpoznanie przyczyny."
+    poprzednio: |
+      W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "114. To Meursault datuje początek reakcji, nie sam Sinclair."
+    poprzednio: |
+      K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
+  - data: "2026-12-12 23:59"
     fragment: "Relacje"
     zmiana: "Tłumaczenie skrótów nie oznacza zgodności poglądów."
     poprzednio: |
@@ -180,14 +195,14 @@ W [[wnetrze-lodowego-zamku|lodowym zamku]] urywa zdanie o czole. Nie wymienia im
 ### Canto III
 
 {{opracowanie
-K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
+[[nucenie|W autobusie]] Meursault potrafi wskazać, kiedy Sinclair zbladł. „Od chwili, gdy pan Vergilius wspomniał o K Corp.” Rodion dopiero po chwili zauważa, że chłopiec nie odpowiada. Reszta cichnie, kiedy Sinclair zaczyna wymiotować.
 }}
 {{opracowanie
-W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+Na [[kontrola|punkcie kontrolnym]] Sinclair wciąż pochlipuje. Rodion i Gregor szepczą do niego coś na uspokojenie. Na pytania Dantego odpowiadają tylko ruchem głowy.
 }}
 
 {{opracowanie
-W etapie 3-10 jego lęk dostaje wreszcie nazwę. Gdy [[vergilius|Vergilius]] podaje cel — „miasteczko Calw w Gnieździe K Corp.” — chłopiec reaguje natychmiast: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. Pierwszy raz od Prologu widać, że boi się nie samej walki, ale miejsca. Gdy w oddali pojawia się dym, pyta tylko: „Czemu… tam… dym…”, a [[rodion|Rodion]] woła go po imieniu ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+Kiedy Vergilius wymienia [[wjazd-do-calw|Calw]], dopiero co uspokojony Sinclair znowu zaczyna drżeć. Chłopiec sam odzywa się na widok dymu. „Czemu… tam… dym…”
 }}
 
 {{opracowanie

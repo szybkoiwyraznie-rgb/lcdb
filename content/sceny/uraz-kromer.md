@@ -18,6 +18,11 @@ tagi: [canto-iii, sinclair, kromer, final, boss, zlota-galez]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Oswajanie łączy obie rozmowy. Demian nie używa bezokolicznika."
+    poprzednio: |
+      Ostatnie słowa Dantego zaraz usłyszymy [[przybycie-demiana|po raz drugi]]. Dopiero w ustach chłopca w szaliku rada, żeby patrzeć sercem, połączy się z drugim słowem z [[maly-ksiaze|rozmowy z lisem]]: „oswajać”.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "To Sinclair żałował, że nie zadał pytania. Wspólne polowanie jest wersją Kromer."
     poprzednio: |
       Wyznała wtedy „Kim byli ci jej »my«” — i teraz odpowiada. „Ja znam sposób, żeby zajrzeć w mnóstwo przyszłości, które mogą się wydarzyć. I w jednej z nich widziałam, jak razem chodzimy po wszystkich Gniazdach i siekamy na kawałki wszystkich heretyków, gdzie tylko się zalęgli”. To nie jest groźba, to opis wspólnego życia, którego Sinclair nigdy nie wybrał. Kromer przejęła cudzą wersję jego losu i traktuje ją jako fakt ([[kromer|Kromer]]).
@@ -154,5 +159,5 @@ Ratuje go nie moc, tylko głos. Dante, który sam się roztapia i wie, że „wi
 }}
 
 {{opracowanie
-Ostatnie słowa Dantego zaraz usłyszymy [[przybycie-demiana|po raz drugi]]. Dopiero w ustach chłopca w szaliku rada, żeby patrzeć sercem, połączy się z drugim słowem z [[maly-ksiaze|rozmowy z lisem]]: „oswajać”.
+Ostatnie słowa Dantego zaraz usłyszymy [[przybycie-demiana|po raz drugi]]. Dopiero w ustach chłopca w szaliku rada, żeby patrzeć sercem, połączy się z prośbą [[maly-ksiaze|lisa o oswojenie]].
 }}

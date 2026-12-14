@@ -1,6 +1,6 @@
 # Roadmapa Pętli Jakości — druga runda po 4-6
 
-**Wznowienie: VI, redakcja.** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
+**Wznowienie: VII, kontrola końcowa.** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
 
 Po przerwie przeczytaj [instrukcję](../../AGENTS.md), sprawdź granicę i ostatni zapis poniżej. Zacznij od pierwszej niezakończonej pozycji. Jeśli przybyły sceny, rozdziel ustalenia do 4-6 od nowej dostawy. Nie przeliczaj identyfikatorów starego audytu po zmianie liczby pytań.
 
@@ -11,7 +11,7 @@ Po przerwie przeczytaj [instrukcję](../../AGENTS.md), sprawdź granicę i ostat
 - [x] **III. Relacje.** Przejrzeć portrety i podróże całej obsady. Szczególnie Gregor–Rodion, Ishmael–Heathcliff, Don–Sinclair, Faust–Dante, Outis–Dante, Vergilius–Charon i Yi Sang wobec grupy. Dla każdej osi porównać co najmniej dwie sytuacje i perspektywy obu stron lub wskazać brak podstaw do wniosku o zmianie.
 - [x] **IV. Powracające motywy.** Ból, człowieczeństwo, pamięć, wolna wola, gwiazdy i światło, głód i pożeranie, odrodzenie, wina i odpowiedzialność. Dla każdego wskazać sceny, różnicę lub kontrprzykład i decyzję: połączenie istniejących kart, nowy wątek albo rezygnacja. Podobieństwo nie dowodzi wspólnego mechanizmu.
 - [x] **V. Literatura i kultura.** Przemiana, Zbrodnia i kara, Demian, Boska komedia. Sprawdzić źródła i zestawić nie tylko analogie, ale też odwrócenia ról i symboli. Oddzielić kwerendę ze źródłem od własnej interpretacji. Nie przewidywać dalszej fabuły na podstawie książki.
-- [ ] **VI. Redakcja.** Wyszukać analizy streszczające zamiast wyjaśniać, powtarzane akapity, słabe cytaty, nadmierną pewność, schematyczny język i zbędne linki. Zestawić listę kandydatów z decyzjami i poprawić najgorsze przypadki. Zachować potrzebne różnice perspektywy.
+- [x] **VI. Redakcja.** Wyszukać analizy streszczające zamiast wyjaśniać, powtarzane akapity, słabe cytaty, nadmierną pewność, schematyczny język i zbędne linki. Zestawić listę kandydatów z decyzjami i poprawić najgorsze przypadki. Zachować potrzebne różnice perspektywy.
 - [ ] **VII. Kontrola końcowa.** Porównać zmienione twierdzenia z archiwami, indeks z pytaniami, odsyłacze w obu kierunkach i poprzednie wersje z historią. Zamknąć lub jawnie opisać pozostałe wątpliwości. Sprawdzić oba wydania, zapis, przyszłość, testy, długość, podgląd i CI.
 
 ## Przekazanie między sesjami
@@ -30,3 +30,4 @@ Każdą porcję zapisz w dzienniku: zakres, audyt, wynik, następny krok. Przy z
 - 2026-12-12 — [IV: osiem motywów](../audits/2026-12-12-petla-iv-motywy.md). Dwa nowe wątki, 6 wycofań i 10 korekt, indeks 283/283. [Sieć](../audits/2026-12-12-petla-iv-siec.md) 174/174. W V zacząć od gwiazdy w Boskiej komedii i od pytania Demiana o strach. Nie przypisywać bohaterom wiedzy z pierwowzoru.
 - 2026-12-12 — [V: literatura i kultura](../audits/2026-12-12-petla-v-literatura.md). Cztery pierwowzory, dwie bajki i trzy zakończenia. Wycofano 7 pytań, skorygowano 6, indeks 276/276, [sieć](../audits/2026-12-12-petla-v-siec.md) 109/109. W VI zacząć od powtarzalnych streszczeń w analizach scen i dawnych zapowiedzi w opracowaniach. Oddzielać prozę od zapisów i historii.
 - 2026-12-12 — [V: dopełnienie literackie](../audits/2026-12-12-petla-v-dopelnienie.md). Mały Książę, Agamemnon i Księga Rodzaju. Dalsza lektura snu Baoyu, Piekła XXVII i Cervantesa I.7 oraz I.22. Sieć 120/120, indeks 276/276. VI pozostaje następnym etapem.
+- 2026-12-12 — [VI: redakcja](../audits/2026-12-12-petla-vi-redakcja.md). 34 karty, H167 wycofano, 275/275 w indeksie, [sieć](../audits/2026-12-12-petla-vi-siec.md) 183/183. VII: porównać oba wydania, historię i wszystkie pytania od początku drugiej rundy.

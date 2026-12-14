@@ -15,6 +15,11 @@ konteksty: [boska-komedia]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Podróż"
+    zmiana: "114 i 116. Vergilius nie zmienia celu. Pytanie o udziałowca zadaje Hong Lu."
+    poprzednio: |
+      W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”) potwierdza cel: „Jedziemy do Gniazdo K Corp.” — i poucza firmowe zaplecze: „Przejdziemy bez wiz, na podstawie zwolnienia.”, „Za Limbus Company stoją udziałowcy z najróżniejszych branż.”, a „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[kontrola|Kontrola]]). Przed punktem kontrolnym grozi „porzućcie wszelką nadzieję”, a na nim — pierwszy raz od Prologu — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante. Gdyby ktoś tutaj zrobił coś nieprzewidzianego… Trudno byłoby panu, Dante, wziąć całą odpowiedzialność na siebie.” Na notatkowe pytanie Dantego, czy ten pochodzi z Gniazda czy z Zaułków, odpowiada milczeniem ([[gniazda|Gniazda]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
     zmiana: "Odpowiedź Faust nie jest potwierdzeniem doręczenia."
     poprzednio: |
       W [[ostatni-strzal|Ostatnim strzale]] pojawia się tylko z imienia, ale scena kończy się właśnie nim. [[faust|Faust]] obiecuje umierającej [[saude|Saude]]: „Przekażę panu Vergiliusowi pozdrowienia”, a Saude odpowiada: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?”. Faust milknie i mówi tylko „Tak” — więc wiadomość dochodzi, ale jej treści nikt nie wyjaśnia. Dla Saude Vergilius był powodem, żeby przyjść do kasyna, i żalem, że „tym razem tak chciałam chociaż się przywitać…” ([[lcc|LCC]]; [[saude|Saude]]).
@@ -159,7 +164,7 @@ Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sony�
 W [[nucenie|drodze do K Corp.]] mówi, że [[charon|Charon]] utknęła w długim tunelu. To Dante porównuje jej los i los przewodnika z własnym zapomnianym życiem. Nie wypowiada tej myśli na głos. Vergilius sam urywa rozmowę: „Pańską pracą jest kierowanie nimi, a nie zaprzyjaźnianie się ze mną.” [[szaszlyki-na-pokladzie|W drodze powrotnej]] Dante patrzy na Sinclaira i pyta o tunel. Vergilius milczy, a odpowiada Rodion.
 }}
 {{opracowanie
-W etapie 3-2 przyłapany na słowie („Rzadko mi się zdarza przejęzyczyć.”) potwierdza cel: „Jedziemy do Gniazdo K Corp.” — i poucza firmowe zaplecze: „Przejdziemy bez wiz, na podstawie zwolnienia.”, „Za Limbus Company stoją udziałowcy z najróżniejszych branż.”, a „Skoro kontrola jest drobiazgowa, to znaczy, że wokół roi się od chętnych na cudze przepustki.” ([[kontrola|Kontrola]]). Przed punktem kontrolnym grozi „porzućcie wszelką nadzieję”, a na nim — pierwszy raz od Prologu — wysiada z Grzesznikami: „Bo to jest Gniazdo, Dante. Gdyby ktoś tutaj zrobił coś nieprzewidzianego… Trudno byłoby panu, Dante, wziąć całą odpowiedzialność na siebie.” Na notatkowe pytanie Dantego, czy ten pochodzi z Gniazda czy z Zaułków, odpowiada milczeniem ([[gniazda|Gniazda]]).
+„Dobrze usłyszałeś, Gregor. Jedziemy do Gniazda K Corp.” Przed [[kontrola|kontrolą]] Vergilius odpowiada na pytania o drogę i zwolnienie z wiz. Kiedy Hong Lu wspomina udziałowca z H Corp., przewodnik zasłania się niewiedzą i wraca do sprawy przepustek.
 }}
 
 {{opracowanie

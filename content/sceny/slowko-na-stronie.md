@@ -21,6 +21,11 @@ tagi: [fikserzy, l-corp, loch]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "Przywrócono brzmienie prywatnej oceny Vergiliusa."
+    poprzednio: |
+      Przy całej załodze [[vergilius|Vergilius]] zachwala doświadczenie Ayi i Hopkinsa. Sam na sam z Dantem nazywa ich „popychadłami z samego dołu”. Nie cofa tego, co mówił o znajomości filii. Ostrzega, żeby na nich nie polegać. Dopiero z [[fikserzy|zapisków Kierownika]] dowiadujemy się, że ósmy stopień jest przedostatni.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Rozdzielono miejsce w hierarchii i ocenę przewodnika. Skalę podają późniejsze zapiski."
     poprzednio: |
       Vergilius uprzedza: „to Fikserzy 8. stopnia”. Dante nie wie, co to znaczy, więc Vergilius wyjaśnia: „…Czyli popychadła z samego dołu” ([[fikserzy|Fikserzy]]). Stopień Fiksera mówi więc o jego pozycji, a ósmy jest najniższy albo jednym z najniższych. Etap wcześniej Vergilius zapewniał, że ci Fikserzy „mają doświadczenie” i „poradzą sobie w nagłych sytuacjach”. Faust mówiła o nich: „Doświadczeni ludzie, którzy już nieraz odwiedzali filie L Corp.”. Teraz, gdy nikt nie słucha, Vergilius ocenia ich zupełnie inaczej. [[ishmael|Ishmael]] mówiła, że „zalatuje od nich marną pensyjką”, a jej słowa pasują do popychadeł lepiej niż marzenia [[don-quixote|Don Quixote]] o szlachetnych bohaterach ([[pierwszy-loch|Pierwszy loch]]).
@@ -95,7 +100,7 @@ Vergilius uśmiechnął się krzywo, poklepał mnie po ramieniu i powoli ruszył
 {{opracowanie
 ### Popychadła z samego dołu
 
-Przy całej załodze [[vergilius|Vergilius]] zachwala doświadczenie Ayi i Hopkinsa. Sam na sam z Dantem nazywa ich „popychadłami z samego dołu”. Nie cofa tego, co mówił o znajomości filii. Ostrzega, żeby na nich nie polegać. Dopiero z [[fikserzy|zapisków Kierownika]] dowiadujemy się, że ósmy stopień jest przedostatni.
+Przy całej załodze [[vergilius|Vergilius]] zachwala doświadczenie Ayi i Hopkinsa. Sam na sam z Dantem mówi o nich krótko: „…Czyli popychadła z samego dołu”. Nie cofa tego, co mówił o znajomości filii. Ostrzega, żeby na nich nie polegać. Dopiero z [[fikserzy|zapisków Kierownika]] dowiadujemy się, że ósmy stopień jest przedostatni.
 }}
 
 {{model pewnosc=40 pytanie="Czy ostrzeżenie Vergiliusa dotyczy także Yuri?"

@@ -9,6 +9,11 @@ watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu]
 konteksty: [lustro-yi-sanga]
 tagi: [lustro]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "006 i 008. Zamiast zapowiedzi kolejnego etapu wskazano, kto rozumie Faust i za co odpowiada Dante."
+    poprzednio: |
+      Lustro, pisane wielką literą, pojawia się po raz pierwszy w ustach [[faust|Faust]], gdy tłumaczy [[ishmael|Ishmael]], dlaczego [[mephistopheles|Mephistopheles]] nie jest tylko środkiem transportu: „Czyżby pani sądziła, że zbudowałam Mephistophelesa wyłącznie jako środek transportu?”. Mówi: „Gdy wydobędzie się z Lustra wszystkie możliwości…”, a [[yi-sang|Yi Sang]] kończy: „…to i rozwój nie zna granic”. Faust wiąże to z siłą, którą Grzesznicy mogą zyskać dzięki produktowi ubocznemu, „który powstaje, gdy silnik »spożywa« paliwo” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Czym są owe możliwości, wyjaśnia dopiero w następnym etapie — to [[tozsamosci|Tożsamości]] z „lustrzanych światów” (zob. niżej). Jak Lustro ma się do autobusu, wciąż nie wiadomo.
   - data: "2026-11-28 17:00"
     fragment: Opis
     zmiana: W scenie „Nie są państwo statkiem Tezeusza” Faust wyjaśnia, że możliwości wydobywane z Lustra to Tożsamości z lustrzanych światów — zdanie, że nie wiadomo, czym one są, przestało być prawdziwe.
@@ -29,7 +34,7 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Lustro, pisane wielką literą, pojawia się po raz pierwszy w ustach [[faust|Faust]], gdy tłumaczy [[ishmael|Ishmael]], dlaczego [[mephistopheles|Mephistopheles]] nie jest tylko środkiem transportu: „Czyżby pani sądziła, że zbudowałam Mephistophelesa wyłącznie jako środek transportu?”. Mówi: „Gdy wydobędzie się z Lustra wszystkie możliwości…”, a [[yi-sang|Yi Sang]] kończy: „…to i rozwój nie zna granic”. Faust wiąże to z siłą, którą Grzesznicy mogą zyskać dzięki produktowi ubocznemu, „który powstaje, gdy silnik »spożywa« paliwo” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Czym są owe możliwości, wyjaśnia dopiero w następnym etapie — to [[tozsamosci|Tożsamości]] z „lustrzanych światów” (zob. niżej). Jak Lustro ma się do autobusu, wciąż nie wiadomo.
+[[zadnego-klamstwa-nie-bylo|Faust]] obiecuje Grzesznikom, że dzięki temu, co powstaje przy spalaniu paliwa, mogą stać się silniejsi. Zaczyna mówić o wydobywaniu możliwości z Lustra. [[yi-sang|Yi Sang]] potrafi dokończyć zdanie, ale [[dante|Dante]] dopiero przy [[nie-sa-panstwo-statkiem-tezeusza|pierwszej zmianie Tożsamości]] dowiaduje się, co sam ma z tymi możliwościami zrobić.
 }}
 
 {{opracowanie

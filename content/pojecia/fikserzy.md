@@ -8,6 +8,11 @@ tagi: [fikserzy, miasto]
 frakcje: [biuro-hak]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Popychadła z samego dołu"
+    zmiana: "Przywrócono dosłowne słowa Vergiliusa o stopniu Fikserów."
+    poprzednio: |
+      W [[slowko-na-stronie|rozmowie z Dantem]] Vergilius mówi o „popychadłach z samego dołu”. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają ósmy stopień, choć w zapiskach Kierownika poniżej ósmego jest jeszcze dziewiąty. Więcej niż o samej skali ta uwaga mówi o tym, ile zaufania przewodnik radzi w nich pokładać.
+  - data: "2026-12-12 23:59"
     fragment: "Pióro w biurze"
     zmiana: "Hopkins mówi za siebie, nie przedstawia decyzji biura o podziale sprzętu."
     poprzednio: |
@@ -64,7 +69,7 @@ Przed filią L Corp. czekają dwaj kolejni Fikserzy ósmego stopnia, [[aya|Aya]]
 ## Popychadła z samego dołu
 
 {{opracowanie
-W [[slowko-na-stronie|rozmowie z Dantem]] Vergilius mówi o „popychadłach z samego dołu”. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają ósmy stopień, choć w zapiskach Kierownika poniżej ósmego jest jeszcze dziewiąty. Więcej niż o samej skali ta uwaga mówi o tym, ile zaufania przewodnik radzi w nich pokładać.
+W [[slowko-na-stronie|rozmowie z Dantem]] Vergilius kwituje ich stopień słowami „…Czyli popychadła z samego dołu”. [[yuri|Yuri]], [[aya|Aya]] i [[hopkins|Hopkins]] mają ósmy stopień, choć w zapiskach Kierownika poniżej ósmego jest jeszcze dziewiąty. Więcej niż o samej skali ta uwaga mówi o tym, ile zaufania przewodnik radzi w nich pokładać.
 }}
 
 ## Pióro w biurze

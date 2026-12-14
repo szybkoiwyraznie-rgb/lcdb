@@ -15,6 +15,12 @@ watki: [skarb-u-kresu-piekla]
 sekcje_analizy:
   - "Nie wnoszę sprzeciwu → Nie wnoszę sprzeciwu"
 tagi: [kasyno, los-mariachis, jurodiwi, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "094. Ten sam zwrot o przyjaciołach poprzedza dwie różne reakcje na wynik."
+    poprzednio: |
+      Narracja zaczyna od skutków podsłuchu: „Ujrzeliśmy wszędzie bryzgi krwi, ślady, które zostały z Szefa Ekipy Tieqiu, i niejakiego Sonyę, który łagodnie się do nas uśmiechał.” ([[sonya|Sonya]]). Sonya „obiema dłońmi rozłożył na stole wszystkie karty”: „Gra skończona. Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — po czym „otworzył drzwi, wyszedł i już nie wrócił”, a „w pokoju nagle rozległy się puste oklaski” ([[rodion|Rodion]]). [[aida|Aida]] nie jest „taka wyluzowana jak Sonya”: „Skoro przyprowadziłaś przyjaciół, to ja też przedstawię wam paru moich.” — salę wypełniają [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]]. [[gregor|Gregor]] unosi brew nad kultem sali („…No, ten, wasi ludzie chyba mówili, że hazard jest wyłącznie dla zabawy.”), a Aida odpowiada kultem: „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?”. Rodion trafia jej plan bez trudu: „Niezależnie od tego, kto wygra, i tak chciałaś się przebić siłą. Tak?” — „Pff. Pomyśl. Mam siłę, mam ludzi, i co, oddam Złotą Gałąź za jedną wygraną partyjkę?”. „No dobra. Tym lepiej. Bo mnie też już od dawna nosiło.” — i bójka o windę do podziemi staje ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]; [[podziemia-kasyna|Podziemia kasyna]]).
 utworzono: 2026-12-05
 ---
 
@@ -59,5 +65,5 @@ Za to w pokoju nagle rozległy się puste oklaski.
 {{opracowanie
 ### Nie wnoszę sprzeciwu
 
-Narracja zaczyna od skutków podsłuchu: „Ujrzeliśmy wszędzie bryzgi krwi, ślady, które zostały z Szefa Ekipy Tieqiu, i niejakiego Sonyę, który łagodnie się do nas uśmiechał.” ([[sonya|Sonya]]). Sonya „obiema dłońmi rozłożył na stole wszystkie karty”: „Gra skończona. Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — po czym „otworzył drzwi, wyszedł i już nie wrócił”, a „w pokoju nagle rozległy się puste oklaski” ([[rodion|Rodion]]). [[aida|Aida]] nie jest „taka wyluzowana jak Sonya”: „Skoro przyprowadziłaś przyjaciół, to ja też przedstawię wam paru moich.” — salę wypełniają [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]]. [[gregor|Gregor]] unosi brew nad kultem sali („…No, ten, wasi ludzie chyba mówili, że hazard jest wyłącznie dla zabawy.”), a Aida odpowiada kultem: „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?”. Rodion trafia jej plan bez trudu: „Niezależnie od tego, kto wygra, i tak chciałaś się przebić siłą. Tak?” — „Pff. Pomyśl. Mam siłę, mam ludzi, i co, oddam Złotą Gałąź za jedną wygraną partyjkę?”. „No dobra. Tym lepiej. Bo mnie też już od dawna nosiło.” — i bójka o windę do podziemi staje ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]; [[podziemia-kasyna|Podziemia kasyna]]).
+[[sonya|Sonya]] i [[aida|Aida]] po kolei nazywają ludzi, którzy wpadli do sali, przyjaciółmi Rodion. Dla niego to okazja, żeby się przywitać i uznać wygraną Rodii. Dla niej to pretekst, żeby zaprosić własnych przyjaciół. Karty można już odłożyć. Nawet [[rodion|Rodion]], która wygrała i mogłaby domagać się nagrody, cieszy się na bójkę. „Bo mnie też już od dawna nosiło”.
 }}

@@ -1,3 +1,7 @@
+## 2026-12-12 — Drobne zgrzyty
+
+[[lodowy-zamek|Sonya]] mówi o drobnych zgrzytach. [[rodion|Rodia]] przypomina mu, że zaczynali właśnie po to, żeby pomagać drobnym ludziom. Gdy ona sama prosi, żeby już nie musiała opowiadać, Sonya tłumaczy, do czego służy konfesjonał.
+
 ## 2026-12-12 — Kto kogo oswaja?
 
 W Calw [[maly-ksiaze|sekret lisa]] przechodzi z ust Dantego do ust Demiana. Na ulicach Gniazda [[outis|Outis]] pamięta, co krzyczał umierający Sinclair. Jej słowa o znanym bólu brzmią jak odpowiedź chórowi z [[agamemnon|Agamemnona]]. A skąd wśród wrzasków gapiów wziął się [[boska-komedia|głos spiżowego byka]]?
@@ -410,7 +414,7 @@ Na pokładzie [[mephistopheles|Mephistophelesa]] [[rodion|Rodion]] przerywa rozm
 
 ## 2026-12-06 — Zwolnienie i Barwny Fikser
 
-Droga do Gniazdo K Corp. zaczyna się od przyłapania przewodnika na słowie: [[gregor|Gregor]] słyszał o „Zaułkach Dystryktu 11”, a cel brzmi „Gniazdo K Corp.” — „Rzadko mi się zdarza przejęzyczyć.” ([[kontrola|Kontrola]]). Wiz nie ma nikt, ale jest „zwolnienie”: „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” — jak udziałowiec z H Corp., który osobiście odwiedził rodzeństwo [[hong-lu|Hong Lu]] po „czerwony paszport”. Nieproszonych gości przy autobusie oddział załatwia po drodze, a na punkcie kontrolnym [[vergilius|Vergilius]] zabrania rozrób słowami „porzućcie wszelką nadzieję” — i wysiada z Grzesznikami pierwszy raz od Prologu: „Bo to jest Gniazdo, Dante.” [[sinclair|Sinclair]] pochlipywa w kolejce, uspokajany szeptami.
+[[gregor|Gregor]] wolałby usłyszeć, że jadą do Zaułków Dystryktu 11. [[vergilius|Vergilius]] potwierdza jednak, że celem jest Gniazdo. Firma ma zwolnienie z wiz, ale do [[kontrola|kontroli]] muszą podejść wszyscy. W kolejce pochlipuje [[sinclair|Sinclair]].
 
 W zapiskach Dantego przybywa geografia ([[gniazda|Gniazda]] — z pytaniem o własne pochodzenie, na które Vergilius „mnie zignorował”) i zawód [[fikserzy|Fikserów]]: „nie każdy, kto chce, może nim zostać”, stopnie od 9. do 1., a nad nimi „osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” ([[kim-jest-vergilius|Kim jest Vergilius?]]). W lustrze [[heathcliff|Heathcliffa]] zjawia się [[poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff|Południowa Sekcja 4 Stowarzyszenia Seven]] — profiler bez szkół: „jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.” ([[tozsamosci|Tożsamości]]).
 

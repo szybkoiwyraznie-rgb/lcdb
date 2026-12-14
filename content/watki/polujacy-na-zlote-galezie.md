@@ -14,6 +14,11 @@ tagi: [galaz, hermann, zdrada, g-corp]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Ludzie N Corp. przed wyprawą"
+    zmiana: "133. Rejestr mówi o ruchu ludzi. Układ jest domysłem Effiego, a cel wyprawy pozostaje niepewny."
+    poprzednio: |
+      Przed trzecią operacją o ruchach Skrzydła wiadomo już w drodze. [[effie|Effie]] mówi przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]], że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — i że Skrzydło „oficjalnie się z tym nie afiszowało”, choć przeszło przez kontrolę [[k-corp|K Corp.]]. [[saude|Saude]] dodaje, że droga „nie będzie usłana różami, o tak” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Ludzie N Corp. przed wyprawą"
     zmiana: "W kasynie rywale działali wspólnie, a w D-02 pojawiła się grupa Hermann."
     poprzednio: |
       Trzecia operacja przynosi pierwszy ślad zorganizowanej konkurencji. [[effie|Effie]] mówi przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]], że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — i że Skrzydło „oficjalnie się z tym nie afiszowało”, choć przeszło przez kontrolę [[k-corp|K Corp.]]. [[saude|Saude]] dodaje, że droga „nie będzie usłana różami, o tak” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
@@ -108,7 +113,7 @@ Hermann mówi o Grzesznikach pewnie: „Wy… nie umieracie, ale my… będziemy
 ## Ludzie N Corp. przed wyprawą
 
 {{opracowanie
-Przed trzecią operacją o ruchach Skrzydła wiadomo już w drodze. [[effie|Effie]] mówi przed [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]], że „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my” — i że Skrzydło „oficjalnie się z tym nie afiszowało”, choć przeszło przez kontrolę [[k-corp|K Corp.]]. [[saude|Saude]] dodaje, że droga „nie będzie usłana różami, o tak” ([[znana-twarz-na-drodze|Znana twarz na drodze]]).
+[[znana-twarz-na-drodze|Effie]] i [[saude|Saude]] zajrzeli do rejestru kontroli. Ludzie [[n-corp|N Corp.]] przybyli na kilka tygodni przed Grzesznikami. „Oficjalnie się z tym nie afiszowali”. Skoro [[k-corp|K Corp.]] ich przepuściło, Effie podejrzewa układ. [[faust|Faust]] przestrzega, że mogą szukać czegoś innego niż Gałąź.
 }}
 
 {{opracowanie

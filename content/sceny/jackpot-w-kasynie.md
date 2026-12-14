@@ -20,6 +20,11 @@ utworzono: 2026-12-03
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Analiza"
+    zmiana: "074. Rozdzielono zarzut Ishmael, relację Dantego i oczekiwanie Saude."
+    poprzednio: |
+      Z początku kamuflaż działa bez zarzutu: ochroniarze kasyna z przyzwyczajenia skłaniają głowy na widok strojów tingtangowców, a [[saude|Saude]] i [[effie|Effie]] wtapiają się w tłum przy wymianie żetonów jak krupierzy z wieloletnim stażem. Chwilę później [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przed zabawą przy maszynie, ześlizguje dłoń na guzik automatu z pozostawioną grą — i przez oklejenie naklejkami życzeń natychmiast rozbija bank, choć według [[faust|Faust]] „trafić jackpot zaraz po wejściu - to tutaj rzecz niemożliwa”. [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] podchodzi z żądaniem dokumentów, [[ishmael|Ishmael]] smaga Kierownika szeptanym wyrzutem, a [[gregor|Gregor]] z przerażeniem odkrywa, że [[ryoshu|Ryōshū]] weszła do środka we własnym stroju („Nie noszę cudzych łachów.”). Gdy załamany Effie wzywa Faust na ratunek, ta oświadcza spokojnie, że „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” — a Dante kwituje klęskę infiltracji rozkazem: „Idziemy zabijać i ginąć.” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[moc-zyczen|Moc Życzeń]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
     zmiana: "Saude mówi o utracie Mocy. Wygrana Rodion dotyczy innego pytania, czy można zwyciężyć bez naklejki."
     pewnosc_poprzedniego: 30
     poprzednio: |
@@ -131,7 +136,7 @@ Dzięki temu chyba wreszcie stało się dla mnie jasne, co mam robić.
 {{opracowanie
 ### Kasyno - poziom 1
 
-Z początku kamuflaż działa bez zarzutu: ochroniarze kasyna z przyzwyczajenia skłaniają głowy na widok strojów tingtangowców, a [[saude|Saude]] i [[effie|Effie]] wtapiają się w tłum przy wymianie żetonów jak krupierzy z wieloletnim stażem. Chwilę później [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przed zabawą przy maszynie, ześlizguje dłoń na guzik automatu z pozostawioną grą — i przez oklejenie naklejkami życzeń natychmiast rozbija bank, choć według [[faust|Faust]] „trafić jackpot zaraz po wejściu - to tutaj rzecz niemożliwa”. [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] podchodzi z żądaniem dokumentów, [[ishmael|Ishmael]] smaga Kierownika szeptanym wyrzutem, a [[gregor|Gregor]] z przerażeniem odkrywa, że [[ryoshu|Ryōshū]] weszła do środka we własnym stroju („Nie noszę cudzych łachów.”). Gdy załamany Effie wzywa Faust na ratunek, ta oświadcza spokojnie, że „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” — a Dante kwituje klęskę infiltracji rozkazem: „Idziemy zabijać i ginąć.” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[moc-zyczen|Moc Życzeń]]).
+[[ishmael|Ishmael]] jest przekonana, że Don Quixote namówiła Kierownika do gry. [[dante|Dante]] przysięga, że wyciągnął rękę, żeby ją powstrzymać. W jednym oboje są zgodni: to on miał tu pilnować porządku. Sam przyznaje, że na widok wirujących obrazków coraz trudniej było mu grać surowego przełożonego. Tymczasem [[saude|Saude]] liczy na wygraną w każdym rozdaniu. Pierwsza wygrana przychodzi jednak jeszcze przed podejściem do stołu.
 }}
 
 {{opracowanie

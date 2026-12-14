@@ -17,6 +17,41 @@ tagi: [canto-iii, k-corp]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Przeciwnicy"
+    zmiana: "131. Skutki interwencji widać po tym, że Kierownik musi cofnąć zegar."
+    poprzednio: |
+      Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę K Corp.”, który wpada na wezwanie „Code Purple” i rozbraja Grzeszników w niecałą minutę. To nie walka o nic: [[vergilius|Vergilius]] prosi go wprost o „porządną, ognistą reedukację”, a potem patrzy „z widocznym zadowoleniem” i tłumaczy, że Grzesznicy „muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca” ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
+    zmiana: "127. Nie przypisano wszystkim ochroniarzom trwałej niewrażliwości."
+    poprzednio: |
+      Etap 3-6 wraca do tej samej czwórki i kończy się bez rozstrzygnięcia. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] tłumaczy, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i w walce ochroniarzy Skrzydła „nie da się pokonać”. Zwrotkę przynosi dopiero czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Rozmowa w autobusie nie jest końcem wyprawy. Cel pozostaje w Calw."
+    poprzednio: |
+      Ostatni etap wyprawy rozgrywa się już w [[mephistopheles|autobusie]], bez walki. [[vergilius|Vergilius]] czeka na Grzeszników „z lodowatą miną”, a [[charon|Charon]] liczy minuty spóźnienia; w przejściu zostaje sama [[don-quixote|Don Quixote]] i to na niej przewodnik wyładowuje rachunek za awanturę na punkcie kontrolnym. Przerywa jej pierwszą wymówkę („Nie. Źle.”), wylicza trzy poprzednie szaleństwa i żąda nie wyjaśnień, a „przepraszam” plus planu na przyszłość ([[rachunek-za-awanture|Rachunek za awanturę]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "133. To Siegfried zabiega o kontakt z Vergiliusem, a Don Quixote o podpis."
+    poprzednio: |
+      Etap 3-8 rozgrywa się w dwóch ruchach. Najpierw, gdy Grzesznicy „po dwunastu kolejnych porcjach bólu” są znów w komplecie, [[siegfried|Siegfried]] zagaduje [[vergilius|Vergiliusa]] jak kolegę z klubu i dowiaduje się, że ten „nie ma czasu wiernie merdać ogonem jak ty”; [[faust|Faust]] tłumaczy [[dante|Dantemu]] różnicę postaw między Fikserem trzymającym ze Skrzydłami a Fikserem niezależnym. Zaraz potem [[don-quixote|Don Quixote]] dostaje autograf, komunikat ogłasza „All code, clear”, a Siegfried znika „wystrzałem w niebo” ([[proba-sil|Próba sił]]; [[autograf|Autograf]]; [[fikserzy|Fikserzy]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "116. Przewodnik powtarza cel z 114. Nie zapowiada podróży do Zaułków."
+    poprzednio: |
+      W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na przejęzyczeniu — „chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11” — a kończy na punkcie kontrolnym, gdzie Vergilius wysiada z Grzesznikami i każe „porzućcie wszelką nadzieję” na rozróby ([[kontrola|Kontrola]]). Nieproszonych gości przy autobusie (zbiry z Zaułków) oddział załatwia po drodze; Sinclair na kontrolę pochlipywa, uspokajany przez [[rodion|Rodion]] i [[gregor|Gregora]].
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "W notatce Dante odróżnia zadanie LCB od celu całej firmy."
+    poprzednio: |
+      W notatkach Dantego, które płyną razem z tym etapem, pięć zdań o firmie: „Limbus Company. Firma, w której pracuję.” — „To słowo… najtrudniej mi wyjaśnić”, „nikt mi niczego nie mówi”, zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB”, a „każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "114. Zamiast utożsamiać świat Charon z melodią, wskazano, kto zauważa pierwsze oznaki lęku."
+    poprzednio: |
+      Etapy wyprawy do K Corp. otwierają trzecie Canto na [[mephistopheles|pokładzie Mephistophelesa]]: [[charon|Charon]] nuci melodię, która „jest cichy i bezbarwny” świat — „Utknęła w długim, długim tunelu” — a [[vergilius|Vergilius]] wyznacza cel: „Gniazdo K Corp.” w Dystrykcie 11. Pierwszą Złotą Gałąź Grzesznicy świętują opowieściami o wyczynach w J Corp.; [[sinclair|Sinclair]] od samej wzmianki o K Corp. blednie, łapie oddech i wymiotuje na podłogę autobusu. [[faust|Faust]] nie zaprzecza, że „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników”, a Dante przyłapuje się na tym, że mówi „my” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
     zmiana: "Dante opisuje gwarny autobus. Nie podaje tytułu melodii Charon."
     poprzednio: |
       Powrót jest celowo cichy: „Odbiliśmy Złotą Gałąź, ale ponieśliśmy klęskę. Mimo to w autobusie było weselej niż zwykle, jakby wszyscy na siłę starali się o tym nie myśleć”. [[vergilius|Vergilius]] kupuje szaszłyki „dokładnie na liczbę osób”, [[charon|Charon]] nuci kolędę, a [[don-quixote|Don Quixote]] pyta o pozwolenie na jedzenie. Dante rezygnuje z mowy, bo „sam powiedziałem Sinclairowi, żeby nie dawał się spętać obecnej porażce” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
@@ -45,15 +80,15 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Etapy wyprawy do K Corp. otwierają trzecie Canto na [[mephistopheles|pokładzie Mephistophelesa]]: [[charon|Charon]] nuci melodię, która „jest cichy i bezbarwny” świat — „Utknęła w długim, długim tunelu” — a [[vergilius|Vergilius]] wyznacza cel: „Gniazdo K Corp.” w Dystrykcie 11. Pierwszą Złotą Gałąź Grzesznicy świętują opowieściami o wyczynach w J Corp.; [[sinclair|Sinclair]] od samej wzmianki o K Corp. blednie, łapie oddech i wymiotuje na podłogę autobusu. [[faust|Faust]] nie zaprzecza, że „cele naszych podróży są w pewnej mierze związane z losami poszczególnych Grzeszników”, a Dante przyłapuje się na tym, że mówi „my” ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+Na pokładzie [[mephistopheles|Mephistophelesa]] Grzesznicy prześcigają się w opowieściach o swoich wyczynach w kasynie. W końcu udało się zdobyć Gałąź. [[sinclair|Sinclair]] milczy. Zbladł i drży od chwili, gdy Vergilius wspomniał o K Corp. Z całej drużyny to [[nucenie|Meursault]] potrafi wskazać moment, kiedy się zaczęło.
 }}
 
 {{opracowanie
-W notatkach Dantego, które płyną razem z tym etapem, pięć zdań o firmie: „Limbus Company. Firma, w której pracuję.” — „To słowo… najtrudniej mi wyjaśnić”, „nikt mi niczego nie mówi”, zdobywanie Złotych Gałęzi to „tylko cel mojego działu, LCB”, a „każdy dział ma chyba własne cele, a wspólnego, nadrzędnego celu jakby nie było” ([[limbus-company|Limbus Company]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+Kiedy [[dante|Dante]] próbuje opisać [[limbus-company|Limbus Company]], uświadamia sobie, że dla każdego działu sukces może oznaczać coś innego. Własny oddział potrafi już rozliczyć z wyprawy. O tym, do czego firma wykorzysta zdobycz, nadal wie niewiele.
 }}
 
 {{opracowanie
-W etapie 3-2 droga do Gniazdo K Corp. zaczyna się od przyłapania Vergiliusa na przejęzyczeniu — „chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11” — a kończy na punkcie kontrolnym, gdzie Vergilius wysiada z Grzesznikami i każe „porzućcie wszelką nadzieję” na rozróby ([[kontrola|Kontrola]]). Nieproszonych gości przy autobusie (zbiry z Zaułków) oddział załatwia po drodze; Sinclair na kontrolę pochlipywa, uspokajany przez [[rodion|Rodion]] i [[gregor|Gregora]].
+[[kontrola|Gregor]] upewnia się, czy naprawdę jadą do Gniazda. Jeszcze po drodze muszą odeprzeć napad. Podczas odprawy do Grzeszników dołącza Vergilius. Nie zamierza zostawiać całej odpowiedzialności Dantemu.
 }}
 
 {{opracowanie
@@ -65,7 +100,7 @@ Etap 3-4 to już nie odprawa, ale cena. [[faust|Faust]] mówi bez osłonek, co z
 }}
 
 {{opracowanie
-Etap 3-8 rozgrywa się w dwóch ruchach. Najpierw, gdy Grzesznicy „po dwunastu kolejnych porcjach bólu” są znów w komplecie, [[siegfried|Siegfried]] zagaduje [[vergilius|Vergiliusa]] jak kolegę z klubu i dowiaduje się, że ten „nie ma czasu wiernie merdać ogonem jak ty”; [[faust|Faust]] tłumaczy [[dante|Dantemu]] różnicę postaw między Fikserem trzymającym ze Skrzydłami a Fikserem niezależnym. Zaraz potem [[don-quixote|Don Quixote]] dostaje autograf, komunikat ogłasza „All code, clear”, a Siegfried znika „wystrzałem w niebo” ([[proba-sil|Próba sił]]; [[autograf|Autograf]]; [[fikserzy|Fikserzy]]).
+Po dwunastu porcjach bólu Dante ma z powrotem cały oddział. [[proba-sil|Siegfried]] wypomina Vergiliusowi dziesiątki zaproszeń, na spotkania klubu. [[don-quixote|Don Quixote]] nie potrzebuje zaproszenia. Nim Siegfried odleci, zdąży zdobyć jego [[autograf|autograf]].
 }}
 
 {{opracowanie
@@ -73,7 +108,7 @@ Dopiero przed halą okazuje się, że wyprawa nie jest sama. Hamuje opancerzony 
 }}
 
 {{opracowanie
-Ostatni etap wyprawy rozgrywa się już w [[mephistopheles|autobusie]], bez walki. [[vergilius|Vergilius]] czeka na Grzeszników „z lodowatą miną”, a [[charon|Charon]] liczy minuty spóźnienia; w przejściu zostaje sama [[don-quixote|Don Quixote]] i to na niej przewodnik wyładowuje rachunek za awanturę na punkcie kontrolnym. Przerywa jej pierwszą wymówkę („Nie. Źle.”), wylicza trzy poprzednie szaleństwa i żąda nie wyjaśnień, a „przepraszam” plus planu na przyszłość ([[rachunek-za-awanture|Rachunek za awanturę]]).
+W [[rachunek-za-awanture|autobusie]] Charon liczy minuty spóźnienia. Vergilius przypomina Don Quixote, ile razy naraziła już drużynę na kłopoty. Zamiast kolejnego usprawiedliwienia chce usłyszeć przeprosiny i dowiedzieć się, co zrobi, żeby to się nie powtórzyło.
 }}
 
 {{opracowanie
@@ -99,11 +134,11 @@ Etap 3-5 („Tabu 2”) to dalszy ciąg tego samego starcia i osobnej fabuły ni
 }}
 
 {{opracowanie
-Etap 3-6 wraca do tej samej czwórki i kończy się bez rozstrzygnięcia. [[heathcliff|Heathcliff]] ma dość „najbardziej bezsensownej rzeczy na świecie”, [[ryoshu|Ryōshū]] odkłada miecz, a [[faust|Faust]] tłumaczy, że Helapoiesis „nieustannie uzupełnia utracone komórki ciała” i w walce ochroniarzy Skrzydła „nie da się pokonać”. Zwrotkę przynosi dopiero czyjś śmiech podpisany „???” ([[pociski-hp|Pociski HP]]).
+W [[pociski-hp|hali odpraw]] nawet śmiertelne rany ochroniarzy goją się po jednej dawce. Zaopatrzenie dostają prosto z Gniazda. Kiedy Faust daje do zrozumienia, że nie widzi sposobu na zwycięstwo, po hali niesie się śmiech.
 }}
 
 {{opracowanie
-Etap 3-7 sprowadza na halę samego [[siegfried|Siegfrieda]], „wielką gwiazdę K Corp.”, który wpada na wezwanie „Code Purple” i rozbraja Grzeszników w niecałą minutę. To nie walka o nic: [[vergilius|Vergilius]] prosi go wprost o „porządną, ognistą reedukację”, a potem patrzy „z widocznym zadowoleniem” i tłumaczy, że Grzesznicy „muszą zrozumieć, czym się kończy rozrabianie w Gnieździe, kiedy się nie zna swojego miejsca” ([[inwazja-siegfrieda|Siegfried]]; [[k-corp|K Corp.]]).
+[[siegfried|Siegfried]] przybywa na wezwanie Code Purple. [[inwazja-siegfrieda|Vergilius]] prosi, żeby oszczędził człowieka z zegarem zamiast głowy. Reszta ma zapamiętać, ile kosztuje awantura w Gnieździe. Siegfriedowi wystarcza na tę lekcję 46,5 sekundy.
 }}
 
 {{opracowanie

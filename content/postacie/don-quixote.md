@@ -14,6 +14,11 @@ konteksty: [don-kichot]
 tagi: [grzesznicy, fikserzy]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Określenie z opowieści o Sekcji 6 jest tu odmienione, nie jest cytatem."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** W [[pozoga-2|Calw]] próbuje go otrzeźwić pięściami. Przeprasza i opowiada, że jej dawni druhowie robili z nią to samo. Później proponuje mu [[selerze-otworz-sie|kolejną partię szachów]]. Z jego odmowy dowiadujemy się, jak wyglądają ich wieczory w autobusie. W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+  - data: "2026-12-12 23:59"
     fragment: "Podróż"
     zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
     poprzednio: |
@@ -243,7 +248,7 @@ Za [[gregor|Gregorem]] chowa się przed perspektywą jedzenia specjałów Ryōsh
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** W [[pozoga-2|Calw]] próbuje go otrzeźwić pięściami. Przeprasza i opowiada, że jej dawni druhowie robili z nią to samo. Później proponuje mu [[selerze-otworz-sie|kolejną partię szachów]]. Z jego odmowy dowiadujemy się, jak wyglądają ich wieczory w autobusie. W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+**[[sinclair|Sinclair]].** W [[pozoga-2|Calw]] próbuje go otrzeźwić pięściami. Przeprasza i opowiada, że jej dawni druhowie robili z nią to samo. Później proponuje mu [[selerze-otworz-sie|kolejną partię szachów]]. Z jego odmowy dowiadujemy się, jak wyglądają ich wieczory w autobusie. W Świecie Lustrzanym Południowej Sekcji 6 to ona jest ważną personą, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
 }}
 
 ## Pierwowzór
