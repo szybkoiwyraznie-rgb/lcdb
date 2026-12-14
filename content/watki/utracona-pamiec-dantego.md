@@ -5,13 +5,18 @@ tytul: Utracona pamięć Dantego
 rodzaj_watku: egzystencjalny
 stan: otwarty
 postacie: [dante, faust, vergilius, rodion]
-sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie, zapiski-dantego, punkt-startu, talent-i-geniusz]
+sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie, zapiski-dantego, punkt-startu, talent-i-geniusz, inwazja-siegfrieda]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, minis-i, canto-iv-niezmienny]
 epizody: [pantera-lew-i-wilk, prezentacja, poklad-autobusu, etap-yuri, nocny-postoj, klient-i-galaz]
 pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lcb-pda]
 konteksty: [boska-komedia]
 tagi: [pamiec]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Dwa wyjaśnienia"
+    zmiana: "Odkąd wskazuje czas, nie przyczynę. W archiwum 001 pierwsze zaburzenia poprzedzają przyjazd autobusu."
+    poprzednio: |
+      W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] Dante sam wskazuje inną przyczynę niż Faust: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości”. Po jednej stronie stoi więc zegarowa głowa, z którą według Faust „pamięć nie może być w całości”. Po drugiej — chwila zawarcia [[kontrakt-z-dantem|kontraktu]], po której, według Dantego, przeszłość zniknęła całkowicie.
   - data: "2026-12-12 23:59"
     fragment: "Dwa wyjaśnienia"
     zmiana: "Utrata pamięci zaczyna się przed kontraktem. Jak w portrecie Dantego, następstwo nie przesądza o cenie."
@@ -45,7 +50,7 @@ Opowieść zaczyna się od bohatera, który nie wie, kim był. W scenie [[kontra
 ## Dwa wyjaśnienia
 
 {{opracowanie
-W scenie [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]] Dante sam wskazuje inną przyczynę niż Faust: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości”. Po jednej stronie stoi więc zegarowa głowa, z którą według Faust „pamięć nie może być w całości”. Po drugiej — chwila zawarcia [[kontrakt-z-dantem|kontraktu]], po której, według Dantego, przeszłość zniknęła całkowicie.
+[[czas-ktory-da-sie-cofnac|Dante]] mówi: „Odkąd powtórzyłem jej słowa, nie pamiętam nic z przeszłości.” Potrafi umiejscowić w czasie chwilę, po której nie pamięta już nic. Wcześniej jednak, zanim jeszcze wysiadła Faust, w środku groźby zapomniał, dlaczego go zaatakowano. To Faust wiąże luki z jego głową. Dante mówi, kiedy się ich przestraszył.
 }}
 
 {{model pewnosc=40 pytanie="Czy kontrakt pogłębił luki w pamięci Dantego?"
@@ -66,6 +71,10 @@ Pamięć odzywa się przy dwóch słowach. Przy słowie „Fikser” Dante mówi
 
 {{opracowanie
 W Canto I Dante sam wyznacza granicę swojej pamięci: nie wie, „jak wyglądało moje życie, zanim wymieniono mi głowę”. Zakłada przy tym, że i wtedy, i teraz jego zatrudnienie było przymusowe, ale wnioskuje to tylko „po tym, co tu i teraz” ([[to-byl-moj-wybor|To był mój wybór]]; [[zegarowa-glowa|Zegarowa głowa]]).
+}}
+
+{{opracowanie
+[[dwunastu-grzesznikow|Rodion]] wyobraża sobie, że dawny Kierownik był grubą rybą w Gnieździe. Liczy, że wrócą mu stare nawyki i zaczną zarabiać. [[inwazja-siegfrieda|Vergilius]] używa podobnego określenia, ale po porażce z Siegfriedem. Nie obiecuje pieniędzy. Przypomina Dantemu, że utrata pamięci nie zwalnia go z odpowiedzialności. Ani jedno, ani drugie nie podaje nazwy stanowiska.
 }}
 
 ## Tamto „ja”

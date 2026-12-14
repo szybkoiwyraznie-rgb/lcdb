@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-08-135-canto-iii-unikajacy-etap-3-9.md
 postacie: [dante, vergilius, charon, don-quixote, gregor, rodion, ishmael, heathcliff]
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-jest-vergilius]
+watki: [kim-jest-vergilius, umowa-grzesznikow]
 pojecia: [fikserzy]
 sekcje_analizy:
   - "Spóźnieni → Spóźnieni"

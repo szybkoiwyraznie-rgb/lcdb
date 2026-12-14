@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-11-28-016-canto-i-nieprzynalezny-etap-1-3.md
 postacie: [dante, ryoshu, sinclair, don-quixote]
 dzielnice: [zaulki, dystrykt-4]
 miejsca: [mephistopheles]
-watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
+watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego, umowa-grzesznikow]
 pojecia: [zegarowa-glowa]
 frakcje: [szczury]
 sekcje_analizy:

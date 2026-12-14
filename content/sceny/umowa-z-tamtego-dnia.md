@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-12-08-135-canto-iii-unikajacy-etap-3-9.md
 postacie: [dante, vergilius, don-quixote]
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-jest-vergilius, utracona-pamiec-dantego]
+watki: [kim-jest-vergilius, utracona-pamiec-dantego, umowa-grzesznikow]
 sekcje_analizy:
   - "Gotowa odpowiedź → Gotowa odpowiedź"
   - "Umowa → Umowa"

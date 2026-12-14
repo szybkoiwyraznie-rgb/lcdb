@@ -1,3 +1,7 @@
+## 2026-12-12 — Trzy obietnice w autobusie
+
+[[kontrakt-w-ciemnym-lesie|Dante]] powtarza za Faust kilka słów. [[zadnego-klamstwa-nie-bylo|Ishmael]] pyta, czy wolno jej zmienić pracę. A [[umowa-grzesznikow|Don Quixote]] wystarcza przypomnienie dnia, w którym przyjęto ją do firmy. Co właściwie wiąże każde z nich?
+
 ## 2026-12-12 — Co można cofnąć?
 
 [[gwiazda-prawdy|W filii]] Faust wyjaśnia, kogo obejmuje zegar. Przy [[jednym-kosem|Yuri]] Dante przekonuje się, co ta granica oznacza. A w [[przybycie-demiana|Calw]] to jego trzeba najpierw ocalić, żeby pozostali mogli wrócić.

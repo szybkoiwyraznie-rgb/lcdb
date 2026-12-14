@@ -9,6 +9,13 @@ watki: [utracona-pamiec-dantego]
 tagi: [pamiec, czas]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Skutek wymiany jest widoczny, ale Pantera nie mówi, że szukał wspomnień Dantego."
+    pewnosc_poprzedniego: 45
+    pewnosc: 45
+    poprzednio: |
+      Faust mówi o ukryciu głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
+  - data: "2026-12-12 23:59"
     fragment: Opis
     zmiana: W finale Canto III Demian sam odpowiada na pytanie Dantego o słyszenie jego głosu.
     poprzednio: |
@@ -39,7 +46,7 @@ W etapie 3-15 pytanie o głowę wraca z ust [[hong-lu|Hong Lu]], który zastanaw
 }}
 
 {{model pewnosc=45 pytanie="Czy zegarowa głowa była sposobem na ukrycie czegoś przed napastnikami?"
-Faust mówi o ukryciu głowy, a Pantera żałuje, że nie zobaczy twarzy ofiary i nie wyciągnie od niej odpowiedzi. Zamiana mogła więc być celowym zabiegiem: odebrała napastnikom twarz, mowę i wspomnienia, których szukali. Wiadomo jednak zbyt mało, by przesądzić, kto tej zamiany dokonał.
+[[pantera|Pantera]] zauważa wymianę głowy, a [[faust|Faust]] mówi o jej ukryciu. Napastnicy słyszą tylko tykanie, więc nawet gdyby Dante chciał odpowiedzieć, nie mógłby im zdradzić, gdzie jest [[gdzie-jest-gwiazda|gwiazda]]. Nie wiadomo, czy taki był cel wymiany. Być może ten sam zabieg pozbawił odpowiedzi również jego.
 }}
 
 {{opracowanie

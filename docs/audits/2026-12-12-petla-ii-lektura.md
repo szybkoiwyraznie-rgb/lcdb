@@ -1,0 +1,10 @@
+# Etap II — wcześniejsze sceny w świetle późniejszych
+
+[Plan](../plans/2026-12-12-petla-jakosci.md) · [Identyfikatory hipotez ze stanu 3ef94da](2026-12-12-petla-ii-hipotezy.md). Poniżej zapis zmian po pierwszym przeglądzie, nie nowa numeracja.
+
+## IIa. Prolog — siedem scen, archiwa fabularne 001, 003, 006, 008
+
+- **001, H084, H165, H314.** Pantera widzi zmianę głowy, ale żałuje, że nie zobaczy twarzy. Wzrost z 50 do 70% dotyczy wyboru konkretnej ofiary, nie znajomości jej twarzy ani drugiego rozkazu mistrzyni. Odpowiedzi o gwieździe chce Pantera. Dante traci dostęp do niej jeszcze przed kontraktem. H092 i H325 zostają na 40%. „Odkąd” nie znaczy „dlatego”. Wątek uwzględnia też interwencję przewodnika. H112: chronologia jabłka Yi Sanga pasuje, ale nie wyznacza jedynej wykładni.
+- **003, H054–055, H313, H326.** Przygotowane stanowisko i rozmowa o nieuwzględnionej odmowie przemawiają za celową rekrutacją (85 → 90%), nie przewidzeniem ataku. Rodion liczy na pieniądze, Vergilius w 131 przypomina obowiązki. Obie „grube ryby” to przypuszczenia. Obietnica Faust i późniejsza deklaracja przewodnika w 022 nie dowodzą, że bez Gałęzi da się wyryć Aspekt. W lesie słowa brakuje; zachowano H054, H055 i H326.
+- **006 i 008, H253, H324.** Zaprzeczenie Faust, dopowiedzenie Yi Sanga i obietnica przewodnika nie są jednym głosem. Rozdzielono motywację Ishmael (70 → 65%) i indywidualną obietnicę Don (45 → 55%). Zestawiono 016 i 135: wybór pracy nie oznacza swobody odejścia. H163 pozostaje otwarte: Faust nie tłumaczy protestu, a przewodnik już wcześniej odgaduje sens gestów. H181: metafora Yi Sanga nie rozstrzyga trwałości wspomnień.
+- **H203 i H048.** Powrót do 159 w związku z umowami. Faust nie przywołuje klauzuli milczenia ani nie potwierdza teorii kompasów. Ocenia wiek tunelu i przypuszcza, kto go wykopał. Tunel istnieje, nieznana jest jego relacja do szybu z 196. To korekta decyzji H048 z etapu I. H329 dotyczy późniejszego pościgu za linią zakazu, nie napastników w lesie; nie przenosić wiedzy między tymi scenami.

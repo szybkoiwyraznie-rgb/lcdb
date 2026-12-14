@@ -7,6 +7,12 @@ postacie: [dante, faust, vergilius]
 watki: [utracona-pamiec-dantego, skarb-u-kresu-piekla]
 miejsca: [filie-l-corp]
 tagi: [pamiec]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Złote Gałęzie"
+    zmiana: "Zapewnienie o łatwości po zebraniu Gałęzi nie rozstrzyga, czy są konieczne."
+    poprzednio: |
+      W Etapie 1-5 Aspekt dostaje warunek. [[vergilius|Vergilius]] przypomina Dantemu: „Mówiłem, że pozwolę panu wyryć Aspekt”. Dodaje: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego”. Chodzi o esencję technologii L Corp., czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Wyrycie Aspektu jest więc możliwe i bez nich, ale trudne. Gałęzie mają je ułatwić. Słowo znów boli Dantego: „zaczyna mnie łupać w głowie”. Dante pyta, co zamierzało zrobić „tamto ‘ja’”, czyli on sam sprzed utraty pamięci ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Opowieść wciąż nie mówi, czym Aspekt jest.
 utworzono: 2026-11-27
 ---
 
@@ -41,7 +47,7 @@ Co, u licha, zamierzało zrobić tamto “ja”?
 }}
 
 {{opracowanie
-W Etapie 1-5 Aspekt dostaje warunek. [[vergilius|Vergilius]] przypomina Dantemu: „Mówiłem, że pozwolę panu wyryć Aspekt”. Dodaje: „Jeśli zbierze pan tę esencję… Złote Gałęzie, nie będzie to już nic trudnego”. Chodzi o esencję technologii L Corp., czyli [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). Wyrycie Aspektu jest więc możliwe i bez nich, ale trudne. Gałęzie mają je ułatwić. Słowo znów boli Dantego: „zaczyna mnie łupać w głowie”. Dante pyta, co zamierzało zrobić „tamto ‘ja’”, czyli on sam sprzed utraty pamięci ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]). Opowieść wciąż nie mówi, czym Aspekt jest.
+W [[zakres-obowiazkow|autobusie]] za możliwość wyrycia Aspektu ręczy Faust. Mówi o wypełnieniu wszystkich zadań. [[pierwszy-loch|Vergilius]] później wymienia [[zlote-galezie|Złote Gałęzie]] i zapewnia, że po ich zebraniu wyrycie Aspektu nie będzie trudne. Nie wyjaśnia, czy bez nich jest możliwe. Dante zamiast o sposób pyta sam siebie o zamiar swojego [[utracona-pamiec-dantego|dawnego ja]].
 }}
 
 {{model pewnosc=70 pytanie="Czy propozycja, o której Vergilius mówi „kilka dni temu”, to obietnica Faust z pierwszego dnia w autobusie?"

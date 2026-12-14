@@ -1,6 +1,6 @@
 # Roadmapa Pętli Jakości — druga runda po 4-6
 
-**Wznowienie: etap II, Prolog (001–011).** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
+**Wznowienie: etap IIb, Canto I (012–054).** Punkt odniesienia `3ef94da`: 329 hipotez na 251 kartach, 133 sceny, 45 postaci. Ostatnia scena: „Strona czterdziesta druga”. Nie przesuwamy postępu, nie zmieniamy archiwów 001–234 i nie sięgamy po dalszą fabułę. Poprzednia runda: [Calw](../audits/2026-12-12-petla-calw.md) i [powiązania](../audits/2026-12-12-petla-powiazania.md).
 
 Po przerwie przeczytaj [instrukcję](../../AGENTS.md), sprawdź granicę i ostatni zapis poniżej. Zacznij od pierwszej niezakończonej pozycji. Jeśli przybyły sceny, rozdziel ustalenia do 4-6 od nowej dostawy. Nie przeliczaj identyfikatorów starego audytu po zmianie liczby pytań.
 
@@ -22,3 +22,4 @@ Każdą porcję zapisz w dzienniku: zakres, audyt, wynik, następny krok. Przy z
 
 - 2026-12-12 — plan zapisany. Audyt odnosi się do stanu po pierwszej Pętli, nie do początku PR #14.
 - 2026-12-12 — [I: 329 decyzji](../audits/2026-12-12-petla-ii-hipotezy.md). 23 pytania wycofane, 7 zmienionych, indeks 306/306. W II sprawdzić zwłaszcza H054–055, H084, H092, H112, H165, H313–314 i H329. Identyfikatory odnoszą się do stanu sprzed korekt.
+- 2026-12-12 — [IIa: Prolog](../audits/2026-12-12-petla-ii-lektura.md). Następnie IIb (Canto I), IIc (Canto II). H329 dotyczy innego pościgu niż w Prologu. W IIb zacznij od 012, przejdź przez filię D-02 do 052 i sprawdź 054.

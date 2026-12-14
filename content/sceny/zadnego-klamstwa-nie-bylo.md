@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-11-28-006-prolog-selva-oscura-etap-0-3.md
 postacie: [dante, vergilius, faust, charon, ishmael, don-quixote, yi-sang]
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company, szczury]
-watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu]
+watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu, umowa-grzesznikow]
 konteksty: [faust-goethego, lustro-yi-sanga]
 pojecia: [lustro, kontrakt-z-dantem]
 sekcje_analizy:
@@ -19,6 +19,13 @@ sekcje_analizy:
   - "Silnik, który płacze → Głód Mefiego"
 tagi: [autobus, kontrakt, lustro]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Faust zaprzecza wprost. Yi Sang kończy zdanie o rozwoju, a przewodnik mówi o ważniejszych zadaniach."
+    pewnosc_poprzedniego: 70
+    pewnosc: 65
+    poprzednio: |
+      Faust nie odpowiada na zarzut kłamstwa wprost. Zamiast tego pyta, czy Ishmael sądziła, że autobus zbudowano „wyłącznie jako środek transportu”, i mówi o sile, którą mogą zyskać Grzesznicy, oraz o „rozwoju”, który „nie zna granic”. Na początku następnego etapu Ishmael przyznaje: „Rozumiem… Więc o to chodziło” — wyjaśnienie najwyraźniej trafiło w sedno jej zarzutu ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Vergilius dodaje jednak drugą stronę obietnicy: gdy autobus ruszy, Ishmael dostanie „ważniejsze zadania”, a na to, żeby „dotrzeć do celu”, musi być cierpliwa. Obietnica, że będzie mogła iść naprzód, to więc zarówno wzrost siły, jak i sama droga. Opowieść nadal nie mówi, co dokładnie obiecano Ishmael ani kto to zrobił.
   - data: "2026-11-28 17:00"
     fragment: Analiza
     zmiana: W scenie „Nie są państwo statkiem Tezeusza” Ishmael przyjmuje wyjaśnienia Faust („Więc o to chodziło”), a Vergilius dodaje obietnicę ważniejszych zadań w drodze — obraz poszerzony.
@@ -101,10 +108,12 @@ Dante pyta, czy uciekinierów nie trzeba gonić. Jego słowa jak zwykle przekazu
 Po walce [[ishmael|Ishmael]] po raz pierwszy otwarcie się buntuje. Mówi, po co tu jest: „Dołączyłam tu, bo mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu”. Tymczasem jest, jak mówi, „jak jakieś Szczury, ciągle tylko bezsensowna przemoc”. Grozi, że poszuka „innej pracy”, jeśli Grzesznicy mają tylko „robić za bandę wynajętych osiłków”. [[don-quixote|Don Quixote]] protestuje, bo to przecież „zło, co nas napadło”, ale Ishmael ucisza ją w pół słowa.
 
 Faust odpowiada chłodno i formalnie. Pyta: „Nie przeczytała pani uważnie kontraktu?”, i przypomina, że „odejście z firmy nie jest dopuszczalne”. Grzesznicy są więc związani kontraktem z firmą i nie mogą z niej odejść. To inna umowa niż ta, którą Dante zawarł z nimi w lesie ([[kontrakt-z-dantem|Kontrakt z Dantem]]): Ishmael mówi o jej „podpisywaniu”, a Faust — o firmie. Ishmael sięga po ostatni argument: kontrakt zawarty pod wpływem kłamstwa nie powinien wiązać. Faust ani na chwilę nie przyznaje jej racji: „Bo żadnego kłamstwa nie było”.
+
+W [[umowa-z-tamtego-dnia|Gnieździe K Corp.]] tę samą zasadę przypomni Vergilius wszystkim Grzesznikom. Wcześniej powoła się jednak na [[umowa-grzesznikow|umowę z Don Quixote]], której treści nie zdradzi.
 }}
 
-{{model pewnosc=70 pytanie="Czy według Faust obietnica, że Ishmael będzie mogła „iść naprzód”, spełnia się przez siłę płynącą z Mephistophelesa?"
-Faust nie odpowiada na zarzut kłamstwa wprost. Zamiast tego pyta, czy Ishmael sądziła, że autobus zbudowano „wyłącznie jako środek transportu”, i mówi o sile, którą mogą zyskać Grzesznicy, oraz o „rozwoju”, który „nie zna granic”. Na początku następnego etapu Ishmael przyznaje: „Rozumiem… Więc o to chodziło” — wyjaśnienie najwyraźniej trafiło w sedno jej zarzutu ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Vergilius dodaje jednak drugą stronę obietnicy: gdy autobus ruszy, Ishmael dostanie „ważniejsze zadania”, a na to, żeby „dotrzeć do celu”, musi być cierpliwa. Obietnica, że będzie mogła iść naprzód, to więc zarówno wzrost siły, jak i sama droga. Opowieść nadal nie mówi, co dokładnie obiecano Ishmael ani kto to zrobił.
+{{model pewnosc=65 pytanie="Czy Ishmael i Faust tak samo rozumieją obietnicę postępu?"
+Faust zaprzecza, że firmie można zarzucić kłamstwo. Na dowód mówi o sile, którą daje silnik. O rozwoju bez granic mówi już Yi Sang. W [[nie-sa-panstwo-statkiem-tezeusza|dalszej rozmowie]] Vergilius obiecuje ważniejsze zadania. Być może Ishmael bardziej zależy na celu tej pracy niż na tym, jak silna się stanie.
 }}
 
 {{opracowanie

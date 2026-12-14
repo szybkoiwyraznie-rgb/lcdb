@@ -10,7 +10,7 @@ zapis: rozgrywka/zapisy/2026-11-28-012-canto-i-nieprzynalezny-etap-1-1.md
 postacie: [dante, heathcliff, ishmael, ryoshu, sinclair, vergilius, outis]
 dzielnice: [dystrykt-4]
 miejsca: [mephistopheles]
-watki: [kim-jest-vergilius, kim-sa-przybysze-z-autobusu]
+watki: [kim-jest-vergilius, kim-sa-przybysze-z-autobusu, umowa-grzesznikow]
 pojecia: [cofanie-zegara]
 sekcje_analizy:
   - "Twoja robota → Znowu do bitki"

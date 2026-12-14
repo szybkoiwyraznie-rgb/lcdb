@@ -11,6 +11,13 @@ pojecia: [herezja]
 tagi: [canto-iii, k-corp, gniazdo]
 interpretacje:
   - data: "2026-12-12 23:59"
+    fragment: "Dom Sinclaira"
+    zmiana: "W 159 istnieje nowy tunel. Niepewna jest relacja między nim a szybem z 196, nie samo istnienie przejścia."
+    pewnosc_poprzedniego: 35
+    pewnosc: 35
+    poprzednio: |
+      Kromer potrzebowała klucza do piwnicy. Później [[przybycie-demiana|Demian]] wyjaśnia, że chciała powtórzyć wydarzenia z Wigilii. Podobieństwo obu miejsc może więc być zamierzone, nawet jeśli żadne przejście nie łączy domu z [[filia-k-02|filią]].
+  - data: "2026-12-12 23:59"
     fragment: Dom Sinclaira
     zmiana: Odtworzenie sytuacji utraty monety nie potwierdza tożsamości miejsc.
     pewnosc_poprzedniego: 50
@@ -74,6 +81,6 @@ W tym samym domu, w którym rodzina jada razem śniadania, Sinclair wykrada rodz
 Wigilia kończy się w tym samym miejscu, ale już bez domu. „Zwykle już przy bramie powinienem był usłyszeć robota-psa, który zawsze witał mnie szczekaniem, ale dom tonął w cichej nocy”. Potem „raj, który obrócił się w ruinę”: ciała na podłodze, „odłamki maszyn, krew i strzępy ciała wylatują w powietrze i spadają z powrotem na podłogę”. Calw przestaje być miasteczkiem, a staje się sceną zbrodni, którą Dante ogląda dopiero po fakcie ([[wigilia|Wigilia]]; [[swieta-noc|Święta noc]]).
 }}
 
-{{model pewnosc=35 pytanie="Czy z piwnicy Sinclaira można przejść do filii?"
-Kromer potrzebowała klucza do piwnicy. Później [[przybycie-demiana|Demian]] wyjaśnia, że chciała powtórzyć wydarzenia z Wigilii. Podobieństwo obu miejsc może więc być zamierzone, nawet jeśli żadne przejście nie łączy domu z [[filia-k-02|filią]].
+{{model pewnosc=35 pytanie="Czy nowy tunel biegnie śladem dawnego szybu?"
+[[podziemny-korytarz|W spalonym domu]] Sinclair znajduje tunel, którego wcześniej nie było. [[szyb-wentylacyjny|W dzieciństwie]] Kromer pokazała mu w piwnicy szyb, ale wtedy musieli się czołgać. Może obie drogi biegły w podobnym kierunku. Nie wiemy, gdzie kończył się szyb.
 }}
