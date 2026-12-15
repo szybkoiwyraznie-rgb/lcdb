@@ -4,10 +4,10 @@ slug: zabojca-rodu-ostrza-outis
 tytul: "00 Zabójca Rodu Ostrza"
 grzesznik: outis
 frakcje: [rod-ostrza]
-kolejnosc: 2
+kolejnosc: 36
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-15-238-zabojca-rodu-ostrza-outis-tozsamosc.md
-streszczenie: "Tożsamość 00 Rodu Ostrza walcząca w etapie 4-11: Dobycie miecza, Akupunktura, Nurkujący cios, obrona Unik. Historia mówi o uczennicy, która przecięła własnego mistrza."
+streszczenie: "Tożsamość 00 Rodu Ostrza związana z Outis: Dobycie miecza, Akupunktura, Nurkujący cios, obrona Unik. Historia mówi o uczennicy, która przecięła własnego mistrza."
 pojecia: [tozsamosci]
 utworzono: 2026-12-15
 ---
@@ -15,17 +15,11 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Tożsamość 00 z [[rod-ostrza|Rodu Ostrza]] — tagi: Syndykat, Ród Ostrza; słowo kluczowe: Oddech; grzech wyróżniony: Gniew. W etapie 4-11 walczy z nią cała załoga ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+Tożsamość Zabójca Rodu Ostrza należy do [[rod-ostrza|Rodu Ostrza]] — syndykatu, którego członkowie „wybrali miecz jako sposób na życie”. W etapie 4-11 Canto IV walczy z nią cała załoga ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
 }}
 
 {{opracowanie
-Odporna na Cięcie, zabójczo podatna na Przebicie, zwykła wobec Uderzenia. Trzy progi Przełamania. Wolniejsza na starcie, po ulepszeniach przyspiesza.
-}}
-
-## Ciosy
-
-{{opracowanie
-Trzy umiejętności: „Dobycie miecza” (×3, Gniew, Cięcie 3 +6), „Akupunktura” (×2, Żądza, Przebicie 4 +4) i „Nurkujący cios” (×1, Pycha — mocniej rani mocno osłabionego celu). Obrona: „Unik”. Dwie zdolności działające same: „Opanowanie” (od ulepszenia 2, rezonans 2× Pycha — wzmacnia obrażenia przeciw rannym) i „Dobijanie dla pewności” (od ulepszenia 3 — wspiera sojusznika, który dobija osłabionych wrogów).
+Postać wyprowadza trzy ciosy ostrzem: Dobycie miecza (trzy szybkie pchnięcia), Akupunktura (przebicie) i Nurkujący cios (cięcie, mocniejsze przeciw mocno osłabionemu celowi). Zasłona to Unik. Dwie zdolności działają same: Opanowanie wzmacnia obrażenia przeciw rannym, a Dobijanie dla pewności wspiera sojusznika, który dobija osłabionych wrogów. Odporna na Cięcie, zabójczo podatna na Przebicie, zwykła wobec Uderzenia; trzy progi Przełamania.
 }}
 
 ## Słowa
@@ -66,8 +60,6 @@ Trzy umiejętności: „Dobycie miecza” (×3, Gniew, Cięcie 3 +6), „Akupunk
 ## Historia
 
 {{dostawa
-### Zabójca Rodu Ostrza: historia Outis
-
 :::zapis
 ## Zabójca Rodu Ostrza: historia Outis
 
@@ -90,5 +82,5 @@ Oczy Outis rozbłysły determinacją.
 }}
 
 {{opracowanie
-Historia opisuje członkinię Rodu Ostrza, która „przecięła własnego mistrza w pół” — „usunięcie przeszkody, która tamowało jej nurt, było słusne”. Kończy się słowami: „Jeśli coś stoi na drodze, po prostu to zetnę.” Karta opisuje tożsamość, nie osobę — czy w etapie 4-11 używa jej ktoś z załogi, nie wynika z rozegranych scen ([[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]]; [[rod-ostrza|Ród Ostrza]]).
+Historia opisuje członkinię Rodu Ostrza, która „przecięła własnego mistrza w pół” — „usunięcie przeszkody, która tamowało jej nurt, było słusne”. Kończy się słowami: „Jeśli coś stoi na drodze, po prostu to zetnę.” Karta opisuje Tożsamość, nie osobę — czy w etapie 4-11 używa jej ktoś z załogi, nie wynika z rozegranych scen ([[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]]; [[rod-ostrza|Ród Ostrza]]).
 }}
