@@ -1,3 +1,7 @@
+## 2026-12-15 — Ampułki rozpadu
+
+[[ampulki-rozpadu|Dron K Corp. odmawia Rodion ampułki]] przy złamanej kości („tylko przy utracie ponad 1 l krwi”) — ochroniarze sami odcinają sobie kończyny. Gdy [[dante|Dante]] chce się odsunąć, dron strzela weń ampułką rozpadu dla „dezerterów”: [[ishmael|Ishmael]] przyjmuje cios i zaczyna się topić, Dante obraca zegar. W etapie 4-14 przeciwnikiem jest [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — „przydatna rzecz ta gorzała”.
+
 ## 2026-12-15 — Sojusz Wyzwolenia Techniki atakuje laboratorium
 
 [[organizacja-terrorystyczna|Do pracowni Dongranga]] wpadają członkowie Sojuszu Wyzwolenia Techniki z [[prymitywny-robot-z-pila-tarczowa|robotami z piłą]] i [[prymitywny-robot-z-kula-burzaca|kulą burzącą]] — to ci sami, którzy zajęli pracownię w filii L Corp. [[sinclair|Sinclair]] pyta, czy bronią zwierząt; odpowiedź: „staroświecka moda dawno minęła”. W etapie 4-11 przeciwnikiem jest [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — uczennica, która ścięła mistrza: „Jeśli coś stoi na drodze, po prostu to zetnę”.

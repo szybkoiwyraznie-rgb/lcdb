@@ -32,7 +32,7 @@ Dwie umiejętności, obie Cięciem: „Kroję.” (Obżarstwo, moc 5 +2, 2 monet
 ### Canto IV
 
 {{opracowanie
-W etapie 4-10 pierwsze starcie to dwa roboty z piłą obok trzech z kulą burzącą; w dalszych starciach tej części pojawia się siedemnaście razy. W etapie 4-11 znów dwa z piłą i trzy z kulą ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+W etapie 4-10 pierwsze starcie to dwa roboty z piłą obok trzech z kulą burzącą; w dalszych starciach tej części pojawia się siedemnaście razy. W etapie 4-11 znów dwa z piłą i trzy z kulą ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]). W etapach 4-12, 4-13 i 4-14 występuje obok [[ukonczony-robot-z-pila-tarczowa|ukończonych robotów]] i [[ukonczony-robot-z-kula-burzaca|ukończonych z kulą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa

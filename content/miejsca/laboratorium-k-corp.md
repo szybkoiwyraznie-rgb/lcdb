@@ -40,3 +40,7 @@ W holu [[samjo|Samjo]] proponuje układ: jeśli Grzesznicy odbiją dla K Corp. p
 {{opracowanie
 Laboratorium stoi w [[dystrykt-11|Dystrykcie 11]], w Gnieździe [[k-corp|K Corp.]] — winda zawozi stamtąd dalej do [[pracownia-ulepszania-k-corp|pracowni ulepszania]] dyrektora Dongranga ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
 }}
+
+{{opracowanie
+[[ampulki-rozpadu|W etapie 4-12]] w pracowni dochodzi do konfrontacji z Sojuszem Wyzwolenia Techniki: dron K Corp. odmawia ampułki przy złamanej kości, a „dezerterom” wstrzykuje ampułkę rozpadu — [[ishmael|Ishmael]] przyjmuje cios i się rozpuszcza ([[ampulki-rozpadu|Ampułki rozpadu]]).
+}}

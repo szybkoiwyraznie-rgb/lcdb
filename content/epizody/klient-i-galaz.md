@@ -6,11 +6,11 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-etapy_bez_fabuly: ["4-4", "4-5", "4-11"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna]
+etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, rod-ostrza]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, rod-ostrza, klan-kurokumo]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci]
 dzielnice: [dystrykt-11]
@@ -51,6 +51,10 @@ Po walce z dronami [[niebieskawa-ciecz|Sinclair dostrzega niebieskawą ciecz]]. 
 [[organizacja-terrorystyczna|W pracowni Dongranga wtargnęli członkowie Sojuszu Wyzwolenia Techniki]] — ci sami, którzy zajęli pracownię w filii L Corp. — i wypuścili prymitywne roboty bojowe. Ochrona K Corp. ginie mimo ampułek regeneracyjnych, które w kilka sekund przywracają rany.
 }}
 
+{{opracowanie
+[[ampulki-rozpadu|W etapie 4-12 dron K Corp. odmawia Rodion ampułki przy złamaniu]] — a gdy Dante chce się odsunąć, strzela weń ampułką rozpadu dla „dezerterów”. Ishmael przyjmuje cios i się rozpuszcza; Dante obraca zegar.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -69,3 +73,6 @@ Kiedy znikają drony, zostaje jeden [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawi
 W etapie 4-10 pierwsze starcie prowadzą [[prymitywny-robot-z-pila-tarczowa|dwa prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|trzy roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. W etapie 4-11 (bez fabuły) znów dwa roboty z piłą i trzy z kulą, a przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
 }}
 
+{{opracowanie
+W etapach 4-12 i 4-13 walka idzie przeciw [[ukonczony-robot-z-pila-tarczowa|ukończonym robotom z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończonym z kulą burzącą]] obok prymitywnych. W etapie 4-14 (bez fabuły) drugie starcie domyka [[solidny-robot-zlozony|solidny robot złożony]], a przeciwnikiem jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+}}

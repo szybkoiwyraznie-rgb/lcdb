@@ -39,5 +39,5 @@ Ich członkowie nie stają sami do walki („wystarczy rzut oka, żeby zobaczyć
 }}
 
 {{opracowanie
-W etapie 4-11 (bez fabuły) przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] z [[rod-ostrza|Rodu Ostrza]] — według historii tożsamości członek Rodu, który ściął własnego mistrza ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+W etapie 4-11 (bez fabuły) przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] z [[rod-ostrza|Rodu Ostrza]] — według historii tożsamości członek Rodu, który ściął własnego mistrza ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]). W etapach 4-12–4-14 Sojusz wystawia już [[ukonczony-robot-z-pila-tarczowa|ukończone roboty]] i [[solidny-robot-zlozony|solidnego robota złożonego]], a w etapie 4-14 przeciwnikiem jest [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}

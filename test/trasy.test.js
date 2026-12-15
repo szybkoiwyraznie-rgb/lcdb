@@ -277,6 +277,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'Season 2: Reminiscence [M.O.R.Z.E.]',
     'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]',
     'Season 3: Bon Voyage',
+    'Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]',
   ]);
   for (const t of tozsamosci) {
     assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);

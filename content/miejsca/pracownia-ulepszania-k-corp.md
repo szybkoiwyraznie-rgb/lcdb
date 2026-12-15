@@ -32,3 +32,7 @@ W pracowni widać „kury, którym bez końca odcina się skrzydła i nogi. Nawe
 {{opracowanie
 W etapie 4-10 to właśnie tu — „wnętrze napadniętej pracowni K Corp.” — dochodzi do walki: członkowie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] wypuszczają [[prymitywny-robot-z-pila-tarczowa|roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]], podczas gdy [[dongrang|Dongrang]] odpowiada „dronem podającym ampułki regeneracyjne” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
 }}
+
+{{opracowanie
+[[ampulki-rozpadu|W etapie 4-12]] w pracowni dochodzi do konfrontacji z Sojuszem Wyzwolenia Techniki: dron K Corp. odmawia ampułki przy złamanej kości, a „dezerterom” wstrzykuje ampułkę rozpadu — [[ishmael|Ishmael]] przyjmuje cios i się rozpuszcza ([[ampulki-rozpadu|Ampułki rozpadu]]).
+}}

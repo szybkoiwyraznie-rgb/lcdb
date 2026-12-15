@@ -45,6 +45,10 @@ Zapewnia [[dongrang|dyrektora Dongranga]], że osobiście sprawdził wynik zlece
 }}
 
 {{opracowanie
+[[ampulki-rozpadu|Po napadzie wyjaśnia zasady ampułek]]: przy „każdym zadrapaniu byłoby poważnym marnotrawstwem”, a ampułkę podaje się „tylko przy utracie ponad 1 l krwi” — dlatego ochroniarze sami odcinają kończyny. Przyznaje też, że drony „tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu” i że dla gości „nie zdążono skonfigurować wyjątków” ([[ampulki-rozpadu|Ampułki rozpadu]]).
+}}
+
+{{opracowanie
 [[organizacja-terrorystyczna|Podczas napadu Sojuszu na laboratorium]] nazywa napastników „organizacją terrorystyczną”, rozdaje ampułki regeneracyjne bez „próby zgodności krzyżowej” i osobiście wstrzykuje jedną [[dongrang|Dongrangowi]]. Tłumaczy też, że pociski HP przywracają „przebite narządy czy złamane kości… w kilka sekund”, więc ochrona K Corp. „są nieśmiertelni” — o ile ampułka zdąży przed „złotą godziną”. Wspomina pierwszy zamach „w holu”, gdzie siedział „schowany pod biurkiem” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
 }}
 

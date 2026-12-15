@@ -32,7 +32,7 @@ Dwie umiejętności, obie Uderzeniem: „Ładowanie… Ognia” (Lenistwo, moc 4
 ### Canto IV
 
 {{opracowanie
-W etapie 4-10 pierwsze starcie to trzy takie roboty obok dwóch z piłą tarczową; w dalszych starciach tej części pojawia się dwadzieścia jeden razy. W etapie 4-11: trzy z kulą i dwa z piłą ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+W etapie 4-10 pierwsze starcie to trzy takie roboty obok dwóch z piłą tarczową; w dalszych starciach tej części pojawia się dwadzieścia jeden razy. W etapie 4-11: trzy z kulą i dwa z piłą ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]). W etapach 4-12, 4-13 i 4-14 występuje obok ukończonych robotów, a w etapie 4-14 także obok [[solidny-robot-zlozony|solidnego robota złożonego]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa
