@@ -3,12 +3,40 @@ typ: pojecie
 slug: anomalie
 tytul: Anomalie
 rodzaj: anomalia
-postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex]
+postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex, dante, sinclair, vergilius]
 frakcje: [lobotomy-corporation]
-miejsca: [filie-l-corp]
+miejsca: [filie-l-corp, spustoszone-ulice-k-corp]
 tagi: [anomalie, l-corp]
+watki: [kamery-w-gniezdzie]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Anomalie w Filii D-02"
+    zmiana: "W chwili śmierci Ayi nikt nie podaje nazwy napastnika."
+    poprzednio: |
+      - [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Objaśnienia o zasypaniu filii i świadectwo Yuri rozstrzygają pytanie o obecność Anomalii.
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń znanych jako [[peccatulum-gulae|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Objaśnienia spisane dla Kierownika domykają obraz: filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a dziś „Wciąż pewnie krążą po zrujnowanych filiach” — dawne Anomalie firmy wciąż tam są.
+  - data: "2026-12-12 23:59"
+    fragment: Peryferia
+    zmiana: Dante przytacza relację Ishmael, a Sinclair opowiada o przekonaniach ze szkoły. Nie potwierdzają planu wyprawy ani przyczyn zakazu.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Dante łączy oba zapiski sam, ale tego nie rozstrzyga: w jednym mówi o „potworach innych niż Anomalie”, w drugim podaje śmieciokraby jako „typowy przykład potworów, które nie są Anomaliami”. Śmieciokraby występują jednak pod U Corp., na Wielkim Jeziorze — a Wielkie Jezioro „to też część Peryferii”. Związek jest więc prawdopodobny, ale oparty na geografii, nie na opisie ([[anomalie|Anomalie]]; Wielkie Jezioro).
+  - data: "2026-12-12 23:59"
+    fragment: Peryferia
+    zmiana: Dante przytacza relację Ishmael, a Sinclair opowiada o przekonaniach ze szkoły. Nie potwierdzają planu wyprawy ani przyczyn zakazu.
+    poprzednio: |
+      Dwa zdania na końcu są ważniejsze niż cała reszta wpisu. Pierwsze: „Filii Lobotomy poza Miastem raczej nie ma, więc chyba nie będziemy mieli powodu tam jechać” — czyli Peryferia są na razie miejscem, do którego się nie jedzie. Drugie: „…Przypomniałem sobie, że Ishmael mówiła, że Wielkie Jezioro to też część Peryferii”. W tym jednym zdaniu Peryferia przestają być tłem i stają się celem, który już gdzieś w planach istnieje ([[ishmael|Ishmael]]; Wielkie Jezioro).
+  - data: "2026-12-12 23:59"
+    fragment: Peryferia
+    zmiana: Dante przytacza relację Ishmael, a Sinclair opowiada o przekonaniach ze szkoły. Nie potwierdzają planu wyprawy ani przyczyn zakazu.
+    poprzednio: |
+      Wpis jest starszy niż notatka o potworach i to on ją zapowiada: Dante słyszał, że „na Peryferiach są podobno potwory”, i rozumował tak samo jak później przy śmieciokrabach — „skoro nawet Ishmael i Outis, które spotkały już Anomalie, mówią o potworach, to chyba istnieje tam coś innego niż Anomalie”. Definicja Peryferii jest przy tym czysto kartograficzna: „Przestrzeń poza obszarem, na którym na mapie rozmieszczone są Gniazda, nazywa się podobno Peryferiami”. To nie kraina, tylko to, co zostaje poza mapą ([[miasto-i-gniazda|Miasto i Gniazda]]).
   - data: "2026-12-04 09:00"
     fragment: Opis
     zmiana: Objaśnienia o Lobotomy Corporation potwierdzają, że filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a Anomalie „Wciąż pewnie krążą po zrujnowanych filiach”.
@@ -45,8 +73,8 @@ interpretacje:
 To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[filie-l-corp|dawnych filiach L Corp.]] „wciąż się roi od potworów”. [[faust|Faust]] poprawia samo słowo: „Nie potwory, tylko Anomalie”. Nie zaprzecza jednak, że tam są: „Ale to prawda”. Dla Faust Anomalie nie są potworami, tylko czymś, co ma własną, właściwą nazwę. Czym są, opowieść nie mówi ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=80 pytanie="Czy Anomalie zostały w filiach po Lobotomy Corporation?"
-Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich nazwę. Po walce w filii Faust mówi wprost: „Anomalie nie umierają. Między innymi dlatego L Corp. wytwarzało tak ogromne ilości energii”. Yuri dodaje: „Kiedyś moją pracą było odnosić takie jądra do izolatek…” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Anomalie należały więc do świata L Corp., a skoro nie umierają, przetrwały jej upadek. Według Faust na każdym piętrze filii „powinna rządzić jakaś Anomalia” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]). Niepewne jest tylko to, czy wszystko w filiach pochodzi z L Corp. Yuri nie poznaje stworzeń znanych jako [[peccatulum-gulae|Peccatulum]], a Yi Sang mówi, że firma „nie miała pod pieczą wszystkich Anomalii” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Objaśnienia spisane dla Kierownika domykają obraz: filię zasypano „zamykając w nich Anomalie razem z pracownikami”, a dziś „Wciąż pewnie krążą po zrujnowanych filiach” — dawne Anomalie firmy wciąż tam są.
+{{opracowanie
+[[yuri|Yuri]] odnosiła jądra do izolatek. Po upadku firmy nadal rozpoznaje je w [[anomalie-nie-umieraja|zasypanej filii]]. Nie rozpoznaje natomiast [[peccatulum-gulae|Peccatulum]]. To, że przetrwały tu Anomalie L Corp., nie znaczy, że firma miała pod pieczą wszystko, co dziś można tu spotkać.
 }}
 
 ## Anomalie w Filii D-02
@@ -54,7 +82,7 @@ Gregor mówi, że w filiach „wciąż” się od nich roi, a Faust zna dla nich
 {{opracowanie
 W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nieludzkich istot — od właściwych Anomalii z izolatek po stworzenia pokrewne lub nieznane [[yuri|Yuri]]:
 
-- [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], pierwsza Anomalia z filii, która zabiła [[aya|Ayę]] i po której zostało jajo;
+- [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], z którym Grzesznicy walczą po śmierci [[aya|Ayi]]. Po walce zostaje jajo;
 - [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]], małe grzechy, o których Faust mówi jako o istotach wywodzących się z Anomalii bądź odrębnym gatunku;
 - [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]] i [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] z drugiego piętra;
 - [[kalendarz-zaglady|Kalendarz Zagłady]] i [[zloty-jablko|Złote Jabłko]], dwie wielkie Anomalie drugiego i trzeciego piętra.
@@ -64,11 +92,11 @@ W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nie
 
 {{opracowanie
 Loch pod [[calw|Calw]] nie jest filią L Corp., ale Anomalii mu nie brakuje. W zestawieniu etapu 3-22 pojawiają się cztery: [[czworonozna-bestia|Czworonożna Bestia]], jedyna w tym lochu istota bossowa (×2 w strefie zamkniętej szóstego sektora, łącznie pięć razy w czterech spotkaniach), oraz trzy Peccatula — [[peccatulum-luxuriae|Luxuriae]] w strefie więziennej czwartego sektora, [[peccatulum-superbiae|Superbiae]] obok niej, i [[peccatulum-irae|Irae]] w izolatkach dla skorodowanych. To ten sam ród istot, który kronika zna z Filii D-02, ale w innym miejscu i pod innym gospodarzem.
-}}}}
+}}
 
 {{opracowanie
 Różnica jest w tym, kto je trzyma. W Filii D-02 Anomalie zamknięto „razem z pracownikami”, a Faust mówiła, że na każdym piętrze „powinna rządzić jakaś Anomalia”. W Calw piętro dzieli się na dwie strefy: pierwsza to „miejsce, gdzie dobrowolnie wywołuje się u siebie Korozję”, druga — izolatki i strefa zamknięta — należy do istot, które nikogo nie słuchają. Inkwizycja sądzi ludzi, a z Anomaliami po prostu walczy ([[korozja-ego|Korozja E.G.O]]; [[nagel-und-hammer|Nagel und Hammer]]).
-}}}}
+}}
 
 ## Jądro Anomalii
 
@@ -166,15 +194,15 @@ Dante notuje go z zastrzeżeniem: „podobno” i „chyba”, a wiedzę o nim m
 
 {{opracowanie
 Dante odkrywa w notatkach, że jego własna klasyfikacja była zbyt wąska: „Myślałem, że wszystkie potwory to Anomalie albo Zniekształcenia, ale wygląda na to, że to wśród potworów są Anomalie. To może potwory to szersza kategoria?”. Odwrócenie jest istotne — nie „Anomalia to rodzaj potwora”, tylko „potwór to szersza kategoria, w której Anomalia jest jednym z przypadków”. Odpowiedzi nie ma, jest tylko pytanie zapisane pytajnikiem ([[anomalie|Anomalie]]; [[ego|E.G.O]]).
-}}}}
+}}
 
 {{opracowanie
 Przykład, który Dante podaje, jest przyziemny: „Agresywne i groźne stworzenia, takie jak śmieciokraby, to podobno typowy przykład potworów, które nie są Anomaliami”. To stworzenia, o których „nie widuje się ich zbyt często, ale tu i ówdzie w Mieście pojawiają się podobno jak w strasznych opowieściach czy legendach” — czyli funkcjonują jak folklor, nie jak zagrożenie ze skanera. Lokalizacja jest podwójna i to ona psuje klasyfikację: „Na Peryferiach i na Wielkim Jeziorze jest ich podobno mnóstwo… Czyli potwory są i w Mieście, i poza nim; nie wiem, jak to sklasyfikować” ([[miasto-i-gniazda|Miasto i Gniazda]]).
-}}}}
+}}
 
 {{model pewnosc=50 pytanie="Czy „potwór” to kategoria biologiczna, czy potoczna?"
 Dante słyszy to słowo od innych i od razu próbuje je usystematyzować, ale jego jedyny przykład — śmieciokraby — jest opisany językiem legend, nie taksonomii. Możliwe więc, że „potwór” nie jest terminem świata, tylko słowem, którym ludzie Miasta nazywają wszystko, czego nie umieją nazwać — a Anomalia to podzbiór, który ktoś kiedyś sklasyfikował. Kronika nie mówi, kto miałby tego dokonać ([[anomalie|Anomalie]]; [[technologia|Technologia]]).
-}}}}
+}}
 
 ## W notatkach Dantego
 
@@ -195,16 +223,56 @@ Dante słyszy to słowo od innych i od razu próbuje je usystematyzować, ale je
 }}
 ## Peryferia
 
-
+{{opracowanie
+Dzień przed zapiskami o śmieciokrabach Dante próbuje zrozumieć, o jakich potworach mówią Ishmael i Outis. Skoro obie znają Anomalie, podejrzewa, że mają na myśli inne stworzenia. W [[klasa|rozmowie z Demianem]] Sinclair zastanawia się nad czymś innym. Jak w ogóle można dotrzeć na [[peryferia|Peryferia]]?
+}}
 
 {{opracowanie
-Wpis jest starszy niż notatka o potworach i to on ją zapowiada: Dante słyszał, że „na Peryferiach są podobno potwory”, i rozumował tak samo jak później przy śmieciokrabach — „skoro nawet Ishmael i Outis, które spotkały już Anomalie, mówią o potworach, to chyba istnieje tam coś innego niż Anomalie”. Definicja Peryferii jest przy tym czysto kartograficzna: „Przestrzeń poza obszarem, na którym na mapie rozmieszczone są Gniazda, nazywa się podobno Peryferiami”. To nie kraina, tylko to, co zostaje poza mapą ([[miasto-i-gniazda|Miasto i Gniazda]]).
-}}}}
+Ishmael zalicza do Peryferii także Wielkie Jezioro. Dante nie zapowiada podróży. Przeciwnie, wątpi, żeby była tam filia Lobotomy.
+}}
 
 {{opracowanie
-Dwa zdania na końcu są ważniejsze niż cała reszta wpisu. Pierwsze: „Filii Lobotomy poza Miastem raczej nie ma, więc chyba nie będziemy mieli powodu tam jechać” — czyli Peryferia są na razie miejscem, do którego się nie jedzie. Drugie: „…Przypomniałem sobie, że Ishmael mówiła, że Wielkie Jezioro to też część Peryferii”. W tym jednym zdaniu Peryferia przestają być tłem i stają się celem, który już gdzieś w planach istnieje ([[ishmael|Ishmael]]; Wielkie Jezioro).
-}}}}
+Śmieciokraby są dla Dantego przykładem potworów, które nie są Anomaliami. Nie wymienia natomiast gatunków, o których słyszał w związku z Peryferiami.
+}}
 
-{{model pewnosc=50 pytanie="Czy „potwory” na Peryferiach to to samo, co śmieciokraby z notatki o potworach?"
-Dante łączy oba zapiski sam, ale tego nie rozstrzyga: w jednym mówi o „potworach innych niż Anomalie”, w drugim podaje śmieciokraby jako „typowy przykład potworów, które nie są Anomaliami”. Śmieciokraby występują jednak pod U Corp., na Wielkim Jeziorze — a Wielkie Jezioro „to też część Peryferii”. Związek jest więc prawdopodobny, ale oparty na geografii, nie na opisie ([[anomalie|Anomalie]]; Wielkie Jezioro).
-}}}}
+## Co zostaje po śmierci
+
+{{opracowanie
+[[hong-lu|Hong Lu]] pyta, czy człowiek po [[znieksztalcenie|Zniekształceniu]] przypomina Anomalię. [[meursault|Meursault]] odpowiada, że różnicę widać po śmierci. Anomalia obraca się w jajo, przemieniony człowiek może umrzeć ostatecznie ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+## Pusta izolatka
+
+{{opracowanie
+W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku pracownicy L Corp.]] opieka nad Anomalią obejmuje nawet sprawdzanie natężenia światła. Ucieczkę [[latarnia|Latarni]] można przeoczyć. Dopiero po powrocie uciekiniera do izolatki słychać alarm o Próbie. Tym razem uszkodzeniu ulega kilka izolatek naraz.
+}}
+
+## Kurczaki w lochu wyobrażeń
+
+{{opracowanie
+Na trzech drogach [[za-chrupiacym-zapachem|za parkietem]] przeciwnikami są wyłącznie [[rosolek-a-k-a-bongi|rosołki]]. Każde z tych spotkań nosi nazwę „Walka z Anomalią”. W [[bar-u-eunbong|barze]] stado towarzyszyło Zniekształceniu właściciela. Nie wiadomo, czy oba określenia dotyczą tych samych istot.
+}}
+
+## W sercu Gniazda
+
+{{opracowanie
+[[znany-bol|Heathcliff]] przypomina przypadek kucharza, lecz Dante jest pewien, że tym razem wyczuwa Anomalię. Faust potwierdza tę zdolność Kierownika. Nie potwierdza ucieczki z filii. [[sam-oddech|Wśród rannych]] Dante nadal zadaje sobie pytanie, jak Anomalia znalazła się na ulicy.
+}}
+
+## Obraz duszy
+
+{{opracowanie
+[[dante|Dante]] kilkakrotnie widział w [[lochy-lustra|Lochach Lustra]] Anomalię, z którą dopiero na ulicach Gniazda przyszło mu walczyć. Według Faust oglądał przez szczelinę obraz jej duszy i legowisko. Rozpoznanie nie wystarcza, żeby wyjaśnić [[niebieskawa-ciecz|niezwykłą zajadłość]] napotkanych stworzeń.
+}}
+
+## Wiedza o Anomaliach
+
+{{opracowanie
+Według [[niewygodne-pytania|Vergiliusa]] niemal nikt w Mieście nie wiedział nawet o ich istnieniu. Sam też nie potrafi odpowiedzieć na pytania z wyprawy do Gniazda K Corp.
+}}
+
+## Cudza wola
+
+{{opracowanie
+[[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair z Sojuszu]] bez końca kreśli zaklęcia. Jego zachowanie przypomina spełnianie woli Anomalii, z której pochodzi [[ego|E.G.O]]. Nie poznajemy jej imienia.
+}}

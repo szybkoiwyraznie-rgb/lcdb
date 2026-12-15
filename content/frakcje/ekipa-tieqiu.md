@@ -7,6 +7,17 @@ dzielnice: [dystrykt-10]
 epizody: [powitanie, powitanie-2, ozor, wejscie-zawodniczki, stoj-no]
 watki: [skarb-u-kresu-piekla]
 tagi: [ekipa-tieqiu, kasyno, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Współwłaściciele kasyna"
+    zmiana: "094 dotyczy losu szefa, nie końca całej Ekipy. Sonya rozróżnia dwa rodzaje przegranej."
+    poprzednio: |
+      Ich koniec jest najokrutniejszy w Canto II, bo sprowadza go reguła stołu, a nie walka. Szef oskarża Rodion o naklejkę życzeń przy nadgarstku i stawia własne odpadnięcie — a gdy oskarżenie okazuje się puste, „Dla przegranych jesteśmy wyrozumiali, ale z kimś, kto strzelił kulą w płot, trzeba obejść się stanowczej.” Rzuca go do prasy ze złomowiska: „patrz, jak cieknie olej i płyn mózgowy… Bleh.” ([[va-banque|Va banque]]). Protezowe ciało, które miało być mocniejsze od nowych, kończy w maszynie na złom.
+  - data: "2026-12-12 23:59"
+    fragment: "Gdzie działa"
+    zmiana: "084 i 087 pokazują granicę między gospodarzami pięter. Nie znamy zasięgu wpływów Ekipy w całym Dystrykcie."
+    poprzednio: |
+      Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
 utworzono: 2026-12-04
 ---
 
@@ -23,11 +34,11 @@ Przy stole na [[kasyno-najwyzsze-pietro|najwyższym piętrze]] okazuje się, że
 }}
 
 {{opracowanie
-Ich koniec jest najokrutniejszy w Canto II, bo sprowadza go reguła stołu, a nie walka. Szef oskarża Rodion o naklejkę życzeń przy nadgarstku i stawia własne odpadnięcie — a gdy oskarżenie okazuje się puste, „Dla przegranych jesteśmy wyrozumiali, ale z kimś, kto strzelił kulą w płot, trzeba obejść się stanowczej.” Rzuca go do prasy ze złomowiska: „patrz, jak cieknie olej i płyn mózgowy… Bleh.” ([[va-banque|Va banque]]). Protezowe ciało, które miało być mocniejsze od nowych, kończy w maszynie na złom.
+Przy [[va-banque|stole]] przegrywa szef Ekipy. [[sonya|Sonya]] odróżnia przegraną w karty od chybionego oskarżenia. Szef widział, jak Rodion dotyka nadgarstka, i postawił na to, że znajdzie tam naklejkę. Po sprawdzeniu ręki Rodion pada pytanie, co teraz stanie się z ręką oskarżyciela. Sonya przypomina, że to proteza. Chwilę później Aida widzi już olej i płyn mózgowy.
 }}
 
 ## Gdzie działa
 
 {{opracowanie
-Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+O tym, gdzie kończy się zabawa, uprzedza [[sublimacja|Wesoły mariachi]]. Wystarczy wejść na [[serdeczne-powitanie|trzeci poziom]] kasyna w [[dystrykt-10|Dystrykcie 10]]. Na dole oceniali taniec Sinclaira, tutaj od progu grożą przybyszom.
 }}

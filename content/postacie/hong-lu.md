@@ -12,6 +12,12 @@ watki: [kim-sa-przybysze-z-autobusu]
 dzielnice: [zaulki]
 konteksty: [sen-czerwonego-pawilonu]
 tagi: [grzesznicy]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Cichy głos nie zdradza przyczyny kłamstwa. Saude zwraca się do całej grupy."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] pada zdanie, które zmienia bieg sceny. Gdy ranna [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, wszyscy wahają się, co powiedzieć — a „…Tak, żyje” mówi cicho właśnie Hong Lu. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”, a Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”. To jedyne miejsce w Canto III, w którym Hong Lu kłamie, i opowieść nie mówi, czy zrobił to z litości, czy dlatego, że nie umiał inaczej ([[lcc|LCC]]).
 utworzono: 2026-11-27
 ---
 
@@ -110,7 +116,53 @@ W etapie 3-2 pyta Vergiliusa o firmowe zaplecze: „Ach, a może zna pan też te
 W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułować: „Czy pana Dantego naprawdę można uważać za »człowieka«”, bo „to, co mówi pan Dante… czy to nie może mówić ten zegar, a nie pan Dante?”. [[outis|Outis]] oburza się, [[ishmael|Ishmael]] nie chce dyskutować, a on dodaje życzliwie: „Ale mnie się podoba pan Dante taki, jaki jest teraz, z zegarem zamiast głowy.” ([[oczyszczenie|Oczyszczenie]]; [[zegarowa-glowa|Zegarowa głowa]]).
 }}
 
+{{opracowanie
+Gdy w [[filia-k-02|filii]] [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, Hong Lu jako jedyny odpowiada. „…Tak, żyje.” Reszta milczy. Saude [[ostatni-strzal|wypomni kłamstwo]] całej grupie.
+}}
+
+### Intervallo I
+
+{{opracowanie
+Dostrzega pewną postawę Samjo przy rzucie i wydobywa z niego wspomnienie o dawnym marzeniu. Kiedy słyszy o Zniekształceniu, przyznaje, że nie rozumie wyjaśnienia. Jego pytanie o Anomalie skłania Meursaulta do podania konkretnej różnicy. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Zapytany o stratę, która mogłaby nim wstrząsnąć, nie znajduje odpowiedzi. Jedną sugestię Heathcliffa odrzuca od razu. Nie można było odebrać mu kieszonkowego, bo zawsze mógł wydawać pieniądze, kiedy chciał. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
+{{opracowanie
+Na pytanie o doświadczenie w kuchni odpowiada wspomnieniem wielkiej jadalni na drugim piętrze rodzinnego domu. Jako dziecko zakradał się tam, żeby wyprosić słodycze. O gotowaniu nie mówi ani słowa ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Zanim Meursault dobierze się do niego, klaszcze i proponuje zmianę szefa kuchni. Później tak długo zachowuje powagę przy opowieści o ziemniakach spadających z drzewa, że Heathcliff musi poczekać na wyjaśnienie, że to żart ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Słysząc o powrocie do stanu sprzed wynalezienia autobusu, pyta, czy czas się cofa. Yi Sang rozdziela dla niego przeszłość i to, co po niej zostaje ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Śmieszy go, że akurat Ishmael radzi Charon być bardziej elastyczną. Sam nie mówi, co w tym zabawnego. Wyręcza go Heathcliff ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Pyta o kolejny cel podróży jak o wycieczkę. Nawet po wyjściu z autobusu, gdy inni z napięciem rozglądają się po ulicy, ciekawi go, jak często zdarzają się tu zamieszki ([[uciekajacy-swiadek|Uciekający świadek]]).
+}}
+
+{{opracowanie
+Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że właśnie z jego talentu do widowisk korzysta [[k-corp|K Corp.]] podczas [[strona-czterdziesta-druga|publicznych występów]].
+}}
+
 ## Relacje
+
+{{opracowanie
+**[[jia-huan|Jia Huan]].** Przy [[prezent-dla-syna|Gałęzi]] wita go jak brata. Jia Huan wytyka mu zapach ubrania i żałuje, że rodzina tego nie widzi. Rozmowa kończy się, zanim Hong Lu zdąży opowiedzieć cokolwiek o sobie.
+}}
 
 {{opracowanie
 **[[heathcliff|Heathcliff]].** Pierwsze spięcie w autobusie: beztroska uwaga Hong Lu i gniew Heathcliffa, który ma „uczulenie” na tych, co się wywyższają. To dokładnie ten rodzaj urazy, przed którym ostrzegają akta.
@@ -128,8 +180,4 @@ W etapie 3-15 zadaje pytanie, którego nikt inny nie odważył się sformułowa�
 
 {{model
 Hong Lu (紅樓) to *czerwony pawilon* z tytułu powieści. Akta, według których Hong Lu „nie zaznał niedostatku”, pasują do tego pierwowzoru.
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] pada zdanie, które zmienia bieg sceny. Gdy ranna [[saude|Saude]] pyta, czy [[effie|Effie]] żyje, wszyscy wahają się, co powiedzieć — a „…Tak, żyje” mówi cicho właśnie Hong Lu. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”, a Peccatula zbiegły się „jakby zbiegało się do nas poczucie winy za to kłamstwo”. To jedyne miejsce w Canto III, w którym Hong Lu kłamie, i opowieść nie mówi, czy zrobił to z litości, czy dlatego, że nie umiał inaczej ([[lcc|LCC]]).
 }}

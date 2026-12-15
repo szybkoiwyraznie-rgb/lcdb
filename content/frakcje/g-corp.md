@@ -11,6 +11,19 @@ watki: [skarb-u-kresu-piekla]
 tagi: [miasto, wojna]
 utworzono: 2026-11-29
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Weterani z robaczymi głowami"
+    zmiana: "Podpisy w filii potwierdzają przynależność dwóch rozmówców. Przy autobusie widzimy podobieństwo, nie listę jednostki."
+    pewnosc_poprzedniego: 95
+    pewnosc: 90
+    poprzednio: |
+      Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem ([[porzucone-robactwo|Porzucone robactwo]]). Piętro niżej ich dyrektor mówi o zabitych „moich ludzi” i „dawnych towarzyszy broni” Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Byli więc żołnierzami G Corp. i dalej słuchają dawnego dyrektora. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Weterani występują pod nazwą Upadłego G Corp. Nie znamy pełnej przyczyny upadku."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      O obu firmach mówiło się „dawne”. W filii weterani z G Corp. występują jako Upadłe G Corp. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
   - data: "2026-12-01 12:00"
     fragment: Weterani z robaczymi głowami
     zmiana: "W Etapie 1-11 zgrzybiały dyrektor z dawnego G Corp. mówi o weteranach „moich ludzi” i „dawnych towarzyszy broni” Gregora, a pełne zestawienie przeciwników wymienia w filii weteranów (Zahartowanego, Posępnego i Zgorzkniałego) u boku Dyrektora z dawnego G Corp."
@@ -55,8 +68,8 @@ Ishmael zmarszczyła brwi, jakby coś sobie przypomniała, ale przełknęła sł
 Firma, o której [[faust|Faust]] i [[ishmael|Ishmael]] mówią jako o dawnym G Corp. („Gregor, ty byłeś z dawnego G Corp.?”), tak jak o upadłym [[lobotomy-corporation|L Corp.]] mówi się „dawne L Corp.”. Faust mówi: „W dawnym G Corp. większość pracowników przechodziła, tak jak pan Gregor, augmentację biomimetyczną”. To zabieg, po którym ciało upodabnia się do owada. Przeszedł go także [[gregor|Gregor]], który ma robaczą rękę. Ishmael słyszy o tym pierwszy raz i chce coś powiedzieć o tym, co się działo „wtedy” w G Corp., ale milknie ([[cudze-wspomnienia|Cudze wspomnienia]]). Czym G Corp. się zajmowało i dlaczego jest dawne, opowieść nie mówi.
 }}
 
-{{model pewnosc=95 pytanie="Czy G Corp. upadło tak jak L Corp.?"
-O obu firmach mówiło się „dawne”. W filii weterani z G Corp. występują jako Upadłe G Corp. Gregor mówi o nich, że piętno „z upadłego Skrzydła” jest „nie do zmycia”, a [[yuri|Yuri]] odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna” i „…Złamanie Skrzydła to przecież wielki wstrząs”. Weterani mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). G Corp. upadło, jak L Corp., i najpewniej upadło przez przegraną wojnę. Opowieść nie mówi tylko, z kim była ta wojna.
+{{opracowanie
+G Corp. było [[skrzydla|Skrzydłem]] i upadło. [[porzucone-robactwo|Yuri i Gregor]] porównują los pracowników obu dawnych firm. Łączy ich piętno, które utrudnia znalezienie pracy. Weterani wiążą porzucenie z przegraną wojną, ale nie wyjaśniają, co dokładnie doprowadziło do upadku samej korporacji.
 }}
 
 ## Augmentacja biomimetyczna
@@ -88,8 +101,8 @@ Przy autobusie tłoczą się żołnierze z robaczymi głowami.
 W [[zaulki|Zaułkach]] [[dystrykt-4|Dystryktu 4]] przy autobusie tłoczą się „żołnierze z robaczymi głowami”. Odzywa się dwóch: Wściekły weteran i Zdziwiony weteran. Pierwszy pyta Gregora, czemu ma „taką samą rękę jak my”, drugi poznaje jego twarz. Według [[vergilius|Vergiliusa]] takim ludziom „niebo za dach, a gwiazdy za lampę”. Według [[yuri|Yuri]] próbują nie dopuścić Grzeszników do [[filie-l-corp|filii]] Lobotomy, a Vergilius dopuszcza myśl, że i oni szukają [[zlote-galezie|Złotej Gałęzi]] ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
-Weterani mają owadzie części, jakie według Faust miała „większość pracowników” dawnego G Corp., i taką samą rękę jak Gregor. W filii dwaj kolejni weterani przedstawieni są jako ludzie z Upadłego G Corp., a jeden z nich salutował kiedyś plakatowi z Gregorem ([[porzucone-robactwo|Porzucone robactwo]]). Piętro niżej ich dyrektor mówi o zabitych „moich ludzi” i „dawnych towarzyszy broni” Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Byli więc żołnierzami G Corp. i dalej słuchają dawnego dyrektora. Nie wiadomo tylko, czy wszyscy weterani z Zaułków to ci sami ludzie.
+{{model pewnosc=90 pytanie="Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?"
+[[cudze-wspomnienia|Przy autobusie]] Wściekły weteran rozpoznaje w ręce Gregora podobieństwo do własnej. W filii [[porzucone-robactwo|Podły i Pyskaty]] mają już wyraźny podpis Upadłego G Corp. i pytają, co się stało ze strażą przy wejściu. Ich [[nic-sie-nie-skonczylo|dyrektor]] nazywa zabitych swoimi ludźmi. Dobrze to tłumaczy wspólne pochodzenie obu grup, choć nie dowodzi, że każdy zmodyfikowany weteran z Zaułków służył w tej samej jednostce.
 }}
 
 ## Upadłe G Corp.

@@ -12,6 +12,13 @@ pojecia: [kontrakt-z-dantem, tozsamosci, lustro, cofanie-zegara]
 tagi: [autobus, kontrakt, grzesznicy]
 frakcje: [limbus-company]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Zaplanowane stanowisko to nie to samo co przewidziane miejsce i chwila napaści."
+    pewnosc_poprzedniego: 85
+    pewnosc: 90
+    poprzednio: |
+      Przemawia za tym kilka rzeczy naraz. Faust zna imię Dantego, choć on sam ani razu go nie podaje. Wita go gotowym, cytatowym zdaniem. Gregor powtarza, że to „nasz przyszły szef”, a Outis pyta: „To ma być nasz ostatni rekrut?”. Autobus nie trafił do lasu przypadkiem, tylko po konkretną osobę — choć sami przybysze nie wiedzieli, jak będzie wyglądać.
   - data: "2026-11-27 21:00"
     fragment: Grzesznicy
     zmiana: Miano Grzeszników pada w rozmowie w autobusie, z ust Faust i Vergiliusa — zdanie, że nie pada ono z ich ust, przestało być prawdziwe.
@@ -32,8 +39,8 @@ Siedmioro ludzi wysiada z [[mephistopheles|autobusu]], by ratować [[dante|Dante
 Wiadomo za to, że nie tworzą zgranej drużyny: kłócą się o to, czy potrzebne są rozkazy, a Outis nie wie nawet, jak tytułować nowego dowódcę. Od chwili [[kontrakt-z-dantem|kontraktu]] ich serca mają zależeć od godziny wskazanej przez Dantego.
 }}
 
-{{model pewnosc=85 pytanie="Czy przybycie autobusu po Dantego było zaplanowane?"
-Przemawia za tym kilka rzeczy naraz. Faust zna imię Dantego, choć on sam ani razu go nie podaje. Wita go gotowym, cytatowym zdaniem. Gregor powtarza, że to „nasz przyszły szef”, a Outis pyta: „To ma być nasz ostatni rekrut?”. Autobus nie trafił do lasu przypadkiem, tylko po konkretną osobę — choć sami przybysze nie wiedzieli, jak będzie wyglądać.
+{{model pewnosc=90 pytanie="Czy przybycie autobusu po Dantego było zaplanowane?"
+[[gregor|Gregor]] słyszał o przyszłym szefie, a Outis spodziewała się jeszcze jednego rekruta. W [[zakres-obowiazkow|autobusie]] Vergilius przyznaje, że plan nie przewidywał odmowy Dantego. Najpewniej przyjechali właśnie po niego. To nie znaczy, że spodziewali się zastać go pośród [[kto-poslal-zwierzeta|napastników]].
 }}
 
 ## Grzesznicy

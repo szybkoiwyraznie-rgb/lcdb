@@ -13,6 +13,43 @@ pojecia: [lustro, osobliwosc, skrzydla, ego, fikserzy]
 konteksty: [moby-dick]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przywrócono zastrzeżenie Ishmael zamiast pewnej diagnozy."
+    poprzednio: |
+      W [[korozja-ego|Korozji E.G.O]] przyznaje rzecz, której nie mówiła wcześniej nigdy: korozja jej się zdarzała. „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Mówi to spokojnie, jak o rzeczy znanej, i to właśnie ten spokój jest najdziwniejszy — w lochu pełnym ludzi, którzy dali się zjeść własnemu E.G.O, Ishmael opowiada o tym jak o zmęczeniu ([[ego|E.G.O]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Rozdzielono wiedzę o Skrzydle i doświadczenie ze statku bez oceniania reszty grupy."
+    poprzednio: |
+      Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Odróżniono docinki o pracy od niechęci do osoby. Później Ishmael sama proponuje pomoc."
+    pewnosc_poprzedniego: 55
+    pewnosc: 55
+    poprzednio: |
+      Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o Upadłym Skrzydle, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Obietnica pomocy przeczy stałej wrogości. Nie widzimy samej lekcji."
+    poprzednio: |
+      **[[yuri|Yuri]].** Od pierwszej chwili wroga, choć Yuri niczym jej nie zawiniła.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Nie zawsze ona zaczyna. Wobec Guido oboje stają po stronie Dantego."
+    poprzednio: |
+      **[[heathcliff|Heathcliff]].** Kłócą się od pierwszego dnia; to ona zaczyna, on nie umie odpuścić.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
+    poprzednio: |
+      Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” — wysyła go w stronę czegoś jeszcze zimniejszego, choć opowieść nie mówi, dokąd ([[coraz-zimniej|Coraz zimniej]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Ishmael zapowiada lekcję po powrocie. Sam powrót przypada już po śmierci Yuri."
+    poprzednio: |
+      Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -30,7 +67,7 @@ Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sc
 }}
 
 {{opracowanie
-Zna Miasto lepiej niż reszta, choć tylko ze słyszenia: wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. Akta stawiają ją za wzór rozsądku i radzą się jej radzić, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
+W autobusie objaśnia, co wie o dawnym L Corp., o [[osobliwosc|Osobliwości]] i o tym, że to Upadłe Skrzydło. O morzu mówi z własnego doświadczenia. Pamięta nawet [[dwie-druzyny|smak konserw]], którymi żywiła się na statku. Akta stawiają ją za wzór rozsądku, ale ostrzegają, że gdy relacja „raz zacznie się psuć, trudno ją będzie naprawić”. W [[pierwszy-loch|Pierwszym lochu]] przyznaje, że nie podoba jej się „wszystko od początku do końca”.
 }}
 
 ## Akta Grzesznika
@@ -85,8 +122,8 @@ Gdy Faust wymienia [[lobotomy-corporation|Lobotomy Corporation]], dopytuje: „C
 Gdy [[yuri|Yuri]] przedstawia się jako była pracowniczka L Corp., Ishmael odpowiada od razu: „Ja na pani miejscu bym nie przyszła, nawet gdyby mnie wołano”. L Corp. nazywa Upadłym Skrzydłem — „To się na pewno nie skończyło dobrze” ([[skrzydla|Skrzydła]]). Wymienia trzecią zdobycz z filii, [[ego|E.G.O]]: „Trzy pieczenie na jednym ogniu”. Na zachwyt Don Quixote nad Fikserami wzdycha: „Fikserzy to żadni bohaterowie. Co najwyżej zalatuje od nich marną pensyjką” ([[fikserzy|Fikserzy]]). Kontrakt Yuri zbywa słowami „marne to życie”, a na szept Gregora, „czemu cały czas tak szpilujesz?”, odpowiada: „tu mi się nie podoba wszystko od początku do końca” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=55 pytanie="Dlaczego Ishmael od początku jest wroga wobec Yuri?"
-Ishmael nie zarzuca Yuri niczego, co ta zrobiła. Uderza w miejsce i w pracę. Mówi o Upadłym Skrzydle, o którym mówi „To się na pewno nie skończyło dobrze”, o Fikserach, którzy „to żadni bohaterowie”, o kontrakcie, dla którego Yuri zdecydowała się „tu z powrotem przyleźć”. Na koniec przyznaje, że nie podoba jej się „wszystko od początku do końca”. To brzmi raczej jak niechęć do całej wyprawy do ruin L Corp. i do ludzi, którzy wracają tam za pieniądze, niż jak osobista uraza. Wcześniej Ishmael nazywała przemoc Grzeszników bezsensowną i nie chciała zniżać się do poziomu Szczurów ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]). Skąd się bierze ta niechęć, opowieść nie mówi.
+{{model pewnosc=55 pytanie="Co tak drażni Ishmael, kiedy wypytuje Yuri o kontrakt?"
+Na pytanie Gregora, co jej się nie podoba, odpowiada, że wszystko. Wypytuje o warunki kontraktu i powrót do ruin, choć to [[yuri|Yuri]] musi się z nich tłumaczyć. Bardziej niż sama przewodniczka może ją drażnić to, za jaką obietnicę Fikserka wraca do miejsca, z którego ledwie uszła. Późniejsza troska o pamiątkę po Ayi pasuje do takiej lektury, ale Ishmael sama nie wyjaśnia zmiany tonu.
 }}
 
 {{opracowanie
@@ -127,7 +164,7 @@ W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-ishma
 
 
 {{opracowanie
-Ishmael przewiązuje węzeł, który „się nie rozwiązuje”: „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.”. Gdy dłoń z nieba ściga Grzeszników, mówi: „Nie ma innego wyjścia. Wszyscy jesteśmy wykończeni.”. W autobusie „ze smutkiem na twarzy” milczy ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]).
+Outis widzi w masce po Ayi zbędny ciężar. Ishmael zauważa, że Yuri źle zawiązała węzeł. „Na statku wiązaliśmy taki, który się nie rozwiązuje. Jak wrócimy do autobusu, pokażę pani.” Przy szybie [[pamiatka-po-dwoch-osobach|wracającego autobusu]] kołysze się sama maska. Dante widzi smutek na twarzy milczącej Ishmael ([[wojna-sie-skonczyla|Wojna się skończyła]]).
 }}
 
 ### Canto II
@@ -185,7 +222,7 @@ Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli
 }}
 
 {{opracowanie
-Na poziomie -3 woła [[yi-sang|Yi Sanga]] westchnieniem: „…Haa. Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” — wysyła go w stronę czegoś jeszcze zimniejszego, choć opowieść nie mówi, dokąd ([[coraz-zimniej|Coraz zimniej]]).
+[[yi-sang|Yi Sang]] pyta, czy ktoś go wołał. Ishmael odpowiada westchnieniem. Po wojnie na słowa z [[diabelski-ozor|Tieqiu]] ledwie jedno pytanie towarzysza wystarcza, żeby znów zabrała głos. Tym razem sama żartuje, że od jego dowcipu w kopalni jeszcze się ochłodzi ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
 
@@ -198,6 +235,7 @@ Na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] nerwy robią z niej przewodnicz
 
 {{opracowanie
 Widzi więcej niż inni i mówi o tym pierwsza: „Chyba coś się tam stało.” — „ktoś chyba naruszył Tabu Skrzydła”. Na drwinę [[heathcliff|Heathcliffa]] odpowiada tylko „…Drwisz ze mnie?”, a gdy [[don-quixote|Don Quixote]] wywołuje alarm, kwituje plan Heathcliffa trzeźwo: „Nie sądzę, żeby to wiele zmieniło.” ([[tabu-miasta|Tabu Miasta]]).
+}}
 
 {{opracowanie
 W etapie 3-4 to ona przytrzymuje przewodnika przy słowie: „Przecież przed chwilą pan mówił, że idzie z nami, bo sam Kierownik nie wystarczy?!” — i słyszy w odpowiedzi, że odpowiedzialność to nie udział. Kiedy [[don-quixote|Don Quixote]] rozsypuje się na kawałki, a strażnicy zaciskają krąg, Ishmael nie ma już nic do dodania ([[tabu|Tabu]]).
@@ -211,10 +249,60 @@ W etapie 3-10 tłumaczy Grzesznikom, czym różni się Gniazdo od Zaułków: „
 W etapie 3-16 Ishmael przejmuje planowanie po walce: „Jeśli będziemy się poruszać po cichu, przemkniemy niezauważeni przez pozostałych Inkwizytorów.” To zdanie stawia ją w roli tej, która wie, jak przejść przez miasto pełne Młotów — tak samo jak wtedy, gdy pierwsza rozpoznawała ruiny filii ([[odwaga|Odwaga]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
+{{opracowanie
+Po emblematach rozpoznaje w spotkanych istotach ludzi Inkwizycji. Kiedy mowa o [[korozja-ego|korozji]], przypomina sobie własne doświadczenie z walki: „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Nie jest pewna, czy to było to samo.
+}}
+
+### Intervallo I
+
+{{opracowanie
+Najpierw po krzykach uciekających poznaje, ile warte jest przypuszczenie Sinclaira o maskotkach. Potem jako jedyna upomina się o cel wyprawy. Na zgodę Faust reaguje takim niedowierzaniem, że Gregor zauważa, jak mocno ściska buławę. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Za młodu na statku najadła się konserw do obrzydzenia. Kiedy Gregor zapewnia, że zawsze dobrze się rozumieli, Ishmael nie potrafi spojrzeć mu w oczy. Powoli przechodzi do Ryōshū. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Kiedy na Sinclaira spadają kolejne polecenia, pyta pozostałych, czy zamiast doradzać nie mogliby mu pomóc ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Dowiaduje się, że Sinclair wziął na serio jej żart o siłowaniu się z Heathcliffem. Gdy Outis przypisuje jej szorstkie dłonie złej diecie, przypomina o latach pracy na statku ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Po wysłuchaniu długiej oceny dania Meursaulta porównuje gospodarza do przewodniczącego jury. Na widok hołdu, jaki Outis składa Kierownikowi na talerzu, tylko wzdycha ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Nie wierzy w odzyskanie przepisu. Kiedy gospodarz odzyskuje dawną postać, pyta, czym taktyka Outis różniła się od obsztorcowania człowieka i zaatakowania go znienacka ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Najpierw razem z Rodion zabiera Outis, zanim ta zdąży przejąć wartę. Potem wchodzi przez te same drzwi co Rodion, ale według Faust powinna trafić do własnego pokoju ([[jedne-drzwi|Jedne drzwi]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Najpierw spodziewa się pomocy dronów, potem uznaje, że przyleciały filmować zamieszki. Gdy słyszy żądanie odsunięcia się o dziesięć metrów, pyta, co taki odstęp da na pobojowisku ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
+{{opracowanie
+Pierwsza mówi, że z Anomalią jest coś nie tak. Gdy Heathcliff pada, uprzedza Kierownika, że czeka go dużo pracy ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
+{{opracowanie
+Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak ciął ich jedną ręką, a drugą robił sobie zdjęcia ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[heathcliff|Heathcliff]].** Kłócą się od pierwszego dnia; to ona zaczyna, on nie umie odpuścić.
+**[[heathcliff|Heathcliff]].** Przy [[code-purple|kontroli]] radzi nie zwracać uwagi na zamieszanie. Kiedy Heathcliff wspomina o łapówce, sama pyta: „…Drwisz ze mnie?”. W [[pozoga-2|Calw]] oboje słyszą, jak Guido mówi o głowie heretyka. Tym razem to Dante żartuje, a żadne z nich się nie śmieje. Ishmael tłumaczy Kierownikowi, że Guido odmawia mu człowieczeństwa. Heathcliff odpowiada wprost Guidowi.
 }}
 
 {{opracowanie
@@ -226,7 +314,7 @@ W etapie 3-16 Ishmael przejmuje planowanie po walce: „Jeśli będziemy się po
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Od pierwszej chwili wroga, choć Yuri niczym jej nie zawiniła.
+**[[yuri|Yuri]].** Wypomina jej, że dla kontraktu zdecydowała się [[pierwszy-loch|wrócić do ruin]]. Kiedy z torby Yuri wypada maska po Ayi, Ishmael zauważa źle zawiązany węzeł. [[wojna-sie-skonczyla|Obiecuje lekcję]] po powrocie do autobusu.
 }}
 
 {{opracowanie
@@ -241,8 +329,4 @@ Ishmael to imię narratora *Moby Dicka* Hermana Melville’a (1851), który otwi
 
 {{model
 Ishmael przedstawia się w autobusie niemal tym samym zdaniem: „Mówcie mi Ishmael”. Uwaga akt, że „przeżyła niedorzeczną żeglugę po dalekiej i ogromnej wodzie”, przywołuje rejs, o którym opowiada narrator Melville’a.
-}}
-
-{{opracowanie
-W [[korozja-ego|Korozji E.G.O]] przyznaje rzecz, której nie mówiła wcześniej nigdy: korozja jej się zdarzała. „Mnie się to chyba zdarzało w walce, kiedy zaczynałam się sypać psychicznie… Jakby coś mnie pożerało.” Mówi to spokojnie, jak o rzeczy znanej, i to właśnie ten spokój jest najdziwniejszy — w lochu pełnym ludzi, którzy dali się zjeść własnemu E.G.O, Ishmael opowiada o tym jak o zmęczeniu ([[ego|E.G.O]]).
 }}

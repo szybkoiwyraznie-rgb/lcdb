@@ -4,10 +4,16 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann, sinclair]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles, polujacy-na-zlote-galezie]
 pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth, glebia-jazni]
 tagi: [loch, l-corp, ruiny]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Filia D-02"
+    zmiana: "Dante koryguje przypuszczenie o otwarciu drzwi. Nie poznajemy mechanizmu przejścia."
+    poprzednio: |
+      Na trzecim piętrze otwarcie drzwi izolatki przenosi oddział w [[glebia-jazni|Głębię Jaźni]] [[gregor|Gregora]] — na linię obrony Wojny Dymnej i ulicę powojennych wspomnień — a na samym końcu podziemi [[zloty-jablko|Złote Jabłko]] pożera Yuri, po czym [[hermann|Hermann]] przejmuje pierwszą Złotą Gałąź ([[moje-wspomnienia|Moje wspomnienia]]; [[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). Ponieważ sieć energetyczna dawnego [[lobotomy-corporation|L Corp.]] obejmowała całe Miasto, podobne zrujnowane filie kryją się pod ziemią w wielu Dystryktach — w tym pod kasynem w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]).
 utworzono: 2026-11-28
 ---
 
@@ -98,7 +104,7 @@ Filię zasypano, gdy upadało L Corp., „żeby Anomalie nie wydostały się do 
 }}
 
 {{opracowanie
-Na trzecim piętrze otwarcie drzwi izolatki przenosi oddział w [[glebia-jazni|Głębię Jaźni]] [[gregor|Gregora]] — na linię obrony Wojny Dymnej i ulicę powojennych wspomnień — a na samym końcu podziemi [[zloty-jablko|Złote Jabłko]] pożera Yuri, po czym [[hermann|Hermann]] przejmuje pierwszą Złotą Gałąź ([[moje-wspomnienia|Moje wspomnienia]]; [[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). Ponieważ sieć energetyczna dawnego [[lobotomy-corporation|L Corp.]] obejmowała całe Miasto, podobne zrujnowane filie kryją się pod ziemią w wielu Dystryktach — w tym pod kasynem w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]).
+Na trzecim piętrze złoty blask za otwartymi drzwiami izolatki przenosi oddział w [[glebia-jazni|Głębię Jaźni]] [[gregor|Gregora]] — na linię obrony Wojny Dymnej i do metra, w którym przez chwilę myśli, że się znajduje — a na samym końcu podziemi [[zloty-jablko|Złote Jabłko]] pożera Yuri, po czym [[hermann|Hermann]] przejmuje pierwszą Złotą Gałąź ([[moje-wspomnienia|Moje wspomnienia]]; [[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). Ponieważ sieć energetyczna dawnego [[lobotomy-corporation|L Corp.]] obejmowała całe Miasto, podobne zrujnowane filie kryją się pod ziemią w wielu Dystryktach — w tym pod kasynem w [[dystrykt-10|Dystrykcie 10]] ([[podziemia-kasyna|Podziemia kasyna]]).
 }}
 
 ## Filia J-03 pod kasynem
@@ -113,4 +119,10 @@ Droga w dół dzieli się na trzy piętra [[kopalnia-pod-kasynem-poziom-1|kopaln
 
 {{opracowanie
 Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma w niej protokołu z ofiarami i nikt nie losował tu imion. Zamiast tego ktoś ją zorganizował jak zakład: hale, sektory, oznaczenia linii i procedury awaryjne ogłaszane głosem maszyny. Ktoś też kazał jej produkować — „od tego odcinka zabrano się do kopania tuneli na dobre”, mówi [[faust|Faust]] ([[wesola-piosenka|Wesoła piosenka]]). Filia J-03 nie jest więc ruiną, którą się przeszukuje: to fabryka, która wciąż pracuje.
+}}
+
+## Rozgałęzienia
+
+{{opracowanie
+[[pierwszy-znalazca|Przewodnik]] wyjaśnia, że filie rozrastają się dosłownie jak gałęzie. [[sinclair|Sinclair]] przypomina sobie połączenie z piwnicą własnego domu. Faust mówi, że większość filii zamknięto tuż po upadku firmy. Nie zna raportu o ucieczce Anomalii na ulice Gniazda.
 }}

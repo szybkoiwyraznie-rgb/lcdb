@@ -1,10 +1,132 @@
+## 2026-12-12 — Drobne zgrzyty
+
+[[lodowy-zamek|Sonya]] mówi o drobnych zgrzytach. [[rodion|Rodia]] przypomina mu, że zaczynali właśnie po to, żeby pomagać drobnym ludziom. Gdy ona sama prosi, żeby już nie musiała opowiadać, Sonya tłumaczy, do czego służy konfesjonał.
+
+## 2026-12-12 — Kto kogo oswaja?
+
+W Calw [[maly-ksiaze|sekret lisa]] przechodzi z ust Dantego do ust Demiana. Na ulicach Gniazda [[outis|Outis]] pamięta, co krzyczał umierający Sinclair. Jej słowa o znanym bólu brzmią jak odpowiedź chórowi z [[agamemnon|Agamemnona]]. A skąd wśród wrzasków gapiów wziął się [[boska-komedia|głos spiżowego byka]]?
+
+## 2026-12-12 — Kto mówi „dla siebie”?
+
+W [[zbrodnia-i-kara|powieści]] Rodion mówi Soni, że zabił dla siebie. W [[wyznanie-rodion|lodowym zamku]] to Sonya mówi tak do Rodii. Także [[przemiana|jabłko Gregora]], [[demian|strach Sinclaira]] i [[boska-komedia|gwiazda Dantego]] inaczej wyglądają, gdy posłuchać, kto o nich opowiada.
+
+## 2026-12-12 — Kto dzieli ból?
+
+[[dzielic-bol|Sinclair]] spodziewa się, że przebiją mu serce, a pyta Dantego, czy to wytrzyma. W Calw role się odwrócą. Teraz Kierownik będzie szukał słów, które pozwolą chłopcu [[ciezar-winy|unieść własną winę]]. Gregor znalazł takie słowa dla Yuri, kiedy sam ledwo oddychał.
+
+## 2026-12-12 — Co usłyszała Saude?
+
+W [[filia-k-02|filii]] Saude pyta, czy Effie żyje. Odpowiada tylko [[hong-lu|Hong Lu]]. W [[ostatni-strzal|ostatniej rozmowie]] sama podpowiada inną odpowiedź: „Effie jednak… nie żyje, prawda?”. Kłamstwo wypomina całej grupie.
+
+## 2026-12-12 — Kto podpowiada przy szachownicy?
+
+[[sinclair|Sinclair]] odmawia [[don-quixote|Don Quixote]] kolejnej partii. [[yi-sang|Yi Sang]] próbuje ją bronić i tylko pogarsza sprawę. Wcześniej, przy [[dwie-druzyny|wyborze kucharza]], sam wolał zostawić decyzję innym.
+
+## 2026-12-12 — Co zobaczyli na nadgarstku Rodion?
+
+Załodze [[rola-szefa|pokazała róg naklejki]]. Przeciwnikowi wystarczył [[va-banque|jeden gest]]. Dopiero w windzie Rodion pyta swoich, czy oni też dali się nabrać. Później w Zaułkach [[gdzies-w-zauolkach|Sonya tłumaczy Hermann]], w czym sam się pomylił.
+
+## 2026-12-12 — Lekcja, na którą zabrakło czasu
+
+[[wojna-sie-skonczyla|Ishmael]] chce nauczyć Yuri wiązać węzeł. [[jednym-kosem|Yuri]] chce jeszcze raz pokazać Charon mapę. Obie lekcje mają się odbyć po powrocie. Przy szybie autobusu kołysze się [[pamiatka-po-dwoch-osobach|maska po Ayi]].
+
+## 2026-12-12 — Trzy obietnice w autobusie
+
+[[kontrakt-w-ciemnym-lesie|Dante]] powtarza za Faust kilka słów. [[zadnego-klamstwa-nie-bylo|Ishmael]] pyta, czy wolno jej zmienić pracę. A [[umowa-grzesznikow|Don Quixote]] wystarcza przypomnienie dnia, w którym przyjęto ją do firmy. Co właściwie wiąże każde z nich?
+
+## 2026-12-12 — Co można cofnąć?
+
+[[gwiazda-prawdy|W filii]] Faust wyjaśnia, kogo obejmuje zegar. Przy [[jednym-kosem|Yuri]] Dante przekonuje się, co ta granica oznacza. A w [[przybycie-demiana|Calw]] to jego trzeba najpierw ocalić, żeby pozostali mogli wrócić.
+
+## 2026-12-12 — Szkarłatne Spojrzenie
+
+[[kim-jest-vergilius|Vergilius]] budzi zachwyt Hopkinsa i Don Quixote. Co właściwie wiadomo o [[fikserzy|Barwnych Fikserach]]? A w zapiskach Dantego [[r-corp|R Corp.]] występuje po obu stronach umowy.
+
+## 2026-12-12 — Chłopiec w niebieskim szaliku
+
+[[demian-uczen|Demian]] słyszy [[zegarowa-glowa|głos Dantego]]. Sinclair pamięta czerwony błysk, a Sonya mówi o [[znak|Znaku]]. Czy każdy z nich widzi to samo? W Lustrze [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Ishmael]] przystaje pod drzwiami gabinetu, a [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|Rodion]] próbuje nie rzucać się w oczy.
+
+## 2026-12-12 — Kto dzierży młot?
+
+Na rynku [[guido-wytrwaly|Guido]] mówi o Dzierżącej. Pod płonącym domem [[pozoga|zwraca się do niej wprost]]. W świecie [[sredni-mlot-n-corp-rodion|Rodion]] ten sam tytuł nosi ktoś inny.
+
+Guido nazywa powrót Grzeszników fałszywym cudem. Co w takim razie [[inkwizycja-n-corp|Kromer obiecuje swoim ludziom]] przy ołtarzu?
+
+## 2026-12-12 — Powrót
+
+Po [[koniec-petli|walce z Bykiem]] Dante ma do Vergiliusa [[niewygodne-pytania|kilka pytań]]. Don Quixote ma za to gotową odpowiedź. Wie nawet, [[strona-czterdziesta-druga|na której stronie]] Siegfried obiecał spieszyć słabym na ratunek.
+
+W ciasnym pokoju [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair z Sojuszu]] kreśli czerwone znaki na żółtym papierze. Sam nie potrafi oderwać talizmanów, które nosi.
+
+## 2026-12-12 — Niebieskawa ciecz
+
+Wśród dronów na ulicy pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk]]. Dante pamięta spotkania w [[lochy-lustra|Lochach Lustra]], a Sinclair pierwszy dostrzega [[niebieskawa-ciecz|krople nieznanego płynu]].
+
+W zespole Before [[zastepca-kierownika-lccb-rodion|Rodion]] przygotowuje drogę Grzesznikom. Wolałaby choć raz sama wsiąść do ich autobusu.
+
+## 2026-12-12 — Niezmienny
+
+[[sam-oddech|Yi Sang]] ostatkiem sił prosi Dantego o obrót zegara. Jak Anomalia trafiła do serca Gniazda? W drodze do [[pierwszy-znalazca|klienta]] załoga musi zdecydować, czy interweniować. [[dziesiec-metrow|Kamery K Corp.]] są już na miejscu.
+
+W [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] zostały trzy komplety E.G.O. [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]] od założenia jednego z nich raz po raz wybucha śmiechem wbrew sobie.
+
+## 2026-12-12 — Punkt startu
+
+[[zapiski-dantego|Dante]] wreszcie może robić notatki w [[lcb-pda|LCB-PDA]]. Wkrótce ma do zapisania osobliwą drogę. Zza linii zakazu w [[korytarz-autobusu|Korytarzu]] dobiega krzyk Heathcliffa. Faust słyszy go równie dobrze jak Dante, ale [[piate-drzwi-po-lewej|biegnie w inną stronę]].
+
+## 2026-12-12 — Kupony na pizzę
+
+[[podkladka-pod-ramen|Przepis]] znika nawet z pamięci kucharza. Zostają szyld z imieniem [[mama-wlasciciela-baru-u-eunbong|Eunbong]] i wspomnienie [[kupony-na-pizze|dziesięciu kuponów]]. Charon bierze pod opiekę [[pasazer-z-pluszu|nowego pasażera]], a [[raport-samjo|Samjo]] zapowiada gości dyrektorowi Dongrangowi.
+
+W Południowej Sekcji 5 Shi Ishmael grozi skargą na [[poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff|Heathcliffa]]. Dopiero gdy odchodzi, Heathcliff przyznaje jej rację.
+
+## 2026-12-12 — Dwie wskazówki
+
+Meursault podaje danie jak z książki kucharskiej. Outis układa na talerzu [[dwie-wskazowki|dwie wskazówki]]. Dopiero kiedy gospodarz woła [[mama-wlasciciela-baru-u-eunbong|matkę]], Sinclair dostrzega drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] można pogodzić dwóch smakoszy i pomóc kurczęciu na parkiecie.
+
+W Zaułkach [[fikser-biura-hak-hong-lu|Hong Lu]] rozważa, jak długo utrzyma się [[biuro-hak|Biuro Hak]]. Tymczasem Meursault dostaje od szefa wiadomość o [[biblioteka|Bibliotece]].
+
+## 2026-12-12 — To nie koniec
+
+[[oranze-zamiast-kartofli|Don Quixote]] zastępuje ziemniaki pomarańczami. Heathcliff znajduje degustatora, a ten po jednym kęsie zaczyna [[to-nie-koniec|mówić do rymu]]. Zanim ucichnie spór przy drugim stanowisku, czapka Gregora ma już [[kwadraty-piec-centymetrow|nowego właściciela]].
+
+W [[stowarzyszenie-liu|Południowej Sekcji 6 Liu]] to nowicjusz słucha wykładu [[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursaulta]]. Im dłużej słucha, tym bardziej przekrzywia głowę.
+
+## 2026-12-12 — Dwa dania, dwa wyroki
+
+Sinclair tłumaczy Ryōshū, a [[pogrzeb-w-ustach|Dante tłumaczy gospodarza]]. Gorzej, że Ryōshū nie wierzy w niewinność tłumacza. Kiedy do kuchni wkracza [[tata-bongi|Tata Bongi]], na stole są już dwie odrzucone potrawy. [[piec-szans|Kto ugotuje następną?]]
+
+W dzienniku [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] kwitnie [[latarnia|Latarnia]]. Jak znaleźć uciekiniera, kiedy nie odzywa się alarm?
+
+## 2026-12-12 — Przepis, który pamięta kura
+
+[[kurza-glowa-heathcliffa|Heathcliff]] odzyskuje głos i skarży się na smak bulionu. Jeszcze przez chwilę mówi o kurach „nas”. To od niego Dante dowiaduje się o [[zaginiony-przepis|zaginionym przepisie]]. By otworzyć serce właściciela baru, trzeba będzie coś ugotować.
+
+[[dwie-druzyny|Gregor i Ryōshū]] dzielą między siebie Grzeszników. Gdy już przepędzą [[rosolek-a-k-a-bongi|rosołki]], w [[kuchnia-przetrwania|kuchni]] słychać noże, bulgot zupy i skwierczenie papierosów.
+
+W innym świecie [[agent-porzadkowy-2-poziomu-w-corp-faust|Faust]] włącza nagrywanie. Co takiego dzieje się między odjazdem pociągu Warp a chwilą, gdy pasażerowie wysiadają przekonani, że podróż była krótka?
+
+## 2026-12-12 — Hell’s Chicken: złote udka
+
+W [[intervallo-i-hell-s-chicken|Intervallo I]] [[samjo|Samjo]] trafia [[kamien-samjo|kamieniem]] w kurzą głowę i chowa się za Dantem. Dopiero po walce wręcza wizytówkę. Po obu stronach ulicy stoją [[dwie-smazalnie|dwie smażalnie]]. Jedna przejęła wszystkich gości drugiej. Teraz ulicą rządzą [[surowe-kury|surowe kury]].
+
+Samjo obiecuje [[dozywotni-karnet|dożywotni karnet]], choć właściciel lokalu usiłuje zaprotestować. Faust przyjmuje zlecenie. Rozpoznała [[znieksztalcenie|Zniekształcenie]].
+
+W innym świecie [[poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang|Yi Sang]] przechodzi w bibliotece Dieci od litery A do C. Po drodze znajduje dwa tematy na całe życie: architekturę i ciało.
+
+## 2026-12-12 — Kto jedzie przez tunel?
+
+W drodze do Gniazda [[vergilius|Vergilius]] mówił, że [[charon|Charon]] utknęła w tunelu. W drodze powrotnej Dante patrzy na Sinclaira i mówi już o nich wszystkich: „Jeśli jedziemy przez długi tunel…” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+
+[[cudze-ancuchy|Cudze Łańcuchy]] krępują także Meursaulta. [[emiter-wyobrazen|Emiter Wyobrażeń]] dodaje otuchy tym, którzy najbardziej jej potrzebują. A [[worek-na-zwloki|Heathcliff w szale]] wylicza, co zamierza wlec za sobą aż do piekła.
+
 ## 2026-12-12 — Uraza Kromer i dwanaście E.G.O
 
 Canto III kończy się tam, gdzie zaczęła się jego stawka. [[kromer|Kromer]] zabiera Sinclairowi drugą monetę i mówi wprost: „Sinclair, wiesz, dlaczego tak grzecznie oddałam ci klucz do piwnicy? Otóż nie dlatego, że już znalazłam to miejsce, ani nie dlatego, że dorobiłam sobie klucz. Tylko dlatego, że to ty byłeś moim kluczem”. Widziała przyszłość, w której razem idą przez Gniazda i „siekamy na kawałki wszystkich heretyków” — i próbowała tę przyszłość odegrać z nim jeszcze raz ([[uraz-kromer|Uraza Kromer]]).
 
 Walka nie jest pojedynkiem na broń. Kromer „wydała z siebie upiorny śmiech i znieruchomiała”, a jej uraza wychodzi na wierzch jako krajobraz: „Wzgórze z mięsa wydzielało silny kwas i nogi Sinclaira bezwładnie się rozpuściły”. Jej argument jest prawdziwy, więc działa: „Sinclair, tak naprawdę się bałeś, prawda?”. Sinclair upuszcza broń, a Dante — sam roztapiający się i pewien, że „tak skończę: zginę, bawiąc się byle jak w żałosnego Kierownika” — krzyczy „Nie oczami, trzeba patrzeć sercem!” ([[sinclair|Sinclair]]; [[dante|Dante]]).
 
-Wtedy przychodzi [[demian|Demian]]. „Poruszał się bardzo lekko, jakby unosił się w powietrzu… Wyglądał jak ktoś, kto zrzucił z siebie cały ciężar świata, a zarazem z każdym jego krokiem powietrze zdawało się przygniatać wszystkich wokół”. Mówi, że to on „sprawił, że ta cała Kromer zniknęła”, i tłumaczy Dantemu, czym była Wigilia: „Kromer bardzo się postarała. Na różne sposoby próbowała odtworzyć dokładnie tę samą sytuację, w której Sinclair stracił pierwszą monetę”. Zdanie o ironii — „w końcu sami urządzali »podróbkę«, której tak nienawidzili” — jest gorzkie i celowo dwuznaczne ([[wigilia|Wigilia]]; [[n-corp|N Corp.]]).
+Wtedy [[przybycie-demiana|przychodzi Demian]]. „Poruszał się bardzo lekko, jakby unosił się w powietrzu… Wyglądał jak ktoś, kto zrzucił z siebie cały ciężar świata, a zarazem z każdym jego krokiem powietrze zdawało się przygniatać wszystkich wokół”. Mówi, że to on „sprawił, że ta cała Kromer zniknęła”, i tłumaczy Dantemu, czym była Wigilia: „Kromer bardzo się postarała. Na różne sposoby próbowała odtworzyć dokładnie tę samą sytuację, w której Sinclair stracił pierwszą monetę”. Zdanie o ironii — „w końcu sami urządzali »podróbkę«, której tak nienawidzili” — jest gorzkie i celowo dwuznaczne ([[wigilia|Wigilia]]; [[n-corp|N Corp.]]).
 
 Dante czołga się do Sinclaira „resztką ciała, samą górną połową”, żeby przekręcić wskazówki zegara, i mówi to, czego nie umiał przez całe Canto: „Może to i była twoja wina, Sinclair. No i co z tego… To był drobny błąd, jaki każdy mógł popełnić. Nie dawaj się temu tak spętać”. Demian żegna się warunkowo: „Kiedy Sinclair mocno uwierzy w siłę serca i wzbije się w górę… wtedy wrócę. Do tego czasu zaopiekuj się Sinclairem, Dante” ([[cofanie-zegara|Cofanie zegara]]).
 
@@ -134,7 +256,7 @@ Do kroniki wchodzi [[poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang|Yi Sang z 
 
 [[sinclair|Sinclair]] nie czeka na rozkaz: rzuca się w ogień za [[kromer|Kromer]] i po drodze „roztrzaskuje głowę temu, kto go pochwycił”, choć dotąd „w szyku niemal zawsze trzymał się samego końca”. [[guido-wytrwaly|Guido]] wchodzi bez rany i zamiast walczyć, wygłasza kazanie: trupy na gwoździach „z nieczystymi ciałami wtargnęły w samo serce świętego obrzędu”, a Grzesznicy mogą dostąpić skruchy, bo „grzech czczenia heretyka lżejszy jest niźli grzech herezji”. Adresatem jest [[dante|Dante]] — „waszmość, który nosisz głowę heretyka” ([[pozoga-2|Pożoga 2]]).
 
-Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga jego zwłoki włócznią, mówi „wszystkich… pozabijam…”, a [[don-quixote|Don Quixote]] tłucze go pięściami, aż wraca do zmysłów — metodą „dawnych druhów”. Wyznanie, które kończy scenę, jest najcichsze w Canto III: „Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” ([[sinclair|Sinclair]]).
+Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga zwłoki jednego z Inkwizytorów. [[don-quixote|Don Quixote]] powala go i bije. Kiedy zaczyna opowiadać o swoich dawnych druhach, Sinclair płacze. W końcu mówi o domu: „Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” ([[sinclair|Sinclair]]).
 
 W zestawieniu są dwa nowe stopnie — Usłużny i Posłuszny Inkwizytor N Corp. — oraz wariant 2 [[guido-wytrwaly|Guido]]: mocniejszy, z nowymi ciosami i zdolnością stałą „Młot Dzierżącego”, po której pokonaniu sojusznicy tracą 45 Poczytalności. Etap 3-19 „Zły sen” przyszedł bez fabuły, tylko jako zestawienie (Oddany ×3 i sadysta ×3).
 
@@ -292,7 +414,7 @@ Na pokładzie [[mephistopheles|Mephistophelesa]] [[rodion|Rodion]] przerywa rozm
 
 ## 2026-12-06 — Zwolnienie i Barwny Fikser
 
-Droga do Gniazdo K Corp. zaczyna się od przyłapania przewodnika na słowie: [[gregor|Gregor]] słyszał o „Zaułkach Dystryktu 11”, a cel brzmi „Gniazdo K Corp.” — „Rzadko mi się zdarza przejęzyczyć.” ([[kontrola|Kontrola]]). Wiz nie ma nikt, ale jest „zwolnienie”: „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” — jak udziałowiec z H Corp., który osobiście odwiedził rodzeństwo [[hong-lu|Hong Lu]] po „czerwony paszport”. Nieproszonych gości przy autobusie oddział załatwia po drodze, a na punkcie kontrolnym [[vergilius|Vergilius]] zabrania rozrób słowami „porzućcie wszelką nadzieję” — i wysiada z Grzesznikami pierwszy raz od Prologu: „Bo to jest Gniazdo, Dante.” [[sinclair|Sinclair]] pochlipywa w kolejce, uspokajany szeptami.
+[[gregor|Gregor]] wolałby usłyszeć, że jadą do Zaułków Dystryktu 11. [[vergilius|Vergilius]] potwierdza jednak, że celem jest Gniazdo. Firma ma zwolnienie z wiz, ale do [[kontrola|kontroli]] muszą podejść wszyscy. W kolejce pochlipuje [[sinclair|Sinclair]].
 
 W zapiskach Dantego przybywa geografia ([[gniazda|Gniazda]] — z pytaniem o własne pochodzenie, na które Vergilius „mnie zignorował”) i zawód [[fikserzy|Fikserów]]: „nie każdy, kto chce, może nim zostać”, stopnie od 9. do 1., a nad nimi „osobna ranga: Barwny Fikser. Vergiliusa nazywają podobno Szkarłatnym Spojrzeniem.” ([[kim-jest-vergilius|Kim jest Vergilius?]]). W lustrze [[heathcliff|Heathcliffa]] zjawia się [[poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff|Południowa Sekcja 4 Stowarzyszenia Seven]] — profiler bez szkół: „jak te gnoje zabiły człowieka, z jakiego powodu, to mi od razu wpada do głowy. Nic takiego, zwykły talent.” ([[tozsamosci|Tożsamości]]).
 
@@ -312,7 +434,7 @@ Z [[gdzies-w-zauolkach|Zaułków]] dobiega ostatni ciąg: [[hermann|Hermann]] pr
 
 ## 2026-12-06 — Coraz zimniej, coraz bliżej
 
-Na [[kopalnia-pod-kasynem-poziom-3|poziomie -3 kopalni]] „Robi się coraz zimniej”, a lodu przybywa — [[faust|Faust]] odwraca miarę: „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział „jesteśmy blisko Złotej Gałęzi” ([[zlote-galezie|Złota Gałąź]]). Potwierdzenie „Tak, owszem.” pada jednak bez entuzjazmu, a [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]]: „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+Na [[kopalnia-pod-kasynem-poziom-3|poziomie -3 kopalni]] „Robi się coraz zimniej”, a lodu przybywa — [[faust|Faust]] odwraca miarę: „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział jest blisko Gałęzi ([[zlote-galezie|Złota Gałąź]]). W odpowiedzi Faust Dante nie słyszy entuzjazmu. [[ishmael|Ishmael]] komentuje pytanie [[yi-sang|Yi Sanga]]: „Mam nadzieję, że to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[coraz-zimniej|Coraz zimniej]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
 
 Na Wysuniętej bazie (sektor 9 piętra 2) czeka główna istota piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]] — między różowymi wstążkami, których głos woła: „Czego pragniesz?”, „Włóż mnie.”, „Zaniosę cię, dokąd zechcesz.” Odmowa znaczy „rozsupłać węzeł splątany z żądz”; po porażce „Chyba nie da się już ani myśleć, ani stawiać oporu.” ([[czarujace-rozowe-trzewiki|Różowe Trzewiki]]; [[anomalie|Anomalie]]).
 
@@ -466,7 +588,7 @@ Wiadomo już dokładnie, kto zastępował drogę po pierwszym wyjściu z autobus
 
 Przez całe Canto I oddział ściera się ze zbirami z Zaułków i żołnierzami dawnego G Corp.: od Pory tańca po Szkodniki walczą [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]] i [[herszt-zbirow|Herszt zbirów]], a od Mapy dołączają [[obdarty-weteran|Obdarty]], [[zdziwiony-weteran|Zdziwiony]] i [[podly-weteran|Podły]] oraz [[wsciekly-weteran|Wściekły]], [[pyskaty-weteran|Pyskaty]], [[ostry-weteran|Ostry]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]]. Na drugim piętrze filii czeka [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]], a na Linii obrony 23-7 — [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] wraz ze [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem]]. W korytarzach podziemi drogę grodzą [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-irae|Peccatulum Irae]], [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]], [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]], [[kalendarz-zaglady|Kalendarz Zagłady]] oraz [[zloty-jablko|Złote Jabłko]] ([[anomalie|Anomalie]]).
 
-Finał etapu [[etap-filia-d-02|Filia D-02]] zamyka pierwsze Canto. Owadzia ręka Gregora przebija we wspomnieniu gardło Życzliwego obywatela i odrasta po odcięciu, a [[ishmael|Ishmael]] przewiązuje [[yuri|Yuri]] maskę po Ayi węzłem, „który się nie rozwiązuje” ([[wojna-sie-skonczyla|Wojna się skończyła]]). Olbrzymia dłoń z nieba miażdży oddział, dopóki Gregor nie postanawia „przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). Przed izolatką Złote Jabłko pożera Yuri jednym kęsem, a z rozbitego owocu wyłania się fałszywy ogryzek z jej głową ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). [[hermann|Hermann]] przejmuje wyplutą Złotą Gałąź, nazywa Gregora „synu” i pojawia się u boku [[gubo|Gubo]] oraz [[jia-huan|Jia Huana]], znajomych [[yi-sang|Yi Sanga]] i [[hong-lu|Hong Lu]]. W [[mephistopheles|Mephistophelesie]] [[outis|Outis]] broni Dantego przed Vergiliusem, a Gregor wiesza przy szybie maskę jako „pamiątkę po dwóch osobach”, gdy odjazdowi towarzyszy pieśń końcowa ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Finał etapu [[etap-filia-d-02|Filia D-02]] zamyka pierwsze Canto. [[ishmael|Ishmael]] obiecuje [[yuri|Yuri]], że po powrocie pokaże jej węzeł, „który się nie rozwiązuje” ([[wojna-sie-skonczyla|Wojna się skończyła]]). Olbrzymia dłoń z nieba ściga oddział, dopóki Gregor nie postanawia „przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). Przed izolatką Złote Jabłko pożera Yuri jednym kęsem, a z rozbitego owocu wyłania się fałszywy ogryzek z jej głową ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]). [[hermann|Hermann]] przejmuje wyplutą Złotą Gałąź, nazywa Gregora „synu” i pojawia się u boku [[gubo|Gubo]] oraz [[jia-huan|Jia Huana]], znajomych [[yi-sang|Yi Sanga]] i [[hong-lu|Hong Lu]]. W [[mephistopheles|Mephistophelesie]] [[outis|Outis]] broni Dantego przed Vergiliusem, a Gregor wiesza przy szybie maskę jako „pamiątkę po dwóch osobach”, gdy odjazdowi towarzyszy pieśń końcowa ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 
 Kobietą z operacji [[gregor|Gregora]] była najpewniej [[hermann|Hermann]]. Pojawiły się też pytania o to, czym jeszcze poza owadzią ręką i regeneracją był jej „prezent” oraz jaką rolę w rodzinie Hong Lu odgrywa Jia Huan.
 

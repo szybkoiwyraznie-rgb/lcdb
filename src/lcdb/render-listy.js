@@ -5,7 +5,7 @@
 import { escapeHtml, badgePewnosci, PROGI_PEWNOSCI } from './markdown.js';
 import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
 import { dajDane, stronyTypu, wszystkieHipotezy, sortujHipotezyLifo, progiHipotez } from './data.js';
-import { czyGrzesznik } from './registry.js';
+import { czyGrzesznik, nazwaPrzypisania } from './registry.js';
 import {
   naglowekStrony, okruszki, stanPusty, nazwaTypu, nazwaRodzaju, odmiana, NAZWY_TYPU, chipTypu,
 } from './render.js';
@@ -24,7 +24,7 @@ const OPISY_LIST = {
   tozsamosc: 'Tożsamości, które przybierają Grzesznicy — każda na osobnej stronie, przy swoim Grzeszniku.',
   ego: 'Przebudzenia Grzeszników — podstawowe E.G.O, po jednym na Grzesznika, z głosem, którym mówią w walce. Czym E.G.O jest w ogóle, opisuje <a href="#/pojecie/ego">karta pojęcia</a>.',
   przeciwnik: 'Wszyscy, z którymi Grzesznicy stanęli do walki, każdy na osobnej stronie: kim jest, jak walczy i gdzie go spotkali. Istoty z filii L Corp. mają <a href="#/anomalie">własny dział</a>.',
-  anomalia: 'Anomalie i istoty z filii L Corp., z którymi walczyli Grzesznicy, każda na osobnej stronie. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
+  anomalia: 'Anomalie ze Światów Lustrzanych i wyprawy oraz istoty spotkane w walkach z Anomaliami. Czym w ogóle są Anomalie, opisuje <a href="#/pojecie/anomalie">karta pojęcia</a>.',
 };
 
 const POLA_FILTRU = {
@@ -215,6 +215,9 @@ function grupyRozdzialowHtml(elementy) {
 }
 
 export function renderLista(typ, zapytanie = {}) {
+  if (zapytanie.przypisanie) {
+    zapytanie = { ...zapytanie, przypisanie: nazwaPrzypisania(zapytanie.przypisanie) };
+  }
   // Grzesznicy mają własny dział (ADR 0023) — lista postaci pokazuje pozostałych.
   const wszystkie = sortujListe(typ, stronyTypu(typ).filter((s) => !czyGrzesznik(s)));
   const przefiltrowane = wszystkie.filter((s) => {

@@ -4,16 +4,29 @@ slug: klasa
 tytul: Klasa
 epizod: gniazdo-k-corp
 numer_sceny: "3-22h"
-kolejnosc: 90
+kolejnosc: 91
 streszczenie: "Ciąg dalszy wspomnienia Sinclaira: proteza siostry i ojca zmieniają domowe śniadania w milczenie, a Kromer proponuje układ — ona pomoże mu uniknąć zabiegu, on spełni jej prośbę. Do równoległej klasy przychodzi Demian, który mówi o śnie z drabiną i o Peryferiach, a Kromer żąda klucza do piwnicy."
 zapis: rozgrywka/zapisy/2026-12-12-193-canto-iii-unikajacy-etap-3-22.md
-postacie: [sinclair, kromer, dante]
+postacie: [sinclair, kromer, dante, demian-uczen]
 frakcje: [limbus-company, n-corp]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [glebia-jazni, herezja, technologia]
+pojecia: [glebia-jazni, herezja, technologia, znak, peryferia, protezy]
 sekcje_analizy:
   - "Klasa → Klasa"
 tagi: [canto-iii, sinclair, kromer, demian, glebia-jazni]
+konteksty: [demian]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Później Demian sam pyta o klucz. Wiedza o nim nie jest równoznaczna ze znajomością przyszłości.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Kromer „udawała, że mnie nie zna” w dni, kiedy przychodził Demian, a „przy każdej okazji podchodziła i upewniała się, czy nie zapomniałem o naszej umowie”. To może być zwykła zazdrość o kolegę — ale może też być ostrożność kogoś, kto wie, z kim ma do czynienia. Sinclair nie łączy tych faktów i nie pyta o nie ani jednego, ani drugiej. Scena zostawia więc otwarte pytanie, czy Demian był dla Kromer zagrożeniem, czy ona po prostu nie chciała świadków ([[demian-uczen|Demian]]; [[kromer|Kromer]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    poprzednio: |
+      Szczegół z czołem jest jednym z najciekawszych w całym Canto: „Przez chwilę wydało mi się, że na jego czole zalśniło coś tajemniczego i czerwonego. Przywidziało mi się? Może tylko słońce na moment za mocno zaświeciło”. Kronika zna [[znak|Znak]] jako rzecz, którą [[kromer|Kromer]] nosi na czole — a Sinclair widzi coś podobnego u Demiana i od razu to odrzuca. Czy to ten sam znak, czy złudzenie, scena nie mówi ([[znak|Znak]]).
 utworzono: 2026-12-12
 ---
 
@@ -134,11 +147,11 @@ To układ, nie przyjaźń, i scena pokazuje to bez komentarza. Kromer nie mówi,
 }}
 
 {{opracowanie
-Do równoległej klasy przychodzi [[demian|Demian]] — i opis jest od pierwszej chwili inny niż przy Kromer. „Nowy zawsze był otoczony ludźmi, ale miałem wrażenie, że tak naprawdę nie lubi nikogo”; „w moich oczach Demian jakby unosił się w powietrzu, zawieszony nad wszystkim”. Kromer wchodzi w tłum i wybiera jedną osobę; Demian stoi nad tłumem i nie wybiera nikogo — dopóki sam nie spojrzy na Sinclaira przez okno ([[demian|Demian]]).
+Do równoległej klasy przychodzi [[demian-uczen|Demian]] — i opis jest od pierwszej chwili inny niż przy Kromer. „Nowy zawsze był otoczony ludźmi, ale miałem wrażenie, że tak naprawdę nie lubi nikogo”; „w moich oczach Demian jakby unosił się w powietrzu, zawieszony nad wszystkim”. Kromer wchodzi w tłum i wybiera jedną osobę; Demian stoi nad tłumem i nie wybiera nikogo — dopóki sam nie spojrzy na Sinclaira przez okno ([[demian-uczen|Demian]]).
 }}
 
 {{opracowanie
-Szczegół z czołem jest jednym z najciekawszych w całym Canto: „Przez chwilę wydało mi się, że na jego czole zalśniło coś tajemniczego i czerwonego. Przywidziało mi się? Może tylko słońce na moment za mocno zaświeciło”. Kronika zna [[znak|Znak]] jako rzecz, którą [[kromer|Kromer]] nosi na czole — a Sinclair widzi coś podobnego u Demiana i od razu to odrzuca. Czy to ten sam znak, czy złudzenie, scena nie mówi ([[znak|Znak]]).
+Sinclair widzi czerwień na czole [[demian-uczen|Demiana]], ale dopuszcza, że oślepiło go słońce. W [[wnetrze-lodowego-zamku|lodowym zamku]] także urywa zdanie o czyimś czole. Ani razu sam nie nazywa tego, co zobaczył, [[znak|Znakiem]].
 }}
 
 {{opracowanie
@@ -150,13 +163,13 @@ Sen z drabiną jest zapowiedzią, której scena nie wyjaśnia: „Wspinam się p
 }}
 
 {{opracowanie
-Ważna jest też dysproporcja: Demian „wypytywał mnie o to i owo”, a Sinclair „celowo nic nie mówiłem” — nie o strachu przed zabiegiem, nie o Kromer. „Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca obcej dziewczynie, przed kimś, kto mógłby zrozumieć, milczy — i to jest cała jego tragedia w jednym zdaniu ([[sinclair|Sinclair]]; [[demian|Demian]]).
+Ważna jest też dysproporcja: Demian „wypytywał mnie o to i owo”, a Sinclair „celowo nic nie mówiłem” — nie o strachu przed zabiegiem, nie o Kromer. „Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca obcej dziewczynie, przed kimś, kto mógłby zrozumieć, milczy — i to jest cała jego tragedia w jednym zdaniu ([[sinclair|Sinclair]]; [[demian-uczen|Demian]]).
 }}
 
 {{opracowanie
 Finał jest już tylko konsekwencją. Kromer prosi o piwnicę „tak lekko, lekko jak piórko, jakby prosiła o coś równie zwykłego jak podniesienie upuszczonej gumki”, i dodaje: „Jeśli tylko porządnie to sprawdzę, Sinclair, to gwarantuję ci, że dotrzymam tamtej obietnicy”. Sinclair nie umie odmówić, „bo nawet mnie wstyd było je mówić”, i kiwa głową. Ostatnie zdanie jest autorskie, nie dziecięce: „I tak w samym sercu naszego domu zaczął się świat zła” ([[kromer|Kromer]]; [[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy Demian wiedział o Kromer więcej, niż mówił?"
-Kromer „udawała, że mnie nie zna” w dni, kiedy przychodził Demian, a „przy każdej okazji podchodziła i upewniała się, czy nie zapomniałem o naszej umowie”. To może być zwykła zazdrość o kolegę — ale może też być ostrożność kogoś, kto wie, z kim ma do czynienia. Sinclair nie łączy tych faktów i nie pyta o nie ani jednego, ani drugiej. Scena zostawia więc otwarte pytanie, czy Demian był dla Kromer zagrożeniem, czy ona po prostu nie chciała świadków ([[demian|Demian]]; [[kromer|Kromer]]).
+{{model pewnosc=80 pytanie="Ile Demian wie o układzie Sinclaira z Kromer?"
+Kiedy Demian podchodzi do Sinclaira, Kromer przestaje się do niego przyznawać. Chłopiec sam milczy o ich umowie, a jednak [[szyb-wentylacyjny|Demian wie o przekazaniu klucza]]. Nie wynika z tego, że znał zawczasu przebieg Wigilii.
 }}

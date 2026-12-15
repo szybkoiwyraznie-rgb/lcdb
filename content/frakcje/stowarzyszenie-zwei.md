@@ -73,3 +73,7 @@ Specjalność Zwei nazywa wreszcie Tożsamość [[poludniowa-sekcja-4-stowarzysz
 {{opracowanie
 Ta sama historia pokazuje hierarchię, której karta wcześniej nie miała. Faust rozdziela zadania jak dowódca zmiany, a [[ishmael|Ishmael]] prowadzi notes i zapisuje wszystko, co się dzieje „podczas ochrony terenu”. Zwei okazuje się więc organizacją służbową z podziałem na Sekcje i z obowiązkiem raportowania — nie zbiorem pojedynczych Fikserów, którzy akurat ustawili się do egzaminu ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]; [[sinclair|Sinclair]]).
 }}
+
+{{opracowanie
+W [[poludniowa-sekcja-5-stowarzyszenia-zwei-rodion|historii Rodion]] klient nie powinien nawet spostrzec obstawy. Rodion i Heathcliff siedzą na ławce, a ona martwi się, że człowiek, którego mają chronić, ucieknie na widok podejrzanie zachowującego się obrońcy.
+}}

@@ -7,13 +7,19 @@ skrot: Hana
 watki: [wojna-gniazd]
 pojecia: [stowarzyszenia-i-biura, fikserzy]
 tagi: [fikserzy, miasto, hierarchia]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Nadzór nad osobami nie przesądza o zależności między organizacjami."
+    poprzednio: |
+      Szczyt porządku [[fikserzy|Fikserów]]. Objaśnienia spisane dla Kierownika mówią to jednym zdaniem: „Stowarzyszenia to wielkie organizacje zarządzające Fikserami; ich osią jest Stowarzyszenie Hana, które nadzoruje wszystkich Fikserów.” Hana nie jest więc jednym z [[stowarzyszenia-i-biura|Stowarzyszeń]] obok innych — jest ich osią ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 utworzono: 2026-12-08
 ---
 
 ## Opis
 
 {{opracowanie
-Szczyt porządku [[fikserzy|Fikserów]]. Objaśnienia spisane dla Kierownika mówią to jednym zdaniem: „Stowarzyszenia to wielkie organizacje zarządzające Fikserami; ich osią jest Stowarzyszenie Hana, które nadzoruje wszystkich Fikserów.” Hana nie jest więc jednym z [[stowarzyszenia-i-biura|Stowarzyszeń]] obok innych — jest ich osią ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+Objaśnienia dla Kierownika nazywają Hanę osią [[stowarzyszenia-i-biura|Stowarzyszeń]]. Nadzoruje wszystkich [[fikserzy|Fikserów]].
 }}
 
 {{opracowanie

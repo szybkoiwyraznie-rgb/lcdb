@@ -2,19 +2,25 @@
 typ: anomalia
 slug: jablko-hebanowej-krolowej
 tytul: Jabłko Hebanowej Królowej
-streszczenie: Pierwsza Anomalia, z którą Grzesznicy walczą w Filii D-02. Zabija Ayę mackami ze ściany. Po walce zostaje po niej jajo, jądro Anomalii.
+streszczenie: Pierwsza Anomalia, z którą Grzesznicy walczą w Filii D-02. Starcie następuje tuż po śmierci Ayi. Po walce zostaje po niej jajo, jądro Anomalii.
 postacie: [aya, gregor, dante, faust, yuri, ishmael]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Nazwę przynosi starcie, a nie rozpoznanie macki przez Grzeszników."
+    poprzednio: |
+      Pierwsza Anomalia, z którą Grzesznicy walczą w filii, atakuje bez ostrzeżenia. „Wtem twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). [[aya|Aya]] ginie na miejscu. [[dante|Dante]] widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. [[gregor|Gregor]] wątpi, czy to w ogóle osoba. Nazywa się Jabłko Hebanowej Królowej i ma owoc, dwie łodygi oraz korzenie.
 utworzono: 2026-11-30
 ---
 
 ## Opis
 
 {{opracowanie
-Pierwsza Anomalia, z którą Grzesznicy walczą w filii, atakuje bez ostrzeżenia. „Wtem twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). [[aya|Aya]] ginie na miejscu. [[dante|Dante]] widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. [[gregor|Gregor]] wątpi, czy to w ogóle osoba. Nazywa się Jabłko Hebanowej Królowej i ma owoc, dwie łodygi oraz korzenie.
+Na pierwszym piętrze macka ze ściany przebija brzuch [[aya|Ayi]]. [[dante|Dante]] dostrzega pnącza i ogromny cień. W [[etap-filia-d-02|Łączniku Zespołu Informacji]] naprzeciw Grzeszników staje samo Jabłko Hebanowej Królowej. Dlatego właśnie z nim można powiązać [[ja-zawsze-mialam-szczescie|śmierć Ayi]], choć nikt z obecnych nie podaje nazwy napastnika.
 }}
 
 {{opracowanie

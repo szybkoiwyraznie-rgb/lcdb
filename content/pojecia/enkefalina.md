@@ -9,6 +9,11 @@ miejsca: [mephistopheles, filie-l-corp]
 watki: [czego-laknie-mephistopheles]
 tagi: [enkefalina, autobus, energia]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Z ciała"
+    zmiana: "019 i 022. Pozostałe zapasy są przypuszczeniem Dantego, rezygnacja z karmienia autobusu ludźmi pozostaje pytaniem."
+    poprzednio: |
+      Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] kwituje: „Hybryda, rzekłbym”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał wtedy dalszych wyjaśnień. W następnym etapie okazuje się, że chodzi o dawne filie Lobotomy Corporation, do których jedzie autobus. Dante przypuszcza: „W tej całej Lobotomy… pewnie została też Enkefalina”, a [[sinclair|Sinclair]] ma nadzieję, że nie będą już musieli „mielić ludzi” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]).
   - data: "2026-11-28 23:30"
     fragment: Z ciała
     zmiana: W Etapie 1-5 Faust mówi, że autobus jedzie do dawnych filii Lobotomy Corporation — wiadomo już, o jakie filie chodziło.
@@ -87,7 +92,7 @@ Mephistopheles wydobywa Enkefalinę „z ciała siłą”, z ludzi, których prz
 }}
 
 {{opracowanie
-Enkefalina służy autobusowi „do rozruchu i ciągu”, a pozostała „materia biologiczna”, czyli krew i mięśnie, do „jazdy ze stałą prędkością”. Faust zbudowała silnik tak, by zużywał Enkefalinę „możliwie najwolniej”, a [[yi-sang|Yi Sang]] kwituje: „Hybryda, rzekłbym”. Według Faust większość paliwa ma pochodzić „z filii”, a uzupełnianie go tak jak w Zaułkach nie zawsze będzie możliwe. Dante nie słuchał wtedy dalszych wyjaśnień. W następnym etapie okazuje się, że chodzi o dawne filie Lobotomy Corporation, do których jedzie autobus. Dante przypuszcza: „W tej całej Lobotomy… pewnie została też Enkefalina”, a [[sinclair|Sinclair]] ma nadzieję, że nie będą już musieli „mielić ludzi” ([[filie-l-corp|Filie L Corp.]]; [[pierwszy-loch|Pierwszy loch]]).
+Przy ruszaniu [[mephistopheles|Mephistopheles]] potrzebuje Enkefaliny. Przy stałej prędkości wystarczają mu krew i mięśnie. [[im-wiecej-w-nich-zycia|Faust]] zapowiada, że większość paliwa będą pozyskiwać z filii. Kiedy podaje [[pierwszy-loch|cel podróży]], Dante myśli o zapasach pozostawionych w ruinach [[filie-l-corp|L Corp.]]. Sinclair od razu pyta, czy to znaczy, że nie będą już musieli „mielić ludzi”.
 }}
 
 ## Żyła złota

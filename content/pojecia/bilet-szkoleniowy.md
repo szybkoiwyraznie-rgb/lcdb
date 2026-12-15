@@ -14,19 +14,19 @@ utworzono: 2026-12-11
 
 {{opracowanie
 Dante dowiaduje się o tym przypadkiem i zapisuje ze zdziwieniem: „Kiedy Grzesznik (albo Grzesznik w nałożonej Tożsamości) przedrze tak zwany bilet szkoleniowy Tożsamości, wpływają w niego podobno jakieś doświadczenia. Dzięki nim może stać się silniejszy niż Tożsamość w świecie, z którego ją wydobyto”. Faust dodaje zastrzeżenie, którego nie umie rozwinąć: „Tak przynajmniej jest w teorii” ([[tozsamosci|Tożsamości]]).
-}}}}
+}}
 
 {{opracowanie
 Problem, który Dante widzi od razu, jest problemem definicji. Rozumie, „że rośnie biegłość w walce”, ale pyta: „czemu rośnie też siła fizyczna, na przykład wytrzymałość?”. Odpowiedź Faust i [[yi-sang|Yi Sanga]] jest niejasna, ale sensowna: „Przy wzmocnieniu biletami wzmacnia się samą Tożsamość: jej ramę, szkielet”. Wniosek Dantego: „przy wzmacnianiu rośnie chyba tylko siła ciała… silniejsze staje się chyba tylko ciało, nie duch” ([[synchronizacja-tozsamosci|Synchronizacja Tożsamości]]).
-}}}}
+}}
 
 {{opracowanie
 Rzecz działa „na modłę świata, z którego daną Tożsamość wydobyto” — a „gdy wzmacnia się Tożsamość, która używa protez, twardnieje chyba na przykład materiał, z którego są zrobione”. To zdanie tłumaczy, dlaczego wzmocnienie nie jest treningiem: nie uczy się niczego nowego, tylko podnosi wytrzymałość tego, co już jest. Dlatego Dante pyta na koniec, „czemu to się nazywa biletem szkoleniowym”, skoro „szkolenie nie odbywa się przez synchronizację” — nazwa obiecuje naukę, a dostarcza ciało ([[n-corp|N Corp.]]; [[ego|E.G.O]]).
-}}}}
+}}
 
 {{opracowanie
 Granicą jest poziom 30 widoczny w PDA, i to nie granica techniczna: „Ta wartość wiąże się podobno ze [[zlote-galezie|Złotymi Gałęziami]], które zbieramy. Do tego usłyszałem, że dalszego wzmacniania Tożsamości bym nie wytrzymał”. Dante natychmiast zamienia to na nadzieję: „Czyli z czasem będzie można je wzmocnić bardziej niż teraz?”. Odpowiedzi nie ma — jest tylko sufit, który przesuwa się razem z łupem ([[mephistopheles|Mephistopheles]]).
-}}}}
+}}
 
 ## W notatkach Dantego
 

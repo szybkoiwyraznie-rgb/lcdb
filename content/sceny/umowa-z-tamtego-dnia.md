@@ -4,13 +4,13 @@ slug: umowa-z-tamtego-dnia
 tytul: Umowa z tamtego dnia
 epizod: gniazdo-k-corp
 numer_sceny: "3-9b"
-kolejnosc: 76
+kolejnosc: 77
 streszczenie: "Vergilius wylicza Don Quixote trzy poprzednie szaleństwa i żąda nie wyjaśnień, lecz „przepraszam” i planu na przyszłość: „Firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz.” Gdy rycerka próbuje się bronić, chwyta ją za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia” — a jego oczy rozbłyskują czerwienią. Don Quixote kiwa głową bez słowa. Dante zostaje z pytaniem, jaką umowę zawarli."
 zapis: rozgrywka/zapisy/2026-12-08-135-canto-iii-unikajacy-etap-3-9.md
 postacie: [dante, vergilius, don-quixote]
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
-watki: [kim-jest-vergilius, utracona-pamiec-dantego]
+watki: [kim-jest-vergilius, utracona-pamiec-dantego, umowa-grzesznikow]
 sekcje_analizy:
   - "Gotowa odpowiedź → Gotowa odpowiedź"
   - "Umowa → Umowa"

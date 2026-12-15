@@ -11,7 +11,7 @@ import {
   renderMarkdown, POCHODZENIA, RODZAJE_TRESCI, POZIOMY_WYCOFANE, czyPewnosc,
 } from '../src/lcdb/markdown.js';
 import {
-  policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
+  sprawdzHistorieTozsamosci, sprawdzKartyEgo, policzElementySceny, walidujStrone, sprawdzGraniceFabuly, sprawdzWiernoscSceny, zbudujRejestr,
   niepokryteWierszeZapisu, czyArchiwumWskazowek, czyArchiwumAkt, rodzajArchiwum, sprawdzWiernoscCytatow,
   czyArchiwumPiosenki, niepokryteWierszeKart, sprawdzZagniezdzoneWarstwy, sprawdzEtapyBezFabuli,
   czyArchiwumPrzeciwnikow, rozbierzPrzeciwnikow, nazwyPrzeciwnikow, brakujaceNazwyPrzeciwnikow, sprawdzGranicePrzeciwnikow,
@@ -194,6 +194,17 @@ test('walidacja specyficznych pól Limbus Company oraz twardej granicy fabuły',
     'Oryginalne zdanie z archiwum.',
   );
   assert.ok(wiernosc.some((p) => /nie jest dosłownym fragmentem/.test(p)));
+});
+
+test('historia zachowuje dane dawnych źródeł jako tekst, bez aktywnych znaczników', () => {
+  const poprzednio = 'Dawny opis. {{zrodlo tytul="A & B" adres="https://example.org/a" data="2026-11-26"}}\n\n'
+    + '{{zrodlo adres="https://example.org/b" data="2026-11-27" tytul="<i>Drugi</i>"}}';
+  const wpis = { data: '2026-11-28 12:00', fragment: 'Opis', zmiana: 'Korekta.', poprzednio };
+  const html = historiaInterpretacjiHtml({ interpretacje: [wpis] }, 'Opis');
+  assert.ok(html.includes('A &amp; B, 2026-11-26, https://example.org/a'));
+  assert.ok(html.includes('&lt;i&gt;Drugi&lt;/i&gt;, 2026-11-27, https://example.org/b'));
+  assert.doesNotMatch(html, /\{\{zrodlo|<a |<i>/);
+  assert.equal(wpis.poprzednio, poprzednio);
 });
 
 test('historiaInterpretacjiHtml oraz spisBoksowHtml renderują ślad rewizji i szybkie menu boksów', () => {
@@ -818,6 +829,12 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   // Szkielet: Opis → Ciosy → Starcia (### rozdział) → Nazwa; bez {{dostawa}}.
   const ok = { typ: 'przeciwnik', slug: 'x', tytul: 'X', body: '## Opis\n\n## Ciosy\n\n## Starcia\n\n### Prolog\n\n## Nazwa\n' };
   assert.deepEqual(sprawdzSzkieletPrzeciwnika(ok, { bySlug }), []);
+  const lustro = { typ: 'anomalia', slug: 'kwiat', body: '## Opis\n\n## W Światach Lustrzanych\n\n{{opracowanie\n[[badacz]]\n}}' };
+  assert.ok(sprawdzSzkieletPrzeciwnika(lustro, { bySlug }).some((x) => x.includes('Tożsamości')));
+  const zBadaczem = new Map(bySlug).set('badacz', { typ: 'tozsamosc' });
+  assert.deepEqual(sprawdzSzkieletPrzeciwnika(lustro, { bySlug: zBadaczem }), []);
+  assert.ok(sprawdzSzkieletPrzeciwnika({ ...lustro, typ: 'przeciwnik' }, { bySlug: zBadaczem }).length);
+  assert.ok(sprawdzSzkieletPrzeciwnika({ ...lustro, body: '## Opis\n' }, { bySlug }).length);
   const zle = sprawdzSzkieletPrzeciwnika({
     typ: 'anomalia', slug: 'y', body: '## Starcia\n\n### Epilog\n\n## Opis\n\n{{dostawa\n:::zapis\nA\n:::\n}}\n\n## Wygląd\n',
   }, { bySlug }).join('\n');
@@ -825,6 +842,16 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   assert.match(zle, /"## Wygląd" spoza szkieletu strony Anomalii/);
   assert.match(zle, /"### Epilog" w "## Starcia" nie jest oznaczeniem/);
   assert.match(zle, /blok \{\{dostawa\}\} w sekcji "## Opis"/);
+
+  // W lochu bez nagłówka etapu i opisów tylko fale zdradzają przeciwników.
+  const loch = '### Rozdz. 3.5 — Loch\n\n- **Fala 1:** A (wariant 2) ×2 (poz. 25); A ×1 (poz. 25); B ×1 (poz. 25) (wsparcie)';
+  const plik = 'rozgrywka/zapisy/2026-12-12-220-intervallo-etap-9-przeciwnicy.md';
+  assert.deepEqual(nazwyPrzeciwnikow(loch), ['A', 'B']);
+  assert.deepEqual(nazwyPrzeciwnikow(`${loch}\n#### A\n##### Umiejętność: Cios`), ['A', 'Cios', 'B']);
+  assert.ok(sprawdzGranicePrzeciwnikow(plik, loch, [], null).length);
+  const dziewiaty = [{ typ: 'scena', slug: 's9', numer_sceny: '9a', kolejnosc: 9, epizod: 'e9' }];
+  assert.deepEqual(sprawdzGranicePrzeciwnikow(plik, loch, dziewiaty, { ostatnia_scena: 's9' }), []);
+  assert.equal(starciaZZestawien(new Map([[plik, loch]]), dziewiaty).get('B')[0].etap, '9');
 
   // Starcia z zestawień: etap → scena → epizod → rozdział, ciosy bez powtórzeń, w kolejności opowieści.
   const strony = [
@@ -862,7 +889,8 @@ test('brama zagnieżdżonych warstw łapie blok otwarty w środku innego bloku (
     body: ['## Analiza', '', '{{dostawa', '{{opracowanie', 'Akapit.', '}}', '}}'].join('\n'),
   };
   const p = sprawdzZagniezdzoneWarstwy(zle);
-  assert.equal(p.length, 1);
+  assert.equal(p.length, 2);
+  assert.match(p[1], /błędne zamknięcie/);
   assert.match(p[0], /opracowanie.*w środku \{\{dostawa\}/);
 
   // Ten sam układ w bloku :::zapis jest cytatem archiwum i nie podlega bramie.
@@ -888,4 +916,50 @@ test('archiwum historii Tożsamości musi mieć końcówkę -tozsamosc, inaczej 
   // Historia Tożsamości bez końcówki nazwy jest czytana jako archiwum etapu i ginie z pokrycia kart.
   assert.equal(rodzajArchiwum('rozgrywka/zapisy/2026-12-07-126-canto-iii-unikajacy-etapy-3-4-3-5.md'), 'fabula');
   assert.equal(rodzajArchiwum('rozgrywka/zapisy/2026-12-07-126-zastepca-kierownika-lccb-ishmael-historia-tozsamosc.md'), 'tozsamosc');
+});
+
+test('E.G.O: każda karta odpowiada własnemu wpisowi, również kwestie w szale (ADR 0041)', () => {
+  const zapis = 'rozgrywka/zapisy/x-ego.md';
+  const kwestia = '- **E.G.O w szale:** Słowa.';
+  const wpis = `### Worek\nStandard\n*Podstawowe E.G.O Heathcliffa*\n${kwestia}\n#### Przebudzenie: Worek\n#### Pasywka: Przekora`;
+  const drugi = wpis.replace('Podstawowe', 'Podstawowy Sprzęt').replace('Heathcliffa', 'Gregor')
+    .replaceAll('Worek', 'Ręka').replace('E.G.O w szale', 'Aktywacja E.G.O');
+  const zapisy = new Map([[zapis, `${wpis}\n${drugi}`]]);
+  const body = `## Opis\n{{opracowanie\nPrzekora Heathcliffa\n}}\n## Kwestie\n{{dostawa\n:::zapis\n${kwestia}\n:::\n}}`;
+  const a = { typ: 'ego', tytul: 'Worek', grzesznik: 'heathcliff', zapis, body };
+  const b = { ...a, tytul: 'Ręka', grzesznik: 'gregor', body: body.replace('Heathcliffa', 'Gregor').replace('E.G.O w szale', 'Aktywacja E.G.O') };
+  assert.deepEqual(sprawdzKartyEgo(zapisy, [a, b]), []);
+  for (const zmiana of [
+    { grzesznik: 'gregor' }, { zapis: 'brak-ego.md' }, { body: b.body },
+    { body: body.replace('Przekora', '') }, { body: body.replace('Kwestie', 'Inne') },
+    { body: body.replace(kwestia, '') },
+  ]) assert.ok(sprawdzKartyEgo(zapisy, [{ ...a, ...zmiana }, b]).length);
+  assert.ok(sprawdzKartyEgo(zapisy, [a]).length);
+  assert.ok(sprawdzWiernoscSceny({ typ: 'scena', zapis, body }, wpis).some((x) => x.includes('0041')));
+});
+
+
+test('warstwy poza scenami: podwójne zamknięcie nie może ukryć kolejnej hipotezy', () => {
+  for (const koniec of ['}', '}}}}', '']) {
+    const strona = { slug: 'opis', body: `{{opracowanie\nTekst.\n${koniec}\n{{model pewnosc=50\nTeza.\n}}` };
+    assert.ok(sprawdzZagniezdzoneWarstwy(strona).length);
+  }
+  assert.match(sprawdzZagniezdzoneWarstwy({ slug: 'opis', body: '{{opracowanie\nTekst.' })[0], /niezamknięta/);
+});
+
+test('Tożsamość wymaga całej własnej historii, nie zastępnika ani cytatu z innej karty (ADR 0038)', () => {
+  const zapis = 'rozgrywka/zapisy/2026-12-12-195-zwei-rodion-tozsamosc.md';
+  const tekst = '## Zwei: historia Rodion\n\nHej~\nCzego?';
+  const archiwum = new Map([[zapis, `### 00 Zwei — Rodion\n${tekst}`]]);
+  const karta = (t) => ({ typ: 'tozsamosc', slug: 'zwei-rodion', zapis,
+    body: `## Historia\n\n{{dostawa\n:::zapis\n${t}\n:::\n}}` });
+  assert.deepEqual(sprawdzHistorieTozsamosci(archiwum, [karta(tekst)]), []);
+  const osobna = new Map([[zapis.replace('-tozsamosc.md', '-historia-tozsamosc.md'), tekst]]);
+  assert.deepEqual(sprawdzHistorieTozsamosci(osobna, [karta(tekst)]), []);
+  assert.equal(sprawdzHistorieTozsamosci(osobna, [{ ...karta(tekst), slug: 'inna' }]).length, 1);
+  assert.deepEqual(sprawdzHistorieTozsamosci(new Map([[zapis, '### 0 LCB — Rodion']]), []), []);
+  for (const karty of [[], [karta('$hist')], [karta('Hej~\nCzego?')], [karta(tekst.slice(0, -1))],
+    [{ ...karta(tekst), zapis: 'obca.md' }], [{ ...karta(tekst), body: karta(tekst).body.replace('Historia', 'Opis') }]]) {
+    assert.equal(sprawdzHistorieTozsamosci(archiwum, karty).length, 1);
+  }
 });

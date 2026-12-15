@@ -5,7 +5,7 @@
  * a w testach i narzędziach ustawiane bezpośrednio.
  */
 
-import { sortujSceny, TYPY_STRON, czyGrzesznik } from './registry.js';
+import { odsylaczeStrony, sortujSceny, TYPY_STRON, czyGrzesznik } from './registry.js';
 
 const PUSTE = {
   strony: {},
@@ -97,28 +97,12 @@ export function powiazaniaStrony(slug) {
   const strona = dane.strony[slug];
   if (!strona) return {};
 
-  const zbior = new Set();
-  for (const k of Object.keys(strona)) {
-    const w = strona[k];
-    if (typeof w === 'string' && dane.strony[w]) zbior.add(w);
-    if (Array.isArray(w)) {
-      for (const el of w) if (typeof el === 'string' && dane.strony[el]) zbior.add(el);
-    }
-  }
-  for (const el of strona.linki ?? []) {
-    if (dane.strony[el]) zbior.add(el);
-  }
-  for (const bl of dane.backlinki[slug] ?? []) {
-    if (dane.strony[bl.slug]) zbior.add(bl.slug);
-  }
+  // Ta sama definicja krawędzi co w statystykach. Tag lub rodzaj karty może
+  // brzmieć jak slug, ale nie jest odsyłaczem (np. tag „kasyno”).
+  const zbior = new Set(odsylaczeStrony(strona));
   for (const inna of Object.values(dane.strony)) {
-    if (inna.slug === slug) continue;
-    for (const k of Object.keys(inna)) {
-      const w = inna[k];
-      if (w === slug || (Array.isArray(w) && w.includes(slug))) zbior.add(inna.slug);
-    }
+    if (odsylaczeStrony(inna).includes(slug)) zbior.add(inna.slug);
   }
-  zbior.delete(slug);
 
   const grupy = {};
   for (const t of TYPY_STRON) grupy[t] = [];

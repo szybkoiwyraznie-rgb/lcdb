@@ -42,3 +42,7 @@ Na prezentacji [[heathcliff|Heathcliff]] mówi: „mnie tam z ludźmi nigdy nie 
 {{model
 Heathcliff Brontë jest samotnikiem, który od dziecka znosi poniżenie od tego, kto ma nad nim władzę, i odpowiada na nie gniewem. Grzesznik z autobusu przedstawia się jako ktoś, komu z ludźmi „nie było po drodze” i kto nie znosi szefów, którzy się wywyższają. Wspólna jest im porywczość i niechęć do cudzej wyższości. Skąd się wzięła u Grzesznika, opowieść jeszcze nie zdradziła.
 }}
+
+{{model
+W [[grzmoty-za-sciana|pokoju Heathcliffa]] słychać wichurę. W powieści wiatr wystawia na próbę dom na wzgórzu. W autobusie zamknięte drzwi nie wystarczają, żeby uciszyć burzę, którą sąsiadka wiąże z nastrojem mieszkańca.
+}}

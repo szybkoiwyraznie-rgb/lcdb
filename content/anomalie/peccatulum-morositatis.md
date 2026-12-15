@@ -7,6 +7,13 @@ miejsca: [kopalnia-pod-kasynem-poziom-2]
 frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp, peccatulum, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nazwa"
+    zmiana: "Przekład wynika ze słów objaśnionych wyżej. Nazwa nie orzeka o stanie ducha istoty."
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Peccatulum Morositatis znaczy „grzeszek markotności” — grzech ponurego, przygnębionego ducha, który w tej istocie wybuchą jednym ciosem. Nazwa stoi w rzędzie innych Peccatulów: lenistwa ([[peccatulum-pigritiae|Peccatulum Pigritiae]]) i gniewu ([[peccatulum-irae|Peccatulum Irae]]).
 utworzono: 2026-12-06
 ---
 
@@ -41,6 +48,6 @@ Nazwy ciosów oddają markotny ciężar tej istoty: najpierw snop Wystrzału, po
 *Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}} *Morositas* to po łacinie markotność, chandra, chorobliwa ponurość — od przymiotnika *morosus*, kapryśny, markotny, pełen ponurego uporu. {{zrodlo tytul="morositas — Wiktionary" adres="https://en.wiktionary.org/wiki/morositas" data="2026-12-06"}}
 }}
 
-{{model pewnosc=75 pytanie="Co znaczy nazwa Peccatulum Morositatis?"
-Peccatulum Morositatis znaczy „grzeszek markotności” — grzech ponurego, przygnębionego ducha, który w tej istocie wybuchą jednym ciosem. Nazwa stoi w rzędzie innych Peccatulów: lenistwa ([[peccatulum-pigritiae|Peccatulum Pigritiae]]) i gniewu ([[peccatulum-irae|Peccatulum Irae]]).
+{{opracowanie
+Nazwę można oddać jako „grzeszek markotności”. W tej samej części kopalni obok markotności pojawia się [[peccatulum-irae|gniew]].
 }}

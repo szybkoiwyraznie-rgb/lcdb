@@ -16,6 +16,13 @@ pojecia: [zlote-galezie, black-card]
 sekcje_analizy:
   - "Na łyżeczce → Na łyżeczce"
 tagi: [lombard, tingtang, kasyno, lcc]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Aida podaje zasady, po czym sama odmawia uszanowania wyniku."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      W opisie operacji Dante wyczytuje wprost: „Wygląda na to, że drogę do Złotej Gałęzi otworzy tylko zwycięstwo w turnieju na najwyższym piętrze kasyna.” — a Faust nie zgłasza do planu zastrzeżeń. Przeciw: to założenie planu infiltracyjnego LCCB, nie niepodważalny wyrok; kasyno ma trzy wejścia i podziemia, więc „tylko zwycięstwo” dotyczy ścieżki bez otwartej walki z całym obiektem.
 utworzono: 2026-12-02
 ---
 
@@ -114,6 +121,10 @@ Plan w skrócie: wygrać turniej hazardowy na najwyższym piętrze kasyna — �
 Zakupy w gablotach idą według kopert: [[hong-lu|Hong Lu]] rozpoznaje broszkę projektu Guppchy („Zrobili ich ledwie dziesięć”), wspominając rodzinnego pieska z taką ozdóbką przy obroży, [[rodion|Rodion]] — rękawiczki z bydlęcej skóry, a [[don-quixote|Don Quixote]] trafia na kopertę z napisem ‘sprzątaczka’ i protestuje („zaszła tu chyba jakowaś pomyłka!”). Za wszystko płaci Effie kartą bez limitu — Black Card — co oburza Rodion („Mówiłeś, że na wołowinę najwyższej klasy nie starczy w budżecie!”), a [[faust|Faust]] kwituje: „A więc plotki, że działy z ponadprzeciętnymi wynikami dostają od firmy karty bez limitu, były prawdziwe.” ([[black-card|Black Card]]).
 }}
 
-{{model pewnosc=40 pytanie="Czy turniej na najwyższym piętrze jest jedyną drogą do Złotej Gałęzi?"
-W opisie operacji Dante wyczytuje wprost: „Wygląda na to, że drogę do Złotej Gałęzi otworzy tylko zwycięstwo w turnieju na najwyższym piętrze kasyna.” — a Faust nie zgłasza do planu zastrzeżeń. Przeciw: to założenie planu infiltracyjnego LCCB, nie niepodważalny wyrok; kasyno ma trzy wejścia i podziemia, więc „tylko zwycięstwo” dotyczy ścieżki bez otwartej walki z całym obiektem.
+{{opracowanie
+Wygrana ma dać prawo zjazdu windą. [[rola-szefa|Aida przedstawia warunki]], ale gdy [[nie-wnosze-sprzeciwu|Rodion wygrywa]], nie zamierza oddać Gałęzi za jedną partię. [[lodowy-zamek|Sonya]] znał zresztą skrót w pobliże Gałęzi. Wygrana otwiera drogę do windy, nie jest jedyną drogą pod ziemię.
+}}
+
+{{opracowanie
+Faust dopiero co powiązała wspólną operację z obawą zarządu przed drugą porażką. A [[effie|Effie]] i [[saude|Saude]] ćwiczyli role od miesięcy. Ich przygotowanie widać [[jackpot-w-kasynie|przy wejściu]]: nawet sposób chodzenia przekonuje Dantego, że ma przed sobą doświadczonych krupierów. Koperty można rozdać w chwilę. Tego kroku nie dało się nauczyć między dwiema odprawami.
 }}

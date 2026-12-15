@@ -12,6 +12,12 @@ postacie: [yi-sang]
 pojecia: [lustro, tozsamosci]
 tagi: [lustro]
 zrodla: [https://en.wikipedia.org/wiki/Mirror_(Yi_Sang_poem)]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Kształt w lustrze zamknięty"
+    zmiana: "008. Zestawiono dwa spojrzenia na czas trwania odbicia."
+    poprzednio: |
+      W następnym etapie Yi Sang wraca do tego samego obrazu, gdy Faust objaśnia zapożyczanie [[tozsamosci|Tożsamości]] z lustrzanych światów ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 utworzono: 2026-11-28
 ---
 
@@ -46,7 +52,7 @@ Pytanie „Czy ja w lustrze to ja, czy ktoś zupełnie inny?” streszcza głów
 }}
 
 {{opracowanie
-W następnym etapie Yi Sang wraca do tego samego obrazu, gdy Faust objaśnia zapożyczanie [[tozsamosci|Tożsamości]] z lustrzanych światów ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+Kiedy [[nie-sa-panstwo-statkiem-tezeusza|Faust]] tłumaczy, że to Dante wybierze chwilę nałożenia [[tozsamosci|Tożsamości]], Yi Sang mówi o chwili, w której człowiek odchodzi od lustra.
 }}
 
 {{model

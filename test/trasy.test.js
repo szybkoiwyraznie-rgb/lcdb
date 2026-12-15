@@ -190,6 +190,9 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
     && [...(s.frakcje ?? [])].includes('limbus-company'));
   assert.equal(lcb.length, lcbWszystkie.length, 'filtr Limbus Company pokazuje wszystkie Tożsamości tej frakcji');
   assert.equal(lcbWszystkie.filter((s) => s.slug.startsWith('lcb-grzesznik-')).length, 12, 'dwanaście Tożsamości LCB Grzesznik');
+  assert.deepEqual(lcb.filter((slug) => !slug.startsWith('lcb-grzesznik-')).sort(), [
+    'zastepca-kierownika-lccb-ishmael', 'zastepca-kierownika-lccb-rodion', 'zastepca-kierownika-lccb-ryoshu',
+  ], 'organizacja dotyczy Tożsamości, nie zatrudnienia Grzesznika w autobusie');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
   assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
@@ -218,11 +221,27 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 24, 'dwadzieścia cztery Tożsamości z podstawy');
+  assert.equal(standard.length, 28, 'dwadzieścia osiem Tożsamości z podstawy');
+  assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
+    'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
+    'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
+  ], 'Shi: dyrektorka i dwie odrębne Tożsamości Sekcji 5');
+  assert.deepEqual(slugi('frakcje=stowarzyszenie-liu&przypisanie=Standard').sort(), [
+    'poludniowa-sekcja-6-stowarzyszenia-liu-gregor', 'poludniowa-sekcja-6-stowarzyszenia-liu-meursault',
+  ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
+  assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
+    'agent-porzadkowy-2-poziomu-w-corp-faust', 'agent-porzadkowy-2-poziomu-w-corp-hong-lu',
+  ], 'dwie odrębne Tożsamości o tym samym tytule w W Corp.');
+  assert.deepEqual(slugi('frakcje=stowarzyszenie-dieci&przypisanie=Standard'),
+    ['poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang'], 'Yi Sang z Dieci należy do podstawy, nie do wydarzenia');
 
   assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
     ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
 
+  assert.deepEqual(slugi('frakcje=biuro-hak&przypisanie=Walpurgisnacht%20-%20I'),
+    ['fikser-biura-hak-hong-lu'], 'Hong Lu należy do Biura Hak, nie do Warsztatu Union');
+  assert.deepEqual(slugi('frakcje=lobotomy-corporation&przypisanie=Walpurgisnacht%20-%20II'),
+    ['lobotomy-e-g-o-latarnia-don-quixote'], 'Latarnia to Tożsamość z Walpurgisnacht');
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
     'dyrektor-g-corp-outis',
@@ -231,30 +250,43 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'sredni-mlot-n-corp-don-quixote',
     'sredni-mlot-n-corp-rodion',
     'zastepca-kierownika-lccb-ishmael',
-  ].sort(), 'Season 1: Orientation — sześć Tożsamości');
+    'zastepca-kierownika-lccb-rodion',
+  ].sort(), 'Season 1: Orientation — siedem Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
-  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]').sort(),
-    ['fikser-biura-trzonowiec-yi-sang', 'fikser-stoczni-trzonowiec-sinclair', 'fikser-warsztatu-rozany-klucz-meursault'].sort(),
-    'Season 2: Reminiscence [Special Attendance Check Event] — trzy Tożsamości');
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]'),
+    ['fikser-biura-trzonowiec-yi-sang']);
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [M.O.R.Z.E.]'), ['fikser-stoczni-trzonowiec-sinclair']);
+  // Odsyłacze sprzed spolszczenia prowadzą do tych samych grup.
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
+    ['fikser-biura-trzonowiec-yi-sang']);
+  assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
+  assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence'),
+    ['fikser-warsztatu-rozany-klucz-meursault']);
+  assert.deepEqual(slugi('frakcje=r-p-m'), ['pomoc-kuchenna-r-p-m-gregor']);
 
-  // Nazwa przypisania jest dosłowna (ADR 0039), ale nie dowolna: literówka tworzy nową grupę,
-  // a testy list nie zauważą jej, dopóki nie sprawdzą każdej grupy osobno. Dlatego zbiór nazw
-  // jest zamknięty na to, co podaje katalog. S.E.A i zwykła pula sezonowa to osobne wydarzenia
-  // tego samego sezonu — jeśli dojdą, dopisz je tutaj świadomie, nie przez przeoczenie.
+  // Osobne pule sezonowe i wydarzenia uwzględniają spolszczenia nazw (ADR 0039).
   const znanePrzypisania = new Set([
     'Standard',
+    'Walpurgisnacht - I',
+    'Walpurgisnacht - II',
     'Season 1: Orientation',
     "Season 1: Orientation [Hell's Chicken]",
-
-    'Season 2: Reminiscence [Special Attendance Check Event]',
+    'Season 2: Reminiscence',
+    'Season 2: Reminiscence [M.O.R.Z.E.]',
+    'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]',
     'Season 3: Bon Voyage',
   ]);
   for (const t of tozsamosci) {
     assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);
   }
 
+  assert.deepEqual(slugi('frakcje=sojusz-wyzwolenia-techniki&przypisanie=Season 2: Reminiscence').sort(),
+    ['lobotomy-e-g-o-chlupot-ishmael', 'lobotomy-e-g-o-czerwony-arkusz-sinclair'], 'Obie Tożsamości Sojuszu w sezonie 2');
+  assert.deepEqual(strony['lobotomy-e-g-o-czerwony-arkusz-sinclair'].frakcje, ['sojusz-wyzwolenia-techniki']);
+  assert.deepEqual(strony['lobotomy-e-g-o-chlupot-ishmael'].frakcje, ['sojusz-wyzwolenia-techniki'],
+    'producent wyposażenia i przeciwnik nie są organizacjami Ishmael');
   // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
   const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');
   assert.equal(sevenStandard.length, 3, 'Seven: wszystkie trzy Tożsamości z podstawy');
@@ -264,12 +296,21 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
   const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
-  assert.equal(sekcje.length, 4, 'cztery grupy: Prolog, Canto I, Canto II, Canto III');
+  assert.equal(sekcje.length, 6, 'Prolog, cztery Canto i Intervallo I, bez Minis I');
   const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
   assert.match(naglowki[0], /Prolog/);
   assert.match(naglowki[1], /Canto I/);
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
+  assert.match(naglowki[4], /Intervallo I/);
+  assert.match(naglowki[5], /Canto IV/);
+  for (const dron of ['dron-filmujacy-k-corp', 'dron-aresztujacy-k-corp']) {
+    assert.equal(sekcje[5].split(`#/przeciwnik/${dron}`).length - 1, 1, `jedna karta dla odmian: ${dron}`);
+  }
+  assert.ok(!sekcje[4].includes('rosolek-a-k-a-bongi'), 'Bongi trafia do Anomalii, bez drugiej karty');
+  for (const rodzaj of ['skolowany', 'zagubiony', 'oszolomiony', 'oslupialy']) {
+    assert.ok(sekcje[4].includes(`${rodzaj}-ochroniarz-punktu-kontrolnego-k-corp`), `Intervallo I: ${rodzaj}`);
+  }
   assert.equal(sekcje.filter((s) => s.includes('bystry-zbir')).length, 4, 'Bystry zbir pokazuje się w każdym rozdziale, w którym walczył');
 
   const { strony } = globalThis.LCDB_DATA;
@@ -278,7 +319,21 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.equal(pokazane.size, wszystkie.length, 'każdy przeciwnik trafia do jakiejś grupy');
 
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
+  assert.match(anomalieHtml, /Canto IV[\s\S]*#\/anomalia\/spizowy-byk-lzawiacy/);
+  assert.ok(!pokazane.has('spizowy-byk-lzawiacy'));
+  assert.deepEqual(strony['spizowy-byk-lzawiacy'].starcia.map((st) => st.etap), ['4-3', '4-6']);
+  const etapyDrona = (slug) => strony[slug].starcia.map((st) => st.etap);
+  assert.deepEqual(etapyDrona('dron-filmujacy-k-corp'), ['4-2', '4-3', '4-4', '4-5']);
+  assert.deepEqual(etapyDrona('dron-aresztujacy-k-corp'), ['4-2', '4-4', '4-5']);
+  assert.equal((anomalieHtml.match(/#\/anomalia\/rosolek-a-k-a-bongi/g) ?? []).length, 1, 'cztery odmiany Bongiego mają jedną kartę');
+  assert.deepEqual(strony['tata-bongi'].starcia.map((st) => st.etap), ['5', '9']);
+  assert.deepEqual(strony['ostry-tata-bongi'].starcia.map((st) => st.etap), ['9']);
+  assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
   assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
+  assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
+  const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));
+  assert.match(latarnia, /W Światach Lustrzanych[\s\S]*#\/tozsamosc\/lobotomy-e-g-o-latarnia-don-quixote/);
+  assert.doesNotMatch(latarnia, /<h2>Starcia<\/h2>|Pierwsze starcie/);
   assert.doesNotMatch(wyrenderujWidok(parsujHash('#/frakcje')), /grupa-listy/, 'pozostałe listy bez grup');
 
   const filtrHtml = wyrenderujWidok(parsujHash('#/przeciwnicy?frakcje=szczury'));
@@ -319,10 +374,14 @@ test('Podróż na podstronach rozdziałów: karta ma zajawki, podstrona całą t
   assert.match(pod, /pasek-grzesznika/, 'Grzesznik ma na podstronie swój pasek');
 
   // Hipoteza z Podróży prowadzi na podstronę, a jej kotwica tam jest.
-  const hip = dane.strony.gregor.hipotezy.find((h) => h.pytanie === 'Czy Gregor walczył w wojnie Gniazd?');
-  assert.equal(hip.podstrona, 'canto-i-nieprzynalezny');
-  assert.ok(pod.includes(`id="${hip.kotwica}"`));
-  assert.match(wyrenderujWidok(parsujHash('#/hipotezy')), new RegExp(`#/postac/gregor/canto-i-nieprzynalezny#${hip.kotwica}`));
+  // Rozstrzygnięcie pojedynczego pytania nie powinno zmieniać testu tras.
+  const cel = Object.values(dane.strony).find((s) => s.typ === 'postac'
+    && s.hipotezy?.some((h) => h.podstrona === 'canto-i-nieprzynalezny'));
+  assert.ok(cel, 'przykład hipotezy w Podróży z Canto I');
+  const hip = cel.hipotezy.find((h) => h.podstrona === 'canto-i-nieprzynalezny');
+  const link = `#/postac/${cel.slug}/${hip.podstrona}#${hip.kotwica}`;
+  assert.ok(wyrenderujWidok(parsujHash(link)).includes(`id="${hip.kotwica}"`));
+  assert.ok(wyrenderujWidok(parsujHash('#/hipotezy')).includes(link));
   // Hipoteza spoza Podróży zostaje na karcie.
   const zKarty = Object.values(dane.strony).flatMap((s) => s.hipotezy ?? []).filter((h) => !h.podstrona);
   assert.ok(zKarty.length > 0);
@@ -408,4 +467,13 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
     .matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.ok(grzesznikTozs.includes('pomoc-kuchenna-r-p-m-gregor'), 'filtr Grzesznika Tożsamości zwraca Gregora');
   assert.ok(grzesznikTozs.every((slug) => strony[slug].grzesznik === 'gregor'), 'żadna obca Tożsamość nie przecieka');
+});
+
+test('Minis I ma osobną Podróż Dantego po Intervallo I', () => {
+  zaladuj();
+  const podroz = wyrenderujWidok(parsujHash('#/postac/dante/minis-i'));
+  assert.match(podroz, /<h1>Dante — Minis I<\/h1>/);
+  assert.match(podroz, /rel="prev">← Intervallo I</);
+  assert.match(podroz, /LCB-PDA/);
+  assert.match(podroz, /punkt-startu/);
 });

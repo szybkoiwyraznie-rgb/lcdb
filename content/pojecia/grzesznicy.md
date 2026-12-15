@@ -3,12 +3,19 @@ typ: pojecie
 slug: grzesznicy
 tytul: Grzesznicy
 rodzaj: obyczaj
-postacie: [dante, vergilius, faust]
-frakcje: [limbus-company]
+postacie: [dante, vergilius, faust, rodion]
+frakcje: [limbus-company, lcc]
 miejsca: [mephistopheles]
-watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
+watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego, ciezar-winy]
 tagi: [grzesznicy, limbus-company, kontrakt]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "W 202 Dante wprost myśli o własnych grzechach załogi. Nie podaje źródła nazwy ani nie wyklucza zobowiązań wobec firmy."
+    pewnosc_poprzedniego: 60
+    pewnosc: 60
+    poprzednio: |
+      Dante notuje, że brzmi to „tak, jakby odsiadywali karę”, a Vergilius nie chce tego wyjaśnić. Kontrakt wiąże ich z Dantem, a nie z firmą, i to on pozwala mu ich wskrzeszać — więc miano może mówić o winie, którą przynieśli ze sobą do autobusu, a nie o samym zatrudnieniu. Etap 3-9 dokłada do tego „umowę, którą zawarliśmy tamtego dnia”, o której przewodnik mówi jak o zobowiązaniu z chwili przyjęcia do firmy, i zdanie „z tej pracy się nie odchodzi” — brzmi to jak kara rozciągnięta w czasie, nie jak zwykłe zatrudnienie ([[limbus-company|Limbus Company]]; [[umowa-grzesznikow|Umowa z tamtego dnia]]).
   - data: "2026-12-08 21:10"
     fragment: Warunki pracy
     zmiana: Etap 3-9 dodał „umowę, którą zawarliśmy tamtego dnia” i zdanie „z tej pracy się nie odchodzi”; pytanie o miano podniesione 50 → 60.
@@ -56,7 +63,7 @@ Dante próbuje w notatkach zamknąć w jednym zdaniu, kim są Grzesznicy, i za k
 }}
 
 {{model pewnosc=60 pytanie="Dlaczego ludzi związanych kontraktem nazywa się Grzesznikami?"
-Dante notuje, że brzmi to „tak, jakby odsiadywali karę”, a Vergilius nie chce tego wyjaśnić. Kontrakt wiąże ich z Dantem, a nie z firmą, i to on pozwala mu ich wskrzeszać — więc miano może mówić o winie, którą przynieśli ze sobą do autobusu, a nie o samym zatrudnieniu. Etap 3-9 dokłada do tego „umowę, którą zawarliśmy tamtego dnia”, o której przewodnik mówi jak o zobowiązaniu z chwili przyjęcia do firmy, i zdanie „z tej pracy się nie odchodzi” — brzmi to jak kara rozciągnięta w czasie, nie jak zwykłe zatrudnienie ([[limbus-company|Limbus Company]]; [[umowa-grzesznikow|Umowa z tamtego dnia]]).
+[[przybycie-demiana|Przy Sinclairze]] Dante myśli, że każde z nich wsiadło do autobusu, „dźwigając własne grzechy”. Wlicza w to siebie, choć w notatkach odróżnia Kierownika od dwunastki. Może nazwa przypomina, z czym przyszli. Ale porównanie do kary równie dobrze pasuje do [[umowa-grzesznikow|pracy, z której nie można odejść]]. Nie wiemy, kto wybrał dla nich to miano.
 }}
 
 ## Warunki pracy
@@ -67,4 +74,10 @@ Etap 3-9 dopisuje do miana Grzeszników to, co [[vergilius|Vergilius]] mówi im 
 
 {{opracowanie
 Zdanie „nie umrzecie” łączy się z tym, co Dante zapisał wcześniej: tylko Grzeszników może wskrzeszać, cofając zegar. Kara w firmie nie kończy się więc śmiercią — trwa dalej ([[cofanie-zegara|Cofanie zegara]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
+}}
+
+## Kto może wsiąść
+
+{{opracowanie
+[[zastepca-kierownika-lccb-rodion|Rodion z LCCB]] wie, że sama chęć podróży nie wystarczy. W jej świecie Grzesznicy muszą rezonować z Zegarowym Łbem. Dante we własnych zapiskach zastanawia się nad rezonansem ze [[zlote-galezie|Złotymi Gałęziami]]. W obu wypadkach mowa o Grzesznikach, lecz za każdym razem o innej więzi.
 }}

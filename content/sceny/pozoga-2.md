@@ -4,18 +4,46 @@ slug: pozoga-2
 tytul: Pożoga 2
 epizod: gniazdo-k-corp
 numer_sceny: "3-18"
-kolejnosc: 84
-streszczenie: "Sinclair rzuca się w ogień za Kromer, ale drogę zastępują mu Inkwizytorzy. Guido, wciąż bez rany, wygłasza kazanie o skrusze i heretyckiej głowie Dantego, po czym pada — a Sinclair dźga jego zwłoki włócznią. Don Quixote tłucze go pięściami, aż chłopiec wraca do zmysłów i wyznaje, że każdego ranka budzi się z myślą, że zobaczy znajomy sufit domu."
+kolejnosc: 85
+streszczenie: "Guido pada. Nikt nie sprawdza, czy oddycha. Sinclair dźga zwłoki Inkwizytora. Don Quixote próbuje go otrzeźwić pięściami. Chłopiec opowiada, co chciałby zobaczyć co rano po przebudzeniu."
 zapis: rozgrywka/zapisy/2026-12-10-157-canto-iii-unikajacy-etap-3-18.md
 postacie: [dante, sinclair, heathcliff, gregor, ishmael, rodion, ryoshu, don-quixote, kromer]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp]
-pojecia: [herezja, dzierzaca]
+pojecia: [herezja, dzierzaca, zegarowa-glowa, cofanie-zegara]
 sekcje_analizy:
   - "Przed walką → Przed walką"
   - "Po walce → Po walce"
 tagi: [canto-iii, calw, kromer, sinclair, guido]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Nie utożsamiono martwego Inkwizytora z Guidem. Płacz słychać jeszcze przed interwencją Don."
+    poprzednio: |
+      Reakcja Sinclaira jest gwałtowna i przesadzona: „raz po raz dźgał włócznią zwłoki”, a trup jest „tak zmasakrowany, że trudno było rozpoznać kształt”. [[rodion|Rodion]] próbuje go uspokoić, ale chłopiec „poza trupem przed sobą nic nie widzi i nie słyszy” i mówi: „Ja… wszystkich… pozabijam…”. To nie jest już wyznanie woli, jak w Pożodze („Ty musisz zginąć”), ale rozpad — i nikt nie chce podejść, „bo było widać, że jest zupełnie zaślepiony” ([[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Zestawiono dwa powroty do domu zamiast porównywać głośność wyznań i tytuły etapów."
+    poprzednio: |
+      Wyznanie, które kończy scenę, jest najcichsze w całym Canto III. Sinclair mówi, że „z dnia na dzień stracił wszystko”, że Młoty „jeszcze nie występowali pod nazwą Nagel und Hammer” i „zaczęli przybywać do miasteczka jeden po drugim” — a potem: „Do dziś czasem myślę, że może jeszcze się nie obudziłem ze złego snu. Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” Tytuł etapu („Zły sen” należy do 3-19, ale ta scena go zapowiada) przestaje być metaforą: to codzienny poranek człowieka, który stracił dom ([[swieta-noc|Święta noc]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Kolejność zdarzeń nie dowodzi skuteczności bicia. Pytanie Ishmael wraca niżej."
+    poprzednio: |
+      Rozwiązaniem okazuje się przemoc, nie rozmowa: [[don-quixote|Don Quixote]] powala Sinclaira i „zaczęła okładać pięściami twarz leżącego”, a [[ryoshu|Ryōshū]] kwituje: „Zostaw. Szczenięce przepychanki.” Don Quixote tłumaczy potem, że „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy” i że „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — ale zaraz potem [[ishmael|Ishmael]] pyta z ironią: „Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”, a Don Quixote zostaje z otwartymi ustami. Scena zamienia dramat w śmiech, zanim zdąży zrobić z niego morał.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pytanie o wybór między Sinclairem a Ishmael nie ma podstaw. To Sinclair traci panowanie nad sobą."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Don Quixote tłumaczy to własnym doświadczeniem („dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”), ale opowieść nie mówi, czy to jej własny pomysł, czy nauka wyniesiona z przeszłości. Scena zostawia też ironiczne pytanie Ishmael o Vergiliusa, którego nikt nie wyjaśnia ([[don-quixote|Don Quixote]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Powrót Guida w filii rozstrzyga pytanie o jego los po starciu na dziedzińcu.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Narrator sam zostawia wątpliwość („naszły mnie wątpliwości, czy naprawdę wyzionął ducha”), a w tym samym zestawieniu Guido występuje jako „wariant 2” — mocniejszy niż w 3-13 — więc postać najpewniej wraca. Opowieść nie potwierdza jednak ani śmierci, ani powrotu, a sekcja „Po walce” mówi tylko o zwłokach, których nikt nie sprawdził ([[guido-wytrwaly|Guido Wytrwały]]).
 utworzono: 2026-12-10
 ---
 
@@ -168,21 +196,21 @@ Guido „runął z ciężkim łoskotem”, ale nikt nie ma siły sprawdzić, czy
 }}
 
 {{opracowanie
-Reakcja Sinclaira jest gwałtowna i przesadzona: „raz po raz dźgał włócznią zwłoki”, a trup jest „tak zmasakrowany, że trudno było rozpoznać kształt”. [[rodion|Rodion]] próbuje go uspokoić, ale chłopiec „poza trupem przed sobą nic nie widzi i nie słyszy” i mówi: „Ja… wszystkich… pozabijam…”. To nie jest już wyznanie woli, jak w Pożodze („Ty musisz zginąć”), ale rozpad — i nikt nie chce podejść, „bo było widać, że jest zupełnie zaślepiony” ([[sinclair|Sinclair]]).
+Dante nie wie, czy Guido jeszcze oddycha. O Inkwizytorze, którego zwłoki raz po raz dźga włócznią [[sinclair|Sinclair]], mówi wprost, że już nie żyje. Nie pada imię. Rodion próbuje uspokoić chłopca. Dopiero między jednym a drugim oddechem Dante słyszy, że Sinclair szlocha.
 }}
 
 {{opracowanie
-Rozwiązaniem okazuje się przemoc, nie rozmowa: [[don-quixote|Don Quixote]] powala Sinclaira i „zaczęła okładać pięściami twarz leżącego”, a [[ryoshu|Ryōshū]] kwituje: „Zostaw. Szczenięce przepychanki.” Don Quixote tłumaczy potem, że „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy” i że „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — ale zaraz potem [[ishmael|Ishmael]] pyta z ironią: „Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”, a Don Quixote zostaje z otwartymi ustami. Scena zamienia dramat w śmiech, zanim zdąży zrobić z niego morał.
+[[don-quixote|Don Quixote]] powala Sinclaira i bije go po twarzy. Gdy przestaje, pyta, czy wrócił do zmysłów. Słyszy tylko „Ugh, ukh…”. Przeprasza i opowiada, jak ją samą bili dawni druhowie. Sinclair nie odpowiada na przeprosiny. Płacze.
 }}
 
 {{opracowanie
-Wyznanie, które kończy scenę, jest najcichsze w całym Canto III. Sinclair mówi, że „z dnia na dzień stracił wszystko”, że Młoty „jeszcze nie występowali pod nazwą Nagel und Hammer” i „zaczęli przybywać do miasteczka jeden po drugim” — a potem: „Do dziś czasem myślę, że może jeszcze się nie obudziłem ze złego snu. Każdego ranka, kiedy się budzę, zanim otworzę oczy… myślę, że może tym razem… zobaczę znajomy sufit naszego domu.” Tytuł etapu („Zły sen” należy do 3-19, ale ta scena go zapowiada) przestaje być metaforą: to codzienny poranek człowieka, który stracił dom ([[swieta-noc|Święta noc]]).
+Z początku Sinclair mówi o tym, co zrobi Kromer, kiedy dotrze do domu. Potem mówi, czego sam co rano wypatruje, zanim jeszcze otworzy oczy: „może tym razem… zobaczę znajomy sufit naszego domu”. W obu wypowiedziach wraca w to samo miejsce. Tylko w drugiej wciąż może się tam obudzić, jakby nic się nie stało.
 }}
 
-{{model pewnosc=50 pytanie="Czy Guido rzeczywiście zginął w 3-18?"
-Narrator sam zostawia wątpliwość („naszły mnie wątpliwości, czy naprawdę wyzionął ducha”), a w tym samym zestawieniu Guido występuje jako „wariant 2” — mocniejszy niż w 3-13 — więc postać najpewniej wraca. Opowieść nie potwierdza jednak ani śmierci, ani powrotu, a sekcja „Po walce” mówi tylko o zwłokach, których nikt nie sprawdził ([[guido-wytrwaly|Guido Wytrwały]]).
+{{opracowanie
+Dante nie sprawdza, czy Guido pod hełmem jeszcze oddycha. Wątpliwość okazuje się uzasadniona. W [[ostatni-strzal|Ostatnim strzale]] Inkwizytor wraca i chwyta Kierownika za gardło. Dopiero po strzale Saude pada i już się nie porusza.
 }}
 
-{{model pewnosc=40 pytanie="Dlaczego Don Quixote bije Sinclaira, a nie na przykład Ishmael?"
-Don Quixote tłumaczy to własnym doświadczeniem („dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”), ale opowieść nie mówi, czy to jej własny pomysł, czy nauka wyniesiona z przeszłości. Scena zostawia też ironiczne pytanie Ishmael o Vergiliusa, którego nikt nie wyjaśnia ([[don-quixote|Don Quixote]]).
+{{opracowanie
+[[rodion|Rodion]] pyta, czy ich rozdzielić. [[ryoshu|Ryōshū]] nazywa to szczenięcymi przepychankami. Dopiero po słowach Don o dawnych druhach Ishmael pyta, czy wobec tego przyjaźni się też z [[vergilius|Vergiliusem]]. W [[rachunek-za-awanture|autobusie]] to Vergilius cisnął Don przed siebie i chwycił ją za kołnierz.
 }}

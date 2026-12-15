@@ -9,8 +9,45 @@ pierwsze_wystapienie: swieta-noc
 miejsca: [calw]
 frakcje: [n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [herezja, dzierzaca]
+pojecia: [herezja, dzierzaca, protezy, zlote-galezie]
 tagi: [canto-iii, n-corp, inkwizycja, calw]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Gałąź widać na ołtarzu jeszcze przed przybyciem Demiana."
+    poprzednio: |
+      Kiedy [[kromer-boss|staje do walki]], wciąż próbuje narzucić Sinclairowi własną wersję jego losu. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. Dopiero gdy wzgórza zaczynają się topić, Grzesznicy widzą przed sobą [[zlote-galezie|Złotą Gałąź]].
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Wizja jednej przyszłości nie jest zgodą Sinclaira."
+    poprzednio: |
+      W finale mówi o sobie bez osłony: „Nazywasz mnie potworem, prawda? Hu, hu… Nieważne. Uroda jest grzechem…”. A potem wyjaśnia, po co jej Sinclair — że widziała przyszłość, w której razem chodzą po Gniazdach i „siekamy na kawałki wszystkich heretyków, gdzie tylko się zalęgli”. To nie jest plan zemsty, to wspólne życie, którego Sinclair nigdy nie wybrał, a które Kromer traktuje jako fakt ([[uraz-kromer|Uraza Kromer]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Obecność Guida nie rozstrzyga, kogo miała na myśli po powrocie z szybu."
+    poprzednio: |
+      Na Wigilii widzimy, co znaczyło „nam”. Kromer stoi nad ciałami rodziny Sinclaira z młotem oblepionym krwią i mówi: „Zostaw ich, Guido. To taki instynkt przetrwania nieczystości. Albo nie… raczej po prostu boją się, że odetną im prąd. Ha, ha!”. Potem tłumaczy się Sinclairowi jak z drobnej przewiny: „Wiesz, od zawsze nie mogłam znieść, jak się choć trochę zadawałam z takimi brudasami. Czułam się taka nieczysta. Bo jestem filantropką, która kocha ludzi!” ([[wigilia|Wigilia]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Późniejsza scena odpowiada na pytanie o drugą monetę."
+    poprzednio: |
+      Dla [[sinclair|Sinclaira]] ma jedno zdanie i jedno żądanie: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”, a potem „Przyniosłeś monetę?”. To nie jest groźba — to warunek, który zna tylko ona i on. Scena urywa się przed odpowiedzią, więc nie wiadomo, czy Sinclair przyniósł monetę i co miałby z nią zrobić; wiadomo tylko, że Kromer traktuje go jak uczestnika obrzędu, nie jak wroga ([[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: Rozdzielono los Kromer od opisu topniejących wzgórz po przybyciu Demiana.
+    poprzednio: |
+      Kiedy przegrywa, nie ucieka i nie błaga. Mówi do Sinclaira: „No… Sinclair. Rozedrzyj mnie i wypij. Jeśli potrafisz… chi, chi.”. Jej ciało staje się wzgórzem mięsa i kwasu, a ona nadal mówi o sobie jak o miejscu. To, co zostaje po niej, nie jest trupem — jest krajobrazem, który potem topi się i osuwa, odsłaniając Złotą Gałąź ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: W Pożodze Guido dwukrotnie zwraca się do Kromer tytułem Dzierżącej. Zapiski z 984.4.22 potwierdzają, że dowodzi organizacją.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: W Pożodze Guido dwukrotnie zwraca się do Kromer tytułem Dzierżącej. Zapiski z 984.4.22 potwierdzają, że dowodzi organizacją.
+    poprzednio: |
+      Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, są tam jacyś heretycy?”), oferuje mu pomoc i ustępuje, gdy ten odpowiada: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Dzierżąca jest więc kimś, kogo Kromer zna i na kogo się powołuje, ale nie ona sama ([[dzierzaca|Dzierżąca]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 utworzono: 2026-12-09
 ---
 
@@ -25,19 +62,19 @@ Jej żarty są dokładnie tak groźne, jak wyglądają dekoracje. [[calw|Calw]] 
 }}
 
 {{opracowanie
-Mimo tonu nie jest tu najwyższą władzą. Pyta Guida o zdanie („Powiedz no, są tam jacyś heretycy?”), oferuje mu pomoc i ustępuje, gdy ten odpowiada: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Dzierżąca jest więc kimś, kogo Kromer zna i na kogo się powołuje, ale nie ona sama ([[dzierzaca|Dzierżąca]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+Kiedy [[guido-wytrwaly|Guido]] proponuje, że zajmie się Grzesznikami, zwraca się do niej tytułem [[dzierzaca|Dzierżącej]]. Później to przed nią tłumaczy się z porażki. Kromer udziela mu nagany, a on odpowiada: „Zapamiętam to sobie, o Dzierżąca.” ([[pozoga|Pożoga]]).
 }}
 
 {{opracowanie
-W finale mówi o sobie bez osłony: „Nazywasz mnie potworem, prawda? Hu, hu… Nieważne. Uroda jest grzechem…”. A potem wyjaśnia, po co jej Sinclair — że widziała przyszłość, w której razem chodzą po Gniazdach i „siekamy na kawałki wszystkich heretyków, gdzie tylko się zalęgli”. To nie jest plan zemsty, to wspólne życie, którego Sinclair nigdy nie wybrał, a które Kromer traktuje jako fakt ([[uraz-kromer|Uraza Kromer]]).
+[[uraz-kromer|Na wzgórzu]] Kromer mówi o wielu możliwych przyszłościach. W jednej z nich poluje razem z Sinclairem na heretyków. Opisuje go wtedy jako człowieka wolnego jak nikt inny. Sinclair, który stoi przed nią, woła: „Kłamiesz!!!”.
 }}
 
 {{opracowanie
-Kiedy przegrywa, nie ucieka i nie błaga. Mówi do Sinclaira: „No… Sinclair. Rozedrzyj mnie i wypij. Jeśli potrafisz… chi, chi.”. Jej ciało staje się wzgórzem mięsa i kwasu, a ona nadal mówi o sobie jak o miejscu. To, co zostaje po niej, nie jest trupem — jest krajobrazem, który potem topi się i osuwa, odsłaniając Złotą Gałąź ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
+Kiedy [[kromer-boss|staje do walki]], próbuje nakłonić Sinclaira, by przyjął ból i poszedł za nią. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. [[zlote-galezie|Gałąź]], do której wcześniej wyciągała ręce nad ołtarzem, zostaje na widoku, gdy wzgórza się topią.
 }}
 
-{{model pewnosc=55 pytanie="Po której stronie stoi Kromer w Inkwizycji — dowodzi czy wykonuje cudze polecenia?"
-Kromer mówi jak gospodyni sądu: zaprasza, żartuje, wyznacza grzywnę, a jednak pyta Guida o obecność heretyków i oddaje mu walkę. Guido odpowiada jej jak równy — albo wyższy — i przywołuje Dzierżacą, której Kromer nie kwestionuje. Możliwe więc, że jest rzeczniczką i nadzorczynią miasteczka, a nie przełożoną oddziału ([[dzierzaca|Dzierżąca]]; [[swieta-noc|Święta noc]]).
+{{opracowanie
+[[dante|Dante]] odróżnia w [[n-corp|zapiskach o N Corp.]] organizację, którą dowodzi Kromer, od całej firmy. Na [[bezkresne-wzgorze-trupow|wzgórzu]] widać, jak daleko sięga jej władza nad [[inkwizycja-n-corp|Inkwizytorami]]. Na rozkaz, by szli na śmierć, odpowiadają, że największą radością jest być narzędziem w jej ręku.
 }}
 
 ## Podróż
@@ -53,7 +90,7 @@ Po walce jej imię przestaje być zagadką, którą Sinclair dusi w sobie od eta
 }}
 
 {{opracowanie
-W [[pozoga-2|Pożodze 2]] Kromer jest już tylko celem. Sinclair biegnie za nią w ogień, ale ona znika w rezydencji, a drogę zastępują jej podwładni — więc cała scena rozgrywa się z Guido, nie z nią. To jedyne miejsce w Canto III, w którym Kromer wychodzi z kadru i nie mówi ani słowa: jej imię pada wyłącznie wtedy, gdy Sinclair ślubuje „nie daruję jej…” i mówi, że „pójdzie do domu… i tej suce… wbiję kołek…” ([[calw|Calw]]; [[dzierzaca|Dzierżąca]]).
+Kromer wchodzi do płonącego domu. Gdy Sinclair próbuje do niej dotrzeć, na [[pozoga-2|dziedzińcu]] zastępuje mu drogę Guido.
 }}
 
 {{opracowanie
@@ -61,7 +98,7 @@ Na trzecim piętrze lochu, w [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trup
 }}
 
 {{opracowanie
-Dla [[sinclair|Sinclaira]] ma jedno zdanie i jedno żądanie: „A teraz… Sinclair. Chodź tu. Masz trafić w moją garść”, a potem „Przyniosłeś monetę?”. To nie jest groźba — to warunek, który zna tylko ona i on. Scena urywa się przed odpowiedzią, więc nie wiadomo, czy Sinclair przyniósł monetę i co miałby z nią zrobić; wiadomo tylko, że Kromer traktuje go jak uczestnika obrzędu, nie jak wroga ([[sinclair|Sinclair]]).
+Gdy Inkwizytorzy powtarzają, że chcą być narzędziem w jej ręku, [[sinclair|Sinclair]] ledwie zaczyna mówić. Kromer pyta: „Przyniosłeś monetę?”. Odpowiedź widać dopiero wtedy, gdy sama [[uraz-kromer|przeszukuje mu kieszeń płaszcza]]. Zabiera drugą monetę.
 }}
 
 {{opracowanie
@@ -73,7 +110,7 @@ Nazajutrz nie ma w niej ani śladu strachu: „Sinclair, wielkie dzięki, że po
 }}
 
 {{opracowanie
-Na Wigilii widzimy, co znaczyło „nam”. Kromer stoi nad ciałami rodziny Sinclaira z młotem oblepionym krwią i mówi: „Zostaw ich, Guido. To taki instynkt przetrwania nieczystości. Albo nie… raczej po prostu boją się, że odetną im prąd. Ha, ha!”. Potem tłumaczy się Sinclairowi jak z drobnej przewiny: „Wiesz, od zawsze nie mogłam znieść, jak się choć trochę zadawałam z takimi brudasami. Czułam się taka nieczysta. Bo jestem filantropką, która kocha ludzi!” ([[wigilia|Wigilia]]).
+W Wigilię Sinclair widzi, że Kromer nie przyszła sama. Kromer stoi nad ciałami rodziny Sinclaira z młotem oblepionym krwią i mówi: „Zostaw ich, Guido. To taki instynkt przetrwania nieczystości. Albo nie… raczej po prostu boją się, że odetną im prąd. Ha, ha!”. Potem tłumaczy się Sinclairowi jak z drobnej przewiny: „Wiesz, od zawsze nie mogłam znieść, jak się choć trochę zadawałam z takimi brudasami. Czułam się taka nieczysta. Bo jestem filantropką, która kocha ludzi!” ([[wigilia|Wigilia]]).
 }}
 
 {{opracowanie
@@ -82,4 +119,10 @@ Ale nie zabija jego. „Ale ty jesteś moim bohaterem, Sinclair” — mówi, wy
 
 {{model pewnosc=45 pytanie="Czy Kromer była w płonącej rezydencji, gdy Guido walczył na dziedzińcu?"
 Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła ani co tam robiła. Ponieważ 3-17 kończyła się jej wejściem w ogień i zdaniem „To ja tu dzierżę”, można przypuszczać, że scena 3-18 dzieje się równolegle z jej własną wyprawą w głąb domu — ale opowieść tego nie potwierdza i nie pokazuje ani jednego kadru z jej wnętrza ([[pozoga|Pożoga]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[sinclair|Sinclair]].** W [[szyb-wentylacyjny|szkole]] każe mu zawsze nosić obie monety przy sobie. W [[wigilia|Wigilię]] zabiera pierwszą i zapowiada, że go zawoła. Gdy w Calw rzeczywiście woła go przez [[swieta-noc|głośnik]], Sinclair od razu wie, gdzie jej szukać. Dopiero [[przybycie-demiana|Demian]] mówi Dantemu, że próbowała odtworzyć okoliczności utraty pierwszej monety.
 }}

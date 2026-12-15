@@ -4,8 +4,8 @@ slug: cofanie-zegara
 tytul: Cofanie zegara
 rodzaj: zjawisko
 postacie: [dante, faust, vergilius, heathcliff, sinclair, hopkins, aya, ishmael, yuri, yi-sang]
-miejsca: [mephistopheles, filie-l-corp]
-watki: [gdzie-jest-gwiazda]
+miejsca: [mephistopheles, filie-l-corp, korytarz-autobusu]
+watki: [gdzie-jest-gwiazda, za-linia-zakazu, dzielic-bol]
 tagi: [zegar, bol, czas]
 utworzono: 2026-11-28
 ---
@@ -61,4 +61,34 @@ Na pytanie [[yi-sang|Yi Sanga]], czy zegar przywróci życie Fikserom, Faust odp
 
 {{opracowanie
 Gdy Hopkins zostawia ich w trującym gazie, Gregor uspokaja Yuri: „każde z nas ma furtkę, żeby przeżyć. Nie martw się”. Grzesznicy umierają od trucizny jeden po drugim. Dante mówi: „Zaniesiemy ich tam, gdzie wcześniej, i ich wskrzeszę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Hopkins nie wie o tej furtce. Odchodzi w przekonaniu, że Grzesznicy umrą: „Uduszenie to wstyd, więc w raporcie napiszę, że zaginęliście”.
+}}
+
+## Kto ponosi ryzyko
+
+{{opracowanie
+[[kurza-glowa-heathcliffa|Przed barem]] Dante boi się, że nakręcając zegar, sam skończy z kurą na głowie. [[outis|Outis]] tak ufa jego zdolnościom, że gotowa jest zedrzeć Heathcliffowi skórę z twarzy. Dante protestuje. Ostatecznie Heathcliff odzyskuje głos bez pomocy zegara, a pytanie o przeniesienie przemiany pozostaje otwarte.
+}}
+
+## Po powrocie z Korytarza
+
+{{opracowanie
+[[punkt-startu|Faust prosi o cofnięcie zegara]], kiedy Heathcliff jest nieprzytomny. Zapytana o jego stan, obawia się przede wszystkim szkód psychicznych. Nikt nie stwierdza zgonu. Nie słyszymy też od Heathcliffa, co pamięta po powrocie.
+}}
+
+## Pamięć bólu
+
+{{opracowanie
+[[znany-bol|Outis]] twierdzi, że z każdą śmiercią walczy się gorzej, bo najtrudniej pokonać strach przed bólem, który już się zna. Dante sam nie potrafi przywyknąć do obracania zegara. Mimo to decyduje, że podejmą ryzyko.
+}}
+
+## Po ostrzeżeniu Outis
+
+{{opracowanie
+Kiedy [[niebieskawa-ciecz|Heathcliff pada]], Outis przypomina Dantemu, że go ostrzegała. Kierownik myśli już o sprowadzaniu martwych z powrotem. Nie mówi, że przestało boleć. Mówi, że pora wygrać i wracać.
+}}
+
+## Pętla bólu
+
+{{opracowanie
+[[koniec-petli|Po walce z Bykiem]] Dante wspomina całą pętlę bólu. W krótkim meldunku Faust o powodzeniu nie ma miejsca na to, ile razy umierali i wracali jego towarzysze.
 }}

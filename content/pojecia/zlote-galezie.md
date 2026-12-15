@@ -3,14 +3,20 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann]
-frakcje: [lobotomy-corporation, g-corp, j-corp]
-miejsca: [filie-l-corp, podziemia-kasyna]
+postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann, kromer, sinclair]
+frakcje: [lobotomy-corporation, g-corp, j-corp, nagel-und-hammer]
+miejsca: [filie-l-corp, podziemia-kasyna, bar-u-eunbong]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
 konteksty: [zlota-galaz]
 tagi: [galaz, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Cel wyprawy"
+    zmiana: "Nazwa Filii J-03 i zejście windą łączą kasyno z filią. Nie znamy wcześniejszej drogi Gałęzi."
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Objaśnienia lokują Złote Gałęzie „w podziemiach upadłych filii” i ostrzegają, że ich „nieskończone możliwości kuszą każdego mieszkańca Miasta, więc nie pójdzie to tak łatwo”. Następna Gałąź czeka — według [[vergilius|Vergiliusa]] — „z podziemi kasyna” [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]], a teraz dojście ma konkret: „Zwycięzca zjedzie stąd windą do podziemi, gdzie jest Złota Gałąź.” — tak brzmi stawka gry na najwyższym piętrze, którą prowadzi [[aida|Aida]] ([[rola-szefa|Rola szefa]]; [[podziemia-kasyna|Podziemia kasyna]]). Do tego dochodzi opowieść o poprzednim właścicielu kasyna, który „jak opętany ryl tunele pod ziemią”, po czym „nagle zmarł z nieznanych przyczyn”, a stół objęła po nim czwórka licytantów. Tunele i winda brzmią, jakby pod kasynem było coś, co ktoś długo drążył własnymi rękami — czytanie o zasypanej filii zyskuje grunt; wciąż jednak nie wiadomo, dokąd tunele prowadzą i czy Gałąź, którą kiedyś odzyskano, ktoś tam przeniósł, czy leży tam od upadku firmy.
   - data: "2026-12-05 21:30"
     fragment: Cel wyprawy
     zmiana: Na najwyższym piętrze kasyna dojście do skarbu nabiera konkretów — „Zwycięzca zjedzie stąd windą do podziemi, gdzie jest Złota Gałąź.”, a poprzedni właściciel kasyna „jak opętany ryl tunele pod ziemią”.
@@ -96,8 +102,8 @@ Na końcu Linii obrony Gałąź tkwi wewnątrz [[zloty-jablko|Złotego Jabłka]]
 Objaśnienia spisane dla Kierownika stawiają Złote Gałęzie w samym centrum misji: to lśniące złotym blaskiem gałęzie drzewa spoczywające w podziemiach upadłych filii [[lobotomy-corporation|Lobotomy Corporation]], „niegdyś kwintesencja jej technologii”. Ich „nieskończone możliwości” kuszą jednak wielu mieszkańców Miasta — stąd rywalizacja z innymi grupami i uprzejme wezwanie firmy, by Kierownik odzyskał wszystkie Gałęzie „dzięki rozważnym decyzjom” ([[filie-l-corp|Filie L Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]; [[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]).
 }}
 
-{{model pewnosc=60 pytanie="Czy Złota Gałąź pod kasynem leży w podziemiach dawnej filii L Corp., czy trafiła tam z innego miejsca?"
-Objaśnienia lokują Złote Gałęzie „w podziemiach upadłych filii” i ostrzegają, że ich „nieskończone możliwości kuszą każdego mieszkańca Miasta, więc nie pójdzie to tak łatwo”. Następna Gałąź czeka — według [[vergilius|Vergiliusa]] — „z podziemi kasyna” [[j-corp|J Corp.]] w [[dystrykt-10|Dystrykcie 10]], a teraz dojście ma konkret: „Zwycięzca zjedzie stąd windą do podziemi, gdzie jest Złota Gałąź.” — tak brzmi stawka gry na najwyższym piętrze, którą prowadzi [[aida|Aida]] ([[rola-szefa|Rola szefa]]; [[podziemia-kasyna|Podziemia kasyna]]). Do tego dochodzi opowieść o poprzednim właścicielu kasyna, który „jak opętany ryl tunele pod ziemią”, po czym „nagle zmarł z nieznanych przyczyn”, a stół objęła po nim czwórka licytantów. Tunele i winda brzmią, jakby pod kasynem było coś, co ktoś długo drążył własnymi rękami — czytanie o zasypanej filii zyskuje grunt; wciąż jednak nie wiadomo, dokąd tunele prowadzą i czy Gałąź, którą kiedyś odzyskano, ktoś tam przeniósł, czy leży tam od upadku firmy.
+{{opracowanie
+[[kawalek-papieru|Winda z prywatnej sali]] prowadzi do kopalni pod kasynem. To tutaj, w [[filia-j-03|Filii J-03]], wyprawa odnajduje Gałąź za [[wnetrze-lodowego-zamku|bryłami lodu]]. Miejsce odnalezienia znamy, choć nikt nie opowiada, jak Gałąź tam trafiła.
 }}
 
 {{opracowanie
@@ -163,4 +169,22 @@ Drugi zapisek łączy to, co czuje on sam, z tym, co czują Grzesznicy: „zbli�
 
 {{opracowanie
 Trzeci zapisek dotyczy losu zdobyczy: „Gdy już odzyskamy Złotą Gałąź, Vergilius chyba wzywa ludzi z innego działu, którzy się nią zajmują.” Na pytanie odpowiada tylko: „Idzie do centrali”. Praca Grzeszników kończy się więc na zdobyciu — dalsza droga Gałęzi jest poza autobusem ([[limbus-company|Limbus Company]]).
+}}
+
+## Rezonans po powrocie
+
+{{opracowanie
+Choć odzyskane Gałęzie trafiają do centrali, [[faust|Faust]] właśnie z nimi próbuje powiązać to, co dzieje się w [[pogrzeb-w-ustach|kuchni Baru u Eunbong]]. Przypuszcza, że mogą rezonować z [[zegarowa-glowa|głową Dantego]]. Wrzaski gospodarza zagłuszają resztę rozmowy. Nie wiadomo, czy odległość od Gałęzi ma tu znaczenie.
+}}
+
+## Prawo znalazcy
+
+{{opracowanie
+Według [[vergilius|Vergiliusa]] Gałęzie odkryto niedawno. Własność nie jest jasno uregulowana. W praktyce liczy się [[pierwszy-znalazca|pierwszeństwo odkrycia]]. Jedna zdobycz na terenie Skrzydła nie wyklucza następnej. Gdy Dante pyta o zastosowanie znalezisk, słyszy tylko, jak gałąź wyrasta z pnia.
+}}
+
+## Złota ofiara
+
+{{opracowanie
+Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust mówi, że ktoś zdążył już z nią zarezonować. [[inkwizycja-n-corp|Kromer]] obiecuje swoim ludziom kolejne powroty do życia. Gdy [[przybycie-demiana|Demian]] ją powstrzymuje, wzgórza topnieją i znów widać Gałąź.
 }}

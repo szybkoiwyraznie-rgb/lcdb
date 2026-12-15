@@ -14,6 +14,21 @@ pojecia: [lustro, tozsamosci, enkefalina, skrzydla, cofanie-zegara]
 konteksty: [lustro-yi-sanga]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Rozmowy z Kierownikiem mają też inne tematy."
+    poprzednio: |
+      **[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Wyznanie o autobusie nie wyczerpuje jego osobistych wypowiedzi."
+    poprzednio: |
+      Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Drugi to czas i zegar Dantego, który „nie zna spoczynku”. O sobie powiedział dotąd jedno osobiste zdanie: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
+    poprzednio: |
+      Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -31,7 +46,7 @@ Przybysz z [[mephistopheles|autobusu]], który mówi zdaniami brzmiącymi jak ur
 }}
 
 {{opracowanie
-Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Drugi to czas i zegar Dantego, który „nie zna spoczynku”. O sobie powiedział dotąd jedno osobiste zdanie: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]).
+Wraca stale do dwóch obrazów. Pierwszy to lustro i odbicie: „Czy ja w lustrze to ja, czy ktoś zupełnie inny?”. Drugi to czas i zegar Dantego, który „nie zna spoczynku”. O własnym miejscu wśród Grzeszników mówi: „W pewnej chwili po prostu przestałem biec i sam uwięziłem się w tym autobusie” ([[lcb-grzesznik-yi-sang|LCB Grzesznik]]).
 }}
 
 ## Akta Grzesznika
@@ -137,7 +152,7 @@ Prosi o przepis na wiarę: „…Kto ma wiarę, tego serce nie musi spadać w pr
 }}
 
 {{opracowanie
-Na poziomie -3 kopalni odpowiada na wołanie: „Wołała mnie pani?” — i odchodzi z Ishmael w stronę czegoś, od czego „zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]; [[ishmael|Ishmael]]).
+Gdy Faust mówi o coraz częstszych anomaliach, Yi Sang pyta: „Wołała mnie pani?”. [[ishmael|Ishmael]] ma nadzieję, że nie żartował. W zimnej kopalni to ona dopowiada puentę: „Bo od niego zrobi się jeszcze zimniej” ([[coraz-zimniej|Coraz zimniej]]).
 }}
 
 {{opracowanie
@@ -150,11 +165,62 @@ W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]
 
 {{opracowanie
 Na alarmie „Code Purple” jako pierwszy rozkłada wezwanie na części: „Thrombo-, leuko-… Zda się, że chodzi o płytki krwi i białe krwinki.” — a [[faust|Faust]] tylko potwierdza: „Zapewne mowa o nich. Pasuje do K Corp.” ([[code-purple|Code Purple]]).
+}}
+
+### Intervallo I
+
+{{opracowanie
+Ku zdumieniu Rodion słyszał już o modnej smażalni. Później [[samjo|Samjo]] mówi „Dalekie od ideału.” i Dante zauważa, że Yi Sang drgnął. Na pytanie Kierownika odpowiada tylko pomrukiem. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Pozwala się wybrać. Ryōshū oddaje go Gregorowi, więc Yi Sang trafia do drużyny bez zrobienia choćby kroku. W kuchni przyjmuje pierwszą prośbę Gregora. Ma otworzyć puszkę. ([[kuchnia-przetrwania|Kuchnia przetrwania]]).
+}}
+
+{{opracowanie
+W liczbach widzi dwie wykorzystane szanse z pięciu. Kiedy Gregor rozważa powierzenie mu gotowania, Heathcliff przypomina, że niedawno tylko Yi Sang wyszedł bez szwanku po wypiciu przeterminowanego mleka ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Zarzut, że rozmija się z ideałem, przyjmuje bez obrony. Znacznie trudniej pogodzić mu się z losem ziemniaka, na którym dostrzega kwiat. Próbuje jeszcze przekonać Meursaulta, że spalenie to może tylko ludzki wymysł ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Tłumaczy Hong Lu, że po spaleniu pojęcia nie cofa się czas. Wybiera przykład, który wszyscy mają przed oczami na co dzień. Z autobusu mogłyby nie zostać ani części, ani zdjęcia, ani wspomnienia jego wynalazczyni ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Zaprzecza, jakoby Don Quixote prosiła go o podpowiedzi przy szachownicy. Sam nie mógł patrzeć na jej ruchy. Sinclair wolałby chyba pozostać przy pierwszej wersji ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+W [[sam-oddech|obrazie z początku opowieści]] tylko on jest jeszcze przytomny. Przypomina Dantemu o zegarze, zanim i jego dosięgnie Anomalia.
+}}
+
+{{opracowanie
+Kiedy Faust nazywa go utalentowanym, przystaje i patrzy gdzieś poza Dantego. Mówi, że dawno przestał trzepotać skrzydłami. Chwilę później bez trudu rozpoznaje urządzenie, o które pyta Ryōshū ([[talent-i-geniusz|Talent i geniusz]]).
+}}
+
+{{opracowanie
+Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest szczelina, przez którą da się zajrzeć do jej legowiska ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
 
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
+**[[sinclair|Sinclair]] i [[don-quixote|Don Quixote]].** Przy [[dwie-druzyny|podziale na drużyny]] Yi Sang pozwala innym zdecydować, gdzie trafi. Przy cudzej [[selerze-otworz-sie|szachownicy]] nie umie już stać z boku. Tłumaczy Sinclairowi, że nie mógł bezczynnie patrzeć na tak fatalne ruchy. „T-to jeszcze gorzej!”
+}}
+
+{{opracowanie
+**[[gubo|Gubo]].** „Gubo… przyjacielu mój. Taką drogę wybrałeś?” [[prezent-dla-syna|Odpowiedź]] jest równie krótka jak pytanie. Gubo nie wypiera się wyboru. Dodaje, że dróg zostało niewiele. Nie mówi, skąd się znają.
+}}
+
+{{opracowanie
+**[[dante|Dante]].** Yi Sang często wraca w rozmowach z nim do czasu i pamięci: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
 }}
 
 {{opracowanie

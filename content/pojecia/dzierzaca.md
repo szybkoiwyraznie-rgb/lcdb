@@ -3,17 +3,30 @@ typ: pojecie
 slug: dzierzaca
 tytul: Dzierżąca
 rodzaj: inne
-frakcje: [n-corp]
-postacie: [don-quixote]
+frakcje: [n-corp, nagel-und-hammer]
+postacie: [don-quixote, kromer, sinclair, meursault, rodion, faust]
 tagi: [n-corp, wiara, canto-ii]
+watki: [inkwizycja-n-corp]
 utworzono: 2026-12-05
 ---
 
+## Opis
+
 {{opracowanie
-Postać ma w Świecie Lustrzanym twarz. W historii [[sredni-mlot-n-corp-rodion|Rodion]] prośbę o oczyszczenie rodzinnego miasta przyjmuje Dzierżąca, a archiwum przypisuje jej kwestię [[faust|Faust]]: „Proszę tak uczynić.” Młoty mówią o niej jak o żywej osobie, która słyszy i odpowiada — i której głos słychać także wtedy, gdy nikt nie mówi: „Głos Dzierżącej zawsze wywraca do góry nogami moje głupie myśli”. Kwestię Faust-Dzierżącej cytuje też karta [[nagel-und-hammer|Nagel und Hammer]] ([[faust|Faust]]).
+[[kromer|Kromer]] przedstawia się jako ta, która dzierży młot. [[guido-wytrwaly|Guido]] zwraca się do niej tym tytułem, gdy [[pozoga|prosi o wybaczenie]]. Na [[bezkresne-wzgorze-trupow|wzgórzu]] wystarczy, że Kromer zażąda uwagi, a Inkwizytorzy odpowiadają chórem: „Dzierżąca przemawia.”
 }}
 
-## Opis
+{{opracowanie
+[[ostatni-strzal|Według Guida]] Kromer widziała też [[sinclair|Sinclaira]] w roli tego, który dzierży. Ona sama opowiada o jednej z [[uraz-kromer|możliwych przyszłości]], w której wspólnie polują na heretyków. Sinclair nie zgadza się na tę rolę.
+}}
+
+## W Świecie Lustrzanym
+
+{{opracowanie
+W historii [[sredni-mlot-n-corp-rodion|Rodion]] tytuł nosi [[faust|Faust]]. Rodion prosi o zgodę na oczyszczenie rodzinnego miasta i słyszy: „Proszę tak uczynić.” To inna Dzierżąca niż ta, którą załoga spotkała w Calw.
+}}
+
+## Słowa na pergaminie
 
 {{opracowanie
 Postać wiary [[n-corp|Fanatyków N Corp.]], wokół której spina się ich doktryna oczyszczania. [[sredni-mlot-n-corp-don-quixote|Don Quixote]] czyta w pergaminnie „Rozdział 6, wiersz 18… „Ale z tobą postanowię przymierze moje”… Przymierze, które stanowi Dzierżąca… Hi, hi, hi!” i tłumaczy swoją służbę: „Zbyt wiele zła na tym świecie… Dzierżąca nie nadąży sama oczyścić go całego, przeto jej pomagam.” Sam pergamin to odpis z jej ręki: „W księdze nie mogłabym przecie wszędzie nosić przy sobie słów, które zostawiła Dzierżąca…?” — więc nosi przy sobie. Zło zaś „przebijamy gwoźdźmi, by Dzierżąca mogła się nim posłużyć jako narzędziem, co utoruje drogę sprawiedliwości…”

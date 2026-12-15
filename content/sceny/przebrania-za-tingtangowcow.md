@@ -15,6 +15,13 @@ pojecia: [zlote-galezie, moc-zyczen]
 sekcje_analizy:
   - "Dystrykt 10, Zaułki → Dystrykt 10, Zaułki"
 tagi: [zaulki, tingtang, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Opanowanie Saude widać także po zniszczeniu drugiego zapasu i przy stole gry."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Narrator zauważa z bliska, że choć Saude mówi dalej z łagodną miną, „co jakiś czas było widać, jak usilnie stara się zachować spokój, i można było pomyśleć, że ta łagodność to tylko gra”. Rozsypanie się pierwotnego planu w lombardzie zmusza ją do improwizowania z przebraniami po zbirach. Przeciw: mimo irytacji natychmiast przekuwa chaos wywołany przez Heathcliffa w spójny plan B i utrzymuje dyscyplinę zespołu lepiej niż otwarcie wściekły Effie.
 utworzono: 2026-12-02
 ---
 
@@ -90,6 +97,6 @@ W Zaułkach Dystryktu 10 „Gang Tingtang trzęsie całą tą okolicą” i z bo
 Podchwyciwszy ten pomysł, Heathcliff potrząsa nieprzytomnym [[tingtangowiec-zgrywajacy-twardziela|tingtangowcem]] i wyciąga z niego miejsce pobytu przywódcy: „Nasz szef… jest przy wieży z aut…”, co Effie kojarzy z pobliskim złomowiskiem. Gdy [[ishmael|Ishmael]] i [[outis|Outis]] kpią z porywczości Heathcliffa („Odpadek, któremu daleko do podstępów i kalkulacji. Za to blisko do niedorzeczności.”), [[saude|Saude]] z wysiloną łagodnością zamienia jego szarżę w plan B: „przebierzemy się wszyscy za tingtangowców”, żeby wejść grupą bez zwracania uwagi na najwyższe piętro i przy okazji podebrać gangowi trochę [[moc-zyczen|Mocy Życzeń]] ([[wieza-z-aut|Wieża z aut]]; [[lcc|LCC]]).
 }}
 
-{{model pewnosc=45 pytanie="Czy opanowanie Saude zaczyna pękać pod wpływem wybryków Grzeszników?"
-Narrator zauważa z bliska, że choć Saude mówi dalej z łagodną miną, „co jakiś czas było widać, jak usilnie stara się zachować spokój, i można było pomyśleć, że ta łagodność to tylko gra”. Rozsypanie się pierwotnego planu w lombardzie zmusza ją do improwizowania z przebraniami po zbirach. Przeciw: mimo irytacji natychmiast przekuwa chaos wywołany przez Heathcliffa w spójny plan B i utrzymuje dyscyplinę zespołu lepiej niż otwarcie wściekły Effie.
+{{opracowanie
+Dante widzi wysiłek, z jakim Saude utrzymuje łagodny wyraz twarzy. Tu jeszcze potrafi zaproponować inne przebranie. Przy [[roztrzaskana-ruletka|ruletce]] krzyknie i zasłoni usta. Nie trzeba rozstrzygać, czy uprzejmość od początku była grą, żeby dostrzec, ile coraz bardziej ją kosztuje.
 }}

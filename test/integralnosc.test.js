@@ -9,12 +9,15 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
+import { wczytajStrony, wczytajZapisy } from '../tools/content-loader.mjs';
 import { zbudujDane } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
 import { hrefDlaSlug, hrefListy, hrefPodrozy } from '../src/lcdb/links.js';
 import { rozdzialyPostaci } from '../src/lcdb/render-podroz.js';
-import { TYPY_STRON } from '../src/lcdb/registry.js';
+import { powiazaniaStrony } from '../src/lcdb/data.js';
+import { kolumnaBocznaEncji } from '../src/lcdb/render-encja.js';
+import { TYPY_STRON, nazwaPrzypisania, odsylaczeStrony } from '../src/lcdb/registry.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -36,6 +39,28 @@ test('zbudujDane przechodzi bez ani jednego naruszenia niezmienników kroniki', 
   assert.ok(Object.keys(dane.strony).length >= TYPY_STRON.length, `kronika ma reprezentację wszystkich ${TYPY_STRON.length} typów stron`);
   for (const typ of TYPY_STRON) {
     assert.ok(dane.statystyki[typ] >= 1, `każdy dział ma co najmniej jedną kartę (brak dla: ${typ})`);
+  }
+});
+
+test('powiązania odpowiadają grafowi w obu kierunkach, bez kolizji z tagiem i rodzajem', () => {
+  const { dane } = przygotujPelneDane();
+  const oczekiwane = new Map(Object.keys(dane.strony).map((slug) => [slug, new Set()]));
+  for (const s of Object.values(dane.strony)) {
+    for (const cel of odsylaczeStrony(s)) {
+      oczekiwane.get(s.slug).add(cel);
+      oczekiwane.get(cel).add(s.slug);
+    }
+  }
+  for (const [slug, cele] of oczekiwane) {
+    const grupy = powiazaniaStrony(slug);
+    const widoczne = Object.values(grupy).flat().map((s) => s.slug);
+    assert.deepEqual(widoczne.sort(), [...cele].sort(), slug);
+    if (grupy.ego.length) {
+      const html = kolumnaBocznaEncji(dane.strony[slug], '');
+      for (const ego of grupy.ego) {
+        assert.ok(html.includes(`href="${hrefDlaSlug(ego.slug, 'ego')}"`), `${slug} → ${ego.slug}`);
+      }
+    }
   }
 });
 
@@ -87,6 +112,18 @@ test('wszystkie trasy i wszystkie kotwice wewnętrzne rozwiązują się do istni
         );
       }
     }
+  }
+});
+
+test('Tożsamości zachowują przypisanie z katalogu z uwzględnieniem spolszczeń', () => {
+  const zapisy = wczytajZapisy({ root: ROOT });
+  for (const t of wczytajStrony({ root: ROOT })) {
+    if (t.typ !== 'tozsamosc') continue;
+    const zapis = zapisy.get(t.zapis) ?? '';
+    // Starsze zestawienia zbiorcze nie mają osobnego wiersza pod nagłówkiem pliku.
+    const nazwa = zapis.match(/^### [^\n]+\r?\n(Standard|Season [^\r\n]+|Walpurgisnacht [^\r\n]+)\r?\n/)?.[1];
+    if (t.slug === 'fikser-warsztatu-rozany-klucz-meursault') assert.equal(nazwa, 'Season 2: Reminiscence');
+    if (nazwa) assert.equal(t.przypisanie, nazwaPrzypisania(nazwa), t.slug);
   }
 });
 

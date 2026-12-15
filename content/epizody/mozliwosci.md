@@ -11,9 +11,22 @@ postacie: [dante, vergilius, faust, charon, ishmael, rodion, yi-sang, outis, gre
 frakcje: [szczury]
 miejsca: [mephistopheles, ciemny-las]
 watki: [czego-laknie-mephistopheles, kim-jest-vergilius, skarb-u-kresu-piekla, kim-sa-przybysze-z-autobusu]
-konteksty: [statek-tezeusza, lustro-yi-sanga, boska-komedia]
+konteksty: [statek-tezeusza, lustro-yi-sanga, boska-komedia, ksiega-rodzaju]
 pojecia: [lustro, tozsamosci, kontrakt-z-dantem]
 tagi: [lustro, tozsamosc, przewodnik, pieklo]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń odjazdu"
+    zmiana: "W 206 wraca obraz gałęzi. Oddzielono nawiązanie do Rdz 2–3 od pytania, kto śpiewa."
+    poprzednio: |
+      „Zakazany owoc” to obraz z Księgi Rodzaju: owoc z drzewa poznania dobra i zła, którego zjedzenie wygnało pierwszych ludzi z raju.
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń odjazdu"
+    zmiana: "W odróżnieniu od pieśni końcowej tu zmienia się liczba mówiących. Wskrzeszanie nie jest w autobusie wzajemne."
+    pewnosc_poprzedniego: 55
+    pewnosc: 55
+    poprzednio: |
+      Śpiewający mówi o swoim grzechu, który usprawiedliwiają „sprawiedliwość w moim wnętrzu” i „honor, który mnie broni”, o piekle, „które sami zbudowaliśmy”, i o tym, że żyją „w tym piekle wskrzeszając się nawzajem” — „w każdej pętli, w której umieramy”. Pasuje to do dwanaściorga Grzeszników, którzy giną i wracają do życia w drodze do Piekła. Liczba pojedyncza miesza się jednak z mnogą, a wersy o kradzieży z gałęzi czy o drodze w przeszłość („Drogą prowadzącą w przeszłość”) nie odpowiadają niczemu, co dotąd pokazano.
 utworzono: 2026-11-28
 ---
 
@@ -81,10 +94,10 @@ Wraz z Etapem 0-4 opowieść przynosi tekst piosenki. Nie śpiewa jej żadna pos
 Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Połknęliśmy czas / Cofajmy” przywodzi na myśl zegar, który Dante „cofa”, by przywrócić Grzeszników do życia. „W każdej pętli, w której umieramy” i „W tym piekle wskrzeszając się nawzajem” przypominają śmierci i powroty z pierwszej walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]). Pytanie „Czemu nikt nie może poczuć mojego bólu?” pada w opowieści, w której ból towarzyszy każdemu ożywieniu. Wers „I stałeś się tym „mną”, którym tak gardziłeś” wraca do pytania Rodion, czy po zapożyczeniu Tożsamości „ja to już nie będę ja”.
 }}
 
-{{model pewnosc=55 pytanie="Czy piosenka mówi głosem Grzeszników?"
-Śpiewający mówi o swoim grzechu, który usprawiedliwiają „sprawiedliwość w moim wnętrzu” i „honor, który mnie broni”, o piekle, „które sami zbudowaliśmy”, i o tym, że żyją „w tym piekle wskrzeszając się nawzajem” — „w każdej pętli, w której umieramy”. Pasuje to do dwanaściorga Grzeszników, którzy giną i wracają do życia w drodze do Piekła. Liczba pojedyncza miesza się jednak z mnogą, a wersy o kradzieży z gałęzi czy o drodze w przeszłość („Drogą prowadzącą w przeszłość”) nie odpowiadają niczemu, co dotąd pokazano.
+{{model pewnosc=55 pytanie="Czy w pieśni odjazdu Grzesznicy mówią o wspólnym umieraniu?"
+Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe jeden głos zaczyna mówić za wielu. Pasuje to do podróży [[grzesznicy|Grzeszników]], zwłaszcza gdy mowa o wspólnym umieraniu. Ale w pieśni wskrzeszają się nawzajem, a w autobusie to [[dante|Dante]] cofa zegar.
 }}
 
 {{model
-„Zakazany owoc” to obraz z Księgi Rodzaju: owoc z drzewa poznania dobra i zła, którego zjedzenie wygnało pierwszych ludzi z raju.
+„Z wyciągniętej gałęzi ukradłem coś”. Dwa wersy dalej dowiadujemy się, co z niej zniknęło. Zakaz przypomina [[ksiega-rodzaju|ogród z Księgi Rodzaju]], gałąź wraca w nazwie [[galaz-drzewa-poznania|E.G.O Sinclaira]]. Nie wiadomo, kto w pieśni mówi „ukradłem”.
 }}

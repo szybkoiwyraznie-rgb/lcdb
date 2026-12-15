@@ -13,6 +13,21 @@ pojecia: [kontrakt-z-dantem, tozsamosci, skrzydla, zlote-galezie]
 konteksty: [statek-tezeusza, zbrodnia-i-kara]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Inkwizytorzy kwestionują zdolność płaczu i chcą sprawdzić pochodzenie gruczołów."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] reaguje inaczej niż ktokolwiek inny w wyprawie. Gdy Inkwizytorzy chcą wyłupić oko torturowanej protezie, żeby sprawdzić, czy potrafi płakać, przerywa to jednym „…Hop-siup!”, a potem wzrusza ramionami: „No co? Też chciałam raz się wykazać”. Scena nie komentuje tego ani słowem, a Rodion nie tłumaczy się z niczego — ani przed sobą, ani przed [[dante|Dantem]] ([[nagel-und-hammer|Nagel und Hammer]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Słowa pocieszenia padają w trakcie opowieści o domu, a nie bezpośrednio po groźbie."
+    poprzednio: |
+      W [[pozoga-2|Pożodze 2]] to Rodion zostaje przy Sinclairze, gdy reszta nie wie, co zrobić. „Tylko Rodion w milczeniu poklepywała go po plecach”, a kiedy chłopiec mówi „Ja… wszystkich… pozabijam…”, ona odpowiada: „Dobra, Młody. Wystarczy, już dobrze…”. Nie ma tu ani jednego zdania o tym, co czuje — tylko gest i krótka reprymenda, która brzmi jak coś, co mówiła już wiele razy ([[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Rodion pokazuje róg naklejki. Pusty nadgarstek i blef nie oznaczają, że nigdy jej nie miała."
+    poprzednio: |
+      Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.” Na zejście niżej kwituje z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -144,11 +159,11 @@ Wysyła drużynę na najwyższe piętro z „pokerową twarzą”: „Tak napraw
 }}
 
 {{opracowanie
-Nigdy nie miała naklejki: podpuściła [[szef-ekipy-tieqiu|Szefa Ekipy Tieqiu]], bo ten najbardziej uwał na szefa gangu Tingtang z „maszyną do wydobywania Moc Życzeń” — „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” — a naklejki życzeń to „zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie: „Ja od zawsze wierzyłam w siebie.” ([[kawalek-papieru|Kawałek papieru]]; [[moc-zyczen|Moc Życzeń]]). O [[sonya|Sonyi]]: „…To przyjaciel z rodzinnych stron.”, „Spotkania po latach zawsze tak wyglądają.” ([[przeszlosc-rodion|Przeszłość Rodion]]). W kopalni żartuje o pogrzebie „na takiej kupie forsy”, wypycha [[gregor|Gregora]] „w pierwszą linię” i tłumaczy, że dłużnicy „całe życie, jak wszy, albo żerowali na innych, albo inni żerowali na nich.” Na zejście niżej kwituje z obojętną miną: „Przypadek i tyle.” ([[przypadek-i-tyle|Przypadek i tyle]]).
+W [[kawalek-papieru|windzie]] Rodion przyznaje, że rozmyślnie zwróciła uwagę przeciwnika na nadgarstek. Wcześniej pokazała załodze róg naklejki. Teraz już wie, że i swoich przekonała. Yi Sang pyta, jak zdobyć taką wiarę w siebie. Radzi mu nie słuchać innych. A gdy Gregor pyta o Sonyę, zamiast odpowiedzieć szerzej, przypomina mu spotkanie z własnymi towarzyszami broni.
 }}
 
 {{opracowanie
-Finał Canto II należy do niej: przed [[lodowy-zamek|lodowym zamkiem]] czeka konfesjonał — „powstał dla ciebie z rezonansu Złotej Gałęzi… by grzesznik okazał skruchę” — i Rodion wyznaje wszystko: siekierę, gęś znoszącą złote jaja, staruchę, która „całe życie tylko łupiła sąsiadów”, [[srodkowy-palec|Środkowy Palec]], który „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, i sąsiadów, którzy „skończyli jako trupy ułożone w wieże” ([[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). [[sonya|Sonya]] proponuje jej świat bez głodu, a na odmowę — „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” — mówi jej, że „nie ma Znaku”, widzącego go „u kilku twoich przyjaciół” ([[znak|Znak]]). W [[wnetrze-lodowego-zamku|wnętrzu zamku]] ucieka z drużyną przed tym, co wstaje z lodu; na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] wyjmuje „kolorowe żetony z kasyna” — „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — dostaje „wybór knajpy w Dystrykcie 10”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju, ale zaraz skrywa je pod błazenadą”. O niej samej [[hermann|Hermann]] powie: „…a to taka sama marzycielka jak ty, co?” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
+Finał Canto II należy do niej: przed [[lodowy-zamek|lodowym zamkiem]] czeka konfesjonał — „powstał dla ciebie z rezonansu Złotej Gałęzi… by grzesznik okazał skruchę” — i [[wyznanie-rodion|Rodion wyznaje wszystko]]: siekierę, gęś znoszącą złote jaja, staruchę, która „całe życie tylko łupiła sąsiadów”, [[srodkowy-palec|Środkowy Palec]], który „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, i sąsiadów, którzy „skończyli jako trupy ułożone w wieże” ([[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). [[sonya|Sonya]] proponuje jej świat bez głodu, a na odmowę — „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” — mówi jej, że „nie ma Znaku”, widzącego go „u kilku twoich przyjaciół” ([[znak|Znak]]). W [[wnetrze-lodowego-zamku|wnętrzu zamku]] ucieka z drużyną przed tym, co wstaje z lodu; na [[na-pokladzie-mephistophelesa|pokładzie Mephistophelesa]] wyjmuje „kolorowe żetony z kasyna” — „Zgarnęłam je migiem, kiedy nasz szanowny Kierownik rozbił bank.” — dostaje „wybór knajpy w Dystrykcie 10”, a „za szerokim uśmiechem jej spojrzenie drżało od jakiegoś głębokiego niepokoju, ale zaraz skrywa je pod błazenadą”. O niej samej [[hermann|Hermann]] powie: „…a to taka sama marzycielka jak ty, co?” ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]).
 
 Na konfesjonał odpowiada nie tylko skruchą, ale i warunkiem: „Sama nie wiem czemu… Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie. Zostanę tu, dopóki nie znajdę odpowiedzi, kiedy wolno mi będzie się ogrzać.” — i to zdanie łączy ją z zamkiem, który „od chwili, gdy postawiłaś tu stopę” skuł się lodem. Zauważa też, co [[sonya|Sonya]] wiedział wcześniej: „Ty od początku wiedziałeś, że puszczą mi nerwy i sama pójdę to załatwić, co?” Odpowiedź, której nie dostaje od Sonyi, dostaje od [[vergilius|Vergiliusa]]: „Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…”.
 }}
@@ -167,8 +182,67 @@ Zna porządek [[gniazda|Gniazd]] z własnej strony szyby. Na punkcie kontrolnym 
 
 {{opracowanie
 W etapie 3-6 komentuje bezsensowną walkę jednym zdaniem, które zna z Zaułków: „Nie myślałam tylko, że ten bezsens będzie widać tak na bieżąco~” Jej własna Tożsamość z Lustra idzie tymczasem w przeciwną stronę — [[sredni-mlot-n-corp-rodion|Średni Młot N Corp.]] to Rodion, która w [[dzierzaca|Dzierżącej]] znalazła ukojenie, a w ludziach z Zaułków heretyków do oczyszczenia ([[pociski-hp|Pociski HP]]; [[tozsamosci|Tożsamości]]).
+}}
+
+{{opracowanie
+W [[pozoga-2|Calw]] Rodion najpierw pyta, czy nie rozdzielić Don i [[sinclair|Sinclaira]]. Kiedy chłopiec opowiada o Młotach w rodzinnym miasteczku, próbuje mu przerwać. Sinclair mówi dalej, o tym, co ma nadzieję zobaczyć po przebudzeniu. Rodion już nic nie mówi. Poklepuje go po plecach.
+}}
+
+{{opracowanie
+W [[filia-k-02|filii]] Inkwizytorzy zarzucają więźniowi, że nie uronił ani łzy. Kiedy zapewnia, że umie płakać, chcą sprawdzić, czy ma żywe gruczoły łzowe. Rodion przerywa im, zanim zdążą to zrobić. „No co? Też chciałam raz się wykazać.”
+}}
+
+### Intervallo I
+
+{{opracowanie
+Rozpoznaje drogi olej po zapachu, a dożywotni karnet sprawdza dwoma pytaniami. Czy dadzą bez ograniczeń? Czy także na wynos? Potem, gdy Don Quixote z pełnymi ustami upomina się o bezpieczeństwo ludzi, Rodion ściera jej sos z twarzy. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Chwilę po tym, jak Faust mówi o burzeniu muru wokół serca, proponuje Gregorowi postawienie muru między nimi. Staje po stronie Ryōshū i z zapałem wypytuje Ishmael, komu powierzyłaby gotowanie. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Danie Sinclaira wydaje jej się mdłe. Woli słodsze, więc młody kucharz zaczyna gorączkowo szukać cukru ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Sama zgłasza się do oceny, gdy Outis kończy oględziny dłoni Ishmael. Zamiast uwag o diecie słyszy, że za głośno krzyczy ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Podczas gdy Sinclair pyta o drogę, ją wciąż interesuje sam kurczak. Chce wiedzieć, co Outis zrobiła inaczej. Zamiast odpowiedzi słyszy rozkaz ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Miała już o tej porze obgryzać udka. Po otwarciu pudełka nie traci jeszcze nadziei. Może coś znajdzie w brzuchu maskotki? ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Prosi Heathcliffa, żeby się uspokoił przed wejściem do pokoju. Kiedy za jego drzwiami grzmi, ona nie może spać ([[grzmoty-za-sciana|Grzmoty za ścianą]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Dopytuje, co mają zrobić, gdyby nie dało się usunąć przeszkody. Słyszy odpowiedź o obracaniu zegara do skutku. Sama wyręcza przewodnika i każe wszystkim wysiadać ([[wszyscy-wysiadac|Wszyscy wysiadać]]).
+}}
+
+{{opracowanie
+Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, że spróbuje przedstawić sprawę jako obronę, by Rodion uznała ją za najlepszą ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
 
 ## Relacje
+
+{{opracowanie
+**[[sonya|Sonya]].** Przy stole potrafi go pokonać. Trudniej wydobyć z niego odpowiedź. Kiedy [[wyznanie-rodion|pyta, czy przewidział]], że sama chwyci za siekierę, Sonya milczy, a potem mówi o Znaku. Jej wystarcza wspomnienie innego stołu, zawalonego książkami. Przy nim też mówił o lepszym świecie, a sąsiedzi nadal głodowali.
+}}
+
+{{opracowanie
+**[[gregor|Gregor]].** „Greg, za blisko się ze sobą trzymaliśmy. Dzisiaj postawmy między nami mur.” Tym murem jest [[dwie-druzyny|wybór kucharza]]. Rodion już się opowiedziała za Ryōshū i próbuje jeszcze przeciągnąć na jej stronę Ishmael. W [[smrod-z-podziemi|filii]] trudniej jej było wyczuć granicę żartu. Słyszała, że Gregor nie chce oglądać martwego robaka, a i tak mu go pokazała.
+}}
 
 {{opracowanie
 **[[sinclair|Sinclair]].** Woła na niego „młody”.
@@ -193,13 +267,5 @@ Rodion to imię Rodiona Romanowicza Raskolnikowa, bohatera *Zbrodni i kary* Fiod
 }}
 
 {{model
-Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem. Konfesjonał dopowiada resztę: siekiera i lichwiarka, pytanie „W końcu ktoś musiał to zrobić. Nie?” i wieża trupów jako cena zbrodni — pierwowzór przestał być tylko imieniem, biedą i myślą o pieniądzach ([[lodowy-zamek|Lodowy zamek]]).
-}}
-
-{{opracowanie
-W [[pozoga-2|Pożodze 2]] to Rodion zostaje przy Sinclairze, gdy reszta nie wie, co zrobić. „Tylko Rodion w milczeniu poklepywała go po plecach”, a kiedy chłopiec mówi „Ja… wszystkich… pozabijam…”, ona odpowiada: „Dobra, Młody. Wystarczy, już dobrze…”. Nie ma tu ani jednego zdania o tym, co czuje — tylko gest i krótka reprymenda, która brzmi jak coś, co mówiła już wiele razy ([[sinclair|Sinclair]]).
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] reaguje inaczej niż ktokolwiek inny w wyprawie. Gdy Inkwizytorzy chcą wyłupić oko torturowanej protezie, żeby sprawdzić, czy potrafi płakać, przerywa to jednym „…Hop-siup!”, a potem wzrusza ramionami: „No co? Też chciałam raz się wykazać”. Scena nie komentuje tego ani słowem, a Rodion nie tłumaczy się z niczego — ani przed sobą, ani przed [[dante|Dantem]] ([[nagel-und-hammer|Nagel und Hammer]]).
+Rodion prosi Dantego, by mówił do niej Rodia, czyli tak, jak do bohatera Dostojewskiego mówi matka. Bieda, z której wyrosła w Zaułkach, i myśl o pieniądzach też łączą ją z pierwowzorem. Konfesjonał dopowiada resztę: siekiera i lichwiarka, pytanie „W końcu ktoś musiał to zrobić. Nie?” i wieża trupów jako cena zbrodni — pierwowzór przestał być tylko imieniem, biedą i myślą o pieniądzach ([[wyznanie-rodion|Wyznanie Rodion]]).
 }}

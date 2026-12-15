@@ -5,7 +5,7 @@ tytul: Kawałek papieru
 epizod: filia-j-03
 numer_sceny: "2-19"
 kolejnosc: 58
-streszczenie: "Winda omija szczątki Szefa Ekipy Tieqiu i zjeżdża do kopalni pod kasynem. Saude zasypuje Rodion pytaniami — ta wyjawia, że nigdy nie miała naklejki życzeń: podpuściła protezowego szefa, a „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy”. W kopalni poziomu -1 strażnicy pilnują skarbca, za kratami piszczą Peccatula, a Gregor prowadzi negocjacje z Dłużnikiem-zakładnikiem liczącym dług w ahnach."
+streszczenie: "W windzie Rodion wyjaśnia, jak podpuściła Szefa Ekipy Tieqiu. W kopalni zwycięzcy nie mają czym potwierdzić tożsamości. Gregor próbuje przekonać do buntu dłużnika, który nie może zgubić rachuby uderzeń."
 zapis: rozgrywka/zapisy/2026-12-05-097-canto-ii-niekochajaca-etap-2-19.md
 postacie: [dante, rodion, saude, meursault, effie, yi-sang, sinclair, faust, ishmael, gregor, hong-lu, ryoshu, outis, heathcliff, dluznik-zakladnik]
 dzielnice: [dystrykt-10]
@@ -15,6 +15,17 @@ watki: [skarb-u-kresu-piekla, przeszlosc-rodion]
 sekcje_analizy:
   - "Kawałek papieru → Kawałek papieru"
 tagi: [kasyno, j-corp, canto-ii, rodion]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Winda daje dostęp, lecz nie zapewnia uznania za właściciela. Hong Lu nie nazywa wszystkich okaleczonych strażnikami."
+    poprzednio: |
+      W kopalni poziomu -1 „Prawo własności co prawda zdobyliśmy, ale… dla nich, ściśle biorąc, jesteśmy intruzami” ([[saude|Saude]]); za kratami Faust poznaje „To Peccatula.” ([[peccatulum-irae|Peccatulum Irae]]), a [[hong-lu|Hong Lu]] dopowiada o poodgryzanych palcach strażników. Gregor, wypchnięty przez Rodion „w pierwszą linię”, prowadzi negocjacje z [[dluznik-zakladnik|Dłużnikiem-zakładnikiem]], który liczy czterdzieści siedem milionów ahnów — „każde uderzenie kilofem to jeden ahn”; jego „propaganda” ([[meursault|Meursault]]: „Niestety nie chwyciła.”) kończy się tak, że strażnicy otwierają na oścież zamknięte klatki ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rodion pokazuje róg naklejki. Pusty nadgarstek i blef nie oznaczają, że nigdy jej nie miała."
+    poprzednio: |
+      Winda zjeżdża „w miarę możności nie deptając żałosnych szczątków” protezowego szefa ([[szef-ekipy-tieqiu|Szef Ekipy Tieqiu]]) — Rodion, która w filii pierwsza zrzędziła na robacze szczątki, tym razem „bez słowa nacisnęła guzik do podziemi” ([[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]]). Tu Saude dostaje odpowiedzi, o które pytała: [[rodion|Rodion]] nigdy nie miała naklejki. [[szef-ekipy-tieqiu|Szef Tieqiu]] „od początku najbardziej uwał na szefa gangu Tingtang”, bo ten ma „maszynę do wydobywania Moc Życzeń” — wystarczyło go podpuścić ([[gang-tingtang|gang Tingtang]]; [[moc-zyczen|Moc Życzeń]]). „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” I teza, która wywraca kult naklejek: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” [[saude|Saude]] drze się o „oficjalną technologię, której działanie zostało szeroko udowodnione”, a [[yi-sang|Yi Sang]] prosi o przepis na wiarę — dostaje go: „Nikt nie jest lepszy ode mnie, więc cokolwiek kto gada, to psie szczekanie!”. [[dante|Dante]]: „Rodia… chyba nie traktujesz tak wszystkiego, co ja mówię?”
 utworzono: 2026-12-05
 ---
 
@@ -152,7 +163,11 @@ Inaczej przecież nie otworzyliby na oścież zamkniętych klatek.
 {{opracowanie
 ### Kawałek papieru
 
-Winda zjeżdża „w miarę możności nie deptając żałosnych szczątków” protezowego szefa ([[szef-ekipy-tieqiu|Szef Ekipy Tieqiu]]) — Rodion, która w filii pierwsza zrzędziła na robacze szczątki, tym razem „bez słowa nacisnęła guzik do podziemi” ([[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]]). Tu Saude dostaje odpowiedzi, o które pytała: [[rodion|Rodion]] nigdy nie miała naklejki. [[szef-ekipy-tieqiu|Szef Tieqiu]] „od początku najbardziej uwał na szefa gangu Tingtang”, bo ten ma „maszynę do wydobywania Moc Życzeń” — wystarczyło go podpuścić ([[gang-tingtang|gang Tingtang]]; [[moc-zyczen|Moc Życzeń]]). „W hazardzie wszystko rozstrzyga tupet. Hi, hi.” I teza, która wywraca kult naklejek: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” [[saude|Saude]] drze się o „oficjalną technologię, której działanie zostało szeroko udowodnione”, a [[yi-sang|Yi Sang]] prosi o przepis na wiarę — dostaje go: „Nikt nie jest lepszy ode mnie, więc cokolwiek kto gada, to psie szczekanie!”. [[dante|Dante]]: „Rodia… chyba nie traktujesz tak wszystkiego, co ja mówię?”
+Na [[rola-szefa|najwyższym piętrze]] Rodion pokazała róg naklejki. Przy stole wystarczyło, że dotknęła nadgarstka. [[szef-ekipy-tieqiu|Szef Tieqiu]] znał wyposażenie gangu Tingtang i sam dopowiedział sobie resztę. Właśnie o to chodziło. Meursault zauważa, że z protezy całego ciała nie da się odczytać wyrazu twarzy. Rodion nie musiała jej czytać. Wiedziała, czego się po niej spodziewał.
 
-W kopalni poziomu -1 „Prawo własności co prawda zdobyliśmy, ale… dla nich, ściśle biorąc, jesteśmy intruzami” ([[saude|Saude]]); za kratami Faust poznaje „To Peccatula.” ([[peccatulum-irae|Peccatulum Irae]]), a [[hong-lu|Hong Lu]] dopowiada o poodgryzanych palcach strażników. Gregor, wypchnięty przez Rodion „w pierwszą linię”, prowadzi negocjacje z [[dluznik-zakladnik|Dłużnikiem-zakładnikiem]], który liczy czterdzieści siedem milionów ahnów — „każde uderzenie kilofem to jeden ahn”; jego „propaganda” ([[meursault|Meursault]]: „Niestety nie chwyciła.”) kończy się tak, że strażnicy otwierają na oścież zamknięte klatki ([[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+[[saude|Saude]] odróżnia prawo własności od możliwości potwierdzenia, kim się jest. To tu wychodzi na jaw koszt przebrania. Przy wejściu wystarczały koszule, przy stole Aida uznała pełnomocniczkę, ale przed [[kopalnia-pod-kasynem-poziom-1|skarbcem]] zwycięzcy muszą się skradać. [[plan-na-lyzeczce|Fałszywe dokumenty]] przygotowano do innego planu.
+}}
+
+{{opracowanie
+W roli żołnierza na [[wojna-sie-skonczyla|plakacie]] Gregor wyglądał na pewnego siebie bez żadnego wysiłku z własnej strony. Wypchnięty na czoło przez Rodion, próbuje teraz porwać tłum i nie przekonuje nawet jednego [[dluznik-zakladnik|dłużnika]]. Woła o wspólny opór. Tamten liczy, ile jeszcze musi pracować, żeby wrócić do rodziny. Każde pytanie Gregora grozi mu utratą rachuby.
 }}

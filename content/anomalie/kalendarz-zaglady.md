@@ -8,6 +8,14 @@ miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
 pojecia: [anomalie]
 tagi: [anomalie, l-corp, ofiara]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nazwa"
+    zmiana: "Na drugim piętrze żądanie ofiary powraca w spotkaniach. Nazwy Anomalii nie ma w relacji Yuri."
+    pewnosc_poprzedniego: 55
+    pewnosc: 70
+    poprzednio: |
+      Przy postaci z głową posągu [[yuri|Yuri]] mówi, że protokół niektórych Anomalii nakazywał „regularnie wyznaczać i składać ofiarę”. Zasypani pracownicy losowali ofiarę spośród siebie, a postać zapraszała: „Twoja… kolej… losować…” ([[twoja-kolej-losowac|Twoja kolej losować]]). Kalendarz odmierza dni, a regularne ofiary to ofiary w wyznaczone dni. Ta Anomalia domaga się podarunków i krwi, a jej gliniane lalki żądają ofiary. Opowieść nie mówi jednak, której Anomalii składano ofiary ani czy był to właśnie Kalendarz Zagłady.
 utworzono: 2026-12-01
 ---
 
@@ -39,8 +47,8 @@ Grzesznicy walczą z nim raz, na drugim piętrze Filii D-02. Obok niego walczą 
 
 ## Nazwa
 
-{{model pewnosc=55 pytanie="Czy Kalendarz Zagłady to Anomalia, której zasypani pracownicy składali ofiary?"
-Przy postaci z głową posągu [[yuri|Yuri]] mówi, że protokół niektórych Anomalii nakazywał „regularnie wyznaczać i składać ofiarę”. Zasypani pracownicy losowali ofiarę spośród siebie, a postać zapraszała: „Twoja… kolej… losować…” ([[twoja-kolej-losowac|Twoja kolej losować]]). Kalendarz odmierza dni, a regularne ofiary to ofiary w wyznaczone dni. Ta Anomalia domaga się podarunków i krwi, a jej gliniane lalki żądają ofiary. Opowieść nie mówi jednak, której Anomalii składano ofiary ani czy był to właśnie Kalendarz Zagłady.
+{{model pewnosc=70 pytanie="Czy Kalendarz Zagłady to Anomalia, której zasypani pracownicy składali ofiary?"
+Na tym samym piętrze, na którym [[twoja-kolej-losowac|postać z identyfikatorem Alex]] zaprasza do losowania, Grzesznicy słyszą w aneksie kuchennym głosy domagające się ofiary. Dalej spotykają Kalendarz i Gliniane Lalki. Miejsce i żądanie pasują do opowieści Yuri lepiej niż sam kształt posągu. Nie znamy jednak przydziału Alex ani treści protokołu dla tej izolatki.
 }}
 
 {{model

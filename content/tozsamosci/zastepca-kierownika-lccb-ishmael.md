@@ -9,17 +9,35 @@ przypisanie: "Season 1: Orientation"
 zapis: rozgrywka/zapisy/2026-12-07-125-zastepca-kierownika-lccb-ishmael-tozsamosc.md
 streszczenie: "Tożsamość Ishmael — Zastępca kierownika LCCB: dowódczyni oddziału LCCB, która wchodzi do strefy operacyjnej z tarczą, gdy innym kończy się amunicja — „Tu Ishmael, dołączam w strefie operacyjnej BA21”. Ciosy nazywają służbę: Odtrącenie, Pociski wstrząsowe i Obezwładnienie, obrona to Garda; zdolności Wypatrzenie słabości i Zgodnie z instrukcją."
 pojecia: [tozsamosci]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Historia: Zastępca kierownika LCCB"
+    zmiana: Lustrzana służba nie potwierdza wcześniejszego zatrudnienia Grzesznicy.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Historia pokazuje ją po stronie LCC — oddziału, który w kronice występuje dopiero w Canto II, jako jednostka dołączona do operacji w kasynie. Ishmael z autobusu nie mówi o tej służbie ani razu, a jej akta wspominają tylko „niedorzeczną żeglugę po dalekiej i ogromnej wodzie”. Najpewniej więc to wersja z [[tozsamosci|Lustra]]: ta sama osoba, inna droga. Opowieść nie rozstrzyga, czy w tej wersji zdążyła zostać Grzesznicą ([[lcc|LCC]]).
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: W historii Rodion pracownicy LCCB mówią o załodze autobusu jako o osobnej grupie.
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Kwestia „Pozyskanie Tożsamości” brzmi jak meldunek: „Tu Ishmael. W czym mogę pomóc?” — a cała historia Tożsamości pokazuje ją w akcji, nie w zwierzeniu. Tożsamości ze Światów Lustrzanych pokazują wersje, których w tej opowieści mogło nie być, więc służba w LCCB jest raczej losem z lustra niż wspomnieniem. Ranga „zastępcy kierownika” i zwrot do Kierownika w kwestiach pasują jednak do kogoś, kto naprawdę dowodził ludźmi ([[tozsamosci|Tożsamości]]; [[lcc|LCC]]).
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: W historii Rodion pracownicy LCCB mówią o załodze autobusu jako o osobnej grupie.
+    poprzednio: |
+      Kolejna [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] przenosi ją do czasów sprzed [[limbus-company|Limbus Company]]: jest Zastępcą kierownika LCCB, czyli prowadzi w boju oddział, który w kronice znamy jako [[lcc|LCC]]. Ciosy trzymają się służby: Odtrącenie, Pociski wstrząsowe i Obezwładnienie, a zasłoną jest Garda. Zdolność, która działa sama, nosi nazwę Wypatrzenie słabości — Ishmael widzi, gdzie przeciwnik ustępuje, i tam uderza; wsparcie Zgodnie z instrukcją wzmacnia tego z sojuszników, kto idzie najwolniej, więc dowódczyni pilnuje końca kolumny. Imię Tożsamości mówi o niej tyle samo co nazwy: zastępca, czyli ta, która przejmuje odpowiedzialność, gdy kierownika nie ma ([[ishmael|Ishmael]]; [[lcb-grzesznik-ishmael|LCB Grzesznik]]).
 utworzono: 2026-12-07
 ---
 
 ## Opis
 
 {{opracowanie
-Kolejna [[tozsamosci|Tożsamość]] [[ishmael|Ishmael]] przenosi ją do czasów sprzed [[limbus-company|Limbus Company]]: jest Zastępcą kierownika LCCB, czyli prowadzi w boju oddział, który w kronice znamy jako [[lcc|LCC]]. Ciosy trzymają się służby: Odtrącenie, Pociski wstrząsowe i Obezwładnienie, a zasłoną jest Garda. Zdolność, która działa sama, nosi nazwę Wypatrzenie słabości — Ishmael widzi, gdzie przeciwnik ustępuje, i tam uderza; wsparcie Zgodnie z instrukcją wzmacnia tego z sojuszników, kto idzie najwolniej, więc dowódczyni pilnuje końca kolumny. Imię Tożsamości mówi o niej tyle samo co nazwy: zastępca, czyli ta, która przejmuje odpowiedzialność, gdy kierownika nie ma ([[ishmael|Ishmael]]; [[lcb-grzesznik-ishmael|LCB Grzesznik]]).
+W tej [[tozsamosci|Tożsamości]] Ishmael pracuje dla [[limbus-company|Limbus Company]] w zespole Before [[lcc|Działu Sprzątania]]. Kiedy oddziałowi kończy się amunicja, sama staje przed ludźmi z tarczą. Jej ciosy to Odtrącenie, Pociski wstrząsowe i Obezwładnienie. Osłania się Gardą. Wypatrzenie słabości pozwala jej uderzyć tam, gdzie przeciwnik ustępuje, a Zgodnie z instrukcją wzmacnia najwolniejszego z towarzyszy.
 }}
 
-{{model pewnosc=70 pytanie="Czy Ishmael naprawdę służyła w LCCB przed Limbus Company?"
-Kwestia „Pozyskanie Tożsamości” brzmi jak meldunek: „Tu Ishmael. W czym mogę pomóc?” — a cała historia Tożsamości pokazuje ją w akcji, nie w zwierzeniu. Tożsamości ze Światów Lustrzanych pokazują wersje, których w tej opowieści mogło nie być, więc służba w LCCB jest raczej losem z lustra niż wspomnieniem. Ranga „zastępcy kierownika” i zwrot do Kierownika w kwestiach pasują jednak do kogoś, kto naprawdę dowodził ludźmi ([[tozsamosci|Tożsamości]]; [[lcc|LCC]]).
+{{opracowanie
+Zanim [[zastepca-kierownika-lccb-rodion|Rodion z LCCB]] ruszy na rozpoznanie, mówi o Grzesznikach jak o ludziach, do których chciałaby dołączyć. Praca dla tej samej firmy nie daje jej miejsca w autobusie. Służba Ishmael w LCCB również nie jest wspomnieniem z podróży.
 }}
 
 ## Słowa
@@ -110,6 +128,6 @@ Ishmael uniosła wielką tarczę i przeszyła wroga niewzruszonym spojrzeniem,
 Historia pokazuje ją w najgorszym momencie oddziału: amunicja się skończyła, wróg jest „100 m”, potem „25 m”, a ludzie w czerni „mieli się, nie wiedząc, jak poradzić sobie z wrogiem”. Ishmael wchodzi z wielką tarczą jak z ratunkiem — „Spokojnie. Dalej ja się tym zajmę.” — i melduje się w strefie operacyjnej BA21. Reprymenda, która po niej spada, jest ważniejsza od samego ratunku: oszczędzanie amunicji w LCC jest błędem, bo za działem stoją pieniądze. W tym jednym zdaniu mieści się cała różnica między LCC a zbira­mi z [[zaulki|Zaułków]], którzy oszczędzali każdy nabój ([[lcc|LCC]]; [[szczury|Szczury]]; [[ishmael|Ishmael]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy Zastępca kierownika LCCB to ta sama Ishmael, którą znamy z autobusu?"
-Historia pokazuje ją po stronie LCC — oddziału, który w kronice występuje dopiero w Canto II, jako jednostka dołączona do operacji w kasynie. Ishmael z autobusu nie mówi o tej służbie ani razu, a jej akta wspominają tylko „niedorzeczną żeglugę po dalekiej i ogromnej wodzie”. Najpewniej więc to wersja z [[tozsamosci|Lustra]]: ta sama osoba, inna droga. Opowieść nie rozstrzyga, czy w tej wersji zdążyła zostać Grzesznicą ([[lcc|LCC]]).
+{{opracowanie
+[[zastepca-kierownika-lccb-ryoshu|Ryōshū]] spotyka Ishmael z LCCB na szkoleniu. Tutaj widzimy już, jak zastępczyni kierownika zachowuje się wobec własnego oddziału. O wcześniejszych losach [[ishmael|Ishmael z autobusu]] nie mówi ani jedna, ani druga historia.
 }}

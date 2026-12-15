@@ -18,6 +18,23 @@ sekcje_analizy:
 tagi: [kasyno, j-corp, canto-ii]
 utworzono: 2026-12-03
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "074. Rozdzielono zarzut Ishmael, relację Dantego i oczekiwanie Saude."
+    poprzednio: |
+      Z początku kamuflaż działa bez zarzutu: ochroniarze kasyna z przyzwyczajenia skłaniają głowy na widok strojów tingtangowców, a [[saude|Saude]] i [[effie|Effie]] wtapiają się w tłum przy wymianie żetonów jak krupierzy z wieloletnim stażem. Chwilę później [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przed zabawą przy maszynie, ześlizguje dłoń na guzik automatu z pozostawioną grą — i przez oklejenie naklejkami życzeń natychmiast rozbija bank, choć według [[faust|Faust]] „trafić jackpot zaraz po wejściu - to tutaj rzecz niemożliwa”. [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] podchodzi z żądaniem dokumentów, [[ishmael|Ishmael]] smaga Kierownika szeptanym wyrzutem, a [[gregor|Gregor]] z przerażeniem odkrywa, że [[ryoshu|Ryōshū]] weszła do środka we własnym stroju („Nie noszę cudzych łachów.”). Gdy załamany Effie wzywa Faust na ratunek, ta oświadcza spokojnie, że „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” — a Dante kwituje klęskę infiltracji rozkazem: „Idziemy zabijać i ginąć.” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[moc-zyczen|Moc Życzeń]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Saude mówi o utracie Mocy. Wygrana Rodion dotyczy innego pytania, czy można zwyciężyć bez naklejki."
+    pewnosc_poprzedniego: 30
+    poprzednio: |
+      Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Wyznanie [[rodion|Rodion]] w windzie podważa jednak samą konieczność naklejek na najwyższym piętrze: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i wygrała, nie mając żadnej ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni oficjalnej technologii, więc pytanie nie znika całkiem — ale „potrzebne na najwyższe piętro” brzmi dziś słabo: turniej mogła rozstrzygnąć wiara i tupet, nie zapas naklejek.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Po wpadce przy automacie Rodion wchodzi do gry jako przedstawicielka Tingtangu."
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      Oba plany LCCB — zarówno pierwotny z Ulicy Lombardów, jak i plan B w koszulach [[gang-tingtang|gangu Tingtang]] — miały doprowadzić drużynę bez walki na najwyższe piętro kasyna, skąd zwycięzca gry otrzymuje dostęp do [[podziemia-kasyna|podziemi ze Złotą Gałęzią]] ([[plan-na-lyzeczce|Plan na łyżeczce]]). Deklaracja [[faust|Faust]] („z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną”) oraz rozkaz [[dante|Dantego]] („Idziemy zabijać i ginąć.”) oznaczają porzucenie kamuflażu: oddział będzie musiał przebić się siłą przez kolejne piętra kasyna albo znaleźć bezpośrednie zejście pod ziemię.
   - data: "2026-12-05 22:10"
     fragment: Analiza
     zmiana: Rodion wyjawia, że wygrała bez żadnej naklejki życzeń, bo „to zwykły dziwaczny kawałek papieru” dla kogoś, kto wierzy w siebie — jackpot przestał wyglądać na stratę naklejek „potrzebnych” na najwyższym piętrze.
@@ -119,13 +136,13 @@ Dzięki temu chyba wreszcie stało się dla mnie jasne, co mam robić.
 {{opracowanie
 ### Kasyno - poziom 1
 
-Z początku kamuflaż działa bez zarzutu: ochroniarze kasyna z przyzwyczajenia skłaniają głowy na widok strojów tingtangowców, a [[saude|Saude]] i [[effie|Effie]] wtapiają się w tłum przy wymianie żetonów jak krupierzy z wieloletnim stażem. Chwilę później [[dante|Dante]], chcąc powstrzymać [[don-quixote|Don Quixote]] przed zabawą przy maszynie, ześlizguje dłoń na guzik automatu z pozostawioną grą — i przez oklejenie naklejkami życzeń natychmiast rozbija bank, choć według [[faust|Faust]] „trafić jackpot zaraz po wejściu - to tutaj rzecz niemożliwa”. [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]] podchodzi z żądaniem dokumentów, [[ishmael|Ishmael]] smaga Kierownika szeptanym wyrzutem, a [[gregor|Gregor]] z przerażeniem odkrywa, że [[ryoshu|Ryōshū]] weszła do środka we własnym stroju („Nie noszę cudzych łachów.”). Gdy załamany Effie wzywa Faust na ratunek, ta oświadcza spokojnie, że „z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną” — a Dante kwituje klęskę infiltracji rozkazem: „Idziemy zabijać i ginąć.” ([[kasyno-poziom-1|Kasyno — poziom 1]]; [[automaty-do-gry|Automaty do gry]]; [[moc-zyczen|Moc Życzeń]]).
+[[ishmael|Ishmael]] jest przekonana, że Don Quixote namówiła Kierownika do gry. [[dante|Dante]] przysięga, że wyciągnął rękę, żeby ją powstrzymać. W jednym oboje są zgodni: to on miał tu pilnować porządku. Sam przyznaje, że na widok wirujących obrazków coraz trudniej było mu grać surowego przełożonego. Tymczasem [[saude|Saude]] liczy na wygraną w każdym rozdaniu. Pierwsza wygrana przychodzi jednak jeszcze przed podejściem do stołu.
 }}
 
-{{model pewnosc=30 pytanie="Czy przypadkowy jackpot na pierwszym poziomie zużył naklejki życzeń potrzebne na najwyższym piętrze?"
-Tuż przed eksplozją żetonów [[saude|Saude]] mówi z zadowoleniem: „Z taką ilością życzeń przyklejonych naraz wygra się bez trudu każde rozdanie, tak się składa.”, a etap wcześniej wyjaśniała, że naklejka-tatuaż wyciśnięta z Kanistra życzeń jest jednorazowa ([[koszule-tingtangowcow|Koszule tingtangowców]]). Wyznanie [[rodion|Rodion]] w windzie podważa jednak samą konieczność naklejek na najwyższym piętrze: „te całe naklejki życzeń to tylko ładna nazwa na to, że się czegoś chce i na coś liczy… Dla kogoś, kto naprawdę wierzy w siebie, to zwykły dziwaczny kawałek papieru.” — i wygrała, nie mając żadnej ([[kawalek-papieru|Kawałek papieru]]). [[saude|Saude]] broni oficjalnej technologii, więc pytanie nie znika całkiem — ale „potrzebne na najwyższe piętro” brzmi dziś słabo: turniej mogła rozstrzygnąć wiara i tupet, nie zapas naklejek.
+{{opracowanie
+Od [[roztrzaskana-ruletka|Saude]] wiemy, że zapas Mocy Życzeń przepadł. To tłumaczy, dlaczego Outis chce sięgnąć po kanister przy ruletce. Czym innym jest pytanie, czy bez naklejki można wygrać. [[kawalek-papieru|W windzie]] Rodion zdradza, że podpuściła przeciwnika. Wystarczyło, żeby uwierzył, że jej użyła.
 }}
 
-{{model pewnosc=80 pytanie="Jak drużyna dotrze teraz do Złotej Gałęzi, skoro plan infiltracji upadł na pierwszym poziomie?"
-Oba plany LCCB — zarówno pierwotny z Ulicy Lombardów, jak i plan B w koszulach [[gang-tingtang|gangu Tingtang]] — miały doprowadzić drużynę bez walki na najwyższe piętro kasyna, skąd zwycięzca gry otrzymuje dostęp do [[podziemia-kasyna|podziemi ze Złotą Gałęzią]] ([[plan-na-lyzeczce|Plan na łyżeczce]]). Deklaracja [[faust|Faust]] („z chwilą, gdy brak planu staje się planem, żadna zmienna nie jest już zmienną”) oraz rozkaz [[dante|Dantego]] („Idziemy zabijać i ginąć.”) oznaczają porzucenie kamuflażu: oddział będzie musiał przebić się siłą przez kolejne piętra kasyna albo znaleźć bezpośrednie zejście pod ziemię.
+{{opracowanie
+Wpadka przy automacie kończy próbę przejścia przez kasyno bez zwracania uwagi. Ocalał jednak pomysł z cudzą tożsamością. [[rola-szefa|Rodion reprezentuje gang Tingtang]] przy stole, a [[nie-wnosze-sprzeciwu|Sonya uznaje jej wygraną]]. Do windy wciąż nie jest blisko, bo Aida nie uznaje wyniku.
 }}

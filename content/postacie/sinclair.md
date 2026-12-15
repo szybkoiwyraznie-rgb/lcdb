@@ -10,8 +10,60 @@ miejsca: [mephistopheles, calw]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, inkwizycja-n-corp]
 pojecia: [enkefalina]
-konteksty: [demian, sublimacja-psychologia]
+konteksty: [demian, sublimacja-psychologia, maly-ksiaze]
 tagi: [grzesznicy, mapa]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "137. Nazwa miasteczka i widok dymu wywołują kolejne reakcje, nie wykluczają wcześniejszego lęku przed miejscem."
+    poprzednio: |
+      W etapie 3-10 jego lęk dostaje wreszcie nazwę. Gdy [[vergilius|Vergilius]] podaje cel — „miasteczko Calw w Gnieździe K Corp.” — chłopiec reaguje natychmiast: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. Pierwszy raz od Prologu widać, że boi się nie samej walki, ale miejsca. Gdy w oddali pojawia się dym, pyta tylko: „Czemu… tam… dym…”, a [[rodion|Rodion]] woła go po imieniu ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "116. Z perspektywy Dantego znamy gesty, nie rozpoznanie przyczyny."
+    poprzednio: |
+      W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "114. To Meursault datuje początek reakcji, nie sam Sinclair."
+    poprzednio: |
+      K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Tłumaczenie skrótów nie oznacza zgodności poglądów."
+    poprzednio: |
+      **[[ryoshu|Ryōshū]].** Stoją obok siebie przy karmieniu autobusu — on z niepokojem, ona z zadowoleniem.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Rozdzielono interwencję Sinclaira i działanie Saude. Dante nie pyta, tylko prosi o ucieczkę."
+    poprzednio: |
+      W [[ostatni-strzal|Ostatnim strzale]] domyka swój łuk czynem, nie słowem. Leży „na ziemi, ledwie przytomny”, a gdy [[guido-wytrwaly|Guido]] dusi [[dante|Dantego]], wstaje i wbija mu gwóźdź w plecy — narrator sam nie umie wyjaśnić skąd: „nie wiadomo, skąd wziął tyle siły”. Zapytany, czy ucieknie, odpowiada: „Nie… Już nie będę uciekał”, a [[saude|Saude]] ocenia to krótko: „…Dobra odpowiedź, panie Sinclairze”. To ten sam chłopiec, który w [[pozoga-2|Pożodze 2]] mówił „Ja… wszystkich… pozabijam…” — ale teraz nie zabija z gniewu, tylko żeby kogoś ocalić ([[odwaga|Odwaga]]; [[ostatni-strzal|Ostatni strzał]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Troska działa w obie strony. Pytanie w Calw pada przed walką."
+    poprzednio: |
+      **[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Od pierwszej śmierci do ostrzeżenia w 4-6. Nie ma deklaracji przebaczenia."
+    poprzednio: |
+      **[[heathcliff|Heathcliff]].** Zabił go za obronę Kierownika.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Blady uśmiech należy do Yuri. Narracja nie wiąże mdłości Sinclaira z widokiem korpusu."
+    poprzednio: |
+      Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charon]], po czym na widok gnijącego korpusu zbiera mu się na wymioty. W autobusie po stracie Yuri „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+  - data: "2026-12-12 23:59"
+    fragment: Podróż
+    zmiana: Wspomnienia z Calw nadają porównaniu mariachi konkretny kontekst, nie potwierdzając ich wiedzy o rodzinie.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
+  - data: "2026-12-12 23:59"
+    fragment: Podróż
+    zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
+    poprzednio: |
+      W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
 utworzono: 2026-11-27
 ---
 
@@ -87,7 +139,7 @@ Za ostrzeżeniem umierającego dyrektora z G Corp. idzie z niepokojem: „On prz
 
 
 {{opracowanie
-Przy izolatce Sinclair uśmiecha się blado na żart Yuri o nauce [[charon|Charon]], po czym na widok gnijącego korpusu zbiera mu się na wymioty. W autobusie po stracie Yuri „cicho płacze” i nie odzywa się ani słowem ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Kiedy Gregor zapewnia Yuri, że [[charon|Charon]] ucieszy się z kolejnej lekcji, Sinclair kręci głową: „Wątpię…”. Sam już [[lepiej-nie-wiedziec|próbował uczyć ją razem z Yuri]]. Zaraz zbiera mu się na wymioty. W drodze powrotnej, już bez Yuri, cicho płacze ([[jednym-kosem|Jednym kęsem]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
@@ -114,10 +166,10 @@ Szuka dobrej strony nawet po antyklimaksie z żyrandolem („Ale przynajmniej ws
 
 {{opracowanie
 Zostaje tancerzem poziomu 2: Rodion widzi w nim dzieciaka z parkietu („trochę wymiatałeś”), zajęcia dodatkowe potwierdzają marakasy; „Chwilę później Sinclair z namaszczeniem wyszedł na środek.” — i salon kapituluje: „Doskonałość!”, „Sublimacja… Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, „iskra ocalała w popiele po wielkim pożarze…” ([[wesoly-mariachi|Wesoły mariachi]]; [[zwawy-mariachi|Żwawy mariachi]]). Wychodzi lżejszy: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” ([[sublimacja|Sublimacja]]).
-}
+}}
 
-{{model pewnosc=60 pytanie="Co „próbuje się wyrwać” z Sinclaira?"
-Rodion każe mu tańczyć, bo „tylko ty możesz to zrobić”, a po występie Sinclair stwierdza: „To, co próbowało się ze mnie wyrwać… więc to było właśnie to. Czemu myślałem, że to będzie takie trudne? Teraz jest mi o wiele lżej na duszy.” [[zwawy-mariachi|Żwawy mariachi]] nazywają to z sali: „Ruchem ciała próbuje przezwyciężyć stłumioną w sobie ciemność i ból…!”, widzą „iskrę ocalałą w popiele po wielkim pożarze… To jak olbrzymie ognisko, które przepłonęło całą noc!” ([[sublimacja|Sublimacja]]). Wychuchany panicz z zajęciami dodatkowymi nosi w sobie coś, co znalazło ujście w tańcu — ciemność i ból po czymś, co go okaleczyło; opowieść nie mówi jeszcze, co za burza go przepłonęła.
+{{model pewnosc=80 pytanie="Co znajduje ujście w tańcu Sinclaira?"
+W [[sublimacja|tańcu Sinclaira]] mariachi widzą w nim iskrę ocalałą po pożarze. Sinclair mówi, że po tańcu jest mu lżej. Dopiero opowieść o [[wigilia|Wigilii]] pozwala skojarzyć ich słowa ze stratą rodziny i strachem przed Kromer. Sam Sinclair nie nazywa wtedy na parkiecie tego bólu.
 }}
 
 {{opracowanie
@@ -138,19 +190,19 @@ Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Cz
 
 
 {{opracowanie
-W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
+W [[wnetrze-lodowego-zamku|lodowym zamku]] urywa zdanie o czole. Nie wymienia imienia. Gdy wspomina [[klasa|szkołę]], opisuje czerwony błysk na czole [[demian-uczen|Demiana]]. W obu wypadkach podejrzewa, że coś mu się przywidziało ([[znak|Znak]]).
 }}
 ### Canto III
 
 {{opracowanie
-K Corp. łapie go bez słowa: od momentu, gdy Vergilius wymawia cel, „Zbladł. Obserwuje się też hiperwentylację i dreszcze.” — „N-nagle zrobiło mi się niedobrze. Przepraszam.” — a kończy tym, że „zaczął wymiotować na podłogę autobusu” i „dopiero wtedy w autobusie zrobiło się cicho.” Rodion pyta „Na pewno wszystko w porządku…?”, ale odpowiedzi w tym etapie nie ma ([[nucenie|Nucenie]]; [[k-corp|K Corp.]]).
+[[nucenie|W autobusie]] Meursault potrafi wskazać, kiedy Sinclair zbladł. „Od chwili, gdy pan Vergilius wspomniał o K Corp.” Rodion dopiero po chwili zauważa, że chłopiec nie odpowiada. Reszta cichnie, kiedy Sinclair zaczyna wymiotować.
 }}
 {{opracowanie
-W etapie 3-2 trauma trwa: na punkcie kontrolnym K Corp. „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora” — „Kiedy pytałem, o co chodzi, tylko w milczeniu kręcili głowami.” ([[kontrola|Kontrola]]; [[k-corp|K Corp.]]).
+Na [[kontrola|punkcie kontrolnym]] Sinclair wciąż pochlipuje. Rodion i Gregor szepczą do niego coś na uspokojenie. Na pytania Dantego odpowiadają tylko ruchem głowy.
 }}
 
 {{opracowanie
-W etapie 3-10 jego lęk dostaje wreszcie nazwę. Gdy [[vergilius|Vergilius]] podaje cel — „miasteczko Calw w Gnieździe K Corp.” — chłopiec reaguje natychmiast: „Na dźwięk nazwy Calw ledwo uspokojony Sinclair znów zaczął drżeć na całym ciele. Zupełnie jakby coś go ścigało…”. Pierwszy raz od Prologu widać, że boi się nie samej walki, ale miejsca. Gdy w oddali pojawia się dym, pyta tylko: „Czemu… tam… dym…”, a [[rodion|Rodion]] woła go po imieniu ([[wjazd-do-calw|Wjazd do Calw]]; [[calw|Calw]]).
+Kiedy Vergilius wymienia [[wjazd-do-calw|Calw]], dopiero co uspokojony Sinclair znowu zaczyna drżeć. Chłopiec sam odzywa się na widok dymu. „Czemu… tam… dym…”
 }}
 
 {{opracowanie
@@ -159,6 +211,7 @@ W tym samym etapie dostaje Tożsamość, która odwraca jego rolę: w Południow
 
 {{opracowanie
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie ma ani jednej kwestii — jest tylko chłopiec, który przechodzi przez kolejkę i nie podnosi ręki. Cała jego obecność w tym etapie mieści się w tym, co działo się chwilę wcześniej, na pokładzie ([[nucenie|Nucenie]]; [[code-purple|Code Purple]]).
+}}
 
 {{opracowanie
 W etapie 3-11 strach pierwszy raz zamienia się w sprzeciw. Gdy z krótkofalówki pada kazanie Inkwizycji, Sinclair rozpoznaje w nim gwizd: „Przecież słychać było gwizd! Na samym końcu… cichutko…”, a potem mówi wprost, że to „ta kreatura” przyszła „żeby wymordować całe nasze miasteczko”. Prosi o zawrócenie — „Nie chcę tam jechać, zawróćmy, proszę. Jeszcze nie jest za późno, wystarczy obrócić kierownicę…” — i to jest pierwszy raz, gdy odmawia całej wyprawie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[calw|Calw]]).
@@ -185,6 +238,10 @@ Pytanie Dantego — „Boisz się, Sinclair?” — trafia w dawne wspomnienie: 
 }}
 
 {{opracowanie
+W [[ostatni-strzal|filii]] Sinclair uwalnia [[dante|Dantego]] z rąk Guida. Jeszcze chwilę wcześniej ledwie przytomny, teraz stoi za plecami Inkwizytora i łapie oddech. Na wezwanie Dantego, żeby uciekał, odpowiada: „Nie… Już nie będę uciekał.” [[saude|Saude]] chwali jego odpowiedź. To ona zabija Guida.
+}}
+
+{{opracowanie
 W [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]] jego przeszłość przestaje być luką. Piętro się otwiera, a narrator pisze wprost: „Wszyscy, prócz jednego. Prócz tego, który powinien być panem tej Głębi Jaźni”. Sinclair protestuje — „N-nie… Nie chcę, żeby ktoś to oglądał, m-moje wspomnienia są…” — ale „wola kogoś, kto nie jest tu panem, niczego nie znaczyła”. To pierwszy raz, kiedy kronika pokazuje jego wspomnienie bez jego zgody i pierwszy, w którym widzimy je z zewnątrz, nie z jego opowieści ([[glebia-jazni|Głębia Jaźni]]).
 }}
 
@@ -201,7 +258,7 @@ W [[klasa|Klasie]] wspomnienie idzie dalej i pokazuje, kiedy dom przestał być 
 }}
 
 {{opracowanie
-Wtedy pojawia się [[demian|Demian]] — i to on, nie Kromer, mówi rzeczy, których Sinclair nie zapomni. „Wspinam się w pewnym śnie po bardzo długiej drabinie… widzę jak na dłoni cały świat. Gniazda, Zaułki, a nawet Peryferia. A potem patrzę w dół i tym razem w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza.” I drugie zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili” ([[demian|Demian]]; [[peryferia|Peryferia]]).
+Wtedy pojawia się [[demian-uczen|Demian]] — i to on, nie Kromer, mówi rzeczy, których Sinclair nie zapomni. „Wspinam się w pewnym śnie po bardzo długiej drabinie… widzę jak na dłoni cały świat. Gniazda, Zaułki, a nawet Peryferia. A potem patrzę w dół i tym razem w całym Mieście zgasły światła… Cicha śmierć, w której nic się nie porusza.” I drugie zdanie, które jest odpowiedzią na całe wychowanie Sinclaira: „świat nie dzieli się na miejsca, do których wolno chodzić, i takie, do których nie wolno, tak jak to sobie ludzie ustalili” ([[demian|Demian]]; [[peryferia|Peryferia]]).
 }}
 
 {{opracowanie
@@ -227,25 +284,79 @@ Finał Canto jest jego finałem, choć nie wygrywa go własnymi rękami. Kromer 
 }}
 
 {{opracowanie
-Ratuje go [[demian|Demian]], który mówi o nim rzeczy, których Sinclair sam by o sobie nie powiedział: „Sam zmieniłeś swój los, Sinclair. Na razie nie jesteś ani tchórzem, ani bohaterem… Kto się kogoś boi… ten oddał mu władzę nad sobą… Dlatego sprawiłem, że ta cała Kromer zniknęła”. Sinclair traci przytomność, „zanim zdążył odpowiedzieć” — więc cała ta rozmowa dzieje się nad nim, nie z nim ([[demian|Demian]]).
+[[przybycie-demiana|Demian przychodzi Sinclairowi z pomocą]]. Zaczyna zdanie o strachu, a Sinclair je kończy: „…ten oddał mu władzę nad sobą…”. Dopiero kiedy Demian mówi o nowych narodzinach świata, Sinclair traci przytomność. Wtedy Demian zwraca się do Dantego.
 }}
 
 {{opracowanie
 Budzi się na wpół roztopiony, w ramionach Dantego, który mówi mu, że „to był drobny błąd, jaki każdy mógł popełnić. Nie dawaj się temu tak spętać”. Pierwsza rzecz, jaką Sinclair dostaje po Wigilii, nie jest odpowiedzią na pytanie o winę — jest zdaniem, które tę winę unieważnia bez zaprzeczania jej ([[dante|Dante]]; [[cofanie-zegara|Cofanie zegara]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Chciałby widzieć w kurogłowych urocze maskotki. Gdy Gregor obwinia o ich gniew pozostawione przez niego skrzydełko, Sinclair ma gotową odpowiedź. Rodion zjadła je do czysta. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
+{{opracowanie
+Nie rozumie potrzeby podziału na drużyny, za to bez trudu rozwija skróty Ryōshū. Po jej groźbie wybiera jej stronę. W kuchni to jemu przypada zadanie podania kury. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Z tłumacza Ryōshū staje się kucharzem. Ma poprawić postawę, pokroić wszystko równo i dosłodzić potrawę. Kiedy rozgląda się za cukrem, Faust upomina się jeszcze o większy ogień ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Żądania doradców potrafi powtórzyć jednym tchem, choć nie sposób im sprostać. Rzuca fartuch. Kiedy Outis nazywa go słabym, z zamkniętymi oczami proponuje, żeby sama spróbowała ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Pierwszy zwraca uwagę pozostałych na coś podobnego do drzwi przed gospodarzem. Pyta, czy mają przez nie przejść ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Niedawno z zamkniętymi oczami proponował Outis, żeby gotowała sama. Teraz słyszy, że tylko on i ona wyczuli pewną subtelność. Dziękuje jej z przejęciem ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Odmawia kolejnej partii szachów z Don Quixote. Podejrzewał, że przy przegranej prosi o pomoc Yi Sanga. Jeszcze mniej podoba mu się wyjaśnienie, że Yi Sang pomaga z własnej inicjatywy ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Najpierw pyta Outis o ginących na ulicy ludzi. Potem jako pierwszy zauważa, że właśnie na nich skupiają się kamery. Kiedy sam znajduje się w niebezpieczeństwie, jedna nie przestaje go filmować ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
+{{opracowanie
+Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by spojrzał w górę. Nie udaje mu się zapobiec upadkowi towarzysza ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Jedyny Grzesznik, który stanął w jego obronie, i jedyny, z którym Dante rozmawia jak z kimś, kogo trzeba chronić. Dante cofnął dla niego zegar.
+**[[kromer|Kromer]].** Łatwiej mu poprosić ją o [[szyb-wentylacyjny|zwrot klucza]], niż zapytać, komu nie będzie już potrzebny. Na wzgórzu wreszcie pyta: „Dlaczego… akurat ja…”. Słyszy, że to on był jej kluczem. Kiedy opowiada o ich wspólnej przyszłości, [[uraz-kromer|zarzuca jej kłamstwo]]. Gdy jednak zaczyna mówić o śmierci rodziny, sam się obwinia. Kromer podchwytuje te słowa.
 }}
 
 {{opracowanie
-**[[heathcliff|Heathcliff]].** Zabił go za obronę Kierownika.
+**[[don-quixote|Don Quixote]].** Po tym, jak [[pozoga-2|powala go i bije]], Sinclair płacze i zaczyna opowiadać o domu. Nie mówi, co myśli o jej sposobie przywracania przytomności. Za to na zaproszenie do [[selerze-otworz-sie|następnej partii szachów]] ma gotową odpowiedź. Nie zagra, bo gdy Don przegrywa, prosi Yi Sanga o podpowiedzi. Yi Sang twierdzi, że sam nie mógł się powstrzymać.
 }}
 
 {{opracowanie
-**[[ryoshu|Ryōshū]].** Stoją obok siebie przy karmieniu autobusu — on z niepokojem, ona z zadowoleniem.
+**[[demian-uczen|Demian]].** W szkole wstydził się opowiedzieć mu o Kromer. W filii wystarcza początek zdania o strachu, żeby [[przybycie-demiana|Sinclair sam je dokończył]].
+}}
+
+{{opracowanie
+**[[dante|Dante]].** W [[zasada-pierwsza|autobusie]] prosi, żeby oszczędzić Kierownikowi bólu. Ginie za to i Dante znów musi cofnąć zegar. W [[odwaga|Calw]] Sinclair z góry przeprasza za to, ile razy może zginąć. Pyta, czy Dante wytrzyma. W odpowiedzi słyszy pytanie o własny strach, takie samo, jakie zadał mu kiedyś przyjaciel.
+}}
+
+{{opracowanie
+**[[heathcliff|Heathcliff]].** W [[zasada-pierwsza|autobusie]] ginie z jego ręki. W [[odwaga|Calw]] przyznaje mu rację w sprawie człowieczeństwa Dantego i po raz pierwszy w tej rozmowie odnosi tę myśl do własnej rodziny. W [[niebieskawa-ciecz|Gnieździe]] dostrzega zagrożenie nad głową Heathcliffa i woła do niego. Ostrzeżenie przychodzi za późno.
+}}
+
+{{opracowanie
+**[[ryoshu|Ryōshū]].** Na widok karmienia autobusu reagują zupełnie inaczej. Za to jej [[pogrzeb-w-ustach|skróty]] rozumie tak dobrze, że tłumaczy je innym. W [[dziesiec-metrow|Gnieździe]] to on pyta, czemu dron wciąż go filmuje. Ryōshū odpowiada bez skrótu: „…Nie lubię widowni bez duszy.”
 }}
 
 ## Pierwowzór
@@ -256,8 +367,4 @@ Sinclair to nazwisko Emila Sinclaira, narratora *Demiana* Hermanna Hessego (1919
 
 {{model
 Młodość, łagodność i żądza mordu, której według akt Sinclair „sam nie jest świadom”, przypominają to rozdarcie.
-}}
-
-{{opracowanie
-W [[ostatni-strzal|Ostatnim strzale]] domyka swój łuk czynem, nie słowem. Leży „na ziemi, ledwie przytomny”, a gdy [[guido-wytrwaly|Guido]] dusi [[dante|Dantego]], wstaje i wbija mu gwóźdź w plecy — narrator sam nie umie wyjaśnić skąd: „nie wiadomo, skąd wziął tyle siły”. Zapytany, czy ucieknie, odpowiada: „Nie… Już nie będę uciekał”, a [[saude|Saude]] ocenia to krótko: „…Dobra odpowiedź, panie Sinclairze”. To ten sam chłopiec, który w [[pozoga-2|Pożodze 2]] mówił „Ja… wszystkich… pozabijam…” — ale teraz nie zabija z gniewu, tylko żeby kogoś ocalić ([[odwaga|Odwaga]]; [[ostatni-strzal|Ostatni strzał]]).
 }}

@@ -4,7 +4,7 @@ slug: proba-sil
 tytul: Próba sił
 epizod: gniazdo-k-corp
 numer_sceny: "3-8a"
-kolejnosc: 72
+kolejnosc: 73
 streszczenie: "Po reedukacji Grzesznicy siedzą w hali jak po utarciu nosa, a Siegfried zagaduje Vergiliusa jak kolegę z klubu — na „kilkadziesiąt zaproszeń” na zebrania „Klubu Znamienitych Fikserów z Gniazd” dostaje odpowiedź, że Vergilius „nie ma czasu wiernie merdać ogonem jak ty”. Faust tłumaczy Dantemu różnicę postaw: Siegfried „należał do tych Fikserów, którzy trzymają ze Skrzydłami”, a Vergilius chciał, by Fikserzy pozostali niezależni — i „wobec możnych jest bowiem surowszy niż ktokolwiek inny”. Don Quixote, cała roztrzęsiona, podchodzi do tego, który przed chwilą posiekał ją na kawałki."
 zapis: rozgrywka/zapisy/2026-12-07-133-canto-iii-unikajacy-etap-3-8.md
 postacie: [dante, faust, vergilius, siegfried, don-quixote]
@@ -43,7 +43,6 @@ Dziwnie było patrzeć, jak siedzą cicho, inaczej niż zwykle, jakby ktoś utar
 **Dante:** Nie wiem, co między nimi zaszło, ale… czy Vergilius nie traktuje go zbyt ostro?
 
 :::
-}
 
 ### Dwie postawy
 

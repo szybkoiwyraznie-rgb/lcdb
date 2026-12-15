@@ -118,12 +118,14 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
   - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`.
   - `kolejnosc` *(wymagane, liczba całkowita ≥ 1)* — porządek Tożsamości tego Grzesznika na liście (1 = pierwsza w kolejności przybierania); **nigdzie nie jest wypisywany jako liczebnik** — liczebnik z katalogu gier jest daną meta (LESSONS 2.14, właściciel 2026-12-07), a karta i strona Tożsamości mówią po prostu „Tożsamość”.
   - `zapis` *(wymagane)* — ścieżka archiwum `rozgrywka/zapisy/…-tozsamosc.md`.
-  - `przypisanie` *(wymagane)* — moment wejścia Tożsamości do gry, dosłownie jak podaje katalog: `Standard` (podstawa, dostępna od początku) albo nazwa sezonu z numerem, np. `Season 1: Orientation`, `Season 2: Reminiscence [Special Attendance Check Event]`, `Season 3: Bon Voyage`. Napędza filtr „Przypisanie" listy Tożsamości i wiersz metryki na stronie Tożsamości (ADR 0039).
+  - `przypisanie` *(wymagane)* — moment wejścia Tożsamości do gry, według katalogu z dwoma spolszczeniami z ADR 0039: `Standard` (podstawa, dostępna od początku) albo nazwa sezonu z numerem, np. `Season 1: Orientation`, `Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]`, `Season 2: Reminiscence [M.O.R.Z.E.]`, `Season 3: Bon Voyage`. Napędza filtr „Przypisanie" listy Tożsamości i wiersz metryki na stronie Tożsamości (ADR 0039).
   - `streszczenie` *(opcjonalne, tekst)* — jedno zdanie do kafelka w galerii.
   - Relacje mnogie: `frakcje` (organizacja, z której pochodzi Tożsamość lustrzanego świata — LCB, biuro Fikserów, korporacja albo stowarzyszenie; napędza filtr „Organizacja" listy Tożsamości), `watki`, `konteksty`, `pojecia`.
 
 ### 3.12. `ego` (`content/ego/`)
 Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzesznika jest kafelek w galerii „E.G.O"; opis, kwestie i szkielet Przebudzenia stoją tutaj. Strona pokazuje pasek jej Grzesznika (skróty, Tożsamości, E.G.O, poprzedni i następny Grzesznik).
+
+`npm run zapis` i build porównują osobno każdą kartę z wpisem o tym samym tytule we wskazanym archiwum. W `## Kwestie` cytujemy w `{{dostawa` i `:::zapis` wszystkie wiersze Aktywacji, Wyzwolenia i E.G.O w szale, z etykietami w kolejności katalogu.
 - **Obowiązkowe sekcje `##`:** `Opis` (czym jest Przebudzenie, co mówi o Grzeszniku, nazwy Przebudzenia i Pasywki w tekście), `Kwestie` (słowa Aktywacji i Wyzwolenia w bloku `:::zapis`).
 - **Pola własne:**
   - `grzesznik` *(wymagane)* — relacja pojedyncza do `postac` z `rola: grzesznik`;
@@ -140,8 +142,9 @@ Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludz
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
   2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
   3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy (ADR 0019 p. 7);
-  4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
-  5. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
+  4. `Starcia` *(obowiązkowa poza poniższym wyjątkiem)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
+  5. `W Światach Lustrzanych` (tylko `anomalia`): opis spotkania z odsyłaczem do Tożsamości. Jeśli to jedyne źródło i nie ma starcia w wyprawie, pomiń `Starcia`.
+  6. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
   Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.
 - **Pola własne:**
   - `streszczenie` *(opcjonalne, tekst)*: jedno–dwa zdania do kafelka na liście;

@@ -17,6 +17,12 @@ sekcje_analizy:
 tagi: [kasyno, los-mariachis, canto-ii, ryoshu]
 utworzono: 2026-12-04
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Groźba wobec gościa po przegranej pokazuje zasadę w działaniu. Nie ma sprawdzania przynależności."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Etap 2-12 pokazuje zasady jako szczere wyznanie, nie etykietę: „Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec” ([[zwawy-mariachi|Żwawy mariachi]]), „Taniec to okno duszy” ([[wesoly-mariachi|Wesoły mariachi]]), a szlochającego gościa groźbą piniaty zmuszają do tańca — i po „porywającym” występie Sinclaira przepuszczają drużynę: „Idźcie. W pełni na to zasłużyliście.” ([[sublimacja|Sublimacja]]). Wygląda więc na salonowy kult zabawy, w którym bójka z Etapu 2-10 wynikła z naruszenia nastroju (skwaszone gęby, zegarowa głowa), a nie ze zorganizowanego wypatrywania intruzów. Jak ta samowola ma się do kontroli [[j-corp|J Corp.]] nad budynkiem, opowieść nie mówi.
   - data: "2026-12-04 20:00"
     fragment: Analiza
     zmiana: Etap 2-12 pokazuje „zasady” jako szczery kult zabawy — „Hazard jest wyłącznie dla zabawy”, smutek „trzeba wysublimować w taniec”, po tańcu Sinclaira drużynę przepuszczają „W pełni na to zasłużyliście”; czytanie o wypatrywaniu intruzów słabnie.
@@ -63,6 +69,6 @@ interpretacje:
 [[faust|Faust]] otwiera salon konstatacją: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.” — i rzeczywiście przywita ich nie ochrona [[j-corp|J Corp.]], lecz [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]] z „zasadami na tym poziomie”: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!”. [[ryoshu|Ryōshū]] odbiera ich spojrzenia po swojemu: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.”. [[dante|Dante]] próbuje jeszcze zażegnać bójkę („może zamiast od razu wszczynać bójkę…”), ale mariachi dostrzegają jego zegarową głowę i zaczynają głośniej: „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Kierownik przyjmuje bojową gotowość partnerki: „…Ryōshū, gotowa?” — „Oczywiście. Dante.” ([[uk|U.K.]]; [[kasyno-poziom-2|Kasyno — poziom 2]]; [[los-mariachis|Los Mariachis]]).
 }}
 
-{{model pewnosc=40 pytanie="Czy „zasady” poziomu 2 to salonowa etykieta, czy sposób wypatrywania intruzów?"
-Etap 2-12 pokazuje zasady jako szczere wyznanie, nie etykietę: „Hazard jest wyłącznie dla zabawy, dlatego każdy smutek i każdy ból trzeba wysublimować w taniec” ([[zwawy-mariachi|Żwawy mariachi]]), „Taniec to okno duszy” ([[wesoly-mariachi|Wesoły mariachi]]), a szlochającego gościa groźbą piniaty zmuszają do tańca — i po „porywającym” występie Sinclaira przepuszczają drużynę: „Idźcie. W pełni na to zasłużyliście.” ([[sublimacja|Sublimacja]]). Wygląda więc na salonowy kult zabawy, w którym bójka z Etapu 2-10 wynikła z naruszenia nastroju (skwaszone gęby, zegarowa głowa), a nie ze zorganizowanego wypatrywania intruzów. Jak ta samowola ma się do kontroli [[j-corp|J Corp.]] nad budynkiem, opowieść nie mówi.
+{{opracowanie
+Na widok ponurej twarzy mariachi proponuje kapelusz. Ale [[sublimacja|człowiek, który stracił oszczędności]], musi wziąć marakasy pod groźbą pobicia. Nadal szlocha. Innym wystarczy, że jego ciało wykonuje ruchy kojarzone z zabawą. Od Sinclaira ci sami ludzie zażądają czegoś więcej: w jego tańcu spróbują wyczytać, co naprawdę czuje.
 }}

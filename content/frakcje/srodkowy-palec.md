@@ -5,6 +5,13 @@ tytul: Środkowy Palec
 rodzaj: rodzina
 postacie: [meursault]
 tagi: [canto-ii, lustrzane-swiaty]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Zemsta rodziny"
+    zmiana: "Historia Hong Lu podporządkowuje Kciukowi Kurokumo, nie rodzinę Meursaulta. Pytanie o zwierzchnictwo pozostaje na karcie Kciuka."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Klan Kurokumo podlega „Palcowi” — samemu Kciukowi, który ceni dyscyplinę, zasady i hierarchię. Rodzina Środkowego Palca rządzi się własną ręką: Młodsi Bracia „Wspieramy Starszych i siebie nawzajem”, a rozliczenia wiedzie Księga zemsty, nie hierarchia rang. Czy Kciuk stoi także nad Środkowym Palcem — opowieść nie mówi; łączy je zbieżność nazwy i ten sam lustrzany świat syndykatów ([[klan-kurokumo|Klan Kurokumo]]).
 utworzono: 2026-12-06
 ---
 
@@ -75,11 +82,11 @@ Lustrzane światy pokazują, jak wyglądają syndykaty podległe Palcom: [[klan-
 }}
 
 {{opracowanie
-Konfesjonał lodowego zamku pokazuje rodzinę w działaniu: [[rodion|Rodion]] rozłupała głowę poborczyni, która „całe życie tylko łupiła sąsiadów”, a że „ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”, zemsta rodziny spadła na cały Zaułek — sąsiedzi „w tej radości skończyli jako trupy ułożone w wieże” ([[lodowy-zamek|Lodowy zamek]]; [[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Zasada jest ta sama, którą [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat]] odmawia w lustrze: „Środkowy Palec zawsze oddaje” i „nic nie jest drobnostką” — liczy się nie ‘kto’, ale ‘co’ się dzieje z tymi, którzy ich tkną.
+Konfesjonał lodowego zamku pokazuje rodzinę w działaniu: [[rodion|Rodion]] rozłupała głowę poborczyni, która „całe życie tylko łupiła sąsiadów”, a że „ktoś z jej rodzeństwa należał do ‘Środkowego Palca’”, zemsta rodziny spadła na cały Zaułek — sąsiedzi „w tej radości skończyli jako trupy ułożone w wieże” ([[wyznanie-rodion|Wyznanie Rodion]]; [[dystrykt-25|Dystrykt 25]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Zasada jest ta sama, którą [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat]] odmawia w lustrze: „Środkowy Palec zawsze oddaje” i „nic nie jest drobnostką” — liczy się nie ‘kto’, ale ‘co’ się dzieje z tymi, którzy ich tkną.
 }}
 
-{{model pewnosc=55 pytanie="Czy Środkowy Palec stoi w porządku syndykatów pod Kciukiem?"
-Klan Kurokumo podlega „Palcowi” — samemu Kciukowi, który ceni dyscyplinę, zasady i hierarchię. Rodzina Środkowego Palca rządzi się własną ręką: Młodsi Bracia „Wspieramy Starszych i siebie nawzajem”, a rozliczenia wiedzie Księga zemsty, nie hierarchia rang. Czy Kciuk stoi także nad Środkowym Palcem — opowieść nie mówi; łączy je zbieżność nazwy i ten sam lustrzany świat syndykatów ([[klan-kurokumo|Klan Kurokumo]]).
+{{opracowanie
+[[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat]] mówi o powinnościach wobec rodziny. W historii Hong Lu podległość [[klan-kurokumo|Kurokumo]] wobec [[kciuk|Kciuka]] pada wprost. Nie ma podobnego zdania o Środkowym Palcu. Wspólna nazwa nie wystarcza do ustalenia hierarchii.
 }}
 
 {{opracowanie

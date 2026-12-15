@@ -9,6 +9,39 @@ miejsca: [ulica-lombardow]
 frakcje: [lcc, limbus-company]
 watki: [skarb-u-kresu-piekla]
 tagi: [lcc, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dwie wcześniejsze próby spotkania nie potwierdzają prywatnego porozumienia. Faust potwierdza zrozumienie, a nie doręczenie."
+    pewnosc_poprzedniego: 50
+    pewnosc: 50
+    poprzednio: |
+      Zna Vergiliusa na tyle, że przyszła na spotkanie w kasynie właśnie dla niego, a wcześniej żałowała, że „tym razem tak chciałam chociaż się przywitać…”. Pozdrowienie brzmi więc jak prywatna wiadomość, nie służbowa — zaproszenie do rozmowy, która nigdy się nie odbędzie, albo aluzja do czegoś, czego opowieść jeszcze nie pokazała. Faust rozumie ją bez wyjaśnień, ale odpowiada jednym słowem, więc czytelnik zostaje z tym samym domysłem ([[vergilius|Vergilius]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Saude nie przypisuje obietnicy LCC. Nie wiadomo, kiedy przestała wierzyć Hong Lu."
+    poprzednio: |
+      W [[ostatni-strzal|Ostatnim strzale]] kłamstwo z Filii K-02 pęka w jednym zdaniu i to Saude je przecina: „Effie jednak… nie żyje, prawda?”. Nie jest zaskoczona, jest rozczarowana wykonaniem — „Kiepsko państwom idzie kłamanie. Jak już kłamać, to chociaż z przekonującą miną”. Wcześniej, gdy mierzyła z pistoletu w [[dante|Dantego]], wyjawiła, po co to robi: obiecano jej, że jeśli pomoże „się pana pozbyć”, wypuszczą Effiego żywego. LCC kupiło jej życie [[effie|Effiego]] za głowę Kierownika i nie dotrzymało słowa ([[lcc|LCC]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przywrócono kolejność rozmowy i właściwą scenę zamiast drugiej Pożogi."
+    poprzednio: |
+      Jej pierwsze słowa nie dotyczą jej samej: „Effie… co z…”, „Żyje, prawda? Spotkali go… państwo… na zewnątrz…?”. Nikt w wyprawie nie umie odpowiedzieć — [[dante|Dante]] przyznaje, że nikt „nie mógłby się odważyć” opowiedzieć o stanie Effiego i o tym, „że musieliśmy własnymi rękami odebrać mu życie”. Odpowiada [[hong-lu|Hong Lu]]: „…Tak, żyje”, a „żaden z Grzeszników nie sprostował jego odpowiedzi”. Saude dostaje kłamstwo, które ma ją oszczędzić, i nikt nie pyta, czy tego chciała ([[effie|Effie]]; [[pozoga-2|Pożoga 2]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "To Effie wymienia Saude. Gregor odpowiada na wezwanie."
+    poprzednio: |
+      W etapie 3-11 rozbrzmiewa jej imię, choć jej samej nie ma w kadrze: głos z krótkofalówki zaczyna jak meldunek zwiadu — „Tu… Saude…” — i zaraz przechodzi w kazanie Inkwizycji o brzemieniu grzechu i oczyszczeniu. Nikt nie odpowiada, bo nikt nie wie, czy to jeszcze [[effie|Effie]] i Saude, czy coś, co przejęło ich łączność ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wiadomość przekazuje Effie. Saude komentuje ją warunkowo."
+    poprzednio: |
+      Przywozi wieść z rejestru kontroli: „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my.” Dodaje, że droga „nie będzie usłana różami, o tak”, i jako jedyna mówi wprost, że pracownicy LCC „nie mają zapasowych żyć” — pyta więc z udawanym żalem, „kto, jeśli nie ma zapasowych żyć, ośmieliłby się robić awanturę już na kontroli granicznej” ([[n-corp|N Corp.]]; [[code-purple|Code Purple]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Archiwum 172 rozróżnia propozycję Faust i prośbę Saude. Śmierć obojga potwierdza notatka o LCC."
+    poprzednio: |
+      Gdy [[gregor|Gregor]] i [[ishmael|Ishmael]] próbują ją ratować — opaska uciskowa, tamowanie krwawienia — Saude odrzuca pomoc bez patosu: „Co państwo opowiadają? Ja się ledwie ruszam”. I dodaje powód, którego nie da się obalić: Inkwizytorzy będą tu wracać, a wyprawa musi schodzić dalej. „Zostanę tutaj i ich zatrzymam. Proszę iść.” Mówi o tym jak o scenie z teatru — „Ach… wiedzą państwo, jaka to żałosna scena? A tak ładnie mi się wszystko ułożyło” — a [[faust|Faust]] prosi ją tylko o jedno: żeby przekazała pozdrowienia [[vergilius|Vergiliusowi]]. Saude odpowiada, iż ma mu przekazać, „żeby kiedyś wpadł się przywitać”, i pyta, czy Faust wie, co ma na myśli. Faust milknie i mówi „Tak”. Zostaje na tyłach, osłaniając odwrót, i umiera. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej. Przez długi czas nikt się nie odzywał.”
 utworzono: 2026-12-02
 ---
 
@@ -77,7 +110,7 @@ Pod [[punkt-kontrolny-k-corp|punktem kontrolnym K Corp.]] wysiada z opancerzoneg
 }}
 
 {{opracowanie
-Przywozi wieść z rejestru kontroli: „kilka tygodni temu N Corp. wysłało tu całą masę ludzi. I to tam, dokąd jedziemy my.” Dodaje, że droga „nie będzie usłana różami, o tak”, i jako jedyna mówi wprost, że pracownicy LCC „nie mają zapasowych żyć” — pyta więc z udawanym żalem, „kto, jeśli nie ma zapasowych żyć, ośmieliłby się robić awanturę już na kontroli granicznej” ([[n-corp|N Corp.]]; [[code-purple|Code Purple]]).
+O wpisie w [[znana-twarz-na-drodze|rejestrze kontroli]] mówi [[effie|Effie]]. Saude ostrożnie wyciąga wniosek: jeśli ludzie [[n-corp|N Corp.]] rzeczywiście ich wyprzedzili, droga nie będzie usłana różami. Za chwilę oboje wypytują załogę o awanturę na granicy. Saude zastanawia się głośno, kto by się na to ważył bez zapasowych żyć.
 }}
 
 {{opracowanie
@@ -85,7 +118,7 @@ Jej pożegnanie nie jest żartem: „Szkoda. Tym razem tak chciałam chociaż si
 }}
 
 {{opracowanie
-W etapie 3-11 rozbrzmiewa jej imię, choć jej samej nie ma w kadrze: głos z krótkofalówki zaczyna jak meldunek zwiadu — „Tu… Saude…” — i zaraz przechodzi w kazanie Inkwizycji o brzemieniu grzechu i oczyszczeniu. Nikt nie odpowiada, bo nikt nie wie, czy to jeszcze [[effie|Effie]] i Saude, czy coś, co przejęło ich łączność ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]).
+Przez [[wolanie-z-krotkofalowki|krótkofalówkę]] słychać jej imię. Między trzaskami wypowiada je Effie. Gregor pyta o sytuację, ale w odpowiedzi słyszy zapowiedź oczyszczenia. Ishmael nie jest już pewna, czy to głos ich znajomego.
 }}
 
 {{opracowanie
@@ -93,17 +126,23 @@ W [[filia-k-02|Filii K-02]] Saude żyje — i to jest pierwsza wiadomość, któ
 }}
 
 {{opracowanie
-Jej pierwsze słowa nie dotyczą jej samej: „Effie… co z…”, „Żyje, prawda? Spotkali go… państwo… na zewnątrz…?”. Nikt w wyprawie nie umie odpowiedzieć — [[dante|Dante]] przyznaje, że nikt „nie mógłby się odważyć” opowiedzieć o stanie Effiego i o tym, „że musieliśmy własnymi rękami odebrać mu życie”. Odpowiada [[hong-lu|Hong Lu]]: „…Tak, żyje”, a „żaden z Grzeszników nie sprostował jego odpowiedzi”. Saude dostaje kłamstwo, które ma ją oszczędzić, i nikt nie pyta, czy tego chciała ([[effie|Effie]]; [[pozoga-2|Pożoga 2]]).
+W [[filia-k-02|filii]] najpierw słychać znajomy przytyk o tym, że Grzesznicy podszkolili się w walce. Ishmael pyta, czy Saude może wstać. Zamiast odpowiedzieć, Saude pyta o [[effie|Effiego]]. [[hong-lu|Hong Lu]] zapewnia ją, że żyje. Nikt go nie poprawia.
 }}
 
 {{opracowanie
-W [[ostatni-strzal|Ostatnim strzale]] kłamstwo z Filii K-02 pęka w jednym zdaniu i to Saude je przecina: „Effie jednak… nie żyje, prawda?”. Nie jest zaskoczona, jest rozczarowana wykonaniem — „Kiepsko państwom idzie kłamanie. Jak już kłamać, to chociaż z przekonującą miną”. Wcześniej, gdy mierzyła z pistoletu w [[dante|Dantego]], wyjawiła, po co to robi: obiecano jej, że jeśli pomoże „się pana pozbyć”, wypuszczą Effiego żywego. LCC kupiło jej życie [[effie|Effiego]] za głowę Kierownika i nie dotrzymało słowa ([[lcc|LCC]]).
+Kiedy wraca Guido, Saude [[ostatni-strzal|powstrzymuje Dantego]] przed cofnięciem zegara. Mówi, że obiecano jej życie Effiego za pomoc w pozbyciu się Kierownika. Nie wymienia zleceniodawcy. Ostatecznie ratuje Dantego, a potem sama pyta: „Effie jednak… nie żyje, prawda?”. Tym razem nie czeka na odpowiedź. „Kiepsko państwu idzie kłamanie.”
 }}
 
 {{opracowanie
-Gdy [[gregor|Gregor]] i [[ishmael|Ishmael]] próbują ją ratować — opaska uciskowa, tamowanie krwawienia — Saude odrzuca pomoc bez patosu: „Co państwo opowiadają? Ja się ledwie ruszam”. I dodaje powód, którego nie da się obalić: Inkwizytorzy będą tu wracać, a wyprawa musi schodzić dalej. „Zostanę tutaj i ich zatrzymam. Proszę iść.” Mówi o tym jak o scenie z teatru — „Ach… wiedzą państwo, jaka to żałosna scena? A tak ładnie mi się wszystko ułożyło” — a [[faust|Faust]] prosi ją tylko o jedno: żeby przekazała pozdrowienia [[vergilius|Vergiliusowi]]. Saude odpowiada, iż ma mu przekazać, „żeby kiedyś wpadł się przywitać”, i pyta, czy Faust wie, co ma na myśli. Faust milknie i mówi „Tak”. Zostaje na tyłach, osłaniając odwrót, i umiera. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej. Przez długi czas nikt się nie odzywał.”
+Gregor i Ishmael chcą zatamować krwawienie. Saude odmawia. Spodziewa się kolejnych Inkwizytorów i zamierza ich zatrzymać. To [[faust|Faust]] oferuje, że przekaże Vergiliusowi pozdrowienia. Saude poprawia ją: „…Proszę mu przekazać, żeby kiedyś wpadł się przywitać. Wie pani, co mam na myśli?” Faust odpowiada po chwili. Załoga rusza dalej w milczeniu. [[lcc|Dante zapisze]], że Saude i Effie zginęli podczas operacji.
 }}
 
 {{model pewnosc=50 pytanie="Co Saude miała na myśli, mówiąc „żeby kiedyś wpadł się przywitać”?"
-Zna Vergiliusa na tyle, że przyszła na spotkanie w kasynie właśnie dla niego, a wcześniej żałowała, że „tym razem tak chciałam chociaż się przywitać…”. Pozdrowienie brzmi więc jak prywatna wiadomość, nie służbowa — zaproszenie do rozmowy, która nigdy się nie odbędzie, albo aluzja do czegoś, czego opowieść jeszcze nie pokazała. Faust rozumie ją bez wyjaśnień, ale odpowiada jednym słowem, więc czytelnik zostaje z tym samym domysłem ([[vergilius|Vergilius]]).
+W [[punkt-zbiorki|lombardzie]] liczyła, że zobaczy przewodnika. Przy [[znana-twarz-na-drodze|wozie LCC]] żałowała, że znowu nie zdążyła się przywitać. Teraz odwraca role. To [[vergilius|Vergilius]] ma wpaść do niej. Może to jej sposób na pożegnanie bez wypowiadania słowa „żegnaj”. Faust nie wyjaśnia, jak sama zrozumiała tę prośbę.
+}}
+
+## Relacje
+
+{{opracowanie
+**[[effie|Effie]].** W [[znana-twarz-na-drodze|drodze do Calw]] razem żartują, że mogliby zastąpić Grzeszników u boku Vergiliusa. W filii Saude dwa razy pyta o Effiego. Najpierw szuka potwierdzenia, że żyje. Za drugim sama wypowiada to, czego nie mówi jej żaden z Grzeszników.
 }}

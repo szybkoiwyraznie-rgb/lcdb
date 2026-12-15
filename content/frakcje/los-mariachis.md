@@ -8,6 +8,22 @@ epizody: [uk, uk-2, porywajacy-taniec, wejscie-zawodniczki, stoj-no, zwyciezca]
 watki: [skarb-u-kresu-piekla]
 konteksty: [piniata, sublimacja-psychologia]
 tagi: [los-mariachis, kasyno, j-corp, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Gdzie działa"
+    zmiana: "084 i 087. Ostrzeżenie dotyczy gospodarzy następnego piętra, nie całej okolicy."
+    poprzednio: |
+      Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Czwartka przy stole"
+    zmiana: "094. Aida powołuje się na zabawę także po przegranej."
+    poprzednio: |
+      Aida reprezentuje ich przy stole jako jedyna osoba z organizacji, która mówi. Po przegranej nie zgadza się z werdyktem i sięga po ludzi — „Skoro przyprowadziłaś przyjaciół, to ja też przedstawię wam paru moich.” — a na zarzut [[gregor|Gregora]], że przecież „hazard jest wyłącznie dla zabawy”, odpowiada śmiechem: „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]). Zasada zabawy obowiązuje więc tak długo, jak długo wygrywają.
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "084. Rozdzielono oceny dwóch mariachi i groźbę pod adresem gościa."
+    poprzednio: |
+      Etap 2-12 dopowiada kult sali: „Taniec to okno duszy” i „Bez czystego, przejrzystego serca nic nie traci sensu tak jak taniec”; to on odrzuca lekcję [[don-quixote|Don Quixote]] („Ta się nie nada”, „W jej ruchach nie ma szczerości”), grozi szlochającemu gościowi „imprezą z gościem w roli piniaty” i wykrzyka „Doskonałość!” po tańcu Sinclaira. Wyższe piętro ostrzega: „z tymi na górze się nie dogadacie. Oni nie mają pojęcia o zabawie.” ([[sublimacja|Sublimacja]]).
 utworzono: 2026-12-04
 ---
 
@@ -22,7 +38,7 @@ Zasad uśmiechu nie tłumaczą — ich uwaga obraca się za to głośniej ku tem
 }}
 
 {{opracowanie
-Etap 2-12 dopowiada kult sali: „Taniec to okno duszy” i „Bez czystego, przejrzystego serca nic nie traci sensu tak jak taniec”; to on odrzuca lekcję [[don-quixote|Don Quixote]] („Ta się nie nada”, „W jej ruchach nie ma szczerości”), grozi szlochającemu gościowi „imprezą z gościem w roli piniaty” i wykrzyka „Doskonałość!” po tańcu Sinclaira. Wyższe piętro ostrzega: „z tymi na górze się nie dogadacie. Oni nie mają pojęcia o zabawie.” ([[sublimacja|Sublimacja]]).
+„Taniec to okno duszy”. [[sublimacja|Wesoły mariachi]] zachwyca się ruchem nadgarstka Sinclaira. Żwawy mariachi krytykuje ruchy Don Quixote, bo nie dostrzega w nim szczerości. Gościowi, który nie umie powstrzymać łez, grożą za to, że zepsuje nastrój. Na tym piętrze można pokazać ból, byle umieć go zatańczyć.
 }}
 
 ## Czwartka przy stole
@@ -32,11 +48,11 @@ Na [[kasyno-najwyzsze-pietro|najwyższym piętrze]] okazuje się, że Los Mariac
 }}
 
 {{opracowanie
-Aida reprezentuje ich przy stole jako jedyna osoba z organizacji, która mówi. Po przegranej nie zgadza się z werdyktem i sięga po ludzi — „Skoro przyprowadziłaś przyjaciół, to ja też przedstawię wam paru moich.” — a na zarzut [[gregor|Gregora]], że przecież „hazard jest wyłącznie dla zabawy”, odpowiada śmiechem: „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]). Zasada zabawy obowiązuje więc tak długo, jak długo wygrywają.
+Kiedy [[gregor|Gregor]] przypomina Aidzie, że hazard miał być zabawą, ona wcale się z nim nie spiera. „A nie jest tak zabawniej, niż od razu pogodzić się z wynikiem?” Na [[nie-wnosze-sprzeciwu|zakończenie partii]] zaprasza swoich ludzi do bójki.
 }}
 
 ## Gdzie działa
 
 {{opracowanie
-Organizacja trzyma się [[zaulki|Zaułków]] [[dystrykt-10|Dystryktu 10]] — terenu [[j-corp|J Corp.]], gdzie kasyno, lombardy i turnieje wyznaczają rytm dnia ([[j-corp|J Corp.]]; [[gniazdo-rozpusty|Gniazdo rozpusty]]).
+W [[dystrykt-10|Dystrykcie 10]] ich reguły obowiązują na [[kasyno-poziom-2|drugim poziomie kasyna]]. Wesoły mariachi ostrzega przed gospodarzami następnego piętra: „Oni nie mają pojęcia o zabawie”.
 }}

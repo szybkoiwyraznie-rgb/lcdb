@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
+Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Przy pierwszym spotkaniu mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
 }}
 
 ## Akta Grzesznika
@@ -97,6 +97,7 @@ Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] liczy to, co 
 
 {{opracowanie
 W etapie 3-6 zamyka bezradność walki dwoma zdaniami, bez jednego zbędnego słowa: „Co się odetnie, to odrasta. Trudno prowadzić walkę.” Gdy [[heathcliff|Heathcliff]] wybucha, on już wie, że to nie zmęczenie, tylko mechanizm ([[pociski-hp|Pociski HP]]).
+}}
 
 {{opracowanie
 W etapie 3-11 mówi o wrogach jak o instytucji i to on nazywa ich wartość: „Nagel und Hammer… Skrzydło, które ponad wszystko ceni doświadczenie.” Na pytanie [[dante|Dantego]] dopowiada formułą, którą wyraźnie skądś zna: „Człowiekowi przeznaczone jest doświadczać i działać na miarę własnej wartości… Tak mówią o doświadczeniu.” Reszta rozmowy o sądzie i herezji go nie zajmuje — odpowiada tylko wtedy, gdy trzeba podać definicję ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
@@ -110,7 +111,61 @@ W etapie 3-15 mówi o sobie pierwszy raz w całej kronice — i robi to przy sto
 Notatka Dantego z 984.4.22 przywołuje Meursaulta jako świadka wewnętrznego porządku [[n-corp|N Corp.]]: „Z rozmowy z Meursaultem wnioskuję, że w firmie naprawdę istnieją dwie frakcje: Gwoździe i Młoty”, a „Inkwizytorzy”, których Grzesznicy spotkali, „przynajmniej za czasów, gdy pracował tam Meursault, nie rzucali się w oczy i nie stanowili głównego nurtu”. Z jego słów wynika więc, że sąd nad [[calw|Calw]] jest nowszą i poboczną twarzą firmy, a nie jej codziennością ([[nagel-und-hammer|Nagel und Hammer]]; [[herezja|Herezja]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Potrafi powiedzieć, co odróżnia [[znieksztalcenie|Zniekształcenie]] od Anomalii. Widział to kilka razy. O miejscach ani okolicznościach tych spotkań nie mówi nic. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Przechodzi tam, gdzie jest mniej ludzi. Samym tym gestem wzrusza Gregora, który zdążył już przypisać mu zupełnie inne pobudki. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Po złapaniu gospodarza z Heathcliffem ocenia warunki, w jakich ma powstać następny posiłek. Pleśń i stęchlizna skłaniają go do wniosku, że bezpieczniej byłoby gotować na dworze ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Zmuszony do degustacji wylicza wady dania, a potem wyjaśnia własną oszczędność słów. Zbyt wiele szczegółów utrudnia ludziom zrozumienie sedna. Przyjmuje propozycję Hong Lu, chociaż nie przepada za pomocnikami ([[to-nie-koniec|To nie koniec]]).
+}}
+
+{{opracowanie
+[[kwadraty-piec-centymetrow|W czapce Gregora]] sam wydaje takie polecenia, jakich według akt potrzebuje. Zamiast gwiazdki Don Quixote mają być kwadraty o boku pięciu centymetrów. Dante nigdy jeszcze nie widział u niego takiej charyzmy.
+}}
+
+{{opracowanie
+Jego kurczak wygląda jak na zdjęciu z książki kucharskiej. Po długiej degustacji gospodarz nie potrafi wskazać wady smaku, zapachu ani podania, a jednak odrzuca potrawę. Meursault uznaje porażkę bez żalu ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Prostuje uwagę Charon. Oprócz oczu maskotka ma jeszcze kończyny i tułów ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Wylicza, ile drogi zostało do celu i ile należałoby jeszcze przejechać ze względu na harmonogram. Charon wystarcza do podjęcia decyzji jedna przesłanka. Chce jej się spać ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Przyznaje rację Outis, gdy ta proponuje czekać. Kiedy Dante wybiera inaczej, Meursault od razu deklaruje, że wykona polecenie ([[znany-bol|Znany ból]]).
+}}
+
+{{opracowanie
+Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki na kolei ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
+
+{{opracowanie
+**[[outis|Outis]].** W [[znany-bol|Gnieździe]] uważa, że rozsądniej posłuchać jej i zaczekać. Kiedy Dante decyduje, że poskromią Anomalię, Meursault odpowiada: „Skoro taka decyzja, wykonam.” Outis jeszcze [[niebieskawa-ciecz|przypomni]], że ostrzegała.
+}}
+
+{{opracowanie
+[[heathcliff|Heathcliff]] wpycha mu do ust nieudaną potrawę i po chwili podejrzewa, że degustatora coś opętało. Później właśnie na pochwale Meursaulta tak mu zależy. Wystarczy, że szef kuchni doceni jego wprawę przy obieraniu kartofli ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
 
 {{opracowanie
 **[[dante|Dante]].** Uprzejmy wobec Kierownika, ale tak, że Dante czuje w tej uprzejmości pustkę.

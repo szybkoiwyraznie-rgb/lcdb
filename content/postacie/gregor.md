@@ -14,6 +14,47 @@ dzielnice: [zaulki]
 konteksty: [przemiana]
 tagi: [autobus, wojna]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "114 i 116. Gregor nie usłyszał od przewodnika dwóch różnych adresów."
+    poprzednio: |
+      W etapie 3-2 pierwszy dostrzega nieścisłość celu: „Swoją drogą, wcześniej chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11, a przejęzyczyłeś się z tym K Corp., co?” — i dostaje potwierdzenie: „Dobrze usłyszałeś, Gregor. Jedziemy do Gniazdo K Corp.” ([[kontrola|Kontrola]]). Na punkcie kontrolnym nalega do towarzyszy: „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora.” ([[sinclair|Sinclair]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Obok żartów Rodion widać, kiedy Gregor protestuje i kiedy sam liczy na jej towarzystwo."
+    poprzednio: |
+      **[[rodion|Rodion]].** Nazywa go Gregiem i złotkiem. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Nie trzeba porównywać go z całą załogą, żeby pokazać, jak łagodzi spory."
+    poprzednio: |
+      Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Kolejność nie pozwala przypisać zatrzymania ręki tym słowom."
+    poprzednio: |
+      W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego ręka zamiera przed fałszywym ogryzkiem z jej głową na słowa „Nie chciałam umierać.”. Chwilę później staje twarzą w twarz z [[hermann|Hermann]], która pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”, a Hermann zapowiada: „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Cywilka osuwa się po ścianie po odcięciu ręki. Nie ma przebicia gardła. O życie prosi Gregor."
+    poprzednio: |
+      W głębi własnych wspomnień jego owadzia ręka żyje własnym życiem i przebija gardło Życzliwego obywatela ze wspomnień; Gregor błaga towarzyszy, by mu ją odcięli, lecz z kikuta „zaczyna odrastać nowa ręka”. Wyrzuca wtedy z siebie: „Ja nawet nie poszedłem na wojnę z własnej woli…”, a [[yuri|Yuri]] prosi: „Po prostu żyj, proszę… Przecież nikt z nas nie wpadł w tę tragedię z własnej woli.” ([[wojna-sie-skonczyla|Wojna się skończyła]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Gregor chwali znalezienie pracy, zanim pozna jej warunki."
+    poprzednio: |
+      **[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dante poprawia się: drzwi były już otwarte."
+    poprzednio: |
+      Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Pole bitwy ma nazwę. Relację między nazwami wojen ocenia osobno wątek Wojny Gniazd."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Weterani G Corp. poznają jego twarz i mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). W [[glebia-jazni|Głębi Jaźni]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”, a Gregor pyta: „Cz-czemu znowu…” ([[moje-wspomnienia|Moje wspomnienia]]). Tomah krzyczy, że ludzie „z sąsiedniego Gniazda” nie mogą już chodzić bez laski, a Yuri pyta: „W tamtym Gnieździe wszyscy pracownicy… przeszli operację?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Gregor walczył więc w Wojnie Dymnej, a G Corp. miało w niej swoje Gniazdo. Opowieść nie mówi jednak wprost, czy Wojna Dymna to ta sama wojna, którą Gniazda „toczyły kiedyś ze sobą”.
   - data: "2026-12-01 22:00"
     fragment: Podróż
     zmiana: "W finale Canto I Hermann nazywa Gregora „synu” i mówi o zdolności, którą mu dała — trop operującej go dyrektor Hermann zebrał drugi niezależny ślad, a przy szybie Mefistophelesa wisi maska „po dwóch osobach”."
@@ -62,7 +103,7 @@ Grzesznik z „robaczą ręką”, mówiący potocznie i z przekąsem, jak robot
 }}
 
 {{opracowanie
-Wśród Grzeszników najlepiej rozumie, jak żyje się z pracy na zlecenie, i jako jedyny próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
+Zna życie z pracy na zlecenie. W autobusie próbuje załagodzić spory, zanim wybuchną: zagaduje nowych, pyta szeptem, o co chodzi, studzi cudzą pogardę. Akta mówią, że pod wpływem silnych emocji jego ciało „zmienia się w tkankę owada”. Za żartami kryje wojnę. Robacza ręka to ślad po [[g-corp|dawnym G Corp.]], gdzie przeszedł augmentację biomimetyczną. Był tam kierownikiem działu i twarzą z plakatów, którym salutowali żołnierze. Wojna skończyła się dziesięć lat temu. Medal Gregor sprzedał, bo „Właściciel mieszkania naciskał o czynsz”. Dawni towarzysze nazywają go zdrajcą, a dawny dyrektor mówi, że uciekł z G Corp. Gregor nie broni się przed tym. Mówi tylko, że „niewiele się różni” od nich ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 }}
 
 ## Akta Grzesznika
@@ -125,8 +166,8 @@ W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tę
 Gdy Vergilius oznajmia, że nie zejdzie z nimi do filii, bo byłaby to „wycieczka krajoznawcza”, Gregor tłumaczy to po swojemu: „…Krótko mówiąc: idźcie, dajcie się porządnie obić i posiekać” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy Gregor walczył w wojnie Gniazd?"
-Gregor wie, że Gniazda „posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”, a pytanie o wojnę odbiera mu humor ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). Weterani G Corp. poznają jego twarz i mówią, że porzucono ich, „ledwie przegraliśmy wojnę” ([[porzucone-robactwo|Porzucone robactwo]]). W [[glebia-jazni|Głębi Jaźni]] Grzesznicy trafiają na pole bitwy, nad którym stoi napis: W samym środku Wojny Dymnej. Outis ocenia, że to „co najmniej siedemdziesiąty dzień od wybuchu Wojny Dymnej”, a Gregor pyta: „Cz-czemu znowu…” ([[moje-wspomnienia|Moje wspomnienia]]). Tomah krzyczy, że ludzie „z sąsiedniego Gniazda” nie mogą już chodzić bez laski, a Yuri pyta: „W tamtym Gnieździe wszyscy pracownicy… przeszli operację?” ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]). Gregor walczył więc w Wojnie Dymnej, a G Corp. miało w niej swoje Gniazdo. Opowieść nie mówi jednak wprost, czy Wojna Dymna to ta sama wojna, którą Gniazda „toczyły kiedyś ze sobą”.
+{{opracowanie
+W [[moje-wspomnienia|pamięci Gregora]] wyprawa trafia w sam środek Wojny Dymnej. [[u-nas-niby-bylo-inaczej|Tomah]] mówi o ludziach z sąsiedniego Gniazda. Gregor sam pamięta, jak [[dwie-druzyny|gotował dla towarzyszy broni]]. Czy to ta wojna, o której wcześniej mówił ogólnie, wspominając [[wojna-gniazd|walczące Gniazda]], pozostaje osobnym pytaniem.
 }}
 
 {{opracowanie
@@ -146,7 +187,7 @@ Gdy Hopkins zostawia ich w trującym gazie, Gregor wyjmuje maskę przeciwgazową
 }}
 
 {{opracowanie
-Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
+Na kolejnym piętrze słyszy coś, czego inni nie słyszą. Choć „dotąd nie wysuwał się na czoło”, idzie przodem i „jak zahipnotyzowany” staje przy otwartych drzwiach izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Gregor pyta: „…T-to… sen? Koszmar? Cz-czemu znowu…”. Wita go dawny podwładny, [[tomah|Tomah]]: „Och! Pan kierownik Gregor! Czołem, panie kierowniku!”. Gregor zbywa go wymówką, że Rodion „dopiero co przeszła zabieg”, i niemal go odpycha. Potem mówi do Faust: „…moje wspomnienia”. Faust poprawia, że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
 {{opracowanie
@@ -159,11 +200,11 @@ Tomah mówi, że Gregora „Operowała go osobiście dyrektorka Hermann, najleps
 
 
 {{opracowanie
-W głębi własnych wspomnień jego owadzia ręka żyje własnym życiem i przebija gardło Życzliwego obywatela ze wspomnień; Gregor błaga towarzyszy, by mu ją odcięli, lecz z kikuta „zaczyna odrastać nowa ręka”. Wyrzuca wtedy z siebie: „Ja nawet nie poszedłem na wojnę z własnej woli…”, a [[yuri|Yuri]] prosi: „Po prostu żyj, proszę… Przecież nikt z nas nie wpadł w tę tragedię z własnej woli.” ([[wojna-sie-skonczyla|Wojna się skończyła]]).
+We wspomnieniu jego ręka zatrzymuje się tuż przed gardłem cywilki. Nie potrafi jej cofnąć, potrafi za to zażądać, by mu ją odcięto. Odcięta odrasta. Kiedy wraca pytanie [[yuri|Yuri]], czy grzechem było przeżyć, to Gregor ją prosi: „Po prostu żyj, proszę…”. Sam przed chwilą przyznał, że nawet na wojnę nie poszedł z własnej woli ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 {{opracowanie
-W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego ręka zamiera przed fałszywym ogryzkiem z jej głową na słowa „Nie chciałam umierać.”. Chwilę później staje twarzą w twarz z [[hermann|Hermann]], która pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”, a Hermann zapowiada: „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
+W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego ręka zamiera, zanim z ust postaci o twarzy Yuri padnie „Nie chciałam umierać”. Chwilę później staje twarzą w twarz z [[hermann|Hermann]], która pyta: „Dbasz o mój prezent, synu? Nie dałam ci go po to, żebyś skończył w takim stanie.”. Gregor odpowiada: „Nigdy… o to nie prosiłem… ani razu…”, a Hermann zapowiada: „Ta zdolność to wcale nie wszystko, co ci dałam.” ([[prezent-dla-syna|Prezent dla syna]]; [[kroje-jablka|Kroję jabłka]]).
 }}
 
 {{opracowanie
@@ -224,7 +265,7 @@ Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, n
 ### Canto III
 
 {{opracowanie
-W etapie 3-2 pierwszy dostrzega nieścisłość celu: „Swoją drogą, wcześniej chciałeś powiedzieć, że jedziemy do Zaułków Dystryktu 11, a przejęzyczyłeś się z tym K Corp., co?” — i dostaje potwierdzenie: „Dobrze usłyszałeś, Gregor. Jedziemy do Gniazdo K Corp.” ([[kontrola|Kontrola]]). Na punkcie kontrolnym nalega do towarzyszy: „Co jakiś czas słychać było pochlipywanie Sinclaira i uspokajające szepty Rodion i Gregora.” ([[sinclair|Sinclair]]).
+[[kontrola|Przed odprawą]] próbuje podsunąć Vergiliusowi inny cel podróży. Gdyby chodziło o Zaułki, nie musieliby wjeżdżać do Gniazda. W kolejce razem z Rodion uspokaja [[sinclair|Sinclaira]]. Kiedy Dante pyta, co się dzieje, oboje tylko kręcą głowami.
 }}
 
 {{opracowanie
@@ -233,6 +274,7 @@ Na punkcie kontrolnym odpowiada pierwszy i to jego odpowiedź ustawia całą kol
 
 {{opracowanie
 Widzi za szybą to, co inni przeliczają: „Tam to już nawet nie czekają, tylko po prostu siedzą na podłodze.” — „Widać stoją tak od dobrych paru godzin.” ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
+}}
 
 {{opracowanie
 W etapie 3-10 bierze na siebie rolę, której nikt inny nie chce: negocjatora. Gdy [[n-corp|Inkwizytorzy]] zamykają drogę do [[calw|Calw]], ogłasza „Wycieczka…! To jest autobus wycieczkowy.”, a narrator notuje, że Grzesznicy „w mgnieniu oka zmienieni w turystów, wymienili w milczeniu spojrzenia”. Próbuje dalej — „Dobra. Powiedzcie, jak, to nie ma sprawy.” — i płaci za to upokorzeniem: „Drżące kąciki jego ust wyglądały nad wyraz żałośnie”, a [[rodion|Rodion]] dopowiada o „ambicjach kabaretowych” ([[droga-do-calw|Droga do Calw]]).
@@ -246,7 +288,57 @@ W Świecie Lustrzanym dostaje Tożsamość, która robi z niego Fiksera [[stowar
 W finale Canto siedzi w autobusie, który „na siłę” udaje wesoły, i czepia się rzeczy najmniejszej: „Charon, przecież do Bożego Narodzenia jeszcze kawał czasu?”. Charon odpowiada „Nie psuj Charon zabawy, robaczy jegomościu”, a Gregor obrusza się nie o kolędę, tylko o to, jak go nazywa: „Robaczy… Ej, a ja raz porządnie zwróciłem się do ciebie po imieniu!”. Rodion podjudza go, żeby mówił do niej „pani kierowco”, i Gregor rezygnuje z walki jednym „Kh…”. To jego cała rola w tej scenie — ktoś, kto pilnuje form, kiedy wszystkim innym już nie zależy ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
 }}
 
+### Intervallo I
+
+{{opracowanie
+Chce przeczekać zamieszanie, dopóki kurogłowi zostawiają ich w spokoju. Nieznajomy zgadza się z nim i podnosi kamień. Po walce wystarczy, że nazwie Gregora kolegą okularnikiem, by ten zamiast żądać wyjaśnień zaczął go przepraszać. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
+{{opracowanie
+Do gotowania zgłasza się z wojennym doświadczeniem. Pamięta płaczących ze wzruszenia żołnierzy. Gdy sam jest bliski łez, przyczyną okazuje się Meursault, który wybrał jego kuchnię wyłącznie dla wyrównania liczebności obu drużyn. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Pyta Dantego, od kiedy człowiek bez pamięci jest wybrednym krytykiem kulinarnym. Sam czeka na opinię gospodarza z taką nadzieją, że bierze milczenie Kierownika za zapowiedź sukcesu. Po niepowodzeniu szuka zastępstwa, aż wreszcie sam sobie dodaje otuchy ([[pogrzeb-w-ustach|Pogrzeb w ustach]], [[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Wątpi, czy właściciel mógł w kilku sylabach zawrzeć cały wywód Dantego. Na pytanie, czy sam spróbował dania, nie znajduje ani jednej. Czapkę oddaje Meursaultowi, a w zgubionym przepisie szuka miejsca na serce i wysiłek ([[to-nie-koniec|To nie koniec]], [[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Zaczyna pytać o spalarkę. Na widok miny Ishmael woli już nie kończyć zdania ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Próbuje się dowiedzieć, czy przestrzeń za Tylnymi Drzwiami to Osobliwość. Słyszy tylko, że Korytarz jest Korytarzem. Na dalsze pytania brakuje mu sił ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Początkowo tłumaczy zainteresowanie kamer umierającymi upodobaniami widzów. Traci pewność, gdy maszyny odcinają drogę tym, którzy chcą pomóc ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
+
+{{opracowanie
+Powątpiewa, czy widzieli już dość Anomalii, by wiedzieć, co jest dla nich zwykłe. Jedną różnicę słyszy od razu. Tym razem wokół krzyczą gapie ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
+{{opracowanie
+Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak pocieszyć Don Quixote. Przekonuje ją, że [[strona-czterdziesta-druga|spotkanie po długiej rozłące]] wzrusza bardziej.
+}}
+
 ## Relacje
+
+{{opracowanie
+**[[hermann|Hermann]].** To, o czym [[u-nas-niby-bylo-inaczej|Tomah]] opowiada z podziwem, Gregor pamięta jako coś, czego nie chciał. Gdy Hermann pyta, czy dba o jej [[prezent-dla-syna|prezent]], znów musi to powiedzieć. Ona nazywa go synem. On ani razu w tej rozmowie nie nazywa jej matką.
+}}
+
+{{opracowanie
+**[[tomah|Tomah]].** Najpierw to Tomah łapie ich za kołnierze i każe biec do [[moje-wspomnienia|schronu]]. Kiedy chce zabrać Gregora na czoło oddziału, kierownik wreszcie odpowiada na pochwały: „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Za [[ratujcie-mnie|trzecim razem]] Dante już czeka na rozkaz. Zamiast niego słyszy prośbę o ratunek.
+}}
 
 {{opracowanie
 **[[dante|Dante]].** „Szef” — Gregor traktuje go jak brygadzistę, z którym trzeba się jakoś dogadać, a gdy Dantemu wymyka się „Robaczy jegom…”, tylko go poprawia: „Powtórzę: nazywam się Gregor”. Jemu jednemu mówi coś o wojnie i radzi mu, czego lepiej nie wiedzieć. Z nim się zgadza, że reszta jest pokręcona.
@@ -257,7 +349,7 @@ W finale Canto siedzi w autobusie, który „na siłę” udaje wesoły, i czepi
 }}
 
 {{opracowanie
-**[[yuri|Yuri]].** Pierwszy, który zagaduje ją życzliwie, i pierwszy, który rozumie jej kontrakt. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+**[[yuri|Yuri]].** Zagaduje ją życzliwie, ale o tym, że liczy na przedłużenie kontraktu, dowiaduje się dopiero po pytaniu Ishmael. Po walce z weteranami przeprasza ją za słowa o piętnie „z upadłego Skrzydła”. Ona odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”. W trującym gazie oddaje jej maskę po Ayi i mówi, że trzeba dalej żyć, „bezczelnie i uparcie” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
@@ -269,7 +361,7 @@ W finale Canto siedzi w autobusie, który „na siłę” udaje wesoły, i czepi
 }}
 
 {{opracowanie
-**[[rodion|Rodion]].** Nazywa go Gregiem i złotkiem. W filii straszy go martwym robalem, ale gdy widzi, że Gregor naprawdę się boi, poważnieje: „…Greg? Aż tak ci to przeszkadzało?” ([[smrod-z-podziemi|Smród z podziemi]]).
+**[[rodion|Rodion]].** W [[smrod-z-podziemi|filii]] daje jej do zrozumienia, że nie chce mieć pod nosem martwego robala. Na próżno. Jej śmiech cichnie dopiero po jego krzyku. Później sam daje jej znać, kiedy ma dość. Za [[nucenie|siódmym razem]] przerywa opowieść o zwycięskiej karcie i pyta o cel podróży. A gdy Rodion wybiera [[dwie-druzyny|kuchnię Ryōshū]], to Gregor chce wiedzieć, czemu tak łatwo przyszło jej stanąć po przeciwnej stronie.
 }}
 
 {{opracowanie

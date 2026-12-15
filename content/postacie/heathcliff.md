@@ -9,10 +9,45 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu]
-pojecia: [ego]
+pojecia: [ego, syndykaty]
 konteksty: [wichrowe-wzgorza]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wspomnienie należy do Dantego. Nie ma potrzeby rozstrzygać, czy to pierwszy taki żart."
+    poprzednio: |
+      W [[ostatni-strzal|Ostatnim strzale]] nie ma go w kadrze — jest tylko we wspomnieniu [[dante|Dantego]], który w uścisku [[guido-wytrwaly|Guido]] myśli: „Przypomniał mi się Heathcliff, który kiedyś groźnie dopytywał, czy nie da się jakoś sprawdzić, co właściwie siedzi w tym zegarze. Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…”. To pierwszy raz, kiedy Dante żałuje, że ktoś z Grzeszników tego nie widzi — a nie że ktoś to widzi ([[zegarowa-glowa|Zegarowa głowa]]; [[ostatni-strzal|Ostatni strzał]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Przy Guido spór schodzi na dalszy plan."
+    poprzednio: |
+      Jedyne, co go powstrzymuje, to zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i ta kłótnia nie gaśnie.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Ostrzeżenie w Gnieździe uzupełnia pierwsze starcie."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** Jego ofiara: zabity za to, że stanął w obronie Kierownika.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Brak podstaw do wyłączności. Zmiana zachowania nie przesądza o zgodzie."
+    poprzednio: |
+      **[[vergilius|Vergilius]].** Jedyny, przed którym się cofa.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Początkowe groźby nie wyczerpują stosunku do Dantego po spotkaniu z Młotami."
+    poprzednio: |
+      **[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą robotę.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Oboje potrafią złapać drugie na słowie."
+    poprzednio: |
+      **[[ishmael|Ishmael]].** Najdłuższa kłótnia w autobusie: ona wytyka mu, że jest „najgłośniejszy” i „prostak z gęby i z charakteru”, on każde jej słowo bierze do siebie.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przy izolatce to Sinclair mówi i to jemu zbiera się na wymioty."
+    poprzednio: |
+      Gdy Ishmael przewiązuje Yuri węzeł na pasku maski, Heathcliff rzuca zaczepnie: „Co jest? Od kiedy z was takie przyjaciółeczki?”. Podczas ucieczki przed olbrzymią dłonią wytyka Faust, że „wszystko wie”, a niewiele ustaliła, przy izolatce na słowa Yuri o nauczaniu Charon mruczy „Wątpię…” i zaraz na widok gnijącego korpusu wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -30,7 +65,7 @@ Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwali
 }}
 
 {{opracowanie
-Jedyne, co go powstrzymuje, to zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i ta kłótnia nie gaśnie.
+Potrafi go powstrzymać zimne spojrzenie [[vergilius|Vergiliusa]]: Heathcliff piorunuje go wzrokiem, „ale nie śmie mu się postawić”. Z [[ishmael|Ishmael]] kłóci się od pierwszego dnia i nawet gdy oboje bronią Dantego przed [[pozoga-2|Guidem]], każde robi to po swojemu.
 }}
 
 ## Akta Grzesznika
@@ -103,7 +138,7 @@ W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-heath
 
 
 {{opracowanie
-Gdy Ishmael przewiązuje Yuri węzeł na pasku maski, Heathcliff rzuca zaczepnie: „Co jest? Od kiedy z was takie przyjaciółeczki?”. Podczas ucieczki przed olbrzymią dłonią wytyka Faust, że „wszystko wie”, a niewiele ustaliła, przy izolatce na słowa Yuri o nauczaniu Charon mruczy „Wątpię…” i zaraz na widok gnijącego korpusu wymiotuje razem z Sinclairem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
+Po radzie Ishmael dla Yuri Heathcliff pyta: „Co jest? Od kiedy z was takie przyjaciółeczki?”. W czasie ucieczki przed dłonią domaga się od Faust natychmiastowej odpowiedzi. Pod izolatką wątpi w radość Charon już nie on, lecz [[sinclair|Sinclair]] ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[ratujcie-mnie|Ratujcie mnie]]; [[jednym-kosem|Jednym kęsem]]).
 }}
 
 ### Canto II
@@ -165,6 +200,7 @@ Za szklaną ścianą [[punkt-kontrolny-k-corp|punktu kontrolnego]] widzi to, co 
 
 {{opracowanie
 W etapie 3-6 pierwsza pęka jego cierpliwość, „i tak wisząca na włosku”, gdy śmiertelne rany ochrony K Corp. goją się po jednym pocisku. Wybucha wprost: „Mam dość! Robimy najbardziej bezsensowną rzecz na świecie! Kapujecie?!” Nikt się z nim nie spiera — [[faust|Faust]] przypomina tylko, że „zadzieranie ze Skrzydłem nie ma sensu”, a [[rodion|Rodion]] dodaje ironicznie, że „ten bezsens będzie widać tak na bieżąco” ([[pociski-hp|Pociski HP]]).
+}}
 
 {{opracowanie
 Na drodze do [[calw|Calw]] pierwszy zrywa przedstawienie: gdy Inkwizytor żąda głowy Dantego, wybucha — „Słucham, słucham i co to za brednie? Ej, nawet jak wyglądamy na frajerów, to myślicie, że to łykniemy?” — i to on, a nie Kierownik, odpowiada za wszystkich: „Żałosne zera, tsk. Kto tu mi każe klękać?”. [[dante|Dante]] notuje własne zdziwienie: „Heathcliff… aż tak się za mną…”, a odpowiedzią jest tylko szyderstwo ([[droga-do-calw|Droga do Calw]]).
@@ -178,22 +214,72 @@ W etapie 3-15 jako jedyny zamienia rozmowę o herezji w żądanie deklaracji. Pr
 W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathcliff nie wypowiada w tej scenie: „Zgadzam się z panem Heathcliffem”. W ustach chłopca oznacza ono, że to Heathcliff pierwszy powiedział, iż nawet z protezą zamiast głowy [[dante|Dante]] byłby tym samym człowiekiem — zdanie, które wcześniej wisiało w powietrzu jako odpowiedź na pytanie Sinclaira. Heathcliff nie zabiera tu głosu, ale jego sąd o ludziach okazuje się jednym z argumentów, które trzymają chłopca w szeregu ([[odwaga|Odwaga]]; [[zegarowa-glowa|Zegarowa głowa]]).
 }}
 
+{{opracowanie
+W [[ostatni-strzal|uścisku Guida]] Dante przypomina sobie, jak Heathcliff chciał sprawdzić, co mieści się w zegarze. „Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…” Tym razem to Kierownik kończy w myślach żart, który zaczął Heathcliff.
+}}
+
+### Intervallo I
+
+{{opracowanie
+Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z Syndykatu chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Chciał jak najprędzej rozprawić się z kurami. Po odzyskaniu przytomności czuje w ustach bulion i mówi „nas”, jakby wciąż należał do stada. Z tego splątania zostaje mu w pamięci coś, czego nie powiedział im sąsiad gospodarza. Gospodarz miał zgubić tajny przepis. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
+{{opracowanie
+Razem z Meursaultem łapie gospodarza. Gorzej idzie mu z patelnią. Chce pokazać, co umie zrobić z jajkiem, lecz zaskoczony gorącem roztrzaskuje patelnię o ścianę ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+O kartofle upomina się, gdy tylko słyszy, że Don Quixote wyrzuciła je z dania. Obiera je tak sprawnie, że Meursault nagradza go za sam kąt obierania. Mówi, że dla nędzarza nóż to luksus, a metalowa łyżka wystarczy ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Gdy gospodarz odrzuca nawet danie Meursaulta, chce, żeby ktoś zdarł mu maskę. Chwilę później w obrazie przekazanym przez Dantego o tę samą maskę pyta matka właściciela ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Pyta gospodarza, co może zaoferować w zamian za obiecany po drugiej stronie ulicy karnet. Na widok pluszaka ma już własne zastosowanie dla spalarki pojęć ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Na uwagę Rodion o nocnych burzach nawet się nie odgryza. Zostaje przed pokojem dłużej niż inni. Dopiero opór Faust sprawia, że chce sam sprawdzić, co kryje się za linią zakazu ([[grzmoty-za-sciana|Grzmoty za ścianą]]).
+}}
+
+{{opracowanie
+[[piate-drzwi-po-lewej|Faust i Dante]] znajdują go, gdy próbuje odczołgać się od czegoś w ciemności. Wynoszą go nieprzytomnego. Faust obawia się o jego stan psychiczny.
+}}
+
+### Canto IV
+
+{{opracowanie
+Pyta, czy to znowu Zniekształcenie jak w smażalni. Po tym, jak odłamek o mało go nie trafił, nie zamierza stać z boku. Mówi, że poszedłby nawet bez zgody Kierownika ([[znany-bol|Znany ból]]).
+}}
+
+{{opracowanie
+Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie. Gdy Sinclair ostrzega go przed czymś w górze, Heathcliff pada na ziemię ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Najdłuższa kłótnia w autobusie: ona wytyka mu, że jest „najgłośniejszy” i „prostak z gęby i z charakteru”, on każde jej słowo bierze do siebie.
+**[[ishmael|Ishmael]].** Wyłapuje, kiedy jej słowa rozmijają się z zachowaniem. Przy [[code-purple|bramie]] wystarcza uwaga o łapówce, żeby zapytać, czemu tak ją obchodzi coś, co kazała zignorować. Po [[zaginiony-przepis|powrocie do ludzkiej postaci]] sam się wystawia na podobny żart. Ishmael słyszy, że o kurach powiedział „my”.
 }}
 
 {{opracowanie
-**[[dante|Dante]].** Nie szanuje Kierownika — grozi mu i uważa wskrzeszanie za jego zwykłą robotę.
+**[[dante|Dante]].** W [[zasada-pierwsza|autobusie]] grozi mu i zabija Sinclaira, który próbuje go powstrzymać. W [[pozoga-2|Calw]] sam występuje przeciw komuś, kto obraża Dantego. Nadal mówi „Zegarowy Łeb”. Sinclair [[odwaga|powołuje się na niego]], kiedy zapewnia Kierownika, że z protezą zamiast głowy byłby tym samym człowiekiem.
 }}
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Jedyny, przed którym się cofa.
+**[[vergilius|Vergilius]].** Pod jego spojrzeniem potrafi urwać awanturę. Przy [[faust-wie-wszystko|kłótni nad mapą]] zamyka oczy, choć już zacisnął dłoń na pałce. Ale kiedy przewodnik zostaje w autobusie [[wycieczka-krajoznawcza|przed filią]], pyta go wprost: „Sam będziesz sobie leżał do góry brzuchem?”.
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** Jego ofiara: zabity za to, że stanął w obronie Kierownika.
+**[[sinclair|Sinclair]].** Zabija go, gdy ten próbuje [[zasada-pierwsza|osłonić Dantego]]. Później sam pada, ledwie usłyszy od Sinclaira: „Co? Panie Heathcliffie, nad panem!” ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
 {{opracowanie
@@ -212,8 +298,4 @@ Heathcliff to imię bohatera *Wichrowych Wzgórz* Emily Brontë (1847), znajdy p
 
 {{model
 Porywczość i „uczulenie” na tych, którzy się wywyższają, zbliżają Grzesznika do jego imiennika.
-}}
-
-{{opracowanie
-W [[ostatni-strzal|Ostatnim strzale]] nie ma go w kadrze — jest tylko we wspomnieniu [[dante|Dantego]], który w uścisku [[guido-wytrwaly|Guido]] myśli: „Przypomniał mi się Heathcliff, który kiedyś groźnie dopytywał, czy nie da się jakoś sprawdzić, co właściwie siedzi w tym zegarze. Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…”. To pierwszy raz, kiedy Dante żałuje, że ktoś z Grzeszników tego nie widzi — a nie że ktoś to widzi ([[zegarowa-glowa|Zegarowa głowa]]; [[ostatni-strzal|Ostatni strzał]]).
 }}

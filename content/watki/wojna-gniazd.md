@@ -5,9 +5,9 @@ tytul: Wojna Gniazd i Wojna Dymna
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [gregor, dante, yuri, tomah, outis]
-sceny: [lepiej-nie-wiedziec, cudze-wspomnienia, porzucone-robactwo, nic-sie-nie-skonczylo, moje-wspomnienia, u-nas-niby-bylo-inaczej]
-rozdzialy: [canto-i-nieprzynalezny]
-epizody: [etap-trojka, etap-szkodniki, etap-filia-d-02]
+sceny: [lepiej-nie-wiedziec, cudze-wspomnienia, porzucone-robactwo, nic-sie-nie-skonczylo, moje-wspomnienia, u-nas-niby-bylo-inaczej, dwie-druzyny]
+rozdzialy: [canto-i-nieprzynalezny, intervallo-i-hell-s-chicken]
+epizody: [etap-trojka, etap-szkodniki, etap-filia-d-02, kurczaki-w-gniezdzie]
 frakcje: [g-corp, rozbici-zolnierze]
 pojecia: [skrzydla, glebia-jazni]
 tagi: [wojna, g-corp, gniazda, gregor, pamiec]
@@ -77,4 +77,10 @@ Piętro niżej w filii dawny dyrektor poznaje w Gregorze swojego kierownika dzia
 
 {{opracowanie
 Trzecia wyprawa pokazuje, że stosunki między Skrzydłami bywają handlowe, nie tylko wojenne. [[effie|Effie]] mówi, że ludzie [[n-corp|N Corp.]] przeszli przez kontrolę [[k-corp|K Corp.]], choć Skrzydło „oficjalnie się z tym nie afiszowało”, i dodaje: „skoro K Corp. ich przepuściło, to może zawarli jakiś układ”. [[faust|Faust]] nie widzi w tym jeszcze wojny: „może się to skończyć na zwykłym starciu interesów”, a „nie można też wykluczyć, że tak naprawdę wcale nie chodzi im o Złotą Gałąź” ([[znana-twarz-na-drodze|Znana twarz na drodze]]; [[skrzydla|Skrzydła]]).
+}}
+
+## Konserwy
+
+{{opracowanie
+Kiedy [[dwie-druzyny|w barze]] potrzeba kucharza, [[gregor|Gregor]] wraca pamięcią do wojny. Z resztek i konserw gotował dla towarzyszy broni. Pamięta, że nawet ci, którzy przeszli najgorsze, jedli razem i płakali ze wzruszenia. Nie wymienia nazwy wojny.
 }}

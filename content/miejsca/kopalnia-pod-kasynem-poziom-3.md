@@ -7,6 +7,12 @@ dzielnica: dystrykt-10
 frakcja: j-corp
 watki: [skarb-u-kresu-piekla]
 tagi: [kasyno, j-corp, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Yi Sang odpowiada po słowach Faust. Ishmael dopiero wtedy komentuje żart. Nikt nie odchodzi."
+    poprzednio: |
+      Poziom -3 [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]] — pierwszy, o którym opowieść mówi przez zimno: „Robi się coraz zimniej.”, „Czemu jest tu coraz więcej lodu…?” ([[coraz-zimniej|Coraz zimniej]]). [[faust|Faust]] czyta z tego, że „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział „jesteśmy blisko Złotej Gałęzi”, a [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] z nadzieją, że „to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
 utworzono: 2026-12-06
 ---
 
@@ -30,7 +36,7 @@ Faust odpowiedziała jednak bez entuzjazmu (choć może tylko w moich uszach tak
 }}
 
 {{opracowanie
-Poziom -3 [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]] — pierwszy, o którym opowieść mówi przez zimno: „Robi się coraz zimniej.”, „Czemu jest tu coraz więcej lodu…?” ([[coraz-zimniej|Coraz zimniej]]). [[faust|Faust]] czyta z tego, że „im częstsze anomalie - i w tym sęk - tym lepszy to znak”, bo oddział „jesteśmy blisko Złotej Gałęzi”, a [[ishmael|Ishmael]] woła [[yi-sang|Yi Sanga]] z nadzieją, że „to nie był żart. Bo od niego zrobi się jeszcze zimniej.” ([[zlote-galezie|Złota Gałąź]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]).
+Im dalej od [[kopalnia-pod-kasynem-poziom-2|kontenerów]], tym więcej lodu. Sinclair pyta o przyczynę. [[coraz-zimniej|Faust]] pozwala Dantemu samemu odgadnąć, że zbliżają się do [[zlote-galezie|Złotej Gałęzi]]. Dopiero [[lodowy-zamek|Sonya]] opisze to miejsce sprzed przybycia Rodion: grotę pokrytą szronem.
 }}
 
 ## Gdzie to jest

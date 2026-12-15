@@ -4,10 +4,10 @@ slug: uliczka-w-poludniowym-sloncu
 tytul: Uliczka w południowym słońcu
 epizod: gniazdo-k-corp
 numer_sceny: "3-22k"
-kolejnosc: 93
-streszczenie: "Sinclair budzi się na rozgrzanej uliczce i po raz pierwszy widzi Demiana tak, jak go naprawdę widzi: bez kroków, bez cienia, bez świata, do którego należy. Demian mówi dwa zdania o jego przyszłości — „Kiedyś rozbijesz to wszystko i wyrwiesz się w górę”, „chcę zobaczyć ciebie całego, wydobytego na wierzch” — i Sinclair traci przytomność z zimna."
+kolejnosc: 94
+streszczenie: "Po Wigilii Sinclair budzi się na rozgrzanej uliczce. Słyszy głos Demiana i zastanawia się, dlaczego nigdy nie słyszał jego kroków."
 zapis: rozgrywka/zapisy/2026-12-12-199-canto-iii-unikajacy-etap-3-22.md
-postacie: [sinclair, dante]
+postacie: [sinclair, dante, demian-uczen]
 konteksty: [demian]
 miejsca: [calw]
 frakcje: [limbus-company]
@@ -16,6 +16,12 @@ pojecia: [glebia-jazni]
 sekcje_analizy:
   - "Uliczka w południowym słońcu → Uliczka w południowym słońcu"
 tagi: [canto-iii, sinclair, demian, glebia-jazni]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Późniejszy obraz skorupki pozwala odczytać te słowa jako zachętę, a nie nakaz zniszczenia domu.
+    poprzednio: |
+      Dwa zdania, które wypowiada, są obietnicą i groźbą naraz. „Kiedyś rozbijesz to wszystko i wyrwiesz się w górę” — to nie pocieszenie, to zapowiedź, że będzie musiał zniszczyć świat, z którego pochodzi. A drugie: „Ja… chcę zobaczyć ciebie całego, wydobytego na wierzch”. W tym jednym zdaniu Demian mówi, czego chce, i nie jest to przyjaźń, tylko wydobycie — jakby Sinclair był czymś ukrytym w skale ([[demian-uczen|Demian]]; [[peryferia|Peryferia]]).
 utworzono: 2026-12-12
 ---
 
@@ -52,7 +58,7 @@ utworzono: 2026-12-12
 ### Uliczka w południowym słońcu
 
 {{opracowanie
-Scena jest krótka i składa się z jednego rozpoznania. [[sinclair|Sinclair]] budzi się „pośrodku uliczki rozgrzanej w samo południe palącym słońcem”, „otępiały”, i od razu zadaje trzy pytania o [[demian|Demiana]], których wcześniej nie umiał sformułować: „Dlaczego nigdy nie słychać było jego kroków? Dlaczego wszystko przychodzi samotnie i bezgłośnie, w ciszy, jakby nie należało do żadnego świata?”. Po Wigilii nie jest to już ciekawość — to diagnoza ([[wigilia|Wigilia]]).
+Scena jest krótka i składa się z jednego rozpoznania. [[sinclair|Sinclair]] budzi się „pośrodku uliczki rozgrzanej w samo południe palącym słońcem”, „otępiały”, i od razu zadaje trzy pytania o [[demian-uczen|Demiana]], których wcześniej nie umiał sformułować: „Dlaczego nigdy nie słychać było jego kroków? Dlaczego wszystko przychodzi samotnie i bezgłośnie, w ciszy, jakby nie należało do żadnego świata?”. Po Wigilii nie jest to już ciekawość — to diagnoza ([[wigilia|Wigilia]]).
 }}
 
 {{opracowanie
@@ -64,13 +70,13 @@ Demian nie zaprzecza ani nie tłumaczy. Pyta „Boisz się, Sinclair?” — i n
 }}
 
 {{opracowanie
-Dwa zdania, które wypowiada, są obietnicą i groźbą naraz. „Kiedyś rozbijesz to wszystko i wyrwiesz się w górę” — to nie pocieszenie, to zapowiedź, że będzie musiał zniszczyć świat, z którego pochodzi. A drugie: „Ja… chcę zobaczyć ciebie całego, wydobytego na wierzch”. W tym jednym zdaniu Demian mówi, czego chce, i nie jest to przyjaźń, tylko wydobycie — jakby Sinclair był czymś ukrytym w skale ([[demian|Demian]]; [[peryferia|Peryferia]]).
+[[demian-uczen|Demian]] mówi o rozbiciu świata i wyrwaniu się w górę. Gdy [[przybycie-demiana|spotka się z Dantem]], użyje innego obrazu. Powie, że skorupkę trzeba rozbić samemu.
 }}
 
 {{opracowanie
-Ostatni obraz jest cielesny i dziwnie komiczny: „choć jego słowa zdawały się pełne ciepła… przeszedł mnie chłód, jakbym wgryzał się w zimne wnętrze niedopieczonego indyka… aż w końcu znów straciłem przytomność”. Ciepło słów i zimno ciała to cała relacja Sinclaira z Demianem w jednym zdaniu. Iluzyjne imię „Tajemniczy nowy uczeń” wraca przy jego kwestiach — kronika nie zmienia mu etykiety, choć Sinclair zna je już od klasy ([[sinclair|Sinclair]]).
+Ciepłu słów odpowiada chłód, który Sinclair porównuje do zimnego wnętrza niedopieczonego indyka. Traci przytomność, zanim zdąży odpowiedzieć.
 }}
 
 {{model pewnosc=45 pytanie="Czy Demian w tej scenie jest w tym samym miejscu co Sinclair?"
-Sinclair leży na uliczce „otępiały”, a Demian pojawia się bez kroków i znika bez wyjaśnienia. Wcześniej był chłopcem z równoległej klasy, teraz mówi o przyszłości Sinclaira tak, jakby ją widział. Możliwe, że to nadal uczeń z Calw, który przyszedł zobaczyć, co się stało; a możliwe, że to już nie jest ten sam porządek rzeczy — tekst nie mówi ani gdzie się rozstali, ani jak Sinclair się tam znalazł ([[demian|Demian]]; [[glebia-jazni|Głębia Jaźni]]).
+Sinclair leży na uliczce „otępiały”, a Demian pojawia się bez kroków i znika bez wyjaśnienia. Wcześniej był chłopcem z równoległej klasy, teraz mówi o przyszłości Sinclaira tak, jakby ją widział. Możliwe, że to nadal uczeń z Calw, który przyszedł zobaczyć, co się stało; a możliwe, że to już nie jest ten sam porządek rzeczy — tekst nie mówi ani gdzie się rozstali, ani jak Sinclair się tam znalazł ([[demian-uczen|Demian]]; [[glebia-jazni|Głębia Jaźni]]).
 }}

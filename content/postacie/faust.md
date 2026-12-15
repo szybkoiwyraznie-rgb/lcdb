@@ -14,6 +14,26 @@ konteksty: [faust-goethego, boska-komedia, statek-tezeusza]
 pojecia: [kontrakt-z-dantem, aspekt, lustro, tozsamosci, cofanie-zegara, enkefalina, anomalie, zlote-galezie]
 tagi: [kontrakt, gwiazda]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Nie każdy brak odpowiedzi świadczy o zatajonej wiedzy."
+    poprzednio: |
+      Pierwsza osoba, która wysiada z [[mephistopheles|autobusu]], i ta, która zawsze wie więcej, niż mówi. Mówi o sobie w rodzaju żeńskim, z chłodną uprzejmością, zwraca się do Dantego per „pan”, a o sobie samej lubi mówić w trzeciej osobie: „Dla Faust nic nie jest trudem”. O sobie mówi: „Geniusz, jakiego spotyka się może raz w życiu” — i akta przyznają, że „nie ma w tym przesady”. To ona zbudowała silnik Mephistophelesa i nazywa autobus swoim „opus magnum”.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "W obu scenach pośredniczy, ale nie zawsze tak samo."
+    poprzednio: |
+      **[[vergilius|Vergilius]].** Jedyna, przez którą Vergilius słyszy Dantego — i jedyna, która może zdecydować, czego nie usłyszy.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Granica objaśnień nie pokrywa się z granicą współpracy."
+    poprzednio: |
+      **[[dante|Dante]].** Prowadzi go od pierwszej chwili, ale nigdy nie mówi wszystkiego. Odpowiada tylko na pytania, czasem na takie, których Dante nie zadał na głos. Wie o nim więcej niż on sam: o gwiazdach „na pańskim niebie” i o drzwiach, o których mówi: „Ale widzi je tylko pan”.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wypowiedź Faust pada w odpowiedzi na drwiny. Nie jest relacją zarządu ani dowodem zmowy z Hermann."
+    poprzednio: |
+      Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, ujawnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: Karta zaliczała Faust do Grzeszników tylko na podstawie objaśnień do walki i opisywała ją jako przewodniczkę Dantego. W autobusie przedstawia się w szeregu dwanaściorga, a akta nazywają ją Grzesznicą nr 2 — rola zmieniona z „przewodnik” na „grzesznik”.
@@ -27,7 +47,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Pierwsza osoba, która wysiada z [[mephistopheles|autobusu]], i ta, która zawsze wie więcej, niż mówi. Mówi o sobie w rodzaju żeńskim, z chłodną uprzejmością, zwraca się do Dantego per „pan”, a o sobie samej lubi mówić w trzeciej osobie: „Dla Faust nic nie jest trudem”. O sobie mówi: „Geniusz, jakiego spotyka się może raz w życiu” — i akta przyznają, że „nie ma w tym przesady”. To ona zbudowała silnik Mephistophelesa i nazywa autobus swoim „opus magnum”.
+Pierwsza wysiada z [[mephistopheles|autobusu]]. Często sama decyduje, ile powie Dantemu. Mówi o sobie w rodzaju żeńskim, z chłodną uprzejmością, zwraca się do Dantego per „pan”, a o sobie samej lubi mówić w trzeciej osobie: „Dla Faust nic nie jest trudem”. O sobie mówi: „Geniusz, jakiego spotyka się może raz w życiu” — i akta przyznają, że „nie ma w tym przesady”. To ona zbudowała silnik Mephistophelesa i nazywa autobus swoim „opus magnum”.
 }}
 
 {{opracowanie
@@ -134,7 +154,7 @@ Objaśnia, dlaczego przy Gałęziach będzie tłoczno: „Dlatego w kolejnych mi
 }}
 
 {{opracowanie
-Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, ujawnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
+Na Ulicy Lombardów przedstawia plan przeniknięcia do kasyna trzema wejściami w trzech czwórkach, w odpowiedzi na drwiny zapewnia, że „Pierwsze zadanie od początku zakładało porażkę. Potrzebowaliśmy czasu, żeby sprawdzić, na co stać każdego z osobna.”, i prezentuje partnerów z [[lcc|LCC]] — Saude i Effiego z „zespołu Before” ([[punkt-zbiorki|Punkt zbiórki]]).
 }}
 
 {{opracowanie
@@ -219,14 +239,56 @@ W etapie 3-15 zamyka drogę do wiedzy o przeszłości Dantego jednym zdaniem: �
 W [[korozja-ego|Korozji E.G.O]] to ona rozpoznaje stan przeciwników i nazywa go pierwsza: „To Korozja E.G.O.”. Potem wyjaśnia dwa razy — najpierw Gregorowi, że „stan ten zżera samą istotę”, potem całej wyprawie, że to piętro „inaczej niż poprzednie, chyba nie służy wyłącznie do torturowania protez”, tylko „dobrowolnie wywołuje się u siebie Korozję”. Mówi to bez emocji, jak wykład, w którym najważniejsze jest rozróżnienie, nie ostrzeżenie ([[ego|E.G.O]]; [[korozja-ego|Korozja E.G.O]]).
 }}
 
-## Relacje
+### Intervallo I
 
 {{opracowanie
-**[[dante|Dante]].** Prowadzi go od pierwszej chwili, ale nigdy nie mówi wszystkiego. Odpowiada tylko na pytania, czasem na takie, których Dante nie zadał na głos. Wie o nim więcej niż on sam: o gwiazdach „na pańskim niebie” i o drzwiach, o których mówi: „Ale widzi je tylko pan”.
+Od początku zapowiada spotkanie z klientem. Dopiero kiedy przyjmuje zlecenie, wyjaśnia, co widzi po drugiej stronie ulicy. Rozpoznaje [[znieksztalcenie|Zniekształcenie]] i zdradza Dantemu, że firma zatrudnia w [[lcd|LCD]] doradców od podobnych przypadków. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Jedyna, przez którą Vergilius słyszy Dantego — i jedyna, która może zdecydować, czego nie usłyszy.
+Opisuje wstrząs, po którym człowiek może wypuścić z rąk własne ja. Wie, że trzeba skłonić go do odsłonięcia serca. Pomysł Dantego, żeby odtworzyć przepis, uznaje za bliski odpowiedzi. Kiedy przychodzi do wyboru kucharza, postanawia zaryzykować i staje za Ryōshū. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
+{{opracowanie
+Spodziewa się długiego badania melodii i powtórzeń w głosie przemienionego. Kiedy Dante zaczyna go rozumieć bez przygotowania, podsuwa możliwą przyczynę: rezonans zebranych Złotych Gałęzi z głową Kierownika ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
+}}
+
+{{opracowanie
+Próbuje obliczyć, jakie szanse miałby Sinclair w starciu z Heathcliffem na rękę. Sinclair ucisza ją, a kiedy później Outis wytyka jej siwe włosy, sama Faust urywa w pół zdania ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Dopuszcza, że wstrząs odebrał właścicielowi część wspomnień. Kiedy Yi Sang używa jej własnego wynalazku jako przykładu, uściśla, że skutek i zasięg spalarki zależą od ceny ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Na postoju dogląda silnika, który nazywa [[zapiski-dantego|dziełem swojego życia]]. Gdy za linią zakazu znika Heathcliff, przyznaje, że sama może podzielić jego los. Bierze Dantego za rękę i bez wahania wybiera drogę inną niż ta, z której dochodzi krzyk ([[piate-drzwi-po-lewej|Piąte drzwi po lewej]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Staje przy Dantem, gdy reszta rusza w stronę Anomalii. Ciekawi ją, jak Kierownik zareaguje po odzyskaniu wspomnień. Zapytana o własny talent, oddaje to słowo Yi Sangowi. Siebie nazywa geniuszem ([[talent-i-geniusz|Talent i geniusz]]).
+}}
+
+{{opracowanie
+Obiecuje Rodion pomoc przy raporcie. Dantemu tłumaczy, co widział przez szczeliny w Lochach Lustra. O cieczy na ulicy potrafi na razie powiedzieć tylko tyle, że lepiej jej nie dotykać ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
+{{opracowanie
+Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliusowi relację Kierownika, ale jego zdziwienie szczerością przewodnika zachowuje dla siebie ([[niewygodne-pytania|Niewygodne pytania]]).
+}}
+
+## Relacje
+
+{{opracowanie
+**[[dante|Dante]].** Przy [[jedne-drzwi|Tylnych Drzwiach]] radzi mu nie interesować się tym, co leży dalej. Kiedy w głębi Korytarza ginie z oczu Heathcliff, sama [[piate-drzwi-po-lewej|prosi Dantego o rękę]]. Wie, którędy biec, ale wprost przyznaje, że sama nie zdąży go wyciągnąć. Dante ma trzymać klamkę i ciągnąć.
+}}
+
+{{opracowanie
+**[[vergilius|Vergilius]].** Na [[kierownik-i-przewodnik|protest Dantego]] odpowiada przewodnikowi: „Nic szczególnego”. Kiedy jednak Vergilius każe wszystkim siedzieć cicho, to Faust [[pierwszy-znalazca|upomina się o głos]] dla Kierownika. Dopiero potem przekłada jego pytanie o przeznaczenie Gałęzi.
 }}
 
 {{opracowanie

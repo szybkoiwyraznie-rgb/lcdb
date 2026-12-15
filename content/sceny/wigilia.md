@@ -4,17 +4,24 @@ slug: wigilia
 tytul: Wigilia
 epizod: gniazdo-k-corp
 numer_sceny: "3-22j"
-kolejnosc: 92
+kolejnosc: 93
 streszczenie: "Wigilia: Sinclair wraca do domu, żeby się wyspowiadać i wrócić do rodziny — a zastaje raj obrócony w ruinę. Kromer stoi nad ciałami jego bliskich z młotem, a potem darowuje mu życie i wkłada do ręki własną monetę: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc.”"
 zapis: rozgrywka/zapisy/2026-12-12-196-canto-iii-unikajacy-etap-3-22.md
 postacie: [sinclair, kromer, dante]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [glebia-jazni, herezja, znak]
+pojecia: [glebia-jazni, herezja, znak, protezy]
 sekcje_analizy:
   - "Wigilia → Wigilia"
 tagi: [canto-iii, sinclair, kromer, wigilia, masakra, glebia-jazni]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Wyjaśnienia Kromer po odebraniu drugiej monety i świadectwo Demiana zastępują wcześniejsze domysły.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Trzy odpowiedzi są możliwe i tekst nie wybiera żadnej. Pierwsza: moneta. Dwie monety dane wcześniej i jedna wyjęta z kieszeni układają się w mechanizm — Sinclair jest nosicielem czegoś, co działa tylko, dopóki żyje. Druga: przyjemność. „Ale ty jesteś moim bohaterem” brzmi jak zachwyt, a „zawołam cię” jak obietnica rozrywki. Trzecia: plan. Kromer wie o „Dzierżącej”, wie o Peryferiach i o piwnicy, więc może potrzebować świadka, który pamięta — a Sinclair jest jedynym, który widział szyb i przeżył ([[znak|Znak]]; [[dzierzaca|Dzierżąca]]).
 utworzono: 2026-12-12
 ---
 
@@ -115,6 +122,6 @@ Zamiast śmierci dostaje wyrok, który trwa: „Ale ty jesteś moim bohaterem, S
 Ostatnia kwestia Kromer jest już tylko pozorem: „Hej! Zabierzcie to dziecko w bezpieczne miejsce! Jak ktoś go tknie, to ze mną będzie miał do czynienia”. Ktoś, kto zabił rodzinę, ogłasza się ochroną ostatniego jej członka — i to jest dokładnie ta relacja, którą Sinclair opisze później jednym słowem: „świat zła” w sercu domu. Scena kończy się utratą przytomności, „wśród dzwonienia w uszach, tupotu butów i zawrotów głowy”, więc nie wiemy, co stało się potem — tylko że ono się stało ([[sinclair|Sinclair]]; [[gniazdo-k-corp|Gniazdo K Corp]]).
 }}
 
-{{model pewnosc=50 pytanie="Dlaczego Kromer zostawiła Sinclaira przy życiu?"
-Trzy odpowiedzi są możliwe i tekst nie wybiera żadnej. Pierwsza: moneta. Dwie monety dane wcześniej i jedna wyjęta z kieszeni układają się w mechanizm — Sinclair jest nosicielem czegoś, co działa tylko, dopóki żyje. Druga: przyjemność. „Ale ty jesteś moim bohaterem” brzmi jak zachwyt, a „zawołam cię” jak obietnica rozrywki. Trzecia: plan. Kromer wie o „Dzierżącej”, wie o Peryferiach i o piwnicy, więc może potrzebować świadka, który pamięta — a Sinclair jest jedynym, który widział szyb i przeżył ([[znak|Znak]]; [[dzierzaca|Dzierżąca]]).
+{{opracowanie
+Po co Kromer zostawia go przy życiu? Nad ciałami jego bliskich zapowiada, że kiedyś go zawoła. W [[uraz-kromer|Urazie Kromer]] mówi już o wspólnym polowaniu na heretyków. [[przybycie-demiana|Demian]] zwraca uwagę na powtórzenie. Kromer próbowała odtworzyć okoliczności, w których odebrała Sinclairowi pierwszą monetę.
 }}

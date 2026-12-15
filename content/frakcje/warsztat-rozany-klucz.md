@@ -1,0 +1,25 @@
+---
+typ: frakcja
+slug: warsztat-rozany-klucz
+tytul: Warsztat Różany Klucz
+rodzaj: warsztat
+postacie: [meursault]
+pojecia: [warsztaty, fikserzy, tabu-miasta]
+utworzono: 2026-12-12
+---
+
+## Opis
+
+{{opracowanie
+[[dante|Dante]] wymienia Różany Klucz jako przykład [[warsztaty|Warsztatu]], którego [[fikserzy|Fikserzy]] podejmują się także zleceń bojowych. W biurze jest dość pracy, żeby zatrzymać człowieka na długo po końcu zmiany.
+}}
+
+## W Światach Lustrzanych
+
+{{opracowanie
+„Dzień dobry, biuro Warsztatu Różany Klucz, Meursault.” Tak [[fikser-warsztatu-rozany-klucz-meursault|Fikser Warsztatu Różany Klucz]] przedstawia się przez telefon. Zgłasza nowe narzędzie do oceny Stowarzyszeniu Tres. Zanim Warsztat będzie mógł je sprzedać, musi jeszcze przejść rejestrację. Nieautoryzowany obrót to [[tabu-miasta|Tabu]].
+}}
+
+{{opracowanie
+Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi pora na wypełnienie dokumentów, nawet ten, kto przyszedł spytać o postępy, woli zostawić je na jego biurku.
+}}

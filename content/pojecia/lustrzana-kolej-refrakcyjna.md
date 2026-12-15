@@ -3,7 +3,7 @@ typ: pojecie
 slug: lustrzana-kolej-refrakcyjna
 tytul: Lustrzana Kolej Refrakcyjna
 rodzaj: lustro
-postacie: [dante, faust, gregor, vergilius]
+postacie: [dante, faust, gregor, vergilius, heathcliff, meursault]
 frakcje: [limbus-company]
 watki: [czego-laknie-mephistopheles, kim-sa-przybysze-z-autobusu]
 miejsca: [mephistopheles]
@@ -122,4 +122,10 @@ Linia 1 prowadzi na stację „skąpaną w niebieskawej poświacie” — tę sa
 
 {{opracowanie
 Linia 2 zmienia kolor poświaty na zielonkawy i Dante od razu zgaduje regułę: „Pewnie każda linia o innym numerze ma inny kolor.” Tu przeciwnicy są nowi — wrogowie, „których widzieliśmy w Lochach Lustra, ale z którymi jeszcze nie walczyliśmy” — a stacja końcowa przychodzi szybciej niż na linii 1. Radość psuje [[yi-sang|Yi Sang]], odczytując symbol wyryty na peronie jako znak „linii okrężnej, którą trzeba objechać wiele razy”; przy czwartym okrążeniu [[heathcliff|Heathcliff]] „zaczął wrzeszczeć, jak długo jeszcze mamy krążyć, bo on zaraz padnie trupem”, a uspokaja go dopiero zapowiedź, że piąte okrążenie będzie ostatnie. Po piątym w skrzyni leży „sporo różnych surowców” — „Pewnie od linii zależy, jak przebiega jazda”. Droga się zmienia, nagroda nie ([[tozsamosci|Tożsamości]]; [[faust|Faust]]).
+}}
+
+## Upór przeciwników
+
+{{opracowanie
+[[heathcliff|Heathcliff]] porównuje Anomalie z [[niebieskawa-ciecz|ulic Gniazda]] do tych, z którymi walczyli na kolei. Meursault przytakuje. Rozpoznają podobny upór, niekoniecznie tych samych przeciwników.
 }}

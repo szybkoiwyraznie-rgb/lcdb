@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-[[ishmael|Ishmael]] mówi o człowieku, którego nie widziała od dawna: „Ten drań… na pewno wciąż żyje.”. Druga kwestia jest już o niej: „Mój własny sposób na żeglugę…”. Harpun jest tu narzędziem nawigacji — wbija się w coś i ciągnie dalej.
+„Ten drań… na pewno wciąż żyje.” [[ishmael|Ishmael]] nie wymienia imienia. Zaraz obok tej pewności stawia własny sposób na żeglugę. Nie mówi, czy to właśnie jego szuka.
 }}
 
 {{opracowanie
-Przebudzenie przyciąga cel i zatrzymuje go, a pasywna „Przymus” sprawia, że Ishmael nie może przestać — każde jej cięcie domaga się następnego. E.G.O, które nie umie zawrócić.
+Wbity Harpun dosięga nawet najdalszego przeciwnika, krępuje go i wprawia w drżenie. Przymus pogłębia każdą przewagę i każdą słabość Ishmael. Gdy ma widoki na zwycięstwo, nabiera sił. Gdy szanse maleją, słabnie.
 }}
 
 ## Kwestie

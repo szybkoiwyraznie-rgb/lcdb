@@ -11,7 +11,7 @@ postacie: [faust, dante, ishmael, yuri, gregor, rodion, aya, hopkins, yi-sang]
 dzielnice: [dystrykt-4]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation]
-watki: [gdzie-jest-gwiazda]
+watki: [gdzie-jest-gwiazda, dzielic-bol]
 pojecia: [cofanie-zegara, zegarowa-glowa, osobliwosc, skrzydla]
 tagi: [loch, gwiazda, zegar, bol]
 sekcje_analizy:
@@ -21,6 +21,18 @@ sekcje_analizy:
   - "Tylko na Grzeszników → Tylko na Grzeszników"
 utworzono: 2026-11-30
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W lesie Pantera mówi o sobie w rodzaju męskim."
+    poprzednio: |
+      Gwiazda ma konkretny cel: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Przy zejściu Faust ostrzegała, że w filii „kto tu zginie, ten nie wróci do życia nawet po walce” ([[smrod-z-podziemi|Smród z podziemi]]). Loch odcinał Grzeszników od mocy Dantego, a gwiazda ją przywraca. Hasło kontraktu brzmiało: „Idź za swoją gwiazdą”. Czy to ta sama gwiazda, o którą pytała Pantera, opowieść nie mówi ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Dante widzi kieszenie i zasłania głowę. Hopkins nie podejmuje próby zabrania zegara."
+    pewnosc_poprzedniego: 30
+    pewnosc: 30
+    poprzednio: |
+      Hopkins wypchał kieszenie łupem z filii, a potem patrzył na głowę Dantego „z chciwością” i zastanawiał się, „Jakie Skrzydło może za tym stać”. Gdy jednak zostawia Grzeszników w trującym gazie, odchodzi tylko z Enkefaliną: „Ale dzięki wam nieźle się obłowiłem w Enkefalinę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Gdyby chciał zegar, mógł zostać i zaczekać, aż trucizna zrobi swoje. Wybrał szybki zysk i własną skórę. Chciwość z tamtej chwili była najpewniej zachwytem i zazdrością, a nie planem.
   - data: "2026-11-30 23:30"
     fragment: Analiza
     zmiana: W scenie „Trzeba dalej żyć” Hopkins zostawia Grzeszników na śmierć i odchodzi z Enkefaliną. O zegar nie zabiega, choć miał ku temu okazję.
@@ -97,7 +109,7 @@ Gwiazda nie zostaje w Dantem. „Kiedy otworzy pan oczy, gwiazda, która była t
 }}
 
 {{opracowanie
-Gwiazda ma konkretny cel: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Przy zejściu Faust ostrzegała, że w filii „kto tu zginie, ten nie wróci do życia nawet po walce” ([[smrod-z-podziemi|Smród z podziemi]]). Loch odcinał Grzeszników od mocy Dantego, a gwiazda ją przywraca. Hasło kontraktu brzmiało: „Idź za swoją gwiazdą”. Czy to ta sama gwiazda, o którą pytała Pantera, opowieść nie mówi ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
+Gwiazda ma konkretny cel: „Choć jesteśmy w lochu, dzięki gwieździe wszyscy możemy korzystać z pańskiej mocy”. Przy zejściu Faust ostrzegała, że w filii „kto tu zginie, ten nie wróci do życia nawet po walce” ([[smrod-z-podziemi|Smród z podziemi]]). Loch odcinał Grzeszników od mocy Dantego, a gwiazda ją przywraca. Hasło kontraktu brzmiało: „Idź za swoją gwiazdą”. Czy to ta sama gwiazda, o którą pytał Pantera, opowieść nie mówi ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 
 {{opracowanie
@@ -117,7 +129,7 @@ Dante płaci za to sam. Pyta: „…Mój ból nikogo nie obchodzi?”, a po chwi
 }}
 
 {{model pewnosc=30 pytanie="Czy Hopkins ma chrapkę na zegar Dantego?"
-Hopkins wypchał kieszenie łupem z filii, a potem patrzył na głowę Dantego „z chciwością” i zastanawiał się, „Jakie Skrzydło może za tym stać”. Gdy jednak zostawia Grzeszników w trującym gazie, odchodzi tylko z Enkefaliną: „Ale dzięki wam nieźle się obłowiłem w Enkefalinę” ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Gdyby chciał zegar, mógł zostać i zaczekać, aż trucizna zrobi swoje. Wybrał szybki zysk i własną skórę. Chciwość z tamtej chwili była najpewniej zachwytem i zazdrością, a nie planem.
+O chciwości mówi Dante. Dopiero na widok wypchanych kieszeni Hopkinsa łapie się za głowę. Sam Fikser pyta o Skrzydło, które mogło stworzyć taką technologię. Może liczy na kolejny łup, ale [[trzeba-dalej-zyc|odchodząc]] chwali się tylko Enkefaliną.
 }}
 
 {{opracowanie

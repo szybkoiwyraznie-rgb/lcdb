@@ -52,6 +52,7 @@ content/
   watki/                  Nici fabularne, pytania i tajemnice biegnące przez rozdziały
   postacie/               Grzesznicy, przewodnicy, Fikserzy i mieszkańcy Miasta
   tozsamosci/             Tożsamości Grzeszników: opis, słowa i nazwy ciosów (ADR 0022, 0023)
+  ego/                    Przebudzenia Grzeszników i ich dosłowne kwestie (ADR 0041)
   przeciwnicy/            Przeciwnicy z zestawień, każdy na osobnej stronie (ADR 0026)
   anomalie/               Anomalie z filii L Corp., każda na osobnej stronie (ADR 0026)
   frakcje/                Skrzydła Miasta, stowarzyszenia, biura, warsztaty i syndykaty
@@ -64,7 +65,7 @@ tools/                    Skrypty buildu, ładowania treści, serwera podglądu 
 test/                     Automatyczne bramy jakości uruchamiane w Node (node:test)
 docs/
   LESSONS.md              Sprawdzone lekcje i pułapki z pracy nad kroniką
-  decisions/              Rejestr decyzji architektonicznych (ADR 0001–0037)
+  decisions/              Rejestr decyzji architektonicznych (ADR 0001–0041)
   guides/                 Przewodniki: SCHEMAT_DANYCH.md, PRZEPLYW_SCENY.md, ENVIRONMENT.md
   audits/                 Zapisy audytów wcześniejszych PR-ów (gdy wykryto usterki)
   plans/                  Plany większych prac wieloetapowych
@@ -80,3 +81,4 @@ docs/
 - **Obróbka nowej dostawy rozgrywki krok po kroku:** [`docs/guides/PRZEPLYW_SCENY.md`](docs/guides/PRZEPLYW_SCENY.md).
 - **Rejestr decyzji architektonicznych (ADR):** [`docs/decisions/README.md`](docs/decisions/README.md).
 - **Zebrane doświadczenia i pułapki:** [`docs/LESSONS.md`](docs/LESSONS.md).
+- **[Roadmapa Pętli Jakości](docs/plans/2026-12-12-petla-jakosci.md)** — postęp i zadania do wznowienia.

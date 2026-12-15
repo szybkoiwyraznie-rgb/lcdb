@@ -20,6 +20,13 @@ sekcje_analizy:
   - "Ciężkie życie kierowcy → W prawo"
   - "Głośne paliwo → Herszt zbirów"
 tagi: [autobus, mapa, wojna]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Gregor nie datuje wojny względem pracy Yuri. Protokoły L Corp. nie są dowodem jej wieku."
+    pewnosc_poprzedniego: 40
+    poprzednio: |
+      Dante mówi: „Yuri też chyba od młodości nie miała lekko”, a Gregor poprawia: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”. Skoro Gregor przypomina jej wiek właśnie w kontekście wojen Gniazd, mogła je pamiętać — albo nawet w nich dorastać. Yuri zna L Corp. z dawnych lat: nosiła jądra do izolatek i pamięta protokoły, których nikt inny nie pamięta. Opowieść nie mówi, ile lat minęło od ostatniej wojny Gniazd do jej pracy w firmie.
 utworzono: 2026-11-29
 ---
 
@@ -141,6 +148,6 @@ Lekcja trwa dalej. Yuri woła: „Nie, tam trzeba było skręcić w prawo!”, a
 [[vergilius|Vergilius]] ucina: „Dość tych przepychanek. Z przodu znów wróg”. Tym razem to Herszt zbirów z [[zaulki|Zaułków]] [[dystrykt-4|Dystryktu 4]], który wie, co się stało z jego ludźmi: „Wpakowaliście moich kumpli do autobusu, chore gnoje!”. Herszt grozi: „Chcieliśmy tylko autobus, ale teraz wszystkich was pozabijamy!” ([[szczury|Szczury]]). Charon mówi o nich jednym słowem: „Werg, paliwo jest głośne”. Dla niej napastnicy są już tym, czym staną się za chwilę ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]). Vergilius obiecuje: „Zaraz będzie cicho”, i każe wysiadać.
 }}
 
-{{model pewnosc=40 pytanie="Czy Yuri pamięta czasy, gdy Gniazda toczyły wojny?"
-Dante mówi: „Yuri też chyba od młodości nie miała lekko”, a Gregor poprawia: „Wcale nie jest taka młoda. Były Gniazda, które posyłały na wojnę każdego, kto tylko umiał utrzymać nóż”. Skoro Gregor przypomina jej wiek właśnie w kontekście wojen Gniazd, mogła je pamiętać — albo nawet w nich dorastać. Yuri zna L Corp. z dawnych lat: nosiła jądra do izolatek i pamięta protokoły, których nikt inny nie pamięta. Opowieść nie mówi, ile lat minęło od ostatniej wojny Gniazd do jej pracy w firmie.
+{{opracowanie
+Dante mówi o młodości [[yuri|Yuri]], Gregor odpowiada wspomnieniem Gniazd, które posyłały na wojnę każdego, kto potrafił utrzymać nóż. Nie mówi, gdzie wtedy była Yuri. Gdy Dante próbuje dowiedzieć się więcej, Gregor odradza mu poznawanie wojny z bliska.
 }}

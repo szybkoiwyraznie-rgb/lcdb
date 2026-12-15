@@ -15,6 +15,12 @@ watki: [skarb-u-kresu-piekla]
 sekcje_analizy:
   - "Va banque → Va banque"
 tagi: [kasyno, los-mariachis, ekipa-tieqiu, jurodiwi, canto-ii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Zakład o odpadnięcie i decyzja o karze nie są tym samym. Gest Rodion wyjaśnia późniejsza rozmowa w windzie."
+    poprzednio: |
+      Rodion „idę va banque” w ostatnim rozdaniu — „Taka już jestem, że na koniec stawiam wszystko.” ([[rodion|Rodion]]). [[szef-ekipy-tieqiu|Szef Ekipy Tieqiu]] czuwa: „Stój no. Podwiń rękaw.”, oskarża ją, że „ciągnęłaś przeca kartę ze spodu”, przykleiła „naklejkę życzeń, co żeście ją zabrali szefowi gangu Tingtang” i chciała „sama połknąć Złotą Gałąź” ([[gang-tingtang|gang Tingtang]]; [[moc-zyczen|Moc Życzeń]]). Stawka rośnie do zakładu o „odpadnięcie”, [[aida|Aida]] z niepokojem rozpoznaje scenę: „zupełnie jak w tym filmie… to się na pewno skończy…”, a odsłona nadgarstka — nic. „Odpadasz. Szkoda.” ([[sonya|Sonya]]), „Na co komu ręka od protezy.” — i dochodzi do „obejścia stanowczego”: z kimś, „kto strzelił kulą w płot”. Szef Tieqiu ginie w prasie ze złomowiska — „patrz, jak cieknie olej i płyn mózgowy… Bleh.” — tej samej, o której Sonya opowiada: „To ta prasa ze złomowiska w naszych Zaułkach.” ([[zaulki|Zaułki]]; [[jurodiwi|Jurodiwi]]).
 utworzono: 2026-12-05
 ---
 
@@ -98,7 +104,7 @@ I wszyscy, jak staliśmy, wpadliśmy prosto do sali gry.
 {{opracowanie
 ### Va banque
 
-Rodion „idę va banque” w ostatnim rozdaniu — „Taka już jestem, że na koniec stawiam wszystko.” ([[rodion|Rodion]]). [[szef-ekipy-tieqiu|Szef Ekipy Tieqiu]] czuwa: „Stój no. Podwiń rękaw.”, oskarża ją, że „ciągnęłaś przeca kartę ze spodu”, przykleiła „naklejkę życzeń, co żeście ją zabrali szefowi gangu Tingtang” i chciała „sama połknąć Złotą Gałąź” ([[gang-tingtang|gang Tingtang]]; [[moc-zyczen|Moc Życzeń]]). Stawka rośnie do zakładu o „odpadnięcie”, [[aida|Aida]] z niepokojem rozpoznaje scenę: „zupełnie jak w tym filmie… to się na pewno skończy…”, a odsłona nadgarstka — nic. „Odpadasz. Szkoda.” ([[sonya|Sonya]]), „Na co komu ręka od protezy.” — i dochodzi do „obejścia stanowczego”: z kimś, „kto strzelił kulą w płot”. Szef Tieqiu ginie w prasie ze złomowiska — „patrz, jak cieknie olej i płyn mózgowy… Bleh.” — tej samej, o której Sonya opowiada: „To ta prasa ze złomowiska w naszych Zaułkach.” ([[zaulki|Zaułki]]; [[jurodiwi|Jurodiwi]]).
+[[szef-ekipy-tieqiu|Szef Tieqiu]] żąda sprawdzenia rękawa. [[rodion|Rodion]] pyta, co postawi na swoją pewność. Dopiero po przyjęciu zakładu pokazuje nadgarstek. Oskarżyciel sam ustalił, że odpadnie w razie pomyłki. Nie umawiał się na śmierć. To [[sonya|Sonya]] wprowadza różnicę między przegraną a fałszywym oskarżeniem. Prasa ze złomowiska wraca zarazem jako wspomnienie żartu Rodion o tym, co powinni zrobić z bogaczami.
 
 Wspomnienie otwiera przeszłość Rodion: „Że my, proletariusze, musimy się zjednoczyć, obalić klasę panującą i zbudować nowe społeczeństwo.” — a jej odpowiedź była twardziej niż ją pamięta Sonya: „…Dokładnie mówiąc, powiedziałam, że trzeba ich ‘zgnieść, aż pękną’.” ([[rodion|Rodion]]; [[przeszlosc-rodion|Przeszłość Rodion]]). Propozycja powrotu do Jurodiwych urywa się w pół słowa — „Ja…” — gdy „nie huknęło”, a [[heathcliff|Heathcliff]] każe „Cofaj szybko zegar.”: „Niestety drzwi okazały się wątłą, chybotliwą konstrukcją z ryżowego papieru.” i wszyscy „wpadliśmy prosto do sali gry” ([[dante|Dante]]; [[cofanie-zegara|Cofanie zegara]]).
 }}

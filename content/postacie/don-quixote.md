@@ -12,6 +12,38 @@ pojecia: [fikserzy]
 watki: [kim-sa-przybysze-z-autobusu]
 konteksty: [don-kichot]
 tagi: [grzesznicy, fikserzy]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Określenie z opowieści o Sekcji 6 jest tu odmienione, nie jest cytatem."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** W [[pozoga-2|Calw]] próbuje go otrzeźwić pięściami. Przeprasza i opowiada, że jej dawni druhowie robili z nią to samo. Później proponuje mu [[selerze-otworz-sie|kolejną partię szachów]]. Z jego odmowy dowiadujemy się, jak wyglądają ich wieczory w autobusie. W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
+    poprzednio: |
+      Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Po przeniesieniu do podróży zostawiono różnicę tonu, bez powtarzania wspomnienia."
+    poprzednio: |
+      Don pamięta siebie po drugiej stronie takiej interwencji. O dawnych druhach opowiada dopiero wtedy, gdy przestaje bić Sinclaira i prosi go o wybaczenie. Jej „Bywa, zdaje się” zostawia więcej miejsca na wątpliwość niż wcześniejsza zapowiedź prostego sposobu na otrzeźwienie.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Wypowiedź Don nie rozstrzyga, czy jej działanie pomogło."
+    poprzednio: |
+      W [[pozoga-2|Pożodze 2]] ratuje Sinclaira przed nim samym, i to w sposób, którego nikt się nie spodziewał: gdy chłopiec dźga włócznią zwłoki i mówi „Ja… wszystkich… pozabijam…”, Don Quixote powala go i „zaczęła okładać pięściami twarz leżącego”. [[ryoshu|Ryōshū]] kwituje to „szczenięcymi przepychankami”, a ona tłumaczy się własnym doświadczeniem: „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy”, a „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — Sinclair wraca do zmysłów ([[calw|Calw]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Pierwowzór"
+    zmiana: "Don sama wskazuje źródło pomysłu. Nie pada twierdzenie o leczeniu."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Mówi o tym jak o sprawdzonej praktyce „dawnych druhów”, ale scena nie mówi, skąd ją zna ani czy to wspomnienie z jej własnej historii, czy element jej rycerskiej legendy. [[ishmael|Ishmael]] odpowiada ironią („Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”), której nikt nie rozwija — więc opowieść zostawia zarówno metodę, jak i jej źródło bez wyjaśnienia ([[vergilius|Vergilius]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Oddzielono spotkania w autobusie od historii Zwei."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
 utworzono: 2026-11-27
 ---
 
@@ -128,7 +160,8 @@ Ręka podniesiona na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] nie o
 }}
 
 {{opracowanie
-Przy kontuarze nie mówi wyuczonej formułki. „Przybyłam, by słabym wolność przynieść!” — woła, a potem: „Uwolnij tych ludzi! Azaliż nie widzisz, jak cierpią?” Urzędnik powtarza swoje, dziecko za szybą płacze, więc rycerka bierze sprawę w swoje ręce — „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” — i tym jednym zdaniem ściąga na drużynę alarm. Pierwszy raz widzi ją ten, kto dotąd nie widział nic: „Twarz, na której dosłownie maluje się osłupienie, patrzy w górę na Don Quixote.” ([[don-kichot|Don Kichot]]; [[tabu-miasta|Tabu Miasta]]).
+Na słowa „Przybyłam, by słabym wolność przynieść!” urzędnik patrzy na nią z osłupieniem. Na żądanie uwolnienia ludzi odpowiada znów pytaniem o cel przyjazdu. Dla Don Quixote to już dość czekania. „Skoro ty nie kwapisz się do czynu, jam sama to załatwię!” Zaraz potem słyszy [[code-purple|alarm]].
+}}
 
 {{opracowanie
 Cenę swojego gestu płaci pierwsza i dosłownie: w chwili, gdy [[faust|Faust]] tłumaczy, co znaczy naruszyć Tabu Skrzydła, „Rozległ się huk i Don Quixote rozpadła się na kilka kawałków.” Dzieje się to w środku zdania o likwidacji bez ostrzegawczego strzału — rycerka, która chciała uwolnić cudzy tłum, sama zostaje rozebrana na części ([[tabu|Tabu]]; [[tabu-miasta|Tabu Miasta]]; [[don-kichot|Don Kichot]]).
@@ -150,7 +183,57 @@ Etap 3-9 to jej rachunek za awanturę. W [[mephistopheles|autobusie]] zostaje sa
 Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. Vergilius chwyta ją za kołnierz i pyta, czy pamięta „dzień, w którym przyjmowano cię do firmy”, przypominając „umowę, którą zawarliśmy tamtego dnia” — i mówi do niej per „pani Don Quixote”. Jego oczy „rozbłysły czerwienią o wiele jaskrawszą niż zwykle”, a ona, patrząc w nie, „po chwili bez słowa tylko kiwnęła głową”. Po tej scenie „zawsze dumna i rozpromieniona” rycerka „zwiesza nos na kwintę i podkula ogon” — jedno zdanie wystarczyło, żeby uciąć jej zapędy ([[umowa-z-tamtego-dnia|Umowa z tamtego dnia]]).
 }}
 
+{{opracowanie
+W [[pozoga-2|Calw]] inni boją się podejść do Sinclaira. Don powala go i bije po twarzy. Później opowiada, że jej dawni druhowie postępowali z nią tak samo. Na pytanie [[ishmael|Ishmael]], czy w takim razie przyjaźni się również z Vergiliusem, nie udaje jej się dokończyć odpowiedzi.
+}}
+
+{{opracowanie
+Zanim podchodzi do Sinclaira, zapowiada prosty sposób na otrzeźwienie. Po wszystkim mówi już mniej pewnie: „Bywa, zdaje się, że jeno w ten sposób można wrócić do zmysłów.”
+}}
+
+### Intervallo I
+
+{{opracowanie
+Nie umie wybrać jednego smaku. Samjo daje jej na wybór całe życie. Po degustacji upomina się o bezpieczeństwo przechodniów, wciąż przeżuwając kurczaka. ([[dozywotni-karnet|Dożywotni karnet]]).
+}}
+
+{{opracowanie
+Chciała kiedyś przebrać się razem z Heathcliffem za Fikserów Płonącego Zachodu. Teraz obawia się, że z kurzą głową naraziłby się na śmiech. Przy wyborze kucharza przypomina sobie [[szaszlyki-na-pokladzie|szaszłyki w autobusie]]. Blednie, ale tego, co zrobiła wtedy Ryōshū, nie chce opisać. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Trzy razy odchrząkuje, zanim Gregor ją zauważy. Z początku prosi nieśmiało, z rękami za plecami. Dopiero kiedy Gregor odsyła ją jak dziecko, głośno domaga się takiej samej szansy, jaką u rywali dostał Sinclair ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Wreszcie może gotować. Dodaje ulubioną czekoladę, a nielubiane ziemniaki zastępuje pomarańczami. Kiedy trzeba znaleźć ochotnika do degustacji, zgłasza się sama. Zamyka już oczy, ale Heathcliff wybiera innego degustatora ([[oranze-zamiast-kartofli|Oranże zamiast kartofli]], [[to-nie-koniec|To nie koniec]]).
+}}
+
+{{opracowanie
+Waha się, czy wypada przyjąć jedyny skarb gospodarza. Potem tak przejmuje się opowiadaniem o nim, że milczenie Vergiliusa bierze za oznakę wzruszenia ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Hamowania liczy po tym, ile razy Heathcliff uderzył nosem o fotel. Na postoju chce znów zagrać w szachy. Sinclair pamięta, kto pomagał jej ostatnio ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Od chwili, gdy dowiaduje się o kliencie, widzi już przed sobą sławę Fikserki. Obiecuje ochronę pierwszemu napotkanemu człowiekowi. Ishmael nie pozwala jej dokończyć ([[uciekajacy-swiadek|Uciekający świadek]]).
+}}
+
+{{opracowanie
+Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na granicy]] zapamiętała, że mają się zobaczyć, kiedy sama zostanie wspaniałą Fikserką. Gdy słyszy, że bohater lubi publiczność, w jego obronie przywołuje [[strona-czterdziesta-druga|piąty wiersz strony 42]] autobiografii.
+}}
+
 ## Relacje
+
+{{opracowanie
+Za [[gregor|Gregorem]] chowa się przed perspektywą jedzenia specjałów Ryōshū. Kiedy już znajdzie się w jego drużynie, chce sama stanąć przy kuchni. Tym razem musi przekonać właśnie jego, że można jej powierzyć odpowiedzialne zadanie ([[dwie-druzyny|Dwie drużyny]], [[piec-szans|Pięć szans]]).
+}}
 
 {{opracowanie
 **[[ishmael|Ishmael]].** Jej naturalna przeciwniczka: Don Quixote widzi w walce sprawiedliwość i bohaterów, Ishmael — bezsensowną przemoc, a o Fikserach mówi: „Co najwyżej zalatuje od nich marną pensyjką”. Dwa razy ucisza ją w pół słowa.
@@ -165,7 +248,7 @@ Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. V
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** W Świecie Lustrzanym Południowej Sekcji 6 to ona jest „ważną personą”, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
+**[[sinclair|Sinclair]].** W [[pozoga-2|Calw]] próbuje go otrzeźwić pięściami. Przeprasza i opowiada, że jej dawni druhowie robili z nią to samo. Później proponuje mu [[selerze-otworz-sie|kolejną partię szachów]]. Z jego odmowy dowiadujemy się, jak wyglądają ich wieczory w autobusie. W Świecie Lustrzanym Południowej Sekcji 6 to ona jest ważną personą, której strzeże kandydat na Fiksera — i przynosi mu herbatę z mlekiem: „O! Tuś się podział, mości druhu! Masz, to dla ciebie!”. To ona też rzuca zdanie, które przypomina mu credo Zwei: „Stać tak bezczynnie to wbrew credo Zwei!” ([[poludniowa-sekcja-6-stowarzyszenia-zwei-sinclair|Południowa Sekcja 6 Stowarzyszenia Zwei]]).
 }}
 
 ## Pierwowzór
@@ -176,12 +259,4 @@ Kara kończy się na słowach, których nikt w autobusie dotąd nie słyszał. V
 
 {{model
 Don Quixote to imię [[don-kichot|Don Kichota]], szlachcica, który naczytawszy się romansów rycerskich, sam wyrusza w świat jako błędny rycerz. Archaiczny, podniosły język Don Quixote i jej wiara w „Fiksera sprawiedliwości” przywołują ten pierwowzór.
-}}
-
-{{opracowanie
-W [[pozoga-2|Pożodze 2]] ratuje Sinclaira przed nim samym, i to w sposób, którego nikt się nie spodziewał: gdy chłopiec dźga włócznią zwłoki i mówi „Ja… wszystkich… pozabijam…”, Don Quixote powala go i „zaczęła okładać pięściami twarz leżącego”. [[ryoshu|Ryōshū]] kwituje to „szczenięcymi przepychankami”, a ona tłumaczy się własnym doświadczeniem: „i mnie nieraz, gdy uniesienie owładnie ciałem, ponosiło jak konia, co zerwał się z uzdy”, a „dawni druhowie tłukli mnie tak długo, aż oprzytomniałam”. Metoda działa — Sinclair wraca do zmysłów ([[calw|Calw]]).
-}}
-
-{{model pewnosc=50 pytanie="Czy Don Quixote naprawdę wierzy, że bicie po twarzy leczy?"
-Mówi o tym jak o sprawdzonej praktyce „dawnych druhów”, ale scena nie mówi, skąd ją zna ani czy to wspomnienie z jej własnej historii, czy element jej rycerskiej legendy. [[ishmael|Ishmael]] odpowiada ironią („Aha, czyli z panem Vergiliusem też się przyjaźnisz, tak?”), której nikt nie rozwija — więc opowieść zostawia zarówno metodę, jak i jej źródło bez wyjaśnienia ([[vergilius|Vergilius]]).
 }}

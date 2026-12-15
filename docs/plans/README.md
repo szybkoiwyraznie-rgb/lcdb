@@ -7,3 +7,7 @@ Katalog przeznaczony na plany większych rozbudów silnika, migracji schematu lu
 ```text
 RRRR-MM-DD-<krotki-slug-tematu>.md
 ```
+
+## Prace przekrojowe
+
+- [Roadmapa Pętli Jakości po 4-6](2026-12-12-petla-jakosci.md) — kolejność, kryteria i punkt wznowienia.

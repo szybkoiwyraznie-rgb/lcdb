@@ -6,11 +6,18 @@ rodzaj: skrzydlo
 skrot: K Corp.
 siedziba: punkt-kontrolny-k-corp
 dzielnica: dystrykt-11
-epizody: [gniazdo-k-corp]
-postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried]
-watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie]
+epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, klient-i-galaz]
+postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried, samjo]
+watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie, kamery-w-gniezdzie]
 pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc]
 tagi: [miasto, skrzydlo, canto-iii]
+interpretacje:
+  - data: "2026-12-12 20:00"
+    fragment: Opis
+    zmiana: Faust wyjaśnia działanie Helapoiesis, a wizytówka Samjo ujawnia osobny dział zajmujący się żywnością.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Jedyne poszlaki to nazwy: jednostki „Thrombocyte” i „Leukocyte” biorą miano od płytek krwi i białych krwinek, a Faust uznaje, że „pasuje do K Corp.” Dodatkowo halę odpraw dzieli szklana ściana, przez którą nic nie słychać — jak w miejscu, gdzie bada się i segreguje ludzi. Opowieść nie pokazała dotąd ani jednego zabiegu, lekarza czy produktu tej korporacji, więc wniosek trzyma się dwóch słów i jednego skinienia głowy ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[skrzydla|Skrzydła]]).
 utworzono: 2026-12-07
 ---
 
@@ -32,8 +39,8 @@ Nazwy jednostek zdradzają, czym Skrzydło się zajmuje. [[yi-sang|Yi Sang]] roz
 Przez teren K Corp. przechodzi się dzięki firmowemu zapleczu, nie dzięki wizom: „Przejdziemy bez wiz, na podstawie zwolnienia.” — mówi [[vergilius|Vergilius]] i dodaje, że „Za Limbus Company stoją udziałowcy z najróżniejszych branż.” Za szklaną ścianą hali odpraw czekają tymczasem ci, dla których takiego zwolnienia nie ma ([[limbus-company|Limbus Company]]; [[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]).
 }}
 
-{{model pewnosc=60 pytanie="Czy K Corp. zajmuje się krwią i leczeniem?"
-Jedyne poszlaki to nazwy: jednostki „Thrombocyte” i „Leukocyte” biorą miano od płytek krwi i białych krwinek, a Faust uznaje, że „pasuje do K Corp.” Dodatkowo halę odpraw dzieli szklana ściana, przez którą nic nie słychać — jak w miejscu, gdzie bada się i segreguje ludzi. Opowieść nie pokazała dotąd ani jednego zabiegu, lekarza czy produktu tej korporacji, więc wniosek trzyma się dwóch słów i jednego skinienia głowy ([[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]; [[skrzydla|Skrzydła]]).
+{{opracowanie
+Nazwy związane z krwią były wskazówką, ale dopiero [[pociski-hp|Helapoiesis]] pokazuje, jak Skrzydło przywraca ludziom utracone tkanki. Na tym działalność K Corp. się nie kończy. [[samjo|Samjo]] pracuje w laboratorium zajmującym się żywnością. Nie wiadomo, czy korzysta ono z tej samej technologii.
 }}
 
 {{opracowanie
@@ -90,4 +97,46 @@ Zapiski z 984.4.22 i 984.4.23 to pierwsze miejsce, w którym Dante nazywa Osobli
 
 {{opracowanie
 Zapiski urywają się w miejscu, w którym Dante sam się waha: notuje, że „dziwiło” go rozmieszczenie po całym Gnieździe dronów filmujących cierpiących, i że „miało to swój powód” — ale nie pisze, jaki. To wahanie jest ważniejsze niż treść: notatki z tych dni mówią o Skrzydle więcej, niż Dante był gotów zapisać, i dalszy ciąg zostaje na razie poza kartą ([[dante|Dante]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+}}
+
+## Przed smażalnią
+
+{{opracowanie
+[[samjo|Samjo]] reprezentuje [[dzial-ulepszania-zasobow-zywnosci|Dział Ulepszania Zasobów Żywności]]. Na tej samej ulicy pojawia się ochrona punktu kontrolnego, tym razem z kurami na głowach. Wśród kurogłowych są: [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowany ochroniarz punktu kontrolnego K Corp.]]; [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubiony ochroniarz punktu kontrolnego K Corp.]]; [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony ochroniarz punktu kontrolnego K Corp.]]; [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały ochroniarz punktu kontrolnego K Corp.]]. Ich obecność zaskakuje nawet Dantego, który rozpoznaje pracowników Skrzydła ([[kamien-samjo|Kamień Samjo]]).
+}}
+
+## W lochu wyobrażeń
+
+{{opracowanie
+Ochroniarze z kurami na głowach pojawiają się też [[za-chrupiacym-zapachem|za automatem]]. Na trzech drogach przez drugi sektor zmienia się skład patroli. Dopiero za stołem biesiadników do Skołowanego, Zagubionego i Oszołomionego dołącza [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały]].
+}}
+
+## Goście dyrektora
+
+{{opracowanie
+Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. Nie znamy jeszcze celu spotkania.
+}}
+
+## Kamery na ulicy
+
+{{opracowanie
+Według [[pierwszy-znalazca|Vergiliusa]] K Corp. wcześnie zrozumiała znaczenie Złotych Gałęzi. W drodze do klienta załoga napotyka w Gnieździe [[dron-filmujacy-k-corp|drony filmujące]] i [[dron-aresztujacy-k-corp|drona aresztującego]]. Jeden z aparatów zapewnia o bezpieczeństwie obywateli, podczas gdy [[dziesiec-metrow|Heathcliff]] widzi ginących pracowników.
+}}
+
+## Pracownicy ekscyzji
+
+{{opracowanie
+Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. Nie wiemy, czy taką samą pracę wykonują ludzie, których załoga widzi w Gnieździe.
+}}
+
+## Koszt interwencji
+
+{{opracowanie
+Na [[dron-filmujacy-k-corp|dronach]] widać znak K Corp. [[niebieskawa-ciecz|Rodion]] obawia się rachunku. Faust chce powołać się w raporcie na uzasadnioną obronę. Nie wiadomo, jak firma przyjmie to wyjaśnienie.
+}}
+
+## Kiedy przyjeżdża gwiazda
+
+{{opracowanie
+Według [[vergilius|Vergiliusa]] Skrzydło zwykle wysyła [[siegfried|Siegfrieda]] tam, gdzie ma widownię. Na [[spustoszone-ulice-k-corp|ulicach Gniazda]] widownia już była. [[strona-czterdziesta-druga|Dante podejrzewa]], że tym razem firmie nie zależało na rozgłosie.
 }}

@@ -5,7 +5,8 @@
  * testy integralności i przeglądarka (backlinki, tagi, listy).
  */
 
-import { SLUG_RE, hrefDlaSlug, slugify } from './links.js';
+import { podzielNaBoksy } from './scena-sekcje.js';
+import { SLUG_RE, hrefDlaSlug, slugify, parseWikilinks } from './links.js';
 import {
   nazwaBlokuOtwarcia, parsujAtrybutyBloku, POCHODZENIA, RODZAJE_TRESCI,
   ZRODLO_RE, czyPewnosc,
@@ -54,6 +55,15 @@ export const STANY_WATKU = ['otwarty', 'w-toku', 'zawieszony', 'zamkniety'];
 export const ROLE_POSTACI = [
   'grzesznik', 'protagonista', 'przewodnik', 'sojusznik', 'antagonista', 'drugoplanowa', 'narrator', 'istota', 'inne',
 ];
+
+/** Dwa spolszczenia z ADR 0039, także dla dawnych odsyłaczy i kontroli archiwów. */
+export function nazwaPrzypisania(nazwa) {
+  if (nazwa === 'Season 2: Reminiscence [Special Attendance Check Event]') {
+    return 'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]';
+  }
+  if (nazwa === 'Season 2: Reminiscence [S.E.A]') return 'Season 2: Reminiscence [M.O.R.Z.E.]';
+  return nazwa;
+}
 
 /** Rodzaj frakcji / organizacji w Mieście. */
 export const RODZAJE_FRAKCJI = [
@@ -170,7 +180,7 @@ export const SEKCJE_WYMAGANE = {
   tozsamosc: ['Opis', 'Słowa'],
   ego: ['Opis', 'Kwestie'],
   przeciwnik: ['Opis', 'Starcia'],
-  anomalia: ['Opis', 'Starcia'],
+  anomalia: ['Opis'], // Drugą sekcję wyznacza źródło spotkania (ADR 0026).
 };
 
 /**
@@ -289,14 +299,23 @@ export function sprawdzSzkieletPostaci(strona, ctx = {}) {
 /** Brama szkieletu strony przeciwnika i Anomalii (ADR 0026). */
 export function sprawdzSzkieletPrzeciwnika(strona, ctx = {}) {
   if (!czyKartaPrzeciwnika(strona)) return [];
-  return sprawdzSzkieletKarty(strona, ctx, {
-    sekcjeSzkieletu: SEKCJE_PRZECIWNIKA,
-    wymagane: SEKCJE_PRZECIWNIKA_WYMAGANE,
+  // Dziennik Tożsamości nie jest starciem załogi. Rzeczywiste zestawienia
+  // nadal wymagają własnych podsekcji rozdziałów w sprawdzKartyPrzeciwnikow.
+  const lustro = 'W Światach Lustrzanych';
+  const opis = strona.typ === 'anomalia' && podzielNaSekcje(strona.body).find((s) => s.tytul === lustro);
+  const szkielet = opis ? ['Opis', 'Ciosy', 'Starcia', lustro, 'Nazwa'] : SEKCJE_PRZECIWNIKA;
+  const problemy = sprawdzSzkieletKarty(strona, ctx, {
+    sekcjeSzkieletu: szkielet,
+    wymagane: opis ? ['Opis', lustro] : SEKCJE_PRZECIWNIKA_WYMAGANE,
     dostawaWolna: [],
     nazwa: strona.typ === 'anomalia' ? 'strony Anomalii' : 'strony przeciwnika',
     adr: 'ADR 0026',
     sekcjaRozdzialow: 'Starcia',
   });
+  if (opis && !parseWikilinks(opis.tresc).some(({ slug }) => !ctx.bySlug || ctx.bySlug.get(slug)?.typ === 'tozsamosc')) {
+    problemy.push(`${strona.slug}: sekcja „${lustro}” wymaga odsyłacza do Tożsamości (ADR 0026)`);
+  }
+  return problemy;
 }
 
 /** Pola wpisu historii interpretacji (ADR 0007). */
@@ -627,9 +646,6 @@ export function walidujStrone(strona, ctx) {
       if (typeof strona.przypisanie !== 'string' || strona.przypisanie.trim() === '') {
         p.push(`${gdzie}: E.G.O wymaga pola "przypisanie" z momentem wejścia do gry (np. „Standard") — ADR 0039, 0041`);
       }
-      if (typeof strona.streszczenie !== 'string' || strona.streszczenie.trim() === '') {
-        p.push(`${gdzie}: E.G.O wymaga krótkiego "streszczenie"`);
-      }
       break;
     }
     default:
@@ -746,28 +762,51 @@ export function rozbierzPrzeciwnikow(tekst) {
   const etapy = [];
   let etap = null;
   let przeciwnik = null;
+  const nazwaBazowa = (nazwa) => nazwa.trim().replace(/\s*\(wariant\s+\d+\)$/, '');
+  // W kolejnych spotkaniach opis może już nie wracać. Fale uzupełniają
+  // brakujące nazwy, nie zastępują opisów odmian ani ich ciosów.
+  let fale = new Set();
+  function zakonczEtap() {
+    for (const p of etap.przeciwnicy) fale.delete(p.nazwa);
+    for (const nazwa of fale) etap.przeciwnicy.push({ nazwa, umiejetnosci: [] });
+    etapy.push(etap);
+    fale = new Set();
+  }
   for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
     const e = wiersz.match(ETAP_PRZECIWNIKOW_RE);
-    if (e) { etap = { numer: e[1], tytul: e[2], przeciwnicy: [] }; etapy.push(etap); przeciwnik = null; continue; }
+    if (e) {
+      if (etap) zakonczEtap();
+      etap = { numer: e[1], tytul: e[2], przeciwnicy: [] };
+      przeciwnik = null;
+      continue;
+    }
+    const fala = wiersz.match(/^- \*\*Fala \d+:\*\*\s+(.+)$/);
+    if (fala) {
+      for (const wpis of fala[1].split(';')) {
+        const nazwa = wpis.match(/^(.+?)\s+×\d+/);
+        if (!nazwa) continue;
+        etap ??= { numer: null, tytul: null, przeciwnicy: [] };
+        fale.add(nazwaBazowa(nazwa[1]));
+      }
+      przeciwnik = null;
+      continue;
+    }
     const u = wiersz.match(UMIEJETNOSC_RE);
     if (u) { if (przeciwnik && !przeciwnik.umiejetnosci.includes(u[1])) przeciwnik.umiejetnosci.push(u[1]); continue; }
     const p = wiersz.match(PRZECIWNIK_RE);
     if (p) {
-      // Zestawienie bez nagłówka etapu (LC_1_11b — dalszy ciąg misji z poprzedniej dostawy):
-      // przeciwnicy trafiają do etapu bez numeru, który ustala się z nazwy archiwum (ADR 0019, 0020).
-      if (!etap) { etap = { numer: null, tytul: null, przeciwnicy: [] }; etapy.push(etap); }
-      // „(wariant 2)” w nagłówku to etykieta odmiany tego samego przeciwnika, nie część nazwy
-      // (LC_1_11e) — karta i bramy operują na nazwie bazowej (ADR 0020 p. 10).
-      przeciwnik = { nazwa: p[1].replace(/\s*\(wariant\s+\d+\)$/, ''), umiejetnosci: [] };
+      etap ??= { numer: null, tytul: null, przeciwnicy: [] };
+      przeciwnik = { nazwa: nazwaBazowa(p[1]), umiejetnosci: [] };
       etap.przeciwnicy.push(przeciwnik);
     }
   }
+  if (etap) zakonczEtap();
   return etapy;
 }
 
 /** Etap zapisany w nazwie archiwum (`…-etap-1-11-przeciwnicy.md` → `1-11`) albo `null`. */
 export function etapZNazwyArchiwum(sciezka) {
-  return String(sciezka ?? '').match(/-etap-(\d+-\d+)-/)?.[1] ?? null;
+  return String(sciezka ?? '').match(/-etap-(\d+(?:-\d+)?)-/)?.[1] ?? null;
 }
 
 /** Wszystkie nazwy z archiwum przeciwników (przeciwnicy i ich umiejętności), bez powtórzeń. */
@@ -801,6 +840,10 @@ export function brakujaceNazwyPrzeciwnikow(tekst, tresciKart = []) {
 export function starciaZZestawien(zapisy, strony = []) {
   const sceny = strony.filter((s) => s?.typ === 'scena').sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
   const epizody = new Map(strony.filter((s) => s?.typ === 'epizod').map((e) => [e.slug, e]));
+  const poczatekEpizodu = new Map();
+  for (const scena of sceny) {
+    if (!poczatekEpizodu.has(scena.epizod)) poczatekEpizodu.set(scena.epizod, scena.kolejnosc);
+  }
   const scenaEtapu = (etap) => {
     const wzor = new RegExp(`^${String(etap).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
     return sceny.find((s) => wzor.test(String(s.numer_sceny ?? ''))) ?? null;
@@ -826,7 +869,7 @@ export function starciaZZestawien(zapisy, strony = []) {
             etap,
             epizod: scena?.epizod ?? epizodBezFabuly?.slug ?? null,
             rozdzial: epizody.get(scena?.epizod)?.rozdzial ?? epizodBezFabuly?.rozdzial ?? null,
-            kolejnosc: scena?.kolejnosc ?? Number.MAX_SAFE_INTEGER,
+            kolejnosc: poczatekEpizodu.get(scena?.epizod ?? epizodBezFabuly?.slug) ?? Number.MAX_SAFE_INTEGER,
             ciosy: [],
           };
           lista.push(st);
@@ -836,7 +879,8 @@ export function starciaZZestawien(zapisy, strony = []) {
     }
   }
   for (const lista of wynik.values()) {
-    lista.sort((a, b) => a.kolejnosc - b.kolejnosc);
+    // W epizodzie ze scenami przeplatanymi walkami (1, 2, 3…) liczy się numer etapu.
+    lista.sort((a, b) => a.kolejnosc - b.kolejnosc || a.etap.localeCompare(b.etap, 'pl', { numeric: true }));
     for (const st of lista) delete st.kolejnosc;
   }
   return wynik;
@@ -969,22 +1013,23 @@ export function czyArchiwumTozsamosci(sciezka) {
  */
 export const EGO_RE = /-ego\.md$/;
 const EGO_NAGLOWEK_RE = /^###\s+\S/;
-const EGO_GRZESZNIK_RE = /^\*Podstawowe E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
 const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Pasywka):\s+(.+?)\s*$/;
-const EGO_KWESTIA_RE = /^-\s+\*\*(?:Aktywacja|Wyzwolenie) E\.G\.O:\*\*\s+\S/;
+const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
 
 export function czyArchiwumEgo(sciezka) {
   return EGO_RE.test(String(sciezka ?? ''));
 }
 
-/** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka] }]`. */
+/** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka], kwestie }]`. */
 export function rozbierzEgo(tekst) {
   const karty = [];
   let biezaca = null;
   for (const wiersz of String(tekst ?? '').split(/\r?\n/)) {
     const t = wiersz.match(EGO_NAGLOWEK_RE);
-    if (t) { biezaca = { nazwa: wiersz.replace(/^###\s+/, '').trim(), grzesznik: null, nazwy: [] }; karty.push(biezaca); continue; }
+    if (t) { biezaca = { nazwa: wiersz.replace(/^###\s+/, '').trim(), grzesznik: null, nazwy: [], kwestie: [] }; karty.push(biezaca); continue; }
     if (!biezaca) continue;
+    if (EGO_KWESTIA_RE.test(wiersz)) biezaca.kwestie.push(wiersz.trim());
     const g = wiersz.match(EGO_GRZESZNIK_RE);
     if (g) { biezaca.grzesznik = g[1]; continue; }
     const n = wiersz.match(EGO_NAZWA_RE);
@@ -993,11 +1038,43 @@ export function rozbierzEgo(tekst) {
   return karty;
 }
 
-/** Nazwy z archiwum E.G.O (imiona E.G.O, Grzesznicy, Przebudzenia) bez wzmianki na żadnej karcie. */
-export function brakujaceNazwyEgo(tekst, tresciKart = []) {
-  const tresci = [...tresciKart].map(normalizujTekst);
-  const nazwy = [...new Set(rozbierzEgo(tekst).flatMap((t) => [t.nazwa, ...(t.grzesznik ? [t.grzesznik] : []), ...t.nazwy]))];
-  return nazwy.filter((n) => !tresci.some((k) => k.includes(normalizujTekst(n))));
+/** ADR 0041: cudza karta ani wzmianka w dzienniku nie zastępują własnego cytatu. */
+export function sprawdzKartyEgo(zapisy, strony) {
+  const problemy = [];
+  const karty = strony.filter((s) => s.typ === 'ego');
+  const pozostale = new Set(karty);
+  for (const [plik, tekst] of zapisy) {
+    if (!czyArchiwumEgo(plik)) continue;
+    const wpisy = rozbierzEgo(tekst);
+    if (!wpisy.length) problemy.push(`${plik}: brak wpisów E.G.O`);
+    for (const wpis of wpisy) {
+      const gdzie = `${plik}: ${wpis.nazwa}`;
+      const karta = karty.find((k) => k.zapis === plik && k.tytul === wpis.nazwa);
+      if (!karta) { problemy.push(`${gdzie}: brak karty E.G.O`); continue; }
+      pozostale.delete(karta);
+      const podpis = slugify(wpis.grzesznik ?? '');
+      // Podpis bywa w dopełniaczu (Yi Sanga, Meursaulta, Heathcliffa).
+      if (!podpis || ![karta.grzesznik, `${karta.grzesznik}a`].includes(podpis)) {
+        problemy.push(`${gdzie}: niezgodny Grzesznik (${wpis.grzesznik})`);
+      }
+      const boksy = podzielNaBoksy(karta.body);
+      const opis = boksy.find((b) => b.tytul === 'Opis');
+      const proza = opis?.bloki.map((b) => b.tresc).join('\n') ?? '';
+      if (!proza) problemy.push(`${gdzie}: brak opisu`);
+      for (const nazwa of [wpis.grzesznik, ...wpis.nazwy]) {
+        if (nazwa && ![karta.tytul, karta.streszczenie, proza].some((t) => normalizujTekst(t).includes(nazwa))) {
+          problemy.push(`${gdzie}: brak nazwy ${nazwa}`);
+        }
+      }
+      const cytaty = boksy.filter((b) => b.tytul === 'Kwestie').flatMap((b) => b.bloki)
+        .filter((b) => b.otwarcie === '{{dostawa').flatMap((b) => wytnijBlokiZapisu(b.tresc));
+      if (!wpis.kwestie.length || cytaty.join('\n').trim() !== wpis.kwestie.join('\n')) {
+        problemy.push(`${gdzie}: niezgodne cytaty w sekcji Kwestie`);
+      }
+    }
+  }
+  for (const k of pozostale) problemy.push(`${k.slug}: brak odrębnego wpisu w ${k.zapis}`);
+  return problemy;
 }
 
 /** Wiersze archiwum E.G.O, które muszą trafić dosłownie na kartę: same słowa kwestii i wyzwolenia. */
@@ -1007,6 +1084,33 @@ export function wierszeEgoDoKart(tekst) {
     if (EGO_KWESTIA_RE.test(wiersz)) wynik.push(wiersz.replace(/^-\s+\*\*[^*]+:\*\*\s+/, ''));
   }
   return wynik.join('\n');
+}
+
+/** ADR 0038: pełna historia z nagłówkiem należy do właściwej karty, nie do scen. */
+export function sprawdzHistorieTozsamosci(zapisy, strony) {
+  const problemy = [];
+  const karty = strony.filter((s) => s.typ === 'tozsamosc');
+  for (const [plik, tekst] of zapisy) {
+    if (!czyArchiwumTozsamosci(plik)) continue;
+    const poczatek = tekst.search(/^## .+: historia .+/m);
+    if (poczatek < 0) continue; // np. podstawowe Tożsamości LCB
+    const historia = tekst.slice(poczatek).replace(/\r\n/g, '\n').trim();
+    // Starsze osobne archiwum (125 i 126) ma w nazwie pełny slug karty.
+    const osobna = plik.match(/[0-9]{4}-[0-9]{2}-[0-9]{2}-[0-9]+-(.+)-historia-tozsamosc\.md$/);
+    const przypisane = karty.filter((s) => osobna ? s.slug === osobna[1] : s.zapis === plik);
+    if (przypisane.length !== 1) {
+      problemy.push(`${plik}: historia wymaga jednej karty Tożsamości, znaleziono ${przypisane.length} (ADR 0038)`);
+      continue;
+    }
+    const [karta] = przypisane;
+    const cytaty = podzielNaBoksy(karta.body).filter((b) => /^Historia(?:$|:)/.test(b.tytul))
+      .flatMap((b) => b.bloki).filter((b) => b.otwarcie === '{{dostawa')
+      .flatMap((b) => wytnijBlokiZapisu(b.tresc));
+    if (cytaty.length !== 1 || cytaty[0].replace(/\r\n/g, '\n').trim() !== historia) {
+      problemy.push(`${karta.slug}: sekcja Historia wymaga pełnego :::zapis z nagłówkiem z ${plik} (ADR 0038)`);
+    }
+  }
+  return problemy;
 }
 
 /** Rozbiór archiwum Tożsamości: `[{ nazwa, grzesznik, nazwy: [umiejętności…] }]`, bez liczb. */
@@ -1133,8 +1237,14 @@ export function sprawdzZagniezdzoneWarstwy(strona) {
       otwarty = { pochodzenie: m[1], linia: indeks + 1 };
       return;
     }
-    if (t === '}}') otwarty = null;
+    if (/^\}+$/.test(t)) {
+      if (t !== '}}' || !otwarty) {
+        problemy.push(`${strona.slug}: ${indeks + 1} — błędne zamknięcie warstwy: ${t} (ADR 0005)`);
+      }
+      otwarty = null;
+    }
   });
+  if (otwarty) problemy.push(`${strona.slug}: ${otwarty.linia} — niezamknięta warstwa ${otwarty.pochodzenie} (ADR 0005)`);
   return problemy;
 }
 
@@ -1151,6 +1261,7 @@ export function sprawdzWiernoscSceny(strona, tekstZapisu) {
   if (czyArchiwumNotatek(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum notatek "${strona.zapis}" — Notatki Dantego trafiają na karty encji (ADR 0021)`];
   }
+  if (czyArchiwumEgo(strona.zapis)) return [`${gdzie}: scena nie może opierać się na archiwum E.G.O (ADR 0041)`];
   if (czyArchiwumTozsamosci(strona.zapis)) {
     return [`${gdzie}: scena nie może opierać się na archiwum Tożsamości "${strona.zapis}" — opis, kwestie i nazwy trafiają na karty encji (ADR 0022)`];
   }

@@ -5,10 +5,17 @@ tytul: LCB
 skrot: LCB
 rodzaj: wydzial
 postacie: [dante, vergilius]
-epizody: [gniazdo-k-corp]
+epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, nocny-postoj, klient-i-galaz]
 watki: [kim-sa-przybysze-z-autobusu, polujacy-na-zlote-galezie]
-pojecia: [grzesznicy, zlote-galezie]
+pojecia: [grzesznicy, zlote-galezie, znieksztalcenie, lcb-pda, tylne-drzwi]
 tagi: [lcb, limbus-company, grzesznicy]
+interpretacje:
+  - data: "2026-12-12 20:00"
+    fragment: Opis
+    zmiana: Faust przyjmuje w Gnieździe K Corp. zlecenie dotyczące Zniekształcenia.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Dante pisze, że dział bywa wysyłany „wszędzie tam, gdzie do następnego celu potrzebne są zdolności Grzeszników albo moje” — więc trasa autobusu nie jest wyznaczana wyłącznie przez Gałęzie. Opowieść pokazała dotąd jedną taką okoliczność: postój na [[punkt-kontrolny-k-corp|punkcie kontrolnym K Corp.]], gdzie sprawdzono dokumenty firmy, a nie szukano skarbu. Reszta celu pozostaje nieznana.
 utworzono: 2026-12-07
 ---
 
@@ -48,6 +55,18 @@ Dlaczego Grzesznik wie o firmie więcej niż ja, Kierownik…?
 Dział [[limbus-company|Limbus Company]], do którego należą Dante i Grzesznicy, ma nazwę rozwiniętą w skrót: „Limbus Company Bus”, a „podobno mówi się na niego Dział Autobusowy” ([[mephistopheles|Mephistopheles]]). Dante notuje, że nazwy w firmie „wymyślano tu na odczepnego, ale inne działy chyba nie wypadają wiele lepiej”. Jego dział zbiera [[zlote-galezie|Złote Gałęzie]] „zakopane pod filiami L Corp., Lobotomy czegoś tam”, choć on sam nie wie jeszcze, czym Gałęzie są — domyśla się tylko „namacalnych przedmiotów w kształcie gałęzi”. Drugi zapisek poprawia pierwszy: „Nie wysyłają nas wyłącznie po Złote Gałęzie. Tak czy inaczej, trafiamy wszędzie tam, gdzie do następnego celu potrzebne są zdolności Grzeszników albo moje.” Na pytanie, „jak powstała ta firma i dlaczego padło akurat na mnie i na Grzeszników”, [[faust|Faust]] odpowiada, że ma „za niski poziom dostępu” — „ale wyraźnie wie więcej” ([[grzesznicy|Grzesznicy]]; [[limbus-company|Limbus Company]]).
 }}
 
-{{model pewnosc=45 pytanie="Po co LCB jeździ tam, gdzie nie ma Złotej Gałęzi?"
-Dante pisze, że dział bywa wysyłany „wszędzie tam, gdzie do następnego celu potrzebne są zdolności Grzeszników albo moje” — więc trasa autobusu nie jest wyznaczana wyłącznie przez Gałęzie. Opowieść pokazała dotąd jedną taką okoliczność: postój na [[punkt-kontrolny-k-corp|punkcie kontrolnym K Corp.]], gdzie sprawdzono dokumenty firmy, a nie szukano skarbu. Reszta celu pozostaje nieznana.
+{{opracowanie
+[[dozywotni-karnet|Zlecenie Samjo]] daje przykład pracy, która nie polega na odzyskaniu Gałęzi. [[ishmael|Ishmael]] dziwi się temu na głos, lecz Faust wskazuje konkretny powód. Właściciel baru uległ [[znieksztalcenie|Zniekształceniu]], a firma ma od takich spraw osobnych doradców w [[lcd|LCD]]. Nie wiadomo jeszcze, dlaczego zlecenie przyjmuje właśnie załoga autobusu.
+}}
+
+## Koniec pracy
+
+{{opracowanie
+Do [[czwarte-hamowanie|zatrzymania autobusu]] wystarczy decyzja Charon. Do rozpoczęcia wypoczynku potrzeba zgody [[dante|Kierownika]]. Dopiero gdy zatwierdzi zakończenie pracy, Faust ogłasza najwyżej dwanaście godzin przerwy. Na noc zostaje jeszcze warta ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+## Klient
+
+{{opracowanie
+Po sprawie [[dozywotni-karnet|baru]] Dante mówi o pierwszym zleceniu. Tym razem [[pierwszy-znalazca|Faust]] zapowiada klienta jeszcze przed przyjazdem, a stawką układu ma być Gałąź. Nie pada imię zleceniodawcy.
 }}

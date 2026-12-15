@@ -3,6 +3,14 @@ typ: pojecie
 slug: warsztaty
 tytul: Warsztaty
 tagi: [miasto, fikserzy, warsztaty]
+frakcje: [warsztat-rozany-klucz, warsztat-union]
+interpretacje:
+  - data: "2026-12-12 23:30"
+    fragment: Opis
+    zmiana: Historia Meursaulta pokazuje biuro Różanego Klucza. Notatka Dantego nie pozwala policzyć znanych mu Warsztatów.
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Notatka podaje go jako przykład („jak Warsztat Różany Klucz”), a nie jedyną nazwę, więc można przypuszczać, że warsztatów jest więcej i że Dante zna co najmniej dwa. Opowieść nie pokazuje jednak ani jednego warsztatu w scenie, a nazwa Różanego Klucza pojawia się wyłącznie w tej notatce ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 utworzono: 2026-12-10
 ---
 
@@ -35,6 +43,12 @@ Warsztat to miejsce, w którym powstaje sprzęt [[fikserzy|Fikserów]]. Notatka 
 Zakres pracy opisują dwa zdania: warsztaty „zajmują się chyba głównie wytwarzaniem i sprzedażą broni, pancerzy i innych narzędzi” albo „wykonywaniem ich na zamówienie”. I dalej — zdanie, które odróżnia je od zwykłej wytwórni: „Skoro tworzą je Fikserzy, w razie potrzeby biorą też zlecenia bojowe, jak Warsztat Różany Klucz”. Warsztat jest więc firmą zbrojeniową prowadzoną przez ludzi, którzy sami chodzą na zlecenia ([[fikserzy|Fikserzy]]).
 }}
 
-{{model pewnosc=50 pytanie="Czy Warsztat Różany Klucz jest jedynym warsztatem znanym bohaterom?"
-Notatka podaje go jako przykład („jak Warsztat Różany Klucz”), a nie jedyną nazwę, więc można przypuszczać, że warsztatów jest więcej i że Dante zna co najmniej dwa. Opowieść nie pokazuje jednak ani jednego warsztatu w scenie, a nazwa Różanego Klucza pojawia się wyłącznie w tej notatce ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+{{opracowanie
+[[warsztat-rozany-klucz|Różany Klucz]] znamy także z innej strony. W historii [[fikser-warsztatu-rozany-klucz-meursault|Meursaulta]] słychać przede wszystkim stukot klawiatury. Zanim nowe narzędzie trafi do sprzedaży, Fikser musi zgłosić je do oceny i dopilnować rejestracji w Stowarzyszeniu Tres.
+}}
+
+## Zakup za pensję
+
+{{opracowanie
+W [[fikser-biura-hak-hong-lu|historii Hong Lu]] pojawia się drugi Warsztat znany z nazwy: [[warsztat-union|Union]]. Tym razem widać rzecz od strony kupującego. Hong Lu może już zapłacić za sprzęt, a teraz odkłada na lepszy.
 }}

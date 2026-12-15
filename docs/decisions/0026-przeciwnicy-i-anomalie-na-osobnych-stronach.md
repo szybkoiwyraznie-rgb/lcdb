@@ -37,3 +37,7 @@ Właściciel zdecydował (2026-11-30): przeciwnicy i Anomalie dostają dwa głó
 - Nowy przeciwnik w zestawieniu zatrzymuje build, dopóki nie dostanie karty. Żaden nie przepadnie, tak jak przy bramie nazw z ADR 0019.
 - Lista etapów i ciosów na karcie nie wymaga ręcznej aktualizacji, a opowieść w `Starciach` musi nadążać za rozdziałami.
 - Gdy opowieść inaczej sklasyfikuje istotę (np. powie, że Peccatulum nie są Anomaliami), kartę przenosimy między katalogami, a wcześniejszy wniosek zapisujemy w `interpretacje:` (ADR 0007).
+
+## Uzupełnienie — 2026-12-12, Latarnia
+
+Anomalia nazwana w historii Tożsamości może mieć kartę z sekcją `## W Światach Lustrzanych` po `Starciach` i przed `Nazwą`. Wymagany jest w niej link do Tożsamości. Gdy nie doszło do starcia załogi, ta sekcja zastępuje `Starcia`, a lista pokazuje kartę poza rozdziałami. Po pojawieniu się w zestawieniu nadal obowiązuje podsekcja właściwego rozdziału.

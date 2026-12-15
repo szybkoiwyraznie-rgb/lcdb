@@ -15,11 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-E.G.O [[faust|Faust]] z jedną kwestią: „Faust zna wszystkie wyniki.”. To cały jej głos w tej karcie — nie groźba, nie okrzyk, tylko stwierdzenie faktu. Wersja Faust wie, jak się to skończy, i dlatego mówi o tym bez emocji.
+„Faust zna wszystkie wyniki.” [[faust|Faust]] mówi o sobie po imieniu, jakby przywoływała kogoś, kto już sprawdził, co się wydarzy. Pozostali muszą wziąć ją na słowo. Żadnego z tych wyników im nie zdradza.
 }}
 
 {{opracowanie
-Przebudzenie jest obszarowe („Cele: 3”) i zwiększa moc z każdym ulepszeniem, a pasywna „Znużenie” osłabia wroga, którego Faust już raz trafiła. E.G.O, które nie walczy — ono już wie.
+Emiter Wyobrażeń przywraca spokój tym, którzy najgorzej znoszą walkę. Znużenie daje o sobie znać, gdy Faust przełamie opór przeciwnika. Wtedy temu spośród jej towarzyszy, który najbardziej upadł na duchu, łatwiej odzyskać równowagę.
 }}
 
 ## Kwestie

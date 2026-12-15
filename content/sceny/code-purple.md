@@ -4,8 +4,8 @@ slug: code-purple
 tytul: Code Purple
 epizod: gniazdo-k-corp
 numer_sceny: "3-3"
-kolejnosc: 68
-streszczenie: "Na punkcie kontrolnym K Corp. Vergilius każe Grzesznikom odpowiadać jedną formułą — „Przyjechałem w sprawach służbowych Limbus Company…” — i brać broń bez pytania. Don Quixote widzi za szklaną ścianą ludzi z Zaułków, których strażnicy wloką ze skutymi rękami, i zamiast odpowiedzi woła: „Przybyłam, by słabym wolność przynieść!” Urzędnik ogłasza Code Purple i wzywa wsparcie Thrombocyte."
+kolejnosc: 69
+streszczenie: "Grzesznicy mają podać przy okienku cel przyjazdu. Don Quixote widzi za szybą dziecko wołające za ojcem i żąda uwolnienia ludzi. Kiedy zapowiada, że sama się tym zajmie, urzędnik ogłasza Code Purple."
 zapis: rozgrywka/zapisy/2026-12-07-120-canto-iii-unikajacy-etap-3-3.md
 postacie: [dante, vergilius, ishmael, faust, rodion, gregor, ryoshu, don-quixote, outis, heathcliff, meursault, yi-sang]
 miejsca: [punkt-kontrolny-k-corp]
@@ -18,6 +18,31 @@ sekcje_analizy:
   - "Kontrola → Kontrola"
   - "Code Purple → Code Purple"
 tagi: [canto-iii, k-corp, don-quixote]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Rycerz zmienia los skazańców. O losie rodziny za szybą nie mamy podobnej wiadomości. Porównanie wydzielono z opisu powieści."
+    poprzednio: |
+      W *Don Kichocie* Cervantesa błędny rycerz uwalnia skazańców prowadzonych na galery, bo wierzy, że „bronić pokrzywdzonych” każe mu prawo rycerskie — a uwolnieni, zapytani, czy wdzięczność każe im stanąć po jego stronie, odpowiadają kamieniami. Scena na punkcie kontrolnym powtarza ten układ co do gestu: [[don-quixote|Don Quixote]] chce „słabym wolność przynieść”, a jej wystąpienie ściąga na drużynę alarm i uzbrojonych ludzi. Tak jak w powieści, rycerska mowa nie zmienia niczyjego losu, tylko odmienia los mówiącego. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-07"}} ([[don-kichot|Don Kichot]])
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
+    pewnosc_poprzedniego: 70
+    pewnosc: 55
+    poprzednio: |
+      Urzędnik przez całą scenę nie reaguje na nic — dopiero na „Przybyłam, by słabym wolność przynieść!” i „Uwolnij tych ludzi!” ogłasza „Naruszenie Tabu K185 na miejscu”. Nie chodzi więc o samo odezwanie się bez formułki, bo innych odpowiedzi nie sprawdzał. Najpewniej Tabu Skrzydła zakazuje wtrącania się w porządek Gniazda — a próba uwolnienia zatrzymanych jest już zamachem na ten porządek, nie na urzędnika. Numer K185 sugeruje spisany katalog zakazów, o którym opowieść dotąd nie mówiła ([[tabu-miasta|Tabu Miasta]]; [[k-corp|K Corp.]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Domysł o odmowie wjazdu nie ma oparcia. Pytanie o wizy pozostaje w jednym miejscu."
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Za szybą stoi tłum, który „nawet nie czeka, tylko po prostu siedzi na podłodze” od „dobrych paru godzin”, pod strażą trzy razy liczniejszą niż po stronie uprzywilejowanej. [[rodion|Rodion]] nazywa to wprost strefą dla ludzi z Zaułków, a [[vergilius|Vergilius]] dodaje, że to „problem, którego nie jesteśmy w stanie rozwiązać”. Wygląda więc na to, że to poczekalnia dla tych, którym wjazdu do Gniazda odmówiono albo których sprawę dopiero się bada — nie więzienie, ale i nie kolejka. Opowieść nie mówi, kto tam trafia ani na jak długo ([[zaulki|Zaułki]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rodion nie wiąże tej odprawy ze swoim dzieciństwem."
+    poprzednio: |
+      Ściana dzieli halę odpraw na pół, a za nią [[rodion|Rodion]] rozpoznaje to, co zna z własnego dzieciństwa: „mówiąc po ludzku, to strefa dla ludzi z Zaułków”. Tłum siedzi na podłodze od godzin, pilnuje go „trzy razy więcej” strażników niż przed szybą, a przewodnik odpowiada na to zdaniem, które zamyka rozmowę: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” Rodion wiąże z tym miejsce, w którym [[kontrola|Kontrola]] się zaczęła — napad na autobus: „Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” ([[zaulki|Zaułki]]; [[gniazda|Gniazda]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+konteksty: [don-kichot]
 utworzono: 2026-12-07
 ---
 
@@ -194,7 +219,7 @@ Z pytań, na które pozwolono podnieść rękę, wyłania się praktyka: broń w
 {{opracowanie
 ### Szklana ściana
 
-Ściana dzieli halę odpraw na pół, a za nią [[rodion|Rodion]] rozpoznaje to, co zna z własnego dzieciństwa: „mówiąc po ludzku, to strefa dla ludzi z Zaułków”. Tłum siedzi na podłodze od godzin, pilnuje go „trzy razy więcej” strażników niż przed szybą, a przewodnik odpowiada na to zdaniem, które zamyka rozmowę: „…I jest to problem, którego nie jesteśmy w stanie rozwiązać.” Rodion wiąże z tym miejsce, w którym [[kontrola|Kontrola]] się zaczęła — napad na autobus: „Chcieli dostać się do Gniazda, nawet jeśli musieliby nam zabrać wizy siłą.” ([[zaulki|Zaułki]]; [[gniazda|Gniazda]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+[[rodion|Rodion]] tłumaczy po swojemu, do czego służy [[strefa-za-szklana-sciana|druga część hali]]. Vergilius mówi o bezpieczeństwie. Ona pyta, po co ktoś narażałby życie dla wizy. Nie wspomina, żeby sama czekała w takiej kolejce.
 }}
 
 {{opracowanie
@@ -212,15 +237,19 @@ Don Quixote odpowiada nie tak, jak kazał przewodnik: „Przybyłam, by słabym 
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-W *Don Kichocie* Cervantesa błędny rycerz uwalnia skazańców prowadzonych na galery, bo wierzy, że „bronić pokrzywdzonych” każe mu prawo rycerskie — a uwolnieni, zapytani, czy wdzięczność każe im stanąć po jego stronie, odpowiadają kamieniami. Scena na punkcie kontrolnym powtarza ten układ co do gestu: [[don-quixote|Don Quixote]] chce „słabym wolność przynieść”, a jej wystąpienie ściąga na drużynę alarm i uzbrojonych ludzi. Tak jak w powieści, rycerska mowa nie zmienia niczyjego losu, tylko odmienia los mówiącego. {{zrodlo tytul="Don Quixote — Wikipedia" adres="https://en.wikipedia.org/wiki/Don_Quixote" data="2026-12-07"}} ([[don-kichot|Don Kichot]])
+W powieści Cervantesa strażnik pozwala Don Kichotowi wypytać samych skazańców, dlaczego idą na galery. Rycerz prosi eskortę o zdjęcie kajdan, a po odmowie sam przystępuje do działania. Ludziom udaje się uwolnić. {{zrodlo tytul="Miguel de Cervantes, Don Kichot, część I, rozdz. XXII, przeł. John Ormsby" adres="https://standardebooks.org/ebooks/miguel-de-cervantes-saavedra/don-quixote/john-ormsby" data="2026-12-12"}}
 }}
 
-{{model pewnosc=75 pytanie="Czym jest strefa Zaułków za szklaną ścianą punktu kontrolnego?"
-Za szybą stoi tłum, który „nawet nie czeka, tylko po prostu siedzi na podłodze” od „dobrych paru godzin”, pod strażą trzy razy liczniejszą niż po stronie uprzywilejowanej. [[rodion|Rodion]] nazywa to wprost strefą dla ludzi z Zaułków, a [[vergilius|Vergilius]] dodaje, że to „problem, którego nie jesteśmy w stanie rozwiązać”. Wygląda więc na to, że to poczekalnia dla tych, którym wjazdu do Gniazda odmówiono albo których sprawę dopiero się bada — nie więzienie, ale i nie kolejka. Opowieść nie mówi, kto tam trafia ani na jak długo ([[zaulki|Zaułki]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+{{model
+[[don-kichot|Rycerz]] może porozmawiać z ludźmi, którym chce pomóc. Don Quixote od ojca i dziecka oddziela szyba. Odpowiedzieć może jej tylko urzędnik, a ten znowu pyta, po co przyjechała. W chwili alarmu wciąż nie wiemy nawet, za co zatrzymano ojca.
 }}
 
-{{model pewnosc=70 pytanie="Dlaczego odpowiedź Don Quixote naruszyła Tabu K185?"
-Urzędnik przez całą scenę nie reaguje na nic — dopiero na „Przybyłam, by słabym wolność przynieść!” i „Uwolnij tych ludzi!” ogłasza „Naruszenie Tabu K185 na miejscu”. Nie chodzi więc o samo odezwanie się bez formułki, bo innych odpowiedzi nie sprawdzał. Najpewniej Tabu Skrzydła zakazuje wtrącania się w porządek Gniazda — a próba uwolnienia zatrzymanych jest już zamachem na ten porządek, nie na urzędnika. Numer K185 sugeruje spisany katalog zakazów, o którym opowieść dotąd nie mówiła ([[tabu-miasta|Tabu Miasta]]; [[k-corp|K Corp.]]).
+{{opracowanie
+Co innego widzi [[don-quixote|Don Quixote]]. Kiedy urzędnik pyta o cel jej przyjazdu, odpowiedź podsuwa jej widok ludzi, których chce uwolnić. Mieli gotową odpowiedź na to pytanie, a ona jedna podaje powód, który pojawił się dopiero w hali.
+}}
+
+{{model pewnosc=55 pytanie="Czy urzędnik uznał zapowiedź Don Quixote za próbę uwolnienia zatrzymanych?"
+Na słowa o wolności urzędnik patrzy w górę, na żądanie uwolnienia ludzi odpowiada zwykłym pytaniem. Po zapowiedzi „jam sama to załatwię!” sięga po radio. Może dopiero wtedy uznał, że Don Quixote sama spróbuje przerwać odprawę. Z komunikatu poznajemy tylko oznaczenie [[tabu-miasta|zakazu]].
 }}
 
 {{model pewnosc=65 pytanie="Czym są Thrombocyte i Leukocyte wezwane przez urzędnika?"

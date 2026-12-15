@@ -3,12 +3,42 @@ typ: pojecie
 slug: ego
 tytul: E.G.O
 rodzaj: ego
-postacie: [ishmael, dante, heathcliff, ryoshu]
+postacie: [ishmael, dante, heathcliff, ryoshu, sinclair]
 miejsca: [filie-l-corp]
-frakcje: [lobotomy-corporation]
+frakcje: [lobotomy-corporation, sojusz-wyzwolenia-techniki]
 tagi: [ego, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Opis"
+    zmiana: "Historia Chlupotu potwierdza pochodzenie wyposażenia Lobotomy, nie wszystkich E.G.O."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Historia [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]] mówi wprost o wydobywaniu z Anomalii ich najgłębszej istoty. W [[lobotomy-corporation|Lobotomy Corporation]] powstawały w ten sposób E.G.O Weapon i E.G.O Suit. Po zasypaniu filii z pozostałych kompletów korzystają ludzie spoza firmy. Nie dowodzi to, że w taki sam sposób powstało każde E.G.O Grzeszników.
+  - data: "2026-12-12 23:59"
+    fragment: W notatkach Dantego
+    zmiana: Sinclair nadal pisze i osiąga wyniki, choć jego E.G.O już go zmienia.
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Zapiski mówią, że „nośnik potrafi skorodować”, a Grzesznicy „już kilka razy zginęli” — ale Dante dodaje, że bolało go to dlatego, że ich wskrzeszał. Nie wiadomo więc, czy skorodowanie zabija samo z siebie, czy tylko odbiera panowanie nad sobą i kończy się śmiercią w walce. Kartoteka Inkwizycji zna przecież „skorodowanych” jako osobną kategorię więźniów, a w lochach pod Calw są dla nich osobne izolatki ([[herezja|Herezja]]; [[anomalie|Anomalie]]).
+  - data: "2026-12-12 23:59"
+    fragment: E.G.O Grzeszników
+    zmiana: Znaleziony komplet nosi członkini Sojuszu, a nie pasażerka autobusu.
+    pewnosc_poprzedniego: 65
+    poprzednio: |
+      Objaśnienia przewidują dwie drogi: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” uchodzi za możliwe. Dawnemu pytaniu o znalezione w filiach E.G.O bliżej do tej drugiej drogi: z Anomaliami można wejść w więź i używać ich E.G.O, niekoniecznie „na własność”. Worek na Zwłoki [[heathcliff|Heathcliffa]], który miał Grzesznik zanim w ogóle dotarli do fili, pasuje raczej do pierwszej: E.G.O przejawiane samodzielnie. Drogi się nie wykluczają — opowieść ich jeszcze nie łączy.
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Historia Chlupotu opisuje wytwarzanie sprzętu i jego użycie po upadku firmy.
+    pewnosc_poprzedniego: 85
+    poprzednio: |
+      Objaśnienia przypisują [[lobotomy-corporation|Lobotomy Corporation]] technologię pozyskiwania z Anomalii broni i pancerzy. W innym świecie [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote]] używa sprzętu E.G.O o tej samej nazwie co jej podopieczny, [[latarnia|Latarnia]]. Nawet w porze obiadu odzywa się cudzy apetyt. To mocna poszlaka, że sprzęt zachowuje coś z istoty, od której pochodzi. Dziennik nie opisuje samego wytwarzania ani nie tłumaczy pochodzenia każdego E.G.O Grzeszników.
+  - data: "2026-12-12 22:00"
+    fragment: Opis
+    zmiana: Don Quixote z centrali L Corp. nosi sprzęt o nazwie swojej Anomalii.
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Objaśnienia spisane dla Kierownika wiążą E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
   - data: "2026-12-04 19:00"
     fragment: Opis
     zmiana: Objaśnienia wiążą E.G.O z technologią Lobotomy Corporation — pozyskiwania „z Anomalii broni i pancerzy” i „używania E.G.O Anomalii”.
@@ -38,8 +68,8 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 [[ishmael|Ishmael]] wymienia E.G.O jako trzecią zdobycz, którą można znaleźć w [[filie-l-corp|filiach L Corp.]], obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]]: „Trzy pieczenie na jednym ogniu”. Zdobyć je można, „jak dopisze szczęście”, czyli niełatwo. [[dante|Dante]] słyszy to słowo pierwszy raz. Nie dopytuje, bo przy nowej pasażerce nie wypada rozmawiać „we własnym gronie” ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy E.G.O to coś, co zostało po technologii L Corp.?"
-Objaśnienia spisane dla Kierownika wiążą E.G.O wprost z technologią [[lobotomy-corporation|Lobotomy Corporation]]: firma dysponowała „technologią pozyskiwania z [[anomalie|Anomalii]] broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza”, lecz „dziś jest utracona”. W jednym oddechu hasło mówi o „używaniu E.G.O Anomalii za pośrednictwem więzi emocjonalnej”. Najprościej przyjąć, że E.G.O jest owocem tej technologii — czymś, co materializuje się z wnętrza Anomalii. Czytanie pasuje i do Ishmael: „Trzy pieczenia na jednym ogniu” obok [[enkefalina|Enkefaliny]] i [[zlote-galezie|Złotych Gałęzi]] ([[pierwszy-loch|Pierwszy loch]]), i do utraty technologii, która tłumaczy, czemu zdobycz zależy od szczęścia: „jak dopisze szczęście”.
+{{opracowanie
+[[lobotomy-e-g-o-chlupot-ishmael|Historia Ishmael]] opisuje wydobywanie z Anomalii ich najgłębszej istoty. W ten sposób [[lobotomy-corporation|Lobotomy Corporation]] uzyskiwała broń i pancerze. Ludzie spoza firmy wciąż używają tego wyposażenia. Nie wynika z tego, że każde E.G.O Grzeszników powstało w laboratorium Lobotomy.
 }}
 
 ## W notatkach Dantego
@@ -100,8 +130,8 @@ Dwa zapiski późniejsze domykają pytanie o źródło. E.G.O to skrót od „Ex
 Drugi zapisek mówi, czym E.G.O Grzeszników różni się od tamtego: „przyswajają sobie emocje czy jaźń Anomalii, która jest jego nośnikiem, i używają ich jak własnych”. Dante nie doświadczył tego sam, więc opiera się na relacjach — a te porównują to do „uczucia, kiedy cudze poglądy nas poruszą albo kiedy wcielamy je we własne życie”. Trzeci zapisek jest ostrzeżeniem: „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować. Przez to Grzesznicy już kilka razy zginęli… A mnie bolało jak cholera.” Po raz pierwszy Dante mówi wprost, że go to boli ([[grzesznicy|Grzesznicy]]; [[tozsamosci|Tożsamości]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy skorodowanie nośnika zabija samo z siebie?"
-Zapiski mówią, że „nośnik potrafi skorodować”, a Grzesznicy „już kilka razy zginęli” — ale Dante dodaje, że bolało go to dlatego, że ich wskrzeszał. Nie wiadomo więc, czy skorodowanie zabija samo z siebie, czy tylko odbiera panowanie nad sobą i kończy się śmiercią w walce. Kartoteka Inkwizycji zna przecież „skorodowanych” jako osobną kategorię więźniów, a w lochach pod Calw są dla nich osobne izolatki ([[herezja|Herezja]]; [[anomalie|Anomalie]]).
+{{model pewnosc=35 pytanie="Czy skorodowanie nośnika zabija samo z siebie?"
+[[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair]] wciąż pracuje, choć korozja już postępuje. W [[herezja|lochu pod Calw]] trzymano skorodowanych w izolatkach. Sam początek przemiany nie oznacza więc natychmiastowej śmierci. Zapiski Dantego o wskrzeszaniu Grzeszników nie rozstrzygają, czy w końcu zabija ich sama korozja, czy giną w walce, tracąc nad sobą panowanie.
 }}
 
 ## E.G.O Grzeszników
@@ -118,8 +148,8 @@ Według tych samych objaśnień E.G.O czerpie z grzechów nazwanych z imienia. D
 Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.O [[ryoshu|Ryōshū]] ma Przebudzenie. Jest też Przeciążenie E.G.O, które bywa Stabilne albo Niestabilne. Obraz Korozji staje się wyraźniejszy: Grzesznik w stanie Korozji E.G.O atakuje „na oślep zarówno sojuszników, jak i wrogów”. Na krótko traci więc rozeznanie, kto jest swój, a kto obcy. E.G.O, które należy do Grzesznika, może więc wymknąć mu się spod kontroli ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
-{{model pewnosc=65 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
-Objaśnienia przewidują dwie drogi: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” uchodzi za możliwe. Dawnemu pytaniu o znalezione w filiach E.G.O bliżej do tej drugiej drogi: z Anomaliami można wejść w więź i używać ich E.G.O, niekoniecznie „na własność”. Worek na Zwłoki [[heathcliff|Heathcliffa]], który miał Grzesznik zanim w ogóle dotarli do fili, pasuje raczej do pierwszej: E.G.O przejawiane samodzielnie. Drogi się nie wykluczają — opowieść ich jeszcze nie łączy.
+{{model pewnosc=55 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
+[[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu]] rzeczywiście korzysta z tego, co zostało w filii. Nie widzimy jednak, by załoga autobusu w ten sposób zdobywała własne E.G.O. Dante rozróżnia samodzielne przejawianie E.G.O i więź z Anomalią. [[heathcliff|Heathcliff]] miał Worek na Zwłoki jeszcze przed dotarciem do pierwszej filii.
 }}
 
 ## Z wnętrza Anomalii
@@ -135,6 +165,14 @@ Objaśnienia przewidują dwie drogi: Grzesznicy „będą mogli sami przejawiać
 Objaśnienia łączą pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[uk-2|U.K. 2]]).
 }}
 
+{{opracowanie
+W zapisku z 984.5.4 Dante zastrzega, że opisuje E.G.O Grzeszników. To oni według niego „przyswajają sobie emocje czy jaźń Anomalii”. Dwa dni wcześniej odróżniał od ich doświadczeń sprzęt pracowników L Corp. [[lobotomy-e-g-o-latarnia-don-quixote|Don Quixote z Zespołu Szkoleniowego]] daje powód, żeby porównać oba przypadki. Gdy opowiada o [[latarnia|Latarni]], to Anomalia wabi i połyka. Gdy walczy, tak samo mówi o sobie. Z jej dziennika nie dowiemy się, czy sama odczuwa tę zmianę tak jak Grzesznicy.
+}}
+
+{{opracowanie
+[[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu]] sama rozpoznaje zmianę. Z odkrycia, że łatwo władać pałką, potrafi się cieszyć. Kiedy jednak słyszy, że obiecuje załodze grog, zasłania usta. Śmiech i ochota na nalewkę wracają w jej wypowiedziach. Nie nazywa tego korozją.
+}}
+
 ## Korozja
 
 {{opracowanie
@@ -143,4 +181,8 @@ W [[korozja-ego|Korozji E.G.O]] Faust nazywa to, co dzieje się z Inkwizytorami 
 
 {{opracowanie
 Najgorsze jest to, że korozja nie musi być karą. Faust mówi, że to miejsce „inaczej niż poprzednie piętro, chyba nie służy wyłącznie do torturowania protez”, tylko „dobrowolnie wywołuje się u siebie Korozję”. To odwraca sens zdania z notatek Dantego: „kto zamiast dać się poruszyć, całkiem zatraci się w tej jaźni, tego nośnik potrafi skorodować” — więc skorodowany Inkwizytor nie jest ofiarą, tylko kimś, kto wszedł w cudzą jaźń tak głęboko, że przestał być sobą ([[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+W historii [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclaira z Sojuszu]] pada wyraźne zastrzeżenie: „Większość E.G.O z natury próbuje skorodować użytkownika.” W jego przypadku korozja postępuje mimo dobrej zgodności. Po kilku walkach siedzi przy świecach i bez ustanku zapisuje talizmany, jakby spełniał wolę Anomalii.
 }}

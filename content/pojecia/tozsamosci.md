@@ -84,15 +84,15 @@ Na szczęście, kiedy przestaje się używać Tożsamości, chyba wracają do si
 
 {{opracowanie
 Zapiski mówią to, czego karta dotąd nie ujmowała w jednym miejscu: Tożsamość to „technologia, która spośród wielu możliwości nakłada na człowieka inną jego możliwość”. Dante wie, że [[yi-sang|Yi Sang]] „brał udział w jej tworzeniu”, ale nie potrafi nic z niego wydobyć — ten „recytuje jednym ciągiem rzeczy nie do zrozumienia”. Samo odnajdywanie Tożsamości odbywa się przez silnik [[mephistopheles|Mephistophelesa]] i „nie da się chyba ot tak znaleźć i utrwalić Tożsamości, której się chce” ([[synchronizacja-tozsamosci|Synchronizacja Tożsamości]]).
-}}}}
+}}
 
 {{opracowanie
 Drugi zapisek opisuje doświadczenie, nie mechanizm. Dante „nie potrafi dokładnie opisać słowami, jak używa się Tożsamości”, bo „to raczej dzieje się samo”. Momenty są dwa: „gdy zsynchronizuję wydobytą Tożsamość z LCB-PDA i szybą autobusu, nawiązuje się jakaś rozmowa czy więź”, a potem — „w chwili, gdy Grzesznik i ja bez słów się zgadzamy, rozlega się brzęk tłuczonego szkła i Tożsamość nakłada się na Grzesznika”. Efekt jest nie tylko wizualny: „zmienia się też charakter, czasem tak bardzo, że przechodzą mnie ciarki, czy to na pewno ten Grzesznik, którego znam” ([[grzesznicy|Grzesznicy]]).
-}}}}
+}}
 
 {{opracowanie
 Trzecia rzecz jest ostrzeżeniem, które tłumaczy, dlaczego Tożsamości nie nakłada się na stałe: „kiedy przestaje się używać Tożsamości, chyba wracają do siebie. Ale gdy używa się jej długo, czasem zostają drobne skutki uboczne albo echo i charakter Tożsamości daje o sobie znać”. To ten sam mechanizm, który w lochu pod Calw prowadzi do [[korozja-ego|Korozji E.G.O]] — stanu, w którym cudza jaźń zjada własną ([[ego|E.G.O]]).
-}}}}
+}}
 
 ## Lochy Lustra
 
@@ -130,4 +130,8 @@ Za Lochami stoi silnik autobusu: „Według Faust lochy dostępne przez Tylne Dr
 
 {{opracowanie
 W mgle za drzwiami „ma się wrażenie, że idzie się przez kosmos” — to pierwszy obraz wnętrza Lochu, jaki Dante zapisuje. Wcześniej opowieść pokazała tylko skutek: Grzesznicy wracają z Tożsamościami i „nadpisaną” pamięcią ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
+}}
+
+{{opracowanie
+Nie każda Anomalia napotkana w [[lochy-lustra|Lochach Lustra]] rzuca się do walki. Po spotkaniu w Gnieździe [[niebieskawa-ciecz|Faust]] tłumaczy Dantemu, co można zobaczyć przez wąską szczelinę.
 }}

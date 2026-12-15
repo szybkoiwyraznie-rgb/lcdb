@@ -10,7 +10,18 @@ autor: Cao Xueqin
 rok: "XVIII w. (wydanie drukiem 1791)"
 postacie: [hong-lu, jia-huan]
 tagi: [pierwowzor, grzesznicy]
-zrodla: [https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber]
+zrodla: [https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber, https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/005.md, https://www.gutenberg.org/ebooks/9603]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Młodszy brat"
+    zmiana: "Podobieństwo do pierwowzoru nie potwierdza nadzoru ze strony rodziny."
+    poprzednio: |
+      W powieści młodszy brat jest tym, który krzywdzi starszego. W opowieści Hong Lu mówi o młodszym bracie jak o kimś, kto robił mu na złość, a Jia Huan pilnuje go w imieniu rodziny. Rola złośliwego brata przeszła więc na Jia Huana, a Hong Lu nosi imię z tytułu powieści.
+  - data: "2026-12-12 23:59"
+    fragment: "Młodszy brat"
+    zmiana: "Wspomnienie pada w archiwum 057. Dwie sceny nie wystarczą do identyfikacji młodszego brata."
+    poprzednio: |
+      Hong Lu wspomina młodszego brata, który „ciągle oszukiwał i robił na złość” ([[plan-na-lyzeczce|Plan na łyżeczce]]). [[jia-huan|Jia Huan]] ocenia jego ubranie i żałuje w imieniu „rodziny” ([[prezent-dla-syna|Prezent dla syna]]). W powieści Jia Huan to młodszy brat Baoyu, pogardzany syn konkubiny, znany ze złośliwości — w tym z wylania gorącego wosku na oczy brata.
 utworzono: 2026-11-29
 ---
 
@@ -97,9 +108,19 @@ Jia Huan (賈環) to młodszy przyrodni brat Jia Baoyu, syn konkubiny Zhao. W do
 }}
 
 {{opracowanie
-Hong Lu wspomina młodszego brata, który „ciągle oszukiwał i robił na złość” ([[plan-na-lyzeczce|Plan na łyżeczce]]). [[jia-huan|Jia Huan]] ocenia jego ubranie i żałuje w imieniu „rodziny” ([[prezent-dla-syna|Prezent dla syna]]). W powieści Jia Huan to młodszy brat Baoyu, pogardzany syn konkubiny, znany ze złośliwości — w tym z wylania gorącego wosku na oczy brata.
+W [[punkt-zbiorki|lombardzie]] Hong Lu wspomina młodszego brata, który oszukiwał przy zabawie. Nie wymienia jego imienia. Kiedy zaś wita [[jia-huan|Jia Huana]] słowem „bracie”, nie mówi, który z nich jest starszy ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 {{model
-W powieści młodszy brat jest tym, który krzywdzi starszego. W opowieści Hong Lu mówi o młodszym bracie jak o kimś, kto robił mu na złość, a Jia Huan pilnuje go w imieniu rodziny. Rola złośliwego brata przeszła więc na Jia Huana, a Hong Lu nosi imię z tytułu powieści.
+W powieści znamy miejsce Jia Huana wśród dzieci jednego ojca. Hong Lu zostawia nam dwa osobne wspomnienia złośliwości: oszustwo przy zabawie i uwagę o zapachu ubrania. Imię rozmówcy podsuwa skojarzenie z młodszym bratem Baoyu, ale nie wystarcza, by z obu opowieści zrobić jedną.
+}}
+
+## Za bramą złudzeń
+
+{{kwerenda
+W piątym rozdziale Jia Baoyu zasypia. We śnie podąża za przewodniczką do bramy z napisem 太虚幻境. Po bokach widnieją dwa wersy. Pierwszy ostrzega, że gdy fałsz uchodzi za prawdę, prawda także staje się fałszem. Później drogę zagradza chłopcu ciemna woda bez mostu. Przewodniczka woła, żeby zawrócił. Z wody dobiega huk, a stwory wciągają Baoyu w głębinę. Chłopiec woła o ratunek. {{zrodlo tytul="Cao Xueqin, 紅樓夢, rozdz. V, tekst chiński" adres="https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/005.md" data="2026-12-12"}} {{zrodlo tytul="Hung Lou Meng, księga I, rozdz. V, przeł. H. Bencraft Joly, Project Gutenberg 9603" adres="https://www.gutenberg.org/ebooks/9603" data="2026-12-12"}}
+}}
+
+{{model
+„Zajrzyjmy do świata złudzeń”. W [[kraina-zludzen|Krainie Złudzeń]] Hong Lu zaprasza do środka, jakby to on znał drogę. Kiedy woda sięga po Baoyu, chłopiec potrzebuje pomocy. U Hong Lu tonie przeciwnik, a otuchy może nabrać ktoś z towarzyszy. Podobieństwo nazwy i obrazu wody nie wystarcza, żeby rozpoznać w obu opowieściach tę samą krainę.
 }}

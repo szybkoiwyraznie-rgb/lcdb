@@ -3,11 +3,11 @@ typ: tozsamosc
 slug: fikser-warsztatu-rozany-klucz-meursault
 tytul: Fikser Warsztatu Różany Klucz
 grzesznik: meursault
-frakcje: [limbus-company]
+frakcje: [warsztat-rozany-klucz]
 kolejnosc: 29
-przypisanie: "Season 2: Reminiscence [Special Attendance Check Event]"
+przypisanie: "Season 2: Reminiscence"
 zapis: rozgrywka/zapisy/2026-12-11-181-fikser-warsztatu-rozany-klucz-meursault-tozsamosc.md
-streszczenie: "Meursault jako fikser Warsztatu Różany Klucz: człowiek, który bierze na siebie każdą prośbę, bo nie ma powodu odmawiać. Karta mówi o zmęczeniu i obowiązkach, które zrzuca dopiero wtedy, gdy ktoś je przejmie."
+streszczenie: "Meursault jako fikser Warsztatu Różany Klucz: człowiek, który bierze na siebie każdą prośbę, bo nie ma powodu odmawiać. Nawet kiedy ktoś chce go odciążyć, odmawia."
 pojecia: [tozsamosci, fikserzy, warsztaty]
 tagi: [grzesznicy, tozsamosci, warsztat]
 utworzono: 2026-12-11
@@ -16,11 +16,11 @@ utworzono: 2026-12-11
 ## Opis
 
 {{opracowanie
-[[meursault|Meursault]] w Tożsamości **Fikser Warsztatu Różany Klucz** jest tym, kim bywa najcichszy człowiek w biurze: tym, na którego spływa wszystko. Karta nie mówi o walce, mówi o harmonogramie — Zrzucone obowiązki nakładają Drżenie, Przymusowa przerwa je pogłębia, a Przyspieszenie na finiszu karze przeciwnika za każdą chwilę zwłoki. Garda jest jedyną obroną, a „Chroniczne zmęczenie” i „Zalecany urlop” to zdolności stałe, których nazwy brzmią jak wpis z karty urlopowej, nie z arsenału.
+[[meursault|Meursault]] odbiera telefon w biurze [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Nie przerywa przy tym pisania. Kiedy ktoś przychodzi z następną sprawą, wskazuje mu odpowiedni stos papierów. Od kilku tygodni jedyną przerwą w pracy za biurkiem są dla niego zlecenia w terenie.
 }}
 
 {{opracowanie
-Jego mechanika jest mechaniką przepracowania. „Chroniczne zmęczenie” sięga po Drżenie i Ładunek — dwa słowa kluczowe, które w tej Tożsamości działają jak zmęczenie: jedno osłabia, drugie odkłada. „Zalecany urlop” wspiera sojusznika z najwyższą szybkością, obniżając moc starć przeciwników z Drżeniem. Meursault nie wzmacnia siebie — odciąża kogoś innego, dokładnie tak, jak w biurze ([[tozsamosci|Tożsamości]]; [[fikserzy|Fikserzy]]).
+Nawet w walce wracają słowa z biura. Zrzucone obowiązki wywołują Drżenie, Przymusowa przerwa je pogłębia, a Przyspieszenie na finiszu pozwala zużyć zgromadzony Ładunek przy Wybuchu Drżenia. Przed ciosem chroni go Garda. Chroniczne zmęczenie osłabia drżącego przeciwnika i pozwala Meursaultowi odzyskać część sił po Przełamaniu, a Zalecany urlop pomaga najszybszemu sojusznikowi w starciu z drżącym przeciwnikiem.
 }}
 
 {{model pewnosc=55 pytanie="Czy Meursault naprawdę nie ma nic przeciwko tej pracy?"
@@ -77,6 +77,9 @@ Sprawy… się skomplikowały.
 ## Historia
 
 {{dostawa
+:::zapis
+## Fikser Warsztatu Różany Klucz: historia Meursaulta
+
 **Rozzłoszczony pracownik** (*Warsztat Różany Klucz*): …Ej! Ta sprawa wciąż nieskończona?!
 **Meursault** (*Warsztat Różany Klucz*): W toku. Zakończenie planowane za około 3 godziny.
 **Naciągający pracownik** (*Warsztat Różany Klucz*): Słuchaj… Zrobisz dla mnie jeszcze jedną rzecz? Ha, ha, postawię ci coś do picia.
@@ -117,10 +120,11 @@ Fikser warsztatowy to zasadniczo… ktoś, kto jak kowal ma do czynienia raczej 
 Ale u Meursaulta wygląda to zupełnie jak praca urzędnika zawalonego zaległą… papierkową robotą.
 **Meursault:** …Tak, słucham. Biuro Warsztatu Różany Klucz, Meursault. Proszę mówić.
 A jednak, kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że Meursault bierze na siebie całą papierkową robotę.
+:::
 }}
 
 {{opracowanie
-Ta historia nie należy do fabuły Cantos — to wstęp do Tożsamości. Meursault siedzi w biurze Warsztatu Różany Klucz i robi trzy rzeczy naraz: pisze, dzwoni i przyjmuje kolejne prośby. „W tym biurze Fikserów zawsze jest chyba gwarno. A już szczególnie przy biurku Meursaulta… większość stukotu klawiatur, który wypełnia biuro, dobiega chyba właśnie stąd.” Kolejny pracownik pyta, czy załatwi jeszcze jedno — „Ha, ha, postawię ci coś do picia” — a Meursault odpowiada: „Proszę położyć na trzecim od prawej stosie dokumentów”.
+Meursault siedzi w biurze Warsztatu Różany Klucz i robi trzy rzeczy naraz: pisze, dzwoni i przyjmuje kolejne prośby. „W tym biurze Fikserów zawsze jest chyba gwarno. A już szczególnie przy biurku Meursaulta… większość stukotu klawiatur, który wypełnia biuro, dobiega chyba właśnie stąd.” Kolejny pracownik pyta, czy załatwi jeszcze jedno — „Ha, ha, postawię ci coś do picia” — a Meursault odpowiada: „Proszę położyć na trzecim od prawej stosie dokumentów”.
 }}
 
 {{opracowanie

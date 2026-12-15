@@ -10,9 +10,29 @@ miejsca: [mephistopheles, ciemny-las]
 frakcje: [limbus-company]
 watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 pojecia: [tozsamosci]
-konteksty: [odyseja]
+konteksty: [odyseja, agamemnon]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Ostrzeżenie przed wrogiem nie dowodzi obojętności."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] widać też granicę jej metody. Kiedy [[rodion|Rodion]] kończy „dochodzenie” Inkwizycji jednym ciosem, Outis nie komentuje tego ani słowem — jej pierwsze zdanie po walce dotyczy wyłącznie Saude i nadciągających Peccatul. Zimna skuteczność, którą pokazała na dziedzińcu, działa na wroga; na cudze cierpienie nie ma już w niej miejsca ([[nagel-und-hammer|Nagel und Hammer]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Przed oceną reakcji na Saude trzeba uwzględnić pożegnanie z Effiem."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] jest jedyną osobą, która nie liczy się z ranną [[saude|Saude]]. Kiedy wyprawa właśnie skłamała jej w twarz o [[effie|Effim]], Outis przerywa: „Dość pogaduszek”, „Chyba znowu pełzną tu te dziwne stwory”. To ta sama zimna skuteczność, którą wykazała na dziedzińcu, proponując śmierć bez bólu — tyle że tam nikt nie musiał się z nią spierać ([[pozoga|Pożoga]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Gregor podaje dodatkową wiadomość, ale nie wymienia stopnia."
+    poprzednio: |
+      Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Sprzeciw, przyjęcie decyzji i własna ocena ryzyka nie są lojalnością bez zastrzeżeń."
+    poprzednio: |
+      **[[dante|Dante]].** Najpierw pogarda, potem lojalność bez zastrzeżeń — Outis jest jedyną Grzesznicą, która stawia słowo Kierownika ponad słowem Vergiliusa.
   - data: "2026-11-27 21:00"
     fragment: Podróż
     zmiana: W scenie „Dwunastu Grzeszników” miano Grzeszników pada w samej opowieści, z ust Faust i Vergiliusa, a akta Grzeszników podają numer — wniosek oparty dotąd tylko na objaśnieniach do walki potwierdził się.
@@ -30,7 +50,7 @@ Grzesznica o ostrym języku i wyraźnym poczuciu porządku. Na pierwszy widok Da
 }}
 
 {{opracowanie
-Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. O swojej przeszłości mówi tylko tyle, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
+Vergilius mówi o niej „pani adiutant”, a ona rzeczywiście wydaje innym Grzesznikom rozkazy. [[porzucone-robactwo|Gregor]] wspomina jej służbę w wojsku. Ona sama mówi, że „w poprzednim fachu trzeba było spotykać mnóstwo różnych ludzi” — akta zakazują w nią wglądu.
 }}
 
 ## Akta Grzesznika
@@ -134,6 +154,7 @@ Poucza Gregora o podburzaniu: „…Następnym razem, zanim zaplanujesz akcję p
 
 {{opracowanie
 W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] to ona pilnuje porządku: „Kierowniku, nasza kolej.” — mówi, gdy [[dante|Dante]] ogląda się za szybę. Wcześniej, w autobusie, jej wspomnienie z misji brzmi jak wyrzut wobec wygód świata: „Kiedy ja maszerowałam na misje, cały prowiant to była szczypta soli w ustach.” ([[code-purple|Code Purple]]; [[nucenie|Nucenie]]).
+}}
 
 {{opracowanie
 Na drodze do [[calw|Calw]] trzyma formę urzędniczą: „Atakujecie bez wypowiedzenia wojny. Nieuprzejme. Wypadałoby chociaż podać, skąd jesteście.” W autobusie jako pierwsza wiąże gwóźdź z meldunkiem zwiadu LCC — „Celowali dokładnie w nas. To pewnie ci, o których mówił zespół Before… ludzie z N Corp.” ([[droga-do-calw|Droga do Calw]]; [[n-corp|N Corp.]]).
@@ -147,10 +168,64 @@ W etapie 3-11 daje pokaz dyscypliny, którego nikt jej nie zlecił: gdy [[sincla
 Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej strony niż autobus: na sądzie wojskowym, gdzie przewodniczący zapewnia ją, że posiedzenie „nie ma na celu pociągnięcia pani do odpowiedzialności ani ukarania”, a ona myśli „Akurat” i rozumie, że zwycięzca „potrzebuje usprawiedliwienia”, więc firma pozbędzie się „kogoś, na kogo łatwo wskazać palcem”. Jej zgoda na to brzmi jednym słowem: „…Rozumiem.” ([[g-corp|G Corp.]]; [[wojna-gniazd|Wojna Gniazd]]).
 }}
 
+{{opracowanie
+Na [[pozoga|dziedzińcu]] Outis nie pyta, czy [[effie|Effie]] przeżyje. Faust zdążyła już powiedzieć, jak długo będzie cierpiał. Outis prosi [[dante|Dantego]] o rozkaz. Kierownik szuka odpowiedzi na twarzach Gregora i Ishmael. Nie słyszymy rozkazu, tylko pożegnanie Outis: „…Odpoczywaj w spokoju.”
+}}
+
+{{opracowanie
+Kiedy Hong Lu zapewnia [[saude|Saude]], że Effie żyje, Outis nie zaprzecza. Ucina [[filia-k-02|rozmowę]] ostrzeżeniem. Zaraz potem nadciągają Peccatula. O poczuciu winy mówi Dante. Outis nie mówi, co czuje.
+}}
+
+### Intervallo I
+
+{{opracowanie
+Samjo wspomina, jak Grzesznicy śmiali się z konającego towarzysza. Outis z dumą odpowiada, że nie oszczędza się nawet swoich, jeśli przeszkadzają. Dante słyszy w słowach Samjo coś zupełnie innego niż pochwałę. ([[dwie-smazalnie|Dwie smażalnie]]).
+}}
+
+{{opracowanie
+Uderzeniami próbuje przywrócić Heathcliffowi przytomność. Potem ciągnie za kurzą głowę, przekonana, że w razie czego Kierownik naprawi szkody. Nie czeka, aż Dante skończy protestować. ([[zaginiony-przepis|Zaginiony przepis]]).
+}}
+
+{{opracowanie
+Dostrzega nierówne kawałki mięsa i zgarbione plecy kucharza. Obie rzeczy każe Sinclairowi poprawić od razu ([[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Przyjmuje wyzwanie Sinclaira. Zaczyna od lekcji dobierania składników, a kończy na rozpoznawaniu nawyków żywieniowych po wzroście, kolorze włosów i stanie dłoni. Ishmael od razu kwestionuje jej rozpoznanie ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Zużywa ostatnią szansę. Na talerzu układa wskazówki godzinową i minutową z szacunku dla Kierownika. Gdy Rodion pyta, co wyróżniało jej danie, Outis już wydaje rozkaz wymarszu ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Beszta gospodarza za nazwę baru. Po usłyszeniu, że Eunbong to imię jego matki, natychmiast znajduje zaletę szyldu. Całe zajście nazywa potem operacją wojskową. W połowie słowa powstrzymuje się przed nazwaniem Sinclaira żółtodziobem i chwali go ([[kupony-na-pizze|Kupony na pizzę]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Jak zwykle chce zwolnić Kierownika z nocnej warty. Rodion nazywa ją adiutantką i z pomocą Ishmael zabiera za Tylne Drzwi, zanim Outis zdąży się pożegnać ([[selerze-otworz-sie|Selerze, otwórz się]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Twierdzi, że każda śmierć osłabia Grzeszników, bo wiedzą już, jak będzie bolało. Kiedy Dante odrzuca jej radę, zapewnia go, że miała na względzie tylko jego dobro ([[znany-bol|Znany ból]]).
+}}
+
+{{opracowanie
+Przypomina Kierownikowi, że ostrzegała go przed ceną walki. Zaraz potem sama każe wszystkim szykować się do starcia ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
+{{opracowanie
+Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiaduje się, na czyje przybycie tamta liczyła ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[dante|Dante]].** Najpierw pogarda, potem lojalność bez zastrzeżeń — Outis jest jedyną Grzesznicą, która stawia słowo Kierownika ponad słowem Vergiliusa.
+**[[dante|Dante]].** W [[zasada-pierwsza|autobusie]] broni przed Vergiliusem tego, co odczytała jako odmowę Kierownika. W [[znany-bol|Gnieździe]] sama próbuje odwieść go od walki. Po upadku Heathcliffa przypomina, że ostrzegała, i w tym samym oddechu [[niebieskawa-ciecz|stawia oddział w gotowości]]. Potrafi wykonać decyzję, której nie popiera.
 }}
 
 {{opracowanie
@@ -181,12 +256,4 @@ Tożsamość [[dyrektor-g-corp-outis|Dyrektor G Corp.]] pokazuje ją z innej str
 
 {{model
 Grzesznica o imieniu „Nikt” ma przeszłość, w którą według akt wgląd jest zabroniony.
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] jest jedyną osobą, która nie liczy się z ranną [[saude|Saude]]. Kiedy wyprawa właśnie skłamała jej w twarz o [[effie|Effim]], Outis przerywa: „Dość pogaduszek”, „Chyba znowu pełzną tu te dziwne stwory”. To ta sama zimna skuteczność, którą wykazała na dziedzińcu, proponując śmierć bez bólu — tyle że tam nikt nie musiał się z nią spierać ([[pozoga|Pożoga]]).
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] widać też granicę jej metody. Kiedy [[rodion|Rodion]] kończy „dochodzenie” Inkwizycji jednym ciosem, Outis nie komentuje tego ani słowem — jej pierwsze zdanie po walce dotyczy wyłącznie Saude i nadciągających Peccatul. Zimna skuteczność, którą pokazała na dziedzińcu, działa na wroga; na cudze cierpienie nie ma już w niej miejsca ([[nagel-und-hammer|Nagel und Hammer]]).
 }}

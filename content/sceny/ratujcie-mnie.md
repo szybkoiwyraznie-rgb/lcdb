@@ -18,6 +18,13 @@ sekcje_analizy:
   - "Dłoń z nieba → Ściga nas dłoń"
   - "Ścieżka w sercu → Przestać się opierać"
 tagi: [pamiec, wojna, g-corp, smierc]
+interpretacje:
+  - data: "2026-12-12 22:00"
+    fragment: Analiza
+    zmiana: W barze Faust ponownie łączy głowę Dantego ze Złotymi Gałęziami, tym razem już zebranymi.
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Faust nie szuka Gałęzi oczami: mówi, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”. Reakcją Dantego ma więc być fizyczny sygnał w głowie — pokrewny temu, który czuł już na słowie „[[aspekt|Aspekt]]”, gdy [[pantera|Pantera]] wspominała o jego wyryciu przy wymianie głowy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]), a Vergilius obiecywał go wyryć w zamian za odzyskanie esencji ([[zakres-obowiazkow|Zakres obowiązków]]). Jeśli zegar reaguje na obecność Gałęzi, Dante jest żywym kompasem wyprawy, a Faust potrafi ten kompas odczytywać. Opowieść nie mówi jeszcze, jak dokładnie objawia się to wyczuwanie.
 utworzono: 2026-12-01
 
 ---
@@ -130,5 +137,5 @@ Gregor rozpoznaje wzór lakieru: jeśli to ręka „tej osoby”, to nigdy go ni
 }}
 
 {{model pewnosc=60 pytanie="Czy zegar Dantego wyczuwa Złotą Gałąź?"
-Faust nie szuka Gałęzi oczami: mówi, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”. Reakcją Dantego ma więc być fizyczny sygnał w głowie — pokrewny temu, który czuł już na słowie „[[aspekt|Aspekt]]”, gdy [[pantera|Pantera]] wspominała o jego wyryciu przy wymianie głowy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]), a Vergilius obiecywał go wyryć w zamian za odzyskanie esencji ([[zakres-obowiazkow|Zakres obowiązków]]). Jeśli zegar reaguje na obecność Gałęzi, Dante jest żywym kompasem wyprawy, a Faust potrafi ten kompas odczytywać. Opowieść nie mówi jeszcze, jak dokładnie objawia się to wyczuwanie.
+Faust spodziewała się żywszej reakcji Dantego w pobliżu Gałęzi. W [[pogrzeb-w-ustach|Barze u Eunbong]] znowu mówi o związku Gałęzi z jego głową, ale chodzi o te, które już zebrali, a skutkiem miałoby być rozumienie cudzej mowy. To kolejna poszlaka na rzecz rezonansu, nie dowód, że zegar wskazuje drogę do następnej Gałęzi.
 }}

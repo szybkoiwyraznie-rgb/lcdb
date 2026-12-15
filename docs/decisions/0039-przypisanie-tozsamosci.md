@@ -23,3 +23,12 @@ Do tej pory ta informacja nie miała gdzie mieszkać. Karty Tożsamości niosą 
 - Nowa Tożsamość bez `przypisanie` nie przejdzie buildu, więc przy każdej kolejnej dostawie trzeba je podać razem z `grzesznik`, `kolejnosc` i `zapis`.
 - Test `lista Tożsamości filtruje się wg przypisania` pilnuje, że każda Tożsamość deklaruje przypisanie, że filtr zwraca właściwe karty i że łączy się z filtrem organizacji.
 - Brama języka (ADR 0012) nie zakazuje `Standard` ani `Season N` — to nazwy własne katalogu, nie żargon mechaniki.
+
+## Wyjątek z 2026-12-12 — dwa wydarzenia sezonu 2
+
+Na życzenie właściciela w kartach i filtrach obowiązują dwa spolszczenia punktu 2:
+
+- `Season 2: Reminiscence [Special Attendance Check Event]` → `Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]`;
+- `Season 2: Reminiscence [S.E.A]` → `Season 2: Reminiscence [M.O.R.Z.E.]`.
+
+Archiwa pozostają dosłowne. Kontrola przypisania i obsługa dawnych odsyłaczy korzystają z tej samej reguły `nazwaPrzypisania`. Pozostałe nazwy nie zmieniają się.

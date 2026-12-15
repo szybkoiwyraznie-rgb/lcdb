@@ -4,15 +4,31 @@ slug: czego-laknie-mephistopheles
 tytul: Czego łaknie Mephistopheles?
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri]
-sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko, na-pokladzie-mephistophelesa]
+postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri, rodion, sonya]
+sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko, na-pokladzie-mephistophelesa, wyznanie-rodion]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka]
+epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, filia-j-03]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
 tagi: [autobus]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Głośne paliwo"
+    zmiana: "Charon mówi o apetycie. Nie widzimy, co zjadł autobus. Mięso ma osobną historię dla Rodion."
+    poprzednio: |
+      Finał Canto II dopowiada apetyt prosto: po wyprawie [[charon|Charon]] przysłuchuje się kłótni o nagrodę i melduje „Mefi też chyba chce. Świeże mięsko. Soczyste.” — a autobus rusza na ucztę w Dystrykcie 10 ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Autobus nie napastuje tylko uciekinierów z Zaułków — na jego posiłek składa się wszystko, co oddział po sobie zostawia.
+  - data: "2026-12-12 23:59"
+    fragment: "Deser"
+    zmiana: "Prośba o podwiezienie nie jest zgodą na pożarcie. Jedna decyzja nie wyznacza wszystkich postojów."
+    poprzednio: |
+      Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|Zaułków]], [[vergilius|Vergilius]] nie pozwala [[charon|Charon]] go przejechać. Uznaje, że „pora na deser dla Mephistophelesa”, i mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Mefi jada więc nie tylko wtedy, gdy staje z głodu. Vergilius karmi go zawsze, gdy nadarzy się okazja, a napastnicy sami się do tego zgłaszają.
+  - data: "2026-12-12 23:59"
+    fragment: "Paszcza"
+    zmiana: "Faust rozróżnia wydajność i konieczność. W drodze z Yuri Mefi pożera również trupy."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Kilka szczegółów wskazywało, że liczy się, by ofiary żyły: rozkaz „tylko tyle, żeby nie pomarli”, „na wpół przytomne ciała” i to, że „z jakiegoś powodu nie dobijamy ich od razu”. Przed paszczą leżeli jednak także ludzie „już pocięci na kawałki”. W Etapie 1-4 Faust to rozstrzyga. Mefi nie musi jeść wyłącznie żywych, bo „krew i mięśnie również nadają się na paliwo”. Żywi dają jednak najwięcej: [[enkefalina|Enkefalinę]] „wydobywa się wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Właściwa odpowiedź na pytanie brzmi więc: nie musi, ale żywi są najlepszym paliwem.
   - data: "2026-11-28 17:00"
     fragment: Opis
     zmiana: W scenie „Nie są państwo statkiem Tezeusza” Faust wyjaśnia, co wydobywa się z lustrzanych światów i kto to nakłada — pytanie, jak Grzesznicy korzystają z możliwości, przestało być całkiem otwarte.
@@ -101,8 +117,8 @@ W końcu paszcza otwiera się na całą szerokość, a autobus zaczyna dosłowni
 W Etapie 1-3 głód Mefiego zostaje nazwany wprost. Pokonanych zbirów z [[zaulki|Zaułków]] układa się na wpół przytomnych przed autobusem. Jego bok rozchyla się w paszczę, a autobus zaczyna „dosłownie przeżuwać ludzi. Łapczywie, w pośpiechu” ([[to-byl-moj-wybor|To był mój wybór]]). Jedzeniem, którego brakowało, i paliwem, o którym mówił [[vergilius|Vergilius]], są ludzie. Słowo „spożywa”, które [[faust|Faust]] ujęła w cudzysłów, okazuje się dosłowne. [[ryoshu|Ryōshū]] patrzy na to z zadowoleniem, a [[sinclair|Sinclair]] pyta, czy wszyscy nie postradali zmysłów. Nikt z Limbus Company niczego nie tłumaczy.
 }}
 
-{{model pewnosc=95 pytanie="Czy Mefi musi jeść ludzi żywych?"
-Kilka szczegółów wskazywało, że liczy się, by ofiary żyły: rozkaz „tylko tyle, żeby nie pomarli”, „na wpół przytomne ciała” i to, że „z jakiegoś powodu nie dobijamy ich od razu”. Przed paszczą leżeli jednak także ludzie „już pocięci na kawałki”. W Etapie 1-4 Faust to rozstrzyga. Mefi nie musi jeść wyłącznie żywych, bo „krew i mięśnie również nadają się na paliwo”. Żywi dają jednak najwięcej: [[enkefalina|Enkefalinę]] „wydobywa się wyłącznie z mózgu i rdzenia kręgowego”, a „wydajność jest tym większa, im więcej w nich życia” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Właściwa odpowiedź na pytanie brzmi więc: nie musi, ale żywi są najlepszym paliwem.
+{{opracowanie
+[[tam-dokad-wiedzie-serce|Yuri patrzy spokojnie]], jak autobus pożera trupy. Mefi nie potrzebuje więc wyłącznie żywych ofiar. [[im-wiecej-w-nich-zycia|Faust]] tłumaczy różnicę: krew i mięśnie też nadają się na paliwo, ale przy wydobywaniu [[enkefalina|Enkefaliny]] z mózgu i rdzenia kręgowego liczy się to, ile życia w nich zostało.
 }}
 
 ## Enkefalina
@@ -148,7 +164,7 @@ W Etapie 1-6 narracja nazywa posiłek Mefiego wprost: autobus „pożera trupy�
 }}
 
 {{opracowanie
-Ten posiłek nie wystarczył. Gdy na drodze staje wygłodniały zbir z [[zaulki|Zaułków]], [[vergilius|Vergilius]] nie pozwala [[charon|Charon]] go przejechać. Uznaje, że „pora na deser dla Mephistophelesa”, i mówi: „Trzeba go jeszcze dokarmić” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Mefi jada więc nie tylko wtedy, gdy staje z głodu. Vergilius karmi go zawsze, gdy nadarzy się okazja, a napastnicy sami się do tego zgłaszają.
+[[tam-dokad-wiedzie-serce|Wygłodniały zbir]] prosi o przejażdżkę. Vergilius każe Charon zaczekać. „…Zdaje się, że pora na deser dla Mephistophelesa”. Z dwóch głodnych na drodze tylko jeden może liczyć na to, że przewodnik zatroszczy się o jego posiłek.
 }}
 
 ## Głośne paliwo
@@ -167,5 +183,5 @@ W Etapie 1-7 w Zaułkach wiedzą już, co robi autobus. Herszt zbirów przychodz
 }}
 
 {{opracowanie
-Finał Canto II dopowiada apetyt prosto: po wyprawie [[charon|Charon]] przysłuchuje się kłótni o nagrodę i melduje „Mefi też chyba chce. Świeże mięsko. Soczyste.” — a autobus rusza na ucztę w Dystrykcie 10 ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]). Autobus nie napastuje tylko uciekinierów z Zaułków — na jego posiłek składa się wszystko, co oddział po sobie zostawia.
+[[na-pokladzie-mephistophelesa|Po wyprawie do kasyna]] Charon włącza Mefiego do rozmowy o nagrodzie. „Świeże mięsko. Soczyste”. „Ech, akurat takie porównanie…” wzdycha Gregor. Wybór knajpy przypada Rodion. Jeszcze w [[wyznanie-rodion|lodowym zamku]] słuchała, jak Sonya opowiadał o radości sąsiadów, którzy pierwszy raz w życiu jedli porządne mięso. Już wie, jak skończyła się tamta uczta.
 }}

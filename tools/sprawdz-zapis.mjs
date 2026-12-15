@@ -9,7 +9,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { wczytajStrony, wczytajZapisy } from './content-loader.mjs';
 import {
-  sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
+  sprawdzHistorieTozsamosci, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, wytnijBlokiZapisu, niepokryteWierszeZapisu, niepokryteWierszeKart, rodzajArchiwum,
   brakujaceNazwyPrzeciwnikow, rozbierzPrzeciwnikow, etapZNazwyArchiwum, brakujaceNazwyTozsamosci, rozbierzTozsamosci,
 } from '../src/lcdb/registry.js';
 
@@ -42,6 +42,14 @@ for (const s of wybrane) {
 
 // Cytaty :::zapis na kartach encji muszą być dosłowne względem któregoś archiwum (ADR 0017).
 if (!filtr) {
+  const historie = sprawdzHistorieTozsamosci(zapisy, karty);
+  problemow += historie.length;
+  for (const x of historie) console.log(`✗ ${x}`);
+  if (!historie.length) console.log('✓ Historie Tożsamości na właściwych kartach (ADR 0038)');
+  const bledyEgo = sprawdzKartyEgo(zapisy, karty);
+  problemow += bledyEgo.length;
+  for (const x of bledyEgo) console.log(`✗ ${x}`);
+  if (!bledyEgo.length) console.log('✓ E.G.O — nazwy i kwestie na właściwych kartach (ADR 0041)');
   let cytatow = 0;
   for (const k of karty) {
     const p = sprawdzWiernoscCytatow(k, tekstyCytatow(zapisy));
@@ -67,13 +75,20 @@ for (const s of strony) {
 
 for (const [sciezka, tekst] of zapisy) {
   const rodzaj = rodzajArchiwum(sciezka);
+  if (rodzaj === 'ego') continue; // Kontrola całego katalogu powyżej, niezależnie od scen.
   if (rodzaj === 'wskazowki') {
     console.log(`✓ ${sciezka} — archiwum wskazówek, poza pokryciem scen (ADR 0016)`);
     continue;
   }
   if (rodzaj === 'przeciwnicy') {
     const brak = brakujaceNazwyPrzeciwnikow(tekst, wszystkie.filter((k) => !k.problem).map((k) => k.body));
-    const etapy = rozbierzPrzeciwnikow(tekst).map((e) => e.numer ?? etapZNazwyArchiwum(sciezka)).join(', ');
+    const numery = rozbierzPrzeciwnikow(tekst).map((e) => e.numer ?? etapZNazwyArchiwum(sciezka));
+    if (!numery.length || numery.some((n) => !n)) {
+      problemow += 1;
+      console.log(`✗ ${sciezka}: nie rozpoznano etapu zestawienia przeciwników`);
+      continue;
+    }
+    const etapy = numery.join(', ');
     if (brak.length > 0) {
       problemow += brak.length;
       console.log(`\n✗ ${sciezka}: ${brak.length} nazw(y) przeciwników bez wzmianki na żadnej karcie (ADR 0019):`);

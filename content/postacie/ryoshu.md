@@ -12,6 +12,12 @@ watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
 konteksty: [obraz-piekla]
 pojecia: [ego]
 tagi: [grzesznicy]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Zamiast samego kontrastu przy karmieniu autobusu pokazano, jak rozmawiają."
+    poprzednio: |
+      **[[sinclair|Sinclair]].** Stoją obok siebie przy karmieniu autobusu: ona z zadowoleniem, on z niepokojem — dwa skrajne sposoby patrzenia na to samo.
 utworzono: 2026-11-27
 ---
 
@@ -141,6 +147,41 @@ Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] zgłasza się po nią [
 
 {{opracowanie
 Walka z ochroną K Corp. jest dla niej nie do zniesienia, bo tnie na darmo: „Tniesz i tniesz, a rana zrasta się, zanim zdąży porządnie popłynąć krew. Dla Ryōshū nie mogło być gorszej walki.” Odkłada więc miecz i wymachuje samą pochwą „z kwaśną miną, najbardziej udręczoną, jaką u niej kiedykolwiek widziałem”, mamrocząc tylko: „Taak… Bywa i taka sztuka…” ([[pociski-hp|Pociski HP]]).
+}}
+
+### Intervallo I
+
+{{opracowanie
+Na wieść o baseballowych ambicjach nieznajomego proponuje mu własną odmianę tej gry. Jej gniew musi poczekać. Kurogłowi są już przy nich. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
+{{opracowanie
+„Gotowanie… to robienie tego, co każą język i miecz.” Wygłasza to zdanie bez jednego skrótu, ku zdumieniu Sinclaira. Niedługo potem to właśnie jego woła do pomocy w kuchni. Don Quixote na wspomnienie jej sposobu przyrządzania szaszłyka chowa się za Gregorem. ([[dwie-druzyny|Dwie drużyny]]).
+}}
+
+{{opracowanie
+Jej danie kojarzy się Dantemu ze sztuką najnowszą, a gospodarzowi, jeśli wierzyć przekładowi, z pogrzebem. Kiedy Kierownik próbuje się bronić, że tylko tłumaczy, Ryōshū grozi już obu naraz ([[pogrzeb-w-ustach|Pogrzeb w ustach]]).
+}}
+
+{{opracowanie
+W jej drużynie o zmianie kucharza decydują tym razem sami Grzesznicy. Sinclair zdejmuje fartuch i rzuca wyzwanie Outis. Ryōshū nie zabiera w tym sporze głosu ([[kwadraty-piec-centymetrow|Kwadraty. Pięć centymetrów]]).
+}}
+
+{{opracowanie
+Po ujawnieniu kradzieży oznajmia, że sąsiad nie podobał jej się od początku. Tym razem nikt nie rozwija ani Z.P.W.L., ani jej późniejszego Z.O ([[spalarka-i-szyld|Spalarka i szyld]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Gdy Gregor mówi o zwykłym korytarzu, odpowiada mu skrótem N. W. Po powrocie Faust i Dantego znów wypowiada nazwę i te same dwie litery. Tym razem nawet się nie zatrzymuje ([[punkt-startu|Punkt startu]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Pyta o latającą maszynę, która od dawna działa jej na nerwy. Gdy dron filmuje Sinclaira, Ryōshū mówi o widowni bez duszy ([[dziesiec-metrow|Dziesięć metrów]]).
+}}
 
 ## Relacje
 
@@ -153,7 +194,7 @@ Walka z ochroną K Corp. jest dla niej nie do zniesienia, bo tnie na darmo: „T
 }}
 
 {{opracowanie
-**[[sinclair|Sinclair]].** Stoją obok siebie przy karmieniu autobusu: ona z zadowoleniem, on z niepokojem — dwa skrajne sposoby patrzenia na to samo.
+**[[sinclair|Sinclair]].** W [[dwie-druzyny|kuchni]] rzuca mu „Z.P.N.B.”. Sinclair rozwija skrót, jeszcze pytająco. Kiedy później Ryōshū ucisza Dantego samym [[pogrzeb-w-ustach|„M.Z.”]], Sinclair już bez wahania tłumaczy jej słowa Kierownikowi.
 }}
 
 ## Pierwowzór

@@ -316,3 +316,24 @@ Ten plik zbiera wnioski z prowadzenia bliźniaczych kronik (`wwm`, `srw`) oraz s
 - **Drugi błąd, ukryty za pierwszym.** Gdy panel otwierało samo `:hover`, klik w przycisk **nie mógł go zamknąć**: kursor stał nad grupą, więc `:hover` trzymał panel widoczny mimo usunięcia klasy. Naprawa: `:not(.zamknieta):hover` i `:not(.zamknieta):focus-within` — świadome zamknięcie ma pierwszeństwo, a `zamknieta` zdejmuje `mouseout` po opuszczeniu grupy.
 - **Trzeci błąd przy okazji.** Nasłuchy `document.addEventListener` dopinane w funkcji odświeżania mnożyły się z każdą nawigacją. Delegacja zdarzeń należy do jednorazowej inicjalizacji, nigdy do pętli renderowania.
 - **Wniosek:** przy każdym menu rozwijanym sprawdź trzy rzeczy — czy między przyciskiem a panelem nie ma martwej szczeliny, czy zamknięcie klikiem wygrywa z `:hover`/`:focus-within` i czy nasłuchy nie są dopinane w pętli.
+
+## 2.38. Organizacja i rozmówca Tożsamości (2026-12-12)
+
+- Filtr organizacji wskazuje miejsce pracy tej wersji postaci. Sprawdź podpisy mówiących, przedstawienie się i tagi. Gdy brakuje karty organizacji, dodaj ją zamiast przypisywać Fiksera do Limbus Company. Sprawdź też dosłowną nazwę sezonu, nie kopiuj wydarzenia z sąsiedniej karty.
+- Rozdzielaj wypowiedzi od historii. Sam zwrot „Kierowniku” nie podaje imienia ani nie umieszcza słuchacza w zdarzeniach z dziennika. Nazwa E.G.O może powtarzać nazwę Anomalii. O tym, kto się kim opiekuje, mówi tekst dziennika.
+
+## 2.39. Widoczność hipotez i kompletność historii (2026-12-12)
+
+Sam poprawny cytat nie dowodzi, że na karcie znalazła się cała historia. Na kartach Ishmael z Shi i Rodion z Zwei (191 i 195) zamiast tekstu został `$hist`. Build i `npm run zapis` porównują teraz historię wraz z nagłówkiem z właściwym archiwum, także gdy historia ma osobny plik (125 i 126). Nie kopiuj historii do sceny.
+
+Sprawdzaj domknięcia warstw przed renderowaniem, na wszystkich typach kart. Pojedynczy nawias zamykający lub cztery zamiast dwóch potrafił ukryć następne pytanie w indeksie, mimo że było widoczne w źródle. Składnia wewnątrz `:::zapis` pozostaje dosłowna.
+
+## 2.40. Przypis w poprzedniej wersji (2026-12-12)
+
+- **Pułapka:** dosłowny akapit kwerendy w `interpretacje[].poprzednio` zawiera także `{{zrodlo …}}`. Po zmianach w „Wesołej piosence” test wszystkich tras wykrył surową dyrektywę, choć sam build przechodził.
+- **Zasada:** nie obcinać przypisu z archiwalnego brzmienia. W widoku historii pokazać tytuł, datę i adres jako tekst dawnego źródła, bez włączania go do aktualnych przypisów i bez renderowania HTML z cytatu. Regresja w `test/silnik.test.js` obejmuje dwa źródła, kolejność atrybutów i znaki specjalne.
+
+## 2.41. Tag nie jest relacją (2026-12-12)
+
+- **Pułapka:** `kasyno` jest i tagiem, i identyfikatorem epizodu. Przeglądanie wszystkich pól karty w obu kierunkach dodawało do powiązań również trafienia w `tagi` i `rodzaj`. Wszystkie odsyłacze były klikalne, więc sam test tras tego nie wykrywał.
+- **Zasada:** kierunek i odwrotność wyznaczać z `odsylaczeStrony` (ADR 0010). Sprawdzać równość zbiorów, nie tylko obecność oczekiwanych celów. Po dodaniu typu karty sprawdzać również listę grup w kolumnie bocznej: brakowało na niej E.G.O, choć relacje istniały w danych. Regresja w `test/integralnosc.test.js`.

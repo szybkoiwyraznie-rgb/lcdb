@@ -16,6 +16,24 @@ pojecia: [moc-zyczen]
 sekcje_analizy:
   - "Roztrzaskana ruletka → Roztrzaskana ruletka"
 tagi: [kasyno, j-corp, canto-ii, ruletka, heathcliff]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "077. Ochroniarz podaje czas zbierania szczęścia, Dante tylko wyobraża sobie głos. Pominięto powtórny opis utraty zapasu."
+    poprzednio: |
+      Po walce [[saude|Saude]] przypomina cel: nie „zdemolowanie pierwszego poziomu kasyna”, lecz „wygrana w grze na najwyższym piętrze”, do której „potrzebujemy odpowiedniej ilości Mocy Życzeń”. Wskazuje ruletkę pod wejściem, na której goście kasyna „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a [[outis|Outis]] deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika, że „winne są odpady, które zmąciły pański trzeźwy osąd”. Plan przerywa samowolka [[heathcliff|Heathcliffa]]: wywrzeszczawszy na ochroniarzy („Ten blondas tam to żółtodziób…”, „a ten cały Kierownik ma tak namieszane w pamięci…”), unika pałki [[szef-ochrony-kasyna|Szefa ochrony kasyna]], która rozpryskuje ruletkę w drobny mak. Z żałośnie roztrzaskanej ruletki „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń”, a Dante odwraca głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń”. Słowna wymiana ciosów kończy się wybitym barkiem Heathcliffa („Co się gapisz? Napraw mnie lepiej.”), wyrzeczeniem się planów przez Saude („Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.”) i konstatacją [[faust|Faust]]: „Późno to pani zrozumiała.” ([[performans|Performans]]; [[moc-zyczen|Moc Życzeń]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "W 094 Saude sama mówi, że niedawno byłaby przeciwna oddaniu roli Rodion."
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Dotąd to Saude dyktowała przebieg operacji — „doskonały plan” na łyżeczce, plan B z przebraniami i instrukcje przed drzwiami kasyna ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[koszule-tingtangowcow|Koszule tingtangowców]]). Teraz rezygnuje: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” — co [[faust|Faust]] kwituje („Późno to pani zrozumiała.”). Oddział najpewniej pójdzie na wyższe piętra bez planu, w duchu wcześniejszego rozkazu Dantego: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Rozbito kanister, który miał zastąpić utracony zapas. To dwie różne straty."
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Saude ironizuje, że „Moc Życzeń, którą z takim trudem zdobyliśmy, w jednej chwili przepadła z niedorzecznego powodu”, a kanister przy ruletce — planowane przez Outis uzupełnienie zapasów — rozsypuje się „bez końca” wyciekającą Mocą Życzeń. Wygląda więc na to, że drużyna straciła i zdobyte wcześniej zasoby, i łatwe źródło uzupełnienia przed turniejem na najwyższym piętrze; razem z nim przepadło „szczęście zbierane przez cały miesiąc” gości kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]).
 utworzono: 2026-12-04
 ---
 
@@ -89,13 +107,13 @@ I tak, w żałosnym stylu, weszliśmy na drugi poziom.
 {{opracowanie
 ### Roztrzaskana ruletka
 
-Po walce [[saude|Saude]] przypomina cel: nie „zdemolowanie pierwszego poziomu kasyna”, lecz „wygrana w grze na najwyższym piętrze”, do której „potrzebujemy odpowiedniej ilości Mocy Życzeń”. Wskazuje ruletkę pod wejściem, na której goście kasyna „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a [[outis|Outis]] deklaruje: „W takim razie przy pierwszej okazji zabiorę kanister życzeń przymocowany do tej ruletki”, pocieszając Kierownika, że „winne są odpady, które zmąciły pański trzeźwy osąd”. Plan przerywa samowolka [[heathcliff|Heathcliffa]]: wywrzeszczawszy na ochroniarzy („Ten blondas tam to żółtodziób…”, „a ten cały Kierownik ma tak namieszane w pamięci…”), unika pałki [[szef-ochrony-kasyna|Szefa ochrony kasyna]], która rozpryskuje ruletkę w drobny mak. Z żałośnie roztrzaskanej ruletki „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń”, a Dante odwraca głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń”. Słowna wymiana ciosów kończy się wybitym barkiem Heathcliffa („Co się gapisz? Napraw mnie lepiej.”), wyrzeczeniem się planów przez Saude („Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.”) i konstatacją [[faust|Faust]]: „Późno to pani zrozumiała.” ([[performans|Performans]]; [[moc-zyczen|Moc Życzeń]]; [[szef-ochrony-kasyna|Szef ochrony kasyna]]).
+Dla [[outis|Outis]] przy ruletce liczy się przymocowany do niej kanister. Dla ochroniarza ginie tu „szczęście zbierane przez cały miesiąc”. [[dante|Dante]] wyobraża sobie nawet, co powiedziałyby niedoszłe naklejki. Tylko [[heathcliff|Heathcliff]] wraca z czymś, co Kierownik potrafi naprawić od ręki. Z wybitym barkiem.
 }}
 
-{{model pewnosc=60 pytanie="Ile straciła drużyna przez roztrzaskaną ruletkę?"
-Saude ironizuje, że „Moc Życzeń, którą z takim trudem zdobyliśmy, w jednej chwili przepadła z niedorzecznego powodu”, a kanister przy ruletce — planowane przez Outis uzupełnienie zapasów — rozsypuje się „bez końca” wyciekającą Mocą Życzeń. Wygląda więc na to, że drużyna straciła i zdobyte wcześniej zasoby, i łatwe źródło uzupełnienia przed turniejem na najwyższym piętrze; razem z nim przepadło „szczęście zbierane przez cały miesiąc” gości kasyna ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+{{opracowanie
+[[jackpot-w-kasynie|Przy automacie]] drużyna traci zgromadzone szczęście. Przy ruletce traci okazję do uzupełnienia zapasu. Właśnie dlatego [[rola-szefa|na najwyższym piętrze]] Dante martwi się o Moc Życzeń, choć udało im się tam dotrzeć.
 }}
 
-{{model pewnosc=70 pytanie="Co zmienia wyrzeczenie się planów przez Saude?"
-Dotąd to Saude dyktowała przebieg operacji — „doskonały plan” na łyżeczce, plan B z przebraniami i instrukcje przed drzwiami kasyna ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[koszule-tingtangowcow|Koszule tingtangowców]]). Teraz rezygnuje: „Od dziś przy tych ludziach nie piśnię ani słówka o żadnym planie.” — co [[faust|Faust]] kwituje („Późno to pani zrozumiała.”). Oddział najpewniej pójdzie na wyższe piętra bez planu, w duchu wcześniejszego rozkazu Dantego: „Idziemy zabijać i ginąć.” ([[jackpot-w-kasynie|Jackpot w kasynie]]).
+{{opracowanie
+Po ruletce Saude zarzeka się, że o planie już nie piśnie. Na [[sublimacja|drugim poziomie]] nadal pilnuje interesu firmy, gdy mariachi chcą zatrzymać Sinclaira. Po [[diabelski-ozor|występie Ryōshū]] przyznaje, że ten skład wcale nie jest taki zły. Gdy [[rola-szefa|Rodion prosi o rolę szefa]], Saude wie już, że dawniej by zaprotestowała. Zmienia zdanie o tym, komu pozwolić działać, nie o tym, dla kogo pracuje.
 }}

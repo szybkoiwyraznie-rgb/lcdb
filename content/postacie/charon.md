@@ -8,9 +8,45 @@ pierwsze_wystapienie: dwunastu-grzesznikow
 miejsca: [mephistopheles]
 frakcje: [limbus-company]
 konteksty: [boska-komedia]
-watki: [czego-laknie-mephistopheles]
+watki: [czego-laknie-mephistopheles, kim-jest-vergilius]
 tagi: [autobus, mapa]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Brak wspomnienia nie jest zaprzeczeniem. Gregor nie wymienia tytułu."
+    poprzednio: |
+      W drodze powrotnej Charon znów nuci. Tym razem [[gregor|Gregor]] poznaje świąteczną melodię i przypomina jej, że do Bożego Narodzenia jeszcze daleko. Charon sama wyznacza dzień świąt, tak jak w drodze do Gniazda sama rozstrzygała, kiedy jest wesoła. Wtedy sprzeciwiła się wspomnieniu Vergiliusa, teraz wystarcza jej jedno zdanie przeciw całemu kalendarzowi: „Jak Charon czuje, że są święta, to są.” ([[szaszlyki-na-pokladzie|Szaszłyki na pokładzie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "W 114 Vergilius mówi o wrażeniu, Charon odpowiada słowami."
+    poprzednio: |
+      W [[nucenie|drodze do K Corp.]] nuci. Kiedy [[vergilius|Vergilius]] przypomina jej, że dawniej nuciła tę piosenkę ze smutku, odpowiada: „Charon nie pamięta.” Co do dzisiejszego nastroju nie ma wątpliwości. Już na pierwsze pytanie o dobry humor kiwa głową. O tunelu mówi przewodnik, nie ona.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Charon odróżnia własny nastrój od wspomnienia przewodnika."
+    poprzednio: |
+      W drodze do K Corp. Charon nuci — „… … …”, „W autobusie słychać nucenie Charon.” — i stawia własną miarę radości: „Mhm. Jak jest dobry humor, to się śpiewa.” oraz „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” Choć [[vergilius|Vergilius]] „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.”, świat, który nuci, jest „cichy i bezbarwny” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” ([[nucenie|Nucenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Portret uwzględnia wynik lekcji mapy."
+    poprzednio: |
+      Pilnuje autobusu i zna jego potrzeby, ale nie drogę. Zwleka z odjazdem, bo przed Mefim kręciły się „dziwne typy”, i przypomina, że „kierowca drzemie tylko na parkingach”. Cel podróży zna tylko od Werga. Sama „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. O ludziach z Zaułków, którymi karmi się autobus, mówi po prostu „paliwo”.
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Chęć na mięso nie wyznacza pory karmienia autobusu."
+    poprzednio: |
+      Pod koniec [[filia-j-03|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Rozkaz prowadzenia autobusu nie wyczerpuje tego, jak wpływają na siebie nawzajem."
+    poprzednio: |
+      **[[vergilius|Vergilius]].** Mówi do niego Werg i to od niego zna cel podróży. Pyta go o pozwolenie, zanim przejedzie przeszkodę, i słucha, gdy każe jej zaczekać.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Charon sama objaśnia swoje dwa kierunki. Nie trzeba przypisywać jej znajomości mapy."
+    pewnosc_poprzedniego: 95
+    poprzednio: |
+      Yuri była pewna, że Charon „nie umie czytać mapy i myli kierunki”. Dalsza droga przyznaje jej rację: Charon „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). „Przeczucie Charon” nie było więc żadną tajemną wiedzą. Autobus dojeżdżał dotąd do celu, bo kierunek podawał Werg, a Charon jechała po prostu przed siebie. Właściwa odpowiedź brzmi: nie, Charon drogi nie zna.
   - data: "2026-11-29 18:00"
     fragment: Podróż
     zmiana: W Etapie 1-7 narracja stwierdza, że Charon nie ma za grosz orientacji w terenie i zna tylko przód i tył Mefiego — pytanie rozstrzygnięte.
@@ -28,7 +64,7 @@ Kierowczyni autobusu [[mephistopheles|Mephistopheles]]. Przedstawia się krótko
 }}
 
 {{opracowanie
-Pilnuje autobusu i zna jego potrzeby, ale nie drogę. Zwleka z odjazdem, bo przed Mefim kręciły się „dziwne typy”, i przypomina, że „kierowca drzemie tylko na parkingach”. Cel podróży zna tylko od Werga. Sama „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. O ludziach z Zaułków, którymi karmi się autobus, mówi po prostu „paliwo”.
+Pilnuje autobusu i zna jego potrzeby, ale nie drogę. Zwleka z odjazdem, bo przed Mefim kręciły się „dziwne typy”, i przypomina, że „kierowca drzemie tylko na parkingach”. Cel podróży zna tylko od Werga. Z początku zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego”. Po [[wycieczka-krajoznawcza|lekcjach z Yuri i Sinclairem]] potrafi już odróżnić południowy wschód od północnego. O ludziach z Zaułków, którymi karmi się autobus, mówi po prostu „paliwo”.
 }}
 
 ## Podróż
@@ -57,8 +93,8 @@ To Charon wie, dlaczego autobus stoi: „Nie ma jedzenia. Mefi głodny”. Na po
 Na pytanie [[yuri|Yuri]], skąd wiadomo, „którędy jechać”, autobus tylko „przyspiesza”, a Charon odpowiada: „Przeczucie. Przeczucie Charon”. Mapę nazywa „dziwnym papierem”, a Yuri Różową, która „ciągle trajkocze”: „A ja znam drogę”. Na mapę zerka tylko „na chwilę”, po czym mówi: „Tam, dokąd wiedzie serce. Tam prawdziwa droga leży”. Gdy na drodze znów staje „przeszkoda”, pyta jak poprzednio: „Brum-brum?”. Tym razem Vergilius odpowiada: „Nie, Charon. Zaczekaj”. Przeszkodą jest zbir, w którym Vergilius widzi „deser dla Mephistophelesa” ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]).
 }}
 
-{{model pewnosc=95 pytanie="Czy Charon naprawdę zna drogę?"
-Yuri była pewna, że Charon „nie umie czytać mapy i myli kierunki”. Dalsza droga przyznaje jej rację: Charon „nie ma za grosz orientacji w terenie” i zna „tylko dwa kierunki. Przód Mefiego i tył Mefiego” ([[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). „Przeczucie Charon” nie było więc żadną tajemną wiedzą. Autobus dojeżdżał dotąd do celu, bo kierunek podawał Werg, a Charon jechała po prostu przed siebie. Właściwa odpowiedź brzmi: nie, Charon drogi nie zna.
+{{opracowanie
+[[lepiej-nie-wiedziec|Charon wyjaśnia Yuri]]: „Charon zna tylko dwa kierunki. Przód Mefiego i tył Mefiego.” Umie prowadzić [[mephistopheles|autobus]], ale wybranie drogi zostawia przewodnikowi. Dla Fikserki, która właśnie przyjrzała się mapie, to dwa zupełnie różne zadania.
 }}
 
 {{opracowanie
@@ -79,10 +115,15 @@ Gdy Gregor wiesza maskę przy przedniej szybie, Charon pyta: „Robaczy jegomoś
 {{opracowanie
 Na rozkaz „Charon, postój.” Charon pyta: „Co to ‘postój’?”, a po wyjaśnieniu mówi: „Stanąć to czerwony. Czerwony, co Charon nie smakuje.” — i „bez ostrzeżenia wdepnęła hamulec”, wysadzając Grzeszników z siedzeń. Vergilius żartuje potem, że „Może Charon nagle zapomni, który guzik otwiera drzwi”, a Charon kwituje: „Guzik, czerwony. Niesmaczny kolor.” ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
+
+{{opracowanie
+Na prośbę Rodion o stek Vergilius odpowiada pytaniem do Charon. Kierowczyni [[na-pokladzie-mephistophelesa|zabiera głos za Mefiego]]: „Mefi też chyba chce. Świeże mięsko. Soczyste.” Gregor wzdycha, a wybór lokalu przypada Rodion.
+}}
+
 ### Canto III
 
 {{opracowanie
-W drodze do K Corp. Charon nuci — „… … …”, „W autobusie słychać nucenie Charon.” — i stawia własną miarę radości: „Mhm. Jak jest dobry humor, to się śpiewa.” oraz „Charon nie pamięta. Charon śpiewa tylko, kiedy jest wesoła.” Choć [[vergilius|Vergilius]] „Wydawało mi się, że raczej nuciłaś tę piosenkę, kiedy było ci smutno.”, świat, który nuci, jest „cichy i bezbarwny” — „Utknęła w długim, długim tunelu i nie może się z niego wydostać.” ([[nucenie|Nucenie]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+[[nucenie|W drodze do K Corp.]] Charon wyjaśnia: „Jak jest dobry humor, to się śpiewa”. [[vergilius|Vergilius]] sądził, że dawniej nuciła tę piosenkę, kiedy było jej smutno. Charon nie pamięta. O tunelu mówi przewodnik, nie ona.
 }}
 
 {{opracowanie
@@ -93,10 +134,32 @@ Do punktu kontrolnego dowozi oddział w dobrym humorze — „Charon w dobrym hu
 Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do stu, a was dalej nie było.” Chce jeszcze coś dodać, ale [[vergilius|Vergilius]] kładzie jej dłoń na ramieniu i daje znak wzrokiem, więc zostaje jej tylko meldunek: „Werg, Charon zapamięta tę chwilę, melduje.” Obietnica cukierka wystarcza, żeby „bez gadania klapnęła na fotel kierowcy” — pierwszy raz widać, że przewodnik traktuje ją inaczej niż Grzeszników ([[rachunek-za-awanture|Rachunek za awanturę]]).
 }}
 
+{{opracowanie
+[[szaszlyki-na-pokladzie|W drodze powrotnej]] Charon znów nuci. [[gregor|Gregor]] przypomina jej, że do Bożego Narodzenia daleko. „Jak Charon czuje, że są święta, to są”. O tym, jaki ma dziś nastrój, Charon wie więcej niż przewodnik i kalendarz razem wzięci.
+}}
+
+### Intervallo I
+
+{{opracowanie
+Kiedy Heathcliff ściska pluszaka, Charon nazywa go pasażerem. Podobają jej się oczy. Vergilius rozstrzyga, że Bongi zostaje ([[pasazer-z-pluszu|Pasażer z pluszu]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Z radia wie, że senny kierowca powinien natychmiast przestać prowadzić. Każde słowo tej rady traktuje poważnie. Z zaklęciem przy Tylnych Drzwiach pozwala sobie na więcej swobody ([[czwarte-hamowanie|Czwarte hamowanie]]).
+}}
+
+### Canto IV
+
+{{opracowanie
+Melduje Vergiliusowi, że droga jest zatkana, i pyta, czy zawrócić. Zanim dostanie odpowiedź, o szybę uderza ciało mężczyzny ([[wszyscy-wysiadac|Wszyscy wysiadać]]).
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[vergilius|Vergilius]].** Mówi do niego Werg i to od niego zna cel podróży. Pyta go o pozwolenie, zanim przejedzie przeszkodę, i słucha, gdy każe jej zaczekać.
+**[[vergilius|Vergilius]].** Werg wyznacza kierunek jazdy. Kiedy jednak [[rachunek-za-awanture|próbuje ją uciszyć]] spojrzeniem, Charon melduje, że zapamięta tę chwilę. To on ją przeprasza. Innym razem wystarczą jej dwa słowa o [[pasazer-z-pluszu|maskotce]]: „To fajne”. Vergilius każe zostawić ją w autobusie.
 }}
 
 {{opracowanie
@@ -105,12 +168,6 @@ Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do 
 
 {{opracowanie
 **[[yuri|Yuri]].** Dla niej Różowa, która „ciągle trajkocze” i zasłania ją „dziwnym papierem”. Ostatecznie to Yuri uczy ją czytać mapę.
-}}
-
-### Canto II
-
-{{opracowanie
-Pod koniec [[filia-j-03|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
 ## Imię

@@ -20,6 +20,25 @@ sekcje_analizy:
   - "Odwrotu nie darują → Uciekać?"
   - "Serce, nie wspomnienia → Serce"
   - "Za zgodą? → Zgoda"
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Faust dopuszcza różnicę, ale nie mierzy jej rozmiaru."
+    poprzednio: |
+      [[ishmael|Ishmael]] nie rozumie: „Słyszałam, że modyfikacjom poddano wszystkich pracowników, ale chyba nie były aż tak paskudne”. Faust wyjaśnia: „To, co widzimy, może nieco odbiegać od faktów”, bo „To ścieżka, którą wytyczyły nie ‘wspomnienia’, lecz ‘serce’ pana Gregora” ([[glebia-jazni|Głębia Jaźni]]). Yuri dopowiada: „…Czyli w jego sercu towarzysze broni zostali właśnie tacy”. Tomah nie wyglądał tak naprawdę. Tak wygląda w sercu Gregora. Zmarły dyrektor mówił o wszystkich, że są „tylko… obrzydliwym robactwem” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]), a Gregor mówił weteranom, że postanowili „żyć jak porzucone robactwo” ([[porzucone-robactwo|Porzucone robactwo]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "To kolejne odsłony pola bitwy w obrębie jednej wyprawy. Nie obserwujemy ponownych wejść do Głębi."
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Ta sama scena na polu bitwy rozgrywa się dwa razy. Za pierwszym razem Tomah mówi o ludziach „z sąsiedniego posterunku”, za drugim — o „sąsiednim Gnieździe”: jedno słowo, a inna geografia wojny. Faust przypomina, że ścieżkę wytyczyło „serce pana Gregora”, nie wspomnienia, a Yuri dopowiada: „w jego sercu towarzysze broni zostali właśnie tacy”. Serce już raz przerobiło obraz towarzyszy — i Tomah też się zmienił: od rozkazu przez powtórkę do błagania o ratunek w „Ratujcie mnie”. Możliwe, że każde wejście w tę samą drogę układa wspomnienie trochę inaczej. Opowieść nie mówi, ile razy można w nią wejść.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Większość dotyczy liczby operowanych, nie ich zgody. Gregor odróżnia własną wolę od warunków pracy."
+    pewnosc_poprzedniego: 45
+    pewnosc: 60
+    poprzednio: |
+      Yuri pyta wprost: „I wszystkich operowano za ich zgodą?”. Gregor odpowiada „…Większość”, a potem kontruje: „A pracownicy L Corp. zgadzali się na składanie ofiar z ludzi?”. Nie odpowiada ani o innych, ani o sobie — kończy zdaniem: „…U nas niby było inaczej?”. Przy weteranach mówił tylko, że „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Niechęć to nie to samo co niewiedza, ale gdy operację prowadziła osobiście Hermann, mogło nie być czasu ani na pytania. Opowieść nie mówi, czy Gregor zgodził się świadomie.
 utworzono: 2026-12-01
 ---
 
@@ -120,7 +139,7 @@ Rodion jęczy: „znowu mamy walczyć? Zaczyna mnie mdlić…”. [[outis|Outis]
 {{opracowanie
 ### Serce, nie wspomnienia
 
-[[ishmael|Ishmael]] nie rozumie: „Słyszałam, że modyfikacjom poddano wszystkich pracowników, ale chyba nie były aż tak paskudne”. Faust wyjaśnia: „To, co widzimy, może nieco odbiegać od faktów”, bo „To ścieżka, którą wytyczyły nie ‘wspomnienia’, lecz ‘serce’ pana Gregora” ([[glebia-jazni|Głębia Jaźni]]). Yuri dopowiada: „…Czyli w jego sercu towarzysze broni zostali właśnie tacy”. Tomah nie wyglądał tak naprawdę. Tak wygląda w sercu Gregora. Zmarły dyrektor mówił o wszystkich, że są „tylko… obrzydliwym robactwem” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]), a Gregor mówił weteranom, że postanowili „żyć jak porzucone robactwo” ([[porzucone-robactwo|Porzucone robactwo]]).
+[[ishmael|Ishmael]] nie rozumie: „Słyszałam, że modyfikacjom poddano wszystkich pracowników, ale chyba nie były aż tak paskudne”. Faust wyjaśnia: „To, co widzimy, może nieco odbiegać od faktów”, bo „To ścieżka, którą wytyczyły nie ‘wspomnienia’, lecz ‘serce’ pana Gregora” ([[glebia-jazni|Głębia Jaźni]]). Yuri dopowiada: „…Czyli w jego sercu towarzysze broni zostali właśnie tacy”. Jak wyglądał w rzeczywistości, z tego obrazu nie ustalimy. Zmarły dyrektor mówił o wszystkich, że są „tylko… obrzydliwym robactwem” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]), a Gregor mówił weteranom, że postanowili „żyć jak porzucone robactwo” ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 {{opracowanie
@@ -137,10 +156,10 @@ Yuri przyznaje: „To… to podobno było zapisane w kontrakcie”. Pracownicy n
 Po walce z weteranami Yuri mówiła: „W G Corp. i w L Corp. sytuacja była pewnie podobna” ([[porzucone-robactwo|Porzucone robactwo]]). Teraz widzi to sama. W jednym [[skrzydla|Skrzydle]] pracowników operowano, a w drugim podpisywali zgodę na ofiary z ludzi, nie wiedząc o tym. Gregor nie mówi, czy jego pytano o zgodę. Mówi tylko, że nigdy tego nie chciał.
 }}
 
-{{model pewnosc=60 pytanie="Czy wspomnienia w Głębi Gregora zmieniają się przy każdym wejściu?"
-Ta sama scena na polu bitwy rozgrywa się dwa razy. Za pierwszym razem Tomah mówi o ludziach „z sąsiedniego posterunku”, za drugim — o „sąsiednim Gnieździe”: jedno słowo, a inna geografia wojny. Faust przypomina, że ścieżkę wytyczyło „serce pana Gregora”, nie wspomnienia, a Yuri dopowiada: „w jego sercu towarzysze broni zostali właśnie tacy”. Serce już raz przerobiło obraz towarzyszy — i Tomah też się zmienił: od rozkazu przez powtórkę do błagania o ratunek w „Ratujcie mnie”. Możliwe, że każde wejście w tę samą drogę układa wspomnienie trochę inaczej. Opowieść nie mówi, ile razy można w nią wejść.
+{{opracowanie
+Za pierwszym razem Tomah ostrzega przed losem ludzi z sąsiedniego posterunku, za drugim mówi o Gnieździe. [[ratujcie-mnie|Za trzecim]] Rodion już zna ostrzeżenie i przerywa, zanim żołnierz zdąży je wygłosić. Tym razem sam potrzebuje ratunku. Drużyna uczy się kwestii Tomaha dokładnie wtedy, kiedy przestają wystarczać do zrozumienia, co do niej mówi.
 }}
 
-{{model pewnosc=45 pytanie="Czy Gregor sam nie wiedział, na co się zgadza w G Corp.?"
-Yuri pyta wprost: „I wszystkich operowano za ich zgodą?”. Gregor odpowiada „…Większość”, a potem kontruje: „A pracownicy L Corp. zgadzali się na składanie ofiar z ludzi?”. Nie odpowiada ani o innych, ani o sobie — kończy zdaniem: „…U nas niby było inaczej?”. Przy weteranach mówił tylko, że „Nigdy tego nie chciałem… Ani modyfikacji, ani wojny…”. Niechęć to nie to samo co niewiedza, ale gdy operację prowadziła osobiście Hermann, mogło nie być czasu ani na pytania. Opowieść nie mówi, czy Gregor zgodził się świadomie.
+{{model pewnosc=60 pytanie="Czy Gregor sam nie wiedział, na co się zgadza w G Corp.?"
+Na pytanie, ilu pracowników operowano, Gregor odpowiada: „…Większość”. Na pytanie o zgodę odpowiada pytaniem o ofiary w L Corp. Kiedy Yuri opisuje umowę, której postanowień pracownicy nie znali, słyszy: „…U nas niby było inaczej?”. To mocny trop. Ale nawet wyznanie, że Gregor nie chciał modyfikacji, nie mówi, ile wiedział o niej przed [[kroje-jablka|piętnastymi urodzinami]].
 }}

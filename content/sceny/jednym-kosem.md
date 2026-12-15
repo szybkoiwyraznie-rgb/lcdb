@@ -18,6 +18,13 @@ sekcje_analizy:
   - "Połknięta → Anomalia połyka"
   - "Złote światło → Złote światło"
 tagi: [anomalie, galaz, smierc, l-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Wyniki wyboru przy Jabłku dotyczą losu obrońcy. Miejsce pojawienia się Gałęzi pokazuje dopiero finał."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Faust prowadzi Grzeszników pod izolatkę pewnymi słowami: „Powinna tam być Anomalia, w której zapuściła korzenie Złota Gałąź”. W walce „Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło”, a z jabłka wraca Yuri — dokładnie stamtąd, skąd Anomalia niczego nie oddaje. Dante pyta wprost: „To… Złota Gałąź?”. Jeśli gałąź jest w środku, to Yuri wróciła razem z nią albo przez nią. Nic dziwnego, że „Yuri jest poza zasięgiem mojej mocy” — była już wewnątrz rzeczy, której szuka cała wyprawa.
 utworzono: 2026-12-01
 
 ---
@@ -107,6 +114,6 @@ Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabł
 Nie wiadomo, czy wróciła prawdziwa Yuri, czy Anomalia odtwarza ją z pamięci Grzeszników. Opowieść pokazuje Yuri bez przygarbienia i z przekręconymi zdaniami. Następna scena rozstrzyga, że „To nie Yuri”.
 }}
 
-{{model pewnosc=55 pytanie="Czy Złota Gałąź schowała się w Yuri, skoro wróciła z wnętrza Anomalii?"
-Faust prowadzi Grzeszników pod izolatkę pewnymi słowami: „Powinna tam być Anomalia, w której zapuściła korzenie Złota Gałąź”. W walce „Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło”, a z jabłka wraca Yuri — dokładnie stamtąd, skąd Anomalia niczego nie oddaje. Dante pyta wprost: „To… Złota Gałąź?”. Jeśli gałąź jest w środku, to Yuri wróciła razem z nią albo przez nią. Nic dziwnego, że „Yuri jest poza zasięgiem mojej mocy” — była już wewnątrz rzeczy, której szuka cała wyprawa.
+{{opracowanie
+Przy [[zloty-jablko|Złotym Jabłku]] Grzesznik ma chronić Yuri. Nawet przy powodzeniu ucieka sam, a z miąższu powstaje nowe ciało. Przy porażce dodatkowo odnosi ranę. W [[prezent-dla-syna|następnej scenie]] złota gałązka wypada z ust odciętej głowy. To mówi, skąd ją wydobyto, ale nie dowodzi, że Gałąź ukryła się w żywej Yuri albo że to ona przywróciła jej głos.
 }}

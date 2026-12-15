@@ -5,7 +5,7 @@ tytul: Fikser Biura Trzonowiec
 grzesznik: yi-sang
 frakcje: [biuro-trzonowiec]
 kolejnosc: 2
-przypisanie: "Season 2: Reminiscence [Special Attendance Check Event]"
+przypisanie: "Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]"
 zapis: rozgrywka/zapisy/2026-12-05-093-fikser-biura-trzonowiec-yi-sang-tozsamosc.md
 streszczenie: "Tożsamość Yi Sanga — Fikser w biurze Fikserów, który wszystko traktuje jako kontrakt: „By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt”. W historii biura jego przełożoną jest Outis, a biuro zdobywa zlecenie od Skrzydła, od samego R Corp."
 pojecia: [tozsamosci, fikserzy, stowarzyszenia-i-biura, skrzydla]
@@ -92,6 +92,8 @@ Walka mówi jego zawodowym językiem: cios Ryzykowne zagranie ma odpowiedniki w 
 
 {{dostawa
 :::zapis
+## Fikser Biura Trzonowiec: historia Yi Sanga
+
 **Yi Sang** (*Molar Office*): Znowu pani wychodzi?
 **Outis** (*Molar Office*): “Znowu”…? Nie podoba mi się ten ton. To wyjście służbowe. Zrozumiano?
 **Yi Sang:** Skoro każde wyjście służbowe kończy się pijaństwem, czyż mogę nie mieć się na baczności?

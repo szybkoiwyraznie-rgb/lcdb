@@ -90,6 +90,10 @@ Chwilę wcześniej narracja mówi, że Vergilius „chyba się domyślił”, o 
 Charon rusza z radosnym „Jupi”, a na pytanie Vergiliusa o samopoczucie melduje o sobie w trzeciej osobie: „Ogromna. Radość. Zaraz odlecę, melduje Charon”. Dante pyta, dokąd jadą. Faust przekazuje pytanie, a Vergilius wzdycha, że „już mówił” — cel wyprawy to Piekło, u którego kresu czeka skarb ([[skarb-u-kresu-piekla|Co czeka u kresu Piekła?]]). Dante dopytuje, ale autobus „nagle szarpnął i z łoskotem ruszył naprzód”, zanim pada odpowiedź.
 }}
 
+{{opracowanie
+Przy następnym [[pierwszy-loch|westchnieniu w autobusie]] Vergilius odpowie tak celnie, jakby słyszał słowa. Dante nie może przywyknąć do ludzi, przewodnik radzi szybko przywyknąć. Ale [[slowko-na-stronie|przed filią]] Dante także kiwa głową, a [[pamiatka-po-dwoch-osobach|po powrocie]] pytanie o konkurentów przekazuje Faust. Trafna odpowiedź i wierny przekład to dwie różne rzeczy.
+}}
+
 ## Nawiązania literackie i kulturowe
 
 {{model

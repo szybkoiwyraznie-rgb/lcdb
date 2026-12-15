@@ -22,6 +22,19 @@ sekcje_analizy:
   - "Bez niańczenia → Wycieczka krajoznawcza"
   - "Przewodnicy → Spiszcie się"
 tagi: [autobus, l-corp, fikserzy, loch]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Ostrzeżenie o Fikserach i późniejsze rozmowy o obowiązkach nie dowodzą zakazu interwencji.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Vergilius podaje dwa powody: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante”, a do tego „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Chce więc, żeby Dante i Grzesznicy nauczyli się radzić sobie sami. Ishmael podejrzewa, że ma „coś jeszcze w zanadrzu”, a Vergilius ani tego nie potwierdza, ani nie zaprzecza. Może mieć własne sprawy przy autobusie albo powód, dla którego nie chce wchodzić do filii L Corp. Opowieść tego nie mówi.
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Don Quixote używa tytułu wprost. Dante zastrzega niepewność przy opisie hierarchii, nie przytaczając zasad nadawania barw.
+    pewnosc_poprzedniego: 75
+    poprzednio: |
+      Pantera rozpoznaje go po przydomku i ustępuje. Hopkins, Fikser ósmego stopnia, zna ten sam przydomek, wiele o Vergiliusie słyszał i uważa poznanie go za „zaszczyt”. Przydomek krąży więc po Mieście. Słyszeli go zabójcy i Fikserzy. Możliwe, że Vergilius sam był kiedyś Fikserem i stąd jego sława w tym środowisku. Opowieść nie mówi jednak, za co jest sławny ani czym się zajmował, zanim został przewodnikiem.
 utworzono: 2026-11-29
 ---
 
@@ -124,8 +137,8 @@ Ishmael mówi o tamtej sprawie jak o wydarzeniu, które wszyscy znają i któreg
 Przed filią czekają „nowe twarze”. [[faust|Faust]] wyjaśnia, że to „Fikserzy z tego samego biura co pani Yuri”, ludzie „doświadczeni”, którzy „już nieraz odwiedzali filie L Corp.” ([[fikserzy|Fikserzy]]). Vergilius przedstawia ich: „Po lewej pan Hopkins, a po prawej pani Aya”. Obydwoje mają ósmy stopień, jak Yuri. [[aya|Aya]] wita się pogodnie: „Dzień dobry~”. [[hopkins|Hopkins]] jąka się z przejęcia, a potem wyrzuca z siebie: „Szkarłatne Spojrzenie, proszę pana! Poznać pana osobiście to dla mnie, d-doprawdy, zaszczyt…! Tyle o panu słyszałem”. Vergilius kwituje to jednym „Mhm”. Przydomek Szkarłatne Spojrzenie Dante słyszał już w lesie z ust [[pantera|Pantery]], która na jego dźwięk zrezygnowała z walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]). Teraz okazuje się, że zna go także Fikser z biura, i to jako sławę, o której wiele słyszał.
 }}
 
-{{model pewnosc=75 pytanie="Czy Vergilius jest sławny wśród Fikserów?"
-Pantera rozpoznaje go po przydomku i ustępuje. Hopkins, Fikser ósmego stopnia, zna ten sam przydomek, wiele o Vergiliusie słyszał i uważa poznanie go za „zaszczyt”. Przydomek krąży więc po Mieście. Słyszeli go zabójcy i Fikserzy. Możliwe, że Vergilius sam był kiedyś Fikserem i stąd jego sława w tym środowisku. Opowieść nie mówi jednak, za co jest sławny ani czym się zajmował, zanim został przewodnikiem.
+{{opracowanie
+Dla Hopkinsa spotkanie ze Szkarłatnym Spojrzeniem jest zaszczytem. [[gniazdo-rozpusty|Don Quixote]] użyje tego samego słowa, gdy przypomni, że wezwał ją Barwny Fikser. Nawet [[proba-sil|Siegfried]] wielokrotnie zapraszał Vergiliusa do swojego klubu.
 }}
 
 {{opracowanie
@@ -140,8 +153,8 @@ Vergilius wskazuje „rozpadający się magazyn”, w którym są „schody w d�
 Potem Vergilius oznajmia: „Dalej z wami nie idę. Będę czekał w autobusie”. Dante jest zaskoczony: „Tak nagle?”. Vergilius odpowiada: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante”. Heathcliff zarzuca mu lenistwo („Sam będziesz sobie leżał do góry brzuchem?”). Vergilius odpowiada: „Gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza, nie sądzicie?”. Sam uważa się więc za tak silnego, że przy nim loch przestałby być niebezpieczny. [[gregor|Gregor]] tłumaczy to po swojemu: „idźcie, dajcie się porządnie obić i posiekać”. Ishmael wyczuwa coś więcej: „Kiedy ktoś tak mówi, zwykle ma coś jeszcze w zanadrzu…”. Vergilius nie zaprzecza: „Myślcie, co chcecie”.
 }}
 
-{{model pewnosc=45 pytanie="Dlaczego Vergilius nie schodzi z Grzesznikami do filii?"
-Vergilius podaje dwa powody: „Jeśli myślał pan, że będę was niańczył w nieskończoność, to wielka pomyłka, Dante”, a do tego „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Chce więc, żeby Dante i Grzesznicy nauczyli się radzić sobie sami. Ishmael podejrzewa, że ma „coś jeszcze w zanadrzu”, a Vergilius ani tego nie potwierdza, ani nie zaprzecza. Może mieć własne sprawy przy autobusie albo powód, dla którego nie chce wchodzić do filii L Corp. Opowieść tego nie mówi.
+{{model pewnosc=65 pytanie="Czy Vergilius zostaje w autobusie, żeby Dante nauczył się kierować?"
+Nie chce ich niańczyć. Wcześniej [[kierownik-i-przewodnik|rozdzielił obowiązki]] między siebie a Kierownika, teraz pozwala mu zdecydować, jak sobie poradzić z obcymi. Tuż przed rozstaniem [[slowko-na-stronie|ostrzega go jednak na osobności]]. Może chce sprawdzić osąd Dantego, a nie zostawić go bez pomocy.
 }}
 
 {{opracowanie

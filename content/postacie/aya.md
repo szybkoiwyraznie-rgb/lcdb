@@ -8,6 +8,17 @@ pierwsze_wystapienie: wycieczka-krajoznawcza
 miejsca: [filie-l-corp]
 pojecia: [fikserzy]
 tagi: [fikserzy, l-corp, loch]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Zamiast powtarzać opis Hopkinsa, zestawiono dwie odpowiedzi na polecenie Vergiliusa."
+    poprzednio: |
+      Gdy wszyscy witają się z Ayą i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Ishmael udziela rady. Nie widzimy jej przy wiązaniu maski."
+    poprzednio: |
+      Yuri nosi przy sobie „Pamiątkę po pani Ayi…” — jej maskę przeciwgazową, która spada jej na ziemię na trzecim piętrze filii i którą pomaga jej na nowo zawiązać [[ishmael|Ishmael]]. Po śmierci Yuri maska trafia do autobusu: Gregor wiesza ją przy przedniej szybie jako „pamiątkę po dwóch osobach” ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 utworzono: 2026-11-29
 ---
 
@@ -30,7 +41,7 @@ Czeka z Hopkinsem przed [[filie-l-corp|dawną filią L Corp.]], gdy dojeżdża t
 }}
 
 {{opracowanie
-Gdy wszyscy witają się z Ayą i drugim z Fikserów, Vergilius bierze Dantego na stronę. Mówi mu, że Fikserzy 8. stopnia to „popychadła z samego dołu” i że należy ich „wykorzystywać, ale nie polegać na nich” ([[slowko-na-stronie|Słówko na stronie]]).
+[[hopkins|Hopkins]] obiecuje, że spiszą się na medal. Aya obiecuje mniej: „Postaram się, jak umiem~”. Oboje słyszą, że mają pomóc w nagłych sytuacjach. Tylko Dante słyszy [[slowko-na-stronie|zastrzeżenie przewodnika]].
 }}
 
 {{opracowanie
@@ -51,7 +62,7 @@ Po jej śmierci [[gregor|Gregor]] zabiera jej maskę przeciwgazową. Gdy Hopkins
 
 
 {{opracowanie
-Yuri nosi przy sobie „Pamiątkę po pani Ayi…” — jej maskę przeciwgazową, która spada jej na ziemię na trzecim piętrze filii i którą pomaga jej na nowo zawiązać [[ishmael|Ishmael]]. Po śmierci Yuri maska trafia do autobusu: Gregor wiesza ją przy przedniej szybie jako „pamiątkę po dwóch osobach” ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Gregor wziął maskę na pamiątkę dla Yuri. W gazie maska ratuje jej życie. Kiedy przestaje być potrzebna, Yuri sama upomina się o nią właśnie jako o pamiątkę. [[ishmael|Ishmael]] obiecuje pokazać jej lepszy węzeł. Do autobusu maskę doniesie Gregor ([[trzeba-dalej-zyc|Trzeba dalej żyć]]; [[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Relacje

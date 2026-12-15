@@ -4,19 +4,47 @@ slug: filia-k-02
 tytul: Filia K-02
 epizod: gniazdo-k-corp
 numer_sceny: "3-22"
-kolejnosc: 86
-streszczenie: "Tunel prowadzi do filii Lobotomy w Dystrykcie 11, w której Inkwizycja urządziła sobie salę tortur. Na oczach wyprawy oprawca i biegły w przesłuchaniach badają „torturowaną protezę” — czy potrafi płakać — i chcą wyłupić jej oko, żeby to sprawdzić. Rodion kończy to jednym ciosem, a z kąta odzywa się Saude i pyta o Effiego; Hong Lu odpowiada jej „Tak, żyje”, a nikt tego nie prostuje."
+kolejnosc: 87
+streszczenie: "Rodion przerywa przesłuchanie w filii pod domem Sinclaira. Ranna Saude pyta, czy Effie żyje. Hong Lu potwierdza, a żaden z Grzeszników go nie poprawia. Outis ostrzega przed nadciągającymi Peccatula."
 zapis: rozgrywka/zapisy/2026-12-10-164-canto-iii-unikajacy-etap-3-22.md
 postacie: [dante, rodion, gregor, ishmael, hong-lu, outis, saude]
 miejsca: [filie-l-corp]
 frakcje: [limbus-company, n-corp, nagel-und-hammer, lcc]
-watki: [inkwizycja-n-corp]
+watki: [inkwizycja-n-corp, dzielic-bol]
 pojecia: [herezja, anomalie]
 sekcje_analizy:
   - "Przed walką → Przed walką"
   - "Po walce → Po walce"
 tagi: [canto-iii, l-corp, filia, n-corp, saude]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Narrator wprost mówi o wahaniu wszystkich. Cichy głos nie rozstrzyga zamiaru."
+    pewnosc_poprzedniego: 55
+    pewnosc: 50
+    poprzednio: |
+      Narrator mówi, że odpowiedział „cicho”, a nie że się zawahał — więc kłamstwo wygląda na decyzję, nie na odruch. Opowieść nie pokazuje jednak ani jego twarzy, ani tego, czy później żałuje; wiadomo tylko, że nikt go nie poprawił, choć wszyscy znali prawdę ([[hong-lu|Hong Lu]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Porównanie Dantego nie wyjaśnia pochodzenia stworzeń ani uczuć Outis."
+    poprzednio: |
+      Ostatnie zdanie należy do [[outis|Outis]] i jest jedynym, które nie liczy się z Saude: „Dość pogaduszek. Chyba znowu pełzną tu te dziwne stwory”. A narrator dopowiada rzecz, której nikt nie mówi: „Jakby zbiegało się do nas poczucie winy za to kłamstwo”. Peccatula są więc dosłownym wyrzutem sumienia — istotami grzechu, które przychodzą w chwili, gdy wyprawa popełnia swój pierwszy ([[anomalie|Anomalie]]; [[peccatulum-irae|Peccatulum Irae]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Zestawiono milczącą decyzję i późniejsze milczenie grupy."
+    poprzednio: |
+      Dante nazywa rzecz po imieniu: „Kto z nas mógłby się odważyć i opowiedzieć jej o strasznym stanie, w jakim był Effie, i o tym, że musieliśmy własnymi rękami odebrać mu życie?”. Odpowiedź daje [[hong-lu|Hong Lu]] — cicho, jednym słowem: „…Tak, żyje”. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”. To jest scena kłamstwa, które wszyscy przyjmują, i opowieść nie ocenia go ani przez chwilę ([[pozoga-2|Pożoga 2]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Uwaga o walce poprzedza pytanie. Gregor wymawia imię Saude przed Ishmael."
+    poprzednio: |
+      Walka kończy się poza kadrem, a scena przechodzi w to, na co wyprawa czekała od [[pozoga|Pożogi]]: [[saude|Saude]] żyje. Leży „bezsilnie oparta o ścianę”, z ranami, „jakby obgryzały ją Peccatula”, nie może wstać, a mówienie sprawia jej ból. Pierwsze jej słowa nie są o sobie: „Effie… co z…”. To pytanie, na które nikt w wyprawie nie ma dobrej odpowiedzi ([[lcc|LCC]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Ostatni strzał pokazuje rozstanie. Wynik operacji potwierdza wpis Dantego o LCC."
+    pewnosc_poprzedniego: 100
+    poprzednio: |
+      Nie — i rozstrzyga to dopiero [[ostatni-strzal|Ostatni strzał]]. W tej scenie Saude jest ranna tak, że nie może wstać, a jej los zależy od walki, której nie widzimy; tam jednak dostaje odpowiedź: Saude dochodzi do siebie na tyle, by stanąć i strzelić [[guido-wytrwaly|Guido]] w głowę, ale przyznaje, że „ledwie się ruszam”, i zostaje na tyłach, żeby zatrzymać Inkwizytorów. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej” ([[saude|Saude]]; [[effie|Effie]]).
   - data: "2026-12-11 12:00"
     fragment: Analiza
     zmiana: W Ostatnim strzale (3-22b) Saude umiera — zostaje na tyłach, żeby zatrzymać Inkwizytorów, i mówi o sobie „ledwie się ruszam”. Pytanie rozstrzygnięte.
@@ -123,21 +151,21 @@ Odpowiedź Inkwizycji jest zaskakująco spokojna: „…Heretycy są jako robact
 ### Po walce
 
 {{opracowanie
-Walka kończy się poza kadrem, a scena przechodzi w to, na co wyprawa czekała od [[pozoga|Pożogi]]: [[saude|Saude]] żyje. Leży „bezsilnie oparta o ścianę”, z ranami, „jakby obgryzały ją Peccatula”, nie może wstać, a mówienie sprawia jej ból. Pierwsze jej słowa nie są o sobie: „Effie… co z…”. To pytanie, na które nikt w wyprawie nie ma dobrej odpowiedzi ([[lcc|LCC]]).
+[[saude|Saude]] leży oparta o ścianę. Zanim usłyszymy jej pytanie o Effiego, pada jeszcze uwaga o postępach Grzeszników w walce. To po niej Gregor poznaje, kogo znaleźli.
 }}
 
 {{opracowanie
-Dante nazywa rzecz po imieniu: „Kto z nas mógłby się odważyć i opowiedzieć jej o strasznym stanie, w jakim był Effie, i o tym, że musieliśmy własnymi rękami odebrać mu życie?”. Odpowiedź daje [[hong-lu|Hong Lu]] — cicho, jednym słowem: „…Tak, żyje”. Narrator dodaje, że „żaden z Grzeszników nie sprostował jego odpowiedzi”. To jest scena kłamstwa, które wszyscy przyjmują, i opowieść nie ocenia go ani przez chwilę ([[pozoga-2|Pożoga 2]]).
+Na [[pozoga|dziedzińcu]] Dante spojrzał na Gregora i Ishmael. Oboje spuścili głowy. Teraz, pytany o Effiego, myśli o tym w liczbie mnogiej: „musieliśmy własnymi rękami odebrać mu życie”. Za wszystkich odpowiada [[hong-lu|Hong Lu]]. Mówi cicho: „…Tak, żyje”.
 }}
 
 {{opracowanie
-Ostatnie zdanie należy do [[outis|Outis]] i jest jedynym, które nie liczy się z Saude: „Dość pogaduszek. Chyba znowu pełzną tu te dziwne stwory”. A narrator dopowiada rzecz, której nikt nie mówi: „Jakby zbiegało się do nas poczucie winy za to kłamstwo”. Peccatula są więc dosłownym wyrzutem sumienia — istotami grzechu, które przychodzą w chwili, gdy wyprawa popełnia swój pierwszy ([[anomalie|Anomalie]]; [[peccatulum-irae|Peccatulum Irae]]).
+[[outis|Outis]] przerywa rozmowę, bo widzi kolejne zagrożenie. To Dante dopowiada: „Jakby zbiegało się do nas poczucie winy za to kłamstwo.” Porównuje nadciągające Peccatula do wyrzutów sumienia. Bierze na siebie część winy za słowa, których sam nie wypowiedział.
 }}
 
-{{model pewnosc=55 pytanie="Czy Hong Lu skłamał świadomie, czy tylko nie wiedział, co powiedzieć?"
-Narrator mówi, że odpowiedział „cicho”, a nie że się zawahał — więc kłamstwo wygląda na decyzję, nie na odruch. Opowieść nie pokazuje jednak ani jego twarzy, ani tego, czy później żałuje; wiadomo tylko, że nikt go nie poprawił, choć wszyscy znali prawdę ([[hong-lu|Hong Lu]]).
+{{model pewnosc=50 pytanie="Czy Hong Lu chciał oszczędzić Saude prawdy o Effiem?"
+Dante nie umie powiedzieć Saude, jak zginął Effie. Być może Hong Lu próbuje oszczędzić jej tej opowieści. Odpowiada dokładnie tak, jak podpowiada jej pytanie: „Żyje, prawda?”. Równie dobrze mógł odruchowo przytaknąć. Gdy [[ostatni-strzal|Saude wraca do sprawy]], wypomina kłamstwo wszystkim, nie tylko jemu.
 }}
 
-{{model pewnosc=100 pytanie="Czy Saude przeżyje?"
-Nie — i rozstrzyga to dopiero [[ostatni-strzal|Ostatni strzał]]. W tej scenie Saude jest ranna tak, że nie może wstać, a jej los zależy od walki, której nie widzimy; tam jednak dostaje odpowiedź: Saude dochodzi do siebie na tyle, by stanąć i strzelić [[guido-wytrwaly|Guido]] w głowę, ale przyznaje, że „ledwie się ruszam”, i zostaje na tyłach, żeby zatrzymać Inkwizytorów. „Zostawiliśmy umierającą Saude i ruszyliśmy dalej” ([[saude|Saude]]; [[effie|Effie]]).
+{{opracowanie
+[[saude|Saude]] przeżyje ten atak. W [[ostatni-strzal|Ostatnim strzale]] ocali jeszcze Dantego przed Guidem i zostanie, żeby osłaniać pozostałych. Załoga zostawia ją umierającą. O śmierci obojga pracowników podczas operacji Dante pisze w [[lcc|zapiskach o LCC]].
 }}

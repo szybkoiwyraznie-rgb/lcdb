@@ -4,18 +4,35 @@ slug: swieta-noc
 tytul: Święta noc
 epizod: gniazdo-k-corp
 numer_sceny: "3-13"
-kolejnosc: 80
+kolejnosc: 81
 streszczenie: "Autobus dociera wreszcie do Calw — miasteczko spowija dym, a na drzewach wiszą grona narządów i części mechanicznych. Z głośników odzywa się kolęda i Kromer, filantropka Nagel und Hammer, która nazywa to miejsce świętą ziemią sądu. Guido rozpoznaje w Dantem nieczystego, a w Sinclairze „dziecię, o którym mówiła Dzierżąca”."
 zapis: rozgrywka/zapisy/2026-12-09-144-canto-iii-unikajacy-etap-3-13.md
 postacie: [dante, ishmael, heathcliff, gregor, sinclair, rodion, ryoshu, meursault, kromer]
 miejsca: [calw]
 frakcje: [limbus-company, n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [herezja, dzierzaca, tozsamosci]
+pojecia: [herezja, dzierzaca, tozsamosci, protezy, zegarowa-glowa]
 sekcje_analizy:
   - "Przed walką → Przed walką"
   - "Po walce → Po walce"
 tagi: [canto-iii, calw, kromer, n-corp]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Wigilia pokazuje rozkaz oszczędzenia chłopca. To brak protezy, nie jej posiadanie, wyróżniał Sinclaira w rodzinie.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Skoro Inkwizycja zabiła rodzinę Sinclaira, a jego samego szuka przez cały etap, ocalenie musi mieć powód — proteza zamiast głowy („I tylko dzięki temu jako jedyny przeżyłem”) albo rola, którą Kromer wyznacza mu słowami „Mój Sinclair wrócił?”. Opowieść nie mówi, czy to litość, rachunek, czy jeszcze inny plan ([[swieta-noc|Święta noc]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: Sinclair pamięta opór przed zabiegiem. Nie dzieli niepamięci Dantego.
+    poprzednio: |
+      Wyznanie zmienia sens pytania, które Sinclair zadał chwilę wcześniej: „jak to jest mieć protezę zamiast głowy”. Nie było to pytanie z ciekawości — chłopiec pytał o cenę, którą zapłacił jako jedyny ocalały z rodziny. Dante nie umie na nie odpowiedzieć, bo „nie mam pojęcia, jak się czułem, zanim dostałem protezę”, i właśnie ta wspólna niepamięć zbliża ich bardziej niż pocieszenie, którego Sinclair nie przyjmuje: „Nie jestem takim niewiniątkiem, za jakie pan mnie ma” ([[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+  - data: "2026-12-12 23:59"
+    fragment: Analiza
+    zmiana: W Pożodze Guido dwukrotnie zwraca się do Kromer tytułem Dzierżącej. Zapiski z 984.4.22 potwierdzają, że dowodzi organizacją.
+    poprzednio: |
+      W tym jednym zdaniu widać całą hierarchię Nagel und Hammer: Dzierżąca jest tą, której się mówi, „nieczysty” jest tym, kogo się wbija, a Sinclair — „dziecię, o którym mówiła Dzierżąca” — kimś, kogo się szukało. Kromer nazywa Guida po imieniu i pyta go o zdanie, więc nie jest jego przełożoną, a raczej kimś, kto ma prawo go zagadnąć; i ona też ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” ([[inkwizycja-n-corp|Inkwizycja N Corp.]]; [[n-corp|N Corp.]]).
 utworzono: 2026-12-09
 ---
 
@@ -199,7 +216,7 @@ Prawdziwą groźbą nie jest jednak ona, a milczenie obok. Guido — „olbrzym�
 }}
 
 {{opracowanie
-W tym jednym zdaniu widać całą hierarchię Nagel und Hammer: Dzierżąca jest tą, której się mówi, „nieczysty” jest tym, kogo się wbija, a Sinclair — „dziecię, o którym mówiła Dzierżąca” — kimś, kogo się szukało. Kromer nazywa Guida po imieniu i pyta go o zdanie, więc nie jest jego przełożoną, a raczej kimś, kto ma prawo go zagadnąć; i ona też ustępuje, gdy mówi: „Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” ([[inkwizycja-n-corp|Inkwizycja N Corp.]]; [[n-corp|N Corp.]]).
+„Niechaj Dzierżąca skupi się na wbijaniu nieczystych.” Guido odpowiada tak na propozycję pomocy. Dopiero pod [[pozoga|płonącym domem]] słychać bez żadnych wątpliwości, że to do Kromer mówi w ten sposób. Na rynku przyjmuje od niej zadanie, z którego przyjdzie mu się tłumaczyć ([[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
 ### Po walce
@@ -209,9 +226,9 @@ Dopiero po starciu opowieść mówi, po co Inkwizycja przyszła do [[calw|Calw]]
 }}
 
 {{opracowanie
-Wyznanie zmienia sens pytania, które Sinclair zadał chwilę wcześniej: „jak to jest mieć protezę zamiast głowy”. Nie było to pytanie z ciekawości — chłopiec pytał o cenę, którą zapłacił jako jedyny ocalały z rodziny. Dante nie umie na nie odpowiedzieć, bo „nie mam pojęcia, jak się czułem, zanim dostałem protezę”, i właśnie ta wspólna niepamięć zbliża ich bardziej niż pocieszenie, którego Sinclair nie przyjmuje: „Nie jestem takim niewiniątkiem, za jakie pan mnie ma” ([[zegarowa-glowa|Zegarowa głowa]]; [[utracona-pamiec-dantego|Utracona pamięć Dantego]]).
+Sinclair chce wiedzieć, co czuje się z [[zegarowa-glowa|protezą zamiast głowy]]. Dante nie pamięta, jak było przedtem. Sinclair za to dobrze pamięta, jak rodzina przyrównywała zabieg do założenia kapelusza. Nigdy nie umiał sobie tego wyobrazić. Właśnie temu, że sam nie przeszedł zabiegu, przypisuje swoje ocalenie.
 }}
 
-{{model pewnosc=45 pytanie="Dlaczego Kromer zostawiła Sinclaira przy życiu?"
-Skoro Inkwizycja zabiła rodzinę Sinclaira, a jego samego szuka przez cały etap, ocalenie musi mieć powód — proteza zamiast głowy („I tylko dzięki temu jako jedyny przeżyłem”) albo rola, którą Kromer wyznacza mu słowami „Mój Sinclair wrócił?”. Opowieść nie mówi, czy to litość, rachunek, czy jeszcze inny plan ([[swieta-noc|Święta noc]]).
+{{opracowanie
+[[wigilia|Wspomnienie Wigilii]] odsłania jeszcze jedną przyczynę ocalenia. Kromer sama kazała zabrać chłopca w bezpieczne miejsce. Chciała, żeby żył w strachu i czekał na jej wezwanie. Dopiero [[uraz-kromer|przy drugiej monecie]] mówi, jaką przyszłość dla niego wybrała.
 }}

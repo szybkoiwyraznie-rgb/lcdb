@@ -5,10 +5,11 @@ tytul: J Corp.
 rodzaj: skrzydlo
 skrot: J Corp.
 dzielnica: dystrykt-10
-epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, porywajacy-taniec]
+epizody: [kasyno, lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, porywajacy-taniec, klient-i-galaz]
 pojecia: [moc-zyczen, osobliwosc, skrzydla]
 watki: [skarb-u-kresu-piekla]
 tagi: [miasto, hazard]
+postacie: [vergilius]
 utworzono: 2026-12-02
 interpretacje:
   - data: "2026-12-03 19:00"
@@ -53,4 +54,10 @@ Kasyno trzyma własną ochronę: [[szef-ochrony-kasyna|szefa ochrony]] sali, [[w
 
 {{opracowanie
 Do J Corp. prowadzi też droga [[rodion|Rodion]]: dziewczyna z Zaułków tego Gniazda, która uciekła z domu, żeby wygrać w kasynie, a potem wróciła po [[zloty-jablko|Złotą Gałąź]] ([[przeszlosc-rodion|Przeszłość Rodion]]). Jej przedmiejska rodzina i sąsiedzi śpiący w lodzie pokazują, jak wygląda życie poza murami Gniazda ([[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
+}}
+
+## Złote Gałęzie
+
+{{opracowanie
+[[pierwszy-znalazca|Vergilius]] wymienia razem J Corp. i D Corp. jako Skrzydła, które podczas przejazdu załogi nie okazały szczególnego zainteresowania Gałęziami. Co innego [[k-corp|K Corp.]].
 }}

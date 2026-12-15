@@ -10,6 +10,28 @@ frakcje: [lobotomy-corporation]
 pojecia: [fikserzy]
 tagi: [fikserzy, l-corp, autobus, mapa]
 interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Zlecenie dla biura i kontrakt pracownicy to różne umowy. Awans podpowiada Ishmael."
+    pewnosc_poprzedniego: 70
+    pewnosc: 85
+    poprzednio: |
+      Faust mówi: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy w „starej pracy” Yuri trafi coś grubego. Przed filią okazuje się, że Yuri należy do biura Fikserów, z którego pochodzą też [[aya|Aya]] i [[hopkins|Hopkins]], a Vergilius mówi: „Specjalnie załatwiłem wam nawet przewodników” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Limbus Company zamówiło więc przewodników w biurze Yuri. Kontrakt łączy Yuri najpewniej z biurem, a biuro z Limbus Company. Opowieść nie mówi wprost, z kim Yuri podpisała kontrakt ani kto obiecał jej awans.
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dwie właścicielki maski nie muszą być dwiema osobami, które wspomina Gregor."
+    poprzednio: |
+      „Głowa Yuri spadła na ziemię. To nie Gregor ją ściął.”. Z jej ust wypada „jasno lśniąca złota gałązka”, a [[hermann|Hermann]] trąca odciętą głowę stopą. W autobusie Gregor wiesza po niej i po Ayi maskę przeciwgazową jako „pamiątkę po dwóch osobach” i wspomina młodszą siostrę „akurat w wieku Yuri” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dante odróżnia postać od Yuri. Słowa następują po zawahaniu Gregora."
+    poprzednio: |
+      W finale Canto I Yuri wraca z Anomalii: „Anomalia połknęła Yuri jednym kęsem”, a Dante przyznaje: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Wraca „wyprostowana”, choć zawsze chodziła przygarbiona. Dante każe Gregorowi ją ściąć: „To nie Yuri, Gregor.”, ale ręka Gregora zamiera na „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.” ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "Pierwsza rozmowa o kontrakcie nie wyczerpuje ich znajomości."
+    poprzednio: |
+      **[[ishmael|Ishmael]].** Najpierw szydzi z jej kontraktu na każdym kroku. Nad mapą pierwszy raz się z nią zgadza: „Wyjęła mi pani to z ust”.
   - data: "2026-12-01 22:00"
     fragment: Podróż
     zmiana: "W finale Canto I Anomalia połyka Yuri, wraca jako fałszywa i traci głowę — nie od ręki Gregora. Dante nie potrafi jej wskrzesić, a Gregor wiesza w autobusie maskę „po dwóch osobach”."
@@ -52,8 +74,8 @@ Yuri przeżyła zamknięcie [[lobotomy-corporation|L Corp.]]. Gdy zasypywano fil
 Do autobusu podchodzi „niepewnie” i pyta: „Przepraszam… czy państwo są z Limbus Company?”. Na Mefiego, który właśnie „chrzęścił w zębach resztkami kości”, patrzy jednak „obojętnie”. Na pytanie [[gregor|Gregora]], czym się zajmuje, odpowiada za nią [[don-quixote|Don Quixote]], która zgaduje, że Yuri jest Fikserką. Yuri „lekko kiwa głową”. O sobie mówi tylko: „Na razie… pracuję na kontrakcie”. [[ishmael|Ishmael]] szydzi z tego od pierwszej chwili i pyta: „Obiecali pani stanowisko kierowniczki zespołu, jeśli w starej pracy trafi pani coś grubego?”. Yuri odpowiada: „…Jeśli wykażę się wynikami, może przedłużą mi kontrakt”, i „chyba niezbyt się tym przejęła”. Po cichu siada na wolnym miejscu ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=70 pytanie="Czy kontrakt Yuri zawarła z Limbus Company?"
-Faust mówi: „To nasz pierwszy loch, więc uznałam, że przyda się przewodnik”, więc to Limbus Company sprowadza Yuri. Yuri pyta, czy pasażerowie są „z Limbus Company”, jakby szukała umówionego zleceniodawcy. Ishmael pyta jednak o „stanowisko kierowniczki zespołu” i o to, czy w „starej pracy” Yuri trafi coś grubego. Przed filią okazuje się, że Yuri należy do biura Fikserów, z którego pochodzą też [[aya|Aya]] i [[hopkins|Hopkins]], a Vergilius mówi: „Specjalnie załatwiłem wam nawet przewodników” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Limbus Company zamówiło więc przewodników w biurze Yuri. Kontrakt łączy Yuri najpewniej z biurem, a biuro z Limbus Company. Opowieść nie mówi wprost, z kim Yuri podpisała kontrakt ani kto obiecał jej awans.
+{{model pewnosc=85 pytanie="Czy to z biurem Fikserów Yuri chciała przedłużyć kontrakt?"
+[[wycieczka-krajoznawcza|Faust]] przedstawia Ayę i Hopkinsa jako Fikserów z biura Yuri. [[trzeba-dalej-zyc|Hopkins]] przypomina Yuri, kto ją przyjął, a ona sama mówi, jak trudno zasłużyć na uznanie biura. Bardziej prawdopodobne, że to właśnie tam starała się o przedłużenie kontraktu. Nie widzimy podpisów. Limbus Company mogło wynająć przewodników na jedną wyprawę.
 }}
 
 {{opracowanie
@@ -98,17 +120,17 @@ Wyjaśnia, że przy niektórych Anomaliach protokół „nakazywał regularnie w
 
 
 {{opracowanie
-W finale Canto I Yuri wraca z Anomalii: „Anomalia połknęła Yuri jednym kęsem”, a Dante przyznaje: „Pozostałych Grzeszników mogę wskrzesić… ale Yuri jest poza zasięgiem mojej mocy”. Wraca „wyprostowana”, choć zawsze chodziła przygarbiona. Dante każe Gregorowi ją ściąć: „To nie Yuri, Gregor.”, ale ręka Gregora zamiera na „Nie chciałam umierać.” i „Nikt z nas nie chciał umierać.” ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
+Yuri chce po powrocie znów uczyć Charon czytać mapę. [[jednym-kosem|Złote Jabłko]] połyka ją, a ze środka dobiega urwana wersja tego pytania. Postać, którą widzi Dante, stoi prosto. Yuri zawsze chodziła przygarbiona. Kierownik mówi więc Gregorowi, że to nie ona. Ręka Gregora zamiera, zanim padną słowa „Nie chciałam umierać” ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 {{opracowanie
-„Głowa Yuri spadła na ziemię. To nie Gregor ją ściął.”. Z jej ust wypada „jasno lśniąca złota gałązka”, a [[hermann|Hermann]] trąca odciętą głowę stopą. W autobusie Gregor wiesza po niej i po Ayi maskę przeciwgazową jako „pamiątkę po dwóch osobach” i wspomina młodszą siostrę „akurat w wieku Yuri” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Kiedy głowa spada na ziemię, z ust wypada Złota Gałąź. [[hermann|Hermann]] trąca głowę stopą. W autobusie Gregor wiesza maskę jako „pamiątkę po dwóch osobach”. Przeszła od Ayi do Yuri, ale sam Gregor zaraz wspomina siostrę w wieku Yuri. Nie wymienia obu imion ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ## Relacje
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Najpierw szydzi z jej kontraktu na każdym kroku. Nad mapą pierwszy raz się z nią zgadza: „Wyjęła mi pani to z ust”.
+**[[ishmael|Ishmael]].** Dopytuje o obiecany awans, aż Gregor bierze Yuri w obronę. [[tam-dokad-wiedzie-serce|Nad mapą]] obie naraz łapią się za czoło. Gdy później z torby wypada maska po Ayi, Ishmael proponuje, że [[wojna-sie-skonczyla|po powrocie]] nauczy Yuri wiązać węzeł ze statku.
 }}
 
 {{opracowanie

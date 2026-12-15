@@ -9,21 +9,47 @@ pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
 dzielnica: dystrykt-4
 miejsca: [ciemny-las, mephistopheles, filie-l-corp]
 watki: [utracona-pamiec-dantego, gdzie-jest-gwiazda, kim-sa-przybysze-z-autobusu, kim-jest-vergilius, skarb-u-kresu-piekla]
-konteksty: [boska-komedia]
+konteksty: [boska-komedia, maly-ksiaze]
 pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lustro, tozsamosci, cofanie-zegara, enkefalina, zlote-galezie, ego]
 tagi: [pamiec, gwiazda, kontrakt]
 frakcje: [limbus-company]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Dante zalicza siebie do odpowiedzialnych za kłamstwo. Saude sama mówi, że go nie słyszy."
+    poprzednio: |
+      W [[filia-k-02|Filii K-02]] widzi coś, czego nie da się odesłać do Inkwizycji jako całości: dwóch ludzi prowadzi „dochodzenie”, czy torturowana proteza potrafi płakać, a potem zgadza się, że „szczery płacz świadczy o człowieczeństwie” i trzeba „odchylić powiekę”. Dante notuje to bez komentarza. Chwilę później staje przed wyborem, którego nie da się dobrze rozstrzygnąć: ranna [[saude|Saude]] pyta o [[effie|Effiego]], a on przyznaje, że nikt „nie mógłby się odważyć” powiedzieć jej prawdy ([[herezja|Herezja]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Podróż"
+    zmiana: "Spojrzenie poprzedza wyjaśnienie Faust. Jej milczenie nie potwierdza celu rekrutacji."
+    poprzednio: |
+      W [[podziemny-korytarz|Podziemnym korytarzu]] [[sinclair|Sinclair]] mówi mu w twarz, po co Grzesznicy są wożeni — „żeby używać nas jako kompasów, które wskazują Gałęzie” — i pyta „…Przecież o to chodzi, prawda?”. [[faust|Faust]] nie odpowiada, a kiedy Dante patrzy na nią po jej „po prostu nie wolno mi nic powiedzieć”, słyszy „Proszę tak na mnie nie patrzeć”. Po raz pierwszy ktoś nazywa wprost to, czego Dante domyślał się od Canto I ([[zlote-galezie|Złote Gałęzie]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Relacje"
+    zmiana: "W Gnieździe to rozpoznanie Dantego jest dla Faust podstawą odpowiedzi."
+    poprzednio: |
+      **[[faust|Faust]].** Pierwsza nazwała go Dantem i prowadzi go przez wszystko, czego nie rozumie: kontrakt, Lustro, cofanie zegara, Enkefalinę. Odpowiada mu, czasem nawet na myśli, ale nigdy nie mówi wszystkiego.
+  - data: "2026-12-12 23:59"
+    fragment: "Portret"
+    zmiana: "Pierwszy zwrot po imieniu nie oznacza nadania imienia."
+    poprzednio: |
+      Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Imię **Dante** nadaje mu dopiero [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce wszyscy mówią do niego „Kierowniku”.
+  - data: "2026-12-12 23:59"
+    fragment: Portret
+    zmiana: W finale Canto III Demian sam odpowiada na pytanie Dantego o słyszenie jego głosu.
+    poprzednio: |
+      Obcy słyszą od niego tylko tykanie, które przyspiesza, gdy Dante cierpi. Grzesznicy rozumieją jego słowa, a [[vergilius|Vergilius]] nie, więc z nim Dante porozumiewa się gestami albo przez Faust. [[utracona-pamiec-dantego|Pamięć]] wymyka mu się od pierwszych chwil. Nie wie, kim był ani jak wyglądało jego życie, „zanim wymieniono mi głowę”. Postanawia więc zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz”. Jest Kierownikiem, który dopiero uczy się kierować. Częściej pyta, niż rozkazuje, wzdycha nad towarzyszami („Czemu oni są tacy pokręceni…”) i płaci za ich życie bólem, gdy [[cofanie-zegara|cofa zegar]].
 utworzono: 2026-11-27
 ---
 
 ## Portret
 
 {{opracowanie
-Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Imię **Dante** nadaje mu dopiero [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce wszyscy mówią do niego „Kierowniku”.
+Mężczyzna z [[zegarowa-glowa|zegarem w miejscu głowy]], przez którego opowieść mówi w pierwszej osobie. W chwili napaści w [[ciemny-las|ciemnym lesie]] zapis oznacza go jako „Ja”. Po imieniu **Dante** pierwsza zwraca się do niego [[faust|Faust]] po zawarciu [[kontrakt-z-dantem|kontraktu]]. On sam go nie podaje i początkowo przyjmuje je tylko ze zdumieniem. [[outis|Outis]] zwraca się do niego niepewnie: „Panie Zegarowy Dowódco…?”, a według plotki powtarzanej przez [[gregor|Gregora]] to „nasz przyszły szef” przybyszów z [[mephistopheles|autobusu]]. Wkrótce Grzesznicy mówią do niego „Kierowniku”.
 }}
 
 {{opracowanie
-Obcy słyszą od niego tylko tykanie, które przyspiesza, gdy Dante cierpi. Grzesznicy rozumieją jego słowa, a [[vergilius|Vergilius]] nie, więc z nim Dante porozumiewa się gestami albo przez Faust. [[utracona-pamiec-dantego|Pamięć]] wymyka mu się od pierwszych chwil. Nie wie, kim był ani jak wyglądało jego życie, „zanim wymieniono mi głowę”. Postanawia więc zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz”. Jest Kierownikiem, który dopiero uczy się kierować. Częściej pyta, niż rozkazuje, wzdycha nad towarzyszami („Czemu oni są tacy pokręceni…”) i płaci za ich życie bólem, gdy [[cofanie-zegara|cofa zegar]].
+Obcy zwykle słyszą od niego tylko tykanie, które przyspiesza, gdy Dante cierpi. Grzesznicy rozumieją jego słowa, a [[vergilius|Vergilius]] nie, więc z nim Dante porozumiewa się gestami albo przez Faust. [[utracona-pamiec-dantego|Pamięć]] wymyka mu się od pierwszych chwil. Nie wie, kim był ani jak wyglądało jego życie, „zanim wymieniono mi głowę”. Postanawia więc zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz”. Jest Kierownikiem, który dopiero uczy się kierować. Częściej pyta, niż rozkazuje, wzdycha nad towarzyszami („Czemu oni są tacy pokręceni…”) i płaci za ich życie bólem, gdy [[cofanie-zegara|cofa zegar]]. [[przybycie-demiana|W Calw]] pojawia się wyjątek. [[demian-uczen|Demian]] odpowiada Dantemu bez tłumacza i potwierdza, że słyszy jego głos.
 }}
 
 ## Podróż
@@ -43,7 +69,7 @@ W walce nikt jeszcze nie nadaje mu tytułu. Faust mówi do niego „pan”, a Ou
 }}
 
 {{opracowanie
-W autobusie zostaje Kierownikiem już w rozmowie: tak nazywają go Gregor i Vergilius („Kierowniku Dante”). Jego słowa słyszą tylko Grzesznicy. Faust wyjaśnia, że może mówić do jednej osoby albo do wszystkich naraz, ale Vergilius słyszy tylko tykanie ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Wiele w nim jeszcze z przypadkowego przybysza: odpowiada niepewnie, pyta, czemu niby ma iść do piekła, i o mało nie kłania się pierwszy Outis. Zgadza się na wyprawę dopiero wtedy, gdy Faust obiecuje mu „wyryć [[aspekt|Aspekt]]”. Na koniec potwierdza się, że ból, który czuł w lesie, był ceną za życie Grzeszników: ożywają, bo on „cofnął zegar” ([[zakres-obowiazkow|Zakres obowiązków]]).
+W autobusie zostaje Kierownikiem już w rozmowie: tak nazywają go Gregor i Vergilius („Kierowniku Dante”). Wśród osób w autobusie jego słowa rozumieją Grzesznicy. Faust wyjaśnia, że może mówić do jednej osoby albo do wszystkich naraz, ale Vergilius słyszy tylko tykanie ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Wiele w nim jeszcze z przypadkowego przybysza: odpowiada niepewnie, pyta, czemu niby ma iść do piekła, i o mało nie kłania się pierwszy Outis. Zgadza się na wyprawę dopiero wtedy, gdy Faust obiecuje mu „wyryć [[aspekt|Aspekt]]”. Na koniec potwierdza się, że ból, który czuł w lesie, był ceną za życie Grzeszników: ożywają, bo on „cofnął zegar” ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
 {{opracowanie
@@ -199,6 +225,7 @@ W kolejce na [[punkt-kontrolny-k-corp|punkcie kontrolnym]] Dante rzuca złośliw
 
 {{opracowanie
 Najwięcej mówi mu to, czego nie da się załatwić: tłum za szklaną ścianą. „Nie wiedziałem, czy to przez ponurą i przytłaczającą atmosferę po drugiej stronie szklanej ściany, czy przez zamieszanie, które właśnie tam wybuchło.” — przyznaje, a chwilę później widzi strażników wlokących człowieka i dziecko, które „nie wie, co robić, i tylko płacze”. Notuje też wzór z własnej podróży: w każdym miejscu, do którego jadą, czyjś strach wyprzedza ich przyjazd ([[strefa-za-szklana-sciana|Strefa za szklaną ścianą]]; [[tabu-miasta|Tabu Miasta]]).
+}}
 
 {{opracowanie
 Na punkcie kontrolnym [[punkt-kontrolny-k-corp|K Corp.]] Dante pierwszy próbuje zatrzymać lawinę: „Jeszcze nikt nie ucierpiał. Nie da się tego załatwić rozmową?” Odpowiedź [[faust|Faust]] przychodzi razem z hukiem — [[don-quixote|Don Quixote]] rozpada się na kawałki — a narrator notuje, że „nasza zuchwałość miała zostać odpokutowana dopiero wtedy, gdy rozbiorą na części wszystkich Grzeszników”. Wołanie „Zaczekaj…!” zostaje zignorowane, „pewnie nikt go nawet nie usłyszał”, a strażnicy zaciskają krąg i zostaje mu tylko czekać na własną [[cofanie-zegara|zdolność]] ([[tabu|Tabu]]).
@@ -244,10 +271,80 @@ W etapie 3-15 pytanie o własną głowę wraca z cudzych ust. [[hong-lu|Hong Lu]
 W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair]] prosi z góry o wyrozumiałość na własne śmierci, Dante pyta: „Boisz się, Sinclair?” — i sam nie wie, czy powiedział coś nie tak. Chłopiec odpowiada, że przypomniało mu się przyjaciel, który dawno temu zapytał go o to samo, a narrator notuje własną porażkę: „nie zdążyłem zapytać, co w końcu odpowiedział temu przyjacielowi… Sinclair był już daleko przede mną” ([[odwaga|Odwaga]]).
 }}
 
+{{opracowanie
+W [[podziemny-korytarz|podziemnym korytarzu]] [[sinclair|Sinclair]] porównuje się do igły kompasu. Kiedy pyta, czy właśnie po to firma wozi ich ze sobą, Faust zaczyna mówić o budowie tunelu. Dante tylko na nią patrzy. Dopiero wtedy słyszy, że nie wolno jej nic powiedzieć.
+}}
+
+{{opracowanie
+W [[filia-k-02|filii]] [[hong-lu|Hong Lu]] odpowiada Saude za wszystkich. Dante milczy, ale pisze o winie w liczbie mnogiej. Kiedy później [[ostatni-strzal|Saude]] mówi o obietnicy uwolnienia Effiego, Dante próbuje się do niej odezwać. Saude przypomina mu, że nie słyszy jego słów.
+}}
+
+### Intervallo I
+
+{{opracowanie
+Przygląda się obcemu, który ściągnął na nich kurogłowych, po czym schował się właśnie za nim. Później dostrzega, że Yi Sang drgnął, choć pośród protestów i rozmów o jedzeniu nikt inny o to nie pyta. ([[kamien-samjo|Kamień Samjo]]).
+}}
+
+{{opracowanie
+Rozszyfrowuje P.W. i dostaje od Ryōshū potwierdzenie. Zaraz potem przychodzi mu do głowy pytanie, którego wolałby nie sprawdzać na sobie. Czy nakręcając zegar dla Heathcliffa, przejąłby też kurzą głowę? ([[kurza-glowa-heathcliffa|Kurza głowa Heathcliffa]]).
+}}
+
+{{opracowanie
+Słyszy w głowie, co mówi gospodarz. Musi tłumaczyć Ryōshū, że uwagi o pogrzebie nie pochodzą od niego. Później, gdy przekłada również gniewne gdakanie, sam nie jest już tak pewien, czy dobrze zrozumiał ([[pogrzeb-w-ustach|Pogrzeb w ustach]], [[piec-szans|Pięć szans]]).
+}}
+
+{{opracowanie
+Kiedy Gregor kwestionuje długość przekładu, odpowiada pytaniem o to, kto spróbował dania przed podaniem. Milczenie czterech kucharzy wystarcza mu za odpowiedź ([[to-nie-koniec|To nie koniec]]).
+}}
+
+{{opracowanie
+Po porażce Meursaulta zauważa, że kury nie atakują. Po daniu Outis rezygnuje ze zwykłego tłumaczenia. Pokazuje obraz matki i po chwili woła, że Zniekształcenie słabnie ([[dwie-wskazowki|Dwie wskazówki]]).
+}}
+
+{{opracowanie
+Widzi obrazy, których sam nigdy nie przeżył. Bierze je za wspomnienia gospodarza. Tym razem słyszy nawet początek przepisu, którego kucharz nie umie już odtworzyć ([[podkladka-pod-ramen|Podkładka pod ramen]]).
+}}
+
+### Minis I
+
+{{opracowanie
+Chce przepisać do [[lcb-pda|LCB-PDA]] notatki z kartek. Gdyby jeszcze raz zmieniła mu się głowa, wolałby mieć pod ręką objaśnienia nawet najzwyklejszych słów ([[zapiski-dantego|Zapiski Dantego]]).
+}}
+
+{{opracowanie
+Trzyma Faust za rękę, kiedy razem wyciągają Heathcliffa. Po powrocie pyta o pościg, a dostaje lekcję czytania mapy. [[punkt-startu|Zapisuje]] to, czego się dowiedział.
+}}
+
+### Canto IV
+
+{{opracowanie
+[[sam-oddech|Pośród dymu]] słyszy jeszcze głos Yi Sanga. Próbując zrozumieć, skąd w Gnieździe wzięła się Anomalia, wraca myślą do rozmowy o kliencie.
+}}
+
+{{opracowanie
+Zna cenę obrotu zegara i nie potrafi się do niej przyzwyczaić. Kiedy Outis radzi czekać, postanawia jednak ruszyć na pomoc. Faust zastanawia się, co powie o tej decyzji po odzyskaniu pamięci ([[znany-bol|Znany ból]]).
+}}
+
+{{opracowanie
+Rozpoznaje Anomalię, którą widywał w Lochach Lustra. Nigdy z nią nie walczył. Gdy pada Heathcliff, Kierownik już nie rozważa, czy warto obracać zegar. Chce wygrać i wrócić ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
+}}
+
+{{opracowanie
+Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec walki]]. Zaskakuje go szczerość [[niewygodne-pytania|Vergiliusa]]. Dopiero brak Siegfrieda podsuwa mu myśl, że komuś mogło zależeć na dyskrecji.
+}}
+
 ## Relacje
 
 {{opracowanie
-**[[faust|Faust]].** Pierwsza nazwała go Dantem i prowadzi go przez wszystko, czego nie rozumie: kontrakt, Lustro, cofanie zegara, Enkefalinę. Odpowiada mu, czasem nawet na myśli, ale nigdy nie mówi wszystkiego.
+**[[outis|Outis]].** Kiedy kręci głową, [[zasada-pierwsza|Outis bierze to za odmowę]] i staje między nim a przewodnikiem. Dante powstrzymuje ją ruchem ręki i zgadza się cofnąć zegar. W [[znany-bol|Gnieździe]] już wie, ile bólu może go kosztować każda śmierć. Wysłuchuje jej ostrzeżenia i mimo to decyduje się walczyć.
+}}
+
+{{opracowanie
+**[[demian-uczen|Demian]].** Kierownik nie wie, kim jest chłopiec, który powierza mu opiekę nad [[sinclair|Sinclairem]]. Najpierw jednak dziwi się, że rozmawiają bez pomocy Faust.
+}}
+
+{{opracowanie
+**[[faust|Faust]].** W lesie powtarza za nią słowa kontraktu. W [[nucenie|autobusie]] sam dostrzega, że cele podróży mają coś wspólnego z przeszłością kolejnych pasażerów. Faust potwierdza związek, ale nie wyjaśnia doboru załogi. Za to w [[znany-bol|Gnieździe]] to ona powołuje się na jego rozpoznanie Anomalii. Dante wie, z czym mają do czynienia, choć nie umie wyjaśnić, skąd to wie.
 }}
 
 {{opracowanie
@@ -266,12 +363,4 @@ W etapie 3-16 pierwszy raz zamiast rozkazu daje pytanie. Gdy [[sinclair|Sinclair
 
 {{kwerenda
 Dante Alighieri (1265–1321) jest autorem i zarazem bohaterem [[boska-komedia|Boskiej komedii]] — wędrowcem, który w pierwszych wersach poematu budzi się zagubiony w ciemnym lesie. {{zrodlo tytul="Dante Alighieri — Wikipedia" adres="https://en.wikipedia.org/wiki/Dante_Alighieri" data="2026-12-01"}}
-}}
-
-{{opracowanie
-W [[podziemny-korytarz|Podziemnym korytarzu]] [[sinclair|Sinclair]] mówi mu w twarz, po co Grzesznicy są wożeni — „żeby używać nas jako kompasów, które wskazują Gałęzie” — i pyta „…Przecież o to chodzi, prawda?”. [[faust|Faust]] nie odpowiada, a kiedy Dante patrzy na nią po jej „po prostu nie wolno mi nic powiedzieć”, słyszy „Proszę tak na mnie nie patrzeć”. Po raz pierwszy ktoś nazywa wprost to, czego Dante domyślał się od Canto I ([[zlote-galezie|Złote Gałęzie]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]).
-}}
-
-{{opracowanie
-W [[filia-k-02|Filii K-02]] widzi coś, czego nie da się odesłać do Inkwizycji jako całości: dwóch ludzi prowadzi „dochodzenie”, czy torturowana proteza potrafi płakać, a potem zgadza się, że „szczery płacz świadczy o człowieczeństwie” i trzeba „odchylić powiekę”. Dante notuje to bez komentarza. Chwilę później staje przed wyborem, którego nie da się dobrze rozstrzygnąć: ranna [[saude|Saude]] pyta o [[effie|Effiego]], a on przyznaje, że nikt „nie mógłby się odważyć” powiedzieć jej prawdy ([[herezja|Herezja]]).
 }}

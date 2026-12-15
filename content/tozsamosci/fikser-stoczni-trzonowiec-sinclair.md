@@ -3,13 +3,20 @@ typ: tozsamosc
 slug: fikser-stoczni-trzonowiec-sinclair
 tytul: Fikser Stoczni Trzonowiec
 grzesznik: sinclair
-frakcje: [biuro-trzonowiec, limbus-company]
+frakcje: [biuro-trzonowiec]
 kolejnosc: 34
-przypisanie: "Season 2: Reminiscence [Special Attendance Check Event]"
+przypisanie: "Season 2: Reminiscence [M.O.R.Z.E.]"
 zapis: rozgrywka/zapisy/2026-12-12-198-fikser-stoczni-trzonowiec-sinclair-tozsamosc.md
 streszczenie: "Sinclair jako Fikser w stoczni Trzonowiec: nocami spawa i przerabia broń, żeby łowić śmieciokraby, a we dnie obsługuje klientów, którzy przychodzą oddać łódź do naprawy. Wszystko robi z jednego powodu — żeby się na coś przydać."
 pojecia: [tozsamosci, fikserzy]
 tagi: [grzesznicy, tozsamosci, biuro-trzonowiec, fikserzy, canto-iii]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: Opis
+    zmiana: Historia Fiksera ze stoczni nie opisuje dalszych losów Sinclaira z autobusu.
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Historia mówi o rzeczach, których kronika nie opowiada: o powrocie „z ksiąg”, o uratowaniu przed śmiercią głodową, o przodownicy i załodze. To brzmi jak przeszłość gdzie indziej, nie jak Calw — a jednak jego odpowiedzi wracają do domu: „muszę ćwiczyć, choćby po to, żeby wrócić tam, gdzie mieszkałem”. Możliwe, że to przyszłość po Calw, a może los równoległy, w którym Sinclair nie spotkał [[kromer|Kromer]] — tekst tego nie rozstrzyga ([[tozsamosci|Tożsamości]]; [[biuro-trzonowiec|Trzonowiec]]).
 utworzono: 2026-12-12
 ---
 
@@ -17,23 +24,23 @@ utworzono: 2026-12-12
 
 {{opracowanie
 [[sinclair|Sinclair]] w tej Tożsamości nie jest już chłopcem z Calw ani kandydatem na Fiksera — jest człowiekiem, który „z ksiąg wrócił jako ostatni” i przeżył tylko dlatego, że ktoś go znalazł. Narrator mówi to bez ozdób: „Sam wrócił z ksiąg jako ostatni i odnaleziono go przed śmiercią głodową tylko dzięki szczęściu”. Stocznia przyjęła go, bo trzeba było pracować, a nie dlatego, że umiał — „umiejętności, które przydawały się w czasach Fiksera, nie były tu specjalnie potrzebne” ([[biuro-trzonowiec|Trzonowiec]]).
-}}}}
+}}
 
 {{opracowanie
 Jego odpowiedzią na to jest rzemiosło, i to rzemiosło gorsze niż u innych. „Kiedy chciał pomóc przy polowaniu… jego przywódczyni walczyła o wiele skuteczniej. Kiedy chciał pomóc przy naprawach… ktoś inny z załogi miał o wiele zręczniejsze ręce”. Sinclair robi więc to, co robią ludzie bez talentu: ćwiczy w nocy. „Nawet po zamknięciu warsztatu muszę w wolnych chwilach pracować” — mówi klientowi, przepraszając, że oślepił go iskrami ([[fikserzy|Fikserzy]]).
-}}}}
+}}
 
 {{opracowanie
 Broń drży, i to jest cały jego styl walki. „Zaciekły atak” nakłada Drżenie na siebie i na cel, „Spokojnie…” tym samym cięciem dokłada go więcej, a „Ryzykowne zagranie” wybucha nim w twarz — „Przy mniej niż 10 Licznika Drżenia zyskuje 10 Drżenia i wywołuje na sobie [Wybuch Drżenia]”. Dwie zdolności, które ma zawsze, też są o drżeniu: bojowa „Niestabilna moc” sprawia, że przy trafieniu awersem przy 10+ Drżenia efekty monet nakładają o 1 więcej, a wsparcie „Zmodyfikowana moc” daje to samo jednemu sojusznikowi. Obrona nazywa się „Cholerne kraby…!” i daje Ochronę przed Rozerwaniami, więc nawet blok jest w tej Tożsamości skargą na pracę ([[biuro-trzonowiec|Trzonowiec]]; [[peccatulum-irae|Peccatulum Irae]]).
-}}}}
+}}
 
 {{opracowanie
 Najsmutniejsze jest to, do czego doprowadziła go praca: „Z tych cuchnących rybą śmieciokrabów robiłem już wszystko: na parze, w zupie, z grilla, krem… i jak by nie przyrządzić, są niesmaczne!”. Człowiek, który w dzieciństwie zgorszył się protezą ojca, uczy się jeść kraby z morza, którego nie ma, i mówić o tym lekko. A kwestia po pokonaniu wroga — „Teraz wracam dokończyć zaległą robotę” — brzmi, jakby praca była jedyną rzeczą, jaka mu została ([[sinclair|Sinclair]]; [[biuro-trzonowiec|Trzonowiec]]).
-}}}}
+}}
 
-{{model pewnosc=45 pytanie="Czy ta Tożsamość jest wspomnieniem Sinclaira, czy sceną z innego Świata Lustrzanego?"
-Historia mówi o rzeczach, których kronika nie opowiada: o powrocie „z ksiąg”, o uratowaniu przed śmiercią głodową, o przodownicy i załodze. To brzmi jak przeszłość gdzie indziej, nie jak Calw — a jednak jego odpowiedzi wracają do domu: „muszę ćwiczyć, choćby po to, żeby wrócić tam, gdzie mieszkałem”. Możliwe, że to przyszłość po Calw, a może los równoległy, w którym Sinclair nie spotkał [[kromer|Kromer]] — tekst tego nie rozstrzyga ([[tozsamosci|Tożsamości]]; [[biuro-trzonowiec|Trzonowiec]]).
-}}}}
+{{opracowanie
+[[tozsamosci|Lustro]] pokazuje Sinclaira, który wrócił z ksiąg i pracuje w stoczni. Kiedy mówi, że chce wrócić do dawnego domu, nie podaje jego nazwy. Nie wiadomo, gdzie mieszkał przedtem.
+}}
 
 ## Słowa
 
@@ -87,6 +94,8 @@ Nie… nie myślałem, że tak będzie… Czegoś zabrakło?
 
 {{dostawa
 :::zapis
+## Fikser Stoczni Trzonowiec: historia Sinclaira
+
 Późna noc. Mielizna, na której nie pali się ani jedno światło.
 Gdzieś na niej co jakiś czas pojawiał się i znikał niebieski błysk.
 Jak na latarnię morską był zbyt jaskrawy, jak na pożar - zbyt łagodny. Gdyby pójść za tym światłem…

@@ -5,7 +5,7 @@ tytul: Kontrakt w ciemnym lesie
 epizod: pantera-lew-i-wilk
 numer_sceny: "0-1a"
 kolejnosc: 1
-streszczenie: "Osaczony w ciemnym lesie przez Panterę, Lwa i Wilka, mężczyzna z zegarem zamiast głowy zostaje ocalony przez autobus, z którego wychodzi Faust. Po wypowiedzeniu słów „Idź za swoją gwiazdą” przyjmuje imię Dante i kontrakt, który wiąże z jego czasem serca siedmiorga przybyszów — a potem wydaje im pierwszy rozkaz."
+streszczenie: "Pantera pyta o gwiazdę. Osaczony człowiek nie chce zdradzić, gdzie jej szukać, a po chwili sam już nie pamięta. Z autobusu wysiada Faust. Kiedy nieznajomy powtarza za nią słowa o gwieździe, Faust nazywa go Dantem i oznajmia, że kontrakt został dopełniony."
 zapis: rozgrywka/zapisy/2026-11-27-001-prolog-selva-oscura-etap-0-1.md
 postacie: [dante, faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, pantera, lew, wilk]
 dzielnice: [dystrykt-4]
@@ -22,6 +22,19 @@ sekcje_analizy:
   - "Siedmioro z autobusu → Przybysze z autobusu"
   - "Pierwszy rozkaz → Rozkaz do walki"
 tagi: [pamiec, gwiazda, kontrakt, las]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Nawiązania literackie i kulturowe"
+    zmiana: "Kolejność w 001 jest odwrócona. Faust używa imienia, ale nie wiadomo, czy je nadaje."
+    poprzednio: |
+      Scena jest gęsto utkana z odniesień do [[boska-komedia|Boskiej komedii]]. Tytuł rozdziału (*Selva Oscura*) i zdanie „Zgubiłem drogę w czarnym, ciemnym lesie” odsyłają do pierwszych wersów *Piekła*. Trójka napastników — pantera, lew i wilk — odpowiada trzem bestiom, które w pieśni I zagradzają wędrowcowi drogę. Pierwsze słowa [[faust|Faust]] oraz hasło kontraktu „Idź za swoją gwiazdą” powtarzają radę z pieśni XV, a sam bohater otrzymuje imię autora poematu.
+  - data: "2026-12-12 23:59"
+    fragment: "Analiza"
+    zmiana: "Pierwsze luki występują przed kontraktem. Nie każda gwiazdka musi zastępować to samo słowo."
+    pewnosc_poprzedniego: 70
+    pewnosc: 70
+    poprzednio: |
+      Zatarcia pojawiają się dokładnie tam, gdzie mówiący sięga po coś ze swojej przeszłości: po swoje miano (w nawiasie przy „Ja”), po to, co „ryje”, i po to, czego miejsca nie chce zdradzić („Gdzie jest ***, tego nigdy…”). Chwilę później sam przyznaje, że nie wie już, gdzie to „***” było, bo „wspomnienia gasną za szybko”. Najprostsze odczytanie: zapis oddaje słowa, które w tej samej chwili wymazują się z jego pamięci.
 utworzono: 2026-11-27
 ---
 
@@ -207,13 +220,13 @@ Tytuł, którego szukała Outis, podają objaśnienia towarzyszące temu starciu
 }}
 
 {{model pewnosc=70 pytanie="Czy zatarte słowa *** w mowie Dantego to wspomnienia gasnące na bieżąco?"
-Zatarcia pojawiają się dokładnie tam, gdzie mówiący sięga po coś ze swojej przeszłości: po swoje miano (w nawiasie przy „Ja”), po to, co „ryje”, i po to, czego miejsca nie chce zdradzić („Gdzie jest ***, tego nigdy…”). Chwilę później sam przyznaje, że nie wie już, gdzie to „***” było, bo „wspomnienia gasną za szybko”. Najprostsze odczytanie: zapis oddaje słowa, które w tej samej chwili wymazują się z jego pamięci.
+Najwięcej mówi zmiana w ciągu kilku chwil. Najpierw Dante nie chce zdradzić miejsca, o które pyta Pantera. Zaraz potem sam próbuje je sobie przypomnieć. Zanikanie pamięci tłumaczy urwane słowa, ale nie pozwala wpisać w każdą lukę jednej nazwy. [[aspekt|Aspekt]] pasuje do czasownika wyryć. W pytaniu o miejsce pada [[gdzie-jest-gwiazda|gwiazda]].
 }}
 
 ## Nawiązania literackie i kulturowe
 
 {{model
-Scena jest gęsto utkana z odniesień do [[boska-komedia|Boskiej komedii]]. Tytuł rozdziału (*Selva Oscura*) i zdanie „Zgubiłem drogę w czarnym, ciemnym lesie” odsyłają do pierwszych wersów *Piekła*. Trójka napastników — pantera, lew i wilk — odpowiada trzem bestiom, które w pieśni I zagradzają wędrowcowi drogę. Pierwsze słowa [[faust|Faust]] oraz hasło kontraktu „Idź za swoją gwiazdą” powtarzają radę z pieśni XV, a sam bohater otrzymuje imię autora poematu.
+*Selva Oscura*, a zaraz potem Pantera, Lew i Wilk. Jak na początku [[boska-komedia|Boskiej komedii]] wędrowiec gubi drogę w lesie i spotyka trzy bestie. [[faust|Faust]] sięga znacznie dalej, do pieśni XV. Zaczyna od portu chwały, a kończy słowami „Idź za swoją gwiazdą”. W poemacie Brunetto mówi najpierw o gwieździe. Tutaj właśnie te słowa Dante ma powtórzyć.
 
 Imię przewodniczki i słowo „kontrakt” przywołują z kolei [[faust-goethego|Fausta Goethego]] — dramat o pakcie, który oddaje człowieka cudzej władzy.
 }}

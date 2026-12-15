@@ -14,6 +14,43 @@ frakcje: [lobotomy-corporation, g-corp, rozbici-zolnierze, limbus-company]
 watki: [skarb-u-kresu-piekla, gdzie-jest-gwiazda]
 pojecia: [anomalie, enkefalina, skrzydla, cofanie-zegara, zlote-galezie, tozsamosci, tlumienie-qliphoth, osobliwosc, zegarowa-glowa, fikserzy, glebia-jazni]
 tagi: [loch, l-corp, g-corp, anomalie, zdrada]
+interpretacje:
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "Ten sam tekst zamyka dwa różne rozdziały. Odczytanie przy masce nie wskazuje wykonawcy."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Śpiewający mówi o starych dniach, o tym, że „cisnęły mi gardło”, i o konieczności patrzenia naprzód: „Muszę ruszać krokiem naprzód / Płonąc, aż we mnie nic nie zostanie”. Pasuje to do kogoś, kto przeszedł przez wojnę i koszmar, jak Grzesznicy w Canto I. Tekst jest jednak w liczbie pojedynczej, a żadna postać nie śpiewa go w scenie. Opowieść nie wskazuje śpiewającego.
+  - data: "2026-12-12 23:59"
+    fragment: "Pieśń końcowa"
+    zmiana: "Zestawiono konkretne słowa Gregora z zakończeniem 053 zamiast przypisywać wykonawcę na podstawie wojny."
+    poprzednio: |
+      Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Rzucono mnie w burzliwe dni” odpowiada wyprawie, na którą Vergilius wysyła Grzeszników razem z Fikserami ([[kim-jest-vergilius|Kim jest Vergilius?]]). „Muszę ruszać krokiem naprzód” brzmi jak odpowiedź Gregora na pytanie, jak uciekać przed dłonią z nieba: „może odpowiedzią jest przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). „Te minione czasy, które cisnęły mi gardło” wraca do jego wspomnień z pola bitwy i plakatu, na którym „Wojna się skończyła” ([[wojna-sie-skonczyla|Wojna się skończyła]]). „Z tym, co mi teraz czasu zostało” pada w świecie, w którym Dante cofa czas, żeby wskrzesić Grzeszników ([[cofanie-zegara|Cofanie zegara]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Przeciwnicy"
+    zmiana: "Macka pojawia się przed walką z Jabłkiem. Nikt nie nazywa wtedy napastnika."
+    poprzednio: |
+      Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Dłoń chwyta oddział. Ręka Gregora zatrzymuje się przed gardłem cywilki, a wspomnienie powraca przy drugim zawahaniu."
+    poprzednio: |
+      We wspomnieniu ulicy po wojnie owadzia ręka Gregora sama przebija gardło Życzliwego obywatela, a po odcięciu odrasta na nowo ([[wojna-sie-skonczyla|Wojna się skończyła]]). Olbrzymia dłoń z nieba rozgniata oddział, aż Gregor przestaje się opierać narzuconym wyborom ([[ratujcie-mnie|Ratujcie mnie]]). Przed izolatką ze Złotą Gałęzią [[zloty-jablko|Złote Jabłko]] pożera Yuri jednym kęsem ([[jednym-kosem|Jednym kęsem]]). Po rozbiciu potwora wyłania się fałszywy ogryzek z głową Yuri; jej głowa spada jednak z obcego cięcia, a z ust wypada Złota Gałąź, którą przejmuje [[hermann|Hermann]] w towarzystwie [[gubo|Gubo]] i [[jia-huan|Jia Huana]] ([[prezent-dla-syna|Prezent dla syna]]). W drodze powrotnej Outis broni Dantego przed Vergiliusem, a Gregor zawiesza przy szybie Mephistophelesa maskę przeciwgazową jako „pamiątkę po dwóch osobach” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Dante koryguje przypuszczenie o otwarciu drzwi. Nie poznajemy mechanizmu przejścia."
+    poprzednio: |
+      Piętro niżej [[gregor|Gregor]] słyszy coś, czego nie słyszą inni, i otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. [[faust|Faust]] mówi, że w pobliżu jest Złota Gałąź i że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora”. Gregorowi salutuje dawny podwładny z G Corp., [[tomah|Tomah]] ([[moje-wspomnienia|Moje wspomnienia]]). Gregor opowiada koszmar o niebieskim pokoju, jabłku i operacji w dniu piętnastych urodzin ([[kroje-jablka|Kroję jabłka]]). Tomah przemienia się w stwora ze skrzydłami i czułkami. Gregor mówi, że nigdy nie chciał „Ani modyfikacji, ani wojny”, a [[yuri|Yuri]] przyznaje, że zgoda na ofiary z ludzi była w kontrakcie L Corp. ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Heathcliff rekonstruuje losowanie także na podstawie rozmowy, nie z samych ran."
+    poprzednio: |
+      Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex w dłoni. Zaprasza do losowania. [[heathcliff|Heathcliff]] odczytuje z ran, że zasypani pracownicy losowali ofiarę spośród siebie i w końcu się pozabijali. Postać prosi: „Zostaw mnie, Yuri…” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+  - data: "2026-12-12 23:59"
+    fragment: "Streszczenie"
+    zmiana: "Yuri rozpoznaje sprzęt, ale wybuch granatu przedstawia jako przypuszczenie."
+    poprzednio: |
+      Wśród dawnych zwłok pracowników L Corp. wybuchł granat z gazem toksycznym. [[hopkins|Hopkins]] wiedział o truciźnie. Zakłada maskę, nazywa Yuri balastem i odchodzi z Enkefaliną, a w raporcie zamierza napisać, że Grzesznicy zaginęli. Gregor oddaje Yuri maskę po [[aya|Ayi]]. Yuri wspomina dzień, w którym zasypywano filię i zostawiła w niej [[alex|Alex]], i pyta: „To grzech, że przeżyłam?”. Gregor odpowiada: „Grzech. Tutaj owszem”, ale dodaje, że trzeba dalej żyć. Grzesznicy umierają od trucizny, a Yuri pomaga Dantemu zanieść ich do wskrzeszenia ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 utworzono: 2026-11-30
 ---
 
@@ -56,11 +93,11 @@ Piętro niżej [[gregor|Gregora]] poznaje jego dawny dyrektor z G Corp. Wyrzuca 
 }}
 
 {{opracowanie
-Wśród dawnych zwłok pracowników L Corp. wybuchł granat z gazem toksycznym. [[hopkins|Hopkins]] wiedział o truciźnie. Zakłada maskę, nazywa Yuri balastem i odchodzi z Enkefaliną, a w raporcie zamierza napisać, że Grzesznicy zaginęli. Gregor oddaje Yuri maskę po [[aya|Ayi]]. Yuri wspomina dzień, w którym zasypywano filię i zostawiła w niej [[alex|Alex]], i pyta: „To grzech, że przeżyłam?”. Gregor odpowiada: „Grzech. Tutaj owszem”, ale dodaje, że trzeba dalej żyć. Grzesznicy umierają od trucizny, a Yuri pomaga Dantemu zanieść ich do wskrzeszenia ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+Yuri podejrzewa, że wśród zwłok pracowników L Corp. wybuchł granat z gazem toksycznym. [[hopkins|Hopkins]] wiedział o truciźnie. Zakłada maskę, nazywa Yuri balastem i odchodzi z Enkefaliną, a w raporcie zamierza napisać, że Grzesznicy zaginęli. Gregor oddaje Yuri maskę po [[aya|Ayi]]. Yuri wspomina dzień, w którym zasypywano filię i zostawiła w niej [[alex|Alex]], i pyta: „To grzech, że przeżyłam?”. Gregor odpowiada: „Grzech. Tutaj owszem”, ale dodaje, że trzeba dalej żyć. Grzesznicy umierają od trucizny, a Yuri pomaga Dantemu zanieść ich do wskrzeszenia ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie
-Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex w dłoni. Zaprasza do losowania. [[heathcliff|Heathcliff]] odczytuje z ran, że zasypani pracownicy losowali ofiarę spośród siebie i w końcu się pozabijali. Postać prosi: „Zostaw mnie, Yuri…” ([[twoja-kolej-losowac|Twoja kolej losować]]).
+Postać z głową posągu trzyma identyfikator Alex i zaprasza do losowania. [[heathcliff|Heathcliff]] widzi na zwłokach ślady walki między ludźmi. Podejrzewa, że wylosowani zaczęli się bronić. Na słowa Yuri o winie postać odpowiada: „Zostaw mnie, Yuri…” ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
 {{opracowanie
@@ -68,7 +105,7 @@ W tej części drogi Heathcliff przybiera Tożsamość Grzesznik LCB, [[lcb-grze
 }}
 
 {{opracowanie
-Piętro niżej [[gregor|Gregor]] słyszy coś, czego nie słyszą inni, i otwiera drzwi izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. [[faust|Faust]] mówi, że w pobliżu jest Złota Gałąź i że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora”. Gregorowi salutuje dawny podwładny z G Corp., [[tomah|Tomah]] ([[moje-wspomnienia|Moje wspomnienia]]). Gregor opowiada koszmar o niebieskim pokoju, jabłku i operacji w dniu piętnastych urodzin ([[kroje-jablka|Kroję jabłka]]). Tomah przemienia się w stwora ze skrzydłami i czułkami. Gregor mówi, że nigdy nie chciał „Ani modyfikacji, ani wojny”, a [[yuri|Yuri]] przyznaje, że zgoda na ofiary z ludzi była w kontrakcie L Corp. ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
+Piętro niżej [[gregor|Gregor]] słyszy coś, czego nie słyszą inni, i staje przed otwartą izolatką. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. [[faust|Faust]] mówi, że w pobliżu jest Złota Gałąź i że to [[glebia-jazni|Głębia Jaźni]]: „…weszliśmy do wnętrza serca pana Gregora”. Gregorowi salutuje dawny podwładny z G Corp., [[tomah|Tomah]] ([[moje-wspomnienia|Moje wspomnienia]]). Gregor opowiada koszmar o niebieskim pokoju, jabłku i operacji w dniu piętnastych urodzin ([[kroje-jablka|Kroję jabłka]]). Tomah przemienia się w stwora ze skrzydłami i czułkami. Gregor mówi, że nigdy nie chciał „Ani modyfikacji, ani wojny”, a [[yuri|Yuri]] mówi, że zgoda na ofiary z ludzi podobno była w kontrakcie L Corp. ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]).
 }}
 
 {{opracowanie
@@ -76,7 +113,7 @@ W tej części drogi [[ishmael|Ishmael]] przybiera Tożsamość Grzesznik LCB, [
 }}
 
 {{opracowanie
-We wspomnieniu ulicy po wojnie owadzia ręka Gregora sama przebija gardło Życzliwego obywatela, a po odcięciu odrasta na nowo ([[wojna-sie-skonczyla|Wojna się skończyła]]). Olbrzymia dłoń z nieba rozgniata oddział, aż Gregor przestaje się opierać narzuconym wyborom ([[ratujcie-mnie|Ratujcie mnie]]). Przed izolatką ze Złotą Gałęzią [[zloty-jablko|Złote Jabłko]] pożera Yuri jednym kęsem ([[jednym-kosem|Jednym kęsem]]). Po rozbiciu potwora wyłania się fałszywy ogryzek z głową Yuri; jej głowa spada jednak z obcego cięcia, a z ust wypada Złota Gałąź, którą przejmuje [[hermann|Hermann]] w towarzystwie [[gubo|Gubo]] i [[jia-huan|Jia Huana]] ([[prezent-dla-syna|Prezent dla syna]]). W drodze powrotnej Outis broni Dantego przed Vergiliusem, a Gregor zawiesza przy szybie Mephistophelesa maskę przeciwgazową jako „pamiątkę po dwóch osobach” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+[[wojna-sie-skonczyla|Po wojnie]] Gregor nadal widzi siebie w pozie bohatera. Na polu bitwy Tomah prosi o ratunek i znika. Dłoń z nieba ściga oddział, a gdy Gregor postanawia [[ratujcie-mnie|przestać uciekać]], chwyta wszystkich. Przed izolatką [[zloty-jablko|Złote Jabłko]] połyka Yuri [[jednym-kosem|jednym kęsem]]. Gregor nie ścina postaci o jej twarzy. Wraca obraz ręki, która zatrzymała się przed gardłem cywilki i odrosła po odcięciu. Ktoś inny zadaje cios, z ust odciętej głowy wypada Gałąź. Zabiera ją [[hermann|Hermann]], której towarzyszą [[gubo|Gubo]] i [[jia-huan|Jia Huan]] ([[prezent-dla-syna|Prezent dla syna]]). Przy szybie autobusu Gregor wiesza maskę jako [[pamiatka-po-dwoch-osobach|pamiątkę po dwóch osobach]].
 }}
 
 ## Przeciwnicy
@@ -86,7 +123,7 @@ Filia D-02 prowadzi przez trzy piętra podziemi, podzielone na kolejne sektory. 
 }}
 
 {{opracowanie
-Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest Anomalia, która zabiła Ayę — [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]].
+Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]]. To z nim Grzesznicy walczą zaraz po śmierci Ayi. Nikt nie rozpoznaje go po samej macce.
 }}
 
 {{opracowanie
@@ -134,9 +171,9 @@ Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadn
 }}
 
 {{opracowanie
-Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Rzucono mnie w burzliwe dni” odpowiada wyprawie, na którą Vergilius wysyła Grzeszników razem z Fikserami ([[kim-jest-vergilius|Kim jest Vergilius?]]). „Muszę ruszać krokiem naprzód” brzmi jak odpowiedź Gregora na pytanie, jak uciekać przed dłonią z nieba: „może odpowiedzią jest przestać się opierać” ([[ratujcie-mnie|Ratujcie mnie]]). „Te minione czasy, które cisnęły mi gardło” wraca do jego wspomnień z pola bitwy i plakatu, na którym „Wojna się skończyła” ([[wojna-sie-skonczyla|Wojna się skończyła]]). „Z tym, co mi teraz czasu zostało” pada w świecie, w którym Dante cofa czas, żeby wskrzesić Grzeszników ([[cofanie-zegara|Cofanie zegara]]).
+„Wszystko dobrze, bo mogę żyć dalej”. W [[trzeba-dalej-zyc|trującym gazie]] Gregor mówił Yuri, że trzeba dalej żyć. Teraz sam wraca do autobusu, a przy szybie kołysze się jej maska. Jak trudno przy tym widoku powtórzyć ostatnie dwa słowa pieśni.
 }}
 
-{{model pewnosc=45 pytanie="Czy piosenka mówi głosem Grzeszników?"
-Śpiewający mówi o starych dniach, o tym, że „cisnęły mi gardło”, i o konieczności patrzenia naprzód: „Muszę ruszać krokiem naprzód / Płonąc, aż we mnie nic nie zostanie”. Pasuje to do kogoś, kto przeszedł przez wojnę i koszmar, jak Grzesznicy w Canto I. Tekst jest jednak w liczbie pojedynczej, a żadna postać nie śpiewa go w scenie. Opowieść nie wskazuje śpiewającego.
+{{opracowanie
+Te same słowa o minionych czasach i kroku naprzód wrócą [[filia-j-03|po wyjściu z lodowego zamku]]. Tam nie będzie przy nich wspomnienia wojny. Będzie Rodia, która jeszcze nie chce się ogrzać.
 }}

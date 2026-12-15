@@ -4,7 +4,7 @@ slug: droga-do-calw
 tytul: Droga do Calw
 epizod: gniazdo-k-corp
 numer_sceny: "3-10b"
-kolejnosc: 78
+kolejnosc: 79
 streszczenie: "Pod bramami Calw drogę zastępują Inkwizytorzy Nagel und Hammer, zakutych w pancerze ludzi z N Corp. Gregor udaje turystę z wycieczkowego autobusu, ale Inkwizytor wskazuje Dantego i żąda jego głowy jako dowodu czystości — a gdy Heathcliff odmawia, uznaje wszystkich za heretyków i zarządza atak."
 zapis: rozgrywka/zapisy/2026-12-08-137-canto-iii-unikajacy-etap-3-10.md
 postacie: [dante, vergilius, gregor, outis, ishmael, faust, rodion, heathcliff]
