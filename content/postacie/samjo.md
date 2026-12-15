@@ -44,6 +44,10 @@ Zapewnia [[dongrang|dyrektora Dongranga]], że osobiście sprawdził wynik zlece
 [[ampulki-regeneracyjne|Broni hodowli]] w pracowni ulepszania: „Kury z natury nie latają, a ta technika zapewnia obecnie licznym obywatelom jakościowy dobrobyt” — po czym ostrzega przed wejściem do pracowni: „Czy na pewno dobrym pomysłem jest iść tam teraz?” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
 }}
 
+{{opracowanie
+[[organizacja-terrorystyczna|Podczas napadu Sojuszu na laboratorium]] nazywa napastników „organizacją terrorystyczną”, rozdaje ampułki regeneracyjne bez „próby zgodności krzyżowej” i osobiście wstrzykuje jedną [[dongrang|Dongrangowi]]. Tłumaczy też, że pociski HP przywracają „przebite narządy czy złamane kości… w kilka sekund”, więc ochrona K Corp. „są nieśmiertelni” — o ile ampułka zdąży przed „złotą godziną”. Wspomina pierwszy zamach „w holu”, gdzie siedział „schowany pod biurkiem” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

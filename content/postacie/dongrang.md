@@ -44,6 +44,10 @@ W Canto IV okazuje się zleceniodawcą Limbus Company. Lubi żartować („Gdyby
 [[ampulki-regeneracyjne|Pokazuje pracownię ulepszania]], gdzie produkuje się „pociski HP” i gdzie „kury bez końca odcina się skrzydła i nogi” — „moglibyśmy jeść dobre mięso bez końca”. Gdy [[yi-sang|Yi Sang]] patrzy na niego „tak uporczywie”, jak tylko przy rzeczach „bardzo ważnych”, Dongrang odpowiada: „Hodowla…” i zaprasza dalej do pracowni, gdzie istoty „walczyły nawet z ochroną K Corp. wyposażoną w nasze ampułki regeneracyjne i nie mają ani zadrapania” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
 }}
 
+{{opracowanie
+[[organizacja-terrorystyczna|Gdy do pracowni wtargnęli członkowie Sojuszu Wyzwolenia Techniki]], przyznaje, że to „ci terroryści, którzy zajęli filię L Corp.” — „O wilku mowa, a wilk… auuu”. Leży wtedy ze skręconą lewą nogą, którą leczy mu [[samjo|Samjo]] ampułką regeneracyjną. Wspomina też pierwszy zamach: „przy pierwszym zamachu wszyscy biegali w kółko”, bo nie było jeszcze komunikatów o wybuchu. Odpowiada robotom wroga własnym „dronem podającym ampułki regeneracyjne” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -5,7 +5,7 @@ tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
 stan: w-toku
 postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna]
 epizody: [kurczaki-w-gniezdzie, klient-i-galaz]
 rozdzialy: [intervallo-i-hell-s-chicken, canto-iv-niezmienny]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
@@ -70,4 +70,14 @@ W Canto IV w [[pracownia-ulepszania-k-corp|pracowni ulepszania]] [[dongrang|Dong
 
 {{model pewnosc=80 pytanie="Czy kury w pracowni K Corp. są świadome, co się z nimi robi?"
 Yi Sang mówi wprost: „do końca życia nie dowiedzą się, że umieją latać”. Skrzydła odcina się im bez końca, a one „nie szarpią się, jakby nie czuły bólu” — co może wynikać z ulepszenia pociskami HP albo z samej natury hodowli. Nie widzieliśmy, czy kury próbują uciekać.
+}}
+
+## Czy Sojusz broni kur?
+
+{{opracowanie
+W etapie 4-10 [[sinclair|Sinclair]] pyta wprost: „Chodzi chyba… o zwierzęta w tej pracowni?” — jakby napastnicy byli obrońcami zwierząt. Odpowiedź członka Sojuszu Wyzwolenia Techniki brzmi, że „staroświecka moda dawno minęła” i że nie składają maszyn „po to, żeby jeść kurczaki szczęśliwie wychowane i zdrowo usmażone” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+}}
+
+{{model pewnosc=70 pytanie="Czy Sojusz Wyzwolenia Techniki atakuje K Corp. właśnie przez hodowlę kur?"
+Sinclair tak sądzi, ale członek Sojuszu temu zaprzecza. Atak na pracownię w filii L Corp. i na laboratorium K Corp. łączy się z [[polujacy-na-zlote-galezie|polowaniem na Złote Gałęzie]] (umowa o odbicie pracowni), nie z losem kur — choć obie strony rozmawiają w pracowni, gdzie kury bez końca tracią skrzydła i nogi. Czyjego interesu Sojusz naprawdę broni, rozegrane sceny nie rozstrzygają.
 }}

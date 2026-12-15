@@ -1,3 +1,7 @@
+## 2026-12-15 — Sojusz Wyzwolenia Techniki atakuje laboratorium
+
+[[organizacja-terrorystyczna|Do pracowni Dongranga]] wpadają członkowie Sojuszu Wyzwolenia Techniki z [[prymitywny-robot-z-pila-tarczowa|robotami z piłą]] i [[prymitywny-robot-z-kula-burzaca|kulą burzącą]] — to ci sami, którzy zajęli pracownię w filii L Corp. [[sinclair|Sinclair]] pyta, czy bronią zwierząt; odpowiedź: „staroświecka moda dawno minęła”. W etapie 4-11 przeciwnikiem jest [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — uczennica, która ścięła mistrza: „Jeśli coś stoi na drodze, po prostu to zetnę”.
+
 ## 2026-12-15 — Zleceniodawca z wysokiego budynku
 
 [[zleceniodawca|Samjo]] prowadzi Grzeszników do [[dongrang|Dongranga]], który w cztery oczy prosi [[dante|Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela”. [[puste-biurka|W pracowni laboratorium]] zespół Dongranga stracił ludzi w zamachu, a [[umowa-z-k-corp|Samjo zawiera umowę]] o odbicie pracowni — za Złotą Gałąź i przy świadku z biura kontraktowego. W [[ampulki-regeneracyjne|pracowni ulepszania]] [[yi-sang|Yi Sang]] patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”.

@@ -154,3 +154,13 @@ Po etapach 4-4 i 4-5 Grzesznicy trafiają do wysokiego budynku [[laboratorium-k-
 {{opracowanie
 W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang pokazuje, do czego służą pociski HP: „kury bez końca odcina się skrzydła i nogi”, żeby móc „jeść dobre mięso bez końca” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[pociski-hp|Pociski HP]]).
 }}
+
+## Atak na laboratorium
+
+{{opracowanie
+W etapie 4-10 do [[laboratorium-k-corp|laboratorium]] wtargnęli członkowie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] — ta sama grupa, która zajęła pracownię działu żywnościowego w filii L Corp. Komunikat nakazuje schronienie pod biurkami i „aktywowanie posiadanych ampułek regeneracyjnych”, obiecując ochronę „w ciągu 18 sekund” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[puste-biurka|Puste biurka]]).
+}}
+
+{{opracowanie
+Ochrona przybywa zbyt późno: jeden z ochroniarzy pada z przebitymi narządami, a mimo ampułek ginie. [[samjo|Samjo]] tłumaczy, że pociski HP przywracają rany „w kilka sekund”, więc ochrona „są nieśmiertelni” — o ile dron podający ampułki nie strací głowy przed „złotą godziną”. [[meursault|Meursault]] uogólnia: „Jeśli w kilka sekund wszystko wraca do normy, każda ocena staje się sprawą drugorzędną.” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
+}}
