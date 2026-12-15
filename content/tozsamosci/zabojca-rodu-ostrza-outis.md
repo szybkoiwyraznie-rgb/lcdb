@@ -1,7 +1,7 @@
 ---
 typ: tozsamosc
 slug: zabojca-rodu-ostrza-outis
-tytul: "00 Zabójca Rodu Ostrza"
+tytul: Zabójca Rodu Ostrza
 grzesznik: outis
 frakcje: [rod-ostrza]
 kolejnosc: 36
