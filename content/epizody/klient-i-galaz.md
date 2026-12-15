@@ -70,9 +70,9 @@ Kiedy znikają drony, zostaje jeden [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawi
 }}
 
 {{opracowanie
-W etapie 4-10 pierwsze starcie prowadzą [[prymitywny-robot-z-pila-tarczowa|dwa prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|trzy roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. W etapie 4-11 (bez fabuły) znów dwa roboty z piłą i trzy z kulą, a przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+Napad na pracownię prowadzą [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. W kolejnej odsłonie (etap 4-11, bez fabuły) przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
 }}
 
 {{opracowanie
-W etapach 4-12 i 4-13 walka idzie przeciw [[ukonczony-robot-z-pila-tarczowa|ukończonym robotom z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończonym z kulą burzącą]] obok prymitywnych. W etapie 4-14 (bez fabuły) drugie starcie domyka [[solidny-robot-zlozony|solidny robot złożony]], a przeciwnikiem jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W kolejnych atakach na K Corp. (etapy 4-12 i 4-13) Sojusz wystawia [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończone z kulą burzącą]] obok prymitywnych. W ostatniej odsłonie (etap 4-14, bez fabuły) dołącza do nich [[solidny-robot-zlozony|solidny robot złożony]], a przeciwnikiem jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}

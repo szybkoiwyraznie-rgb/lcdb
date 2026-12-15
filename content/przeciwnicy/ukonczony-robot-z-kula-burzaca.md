@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: ukonczony-robot-z-kula-burzaca
 tytul: Ukończony robot z kulą burzącą
-streszczenie: "Ulepszona wersja prymitywnego robota z kulą burzącą, z „UWAGA, UWAGA: Chwiejność” i trybem obronnym. Pojawia się w etapie 4-13."
+streszczenie: "Ulepszona wersja prymitywnego robota Sojuszu Wyzwolenia Techniki z kulą burzącą. Pojawia się podczas ataków na pracownię K Corp."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Ukończony” wariant [[prymitywny-robot-z-kula-burzaca|prymitywnego robota z kulą burzącą]] — znacznie wytrzymalszy, ze zdolnością stałą Uszkodzona funkcja wstrząsów (po Przełamaniu mniej Drżenia). Mechaniczny umysł, chwiejność, kruchość na Rozerwanie.
+„Ukończony” robot Sojuszu Wyzwolenia Techniki — dopracowana wersja [[prymitywny-robot-z-kula-burzaca|prymitywnego robota z kulą burzącą]], wciąż uzbrojona w kulę. Mechaniczny, nieustępliwy: ostrzega „UWAGA, UWAGA”, gdy tylko zachwieje się pod ciosem ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Ciosy
 
 {{opracowanie
-Ładowanie… Ognia, Przygniatam., UWAGA, UWAGA: Chwiejność i Tryb obronny — każdy cios dwukrotnie.
+Ataki robota to Ładowanie… Ognia, Przygniatam., UWAGA, UWAGA: Chwiejność oraz Tryb obronny.
 }}
 
 ## Starcia
@@ -27,11 +27,11 @@ utworzono: 2026-12-15
 ### Canto IV
 
 {{opracowanie
-W etapie 4-13 pierwsze starcie to dwa ukończone roboty z kulą obok prymitywnych (piła ×1, kula ×2); ukończony z kulą pojawia się w tej części osiem razy ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Podczas ataku na pracownię K Corp. (etap 4-13) występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Ukończony robot z kulą burzącą” — nazwa pada w zestawieniu starć etapu 4-13 ([[ampulki-rozpadu|Ampułki rozpadu]]).
+„Ukończony robot z kulą burzącą” — tak bohaterowie określają jednego z napastników podczas ataku na K Corp. ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}

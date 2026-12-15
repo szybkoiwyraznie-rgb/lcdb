@@ -19,7 +19,7 @@ Tożsamość Zabójca Rodu Ostrza należy do [[rod-ostrza|Rodu Ostrza]] — synd
 }}
 
 {{opracowanie
-Postać wyprowadza trzy ciosy ostrzem: Dobycie miecza (trzy szybkie pchnięcia), Akupunktura (przebicie) i Nurkujący cios (cięcie, mocniejsze przeciw mocno osłabionemu celowi). Zasłona to Unik. Dwie zdolności działają same: Opanowanie wzmacnia obrażenia przeciw rannym, a Dobijanie dla pewności wspiera sojusznika, który dobija osłabionych wrogów. Odporna na Cięcie, zabójczo podatna na Przebicie, zwykła wobec Uderzenia; trzy progi Przełamania.
+Postać wyprowadza trzy ciosy ostrzem: Dobycie miecza (trzy szybkie pchnięcia), Akupunktura (przebicie) i Nurkujący cios (cięcie). Zasłona to Unik. Towarzyszą jej jeszcze zdolności Opanowanie — wzmacniające przeciw rannym — oraz Dobijanie dla pewności, wspierające sojusznika dobijającego osłabionych wrogów.
 }}
 
 ## Słowa

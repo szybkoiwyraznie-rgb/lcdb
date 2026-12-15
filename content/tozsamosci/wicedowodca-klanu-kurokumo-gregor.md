@@ -15,11 +15,11 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Tożsamość Wicedowódca Klanu Kurokumo należy do [[klan-kurokumo|Klanu Kurokumo]] — tagi: Syndykat, Klan Kurokumo; słowo kluczowe: Krwawienie; grzech wyróżniony: Żądza. W etapie 4-14 Canto IV walczy z nią cała załoga ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Tożsamość Wicedowódca Klanu Kurokumo należy do [[klan-kurokumo|Klanu Kurokumo]] — syndykatu, którego wicedowódcą jest [[gregor|Gregor]]. W etapie 4-14 Canto IV walczy z nią cała załoga ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 {{opracowanie
-Trzy ciosy: Cięcie chmur (×3), Czarna chmura (×2) i Rozłupanie czarnej chmury (×1); obrona to Garda. Dwie zdolności działające same: Kokuuntō (bojowa) i Styl miecza Kurokumo (wsparcia, dwukrotnie). Zwykła odporność na Cięcie, odporna na Przebicie, zabójczo podatna na Uderzenie; trzy progi Przełamania.
+Włada mieczem po kurokumowsku: Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury, a w obronie staje Garda. Towarzyszą temu jeszcze Kokuuntō oraz Styl miecza Kurokumo — bo jak mówi historia, w Syndykacie „przydatna rzecz ta gorzała”.
 }}
 
 ## Słowa

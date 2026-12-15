@@ -13,18 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Prymitywny” robot napastników — słaby wróg, który panikuje przez Przytłoczenie. Odporny na Cięcie, dwukrotnie mocniej oberwie od Uderzenia, a Szaleństwo i Trwoga są dla niego zabójcze.
+„Prymitywny” robot napastników Sojuszu Wyzwolenia Techniki — prosty, mechaniczny, uzbrojony w piłę tarczową. Nie zna strachu ani litości: naciera i tnie wszystko, co stanie mu na drodze ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Ciosy
 
 {{opracowanie
-Dwie umiejętności, obie Cięciem: „Kroję.” (Obżarstwo, moc 5 +2, 2 monety) i „Strugam.” (Zazdrość, moc 6 +2, 2 monety) — każda ×2.
-}}
-
-
-{{opracowanie
-„Mechaniczny umysł” — Poczytalność ustalona na 0, więc nie wpada w panikę. „Uwaga: chwiejność” — próg Przełamania rośnie o 50% bardziej pod Tremor Burst. „Uwaga: kruche” — +30% obrażeń od Rozerwania.
+Ataki robota to Kroję. i Strugam. — oba wymierzone piłą tarczową.
 }}
 
 ## Starcia
@@ -32,11 +27,11 @@ Dwie umiejętności, obie Cięciem: „Kroję.” (Obżarstwo, moc 5 +2, 2 monet
 ### Canto IV
 
 {{opracowanie
-W etapie 4-10 pierwsze starcie to dwa roboty z piłą obok trzech z kulą burzącą; w dalszych starciach tej części pojawia się siedemnaście razy. W etapie 4-11 znów dwa z piłą i trzy z kulą ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]). W etapach 4-12, 4-13 i 4-14 występuje obok [[ukonczony-robot-z-pila-tarczowa|ukończonych robotów]] i [[ukonczony-robot-z-kula-burzaca|ukończonych z kulą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Podczas napadów na pracownię K Corp. występuje obok [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]]; w kolejnych atakach Sojuszu (etapy 4-12–4-14) także obok [[ukonczony-robot-z-pila-tarczowa|ukończonych robotów z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończonych z kulą]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Prymitywny robot z piłą tarczową” — nazwa pada w zestawieniu starć etapów 4-10 i 4-11. W rozegranej scenie członkowie Sojuszu określają tylko efekt: „Wykrwawienie w ciągu 5 sekund…” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+„Prymitywny robot z piłą tarczową” — tak bohaterowie określają jednego z napastników; w rozegranej scenie członkowie Sojuszu podają tylko efekt jego ataku: „Wykrwawienie w ciągu 5 sekund…” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
 }}

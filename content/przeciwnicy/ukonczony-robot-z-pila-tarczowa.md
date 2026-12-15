@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: ukonczony-robot-z-pila-tarczowa
 tytul: Ukończony robot z piłą tarczową
-streszczenie: "Ulepszona wersja prymitywnego robota Sojuszu Wyzwolenia Techniki, z trybem obronnym. Pojawia się w etapie 4-12."
+streszczenie: "Ulepszona wersja prymitywnego robota Sojuszu Wyzwolenia Techniki, uzbrojona w piłę tarczową. Pojawia się podczas ataków na pracownię K Corp."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Ukończony” wariant [[prymitywny-robot-z-pila-tarczowa|prymitywnego robota z piłą tarczową]] — wytrzymalszy (odporniejszy na Cięcie), z dodatkową zdolnością stałą Uszkodzona funkcja rozrywania (po Przełamaniu nakłada mniej Rozerwania). Mechaniczny umysł, chwiejność pod Tremor Burst, kruchość na Rozerwanie.
+„Ukończony” robot Sojuszu Wyzwolenia Techniki — dopracowana wersja [[prymitywny-robot-z-pila-tarczowa|prymitywnego robota z piłą tarczową]], wciąż uzbrojona w piłę. Mechaniczny, uporczywy: gdy tylko wykryje słaby punkt, atakuje z całej siły ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Ciosy
 
 {{opracowanie
-Kroję., Strugam., Piła… Opuszczam. i Tryb obronny — każdy cios występuje dwukrotnie.
+Ataki robota to Kroję., Strugam., Piła… Opuszczam. oraz Tryb obronny.
 }}
 
 ## Starcia
@@ -27,11 +27,11 @@ Kroję., Strugam., Piła… Opuszczam. i Tryb obronny — każdy cios występuje
 ### Canto IV
 
 {{opracowanie
-W etapie 4-12 pierwsze starcie to dwa ukończone roboty z piłą obok prymitywnych (piła ×2, kula ×1); ukończony z piłą pojawia się w tej części osiem razy ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Podczas ataku na pracownię K Corp. (etap 4-12) występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Ukończony robot z piłą tarczową” — nazwa pada w zestawieniu starć etapu 4-12, obok wersji prymitywnej ([[ampulki-rozpadu|Ampułki rozpadu]]).
+„Ukończony robot z piłą tarczową” — tak bohaterowie określają jednego z napastników podczas ataku na K Corp., obok wersji prymitywnej ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
