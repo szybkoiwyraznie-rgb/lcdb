@@ -36,3 +36,9 @@ Dopiero po pierwszej piątce [[rosolek-a-k-a-bongi|rosołków]] pojawia się Tat
 {{opracowanie
 Na końcu [[za-chrupiacym-zapachem|lochu]] towarzyszą mu trzy rosołki, a w odwodzie czekają cztery. Na trudniejszej drodze zastępuje go [[ostry-tata-bongi|Ostry Tata Bongi]].
 }}
+
+## Nazwa
+
+{{opracowanie
+„Tata Bongi” pada tylko w zestawieniach starć w [[za-chrupiacym-zapachem|lochu Za chrupiącym zapachem]] — w rozegranych scenach nikt tak go nie nazywa, a samo „tata” nie zostało wyjaśnione. Imię Bongi dzieli z [[rosolek-a-k-a-bongi|rosołkami]] i [[maskotka-bongi|maskotką]] tego samego gospodarza.
+}}
