@@ -8,9 +8,9 @@ czas_akcji: "984-05"
 numer: 7
 status: w-toku
 epizody: [klient-i-galaz]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp]
-watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis]
+watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
 ---
@@ -31,4 +31,8 @@ Kiedy udaje się usunąć drony, [[dante|Dante]] rozpoznaje Anomalię z [[lochy-
 
 {{opracowanie
 Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [[niewygodne-pytania|Vergilius przyznaje]], że firmie brakuje wiedzy o Anomaliach. Dopiero zawód Don Quixote naprowadza go na pytanie, dlaczego wśród tylu gapiów [[strona-czterdziesta-druga|zabrakło Siegfrieda]].
+}}
+
+{{opracowanie
+Klientem okazuje się [[dongrang|Dongrang]] z [[laboratorium-k-corp|laboratorium K Corp.]] — [[zleceniodawca|w cztery oczy prosi Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela” wśród Grzeszników. [[rekrutacja|W holu]] pojawia się Shrenne, a [[puste-biurka|w pracowni]] zespół Dongranga okazuje się ofiarą zamachu. [[umowa-z-k-corp|Samjo oferuje]] odbicie zajętej pracowni w zamian za Złotą Gałąź. [[ampulki-regeneracyjne|W pracowni ulepszania]] Yi Sang patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”.
 }}

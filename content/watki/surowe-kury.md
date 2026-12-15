@@ -3,11 +3,11 @@ typ: watek
 slug: surowe-kury
 tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
-stan: zamkniety
+stan: w-toku
 postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo]
-epizody: [kurczaki-w-gniezdzie]
-rozdzialy: [intervallo-i-hell-s-chicken]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne]
+epizody: [kurczaki-w-gniezdzie, klient-i-galaz]
+rozdzialy: [intervallo-i-hell-s-chicken, canto-iv-niezmienny]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
 pojecia: [znieksztalcenie, zegarowa-glowa, zlote-galezie, spalarka-pojec, maskotka-bongi, osobliwosc]
 interpretacje:
@@ -56,4 +56,18 @@ Po [[dwie-wskazowki|daniu Meursaulta]] gospodarz znów odmawia, ale tym razem ku
 
 {{opracowanie
 [[oranze-zamiast-kartofli|Stado ruszało na rozkaz gospodarza]]. O tym, co doprowadziło go do rozpaczy, mówi teraz także [[raport-samjo|Samjo]]. Przepis ukradł i zniszczył właściciel sąsiedniego lokalu. Kiedy kucharz przypomina sobie, [[kupony-na-pizze|dla kogo chciał gotować]], odzyskuje dawną postać. Samjo osobiście potwierdza rozwiązanie Zniekształcenia. Nadal nie widzieliśmy, czy rozkazy działały tak samo na ochroniarzy.
+}}
+
+## Hodowla bez skrzydeł
+
+{{opracowanie
+W Canto IV w [[pracownia-ulepszania-k-corp|pracowni ulepszania]] [[dongrang|Dongranga]] widać „kury, którym bez końca odcina się skrzydła i nogi. Nawet się nie szarpią, jakby nie czuły bólu.” Dzięki pociskom HP „ucięcie” trwa tylko chwilę, więc mięso „bez końca” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[pociski-hp|Pociski HP]]).
+}}
+
+{{opracowanie
+[[yi-sang|Yi Sang]] nazywa to „zwykłą hodowlą”: „One do końca życia nie dowiedzą się, że umieją latać.” [[samjo|Samjo]] oponuje dobrobytem obywateli, [[rodion|Rodion]] przyznaje, że gdyby technika trafiła do Zaułków, ona i jej przyjaciele „nie musieliby grzebać po śmietnikach” — a [[sinclair|Sinclair]] ma od tego mdłości. To samo napięcie, które w Intervallo I kazało kurczakom rzucać się na ludzi: jedzenie kosztem istoty, która o niczym nie wie ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy kury w pracowni K Corp. są świadome, co się z nimi robi?"
+Yi Sang mówi wprost: „do końca życia nie dowiedzą się, że umieją latać”. Skrzydła odcina się im bez końca, a one „nie szarpią się, jakby nie czuły bólu” — co może wynikać z ulepszenia pociskami HP albo z samej natury hodowli. Nie widzieliśmy, czy kury próbują uciekać.
 }}

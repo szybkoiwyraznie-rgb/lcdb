@@ -7,12 +7,12 @@ kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
 etapy_bez_fabuly: ["4-4", "4-5"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel]
-miejsca: [mephistopheles, spustoszone-ulice-k-corp]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp]
-watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie]
-pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
+miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis]
+watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
+pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
 ---
@@ -33,6 +33,18 @@ Po walce z dronami [[niebieskawa-ciecz|Sinclair dostrzega niebieskawą ciecz]]. 
 
 {{opracowanie
 [[koniec-petli|Po poskromieniu Anomalii]] załoga wraca do autobusu. [[niewygodne-pytania|Vergilius]] nie potrafi wyjaśnić, co zaszło na ulicy. Dziwi go za to [[strona-czterdziesta-druga|nieobecność Siegfrieda]].
+}}
+
+{{opracowanie
+[[zleceniodawca|Samjo prowadzi ich do dyrektora Dongranga]], a w cztery oczy Dongrang prosi Dantego o udawanie, że nie zna jednego z jego pracowników — „dawnego przyjaciela”.
+}}
+
+{{opracowanie
+[[rekrutacja|W laboratorium]] pojawia się [[shrenne|Shrenne]], a [[puste-biurka|w pracowni]] okazuje się, że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo zawiera umowę]]: odbicie pracowni w zamian za Złotą Gałąź, przy świadku z biura kontraktowego.
+}}
+
+{{opracowanie
+[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang nazywa to „zwykłą hodowlą”, a scena urywa się na zapowiedź walki.
 }}
 
 ## Przeciwnicy

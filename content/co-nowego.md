@@ -1,3 +1,7 @@
+## 2026-12-15 — Zleceniodawca z wysokiego budynku
+
+[[zleceniodawca|Samjo]] prowadzi Grzeszników do [[dongrang|Dongranga]], który w cztery oczy prosi [[dante|Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela”. [[puste-biurka|W pracowni laboratorium]] zespół Dongranga stracił ludzi w zamachu, a [[umowa-z-k-corp|Samjo zawiera umowę]] o odbicie pracowni — za Złotą Gałąź i przy świadku z biura kontraktowego. W [[ampulki-regeneracyjne|pracowni ulepszania]] [[yi-sang|Yi Sang]] patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”.
+
 ## 2026-12-15 — Miłosierne jak sam bodhisattwa
 
 Nazwa [[bodhisattwa-chicken|smażalni]] i słowa [[samjo|Samjo]] prowadzą do [[bodhisattwa|bodhisattwy]] — istoty, która z współczucia odkłada własne wyzwolenie dla dobra wszystkich. Jednocześnie [[gregor|Gregor]] widzi w napastnikach kury, które „z żalem w sercu wylazły z samego piekła” — obraz piekła znany z [[obraz-piekla|opowiadania Akutagawy]]. Stado samo nazywa się rosołkami, a Bongi to imię [[maskotka-bongi|maskotki]] kucharza z sąsiedniego baru.

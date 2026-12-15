@@ -140,3 +140,17 @@ Na [[dron-filmujacy-k-corp|dronach]] widać znak K Corp. [[niebieskawa-ciecz|Rod
 {{opracowanie
 Według [[vergilius|Vergiliusa]] Skrzydło zwykle wysyła [[siegfried|Siegfrieda]] tam, gdzie ma widownię. Na [[spustoszone-ulice-k-corp|ulicach Gniazda]] widownia już była. [[strona-czterdziesta-druga|Dante podejrzewa]], że tym razem firmie nie zależało na rozgłosie.
 }}
+
+## Laboratorium i umowa z Limbus Company
+
+{{opracowanie
+Po etapach 4-4 i 4-5 Grzesznicy trafiają do wysokiego budynku [[laboratorium-k-corp|laboratorium]] działu żywnościowego, gdzie zleceniodawcą jest dyrektor [[dongrang|Dongrang]]. Jego zespół prowadził badania w [[filie-l-corp|filii L Corp.]], aż do zbrojnego ataku terrorystycznego, w którym zginęli jego ludzie ([[zleceniodawca|Zleceniodawca]]; [[puste-biurka|Puste biurka]]; [[filie-l-corp|Filie L Corp.]]).
+}}
+
+{{opracowanie
+[[samjo|Samjo]] zawiera z Limbus Company umowę: odbicie przejętej pracowni w zamian za prawo własności do Złotej Gałęzi, podpisane w obecności świadka z biura kontraktowego 1. stopnia. [[hong-lu|Hong Lu]] liczy na to, że przez jakiś czas Grzesznicy „nie będą musieli walczyć z ludźmi K Corp.” ([[umowa-z-k-corp|Umowa z K Corp.]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{opracowanie
+W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang pokazuje, do czego służą pociski HP: „kury bez końca odcina się skrzydła i nogi”, żeby móc „jeść dobre mięso bez końca” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[pociski-hp|Pociski HP]]).
+}}
