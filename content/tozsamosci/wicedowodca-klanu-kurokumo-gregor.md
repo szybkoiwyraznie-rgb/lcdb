@@ -4,7 +4,7 @@ slug: wicedowodca-klanu-kurokumo-gregor
 tytul: Wicedowódca Klanu Kurokumo
 grzesznik: gregor
 frakcje: [klan-kurokumo]
-kolejnosc: 37
+kolejnosc: 4
 przypisanie: "Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]"
 zapis: rozgrywka/zapisy/2026-12-15-241-wicedowodca-klanu-kurokumo-gregor-tozsamosc.md
 streszczenie: "Gregor ostrzega ludzi Klanu przed szermierzem w słomianym kapeluszu. Sam zamierza się z nim zmierzyć."

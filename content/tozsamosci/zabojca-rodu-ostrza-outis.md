@@ -4,7 +4,7 @@ slug: zabojca-rodu-ostrza-outis
 tytul: Zabójca Rodu Ostrza
 grzesznik: outis
 frakcje: [rod-ostrza]
-kolejnosc: 36
+kolejnosc: 4
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-15-238-zabojca-rodu-ostrza-outis-tozsamosc.md
 streszczenie: "Outis powtarza nauki mistrza, którego sama zabiła. Teraz mówi do własnego ostrza."

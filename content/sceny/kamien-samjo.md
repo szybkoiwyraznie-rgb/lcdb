@@ -124,11 +124,11 @@ Gdy kurza głowa jest już tuż przed nimi, [[gregor|Gregor]] szuka winnego wśr
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-W buddyzmie mahajany drogę [[bodhisattwa|bodhisattwy]] wyznacza współczucie dla wszystkich istot. {{zrodlo tytul="Bodhisattva — Encyclopaedia Britannica" adres="https://www.britannica.com/topic/bodhisattva" data="2026-12-15"}}
+Mańdźuśri nazywa wielkie współczucie początkiem postępowania [[bodhisattwa|bodhisattwy]]. {{zrodlo tytul="84000: Translating the Words of the Buddha — Toh 109, UT22084-049-004-57" adres="https://github.com/84000/data-translation-memory/blob/0c89d8ef4998e2a4cacb7d675a9d5bbba2a22b22/toh109-v4.tmx#L577-L605" data="2026-12-16"}}
 }}
 
-{{model pewnosc=70 pytanie="Komu przysługuje miłosierdzie w Bodhisattwa Chicken?"
-Samjo mierzy miłosierdzie wielkością porcji. Gregor odwraca tę perspektywę, kiedy wyobraża sobie żal kur z piekła. Zaraz jednak żartuje, że mogło je rozgniewać niedojedzone skrzydełko Sinclaira.
+{{opracowanie
+[[samjo|Samjo]] zachwala smak i wielkość porcji w [[bodhisattwa-chicken|Bodhisattwa Chicken]]. Gdy [[gregor|Gregor]] zaczyna mówić o żalu kur, pytanie o [[bodhisattwa|miłosierdzie]] nabiera innego znaczenia.
 }}
 
 {{opracowanie
