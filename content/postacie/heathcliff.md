@@ -268,6 +268,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[gwar-w-drodze|W drodze do filii]] domaga się od Niko wyjaśnień, co złego widzi w automatach. W środku nie czeka, aż Dongrang skończy objaśniać zagrożenie. [[glos-ze-zlomu|Kopniakiem odpycha Gregora]] od maszyny.
 }}
 
+{{opracowanie
+[[najlepszy-pracownik|Wzywa Ran do poddania się]]. Po wybuchu sam jest poharatany, ale najpierw wskazuje [[skad-bierze-sie-czas|Don Quixote]] i dopiero potem mówi Dantemu o swoim bólu.
+}}
+
 ## Relacje
 
 {{opracowanie

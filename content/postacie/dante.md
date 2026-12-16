@@ -337,6 +337,10 @@ Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec 
 Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [[wiek-czlowieka|W filii]] Kierownik wciąż próbuje zadawać pytania. Kiedy dyrektor wreszcie prosi o ciszę, Dante życzy sobie, żeby sam dał przykład.
 }}
 
+{{opracowanie
+[[skad-bierze-sie-czas|Po wybuchu]] próbuje spojrzeć na własną zdolność oczami Dongranga. Musiałby przy tym pominąć siebie. Po raz pierwszy w tej rozmowie kwestionuje, czy ceną jest tylko jego ból. Pyta, skąd bierze się czas.
+}}
+
 ## Relacje
 
 {{opracowanie

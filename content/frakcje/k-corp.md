@@ -168,3 +168,9 @@ Na próbę odwrotu drony odpowiadają ampułką rozpadu. Samjo przyznaje, że ni
 {{opracowanie
 Po walce z maszynami [[yi-sang|Yi Sang]] pyta o wsparcie Skrzydła. Dongrang tłumaczy jego brak chęcią ukrycia zamachu w sercu Gniazda. To [[shrenne|Shrenne]] sprowadza [[odzyskanie|Fikserów współpracujących z jej zespołem]].
 }}
+
+## Sala trofeów
+
+{{opracowanie
+[[glos-z-nagrania|Samjo pamięta z sali trofeów]] nazwisko dawnej badaczki, którą firma wyróżniła tak jak Dongranga. Teraz [[ran|Ran]] stoi po stronie Sojuszu. Dyrektor słyszał, że chciała poznać granice techniki K Corp.
+}}

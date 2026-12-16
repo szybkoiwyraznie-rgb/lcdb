@@ -137,7 +137,7 @@ Drugi zapisek mówi, czym E.G.O Grzeszników różni się od tamtego: „przyswa
 ## E.G.O Grzeszników
 
 {{opracowanie
-W objaśnieniach towarzyszących starciu w Etapie 1-8 E.G.O pojawia się jako coś, co należy do samych Grzeszników: to ich „unikalne umiejętności”, z których mogą korzystać „niezależnie od Tożsamości” ([[tozsamosci|Tożsamości]]). E.G.O nie jest więc cudzym wcieleniem, jak Tożsamość, lecz czymś własnym każdego Grzesznika. Pierwsze E.G.O, które ma nazwę, należy do [[heathcliff|Heathcliffa]] i nazywa się Worek na Zwłoki.
+Grzesznicy mogą korzystać z E.G.O niezależnie od przybranej [[tozsamosci|Tożsamości]]. Do [[heathcliff|Heathcliffa]] należy [[worek-na-zwloki|Worek na Zwłoki]]. U [[yi-sang|Yi Sanga]] obok [[z-lotu-wrony|Z Lotu Wrony]] pojawia się [[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]]. Przy przebudzeniu Yi Sang wybiera, co spalić. W Erozji zapowiada, że w popiół obróci się wszystko.
 }}
 
 {{opracowanie

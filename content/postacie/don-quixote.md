@@ -229,6 +229,10 @@ Od chwili, gdy dowiaduje się o kliencie, widzi już przed sobą sławę Fikserk
 Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na granicy]] zapamiętała, że mają się zobaczyć, kiedy sama zostanie wspaniałą Fikserką. Gdy słyszy, że bohater lubi publiczność, w jego obronie przywołuje [[strona-czterdziesta-druga|piąty wiersz strony 42]] autobiografii.
 }}
 
+{{opracowanie
+[[skad-bierze-sie-czas|Osłania innych razem z Meursaultem]]. Siła wybuchu rzuca ją na filar. Nie odpowiada na pytanie Dongranga o pobudki. To na nią wskazuje ranny Heathcliff, ponaglając Dantego.
+}}
+
 ## Relacje
 
 {{opracowanie

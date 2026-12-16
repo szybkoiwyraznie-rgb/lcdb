@@ -25,6 +25,10 @@ Szef [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Z równą swobodą żar
 [[odzyskanie|Przychodzi z Shrenne]] na pomoc wyczerpanym Grzesznikom. W drodze do filii wdaje się w rozmowę o kasynach. W środku [[glos-ze-zlomu|rozpoznaje niebezpieczeństwo]], gdy Gregor podchodzi do głośnika.
 }}
 
+{{opracowanie
+[[skad-bierze-sie-czas|Po wybuchu]] odpowiada za swoich ludzi. Fikserzy wyszli z tego bez szwanku. Shrenne przypisuje ich ocalenie Grzesznikom.
+}}
+
 ## Relacje
 
 {{opracowanie

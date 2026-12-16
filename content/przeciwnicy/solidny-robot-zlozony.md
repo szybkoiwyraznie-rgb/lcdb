@@ -5,7 +5,7 @@ tytul: Solidny robot złożony
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki, która zarówno tnie, jak i uderza. Potrafi też odpowiedzieć na cios."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-15
 ---
@@ -28,6 +28,10 @@ Obok krótkich Ranię. i Burzę. pojawiają się komunikaty o stanie przeciwnika
 
 {{opracowanie
 W [[ampulki-rozpadu|laboratorium K Corp.]] najpierw drogę zagradzają dwie pary prymitywnych robotów: [[prymitywny-robot-z-pila-tarczowa|z piłami]] oraz [[prymitywny-robot-z-kula-burzaca|z kulami burzącymi]]. Za nimi nadciąga taka sama czwórka, tym razem z robotem złożonym.
+}}
+
+{{opracowanie
+W [[klient-i-galaz|filii]] jeden robot złożony towarzyszy czterem innym maszynom. Później dwa złożone idą razem z trzema ukończonymi.
 }}
 
 ## Nazwa

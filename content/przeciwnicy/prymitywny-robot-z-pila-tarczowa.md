@@ -34,6 +34,10 @@ W [[organizacja-terrorystyczna|napadzie na laboratorium]] dwóm takim maszynom t
 W [[wiek-czlowieka|filii L Corp.]] walczą razem cztery roboty z kulą burzącą i jeden z piłą tarczową.
 }}
 
+{{opracowanie
+W [[klient-i-galaz|filii]] maszyny tego rodzaju walczą też w mieszanych grupach prymitywnych i ukończonych robotów. [[glos-z-nagrania|Meursault]] rozpoznaje w głosach dochodzących z unieruchomionych maszyn wcześniejsze nagrania.
+}}
+
 ## Nazwa
 
 {{opracowanie

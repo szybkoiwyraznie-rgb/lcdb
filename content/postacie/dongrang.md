@@ -48,6 +48,10 @@ Dyrektor [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywno�
 [[odzyskanie|Chce wrócić po zdjęcia i trofea]]. Samjo dopowiada, że w filii zostały również tajne dokumenty. Po drodze do odzyskania pracowni Dongrang znów wybiera Dantego na słuchacza. [[wiek-czlowieka|Wieszczy nadejście ery najlepszych umysłów]]. Nawet [[glos-ze-zlomu|pułapka]] budzi w nim chęć poznania projektanta.
 }}
 
+{{opracowanie
+Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymuszać na niej odpowiedzi, [[najlepszy-pracownik|proponuje jej od razu odpowiedzieć]]. Po wybuchu próbuje ustalić, czy Grzesznicy ratowali innych z przywiązania, czy z pewności, że wrócą do życia.
+}}
+
 ## Relacje
 
 {{opracowanie

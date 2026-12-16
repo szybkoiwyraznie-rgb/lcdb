@@ -4,8 +4,8 @@ slug: dzielic-bol
 tytul: Kto dzieli ból?
 rodzaj_watku: motyw
 stan: w-toku
-postacie: [dante, outis, sinclair, kromer, meursault, effie]
-sceny: [zasada-pierwsza, gwiazda-prawdy, oczyszczenie, odwaga, pozoga, filia-k-02, uraz-kromer, znany-bol, koniec-petli]
+postacie: [dante, outis, sinclair, kromer, meursault, effie, dongrang, don-quixote, heathcliff, ran]
+sceny: [zasada-pierwsza, gwiazda-prawdy, oczyszczenie, odwaga, pozoga, filia-k-02, uraz-kromer, znany-bol, koniec-petli, najlepszy-pracownik, skad-bierze-sie-czas]
 rozdzialy: [canto-i-nieprzynalezny, canto-iii-unikajacy, canto-iv-niezmienny]
 epizody: [brum-brum, etap-filia-d-02, gniazdo-k-corp, klient-i-galaz]
 pojecia: [cofanie-zegara, protezy, herezja]
@@ -36,4 +36,14 @@ utworzono: 2026-12-12
 
 {{opracowanie
 [[pozoga|Przy Effiem]] Outis pyta o rozkaz, który skróciłby jego cierpienie. [[znany-bol|Na ulicy Gniazda]] odradza interwencję. Pamięta, jak Sinclair umierał, wołając rodziców. On sam pyta o ludzi, którzy giną, gdy załoga zwleka. Dante rusza im na pomoc. Dopiero [[koniec-petli|po walce]] wspomni o śmierciach i wskrzeszeniach, które umknęły w krótkim meldunku Faust.
+}}
+
+## Wygoda patrzącego
+
+{{opracowanie
+[[najlepszy-pracownik|Ran]] wyobraża sobie, że po każdym przesłuchaniu zostanie wyleczona tylko po to, by można było zacząć od nowa. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi zaletę zegara w tym, że można obejść się bez ampułek. Dante wolałby ampułki. Wystarczy zmienić miejsce, z którego patrzy się na rannego, a zmienia się odpowiedź na pytanie, komu leczenie przynosi ulgę.
+}}
+
+{{opracowanie
+Heathcliff najpierw wskazuje Don Quixote, dopiero później mówi, jak bardzo sam cierpi. Kierownik słyszy obie prośby w chwili, gdy zaczyna się zastanawiać, czy ma prawo pominąć własny ból.
 }}

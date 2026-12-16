@@ -6,9 +6,9 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko]
+etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
@@ -59,6 +59,10 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[odzyskanie|Shrenne sprowadza posiłki]]. Napastnicy wycofują się. Do filii idą także badacze i Fikserzy z Warsztatu Różany Klucz. [[gwar-w-drodze|Gwar rozmów]] nie milknie nawet u celu. [[wiek-czlowieka|Dongrang zapowiada kres ery człowieka]], a po walce z robotami zachwyca się pomysłowością przeciwników. [[glos-ze-zlomu|Heathcliff w ostatniej chwili odpycha Gregora od maszyny]].
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Samjo wspomina wyróżnioną badaczkę K Corp.]] W korytarzu Sinclair rozpoznaje głos, którym przemawiały maszyny. [[najlepszy-pracownik|Ran odmawia poddania się]]. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi wygodę w przywracaniu ciał. Dante zastanawia się, skąd bierze się czas.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -87,4 +91,8 @@ Wreszcie nadciągają po dwa prymitywne roboty obu rodzajów. Za nimi podąża d
 
 {{opracowanie
 W [[wiek-czlowieka|filii L Corp.]] na Grzeszników czeka jeden [[prymitywny-robot-z-pila-tarczowa|prymitywny robot z piłą tarczową]] i cztery [[prymitywny-robot-z-kula-burzaca|prymitywne roboty z kulą burzącą]].
+}}
+
+{{opracowanie
+W kolejnych dwóch piątkach są po jednym prymitywnym robocie z piłą i z kulą. Najpierw towarzyszą im dwa [[ukonczony-robot-z-pila-tarczowa|ukończone z piłą]] i jeden [[ukonczony-robot-z-kula-burzaca|ukończony z kulą]], potem odwrotnie. W następnej grupie miejsce prymitywnego robota z kulą zajmuje [[solidny-robot-zlozony|solidny robot złożony]]. Na koniec nadciągają dwie pary prymitywnych maszyn, po parze obu rodzajów. Za nimi idą dwa ukończone roboty z piłą, jeden z kulą i dwa złożone.
 }}

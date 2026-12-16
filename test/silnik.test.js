@@ -963,3 +963,14 @@ test('Tożsamość wymaga całej własnej historii, nie zastępnika ani cytatu z
     assert.equal(sprawdzHistorieTozsamosci(archiwum, karty).length, 1);
   }
 });
+
+test('Wyłączny Sprzęt bez separatora EGOs zachowuje Erozję i jedną nazwę Iskry', async () => {
+  const { rozbierzEgo } = await import('../src/lcdb/registry.js');
+  const tekst = '### Płomień Czwartej Zapałki\r\nSeason 1: Orientation\r\n\r\n*Wyłączny Sprzęt E.G.O Yi Sanga*\r\n- **Erozja E.G.O:** Wszystko… obróci się w popiół.\r\n#### Erozja: Płomień Czwartej Zapałki\r\n#### Pasywka: Iskra\r\n#### Pasywka: Iskra (wersja rozszerzona)';
+  assert.equal(rozpoznajRodzajSekcji(tekst), 'ego');
+  assert.notEqual(rozpoznajRodzajSekcji('### Płomień Czwartej Zapałki\nSeason 1: Orientation'), 'ego');
+  const [karta] = rozbierzEgo(tekst);
+  assert.equal(karta.grzesznik, 'Yi Sanga');
+  assert.deepEqual(karta.nazwy, ['Płomień Czwartej Zapałki', 'Iskra']);
+  assert.deepEqual(karta.kwestie, ['- **Erozja E.G.O:** Wszystko… obróci się w popiół.']);
+});

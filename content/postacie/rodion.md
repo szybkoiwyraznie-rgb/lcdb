@@ -238,6 +238,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[odzyskanie|Podejrzewa, że Dongrang chce podpatrzeć zdolność Dantego]]. Przypomina jej się przy tym kradzież przepisu w sąsiedniej smażalni. [[gwar-w-drodze|W drodze do filii]] wraca do kasyna w J Corp. Gregor zna już tę opowieść aż za dobrze.
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Na wzmiankę o karaluchach]] od razu pociesza Gregora. Przy końcu korytarza dziwi się, że [[najlepszy-pracownik|Dongrang jest gotów dotrzymać umowy]], choć napastnicy najwyraźniej uciekli.
+}}
+
 ## Relacje
 
 {{opracowanie

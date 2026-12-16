@@ -1,3 +1,9 @@
+## 2026-12-16 — Tylko mój ból
+
+[[glos-z-nagrania|Samjo pamięta nazwisko z sali trofeów]], Sinclair rozpoznaje głos. [[najlepszy-pracownik|Ran]] zostaje w korytarzu, by zyskać czas dla innych. Po wybuchu Shrenne upuszcza ampułki, a [[skad-bierze-sie-czas|Dante zastanawia się, skąd bierze się czas]].
+
+[[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]] w słowach Yi Sanga ma spalić tylko to, co sam wybierze. W Erozji zostaje popiół.
+
 ## 2026-12-16 — Po co wracać do filii
 
 [[odzyskanie|Shrenne straciła trzech kolegów]]. Dongrang chce odzyskać zdjęcia, Samjo pamięta o dokumentach. [[gwar-w-drodze|W drodze]] dołączają do rozmowy Fikserzy z Warsztatu Różany Klucz. [[wiek-czlowieka|W filii]] dyrektor mówi o najlepszych umysłach. Wkrótce chciałby poznać autora [[glos-ze-zlomu|pułapki, od której Heathcliff odpycha Gregora]].

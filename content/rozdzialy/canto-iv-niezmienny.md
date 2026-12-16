@@ -8,7 +8,7 @@ czas_akcji: "984-05"
 numer: 7
 status: w-toku
 epizody: [klient-i-galaz]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 dzielnice: [dystrykt-11]
@@ -39,4 +39,8 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 
 {{opracowanie
 [[odzyskanie|Shrenne sprowadza posiłki]]. Napastnicy wycofują się. Do filii idą także badacze i Fikserzy z Warsztatu Różany Klucz. [[gwar-w-drodze|Gwar rozmów]] nie milknie nawet u celu. [[wiek-czlowieka|Dongrang zapowiada kres ery człowieka]], a po walce z robotami zachwyca się pomysłowością przeciwników. [[glos-ze-zlomu|Heathcliff w ostatniej chwili odpycha Gregora od maszyny]].
+}}
+
+{{opracowanie
+[[glos-z-nagrania|Samjo wspomina wyróżnioną badaczkę K Corp.]] W korytarzu Sinclair rozpoznaje głos, którym przemawiały maszyny. [[najlepszy-pracownik|Ran odmawia poddania się]]. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi wygodę w przywracaniu ciał. Dante zastanawia się, skąd bierze się czas.
 }}

@@ -226,6 +226,10 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[odzyskanie|Pyta Dongranga, czy liczy na order]]. Po wyliczeniu pamiątek przez dyrektora poprawia się: chce odzyskać te, które już ma. [[wiek-czlowieka|W filii]] niepokoi ją, jak łatwo rozmowy pozbawiają towarzyszy czujności.
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Nie widzi powodu, by poznawać wartości Sojuszu]]. W korytarzu [[najlepszy-pracownik|ostrzega Dantego]] nawet przed ludźmi o pustych rękach. Ocenia zagrożenie według kruchości Kierownika.
+}}
+
 ## Relacje
 
 {{opracowanie

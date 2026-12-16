@@ -68,3 +68,7 @@ Dante woła Gregora. Faust zauważa gwałtowny wzrost temperatury, a [[niko|Niko
 {{opracowanie
 W [[organizacja-terrorystyczna|laboratorium]] Gregor dziwił się, że Faust pomaga wrogom rozwiązać problem badawczy. Teraz to Dante nie może zrozumieć zachwytu Dongranga. Faust odpowiada w liczbie mnogiej: „Taki już nasz los.”
 }}
+
+{{opracowanie
+[[glos-z-nagrania|Przy następnej maszynie]] Meursault rozpoznaje nagranie. [[najlepszy-pracownik|Sinclair rozpoznaje później głos Ran]]. To wyjaśnia, kogo słyszał Gregor, ale nie zdradza, kto zaprojektował pułapkę.
+}}

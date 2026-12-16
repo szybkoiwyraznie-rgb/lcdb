@@ -337,6 +337,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 [[gwar-w-drodze|Szepcze Dantemu]], co znaczy skrót Ryōshū. Tym razem Kierownik nie potrzebował tłumaczenia. Odpowiada równie cicho.
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Obawia się kolejnego wybuchu]]. W korytarzu wystarcza mu jedno powitanie, by rozpoznać w [[ran|Ran]] kobietę z laboratorium i głos z maszyn.
+}}
+
 ## Relacje
 
 {{opracowanie

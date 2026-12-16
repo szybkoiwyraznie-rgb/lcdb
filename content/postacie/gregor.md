@@ -334,6 +334,10 @@ Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak poci
 [[odzyskanie|Pyta Dongranga]], czy podoła wyprawie. W filii sam podchodzi do głośnika, rozczarowany, że po tak długiej zapowiedzi usłyszał tylko wyzwiska. [[glos-ze-zlomu|Heathcliff odpycha go]] od puchnącej maszyny.
 }}
 
+{{opracowanie
+Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zapewnia, że nie wziął ich do siebie. Gdy [[najlepszy-pracownik|Ran]] porównuje życie z cudzej łaski do losu karalucha, Gregor przyznaje, że coraz bardziej go złości.
+}}
+
 ## Relacje
 
 {{opracowanie

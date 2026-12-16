@@ -129,3 +129,9 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 {{opracowanie
 [[umowa-z-k-corp|Za odzyskanie pracowni]] Limbus Company ma dostać prawo własności do Gałęzi. [[odzyskanie|Dongrang wspomina pamiątki]], Samjo przypomina o tajnych dokumentach, a Shrenne mówi o trzech zabitych kolegach. W filii [[glos-ze-zlomu|głos Sojuszu]] protestuje przeciw posądzeniu o tchórzostwo. Nie mówi nic o Gałęzi.
 }}
+
+## Warunek Dongranga
+
+{{opracowanie
+[[najlepszy-pracownik|Dongrang przypomina Rodion]], że mieli odzyskać laboratorium. Nie wymaga pojmania członków Sojuszu. Jeszcze przed spotkaniem z Ran zapowiada przekazanie prawa do Gałęzi po odzyskaniu swoich rzeczy. Do przekazania w korytarzu nie dochodzi.
+}}

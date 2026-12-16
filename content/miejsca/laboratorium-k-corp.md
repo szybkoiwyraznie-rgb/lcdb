@@ -44,3 +44,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[odzyskanie|Shrenne przyprowadza Fikserów]]. Po odejściu napastników Gregor ocenia, że niewiele brakowało, by zginęli wszyscy badacze. Wśród rozbitych tabliczek Dongrangowi zależy przede wszystkim na ocaleniu zdjęcia.
 }}
+
+## Sala trofeów
+
+{{opracowanie
+[[glos-z-nagrania|Samjo]] uważa, że nazwiska wyróżnionych pracowników należy znać na pamięć. Właśnie dlatego potrafi wskazać dawną badaczkę, choć pracowała w laboratorium jeszcze przed jego zatrudnieniem. Shrenne dziwi się, że sekretarz tak często zagląda do sali trofeów.
+}}

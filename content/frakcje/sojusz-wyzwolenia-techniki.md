@@ -3,7 +3,7 @@ typ: frakcja
 slug: sojusz-wyzwolenia-techniki
 tytul: Sojusz Wyzwolenia Techniki
 rodzaj: ugrupowanie
-postacie: [ishmael, rodion, sinclair]
+postacie: [ran, ishmael, rodion, sinclair]
 epizody: [klient-i-galaz]
 pojecia: [ego, tozsamosci, osobliwosc]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
@@ -47,5 +47,11 @@ Po [[odzyskanie|przybyciu Fikserów]] napastnicy wycofują się. W filii [[glos-
 ## Maszyny w laboratorium i filii
 
 {{opracowanie
-W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą burzącą]] walczą także [[ukonczony-robot-z-kula-burzaca|ukończone roboty z kulą]], [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[solidny-robot-zlozony|solidny robot złożony]]. W [[wiek-czlowieka|filii]] Grzesznicy napotykają tylko prymitywne odmiany.
+W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą burzącą]] walczą także [[ukonczony-robot-z-kula-burzaca|ukończone roboty z kulą]], [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[solidny-robot-zlozony|solidny robot złożony]]. W [[wiek-czlowieka|filii]] początkowo widać tylko prymitywne odmiany. Później wracają również ukończone i złożone maszyny.
+}}
+
+## Dawna badaczka
+
+{{opracowanie
+[[ran|Ran]] mówi, że pozostali się ewakuowali. [[najlepszy-pracownik|Przyznaje się do gry na zwłokę]], ale nie zdradza, skąd wiedzieli o nalocie. Jej sprzeciw wobec życia z tego, co ktoś zechce rzucić, nie wyjaśnia jeszcze celu całego Sojuszu.
 }}

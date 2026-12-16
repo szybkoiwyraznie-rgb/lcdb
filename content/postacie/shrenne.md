@@ -30,6 +30,10 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 [[odzyskanie|Sprowadza Fikserów]] z [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. W zamachu straciła trzech kolegów. Gdy Samjo przelicza udział jej działu na korzyści, Shrenne odmawia takiego rachunku. Do [[glos-ze-zlomu|filii]] zabiera zapas ampułek.
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Dziwi się, że Samjo zna nazwisko badaczki]]. Tuż przed wybuchem zwraca się do [[ran|Ran]]. Gdy widzi, co Grzesznicy wzięli na siebie, [[skad-bierze-sie-czas|upuszcza niewykorzystane ampułki]].
+}}
+
 ## Relacje
 
 {{opracowanie

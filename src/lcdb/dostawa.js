@@ -55,6 +55,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   if (/^##\s+Katalog\b/.test(naglowek)) return KATALOG_TOZSAMOSCI_RE.test(naglowek) ? 'tozsamosc' : 'nieznany';
   // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
   if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
+  // Samodzielna karta bez separatora EGOs: podpis rozstrzyga, nie tytuł ani sezon.
+  if (/^###\s+/.test(naglowek) && niepuste.slice(1, 3).some((w) => /^\*(?:Wyłączny Sprzęt|Podstawowy Sprzęt|Podstawowe) E\.G\.O\s+.+\*\s*$/.test(w))) return 'ego';
   // LC_2_16-18: bez nagłówka tytułującego w ogóle — pierwsza linia to karta `### 00 … — Grzesznik`.
   if (KARTA_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {

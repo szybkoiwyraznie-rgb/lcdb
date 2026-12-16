@@ -1013,9 +1013,9 @@ export function czyArchiwumTozsamosci(sciezka) {
  */
 export const EGO_RE = /-ego\.md$/;
 const EGO_NAGLOWEK_RE = /^###\s+\S/;
-const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
-const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Pasywka):\s+(.+?)\s*$/;
-const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
+const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt|Wyłączny Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Erozja|Pasywka):\s+(.+?)\s*$/;
+const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie|Erozja) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
 
 export function czyArchiwumEgo(sciezka) {
   return EGO_RE.test(String(sciezka ?? ''));
@@ -1033,7 +1033,10 @@ export function rozbierzEgo(tekst) {
     const g = wiersz.match(EGO_GRZESZNIK_RE);
     if (g) { biezaca.grzesznik = g[1]; continue; }
     const n = wiersz.match(EGO_NAZWA_RE);
-    if (n && !biezaca.nazwy.includes(n[1])) biezaca.nazwy.push(n[1]);
+    if (n) {
+      const nazwa = n[1].replace(/ \(wersja rozszerzona\)$/, '');
+      if (!biezaca.nazwy.includes(nazwa)) biezaca.nazwy.push(nazwa);
+    }
   }
   return karty;
 }

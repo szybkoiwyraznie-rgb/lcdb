@@ -157,6 +157,10 @@ Przyznaje rację Outis, gdy ta proponuje czekać. Kiedy Dante wybiera inaczej, M
 Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki na kolei ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Rozpoznaje nagrania]] odtwarzane przez maszyny. [[skad-bierze-sie-czas|Po wybuchu]] ledwie wydobywa z siebie głos. Na domysły o przywiązaniu i pewności powrotu odpowiada, że miał chronić Kierownika i zapewnić powodzenie zadania.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -98,3 +98,9 @@ Kiedy [[niebieskawa-ciecz|Heathcliff pada]], Outis przypomina Dantemu, że go os
 {{opracowanie
 Gdy Dongrang postanawia iść z Grzesznikami, [[odzyskanie|Faust uprzedza go]], że obserwacja Dantego niewiele da badaczowi ampułek. [[osobliwosc|K Corp.]] regeneruje. Kierownik przywraca. Nie wyjaśnia dyrektorowi, jak to robi.
 }}
+
+## Czas i cena
+
+{{opracowanie
+[[skad-bierze-sie-czas|Po wybuchu w filii]] Dongrang nazywa tę zdolność wygodną. Dante dostrzega, że taki osąd wymaga pominięcia człowieka, który czuje ból. Po chwili podaje w wątpliwość także własny rachunek. Pyta, skąd bierze się czas potrzebny do odwrócenia przyczyny i skutku.
+}}

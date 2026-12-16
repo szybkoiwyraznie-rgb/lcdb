@@ -5,7 +5,7 @@ tytul: Ukończony robot z kulą burzącą
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z kulą burzącą. Oprócz uderzeń potrafi także się bronić."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-15
 ---
@@ -28,6 +28,10 @@ Z [[prymitywny-robot-z-kula-burzaca|prostszą odmianą]] dzieli uderzenia Ładow
 
 {{opracowanie
 W [[ampulki-rozpadu|pracowni K Corp.]] dwóm ukończonym robotom z kulą towarzyszą dwa prymitywne z kulą i jeden [[prymitywny-robot-z-pila-tarczowa|z piłą]].
+}}
+
+{{opracowanie
+W [[klient-i-galaz|filii]] maszyny tego rodzaju walczą też w mieszanych grupach prymitywnych i ukończonych robotów. [[glos-z-nagrania|Meursault]] rozpoznaje w głosach dochodzących z unieruchomionych maszyn wcześniejsze nagrania.
 }}
 
 ## Nazwa

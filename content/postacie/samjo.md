@@ -52,6 +52,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[odzyskanie|Przypomina dyrektorowi o tajnych dokumentach]], gdy ten wylicza zostawione w filii pamiątki. Na wieść o śmierci trzech kolegów Shrenne milknie na chwilę, po czym ustala, kto zapłaci za Fikserów.
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Zapamiętał nazwisko Ran w sali trofeów]]. Uważa, że wszystkie nazwiska z tej sali należy znać na pamięć. Po wybuchu zapewnia dyrektora, że sam też zamierzał go ratować.
+}}
+
 ## Relacje
 
 {{opracowanie

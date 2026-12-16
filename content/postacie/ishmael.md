@@ -299,6 +299,10 @@ Pierwsza mówi, że z Anomalią jest coś nie tak. Gdy Heathcliff pada, uprzedza
 Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak ciął ich jedną ręką, a drugą robił sobie zdjęcia ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Na chwilę robi jej się niedobrze]]. Zapewnia Dantego, że już jej lepiej. Po słowach Samjo pyta, co skłoniło wyróżnioną badaczkę do przyłączenia się do napastników.
+}}
+
 ## Relacje
 
 {{opracowanie

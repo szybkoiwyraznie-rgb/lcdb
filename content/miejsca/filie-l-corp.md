@@ -142,3 +142,9 @@ Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma
 {{opracowanie
 [[wiek-czlowieka|Dongrang zapewnia Dantego]], że nie spotkają tu Anomalii. Po starciu z robotami nie widać też członków Sojuszu. [[glos-ze-zlomu|Głos jednego z nich]] dobiega z unieruchomionej maszyny.
 }}
+
+## Korytarz na końcu filii
+
+{{opracowanie
+[[najlepszy-pracownik|Dongrang obiecuje przekazać prawo do Gałęzi]], gdy przejdą korytarz i odzyska swoje rzeczy. Drogę zastępuje im Ran. Po wybuchu [[skad-bierze-sie-czas|Don Quixote i Meursault]] leżą ciężko ranni przy filarach.
+}}
