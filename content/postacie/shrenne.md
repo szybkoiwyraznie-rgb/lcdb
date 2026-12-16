@@ -4,18 +4,18 @@ slug: shrenne
 tytul: Shrenne
 rola: drugoplanowa
 przydzial: Kierowniczka zespołu sąsiedniego działu K Corp.
-pierwsze_wystapienie: rekrutacja
+pierwsze_wystapienie: puste-biurka
 miejsca: [laboratorium-k-corp]
 dzielnica: dystrykt-11
-watki: [surowe-kury]
-frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
+watki: []
+frakcje: [k-corp]
 utworzono: 2026-12-15
 ---
 
 ## Portret
 
 {{opracowanie
-Kierowniczka zespołu w sąsiednim dziale [[laboratorium-k-corp|laboratorium]] i „rocznik” [[dongrang|Dongranga]] w firmie. Jej „główne zajęcie to przychodzić do niego i mówić mu przykre rzeczy” — w holu zarzuca mu, że „firmowe pieniądze na świadczenia dla twojego zespołu idą w błoto” ([[rekrutacja|Rekrutacja]]).
+Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|działem Dongranga]]. Oboje zaczynali w [[k-corp|K Corp.]] w tym samym roczniku. Shrenne ma zastrzeżenia do tego, jak firma dzieli pieniądze między zespoły.
 }}
 
 ## Podróż
@@ -23,11 +23,11 @@ Kierowniczka zespołu w sąsiednim dziale [[laboratorium-k-corp|laboratorium]] i
 ### Canto IV
 
 {{opracowanie
-Wita Grzeszników w holu laboratorium razem z Dongrangiem i Samjo. Gdy ten próbuje ich wprowadzić na wycieczkę po firmie, Shrenne kąśliwie komentuje: „No proszę, już nawet obcych tu wprowadzasz… Wycieczki po firmie urządzasz, Dongrang?”. Dongrang odpowiada, że „zazdrość napędza rozwój, więc ten lepszy musi być wyrozumiały” ([[rekrutacja|Rekrutacja]]).
+[[puste-biurka|Przerywa Dongrangowi w pracowni]], gdy ten chce wreszcie przedstawić zlecenie. Pyta, czy urządza wycieczki po firmie. Kiedy zarzuca mu marnowanie pieniędzy na świadczenia, dyrektor przypomina jej, kto zdobył puchar za Najlepszy Dział. Samjo zapewnia, że wyliczenie wszystkich przywilejów zwycięzców zajęłoby mu noc.
 }}
 
 ## Relacje
 
 {{opracowanie
-Z [[dongrang|Dongrangiem]] łączy ją staż w firmie — oboje są „rocznikiem” — i wzajemne dokuczanie: ona mówi mu przykre rzeczy, on proponuje poczęstowanie jej działu słodyczami z budżetu na firmowe spotkanie. Obie postacie nazywają siebie nawzajem „nieznośnymi” ([[rekrutacja|Rekrutacja]]).
+[[gregor|Gregor]] podejrzewa zazdrość. [[dongrang|Dongrang]] chętnie podchwytuje tę myśl i proponuje podzielić się z jej działem wczorajszymi wypiekami. O czymś innym wolałby przed nią milczeć: [[ampulki-rozpadu|o wysokości funduszy na ulepszanie ampułek]].
 }}

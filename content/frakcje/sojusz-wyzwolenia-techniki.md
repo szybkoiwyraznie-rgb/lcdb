@@ -28,16 +28,12 @@ W dawnej [[filie-l-corp|filii]] zostały trzy komplety [[ego|E.G.O]]. Sinclair w
 [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair]] nosi sprzęt z talizmanami, taki, o jakim marzyła [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]]. Po kilku walkach postępuje korozja. Opowieść o nim kończy się obawą, że Sojusz będzie zwlekał ze zdjęciem E.G.O, bo Sinclair jest z nim zgodny i osiąga dobre wyniki. Nie słyszymy decyzji przełożonych.
 }}
 
-## Zamachy na K Corp.
+## Spotkanie z Grzesznikami w laboratorium
 
 {{opracowanie
-W Canto IV Sojusz przeprowadza dwa zamachy na [[k-corp|K Corp.]]: najpierw zajmuje pracownię [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywności]] w [[filie-l-corp|filii L Corp.]], gdzie giną badacze, a potem — w etapie 4-10 — atakuje samo [[laboratorium-k-corp|laboratorium]] w sercu Gniazda, wypuszczając [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty bojowe]]. Samjo nazywa ich „organizacją terrorystyczną”, ale oni sami mówią: „Jesteśmy Sojusz Wyzwolenia Techniki” ([[puste-biurka|Puste biurka]]; [[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[puste-biurka|Samjo nie zna celu grupy]], która zajęła pracownię w dawnej filii L Corp. Gdy napastnicy docierają na piętro badaczy w [[laboratorium-k-corp|laboratorium K Corp.]], Dongrang potwierdza, że to ta sama grupa. Dopiero w sporze z Ishmael o słowo „terroryści” intruzi [[organizacja-terrorystyczna|przedstawiają się jako Sojusz Wyzwolenia Techniki]].
 }}
 
 {{opracowanie
-Ich członkowie nie stają sami do walki („wystarczy rzut oka, żeby zobaczyć, że są równie cherlawi”), lecz kierują maszynami z funkcją „natychmiastowego zabijania”. Nie są też obrońcami zwierząt: „staroświecka moda dawno minęła… nie zarywamy nocy przy składaniu maszyn po to, żeby jeść kurczaki szczęśliwie wychowane”. Brakuje im jednak części zamiennych — „śruby typu X-32 trudno teraz zdobyć, trzeba je zamawiać przez inne Gniazda” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[surowe-kury|Kto dowodzi surowymi kurami?]]).
-}}
-
-{{opracowanie
-Sinclair przypuszcza, że napastnicy chcą uwolnić zwierzęta. [[organizacja-terrorystyczna|Odpowiadają mu drwiną]]. Znacznie chętniej rozmawiają z Faust o tym, czym zastąpić trudno dostępne części do maszyn.
+Zamiast stawać do walki osobiście, wysyłają [[prymitywny-robot-z-pila-tarczowa|roboty]]. Rozmowa napastników zdradza, że liczą się z możliwością powrotu rannych do życia. Wyśmiewają przypuszczenie Sinclaira, że chcą uwolnić zwierzęta. Z zainteresowaniem słuchają za to Faust, gdy podsuwa im sposób na zastąpienie trudno dostępnych części.
 }}

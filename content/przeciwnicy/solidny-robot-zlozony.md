@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: solidny-robot-zlozony
 tytul: Solidny robot złożony
-streszczenie: "Ciężki robot Sojuszu Wyzwolenia Techniki, pojawiający się podczas ostatniego ataku na pracownię K Corp."
+streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki, która zarówno tnie, jak i uderza. Potrafi też odpowiedzieć na cios."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Solidny robot złożony” — ciężki, wieloczłonowy robot Sojuszu Wyzwolenia Techniki, najgroźniejszy z maszyn wypuszczonych na pracownię K Corp. Mechaniczny, uporczywy: rani, wykrywa rany, wzmacnia drgania i burzy w przeciwniku, a gdy znajdzie lukę — nie odpuszcza ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Solidny robot złożony w służbie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] zarówno tnie, jak i uderza. Potrafi też odpowiedzieć na cios.
 }}
 
 ## Ciosy
 
 {{opracowanie
-Ataki robota to Ranię., WYKRYTO, WYKRYTO: Rana, Wzmocnienie drgań, Burzę., Chwieje się. UWAGA, UWAGA, Wykryto lukę, Tryb obronny oraz Pozwól, że się odwdzięczę.
+Obok krótkich Ranię. i Burzę. pojawiają się komunikaty o stanie przeciwnika: WYKRYTO, WYKRYTO: Rana, Chwieje się. UWAGA, UWAGA oraz Wykryto lukę. Maszyna wykorzystuje Wzmocnienie drgań i Tryb obronny. Jej odpowiedź na atak ma zaskakująco uprzejmą nazwę: Pozwól, że się odwdzięczę.
 }}
 
 ## Starcia
@@ -27,11 +27,11 @@ Ataki robota to Ranię., WYKRYTO, WYKRYTO: Rana, Wzmocnienie drgań, Burzę., Ch
 ### Canto IV
 
 {{opracowanie
-W trakcie walk w laboratorium dołącza do [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W [[ampulki-rozpadu|laboratorium K Corp.]] najpierw drogę zagradzają dwie pary prymitywnych robotów: [[prymitywny-robot-z-pila-tarczowa|z piłami]] oraz [[prymitywny-robot-z-kula-burzaca|z kulami burzącymi]]. Za nimi nadciąga taka sama czwórka, tym razem z robotem złożonym.
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Solidny robot złożony” — tak bohaterowie określają najcięższego z napastników podczas ostatniego ataku na K Corp. ([[ampulki-rozpadu|Ampułki rozpadu]]).
+U pozostałych maszyn nazwę dopełnia jedno narzędzie. U robota złożonego obok cięć pojawiają się wstrząsy znane z walki z robotami z kulą.
 }}

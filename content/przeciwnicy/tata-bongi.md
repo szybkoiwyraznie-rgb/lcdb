@@ -40,5 +40,5 @@ Na końcu [[za-chrupiacym-zapachem|lochu]] towarzyszą mu trzy rosołki, a w odw
 ## Nazwa
 
 {{opracowanie
-„Tata Bongi” pada tylko w zestawieniach starć w [[za-chrupiacym-zapachem|lochu Za chrupiącym zapachem]] — w rozegranych scenach nikt tak go nie nazywa, a samo „tata” nie zostało wyjaśnione. Imię Bongi dzieli z [[rosolek-a-k-a-bongi|rosołkami]] i [[maskotka-bongi|maskotką]] tego samego gospodarza.
+Tata Bongi dzieli imię z [[rosolek-a-k-a-bongi|rosołkami]] i [[maskotka-bongi|pluszakiem]] właściciela Baru u Eunbong. Samo imię nie wyjaśnia jeszcze, czyim miałby być ojcem.
 }}

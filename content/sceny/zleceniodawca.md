@@ -5,9 +5,9 @@ tytul: Zleceniodawca
 epizod: klient-i-galaz
 numer_sceny: "4-7"
 kolejnosc: 134
-streszczenie: "Przed wysokim budynkiem Laboratorium K Corp. czeka już Samjo, a zleceniodawcą okazuje się dyrektor Dongrang. W cztery oczy mówi Dantemu o dawnym przyjacielu wśród jego pracowników."
+streszczenie: "W holu laboratorium Samjo przyznaje, że poprzednie zlecenie było sprawdzianem. Dongrang potwierdza, że wybrał właśnie Limbus Company, ale urywa w pół zdania, gdy ma powiedzieć dlaczego."
 zapis: rozgrywka/zapisy/2026-12-15-235-canto-iv-niezmienny-etapy-4-7-4-9.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, samjo, dongrang]
+postacie: [dante, sinclair, heathcliff, ishmael, hong-lu, samjo, outis, dongrang, don-quixote, rodion, faust]
 miejsca: [laboratorium-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb]
@@ -82,13 +82,13 @@ Faust wystąpiła, żeby coś powiedzieć Dongrangowi, ale on i Samjo zdążyli 
 ### Zleceniodawca
 
 {{opracowanie
-Autobus zatrzymuje się przed wysokim budynkiem, którego pięter nie da się szybko policzyć. W holu [[laboratorium-k-corp|laboratorium]] wita ich [[samjo|Samjo]] — „Ach, spóźnili się państwo trochę, zgodnie z przewidywaniami” — i przyznaje, że poprzednie zlecenie było „zleceniem wstępnym, które miało sprawdzić państwa możliwości”: „Zdali je państwo na znakomitą ocenę. Gratuluję.”
+[[heathcliff|Heathcliff]] wciąż śni, że tańczy tango z surowymi kurami. Na widok [[samjo|Samjo]] chce zawrócić. Tymczasem sekretarz gratuluje mu znakomitego wyniku. To, co dla Heathcliffa było koszmarem, dla Samjo było sposobem na sprawdzenie firmy, o której nawet nie wie, czy jest nowa.
 }}
 
 {{opracowanie
-Zleceniodawcą jest [[dongrang|Dongrang]], dyrektor [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywności]]. Sam mówi, że „ten wstępny sprawdzian to nie był mój pomysł”, a Samjo odpowiada: „Bo przecież o ‘Limbus Company’ prawie nic nie wiadomo”. Dongrang proponuje pokazanie pracowni, a potem odciąga [[dante|Dantego]] na bok — [[faust|Faust]] zdążyła już wystąpić, żeby coś mu powiedzieć.
+[[ishmael|Ishmael]] zależy na innym wyróżnieniu. Z dumą dopytuje, czy klient zwrócił się bezpośrednio do nich. [[dongrang|Dongrang]] potwierdza, ale tuż po „Ponieważ państwo…” zaprasza wszystkich do pracowni. Dantego ta nagła zmiana tematu intryguje bardziej niż sama odpowiedź.
 }}
 
 {{opracowanie
-W cztery oczy Dongrang mówi Dantemu, że „wśród pańskich… pracowników jest mój dawny przyjaciel”, który „udawał, że mnie nie zna”. Prosi, żeby Kierownik „udał, że nic nie wie”. Dante nie wie nawet, kto to jest, i kończy: „To ma być prośba? To jest polecenie.” Pytanie, która z postaci jest tym przyjacielem, zostaje otwarte — odsyła do niego karta [[dongrang|Dongranga]].
+Sekretarz potrzebował dowodu, dyrektor chciał im zaufać już wcześniej. Teraz to Dongrang powołuje się na wynik sprawdzianu, żeby wpuścić gości tam, gdzie Samjo wolałby ich nie widzieć. Zanim Faust zdąży się odezwać, obaj zabierają [[dante|Dantego]] na bok.
 }}

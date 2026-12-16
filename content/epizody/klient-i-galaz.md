@@ -36,11 +36,11 @@ Po walce z dronami [[niebieskawa-ciecz|Sinclair dostrzega niebieskawą ciecz]]. 
 }}
 
 {{opracowanie
-[[zleceniodawca|Samjo przedstawia załogę Dongrangowi]]. Na osobności dyrektor wyjawia Dantemu, że wśród Grzeszników ma dawnego przyjaciela. Prosi, by Dante udawał, że nic nie wie o ich znajomości.
+[[zleceniodawca|Samjo wita załogę w holu]]. W obecności sekretarza [[rekrutacja|Dongrang wyjawia Dantemu]], że wśród Grzeszników ma dawnego przyjaciela. Prosi, by Dante udawał, że nic nie wie o ich znajomości.
 }}
 
 {{opracowanie
-[[rekrutacja|W laboratorium]] pojawia się [[shrenne|Shrenne]], a [[puste-biurka|w pracowni]] okazuje się, że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo przedstawia warunki]]: odbicie pracowni w zamian za Złotą Gałąź. Podpisaniu umowy ma towarzyszyć świadek z biura kontraktowego.
+W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektorem wynika]], że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo przedstawia warunki]]: odbicie pracowni w zamian za Złotą Gałąź. Podpisaniu umowy ma towarzyszyć świadek z biura kontraktowego.
 }}
 
 {{opracowanie

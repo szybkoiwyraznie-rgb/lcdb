@@ -21,6 +21,12 @@ interpretacje:
     pewnosc_poprzedniego: 85
     poprzednio: |
       Trafia wprost w głowę, choć utrzymuje, że się pomylił. Zaraz potem potrafi dokładnie opisać, jak Grzesznicy traktowali konającego towarzysza. Mógł chcieć zobaczyć ich w działaniu przed złożeniem oferty. Równie dobrze mógł po prostu chcieć, żeby oczyścili mu drogę do lokalu ([[dwie-smazalnie|Dwie smażalnie]]).
+  - data: "2026-12-16 10:00"
+    fragment: "Analiza"
+    zmiana: Samjo potwierdza sprawdzian, a Faust wskazuje również cel badawczy prowokacji.
+    pewnosc_poprzedniego: 90
+    poprzednio: |
+      Po rzucie Samjo szczegółowo opisywał zachowanie Grzeszników. W [[raport-samjo|rozmowie z Dongrangiem]] sam porównuje pierwsze wrażenie z tym, co myśli o nich po wszystkim. Wiemy już, że ich oceniał. Nadal nie powiedział, czy właśnie w tym celu rzucił kamieniem.
 utworzono: 2026-12-12
 ---
 
@@ -112,7 +118,7 @@ Gdy kurza głowa jest już tuż przed nimi, [[gregor|Gregor]] szuka winnego wśr
 }}
 
 {{model pewnosc=90 pytanie="Czy Samjo sprowokował starcie, żeby sprawdzić Grzeszników?"
-Po rzucie Samjo szczegółowo opisywał zachowanie Grzeszników. W [[raport-samjo|rozmowie z Dongrangiem]] sam porównuje pierwsze wrażenie z tym, co myśli o nich po wszystkim. Wiemy już, że ich oceniał. Nadal nie powiedział, czy właśnie w tym celu rzucił kamieniem.
+[[zleceniodawca|Samjo sam przyznaje]], że poprzednie zlecenie miało sprawdzić możliwości Grzeszników. Rzucając kamieniem, odebrał im możliwość ominięcia walki. [[puste-biurka|Faust dostrzega w prowokacji także interes badaczy]]: okazję do zebrania danych o Anomaliach. Samjo nie rozdziela tych dwóch pobudek.
 }}
 
 ## Nawiązania literackie i kulturowe
@@ -122,7 +128,7 @@ W buddyzmie mahajana bodhisattwa odkłada własne wyzwolenie, żeby złagodzić 
 }}
 
 {{model
-W zachwalaniu smażalni z tego współczucia zostaje obietnica, że nikt nie odejdzie głodny. O losie samych kur zaczyna myśleć dopiero Gregor, kiedy widzi je po drugiej stronie ulicy.
+Samjo mierzy miłosierdzie wielkością porcji. Gregor odwraca tę perspektywę, kiedy wyobraża sobie żal kur z piekła. Zaraz jednak żartuje, że mogło je rozgniewać niedojedzone skrzydełko Sinclaira.
 }}
 
 {{opracowanie

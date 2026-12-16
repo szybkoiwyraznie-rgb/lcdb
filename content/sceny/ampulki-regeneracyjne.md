@@ -5,9 +5,9 @@ tytul: Ampułki regeneracyjne
 epizod: klient-i-galaz
 numer_sceny: "4-9"
 kolejnosc: 138
-streszczenie: "Dongrang pokazuje pracownię ulepszania, gdzie kury bez końca odcina się skrzydła i nogi. Yi Sang nazywa to „zwykłą hodowlą”, a Samjo broni dobrobytu obywateli — scena urywa się, gdy Dongrang zaprasza do środka."
+streszczenie: "Dongrang pokazuje, jak wykorzystuje regenerację w hodowli. Rodion wspomina głód w Zaułkach. Yi Sang patrzy dyrektorowi w oczy i mówi o skrzydłach."
 zapis: rozgrywka/zapisy/2026-12-15-235-canto-iv-niezmienny-etapy-4-7-4-9.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, samjo, dongrang]
+postacie: [dante, dongrang, heathcliff, ishmael, gregor, hong-lu, rodion, sinclair, yi-sang, samjo]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb]
@@ -83,13 +83,17 @@ Yi Sang, który zwykle niczym się nie interesował, powiedział to, patrząc pr
 ### Ampułki regeneracyjne
 
 {{opracowanie
-W pracowni ulepszania [[dongrang|Dongrang]] chwali się, że produkuje tu „ampułki regeneracyjne”, oficjalnie nazywane „pociskami HP” — technika leczenia nanorobotami. Heathcliff i Ishmael wspominają, że „ledwo się z tego wygrzebali”. Dongrang tłumaczy jednak, że teraz prowadzi badania „nad ulepszaniem zwierząt hodowlanych przy użyciu pocisków HP”: „Gdyby ‘ucięcie’ przestało cokolwiek znaczyć… gdyby trwało tylko chwilę… moglibyśmy jeść dobre mięso bez końca” — mięso rzadkich, wyśmienitych zwierząt. Hong Lu porównuje go pod tym względem do Rodion.
+[[dongrang|Dongrang]] opowiada o ampułkach jako o swoim niedawnym ulepszeniu. Heathcliff i Ishmael pamiętają, jak blisko śmierci znaleźli się przez nie sami. Dyrektorowi wystarcza, że najwyraźniej nikt nie poległ. Zaraz potem przyznaje, że firmy różnie definiują śmierć w pracy.
 }}
 
 {{opracowanie
-W pracowni widać „kury, którym bez końca odcina się skrzydła i nogi. Nawet się nie szarpią, jakby nie czuły bólu.” [[gregor|Gregor]] sądzi, że to nanoroboty wyglądają „jak zwykła ciecz” — Dongrang potwierdza, że „gdy maleńkie cząstki są płynne, wyglądają zupełnie jak ciecz”. Sinclair wymiotuje na myśl o tym, Heathcliff drwi z „panicyka, co od dziecka zajadał się soczystym mięsem”. Rodion odpowiada, że są ludzie, którzy „dla jedzenia zrobią wszystko”, i że gdyby technika trafiła do Zaułków, ona i jej przyjaciele „nie musieliby grzebać po śmietnikach”.
+Według Dongranga [[pociski-hp|pociski HP]] leczą za pomocą nanorobotów. Gregor widzi tylko coś podobnego do zwykłej cieczy. Dyrektora zajmuje już inne pytanie: czy z jednego, wyjątkowo smacznego zwierzęcia można pozyskiwać mięso bez końca? Kurom wciąż odcina się nogi i skrzydła. Dante widzi, że się nie szarpią. Czy czują ból, może się tylko domyślać.
 }}
 
 {{opracowanie
-[[yi-sang|Yi Sang]] — „który zwykle niczym się nie interesował” — patrzy prosto na Dongranga i mówi: „Nie, to zwykła hodowla. One do końca życia nie dowiedzą się, że umieją latać.” [[samjo|Samjo]] oponuje: kury z natury nie latają, a technika zapewnia „licznym obywatelom jakościowy dobrobyt”. Dongrang nie naciska i zauważa, że Yi Sang „wpatruje się w kogoś tak uporczywie” tylko wtedy, gdy „to dla niego bardzo ważne”. Scena urywa się, gdy Samjo ostrzega przed wejściem do pracowni, a Dongrang odpowiada, że „oni walczyli nawet z ochroną K Corp. wyposażoną w nasze ampułki regeneracyjne i nie mają ani zadrapania” — to zapowiedź kolejnej walki.
+[[sinclair|Sinclair]] z trudem tłumaczy, co go tak odrzuca. Ishmael podpowiada, że gdyby celem było wyłącznie wyżywienie ludzi, można by to osiągnąć wydajniej. [[rodion|Rodion]] pamięta, jak z przyjaciółmi szukała jedzenia w śmieciach. Dla niej liczy się też to, czy takie dobrodziejstwo w ogóle dotrze do Zaułków.
+}}
+
+{{opracowanie
+[[yi-sang|Yi Sang]] patrzy prosto na Dongranga. „One do końca życia nie dowiedzą się, że umieją latać.” Samjo odpowiada, że kury z natury nie latają. Dyrektor zwraca uwagę na coś, co umknęło sekretarzowi: jak rzadko Yi Sang patrzy komuś w oczy. Powtarza za nim jedno słowo: „Hodowla…”
 }}

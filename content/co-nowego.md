@@ -1,6 +1,10 @@
+## 2026-12-16 — Co widać z pustego biurka
+
+[[puste-biurka|Na jednych biurkach leżą kwiaty i słodycze]]. Inne, zupełnie puste, [[umowa-z-k-corp|czeka na nowego pracownika]]. Gdy [[organizacja-terrorystyczna|na piętro badaczy dociera Sojusz]], Hong Lu zastanawia się, czy Grzesznicy też kiedyś przestaną oglądać się na rannych towarzyszy. [[ampulki-rozpadu|Ishmael wyciąga rękę, żeby osłonić Dantego]].
+
 ## 2026-12-15 — Ampułki rozpadu
 
-[[ampulki-rozpadu|Dron K Corp. odmawia Rodion ampułki]] przy złamanej kości („tylko przy utracie ponad 1 l krwi”) — ochroniarze sami odcinają sobie kończyny. Gdy [[dante|Dante]] chce się odsunąć, dron strzela weń ampułką rozpadu dla „dezerterów”: [[ishmael|Ishmael]] przyjmuje cios i zaczyna się topić, Dante obraca zegar.
+[[ampulki-rozpadu|Dron odmawia Rodion ampułki]], bo straciła za mało krwi. Kiedy Dante próbuje się oddalić, ta sama maszyna bierze go za dezertera. [[ishmael|Ishmael]] zasłania go przed pociskiem. Jej ciało zaczyna się rozpadać. Dante obraca zegar.
 
 ## 2026-12-15 — Sojusz Wyzwolenia Techniki atakuje laboratorium
 
@@ -8,7 +12,7 @@
 
 ## 2026-12-15 — Zleceniodawca z wysokiego budynku
 
-[[zleceniodawca|Samjo]] prowadzi Grzeszników do [[dongrang|Dongranga]], który w cztery oczy prosi [[dante|Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela”. [[puste-biurka|W pracowni laboratorium]] zespół Dongranga stracił ludzi w zamachu, a [[umowa-z-k-corp|Samjo zawiera umowę]] o odbicie pracowni — za Złotą Gałąź i przy świadku z biura kontraktowego. W [[ampulki-regeneracyjne|pracowni ulepszania]] [[yi-sang|Yi Sang]] patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”.
+[[zleceniodawca|Samjo przyznaje, że sprawdzał Grzeszników]]. [[rekrutacja|Dongrang zaufał im ze względu na dawnego przyjaciela]]. Zespół dyrektora [[puste-biurka|stracił ludzi w zamachu na filię L Corp.]] Za odzyskanie pracowni [[umowa-z-k-corp|Samjo oferuje prawo własności do Złotej Gałęzi]]. W laboratorium Dongrang pokazuje gościom, jak [[ampulki-regeneracyjne|wykorzystuje regenerację w hodowli]].
 
 ## 2026-12-15 — Miłosierne jak sam bodhisattwa
 

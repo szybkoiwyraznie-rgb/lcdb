@@ -5,9 +5,9 @@ tytul: Ampułki rozpadu
 epizod: klient-i-galaz
 numer_sceny: "4-12"
 kolejnosc: 140
-streszczenie: "Dron K Corp. odmawia Rodion ampułki przy zwykłym złamaniu, a gdy Dante chce się odsunąć, dron strzela w niego ampułką rozpadu — karzącą „dezerterów”. Ishmael przyjmuje cios i zaczyna się rozpuszczać; Dante obraca zegar."
+streszczenie: "Dron odmawia Rodion leczenia, a próbę odsunięcia się Dantego uznaje za dezercję. Ishmael osłania Kierownika przed ampułką rozpadu."
 zapis: rozgrywka/zapisy/2026-12-15-239-canto-iv-niezmienny-etap-4-12.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, meursault, ryoshu, samjo, dongrang]
+postacie: [dante, gregor, dongrang, ryoshu, rodion, sinclair, samjo, ishmael, outis, faust, yi-sang]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
@@ -106,13 +106,21 @@ Tylko Yi Sang w milczeniu przyglądał się fiolkom po ampułkach, toczącym si�
 ### Ampułki rozpadu
 
 {{opracowanie
-[[dongrang|Dongrang]] chwali się, że K Corp. dostała „astronomiczne fundusze na ulepszanie ampułek regeneracyjnych” — „tylko ani słowa Shrenne”. Gdy [[rodion|Rodion]] prosi o ampułkę przy złamanej kości, „ampułkowy pomocnik” K Corp. odmawia: ampułkę podaje się „tylko przy utracie ponad 1 l krwi”. [[sinclair|Sinclair]] konstatuje, że ochroniarze sami „odcinają sobie kończyny”, żeby dostać ampułkę — [[samjo|Samjo]] potwierdza, że leczenie „przy każdym zadrapaniu byłoby poważnym marnotrawstwem”, bo „taka mała firma jak państwa” nie mogłaby sobie na to pozwolić ([[ampulki-rozpadu|Ampułki rozpadu]]; [[pociski-hp|Pociski HP]]).
+K Corp. przyznała zespołowi [[dongrang|Dongranga]] ogromne fundusze na ulepszenie ampułek. Dyrektor wolałby, żeby Shrenne się o tym nie dowiedziała. Tymczasem [[rodion|Rodion]] ma kłopot z utrzymaniem siekiery. Podejrzewa pęknięcie kości, ale dron wymaga utraty ponad litra krwi. Jej żart o odcięciu sobie ręki albo nogi urywa się, gdy Sinclair zauważa, że ochroniarze właśnie tak zdobywają lek. Samjo nazywałby marnotrawstwem podanie go wcześniej.
 }}
 
 {{opracowanie
-Gdy [[dante|Dante]] chce się odsunąć od maszyn, dron regeneracyjny — który „zrobił się czerwony” — strzela weń ampułką. [[ishmael|Ishmael]] przyjmuje cios na siebie i zaczyna się „rozpuszczać”: „moje ciało wygląda, jakby się topiło”. Samjo wyjaśnia: drony „tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu” — „nie zdążono skonfigurować wyjątków” dla gości ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[dante|Dante]] chce odsunąć się od walczących maszyn. Pocisk nadlatuje z tyłu. [[ishmael|Ishmael]] wyciąga rękę i przyjmuje go na siebie. Dopiero wtedy Dante dostrzega, że za nimi krąży czerwony dron regeneracyjny. Outis podejrzewa awarię. Samjo przeprasza tylko za to, że nie uwzględniono gości wśród wyjątków. Uciekającym dron ma wstrzykiwać ampułkę rozpadu.
 }}
 
 {{opracowanie
-[[gregor|Gregor]] nazywa to „doraźną egzekucją” bez wojny i pyta Samjo, czy w jego Gnieździe „ludzkie życie musiało być w cenie” — Samjo odpowiada, że każda maszyna „kosztuje tyle, że nie dorównałoby jej nawet dziesięciu pracowników 2. klasy razem wziętych”. [[faust|Faust]] przywołuje badania: drony na polu walki zwiększają szanse zwycięstwa o 23,5%, a [[outis|Outis]] przypomina, że „największą zgubą dla morale… tylko dezerterzy” — „publiczne karanie dezerterów to skuteczna taktyka”. Dante obraca [[cofanie-zegara|zegar]], ratując Ishmael; [[yi-sang|Yi Sang]] w milczeniu przygląda się fiolkom po ampułkach ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[gregor|Gregor]] pyta, dlaczego nie wysłać maszyn przodem. To [[samjo|Samjo]] odpowiada pytaniem o cenę życia w Gnieździe Gregora. Według niego nawet dziesięciu pracowników drugiej klasy nie dorównuje wartością jednemu dronowi. Gregor zna już żądanie, żeby to zrozumiał i się z tym pogodził. Odmawia.
+}}
+
+{{opracowanie
+Faust przytacza wynik symulacji: szanse zwycięstwa wzrosły o 23,5%. Outis broni publicznego karania dezerterów. Jeszcze chwilę temu wyrzucała sobie, że to nie ona zasłoniła Kierownika. Teraz, gdy Dante przerywa rozmowę, znów myśli o jego bólu. Ishmael już wcześniej musiała jej przypomnieć: „To ja dostałam, Outis…”
+}}
+
+{{opracowanie
+Dante patrzy, jak Ishmael się rozpada. Faust ponagla go, dopóki serce powinno być całe. Ishmael pyta, co się z nią stanie. Zamiast odpowiedzi przychodzi ból [[cofanie-zegara|obrotu wskazówek]]. Yi Sang w milczeniu śledzi wzrokiem fiolki toczące się po podłodze.
 }}

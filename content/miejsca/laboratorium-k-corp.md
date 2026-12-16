@@ -14,33 +14,27 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Wysoki budynek, którego pięter nie da się szybko policzyć” — pierwsza siedziba, do której [[samjo|Samjo]] przyprowadza Grzeszników po zdanym „wstępnym sprawdzianie”. W holu czeka już na nich Samjo, a zleceniodawcą okazuje się dyrektor [[dongrang|Dongrang]] z [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywności]] ([[zleceniodawca|Zleceniodawca]]).
+Wysoki budynek w Gnieździe [[k-corp|K Corp.]], w [[dystrykt-11|Dystrykcie 11]]. Dante nie jest w stanie szybko policzyć jego pięter. Wśród badaczy pracujących w laboratorium są ludzie z [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywności]].
 }}
 
 ## Hol
 
 {{opracowanie
-W holu pojawia się także [[shrenne|Shrenne]], kierowniczka sąsiedniego działu i rocznik Dongranga, która „przychodzi do niego i mówi mu przykre rzeczy” — zarzuca mu, że firmowe pieniądze na świadczenia idą w błoto. Dongrang odpowiada, że „zazdrość napędza rozwój” ([[rekrutacja|Rekrutacja]]).
+[[zleceniodawca|Samjo wita Grzeszników]] w holu. Tutaj też Dongrang prosi ich Kierownika na bok. Zwykłym gościom wolno dojść najwyżej do [[rekrutacja|korytarza pracowni]]. Dla gości dyrektora sekretarz robi wyjątek.
 }}
 
-## Korytarz i pracownia
+## Pracownia zespołu
 
 {{opracowanie
-Korytarz prowadzi do wspólnej pracowni, którą zespół Dongranga musiał opuścić po ataku terrorystycznym na ich pracownię w [[filie-l-corp|filii L Corp.]]. Zostały tam puste stanowiska — „ich właściciele nie żyją” — z kwiatami i słodyczami ku pamięci, palcem jednego z kolegów trzymanym w gablocie na pierwszym piętrze oraz jedno zarezerwowane biurko, które „czeka na nowego pracownika” ([[rekrutacja|Rekrutacja]]).
-}}
-
-## Umowa z Limbus Company
-
-{{opracowanie
-W holu [[samjo|Samjo]] proponuje układ: jeśli Grzesznicy odbiją dla K Corp. przejętą pracownię, K Corp przekaże im prawo własności do znalezionej Złotej Gałęzi. Umowa ma być zawarta od ręki, bez rękojmi za wady, wykonana przez organ przedstawicielski i podpisana w obecności świadka z biura kontraktowego 1. stopnia — [[faust|Faust]] uznaje ten sposób za korzystny „pod warunkiem, że cel zostanie osiągnięty” ([[rekrutacja|Rekrutacja]]; [[zlote-galezie|Złote Gałęzie]]).
-}}
-
-## Gdzie to jest
-
-{{opracowanie
-Laboratorium stoi w [[dystrykt-11|Dystrykcie 11]], w Gnieździe [[k-corp|K Corp.]] — winda zawozi stamtąd dalej do [[pracownia-ulepszania-k-corp|pracowni ulepszania]] dyrektora Dongranga ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
+W środku panuje skupienie. Rodion odkrywa pełną lodówkę, a [[shrenne|Shrenne]] z sąsiedniego działu zastaje Dongranga w otoczeniu obcych. Dopiero na pytanie Yi Sanga o ofiary zamachu dyrektor pokazuje [[puste-biurka|stanowiska z kwiatami i słodyczami]]. Zginęli ludzie, którzy pracowali w pobliskiej [[filie-l-corp|filii L Corp.]]
 }}
 
 {{opracowanie
-[[ampulki-rozpadu|W etapie 4-12]] w pracowni dochodzi do konfrontacji z Sojuszem Wyzwolenia Techniki: dron K Corp. odmawia ampułki przy złamanej kości, a „dezerterom” wstrzykuje ampułkę rozpadu — [[ishmael|Ishmael]] przyjmuje cios i się rozpuszcza ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Przy pustym biurku zarezerwowanym dla nowego pracownika Samjo przedstawia [[umowa-z-k-corp|warunki odzyskania tamtej pracowni]]. Do kolejnej, [[pracownia-ulepszania-k-corp|doświadczalnej]], trzeba jeszcze pojechać windą.
+}}
+
+## Zamachy
+
+{{opracowanie
+Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|napastnicy docierają aż na piętro badaczy]]. Po wybuchach rozlega się komunikat z instrukcjami dla pracowników. Przy pierwszym ataku, jak wspomina Dongrang, takich ostrzeżeń jeszcze nie było.
 }}

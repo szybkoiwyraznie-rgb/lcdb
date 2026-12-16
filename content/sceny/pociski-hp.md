@@ -109,5 +109,5 @@ Po geście Faust rozlega się śmiech. [[inwazja-siegfrieda|Vergilius]] wita prz
 }}
 
 {{opracowanie
-[[ampulki-rozpadu|W etapie 4-12]] ta sama technologia ma ciemną stronę: ampułka rozpadu dla „dezerterów” rozpuszcza [[ishmael|Ishmael]], gdy przyjmuje ją zamiast [[dante|Dante]] — i tylko obrót zegara ratuje jej życie ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[ampulki-rozpadu|W laboratorium K Corp.]] okazuje się, że ten sam dron, który podaje rannym ampułki regeneracyjne, uciekinierom wstrzykuje ampułki rozpadu. Jedną z nich przyjmuje [[ishmael|Ishmael]], osłaniając Dantego.
 }}

@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: prymitywny-robot-z-pila-tarczowa
 tytul: Prymitywny robot z piłą tarczową
-streszczenie: "Robot bojowy Sojuszu Wyzwolenia Techniki z piłą tarczową, wypuszczany podczas napadu na laboratorium K Corp."
+streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z piłą tarczową. Porusza się szybciej niż towarzyszący jej robot z kulą burzącą."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Prymitywny” robot napastników Sojuszu Wyzwolenia Techniki — prosty, mechaniczny, uzbrojony w piłę tarczową. Nie zna strachu ani litości: naciera i tnie wszystko, co stanie mu na drodze ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
+Prymitywny robot z piłą tarczową walczy po stronie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]. Porusza się szybciej niż towarzyszący jej robot z kulą burzącą.
 }}
 
 ## Ciosy
 
 {{opracowanie
-Ataki robota to Kroję. i Strugam. — oba wymierzone piłą tarczową.
+Dwa rodzaje cięć piłą noszą nazwy: Kroję. oraz Strugam.
 }}
 
 ## Starcia
@@ -27,11 +27,11 @@ Ataki robota to Kroję. i Strugam. — oba wymierzone piłą tarczową.
 ### Canto IV
 
 {{opracowanie
-W trakcie walk w laboratorium występuje obok [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]]; później także obok [[ukonczony-robot-z-pila-tarczowa|ukończonych robotów z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończonych z kulą]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
+W [[organizacja-terrorystyczna|napadzie na laboratorium]] dwóm takim maszynom towarzyszą trzy [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]]. W takim samym składzie nadciąga kolejna piątka.
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Prymitywny robot z piłą tarczową” — tak bohaterowie określają jednego z napastników; w rozegranej scenie członkowie Sojuszu podają tylko efekt jego ataku: „Wykrwawienie w ciągu 5 sekund…” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+Prymitywny i [[ukonczony-robot-z-pila-tarczowa|ukończony]] robot mają ten sam rodzaj piły. Obie odmiany walczą obok siebie.
 }}

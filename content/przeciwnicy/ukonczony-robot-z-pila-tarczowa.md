@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: ukonczony-robot-z-pila-tarczowa
 tytul: Ukończony robot z piłą tarczową
-streszczenie: "Ulepszona wersja prymitywnego robota Sojuszu Wyzwolenia Techniki, uzbrojona w piłę tarczową. Pojawia się podczas ataków na pracownię K Corp."
+streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki wyposażona w piłę tarczową. W odróżnieniu od prostszej odmiany potrafi przejść w tryb obronny."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Ukończony” robot Sojuszu Wyzwolenia Techniki — dopracowana wersja [[prymitywny-robot-z-pila-tarczowa|prymitywnego robota z piłą tarczową]], wciąż uzbrojona w piłę. Mechaniczny, uporczywy: gdy tylko wykryje słaby punkt, atakuje z całej siły ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Ukończony robot z piłą tarczową walczy po stronie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]. W odróżnieniu od prostszej odmiany potrafi przejść w tryb obronny.
 }}
 
 ## Ciosy
 
 {{opracowanie
-Ataki robota to Kroję., Strugam., Piła… Opuszczam. oraz Tryb obronny.
+Oprócz cięć Kroję. i Strugam. robot wykonuje jeszcze jedno, opuszczając piłę: Piła… Opuszczam. Może też włączyć Tryb obronny.
 }}
 
 ## Starcia
@@ -27,11 +27,11 @@ Ataki robota to Kroję., Strugam., Piła… Opuszczam. oraz Tryb obronny.
 ### Canto IV
 
 {{opracowanie
-W trakcie walk w laboratorium występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W [[ampulki-rozpadu|napadniętej pracowni]] parze ukończonych robotów towarzyszą dwa [[prymitywny-robot-z-pila-tarczowa|prymitywne z piłą]] i jeden [[prymitywny-robot-z-kula-burzaca|z kulą burzącą]].
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Ukończony robot z piłą tarczową” — tak bohaterowie określają jednego z napastników podczas ataku na K Corp., obok wersji prymitywnej ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Wśród ukończonych maszyn Sojuszu są też [[ukonczony-robot-z-kula-burzaca|roboty z kulą burzącą]]. Obie odmiany rozróżnia się po narzędziu.
 }}

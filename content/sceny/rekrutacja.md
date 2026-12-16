@@ -5,9 +5,9 @@ tytul: Rekrutacja
 epizod: klient-i-galaz
 numer_sceny: "4-8a"
 kolejnosc: 135
-streszczenie: "W holu i korytarzu laboratorium K Corp. pojawia się Shrenne, kierowniczka sąsiedniego działu. Grzesznicy rozmawiają o pracy w wielkim Skrzydle — Sinclair marzy o K Corp, Ishmael mówi o „szczycie elity”."
+streszczenie: "Dongrang mówi Dantemu o dawnym przyjacielu. Na korytarzu Dante pyta Faust i Yi Sanga, dlaczego wybrali Limbus Company."
 zapis: rozgrywka/zapisy/2026-12-15-235-canto-iv-niezmienny-etapy-4-7-4-9.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, samjo, dongrang, shrenne]
+postacie: [dante, dongrang, samjo, sinclair, rodion, ishmael, faust, yi-sang]
 miejsca: [laboratorium-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb]
@@ -76,9 +76,13 @@ Ishmael chyba nie przesadzała, mówiąc, że przyjmują tu tylko szczyt elity,
 ### Hol i korytarz
 
 {{opracowanie
-W holu [[laboratorium-k-corp|laboratorium]] pojawia się [[shrenne|Shrenne]] — kierowniczka sąsiedniego działu i rocznik [[dongrang|Dongranga]] — która zarzuca mu, że „firmowe pieniądze na świadczenia dla twojego zespołu idą w błoto”, i nazywa obu „nieznośnymi”. Dongrang odpowiada, że „zazdrość napędza rozwój, więc ten lepszy musi być wyrozumiały”, i proponuje poczęstowanie działu Shrenne słodyczami z budżetu na firmowe spotkanie ([[rekrutacja|Rekrutacja]]).
+[[dongrang|Dongrang]] wie, że nie zrozumie odpowiedzi Dantego. Właśnie dlatego wybrał go na powiernika. Przy [[samjo|Samjo]] porównuje Kierownika do nakręcanej lalki, której jako dziecko mógł się wyżalić. Dante próbuje wtrącić pytanie, czy obaj mężczyźni naprawdę byli przyjaciółmi. Do Dongranga ta wątpliwość nie dociera.
 }}
 
 {{opracowanie
-W korytarzu pracowni [[samjo|Samjo]] przyznaje, że „zwykłego gościa nie wpuszcza się dalej”, ale Grzesznicy są „specjalnymi gośćmi pana dyrektora”. [[sinclair|Sinclair]] wzdycha: „chciałbym kiedyś pracować w takiej wielkiej firmie”, a [[ishmael|Ishmael]] odpowiada, że tu przyjmują „tylko sam szczyt elity — takich jak Faust albo Yi Sang”. Yi Sang odcina się pytaniem: „Czemuż pan, Kierowniku, wstępuje do firmy?” — i sam sobie odpowiada ([[rekrutacja|Rekrutacja]]).
+Dawny przyjaciel udawał, że go nie zna. Teraz dyrektor prosi Dantego, by również coś udawał: że nic nie wie o ich znajomości. Nie zdradza nawet imienia przyjaciela, choć to w dużej mierze ze względu na niego powierzył zlecenie firmie. Samjo słyszy w tym potwierdzenie swoich obaw o sentymentalność szefa.
+}}
+
+{{opracowanie
+Na korytarzu [[sinclair|Sinclair]] marzy o pracy w takim miejscu. Dla Ishmael oczywistymi kandydatami są Faust i Yi Sang. Dante zakłada więc, że oboje mogli przebierać w ofertach. Faust wystarcza za odpowiedź własne imię. [[yi-sang|Yi Sang]] pyta Kierownika, czemu sam wstąpił do firmy. „No bo ja nie miałem wyboru.” Dopiero teraz Dante słyszy, że sam sobie odpowiedział. Co ograniczało wybór Yi Sanga, ten już nie mówi.
 }}
