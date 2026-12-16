@@ -385,7 +385,3 @@ Robacza ręka i akta, według których jego ciało „zmienia się w tkankę owa
 {{opracowanie
 W [[glebia-jazni|Głębi Jaźni]] Gregor mówi o sobie słowami bliskimi pierwszego zdania noweli: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. Zaczyna od snu, tak jak Kafka: „Miałem chyba kiedyś niespokojny, koszmarny sen”. U Kafki ojciec rzuca w syna jabłkami. U Gregora z autobusu jabłka wracają w koszmarze o operacji ([[kroje-jablka|Kroję jabłka]]).
 }}
-
-{{opracowanie
-W etapie 4-14 Canto IV pojawia się jako [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — jego historia to pijacka gadanina: gorzała robi z człowieka „całkiem szczerego gościa”, a przy wielu podwładnych „wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ” ([[ampulki-rozpadu|Ampułki rozpadu]]).
-}}

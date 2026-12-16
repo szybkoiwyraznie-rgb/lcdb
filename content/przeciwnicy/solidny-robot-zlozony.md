@@ -27,7 +27,7 @@ Ataki robota to Ranię., WYKRYTO, WYKRYTO: Rana, Wzmocnienie drgań, Burzę., Ch
 ### Canto IV
 
 {{opracowanie
-Podczas ostatniego ataku na pracownię K Corp. (etap 4-14) dołącza do [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W trakcie walk w laboratorium dołącza do [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa

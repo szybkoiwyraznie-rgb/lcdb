@@ -10,7 +10,7 @@ etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14"]
 sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, rod-ostrza, klan-kurokumo]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci]
 dzielnice: [dystrykt-11]
@@ -36,23 +36,23 @@ Po walce z dronami [[niebieskawa-ciecz|Sinclair dostrzega niebieskawą ciecz]]. 
 }}
 
 {{opracowanie
-[[zleceniodawca|Samjo prowadzi ich do dyrektora Dongranga]], a w cztery oczy Dongrang prosi Dantego o udawanie, że nie zna jednego z jego pracowników — „dawnego przyjaciela”.
+[[zleceniodawca|Samjo przedstawia załogę Dongrangowi]]. Na osobności dyrektor wyjawia Dantemu, że wśród Grzeszników ma dawnego przyjaciela. Prosi, by Dante udawał, że nic nie wie o ich znajomości.
 }}
 
 {{opracowanie
-[[rekrutacja|W laboratorium]] pojawia się [[shrenne|Shrenne]], a [[puste-biurka|w pracowni]] okazuje się, że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo zawiera umowę]]: odbicie pracowni w zamian za Złotą Gałąź, przy świadku z biura kontraktowego.
+[[rekrutacja|W laboratorium]] pojawia się [[shrenne|Shrenne]], a [[puste-biurka|w pracowni]] okazuje się, że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo przedstawia warunki]]: odbicie pracowni w zamian za Złotą Gałąź. Podpisaniu umowy ma towarzyszyć świadek z biura kontraktowego.
 }}
 
 {{opracowanie
-[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang nazywa to „zwykłą hodowlą”, a scena urywa się na zapowiedź walki.
+[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang nazywa to „zwykłą hodowlą”, a Dongrang powtarza za nim ostatnie słowo.
 }}
 
 {{opracowanie
-[[organizacja-terrorystyczna|W pracowni Dongranga wtargnęli członkowie Sojuszu Wyzwolenia Techniki]] — ci sami, którzy zajęli pracownię w filii L Corp. — i wypuścili prymitywne roboty bojowe. Ochrona K Corp. ginie mimo ampułek regeneracyjnych, które w kilka sekund przywracają rany.
+[[organizacja-terrorystyczna|Do laboratorium wdziera się Sojusz Wyzwolenia Techniki]]. Dongrang potwierdza, że to oni zajęli filię. Ishmael patrzy, jak ochroniarze nawet nie odwracają głów, gdy roboty tną ich kolegę na kawałki. Hong Lu zastanawia się, czy Grzesznicy też kiedyś tak zobojętnieją.
 }}
 
 {{opracowanie
-[[ampulki-rozpadu|W etapie 4-12 dron K Corp. odmawia Rodion ampułki przy złamaniu]] — a gdy Dante chce się odsunąć, strzela weń ampułką rozpadu dla „dezerterów”. Ishmael przyjmuje cios i się rozpuszcza; Dante obraca zegar.
+[[ampulki-rozpadu|Dron odmawia Rodion leczenia]], bo straciła za mało krwi. Sinclair widzi, jak ochroniarze sami odcinają sobie kończyny, żeby dostać ampułkę. Gdy Dante próbuje się oddalić, dron bierze go za dezertera. Ishmael zasłania go ręką. Jej ciało zaczyna się rozpadać. Dante obraca zegar.
 }}
 
 ## Przeciwnicy
@@ -70,9 +70,9 @@ Kiedy znikają drony, zostaje jeden [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawi
 }}
 
 {{opracowanie
-Napad na pracownię prowadzą [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. W kolejnej odsłonie (etap 4-11, bez fabuły) przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+Napad na pracownię prowadzą [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]].
 }}
 
 {{opracowanie
-W kolejnych atakach na K Corp. (etapy 4-12 i 4-13) Sojusz wystawia [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończone z kulą burzącą]] obok prymitywnych. W ostatniej odsłonie (etap 4-14, bez fabuły) dołącza do nich [[solidny-robot-zlozony|solidny robot złożony]], a przeciwnikiem jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Do walki włączają się też [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]], [[ukonczony-robot-z-kula-burzaca|ich odpowiedniki z kulą burzącą]] i [[solidny-robot-zlozony|solidny robot złożony]].
 }}

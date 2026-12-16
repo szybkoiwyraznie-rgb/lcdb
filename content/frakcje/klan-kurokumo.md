@@ -89,5 +89,5 @@ Dante pisze „chyba”, bo wnioskuje z jednej rozmowy. Kashira z karty domowej 
 ## Wicedowódca
 
 {{opracowanie
-W etapie 4-14 Canto IV przeciwnikiem Grzeszników jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — jego historia to pijacka gadanina o gorzałce: „jak się żyje w Syndykacie… to pod człowiekiem pojawiają się jeden po drugim podwładni”, a przy zbyt wielu „wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ” ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] Klan staje naprzeciw Rodu Ostrza w wojnie o wpływy. Wśród podkomendnych Gregora są Rodia i Ryōshū.
 }}

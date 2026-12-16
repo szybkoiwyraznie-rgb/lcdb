@@ -27,7 +27,7 @@ Ataki robota to Ładowanie… Ognia, Przygniatam., UWAGA, UWAGA: Chwiejność or
 ### Canto IV
 
 {{opracowanie
-Podczas ataku na pracownię K Corp. (etap 4-13) występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W trakcie walk w laboratorium występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa

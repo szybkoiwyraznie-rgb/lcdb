@@ -7,7 +7,7 @@ frakcje: [rod-ostrza]
 kolejnosc: 36
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-15-238-zabojca-rodu-ostrza-outis-tozsamosc.md
-streszczenie: "Tożsamość 00 Rodu Ostrza związana z Outis: Dobycie miecza, Akupunktura, Nurkujący cios, obrona Unik. Historia mówi o uczennicy, która przecięła własnego mistrza."
+streszczenie: "Outis powtarza nauki mistrza, którego sama zabiła. Teraz mówi do własnego ostrza."
 pojecia: [tozsamosci]
 utworzono: 2026-12-15
 ---
@@ -15,11 +15,11 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Tożsamość Zabójca Rodu Ostrza należy do [[rod-ostrza|Rodu Ostrza]] — syndykatu, którego członkowie „wybrali miecz jako sposób na życie”. W etapie 4-11 Canto IV walczy z nią cała załoga ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[outis|Outis]] z [[rod-ostrza|Rodu Ostrza]] pamięta, jak mistrz uczył ją pracy nóg i cięcia w pas. To właśnie jego przecięła wpół.
 }}
 
 {{opracowanie
-Postać wyprowadza trzy ciosy ostrzem: Dobycie miecza (trzy szybkie pchnięcia), Akupunktura (przebicie) i Nurkujący cios (cięcie). Zasłona to Unik. Towarzyszą jej jeszcze zdolności Opanowanie — wzmacniające przeciw rannym — oraz Dobijanie dla pewności, wspierające sojusznika dobijającego osłabionych wrogów.
+Nie wiadomo, czy nauczyciel sam należał do Rodu. Jego uczennica zwraca się teraz do ostrza, jakby to ono mogło jej odpowiedzieć.
 }}
 
 ## Słowa
@@ -82,5 +82,5 @@ Oczy Outis rozbłysły determinacją.
 }}
 
 {{opracowanie
-Historia opisuje członkinię Rodu Ostrza, która „przecięła własnego mistrza w pół” — „usunięcie przeszkody, która tamowało jej nurt, było słusne”. Kończy się słowami: „Jeśli coś stoi na drodze, po prostu to zetnę.” Karta opisuje Tożsamość, nie osobę — czy w etapie 4-11 używa jej ktoś z załogi, nie wynika z rozegranych scen ([[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]]; [[rod-ostrza|Ród Ostrza]]).
+Outis dwukrotnie postanawia niczego nie żałować. Za pierwszym razem chodzi o śmierć mistrza, za drugim o to, że znów dała się ponieść nurtowi. Pomiędzy wspomnieniem lekcji a deklaracją, że zetnie każdą przeszkodę, pada jednak pytanie: „Może jednak powinnam była trzymać się wyznaczonej ścieżki?”
 }}

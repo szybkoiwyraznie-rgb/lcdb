@@ -42,5 +42,5 @@ Notatka mówi tylko o „konflikcie” i to z zastrzeżeniem, że nie wiadomo dl
 ## Zabójca Rodu Ostrza
 
 {{opracowanie
-W etapie 4-11 Canto IV przeciwnikiem Grzeszników jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — według historii tożsamości członek Rodu, który „przeciął własnego mistrza w pół”: „Jeśli coś stoi na drodze, po prostu to zetnę” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+Dla [[zabojca-rodu-ostrza-outis|Outis z Rodu Ostrza]] nawet więź z nauczycielem ustąpiła przed koniecznością przetrwania. Nie wiadomo, czy sam mistrz należał do Rodu.
 }}

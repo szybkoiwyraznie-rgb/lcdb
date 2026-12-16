@@ -7,7 +7,7 @@ frakcje: [klan-kurokumo]
 kolejnosc: 37
 przypisanie: "Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]"
 zapis: rozgrywka/zapisy/2026-12-15-241-wicedowodca-klanu-kurokumo-gregor-tozsamosc.md
-streszczenie: "Tożsamość 00 Klanu Kurokumo związana z Gregorem: Cięcie chmur, Czarna chmura, Rozłupanie czarnej chmury, obrona Garda. Historia to pijacka gadanina wicedowódcy o gorzałce i podwładnych."
+streszczenie: "Gregor ostrzega ludzi Klanu przed szermierzem w słomianym kapeluszu. Sam zamierza się z nim zmierzyć."
 pojecia: [tozsamosci]
 utworzono: 2026-12-15
 ---
@@ -15,11 +15,11 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Tożsamość Wicedowódca Klanu Kurokumo należy do [[klan-kurokumo|Klanu Kurokumo]] — syndykatu, którego wicedowódcą jest [[gregor|Gregor]]. W etapie 4-14 Canto IV walczy z nią cała załoga ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[gregor|Gregor]] trafił do [[klan-kurokumo|Klanu Kurokumo]] z miłości do szermierki. Choć niewielu podzielało jego pasję, szybko awansował na wicedowódcę.
 }}
 
 {{opracowanie
-Włada mieczem po kurokumowsku: Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury, a w obronie staje Garda. Towarzyszą temu jeszcze Kokuuntō oraz Styl miecza Kurokumo — bo jak mówi historia, w Syndykacie „przydatna rzecz ta gorzała”.
+Przy czarce Gregor tłumaczy, jak poznaje nowych podwładnych. Kiedy alkohol rozwiąże im języki, wystarczy mu kilka słów, żeby wyrobić sobie o nich zdanie.
 }}
 
 ## Słowa
@@ -140,5 +140,5 @@ I tak zaczęła się wojna o wpływy.
 }}
 
 {{opracowanie
-Historia pokazuje wicedowódcę po pijaku: gorzała robi z człowieka „całkiem szczerego gościa”, a gdy podwładnych jest za dużo, „wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ” — „przydatna rzecz ta gorzała”. Podwładny próbuje ratować powagę („nie myślicie sobie, że szef jest pijusem tylko dlatego, że tak tu teraz leży”), ale Gregor leży pół godziny na stole i bełkocze. Karta opisuje Tożsamość, nie osobę ([[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]]; [[klan-kurokumo|Klan Kurokumo]]).
+Wieczorem to podwładny dba o powagę szefa, który ledwie trzyma się na nogach. Nazajutrz role się odwracają. Gdy Klan staje naprzeciw Rodu Ostrza, Gregor ostrzega swoich ludzi przed szermierzem w słomianym kapeluszu. Jemu samemu ostrzeżenie daje swobodę: może wziąć najgroźniejszego przeciwnika na siebie.
 }}

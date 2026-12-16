@@ -27,7 +27,7 @@ Ataki robota to Kroję. i Strugam. — oba wymierzone piłą tarczową.
 ### Canto IV
 
 {{opracowanie
-Podczas napadów na pracownię K Corp. występuje obok [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]]; w kolejnych atakach Sojuszu (etapy 4-12–4-14) także obok [[ukonczony-robot-z-pila-tarczowa|ukończonych robotów z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończonych z kulą]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
+W trakcie walk w laboratorium występuje obok [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]]; później także obok [[ukonczony-robot-z-pila-tarczowa|ukończonych robotów z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończonych z kulą]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa

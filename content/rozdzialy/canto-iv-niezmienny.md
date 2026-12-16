@@ -9,7 +9,7 @@ numer: 7
 status: w-toku
 epizody: [klient-i-galaz]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, rod-ostrza, klan-kurokumo]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
@@ -34,5 +34,5 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 }}
 
 {{opracowanie
-Klientem okazuje się [[dongrang|Dongrang]] z [[laboratorium-k-corp|laboratorium K Corp.]] — [[zleceniodawca|w cztery oczy prosi Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela” wśród Grzeszników. [[rekrutacja|W holu]] pojawia się Shrenne, a [[puste-biurka|w pracowni]] zespół Dongranga okazuje się ofiarą zamachu. [[umowa-z-k-corp|Samjo oferuje]] odbicie zajętej pracowni w zamian za Złotą Gałąź. [[ampulki-regeneracyjne|W pracowni ulepszania]] Yi Sang patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”. [[organizacja-terrorystyczna|Potem do pracowni wpada Sojusz Wyzwolenia Techniki]] z robotami bojowymi, a ochrona K Corp. okazuje się „nieśmiertelna” dzięki ampułkom — [[meursault|Meursault]]: „każda ocena staje się sprawą drugorzędną”. [[ampulki-rozpadu|W etapie 4-12]] dron K Corp. karze „dezerterów” ampułką rozpadu: Ishmael się rozpuszcza, Dante obraca zegar.
+[[dongrang|Dongrang]] chce odzyskać pracownię w dawnej filii L Corp. W zamian za pomoc Grzesznicy mają dostać [[umowa-z-k-corp|Złotą Gałąź]]. Zanim opuszczą laboratorium K Corp., [[organizacja-terrorystyczna|napastnicy sami docierają na piętro badaczy]]. Wśród sprzymierzeńców Grzesznicy rozpoznają ochroniarzy z punktu kontrolnego. To jednak właśnie [[ampulki-rozpadu|dron mający leczyć rannych]] omal nie zabija Dantego. Za próbę odwrotu Kierownika płaci Ishmael.
 }}

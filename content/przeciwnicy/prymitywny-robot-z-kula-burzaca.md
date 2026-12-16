@@ -27,7 +27,7 @@ Ataki robota to Ładowanie… Ognia i Przygniatam. — oba kulą burzącą.
 ### Canto IV
 
 {{opracowanie
-Podczas napadów na pracownię K Corp. występuje obok [[prymitywny-robot-z-pila-tarczowa|robotów z piłą tarczową]]; w kolejnych atakach Sojuszu (etapy 4-12–4-14) także obok ukończonych robotów, a w ostatnim także obok [[solidny-robot-zlozony|solidnego robota złożonego]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
+W trakcie walk w laboratorium występuje obok [[prymitywny-robot-z-pila-tarczowa|robotów z piłą tarczową]]; później także obok ukończonych robotów, a pod koniec obok [[solidny-robot-zlozony|solidnego robota złożonego]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa

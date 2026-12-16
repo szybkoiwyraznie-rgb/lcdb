@@ -27,7 +27,7 @@ Ataki robota to Kroję., Strugam., Piła… Opuszczam. oraz Tryb obronny.
 ### Canto IV
 
 {{opracowanie
-Podczas ataku na pracownię K Corp. (etap 4-12) występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W trakcie walk w laboratorium występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}
 
 ## Nazwa
