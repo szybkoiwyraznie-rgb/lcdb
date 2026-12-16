@@ -12,7 +12,7 @@ miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
-pojecia: [anomalie, osobliwosc, zlote-galezie]
+pojecia: [osobliwosc]
 sekcje_analizy: ["Organizacja terrorystyczna → Organizacja terrorystyczna"]
 utworzono: 2026-12-15
 ---
@@ -128,6 +128,10 @@ Sinclair nie widzi w nich wyszkolonych wojowników. Samjo wyjaśnia, że walkę 
 
 {{opracowanie
 Ochroniarzy z punktu kontrolnego zdradza rytm kroków. Samjo nazywa ich nieśmiertelnymi, choć zaraz stawia warunki: ranny nie może stracić głowy, a ampułka musi dotrzeć na czas, zanim mózg przestanie pracować. Ishmael widzi, że nikt nawet nie spogląda na ciętego na kawałki kolegę. [[hong-lu|Hong Lu]] pyta, czy Grzesznicy też kiedyś zobojętnieją. Oni również wiedzą, jak szybko można wrócić do życia.
+}}
+
+{{model pewnosc=80 pytanie="Czy Grzesznicy już przypominają ochronę K Corp.?"
+Hong Lu pyta o przyszłość, ale [[dwie-smazalnie|przed smażalnią]] to Samjo patrzył, jak Grzesznicy walczą, choć obok kona ich towarzysz. Zapamiętał nawet śmiech niektórych z nich. Teraz Ishmael ze zgrozą dostrzega podobną obojętność u ochroniarzy. To, że sama jeszcze potrafi się nią przerazić, może być najważniejszą różnicą.
 }}
 
 {{opracowanie

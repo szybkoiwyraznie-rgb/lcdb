@@ -12,7 +12,7 @@ miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb]
 watki: [surowe-kury]
-pojecia: [anomalie, osobliwosc]
+pojecia: [osobliwosc]
 sekcje_analizy: ["Ampułki regeneracyjne → Ampułki regeneracyjne"]
 utworzono: 2026-12-15
 ---

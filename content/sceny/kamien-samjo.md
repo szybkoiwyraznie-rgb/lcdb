@@ -124,10 +124,10 @@ Gdy kurza głowa jest już tuż przed nimi, [[gregor|Gregor]] szuka winnego wśr
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-W buddyzmie mahajana bodhisattwa odkłada własne wyzwolenie, żeby złagodzić cierpienie wszystkich istot — stąd „miłosierne jak sam bodhisattwa” w słowach [[samjo|Samjo]] o [[bodhisattwa-chicken|smażalni]]; więcej o tej idei w [[bodhisattwa|bodhisattwie]]. {{zrodlo tytul="Bodhisattva — Encyclopaedia Britannica" adres="https://www.britannica.com/topic/bodhisattva" data="2026-12-15"}}
+W buddyzmie mahajany drogę [[bodhisattwa|bodhisattwy]] wyznacza współczucie dla wszystkich istot. {{zrodlo tytul="Bodhisattva — Encyclopaedia Britannica" adres="https://www.britannica.com/topic/bodhisattva" data="2026-12-15"}}
 }}
 
-{{model
+{{model pewnosc=70 pytanie="Komu przysługuje miłosierdzie w Bodhisattwa Chicken?"
 Samjo mierzy miłosierdzie wielkością porcji. Gregor odwraca tę perspektywę, kiedy wyobraża sobie żal kur z piekła. Zaraz jednak żartuje, że mogło je rozgniewać niedojedzone skrzydełko Sinclaira.
 }}
 

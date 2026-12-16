@@ -5,7 +5,7 @@ tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
 stan: w-toku
 postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, puste-biurka, ampulki-regeneracyjne, organizacja-terrorystyczna]
 epizody: [kurczaki-w-gniezdzie, klient-i-galaz]
 rozdzialy: [intervallo-i-hell-s-chicken, canto-iv-niezmienny]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]

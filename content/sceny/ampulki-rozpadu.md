@@ -11,8 +11,8 @@ postacie: [dante, gregor, dongrang, ryoshu, rodion, sinclair, samjo, ishmael, ou
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
-watki: [polujacy-na-zlote-galezie, surowe-kury]
-pojecia: [anomalie, osobliwosc, cofanie-zegara, zlote-galezie]
+watki: [polujacy-na-zlote-galezie]
+pojecia: [osobliwosc, cofanie-zegara]
 sekcje_analizy: ["Ampułki rozpadu → Ampułki rozpadu"]
 utworzono: 2026-12-15
 ---
@@ -122,5 +122,5 @@ Faust przytacza wynik symulacji: szanse zwycięstwa wzrosły o 23,5%. Outis bron
 }}
 
 {{opracowanie
-Dante patrzy, jak Ishmael się rozpada. Faust ponagla go, dopóki serce powinno być całe. Ishmael pyta, co się z nią stanie. Zamiast odpowiedzi przychodzi ból [[cofanie-zegara|obrotu wskazówek]]. Yi Sang w milczeniu śledzi wzrokiem fiolki toczące się po podłodze.
+Dante patrzy, jak Ishmael się rozpada. Faust ponagla go, bo serce Ishmael powinno być jeszcze nietknięte. Ishmael pyta, co się z nią stanie. Zamiast odpowiedzi przychodzi ból [[cofanie-zegara|obrotu wskazówek]]. Yi Sang w milczeniu śledzi wzrokiem fiolki toczące się po podłodze.
 }}

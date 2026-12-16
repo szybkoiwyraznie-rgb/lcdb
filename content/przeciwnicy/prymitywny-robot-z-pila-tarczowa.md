@@ -2,7 +2,7 @@
 typ: przeciwnik
 slug: prymitywny-robot-z-pila-tarczowa
 tytul: Prymitywny robot z piłą tarczową
-streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z piłą tarczową. Porusza się szybciej niż towarzyszący jej robot z kulą burzącą."
+streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z piłą tarczową. Razem z robotami z kulą burzącą zastępuje drogę Grzesznikom."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
@@ -13,7 +13,7 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Prymitywny robot z piłą tarczową walczy po stronie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]. Porusza się szybciej niż towarzyszący jej robot z kulą burzącą.
+Prymitywny robot z piłą tarczową walczy po stronie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]. Razem z robotami z kulą burzącą zastępuje drogę Grzesznikom.
 }}
 
 ## Ciosy

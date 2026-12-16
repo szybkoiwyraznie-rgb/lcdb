@@ -12,7 +12,7 @@ miejsca: [laboratorium-k-corp, filie-l-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, lobotomy-corporation]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
-pojecia: [anomalie, znieksztalcenie]
+pojecia: [anomalie, znieksztalcenie, zlote-galezie]
 sekcje_analizy: ["Pracownia → Pracownia"]
 utworzono: 2026-12-15
 ---

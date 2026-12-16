@@ -19,11 +19,11 @@ utworzono: 2026-12-15
 }}
 
 {{opracowanie
-Przy czarce Gregor tłumaczy, jak poznaje nowych podwładnych. Kiedy alkohol rozwiąże im języki, wystarczy mu kilka słów, żeby wyrobić sobie o nich zdanie.
+Gregor przekonuje, że poznaje żółtodziobów, kiedy uznają go za nieszkodliwego pijaka i zaczynają mówić szczerze. Właśnie zdradza im tę sztuczkę, leżąc policzkiem na stole. Wierny podwładny na próżno próbuje go uciszyć.
 }}
 
 {{opracowanie
-Styl miecza Kurokumo wraca w słowach, którymi Gregor dodaje swoim ludziom odwagi. Obiecuje, że potną przeciwników jak chmurki na niebie. Ten sam obraz niosą nazwy jego technik: Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury. Do tej tradycji należy również Kokuuntō.
+Kokuuntō i Styl miecza Kurokumo przypominają o tradycji, za którą tęskni. Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury mają w sobie ten sam obraz, po który sięga przed starciem: „Potniemy ich jak chmurki na niebie!” W obronie służy mu Garda.
 }}
 
 ## Słowa
@@ -144,5 +144,9 @@ I tak zaczęła się wojna o wpływy.
 }}
 
 {{opracowanie
-Wieczorem to podwładny dba o powagę szefa, który ledwie trzyma się na nogach. Nazajutrz role się odwracają. Gdy Klan staje naprzeciw Rodu Ostrza, Gregor ostrzega swoich ludzi przed szermierzem w słomianym kapeluszu. Jemu samemu ostrzeżenie daje swobodę: może wziąć najgroźniejszego przeciwnika na siebie.
+Podwładny mówi o terenie, na który zapuszcza się [[rod-ostrza|Ród Ostrza]]. Gregor mówi o zmarnowanych latach. Chciał trafić między mistrzów, a bije się na rozkaz za grosze. Podejrzewa, że po podporządkowaniu Klanu [[kciuk|Kciukowi]] najlepsi szermierze odeszli zakładać własne szkoły. Jego rozmówca boi się choćby usłyszeć taką krytykę.
+}}
+
+{{opracowanie
+W przeddzień starcia podwładny broni powagi szefa. Nazajutrz wystarcza jedno ostrzeżenie Gregora, żeby ludzie Klanu zaczęli szeptać między sobą o przeciwniku w słomianym kapeluszu. Wicedowódca spełnił swój obowiązek. Teraz sam może skrzyżować miecz z człowiekiem, na którego tak czekał.
 }}

@@ -105,7 +105,7 @@ Po geście Faust rozlega się śmiech. [[inwazja-siegfrieda|Vergilius]] wita prz
 }}
 
 {{opracowanie
-Śmiech, którym kończy się ta scena, ma twarz: to [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, który wpada do hali na „Code Purple” i zamawia u niego reedukację Grzeszników ([[inwazja-siegfrieda|Siegfried]]).
+[[siegfried|Siegfried]] mówi, że przygnał na Code Purple. Teraz to [[vergilius|Vergilius]] prosi go o „porządną, ognistą reedukację” Grzeszników.
 }}
 
 {{opracowanie

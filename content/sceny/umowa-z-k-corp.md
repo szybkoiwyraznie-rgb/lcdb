@@ -8,10 +8,10 @@ kolejnosc: 137
 streszczenie: "Przy biurku zarezerwowanym dla nowego pracownika Samjo przedstawia warunki wymiany. Za odzyskanie pracowni Limbus Company ma dostać prawo własności do Złotej Gałęzi."
 zapis: rozgrywka/zapisy/2026-12-15-235-canto-iv-niezmienny-etapy-4-7-4-9.md
 postacie: [dante, dongrang, ishmael, samjo, faust, gregor, sinclair, hong-lu, rodion]
-miejsca: [laboratorium-k-corp]
+miejsca: [laboratorium-k-corp, filie-l-corp]
 dzielnice: [dystrykt-11]
-frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, los-mariachis]
-watki: [polujacy-na-zlote-galezie, surowe-kury]
+frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, j-corp, los-mariachis]
+watki: [polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie]
 sekcje_analizy: ["Zarezerwowane biurko i umowa → Zarezerwowane biurko i umowa"]
 utworzono: 2026-12-15

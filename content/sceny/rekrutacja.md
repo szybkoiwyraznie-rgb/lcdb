@@ -11,8 +11,8 @@ postacie: [dante, dongrang, samjo, sinclair, rodion, ishmael, faust, yi-sang]
 miejsca: [laboratorium-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb]
-watki: [surowe-kury]
-pojecia: [anomalie]
+watki: []
+pojecia: []
 sekcje_analizy: ["Hol i korytarz → Hol i korytarz"]
 utworzono: 2026-12-15
 ---

@@ -16,7 +16,7 @@
 
 ## 2026-12-15 — Miłosierne jak sam bodhisattwa
 
-Nazwa [[bodhisattwa-chicken|smażalni]] i słowa [[samjo|Samjo]] prowadzą do [[bodhisattwa|bodhisattwy]] — istoty, która z współczucia odkłada własne wyzwolenie dla dobra wszystkich. Jednocześnie [[gregor|Gregor]] widzi w napastnikach kury, które „z żalem w sercu wylazły z samego piekła” — obraz piekła znany z [[obraz-piekla|opowiadania Akutagawy]]. Stado samo nazywa się rosołkami, a Bongi to imię [[maskotka-bongi|maskotki]] kucharza z sąsiedniego baru.
+[[samjo|Samjo]] porównuje hojność [[bodhisattwa-chicken|smażalni]] do miłosierdzia [[bodhisattwa|bodhisattwy]]. [[gregor|Gregor]] widzi w napastnikach kury, które „z żalem w sercu wylazły z samego piekła”. Po ataku to [[zaginiony-przepis|Heathcliff mówi o rosołkach]]. Bongi jest też imieniem [[maskotka-bongi|maskotki]] kucharza z sąsiedniego baru.
 
 ## 2026-12-12 — Drobne zgrzyty
 

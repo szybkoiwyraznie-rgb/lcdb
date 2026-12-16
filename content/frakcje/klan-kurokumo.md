@@ -47,7 +47,7 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Klan Kurokumo to syndykat podległy Palcowi — samemu [[kciuk|Kciukowi]], który ponad wszystko ceni dyscyplinę, zasady i hierarchię, także w rangach swoich Syndykatów: od kumicho przez kashirę i zastępcę po wakashu, a słowo przełożonego jest tym świętsze, im niżej stoi. Za nieposłuszeństwo według słów opowieści obcina się palce, ręce, a nawet głowy. Wakashu Hong Lu — najniższy z rang — jednak nie tylko unika tego losu, lecz prowadzi ludzi: „Upatrzyłem już sobie przydatnych ludzi. Biorę ich i załatwiam sprawę jak zwykle, tak?” — bo kashira przyznaje: „do ludzi to masz rękę jak nikt…”, a do zleceń dorzuca mu jeszcze „sprawę grzecznych form”. W lustrze [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] klan pełni [[hong-lu|Hong Lu]] ([[tozsamosci|Tożsamości]]).
+Klan Kurokumo podlega [[kciuk|Kciukowi]]. Od niższych rang wymaga tym większego posłuszeństwa. Tymczasem [[wakashu-klanu-kurokumo-hong-lu|Hong Lu]] poprawia zwracającego się do niego kashirę. Ten, choć wściekły, pozwala mu samemu dobrać ludzi do zadania. Prośbę o grzeczniejsze zachowanie dorzuca na koniec.
 }}
 
 {{model pewnosc=50 pytanie="Czy Klan Kurokumo i rodzina Środkowego Palca mają wspólny szczyt?"
@@ -75,19 +75,19 @@ Z tego, co usłyszałem od Grzeszników w Tożsamościach, Klan jest w jakimś k
 }}
 
 {{opracowanie
-Notatka daje Klanowi to, czego karta dotąd nie miała: opis z zewnątrz. Kurokumo to „wielka organizacja, głęboko zakorzeniona w Zaułkach”, rozpoznawalna po „długich, jednosiecznych mieczach w pochwach i czarnych, powiewających strojach”. Utrzymuje się z haraczu ściąganego od kupców „w zamian za ochronę, raczej na papierze” — i to zdanie tłumaczy, dlaczego kashira z karty domowej nie wygląda na kogoś, kto chroni kogokolwiek.
+Dante rozpoznaje ludzi Klanu po czarnych strojach i długich mieczach. Kupcy z Zaułków płacą im haracz. Kierownik wątpi, czy w zamian rzeczywiście mogą liczyć na ochronę.
 }}
 
 {{opracowanie
-Dante notuje też hierarchię ostrożnie: „Panuje tam chyba jakaś hierarchia, choć nie absolutna. Na ogół wykonuje się rozkazy… Choć, sądząc po rozmowie z Hong Lu, zdarzają się wyjątki”. To ten sam wyjątek, który w scenie z [[wakashu-klanu-kurokumo-hong-lu|Wakashu Klanu Kurokumo]] nazywa się bezczelnością — [[hong-lu|Hong Lu]] mówi kashirze „Nie ‘gnojku’, tylko Hong Lu” i nadal prowadzi ludzi. Notatka wspomina też konflikt z [[rod-ostrza|Rodem Ostrza]], którego powodu Dante nie ustalił ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+O konflikcie z [[rod-ostrza|Rodem Ostrza]] Dante dowiedział się od Grzeszników w Tożsamościach. Powodu sporu nie zdołał ustalić.
 }}
 
 {{model pewnosc=45 pytanie="Czy hierarchia Kurokumo jest naprawdę „nie absolutna”? "
-Dante pisze „chyba”, bo wnioskuje z jednej rozmowy. Kashira z karty domowej przyznaje, że „słowo przełożonego jest tym świętsze, im niżej stoi”, a mimo to toleruje Hong Lu — więc albo jego wyjątek jest przywilejem rangi, albo Klan toleruje więcej, niż mówi. Notatka nie rozstrzyga, czy „nie absolutna” znaczy „elastyczna”, czy tylko „nie wszędzie taka sama” ([[klan-kurokumo|Klan Kurokumo]]).
+Dante pisze „chyba”, bo wnioskuje z jednej rozmowy. Kashira toleruje bezczelność Hong Lu mimo jego niskiej rangi — więc albo jego wyjątek jest osobistym przywilejem, albo Klan toleruje więcej, niż mówi. Notatka nie rozstrzyga, czy „nie absolutna” znaczy „elastyczna”, czy tylko „nie wszędzie taka sama” ([[klan-kurokumo|Klan Kurokumo]]).
 }}
 
 ## Wicedowódca
 
 {{opracowanie
-W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] Klan staje naprzeciw Rodu Ostrza w wojnie o wpływy. Wśród podkomendnych Gregora są Rodia i Ryōshū.
+W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] podwładni szykują się do wojny o wpływy z Rodem Ostrza. Gregorowi bardziej niż na terenie zależy na spotkaniu z szermierzami, którzy traktują miecz równie poważnie jak on. Gdy ostrzega swoich ludzi przed przeciwnikiem w słomianym kapeluszu, wśród słuchających są Rodia i Ryōshū.
 }}

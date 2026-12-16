@@ -44,7 +44,7 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 }}
 
 {{opracowanie
-[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang nazywa to „zwykłą hodowlą”, a Dongrang powtarza za nim ostatnie słowo.
+[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang patrzy na dyrektora i mówi: „Nie, to zwykła hodowla.” Dongrang powtarza za nim ostatnie słowo.
 }}
 
 {{opracowanie
@@ -70,9 +70,13 @@ Kiedy znikają drony, zostaje jeden [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawi
 }}
 
 {{opracowanie
-Napad na pracownię prowadzą [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]].
+[[organizacja-terrorystyczna|W laboratorium]] naprzeciw Grzeszników stają kolejno dwie takie same grupy maszyn. W każdej są dwa [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i trzy [[prymitywny-robot-z-kula-burzaca|z kulą burzącą]].
 }}
 
 {{opracowanie
-Do walki włączają się też [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]], [[ukonczony-robot-z-kula-burzaca|ich odpowiedniki z kulą burzącą]] i [[solidny-robot-zlozony|solidny robot złożony]].
+Kolejna piątka ma aż cztery piły: dwie niosą [[ukonczony-robot-z-pila-tarczowa|ukończone roboty]], dwie prymitywne. Piąta maszyna ma kulę burzącą. Potem proporcje się odwracają: na jedną piłę przypadają cztery kule, w tym dwie u [[ukonczony-robot-z-kula-burzaca|ukończonych robotów]].
+}}
+
+{{opracowanie
+Wreszcie nadciągają po dwa prymitywne roboty obu rodzajów. Za nimi podąża druga taka czwórka, a wraz z nią [[solidny-robot-zlozony|solidny robot złożony]].
 }}

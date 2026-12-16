@@ -23,7 +23,7 @@ Nie wiadomo, czy nauczyciel sam należał do Rodu. Jego uczennica zwraca się te
 }}
 
 {{opracowanie
-Dobycie miecza, Akupunktura i Nurkujący cios to techniki Outis. Dwie nazwy oddają jej stosunek do walki: Opanowanie i Dobijanie dla pewności.
+Dobycie miecza, Akupunktura i Nurkujący cios to techniki Outis. W obronie stosuje Unik. Opanowanie i Dobijanie dla pewności przywodzą na myśl jej przekonanie, że noszenie miecza uczy spokoju i szybkości.
 }}
 
 ## Słowa
@@ -87,4 +87,8 @@ Oczy Outis rozbłysły determinacją.
 
 {{opracowanie
 Outis dwukrotnie postanawia niczego nie żałować. Za pierwszym razem chodzi o śmierć mistrza, za drugim o to, że znów dała się ponieść nurtowi. Pomiędzy wspomnieniem lekcji a deklaracją, że zetnie każdą przeszkodę, pada jednak pytanie: „Może jednak powinnam była trzymać się wyznaczonej ścieżki?”
+}}
+
+{{model pewnosc=75 pytanie="Czy Outis łatwiej przeciąć więź, niż zapomnieć o człowieku?"
+Kierownikowi radzi przeciąć nawet własne serce, jeśli trzeba. Kiedy jednak wspomina o plamach krwi, które można dziś usunąć w mgnieniu oka, w jej głosie słychać wyrzut: „Jakby należało równie lekko zapominać o śmierci.” Sama wciąż pamięta słowa człowieka, którego zabiła.
 }}
