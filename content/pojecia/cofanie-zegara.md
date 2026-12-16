@@ -92,3 +92,9 @@ Kiedy [[niebieskawa-ciecz|Heathcliff pada]], Outis przypomina Dantemu, że go os
 {{opracowanie
 [[koniec-petli|Po walce z Bykiem]] Dante wspomina całą pętlę bólu. W krótkim meldunku Faust o powodzeniu nie ma miejsca na to, ile razy umierali i wracali jego towarzysze.
 }}
+
+## Przywracanie
+
+{{opracowanie
+Gdy Dongrang postanawia iść z Grzesznikami, [[odzyskanie|Faust uprzedza go]], że obserwacja Dantego niewiele da badaczowi ampułek. [[osobliwosc|K Corp.]] regeneruje. Kierownik przywraca. Nie wyjaśnia dyrektorowi, jak to robi.
+}}

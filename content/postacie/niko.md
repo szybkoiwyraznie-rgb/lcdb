@@ -1,0 +1,32 @@
+---
+typ: postac
+slug: niko
+tytul: Niko
+rola: drugoplanowa
+przydzial: Szef Warsztatu Różany Klucz
+pierwsze_wystapienie: odzyskanie
+miejsca: [laboratorium-k-corp, filie-l-corp]
+dzielnica: dystrykt-11
+frakcje: [warsztat-rozany-klucz]
+utworzono: 2026-12-16
+---
+
+## Portret
+
+{{opracowanie
+Szef [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Z równą swobodą żartuje o tym, jak działa na wrogów sama obecność jego Fikserów, i ocenia niebezpieczeństwo wśród unieruchomionych maszyn.
+}}
+
+## Podróż
+
+### Canto IV
+
+{{opracowanie
+[[odzyskanie|Przychodzi z Shrenne]] na pomoc wyczerpanym Grzesznikom. W drodze do filii wdaje się w rozmowę o kasynach. W środku [[glos-ze-zlomu|rozpoznaje niebezpieczeństwo]], gdy Gregor podchodzi do głośnika.
+}}
+
+## Relacje
+
+{{opracowanie
+[[shrenne|Shrenne]] współpracuje z jego Warsztatem przy obecnym projekcie. Z jej słów wynika, że Fikserzy gościli już w laboratorium wielokrotnie.
+}}

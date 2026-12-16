@@ -7,10 +7,10 @@ kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
 etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci, technologia, ampulkowy-pomocnik]
 dzielnice: [dystrykt-11]
@@ -55,6 +55,10 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[ampulki-rozpadu|Dron odmawia Rodion leczenia]], bo straciła za mało krwi. Sinclair widzi, jak ochroniarze sami odcinają sobie kończyny, żeby dostać ampułkę. Gdy Dante próbuje się oddalić, dron bierze go za dezertera. Ishmael zasłania go ręką. Jej ciało zaczyna się rozpadać. Dante obraca zegar.
 }}
 
+{{opracowanie
+[[odzyskanie|Shrenne sprowadza posiłki]]. Napastnicy wycofują się. Do filii idą także badacze i Fikserzy z Warsztatu Różany Klucz. [[gwar-w-drodze|Gwar rozmów]] nie milknie nawet u celu. [[wiek-czlowieka|Dongrang zapowiada kres ery człowieka]], a po walce z robotami zachwyca się pomysłowością przeciwników. [[glos-ze-zlomu|Heathcliff w ostatniej chwili odpycha Gregora od maszyny]].
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -79,4 +83,8 @@ Kolejna piątka ma aż cztery piły: dwie niosą [[ukonczony-robot-z-pila-tarczo
 
 {{opracowanie
 Wreszcie nadciągają po dwa prymitywne roboty obu rodzajów. Za nimi podąża druga taka czwórka, a wraz z nią [[solidny-robot-zlozony|solidny robot złożony]].
+}}
+
+{{opracowanie
+W [[wiek-czlowieka|filii L Corp.]] na Grzeszników czeka jeden [[prymitywny-robot-z-pila-tarczowa|prymitywny robot z piłą tarczową]] i cztery [[prymitywny-robot-z-kula-burzaca|prymitywne roboty z kulą burzącą]].
 }}

@@ -5,7 +5,7 @@ tytul: Prymitywny robot z kulą burzącą
 streszczenie: "Robot Sojuszu Wyzwolenia Techniki. Tam, gdzie inne maszyny tną piłami, ten uderza kulą burzącą."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-15
 ---
@@ -28,6 +28,10 @@ Prymitywny robot z kulą burzącą walczy po stronie [[sojusz-wyzwolenia-technik
 
 {{opracowanie
 W [[organizacja-terrorystyczna|laboratorium K Corp.]] kolejne dwie piątki maszyn mają po trzy roboty z kulą i po dwa [[prymitywny-robot-z-pila-tarczowa|z piłą]]. Później roboty z kulą towarzyszą też [[solidny-robot-zlozony|robotowi złożonemu]].
+}}
+
+{{opracowanie
+W [[wiek-czlowieka|filii L Corp.]] walczą razem cztery roboty z kulą burzącą i jeden z piłą tarczową.
 }}
 
 ## Nazwa

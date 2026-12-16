@@ -37,3 +37,9 @@ W dawnej [[filie-l-corp|filii]] zostały trzy komplety [[ego|E.G.O]]. Sinclair w
 {{opracowanie
 Zamiast stawać do walki osobiście, wysyłają [[prymitywny-robot-z-pila-tarczowa|roboty]]. Rozmowa napastników zdradza, że liczą się z możliwością powrotu rannych do życia. Wyśmiewają przypuszczenie Sinclaira, że chcą uwolnić zwierzęta. Z zainteresowaniem słuchają za to Faust, gdy podsuwa im sposób na zastąpienie trudno dostępnych części.
 }}
+
+## Głos w filii
+
+{{opracowanie
+Po [[odzyskanie|przybyciu Fikserów]] napastnicy wycofują się. W filii [[glos-ze-zlomu|głos z głośnika]] odrzuca zarzut tchórzostwa. Dongrang podziwia pułapkę, choć nie wie, kto ją zaprojektował.
+}}

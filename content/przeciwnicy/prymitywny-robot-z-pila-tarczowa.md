@@ -5,7 +5,7 @@ tytul: Prymitywny robot z piłą tarczową
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z piłą tarczową. Razem z robotami z kulą burzącą zastępuje drogę Grzesznikom."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-15
 ---
@@ -28,6 +28,10 @@ Dwa rodzaje cięć piłą noszą nazwy: Kroję. oraz Strugam.
 
 {{opracowanie
 W [[organizacja-terrorystyczna|napadzie na laboratorium]] dwóm takim maszynom towarzyszą trzy [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]]. W takim samym składzie nadciąga kolejna piątka.
+}}
+
+{{opracowanie
+W [[wiek-czlowieka|filii L Corp.]] walczą razem cztery roboty z kulą burzącą i jeden z piłą tarczową.
 }}
 
 ## Nazwa

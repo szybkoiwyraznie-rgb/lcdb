@@ -3,7 +3,7 @@ typ: frakcja
 slug: warsztat-rozany-klucz
 tytul: Warsztat Różany Klucz
 rodzaj: warsztat
-postacie: [meursault]
+postacie: [meursault, niko, shrenne]
 pojecia: [warsztaty, fikserzy, tabu-miasta]
 utworzono: 2026-12-12
 ---
@@ -22,4 +22,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi pora na wypełnienie dokumentów, nawet ten, kto przyszedł spytać o postępy, woli zostawić je na jego biurku.
+}}
+
+## Posiłki dla laboratorium
+
+{{opracowanie
+[[shrenne|Shrenne]] sprowadza współpracujących z jej zespołem Fikserów. Ich szef [[niko|Niko]] przedstawia się tuż przed [[odzyskanie|odwrotem napastników]]. Samjo przypisuje koszt delegacji działowi Shrenne.
 }}

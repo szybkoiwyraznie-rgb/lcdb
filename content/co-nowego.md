@@ -1,3 +1,9 @@
+## 2026-12-16 — Po co wracać do filii
+
+[[odzyskanie|Shrenne straciła trzech kolegów]]. Dongrang chce odzyskać zdjęcia, Samjo pamięta o dokumentach. [[gwar-w-drodze|W drodze]] dołączają do rozmowy Fikserzy z Warsztatu Różany Klucz. [[wiek-czlowieka|W filii]] dyrektor mówi o najlepszych umysłach. Wkrótce chciałby poznać autora [[glos-ze-zlomu|pułapki, od której Heathcliff odpycha Gregora]].
+
+W innym świecie [[pierwszy-oficer-pequoda-yi-sang|Yi Sang]] uczy marynarzy, jak przetrwać kolejny dzień. Sam marzy już tylko o końcu rejsu.
+
 ## 2026-12-16 — Zawsze na straży zdrowia
 
 [[ampulkowy-pomocnik|Ampułkowy pomocnik]] najpierw obiecuje Rodion zastrzyk, a zaraz potem odmawia. [[sinclair|Sinclair]] widzi, co robią ochroniarze, żeby zasłużyć na leczenie. Chwilę wcześniej Faust tłumaczyła, dlaczego w niektórych Gniazdach nawet na [[technologia|wzmocnienie własnego ciała]] trzeba mieć odpowiednie kwalifikacje.

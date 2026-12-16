@@ -5,7 +5,7 @@ tytul: Shrenne
 rola: drugoplanowa
 przydzial: Kierowniczka zespołu sąsiedniego działu K Corp.
 pierwsze_wystapienie: puste-biurka
-miejsca: [laboratorium-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp]
 dzielnica: dystrykt-11
 watki: []
 frakcje: [k-corp]
@@ -24,6 +24,10 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 
 {{opracowanie
 [[puste-biurka|Przerywa Dongrangowi w pracowni]], gdy ten chce wreszcie przedstawić zlecenie. Pyta, czy urządza wycieczki po firmie. Kiedy zarzuca mu marnowanie pieniędzy na świadczenia, dyrektor przypomina jej, kto zdobył puchar za Najlepszy Dział. Samjo zapewnia, że wyliczenie wszystkich przywilejów zwycięzców zajęłoby mu noc.
+}}
+
+{{opracowanie
+[[odzyskanie|Sprowadza Fikserów]] z [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. W zamachu straciła trzech kolegów. Gdy Samjo przelicza udział jej działu na korzyści, Shrenne odmawia takiego rachunku. Do [[glos-ze-zlomu|filii]] zabiera zapas ampułek.
 }}
 
 ## Relacje

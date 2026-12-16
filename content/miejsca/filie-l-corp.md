@@ -136,3 +136,9 @@ Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma
 {{opracowanie
 [[umowa-z-k-corp|Za odbicie pracowni]] Samjo proponuje Limbus Company prawo własności do znalezionej przez K Corp. Złotej Gałęzi. Nie mówi, czy napastnicy w ogóle jej szukali.
 }}
+
+## Powrót badaczy
+
+{{opracowanie
+[[wiek-czlowieka|Dongrang zapewnia Dantego]], że nie spotkają tu Anomalii. Po starciu z robotami nie widać też członków Sojuszu. [[glos-ze-zlomu|Głos jednego z nich]] dobiega z unieruchomionej maszyny.
+}}

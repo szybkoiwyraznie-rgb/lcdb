@@ -5,7 +5,7 @@ tytul: Samjo
 rola: drugoplanowa
 przydzial: Laboratorium Działu Ulepszania Zasobów Żywności K Corp.
 pierwsze_wystapienie: kamien-samjo
-miejsca: [bodhisattwa-chicken, bar-u-eunbong, laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, bodhisattwa-chicken, bar-u-eunbong, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
@@ -46,6 +46,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 
 {{opracowanie
 [[ampulki-rozpadu|Gdy dron trafia Ishmael]], Samjo przeprasza za pominięcie gości wśród wyjątków. Samej zasady karania uciekinierów nie kwestionuje. Na pytanie Gregora, czemu maszyny nie walczą w pierwszym szeregu, odpowiada porównaniem ceny drona z wartością pracowników.
+}}
+
+{{opracowanie
+[[odzyskanie|Przypomina dyrektorowi o tajnych dokumentach]], gdy ten wylicza zostawione w filii pamiątki. Na wieść o śmierci trzech kolegów Shrenne milknie na chwilę, po czym ustala, kto zapłaci za Fikserów.
 }}
 
 ## Relacje

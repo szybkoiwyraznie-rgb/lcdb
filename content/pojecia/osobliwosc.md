@@ -21,6 +21,12 @@ interpretacje:
     pewnosc: 65
     poprzednio: |
       Vergilius zestawia jedno z drugim w jednym zdaniu, a słowo „Osobliwość” jest w Mieście nazwą własną technologii Skrzydeł — nie zwykłym porównaniem. [[dante|Dante]] cofa [[cofanie-zegara|zegar]] i płaci za to bólem; pociski K Corp. leczą, nic nie kosztując. Najpewniej więc przewodnik mówi o pokrewieństwie skutku, nie źródła, i wie o tym więcej, niż zdradza ([[k-corp|K Corp.]]; [[vergilius|Vergilius]]).
+  - data: "2026-12-16 12:00"
+    fragment: "Osobliwość K Corp."
+    zmiana: Faust rozróżnia regenerację i przywracanie. Nie rozstrzyga intencji Vergiliusa.
+    pewnosc_poprzedniego: 65
+    poprzednio: |
+      [[przybycie-demiana|W Calw]] przybyli chcą odbudować ciało Dantego, bo to on może przywrócić pozostałych do życia. Gojenie ran i [[cofanie-zegara|cofnięcie zegara]] uzupełniają się. Przewodnik może więc porównywać widoczny skutek, nie pochodzenie obu zdolności.
 utworzono: 2026-11-28
 ---
 
@@ -48,8 +54,8 @@ Słowo pada raz, w ustach [[ishmael|Ishmael]]: [[lobotomy-corporation|L Corp.]] 
 [[tabu|Vergilius]] nazywa pociski HP Osobliwością K Corp. i porównuje ich działanie do zdolności Dantego. W [[punkt-kontrolny-k-corp|hali odpraw]] Grzesznicy przekonują się, jak szybko znikają rany zadane ochroniarzom.
 }}
 
-{{model pewnosc=65 pytanie="Czy Vergilius porównuje skutki leczenia K Corp. i cofania zegara?"
-[[przybycie-demiana|W Calw]] przybyli chcą odbudować ciało Dantego, bo to on może przywrócić pozostałych do życia. Gojenie ran i [[cofanie-zegara|cofnięcie zegara]] uzupełniają się. Przewodnik może więc porównywać widoczny skutek, nie pochodzenie obu zdolności.
+{{opracowanie
+[[przybycie-demiana|W Calw]] ratownicy odbudowują ciało Dantego, by mógł przywrócić do życia pozostałych. [[odzyskanie|Faust wyjaśnia Dongrangowi]], dlaczego te dwie czynności nie są zamienne. Ampułki regenerują, a [[cofanie-zegara|zegar przywraca]]. Podobieństwo skutków, na które zwrócił uwagę Vergilius, nie oznacza wspólnej zasady działania.
 }}
 
 {{opracowanie

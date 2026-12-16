@@ -8,8 +8,8 @@ czas_akcji: "984-05"
 numer: 7
 status: w-toku
 epizody: [klient-i-galaz]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
@@ -35,4 +35,8 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 
 {{opracowanie
 [[dongrang|Dongrang]] chce odzyskać pracownię w dawnej filii L Corp. W zamian za pomoc Grzesznicy mają dostać [[umowa-z-k-corp|Złotą Gałąź]]. Zanim opuszczą laboratorium K Corp., [[organizacja-terrorystyczna|napastnicy sami docierają na piętro badaczy]]. Wśród sprzymierzeńców Grzesznicy rozpoznają ochroniarzy z punktu kontrolnego. To jednak właśnie [[ampulki-rozpadu|dron mający leczyć rannych]] omal nie zabija Dantego. Za próbę odwrotu Kierownika płaci Ishmael.
+}}
+
+{{opracowanie
+[[odzyskanie|Shrenne sprowadza posiłki]]. Napastnicy wycofują się. Do filii idą także badacze i Fikserzy z Warsztatu Różany Klucz. [[gwar-w-drodze|Gwar rozmów]] nie milknie nawet u celu. [[wiek-czlowieka|Dongrang zapowiada kres ery człowieka]], a po walce z robotami zachwyca się pomysłowością przeciwników. [[glos-ze-zlomu|Heathcliff w ostatniej chwili odpycha Gregora od maszyny]].
 }}

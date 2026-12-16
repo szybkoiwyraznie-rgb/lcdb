@@ -5,7 +5,7 @@ tytul: Dongrang
 rola: drugoplanowa
 przydzial: Dyrektor Działu Ulepszania Zasobów Żywności K Corp.
 pierwsze_wystapienie: raport-samjo
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
@@ -42,6 +42,10 @@ Dyrektor [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywno�
 
 {{opracowanie
 [[organizacja-terrorystyczna|Po wybuchach na piętrze badaczy]] rozpoznaje grupę, która zajęła filię. Prosi Samjo o pomoc przy skręconej nodze. Gdy Grzesznicy zaczynają rozważać, czy badacze tylko udają słabych, przerywa im, żeby zapewnić, że naprawdę bolało.
+}}
+
+{{opracowanie
+[[odzyskanie|Chce wrócić po zdjęcia i trofea]]. Samjo dopowiada, że w filii zostały również tajne dokumenty. Po drodze do odzyskania pracowni Dongrang znów wybiera Dantego na słuchacza. [[wiek-czlowieka|Wieszczy nadejście ery najlepszych umysłów]]. Nawet [[glos-ze-zlomu|pułapka]] budzi w nim chęć poznania projektanta.
 }}
 
 ## Relacje

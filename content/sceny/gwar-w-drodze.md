@@ -1,0 +1,53 @@
+---
+typ: scena
+slug: gwar-w-drodze
+tytul: Gwar w drodze
+epizod: klient-i-galaz
+numer_sceny: "4-15b"
+kolejnosc: 142
+streszczenie: "W drodze do filii Rodion wraca do kasyna, Niko krytykuje automaty, a Sinclair ścisza głos, żeby przetłumaczyć słowa Ryōshū."
+zapis: rozgrywka/zapisy/2026-12-16-242-canto-iv-niezmienny-etapy-4-15-4-16.md
+postacie: [dante, rodion, gregor, niko, heathcliff, ryoshu, sinclair]
+miejsca: [filie-l-corp]
+dzielnice: [dystrykt-11]
+frakcje: [lcb, k-corp, warsztat-rozany-klucz, j-corp]
+watki: [polujacy-na-zlote-galezie]
+pojecia: [fikserzy]
+sekcje_analizy: ["Gwar w drodze → Gwar w drodze"]
+utworzono: 2026-12-16
+---
+
+## Treść sceny
+
+{{dostawa
+### Gwar w drodze
+
+:::zapis
+#### K Corp. - droga do filii L Corp.
+
+Ta operacja była wyjątkowo hałaśliwa.
+**Rodion:** I wtedy, słuchajcie~ stawiam żetony i mówię tak:
+**Rodion:** Va~ banque.
+**Gregor:** Ech… już nie chcę tego słuchać… Przez ciebie dostałem choroby lokomocyjnej.
+**Niko:** W kasynach J Corp. nie ma to jak poker z kiwaniem głową. Ci, co całymi dniami przesiadują przy automatach, to same matoły.
+**Heathcliff:** Co jest, z automatami jest coś nie tak?
+**Niko:** To akurat informacja, której nikomu jeszcze nie zdradziłem…
+**Heathcliff:** Czekaj, gadaj dokładniej…
+**Dante:** Ta operacja jest wyjątkowo gwarna.
+**Ryōshū:** N.P.M.
+“Nie podoba jej się”, szepnął mi Sinclair.
+Odpowiedziałem więc cicho: “Wiem”.
+:::
+}}
+
+## Analiza
+
+### Gwar w drodze
+
+{{opracowanie
+Rodion odtwarza nawet sposób, w jaki oznajmiła, że stawia wszystko. Gregor ma dość tej opowieści. [[niko|Niko]] za to zna kasyna J Corp. i wyżej ceni poker z kiwaniem głową niż automaty. Wystarczy, że wspomni o tajemnicy, a [[heathcliff|Heathcliff]] już chce znać szczegóły.
+}}
+
+{{opracowanie
+Wśród tego gwaru tylko [[sinclair|Sinclair]] i Dante rozmawiają szeptem. Sinclair tłumaczy skrót Ryōshū, choć tym razem Kierownik sam doskonale zrozumiał jej niezadowolenie. Jak bardzo przeszkadza jej hałas, [[wiek-czlowieka|powie już w filii]].
+}}
