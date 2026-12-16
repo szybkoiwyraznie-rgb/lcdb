@@ -162,3 +162,9 @@ Kiedy [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]] wdziera się do 
 {{opracowanie
 Na próbę odwrotu drony odpowiadają ampułką rozpadu. Samjo przyznaje, że nie uwzględniono wyjątku dla gości. Gdy Dante próbuje się oddalić, [[ishmael|Ishmael]] zasłania go przed pociskiem. W trakcie sporu o karanie dezerterów jej ciało zaczyna się rozpadać.
 }}
+
+## Kto przychodzi z pomocą
+
+{{opracowanie
+Po walce z maszynami [[yi-sang|Yi Sang]] pyta o wsparcie Skrzydła. Dongrang tłumaczy jego brak chęcią ukrycia zamachu w sercu Gniazda. To [[shrenne|Shrenne]] sprowadza [[odzyskanie|Fikserów współpracujących z jej zespołem]].
+}}

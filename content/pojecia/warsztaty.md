@@ -52,3 +52,9 @@ Zakres pracy opisują dwa zdania: warsztaty „zajmują się chyba głównie wyt
 {{opracowanie
 W [[fikser-biura-hak-hong-lu|historii Hong Lu]] pojawia się drugi Warsztat znany z nazwy: [[warsztat-union|Union]]. Tym razem widać rzecz od strony kupującego. Hong Lu może już zapłacić za sprzęt, a teraz odkłada na lepszy.
 }}
+
+## Fikserzy w laboratorium
+
+{{opracowanie
+[[warsztat-rozany-klucz|Różany Klucz]] współpracuje z zespołem Shrenne przy projekcie badawczym. Gdy w laboratorium wybucha walka, [[odzyskanie|Shrenne wraca z Fikserami tego samego Warsztatu]]. Dongrang nie rozpoznaje ich mimo wcześniejszych wizyt.
+}}

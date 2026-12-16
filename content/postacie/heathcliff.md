@@ -264,6 +264,10 @@ Pyta, czy to znowu Zniekształcenie jak w smażalni. Po tym, jak odłamek o mał
 Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie. Gdy Sinclair ostrzega go przed czymś w górze, Heathcliff pada na ziemię ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[gwar-w-drodze|W drodze do filii]] domaga się od Niko wyjaśnień, co złego widzi w automatach. W środku nie czeka, aż Dongrang skończy objaśniać zagrożenie. [[glos-ze-zlomu|Kopniakiem odpycha Gregora]] od maszyny.
+}}
+
 ## Relacje
 
 {{opracowanie

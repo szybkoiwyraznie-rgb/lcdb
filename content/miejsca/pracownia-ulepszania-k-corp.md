@@ -14,7 +14,7 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Pracownia doświadczalna w [[laboratorium-k-corp|laboratorium K Corp.]] Samjo protestuje przeciw wpuszczaniu tu osób bez upoważnienia, ale [[dongrang|Dongrang]] chce pokazać Grzesznikom, co jeszcze potrafią ampułki, które poznali w walce z ochroną.
+Pracownia doświadczalna w [[laboratorium-k-corp|laboratorium]] na terenie Gniazda [[k-corp|K Corp.]] w [[dystrykt-11|Dystrykcie 11]]. Samjo protestuje przeciw wpuszczaniu tu osób bez upoważnienia, ale [[dongrang|Dongrang]] chce pokazać Grzesznikom, co jeszcze potrafią ampułki, które poznali w walce z ochroną.
 }}
 
 ## Hodowla

@@ -183,6 +183,10 @@ Gdy Gregor mówi o zwykłym korytarzu, odpowiada mu skrótem N. W. Po powrocie F
 Pyta o latającą maszynę, która od dawna działa jej na nerwy. Gdy dron filmuje Sinclaira, Ryōshū mówi o widowni bez duszy ([[dziesiec-metrow|Dziesięć metrów]]).
 }}
 
+{{opracowanie
+Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlowieka|w filii]] mówi pełnym zdaniem, jakiej ciszy potrzebuje sztuka.
+}}
+
 ## Relacje
 
 {{opracowanie

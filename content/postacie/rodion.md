@@ -234,6 +234,10 @@ Dopytuje, co mają zrobić, gdyby nie dało się usunąć przeszkody. Słyszy od
 Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, że spróbuje przedstawić sprawę jako obronę, by Rodion uznała ją za najlepszą ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Podejrzewa, że Dongrang chce podpatrzeć zdolność Dantego]]. Przypomina jej się przy tym kradzież przepisu w sąsiedniej smażalni. [[gwar-w-drodze|W drodze do filii]] wraca do kasyna w J Corp. Gregor zna już tę opowieść aż za dobrze.
+}}
+
 ## Relacje
 
 {{opracowanie

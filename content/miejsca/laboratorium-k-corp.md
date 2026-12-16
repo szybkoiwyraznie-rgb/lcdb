@@ -38,3 +38,9 @@ Przy pustym biurku zarezerwowanym dla nowego pracownika Samjo przedstawia [[umow
 {{opracowanie
 Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|napastnicy docierają aż na piętro badaczy]]. Po wybuchach rozlega się komunikat z instrukcjami dla pracowników. Przy pierwszym ataku, jak wspomina Dongrang, takich ostrzeżeń jeszcze nie było.
 }}
+
+## Odwrót napastników
+
+{{opracowanie
+[[odzyskanie|Shrenne przyprowadza Fikserów]]. Po odejściu napastników Gregor ocenia, że niewiele brakowało, by zginęli wszyscy badacze. Wśród rozbitych tabliczek Dongrangowi zależy przede wszystkim na ocaleniu zdjęcia.
+}}

@@ -333,6 +333,10 @@ Najpierw pyta Outis o ginących na ulicy ludzi. Potem jako pierwszy zauważa, ż
 Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by spojrzał w górę. Nie udaje mu się zapobiec upadkowi towarzysza ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[gwar-w-drodze|Szepcze Dantemu]], co znaczy skrót Ryōshū. Tym razem Kierownik nie potrzebował tłumaczenia. Odpowiada równie cicho.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -14,6 +14,14 @@ frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
 watki: [surowe-kury]
 pojecia: [spalarka-pojec, znieksztalcenie]
 sekcje_analizy: ["Raport Samjo → Raport Samjo"]
+interpretacje:
+  - data: "2026-12-16 13:00"
+    fragment: Analiza
+    zmiana: Samjo potwierdził cel sprawdzianu i dopilnował kosztów wyprawy do filii.
+    pewnosc_poprzedniego: 80
+    pewnosc: 90
+    poprzednio: |
+      W [[kamien-samjo|pierwszym starciu]] sam sprowadził na załogę ochroniarzy. Teraz ocenia Grzeszników przed dyrektorem, a pytanie o los smażalni zbywa przytykiem. To przemawia za próbą zaufania, choć nie wiemy, kiedy dowiedział się o kradzieży ani czego oczekuje Dongrang.
 utworzono: 2026-12-12
 ---
 
@@ -53,6 +61,6 @@ W autobusie [[vergilius|Vergilius]] czeka na raport Faust. Inny raport jest już
 [[wlasciciel-bodhisattwa-chicken|Właściciel]] pyta, co robić. Samjo upomina się o podmiot. Kiedy pada wreszcie obawa przed utratą klientów, Samjo sam wskazuje sprawcę. Wie, kto ukradł przepis i kto go spalił. Na poczekaniu wymyśla przysłowie i każe je zapamiętać człowiekowi, który chciał, żeby sąsiad zapomniał. Ostatnie zdanie zapowiada jeszcze aferę na niespotykaną skalę. Nie wiadomo, czego będzie dotyczyła.
 }}
 
-{{model pewnosc=80 pytanie="Czy dla Samjo ważniejsi od obu restauracji byli przyszli goście dyrektora?"
-W [[kamien-samjo|pierwszym starciu]] sam sprowadził na załogę ochroniarzy. Teraz ocenia Grzeszników przed dyrektorem, a pytanie o los smażalni zbywa przytykiem. To przemawia za próbą zaufania, choć nie wiemy, kiedy dowiedział się o kradzieży ani czego oczekuje Dongrang.
+{{model pewnosc=90 pytanie="Czy dla Samjo ważniejsi od obu restauracji byli przyszli goście dyrektora?"
+[[zleceniodawca|Samjo potwierdza]], że z własnej inicjatywy sprawdził Grzeszników przed powierzeniem im zlecenia. Właściciela smażalni zostawił z obawą o normę, za to [[odzyskanie|przed wyjściem do filii]] pilnuje nawet tego, czyj dział zapłaci za Fikserów. Interes pracodawcy najwyraźniej waży dla niego więcej. Nie wiadomo, kiedy poznał los skradzionego przepisu.
 }}

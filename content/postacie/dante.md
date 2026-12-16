@@ -333,6 +333,10 @@ Rozpoznaje Anomalię, którą widywał w Lochach Lustra. Nigdy z nią nie walczy
 Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec walki]]. Zaskakuje go szczerość [[niewygodne-pytania|Vergiliusa]]. Dopiero brak Siegfrieda podsuwa mu myśl, że komuś mogło zależeć na dyskrecji.
 }}
 
+{{opracowanie
+Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [[wiek-czlowieka|W filii]] Kierownik wciąż próbuje zadawać pytania. Kiedy dyrektor wreszcie prosi o ciszę, Dante życzy sobie, żeby sam dał przykład.
+}}
+
 ## Relacje
 
 {{opracowanie

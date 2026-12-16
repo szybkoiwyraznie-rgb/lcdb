@@ -281,6 +281,10 @@ Obiecuje Rodion pomoc przy raporcie. Dantemu tłumaczy, co widział przez szczel
 Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliusowi relację Kierownika, ale jego zdziwienie szczerością przewodnika zachowuje dla siebie ([[niewygodne-pytania|Niewygodne pytania]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Uprzedza Dongranga]], że obserwując Kierownika, nie ulepszy ampułek. Kiedy jednak dyrektor zachwyca się [[glos-ze-zlomu|pułapką]], Faust doskonale go rozumie. Jeszcze w laboratorium sama podpowiadała przeciwnikom, czym zastąpić brakującą część.
+}}
+
 ## Relacje
 
 {{opracowanie

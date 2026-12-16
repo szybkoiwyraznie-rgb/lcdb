@@ -5,7 +5,7 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie, sonya, rodion, saude, faust]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu]
 rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy]
 epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp, filia-j-03]
 frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp, n-corp, nagel-und-hammer, jurodiwi]
@@ -122,4 +122,10 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 
 {{model pewnosc=65 pytanie="Czy N Corp. wysłało ludzi właśnie po Gałąź?"
 [[znana-twarz-na-drodze|Effie]] sprawdził, że ludzie firmy pojechali tam przed załogą. [[bezkresne-wzgorze-trupow|Kromer]] stoi przed Gałęzią na ołtarzu i oskarża przybyszów, że chcą jej odebrać ofiarę. To silny powód, by podejrzewać wspólny cel obu wypraw. Ale według [[przybycie-demiana|Demiana]] Kromer sama chciała zostać bogiem. Nie znamy polecenia, jakie dostała od firmy.
+}}
+
+## Różne powody powrotu
+
+{{opracowanie
+[[umowa-z-k-corp|Za odzyskanie pracowni]] Limbus Company ma dostać prawo własności do Gałęzi. [[odzyskanie|Dongrang wspomina pamiątki]], Samjo przypomina o tajnych dokumentach, a Shrenne mówi o trzech zabitych kolegach. W filii [[glos-ze-zlomu|głos Sojuszu]] protestuje przeciw posądzeniu o tchórzostwo. Nie mówi nic o Gałęzi.
 }}

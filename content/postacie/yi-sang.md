@@ -209,6 +209,10 @@ Kiedy Faust nazywa go utalentowanym, przystaje i patrzy gdzieś poza Dantego. M�
 Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest szczelina, przez którą da się zajrzeć do jej legowiska ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Pyta, dlaczego K Corp. nie przysyła wsparcia]]. Rozumie jeszcze przemilczenie sprawy niewinnych Piór. Tym razem zaatakowano jednak ludzi i pracownię związanych ze Skrzydłem. Gdy Dongrang podkreśla, że właśnie taką sprawę pogrzebano w milczeniu, Yi Sang nie odpowiada.
+}}
+
 ## Relacje
 
 {{opracowanie

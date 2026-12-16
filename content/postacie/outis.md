@@ -222,6 +222,10 @@ Przypomina Kierownikowi, że ostrzegała go przed ceną walki. Zaraz potem sama 
 Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiaduje się, na czyje przybycie tamta liczyła ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Pyta Dongranga, czy liczy na order]]. Po wyliczeniu pamiątek przez dyrektora poprawia się: chce odzyskać te, które już ma. [[wiek-czlowieka|W filii]] niepokoi ją, jak łatwo rozmowy pozbawiają towarzyszy czujności.
+}}
+
 ## Relacje
 
 {{opracowanie

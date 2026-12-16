@@ -330,6 +330,10 @@ Powątpiewa, czy widzieli już dość Anomalii, by wiedzieć, co jest dla nich z
 Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak pocieszyć Don Quixote. Przekonuje ją, że [[strona-czterdziesta-druga|spotkanie po długiej rozłące]] wzrusza bardziej.
 }}
 
+{{opracowanie
+[[odzyskanie|Pyta Dongranga]], czy podoła wyprawie. W filii sam podchodzi do głośnika, rozczarowany, że po tak długiej zapowiedzi usłyszał tylko wyzwiska. [[glos-ze-zlomu|Heathcliff odpycha go]] od puchnącej maszyny.
+}}
+
 ## Relacje
 
 {{opracowanie

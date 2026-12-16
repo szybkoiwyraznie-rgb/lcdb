@@ -276,3 +276,9 @@ Według [[niewygodne-pytania|Vergiliusa]] niemal nikt w Mieście nie wiedział n
 {{opracowanie
 [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair z Sojuszu]] bez końca kreśli zaklęcia. Jego zachowanie przypomina spełnianie woli Anomalii, z której pochodzi [[ego|E.G.O]]. Nie poznajemy jej imienia.
 }}
+
+## Źródło energii
+
+{{opracowanie
+[[wiek-czlowieka|Dongrang]] zapewnia, że w zajętej filii nie będzie Anomalii. Kiedy zobaczył je po raz pierwszy, najbardziej zdumiało go, że ktoś wpadł na pomysł pozyskiwania energii z ludzkiej podświadomości.
+}}

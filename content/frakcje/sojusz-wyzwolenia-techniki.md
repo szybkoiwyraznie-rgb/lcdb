@@ -43,3 +43,9 @@ Zamiast stawać do walki osobiście, wysyłają [[prymitywny-robot-z-pila-tarczo
 {{opracowanie
 Po [[odzyskanie|przybyciu Fikserów]] napastnicy wycofują się. W filii [[glos-ze-zlomu|głos z głośnika]] odrzuca zarzut tchórzostwa. Dongrang podziwia pułapkę, choć nie wie, kto ją zaprojektował.
 }}
+
+## Maszyny w laboratorium i filii
+
+{{opracowanie
+W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą burzącą]] walczą także [[ukonczony-robot-z-kula-burzaca|ukończone roboty z kulą]], [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[solidny-robot-zlozony|solidny robot złożony]]. W [[wiek-czlowieka|filii]] Grzesznicy napotykają tylko prymitywne odmiany.
+}}
