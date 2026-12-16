@@ -9,7 +9,7 @@ dzielnica: dystrykt-11
 epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, klient-i-galaz]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried, samjo]
 watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie, kamery-w-gniezdzie]
-pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc]
+pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc, ampulkowy-pomocnik]
 tagi: [miasto, skrzydlo, canto-iii]
 interpretacje:
   - data: "2026-12-12 20:00"
@@ -156,7 +156,7 @@ Kiedy [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]] wdziera się do 
 ## Ampułki rozpadu
 
 {{opracowanie
-Dron uznaje Rodion za sprzymierzeńca, a mimo to [[ampulki-rozpadu|odmawia jej ampułki]]. Wymaga utraty ponad litra krwi. Sinclair widzi, jak ochroniarze sami odcinają sobie kończyny, żeby uzyskać pomoc.
+[[ampulkowy-pomocnik|Dron]] uznaje Rodion za sprzymierzeńca, a mimo to [[ampulki-rozpadu|odmawia jej ampułki]]. Wymaga utraty ponad litra krwi. Sinclair widzi, jak ochroniarze sami odcinają sobie kończyny, żeby uzyskać pomoc.
 }}
 
 {{opracowanie

@@ -12,7 +12,7 @@ miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie]
-pojecia: [osobliwosc, cofanie-zegara]
+pojecia: [osobliwosc, cofanie-zegara, ampulkowy-pomocnik]
 sekcje_analizy: ["Ampułki rozpadu → Ampułki rozpadu"]
 utworzono: 2026-12-15
 ---
@@ -106,7 +106,7 @@ Tylko Yi Sang w milczeniu przyglądał się fiolkom po ampułkach, toczącym si�
 ### Ampułki rozpadu
 
 {{opracowanie
-K Corp. przyznała zespołowi [[dongrang|Dongranga]] ogromne fundusze na ulepszenie ampułek. Dyrektor wolałby, żeby Shrenne się o tym nie dowiedziała. Tymczasem [[rodion|Rodion]] ma kłopot z utrzymaniem siekiery. Podejrzewa pęknięcie kości, ale dron wymaga utraty ponad litra krwi. Jej żart o odcięciu sobie ręki albo nogi urywa się, gdy Sinclair zauważa, że ochroniarze właśnie tak zdobywają lek. Samjo nazywałby marnotrawstwem podanie go wcześniej.
+K Corp. przyznała zespołowi [[dongrang|Dongranga]] ogromne fundusze na ulepszenie ampułek. Dyrektor wolałby, żeby Shrenne się o tym nie dowiedziała. Tymczasem [[rodion|Rodion]] ma kłopot z utrzymaniem siekiery. Podejrzewa pęknięcie kości, ale [[ampulkowy-pomocnik|dron]] wymaga utraty ponad litra krwi. Jej żart o odcięciu sobie ręki albo nogi urywa się, gdy Sinclair zauważa, że ochroniarze właśnie tak zdobywają lek. Samjo nazywałby marnotrawstwem podanie go wcześniej.
 }}
 
 {{opracowanie

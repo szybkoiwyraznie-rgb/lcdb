@@ -12,7 +12,7 @@ postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixo
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
-pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci]
+pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci, technologia, ampulkowy-pomocnik]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
 ---

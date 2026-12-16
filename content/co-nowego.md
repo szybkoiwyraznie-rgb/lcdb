@@ -1,3 +1,7 @@
+## 2026-12-16 — Zawsze na straży zdrowia
+
+[[ampulkowy-pomocnik|Ampułkowy pomocnik]] najpierw obiecuje Rodion zastrzyk, a zaraz potem odmawia. [[sinclair|Sinclair]] widzi, co robią ochroniarze, żeby zasłużyć na leczenie. Chwilę wcześniej Faust tłumaczyła, dlaczego w niektórych Gniazdach nawet na [[technologia|wzmocnienie własnego ciała]] trzeba mieć odpowiednie kwalifikacje.
+
 ## 2026-12-16 — Co widać z pustego biurka
 
 [[puste-biurka|Na jednych biurkach leżą kwiaty i słodycze]]. Inne, zupełnie puste, [[umowa-z-k-corp|czeka na nowego pracownika]]. Gdy [[organizacja-terrorystyczna|na piętro badaczy dociera Sojusz]], Hong Lu zastanawia się, czy Grzesznicy też kiedyś przestaną oglądać się na rannych towarzyszy. [[ampulki-rozpadu|Ishmael wyciąga rękę, żeby osłonić Dantego]].

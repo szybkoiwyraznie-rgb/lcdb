@@ -12,7 +12,7 @@ miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
-pojecia: [osobliwosc]
+pojecia: [osobliwosc, technologia, ampulkowy-pomocnik]
 sekcje_analizy: ["Organizacja terrorystyczna → Organizacja terrorystyczna"]
 utworzono: 2026-12-15
 ---
@@ -123,7 +123,7 @@ Po pierwszym wybuchu głos z głośnika każe schować się pod biurkami. Po dru
 }}
 
 {{opracowanie
-Sinclair nie widzi w nich wyszkolonych wojowników. Samjo wyjaśnia, że walkę powierzają maszynom. Heathcliff podejrzewa, że badacze ukrywają wzmocnienia ciała. [[faust|Faust]] przypomina o bólu, niechęci do zabiegów i ograniczeniach, jakie niektóre Gniazda nakładają na Pióra. Rodion podejrzewa obawę przed buntem. Faust dopuszcza taką możliwość, ale nie przypisuje wszystkim Gniazdom jednego powodu.
+Sinclair nie widzi w nich wyszkolonych wojowników. Samjo wyjaśnia, że walkę powierzają maszynom. Heathcliff podejrzewa, że badacze ukrywają wzmocnienia ciała. [[faust|Faust]] przypomina o bólu, niechęci do zabiegów i [[technologia|ograniczeniach]], jakie niektóre Gniazda nakładają na Pióra. Rodion podejrzewa obawę przed buntem. Faust dopuszcza taką możliwość, ale nie przypisuje wszystkim Gniazdom jednego powodu.
 }}
 
 {{opracowanie

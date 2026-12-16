@@ -3,7 +3,7 @@ typ: pojecie
 slug: osobliwosc
 tytul: Osobliwość
 rodzaj: osobliwosc
-postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, rodion]
+postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, rodion, dongrang, samjo, sinclair]
 frakcje: [lobotomy-corporation, k-corp, w-corp]
 tagi: [miasto, energia, canto-iii]
 interpretacje:
@@ -45,7 +45,7 @@ Słowo pada raz, w ustach [[ishmael|Ishmael]]: [[lobotomy-corporation|L Corp.]] 
 ## Osobliwość K Corp.
 
 {{opracowanie
-W Canto III [[vergilius|Vergilius]] nazywa po imieniu to, co chroni pracowników Skrzydła: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu.” — i dodaje: „Coś jak ta pańska zdolność, panie Kierowniku.” Ochroniarze hali odpraw noszą przy sobie aktywację tych pocisków i leczą się nimi w trakcie walki, więc [[don-quixote|Don Quixote]], [[ishmael|Ishmael]] i reszta mają naprzeciw siebie przeciwnika, który nie ustępuje po pierwszym trafieniu ([[tabu|Tabu]]; [[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
+[[tabu|Vergilius]] nazywa pociski HP Osobliwością K Corp. i porównuje ich działanie do zdolności Dantego. W [[punkt-kontrolny-k-corp|hali odpraw]] Grzesznicy przekonują się, jak szybko znikają rany zadane ochroniarzom.
 }}
 
 {{model pewnosc=65 pytanie="Czy Vergilius porównuje skutki leczenia K Corp. i cofania zegara?"
@@ -53,7 +53,15 @@ W Canto III [[vergilius|Vergilius]] nazywa po imieniu to, co chroni pracowników
 }}
 
 {{opracowanie
-W etapie 3-6 ochrona punktu kontrolnego pokazuje, jak Osobliwość działa w praktyce, a [[faust|Faust]] nazywa jej mechanizm: „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” Jedna dawka „działa bardzo długo”, a ochroniarze „dostają zaopatrzenie prosto z Gniazda”, więc „w walce nie da się ich pokonać”. [[ryoshu|Ryōshū]] odkłada miecz, bo „rana zrasta się, zanim zdąży porządnie popłynąć krew”, [[heathcliff|Heathcliff]] woła, że „robimy najbardziej bezsensowną rzecz na świecie”, a [[meursault|Meursault]] podsumowuje: „Co się odetnie, to odrasta.” ([[pociski-hp|Pociski HP]]; [[k-corp|K Corp.]]; [[technologia|Technologia Miasta]]).
+[[pociski-hp|Faust wyjaśnia]], że Helapoiesis nieustannie uzupełnia utracone komórki ciała. Jedna dawka działa długo, a kolejne ochrona dostaje prosto z Gniazda. Meursault ujmuje to krótko: „Co się odetnie, to odrasta.”
+}}
+
+{{opracowanie
+W [[ampulki-regeneracyjne|pracowni ulepszania]] słowa Meursaulta nabierają innego znaczenia. Dongrang pokazuje Grzesznikom kury, którym raz po raz odcina się nogi i skrzydła. Pociski HP nazywa ampułkami regeneracyjnymi, a ich działanie tłumaczy leczeniem za pomocą nanorobotów. Chce w ten sposób pozyskiwać mięso bez końca.
+}}
+
+{{opracowanie
+[[ampulkowy-pomocnik|Dron w laboratorium]] odmawia Rodion leku, choć uznaje ją za sprzymierzeńca. Przy jej urazie o dostępie do ampułki decyduje ilość utraconej krwi. Gdy Sinclair zauważa, do czego posuwają się ochroniarze, by spełnić ten warunek, Samjo tłumaczy mu, jak drogi jest lek.
 }}
 
 {{model pewnosc=50 pytanie="Jaką rolę w ratowaniu Dantego odegrały znajomości w K Corp.?"
