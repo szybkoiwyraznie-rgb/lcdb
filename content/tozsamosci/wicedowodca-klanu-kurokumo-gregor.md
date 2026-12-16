@@ -22,6 +22,10 @@ utworzono: 2026-12-15
 Przy czarce Gregor tłumaczy, jak poznaje nowych podwładnych. Kiedy alkohol rozwiąże im języki, wystarczy mu kilka słów, żeby wyrobić sobie o nich zdanie.
 }}
 
+{{opracowanie
+Styl miecza Kurokumo wraca w słowach, którymi Gregor dodaje swoim ludziom odwagi. Obiecuje, że potną przeciwników jak chmurki na niebie. Ten sam obraz niosą nazwy jego technik: Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury. Do tej tradycji należy również Kokuuntō.
+}}
+
 ## Słowa
 
 {{dostawa

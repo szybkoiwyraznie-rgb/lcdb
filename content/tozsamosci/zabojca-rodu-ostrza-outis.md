@@ -22,6 +22,10 @@ utworzono: 2026-12-15
 Nie wiadomo, czy nauczyciel sam należał do Rodu. Jego uczennica zwraca się teraz do ostrza, jakby to ono mogło jej odpowiedzieć.
 }}
 
+{{opracowanie
+Dobycie miecza, Akupunktura i Nurkujący cios to techniki Outis. Dwie nazwy oddają jej stosunek do walki: Opanowanie i Dobijanie dla pewności.
+}}
+
 ## Słowa
 
 {{dostawa
