@@ -81,6 +81,8 @@ export const RODZAJE_KONTEKSTU = [
 ];
 
 /** Rodzaj pojęcia / zjawiska świata przedstawionego (ADR 0004, 0013). */
+export const TYPY_EGO = ['Zain', 'Teth', 'He', 'Waw', 'Aleph'];
+
 export const RODZAJE_POJECIA = [
   'anomalia', 'ego', 'osobliwosc', 'zjawisko', 'lustro', 'przedmiot', 'bron', 'wydarzenie', 'prawo', 'obyczaj', 'inne',
 ];
@@ -133,7 +135,7 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   ego: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'typ_ego', 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
@@ -632,6 +634,9 @@ export function walidujStrone(strona, ctx) {
       break;
     }
     case 'ego': {
+      if (!TYPY_EGO.includes(strona.typ_ego)) {
+        p.push(`${gdzie}: E.G.O wymaga pola typ_ego: ${TYPY_EGO.join('/')}`);
+      }
       if (typeof strona.grzesznik !== 'string' || strona.grzesznik === '') {
         p.push(`${gdzie}: E.G.O wymaga pola "grzesznik" — czyje E.G.O (ADR 0041)`);
       } else if (ctx.bySlug?.get(strona.grzesznik) && !czyGrzesznik(ctx.bySlug.get(strona.grzesznik))) {

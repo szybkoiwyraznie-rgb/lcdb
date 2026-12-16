@@ -478,3 +478,21 @@ test('Minis I ma osobną Podróż Dantego po Intervallo I', () => {
   assert.match(podroz, /LCB-PDA/);
   assert.match(podroz, /punkt-startu/);
 });
+
+test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybory', () => {
+  zaladuj();
+  const widok = (hash) => wyrenderujWidok(parsujHash(hash));
+  const lista = widok('#/ego');
+  assert.match(lista, /Typ: He/);
+  for (const typ of ['Zain', 'Teth', 'He', 'Waw', 'Aleph']) {
+    assert.ok(lista.includes(`#/ego?typ_ego=${typ}`));
+  }
+  const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
+  assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);
+  assert.doesNotMatch(wybrane, /#\/ego\/z-lotu-wrony/);
+  assert.ok(wybrane.includes('href="#/ego?grzesznik=yi-sang&amp;typ_ego=Zain"'));
+  assert.ok(wybrane.includes('href="#/ego?grzesznik=yi-sang"'));
+  assert.match(widok('#/ego?typ_ego=Aleph'), /Pokaż wszystkie/);
+  assert.match(widok('#/ego/plomien-czwartej-zapalki'), /typ_ego=He">He/);
+  assert.match(widok('#/postac/yi-sang'), /Typ: Zain/);
+});

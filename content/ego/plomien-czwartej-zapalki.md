@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: He
 slug: plomien-czwartej-zapalki
 tytul: Płomień Czwartej Zapałki
 grzesznik: yi-sang

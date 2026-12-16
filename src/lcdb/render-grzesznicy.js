@@ -145,6 +145,7 @@ export function renderGrzesznik(strona) {
     czesci.push(boks('E.G.O', `<ul class="galeria-tozsamosci">
       ${ega.map((t) => `<li class="karta-tozsamosci">
         <a class="karta-tytul" href="${hrefDlaSlug(t.slug, 'ego')}">${escapeHtml(t.tytul)}</a>
+        <span class="chip">Typ: ${escapeHtml(t.typ_ego)}</span>
         ${t.streszczenie ? `<p class="karta-opis">${escapeHtml(t.streszczenie)}</p>` : ''}
       </li>`).join('\n      ')}
     </ul>`, { historia: false }));
@@ -197,6 +198,7 @@ export function renderEgo(strona) {
     tytul: strona.tytul,
     meta: [
       ETYKIETA_EGO,
+      `Typ: <a href="${hrefListy('ego')}?typ_ego=${encodeURIComponent(strona.typ_ego)}">${escapeHtml(strona.typ_ego)}</a>`,
       g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
       strona.przypisanie ? escapeHtml(strona.przypisanie) : '',
     ].filter(Boolean).join(' · '),

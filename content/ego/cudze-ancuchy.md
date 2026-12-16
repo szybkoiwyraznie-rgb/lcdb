@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: Zain
 slug: cudze-ancuchy
 tytul: Cudze Łańcuchy
 grzesznik: meursault

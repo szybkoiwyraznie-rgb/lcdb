@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: Zain
 slug: galaz-drzewa-poznania
 tytul: Gałąź Drzewa Poznania
 grzesznik: sinclair

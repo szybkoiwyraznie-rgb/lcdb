@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: Zain
 slug: la-sangre-de-sancho
 tytul: La Sangre de Sancho
 grzesznik: don-quixote
