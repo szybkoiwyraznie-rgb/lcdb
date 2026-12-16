@@ -6,6 +6,7 @@ rodzaj: smażalnia
 dzielnica: dystrykt-11
 postacie: [wlasciciel-bodhisattwa-chicken, samjo]
 watki: [surowe-kury]
+konteksty: [bodhisattwa]
 utworzono: 2026-12-12
 ---
 

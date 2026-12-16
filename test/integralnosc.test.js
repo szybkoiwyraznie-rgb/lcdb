@@ -127,6 +127,23 @@ test('Tożsamości zachowują przypisanie z katalogu z uwzględnieniem spolszcze
   }
 });
 
+test('tytuł Tożsamości nie zawiera rzadkości ani podpisu Grzesznika z nagłówka katalogu (ADR 0022 p. 7)', () => {
+  const zapisy = wczytajZapisy({ root: ROOT });
+  for (const t of wczytajStrony({ root: ROOT })) {
+    if (t.typ !== 'tozsamosc') continue;
+    // Rzadkość (0/00/000) i „— Grzesznik” zostają w archiwum; na karcie tylko nazwa własna.
+    assert.ok(!/^\d/.test(t.tytul ?? ''), `${t.slug}: tytuł zaczyna się od rzadkości („${t.tytul}”)`);
+    assert.ok(!/ — /.test(t.tytul ?? ''), `${t.slug}: tytuł zawiera podpis „— Grzesznik” („${t.tytul}”)`);
+    const zapis = zapisy.get(t.zapis) ?? '';
+    const naglowki = [...zapis.matchAll(/^### \d+ ([^\n—]+?) — [^\n]+$/gm)].map((m) => m[1].trim());
+    if (naglowki.length === 1) {
+      // Katalog raz pisze „LCB Grzesznik”, raz „Grzesznik LCB” — porównujemy zbiór słów, nie kolejność.
+      const slowa = (x) => x.split(/\s+/).sort().join(' ');
+      assert.equal(slowa(t.tytul), slowa(naglowki[0]), `${t.slug}: tytuł różni się od nazwy w nagłówku katalogu („${naglowki[0]}”)`);
+    }
+  }
+});
+
 test('Tożsamość z organizacją w slugu deklaruje tę organizację w frakcjach (filtr listy)', () => {
   const { dane } = przygotujPelneDane();
   const frakcje = Object.values(dane.strony).filter((s) => s.typ === 'frakcja').map((f) => f.slug);

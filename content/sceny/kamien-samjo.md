@@ -117,6 +117,14 @@ Po rzucie Samjo szczegółowo opisywał zachowanie Grzeszników. W [[raport-samj
 
 ## Nawiązania literackie i kulturowe
 
+{{kwerenda
+W buddyzmie mahajana bodhisattwa odkłada własne wyzwolenie, żeby złagodzić cierpienie wszystkich istot — stąd „miłosierne jak sam bodhisattwa” w słowach [[samjo|Samjo]] o [[bodhisattwa-chicken|smażalni]]; więcej o tej idei w [[bodhisattwa|bodhisattwie]]. {{zrodlo tytul="Bodhisattva — Encyclopaedia Britannica" adres="https://www.britannica.com/topic/bodhisattva" data="2026-12-15"}}
+}}
+
 {{model
-W buddyzmie mahajany bodhisattwa dąży do przebudzenia dla dobra wszystkich istot. W zachwalaniu smażalni z tego współczucia zostaje obietnica, że nikt nie odejdzie głodny. O losie samych kur zaczyna myśleć dopiero Gregor, kiedy widzi je po drugiej stronie ulicy.
+W zachwalaniu smażalni z tego współczucia zostaje obietnica, że nikt nie odejdzie głodny. O losie samych kur zaczyna myśleć dopiero Gregor, kiedy widzi je po drugiej stronie ulicy.
+}}
+
+{{opracowanie
+Tytuł [[intervallo-i-hell-s-chicken|Hell’s Chicken]] i pierwsze słowa [[gregor|Gregora]] o napastnikach — „Wyglądają jak kury, które z żalem w sercu wylazły z samego piekła…” — kierują uwagę ku obrazowi piekła. Znamy go już z [[obraz-piekla|Obrazu piekła Akutagawy]], pierwowzoru [[ryoshu|Ryōshū]], oraz z [[boska-komedia|Piekła w Boskiej komedii]].
 }}

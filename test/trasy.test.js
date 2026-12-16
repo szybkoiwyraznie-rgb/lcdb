@@ -221,7 +221,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 28, 'dwadzieścia osiem Tożsamości z podstawy');
+  assert.equal(standard.length, 29, 'dwadzieścia dziewięć Tożsamości z podstawy');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
@@ -277,6 +277,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'Season 2: Reminiscence [M.O.R.Z.E.]',
     'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]',
     'Season 3: Bon Voyage',
+    'Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]',
   ]);
   for (const t of tozsamosci) {
     assert.ok(znanePrzypisania.has(t.przypisanie), `${t.slug}: nieznane przypisanie „${t.przypisanie}” (ADR 0039)`);

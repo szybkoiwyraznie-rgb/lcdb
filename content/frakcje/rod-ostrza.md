@@ -38,3 +38,9 @@ W notatce pojawia się też jedyny konkret: [[klan-kurokumo|Klan Kurokumo]] „j
 {{model pewnosc=30 pytanie="Czy Ród Ostrza i Klan Kurokumo walczą o to samo terytorium?"
 Notatka mówi tylko o „konflikcie” i to z zastrzeżeniem, że nie wiadomo dlaczego. Kurokumo „żyje głównie z haraczu” w Zaułkach, a Ród Ostrza to szermierze, którzy „wędrują po Zaułkach” — dwie organizacje o tej samej przestrzeni, ale różnych metodach: jedna ściąga, druga chodzi. Czy spór dotyczy wpływów, czy czegoś innego, opowieść nie mówi, bo Dante sam nie dostał konkretnej odpowiedzi ([[klan-kurokumo|Klan Kurokumo]]).
 }}
+
+## Zabójca Rodu Ostrza
+
+{{opracowanie
+W etapie 4-11 Canto IV przeciwnikiem Grzeszników jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — według historii tożsamości członek Rodu, który „przeciął własnego mistrza w pół”: „Jeśli coś stoi na drodze, po prostu to zetnę” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+}}

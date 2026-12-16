@@ -53,3 +53,9 @@ Za [[za-chrupiacym-zapachem|parkietem]] każda z trzech dróg prowadzi do dwóch
 {{opracowanie
 W [[za-chrupiacym-zapachem|ósmym sektorze]] najpierw pojawiają się odmiany druga, trzecia i czwarta. Na pomoc przychodzi po jednym rosołku każdej odmiany. Tak samo jest przy [[ostry-tata-bongi|Ostrym Tacie Bongim]]. [[maskotka-bongi|Pasażer Charon]] nosi to samo imię, ale jest z pluszu.
 }}
+
+## Nazwa
+
+{{opracowanie
+Samo stado nazywa się rosołkami — [[heathcliff|Heathcliff]] powtarza po ataku: „te rosołki dalej mi mieszają w łbie”, a [[sinclair|Sinclair]] dopytuje, czy to one same tak o sobie mówią. Drugi człon nazwy, Bongi, to imię [[maskotka-bongi|pluszowej maskotki]], którą zrobił [[wlasciciel-baru-u-eunbong|właściciel Baru u Eunbong]]: „To jedyna taka pluszowa maskotka, Bongi”.
+}}

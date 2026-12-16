@@ -3,7 +3,7 @@ typ: frakcja
 slug: klan-kurokumo
 tytul: Klan Kurokumo
 rodzaj: syndykat
-postacie: [hong-lu]
+postacie: [hong-lu, gregor]
 tagi: [canto-ii, lustrzane-swiaty]
 utworzono: 2026-12-06
 ---
@@ -84,4 +84,10 @@ Dante notuje też hierarchię ostrożnie: „Panuje tam chyba jakaś hierarchia,
 
 {{model pewnosc=45 pytanie="Czy hierarchia Kurokumo jest naprawdę „nie absolutna”? "
 Dante pisze „chyba”, bo wnioskuje z jednej rozmowy. Kashira z karty domowej przyznaje, że „słowo przełożonego jest tym świętsze, im niżej stoi”, a mimo to toleruje Hong Lu — więc albo jego wyjątek jest przywilejem rangi, albo Klan toleruje więcej, niż mówi. Notatka nie rozstrzyga, czy „nie absolutna” znaczy „elastyczna”, czy tylko „nie wszędzie taka sama” ([[klan-kurokumo|Klan Kurokumo]]).
+}}
+
+## Wicedowódca
+
+{{opracowanie
+W etapie 4-14 Canto IV przeciwnikiem Grzeszników jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — jego historia to pijacka gadanina o gorzałce: „jak się żyje w Syndykacie… to pod człowiekiem pojawiają się jeden po drugim podwładni”, a przy zbyt wielu „wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ” ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}

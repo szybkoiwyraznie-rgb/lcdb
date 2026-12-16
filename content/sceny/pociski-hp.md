@@ -107,3 +107,7 @@ Po geście Faust rozlega się śmiech. [[inwazja-siegfrieda|Vergilius]] wita prz
 {{opracowanie
 Śmiech, którym kończy się ta scena, ma twarz: to [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, który wpada do hali na „Code Purple” i zamawia u niego reedukację Grzeszników ([[inwazja-siegfrieda|Siegfried]]).
 }}
+
+{{opracowanie
+[[ampulki-rozpadu|W etapie 4-12]] ta sama technologia ma ciemną stronę: ampułka rozpadu dla „dezerterów” rozpuszcza [[ishmael|Ishmael]], gdy przyjmuje ją zamiast [[dante|Dante]] — i tylko obrót zegara ratuje jej życie ([[ampulki-rozpadu|Ampułki rozpadu]]).
+}}

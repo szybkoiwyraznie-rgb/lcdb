@@ -4,7 +4,7 @@ slug: filie-l-corp
 tytul: Filie L Corp.
 rodzaj: loch
 frakcja: lobotomy-corporation
-postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann, sinclair]
+postacie: [faust, yuri, gregor, vergilius, dante, aya, hopkins, outis, yi-sang, meursault, alex, heathcliff, tomah, hermann, sinclair, samjo, dongrang]
 watki: [skarb-u-kresu-piekla, czego-laknie-mephistopheles, polujacy-na-zlote-galezie]
 pojecia: [anomalie, zlote-galezie, enkefalina, ego, tlumienie-qliphoth, glebia-jazni]
 tagi: [loch, l-corp, ruiny]
@@ -125,4 +125,14 @@ Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma
 
 {{opracowanie
 [[pierwszy-znalazca|Przewodnik]] wyjaśnia, że filie rozrastają się dosłownie jak gałęzie. [[sinclair|Sinclair]] przypomina sobie połączenie z piwnicą własnego domu. Faust mówi, że większość filii zamknięto tuż po upadku firmy. Nie zna raportu o ucieczce Anomalii na ulice Gniazda.
+}}
+
+## Pracownia K Corp. zajęta przez terrorystów
+
+{{opracowanie
+Jeszcze niedawno [[dzial-ulepszania-zasobow-zywnosci|Dział Ulepszania Zasobów Żywności K Corp.]] używał jednej z filii L Corp. „w pobliżu laboratorium” jako swojej pracowni. Pewnego dnia doszło tam do „zbrojnego ataku terrorystycznego, zupełnie znienacka” — [[samjo|Samjo]] mówi, że tożsamości napastników „nie da się ustalić, tak są różnorodni, a ich cel również pozostaje nieznany” ([[puste-biurka|Puste biurka]]).
+}}
+
+{{opracowanie
+W ataku zginął zespół [[dongrang|Dongranga]]: w korytarzu jego nowej pracowni zostały „puste miejsca”, których „właściciele nie żyją”. Z jednego kolegi „udało się uratować tylko palec”, trzymany w gablocie; na biurkach leżą kwiaty i słodycze ku pamięci. Jedno stanowisko jest „zarezerwowane” i „czeka na nowego pracownika”. K Corp. zawiera z Limbus Company umowę o odbicie przejętej pracowni w zamian za Złotą Gałąź ([[puste-biurka|Puste biurka]]; [[umowa-z-k-corp|Umowa z K Corp.]]; [[polujacy-na-zlote-galezie|Polujący na Złote Gałęzie]]).
 }}

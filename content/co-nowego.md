@@ -1,3 +1,19 @@
+## 2026-12-15 — Ampułki rozpadu
+
+[[ampulki-rozpadu|Dron K Corp. odmawia Rodion ampułki]] przy złamanej kości („tylko przy utracie ponad 1 l krwi”) — ochroniarze sami odcinają sobie kończyny. Gdy [[dante|Dante]] chce się odsunąć, dron strzela weń ampułką rozpadu dla „dezerterów”: [[ishmael|Ishmael]] przyjmuje cios i zaczyna się topić, Dante obraca zegar. W etapie 4-14 przeciwnikiem jest [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — „przydatna rzecz ta gorzała”.
+
+## 2026-12-15 — Sojusz Wyzwolenia Techniki atakuje laboratorium
+
+[[organizacja-terrorystyczna|Do pracowni Dongranga]] wpadają członkowie Sojuszu Wyzwolenia Techniki z [[prymitywny-robot-z-pila-tarczowa|robotami z piłą]] i [[prymitywny-robot-z-kula-burzaca|kulą burzącą]] — to ci sami, którzy zajęli pracownię w filii L Corp. [[sinclair|Sinclair]] pyta, czy bronią zwierząt; odpowiedź: „staroświecka moda dawno minęła”. W etapie 4-11 przeciwnikiem jest [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — uczennica, która ścięła mistrza: „Jeśli coś stoi na drodze, po prostu to zetnę”.
+
+## 2026-12-15 — Zleceniodawca z wysokiego budynku
+
+[[zleceniodawca|Samjo]] prowadzi Grzeszników do [[dongrang|Dongranga]], który w cztery oczy prosi [[dante|Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela”. [[puste-biurka|W pracowni laboratorium]] zespół Dongranga stracił ludzi w zamachu, a [[umowa-z-k-corp|Samjo zawiera umowę]] o odbicie pracowni — za Złotą Gałąź i przy świadku z biura kontraktowego. W [[ampulki-regeneracyjne|pracowni ulepszania]] [[yi-sang|Yi Sang]] patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”.
+
+## 2026-12-15 — Miłosierne jak sam bodhisattwa
+
+Nazwa [[bodhisattwa-chicken|smażalni]] i słowa [[samjo|Samjo]] prowadzą do [[bodhisattwa|bodhisattwy]] — istoty, która z współczucia odkłada własne wyzwolenie dla dobra wszystkich. Jednocześnie [[gregor|Gregor]] widzi w napastnikach kury, które „z żalem w sercu wylazły z samego piekła” — obraz piekła znany z [[obraz-piekla|opowiadania Akutagawy]]. Stado samo nazywa się rosołkami, a Bongi to imię [[maskotka-bongi|maskotki]] kucharza z sąsiedniego baru.
+
 ## 2026-12-12 — Drobne zgrzyty
 
 [[lodowy-zamek|Sonya]] mówi o drobnych zgrzytach. [[rodion|Rodia]] przypomina mu, że zaczynali właśnie po to, żeby pomagać drobnym ludziom. Gdy ona sama prosi, żeby już nie musiała opowiadać, Sonya tłumaczy, do czego służy konfesjonał.

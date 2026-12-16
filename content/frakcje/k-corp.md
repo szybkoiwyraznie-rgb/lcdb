@@ -140,3 +140,37 @@ Na [[dron-filmujacy-k-corp|dronach]] widać znak K Corp. [[niebieskawa-ciecz|Rod
 {{opracowanie
 Według [[vergilius|Vergiliusa]] Skrzydło zwykle wysyła [[siegfried|Siegfrieda]] tam, gdzie ma widownię. Na [[spustoszone-ulice-k-corp|ulicach Gniazda]] widownia już była. [[strona-czterdziesta-druga|Dante podejrzewa]], że tym razem firmie nie zależało na rozgłosie.
 }}
+
+## Laboratorium i umowa z Limbus Company
+
+{{opracowanie
+Po etapach 4-4 i 4-5 Grzesznicy trafiają do wysokiego budynku [[laboratorium-k-corp|laboratorium]] działu żywnościowego, gdzie zleceniodawcą jest dyrektor [[dongrang|Dongrang]]. Jego zespół prowadził badania w [[filie-l-corp|filii L Corp.]], aż do zbrojnego ataku terrorystycznego, w którym zginęli jego ludzie ([[zleceniodawca|Zleceniodawca]]; [[puste-biurka|Puste biurka]]; [[filie-l-corp|Filie L Corp.]]).
+}}
+
+{{opracowanie
+[[samjo|Samjo]] zawiera z Limbus Company umowę: odbicie przejętej pracowni w zamian za prawo własności do Złotej Gałęzi, podpisane w obecności świadka z biura kontraktowego 1. stopnia. [[hong-lu|Hong Lu]] liczy na to, że przez jakiś czas Grzesznicy „nie będą musieli walczyć z ludźmi K Corp.” ([[umowa-z-k-corp|Umowa z K Corp.]]; [[zlote-galezie|Złote Gałęzie]]).
+}}
+
+{{opracowanie
+W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang pokazuje, do czego służą pociski HP: „kury bez końca odcina się skrzydła i nogi”, żeby móc „jeść dobre mięso bez końca” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[pociski-hp|Pociski HP]]).
+}}
+
+## Atak na laboratorium
+
+{{opracowanie
+W etapie 4-10 do [[laboratorium-k-corp|laboratorium]] wtargnęli członkowie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] — ta sama grupa, która zajęła pracownię działu żywnościowego w filii L Corp. Komunikat nakazuje schronienie pod biurkami i „aktywowanie posiadanych ampułek regeneracyjnych”, obiecując ochronę „w ciągu 18 sekund” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[puste-biurka|Puste biurka]]).
+}}
+
+{{opracowanie
+Ochrona przybywa zbyt późno: jeden z ochroniarzy pada z przebitymi narządami, a mimo ampułek ginie. [[samjo|Samjo]] tłumaczy, że pociski HP przywracają rany „w kilka sekund”, więc ochrona „są nieśmiertelni” — o ile dron podający ampułki nie strací głowy przed „złotą godziną”. [[meursault|Meursault]] uogólnia: „Jeśli w kilka sekund wszystko wraca do normy, każda ocena staje się sprawą drugorzędną.” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
+}}
+
+## Ampułki rozpadu
+
+{{opracowanie
+W etapie 4-12 „ampułkowy pomocnik” K Corp. odmawia ampułki przy zwykłym złamaniu kości — podaje się ją „tylko przy utracie ponad 1 l krwi”, a ochroniarze sami odcinają sobie kończyny, żeby ją dostać ([[ampulki-rozpadu|Ampułki rozpadu]]).
+}}
+
+{{opracowanie
+Drony regeneracyjne mają też drugą funkcję: „tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu”. Gdy Dante próbuje się odsunąć, czerwony dron strzela w niego, a [[ishmael|Ishmael]] przyjmuje cios i zaczyna się rozpuszczać. [[samjo|Samjo]] przyznaje, że „nie zdążono skonfigurować wyjątków” dla gości, i broni wartości maszyn: „każda z tych maszyn kosztuje tyle, że nie dorównałoby jej nawet dziesięciu pracowników 2. klasy razem wziętych” ([[ampulki-rozpadu|Ampułki rozpadu]]; [[pociski-hp|Pociski HP]]).
+}}
