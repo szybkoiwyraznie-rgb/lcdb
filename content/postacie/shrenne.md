@@ -34,6 +34,10 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 [[glos-z-nagrania|Dziwi się, że Samjo zna nazwisko badaczki]]. Tuż przed wybuchem zwraca się do [[ran|Ran]]. Gdy widzi, co Grzesznicy wzięli na siebie, [[skad-bierze-sie-czas|upuszcza niewykorzystane ampułki]].
 }}
 
+{{opracowanie
+[[zdrajca|Gdy Dongrang proponuje zastrzyk po zranieniu odłamkami]], Shrenne zapewnia go, że nic jej nie jest. Gregora niepokoi jej nieobecne spojrzenie. Outis raz po raz zerka w jej stronę, ale o ampułki wypytuje Fikserów.
+}}
+
 ## Relacje
 
 {{opracowanie

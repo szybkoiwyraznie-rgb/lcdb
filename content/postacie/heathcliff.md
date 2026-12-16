@@ -272,6 +272,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[najlepszy-pracownik|Wzywa Ran do poddania się]]. Po wybuchu sam jest poharatany, ale najpierw wskazuje [[skad-bierze-sie-czas|Don Quixote]] i dopiero potem mówi Dantemu o swoim bólu.
 }}
 
+{{opracowanie
+[[zdrajca|Kiedy Niko mierzy do grupy]], widzi w tym odruch kogoś, kto boi się najbardziej.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -341,6 +341,10 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[skad-bierze-sie-czas|Po wybuchu]] próbuje spojrzeć na własną zdolność oczami Dongranga. Musiałby przy tym pominąć siebie. Po raz pierwszy w tej rozmowie kwestionuje, czy ceną jest tylko jego ból. Pyta, skąd bierze się czas.
 }}
 
+{{opracowanie
+[[zdrajca|W filii]] w milczeniu czeka na wnioski Outis. Słowo „zdrajca” w ustach Meursaulta brzmi dla niego obco.
+}}
+
 ## Relacje
 
 {{opracowanie

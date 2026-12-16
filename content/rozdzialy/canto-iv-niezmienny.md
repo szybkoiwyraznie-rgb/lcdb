@@ -44,3 +44,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[glos-z-nagrania|Samjo wspomina wyróżnioną badaczkę K Corp.]] W korytarzu Sinclair rozpoznaje głos, którym przemawiały maszyny. [[najlepszy-pracownik|Ran odmawia poddania się]]. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi wygodę w przywracaniu ciał. Dante zastanawia się, skąd bierze się czas.
 }}
+
+{{opracowanie
+[[zdrajca|Outis i Meursault]] przypominają sobie, jak zachowali się Fikserzy przed wybuchem. Dongrang daje ich szefowi sposobność oczyszczenia się z podejrzeń. Niko odpowiada groźbą.
+}}

@@ -230,6 +230,10 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[glos-z-nagrania|Nie widzi powodu, by poznawać wartości Sojuszu]]. W korytarzu [[najlepszy-pracownik|ostrzega Dantego]] nawet przed ludźmi o pustych rękach. Ocenia zagrożenie według kruchości Kierownika.
 }}
 
+{{opracowanie
+[[zdrajca|W filii]] chce przerwać operację. Nie potrafi sobie wyobrazić żołnierza, który dobrowolnie zrezygnowałby z ampułek. Tymczasem od wejścia do filii nie użył ich żaden z Fikserów.
+}}
+
 ## Relacje
 
 {{opracowanie

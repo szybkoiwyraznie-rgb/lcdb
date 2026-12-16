@@ -56,6 +56,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[glos-z-nagrania|Zapamiętał nazwisko Ran w sali trofeów]]. Uważa, że wszystkie nazwiska z tej sali należy znać na pamięć. Po wybuchu zapewnia dyrektora, że sam też zamierzał go ratować.
 }}
 
+{{opracowanie
+[[zdrajca|W filii]] ręczy za wzajemne zaufanie pracowników laboratorium i przypomina Grzesznikom, jak krótko się znają. Głos sprzeciwu słyszy od własnego dyrektora.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -29,3 +29,9 @@ Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi por
 {{opracowanie
 [[shrenne|Shrenne]] sprowadza współpracujących z jej zespołem Fikserów. Ich szef [[niko|Niko]] przedstawia się tuż przed [[odzyskanie|odwrotem napastników]]. Samjo przypisuje koszt delegacji działowi Shrenne.
 }}
+
+## W filii
+
+{{opracowanie
+[[zdrajca|Outis]] zauważa, że żaden z Fikserów nie sięgnął po ampułkę. Meursault zapamiętał, jak trzymali się z dala od Ran. [[niko|Niko]] tłumaczy jedno zdrowiem swoich ludzi, drugie własną intuicją. Kiedy dobywa broni, przy jego boku stają trzej Fikserzy.
+}}

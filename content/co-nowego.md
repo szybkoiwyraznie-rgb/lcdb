@@ -1,3 +1,9 @@
+## 2026-12-16 — Zdrajca
+
+[[zdrajca|Outis żąda odwrotu]]. Meursault pamięta, kto trzymał się z dala od Ran. Dongrang proponuje pigułkę prawdy, a Niko wyciąga broń.
+
+[[gwozdz-klatwy|Gwóźdź Klątwy]] — Faust obiecuje mocny uścisk.
+
 ## 2026-12-16 — Tylko mój ból
 
 [[glos-z-nagrania|Samjo pamięta nazwisko z sali trofeów]], Sinclair rozpoznaje głos. [[najlepszy-pracownik|Ran]] zostaje w korytarzu, by zyskać czas dla innych. Po wybuchu Shrenne upuszcza ampułki, a [[skad-bierze-sie-czas|Dante zastanawia się, skąd bierze się czas]].

@@ -29,6 +29,10 @@ Szef [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Z równą swobodą żar
 [[skad-bierze-sie-czas|Po wybuchu]] odpowiada za swoich ludzi. Fikserzy wyszli z tego bez szwanku. Shrenne przypisuje ich ocalenie Grzesznikom.
 }}
 
+{{opracowanie
+[[zdrajca|W filii]] zasłania się intuicją i zdrowiem swoich ludzi. Ma wątpliwości co do czerwonej pigułki. Gdy Dongrang pyta, czy zamierzają wszystkich wybić, mierzy do grupy i wypomina jej, że podzielił się sekretem gry na automatach.
+}}
+
 ## Relacje
 
 {{opracowanie

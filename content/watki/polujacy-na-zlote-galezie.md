@@ -135,3 +135,9 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 {{opracowanie
 [[najlepszy-pracownik|Dongrang przypomina Rodion]], że mieli odzyskać laboratorium. Nie wymaga pojmania członków Sojuszu. Jeszcze przed spotkaniem z Ran zapowiada przekazanie prawa do Gałęzi po odzyskaniu swoich rzeczy. Do przekazania w korytarzu nie dochodzi.
 }}
+
+## Przerwać operację?
+
+{{opracowanie
+[[zdrajca|Outis]] chce wycofać grupę, zanim dotrze do celu. Niko obraca się przeciw towarzyszom. Nadal nie wiadomo, kto przekazał wiadomość o wymarszu ani komu.
+}}

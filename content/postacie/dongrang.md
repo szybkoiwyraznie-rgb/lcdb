@@ -52,6 +52,10 @@ Dyrektor [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywno�
 Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymuszać na niej odpowiedzi, [[najlepszy-pracownik|proponuje jej od razu odpowiedzieć]]. Po wybuchu próbuje ustalić, czy Grzesznicy ratowali innych z przywiązania, czy z pewności, że wrócą do życia.
 }}
 
+{{opracowanie
+[[zdrajca|W filii]] przyznaje, że na miejscu gości też nabrałby podejrzeń. Oferuje Niko pigułkę prawdy. Bardziej niż wymówki dziwi go to, jak łatwo Fikser rezygnuje z szansy na oczyszczenie się z zarzutów.
+}}
+
 ## Relacje
 
 {{opracowanie

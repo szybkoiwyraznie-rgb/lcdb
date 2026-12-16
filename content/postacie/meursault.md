@@ -161,6 +161,10 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 [[glos-z-nagrania|Rozpoznaje nagrania]] odtwarzane przez maszyny. [[skad-bierze-sie-czas|Po wybuchu]] ledwie wydobywa z siebie głos. Na domysły o przywiązaniu i pewności powrotu odpowiada, że miał chronić Kierownika i zapewnić powodzenie zadania.
 }}
 
+{{opracowanie
+[[zdrajca|W filii]] uważa, że do wycieku doszło już przy wymarszu. Żąda natychmiastowej likwidacji zdrajcy. Z zachowania Fikserów przy Ran wnioskuje, że wiedzieli o wybuchu.
+}}
+
 ## Relacje
 
 {{opracowanie

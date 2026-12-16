@@ -7,7 +7,7 @@ kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
 etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]
@@ -63,6 +63,10 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[glos-z-nagrania|Samjo wspomina wyróżnioną badaczkę K Corp.]] W korytarzu Sinclair rozpoznaje głos, którym przemawiały maszyny. [[najlepszy-pracownik|Ran odmawia poddania się]]. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi wygodę w przywracaniu ciał. Dante zastanawia się, skąd bierze się czas.
 }}
 
+{{opracowanie
+[[zdrajca|Outis chce przerwać wyprawę]]. Meursault jest pewien, że ktoś zdradził ich w chwili wymarszu. Gdy Dongrang proponuje próbę z pigułką prawdy, Niko odmawia. Po chwili mierzy już do niedawnych towarzyszy.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -95,4 +99,8 @@ W [[wiek-czlowieka|filii L Corp.]] na Grzeszników czeka jeden [[prymitywny-robo
 
 {{opracowanie
 W kolejnych dwóch piątkach są po jednym prymitywnym robocie z piłą i z kulą. Najpierw towarzyszą im dwa [[ukonczony-robot-z-pila-tarczowa|ukończone z piłą]] i jeden [[ukonczony-robot-z-kula-burzaca|ukończony z kulą]], potem odwrotnie. W następnej grupie miejsce prymitywnego robota z kulą zajmuje [[solidny-robot-zlozony|solidny robot złożony]]. Na koniec nadciągają dwie pary prymitywnych maszyn, po parze obu rodzajów. Za nimi idą dwa ukończone roboty z piłą, jeden z kulą i dwa złożone.
+}}
+
+{{opracowanie
+[[szef-warsztatu-rozany-klucz-niko|Niko]] staje przeciw grupie z jednym [[dumny-fikser-rozany-klucz|Dumnym]] i dwoma [[drzacy-fikser-rozany-klucz|Drżącymi Fikserami]].
 }}
