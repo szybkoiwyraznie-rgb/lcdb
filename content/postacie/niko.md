@@ -33,6 +33,10 @@ Szef [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Z równą swobodą żar
 [[zdrajca|W filii]] zasłania się intuicją i zdrowiem swoich ludzi. Ma wątpliwości co do czerwonej pigułki. Gdy Dongrang pyta, czy zamierzają wszystkich wybić, mierzy do grupy i wypomina jej, że podzielił się sekretem gry na automatach.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Prosi o przerwę]], wymawiając się sardynką. Gani pomocnika za złamanie umowy, a po jego upadku przyznaje, że sam połasił się na pieniądze. Żałuje wczorajszego zakładu, w którym nie postawił wszystkiego.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -221,12 +221,13 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 29, 'dwadzieścia dziewięć Tożsamości z podstawy');
+  assert.equal(standard.length, 30, 'trzydzieści Tożsamości z podstawy');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
   ], 'Shi: dyrektorka i dwie odrębne Tożsamości Sekcji 5');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-liu&przypisanie=Standard').sort(), [
+    'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu',
     'poludniowa-sekcja-6-stowarzyszenia-liu-gregor', 'poludniowa-sekcja-6-stowarzyszenia-liu-meursault',
   ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
   assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
@@ -415,7 +416,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 14, 'dwanaście podstawowych i dwa wyłączne E.G.O');
+  assert.equal(ega.length, 15, 'dwanaście podstawowych i trzy wyłączne E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -495,4 +496,20 @@ test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybo
   assert.match(widok('#/ego?typ_ego=Aleph'), /Pokaż wszystkie/);
   assert.match(widok('#/ego/plomien-czwartej-zapalki'), /typ_ego=He">He/);
   assert.match(widok('#/postac/yi-sang'), /Typ: Zain/);
+});
+
+test('tagi kart: osobno od przypisania i typu, również na starszych kartach', async () => {
+  zaladuj();
+  const { sprawdzPodpisKarty } = await import('../src/lcdb/registry.js');
+  const widok = (hash) => wyrenderujWidok(parsujHash(hash));
+  const liu = 'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu';
+  const { strony } = globalThis.LCDB_DATA;
+  for (const [slug, tag] of [['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
+    assert.ok(widok(`#/ego/${slug}`).includes(`>${tag}</a>`));
+    assert.ok(widok(`#/ego?tagi_karty=${encodeURIComponent(tag)}`).includes(`#/ego/${slug}`));
+  }
+  assert.deepEqual(strony[liu].tagi_karty, ['Fikserzy', 'Stowarzyszenie Liu']);
+  assert.ok(widok('#/tozsamosci?tagi_karty=Fikserzy&przypisanie=Standard').includes(`#/tozsamosc/${liu}`));
+  assert.equal(sprawdzPodpisKarty(strony[liu], 'Standard · Fikserzy').length, 1);
+  assert.equal(sprawdzPodpisKarty(strony['dozywotni-gulasz'], 'HE · Inny · Standard').length, 3);
 });

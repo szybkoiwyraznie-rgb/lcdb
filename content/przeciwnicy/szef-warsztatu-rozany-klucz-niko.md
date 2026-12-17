@@ -28,6 +28,10 @@ Proszę się odsunąć! i Trochę zadudni! brzmią jak uprzejme ostrzeżenia. Za
 W [[filie-l-corp|filii L Corp.]] po [[zdrajca|sporze o wyciek]] przeciw Grzesznikom występuje czwórka z [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]: szef, jeden Dumny i dwaj Drżący Fikserzy.
 }}
 
+{{opracowanie
+Później [[klient-i-galaz|w filii]] Niko wraca z trzema Fikserami na pomoc czwórce podwładnych.
+}}
+
 ## Nazwa
 
 {{opracowanie

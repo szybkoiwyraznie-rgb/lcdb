@@ -243,3 +243,7 @@ interpretacje:
 
 - Pole `fragment` musi dokładnie odpowiadać tytułowi istniejącej sekcji `## <fragment>` na tej karcie.
 - Silnik automatycznie wyrenderuje pod tą sekcją zwijany blok `<details class="historia-interpretacji">` z nagłówkiem *Poprzednia wersja*.
+
+### Tagi fabularne Tożsamości i E.G.O
+
+`tagi_karty` to lista nazw w pisowni katalogu, niezależna od redakcyjnych slugów `tagi`. Rozdziel pola wiersza pod tytułem po `·`, a nazwy tagów po przecinkach. Dla Tożsamości najpierw jest przypisanie, potem tagi (`Standard · Fikserzy, Stowarzyszenie Liu`). Dla E.G.O najpierw typ, potem opcjonalne tagi, na końcu przypisanie (`TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]`). W archiwum zachowaj oryginalną interpunkcję. W filtrze obie pisownie apostrofu w Hell's Chicken wskazują ten sam sezon. Przy starszych zapisach bez tych danych nie zgaduj tagów. Uzupełnienia od gracza (2026-12-16): Spalona Dziewczynka — Płomień Czwartej Zapałki, Obolały Miś — Gwóźdź Klątwy. Tag sam nie potwierdza spotkania w fabule.

@@ -38,6 +38,10 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 [[zdrajca|Gdy Dongrang proponuje zastrzyk po zranieniu odłamkami]], Shrenne zapewnia go, że nic jej nie jest. Gregora niepokoi jej nieobecne spojrzenie. Outis raz po raz zerka w jej stronę, ale o ampułki wypytuje Fikserów.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Według pomocnika Niko]] zabroniła Fikserom korzystać z ampułek. Powód mieli poznać później. Kiedy widzi, co stało się z pomocnikiem, mówi, że wciągnęła w to za dużo ludzi.
+}}
+
 ## Relacje
 
 {{opracowanie

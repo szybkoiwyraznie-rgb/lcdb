@@ -345,6 +345,10 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[zdrajca|W filii]] w milczeniu czeka na wnioski Outis. Słowo „zdrajca” w ustach Meursaulta brzmi dla niego obco.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Walka z Fikserami]] budzi w nim obawę o więź z własnymi ludźmi. Jeszcze przed chwilą równie swobodnie rozmawiali z Niko.
+}}
+
 ## Relacje
 
 {{opracowanie

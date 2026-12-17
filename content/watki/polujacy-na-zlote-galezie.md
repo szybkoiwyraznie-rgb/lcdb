@@ -141,3 +141,9 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 {{opracowanie
 [[zdrajca|Outis]] chce wycofać grupę, zanim dotrze do celu. Niko obraca się przeciw towarzyszom. Nadal nie wiadomo, kto przekazał wiadomość o wymarszu ani komu.
 }}
+
+## Umowa Fikserów
+
+{{opracowanie
+[[zakazana-ampulka|Shrenne]] miała własne ustalenia z ludźmi Niko. Szef przyznaje, że skusiły go pieniądze. Pomocnik mówi o zakazie używania ampułek, nie o przekazaniu wiadomości o wymarszu.
+}}

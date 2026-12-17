@@ -58,6 +58,7 @@ export const ROLE_POSTACI = [
 
 /** Dwa spolszczenia z ADR 0039, także dla dawnych odsyłaczy i kontroli archiwów. */
 export function nazwaPrzypisania(nazwa) {
+  if (nazwa === 'Season 1: Orientation [Hell’s Chicken]') return "Season 1: Orientation [Hell's Chicken]";
   if (nazwa === 'Season 2: Reminiscence [Special Attendance Check Event]') {
     return 'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]';
   }
@@ -132,10 +133,10 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
   tozsamosc: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'tagi_karty', 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   ego: [
-    ...WSPOLNE, 'typ_ego', 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'tagi_karty', 'typ_ego', 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
@@ -453,6 +454,11 @@ export function walidujStrone(strona, ctx) {
 
   if (strona.utworzono !== undefined && !czyPoprawnaData(String(strona.utworzono))) {
     p.push(`${gdzie}: utworzono "${strona.utworzono}" nie jest poprawną datą RRRR-MM-DD`);
+  }
+  if (strona.tagi_karty !== undefined && (!Array.isArray(strona.tagi_karty)
+      || strona.tagi_karty.some((t) => typeof t !== 'string' || !t.trim())
+      || new Set(strona.tagi_karty).size !== strona.tagi_karty.length)) {
+    p.push(`${gdzie}: tagi_karty wymagają listy różnych niepustych nazw`);
   }
   if (!Array.isArray(strona.tagi)) {
     if (strona.tagi !== undefined) p.push(`${gdzie}: tagi muszą być tablicą`);
@@ -1026,6 +1032,25 @@ export function czyArchiwumEgo(sciezka) {
   return EGO_RE.test(String(sciezka ?? ''));
 }
 
+// Katalog: ID ma przypisanie przed tagami, E.G.O po tagach. Starsze zapisy
+// bez separatora nie przeczą uzupełnieniom przekazanym osobno przez gracza.
+export function sprawdzPodpisKarty(karta, wiersz) {
+  if (!wiersz?.includes('·')) return [];
+  const pola = wiersz.split('·').map((w) => w.trim());
+  const bledy = [];
+  if (karta.typ === 'ego') {
+    const typ = pola.shift();
+    if (typ !== karta.typ_ego?.toUpperCase()) bledy.push(`typ_ego: ${typ}`);
+  }
+  const sezon = karta.typ === 'ego' ? pola.pop() : pola.shift();
+  if (nazwaPrzypisania(sezon) !== karta.przypisanie) bledy.push(`przypisanie: ${sezon}`);
+  const tagi = pola.flatMap((w) => w.split(',')).map((t) => t.trim()).filter(Boolean);
+  if (JSON.stringify(tagi) !== JSON.stringify(karta.tagi_karty ?? [])) {
+    bledy.push(`tagi_karty: [${tagi.join(', ')}]`);
+  }
+  return bledy.map((blad) => `${karta.slug}: katalog wymaga ${blad}`);
+}
+
 /** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka], kwestie }]`. */
 export function rozbierzEgo(tekst) {
   const karty = [];
@@ -1060,6 +1085,9 @@ export function sprawdzKartyEgo(zapisy, strony) {
       const karta = karty.find((k) => k.zapis === plik && k.tytul === wpis.nazwa);
       if (!karta) { problemy.push(`${gdzie}: brak karty E.G.O`); continue; }
       pozostale.delete(karta);
+      const linie = tekst.split(/\r?\n/);
+      const indeks = linie.findIndex((l) => l.trim() === `### ${wpis.nazwa}`);
+      if (indeks >= 0) problemy.push(...sprawdzPodpisKarty(karta, linie[indeks + 1]));
       const podpis = slugify(wpis.grzesznik ?? '');
       // Podpis bywa w dopełniaczu (Yi Sanga, Meursaulta, Heathcliffa).
       if (!podpis || ![karta.grzesznik, `${karta.grzesznik}a`].includes(podpis)) {
@@ -1100,6 +1128,10 @@ export function sprawdzHistorieTozsamosci(zapisy, strony) {
   const karty = strony.filter((s) => s.typ === 'tozsamosc');
   for (const [plik, tekst] of zapisy) {
     if (!czyArchiwumTozsamosci(plik)) continue;
+    const pojedyncza = karty.filter((k) => k.zapis === plik);
+    if (pojedyncza.length === 1) {
+      problemy.push(...sprawdzPodpisKarty(pojedyncza[0], tekst.trimStart().split(/\r?\n/)[1]));
+    }
     const poczatek = tekst.search(/^## .+: historia .+/m);
     if (poczatek < 0) continue; // np. podstawowe Tożsamości LCB
     const historia = tekst.slice(poczatek).replace(/\r\n/g, '\n').trim();

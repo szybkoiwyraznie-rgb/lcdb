@@ -1,5 +1,6 @@
 ---
 typ: ego
+tagi_karty: [Spalona Dziewczynka]
 typ_ego: He
 slug: plomien-czwartej-zapalki
 tytul: Płomień Czwartej Zapałki

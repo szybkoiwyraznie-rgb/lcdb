@@ -242,6 +242,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[glos-z-nagrania|Na wzmiankę o karaluchach]] od razu pociesza Gregora. Przy końcu korytarza dziwi się, że [[najlepszy-pracownik|Dongrang jest gotów dotrzymać umowy]], choć napastnicy najwyraźniej uciekli.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Pyta pomocnika o powód zakazu]]. Kiedy coś przebija się przez jego ciało, Gregor nie musi nawet kończyć myśli. Rodion od razu wspomina robacze gniazdo.
+}}
+
 ## Relacje
 
 {{opracowanie

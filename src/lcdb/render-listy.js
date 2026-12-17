@@ -37,8 +37,8 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
-  tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
-  ego: [{ pole: 'typ_ego', etykieta: 'Typ' }, { pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
+  tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }, { pole: 'tagi_karty', etykieta: 'Tag karty' }],
+  ego: [{ pole: 'typ_ego', etykieta: 'Typ' }, { pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }, { pole: 'tagi_karty', etykieta: 'Tag karty' }],
   przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
@@ -115,7 +115,7 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
     if (wartosci.length < 2 && pole !== 'przypisanie') continue;
     const aktywna = zapytanie[pole] ?? '';
     const adresFiltra = (wybor) => {
-      const parametry = typ === 'ego' ? { ...zapytanie } : {};
+      const parametry = ['ego', 'tozsamosc'].includes(typ) ? { ...zapytanie } : {};
       if (wybor) parametry[pole] = wybor;
       else delete parametry[pole];
       const query = Object.entries(parametry).map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v)}`).join('&');

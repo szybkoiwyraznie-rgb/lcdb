@@ -187,6 +187,10 @@ Pyta o latającą maszynę, która od dawna działa jej na nerwy. Gdy dron filmu
 Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlowieka|w filii]] mówi pełnym zdaniem, jakiej ciszy potrzebuje sztuka.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Odmawia Niko przerwy]]. Zapowiada „U.K.”, ale pomocnik Fiksera woła Shrenne. Ryōshū zatrzymuje się na pierwszej sylabie jej imienia.
+}}
+
 ## Relacje
 
 {{opracowanie

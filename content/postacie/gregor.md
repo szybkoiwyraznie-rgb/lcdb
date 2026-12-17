@@ -338,6 +338,10 @@ Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak poci
 Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zapewnia, że nie wziął ich do siebie. Gdy [[najlepszy-pracownik|Ran]] porównuje życie z cudzej łaski do losu karalucha, Gregor przyznaje, że coraz bardziej go złości.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Na widok przemiany Fiksera]] pyta, czy tylko jemu coś to przypomina. Rodion pamięta robacze gniazdo równie dobrze jak on.
+}}
+
 ## Relacje
 
 {{opracowanie

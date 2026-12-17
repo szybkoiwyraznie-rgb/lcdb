@@ -48,3 +48,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[zdrajca|Outis i Meursault]] przypominają sobie, jak zachowali się Fikserzy przed wybuchem. Dongrang daje ich szefowi sposobność oczyszczenia się z podejrzeń. Niko odpowiada groźbą.
 }}
+
+{{opracowanie
+[[zakazana-ampulka|Shrenne zabroniła Fikserom używać ampułek]]. Dongrang sprawdza działanie jednej z nich na człowieku, który zdradził zakaz. Gregor i Rodion pamiętają podobny widok.
+}}

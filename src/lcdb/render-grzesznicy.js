@@ -170,6 +170,7 @@ export function renderTozsamosc(strona) {
       ETYKIETA_TOZSAMOSCI,
       g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
       strona.przypisanie ? escapeHtml(strona.przypisanie) : '',
+      ...(strona.tagi_karty ?? []).map((tag) => `<a class="chip chip-tag" href="${hrefListy(strona.typ)}?tagi_karty=${encodeURIComponent(tag)}">${escapeHtml(tag)}</a>`),
     ].filter(Boolean).join(' · '),
     sciezka: okruszki([
       { etykieta: 'Grzesznicy', href: HREF_GRZESZNICY },
@@ -201,6 +202,7 @@ export function renderEgo(strona) {
       `Typ: <a href="${hrefListy('ego')}?typ_ego=${encodeURIComponent(strona.typ_ego)}">${escapeHtml(strona.typ_ego)}</a>`,
       g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
       strona.przypisanie ? escapeHtml(strona.przypisanie) : '',
+      ...(strona.tagi_karty ?? []).map((tag) => `<a class="chip chip-tag" href="${hrefListy(strona.typ)}?tagi_karty=${encodeURIComponent(tag)}">${escapeHtml(tag)}</a>`),
     ].filter(Boolean).join(' · '),
     sciezka: okruszki([
       { etykieta: 'E.G.O', href: hrefListy('ego') },

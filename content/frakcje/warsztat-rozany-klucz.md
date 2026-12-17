@@ -35,3 +35,9 @@ Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi por
 {{opracowanie
 [[zdrajca|Outis]] zauważa, że żaden z Fikserów nie sięgnął po ampułkę. Meursault zapamiętał, jak trzymali się z dala od Ran. [[niko|Niko]] tłumaczy jedno zdrowiem swoich ludzi, drugie własną intuicją. Kiedy dobywa broni, przy jego boku stają trzej Fikserzy.
 }}
+
+## Warunek umowy
+
+{{opracowanie
+[[zakazana-ampulka|Pomocnik]] zna zakaz Shrenne, ale nie wie, przed czym miał go uchronić. Niko uważa samo wyjawienie zakazu za złamanie umowy. Obok [[dumny-fikser-rozany-klucz|Dumnego]], [[drzacy-fikser-rozany-klucz|Drżącego]] i [[pewny-siebie-fikser-rozany-klucz|Pewnego siebie Fiksera]] pojawia się później [[solidny-robot-zlozony|robot złożony]]. W kolejnym starciu [[szef-warsztatu-rozany-klucz-niko|szef]] przychodzi swoim ludziom z pomocą.
+}}

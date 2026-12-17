@@ -1,5 +1,6 @@
 ---
 typ: ego
+tagi_karty: [Obolały Miś]
 slug: gwozdz-klatwy
 tytul: Gwóźdź Klątwy
 typ_ego: He

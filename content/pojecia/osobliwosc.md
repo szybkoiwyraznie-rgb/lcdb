@@ -74,6 +74,10 @@ W [[ampulki-regeneracyjne|pracowni ulepszania]] słowa Meursaulta nabierają inn
 Na punkcie kontrolnym z leczenia korzysta ochrona. [[przybycie-demiana|Przy rannym Dantem]] padają słowa o trzech ampułkach i znajomościach w [[k-corp|K Corp.]]. Być może takie kontakty ułatwiają dostęp do leczenia. Nie wiadomo, od kogo dokładnie pochodzą ampułki ani ile kosztowały.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|W filii]] Dongrang wbija pomocnikowi Niko ampułkę regeneracyjną. Kończyny Fiksera wyginają się, a coś przebija się przez ciało. Shrenne wcześniej zakazała ludziom Warsztatu używania ampułek. Nie wiadomo, co odróżniało tę dawkę od tych, po których rany się zamykały.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

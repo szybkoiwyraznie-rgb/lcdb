@@ -28,6 +28,10 @@ Między zaczepką Masz, żryj! a okrzykiem Koniec! potrafi wprawić narzędzie w
 W [[filie-l-corp|filii L Corp.]] po [[zdrajca|sporze o wyciek]] przeciw Grzesznikom występuje czwórka z [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]: szef, jeden Dumny i dwaj Drżący Fikserzy.
 }}
 
+{{opracowanie
+W [[klient-i-galaz|kolejnych starciach]] Dumni dwukrotnie nadchodzą parami. Przy robocie złożonym jest jeden. Później jednemu przychodzi z pomocą inny Dumny.
+}}
+
 ## Nazwa
 
 {{opracowanie

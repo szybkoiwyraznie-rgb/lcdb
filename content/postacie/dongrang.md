@@ -56,6 +56,10 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 [[zdrajca|W filii]] przyznaje, że na miejscu gości też nabrałby podejrzeń. Oferuje Niko pigułkę prawdy. Bardziej niż wymówki dziwi go to, jak łatwo Fikser rezygnuje z szansy na oczyszczenie się z zarzutów.
 }}
 
+{{opracowanie
+[[zakazana-ampulka|Nie czeka na wyjaśnienia Shrenne]]. Wbija ampułkę człowiekowi, który właśnie zdradził jej zakaz. Pomocnik próbuje ją wyrwać, lecz jest już za późno.
+}}
+
 ## Relacje
 
 {{opracowanie

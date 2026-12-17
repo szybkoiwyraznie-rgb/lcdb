@@ -1,3 +1,9 @@
+## 2026-12-16 — Zakazana ampułka
+
+[[zakazana-ampulka|Pomocnik Niko]] wyjawia zakaz Shrenne. Dongrang chce się przekonać, co się stanie, jeśli go złamie.
+
+[[poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu|Hong Lu z Liu]] podaje gościom leżakowaną herbatę. Faust chce zapytać o coś innego. [[dozywotni-gulasz|Don Quixote]] nie pozwala odejść bez skosztowania zupy.
+
 ## 2026-12-16 — Zdrajca
 
 [[zdrajca|Outis żąda odwrotu]]. Meursault pamięta, kto trzymał się z dala od Ran. Dongrang proponuje pigułkę prawdy, a Niko wyciąga broń.
