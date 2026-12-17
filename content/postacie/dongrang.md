@@ -64,6 +64,10 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 [[czerwona-linia|Po śmierci Shrenne]] pyta Kierownika, ile wie o własnych ludziach. [[numer-seryjny|Przy Yi Sangu]] w końcu przyznaje, że specjalnie odsłonił pracownię. Chciał pochwalić się przed nim osiągnięciami. Kiedy [[wypchana-chwila|Dongbaek przynosi Gałąź]], prosi ją o zdjęcie. Jest pewien, że to on miał zginąć. W [[chce-zyc|laboratorium]] oferuje informacje za życie pracownika. Jutro obiecał zabrać zespół na kolację.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Przypomina o kwalifikacjach przeciwników]]. Zanim dołączyli do Sojuszu, prowadzili badania w renomowanych firmach.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -194,3 +194,9 @@ Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust m�
 {{opracowanie
 [[numer-seryjny|Dante wyczuwa rezonans]], zanim dostrzeże Dongbaek. [[wypchana-chwila|Krew Yi Sanga]] nie tłumi blasku Gałęzi. W rozbłysku znika napastniczka. Po powrocie do laboratorium Dongrang potwierdza, że Gałąź zabrano.
 }}
+
+## Ślad Dongbaek
+
+{{opracowanie
+[[sprytny-zloczynca|Ishmael]] słyszy o Tłumieniu Gałęzi i zaczyna szukać jej bliżej, niż można by sądzić po zniknięciu Dongbaek. Gregor uważa, że obie są w pobliżu. Tym razem tropem jest zachowanie przeciwników, nie odczucie Dantego.
+}}

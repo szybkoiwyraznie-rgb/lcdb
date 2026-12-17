@@ -192,3 +192,9 @@ Po walce z maszynami [[yi-sang|Yi Sang]] pyta o wsparcie Skrzydła. Dongrang tł
 {{opracowanie
 W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejętego drona]] stają [[przerazony-ochroniarz-k-corp|Przerażeni]] i [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz]]. Do walki wciągnięci zostają też pracownicy pierwszej klasy, [[zaniepokojony-pracownik-k-corp|Zaniepokojony]] i [[zastraszony-pracownik-k-corp|Zastraszeni]].
 }}
+
+## Badacze, którzy odeszli
+
+{{opracowanie
+[[sprytny-zloczynca|Samjo]] nie znajduje usprawiedliwienia dla łatwości, z jaką napastnicy dotarli do laboratorium. Ma jednak pewność, że porzucenie posady w wielkiej firmie było błędem. Ishmael podaje w wątpliwość samą miarę powodzenia, którą przykłada do życia innych.
+}}

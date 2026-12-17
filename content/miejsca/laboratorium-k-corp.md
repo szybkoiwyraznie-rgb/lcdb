@@ -56,3 +56,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[gwiazdozbiory|Na dole]] Don Quixote znajduje książkę z bajkami. Samjo przypuszcza, że po wcześniejszej ewakuacji pracownicy obawiają się kolejnej przerwy w siedemdziesięciogodzinnym tygodniu pracy. [[chce-zyc|Wyżej]] ludzie uciekają z korytarza. Napastnicy dotarli do sal doświadczalnych.
 }}
+
+## Kogo nie zauważono
+
+{{opracowanie
+[[sprytny-zloczynca|Outis]] podejrzewa, że do budynku przedostała się nawet przywódczyni Sojuszu. Samjo przyznaje, że nie spodziewał się tak łatwego wtargnięcia.
+}}

@@ -288,3 +288,9 @@ Według [[niewygodne-pytania|Vergiliusa]] niemal nikt w Mieście nie wiedział n
 {{opracowanie
 [[napad|Hong Lu]] pamięta Anomalie w jajach. Nikt nie widział, jak się w nich znalazły. Faust sądzi, że jeśli Sojusz umie przywrócić im tę postać, dysponuje jeszcze dalej idącą techniką.
 }}
+
+## Co można wydobyć z jaja
+
+{{opracowanie
+[[napad|W filii]] Anomalie pozostały w jajach. [[sprytny-zloczynca|Po spotkaniu z badaczami]] Faust przypuszcza, że Sojusz nauczył się wydobywać z nich E.G.O na wzór Lobotomy Corporation. Nikt z załogi nie widział samego wydobycia.
+}}

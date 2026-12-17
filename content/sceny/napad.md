@@ -63,3 +63,7 @@ Według Samjo drugi napad na [[laboratorium-k-corp|laboratorium]] jest silniejsz
 {{opracowanie
 Sinclair po raz pierwszy przeszedł przez filię bez spotkania z [[anomalie|Anomalią]]. Hong Lu widział je w jajach. Jeśli Sojusz umie przywracać im tę postać, Faust spodziewa się po nim znacznie więcej. Dongrang liczy na najlepszego badacza K Corp. i dwoje największych geniuszy Miasta.
 }}
+
+{{opracowanie
+[[sprytny-zloczynca|Po powrocie do laboratorium]] Faust podaje konkretny przykład tego, co badacze mogli zrobić z jajami. Mogli wydobyć z nich E.G.O.
+}}

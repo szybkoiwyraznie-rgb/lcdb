@@ -307,6 +307,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[czerwona-linia|Podejrzewa Stowarzyszenie Shi]]. W [[gwiazdozbiory|bajce]] odnajduje wyjaśnienie obyczaju z broszury o K Corp. Cieszy się z przewagi liczebnej w [[chce-zyc|korytarzu]], zanim pomocnik zmieni stronę.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|W wyjaśnieniu Faust wychwytuje wzmiankę o Gałęzi]]. To pierwsza wskazówka, gdzie szukać Dongbaek. Na koniec przypomina Samjo, że nie każdy marzy o życiu, które on ceni.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -417,7 +417,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 16, 'dwanaście podstawowych i cztery wyłączne E.G.O');
+  assert.equal(ega.length, 17, 'dwanaście podstawowych i pięć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -506,7 +506,7 @@ test('tagi kart: osobno od przypisania i typu, również na starszych kartach', 
   const widok = (hash) => wyrenderujWidok(parsujHash(hash));
   const liu = 'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu';
   const { strony } = globalThis.LCDB_DATA;
-  for (const [slug, tag] of [['soda', 'Wellcheers'], ['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
+  for (const [slug, tag] of [['zal', 'Porzucony Morderca'], ['soda', 'Wellcheers'], ['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
     assert.deepEqual(strony[slug].tagi_karty, [tag]);
     assert.ok(widok(`#/ego/${slug}`).includes(tag));
     assert.doesNotMatch(widok(`#/ego/${slug}`), /tagi_karty=/);

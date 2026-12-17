@@ -1,3 +1,9 @@
+## 2026-12-17 — Sprytny złoczyńca
+
+[[sprytny-zloczynca|Heathcliff cofa zarzut tchórzostwa]]. Gregor nie rozumie, jak badacze tak długo wytrzymują z E.G.O. W odpowiedzi Faust Ishmael rozpoznaje trop [[zlote-galezie|Gałęzi]].
+
+[[zal|Żal]] — Meursault ocenia, jak długo wytrzyma kaftan.
+
 ## 2026-12-17 — Wypchana chwila
 
 [[czerwona-linia|Shrenne mówi o łzach]]. Dongrang wreszcie pyta, [[numer-seryjny|kiedy Yi Sang go rozpoznał]]. [[wypchana-chwila|Dongbaek]] przynosi Gałąź i fotografię. Po spotkaniu z nią Yi Sang opowiada o [[kolo-dziewieciu|Kole Dziewięciu]] i o tym, co znaczy dla niego [[dziura|powrót do życia]].

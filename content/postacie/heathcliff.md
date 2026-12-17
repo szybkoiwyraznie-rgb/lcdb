@@ -280,6 +280,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[wypchana-chwila|Złości się na bezradność wobec kobiety z Gałęzią]]. W [[chce-zyc|laboratorium]] zarzuca napastnikom, że dotąd wysługiwali się robotami. Słyszy, że własne maszyny już im niepotrzebne.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Cofa zarzut braku odwagi]]. Przeciwnik czekał, choć miał czas na ucieczkę. Heathcliff nadal wypomina mu korzystanie z cudzej własności.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -237,6 +237,10 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[numer-seryjny|Przypomina Yi Sangowi o spotkaniu z mężczyzną w ciemnych okularach]]. W holu otwiera [[gwiazdozbiory|książkę o gwiazdach]]. Pierwsza zauważa, że mimo napadu nikt na dole nie ucieka.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Pomysłowość badaczy]] stawia ją przed zagadką. Czy można być równocześnie mądrym człowiekiem i złoczyńcą?
+}}
+
 ## Relacje
 
 {{opracowanie

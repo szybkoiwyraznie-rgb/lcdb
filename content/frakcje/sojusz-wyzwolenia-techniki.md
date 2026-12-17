@@ -3,7 +3,7 @@ typ: frakcja
 slug: sojusz-wyzwolenia-techniki
 tytul: Sojusz Wyzwolenia Techniki
 rodzaj: ugrupowanie
-postacie: [ran, shrenne, ishmael, rodion, sinclair]
+postacie: [dongbaek, ran, shrenne, ishmael, rodion, sinclair]
 epizody: [klient-i-galaz]
 pojecia: [ego, tozsamosci, osobliwosc]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
@@ -60,4 +60,14 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 
 {{opracowanie
 [[shrenne|Shrenne]] utrzymywała kontakt z Ran po jej odejściu. Dongrang przypisuje ewakuację donosowi dawnej koleżanki. [[napad|Drugi atak]] sięga sal doświadczalnych. W [[chce-zyc|korytarzu]] członek Sojuszu odrzuca ofertę informacji. Zamiast sprowadzać własne roboty, napastnicy obracają przeciw Grzesznikom ludzi i urządzenia K Corp.
+}}
+
+## Badacze ze sprzętem Lobotomy
+
+{{opracowanie
+[[sprytny-zloczynca|Outis]] nazywa [[dongbaek|Dongbaek]] przywódczynią napastników. Dongrang mówi o badaczach, którzy odeszli z renomowanych firm. Samjo widzi w tym dowód braku rozsądku. Ishmael przypomina, że mogli nie chcieć życia w korporacji.
+}}
+
+{{opracowanie
+W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}

@@ -172,3 +172,9 @@ W [[lobotomy-e-g-o-latarnia-don-quixote|dzienniku Don Quixote]] centrala wciąż
 {{opracowanie
 W [[lobotomy-e-g-o-chlupot-ishmael|historii Ishmael]] po zamknięciu filii pozostają dokumenty i trzy komplety wyposażenia. Dawni pracownicy L Corp. mieli do dyspozycji dwie postaci sprzętu wydobytego z Anomalii: E.G.O Weapon i E.G.O Suit. Tym razem korzystają z niego członkowie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]].
 }}
+
+## Kto korzystał z E.G.O
+
+{{opracowanie
+[[sprytny-zloczynca|Faust]] wyjaśnia, że sprzęt wydobyty z Anomalii trafiał przeważnie do zwykłych pracowników, nie do Fikserów. Po odpowiedniej obróbce mogli z niego korzystać ludzie bez specjalnego wyszkolenia bojowego.
+}}

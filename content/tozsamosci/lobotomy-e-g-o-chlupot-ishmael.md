@@ -22,6 +22,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
+[[lobotomy-e-g-o-chlupot|Chlupot]] pojawia się także w laboratorium K Corp. Grzesznicy widzą tam, jak długo badacze potrafią korzystać ze sprzętu. Zmiana w głosie Ishmael należy do jej własnej historii.
+}}
+
+
+{{opracowanie
 [[ishmael|Ishmael]] z [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] dobrowolnie wkłada jeden z trzech pozostałych kompletów [[ego|E.G.O]]. Na tym kończy się jej swoboda wyboru. Zielony śluz przykleja się nawet do krzesła. Skrzydełka świecą w ciemności, ale nie pozwalają latać.
 }}
 

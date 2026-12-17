@@ -346,6 +346,10 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[dziura|Nie daje Samjo sprowadzić śmierci kolegi do kwestii odszkodowania]]. Rozmowę przerywa dopiero sam Yi Sang.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Wie, ile wysiłku kosztuje utrzymanie rozumu w ryzach]]. Zastanawia go, że badacze tak długo używają E.G.O. Kończy myśl Ishmael o bliskości Gałęzi i Dongbaek.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -5,7 +5,7 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie, sonya, rodion, saude, faust]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu, czerwona-linia, numer-seryjny, wypchana-chwila, dziura, napad, spelniona-umowa, chce-zyc]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu, czerwona-linia, numer-seryjny, wypchana-chwila, dziura, napad, spelniona-umowa, chce-zyc, sprytny-zloczynca]
 rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy]
 epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp, filia-j-03]
 frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp, n-corp, nagel-und-hammer, jurodiwi]
@@ -152,4 +152,10 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 
 {{opracowanie
 [[wypchana-chwila|Dongbaek]] ma w ręku to, czego szukają. W błysku po zranieniu Yi Sanga znika. [[spelniona-umowa|Dongrang]] przyznaje, że Grzesznicy wywiązali się z umowy. Nie może jednak oddać Gałęzi. Samjo nie wyjaśnia, co w takiej sytuacji należy się załodze.
+}}
+
+## Trop w korytarzu
+
+{{opracowanie
+[[sprytny-zloczynca|Ishmael i Gregor]] podejrzewają, że Gałąź wróciła z Dongbaek do laboratorium. Ich rozumowanie zależy od tego, czy badacze rzeczywiście korzystają z jej Tłumienia. Nie widzą jeszcze ani Gałęzi, ani jej posiadaczki.
 }}

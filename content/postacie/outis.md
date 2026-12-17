@@ -238,6 +238,10 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[wypchana-chwila|Wstrzymuje towarzyszy w obawie o Gałąź]]. Po telefonie Samjo uznaje wyprawę za [[napad|przynętę]]. W [[chce-zyc|korytarzu]] prosi o zgodę na walkę. Rozumie, że pracownik K Corp. wybrał własne życie kosztem ich życia.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Podejrzewa fortel]], a nie przewagę w wyszkoleniu bojowym. Za niedopuszczalne uważa, że przywódczyni Sojuszu mogła wejść do laboratorium niezauważona.
+}}
+
 ## Relacje
 
 {{opracowanie

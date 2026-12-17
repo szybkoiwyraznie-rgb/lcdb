@@ -64,6 +64,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[czerwona-linia|Nie pojmuje wyboru Shrenne]]. Przy ampułce odruchowo [[numer-seryjny|objaśnia znaczenie litery O]]. Gregorowi, oburzonemu obojętnością wobec śmierci Yi Sanga, tłumaczy zasady odszkodowań. Kiedy jednak Rodion [[spelniona-umowa|pyta o umowę]], zasłania się nieznajomością prawa.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Nie umie już bronić zabezpieczeń laboratorium]]. Tak jak przy Shrenne nie pojmuje, jak ktoś rozsądny mógłby z własnej woli porzucić dobrą posadę.
+}}
+
 ## Relacje
 
 {{opracowanie

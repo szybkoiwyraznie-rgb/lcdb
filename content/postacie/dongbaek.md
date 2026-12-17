@@ -5,7 +5,7 @@ tytul: Dongbaek
 rola: drugoplanowa
 pierwsze_wystapienie: wypchana-chwila
 miejsca: [filie-l-corp]
-frakcje: [kolo-dziewieciu]
+frakcje: [kolo-dziewieciu, sojusz-wyzwolenia-techniki]
 utworzono: 2026-12-17
 ---
 
@@ -21,6 +21,10 @@ Dante najpierw czuje duszący zapach kwiatów. Dopiero później widzi [[zlote-g
 
 {{opracowanie
 [[wypchana-chwila|Przynosi ostatnią fotografię]]. Zwraca ją Dongrangowi, a Gałąź wbija w pierś Yi Sanga. W oślepiającym błysku znika. To [[dziura|Dongrang]] sądzi, że sam miał być celem.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Outis nazywa ją przywódczynią Sojuszu]]. Gregor podejrzewa, że razem z Gałęzią jest już w laboratorium. Nikt z grupy jeszcze jej tam nie widział.
 }}
 
 ## Relacje

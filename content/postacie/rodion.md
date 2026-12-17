@@ -250,6 +250,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[dziura|Nie przyjmuje krótkiego wyjaśnienia Yi Sanga]]. Między rozstaniem przyjaciół a walką na noże musiało się coś wydarzyć. W [[gwiazdozbiory|holu]] przyznaje się Ishmael, że przewodnikiem zatłukła robaka.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Dziwi się, że byli badacze]] potrafią obchodzić się z E.G.O lepiej niż Grzesznicy.
+}}
+
 ## Relacje
 
 {{opracowanie

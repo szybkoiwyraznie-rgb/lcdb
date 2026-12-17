@@ -73,3 +73,7 @@ Na widok posiłków Ishmael spodziewa się łatwego zwycięstwa. Wtedy napastnik
 {{opracowanie
 „Chcę żyć…” Tyle ma na swoje usprawiedliwienie człowiek, który miał ich wesprzeć. Meursault rozumie. Outis też rozumie, że na drugiej szali leży ich życie. Prosi o zgodę na walkę. Dante jej udziela.
 }}
+
+{{opracowanie
+[[sprytny-zloczynca|Członek Sojuszu zostaje na miejscu]]. Dopiero wtedy Heathcliff cofa zarzut tchórzostwa.
+}}

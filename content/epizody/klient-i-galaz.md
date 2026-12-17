@@ -6,8 +6,8 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc]
+etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32", "4-34"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc, sprytny-zloczynca]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran, dongbaek]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz, kolo-dziewieciu, stowarzyszenie-shi]
@@ -79,6 +79,10 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[napad|Drugi atak]] sprowadza grupę z powrotem do laboratorium. W holu Don Quixote otwiera [[gwiazdozbiory|bajkę o uzdrawiającym deszczu]]. Piętro wyżej [[chce-zyc|przejęty pomocnik]] zmusza ludzi K Corp. do walki z Grzesznikami.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Sojusz przyniósł z filii sprzęt Lobotomy Corporation]]. Gregor chce wiedzieć, jak badacze znoszą tak długi kontakt z E.G.O. Odpowiedź Faust prowadzi Ishmael i Gregora do podejrzenia, że Dongbaek jest z Gałęzią w laboratorium.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -123,4 +127,8 @@ Najpierw nadchodzą dwaj Dumni i dwaj Drżący. W kolejnej grupie towarzyszy tak
 
 {{opracowanie
 W [[chce-zyc|korytarzu]] każdej grupie towarzyszy jeden [[zhakowany-dron-regeneracyjny-k-corp|Zhakowany dron regeneracyjny K Corp.]]. Najpierw stają przy nim dwaj [[przerazony-ochroniarz-k-corp|Przerażeni]] i jeden [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz punktu kontrolnego]]. Potem kolejnej parze Przerażonych towarzyszy [[zaniepokojony-pracownik-k-corp|Zaniepokojony pracownik 1. klasy]]. Na końcu nadchodzi czworo [[zastraszony-pracownik-k-corp|Zastraszonych pracowników 1. klasy]].
+}}
+
+{{opracowanie
+W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzesznikom piątka z [[sojusz-wyzwolenia-techniki|Sojuszu]]. Za każdym razem dwóch ludzi używa [[lobotomy-e-g-o-chlupot|Chlupotu]], a trzech nosi [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]].
 }}

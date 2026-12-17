@@ -289,6 +289,10 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 [[napad|Podejrzewa, że za jajami kryje się jeszcze inna technika]]. Przy [[gwiazdozbiory|książce Don Quixote]] rozróżnia dwa rodzaje badaczy. Sama woli fakty, a pytanie o gwiazdy kieruje do Yi Sanga.
 }}
 
+{{opracowanie
+[[sprytny-zloczynca|Rozróżnia sprzęt Lobotomy Corporation i mniej oczyszczone E.G.O Grzeszników]]. Przypuszcza, że badacze Sojuszu mogli wykorzystać Tłumienie Gałęzi do ćwiczeń w powstrzymywaniu Korozji.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -56,3 +56,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[wypchana-chwila|Dongbaek]] wbija Gałąź w pierś dawnego przyjaciela. Najszczęśliwsze wspomnienie Yi Sanga prowadzi do [[wieczor-romantechniki|Lustra]], najgorsze do spotkania z Dantem. [[spelniona-umowa|Umowa została spełniona]], lecz Gałęzi już nie ma. W laboratorium czekają na nich ludzie, których mieli ocalić.
 }}
+
+{{opracowanie
+[[sprytny-zloczynca|Badacze Sojuszu]] pozostają w korytarzu. Ich swoboda w posługiwaniu się E.G.O podsuwa Grzesznikom pierwszy ślad Gałęzi od zniknięcia Dongbaek.
+}}
