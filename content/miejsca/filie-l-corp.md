@@ -148,3 +148,9 @@ Ta filia jest inna niż pierwsza pod każdym względem: nie zasypano jej, nie ma
 {{opracowanie
 [[najlepszy-pracownik|Dongrang obiecuje przekazać prawo do Gałęzi]], gdy przejdą korytarz i odzyska swoje rzeczy. Drogę zastępuje im Ran. Po wybuchu [[skad-bierze-sie-czas|Don Quixote i Meursault]] leżą ciężko ranni przy filarach.
 }}
+
+## Gabinet w K Corp.
+
+{{opracowanie
+[[dziura|W gabinecie Kierownika]] Yi Sang otwiera oczy po spotkaniu z Dongbaek. Tu też [[napad|Samjo odbiera wiadomość]] o kolejnym ataku. Sinclair po raz pierwszy przeszedł przez filię bez walki z Anomaliami.
+}}

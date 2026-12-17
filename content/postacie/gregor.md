@@ -342,6 +342,10 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[zakazana-ampulka|Na widok przemiany Fiksera]] pyta, czy tylko jemu coś to przypomina. Rodion pamięta robacze gniazdo równie dobrze jak on.
 }}
 
+{{opracowanie
+[[dziura|Nie daje Samjo sprowadzić śmierci kolegi do kwestii odszkodowania]]. Rozmowę przerywa dopiero sam Yi Sang.
+}}
+
 ## Relacje
 
 {{opracowanie

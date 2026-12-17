@@ -86,3 +86,9 @@ Grzesznicy potrafią zapożyczać z lustrzanych światów [[tozsamosci|Tożsamo�
 {{opracowanie
 W Etapie 1-1 widać, czym jest dla Grzeszników śmierć, z której wraca się dzięki Dantemu. Kłótnia o gadulstwo kończy się trzema trupami, a reszta autobusu nawet nie patrzy na zabitych, bo „ci tutaj i tak ożyją” ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Ból jednak zostaje: „To, że po śmierci się wstaje, nie znaczy, że nie boli”, mówi [[heathcliff|Heathcliff]]. Granicę stawia dopiero [[vergilius|Vergilius]], a nie śmierć ([[zasada-pierwsza|Zasada pierwsza]]).
 }}
+
+## Czy można im ufać?
+
+{{opracowanie
+[[czerwona-linia|Dongrang]] pyta, co Kierownik właściwie wie o Grzesznikach. Dante nie wie nawet, dla którego z nich dyrektor wybrał ich firmę. Drogę do odpowiedzi otwiera [[numer-seryjny|rozmowa dawnych przyjaciół]]. [[dziura|Yi Sang]] przyznaje potem, że najbardziej beznadziejna była dla niego chwila, gdy w lesie odzyskał życie. Dla Dantego tamten dzień był początkiem znajomości z całą dwunastką.
+}}

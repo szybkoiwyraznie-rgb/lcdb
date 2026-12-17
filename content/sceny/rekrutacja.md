@@ -80,7 +80,7 @@ Ishmael chyba nie przesadzała, mówiąc, że przyjmują tu tylko szczyt elity,
 }}
 
 {{opracowanie
-Dawny przyjaciel udawał, że go nie zna. Teraz dyrektor prosi Dantego, by również coś udawał: że nic nie wie o ich znajomości. Nie zdradza nawet imienia przyjaciela, choć to w dużej mierze ze względu na niego powierzył zlecenie firmie. Samjo słyszy w tym potwierdzenie swoich obaw o sentymentalność szefa.
+Dawny przyjaciel udawał, że go nie zna. Teraz dyrektor prosi Dantego, by również coś udawał: że nic nie wie o ich znajomości. Dopiero [[numer-seryjny|przy ampułkach]] okaże się, że mowa o Yi Sangu. Teraz nie zdradza nawet imienia przyjaciela, choć to w dużej mierze ze względu na niego powierzył zlecenie firmie. Samjo słyszy w tym potwierdzenie swoich obaw o sentymentalność szefa.
 }}
 
 {{opracowanie

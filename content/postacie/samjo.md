@@ -60,6 +60,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[zdrajca|W filii]] ręczy za wzajemne zaufanie pracowników laboratorium i przypomina Grzesznikom, jak krótko się znają. Głos sprzeciwu słyszy od własnego dyrektora.
 }}
 
+{{opracowanie
+[[czerwona-linia|Nie pojmuje wyboru Shrenne]]. Przy ampułce odruchowo [[numer-seryjny|objaśnia znaczenie litery O]]. Gregorowi, oburzonemu obojętnością wobec śmierci Yi Sanga, tłumaczy zasady odszkodowań. Kiedy jednak Rodion [[spelniona-umowa|pyta o umowę]], zasłania się nieznajomością prawa.
+}}
+
 ## Relacje
 
 {{opracowanie

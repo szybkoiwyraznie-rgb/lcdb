@@ -3,7 +3,7 @@ typ: frakcja
 slug: sojusz-wyzwolenia-techniki
 tytul: Sojusz Wyzwolenia Techniki
 rodzaj: ugrupowanie
-postacie: [ran, ishmael, rodion, sinclair]
+postacie: [ran, shrenne, ishmael, rodion, sinclair]
 epizody: [klient-i-galaz]
 pojecia: [ego, tozsamosci, osobliwosc]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
@@ -54,4 +54,10 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 
 {{opracowanie
 [[ran|Ran]] mówi, że pozostali się ewakuowali. [[najlepszy-pracownik|Przyznaje się do gry na zwłokę]], ale nie zdradza, skąd wiedzieli o nalocie. Jej sprzeciw wobec życia z tego, co ktoś zechce rzucić, nie wyjaśnia jeszcze celu całego Sojuszu.
+}}
+
+## Donos i powrót
+
+{{opracowanie
+[[shrenne|Shrenne]] utrzymywała kontakt z Ran po jej odejściu. Dongrang przypisuje ewakuację donosowi dawnej koleżanki. [[napad|Drugi atak]] sięga sal doświadczalnych. W [[chce-zyc|korytarzu]] członek Sojuszu odrzuca ofertę informacji. Zamiast sprowadzać własne roboty, napastnicy obracają przeciw Grzesznikom ludzi i urządzenia K Corp.
 }}

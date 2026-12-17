@@ -234,6 +234,10 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[zdrajca|W filii]] chce przerwać operację. Nie potrafi sobie wyobrazić żołnierza, który dobrowolnie zrezygnowałby z ampułek. Tymczasem od wejścia do filii nie użył ich żaden z Fikserów.
 }}
 
+{{opracowanie
+[[wypchana-chwila|Wstrzymuje towarzyszy w obawie o Gałąź]]. Po telefonie Samjo uznaje wyprawę za [[napad|przynętę]]. W [[chce-zyc|korytarzu]] prosi o zgodę na walkę. Rozumie, że pracownik K Corp. wybrał własne życie kosztem ich życia.
+}}
+
 ## Relacje
 
 {{opracowanie

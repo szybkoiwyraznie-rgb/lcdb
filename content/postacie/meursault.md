@@ -165,6 +165,10 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 [[zdrajca|W filii]] uważa, że do wycieku doszło już przy wymarszu. Żąda natychmiastowej likwidacji zdrajcy. Z zachowania Fikserów przy Ran wnioskuje, że wiedzieli o wybuchu.
 }}
 
+{{opracowanie
+[[spelniona-umowa|Uważa umowę za wypełnioną]]. Piętro wyżej słyszy od [[chce-zyc|pracownika ekscyzji]], że ten chce żyć. Odpowiada, że rozumie.
+}}
+
 ## Relacje
 
 {{opracowanie

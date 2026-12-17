@@ -50,3 +50,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[glos-z-nagrania|Samjo]] uważa, że nazwiska wyróżnionych pracowników należy znać na pamięć. Właśnie dlatego potrafi wskazać dawną badaczkę, choć pracowała w laboratorium jeszcze przed jego zatrudnieniem. Shrenne dziwi się, że sekretarz tak często zagląda do sali trofeów.
 }}
+
+## Dwa piętra
+
+{{opracowanie
+[[gwiazdozbiory|Na dole]] Don Quixote znajduje książkę z bajkami. Samjo przypuszcza, że po wcześniejszej ewakuacji pracownicy obawiają się kolejnej przerwy w siedemdziesięciogodzinnym tygodniu pracy. [[chce-zyc|Wyżej]] ludzie uciekają z korytarza. Napastnicy dotarli do sal doświadczalnych.
+}}

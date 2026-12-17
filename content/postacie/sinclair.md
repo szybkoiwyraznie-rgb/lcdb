@@ -64,6 +64,12 @@ interpretacje:
     zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
     poprzednio: |
       W [[wnetrze-lodowego-zamku|wnętrzu lodowego zamku]] przez chwilę widzi coś na czole [[dante|Dantego]]: „Chyba mi się przywidziało. Przez chwilę na czole tego pana…” — i słyszy zapowiedź [[sonya|Sonyi]], że „tamto dziecko” odwiedzi „także ciebie” ([[znak|Znak]]).
+  - data: "2026-12-17 00:25"
+    fragment: "Podróż"
+    zmiana: "Szef Los Mariachis sam mówi o strachu i bólu. Inny świat nie identyfikuje źródła bólu na parkiecie."
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      W [[sublimacja|tańcu Sinclaira]] mariachi widzą w nim iskrę ocalałą po pożarze. Sinclair mówi, że po tańcu jest mu lżej. Dopiero opowieść o [[wigilia|Wigilii]] pozwala skojarzyć ich słowa ze stratą rodziny i strachem przed Kromer. Sam Sinclair nie nazywa wtedy na parkiecie tego bólu.
 utworzono: 2026-11-27
 ---
 
@@ -169,7 +175,7 @@ Zostaje tancerzem poziomu 2: Rodion widzi w nim dzieciaka z parkietu („trochę
 }}
 
 {{model pewnosc=80 pytanie="Co znajduje ujście w tańcu Sinclaira?"
-W [[sublimacja|tańcu Sinclaira]] mariachi widzą w nim iskrę ocalałą po pożarze. Sinclair mówi, że po tańcu jest mu lżej. Dopiero opowieść o [[wigilia|Wigilii]] pozwala skojarzyć ich słowa ze stratą rodziny i strachem przed Kromer. Sam Sinclair nie nazywa wtedy na parkiecie tego bólu.
+W [[sublimacja|kasynie]] mariachi widzą iskrę ocalałą po pożarze. Sinclair mówi, że jest mu lżej. [[szef-los-mariachis-sinclair|Jako szef Los Mariachis]] wprost wymienia ból, strach i niepokój, które oddaje rytmowi. To podobieństwo wzmacnia odczytanie tańca jako ulgi. Związek z [[wigilia|utratą rodziny]] i lękiem przed Kromer nadal podpowiadają jego własne wspomnienia, nie losy szefa Syndykatu.
 }}
 
 {{opracowanie
@@ -339,6 +345,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 
 {{opracowanie
 [[glos-z-nagrania|Obawia się kolejnego wybuchu]]. W korytarzu wystarcza mu jedno powitanie, by rozpoznać w [[ran|Ran]] kobietę z laboratorium i głos z maszyn.
+}}
+
+{{opracowanie
+[[dziura|Wątpi, czy członkowie Koła byli przyjaciółmi]]. W filii [[napad|zauważa brak Anomalii]], w holu pierwszy kojarzy [[gwiazdozbiory|deszcz z ampułkami]]. Dwa razy tłumaczy Samjo „S.G.”. Za drugim razem Ryōshū poprawia jego przekład.
 }}
 
 ## Relacje

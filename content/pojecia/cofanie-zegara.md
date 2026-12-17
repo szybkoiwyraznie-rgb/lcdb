@@ -104,3 +104,9 @@ Gdy Dongrang postanawia iść z Grzesznikami, [[odzyskanie|Faust uprzedza go]], 
 {{opracowanie
 [[skad-bierze-sie-czas|Po wybuchu w filii]] Dongrang nazywa tę zdolność wygodną. Dante dostrzega, że taki osąd wymaga pominięcia człowieka, który czuje ból. Po chwili podaje w wątpliwość także własny rachunek. Pyta, skąd bierze się czas potrzebny do odwrócenia przyczyny i skutku.
 }}
+
+## Bez śladu
+
+{{opracowanie
+[[dziura|Po śmierci Yi Sanga]] znika nawet rozdarcie na ubraniu. Yi Sang pamięta obie chwile, kiedy wbrew oczekiwaniu odzyskał życie: w lesie i w gabinecie. Czas nie cofnął tego, co teraz wie o swoim losie.
+}}

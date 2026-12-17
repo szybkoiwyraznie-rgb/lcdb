@@ -41,3 +41,9 @@ Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi por
 {{opracowanie
 [[zakazana-ampulka|Pomocnik]] zna zakaz Shrenne, ale nie wie, przed czym miał go uchronić. Niko uważa samo wyjawienie zakazu za złamanie umowy. Obok [[dumny-fikser-rozany-klucz|Dumnego]], [[drzacy-fikser-rozany-klucz|Drżącego]] i [[pewny-siebie-fikser-rozany-klucz|Pewnego siebie Fiksera]] pojawia się później [[solidny-robot-zlozony|robot złożony]]. W kolejnym starciu [[szef-warsztatu-rozany-klucz-niko|szef]] przychodzi swoim ludziom z pomocą.
 }}
+
+## Po walce
+
+{{opracowanie
+[[czerwona-linia|Po pokonaniu ludzi Niko]] Shrenne przyznaje, że nie spodziewała się, iż Grzesznicy wstaną bez jednej ampułki. Sama porażka Fikserów nie mówi, ilu z nich przeżyło.
+}}

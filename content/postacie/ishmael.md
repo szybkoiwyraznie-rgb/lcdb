@@ -303,6 +303,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[glos-z-nagrania|Na chwilę robi jej się niedobrze]]. Zapewnia Dantego, że już jej lepiej. Po słowach Samjo pyta, co skłoniło wyróżnioną badaczkę do przyłączenia się do napastników.
 }}
 
+{{opracowanie
+[[czerwona-linia|Podejrzewa Stowarzyszenie Shi]]. W [[gwiazdozbiory|bajce]] odnajduje wyjaśnienie obyczaju z broszury o K Corp. Cieszy się z przewagi liczebnej w [[chce-zyc|korytarzu]], zanim pomocnik zmieni stronę.
+}}
+
 ## Relacje
 
 {{opracowanie

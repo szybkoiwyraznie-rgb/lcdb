@@ -191,6 +191,10 @@ Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlo
 [[zakazana-ampulka|Odmawia Niko przerwy]]. Zapowiada „U.K.”, ale pomocnik Fiksera woła Shrenne. Ryōshū zatrzymuje się na pierwszej sylabie jej imienia.
 }}
 
+{{opracowanie
+[[czerwona-linia|Tylko ona wyczuwa zabójców]]. Każe wszystkim znieruchomieć. W [[spelniona-umowa|holu]] odmawia dalszej pomocy bez wyjaśnienia warunków umowy. Sinclair tłumaczy groźbę pod adresem Samjo. Ryōshū dodaje, że zamierza ją spełnić teraz.
+}}
+
 ## Relacje
 
 {{opracowanie

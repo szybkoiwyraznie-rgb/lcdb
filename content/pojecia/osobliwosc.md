@@ -75,7 +75,7 @@ Na punkcie kontrolnym z leczenia korzysta ochrona. [[przybycie-demiana|Przy rann
 }}
 
 {{opracowanie
-[[zakazana-ampulka|W filii]] Dongrang wbija pomocnikowi Niko ampułkę regeneracyjną. Kończyny Fiksera wyginają się, a coś przebija się przez ciało. Shrenne wcześniej zakazała ludziom Warsztatu używania ampułek. Nie wiadomo, co odróżniało tę dawkę od tych, po których rany się zamykały.
+[[zakazana-ampulka|W filii]] Dongrang wbija pomocnikowi Niko ampułkę regeneracyjną. Kończyny Fiksera wyginają się, a coś przebija się przez ciało. Shrenne wcześniej zakazała ludziom Warsztatu używania ampułek. [[numer-seryjny|Dongrang nazywa ampułkę podniesioną przez Yi Sanga nierozcieńczonym koncentratem]]. Samjo objaśnia literę O jako znak oryginału. Wspólna reguła numeracji skłania Yi Sanga do pytania o tożsamość obu preparatów. Dongrang nie potwierdza, że oba płyny mają ten sam skład. Nie określa też stężenia dawki, którą dostał pomocnik.
 }}
 
 ## W notatkach Dantego
@@ -120,4 +120,14 @@ Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która
 
 {{opracowanie
 [[spalarka-pojec|Spalarka pojęć]] pozwala unicestwić technologię. Faust uzależnia skutek i zasięg spalarki Osobliwości od ceny. Nie wymienia producenta.
+}}
+
+## Łzy i deszcz
+
+{{opracowanie
+[[czerwona-linia|Shrenne]] mówi o łzach, które nie przestają płynąć. W [[gwiazdozbiory|bajce z holu]] łzy gwiazdozbioru leczą chorych. Podobieństwo do ampułek zauważa Sinclair. Faust odmawia wyciągania wniosków z samej metafory.
+}}
+
+{{model pewnosc=45 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
+W bajce deszcz ustaje po półtora dnia. Co jednak, jeśli leczenie ma trwać bez przerwy? Wtedy komuś wciąż musiałyby płynąć łzy. To mogłoby tłumaczyć, dlaczego Shrenne oczekuje zrozumienia właśnie od Dongranga. Nie znamy jednak dalszego ciągu jej zdania. Mogła też opłakiwać troje zabitych.
 }}

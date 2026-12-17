@@ -1,0 +1,35 @@
+---
+typ: przeciwnik
+slug: zastraszony-pracownik-k-corp
+tytul: Zastraszony pracownik 1. klasy K Corp.
+dzielnice: [dystrykt-11]
+frakcje: [k-corp]
+miejsca: [laboratorium-k-corp]
+utworzono: 2026-12-17
+---
+
+## Opis
+
+{{opracowanie
+Zastraszony pracownik 1. klasy K Corp. staje po stronie przejętego drona. Pociski HP przywracają mu zdrowie. Urządzenie grozy daje o sobie znać, kiedy sprzymierzeniec atakuje drugiego.
+}}
+
+## Ciosy
+
+{{opracowanie
+Zatrzymać intruza i Wstęp wzbroniony brzmią jak polecenia ze służby. Odcięcie wejścia ma zagrodzić drogę. W niebezpieczeństwie woła Kryć się, kryć!
+}}
+
+## Starcia
+
+### Canto IV
+
+{{opracowanie
+Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Czworo pracowników pierwszej klasy walczy u boku jednego drona.
+}}
+
+## Nazwa
+
+{{opracowanie
+Zastraszony ma powód, by bać się obu stron starcia.
+}}

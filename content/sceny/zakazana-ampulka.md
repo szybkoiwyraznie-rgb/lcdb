@@ -83,5 +83,5 @@ Niczym larwy albo ślimaki…
 }}
 
 {{opracowanie
-Gregorowi ten widok coś przypomina. Rodion od razu wie, o którym robaczym gnieździe mowa. Dantemu przychodzą na myśl larwy albo ślimaki. [[shrenne|Shrenne]] chce to przerwać. Wciągnęła w sprawę za wiele osób. Niko bierze na siebie własną chciwość i żałuje, że wczoraj nie zagrał o wszystko.
+Gregorowi ten widok coś przypomina. Rodion od razu wie, o którym robaczym gnieździe mowa. Dantemu przychodzą na myśl larwy albo ślimaki. [[shrenne|Shrenne]] chce to przerwać. Wciągnęła w sprawę za wiele osób. Niko przyznaje, że połasił się na pieniądze, i żałuje, że wczoraj nie zagrał o wszystko.
 }}

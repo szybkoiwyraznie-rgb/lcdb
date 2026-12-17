@@ -25,6 +25,10 @@ Dawna badaczka [[k-corp|K Corp.]], wyróżniona tytułem Najlepszego Pracownika.
 [[glos-ze-zlomu|Z głośnika]] wyzywa słuchaczy od dżdżownic. [[glos-z-nagrania|Kolejne nagranie]] mówi o karaluchach. Dopiero [[najlepszy-pracownik|w korytarzu]] Sinclair rozpoznaje głos. Ran oznajmia, że pozostali się ewakuowali, a ona gra na zwłokę. Odrzuca wezwanie do poddania się. Po jej drwinie z postawy badaczy następuje wybuch. Dante nie widzi, co stało się z Ran.
 }}
 
+{{opracowanie
+[[czerwona-linia|Według Dongranga]] była opiekunką Shrenne i po odejściu z firmy utrzymywała z nią bliski kontakt. [[chce-zyc|Członek Sojuszu]] wspomina jej talent do przejmowania maszyn. Nie mówi, kto przejął pomocnika w korytarzu.
+}}
+
 ## Relacje
 
 {{opracowanie

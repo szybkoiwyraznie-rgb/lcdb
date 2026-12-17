@@ -105,5 +105,5 @@ Yi Sang pyta o wsparcie samej K Corp. Dongrang odpowiada, że zamach w sercu Gni
 }}
 
 {{opracowanie
-Przy [[puste-biurka|pustych biurkach]] Shrenne wypominała rywalowi koszty świadczeń. Teraz to Samjo pyta, co jej dział zyska na wyprawie. Zginęło trzech jej kolegów. „Straciłam za dużo, żeby liczyć tylko zyski i straty.” Sekretarz robi krótką pauzę i wraca do rachunków. Za delegację Fikserów zapłaci jej dział.
+Przy [[puste-biurka|pustych biurkach]] Shrenne wypominała rywalowi koszty świadczeń. Teraz to Samjo pyta, co jej dział zyska na wyprawie. Shrenne mówi o trzech kolegach. Dopiero [[czerwona-linia|w filii]] Dongrang zwróci uwagę, czyje straty policzyła. „Straciłam za dużo, żeby liczyć tylko zyski i straty.” Sekretarz robi krótką pauzę i wraca do rachunków. Za delegację Fikserów zapłaci jej dział.
 }}

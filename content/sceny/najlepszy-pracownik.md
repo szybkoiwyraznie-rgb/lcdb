@@ -81,7 +81,7 @@ Rodion nie podoba się perspektywa powrotu bez schwytania napastników. Dongrang
 }}
 
 {{opracowanie
-Dante widzi puste ręce, Outis widzi bezbronnego Kierownika. Dopiero powitanie skierowane do dżdżownic pozwala [[sinclair|Sinclairowi]] połączyć głos z maszyn z kobietą spotkaną wcześniej. Dongrang zwraca się do niej po imieniu. [[ran|Ran]] przyznaje, że gra na zwłokę. Na pytanie, skąd wiedzieli o nalocie, odpowiada kolejną obelgą.
+Dante widzi puste ręce, Outis widzi bezbronnego Kierownika. Dopiero powitanie skierowane do dżdżownic pozwala [[sinclair|Sinclairowi]] połączyć głos z maszyn z kobietą spotkaną wcześniej. Dongrang zwraca się do niej po imieniu. [[ran|Ran]] przyznaje, że gra na zwłokę. Na pytanie, skąd wiedzieli o nalocie, odpowiada kolejną obelgą. Dopiero [[wypchana-chwila|przy fotografii]] Dongrang przypisze ostrzeżenie Shrenne.
 }}
 
 {{opracowanie

@@ -285,6 +285,10 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 [[odzyskanie|Uprzedza Dongranga]], że obserwując Kierownika, nie ulepszy ampułek. Kiedy jednak dyrektor zachwyca się [[glos-ze-zlomu|pułapką]], Faust doskonale go rozumie. Jeszcze w laboratorium sama podpowiadała przeciwnikom, czym zastąpić brakującą część.
 }}
 
+{{opracowanie
+[[napad|Podejrzewa, że za jajami kryje się jeszcze inna technika]]. Przy [[gwiazdozbiory|książce Don Quixote]] rozróżnia dwa rodzaje badaczy. Sama woli fakty, a pytanie o gwiazdy kieruje do Yi Sanga.
+}}
+
 ## Relacje
 
 {{opracowanie

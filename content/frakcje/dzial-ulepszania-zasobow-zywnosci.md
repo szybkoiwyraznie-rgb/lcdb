@@ -33,3 +33,9 @@ Zespół stracił część ludzi w zamachu na pracownię w [[filie-l-corp|filii 
 {{opracowanie
 W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang bada, jak wykorzystać regenerację w hodowli. [[ampulki-rozpadu|O funduszach na ulepszanie ampułek]] woli nie wspominać Shrenne.
 }}
+
+## Obiecana kolacja
+
+{{opracowanie
+[[chce-zyc|Jeden z badaczy]] błaga Dongranga o ratunek. Dyrektor jest gotów oddać informacje za życie podwładnego. Obiecał zespołowi mięso z grilla. Napastnik nie chce informacji.
+}}

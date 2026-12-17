@@ -162,6 +162,10 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 [[glos-z-nagrania|Pyta, kim są ludzie Sojuszu]]. Outis nie chce poznawać ich wartości. Hong Lu obstaje przy pytaniu i dzięki temu słyszy od Samjo o dawnej badaczce.
 }}
 
+{{opracowanie
+[[dziura|Pyta, czy Dongrang rozmyślnie przyprowadził Yi Sanga]]. W drodze powrotnej przypomina o [[napad|Anomaliach w jajach]].
+}}
+
 ## Relacje
 
 {{opracowanie

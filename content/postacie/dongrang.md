@@ -8,7 +8,7 @@ pierwsze_wystapienie: raport-samjo
 miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
-frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
+frakcje: [kolo-dziewieciu, k-corp, dzial-ulepszania-zasobow-zywnosci]
 utworzono: 2026-12-12
 ---
 
@@ -60,6 +60,10 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 [[zakazana-ampulka|Nie czeka na wyjaśnienia Shrenne]]. Wbija ampułkę człowiekowi, który właśnie zdradził jej zakaz. Pomocnik próbuje ją wyrwać, lecz jest już za późno.
 }}
 
+{{opracowanie
+[[czerwona-linia|Po śmierci Shrenne]] pyta Kierownika, ile wie o własnych ludziach. [[numer-seryjny|Przy Yi Sangu]] w końcu przyznaje, że specjalnie odsłonił pracownię. Chciał pochwalić się przed nim osiągnięciami. Kiedy [[wypchana-chwila|Dongbaek przynosi Gałąź]], prosi ją o zdjęcie. Jest pewien, że to on miał zginąć. W [[chce-zyc|laboratorium]] oferuje informacje za życie pracownika. Jutro obiecał zabrać zespół na kolację.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -67,5 +71,13 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 }}
 
 {{opracowanie
-[[dante|Dantego]] wybiera na powiernika właśnie dlatego, że nie rozumie jego odpowiedzi. Prosi o dyskrecję w sprawie przyjaciela. Kierownik nie zna nawet jego imienia i zamiast obiecać milczenie, tylko wzdycha i kręci głową.
+[[dante|Dantego]] wybiera na powiernika właśnie dlatego, że nie rozumie jego odpowiedzi. Prosi o dyskrecję w sprawie przyjaciela. Kierownik wtedy nie zna nawet jego imienia i zamiast obiecać milczenie, tylko wzdycha i kręci głową.
+}}
+
+{{opracowanie
+[[yi-sang|Yi Sang]] pamięta jego potrzebę wystawiania wszystkiego na pokaz. Dongrang pamięta słoje przyjaciela. Obydwaj należeli do [[kolo-dziewieciu|Koła Dziewięciu]], podobnie jak [[dongbaek|Dongbaek]] i Gubo.
+}}
+
+{{opracowanie
+[[shrenne|Shrenne]] zaczynała z nim pracę w tym samym roczniku. Kiedy mówi, że łzy się nie zatrzymują, jest przekonana, że przynajmniej on wie, co ma na myśli. Zabójcy nie dają jej dokończyć.
 }}

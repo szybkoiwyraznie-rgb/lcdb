@@ -276,6 +276,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[zdrajca|Kiedy Niko mierzy do grupy]], widzi w tym odruch kogoś, kto boi się najbardziej.
 }}
 
+{{opracowanie
+[[wypchana-chwila|Złości się na bezradność wobec kobiety z Gałęzią]]. W [[chce-zyc|laboratorium]] zarzuca napastnikom, że dotąd wysługiwali się robotami. Słyszy, że własne maszyny już im niepotrzebne.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -32,3 +32,9 @@ Tu produkuje się [[pociski-hp|ampułki regeneracyjne]]. Według dyrektora lecze
 {{opracowanie
 Samjo zauważa, że w pracowni coś się dzieje. Wkrótce na piętrze badaczy [[organizacja-terrorystyczna|rozlegają się wybuchy]]. Sinclair przypuszcza, że intruzi przyszli ratować zwierzęta. Ci wyśmiewają jego domysł.
 }}
+
+## Dla kogo był pokaz
+
+{{opracowanie
+[[numer-seryjny|Yi Sang]] rozpoznał Dongranga przy kurach. Dyrektor przyznaje, że to jemu chciał pokazać, ile osiągnął od rozstania.
+}}

@@ -246,6 +246,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[zakazana-ampulka|Pyta pomocnika o powód zakazu]]. Kiedy coś przebija się przez jego ciało, Gregor nie musi nawet kończyć myśli. Rodion od razu wspomina robacze gniazdo.
 }}
 
+{{opracowanie
+[[dziura|Nie przyjmuje krótkiego wyjaśnienia Yi Sanga]]. Między rozstaniem przyjaciół a walką na noże musiało się coś wydarzyć. W [[gwiazdozbiory|holu]] przyznaje się Ishmael, że przewodnikiem zatłukła robaka.
+}}
+
 ## Relacje
 
 {{opracowanie

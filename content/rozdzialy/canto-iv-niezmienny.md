@@ -52,3 +52,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[zakazana-ampulka|Shrenne zabroniła Fikserom używać ampułek]]. Dongrang sprawdza działanie jednej z nich na człowieku, który zdradził zakaz. Gregor i Rodion pamiętają podobny widok.
 }}
+
+{{opracowanie
+[[wypchana-chwila|Dongbaek]] wbija Gałąź w pierś dawnego przyjaciela. Najszczęśliwsze wspomnienie Yi Sanga prowadzi do [[wieczor-romantechniki|Lustra]], najgorsze do spotkania z Dantem. [[spelniona-umowa|Umowa została spełniona]], lecz Gałęzi już nie ma. W laboratorium czekają na nich ludzie, których mieli ocalić.
+}}

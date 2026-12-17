@@ -349,7 +349,16 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[zakazana-ampulka|Walka z Fikserami]] budzi w nim obawę o więź z własnymi ludźmi. Jeszcze przed chwilą równie swobodnie rozmawiali z Niko.
 }}
 
+{{opracowanie
+[[czerwona-linia|Dongrang pyta o zaufanie]]. Dante odwraca pytanie: na ile Grzesznicy ufają jemu? [[dziura|Przy Yi Sangu]] nie poprzestaje już na pierwszym zapewnieniu, że wszystko w porządku. Zegar przywrócił nawet ubranie. Kierownikowi wciąż wydaje się, że widzi otwartą ranę.
+}}
+
 ## Relacje
+
+{{opracowanie
+**[[yi-sang|Yi Sang]].** Po spotkaniu z Gubo wystarczyło mu zapewnienie, że wszystko w porządku. [[dziura|Po spotkaniu z Dongbaek]] pyta dalej. Chce poznać choć jedną chwilę szczęścia albo największego cierpienia. Dowiaduje się, że sam był przy Yi Sangu w obu chwilach, które tamten zapamiętał jako najbardziej beznadziejne.
+}}
+
 
 {{opracowanie
 **[[outis|Outis]].** Kiedy kręci głową, [[zasada-pierwsza|Outis bierze to za odmowę]] i staje między nim a przewodnikiem. Dante powstrzymuje ją ruchem ręki i zgadza się cofnąć zegar. W [[znany-bol|Gnieździe]] już wie, ile bólu może go kosztować każda śmierć. Wysłuchuje jej ostrzeżenia i mimo to decyduje się walczyć.

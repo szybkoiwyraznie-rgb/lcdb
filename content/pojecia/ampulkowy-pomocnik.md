@@ -37,3 +37,9 @@ Dante chce odsunąć się od walczących maszyn. Ishmael zasłania go ręką prz
 {{opracowanie
 [[gregor|Gregor]] pyta, dlaczego zamiast ludzi nie wysłać przodem dronów. Według Samjo jeden kosztuje więcej niż dziesięciu pracowników drugiej klasy razem wziętych. W czasie tej rozmowy Ishmael wciąż czeka, aż ktoś jej powie, co się z nią stanie.
 }}
+
+## Chcę żyć
+
+{{opracowanie
+[[chce-zyc|W zdemolowanym korytarzu]] pomocnik nadal zapewnia o trosce K Corp. o bezpieczeństwo. Pracownik ekscyzji, wysłany przeciw Sojuszowi, musi teraz zaatakować Grzeszników pod groźbą ampułki rozpadu. Gdy wybiera własne życie, pomocnik ogłasza warunki optymalne. Tym samym głosem zaprasza czekających na leczenie do ustawienia się w kolejce.
+}}

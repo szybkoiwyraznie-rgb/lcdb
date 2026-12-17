@@ -245,6 +245,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     ['lobotomy-e-g-o-latarnia-don-quixote'], 'Latarnia to Tożsamość z Walpurgisnacht');
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
+    'szef-los-mariachis-sinclair',
     'dyrektor-g-corp-outis',
     'maly-mlot-n-corp-heathcliff',
     'ocalala-pracownica-lobotomy-corporation-faust',
@@ -252,7 +253,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'sredni-mlot-n-corp-rodion',
     'zastepca-kierownika-lccb-ishmael',
     'zastepca-kierownika-lccb-rodion',
-  ].sort(), 'Season 1: Orientation — siedem Tożsamości');
+  ].sort(), 'Season 1: Orientation — osiem Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu', 'pierwszy-oficer-pequoda-yi-sang'].sort(), 'Season 3: Bon Voyage — trzy Tożsamości');
@@ -416,7 +417,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 15, 'dwanaście podstawowych i trzy wyłączne E.G.O');
+  assert.equal(ega.length, 16, 'dwanaście podstawowych i cztery wyłączne E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -488,6 +489,7 @@ test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybo
   for (const typ of ['ZAYIN', 'Teth', 'He', 'Waw', 'Aleph']) {
     assert.ok(lista.includes(`#/ego?typ_ego=${typ}`));
   }
+  assert.match(widok('#/ego?grzesznik=ryoshu&typ_ego=ZAYIN'), /#\/ego\/soda/);
   const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
   assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);
   assert.doesNotMatch(wybrane, /#\/ego\/z-lotu-wrony/);
@@ -504,7 +506,7 @@ test('tagi kart: osobno od przypisania i typu, również na starszych kartach', 
   const widok = (hash) => wyrenderujWidok(parsujHash(hash));
   const liu = 'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu';
   const { strony } = globalThis.LCDB_DATA;
-  for (const [slug, tag] of [['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
+  for (const [slug, tag] of [['soda', 'Wellcheers'], ['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
     assert.deepEqual(strony[slug].tagi_karty, [tag]);
     assert.ok(widok(`#/ego/${slug}`).includes(tag));
     assert.doesNotMatch(widok(`#/ego/${slug}`), /tagi_karty=/);

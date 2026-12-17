@@ -87,3 +87,9 @@ Stado przed barem ruszało na gest gospodarza. Kury w [[pracownia-ulepszania-k-c
 {{opracowanie
 To [[sinclair|Sinclair]] podsuwa myśl, że [[organizacja-terrorystyczna|napastnikom]] chodzi o zwierzęta. Odpowiadają mu drwiną. Samjo przyznaje, że nie wie, do czego dążą. Złotą Gałąź obiecał Grzesznikom za odzyskanie pracowni. O tym, czy interesuje ona także Sojusz, milczy.
 }}
+
+## Gość w ukrytej pracowni
+
+{{opracowanie
+[[numer-seryjny|Dongrang]] chciał się pochwalić hodowlą przed dawnym przyjacielem. Yi Sang właśnie tam go rozpoznał. Po raz pierwszy wiadomo, dla kogo dyrektor otworzył drzwi ukrytej pracowni.
+}}

@@ -8,14 +8,14 @@ pierwsze_wystapienie: puste-biurka
 miejsca: [filie-l-corp, laboratorium-k-corp]
 dzielnica: dystrykt-11
 watki: []
-frakcje: [k-corp]
+frakcje: [k-corp, sojusz-wyzwolenia-techniki]
 utworzono: 2026-12-15
 ---
 
 ## Portret
 
 {{opracowanie
-Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|działem Dongranga]]. Oboje zaczynali w [[k-corp|K Corp.]] w tym samym roczniku. Shrenne ma zastrzeżenia do tego, jak firma dzieli pieniądze między zespoły.
+Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|działem Dongranga]]. Oboje zaczynali w [[k-corp|K Corp.]] w tym samym roczniku. Spiera się z dyrektorem o pieniądze na świadczenia. Po odejściu Ran utrzymuje z nią kontakt. Dopiero w filii wychodzi na jaw jej związek z [[sojusz-wyzwolenia-techniki|Sojuszem Wyzwolenia Techniki]].
 }}
 
 ## Podróż
@@ -27,7 +27,7 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 }}
 
 {{opracowanie
-[[odzyskanie|Sprowadza Fikserów]] z [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. W zamachu straciła trzech kolegów. Gdy Samjo przelicza udział jej działu na korzyści, Shrenne odmawia takiego rachunku. Do [[glos-ze-zlomu|filii]] zabiera zapas ampułek.
+[[odzyskanie|Sprowadza Fikserów]] z [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Mówi o trzech zabitych kolegach. Gdy Samjo przelicza udział jej działu na korzyści, Shrenne odmawia takiego rachunku. Do [[glos-ze-zlomu|filii]] zabiera zapas ampułek.
 }}
 
 {{opracowanie
@@ -42,7 +42,16 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 [[zakazana-ampulka|Według pomocnika Niko]] zabroniła Fikserom korzystać z ampułek. Powód mieli poznać później. Kiedy widzi, co stało się z pomocnikiem, mówi, że wciągnęła w to za dużo ludzi.
 }}
 
+{{opracowanie
+[[czerwona-linia|Dongrang liczy poległych]]. Trójka, o której mówiła, zgadza się ze stratami Sojuszu. Shrenne przyznaje, że nie przewidziała powrotów Grzeszników do zdrowia bez ampułek. Na pytanie o powód przystąpienia do Sojuszu odpowiada: „Bo łzy się nie zatrzymują”. Ginie w połowie następnego zdania.
+}}
+
 ## Relacje
+
+{{opracowanie
+[[ran|Ran]] była jej opiekunką. Kiedy odeszła, Shrenne nadal do niej pisała. Dongrang wspomina przy wszystkich nawet hasło, w którym wyrażała tęsknotę za Ran.
+}}
+
 
 {{opracowanie
 [[gregor|Gregor]] podejrzewa zazdrość. [[dongrang|Dongrang]] chętnie podchwytuje tę myśl i proponuje podzielić się z jej działem wczorajszymi wypiekami. O czymś innym wolałby przed nią milczeć: [[ampulki-rozpadu|o wysokości funduszy na ulepszanie ampułek]].

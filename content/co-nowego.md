@@ -1,3 +1,11 @@
+## 2026-12-17 — Wypchana chwila
+
+[[czerwona-linia|Shrenne mówi o łzach]]. Dongrang wreszcie pyta, [[numer-seryjny|kiedy Yi Sang go rozpoznał]]. [[wypchana-chwila|Dongbaek]] przynosi Gałąź i fotografię. Po spotkaniu z nią Yi Sang opowiada o [[kolo-dziewieciu|Kole Dziewięciu]] i o tym, co znaczy dla niego [[dziura|powrót do życia]].
+
+W holu [[gwiazdozbiory|gwiazdy leczą deszczem]]. Piętro wyżej [[chce-zyc|pracownik ekscyzji]] chce tylko przeżyć.
+
+[[szef-los-mariachis-sinclair|Sinclair]] ściska marakasy. [[soda|Ryōshū]] wznosi osobliwy toast.
+
 ## 2026-12-16 — Zakazana ampułka
 
 [[zakazana-ampulka|Pomocnik Niko]] wyjawia zakaz Shrenne. Dongrang chce się przekonać, co się stanie, jeśli go złamie.

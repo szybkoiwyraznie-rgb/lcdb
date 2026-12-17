@@ -97,3 +97,7 @@ Według Dongranga [[pociski-hp|pociski HP]] leczą za pomocą nanorobotów. Greg
 {{opracowanie
 [[yi-sang|Yi Sang]] patrzy prosto na Dongranga. „One do końca życia nie dowiedzą się, że umieją latać.” Samjo odpowiada, że kury z natury nie latają. Dyrektor zwraca uwagę na coś, co umknęło sekretarzowi: jak rzadko Yi Sang patrzy komuś w oczy. Powtarza za nim jedno słowo: „Hodowla…”
 }}
+
+{{opracowanie
+[[numer-seryjny|Dopiero w filii]] Yi Sang powie, że właśnie przy kurach rozpoznał dawnego przyjaciela. Dongrang celowo pokazał mu ukrytą pracownię. Chciał usłyszeć, że kolega cieszy się na jego widok. Usłyszał o ptakach, które nigdy nie dowiedzą się, że potrafią latać.
+}}

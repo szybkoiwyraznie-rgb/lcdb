@@ -282,3 +282,9 @@ Według [[niewygodne-pytania|Vergiliusa]] niemal nikt w Mieście nie wiedział n
 {{opracowanie
 [[wiek-czlowieka|Dongrang]] zapewnia, że w zajętej filii nie będzie Anomalii. Kiedy zobaczył je po raz pierwszy, najbardziej zdumiało go, że ktoś wpadł na pomysł pozyskiwania energii z ludzkiej podświadomości.
 }}
+
+## Jaja w filii
+
+{{opracowanie
+[[napad|Hong Lu]] pamięta Anomalie w jajach. Nikt nie widział, jak się w nich znalazły. Faust sądzi, że jeśli Sojusz umie przywrócić im tę postać, dysponuje jeszcze dalej idącą techniką.
+}}

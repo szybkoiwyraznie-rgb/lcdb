@@ -5,7 +5,7 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie, sonya, rodion, saude, faust]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu, czerwona-linia, numer-seryjny, wypchana-chwila, dziura, napad, spelniona-umowa, chce-zyc]
 rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy]
 epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp, filia-j-03]
 frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp, n-corp, nagel-und-hammer, jurodiwi]
@@ -139,11 +139,17 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 ## Przerwać operację?
 
 {{opracowanie
-[[zdrajca|Outis]] chce wycofać grupę, zanim dotrze do celu. Niko obraca się przeciw towarzyszom. Nadal nie wiadomo, kto przekazał wiadomość o wymarszu ani komu.
+[[zdrajca|Outis]] chce wycofać grupę, zanim dotrze do celu. Niko obraca się przeciw towarzyszom. Dopiero [[wypchana-chwila|na widok Dongbaek]] Dongrang mówi o donosie Shrenne.
 }}
 
 ## Umowa Fikserów
 
 {{opracowanie
 [[zakazana-ampulka|Shrenne]] miała własne ustalenia z ludźmi Niko. Szef przyznaje, że skusiły go pieniądze. Pomocnik mówi o zakazie używania ampułek, nie o przekazaniu wiadomości o wymarszu.
+}}
+
+## Spełniona umowa
+
+{{opracowanie
+[[wypchana-chwila|Dongbaek]] ma w ręku to, czego szukają. W błysku po zranieniu Yi Sanga znika. [[spelniona-umowa|Dongrang]] przyznaje, że Grzesznicy wywiązali się z umowy. Nie może jednak oddać Gałęzi. Samjo nie wyjaśnia, co w takiej sytuacji należy się załodze.
 }}

@@ -122,5 +122,5 @@ Faust przytacza wynik symulacji: szanse zwycięstwa wzrosły o 23,5%. Outis bron
 }}
 
 {{opracowanie
-Dante patrzy, jak Ishmael się rozpada. Faust ponagla go, bo serce Ishmael powinno być jeszcze nietknięte. Ishmael pyta, co się z nią stanie. Zamiast odpowiedzi przychodzi ból [[cofanie-zegara|obrotu wskazówek]]. Yi Sang w milczeniu śledzi wzrokiem fiolki toczące się po podłodze.
+Dante patrzy, jak Ishmael się rozpada. Faust ponagla go, bo serce Ishmael powinno być jeszcze nietknięte. Ishmael pyta, co się z nią stanie. Zamiast odpowiedzi przychodzi ból [[cofanie-zegara|obrotu wskazówek]]. Yi Sang w milczeniu śledzi wzrokiem fiolki toczące się po podłodze. [[numer-seryjny|W filii]] będzie pamiętał, jak zapisano numer ampułki Ishmael.
 }}

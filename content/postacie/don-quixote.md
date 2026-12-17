@@ -233,6 +233,10 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[skad-bierze-sie-czas|Osłania innych razem z Meursaultem]]. Siła wybuchu rzuca ją na filar. Nie odpowiada na pytanie Dongranga o pobudki. To na nią wskazuje ranny Heathcliff, ponaglając Dantego.
 }}
 
+{{opracowanie
+[[numer-seryjny|Przypomina Yi Sangowi o spotkaniu z mężczyzną w ciemnych okularach]]. W holu otwiera [[gwiazdozbiory|książkę o gwiazdach]]. Pierwsza zauważa, że mimo napadu nikt na dole nie ucieka.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -37,6 +37,10 @@ Szef [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Z równą swobodą żar
 [[zakazana-ampulka|Prosi o przerwę]], wymawiając się sardynką. Gani pomocnika za złamanie umowy, a po jego upadku przyznaje, że sam połasił się na pieniądze. Żałuje wczorajszego zakładu, w którym nie postawił wszystkiego.
 }}
 
+{{opracowanie
+[[czerwona-linia|Po klęsce Warsztatu]] Shrenne wskazuje, czego nie uwzględniła w planie. Grzesznicy nie potrzebowali ampułek, żeby wrócić do walki.
+}}
+
 ## Relacje
 
 {{opracowanie

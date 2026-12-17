@@ -1,0 +1,35 @@
+---
+typ: przeciwnik
+slug: zaniepokojony-pracownik-k-corp
+tytul: Zaniepokojony pracownik 1. klasy K Corp.
+dzielnice: [dystrykt-11]
+frakcje: [k-corp]
+miejsca: [laboratorium-k-corp]
+utworzono: 2026-12-17
+---
+
+## Opis
+
+{{opracowanie
+Zaniepokojony pracownik 1. klasy K Corp. staje po stronie przejętego drona. Pociski HP przywracają mu zdrowie. Urządzenie grozy daje o sobie znać, kiedy sprzymierzeniec atakuje drugiego.
+}}
+
+## Ciosy
+
+{{opracowanie
+Od rozkazu Stać! Stój! przechodzi do prośby Proszę się zatrzymać! W końcu sam oznajmia Zatrzymuję! albo Kryję się!
+}}
+
+## Starcia
+
+### Canto IV
+
+{{opracowanie
+Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Staje obok dwóch Przerażonych ochroniarzy.
+}}
+
+## Nazwa
+
+{{opracowanie
+Niepokój słychać w tym, jak szybko rozkaz zmienia się w prośbę.
+}}

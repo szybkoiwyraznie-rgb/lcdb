@@ -114,7 +114,7 @@ Ochroniarze z kurami na głowach pojawiają się też [[za-chrupiacym-zapachem|z
 ## Goście dyrektora
 
 {{opracowanie
-Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. Nie znamy jeszcze celu spotkania.
+Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. W [[umowa-z-k-corp|laboratorium]] dyrektor powierza im odzyskanie pracowni. Do wyboru właśnie tej firmy skłoniła go znajomość z [[numer-seryjny|Yi Sangiem]].
 }}
 
 ## Kamery na ulicy
@@ -126,7 +126,7 @@ Według [[pierwszy-znalazca|Vergiliusa]] K Corp. wcześnie zrozumiała znaczenie
 ## Pracownicy ekscyzji
 
 {{opracowanie
-Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. Nie wiemy, czy taką samą pracę wykonują ludzie, których załoga widzi w Gnieździe.
+Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. W [[chce-zyc|laboratorium]] pracownik ekscyzji drugiej klasy sam powtarza rozkaz przeciw Sojuszowi. Chwilę później pod groźbą ampułki musi zwrócić się przeciw Grzesznikom.
 }}
 
 ## Koszt interwencji
@@ -173,4 +173,22 @@ Po walce z maszynami [[yi-sang|Yi Sang]] pyta o wsparcie Skrzydła. Dongrang tł
 
 {{opracowanie
 [[glos-z-nagrania|Samjo pamięta z sali trofeów]] nazwisko dawnej badaczki, którą firma wyróżniła tak jak Dongranga. Teraz [[ran|Ran]] stoi po stronie Sojuszu. Dyrektor słyszał, że chciała poznać granice techniki K Corp.
+}}
+
+## Przywilej Najlepszego Pracownika
+
+{{opracowanie
+[[czerwona-linia|Dongrang]] wie, do kogo pisała Shrenne po odejściu Ran. Dostęp do osobistych logów koleżanki tłumaczy wyróżnieniem, które otrzymał od firmy. Shrenne nie wiedziała, że może je przeglądać.
+}}
+
+## Nocny deszcz
+
+{{opracowanie
+[[gwiazdozbiory|Ishmael]] zna z przewodnika obyczaj wychodzenia bez parasoli na nocny deszcz w pewnym miesiącu. Bajka o łzach gwiazdozbioru podsuwa jej wyjaśnienie, czemu ludzie chcą zmoknąć.
+}}
+
+## Po przejęciu
+
+{{opracowanie
+W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejętego drona]] stają [[przerazony-ochroniarz-k-corp|Przerażeni]] i [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz]]. Do walki wciągnięci zostają też pracownicy pierwszej klasy, [[zaniepokojony-pracownik-k-corp|Zaniepokojony]] i [[zastraszony-pracownik-k-corp|Zastraszeni]].
 }}
