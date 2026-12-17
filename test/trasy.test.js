@@ -506,6 +506,7 @@ test('tagi kart: osobno od przypisania i typu, również na starszych kartach', 
   const { strony } = globalThis.LCDB_DATA;
   for (const [slug, tag] of [['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
     assert.deepEqual(strony[slug].tagi_karty, [tag]);
+    assert.ok(widok(`#/ego/${slug}`).includes(tag));
     assert.doesNotMatch(widok(`#/ego/${slug}`), /tagi_karty=/);
   }
   assert.deepEqual(strony[liu].tagi_karty, ['Fikserzy', 'Stowarzyszenie Liu']);

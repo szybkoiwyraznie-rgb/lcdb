@@ -248,4 +248,4 @@ interpretacje:
 
 `tagi_karty` to lista nazw w pisowni katalogu, niezależna od redakcyjnych slugów `tagi`. Rozdziel pola wiersza pod tytułem po `·`, a nazwy tagów po przecinkach. Dla Tożsamości najpierw jest przypisanie, potem tagi (`Standard · Fikserzy, Stowarzyszenie Liu`). Dla E.G.O najpierw typ, potem opcjonalne tagi, na końcu przypisanie (`TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]`). W archiwum zachowaj oryginalną interpunkcję. W filtrze obie pisownie apostrofu w Hell's Chicken wskazują ten sam sezon. Przy starszych zapisach bez tych danych nie zgaduj tagów. Uzupełnienia od gracza (2026-12-16): Spalona Dziewczynka — Płomień Czwartej Zapałki, Obolały Miś — Gwóźdź Klątwy. Tag sam nie potwierdza spotkania w fabule.
 
-Tagi kart służą wyłącznie do wzbogacania kontekstu. Nie wyświetlaj ich jako etykiet ani filtrów katalogu.
+Na karcie E.G.O pokaż nazwę fabularną jako śródtytuł w Opisie. Jeśli kwestie dają podstawę do przypuszczeń, rozwiń je w bloku model, oddzielnie od faktów. Na kartach Tożsamości wykorzystuj tagi wyłącznie jako tło. W żadnym z katalogów nie twórz z nich filtrów.
