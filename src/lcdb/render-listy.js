@@ -37,8 +37,8 @@ const POLA_FILTRU = {
   miejsce: [{ pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
-  tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }, { pole: 'tagi_karty', etykieta: 'Tag karty' }],
-  ego: [{ pole: 'typ_ego', etykieta: 'Typ' }, { pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }, { pole: 'tagi_karty', etykieta: 'Tag karty' }],
+  tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
+  ego: [{ pole: 'typ_ego', etykieta: 'Typ' }, { pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
   przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
@@ -223,6 +223,10 @@ function grupyRozdzialowHtml(elementy) {
 }
 
 export function renderLista(typ, zapytanie = {}) {
+  if ('tagi_karty' in zapytanie) {
+    zapytanie = { ...zapytanie };
+    delete zapytanie.tagi_karty;
+  }
   if (zapytanie.przypisanie) {
     zapytanie = { ...zapytanie, przypisanie: nazwaPrzypisania(zapytanie.przypisanie) };
   }

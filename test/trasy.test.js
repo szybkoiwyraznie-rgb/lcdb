@@ -505,11 +505,15 @@ test('tagi kart: osobno od przypisania i typu, również na starszych kartach', 
   const liu = 'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu';
   const { strony } = globalThis.LCDB_DATA;
   for (const [slug, tag] of [['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
-    assert.ok(widok(`#/ego/${slug}`).includes(`>${tag}</a>`));
-    assert.ok(widok(`#/ego?tagi_karty=${encodeURIComponent(tag)}`).includes(`#/ego/${slug}`));
+    assert.deepEqual(strony[slug].tagi_karty, [tag]);
+    assert.doesNotMatch(widok(`#/ego/${slug}`), /tagi_karty=/);
   }
   assert.deepEqual(strony[liu].tagi_karty, ['Fikserzy', 'Stowarzyszenie Liu']);
-  assert.ok(widok('#/tozsamosci?tagi_karty=Fikserzy&przypisanie=Standard').includes(`#/tozsamosc/${liu}`));
+  for (const lista of ['#/ego', '#/tozsamosci']) {
+    assert.doesNotMatch(widok(lista), /Tag karty:|tagi_karty=/);
+    assert.equal(widok(lista + '?tagi_karty=Fikserzy'), widok(lista));
+  }
+  assert.doesNotMatch(widok('#/tozsamosc/' + liu), /tagi_karty=/);
   assert.equal(sprawdzPodpisKarty(strony[liu], 'Standard · Fikserzy').length, 1);
   assert.equal(sprawdzPodpisKarty(strony['dozywotni-gulasz'], 'HE · Inny · Standard').length, 3);
 });
