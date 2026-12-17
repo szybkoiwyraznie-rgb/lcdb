@@ -1,6 +1,6 @@
 ---
 typ: ego
-typ_ego: Zain
+typ_ego: ZAYIN
 slug: to-pathos-mathos
 tytul: To Páthos Máthos
 grzesznik: outis

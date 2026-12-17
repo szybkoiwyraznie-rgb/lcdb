@@ -1,6 +1,6 @@
 ---
 typ: ego
-typ_ego: Zain
+typ_ego: ZAYIN
 slug: to-co-rzucone
 tytul: To, co Rzucone
 grzesznik: rodion

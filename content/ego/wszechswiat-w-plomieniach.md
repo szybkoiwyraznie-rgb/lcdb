@@ -1,6 +1,6 @@
 ---
 typ: ego
-typ_ego: Zain
+typ_ego: ZAYIN
 slug: wszechswiat-w-plomieniach
 tytul: Wszechświat w Płomieniach
 grzesznik: ryoshu

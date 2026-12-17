@@ -1,6 +1,6 @@
 ---
 typ: ego
-typ_ego: Zain
+typ_ego: ZAYIN
 slug: pewnego-dnia-nagle
 tytul: Pewnego dnia, nagle
 grzesznik: gregor
