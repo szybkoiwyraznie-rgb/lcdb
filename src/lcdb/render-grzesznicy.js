@@ -31,7 +31,7 @@ export function renderGrzesznicy() {
   const grzesznicy = listaGrzesznikow();
   const naglowek = naglowekStrony({
     tytul: 'Grzesznicy',
-    opis: 'Dwanaścioro, z którymi Kierownik przemierza Piekło — w kolejności, w jakiej przedstawiają ich akta. Przy każdym: literacki pierwowzór i Tożsamości, które dotąd przybrał.',
+    opis: 'Dwanaścioro Grzeszników przemierza z Dantem Miasto. Znajdziesz ich tu w kolejności z akt. Każda karta przedstawia losy Grzesznika, jego literacki pierwowzór, Tożsamości i E.G.O.',
     meta: `${grzesznicy.length} ${odmiana(grzesznicy.length, ['Grzesznik', 'Grzesznicy', 'Grzeszników'])}`,
     sciezka: okruszki([{ etykieta: 'Grzesznicy' }]),
   });
