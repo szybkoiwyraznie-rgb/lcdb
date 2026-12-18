@@ -554,6 +554,7 @@ test('dostawa LC_2_10-11: dwa hasła encyklopedii obok siebie dzielą się grani
   const katalog2318 = ['### 00 Ocalała pracownica Lobotomy Corporation — Faust', '', '> Trzecia Tożsamość Faust', '',
     '#### Umiejętność 1 (×3): Pojedynczy cios', '', '- **Pozyskanie Tożsamości:** Tu Faust. Miło mi.'].join('\n');
   assert.equal(rozdzielDostawe(katalog2318).map((s) => s.rodzaj).join(','), 'tozsamosc');
+  assert.equal(rozpoznajRodzajSekcji('### 000 Zabójca Rodu Ostrza — Yi Sang'), 'tozsamosc');
   // Nagłówek etapu i kart przeciwników nie mylą się z kartą Tożsamości.
   assert.equal(rozpoznajRodzajSekcji('### Etap 2-18 · Zwycięzca\n\n> Narracja.\n\n**Dante:** Rodia, jak poszło?!'), 'fabula');
   assert.equal(rozpoznajRodzajSekcji('#### Aida\n\n##### Umiejętność: Ostro!'), 'przeciwnicy');

@@ -53,3 +53,9 @@ W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] podwładny
 {{opracowanie
 [[zabojca-rodu-ostrza-outis|Outis]] miała mistrza, choć nie wiadomo, czy należał do Rodu. To od niego uczyła się sztuki, którą później obróciła przeciw niemu. Wśród szermierzy bez wspólnej szkoły więcej niż pochodzenie łączy potrzeba przetrwania.
 }}
+
+## Na południe
+
+{{opracowanie
+W domu pod dachówką [[zabojca-rodu-ostrza-yi-sang|Yi Sang]] pije herbatę z Outis. To on wskazał południe jako nowe miejsce do ściągania haraczu. Na przywódczynię wysunął ją, choć sam nie ustępuje jej nawet w rozmowie.
+}}

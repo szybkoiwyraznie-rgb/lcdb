@@ -7,6 +7,12 @@ postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, ro
 frakcje: [lobotomy-corporation, k-corp, w-corp]
 tagi: [miasto, energia, canto-iii]
 interpretacje:
+  - data: "2026-12-18 23:59"
+    fragment: "Łzy i deszcz"
+    zmiana: "List łączy cierpienie z postępem i przywiązaniem do ampułek, ale nie wyjaśnia pochodzenia łez."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      W bajce deszcz ustaje po półtora dnia. Co jednak, jeśli leczenie ma trwać bez przerwy? Wtedy komuś wciąż musiałyby płynąć łzy. To mogłoby tłumaczyć, dlaczego Shrenne oczekuje zrozumienia właśnie od Dongranga. Nie znamy jednak dalszego ciągu jej zdania. Mogła też opłakiwać troje zabitych.
   - data: "2026-12-12 23:59"
     fragment: "Osobliwość K Corp."
     zmiana: "Ampułki przywiezione do Calw służą również komuś spoza ochrony."
@@ -128,6 +134,6 @@ Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która
 [[czerwona-linia|Shrenne]] mówi o łzach, które nie przestają płynąć. W [[gwiazdozbiory|bajce z holu]] łzy gwiazdozbioru leczą chorych. Podobieństwo do ampułek zauważa Sinclair. Faust odmawia wyciągania wniosków z samej metafory.
 }}
 
-{{model pewnosc=45 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
-W bajce deszcz ustaje po półtora dnia. Co jednak, jeśli leczenie ma trwać bez przerwy? Wtedy komuś wciąż musiałyby płynąć łzy. To mogłoby tłumaczyć, dlaczego Shrenne oczekuje zrozumienia właśnie od Dongranga. Nie znamy jednak dalszego ciągu jej zdania. Mogła też opłakiwać troje zabitych.
+{{model pewnosc=65 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
+W [[chwalebna-przeszlosc|wiadomości]] Shrenne zestawia utratę ręki, przywiązanie do ampułek i cierpienie, którym ktoś płaci za cudzy dobrobyt. Pisała o tym jeszcze przed śmiercią trójki towarzyszy. Może więc mówiąc o nieustających łzach, miała na myśli kogoś, kto musi płakać tak długo, jak długo K Corp. chce leczyć ludzi. Sama jednak przyznaje, że do czegoś nie miała dostępu. Nie wiemy, co zdołała sprawdzić.
 }}

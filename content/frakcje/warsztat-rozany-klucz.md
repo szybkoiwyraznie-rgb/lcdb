@@ -51,3 +51,7 @@ Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi por
 {{opracowanie
 [[czerwona-linia|Po pokonaniu ludzi Niko]] Shrenne przyznaje, że nie spodziewała się, iż Grzesznicy wstaną bez jednej ampułki. Sama porażka Fikserów nie mówi, ilu z nich przeżyło.
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne wyjaśnia wybór Fikserów z zewnątrz]]. Własnych podwładnych uważa za zbyt przywiązanych do ampułek. Nie tłumaczy, co wiedział Niko.
+}}

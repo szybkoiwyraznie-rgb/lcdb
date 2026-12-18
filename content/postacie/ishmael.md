@@ -315,6 +315,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[pilne-wezwanie|Na wzmiankę o komputerze]] przywołuje z pamięci hasło, które Dongrang zdradził w filii.
 }}
 
+{{opracowanie
+[[chwalebna-przeszlosc|Słucha marzeń Shrenne o świecie bez cierpienia za cenę postępu]]. Na własne oczy widziała, jak ludzie Sojuszu zabijają badaczy.
+}}
+
 ## Relacje
 
 {{opracowanie

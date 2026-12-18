@@ -20,12 +20,20 @@ Zhakowany dron regeneracyjny K Corp. to maszyna [[k-corp|K Corp.]] obrócona prz
 „Podaję ampułkę HP.” i „Podaję ampułkę ochronną.” brzmią równie spokojnie jak „Wystrzał ampułki rozkładu, wystrzał”. Kiedy sam znajdzie się w niebezpieczeństwie, ogłasza „Manewr unikowy.” Mechaniczny umysł nie zna strachu. Ostrzeżenia „Uwaga: chwiejność” i „Uwaga: kruche” mówią za to o słabościach maszyny.
 }}
 
+{{opracowanie
+Przy ostatniej parze ochroniarzy pojawia się druga odmiana. Awaryjny wystrzał ampułki rozkładu przeplata z komunikatami: „Słaby punkt, odsłaniam słaby punkt.”, „Proszę walczyć dalej.” i „Proszę się nie oszczędzać.”. Sam potrafi oznajmić: „Wycofuję się.”
+}}
+
 ## Starcia
 
 ### Canto IV
 
 {{opracowanie
 Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Jeden przy każdej z trzech grup. Najpierw przy ochroniarzach, potem także przy pracownikach pierwszej klasy.
+}}
+
+{{opracowanie
+Po [[chwalebna-przeszlosc|recytacji Meursaulta]] trzykrotnie przy dwóch pracownikach pierwszej klasy staje para [[strachliwy-ochroniarz-k-corp|strachliwych ochroniarzy]] z jednym dronem.
 }}
 
 ## Nazwa

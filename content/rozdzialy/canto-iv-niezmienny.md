@@ -64,3 +64,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[pilne-wezwanie|Pracownik laboratorium]] wciąż szuka Shrenne. Chce ją ostrzec. Grzesznicy wiedzą, że jest już za późno, ale dzięki niemu mają szansę poznać zamiary Sojuszu.
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne chce wrócić do świata bez techniki]]. Najjaśniejszy dzień jej własnej przeszłości przypada jednak na początek pracy w K Corp.
+}}

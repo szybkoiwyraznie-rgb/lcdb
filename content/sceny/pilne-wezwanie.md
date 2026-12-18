@@ -83,3 +83,7 @@ Outis jest dumna ze zdobytej przewagi. W chwili, gdy nazywa Shrenne wyeliminowan
 {{opracowanie
 Gregor pyta, kto potrafiłby niepostrzeżenie wejść i wrócić. Don Quixote już zgłasza swoją kandydaturę, ale Kierownik szuka kogoś o nieprzeniknionej twarzy. [[meursault|Meursault]] potrzebuje tylko pewności, że to polecenie. „Tak, proszę cię.”
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Meursault wróci z jedną wiadomością wartą przeczytania]]. Nie powie, czy została wysłana.
+}}

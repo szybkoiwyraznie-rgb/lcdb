@@ -254,6 +254,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[sprytny-zloczynca|Dziwi się, że byli badacze]] potrafią obchodzić się z E.G.O lepiej niż Grzesznicy.
 }}
 
+{{opracowanie
+[[chwalebna-przeszlosc|Dopuszcza myśl]], że Shrenne do końca wierzyła w możliwość położenia kresu przemocy. Może lepiej było umrzeć z takim przekonaniem.
+}}
+
 ## Relacje
 
 {{opracowanie

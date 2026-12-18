@@ -173,6 +173,10 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 [[pilne-wezwanie|Dante wybiera go ze względu na pokerową twarz]]. Ma po cichu dostać się do komputera Shrenne. Gdy uzależnia zgodę od polecenia, Kierownik odpowiada prośbą.
 }}
 
+{{opracowanie
+[[chwalebna-przeszlosc|Nie może wydrukować listu]], ale potrafi powtórzyć go z pamięci. Nie pomija nawet serduszek. Nie jemu rozstrzygać, czy to szyfr.
+}}
+
 ## Relacje
 
 {{opracowanie

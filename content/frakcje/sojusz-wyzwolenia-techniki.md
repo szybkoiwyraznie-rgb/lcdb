@@ -77,3 +77,7 @@ W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-
 {{opracowanie
 [[pilne-wezwanie|Dante liczy na korespondencję Shrenne z Ran]]. Gdyby na komputerze został choć jeden niewysłany list, być może badaczka wyjaśniłaby w nim to, czego nie zdążyła powiedzieć przed śmiercią.
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne wyobraża sobie powrót do świata bez techniki]]. Wierzy, że ludzie nauczą się żyć z kalectwem bliskich. Ishmael zestawia tę nadzieję z rzezią badaczy. Rodion mówi o wierze Shrenne, nie o obietnicy pozostałych członków.
+}}

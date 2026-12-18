@@ -33,3 +33,7 @@ Dante stawia obok siebie koła zębate i [[lustro|Lustro]], dzięki któremu Grz
 {{opracowanie
 W niektórych [[miasto-i-gniazda|Gniazdach]] Piórom bez odpowiednich kwalifikacji nie wolno poddawać się zabiegom powyżej określonej mocy. Rodion podejrzewa, że chodzi o strach przed buntem. Faust tego nie wyklucza, ale porównuje wzmocnione ciało do potężnego pojazdu. Kto nie umie nad nim zapanować, może zagrozić innym. Każde Gniazdo może mieć własne powody do wprowadzania ograniczeń.
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne stawia cenę postępu ponad wygodą]]. Woli świat, w którym ludzie pocieszą człowieka po utracie ręki, od takiego, w którym za możliwość jej odzyskania ktoś musi cierpieć.
+}}

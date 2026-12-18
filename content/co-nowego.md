@@ -1,3 +1,7 @@
+## 2026-12-18 — Chwalebna przeszłość
+
+[[chwalebna-przeszlosc|Meursault zapamiętał nawet serduszka]]. Shrenne marzyła o świecie bez ampułek. Przy herbacie [[zabojca-rodu-ostrza-yi-sang|Yi Sang z Rodu Ostrza]] spiera się z Outis o przywództwo. [[aedd|Heathcliff]] grozi porażeniem prądem.
+
 ## 2026-12-18 — Pilne wezwanie
 
 [[pilne-wezwanie|Outis obiecuje poszukać Shrenne]]. Pracownik dziękuje jej za pomoc. Dante wie, że zostały im już tylko słowa, które badaczka mogła zostawić na komputerze.

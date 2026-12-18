@@ -20,7 +20,7 @@ const KATALOG_TOZSAMOSCI_RE = /^##\s+Katalog\s+(?:Identity|Tożsamości)\b/iu;
 const TYTUL_TOZSAMOSCI_RE = /^#\s+.+:\s*(?:Identity|Tożsamości|Tożsamość)\s*$/iu;
 // Katalog bez nagłówka tytułującego (LC_2_16-18): sekcja otwiera się wprost kartą
 // `### NN <tytuł> — <Grzesznik>`, gdzie NN to dwucyfrowa rzadkość Tożsamości.
-const KARTA_TOZSAMOSCI_RE = /^###\s+\d{2}\s+.+—\s*\S/u;
+const KARTA_TOZSAMOSCI_RE = /^###\s+\d{2,3}\s+.+—\s*\S/u;
 const SEPARATOR_RE = /^\s*-{3,}\s*$/;
 const ETAP_RE = /^#{2,3}\s+Etap\s+(\S+)\s+·/;
 const NAGLOWEK_DOSTAWY_RE = /^#\s+Limbus Company\s+—\s+(.+?)\s*$/;

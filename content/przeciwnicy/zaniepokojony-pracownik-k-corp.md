@@ -28,6 +28,10 @@ Od rozkazu Stać! Stój! przechodzi do prośby Proszę się zatrzymać! W końcu
 Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Staje obok dwóch Przerażonych ochroniarzy.
 }}
 
+{{opracowanie
+Po [[chwalebna-przeszlosc|recytacji Meursaulta]] trzykrotnie przy dwóch pracownikach pierwszej klasy staje para [[strachliwy-ochroniarz-k-corp|strachliwych ochroniarzy]] z jednym dronem.
+}}
+
 ## Nazwa
 
 {{opracowanie

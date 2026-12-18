@@ -34,3 +34,7 @@ Dawna badaczka [[k-corp|K Corp.]], wyróżniona tytułem Najlepszego Pracownika.
 {{opracowanie
 [[dongrang|Dongrang]] pamięta jej sławę z początku własnej pracy. Ran protestuje przeciw uprzejmemu dystansowi, z jakim się do niej zwraca. Kiedy wyśmiewa jego nagrodę, przypomina o wyróżnieniu, które sama otrzymała. [[shrenne|Shrenne]] zwraca się do niej tuż przed wybuchem.
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Wiadomość z poczty Shrenne]] przywołuje dzień poznania adresatki w pracy. Pasuje to do wspomnień o opiece Ran. Meursault nie podaje imienia ani nie mówi, czy wiadomość wysłano.
+}}

@@ -357,6 +357,10 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[pilne-wezwanie|Liczy na list, który nigdy nie trafił do adresatki]]. Shrenne pisała do Ran. Może w niewysłanej wiadomości zachował się ślad celu Sojuszu. O pomoc prosi Meursaulta.
 }}
 
+{{opracowanie
+[[chwalebna-przeszlosc|Próbuje skrócić recytację Meursaulta]]. Kiedy słyszy, dlaczego Grzesznik zapamiętał nawet znaki na końcu wiadomości, chwali go za pracę.
+}}
+
 ## Relacje
 
 {{opracowanie

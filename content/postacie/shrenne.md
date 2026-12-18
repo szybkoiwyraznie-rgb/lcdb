@@ -60,3 +60,7 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 {{opracowanie
 [[pilne-wezwanie|Jeden z pracowników]] nie chce się ewakuować, dopóki nie ostrzeże kierowniczki. Zostawiła włączony komputer. Pracownik dziękuje Outis za obietnicę, że Grzesznicy poszukają Shrenne. Nie dowiaduje się od nich o jej śmierci.
 }}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Za najjaśniejszą chwilę życia]] uważa pierwsze spotkanie z adresatką listu. Wspólna przyszłość ma przypominać jeszcze dawniejszą przeszłość. Bez obfitości jedzenia, ale i bez obcinania kurczakom skrzydeł.
+}}

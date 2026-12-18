@@ -93,3 +93,9 @@ To [[sinclair|Sinclair]] podsuwa myśl, że [[organizacja-terrorystyczna|napastn
 {{opracowanie
 [[numer-seryjny|Dongrang]] chciał się pochwalić hodowlą przed dawnym przyjacielem. Yi Sang właśnie tam go rozpoznał. Po raz pierwszy wiadomo, dla kogo dyrektor otworzył drzwi ukrytej pracowni.
 }}
+
+## Nieobcięte skrzydła
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne wyobraża sobie kurczaki latające nad łąkami]]. Sinclair nie pomylił się więc zupełnie. Los zwierząt obchodził przynajmniej jedną z badaczek. Nie wynika z tego, że po to Sojusz zaatakował pracownię.
+}}

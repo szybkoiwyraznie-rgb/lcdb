@@ -92,3 +92,9 @@ Outis dwukrotnie postanawia niczego nie żałować. Za pierwszym razem chodzi o 
 {{model pewnosc=75 pytanie="Czy Outis łatwiej przeciąć więź, niż zapomnieć o człowieku?"
 Kierownikowi radzi przeciąć nawet własne serce, jeśli trzeba. Kiedy jednak wspomina o plamach krwi, które można dziś usunąć w mgnieniu oka, w jej głosie słychać wyrzut: „Jakby należało równie lekko zapominać o śmierci.” Sama wciąż pamięta słowa człowieka, którego zabiła.
 }}
+
+## Na południe
+
+{{opracowanie
+W domu pod dachówką [[zabojca-rodu-ostrza-yi-sang|Yi Sang]] pije herbatę z Outis. To on wskazał południe jako nowe miejsce do ściągania haraczu. Na przywódczynię wysunął ją, choć sam nie ustępuje jej nawet w rozmowie.
+}}

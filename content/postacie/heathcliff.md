@@ -284,6 +284,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[sprytny-zloczynca|Cofa zarzut braku odwagi]]. Przeciwnik czekał, choć miał czas na ucieczkę. Heathcliff nadal wypomina mu korzystanie z cudzej własności.
 }}
 
+{{opracowanie
+[[chwalebna-przeszlosc|Słysząc o gwiazdkach i serduszkach]], przypomina Meursaultowi, że Dante pozwala pominąć takie znaki. W odpowiedzi słyszy długie wyjaśnienie, czemu lepiej tego nie robić.
+}}
+
 ## Relacje
 
 {{opracowanie
