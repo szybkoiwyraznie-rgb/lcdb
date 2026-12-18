@@ -56,3 +56,7 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 {{opracowanie
 [[gregor|Gregor]] podejrzewa zazdrość. [[dongrang|Dongrang]] chętnie podchwytuje tę myśl i proponuje podzielić się z jej działem wczorajszymi wypiekami. O czymś innym wolałby przed nią milczeć: [[ampulki-rozpadu|o wysokości funduszy na ulepszanie ampułek]].
 }}
+
+{{opracowanie
+[[pilne-wezwanie|Jeden z pracowników]] nie chce się ewakuować, dopóki nie ostrzeże kierowniczki. Zostawiła włączony komputer. Pracownik dziękuje Outis za obietnicę, że Grzesznicy poszukają Shrenne. Nie dowiaduje się od nich o jej śmierci.
+}}

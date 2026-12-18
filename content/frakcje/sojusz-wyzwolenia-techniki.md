@@ -71,3 +71,9 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 {{opracowanie
 W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}
+
+## List, który mógł nie dotrzeć
+
+{{opracowanie
+[[pilne-wezwanie|Dante liczy na korespondencję Shrenne z Ran]]. Gdyby na komputerze został choć jeden niewysłany list, być może badaczka wyjaśniłaby w nim to, czego nie zdążyła powiedzieć przed śmiercią.
+}}

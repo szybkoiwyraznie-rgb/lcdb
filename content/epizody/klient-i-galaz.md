@@ -6,8 +6,8 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32", "4-34"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc, sprytny-zloczynca]
+etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32", "4-34", "4-36", "4-37"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc, sprytny-zloczynca, pilne-wezwanie]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran, dongbaek]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz, kolo-dziewieciu, stowarzyszenie-shi]
@@ -83,6 +83,10 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[sprytny-zloczynca|Sojusz przyniósł z filii sprzęt Lobotomy Corporation]]. Gregor chce wiedzieć, jak badacze znoszą tak długi kontakt z E.G.O. Odpowiedź Faust prowadzi Ishmael i Gregora do podejrzenia, że Dongbaek jest z Gałęzią w laboratorium.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Kiedy Dongranga wzywa Alfons]], Outis dowiaduje się, że komputer Shrenne jest włączony. Dante ma nadzieję znaleźć ślad korespondencji z Ran. O dyskretne sprawdzenie komputera prosi Meursaulta.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -131,4 +135,8 @@ W [[chce-zyc|korytarzu]] każdej grupie towarzyszy jeden [[zhakowany-dron-regene
 
 {{opracowanie
 W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzesznikom piątka z [[sojusz-wyzwolenia-techniki|Sojuszu]]. Za każdym razem dwóch ludzi używa [[lobotomy-e-g-o-chlupot|Chlupotu]], a trzech nosi [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]].
+}}
+
+{{opracowanie
+W kolejnych trzech piątkach pojawiają się nowe odmiany obu rodzajów sprzętu. Najpierw obok dwóch nosicieli [[lobotomy-e-g-o-chlupot|Chlupotu]] i jednego [[lobotomy-e-g-o-czerwony-arkusz|Czerwonego Arkusza]] walczy dwóch z Arkuszem zdolnym do pętania. Potem przy takiej samej trójce staje dwóch z Chlupotem wprawiającym w upojenie. W ostatniej piątce wszyscy mają już te odmiany: dwóch Chlupot, trzech Arkusz.
 }}

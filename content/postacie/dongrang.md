@@ -68,6 +68,10 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 [[sprytny-zloczynca|Przypomina o kwalifikacjach przeciwników]]. Zanim dołączyli do Sojuszu, prowadzili badania w renomowanych firmach.
 }}
 
+{{opracowanie
+Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
+}}
+
 ## Relacje
 
 {{opracowanie

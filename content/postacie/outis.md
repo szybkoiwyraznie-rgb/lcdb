@@ -242,6 +242,10 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[sprytny-zloczynca|Podejrzewa fortel]], a nie przewagę w wyszkoleniu bojowym. Za niedopuszczalne uważa, że przywódczyni Sojuszu mogła wejść do laboratorium niezauważona.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Uczy Dantego, kogo wypatrywać w zamieszaniu]]. Zatrzymuje pracownika szukającego Shrenne. Zanim Sinclair zdąży wyjawić mu los kierowniczki, obiecuje pomoc i odsyła go. Jest tak dumna z wyniku, że niemal przyznaje się do zaskoczenia bystrością Kierownika.
+}}
+
 ## Relacje
 
 {{opracowanie

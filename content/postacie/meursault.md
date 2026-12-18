@@ -169,6 +169,10 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 [[spelniona-umowa|Uważa umowę za wypełnioną]]. Piętro wyżej słyszy od [[chce-zyc|pracownika ekscyzji]], że ten chce żyć. Odpowiada, że rozumie.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Dante wybiera go ze względu na pokerową twarz]]. Ma po cichu dostać się do komputera Shrenne. Gdy uzależnia zgodę od polecenia, Kierownik odpowiada prośbą.
+}}
+
 ## Relacje
 
 {{opracowanie

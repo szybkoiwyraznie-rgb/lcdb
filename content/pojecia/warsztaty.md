@@ -58,3 +58,9 @@ W [[fikser-biura-hak-hong-lu|historii Hong Lu]] pojawia się drugi Warsztat znan
 {{opracowanie
 [[warsztat-rozany-klucz|Różany Klucz]] współpracuje z zespołem Shrenne przy projekcie badawczym. Gdy w laboratorium wybucha walka, [[odzyskanie|Shrenne wraca z Fikserami tego samego Warsztatu]]. Dongrang nie rozpoznaje ich mimo wcześniejszych wizyt.
 }}
+
+## Maszyna na własny użytek
+
+{{opracowanie
+[[fikser-warsztatu-rozany-klucz-gregor|Gregor]] cieszy się, że może sam majsterkować bez zgody [[stowarzyszenie-tres|Tres]]. Gdyby musiał płacić za zatwierdzenie już na tym etapie, nigdy nie zbudowałby własnej ręki.
+}}

@@ -311,6 +311,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[sprytny-zloczynca|W wyjaśnieniu Faust wychwytuje wzmiankę o Gałęzi]]. To pierwsza wskazówka, gdzie szukać Dongbaek. Na koniec przypomina Samjo, że nie każdy marzy o życiu, które on ceni.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Na wzmiankę o komputerze]] przywołuje z pamięci hasło, które Dongrang zdradził w filii.
+}}
+
 ## Relacje
 
 {{opracowanie

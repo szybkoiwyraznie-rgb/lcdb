@@ -264,8 +264,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
     ['fikser-biura-trzonowiec-yi-sang']);
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
-  assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence'),
-    ['fikser-warsztatu-rozany-klucz-meursault']);
+  assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence').sort(),
+    ['fikser-warsztatu-rozany-klucz-gregor', 'fikser-warsztatu-rozany-klucz-meursault']);
   assert.deepEqual(slugi('frakcje=r-p-m'), ['pomoc-kuchenna-r-p-m-gregor']);
 
   // Osobne pule sezonowe i wydarzenia uwzględniają spolszczenia nazw (ADR 0039).
@@ -417,7 +417,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 17, 'dwanaście podstawowych i pięć wyłącznych E.G.O');
+  assert.equal(ega.length, 18, 'dwanaście podstawowych i sześć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -490,6 +490,7 @@ test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybo
     assert.ok(lista.includes(`#/ego?typ_ego=${typ}`));
   }
   assert.match(widok('#/ego?grzesznik=ryoshu&typ_ego=ZAYIN'), /#\/ego\/soda/);
+  assert.match(widok('#/ego?grzesznik=hong-lu&typ_ego=Teth'), /#\/ego\/soda-hong-lu/);
   const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
   assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);
   assert.doesNotMatch(wybrane, /#\/ego\/z-lotu-wrony/);
@@ -506,7 +507,7 @@ test('tagi kart: osobno od przypisania i typu, również na starszych kartach', 
   const widok = (hash) => wyrenderujWidok(parsujHash(hash));
   const liu = 'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu';
   const { strony } = globalThis.LCDB_DATA;
-  for (const [slug, tag] of [['zal', 'Porzucony Morderca'], ['soda', 'Wellcheers'], ['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
+  for (const [slug, tag] of [['soda-hong-lu', 'Wellcheers'], ['zal', 'Porzucony Morderca'], ['soda', 'Wellcheers'], ['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
     assert.deepEqual(strony[slug].tagi_karty, [tag]);
     assert.ok(widok(`#/ego/${slug}`).includes(tag));
     assert.doesNotMatch(widok(`#/ego/${slug}`), /tagi_karty=/);

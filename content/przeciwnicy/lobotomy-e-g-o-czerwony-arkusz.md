@@ -11,7 +11,7 @@ utworzono: 2026-12-17
 ## Opis
 
 {{opracowanie
-Lobotomy E.G.O::Czerwony Arkusz to sprzęt, z którym członek Sojuszu staje do walki w [[sprytny-zloczynca|zdemolowanym korytarzu]]. Strach potrafi unieruchomić nosiciela. Przedłużająca się panika kończy się śmiercią, która odbiera otuchę pozostałym.
+Lobotomy E.G.O::Czerwony Arkusz to sprzęt, z którym członek Sojuszu staje do walki w [[sprytny-zloczynca|zdemolowanym korytarzu]]. Strach potrafi unieruchomić nosiciela pierwszej odmiany. Przedłużająca się panika kończy się śmiercią, która odbiera otuchę pozostałym.
 }}
 
 ## Ciosy
@@ -20,12 +20,20 @@ Lobotomy E.G.O::Czerwony Arkusz to sprzęt, z którym członek Sojuszu staje do 
 Klątwa ranienia i Mnożąca się klątwa towarzyszą napaści. Rozwarta rana opisuje jej skutek. W obronie pojawia się Talizman obronny.
 }}
 
+{{opracowanie
+Druga odmiana zachowuje obie klątwy i talizman. Dochodzi Klątwa pętania, a miejsce Rozwartej rany zajmuje Uwydatniona rana. Przy pierwszym załamaniu nosiciel nie zastyga, lecz atakuje bez rozróżnienia. W panice uderza jeszcze mocniej.
+}}
+
 ## Starcia
 
 ### Canto IV
 
 {{opracowanie
 W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzesznikom piątka z [[sojusz-wyzwolenia-techniki|Sojuszu]]. Za każdym razem dwóch ludzi używa [[lobotomy-e-g-o-chlupot|Chlupotu]], a trzech nosi Czerwony Arkusz.
+}}
+
+{{opracowanie
+W [[pilne-wezwanie|kolejnym starciu]] przy jednym nosicielu znanej odmiany pojawia się dwóch zdolnych do pętania. Potem jeden z pierwszą odmianą walczy obok czworga z Chlupotem. W ostatniej piątce wszyscy trzej z Arkuszem znają już Klątwę pętania.
 }}
 
 ## Nazwa

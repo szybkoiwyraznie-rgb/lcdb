@@ -241,6 +241,10 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[sprytny-zloczynca|Pomysłowość badaczy]] stawia ją przed zagadką. Czy można być równocześnie mądrym człowiekiem i złoczyńcą?
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Zgłasza się na ochotniczkę]]. Zanim zdąży zapewnić, jak dobrze tym razem sobie poradzi, Dante wywołuje Meursaulta.
+}}
+
 ## Relacje
 
 {{opracowanie

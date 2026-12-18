@@ -353,6 +353,10 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[czerwona-linia|Dongrang pyta o zaufanie]]. Dante odwraca pytanie: na ile Grzesznicy ufają jemu? [[dziura|Przy Yi Sangu]] nie poprzestaje już na pierwszym zapewnieniu, że wszystko w porządku. Zegar przywrócił nawet ubranie. Kierownikowi wciąż wydaje się, że widzi otwartą ranę.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Liczy na list, który nigdy nie trafił do adresatki]]. Shrenne pisała do Ran. Może w niewysłanej wiadomości zachował się ślad celu Sojuszu. O pomoc prosi Meursaulta.
+}}
+
 ## Relacje
 
 {{opracowanie

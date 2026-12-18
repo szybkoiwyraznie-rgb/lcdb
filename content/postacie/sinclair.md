@@ -351,6 +351,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 [[dziura|Wątpi, czy członkowie Koła byli przyjaciółmi]]. W filii [[napad|zauważa brak Anomalii]], w holu pierwszy kojarzy [[gwiazdozbiory|deszcz z ampułkami]]. Dwa razy tłumaczy Samjo „S.G.”. Za drugim razem Ryōshū poprawia jego przekład.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Próbuje powiedzieć pracownikowi, co spotkało Shrenne]]. Outis przerywa mu, zanim zdoła dokończyć zdanie.
+}}
+
 ## Relacje
 
 {{opracowanie

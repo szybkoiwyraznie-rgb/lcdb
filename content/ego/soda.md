@@ -25,6 +25,10 @@ utworzono: 2026-12-17
 W Wellcheers pobrzmiewa toast „cheers”. Przy toaście wszyscy zwykle piją razem. Tutaj jedna osoba wydaje polecenia, a potem z uwagą śledzi, czy druga już zasypia. Może właśnie na tę senność czekała? Nie mówi, czy sama choćby spróbowała napoju.
 }}
 
+{{opracowanie
+[[soda-hong-lu|Hong Lu]] w swojej Sodzie mówi o pełnej ładowni i krzyku mew. Ryōshū kończy na pytaniu o senność.
+}}
+
 ## Kwestie
 
 {{dostawa

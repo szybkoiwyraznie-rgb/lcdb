@@ -96,7 +96,7 @@ Po klęsce Fikserów [[shrenne|Shrenne]] zdradza, czego nie przewidziała. Ludzi
 }}
 
 {{opracowanie
-Przywileje Najlepszego Pracownika pozwoliły dyrektorowi zajrzeć do jej osobistych logów. Wie o zażyłej korespondencji z [[ran|Ran]], dawną opiekunką Shrenne. Pamięta nawet hasło „tesknieZaPaniaRan”. Samjo nie pojmuje, dlaczego można porzucić tak dobrą posadę. „Bo łzy się nie zatrzymują.” Shrenne sądzi, że Dongrang zrozumie. Nie zdąży powiedzieć więcej.
+Przywileje Najlepszego Pracownika pozwoliły dyrektorowi zajrzeć do jej osobistych logów. Wie o zażyłej korespondencji z [[ran|Ran]], dawną opiekunką Shrenne. Pamięta nawet hasło „tesknieZaPaniaRan”. [[pilne-wezwanie|Ishmael też je zapamięta]]. Samjo nie pojmuje, dlaczego można porzucić tak dobrą posadę. „Bo łzy się nie zatrzymują.” Shrenne sądzi, że Dongrang zrozumie. Nie zdąży powiedzieć więcej.
 }}
 
 {{opracowanie

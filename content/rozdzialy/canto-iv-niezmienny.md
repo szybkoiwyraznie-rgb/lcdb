@@ -60,3 +60,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[sprytny-zloczynca|Badacze Sojuszu]] pozostają w korytarzu. Ich swoboda w posługiwaniu się E.G.O podsuwa Grzesznikom pierwszy ślad Gałęzi od zniknięcia Dongbaek.
 }}
+
+{{opracowanie
+[[pilne-wezwanie|Pracownik laboratorium]] wciąż szuka Shrenne. Chce ją ostrzec. Grzesznicy wiedzą, że jest już za późno, ale dzięki niemu mają szansę poznać zamiary Sojuszu.
+}}

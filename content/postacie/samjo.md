@@ -68,6 +68,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[sprytny-zloczynca|Nie umie już bronić zabezpieczeń laboratorium]]. Tak jak przy Shrenne nie pojmuje, jak ktoś rozsądny mógłby z własnej woli porzucić dobrą posadę.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Odbiera telefony Alfonsa]] w imieniu dyrektora. W końcu musi uprzedzić szefa, że członkowi zarządu kończy się cierpliwość.
+}}
+
 ## Relacje
 
 {{opracowanie

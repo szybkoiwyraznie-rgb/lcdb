@@ -350,6 +350,10 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[sprytny-zloczynca|Wie, ile wysiłku kosztuje utrzymanie rozumu w ryzach]]. Zastanawia go, że badacze tak długo używają E.G.O. Kończy myśl Ishmael o bliskości Gałęzi i Dongbaek.
 }}
 
+{{opracowanie
+[[pilne-wezwanie|Przypomina, że do komputera Shrenne trzeba dotrzeć i wrócić]] bez wzbudzania podejrzeń. Pyta, kto z nich zdoła zachować kamienną twarz.
+}}
+
 ## Relacje
 
 {{opracowanie

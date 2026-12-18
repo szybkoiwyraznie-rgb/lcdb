@@ -24,6 +24,10 @@ utworzono: 2026-12-12
 Współpracownicy zasypują Meursaulta kolejnymi prośbami. Kiedy przychodzi pora na wypełnienie dokumentów, nawet ten, kto przyszedł spytać o postępy, woli zostawić je na jego biurku.
 }}
 
+{{opracowanie
+[[fikser-warsztatu-rozany-klucz-gregor|Gregor]] bierze najcięższe zlecenia terenowe. Kiedy mówi o koledze, który co dzień zostaje po godzinach, słyszy w odpowiedzi, że tamten pracuje głównie przy biurku. Sam odkłada na zgodę [[stowarzyszenie-tres|Tres]] i produkcję własnej maszyny. Wspomina szefową, która zniknęła po przegranym zakładzie.
+}}
+
 ## Posiłki dla laboratorium
 
 {{opracowanie

@@ -62,3 +62,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[sprytny-zloczynca|Outis]] podejrzewa, że do budynku przedostała się nawet przywódczyni Sojuszu. Samjo przyznaje, że nie spodziewał się tak łatwego wtargnięcia.
 }}
+
+## Włączony komputer
+
+{{opracowanie
+[[pilne-wezwanie|W korytarzu]] Outis dostrzega pracownika, który nie ewakuował się z innymi. To od niego dowiaduje się, że komputer Shrenne pozostał włączony. Ishmael pamięta hasło, które [[czerwona-linia|Dongrang wypowiedział w filii]].
+}}

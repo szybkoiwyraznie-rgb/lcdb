@@ -1,3 +1,9 @@
+## 2026-12-18 — Pilne wezwanie
+
+[[pilne-wezwanie|Outis obiecuje poszukać Shrenne]]. Pracownik dziękuje jej za pomoc. Dante wie, że zostały im już tylko słowa, które badaczka mogła zostawić na komputerze.
+
+[[fikser-warsztatu-rozany-klucz-gregor|Gregor z Różanego Klucza]] zarabia na zatwierdzenie własnej maszyny. [[soda-hong-lu|Hong Lu]] słyszy krzyk mew.
+
 ## 2026-12-17 — Sprytny złoczyńca
 
 [[sprytny-zloczynca|Heathcliff cofa zarzut tchórzostwa]]. Gregor nie rozumie, jak badacze tak długo wytrzymują z E.G.O. W odpowiedzi Faust Ishmael rozpoznaje trop [[zlote-galezie|Gałęzi]].

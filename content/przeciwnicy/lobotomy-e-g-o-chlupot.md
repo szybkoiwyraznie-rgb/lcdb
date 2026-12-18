@@ -11,7 +11,7 @@ utworzono: 2026-12-17
 ## Opis
 
 {{opracowanie
-Lobotomy E.G.O::Chlupot to sprzęt, z którym członek Sojuszu staje do walki w [[sprytny-zloczynca|zdemolowanym korytarzu]]. Panika udziela się towarzyszom. Jeśli trwa zbyt długo, nosiciel ucieka.
+Lobotomy E.G.O::Chlupot to sprzęt, z którym członek Sojuszu staje do walki w [[sprytny-zloczynca|zdemolowanym korytarzu]]. U pierwszych napotkanych nosicieli panika udziela się towarzyszom. Jeśli trwa zbyt długo, nosiciel ucieka.
 }}
 
 ## Ciosy
@@ -20,12 +20,20 @@ Lobotomy E.G.O::Chlupot to sprzęt, z którym członek Sojuszu staje do walki w 
 Płyn obezwładniający, Wybuchowy płyn i Chlupoczący płyn służą do ataku. Przed ciosem chroni Płynna osłona.
 }}
 
+{{opracowanie
+Druga odmiana inaczej działa na nosicieli. Upojenie wprawia ich w pijacki nastrój, a Lek na kaca skłania do obrony. Już przy pierwszym załamaniu atakują na oślep. W panice uderzają jeszcze mocniej.
+}}
+
 ## Starcia
 
 ### Canto IV
 
 {{opracowanie
 W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzesznikom piątka z [[sojusz-wyzwolenia-techniki|Sojuszu]]. Za każdym razem dwóch ludzi używa Chlupotu, a trzech nosi [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]].
+}}
+
+{{opracowanie
+W [[pilne-wezwanie|następnej piątce]] znów jest dwóch ze znanym Chlupotem. Później do takiej pary dołącza dwóch podatnych na Upojenie. Na koniec tylko dwaj z tej drugiej grupy towarzyszą trzem nosicielom Arkusza.
 }}
 
 ## Nazwa

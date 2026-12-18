@@ -107,3 +107,9 @@ W [[biuro-hak|Biurze Hak]] Meursault porównuje liczbę biur do liczby Syndykat�
 {{opracowanie
 [[czerwona-linia|Ishmael]] rozpoznaje po sposobie działania możliwy ślad [[stowarzyszenie-shi|Shi]]. Mówi o dwóch rzeczach, które wpływają na to, z kim przyszłoby im się mierzyć: wysokości zapłaty i Sekcji, z której przysłano ludzi.
 }}
+
+## Stowarzyszenie Warsztatów
+
+{{opracowanie
+[[stowarzyszenie-tres|Tres]] ocenia wyroby Warsztatów. Dla [[fikser-warsztatu-rozany-klucz-meursault|Meursaulta]] ocena i rejestracja to codzienna praca. [[fikser-warsztatu-rozany-klucz-gregor|Gregor]] może zbudować własną rękę, lecz na zatwierdzenie jej przed produkcją seryjną potrzebuje pieniędzy.
+}}

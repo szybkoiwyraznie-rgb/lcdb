@@ -198,3 +198,9 @@ W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejęte
 {{opracowanie
 [[sprytny-zloczynca|Samjo]] nie znajduje usprawiedliwienia dla łatwości, z jaką napastnicy dotarli do laboratorium. Ma jednak pewność, że porzucenie posady w wielkiej firmie było błędem. Ishmael podaje w wątpliwość samą miarę powodzenia, którą przykłada do życia innych.
 }}
+
+## Wezwanie z zarządu
+
+{{opracowanie
+[[pilne-wezwanie|Alfons]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfons chce mu powiedzieć.
+}}
