@@ -36,3 +36,7 @@ W [[wieczor-romantechniki|pamięci Yi Sanga]] to ona tłumaczy Dongrangowi, że 
 {{model pewnosc=60 pytanie="Czy Dongbaek uznała obecność Yi Sanga w filii za opowiedzenie się po stronie Dongranga?"
 Dongrang chce odzyskać zdjęcie, ale to do Yi Sanga Dongbaek mówi o wyborze. Przyprowadził go tu dawny przyjaciel, dziś dyrektor K Corp. Może sam widok ich obu wystarczył jej za odpowiedź. Nie wiemy jednak, co dla niej znaczyło „wybierzesz jego”. Nie pada imię ani słowo o tym, między czym Yi Sang miał wybierać.
 }}
+
+{{opracowanie
+[[pierwsza-klasa|Według Dongranga]] ruszyła do sali projekcyjnej. Nie mówi, skąd o tym wie ani czego miałaby tam szukać.
+}}

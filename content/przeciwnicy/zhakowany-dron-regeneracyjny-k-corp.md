@@ -36,6 +36,10 @@ Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp
 Po [[chwalebna-przeszlosc|recytacji Meursaulta]] trzykrotnie przy dwóch pracownikach pierwszej klasy staje para [[strachliwy-ochroniarz-k-corp|strachliwych ochroniarzy]] z jednym dronem.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Po powrocie Samjo]] druga odmiana towarzyszy dwóm zastraszonym i jednemu zaniepokojonemu pracownikowi. Następna grupa walczy już bez drona.
+}}
+
 ## Nazwa
 
 {{opracowanie

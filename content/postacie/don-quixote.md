@@ -245,6 +245,10 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[pilne-wezwanie|Zgłasza się na ochotniczkę]]. Zanim zdąży zapewnić, jak dobrze tym razem sobie poradzi, Dante wywołuje Meursaulta.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Pierwszą klasę bierze za odpowiednik Fikserów pierwszego stopnia]]. Kiedy Samjo wyprowadza ją z błędu, tym goręcej broni godności ratowników.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -40,3 +40,9 @@ Uzasadnienie, które Sinclair słyszy w domu, jest ekonomiczne, nie medyczne: �
 {{model pewnosc=80 pytanie="Czy Sinclair boi się utraty bliskości bardziej niż samej protezy?"
 Kiedy wspomina [[technologia|rodzinny stół]], pamięta coraz dłuższe milczenie. W [[odwaga|rozmowie z Dantem]] umie już powiedzieć: „Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem.” Własny lęk nie musi prowadzić do wyroku, który wydała na jego rodzinę [[kromer|Kromer]].
 }}
+
+## Granica według Dzierżącej
+
+{{opracowanie
+[[dzierzaca-faust|Faust z N Corp.]] wylicza serce i płuca jako części wymienne. Za jedyną niezastąpioną część człowieka uważa mózg. To właśnie tę resztkę ciała nazywa czystą.
+}}

@@ -32,6 +32,10 @@ Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp
 Po [[chwalebna-przeszlosc|recytacji Meursaulta]] trzykrotnie przy dwóch pracownikach pierwszej klasy staje para [[strachliwy-ochroniarz-k-corp|strachliwych ochroniarzy]] z jednym dronem.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Dongrang przypisuje pierwszej klasie ratowanie ludzi]]. Po [[pierwsza-klasa|powrocie Dongranga]] dwukrotnie walczą dwaj zastraszeni pracownicy pierwszej klasy. Najpierw towarzyszą im jeden zaniepokojony pracownik i przejęty dron drugiej odmiany, potem dwaj zaniepokojeni bez drona. Za każdym razem na pomoc przychodzi dwóch nosicieli Chlupotu i dwóch Czerwonego Arkusza, wszyscy z drugą odmianą sprzętu.
+}}
+
 ## Nazwa
 
 {{opracowanie

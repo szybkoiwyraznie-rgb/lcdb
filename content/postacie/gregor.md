@@ -354,6 +354,10 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[pilne-wezwanie|Przypomina, że do komputera Shrenne trzeba dotrzeć i wrócić]] bez wzbudzania podejrzeń. Pyta, kto z nich zdoła zachować kamienną twarz.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Woła do ludzi z K Corp.]], że dalej są jeszcze badacze. Trzecia klasa mija go bez odpowiedzi.
+}}
+
 ## Relacje
 
 {{opracowanie

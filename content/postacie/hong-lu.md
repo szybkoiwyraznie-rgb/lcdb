@@ -166,6 +166,10 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 [[dziura|Pyta, czy Dongrang rozmyślnie przyprowadził Yi Sanga]]. W drodze powrotnej przypomina o [[napad|Anomaliach w jajach]].
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Zastanawia się, czemu sala projekcyjna]] wymaga tak ścisłej ochrony.
+}}
+
 ## Relacje
 
 {{opracowanie

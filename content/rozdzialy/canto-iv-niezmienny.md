@@ -68,3 +68,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[chwalebna-przeszlosc|Shrenne chce wrócić do świata bez techniki]]. Najjaśniejszy dzień jej własnej przeszłości przypada jednak na początek pracy w K Corp.
 }}
+
+{{opracowanie
+[[pierwsza-klasa|Na wyższe piętro idą pracownicy ekscyzji]]. Na samym szczycie mieści się sala projekcyjna, do której zdaniem Dongranga zmierza Dongbaek.
+}}

@@ -68,3 +68,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[pilne-wezwanie|W korytarzu]] Outis dostrzega pracownika, który nie ewakuował się z innymi. To od niego dowiaduje się, że komputer Shrenne pozostał włączony. Ishmael pamięta hasło, które [[czerwona-linia|Dongrang wypowiedział w filii]].
 }}
+
+## Sala projekcyjna
+
+{{opracowanie
+[[pierwsza-klasa|Dongrang wskazuje sam szczyt budynku]]. Właśnie tam mieści się sala projekcyjna. Żeby utrudnić dostęp, można równie dobrze budować wysoko, jak głęboko pod ziemią. Dongrang ma już zgodę i liczy na skrócenie procedur w czasie kryzysu.
+}}

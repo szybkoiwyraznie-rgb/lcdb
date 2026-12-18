@@ -361,6 +361,10 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[chwalebna-przeszlosc|Próbuje skrócić recytację Meursaulta]]. Kiedy słyszy, dlaczego Grzesznik zapamiętał nawet znaki na końcu wiadomości, chwali go za pracę.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Udaje, że nie widzi spojrzenia]] utkwionego od dołu w zegarze. W korytarzu dostrzega ludzi, którzy budzą w nim inny rodzaj grozy niż dotychczasowi pracownicy.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -72,6 +72,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[pilne-wezwanie|Odbiera telefony Alfonsa]] w imieniu dyrektora. W końcu musi uprzedzić szefa, że członkowi zarządu kończy się cierpliwość.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Za skrócenie procedur]] zapłaci trzema i pół dnia nadgodzin przy raporcie. Przypomina dyrektorowi, że wejścia gości nawet nie zgłoszono.
+}}
+
 ## Relacje
 
 {{opracowanie

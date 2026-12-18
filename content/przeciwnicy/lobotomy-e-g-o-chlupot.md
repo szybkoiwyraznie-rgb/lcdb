@@ -36,6 +36,10 @@ W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzeszni
 W [[pilne-wezwanie|następnej piątce]] znów jest dwóch ze znanym Chlupotem. Później do takiej pary dołącza dwóch podatnych na Upojenie. Na koniec tylko dwaj z tej drugiej grupy towarzyszą trzem nosicielom Arkusza.
 }}
 
+{{opracowanie
+W dwóch starciach po [[pierwsza-klasa|powrocie dyrektora]] po dwóch nosicieli drugiej odmiany przychodzi jako wsparcie przeciw Grzesznikom. Najpierw walczą przy trójce pracowników i dronie, potem przy czwórce ludzi.
+}}
+
 ## Nazwa
 
 {{opracowanie

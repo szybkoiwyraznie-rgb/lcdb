@@ -87,3 +87,7 @@ Gregor pyta, kto potrafiłby niepostrzeżenie wejść i wrócić. Don Quixote ju
 {{opracowanie
 [[chwalebna-przeszlosc|Meursault wróci z jedną wiadomością wartą przeczytania]]. Nie powie, czy została wysłana.
 }}
+
+{{opracowanie
+[[pierwsza-klasa|Po powrocie Dongrang oznajmia, że ma zgodę]]. Mówi o sali projekcyjnej, ale nie powtarza słów Alfonsa.
+}}

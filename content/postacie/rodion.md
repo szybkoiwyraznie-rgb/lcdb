@@ -258,6 +258,10 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[chwalebna-przeszlosc|Dopuszcza myśl]], że Shrenne do końca wierzyła w możliwość położenia kresu przemocy. Może lepiej było umrzeć z takim przekonaniem.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Nazwa sali projekcyjnej]] nic jej nie mówi o tym, co się tam robi.
+}}
+
 ## Relacje
 
 {{opracowanie

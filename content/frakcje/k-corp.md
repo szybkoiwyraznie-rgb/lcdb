@@ -204,3 +204,9 @@ W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejęte
 {{opracowanie
 [[pilne-wezwanie|Alfons]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfons chce mu powiedzieć.
 }}
+
+## Kto ratuje badaczy
+
+{{opracowanie
+[[pierwsza-klasa|Samjo wyjaśnia porządek klas]]. W Gnieździe pierwsza jest najniższa. To ona ratuje ludzi. Pracownicy ekscyzji trzeciej klasy mijają Gregora, bo mają eliminować intruzów i chronić tajne technologie.
+}}

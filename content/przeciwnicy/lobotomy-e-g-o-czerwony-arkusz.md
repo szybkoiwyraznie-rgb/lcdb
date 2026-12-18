@@ -36,6 +36,10 @@ W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzeszni
 W [[pilne-wezwanie|kolejnym starciu]] przy jednym nosicielu znanej odmiany pojawia się dwóch zdolnych do pętania. Potem jeden z pierwszą odmianą walczy obok czworga z Chlupotem. W ostatniej piątce wszyscy trzej z Arkuszem znają już Klątwę pętania.
 }}
 
+{{opracowanie
+W dwóch starciach po [[pierwsza-klasa|powrocie dyrektora]] po dwóch nosicieli drugiej odmiany przychodzi jako wsparcie przeciw Grzesznikom. Najpierw walczą przy trójce pracowników i dronie, potem przy czwórce ludzi.
+}}
+
 ## Nazwa
 
 {{opracowanie

@@ -288,6 +288,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[chwalebna-przeszlosc|Słysząc o gwiazdkach i serduszkach]], przypomina Meursaultowi, że Dante pozwala pominąć takie znaki. W odpowiedzi słyszy długie wyjaśnienie, czemu lepiej tego nie robić.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Dwukrotnie pyta, na co Dongrang dostał zgodę]]. Zamiast słuchać o procedurach, chce wreszcie wiedzieć, dokąd idą.
+}}
+
 ## Relacje
 
 {{opracowanie

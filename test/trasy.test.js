@@ -195,7 +195,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   ], 'organizacja dotyczy Tożsamości, nie zatrudnienia Grzesznika w autobusie');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
-  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
+  assert.deepEqual(ncorp, ['dzierzaca-faust', 'sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Dzierżąca, Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Ryōshū, Heathcliff)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
@@ -246,6 +246,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     ['lobotomy-e-g-o-latarnia-don-quixote'], 'Latarnia to Tożsamość z Walpurgisnacht');
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
+    'dzierzaca-faust',
     'szef-los-mariachis-sinclair',
     'dyrektor-g-corp-outis',
     'maly-mlot-n-corp-heathcliff',
@@ -254,7 +255,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'sredni-mlot-n-corp-rodion',
     'zastepca-kierownika-lccb-ishmael',
     'zastepca-kierownika-lccb-rodion',
-  ].sort(), 'Season 1: Orientation — osiem Tożsamości');
+  ].sort(), 'Season 1: Orientation — dziewięć Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu', 'pierwszy-oficer-pequoda-yi-sang'].sort(), 'Season 3: Bon Voyage — trzy Tożsamości');
@@ -418,7 +419,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 19, 'dwanaście podstawowych i siedem wyłącznych E.G.O');
+  assert.equal(ega.length, 20, 'dwanaście podstawowych i osiem wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -491,6 +492,7 @@ test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybo
     assert.ok(lista.includes(`#/ego?typ_ego=${typ}`));
   }
   assert.match(widok('#/ego?grzesznik=ryoshu&typ_ego=ZAYIN'), /#\/ego\/soda/);
+  assert.match(widok('#/ego?grzesznik=ishmael&typ_ego=Teth'), /#\/ego\/rozowe-pozadanie/);
   assert.match(widok('#/ego?grzesznik=hong-lu&typ_ego=Teth'), /#\/ego\/soda-hong-lu/);
   const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
   assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);

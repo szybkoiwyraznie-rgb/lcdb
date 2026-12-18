@@ -1,3 +1,9 @@
+## 2026-12-18 — Pierwsza klasa
+
+[[pierwsza-klasa|Gregor woła o pomoc dla badaczy]]. Ludzie trzeciej klasy idą wyżej. Dongrang wskazuje salę projekcyjną.
+
+[[dzierzaca-faust|Dzierżąca Faust]] obrysowuje Calw na mapie. [[rozowe-pozadanie|Ishmael]] próbuje zdążyć, zanim pochłonie ją rozkosz.
+
 ## 2026-12-18 — Chwalebna przeszłość
 
 [[chwalebna-przeszlosc|Meursault zapamiętał nawet serduszka]]. Shrenne marzyła o świecie bez ampułek. Przy herbacie [[zabojca-rodu-ostrza-yi-sang|Yi Sang z Rodu Ostrza]] spiera się z Outis o przywództwo. [[aedd|Heathcliff]] grozi porażeniem prądem.

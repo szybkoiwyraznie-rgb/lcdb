@@ -28,6 +28,10 @@ Zatrzymać intruza i Wstęp wzbroniony brzmią jak polecenia ze służby. Odcię
 Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Czworo pracowników pierwszej klasy walczy u boku jednego drona.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Dongrang przypisuje pierwszej klasie ratowanie ludzi]]. Po [[pierwsza-klasa|powrocie Dongranga]] dwukrotnie walczą dwaj zastraszeni pracownicy pierwszej klasy. Najpierw towarzyszą im jeden zaniepokojony pracownik i przejęty dron drugiej odmiany, potem dwaj zaniepokojeni bez drona. Za każdym razem na pomoc przychodzi dwóch nosicieli Chlupotu i dwóch Czerwonego Arkusza, wszyscy z drugą odmianą sprzętu.
+}}
+
 ## Nazwa
 
 {{opracowanie

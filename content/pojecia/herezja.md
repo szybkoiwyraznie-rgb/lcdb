@@ -39,3 +39,9 @@ W etapie 3-15 zarzut przestaje być metaforą i staje się ciałem. Inkwizytor o
 {{opracowanie
 [[swieta-noc|Ishmael]] rozpoznaje w ofiarach ludzi z [[protezy|protezami]]. Guido odróżnia jednak heretyka od jego wyznawców i tym drugim proponuje przebaczenie. W [[ostatni-strzal|filii]] zalicza do heretyków także Sinclaira, gdy ten ratuje Dantego. Chłopiec nie przeszedł zabiegu, którego tak się obawiał. Dla [[inkwizycja-n-corp|Inkwizycji]] sprzeciw także może wystarczyć do potępienia.
 }}
+
+## Maska i proteza
+
+{{opracowanie
+[[dzierzaca-faust|Dzierżąca Faust]] gotowa jest przymknąć oko na maskę rozmówcy. Uznaje ją za odzienie. Co innego proteza, która zajmuje miejsce ciała. Zachowany mózg wcale nie ocala w jej oczach człowieka, który wymienił pozostałe narządy.
+}}

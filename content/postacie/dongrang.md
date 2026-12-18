@@ -72,6 +72,10 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
 }}
 
+{{opracowanie
+[[pierwsza-klasa|Wraca ze zgodą]]. Kiedy Heathcliff po raz drugi pyta, na co ją dostał, wskazuje prawdopodobny cel Dongbaek. Salę projekcyjną ukryto wysoko zamiast głęboko.
+}}
+
 ## Relacje
 
 {{opracowanie
