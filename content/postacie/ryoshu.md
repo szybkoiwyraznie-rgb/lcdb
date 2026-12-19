@@ -195,6 +195,10 @@ Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlo
 [[czerwona-linia|Tylko ona wyczuwa zabójców]]. Każe wszystkim znieruchomieć. W [[spelniona-umowa|holu]] odmawia dalszej pomocy bez wyjaśnienia warunków umowy. Sinclair tłumaczy groźbę pod adresem Samjo. Ryōshū dodaje, że zamierza ją spełnić teraz.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Woła Yi Sanga „E.J.”]] i mówi o plakietce z jego imieniem. Na pytanie Ishmael, co oznacza „Ś.W.I.R.”, odpowiada, że tym razem nic nie skraca. Kiedy Faust zasłania się regulaminem, Ryōshū wypomina jej, że przecież jedzie na tym samym wózku.
+}}
+
 ## Relacje
 
 {{opracowanie

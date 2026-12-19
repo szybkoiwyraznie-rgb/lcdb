@@ -296,6 +296,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[wiek-bez-techniki|Rozumie złość Marile’a]]. Sam miewa ochotę wszystko roztrzaskać, kiedy dopiero po solidnym pobiciu ludzie znajdują dla niego choć trochę współczucia. Marile gotów byłby przyjąć go do Sojuszu bez względu na wykształcenie.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Słyszy w obietnicy firmy echo bajki o życzeniach]]. Nie rozumie, po co Yi Sang wsiadł do autobusu, skoro nie wierzył w spełnienie własnego marzenia.
+}}
+
 ## Relacje
 
 {{opracowanie

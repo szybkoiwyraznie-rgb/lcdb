@@ -177,6 +177,10 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 [[chwalebna-przeszlosc|Nie może wydrukować listu]], ale potrafi powtórzyć go z pamięci. Nie pomija nawet serduszek. Nie jemu rozstrzygać, czy to szyfr.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Podkupywanie zdolnych pracowników]] uważa za zwyczajną praktykę. Zmianę posady tłumaczy zyskiem i efektywnością.
+}}
+
 ## Relacje
 
 {{opracowanie

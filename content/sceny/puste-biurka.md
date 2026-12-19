@@ -111,3 +111,7 @@ Zespół pracował w pobliskiej [[filie-l-corp|filii L Corp.]], dopóki nie zaj�
 {{opracowanie
 Gregor słyszy, jak dyrektor, wciąż gładząc puste biurko, zaczyna żałować plakietki z własną podobizną. Nie potrafi już rozpoznać, kiedy Dongrang żartuje. Outis zwraca uwagę na jeszcze jedno stanowisko. Na śnieżnobiałym blacie nie leży nic, nawet kwiaty.
 }}
+
+{{opracowanie
+[[propozycja-pracy|Ryōshū dostrzegła coś jeszcze]]. Na plakietce przy pustym stanowisku widniało imię Yi Sanga. Nie chodzi o podobiznę, o której żartował Dongrang.
+}}

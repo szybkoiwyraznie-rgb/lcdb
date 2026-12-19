@@ -150,3 +150,9 @@ Podwładny mówi o terenie, na który zapuszcza się [[rod-ostrza|Ród Ostrza]].
 {{opracowanie
 W przeddzień starcia podwładny broni powagi szefa. Nazajutrz wystarcza jedno ostrzeżenie Gregora, żeby ludzie Klanu zaczęli szeptać między sobą o przeciwniku w słomianym kapeluszu. Wicedowódca spełnił swój obowiązek. Teraz sam może skrzyżować miecz z człowiekiem, na którego tak czekał.
 }}
+
+## Wieść o wojnie
+
+{{opracowanie
+[[wakashu-klanu-kurokumo-ryoshu|Ryōshū]] dowiaduje się o wojnie od zastępcy. Nie nazywa go po imieniu. Nie mówi też, czy na drugim końcu ulicy czeka Ród Ostrza.
+}}

@@ -1,3 +1,9 @@
+## 2026-12-19 — Propozycja pracy
+
+[[propozycja-pracy|Ryōshū zapamiętała imię na plakietce]]. Grzesznicy odtwarzają zdanie, które skłoniło ich do przyjęcia pracy.
+
+[[wakashu-klanu-kurokumo-ryoshu|Ryōshū z Kurokumo]] rozcina dym. [[nadchodzacy-dzien|Sinclair]] wzywa kolejną ofiarę.
+
 ## 2026-12-19 — Wiek bez techniki
 
 [[marile|Marile]] i [[wiek-bez-techniki|Heathcliff]] znajdują wspólny język. [[agent-porzadkowy-3-poziomu-w-corp-don-quixote|Don Quixote]] czeka na pociąg Warp. [[lodowa-golen|Rodion]] wie, kiedy mróz przestaje boleć.

@@ -3,8 +3,15 @@ typ: frakcja
 slug: klan-kurokumo
 tytul: Klan Kurokumo
 rodzaj: syndykat
-postacie: [hong-lu, gregor]
+postacie: [hong-lu, gregor, ryoshu]
 tagi: [canto-ii, lustrzane-swiaty]
+interpretacje:
+  - data: "2026-12-19 23:59"
+    fragment: "Zapiski Dantego"
+    zmiana: "Zastępca wprost wiąże pobłażliwość z talentem Ryōshū. To drugi przykład po Hong Lu."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Dante pisze „chyba”, bo wnioskuje z jednej rozmowy. Kashira toleruje bezczelność Hong Lu mimo jego niskiej rangi — więc albo jego wyjątek jest osobistym przywilejem, albo Klan toleruje więcej, niż mówi. Notatka nie rozstrzyga, czy „nie absolutna” znaczy „elastyczna”, czy tylko „nie wszędzie taka sama” ([[klan-kurokumo|Klan Kurokumo]]).
 utworzono: 2026-12-06
 ---
 
@@ -82,8 +89,8 @@ Dante rozpoznaje ludzi Klanu po czarnych strojach i długich mieczach. Kupcy z Z
 O konflikcie z [[rod-ostrza|Rodem Ostrza]] Dante dowiedział się od Grzeszników w Tożsamościach. Powodu sporu nie zdołał ustalić.
 }}
 
-{{model pewnosc=45 pytanie="Czy hierarchia Kurokumo jest naprawdę „nie absolutna”? "
-Dante pisze „chyba”, bo wnioskuje z jednej rozmowy. Kashira toleruje bezczelność Hong Lu mimo jego niskiej rangi — więc albo jego wyjątek jest osobistym przywilejem, albo Klan toleruje więcej, niż mówi. Notatka nie rozstrzyga, czy „nie absolutna” znaczy „elastyczna”, czy tylko „nie wszędzie taka sama” ([[klan-kurokumo|Klan Kurokumo]]).
+{{model pewnosc=70 pytanie="Czy hierarchia Kurokumo jest naprawdę „nie absolutna”? "
+Kashira znosi bezczelność [[wakashu-klanu-kurokumo-hong-lu|Hong Lu]], który umie obchodzić się z ludźmi. [[wakashu-klanu-kurokumo-ryoshu|Ryōshū]] może pozwolić sobie na zuchwałość wobec hosy, bo doskonale włada mieczem. Dwa różne talenty kupują podobną swobodę. Groźba utraty palców przypomina jednak, że o granicy tej swobody nadal decyduje przełożony.
 }}
 
 ## Wicedowódca

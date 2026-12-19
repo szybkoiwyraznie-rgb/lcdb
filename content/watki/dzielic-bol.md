@@ -5,7 +5,7 @@ tytul: Kto dzieli ból?
 rodzaj_watku: motyw
 stan: w-toku
 postacie: [dante, outis, sinclair, kromer, meursault, effie, dongrang, don-quixote, heathcliff, ran, yi-sang, gregor, samjo]
-sceny: [zasada-pierwsza, gwiazda-prawdy, oczyszczenie, odwaga, pozoga, filia-k-02, uraz-kromer, znany-bol, koniec-petli, najlepszy-pracownik, skad-bierze-sie-czas, dziura]
+sceny: [zasada-pierwsza, gwiazda-prawdy, oczyszczenie, odwaga, pozoga, filia-k-02, uraz-kromer, znany-bol, koniec-petli, najlepszy-pracownik, skad-bierze-sie-czas, dziura, propozycja-pracy]
 rozdzialy: [canto-i-nieprzynalezny, canto-iii-unikajacy, canto-iv-niezmienny]
 epizody: [brum-brum, etap-filia-d-02, gniazdo-k-corp, klient-i-galaz]
 pojecia: [cofanie-zegara, protezy, herezja]
@@ -52,4 +52,10 @@ Heathcliff najpierw wskazuje Don Quixote, dopiero później mówi, jak bardzo sa
 
 {{opracowanie
 [[dziura|Yi Sang]] nie czuje bólu. Gregor nie godzi się na to, by śmierć przyjaciela uznać za szczęśliwe zakończenie. Dante widzi całą koszulę i otwartą ranę naraz. Dopiero gdy pyta dalej, słyszy, że właśnie doskonałość przywracania życia odbiera Yi Sangowi nadzieję.
+}}
+
+## Ból bez głosu
+
+{{opracowanie
+[[propozycja-pracy|Dante przypomina sobie, że Yi Sang cierpi w ciszy]]. Brak bólu po przywróceniu do życia nie znaczy, że nigdy go nie czuje. Kierownik zastanawia się, czy ból wycieka przez otwór w piersi.
 }}

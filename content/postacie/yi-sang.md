@@ -217,6 +217,10 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 [[numer-seryjny|Rozpoznaje sposób numerowania ampułek]]. Dopiero teraz mówi Dongrangowi, że rozpoznał i jego, już przy hodowli kur. [[wypchana-chwila|Dongbaek przebija mu pierś]]. Yi Sang wspomina [[wieczor-romantechniki|Wieczór Romantechniki]], kiedy powiedział przyjaciołom o Lustrze. Tę chwilę wybiera jako najszczęśliwszą. Największą beznadzieję przyniósł mu [[dziura|powrót do życia]], najpierw w lesie, a teraz w gabinecie Kierownika filii.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Na wieść o plakietce z własnym imieniem milczy]]. Przywykł już do życia wypchanego okazu. Pragnienie, z którym przyszedł do firmy, nazywa mrzonką. Pytany, czemu mimo to wsiadł, wspomina obolałe stopy i ulewę.
+}}
+
 ## Relacje
 
 {{opracowanie

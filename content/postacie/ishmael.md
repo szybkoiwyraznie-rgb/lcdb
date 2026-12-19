@@ -323,6 +323,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[wiek-bez-techniki|Zauważa, że Heathcliff nigdy nie mówił o wykształceniu]]. Rozumie, skąd domysł Marile’a, ale odrzuca metody, o których obaj mówią.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Pyta o etykę podkupywania pracowników]]. Ryōshū wypomina jej lata na Wielkim Jeziorze i pyta, czy pływała jako Fikserka. Ishmael nie odpowiada. O własnym życzeniu mówi tylko tyle, że powtarzała je sobie co wieczór.
+}}
+
 ## Relacje
 
 {{opracowanie

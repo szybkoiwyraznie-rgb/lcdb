@@ -74,3 +74,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[pierwsza-klasa|Dongrang wskazuje sam szczyt budynku]]. Właśnie tam mieści się sala projekcyjna. Żeby utrudnić dostęp, można równie dobrze budować wysoko, jak głęboko pod ziemią. Dongrang ma już zgodę i liczy na skrócenie procedur w czasie kryzysu.
 }}
+
+## Stanowisko dla Yi Sanga
+
+{{opracowanie
+[[propozycja-pracy|Ryōshū zapamiętała plakietkę z imieniem Yi Sanga]]. Przy stanowiskach zmarłych zostały słodycze. To biurko wyróżniało się pustką.
+}}

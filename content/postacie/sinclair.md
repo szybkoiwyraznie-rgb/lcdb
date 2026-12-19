@@ -355,6 +355,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 [[pilne-wezwanie|Próbuje powiedzieć pracownikowi, co spotkało Shrenne]]. Outis przerywa mu, zanim zdoła dokończyć zdanie.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Zaczyna pytać o powód zatrudnienia Yi Sanga]], ale zaraz rozszerza pytanie na wszystkich. Czy każde z nich usłyszało tę samą propozycję?
+}}
+
 ## Relacje
 
 {{opracowanie

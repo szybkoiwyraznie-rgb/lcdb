@@ -98,3 +98,7 @@ Ishmael rozpoznaje zwyczaj opisany w przewodniku. Co roku, gdy w określonym mie
 {{opracowanie
 Sinclair myśli o ampułkach. Gregor pyta, czy zrobiono je z deszczu, Rodion pamięta nanoroboty. [[faust|Faust]] nie chce rozstrzygać sprawy na podstawie metafory. Odsyła Dantego do innego badacza, lepiej obeznanego z gwiazdami i obłokami. Yi Sang milczy.
 }}
+
+{{opracowanie
+[[propozycja-pracy|Heathcliff przypomni sobie tę opowieść]], słuchając, jak Grzesznicy kończą za siebie zdanie o warunkach zatrudnienia.
+}}

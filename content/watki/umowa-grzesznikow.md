@@ -4,11 +4,11 @@ slug: umowa-grzesznikow
 tytul: Umowa z tamtego dnia
 rodzaj_watku: tajemnica
 stan: otwarty
-postacie: [vergilius, don-quixote, dante, ishmael, faust, sinclair]
-sceny: [zasada-pierwsza, rachunek-za-awanture, umowa-z-tamtego-dnia, zadnego-klamstwa-nie-bylo, to-byl-moj-wybor, odwaga]
-rozdzialy: [canto-iii-unikajacy, prolog-selva-oscura, canto-i-nieprzynalezny]
-epizody: [gniazdo-k-corp, w-droge, poklad-autobusu, brum-brum]
-pojecia: [grzesznicy, kontrakt-z-dantem]
+postacie: [vergilius, don-quixote, dante, ishmael, faust, sinclair, yi-sang, ryoshu, outis, gregor, heathcliff]
+sceny: [zasada-pierwsza, rachunek-za-awanture, umowa-z-tamtego-dnia, zadnego-klamstwa-nie-bylo, to-byl-moj-wybor, odwaga, propozycja-pracy]
+rozdzialy: [canto-iii-unikajacy, prolog-selva-oscura, canto-i-nieprzynalezny, canto-iv-niezmienny]
+epizody: [gniazdo-k-corp, w-droge, poklad-autobusu, brum-brum, klient-i-galaz]
+pojecia: [grzesznicy, kontrakt-z-dantem, aspekt]
 tagi: [umowa, vergilius, don-quixote]
 frakcje: [limbus-company]
 interpretacje:
@@ -52,4 +52,10 @@ Gdy [[umowa-z-tamtego-dnia|Vergilius]] przypomina Don Quixote dzień przyjęcia 
 
 {{opracowanie
 Do słów „To był mój wybór” [[to-byl-moj-wybor|Sinclair]] dodaje pytanie, czy do wszystkiego się przyzwyczai. [[odwaga|W Calw]] sam zgłasza gotowość, by iść dalej mimo strachu. Teraz o wytrzymałość pyta już kogoś innego. Jak wiele zniesie Dante, jeśli przyjdzie mu raz za razem wskrzeszać Sinclaira?
+}}
+
+## Jedno zdanie, różne życzenia
+
+{{opracowanie
+[[propozycja-pracy|Sinclair zaczyna, Faust kończy]]. Firma dała im nadzieję, że spełni się coś, czego gorąco pragną. Nie pada gwarancja. Don Quixote milczy, a kiedy Ryōshū próbuje mówić dalej, Faust przywołuje regulamin. Nie wolno ujawniać szczegółów umowy o pracę.
 }}

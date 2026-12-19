@@ -358,6 +358,10 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[pierwsza-klasa|Woła do ludzi z K Corp.]], że dalej są jeszcze badacze. Trzecia klasa mija go bez odpowiedzi.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Zastanawia się, jak dokładnie firma ich prześwietliła]], skoro każdemu mogła zaoferować coś, czego tak pragnął.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -28,6 +28,10 @@ Szturm i Pacyfikacja prowadzą do próby obezwładnienia. Obok nich pojawiają s
 Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Dwa razy nadchodzą po dwóch. Najpierw ze Skamieniałym ochroniarzem, potem z Zaniepokojonym pracownikiem.
 }}
 
+{{opracowanie
+Po [[propozycja-pracy|rozmowie o umowie]] przy dwóch zaniepokojonych pracownikach pierwszej klasy i przejętym dronie drugiej odmiany stają dwaj ochroniarze, jeden przerażony, drugi skamieniały. Wspiera ich pięcioro ludzi Sojuszu.
+}}
+
 ## Nazwa
 
 {{opracowanie

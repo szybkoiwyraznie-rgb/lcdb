@@ -221,8 +221,9 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 32, 'trzydzieści dwie Tożsamości z podstawy');
+  assert.equal(standard.length, 33, 'trzydzieści trzy Tożsamości z podstawy');
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
+  assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
@@ -420,7 +421,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 21, 'dwanaście podstawowych i dziewięć wyłącznych E.G.O');
+  assert.equal(ega.length, 22, 'dwanaście podstawowych i dziesięć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -494,6 +495,7 @@ test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybo
   }
   assert.match(widok('#/ego?grzesznik=ryoshu&typ_ego=ZAYIN'), /#\/ego\/soda/);
   assert.match(widok('#/ego?grzesznik=ishmael&typ_ego=Teth'), /#\/ego\/rozowe-pozadanie/);
+  assert.match(widok('#/ego?grzesznik=sinclair&typ_ego=Teth'), /#\/ego\/nadchodzacy-dzien/);
   assert.match(widok('#/ego?grzesznik=hong-lu&typ_ego=Teth'), /#\/ego\/soda-hong-lu/);
   const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
   assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);

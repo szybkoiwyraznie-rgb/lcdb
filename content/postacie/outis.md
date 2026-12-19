@@ -250,6 +250,10 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[wiek-bez-techniki|Pyta Marile’a o przywódcę Sojuszu]]. W odpowiedzi słyszy pytanie, dlaczego Grzesznicy wciąż żyją.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Dopowiada część wspólnego zdania]]. To, czego pragnęła, uważała za niemożliwe.
+}}
+
 ## Relacje
 
 {{opracowanie

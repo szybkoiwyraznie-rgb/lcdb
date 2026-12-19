@@ -297,6 +297,10 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 [[wiek-bez-techniki|Przypomina wycieczki bogaczy do Zaułków]]. Nędza oglądana z perspektywą rychłego powrotu tylko podnosiła wartość wygód. Kiedy Marile nazywa ją gadatliwą, odpowiada, że ciekawi ją różnica poglądów.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Potwierdza brzmienie obietnicy]]. Gdy Ryōshū próbuje powiedzieć więcej, Faust przypomina zakaz ujawniania szczegółów umowy. Na zarzut, że stawia się ponad innymi, odpowiada po chwili poleceniem dalszego marszu.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -200,3 +200,9 @@ Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust m�
 {{opracowanie
 [[sprytny-zloczynca|Ishmael]] słyszy o Tłumieniu Gałęzi i zaczyna szukać jej bliżej, niż można by sądzić po zniknięciu Dongbaek. Gregor uważa, że obie są w pobliżu. Tym razem tropem jest zachowanie przeciwników, nie odczucie Dantego.
 }}
+
+## Obietnica firmy
+
+{{opracowanie
+[[propozycja-pracy|Heathcliff porównuje ofertę pracy do bajki o spełnianiu życzeń]]. Faust potwierdza, że spełnienie jest możliwe. Nie mówi, czy ma je przynieść sama Gałąź.
+}}

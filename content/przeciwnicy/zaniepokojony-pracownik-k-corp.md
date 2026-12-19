@@ -40,6 +40,10 @@ Po [[chwalebna-przeszlosc|recytacji Meursaulta]] trzykrotnie przy dwóch pracown
 Po [[wiek-bez-techniki|starciu z Marile’em]] przy dwóch zastraszonych i dwóch zaniepokojonych pracownikach pierwszej klasy znów pojawia się przejęty dron drugiej odmiany.
 }}
 
+{{opracowanie
+Po [[propozycja-pracy|rozmowie o umowie]] przy dwóch zaniepokojonych pracownikach pierwszej klasy i przejętym dronie drugiej odmiany stają dwaj ochroniarze, jeden przerażony, drugi skamieniały. Wspiera ich pięcioro ludzi Sojuszu.
+}}
+
 ## Nazwa
 
 {{opracowanie

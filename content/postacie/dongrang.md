@@ -80,6 +80,10 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 [[wiek-bez-techniki|Dziwi go, że Samjo starał się też o pracę w B Corp.]] Nad ciałami badaczy przypomina Marile’owi, że nie mieli jak się bronić.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Ryōshū widziała imię Yi Sanga na pustym biurku]]. Dante podejrzewa, że dyrektor szykował przyjacielowi posadę. Sam Dongrang nie składa przy nich takiej oferty.
+}}
+
 ## Relacje
 
 {{opracowanie

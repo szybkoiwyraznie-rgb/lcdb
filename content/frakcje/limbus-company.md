@@ -146,3 +146,9 @@ W drodze przez Gniazdo K Corp. [[pierwszy-znalazca|Vergilius]] mówi, że z prop
 {{opracowanie
 [[niewygodne-pytania|Vergilius]] liczy na to, że Faust razem z innymi działami wyjaśni zachowanie Anomalii. Nie wymienia żadnego działu z nazwy. Dante zastanawia się, skąd Faust weźmie na to czas.
 }}
+
+## Warunek przyjęcia
+
+{{opracowanie
+[[propozycja-pracy|Grzesznicy rozpoznają tę samą obietnicę]]. Każde słyszało w niej własne pragnienie. Gregor pyta, ile firma musiała o nich wiedzieć. Faust zna też granicę rozmowy. Szczegóły umowy mają pozostać tajemnicą.
+}}

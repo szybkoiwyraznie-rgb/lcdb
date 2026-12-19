@@ -104,3 +104,7 @@ Tym razem Yi Sang opowiada o [[kolo-dziewieciu|Kole Dziewięciu]]. Należał do 
 {{opracowanie
 Zapytany o szczęście wybiera [[wieczor-romantechniki|Wieczór Romantechniki]]. O rozpaczy mówi dwa razy. W [[ciemny-las|lesie]] zrozumiał, że życie, które uznał za skończone, wróciło. Teraz pojmuje, że będzie wracało doskonale. Dante wciąż widzi w jego piersi otwartą dziurę.
 }}
+
+{{opracowanie
+[[propozycja-pracy|Dante przypomni sobie tę ranę]], gdy uświadomi sobie, jak łatwo przeoczyć ból milczącego Yi Sanga.
+}}

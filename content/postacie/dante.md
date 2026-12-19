@@ -365,6 +365,10 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[pierwsza-klasa|Udaje, że nie widzi spojrzenia]] utkwionego od dołu w zegarze. W korytarzu dostrzega ludzi, którzy budzą w nim inny rodzaj grozy niż dotychczasowi pracownicy.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Wspomina warunek przyjęcia pracy]]. Gdy usłyszał o Aspekcie, pokiwał głową jak urzeczony. Teraz ma wrażenie, że z góry znali jego odpowiedź. U Yi Sanga najtrudniej mu rozpoznać ból. Nie ostrzega go żaden krzyk.
+}}
+
 ## Relacje
 
 {{opracowanie

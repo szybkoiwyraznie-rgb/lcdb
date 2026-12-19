@@ -119,6 +119,10 @@ Vergilius stawia warunek: „Jeśli chce pan odzyskać pamięć i głowę, będz
 [[faust|Faust]] opracowała silnik [[mephistopheles|Mephistophelesa]]. Pojazd należy do [[limbus-company|Limbus Company]]. Kiedy Faust nazywa swoje dzieło, daje silnikowi i autobusowi to samo imię. Nie mówi, które pozostałe części również zaprojektowała.
 }}
 
+{{opracowanie
+„Odmowy nie było w planie”. [[propozycja-pracy|Dante wróci myślami do własnego skinienia głową]]. Zapamiętał pewność rozmówców, jakby oboje wiedzieli, że nie potrafi im odmówić.
+}}
+
 ## Nawiązania literackie i kulturowe
 
 {{model

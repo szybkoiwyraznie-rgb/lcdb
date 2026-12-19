@@ -28,6 +28,10 @@ Aktywacja pocisków HP i Osłona pozwalają mu przetrwać pod ostrzałem.
 Po [[chce-zyc|przejęciu pomocnika]] w [[laboratorium-k-corp|laboratorium K Corp.]] dochodzi do walki. Jeden towarzyszy dwóm Przerażonym ochroniarzom.
 }}
 
+{{opracowanie
+Po [[propozycja-pracy|rozmowie o umowie]] przy dwóch zaniepokojonych pracownikach pierwszej klasy i przejętym dronie drugiej odmiany stają dwaj ochroniarze, jeden przerażony, drugi skamieniały. Wspiera ich pięcioro ludzi Sojuszu.
+}}
+
 ## Nazwa
 
 {{opracowanie

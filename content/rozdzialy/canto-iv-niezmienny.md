@@ -76,3 +76,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[wiek-bez-techniki|Marile przywołuje swoich bezbronnych towarzyszy]], kiedy Dongrang mówi o bezbronnych badaczach. Heathcliff rozumie jego gniew, Ishmael odrzuca metody.
 }}
+
+{{opracowanie
+[[propozycja-pracy|Ryōshū pyta o zerwaną przyjaźń]]. Na pustym biurku widziała imię Yi Sanga. Kiedy pytania schodzą na powody przyjęcia pracy w Limbus Company, Faust ucina rozmowę.
+}}

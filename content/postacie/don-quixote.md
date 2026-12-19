@@ -249,6 +249,10 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[pierwsza-klasa|Pierwszą klasę bierze za odpowiednik Fikserów pierwszego stopnia]]. Kiedy Samjo wyprowadza ją z błędu, tym goręcej broni godności ratowników.
 }}
 
+{{opracowanie
+[[propozycja-pracy|Milczy, kiedy pozostali odtwarzają obietnicę firmy]]. Nie zdradza, czego sama chciała w dniu przyjęcia do pracy.
+}}
+
 ## Relacje
 
 {{opracowanie

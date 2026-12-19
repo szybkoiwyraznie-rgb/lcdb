@@ -44,6 +44,10 @@ W dwóch starciach po [[pierwsza-klasa|powrocie dyrektora]] po dwóch nosicieli 
 W [[wiek-bez-techniki|starciu z Sojuszem]] trzech ludzi nosi Chlupot, dwóch Czerwony Arkusz. Na pomoc przychodzą kolejny z Chlupotem i dwaj z Arkuszem. Cała ósemka używa drugich odmian. Osobno dołącza [[marile|Marile]] z własnym Arkuszem.
 }}
 
+{{opracowanie
+Po [[propozycja-pracy|rozmowie o zatrudnieniu]] trzej nosiciele Chlupotu i dwaj Czerwonego Arkusza walczą razem. W następnym starciu taka sama piątka przychodzi jako wsparcie. W obu grupach wszyscy noszą drugie odmiany sprzętu.
+}}
+
 ## Nazwa
 
 {{opracowanie
