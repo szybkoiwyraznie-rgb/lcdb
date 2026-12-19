@@ -1,3 +1,7 @@
+## 2026-12-19 — Wiek bez techniki
+
+[[marile|Marile]] i [[wiek-bez-techniki|Heathcliff]] znajdują wspólny język. [[agent-porzadkowy-3-poziomu-w-corp-don-quixote|Don Quixote]] czeka na pociąg Warp. [[lodowa-golen|Rodion]] wie, kiedy mróz przestaje boleć.
+
 ## 2026-12-18 — Pierwsza klasa
 
 [[pierwsza-klasa|Gregor woła o pomoc dla badaczy]]. Ludzie trzeciej klasy idą wyżej. Dongrang wskazuje salę projekcyjną.

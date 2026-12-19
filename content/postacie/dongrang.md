@@ -76,6 +76,10 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 [[pierwsza-klasa|Wraca ze zgodą]]. Kiedy Heathcliff po raz drugi pyta, na co ją dostał, wskazuje prawdopodobny cel Dongbaek. Salę projekcyjną ukryto wysoko zamiast głęboko.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Dziwi go, że Samjo starał się też o pracę w B Corp.]] Nad ciałami badaczy przypomina Marile’owi, że nie mieli jak się bronić.
+}}
+
 ## Relacje
 
 {{opracowanie

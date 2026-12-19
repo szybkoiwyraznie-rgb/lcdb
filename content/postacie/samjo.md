@@ -76,6 +76,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[pierwsza-klasa|Za skrócenie procedur]] zapłaci trzema i pół dnia nadgodzin przy raporcie. Przypomina dyrektorowi, że wejścia gości nawet nie zgłoszono.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Rozpoznaje Marile’a]] z rozmowy w [[b-corp|B Corp.]]. Zapewnia Dongranga, że wolał K Corp., ale za mało wierzył we własne zdolności, by poprzestać na jednym podaniu. Widok ciał odbiera mu resztę swobody. Zasłania usta i wybiega.
+}}
+
 ## Relacje
 
 {{opracowanie

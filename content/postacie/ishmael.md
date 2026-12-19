@@ -319,6 +319,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[chwalebna-przeszlosc|Słucha marzeń Shrenne o świecie bez cierpienia za cenę postępu]]. Na własne oczy widziała, jak ludzie Sojuszu zabijają badaczy.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Zauważa, że Heathcliff nigdy nie mówił o wykształceniu]]. Rozumie, skąd domysł Marile’a, ale odrzuca metody, o których obaj mówią.
+}}
+
 ## Relacje
 
 {{opracowanie

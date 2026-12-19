@@ -221,7 +221,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 31, 'trzydzieści jeden Tożsamości z podstawy');
+  assert.equal(standard.length, 32, 'trzydzieści dwie Tożsamości z podstawy');
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
@@ -233,7 +233,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
   assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
     'agent-porzadkowy-2-poziomu-w-corp-faust', 'agent-porzadkowy-2-poziomu-w-corp-hong-lu',
-  ], 'dwie odrębne Tożsamości o tym samym tytule w W Corp.');
+    'agent-porzadkowy-3-poziomu-w-corp-don-quixote',
+  ], 'trzy odrębne Tożsamości o tym samym tytule w W Corp.');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-dieci&przypisanie=Standard'),
     ['poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang'], 'Yi Sang z Dieci należy do podstawy, nie do wydarzenia');
 
@@ -419,7 +420,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 20, 'dwanaście podstawowych i osiem wyłącznych E.G.O');
+  assert.equal(ega.length, 21, 'dwanaście podstawowych i dziewięć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

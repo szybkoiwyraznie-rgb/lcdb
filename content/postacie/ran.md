@@ -38,3 +38,7 @@ Dawna badaczka [[k-corp|K Corp.]], wyróżniona tytułem Najlepszego Pracownika.
 {{opracowanie
 [[chwalebna-przeszlosc|Wiadomość z poczty Shrenne]] przywołuje dzień poznania adresatki w pracy. Pasuje to do wspomnień o opiece Ran. Meursault nie podaje imienia ani nie mówi, czy wiadomość wysłano.
 }}
+
+{{opracowanie
+[[wiek-bez-techniki|Marile potwierdza wspólny plan Ran i Shrenne]]. Bomba była środkiem do celu. Nie mówi, kto ją zdetonował.
+}}

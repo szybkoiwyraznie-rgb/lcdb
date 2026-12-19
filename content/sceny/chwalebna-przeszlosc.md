@@ -88,3 +88,7 @@ Najbardziej chciałaby wrócić do dnia, w którym poznała adresatkę. W imię 
 {{opracowanie
 [[ishmael|Ishmael]] widziała, jak Sojusz morduje badaczy. Shrenne tego nie zobaczyła. [[rodion|Rodion]] zastanawia się, czy łatwiej było jej umrzeć z wiarą, że położy kres przemocy.
 }}
+
+{{opracowanie
+[[wiek-bez-techniki|Marile opowie, z czego już zrezygnowali]]. Wymieni pociągi Warp i mięso z Miasta. Nie obieca, że po wyrzeczeniu się techniki ludzie będą dla siebie lepsi.
+}}

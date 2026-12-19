@@ -292,6 +292,10 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[pierwsza-klasa|Dwukrotnie pyta, na co Dongrang dostał zgodę]]. Zamiast słuchać o procedurach, chce wreszcie wiedzieć, dokąd idą.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Rozumie złość Marile’a]]. Sam miewa ochotę wszystko roztrzaskać, kiedy dopiero po solidnym pobiciu ludzie znajdują dla niego choć trochę współczucia. Marile gotów byłby przyjąć go do Sojuszu bez względu na wykształcenie.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -6,8 +6,8 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32", "4-34", "4-36", "4-37", "4-39", "4-40", "4-42"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc, sprytny-zloczynca, pilne-wezwanie, chwalebna-przeszlosc, pierwsza-klasa]
+etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32", "4-34", "4-36", "4-37", "4-39", "4-40", "4-42", "4-44"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc, sprytny-zloczynca, pilne-wezwanie, chwalebna-przeszlosc, pierwsza-klasa, wiek-bez-techniki]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran, dongbaek]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz, kolo-dziewieciu, stowarzyszenie-shi]
@@ -95,6 +95,10 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[pierwsza-klasa|Dongrang wraca z Samjo]]. Podejrzewa, że Dongbaek ruszyła do sali projekcyjnej na szczycie laboratorium. Ma już zgodę, a resztą formalności zajmie się Samjo.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Marile stoi wśród ciał badaczy]]. Zamiast wskazać drogę do przywódcy, pyta, kim są ludzie, których Ran i Shrenne nie uwzględniły w swoich rachubach. Najbliżej porozumienia jest z Heathcliffem.
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
@@ -155,4 +159,12 @@ W trzech kolejnych starciach po [[chwalebna-przeszlosc|powrocie Meursaulta]] wal
 
 {{opracowanie
 Po [[pierwsza-klasa|powrocie Dongranga]] dwukrotnie walczą dwaj zastraszeni pracownicy pierwszej klasy. Najpierw towarzyszą im jeden zaniepokojony pracownik i przejęty dron drugiej odmiany, potem dwaj zaniepokojeni bez drona. Za każdym razem na pomoc przychodzi dwóch nosicieli Chlupotu i dwóch Czerwonego Arkusza, wszyscy z drugą odmianą sprzętu.
+}}
+
+{{opracowanie
+W [[wiek-bez-techniki|starciu z Sojuszem]] trzech ludzi nosi Chlupot, dwóch Czerwony Arkusz. Na pomoc przychodzą kolejny z Chlupotem i dwaj z Arkuszem. Cała ósemka używa drugich odmian. Osobno dołącza [[marile|Marile]] z własnym Arkuszem.
+}}
+
+{{opracowanie
+Po [[wiek-bez-techniki|starciu z Marile’em]] przy dwóch zastraszonych i dwóch zaniepokojonych pracownikach pierwszej klasy znów pojawia się przejęty dron drugiej odmiany.
 }}

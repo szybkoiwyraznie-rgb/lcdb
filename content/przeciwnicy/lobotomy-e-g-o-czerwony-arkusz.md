@@ -40,6 +40,10 @@ W [[pilne-wezwanie|kolejnym starciu]] przy jednym nosicielu znanej odmiany pojaw
 W dwóch starciach po [[pierwsza-klasa|powrocie dyrektora]] po dwóch nosicieli drugiej odmiany przychodzi jako wsparcie przeciw Grzesznikom. Najpierw walczą przy trójce pracowników i dronie, potem przy czwórce ludzi.
 }}
 
+{{opracowanie
+W [[wiek-bez-techniki|starciu z Sojuszem]] trzech ludzi nosi Chlupot, dwóch Czerwony Arkusz. Na pomoc przychodzą kolejny z Chlupotem i dwaj z Arkuszem. Cała ósemka używa drugich odmian. Osobno dołącza [[marile|Marile]] z własnym Arkuszem.
+}}
+
 ## Nazwa
 
 {{opracowanie

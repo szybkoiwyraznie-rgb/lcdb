@@ -72,3 +72,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 {{opracowanie
 [[pierwsza-klasa|Na wyższe piętro idą pracownicy ekscyzji]]. Na samym szczycie mieści się sala projekcyjna, do której zdaniem Dongranga zmierza Dongbaek.
 }}
+
+{{opracowanie
+[[wiek-bez-techniki|Marile przywołuje swoich bezbronnych towarzyszy]], kiedy Dongrang mówi o bezbronnych badaczach. Heathcliff rozumie jego gniew, Ishmael odrzuca metody.
+}}

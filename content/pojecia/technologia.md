@@ -37,3 +37,9 @@ W niektórych [[miasto-i-gniazda|Gniazdach]] Piórom bez odpowiednich kwalifikac
 {{opracowanie
 [[chwalebna-przeszlosc|Shrenne stawia cenę postępu ponad wygodą]]. Woli świat, w którym ludzie pocieszą człowieka po utracie ręki, od takiego, w którym za możliwość jej odzyskania ktoś musi cierpieć.
 }}
+
+## Wycieczka i powrót
+
+{{opracowanie
+[[wiek-bez-techniki|Faust wątpi, czy ktokolwiek zniósłby powrót do wieku bez techniki]]. Bogacze odwiedzali Zaułki, żeby po powrocie cieszyć się własnym dostatkiem. Marile uważa, że poznanie ceny wygód zmienia wszystko.
+}}

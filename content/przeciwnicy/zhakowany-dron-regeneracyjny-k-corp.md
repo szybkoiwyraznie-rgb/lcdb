@@ -40,6 +40,10 @@ Po [[chwalebna-przeszlosc|recytacji Meursaulta]] trzykrotnie przy dwóch pracown
 [[pierwsza-klasa|Po powrocie Samjo]] druga odmiana towarzyszy dwóm zastraszonym i jednemu zaniepokojonemu pracownikowi. Następna grupa walczy już bez drona.
 }}
 
+{{opracowanie
+Po [[wiek-bez-techniki|starciu z Marile’em]] przy dwóch zastraszonych i dwóch zaniepokojonych pracownikach pierwszej klasy znów pojawia się przejęty dron drugiej odmiany.
+}}
+
 ## Nazwa
 
 {{opracowanie

@@ -7,7 +7,7 @@ numer_sceny: "4-10"
 kolejnosc: 139
 streszczenie: "Po wybuchach na piętrze badaczy Grzesznicy rozpoznają ochronę z punktu kontrolnego. Tym razem stoją po tej samej stronie przeciw maszynom Sojuszu Wyzwolenia Techniki."
 zapis: rozgrywka/zapisy/2026-12-15-236-canto-iv-niezmienny-etap-4-10.md
-postacie: [dante, samjo, gregor, dongrang, outis, sinclair, heathcliff, faust, rodion, don-quixote, ishmael, meursault, hong-lu]
+postacie: [dante, samjo, gregor, dongrang, outis, sinclair, heathcliff, faust, rodion, don-quixote, ishmael, meursault, hong-lu, marile]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
@@ -136,4 +136,8 @@ Hong Lu pyta o przyszłość, ale [[dwie-smazalnie|przed smażalnią]] to Samjo 
 
 {{opracowanie
 Intruzów oburza określenie „terroryści”, choć jednemu z nich przypada ono do gustu. Przedstawiają się jako [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. Wyśmiewają domysł Sinclaira, że chodzi o ratowanie zwierząt. Dopiero Faust znajduje z nimi wspólny język. Gdy słyszy o trudnościach ze zdobyciem części, odruchowo podpowiada rozwiązanie. Gregor widzi w tym pomoc wrogom. Faust powołuje się na przekonania badaczy ważniejsze od śmierci.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Przy ponownym spotkaniu]] Samjo rozpozna w jednym z napastników [[marile|Marile’a]]. Towarzyszył Ran. Nie wiadomo, które słowa w sporze o nazwę padły z jego ust.
 }}

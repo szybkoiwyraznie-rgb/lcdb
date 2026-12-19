@@ -3,7 +3,7 @@ typ: frakcja
 slug: sojusz-wyzwolenia-techniki
 tytul: Sojusz Wyzwolenia Techniki
 rodzaj: ugrupowanie
-postacie: [dongbaek, ran, shrenne, ishmael, rodion, sinclair]
+postacie: [dongbaek, ran, shrenne, ishmael, rodion, sinclair, marile]
 epizody: [klient-i-galaz]
 pojecia: [ego, tozsamosci, osobliwosc]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
@@ -80,4 +80,10 @@ W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-
 
 {{opracowanie
 [[chwalebna-przeszlosc|Shrenne wyobraża sobie powrót do świata bez techniki]]. Wierzy, że ludzie nauczą się żyć z kalectwem bliskich. Ishmael zestawia tę nadzieję z rzezią badaczy. Rodion mówi o wierze Shrenne, nie o obietnicy pozostałych członków.
+}}
+
+## Czego się wyrzekli
+
+{{opracowanie
+[[wiek-bez-techniki|Według Marile’a]] nikt z Sojuszu nie jeździ pociągami [[w-corp|Warp]] ani nie jada już mięsa z Miasta. O przemocy K Corp. mówi równie konkretnie. Pałkami miażdżono ludzi, którzy nawet nie podnieśli pięści. Nie odpowiada jednak Outis, gdzie jest przywódca.
 }}

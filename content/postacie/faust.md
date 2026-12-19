@@ -293,6 +293,10 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 [[sprytny-zloczynca|Rozróżnia sprzęt Lobotomy Corporation i mniej oczyszczone E.G.O Grzeszników]]. Przypuszcza, że badacze Sojuszu mogli wykorzystać Tłumienie Gałęzi do ćwiczeń w powstrzymywaniu Korozji.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Przypomina wycieczki bogaczy do Zaułków]]. Nędza oglądana z perspektywą rychłego powrotu tylko podnosiła wartość wygód. Kiedy Marile nazywa ją gadatliwą, odpowiada, że ciekawi ją różnica poglądów.
+}}
+
 ## Relacje
 
 {{opracowanie

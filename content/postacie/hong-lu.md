@@ -170,6 +170,10 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 [[pierwsza-klasa|Zastanawia się, czemu sala projekcyjna]] wymaga tak ścisłej ochrony.
 }}
 
+{{opracowanie
+[[wiek-bez-techniki|Przeciwstawia pewności Marile’a przykład starszych ze swojej rodziny]]. Przypisuje im większą wiedzę niż sobie, a przecież chętnie korzystali z tego, czego wyrzekł się Sojusz.
+}}
+
 ## Relacje
 
 {{opracowanie

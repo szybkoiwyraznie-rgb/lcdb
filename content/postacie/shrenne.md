@@ -64,3 +64,7 @@ Kieruje zespołem w dziale sąsiadującym z [[dzial-ulepszania-zasobow-zywnosci|
 {{opracowanie
 [[chwalebna-przeszlosc|Za najjaśniejszą chwilę życia]] uważa pierwsze spotkanie z adresatką listu. Wspólna przyszłość ma przypominać jeszcze dawniejszą przeszłość. Bez obfitości jedzenia, ale i bez obcinania kurczakom skrzydeł.
 }}
+
+{{opracowanie
+[[wiek-bez-techniki|Marile wymienia Shrenne i Ran jako autorki planu]]. Wciąż nie rozumie, jak Grzesznicy przeżyli.
+}}

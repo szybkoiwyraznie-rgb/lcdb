@@ -76,3 +76,7 @@ Po wybuchu Dongrang opisuje tego, kto go odepchnął, jako małomównego człowi
 {{opracowanie
 Najpierw Dante próbuje spojrzeć na [[cofanie-zegara|zegar]] z góry, pomijając siebie. W takim rachunku ceną jest tylko jego ból. Po chwili sam przerywa ten tok myśli. „I skąd bierze się cały ten czas?” Zanim zdąży sobie odpowiedzieć, ranny Heathcliff wskazuje na Don Quixote. Dopiero po ponagleniu Kierownika mówi, jak bardzo boli jego samego. Dante się zgadza.
 }}
+
+{{opracowanie
+[[wiek-bez-techniki|Marile powie Heathcliffowi]], że bomba nie miała zabić wszystkich. Nie wyjaśni, co dokładnie zamierzały osiągnąć Ran i Shrenne.
+}}
