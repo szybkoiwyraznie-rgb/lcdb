@@ -57,5 +57,5 @@ W [[za-chrupiacym-zapachem|ósmym sektorze]] najpierw pojawiają się odmiany dr
 ## Nazwa
 
 {{opracowanie
-Samo stado nazywa się rosołkami — [[heathcliff|Heathcliff]] powtarza po ataku: „te rosołki dalej mi mieszają w łbie”, a [[sinclair|Sinclair]] dopytuje, czy to one same tak o sobie mówią. Drugi człon nazwy, Bongi, to imię [[maskotka-bongi|pluszowej maskotki]], którą zrobił [[wlasciciel-baru-u-eunbong|właściciel Baru u Eunbong]]: „To jedyna taka pluszowa maskotka, Bongi”.
+To [[zaginiony-przepis|Heathcliff po ataku]] skarży się, że rosołki nadal mieszają mu w głowie. Sinclair dopiero wtedy pyta, czy tak się nazywają. Bongi to także imię, które właściciel Baru u Eunbong nadał [[maskotka-bongi|pluszowej maskotce]] podarowanej Grzesznikom.
 }}

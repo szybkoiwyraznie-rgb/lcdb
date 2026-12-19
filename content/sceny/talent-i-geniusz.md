@@ -14,6 +14,13 @@ frakcje: [lcb, limbus-company, k-corp]
 watki: [utracona-pamiec-dantego, kamery-w-gniezdzie]
 pojecia: [anomalie]
 sekcje_analizy: ["Talent i geniusz → Talent i geniusz"]
+interpretacje:
+  - data: "2026-12-17 00:25"
+    fragment: "Analiza"
+    zmiana: "Wspomnienie budowy Lustra dopowiada, co Yi Sang nazywał lotem."
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      Nie mówi, że nigdy nie miał skrzydeł. Mówi, że przestał nimi trzepotać. W aktach był badaczem, a jeszcze w autobusie umiał objaśnić [[spalarka-i-szyld|spalarkę pojęć]]. Mógł utracić chęć tworzenia, choć nadal rozumie cudze wynalazki.
 utworzono: 2026-12-12
 ---
 
@@ -54,8 +61,8 @@ Dziwne, ale niektórzy Grzesznicy stają mi się tym bardziej obcy, im dłużej 
 Dante próbuje z kolei zrozumieć, po co ktoś tak utalentowany znosi tę pracę. Faust poprawia jedno słowo. Talent przyznaje [[yi-sang|Yi Sangowi]], dla siebie rezerwuje geniusz. Yi Sang odrzuca komplement równie stanowczo, lecz z zupełnie innego powodu.
 }}
 
-{{model pewnosc=80 pytanie="Czy Yi Sang odrzuca pochwałę, bo nie korzysta już ze swojego talentu?"
-Nie mówi, że nigdy nie miał skrzydeł. Mówi, że przestał nimi trzepotać. W aktach był badaczem, a jeszcze w autobusie umiał objaśnić [[spalarka-i-szyld|spalarkę pojęć]]. Mógł utracić chęć tworzenia, choć nadal rozumie cudze wynalazki.
+{{model pewnosc=75 pytanie="Czy Yi Sang odrzuca pochwałę, bo nie korzysta już ze swojego talentu?"
+[[wieczor-romantechniki|Budowę Lustra]] wspomina jak szybowanie, choć nie jest pewien, czy miał wtedy skrzydła. Pytany o szczęście wybiera pokaz wynalazku, nie uznanie dla własnego talentu. Mógł stracić chęć tworzenia. Równie dobrze może mu brakować ludzi, którym chciało się coś pokazać.
 }}
 
 ## Nawiązania literackie i kulturowe

@@ -333,7 +333,48 @@ Rozpoznaje Anomalię, którą widywał w Lochach Lustra. Nigdy z nią nie walczy
 Wspomina wiele śmierci i wskrzeszeń, gdy Faust ogłasza [[koniec-petli|koniec walki]]. Zaskakuje go szczerość [[niewygodne-pytania|Vergiliusa]]. Dopiero brak Siegfrieda podsuwa mu myśl, że komuś mogło zależeć na dyskrecji.
 }}
 
+{{opracowanie
+Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [[wiek-czlowieka|W filii]] Kierownik wciąż próbuje zadawać pytania. Kiedy dyrektor wreszcie prosi o ciszę, Dante życzy sobie, żeby sam dał przykład.
+}}
+
+{{opracowanie
+[[skad-bierze-sie-czas|Po wybuchu]] próbuje spojrzeć na własną zdolność oczami Dongranga. Musiałby przy tym pominąć siebie. Po raz pierwszy w tej rozmowie kwestionuje, czy ceną jest tylko jego ból. Pyta, skąd bierze się czas.
+}}
+
+{{opracowanie
+[[zdrajca|W filii]] w milczeniu czeka na wnioski Outis. Słowo „zdrajca” w ustach Meursaulta brzmi dla niego obco.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|Walka z Fikserami]] budzi w nim obawę o więź z własnymi ludźmi. Jeszcze przed chwilą równie swobodnie rozmawiali z Niko.
+}}
+
+{{opracowanie
+[[czerwona-linia|Dongrang pyta o zaufanie]]. Dante odwraca pytanie: na ile Grzesznicy ufają jemu? [[dziura|Przy Yi Sangu]] nie poprzestaje już na pierwszym zapewnieniu, że wszystko w porządku. Zegar przywrócił nawet ubranie. Kierownikowi wciąż wydaje się, że widzi otwartą ranę.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Liczy na list, który nigdy nie trafił do adresatki]]. Shrenne pisała do Ran. Może w niewysłanej wiadomości zachował się ślad celu Sojuszu. O pomoc prosi Meursaulta.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Próbuje skrócić recytację Meursaulta]]. Kiedy słyszy, dlaczego Grzesznik zapamiętał nawet znaki na końcu wiadomości, chwali go za pracę.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Udaje, że nie widzi spojrzenia]] utkwionego od dołu w zegarze. W korytarzu dostrzega ludzi, którzy budzą w nim inny rodzaj grozy niż dotychczasowi pracownicy.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Wspomina warunek przyjęcia pracy]]. Gdy usłyszał o Aspekcie, pokiwał głową jak urzeczony. Teraz ma wrażenie, że z góry znali jego odpowiedź. U Yi Sanga najtrudniej mu rozpoznać ból. Nie ostrzega go żaden krzyk.
+}}
+
 ## Relacje
+
+{{opracowanie
+**[[yi-sang|Yi Sang]].** Po spotkaniu z Gubo wystarczyło mu zapewnienie, że wszystko w porządku. [[dziura|Po spotkaniu z Dongbaek]] pyta dalej. Chce poznać choć jedną chwilę szczęścia albo największego cierpienia. Dowiaduje się, że sam był przy Yi Sangu w obu chwilach, które tamten zapamiętał jako najbardziej beznadziejne.
+}}
+
 
 {{opracowanie
 **[[outis|Outis]].** Kiedy kręci głową, [[zasada-pierwsza|Outis bierze to za odmowę]] i staje między nim a przewodnikiem. Dante powstrzymuje ją ruchem ręki i zgadza się cofnąć zegar. W [[znany-bol|Gnieździe]] już wie, ile bólu może go kosztować każda śmierć. Wysłuchuje jej ostrzeżenia i mimo to decyduje się walczyć.

@@ -81,3 +81,9 @@ Zdanie „nie umrzecie” łączy się z tym, co Dante zapisał wcześniej: tylk
 {{opracowanie
 [[zastepca-kierownika-lccb-rodion|Rodion z LCCB]] wie, że sama chęć podróży nie wystarczy. W jej świecie Grzesznicy muszą rezonować z Zegarowym Łbem. Dante we własnych zapiskach zastanawia się nad rezonansem ze [[zlote-galezie|Złotymi Gałęziami]]. W obu wypadkach mowa o Grzesznikach, lecz za każdym razem o innej więzi.
 }}
+
+## Powód, by wsiąść
+
+{{opracowanie
+[[propozycja-pracy|Yi Sang, Ishmael i Outis podejmują zdanie Sinclaira]]. Każde z nich mówi o czymś innym, a jednak Faust może dokończyć za wszystkich. To, czego pragną, może się spełnić.
+}}

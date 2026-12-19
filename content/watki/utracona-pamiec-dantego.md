@@ -5,13 +5,19 @@ tytul: Utracona pamięć Dantego
 rodzaj_watku: egzystencjalny
 stan: otwarty
 postacie: [dante, faust, vergilius, rodion]
-sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie, zapiski-dantego, punkt-startu, talent-i-geniusz, inwazja-siegfrieda]
+sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie, zapiski-dantego, punkt-startu, talent-i-geniusz, inwazja-siegfrieda, propozycja-pracy]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, minis-i, canto-iv-niezmienny]
 epizody: [pantera-lew-i-wilk, prezentacja, poklad-autobusu, etap-yuri, nocny-postoj, klient-i-galaz]
 pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lcb-pda]
 konteksty: [boska-komedia]
 tagi: [pamiec]
 interpretacje:
+  - data: "2026-12-19 23:59"
+    fragment: "Tamto „ja”"
+    zmiana: "Dante pamięta natychmiastową zgodę i przekonanie, że firma znała odpowiedź z góry."
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Dante wnioskuje to z własnej reakcji: słowo „Aspekt” wywołuje „przeczucie, które przetrwało pod wymazaną pamięcią” ([[zakres-obowiazkow|Zakres obowiązków]]), a teraz ból głowy i pytanie, co „zamierzało zrobić” tamto „ja”. Faust nie zaprzecza. Mówi tylko: „Kiedy przyjdzie pora, wszystkiego się pan dowie”. W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”, jakby wyrycie czegoś było jego planem ([[aspekt|Aspekt]]). Wszystko to wskazuje, że Aspekt był dla dawnego Dantego celem, a nie tylko nagrodą obiecaną przez firmę. Czym był ten zamiar, opowieść nie mówi.
   - data: "2026-12-12 23:59"
     fragment: "Dwa wyjaśnienia"
     zmiana: "Odkąd wskazuje czas, nie przyczynę. W archiwum 001 pierwsze zaburzenia poprzedzają przyjazd autobusu."
@@ -93,8 +99,8 @@ Dobrze. Na razie zajmę się tylko tym, co jestem w stanie ogarnąć taki, jaki 
 Gdy [[vergilius|Vergilius]] wspomina o [[aspekt|Aspekcie]], Dante znów czuje ból głowy. Tym razem o sobie sprzed utraty pamięci mówi jak o kimś innym: „tamto ‘ja’”. Pyta, co tamto „ja” „zamierzało zrobić”. [[faust|Faust]] radzi, by nie przypominać sobie „na siłę”, bo „kiedy przyjdzie pora, wszystkiego się pan dowie”. Dante przyjmuje to i postanawia zajmować się tym, co jest w stanie ogarnąć, „taki, jaki jestem teraz” ([[pierwszy-loch|Pierwszy loch]]). Faust znowu wie więcej niż on i decyduje, kiedy Dante ma się czegoś dowiedzieć.
 }}
 
-{{model pewnosc=70 pytanie="Czy Dante sprzed utraty pamięci miał własny zamiar związany z Aspektem?"
-Dante wnioskuje to z własnej reakcji: słowo „Aspekt” wywołuje „przeczucie, które przetrwało pod wymazaną pamięcią” ([[zakres-obowiazkow|Zakres obowiązków]]), a teraz ból głowy i pytanie, co „zamierzało zrobić” tamto „ja”. Faust nie zaprzecza. Mówi tylko: „Kiedy przyjdzie pora, wszystkiego się pan dowie”. W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”, jakby wyrycie czegoś było jego planem ([[aspekt|Aspekt]]). Wszystko to wskazuje, że Aspekt był dla dawnego Dantego celem, a nie tylko nagrodą obiecaną przez firmę. Czym był ten zamiar, opowieść nie mówi.
+{{model pewnosc=80 pytanie="Czy Dante sprzed utraty pamięci miał własny zamiar związany z Aspektem?"
+W lesie Dante groził napastnikom słowami „Gdy tylko wyryję ***”. W [[zakres-obowiazkow|autobusie]] na słowo „Aspekt” odezwało się przeczucie, potem ból głowy. [[propozycja-pracy|Wspominając własną zgodę]], Dante ma wrażenie, że firma wiedziała, iż nie odmówi. Skoro pozostałych przyciągnęło to, czego pragnęli już wcześniej, być może także on chciał wyryć Aspekt jeszcze przed utratą pamięci. Nadal nie pamięta jednak samego zamiaru. Pewność rozmówców mogła wynikać z tego, jak niewielki miał wówczas wybór.
 }}
 
 {{opracowanie

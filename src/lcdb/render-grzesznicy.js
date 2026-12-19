@@ -31,7 +31,7 @@ export function renderGrzesznicy() {
   const grzesznicy = listaGrzesznikow();
   const naglowek = naglowekStrony({
     tytul: 'Grzesznicy',
-    opis: 'Dwanaścioro, z którymi Kierownik przemierza Piekło — w kolejności, w jakiej przedstawiają ich akta. Przy każdym: literacki pierwowzór i Tożsamości, które dotąd przybrał.',
+    opis: 'Dwanaścioro Grzeszników przemierza z Dantem Miasto. Znajdziesz ich tu w kolejności z akt. Każda karta przedstawia losy Grzesznika, jego literacki pierwowzór, Tożsamości i E.G.O.',
     meta: `${grzesznicy.length} ${odmiana(grzesznicy.length, ['Grzesznik', 'Grzesznicy', 'Grzeszników'])}`,
     sciezka: okruszki([{ etykieta: 'Grzesznicy' }]),
   });
@@ -145,6 +145,7 @@ export function renderGrzesznik(strona) {
     czesci.push(boks('E.G.O', `<ul class="galeria-tozsamosci">
       ${ega.map((t) => `<li class="karta-tozsamosci">
         <a class="karta-tytul" href="${hrefDlaSlug(t.slug, 'ego')}">${escapeHtml(t.tytul)}</a>
+        <span class="chip">Typ: ${escapeHtml(t.typ_ego)}</span>
         ${t.streszczenie ? `<p class="karta-opis">${escapeHtml(t.streszczenie)}</p>` : ''}
       </li>`).join('\n      ')}
     </ul>`, { historia: false }));
@@ -197,6 +198,7 @@ export function renderEgo(strona) {
     tytul: strona.tytul,
     meta: [
       ETYKIETA_EGO,
+      `Typ: <a href="${hrefListy('ego')}?typ_ego=${encodeURIComponent(strona.typ_ego)}">${escapeHtml(strona.typ_ego)}</a>`,
       g ? `<a href="${hrefDlaSlug(g.slug, 'postac')}">${escapeHtml(g.tytul)}</a>` : '',
       strona.przypisanie ? escapeHtml(strona.przypisanie) : '',
     ].filter(Boolean).join(' · '),

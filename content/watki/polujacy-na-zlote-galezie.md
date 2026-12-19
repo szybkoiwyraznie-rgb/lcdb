@@ -5,7 +5,7 @@ tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
 postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie, sonya, rodion, saude, faust]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu, czerwona-linia, numer-seryjny, wypchana-chwila, dziura, napad, spelniona-umowa, chce-zyc, sprytny-zloczynca]
 rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy]
 epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp, filia-j-03]
 frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp, n-corp, nagel-und-hammer, jurodiwi]
@@ -122,4 +122,40 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 
 {{model pewnosc=65 pytanie="Czy N Corp. wysłało ludzi właśnie po Gałąź?"
 [[znana-twarz-na-drodze|Effie]] sprawdził, że ludzie firmy pojechali tam przed załogą. [[bezkresne-wzgorze-trupow|Kromer]] stoi przed Gałęzią na ołtarzu i oskarża przybyszów, że chcą jej odebrać ofiarę. To silny powód, by podejrzewać wspólny cel obu wypraw. Ale według [[przybycie-demiana|Demiana]] Kromer sama chciała zostać bogiem. Nie znamy polecenia, jakie dostała od firmy.
+}}
+
+## Różne powody powrotu
+
+{{opracowanie
+[[umowa-z-k-corp|Za odzyskanie pracowni]] Limbus Company ma dostać prawo własności do Gałęzi. [[odzyskanie|Dongrang wspomina pamiątki]], Samjo przypomina o tajnych dokumentach, a Shrenne mówi o trzech zabitych kolegach. W filii [[glos-ze-zlomu|głos Sojuszu]] protestuje przeciw posądzeniu o tchórzostwo. Nie mówi nic o Gałęzi.
+}}
+
+## Warunek Dongranga
+
+{{opracowanie
+[[najlepszy-pracownik|Dongrang przypomina Rodion]], że mieli odzyskać laboratorium. Nie wymaga pojmania członków Sojuszu. Jeszcze przed spotkaniem z Ran zapowiada przekazanie prawa do Gałęzi po odzyskaniu swoich rzeczy. Do przekazania w korytarzu nie dochodzi.
+}}
+
+## Przerwać operację?
+
+{{opracowanie
+[[zdrajca|Outis]] chce wycofać grupę, zanim dotrze do celu. Niko obraca się przeciw towarzyszom. Dopiero [[wypchana-chwila|na widok Dongbaek]] Dongrang mówi o donosie Shrenne.
+}}
+
+## Umowa Fikserów
+
+{{opracowanie
+[[zakazana-ampulka|Shrenne]] miała własne ustalenia z ludźmi Niko. Szef przyznaje, że skusiły go pieniądze. Pomocnik mówi o zakazie używania ampułek, nie o przekazaniu wiadomości o wymarszu.
+}}
+
+## Spełniona umowa
+
+{{opracowanie
+[[wypchana-chwila|Dongbaek]] ma w ręku to, czego szukają. W błysku po zranieniu Yi Sanga znika. [[spelniona-umowa|Dongrang]] przyznaje, że Grzesznicy wywiązali się z umowy. Nie może jednak oddać Gałęzi. Samjo nie wyjaśnia, co w takiej sytuacji należy się załodze.
+}}
+
+## Trop w korytarzu
+
+{{opracowanie
+[[sprytny-zloczynca|Ishmael i Gregor]] podejrzewają, że Gałąź wróciła z Dongbaek do laboratorium. Ich rozumowanie zależy od tego, czy badacze rzeczywiście korzystają z jej Tłumienia. Nie widzą jeszcze ani Gałęzi, ani jej posiadaczki.
 }}

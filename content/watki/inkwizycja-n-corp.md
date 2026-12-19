@@ -126,3 +126,9 @@ Na [[bezkresne-wzgorze-trupow|wzgórzu]] Kromer obiecuje swoim ludziom, że będ
 {{opracowanie
 [[nie-sa-panstwo-statkiem-tezeusza|Faust]] także użyła słowa „odrodzenie”. Odpowiadała na pytanie Outis o metamorfozę, gdy tłumaczyła, jak Dante będzie nakładał na Grzeszników [[tozsamosci|możliwości z innych światów]]. Nie oczekiwała od nich wyznania winy.
 }}
+
+## Dzierżąca z innego świata
+
+{{opracowanie
+[[dzierzaca-faust|Faust]] widzi w gniewie Sinclaira zapowiedź wspólnych sądów nad heretykami. Wspomina odbicie w szybie laboratorium, ale nie nazywa firmy. Gdy jej czerwony pisak okrąża Calw, wspólne oczyszczenie miasta jest jeszcze jej marzeniem. W świecie Grzeszników tytuł Dzierżącej nosi [[kromer|Kromer]].
+}}

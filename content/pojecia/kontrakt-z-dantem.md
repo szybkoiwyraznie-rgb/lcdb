@@ -74,3 +74,9 @@ Obrazy się zbiegają. Przy kontrakcie Dante czuje, jakby przeszywało go „nar
 {{opracowanie
 W autobusie [[faust|Faust]] potwierdza wprost to, co w lesie było tylko widać: „Ożywamy, ponieważ pan »cofnął zegar«”, a Dante płaci za to bólem. Faust mówi o tym jak o koszcie, który trzeba ograniczać — jeśli walki będą wyglądać jak pierwsza, Dante będzie musiał „cierpieć na próżno”. [[vergilius|Vergilius]] przerywa jej, zanim powie więcej ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
+
+## Propozycja pracy
+
+{{opracowanie
+[[propozycja-pracy|Dante nazywa wyrycie Aspektu warunkiem przyjęcia pracy]]. Kiedy jednak Faust mówi o dopełnieniu kontraktu w lesie, chodzi o więź z Grzesznikami. W rozmowie o zatrudnieniu Dante wspomina zgodę na propozycję firmy, nie chwilę połączenia serc.
+}}

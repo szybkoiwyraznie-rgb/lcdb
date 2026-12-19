@@ -2,10 +2,10 @@
 typ: przeciwnik
 slug: prymitywny-robot-z-kula-burzaca
 tytul: Prymitywny robot z kulą burzącą
-streszczenie: "Robot bojowy Sojuszu Wyzwolenia Techniki z kulą burzącą, wypuszczany podczas napadu na laboratorium K Corp."
+streszczenie: "Robot Sojuszu Wyzwolenia Techniki. Tam, gdzie inne maszyny tną piłami, ten uderza kulą burzącą."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-15
 ---
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Prymitywny” robot napastników Sojuszu Wyzwolenia Techniki, uzbrojony w kulę burzącą — wolniejszy, ale cięższy od kompana z piłą. Mechaniczny, bezrozumny: ładuje i przygniata wszystko przed sobą ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
+Prymitywny robot z kulą burzącą walczy po stronie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]. Tam, gdzie inne maszyny tną piłami, ten uderza kulą burzącą.
 }}
 
 ## Ciosy
 
 {{opracowanie
-Ataki robota to Ładowanie… Ognia i Przygniatam. — oba kulą burzącą.
+Ładowanie… Ognia i Przygniatam. to uderzenia kulą.
 }}
 
 ## Starcia
@@ -27,11 +27,19 @@ Ataki robota to Ładowanie… Ognia i Przygniatam. — oba kulą burzącą.
 ### Canto IV
 
 {{opracowanie
-Podczas napadów na pracownię K Corp. występuje obok [[prymitywny-robot-z-pila-tarczowa|robotów z piłą tarczową]]; w kolejnych atakach Sojuszu (etapy 4-12–4-14) także obok ukończonych robotów, a w ostatnim także obok [[solidny-robot-zlozony|solidnego robota złożonego]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[ampulki-rozpadu|Ampułki rozpadu]]).
+W [[organizacja-terrorystyczna|laboratorium K Corp.]] kolejne dwie piątki maszyn mają po trzy roboty z kulą i po dwa [[prymitywny-robot-z-pila-tarczowa|z piłą]]. Później roboty z kulą towarzyszą też [[solidny-robot-zlozony|robotowi złożonemu]].
+}}
+
+{{opracowanie
+W [[wiek-czlowieka|filii L Corp.]] walczą razem cztery roboty z kulą burzącą i jeden z piłą tarczową.
+}}
+
+{{opracowanie
+W [[klient-i-galaz|filii]] maszyny tego rodzaju walczą też w mieszanych grupach prymitywnych i ukończonych robotów. [[glos-z-nagrania|Meursault]] rozpoznaje w głosach dochodzących z unieruchomionych maszyn wcześniejsze nagrania.
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Prymitywny robot z kulą burzącą” — tak bohaterowie określają jednego z napastników, obok robota z piłą tarczową ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+Od [[ukonczony-robot-z-kula-burzaca|ukończonego robota z kulą]] odróżnia go określenie prymitywny. Oba rodzaje maszyn potrafią przygnieść przeciwnika.
 }}

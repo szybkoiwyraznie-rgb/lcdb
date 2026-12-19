@@ -3,7 +3,7 @@ typ: frakcja
 slug: sojusz-wyzwolenia-techniki
 tytul: Sojusz Wyzwolenia Techniki
 rodzaj: ugrupowanie
-postacie: [ishmael, rodion, sinclair]
+postacie: [dongbaek, ran, shrenne, ishmael, rodion, sinclair, marile]
 epizody: [klient-i-galaz]
 pojecia: [ego, tozsamosci, osobliwosc]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
@@ -28,16 +28,62 @@ W dawnej [[filie-l-corp|filii]] zostały trzy komplety [[ego|E.G.O]]. Sinclair w
 [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair]] nosi sprzęt z talizmanami, taki, o jakim marzyła [[lobotomy-e-g-o-chlupot-ishmael|Ishmael]]. Po kilku walkach postępuje korozja. Opowieść o nim kończy się obawą, że Sojusz będzie zwlekał ze zdjęciem E.G.O, bo Sinclair jest z nim zgodny i osiąga dobre wyniki. Nie słyszymy decyzji przełożonych.
 }}
 
-## Zamachy na K Corp.
+## Spotkanie z Grzesznikami w laboratorium
 
 {{opracowanie
-W Canto IV Sojusz przeprowadza dwa zamachy na [[k-corp|K Corp.]]: najpierw zajmuje pracownię [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywności]] w [[filie-l-corp|filii L Corp.]], gdzie giną badacze, a potem — w etapie 4-10 — atakuje samo [[laboratorium-k-corp|laboratorium]] w sercu Gniazda, wypuszczając [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty bojowe]]. Samjo nazywa ich „organizacją terrorystyczną”, ale oni sami mówią: „Jesteśmy Sojusz Wyzwolenia Techniki” ([[puste-biurka|Puste biurka]]; [[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[puste-biurka|Samjo nie zna celu grupy]], która zajęła pracownię w dawnej filii L Corp. Gdy napastnicy docierają na piętro badaczy w [[laboratorium-k-corp|laboratorium K Corp.]], Dongrang potwierdza, że to ta sama grupa. Dopiero w sporze z Ishmael o słowo „terroryści” intruzi [[organizacja-terrorystyczna|przedstawiają się jako Sojusz Wyzwolenia Techniki]].
 }}
 
 {{opracowanie
-Ich członkowie nie stają sami do walki („wystarczy rzut oka, żeby zobaczyć, że są równie cherlawi”), lecz kierują maszynami z funkcją „natychmiastowego zabijania”. Nie są też obrońcami zwierząt: „staroświecka moda dawno minęła… nie zarywamy nocy przy składaniu maszyn po to, żeby jeść kurczaki szczęśliwie wychowane”. Brakuje im jednak części zamiennych — „śruby typu X-32 trudno teraz zdobyć, trzeba je zamawiać przez inne Gniazda” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[surowe-kury|Kto dowodzi surowymi kurami?]]).
+Zamiast stawać do walki osobiście, wysyłają [[prymitywny-robot-z-pila-tarczowa|roboty]]. Rozmowa napastników zdradza, że liczą się z możliwością powrotu rannych do życia. Wyśmiewają przypuszczenie Sinclaira, że chcą uwolnić zwierzęta. Z zainteresowaniem słuchają za to Faust, gdy podsuwa im sposób na zastąpienie trudno dostępnych części.
+}}
+
+## Głos w filii
+
+{{opracowanie
+Po [[odzyskanie|przybyciu Fikserów]] napastnicy wycofują się. W filii [[glos-ze-zlomu|głos z głośnika]] odrzuca zarzut tchórzostwa. Dongrang podziwia pułapkę, choć nie wie, kto ją zaprojektował.
+}}
+
+## Maszyny w laboratorium i filii
+
+{{opracowanie
+W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą burzącą]] walczą także [[ukonczony-robot-z-kula-burzaca|ukończone roboty z kulą]], [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[solidny-robot-zlozony|solidny robot złożony]]. W [[wiek-czlowieka|filii]] początkowo widać tylko prymitywne odmiany. Później wracają również ukończone i złożone maszyny.
+}}
+
+## Dawna badaczka
+
+{{opracowanie
+[[ran|Ran]] mówi, że pozostali się ewakuowali. [[najlepszy-pracownik|Przyznaje się do gry na zwłokę]], ale nie zdradza, skąd wiedzieli o nalocie. Jej sprzeciw wobec życia z tego, co ktoś zechce rzucić, nie wyjaśnia jeszcze celu całego Sojuszu.
+}}
+
+## Donos i powrót
+
+{{opracowanie
+[[shrenne|Shrenne]] utrzymywała kontakt z Ran po jej odejściu. Dongrang przypisuje ewakuację donosowi dawnej koleżanki. [[napad|Drugi atak]] sięga sal doświadczalnych. W [[chce-zyc|korytarzu]] członek Sojuszu odrzuca ofertę informacji. Zamiast sprowadzać własne roboty, napastnicy obracają przeciw Grzesznikom ludzi i urządzenia K Corp.
+}}
+
+## Badacze ze sprzętem Lobotomy
+
+{{opracowanie
+[[sprytny-zloczynca|Outis]] nazywa [[dongbaek|Dongbaek]] przywódczynią napastników. Dongrang mówi o badaczach, którzy odeszli z renomowanych firm. Samjo widzi w tym dowód braku rozsądku. Ishmael przypomina, że mogli nie chcieć życia w korporacji.
 }}
 
 {{opracowanie
-W etapie 4-11 (bez fabuły) przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] z [[rod-ostrza|Rodu Ostrza]] — według historii tożsamości członek Rodu, który ściął własnego mistrza ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]). W etapach 4-12–4-14 Sojusz wystawia już [[ukonczony-robot-z-pila-tarczowa|ukończone roboty]] i [[solidny-robot-zlozony|solidnego robota złożonego]], a w etapie 4-14 przeciwnikiem jest [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
+}}
+
+## List, który mógł nie dotrzeć
+
+{{opracowanie
+[[pilne-wezwanie|Dante liczy na korespondencję Shrenne z Ran]]. Gdyby na komputerze został choć jeden niewysłany list, być może badaczka wyjaśniłaby w nim to, czego nie zdążyła powiedzieć przed śmiercią.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne wyobraża sobie powrót do świata bez techniki]]. Wierzy, że ludzie nauczą się żyć z kalectwem bliskich. Ishmael zestawia tę nadzieję z rzezią badaczy. Rodion mówi o wierze Shrenne, nie o obietnicy pozostałych członków.
+}}
+
+## Czego się wyrzekli
+
+{{opracowanie
+[[wiek-bez-techniki|Według Marile’a]] nikt z Sojuszu nie jeździ pociągami [[w-corp|Warp]] ani nie jada już mięsa z Miasta. O przemocy K Corp. mówi równie konkretnie. Pałkami miażdżono ludzi, którzy nawet nie podnieśli pięści. Nie odpowiada jednak Outis, gdzie jest przywódca.
 }}

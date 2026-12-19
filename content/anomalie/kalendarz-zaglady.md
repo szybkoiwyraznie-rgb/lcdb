@@ -54,3 +54,7 @@ Na tym samym piętrze, na którym [[twoja-kolej-losowac|postać z identyfikatore
 {{model
 Zagłada w nazwie to ta sama zagłada co u Glinianych Lalek Zagłady. Kalendarz zagłady to rachuba dni, które zostały do końca. Opowieść nie wyjaśniła tej nazwy.
 }}
+
+{{opracowanie
+[[nadchodzacy-dzien|Nadchodzący Dzień]] wiąże imię Kalendarza ze słowami Sinclaira: „I ty stań się żywą ofiarą.” Nie wymienia jednak pracowników zasypanej filii ani losowania, o którym mówiła Yuri.
+}}

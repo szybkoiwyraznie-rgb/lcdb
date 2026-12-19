@@ -1,18 +1,90 @@
+## 2026-12-19 — Propozycja pracy
+
+[[propozycja-pracy|Ryōshū zapamiętała imię na plakietce]]. Grzesznicy odtwarzają zdanie, które skłoniło ich do przyjęcia pracy.
+
+[[wakashu-klanu-kurokumo-ryoshu|Ryōshū z Kurokumo]] rozcina dym. [[nadchodzacy-dzien|Sinclair]] wzywa kolejną ofiarę.
+
+## 2026-12-19 — Wiek bez techniki
+
+[[marile|Marile]] i [[wiek-bez-techniki|Heathcliff]] znajdują wspólny język. [[agent-porzadkowy-3-poziomu-w-corp-don-quixote|Don Quixote]] czeka na pociąg Warp. [[lodowa-golen|Rodion]] wie, kiedy mróz przestaje boleć.
+
+## 2026-12-18 — Pierwsza klasa
+
+[[pierwsza-klasa|Gregor woła o pomoc dla badaczy]]. Ludzie trzeciej klasy idą wyżej. Dongrang wskazuje salę projekcyjną.
+
+[[dzierzaca-faust|Dzierżąca Faust]] obrysowuje Calw na mapie. [[rozowe-pozadanie|Ishmael]] próbuje zdążyć, zanim pochłonie ją rozkosz.
+
+## 2026-12-18 — Chwalebna przeszłość
+
+[[chwalebna-przeszlosc|Meursault zapamiętał nawet serduszka]]. Shrenne marzyła o świecie bez ampułek. Przy herbacie [[zabojca-rodu-ostrza-yi-sang|Yi Sang z Rodu Ostrza]] spiera się z Outis o przywództwo. [[aedd|Heathcliff]] grozi porażeniem prądem.
+
+## 2026-12-18 — Pilne wezwanie
+
+[[pilne-wezwanie|Outis obiecuje poszukać Shrenne]]. Pracownik dziękuje jej za pomoc. Dante wie, że zostały im już tylko słowa, które badaczka mogła zostawić na komputerze.
+
+[[fikser-warsztatu-rozany-klucz-gregor|Gregor z Różanego Klucza]] zarabia na zatwierdzenie własnej maszyny. [[soda-hong-lu|Hong Lu]] słyszy krzyk mew.
+
+## 2026-12-17 — Sprytny złoczyńca
+
+[[sprytny-zloczynca|Heathcliff cofa zarzut tchórzostwa]]. Gregor nie rozumie, jak badacze tak długo wytrzymują z E.G.O. W odpowiedzi Faust Ishmael rozpoznaje trop [[zlote-galezie|Gałęzi]].
+
+[[zal|Żal]] — Meursault ocenia, jak długo wytrzyma kaftan.
+
+## 2026-12-17 — Wypchana chwila
+
+[[czerwona-linia|Shrenne mówi o łzach]]. Dongrang wreszcie pyta, [[numer-seryjny|kiedy Yi Sang go rozpoznał]]. [[wypchana-chwila|Dongbaek]] przynosi Gałąź i fotografię. Po spotkaniu z nią Yi Sang opowiada o [[kolo-dziewieciu|Kole Dziewięciu]] i o tym, co znaczy dla niego [[dziura|powrót do życia]].
+
+W holu [[gwiazdozbiory|gwiazdy leczą deszczem]]. Piętro wyżej [[chce-zyc|pracownik ekscyzji]] chce tylko przeżyć.
+
+[[szef-los-mariachis-sinclair|Sinclair]] ściska marakasy. [[soda|Ryōshū]] wznosi osobliwy toast.
+
+## 2026-12-16 — Zakazana ampułka
+
+[[zakazana-ampulka|Pomocnik Niko]] wyjawia zakaz Shrenne. Dongrang chce się przekonać, co się stanie, jeśli go złamie.
+
+[[poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu|Hong Lu z Liu]] podaje gościom leżakowaną herbatę. Faust chce zapytać o coś innego. [[dozywotni-gulasz|Don Quixote]] nie pozwala odejść bez skosztowania zupy.
+
+## 2026-12-16 — Zdrajca
+
+[[zdrajca|Outis żąda odwrotu]]. Meursault pamięta, kto trzymał się z dala od Ran. Dongrang proponuje pigułkę prawdy, a Niko wyciąga broń.
+
+[[gwozdz-klatwy|Gwóźdź Klątwy]] — Faust obiecuje mocny uścisk.
+
+## 2026-12-16 — Tylko mój ból
+
+[[glos-z-nagrania|Samjo pamięta nazwisko z sali trofeów]], Sinclair rozpoznaje głos. [[najlepszy-pracownik|Ran]] zostaje w korytarzu, by zyskać czas dla innych. Po wybuchu Shrenne upuszcza ampułki, a [[skad-bierze-sie-czas|Dante zastanawia się, skąd bierze się czas]].
+
+[[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]] w słowach Yi Sanga ma spalić tylko to, co sam wybierze. W Erozji zostaje popiół.
+
+## 2026-12-16 — Po co wracać do filii
+
+[[odzyskanie|Shrenne straciła trzech kolegów]]. Dongrang chce odzyskać zdjęcia, Samjo pamięta o dokumentach. [[gwar-w-drodze|W drodze]] dołączają do rozmowy Fikserzy z Warsztatu Różany Klucz. [[wiek-czlowieka|W filii]] dyrektor mówi o najlepszych umysłach. Wkrótce chciałby poznać autora [[glos-ze-zlomu|pułapki, od której Heathcliff odpycha Gregora]].
+
+W innym świecie [[pierwszy-oficer-pequoda-yi-sang|Yi Sang]] uczy marynarzy, jak przetrwać kolejny dzień. Sam marzy już tylko o końcu rejsu.
+
+## 2026-12-16 — Zawsze na straży zdrowia
+
+[[ampulkowy-pomocnik|Ampułkowy pomocnik]] najpierw obiecuje Rodion zastrzyk, a zaraz potem odmawia. [[sinclair|Sinclair]] widzi, co robią ochroniarze, żeby zasłużyć na leczenie. Chwilę wcześniej Faust tłumaczyła, dlaczego w niektórych Gniazdach nawet na [[technologia|wzmocnienie własnego ciała]] trzeba mieć odpowiednie kwalifikacje.
+
+## 2026-12-16 — Co widać z pustego biurka
+
+[[puste-biurka|Na jednych biurkach leżą kwiaty i słodycze]]. Inne, zupełnie puste, [[umowa-z-k-corp|czeka na nowego pracownika]]. Gdy [[organizacja-terrorystyczna|na piętro badaczy dociera Sojusz]], Hong Lu zastanawia się, czy Grzesznicy też kiedyś przestaną oglądać się na rannych towarzyszy. [[ampulki-rozpadu|Ishmael wyciąga rękę, żeby osłonić Dantego]].
+
 ## 2026-12-15 — Ampułki rozpadu
 
-[[ampulki-rozpadu|Dron K Corp. odmawia Rodion ampułki]] przy złamanej kości („tylko przy utracie ponad 1 l krwi”) — ochroniarze sami odcinają sobie kończyny. Gdy [[dante|Dante]] chce się odsunąć, dron strzela weń ampułką rozpadu dla „dezerterów”: [[ishmael|Ishmael]] przyjmuje cios i zaczyna się topić, Dante obraca zegar. W etapie 4-14 przeciwnikiem jest [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — „przydatna rzecz ta gorzała”.
+[[ampulki-rozpadu|Dron odmawia Rodion ampułki]], bo straciła za mało krwi. Kiedy Dante próbuje się oddalić, ta sama maszyna bierze go za dezertera. [[ishmael|Ishmael]] zasłania go przed pociskiem. Jej ciało zaczyna się rozpadać. Dante obraca zegar.
 
 ## 2026-12-15 — Sojusz Wyzwolenia Techniki atakuje laboratorium
 
-[[organizacja-terrorystyczna|Do pracowni Dongranga]] wpadają członkowie Sojuszu Wyzwolenia Techniki z [[prymitywny-robot-z-pila-tarczowa|robotami z piłą]] i [[prymitywny-robot-z-kula-burzaca|kulą burzącą]] — to ci sami, którzy zajęli pracownię w filii L Corp. [[sinclair|Sinclair]] pyta, czy bronią zwierząt; odpowiedź: „staroświecka moda dawno minęła”. W etapie 4-11 przeciwnikiem jest [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — uczennica, która ścięła mistrza: „Jeśli coś stoi na drodze, po prostu to zetnę”.
+[[organizacja-terrorystyczna|Do pracowni Dongranga]] wpadają członkowie Sojuszu Wyzwolenia Techniki z [[prymitywny-robot-z-pila-tarczowa|robotami z piłą]] i [[prymitywny-robot-z-kula-burzaca|kulą burzącą]] — to ci sami, którzy zajęli pracownię w filii L Corp. [[sinclair|Sinclair]] pyta, czy bronią zwierząt; odpowiedź: „staroświecka moda dawno minęła”.
 
 ## 2026-12-15 — Zleceniodawca z wysokiego budynku
 
-[[zleceniodawca|Samjo]] prowadzi Grzeszników do [[dongrang|Dongranga]], który w cztery oczy prosi [[dante|Dantego]], żeby nie rozpoznawał jego „dawnego przyjaciela”. [[puste-biurka|W pracowni laboratorium]] zespół Dongranga stracił ludzi w zamachu, a [[umowa-z-k-corp|Samjo zawiera umowę]] o odbicie pracowni — za Złotą Gałąź i przy świadku z biura kontraktowego. W [[ampulki-regeneracyjne|pracowni ulepszania]] [[yi-sang|Yi Sang]] patrzy na Dongranga jak na hodowcę: kury „do końca życia nie dowiedzą się, że umieją latać”.
+[[zleceniodawca|Samjo przyznaje, że sprawdzał Grzeszników]]. [[rekrutacja|Dongrang zaufał im ze względu na dawnego przyjaciela]]. Zespół dyrektora [[puste-biurka|stracił ludzi w zamachu na filię L Corp.]] Za odzyskanie pracowni [[umowa-z-k-corp|Samjo oferuje prawo własności do Złotej Gałęzi]]. W laboratorium Dongrang pokazuje gościom, jak [[ampulki-regeneracyjne|wykorzystuje regenerację w hodowli]].
 
 ## 2026-12-15 — Miłosierne jak sam bodhisattwa
 
-Nazwa [[bodhisattwa-chicken|smażalni]] i słowa [[samjo|Samjo]] prowadzą do [[bodhisattwa|bodhisattwy]] — istoty, która z współczucia odkłada własne wyzwolenie dla dobra wszystkich. Jednocześnie [[gregor|Gregor]] widzi w napastnikach kury, które „z żalem w sercu wylazły z samego piekła” — obraz piekła znany z [[obraz-piekla|opowiadania Akutagawy]]. Stado samo nazywa się rosołkami, a Bongi to imię [[maskotka-bongi|maskotki]] kucharza z sąsiedniego baru.
+[[samjo|Samjo]] porównuje hojność [[bodhisattwa-chicken|smażalni]] do miłosierdzia [[bodhisattwa|bodhisattwy]]. [[gregor|Gregor]] widzi w napastnikach kury, które „z żalem w sercu wylazły z samego piekła”. Po ataku to [[zaginiony-przepis|Heathcliff mówi o rosołkach]]. Bongi jest też imieniem [[maskotka-bongi|maskotki]] kucharza z sąsiedniego baru.
 
 ## 2026-12-12 — Drobne zgrzyty
 

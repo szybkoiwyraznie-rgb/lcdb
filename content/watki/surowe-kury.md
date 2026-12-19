@@ -5,7 +5,7 @@ tytul: Kto dowodzi surowymi kurami?
 rodzaj_watku: tajemnica
 stan: w-toku
 postacie: [samjo, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, faust, meursault, dante, heathcliff, outis, gregor, ryoshu, yi-sang, don-quixote, sinclair, hong-lu, ishmael, rodion, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
-sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna]
+sceny: [kamien-samjo, dwie-smazalnie, dozywotni-karnet, kurza-glowa-heathcliffa, zaginiony-przepis, dwie-druzyny, kuchnia-przetrwania, pogrzeb-w-ustach, piec-szans, oranze-zamiast-kartofli, to-nie-koniec, kwadraty-piec-centymetrow, dwie-wskazowki, podkladka-pod-ramen, spalarka-i-szyld, kupony-na-pizze, pasazer-z-pluszu, raport-samjo, zleceniodawca, puste-biurka, ampulki-regeneracyjne, organizacja-terrorystyczna]
 epizody: [kurczaki-w-gniezdzie, klient-i-galaz]
 rozdzialy: [intervallo-i-hell-s-chicken, canto-iv-niezmienny]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
@@ -17,6 +17,18 @@ interpretacje:
     pewnosc_poprzedniego: 60
     poprzednio: |
       Jedni i drudzy zagrażają ludziom w pobliżu tej samej smażalni. Jednak na gest właściciela ruszają kury. Ochroniarz ogląda się dopiero po trafieniu kamieniem. Nie widać, żeby ktoś go wtedy przywoływał.
+  - data: "2026-12-16 10:00"
+    fragment: "Hodowla bez skrzydeł"
+    zmiana: Brak reakcji kur nie rozstrzyga o odczuwaniu bólu. Yi Sang mówi o lataniu.
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      Yi Sang mówi wprost: „do końca życia nie dowiedzą się, że umieją latać”. Skrzydła odcina się im bez końca, a one „nie szarpią się, jakby nie czuły bólu” — co może wynikać z ulepszenia pociskami HP albo z samej natury hodowli. Nie widzieliśmy, czy kury próbują uciekać.
+  - data: "2026-12-16 10:00"
+    fragment: "Czy Sojusz broni kur?"
+    zmiana: Samjo nie zna celu napastników. Warunki oferty K Corp. nie dowodzą zamiarów Sojuszu.
+    pewnosc_poprzedniego: 70
+    poprzednio: |
+      Sinclair tak sądzi, ale członek Sojuszu temu zaprzecza. Atak na pracownię w filii L Corp. i na laboratorium K Corp. łączy się z [[polujacy-na-zlote-galezie|polowaniem na Złote Gałęzie]] (umowa o odbicie pracowni), nie z losem kur — choć obie strony rozmawiają w pracowni, gdzie kury bez końca tracią skrzydła i nogi. Czyjego interesu Sojusz naprawdę broni, rozegrane sceny nie rozstrzygają.
 utworzono: 2026-12-12
 ---
 
@@ -58,26 +70,32 @@ Po [[dwie-wskazowki|daniu Meursaulta]] gospodarz znów odmawia, ale tym razem ku
 [[oranze-zamiast-kartofli|Stado ruszało na rozkaz gospodarza]]. O tym, co doprowadziło go do rozpaczy, mówi teraz także [[raport-samjo|Samjo]]. Przepis ukradł i zniszczył właściciel sąsiedniego lokalu. Kiedy kucharz przypomina sobie, [[kupony-na-pizze|dla kogo chciał gotować]], odzyskuje dawną postać. Samjo osobiście potwierdza rozwiązanie Zniekształcenia. Nadal nie widzieliśmy, czy rozkazy działały tak samo na ochroniarzy.
 }}
 
+## Dwa powody zlecenia
+
+{{opracowanie
+[[zleceniodawca|Samjo przyznaje]], że chciał sprawdzić możliwości Limbus Company. Kiedy Heathcliff przypomina sobie kamień, [[puste-biurka|Faust wskazuje drugi powód]]: badacze chcieli zdobyć dane o Anomaliach. Dongrang tłumaczy, że nie umieli wyraźnie odróżnić ich od Zniekształceń. Żaden z tych powodów nie wyjaśnia, czy właściciel baru mógł rozkazywać także ludziom z kurami na głowach.
+}}
+
 ## Hodowla bez skrzydeł
 
 {{opracowanie
-W Canto IV w [[pracownia-ulepszania-k-corp|pracowni ulepszania]] [[dongrang|Dongranga]] widać „kury, którym bez końca odcina się skrzydła i nogi. Nawet się nie szarpią, jakby nie czuły bólu.” Dzięki pociskom HP „ucięcie” trwa tylko chwilę, więc mięso „bez końca” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[pociski-hp|Pociski HP]]).
-}}
-
-{{opracowanie
-[[yi-sang|Yi Sang]] nazywa to „zwykłą hodowlą”: „One do końca życia nie dowiedzą się, że umieją latać.” [[samjo|Samjo]] oponuje dobrobytem obywateli, [[rodion|Rodion]] przyznaje, że gdyby technika trafiła do Zaułków, ona i jej przyjaciele „nie musieliby grzebać po śmietnikach” — a [[sinclair|Sinclair]] ma od tego mdłości. To samo napięcie, które w Intervallo I kazało kurczakom rzucać się na ludzi: jedzenie kosztem istoty, która o niczym nie wie ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
-}}
-
-{{model pewnosc=80 pytanie="Czy kury w pracowni K Corp. są świadome, co się z nimi robi?"
-Yi Sang mówi wprost: „do końca życia nie dowiedzą się, że umieją latać”. Skrzydła odcina się im bez końca, a one „nie szarpią się, jakby nie czuły bólu” — co może wynikać z ulepszenia pociskami HP albo z samej natury hodowli. Nie widzieliśmy, czy kury próbują uciekać.
+Stado przed barem ruszało na gest gospodarza. Kury w [[pracownia-ulepszania-k-corp|pracowni Dongranga]] nie szarpią się nawet wtedy, gdy odcina się im nogi i skrzydła. Dante nie wie, czy czują ból. [[ampulki-regeneracyjne|Yi Sang]] mówi o czymś innym: nigdy nie dowiedzą się, że umieją latać. Nic nie wskazuje, by te zwierzęta słuchały rozkazów właściciela baru.
 }}
 
 ## Czy Sojusz broni kur?
 
 {{opracowanie
-W etapie 4-10 [[sinclair|Sinclair]] pyta wprost: „Chodzi chyba… o zwierzęta w tej pracowni?” — jakby napastnicy byli obrońcami zwierząt. Odpowiedź członka Sojuszu Wyzwolenia Techniki brzmi, że „staroświecka moda dawno minęła” i że nie składają maszyn „po to, żeby jeść kurczaki szczęśliwie wychowane i zdrowo usmażone” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+To [[sinclair|Sinclair]] podsuwa myśl, że [[organizacja-terrorystyczna|napastnikom]] chodzi o zwierzęta. Odpowiadają mu drwiną. Samjo przyznaje, że nie wie, do czego dążą. Złotą Gałąź obiecał Grzesznikom za odzyskanie pracowni. O tym, czy interesuje ona także Sojusz, milczy.
 }}
 
-{{model pewnosc=70 pytanie="Czy Sojusz Wyzwolenia Techniki atakuje K Corp. właśnie przez hodowlę kur?"
-Sinclair tak sądzi, ale członek Sojuszu temu zaprzecza. Atak na pracownię w filii L Corp. i na laboratorium K Corp. łączy się z [[polujacy-na-zlote-galezie|polowaniem na Złote Gałęzie]] (umowa o odbicie pracowni), nie z losem kur — choć obie strony rozmawiają w pracowni, gdzie kury bez końca tracią skrzydła i nogi. Czyjego interesu Sojusz naprawdę broni, rozegrane sceny nie rozstrzygają.
+## Gość w ukrytej pracowni
+
+{{opracowanie
+[[numer-seryjny|Dongrang]] chciał się pochwalić hodowlą przed dawnym przyjacielem. Yi Sang właśnie tam go rozpoznał. Po raz pierwszy wiadomo, dla kogo dyrektor otworzył drzwi ukrytej pracowni.
+}}
+
+## Nieobcięte skrzydła
+
+{{opracowanie
+[[chwalebna-przeszlosc|Shrenne wyobraża sobie kurczaki latające nad łąkami]]. Sinclair nie pomylił się więc zupełnie. Los zwierząt obchodził przynajmniej jedną z badaczek. Nie wynika z tego, że po to Sojusz zaatakował pracownię.
 }}

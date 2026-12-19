@@ -8,22 +8,22 @@ tagi: [religia, wspolczucie]
 postacie: [samjo]
 miejsca: [bodhisattwa-chicken]
 watki: [surowe-kury]
-zrodla: [https://www.britannica.com/topic/bodhisattva]
+zrodla: [https://github.com/84000/data-translation-memory/blob/0c89d8ef4998e2a4cacb7d675a9d5bbba2a22b22/toh109-v4.tmx#L577-L605]
 utworzono: 2026-12-15
 ---
 
 ## Opis
 
 {{kwerenda
-W buddyzmie mahajana bodhisattwa to istota na drodze do stanu buddy, która z współczucia dla wszystkich istot odkłada własne wyzwolenie (nirwanę), żeby pomóc innym uwolnić się od cierpienia. Współczucie (karuṇā) uchodzi za korzeń tej drogi. {{zrodlo tytul="Bodhisattva — Encyclopaedia Britannica" adres="https://www.britannica.com/topic/bodhisattva" data="2026-12-15"}}
+Od czego zaczyna się postępowanie bodhisattwy? W buddyjskiej sutrze Mańdźuśri odpowiada, że od wielkiego współczucia. Gdy rozmówca pyta o podstawę tej praktyki, Mańdźuśri wskazuje na czujące istoty. {{zrodlo tytul="84000: Translating the Words of the Buddha — Toh 109, UT22084-049-004-57" adres="https://github.com/84000/data-translation-memory/blob/0c89d8ef4998e2a4cacb7d675a9d5bbba2a22b22/toh109-v4.tmx#L577-L605" data="2026-12-16"}}
 }}
 
 ## W opowieści
 
 {{opracowanie
-[[samjo|Samjo]] zachwala [[bodhisattwa-chicken|Bodhisattwa Chicken]]: „a smak i porcje ma miłosierne jak sam bodhisattwa”, a lokal „dogodzi każdemu gustowi” — sieć obiecuje posiłek każdemu, kto zajrzy do śródmieścia ([[kamien-samjo|Kamień Samjo]]).
+[[samjo|Samjo]] zachwala [[bodhisattwa-chicken|Bodhisattwa Chicken]] słowami „a smak i porcje ma miłosierne jak sam bodhisattwa”. Wylicza zalety trzech rodzajów kurczaków, choć [[kamien-samjo|Heathcliff]] wciąż nie wie, z kim rozmawia. Samjo przedstawi się jako pracownik K Corp.
 }}
 
-{{model
-Z tą ideą zetknęliśmy się dotąd tylko w nazwie lokalu i w słowach jego przedstawiciela. O losie samych kur zaczyna myśleć dopiero [[gregor|Gregor]], kiedy widzi je po drugiej stronie ulicy. Czy współczucie z reklamy jest szczere, rozstrzygnie sama opowieść — nie wyciągamy wniosków z nazwy.
+{{model pewnosc=65 pytanie="Czy żart Gregora odwraca sens reklamy Samjo?"
+W porównaniu Samjo dobroci doświadczają klienci smażalni. Jak w tym rachunku wypadają same kury? Gregor wyobraża sobie, że wróciły z piekła pełne żalu. Za chwilę żartuje, że chodzi im o resztkę mięsa na kości. Nawet próbując odgadnąć ich krzywdę, myśli o tym, jak je zjedzono.
 }}

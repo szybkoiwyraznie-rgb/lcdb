@@ -107,3 +107,9 @@ Cel spełnia się na kresie [[filia-j-03|Filia J-03]]: „Złota Gałąź jest w
 {{model pewnosc=75 pytanie="Dlaczego w lodzie widać właśnie sąsiadów Rodion?"
 [[lodowy-zamek|Sonya]] mówi o konfesjonale powstałym dla Rodion z rezonansu Gałęzi. [[coraz-zimniej|Lodu przybywa]] w drodze do niej, ale dopiero Rodion potrafi rozpoznać twarze. Być może Gałąź pozwala wspomnieniom przybrać kształt, a to, co widzą pozostali, zależy od osoby, z którą rezonuje.
 }}
+
+## Życzenia w autobusie
+
+{{opracowanie
+[[propozycja-pracy|Sinclair pyta o propozycję pracy]]. Jedno po drugim Grzesznicy rozpoznają obietnicę, że ich pragnienie może się spełnić. Gregor pyta, skąd firma tyle o nich wiedziała. Nie zdradza, o czym sam marzył, gdy Vergilius spojrzał na niego w filii.
+}}

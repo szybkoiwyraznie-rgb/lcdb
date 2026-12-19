@@ -56,3 +56,9 @@ W Etapie 0-4 Faust mówi już nie o jednym Lustrze, lecz o „lustrzanych świat
 {{opracowanie
 [[yi-sang|Yi Sang]] znów odpowiada obrazem lustra: „Ja, co się w lustrze odbija, bywa zgoła inny, lecz kto od lustra odejdzie, traci i kształt w nim zamknięty”.
 }}
+
+## Wieczór Romantechniki
+
+{{opracowanie
+We [[wieczor-romantechniki|wspomnieniu Yi Sanga]] Dongrang pyta, co zobaczą na pokazie. Yi Sang mówi, że zbudował coś, co nazywa Lustrem. Dongbaek pamięta, ile go to kosztowało snu i posiłków. Wspomnienie urywa się przed pokazem.
+}}

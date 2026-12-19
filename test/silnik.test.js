@@ -554,6 +554,7 @@ test('dostawa LC_2_10-11: dwa hasła encyklopedii obok siebie dzielą się grani
   const katalog2318 = ['### 00 Ocalała pracownica Lobotomy Corporation — Faust', '', '> Trzecia Tożsamość Faust', '',
     '#### Umiejętność 1 (×3): Pojedynczy cios', '', '- **Pozyskanie Tożsamości:** Tu Faust. Miło mi.'].join('\n');
   assert.equal(rozdzielDostawe(katalog2318).map((s) => s.rodzaj).join(','), 'tozsamosc');
+  assert.equal(rozpoznajRodzajSekcji('### 000 Zabójca Rodu Ostrza — Yi Sang'), 'tozsamosc');
   // Nagłówek etapu i kart przeciwników nie mylą się z kartą Tożsamości.
   assert.equal(rozpoznajRodzajSekcji('### Etap 2-18 · Zwycięzca\n\n> Narracja.\n\n**Dante:** Rodia, jak poszło?!'), 'fabula');
   assert.equal(rozpoznajRodzajSekcji('#### Aida\n\n##### Umiejętność: Ostro!'), 'przeciwnicy');
@@ -962,4 +963,15 @@ test('Tożsamość wymaga całej własnej historii, nie zastępnika ani cytatu z
     [{ ...karta(tekst), zapis: 'obca.md' }], [{ ...karta(tekst), body: karta(tekst).body.replace('Historia', 'Opis') }]]) {
     assert.equal(sprawdzHistorieTozsamosci(archiwum, karty).length, 1);
   }
+});
+
+test('Wyłączny Sprzęt bez separatora EGOs zachowuje Erozję i jedną nazwę Iskry', async () => {
+  const { rozbierzEgo } = await import('../src/lcdb/registry.js');
+  const tekst = '### Płomień Czwartej Zapałki\r\nSeason 1: Orientation\r\n\r\n*Wyłączny Sprzęt E.G.O Yi Sanga*\r\n- **Erozja E.G.O:** Wszystko… obróci się w popiół.\r\n#### Erozja: Płomień Czwartej Zapałki\r\n#### Pasywka: Iskra\r\n#### Pasywka: Iskra (wersja rozszerzona)';
+  assert.equal(rozpoznajRodzajSekcji(tekst), 'ego');
+  assert.notEqual(rozpoznajRodzajSekcji('### Płomień Czwartej Zapałki\nSeason 1: Orientation'), 'ego');
+  const [karta] = rozbierzEgo(tekst);
+  assert.equal(karta.grzesznik, 'Yi Sanga');
+  assert.deepEqual(karta.nazwy, ['Płomień Czwartej Zapałki', 'Iskra']);
+  assert.deepEqual(karta.kwestie, ['- **Erozja E.G.O:** Wszystko… obróci się w popiół.']);
 });

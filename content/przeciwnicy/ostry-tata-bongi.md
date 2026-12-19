@@ -25,5 +25,5 @@ W ósmym sektorze stają przy nim [[rosolek-a-k-a-bongi|rosołki]] drugiej, trze
 ## Nazwa
 
 {{opracowanie
-„Ostry” to określenie z zestawienia trudniejszej drogi przez [[za-chrupiacym-zapachem|loch]] — tam staje Ostry Tata Bongi w miejsce [[tata-bongi|Taty Bongiego]]. W samych scenach nazwa nie pada.
+Przydomek Ostry odróżnia go od [[tata-bongi|Taty Bongiego]]. Obu w [[za-chrupiacym-zapachem|lochu]] otaczają te same odmiany rosołków.
 }}

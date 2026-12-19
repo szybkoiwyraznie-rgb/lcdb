@@ -7,9 +7,9 @@ rola: grzesznik
 numer_grzesznika: 1
 pierwowzor: Yi Sang — koreański poeta modernizmu, autor wiersza „Lustro”
 pierwsze_wystapienie: kontrakt-w-ciemnym-lesie
-miejsca: [mephistopheles, ciemny-las]
-frakcje: [limbus-company]
-watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles]
+miejsca: [mephistopheles, ciemny-las, filie-l-corp, laboratorium-k-corp]
+frakcje: [limbus-company, kolo-dziewieciu]
+watki: [kim-sa-przybysze-z-autobusu, czego-laknie-mephistopheles, dzielic-bol]
 pojecia: [lustro, tozsamosci, enkefalina, skrzydla, cofanie-zegara]
 konteksty: [lustro-yi-sanga]
 tagi: [autobus]
@@ -18,7 +18,7 @@ interpretacje:
     fragment: "Relacje"
     zmiana: "Rozmowy z Kierownikiem mają też inne tematy."
     poprzednio: |
-      **[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych.
+      **[[dante|Dante]].** Yi Sang zwraca się do niego zawsze przez czas i pamięć: pyta, czy „noc niczego nie wymazała z pamięci”, i: „Czy odkrył pan, jak wracać do przeszłości, czy raczej, jak odpychać przyszłość?”. Wie, że pamięć Dantego jest krucha ([[utracona-pamiec-dantego|Utracona pamięć Dantego]]), i że to zegar Dantego przywraca poległych. W [[dziura|gabinecie]] mówi mu też, co czuł, gdy ten po raz pierwszy przywrócił go do życia.
   - data: "2026-12-12 23:59"
     fragment: "Portret"
     zmiana: "Wyznanie o autobusie nie wyczerpuje jego osobistych wypowiedzi."
@@ -110,7 +110,7 @@ Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym 
 
 
 {{opracowanie
-Przy Złotej Gałęzi Yi Sang zwraca się do [[gubo|Gubo]]: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Yi Sang nie staje z nim do walki — tylko pyta dawnego znajomego, który stoi dziś po stronie [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]).
+Przy Złotej Gałęzi Yi Sang zwraca się do [[gubo|Gubo]]: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pyta dawnego znajomego, który stoi dziś po stronie [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 ### Canto II
@@ -209,14 +209,31 @@ Kiedy Faust nazywa go utalentowanym, przystaje i patrzy gdzieś poza Dantego. M�
 Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest szczelina, przez którą da się zajrzeć do jej legowiska ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Pyta, dlaczego K Corp. nie przysyła wsparcia]]. Rozumie jeszcze przemilczenie sprawy niewinnych Piór. Tym razem zaatakowano jednak ludzi i pracownię związanych ze Skrzydłem. Gdy Dongrang podkreśla, że właśnie taką sprawę pogrzebano w milczeniu, Yi Sang nie odpowiada.
+}}
+
+{{opracowanie
+[[numer-seryjny|Rozpoznaje sposób numerowania ampułek]]. Dopiero teraz mówi Dongrangowi, że rozpoznał i jego, już przy hodowli kur. [[wypchana-chwila|Dongbaek przebija mu pierś]]. Yi Sang wspomina [[wieczor-romantechniki|Wieczór Romantechniki]], kiedy powiedział przyjaciołom o Lustrze. Tę chwilę wybiera jako najszczęśliwszą. Największą beznadzieję przyniósł mu [[dziura|powrót do życia]], najpierw w lesie, a teraz w gabinecie Kierownika filii.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Na wieść o plakietce z własnym imieniem milczy]]. Przywykł już do życia wypchanego okazu. Pragnienie, z którym przyszedł do firmy, nazywa mrzonką. Pytany, czemu mimo to wsiadł, wspomina obolałe stopy i ulewę.
+}}
+
 ## Relacje
+
+{{opracowanie
+**[[dongrang|Dongrang]] i [[dongbaek|Dongbaek]].** Oboje pamiętają nieprzespane noce przed pokazem Lustra. Po rozpadzie [[kolo-dziewieciu|Koła]] jedno czeka na oznakę radości ze spotkania, druga zarzuca mu, że dokonał wyboru.
+}}
+
 
 {{opracowanie
 **[[sinclair|Sinclair]] i [[don-quixote|Don Quixote]].** Przy [[dwie-druzyny|podziale na drużyny]] Yi Sang pozwala innym zdecydować, gdzie trafi. Przy cudzej [[selerze-otworz-sie|szachownicy]] nie umie już stać z boku. Tłumaczy Sinclairowi, że nie mógł bezczynnie patrzeć na tak fatalne ruchy. „T-to jeszcze gorzej!”
 }}
 
 {{opracowanie
-**[[gubo|Gubo]].** „Gubo… przyjacielu mój. Taką drogę wybrałeś?” [[prezent-dla-syna|Odpowiedź]] jest równie krótka jak pytanie. Gubo nie wypiera się wyboru. Dodaje, że dróg zostało niewiele. Nie mówi, skąd się znają.
+**[[gubo|Gubo]].** „Gubo… przyjacielu mój. Taką drogę wybrałeś?” [[prezent-dla-syna|Odpowiedź]] jest równie krótka jak pytanie. Gubo nie wypiera się wyboru. Dodaje, że dróg zostało niewiele. Dopiero w [[dziura|gabinecie Kierownika]] Yi Sang wymienia Gubo wśród członków Koła.
 }}
 
 {{opracowanie

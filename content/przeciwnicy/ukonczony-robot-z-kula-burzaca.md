@@ -2,10 +2,10 @@
 typ: przeciwnik
 slug: ukonczony-robot-z-kula-burzaca
 tytul: Ukończony robot z kulą burzącą
-streszczenie: "Ulepszona wersja prymitywnego robota Sojuszu Wyzwolenia Techniki z kulą burzącą. Pojawia się podczas ataków na pracownię K Corp."
+streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z kulą burzącą. Oprócz uderzeń potrafi także się bronić."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-15
 ---
@@ -13,13 +13,13 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-„Ukończony” robot Sojuszu Wyzwolenia Techniki — dopracowana wersja [[prymitywny-robot-z-kula-burzaca|prymitywnego robota z kulą burzącą]], wciąż uzbrojona w kulę. Mechaniczny, nieustępliwy: ostrzega „UWAGA, UWAGA”, gdy tylko zachwieje się pod ciosem ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Ukończony robot z kulą burzącą walczy po stronie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]. Oprócz uderzeń potrafi także się bronić.
 }}
 
 ## Ciosy
 
 {{opracowanie
-Ataki robota to Ładowanie… Ognia, Przygniatam., UWAGA, UWAGA: Chwiejność oraz Tryb obronny.
+Z [[prymitywny-robot-z-kula-burzaca|prostszą odmianą]] dzieli uderzenia Ładowanie… Ognia i Przygniatam. Wyróżniają ją Tryb obronny i ostrzeżenie UWAGA, UWAGA: Chwiejność.
 }}
 
 ## Starcia
@@ -27,11 +27,15 @@ Ataki robota to Ładowanie… Ognia, Przygniatam., UWAGA, UWAGA: Chwiejność or
 ### Canto IV
 
 {{opracowanie
-Podczas ataku na pracownię K Corp. (etap 4-13) występuje obok [[prymitywny-robot-z-pila-tarczowa|prymitywnych robotów z piłą]] i [[prymitywny-robot-z-kula-burzaca|robotów z kulą burzącą]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+W [[ampulki-rozpadu|pracowni K Corp.]] dwóm ukończonym robotom z kulą towarzyszą dwa prymitywne z kulą i jeden [[prymitywny-robot-z-pila-tarczowa|z piłą]].
+}}
+
+{{opracowanie
+W [[klient-i-galaz|filii]] maszyny tego rodzaju walczą też w mieszanych grupach prymitywnych i ukończonych robotów. [[glos-z-nagrania|Meursault]] rozpoznaje w głosach dochodzących z unieruchomionych maszyn wcześniejsze nagrania.
 }}
 
 ## Nazwa
 
 {{opracowanie
-„Ukończony robot z kulą burzącą” — tak bohaterowie określają jednego z napastników podczas ataku na K Corp. ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Ukończone maszyny z kulą burzącą noszą to samo określenie co [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]].
 }}

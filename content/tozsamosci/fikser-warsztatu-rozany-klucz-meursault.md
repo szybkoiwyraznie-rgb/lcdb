@@ -134,3 +134,7 @@ Historia pokazuje też, czym naprawdę się zajmuje: procedurami. Dzwoni do Stow
 {{opracowanie
 Puenta jest cicha i gorzka. Meursault „od kilku tygodni nawet nie myślał o powrocie do domu. Krążył tylko między biurem a miejscem zleceń”, a jego przekonanie brzmi: „to zupełnie oczywiste, że bierze całą pracę na siebie”. Narrator zastanawia się: „kto wie, może cały ten Warsztat w ogóle się kręci tylko dlatego, że Meursault bierze na siebie całą papierkową robotę”. To zdanie zostaje bez odpowiedzi — i właśnie dlatego jest mocne ([[tabu-miasta|Tabu Miasta]]; [[warsztaty|Warsztaty]]).
 }}
+
+{{opracowanie
+[[stowarzyszenie-tres|Tres]] jest dla Meursaulta kolejnym rozmówcą przy telefonie. Dla [[fikser-warsztatu-rozany-klucz-gregor|Gregora z Różanego Klucza]] opłacenie takiej procedury to powód, by pracować do świtu. Gregor wspomina kogoś, kto zostaje po godzinach przy biurku, ale nie wymienia nazwiska.
+}}

@@ -330,6 +330,38 @@ Powątpiewa, czy widzieli już dość Anomalii, by wiedzieć, co jest dla nich z
 Nie może sobie przypomnieć imienia [[siegfried|Siegfrieda]], ale wie, jak pocieszyć Don Quixote. Przekonuje ją, że [[strona-czterdziesta-druga|spotkanie po długiej rozłące]] wzrusza bardziej.
 }}
 
+{{opracowanie
+[[odzyskanie|Pyta Dongranga]], czy podoła wyprawie. W filii sam podchodzi do głośnika, rozczarowany, że po tak długiej zapowiedzi usłyszał tylko wyzwiska. [[glos-ze-zlomu|Heathcliff odpycha go]] od puchnącej maszyny.
+}}
+
+{{opracowanie
+Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zapewnia, że nie wziął ich do siebie. Gdy [[najlepszy-pracownik|Ran]] porównuje życie z cudzej łaski do losu karalucha, Gregor przyznaje, że coraz bardziej go złości.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|Na widok przemiany Fiksera]] pyta, czy tylko jemu coś to przypomina. Rodion pamięta robacze gniazdo równie dobrze jak on.
+}}
+
+{{opracowanie
+[[dziura|Nie daje Samjo sprowadzić śmierci kolegi do kwestii odszkodowania]]. Rozmowę przerywa dopiero sam Yi Sang.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Wie, ile wysiłku kosztuje utrzymanie rozumu w ryzach]]. Zastanawia go, że badacze tak długo używają E.G.O. Kończy myśl Ishmael o bliskości Gałęzi i Dongbaek.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Przypomina, że do komputera Shrenne trzeba dotrzeć i wrócić]] bez wzbudzania podejrzeń. Pyta, kto z nich zdoła zachować kamienną twarz.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Woła do ludzi z K Corp.]], że dalej są jeszcze badacze. Trzecia klasa mija go bez odpowiedzi.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Zastanawia się, jak dokładnie firma ich prześwietliła]], skoro każdemu mogła zaoferować coś, czego tak pragnął.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -384,8 +416,4 @@ Robacza ręka i akta, według których jego ciało „zmienia się w tkankę owa
 
 {{opracowanie
 W [[glebia-jazni|Głębi Jaźni]] Gregor mówi o sobie słowami bliskimi pierwszego zdania noweli: „Pewnego ranka, gdy zbudziłem się ze snu, odkryłem, że przemieniłem się w ohydnego szkodnika”. Zaczyna od snu, tak jak Kafka: „Miałem chyba kiedyś niespokojny, koszmarny sen”. U Kafki ojciec rzuca w syna jabłkami. U Gregora z autobusu jabłka wracają w koszmarze o operacji ([[kroje-jablka|Kroję jabłka]]).
-}}
-
-{{opracowanie
-W etapie 4-14 Canto IV pojawia się jako [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] — jego historia to pijacka gadanina: gorzała robi z człowieka „całkiem szczerego gościa”, a przy wielu podwładnych „wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ” ([[ampulki-rozpadu|Ampułki rozpadu]]).
 }}

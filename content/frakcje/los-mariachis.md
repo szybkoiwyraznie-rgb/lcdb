@@ -56,3 +56,9 @@ Kiedy [[gregor|Gregor]] przypomina Aidzie, że hazard miał być zabawą, ona wc
 {{opracowanie
 W [[dystrykt-10|Dystrykcie 10]] ich reguły obowiązują na [[kasyno-poziom-2|drugim poziomie kasyna]]. Wesoły mariachi ostrzega przed gospodarzami następnego piętra: „Oni nie mają pojęcia o zabawie”.
 }}
+
+## Szef z marakasami
+
+{{opracowanie
+W świecie [[szef-los-mariachis-sinclair|Sinclaira]] nowy członek ma poprawić szefowi humor. Wesoły i Żwawy zapewniają, że sami przeszli przez tę próbę. Kiedy pada słowo „piniata”, z głowy nowego tryska krew, a starsi koledzy gratulują mu przyjęcia do grona wodzirejów.
+}}

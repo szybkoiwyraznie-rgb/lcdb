@@ -4,10 +4,10 @@ slug: wicedowodca-klanu-kurokumo-gregor
 tytul: Wicedowódca Klanu Kurokumo
 grzesznik: gregor
 frakcje: [klan-kurokumo]
-kolejnosc: 37
+kolejnosc: 4
 przypisanie: "Season 3: Bon Voyage [Poświęcić Ciało, by Zmiażdżyć Kości]"
 zapis: rozgrywka/zapisy/2026-12-15-241-wicedowodca-klanu-kurokumo-gregor-tozsamosc.md
-streszczenie: "Tożsamość 00 Klanu Kurokumo związana z Gregorem: Cięcie chmur, Czarna chmura, Rozłupanie czarnej chmury, obrona Garda. Historia to pijacka gadanina wicedowódcy o gorzałce i podwładnych."
+streszczenie: "Gregor ostrzega ludzi Klanu przed szermierzem w słomianym kapeluszu. Sam zamierza się z nim zmierzyć."
 pojecia: [tozsamosci]
 utworzono: 2026-12-15
 ---
@@ -15,11 +15,15 @@ utworzono: 2026-12-15
 ## Opis
 
 {{opracowanie
-Tożsamość Wicedowódca Klanu Kurokumo należy do [[klan-kurokumo|Klanu Kurokumo]] — syndykatu, którego wicedowódcą jest [[gregor|Gregor]]. W etapie 4-14 Canto IV walczy z nią cała załoga ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[gregor|Gregor]] trafił do [[klan-kurokumo|Klanu Kurokumo]] z miłości do szermierki. Choć niewielu podzielało jego pasję, szybko awansował na wicedowódcę.
 }}
 
 {{opracowanie
-Włada mieczem po kurokumowsku: Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury, a w obronie staje Garda. Towarzyszą temu jeszcze Kokuuntō oraz Styl miecza Kurokumo — bo jak mówi historia, w Syndykacie „przydatna rzecz ta gorzała”.
+Gregor przekonuje, że poznaje żółtodziobów, kiedy uznają go za nieszkodliwego pijaka i zaczynają mówić szczerze. Właśnie zdradza im tę sztuczkę, leżąc policzkiem na stole. Wierny podwładny na próżno próbuje go uciszyć.
+}}
+
+{{opracowanie
+Kokuuntō i Styl miecza Kurokumo przypominają o tradycji, za którą tęskni. Cięcie chmur, Czarna chmura i Rozłupanie czarnej chmury mają w sobie ten sam obraz, po który sięga przed starciem: „Potniemy ich jak chmurki na niebie!” W obronie służy mu Garda.
 }}
 
 ## Słowa
@@ -140,5 +144,15 @@ I tak zaczęła się wojna o wpływy.
 }}
 
 {{opracowanie
-Historia pokazuje wicedowódcę po pijaku: gorzała robi z człowieka „całkiem szczerego gościa”, a gdy podwładnych jest za dużo, „wystarczy jedno, dwa szczere słowa i już czujesz, co to za typ” — „przydatna rzecz ta gorzała”. Podwładny próbuje ratować powagę („nie myślicie sobie, że szef jest pijusem tylko dlatego, że tak tu teraz leży”), ale Gregor leży pół godziny na stole i bełkocze. Karta opisuje Tożsamość, nie osobę ([[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]]; [[klan-kurokumo|Klan Kurokumo]]).
+Podwładny mówi o terenie, na który zapuszcza się [[rod-ostrza|Ród Ostrza]]. Gregor mówi o zmarnowanych latach. Chciał trafić między mistrzów, a bije się na rozkaz za grosze. Podejrzewa, że po podporządkowaniu Klanu [[kciuk|Kciukowi]] najlepsi szermierze odeszli zakładać własne szkoły. Jego rozmówca boi się choćby usłyszeć taką krytykę.
+}}
+
+{{opracowanie
+W przeddzień starcia podwładny broni powagi szefa. Nazajutrz wystarcza jedno ostrzeżenie Gregora, żeby ludzie Klanu zaczęli szeptać między sobą o przeciwniku w słomianym kapeluszu. Wicedowódca spełnił swój obowiązek. Teraz sam może skrzyżować miecz z człowiekiem, na którego tak czekał.
+}}
+
+## Wieść o wojnie
+
+{{opracowanie
+[[wakashu-klanu-kurokumo-ryoshu|Ryōshū]] dowiaduje się o wojnie od zastępcy. Nie nazywa go po imieniu. Nie mówi też, czy na drugim końcu ulicy czeka Ród Ostrza.
 }}

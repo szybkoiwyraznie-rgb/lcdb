@@ -123,6 +123,7 @@ Osobna strona jednej Tożsamości Grzesznika (ADR 0022, 0023). Na stronie Grzesz
   - Relacje mnogie: `frakcje` (organizacja, z której pochodzi Tożsamość lustrzanego świata — LCB, biuro Fikserów, korporacja albo stowarzyszenie; napędza filtr „Organizacja" listy Tożsamości), `watki`, `konteksty`, `pojecia`.
 
 ### 3.12. `ego` (`content/ego/`)
+- `typ_ego` (wymagane): `ZAYIN`, `Teth`, `He`, `Waw`, `Aleph`. Służy do filtrowania; pole `typ` pozostaje równe `ego`.
 Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzesznika jest kafelek w galerii „E.G.O"; opis, kwestie i szkielet Przebudzenia stoją tutaj. Strona pokazuje pasek jej Grzesznika (skróty, Tożsamości, E.G.O, poprzedni i następny Grzesznik).
 
 `npm run zapis` i build porównują osobno każdą kartę z wpisem o tym samym tytule we wskazanym archiwum. W `## Kwestie` cytujemy w `{{dostawa` i `:::zapis` wszystkie wiersze Aktywacji, Wyzwolenia i E.G.O w szale, z etykietami w kolejności katalogu.
@@ -242,3 +243,9 @@ interpretacje:
 
 - Pole `fragment` musi dokładnie odpowiadać tytułowi istniejącej sekcji `## <fragment>` na tej karcie.
 - Silnik automatycznie wyrenderuje pod tą sekcją zwijany blok `<details class="historia-interpretacji">` z nagłówkiem *Poprzednia wersja*.
+
+### Tagi fabularne Tożsamości i E.G.O
+
+`tagi_karty` to lista nazw w pisowni katalogu, niezależna od redakcyjnych slugów `tagi`. Rozdziel pola wiersza pod tytułem po `·`, a nazwy tagów po przecinkach. Dla Tożsamości najpierw jest przypisanie, potem tagi (`Standard · Fikserzy, Stowarzyszenie Liu`). Dla E.G.O najpierw typ, potem opcjonalne tagi, na końcu przypisanie (`TETH · Bazylizupa · Season 1: Orientation [Hell’s Chicken]`). W archiwum zachowaj oryginalną interpunkcję. W filtrze obie pisownie apostrofu w Hell's Chicken wskazują ten sam sezon. Przy starszych zapisach bez tych danych nie zgaduj tagów. Uzupełnienia od gracza (2026-12-16): Spalona Dziewczynka — Płomień Czwartej Zapałki, Obolały Miś — Gwóźdź Klątwy. Tag sam nie potwierdza spotkania w fabule.
+
+Na karcie E.G.O pokaż nazwę fabularną jako śródtytuł w Opisie. Jeśli kwestie dają podstawę do przypuszczeń, rozwiń je w bloku model, oddzielnie od faktów. Na kartach Tożsamości wykorzystuj tagi wyłącznie jako tło. W żadnym z katalogów nie twórz z nich filtrów.

@@ -40,3 +40,9 @@ Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-b
 {{opracowanie
 [[strona-czterdziesta-druga|Don Quixote]] wypatrywała Siegfrieda na próżno. Vergilius mówi, że zwykle przy tylu gapiach K Corp. wysyła właśnie jego. Dante podejrzewa, że tym razem nikt nie miał zauważyć zdarzenia. Przewodnik nie mówi, czy tak było.
 }}
+
+## Dwie przemilczane sprawy
+
+{{opracowanie
+[[odzyskanie|Yi Sang pyta o brak wsparcia]] po napadzie na laboratorium. Dongrang odpowiada, że trzeba ukryć zamach w sercu Gniazda. Yi Sang odróżnia tę sprawę od wcześniejszej, w którą wplątano niewinne Pióra. Dyrektor mówi o przemilczeniu napaści na pracownię. Nie wyjaśnia, kto oglądał obrazy z ulicy.
+}}

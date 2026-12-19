@@ -71,3 +71,9 @@ Następna scena pokazuje, jak K Corp. pilnuje swojego Tabu. Gdy [[faust|Faust]] 
 {{model pewnosc=40 pytanie="Czy za naruszenie Tabu przez Don Quixote odpowiada cała załoga?"
 Faust mówi o sprawcy. Dante spodziewa się, że strażnicy rozbiorą na części cały oddział. [[tabu|Vergilius]] proponuje jednak, żeby zrzucili wszystko na Don Quixote albo razem załatwili sprawę. Czy ochrona w ogóle pozwoliłaby im wybrać, nie wiemy.
 }}
+
+## Obrót wyrobami Warsztatów
+
+{{opracowanie
+W [[fikser-warsztatu-rozany-klucz-meursault|biurze Różanego Klucza]] Meursault zabiega o rejestrację narzędzia. Tabu stanowi nieautoryzowany obrót. [[fikser-warsztatu-rozany-klucz-gregor|Gregor]] może tymczasem bez zgody [[stowarzyszenie-tres|Tres]] pracować nad maszyną, której sam używa.
+}}

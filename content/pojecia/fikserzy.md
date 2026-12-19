@@ -161,3 +161,9 @@ W [[lcd|LCD]] pracują Fikserzy, których specjalnością jest doradzanie w spra
 {{opracowanie
 [[fikser-biura-hak-hong-lu|Hong Lu]] ze zdziwieniem odkrywa, że jako Fikser ma mniej swobody niż dawniej. W [[biuro-hak|Biurze Hak]] nie wolno zabijać bez powodu. Meursault skarży się z kolei, że za dodatkowe ofiary nikt mu nie dopłacił.
 }}
+
+## Stopień a klasa
+
+{{opracowanie
+[[pierwsza-klasa|Don Quixote słyszy o ratownikach pierwszej klasy]] i myśli o Fikserach pierwszego stopnia. Samjo wyjaśnia, że w Gnieździe wyższy numer klasy oznacza wyższą pozycję.
+}}

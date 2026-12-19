@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: ZAYIN
 slug: emiter-wyobrazen
 tytul: Emiter Wyobrażeń
 grzesznik: faust

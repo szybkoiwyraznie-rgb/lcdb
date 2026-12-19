@@ -25,6 +25,12 @@ interpretacje:
     pewnosc_poprzedniego: 60
     poprzednio: |
       Faust nie szuka Gałęzi oczami: mówi, że „w pobliżu nie ma Złotej Gałęzi. Inaczej Dante zareagowałby nieco żywiej”. Reakcją Dantego ma więc być fizyczny sygnał w głowie — pokrewny temu, który czuł już na słowie „[[aspekt|Aspekt]]”, gdy [[pantera|Pantera]] wspominała o jego wyryciu przy wymianie głowy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]), a Vergilius obiecywał go wyryć w zamian za odzyskanie esencji ([[zakres-obowiazkow|Zakres obowiązków]]). Jeśli zegar reaguje na obecność Gałęzi, Dante jest żywym kompasem wyprawy, a Faust potrafi ten kompas odczytywać. Opowieść nie mówi jeszcze, jak dokładnie objawia się to wyczuwanie.
+  - data: "2026-12-17 00:25"
+    fragment: "Analiza"
+    zmiana: "W filii K Corp. Dante sam mówi o rezonansie, zanim zobaczy Gałąź."
+    pewnosc_poprzedniego: 60
+    poprzednio: |
+      Faust spodziewała się żywszej reakcji Dantego w pobliżu Gałęzi. W [[pogrzeb-w-ustach|Barze u Eunbong]] znowu mówi o związku Gałęzi z jego głową, ale chodzi o te, które już zebrali, a skutkiem miałoby być rozumienie cudzej mowy. To kolejna poszlaka na rzecz rezonansu, nie dowód, że zegar wskazuje drogę do następnej Gałęzi.
 utworzono: 2026-12-01
 
 ---
@@ -136,6 +142,6 @@ Nie wiadomo, do kogo należy ręka z „lakierem w taki wzorek”. Gregor przypi
 Gregor rozpoznaje wzór lakieru: jeśli to ręka „tej osoby”, to nigdy go nie wypuści — a wcześniej wyznaje: „Nigdy w życiu niczego nie zrobiłem z własnej woli”. Mówi też, że „Ani koszmar, ani droga… nigdy nie wymknęły się spod kontroli tej osoby”. Jedyną kobietą z przeszłości Gregora o takiej władzy nad jego losem jest dyrektorka [[hermann|Hermann]], która osobiście go operowała ([[u-nas-niby-bylo-inaczej|U nas niby było inaczej?]]; [[prezent-dla-syna|Prezent dla syna]]). Przeciw: w Głębi Jaźni obrazy przybierają potworne rozmiary i łączą różne wspomnienia, a opowieść nie pokazuje dłoni Hermann w rzeczywistości.
 }}
 
-{{model pewnosc=60 pytanie="Czy zegar Dantego wyczuwa Złotą Gałąź?"
-Faust spodziewała się żywszej reakcji Dantego w pobliżu Gałęzi. W [[pogrzeb-w-ustach|Barze u Eunbong]] znowu mówi o związku Gałęzi z jego głową, ale chodzi o te, które już zebrali, a skutkiem miałoby być rozumienie cudzej mowy. To kolejna poszlaka na rzecz rezonansu, nie dowód, że zegar wskazuje drogę do następnej Gałęzi.
+{{model pewnosc=85 pytanie="Czy zegar Dantego wyczuwa Złotą Gałąź?"
+Faust oczekuje żywszej reakcji Dantego. W [[numer-seryjny|filii K Corp.]] to Dante pierwszy mówi, że czuje bliski rezonans, a dopiero później widzi Gałąź w dłoni Dongbaek. Potrafi więc wyczuć jej bliskość. Czy odpowiada za to sam zegar, pozostaje otwarte.
 }}

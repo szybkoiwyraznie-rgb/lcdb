@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: ZAYIN
 slug: z-lotu-wrony
 tytul: Z Lotu Wrony
 grzesznik: yi-sang

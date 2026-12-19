@@ -3,7 +3,7 @@ typ: frakcja
 slug: dzial-ulepszania-zasobow-zywnosci
 tytul: Dział Ulepszania Zasobów Żywności K Corp.
 rodzaj: wydzial
-postacie: [samjo, dongrang, shrenne]
+postacie: [samjo, dongrang]
 epizody: [kurczaki-w-gniezdzie, klient-i-galaz]
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie, anomalie, osobliwosc]
@@ -13,27 +13,29 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Nazwa działu i laboratorium widnieje na wizytówce, którą [[samjo|Samjo]] wręcza Grzesznikom po walce. Pracownik [[k-corp|K Corp.]] dobrze zna rodowody kur z [[bodhisattwa-chicken|Bodhisattwa Chicken]]. Nie wiadomo, czy jego laboratorium ma związek z ich hodowlą.
+Dział [[k-corp|K Corp.]], którym kieruje [[dongrang|Dongrang]]. Nazwa widnieje na wizytówce jego sekretarza, [[samjo|Samjo]]. Zespół zdobył puchar za Najlepszy Dział. [[shrenne|Shrenne]] z sąsiedniego działu uważa, że firma marnuje pieniądze na jego przywileje.
 }}
 
+## Sprawdzian
+
 {{opracowanie
-W Canto IV okazuje się, że dział ma siedzibę w wysokim budynku [[laboratorium-k-corp|laboratorium]] w Gnieździe K Corp., a dyrektorem jest [[dongrang|Dongrang]]. Prowadzi badania nad ulepszaniem zwierząt hodowlanych przy użyciu pocisków HP ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
+[[raport-samjo|Samjo donosi dyrektorowi o rozwiązaniu Zniekształcenia]]. Przy kolejnym spotkaniu przyznaje, że chciał w ten sposób wypróbować Limbus Company. [[puste-biurka|Faust zarzuca badaczom]], że upozorowali przypadek, aby zebrać dane o Anomaliach. Dongrang tłumaczy, że mieli trudności z odróżnieniem obu zjawisk.
 }}
 
-## Raport
+## Utracona pracownia
 
 {{opracowanie
-[[samjo|Samjo]] zgłasza [[dongrang|dyrektorowi Dongrangowi]] rozwiązanie Zniekształcenia i zapowiada gości. Nie mówi, co pracownicy laboratorium mieliby robić z Grzesznikami ([[raport-samjo|Raport Samjo]]).
+Zespół stracił część ludzi w zamachu na pracownię w [[filie-l-corp|filii L Corp.]] Za jej odzyskanie [[umowa-z-k-corp|Samjo oferuje prawo własności do Złotej Gałęzi]].
 }}
 
-## Zleceniodawca i umowa
+## Badania
 
 {{opracowanie
-Dongrang zostaje zleceniodawcą Limbus Company ([[zleceniodawca|Zleceniodawca]]), a Samjo formułuje umowę: odbicie pracowni zespołu Dongranga, przejętej przez terrorystów w [[filie-l-corp|filii L Corp.]], w zamian za prawo własności do znalezionej Złotej Gałęzi — przy świadku z biura kontraktowego 1. stopnia ([[puste-biurka|Puste biurka]]; [[umowa-z-k-corp|Umowa z K Corp.]]; [[zlote-galezie|Złote Gałęzie]]).
+W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang bada, jak wykorzystać regenerację w hodowli. [[ampulki-rozpadu|O funduszach na ulepszanie ampułek]] woli nie wspominać Shrenne.
 }}
 
-## Pracownia ulepszania
+## Obiecana kolacja
 
 {{opracowanie
-W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang pokazuje, jak „kury bez końca odcina się skrzydła i nogi”, żeby „jeść dobre mięso bez końca”. [[yi-sang|Yi Sang]] nazywa to „zwykłą hodowlą”, a Samjo broni techniki „jakościowym dobrobytem” obywateli ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[surowe-kury|Kto dowodzi surowymi kurami?]]).
+[[chce-zyc|Jeden z badaczy]] błaga Dongranga o ratunek. Dyrektor jest gotów oddać informacje za życie podwładnego. Obiecał zespołowi mięso z grilla. Napastnik nie chce informacji.
 }}

@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: ZAYIN
 slug: wbity-harpun
 tytul: Wbity Harpun
 grzesznik: ishmael

@@ -229,6 +229,30 @@ Od chwili, gdy dowiaduje się o kliencie, widzi już przed sobą sławę Fikserk
 Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na granicy]] zapamiętała, że mają się zobaczyć, kiedy sama zostanie wspaniałą Fikserką. Gdy słyszy, że bohater lubi publiczność, w jego obronie przywołuje [[strona-czterdziesta-druga|piąty wiersz strony 42]] autobiografii.
 }}
 
+{{opracowanie
+[[skad-bierze-sie-czas|Osłania innych razem z Meursaultem]]. Siła wybuchu rzuca ją na filar. Nie odpowiada na pytanie Dongranga o pobudki. To na nią wskazuje ranny Heathcliff, ponaglając Dantego.
+}}
+
+{{opracowanie
+[[numer-seryjny|Przypomina Yi Sangowi o spotkaniu z mężczyzną w ciemnych okularach]]. W holu otwiera [[gwiazdozbiory|książkę o gwiazdach]]. Pierwsza zauważa, że mimo napadu nikt na dole nie ucieka.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Pomysłowość badaczy]] stawia ją przed zagadką. Czy można być równocześnie mądrym człowiekiem i złoczyńcą?
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Zgłasza się na ochotniczkę]]. Zanim zdąży zapewnić, jak dobrze tym razem sobie poradzi, Dante wywołuje Meursaulta.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Pierwszą klasę bierze za odpowiednik Fikserów pierwszego stopnia]]. Kiedy Samjo wyprowadza ją z błędu, tym goręcej broni godności ratowników.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Milczy, kiedy pozostali odtwarzają obietnicę firmy]]. Nie zdradza, czego sama chciała w dniu przyjęcia do pracy.
+}}
+
 ## Relacje
 
 {{opracowanie

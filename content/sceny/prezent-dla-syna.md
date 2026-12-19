@@ -213,7 +213,7 @@ Yuri mówi: „To co niby miałam zrobić? To grzech, że przeżyłam?”, a Gre
 }}
 
 {{opracowanie
-Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”, a Jia Huan: „Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.”. Outis komentuje: „Istny zjazd po latach”. Grupę Hermann znają więc Yi Sang i Hong Lu ([[yi-sang|Yi Sang]]; [[hong-lu|Hong Lu]]).
+Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Hong Lu mówi do Jia Huana: „…Dawno się nie widzieliśmy, bracie.”, a Jia Huan: „Wiesz, że twoje ubranie śmierdzi? Szkoda, że rodzina nie widzi cię w tym stanie.”. Outis komentuje: „Istny zjazd po latach”. Dopiero [[dziura|po spotkaniu z Dongbaek]] Yi Sang nazwie to, co łączyło go z Gubo: Koło Dziewięciu. Wśród ludzi Hermann dawnych znajomych rozpoznają Yi Sang i Hong Lu ([[yi-sang|Yi Sang]]; [[hong-lu|Hong Lu]]).
 }}
 
 {{opracowanie

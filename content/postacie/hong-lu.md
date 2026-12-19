@@ -158,6 +158,22 @@ Pyta o kolejny cel podróży jak o wycieczkę. Nawet po wyjściu z autobusu, gdy
 Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że właśnie z jego talentu do widowisk korzysta [[k-corp|K Corp.]] podczas [[strona-czterdziesta-druga|publicznych występów]].
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Pyta, kim są ludzie Sojuszu]]. Outis nie chce poznawać ich wartości. Hong Lu obstaje przy pytaniu i dzięki temu słyszy od Samjo o dawnej badaczce.
+}}
+
+{{opracowanie
+[[dziura|Pyta, czy Dongrang rozmyślnie przyprowadził Yi Sanga]]. W drodze powrotnej przypomina o [[napad|Anomaliach w jajach]].
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Zastanawia się, czemu sala projekcyjna]] wymaga tak ścisłej ochrony.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Przeciwstawia pewności Marile’a przykład starszych ze swojej rodziny]]. Przypisuje im większą wiedzę niż sobie, a przecież chętnie korzystali z tego, czego wyrzekł się Sojusz.
+}}
+
 ## Relacje
 
 {{opracowanie

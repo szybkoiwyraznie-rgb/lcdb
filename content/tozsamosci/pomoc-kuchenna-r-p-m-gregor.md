@@ -4,7 +4,7 @@ slug: pomoc-kuchenna-r-p-m-gregor
 tytul: Pomoc kuchenna R.P.M.
 grzesznik: gregor
 frakcje: [r-p-m]
-kolejnosc: 36
+kolejnosc: 3
 przypisanie: "Season 1: Orientation [Hell's Chicken]"
 zapis: rozgrywka/zapisy/2026-12-12-205-pomoc-kuchenna-r-p-m-gregor-tozsamosc.md
 streszczenie: "Gregor jako pomoc kuchenna w R.P.M. — lokalu Ryōshū w Zaułkach Smaku, który robi paszteciki z ludzkiego mięsa. Zbiera po łbie, ucząc się gotować, wciąga ofiary do magazynu i żali się na nazwę lokalu, a pod koniec mówi o szefowej: „na razie trzeba jej słuchać. Na razie.”"

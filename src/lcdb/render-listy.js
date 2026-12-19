@@ -5,7 +5,7 @@
 import { escapeHtml, badgePewnosci, PROGI_PEWNOSCI } from './markdown.js';
 import { hrefDlaSlug, hrefListy, hrefKotwicy } from './links.js';
 import { dajDane, stronyTypu, wszystkieHipotezy, sortujHipotezyLifo, progiHipotez } from './data.js';
-import { czyGrzesznik, nazwaPrzypisania } from './registry.js';
+import { TYPY_EGO, czyGrzesznik, nazwaPrzypisania } from './registry.js';
 import {
   naglowekStrony, okruszki, stanPusty, nazwaTypu, nazwaRodzaju, odmiana, NAZWY_TYPU, chipTypu,
 } from './render.js';
@@ -38,7 +38,7 @@ const POLA_FILTRU = {
   kontekst: [{ pole: 'rodzaj', etykieta: 'Rodzaj dzieła' }],
   pojecie: [{ pole: 'rodzaj', etykieta: 'Kategoria' }],
   tozsamosc: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'frakcje', etykieta: 'Organizacja', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
-  ego: [{ pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
+  ego: [{ pole: 'typ_ego', etykieta: 'Typ' }, { pole: 'grzesznik', etykieta: 'Grzesznik', zEncji: true }, { pole: 'przypisanie', etykieta: 'Przypisanie' }],
   przeciwnik: [{ pole: 'frakcje', etykieta: 'Frakcja', zEncji: true }],
 };
 
@@ -101,7 +101,7 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
   const grupyHtml = [];
 
   for (const { pole, etykieta, zEncji } of definicje) {
-    const wartosci = [...new Set(wszystkie.flatMap((s) => {
+    const wartosci = pole === 'typ_ego' ? TYPY_EGO : [...new Set(wszystkie.flatMap((s) => {
       const w = s[pole];
       return Array.isArray(w) ? w : [w];
     }).filter(Boolean))]
@@ -114,12 +114,19 @@ function pasekFiltrow(typ, wszystkie, zapytanie) {
     // Przypisanie pokazujemy nawet przy jednej wartości: filtr, który znika, wygląda jak brak filtra.
     if (wartosci.length < 2 && pole !== 'przypisanie') continue;
     const aktywna = zapytanie[pole] ?? '';
-    const linkWszystkie = hrefListy(typ);
+    const adresFiltra = (wybor) => {
+      const parametry = ['ego', 'tozsamosc'].includes(typ) ? { ...zapytanie } : {};
+      if (wybor) parametry[pole] = wybor;
+      else delete parametry[pole];
+      const query = Object.entries(parametry).map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v)}`).join('&');
+      return escapeHtml(hrefListy(typ) + (query ? `?${query}` : ''));
+    };
+    const linkWszystkie = adresFiltra('');
     const przyciski = [
       `<a class="filtr-przycisk${aktywna === '' ? ' aktywny' : ''}" href="${linkWszystkie}">wszystkie</a>`,
       ...wartosci.map((w) => {
         const podpis = zEncji ? (dane.strony[w]?.tytul ?? w) : nazwaRodzaju(w);
-        const href = `${linkWszystkie}?${pole}=${encodeURIComponent(w)}`;
+        const href = adresFiltra(w);
         return `<a class="filtr-przycisk${aktywna === String(w) ? ' aktywny' : ''}" href="${href}">${escapeHtml(podpis)}</a>`;
       }),
     ].join(' ');
@@ -135,6 +142,7 @@ function podtytulKarty(strona) {
   if (strona.typ === 'tozsamosc' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
   if (strona.typ === 'tozsamosc' && strona.przypisanie) czesci.push(strona.przypisanie);
   if (strona.typ === 'ego' && dane.strony[strona.grzesznik]) czesci.push(dane.strony[strona.grzesznik].tytul);
+  if (strona.typ === 'ego') czesci.push(`Typ: ${strona.typ_ego}`);
   if (strona.typ === 'ego' && strona.przypisanie) czesci.push(strona.przypisanie);
   if (strona.rola) czesci.push(nazwaRodzaju(strona.rola));
   if (strona.rodzaj) czesci.push(nazwaRodzaju(strona.rodzaj));
@@ -215,6 +223,10 @@ function grupyRozdzialowHtml(elementy) {
 }
 
 export function renderLista(typ, zapytanie = {}) {
+  if ('tagi_karty' in zapytanie) {
+    zapytanie = { ...zapytanie };
+    delete zapytanie.tagi_karty;
+  }
   if (zapytanie.przypisanie) {
     zapytanie = { ...zapytanie, przypisanie: nazwaPrzypisania(zapytanie.przypisanie) };
   }

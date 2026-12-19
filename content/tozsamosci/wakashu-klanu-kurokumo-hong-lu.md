@@ -110,3 +110,9 @@ Kashira złości się na bezczelne odzywki najniższego z rang: „Trochę już 
 {{model pewnosc=75 pytanie="Czemu kashira trzyma przy sobie Hong Lu?"
 Odpowiedź opowieści brzmi dwojako: „Trzeba ci przyznać, że do ludzi to masz rękę jak nikt…” i „chyba nigdy nie odmawiał, kiedy mu coś zlecono” — bezczelność wakasha przechodzi, bo jego zręczność w ludziach i posłuch w zleceniach opłacają się kashirze. Hong Lu sam gra w tę układankę: wybiera ludzi i sprawy po swojemu, a na przypomnienie hierarchii dostaje tylko śmiech szefa.
 }}
+
+## Talent i pobłażliwość
+
+{{opracowanie
+Kashira ceni u Hong Lu rękę do ludzi. [[wakashu-klanu-kurokumo-ryoshu|Ryōshū]] słyszy od zastępcy, że przed surową karą chroni ją ręka do miecza.
+}}

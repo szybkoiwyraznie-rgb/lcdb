@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: ZAYIN
 slug: kraina-zludzen
 tytul: Kraina Złudzeń
 grzesznik: hong-lu

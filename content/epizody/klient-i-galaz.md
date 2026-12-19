@@ -6,13 +6,13 @@ rozdzial: canto-iv-niezmienny
 kolejnosc: 1
 rodzaj: glowny
 status: rozegrane
-etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14"]
-sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu]
-postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne]
+etapy_bez_fabuly: ["4-4", "4-5", "4-11", "4-13", "4-14", "4-19", "4-20", "4-23", "4-24", "4-25", "4-31", "4-32", "4-34", "4-36", "4-37", "4-39", "4-40", "4-42", "4-44", "4-46"]
+sceny: [sam-oddech, pierwszy-znalazca, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga, zleceniodawca, rekrutacja, puste-biurka, umowa-z-k-corp, ampulki-regeneracyjne, organizacja-terrorystyczna, ampulki-rozpadu, odzyskanie, gwar-w-drodze, wiek-czlowieka, glos-ze-zlomu, glos-z-nagrania, najlepszy-pracownik, skad-bierze-sie-czas, zdrajca, zakazana-ampulka, czerwona-linia, numer-seryjny, wypchana-chwila, wieczor-romantechniki, dziura, napad, gwiazdozbiory, spelniona-umowa, chce-zyc, sprytny-zloczynca, pilne-wezwanie, chwalebna-przeszlosc, pierwsza-klasa, wiek-bez-techniki, propozycja-pracy]
+postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran, dongbaek]
 miejsca: [mephistopheles, spustoszone-ulice-k-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp, filie-l-corp]
-frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, rod-ostrza, klan-kurokumo]
+frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz, kolo-dziewieciu, stowarzyszenie-shi]
 watki: [polujacy-na-zlote-galezie, utracona-pamiec-dantego, kamery-w-gniezdzie, surowe-kury]
-pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci]
+pojecia: [zlote-galezie, cofanie-zegara, anomalie, znieksztalcenie, skrzydla, fikserzy, lochy-lustra, lustrzana-kolej-refrakcyjna, osobliwosc, tozsamosci, technologia, ampulkowy-pomocnik]
 dzielnice: [dystrykt-11]
 utworzono: 2026-12-12
 ---
@@ -36,23 +36,71 @@ Po walce z dronami [[niebieskawa-ciecz|Sinclair dostrzega niebieskawą ciecz]]. 
 }}
 
 {{opracowanie
-[[zleceniodawca|Samjo prowadzi ich do dyrektora Dongranga]], a w cztery oczy Dongrang prosi Dantego o udawanie, że nie zna jednego z jego pracowników — „dawnego przyjaciela”.
+[[zleceniodawca|Samjo wita załogę w holu]]. W obecności sekretarza [[rekrutacja|Dongrang wyjawia Dantemu]], że wśród Grzeszników ma dawnego przyjaciela. Prosi, by Dante udawał, że nic nie wie o ich znajomości.
 }}
 
 {{opracowanie
-[[rekrutacja|W laboratorium]] pojawia się [[shrenne|Shrenne]], a [[puste-biurka|w pracowni]] okazuje się, że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo zawiera umowę]]: odbicie pracowni w zamian za Złotą Gałąź, przy świadku z biura kontraktowego.
+W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektorem wynika]], że zespół Dongranga stracił ludzi w ataku terrorystycznym na filię L Corp. [[umowa-z-k-corp|Samjo przedstawia warunki]]: odbicie pracowni w zamian za Złotą Gałąź. Podpisaniu umowy ma towarzyszyć świadek z biura kontraktowego.
 }}
 
 {{opracowanie
-[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang nazywa to „zwykłą hodowlą”, a scena urywa się na zapowiedź walki.
+[[ampulki-regeneracyjne|W pracowni ulepszania]] Dongrang pokazuje kury, którym bez końca odcina się skrzydła i nogi. Yi Sang patrzy na dyrektora i mówi: „Nie, to zwykła hodowla.” Dongrang powtarza za nim ostatnie słowo.
 }}
 
 {{opracowanie
-[[organizacja-terrorystyczna|W pracowni Dongranga wtargnęli członkowie Sojuszu Wyzwolenia Techniki]] — ci sami, którzy zajęli pracownię w filii L Corp. — i wypuścili prymitywne roboty bojowe. Ochrona K Corp. ginie mimo ampułek regeneracyjnych, które w kilka sekund przywracają rany.
+[[organizacja-terrorystyczna|Do laboratorium wdziera się Sojusz Wyzwolenia Techniki]]. Dongrang potwierdza, że to oni zajęli filię. Ishmael patrzy, jak ochroniarze nawet nie odwracają głów, gdy roboty tną ich kolegę na kawałki. Hong Lu zastanawia się, czy Grzesznicy też kiedyś tak zobojętnieją.
 }}
 
 {{opracowanie
-[[ampulki-rozpadu|W etapie 4-12 dron K Corp. odmawia Rodion ampułki przy złamaniu]] — a gdy Dante chce się odsunąć, strzela weń ampułką rozpadu dla „dezerterów”. Ishmael przyjmuje cios i się rozpuszcza; Dante obraca zegar.
+[[ampulki-rozpadu|Dron odmawia Rodion leczenia]], bo straciła za mało krwi. Sinclair widzi, jak ochroniarze sami odcinają sobie kończyny, żeby dostać ampułkę. Gdy Dante próbuje się oddalić, dron bierze go za dezertera. Ishmael zasłania go ręką. Jej ciało zaczyna się rozpadać. Dante obraca zegar.
+}}
+
+{{opracowanie
+[[odzyskanie|Shrenne sprowadza posiłki]]. Napastnicy wycofują się. Do filii idą także badacze i Fikserzy z Warsztatu Różany Klucz. [[gwar-w-drodze|Gwar rozmów]] nie milknie nawet u celu. [[wiek-czlowieka|Dongrang zapowiada kres ery człowieka]], a po walce z robotami zachwyca się pomysłowością przeciwników. [[glos-ze-zlomu|Heathcliff w ostatniej chwili odpycha Gregora od maszyny]].
+}}
+
+{{opracowanie
+[[glos-z-nagrania|Samjo wspomina wyróżnioną badaczkę K Corp.]] W korytarzu Sinclair rozpoznaje głos, którym przemawiały maszyny. [[najlepszy-pracownik|Ran odmawia poddania się]]. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi wygodę w przywracaniu ciał. Dante zastanawia się, skąd bierze się czas.
+}}
+
+{{opracowanie
+[[zdrajca|Outis chce przerwać wyprawę]]. Meursault jest pewien, że ktoś zdradził ich w chwili wymarszu. Gdy Dongrang proponuje próbę z pigułką prawdy, Niko odmawia. Po chwili mierzy już do niedawnych towarzyszy.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|Pomocnik Niko]] słyszał zakaz od samej Shrenne. Dopiero kiedy Dongrang wbija mu ampułkę, Fikser dowiaduje się na własnej skórze, czego miał uniknąć.
+}}
+
+{{opracowanie
+[[czerwona-linia|Shrenne ginie]], zanim wyjaśni, czyje łzy nie przestają płynąć. [[numer-seryjny|Yi Sang przyznaje, że rozpoznał Dongranga już przy hodowli kur]]. Obaj znają kobietę, która [[wypchana-chwila|przebija Yi Sanga Gałęzią]]. Po powrocie do życia mówi Dantemu o [[dziura|rozpadzie Koła Dziewięciu]].
+}}
+
+{{opracowanie
+[[napad|Drugi atak]] sprowadza grupę z powrotem do laboratorium. W holu Don Quixote otwiera [[gwiazdozbiory|bajkę o uzdrawiającym deszczu]]. Piętro wyżej [[chce-zyc|przejęty pomocnik]] zmusza ludzi K Corp. do walki z Grzesznikami.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Sojusz przyniósł z filii sprzęt Lobotomy Corporation]]. Gregor chce wiedzieć, jak badacze znoszą tak długi kontakt z E.G.O. Odpowiedź Faust prowadzi Ishmael i Gregora do podejrzenia, że Dongbaek jest z Gałęzią w laboratorium.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Kiedy Dongranga wzywa Alfons]], Outis dowiaduje się, że komputer Shrenne jest włączony. Dante ma nadzieję znaleźć ślad korespondencji z Ran. O dyskretne sprawdzenie komputera prosi Meursaulta.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Meursault recytuje wiadomość z poczty Shrenne]]. Badaczka chce wyrzec się dobrobytu, jeżeli jego ceną jest cudze cierpienie. Ishmael przypomina, jak Sojusz obszedł się z badaczami.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Dongrang wraca z Samjo]]. Podejrzewa, że Dongbaek ruszyła do sali projekcyjnej na szczycie laboratorium. Ma już zgodę, a resztą formalności zajmie się Samjo.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Marile stoi wśród ciał badaczy]]. Zamiast wskazać drogę do przywódcy, pyta, kim są ludzie, których Ran i Shrenne nie uwzględniły w swoich rachubach. Najbliżej porozumienia jest z Heathcliffem.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Na pustym biurku widniało imię Yi Sanga]]. Pytanie o to, czy Dongrang chce go zatrudnić, prowadzi do innego. Co każdemu z nich obiecała Limbus Company?
 }}
 
 ## Przeciwnicy
@@ -70,9 +118,65 @@ Kiedy znikają drony, zostaje jeden [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawi
 }}
 
 {{opracowanie
-Napad na pracownię prowadzą [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]] wysłane przez [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. W kolejnej odsłonie (etap 4-11, bez fabuły) przeciwnikiem jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[organizacja-terrorystyczna|W laboratorium]] naprzeciw Grzeszników stają kolejno dwie takie same grupy maszyn. W każdej są dwa [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i trzy [[prymitywny-robot-z-kula-burzaca|z kulą burzącą]].
 }}
 
 {{opracowanie
-W kolejnych atakach na K Corp. (etapy 4-12 i 4-13) Sojusz wystawia [[ukonczony-robot-z-pila-tarczowa|ukończone roboty z piłą]] i [[ukonczony-robot-z-kula-burzaca|ukończone z kulą burzącą]] obok prymitywnych. W ostatniej odsłonie (etap 4-14, bez fabuły) dołącza do nich [[solidny-robot-zlozony|solidny robot złożony]], a przeciwnikiem jest posiadacz tożsamości [[wicedowodca-klanu-kurokumo-gregor|Wicedowódca Klanu Kurokumo]] ([[ampulki-rozpadu|Ampułki rozpadu]]).
+Kolejna piątka ma aż cztery piły: dwie niosą [[ukonczony-robot-z-pila-tarczowa|ukończone roboty]], dwie prymitywne. Piąta maszyna ma kulę burzącą. Potem proporcje się odwracają: na jedną piłę przypadają cztery kule, w tym dwie u [[ukonczony-robot-z-kula-burzaca|ukończonych robotów]].
+}}
+
+{{opracowanie
+Wreszcie nadciągają po dwa prymitywne roboty obu rodzajów. Za nimi podąża druga taka czwórka, a wraz z nią [[solidny-robot-zlozony|solidny robot złożony]].
+}}
+
+{{opracowanie
+W [[wiek-czlowieka|filii L Corp.]] na Grzeszników czeka jeden [[prymitywny-robot-z-pila-tarczowa|prymitywny robot z piłą tarczową]] i cztery [[prymitywny-robot-z-kula-burzaca|prymitywne roboty z kulą burzącą]].
+}}
+
+{{opracowanie
+W kolejnych dwóch piątkach są po jednym prymitywnym robocie z piłą i z kulą. Najpierw towarzyszą im dwa [[ukonczony-robot-z-pila-tarczowa|ukończone z piłą]] i jeden [[ukonczony-robot-z-kula-burzaca|ukończony z kulą]], potem odwrotnie. W następnej grupie miejsce prymitywnego robota z kulą zajmuje [[solidny-robot-zlozony|solidny robot złożony]]. Na koniec nadciągają dwie pary prymitywnych maszyn, po parze obu rodzajów. Za nimi idą dwa ukończone roboty z piłą, jeden z kulą i dwa złożone.
+}}
+
+{{opracowanie
+[[szef-warsztatu-rozany-klucz-niko|Niko]] staje przeciw grupie z jednym [[dumny-fikser-rozany-klucz|Dumnym]] i dwoma [[drzacy-fikser-rozany-klucz|Drżącymi Fikserami]].
+}}
+
+{{opracowanie
+Najpierw nadchodzą dwaj Dumni i dwaj Drżący. W kolejnej grupie towarzyszy takiej czwórce [[pewny-siebie-fikser-rozany-klucz|Pewny siebie Fikser]]. Potem przy jednym z każdego rodzaju pojawia się [[solidny-robot-zlozony|Solidny robot złożony]]. Wreszcie naprzeciw Grzeszników stają dwaj Pewni siebie, Dumny i Drżący. Na pomoc przychodzą im jeszcze jeden Pewny siebie, jeden Dumny, jeden Drżący i sam Niko.
+}}
+
+{{opracowanie
+W [[chce-zyc|korytarzu]] każdej grupie towarzyszy jeden [[zhakowany-dron-regeneracyjny-k-corp|Zhakowany dron regeneracyjny K Corp.]]. Najpierw stają przy nim dwaj [[przerazony-ochroniarz-k-corp|Przerażeni]] i jeden [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz punktu kontrolnego]]. Potem kolejnej parze Przerażonych towarzyszy [[zaniepokojony-pracownik-k-corp|Zaniepokojony pracownik 1. klasy]]. Na końcu nadchodzi czworo [[zastraszony-pracownik-k-corp|Zastraszonych pracowników 1. klasy]].
+}}
+
+{{opracowanie
+W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzesznikom piątka z [[sojusz-wyzwolenia-techniki|Sojuszu]]. Za każdym razem dwóch ludzi używa [[lobotomy-e-g-o-chlupot|Chlupotu]], a trzech nosi [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]].
+}}
+
+{{opracowanie
+W kolejnych trzech piątkach pojawiają się nowe odmiany obu rodzajów sprzętu. Najpierw obok dwóch nosicieli [[lobotomy-e-g-o-chlupot|Chlupotu]] i jednego [[lobotomy-e-g-o-czerwony-arkusz|Czerwonego Arkusza]] walczy dwóch z Arkuszem zdolnym do pętania. Potem przy takiej samej trójce staje dwóch z Chlupotem wprawiającym w upojenie. W ostatniej piątce wszyscy mają już te odmiany: dwóch Chlupot, trzech Arkusz.
+}}
+
+{{opracowanie
+W trzech kolejnych starciach po [[chwalebna-przeszlosc|powrocie Meursaulta]] walczy po dwóch [[strachliwy-ochroniarz-k-corp|strachliwych ochroniarzy]] i dwóch [[zaniepokojony-pracownik-k-corp|zaniepokojonych pracowników pierwszej klasy]]. Każdej czwórce towarzyszy jeden [[zhakowany-dron-regeneracyjny-k-corp|dron]], ostatniej już innej odmiany.
+}}
+
+{{opracowanie
+Po [[pierwsza-klasa|powrocie Dongranga]] dwukrotnie walczą dwaj zastraszeni pracownicy pierwszej klasy. Najpierw towarzyszą im jeden zaniepokojony pracownik i przejęty dron drugiej odmiany, potem dwaj zaniepokojeni bez drona. Za każdym razem na pomoc przychodzi dwóch nosicieli Chlupotu i dwóch Czerwonego Arkusza, wszyscy z drugą odmianą sprzętu.
+}}
+
+{{opracowanie
+W [[wiek-bez-techniki|starciu z Sojuszem]] trzech ludzi nosi Chlupot, dwóch Czerwony Arkusz. Na pomoc przychodzą kolejny z Chlupotem i dwaj z Arkuszem. Cała ósemka używa drugich odmian. Osobno dołącza [[marile|Marile]] z własnym Arkuszem.
+}}
+
+{{opracowanie
+Po [[wiek-bez-techniki|starciu z Marile’em]] przy dwóch zastraszonych i dwóch zaniepokojonych pracownikach pierwszej klasy znów pojawia się przejęty dron drugiej odmiany.
+}}
+
+{{opracowanie
+Po [[propozycja-pracy|rozmowie o zatrudnieniu]] trzej nosiciele Chlupotu i dwaj Czerwonego Arkusza walczą razem. W następnym starciu taka sama piątka przychodzi jako wsparcie. W obu grupach wszyscy noszą drugie odmiany sprzętu.
+}}
+
+{{opracowanie
+Po [[propozycja-pracy|rozmowie o umowie]] przy dwóch zaniepokojonych pracownikach pierwszej klasy i przejętym dronie drugiej odmiany stają dwaj ochroniarze, jeden przerażony, drugi skamieniały. Wspiera ich pięcioro ludzi Sojuszu.
 }}
