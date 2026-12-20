@@ -16,7 +16,7 @@ utworzono: 2026-12-01
 {{opracowanie
 Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapie [[etap-filia-d-02|Filia D-02]], obok Wspominanego zrozpaczonego i Wspominanego zbłąkanego weterana. Ma te same ciosy co Obdarty i Ostry weterani: zamach i rozpłatanie — najstarsze cięcie w całym Canto I.
 
-„Skorodowany” znaczy zardzewiały: czas i pamięć zjadły tego weterana do rdza. „Wspominany” dokłada źródło: rdza to nie jego wina — ktoś go pamięta po swojemu.
+„Skorodowany” znaczy zardzewiały: czas i pamięć zjadły tego weterana, zostawiając po nim rdzę. „Wspominany” nie opisuje jego przynależności do samotnego widma — na piętrze wraca jako część dawnego oddziału G Corp., razem z dwoma innymi weteranami. Rdza i pamięć są obrazem tej postaci; opowieść nie mówi, co dokładnie wywołało jej rozkład.
 }}
 
 ## Ciosy

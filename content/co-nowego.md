@@ -1,3 +1,7 @@
+## 2026-12-20 — Wspomnienia dawnych żołnierzy
+
+[[rozbici-zolnierze|Weterani]] wracają na piętrze wspomnień razem z dowódcą dawnego G Corp. Ich dawne pochodzenie nie wyjaśnia jednak, czyje wspomnienie odtwarza ich losy.
+
 ## 2026-12-19 — Propozycja pracy
 
 [[propozycja-pracy|Ryōshū zapamiętała imię na plakietce]]. Grzesznicy odtwarzają zdanie, które skłoniło ich do przyjęcia pracy.

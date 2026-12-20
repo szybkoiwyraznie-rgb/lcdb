@@ -74,6 +74,8 @@ Na wejściu do filii, w Holu Zespołu Kontroli i Strefie izolatek, stoją najpie
 W Poczekalni dla personelu, na drugim piętrze, z Dyrektorem z dawnego G Corp. walczą Zahartowany, Posępny i Zgorzkniały. Dyrektor ma Gregorowi za złe dwie rzeczy: „Mało ci było, że sam uciekłeś, to teraz jeszcze zabiłeś dawnych towarzyszy broni, moich ludzi” ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]).
 
 Na Linii obrony 23-7, na trzecim piętrze, przychodzą Wspominani: zrozpaczony, zbłąkany i skorodowany, ze Wspominanym gnijącym dyrektorem z dawnego G Corp. oraz Zgorzkniałym i Zahartowanym weteranami. Po drodze w gruzach słychać też głos zmiażdżonego żołnierza ([[etap-filia-d-02|Filia D-02]]).
+
+Ta warstwa nie przedstawia żołnierzy wyłącznie jako kolejnych napastników spotkanych wcześniej w Zaułkach: przywołuje ich razem z dowódcą dawnego G Corp. i zachowuje układ oddziału. To mocniej wiąże wspominane postaci z wojenną przeszłością, ale nie rozstrzyga, czy odtwarzana jest pamięć samego Tomaha.
 }}
 
 {{model pewnosc=95 pytanie="Czy Rozbici Żołnierze to weterani dawnego G Corp.?"
