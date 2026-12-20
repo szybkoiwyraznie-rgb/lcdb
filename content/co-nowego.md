@@ -1,3 +1,7 @@
+## 2026-12-20 — Wyposażenie w rękach Marile
+
+[[lobotomy-e-g-o-czerwony-arkusz-marile|Marile walczy Czerwonym Arkuszem]] używanym również przez pozostałych członków Sojuszu. Jej stan zmienia działanie tego wyposażenia.
+
 ## 2026-12-20 — Wspomnienia dawnych żołnierzy
 
 [[rozbici-zolnierze|Weterani]] wracają na piętrze wspomnień razem z dowódcą dawnego G Corp. Ich dawne pochodzenie nie wyjaśnia jednak, czyje wspomnienie odtwarza ich losy.

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: przerazony-ochroniarz-k-corp
 tytul: Przerażony ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [laboratorium-k-corp]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: niezawodny-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Niezawodny ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Niezawodny ochroniarz punktu kontrolnego K Corp. — ochroniarz hali odpraw, który wznosi Zaporę i obezwładnia cel, a rany leczy Pociskami HP. Dołącza w Canto III, w etapie Tabu 2."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

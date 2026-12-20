@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: oddany-inkwizytor-n-corp
 tytul: Oddany Inkwizytor N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Najzaprawieńszy stopień piechoty Nagel und Hammer: w trzeciej fali wchodzi jako wsparcie, gdy Usłużni i Posłuszni już się zwarli. Bije młotem i gwoździem, a jego Sąd nad herezją jest najmocniejszym ciosem w oddziale."
 frakcje: [n-corp]
 postacie: [dante, sinclair, outis]

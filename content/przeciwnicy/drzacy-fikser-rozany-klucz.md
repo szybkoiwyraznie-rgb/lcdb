@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: drzacy-fikser-rozany-klucz
 tytul: Drżący Fikser Warsztatu Różany Klucz
+tagi_karty: [Fikserzy, Warsztat Różany Klucz]
 dzielnice: [dystrykt-11]
 frakcje: [warsztat-rozany-klucz]
 miejsca: [filie-l-corp]

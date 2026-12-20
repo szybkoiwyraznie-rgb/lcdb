@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: niewzruszony-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Niewzruszony ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Niewzruszony ochroniarz punktu kontrolnego K Corp. — cięższy ochroniarz hali odpraw, który zamiast nacierać zasłania się Osłoną i leczy Pociskami HP. Dołącza w Canto III, w etapie Tabu 2."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

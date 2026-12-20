@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: skamienialy-ochroniarz-k-corp
 tytul: Skamieniały ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [laboratorium-k-corp]

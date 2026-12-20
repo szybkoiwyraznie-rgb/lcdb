@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: lobotomy-e-g-o-czerwony-arkusz-marile
 tytul: "Lobotomy E.G.O::Czerwony Arkusz - Marile"
+tagi_karty: [Sprzęt E.G.O, Sojusz Wyzwolenia Techniki]
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp]
@@ -11,7 +12,7 @@ utworzono: 2026-12-19
 ## Opis
 
 {{opracowanie
-Lobotomy E.G.O::Czerwony Arkusz - Marile. Im bliżej paniki jest [[marile|Marile]], tym mocniej uderza i tym łatwiej go zranić. Kiedy słabnie, przytwierdza więcej talizmanów. Pięć na jednej ofierze wystarcza wtedy, by ją sparaliżować.
+Lobotomy E.G.O::Czerwony Arkusz - Marile to odmiana Czerwonego Arkusza używana także przez pozostałych członków Sojuszu, nie odrębna istota. Jej własny stan zmienia jednak rytm tego wyposażenia: im bliżej paniki jest [[marile|Marile]], tym mocniej uderza i tym łatwiej go zranić. Kiedy słabnie, przytwierdza więcej talizmanów. Pięć na jednej ofierze wystarcza wtedy, by ją sparaliżować.
 }}
 
 ## Ciosy

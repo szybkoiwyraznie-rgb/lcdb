@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: usluzny-inkwizytor-n-corp
 tytul: Usłużny Inkwizytor N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: Zakuty w pancerz Inkwizytor Nagel und Hammer z N Corp. Uderza Wbiciem i Przybijaniem gwoździem, a Sądem nad herezją rozstrzyga walkę. Walczy na drodze do Calw w etapie 3-10 i wraca jako wsparcie.
 frakcje: [n-corp]
 postacie: [dante, vergilius]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: posluszny-inkwizytor-n-corp
 tytul: Posłuszny Inkwizytor N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Zakutego w pancerz Inkwizytora Nagel und Hammer z drugiej fali etapu 3-11. Przybija gwoździem i młotkuje, a Sądem nad herezją kończy spór — i jak każdy brat z oddziału mocniej bije po śmierci towarzysza."
 frakcje: [n-corp]
 postacie: [dante, sinclair, outis]

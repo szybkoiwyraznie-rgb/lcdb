@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: dron-aresztujacy-k-corp
 tytul: Dron aresztujący K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Najpierw jeden wśród czterech dronów filmujących. Później to drony aresztujące przeważają."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

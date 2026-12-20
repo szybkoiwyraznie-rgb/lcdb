@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: spokojny-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Spokojny ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Spokojny ochroniarz punktu kontrolnego K Corp. — pierwszy z ochroniarzy hali odpraw, który szturmuje i pacyfikuje przyjezdnych, a rany leczy Pociskami HP. Staje w Canto III, gdy Don Quixote wywołuje Code Purple."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

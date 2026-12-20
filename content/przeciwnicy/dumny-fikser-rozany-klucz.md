@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: dumny-fikser-rozany-klucz
 tytul: Dumny Fikser Warsztatu Różany Klucz
+tagi_karty: [Fikserzy, Warsztat Różany Klucz]
 dzielnice: [dystrykt-11]
 frakcje: [warsztat-rozany-klucz]
 miejsca: [filie-l-corp]

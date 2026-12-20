@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: solidny-robot-zlozony
 tytul: Solidny robot złożony
+tagi_karty: [Sojusz Wyzwolenia Techniki]
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki, która zarówno tnie, jak i uderza. Potrafi też odpowiedzieć na cios."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]

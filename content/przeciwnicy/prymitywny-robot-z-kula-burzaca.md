@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: prymitywny-robot-z-kula-burzaca
 tytul: Prymitywny robot z kulą burzącą
+tagi_karty: [Sojusz Wyzwolenia Techniki]
 streszczenie: "Robot Sojuszu Wyzwolenia Techniki. Tam, gdzie inne maszyny tną piłami, ten uderza kulą burzącą."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]

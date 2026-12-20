@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: inkwizytor-sadysta-n-corp
 tytul: Inkwizytor-sadysta N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Najokrutniejszy z piechoty Nagel und Hammer: przybija brutalnie, młotkuje zawzięcie, a kazaniem i sądem nad herezją domyka. Cieszy się z egzekucji, więc każdy zabity Grzesznik czyni go groźniejszym."
 frakcje: [n-corp]
 postacie: [dante, sinclair]

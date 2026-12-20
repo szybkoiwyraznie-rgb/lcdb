@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: lobotomy-e-g-o-chlupot
 tytul: "Lobotomy E.G.O::Chlupot"
+tagi_karty: [Sprzęt E.G.O, Sojusz Wyzwolenia Techniki]
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp]

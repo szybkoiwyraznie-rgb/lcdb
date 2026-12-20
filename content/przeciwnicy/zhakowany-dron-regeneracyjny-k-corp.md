@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zhakowany-dron-regeneracyjny-k-corp
 tytul: Zhakowany dron regeneracyjny K Corp.
+tagi_karty: [K Corp.]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [laboratorium-k-corp]

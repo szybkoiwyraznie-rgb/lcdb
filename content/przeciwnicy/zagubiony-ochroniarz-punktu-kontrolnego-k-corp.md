@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zagubiony-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Zagubiony ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Dwaj są na miejscu od początku drugiego starcia. Potem jeszcze dwa razy przychodzi po jednym."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zastraszony-pracownik-k-corp
 tytul: Zastraszony pracownik 1. klasy K Corp.
+tagi_karty: [K Corp.]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [laboratorium-k-corp]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: ukonczony-robot-z-pila-tarczowa
 tytul: Ukończony robot z piłą tarczową
+tagi_karty: [Sojusz Wyzwolenia Techniki]
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki wyposażona w piłę tarczową. W odróżnieniu od prostszej odmiany potrafi przejść w tryb obronny."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]

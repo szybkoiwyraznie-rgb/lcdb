@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: ukonczony-robot-z-kula-burzaca
 tytul: Ukończony robot z kulą burzącą
+tagi_karty: [Sojusz Wyzwolenia Techniki]
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z kulą burzącą. Oprócz uderzeń potrafi także się bronić."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]

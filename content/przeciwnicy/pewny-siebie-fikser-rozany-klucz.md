@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: pewny-siebie-fikser-rozany-klucz
 tytul: Pewny siebie Fikser Warsztatu Różany Klucz
+tagi_karty: [Fikserzy, Warsztat Różany Klucz]
 dzielnice: [dystrykt-11]
 frakcje: [warsztat-rozany-klucz]
 miejsca: [filie-l-corp]

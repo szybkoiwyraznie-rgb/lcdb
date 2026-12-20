@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: szef-warsztatu-rozany-klucz-niko
 tytul: Szef Warsztatu Różany Klucz Niko
+tagi_karty: [Fikserzy, Warsztat Różany Klucz]
 dzielnice: [dystrykt-11]
 frakcje: [warsztat-rozany-klucz]
 miejsca: [filie-l-corp]

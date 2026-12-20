@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: dron-filmujacy-k-corp
 tytul: Dron filmujący K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Dron z kamerą i oznaczeniem K Corp. występuje w trzech odmianach."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

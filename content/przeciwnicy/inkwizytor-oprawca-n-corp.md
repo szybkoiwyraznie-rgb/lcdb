@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: inkwizytor-oprawca-n-corp
 tytul: Inkwizytor-oprawca N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Stopień Młotów, który z oczyszczania zrobił widowisko: napastliwe kazanie, brutalne przybijanie i kontra na każde „Jak śmiesz!”. Po zabiciu rośnie w siłę."
 frakcje: [n-corp]
 postacie: [dante, sinclair]

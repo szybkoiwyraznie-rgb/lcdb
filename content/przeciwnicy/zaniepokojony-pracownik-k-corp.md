@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zaniepokojony-pracownik-k-corp
 tytul: Zaniepokojony pracownik 1. klasy K Corp.
+tagi_karty: [K Corp.]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [laboratorium-k-corp]

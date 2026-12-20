@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: strachliwy-ochroniarz-k-corp
 tytul: Strachliwy ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
 miejsca: [laboratorium-k-corp]

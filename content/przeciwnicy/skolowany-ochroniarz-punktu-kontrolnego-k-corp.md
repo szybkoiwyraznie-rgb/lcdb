@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: skolowany-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Skołowany ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Czterech takich ochroniarzy zastępuje drogę Grzesznikom po rzucie kamieniem. W następnym starciu jest ich dwóch."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

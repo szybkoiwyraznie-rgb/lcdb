@@ -557,3 +557,59 @@ test('cechy przeciwników są danymi kontekstowymi, nie etykietami ani filtrami'
   assert.doesNotMatch(lista, /tagi_karty=|Tag karty:/);
   assert.equal(wyrenderujWidok(parsujHash('#/przeciwnicy?tagi_karty=Syndykat')), lista);
 });
+
+test('cechy drugiej paczki przeciwników pozostają kontekstem, nie filtrem', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const korporacja = ['K Corp.'];
+  const inquis = ['N Corp.', 'Fanatyk N Corp.'];
+  const sojusz = ['Sojusz Wyzwolenia Techniki'];
+  const rozany = ['Fikserzy', 'Warsztat Różany Klucz'];
+  const ego = ['Sprzęt E.G.O', 'Sojusz Wyzwolenia Techniki'];
+  const oczekiwane = {
+    'spokojny-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'milczacy-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'niewzruszony-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'niezawodny-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'usluzny-inkwizytor-n-corp': inquis,
+    'posluszny-inkwizytor-n-corp': inquis,
+    'oddany-inkwizytor-n-corp': inquis,
+    'inkwizytor-oprawca-n-corp': inquis,
+    'inkwizytor-n-corp-biegly-w-przesluchaniach': inquis,
+    'opetany-obsesja-inkwizytor-n-corp': inquis,
+    'rozradowany-inkwizytor-n-corp': inquis,
+    'guido-wytrwaly': inquis,
+    'inkwizytor-sadysta-n-corp': inquis,
+    'nieustraszony-inkwizytor-n-corp': inquis,
+    'skolowany-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'zagubiony-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'oszolomiony-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'oslupialy-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'dron-filmujacy-k-corp': korporacja,
+    'dron-aresztujacy-k-corp': korporacja,
+    'prymitywny-robot-z-pila-tarczowa': sojusz,
+    'prymitywny-robot-z-kula-burzaca': sojusz,
+    'ukonczony-robot-z-pila-tarczowa': sojusz,
+    'ukonczony-robot-z-kula-burzaca': sojusz,
+    'solidny-robot-zlozony': sojusz,
+    'dumny-fikser-rozany-klucz': rozany,
+    'drzacy-fikser-rozany-klucz': rozany,
+    'szef-warsztatu-rozany-klucz-niko': rozany,
+    'pewny-siebie-fikser-rozany-klucz': rozany,
+    'przerazony-ochroniarz-k-corp': korporacja,
+    'skamienialy-ochroniarz-k-corp': korporacja,
+    'zhakowany-dron-regeneracyjny-k-corp': korporacja,
+    'zaniepokojony-pracownik-k-corp': korporacja,
+    'zastraszony-pracownik-k-corp': korporacja,
+    'lobotomy-e-g-o-chlupot': ego,
+    'lobotomy-e-g-o-czerwony-arkusz': ego,
+    'strachliwy-ochroniarz-k-corp': korporacja,
+    'lobotomy-e-g-o-czerwony-arkusz-marile': ego,
+  };
+  assert.equal(Object.keys(oczekiwane).length, 38);
+  for (const [slug, tagi] of Object.entries(oczekiwane)) assert.deepEqual(strony[slug].tagi_karty, tagi, slug);
+  const lista = wyrenderujWidok(parsujHash('#/przeciwnicy'));
+  assert.equal(wyrenderujWidok(parsujHash('#/przeciwnicy?tagi_karty=K%20Corp.')), lista);
+  const widok = wyrenderujWidok(parsujHash('#/przeciwnik/lobotomy-e-g-o-czerwony-arkusz-marile'));
+  assert.doesNotMatch(widok, /Tag karty:|tagi_karty=/);
+});

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: lobotomy-e-g-o-czerwony-arkusz
 tytul: "Lobotomy E.G.O::Czerwony Arkusz"
+tagi_karty: [Sprzęt E.G.O, Sojusz Wyzwolenia Techniki]
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]
 miejsca: [laboratorium-k-corp]

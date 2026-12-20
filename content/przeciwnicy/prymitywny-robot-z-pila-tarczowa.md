@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: prymitywny-robot-z-pila-tarczowa
 tytul: Prymitywny robot z piłą tarczową
+tagi_karty: [Sojusz Wyzwolenia Techniki]
 streszczenie: "Maszyna Sojuszu Wyzwolenia Techniki z piłą tarczową. Razem z robotami z kulą burzącą zastępuje drogę Grzesznikom."
 dzielnice: [dystrykt-11]
 frakcje: [sojusz-wyzwolenia-techniki]

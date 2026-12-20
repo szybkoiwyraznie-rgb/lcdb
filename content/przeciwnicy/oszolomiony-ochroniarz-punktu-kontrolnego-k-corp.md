@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: oszolomiony-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Oszołomiony ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Z początku jest sam wśród Skołowanych i Zagubionych. Dołączają do niego dwaj kolejni."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]
