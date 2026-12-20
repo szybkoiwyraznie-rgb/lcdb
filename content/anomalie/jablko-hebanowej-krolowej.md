@@ -47,15 +47,57 @@ Dzienniki nie ustanawiają związku między tą Anomalią a [[zloty-jablko|Złot
 ### Dziennik obserwacji
 
 {{opracowanie
-Z raportów po spotkaniu:
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 }}
 
 {{dostawa
 :::zapis
-„Przynieście Śnieżną Biel.” To powiedziała anomalia.
+**Wpis 1**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą.
+Zgodnie z <Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.
+Gdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.
+Ze wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.
+„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.
+Dodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.
+Kończę sprawozdanie.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Wpis 2**
+
+Odnotowuję informacje zdobyte podczas spotkania z istotą w walce.
+Zgodnie z <Regulaminem Firmy>, artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako WAW. To oparte na procedurach zarządczych odzyskanych z obiektu oddziału.
+Opiszę jej zachowanie podczas walki.
 Atakuje używając wypustek pnączy. Owinęła się w nie sama, tworząc postać przypominającą suknię; możliwe, że uważa samą siebie za „szlachciankę”.
+Jej pnącza są używane na różne sposoby, jak wytrwale dźganie jednego Grzesznika czy wznoszenie się z podłogi, by ranić wielu Grzeszników.
+Dodatkowo jej mocne zewnętrzne skorupiństwo czyniło ją trudną do uszkodzenia.
+W jednej bitwie, gdzie utracono wielu Grzeszników, zdołaliśmy usunąć jedno z jej ramion. (Jak najtrafniej mogę opisać.) Odkryłem wtedy, że nie mogła już wykonać ataku celującego w każdego Grzesznika.
+Odnotuję wszelkie dodatkowe odkrycia, jakie zaobserwuję w przyszłych starciach.
+Kończę sprawozdanie.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Wpis 3**
+
+Odnotowuję dodatkowe istotne odkrycie.
+Zdołaliśmy usunąć jego głowę podczas starcia.
+Choć początkowo nie uznawaliśmy głowy za cel, gdyż jej wysokość była znacznie wyższa niż zasięg Grzeszników, niepowstrzymany napór Heathcliffa dostarczył pomocnej wskazówki.
+Zdołaliśmy skutecznie zniszczyć głowę. Choć głowa Heathcliffa również została zniszczona, jest to straty pomijalne, jako że jest on zasobem odnawialnym.
 Kontynuował ruch i atak mimo braku głowy, lecz odkryliśmy, że jego zewnętrze znacząco zmiękło.
-Poszlaka: Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi.
+Usuwanie jego „kończyn” stało się zadaniem znacznie bardziej osiągalnym.
+Mimo że głowa odrastała po pewnym czasie, usunięcie jego ramion i nóg w międzyczasie uwolniło nas od groźby potężnych ataków na resztę operacji.
+Kończę sprawozdanie.
+:::
+}}
+
+{{dostawa
+:::zapis
+*Poszlaka:* Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi.
 Być może uszkodzenie nóg mogłoby jakoś pozbyć się zarośnięcia?
 :::
 }}

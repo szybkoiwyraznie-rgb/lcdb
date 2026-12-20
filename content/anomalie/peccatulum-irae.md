@@ -35,13 +35,23 @@ Dziennik nie wyjaśnia składu czerwonej substancji ani nie dowodzi, że tworzy 
 ### Dziennik obserwacji
 
 {{opracowanie
-Z dziennika obserwacji:
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 }}
 
 {{dostawa
 :::zapis
+**Wpis 1**
+
+Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?
+Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.
+Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.
+Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.
+Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!
 Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...
 N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.
+Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.
+→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?
+→ Nie wkurwiaj mnie.
 :::
 }}
 

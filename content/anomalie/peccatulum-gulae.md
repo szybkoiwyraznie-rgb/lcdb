@@ -31,14 +31,25 @@ Zestawienie tych głodnych, niesytnych łodyg z [[dozywotni-gulasz|Dożywotnim g
 ### Dziennik obserwacji
 
 {{opracowanie
-Z dziennika obserwacji:
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 }}
 
 {{dostawa
 :::zapis
+**Wpis 1**
+
+Zdarzyło się, gdy przechodziłem przez dżunglę.
+To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.
+Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.
 Na przykład... Tamten kwiat.
+Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.
+To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.
 Ale te „rośliny” były jak stado wściekłych bestii.
+Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.
+Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.
+A jednak te chude łodygi łakomie szukały brakującej żywności.
 Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...
+Cóż za dziwna istota to była.
 :::
 }}
 

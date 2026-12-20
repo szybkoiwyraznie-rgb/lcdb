@@ -31,13 +31,24 @@ To dziennik rozważań, nie potwierdzenie, że istota jest biologicznie żywa an
 ### Dziennik obserwacji
 
 {{opracowanie
-Z dziennika obserwacji:
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 }}
 
 {{dostawa
 :::zapis
+**Wpis 1**
+
+Przypominał skałę.
+Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.
+Lewitował w powietrzu i pozostawał nieruchomy.
+Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.
+Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.
 Możliwe, że ten kamyczek jest żywy.
+Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.
 Być może była to po prostu kwestia lenistwa.
+Leniwe było sądzić, że nie może być tym, co sądziło być.
+Ten kamyczek jest prawdopodobnie leniwą istotą żywą.
+I to samo wolno rzec o mnie.
 :::
 }}
 
