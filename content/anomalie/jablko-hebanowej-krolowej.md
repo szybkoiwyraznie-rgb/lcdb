@@ -14,6 +14,12 @@ interpretacje:
     zmiana: "Nazwę przynosi starcie, a nie rozpoznanie macki przez Grzeszników."
     poprzednio: |
       Pierwsza Anomalia, z którą Grzesznicy walczą w filii, atakuje bez ostrzeżenia. „Wtem twarda macka wystrzeliła ze ściany i w okamgnieniu przebiła Ayi brzuch” ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]). [[aya|Aya]] ginie na miejscu. [[dante|Dante]] widzi „Powoli sunące pnącza i cień wielokrotnie większy od człowieka”. [[gregor|Gregor]] wątpi, czy to w ogóle osoba. Nazywa się Jabłko Hebanowej Królowej i ma owoc, dwie łodygi oraz korzenie.
+  - data: "2026-12-16 23:59"
+    fragment: "Nazwa"
+    zmiana: "Prośba o sprowadzenie Śnieżki wskazuje postać z baśni; zbieżność jest silniejsza, choć związek i cel pozostają niepotwierdzone."
+    pewnosc: 80
+    poprzednio: |
+      Jabłko, królowa i heban przywodzą na myśl Królewnę Śnieżkę. Pasują do tego nazwy ciosów: Nieufność i Owoc Marności, a także próżność, która zostaje w strąconym jabłku. Próżność i zazdrość to w baśni cechy królowej. Opowieść nie wyjaśniła jednak, skąd ta nazwa ani czy ma coś wspólnego z baśnią.
 utworzono: 2026-11-30
 ---
 
@@ -28,19 +34,19 @@ Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że
 }}
 
 {{opracowanie
-Pierwszy raport opisuje spotkanie bez walki. Jabłko nie okazuje wrogości; porozumiewa się bezpośrednio w umyśle i wybiera język, którego Faust używa najczęściej. Żąda „Śnieżnej Bieli”. Dopiero późniejszy raport dawnej L Corp. podsuwa związek z F-04-42. Odnalezione zwłoki należą do zespołu Planowania Operacji, który przybył wcześniej na wstępne rozpoznanie. Grzesznicy zabierają szczątki i odchodzą, zanim dojdzie do starcia.
+Pierwszy raport opisuje pokojowe spotkanie i komunikację Anomalii bezpośrednio przez umysł. Mówi ona językiem, którego obserwatorka używa najczęściej — raport nie nazywa tego języka ani nie podaje imienia autorki. Prośba o przyprowadzenie Śnieżki wskazuje konkretną osobę, nie abstrakcyjną biel. Późniejszy raport dawnej L Corp. łączy Anomalię z F-04-42, lecz nie wyjaśnia charakteru związku. Odnalezione zwłoki należą do zespołu Planowania Operacji, który przybył na rekonesans; Grzesznicy zabezpieczają szczątki i wycofują się przed walką.
 }}
 
 {{opracowanie
-Drugi i trzeci raport powstają już po walce. Pnącza służą zarówno do wielokrotnego dźgania pojedynczej osoby, jak i do ataku na wiele celów; owinięte wokół ciała przypominają suknię. Twarda zewnętrzna powłoka utrudnia zranienie. Odcięcie ramienia ogranicza atak wymierzony we wszystkich, a zniszczenie głowy zmiękcza powłokę, choć istota nadal walczy i głowa po czasie odrasta. Wykorzystanie tej przerwy pozwala usunąć kończyny i uniknąć najgroźniejszych ciosów. Są to obserwacje z konkretnych starć, nie obietnica, że każda część ciała zachowa się zawsze identycznie.
+Raporty bojowe opisują pędy, którymi Anomalia przebija pojedynczego Grzesznika albo rani wielu naraz, oraz twardą skorupę utrudniającą jej zniszczenie. Odcięcie ramienia odbiera jej atak obejmujący wszystkich. Ścięcie głowy nie zatrzymuje ruchu ani ataków, ale zmiękcza skorupę i ułatwia odcinanie kończyn; po czasie głowa odrasta. Pnącza potrafią wyjść z całego podłoża, a suknia może wiązać się z wyobrażeniem Anomalii o własnym szlachectwie — raport podaje to jednak tylko jako możliwość.
 }}
 
 {{opracowanie
-Końcowa poszlaka rozszerza obraz poza samo ciało: kolczaste pnącza porastające teren zdają się łączyć z nogami Anomalii. Autor ostrożnie pyta, czy uszkodzenie nóg mogłoby usunąć zarośla; nie zapisuje tego jako sprawdzonego wyniku. Wspólnie z żądaniem „Śnieżnej Bieli” i raportem o F-04-42 jest to kolejny ślad, nie pełne wyjaśnienie tożsamości ani celu Jabłka.
+Końcowa poszlaka jest jeszcze ostrożniejsza: kolczaste pnącza na mapie „chyba” łączą się z nogami, a pytanie, czy ich zniszczenie usunie ciernie, pozostaje nierozstrzygnięte. To sugestia do sprawdzenia, nie ustalony sposób pokonania Anomalii.
 }}
 
 {{opracowanie
-Dzienniki nie ustanawiają związku między tą Anomalią a [[zloty-jablko|Złotym Jabłkiem]]: podobieństwo owocu i miejsce w Filii D-02 nie wystarczają. W kartotece E.G.O również nie wynika z tych raportów konkretne wyposażenie pochodzące z Jabłka; nie należy utożsamiać go z [[galaz-drzewa-poznania|Gałęzią Drzewa Poznania]] tylko na podstawie roślinnych skojarzeń.
+Dzienniki nie łączą Jabłka Hebanowej Królowej z [[zloty-jablko|Złotym Jabłkiem]] ani z konkretnym E.G.O lub sprzętem. Wspólne obrazy owocu, roślin i pnączy nie dowodzą wspólnego pochodzenia; [[galaz-drzewa-poznania|Gałąź Drzewa Poznania]] pozostaje odrębnym skojarzeniem, nie wskazanym źródłem.
 }}
 
 
@@ -54,13 +60,13 @@ Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 :::zapis
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.
-Zgodnie z <Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.
-Gdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.
-Ze wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.
-„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.
-Dodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.
-Kończę sprawozdanie.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.
+Na mocy art. 11 ust. 2 <Regulaminu pracy> klasyfikuję obiekt jako Anomalię.
+Anomalia, którą napotkaliśmy wraz z Grzesznikami, nie przejawiała szczególnej wrogości. Zamiast tego przemówiła do nas wprost, za pośrednictwem umysłu.
+Znam wiele języków, lecz Anomalia zdawała się posługiwać tym, którego używam najczęściej. Nie dostrzegłam przy tym ust, strun głosowych ani innych narządów mowy.
+“Przyprowadź Śnieżkę.” Tak brzmiały jej słowa. Według raportu dawnej L Corp., który przeanalizowałam po wycofaniu się z miejsca zdarzenia, Anomalia pozostaje w jakimś związku z F-04-42.
+Ponadto znalazłam zwłoki, najpewniej osób, które przybyły tu wcześniej na rekonesans. Z identyfikatorów pracowniczych wynikało, że należały do Działu Planowania Operacji, dlatego, by zabezpieczyć szczątki, wycofaliśmy się, zanim doszło do walki z Anomalią.
+Na tym kończę raport.
 :::
 }}
 
@@ -68,15 +74,15 @@ Kończę sprawozdanie.
 :::zapis
 **Wpis 2**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą w walce.
-Zgodnie z <Regulaminem Firmy>, artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako WAW. To oparte na procedurach zarządczych odzyskanych z obiektu oddziału.
-Opiszę jej zachowanie podczas walki.
-Atakuje używając wypustek pnączy. Owinęła się w nie sama, tworząc postać przypominającą suknię; możliwe, że uważa samą siebie za „szlachciankę”.
-Jej pnącza są używane na różne sposoby, jak wytrwale dźganie jednego Grzesznika czy wznoszenie się z podłogi, by ranić wielu Grzeszników.
-Dodatkowo jej mocne zewnętrzne skorupiństwo czyniło ją trudną do uszkodzenia.
-W jednej bitwie, gdzie utracono wielu Grzeszników, zdołaliśmy usunąć jedno z jej ramion. (Jak najtrafniej mogę opisać.) Odkryłem wtedy, że nie mogła już wykonać ataku celującego w każdego Grzesznika.
-Odnotuję wszelkie dodatkowe odkrycia, jakie zaobserwuję w przyszłych starciach.
-Kończę sprawozdanie.
+Odnotowuję informacje uzyskane w walce z obiektem.
+Na mocy art. 11 ust. 3 <Regulaminu pracy> przypisuję obiektowi klasę zagrożenia WAW. Podstawą są dokumenty dotyczące zarządzania Anomaliami odnalezione w podziemiach filii.
+Opiszę cechy obiektu w walce.
+Obiekt atakuje pędami pnączy. Owija się nimi także sam, przybierając kształt przypominający suknię. Być może postrzega siebie jako kogoś szlachetnie urodzonego.
+Pnącza służą mu na wiele sposobów: potrafi uparcie przebijać nimi jednego Grzesznika albo wypuścić je z całego podłoża, raniąc wielu Grzeszników naraz.
+Ma ponadto twardą zewnętrzną skorupę, przez co trudno go zniszczyć.
+W jednym ze starć, w którym straciliśmy wielu Grzeszników, z trudem udało się odciąć mu jedno ramię (jeśli wolno to tak nazwać). Zaobserwowałam wówczas, że nie był już w stanie wykonać ataku obejmującego wszystkich Grzeszników.
+Jeśli odkryję coś, co warto zgłosić, uzupełnię opis.
+Na tym kończę raport.
 :::
 }}
 
@@ -84,21 +90,20 @@ Kończę sprawozdanie.
 :::zapis
 **Wpis 3**
 
-Odnotowuję dodatkowe istotne odkrycie.
-Zdołaliśmy usunąć jego głowę podczas starcia.
-Choć początkowo nie uznawaliśmy głowy za cel, gdyż jej wysokość była znacznie wyższa niż zasięg Grzeszników, niepowstrzymany napór Heathcliffa dostarczył pomocnej wskazówki.
-Zdołaliśmy skutecznie zniszczyć głowę. Choć głowa Heathcliffa również została zniszczona, jest to straty pomijalne, jako że jest on zasobem odnawialnym.
-Kontynuował ruch i atak mimo braku głowy, lecz odkryliśmy, że jego zewnętrze znacząco zmiękło.
-Usuwanie jego „kończyn” stało się zadaniem znacznie bardziej osiągalnym.
-Mimo że głowa odrastała po pewnym czasie, usunięcie jego ramion i nóg w międzyczasie uwolniło nas od groźby potężnych ataków na resztę operacji.
-Kończę sprawozdanie.
+Uzupełniam raport o istotne ustalenie.
+Podczas jednej z walk zdołaliśmy ściąć obiektowi głowę.
+Ze względu na wzrost znacznie przewyższający Grzeszników nie planowaliśmy zaczynać od niej, okazało się jednak, że to, iż nie zdołałam powstrzymać pana Heathcliffa przed rzuceniem się na obiekt na oślep, przyniosło cenne informacje.
+Głowa obiektu została skutecznie zniszczona. Głowa pana Heathcliffa również, lecz to zasób możliwy do odtworzenia, więc sądzę, że nie ma powodu do niepokoju.
+Po utracie głowy obiekt nadal się poruszał i atakował. Odkryliśmy jednak, że jego trudna do zniszczenia zewnętrzna skorupa wyraźnie zmiękła.
+Odcinanie ramion i nóg stało się znacznie łatwiejsze.
+Po pewnym czasie głowa odrosła, lecz dzięki odciętym już kończynom mogliśmy prowadzić operację, nie obawiając się potężnych ataków.
+Na tym kończę raport.
 :::
 }}
 
 {{dostawa
 :::zapis
-*Poszlaka:* Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi.
-Być może uszkodzenie nóg mogłoby jakoś pozbyć się zarośnięcia?
+*Poszlaka:* Kolczaste pnącza na mapie chyba łączą się z pnączami, z których zbudowane są nogi. Może po zniszczeniu nóg zniknie gąszcz cierni rozpostarty na ziemi?
 :::
 }}
 
@@ -132,6 +137,10 @@ Grzesznicy walczą z nią raz, na pierwszym piętrze [[etap-filia-d-02|Filii D-0
 W baśni braci Grimm o Królewnie Śnieżce, spisanej w 1812 roku, macocha-królowa jest próżna i ma czarodziejskie lustro. Z zazdrości próbuje zabić pasierbicę, między innymi zatrutym jabłkiem. Królowa-matka życzyła sobie wcześniej córki o skórze białej jak śnieg, ustach czerwonych jak krew i włosach czarnych jak heban. {{zrodlo tytul="Snow White — Wikipedia" adres="https://en.wikipedia.org/wiki/Snow_White" data="2026-11-30"}}
 }}
 
-{{model
-Jabłko, królowa i heban przywodzą na myśl Królewnę Śnieżkę. Pasują do tego nazwy ciosów: Nieufność i Owoc Marności, a także próżność, która zostaje w strąconym jabłku. Próżność i zazdrość to w baśni cechy królowej. Opowieść nie wyjaśniła jednak, skąd ta nazwa ani czy ma coś wspólnego z baśnią.
+{{model pewnosc=80 pytanie="Czy Jabłko Hebanowej Królowej nawiązuje do Królewny Śnieżki?"
+Anomalia żąda sprowadzenia Śnieżki — wymienia postać, nie tylko kolor. W połączeniu z jabłkiem, królową i hebanem jest to mocna zbieżność z baśnią o Królewnie Śnieżce; dawniej sama nazwa i obrazy ciosów dopuszczały tylko luźniejsze skojarzenie. Nie wiadomo jednak, dlaczego Anomalia jej żąda ani czym jest F-04-42, a sam raport nie potwierdza, że chodzi dokładnie o postać z baśni.
+}}
+
+{{model pewnosc=65 pytanie="Czy obserwatorką sporządzającą raporty o Jabłku jest Faust?"
+Raporty używają żeńskich form pierwszej osoby, a obserwatorka mówi o języku, którym posługuje się najczęściej. To pasuje do Faust, którą znamy jako osobę sprawnie poruszającą się między językami, lecz raport nie podaje nazwiska ani języka. Inna obserwatorka pozostaje możliwa.
 }}

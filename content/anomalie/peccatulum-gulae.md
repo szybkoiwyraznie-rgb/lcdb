@@ -20,11 +20,11 @@ Wszystkie jej ataki krążą wokół głodu: rozszarpywania zębami, pościgu i 
 }}
 
 {{opracowanie
-Obserwator trafia na nie w gęstej, zielonej dżungli, pełnej wysokich kwiatów, drzew, pszczół i motyli. Wśród tej obfitości „rośliny” nie tkwią w ziemi: stado pędzi ku niemu jak wściekłe bestie. Zębate kwiaty zajmują miejsce głów, korzenie stają się kończynami, a łodygi — choć nie mają gdzie gromadzić pożywienia — wciąż łapczywie wciskają rzeczy do paszczy, niezdolne ich przyswoić. To nie zwykły głód prowadzący do nasycenia; ruch trwa właśnie tam, gdzie powinien się skończyć posiłek. Dziennik przesuwa sens żarłoczności od samej przemocy ku niemożności zaspokojenia.
+Obserwator wspomina, że przechodził skrajem dżungli, gdzie wielkie kwiaty i drzewa otaczały go niezwykłymi stworzeniami. Rośliny tej gromady zachowują się jak drapieżne stado: wysuwają zębate kwiaty niczym głowy, a korzenie zmieniły się w ręce i nogi. Nie widać miejsca na gromadzenie pokarmu, a same korzenie nie mogą go wchłaniać. Mimo to wyschnięte łodygi wciąż szukają utraconego pożywienia i wciskają je do pyska, nigdy się nie nasycając. Osobno zaznaczono niemożność wchłaniania i brak miejsca na gromadzenie pokarmu. Puenta nazywa tę gromadę upiornymi stworzeniami; głód nie jest tu apetytem, który posiłek może ugasić.
 }}
 
 {{opracowanie
-Zestawienie tych głodnych, niesytnych łodyg z [[dozywotni-gulasz|Dożywotnim gulaszem]] może być tematycznie kuszące, ale dziennik nie łączy obu Anomalii ani nie wskazuje, że jedna jest źródłem drugiej. Podobnie nie przypisuję temu opisowi żadnego konkretnego E.G.O: sama wspólnota motywów głodu nie dowodzi związku.
+Zestawienie łodyg, które nie potrafią się nasycić, z [[dozywotni-gulasz|Dożywotnim gulaszem]] pozostaje wyłącznie zbieżnością motywu: dziennik nie łączy tych Anomalii ani nie ustanawia między nimi pochodzenia. Także żadnego E.G.O nie można przypisać Peccatulum Gulae na podstawie samego głodu.
 }}
 
 
@@ -38,18 +38,18 @@ Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 :::zapis
 **Wpis 1**
 
-Zdarzyło się, gdy przechodziłem przez dżunglę.
-To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.
-Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.
-Na przykład... Tamten kwiat.
-Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.
-To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.
-Ale te „rośliny” były jak stado wściekłych bestii.
-Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.
-Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.
-A jednak te chude łodygi łakomie szukały brakującej żywności.
-Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...
-Cóż za dziwna istota to była.
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.
+Na przykład… takich jak ten kwiat.
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.
+I że właśnie tym różnią się od zwierząt.
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…
+To chyba naprawdę upiorne stworzenia.
 :::
 }}
 

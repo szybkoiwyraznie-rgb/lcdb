@@ -1,6 +1,6 @@
-## 2026-12-20 — Dzienniki Anomalii
+## 2026-12-16 — Dzienniki Anomalii
 
-Obserwatorzy zapisali nienasycony głód Peccatulum Gulae, wątpliwość co do życia kamiennego Peccatulum Pigritiae, wpływ czerwonej cieczy Peccatulum Irae oraz kolejne odkrycia o Jabłku Hebanowej Królowej. Raporty oddzielają zaobserwowane fakty od pytań bez odpowiedzi.
+Peccatulum Gulae nie potrafi się nasycić, kamień Peccatulum Pigritiae każe pytać, komu wolno nazwać coś życiem, a czerwona woda Peccatulum Irae podsyca gniew. Jabłko Hebanowej Królowej żąda sprowadzenia Śnieżki; jego głowa odrasta, a skorupa po jej utracie mięknie.
 
 ## 2026-12-20 — Wyposażenie w rękach Marile
 

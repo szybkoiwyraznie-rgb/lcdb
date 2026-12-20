@@ -1,77 +1,76 @@
 **Wpis 1**
 
-Zdarzyło się, gdy przechodziłem przez dżunglę.
-To była gęsta, zielona dzicza pełna wysokich kwiatów i drzew, a także dziwacznych pszczół i motyli.
-Można znaleźć wszelkie rodzaje niepojęcie dziwnych stworzeń w miejscu takim jak tamto.
-Na przykład... Tamten kwiat.
-Mówi się, że roślina normalnie nie może poruszać się sama. Raz ukorzeniona, zostaje tam do końca życia.
-To jest to, co ludzie uznają za główną różnicę między roślinami a zwierzętami.
-Ale te „rośliny” były jak stado wściekłych bestii.
-Grupa z nich pędziła na nas, unosząc zębate kwiaty jakby to były ich głowy.
-Ich korzenie zmieniły się w kończyny, które już nie służą pierwotnemu celowi, i nie zdawało się być żadnego miejsca w ich ciałach na magazynowanie składników odżywczych.
-A jednak te chude łodygi łakomie szukały brakującej żywności.
-Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...
-Cóż za dziwna istota to była.
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.
+Na przykład… takich jak ten kwiat.
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.
+I że właśnie tym różnią się od zwierząt.
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…
+To chyba naprawdę upiorne stworzenia.
 
 **Wpis 1**
 
-Przypominał skałę.
-Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.
-Lewitował w powietrzu i pozostawał nieruchomy.
-Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.
-Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.
-Możliwe, że ten kamyczek jest żywy.
-Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.
-Być może była to po prostu kwestia lenistwa.
-Leniwe było sądzić, że nie może być tym, co sądziło być.
-Ten kamyczek jest prawdopodobnie leniwą istotą żywą.
-I to samo wolno rzec o mnie.
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
+I ja zapewne również.
 
 **Wpis 1**
 
-Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?
-Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.
-Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.
-Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.
-Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!
-Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...
-N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.
-Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.
-→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?
-→ Nie wkurwiaj mnie.
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
+→ Nie dogryzaj mi.
 
 **Wpis 1**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą.
-Zgodnie z <Regulaminem Firmy>, artykuł 11, akapit 2 stanowi, że mam ją kategoryzować jako anomalię.
-Gdy po raz pierwszy stanęli z nią twarzą w twarz Grzesznicy, anomalia nie wykazywała oznak wrogości. Zamiast tego inicjowała bezpośrednią komunikację przez psychikę.
-Ze wszystkich języków, które znam, anomalia zdawała się używać mojego najczęściej używanego. Nie widziałem w ruchu żadnych organów dźwiękotwórczych, jak usta czy struny głosowe.
-„Przynieście Śnieżną Biel.” To powiedziała anomalia. Sprawozdanie o dawnej L Corp., które analizowałem po zerwaniu kontaktu, sugeruje, że ma ona połączenie z F-04-42.
-Dodatkowo odkryłem zwłoki zdające się należeć do personelu, który przybył tu przed nami w celu wstępnego dochodzenia. Ich ID potwierdziło, że pochodzili z departamentu Planowania Operacji, więc odzyskaliśmy szczątki i opuściliśmy scenę, zanim mogła wybuchnąć walka.
-Kończę sprawozdanie.
+Odnotowuję informacje uzyskane podczas spotkania z obiektem.
+Na mocy art. 11 ust. 2 <Regulaminu pracy> klasyfikuję obiekt jako Anomalię.
+Anomalia, którą napotkaliśmy wraz z Grzesznikami, nie przejawiała szczególnej wrogości. Zamiast tego przemówiła do nas wprost, za pośrednictwem umysłu.
+Znam wiele języków, lecz Anomalia zdawała się posługiwać tym, którego używam najczęściej. Nie dostrzegłam przy tym ust, strun głosowych ani innych narządów mowy.
+“Przyprowadź Śnieżkę.” Tak brzmiały jej słowa. Według raportu dawnej L Corp., który przeanalizowałam po wycofaniu się z miejsca zdarzenia, Anomalia pozostaje w jakimś związku z F-04-42.
+Ponadto znalazłam zwłoki, najpewniej osób, które przybyły tu wcześniej na rekonesans. Z identyfikatorów pracowniczych wynikało, że należały do Działu Planowania Operacji, dlatego, by zabezpieczyć szczątki, wycofaliśmy się, zanim doszło do walki z Anomalią.
+Na tym kończę raport.
 
 **Wpis 2**
 
-Odnotowuję informacje zdobyte podczas spotkania z istotą w walce.
-Zgodnie z <Regulaminem Firmy>, artykuł 11, akapit 3 stanowi, że mam wyznaczyć jej poziom zagrożenia jako WAW. To oparte na procedurach zarządczych odzyskanych z obiektu oddziału.
-Opiszę jej zachowanie podczas walki.
-Atakuje używając wypustek pnączy. Owinęła się w nie sama, tworząc postać przypominającą suknię; możliwe, że uważa samą siebie za „szlachciankę”.
-Jej pnącza są używane na różne sposoby, jak wytrwale dźganie jednego Grzesznika czy wznoszenie się z podłogi, by ranić wielu Grzeszników.
-Dodatkowo jej mocne zewnętrzne skorupiństwo czyniło ją trudną do uszkodzenia.
-W jednej bitwie, gdzie utracono wielu Grzeszników, zdołaliśmy usunąć jedno z jej ramion. (Jak najtrafniej mogę opisać.) Odkryłem wtedy, że nie mogła już wykonać ataku celującego w każdego Grzesznika.
-Odnotuję wszelkie dodatkowe odkrycia, jakie zaobserwuję w przyszłych starciach.
-Kończę sprawozdanie.
+Odnotowuję informacje uzyskane w walce z obiektem.
+Na mocy art. 11 ust. 3 <Regulaminu pracy> przypisuję obiektowi klasę zagrożenia WAW. Podstawą są dokumenty dotyczące zarządzania Anomaliami odnalezione w podziemiach filii.
+Opiszę cechy obiektu w walce.
+Obiekt atakuje pędami pnączy. Owija się nimi także sam, przybierając kształt przypominający suknię. Być może postrzega siebie jako kogoś szlachetnie urodzonego.
+Pnącza służą mu na wiele sposobów: potrafi uparcie przebijać nimi jednego Grzesznika albo wypuścić je z całego podłoża, raniąc wielu Grzeszników naraz.
+Ma ponadto twardą zewnętrzną skorupę, przez co trudno go zniszczyć.
+W jednym ze starć, w którym straciliśmy wielu Grzeszników, z trudem udało się odciąć mu jedno ramię (jeśli wolno to tak nazwać). Zaobserwowałam wówczas, że nie był już w stanie wykonać ataku obejmującego wszystkich Grzeszników.
+Jeśli odkryję coś, co warto zgłosić, uzupełnię opis.
+Na tym kończę raport.
 
 **Wpis 3**
 
-Odnotowuję dodatkowe istotne odkrycie.
-Zdołaliśmy usunąć jego głowę podczas starcia.
-Choć początkowo nie uznawaliśmy głowy za cel, gdyż jej wysokość była znacznie wyższa niż zasięg Grzeszników, niepowstrzymany napór Heathcliffa dostarczył pomocnej wskazówki.
-Zdołaliśmy skutecznie zniszczyć głowę. Choć głowa Heathcliffa również została zniszczona, jest to straty pomijalne, jako że jest on zasobem odnawialnym.
-Kontynuował ruch i atak mimo braku głowy, lecz odkryliśmy, że jego zewnętrze znacząco zmiękło.
-Usuwanie jego „kończyn” stało się zadaniem znacznie bardziej osiągalnym.
-Mimo że głowa odrastała po pewnym czasie, usunięcie jego ramion i nóg w międzyczasie uwolniło nas od groźby potężnych ataków na resztę operacji.
-Kończę sprawozdanie.
+Uzupełniam raport o istotne ustalenie.
+Podczas jednej z walk zdołaliśmy ściąć obiektowi głowę.
+Ze względu na wzrost znacznie przewyższający Grzeszników nie planowaliśmy zaczynać od niej, okazało się jednak, że to, iż nie zdołałam powstrzymać pana Heathcliffa przed rzuceniem się na obiekt na oślep, przyniosło cenne informacje.
+Głowa obiektu została skutecznie zniszczona. Głowa pana Heathcliffa również, lecz to zasób możliwy do odtworzenia, więc sądzę, że nie ma powodu do niepokoju.
+Po utracie głowy obiekt nadal się poruszał i atakował. Odkryliśmy jednak, że jego trudna do zniszczenia zewnętrzna skorupa wyraźnie zmiękła.
+Odcinanie ramion i nóg stało się znacznie łatwiejsze.
+Po pewnym czasie głowa odrosła, lecz dzięki odciętym już kończynom mogliśmy prowadzić operację, nie obawiając się potężnych ataków.
+Na tym kończę raport.
 
-*Poszlaka:* Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi.
-Być może uszkodzenie nóg mogłoby jakoś pozbyć się zarośnięcia?
+*Poszlaka:* Kolczaste pnącza na mapie chyba łączą się z pnączami, z których zbudowane są nogi. Może po zniszczeniu nóg zniknie gąszcz cierni rozpostarty na ziemi?

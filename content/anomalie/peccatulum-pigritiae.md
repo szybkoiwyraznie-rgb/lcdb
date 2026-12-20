@@ -20,11 +20,11 @@ Jej ciosy oddają bezwład i ociężałość: zamiast ścigać ofiarę, toczy si
 }}
 
 {{opracowanie
-Obserwator nie potrafi pogodzić kamiennego ciężaru z ruchem: istota lewituje nieruchomo, obraca osadzonym pośrodku okiem, a czasem taranuje wybrane osoby. Nie zna jej motywacji, lecz przestaje uważać żywość za prostą kategorię — skoro nikt nie nazwie kamyka organizmem, czy to wystarczy, by odmówić mu życia? W końcu podejrzewa, że kamyk jest leniwym żywym stworzeniem, i natychmiast odnosi tę możliwość do siebie. Krótki zapis nie rozwiązuje zagadki; lenistwo obserwatora polega raczej na wygodnym przyjęciu odpowiedzi, niż na pewnym rozpoznaniu natury kamienia.
+Obserwator widzi coś podobnego do głazu: przedmiot o masie, która nie pasuje do jego ruchu. Istota wisi w powietrzu bez ruchu, toczy ponuro okiem i — gdy najdzie ją ochota — potrafi polecieć ku komuś, by się z nim zderzyć. Nie zna przyczyny tego ruchu i pyta, czy w ogóle trzeba ją znać. Rozważanie szybko przechodzi od kamienia do samego obserwatora: może ani kamień, ani człowiek nie są „życiem”, jeśli nikt ich tak nie nazywa. Przejście do liczby mnogiej i przyznanie braku ochoty do namysłu wskazują nie tyle na bezwład, co na odmowę rozważenia, że rzecz może nie być tym, za co ją uznaliśmy. Kończy się samoodniesieniem, nie rozstrzygnięciem, czy kamień żyje.
 }}
 
 {{opracowanie
-To dziennik rozważań, nie potwierdzenie, że istota jest biologicznie żywa ani że jej bezruch ma tę samą przyczynę co ludzkie lenistwo. Nie ma podstaw, by łączyć ją z konkretnym E.G.O lub sprzętem kroniki: podobieństwo tematu do nazw takich jak [[aedd|Aedd]] nie jest dowodem wspólnego pochodzenia.
+Dziennik nadal nie dowodzi, że kamień jest organizmem ani że jego bezruch wynika z ludzkiego lenistwa. Przesunięcie z „ja” na „nam” oraz myśl o tym, jak inni nazywają życie, wzmacniają pytanie o etykietowanie i własną tożsamość — nie rozwiązują go. Związku z konkretnym E.G.O lub sprzętem brak; [[aedd|Aedd]] pozostaje tylko luźnym skojarzeniem nazwy, nie pochodzeniem.
 }}
 
 
@@ -38,17 +38,17 @@ Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 :::zapis
 **Wpis 1**
 
-Przypominał skałę.
-Nie jestem pewny, jak obiekt o takiej masie jest zdolny się poruszać. Jego wygląd nie mógł być mniej przyległy do praw nauki, ale gdy się rozglądam, być może był po wszystkim inherentnie naukowym obiektem.
-Lewitował w powietrzu i pozostawał nieruchomy.
-Obracał swoją gałkę oczną osadzoną w centrum. A gdy miał ochotę, taranował niektóre osoby.
-Nie jestem jeszcze pewny, co motywuje go do ruchu. Mimo to zastanawiam się, czy konieczne jest w ogóle poznanie jego powodów.
-Możliwe, że ten kamyczek jest żywy.
-Nikt nie mianowałby go organizmem, ale tym samym tokenem, ja też mogę nie być żywy, jeśli nikt nie odnosi się do mnie tak.
-Być może była to po prostu kwestia lenistwa.
-Leniwe było sądzić, że nie może być tym, co sądziło być.
-Ten kamyczek jest prawdopodobnie leniwą istotą żywą.
-I to samo wolno rzec o mnie.
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
+I ja zapewne również.
 :::
 }}
 

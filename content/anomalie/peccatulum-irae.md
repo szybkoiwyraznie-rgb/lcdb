@@ -24,11 +24,11 @@ W [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]] trzymają je jak „zwie
 }}
 
 {{opracowanie
-Opis zaczyna się od „spiczastej rzeczy” podobnej do wysuszonej macki, z czerwonym płynem w środku. Kij nie rozwiązuje problemu: istota jest zaskakująco wytrzymała. Jej długi pysk wbija się w ofiarę i wstrzykuje czerwoną ciecz; ta wywołuje zgagę, duszność i rozdrażnienie, a u niektórych kończy się nagłym wybuchem. Zapis urywa się wymianą zdań, w której obserwator nie chce słyszeć, że sam łatwo wpada w gniew. Ciecz nie tylko rani ciało — jej wpływ staje się sporem o to, czy gniew pochodzi z zewnątrz, czy był już w człowieku.
+Obserwator opisuje wysuszoną mackę kałamarnicy, przez której środek płynie czerwona, wodnista substancja. Kij nie narusza jej tak łatwo jak podobnych stworzeń. Potem istota wbija ostry ryj i wpompowuje ciecz do ciała. Jej działanie przypomina pieczenie po alkoholu na pusty żołądek, drażni i dusi; trafieni zaczynają się złościć o byle co, a niektórzy wybuchają. Rozmówca pyta, czy skłonność do złości nie istniała wcześniej, co podważa prostą tezę, że ciecz dopiero tworzy gniew. Sposób ataku jest konkretny — wtłaczanie substancji — lecz wpis nie wyjaśnia jej składu ani tego, czy wzmacnia istniejącą emocję, czy ją wywołuje.
 }}
 
 {{opracowanie
-Dziennik nie wyjaśnia składu czerwonej substancji ani nie dowodzi, że tworzy ona gniew od zera; pokazuje następstwo objawów i zmian nastroju. W odróżnieniu od [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]] zapis nie mierzy jej wyłącznie przez ruch lub kształt, lecz przez to, co dzieje się z trafionym człowiekiem. Nie wskazuje też żadnego powiązanego E.G.O czy sprzętu.
+Obserwacja potwierdza wtłaczanie czerwonej wody do ciała, ale nie określa, czy złość jest nowa, czy tylko silniej odczuwana. Nie ma też podstaw do przypisania Peccatulum Irae konkretnego E.G.O lub sprzętu.
 }}
 
 
@@ -42,16 +42,16 @@ Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
 :::zapis
 **Wpis 1**
 
-Chcesz, żebym opowiedział o tej spiczastej rzeczy, co?
-Rzecz ta jest ukształtowana jak wysuszona macka... W środku był jakiś czerwony płyn.
-Przybiłem ją kilka razy kijem, i chuda rzecz była trochę trwalsza, zdawało się.
-Większy problem, jednakże... Ta rzecz ma dziwny sposób atakowania.
-Dziga biednych łajdaków swoim długim pyskiem, i... Zaczyna strzelać tą czerwoną wodą w ciało!
-Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...
-N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.
-Niektórzy nawet wybuchnęli po trafieniu tamtym sokiem. Naprawdę nie chcę, żeby to się mnie przydarzyło.
-→ Czy ty nie zawsze byłeś skłonny gniewać się na najmniejsze rzeczy?
-→ Nie wkurwiaj mnie.
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
+→ Nie dogryzaj mi.
 :::
 }}
 
