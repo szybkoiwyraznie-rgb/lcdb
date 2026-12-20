@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: tingtangowiec-nielubiacy-fasoli
 tytul: Tingtangowiec nielubiący fasoli
+tagi_karty: [Syndykat, Zaułki, Gang Tingtang]
 streszczenie: "Tingtangowiec nielubiący fasoli — członek gangu Tingtang walczący od Ulicy Lombardów po wejście do kasyna, gdzie zaczepia Grzeszników przy wieży z aut i ostrzega szefa przed plotkami o nich. Kłuje Cięciem w dół, Ciężkim cięciem i Małym życzeniem."
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zdziwiony-weteran
 tytul: Zdziwiony weteran
+tagi_karty: [Zaułki]
 streszczenie: Zdziwiony weteran, który pchnięciami walczy w Canto I od Trójki po Fikserzy 8. stopnia. Przychodzi jako wzmocnienie w drugiej części potyczki.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

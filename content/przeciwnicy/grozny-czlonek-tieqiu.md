@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: grozny-czlonek-tieqiu
 tytul: Groźny członek Tieqiu
+tagi_karty: [Syndykat, Zaułki, Ekipa Tieqiu]
 streszczenie: "Groźny członek Tieqiu wita drużynę pytaniem „A to co znowu za jedni?” i zapowiedzią, że „Kto tu będzie fikał, temu ino gnaty akrobatycznie powykręcamy”."
 dzielnice: [dystrykt-10]
 frakcje: [ekipa-tieqiu]

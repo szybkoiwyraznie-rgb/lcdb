@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: opanowany-ochroniarz-kasyna
 tytul: Opanowany ochroniarz kasyna
+tagi_karty: [Zaułki]
 streszczenie: "Opanowany ochroniarz kasyna — trzeci z ochroniarzy sali, dołącza do wsparcia przy pierwszym poziomie kasyna. Uderza okrzykami Wykryto intruza! i Zaboli!"
 dzielnice: [dystrykt-10]
 frakcje: [j-corp]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wspominany-zblakany-weteran
 tytul: Wspominany zbłąkany weteran
+tagi_karty: [G Corp.]
 streszczenie: Wspominany zbłąkany weteran z piętra wspomnień Filii D-02. Bije zamaszystym ciosem i zasłania serią bloków. Jeden z trójki wspominanych weteranów.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

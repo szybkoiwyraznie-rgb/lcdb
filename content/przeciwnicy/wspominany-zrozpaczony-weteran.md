@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wspominany-zrozpaczony-weteran
 tytul: Wspominany zrozpaczony weteran
+tagi_karty: [G Corp.]
 streszczenie: Wspominany zrozpaczony weteran z piętra wspomnień Filii D-02. Kłuje pchnięciami i szybkimi dźgnięciami. Jeden z trójki wspominanych weteranów.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

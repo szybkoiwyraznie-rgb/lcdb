@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: bystry-zbir
 tytul: Bystry zbir
+tagi_karty: [Zaułki]
 streszczenie: Bystry zbir z Zaułków, który kłuje Niezgrabnym Dźgnięciem. Pyta towarzyszy o to, gdzie jest dwadzieścia. Walczy w Canto I od Pory tańca po Szkodniki i wraca w Canto II na Ulicę Lombardów.
 dzielnice: [zaulki, dystrykt-4, dystrykt-10]
 frakcje: [szczury]

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wspominany-gnijacy-dyrektor-z-dawnego-g-corp
 tytul: Wspominany gnijący dyrektor z dawnego G Corp.
+tagi_karty: [G Corp.]
 streszczenie: Wspominany gnijący dyrektor z dawnego G Corp. z trzeciego piętra Filii D-02. Wydaje rozkazy i bije falą mentalną. Drugi z dwóch dyrektorów spotykanych w filii.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze, g-corp]

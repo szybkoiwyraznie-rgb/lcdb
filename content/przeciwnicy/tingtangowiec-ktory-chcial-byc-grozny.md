@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: tingtangowiec-ktory-chcial-byc-grozny
 tytul: Tingtangowiec, który chciał być groźny
+tagi_karty: [Syndykat, Zaułki, Gang Tingtang]
 streszczenie: "Tingtangowiec, który chciał być groźny — szeregowiec gangu Tingtang ścigający Grzeszników od Ulicy Lombardów aż po wieżę z aut. Bije Zamachem, Podłym uderzeniem i Małym życzeniem."
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]

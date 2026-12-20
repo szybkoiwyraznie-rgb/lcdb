@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wspominany-skorodowany-weteran
 tytul: Wspominany skorodowany weteran
+tagi_karty: [G Corp.]
 streszczenie: Wspominany skorodowany weteran z piętra wspomnień Filii D-02. Tnie zamachem i rozpłataniem. Jeden z trójki wspominanych weteranów.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

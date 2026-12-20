@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zwawy-mariachi
 tytul: Żwawy mariachi
+tagi_karty: [Syndykat, Zaułki, Los Mariachis]
 streszczenie: "Żwawy mariachi — drugi repertuar Los Mariachis na drugim poziomie kasyna: dzieli z Wesołymi „Zatańczmy~” i „Pojedynek taneczny”, a własne stawia na „Taniec namiętności” i „Wesołe dźgnięcia”."
 dzielnice: [dystrykt-10]
 frakcje: [los-mariachis]

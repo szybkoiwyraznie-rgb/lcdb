@@ -138,6 +138,8 @@ Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzes
 
 ### 3.13. `przeciwnik` (`content/przeciwnicy/`) i 3.14. `anomalia` (`content/anomalie/`)
 Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludzie i inne istoty (chuligani, żołnierze, dyrektor), `anomalia` to Anomalie i istoty, które zestawienie podpisuje jako walkę z Anomalią. Co to są Anomalie w ogóle, opisuje karta pojęcia `pojecia/anomalie`.
+
+Na karcie przeciwnika można przechowywać `tagi_karty` — listę dosłownych cech/klasyfikacji przekazanych przez właściciela. Są to dane kontekstowe, nie tagi nawigacyjne: nie są renderowane jako etykiety ani używane jako filtry. Służą do uważniejszego opracowania zachowania, przynależności i miejsca przeciwnika w opowieści, wyłącznie w zestawieniu z rozegranymi źródłami (ADR 0042).
 - **`tytul`** to nazwa przeciwnika w mianowniku, dokładnie jak w zestawieniu. Brama `sprawdzKartyPrzeciwnikow` zatrzymuje build, gdy imię z zestawień nie ma karty o tym tytule albo dwie karty noszą ten sam tytuł.
 - **Szkielet (brama `sprawdzSzkieletPrzeciwnika`).** Tylko te sekcje `##`, tylko w tej kolejności (`SEKCJE_PRZECIWNIKA`):
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;

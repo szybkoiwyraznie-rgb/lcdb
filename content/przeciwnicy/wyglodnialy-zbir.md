@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wyglodnialy-zbir
 tytul: Wygłodniały zbir
+tagi_karty: [Zaułki]
 streszczenie: Wygłodniały zbir z Zaułków, który bije Słabym Ciosem. Chce się przejechać cudzym autobusem. Walczy w Canto I od Pory tańca po Szkodniki.
 dzielnice: [zaulki, dystrykt-4]
 frakcje: [szczury]

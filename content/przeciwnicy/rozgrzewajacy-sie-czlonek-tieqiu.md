@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: rozgrzewajacy-sie-czlonek-tieqiu
 tytul: Rozgrzewający się członek Tieqiu
+tagi_karty: [Syndykat, Zaułki, Ekipa Tieqiu]
 streszczenie: "Rozgrzewający się członek Tieqiu pyta drużynę, gdzie się „wgramolili”, a palce gości zapowiada pociąć „na kosteczki i zrobimy z nich kamienie do madżonga”."
 dzielnice: [dystrykt-10]
 frakcje: [ekipa-tieqiu]

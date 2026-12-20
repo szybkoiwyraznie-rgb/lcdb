@@ -527,3 +527,33 @@ test('tagi kart: osobno od przypisania i typu, również na starszych kartach', 
   assert.equal(sprawdzPodpisKarty(strony[liu], 'Standard · Fikserzy').length, 1);
   assert.equal(sprawdzPodpisKarty(strony['dozywotni-gulasz'], 'HE · Inny · Standard').length, 3);
 });
+
+test('cechy przeciwników są danymi kontekstowymi, nie etykietami ani filtrami', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const oczekiwane = {
+    'zbir-rachmistrz': ['Zaułki'], 'bystry-zbir': ['Zaułki'], 'wyglodnialy-zbir': ['Zaułki'], 'herszt-zbirow': ['Zaułki'],
+    'obdarty-weteran': ['Zaułki'], 'zdziwiony-weteran': ['Zaułki'], 'podly-weteran': ['Zaułki'], 'wsciekly-weteran': ['Zaułki'],
+    'pyskaty-weteran': ['Zaułki'], 'ostry-weteran': ['Zaułki'], 'zahartowany-weteran': ['Zaułki'], 'posepny-weteran': ['Zaułki'],
+    'zgorznialy-weteran': ['Zaułki'], 'dyrektor-z-dawnego-g-corp': ['Zaułki'],
+    'wspominany-zrozpaczony-weteran': ['G Corp.'], 'wspominany-zblakany-weteran': ['G Corp.'],
+    'wspominany-skorodowany-weteran': ['G Corp.'], 'wspominany-gnijacy-dyrektor-z-dawnego-g-corp': ['G Corp.'],
+    'tingtangowiec-ktory-chcial-byc-grozny': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'tingtangowiec-nielubiacy-fasoli': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'tingtangowiec-z-wiejskim-akcentem-w-zaulkow': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'szef-gangu-tingtang': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'wyprezony-ochroniarz-kasyna': ['Zaułki'], 'pewny-siebie-ochroniarz-kasyna': ['Zaułki'],
+    'opanowany-ochroniarz-kasyna': ['Zaułki'], 'szef-ochrony-kasyna': ['Zaułki'],
+    'wesoly-mariachi': ['Syndykat', 'Zaułki', 'Los Mariachis'], 'zwawy-mariachi': ['Syndykat', 'Zaułki', 'Los Mariachis'],
+    'rozgrzewajacy-sie-czlonek-tieqiu': ['Syndykat', 'Zaułki', 'Ekipa Tieqiu'],
+    'grozny-czlonek-tieqiu': ['Syndykat', 'Zaułki', 'Ekipa Tieqiu'],
+    'aida': ['Syndykat', 'Zaułki', 'Los Mariachis'],
+  };
+  assert.equal(Object.keys(oczekiwane).length, 31);
+  for (const [slug, tagi] of Object.entries(oczekiwane)) assert.deepEqual(strony[slug].tagi_karty, tagi, slug);
+  const widok = wyrenderujWidok(parsujHash('#/przeciwnik/tingtangowiec-ktory-chcial-byc-grozny'));
+  assert.doesNotMatch(widok, /Tag karty:|tagi_karty=/);
+  const lista = wyrenderujWidok(parsujHash('#/przeciwnicy'));
+  assert.doesNotMatch(lista, /tagi_karty=|Tag karty:/);
+  assert.equal(wyrenderujWidok(parsujHash('#/przeciwnicy?tagi_karty=Syndykat')), lista);
+});

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zbir-rachmistrz
 tytul: Zbir-rachmistrz
+tagi_karty: [Zaułki]
 streszczenie: Zbir z Zaułków, który liczy przeciwnikom sekundy do odwrotu. Tnie Nieporadnym Cięciem. Walczy w Canto I od Pory tańca po Szkodniki i wraca w Canto II na Ulicę Lombardów.
 dzielnice: [zaulki, dystrykt-4, dystrykt-10]
 frakcje: [szczury]

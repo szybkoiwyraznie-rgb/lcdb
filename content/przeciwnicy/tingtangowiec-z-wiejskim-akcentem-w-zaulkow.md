@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: tingtangowiec-z-wiejskim-akcentem-w-zaulkow
 tytul: Tingtangowiec z wiejskim akcentem
+tagi_karty: [Syndykat, Zaułki, Gang Tingtang]
 streszczenie: "Tingtangowiec z wiejskim akcentem — trzeci z szeregowych członków gangu Tingtang w walkach w Zaułkach Dystryktu 10. Tnie Dłubnięciem, Niecnym pchnięciem i Małym życzeniem."
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]
