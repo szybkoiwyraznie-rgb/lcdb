@@ -1057,7 +1057,7 @@ html[data-theme="dark"] .pewnosc {
   background: var(--tlo-karty);
 }
 .grupa-listy[open] > summary { margin-bottom: 0.65rem; }
-.grupa-listy-tytul { font-size: 1.15rem; font-weight: 700; }
+.grupa-listy-tytul { font-size: inherit; }
 .grupa-listy > summary a { color: inherit; text-decoration: none; }
 .grupa-listy > summary a:hover { color: var(--akcent); text-decoration: underline; }
 
