@@ -107,6 +107,10 @@ To Faust sprowadza [[yuri|Yuri]]: „To nasz pierwszy loch, więc uznałam, że 
 }}
 
 {{opracowanie
+Dziennik [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] odnotowuje, że Faust chce zbadać, jak daleko sięgnie przemiana jej masek dopasowujących się do [[kalendarz-zaglady|tablicy]]. Późniejszy wpis mówi, że liczyła na dalsze odkrycia i żałuje, że nic więcej nie ustalono. Zapis nie przypisuje jej autorstwa raportu ani sekcji.
+}}
+
+{{opracowanie
 W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesznik-faust|LCB Grzesznik]]. Przedstawia się w niej jako „geniusz, jakiego spotyka się w życiu raz, jeśli w ogóle”. Sama też przyznaje to, co dotąd było widać tylko z jej zachowania: „to, że znam wszystkie odpowiedzi, nie znaczy, że odpowiem na każde pytanie”. Jest w tych słowach też jedna rzecz osobista: „niegdyś lubiłam obserwować gwiazdy” ([[gdzie-jest-gwiazda|Gdzie jest gwiazda?]]).
 }}
 

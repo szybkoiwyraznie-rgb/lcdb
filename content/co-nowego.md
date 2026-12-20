@@ -1,3 +1,7 @@
+## 2026-12-20 — Tablica i gliniane maski
+
+Dziennik [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] wiąże jej maski z przemianą [[kalendarz-zaglady|Kalendarza Zagłady]]. Yi Sang opisuje kamienną tablicę, jej ofiary i doświadczenie, z którego wraca ze skażonym umysłem.
+
 ## 2026-12-20 — Gra skończona
 
 [[nie-wnosze-sprzeciwu|Sonya uznaje wygraną Rodion]], lecz Aida nie godzi się z wynikiem. Rodion odpowiada, że na tę konfrontację czekała. Wspomnienie Jurodiwych obejmuje teraz także [[zaulki|Zaułki J Corp.]] i Dystrykt 10.
