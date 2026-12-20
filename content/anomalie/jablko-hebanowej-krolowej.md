@@ -27,6 +27,23 @@ Na pierwszym piętrze macka ze ściany przebija brzuch [[aya|Ayi]]. [[dante|Dant
 Po walce nie zostaje ciało, tylko jajo w kącie. [[faust|Faust]] wyjaśnia, że to „jądro Anomalii”: obezwładniona Anomalia „wraca do takiej postaci jaja”. [[yuri|Yuri]] wie, co będzie dalej: „…I wykluje się. Jeśli w tym miejscu minie dość czasu”. Na pytanie [[ishmael|Ishmael]], czy te stwory nie umierają, Faust odpowiada: „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
+{{opracowanie
+Pierwszy raport opisuje spotkanie bez walki. Jabłko nie okazuje wrogości; porozumiewa się bezpośrednio w umyśle i wybiera język, którego Faust używa najczęściej. Żąda „Śnieżnej Bieli”. Dopiero późniejszy raport dawnej L Corp. podsuwa związek z F-04-42. Odnalezione zwłoki należą do zespołu Planowania Operacji, który przybył wcześniej na wstępne rozpoznanie. Grzesznicy zabierają szczątki i odchodzą, zanim dojdzie do starcia.
+}}
+
+{{opracowanie
+Drugi i trzeci raport powstają już po walce. Pnącza służą zarówno do wielokrotnego dźgania pojedynczej osoby, jak i do ataku na wiele celów; owinięte wokół ciała przypominają suknię. Twarda zewnętrzna powłoka utrudnia zranienie. Odcięcie ramienia ogranicza atak wymierzony we wszystkich, a zniszczenie głowy zmiękcza powłokę, choć istota nadal walczy i głowa po czasie odrasta. Wykorzystanie tej przerwy pozwala usunąć kończyny i uniknąć najgroźniejszych ciosów. Są to obserwacje z konkretnych starć, nie obietnica, że każda część ciała zachowa się zawsze identycznie.
+}}
+
+{{opracowanie
+Końcowa poszlaka rozszerza obraz poza samo ciało: kolczaste pnącza porastające teren zdają się łączyć z nogami Anomalii. Autor ostrożnie pyta, czy uszkodzenie nóg mogłoby usunąć zarośla; nie zapisuje tego jako sprawdzonego wyniku. Wspólnie z żądaniem „Śnieżnej Bieli” i raportem o F-04-42 jest to kolejny ślad, nie pełne wyjaśnienie tożsamości ani celu Jabłka.
+}}
+
+{{opracowanie
+Dzienniki nie ustanawiają związku między tą Anomalią a [[zloty-jablko|Złotym Jabłkiem]]: podobieństwo owocu i miejsce w Filii D-02 nie wystarczają. W kartotece E.G.O również nie wynika z tych raportów konkretne wyposażenie pochodzące z Jabłka; nie należy utożsamiać go z [[galaz-drzewa-poznania|Gałęzią Drzewa Poznania]] tylko na podstawie roślinnych skojarzeń.
+}}
+
+
 ## Ciosy
 
 {{opracowanie

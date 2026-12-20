@@ -19,6 +19,15 @@ Peccatulum Pigritiae to druga z trójcy istot grzechu w etapie [[etap-filia-d-02
 Jej ciosy oddają bezwład i ociężałość: zamiast ścigać ofiarę, toczy się ku niej i zamyka ją w gnuśnym uścisku.
 }}
 
+{{opracowanie
+Obserwator nie potrafi pogodzić kamiennego ciężaru z ruchem: istota lewituje nieruchomo, obraca osadzonym pośrodku okiem, a czasem taranuje wybrane osoby. Nie zna jej motywacji, lecz przestaje uważać żywość za prostą kategorię — skoro nikt nie nazwie kamyka organizmem, czy to wystarczy, by odmówić mu życia? W końcu podejrzewa, że kamyk jest leniwym żywym stworzeniem, i natychmiast odnosi tę możliwość do siebie. Krótki zapis nie rozwiązuje zagadki; lenistwo obserwatora polega raczej na wygodnym przyjęciu odpowiedzi, niż na pewnym rozpoznaniu natury kamienia.
+}}
+
+{{opracowanie
+To dziennik rozważań, nie potwierdzenie, że istota jest biologicznie żywa ani że jej bezruch ma tę samą przyczynę co ludzkie lenistwo. Nie ma podstaw, by łączyć ją z konkretnym E.G.O lub sprzętem kroniki: podobieństwo tematu do nazw takich jak [[aedd|Aedd]] nie jest dowodem wspólnego pochodzenia.
+}}
+
+
 ## Ciosy
 
 {{opracowanie

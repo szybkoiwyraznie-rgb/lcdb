@@ -19,6 +19,15 @@ Peccatulum Gulae to pierwsza z trzech istot grzechu stających na drodze drużyn
 Wszystkie jej ataki krążą wokół głodu: rozszarpywania zębami, pościgu i zachłannego posiłku.
 }}
 
+{{opracowanie
+Obserwator trafia na nie w gęstej, zielonej dżungli, pełnej wysokich kwiatów, drzew, pszczół i motyli. Wśród tej obfitości „rośliny” nie tkwią w ziemi: stado pędzi ku niemu jak wściekłe bestie. Zębate kwiaty zajmują miejsce głów, korzenie stają się kończynami, a łodygi — choć nie mają gdzie gromadzić pożywienia — wciąż łapczywie wciskają rzeczy do paszczy, niezdolne ich przyswoić. To nie zwykły głód prowadzący do nasycenia; ruch trwa właśnie tam, gdzie powinien się skończyć posiłek. Dziennik przesuwa sens żarłoczności od samej przemocy ku niemożności zaspokojenia.
+}}
+
+{{opracowanie
+Zestawienie tych głodnych, niesytnych łodyg z [[dozywotni-gulasz|Dożywotnim gulaszem]] może być tematycznie kuszące, ale dziennik nie łączy obu Anomalii ani nie wskazuje, że jedna jest źródłem drugiej. Podobnie nie przypisuję temu opisowi żadnego konkretnego E.G.O: sama wspólnota motywów głodu nie dowodzi związku.
+}}
+
+
 ## Ciosy
 
 {{opracowanie

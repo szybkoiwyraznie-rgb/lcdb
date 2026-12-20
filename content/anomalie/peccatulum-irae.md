@@ -23,6 +23,15 @@ Jej ciosy łączą żar z furią: przypala i uderza wybuchowym gniewem.
 W [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]] trzymają je jak „zwierzątka domowe”: [[hong-lu|Hong Lu]] słyszy, że „coś się rusza za tymi kratami”, [[faust|Faust]] rozpoznaje „To Peccatula.”, a [[dante|Dante]] pyta wprost: „Myśleli, że da się oswajać Anomalie?” — Faust: „Teoretycznie to możliwe. O ile mają inteligencję zbliżoną do ludzkiej i istnieje sprawdzona w wielu eksperymentach metoda postępowania z nimi.” ([[anomalie|Anomalie]]; [[kawalek-papieru|Kawałek papieru]]). Strażnicy z „poodgryzanymi palcami” pokazują, co tresć robi im samym.
 }}
 
+{{opracowanie
+Opis zaczyna się od „spiczastej rzeczy” podobnej do wysuszonej macki, z czerwonym płynem w środku. Kij nie rozwiązuje problemu: istota jest zaskakująco wytrzymała. Jej długi pysk wbija się w ofiarę i wstrzykuje czerwoną ciecz; ta wywołuje zgagę, duszność i rozdrażnienie, a u niektórych kończy się nagłym wybuchem. Zapis urywa się wymianą zdań, w której obserwator nie chce słyszeć, że sam łatwo wpada w gniew. Ciecz nie tylko rani ciało — jej wpływ staje się sporem o to, czy gniew pochodzi z zewnątrz, czy był już w człowieku.
+}}
+
+{{opracowanie
+Dziennik nie wyjaśnia składu czerwonej substancji ani nie dowodzi, że tworzy ona gniew od zera; pokazuje następstwo objawów i zmian nastroju. W odróżnieniu od [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]] zapis nie mierzy jej wyłącznie przez ruch lub kształt, lecz przez to, co dzieje się z trafionym człowiekiem. Nie wskazuje też żadnego powiązanego E.G.O czy sprzętu.
+}}
+
+
 ## Ciosy
 
 {{opracowanie

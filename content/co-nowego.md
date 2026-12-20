@@ -1,3 +1,7 @@
+## 2026-12-20 — Dzienniki Anomalii
+
+Obserwatorzy zapisali nienasycony głód Peccatulum Gulae, wątpliwość co do życia kamiennego Peccatulum Pigritiae, wpływ czerwonej cieczy Peccatulum Irae oraz kolejne odkrycia o Jabłku Hebanowej Królowej. Raporty oddzielają zaobserwowane fakty od pytań bez odpowiedzi.
+
 ## 2026-12-20 — Wyposażenie w rękach Marile
 
 [[lobotomy-e-g-o-czerwony-arkusz-marile|Marile walczy Czerwonym Arkuszem]] używanym również przez pozostałych członków Sojuszu. Jej stan zmienia działanie tego wyposażenia.
