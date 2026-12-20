@@ -97,5 +97,5 @@ To Sonya mówi, że Hermann podsunęła mu metodę. Idealny świat oczarował je
 ## Gdzie działa
 
 {{opracowanie
-Rodion pamięta początki ruchu w [[dystrykt-25|Dystrykcie 25]]. W [[dystrykt-10|Dystrykcie 10]] właściciel lombardu skarży się na kilka miesięcy działalności Jurodiwych. Dopiero [[wnetrze-lodowego-zamku|przy wyjściu z zamku]] widać, że za Sonyą przyszli tu także inni.
+Pierwsza wzmianka o działalności Jurodiwych pada w lombardzie przy [[ulica-lombardow|ulicy Lombardów]] w [[dystrykt-10|Dystrykcie 10]], po wyjaśnieniu Saude, że [[zaulki|Zaułki J Corp.]] mają własne prawa. Właściciel mówi, że od miesięcy rozrabiają „tu w okolicy”, lecz nie wyznacza granic ich działania. Rodion pamięta początki ruchu w [[dystrykt-25|Dystrykcie 25]]. Później widać, że przy Sonyi zjawiają się także inni członkowie organizacji ([[wnetrze-lodowego-zamku|przy wyjściu z zamku]]).
 }}

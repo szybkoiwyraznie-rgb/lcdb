@@ -1,3 +1,15 @@
+## 2026-12-20 — Złote Jabłko od środka
+
+[[gregor|Gregor]] zauważa, że złota aura gaśnie, gdy [[zloty-jablko|owoc]] dochodzi do siebie. Gdy pęka, czerwie zbierają się w ohydną twarz, a Yuri znika w jego wnętrzu. Widok robaka porusza w Gregorze coś, nad czym nie potrafi zapanować; [[faust|Faust]] każe mu przerwać zapis.
+
+## 2026-12-20 — Tablica i gliniane maski
+
+Dziennik [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] wiąże jej maski z przemianą [[kalendarz-zaglady|Kalendarza Zagłady]]. Yi Sang opisuje kamienną tablicę, jej ofiary i doświadczenie, z którego wraca ze skażonym umysłem.
+
+## 2026-12-20 — Gra skończona
+
+[[nie-wnosze-sprzeciwu|Sonya uznaje wygraną Rodion]], lecz Aida nie godzi się z wynikiem. Rodion odpowiada, że na tę konfrontację czekała. Wspomnienie Jurodiwych obejmuje teraz także [[zaulki|Zaułki J Corp.]] i Dystrykt 10.
+
 ## 2026-12-16 — Dzienniki Anomalii
 
 Peccatulum Gulae nie potrafi się nasycić, kamień Peccatulum Pigritiae każe pytać, komu wolno nazwać coś życiem, a czerwona woda Peccatulum Irae podsyca gniew. Jabłko Hebanowej Królowej żąda sprowadzenia Śnieżki; jego głowa odrasta, a skorupa po jej utracie mięknie.

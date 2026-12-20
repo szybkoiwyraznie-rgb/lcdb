@@ -108,6 +108,10 @@ Pyta Faust: „Panno Faust, czyż zegar Kierownika nie zdoła przywrócić im ż
 Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym narzędziem. U wszystkich bez wyjątku”, i przypuszcza, że Anomalia uciekła, a nikt nie znał protokołu ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). Heathcliff odczyta potem z tych samych śladów, że to ludzie bili ludzi ([[twoja-kolej-losowac|Twoja kolej losować]]).
 }}
 
+{{opracowanie
+Przy [[kalendarz-zaglady|Kalendarzu Zagłady]] Yi Sang opisuje, jak ofiara z glinianych lalek zmienia kamienną tablicę. Gdy do kolejnej przemiany trzeba poświęcić Grzesznika, bez wahania przyjmuje wybór; liczy, że po śmierci odżyje. Nie nazywa jednak tego, czego doświadcza, śmiercią: czuje się przeniesiony gdzie indziej i nie wie, czy wolno mu twierdzić, że naprawdę tam był. Widzi rozdzierające się niebo i ziemię, a Faust po wszystkim kieruje go do Działu Rekonwalescencji. Własna relacja Yi Sanga pozostawia naturę tego doświadczenia otwartą.
+}}
+
 
 {{opracowanie
 Przy Złotej Gałęzi Yi Sang zwraca się do [[gubo|Gubo]]: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pyta dawnego znajomego, który stoi dziś po stronie [[hermann|Hermann]] ([[prezent-dla-syna|Prezent dla syna]]).

@@ -144,6 +144,10 @@ Przy izolatce Dante przytakuje Faust: „Chyba tak… A, czyli to tu?”. Gdy An
 }}
 
 {{opracowanie
+Dziennik [[kalendarz-zaglady|Kalendarza Zagłady]] pokazuje też cenę wyboru, który Dante podjął podczas starcia: Yi Sang bez wahania przyjmuje rolę ofiary, bo spodziewa się wrócić do życia. Później opisuje jednak doświadczenie odmienne od śmierci, którego nie potrafi zrozumieć, a raport stwierdza, że jego umysł został poważnie skażony. Zapis nie objaśnia, co Dante wiedział o tym skutku, nim zdecydował.
+}}
+
+{{opracowanie
 W finale Canto I Dante ostrzega Gregora wprost: „To nie Yuri, Gregor.”, a gdy ręka podwładnego zamiera, krzyczy: „Zetnij ją, Gregor.” i „Zetnij!”. Po powrocie do autobusu oskarża Vergiliusa: „Była tam inna grupa, która poluje na Złote Gałęzie. Chyba o tym wiedziałeś. Czemu nic nie powiedziałeś?” ([[prezent-dla-syna|Prezent dla syna]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 

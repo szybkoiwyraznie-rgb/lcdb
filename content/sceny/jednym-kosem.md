@@ -101,7 +101,7 @@ W trakcie walki „Anomalia połknęła Yuri jednym kęsem i Yuri zniknęła bez
 }}
 
 {{opracowanie
-Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabłka, mógł wydobyć ze środka Yuri całą i zdrową.”. Obraz krojonego jabłka wraca wprost z jego sali operacyjnej w [[kroje-jablka|Kroję jabłka]] — tyle że teraz tnie z rozpaczy, chcąc ocalić towarzyszkę.
+Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabłka, mógł wydobyć ze środka Yuri całą i zdrową.”. Obraz krojonego jabłka wraca wprost z jego sali operacyjnej w [[kroje-jablka|Kroję jabłka]] — tyle że teraz tnie z rozpaczy, chcąc ocalić towarzyszkę. W swoim późniejszym zapisie Gregor przyznaje, że już przy pierwszym spotkaniu coś ciągnęło go do rozcięcia owocu ([[zloty-jablko|Złote Jabłko]]). To zbiega się z jego zachowaniem, lecz nie wyjaśnia źródła tego przymusu.
 }}
 
 {{opracowanie
