@@ -208,6 +208,10 @@ W finale Canto I po pożarciu Yuri przez [[zloty-jablko|Złote Jabłko]] jego r�
 }}
 
 {{opracowanie
+W swoim dzienniku z obserwacji najpierw przyznaje, że Złote Jabłko budziło w nim trudny do wyjaśnienia przymus rozcięcia go. Po kolejnych starciach zauważa, że złota aura znika, gdy Anomalia dochodzi do siebie, i przypuszcza, że wtedy ustaje jej regeneracja. Gdy rozbija owoc, jego wnętrze pęka, wystrzeliwują z niego gałęzie, a Yuri zostaje zabrana. Widok czerwi układających się w ohydną twarz wytrąca Gregora z równowagi; o pokrewieństwie z robakiem pisze jako o własnym wrażeniu. Faust w końcu każe mu przerwać zapis ([[zloty-jablko|Złote Jabłko]]).
+}}
+
+{{opracowanie
 W autobusie wiesza przy przedniej szybie Mephistophelesa maskę przeciwgazową: „…Pamiątkę. Pamiątkę po dwóch osobach. Miałem siostrę, akurat w wieku Yuri. Tak tylko… mówię.”. Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 

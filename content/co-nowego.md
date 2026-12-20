@@ -1,3 +1,7 @@
+## 2026-12-20 — Złote Jabłko od środka
+
+[[gregor|Gregor]] zauważa, że złota aura gaśnie, gdy [[zloty-jablko|owoc]] dochodzi do siebie. Gdy pęka, czerwie zbierają się w ohydną twarz, a Yuri znika w jego wnętrzu. Widok robaka porusza w Gregorze coś, nad czym nie potrafi zapanować; [[faust|Faust]] każe mu przerwać zapis.
+
 ## 2026-12-20 — Tablica i gliniane maski
 
 Dziennik [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] wiąże jej maski z przemianą [[kalendarz-zaglady|Kalendarza Zagłady]]. Yi Sang opisuje kamienną tablicę, jej ofiary i doświadczenie, z którego wraca ze skażonym umysłem.
