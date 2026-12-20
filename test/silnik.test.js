@@ -842,7 +842,11 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   assert.match(zle, /"## Opis" nie na swoim miejscu/);
   assert.match(zle, /"## Wygląd" spoza szkieletu strony Anomalii/);
   assert.match(zle, /"### Epilog" w "## Starcia" nie jest oznaczeniem/);
-  assert.match(zle, /blok \{\{dostawa\}\} w sekcji "## Opis"/);
+  assert.doesNotMatch(zle, /blok \{\{dostawa\}\} w sekcji "## Opis"/);
+  const przeciwnikZCytatem = sprawdzSzkieletPrzeciwnika({
+    typ: 'przeciwnik', slug: 'z', body: '## Opis\n\n{{dostawa\n:::zapis\nA\n:::\n}}\n\n## Ciosy\n\n## Starcia\n\n### Prolog\n\n## Nazwa\n',
+  }, { bySlug }).join('\n');
+  assert.ok(przeciwnikZCytatem.includes('blok {{dostawa}} w sekcji "## Opis"'));
 
   // W lochu bez nagłówka etapu i opisów tylko fale zdradzają przeciwników.
   const loch = '### Rozdz. 3.5 — Loch\n\n- **Fala 1:** A (wariant 2) ×2 (poz. 25); A ×1 (poz. 25); B ×1 (poz. 25) (wsparcie)';

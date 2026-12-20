@@ -32,6 +32,17 @@ Dziennik nie wyjaśnia składu czerwonej substancji ani nie dowodzi, że tworzy 
 }}
 
 
+{{opracowanie
+Z dziennika obserwacji:
+}}
+
+{{dostawa
+:::zapis
+Daje mi zgagę jakbym pił coś mocnego na pusty żołądek... To irytujące...i duszne...
+N-Nawiasem mówiąc, sprawia, że czujesz się dziwnie. Sprawia, że gniewasz się na drobiazgi.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

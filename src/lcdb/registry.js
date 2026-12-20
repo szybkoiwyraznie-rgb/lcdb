@@ -310,7 +310,9 @@ export function sprawdzSzkieletPrzeciwnika(strona, ctx = {}) {
   const problemy = sprawdzSzkieletKarty(strona, ctx, {
     sekcjeSzkieletu: szkielet,
     wymagane: opis ? ['Opis', lustro] : SEKCJE_PRZECIWNIKA_WYMAGANE,
-    dostawaWolna: [],
+    // Karty Anomalii mogą zestawiać krótkie cytaty z archiwizowanych dzienników obserwacji w Opisie.
+    // Karty przeciwników nadal cytują sceny wyłącznie w tekście.
+    dostawaWolna: strona.typ === 'anomalia' ? ['Opis'] : [],
     nazwa: strona.typ === 'anomalia' ? 'strony Anomalii' : 'strony przeciwnika',
     adr: 'ADR 0026',
     sekcjaRozdzialow: 'Starcia',

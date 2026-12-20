@@ -44,6 +44,20 @@ Dzienniki nie ustanawiają związku między tą Anomalią a [[zloty-jablko|Złot
 }}
 
 
+{{opracowanie
+Z raportów po spotkaniu:
+}}
+
+{{dostawa
+:::zapis
+„Przynieście Śnieżną Biel.” To powiedziała anomalia.
+Atakuje używając wypustek pnączy. Owinęła się w nie sama, tworząc postać przypominającą suknię; możliwe, że uważa samą siebie za „szlachciankę”.
+Kontynuował ruch i atak mimo braku głowy, lecz odkryliśmy, że jego zewnętrze znacząco zmiękło.
+Poszlaka: Kolczaste pnącza pokrywające teren zdają się być połączone z pnączami konstytuującymi jego nogi.
+Być może uszkodzenie nóg mogłoby jakoś pozbyć się zarośnięcia?
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

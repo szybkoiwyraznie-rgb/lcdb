@@ -28,6 +28,18 @@ Zestawienie tych głodnych, niesytnych łodyg z [[dozywotni-gulasz|Dożywotnim g
 }}
 
 
+{{opracowanie
+Z dziennika obserwacji:
+}}
+
+{{dostawa
+:::zapis
+Na przykład... Tamten kwiat.
+Ale te „rośliny” były jak stado wściekłych bestii.
+Nieustannie wciskając rzeczy do paszczy, mimo niemożności wchłonięcia czegokolwiek...
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

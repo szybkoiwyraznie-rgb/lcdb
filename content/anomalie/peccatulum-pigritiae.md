@@ -28,6 +28,17 @@ To dziennik rozważań, nie potwierdzenie, że istota jest biologicznie żywa an
 }}
 
 
+{{opracowanie
+Z dziennika obserwacji:
+}}
+
+{{dostawa
+:::zapis
+Możliwe, że ten kamyczek jest żywy.
+Być może była to po prostu kwestia lenistwa.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie
