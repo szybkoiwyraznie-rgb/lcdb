@@ -65,5 +65,7 @@ Za to w pokoju nagle rozległy się puste oklaski.
 {{opracowanie
 ### Nie wnoszę sprzeciwu
 
-[[sonya|Sonya]] i [[aida|Aida]] po kolei nazywają ludzi, którzy wpadli do sali, przyjaciółmi Rodion. Dla niego to okazja, żeby się przywitać i uznać wygraną Rodii. Dla niej to pretekst, żeby zaprosić własnych przyjaciół. Karty można już odłożyć. Nawet [[rodion|Rodion]], która wygrała i mogłaby domagać się nagrody, cieszy się na bójkę. „Bo mnie też już od dawna nosiło”.
+[[sonya|Sonya]] nazywa przybyszów nowymi przyjaciółmi [[rodion|Rodion]], po czym rozkłada karty, ogłasza koniec gry i uznaje jej zwycięstwo. Wychodzi, a w sali rozlega się „puste oklaski”. Aida przejmuje słowo „przyjaciele”: skoro Rodion przyprowadziła swoich, ona przedstawi własnych. Ten sam zwrot prowadzi więc do dwóch różnych reakcji na wynik — Sonya go przyjmuje, Aida nie chce się z nim pogodzić.
+
+[[gregor|Gregor]] przypomina, że ludzie Aidy mówili o hazardzie jako zabawie. Aida odpowiada, że ciekawiej jest nie godzić się z wynikiem. Rodion trafnie odczytuje, że przeciwniczka i tak chciała przebić się siłą. Aida nie zaprzecza: ma siłę i ludzi, więc nie odda Gałęzi po jednej wygranej partyjce. Rodion odpowiada, że tym lepiej — „Bo mnie też już od dawna nosiło”. Nie walczy więc tylko dlatego, że nie dostała nagrody; sama czekała na tę konfrontację.
 }}

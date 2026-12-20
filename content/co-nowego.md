@@ -1,3 +1,7 @@
+## 2026-12-20 — Gra skończona
+
+[[nie-wnosze-sprzeciwu|Sonya uznaje wygraną Rodion]], lecz Aida nie godzi się z wynikiem. Rodion odpowiada, że na tę konfrontację czekała. Wspomnienie Jurodiwych obejmuje teraz także [[zaulki|Zaułki J Corp.]] i Dystrykt 10.
+
 ## 2026-12-16 — Dzienniki Anomalii
 
 Peccatulum Gulae nie potrafi się nasycić, kamień Peccatulum Pigritiae każe pytać, komu wolno nazwać coś życiem, a czerwona woda Peccatulum Irae podsyca gniew. Jabłko Hebanowej Królowej żąda sprowadzenia Śnieżki; jego głowa odrasta, a skorupa po jej utracie mięknie.
