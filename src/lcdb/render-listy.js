@@ -215,10 +215,10 @@ function grupyRozdzialowHtml(elementy) {
     const tytul = r
       ? `<a href="${hrefDlaSlug(r.slug, 'rozdzial')}">${r.oznaczenie ? `<span class="rozdzial-oznaczenie">${escapeHtml(r.oznaczenie)}</span> ` : ''}<strong>${escapeHtml(r.tytul)}</strong></a>`
       : '<strong>Poza rozdziałami</strong>';
-    return `<section class="grupa-listy">
-      <h2>${tytul} <span class="meta">(${lista.length})</span></h2>
+    return `<details class="grupa-listy">
+      <summary><span class="grupa-listy-tytul">${tytul}</span> <span class="meta">(${lista.length})</span></summary>
       ${kartyHtml(lista)}
-    </section>`;
+    </details>`;
   }).join('\n');
 }
 

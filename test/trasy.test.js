@@ -302,9 +302,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
-  const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
+  const sekcje = [...html.matchAll(/<details class="grupa-listy">([\s\S]*?)<\/details>/g)].map((m) => m[1]);
   assert.equal(sekcje.length, 6, 'Prolog, cztery Canto i Intervallo I, bez Minis I');
-  const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
+  const naglowki = sekcje.map((s) => s.match(/<summary>([\s\S]*?)<\/summary>/)[1]);
+  assert.ok(!html.includes('<details class="grupa-listy" open'), 'wszystkie części fabularne są domyślnie zwinięte');
   assert.match(naglowki[0], /Prolog/);
   assert.match(naglowki[1], /Canto I/);
   assert.match(naglowki[2], /Canto II/);
@@ -336,7 +337,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.deepEqual(strony['tata-bongi'].starcia.map((st) => st.etap), ['5', '9']);
   assert.deepEqual(strony['ostry-tata-bongi'].starcia.map((st) => st.etap), ['9']);
   assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
-  assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
+  assert.match(anomalieHtml, /<details class="grupa-listy">/, 'Anomalie też grupowane w zwijane części');
+  assert.ok(!anomalieHtml.includes('<details class="grupa-listy" open'), 'części Anomalii też są domyślnie zwinięte');
   assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
   const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));
   assert.match(latarnia, /W Światach Lustrzanych[\s\S]*#\/tozsamosc\/lobotomy-e-g-o-latarnia-don-quixote/);
