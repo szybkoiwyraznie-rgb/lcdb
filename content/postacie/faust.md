@@ -107,11 +107,11 @@ To Faust sprowadza [[yuri|Yuri]]: „To nasz pierwszy loch, więc uznałam, że 
 }}
 
 {{opracowanie
-Dziennik [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] odnotowuje, że Faust chce zbadać, jak daleko sięgnie przemiana jej masek dopasowujących się do [[kalendarz-zaglady|tablicy]]. Późniejszy wpis mówi, że liczyła na dalsze odkrycia i żałuje, że nic więcej nie ustalono. Zapis nie przypisuje jej autorstwa raportu ani sekcji.
+Dziennik [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] odnotowuje, że Faust chce zbadać, jak daleko sięgnie przemiana jej masek dopasowujących się do [[kalendarz-zaglady|tablicy]]. Późniejszy wpis mówi, że liczyła na dalsze odkrycia i żałuje, że nic więcej nie ustalono. Raport nie podaje autorki; dopisek załogi mówi jednak, że Faust kroiła zwłoki, choć nie łączy jej wprost z opisaną tu sekcją.
 }}
 
 {{opracowanie
-W dzienniku obserwacji [[zloty-jablko|Złotego Jabłka]] końcowa uwaga mówi, że Faust kazała Gregorowi przerwać pisanie, bo trudno mu było zachować spokój. Nie dopowiada, co czekało go po urwanym zdaniu.
+W dzienniku obserwacji [[zloty-jablko|Złotego Jabłka]] Faust każe Gregorowi na razie przestać pisać, bo trudno mu zachować zimną krew; dodaje, że i tak nie było tu szczególnie cennych informacji. Gregor urywa zapis na „A potem, a potem…”.
 }}
 
 {{opracowanie

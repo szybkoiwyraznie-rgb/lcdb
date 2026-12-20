@@ -20,7 +20,7 @@ Opowieść wiąże ją z gliną i ofiarą: w Aneksie kuchennym gliniane laleczki
 
 Dzienniki rozróżniają pierwsze oględziny od późniejszych obserwacji po walce. Maska, początkowo uznana za starannie obrobiony kamień, po poprawce wygląda na uformowaną bez śladów narzędzi. Ciało przypomina wiązkę mięśni, bez skóry i osłony; cienkie, sprężyste osobniki potrafią przywierać do ludzi tak mocno, że trudno je oderwać. Raport wymienia ścisły związek z Kalendarzem: złożone mu w ofierze martwe lalki zmieniają jego kształt, a ich maski dopasowują się do tablicy. Wpis odróżnia dwie formy maski od czterech form Kalendarza.
 
-Uwagi załogi dopowiadają to, czego raport nie opisał: przywieranie oraz zionięcie ogniem. Późniejsza sekcja nie znajduje w masce łatwopalnej substancji, a powstanie ognia z przyczyn fizycznych uznaje jedynie za mało prawdopodobne — nie wyjaśnia jego źródła. Badaczka nie dochodzi też do dalszych wniosków o przemianie. Te zapiski nie ustalają, kto tworzy lalki ani jaki jest ostateczny cel ich sprzężenia z tablicą.
+Anonimowy dopisek załogi mówi o zionięciu ogniem i spalonych włosach osoby piszącej. Jego skarga, że raport pomija przywieranie, jest sprzeczna z wcześniejszym opisem z wpisu 2: raport odnotowuje, że lalki przywierały do obserwatorki i Grzeszników, a trudno je było oderwać. Późniejsza sekcja nie znajduje w masce łatwopalnej substancji, a powstanie ognia z przyczyn fizycznych uznaje jedynie za mało prawdopodobne — nie wyjaśnia jego źródła. Badaczka nie dochodzi też do dalszych wniosków o przemianie. Te zapiski nie ustalają, kto tworzy lalki ani jaki jest ostateczny cel ich sprzężenia z tablicą.
 }}
 
 ### Dziennik obserwacji

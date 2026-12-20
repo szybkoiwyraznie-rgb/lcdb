@@ -85,5 +85,5 @@ W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-
 ## Czego się wyrzekli
 
 {{opracowanie
-[[wiek-bez-techniki|Według Marile’a]] nikt z Sojuszu nie jeździ pociągami [[w-corp|Warp]] ani nie jada już mięsa z Miasta. O przemocy K Corp. mówi równie konkretnie. Pałkami miażdżono ludzi, którzy nawet nie podnieśli pięści. Nie odpowiada jednak Outis, gdzie jest przywódca.
+[[marile|Marile]] mówi w [[wiek-bez-techniki|spotkaniu z Grzesznikami]], że nikt z Sojuszu nie jeździ pociągami [[w-corp|Warp]] ani nie jada już mięsa z Miasta. W walce przynosi [[lobotomy-e-g-o-czerwony-arkusz-marile|Czerwony Arkusz Marile’a]]. O przemocy K Corp. mówi równie konkretnie: pałkami miażdżono ludzi, którzy nawet nie podnieśli pięści. Nie odpowiada jednak Outis, gdzie jest przywódca.
 }}

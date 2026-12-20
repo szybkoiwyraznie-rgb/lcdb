@@ -1,3 +1,7 @@
+## 2026-12-20 — Ostatnia fotografia
+
+[[dongrang|Dongrang]] prosi o ostatnią fotografię, którą przynosi [[dongbaek|Dongbaek]], zanim wbije [[zlote-galezie|Gałąź]] w pierś [[yi-sang|Yi Sanga]]. W [[dziura|następnej scenie]] Yi Sang rozpoznaje na zdjęciu uśmiechniętych dawnych członków [[kolo-dziewieciu|Koła Dziewięciu]].
+
 ## 2026-12-20 — Złote Jabłko od środka
 
 [[gregor|Gregor]] zauważa, że złota aura gaśnie, gdy [[zloty-jablko|owoc]] dochodzi do siebie. Gdy pęka, czerwie zbierają się w ohydną twarz, a Yuri znika w jego wnętrzu. Widok robaka porusza w Gregorze coś, nad czym nie potrafi zapanować; [[faust|Faust]] każe mu przerwać zapis.

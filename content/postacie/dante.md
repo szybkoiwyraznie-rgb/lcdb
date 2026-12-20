@@ -144,7 +144,7 @@ Przy izolatce Dante przytakuje Faust: „Chyba tak… A, czyli to tu?”. Gdy An
 }}
 
 {{opracowanie
-Dziennik [[kalendarz-zaglady|Kalendarza Zagłady]] pokazuje też cenę wyboru, który Dante podjął podczas starcia: Yi Sang bez wahania przyjmuje rolę ofiary, bo spodziewa się wrócić do życia. Później opisuje jednak doświadczenie odmienne od śmierci, którego nie potrafi zrozumieć, a raport stwierdza, że jego umysł został poważnie skażony. Zapis nie objaśnia, co Dante wiedział o tym skutku, nim zdecydował.
+Dziennik [[kalendarz-zaglady|Kalendarza Zagłady]] pokazuje też cenę wyboru, który Dante podjął podczas starcia: Yi Sang bez wahania przyjmuje rolę ofiary, bo spodziewa się wrócić do życia. Później opisuje jednak doświadczenie odmienne od śmierci, którego nie potrafi zrozumieć, a raport stwierdza, że jego umysł został poważnie skażony. Nie wiadomo, czy Dante przewidywał taki skutek, gdy podejmował decyzję.
 }}
 
 {{opracowanie

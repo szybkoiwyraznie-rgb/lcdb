@@ -112,7 +112,7 @@ Na tym samym piętrze, na którym [[twoja-kolej-losowac|postać z identyfikatore
 }}
 
 {{opracowanie
-Dziennik Yi Sanga wzmacnia skojarzenie Kalendarza z ofiarą: widzi, jak darowane mu lalki zmieniają tablicę, a w następnym wpisie sam zostaje ofiarowany. Nie rozstrzyga to jednak pytania z tytułu. W obserwacji Anomalii ofiara jest warunkiem kolejnej fazy starcia; w relacji Yuri ofiary z ludzi zaczynają się po odcięciu pracowników od zwykłego protokołu. Żaden z tych zapisów nie mówi, że chodzi o tę samą Anomalię ani że ofiarami dla niej byli zasypani pracownicy. Zachowuję więc pytanie bez przesuwania pewności.
+Dziennik Yi Sanga wzmacnia skojarzenie Kalendarza z ofiarą: widzi, jak darowane mu lalki zmieniają tablicę, a w następnym wpisie sam zostaje ofiarowany. W starciu ofiara otwiera kolejną fazę; Yuri opowiada o ludziach składanych w ofierze po odcięciu ich od zwykłego protokołu. Podobieństwo nie dowodzi, że chodzi o tę samą Anomalię ani że zasypani pracownicy składali ofiary Kalendarzowi.
 }}
 
 {{model
