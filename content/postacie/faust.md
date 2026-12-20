@@ -281,6 +281,26 @@ Obiecuje Rodion pomoc przy raporcie. Dantemu tłumaczy, co widział przez szczel
 Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliusowi relację Kierownika, ale jego zdziwienie szczerością przewodnika zachowuje dla siebie ([[niewygodne-pytania|Niewygodne pytania]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Uprzedza Dongranga]], że obserwując Kierownika, nie ulepszy ampułek. Kiedy jednak dyrektor zachwyca się [[glos-ze-zlomu|pułapką]], Faust doskonale go rozumie. Jeszcze w laboratorium sama podpowiadała przeciwnikom, czym zastąpić brakującą część.
+}}
+
+{{opracowanie
+[[napad|Podejrzewa, że za jajami kryje się jeszcze inna technika]]. Przy [[gwiazdozbiory|książce Don Quixote]] rozróżnia dwa rodzaje badaczy. Sama woli fakty, a pytanie o gwiazdy kieruje do Yi Sanga.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Rozróżnia sprzęt Lobotomy Corporation i mniej oczyszczone E.G.O Grzeszników]]. Przypuszcza, że badacze Sojuszu mogli wykorzystać Tłumienie Gałęzi do ćwiczeń w powstrzymywaniu Korozji.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Przypomina wycieczki bogaczy do Zaułków]]. Nędza oglądana z perspektywą rychłego powrotu tylko podnosiła wartość wygód. Kiedy Marile nazywa ją gadatliwą, odpowiada, że ciekawi ją różnica poglądów.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Potwierdza brzmienie obietnicy]]. Gdy Ryōshū próbuje powiedzieć więcej, Faust przypomina zakaz ujawniania szczegółów umowy. Na zarzut, że stawia się ponad innymi, odpowiada po chwili poleceniem dalszego marszu.
+}}
+
 ## Relacje
 
 {{opracowanie

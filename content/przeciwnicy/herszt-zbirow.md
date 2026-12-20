@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: herszt-zbirow
 tytul: Herszt zbirów
+tagi_karty: [Zaułki]
 streszczenie: Herszt zbirów z Zaułków. Wydaje rozkazy, bije Ciężkim Uderzeniem i zasłania Blokiem. Walczy w Canto I od Yuri po Szkodniki i wraca w Canto II na Ulicę Lombardów.
 dzielnice: [zaulki, dystrykt-4, dystrykt-10]
 frakcje: [szczury]

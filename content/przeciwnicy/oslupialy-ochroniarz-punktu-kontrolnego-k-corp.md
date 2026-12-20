@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: oslupialy-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Osłupiały ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Pojawia się dopiero z posiłkami. Spośród ochroniarzy, którzy dołączają do walki, tylko on nie ma swojego odpowiednika w pierwszym szeregu."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

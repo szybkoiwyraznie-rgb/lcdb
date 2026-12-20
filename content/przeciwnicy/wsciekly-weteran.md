@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wsciekly-weteran
 tytul: Wściekły weteran
+tagi_karty: [Zaułki]
 streszczenie: Wściekły weteran, który Zamaszystym Ciosem otwiera falę weteranów w etapie Fikserzy 8. stopnia. Jeden z sześciu weteranów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

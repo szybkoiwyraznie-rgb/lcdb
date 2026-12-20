@@ -108,3 +108,9 @@ Pod [[wieza-samochodow|wieżą z aut]] Rodion bez złudzeń tłumaczy [[sinclair
 {{model pewnosc=95 pytanie="Co łączyło Rodion z Jurodiwymi i dlaczego ucina rozmowę na ich temat?"
 Nazwa Jurodiwych nie jest dla niej obca: przy stole licytacji [[sonya|Sonya]] pozdrawia ją po imieniu — „Dawno się nie widzieliśmy, Rodia.” — i wyjaśnia przyjaciołom: „To przecież tylko ty jedna nagle odeszłaś.” ([[rola-szefa|Rola szefa]]). Konfesjonał lodowego zamku dopowiada całą historię: odeszła, bo Jurodiwi „zamiast pomagać ludziom na ulicy, zajęli się już tylko debatami przy stole” — „mały Iwan jadł resztki wygrzebane ze śmieci… ani nawet wtedy, kiedy się nimi udławił i umarł” Sonya dalej czekał „na właściwy moment”. Potem była siekiera: „To ja rozłupałam jej głowę. Jak rozcina się brzuch gęsi znoszącej złote jaja” — a gdy Środkowy Palec „nigdy nie zapomina tym, którzy tknęli kogoś z jego rodziny”, sąsiedzi „skończyli jako trupy ułożone w wieże” ([[wyznanie-rodion|Wyznanie Rodion]]; [[srodkowy-palec|Środkowy Palec]]). To wszystko, co zostawiła w [[j-corp|J Corp.]], śpi teraz w lodzie zamku: „twarze, które kochałaś, a zarazem w duchu patrzyłaś na nie z góry”. Ofertę świata bez głodu odrzuciła — „Nie chcę się jeszcze ogrzać. Muszę jeszcze trochę podrżeć w tym zimnie.” — a Sonya nazywa najgłębszą warstwę: „Nie mogłaś znieść myśli, że jesteś tylko zwyczajnym człowiekiem.” Ostatnie pytanie tego wątku mówi dziś Sonya innym tchórzom: wkrótce „tamto dziecko odwiedzi także ciebie” — a watek zostaje otwarty dopóty, dopóki Rodion nie znajdzie „odpowiedzi, kiedy wolno mi będzie się ogrzać” ([[znak|Znak]]; [[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
 }}
+
+## Kiedy zimno przestaje boleć
+
+{{opracowanie
+W [[lodowa-golen|Lodowej Goleni]] Rodion mówi, że nie można marznąć bez końca. W Erozji ani słowa o cieple. Ulgę ma przynieść zamarznięcie.
+}}

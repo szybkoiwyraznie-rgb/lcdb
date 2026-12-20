@@ -14,6 +14,13 @@ frakcje: [lcb, limbus-company, k-corp]
 watki: [kamery-w-gniezdzie]
 pojecia: [anomalie, cofanie-zegara]
 sekcje_analizy: ["Sam oddech → Sam oddech"]
+interpretacje:
+  - data: "2026-12-17 00:25"
+    fragment: "Analiza"
+    zmiana: "Yi Sang sam wskazuje Wieczór Romantechniki jako najszczęśliwszą chwilę."
+    pewnosc_poprzedniego: 65
+    poprzednio: |
+      To jego głos słyszymy jako pierwszy wśród rannych. W aktach figuruje jako dawny badacz, a na ulicy będzie mówił o [[talent-i-geniusz|utraconych skrzydłach]]. Pasuje do wspomnienia o wspólnej fascynacji techniką, ale głos z początku nie przedstawia ani siebie, ani osoby, do której mówi.
 utworzono: 2026-12-12
 ---
 
@@ -68,6 +75,6 @@ Ktoś wspomina dzień, w którym grupie zakochanej w technice wystarczało, że 
 [[yi-sang|Yi Sang]] z trudem wydobywa głos. Zdąży powiedzieć, co trzeba zrobić z zegarem, ale już nie odpowie na pytanie, skąd na ulicy wzięła się [[anomalie|Anomalia]]. Żeby to zrozumieć, Dante zaczyna odtwarzać drogę przez Gniazdo.
 }}
 
-{{model pewnosc=65 pytanie="Czy to Yi Sang wspomina dzień pierwszego oddechu?"
-To jego głos słyszymy jako pierwszy wśród rannych. W aktach figuruje jako dawny badacz, a na ulicy będzie mówił o [[talent-i-geniusz|utraconych skrzydłach]]. Pasuje do wspomnienia o wspólnej fascynacji techniką, ale głos z początku nie przedstawia ani siebie, ani osoby, do której mówi.
+{{model pewnosc=85 pytanie="Czy to Yi Sang wspomina dzień pierwszego oddechu?"
+[[wieczor-romantechniki|Yi Sang wspomina]] przyjaciół czekających na pokaz Lustra. Pytany przez Dantego o najszczęśliwszą chwilę, wybiera właśnie ten wieczór. To pasuje do głosu, który mówi w liczbie mnogiej o miłości do techniki, po czym sam podaje w wątpliwość własne szczęście. Nadal nie wiemy, do kogo zwraca się z pytaniem ani czy pierwszy oddech i pokaz przypadły na ten sam dzień.
 }}

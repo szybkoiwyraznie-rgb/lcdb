@@ -6,17 +6,24 @@ rodzaj: ugrupowanie
 postacie: []
 pojecia: [stowarzyszenia-i-biura, fikserzy, tozsamosci]
 tagi: [zaulki, szermierze]
+interpretacje:
+  - data: "2026-12-16 10:00"
+    fragment: "Zapiski Dantego"
+    zmiana: Podwładny Gregora wskazuje spór o teren w świecie wicedowódcy. Dante nie zna powodu konfliktu.
+    pewnosc_poprzedniego: 30
+    poprzednio: |
+      Notatka mówi tylko o „konflikcie” i to z zastrzeżeniem, że nie wiadomo dlaczego. Kurokumo „żyje głównie z haraczu” w Zaułkach, a Ród Ostrza to szermierze, którzy „wędrują po Zaułkach” — dwie organizacje o tej samej przestrzeni, ale różnych metodach: jedna ściąga, druga chodzi. Czy spór dotyczy wpływów, czy czegoś innego, opowieść nie mówi, bo Dante sam nie dostał konkretnej odpowiedzi ([[klan-kurokumo|Klan Kurokumo]]).
 utworzono: 2026-12-11
 ---
 
 ## Opis
 
 {{opracowanie
-Ród Ostrza to organizacja, o której [[dante|Dante]] nie umie napisać nic pewnego — i sam to przyznaje. Wie tylko tyle, że to „szermierze wędrujący po Zaułkach”, że formalnie jest to organizacja, ale „jej członkowie raczej nie trzymają się razem”, i że „czasem miewają tymczasowych towarzyszy, ale nie ma tam sztywnej hierarchii ani podziału na grupy”. To opis luźnej sieci, nie rodu w sensie rodowym, choć nazwa sugeruje coś innego.
+[[dante|Dante]] zna Ród Ostrza z rozmów z Grzesznikami w Tożsamościach. Szermierze wędrują po Zaułkach. Czasem łączą się na krótko, ale nie mają sztywnej hierarchii ani stałego podziału na grupy.
 }}
 
 {{opracowanie
-W notatce pojawia się też jedyny konkret: [[klan-kurokumo|Klan Kurokumo]] „jest w jakimś konflikcie z organizacją zwaną… Rodem Ostrza, ale nie udało mi się ustalić dlaczego”. Dante notuje to jako domysł zasłyszany od Grzeszników w Tożsamościach, a nie jako fakt — i zaraz dodaje, że „większość odpowiedzi na moje pytania to były żarty”. Ród Ostrza jest więc na razie nazwą w czyimś sporze, nie stroną, którą kronika poznała ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+O zatargu z Rodem Dante wspomina w zapiskach o [[klan-kurokumo|Klanie Kurokumo]]. Nie zdołał ustalić jego przyczyny. O samych szermierzach też trudno mu się czegoś dowiedzieć, bo Grzesznicy najczęściej odpowiadają żartami.
 }}
 
 ## Zapiski Dantego
@@ -35,12 +42,20 @@ W notatce pojawia się też jedyny konkret: [[klan-kurokumo|Klan Kurokumo]] „j
 :::
 }}
 
-{{model pewnosc=30 pytanie="Czy Ród Ostrza i Klan Kurokumo walczą o to samo terytorium?"
-Notatka mówi tylko o „konflikcie” i to z zastrzeżeniem, że nie wiadomo dlaczego. Kurokumo „żyje głównie z haraczu” w Zaułkach, a Ród Ostrza to szermierze, którzy „wędrują po Zaułkach” — dwie organizacje o tej samej przestrzeni, ale różnych metodach: jedna ściąga, druga chodzi. Czy spór dotyczy wpływów, czy czegoś innego, opowieść nie mówi, bo Dante sam nie dostał konkretnej odpowiedzi ([[klan-kurokumo|Klan Kurokumo]]).
+## Wojna o wpływy
+
+{{opracowanie
+W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] podwładny skarży się, że szermierze Rodu zapuszczają się na teren Klanu. Gdy obie strony stają naprzeciw siebie w Zaułku, zaczyna się wojna o wpływy. O tym, czego chcą sami przybysze, ludzie Kurokumo mogą tylko wnioskować.
 }}
 
 ## Zabójca Rodu Ostrza
 
 {{opracowanie
-W etapie 4-11 Canto IV przeciwnikiem Grzeszników jest posiadacz tożsamości [[zabojca-rodu-ostrza-outis|Zabójca Rodu Ostrza]] — według historii tożsamości członek Rodu, który „przeciął własnego mistrza w pół”: „Jeśli coś stoi na drodze, po prostu to zetnę” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[zabojca-rodu-ostrza-outis|Outis]] miała mistrza, choć nie wiadomo, czy należał do Rodu. To od niego uczyła się sztuki, którą później obróciła przeciw niemu. Wśród szermierzy bez wspólnej szkoły więcej niż pochodzenie łączy potrzeba przetrwania.
+}}
+
+## Na południe
+
+{{opracowanie
+W domu pod dachówką [[zabojca-rodu-ostrza-yi-sang|Yi Sang]] pije herbatę z Outis. To on wskazał południe jako nowe miejsce do ściągania haraczu. Na przywódczynię wysunął ją, choć sam nie ustępuje jej nawet w rozmowie.
 }}

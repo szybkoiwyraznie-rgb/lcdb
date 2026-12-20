@@ -4,7 +4,7 @@ slug: poludniowa-sekcja-4-stowarzyszenia-cinq-outis
 tytul: Południowa Sekcja 4 Stowarzyszenia Cinq
 grzesznik: outis
 frakcje: [stowarzyszenie-cinq]
-kolejnosc: 35
+kolejnosc: 3
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-12-201-poludniowa-sekcja-4-stowarzyszenia-cinq-outis-tozsamosc.md
 streszczenie: "Outis w Południowej Sekcji 4 Stowarzyszenia Cinq: szpadzistka, która całą walkę trzyma dystans odmierzonego linijką i mówi o sobie bez fałszywej skromności. Dziennikarka notuje, że jest sztywna i dumna — i musi przekreślić drugą uwagę, bo to nie przechwałka."

@@ -14,6 +14,13 @@ frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp
 watki: [polujacy-na-zlote-galezie, kim-jest-vergilius]
 pojecia: [zlote-galezie, skrzydla, fikserzy]
 sekcje_analizy: ["Pierwszy znalazca → Pierwszy znalazca"]
+interpretacje:
+  - data: "2026-12-16 13:05"
+    fragment: Analiza
+    zmiana: Samjo podał warunki wymiany, a badacze wyjaśnili powody powrotu do filii.
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      Gregor tak rozumie zapłatę. Vergilius poprawia go tylko w sprawie tego, kto pierwszy wystąpił z propozycją. Skoro [[k-corp|K Corp.]] wcześnie zainteresowała się Gałęziami, prawo do jednej z nich byłoby cenne. Nie słyszeliśmy jeszcze warunków od samego klienta.
 utworzono: 2026-12-12
 ---
 
@@ -92,8 +99,8 @@ Jedynie Rodion wzrusza ramionami, jakby pytała, na jaką odpowiedź liczyłem.
 Na pytanie, komu przypadnie Gałąź, jest prosta odpowiedź. Na pytanie, po co firmie Gałęzie, Dante dostaje lekcję o drzewach. Don Quixote przytakuje z takim zapałem, że zawstydzony jest pytający, a nie człowiek, który wykręcił się od odpowiedzi.
 }}
 
-{{model pewnosc=80 pytanie="Czy klient oferuje prawo do Gałęzi, żeby pozyskać Grzeszników?"
-Gregor tak rozumie zapłatę. Vergilius poprawia go tylko w sprawie tego, kto pierwszy wystąpił z propozycją. Skoro [[k-corp|K Corp.]] wcześnie zainteresowała się Gałęziami, prawo do jednej z nich byłoby cenne. Nie słyszeliśmy jeszcze warunków od samego klienta.
+{{opracowanie
+Gregor trafnie odgaduje, co firma może dostać od klienta. [[umowa-z-k-corp|Samjo proponuje prawo własności do znalezionej przez K Corp. Gałęzi]] w zamian za odbicie pracowni. [[odzyskanie|Wyruszając do filii]], Dongrang mówi o własnych pamiątkach, a jego sekretarz o tajnych dokumentach. Gałąź jest zapłatą dla Grzeszników, nie jedynym powodem powrotu do filii.
 }}
 
 {{opracowanie

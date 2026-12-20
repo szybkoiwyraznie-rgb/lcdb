@@ -63,3 +63,9 @@ W *Czerwonych trzewikach* Hansa Christiana Andersena Karen chciałaby skręcić 
 {{model pewnosc=55 pytanie="Czy Różowe Trzewiki przywołują andersenowskie czerwone trzewiki?"
 U Andersena Karen nie może postawić kroku w wybraną stronę. Tu obok „Różanego tańca” pojawia się „Stłamszony gest”. To zestawienie nasuwa myśl o utracie władzy nad ruchem. Trzewiki są jednak różowe, nie czerwone, a w kopalni nikt nie opowiada o dziewczynce.
 }}
+
+### Różowe wstążki
+
+{{opracowanie
+W [[rozowe-pozadanie|Różowym Pożądaniu]] Ishmael mówi o rozkoszy, która może ją pochłonąć. Później sama chce owinąć i posiąść. Imię Różowych Trzewików łączy obie odmiany, nie rozstrzyga, którą z nich słychać w jej śmiechu.
+}}

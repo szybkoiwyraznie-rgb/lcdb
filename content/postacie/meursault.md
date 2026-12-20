@@ -157,6 +157,30 @@ Przyznaje rację Outis, gdy ta proponuje czekać. Kiedy Dante wybiera inaczej, M
 Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki na kolei ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Rozpoznaje nagrania]] odtwarzane przez maszyny. [[skad-bierze-sie-czas|Po wybuchu]] ledwie wydobywa z siebie głos. Na domysły o przywiązaniu i pewności powrotu odpowiada, że miał chronić Kierownika i zapewnić powodzenie zadania.
+}}
+
+{{opracowanie
+[[zdrajca|W filii]] uważa, że do wycieku doszło już przy wymarszu. Żąda natychmiastowej likwidacji zdrajcy. Z zachowania Fikserów przy Ran wnioskuje, że wiedzieli o wybuchu.
+}}
+
+{{opracowanie
+[[spelniona-umowa|Uważa umowę za wypełnioną]]. Piętro wyżej słyszy od [[chce-zyc|pracownika ekscyzji]], że ten chce żyć. Odpowiada, że rozumie.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Dante wybiera go ze względu na pokerową twarz]]. Ma po cichu dostać się do komputera Shrenne. Gdy uzależnia zgodę od polecenia, Kierownik odpowiada prośbą.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Nie może wydrukować listu]], ale potrafi powtórzyć go z pamięci. Nie pomija nawet serduszek. Nie jemu rozstrzygać, czy to szyfr.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Podkupywanie zdolnych pracowników]] uważa za zwyczajną praktykę. Zmianę posady tłumaczy zyskiem i efektywnością.
+}}
+
 ## Relacje
 
 {{opracowanie

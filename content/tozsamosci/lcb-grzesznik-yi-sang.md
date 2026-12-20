@@ -11,6 +11,13 @@ streszczenie: Yi Sang jako Grzesznik Limbus Company — ciosy Odbicie i Przerzut
 watki: [kim-sa-przybysze-z-autobusu, utracona-pamiec-dantego]
 pojecia: [tozsamosci, lustro, cofanie-zegara, skrzydla]
 konteksty: [lustro-yi-sanga]
+interpretacje:
+  - data: "2026-12-17 00:25"
+    fragment: "Słowa"
+    zmiana: "Wspomnienia o Kole poprzedzają podróż. Nie rozstrzygają, na co zgodził się Yi Sang."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      Słowa „przestałem biec i sam uwięziłem się w tym autobusie” można czytać dosłownie: sam zgodził się zostać Grzesznikiem, bo przestał przed czymś uciekać albo do czegoś dążyć. Akta opisują go jednak jako Grzesznika, którego firma przedstawia Kierownikowi, jak wszystkich pozostałych ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Yi Sang mówi też zawsze obrazami, więc to uwięzienie może być przenośnią rezygnacji, a nie opisem tego, jak wsiadł. Opowieść nie mówi, co Yi Sang robił, zanim przestał biec.
 utworzono: 2026-11-28
 ---
 
@@ -57,7 +64,7 @@ W rozmowie Yi Sang pyta Dantego o czas: „Czy odkrył pan, jak wracać do przes
 }}
 
 {{model pewnosc=55 pytanie="Czy Yi Sang trafił do autobusu z własnej woli?"
-Słowa „przestałem biec i sam uwięziłem się w tym autobusie” można czytać dosłownie: sam zgodził się zostać Grzesznikiem, bo przestał przed czymś uciekać albo do czegoś dążyć. Akta opisują go jednak jako Grzesznika, którego firma przedstawia Kierownikowi, jak wszystkich pozostałych ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]). Yi Sang mówi też zawsze obrazami, więc to uwięzienie może być przenośnią rezygnacji, a nie opisem tego, jak wsiadł. Opowieść nie mówi, co Yi Sang robił, zanim przestał biec.
+„Przestałem biec i sam uwięziłem się w tym autobusie” brzmi jak przyznanie się do dobrowolnej decyzji. Po [[dziura|rozmowie z Dantem]] wiadomo, że przed podróżą Yi Sang rozstał się z dawnymi przyjaciółmi i że w lesie spodziewał się końca własnego życia. Wybór miejsca w autobusie i zgoda na nieustanne powroty do życia to jednak dwie różne rzeczy. Nie znamy warunków, które mu przedstawiono.
 }}
 
 ### W drodze i w boju

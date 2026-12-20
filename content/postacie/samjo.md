@@ -5,7 +5,7 @@ tytul: Samjo
 rola: drugoplanowa
 przydzial: Laboratorium Działu Ulepszania Zasobów Żywności K Corp.
 pierwsze_wystapienie: kamien-samjo
-miejsca: [bodhisattwa-chicken, bar-u-eunbong, laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, bodhisattwa-chicken, bar-u-eunbong, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
@@ -33,23 +33,51 @@ Zapewnia [[dongrang|dyrektora Dongranga]], że osobiście sprawdził wynik zlece
 ### Canto IV
 
 {{opracowanie
-[[zleceniodawca|Czeka na Grzeszników]] przed wysokim budynkiem [[laboratorium-k-corp|laboratorium]] — „Ach, spóźnili się państwo trochę, zgodnie z przewidywaniami” — i prowadzi ich do [[dongrang|Dongranga]]. Przyznaje, że poprzednie zlecenie było „zleceniem wstępnym”, które miało sprawdzić możliwości Grzeszników, oraz że „wstępny sprawdzian to nie był jego pomysł”, bo o Limbus Company „prawie nic nie wiadomo” ([[zleceniodawca|Zleceniodawca]]).
+[[zleceniodawca|W holu laboratorium]] przyznaje, że to on zaproponował sprawdzian dla Limbus Company. O firmie wiedział za mało, by zaufać jej na słowo dyrektora. [[rekrutacja|Kiedy Dongrang wspomina o dawnym przyjacielu]], Samjo zarzuca mu, że ulega sentymentom.
 }}
 
 {{opracowanie
-[[umowa-z-k-corp|Formułuje umowę z Grzesznikami]]: odbicie przejętej przez terrorystów pracowni w zamian za „prawo własności do znalezionej przez nas Złotej Gałęzi” — zawierana od ręki, bez rękojmi za wady, wykonywana przez organ przedstawicielski, z podpisaniem w obecności świadka z biura kontraktowego 1. stopnia. Kończy razem z [[faust|Faust]] jednym głosem: „Pod warunkiem, że cel zostanie osiągnięty” ([[umowa-z-k-corp|Umowa z K Corp.]]). [[umowa-z-k-corp|Przerywa też Ishmael]], gdy ta próbuje wyciągnąć więcej o zarezerwowanym biurku ([[umowa-z-k-corp|Umowa z K Corp.]]).
+Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka. [[puste-biurka|Faust oskarża badaczy o upozorowanie przypadku]]. Sekretarzowi bardziej zależy na powrocie do rozmowy o zajętej pracowni. [[umowa-z-k-corp|Warunki jej odzyskania]] uzgadnia z Faust tak zgodnie, że ostatnie zastrzeżenie wypowiadają razem.
 }}
 
 {{opracowanie
-[[ampulki-regeneracyjne|Broni hodowli]] w pracowni ulepszania: „Kury z natury nie latają, a ta technika zapewnia obecnie licznym obywatelom jakościowy dobrobyt” — po czym ostrzega przed wejściem do pracowni: „Czy na pewno dobrym pomysłem jest iść tam teraz?” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
+[[ampulki-regeneracyjne|Broni hodowli]] w imię dobrobytu obywateli. Kiedy coś niepokoi go w pracowni, próbuje powstrzymać dyrektora przed wejściem. Po wybuchu [[organizacja-terrorystyczna|oferuje rannym ampułki]], a jedną wprawnie podaje Dongrangowi. Zaprzecza, jakoby przy pierwszym zamachu chował się pod biurkiem. Twierdzi, że podnosił notes.
 }}
 
 {{opracowanie
-[[ampulki-rozpadu|Po napadzie wyjaśnia zasady ampułek]]: przy „każdym zadrapaniu byłoby poważnym marnotrawstwem”, a ampułkę podaje się „tylko przy utracie ponad 1 l krwi” — dlatego ochroniarze sami odcinają kończyny. Przyznaje też, że drony „tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu” i że dla gości „nie zdążono skonfigurować wyjątków” ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[ampulki-rozpadu|Gdy dron trafia Ishmael]], Samjo przeprasza za pominięcie gości wśród wyjątków. Samej zasady karania uciekinierów nie kwestionuje. Na pytanie Gregora, czemu maszyny nie walczą w pierwszym szeregu, odpowiada porównaniem ceny drona z wartością pracowników.
 }}
 
 {{opracowanie
-[[organizacja-terrorystyczna|Podczas napadu Sojuszu na laboratorium]] nazywa napastników „organizacją terrorystyczną”, rozdaje ampułki regeneracyjne bez „próby zgodności krzyżowej” i osobiście wstrzykuje jedną [[dongrang|Dongrangowi]]. Tłumaczy też, że pociski HP przywracają „przebite narządy czy złamane kości… w kilka sekund”, więc ochrona K Corp. „są nieśmiertelni” — o ile ampułka zdąży przed „złotą godziną”. Wspomina pierwszy zamach „w holu”, gdzie siedział „schowany pod biurkiem” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[odzyskanie|Przypomina dyrektorowi o tajnych dokumentach]], gdy ten wylicza zostawione w filii pamiątki. Na wieść o śmierci trzech kolegów Shrenne milknie na chwilę, po czym ustala, kto zapłaci za Fikserów.
+}}
+
+{{opracowanie
+[[glos-z-nagrania|Zapamiętał nazwisko Ran w sali trofeów]]. Uważa, że wszystkie nazwiska z tej sali należy znać na pamięć. Po wybuchu zapewnia dyrektora, że sam też zamierzał go ratować.
+}}
+
+{{opracowanie
+[[zdrajca|W filii]] ręczy za wzajemne zaufanie pracowników laboratorium i przypomina Grzesznikom, jak krótko się znają. Głos sprzeciwu słyszy od własnego dyrektora.
+}}
+
+{{opracowanie
+[[czerwona-linia|Nie pojmuje wyboru Shrenne]]. Przy ampułce odruchowo [[numer-seryjny|objaśnia znaczenie litery O]]. Gregorowi, oburzonemu obojętnością wobec śmierci Yi Sanga, tłumaczy zasady odszkodowań. Kiedy jednak Rodion [[spelniona-umowa|pyta o umowę]], zasłania się nieznajomością prawa.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Nie umie już bronić zabezpieczeń laboratorium]]. Tak jak przy Shrenne nie pojmuje, jak ktoś rozsądny mógłby z własnej woli porzucić dobrą posadę.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Odbiera telefony Alfonsa]] w imieniu dyrektora. W końcu musi uprzedzić szefa, że członkowi zarządu kończy się cierpliwość.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Za skrócenie procedur]] zapłaci trzema i pół dnia nadgodzin przy raporcie. Przypomina dyrektorowi, że wejścia gości nawet nie zgłoszono.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Rozpoznaje Marile’a]] z rozmowy w [[b-corp|B Corp.]]. Zapewnia Dongranga, że wolał K Corp., ale za mało wierzył we własne zdolności, by poprzestać na jednym podaniu. Widok ciał odbiera mu resztę swobody. Zasłania usta i wybiega.
 }}
 
 ## Relacje
@@ -59,5 +87,5 @@ Zapewnia [[dongrang|dyrektora Dongranga]], że osobiście sprawdził wynik zlece
 }}
 
 {{opracowanie
-Pracuje dla [[dongrang|dyrektora Dongranga]], którego pilnuje („Panie dyrektorze, znowu zbaczamy z tematu”). Nie umie grać — Dongrang tłumaczy to tym, że „całe życie żył uczciwie” ([[zleceniodawca|Zleceniodawca]]; [[rekrutacja|Rekrutacja]]).
+Pilnuje, żeby [[dongrang|Dongrang]] trzymał się tematu rozmowy i nie wpuszczał obcych tam, gdzie wstęp mają tylko upoważnieni. Z tym drugim idzie mu szczególnie trudno. Dyrektor obraca jego zastrzeżenia w żart i zaprasza gości dalej.
 }}

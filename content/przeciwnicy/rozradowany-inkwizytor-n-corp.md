@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: rozradowany-inkwizytor-n-corp
 tytul: Rozradowany Inkwizytor N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Młot, dla którego oczyszczanie jest radością: młot władzy, twarda wiara i „Jedność”, która spina oddział w jedną formację."
 frakcje: [n-corp]
 postacie: [dante, sinclair]

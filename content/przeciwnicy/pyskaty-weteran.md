@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: pyskaty-weteran
 tytul: Pyskaty weteran
+tagi_karty: [Zaułki]
 streszczenie: Pyskaty weteran, który pchnięciami i szybkimi dźgnięciami walczy w etapie Fikserzy 8. stopnia. Jeden z sześciu weteranów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

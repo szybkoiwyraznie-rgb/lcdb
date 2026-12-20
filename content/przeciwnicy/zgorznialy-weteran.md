@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zgorznialy-weteran
 tytul: Zgorzkniały weteran
+tagi_karty: [Zaułki]
 streszczenie: Zgorzkniały weteran, który zamachem i rozpłataniem tnie w etapie Fikserzy 8. stopnia. Jeden z sześciu weteranów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

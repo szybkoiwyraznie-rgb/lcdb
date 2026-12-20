@@ -5,21 +5,17 @@ tytul: Dongrang
 rola: drugoplanowa
 przydzial: Dyrektor Działu Ulepszania Zasobów Żywności K Corp.
 pierwsze_wystapienie: raport-samjo
-miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
+miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
-frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
+frakcje: [kolo-dziewieciu, k-corp, dzial-ulepszania-zasobow-zywnosci]
 utworzono: 2026-12-12
 ---
 
 ## Portret
 
 {{opracowanie
-Dyrektor, do którego [[samjo|Samjo]] zwraca się po zakończeniu sprawy Baru u Eunbong. Nie słychać jego odpowiedzi.
-}}
-
-{{opracowanie
-W Canto IV okazuje się zleceniodawcą Limbus Company. Lubi żartować („Gdybym był trochę młodszy, podskoczyłbym i spróbował przybić z panią piątkę”), ale w cztery oczy z Dantem potrafi też wydać polecenie: „To ma być prośba? To jest polecenie.” ([[zleceniodawca|Zleceniodawca]]).
+Dyrektor [[dzial-ulepszania-zasobow-zywnosci|Działu Ulepszania Zasobów Żywności K Corp.]] i zleceniodawca Limbus Company. Z równą swobodą opowiada o bombie, która wybuchła mu przed oczami, i o zgubionej pamiątce. Gregorowi coraz trudniej odgadnąć, kiedy mówi poważnie.
 }}
 
 ## Podróż
@@ -27,33 +23,81 @@ W Canto IV okazuje się zleceniodawcą Limbus Company. Lubi żartować („Gdyby
 ### Intervallo I
 
 {{opracowanie
-[[raport-samjo|Samjo zgłasza rozwiązanie Zniekształcenia]]. Uważa teraz, że dyrektor może porozmawiać z Grzesznikami. Zapowiada, że zaraz ich przyprowadzi.
+[[raport-samjo|Samjo zgłasza dyrektorowi rozwiązanie Zniekształcenia]] i zapowiada, że przyprowadzi Grzeszników. Odpowiedzi Dongranga nie słychać.
 }}
 
 ### Canto IV
 
 {{opracowanie
-[[zleceniodawca|Przyjmuje Grzeszników]] w holu [[laboratorium-k-corp|laboratorium]] jako zleceniodawca. Samjo przyznaje, że poprzednie zlecenie było „zleceniem wstępnym, które miało sprawdzić państwa możliwości” — „zdali je państwo na znakomitą ocenę”. W cztery oczy mówi [[dante|Dantego]], że wśród jego pracowników jest jego „dawny przyjaciel”, który „udawał, że mnie nie zna”, i prosi, żeby Kierownik „udał, że nic nie wie” ([[zleceniodawca|Zleceniodawca]]).
+[[zleceniodawca|W holu laboratorium]] ucina wyjaśnienia, dlaczego wybrał Limbus Company. Dopiero gdy razem z Samjo odciąga Dantego na bok, [[rekrutacja|przyznaje się do osobistego powodu]]. Wśród pracowników Kierownika jest jego dawny przyjaciel. Dongrangowi przykro, że tamten udawał, że go nie zna. Mimo to właśnie znajomość z nim wystarczyła, żeby zaufał obcej firmie.
 }}
 
 {{opracowanie
-[[puste-biurka|Opowiada o ataku terrorystycznym]] na pracownię jego zespołu w filii L Corp., gdzie „zginęli w tamtym zamachu” jego ludzie — zostały puste biurka, kwiaty i słodycze ku pamięci, palec kolegi w gablocie ([[puste-biurka|Puste biurka]]). Jedno biurko jest „zarezerwowane” i „czeka na nowego pracownika” ([[umowa-z-k-corp|Umowa z K Corp.]]). [[umowa-z-k-corp|Potem Samjo proponuje umowę]]: odbicie pracowni w zamian za prawo własności do Złotej Gałęzi, przy świadku z biura kontraktowego 1. stopnia ([[umowa-z-k-corp|Umowa z K Corp.]]).
+[[puste-biurka|Na pytanie Yi Sanga o straty]] pokazuje stanowiska po zabitych. Pusta przestrzeń pod dłonią przypomina mu też o tym, co zostało w zajętej filii. Warunki [[umowa-z-k-corp|odzyskania pracowni]] zostawia sekretarzowi. Sam chce uczcić umowę, pokazując gościom wyniki badań.
 }}
 
 {{opracowanie
-[[ampulki-regeneracyjne|Pokazuje pracownię ulepszania]], gdzie produkuje się „pociski HP” i gdzie „kury bez końca odcina się skrzydła i nogi” — „moglibyśmy jeść dobre mięso bez końca”. Gdy [[yi-sang|Yi Sang]] patrzy na niego „tak uporczywie”, jak tylko przy rzeczach „bardzo ważnych”, Dongrang odpowiada: „Hodowla…” i zaprasza dalej do pracowni, gdzie istoty „walczyły nawet z ochroną K Corp. wyposażoną w nasze ampułki regeneracyjne i nie mają ani zadrapania” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
+[[ampulki-regeneracyjne|Dzięki regeneracji]] chciałby bez końca pozyskiwać mięso rzadkich zwierząt. Kiedy Yi Sang mówi o kurach, które nigdy nie dowiedzą się, że mogą latać, Dongrang ucisza Samjo. Zauważył, jak długo Yi Sang patrzył mu w oczy.
 }}
 
 {{opracowanie
-[[organizacja-terrorystyczna|Gdy do pracowni wtargnęli członkowie Sojuszu Wyzwolenia Techniki]], przyznaje, że to „ci terroryści, którzy zajęli filię L Corp.” — „O wilku mowa, a wilk… auuu”. Leży wtedy ze skręconą lewą nogą, którą leczy mu [[samjo|Samjo]] ampułką regeneracyjną. Wspomina też pierwszy zamach: „przy pierwszym zamachu wszyscy biegali w kółko”, bo nie było jeszcze komunikatów o wybuchu. Odpowiada robotom wroga własnym „dronem podającym ampułki regeneracyjne” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]).
+[[organizacja-terrorystyczna|Po wybuchach na piętrze badaczy]] rozpoznaje grupę, która zajęła filię. Prosi Samjo o pomoc przy skręconej nodze. Gdy Grzesznicy zaczynają rozważać, czy badacze tylko udają słabych, przerywa im, żeby zapewnić, że naprawdę bolało.
+}}
+
+{{opracowanie
+[[odzyskanie|Chce wrócić po zdjęcia i trofea]]. Samjo dopowiada, że w filii zostały również tajne dokumenty. Po drodze do odzyskania pracowni Dongrang znów wybiera Dantego na słuchacza. [[wiek-czlowieka|Wieszczy nadejście ery najlepszych umysłów]]. Nawet [[glos-ze-zlomu|pułapka]] budzi w nim chęć poznania projektanta.
+}}
+
+{{opracowanie
+Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymuszać na niej odpowiedzi, [[najlepszy-pracownik|proponuje jej od razu odpowiedzieć]]. Po wybuchu próbuje ustalić, czy Grzesznicy ratowali innych z przywiązania, czy z pewności, że wrócą do życia.
+}}
+
+{{opracowanie
+[[zdrajca|W filii]] przyznaje, że na miejscu gości też nabrałby podejrzeń. Oferuje Niko pigułkę prawdy. Bardziej niż wymówki dziwi go to, jak łatwo Fikser rezygnuje z szansy na oczyszczenie się z zarzutów.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|Nie czeka na wyjaśnienia Shrenne]]. Wbija ampułkę człowiekowi, który właśnie zdradził jej zakaz. Pomocnik próbuje ją wyrwać, lecz jest już za późno.
+}}
+
+{{opracowanie
+[[czerwona-linia|Po śmierci Shrenne]] pyta Kierownika, ile wie o własnych ludziach. [[numer-seryjny|Przy Yi Sangu]] w końcu przyznaje, że specjalnie odsłonił pracownię. Chciał pochwalić się przed nim osiągnięciami. Kiedy [[wypchana-chwila|Dongbaek przynosi Gałąź]], prosi ją o zdjęcie. Jest pewien, że to on miał zginąć. W [[chce-zyc|laboratorium]] oferuje informacje za życie pracownika. Jutro obiecał zabrać zespół na kolację.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Przypomina o kwalifikacjach przeciwników]]. Zanim dołączyli do Sojuszu, prowadzili badania w renomowanych firmach.
+}}
+
+{{opracowanie
+Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Wraca ze zgodą]]. Kiedy Heathcliff po raz drugi pyta, na co ją dostał, wskazuje prawdopodobny cel Dongbaek. Salę projekcyjną ukryto wysoko zamiast głęboko.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Dziwi go, że Samjo starał się też o pracę w B Corp.]] Nad ciałami badaczy przypomina Marile’owi, że nie mieli jak się bronić.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Ryōshū widziała imię Yi Sanga na pustym biurku]]. Dante podejrzewa, że dyrektor szykował przyjacielowi posadę. Sam Dongrang nie składa przy nich takiej oferty.
 }}
 
 ## Relacje
 
 {{opracowanie
-[[samjo|Samjo]] pracuje w jego [[dzial-ulepszania-zasobow-zywnosci|dziale]]. Dongrang nie rozumie „ponad połowy tego, co mówi Samjo” i odpowiada „Aha~”. Z [[shrenne|Shrenne]] — kierowniczką sąsiedniego działu i swoim rocznikiem — wymieniają się przykrościami; ona mówi mu, że pieniądze jego zespołu „idą w błoto” ([[rekrutacja|Rekrutacja]]).
+[[samjo|Samjo]] nie chciał zdać się na sentyment dyrektora i sam wymyślił sprawdzian dla firmy. Dongrang z kolei przyznaje, że często potakuje sekretarzowi, choć niewiele rozumie z jego wyjaśnień. W sporze z [[shrenne|Shrenne]] o przywileje działu obaj mówią jednym głosem.
 }}
 
 {{opracowanie
-Ma „dawnego przyjaciela” wśród pracowników [[limbus-company|Limbus Company]] — kogoś, kto „udawał, że go nie zna”. Nie wiadomo, która z postaci nim jest; Dante obiecał, że „uda, że nic nie wie” ([[zleceniodawca|Zleceniodawca]]).
+[[dante|Dantego]] wybiera na powiernika właśnie dlatego, że nie rozumie jego odpowiedzi. Prosi o dyskrecję w sprawie przyjaciela. Kierownik wtedy nie zna nawet jego imienia i zamiast obiecać milczenie, tylko wzdycha i kręci głową.
+}}
+
+{{opracowanie
+[[yi-sang|Yi Sang]] pamięta jego potrzebę wystawiania wszystkiego na pokaz. Dongrang pamięta słoje przyjaciela. Obydwaj należeli do [[kolo-dziewieciu|Koła Dziewięciu]], podobnie jak [[dongbaek|Dongbaek]] i Gubo.
+}}
+
+{{opracowanie
+[[shrenne|Shrenne]] zaczynała z nim pracę w tym samym roczniku. Kiedy mówi, że łzy się nie zatrzymują, jest przekonana, że przynajmniej on wie, co ma na myśli. Zabójcy nie dają jej dokończyć.
 }}

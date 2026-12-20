@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: inkwizytor-n-corp-biegly-w-przesluchaniach
 tytul: Inkwizytor N Corp. biegły w przesłuchaniach
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Stopień Młotów wyspecjalizowany w rozmowie, która kończy się wyrokiem: zawzięte młotkowanie, przytłaczające kazanie i brutalny sąd nad herezją."
 frakcje: [n-corp]
 postacie: [dante, sinclair]

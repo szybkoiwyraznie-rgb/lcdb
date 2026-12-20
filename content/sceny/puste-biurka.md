@@ -5,14 +5,14 @@ tytul: Puste biurka
 epizod: klient-i-galaz
 numer_sceny: "4-8b"
 kolejnosc: 136
-streszczenie: "W pracowni Dongranga pada pytanie o Anomalie i o Bar u Eunbong, po czym dyrektor opowiada o zbrojnym ataku terrorystycznym na ich pracownię w filii L Corp. — zostały puste biurka, kwiaty ku pamięci i palec kolegi w gablocie."
+streszczenie: "Shrenne kwestionuje przywileje zespołu Dongranga. Heathcliff przypomina sobie kamień Samjo, a pytanie Yi Sanga o straty po zamachu kieruje uwagę ku pustym biurkom."
 zapis: rozgrywka/zapisy/2026-12-15-235-canto-iv-niezmienny-etapy-4-7-4-9.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, samjo, dongrang]
+postacie: [dante, rodion, dongrang, samjo, ishmael, faust, shrenne, gregor, outis, heathcliff, sinclair, yi-sang]
 miejsca: [laboratorium-k-corp, filie-l-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, lobotomy-corporation]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
-pojecia: [anomalie, znieksztalcenie]
+pojecia: [anomalie, znieksztalcenie, zlote-galezie]
 sekcje_analizy: ["Pracownia → Pracownia"]
 utworzono: 2026-12-15
 ---
@@ -97,9 +97,21 @@ Spojrzałem na śnieżnobiałe biurko, zupełnie puste, bez niczego.
 ### Pracownia
 
 {{opracowanie
-[[heathcliff|Heathcliff]] nagle przypomina sobie [[dongrang|Dongranga]]: „Ty, czy to nie ty wtedy gadałeś jakieś bzdury i rzuciłeś kamieniem w tego z kurzym łbem…”. [[faust|Faust]] nazywa to „przebłyskiem zaskakującej przenikliwości” i wyjaśnia Dongrangowi, że postawili Grzeszników „przed koniecznością rozprawienia się ze Zniekształceniem”, bo nie mogli „wyraźnie odróżnić Zniekształcenia od Anomalii”. Odwołuje się przy tym do Baru u Eunbong: „Nie da się odbudować cudzego serca, które runęło… Czy zostać, czy nią pójść — to już był wybór właściciela” ([[puste-biurka|Puste biurka]]; [[kamien-samjo|Kamień Samjo]]).
+Najpierw w oczy rzuca się pełna lodówka. Dongrang każe rozdać gościom przekąski, a [[shrenne|Shrenne]], kierowniczka zespołu z sąsiedniego działu, wypomina mu wydatki na świadczenia. Dyrektor zasłania się pucharem za Najlepszy Dział. Dopiero później Dante dostrzega słodycze na biurkach ludzi, którzy już po nie nie sięgną.
 }}
 
 {{opracowanie
-Dongrang opowiada, że zespół prowadził badania w [[filie-l-corp|filii L Corp.]] „w pobliżu laboratorium”, aż „pewnego dnia” doszło tam do „zbrojnego ataku terrorystycznego, zupełnie znienacka”. [[samjo|Samjo]] dopowiada, że tożsamości napastników „nie da się ustalić, tak są różnorodni, a ich cel również pozostaje nieznany”, i że zajęli oni pracownię zespołu. Gdy [[yi-sang|Yi Sang]] pyta „Jak duże są straty?”, Dongrang patrzy na „zionące pustką stanowiska”: „Te puste miejsca… jeszcze jakiś czas zostaną nieobsadzone. Ich właściciele nie żyją. Zginęli w tamtym zamachu.” Na biurkach leżą słodycze i kwiaty „jakby ku pamięci”, a z jednego kolegi „udało się uratować tylko palec”, trzymany w gablocie na pierwszym piętrze. Dongrang żali się nad utraconą „plakietką z nagrodą” z własną podobizną ([[puste-biurka|Puste biurka]]).
+Gdy Dongrang przyznaje, że jego zespół interesował się Anomaliami, Heathcliff przypomina sobie [[kamien-samjo|kamień rzucony przez Samjo]]. Faust zarzuca badaczom, że upozorowali przypadek, by zebrać dane. To Dongrang tłumaczy, że nie potrafili wyraźnie odróżnić Anomalii od Zniekształcenia. Pyta, czy Grzesznicy poskładali rozbite serce właściciela Baru u Eunbong. Faust oddaje zasługę jemu samemu: mogli wskazać drogę, ale o tym, czy nią pójdzie, decydował on.
+}}
+
+{{opracowanie
+Zespół pracował w pobliskiej [[filie-l-corp|filii L Corp.]], dopóki nie zajęli jej napastnicy. Dla Dongranga wybuch bomby był wspaniałym widowiskiem. Dopiero gdy [[yi-sang|Yi Sang]] pyta o straty, dyrektor pokazuje miejsca po zabitych. Z jednego kolegi ocalał tylko palec. Według Dongranga powinien być w gablocie na pierwszym piętrze.
+}}
+
+{{opracowanie
+Gregor słyszy, jak dyrektor, wciąż gładząc puste biurko, zaczyna żałować plakietki z własną podobizną. Nie potrafi już rozpoznać, kiedy Dongrang żartuje. Outis zwraca uwagę na jeszcze jedno stanowisko. Na śnieżnobiałym blacie nie leży nic, nawet kwiaty.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Ryōshū dostrzegła coś jeszcze]]. Na plakietce przy pustym stanowisku widniało imię Yi Sanga. Nie chodzi o podobiznę, o której żartował Dongrang.
 }}

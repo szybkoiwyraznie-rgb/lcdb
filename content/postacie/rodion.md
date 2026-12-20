@@ -234,6 +234,34 @@ Dopytuje, co mają zrobić, gdyby nie dało się usunąć przeszkody. Słyszy od
 Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, że spróbuje przedstawić sprawę jako obronę, by Rodion uznała ją za najlepszą ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Podejrzewa, że Dongrang chce podpatrzeć zdolność Dantego]]. Przypomina jej się przy tym kradzież przepisu w sąsiedniej smażalni. [[gwar-w-drodze|W drodze do filii]] wraca do kasyna w J Corp. Gregor zna już tę opowieść aż za dobrze.
+}}
+
+{{opracowanie
+[[glos-z-nagrania|Na wzmiankę o karaluchach]] od razu pociesza Gregora. Przy końcu korytarza dziwi się, że [[najlepszy-pracownik|Dongrang jest gotów dotrzymać umowy]], choć napastnicy najwyraźniej uciekli.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|Pyta pomocnika o powód zakazu]]. Kiedy coś przebija się przez jego ciało, Gregor nie musi nawet kończyć myśli. Rodion od razu wspomina robacze gniazdo.
+}}
+
+{{opracowanie
+[[dziura|Nie przyjmuje krótkiego wyjaśnienia Yi Sanga]]. Między rozstaniem przyjaciół a walką na noże musiało się coś wydarzyć. W [[gwiazdozbiory|holu]] przyznaje się Ishmael, że przewodnikiem zatłukła robaka.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Dziwi się, że byli badacze]] potrafią obchodzić się z E.G.O lepiej niż Grzesznicy.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Dopuszcza myśl]], że Shrenne do końca wierzyła w możliwość położenia kresu przemocy. Może lepiej było umrzeć z takim przekonaniem.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Nazwa sali projekcyjnej]] nic jej nie mówi o tym, co się tam robi.
+}}
+
 ## Relacje
 
 {{opracowanie

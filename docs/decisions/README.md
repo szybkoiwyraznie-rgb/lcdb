@@ -51,3 +51,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0039](0039-przypisanie-tozsamosci.md) | Przypisanie Tożsamości: moment wejścia do gry (`Standard`, `Season N: …`) jako wymagane pole, filtr listy i metryka strony | przyjęta (2026-12-10) |
 | [0040](0040-jedna-nawigacja.md) | Jedna nawigacja: `MENU` jako wspólne źródło belki i kafli; strona główna bez belki, podstrony bez kafli, belka w pięciu rozwijanych grupach | przyjęta (2026-12-10) |
 | [0041](0041-ego-jako-typ-strony.md) | E.G.O jako typ strony: osobne karty `content/ego/`, archiwum `…-ego.md`, szkielet `Opis`/`Kwestie`, brama dosłowności i rząd E.G.O w pasku Grzesznika | przyjęta (2026-12-12) |
+| [0042](0042-cechy-przeciwnikow-jako-kontekst.md) | Cechy przeciwników jako dane kontekstowe, bez etykiet i filtrów | przyjęta (2026-12-20) |

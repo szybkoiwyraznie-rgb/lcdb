@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: opetany-obsesja-inkwizytor-n-corp
 tytul: Opętany obsesją Inkwizytor N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Fanatyckie skrzydło Młotów: przebijający gwóźdź, twarda wiara i zbiorowa mobilizacja, po której oddział wchodzi w walkę razem."
 frakcje: [n-corp]
 postacie: [dante, sinclair]

@@ -58,3 +58,9 @@ Kiedy [[nie-sa-panstwo-statkiem-tezeusza|Faust]] tłumaczy, że to Dante wybierz
 {{model
 Ja odbite w lustrze, podobne, a zarazem zgoła inne, to dokładnie para, którą zestawia wiersz. Zdanie Yi Sanga dopowiada do niego jednak warunek: odbicie istnieje tylko dopóty, dopóki ktoś stoi przed lustrem.
 }}
+
+## Przed pokazem
+
+{{opracowanie
+W [[wieczor-romantechniki|przywołanej przez Yi Sanga rozmowie]] [[lustro|Lustro]] jest nazwą czegoś, co sam zbudował. Wokół twórcy stoją ludzie, którzy chcą zobaczyć jego dzieło. Zanim poznamy odbicie, poznajemy ich głosy.
+}}

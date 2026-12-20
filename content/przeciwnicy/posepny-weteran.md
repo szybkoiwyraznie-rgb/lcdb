@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: posepny-weteran
 tytul: Posępny weteran
+tagi_karty: [Zaułki]
 streszczenie: Posępny weteran, który pchnięciami i szybkimi dźgnięciami walczy w etapie Fikserzy 8. stopnia. Jeden z sześciu weteranów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

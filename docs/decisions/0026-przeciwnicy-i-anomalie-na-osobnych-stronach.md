@@ -21,7 +21,7 @@ Właściciel zdecydował (2026-11-30): przeciwnicy i Anomalie dostają dwa głó
    3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, opisane słowami — typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy z przeciwnikiem (ADR 0019 p. 7);
    4. `Starcia` *(obowiązkowa)*: podsekcje `### <oznaczenie rozdziału>` jak `Podróż` postaci (ADR 0023, 0024). Pod każdą silnik dokłada zwiniętą listę etapów z zestawień, z epizodem i ciosami użytymi w tym etapie;
    5. `Nazwa`: znaczenie imienia (`{{model}}`, `{{kwerenda}}`).
-   Dosłownych `{{dostawa}}` nie stawiamy na tych stronach wcale. Słowa ze scen cytujemy w tekście, z linkiem do sceny.
+   Dosłownych `{{dostawa}}` nie stawiamy na kartach przeciwników. Słowa ze scen cytujemy w tekście, z linkiem do sceny. Na kartach Anomalii sekcja `Opis` może zawierać krótkie, dosłowne cytaty z dzienników obserwacji zarchiwizowanych jako `…-dzienniki-anomalii-akta.md`; cytat musi być sprawdzalny wobec archiwum. Interpretacja pozostaje osobnym blokiem `{{opracowanie}}`.
 4. **Starcia liczy silnik.** Build rozbiera wszystkie archiwa `…-przeciwnicy.md` (`starciaZZestawien`): etap łączy ze sceną o tym numerze, scenę z epizodem, a epizod z rozdziałem. Wynik trafia do karty jako `starcia` i `epizody`. Dzięki temu strona epizodu pokazuje w kolumnie bocznej przeciwników tego etapu, choć nikt tego nie wpisał ręcznie (ADR 0010).
 5. **Brama kart (`sprawdzKartyPrzeciwnikow`, zatrzymuje build):**
    - każde imię przeciwnika z zestawień ma własną kartę `przeciwnik` albo `anomalia` o tym tytule;

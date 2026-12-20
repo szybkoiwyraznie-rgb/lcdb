@@ -107,3 +107,9 @@ Faust odróżnia podróż między wymiarami od przywracania dawnego stanu. O zak
 {{model pewnosc=75 pytanie="Dlaczego Faust pyta Dantego o cenę doskonałego wyniku?"
 Gdy Grzesznicy znów żyją, widać wynik, a ból zostaje przy Kierowniku. Gdy pasażerowie wysiadają, ich podróż wydaje się krótka, zaś w wagonach pracują agenci. Faust może pytać o własną pracę równie dobrze jak o [[cofanie-zegara|ból Dantego]]. Podobieństwo kosztów nie dowodzi wspólnego pochodzenia obu zdolności.
 }}
+
+## Młodsza koleżanka
+
+{{opracowanie
+[[agent-porzadkowy-3-poziomu-w-corp-don-quixote|Don Quixote]] zasypuje Faust pytaniami o Warp. Faust obala dwie pogłoski, ale zamiast tłumaczyć, czym zajmują się agenci, każe jej usiąść i poczekać na pociąg.
+}}

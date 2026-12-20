@@ -58,6 +58,7 @@ export const ROLE_POSTACI = [
 
 /** Dwa spolszczenia z ADR 0039, także dla dawnych odsyłaczy i kontroli archiwów. */
 export function nazwaPrzypisania(nazwa) {
+  if (nazwa === 'Season 1: Orientation [Hell’s Chicken]') return "Season 1: Orientation [Hell's Chicken]";
   if (nazwa === 'Season 2: Reminiscence [Special Attendance Check Event]') {
     return 'Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]';
   }
@@ -81,6 +82,8 @@ export const RODZAJE_KONTEKSTU = [
 ];
 
 /** Rodzaj pojęcia / zjawiska świata przedstawionego (ADR 0004, 0013). */
+export const TYPY_EGO = ['ZAYIN', 'Teth', 'He', 'Waw', 'Aleph'];
+
 export const RODZAJE_POJECIA = [
   'anomalia', 'ego', 'osobliwosc', 'zjawisko', 'lustro', 'przedmiot', 'bron', 'wydarzenie', 'prawo', 'obyczaj', 'inne',
 ];
@@ -130,13 +133,13 @@ export const POLA_DOZWOLONE = {
     ...WSPOLNE, 'rodzaj', 'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty',
   ],
   tozsamosc: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'tagi_karty', 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   ego: [
-    ...WSPOLNE, 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'tagi_karty', 'typ_ego', 'grzesznik', 'kolejnosc', 'zapis', 'streszczenie', 'przypisanie', 'frakcje', 'watki', 'konteksty', 'pojecia',
   ],
   przeciwnik: [
-    ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'tagi_karty', 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
   ],
   anomalia: [
     ...WSPOLNE, 'streszczenie', 'frakcja', 'frakcje', 'postacie', 'dzielnice', 'miejsca', 'watki', 'konteksty', 'pojecia',
@@ -307,7 +310,9 @@ export function sprawdzSzkieletPrzeciwnika(strona, ctx = {}) {
   const problemy = sprawdzSzkieletKarty(strona, ctx, {
     sekcjeSzkieletu: szkielet,
     wymagane: opis ? ['Opis', lustro] : SEKCJE_PRZECIWNIKA_WYMAGANE,
-    dostawaWolna: [],
+    // Karty Anomalii mogą zestawiać krótkie cytaty z archiwizowanych dzienników obserwacji w Opisie.
+    // Karty przeciwników nadal cytują sceny wyłącznie w tekście.
+    dostawaWolna: strona.typ === 'anomalia' ? ['Opis'] : [],
     nazwa: strona.typ === 'anomalia' ? 'strony Anomalii' : 'strony przeciwnika',
     adr: 'ADR 0026',
     sekcjaRozdzialow: 'Starcia',
@@ -451,6 +456,11 @@ export function walidujStrone(strona, ctx) {
 
   if (strona.utworzono !== undefined && !czyPoprawnaData(String(strona.utworzono))) {
     p.push(`${gdzie}: utworzono "${strona.utworzono}" nie jest poprawną datą RRRR-MM-DD`);
+  }
+  if (strona.tagi_karty !== undefined && (!Array.isArray(strona.tagi_karty)
+      || strona.tagi_karty.some((t) => typeof t !== 'string' || !t.trim())
+      || new Set(strona.tagi_karty).size !== strona.tagi_karty.length)) {
+    p.push(`${gdzie}: tagi_karty wymagają listy różnych niepustych nazw`);
   }
   if (!Array.isArray(strona.tagi)) {
     if (strona.tagi !== undefined) p.push(`${gdzie}: tagi muszą być tablicą`);
@@ -632,6 +642,9 @@ export function walidujStrone(strona, ctx) {
       break;
     }
     case 'ego': {
+      if (!TYPY_EGO.includes(strona.typ_ego)) {
+        p.push(`${gdzie}: E.G.O wymaga pola typ_ego: ${TYPY_EGO.join('/')}`);
+      }
       if (typeof strona.grzesznik !== 'string' || strona.grzesznik === '') {
         p.push(`${gdzie}: E.G.O wymaga pola "grzesznik" — czyje E.G.O (ADR 0041)`);
       } else if (ctx.bySlug?.get(strona.grzesznik) && !czyGrzesznik(ctx.bySlug.get(strona.grzesznik))) {
@@ -1013,12 +1026,31 @@ export function czyArchiwumTozsamosci(sciezka) {
  */
 export const EGO_RE = /-ego\.md$/;
 const EGO_NAGLOWEK_RE = /^###\s+\S/;
-const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
-const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Pasywka):\s+(.+?)\s*$/;
-const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
+const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt|Wyłączny Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Erozja|Pasywka):\s+(.+?)\s*$/;
+const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie|Erozja) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
 
 export function czyArchiwumEgo(sciezka) {
   return EGO_RE.test(String(sciezka ?? ''));
+}
+
+// Katalog: ID ma przypisanie przed tagami, E.G.O po tagach. Starsze zapisy
+// bez separatora nie przeczą uzupełnieniom przekazanym osobno przez gracza.
+export function sprawdzPodpisKarty(karta, wiersz) {
+  if (!wiersz?.includes('·')) return [];
+  const pola = wiersz.split('·').map((w) => w.trim());
+  const bledy = [];
+  if (karta.typ === 'ego') {
+    const typ = pola.shift();
+    if (typ !== karta.typ_ego?.toUpperCase()) bledy.push(`typ_ego: ${typ}`);
+  }
+  const sezon = karta.typ === 'ego' ? pola.pop() : pola.shift();
+  if (nazwaPrzypisania(sezon) !== karta.przypisanie) bledy.push(`przypisanie: ${sezon}`);
+  const tagi = pola.flatMap((w) => w.split(',')).map((t) => t.trim()).filter(Boolean);
+  if (JSON.stringify(tagi) !== JSON.stringify(karta.tagi_karty ?? [])) {
+    bledy.push(`tagi_karty: [${tagi.join(', ')}]`);
+  }
+  return bledy.map((blad) => `${karta.slug}: katalog wymaga ${blad}`);
 }
 
 /** Rozbiór archiwum E.G.O: `[{ nazwa, grzesznik, nazwy: [Przebudzenie, Pasywka], kwestie }]`. */
@@ -1033,7 +1065,10 @@ export function rozbierzEgo(tekst) {
     const g = wiersz.match(EGO_GRZESZNIK_RE);
     if (g) { biezaca.grzesznik = g[1]; continue; }
     const n = wiersz.match(EGO_NAZWA_RE);
-    if (n && !biezaca.nazwy.includes(n[1])) biezaca.nazwy.push(n[1]);
+    if (n) {
+      const nazwa = n[1].replace(/ \(wersja rozszerzona\)$/, '');
+      if (!biezaca.nazwy.includes(nazwa)) biezaca.nazwy.push(nazwa);
+    }
   }
   return karty;
 }
@@ -1052,6 +1087,9 @@ export function sprawdzKartyEgo(zapisy, strony) {
       const karta = karty.find((k) => k.zapis === plik && k.tytul === wpis.nazwa);
       if (!karta) { problemy.push(`${gdzie}: brak karty E.G.O`); continue; }
       pozostale.delete(karta);
+      const linie = tekst.split(/\r?\n/);
+      const indeks = linie.findIndex((l) => l.trim() === `### ${wpis.nazwa}`);
+      if (indeks >= 0) problemy.push(...sprawdzPodpisKarty(karta, linie[indeks + 1]));
       const podpis = slugify(wpis.grzesznik ?? '');
       // Podpis bywa w dopełniaczu (Yi Sanga, Meursaulta, Heathcliffa).
       if (!podpis || ![karta.grzesznik, `${karta.grzesznik}a`].includes(podpis)) {
@@ -1092,6 +1130,10 @@ export function sprawdzHistorieTozsamosci(zapisy, strony) {
   const karty = strony.filter((s) => s.typ === 'tozsamosc');
   for (const [plik, tekst] of zapisy) {
     if (!czyArchiwumTozsamosci(plik)) continue;
+    const pojedyncza = karty.filter((k) => k.zapis === plik);
+    if (pojedyncza.length === 1) {
+      problemy.push(...sprawdzPodpisKarty(pojedyncza[0], tekst.trimStart().split(/\r?\n/)[1]));
+    }
     const poczatek = tekst.search(/^## .+: historia .+/m);
     if (poczatek < 0) continue; // np. podstawowe Tożsamości LCB
     const historia = tekst.slice(poczatek).replace(/\r\n/g, '\n').trim();

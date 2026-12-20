@@ -24,3 +24,7 @@ Właściciel zdecydował (2026-12-12), że E.G.O mają dostać własny dział i 
 - `SCHEMAT_DANYCH.md` dokumentuje typ 3.12 i katalog `content/ego/`; test dokumentacji porównuje pola z kodem, więc nowe pole musi tam trafić tego samego dnia.
 - Karta Grzesznika i lista E.G.O muszą się zgadzać: `kolejnosc` decyduje o kolejności kafelków, a brama `sprawdzSzkieletGrzesznika` nie wymaga nowej sekcji — E.G.O jest dodatkiem, nie obowiązkowym punktem szkieletu.
 - Pojęcie `ego` (`rodzaj: ego`) zostaje bez zmian; „ego” jako typ strony i „ego” jako rodzaj pojęcia rozróżnia kontekst, nie osobne pole.
+
+## Uzupełnienie 2026-12-16 — pojedynczy sprzęt (247)
+
+Kartę bez separatora EGOs rozpoznaje także nagłówek trzeciego poziomu z podpisem `*Wyłączny Sprzęt E.G.O Yi Sanga*` bezpośrednio lub po wierszu sezonu. Sam sezon nie wystarcza. W Kwestiach obowiązuje również dosłowna Erozja E.G.O, w Opisie nazwa Erozji. Dopisek `(wersja rozszerzona)` w nagłówku zdolności nie tworzy drugiej nazwy. Filtr Grzesznika zwraca wszystkie jego E.G.O, również gdy jest ich kilka.

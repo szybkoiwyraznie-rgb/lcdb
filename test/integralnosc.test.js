@@ -121,7 +121,7 @@ test('Tożsamości zachowują przypisanie z katalogu z uwzględnieniem spolszcze
     if (t.typ !== 'tozsamosc') continue;
     const zapis = zapisy.get(t.zapis) ?? '';
     // Starsze zestawienia zbiorcze nie mają osobnego wiersza pod nagłówkiem pliku.
-    const nazwa = zapis.match(/^### [^\n]+\r?\n(Standard|Season [^\r\n]+|Walpurgisnacht [^\r\n]+)\r?\n/)?.[1];
+    const nazwa = zapis.match(/^### [^\n]+\r?\n(Standard|Season [^\r\n]+|Walpurgisnacht [^\r\n]+)\r?\n/)?.[1]?.split('·')[0].trim();
     if (t.slug === 'fikser-warsztatu-rozany-klucz-meursault') assert.equal(nazwa, 'Season 2: Reminiscence');
     if (nazwa) assert.equal(t.przypisanie, nazwaPrzypisania(nazwa), t.slug);
   }

@@ -3,16 +3,30 @@ typ: postac
 slug: gubo
 tytul: Gubo
 rola: antagonista
+frakcje: [kolo-dziewieciu]
 pierwsze_wystapienie: prezent-dla-syna
 miejsca: [filie-l-corp]
 tagi: [wrog, przyjaciel]
+interpretacje:
+  - data: "2026-12-17 00:25"
+    fragment: "Podróż"
+    zmiana: "Koło Dziewięciu wyjaśnia poufałość bez konieczności przyjmowania wspólnego pracodawcy."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      Yi Sang nazywa go „przyjacielu mój” i pyta o wybraną drogę jak kogoś ze wspólnej przeszłości. Z akt wiadomo, że Yi Sang był „najmłodszym głównym badaczem w Skrzydle”, a Gubo zjawia się w filii u boku dawnej dyrektorki z [[g-corp|G Corp.]], [[hermann|Hermann]]. Spotkanie dawnych badaczy po przeciwnych stronach sporu o [[zlote-galezie|Złote Gałęzie]] tłumaczyłoby poufały ton rozmowy. Przeciw: w scenie nic nie wskazuje wprost zawodu Gubo — mógł znać Yi Sanga spoza pracy badawczej.
+  - data: "2026-12-17 00:25"
+    fragment: "Podróż"
+    zmiana: "Yi Sang opisuje rozpad Koła słowami o rozchodzących się drogach."
+    pewnosc_poprzedniego: 50
+    poprzednio: |
+      Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pytanie brzmi jak wyrzut o porzucenie czegoś dawnego, nie o zwykłą trasę. Gubo stoi przy Hermann, gdy ta odbiera Grzesznikom gałąź, i odchodzi z nią bez słowa sprzeciwu. „Niewiele ich już zostało” może dotyczyć wąskiego pola wyboru albo dawnych towarzyszy, którzy szli niegdyś tą samą drogą co oni dwaj. Opowieść nie mówi, spośród czego wybierał.
 utworzono: 2026-12-01
 ---
 
 ## Portret
 
 {{opracowanie
-Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a on odpowiada: „Tak. Niewiele ich już zostało.”. Opowieść nie podaje jego stanowiska ani przeszłości — tylko to, że zna Yi Sanga z dawna i że stoi po stronie Hermann ([[prezent-dla-syna|Prezent dla syna]]).
+Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a on odpowiada: „Tak. Niewiele ich już zostało.”. Dawny członek [[kolo-dziewieciu|Koła Dziewięciu]], teraz po stronie Hermann ([[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 ## Podróż
@@ -23,18 +37,24 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
 }}
 
-{{model pewnosc=50 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
-Yi Sang pyta: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”, a Gubo odpowiada: „Tak. Niewiele ich już zostało.”. Pytanie brzmi jak wyrzut o porzucenie czegoś dawnego, nie o zwykłą trasę. Gubo stoi przy Hermann, gdy ta odbiera Grzesznikom gałąź, i odchodzi z nią bez słowa sprzeciwu. „Niewiele ich już zostało” może dotyczyć wąskiego pola wyboru albo dawnych towarzyszy, którzy szli niegdyś tą samą drogą co oni dwaj. Opowieść nie mówi, spośród czego wybierał.
+{{model pewnosc=60 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
+[[dziura|Każdy pofrunął własną drogą]], mówi Yi Sang o rozpadzie Koła. Gdy pyta przyjaciela o wybór, widzi go u boku Hermann. Może pytać o nową lojalność, ale odpowiedź Gubo o tym, jak niewiele zostało dróg, brzmi też jak wspomnienie utraconych możliwości całej grupy.
 }}
 
-{{model pewnosc=45 pytanie="Czy Gubo i Yi Sang pracowali razem w Skrzydle?"
-Yi Sang nazywa go „przyjacielu mój” i pyta o wybraną drogę jak kogoś ze wspólnej przeszłości. Z akt wiadomo, że Yi Sang był „najmłodszym głównym badaczem w Skrzydle”, a Gubo zjawia się w filii u boku dawnej dyrektorki z [[g-corp|G Corp.]], [[hermann|Hermann]]. Spotkanie dawnych badaczy po przeciwnych stronach sporu o [[zlote-galezie|Złote Gałęzie]] tłumaczyłoby poufały ton rozmowy. Przeciw: w scenie nic nie wskazuje wprost zawodu Gubo — mógł znać Yi Sanga spoza pracy badawczej.
+{{model pewnosc=25 pytanie="Czy Gubo i Yi Sang pracowali razem w Skrzydle?"
+[[dziura|Yi Sang]] wymienia Gubo wśród dawnych członków Koła. To wystarczy, żeby zrozumieć, dlaczego mówi do niego „przyjacielu”. Dawna praca Yi Sanga w Skrzydle i dzisiejszy związek Gubo z Hermann nie dowodzą, że kiedyś zatrudniało ich to samo Skrzydło.
+}}
+
+### Canto IV
+
+{{opracowanie
+[[dziura|Yi Sang]] wymienia go obok Dongranga i Dongbaek. Łączyło ich Koło Dziewięciu. O wspólnym zatrudnieniu w Skrzydle nie mówi.
 }}
 
 ## Relacje
 
 {{opracowanie
-**[[yi-sang|Yi Sang]].** Nazywa go „przyjacielem moim” i pyta, czy „taką drogę wybrałeś”. Gubo potwierdza i mówi, że „Niewiele ich już zostało”. Yi Sang nie stanął z nim do walki — tylko zapytał.
+**[[yi-sang|Yi Sang]].** Nazywa go „przyjacielem moim” i pyta, czy „taką drogę wybrałeś”. Gubo potwierdza i mówi, że „Niewiele ich już zostało”. Dante [[dziura|wspomina później]], że Gubo ciął Yi Sanga razem z innymi Grzesznikami.
 }}
 
 {{opracowanie
@@ -48,5 +68,5 @@ Gubo to pseudonim Park Taewona (박태원, 1909–1986), koreańskiego powieści
 }}
 
 {{model
-Gubo z opowieści stoi przy Hermann i zna Yi Sanga z dawna: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Park Taewon pisał jako Gubo i należał do Guinhoe razem z Yi Sangiem — dwaj członkowie tej samej grupy literackiej spotykają się po przeciwnych stronach sporu o [[zlote-galezie|Złote Gałęzie]]. Nowela *Dzień z życia powieściopisarza Gubo* to spacer i rozmyślanie; Gubo z opowieści też stoi i mówi niewiele.
+Gubo z opowieści stoi przy Hermann i zna Yi Sanga z dawna: „Gubo… przyjacielu mój. Taką drogę wybrałeś?”. Park Taewon pisał jako Gubo i należał do Guinhoe razem z Yi Sangiem. Kiedy Grzesznik wymienia nazwę [[kolo-dziewieciu|Koła Dziewięciu]], podobieństwo obejmuje już i nazwę grupy, i parę jej członków. To w opowieści o [[zlote-galezie|Gałęziach]] dawni koledzy stają po przeciwnych stronach.
 }}

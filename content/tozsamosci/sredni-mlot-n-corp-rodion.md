@@ -116,3 +116,9 @@ Historia pokazuje nawrócenie od środka: Rodion „całe życie usilnie udawał
 {{model pewnosc=55 pytanie="Czy Rodion z tej Tożsamości oczyszcza własne miasto z zemsty, nie z wiary?"
 W historii jej prośba brzmi „chcę naprawić przyszłość mojego rodzinnego miasta”, ale wykonanie jest rzezią: mieszkańcy Zaułków „zmienili się w wieże z trupów”, a ona śmieje się z radości. Mówi przy tym o „smrodzie, który bije z ulic” — czyli o tym, czego wstydziła się przez całe życie. Najpewniej więc doktryna Dzierżącej dała jej pozwolenie na coś, czego pragnęła wcześniej, a nie nową pobudkę ([[rodion|Rodion]]; [[przeszlosc-rodion|Przeszłość Rodion]]).
 }}
+
+## Dwa miasta
+
+{{opracowanie
+Rodion prosi o pozwolenie na oczyszczenie własnego miasta. [[dzierzaca-faust|Dzierżąca Faust]] sama wybiera na mapie Calw, rodzinne miasteczko Sinclaira.
+}}

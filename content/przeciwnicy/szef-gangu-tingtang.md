@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: szef-gangu-tingtang
 tytul: Szef gangu Tingtang
+tagi_karty: [Syndykat, Zaułki, Gang Tingtang]
 streszczenie: "Szef gangu Tingtang — przywódca gangu, który przy wejściu do kasyna każe Grzesznikom przeprosić i się wynieść. Tnie Podcięciem gardła, odpowiada kontrą Spierdalaj! i uderza Błyskającym życzeniem."
 dzielnice: [dystrykt-10]
 frakcje: [gang-tingtang]

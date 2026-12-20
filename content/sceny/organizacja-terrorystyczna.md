@@ -5,14 +5,14 @@ tytul: Organizacja terrorystyczna
 epizod: klient-i-galaz
 numer_sceny: "4-10"
 kolejnosc: 139
-streszczenie: "Do pracowni K Corp. wtargnęli członkowie Sojuszu Wyzwolenia Techniki — ci sami, którzy zajęli filię L Corp. — i wypuścili prymitywne roboty bojowe. Walka kończy się, gdy ochrona K Corp. ginie od ampułek, które w kilka sekund przywracają jej rany."
+streszczenie: "Po wybuchach na piętrze badaczy Grzesznicy rozpoznają ochronę z punktu kontrolnego. Tym razem stoją po tej samej stronie przeciw maszynom Sojuszu Wyzwolenia Techniki."
 zapis: rozgrywka/zapisy/2026-12-15-236-canto-iv-niezmienny-etap-4-10.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, meursault, samjo, dongrang]
+postacie: [dante, samjo, gregor, dongrang, outis, sinclair, heathcliff, faust, rodion, don-quixote, ishmael, meursault, hong-lu, marile]
 miejsca: [laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, sojusz-wyzwolenia-techniki]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
-pojecia: [anomalie, osobliwosc, zlote-galezie]
+pojecia: [osobliwosc, technologia, ampulkowy-pomocnik]
 sekcje_analizy: ["Organizacja terrorystyczna → Organizacja terrorystyczna"]
 utworzono: 2026-12-15
 ---
@@ -115,17 +115,29 @@ Wkrótce pojawili się znajomi. Razem z tym rytmicznym odgłosem kroków, które
 ### Organizacja terrorystyczna
 
 {{opracowanie
-Do [[pracownia-ulepszania-k-corp|pracowni ulepszania]] wtargnęli intruzi. [[samjo|Samjo]] nazywa ich „organizacją terrorystyczną”, ale oni, urażeni, przedstawiają się jako „Sojusz Wyzwolenia Techniki”. [[dongrang|Dongrang]] potwierdza, że to ci sami ludzie, którzy zajęli [[filie-l-corp|pracownię w filii L Corp.]] — „O wilku mowa, a wilk… auuu” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]).
+Po pierwszym wybuchu głos z głośnika każe schować się pod biurkami. Po drugim zapowiada przybycie ochrony w ciągu osiemnastu sekund i zacina się. Jeden z intruzów narzeka, że w tym głosie nie słychać troski o ludzi. Za chwilę wśród napastników rozgorzeje spór o to, dlaczego ich maszyny nie zabijają dość skutecznie.
 }}
 
 {{opracowanie
-Komunikat z głośników nakazuje schronienie pod biurkami, potem „aktywowanie posiadanych ampułek regeneracyjnych” i czekanie na ochronę K Corp. — „która przybędzie w ciągu 18 sekund, sekund, sekund…”. Samjo rozdaje ampułki bez „próby zgodności krzyżowej”, a Dongrangowi wstrzykuje ją osobiście po skręceniu lewej nogi. Wspomina też pierwszego zamachu — wtedy „wszyscy biegali w kółko”, bo nie było jeszcze komunikatów ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[pociski-hp|Pociski HP]]).
+[[dongrang|Dongrang]] pamięta zamach, po którym Samjo długo nie wychodził spod biurka. Sekretarz upiera się, że tylko sięgał po notes. Teraz wprawnie podaje dyrektorowi ampułkę na skręconą nogę. Na pytanie Outis Dongrang potwierdza, że intruzi zajęli też [[filie-l-corp|filię L Corp.]]
 }}
 
 {{opracowanie
-Napastnicy nie stają sami do walki — Samjo: „Wystarczy rzut oka, żeby zobaczyć, że są równie cherlawi jak pan dyrektor”. Wypuszczają [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i [[prymitywny-robot-z-kula-burzaca|roboty z kulą burzącą]], opisując „natychmiastowe zabijanie”: wykrwawienie w 5 sekund, złamanie kręgosłupa, zmiażdżenie czaszki — „żeby jak zostanie kawałek mózgu, to gość wraca do życia”. [[sinclair|Sinclair]] pyta, czy Sojusz to obrońcy zwierząt pracowni; odpowiedź brzmi, że „staroświecka moda dawno minęła” i że nie składają maszyn „po to, żeby jeść kurczaki szczęśliwie wychowane”. [[faust|Faust]] mimo to podpowiada wrogom zamiennik dla „śruby typu X-32” — „Badacze mają coś w rodzaju przekonań, które są ważniejsze od śmierci” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[surowe-kury|Kto dowodzi surowymi kurami?]]).
+Sinclair nie widzi w nich wyszkolonych wojowników. Samjo wyjaśnia, że walkę powierzają maszynom. Heathcliff podejrzewa, że badacze ukrywają wzmocnienia ciała. [[faust|Faust]] przypomina o bólu, niechęci do zabiegów i [[technologia|ograniczeniach]], jakie niektóre Gniazda nakładają na Pióra. Rodion podejrzewa obawę przed buntem. Faust dopuszcza taką możliwość, ale nie przypisuje wszystkim Gniazdom jednego powodu.
 }}
 
 {{opracowanie
-Dongrang odpowiada własnymi maszynami: pojawia się „dron podający ampułki regeneracyjne” K Corp. Gdy ochrona przybywa, jeden z ochroniarzy pada z przebitymi narządami — Samjo tłumaczy, że pociski HP przywracają „przebite narządy czy złamane kości… w kilka sekund”, więc ochrona „są nieśmiertelni”. [[meursault|Meursault]] konstatuje: „Jeśli w kilka sekund wszystko wraca do normy, każda ocena staje się sprawą drugorzędną”, a [[hong-lu|Hong Lu]] pyta, czy i Grzesznicy kiedyś się tacy staną ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[osobliwosc|Osobliwość]]).
+Ochroniarzy z punktu kontrolnego zdradza rytm kroków. Samjo nazywa ich nieśmiertelnymi, choć zaraz stawia warunki: ranny nie może stracić głowy, a ampułka musi dotrzeć na czas, zanim mózg przestanie pracować. Ishmael widzi, że nikt nawet nie spogląda na ciętego na kawałki kolegę. [[hong-lu|Hong Lu]] pyta, czy Grzesznicy też kiedyś zobojętnieją. Oni również wiedzą, jak szybko można wrócić do życia.
+}}
+
+{{model pewnosc=80 pytanie="Czy Grzesznicy już przypominają ochronę K Corp.?"
+Hong Lu pyta o przyszłość, ale [[dwie-smazalnie|przed smażalnią]] to Samjo patrzył, jak Grzesznicy walczą, choć obok kona ich towarzysz. Zapamiętał nawet śmiech niektórych z nich. Teraz Ishmael ze zgrozą dostrzega podobną obojętność u ochroniarzy. To, że sama jeszcze potrafi się nią przerazić, może być najważniejszą różnicą.
+}}
+
+{{opracowanie
+Intruzów oburza określenie „terroryści”, choć jednemu z nich przypada ono do gustu. Przedstawiają się jako [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]]. Wyśmiewają domysł Sinclaira, że chodzi o ratowanie zwierząt. Dopiero Faust znajduje z nimi wspólny język. Gdy słyszy o trudnościach ze zdobyciem części, odruchowo podpowiada rozwiązanie. Gregor widzi w tym pomoc wrogom. Faust powołuje się na przekonania badaczy ważniejsze od śmierci.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Przy ponownym spotkaniu]] Samjo rozpozna w jednym z napastników [[marile|Marile’a]]. Towarzyszył Ran. Nie wiadomo, które słowa w sporze o nazwę padły z jego ust.
 }}

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wesoly-mariachi
 tytul: Wesoły mariachi
+tagi_karty: [Syndykat, Zaułki, Los Mariachis]
 streszczenie: "Wesoły mariachi — strażnik „zasad” drugiego poziomu kasyna kontrolowanego przez Los Mariachis: dopominają się o uśmiech, a od ponuraków o kapelusz na twarz; walczą tańcem, od „Zatańczmy~” po „Pojedynek taneczny”."
 dzielnice: [dystrykt-10]
 frakcje: [los-mariachis]

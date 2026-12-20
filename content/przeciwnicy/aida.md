@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: aida
 tytul: Aida
+tagi_karty: [Syndykat, Zaułki, Los Mariachis]
 streszczenie: "Aida — gospodarz licytacji z Los Mariachis na najwyższym piętrze: prowadzi zasady gry o zejście do podziemi, a gdy przegrywa, przedstawia „paru moich” — mariachi. Jej repertuar biega od Porywającego tańca namiętności po Impreza z piniatą~!."
 dzielnice: [dystrykt-10]
 frakcje: [los-mariachis]

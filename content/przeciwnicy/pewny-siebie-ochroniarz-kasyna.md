@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: pewny-siebie-ochroniarz-kasyna
 tytul: Pewny siebie ochroniarz kasyna
+tagi_karty: [Zaułki]
 streszczenie: "Pewny siebie ochroniarz kasyna — towarzysz wyprężonego przy Automatach do gry. Uderza okrzykami Wykryto intruza!, Stój, gdzie stoisz! i Zaboli!."
 dzielnice: [dystrykt-10]
 frakcje: [j-corp]

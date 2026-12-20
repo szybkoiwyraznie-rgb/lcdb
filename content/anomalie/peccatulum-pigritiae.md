@@ -19,6 +19,39 @@ Peccatulum Pigritiae to druga z trójcy istot grzechu w etapie [[etap-filia-d-02
 Jej ciosy oddają bezwład i ociężałość: zamiast ścigać ofiarę, toczy się ku niej i zamyka ją w gnuśnym uścisku.
 }}
 
+{{opracowanie
+Obserwator widzi coś podobnego do głazu: przedmiot o masie, która nie pasuje do jego ruchu. Istota wisi w powietrzu bez ruchu, toczy ponuro okiem i — gdy najdzie ją ochota — potrafi polecieć ku komuś, by się z nim zderzyć. Nie zna przyczyny tego ruchu i pyta, czy w ogóle trzeba ją znać. Rozważanie szybko przechodzi od kamienia do samego obserwatora: może ani kamień, ani człowiek nie są „życiem”, jeśli nikt ich tak nie nazywa. Przejście do liczby mnogiej i przyznanie braku ochoty do namysłu wskazują nie tyle na bezwład, co na odmowę rozważenia, że rzecz może nie być tym, za co ją uznaliśmy. Kończy się samoodniesieniem, nie rozstrzygnięciem, czy kamień żyje.
+}}
+
+{{opracowanie
+Dziennik nadal nie dowodzi, że kamień jest organizmem ani że jego bezruch wynika z ludzkiego lenistwa. Przesunięcie z „ja” na „nam” oraz myśl o tym, jak inni nazywają życie, wzmacniają pytanie o etykietowanie i własną tożsamość — nie rozwiązują go. Związku z konkretnym E.G.O lub sprzętem brak; [[aedd|Aedd]] pozostaje tylko luźnym skojarzeniem nazwy, nie pochodzeniem.
+}}
+
+
+### Dziennik obserwacji
+
+{{opracowanie
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+To coś było niczym głaz.
+Nie wiem, w jaki sposób przedmiot o takiej masie może się poruszać. Jego wygląd nie miał nic wspólnego z nauką, a przecież być może był to przedmiot bardziej naukowy niż cokolwiek innego.
+Zawsze unosiło się w powietrzu i trwało w bezruchu.
+Toczyło ponuro okiem osadzonym pośrodku. A gdy przyszła mu ochota, potrafiło polecieć ku komuś i z nim się zderzyć.
+Co budzi w nim ową ochotę, jeszcze nie wiem. Lecz nachodzi mnie i myśl, czy w ogóle trzeba to wiedzieć.
+Być może kamień żyje.
+Nikt nie nazywa go życiem, lecz i ja, jeśli nikt nie nazwie mnie życiem, być może wcale nie żyję.
+Zdaje mi się, że po prostu nam się nie chciało.
+Nie chciało nam się pomyśleć, że to, co uznaliśmy za takie, może wcale takie nie być.
+Ów kamień to zapewne leniwe życie.
+I ja zapewne również.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

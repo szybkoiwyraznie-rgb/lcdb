@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: milczacy-ochroniarz-punktu-kontrolnego-k-corp
 tytul: Milczący ochroniarz punktu kontrolnego K Corp.
+tagi_karty: [K Corp.]
 streszczenie: "Milczący ochroniarz punktu kontrolnego K Corp. — drugi z ochroniarzy hali odpraw; pacyfikuje i szturmuje bez jednego słowa, a rany leczy Pociskami HP. Staje w Canto III przy Code Purple."
 dzielnice: [dystrykt-11]
 frakcje: [k-corp]

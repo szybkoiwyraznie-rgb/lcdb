@@ -111,3 +111,9 @@ Dwie rzeczy zostają z tego zapisku jako wiedza, nie domysł. Pierwsza: „Każd
 {{opracowanie
 [[k-corp|K Corp.]] dostarcza ampułki, które pozwalają odbudować ciało. [[r-corp|R Corp.]] oferuje usługi wojskowe, a wśród ich zalet Gregor wymienia niezwykłe opanowanie żołnierzy. Dante zna już ofertę obu firm. Nie znaczy to, że potrafi wyjaśnić działanie ich [[osobliwosc|Osobliwości]].
 }}
+
+## Podania o pracę
+
+{{opracowanie
+[[wiek-bez-techniki|Samjo przyznaje się do rozmowy w B Corp.]] Uważa się za przeciętniaka. Tacy jak on próbują szczęścia we wszystkich Skrzydłach.
+}}

@@ -183,6 +183,22 @@ Gdy Gregor mówi o zwykłym korytarzu, odpowiada mu skrótem N. W. Po powrocie F
 Pyta o latającą maszynę, która od dawna działa jej na nerwy. Gdy dron filmuje Sinclaira, Ryōshū mówi o widowni bez duszy ([[dziesiec-metrow|Dziesięć metrów]]).
 }}
 
+{{opracowanie
+Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlowieka|w filii]] mówi pełnym zdaniem, jakiej ciszy potrzebuje sztuka.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|Odmawia Niko przerwy]]. Zapowiada „U.K.”, ale pomocnik Fiksera woła Shrenne. Ryōshū zatrzymuje się na pierwszej sylabie jej imienia.
+}}
+
+{{opracowanie
+[[czerwona-linia|Tylko ona wyczuwa zabójców]]. Każe wszystkim znieruchomieć. W [[spelniona-umowa|holu]] odmawia dalszej pomocy bez wyjaśnienia warunków umowy. Sinclair tłumaczy groźbę pod adresem Samjo. Ryōshū dodaje, że zamierza ją spełnić teraz.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Woła Yi Sanga „E.J.”]] i mówi o plakietce z jego imieniem. Na pytanie Ishmael, co oznacza „Ś.W.I.R.”, odpowiada, że tym razem nic nie skraca. Kiedy Faust zasłania się regulaminem, Ryōshū wypomina jej, że przecież jedzie na tym samym wózku.
+}}
+
 ## Relacje
 
 {{opracowanie

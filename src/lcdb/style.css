@@ -1040,6 +1040,27 @@ html[data-theme="dark"] .pewnosc {
   color: #fff;
 }
 
+/* Grupowanie przeciwników i Anomalii po rozdziałach. Domyślnie zwinięte jak Chronologia. */
+.grupa-listy {
+  margin: 0.75rem 0;
+}
+.grupa-listy > summary {
+  cursor: pointer;
+  display: flex;
+  align-items: baseline;
+  gap: 0.4rem;
+  flex-wrap: wrap;
+  list-style-position: inside;
+  padding: 0.8rem 1rem;
+  border: 1px solid var(--ramka);
+  border-radius: var(--promien, 8px);
+  background: var(--tlo-karty);
+}
+.grupa-listy[open] > summary { margin-bottom: 0.65rem; }
+.grupa-listy-tytul { font-size: inherit; }
+.grupa-listy > summary a { color: inherit; text-decoration: none; }
+.grupa-listy > summary a:hover { color: var(--akcent); text-decoration: underline; }
+
 /* Chronologia */
 .chrono-rozdzial summary,
 .chrono-epizod summary {

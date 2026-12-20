@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: obdarty-weteran
 tytul: Obdarty weteran
+tagi_karty: [Zaułki]
 streszczenie: Obdarty weteran, który zamachem i rozpłataniem tnie w Canto I od Mapy po Przewodników. Przychodzi w drugiej części potyczki jako wzmocnienie.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

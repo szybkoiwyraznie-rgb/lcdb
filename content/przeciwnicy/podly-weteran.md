@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: podly-weteran
 tytul: Podły weteran
+tagi_karty: [Zaułki]
 streszczenie: Podły weteran, który Zamaszystym Ciosem walczy w Canto I od Przewodników po Fikserzy 8. stopnia. Przychodzi jako wsparcie w pierwszej części potyczki.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

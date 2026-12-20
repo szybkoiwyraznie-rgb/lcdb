@@ -3,10 +3,16 @@ typ: pojecie
 slug: osobliwosc
 tytul: Osobliwość
 rodzaj: osobliwosc
-postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, rodion]
+postacie: [ishmael, hopkins, vergilius, faust, ryoshu, heathcliff, meursault, rodion, dongrang, samjo, sinclair]
 frakcje: [lobotomy-corporation, k-corp, w-corp]
 tagi: [miasto, energia, canto-iii]
 interpretacje:
+  - data: "2026-12-18 23:59"
+    fragment: "Łzy i deszcz"
+    zmiana: "List łączy cierpienie z postępem i przywiązaniem do ampułek, ale nie wyjaśnia pochodzenia łez."
+    pewnosc_poprzedniego: 45
+    poprzednio: |
+      W bajce deszcz ustaje po półtora dnia. Co jednak, jeśli leczenie ma trwać bez przerwy? Wtedy komuś wciąż musiałyby płynąć łzy. To mogłoby tłumaczyć, dlaczego Shrenne oczekuje zrozumienia właśnie od Dongranga. Nie znamy jednak dalszego ciągu jej zdania. Mogła też opłakiwać troje zabitych.
   - data: "2026-12-12 23:59"
     fragment: "Osobliwość K Corp."
     zmiana: "Ampułki przywiezione do Calw służą również komuś spoza ochrony."
@@ -21,6 +27,12 @@ interpretacje:
     pewnosc: 65
     poprzednio: |
       Vergilius zestawia jedno z drugim w jednym zdaniu, a słowo „Osobliwość” jest w Mieście nazwą własną technologii Skrzydeł — nie zwykłym porównaniem. [[dante|Dante]] cofa [[cofanie-zegara|zegar]] i płaci za to bólem; pociski K Corp. leczą, nic nie kosztując. Najpewniej więc przewodnik mówi o pokrewieństwie skutku, nie źródła, i wie o tym więcej, niż zdradza ([[k-corp|K Corp.]]; [[vergilius|Vergilius]]).
+  - data: "2026-12-16 12:00"
+    fragment: "Osobliwość K Corp."
+    zmiana: Faust rozróżnia regenerację i przywracanie. Nie rozstrzyga intencji Vergiliusa.
+    pewnosc_poprzedniego: 65
+    poprzednio: |
+      [[przybycie-demiana|W Calw]] przybyli chcą odbudować ciało Dantego, bo to on może przywrócić pozostałych do życia. Gojenie ran i [[cofanie-zegara|cofnięcie zegara]] uzupełniają się. Przewodnik może więc porównywać widoczny skutek, nie pochodzenie obu zdolności.
 utworzono: 2026-11-28
 ---
 
@@ -45,19 +57,31 @@ Słowo pada raz, w ustach [[ishmael|Ishmael]]: [[lobotomy-corporation|L Corp.]] 
 ## Osobliwość K Corp.
 
 {{opracowanie
-W Canto III [[vergilius|Vergilius]] nazywa po imieniu to, co chroni pracowników Skrzydła: „Osobliwością K Corp. są pociski HP, po których większość ran goi się w okamgnieniu.” — i dodaje: „Coś jak ta pańska zdolność, panie Kierowniku.” Ochroniarze hali odpraw noszą przy sobie aktywację tych pocisków i leczą się nimi w trakcie walki, więc [[don-quixote|Don Quixote]], [[ishmael|Ishmael]] i reszta mają naprzeciw siebie przeciwnika, który nie ustępuje po pierwszym trafieniu ([[tabu|Tabu]]; [[punkt-kontrolny-k-corp|Punkt kontrolny K Corp.]]).
-}}
-
-{{model pewnosc=65 pytanie="Czy Vergilius porównuje skutki leczenia K Corp. i cofania zegara?"
-[[przybycie-demiana|W Calw]] przybyli chcą odbudować ciało Dantego, bo to on może przywrócić pozostałych do życia. Gojenie ran i [[cofanie-zegara|cofnięcie zegara]] uzupełniają się. Przewodnik może więc porównywać widoczny skutek, nie pochodzenie obu zdolności.
+[[tabu|Vergilius]] nazywa pociski HP Osobliwością K Corp. i porównuje ich działanie do zdolności Dantego. W [[punkt-kontrolny-k-corp|hali odpraw]] Grzesznicy przekonują się, jak szybko znikają rany zadane ochroniarzom.
 }}
 
 {{opracowanie
-W etapie 3-6 ochrona punktu kontrolnego pokazuje, jak Osobliwość działa w praktyce, a [[faust|Faust]] nazywa jej mechanizm: „Helapoiesis to technologia, która nieustannie uzupełnia utracone komórki ciała.” Jedna dawka „działa bardzo długo”, a ochroniarze „dostają zaopatrzenie prosto z Gniazda”, więc „w walce nie da się ich pokonać”. [[ryoshu|Ryōshū]] odkłada miecz, bo „rana zrasta się, zanim zdąży porządnie popłynąć krew”, [[heathcliff|Heathcliff]] woła, że „robimy najbardziej bezsensowną rzecz na świecie”, a [[meursault|Meursault]] podsumowuje: „Co się odetnie, to odrasta.” ([[pociski-hp|Pociski HP]]; [[k-corp|K Corp.]]; [[technologia|Technologia Miasta]]).
+[[przybycie-demiana|W Calw]] ratownicy odbudowują ciało Dantego, by mógł przywrócić do życia pozostałych. [[odzyskanie|Faust wyjaśnia Dongrangowi]], dlaczego te dwie czynności nie są zamienne. Ampułki regenerują, a [[cofanie-zegara|zegar przywraca]]. Podobieństwo skutków, na które zwrócił uwagę Vergilius, nie oznacza wspólnej zasady działania.
+}}
+
+{{opracowanie
+[[pociski-hp|Faust wyjaśnia]], że Helapoiesis nieustannie uzupełnia utracone komórki ciała. Jedna dawka działa długo, a kolejne ochrona dostaje prosto z Gniazda. Meursault ujmuje to krótko: „Co się odetnie, to odrasta.”
+}}
+
+{{opracowanie
+W [[ampulki-regeneracyjne|pracowni ulepszania]] słowa Meursaulta nabierają innego znaczenia. Dongrang pokazuje Grzesznikom kury, którym raz po raz odcina się nogi i skrzydła. Pociski HP nazywa ampułkami regeneracyjnymi, a ich działanie tłumaczy leczeniem za pomocą nanorobotów. Chce w ten sposób pozyskiwać mięso bez końca.
+}}
+
+{{opracowanie
+[[ampulkowy-pomocnik|Dron w laboratorium]] odmawia Rodion leku, choć uznaje ją za sprzymierzeńca. Przy jej urazie o dostępie do ampułki decyduje ilość utraconej krwi. Gdy Sinclair zauważa, do czego posuwają się ochroniarze, by spełnić ten warunek, Samjo tłumaczy mu, jak drogi jest lek.
 }}
 
 {{model pewnosc=50 pytanie="Jaką rolę w ratowaniu Dantego odegrały znajomości w K Corp.?"
 Na punkcie kontrolnym z leczenia korzysta ochrona. [[przybycie-demiana|Przy rannym Dantem]] padają słowa o trzech ampułkach i znajomościach w [[k-corp|K Corp.]]. Być może takie kontakty ułatwiają dostęp do leczenia. Nie wiadomo, od kogo dokładnie pochodzą ampułki ani ile kosztowały.
+}}
+
+{{opracowanie
+[[zakazana-ampulka|W filii]] Dongrang wbija pomocnikowi Niko ampułkę regeneracyjną. Kończyny Fiksera wyginają się, a coś przebija się przez ciało. Shrenne wcześniej zakazała ludziom Warsztatu używania ampułek. [[numer-seryjny|Dongrang nazywa ampułkę podniesioną przez Yi Sanga nierozcieńczonym koncentratem]]. Samjo objaśnia literę O jako znak oryginału. Wspólna reguła numeracji skłania Yi Sanga do pytania o tożsamość obu preparatów. Dongrang nie potwierdza, że oba płyny mają ten sam skład. Nie określa też stężenia dawki, którą dostał pomocnik.
 }}
 
 ## W notatkach Dantego
@@ -102,4 +126,14 @@ Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która
 
 {{opracowanie
 [[spalarka-pojec|Spalarka pojęć]] pozwala unicestwić technologię. Faust uzależnia skutek i zasięg spalarki Osobliwości od ceny. Nie wymienia producenta.
+}}
+
+## Łzy i deszcz
+
+{{opracowanie
+[[czerwona-linia|Shrenne]] mówi o łzach, które nie przestają płynąć. W [[gwiazdozbiory|bajce z holu]] łzy gwiazdozbioru leczą chorych. Podobieństwo do ampułek zauważa Sinclair. Faust odmawia wyciągania wniosków z samej metafory.
+}}
+
+{{model pewnosc=65 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
+W [[chwalebna-przeszlosc|wiadomości]] Shrenne zestawia utratę ręki, przywiązanie do ampułek i cierpienie, którym ktoś płaci za cudzy dobrobyt. Pisała o tym jeszcze przed śmiercią trójki towarzyszy. Może więc mówiąc o nieustających łzach, miała na myśli kogoś, kto musi płakać tak długo, jak długo K Corp. chce leczyć ludzi. Sama jednak przyznaje, że do czegoś nie miała dostępu. Nie wiemy, co zdołała sprawdzić.
 }}

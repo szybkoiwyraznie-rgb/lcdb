@@ -101,3 +101,15 @@ O Stowarzyszeniach notatka mówi to, czego nie mówi żadna scena: to „duże o
 {{opracowanie
 W [[biuro-hak|Biurze Hak]] Meursault porównuje liczbę biur do liczby Syndykatów. Rozumie, czemu szef szukał ludzi, którzy wyróżnią go na tle konkurencji. [[fikser-biura-hak-hong-lu|Hong Lu]] zauważa, że ich pracę można rozpoznać na pierwszy rzut oka, a nazwy biura i tak nikt nie zapamięta.
 }}
+
+## Zabójcy w filii
+
+{{opracowanie
+[[czerwona-linia|Ishmael]] rozpoznaje po sposobie działania możliwy ślad [[stowarzyszenie-shi|Shi]]. Mówi o dwóch rzeczach, które wpływają na to, z kim przyszłoby im się mierzyć: wysokości zapłaty i Sekcji, z której przysłano ludzi.
+}}
+
+## Stowarzyszenie Warsztatów
+
+{{opracowanie
+[[stowarzyszenie-tres|Tres]] ocenia wyroby Warsztatów. Dla [[fikser-warsztatu-rozany-klucz-meursault|Meursaulta]] ocena i rejestracja to codzienna praca. [[fikser-warsztatu-rozany-klucz-gregor|Gregor]] może zbudować własną rękę, lecz na zatwierdzenie jej przed produkcją seryjną potrzebuje pieniędzy.
+}}

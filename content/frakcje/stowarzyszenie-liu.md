@@ -25,6 +25,12 @@ interpretacje:
     zmiana: Obok Gregora znamy już Meursaulta i jego ucznia oraz zapiski o zleceniach grupowych.
     poprzednio: |
       Opowieść nie pokazała dotąd nikogo z Liu poza tą jedną Tożsamością — ani sceny, ani kwestii w autobusie, ani hasła w objaśnieniach. Nie wiadomo, w którym Gnieździe Liu siedzi, kto nim kieruje i czym różni się od innych Stowarzyszeń; jedyne pewne rzeczy to nazwa, numer Sekcji i to, że jego Fikserzy noszą broń z Warsztatu.
+  - data: "2026-12-16 23:55"
+    fragment: Zapiski Dantego
+    zmiana: Hong Lu uczy młodszych kolegów, ale nie zdradza, jak wzniecić płomień.
+    pewnosc_poprzedniego: 80
+    poprzednio: |
+      [[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] tłumaczy nowicjuszowi, że sprzęt sam nie wystarcza. Na koniec zaleca pilniejszy trening. To wskazuje na umiejętność, którą można rozwijać. Nadal nie wiemy, czy Liu zdradza osobom postronnym, jak działa jego wyposażenie.
 utworzono: 2026-12-09
 ---
 
@@ -68,6 +74,10 @@ Gregor jako Fikser Południowej Sekcji 6 bije ogniem, mówi o sobie „stary” 
 [[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] z tej samej Sekcji poświęca wolny czas na treningi z innymi. Początkującemu podaje rękę i tłumaczy, co przed chwilą zobaczył. Gregor na podobne zdumienie zaczepiającego go młodzika odpowiada kpiną. Tylko jeden z tych młodych ludzi przyszedł do Liu po naukę.
 }}
 
+{{opracowanie
+[[poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu|Hong Lu z Sekcji 5]] uczył młodszych Fikserów z Sekcji 6. Sam ćwiczył jeszcze w domu rodzinnym. Pytany, jak wzniecić płomień, radzi przede wszystkim się nad tym nie zastanawiać.
+}}
+
 ## Zapiski Dantego
 
 {{dostawa
@@ -107,5 +117,5 @@ Trzecia notatka jest najbardziej nieufna. Dante słyszy od Liu różne wyjaśnie
 }}
 
 {{model pewnosc=80 pytanie="Czy w Liu rozpalenia ognia można się nauczyć?"
-[[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] tłumaczy nowicjuszowi, że sprzęt sam nie wystarcza. Na koniec zaleca pilniejszy trening. To wskazuje na umiejętność, którą można rozwijać. Nadal nie wiemy, czy Liu zdradza osobom postronnym, jak działa jego wyposażenie.
+[[poludniowa-sekcja-6-stowarzyszenia-liu-meursault|Meursault]] tłumaczy nowicjuszowi, że sprzęt sam nie wystarcza. Na koniec zaleca pilniejszy trening. To wskazuje na umiejętność, którą można rozwijać. [[poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu|Hong Lu]] uczył młodszych kolegów sztuki walki, ale gdy pada pytanie o sam płomień, unika odpowiedzi. Nadal nie wiemy, czy Liu zdradza osobom postronnym, jak działa jego wyposażenie.
 }}

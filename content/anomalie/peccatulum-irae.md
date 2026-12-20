@@ -23,6 +23,38 @@ Jej ciosy łączą żar z furią: przypala i uderza wybuchowym gniewem.
 W [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]] trzymają je jak „zwierzątka domowe”: [[hong-lu|Hong Lu]] słyszy, że „coś się rusza za tymi kratami”, [[faust|Faust]] rozpoznaje „To Peccatula.”, a [[dante|Dante]] pyta wprost: „Myśleli, że da się oswajać Anomalie?” — Faust: „Teoretycznie to możliwe. O ile mają inteligencję zbliżoną do ludzkiej i istnieje sprawdzona w wielu eksperymentach metoda postępowania z nimi.” ([[anomalie|Anomalie]]; [[kawalek-papieru|Kawałek papieru]]). Strażnicy z „poodgryzanymi palcami” pokazują, co tresć robi im samym.
 }}
 
+{{opracowanie
+Obserwator opisuje wysuszoną mackę kałamarnicy, przez której środek płynie czerwona, wodnista substancja. Kij nie narusza jej tak łatwo jak podobnych stworzeń. Potem istota wbija ostry ryj i wpompowuje ciecz do ciała. Jej działanie przypomina pieczenie po alkoholu na pusty żołądek, drażni i dusi; trafieni zaczynają się złościć o byle co, a niektórzy wybuchają. Rozmówca pyta, czy skłonność do złości nie istniała wcześniej, co podważa prostą tezę, że ciecz dopiero tworzy gniew. Sposób ataku jest konkretny — wtłaczanie substancji — lecz wpis nie wyjaśnia jej składu ani tego, czy wzmacnia istniejącą emocję, czy ją wywołuje.
+}}
+
+{{opracowanie
+Obserwacja potwierdza wtłaczanie czerwonej wody do ciała, ale nie określa, czy złość jest nowa, czy tylko silniej odczuwana. Nie ma też podstaw do przypisania Peccatulum Irae konkretnego E.G.O lub sprzętu.
+}}
+
+
+### Dziennik obserwacji
+
+{{opracowanie
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Mam gadać o tym długim czymś, tak?
+Wyglądało jak wysuszona macka kałamarnicy… a przez środek płynęło takie czerwone coś, jakby woda.
+Walnąłem to kijem ze dwa razy i w przeciwieństwie do tych podobnych do szprotek trzymało się całkiem nieźle.
+Ale jest gorszy problem… ten gnój dziwnie atakuje.
+Wbija ten swój ostry ryj w człowieka… i wpompowuje mu do ciała tę czerwoną wodę!
+Piecze, jakby się chlapnęło wódy na pusty żołądek… wkurza… i dusi…
+No, w każdym razie robi się dziwnie. Wściekasz się o byle co.
+Niektórzy z tych, co oberwali, nawet wybuchali, a ja wolałbym tego uniknąć.
+→ A nie wściekałeś się o byle co już wcześniej?
+→ Nie dogryzaj mi.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

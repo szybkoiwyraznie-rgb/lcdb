@@ -3,7 +3,7 @@ typ: pojecie
 slug: ego
 tytul: E.G.O
 rodzaj: ego
-postacie: [ishmael, dante, heathcliff, ryoshu, sinclair]
+postacie: [faust, gregor, ishmael, dante, heathcliff, ryoshu, sinclair]
 miejsca: [filie-l-corp]
 frakcje: [lobotomy-corporation, sojusz-wyzwolenia-techniki]
 tagi: [ego, l-corp]
@@ -53,6 +53,12 @@ interpretacje:
     pewnosc: 65
     poprzednio: |
       Ishmael mówiła o E.G.O jak o zdobyczy, którą można znaleźć w filiach L Corp. (Pierwszy loch). Objaśnienia mówią: „»E.G.O« to unikalne umiejętności Grzeszników”. Można to pogodzić tak, że E.G.O znalezione w filiach staje się potem własnością któregoś z Grzeszników. Heathcliff ma jednak swój Worek na Zwłoki, choć Grzesznicy nie dotarli jeszcze do żadnej filii, więc E.G.O musi pochodzić także skądinąd. Opowieść nie wyjaśniła, czym jest E.G.O.
+  - data: "2026-12-17 01:15"
+    fragment: "E.G.O Grzeszników"
+    zmiana: "Faust odróżnia oczyszczony sprzęt Lobotomy od E.G.O Grzeszników."
+    pewnosc_poprzedniego: 55
+    poprzednio: |
+      [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu]] rzeczywiście korzysta z tego, co zostało w filii. Nie widzimy jednak, by załoga autobusu w ten sposób zdobywała własne E.G.O. Dante rozróżnia samodzielne przejawianie E.G.O i więź z Anomalią. [[heathcliff|Heathcliff]] miał Worek na Zwłoki jeszcze przed dotarciem do pierwszej filii.
 ---
 
 ## Opis
@@ -137,7 +143,7 @@ Drugi zapisek mówi, czym E.G.O Grzeszników różni się od tamtego: „przyswa
 ## E.G.O Grzeszników
 
 {{opracowanie
-W objaśnieniach towarzyszących starciu w Etapie 1-8 E.G.O pojawia się jako coś, co należy do samych Grzeszników: to ich „unikalne umiejętności”, z których mogą korzystać „niezależnie od Tożsamości” ([[tozsamosci|Tożsamości]]). E.G.O nie jest więc cudzym wcieleniem, jak Tożsamość, lecz czymś własnym każdego Grzesznika. Pierwsze E.G.O, które ma nazwę, należy do [[heathcliff|Heathcliffa]] i nazywa się Worek na Zwłoki.
+Grzesznicy mogą korzystać z E.G.O niezależnie od przybranej [[tozsamosci|Tożsamości]]. Do [[heathcliff|Heathcliffa]] należy [[worek-na-zwloki|Worek na Zwłoki]]. U [[yi-sang|Yi Sanga]] obok [[z-lotu-wrony|Z Lotu Wrony]] pojawia się [[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]]. Przy przebudzeniu Yi Sang wybiera, co spalić. W Erozji zapowiada, że w popiół obróci się wszystko.
 }}
 
 {{opracowanie
@@ -148,8 +154,8 @@ Według tych samych objaśnień E.G.O czerpie z grzechów nazwanych z imienia. D
 Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.O [[ryoshu|Ryōshū]] ma Przebudzenie. Jest też Przeciążenie E.G.O, które bywa Stabilne albo Niestabilne. Obraz Korozji staje się wyraźniejszy: Grzesznik w stanie Korozji E.G.O atakuje „na oślep zarówno sojuszników, jak i wrogów”. Na krótko traci więc rozeznanie, kto jest swój, a kto obcy. E.G.O, które należy do Grzesznika, może więc wymknąć mu się spod kontroli ([[etap-przewodnicy|Przewodnicy]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
-[[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu]] rzeczywiście korzysta z tego, co zostało w filii. Nie widzimy jednak, by załoga autobusu w ten sposób zdobywała własne E.G.O. Dante rozróżnia samodzielne przejawianie E.G.O i więź z Anomalią. [[heathcliff|Heathcliff]] miał Worek na Zwłoki jeszcze przed dotarciem do pierwszej filii.
+{{model pewnosc=30 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
+[[sprytny-zloczynca|Faust]] wskazuje różnicę w stopniu oczyszczenia. Zabranie sprzętu z filii nie wyjaśnia więc samo przez się, skąd Grzesznicy mają własne E.G.O. [[heathcliff|Heathcliff]] miał Worek na Zwłoki jeszcze przed pierwszą filią. Wspólny związek z Anomaliami nie musi oznaczać, że oba rodzaje E.G.O przechodzą tę samą drogę.
 }}
 
 ## Z wnętrza Anomalii
@@ -185,4 +191,14 @@ Najgorsze jest to, że korozja nie musi być karą. Faust mówi, że to miejsce 
 
 {{opracowanie
 W historii [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclaira z Sojuszu]] pada wyraźne zastrzeżenie: „Większość E.G.O z natury próbuje skorodować użytkownika.” W jego przypadku korozja postępuje mimo dobrej zgodności. Po kilku walkach siedzi przy świecach i bez ustanku zapisuje talizmany, jakby spełniał wolę Anomalii.
+}}
+
+## Narzędzie dla zwykłych pracowników
+
+{{opracowanie
+[[sprytny-zloczynca|Gregor]] wie z doświadczenia, jak trudno zachować jasność umysłu, kiedy korzysta się z E.G.O. W Lobotomy Corporation większość użytkowników stanowili jednak zwykli pracownicy. Faust tłumaczy różnicę obróbką. Sprzęt kompresowano, tłumiono i przystosowywano do powszechnego użytku. E.G.O Grzeszników nie jest równie oczyszczone.
+}}
+
+{{opracowanie
+[[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] w rękach Sojuszu wciąż budzą obawę przed Korozją. Faust przypuszcza, że pod osłoną [[tlumienie-qliphoth|Tłumienia]] można było wielokrotnie zbliżać się do tej granicy i uczyć się zawczasu ją rozpoznawać.
 }}

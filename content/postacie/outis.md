@@ -222,6 +222,38 @@ Przypomina Kierownikowi, że ostrzegała go przed ceną walki. Zaraz potem sama 
 Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiaduje się, na czyje przybycie tamta liczyła ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
 }}
 
+{{opracowanie
+[[odzyskanie|Pyta Dongranga, czy liczy na order]]. Po wyliczeniu pamiątek przez dyrektora poprawia się: chce odzyskać te, które już ma. [[wiek-czlowieka|W filii]] niepokoi ją, jak łatwo rozmowy pozbawiają towarzyszy czujności.
+}}
+
+{{opracowanie
+[[glos-z-nagrania|Nie widzi powodu, by poznawać wartości Sojuszu]]. W korytarzu [[najlepszy-pracownik|ostrzega Dantego]] nawet przed ludźmi o pustych rękach. Ocenia zagrożenie według kruchości Kierownika.
+}}
+
+{{opracowanie
+[[zdrajca|W filii]] chce przerwać operację. Nie potrafi sobie wyobrazić żołnierza, który dobrowolnie zrezygnowałby z ampułek. Tymczasem od wejścia do filii nie użył ich żaden z Fikserów.
+}}
+
+{{opracowanie
+[[wypchana-chwila|Wstrzymuje towarzyszy w obawie o Gałąź]]. Po telefonie Samjo uznaje wyprawę za [[napad|przynętę]]. W [[chce-zyc|korytarzu]] prosi o zgodę na walkę. Rozumie, że pracownik K Corp. wybrał własne życie kosztem ich życia.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Podejrzewa fortel]], a nie przewagę w wyszkoleniu bojowym. Za niedopuszczalne uważa, że przywódczyni Sojuszu mogła wejść do laboratorium niezauważona.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Uczy Dantego, kogo wypatrywać w zamieszaniu]]. Zatrzymuje pracownika szukającego Shrenne. Zanim Sinclair zdąży wyjawić mu los kierowniczki, obiecuje pomoc i odsyła go. Jest tak dumna z wyniku, że niemal przyznaje się do zaskoczenia bystrością Kierownika.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Pyta Marile’a o przywódcę Sojuszu]]. W odpowiedzi słyszy pytanie, dlaczego Grzesznicy wciąż żyją.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Dopowiada część wspólnego zdania]]. To, czego pragnęła, uważała za niemożliwe.
+}}
+
 ## Relacje
 
 {{opracowanie

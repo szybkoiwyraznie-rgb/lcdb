@@ -62,3 +62,9 @@ W *Czerwonych trzewikach* Hansa Christiana Andersena Karen chciałaby skręcić 
 {{opracowanie
 Z [[czarujace-rozowe-trzewiki|Czarującymi Różowymi Trzewikami]] łączą je te same trzy nazwy. Zmiana z „czarujących” na „opętane” zostawia wątpliwość, w którą stronę działa czar. Czy to trzewiki mają nad kimś władzę, czy coś zawładnęło nimi?
 }}
+
+### Różowe wstążki
+
+{{opracowanie
+W [[rozowe-pozadanie|Różowym Pożądaniu]] Ishmael mówi o rozkoszy, która może ją pochłonąć. Później sama chce owinąć i posiąść. Imię Różowych Trzewików łączy obie odmiany, nie rozstrzyga, którą z nich słychać w jej śmiechu.
+}}

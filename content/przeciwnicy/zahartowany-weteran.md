@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: zahartowany-weteran
 tytul: Zahartowany weteran
+tagi_karty: [Zaułki]
 streszczenie: Zahartowany weteran, który zamaszystym ciosem bije i Obroną się zasłania w etapie Fikserzy 8. stopnia. Jeden z sześciu weteranów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze]

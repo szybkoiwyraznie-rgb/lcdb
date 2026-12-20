@@ -19,6 +19,40 @@ Peccatulum Gulae to pierwsza z trzech istot grzechu stających na drodze drużyn
 Wszystkie jej ataki krążą wokół głodu: rozszarpywania zębami, pościgu i zachłannego posiłku.
 }}
 
+{{opracowanie
+Obserwator wspomina, że przechodził skrajem dżungli, gdzie wielkie kwiaty i drzewa otaczały go niezwykłymi stworzeniami. Rośliny tej gromady zachowują się jak drapieżne stado: wysuwają zębate kwiaty niczym głowy, a korzenie zmieniły się w ręce i nogi. Nie widać miejsca na gromadzenie pokarmu, a same korzenie nie mogą go wchłaniać. Mimo to wyschnięte łodygi wciąż szukają utraconego pożywienia i wciskają je do pyska, nigdy się nie nasycając. Osobno zaznaczono niemożność wchłaniania i brak miejsca na gromadzenie pokarmu. Puenta nazywa tę gromadę upiornymi stworzeniami; głód nie jest tu apetytem, który posiłek może ugasić.
+}}
+
+{{opracowanie
+Zestawienie łodyg, które nie potrafią się nasycić, z [[dozywotni-gulasz|Dożywotnim gulaszem]] pozostaje wyłącznie zbieżnością motywu: dziennik nie łączy tych Anomalii ani nie ustanawia między nimi pochodzenia. Także żadnego E.G.O nie można przypisać Peccatulum Gulae na podstawie samego głodu.
+}}
+
+
+### Dziennik obserwacji
+
+{{opracowanie
+Wpisy z dziennika obserwacji w całości, z zachowaniem kolejności.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Kiedy to było… Zdarzyło mi się kiedyś przypadkiem przechodzić skrajem dżungli.
+Rosły tam ogromne kwiaty i drzewa, latały pszczoły i motyle o najdziwaczniejszych kształtach.
+W takich miejscach żyje mnóstwo stworzeń, jakich nie potrafimy sobie nawet wyobrazić.
+Na przykład… takich jak ten kwiat.
+Mówi się, że rośliny zwykle nie potrafią same się poruszać. Że gdy raz zapuszczą korzenie, już nigdy nie ruszą się z miejsca.
+I że właśnie tym różnią się od zwierząt.
+Te tutaj są jednak roślinami, a zachowują się jak dzikie bestie polujące stadem.
+Wysuwały przed siebie niczym głowy kwiaty najeżone ostrymi zębami i rzucały się na nas gromadą.
+Korzenie, które zmieniły się już w ręce i nogi, nie mogą wchłaniać pokarmu, a w ich ciałach nie widać miejsca, w którym mogłyby go gromadzić.
+A mimo to te wyschnięte na wiór łodygi zdawały się szukać, skąd wziąć utracone pożywienie.
+Wciąż wpychają coś do pyska, a nigdy nie potrafią się nasycić…
+To chyba naprawdę upiorne stworzenia.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

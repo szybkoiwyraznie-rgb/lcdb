@@ -84,3 +84,9 @@ Wigilia kończy się w tym samym miejscu, ale już bez domu. „Zwykle już przy
 {{model pewnosc=35 pytanie="Czy nowy tunel biegnie śladem dawnego szybu?"
 [[podziemny-korytarz|W spalonym domu]] Sinclair znajduje tunel, którego wcześniej nie było. [[szyb-wentylacyjny|W dzieciństwie]] Kromer pokazała mu w piwnicy szyb, ale wtedy musieli się czołgać. Może obie drogi biegły w podobnym kierunku. Nie wiemy, gdzie kończył się szyb.
 }}
+
+## Na mapie Dzierżącej
+
+{{opracowanie
+W świecie [[dzierzaca-faust|Faust z N Corp.]] na mapie poplamionej krwią i smarem przybywa czerwieni. Dzierżąca wciąż obrysowuje to samo miasteczko. W dłoni trzyma wielki gwóźdź.
+}}

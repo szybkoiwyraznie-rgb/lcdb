@@ -69,3 +69,9 @@ Dante zaznacza, że wynajęcie Fiksera ze Stowarzyszenia kosztuje majątek. O kl
 {{opracowanie
 [[poludniowa-sekcja-5-stowarzyszenia-shi-ishmael|Ishmael]] chce poskarżyć się na nierealne wymagania dyrektorki. Za drzwiami słyszy, jak [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote|Don Quixote]] sama protestuje przeciw rozkazom, które musi przekazywać podwładnym. Ishmael odchodzi bez słowa.
 }}
+
+## Czerwona linia
+
+{{opracowanie
+[[ishmael|Ishmael]] podejrzewa Shi o [[czerwona-linia|zabicie Shrenne]]. Tylko Ryōshū zauważyła obecność zabójców. Dlatego Ishmael wyklucza Sekcje 5 i 6. Nie podaje numeru tej, która przyjęła zlecenie.
+}}

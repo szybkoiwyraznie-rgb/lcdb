@@ -53,3 +53,9 @@ W [[zakres-obowiazkow|autobusie]] za możliwość wyrycia Aspektu ręczy Faust. 
 {{model pewnosc=70 pytanie="Czy propozycja, o której Vergilius mówi „kilka dni temu”, to obietnica Faust z pierwszego dnia w autobusie?"
 W autobusie, zaraz po prezentacji Grzeszników, Aspekt obiecała Dantemu [[faust|Faust]]: „będzie pan mógł wyryć Aspekt. Ręczę za to” ([[zakres-obowiazkow|Zakres obowiązków]]). Vergilius był przy tym, a teraz mówi o tej samej sprawie w pierwszej osobie: „co zaproponowałem”, „pozwolę panu”. Najprościej przyjąć, że to ta sama obietnica, złożona w imieniu firmy, a Vergilius przypisuje ją sobie jako przewodnik. Mógł też jednak złożyć Dantemu osobną propozycję, której opowieść nie pokazała. Jeśli to ta sama rozmowa, od pierwszego dnia w autobusie minęło już „kilka dni”.
 }}
+
+## Warunek Dantego
+
+{{opracowanie
+[[propozycja-pracy|Dante pamięta, że obiecano mu wyrycie Aspektu]]. Pamięta też własną zgodę, tak szybką, jakby nie mógł odmówić. Nie wymienia osoby, która złożyła propozycję.
+}}

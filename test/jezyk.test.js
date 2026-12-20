@@ -38,7 +38,8 @@ export const ZAKAZANE_WZORCE = [
   // Parametry walki z zestawień przeciwników (ADR 0013 p. 3, ADR 0019): z zestawień bierzemy tylko nazwy.
   // „Pociski HP” to nazwa własna Osobliwości K Corp. ze sceny (Vergilius: „Osobliwością K Corp. są pociski HP”) —
   // wolno ją cytować, bo mówi świat, a nie tabela walki. Sam „HP” jako parametr zostaje zakazany.
-  { re: /(?<!Pocisk(?:i|ów|ami|ach|om) )(?<!pocisk(?:i|ów|ami|ach|om) )\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
+  // Archiwum 256: „Podaję ampułkę HP.” to dosłowny komunikat drona, nie liczba punktów.
+  { re: /(?<!Podaję ampułkę )(?<!Pocisk(?:i|ów|ami|ach|om) )(?<!pocisk(?:i|ów|ami|ach|om) )\b(?:HP|SP)\b/, powod: 'zakaz parametrów walki (punkty zdrowia, poczytalność)' },
   { re: /\bslot(?:y|ów|ach|ami)? akcji\b/i, powod: 'zakaz parametrów walki' },
   { re: /\bmoc(?:y)? (?:bazow\w*|monet\w*)\b/i, powod: 'zakaz rachunków walki (moce, monety)' },
   { re: /\bpr(?:ó|o)g(?:i|ów)? oszołomienia\b/i, powod: 'zakaz parametrów walki' },
@@ -188,4 +189,9 @@ test('ZAKAZANE_WZORCE obejmują język procesu powstawania (właściciel 2026-12
       `brama powinna odrzucać język procesu: "${probka}"`,
     );
   }
+});
+
+test('komunikat drona nie jest rachunkiem punktów', () => {
+  assert.deepEqual(znajdzNaruszeniaJezyka('Podaję ampułkę HP.'), []);
+  assert.ok(znajdzNaruszeniaJezyka('Podaję ampułkę HP. Przywraca 20 HP.').length);
 });

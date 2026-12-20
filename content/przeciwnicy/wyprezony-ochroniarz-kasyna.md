@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wyprezony-ochroniarz-kasyna
 tytul: Wyprężony ochroniarz kasyna
+tagi_karty: [Zaułki]
 streszczenie: "Wyprężony ochroniarz kasyna — pierwszy z ochroniarzy, którzy ruszają na Grzeszników po jackpocie. Uderza okrzykami Wykryto intruza!, Ani drgnij! i Zaboli!."
 dzielnice: [dystrykt-10]
 frakcje: [j-corp]

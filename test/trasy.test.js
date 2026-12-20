@@ -195,7 +195,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   ], 'organizacja dotyczy Tożsamości, nie zatrudnienia Grzesznika w autobusie');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
-  assert.deepEqual(ncorp, ['sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Mały Młot i oba Średnie Młoty');
+  assert.deepEqual(ncorp, ['dzierzaca-faust', 'sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Dzierżąca, Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Ryōshū, Heathcliff)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
@@ -221,17 +221,21 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 29, 'dwadzieścia dziewięć Tożsamości z podstawy');
+  assert.equal(standard.length, 33, 'trzydzieści trzy Tożsamości z podstawy');
+  assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
+  assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
   ], 'Shi: dyrektorka i dwie odrębne Tożsamości Sekcji 5');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-liu&przypisanie=Standard').sort(), [
+    'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu',
     'poludniowa-sekcja-6-stowarzyszenia-liu-gregor', 'poludniowa-sekcja-6-stowarzyszenia-liu-meursault',
   ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
   assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
     'agent-porzadkowy-2-poziomu-w-corp-faust', 'agent-porzadkowy-2-poziomu-w-corp-hong-lu',
-  ], 'dwie odrębne Tożsamości o tym samym tytule w W Corp.');
+    'agent-porzadkowy-3-poziomu-w-corp-don-quixote',
+  ], 'trzy odrębne Tożsamości o tym samym tytule w W Corp.');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-dieci&przypisanie=Standard'),
     ['poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang'], 'Yi Sang z Dieci należy do podstawy, nie do wydarzenia');
 
@@ -244,6 +248,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     ['lobotomy-e-g-o-latarnia-don-quixote'], 'Latarnia to Tożsamość z Walpurgisnacht');
   const orientation = slugi('przypisanie=Season 1: Orientation');
   assert.deepEqual(orientation.sort(), [
+    'dzierzaca-faust',
+    'szef-los-mariachis-sinclair',
     'dyrektor-g-corp-outis',
     'maly-mlot-n-corp-heathcliff',
     'ocalala-pracownica-lobotomy-corporation-faust',
@@ -251,10 +257,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'sredni-mlot-n-corp-rodion',
     'zastepca-kierownika-lccb-ishmael',
     'zastepca-kierownika-lccb-rodion',
-  ].sort(), 'Season 1: Orientation — siedem Tożsamości');
+  ].sort(), 'Season 1: Orientation — dziewięć Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
-    ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu'].sort(), 'Season 3: Bon Voyage — dwie Tożsamości');
+    ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu', 'pierwszy-oficer-pequoda-yi-sang'].sort(), 'Season 3: Bon Voyage — trzy Tożsamości');
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]'),
     ['fikser-biura-trzonowiec-yi-sang']);
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [M.O.R.Z.E.]'), ['fikser-stoczni-trzonowiec-sinclair']);
@@ -262,8 +268,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
     ['fikser-biura-trzonowiec-yi-sang']);
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
-  assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence'),
-    ['fikser-warsztatu-rozany-klucz-meursault']);
+  assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence').sort(),
+    ['fikser-warsztatu-rozany-klucz-gregor', 'fikser-warsztatu-rozany-klucz-meursault']);
   assert.deepEqual(slugi('frakcje=r-p-m'), ['pomoc-kuchenna-r-p-m-gregor']);
 
   // Osobne pule sezonowe i wydarzenia uwzględniają spolszczenia nazw (ADR 0039).
@@ -296,15 +302,18 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
-  const sekcje = [...html.matchAll(/<section class="grupa-listy">([\s\S]*?)<\/section>/g)].map((m) => m[1]);
+  const sekcje = [...html.matchAll(/<details class="grupa-listy">([\s\S]*?)<\/details>/g)].map((m) => m[1]);
   assert.equal(sekcje.length, 6, 'Prolog, cztery Canto i Intervallo I, bez Minis I');
-  const naglowki = sekcje.map((s) => s.match(/<h2>([\s\S]*?)<\/h2>/)[1]);
+  const naglowki = sekcje.map((s) => s.match(/<summary>([\s\S]*?)<\/summary>/)[1]);
+  assert.ok(!html.includes('<details class="grupa-listy" open'), 'wszystkie części fabularne są domyślnie zwinięte');
   assert.match(naglowki[0], /Prolog/);
   assert.match(naglowki[1], /Canto I/);
   assert.match(naglowki[2], /Canto II/);
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
   assert.match(naglowki[5], /Canto IV/);
+  assert.doesNotMatch(naglowki[1].match(/<span class="grupa-listy-tytul">([\s\S]*?)<\/span>/)[1], /<a\b/, 'tekst Canto I nie jest linkiem: kliknięcie nagłówka rozwija grupę');
+  assert.match(sekcje[1], /class="grupa-listy-link" href="#\/rozdzial\//, 'osobny link nadal prowadzi do karty rozdziału');
   for (const dron of ['dron-filmujacy-k-corp', 'dron-aresztujacy-k-corp']) {
     assert.equal(sekcje[5].split(`#/przeciwnik/${dron}`).length - 1, 1, `jedna karta dla odmian: ${dron}`);
   }
@@ -330,7 +339,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.deepEqual(strony['tata-bongi'].starcia.map((st) => st.etap), ['5', '9']);
   assert.deepEqual(strony['ostry-tata-bongi'].starcia.map((st) => st.etap), ['9']);
   assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
-  assert.match(anomalieHtml, /<section class="grupa-listy">/, 'Anomalie też grupowane');
+  assert.match(anomalieHtml, /<details class="grupa-listy">/, 'Anomalie też grupowane w zwijane części');
+  assert.ok(!anomalieHtml.includes('<details class="grupa-listy" open'), 'części Anomalii też są domyślnie zwinięte');
   assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
   const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));
   assert.match(latarnia, /W Światach Lustrzanych[\s\S]*#\/tozsamosc\/lobotomy-e-g-o-latarnia-don-quixote/);
@@ -415,8 +425,8 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 12, 'dwanaście podstawowych E.G.O');
-  assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'każde E.G.O ma innego Grzesznika');
+  assert.equal(ega.length, 22, 'dwanaście podstawowych i dziesięć wyłącznych E.G.O');
+  assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
   assert.match(lista, /<h1[^>]*>E\.G\.O/, 'lista E.G.O ma nagłówek');
@@ -432,7 +442,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
 
   // Kolejność z pola `kolejnosc` — kafelek pierwszego E.G.O stoi przed drugim na stronie Grzesznika.
   const podwojne = Object.values(strony).filter((s) => s.typ === 'ego' && s.grzesznik === 'yi-sang');
-  assert.equal(podwojne.length, 1);
+  assert.equal(podwojne.length, 2);
   assert.equal(parsujHash('#/ego/nie-ma-takiego').nazwa, 'encja');
   assert.match(wyrenderujWidok(parsujHash('#/ego/nie-ma-takiego')), /Nie ma takiej karty/);
 });
@@ -449,16 +459,16 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   const slugi = (zapytanie) => [...wyrenderujWidok(parsujHash(`#/ego?${zapytanie}`))
     .matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);
 
-  // Dwanaście E.G.O = dwanaście różnych Grzeszników, więc filtr zawęża do jednej karty.
+  assert.deepEqual(slugi('grzesznik=yi-sang&przypisanie=Season 1: Orientation'), ['plomien-czwartej-zapalki']);
   for (const e of ega) {
-    assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`), [e.slug], `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
+    assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`).sort(), ega.filter((x) => x.grzesznik === e.grzesznik).map((x) => x.slug).sort(), `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
   }
-  assert.equal(slugi('przypisanie=Standard').length, 12, 'wszystkie dwanaście to Standard');
+  assert.equal(slugi('przypisanie=Standard').length, 13, 'podstawowe i Gwóźdź Klątwy to Standard');
   assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 1, 'filtry łączą się w zapytaniu');
 
   // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
   const kolejnosc = [...html.matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(kolejnosc, ega.slice().sort((a, b) => strony[a.grzesznik].numer_grzesznika - strony[b.grzesznik].numer_grzesznika).map((e) => e.slug),
+  assert.deepEqual(kolejnosc, ega.slice().sort((a, b) => strony[a.grzesznik].numer_grzesznika - strony[b.grzesznik].numer_grzesznika || a.kolejnosc - b.kolejnosc).map((e) => e.slug),
     'karty E.G.O w kolejności Grzeszników');
 
   // Tożsamości: ten sam filtr Grzesznika, obok organizacji i przypisania.
@@ -477,4 +487,133 @@ test('Minis I ma osobną Podróż Dantego po Intervallo I', () => {
   assert.match(podroz, /rel="prev">← Intervallo I</);
   assert.match(podroz, /LCB-PDA/);
   assert.match(podroz, /punkt-startu/);
+});
+
+test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybory', () => {
+  zaladuj();
+  const widok = (hash) => wyrenderujWidok(parsujHash(hash));
+  const lista = widok('#/ego');
+  assert.match(lista, /Typ: He/);
+  for (const typ of ['ZAYIN', 'Teth', 'He', 'Waw', 'Aleph']) {
+    assert.ok(lista.includes(`#/ego?typ_ego=${typ}`));
+  }
+  assert.match(widok('#/ego?grzesznik=ryoshu&typ_ego=ZAYIN'), /#\/ego\/soda/);
+  assert.match(widok('#/ego?grzesznik=ishmael&typ_ego=Teth'), /#\/ego\/rozowe-pozadanie/);
+  assert.match(widok('#/ego?grzesznik=sinclair&typ_ego=Teth'), /#\/ego\/nadchodzacy-dzien/);
+  assert.match(widok('#/ego?grzesznik=hong-lu&typ_ego=Teth'), /#\/ego\/soda-hong-lu/);
+  const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
+  assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);
+  assert.doesNotMatch(wybrane, /#\/ego\/z-lotu-wrony/);
+  assert.ok(wybrane.includes('href="#/ego?grzesznik=yi-sang&amp;typ_ego=ZAYIN"'));
+  assert.ok(wybrane.includes('href="#/ego?grzesznik=yi-sang"'));
+  assert.match(widok('#/ego?typ_ego=Aleph'), /Pokaż wszystkie/);
+  assert.match(widok('#/ego/plomien-czwartej-zapalki'), /typ_ego=He">He/);
+  assert.match(widok('#/postac/yi-sang'), /Typ: ZAYIN/);
+});
+
+test('tagi kart: osobno od przypisania i typu, również na starszych kartach', async () => {
+  zaladuj();
+  const { sprawdzPodpisKarty } = await import('../src/lcdb/registry.js');
+  const widok = (hash) => wyrenderujWidok(parsujHash(hash));
+  const liu = 'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu';
+  const { strony } = globalThis.LCDB_DATA;
+  for (const [slug, tag] of [['soda-hong-lu', 'Wellcheers'], ['zal', 'Porzucony Morderca'], ['soda', 'Wellcheers'], ['dozywotni-gulasz', 'Bazylizupa'], ['gwozdz-klatwy', 'Obolały Miś'], ['plomien-czwartej-zapalki', 'Spalona Dziewczynka']]) {
+    assert.deepEqual(strony[slug].tagi_karty, [tag]);
+    assert.ok(widok(`#/ego/${slug}`).includes(tag));
+    assert.doesNotMatch(widok(`#/ego/${slug}`), /tagi_karty=/);
+  }
+  assert.deepEqual(strony[liu].tagi_karty, ['Fikserzy', 'Stowarzyszenie Liu']);
+  for (const lista of ['#/ego', '#/tozsamosci']) {
+    assert.doesNotMatch(widok(lista), /Tag karty:|tagi_karty=/);
+    assert.equal(widok(lista + '?tagi_karty=Fikserzy'), widok(lista));
+  }
+  assert.doesNotMatch(widok('#/tozsamosc/' + liu), /tagi_karty=/);
+  assert.equal(sprawdzPodpisKarty(strony[liu], 'Standard · Fikserzy').length, 1);
+  assert.equal(sprawdzPodpisKarty(strony['dozywotni-gulasz'], 'HE · Inny · Standard').length, 3);
+});
+
+test('cechy przeciwników są danymi kontekstowymi, nie etykietami ani filtrami', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const oczekiwane = {
+    'zbir-rachmistrz': ['Zaułki'], 'bystry-zbir': ['Zaułki'], 'wyglodnialy-zbir': ['Zaułki'], 'herszt-zbirow': ['Zaułki'],
+    'obdarty-weteran': ['Zaułki'], 'zdziwiony-weteran': ['Zaułki'], 'podly-weteran': ['Zaułki'], 'wsciekly-weteran': ['Zaułki'],
+    'pyskaty-weteran': ['Zaułki'], 'ostry-weteran': ['Zaułki'], 'zahartowany-weteran': ['Zaułki'], 'posepny-weteran': ['Zaułki'],
+    'zgorznialy-weteran': ['Zaułki'], 'dyrektor-z-dawnego-g-corp': ['Zaułki'],
+    'wspominany-zrozpaczony-weteran': ['G Corp.'], 'wspominany-zblakany-weteran': ['G Corp.'],
+    'wspominany-skorodowany-weteran': ['G Corp.'], 'wspominany-gnijacy-dyrektor-z-dawnego-g-corp': ['G Corp.'],
+    'tingtangowiec-ktory-chcial-byc-grozny': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'tingtangowiec-nielubiacy-fasoli': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'tingtangowiec-z-wiejskim-akcentem-w-zaulkow': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'szef-gangu-tingtang': ['Syndykat', 'Zaułki', 'Gang Tingtang'],
+    'wyprezony-ochroniarz-kasyna': ['Zaułki'], 'pewny-siebie-ochroniarz-kasyna': ['Zaułki'],
+    'opanowany-ochroniarz-kasyna': ['Zaułki'], 'szef-ochrony-kasyna': ['Zaułki'],
+    'wesoly-mariachi': ['Syndykat', 'Zaułki', 'Los Mariachis'], 'zwawy-mariachi': ['Syndykat', 'Zaułki', 'Los Mariachis'],
+    'rozgrzewajacy-sie-czlonek-tieqiu': ['Syndykat', 'Zaułki', 'Ekipa Tieqiu'],
+    'grozny-czlonek-tieqiu': ['Syndykat', 'Zaułki', 'Ekipa Tieqiu'],
+    'aida': ['Syndykat', 'Zaułki', 'Los Mariachis'],
+  };
+  assert.equal(Object.keys(oczekiwane).length, 31);
+  for (const [slug, tagi] of Object.entries(oczekiwane)) assert.deepEqual(strony[slug].tagi_karty, tagi, slug);
+  const widok = wyrenderujWidok(parsujHash('#/przeciwnik/tingtangowiec-ktory-chcial-byc-grozny'));
+  assert.doesNotMatch(widok, /Tag karty:|tagi_karty=/);
+  const lista = wyrenderujWidok(parsujHash('#/przeciwnicy'));
+  assert.doesNotMatch(lista, /tagi_karty=|Tag karty:/);
+  assert.equal(wyrenderujWidok(parsujHash('#/przeciwnicy?tagi_karty=Syndykat')), lista);
+});
+
+test('cechy drugiej paczki przeciwników pozostają kontekstem, nie filtrem', () => {
+  zaladuj();
+  const { strony } = globalThis.LCDB_DATA;
+  const korporacja = ['K Corp.'];
+  const inquis = ['N Corp.', 'Fanatyk N Corp.'];
+  const sojusz = ['Sojusz Wyzwolenia Techniki'];
+  const rozany = ['Fikserzy', 'Warsztat Różany Klucz'];
+  const ego = ['Sprzęt E.G.O', 'Sojusz Wyzwolenia Techniki'];
+  const oczekiwane = {
+    'spokojny-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'milczacy-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'niewzruszony-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'niezawodny-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'usluzny-inkwizytor-n-corp': inquis,
+    'posluszny-inkwizytor-n-corp': inquis,
+    'oddany-inkwizytor-n-corp': inquis,
+    'inkwizytor-oprawca-n-corp': inquis,
+    'inkwizytor-n-corp-biegly-w-przesluchaniach': inquis,
+    'opetany-obsesja-inkwizytor-n-corp': inquis,
+    'rozradowany-inkwizytor-n-corp': inquis,
+    'guido-wytrwaly': inquis,
+    'inkwizytor-sadysta-n-corp': inquis,
+    'nieustraszony-inkwizytor-n-corp': inquis,
+    'skolowany-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'zagubiony-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'oszolomiony-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'oslupialy-ochroniarz-punktu-kontrolnego-k-corp': korporacja,
+    'dron-filmujacy-k-corp': korporacja,
+    'dron-aresztujacy-k-corp': korporacja,
+    'prymitywny-robot-z-pila-tarczowa': sojusz,
+    'prymitywny-robot-z-kula-burzaca': sojusz,
+    'ukonczony-robot-z-pila-tarczowa': sojusz,
+    'ukonczony-robot-z-kula-burzaca': sojusz,
+    'solidny-robot-zlozony': sojusz,
+    'dumny-fikser-rozany-klucz': rozany,
+    'drzacy-fikser-rozany-klucz': rozany,
+    'szef-warsztatu-rozany-klucz-niko': rozany,
+    'pewny-siebie-fikser-rozany-klucz': rozany,
+    'przerazony-ochroniarz-k-corp': korporacja,
+    'skamienialy-ochroniarz-k-corp': korporacja,
+    'zhakowany-dron-regeneracyjny-k-corp': korporacja,
+    'zaniepokojony-pracownik-k-corp': korporacja,
+    'zastraszony-pracownik-k-corp': korporacja,
+    'lobotomy-e-g-o-chlupot': ego,
+    'lobotomy-e-g-o-czerwony-arkusz': ego,
+    'strachliwy-ochroniarz-k-corp': korporacja,
+    'lobotomy-e-g-o-czerwony-arkusz-marile': ego,
+  };
+  assert.equal(Object.keys(oczekiwane).length, 38);
+  for (const [slug, tagi] of Object.entries(oczekiwane)) assert.deepEqual(strony[slug].tagi_karty, tagi, slug);
+  const lista = wyrenderujWidok(parsujHash('#/przeciwnicy'));
+  assert.equal(wyrenderujWidok(parsujHash('#/przeciwnicy?tagi_karty=K%20Corp.')), lista);
+  const widok = wyrenderujWidok(parsujHash('#/przeciwnik/lobotomy-e-g-o-czerwony-arkusz-marile'));
+  assert.doesNotMatch(widok, /Tag karty:|tagi_karty=/);
 });

@@ -198,3 +198,9 @@ W [[inkwizycja-n-corp|Inkwizycji]] rozkazy wydaje Kromer. Dante nie przypisuje j
 {{opracowanie
 Jeszcze 984.4.24 Dante nie zna głównego zajęcia firmy. Podejrzewa, że niektórzy Grzesznicy wiedzą więcej, ale milczą. Nie opisuje też [[osobliwosc|Osobliwości]] tego Skrzydła.
 }}
+
+## Dzierżąca nad mapą
+
+{{opracowanie
+[[dzierzaca-faust|Faust wśród Fanatyków]] głosi oczyszczenie, ale mówi też, że firma nie zawsze ma rację. Na mapie zaznacza Calw. Wierzy, że Sinclair stanie u jej boku.
+}}

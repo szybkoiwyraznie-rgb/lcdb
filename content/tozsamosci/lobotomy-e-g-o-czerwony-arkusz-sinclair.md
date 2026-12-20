@@ -15,6 +15,11 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
+W [[sprytny-zloczynca|laboratorium K Corp.]] Grzesznicy spotykają ludzi noszących [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Ich lęk potrafi odebrać im swobodę ruchu. W innym świecie Sinclair próbuje rozpoznać chwilę, w której przestaje panować nad sobą.
+}}
+
+
+{{opracowanie
 [[sinclair|Sinclair]] z [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] przy świecach kreśli czerwone znaki na żółtym papierze. Po kilku walkach w pożyczonym [[ego|E.G.O]] z podziemi L Corp. nie potrafi już przestać. Przyklejone talizmany krępują ruchy. Tych, które nosi, sam nie umie oderwać.
 }}
 

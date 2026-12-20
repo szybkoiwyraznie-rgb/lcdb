@@ -40,3 +40,9 @@ Obraz wraca w nazwie ciosu [[aida|Aidy]] z [[los-mariachis|Los Mariachis]]: Impr
 {{model
 Piniata jest dziś zabawą z kręgu kultury meksykańskiej, znaną też w innych krajach Ameryki Łacińskiej; opowieść nie mówi, skąd trafiła do kasyna [[los-mariachis|Los Mariachis]] ani czy ktokolwiek w niej rzeczywiście kończy jako piniata. Dalsze szczegóły obyczaju zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
 }}
+
+## Słowo, którego boi się nowy
+
+{{opracowanie
+W [[szef-los-mariachis-sinclair|świecie szefa Sinclaira]] nie trzeba przynosić figurki. Kiedy nowy proponuje zabawę, z jego głowy tryska krew. Starsi koledzy z rozrzewnieniem wspominają, jak sami przez to przechodzili.
+}}

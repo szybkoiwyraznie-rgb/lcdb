@@ -21,6 +21,12 @@ interpretacje:
     pewnosc_poprzedniego: 85
     poprzednio: |
       Trafia wprost w głowę, choć utrzymuje, że się pomylił. Zaraz potem potrafi dokładnie opisać, jak Grzesznicy traktowali konającego towarzysza. Mógł chcieć zobaczyć ich w działaniu przed złożeniem oferty. Równie dobrze mógł po prostu chcieć, żeby oczyścili mu drogę do lokalu ([[dwie-smazalnie|Dwie smażalnie]]).
+  - data: "2026-12-16 10:00"
+    fragment: "Analiza"
+    zmiana: Samjo potwierdza sprawdzian, a Faust wskazuje również cel badawczy prowokacji.
+    pewnosc_poprzedniego: 90
+    poprzednio: |
+      Po rzucie Samjo szczegółowo opisywał zachowanie Grzeszników. W [[raport-samjo|rozmowie z Dongrangiem]] sam porównuje pierwsze wrażenie z tym, co myśli o nich po wszystkim. Wiemy już, że ich oceniał. Nadal nie powiedział, czy właśnie w tym celu rzucił kamieniem.
 utworzono: 2026-12-12
 ---
 
@@ -112,17 +118,17 @@ Gdy kurza głowa jest już tuż przed nimi, [[gregor|Gregor]] szuka winnego wśr
 }}
 
 {{model pewnosc=90 pytanie="Czy Samjo sprowokował starcie, żeby sprawdzić Grzeszników?"
-Po rzucie Samjo szczegółowo opisywał zachowanie Grzeszników. W [[raport-samjo|rozmowie z Dongrangiem]] sam porównuje pierwsze wrażenie z tym, co myśli o nich po wszystkim. Wiemy już, że ich oceniał. Nadal nie powiedział, czy właśnie w tym celu rzucił kamieniem.
+[[zleceniodawca|Samjo sam przyznaje]], że poprzednie zlecenie miało sprawdzić możliwości Grzeszników. Rzucając kamieniem, odebrał im możliwość ominięcia walki. [[puste-biurka|Faust dostrzega w prowokacji także interes badaczy]]: okazję do zebrania danych o Anomaliach. Samjo nie rozdziela tych dwóch pobudek.
 }}
 
 ## Nawiązania literackie i kulturowe
 
 {{kwerenda
-W buddyzmie mahajana bodhisattwa odkłada własne wyzwolenie, żeby złagodzić cierpienie wszystkich istot — stąd „miłosierne jak sam bodhisattwa” w słowach [[samjo|Samjo]] o [[bodhisattwa-chicken|smażalni]]; więcej o tej idei w [[bodhisattwa|bodhisattwie]]. {{zrodlo tytul="Bodhisattva — Encyclopaedia Britannica" adres="https://www.britannica.com/topic/bodhisattva" data="2026-12-15"}}
+Mańdźuśri nazywa wielkie współczucie początkiem postępowania [[bodhisattwa|bodhisattwy]]. {{zrodlo tytul="84000: Translating the Words of the Buddha — Toh 109, UT22084-049-004-57" adres="https://github.com/84000/data-translation-memory/blob/0c89d8ef4998e2a4cacb7d675a9d5bbba2a22b22/toh109-v4.tmx#L577-L605" data="2026-12-16"}}
 }}
 
-{{model
-W zachwalaniu smażalni z tego współczucia zostaje obietnica, że nikt nie odejdzie głodny. O losie samych kur zaczyna myśleć dopiero Gregor, kiedy widzi je po drugiej stronie ulicy.
+{{opracowanie
+[[samjo|Samjo]] zachwala smak i wielkość porcji w [[bodhisattwa-chicken|Bodhisattwa Chicken]]. Gdy [[gregor|Gregor]] zaczyna mówić o żalu kur, pytanie o [[bodhisattwa|miłosierdzie]] nabiera innego znaczenia.
 }}
 
 {{opracowanie

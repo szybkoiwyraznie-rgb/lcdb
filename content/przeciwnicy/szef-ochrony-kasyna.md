@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: szef-ochrony-kasyna
 tytul: Szef ochrony kasyna
+tagi_karty: [Zaułki]
 streszczenie: "Szef ochrony kasyna — dowódca ochrony sali w Dystrykcie 10, który ostrzega Grzeszników przed drugim poziomem i pałką mierzy w Heathcliffa. Wyzwiska i kontra Nie ma mowy, uderzenia Namierzono intruza, Ostrożne powstrzymanie i Bezwzględne obezwładnienie"
 dzielnice: [dystrykt-10]
 frakcje: [j-corp]

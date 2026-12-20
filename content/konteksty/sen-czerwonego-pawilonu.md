@@ -10,7 +10,7 @@ autor: Cao Xueqin
 rok: "XVIII w. (wydanie drukiem 1791)"
 postacie: [hong-lu, jia-huan]
 tagi: [pierwowzor, grzesznicy]
-zrodla: [https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber, https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/005.md, https://www.gutenberg.org/ebooks/9603]
+zrodla: [https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/002.md, https://en.wikipedia.org/wiki/Dream_of_the_Red_Chamber, https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/005.md, https://www.gutenberg.org/ebooks/9603]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Młodszy brat"
@@ -113,6 +113,16 @@ W [[punkt-zbiorki|lombardzie]] Hong Lu wspomina młodszego brata, który oszukiw
 
 {{model
 W powieści znamy miejsce Jia Huana wśród dzieci jednego ojca. Hong Lu zostawia nam dwa osobne wspomnienia złośliwości: oszustwo przy zabawie i uwagę o zapachu ubrania. Imię rozmówcy podsuwa skojarzenie z młodszym bratem Baoyu, ale nie wystarcza, by z obu opowieści zrobić jedną.
+}}
+
+## Dziecko drogie jak klejnot
+
+{{kwerenda
+W drugim rozdziale gość przy stole opowiada o narodzinach chłopca z rodziny Jia. Noworodek trzymał w ustach przejrzysty, wielobarwny kawałek jadeitu pokryty znakami. Stąd jego imię Baoyu (宝玉), drogocenny kamień. {{zrodlo tytul="Cao Xueqin, 紅樓夢, rozdz. II, tekst chiński" adres="https://github.com/buobao/HLM-txt/blob/47e8ba6c5be32458e7eeb213471d72ef8b277cf2/full/002.md" data="2026-12-16"}}
+}}
+
+{{model
+Przy herbacie [[poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu|Hong Lu z Liu]] mówi, że urodził się z takim okiem i był dzieckiem drogim jak klejnot. W powieści kamień nadaje dziecku imię. Tutaj nefrytową barwę ma samo oko, a głos gospodarza drży właśnie wtedy, gdy opowiada, jak był cenny. Goście nie słyszą drżenia. Widzą za to blask, którego Hong Lu nie umie przewidzieć.
 }}
 
 ## Za bramą złudzeń

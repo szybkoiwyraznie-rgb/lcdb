@@ -1,5 +1,6 @@
 ---
 typ: ego
+typ_ego: ZAYIN
 slug: worek-na-zwloki
 tytul: Worek na Zwłoki
 grzesznik: heathcliff

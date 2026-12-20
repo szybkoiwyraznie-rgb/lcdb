@@ -9,7 +9,7 @@ dzielnica: dystrykt-11
 epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, klient-i-galaz]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried, samjo]
 watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie, kamery-w-gniezdzie]
-pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc]
+pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc, ampulkowy-pomocnik]
 tagi: [miasto, skrzydlo, canto-iii]
 interpretacje:
   - data: "2026-12-12 20:00"
@@ -114,7 +114,7 @@ Ochroniarze z kurami na głowach pojawiają się też [[za-chrupiacym-zapachem|z
 ## Goście dyrektora
 
 {{opracowanie
-Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. Nie znamy jeszcze celu spotkania.
+Po sprawie Baru u Eunbong [[samjo|pracownik laboratorium]] poleca Grzeszników [[dongrang|Dongrangowi]]. W [[umowa-z-k-corp|laboratorium]] dyrektor powierza im odzyskanie pracowni. Do wyboru właśnie tej firmy skłoniła go znajomość z [[numer-seryjny|Yi Sangiem]].
 }}
 
 ## Kamery na ulicy
@@ -126,7 +126,7 @@ Według [[pierwszy-znalazca|Vergiliusa]] K Corp. wcześnie zrozumiała znaczenie
 ## Pracownicy ekscyzji
 
 {{opracowanie
-Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. Nie wiemy, czy taką samą pracę wykonują ludzie, których załoga widzi w Gnieździe.
+Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. W [[chce-zyc|laboratorium]] pracownik ekscyzji drugiej klasy sam powtarza rozkaz przeciw Sojuszowi. Chwilę później pod groźbą ampułki musi zwrócić się przeciw Grzesznikom.
 }}
 
 ## Koszt interwencji
@@ -144,33 +144,69 @@ Według [[vergilius|Vergiliusa]] Skrzydło zwykle wysyła [[siegfried|Siegfrieda
 ## Laboratorium i umowa z Limbus Company
 
 {{opracowanie
-Po etapach 4-4 i 4-5 Grzesznicy trafiają do wysokiego budynku [[laboratorium-k-corp|laboratorium]] działu żywnościowego, gdzie zleceniodawcą jest dyrektor [[dongrang|Dongrang]]. Jego zespół prowadził badania w [[filie-l-corp|filii L Corp.]], aż do zbrojnego ataku terrorystycznego, w którym zginęli jego ludzie ([[zleceniodawca|Zleceniodawca]]; [[puste-biurka|Puste biurka]]; [[filie-l-corp|Filie L Corp.]]).
+[[dongrang|Dongrang]] chce odzyskać pracownię, z której jego zespół korzystał w [[filie-l-corp|filii L Corp.]] W zamian Samjo proponuje [[umowa-z-k-corp|prawo własności do Złotej Gałęzi]]. Hong Lu cieszy się, że przez jakiś czas Grzesznicy nie będą musieli walczyć z ludźmi K Corp.
 }}
 
-{{opracowanie
-[[samjo|Samjo]] zawiera z Limbus Company umowę: odbicie przejętej pracowni w zamian za prawo własności do Złotej Gałęzi, podpisane w obecności świadka z biura kontraktowego 1. stopnia. [[hong-lu|Hong Lu]] liczy na to, że przez jakiś czas Grzesznicy „nie będą musieli walczyć z ludźmi K Corp.” ([[umowa-z-k-corp|Umowa z K Corp.]]; [[zlote-galezie|Złote Gałęzie]]).
-}}
+## Ochrona laboratorium
 
 {{opracowanie
-W [[pracownia-ulepszania-k-corp|pracowni ulepszania]] Dongrang pokazuje, do czego służą pociski HP: „kury bez końca odcina się skrzydła i nogi”, żeby móc „jeść dobre mięso bez końca” ([[ampulki-regeneracyjne|Ampułki regeneracyjne]]; [[pociski-hp|Pociski HP]]).
-}}
-
-## Atak na laboratorium
-
-{{opracowanie
-W etapie 4-10 do [[laboratorium-k-corp|laboratorium]] wtargnęli członkowie [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] — ta sama grupa, która zajęła pracownię działu żywnościowego w filii L Corp. Komunikat nakazuje schronienie pod biurkami i „aktywowanie posiadanych ampułek regeneracyjnych”, obiecując ochronę „w ciągu 18 sekund” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[puste-biurka|Puste biurka]]).
-}}
-
-{{opracowanie
-Ochrona przybywa zbyt późno: jeden z ochroniarzy pada z przebitymi narządami, a mimo ampułek ginie. [[samjo|Samjo]] tłumaczy, że pociski HP przywracają rany „w kilka sekund”, więc ochrona „są nieśmiertelni” — o ile dron podający ampułki nie strací głowy przed „złotą godziną”. [[meursault|Meursault]] uogólnia: „Jeśli w kilka sekund wszystko wraca do normy, każda ocena staje się sprawą drugorzędną.” ([[organizacja-terrorystyczna|Organizacja terrorystyczna]]; [[pociski-hp|Pociski HP]]; [[osobliwosc|Osobliwość]]).
+Kiedy [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]] wdziera się do [[laboratorium-k-corp|laboratorium]], komunikat obiecuje przybycie ochrony w ciągu osiemnastu sekund. Grzesznicy rozpoznają swoich dawnych przeciwników. [[organizacja-terrorystyczna|Samjo tłumaczy]], że nawet przebite narządy mogą się zregenerować w kilka sekund, jeśli ranny nie stracił głowy i otrzyma ampułkę przed upływem złotej godziny, zanim mózg przestanie pracować.
 }}
 
 ## Ampułki rozpadu
 
 {{opracowanie
-W etapie 4-12 „ampułkowy pomocnik” K Corp. odmawia ampułki przy zwykłym złamaniu kości — podaje się ją „tylko przy utracie ponad 1 l krwi”, a ochroniarze sami odcinają sobie kończyny, żeby ją dostać ([[ampulki-rozpadu|Ampułki rozpadu]]).
+[[ampulkowy-pomocnik|Dron]] uznaje Rodion za sprzymierzeńca, a mimo to [[ampulki-rozpadu|odmawia jej ampułki]]. Wymaga utraty ponad litra krwi. Sinclair widzi, jak ochroniarze sami odcinają sobie kończyny, żeby uzyskać pomoc.
 }}
 
 {{opracowanie
-Drony regeneracyjne mają też drugą funkcję: „tym, którzy uciekają z pola walki, wstrzykują ampułkę rozpadu”. Gdy Dante próbuje się odsunąć, czerwony dron strzela w niego, a [[ishmael|Ishmael]] przyjmuje cios i zaczyna się rozpuszczać. [[samjo|Samjo]] przyznaje, że „nie zdążono skonfigurować wyjątków” dla gości, i broni wartości maszyn: „każda z tych maszyn kosztuje tyle, że nie dorównałoby jej nawet dziesięciu pracowników 2. klasy razem wziętych” ([[ampulki-rozpadu|Ampułki rozpadu]]; [[pociski-hp|Pociski HP]]).
+Na próbę odwrotu drony odpowiadają ampułką rozpadu. Samjo przyznaje, że nie uwzględniono wyjątku dla gości. Gdy Dante próbuje się oddalić, [[ishmael|Ishmael]] zasłania go przed pociskiem. W trakcie sporu o karanie dezerterów jej ciało zaczyna się rozpadać.
+}}
+
+## Kto przychodzi z pomocą
+
+{{opracowanie
+Po walce z maszynami [[yi-sang|Yi Sang]] pyta o wsparcie Skrzydła. Dongrang tłumaczy jego brak chęcią ukrycia zamachu w sercu Gniazda. To [[shrenne|Shrenne]] sprowadza [[odzyskanie|Fikserów współpracujących z jej zespołem]].
+}}
+
+## Sala trofeów
+
+{{opracowanie
+[[glos-z-nagrania|Samjo pamięta z sali trofeów]] nazwisko dawnej badaczki, którą firma wyróżniła tak jak Dongranga. Teraz [[ran|Ran]] stoi po stronie Sojuszu. Dyrektor słyszał, że chciała poznać granice techniki K Corp.
+}}
+
+## Przywilej Najlepszego Pracownika
+
+{{opracowanie
+[[czerwona-linia|Dongrang]] wie, do kogo pisała Shrenne po odejściu Ran. Dostęp do osobistych logów koleżanki tłumaczy wyróżnieniem, które otrzymał od firmy. Shrenne nie wiedziała, że może je przeglądać.
+}}
+
+## Nocny deszcz
+
+{{opracowanie
+[[gwiazdozbiory|Ishmael]] zna z przewodnika obyczaj wychodzenia bez parasoli na nocny deszcz w pewnym miesiącu. Bajka o łzach gwiazdozbioru podsuwa jej wyjaśnienie, czemu ludzie chcą zmoknąć.
+}}
+
+## Po przejęciu
+
+{{opracowanie
+W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejętego drona]] stają [[przerazony-ochroniarz-k-corp|Przerażeni]] i [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz]]. Do walki wciągnięci zostają też pracownicy pierwszej klasy, [[zaniepokojony-pracownik-k-corp|Zaniepokojony]] i [[zastraszony-pracownik-k-corp|Zastraszeni]].
+}}
+
+## Badacze, którzy odeszli
+
+{{opracowanie
+[[sprytny-zloczynca|Samjo]] nie znajduje usprawiedliwienia dla łatwości, z jaką napastnicy dotarli do laboratorium. Ma jednak pewność, że porzucenie posady w wielkiej firmie było błędem. Ishmael podaje w wątpliwość samą miarę powodzenia, którą przykłada do życia innych.
+}}
+
+## Wezwanie z zarządu
+
+{{opracowanie
+[[pilne-wezwanie|Alfons]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfons chce mu powiedzieć.
+}}
+
+## Kto ratuje badaczy
+
+{{opracowanie
+[[pierwsza-klasa|Samjo wyjaśnia porządek klas]]. W Gnieździe pierwsza jest najniższa. To ona ratuje ludzi. Pracownicy ekscyzji trzeciej klasy mijają Gregora, bo mają eliminować intruzów i chronić tajne technologie.
 }}

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: dyrektor-z-dawnego-g-corp
 tytul: Dyrektor z dawnego G Corp.
+tagi_karty: [Zaułki]
 streszczenie: Dyrektor z dawnego G Corp., który walczy na drugim piętrze Filii D-02. Wydaje rozkazy i bije zawodzeniem. Pierwszy z dwóch dyrektorów Canto I.
 miejsca: [filie-l-corp]
 frakcje: [rozbici-zolnierze, g-corp]

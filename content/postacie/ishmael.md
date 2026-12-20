@@ -299,6 +299,34 @@ Pierwsza mówi, że z Anomalią jest coś nie tak. Gdy Heathcliff pada, uprzedza
 Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak ciął ich jedną ręką, a drugą robił sobie zdjęcia ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
 }}
 
+{{opracowanie
+[[glos-z-nagrania|Na chwilę robi jej się niedobrze]]. Zapewnia Dantego, że już jej lepiej. Po słowach Samjo pyta, co skłoniło wyróżnioną badaczkę do przyłączenia się do napastników.
+}}
+
+{{opracowanie
+[[czerwona-linia|Podejrzewa Stowarzyszenie Shi]]. W [[gwiazdozbiory|bajce]] odnajduje wyjaśnienie obyczaju z broszury o K Corp. Cieszy się z przewagi liczebnej w [[chce-zyc|korytarzu]], zanim pomocnik zmieni stronę.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|W wyjaśnieniu Faust wychwytuje wzmiankę o Gałęzi]]. To pierwsza wskazówka, gdzie szukać Dongbaek. Na koniec przypomina Samjo, że nie każdy marzy o życiu, które on ceni.
+}}
+
+{{opracowanie
+[[pilne-wezwanie|Na wzmiankę o komputerze]] przywołuje z pamięci hasło, które Dongrang zdradził w filii.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Słucha marzeń Shrenne o świecie bez cierpienia za cenę postępu]]. Na własne oczy widziała, jak ludzie Sojuszu zabijają badaczy.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Zauważa, że Heathcliff nigdy nie mówił o wykształceniu]]. Rozumie, skąd domysł Marile’a, ale odrzuca metody, o których obaj mówią.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Pyta o etykę podkupywania pracowników]]. Ryōshū wypomina jej lata na Wielkim Jeziorze i pyta, czy pływała jako Fikserka. Ishmael nie odpowiada. O własnym życzeniu mówi tylko tyle, że powtarzała je sobie co wieczór.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: guido-wytrwaly
 tytul: Guido Wytrwały
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Olbrzym w masce, który na rozkaz Kromer lustruje Grzeszników i rozpoznaje w Dantem nieczystego, a w Sinclairze „dziecię, o którym mówiła Dzierżąca”. Wbija kołki, wytrzymuje więcej niż oddział i modli się o własne młoty."
 frakcje: [n-corp, nagel-und-hammer]
 postacie: [dante, sinclair, kromer, saude]

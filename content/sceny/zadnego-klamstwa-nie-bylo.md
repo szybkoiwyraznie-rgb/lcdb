@@ -117,6 +117,10 @@ Faust zaprzecza, że firmie można zarzucić kłamstwo. Na dowód mówi o sile, 
 }}
 
 {{opracowanie
+[[propozycja-pracy|W laboratorium K Corp.]] Ishmael opowie, że chodziło o coś, co powtarzała sobie co wieczór przed snem. Faust potwierdzi, że firma mówiła o możliwości spełnienia tego pragnienia. Nadal nie wiadomo, co dla Ishmael znaczyło iść naprzód.
+}}
+
+{{opracowanie
 ### Silnik, który płacze
 
 Uzasadnienie Faust zaczyna się od [[mephistopheles|Mephistophelesa]]. Pyta: „Czyżby pani sądziła, że zbudowałam Mephistophelesa wyłącznie jako środek transportu?”. Charon dodaje: „Mefi zawsze jest głodny. Dlatego płacze”, a zdumiony Dante powtarza: „Autobus jest głodny?”. Faust mówi o silniku, który „spożywa” paliwo, i sama ujmuje to słowo w cudzysłów. Powstaje przy tym „produkt uboczny”, dzięki któremu, jak mówi do Grzeszników, „mogą państwo stać się silniejsi”. Nie mówi ani, czym jest paliwo, ani czym jest ów produkt ([[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).

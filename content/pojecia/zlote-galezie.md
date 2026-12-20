@@ -3,7 +3,7 @@ typ: pojecie
 slug: zlote-galezie
 tytul: Złote Gałęzie
 rodzaj: przedmiot
-postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann, kromer, sinclair]
+postacie: [faust, vergilius, dante, rodion, gregor, ishmael, yuri, hermann, kromer, sinclair, yi-sang, dongbaek, dongrang]
 frakcje: [lobotomy-corporation, g-corp, j-corp, nagel-und-hammer]
 miejsca: [filie-l-corp, podziemia-kasyna, bar-u-eunbong]
 watki: [skarb-u-kresu-piekla, polujacy-na-zlote-galezie]
@@ -187,4 +187,22 @@ Według [[vergilius|Vergiliusa]] Gałęzie odkryto niedawno. Własność nie jes
 
 {{opracowanie
 Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust mówi, że ktoś zdążył już z nią zarezonować. [[inkwizycja-n-corp|Kromer]] obiecuje swoim ludziom kolejne powroty do życia. Gdy [[przybycie-demiana|Demian]] ją powstrzymuje, wzgórza topnieją i znów widać Gałąź.
+}}
+
+## Fotografia i Gałąź
+
+{{opracowanie
+[[numer-seryjny|Dante wyczuwa rezonans]], zanim dostrzeże Dongbaek. [[wypchana-chwila|Krew Yi Sanga]] nie tłumi blasku Gałęzi. W rozbłysku znika napastniczka. Po powrocie do laboratorium Dongrang potwierdza, że Gałąź zabrano.
+}}
+
+## Ślad Dongbaek
+
+{{opracowanie
+[[sprytny-zloczynca|Ishmael]] słyszy o Tłumieniu Gałęzi i zaczyna szukać jej bliżej, niż można by sądzić po zniknięciu Dongbaek. Gregor uważa, że obie są w pobliżu. Tym razem tropem jest zachowanie przeciwników, nie odczucie Dantego.
+}}
+
+## Obietnica firmy
+
+{{opracowanie
+[[propozycja-pracy|Heathcliff porównuje ofertę pracy do bajki o spełnianiu życzeń]]. Faust potwierdza, że spełnienie jest możliwe. Nie mówi, czy ma je przynieść sama Gałąź.
 }}

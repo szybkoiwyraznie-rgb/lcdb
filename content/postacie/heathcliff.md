@@ -264,6 +264,42 @@ Pyta, czy to znowu Zniekształcenie jak w smażalni. Po tym, jak odłamek o mał
 Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie. Gdy Sinclair ostrzega go przed czymś w górze, Heathcliff pada na ziemię ([[niebieskawa-ciecz|Niebieskawa ciecz]]).
 }}
 
+{{opracowanie
+[[gwar-w-drodze|W drodze do filii]] domaga się od Niko wyjaśnień, co złego widzi w automatach. W środku nie czeka, aż Dongrang skończy objaśniać zagrożenie. [[glos-ze-zlomu|Kopniakiem odpycha Gregora]] od maszyny.
+}}
+
+{{opracowanie
+[[najlepszy-pracownik|Wzywa Ran do poddania się]]. Po wybuchu sam jest poharatany, ale najpierw wskazuje [[skad-bierze-sie-czas|Don Quixote]] i dopiero potem mówi Dantemu o swoim bólu.
+}}
+
+{{opracowanie
+[[zdrajca|Kiedy Niko mierzy do grupy]], widzi w tym odruch kogoś, kto boi się najbardziej.
+}}
+
+{{opracowanie
+[[wypchana-chwila|Złości się na bezradność wobec kobiety z Gałęzią]]. W [[chce-zyc|laboratorium]] zarzuca napastnikom, że dotąd wysługiwali się robotami. Słyszy, że własne maszyny już im niepotrzebne.
+}}
+
+{{opracowanie
+[[sprytny-zloczynca|Cofa zarzut braku odwagi]]. Przeciwnik czekał, choć miał czas na ucieczkę. Heathcliff nadal wypomina mu korzystanie z cudzej własności.
+}}
+
+{{opracowanie
+[[chwalebna-przeszlosc|Słysząc o gwiazdkach i serduszkach]], przypomina Meursaultowi, że Dante pozwala pominąć takie znaki. W odpowiedzi słyszy długie wyjaśnienie, czemu lepiej tego nie robić.
+}}
+
+{{opracowanie
+[[pierwsza-klasa|Dwukrotnie pyta, na co Dongrang dostał zgodę]]. Zamiast słuchać o procedurach, chce wreszcie wiedzieć, dokąd idą.
+}}
+
+{{opracowanie
+[[wiek-bez-techniki|Rozumie złość Marile’a]]. Sam miewa ochotę wszystko roztrzaskać, kiedy dopiero po solidnym pobiciu ludzie znajdują dla niego choć trochę współczucia. Marile gotów byłby przyjąć go do Sojuszu bez względu na wykształcenie.
+}}
+
+{{opracowanie
+[[propozycja-pracy|Słyszy w obietnicy firmy echo bajki o życzeniach]]. Nie rozumie, po co Yi Sang wsiadł do autobusu, skoro nie wierzył w spełnienie własnego marzenia.
+}}
+
 ## Relacje
 
 {{opracowanie

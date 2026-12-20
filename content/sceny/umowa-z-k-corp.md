@@ -5,13 +5,13 @@ tytul: Umowa z K Corp.
 epizod: klient-i-galaz
 numer_sceny: "4-8c"
 kolejnosc: 137
-streszczenie: "Samjo proponuje układ: jeśli Grzesznicy odbiją dla K Corp. pracownię przejętą przez terrorystów, K Corp przekaże im prawo własności do Złotej Gałęzi — przy świadku z biura kontraktowego 1. stopnia."
+streszczenie: "Przy biurku zarezerwowanym dla nowego pracownika Samjo przedstawia warunki wymiany. Za odzyskanie pracowni Limbus Company ma dostać prawo własności do Złotej Gałęzi."
 zapis: rozgrywka/zapisy/2026-12-15-235-canto-iv-niezmienny-etapy-4-7-4-9.md
-postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, sinclair, don-quixote, outis, samjo, dongrang]
-miejsca: [laboratorium-k-corp]
+postacie: [dante, dongrang, ishmael, samjo, faust, gregor, sinclair, hong-lu, rodion]
+miejsca: [laboratorium-k-corp, filie-l-corp]
 dzielnice: [dystrykt-11]
-frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, los-mariachis]
-watki: [polujacy-na-zlote-galezie, surowe-kury]
+frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci, limbus-company, lcb, j-corp, los-mariachis]
+watki: [polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie]
 sekcje_analizy: ["Zarezerwowane biurko i umowa → Zarezerwowane biurko i umowa"]
 utworzono: 2026-12-15
@@ -65,9 +65,17 @@ Nie wiem, czy to akurat stosowny sposób na uczczenie umowy… ale nikt specjaln
 ### Zarezerwowane biurko i umowa
 
 {{opracowanie
-Jedno z pustych biurek jest jednak „zarezerwowane” — „czekamy, aż przyjdzie nowy pracownik”. [[ishmael|Ishmael]] łapie trop ogłoszenia o naborze („To jest jakieś ogłoszenie o naborze? Gdzie można je zobaczyć?”), ale [[samjo|Samjo]] przerywa jej niezadowolonym chrząknięciem ([[umowa-z-k-corp|Umowa z K Corp.]]).
+Puste miejsce czeka na nowego pracownika. [[ishmael|Ishmael]] natychmiast pyta o ogłoszenie, choć przed chwilą uciszała Rodion, gdy ta żartowała o zmianie pracy. Wystarczy chrząknięcie Samjo, żeby rozmowa o naborze dobiegła końca.
 }}
 
 {{opracowanie
-Samjo proponuje układ: jeśli Grzesznicy odbiją dla K Corp. przejętą pracownię, K Corp przekaże im „prawo własności do znalezionej przez nas Złotej Gałęzi”. [[faust|Faust]] dopytuje o formę: umowa zawierana od ręki, bez rękojmi za wady, wykonywana przez organ przedstawicielski, z podpisaniem „w obecności świadka z biura kontraktowego 1. stopnia”. Ishmael przypomina porażkę w J Corp., gdy świadek Aida z [[los-mariachis|Los Mariachis]] „w mgnieniu oka zmieniła front” i Gałąź trzeba było wziąć siłą — dlatego najbezpieczniej jest wziąć stowarzyszenie albo biuro kontraktowe jako świadka, „nawet jeśli to kosztuje”. Faust ocenia ten sposób zawarcia umowy jako „zdecydowanie korzystny”, a Faust i Samjo kończą jednym głosem: „Pod warunkiem, że cel zostanie osiągnięty.” [[hong-lu|Hong Lu]] zauważa jeszcze korzyść: przez jakiś czas nie będą musieli walczyć z ludźmi K Corp. Dongrang proponuje na koniec pokazanie „pracowni doświadczalnej” i „rozrywkę z okazji zawarcia umowy” ([[umowa-z-k-corp|Umowa z K Corp.]]; [[ampulki-regeneracyjne|Ampułki regeneracyjne]]).
+[[samjo|Samjo]] proponuje przekazanie prawa własności do znalezionej przez K Corp. [[zlote-galezie|Złotej Gałęzi]] w zamian za odbicie pracowni. Umowę mają zawrzeć od ręki, bez rękojmi za wady. Wykona ją organ przedstawicielski, a przy podpisaniu ma być obecny świadek z biura kontraktowego pierwszego stopnia.
+}}
+
+{{opracowanie
+Dante gubi się w tych zastrzeżeniach. Ishmael pamięta, ile kosztował ich brak wiarygodnego świadka w J Corp. Rodion wygrała, a Aida z [[los-mariachis|Los Mariachis]] zwróciła się przeciw nim. Tym razem Faust i Samjo są zgodni nawet co do tego, kiedy układ okaże się korzystny. Warunek wypowiadają chórem: „Pod warunkiem, że cel zostanie osiągnięty.”
+}}
+
+{{opracowanie
+[[hong-lu|Hong Lu]] widzi korzyść już teraz: chwilę wytchnienia od walk z ochroniarzami, którym bez końca goiły się rany. Dla Dongranga to powód do dumy. Na uczczenie umowy proponuje przejażdżkę windą do [[pracownia-ulepszania-k-corp|pracowni doświadczalnej]], choć Samjo przypomina mu o ograniczonym wstępie.
 }}

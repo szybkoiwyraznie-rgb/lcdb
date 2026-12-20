@@ -276,3 +276,21 @@ Według [[niewygodne-pytania|Vergiliusa]] niemal nikt w Mieście nie wiedział n
 {{opracowanie
 [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclair z Sojuszu]] bez końca kreśli zaklęcia. Jego zachowanie przypomina spełnianie woli Anomalii, z której pochodzi [[ego|E.G.O]]. Nie poznajemy jej imienia.
 }}
+
+## Źródło energii
+
+{{opracowanie
+[[wiek-czlowieka|Dongrang]] zapewnia, że w zajętej filii nie będzie Anomalii. Kiedy zobaczył je po raz pierwszy, najbardziej zdumiało go, że ktoś wpadł na pomysł pozyskiwania energii z ludzkiej podświadomości.
+}}
+
+## Jaja w filii
+
+{{opracowanie
+[[napad|Hong Lu]] pamięta Anomalie w jajach. Nikt nie widział, jak się w nich znalazły. Faust sądzi, że jeśli Sojusz umie przywrócić im tę postać, dysponuje jeszcze dalej idącą techniką.
+}}
+
+## Co można wydobyć z jaja
+
+{{opracowanie
+[[napad|W filii]] Anomalie pozostały w jajach. [[sprytny-zloczynca|Po spotkaniu z badaczami]] Faust przypuszcza, że Sojusz nauczył się wydobywać z nich E.G.O na wzór Lobotomy Corporation. Nikt z załogi nie widział samego wydobycia.
+}}

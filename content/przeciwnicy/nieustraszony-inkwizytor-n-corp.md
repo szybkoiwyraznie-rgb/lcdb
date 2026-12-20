@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: nieustraszony-inkwizytor-n-corp
 tytul: Nieustraszony Inkwizytor N Corp.
+tagi_karty: [N Corp., Fanatyk N Corp.]
 streszczenie: "Najwyższy stopień piechoty Nagel und Hammer: przebija gwoździem, uderza młotem władzy i zbiera oddział, a ciężki sąd nad herezją domyka trzy uderzenia. Nie traci ducha walki, dopóki sojusznicy padają — i właśnie po nich bije mocniej."
 frakcje: [n-corp, nagel-und-hammer]
 postacie: [dante, sinclair, kromer]

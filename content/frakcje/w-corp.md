@@ -4,7 +4,7 @@ slug: w-corp
 tytul: W Corp.
 rodzaj: skrzydlo
 skrot: W Corp.
-postacie: [dante, hong-lu, ryoshu, faust]
+postacie: [dante, hong-lu, ryoshu, faust, don-quixote, marile]
 pojecia: [skrzydla, miasto-i-gniazda, technologia, osobliwosc]
 tagi: [miasto, skrzydlo, pociag-warp]
 interpretacje:
@@ -69,4 +69,10 @@ Trzecia warstwa jest horrorem i Dante zapisuje ją dopiero po rozmowie z Grzeszn
 
 {{opracowanie
 [[agent-porzadkowy-2-poziomu-w-corp-faust|Agent porządkowy 2. poziomu W Corp.]] to także praca Faust. Niepokoi ją, że kilka Osobliwości razem potrafi sprawić, by to, co nieodwracalne, stało się odwracalne. Podróżnemu wystarcza dobry wynik. Faust chciałaby jeszcze zobaczyć wszystkie sekrety Miasta naraz.
+}}
+
+## Pasażerowie, którzy odmawiają
+
+{{opracowanie
+[[wiek-bez-techniki|Marile]] mówi, że nikt z Sojuszu nie jeździ Warpem. Nie zdradza, czego dowiedział się o podróży. W innym świecie [[agent-porzadkowy-3-poziomu-w-corp-don-quixote|Don Quixote]] jeszcze przed przyjazdem pociągu marzy o niezwykłych wygodach pierwszej klasy. Na widok wnętrza wagonu osuwa się na ziemię.
 }}

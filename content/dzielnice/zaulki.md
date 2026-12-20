@@ -94,3 +94,9 @@ Dante porządkuje granicę od drugiej strony: „Chyba wszystkie obszary poza Gn
 {{opracowanie
 [[fikser-biura-hak-hong-lu|Hong Lu z Biura Hak]] zsuwa maskę, żeby lepiej poczuć zapach śmieci, spalin i kurzu. Kojarzą mu się z ludźmi spoza rodzinnego domu. Jego towarzysze od lat chodzą tymi samymi ulicami, ale Meursault nie podziela zachwytu.
 }}
+
+## Moda wśród bogaczy
+
+{{opracowanie
+[[wiek-bez-techniki|Faust pamięta modę na wycieczki do Zaułków]]. Jej zdaniem goście szukali w cudzej biedzie sposobu, by bardziej docenić to, co czekało na nich w domu.
+}}
