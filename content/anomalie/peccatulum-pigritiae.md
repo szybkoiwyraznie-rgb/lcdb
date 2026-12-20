@@ -28,6 +28,8 @@ To dziennik rozważań, nie potwierdzenie, że istota jest biologicznie żywa an
 }}
 
 
+### Dziennik obserwacji
+
 {{opracowanie
 Z dziennika obserwacji:
 }}

@@ -28,6 +28,8 @@ Zestawienie tych głodnych, niesytnych łodyg z [[dozywotni-gulasz|Dożywotnim g
 }}
 
 
+### Dziennik obserwacji
+
 {{opracowanie
 Z dziennika obserwacji:
 }}

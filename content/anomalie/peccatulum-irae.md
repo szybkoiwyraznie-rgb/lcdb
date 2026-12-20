@@ -32,6 +32,8 @@ Dziennik nie wyjaśnia składu czerwonej substancji ani nie dowodzi, że tworzy 
 }}
 
 
+### Dziennik obserwacji
+
 {{opracowanie
 Z dziennika obserwacji:
 }}

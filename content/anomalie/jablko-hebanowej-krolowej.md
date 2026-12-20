@@ -44,6 +44,8 @@ Dzienniki nie ustanawiają związku między tą Anomalią a [[zloty-jablko|Złot
 }}
 
 
+### Dziennik obserwacji
+
 {{opracowanie
 Z raportów po spotkaniu:
 }}
