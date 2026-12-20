@@ -213,10 +213,11 @@ function grupyRozdzialowHtml(elementy) {
   return grupujPoRozdzialach(elementy).map(([slugRozdzialu, lista]) => {
     const r = slugRozdzialu ? dane.strony[slugRozdzialu] : null;
     const tytul = r
-      ? `<a href="${hrefDlaSlug(r.slug, 'rozdzial')}">${r.oznaczenie ? `<span class="rozdzial-oznaczenie">${escapeHtml(r.oznaczenie)}</span> ` : ''}<strong>${escapeHtml(r.tytul)}</strong></a>`
+      ? `${r.oznaczenie ? `<span class="rozdzial-oznaczenie">${escapeHtml(r.oznaczenie)}</span> ` : ''}<strong>${escapeHtml(r.tytul)}</strong>`
       : '<strong>Poza rozdziałami</strong>';
+    const linkRozdzialu = r ? `<a class="grupa-listy-link" href="${hrefDlaSlug(r.slug, 'rozdzial')}">karta rozdziału</a>` : '';
     return `<details class="grupa-listy">
-      <summary><span class="grupa-listy-tytul">${tytul}</span> <span class="meta">(${lista.length})</span></summary>
+      <summary><span class="grupa-listy-tytul">${tytul}</span> <span class="meta">(${lista.length})</span>${linkRozdzialu}</summary>
       ${kartyHtml(lista)}
     </details>`;
   }).join('\n');

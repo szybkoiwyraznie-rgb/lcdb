@@ -312,6 +312,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
   assert.match(naglowki[5], /Canto IV/);
+  assert.doesNotMatch(naglowki[1].match(/<span class="grupa-listy-tytul">([\s\S]*?)<\/span>/)[1], /<a\b/, 'tekst Canto I nie jest linkiem: kliknięcie nagłówka rozwija grupę');
+  assert.match(sekcje[1], /class="grupa-listy-link" href="#\/rozdzial\//, 'osobny link nadal prowadzi do karty rozdziału');
   for (const dron of ['dron-filmujacy-k-corp', 'dron-aresztujacy-k-corp']) {
     assert.equal(sekcje[5].split(`#/przeciwnik/${dron}`).length - 1, 1, `jedna karta dla odmian: ${dron}`);
   }
