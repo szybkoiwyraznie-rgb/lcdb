@@ -3,7 +3,7 @@ typ: anomalia
 slug: jestem-mocarny-naprawde
 tytul: Jestem mocarny! Naprawdę?
 streszczenie: "Jestem mocarny! Naprawdę? — jedna z istot podziemnej fabryki pod kasynem J Corp. Na Linii produkcyjnej 2 staje w parze z Peccatulum Irae, a w Montowni podzespołów wspiera główną istotę fabryki; jej ciosy tną Pracowicie! i alarmują A-LARM!!!, dopytując, czy wzrost siły doszedł do głowy."
-postacie: [dante, meursault, sinclair, faust]
+postacie: [dante, meursault, sinclair, faust, ishmael, heathcliff]
 miejsca: [kopalnia-pod-kasynem-poziom-2]
 frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
@@ -15,6 +15,10 @@ utworzono: 2026-12-05
 
 {{opracowanie
 Jedna z istot, które od poziomu -2 zastępują strażników [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]]: fabryka produkująca wzmocnionych ludzi odzywa się „wesołą piosenką”, a jej istoty dopytują o siłę, którą mają w sobie. Na Linii produkcyjnej 2 staje w parze z [[peccatulum-irae|Peccatulum Irae]], a w Montowni podzespołów wspiera [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+Dziennik obserwacji przy [[silniejszy-serio|Silniejszym? Serio?]] odnosi się także do tej istoty: opisuje stworzenia z kontenera jako zaskakująco silne i przytacza przekonanie Ishmael, że w ich wnętrzu jest człowiek. Odgłosy naprawy są słyszalne, ale urządzenie w środku pozostaje przypuszczeniem; zapis nie dowodzi, że każda istota fabryki ma identyczny mechanizm.
 }}
 
 ## Ciosy

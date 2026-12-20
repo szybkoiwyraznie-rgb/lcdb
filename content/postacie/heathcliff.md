@@ -187,6 +187,10 @@ Gdy zza drzwi sali prywatnej dobiega huk, każe: „Cofaj szybko zegar.” — p
 Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+W rozmowie zapisanej w dzienniku [[silniejszy-serio|Silniejszego? Serio?]] Heathcliff słyszy swoje imię i pyta, skąd rozmówczyni wiedziała, że to on. Zapis nie wyjaśnia, skąd go zna.
+}}
+
 
 ### Canto III
 

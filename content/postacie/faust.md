@@ -202,6 +202,10 @@ Nad kontenerami poziomu -2 milczy jednym „…”, a po piosence czyta z hali p
 }}
 
 {{opracowanie
+Dziennik [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]] przypisuje Faust wniosek, że zwłoki owinięte różowymi wstążkami należały do dawnych pracowników L Corp., rozpoznanych po ubraniach i identyfikatorach. Autor przytacza jej ocenę, lecz nie potwierdza jej innym źródłem.
+}}
+
+{{opracowanie
 Na poziomie -3 odwraca miarę lodu: „Należy przyjąć, że im częstsze anomalie - i w tym sęk - tym lepszy to znak.” — i potwierdza Dantemu, że „jesteśmy blisko Złotej Gałęzi”, choć „odpowiedziała jednak bez entuzjazmu” ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
 }}
 {{opracowanie

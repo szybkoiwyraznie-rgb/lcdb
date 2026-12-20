@@ -1,3 +1,7 @@
+## 2026-12-20 — Istoty z kontenerów
+
+W dzienniku [[silniejszy-serio|Silniejszego? Serio?]] Ishmael opisuje zabawkowate istoty z ludzkim wnętrzem; słyszy też naprawiający je mechanizm, choć jego działanie pozostaje przypuszczeniem. Zapis [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]] pyta o różowe wstążki i zwłoki dawnych pracowników L Corp. [[peccatulum-morositatis|Peccatulum Morositatis]] przywołuje obserwatorowi dawne wspomnienia.
+
 ## 2026-12-20 — Ostatnia fotografia
 
 [[dongrang|Dongrang]] prosi o ostatnią fotografię, którą przynosi [[dongbaek|Dongbaek]], zanim wbije [[zlote-galezie|Gałąź]] w pierś [[yi-sang|Yi Sanga]]. W [[dziura|następnej scenie]] Yi Sang rozpoznaje na zdjęciu uśmiechniętych dawnych członków [[kolo-dziewieciu|Koła Dziewięciu]].
