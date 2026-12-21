@@ -143,3 +143,7 @@ W [[chwalebna-przeszlosc|wiadomości]] Shrenne zestawia utratę ręki, przywiąz
 {{opracowanie
 W [[sala-projekcyjna|sali projekcyjnej]] [[dongrang|Dongrang]] nazywa źródło ampułek regeneracyjnych: kadź pełną łez. Łzy przywracają rzeczom ich pierwotny kształt; dzisiejsze ampułki powstają z łez oczyszczanych raz po raz i działają dopiero po rozcieńczeniu ludzkimi wyobrażeniami. Sama łza, bez interpretacji, cofa człowieka do źródłowej postaci — [[samjo|Samjo]], który wskoczył do kadzi, nie wynurzył się, a ciała nie udało się wyłowić. Dongrang przypuszcza, że stał się w tych łzach czymś na kształt pierwowzoru człowieka; to jego przypuszczenie, nie obserwacja.
 }}
+
+{{opracowanie
+[[pak|W Pąku]] [[dongrang|Dongrang]] chwali się, że rekordowy poziom łez zawdzięcza także ucieczce Anomalii na ulicę Gniazda — eksperymentowi, który sam urządził, i ludziom N Corp., dzięki którym zdobyto świeżą paszę audiowizualną. Łzy popłynęły przez to znacznie obficiej.
+}}

@@ -31,6 +31,10 @@ Dante najpierw czuje duszący zapach kwiatów. Dopiero później widzi [[zlote-g
 [[sala-projekcyjna|W sali projekcyjnej]] czekała na nich w Zasłonie. Mówi Dongrangowi, że łzy zabijają tak samo, jak ratują, i żąda, by Osobliwość na zawsze unicestwić w spalarce pojęć. Zapowiada, że zabije Yi Sanga i Dongranga, a potem przejmie Osobliwość i ją spali.
 }}
 
+{{opracowanie
+[[pak|W Pąku]] rozlicza ją [[dongrang|Dongrang]] z dawnych czasów Koła Dziewięciu: przyznaje, że chciała zakopać odkrytą technikę dla przyszłych ludzi. Rozkwita jako Rozkwitłe E.G.O::Kamelia i upada przebita [[zlote-galezie|Złotą Gałęzią]]. Dongrang nazywa to swoim ostatnim aktem miłosierdzia; umierając, mówi, że zawsze chciała być pąkiem, który zaraz rozkwitnie.
+}}
+
 ## Relacje
 
 {{opracowanie

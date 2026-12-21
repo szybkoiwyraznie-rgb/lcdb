@@ -229,6 +229,10 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 [[sala-projekcyjna|W sali projekcyjnej]] dopowiada do wyjaśnień Dongranga o transie: kto w zamkniętym, cichym miejscu raz po raz słyszy, że jest robakiem, temu w podświadomości zagnieżdża się obraz robaka. Gdy spór Dongranga z Dongbaek wraca, każe obojgu przestać.
 }}
 
+{{opracowanie
+[[pak|W Pąku]] wraca pasza z czasów Koła Dziewięciu: jego „[[lustro-yi-sanga|Lustro]]" miało odbijać każdą możliwość taką, jaka jest, a Young-ji chwalił go za wierne odbicie prawdziwego obrazu. Gdy [[dongbaek|Dongbaek]] umiera przebita Gałęzią, mówi, że jak on śnił o lataniu, tak ona chciała być pąkiem i zapaść się w woń kwiatów.
+}}
+
 ## Relacje
 
 {{opracowanie

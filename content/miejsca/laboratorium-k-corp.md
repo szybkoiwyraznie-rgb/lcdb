@@ -79,6 +79,10 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 [[sala-projekcyjna|W środku]] jest ciemno, a pod sufitem wisi coś, co — jak mówi Dongrang — płacze za zebranych. Stoi tam też kadź pełna łez, źródło ampułek regeneracyjnych. [[samjo|Samjo]] skacze do niej, by bronić techniki, i nie wynurza się. [[dongbaek|Dongbaek]] czekała w sali w Zasłonie i zapowiada, że po zabójstwie Yi Sanga i Dongranga przejmie Osobliwość, by spalić ją w spalarce pojęć.
 }}
 
+{{opracowanie
+[[pak|W Pąku]] sala projekcyjna służy też za ekran: [[dongrang|Dongrang]] odtwarza tam paszę audiowizualną nagraną przez drony w Gnieździe K Corp. i przyznaje, że ucieczka Anomalii była eksperymentem urządzonym dla łez. Tam też [[dongbaek|Dongbaek]] rozkwita i ginie przebita Złotą Gałęzią.
+}}
+
 ## Stanowisko dla Yi Sanga
 
 {{opracowanie
