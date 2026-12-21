@@ -132,7 +132,7 @@ R — wycofanie pytania z indeksu, niekoniecznie potwierdzenie całej przesłank
 | H112 | [yi-sang](../../content/postacie/yi-sang.md) | 30% | Czy „Jabłko jedno spadło” odnosi się do właśnie dopełnionego kontraktu? | II — sprawdzić kolejność deklaracji, utraty wspomnień i kontraktu. |
 | H113 | [yuri](../../content/postacie/yuri.md) | 70% | Czy kontrakt Yuri zawarła z Limbus Company? | III — porównać zachowania i relacje; motyw nie wynika z pojedynczej wypowiedzi. |
 | H114 | [guido-wytrwaly](../../content/przeciwnicy/guido-wytrwaly.md) | 70% | Kogo Guido nazywa Młotem w ostatniej groźbie? | Z — wiedza uczestnika, zamiar Kromer i zlecenie firmy to odrębne pytania. |
-| H115 | [kromer-boss](../../content/przeciwnicy/kromer-boss.md) | 80% | Czy po przemianie Kromer nadal realizuje własny zamiar? | Z — wiedza uczestnika, zamiar Kromer i zlecenie firmy to odrębne pytania. |
+| H115 | [kromer](../../content/postacie/kromer.md) | 80% | Czy po przemianie Kromer nadal realizuje własny zamiar? | Z — wiedza uczestnika, zamiar Kromer i zlecenie firmy to odrębne pytania. |
 | H116 | [nieustraszony-inkwizytor-n-corp](../../content/przeciwnicy/nieustraszony-inkwizytor-n-corp.md) | 40% | Czy „nieustraszony” znaczy tu to samo, co po polsku potocznie? | VI — ocenić, czy analiza nazwy wnosi coś ponad jej brzmienie. |
 | H117 | [pelzajacy-inkwizytor-n-corp](../../content/przeciwnicy/pelzajacy-inkwizytor-n-corp.md) | 35% | Czy Pełzający Inkwizytor był kiedyś człowiekiem? | Z — zestawienie 186 pokazuje sąsiedztwo, nie ciąg przemian. |
 | H118 | [pracy-naprzod-inkwizytor-n-corp](../../content/przeciwnicy/pracy-naprzod-inkwizytor-n-corp.md) | 45% | Czy „Prący naprzód” to stopień, czy epitet? | VI — ocenić, czy analiza nazwy wnosi coś ponad jej brzmienie. |

@@ -32,7 +32,7 @@ Don Quixote spodziewa się, że kamery zainteresują się także nimi. Tymczasem
 ## Obok Byka
 
 {{opracowanie
-Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Znak na maszynach potwierdza, do kogo należą. Nie mówi, gdzie trafiają nagrania. [[niebieskawa-ciecz|Po walce]] Rodion bardziej martwi się tym, do kogo trafi rachunek.
+Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Znak na maszynach potwierdza, do kogo należą. Dziennik przy Byku dodaje, że fotografują Grzeszników; według obserwatora po każdym zdjęciu Anomalia się pobudza, a walka staje się trudniejsza. Nie zna on przyczyny ani mechanizmu. Zapis nie mówi też, gdzie trafiają nagrania. [[niebieskawa-ciecz|Po walce]] Rodion bardziej martwi się tym, do kogo trafi rachunek.
 }}
 
 ## Widownia bez gwiazdy

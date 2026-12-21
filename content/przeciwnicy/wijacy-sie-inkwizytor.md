@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: wijacy-sie-inkwizytor
 tytul: Wijący się Inkwizytor
+tagi_karty: [N Corp., Fanatyk N Corp., Korozja Anomalii]
 streszczenie: "Boss drugiego piętra lochu pod Calw: Inkwizytor bez nóg, z dwoma ramionami i Licznikiem Instynktów, który przełącza go między obroną a agresją. Przy 4+ Instynktach przestaje się bronić."
 frakcje: [n-corp]
 postacie: [dante]
@@ -23,6 +24,10 @@ Wszystkie jego ciosy należą do Żądzy albo Obżarstwa, a nazwy mówią o ciel
 
 {{opracowanie
 Jego zdolność stała, „Wijący się instynkt”, jest najciekawszą mechaniką tego piętra: zachowanie zależy od Licznika Instynktów — „przy 4+ Instynktach używa umiejętności agresywnych, a przy 0 — defensywnych”. Innymi słowy, im dłużej trwa walka, tym bardziej Inkwizytor przestaje się bronić. To odwrotność [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]], który po czwartym trafieniu wpada w Szał i zyskuje wrażliwość — tu agresja nie jest karą za bicie go, tylko etapem ([[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Wspólny z [[wijaca-sie-bestia|Wijącą się Bestią]] dziennik opisuje ramiona przypominające węże oraz małe węże wychodzące spod zbroi. Autorka relacjonuje, że została opleciona i pogryziona, a potem pyta, dlaczego istota, którą uważała za uduszoną, nadal się porusza. To jej obserwacja i wątpliwość, nie dowód nieśmiertelności.
 }}
 
 {{model pewnosc=40 pytanie="Czy Wijący się Inkwizytor jest tym, co zostało z Inkwizytora po Korozji E.G.O?"

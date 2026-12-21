@@ -3,11 +3,11 @@ typ: pojecie
 slug: anomalie
 tytul: Anomalie
 rodzaj: anomalia
-postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex, dante, sinclair, vergilius]
+postacie: [faust, gregor, yuri, yi-sang, hopkins, aya, outis, ishmael, heathcliff, alex, dante, wlasciciel-baru-u-eunbong, kromer, sinclair, vergilius]
 frakcje: [lobotomy-corporation]
 miejsca: [filie-l-corp, spustoszone-ulice-k-corp]
 tagi: [anomalie, l-corp]
-watki: [kamery-w-gniezdzie]
+watki: [kamery-w-gniezdzie, surowe-kury]
 utworzono: 2026-11-28
 interpretacje:
   - data: "2026-12-12 23:59"
@@ -235,10 +235,16 @@ Ishmael zalicza do Peryferii także Wielkie Jezioro. Dante nie zapowiada podró�
 Śmieciokraby są dla Dantego przykładem potworów, które nie są Anomaliami. Nie wymienia natomiast gatunków, o których słyszał w związku z Peryferiami.
 }}
 
+## Zniekształcenia
+
+{{opracowanie
+Na [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]] ciało [[kromer|Kromer]] przybiera postać wzgórza mięsa i kwasu. Nadal woła Sinclaira po imieniu i sięga po monetę. To ona staje naprzeciw Grzeszników: Kromer przechodzi [[znieksztalcenie|Zniekształcenie]], nie staje się inną osobą.
+}}
+
 ## Co zostaje po śmierci
 
 {{opracowanie
-[[hong-lu|Hong Lu]] pyta, czy człowiek po [[znieksztalcenie|Zniekształceniu]] przypomina Anomalię. [[meursault|Meursault]] odpowiada, że różnicę widać po śmierci. Anomalia obraca się w jajo, przemieniony człowiek może umrzeć ostatecznie ([[dozywotni-karnet|Dożywotni karnet]]).
+[[hong-lu|Hong Lu]] pyta, czy człowiek po [[znieksztalcenie|Zniekształceniu]] przypomina Anomalię. [[meursault|Meursault]] odpowiada, że odróżnia je los po śmierci: Anomalia wraca do jaja, a przemieniony człowiek może umrzeć ostatecznie ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
 ## Pusta izolatka

@@ -16,7 +16,8 @@ import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
 /**
  * Fabułocentryczne typy stron świata Limbus Company (ADR 0004): dziesięć pierwotnych,
  * `tozsamosc` — osobna strona każdej Tożsamości Grzesznika (ADR 0023) — oraz `przeciwnik`
- * i `anomalia` — osobna strona każdego przeciwnika z zestawień (ADR 0026).
+ * i `anomalia` — strony bytów nazwanych w zestawieniach, którzy nie mają już własnej strony
+ * postaci; katalog Anomalii obejmuje też Zniekształcenia (ADR 0026).
  * Katalog `content/<dział>` musi zgadzać się z typem (ADR 0003).
  */
 export const TYPY_STRON = [
@@ -26,7 +27,7 @@ export const TYPY_STRON = [
   'przeciwnik', 'anomalia',
 ];
 
-/** Typy kart przeciwników z zestawień (ADR 0026): ludzie i istoty oraz Anomalie. */
+/** Typy kart bytów z zestawień (ADR 0026): przeciwnicy oraz Anomalie, w tym Zniekształcenia. */
 export const TYPY_PRZECIWNIKOW = ['przeciwnik', 'anomalia'];
 
 /** Czy strona to karta przeciwnika albo Anomalii (ADR 0026). */
@@ -900,33 +901,49 @@ export function starciaZZestawien(zapisy, strony = []) {
 }
 
 /**
+ * Wybiera kartę opisującą nazwę z zestawienia. Dedykowana karta `przeciwnik`/`anomalia`
+ * ma pierwszeństwo przed postacią o takim samym tytule; karta postaci jest używana, gdy
+ * zestawienie dotyczy postaci i nie ma odrębnej karty przeciwnika.
+ */
+export function kartaBytuZestawienia(nazwa, strony = []) {
+  return strony.find((s) => czyKartaPrzeciwnika(s) && s.tytul === nazwa)
+    ?? strony.find((s) => s?.typ === 'postac' && s.tytul === nazwa)
+    ?? null;
+}
+
+/**
  * Brama kart przeciwników (ADR 0026):
- * 1. każdy przeciwnik z zestawień ma własną kartę `przeciwnik` albo `anomalia`, której `tytul`
- *    jest jego nazwą w mianowniku;
- * 2. dwie karty przeciwników nie noszą tego samego tytułu;
- * 3. każdy rozdział, w którym przeciwnik walczy według zestawień, ma na jego karcie podsekcję
- *    `### <oznaczenie rozdziału>` w `## Starcia` — karta nadąża za zestawieniami.
+ * 1. każda nazwa z zestawień ma kartę `przeciwnik` albo `anomalia`, a gdy brak takiej karty —
+ *    istniejącą kartę `postac` o tym tytule;
+ * 2. karty przeciwników/anomalii oraz używane karty postaci nie dublują tego samego tytułu;
+ * 3. rozdziały starć mają podsekcję w `## Starcia`, a przy użytej karcie postaci — w `## Podróż`.
  */
 export function sprawdzKartyPrzeciwnikow(starcia, strony = []) {
   const problemy = [];
-  const karty = strony.filter(czyKartaPrzeciwnika);
+  const nazwyStarc = new Set([...(starcia ?? new Map()).keys()]);
+  const kartyPrzeciwnikow = strony.filter(czyKartaPrzeciwnika);
+  const tytulyKartPrzeciwnikow = new Set(kartyPrzeciwnikow.map((s) => s.tytul));
+  const postacieZeStarc = strony.filter((s) => s?.typ === 'postac'
+    && nazwyStarc.has(s.tytul) && !tytulyKartPrzeciwnikow.has(s.tytul));
+  const karty = [...kartyPrzeciwnikow, ...postacieZeStarc];
   const wgTytulu = new Map();
   for (const k of karty) {
-    if (wgTytulu.has(k.tytul)) problemy.push(`${k.slug}: tytuł „${k.tytul}” nosi już karta ${wgTytulu.get(k.tytul).slug} — jeden przeciwnik, jedna karta (ADR 0026)`);
+    if (wgTytulu.has(k.tytul)) problemy.push(`${k.slug}: tytuł „${k.tytul}” nosi już karta ${wgTytulu.get(k.tytul).slug} — jeden byt, jedna karta (ADR 0026)`);
     else wgTytulu.set(k.tytul, k);
   }
   const rozdzialy = new Map(strony.filter((s) => s?.typ === 'rozdzial').map((r) => [r.slug, r]));
   for (const [nazwa, lista] of starcia ?? []) {
     const karta = wgTytulu.get(nazwa);
     if (!karta) {
-      problemy.push(`przeciwnik „${nazwa}” z zestawień nie ma własnej karty — utwórz content/przeciwnicy/<slug>.md albo content/anomalie/<slug>.md z tytułem „${nazwa}” (ADR 0026)`);
+      problemy.push(`przeciwnik „${nazwa}” z zestawień nie ma karty o tym imieniu — jeśli to znana postać, uzupełnij jej „Podróż”; w przeciwnym razie utwórz kartę „${nazwa}” w content/przeciwnicy/ albo content/anomalie/ (ADR 0026)`);
       continue;
     }
-    const starciaSekcja = podzielNaSekcje(karta.body).find((x) => x.tytul === 'Starcia');
-    const podsekcje = starciaSekcja ? [...starciaSekcja.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]) : [];
+    const tytulSekcji = karta.typ === 'postac' ? 'Podróż' : 'Starcia';
+    const sekcjaStarc = podzielNaSekcje(karta.body).find((x) => x.tytul === tytulSekcji);
+    const podsekcje = sekcjaStarc ? [...sekcjaStarc.tresc.matchAll(/^###\s+(.+?)\s*$/gm)].map((m) => m[1]) : [];
     const oznaczenia = [...new Set(lista.map((st) => rozdzialy.get(st.rozdzial)).filter(Boolean).map((r) => r.oznaczenie ?? r.tytul))];
     for (const ozn of oznaczenia) {
-      if (!podsekcje.includes(ozn)) problemy.push(`${karta.slug}: według zestawień przeciwnik walczy w rozdziale „${ozn}”, a w "## Starcia" brak podsekcji "### ${ozn}" (ADR 0026)`);
+      if (!podsekcje.includes(ozn)) problemy.push(`${karta.slug}: według zestawień przeciwnik walczy w rozdziale „${ozn}”, a w "## ${tytulSekcji}" brak podsekcji "### ${ozn}" (ADR 0026)`);
     }
   }
   return problemy;

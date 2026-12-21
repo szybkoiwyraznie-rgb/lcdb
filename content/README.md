@@ -18,8 +18,8 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 | `miejsca/` | `miejsce` | Konkretne miejsca: autobus *Mephistopheles*, ciemny las, stacje, budynki, warsztaty |
 | `konteksty/` | `kontekst` | Pierwowzory literackie, mitologiczne, filozoficzne i religijne (*Boska komedia*, *Eneida*, statek Tezeusza…) — wyłącznie w zakresie motywów już obecnych w poznanych scenach |
 | `tozsamosci/` | `tozsamosc` | Tożsamości Grzeszników zapożyczone z Lustra: opis i słowa dosłownie, nazwy ciosów, bez liczb (pola `grzesznik`, `kolejnosc`, `zapis`, `przypisanie` — ADR 0022, 0023, 0039) |
-| `przeciwnicy/` | `przeciwnik` | Przeciwnicy z pełnych zestawień, jeden na stronę: Opis, Ciosy, Starcia, Nazwa; tytuł równy imieniu z zestawienia, etapy i epizody wylicza build (ADR 0026) |
-| `anomalie/` | `anomalia` | Anomalie, z którymi walczyli Grzesznicy, jedna na stronę, z tym samym szkieletem co przeciwnicy (ADR 0026) |
+| `przeciwnicy/` | `przeciwnik` | Przeciwnicy z pełnych zestawień, którzy nie mają własnej karty postaci: Opis, Ciosy, Starcia, Nazwa; etapy i epizody wylicza build (ADR 0026) |
+| `anomalie/` | `anomalia` | Anomalie i Zniekształcenia, których nie obejmuje istniejąca karta postaci; opisy zachowują rozróżnienie używane w opowieści (ADR 0026) |
 | `pojecia/` | `pojecie` | Zjawiska i pojęcia świata poznane w opowieści: kontrakt z Dantem, cofanie zegara, Lustro, Tożsamości, prawa i tabu Miasta |
 
 Dodatkowo plik **`content/co-nowego.md`** prowadzi zwięzły dziennik nowych odsłon opowieści wyświetlany na stronie głównej i pod trasą `#/co-nowego` (ADR 0014). Strona dziennika pokazuje 5 najnowszych wpisów, a starsze trafiają do części archiwum po 8 wpisów (`#/co-nowego/archiwum/<n>`, ADR 0028). Plik zostaje jeden, najnowszy wpis na górze.

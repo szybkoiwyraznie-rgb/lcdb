@@ -18,7 +18,7 @@ import {
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
   zbudujRejestr, walidujStrone, sprawdzHistorieTozsamosci, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
-  sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika,
+  sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, kartaBytuZestawienia,
   sprawdzPorzadekEpizodow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
   resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
@@ -103,11 +103,14 @@ export function zbudujDane({ root = ROOT } = {}) {
     if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep, suroweStrony));
   }
 
-  // Każdy przeciwnik z zestawień ma własną kartę, a karta nadąża za zestawieniami (ADR 0026).
+  // Każda nazwa z zestawień wskazuje własną kartę lub istniejącą kartę tej samej postaci (ADR 0026).
   const poprawne = suroweStrony.filter((s) => !s.problem);
   problemy.push(...sprawdzKartyEgo(zapisy, poprawne));
   problemy.push(...sprawdzHistorieTozsamosci(zapisy, poprawne));
   const starcia = starciaZZestawien(zapisy, poprawne);
+  const kartyDlaZestawien = new Set([...starcia.keys()]
+    .map((nazwa) => kartaBytuZestawienia(nazwa, poprawne)?.slug)
+    .filter(Boolean));
   problemy.push(...sprawdzKartyPrzeciwnikow(starcia, poprawne));
 
   for (const sc of sceny) {
@@ -195,8 +198,8 @@ export function zbudujDane({ root = ROOT } = {}) {
     delete meta.surowy;
     delete meta.problem;
     meta.hipotezy = hipotezy;
-    if (czyKartaPrzeciwnika(s)) {
-      // Etapy z zestawień: lista na stronie i relacja do epizodów w obie strony (ADR 0010, 0026).
+    if (czyKartaPrzeciwnika(s) || kartyDlaZestawien.has(s.slug)) {
+      // Etapy trafiają na kartę wybraną przez bramę; nie utożsamiamy kart o przypadkowo równym tytule.
       meta.starcia = starcia.get(s.tytul) ?? [];
       meta.epizody = [...new Set(meta.starcia.map((st) => st.epizod).filter(Boolean))];
     }

@@ -287,6 +287,10 @@ W [[podziemny-korytarz|podziemnym korytarzu]] [[sinclair|Sinclair]] porównuje s
 W [[filia-k-02|filii]] [[hong-lu|Hong Lu]] odpowiada Saude za wszystkich. Dante milczy, ale pisze o winie w liczbie mnogiej. Kiedy później [[ostatni-strzal|Saude]] mówi o obietnicy uwolnienia Effiego, Dante próbuje się do niej odezwać. Saude przypomina mu, że nie słyszy jego słów.
 }}
 
+{{opracowanie
+Dziennik wspólny [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]] i [[czworonozna-bestia|Czworonożnej Bestii]] wspomina starcie, w którym Grzesznicy zginęli co do jednego; autorka sądzi, że Kierownik miał wtedy wiele kłopotu, i dziękuje mu za powrót do życia. W innym wspólnym zapisie obserwatorka prosi Dantego, by przy następnej walce ustawił ją z tyłu. Odpowiedź przypomina, że Grzesznik powinien wykonać rozkaz niezależnie od miejsca w szyku; nie wiadomo, kto pisał ani co Dante odpowiedział.
+}}
+
 ### Intervallo I
 
 {{opracowanie

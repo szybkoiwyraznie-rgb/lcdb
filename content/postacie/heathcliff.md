@@ -222,6 +222,10 @@ W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathclif
 W [[ostatni-strzal|uścisku Guida]] Dante przypomina sobie, jak Heathcliff chciał sprawdzić, co mieści się w zegarze. „Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…” Tym razem to Kierownik kończy w myślach żart, który zaczął Heathcliff.
 }}
 
+{{opracowanie
+W rozmowie dołączonej do wspólnego dziennika [[pracy-naprzod-inkwizytor-n-corp|Prącego naprzód Inkwizytora]] i [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytora, w Którym Jest Wszystko]] ktoś zwraca się do Heathcliffa po imieniu, prosząc, by nie wszczynał kłótni i powstrzymał się od przekleństw w obserwacji. Pozostałe kwestie nie mają oznaczonych nadawców; nie przypisuję mu wcześniejszej uwagi o ręce ani skargi na przymus pisania.
+}}
+
 ### Intervallo I
 
 {{opracowanie

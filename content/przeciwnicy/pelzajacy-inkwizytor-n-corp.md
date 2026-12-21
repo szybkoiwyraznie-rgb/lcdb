@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: pelzajacy-inkwizytor-n-corp
 tytul: Pełzający Inkwizytor
+tagi_karty: [N Corp., Fanatyk N Corp., Korozja Anomalii]
 streszczenie: "Inkwizytor na czworakach, który zamiast kazać, drapie i szarżuje. Każde trafienie karmi jego Instynkt, a po czwartym wpada w Szał i przestaje się cofać."
 frakcje: [n-corp]
 postacie: [dante]
@@ -19,6 +20,10 @@ Pełzający Inkwizytor to jedyny stopień [[nagel-und-hammer|Nagel und Hammer]],
 
 {{opracowanie
 Jego mechanika jest prosta i brutalna. „Wzbierająca agresja” daje mu Instynkt za każde trafienie, a po czwartym na koniec tury wchodzi w Szał: zyskuje trzy Wzrosty Mocy Ataku i trzy Wrażliwości, zmienia wzór zachowania i przestaje zbierać Instynkty. Innymi słowy, walka z nim ma tylko dwa stany — dopóki jest cierpliwy, można go bić; gdy wpadnie w Szał, trzeba go zabić, zanim zrobi to samo z drużyną ([[herezja|Herezja]]).
+}}
+
+{{opracowanie
+Wspólny z [[czworonozna-bestia|Czworonożną Bestią]] dziennik opisuje ciało pokryte włóknami przypominającymi sierść i żebrami przebijającymi skórę. Cztery nogi są ludzkie, ale poruszają się jak u zwierzęcia. Obserwatorka pisze, że stworzenia potrafią obrać za cel tego, kto wydaje się najsłabszy, i przypuszcza, że im więcej obrywają, tym są silniejsze. Nie mówi, czym były wcześniej.
 }}
 
 {{model pewnosc=35 pytanie="Czy Pełzający Inkwizytor był kiedyś człowiekiem?"

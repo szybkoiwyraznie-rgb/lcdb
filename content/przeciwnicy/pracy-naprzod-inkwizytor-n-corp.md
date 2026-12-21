@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: pracy-naprzod-inkwizytor-n-corp
 tytul: Prący naprzód Inkwizytor
+tagi_karty: [N Corp., Fanatyk N Corp., Korozja Anomalii]
 streszczenie: "Inkwizytor, który nie czeka na rozkaz: jego ramiona pulsują Instynktami, a im więcej oberwie, tym mocniej bije. Gdy zostanie sam, odrasta w nową skorupę i znów rusza naprzód."
 frakcje: [n-corp]
 postacie: [dante]
@@ -19,6 +20,10 @@ utworzono: 2026-12-11
 
 {{opracowanie
 Jego mechanika to mechanika gniewu, który sam się napędza. „Pulsujące ramiona” dają mu rosnącą siłę i ochronę zależnie od Licznika Instynktów, „Okaleczone ramiona” każą mu tracić Instynkt za każdym trafieniem, a „Odrastająca skorupa” przywraca część zdrowia i jeden Instynkt, jeśli w turze nikt go nie uderzył. Efekt jest paradoksalny: im mocniej go bijesz, tym słabiej się broni, ale wystarczy jedna tura przerwy, żeby wrócił do formy. „Oczy pełne szału” przesądzają resztę — przy czterech i więcej Instynktach wybiera atak, przy trzech lub mniej broni się i czeka.
+}}
+
+{{opracowanie
+Wspólny dziennik z [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytorem, w Którym Jest Wszystko]] opisuje skupiska mięśni na kończynach i ruchome oczy na rękach. Autor przypuszcza, że rozgniecione skupiska nie odrastają; po tej obserwacji pisze, że chwytający i rozszarpujący atak chyba wtedy zniknął. Podkreśla jednak, że pozostałe ataki trwają i istoty nadal są groźne. Nie wyjaśnia, skąd wzięły się te ciała.
 }}
 
 {{model pewnosc=45 pytanie="Czy „Prący naprzód” to stopień, czy epitet?"

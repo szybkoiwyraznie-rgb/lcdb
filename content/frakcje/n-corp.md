@@ -129,6 +129,110 @@ Słowa o oczyszczeniu powracają w historiach [[sredni-mlot-n-corp-don-quixote|D
 Druga fala pod Calw pokazuje, że to nie jedna banda, a hierarchia stopni: na drodze stają [[usluzny-inkwizytor-n-corp|Usłużny]], [[posluszny-inkwizytor-n-corp|Posłuszny]] i [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]], a każdy z nich wchodzi w innej fali: Usłużny otwiera, Posłuszny idzie za nim, Oddany wspiera dopiero trzecią. Nazwy stopni mówią o wierności, nie o sile — stąd [[meursault|Meursault]] nazywa Nagel und Hammer „Skrzydłem, które ponad wszystko ceni doświadczenie” ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Wspólny wpis [[pracy-naprzod-inkwizytor-n-corp|Prącego naprzód Inkwizytora]] i [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytora, w Którym Jest Wszystko]] zaczyna się od pomylenia skupisk na kończynach z gliną, a potem opisuje je jako mięśnie. Oczy na głowie pozostają nieruchome, podczas gdy te na rękach się poruszają; autor sądzi, że mięśnie przejmują władzę nad kończynami. Autor przypuszcza, że rozgniecione skupiska mięśni nie odrastają; po tej obserwacji pisze, że chwytający i rozszarpujący atak chyba wtedy zniknął. Podkreśla jednak, że pozostałe ataki trwają i istoty nadal są groźne. Wymiana po pierwszym wpisie zwraca się do Heathcliffa po imieniu; dziennik nie wyjaśnia pochodzenia tych ciał.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Pisanie to męka, ale rozkazu olać nie mogę.  
+Tylko potem nie miejcie do mnie pretensji. Ładnie ani mądrze pisać nie umiem.  
+Najpierw… te gnoje już z wyglądu są obrzydliwe.  
+Na rękach i nogach mają przylepione jakieś dziwne grudy, jakby glinę… a w tym siedzą jeszcze cholerne gały.  
+Jest tam też coś jak ostrze, nie wiem, czy to sterczy kość, czy ta glina tak stwardniała.  
+Pewnie tym dźgają, kłują i tną, co popadnie, nie?  
+A, właśnie. Mamy u siebie robaczego jegomościa, nie? Wygląda podobnie jak jego ręka.  
+Może jak jego zapytacie, to coś więcej wyciągniecie?  
+→ …Sam już nie wiem, od czego zacząć się wściekać. Nie żebym darzył swoją rękę jakimś uczuciem, ale porównywać ją z tą potworną gliną to chyba lekka przesada?  
+→ Masz problem, to przyjdź i powiedz mi to w twarz.  
+→ Heathcliff, proszę nie wszczynać kłótni. I proszę powstrzymać się od wulgaryzmów i przekleństw w dzienniku obserwacji.  
+→ Robię tę nudną robotę na siłę, a nawet pisać nie mogę po swojemu? To niech to robi kto inny.
+
+**Wpis 2**
+
+Ta białowłosa ciągle coś gada, ale będę pisał, jak mi się podoba. I tak mnie dziś szlag trafił, jak się z tymi gnojami starłem.  
+Te wyłupiaste gały… a, przede wszystkim to nie była glina.  
+Mięśnie… na pewno mięśnie, to coś. Takie samo uczucie jak wtedy, gdy rozrywałem jakieś płotki.  
+Wyglądało na to, że te mięśnie przyczepiają się im do rąk i nóg i rządzą się, jakby to było ich własne ciało. Gały tych typów stoją w miejscu, tylko te oczy na rękach tak latają, mówię wam.  
+Dlatego walka szła trochę ciężko. Ruch trzeba przewidzieć po oczach, a jak ma się je na przedramieniu, to trudno się przyzwyczaić. No, ale co z tego, przyjmie się jeden cios, odda trzy i po sprawie.  
+I jeszcze… te stwory chyba mają uczucia. Przy każdym ciosie mięśnie im drżały. Mrużyły oczy… chyba się wkurzały, nie?  
+W każdym razie niezły z nich groch z kapustą.  
+→ G.z.K. Jaki ma smak? Artystyczny? Rozbudza ciekawość.  
+→ To po prostu powiedzonko, które często krąży po Zaułkach… Znaczy tyle co ‘kompletny bezsens’.  
+→ Wiem. Żart.
+
+**Wpis 3**
+
+Zwykle takie coś, jak się rozwali, to zaraz samo się odbudowuje, ale te kupy mięśni chyba nie.  
+Jak uparcie tłukłem w same ręce, gdzie mięśnie przylepiły się grubą bryłą, to się rozgniotły.  
+No, to nie tak, że po rozwaleniu przestały nimi atakować… ani że nagle przestały być groźne.  
+A, jedna rzecz: ten atak, kiedy wściekły do granic łapie jednego z nas i rozszarpuje, chyba wtedy zniknął.  
+Jak się zastanowić, to przecież dźga i rozrywa tym czymś jak nóż, więc bez tego nie ma jak tego zrobić.
+:::
+}}
+
+
+### Wpisy pod nagłówkiem Kromer
+
+{{opracowanie
+Wpisy Kompendium pod nagłówkiem Kromer są anonimowe. Pierwszy głos mówi, że nigdy z nią nie walczył i nie zna dobrze sposobu walki N Corp.; miecz przy niej widział, a ćwiczenie szermierki tylko przypuszcza. Kolejne wpisy opisują paraliż po gwizdzie i późniejszą deklarację, że autor potrafi stawić jej czoło. Źródło nie wskazuje, czy autorzy lub rozmówcy są tą samą osobą ani jak wspomnienie o mieczu łączy się z innymi scenami.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Nie mam za bardzo ochoty o tym pisać…  
+Ale jeśli muszę… to napiszę.  
+Nigdy nie walczyłem z Kromer i nie wiem dobrze, jak walczy N Corp., ale… chyba ćwiczyła szermierkę. Zawsze nosiła przy sobie miecz.  
+Wygląd… niewiele się zmienił od tamtej pory, tylko trochę urosła…  
+I ten śmiech, od którego kręci się w głowie…  
+Uch, czy mogę na tym skończyć?  
+→ Nic przydatnego.
+:::
+}}
+
+{{dostawa
+:::zapis
+**Wpis 2**
+
+Ta suka jednak zabija naszych Grzeszników!  
+To przeklęte coś wymordowało wszystkich, którzy byli z tyłu…  
+Bez przerwy pogwizdując tym swoim parszywym gwizdem… podeszła i do mnie…  
+Nie mogłem nic zrobić… Wystarczy, że usłyszę ten dźwięk, a całe ciało mi sztywnieje…  
+Musiałem patrzeć, jak inni padają od ostrza Kromer…  
+Chciałem od razu roztrzaskać jej łeb… ale nie mogłem się nawet ruszyć.  
+Co ja mam robić… Kierowniku?
+:::
+}}
+
+{{dostawa
+:::zapis
+**Wpis 3**
+
+Ja…  
+Ja wciąż boję się Kromer.  
+Kiedy widzę jej twarz, czuję, jak drgają mi mięśnie twarzy, a na widok jej miecza krew ścina mi się w żyłach.  
+Ten obłąkany wzrok przypomina mi tragedię z Bożego Narodzenia, a kiedy pomyślę o jej dziwnie uniesionym z jednej strony kąciku ust, wciąż czuję, jak drżą mi źrenice.  
+Ale…  
+Ale teraz już jest dobrze.  
+Teraz, nawet gdy usłyszę ten gwizd, mogę śmiało stawić jej czoło.  
+Bo to, czego ta suka się dopuściła, jest zbyt ohydne, a wobec naszych Grzeszników, którzy zginęli z jej ręki, czuję wstyd.  
+Bardzo się zmieniłem od tamtego czasu.  
+Doświadczyłem już niezliczonych śmierci i niejedną śmierć sam zadałem.  
+Teraz ja też potrafię oszaleć tak samo jak ona.  
+Dlatego na pewno…  
+Ile razy będzie trzeba, wbiję tej suce kołek w pierś.  
+→ Dobre nastawienie, co? Podoba mi się.  
+→ Wysokie morale to dobra rzecz, ale zamiast własnych postanowień lepiej byłoby zapisać wyniki obserwacji.  
+→ Przepraszam… Następnym razem tak zrobię.
+:::
+}}
+
 ## W Calw
 
 {{opracowanie
@@ -154,7 +258,7 @@ Etap 3-16 dokłada do piechoty stopień, którego nazwa mówi o przyjemności, n
 }}
 
 {{opracowanie
-W izolatkach dla skorodowanych załoga spotyka [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]], a na drodze do sanktuarium [[wijacy-sie-inkwizytor|Wijącego się Inkwizytora]]. Na [[bezkresne-wzgorze-trupow|wzgórzu]] czeka [[kromer-boss|Kromer]].
+W izolatkach dla skorodowanych załoga spotyka [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]], a na drodze do sanktuarium [[wijacy-sie-inkwizytor|Wijącego się Inkwizytora]]. Na [[bezkresne-wzgorze-trupow|wzgórzu]] czeka [[kromer|Kromer]].
 }}
 
 {{opracowanie

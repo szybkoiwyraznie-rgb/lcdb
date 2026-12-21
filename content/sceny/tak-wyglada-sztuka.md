@@ -70,3 +70,7 @@ który, nie mogąc znieść takiego wstydu, w końcu…
 
 „…Tak wygląda sztuka”. [[ryoshu|Ryōshū]] mówi to, zanim jeszcze poprosi o nóż. [[ishmael|Ishmael]] czekała na rozwiązanie kłopotu z ochroną. Tymczasem przez chwilę wszyscy, także ochroniarze, patrzą w górę. [[yi-sang|Yi Sang]] zdąży nawet skomentować rozpad żyrandola, zanim szef ochrony krzyknie, żeby uciekać. Dante zapamiętał, jak dokładnie Ryōshū trafiła w mocowanie, mimo że jako Grzesznica straciła część dawnej siły.
 }}
+
+{{opracowanie
+Sztylet nie godzi w nikogo: trafia w mocowanie, a spojrzenia całej sali skupiają się na kołyszącym się żyrandolu. Okrzyk o ucieczce pada dopiero po jego rozpadzie. Ryōshū nie rozstrzyga więc starcia ciosem wymierzonym w ochroniarzy, lecz zmienia to, na co wszyscy patrzą. Narrator nadaje zniszczeniu ton przedstawienia, a słowa Yi Sanga — poetycką puentę; zapis nie rozstrzyga, czy celem było odstraszenie ochrony, czy sam pokaz precyzji.
+}}

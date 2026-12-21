@@ -50,7 +50,7 @@ Co to… właściwie ma znaczyć?
 **Wpis 2**
 
 Wielki kilof zmienił się chyba w coś jak lodowa kosa.
-Jak kosa śmierci z bajek… ogromna i ostra jak brzytwa.
+Jak kosa Śmierci z bajek… ogromna i ostra jak brzytwa.
 Ale używa się jej w sumie tak samo jak kilofa. Wbija się z całej siły z góry na dół.
 Tyle że to, w co się uderza, to nie żyła kruszcu, tylko… nasze głowy, no.
 Z żyły kruszcu wypływają bryłki złota albo srebra, a z nas wypływa czerwony płyn…

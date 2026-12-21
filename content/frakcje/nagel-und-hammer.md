@@ -140,5 +140,5 @@ Na [[droga-do-calw|drodze do Calw]] pojawiają się [[usluzny-inkwizytor-n-corp|
 }}
 
 {{opracowanie
-W drodze do domu Sinclaira załoga napotyka też [[inkwizytor-sadysta-n-corp|Inkwizytora-sadystę]] i [[nieustraszony-inkwizytor-n-corp|Nieustraszonego Inkwizytora N Corp.]]. W filii [[ostatni-strzal|Saude powstrzymuje Guida]], ale nie kończy to pościgu. U kresu drogi Grzesznicy muszą zmierzyć się z [[kromer-boss|samą Dzierżącą]].
+W drodze do domu Sinclaira załoga napotyka też [[inkwizytor-sadysta-n-corp|Inkwizytora-sadystę]] i [[nieustraszony-inkwizytor-n-corp|Nieustraszonego Inkwizytora N Corp.]]. W filii [[ostatni-strzal|Saude powstrzymuje Guida]], ale nie kończy to pościgu. U kresu drogi Grzesznicy muszą zmierzyć się z [[kromer|samą Dzierżącą]].
 }}

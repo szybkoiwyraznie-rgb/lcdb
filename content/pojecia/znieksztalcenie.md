@@ -3,7 +3,7 @@ typ: pojecie
 slug: znieksztalcenie
 tytul: Zniekształcenie
 rodzaj: zjawisko
-postacie: [meursault, faust, wlasciciel-baru-u-eunbong, dante, hong-lu, heathcliff]
+postacie: [meursault, faust, wlasciciel-baru-u-eunbong, kromer, dante, hong-lu, heathcliff]
 frakcje: [limbus-company, lcd]
 miejsca: [bar-u-eunbong]
 watki: [surowe-kury]
@@ -24,7 +24,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Człowiek zmienia się tak dalece, że trudno go jeszcze nazwać człowiekiem. [[meursault|Meursault]] widział to kilkakrotnie. Formy bywają różne. Meursault nie zna przyczyny. [[faust|Faust]] odróżnia wstrząs, od którego zaczyna się przemiana, od osobistego powodu, który zna tylko sam przemieniony. W odróżnieniu od [[anomalie|Anomalii]] przemienieni nie obracają się w jaja i mogą umrzeć bezpowrotnie.
+Człowiek zmienia się tak dalece, że trudno go jeszcze nazwać człowiekiem. [[meursault|Meursault]] widział to kilkakrotnie. Formy bywają różne. Meursault nie zna przyczyny. [[faust|Faust]] odróżnia wstrząs, od którego zaczyna się przemiana, od osobistego powodu, który zna tylko sam przemieniony. Zniekształcony człowiek może umrzeć bezpowrotnie; Anomalia po śmierci wraca do postaci jaja ([[anomalie|Anomalie]]).
 }}
 
 ## Rozpoznanie
@@ -33,6 +33,15 @@ Człowiek zmienia się tak dalece, że trudno go jeszcze nazwać człowiekiem. [
 Według [[faust|Faust]] zjawisko występuje w całym Mieście, choć nigdy go oficjalnie nie ogłoszono. W [[bar-u-eunbong|Barze u Eunbong]] rozpoznaje je po władzy człowieka nad stadem surowych kur. W [[limbus-company|Limbus Company]] doradzają w takich sprawach Fikserzy z [[lcd|LCD]].
 }}
 
+## Przemieniona postać
+
+{{opracowanie
+Na [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]] ciało [[kromer|Kromer]] zmienia się we wzgórze mięsa i kwasu. Nadal mówi do Sinclaira po imieniu, sięga po monetę i roztacza przed nim wizję wspólnego polowania na heretyków. Zmienia się jej ciało, nie ona sama: Kromer przechodzi Zniekształcenie.
+}}
+
+{{opracowanie
+Faust rozpoznaje obiekt z koszem jako Zniekształcenie. W [[bar-u-eunbong|Barze u Eunbong]] Zniekształceniu podlega także właściciel, który dowodzi stadem, lecz opowieść nie nazywa go Tatą Bongim. Relacja o [[ostry-tata-bongi|Ostrym Tacie Bongim]] przypuszcza, że wcześniej rozpoznany obiekt stał się silniejszy; więcej dymu i zmiana wyglądu nie wyjaśniają przyczyny.
+}}
 ## Mur wokół serca
 
 {{opracowanie

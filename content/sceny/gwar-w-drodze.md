@@ -45,7 +45,7 @@ Odpowiedziałem więc cicho: “Wiem”.
 ### Gwar w drodze
 
 {{opracowanie
-Rodion odtwarza nawet sposób, w jaki oznajmiła, że stawia wszystko. Gregor ma dość tej opowieści. [[niko|Niko]] za to zna kasyna J Corp. i wyżej ceni poker z kiwaniem głową niż automaty. Wystarczy, że wspomni o tajemnicy, a [[heathcliff|Heathcliff]] już chce znać szczegóły.
+Rodion opowiada własne wspomnienie i odtwarza sposób, w jaki sama wypowiedziała „Va~ banque”. Gregor ma dość tej opowieści; [[niko|Niko]] komentuje automaty w kasynach J Corp., a [[heathcliff|Heathcliff]] chce poznać szczegóły. Gwar splata więc wspomnienie z bieżącą rozmową załogi.
 }}
 
 {{opracowanie
