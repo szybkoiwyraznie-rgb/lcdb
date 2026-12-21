@@ -37,7 +37,7 @@ Mężczyzna z grupy Hermann. Do Hong Lu mówi: „Wiesz, że twoje ubranie śmie
 ### Canto I
 
 {{opracowanie
-Stoi przy Hermann, gdy ta zabiera Grzesznikom Złotą Gałąź. Zna Hong Lu „z dawna” — ten mówi do niego: „…Dawno się nie widzieliśmy, bracie.”. Wspomina „rodzinę”, która nie powinna widzieć Hong Lu w tym stanie. Odchodzi razem z grupą, gdy klaszcze dwa razy.
+[[prezent-dla-syna|Stoi przy Hermann, gdy ta zabiera Grzesznikom Złotą Gałąź]]. Zna Hong Lu „z dawna” — ten mówi do niego: „…Dawno się nie widzieliśmy, bracie.”. Wspomina „rodzinę”, która nie powinna widzieć Hong Lu w tym stanie. Odchodzi razem z grupą, gdy klaszcze dwa razy.
 }}
 
 {{model pewnosc=55 pytanie="Czy dwa klaśnięcia Jia Huana przenoszą jego grupę w inne miejsce?"

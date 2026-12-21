@@ -1,3 +1,7 @@
+## 2026-12-21 — Układ Kromer i głos z lodu
+
+[[kromer|Kromer]] nazywa wprost niechęć młodego Sinclaira do protezy: „ten zabieg z protezą… tak naprawdę ci się nie podoba, co?”. Proponuje pomoc, dokładając warunek, którego treści jeszcze nie zdradza — dwunastoletni Sinclair zgadza się, nie pytając ([[klasa|Klasa]]). Głos [[bezlitosna-poborczyni-podatkow|Bezlitosnej poborczyni podatków]] wraca jeszcze z lodu [[lodowy-zamek|lodowego zamku]]: „Tak więc podatku zostaje do wyplucia czterysta tysięcy ahn”. W drodze do filii [[niko|Niko]] wdaje się w rozmowę o kasynach ([[gwar-w-drodze|Gwar w drodze]]), a [[gubo|Gubo]] i [[jia-huan|Jia Huan]] stoją przy Hermann, gdy zabiera Grzesznikom Złotą Gałąź ([[prezent-dla-syna|Prezent dla syna]]).
+
 ## 2026-12-20 — Dziennik Spiżowego Byka i drony K Corp.
 
 Dziennik przy [[spizowy-byk-lzawiacy|Spiżowym Byku]] opisuje sinawą rdzę na blachach, wzory jak po rozżarzeniu i wnętrze przypominające człowieka; stop miedzi i cynku oraz ludzka postać pozostają przypuszczeniami obserwatora. Według niego drony K Corp. fotografują Grzeszników, a po każdym zdjęciu Byk się pobudza i walka staje się trudniejsza. Autor nie zna przyczyny ani mechanizmu, prosi więc o zniszczenie dronów; po rozkazie zniszczenia głowy nie widzi już w starciu postaci z wnętrza. Nie wyjaśnia, czym ona jest ani co się z nią stało. Końcowe uwagi o długim cierpieniu, braku otrząśnięcia się i tym, że Faust „się tym zajmie”, nie mają przypisanych głosów ani wskazanego adresata. Pod nagłówkiem Drona filmującego K Corp. źródło nie zawiera osobnego dziennika.

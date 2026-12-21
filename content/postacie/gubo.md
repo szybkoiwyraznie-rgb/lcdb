@@ -34,7 +34,7 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 ### Canto I
 
 {{opracowanie
-Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
+[[prezent-dla-syna|Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź]]: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
 }}
 
 {{model pewnosc=60 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"

@@ -119,6 +119,10 @@ Gdy Inkwizytorzy powtarzają, że chcą być narzędziem w jej ręku, [[sinclair
 }}
 
 {{opracowanie
+Układ z młodym Sinclairem zaczyna się od nazwania tego, czego sam nie umie wypowiedzieć. Kromer mówi wprost: „ten zabieg z protezą… tak naprawdę ci się nie podoba, co?”, a potem dokłada drugie zdanie: „Ale jak powiesz rodzicom prawdę, zrobi im się przykro”. Proponuje pomoc — „Może ci pomogę? Żebyś mógł żyć wolny i nie musiał brać tego świństwa” — i stawia warunek: „Tak jak ja spełnie twoją prośbę, tak ty będziesz musiał spełnić moją”. Nie mówi, czego chce w zamian, a Sinclair, mając dwanaście–trzynaście lat, zgadza się, nie pytając ([[klasa|Klasa]]).
+}}
+
+{{opracowanie
 Dzieciństwo Kromer wreszcie ma scenę. To ona prowadzi Sinclaira przez piwnicę — „Długo czołgaliśmy się szybem, aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury” — i to ona pierwsza wyczuwa, że coś jest przed nimi: „Też to czujesz? Tam przed nami coś jest…!”. Sinclair chce zawrócić, ona nie. Kiedy on się cofa, ona zostaje i patrzy „upojona, jak ktoś, kto w zachwicie stanął przed czymś wielkim, czymś na całe życie” ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
 }}
 
