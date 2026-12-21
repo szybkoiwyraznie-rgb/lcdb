@@ -1,3 +1,7 @@
+## 2026-12-20 — Nogi z lodu i różowe wstążki
+
+Wspólny dziennik [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]] i [[wybudzony-sasiad|Wybudzonego sąsiada]] łączy lód, lodową kosę i dolną połowę podobną do kurzych nóg; przy ciosie Sinclaira dopisek stwierdza, że Kierownik go przywrócił. W zapisie źródłowym [[lodowa-golen|Lodowa Goleń]] Rodion ma przypisanie do Baba Jagi, tak jak [[rozowe-pozadanie|Różowe Pożądanie]] Ishmael do Różowych Trzewików. Oznaczenia wskazują bezpośrednie źródła katalogowe, lecz dzienniki nie opowiadają o pozyskaniu E.G.O ani nie wskazują jednego wariantu jako jedynego. Zapis pod nagłówkiem [[stuk-puk-tancz|Stuk-puk? Tańcz!]] opisuje różowe buty i żywe wstążki, ale jego podpis wskazuje inną Anomalię; dwa kolejne wpisy nazywają pychę toczącym się kołem i żądzę mięsną bryłą z okiem.
+
 ## 2026-12-20 — Istoty z kontenerów
 
 W dzienniku [[silniejszy-serio|Silniejszego? Serio?]] Ishmael opisuje zabawkowate istoty z ludzkim wnętrzem; słyszy też naprawiający je mechanizm, choć jego działanie pozostaje przypuszczeniem. Zapis [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]] pyta o różowe wstążki i zwłoki dawnych pracowników L Corp. [[peccatulum-morositatis|Peccatulum Morositatis]] przywołuje obserwatorowi dawne wspomnienia.

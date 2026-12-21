@@ -29,6 +29,12 @@ Z kontenerów wychyla się istota podpisana Chcesz w łeb? Boleśnie?, śpiewaj�
 Dziennik obserwacji przy [[silniejszy-serio|Silniejszym? Serio?]] odnosi się także do tej Anomalii: opisuje istoty wychodzące z kontenera, ich powroty po naprawie i wzrost siły. Nie stwierdza jednak wprost, czy któraś z istot z kontenera jest właśnie tą, która czeka w Montowni.
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Źródło 5 umieszcza trzy obserwacje pod nagłówkiem [[stuk-puk-tancz|Stuk-puk? Tańcz!]], lecz wewnętrzny wiersz identyfikacyjny nazywa Chcesz oberwać? Boleśnie?. Zachowuję oba oznaczenia bez utożsamiania Anomalii i nie dopowiadam, czy opis dotyczy istoty z Montowni.
+}}
+
 ## Ciosy
 
 {{opracowanie

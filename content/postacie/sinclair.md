@@ -194,6 +194,9 @@ Na poziomie -2 kopalni jego przeczucia się sprawdzają: „Mam złe przeczucia�
 Na poziomie -3 jego czucie mierzy pogodę: „Robi się coraz zimniej.”, „Czemu jest tu coraz więcej lodu…?” — a odpowiedź Fausta każe widzieć w częstszych anomaliach dobry znak ([[coraz-zimniej|Coraz zimniej]]; [[kopalnia-pod-kasynem-poziom-3|Kopalnia pod kasynem]]).
 }}
 
+{{opracowanie
+Dziennik [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]] opisuje cios lodową kosą, który rozbija mu głowę, i kończy się dopiskiem, że Kierownik później go przywrócił. Zapis potwierdza wynik, ale nie dopowiada, co Sinclair wtedy przeżywał. W końcowym dopisku dziennika [[stuk-puk-tancz|Stuk-puk? Tańcz!]] Hong Lu zwraca się do niego po imieniu po tym, jak wstążka oplotła Hong Lu; nie ma tam opisu reakcji Sinclaira.
+}}
 
 {{opracowanie
 W [[wnetrze-lodowego-zamku|lodowym zamku]] urywa zdanie o czole. Nie wymienia imienia. Gdy wspomina [[klasa|szkołę]], opisuje czerwony błysk na czole [[demian-uczen|Demiana]]. W obu wypadkach podejrzewa, że coś mu się przywidziało ([[znak|Znak]]).

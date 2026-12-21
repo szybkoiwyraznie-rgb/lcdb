@@ -19,6 +19,10 @@ utworzono: 2026-12-18
 [[ishmael|Ishmael]] zaczyna od słowa „Zanim”, jakby zostało jej niewiele czasu. Po wygranym starciu zaciskają się Różowe wstążki. W Erozji słychać już śmiech i dwa krótkie życzenia: owinąć i posiąść.
 }}
 
+{{opracowanie
+Archiwalny nagłówek tego E.G.O wskazuje Różowe Trzewiki, a wspólny dziennik [[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]] obejmuje obie odmiany. To bezpośrednie przypisanie katalogowe do tej rodziny, ale nie wskazanie konkretnej odmiany ani scena pozyskania E.G.O.
+}}
+
 ### Różowe Trzewiki
 
 {{model pewnosc=55 pytanie="Kto kogo trzyma na wstążce?"

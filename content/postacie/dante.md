@@ -209,6 +209,10 @@ Na poziomie -2 zegar przyjmuje wnioski Fausta i każe stąd wychodzić: „Dobra
 Na poziomie -3 dopowiada wniosek za [[faust|Faust]]: „…To znaczy, że jesteśmy blisko Złotej Gałęzi… tak?” — i myśli, że odpowiedź była „całkiem wzorowa”; Faust potwierdza bez entuzjazmu, a zegar „może tylko w moich uszach” to słyszy ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
 }}
 
+{{opracowanie
+Wspólny dziennik [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]] i [[wybudzony-sasiad|Wybudzonego sąsiada]] odnotowuje, że po rozbiciu głowy Sinclaira Kierownik go przywrócił. To potwierdza skutek, nie opisuje sposobu ani reakcji Dantego.
+}}
+
 
 ### Canto III
 
