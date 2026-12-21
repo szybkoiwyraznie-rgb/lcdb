@@ -3,6 +3,7 @@ typ: anomalia
 slug: opetane-rozowe-trzewiki
 tytul: Opętane Różowe Trzewiki
 streszczenie: "Opętane Różowe Trzewiki — Anomalia podziemnej fabryki, siostra Czarujących Różowych Trzewików, która na dalszych sektorach piętra 2 kopalni pod kasynem J Corp. tańczy u boku istot fabryki. Jej ciosy niosą pragnienia: Stłamszony gest, Zaciskające się pragnienia i Różany taniec, a każda głęboka rana rozkwita w Desirous zdolnościami Chwiejne pragnienia i Pętające pragnienia."
+postacie: [faust]
 miejsca: [kopalnia-pod-kasynem-poziom-2]
 frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
@@ -31,6 +32,10 @@ utworzono: 2026-12-06
 
 {{opracowanie
 Druga z Różowych Trzewików — istot, które od sektora 6 dołączają do istot fabryki na piętrze 2 [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]]: stają w parach z [[silniejszy-serio|Silniejszy? Serio?]] i [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], a na końcu piętra same przejmują pole. Obok [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]] — Czarujące uwodzą, Opętane mówią wprost, że w trzewikach tańczy ktoś obcy: opętanie ([[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+Dziennik obserwacji przy [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewikach]] odnosi się także do tej odmiany. Autor pyta, czy różowe wstążki poruszają zwłokami, które Faust rozpoznaje jako należące do dawnych pracowników L Corp., i czy człowiek owinięty nimi po śmierci stanie się podobny. Zapis nie rozstrzyga, czy obie odmiany działają identycznie.
 }}
 
 ## Ciosy

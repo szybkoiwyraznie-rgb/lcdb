@@ -46,9 +46,9 @@ Z kilkoma niewygodnymi pytaniami w zanadrzu wróciliśmy do autobusu.
 ### Koniec pętli
 
 {{opracowanie
-Dronów już nie widać. Został [[spizowy-byk-lzawiacy|Spiżowy Byk]]. Kiedy [[faust|Faust]] mówi, że udało się go szczęśliwie poskromić, [[dante|Dante]] tylko kiwa głową. W myślach dopowiada to, co nie zmieściło się w jednym słowie. Zanim mogli wrócić, Grzesznicy raz po raz ginęli, a on [[cofanie-zegara|sprowadzał ich z powrotem]].
+Dronów już nie widać. Został [[spizowy-byk-lzawiacy|Spiżowy Byk]]. [[faust|Faust]] ogłasza, że Anomalia została szczęśliwie poskromiona; [[dante|Dante]] nie podważa wyniku, tylko kiwa głową. Jego myśl o kolejnych śmierciach i [[cofanie-zegara|przywracaniu Grzeszników]] nie unieważnia zwycięstwa, ale odbiera słowu „szczęśliwie” pozór pełnego obrazu. Meldunek kończy starcie, nie opisuje kosztu, który Dante pamięta.
 }}
 
 {{opracowanie
-Jeszcze [[znany-bol|przed walką]] Outis pytała, czy warto narażać się na ten ból. Teraz Dante wie już, ile go kosztowała decyzja. O ludziach, którym pobiegli na pomoc, nie mówi ani słowa.
+Jeszcze [[znany-bol|przed walką]] Outis pytała, czy warto narażać się na ból. Teraz Dante wie, ile kosztowała go ta decyzja. Zapis nie dopowiada jednak, jaki los spotkał ludzi, o których Sinclair pytał przed walką. Powrót do autobusu zamyka wyprawę, lecz niewygodne pytania zostają z Kierownikiem.
 }}

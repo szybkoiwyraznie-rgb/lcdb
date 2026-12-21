@@ -811,7 +811,7 @@ test('chip Tożsamości dopowiada imię Grzesznika — trzy „LCB Grzesznik” 
   }
 });
 
-test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy przeciwnik z zestawień ma kartę” (ADR 0026)', async () => {
+test('Przeciwnicy oraz Anomalie i Zniekształcenia: osobne typy, szkielet strony i brama kart (ADR 0026)', async () => {
   const {
     sprawdzSzkieletPrzeciwnika, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, TYPY_STRON,
   } = await import('../src/lcdb/registry.js');
@@ -824,6 +824,7 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
   const rozdzialy = [
     { typ: 'rozdzial', slug: 'prolog', numer: 1, oznaczenie: 'Prolog' },
     { typ: 'rozdzial', slug: 'canto-i', numer: 2, oznaczenie: 'Canto I' },
+    { typ: 'rozdzial', slug: 'canto-iii', numer: 4, oznaczenie: 'Canto III' },
   ];
   const bySlug = new Map(rozdzialy.map((r) => [r.slug, r]));
 
@@ -883,9 +884,27 @@ test('przeciwnicy i Anomalie: osobne typy, szkielet strony i brama „każdy prz
     { typ: 'anomalia', slug: 'ostry-2', tytul: 'Ostry', body: '## Opis\n\n## Starcia\n' },
   ];
   const p = sprawdzKartyPrzeciwnikow(starcia, karty).join('\n');
-  assert.match(p, /przeciwnik „Nowy” z zestawień nie ma własnej karty/);
+  assert.match(p, /przeciwnik „Nowy” z zestawień nie ma karty o tym imieniu/);
   assert.match(p, /ostry-2: tytuł „Ostry” nosi już karta ostry/);
   assert.match(p, /ostry: według zestawień przeciwnik walczy w rozdziale „Canto I”, a w "## Starcia" brak podsekcji "### Canto I"/);
+
+  const postacOstry = { typ: 'postac', slug: 'ostry-z-opowiesci', tytul: 'Ostry', body: '## Podróż\n\n### Canto I\n' };
+  const przeciwnikOstry = { typ: 'przeciwnik', slug: 'ostry-z-zestawien', tytul: 'Ostry', body: '## Opis\n\n## Starcia\n\n### Canto I\n' };
+  assert.deepEqual(
+    sprawdzKartyPrzeciwnikow(new Map([['Ostry', [{ rozdzial: 'canto-i' }]]]), [...rozdzialy, postacOstry, przeciwnikOstry]),
+    [],
+    'tytuł wspólny dla postaci i odrębnej karty przeciwnika nie utożsamia bytów ani nie duplikuje starcia',
+  );
+
+  // Znana postać nie dostaje duplikatu tylko dlatego, że występuje w zestawieniu walk.
+  const kartaKromer = { typ: 'postac', slug: 'kromer', tytul: 'Kromer', body: '## Portret\n\n## Podróż\n\n### Canto III\n' };
+  const starciaKromer = new Map([['Kromer', [{ rozdzial: 'canto-iii' }]]]);
+  assert.deepEqual(sprawdzKartyPrzeciwnikow(starciaKromer, [...rozdzialy, kartaKromer]), [], 'Podróż istniejącej postaci wystarcza dla jej starcia');
+  const brakPodrozyKromer = sprawdzKartyPrzeciwnikow(starciaKromer, [
+    ...rozdzialy,
+    { ...kartaKromer, body: '## Portret\n\n## Podróż\n\n### Canto I\n' },
+  ]).join('\n');
+  assert.match(brakPodrozyKromer, /kromer: według zestawień przeciwnik walczy w rozdziale „Canto III”, a w "## Podróż" brak podsekcji "### Canto III"/);
 });
 
 test('brama zagnieżdżonych warstw łapie blok otwarty w środku innego bloku (ADR 0005)', () => {

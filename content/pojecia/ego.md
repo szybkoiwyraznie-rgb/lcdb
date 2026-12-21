@@ -151,6 +151,10 @@ Według tych samych objaśnień E.G.O czerpie z grzechów nazwanych z imienia. D
 }}
 
 {{opracowanie
+Archiwalne nagłówki wyposażenia przypisują Rodion [[lodowa-golen|Lodową Goleń]] do Baba Jagi, a Ishmael [[rozowe-pozadanie|Różowe Pożądanie]] do Różowych Trzewików. Dzienniki źródła 5 łączą wpisy Baba Jagi z Zamarzającym niewolnikiem i Wybudzonym sąsiadem oraz ich nazwami wariantów; dziennik źródła 4 jest wspólny dla Czarujących i Opętanych Różowych Trzewików. To jawne przypisania katalogowe do rodzin, nie tylko podobieństwo nazw czy tagów. Nie wskazują jednego wariantu jako źródła E.G.O, nie opisują jego pozyskania i nie dowodzą, że wyposażenie znaleziono w filii. Pytanie, jak E.G.O w archiwach wiąże się z E.G.O Grzeszników, pozostaje otwarte.
+}}
+
+{{opracowanie
 Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.O [[ryoshu|Ryōshū]] ma Przebudzenie. Jest też Przeciążenie E.G.O, które bywa Stabilne albo Niestabilne. Obraz Korozji staje się wyraźniejszy: Grzesznik w stanie Korozji E.G.O atakuje „na oślep zarówno sojuszników, jak i wrogów”. Na krótko traci więc rozeznanie, kto jest swój, a kto obcy. E.G.O, które należy do Grzesznika, może więc wymknąć mu się spod kontroli ([[etap-przewodnicy|Przewodnicy]]).
 }}
 

@@ -38,3 +38,7 @@ Trzem jednakowym maszynom towarzyszy czwarta z większym wyborem ciosów i [[dro
 {{opracowanie
 Trzy maszyny trzeciej odmiany pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Potem wraca druga odmiana. Najpierw dwie takie maszyny towarzyszą trzem dronom aresztującym, a później jedna czterem ([[klient-i-galaz|Klient i Gałąź]]).
 }}
+
+{{opracowanie
+Dziennik obserwacji przy [[spizowy-byk-lzawiacy|Byku]] notuje, że drony K Corp. fotografowały Grzeszników. Przy każdym zdjęciu Anomalia się pobudzała, a walka stawała się trudniejsza; obserwator nie ustalił przyczyny ani mechanizmu i prosił o zniszczenie maszyn. To obserwacja z dziennika przy Byku, nie raport samego drona.
+}}

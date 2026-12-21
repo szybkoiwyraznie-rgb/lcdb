@@ -21,11 +21,18 @@
 ## 5c — wzbogacenia i wnioski
 
 - Na obu kartach dodano pełne, dosłowne Dzienniki obserwacji. Każdy wpis pozostaje osobnym blokiem zapisu; dopiski anonimowych członków załogi zachowano wraz z raportami.
-- Na karcie Glinianej Lalki oddzielono początkowe błędne rozpoznanie materiału maski od późniejszej poprawki. Ogień przedstawiono jako zaobserwowany, lecz niewyjaśniony; uwaga o „przyklejaniu się” oraz zionięciu ogniem została przypisana dopiskowi załogi, nie raportowi.
+- Na karcie Glinianej Lalki oddzielono początkowe błędne rozpoznanie materiału maski od późniejszej poprawki. Wpis 2 raportu sam odnotowuje, że lalki przywierały do ludzi i trudno je było oderwać. Anonimowy dopisek załogi skarży się na pominięcie przywierania, choć przeczy temu wcześniejszemu opisowi; dodaje natomiast zionięcie ogniem i spalone włosy. Późniejsza sekcja nie wyjaśnia źródła ognia.
 - Na karcie Kalendarza pogłębiono obserwację o jego mięsnej budowie, zmiennej tablicy i konsekwencjach ofiary. Zachowano dosłowne, zniekształcone zdanie Yi Sanga — nie wygładzano go ani nie dopowiadano brakujących słów.
 - Nie rozszerzono hipotezy o ofiarach zasypanych pracowników. Nowe zapisy potwierdzają ofiarę z lalek i wybranego Grzesznika w trakcie konfrontacji, ale nie wiążą tego wprost z dawnym protokołem składania ofiar w filii. Pewność 70% pozostała bez zmiany; oddzielny akapit wyjaśnia różnicę między tymi przesłankami.
+- Ponownie oceniono też `content/ego/nadchodzacy-dzien.md`: logi dają frazie „I ty stań się żywą ofiarą” konkretny kontekst rytuału Kalendarza — przejście do następnej fazy wymagało ofiarowania Grzesznika, a Yi Sang opisuje siebie jako ofiarę. Karta E.G.O i jej kwerenda zostały zaktualizowane, lecz nie utożsamiono obu zdarzeń ani nie wywnioskowano, że Sinclair wybiera konkretną następną ofiarę. Hipoteza pozostała na poziomie 65%; poprzednie brzmienie zachowano w `interpretacje:`.
 - Nie dodano nowych hipotez o naturze miejsca, tożsamości obserwatora ani źródle Anomalii. Nie wyciągano wiedzy z późniejszych części gry ani pierwowzorów. Związek z L Corp. pozostaje w granicach istniejących wpisów i kart.
 - Na Podróżach Yi Sanga i Faust zapisano nowe fakty bez przypisywania anonimowych dopisków konkretnym postaciom. Nie utworzono karty dla zespołu After: pojedyncza wzmianka nie uzasadnia osobnej encji.
+
+## 5d — porównanie źródła z archiwum i kartami
+
+Po ponownym odczycie całego pliku źródłowego (6 455 B, bez ucięcia) porównałem po kolei wszystkie sześć wpisów z archiwum 282 i odpowiednimi blokami `:::zapis` na kartach. Trzy wpisy Glinianej Lalki Zagłady są na `content/anomalie/gliniana-lalka-zaglady.md`, a trzy wpisy Yi Sanga o Kalendarzu — na `content/anomalie/kalendarz-zaglady.md`. W archiwum zachowano kolejność, korekty autora, anonimowe dopiski i zamazania; nie znalazłem pominiętego wiersza w samych dziennikach. `npm run zapis` potwierdza dosłowność cytatów i pokrycie archiwum.
+
+Nagłówki pliku źródłowego zawierają także metadane poza wpisami: dla Glinianej Lalki Zagłady `Cechy: —`, klasę `TETH` i oznaczenie `M-04-04-05-a · Kalendarz Zagłady-A`; dla Kalendarza Zagłady `Cechy: —`, klasę `HE` i oznaczenie `M-04-04-05 · Kalendarz Zagłady`. Trzeba jednak oddzielić nagłówek od treści wpisów: wpis 2 Lalki sam przypisuje obiektowi klasę `TETH` na mocy art. 11 ust. 3, a ta linia jest zachowana w archiwum i cytacie na karcie. Klasa `HE` Kalendarza, oba pola `Cechy: —` i oznaczenia katalogowe występują tylko w nagłówkach, nie w dziennikach. Nie dopisuję metryki nagłówków do opracowania fabularnego; karta Anomalii nie ma osobnego pola na taką klasyfikację. Źródło podaje historyczne etykiety `TETH` i `HE` (z których tylko TETH jest też w treści wpisu), lecz nie ustala, czy podział stosowany przez Limbus Company działa dziś tak samo; nie zamyka więc hipotezy o aktualności pięcioklasowego podziału. To świadoma granica zakresu, nie brak w dziennikach.
 
 ## Granica i weryfikacja
 

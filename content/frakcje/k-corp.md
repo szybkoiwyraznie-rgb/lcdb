@@ -63,6 +63,8 @@ Przez kontrolę Skrzydła przechodzi nie tylko Limbus Company. [[effie|Effie]] m
 
 {{opracowanie
 Hala Obiegu 2 ma własną zmianę: [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|spokojnego]], [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|milczącego]], [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|niewzruszonego]] i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|niezawodnego]] ochroniarza, którzy zamykają przejścia i odpowiadają na alarm „Code Purple”. Ich spokój jest częścią procedury — nikt tu nie podnosi głosu, dopóki Tabu nie zostanie naruszone ([[code-purple|Code Purple]]).
+
+Po [[chwalebna-przeszlosc|powrocie Meursaulta]] w Canto IV pojawia się też [[strachliwy-ochroniarz-k-corp|Strachliwy ochroniarz punktu kontrolnego K Corp.]] — jego strach odbiera mu siłę do walki.
 }}
 
 ## W notatkach Dantego

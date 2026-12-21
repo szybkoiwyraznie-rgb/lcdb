@@ -65,3 +65,11 @@ spłowiała czarno-biała fotografia powoli, bardzo powoli opadła na podłogę.
 {{opracowanie
 [[dongbaek|Dongbaek]] idzie jednak do Yi Sanga. Wbija mu Gałąź w pierś. Zarzuca mu, że wybrał „jego”. Fotografię oddaje, nazywając ją wypchaną chwilą. Gałąź lśni mimo krwi. Spłowiałe zdjęcie opada na ziemię.
 }}
+
+{{opracowanie
+[[numer-seryjny|Wcześniej]] Dongrang przyznał, że chciał pokazać Yi Sangowi swoje osiągnięcia. Teraz prosi o fotografię, nie o Gałąź, i mówi, że ją cenił. W [[dziura|kolejnej scenie]] Yi Sang ujawnia, że zdjęcie przedstawia uśmiechniętych dawnych członków Koła Dziewięciu. To wspólna chwila, choć Dongrang dopiero co mówi, że żaden przyjaciel nie cieszy się na jego widok.
+}}
+
+{{opracowanie
+Fotografia i Gałąź kończą spotkanie w przeciwnym ruchu: Gałąź pozostaje lśniąca mimo krwi, a spłowiałe zdjęcie opada. Zestawienie stawia obok siebie cel wyprawy i pamiątkę ważną dla Dongranga. „Wypchana chwila” nazywa to, co fotografia zachowała, ale nie wyjaśnia, czego ani kogo Yi Sang miał wybrać w oczach Dongbaek.
+}}

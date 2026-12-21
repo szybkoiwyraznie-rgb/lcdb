@@ -17,6 +17,12 @@ utworzono: 2026-12-06
 Boss Spotkania 25 — ostatniego przed Złotą Gałęzią: „twarze, które kochałaś, a zarazem w duchu patrzyłaś na nie z góry” śpią w lodzie zamku ([[sonya|Sonya]]; [[lodowy-zamek|Lodowy zamek]]), a rezonans Złotej Gałęzi wzbudza je na drodze [[rodion|Rodion]]. Wstają w trzech falach, a żadna ich odporność nie jest litościwa — każdy cios przychodzi do nich tak samo ciężko, a najcięższy z nich idzie wprost pod korpus: Kopniaki.
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Źródło oznacza ten wpis jako Baba Jaga-A i zaznacza, że Wybudzony sąsiad dzieli jeden wpis Kompendium z Zamarzającym niewolnikiem z kopalni. Warianty Drżący z zimna niewolnik z kopalni i Powstały sąsiad również wskazują na ten sam tekst. Nie podaje osobnego tekstu o sąsiadzie; oba wpisy przepisano raz na karcie [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]].
+}}
+
 ## Ciosy
 
 {{opracowanie

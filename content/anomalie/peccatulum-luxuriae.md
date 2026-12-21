@@ -21,6 +21,25 @@ Peccatulum Luxuriae jest najwolniejsze z trzech istot grzechu w [[filia-k-02|fil
 Jego odporności mówią o tym samym, co nazwa: jest odporne na Żądzę i Obżarstwo, a zabójczo wrażliwe na Pychę i Zazdrość. W zestawieniu 3-22 pojawia się ×19 w 12 spotkaniach i bywa wsparciem — najczęściej ze wszystkich trzech Peccatulów, co pasuje do istoty, która nie atakuje pierwsza, tylko czeka ([[peccatulum-superbiae|Peccatulum Superbiae]]).
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Autor opisuje mięsną bryłę z pyskiem, w którym dostrzega dłoń utworzoną z dwóch splecionych ramion i patrzące oko. Istoty wydają mu się opętane chęcią pożarcia go; ostatnie zdanie mówi jedynie, że takie spojrzenie nie jest mu obce. Zapis nie określa, skąd autor zna to spojrzenie ani co je w nim przywołuje.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Wyglądają jak potworne bryły mięsa…
+Z przodu mają ohydny pysk… Wydawało mi się, że to język, ale w tym pysku była dłoń.
+Dłoń… z dwóch splecionych w spiralę ramion. A w niej oko, które świdrowało mnie wzrokiem.
+Jakby tego było mało, zdawały się wprost opętane chęcią, by mnie pożreć i napchać sobie mięsa.
+Nawet bez słów dało się to zrozumieć.
+…Bo nie pierwszy raz widzę takie spojrzenie.
+:::
+}}
+
 ## Starcia
 
 ### Canto III

@@ -109,7 +109,7 @@ Przy dawnych zwłokach pracowników L Corp. zauważa: „Ślady uderzeń tępym 
 }}
 
 {{opracowanie
-Przy [[kalendarz-zaglady|Kalendarzu Zagłady]] Yi Sang opisuje, jak ofiara z glinianych lalek zmienia kamienną tablicę. Gdy do kolejnej przemiany trzeba poświęcić Grzesznika, bez wahania przyjmuje wybór; liczy, że po śmierci odżyje. Nie nazywa jednak tego, czego doświadcza, śmiercią: czuje się przeniesiony gdzie indziej i nie wie, czy wolno mu twierdzić, że naprawdę tam był. Widzi rozdzierające się niebo i ziemię, a Faust po wszystkim kieruje go do Działu Rekonwalescencji. Własna relacja Yi Sanga pozostawia naturę tego doświadczenia otwartą.
+Przy [[kalendarz-zaglady|Kalendarzu Zagłady]] Yi Sang opisuje, jak ofiara z glinianych lalek zmienia kamienną tablicę. Gdy do kolejnej przemiany trzeba poświęcić Grzesznika, bez wahania przyjmuje wybór; liczy, że po śmierci odżyje. Nie nazywa jednak tego, czego doświadcza, śmiercią: czuje się przeniesiony gdzie indziej i nie wie, czy wolno mu twierdzić, że naprawdę tam był. Widzi rozdzierające się niebo i ziemię, a Faust po wszystkim kieruje go do Działu Rekonwalescencji. Yi Sang nie umie rozstrzygnąć, czy trafia do kosmosu, czy do innego wymiaru.
 }}
 
 

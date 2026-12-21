@@ -12,7 +12,7 @@ import { fileURLToPath } from 'node:url';
 import { zbudujDane, zbudujArtefakt } from '../tools/build.mjs';
 import { parsujHash } from '../src/lcdb/router.js';
 import { wyrenderujWidok } from '../src/lcdb/main.js';
-import { MENU } from '../src/lcdb/render.js';
+import { MENU, nazwaTypu } from '../src/lcdb/render.js';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -37,6 +37,9 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
   }
 
   const homeHtml = wyrenderujWidok(parsujHash('#/'));
+  const etykietaAnomalii = 'Anomalie i Zniekształcenia';
+  assert.equal(MENU.find((m) => m.href === '#/anomalie')?.etykieta, etykietaAnomalii, 'menu nazywa wspólny katalog bez zacierania podtypu');
+  assert.equal(nazwaTypu('anomalia', true), etykietaAnomalii, 'nagłówki i okruszki używają tej samej nazwy mnogiej');
   const kafle = [...homeHtml.matchAll(/class="kafel[^"]*"\s+href="([^"]+)"/g)].map((m) => m[1]);
   // Kafle i górna belka to jeden zestaw linków (ADR 0040): strona główna nie ma belki,
   // więc kafle muszą pokryć dokładnie wszystkie pozycje MENU — bez dubli i bez braków.
@@ -329,8 +332,37 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.equal(pokazane.size, wszystkie.length, 'każdy przeciwnik trafia do jakiejś grupy');
 
   const anomalieHtml = wyrenderujWidok(parsujHash('#/anomalie'));
+  assert.match(anomalieHtml, /<h1>Anomalie i Zniekształcenia<\/h1>/, 'nagłówek listy pokazuje oba terminy katalogowe');
   assert.match(anomalieHtml, /Canto IV[\s\S]*#\/anomalia\/spizowy-byk-lzawiacy/);
   assert.ok(!pokazane.has('spizowy-byk-lzawiacy'));
+  for (const slug of ['tata-bongi', 'ostry-tata-bongi']) {
+    assert.equal(strony[slug]?.typ, 'anomalia', `${slug} jest osobną nazwą Zniekształcenia`);
+    assert.ok(anomalieHtml.includes(`#/anomalia/${slug}`), `${slug} trafia na listę Anomalii i Zniekształceń`);
+  }
+  const rosolekHtml = wyrenderujWidok(parsujHash('#/anomalia/rosolek-a-k-a-bongi'));
+  const tataBongiHtml = wyrenderujWidok(parsujHash('#/anomalia/tata-bongi'));
+  const ostryTataHtml = wyrenderujWidok(parsujHash('#/anomalia/ostry-tata-bongi'));
+  assert.ok(rosolekHtml.includes('Opiszę owe urocze, a zarazem dziwaczne stworzenia!'), 'karta Rosołka zachowuje jego własny wpis');
+  assert.ok(!rosolekHtml.includes('Dziś około godziny 17:20 po raz pierwszy zetknęliśmy się z obiektem.'), 'raporty Taty nie są przypisane do karty Rosołka');
+  assert.ok(tataBongiHtml.includes('Dziś około godziny 17:20 po raz pierwszy zetknęliśmy się z obiektem.'), 'pierwszy Dziennik Taty jest widoczny na jego karcie');
+  assert.ok(tataBongiHtml.includes('Dziś około godziny 03:10 stoczyliśmy z obiektem znaczącą walkę.'), 'drugi Dziennik Taty jest widoczny na jego karcie');
+  assert.ok(ostryTataHtml.includes('Dziś około godziny 22:40 zetknęliśmy się z obiektem.'), 'pierwszy Dziennik Ostrego Taty jest widoczny na jego karcie');
+  assert.ok(ostryTataHtml.includes('I to starcie przebiegło tak samo jak rozpoznane wcześniej.'), 'drugi Dziennik Ostrego Taty pokazuje źródłowy wstęp');
+  assert.ok(ostryTataHtml.includes('Dziś około godziny 03:10 stoczyliśmy z obiektem znaczącą walkę.'), 'drugi Dziennik zachowuje też powtórzony raport');
+  assert.equal(strony.kromer?.typ, 'postac', 'Kromer pozostaje jedną postacią przed przemianą i po niej');
+  assert.equal(strony['kromer-boss'], undefined, 'Kromer nie ma drugiej karty po przemianie');
+  assert.equal(strony['tingtangowiec-z-wiejskim-akcentem']?.starcia, undefined, 'sam zbieżny tytuł nie przypisuje postaci starć z osobnej karty przeciwnika');
+  assert.doesNotMatch(anomalieHtml, /#\/anomalia\/(?:kromer|kromer-boss)/, 'Kromer nie jest duplikowana na liście przemienionych bytów');
+  assert.match(strony.kromer?.tekst ?? '', /jej ciało zmienia postać, lecz ona sama pozostaje tą samą osobą/, 'opis Kromer prowadzi przez przemianę bez rozdzielania tożsamości');
+  assert.deepEqual(strony.kromer?.starcia.map((st) => st.etap), ['3-22'], 'etap walki trafia do tej samej karty postaci');
+  assert.deepEqual(strony.kromer?.epizody, ['gniazdo-k-corp'], 'epizod walki pozostaje powiązany z kartą Kromer');
+  const kromerHtml = wyrenderujWidok(parsujHash('#/postac/kromer'));
+  assert.match(kromerHtml, /Etapy walki — 1[\s\S]*3-22[\s\S]*#\/epizod\/gniazdo-k-corp/, 'Podróż Kromer pokazuje starcie na jej karcie');
+  const epizodKromerHtml = wyrenderujWidok(parsujHash('#/epizod/gniazdo-k-corp'));
+  assert.match(epizodKromerHtml, /#\/postac\/kromer/, 'epizod prowadzi do jedynej karty Kromer');
+  assert.equal(strony['wlasciciel-baru-u-eunbong']?.typ, 'postac', 'właściciel Baru u Eunbong pozostaje postacią, nie potwierdzonym przeciwnikiem');
+  assert.doesNotMatch(anomalieHtml, /#\/anomalia\/wlasciciel-baru-u-eunbong/, 'właściciel nie trafia na listę jako potwierdzona karta przeciwnika');
+  assert.match(strony['tata-bongi']?.tekst ?? '', /Czy Tata Bongi jest Zniekształceniem właściciela Baru u Eunbong\?/, 'tożsamość Taty i właściciela pozostaje jawną hipotezą');
   assert.deepEqual(strony['spizowy-byk-lzawiacy'].starcia.map((st) => st.etap), ['4-3', '4-6']);
   const etapyDrona = (slug) => strony[slug].starcia.map((st) => st.etap);
   assert.deepEqual(etapyDrona('dron-filmujacy-k-corp'), ['4-2', '4-3', '4-4', '4-5']);
@@ -341,6 +373,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
   assert.match(anomalieHtml, /<details class="grupa-listy">/, 'Anomalie też grupowane w zwijane części');
   assert.ok(!anomalieHtml.includes('<details class="grupa-listy" open'), 'części Anomalii też są domyślnie zwinięte');
+  const epizodHtml = wyrenderujWidok(parsujHash('#/epizod/klient-i-galaz'));
+  assert.match(epizodHtml, /<h3>Anomalie i Zniekształcenia<\/h3>/, 'panel epizodu używa wspólnej nazwy katalogu');
   assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
   const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));
   assert.match(latarnia, /W Światach Lustrzanych[\s\S]*#\/tozsamosc\/lobotomy-e-g-o-latarnia-don-quixote/);

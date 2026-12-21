@@ -11,8 +11,9 @@ aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic 
     - hipoteza pewnosc=70: „Czy Kalendarz Zagłady to Anomalia, której zasypani pracownicy składali ofiary?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
-- [x] `nadchodzacy-dzien` — bez zmian: ofiara złożona Kalendarzowi w obserwowanym starciu nie wyjaśnia słów Sinclaira ani następnej ofiary w jego wizji.
+- [x] `nadchodzacy-dzien` — aktualizacja: logi Kalendarza dokumentują ofiarę Grzesznika jako warunek kolejnej fazy, a Yi Sang opisuje własne doświadczenie ofiary; to daje słowom E.G.O konkretny kontekst, ale nie łączy ich z tamtym starciem ani nie dowodzi, że Sinclair wybiera kolejną ofiarę. Hipoteza pozostaje otwarta (65%).
     - hipoteza pewnosc=65: „Czy Sinclair wyznacza następną ofiarę?”
+    - ostatnia interpretacje: 2026-12-20 23:59
 
 - [x] `lobotomy-corporation` — bez zmian: logi nie dodają faktów o upadku firmy ani jej siedzibie; szczegóły konkretnych Anomalii pozostają na kartach tych istot.
     - hipoteza pewnosc=50: „Czy wieża, która pojawiła się w miejscu siedziby głównej L Corp., ma związek z jej upadkiem?”

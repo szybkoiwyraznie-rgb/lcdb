@@ -144,7 +144,7 @@ Przy izolatce Dante przytakuje Faust: „Chyba tak… A, czyli to tu?”. Gdy An
 }}
 
 {{opracowanie
-Dziennik [[kalendarz-zaglady|Kalendarza Zagłady]] pokazuje też cenę wyboru, który Dante podjął podczas starcia: Yi Sang bez wahania przyjmuje rolę ofiary, bo spodziewa się wrócić do życia. Później opisuje jednak doświadczenie odmienne od śmierci, którego nie potrafi zrozumieć, a raport stwierdza, że jego umysł został poważnie skażony. Zapis nie objaśnia, co Dante wiedział o tym skutku, nim zdecydował.
+Dziennik [[kalendarz-zaglady|Kalendarza Zagłady]] pokazuje też cenę wyboru, który Dante podjął podczas starcia: Yi Sang bez wahania przyjmuje rolę ofiary, bo spodziewa się wrócić do życia. Później opisuje jednak doświadczenie odmienne od śmierci, którego nie potrafi zrozumieć, a raport stwierdza, że jego umysł został poważnie skażony. Nie wiadomo, czy Dante przewidywał taki skutek, gdy podejmował decyzję.
 }}
 
 {{opracowanie
@@ -207,6 +207,10 @@ Na poziomie -2 zegar przyjmuje wnioski Fausta i każe stąd wychodzić: „Dobra
 
 {{opracowanie
 Na poziomie -3 dopowiada wniosek za [[faust|Faust]]: „…To znaczy, że jesteśmy blisko Złotej Gałęzi… tak?” — i myśli, że odpowiedź była „całkiem wzorowa”; Faust potwierdza bez entuzjazmu, a zegar „może tylko w moich uszach” to słyszy ([[coraz-zimniej|Coraz zimniej]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Wspólny dziennik [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]] i [[wybudzony-sasiad|Wybudzonego sąsiada]] odnotowuje, że po rozbiciu głowy Sinclaira Kierownik go przywrócił. To potwierdza skutek, nie opisuje sposobu ani reakcji Dantego.
 }}
 
 
@@ -281,6 +285,10 @@ W [[podziemny-korytarz|podziemnym korytarzu]] [[sinclair|Sinclair]] porównuje s
 
 {{opracowanie
 W [[filia-k-02|filii]] [[hong-lu|Hong Lu]] odpowiada Saude za wszystkich. Dante milczy, ale pisze o winie w liczbie mnogiej. Kiedy później [[ostatni-strzal|Saude]] mówi o obietnicy uwolnienia Effiego, Dante próbuje się do niej odezwać. Saude przypomina mu, że nie słyszy jego słów.
+}}
+
+{{opracowanie
+Dziennik wspólny [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]] i [[czworonozna-bestia|Czworonożnej Bestii]] wspomina starcie, w którym Grzesznicy zginęli co do jednego; autorka sądzi, że Kierownik miał wtedy wiele kłopotu, i dziękuje mu za powrót do życia. W innym wspólnym zapisie obserwatorka prosi Dantego, by przy następnej walce ustawił ją z tyłu. Odpowiedź przypomina, że Grzesznik powinien wykonać rozkaz niezależnie od miejsca w szyku; nie wiadomo, kto pisał ani co Dante odpowiedział.
 }}
 
 ### Intervallo I

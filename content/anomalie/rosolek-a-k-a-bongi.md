@@ -4,7 +4,7 @@ slug: rosolek-a-k-a-bongi
 tytul: Rosołek a.k.a. Bongi
 streszczenie: "Surowy kurczak, który chodzi, gdacze i potrafi przemówić za człowieka."
 miejsca: [bar-u-eunbong, za-chrupiacym-zapachem]
-postacie: [heathcliff, sinclair]
+postacie: [don-quixote, heathcliff, sinclair]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie, anomalie]
 utworzono: 2026-12-12
@@ -18,6 +18,32 @@ Spacerujący kurczak Bongi wygląda jak to, co pracownicy K Corp. mieli na głow
 
 {{model pewnosc=50 pytanie="Czy rosołki są Anomaliami także poza lochem?"
 Za parkietem [[za-chrupiacym-zapachem|lochu wyobrażeń]] spotkania z samymi rosołkami noszą nazwę „Walka z Anomalią”. W barze [[pogrzeb-w-ustach|Dante]] mówi jednak o zniekształconych surowych kurach. Nie widzieliśmy, żeby po obezwładnieniu którejś z nich zostało jądro. Sama nazwa starcia nie przesądza, skąd wzięło się stado w kuchni.
+}}
+
+### Dziennik obserwacji
+
+{{opracowanie
+Nienazwany głos opisuje rosołki jako nagie, podobne do surowych kurczaków, o słodko-słonym zapachu podczas szarży i ostrych zębach. Wrażenia smakowe są subiektywną częścią wpisu; pytanie rozmówcy o jedzenie kur podczas walki nie potwierdza, że narrator je spożywał, ani że są bezpieczne do jedzenia. Późniejsza wymiana wspomina Don Quixote z imienia, ale nie podpisuje głównego tekstu ani rozmówców — nie rozstrzyga więc, kto sporządził zapis ani kto jadł kury.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Opiszę owe urocze, a zarazem dziwaczne stworzenia!  
+Zazwyczaj paradują nago!  
+Nazywać je… stworzeniami to może i niezręcznie, lecz mniejsza z tym! Najprościej wyobrazić je sobie jako surowe kurczaki, oprawione, że tylko jeść, z parą wielkich, okrągłych ślepi!  
+Spójrzcie tylko na kuprki tych uroczych kurcząt!  
+Ach, gdy szarżują, roztaczają woń słodko-słoną!  
+Raz smakują pikantną marynatą, raz sosem sojowym, istny przysmak!  
+Zęby w ich paszczach są ostre, toteż nieco kłują, ale nic to! Zniosę to mężnie!  
+→ Zaraz, to dlatego czasem coś przeżuwałaś…? Kiedy na ciebie skakały… jadłaś je…?  
+→ Jadła pani… surowego kurczaka?  
+→ Spożywanie nieprzyrządzonego drobiu grozi zakażeniem. Proszę uważać, by poza walką nie obciążać niepotrzebnie Kierownika.  
+→ Ej! Don Quixote! Czemu nic nie piszesz?  
+→ Najwyraźniej sądzi, że jak się nie odezwie, nikt się nie domyśli, że to ona.  
+ → No chyba nie jest jak struś, który myśli, że wystarczy schować głowę, żeby się ukryć… Prawda?
+:::
 }}
 
 ## Ciosy

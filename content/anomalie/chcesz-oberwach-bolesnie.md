@@ -3,7 +3,7 @@ typ: anomalia
 slug: chcesz-oberwach-bolesnie
 tytul: Chcesz oberwać? Boleśnie?
 streszczenie: "Chcesz oberwać? Boleśnie? — główna istota podziemnej fabryki na poziomie -2 kopalni pod kasynem J Corp., stająca w Montowni podzespołów. Jej starcie toczy się przy maszynie, która odpytuje „Czy kochasz Miasto, w którym stoisz?” — dopóki fabryka pracuje, wzmocnieni ludzie „wciąż wstają z martwych”, a jej ciosy to zmiany (Czas do pracy!, Do pracy!) i przyśpiewki kontenerów (Ale frajda!!, Ka☆ra)."
-postacie: [dante, meursault, sinclair, faust]
+postacie: [dante, meursault, sinclair, faust, ishmael, heathcliff]
 miejsca: [kopalnia-pod-kasynem-poziom-2]
 frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
@@ -23,6 +23,16 @@ Starcie toczy się przy maszynie, która odpytuje pracowników: „Czy kochasz M
 
 {{model pewnosc=70 pytanie="Czy istota, która wyszła z kontenerów, to ta sama, która czeka w Montowni podzespołów?"
 Z kontenerów wychyla się istota podpisana Chcesz w łeb? Boleśnie?, śpiewająca „Ale frajda!!!”, „The Game of Death!” i „Mierć!!!!”; w Montowni podzespołów staje Chcesz oberwać? Boleśnie?, której ciosy nazywają Ale frajda!! i Ka☆ra — ta sama przyśpiewka, którą zanosiły kontenery. Obie noszą też dopisek Siła w tobie już jest?. Fabuła nie łączy obu nazw wprost, ale wspólna piosenka, wspólny alarm A-LARM!!! i wspólna radość z pracy mówią, że to najpewniej jedna istota fabryki.
+}}
+
+{{opracowanie
+Dziennik obserwacji przy [[silniejszy-serio|Silniejszym? Serio?]] odnosi się także do tej Anomalii: opisuje istoty wychodzące z kontenera, ich powroty po naprawie i wzrost siły. Nie stwierdza jednak wprost, czy któraś z istot z kontenera jest właśnie tą, która czeka w Montowni.
+}}
+
+### Dziennik obserwacji
+
+{{opracowanie
+Źródło 5 umieszcza trzy obserwacje pod nagłówkiem [[stuk-puk-tancz|Stuk-puk? Tańcz!]], lecz wewnętrzny wiersz identyfikacyjny nazywa Chcesz oberwać? Boleśnie?. Zachowuję oba oznaczenia bez utożsamiania Anomalii i nie dopowiadam, czy opis dotyczy istoty z Montowni.
 }}
 
 ## Ciosy

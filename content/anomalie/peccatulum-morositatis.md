@@ -23,6 +23,33 @@ utworzono: 2026-12-06
 Kolejna istota grzechu, którą podziemna fabryka [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]] trzyma przy pracy: staje w Obróbce końcowej (sektor 7 piętra 2) u boku [[peccatulum-irae|Peccatulum Irae]] i obu [[czarujace-rozowe-trzewiki|Różowych Trzewików]] ([[anomalie|Anomalie]]).
 }}
 
+{{opracowanie
+Obserwator opisuje istotę o przezroczystym, wypełnionym wodą ciele. Struktury przypominające narządy i sama woda nie wydają mu się pełnić funkcji życiowych, ale jest to jego ocena, nie rozstrzygnięcie, czy istota żyje. Porównanie do zooplanktonu dotyczy wyglądu. Dłuższe patrzenie wywołuje w nim wrażenie opadania i przywołuje dawne wspomnienia; dziennik nie określa, do czego należą ani co powoduje ten skutek.
+}}
+
+### Dziennik obserwacji
+
+{{opracowanie
+Jedyny wpis zestawia wątpliwość, czy przezroczyste stworzenie można nazwać żywym, z nieprzyjemnym odczuciem obserwatora i powracającymi wspomnieniami. Nie wyjaśnia ani natury tych wspomnień, ani przyczyny ich powrotu.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+-Coś w kształcie owada o przezroczystym ciele.
+-Trudno nazwać to życiem: nie widać wielu fizycznych warunków, które pozwalałyby uznać je za organizm.
+-Jego ciało wypełnia woda.
+-Wewnątrz znajduje się coś, co wygląda na narządy. Nie wydaje się jednak, by działały one jak narządy.
+-Woda wewnątrz również nie wydaje się służyć procesom życiowym.
+-Wydaje się po prostu stać w bezruchu.
+-Ma minę, jakby nad czymś usilnie rozmyślało. A może po prostu przypomina zooplankton.
+-Kiedy dłużej na nie patrzę, coś we mnie dosłownie opada na dno.
+-Opada… i wracają dawne wspomnienia.
+-…Nie jest to zbyt przyjemne uczucie.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

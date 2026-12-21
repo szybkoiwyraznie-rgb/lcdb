@@ -137,15 +137,17 @@ Osobna strona jednego podstawowego E.G.O Grzesznika (ADR 0041). Na stronie Grzes
   - Relacje mnogie: `frakcje`, `watki`, `konteksty`, `pojecia`.
 
 ### 3.13. `przeciwnik` (`content/przeciwnicy/`) i 3.14. `anomalia` (`content/anomalie/`)
-Osobna strona każdego przeciwnika z zestawień (ADR 0026). `przeciwnik` to ludzie i inne istoty (chuligani, żołnierze, dyrektor), `anomalia` to Anomalie i istoty, które zestawienie podpisuje jako walkę z Anomalią. Co to są Anomalie w ogóle, opisuje karta pojęcia `pojecia/anomalie`.
+Każdy byt z zestawień ma jedną kartę. Istniejąca karta `przeciwnik` lub `anomalia` o tej nazwie jest przypisana do zestawienia; sama zbieżność tytułu z kartą `postac` nie dowodzi tożsamości. Jeśli nie ma dedykowanej karty przeciwnika, a nazwa należy do opisanej już postaci, starcia i ich etapy trafiają na jej stronę `postac`, w sekcję `Podróż` (ADR 0026). Pozostali ludzie i istoty z zestawień (chuligani, żołnierze, dyrektor) otrzymują typ `przeciwnik`; `anomalia` obejmuje wspólny katalog Anomalii oraz Zniekształceń (jako podtypu katalogowego), a także istoty, które zestawienie lub opowieść klasyfikuje jako Anomalie. Typ katalogowy nie zastępuje terminologii świata: każda karta zachowuje to, jak źródło nazywa dany byt i co odróżnia go od innych. Pojęcia objaśniają osobno `pojecia/anomalie` i `pojecia/znieksztalcenie`.
+
+Kromer jest jedną postacią przed przemianą i po niej. Jej ciało zmienia się w Canto III, ale opowieść nadal pokazuje tę samą osobę; pozostaje więc na karcie `content/postacie/kromer.md`, a nie dostaje duplikatu typu `anomalia`.
 
 Na karcie przeciwnika można przechowywać `tagi_karty` — listę dosłownych cech/klasyfikacji przekazanych przez właściciela. Są to dane kontekstowe, nie tagi nawigacyjne: nie są renderowane jako etykiety ani używane jako filtry. Służą do uważniejszego opracowania zachowania, przynależności i miejsca przeciwnika w opowieści, wyłącznie w zestawieniu z rozegranymi źródłami (ADR 0042).
-- **`tytul`** to nazwa przeciwnika w mianowniku, dokładnie jak w zestawieniu. Brama `sprawdzKartyPrzeciwnikow` zatrzymuje build, gdy imię z zestawień nie ma karty o tym tytule albo dwie karty noszą ten sam tytuł.
+- **`tytul`** to nazwa bytu w mianowniku, dokładnie jak w zestawieniu. Brama `sprawdzKartyPrzeciwnikow` wybiera kartę `przeciwnik`/`anomalia`, jeśli istnieje; w przeciwnym razie wykorzystuje istniejącą kartę `postac` o dokładnym tytule. Build zatrzymuje się, gdy nie ma żadnej pasującej karty albo gdy dwa byty przypisane do zestawień mają ten sam tytuł.
 - **Szkielet (brama `sprawdzSzkieletPrzeciwnika`).** Tylko te sekcje `##`, tylko w tej kolejności (`SEKCJE_PRZECIWNIKA`):
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
   2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
   3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy (ADR 0019 p. 7);
-  4. `Starcia` *(obowiązkowa poza poniższym wyjątkiem)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział, w którym przeciwnik walczy według zestawień, musi mieć swoją podsekcję. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
+  4. `Starcia` *(obowiązkowa poza poniższym wyjątkiem)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział walki musi mieć swoją podsekcję `Starcia`, a jeśli byt jest istniejącą postacią — w jej `Podróży`. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
   5. `W Światach Lustrzanych` (tylko `anomalia`): opis spotkania z odsyłaczem do Tożsamości. Jeśli to jedyne źródło i nie ma starcia w wyprawie, pomiń `Starcia`.
   6. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
   Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.
@@ -153,7 +155,7 @@ Na karcie przeciwnika można przechowywać `tagi_karty` — listę dosłownych c
   - `streszczenie` *(opcjonalne, tekst)*: jedno–dwa zdania do kafelka na liście;
   - Relacje pojedyncze: `frakcja` (`frakcja`), tylko gdy przynależność jest pewna;
   - Relacje mnogie: `frakcje`, `postacie`, `dzielnice`, `miejsca`, `watki`, `konteksty`, `pojecia`.
-- **Pola wyliczane przez build** (nie wpisujemy ich ręcznie): `starcia` (etapy z zestawień: `etap`, `epizod`, `rozdzial`, `ciosy`) i `epizody` (epizody tych etapów; dzięki nim strona epizodu pokazuje swoich przeciwników w kolumnie bocznej).
+- **Pola wyliczane przez build** (nie wpisujemy ich ręcznie): `starcia` (etapy z zestawień: `etap`, `epizod`, `rozdzial`, `ciosy`) i `epizody` (epizody tych etapów; dzięki nim strona epizodu wskazuje przeciwników, Anomalie i Zniekształcenia, a istniejąca postać zachowuje te dane na swojej karcie).
 
 ### 3.6. `frakcja` (`content/frakcje/`)
 - **Obowiązkowe sekcje `##`:** `Opis`.

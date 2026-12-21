@@ -3,6 +3,7 @@ typ: anomalia
 slug: czarujace-rozowe-trzewiki
 tytul: Czarujące Różowe Trzewiki
 streszczenie: "Czarujące Różowe Trzewiki — Anomalia podziemnej fabryki, która na dalszych sektorach piętra 2 kopalni pod kasynem J Corp. tańczy u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Jej ciosy niosą pragnienia: Stłamszony gest, Zaciskające się pragnienia i Różany taniec, a każda głęboka rana rozkwita w Desirous zdolnościami Chwiejne pragnienia i Pętające pragnienia."
+postacie: [faust]
 miejsca: [kopalnia-pod-kasynem-poziom-2]
 frakcje: [lobotomy-corporation, j-corp]
 pojecia: [anomalie]
@@ -32,6 +33,42 @@ utworzono: 2026-12-06
 
 {{opracowanie
 Jedna z dwóch Różowych Trzewików — istot, które od sektora 6 dołączają do istot fabryki na piętrze 2 [[kopalnia-pod-kasynem-poziom-2|kopalni pod kasynem]]: stają w parach z [[silniejszy-serio|Silniejszy? Serio?]] i [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], a na końcu piętra same przejmują pole — od Testów bezpieczeństwa po Składowisko Odpadów. Nazwa mówi o pragnieniu: Czarujące — bo uwodzą, Opętane (patrz [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]]) — bo same niosą kogoś, kto w nich tańczy ([[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+Pierwszy wpis opisuje nieprzytomne oczy, być może ślinę, a kolor źrenic i śliny określa jako różowy. Wstążka owinięta wokół ciała przypomina narratorowi jedwab znany z domu; to podobieństwo nie dowodzi, z czego ją wykonano. W drugim narrator relacjonuje ocenę Faust: ubrania i identyfikatory wskazują jej na dawnych pracowników L Corp. Pyta też, czy wstążki poruszają ciałami i czy człowiek owinięty nimi po śmierci stanie się podobny do tych zwłok. Zapis nie potwierdza ani wniosku o przynależności zmarłych, ani odpowiedzi na pytanie o wstążki.
+}}
+
+### Dziennik obserwacji
+
+{{opracowanie
+Dwa wpisy przechodzą od różowego wyglądu i podobieństwa wstążki do jedwabiu do zwłok, które Faust rozpoznaje jako dawnych pracowników L Corp. Przypuszczenie o roli wstążek oraz pytanie o los owiniętej nimi osoby pozostają nierozstrzygnięte.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Hmm… Pisanie to nudne zajęcie.
+Ach, ale spisać gdzieś to, co się przeżyło, to chyba dobry pomysł. Kiedy dziadek suszył mi głowę, żebym prowadził pamiętnik, naprawdę tego nie znosiłem, ale teraz chyba już nie jest tak źle.
+Czyli mam opisać, jak wygląda ta cała Anomalia, tak?
+Najpierw… oczy miała nieprzytomne. Z ust chyba też ciekła jej ślina.
+Kolor źrenic i śliny też jest dziwny. Wszystko różowe. Chyba taki sam jak ta wstążka owinięta wokół ciała.
+A, skoro o wstążce mowa, nie wydaje się wam, że wygląda zupełnie jak jedwab?
+Wśród jedwabi, które mieliśmy w domu, chyba był podobny kolor. Nie z tych najwytworniejszych… hm, ale takie, za które jednak coś by się dostało.
+No właśnie! Chyba użyliśmy takiej wstążki do ozdoby na urodziny mojego młodszego rodzeństwa!
+
+**Wpis 2**
+
+Uch, wygląda na to, że te osoby pracowały kiedyś w tej firmie.
+Tak mówiła Faust. Po ubraniach i identyfikatorach tych, którzy stali się zwłokami, uznała, że to dawni pracownicy L Corp.
+Ojej, nie mam pojęcia, jak można wpaść na pomysł, żeby grzebać w zwłokach.
+Ja nie chciałbym ich nawet dotknąć, więc kazałbym to zrobić służącemu. Patrzenie na to też byłoby trochę obrzydliwe, więc pewnie kazałbym mu samemu sprawdzić i tylko zdać mi relację.
+Ach… zresztą ja w ogóle nie interesowałbym się zwłokami.
+Czyli te osoby były zwłokami, a poruszają się przez te wstążki?
+Te wstążki, które chwytają nas podczas walki…
+Jeśli umrzemy, mając je na sobie, to czy staniemy się tym samym?
+:::
 }}
 
 ## Ciosy

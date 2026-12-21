@@ -210,6 +210,10 @@ Wreszcie może gotować. Dodaje ulubioną czekoladę, a nielubiane ziemniaki zas
 }}
 
 {{opracowanie
+W niepodpisanej wymianie dołączonej do wpisu o rosołkach ktoś zwraca się do Don Quixote z pytaniem, czemu nic nie pisze. Kolejny anonimowy głos przypuszcza, że milczeniem próbuje ukryć, że to ona. Zapis nie wskazuje, kto wypowiada te kwestie, czy aluzja dotyczy głównego wpisu ani czy Don Quixote go sporządziła lub jadła rosołki ([[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]]).
+}}
+
+{{opracowanie
 Waha się, czy wypada przyjąć jedyny skarb gospodarza. Potem tak przejmuje się opowiadaniem o nim, że milczenie Vergiliusa bierze za oznakę wzruszenia ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 

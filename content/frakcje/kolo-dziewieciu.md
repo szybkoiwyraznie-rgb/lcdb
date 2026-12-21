@@ -17,7 +17,7 @@ W [[dziura|gabinecie Kierownika]] [[yi-sang|Yi Sang]] wymienia czworo dawnych cz
 ## Wieczór Romantechniki
 
 {{opracowanie
-[[wieczor-romantechniki|Na pytanie Dongranga]] o pokaz Yi Sang odpowiada, że zbudował [[lustro|Lustro]]. Po latach przyjaciele nie potrafią się zgodzić nawet w sprawie pamiątki. Dongrang prosi o fotografię, dla Dongbaek jest ona tylko wypchaną chwilą.
+[[wieczor-romantechniki|Na pytanie Dongranga]] o pokaz Yi Sang odpowiada, że zbudował [[lustro|Lustro]]. Po latach Dongrang prosi o zwrot fotografii i mówi, że bardzo ją sobie cenił. [[dziura|Yi Sang później identyfikuje]] uśmiechnięte na niej twarze jako dawnych towarzyszy z Koła. Dongbaek nazywa fotografię wypchaną chwilą.
 }}
 
 ## Imię i pseudonim

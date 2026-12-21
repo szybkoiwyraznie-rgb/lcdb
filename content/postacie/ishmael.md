@@ -222,6 +222,10 @@ Dokłada osąd kopalni: „Imponujące. Nawet przy kopaniu tuneli nie zapomnieli
 }}
 
 {{opracowanie
+W dzienniku [[silniejszy-serio|Silniejszego? Serio?]] Ishmael opisuje istoty z kontenera jako silniejsze, niż sądziła; jest przekonana, że w ich wnętrzu znajduje się człowiek, i przypuszcza, że nie czują bólu. Słysząc z powalonych ciał odgłosy naprawy, domyśla się urządzenia w ich środku, lecz sam mechanizm pozostaje jej wnioskiem.
+}}
+
+{{opracowanie
 [[yi-sang|Yi Sang]] pyta, czy ktoś go wołał. Ishmael odpowiada westchnieniem. Po wojnie na słowa z [[diabelski-ozor|Tieqiu]] ledwie jedno pytanie towarzysza wystarcza, żeby znów zabrała głos. Tym razem sama żartuje, że od jego dowcipu w kopalni jeszcze się ochłodzi ([[coraz-zimniej|Coraz zimniej]]).
 }}
 

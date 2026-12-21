@@ -27,7 +27,7 @@ export const MENU = [
   { href: '#/postacie', etykieta: 'Postacie', klucz: 'postac', typ: 'postac', grupa: 'Ludzie', opis: 'Przewodnicy, Fikserzy i mieszkańcy Miasta' },
   { href: '#/frakcje', etykieta: 'Frakcje', klucz: 'frakcja', typ: 'frakcja', grupa: 'Ludzie', opis: 'Skrzydła, stowarzyszenia Fikserów, biura i syndykaty' },
   { href: '#/przeciwnicy', etykieta: 'Przeciwnicy', klucz: 'przeciwnik', typ: 'przeciwnik', grupa: 'Zagrożenia', opis: 'Chuligani, żołnierze i wszyscy, z którymi Grzesznicy stanęli do walki' },
-  { href: '#/anomalie', etykieta: 'Anomalie', klucz: 'anomalia', typ: 'anomalia', grupa: 'Zagrożenia', opis: 'Istoty z filii L Corp., każda z własnym imieniem i naturą' },
+  { href: '#/anomalie', etykieta: 'Anomalie i Zniekształcenia', klucz: 'anomalia', typ: 'anomalia', grupa: 'Zagrożenia', opis: 'Istoty z dawnych filii L Corp., ze Światów Lustrzanych i Zniekształceni mieszkańcy Miasta' },
   { href: '#/dzielnice', etykieta: 'Dzielnice', klucz: 'dzielnica', typ: 'dzielnica', grupa: 'Świat', opis: 'Dzielnice Miasta, Gniazda, Zaułki i pogranicze' },
   { href: '#/miejsca', etykieta: 'Miejsca', klucz: 'miejsce', typ: 'miejsce', grupa: 'Świat', opis: 'Autobus, filie, warsztaty i zaułki poznane po drodze' },
   { href: '#/konteksty', etykieta: 'Konteksty', klucz: 'kontekst', typ: 'kontekst', grupa: 'Świat', opis: 'Dzieła literackie, mity i idee odbite w opowieści' },
@@ -64,7 +64,7 @@ export const NAZWY_TYPU = {
   tozsamosc: { j: 'Tożsamość', m: 'Tożsamości', o: ['Tożsamość', 'Tożsamości', 'Tożsamości'] },
   ego: { j: 'E.G.O', m: 'E.G.O', o: ['E.G.O', 'E.G.O', 'E.G.O'] },
   przeciwnik: { j: 'Przeciwnik', m: 'Przeciwnicy', o: ['przeciwnik', 'przeciwników', 'przeciwników'] },
-  anomalia: { j: 'Anomalia', m: 'Anomalie', o: ['Anomalia', 'Anomalie', 'Anomalii'] },
+  anomalia: { j: 'Anomalia', m: 'Anomalie i Zniekształcenia', o: ['karta', 'karty', 'kart'] },
 };
 
 export function nazwaTypu(typ, mnoga = false) {

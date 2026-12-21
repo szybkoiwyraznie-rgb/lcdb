@@ -17,6 +17,43 @@ utworzono: 2026-12-12
 Anomalia napotkana na [[spustoszone-ulice-k-corp|ulicach Gniazda K Corp.]] wśród dronów filmujących. W rozmowie po starciu [[sinclair|Sinclair]] zwraca uwagę na [[niebieskawa-ciecz|ciecz]] kapiącą z Anomalii. Nikt nie ustalił jej składu.
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Obserwator widzi na blachach sinawą rdzę i wzory jak po rozżarzeniu; stop miedzi i cynku jest tylko przypuszczeniem, nie wynikiem pomiaru. Wewnątrz dostrzega coś przypuszczalnie ludzkiego, o twarzy wyrażającej ból. Opisuje nierówne, gwałtowne ruchy, piekące obrażenia po atakach oraz gaz albo parę przy głowie. Byk staje dęba i przygniata Grzesznika, a czasem coś przypuszczalnie ludzkiego wyskakuje z głowy i atakuje. Taki atak może wywołać zawrót głowy, przygnębienie albo krótkotrwały bezruch. Zapis nie rozstrzyga, co znajduje się wewnątrz ani jak działają te zjawiska.
+}}
+
+{{opracowanie
+Drony K Corp. krążą wokół Byka i fotografują Grzeszników. Obserwator notuje, że po każdym zdjęciu Anomalia się pobudza, a prowadzenie walki staje się trudniejsze, ale nie potrafi ustalić przyczyny ani mechanizmu. Prosi więc Kierownika o zniszczenie dronów. Po rozkazie, by najpierw wyeliminować głowę, nie widzi już w walce tego, co przypuszczał za człowieka; uznaje tę metodę za skuteczną, nie wyjaśniając, co stało się z postacią. Końcowe, niepodpisane uwagi mówią o długim cierpieniu i palącym pragnieniu oraz o kimś, kto nadal nie może się otrząsnąć. Nie wiadomo, kogo dotyczą ani co dokładnie ma załatwić Faust.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+- Składa się z blach, na których widać sinawą rdzę i nalotowe wzory jak po rozżarzeniu.  
+- Wydaje się wzorowany na zwierzęciu powszechnie zwanym bykiem.  
+- Nie jest to dokładny wynik pomiaru, ale sądząc po właściwościach, materiał wydaje się stopem miedzi i cynku.  
+- Obiekt nie składa się wyłącznie z blach. Zaobserwowano, że wewnątrz znajduje się coś o postaci przypuszczalnie ludzkiej.  
+- Wokół obiektu latają drony K Corp. Wydaje się, że raz po raz fotografują Grzeszników.  
+- Trudno ustalić przyczynę czy mechanizm, ale przy każdym zdjęciu obiekt się pobudza. Im dłużej to trwa, tym trudniej prowadzić walkę, dlatego zawczasu poprosiłem Kierownika o zniszczenie dronów.  
+- To, co jest w środku, przez cały czas miało wyraz twarzy, jaki zwykle przybiera się, czując ból.  
+- Jakby cierpiał od żaru, porusza się nierówno i często gwałtownie.  
+- Uznaję, że sam korpus jest silnie rozgrzany. Zaobserwowałem, że ilekroć obiekt atakował Grzesznika, ten doznawał piekącego bólu i oparzeń.  
+- W okolicy głowy zaobserwowałem nieco gazu, przypuszczalnie oddechu lub pary.  
+- Stwierdziłem, że obiekt staje dęba i przygniata Grzesznika albo że to, co siedzi w głowie… przypuszczalnie człowiek, wyskakuje i atakuje. W pamięci utkwił mi przyprawiający o zawrót głowy krzyk.  
+- Grzesznik zaatakowany przez to, co przypuszczalnie jest człowiekiem, okazywał niekiedy głębokie przygnębienie. Być może cios psychiczny był silny, bo przez chwilę nie mógł się ruszyć albo stawał się w walce bierny. Przypuszczam, że zjawisko to jest przejściowe.  
+- Obawiając się, że Grzesznicy wypadną z walki, Kierownik rozkazał w pierwszej kolejności wyeliminować głowę. Uznaję tę metodę za skuteczną. Potem tego, co przypuszczalnie jest człowiekiem, nie dało się już w walce zaobserwować.  
+- Wygląda na to, że nic więcej się nie dowiem, więc na tym kończę dziennik obserwacji.
+
+→ Ach… ono naprawdę bardzo długo cierpiało… Nie mogło nic poradzić na palące pragnienie, a jego ciało bez końca się piekło, skręcało…
+
+→ Ej, nadal nie może się otrząsnąć.
+
+→ Faust się tym zajmie.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

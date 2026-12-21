@@ -25,6 +25,53 @@ Jej ciosy dzielą się na dwie rodziny i różnią się wrogiem, nie siłą. Ż�
 Obie są Anomaliami z tego samego lochu, obie mają „ramię” jako osobną część z progiem przełamania 40% i obie korzystają z odporności, w których Lenistwo, Szaleństwo i Trwoga są zabójcze. Ale Czworonożna Bestia ma cztery kończyny i Szał co turę, a Wijąca się nie ma nóg i leczy się z bólu. Opowieść nie łączy ich w żadnym zdaniu, a wspólne odporności mogą być cechą miejsca — tego samego piętra, nie tego samego ciała ([[czworonozna-bestia|Czworonożna Bestia]]; [[anomalie|Anomalie]]).
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Ten sam dziennik co przy [[wijacy-sie-inkwizytor|Wijącym się Inkwizytorze]] opisuje ręce przypominające węże i kolejne małe węże wychodzące spod zbroi. Autorka relacjonuje, że została opleciona, pogryziona i poszarpana, a później nie rozumie, czemu istota, którą sądziła za uduszoną, nadal się porusza. Jej podejrzenie, że te stworzenia nie umierają, pozostaje pytaniem — wpis nie ustala ani ich nieśmiertelności, ani przyczyny ruchu.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Fuj, serio… Każą mi obserwować coś takiego?  
+Nie znoszę takich rzeczy~ Gady, owady i te sprawy… Brr, nie cierpię.  
+A, to nie o tobie, Greg~  
+W każdym razie trzeba z tym walczyć, więc w ogóle nie patrzeć się nie da, i coś tam poobserwowałam.  
+Eee… po pierwsze, węży jest więcej niż jeden.  
+Najpierw te ręce, zamienione w wężyska… Fuj, chyba zamiast palców co chwilę wysuwały języki.  
+I to nie wszystko. Spod zbroi też wypełzają małe węże, po kilka naraz.  
+Czy przypadkiem w środku nie ma samych węży?  
+Aaa~ Na samą myśl mi niedobrze!
+
+**Wpis 2**
+
+Obłęd, normalnie obłęd!!  
+Ta ręka-wężysko mnie złapała, rozumiesz?  
+Haa… Nie mogę się uspokoić.  
+Ta ręka… nie, to wężysko nagle się wyciągnęło i owinęło mnie dookoła.  
+Takie obrzydliwie zimne i lekko lepkie…  
+Normalnie powinnam pomyśleć: ‘No, to już po mnie’, ale to było tak obrzydliwe, że nawet o tym nie pomyślałam!  
+Ściskały mnie tak, że ledwie mogłam oddychać…  
+Bleee, a tu nagle wszystkie małe węże, które wyłaziły mu z ciała, rzuciły się na mnie!  
+Gryzły, kłuły, szarpały… Brr, istna jatka.  
+Nie pamiętam nawet, kiedy umarłam i kiedy się obudziłam, ale…  
+Tego jednego chyba nigdy nie zapomnę…  
+Dante, jak będziemy z nimi walczyć, to postaw mnie gdzieś z tyłu, dobra?~  
+→ Dante, zakładam, że to oczywiście nie wchodzi w grę, ale prośby Grzeszników należy rozpatrywać wybiórczo.  
+→ Lekceważysz umiejętności Kierownika? Jeśli Kierownik tego potrzebuje, to czy postawi cię z przodu, czy z tyłu, masz się ruszać bez szemrania. Zrozumiano?
+
+**Wpis 3**
+
+Te stwory… one nawet nie umierają.  
+Byłam pewna, że ukręciłam mu dech, a on dalej stał i wysuwał język.  
+Może to takie ostatnie podrygi… ale podrygi to chyba coś, co robi ktoś, kto jeszcze dycha, nie?  
+Na jakiej zasadzie coś martwego szaleje do samego końca?  
+Serio, takie obrzydliwe, że nie dam rady. Gdyby to chociaż nie były węże!
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

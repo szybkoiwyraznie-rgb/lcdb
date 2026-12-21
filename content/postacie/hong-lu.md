@@ -90,6 +90,10 @@ W Zaułkach pociesza zniecierpliwionego [[heathcliff|Heathcliffa]] po swojemu: �
 }}
 
 {{opracowanie
+Końcowe dopiski do dziennika [[stuk-puk-tancz|Stuk-puk? Tańcz!]] odnotowują, że żywa wstążka oplotła Hong Lu. W odpowiedzi zwraca się on do Sinclaira: „Nic mi nie jest, Sinclair~ To było wyjątkowe doświadczenie, nawet mi się podobało!”. Zapis nie wyjaśnia, co wywołało ruch wstążki.
+}}
+
+{{opracowanie
 Cieszy się przebraniem: „Nic nie szkodzi. Zawsze chciałem chociaż raz włożyć coś takiego. Zupełnie jakbyśmy kręcili film.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 

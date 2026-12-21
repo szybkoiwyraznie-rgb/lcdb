@@ -25,6 +25,49 @@ Jej zestaw zdolności to cztery sposoby zranienia i jeden unik. „Dzikie drapan
 Stoi w tym samym sektorze co skorodowani Inkwizytorzy i ma identyczny Licznik Instynktów jak [[pelzajacy-inkwizytor-n-corp|Pełzający Inkwizytor]], więc można podejrzewać, że całe piętro karmi się jedną mechaniką. Ale Anomalia to nie człowiek po korozji — korozja „zżera samą istotę” człowieka, a Bestia jest istotą od początku. Wspólne zdolności stałe mogą być cechą miejsca, nie pochodzenia, a opowieść nie łączy ich wprost ([[ego|E.G.O]]; [[anomalie|Anomalie]]).
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Ten sam dziennik co przy [[pelzajacy-inkwizytor-n-corp|Pełzającym Inkwizytorze]] opisuje ciało, na którym sterczą włókna przypominające sierść, i żebra wywinięte na zewnątrz. Obserwatorka nie rozstrzyga, czy są to wiązki mięśni; cztery nogi uznaje za ludzkie, lecz ich ruch kojarzy jej się ze zwierzęciem. Później opisuje, że stworzenia potrafią obrać za cel tego, kto wydaje się najsłabszy, i przypuszcza, że im więcej obrywają, tym są silniejsze. Po własnej śmierci opisuje wrażenie spadania w ognistą otchłań i poczucie, że ogień jest czymś naturalnym; to jej przeżycie, nie wyjaśnienie śmierci ani pochodzenia Bestii.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Są rzeczy znacznie bardziej odrażające i straszniejsze od niego, ale jedno muszę jasno zaznaczyć.  
+To coś wygląda okropnie.  
+Z daleka można je wziąć za zwykłe zwierzę, ale im bliżej, tym bliżej obrzydzenia. Zupełnie jak to, co się włóczy po Peryferiach.  
+Nie wiem, czy to wiązki włókien mięśniowych wylazły na zewnątrz, ale sterczą mu na całym ciele jak zwierzęca sierść, a żebra, wywinięte na drugą stronę, przebiły się przez skórę, tak że całe plecy wyglądają na rozsadzone.  
+Ręce… nie, raczej powinnam powiedzieć: nogi. Te cztery nogi bez wątpienia są ludzkie, ale nie poruszały się jak ludzkie.  
+Tak, właśnie. To było jak zwierzę.  
+→ Azaliż na Peryferiach naprawdę żyją takie stwory?!  
+→ Takich nie ma.  
+→ Ejże… Czemuż więc tak napisałaś?  
+→ Bo były gorsze.
+
+**Wpis 2**
+
+Te stwory są za szybkie. To nie jest czas reakcji zwykłego człowieka.  
+Do tego są przebiegłe. Nie atakują na oślep wszystkiego, co zobaczą…  
+Potrafią wziąć na cel tego, kto wydaje się najsłabszy, czyli tylne szeregi, i błyskawicznie uciec.  
+Tak było w ostatniej walce. Kierownik kazał Grzesznikowi, który oberwał zbyt mocno, wycofać się i walczyć z tyłu, a one, jakby zrozumiały te słowa, rozorały mu tętnicę i uciekły jak wiatr.  
+Przecież nawet gdyby coś usłyszały, to i tak tylko tykanie… Ach, może Zniekształceni reagują na nie inaczej.
+
+**Wpis 3**
+
+Nawet jeśli rzucą się stadem, chyba trzeba spokojnie zajmować się nimi po jednym.  
+Grzesznicy mogą przy tym zginąć, ale… trudno. Dobre i to, że można wrócić do życia.  
+Ostatnio atakowaliśmy wszystkie po równo i zginęliśmy co do jednego, więc Kierownik miał chyba sporo kłopotu. Zdaje się, że te stwory mają jakąś moc, przez którą im więcej obrywają, tym są silniejsze.  
+A, skoro wspomniałam o umieraniu, coś mi się przypomniało…  
+Ta chwila, kiedy te stwory wyszarpały mi brzuch razem z wnętrznościami i połknęły.  
+Chyba umarłam, zanim zdążyłam poczuć ból, ale miałam wrażenie, jakbym… spadała w bezdenną otchłań ognia.  
+Nie było przy tym gorąco ani boleśnie…  
+Raczej czułam, że bycie z ogniem to coś zupełnie naturalnego. Chyba tak to było.  
+Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej. Korzystając z okazji: dziękuję, Kierowniku.
+:::
+}}
+
 ## Ciosy
 
 {{opracowanie

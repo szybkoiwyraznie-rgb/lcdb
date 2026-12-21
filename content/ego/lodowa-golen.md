@@ -19,6 +19,10 @@ utworzono: 2026-12-19
 [[rodion|Rodion]] zna dwa sposoby na to, żeby przestać marznąć. O jednym mówiła w [[wyznanie-rodion|konfesjonale lodowego zamku]], pytając, kiedy wolno jej będzie się ogrzać. W Erozji podsuwa drugi. Zamarznięte ciało nie czuje już bólu. Chłód krępuje ruchy przeciwnika pogrążonego w Zatonięciu i osłabia jego ciosy.
 }}
 
+{{opracowanie
+Archiwalny nagłówek tego E.G.O wymienia „Baba Jaga”. Wspólny dziennik [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]] i [[wybudzony-sasiad|Wybudzonego sąsiada]] oznacza oba warianty jako Baba Jaga-B i Baba Jaga-A; opisuje ciało naszpikowane lodem, dolną połowę jak kurze nogi i lodową kosę. To bezpośrednie przypisanie katalogowe Lodowej Goleni do rodziny Baba Jaga, nie tylko podobieństwo symboli. Nie wskazuje jednak, który wariant jest jej jedynym źródłem ani jak E.G.O pozyskano w fabule.
+}}
+
 ### Baba Jaga
 
 {{model pewnosc=55 pytanie="Czy zamarznięcie pozwala ominąć pytanie o winę?"

@@ -172,6 +172,10 @@ Na konfesjonał odpowiada nie tylko skruchą, ale i warunkiem: „Sama nie wiem 
 Dopiero w finale okazuje się, skąd Rodion pochodzi — i to nie z Dystryktu 10, w którym rozgrywa się całe Canto II. Przed zamkiem rzuca [[sonya|Sonyi]]: „Myślałam, że dalej siedzisz zaszyty w [[dystrykt-25|Dystrykcie 25]]” ([[lodowy-zamek|Lodowy zamek]]), a jej rodzinne strony poznajemy z jednego zdania w lusterku: „W moich stronach był straszny ziąb. W porównaniu z tym tu jest jak w cieplarni.” ([[lcb-grzesznik-rodion|LCB Grzesznik · Rodion]]). Ziąb z rodzinnych stron wraca w lodowym zamku, a „tu jest jak w cieplarni” brzmi gorzko, gdy wiadomo już, że z tego ciepła Rodion wyjechała i nie chce wracać ([[przeszlosc-rodion|Przeszłość Rodion]]).
 }}
 
+{{opracowanie
+W dzienniku [[zamarzajacy-niewolnik-z-kopalni|Zamarzającego niewolnika]] pojawia się wspomnienie rodzinnych stron, gdzie sople miały wyrastać nawet na ludziach zamarzających podczas snu. Autor dostrzega też dolną połowę istoty podobną do kurzych nóg, a kolejny wpis opisuje lodową kosę. Obrazy te zbiegają się z katalogowym przypisaniem [[lodowa-golen|Lodowej Goleni]] do Baba Jagi; dziennik nie mówi jednak, jak Rodion pozyskała E.G.O ani który wariant Anomalii jest jego jedynym źródłem.
+}}
+
 
 
 ### Canto III

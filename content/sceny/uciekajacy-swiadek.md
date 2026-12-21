@@ -64,3 +64,7 @@ Każdy w duchu odłożył na bok kilka podejrzeń, które przyszły mu do głowy
 {{opracowanie
 [[uciekajacy-obywatel|Świadek]] nie wie, jak nazwać napastnika. Dopiero Meursault zadaje pytanie, na które można odpowiedzieć jednym słowem. Mężczyzna potwierdza, że to coś nie miało ludzkiego kształtu. Do rozpoznania Anomalii potrzeba będzie jeszcze Dantego.
 }}
+
+{{opracowanie
+Mężczyzna widział, jak uciekający wrzeszczeli, tarzali się po ziemi i płonęli. Nie mówi jednak, że napastnik bezpośrednio ich podpalił ani że właśnie on wywołał każde z tych zjawisk. Poza obcym kształtem sprawcy załoga nie ma jeszcze jego rozpoznania; z podejrzeniami odłożonymi na bok rusza dalej.
+}}

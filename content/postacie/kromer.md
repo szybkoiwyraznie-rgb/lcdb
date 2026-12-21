@@ -9,14 +9,15 @@ pierwsze_wystapienie: swieta-noc
 miejsca: [calw]
 frakcje: [n-corp, nagel-und-hammer]
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
-pojecia: [herezja, dzierzaca, protezy, zlote-galezie]
-tagi: [canto-iii, n-corp, inkwizycja, calw]
+konteksty: [demian]
+pojecia: [anomalie, znieksztalcenie, herezja, dzierzaca, protezy, zlote-galezie]
+tagi: [canto-iii, n-corp, inkwizycja, calw, boss, wzgorze-trupow]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: "Portret"
     zmiana: "Gałąź widać na ołtarzu jeszcze przed przybyciem Demiana."
     poprzednio: |
-      Kiedy [[kromer-boss|staje do walki]], wciąż próbuje narzucić Sinclairowi własną wersję jego losu. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. Dopiero gdy wzgórza zaczynają się topić, Grzesznicy widzą przed sobą [[zlote-galezie|Złotą Gałąź]].
+      Kiedy staje do walki, wciąż próbuje narzucić Sinclairowi własną wersję jego losu. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. Dopiero gdy wzgórza zaczynają się topić, Grzesznicy widzą przed sobą [[zlote-galezie|Złotą Gałąź]].
   - data: "2026-12-12 23:59"
     fragment: "Portret"
     zmiana: "Wizja jednej przyszłości nie jest zgodą Sinclaira."
@@ -70,11 +71,15 @@ Kiedy [[guido-wytrwaly|Guido]] proponuje, że zajmie się Grzesznikami, zwraca s
 }}
 
 {{opracowanie
-Kiedy [[kromer-boss|staje do walki]], próbuje nakłonić Sinclaira, by przyjął ból i poszedł za nią. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. [[zlote-galezie|Gałąź]], do której wcześniej wyciągała ręce nad ołtarzem, zostaje na widoku, gdy wzgórza się topią.
+Gdy staje do walki, próbuje nakłonić Sinclaira, by przyjął ból i poszedł za nią. [[przybycie-demiana|Demian]] jednym gestem sprawia, że znika górna połowa jej ciała. [[zlote-galezie|Gałąź]], do której wcześniej wyciągała ręce nad ołtarzem, zostaje na widoku, gdy wzgórza się topią.
 }}
 
 {{opracowanie
 [[dante|Dante]] odróżnia w [[n-corp|zapiskach o N Corp.]] organizację, którą dowodzi Kromer, od całej firmy. Na [[bezkresne-wzgorze-trupow|wzgórzu]] widać, jak daleko sięga jej władza nad [[inkwizycja-n-corp|Inkwizytorami]]. Na rozkaz, by szli na śmierć, odpowiadają, że największą radością jest być narzędziem w jej ręku.
+}}
+
+{{opracowanie
+W zapiskach N Corp. anonimowy obserwator wspomina miecz Kromer i przypuszcza, że ćwiczyła szermierkę; sam nigdy z nią nie walczył i nie zna dobrze sposobu walki N Corp. Późniejsze relacje opisują gwizd, który unieruchomił ciało autora, oraz strach i gotowość, by stawić jej czoło. Żaden z tych głosów nie jest podpisany ani nie pozwala przypisać doświadczeń Sinclairowi lub innemu Grzesznikowi ([[n-corp|N Corp.]]).
 }}
 
 ## Podróż
@@ -94,7 +99,19 @@ Kromer wchodzi do płonącego domu. Gdy Sinclair próbuje do niej dotrzeć, na [
 }}
 
 {{opracowanie
-Na trzecim piętrze lochu, w [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]], Kromer wreszcie staje twarzą w twarz — ale nie jako przeciwnik, tylko jako kapłanka. „Na najwyższym ze wzgórz stała Kromer. Ona także wyciągała ręce jak do modlitwy, ku Złotej Gałęzi spoczywającej na ołtarzu”. Mówi do Inkwizytorów, którzy powtarzają jej zdania jak litanię („Dzierżąca przemawia”, „Wstrętni są i nieczyści”), i obiecuje im nieśmiertelność: „Póki mamy złotą ofiarę, będziecie powstawać bez końca!” ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]; [[zlote-galezie|Złota Gałąź]]).
+Na trzecim piętrze lochu, w [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzu Trupów]], Kromer staje z Grzesznikami twarzą w twarz jako kapłanka. „Na najwyższym ze wzgórz stała Kromer. Ona także wyciągała ręce jak do modlitwy, ku Złotej Gałęzi spoczywającej na ołtarzu”. Mówi do Inkwizytorów, którzy powtarzają jej zdania jak litanię („Dzierżąca przemawia”, „Wstrętni są i nieczyści”), i obiecuje im nieśmiertelność: „Póki mamy złotą ofiarę, będziecie powstawać bez końca!” ([[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]; [[zlote-galezie|Złota Gałąź]]).
+}}
+
+{{opracowanie
+Gdy wypowiada słowa o „ostatecznej urazie”, Kromer znieruchomia, a jej ciało zmienia się w mięsiste wzgórze wydzielające kwas. Kwas rozpuszcza nogi Sinclaira; pozostali Grzesznicy są już roztopieni. To wciąż ona: nadal zwraca się do Sinclaira po imieniu, sięga po drugą monetę i mówi o przyszłości, którą chce z nim dzielić. Kromer przechodzi Zniekształcenie — jej ciało zmienia postać, lecz ona sama pozostaje tą samą osobą ([[uraz-kromer|Uraza Kromer]]).
+}}
+
+{{opracowanie
+Na [[bezkresne-wzgorze-trupow|Wzgórzu Trupów]] Kromer staje przed Grzesznikami sama. W nazwach jej ciosów wracają **Głębokie pchnięcie**, **Zaciśnięcie**, **Szaleńczy śmiech**, **Gwóźdź przebijający grzech**, **Oczyszczenie** i **Wymierzę ci sprawiedliwość!**. Inne nazwy związane z tą walką to **Groza gwizdania**, **Odwaga silniejsza od strachu**, **Trzeba przyjąć ból!** i **Rozkosz egzekucji**. Gwizd Kromer i strach Sinclaira stają naprzeciw jego odwagi: ona próbuje narzucić mu własną wersję przyszłości. Sama nazwa „Rozkosz egzekucji” nie dowodzi, że zabijanie jest jedynym celem Kromer; nie wiadomo też, czy bojowe Znaki są tymi, o których mówi [[znak|Sonya]] ([[uraz-kromer|Uraza Kromer]]).
+}}
+
+{{model pewnosc=80 pytanie="Czy po przemianie Kromer nadal realizuje własny zamiar?"
+Wciąż wzywa Sinclaira do siebie. [[przybycie-demiana|Demian]] przypisuje jej zarówno pragnienie zostania bogiem, jak i starania o powtórzenie Wigilii. Jej słowa sprzed przemiany i po niej układają się w jeden plan.
 }}
 
 {{opracowanie

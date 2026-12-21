@@ -21,6 +21,27 @@ Peccatulum Superbiae to grzech pychy w tej samej formie co pozostałe istoty grz
 Jego dwa ciosy są wolne i ciężkie: **Mielenie** to jedno cięcie, a **Pyszne zmiażdżenie** — dwa. Nazwy mówią o tym, czym istota jest, a nie tylko o tym, jak bije. W zestawieniu 3-22 występuje ×13 w 9 spotkaniach i bywa wsparciem, więc jest jednym z najczęstszych przeciwników całej filii (Pycha).
 }}
 
+### Dziennik obserwacji
+
+{{opracowanie
+Wpis łączy koło z techniką, dzięki której człowiek urzeczywistnia to, co sam sobie wyobraził, i z pychą, która z tego wynika. Toczące się żelastwo zdaje się obojętne na to, czy wyrywa ciało, czy miażdży trawę; może poruszać się samo, gdy „reszta toczyć się nie potrafi”. To refleksja autora o kole i technice, nie wypowiedź samej Anomalii.
+}}
+
+{{dostawa
+:::zapis
+**Wpis 1**
+
+Od dawna kołem symbolizowano technikę.
+To za jego sprawą człowiek uświadomił sobie, że potrafi nie tylko wyobrazić sobie coś, czego nie ma w przyrodzie, ale też uczynić to rzeczywistością.
+Zarazem właśnie wtedy stał się istotą pyszną.
+Dlatego pycha przybiera chyba kształt koła.
+Żelastwo zdaje się nigdy nie przestawać toczyć.
+Jakby było mu wszystko jedno, czy wyrywa przy tym strzępy ciała, czy miażdży trawę.
+Bo przecież samo potrafi się toczyć…
+A reszta toczyć się nie potrafi.
+:::
+}}
+
 ## Starcia
 
 ### Canto III

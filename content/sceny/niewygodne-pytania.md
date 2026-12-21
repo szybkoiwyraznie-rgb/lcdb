@@ -43,7 +43,7 @@ Zagadki ostatecznie nie zostały rozwiązane… ale skoro Faust tak chętnie si�
 ### Niewygodne pytania
 
 {{opracowanie
-[[dante|Dante]] spodziewa się reprymendy. Zamiast niej słyszy, że skoro o [[anomalie|Anomaliach]] mało kto w Mieście w ogóle wiedział, trudno o szczegóły nawet w [[limbus-company|Limbus Company]]. Na pytanie, czy tak łatwo mu się do tego przyznać, [[vergilius|Vergilius]] nie ma szansy odpowiedzieć. [[faust|Faust]] nie przekazuje mu tego pytania.
+[[dante|Dante]] spodziewa się reprymendy. Zamiast niej słyszy, że skoro o [[anomalie|Anomaliach]] mało kto w Mieście wiedział, trudno o szczegóły nawet w [[limbus-company|Limbus Company]]. [[faust|Faust]] jest tu pośredniczką, nie przezroczystym przewodem: przekazuje [[vergilius|Vergiliusowi]] relację z wyprawy, ale po pytaniu Dantego, czy tak łatwo przyznać się do niewiedzy, tylko drga — nie powtarza go. Późniejsze słowa o przyszłej współpracy działów nie są odpowiedzią; reakcja Vergiliusa na tę zaczepkę pozostaje nieznana.
 }}
 
 {{model pewnosc=45 pytanie="Czy Faust ma już pomysł na badania?"

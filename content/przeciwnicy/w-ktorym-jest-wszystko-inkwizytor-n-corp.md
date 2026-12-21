@@ -2,6 +2,7 @@
 typ: przeciwnik
 slug: w-ktorym-jest-wszystko-inkwizytor-n-corp
 tytul: Inkwizytor, w Którym Jest Wszystko
+tagi_karty: [N Corp., Fanatyk N Corp., Korozja Anomalii]
 streszczenie: "Inkwizytor, który zapamiętuje każdą ranę i każde słowo: jego tułów pulsuje Instynktami jak drugim sercem, a im dłużej trwa walka, tym trudniej go zatrzymać."
 frakcje: [n-corp]
 postacie: [dante]
@@ -19,6 +20,10 @@ utworzono: 2026-12-11
 
 {{opracowanie
 Jego zestaw zdolności czyta się jak katalog naśladowania. „Upiorne oczy” i „Nieudolne naśladownictwo” to spojrzenie i kontra, „Poprawienie skorupy” leczy, a „Wybuch kości” uderza dwa razy. Cztery zdolności stałe — „Pulsujące ramiona”, „Okaleczone ramiona”, „Odrastająca skorupa” i „Oczy pełne szału” — działają na ten sam Licznik Instynktów, więc walka z nim to liczenie, ile razy udało się go trafić, i czekanie, aż przestanie się regenerować. Przy czterech Instynktach wybiera atak, przy trzech lub mniej zamyka się w obronie ([[nagel-und-hammer|Nagel und Hammer]]).
+}}
+
+{{opracowanie
+Wspólny dziennik z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]] opisuje mięśnie przyczepione do kończyn i oczy, które obserwator widzi na rękach, podczas gdy te na głowie pozostają nieruchome. Autor przypuszcza, że mięśnie kierują kończynami; zapis nie wyjaśnia, co obejmuje nazwa tego Inkwizytora.
 }}
 
 {{model pewnosc=40 pytanie="Co dokładnie „jest w nim wszystko”? "

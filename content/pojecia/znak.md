@@ -83,5 +83,5 @@ W [[demian|powieści]] Max Demian wyobraża sobie ledwie uchwytną śmiałość 
 ## Gwizd Kromer
 
 {{opracowanie
-W [[kromer-boss|starciu z Kromer]] trzy Znaki wystarczają, by miejsce strachu zajęła odwaga. [[sinclair|Sinclair]] może wtedy stawić jej czoło. Sonya mówił o prowadzeniu innych, nie o liczbie Znaków.
+W [[kromer|starciu z Kromer]] trzy Znaki wystarczają, by miejsce strachu zajęła odwaga. [[sinclair|Sinclair]] może wtedy stawić jej czoło. Sonya mówił o prowadzeniu innych, nie o liczbie Znaków.
 }}

@@ -127,7 +127,7 @@ Z płomienia dobiega zrazu niewyraźny dźwięk. Dante porównuje go do ryku syc
 }}
 
 {{model
-[[spizowy-byk-lzawiacy|Spiżowy Byk]] na ulicy Gniazda nosi przydomek „Łzawiący”. „Gorący krzyk”, „Gorący płacz”, „Przelewający się smutek”. Nazwy podpowiadają, że to zwierzę cierpi. Ale kiedy [[niebieskawa-ciecz|Gregor]] próbuje uchwycić, co tym razem jest inaczej, mówi o wrzasku gapiów. Znów trudno oddzielić głos byka od ludzkich głosów.
+[[spizowy-byk-lzawiacy|Spiżowy Byk]] na ulicy Gniazda nosi przydomek „Łzawiący”. „Gorący krzyk”, „Gorący płacz”, „Przelewający się smutek”. Nazwy podpowiadają, że to zwierzę cierpi. Dziennik przy Byku dodaje obraz wnętrza: obserwator dostrzega coś przypuszczalnie ludzkiego z twarzą wyrażającą ból; notuje też wrzask, nie ustalając, kto go wydaje. Ale kiedy [[niebieskawa-ciecz|Gregor]] próbuje uchwycić, co tym razem jest inaczej, mówi o wrzasku gapiów. Znów trudno oddzielić głos byka od ludzkich głosów.
 }}
 
 ## Przewodnik, który się sprzeciwia (Piekło, pieśń XXX)

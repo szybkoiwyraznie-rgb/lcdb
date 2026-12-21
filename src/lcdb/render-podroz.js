@@ -47,7 +47,30 @@ function listaScenHtml(sceny, { otwarta = false } = {}) {
   </details>`;
 }
 
-/** Rozdziały, w których postać ma Podróż albo sceny — w kolejności opowieści. */
+/** Etapy walk postaci wymienionych w zestawieniach; bez tworzenia osobnej karty przeciwnika. */
+function listaEtapowWalkiHtml(starcia) {
+  const strony = dajDane().strony;
+  return `<details class="sceny-rozdzialu">
+    <summary>Etapy walki — ${starcia.length}</summary>
+    <ol class="lista-scen-zrodlowa">
+      ${starcia.map((st) => {
+        const epizod = st.epizod ? strony[st.epizod] : null;
+        const nazwa = epizod
+          ? `<a href="${hrefDlaSlug(epizod.slug, 'epizod')}"><strong>${escapeHtml(epizod.tytul)}</strong></a>`
+          : `<strong>Etap ${escapeHtml(st.etap)}</strong>`;
+        const ciosy = (st.ciosy ?? []).length > 0
+          ? `<p class="meta">Ciosy: ${st.ciosy.map(escapeHtml).join(', ')}</p>`
+          : '';
+        return `<li>
+          <span class="scena-nr">${escapeHtml(st.etap)}</span>
+          <div>${nazwa}${ciosy}</div>
+        </li>`;
+      }).join('\n      ')}
+    </ol>
+  </details>`;
+}
+
+/** Rozdziały, w których postać ma Podróż, sceny albo starcia — w kolejności opowieści. */
 export function rozdzialyPostaci(strona) {
   const boks = (strona.boksy ?? []).find((b) => b.tytul === 'Podróż');
   const { wstep, podsekcje } = podzielPodroz(boks?.html ?? '');
@@ -57,8 +80,9 @@ export function rozdzialyPostaci(strona) {
     const ozn = oznaczenieRozdzialu(r);
     const pod = podsekcje.find((p) => p.tytul === ozn) ?? null;
     const sc = sceny.get(r.slug) ?? [];
-    if (!pod && sc.length === 0) continue;
-    wynik.push({ rozdzial: r, oznaczenie: ozn, pod, sceny: sc });
+    const starcia = (strona.starcia ?? []).filter((st) => st.rozdzial === r.slug);
+    if (!pod && sc.length === 0 && starcia.length === 0) continue;
+    wynik.push({ rozdzial: r, oznaczenie: ozn, pod, sceny: sc, starcia });
   }
   return { wstep, rozdzialy: wynik };
 }
@@ -66,7 +90,7 @@ export function rozdzialyPostaci(strona) {
 /** Wnętrze boksu „Podróż” na karcie postaci: spis rozdziałów z zajawkami. */
 export function podrozHtml(strona) {
   const { wstep, rozdzialy } = rozdzialyPostaci(strona);
-  const czesci = rozdzialy.map(({ rozdzial: r, oznaczenie, pod, sceny }) => {
+  const czesci = rozdzialy.map(({ rozdzial: r, oznaczenie, pod, sceny, starcia }) => {
     const href = hrefPodrozy(strona.slug, r.slug);
     const akapity = pod ? liczbaAkapitow(pod.tresc) : 0;
     const zajawka = pod ? zajawkaPodrozy(pod.tresc) : '';
@@ -75,6 +99,7 @@ export function podrozHtml(strona) {
       <p class="meta podroz-rozdzial-tytul"><a href="${hrefDlaSlug(r.slug, 'rozdzial')}">${escapeHtml(r.tytul)}</a></p>
       ${zajawka ? `<p class="podroz-zajawka">${escapeHtml(zajawka)}</p>` : ''}
       ${pod ? `<p class="podroz-dalej"><a href="${href}">Cała Podróż: ${escapeHtml(oznaczenie)} →</a> <span class="meta">${akapity} ${odmiana(akapity, ['akapit', 'akapity', 'akapitów'])}</span></p>` : ''}
+      ${starcia.length > 0 ? listaEtapowWalkiHtml(starcia) : ''}
       ${sceny.length > 0 ? listaScenHtml(sceny) : ''}
     </div>`;
   });
@@ -127,6 +152,7 @@ export function renderPodrozRozdzialu(strona, slugRozdzialu, { pasek = '' } = {}
   const boks = `<section class="boks boks-podroz" id="podroz">
     <h2>Podróż — ${escapeHtml(biezacy.oznaczenie)}</h2>
     ${tresc}
+    ${biezacy.starcia.length > 0 ? listaEtapowWalkiHtml(biezacy.starcia) : ''}
     ${biezacy.sceny.length > 0 ? listaScenHtml(biezacy.sceny, { otwarta: !biezacy.pod }) : ''}
   </section>`;
 

@@ -187,6 +187,10 @@ Gdy zza drzwi sali prywatnej dobiega huk, każe: „Cofaj szybko zegar.” — p
 Dopowiada jedno o propagandzie Gregora: „Co ty odstawiasz?” ([[kawalek-papieru|Kawałek papieru]]).
 }}
 
+{{opracowanie
+W rozmowie zapisanej w dzienniku [[silniejszy-serio|Silniejszego? Serio?]] Heathcliff słyszy swoje imię i pyta, skąd rozmówczyni wiedziała, że to on. Zapis nie wyjaśnia, skąd go zna.
+}}
+
 
 ### Canto III
 
@@ -216,6 +220,10 @@ W etapie 3-16 [[sinclair|Sinclair]] powołuje się na zdanie, którego Heathclif
 
 {{opracowanie
 W [[ostatni-strzal|uścisku Guida]] Dante przypomina sobie, jak Heathcliff chciał sprawdzić, co mieści się w zegarze. „Szkoda, Heathcliff. Że przegapisz taką wyjątkową chwilę…” Tym razem to Kierownik kończy w myślach żart, który zaczął Heathcliff.
+}}
+
+{{opracowanie
+W rozmowie dołączonej do wspólnego dziennika [[pracy-naprzod-inkwizytor-n-corp|Prącego naprzód Inkwizytora]] i [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytora, w Którym Jest Wszystko]] ktoś zwraca się do Heathcliffa po imieniu, prosząc, by nie wszczynał kłótni i powstrzymał się od przekleństw w obserwacji. Pozostałe kwestie nie mają oznaczonych nadawców; nie przypisuję mu wcześniejszej uwagi o ręce ani skargi na przymus pisania.
 }}
 
 ### Intervallo I
