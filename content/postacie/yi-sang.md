@@ -225,6 +225,10 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 [[propozycja-pracy|Na wieść o plakietce z własnym imieniem milczy]]. Przywykł już do życia wypchanego okazu. Pragnienie, z którym przyszedł do firmy, nazywa mrzonką. Pytany, czemu mimo to wsiadł, wspomina obolałe stopy i ulewę.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] dopowiada do wyjaśnień Dongranga o transie: kto w zamkniętym, cichym miejscu raz po raz słyszy, że jest robakiem, temu w podświadomości zagnieżdża się obraz robaka. Gdy spór Dongranga z Dongbaek wraca, każe obojgu przestać.
+}}
+
 ## Relacje
 
 {{opracowanie

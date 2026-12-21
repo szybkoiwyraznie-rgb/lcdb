@@ -80,6 +80,10 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 [[wiek-bez-techniki|Rozpoznaje Marile’a]] z rozmowy w [[b-corp|B Corp.]]. Zapewnia Dongranga, że wolał K Corp., ale za mało wierzył we własne zdolności, by poprzestać na jednym podaniu. Widok ciał odbiera mu resztę swobody. Zasłania usta i wybiega.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] broni ampułek regeneracyjnych własnym przykładem: po raz pierwszy przyznaje na głos, że sam kiedyś dostał zastrzyk, po czym skacze do kadzi pełnej nierozcieńczonych łez. Na powierzchnię wypływa tylko kilka pęcherzyków. Dongrang mówi, że ciała nie wyłowimy, i dodaje, że dobrze się stało, iż do końca był z nich dumny.
+}}
+
 ## Relacje
 
 {{opracowanie

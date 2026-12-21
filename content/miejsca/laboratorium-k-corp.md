@@ -75,6 +75,10 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 [[pierwsza-klasa|Dongrang wskazuje sam szczyt budynku]]. Właśnie tam mieści się sala projekcyjna. Żeby utrudnić dostęp, można równie dobrze budować wysoko, jak głęboko pod ziemią. Dongrang ma już zgodę i liczy na skrócenie procedur w czasie kryzysu.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W środku]] jest ciemno, a pod sufitem wisi coś, co — jak mówi Dongrang — płacze za zebranych. Stoi tam też kadź pełna łez, źródło ampułek regeneracyjnych. [[samjo|Samjo]] skacze do niej, by bronić techniki, i nie wynurza się. [[dongbaek|Dongbaek]] czekała w sali w Zasłonie i zapowiada, że po zabójstwie Yi Sanga i Dongranga przejmie Osobliwość, by spalić ją w spalarce pojęć.
+}}
+
 ## Stanowisko dla Yi Sanga
 
 {{opracowanie

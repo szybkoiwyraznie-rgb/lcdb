@@ -84,6 +84,10 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 [[propozycja-pracy|Ryōshū widziała imię Yi Sanga na pustym biurku]]. Dante podejrzewa, że dyrektor szykował przyjacielowi posadę. Sam Dongrang nie składa przy nich takiej oferty.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] wyjaśnia, czym są łzy: przywracają pierwotny kształt, a ampułki działają dopiero po oczyszczeniu i rozcieńczeniu wyobrażeniami. Gdy Samjo skacze do kadzi, mówi tylko, że sekretarz nic nie wiedział o łzach w stanie nierozcieńczonym i że ciała nie wyłowimy.
+}}
+
 ## Relacje
 
 {{opracowanie

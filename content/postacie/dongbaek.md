@@ -27,6 +27,10 @@ Dante najpierw czuje duszący zapach kwiatów. Dopiero później widzi [[zlote-g
 [[sprytny-zloczynca|Outis nazywa ją przywódczynią Sojuszu]]. Gregor podejrzewa, że razem z Gałęzią jest już w laboratorium. Nikt z grupy jeszcze jej tam nie widział.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] czekała na nich w Zasłonie. Mówi Dongrangowi, że łzy zabijają tak samo, jak ratują, i żąda, by Osobliwość na zawsze unicestwić w spalarce pojęć. Zapowiada, że zabije Yi Sanga i Dongranga, a potem przejmie Osobliwość i ją spali.
+}}
+
 ## Relacje
 
 {{opracowanie

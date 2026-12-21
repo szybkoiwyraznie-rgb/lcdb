@@ -137,3 +137,9 @@ Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która
 {{model pewnosc=65 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
 W [[chwalebna-przeszlosc|wiadomości]] Shrenne zestawia utratę ręki, przywiązanie do ampułek i cierpienie, którym ktoś płaci za cudzy dobrobyt. Pisała o tym jeszcze przed śmiercią trójki towarzyszy. Może więc mówiąc o nieustających łzach, miała na myśli kogoś, kto musi płakać tak długo, jak długo K Corp. chce leczyć ludzi. Sama jednak przyznaje, że do czegoś nie miała dostępu. Nie wiemy, co zdołała sprawdzić.
 }}
+
+## Kadź łez
+
+{{opracowanie
+W [[sala-projekcyjna|sali projekcyjnej]] [[dongrang|Dongrang]] nazywa źródło ampułek regeneracyjnych: kadź pełną łez. Łzy przywracają rzeczom ich pierwotny kształt; dzisiejsze ampułki powstają z łez oczyszczanych raz po raz i działają dopiero po rozcieńczeniu ludzkimi wyobrażeniami. Sama łza, bez interpretacji, cofa człowieka do źródłowej postaci — [[samjo|Samjo]], który wskoczył do kadzi, nie wynurzył się, a ciała nie udało się wyłowić. Dongrang przypuszcza, że stał się w tych łzach czymś na kształt pierwowzoru człowieka; to jego przypuszczenie, nie obserwacja.
+}}
