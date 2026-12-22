@@ -90,3 +90,13 @@ Wigilia kończy się w tym samym miejscu, ale już bez domu. „Zwykle już przy
 {{opracowanie
 W świecie [[dzierzaca-faust|Faust z N Corp.]] na mapie poplamionej krwią i smarem przybywa czerwieni. Dzierżąca wciąż obrysowuje to samo miasteczko. W dłoni trzyma wielki gwóźdź.
 }}
+
+## Nazwa
+
+{{kwerenda
+Calw to miasto w Wirtembergii, w którym 2 lipca 1877 roku urodził się Hermann Hesse, autor *Demiana*. {{zrodlo tytul="Hermann Hesse — Wikipedia" adres="https://en.wikipedia.org/wiki/Hermann_Hesse" data="2026-12-21"}}
+}}
+
+{{model pewnosc=70 pytanie="Czy Calw z opowieści bierze nazwę z rodzinnego miasta Hessego?"
+Miasteczko jest domem Sinclaira, którego nazwisko i przewodnika Demiana kronika wiąże z powieścią Hessego ([[demian|Demian]]). Nazwa rodzinnego miasta autora *Demiana* powtarza się tu jako miejsce dzieciństwa tego samego chłopca. Opowieść nie wyjaśnia jednak, skąd wzięła się nazwa Calw ani czy Hesse stoi za nią wprost.
+}}

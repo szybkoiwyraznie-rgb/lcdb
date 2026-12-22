@@ -1,3 +1,7 @@
+## 2026-12-21 — Calw Hessego i czwarta zapałka
+
+Druga tura przeglądu ukrytych odniesień. [[calw|Calw]] powtarza nazwę rodzinnego miasta Hermanna Hessego — autora *Demiana*, którego ślady prowadziły już do Kromer. Podstawowe E.G.O Yi Sanga [[z-lotu-wrony|Z lotu wrony]] nosi tytuł jego cyklu 오감도, a [[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]] liczy zapałki jak baśń Andersena, w której czwarta pokazuje zmarłą babcię. Fikser [[siegfried|Siegfried]] zestawia się z mitycznym smokobójcą, którego sława wyprzedzała czyny, a losowanie ofiary przy [[kalendarz-zaglady|Kalendarzu Zagłady]] przypomina losowanie Shirley Jackson, gdzie wspólnota sama wybiera ofiarę.
+
 ## 2026-12-21 — Gwizd Kromera i kamelie Dongbaek
 
 Przegląd ukrytych odniesień w rozegranym materiale. [[kromer|Kromer]] nosi imię dręczyciela Sinclaira z *Demiana*: u Hessego Franz Kromer maltretuje chłopca, aż ten trafia pod opiekę Demiana, a tu Kromer woła Sinclaira gwizdem i przez głośnik, poznawszy go w szkole. [[dongbaek|Dongbaek]] znaczy po koreańsku „kamelia” — tak nazywa się jej E.G.O, a tytuł opowiadania Gim Yu-jeonga „Kamelie” wyszedł z tego samego literackiego Koła Dziewięciu co Yi Sang. Nazwa [[biale-noce-i-ciemne-dni|Białych Nocy i Ciemnych Dni]] zestawia jasne noce z tytułem opowiadania Dostojewskiego, [[spizowy-byk-lzawiacy|Spiżowy Byk]] przywołuje spiżowego byka Falarisa, a [[stowarzyszenie-shi|Shi]] — japońskie „cztery”, brzmiące jak „śmierć”. Uzupełniono też łacińskie nazwy Peccatulum Luxuriae i Peccatulum Superbiae, których brakowało przy pozostałych grzeszkach.

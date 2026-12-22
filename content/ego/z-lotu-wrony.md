@@ -33,3 +33,13 @@ Po trafieniu to towarzysze Yi Sanga nabierają rozpędu, a przeciwnik słabnie. 
 - **Wyzwolenie E.G.O:** i być wolnym.
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+*Widok z lotu wrony* (오감도, *Ogamdo*) to cykl wierszy Yi Sanga, zaliczany do jego najbardziej znanych utworów. {{zrodlo tytul="Yi Sang — Wikipedia" adres="https://en.wikipedia.org/wiki/Yi_Sang" data="2026-12-21"}}
+}}
+
+{{model pewnosc=80 pytanie="Czy nazwa E.G.O Z lotu wrony pochodzi od cyklu 오감도?"
+Podstawowe E.G.O [[yi-sang|Yi Sanga]] nosi tytuł, który w kronice pada już jako tytuł cyklu poety, od którego Grzesznik wziął imię. W kwestiach sprzęt każe „Rozbić klatkę” i „być wolnym”; tytuł z lotu ptaka zostawia widok z góry, do którego wraca też opis w Opisie. Zbieżność tytułu jest ścisła; opowieść nie nazywa jednak E.G.O wprost imieniem wiersza.
+}}
