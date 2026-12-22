@@ -77,3 +77,9 @@ Faust mówi o sprawcy. Dante spodziewa się, że strażnicy rozbiorą na częśc
 {{opracowanie
 W [[fikser-warsztatu-rozany-klucz-meursault|biurze Różanego Klucza]] Meursault zabiega o rejestrację narzędzia. Tabu stanowi nieautoryzowany obrót. [[fikser-warsztatu-rozany-klucz-gregor|Gregor]] może tymczasem bez zgody [[stowarzyszenie-tres|Tres]] pracować nad maszyną, której sam używa.
 }}
+
+## Tabu wskrzeszania
+
+{{opracowanie
+[[nic-4-49|W przebudowującym się laboratorium]] [[outis|Outis]] mówi, że o pełnym wskrzeszaniu zmarłego nie słyszała nawet w czasie wojny i że taka technika nie może się szerzyć w Mieście. [[faust|Faust]] dopuszcza, że może naruszać nawet Tabu ustanowione przez Głowę.
+}}

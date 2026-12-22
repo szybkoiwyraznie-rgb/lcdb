@@ -76,3 +76,9 @@ W [[lodowy-zamek|lodowym zamku]] Sonya wiąże powstanie konfesjonału dla Rodio
 {{model pewnosc=70 pytanie="Czy drzwi przed właścicielem Baru u Eunbong prowadzą do jego Głębi Jaźni?"
 Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet przy stole trwa spór o kurczaka. Teraz przez Dantego [[podkladka-pod-ramen|przepływają obrazy kradzieży]], której sam nie widział. Podobnie jak u Gregora, droga zdaje się prowadzić w cudzą pamięć. Nikt jednak nie nazywa tego miejsca Głębią Jaźni ani nie wskazuje tam Złotej Gałęzi.
 }}
+
+## Przebudowa bez Głębi
+
+{{opracowanie
+[[nic-4-49|W przebudowującym się laboratorium]] [[ishmael|Ishmael]] dziwi się, że Gałąź przekształca istniejącą przestrzeń, choć Grzesznicy jeszcze nie weszli do Głębi Jaźni. [[faust|Faust]] odpowiada, że wszyscy są pierwszymi świadkami, a rachunek prawdopodobieństwa każe spodziewać się więcej zjawisk, których nikt nie zna.
+}}

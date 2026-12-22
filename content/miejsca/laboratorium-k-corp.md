@@ -88,3 +88,9 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 [[propozycja-pracy|Ryōshū zapamiętała plakietkę z imieniem Yi Sanga]]. Przy stanowiskach zmarłych zostały słodycze. To biurko wyróżniało się pustką.
 }}
+
+## Przebudowujące się laboratorium
+
+{{opracowanie
+[[nic-4-49|Po przebiciu Dongbaek]] budynek zaczyna się gnieść i wykrzywiać, a zmarli pracownicy i ochroniarze K Corp. wstają do walki — [[wskrzeszony-ochroniarz-k-corp|Wskrzeszony ochroniarz K Corp.]], [[wskrzeszony-pracownik-1-klasy-k-corp|Wskrzeszony pracownik 1. klasy K Corp.]] i ich warianty wracają też w fali etapu 4-50.
+}}

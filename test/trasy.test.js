@@ -260,9 +260,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'ocalala-pracownica-lobotomy-corporation-faust',
     'sredni-mlot-n-corp-don-quixote',
     'sredni-mlot-n-corp-rodion',
+    'szef-gangu-tingtang-hong-lu',
     'zastepca-kierownika-lccb-ishmael',
     'zastepca-kierownika-lccb-rodion',
-  ].sort(), 'Season 1: Orientation — dziewięć Tożsamości');
+  ].sort(), 'Season 1: Orientation — dziesięć Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu', 'pierwszy-oficer-pequoda-yi-sang'].sort(), 'Season 3: Bon Voyage — trzy Tożsamości');
@@ -461,7 +462,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 24, 'dwanaście podstawowych i dwanaście wyłącznych E.G.O');
+  assert.equal(ega.length, 25, 'dwanaście podstawowych i trzynaście wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

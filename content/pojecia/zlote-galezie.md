@@ -205,6 +205,12 @@ Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust m�
 [[pak|W Pąku]] Gałąź wraca w rękach [[dongrang|Dongranga]]: przebija nią rozkwitającą [[dongbaek|Dongbaek]] i nazywa to swoim ostatnim aktem miłosierdzia. Gałąź zabrana z filii służy tu przeciw samej napastniczce.
 }}
 
+## Wskrzeszenie bez woli
+
+{{opracowanie
+[[nic-4-49|Po przebiciu Dongbaek]] Złota Gałąź rozbłysła i przebudowuje [[laboratorium-k-corp|laboratorium]]: budynek się gniecie, a zmarli pracownicy K Corp. dźwigają się z ziemi. [[meursault|Meursault]] zauważa, że to nie pełna regeneracja — po prostu żyją, bez świadomości i rozumu. [[faust|Faust]] zestawia to z wskrzeszeniem przez synchronizację z Dantem i dopuszcza, że technika może naruszać Tabu ustanowione przez Głowę ([[tabu-miasta|Tabu Miasta]]).
+}}
+
 ## Obietnica firmy
 
 {{opracowanie

@@ -1,3 +1,7 @@
+## 2026-12-21 — Nic i wskrzeszeni pracownicy
+
+Po przebiciu Dongbaek Złota Gałąź przebudowuje [[laboratorium-k-corp|laboratorium]] i podnosi zmarłych pracowników bez woli i rozumu — to fala w [[nic-4-49|Etapie 4-49]], powtórzona w etapie 4-50. Do tego nowy sprzęt [[mydlenie-oczu|Mydlenie Oczu]] Gregora oraz lustrzany [[szef-gangu-tingtang-hong-lu|Szef gangu Tingtang]] Hong Lu, którego historia o kole fortuny kończy się groźbą rzezi.
+
 ## 2026-12-21 — Audyt spójności po Canto IV
 
 Przegląd spójności po Canto IV, Kronikach anomalii i nowych Tożsamościach. Uzupełnione wpisy w [[osobliwosc|Osobliwości]] (źródło ampułek z łez; kobieta za Zasłoną, o której pisała Shrenne w „nieustających łzach”), domknięty ślad [[zlote-galezie|Złotej Gałęzi]] w [[pak|Pąku]], nowe [[kolo-dziewieciu|Koło Dziewięciu]] w [[n-corp|N Corp.]] oraz wpisy Podróży [[gubo|Gubo]] i [[rodion|Rodion]] dla scen 4-47 i 4-48. Szczegóły w audycie `docs/audits/2026-12-21-audyt-spojnosci-canto-iv.md`.
