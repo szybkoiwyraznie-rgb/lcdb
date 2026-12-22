@@ -1,3 +1,7 @@
+## 2026-12-21 — Gwizd Kromera i kamelie Dongbaek
+
+Przegląd ukrytych odniesień w rozegranym materiale. [[kromer|Kromer]] nosi imię dręczyciela Sinclaira z *Demiana*: u Hessego Franz Kromer maltretuje chłopca, aż ten trafia pod opiekę Demiana, a tu Kromer woła Sinclaira gwizdem i przez głośnik, poznawszy go w szkole. [[dongbaek|Dongbaek]] znaczy po koreańsku „kamelia” — tak nazywa się jej E.G.O, a tytuł opowiadania Gim Yu-jeonga „Kamelie” wyszedł z tego samego literackiego Koła Dziewięciu co Yi Sang. Nazwa [[biale-noce-i-ciemne-dni|Białych Nocy i Ciemnych Dni]] zestawia jasne noce z tytułem opowiadania Dostojewskiego, [[spizowy-byk-lzawiacy|Spiżowy Byk]] przywołuje spiżowego byka Falarisa, a [[stowarzyszenie-shi|Shi]] — japońskie „cztery”, brzmiące jak „śmierć”. Uzupełniono też łacińskie nazwy Peccatulum Luxuriae i Peccatulum Superbiae, których brakowało przy pozostałych grzeszkach.
+
 ## 2026-12-21 — Pąk i woń mogiły
 
 W [[pak|Pąku]] [[dongrang|Dongrang]] odtwarza paszę z Gniazda K Corp.: ucieczka Anomalii była jego eksperymentem dla łez, a rekordowy ich poziom zawdzięcza też ludziom N Corp. [[dongbaek|Dongbaek]] przyznaje, że chciała zakopać odkrytą technikę dla przyszłych ludzi, i rozkwita jako [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], wsparta [[kwiat-bliski-rozkwitu|Kwiatem Bliskim Rozkwitu]] i [[rozkwitly-kwiat|Rozkwitłym Kwiatem]]. Po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swój ostatni akt miłosierdzia — i mówi o nowym Kole Dziewięciu w N Corp. Do tego dochodzi wyłączny sprzęt E.G.O Hong Lu [[odrzucenie|Odrzucenie]].

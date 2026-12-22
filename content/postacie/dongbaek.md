@@ -48,3 +48,17 @@ Dongrang chce odzyskać zdjęcie, ale to do Yi Sanga Dongbaek mówi o wyborze. P
 {{opracowanie
 [[pierwsza-klasa|Według Dongranga]] ruszyła do sali projekcyjnej. Nie mówi, skąd o tym wie ani czego miałaby tam szukać.
 }}
+
+## Imię
+
+{{kwerenda
+Po koreańsku 동백 (dongbaek) znaczy „kamelia”. {{zrodlo tytul="동백 — Wiktionary" adres="https://en.wiktionary.org/wiki/%EB%8F%99%EB%B0%B1" data="2026-12-21"}}
+}}
+
+{{kwerenda
+Gim Yu-jeong (김유정) należał do Guinhoe — literackiego Koła Dziewięciu, do którego należał też [[yi-sang|Yi Sang]]. W 1936 roku opublikował opowiadanie „Kamelie” (동백꽃, *Dongbaekkkot*). {{zrodlo tytul="Gim Yujeong — Wikipedia" adres="https://en.wikipedia.org/wiki/Gim_Yujeong" data="2026-12-21"}}
+}}
+
+{{model pewnosc=75 pytanie="Czy imię Dongbaek przywołuje kamelię z Koła Dziewięciu?"
+Jej E.G.O nosi nazwę Kamelii, a w sali projekcyjnej i w Pąku płatki, pąki i woń pokrywają całe jej wystąpienie ([[pak|Pąk]]). Tytuł opowiadania kolegi z tego samego literackiego Koła Dziewięciu brzmi tak samo jak jej imię. Zbieżność imienia, sprzętu i kwiatów jest mocna; opowieść nie wyjaśnia jednak, czy kamelia znaczy tu więcej niż słowo.
+}}

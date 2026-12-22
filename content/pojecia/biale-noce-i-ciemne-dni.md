@@ -32,6 +32,14 @@ interpretacje:
 Wstrząsające wydarzenia, które doprowadziły do upadku [[lobotomy-corporation|Lobotomy Corporation]], dawnego [[skrzydla|Skrzydła]] zaopatrującego całe Miasto w prąd. Zanim ta nazwa padła w objaśnieniach spisanych dla Kierownika, [[ishmael|Ishmael]] nawiązywała do tej katastrofy półsłówkiem przed wejściem do ruin filii: „A przecież od ‘tamtego’ nie mogło minąć wiele czasu.” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}
 
+{{kwerenda
+*Białe noce* to opowiadanie Fiodora Dostojewskiego z 1848 roku, osadzone w Petersburgu podczas „białych nocy” — zjawiska, w którym słońce ledwie zachodzi za horyzont i niebo pozostaje jasne długo po północy. {{zrodlo tytul="White Nights (short story) — Wikipedia" adres="https://en.wikipedia.org/wiki/White_Nights_(short_story)" data="2026-12-21"}}
+}}
+
+{{model pewnosc=45 pytanie="Czy nazwa Białych Nocy przywołuje opowiadanie Dostojewskiego?"
+Katastrofa L Corp. nosi imię jasnych nocy zestawionych z ciemnymi dniami. Pierwszy człon nazwy zgadza się z tytułem opowiadania, a jasność nocy to cecha zjawiska, od którego bierze tytuł. Drugi człon — ciemne dni — już do Dostojewskiego nie należy, a opowieść nie wiąże nazw wydarzenia z żadną książką.
+}}
+
 ## Skutki w Mieście i w filiach
 
 {{opracowanie

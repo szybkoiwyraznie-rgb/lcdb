@@ -75,3 +75,13 @@ Dante zaznacza, że wynajęcie Fiksera ze Stowarzyszenia kosztuje majątek. O kl
 {{opracowanie
 [[ishmael|Ishmael]] podejrzewa Shi o [[czerwona-linia|zabicie Shrenne]]. Tylko Ryōshū zauważyła obecność zabójców. Dlatego Ishmael wyklucza Sekcje 5 i 6. Nie podaje numeru tej, która przyjęła zlecenie.
 }}
+
+## Nazwa
+
+{{kwerenda
+Japońskie 四 (shi) znaczy „cztery”, a 死 (shi) — „śmierć”; obie wymowy brzmią tak samo. {{zrodlo tytul="四 — Wiktionary" adres="https://en.wiktionary.org/wiki/%E5%9B%9B" data="2026-12-21"}} {{zrodlo tytul="死 — Wiktionary" adres="https://en.wiktionary.org/wiki/%E6%AD%BB" data="2026-12-21"}}
+}}
+
+{{model pewnosc=60 pytanie="Czy Shi to japońskie „cztery”, brzmiące jak „śmierć”?"
+Inne stowarzyszenia noszą liczebniki w obcych językach: Zwei znaczy po niemiecku „dwa”, Cinq po francusku „pięć”, Liu po chińsku „sześć”, a Seven po angielsku „siedem”. Shi specjalizuje się w zabójstwach, więc homofon „śmierci” pasuje do jego rzemiosła. Opowieść nie podaje jednak zapisu nazwy znakami, a sama wymowa nie rozstrzyga, który znak stoi za nazwą.
+}}

@@ -51,3 +51,17 @@ Nawet bez słów dało się to zrozumieć.
 - Etap 3-22, trzecie piętro: Spotkanie 31 „Walka z Anomalią” (sektor 7, „Plac obrzędów”) — ×3, poziom 29, obok [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytora, w Którym Jest Wszystko]]. Trzy sztuki w jednej fali to największa grupa Luxuriae w kronice ([[uliczka-w-poludniowym-sloncu|Uliczka w południowym słońcu]]).
 
 }}
+
+## Nazwa
+
+{{kwerenda
+*Peccatulum* to po łacinie *grzeszek* — drobny występek, mniejsze przewinienie. {{zrodlo tytul="Peccatulum — Latin-English dictionary" adres="https://dictzone.com/latin-english-dictionary/peccatulum" data="2026-12-01"}}
+}}
+
+{{kwerenda
+*Luxuria* to po łacinie rozpusta, żądza; w teologii chrześcijańskiej żądza ciała (*luxuria*) jest jednym z siedmiu grzechów głównych. {{zrodlo tytul="luxuria — Wiktionary" adres="https://en.wiktionary.org/wiki/luxuria" data="2026-12-21"}} {{zrodlo tytul="Lust (deadly sin) — Wikipedia" adres="https://en.wikipedia.org/wiki/Lust_(deadly_sin)" data="2026-12-21"}}
+}}
+
+{{model
+*Luxuriae* to dopełniacz łacińskiego *luxuria* — rozpusta, żądza. Peccatulum Luxuriae znaczy więc „grzeszek rozpusty” — jeden z siedmiu grzechów głównych.
+}}

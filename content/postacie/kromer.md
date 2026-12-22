@@ -147,3 +147,13 @@ Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła 
 {{opracowanie
 **[[sinclair|Sinclair]].** W [[szyb-wentylacyjny|szkole]] każe mu zawsze nosić obie monety przy sobie. W [[wigilia|Wigilię]] zabiera pierwszą i zapowiada, że go zawoła. Gdy w Calw rzeczywiście woła go przez [[swieta-noc|głośnik]], Sinclair od razu wie, gdzie jej szukać. Dopiero [[przybycie-demiana|Demian]] mówi Dantemu, że próbowała odtworzyć okoliczności utraty pierwszej monety.
 }}
+
+## Imię
+
+{{kwerenda
+Franz Kromer to starszy chłopiec z *Demiana* Hermanna Hessego (1919): dręczyciel Emila Sinclaira, narratora powieści, którego psychiczne znęcanie się popycha chłopca ku Maxowi Demianowi — koledze i mentorowi. {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-12-21"}}
+}}
+
+{{model pewnosc=80 pytanie="Czy Kromer z Calw przywołuje Franza Kromera z [[demian|Demiana]]?"
+U Hessego dręczyciel Sinclaira wzywa chłopca gwizdem, a Demian jest przewodnikiem, który go uwalnia. Tu Kromer poznała Sinclaira w szkole, woła go przez głośnik i gwizdem budzi jego strach, a Demian naprawdę staje się jego przewodnikiem po dwóch światach. Zbieżność imion, szkoły i gwizdu jest mocna; opowieść nie mówi jednak, ile jest w niej zamierzonej gry, a ile wspólnego słownika powieści o chłopcu między dwoma światami.
+}}
