@@ -1,3 +1,7 @@
+## 2026-12-21 — Noc Walpurgii, Pequod i czarna chmura Kurokumo
+
+Trzecia tura przeglądu ukrytych odniesień. Nazwa [[noc-walpurgii|Nocy Walpurgii]] pochodzi ze sabatu czarownic na Brocken z *Fausta* Goethego, a [[pequod|Załoga Pequoda]] odwraca role z *Moby-Dicka* Melville’a: Ishmael, narrator powieści, dowodzi tu statkiem jako kapitan. „Kurokumo” znaczy po japońsku „czarna chmura”, a rangi Klanu pochodzą z hierarchii yakuzy; [[ekipa-tieqiu|Ekipa Tieqiu]] nosi po chińsku nazwę „żelaznej kuli”.
+
 ## 2026-12-21 — Calw Hessego i czwarta zapałka
 
 Druga tura przeglądu ukrytych odniesień. [[calw|Calw]] powtarza nazwę rodzinnego miasta Hermanna Hessego — autora *Demiana*, którego ślady prowadziły już do Kromer. Podstawowe E.G.O Yi Sanga [[z-lotu-wrony|Z lotu wrony]] nosi tytuł jego cyklu 오감도, a [[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]] liczy zapałki jak baśń Andersena, w której czwarta pokazuje zmarłą babcię. Fikser [[siegfried|Siegfried]] zestawia się z mitycznym smokobójcą, którego sława wyprzedzała czyny, a losowanie ofiary przy [[kalendarz-zaglady|Kalendarzu Zagłady]] przypomina losowanie Shirley Jackson, gdzie wspólnota sama wybiera ofiarę.

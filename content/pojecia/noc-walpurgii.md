@@ -37,3 +37,13 @@ Zapis mówi o niej raz jak o „okresie”, który „nadchodzi od czasu do czas
 - Taka pora nadchodzi chyba od czasu do czasu, a sądząc ze słów Faust, która nigdy nie mówi wszystkiego, następna Noc Walpurgii może wyglądać inaczej niż ta.
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+Walpurgisnacht, po polsku Noc Walpurgii, przypada w noc z 30 kwietnia na 1 maja. W tradycji niemieckiej tego wieczoru czarownice zlatują się na Blocksberg, zwany też Brocken od najwyższego szczytu Harzu. Scena *Noc Walpurgii* w pierwszej części *Fausta* Goethego (1808) pokazuje Fausta i Mefistofelesa na Brocken podczas sabatu czarownic. {{zrodlo tytul="The Brocken — Faust" adres="https://www.faust.com/legend/the-brocken/" data="2026-12-21"}}
+}}
+
+{{model pewnosc=60 pytanie="Skąd nazwa Noc Walpurgii?"
+O oknie wydobycia Dante dowiaduje się od [[faust|Faust]] — u Goethego to Faust idzie z Mefistofelesem na sabat w Noc Walpurgii ([[faust-goethego|Faust Goethego]]). Nazwa wraca po niemiecku w oznaczeniach pochodzenia kart: [[zal|Żal]] i [[fikser-biura-hak-hong-lu|Fikser Biura Hak]] pochodzą z „Walpurgisnacht - I”.
+}}
