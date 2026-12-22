@@ -69,6 +69,10 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 }}
 
 {{opracowanie
+[[pak|W Pąku]] przywódczyni Sojuszu ginie: [[dongrang|Dongrang]] przebija [[dongbaek|Dongbaek]] Złotą Gałęzią, nazywając to ostatnim aktem miłosierdzia. Wcześniej zapowiadała, że po zabójstwie Yi Sanga i Dongranga przejmie Osobliwość, by spalić ją w spalarce pojęć.
+}}
+
+{{opracowanie
 W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}
 

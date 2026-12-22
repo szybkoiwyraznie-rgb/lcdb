@@ -1,3 +1,7 @@
+## 2026-12-21 — Audyt spójności po Canto IV
+
+Przegląd spójności po Canto IV, Kronikach anomalii i nowych Tożsamościach. Uzupełnione wpisy w [[osobliwosc|Osobliwości]] (źródło ampułek z łez; kobieta za Zasłoną, o której pisała Shrenne w „nieustających łzach”), domknięty ślad [[zlote-galezie|Złotej Gałęzi]] w [[pak|Pąku]], nowe [[kolo-dziewieciu|Koło Dziewięciu]] w [[n-corp|N Corp.]] oraz wpisy Podróży [[gubo|Gubo]] i [[rodion|Rodion]] dla scen 4-47 i 4-48. Szczegóły w audycie `docs/audits/2026-12-21-audyt-spojnosci-canto-iv.md`.
+
 ## 2026-12-21 — Noc Walpurgii, Pequod i czarna chmura Kurokumo
 
 Trzecia tura przeglądu ukrytych odniesień. Nazwa [[noc-walpurgii|Nocy Walpurgii]] pochodzi ze sabatu czarownic na Brocken z *Fausta* Goethego, a [[pequod|Załoga Pequoda]] odwraca role z *Moby-Dicka* Melville’a: Ishmael, narrator powieści, dowodzi tu statkiem jako kapitan. „Kurokumo” znaczy po japońsku „czarna chmura”, a rangi Klanu pochodzą z hierarchii yakuzy; [[ekipa-tieqiu|Ekipa Tieqiu]] nosi po chińsku nazwę „żelaznej kuli”.

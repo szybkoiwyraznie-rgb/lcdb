@@ -51,6 +51,10 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 [[dziura|Yi Sang]] wymienia go obok Dongranga i Dongbaek. Łączyło ich Koło Dziewięciu. O wspólnym zatrudnieniu w Skrzydle nie mówi.
 }}
 
+{{opracowanie
+[[pak|W paszy audiowizualnej Pąku]] wraca jako głos z dawnych czasów Koła: zarzuca [[yi-sang|Yi Sangowi]] miękkość i każe się rozejść, bo „Koło Dziewięciu rozpadło się w drobny mak”. [[dongrang|Dongrang]] zdradza po walce, że w [[n-corp|N Corp.]] powstało nowe Koło Dziewięciu i że Gubo zabije dawnych przyjaciół po kolei i wypcha.
+}}
+
 ## Relacje
 
 {{opracowanie

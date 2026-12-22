@@ -46,7 +46,7 @@ Dongrang chce odzyskać zdjęcie, ale to do Yi Sanga Dongbaek mówi o wyborze. P
 }}
 
 {{opracowanie
-[[pierwsza-klasa|Według Dongranga]] ruszyła do sali projekcyjnej. Nie mówi, skąd o tym wie ani czego miałaby tam szukać.
+[[pierwsza-klasa|Dongrang wskazywał salę projekcyjną jako jej cel]]; czekała tam na nich w Zasłonie ([[sala-projekcyjna|sala projekcyjna]]). W [[pak|Pąku]] Dongrang przebija ją Złotą Gałęzią, nazywając to swoim ostatnim aktem miłosierdzia.
 }}
 
 ## Imię
