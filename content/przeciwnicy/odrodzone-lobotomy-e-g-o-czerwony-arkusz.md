@@ -1,0 +1,29 @@
+---
+typ: przeciwnik
+slug: odrodzone-lobotomy-e-g-o-czerwony-arkusz
+tytul: "Odrodzone Lobotomy E.G.O::Czerwony Arkusz"
+dzielnice: [dystrykt-11]
+frakcje: [sojusz-wyzwolenia-techniki]
+miejsca: [laboratorium-k-corp]
+utworzono: 2026-12-21
+---
+
+## Opis
+
+{{opracowanie
+Odrodzone Lobotomy E.G.O::Czerwony Arkusz to sprzęt Sojuszu Wyzwolenia Techniki odrodzony po przebudowie laboratorium w [[wiez|Więzi]]. Jego klątwy mnożą się i pętają wrogów, a uwydatniona rana pogłębia zadane obrażenia.
+}}
+
+## Ciosy
+
+{{opracowanie
+Klątwa ranienia, Mnożąca się klątwa, Klątwa pętania i Uwydatniona rana służą do ataku.
+}}
+
+## Starcia
+
+### Canto IV
+
+{{opracowanie
+W [[wiez|Etapie 4-51]] występuje po dwie sztuki odrodzonego sprzętu w jedynej fali; ta sama para wraca w fali etapu 4-52.
+}}

@@ -73,6 +73,10 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 }}
 
 {{opracowanie
+[[wiez|W przebudowującym się laboratorium]] sprzęt Sojuszu wraca odrodzony po przebudowie: [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]] i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] stają przeciw Grzesznikom w falach etapów 4-51 i 4-52, a ożywieni członkowie Sojuszu zdradzają płyn sączący się z oczu.
+}}
+
+{{opracowanie
 W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}
 

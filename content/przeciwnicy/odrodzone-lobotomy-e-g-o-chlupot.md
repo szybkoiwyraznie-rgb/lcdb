@@ -1,0 +1,29 @@
+---
+typ: przeciwnik
+slug: odrodzone-lobotomy-e-g-o-chlupot
+tytul: "Odrodzone Lobotomy E.G.O::Chlupot"
+dzielnice: [dystrykt-11]
+frakcje: [sojusz-wyzwolenia-techniki]
+miejsca: [laboratorium-k-corp]
+utworzono: 2026-12-21
+---
+
+## Opis
+
+{{opracowanie
+Odrodzone Lobotomy E.G.O::Chlupot to sprzęt Sojuszu Wyzwolenia Techniki odrodzony po przebudowie laboratorium w [[wiez|Więzi]]. Przy pięciu Uniesieniach wpada w Pijacki Nastrój, a przy pięciu takich nastrojach osłania się płynną osłoną.
+}}
+
+## Ciosy
+
+{{opracowanie
+Płyn obezwładniający, Wybuchowy płyn i Chlupoczący płyn służą do ataku, a Płynna osłona chroni go blokiem.
+}}
+
+## Starcia
+
+### Canto IV
+
+{{opracowanie
+W [[wiez|Etapie 4-51]] występuje po dwie sztuki odrodzonego sprzętu w jedynej fali; ta sama para wraca w fali etapu 4-52.
+}}

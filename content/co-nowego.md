@@ -1,3 +1,7 @@
+## 2026-12-21 — Więź i odrodzony sprzęt Sojuszu
+
+W przebudowującym się [[laboratorium-k-corp|laboratorium]] Grzesznicy szukają Złotej Gałęzi, a [[sinclair|Sinclair]] nazywa wspólną Głębię Jaźni więzią z Dantem — i pyta, co stanie się, gdy dotrze do niej [[dongrang|Dongrang]] bez takiej więzi ([[wiez|Etap 4-51]]). Odrodzony sprzęt Sojuszu i pracownicy 3. klasy wypełniają fale etapów 4-52 i 4-53. Do tego nowy sprzęt [[kamien-zycien|Kamień Życzeń]] Yi Sanga oraz lustrzany [[zespol-krolikow-4-stada-r-corp-heathcliff|Zespół Królików 4. Stada R Corp.]] Heathcliffa.
+
 ## 2026-12-21 — Nic i wskrzeszeni pracownicy
 
 Po przebiciu Dongbaek Złota Gałąź przebudowuje [[laboratorium-k-corp|laboratorium]] i podnosi zmarłych pracowników bez woli i rozumu — to fala w [[nic-4-49|Etapie 4-49]], powtórzona w etapie 4-50. Do tego nowy sprzęt [[mydlenie-oczu|Mydlenie Oczu]] Gregora oraz lustrzany [[szef-gangu-tingtang-hong-lu|Szef gangu Tingtang]] Hong Lu, którego historia o kole fortuny kończy się groźbą rzezi.

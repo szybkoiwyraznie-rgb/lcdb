@@ -82,3 +82,9 @@ Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet 
 {{opracowanie
 [[nic-4-49|W przebudowującym się laboratorium]] [[ishmael|Ishmael]] dziwi się, że Gałąź przekształca istniejącą przestrzeń, choć Grzesznicy jeszcze nie weszli do Głębi Jaźni. [[faust|Faust]] odpowiada, że wszyscy są pierwszymi świadkami, a rachunek prawdopodobieństwa każe spodziewać się więcej zjawisk, których nikt nie zna.
 }}
+
+## Więź
+
+{{opracowanie
+[[wiez|W przebudowującym się laboratorium]] [[sinclair|Sinclair]] przypuszcza, że wspólne doświadczanie Głębi Jaźni było jednym ze skutków więzi z Dantem. [[faust|Faust]] nazywa to wprost więzią, a pytanie, co stanie się, jeśli [[dongrang|Dongrang]] — bez takiej więzi — dotrze do Głębi Jaźni, drużyna zamierza sprawdzić osobiście.
+}}

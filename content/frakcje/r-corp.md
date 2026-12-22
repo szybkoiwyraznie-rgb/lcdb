@@ -51,6 +51,10 @@ W [[fikser-biura-trzonowiec-yi-sang|historii Yi Sanga]] role się odwracają. To
 Wyprawa nie odwiedziła Gniazda R Corp. Wiadomości o jego żołnierzach pochodzą z rozmów w autobusie, w tym z [[tozsamosci|Tożsamościami]].
 }}
 
+{{opracowanie
+Zespół Królików 4. Stada podejmuje się zadań na froncie; w lustrzanym odbiciu [[zespol-krolikow-4-stada-r-corp-heathcliff|Heathcliff]] walczy w jego szeregach: zużywa amunicję bez opamiętania, a gdy broni zabraknie, rzuca nią we wroga i szlachtuje sztyletem do ostatniego.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa
