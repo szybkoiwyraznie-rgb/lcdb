@@ -94,3 +94,7 @@ Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet 
 {{opracowanie
 [[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] drużyna znajduje jego dawny scenariusz sztuki i kartki dla każdego aktora. [[faust|Faust]] wyjaśnia, że Głębia Jaźni tym razem objawi się inaczej: wszystko musi przebiegać możliwie wiernie wobec prawdziwych wspomnień Yi Sanga, inaczej kształt się rozpadnie i nie dotrą do Złotej Gałęzi. [[dongrang|Dongrang]] czekał już w środku, a rolę samej siebie odgrywa postać pamięci [[dongbaek|Dongbaek]]; niezwiązani ożywieni członkowie Sojuszu, wciągnięci rezonansem Gałęzi, próbują miejsce zniszczyć.
 }}
+
+{{opracowanie
+W dalszych odsłonach inscenizacji role dostają kolejni Grzesznicy: [[don-quixote|Don Quixote]] gra Gubo, obecny w Kole milcząco do tej pory, a improwizacje spoza scenariusza — jak dopowiedzenie [[ryoshu|Ryōshū]] — grożą katastrofą, bo pamięć musi iść wiernie za oryginałem.
+}}

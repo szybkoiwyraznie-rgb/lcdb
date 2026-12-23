@@ -241,6 +241,10 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 W dalszej odsłonie inscenizacji prosi go Young-ji, by zbudował Szyba na nowo, po swojemu — na następny Wieczór Romantechniki. Yi Sang odpowiada krytyką ramy: szron na szybie zamazuje odbicie, więc rama musi być mocniejsza i prostsza.
 }}
 
+{{opracowanie
+Po walce opowiada o Dociekaniu: owej wiosny zrobił małe lusterko i, odsiewając szumy, złapał sygnał, który przywołał Sang Yi — jego leworęczne odbicie ze skrzydłami. przyznaje, że była to jedynie drobna zmiana do techniki brata Young-jiego: chciał, by odbijało każdą możliwość taką, jaka jest.
+}}
+
 ## Relacje
 
 {{opracowanie

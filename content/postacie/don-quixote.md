@@ -257,6 +257,10 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[propozycja-pracy|Milczy, kiedy pozostali odtwarzają obietnicę firmy]]. Nie zdradza, czego sama chciała w dniu przyjęcia do pracy.
 }}
 
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] gra Gubo z Koła Dziewięciu. Kiedy [[dongrang|Dongrang]] zwraca się do niej jako do niego, odpowiada spokojnie, że skoro wszyscy rzekli już jednym głosem, cóż więcej ma dodać.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -1,3 +1,7 @@
+## 2026-12-21 — Dociekanie i Wróżkowy Dżentelmen
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu wraca do kryzysu czynszowego, a [[don-quixote|Don Quixote]] gra Gubo. Po walce Yi Sang opowiada o Dociekaniu i spotkaniu z Sang Yi — drobnej zmianie do techniki Young-jiego ([[kolo-dziewieciu-we-wspomnieniach|Etap 4-54]]). Piętro lochu kończy boss [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]] z [[wrozkiowe-wino|Wróżkowym Winem]]. Do tego lustrzany [[zabojca-rodu-ostrza-sinclair|Zabójca Rodu Ostrza]] Sinclair oraz wyłączny sprzęt E.G.O Don Quixote [[kamien-zycien-don-quixote|Kamień Życzeń]].
+
 ## 2026-12-21 — Szyba i miecz Rodion
 
 [[hong-lu|Hong Lu]] jako Young-ji pokazuje w inscenizacji Szyba z martwym motylem i prosi Yi Sanga, by zbudował ją na nowo po swojemu. W lochu etapu 4-54 drużyna trafia na rozbity dron, magazyn ampułek i jaja Anomalii, a spotkania 5–7 stawiają wskrzeszonych pracowników, [[peccatulum-gulae|Peccatulum Gulae]] i [[odrodzone-lobotomy-e-g-o-chlupot|Chlupoty]]. Do tego lustrzany [[wakashu-klanu-kurokumo-rodion|Wakashu Klanu Kurokumo]] Rodion oraz wyłączny sprzęt E.G.O Faust [[9-2|9:2]].

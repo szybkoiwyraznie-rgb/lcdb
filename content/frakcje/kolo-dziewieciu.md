@@ -28,6 +28,10 @@ W inscenizacji [[kolo-dziewieciu-we-wspomnieniach|Głębi Jaźni Yi Sanga]] Koł
 W dalszej odsłonie inscenizacji Young-ji pokazuje Szyba — martwy motyl przesłonięty szybą pozostaje wolny: nie boi się już wody, zgniecenia ani uschnięcia, a w dalekiej przyszłości przeleci nawet morze. [[dongbaek|Dongbaek]] ze wspomnienia pyta wprost, czy wskrzesił coś martwego, skoro Głowa uznała taką technikę za [[tabu-miasta|Tabu]], i przypomina sens Wieczoru Romantechniki. Yi Sang krytykuje Szyba (szron zamazuje odbicie; ramy muszą być mocniejsze i prostsze), a Young-ji prosi go, by zbudował ją na nowo po swojemu — właśnie dlatego, że jest cenna.
 }}
 
+{{opracowanie
+W dalszej odsłonie pamięć wraca do kryzysu czynszowego: za sześć dni mieli stracić pracownię, zarobek z fabryki ledwo starczał na chleb, a podatki były wyższe również przez łatkę przybyszów z S Corp. Zasada Koła głosiła, że żadna technika Koła nie wyjdzie na zewnątrz, zwłaszcza by przesiąkła zapachem pieniędzy. Yi Sang chciał wyłożyć własne pieniądze; Young-ji odmówił. W inscenizacji Gubo gra [[don-quixote|Don Quixote]], który odpowiada spokojnie, że skoro wszyscy powiedzieli już jednym głosem, nie ma co dodawać.
+}}
+
 ## Wieczór Romantechniki
 
 {{opracowanie

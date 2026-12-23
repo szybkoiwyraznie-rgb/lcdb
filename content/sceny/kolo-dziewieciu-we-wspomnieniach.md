@@ -275,3 +275,4 @@ Pamięć [[dongbaek|Dongbaek]] pyta wprost, czy Young-ji wskrzesił coś martweg
 {{opracowanie
 Yi Sang krytykuje Szyba jak inżynier: jeśli szybę pokryje szron, odbity w niej przedmiot będzie równie zamglony, więc ramy trzeba uczynić mocniejszymi i prostszymi. Young-ji (Hong Lu w tej roli) prosi go, by zbudował Szyba na nowo, po swojemu — na następny Wieczór Romantechniki — właśnie dlatego, że jest cenna. W kronice wraca to jako [[lustro-yi-sanga|Lustro Yi Sanga]], które zbudował sam. [[dongrang|Dongrang]], gospodarz Głębi Jaźni, chwali technikę spoza sceny jako mającą nieograniczone zastosowania.
 }}
+

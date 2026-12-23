@@ -224,13 +224,14 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 37, 'trzydzieści siedem Tożsamości z podstawy');
+  assert.equal(standard.length, 38, 'trzydzieści osiem Tożsamości z podstawy');
   assert.ok(standard.includes('agent-porzadkowy-2-poziomu-w-corp-meursault'));
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
   assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
   assert.ok(standard.includes('zespol-krolikow-4-stada-r-corp-heathcliff'));
   assert.ok(standard.includes('zespol-reniferow-4-stada-r-corp-ishmael'));
   assert.ok(standard.includes('wakashu-klanu-kurokumo-rodion'));
+  assert.ok(standard.includes('zabojca-rodu-ostrza-sinclair'));
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
@@ -465,7 +466,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 27, 'dwanaście podstawowych i piętnaście wyłącznych E.G.O');
+  assert.equal(ega.length, 28, 'dwanaście podstawowych i szesnaście wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -503,7 +504,7 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   for (const e of ega) {
     assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`).sort(), ega.filter((x) => x.grzesznik === e.grzesznik).map((x) => x.slug).sort(), `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
   }
-  assert.equal(slugi('przypisanie=Standard').length, 14, 'podstawowe i Gwóźdź Klątwy to Standard');
+  assert.equal(slugi('przypisanie=Standard').length, 15, 'podstawowe i Gwóźdź Klątwy to Standard');
   assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 2, 'filtry łączą się w zapytaniu');
 
   // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
