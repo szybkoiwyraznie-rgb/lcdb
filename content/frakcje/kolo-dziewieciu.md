@@ -24,6 +24,10 @@ W [[dziura|gabinecie Kierownika]] [[yi-sang|Yi Sang]] wymienia czworo dawnych cz
 W inscenizacji [[kolo-dziewieciu-we-wspomnieniach|Głębi Jaźni Yi Sanga]] Koło Dziewięciu wraca do ucieczki z S Corp.: marzyciele na górze i skorumpowani urzędnicy-zdziercy psuli życie ludzi, brak było gwarancji i umów między Skrzydłami, a badacze nie mogli zdobyć choćby śrubki; brat Young-ji zebrał ich razem. W T Corp. oddali barwy: kolor to tożsamość i przywilej, a bez niego nawet kwiat za oknem kołysał się mętnie. Na Wieczorach Romantechniki [[dongbaek|Dongbaek]] ze wspomnienia pokazywała wybuchową zabawkę, bo w T Corp. nie widać gwiazd, za to ogień bez kolorów ma ciepłą barwę. [[dongrang|Dongrang]] ze wspomnienia leczył ranne zwierzęta z ulicy i wspominał Płowego, porzucone przez matkę cielę. W sztuce pojawiają się też ksywki Gap-ryong — prawdziwego imienia nie wolno było używać — i Sang-heo.
 }}
 
+{{opracowanie
+W dalszej odsłonie inscenizacji Young-ji pokazuje Szyba — martwy motyl przesłonięty szybą pozostaje wolny: nie boi się już wody, zgniecenia ani uschnięcia, a w dalekiej przyszłości przeleci nawet morze. [[dongbaek|Dongbaek]] ze wspomnienia pyta wprost, czy wskrzesił coś martwego, skoro Głowa uznała taką technikę za [[tabu-miasta|Tabu]], i przypomina sens Wieczoru Romantechniki. Yi Sang krytykuje Szyba (szron zamazuje odbicie; ramy muszą być mocniejsze i prostsze), a Young-ji prosi go, by zbudował ją na nowo po swojemu — właśnie dlatego, że jest cenna.
+}}
+
 ## Wieczór Romantechniki
 
 {{opracowanie

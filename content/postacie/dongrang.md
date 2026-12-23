@@ -96,6 +96,10 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 [[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] czeka już na drużynę i wyjaśnia przebicie Dongbaek: w takim stanie umierałaby w męczarniach, rozsypując się jak przekwitłe kwiecie, a Yi Sang to wiedział. W samej inscenizacji jego postać pamięci leczy ranne zwierzęta z ulicy i wspomina Płowego, porzucone przez matkę cielę.
 }}
 
+{{opracowanie
+W kolejnej odsłonie inscenizacji chwali Szyba Young-jiego spoza roli jako technikę o nieograniczonych zastosowaniach.
+}}
+
 ## Relacje
 
 {{opracowanie

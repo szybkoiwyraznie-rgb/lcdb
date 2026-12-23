@@ -26,4 +26,6 @@ Płyn obezwładniający, Wybuchowy płyn i Chlupoczący płyn służą do ataku,
 
 {{opracowanie
 W [[wiez|Etapie 4-51]] występuje po dwie sztuki odrodzonego sprzętu w jedynej fali; ta sama para wraca w fali etapu 4-52.
+
+W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] stają trzy Chlupoty w Spotkaniu 7.
 }}

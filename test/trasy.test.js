@@ -224,12 +224,13 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 36, 'trzydzieści sześć Tożsamości z podstawy');
+  assert.equal(standard.length, 37, 'trzydzieści siedem Tożsamości z podstawy');
   assert.ok(standard.includes('agent-porzadkowy-2-poziomu-w-corp-meursault'));
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
   assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
   assert.ok(standard.includes('zespol-krolikow-4-stada-r-corp-heathcliff'));
   assert.ok(standard.includes('zespol-reniferow-4-stada-r-corp-ishmael'));
+  assert.ok(standard.includes('wakashu-klanu-kurokumo-rodion'));
   assert.deepEqual(slugi('frakcje=stowarzyszenie-shi&przypisanie=Standard').sort(), [
     'dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote',
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
@@ -464,7 +465,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 26, 'dwanaście podstawowych i czternaście wyłącznych E.G.O');
+  assert.equal(ega.length, 27, 'dwanaście podstawowych i piętnaście wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

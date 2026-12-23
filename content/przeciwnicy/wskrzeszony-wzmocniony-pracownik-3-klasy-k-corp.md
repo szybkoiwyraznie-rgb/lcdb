@@ -26,4 +26,6 @@ Wykryto OPZ, Obezwładnienie i Blokada OPZ służą do ataku.
 
 {{opracowanie
 W fali etapu 4-53 występuje trzech pracowników 3. klasy, wspartych trzema odmianami wzmocnionymi.
+
+W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] dwie jego kopie nadchodzą jako wsparcie w Spotkaniu 5.
 }}

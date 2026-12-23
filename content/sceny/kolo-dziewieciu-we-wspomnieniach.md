@@ -13,7 +13,7 @@ dzielnice: [dystrykt-11]
 frakcje: [k-corp, kolo-dziewieciu, sojusz-wyzwolenia-techniki, lcb]
 watki: [polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie, glebia-jazni]
-sekcje_analizy: ["Przebudowujące się Laboratorium K Corp. → Przebudowujące się Laboratorium K Corp.", "Głębia Jaźni Yi Sanga → ???", "Koło Dziewięciu w rozkwicie → Koło Dziewięciu w rozkwicie"]
+sekcje_analizy: ["Przebudowujące się Laboratorium K Corp. → Przebudowujące się Laboratorium K Corp.", "Głębia Jaźni Yi Sanga → ???", "Koło Dziewięciu w rozkwicie → Koło Dziewięciu w rozkwicie", "Szyba → Szyba"]
 utworzono: 2026-12-21
 ---
 
@@ -169,6 +169,51 @@ Ishmael zaczęła się lekko rozgrzewać, aż strzeliło jej w stawach.
 :::
 }}
 
+{{dostawa
+### Szyba
+
+:::zapis
+**Hong Lu:** Zawołałem was, bo tym razem…
+**Hong Lu:** chciałem wam pokazać coś ciekawego, co zrobiłem.
+**Dongbaek** (*Koło Dziewięciu*): Hm, hm…
+**Dongbaek:** Young-ji… co to jest?
+**Hong Lu:** …
+**Hong Lu:** Czy nie za dużo jest na świecie rzeczy, które marnie przemijają?
+**Hong Lu:** Motyl chciał tylko lekko wzlecieć, a za tę winę musi na zawsze rozstać się z życiem… Pomyślałem, że to zbyt smutne.
+**Dongbaek:** Czyżbyś… wskrzesił… coś martwego? Przecież taką technikę Głowa traktatowo uznała za Tabu…
+**Yi Sang:** Nie. Truchło pozostało martwe, ale coś je przesłoniło.
+**Hong Lu:** Tak, a ściśle mówiąc… to Szyba.
+**Hong Lu:** W szybie motyl może być teraz wolny.
+**Hong Lu:** Choćby zmoczył skrzydła, próbując przelecieć nad stawem, choćby ktoś zgniótł go w garści na proch, choćby usechł, nie znalazłszy kwiatów…
+**Hong Lu:** motyl nie przestanie. Aż w końcu… w dalekiej przyszłości…
+**Faust:** przeleci nawet przez morze.
+**Faust:** Czy wtedy motyl przestanie się bać nawet morza?
+**Dongrang** (*Dział Ulepszania Zasobów Żywności K Corp.*): Niesamowite, Young-ji. Technika na takim poziomie ma nieograniczone zastosowania.
+**Dongbaek:** Young-ji… czy ty naprawdę… zrobiłeś to tylko na Wieczór Romantechniki?
+**Hong Lu:** Co masz na myśli?
+**Dongbaek:** Każdy po pracy we własnym fachu wykraja trochę czasu, robi coś z techniki dla przyjemności, a potem pokazujemy to sobie nawzajem i dzielimy się wrażeniami…
+**Dongbaek:** Czy nie na tym polegał sens i cały romantyzm Wieczoru Romantechniki naszego Koła Dziewięciu?
+**Dongbaek:** A ta technika… nie wygląda mi na coś zrobionego zwyczajnie dla przyjemności.
+**Dongbaek:** Czyżbyś ty… wciąż przez to, co się wtedy stało…
+**Hong Lu:** …Więc tak… to widzisz, Dongbaek…
+**Hong Lu:** Ciekaw jestem też twojego zdania, Yi Sang.
+**Yi Sang:** …
+**Yi Sang:** Jak rzekł Dongrang, nie będzie przesadą nazwać to wielkim, pierwszym odkryciem.
+**Yi Sang:** Lecz…
+**Yi Sang:** jeśli szybę pokryje szron…
+**Yi Sang:** to i odbity w niej przedmiot będzie równie zamglony.
+**Yi Sang:** Toteż ramy Szyby… trzeba by uczynić mocniejszymi i prostszymi.
+**Hong Lu:** …
+**Hong Lu:** Yi Sang, ledwie raz na to spojrzałeś, a już przejrzałeś samą istotę rzeczy.
+**Hong Lu:** Ale mnie… nic nie przychodzi do głowy, więc może zrobimy tak?
+**Hong Lu:** Yi Sang, spróbuj zbudować to na nowo, po swojemu.
+**Yi Sang:** Po swojemu…
+**Hong Lu:** Tak. Na następny Wieczór Romantechniki.
+**Yi Sang:** Czy to… nic, że ja… będę się zajmował techniką tak cenną jak Szyba?
+**Hong Lu:** Nie o to chodzi. Proponuję ci to właśnie dlatego, że jest cenna.
+:::
+}}
+
 ## Analiza
 
 ### Przebudowujące się Laboratorium K Corp.
@@ -215,4 +260,18 @@ Sztuka biegnie dalej. Yi Sang, autor scenariusza i zarazem postać pamięci same
 
 {{opracowanie
 Yi Sang opowiada o czystej kartce, którą zawsze wręczał zamiast odpowiedzi, o „niczym”, które chyba jednak czymś było, i o pragnieniu rozwiania się świeżą zielenią — ziarnie zapadającym w szeleszczące serce. Kończy uwagą, że brat Young-ji był pełen serdeczności i nie łatwo mu było kogoś nienawidzić ani ganić, a Hong Lu jest pod tym względem do niego podobny: pamięć przemawia tu przez role do grających Grzeszników.
+}}
+
+### Szyba
+
+{{opracowanie
+Kolejna odsłona sztuki: Hong Lu jako Young-ji pokazuje zebranym Szyba — technikę, w której martwy motyl pozostaje wolny. Zamoczenie skrzydeł, zgniecenie w garści czy uschnięcie bez kwiatów nic mu już nie robi, a w dalekiej przyszłości przeleci nawet morze. [[faust|Faust]] dopowiada to ostatnie zdanie spoza roli, jakby sama komentowała sztuczkę z boku.
+}}
+
+{{opracowanie
+Pamięć [[dongbaek|Dongbaek]] pyta wprost, czy Young-ji wskrzesił coś martwego, skoro Głowa traktatowo uznała taką technikę za [[tabu-miasta|Tabu]]. Yi Sang — postać własnej pamięci i autor scenariusza — odpowiada, że truchło pozostało martwe, lecz coś je przesłoniło: w szybie motyl może być teraz wolny. Dongbaek przypomina sens Wieczoru Romantechniki — po pracy, każdy w swoim fachu, robić coś z techniki dla przyjemności i pokazywać to sobie nawzajem — a Szyba nie wygląda na technikę zrobioną zwyczajnie dla przyjemności. Pyta, czy to przez to, co się wtedy stało; niedopowiedzenie zostaje bez odpowiedzi.
+}}
+
+{{opracowanie
+Yi Sang krytykuje Szyba jak inżynier: jeśli szybę pokryje szron, odbity w niej przedmiot będzie równie zamglony, więc ramy trzeba uczynić mocniejszymi i prostszymi. Young-ji (Hong Lu w tej roli) prosi go, by zbudował Szyba na nowo, po swojemu — na następny Wieczór Romantechniki — właśnie dlatego, że jest cenna. W kronice wraca to jako [[lustro-yi-sanga|Lustro Yi Sanga]], które zbudował sam. [[dongrang|Dongrang]], gospodarz Głębi Jaźni, chwali technikę spoza sceny jako mającą nieograniczone zastosowania.
 }}

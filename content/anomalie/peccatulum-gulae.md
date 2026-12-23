@@ -76,7 +76,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 ### Canto IV
 
 {{opracowanie
-- Etap [[kolo-dziewieciu-we-wspomnieniach|4-54]] „Koło Dziewięciu we wspomnieniach”, loch (piętro 1, sektor 1): Spotkanie 2 „Walka z Anomalią” — ×4; Spotkanie 3 ta sama czwórka. W zestawieniu tej części: ×28 w 8 spotkaniach.
+- Etap [[kolo-dziewieciu-we-wspomnieniach|4-54]] „Koło Dziewięciu we wspomnieniach”, loch (piętro 1, sektor 1): Spotkanie 2 „Walka z Anomalią” — ×4; Spotkanie 3 i 6 ta sama czwórka. W zestawieniu tej części: ×28 w 8 spotkaniach.
 }}
 
 ## Nazwa

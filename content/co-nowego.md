@@ -1,3 +1,7 @@
+## 2026-12-21 — Szyba i miecz Rodion
+
+[[hong-lu|Hong Lu]] jako Young-ji pokazuje w inscenizacji Szyba z martwym motylem i prosi Yi Sanga, by zbudował ją na nowo po swojemu. W lochu etapu 4-54 drużyna trafia na rozbity dron, magazyn ampułek i jaja Anomalii, a spotkania 5–7 stawiają wskrzeszonych pracowników, [[peccatulum-gulae|Peccatulum Gulae]] i [[odrodzone-lobotomy-e-g-o-chlupot|Chlupoty]]. Do tego lustrzany [[wakashu-klanu-kurokumo-rodion|Wakashu Klanu Kurokumo]] Rodion oraz wyłączny sprzęt E.G.O Faust [[9-2|9:2]].
+
 ## 2026-12-21 — Koło Dziewięciu we wspomnieniach
 
 W [[glebia-jazni|Głębi Jaźni Yi Sanga]] Grzesznicy odgrywają jego dawny scenariusz sztuki: Heathcliff czyta Gap-ryonga, Outis — Sang-heo, a Hong Lu — brata Young-jiego. [[dongrang|Dongrang]] czeka już w środku i wyjaśnia przebicie Dongbaek ([[kolo-dziewieciu-we-wspomnieniach|Etap 4-54]]). W lochu stają wskrzeszeni pracownicy i [[peccatulum-gulae|Peccatulum Gulae]]. Do tego lustrzany [[zespol-reniferow-4-stada-r-corp-ishmael|Zespół Reniferów 4. Stada R Corp.]] Ishmael.

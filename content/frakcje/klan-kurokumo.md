@@ -61,6 +61,10 @@ Klan Kurokumo podlega [[kciuk|Kciukowi]]. Od niższych rang wymaga tym większeg
 Kurokumo podlega „Palcowi” — samemu Kciukowi; rodzina [[srodkowy-palec|Środkowego Palca]] rozlicza winy Księgą zemsty i nie wymienia żadnego zwierzchnika. Zbieżność nazw Palca i Kciuka każe podejrzewać jeden porządek syndykatów pod Palcami, ale opowieść go nie skleja ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]).
 }}
 
+{{opracowanie
+W lustrzanym odbiciu [[wakashu-klanu-kurokumo-rodion|Rodion]] walczy w szeregach Klanu: przychodzi ciąć ludzi, wodę, obłoki i czyjeś serce, a jej miecz bywa tak porywczy, że nie słucha rozkazów. W historii wraca też [[ryoshu|Ryōshū]] jako jej przewodniczka, która wreszcie wyprowadza ją z marnych zleceń.
+}}
+
 ## Zapiski Dantego
 
 {{dostawa

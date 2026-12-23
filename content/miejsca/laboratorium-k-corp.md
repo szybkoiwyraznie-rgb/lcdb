@@ -102,3 +102,7 @@ W [[wiez|Więzi]] atakują ich ożywieni członkowie Sojuszu — z oczu sączy i
 {{opracowanie
 W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] poza inscenizacją wspomnień walczą wskrzeszeni [[wskrzeszony-pracownik-1-klasy-k-corp|pracownicy 1. klasy]] i [[wskrzeszony-ochroniarz-k-corp|ochroniarze]] oraz [[peccatulum-gulae|Peccatulum Gulae]] — w zestawieniu tej części aż 28 sztuk.
 }}
+
+{{opracowanie
+Dalsza część lochu etapu 4-54 przynosi Spotkanie 5 — trudną walkę ze wskrzeszonymi pracownikami i ochroniarzami oraz wsparcie wzmocnionych pracowników 3. klasy — Spotkanie 6 z czwórką [[peccatulum-gulae|Peccatulum Gulae]] i Spotkanie 7 z trzema [[odrodzone-lobotomy-e-g-o-chlupot|Chlupotami]]. Po drodze drużyna trafia na rozbity dron K Corp. z małą ampułką, magazyn ampułek ze wstrzykiwaczem (tryb pojedynczy i grupowy; zdrowym wstrzykiwanie szkodzi) oraz jaja Anomalii z dawnej filii L Corp., z których dotknięcie robi klejnot albo zostawia ranę.
+}}
