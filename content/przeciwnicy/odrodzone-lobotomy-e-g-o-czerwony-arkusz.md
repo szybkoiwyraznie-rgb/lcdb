@@ -27,3 +27,7 @@ Klątwa ranienia, Mnożąca się klątwa, Klątwa pętania i Uwydatniona rana s�
 {{opracowanie
 W [[wiez|Etapie 4-51]] występuje po dwie sztuki odrodzonego sprzętu w jedynej fali; ta sama para wraca w fali etapu 4-52.
 }}
+
+{{opracowanie
+W lochu etapu [[zaperyferia|4-54]] „Koło Dziewięciu w rozkwicie” trzy sztuki odrodzonego sprzętu występują w Spotkaniu 9.
+}}

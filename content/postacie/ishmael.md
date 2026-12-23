@@ -331,6 +331,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 [[propozycja-pracy|Pyta o etykę podkupywania pracowników]]. Ryōshū wypomina jej lata na Wielkim Jeziorze i pyta, czy pływała jako Fikserka. Ishmael nie odpowiada. O własnym życzeniu mówi tylko tyle, że powtarzała je sobie co wieczór.
 }}
 
+{{opracowanie
+W tej samej odsłonie Ishmael wspomina identyfikatory jako pierwszą technikę, jaka wyszła spod jej ręki po otrzymaniu posady w T Corp.: miały pomagać zgubionym dzieciom odnajdywać rodziców, a dziś we wszystkich fabrykach mierzy się nimi czas pracy — nawet ona sama, ich twórca, musi nosić taki przy robocie.
+}}
+
 ## Relacje
 
 {{opracowanie

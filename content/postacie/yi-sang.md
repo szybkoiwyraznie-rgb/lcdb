@@ -245,6 +245,10 @@ W dalszej odsłonie inscenizacji prosi go Young-ji, by zbudował Szyba na nowo, 
 Po walce opowiada o Dociekaniu: owej wiosny zrobił małe lusterko i, odsiewając szumy, złapał sygnał, który przywołał Sang Yi — jego leworęczne odbicie ze skrzydłami. przyznaje, że była to jedynie drobna zmiana do techniki brata Young-jiego: chciał, by odbijało każdą możliwość taką, jaka jest.
 }}
 
+{{opracowanie
+W odsłonie dróg T Corp. Yi Sang przyznaje, że był architektem i sam zaprojektował wnętrze fabryki stworzone, by sprawnie nadzorować ludzi: interes szedł wyśmienicie, a jego sowity zarobek trafiał na Koło. Sang Yi z Dociekania zarzuca mu, że uciekając przed grabieżą i wyzyskiem w T Corp., powinien był się domyślić, iż jeśli sam nie chce być wyzyskiwany, ktoś inny musi być wyzyskiwany za niego.
+}}
+
 ## Relacje
 
 {{opracowanie

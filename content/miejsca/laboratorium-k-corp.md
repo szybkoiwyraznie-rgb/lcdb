@@ -110,3 +110,7 @@ Dalsza część lochu etapu 4-54 przynosi Spotkanie 5 — trudną walkę ze wskr
 {{opracowanie
 Piętro kończy Spotkanie 8, walka z bossem: [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]] wsparty [[wrozkiowe-wino|Wróżkowym Winem]]. Galaretka z jego ciała podnieca walczących do upicia, a w walce można mu odebrać kielich, by nie wytrzeźwiał.
 }}
+
+{{opracowanie
+Dalsza część lochu etapu 4-54, nazwana „Koło Dziewięciu w rozkwicie”, przynosi Spotkanie 9 z trzema odrodzonymi sprzętami [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]], wydarzenie szafki z ukrytą przegródką (zielona bryła podobna masce, niebieska — nożowi, żółta — kwiatowi), Spotkanie 10 z czwórką [[peccatulum-gulae|Peccatulum Gulae]] i Spotkanie 11 z bossem [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]] — drewnianą lalką, której talizmany przechodzą na walczących i wracają do drewna.
+}}

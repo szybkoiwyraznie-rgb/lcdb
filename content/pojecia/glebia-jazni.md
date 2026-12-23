@@ -98,3 +98,7 @@ Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet 
 {{opracowanie
 W dalszych odsłonach inscenizacji role dostają kolejni Grzesznicy: [[don-quixote|Don Quixote]] gra Gubo, obecny w Kole milcząco do tej pory, a improwizacje spoza scenariusza — jak dopowiedzenie [[ryoshu|Ryōshū]] — grożą katastrofą, bo pamięć musi iść wiernie za oryginałem.
 }}
+
+{{opracowanie
+Faust dopowiada, że gdy Złota Gałąź w szale tworzyła Głębię Jaźni, przedostały się do niej domieszki — Osobliwość K Corp., łzy tak zwanego „Płaczącego Czegoś”. Dlatego na drużynę rzucają się ci, co już umarli: ich rozpuszczone w rezonansie wspomnienia. Hong Lu pyta, czy serce Płaczącego Czegoś też się rozpuściło; Sinclair odpowiada, że Płaczące Coś niczym nie różni się od człowieka.
+}}

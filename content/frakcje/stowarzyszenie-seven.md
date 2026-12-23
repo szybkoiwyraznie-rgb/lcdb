@@ -55,3 +55,9 @@ Notatka rozróżnia dwa stowarzyszenia, które łatwo pomylić. Seven „zbiera 
 {{model pewnosc=35 pytanie="Czy Seven i Dieci naprawdę współpracują, czy tylko się przenikają?"
 Dante pisze o „punktach styku”, ale nie podaje ani jednego przykładu. Seven zdobywa „za wszelką cenę”, Dieci rozkłada zdobycz na części — jedna organizacja mogłaby kończyć tam, gdzie druga zaczyna, ale mogłaby też sprzedawać jej to, czego nie zdążyła opracować. Kronika zna Seven tylko przez [[ryoshu|Ryōshū]], która jak sama mówi, potrzebowała „miejsca, gdzie mogłaby pomachać mieczem”, więc o samej wymianie nie wie nic ([[stowarzyszenie-seven|Stowarzyszenie Seven]]).
 }}
+
+## Dyrektor Południowej Sekcji 6
+
+{{opracowanie
+W lustrzanym odbiciu [[dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis|Outis]] sama stoi na czele Południowej Sekcji 6: popija czarną herbatę, pewniej czuje się za biurkiem niż w terenie, a gdy liczby się nie zgadzają, dzwoni po ludzi z terenu i układa obraz podejrzanych wydatków.
+}}
