@@ -26,4 +26,6 @@ Zatrzymać intruza, Wstęp wzbroniony i Odcięcie wejścia służą do ataku, a 
 
 {{opracowanie
 W [[nic-4-49|Etapie 4-49]] występuje w fali wskrzeszonych pracowników laboratorium; ta sama czwórka wraca w fali etapu 4-50.
+
+W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] wraca w wariancie 2 (Spotkanie 1, ×2) oraz w formie bazowej (Spotkanie 4, ×2), w towarzystwie ochroniarzy.
 }}

@@ -98,3 +98,7 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 {{opracowanie
 W [[wiez|Więzi]] atakują ich ożywieni członkowie Sojuszu — z oczu sączy im się płyn znajomej barwy — oraz odrodzony sprzęt [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]] i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. W etapie 4-53 dołączają [[wskrzeszony-pracownik-3-klasy-k-corp|pracownicy 3. klasy]] w odmianie wzmocnionej.
 }}
+
+{{opracowanie
+W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] poza inscenizacją wspomnień walczą wskrzeszeni [[wskrzeszony-pracownik-1-klasy-k-corp|pracownicy 1. klasy]] i [[wskrzeszony-ochroniarz-k-corp|ochroniarze]] oraz [[peccatulum-gulae|Peccatulum Gulae]] — w zestawieniu tej części aż 28 sztuk.
+}}

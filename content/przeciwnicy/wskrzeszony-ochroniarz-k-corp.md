@@ -26,4 +26,6 @@ Szturm i Obezwładnienie celu służą do ataku, a Aktywacja pocisków HP chroni
 
 {{opracowanie
 W [[nic-4-49|Etapie 4-49]] występuje w fali wskrzeszonych pracowników laboratorium; ta sama czwórka wraca w fali etapu 4-50.
+
+W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] wraca w wariancie 2 w dwóch spotkaniach (Spotkanie 1 i 4), każdorazowo z dwoma pracownikami 1. klasy.
 }}

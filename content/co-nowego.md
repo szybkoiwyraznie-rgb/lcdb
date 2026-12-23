@@ -1,3 +1,7 @@
+## 2026-12-21 — Koło Dziewięciu we wspomnieniach
+
+W [[glebia-jazni|Głębi Jaźni Yi Sanga]] Grzesznicy odgrywają jego dawny scenariusz sztuki: Heathcliff czyta Gap-ryonga, Outis — Sang-heo, a Hong Lu — brata Young-jiego. [[dongrang|Dongrang]] czeka już w środku i wyjaśnia przebicie Dongbaek ([[kolo-dziewieciu-we-wspomnieniach|Etap 4-54]]). W lochu stają wskrzeszeni pracownicy i [[peccatulum-gulae|Peccatulum Gulae]]. Do tego lustrzany [[zespol-reniferow-4-stada-r-corp-ishmael|Zespół Reniferów 4. Stada R Corp.]] Ishmael.
+
 ## 2026-12-21 — Więź i odrodzony sprzęt Sojuszu
 
 W przebudowującym się [[laboratorium-k-corp|laboratorium]] Grzesznicy szukają Złotej Gałęzi, a [[sinclair|Sinclair]] nazywa wspólną Głębię Jaźni więzią z Dantem — i pyta, co stanie się, gdy dotrze do niej [[dongrang|Dongrang]] bez takiej więzi ([[wiez|Etap 4-51]]). Odrodzony sprzęt Sojuszu i pracownicy 3. klasy wypełniają fale etapów 4-52 i 4-53. Do tego nowy sprzęt [[kamien-zycien|Kamień Życzeń]] Yi Sanga oraz lustrzany [[zespol-krolikow-4-stada-r-corp-heathcliff|Zespół Królików 4. Stada R Corp.]] Heathcliffa.

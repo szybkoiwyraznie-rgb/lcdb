@@ -233,6 +233,10 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 [[pak|W Pąku]] wraca pasza z czasów Koła Dziewięciu: jego „[[lustro-yi-sanga|Lustro]]" miało odbijać każdą możliwość taką, jaka jest, a Young-ji chwalił go za wierne odbicie prawdziwego obrazu. Gdy [[dongbaek|Dongbaek]] umiera przebita Gałęzią, mówi, że jak on śnił o lataniu, tak ona chciała być pąkiem i zapaść się w woń kwiatów.
 }}
 
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W swojej Głębi Jaźni]] zastaje dawny scenariusz sztuki własnego autorstwa i podnosi plik w milczeniu. Kartki rozdano Grzesznikom jako role: Hong Lu czyta brata Young-jiego, a Yi Sang, odgrywając samego siebie ze wspomnień, mówi o czystej kartce jako swojej dawnej odpowiedzi i o pragnieniu rozwiania się świeżą zielenią. Na koniec zauważa, że Young-ji był pełen serdeczności — i że Hong Lu jest do niego podobny.
+}}
+
 ## Relacje
 
 {{opracowanie

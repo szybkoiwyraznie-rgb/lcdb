@@ -73,6 +73,12 @@ Wszystkie trzy nazwy krążą wokół jedzenia: rozszarpanie, pościg, posiłek 
 W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
 }}
 
+### Canto IV
+
+{{opracowanie
+- Etap [[kolo-dziewieciu-we-wspomnieniach|4-54]] „Koło Dziewięciu we wspomnieniach”, loch (piętro 1, sektor 1): Spotkanie 2 „Walka z Anomalią” — ×4; Spotkanie 3 ta sama czwórka. W zestawieniu tej części: ×28 w 8 spotkaniach.
+}}
+
 ## Nazwa
 
 {{kwerenda

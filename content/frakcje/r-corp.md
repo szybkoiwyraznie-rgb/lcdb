@@ -55,6 +55,10 @@ Wyprawa nie odwiedziła Gniazda R Corp. Wiadomości o jego żołnierzach pochodz
 Zespół Królików 4. Stada podejmuje się zadań na froncie; w lustrzanym odbiciu [[zespol-krolikow-4-stada-r-corp-heathcliff|Heathcliff]] walczy w jego szeregach: zużywa amunicję bez opamiętania, a gdy broni zabraknie, rzuca nią we wroga i szlachtuje sztyletem do ostatniego.
 }}
 
+{{opracowanie
+W lustrzanym odbiciu [[zespol-reniferow-4-stada-r-corp-ishmael|Ishmael]] walczy w Zespole Reniferów: medytuje, potrzebuje ciszy i skupienia, a poroże drga jej, jakby miało pęknąć. Siła umysłu zamienia się u Reniferów w fizyczne uderzenie.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

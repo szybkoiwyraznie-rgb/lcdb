@@ -18,6 +18,12 @@ W [[dziura|gabinecie Kierownika]] [[yi-sang|Yi Sang]] wymienia czworo dawnych cz
 [[pak|W Pąku]] Koło domyka się śmiercią Dongbaek z ręki Dongranga. Dongrang zdradza, że w [[n-corp|N Corp.]] powstało nowe Koło Dziewięciu zbierające dawne techniki i ludzi — choć może raczej chce wymazać tamte czasy — a [[gubo|Gubo]] zabije ich po kolei i wypcha.
 }}
 
+## W T Corp.
+
+{{opracowanie
+W inscenizacji [[kolo-dziewieciu-we-wspomnieniach|Głębi Jaźni Yi Sanga]] Koło Dziewięciu wraca do ucieczki z S Corp.: marzyciele na górze i skorumpowani urzędnicy-zdziercy psuli życie ludzi, brak było gwarancji i umów między Skrzydłami, a badacze nie mogli zdobyć choćby śrubki; brat Young-ji zebrał ich razem. W T Corp. oddali barwy: kolor to tożsamość i przywilej, a bez niego nawet kwiat za oknem kołysał się mętnie. Na Wieczorach Romantechniki [[dongbaek|Dongbaek]] ze wspomnienia pokazywała wybuchową zabawkę, bo w T Corp. nie widać gwiazd, za to ogień bez kolorów ma ciepłą barwę. [[dongrang|Dongrang]] ze wspomnienia leczył ranne zwierzęta z ulicy i wspominał Płowego, porzucone przez matkę cielę. W sztuce pojawiają się też ksywki Gap-ryong — prawdziwego imienia nie wolno było używać — i Sang-heo.
+}}
+
 ## Wieczór Romantechniki
 
 {{opracowanie

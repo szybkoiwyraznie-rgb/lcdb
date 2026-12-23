@@ -88,3 +88,9 @@ Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet 
 {{opracowanie
 [[wiez|W przebudowującym się laboratorium]] [[sinclair|Sinclair]] przypuszcza, że wspólne doświadczanie Głębi Jaźni było jednym ze skutków więzi z Dantem. [[faust|Faust]] nazywa to wprost więzią, a pytanie, co stanie się, jeśli [[dongrang|Dongrang]] — bez takiej więzi — dotrze do Głębi Jaźni, drużyna zamierza sprawdzić osobiście.
 }}
+
+## Sztuka napisana przez Yi Sanga
+
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] drużyna znajduje jego dawny scenariusz sztuki i kartki dla każdego aktora. [[faust|Faust]] wyjaśnia, że Głębia Jaźni tym razem objawi się inaczej: wszystko musi przebiegać możliwie wiernie wobec prawdziwych wspomnień Yi Sanga, inaczej kształt się rozpadnie i nie dotrą do Złotej Gałęzi. [[dongrang|Dongrang]] czekał już w środku, a rolę samej siebie odgrywa postać pamięci [[dongbaek|Dongbaek]]; niezwiązani ożywieni członkowie Sojuszu, wciągnięci rezonansem Gałęzi, próbują miejsce zniszczyć.
+}}
