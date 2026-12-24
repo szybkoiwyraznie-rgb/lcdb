@@ -1,6 +1,6 @@
 ## 2026-12-21 — Gwarne Koło i Czerwone Oczy
 
-W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu przestaje być dziewięciorgiem, Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia ([[coraz-gwarniejsze-kolo-dziewieciu|Etap 4-54]]). Piętro 2 lochu przynosi [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]]. Do tego lustrzany [[zastepca-kierownika-pierwszej-klasy-g-corp-gregor|Zastępca kierownika pierwszej klasy]] Gregor oraz wyłączne sprzęty E.G.O Ryōshū [[czerwone-oczy|Czerwone Oczy]] i [[czerwone-oczy-otwarte|Czerwone Oczy (Otwarte)]].
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu przestaje być dziewięciorgiem, Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia ([[coraz-gwarniejsze-kolo-dziewieciu|Etap 4-54]]). Piętro 2 lochu przynosi [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]]. Do tego lustrzany [[zastepca-kierownika-pierwszej-klasy-g-corp-gregor|Zastępca kierownika pierwszej klasy]] Gregor oraz wyłączny sprzęt E.G.O Ryōshū [[czerwone-oczy|Czerwone Oczy]].
 
 ## 2026-12-21 — Zaperyferia i lalka z talizmanami
 
