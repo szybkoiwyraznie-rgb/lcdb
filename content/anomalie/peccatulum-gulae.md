@@ -78,6 +78,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 {{opracowanie
 - Etap [[kolo-dziewieciu-we-wspomnieniach|4-54]] „Koło Dziewięciu we wspomnieniach”, loch (piętro 1, sektor 1): Spotkanie 2 „Walka z Anomalią” — ×4; Spotkanie 3 i 6 ta sama czwórka. W zestawieniu tej części: ×28 w 8 spotkaniach.
 - Etap [[zaperyferia|4-54]] „Koło Dziewięciu w rozkwicie”, loch (piętro 1, sektor 1): Spotkanie 10 „Walka z Anomalią” — ×4.
+- Etap [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] „Coraz gwarniejsze Koło Dziewięciu”, loch (piętro 2, sektor 1): Spotkania 12 i 17 „Walka z Anomalią” — ×3.
 }}
 
 ## Nazwa

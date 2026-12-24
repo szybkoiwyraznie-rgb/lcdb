@@ -249,6 +249,10 @@ Po walce opowiada o Dociekaniu: owej wiosny zrobił małe lusterko i, odsiewają
 W odsłonie dróg T Corp. Yi Sang przyznaje, że był architektem i sam zaprojektował wnętrze fabryki stworzone, by sprawnie nadzorować ludzi: interes szedł wyśmienicie, a jego sowity zarobek trafiał na Koło. Sang Yi z Dociekania zarzuca mu, że uciekając przed grabieżą i wyzyskiem w T Corp., powinien był się domyślić, iż jeśli sam nie chce być wyzyskiwany, ktoś inny musi być wyzyskiwany za niego.
 }}
 
+{{opracowanie
+W kolejnej odsłonie gwar Koła rośnie dwakroć szybciej niż ruch, a Yi Sang patrzy z ukosa i czeka, aż się uspokoi. Zdało mu się wtedy słyszeć nikły dźwięk pęknięcia — i puścił go mimo uszu, choć wiedział, do czego może doprowadzić jedno małe pęknięcie. Myśl, że wystarczy patrzeć z ukosa, aż samo wsiąknie, przychodzi mu dopiero teraz.
+}}
+
 ## Relacje
 
 {{opracowanie

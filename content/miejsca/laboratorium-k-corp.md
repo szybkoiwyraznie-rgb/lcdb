@@ -114,3 +114,7 @@ Piętro kończy Spotkanie 8, walka z bossem: [[wrozkowy-dzentelmen|Wróżkowy D�
 {{opracowanie
 Dalsza część lochu etapu 4-54, nazwana „Koło Dziewięciu w rozkwicie”, przynosi Spotkanie 9 z trzema odrodzonymi sprzętami [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]], wydarzenie szafki z ukrytą przegródką (zielona bryła podobna masce, niebieska — nożowi, żółta — kwiatowi), Spotkanie 10 z czwórką [[peccatulum-gulae|Peccatulum Gulae]] i Spotkanie 11 z bossem [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]] — drewnianą lalką, której talizmany przechodzą na walczących i wracają do drewna.
 }}
+
+{{opracowanie
+Piętro 2 lochu etapu 4-54 wraca do gwarnego Koła: Spotkanie 12 stawia [[peccatulum-gulae|Peccatulum Gulae]] przy [[peccatulum-morositatis|Peccatulum Morositatis]], Spotkania 13 i 15 wskrzeszonych pracowników i ochroniarzy (w Spotkaniu 15 pracownik występuje jako wariant 2), Spotkania 14 i 16 pary odrodzonych sprzętów [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] i [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]], a Spotkanie 17 znów Gulae przy [[peccatulum-pigritiae|Peccatulum Pigritiae]].
+}}

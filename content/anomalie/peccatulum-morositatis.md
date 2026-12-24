@@ -54,11 +54,11 @@ Jedyny wpis zestawia wątpliwość, czy przezroczyste stworzenie można nazwać 
 
 {{opracowanie
 - **Wystrzał** — przebicie, dwie monety.
-- **Wybuch przygnębienia** — uderzenie, jedna moneta.
+- **Wybuch Przygnębienia** — uderzenie, jedna moneta.
 }}
 
 {{opracowanie
-Nazwy ciosów oddają markotny ciężar tej istoty: najpierw snop Wystrzału, potem przygnębienie, które wybuch jednym ciosem.
+Nazwy ciosów oddają markotny ciężar tej istoty: najpierw snop Wystrzału, potem Wybuch przygnębienia — przygnębienie, które wybucha jednym ciosem.
 }}
 
 ## Starcia
@@ -67,6 +67,12 @@ Nazwy ciosów oddają markotny ciężar tej istoty: najpierw snop Wystrzału, po
 
 {{opracowanie
 - [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-irae|Peccatulum Irae]], [[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]].
+}}
+
+### Canto IV
+
+{{opracowanie
+- Etap [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] „Coraz gwarniejsze Koło Dziewięciu”, loch (piętro 2, sektor 1): Spotkanie 12 „Walka z Anomalią” — ×1 u boku [[peccatulum-gulae|Peccatulum Gulae]] ×3.
 }}
 
 ## Nazwa

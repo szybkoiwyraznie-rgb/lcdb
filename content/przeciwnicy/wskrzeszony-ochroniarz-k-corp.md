@@ -30,4 +30,6 @@ W [[nic-4-49|Etapie 4-49]] występuje w fali wskrzeszonych pracowników laborato
 W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] wraca w wariancie 2 w dwóch spotkaniach (Spotkanie 1 i 4), każdorazowo z dwoma pracownikami 1. klasy.
 
 W Spotkaniu 5 tego lochu wraca w formie bazowej (×2) i jako wsparcie w wariancie 2 (×2), przy dwóch pracownikach 1. klasy i dwóch wzmocnionych pracownikach 3. klasy.
+
+Na piętrze 2 lochu etapu [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] wraca w Spotkaniach 13 i 15 (×2).
 }}

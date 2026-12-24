@@ -32,6 +32,10 @@ W dalszej odsłonie inscenizacji Young-ji pokazuje Szyba — martwy motyl przes�
 W dalszej odsłonie pamięć wraca do kryzysu czynszowego: za sześć dni mieli stracić pracownię, zarobek z fabryki ledwo starczał na chleb, a podatki były wyższe również przez łatkę przybyszów z S Corp. Zasada Koła głosiła, że żadna technika Koła nie wyjdzie na zewnątrz, zwłaszcza by przesiąkła zapachem pieniędzy. Yi Sang chciał wyłożyć własne pieniądze; Young-ji odmówił. W inscenizacji Gubo gra [[don-quixote|Don Quixote]], który odpowiada spokojnie, że skoro wszyscy powiedzieli już jednym głosem, nie ma co dodawać.
 }}
 
+{{opracowanie
+Z czasem Koło przestało być dziewięciorgiem: kwiaty przekwitły, zachodzących przybywało z dnia na dzień, a zgiełku dwakroć szybciej. Pamięć Dongbaek tęskni za tym, gdy było ich dziewięcioro i było w sam raz. Young-ji nie przyszedł na kolejny Wieczór Romantechniki — dostał oficjalne zaproszenie od Skrzydła, już drugie.
+}}
+
 ## Wieczór Romantechniki
 
 {{opracowanie

@@ -56,9 +56,9 @@ I ja zapewne również.
 
 {{opracowanie
 - **Toczenie się** — uderzenie, jedna moneta.
-- **Gnuśny uścisk** — uderzenie, jedna moneta.
+- **Gnuśny Uścisk** — uderzenie, jedna moneta.
 
-Peccatulum Pigritiae to lenistwo, więc i uścisk ma być gnuśny — bez pośpiechu.
+Peccatulum Pigritiae to lenistwo, więc i Gnuśny uścisk ma padać bez pośpiechu.
 }}
 
 ## Starcia
@@ -76,6 +76,12 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 {{opracowanie
 - [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 7 „Brama podziemnej fabryki”, dwie w pierwszej fali u boku [[peccatulum-irae|Peccatulum Irae]].
 - [[wesola-piosenka|Wesoła piosenka]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]]: Spotkanie 8 „Linia produkcyjna 1”, dwie w pierwszej fali u boku [[silniejszy-serio|Silniejszy? Serio?]].
+}}
+
+### Canto IV
+
+{{opracowanie
+- Etap [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] „Coraz gwarniejsze Koło Dziewięciu”, loch (piętro 2, sektor 1): Spotkanie 17 „Walka z Anomalią” — ×1 u boku [[peccatulum-gulae|Peccatulum Gulae]] ×3.
 }}
 
 ## Nazwa

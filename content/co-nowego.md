@@ -1,3 +1,7 @@
+## 2026-12-21 — Gwarne Koło i Czerwone Oczy
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu przestaje być dziewięciorgiem, Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia ([[coraz-gwarniejsze-kolo-dziewieciu|Etap 4-54]]). Piętro 2 lochu przynosi [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]]. Do tego lustrzany [[zastepca-kierownika-pierwszej-klasy-g-corp-gregor|Zastępca kierownika pierwszej klasy]] Gregor oraz wyłączne sprzęty E.G.O Ryōshū [[czerwone-oczy|Czerwone Oczy]] i [[czerwone-oczy-otwarte|Czerwone Oczy (Otwarte)]].
+
 ## 2026-12-21 — Zaperyferia i lalka z talizmanami
 
 W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] fragment Zaperyferii otwiera odsłonę jako domieszka Osobliwości K Corp., a na drogach T Corp. Yi Sang wspomina fabrykę zaprojektowaną przez siebie i identyfikatory Ishmael ([[zaperyferia|Etap 4-54]]). Loch „Koło Dziewięciu w rozkwicie” kończy boss [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]]. Do tego lustrzana [[dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis|Dyrektor Południowej Sekcji 6]] Outis.
