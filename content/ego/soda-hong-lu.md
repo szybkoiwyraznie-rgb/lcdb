@@ -2,7 +2,7 @@
 typ: ego
 slug: soda-hong-lu
 tytul: Soda
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Wellcheers]
 grzesznik: hong-lu
 kolejnosc: 18

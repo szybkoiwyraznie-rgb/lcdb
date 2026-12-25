@@ -2,7 +2,7 @@
 typ: ego
 slug: kamien-zycien-don-quixote
 tytul: Kamień Życzeń
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Układanie Pagodek]
 grzesznik: don-quixote
 kolejnosc: 28

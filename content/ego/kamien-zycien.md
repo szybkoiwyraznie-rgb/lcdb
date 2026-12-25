@@ -2,7 +2,7 @@
 typ: ego
 slug: kamien-zycien
 tytul: Kamień Życzeń
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Układanie Pagodek]
 grzesznik: yi-sang
 kolejnosc: 26

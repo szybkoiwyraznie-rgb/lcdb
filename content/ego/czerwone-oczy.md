@@ -2,7 +2,7 @@
 typ: ego
 slug: czerwone-oczy
 tytul: Czerwone Oczy
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Pąk Pająka]
 grzesznik: ryoshu
 kolejnosc: 29

@@ -1,7 +1,7 @@
 ---
 typ: ego
 tagi_karty: [Spalona Dziewczynka]
-typ_ego: He
+typ_ego: TETH
 slug: plomien-czwartej-zapalki
 tytul: Płomień Czwartej Zapałki
 grzesznik: yi-sang

@@ -2,7 +2,7 @@
 typ: ego
 slug: aedd
 tytul: AEDD
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Skolopendra Porażająca]
 grzesznik: heathcliff
 kolejnosc: 19

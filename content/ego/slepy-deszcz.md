@@ -2,7 +2,7 @@
 typ: ego
 slug: slepy-deszcz
 tytul: Ślepy Deszcz
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Włóczęga Lis]
 grzesznik: outis
 kolejnosc: 23

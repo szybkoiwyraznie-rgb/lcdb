@@ -83,7 +83,7 @@ export const RODZAJE_KONTEKSTU = [
 ];
 
 /** Rodzaj pojęcia / zjawiska świata przedstawionego (ADR 0004, 0013). */
-export const TYPY_EGO = ['ZAYIN', 'Teth', 'He', 'Waw', 'Aleph'];
+export const TYPY_EGO = ['ZAYIN', 'TETH', 'HE', 'WAW', 'ALEPH'];
 
 export const RODZAJE_POJECIA = [
   'anomalia', 'ego', 'osobliwosc', 'zjawisko', 'lustro', 'przedmiot', 'bron', 'wydarzenie', 'prawo', 'obyczaj', 'inne',

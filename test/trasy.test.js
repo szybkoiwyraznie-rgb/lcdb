@@ -536,21 +536,21 @@ test('typ E.G.O jest widoczny na kartach, a jego filtr zachowuje pozostałe wybo
   zaladuj();
   const widok = (hash) => wyrenderujWidok(parsujHash(hash));
   const lista = widok('#/ego');
-  assert.match(lista, /Typ: He/);
-  for (const typ of ['ZAYIN', 'Teth', 'He', 'Waw', 'Aleph']) {
+  assert.match(lista, /Typ: TETH/);
+  for (const typ of ['ZAYIN', 'TETH', 'HE', 'WAW', 'ALEPH']) {
     assert.ok(lista.includes(`#/ego?typ_ego=${typ}`));
   }
   assert.match(widok('#/ego?grzesznik=ryoshu&typ_ego=ZAYIN'), /#\/ego\/soda/);
-  assert.match(widok('#/ego?grzesznik=ishmael&typ_ego=Teth'), /#\/ego\/rozowe-pozadanie/);
-  assert.match(widok('#/ego?grzesznik=sinclair&typ_ego=Teth'), /#\/ego\/nadchodzacy-dzien/);
-  assert.match(widok('#/ego?grzesznik=hong-lu&typ_ego=Teth'), /#\/ego\/soda-hong-lu/);
-  const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=He');
+  assert.match(widok('#/ego?grzesznik=ishmael&typ_ego=TETH'), /#\/ego\/rozowe-pozadanie/);
+  assert.match(widok('#/ego?grzesznik=sinclair&typ_ego=TETH'), /#\/ego\/nadchodzacy-dzien/);
+  assert.match(widok('#/ego?grzesznik=hong-lu&typ_ego=TETH'), /#\/ego\/soda-hong-lu/);
+  const wybrane = widok('#/ego?grzesznik=yi-sang&typ_ego=TETH');
   assert.match(wybrane, /#\/ego\/plomien-czwartej-zapalki/);
   assert.doesNotMatch(wybrane, /#\/ego\/z-lotu-wrony/);
   assert.ok(wybrane.includes('href="#/ego?grzesznik=yi-sang&amp;typ_ego=ZAYIN"'));
   assert.ok(wybrane.includes('href="#/ego?grzesznik=yi-sang"'));
-  assert.match(widok('#/ego?typ_ego=Aleph'), /Pokaż wszystkie/);
-  assert.match(widok('#/ego/plomien-czwartej-zapalki'), /typ_ego=He">He/);
+  assert.match(widok('#/ego?typ_ego=ALEPH'), /Pokaż wszystkie/);
+  assert.match(widok('#/ego/plomien-czwartej-zapalki'), /typ_ego=TETH">TETH/);
   assert.match(widok('#/postac/yi-sang'), /Typ: ZAYIN/);
 });
 
