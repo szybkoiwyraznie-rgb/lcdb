@@ -1043,7 +1043,7 @@ export function czyArchiwumTozsamosci(sciezka) {
  */
 export const EGO_RE = /-ego\.md$/;
 const EGO_NAGLOWEK_RE = /^###\s+\S/;
-const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt|Wyłączny Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_GRZESZNIK_RE = /^\*(?:(?:Podstawowe|Podstawowy Sprzęt|Wyłączny Sprzęt) E\.G\.O\s+|E\.G\.O:\s*)(.+?)\s*\*\s*$/;
 const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Erozja|Pasywka):\s+(.+?)\s*$/;
 const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie|Erozja) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
 

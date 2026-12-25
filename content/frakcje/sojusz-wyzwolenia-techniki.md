@@ -95,3 +95,9 @@ W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-
 {{opracowanie
 [[marile|Marile]] mówi w [[wiek-bez-techniki|spotkaniu z Grzesznikami]], że nikt z Sojuszu nie jeździ pociągami [[w-corp|Warp]] ani nie jada już mięsa z Miasta. W walce przynosi [[lobotomy-e-g-o-czerwony-arkusz-marile|Czerwony Arkusz Marile’a]]. O przemocy K Corp. mówi równie konkretnie: pałkami miażdżono ludzi, którzy nawet nie podnieśli pięści. Nie odpowiada jednak Outis, gdzie jest przywódca.
 }}
+
+## Rozkwitły przywódca
+
+{{opracowanie
+W lustrzanym odbiciu [[rozkwitle-e-g-o-kamelia-yi-sang|Yi Sang]] stoi na czele Sojuszu z wachlarzem: z jego głowy wyrastają kwiaty, a tęsknota za dawnym czasem, który chciałby przywołać, przybrała kształt rozkwitu.
+}}

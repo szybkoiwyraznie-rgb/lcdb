@@ -1,3 +1,7 @@
+## 2026-12-21 — Spalarka pojęć i Włóczęga Lis
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] pismo T Corp. każe niszczyć Szybę własnymi rękami, zanim przejmie ją Agencja Techniki, a Dongrang pokazuje Yi Sangowi nanoroboty K Corp. ([[spalarka-pojec-w-glebi-jazni|Etap 4-54]]). Loch kończy boss [[wloczega-lis|Włóczęga Lis]]. Do tego lustrzany [[rozkwitle-e-g-o-kamelia-yi-sang|Rozkwitłe E.G.O:: Kamelia]] Yi Sang oraz wyłączny sprzęt E.G.O Meursaulta [[cios-bez-piatej-klepki|Cios bez Piątej Klepki]].
+
 ## 2026-12-21 — Gwarne Koło i Czerwone Oczy
 
 W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu przestaje być dziewięciorgiem, Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia ([[coraz-gwarniejsze-kolo-dziewieciu|Etap 4-54]]). Piętro 2 lochu przynosi [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]]. Do tego lustrzany [[zastepca-kierownika-pierwszej-klasy-g-corp-gregor|Zastępca kierownika pierwszej klasy]] Gregor oraz wyłączny sprzęt E.G.O Ryōshū [[czerwone-oczy|Czerwone Oczy]].

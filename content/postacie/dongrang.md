@@ -100,6 +100,10 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 W kolejnej odsłonie inscenizacji chwali Szyba Young-jiego spoza roli jako technikę o nieograniczonych zastosowaniach.
 }}
 
+{{opracowanie
+Spoza sztuki pokazuje Yi Sangowi rój nanorobotów produkcji K Corp., który przypadkiem znalazł w Zaułkach: wstrzyknięty regeneruje zmiażdżone ciało natychmiast, a od pewnego momentu w ogóle przestaje się czuć ból. Mówi, że można było spokojnie dać się zranić i nie męczyć się samemu leczeniem — „Ale byłem głupi, prawda?”
+}}
+
 ## Relacje
 
 {{opracowanie

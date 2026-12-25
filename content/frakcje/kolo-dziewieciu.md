@@ -36,6 +36,10 @@ W dalszej odsłonie pamięć wraca do kryzysu czynszowego: za sześć dni mieli 
 Z czasem Koło przestało być dziewięciorgiem: kwiaty przekwitły, zachodzących przybywało z dnia na dzień, a zgiełku dwakroć szybciej. Pamięć Dongbaek tęskni za tym, gdy było ich dziewięcioro i było w sam raz. Young-ji nie przyszedł na kolejny Wieczór Romantechniki — dostał oficjalne zaproszenie od Skrzydła, już drugie.
 }}
 
+{{opracowanie
+Pismo urzędowe T Corp. nakazuje, by każde prywatne zgromadzenie pięciu lub więcej osób służące wynalazkom technicznym miało oficjalne zezwolenie; bez niego Agencja Techniki skonfiskuje technikę albo ją zarejestruje. Outis-pamięć proponuje zniszczyć Szybę własnymi rękami, zanim dojdzie do przejęcia.
+}}
+
 ## Wieczór Romantechniki
 
 {{opracowanie

@@ -118,3 +118,7 @@ Dalsza część lochu etapu 4-54, nazwana „Koło Dziewięciu w rozkwicie”, p
 {{opracowanie
 Piętro 2 lochu etapu 4-54 wraca do gwarnego Koła: Spotkanie 12 stawia [[peccatulum-gulae|Peccatulum Gulae]] przy [[peccatulum-morositatis|Peccatulum Morositatis]], Spotkania 13 i 15 wskrzeszonych pracowników i ochroniarzy (w Spotkaniu 15 pracownik występuje jako wariant 2), Spotkania 14 i 16 pary odrodzonych sprzętów [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] i [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]], a Spotkanie 17 znów Gulae przy [[peccatulum-pigritiae|Peccatulum Pigritiae]].
 }}
+
+{{opracowanie
+Piętro 2 kończy Spotkanie 18, walka z bossem: [[wloczega-lis|Włóczęga Lis]] wsparty wariantami 2 [[stary-parasol|Starych Parasoli]]. Lis płacze ku niebu, a pod jego dziurawymi parasolami Grzesznik albo unosi głowę ku niebu, albo zapada się w przygnębienie.
+}}

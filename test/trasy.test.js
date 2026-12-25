@@ -302,7 +302,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   }
 
   assert.deepEqual(slugi('frakcje=sojusz-wyzwolenia-techniki&przypisanie=Season 2: Reminiscence').sort(),
-    ['lobotomy-e-g-o-chlupot-ishmael', 'lobotomy-e-g-o-czerwony-arkusz-sinclair'], 'Obie Tożsamości Sojuszu w sezonie 2');
+    ['lobotomy-e-g-o-chlupot-ishmael', 'lobotomy-e-g-o-czerwony-arkusz-sinclair', 'rozkwitle-e-g-o-kamelia-yi-sang'], 'Wszystkie trzy Tożsamości Sojuszu w sezonie 2');
   assert.deepEqual(strony['lobotomy-e-g-o-czerwony-arkusz-sinclair'].frakcje, ['sojusz-wyzwolenia-techniki']);
   assert.deepEqual(strony['lobotomy-e-g-o-chlupot-ishmael'].frakcje, ['sojusz-wyzwolenia-techniki'],
     'producent wyposażenia i przeciwnik nie są organizacjami Ishmael');
@@ -468,7 +468,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 29, 'dwanaście podstawowych i siedemnaście wyłącznych E.G.O');
+  assert.equal(ega.length, 30, 'dwanaście podstawowych i osiemnaście wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
