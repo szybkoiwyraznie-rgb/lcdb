@@ -155,7 +155,7 @@ Don Quixote wysłuchała obu stron, po czym zdjęła rękawicę…
 **Wzburzony obywatel:** Kh… ty… psi…
 **Don Quixote:** Doprawdy. Czemuż to szlachetne wyzwanie zawsze przyjmuje się w takim gniewie?
 **Don Quixote:** Ach, ty, od wywiadu! Odstąp no nieco!
-Don Quixote dobyła miecza zza pasa i przyjęła postawę,
+Don Quixote dobyła szpady zza pasa i przyjęła postawę,
 **Don Quixote:** Allez!
 …a wkrótce pojedynek skończył się porażką tego, kto oberwał rękawicą.
 **Dziennikarka:** Niesamowite… Tak błyskawicznie?
