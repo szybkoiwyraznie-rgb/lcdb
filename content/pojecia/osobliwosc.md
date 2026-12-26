@@ -76,8 +76,8 @@ W [[ampulki-regeneracyjne|pracowni ulepszania]] słowa Meursaulta nabierają inn
 [[ampulkowy-pomocnik|Dron w laboratorium]] odmawia Rodion leku, choć uznaje ją za sprzymierzeńca. Przy jej urazie o dostępie do ampułki decyduje ilość utraconej krwi. Gdy Sinclair zauważa, do czego posuwają się ochroniarze, by spełnić ten warunek, Samjo tłumaczy mu, jak drogi jest lek.
 }}
 
-{{model pewnosc=50 pytanie="Jaką rolę w ratowaniu Dantego odegrały znajomości w K Corp.?"
-Na punkcie kontrolnym z leczenia korzysta ochrona. [[przybycie-demiana|Przy rannym Dantem]] padają słowa o trzech ampułkach i znajomościach w [[k-corp|K Corp.]]. Być może takie kontakty ułatwiają dostęp do leczenia. Nie wiadomo, od kogo dokładnie pochodzą ampułki ani ile kosztowały.
+{{model pewnosc=65 pytanie="Jaką rolę w ratowaniu Dantego odegrały znajomości w K Corp.?"
+Na punkcie kontrolnym z leczenia korzysta ochrona. [[przybycie-demiana|Przy rannym Dantem]] padają słowa o trzech ampułkach i znajomościach w [[k-corp|K Corp.]]. Źródło ampułek jest dziś znane: powstają z łez oczyszczanych i rozcieńczanych wyobrażeniami, a technika wyszła z laboratorium [[dongrang|Dongranga]] ([[sala-projekcyjna|sala projekcyjna]]; [[pak|Pąk]]). Czy ampułki Dantego pochodziły z tego źródła i ile kosztowały, opowieść nie mówi.
 }}
 
 {{opracowanie
@@ -134,6 +134,16 @@ Według [[agent-porzadkowy-2-poziomu-w-corp-faust|nagrania Faust]] firma, która
 [[czerwona-linia|Shrenne]] mówi o łzach, które nie przestają płynąć. W [[gwiazdozbiory|bajce z holu]] łzy gwiazdozbioru leczą chorych. Podobieństwo do ampułek zauważa Sinclair. Faust odmawia wyciągania wniosków z samej metafory.
 }}
 
-{{model pewnosc=65 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
-W [[chwalebna-przeszlosc|wiadomości]] Shrenne zestawia utratę ręki, przywiązanie do ampułek i cierpienie, którym ktoś płaci za cudzy dobrobyt. Pisała o tym jeszcze przed śmiercią trójki towarzyszy. Może więc mówiąc o nieustających łzach, miała na myśli kogoś, kto musi płakać tak długo, jak długo K Corp. chce leczyć ludzi. Sama jednak przyznaje, że do czegoś nie miała dostępu. Nie wiemy, co zdołała sprawdzić.
+{{model pewnosc=70 pytanie="Czy Shrenne mówiła o cenie uzdrawiania?"
+W [[chwalebna-przeszlosc|wiadomości]] Shrenne zestawia utratę ręki, przywiązanie do ampułek i cierpienie, którym ktoś płaci za cudzy dobrobyt. Pisała o tym jeszcze przed śmiercią trójki towarzyszy. Podejrzenie ma dziś twarz: w [[sala-projekcyjna|sali projekcyjnej]] za Zasłoną czeka kobieta, której łzy zasilają kadź i źródło ampułek. Czy Shrenne wiedziała, kto płacze, jej wiadomość nie mówi; sama przyznaje, że do czegoś nie miała dostępu.
+}}
+
+## Kadź łez
+
+{{opracowanie
+W [[sala-projekcyjna|sali projekcyjnej]] [[dongrang|Dongrang]] nazywa źródło ampułek regeneracyjnych: kadź pełną łez. Łzy przywracają rzeczom ich pierwotny kształt; dzisiejsze ampułki powstają z łez oczyszczanych raz po raz i działają dopiero po rozcieńczeniu ludzkimi wyobrażeniami. Sama łza, bez interpretacji, cofa człowieka do źródłowej postaci — [[samjo|Samjo]], który wskoczył do kadzi, nie wynurzył się, a ciała nie udało się wyłowić. Dongrang przypuszcza, że stał się w tych łzach czymś na kształt pierwowzoru człowieka; to jego przypuszczenie, nie obserwacja.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] [[dongrang|Dongrang]] chwali się, że rekordowy poziom łez zawdzięcza także ucieczce Anomalii na ulicę Gniazda — eksperymentowi, który sam urządził, i ludziom N Corp., dzięki którym zdobyto świeżą paszę audiowizualną. Łzy popłynęły przez to znacznie obficiej.
 }}

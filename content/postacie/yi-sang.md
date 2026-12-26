@@ -225,6 +225,34 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 [[propozycja-pracy|Na wieść o plakietce z własnym imieniem milczy]]. Przywykł już do życia wypchanego okazu. Pragnienie, z którym przyszedł do firmy, nazywa mrzonką. Pytany, czemu mimo to wsiadł, wspomina obolałe stopy i ulewę.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] dopowiada do wyjaśnień Dongranga o transie: kto w zamkniętym, cichym miejscu raz po raz słyszy, że jest robakiem, temu w podświadomości zagnieżdża się obraz robaka. Gdy spór Dongranga z Dongbaek wraca, każe obojgu przestać.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] wraca pasza z czasów Koła Dziewięciu: jego „[[lustro-yi-sanga|Lustro]]" miało odbijać każdą możliwość taką, jaka jest, a Young-ji chwalił go za wierne odbicie prawdziwego obrazu. Gdy [[dongbaek|Dongbaek]] umiera przebita Gałęzią, mówi, że jak on śnił o lataniu, tak ona chciała być pąkiem i zapaść się w woń kwiatów.
+}}
+
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W swojej Głębi Jaźni]] zastaje dawny scenariusz sztuki własnego autorstwa i podnosi plik w milczeniu. Kartki rozdano Grzesznikom jako role: Hong Lu czyta brata Young-jiego, a Yi Sang, odgrywając samego siebie ze wspomnień, mówi o czystej kartce jako swojej dawnej odpowiedzi i o pragnieniu rozwiania się świeżą zielenią. Na koniec zauważa, że Young-ji był pełen serdeczności — i że Hong Lu jest do niego podobny.
+}}
+
+{{opracowanie
+W dalszej odsłonie inscenizacji prosi go Young-ji, by zbudował Szyba na nowo, po swojemu — na następny Wieczór Romantechniki. Yi Sang odpowiada krytyką ramy: szron na szybie zamazuje odbicie, więc rama musi być mocniejsza i prostsza.
+}}
+
+{{opracowanie
+Po walce opowiada o Dociekaniu: owej wiosny zrobił małe lusterko i, odsiewając szumy, złapał sygnał, który przywołał Sang Yi — jego leworęczne odbicie ze skrzydłami. przyznaje, że była to jedynie drobna zmiana do techniki brata Young-jiego: chciał, by odbijało każdą możliwość taką, jaka jest.
+}}
+
+{{opracowanie
+W odsłonie dróg T Corp. Yi Sang przyznaje, że był architektem i sam zaprojektował wnętrze fabryki stworzone, by sprawnie nadzorować ludzi: interes szedł wyśmienicie, a jego sowity zarobek trafiał na Koło. Sang Yi z Dociekania zarzuca mu, że uciekając przed grabieżą i wyzyskiem w T Corp., powinien był się domyślić, iż jeśli sam nie chce być wyzyskiwany, ktoś inny musi być wyzyskiwany za niego.
+}}
+
+{{opracowanie
+W kolejnej odsłonie gwar Koła rośnie dwakroć szybciej niż ruch, a Yi Sang patrzy z ukosa i czeka, aż się uspokoi. Zdało mu się wtedy słyszeć nikły dźwięk pęknięcia — i puścił go mimo uszu, choć wiedział, do czego może doprowadzić jedno małe pęknięcie. Myśl, że wystarczy patrzeć z ukosa, aż samo wsiąknie, przychodzi mu dopiero teraz.
+}}
+
 ## Relacje
 
 {{opracowanie

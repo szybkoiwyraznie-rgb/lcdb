@@ -34,7 +34,7 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 ### Canto I
 
 {{opracowanie
-Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
+[[prezent-dla-syna|Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź]]: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
 }}
 
 {{model pewnosc=60 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
@@ -49,6 +49,10 @@ Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź: stoi w grupi
 
 {{opracowanie
 [[dziura|Yi Sang]] wymienia go obok Dongranga i Dongbaek. Łączyło ich Koło Dziewięciu. O wspólnym zatrudnieniu w Skrzydle nie mówi.
+}}
+
+{{opracowanie
+[[pak|W paszy audiowizualnej Pąku]] wraca jako głos z dawnych czasów Koła: zarzuca [[yi-sang|Yi Sangowi]] miękkość i każe się rozejść, bo „Koło Dziewięciu rozpadło się w drobny mak”. [[dongrang|Dongrang]] zdradza po walce, że w [[n-corp|N Corp.]] powstało nowe Koło Dziewięciu i że Gubo zabije dawnych przyjaciół po kolei i wypcha.
 }}
 
 ## Relacje

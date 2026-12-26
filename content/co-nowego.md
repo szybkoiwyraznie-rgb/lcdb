@@ -1,3 +1,67 @@
+## 2026-12-21 — Więdnące Koło i herbata Faust
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu więdnie i płonie: wychodzi, że to Dongrang sprzedał Koło Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców ([[wienace-kolo-dziewieciu|Etap 4-54]]). Loch piętra 2 przynosi Spotkania 19–23 i wydarzenia z odłamkami szkła. Do tego lustrzana [[poludniowa-sekcja-4-stowarzyszenia-seven-faust|Południowa Sekcja 4 Stowarzyszenia Seven]] Faust oraz wyłączny sprzęt E.G.O Hong Lua [[rozowe-pozadanie-hong-lu|Różowe Pożądanie]].
+
+## 2026-12-21 — Spalarka pojęć i Włóczęga Lis
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] pismo T Corp. każe niszczyć Szybę własnymi rękami, zanim przejmie ją Agencja Techniki, a Dongrang pokazuje Yi Sangowi nanoroboty K Corp. ([[spalarka-pojec-w-glebi-jazni|Etap 4-54]]). Loch kończy boss [[wloczega-lis|Włóczęga Lis]]. Do tego lustrzany [[rozkwitle-e-g-o-kamelia-yi-sang|Rozkwitłe E.G.O:: Kamelia]] Yi Sang oraz wyłączny sprzęt E.G.O Meursaulta [[cios-bez-piatej-klepki|Cios bez Piątej Klepki]].
+
+## 2026-12-21 — Gwarne Koło i Czerwone Oczy
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu przestaje być dziewięciorgiem, Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia ([[coraz-gwarniejsze-kolo-dziewieciu|Etap 4-54]]). Piętro 2 lochu przynosi [[peccatulum-morositatis|Peccatulum Morositatis]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]]. Do tego lustrzany [[zastepca-kierownika-pierwszej-klasy-g-corp-gregor|Zastępca kierownika pierwszej klasy]] Gregor oraz wyłączny sprzęt E.G.O Ryōshū [[czerwone-oczy|Czerwone Oczy]].
+
+## 2026-12-21 — Zaperyferia i lalka z talizmanami
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] fragment Zaperyferii otwiera odsłonę jako domieszka Osobliwości K Corp., a na drogach T Corp. Yi Sang wspomina fabrykę zaprojektowaną przez siebie i identyfikatory Ishmael ([[zaperyferia|Etap 4-54]]). Loch „Koło Dziewięciu w rozkwicie” kończy boss [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]]. Do tego lustrzana [[dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis|Dyrektor Południowej Sekcji 6]] Outis.
+
+## 2026-12-21 — Dociekanie i Wróżkowy Dżentelmen
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu wraca do kryzysu czynszowego, a [[don-quixote|Don Quixote]] gra Gubo. Po walce Yi Sang opowiada o Dociekaniu i spotkaniu z Sang Yi — drobnej zmianie do techniki Young-jiego ([[kolo-dziewieciu-we-wspomnieniach|Etap 4-54]]). Piętro lochu kończy boss [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]] z [[wrozkiowe-wino|Wróżkowym Winem]]. Do tego lustrzany [[zabojca-rodu-ostrza-sinclair|Zabójca Rodu Ostrza]] Sinclair oraz wyłączny sprzęt E.G.O Don Quixote [[kamien-zycien-don-quixote|Kamień Życzeń]].
+
+## 2026-12-21 — Szyba i miecz Rodion
+
+[[hong-lu|Hong Lu]] jako Young-ji pokazuje w inscenizacji Szyba z martwym motylem i prosi Yi Sanga, by zbudował ją na nowo po swojemu. W lochu etapu 4-54 drużyna trafia na rozbity dron, magazyn ampułek i jaja Anomalii, a spotkania 5–7 stawiają wskrzeszonych pracowników, [[peccatulum-gulae|Peccatulum Gulae]] i [[odrodzone-lobotomy-e-g-o-chlupot|Chlupoty]]. Do tego lustrzany [[wakashu-klanu-kurokumo-rodion|Wakashu Klanu Kurokumo]] Rodion oraz wyłączny sprzęt E.G.O Faust [[9-2|9:2]].
+
+## 2026-12-21 — Koło Dziewięciu we wspomnieniach
+
+W [[glebia-jazni|Głębi Jaźni Yi Sanga]] Grzesznicy odgrywają jego dawny scenariusz sztuki: Heathcliff czyta Gap-ryonga, Outis — Sang-heo, a Hong Lu — brata Young-jiego. [[dongrang|Dongrang]] czeka już w środku i wyjaśnia przebicie Dongbaek ([[kolo-dziewieciu-we-wspomnieniach|Etap 4-54]]). W lochu stają wskrzeszeni pracownicy i [[peccatulum-gulae|Peccatulum Gulae]]. Do tego lustrzany [[zespol-reniferow-4-stada-r-corp-ishmael|Zespół Reniferów 4. Stada R Corp.]] Ishmael.
+
+## 2026-12-21 — Więź i odrodzony sprzęt Sojuszu
+
+W przebudowującym się [[laboratorium-k-corp|laboratorium]] Grzesznicy szukają Złotej Gałęzi, a [[sinclair|Sinclair]] nazywa wspólną Głębię Jaźni więzią z Dantem — i pyta, co stanie się, gdy dotrze do niej [[dongrang|Dongrang]] bez takiej więzi ([[wiez|Etap 4-51]]). Odrodzony sprzęt Sojuszu i pracownicy 3. klasy wypełniają fale etapów 4-52 i 4-53. Do tego nowy sprzęt [[kamien-zycien|Kamień Życzeń]] Yi Sanga oraz lustrzany [[zespol-krolikow-4-stada-r-corp-heathcliff|Zespół Królików 4. Stada R Corp.]] Heathcliffa.
+
+## 2026-12-21 — Nic i wskrzeszeni pracownicy
+
+Po przebiciu Dongbaek Złota Gałąź przebudowuje [[laboratorium-k-corp|laboratorium]] i podnosi zmarłych pracowników bez woli i rozumu — to fala w [[nic-4-49|Etapie 4-49]], powtórzona w etapie 4-50. Do tego nowy sprzęt [[mydlenie-oczu|Mydlenie Oczu]] Gregora oraz lustrzany [[szef-gangu-tingtang-hong-lu|Szef gangu Tingtang]] Hong Lu, którego historia o kole fortuny kończy się groźbą rzezi.
+
+## 2026-12-21 — Audyt spójności po Canto IV
+
+Przegląd spójności po Canto IV, Kronikach anomalii i nowych Tożsamościach. Uzupełnione wpisy w [[osobliwosc|Osobliwości]] (źródło ampułek z łez; kobieta za Zasłoną, o której pisała Shrenne w „nieustających łzach”), domknięty ślad [[zlote-galezie|Złotej Gałęzi]] w [[pak|Pąku]], nowe [[kolo-dziewieciu|Koło Dziewięciu]] w [[n-corp|N Corp.]] oraz wpisy Podróży [[gubo|Gubo]] i [[rodion|Rodion]] dla scen 4-47 i 4-48. Szczegóły w audycie `docs/audits/2026-12-21-audyt-spojnosci-canto-iv.md`.
+
+## 2026-12-21 — Noc Walpurgii, Pequod i czarna chmura Kurokumo
+
+Trzecia tura przeglądu ukrytych odniesień. Nazwa [[noc-walpurgii|Nocy Walpurgii]] pochodzi ze sabatu czarownic na Brocken z *Fausta* Goethego, a [[pequod|Załoga Pequoda]] odwraca role z *Moby-Dicka* Melville’a: Ishmael, narrator powieści, dowodzi tu statkiem jako kapitan. „Kurokumo” znaczy po japońsku „czarna chmura”, a rangi Klanu pochodzą z hierarchii yakuzy; [[ekipa-tieqiu|Ekipa Tieqiu]] nosi po chińsku nazwę „żelaznej kuli”.
+
+## 2026-12-21 — Calw Hessego i czwarta zapałka
+
+Druga tura przeglądu ukrytych odniesień. [[calw|Calw]] powtarza nazwę rodzinnego miasta Hermanna Hessego — autora *Demiana*, którego ślady prowadziły już do Kromer. Podstawowe E.G.O Yi Sanga [[z-lotu-wrony|Z lotu wrony]] nosi tytuł jego cyklu 오감도, a [[plomien-czwartej-zapalki|Płomień Czwartej Zapałki]] liczy zapałki jak baśń Andersena, w której czwarta pokazuje zmarłą babcię. Fikser [[siegfried|Siegfried]] zestawia się z mitycznym smokobójcą, którego sława wyprzedzała czyny, a losowanie ofiary przy [[kalendarz-zaglady|Kalendarzu Zagłady]] przypomina losowanie Shirley Jackson, gdzie wspólnota sama wybiera ofiarę.
+
+## 2026-12-21 — Gwizd Kromera i kamelie Dongbaek
+
+Przegląd ukrytych odniesień w rozegranym materiale. [[kromer|Kromer]] nosi imię dręczyciela Sinclaira z *Demiana*: u Hessego Franz Kromer maltretuje chłopca, aż ten trafia pod opiekę Demiana, a tu Kromer woła Sinclaira gwizdem i przez głośnik, poznawszy go w szkole. [[dongbaek|Dongbaek]] znaczy po koreańsku „kamelia” — tak nazywa się jej E.G.O, a tytuł opowiadania Gim Yu-jeonga „Kamelie” wyszedł z tego samego literackiego Koła Dziewięciu co Yi Sang. Nazwa [[biale-noce-i-ciemne-dni|Białych Nocy i Ciemnych Dni]] zestawia jasne noce z tytułem opowiadania Dostojewskiego, [[spizowy-byk-lzawiacy|Spiżowy Byk]] przywołuje spiżowego byka Falarisa, a [[stowarzyszenie-shi|Shi]] — japońskie „cztery”, brzmiące jak „śmierć”. Uzupełniono też łacińskie nazwy Peccatulum Luxuriae i Peccatulum Superbiae, których brakowało przy pozostałych grzeszkach.
+
+## 2026-12-21 — Pąk i woń mogiły
+
+W [[pak|Pąku]] [[dongrang|Dongrang]] odtwarza paszę z Gniazda K Corp.: ucieczka Anomalii była jego eksperymentem dla łez, a rekordowy ich poziom zawdzięcza też ludziom N Corp. [[dongbaek|Dongbaek]] przyznaje, że chciała zakopać odkrytą technikę dla przyszłych ludzi, i rozkwita jako [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], wsparta [[kwiat-bliski-rozkwitu|Kwiatem Bliskim Rozkwitu]] i [[rozkwitly-kwiat|Rozkwitłym Kwiatem]]. Po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swój ostatni akt miłosierdzia — i mówi o nowym Kole Dziewięciu w N Corp. Do tego dochodzi wyłączny sprzęt E.G.O Hong Lu [[odrzucenie|Odrzucenie]].
+
+## 2026-12-21 — Sala projekcyjna i kadź łez
+
+W ciemnej [[sala-projekcyjna|sali projekcyjnej]] coś płacze za zebranych. [[dongbaek|Dongbaek]] czekała tam w Zasłonie: mówi, że łzy zabijają tak samo, jak ratują. [[samjo|Samjo]] broni ampułek własnym przykładem i skacze do kadzi pełnej nierozcieńczonych łez; ciała nie udaje się wyłowić. [[dongrang|Dongrang]] wyjaśnia, że łzy przywracają pierwotny kształt, a ampułki działają dopiero po oczyszczeniu i rozcieńczeniu wyobrażeniami. Dongbaek żąda, by [[osobliwosc|Osobliwość]] na zawsze unicestwić w spalarce pojęć, i zapowiada, że zabije [[yi-sang|Yi Sanga]] i Dongranga. Naprzeciw Grzesznikom staje [[lobotomy-e-g-o-slepy-deszcz-kamelia|Kamelia]] w asyście [[stary-parasol|Starych Parasoli]]. Do tego dochodzą agent porządkowy W Corp. [[agent-porzadkowy-2-poziomu-w-corp-meursault|Meursault]] i wyłączny sprzęt E.G.O Outis [[slepy-deszcz|Ślepy Deszcz]].
+
+## 2026-12-21 — Układ Kromer i głos z lodu
+
+[[kromer|Kromer]] nazywa wprost niechęć młodego Sinclaira do protezy: „ten zabieg z protezą… tak naprawdę ci się nie podoba, co?”. Proponuje pomoc, dokładając warunek, którego treści jeszcze nie zdradza — dwunastoletni Sinclair zgadza się, nie pytając ([[klasa|Klasa]]). Głos [[bezlitosna-poborczyni-podatkow|Bezlitosnej poborczyni podatków]] wraca jeszcze z lodu [[lodowy-zamek|lodowego zamku]]: „Tak więc podatku zostaje do wyplucia czterysta tysięcy ahn”. W drodze do filii [[niko|Niko]] wdaje się w rozmowę o kasynach ([[gwar-w-drodze|Gwar w drodze]]), a [[gubo|Gubo]] i [[jia-huan|Jia Huan]] stoją przy Hermann, gdy zabiera Grzesznikom Złotą Gałąź ([[prezent-dla-syna|Prezent dla syna]]).
+
 ## 2026-12-20 — Dziennik Spiżowego Byka i drony K Corp.
 
 Dziennik przy [[spizowy-byk-lzawiacy|Spiżowym Byku]] opisuje sinawą rdzę na blachach, wzory jak po rozżarzeniu i wnętrze przypominające człowieka; stop miedzi i cynku oraz ludzka postać pozostają przypuszczeniami obserwatora. Według niego drony K Corp. fotografują Grzeszników, a po każdym zdjęciu Byk się pobudza i walka staje się trudniejsza. Autor nie zna przyczyny ani mechanizmu, prosi więc o zniszczenie dronów; po rozkazie zniszczenia głowy nie widzi już w starciu postaci z wnętrza. Nie wyjaśnia, czym ona jest ani co się z nią stało. Końcowe uwagi o długim cierpieniu, braku otrząśnięcia się i tym, że Faust „się tym zajmie”, nie mają przypisanych głosów ani wskazanego adresata. Pod nagłówkiem Drona filmującego K Corp. źródło nie zawiera osobnego dziennika.
@@ -330,11 +394,11 @@ Notatki domykają dwa rachunki. [[wymazywanie-pamieci|Wymazywanie pamięci]] to 
 
 ## 2026-12-11 — Drugie piętro lochu: pieczęć N Corp. i pociąg Warp
 
-Druga partia zestawienia 3-22 prowadzi wyprawę przez drugie piętro lochu pod [[calw|Calw]] — cztery spotkania i trzy wydarzenia, w których żadne wyjście nie jest czyste. W „Korytarzu podziemnego kościoła” Peccatula stają trzy naraz, w największym zgrupowaniu, jakie loch zanotował: „Walka z Anomalią” to dwie [[peccatulum-irae|Peccatulum Irae]] i jedna [[peccatulum-luxuriae|Luxuriae]] na poziomie 25. Chwilę później cała fala składa się wyłącznie z [[oddany-inkwizytor-n-corp|Oddanych Inkwizytorów N Corp.]] — trzech, gdy w Calw chodzili po dwóch.
+Druga partia zestawienia 3-22 prowadzi wyprawę przez drugie piętro lochu pod [[calw|Calw]] — cztery spotkania i trzy wydarzenia, w których żadne wyjście nie jest czyste. W „Korytarzu podziemnego kościoła” Peccatula stają trzy naraz, w największym zgrupowaniu, jakie loch zanotował: „Walka z Anomalią” to dwie [[peccatulum-irae|Peccatulum Irae]] i jedna [[peccatulum-luxuriae|Luxuriae]]. Chwilę później cała fala składa się wyłącznie z [[oddany-inkwizytor-n-corp|Oddanych Inkwizytorów N Corp.]] — trzech, gdy w Calw chodzili po dwóch.
 
 Najważniejsze jest jednak to, co leży w kącie zamkniętej modlitewni. „Kh, co tak cuchnie…” — [[dante|Dante]] pisze, że Grzesznicy „zatykali nosy i krzywili się”, a wśród wijącej się grzywy martwego Inkwizytora dostrzegł „coś błyszczącego”. [[pieczec-n-corp|Pieczęć N Corp.]] jest kluczem, nie bronią: przy Bramie 2 rozżarzona droga blokuje przejście, a „gdy przyłożyłem pieczęć do tabliczki, rozżarzona droga w mgnieniu oka ostygła”. Alternatywą jest przejście boso — z wyborem Grzesznika, który ma to zrobić. [[don-quixote|Don Quixote]] odmawia jednym zdaniem: „Boso nie pójdę, zaiste!”.
 
-W „Komnacie krzyków” wybór dotyczy [[sinclair|Sinclaira]], nie taktyki. Z zamkniętego pokoju dobiega „urywany, mechaniczny dźwięk”, a za plecami szczęk żelaza. Jeśli Grzesznicy uwolnią ludzi z protezami, Sinclair „natychmiast wbiegł do środka” i walki nie da się uniknąć — wchodzi [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]] z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]], obaj na poziomie 26. Jeśli zostawią ludzi, Sinclair „wyglądał na wstrząśniętego”, ale nikt nie ginie.
+W „Komnacie krzyków” wybór dotyczy [[sinclair|Sinclaira]], nie taktyki. Z zamkniętego pokoju dobiega „urywany, mechaniczny dźwięk”, a za plecami szczęk żelaza. Jeśli Grzesznicy uwolnią ludzi z protezami, Sinclair „natychmiast wbiegł do środka” i walki nie da się uniknąć — wchodzi [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]] z [[pracy-naprzod-inkwizytor-n-corp|Prącym naprzód Inkwizytorem]], obaj. Jeśli zostawią ludzi, Sinclair „wyglądał na wstrząśniętego”, ale nikt nie ginie.
 
 Do kroniki wchodzą dwie karty: [[pieczec-n-corp|Pieczęć N Corp.]] — przedmiot znaleziony na trupie, który otwiera drogę, i [[w-corp|W Corp.]] — Skrzydło z Dystryktu 23, o którym Dante wiedział dotąd tylko z plotek. Razem z nim wchodzi [[agent-porzadkowy-2-poziomu-w-corp-hong-lu|Agent porządkowy 2. poziomu]]: [[hong-lu|Hong Lu]] w mundurze, w którym „sprzątanie jest walką”, a „nietypowi pasażerowie” to ludzie, którzy stracili rozum w pociągu Warp. Jego historia dopowiada, że do W Corp. trafił decyzją starszyzny rodu i że „nie czerpał z pracy żadnej satysfakcji”. Wpis przyszłości o W Corp. zostaje wypuszczony — zapiski Dantego o pociągu Warp stoją teraz na karcie Skrzydła.
 

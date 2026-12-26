@@ -201,6 +201,20 @@ Na [[bezkresne-wzgorze-trupow|wzgórzu]] Gałąź spoczywa na ołtarzu. Faust m�
 [[sprytny-zloczynca|Ishmael]] słyszy o Tłumieniu Gałęzi i zaczyna szukać jej bliżej, niż można by sądzić po zniknięciu Dongbaek. Gregor uważa, że obie są w pobliżu. Tym razem tropem jest zachowanie przeciwników, nie odczucie Dantego.
 }}
 
+{{opracowanie
+[[pak|W Pąku]] Gałąź wraca w rękach [[dongrang|Dongranga]]: przebija nią rozkwitającą [[dongbaek|Dongbaek]] i nazywa to swoim ostatnim aktem miłosierdzia. Gałąź zabrana z filii służy tu przeciw samej napastniczce.
+}}
+
+## Wskrzeszenie bez woli
+
+{{opracowanie
+[[nic-4-49|Po przebiciu Dongbaek]] Złota Gałąź rozbłysła i przebudowuje [[laboratorium-k-corp|laboratorium]]: budynek się gniecie, a zmarli pracownicy K Corp. dźwigają się z ziemi. [[meursault|Meursault]] zauważa, że to nie pełna regeneracja — po prostu żyją, bez świadomości i rozumu. [[faust|Faust]] zestawia to z wskrzeszeniem przez synchronizację z Dantem i dopuszcza, że technika może naruszać Tabu ustanowione przez Głowę ([[tabu-miasta|Tabu Miasta]]).
+}}
+
+{{opracowanie
+[[wiez|W Więzi]] Gałąź tkwi wciąż w ciele Dongbaek, lecz przestrzeń się zmieniła: zwłok nigdzie nie widać, a mimo to Dante czuje Gałąź niedaleko. [[faust|Faust]] przypuszcza, że [[dongrang|Dongrang]] jest tam, gdzie martwa Dongbaek.
+}}
+
 ## Obietnica firmy
 
 {{opracowanie

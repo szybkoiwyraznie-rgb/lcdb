@@ -2,7 +2,7 @@
 typ: ego
 slug: nadchodzacy-dzien
 tytul: Nadchodzący Dzień
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Kalendarz Zagłady]
 interpretacje:
   - data: "2026-12-20 23:59"

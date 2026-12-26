@@ -122,3 +122,11 @@ Zagłada w nazwie to ta sama zagłada co u Glinianych Lalek Zagłady. Kalendarz 
 {{opracowanie
 [[nadchodzacy-dzien|Nadchodzący Dzień]] wiąże imię Kalendarza ze słowami Sinclaira: „I ty stań się żywą ofiarą.” Nie wymienia jednak pracowników zasypanej filii ani losowania, o którym mówiła Yuri.
 }}
+
+{{kwerenda
+W *Loterii* Shirley Jackson (1948) mieszkańcy miasteczka co roku ciągną losy z czarnej skrzynki; wylosowana ofiara zostaje ukamienowana przez całą wspólnotę, także rodzinę, w przekonaniu, że obrzęd zapewni urodzaj. {{zrodlo tytul="The Lottery (short story) — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Lottery_(short_story)" data="2026-12-21"}}
+}}
+
+{{model pewnosc=50 pytanie="Czy losowanie ofiary przywołuje Loterię Shirley Jackson?"
+Zasypani pracownicy losowali ofiarę spośród siebie, a postać z głową posągu zaprasza Grzeszników do tego samego losowania identyfikatorami ([[alex|Alex]]). U Jackson losowanie też wybiera ofiarę rękoma wspólnoty i też uchodzi za coroczny obowiązek. Różnica jest w miejscu: tam święto na placu wsi, tu procedura pod ziemią, po której „w końcu się pozabijali”.
+}}

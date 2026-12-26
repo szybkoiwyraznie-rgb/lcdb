@@ -76,3 +76,29 @@ W [[lodowy-zamek|lodowym zamku]] Sonya wiąże powstanie konfesjonału dla Rodio
 {{model pewnosc=70 pytanie="Czy drzwi przed właścicielem Baru u Eunbong prowadzą do jego Głębi Jaźni?"
 Po obrazie matki Sinclair widzi drzwi. W [[za-chrupiacym-zapachem|lochu]] nawet przy stole trwa spór o kurczaka. Teraz przez Dantego [[podkladka-pod-ramen|przepływają obrazy kradzieży]], której sam nie widział. Podobnie jak u Gregora, droga zdaje się prowadzić w cudzą pamięć. Nikt jednak nie nazywa tego miejsca Głębią Jaźni ani nie wskazuje tam Złotej Gałęzi.
 }}
+
+## Przebudowa bez Głębi
+
+{{opracowanie
+[[nic-4-49|W przebudowującym się laboratorium]] [[ishmael|Ishmael]] dziwi się, że Gałąź przekształca istniejącą przestrzeń, choć Grzesznicy jeszcze nie weszli do Głębi Jaźni. [[faust|Faust]] odpowiada, że wszyscy są pierwszymi świadkami, a rachunek prawdopodobieństwa każe spodziewać się więcej zjawisk, których nikt nie zna.
+}}
+
+## Więź
+
+{{opracowanie
+[[wiez|W przebudowującym się laboratorium]] [[sinclair|Sinclair]] przypuszcza, że wspólne doświadczanie Głębi Jaźni było jednym ze skutków więzi z Dantem. [[faust|Faust]] nazywa to wprost więzią, a pytanie, co stanie się, jeśli [[dongrang|Dongrang]] — bez takiej więzi — dotrze do Głębi Jaźni, drużyna zamierza sprawdzić osobiście.
+}}
+
+## Sztuka napisana przez Yi Sanga
+
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] drużyna znajduje jego dawny scenariusz sztuki i kartki dla każdego aktora. [[faust|Faust]] wyjaśnia, że Głębia Jaźni tym razem objawi się inaczej: wszystko musi przebiegać możliwie wiernie wobec prawdziwych wspomnień Yi Sanga, inaczej kształt się rozpadnie i nie dotrą do Złotej Gałęzi. [[dongrang|Dongrang]] czekał już w środku, a rolę samej siebie odgrywa postać pamięci [[dongbaek|Dongbaek]]; niezwiązani ożywieni członkowie Sojuszu, wciągnięci rezonansem Gałęzi, próbują miejsce zniszczyć.
+}}
+
+{{opracowanie
+W dalszych odsłonach inscenizacji role dostają kolejni Grzesznicy: [[don-quixote|Don Quixote]] gra Gubo, obecny w Kole milcząco do tej pory, a improwizacje spoza scenariusza — jak dopowiedzenie [[ryoshu|Ryōshū]] — grożą katastrofą, bo pamięć musi iść wiernie za oryginałem.
+}}
+
+{{opracowanie
+Faust dopowiada, że gdy Złota Gałąź w szale tworzyła Głębię Jaźni, przedostały się do niej domieszki — Osobliwość K Corp., łzy tak zwanego „Płaczącego Czegoś”. Dlatego na drużynę rzucają się ci, co już umarli: ich rozpuszczone w rezonansie wspomnienia. Hong Lu pyta, czy serce Płaczącego Czegoś też się rozpuściło; Sinclair odpowiada, że Płaczące Coś niczym nie różni się od człowieka.
+}}

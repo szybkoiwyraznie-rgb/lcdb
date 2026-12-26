@@ -2,7 +2,7 @@
 typ: ego
 slug: lodowa-golen
 tytul: Lodowa Goleń
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Baba Jaga]
 grzesznik: rodion
 kolejnosc: 21

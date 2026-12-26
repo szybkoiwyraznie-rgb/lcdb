@@ -308,3 +308,9 @@ Jeszcze 984.4.24 Dante nie zna głównego zajęcia firmy. Podejrzewa, że niekt�
 {{opracowanie
 [[dzierzaca-faust|Faust wśród Fanatyków]] głosi oczyszczenie, ale mówi też, że firma nie zawsze ma rację. Na mapie zaznacza Calw. Wierzy, że Sinclair stanie u jej boku.
 }}
+
+## Nowe Koło Dziewięciu
+
+{{opracowanie
+[[pak|Po walce w Pąku]] [[dongrang|Dongrang]] zdradza, że w N Corp. powstało nowe Koło Dziewięciu zbierające dawne techniki i ludzi — choć może raczej chce wymazać tamte czasy. [[gubo|Gubo]], dawny przyjaciel z poprzedniego Koła, ma ich po kolei zabić i wypchać.
+}}

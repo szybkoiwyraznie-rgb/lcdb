@@ -15,7 +15,7 @@ utworzono: 2026-12-11
 ## Opis
 
 {{opracowanie
-Wijący się Inkwizytor jest ostatnim, co staje między wyprawą a sanktuarium: „Walka z bossem” w sektorze 10, na „Drodze do sanktuarium”, ×1 na poziomie 26. Działa szybciej niż jakikolwiek inny Inkwizytor w tym lochu, a jego ciało to „Główne Ciało” i dwa ramiona, z których każde ma własny próg przełamania na 40%. Nie ma nóg, tak jak [[wijaca-sie-bestia|Wijąca się Bestia]] z tego samego piętra, i podobnie jak ona walczy ramionami ([[n-corp|N Corp.]]).
+Wijący się Inkwizytor jest ostatnim, co staje między wyprawą a sanktuarium: „Walka z bossem” w sektorze 10, na „Drodze do sanktuarium”, ×1. Działa szybciej niż jakikolwiek inny Inkwizytor w tym lochu, a jego ciało to „Główne Ciało” i dwa ramiona, z których każde ma własny próg przełamania na 40%. Nie ma nóg, tak jak [[wijaca-sie-bestia|Wijąca się Bestia]] z tego samego piętra, i podobnie jak ona walczy ramionami ([[n-corp|N Corp.]]).
 }}
 
 {{opracowanie
@@ -39,6 +39,6 @@ Ma dwa ramiona i tułów, czyli dokładnie te części, które u ludzi z lochu p
 ### Canto III
 
 {{opracowanie
-- Etap 3-22, spotkanie 24 „Walka z bossem” (piętro 2, sektor 10, „Droga do sanktuarium”): ×1, poziom 26. To jedyne spotkanie z nim w kronice i zarazem ostatnia walka drugiego piętra.
+- Etap 3-22, spotkanie 24 „Walka z bossem” (piętro 2, sektor 10, „Droga do sanktuarium”): ×1. To jedyne spotkanie z nim w kronice i zarazem ostatnia walka drugiego piętra.
 - Zestawienie tej części podaje go ×1 w jednym spotkaniu — inaczej niż pozostałe stopnie Inkwizycji, które wracają falami.
 }}

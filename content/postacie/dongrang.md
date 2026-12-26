@@ -84,6 +84,30 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 [[propozycja-pracy|Ryōshū widziała imię Yi Sanga na pustym biurku]]. Dante podejrzewa, że dyrektor szykował przyjacielowi posadę. Sam Dongrang nie składa przy nich takiej oferty.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] wyjaśnia, czym są łzy: przywracają pierwotny kształt, a ampułki działają dopiero po oczyszczeniu i rozcieńczeniu wyobrażeniami. Gdy Samjo skacze do kadzi, mówi tylko, że sekretarz nic nie wiedział o łzach w stanie nierozcieńczonym i że ciała nie wyłowimy.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] odtwarza paszę audiowizualną z Gniazda i przyznaje, że ucieczka Anomalii była jego eksperymentem: rekordowe łzy zawdzięcza także ludziom N Corp. Po walce zdradza, że w N Corp. powstało nowe Koło Dziewięciu, a Gubo zabije ich po kolei i wypcha. Przebija [[dongbaek|Dongbaek]] [[zlote-galezie|Złotą Gałęzią]] i nazywa to swoim ostatnim aktem miłosierdzia.
+}}
+
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] czeka już na drużynę i wyjaśnia przebicie Dongbaek: w takim stanie umierałaby w męczarniach, rozsypując się jak przekwitłe kwiecie, a Yi Sang to wiedział. W samej inscenizacji jego postać pamięci leczy ranne zwierzęta z ulicy i wspomina Płowego, porzucone przez matkę cielę.
+}}
+
+{{opracowanie
+W kolejnej odsłonie inscenizacji chwali Szyba Young-jiego spoza roli jako technikę o nieograniczonych zastosowaniach.
+}}
+
+{{opracowanie
+Spoza sztuki pokazuje Yi Sangowi rój nanorobotów produkcji K Corp., który przypadkiem znalazł w Zaułkach: wstrzyknięty regeneruje zmiażdżone ciało natychmiast, a od pewnego momentu w ogóle przestaje się czuć ból. Mówi, że można było spokojnie dać się zranić i nie męczyć się samemu leczeniem — „Ale byłem głupi, prawda?”
+}}
+
+{{opracowanie
+W kolejnej odsłonie inscenizacji wychodzi na jaw, że to [[dongrang|Dongrang]] sprzedał Koło ludziom z Agencji Techniki T Corp. Yi Sang zaznacza, że [[dongbaek|Dongbaek]] nigdy się o tym nie dowiedziała i całe życie podejrzewała któregoś z nich; spoza sztuki tłumaczy mechanizm strachu — kolejne wizyty trzymają człowieka w garści wraz z kształtem jego słabości i pragnień, więc trudno wybrać inaczej.
+}}
+
 ## Relacje
 
 {{opracowanie

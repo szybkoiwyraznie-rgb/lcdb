@@ -2,7 +2,7 @@
 typ: ego
 slug: rozowe-pozadanie
 tytul: Różowe Pożądanie
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Różowe Trzewiki]
 grzesznik: ishmael
 kolejnosc: 20

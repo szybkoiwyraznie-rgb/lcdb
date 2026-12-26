@@ -64,3 +64,11 @@ Ja odbite w lustrze, podobne, a zarazem zgoła inne, to dokładnie para, którą
 {{opracowanie
 W [[wieczor-romantechniki|przywołanej przez Yi Sanga rozmowie]] [[lustro|Lustro]] jest nazwą czegoś, co sam zbudował. Wokół twórcy stoją ludzie, którzy chcą zobaczyć jego dzieło. Zanim poznamy odbicie, poznajemy ich głosy.
 }}
+
+{{opracowanie
+Wcześniej, w pamięci Koła Dziewięciu, Young-ji pokazuje [[kolo-dziewieciu-we-wspomnieniach|Szyba]] z martwym motylem i prosi Yi Sanga, by zbudował ją na nowo po swojemu. Yi Sang odpowiada warunkiem ramy: szron na szybie zamazuje odbicie, więc rama musi być mocniejsza i prostsza.
+}}
+
+{{opracowanie
+W kolejnej odsłonie pamięci Yi Sang opowiada o Dociekaniu: małym lusterku zrobionym owej wiosny, przez które spotkał Sang Yi — własne leworęczne odbicie ze skrzydłami. Była to, jak przyznaje, jedynie drobna zmiana do techniki Young-jiego: chciał, by odbijało każdą możliwość taką, jaka jest. Faust dopowiada spoza roli, że Limbus Company używa lustra specjalnie ulepszonego.
+}}

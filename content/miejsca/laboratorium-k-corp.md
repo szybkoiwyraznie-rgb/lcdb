@@ -75,8 +75,54 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 [[pierwsza-klasa|Dongrang wskazuje sam szczyt budynku]]. Właśnie tam mieści się sala projekcyjna. Żeby utrudnić dostęp, można równie dobrze budować wysoko, jak głęboko pod ziemią. Dongrang ma już zgodę i liczy na skrócenie procedur w czasie kryzysu.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W środku]] jest ciemno, a pod sufitem wisi coś, co — jak mówi Dongrang — płacze za zebranych. Stoi tam też kadź pełna łez, źródło ampułek regeneracyjnych. [[samjo|Samjo]] skacze do niej, by bronić techniki, i nie wynurza się. [[dongbaek|Dongbaek]] czekała w sali w Zasłonie i zapowiada, że po zabójstwie Yi Sanga i Dongranga przejmie Osobliwość, by spalić ją w spalarce pojęć.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] sala projekcyjna służy też za ekran: [[dongrang|Dongrang]] odtwarza tam paszę audiowizualną nagraną przez drony w Gnieździe K Corp. i przyznaje, że ucieczka Anomalii była eksperymentem urządzonym dla łez. Tam też [[dongbaek|Dongbaek]] rozkwita i ginie przebita Złotą Gałęzią.
+}}
+
 ## Stanowisko dla Yi Sanga
 
 {{opracowanie
 [[propozycja-pracy|Ryōshū zapamiętała plakietkę z imieniem Yi Sanga]]. Przy stanowiskach zmarłych zostały słodycze. To biurko wyróżniało się pustką.
+}}
+
+## Przebudowujące się laboratorium
+
+{{opracowanie
+[[nic-4-49|Po przebiciu Dongbaek]] budynek zaczyna się gnieść i wykrzywiać, a zmarli pracownicy i ochroniarze K Corp. wstają do walki — [[wskrzeszony-ochroniarz-k-corp|Wskrzeszony ochroniarz K Corp.]], [[wskrzeszony-pracownik-1-klasy-k-corp|Wskrzeszony pracownik 1. klasy K Corp.]] i ich warianty wracają też w fali etapu 4-50.
+}}
+
+{{opracowanie
+W [[wiez|Więzi]] atakują ich ożywieni członkowie Sojuszu — z oczu sączy im się płyn znajomej barwy — oraz odrodzony sprzęt [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]] i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. W etapie 4-53 dołączają [[wskrzeszony-pracownik-3-klasy-k-corp|pracownicy 3. klasy]] w odmianie wzmocnionej.
+}}
+
+{{opracowanie
+W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] poza inscenizacją wspomnień walczą wskrzeszeni [[wskrzeszony-pracownik-1-klasy-k-corp|pracownicy 1. klasy]] i [[wskrzeszony-ochroniarz-k-corp|ochroniarze]] oraz [[peccatulum-gulae|Peccatulum Gulae]] — w zestawieniu tej części aż 28 sztuk.
+}}
+
+{{opracowanie
+Dalsza część lochu etapu 4-54 przynosi Spotkanie 5 — trudną walkę ze wskrzeszonymi pracownikami i ochroniarzami oraz wsparcie wzmocnionych pracowników 3. klasy — Spotkanie 6 z czwórką [[peccatulum-gulae|Peccatulum Gulae]] i Spotkanie 7 z trzema [[odrodzone-lobotomy-e-g-o-chlupot|Chlupotami]]. Po drodze drużyna trafia na rozbity dron K Corp. z małą ampułką, magazyn ampułek ze wstrzykiwaczem (tryb pojedynczy i grupowy; zdrowym wstrzykiwanie szkodzi) oraz jaja Anomalii z dawnej filii L Corp., z których dotknięcie robi klejnot albo zostawia ranę.
+}}
+
+{{opracowanie
+Piętro kończy Spotkanie 8, walka z bossem: [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]] wsparty [[wrozkiowe-wino|Wróżkowym Winem]]. Galaretka z jego ciała podnieca walczących do upicia, a w walce można mu odebrać kielich, by nie wytrzeźwiał.
+}}
+
+{{opracowanie
+Dalsza część lochu etapu 4-54, nazwana „Koło Dziewięciu w rozkwicie”, przynosi Spotkanie 9 z trzema odrodzonymi sprzętami [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]], wydarzenie szafki z ukrytą przegródką (zielona bryła podobna masce, niebieska — nożowi, żółta — kwiatowi), Spotkanie 10 z czwórką [[peccatulum-gulae|Peccatulum Gulae]] i Spotkanie 11 z bossem [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]] — drewnianą lalką, której talizmany przechodzą na walczących i wracają do drewna.
+}}
+
+{{opracowanie
+Piętro 2 lochu etapu 4-54 wraca do gwarnego Koła: Spotkanie 12 stawia [[peccatulum-gulae|Peccatulum Gulae]] przy [[peccatulum-morositatis|Peccatulum Morositatis]], Spotkania 13 i 15 wskrzeszonych pracowników i ochroniarzy (w Spotkaniu 15 pracownik występuje jako wariant 2), Spotkania 14 i 16 pary odrodzonych sprzętów [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] i [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]], a Spotkanie 17 znów Gulae przy [[peccatulum-pigritiae|Peccatulum Pigritiae]].
+}}
+
+{{opracowanie
+Piętro 2 kończy Spotkanie 18, walka z bossem: [[wloczega-lis|Włóczęga Lis]] wsparty wariantami 2 [[stary-parasol|Starych Parasoli]]. Lis płacze ku niebu, a pod jego dziurawymi parasolami Grzesznik albo unosi głowę ku niebu, albo zapada się w przygnębienie.
+}}
+
+{{opracowanie
+Dalsza część piętra 2 lochu etapu [[wienace-kolo-dziewieciu|4-54]], nazwana „Więdnące Koło Dziewięciu”, przynosi Spotkania 19 i 20 z [[peccatulum-gulae|Peccatulum Gulae]] przy [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-morositatis|Peccatulum Morositatis]], wydarzenia Życzenie (spadająca gwiazda i lśniący odłamek) oraz Zagadnąć (kształt w oknie; zagadać albo milczeć), Spotkania 21 i 22 ze wskrzeszonymi pracownikami i ochroniarzami K Corp. oraz Spotkanie 23 z odrodzonymi Chlupotami wspartymi odrodzonymi Czerwonymi Arkuszami i odmianą noszoną przez Marile.
 }}

@@ -83,8 +83,8 @@ Może to i dobrze, że wróciłam do życia, zanim doświadczyłam tego więcej.
 ### Canto III
 
 {{opracowanie
-- Etap 3-22, spotkanie 12 („Walka z bossem”, strefa zamknięta szóstego sektora): ×2, poziom 25. To jedyne spotkanie bossowe pierwszego piętra.
-- W tej części lochu występuje ×5 w czterech spotkaniach (poziomy 25, 27 i 28).
-- Etap 3-22, trzecie piętro: Spotkanie 29 „Walka z Anomalią” (sektor 5, „Plac obrzędów”) — ×1, poziom 28, obok [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]]. Pierwszy raz w tym lochu Anomalia i Inkwizytor stają w jednej fali ([[wigilia|Wigilia]]).
+- Etap 3-22, spotkanie 12 („Walka z bossem”, strefa zamknięta szóstego sektora): ×2. To jedyne spotkanie bossowe pierwszego piętra.
+- W tej części lochu występuje ×5 w czterech spotkaniach.
+- Etap 3-22, trzecie piętro: Spotkanie 29 „Walka z Anomalią” (sektor 5, „Plac obrzędów”) — ×1, obok [[pelzajacy-inkwizytor-n-corp|Pełzającego Inkwizytora]]. Pierwszy raz w tym lochu Anomalia i Inkwizytor stają w jednej fali ([[wigilia|Wigilia]]).
 
 }}

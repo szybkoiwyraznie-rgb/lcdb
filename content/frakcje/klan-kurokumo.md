@@ -61,6 +61,10 @@ Klan Kurokumo podlega [[kciuk|Kciukowi]]. Od niższych rang wymaga tym większeg
 Kurokumo podlega „Palcowi” — samemu Kciukowi; rodzina [[srodkowy-palec|Środkowego Palca]] rozlicza winy Księgą zemsty i nie wymienia żadnego zwierzchnika. Zbieżność nazw Palca i Kciuka każe podejrzewać jeden porządek syndykatów pod Palcami, ale opowieść go nie skleja ([[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]]).
 }}
 
+{{opracowanie
+W lustrzanym odbiciu [[wakashu-klanu-kurokumo-rodion|Rodion]] walczy w szeregach Klanu: przychodzi ciąć ludzi, wodę, obłoki i czyjeś serce, a jej miecz bywa tak porywczy, że nie słucha rozkazów. W historii wraca też [[ryoshu|Ryōshū]] jako jej przewodniczka, która wreszcie wyprowadza ją z marnych zleceń.
+}}
+
 ## Zapiski Dantego
 
 {{dostawa
@@ -97,4 +101,14 @@ Kashira znosi bezczelność [[wakashu-klanu-kurokumo-hong-lu|Hong Lu]], który u
 
 {{opracowanie
 W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] podwładni szykują się do wojny o wpływy z Rodem Ostrza. Gregorowi bardziej niż na terenie zależy na spotkaniu z szermierzami, którzy traktują miecz równie poważnie jak on. Gdy ostrzega swoich ludzi przed przeciwnikiem w słomianym kapeluszu, wśród słuchających są Rodia i Ryōshū.
+}}
+
+## Nazwa
+
+{{kwerenda
+„Kurokumo” to japońskie 黒雲, „czarna chmura” (koreańskie 흑운회, *Heuk-unhoe*). Nazwy rang w Klanie pochodzą z hierarchii japońskich organizacji yakuza: *kumichō* (組長) stoi na czele, pod nim są *kashira* (頭), dalej *hosa* (補佐), a najniżej *wakashū* (若衆). {{zrodlo tytul="Kurokumo Clan — Limbus Company Wiki" adres="https://limbuscompany.wiki.gg/wiki/Kurokumo_Clan" data="2026-12-21"}}
+}}
+
+{{model pewnosc=70 pytanie="Jak nazwa działa w Klanie?"
+Dante rozpoznaje ludzi Klanu po czarnych strojach i długich, jednosiecznych mieczach. „Czarna chmura” nie ma w zapiskach osobnego objaśnienia, a rangi działają bez tłumaczenia: [[wakashu-klanu-kurokumo-hong-lu|Hong Lu]] poprawia kashirę mimo najniższej rangi wakashū.
 }}

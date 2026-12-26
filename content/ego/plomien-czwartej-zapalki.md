@@ -1,7 +1,7 @@
 ---
 typ: ego
 tagi_karty: [Spalona Dziewczynka]
-typ_ego: He
+typ_ego: TETH
 slug: plomien-czwartej-zapalki
 tytul: Płomień Czwartej Zapałki
 grzesznik: yi-sang
@@ -32,4 +32,14 @@ W słowach „Palę tylko to, co pragnę spalić” słychać pewność, że mo�
 - **Aktywacja E.G.O:** Palę tylko to, co pragnę spalić.
 - **Erozja E.G.O:** Wszystko… obróci się w popiół.
 :::
+}}
+
+## Nazwa
+
+{{kwerenda
+W *Dziewczynce z zapałkami* Hansa Christiana Andersena (1845) zmarznięte dziecko zapala kolejno zapałki: piec, pieczoną gęś i choinkę, a przy następnej ukazuje się jej zmarła babcia — jedyna osoba, która ją kochała. {{zrodlo tytul="The Little Match Girl — Wikipedia" adres="https://en.wikipedia.org/wiki/The_Little_Match_Girl" data="2026-12-21"}}
+}}
+
+{{model pewnosc=70 pytanie="Czy Płomień Czwartej Zapałki przywołuje czwartą zapałkę z baśni Andersena?"
+U Andersena kolejne zapałki pokazują ciepło, jedzenie i święto, aż czwarta odsłania zmarłą babcię. Tu czwarta zapałka niesie płomień, wobec którego wraca „spalona dziewczynka” z tagu karty. Nazwa jest dokładna jak numeracja baśni; opowieść nie mówi jednak, kto w niej widzi babcię ani czy dziewczynka z baśni ma tu swoje odbicie.
 }}

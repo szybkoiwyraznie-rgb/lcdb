@@ -83,7 +83,7 @@ export const RODZAJE_KONTEKSTU = [
 ];
 
 /** Rodzaj pojęcia / zjawiska świata przedstawionego (ADR 0004, 0013). */
-export const TYPY_EGO = ['ZAYIN', 'Teth', 'He', 'Waw', 'Aleph'];
+export const TYPY_EGO = ['ZAYIN', 'TETH', 'HE', 'WAW', 'ALEPH'];
 
 export const RODZAJE_POJECIA = [
   'anomalia', 'ego', 'osobliwosc', 'zjawisko', 'lustro', 'przedmiot', 'bron', 'wydarzenie', 'prawo', 'obyczaj', 'inne',
@@ -1043,7 +1043,7 @@ export function czyArchiwumTozsamosci(sciezka) {
  */
 export const EGO_RE = /-ego\.md$/;
 const EGO_NAGLOWEK_RE = /^###\s+\S/;
-const EGO_GRZESZNIK_RE = /^\*(?:Podstawowe|Podstawowy Sprzęt|Wyłączny Sprzęt) E\.G\.O\s+(.+?)\*\s*$/;
+const EGO_GRZESZNIK_RE = /^\*(?:(?:Podstawowe|Podstawowy Sprzęt|Wyłączny Sprzęt) E\.G\.O\s+|E\.G\.O:\s*)(.+?)\s*\*\s*$/;
 const EGO_NAZWA_RE = /^####\s+(?:Przebudzenie|Erozja|Pasywka):\s+(.+?)\s*$/;
 const EGO_KWESTIA_RE = /^-\s+\*\*(?:(?:Aktywacja|Wyzwolenie|Erozja) E\.G\.O|E\.G\.O w szale):\*\*\s+\S/;
 

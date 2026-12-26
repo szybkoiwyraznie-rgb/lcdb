@@ -69,6 +69,14 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 }}
 
 {{opracowanie
+[[pak|W Pąku]] przywódczyni Sojuszu ginie: [[dongrang|Dongrang]] przebija [[dongbaek|Dongbaek]] Złotą Gałęzią, nazywając to ostatnim aktem miłosierdzia. Wcześniej zapowiadała, że po zabójstwie Yi Sanga i Dongranga przejmie Osobliwość, by spalić ją w spalarce pojęć.
+}}
+
+{{opracowanie
+[[wiez|W przebudowującym się laboratorium]] sprzęt Sojuszu wraca odrodzony po przebudowie: [[odrodzone-lobotomy-e-g-o-chlupot|Chlupot]] i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] stają przeciw Grzesznikom w falach etapów 4-51 i 4-52, a ożywieni członkowie Sojuszu zdradzają płyn sączący się z oczu.
+}}
+
+{{opracowanie
 W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}
 
@@ -86,4 +94,10 @@ W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-
 
 {{opracowanie
 [[marile|Marile]] mówi w [[wiek-bez-techniki|spotkaniu z Grzesznikami]], że nikt z Sojuszu nie jeździ pociągami [[w-corp|Warp]] ani nie jada już mięsa z Miasta. W walce przynosi [[lobotomy-e-g-o-czerwony-arkusz-marile|Czerwony Arkusz Marile’a]]. O przemocy K Corp. mówi równie konkretnie: pałkami miażdżono ludzi, którzy nawet nie podnieśli pięści. Nie odpowiada jednak Outis, gdzie jest przywódca.
+}}
+
+## Rozkwitły przywódca
+
+{{opracowanie
+W lustrzanym odbiciu [[rozkwitle-e-g-o-kamelia-yi-sang|Yi Sang]] stoi na czele Sojuszu z wachlarzem: z jego głowy wyrastają kwiaty, a tęsknota za dawnym czasem, który chciałby przywołać, przybrała kształt rozkwitu.
 }}

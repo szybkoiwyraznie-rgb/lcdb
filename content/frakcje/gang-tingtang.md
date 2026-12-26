@@ -52,3 +52,7 @@ Winda pod kasynem dopowiada, skąd u niego pewność: „Szef gangu Tingtang ma 
 {{opracowanie
 W [[dystrykt-10|Dystrykcie 10]] można ich spotkać na [[ulica-lombardow|Ulicy Lombardów]] i pod [[wieza-samochodow|wieżą z aut]]. W [[jackpot-w-kasynie|kasynie]] wystarczy założyć ich koszule, żeby ochroniarze kłaniali się obcym.
 }}
+
+{{opracowanie
+W lustrzanym odbiciu [[hong-lu|Hong Lu]] sam przewodzi gangowi jako [[szef-gangu-tingtang-hong-lu|Szef gangu Tingtang]]: sieka podwładnych i wrogów równie szybko, a szczęście obiecuje tym, którzy nie siedzą bezczynnie.
+}}
