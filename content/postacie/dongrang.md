@@ -104,6 +104,10 @@ W kolejnej odsłonie inscenizacji chwali Szyba Young-jiego spoza roli jako techn
 Spoza sztuki pokazuje Yi Sangowi rój nanorobotów produkcji K Corp., który przypadkiem znalazł w Zaułkach: wstrzyknięty regeneruje zmiażdżone ciało natychmiast, a od pewnego momentu w ogóle przestaje się czuć ból. Mówi, że można było spokojnie dać się zranić i nie męczyć się samemu leczeniem — „Ale byłem głupi, prawda?”
 }}
 
+{{opracowanie
+W kolejnej odsłonie inscenizacji wychodzi na jaw, że to [[dongrang|Dongrang]] sprzedał Koło ludziom z Agencji Techniki T Corp. Yi Sang zaznacza, że [[dongbaek|Dongbaek]] nigdy się o tym nie dowiedziała i całe życie podejrzewała któregoś z nich; spoza sztuki tłumaczy mechanizm strachu — kolejne wizyty trzymają człowieka w garści wraz z kształtem jego słabości i pragnień, więc trudno wybrać inaczej.
+}}
+
 ## Relacje
 
 {{opracowanie

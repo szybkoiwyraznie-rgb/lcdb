@@ -33,3 +33,7 @@ W Spotkaniu 5 tego lochu wraca w formie bazowej (×2) i jako wsparcie w warianci
 
 Na piętrze 2 lochu etapu [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] wraca w Spotkaniach 13 i 15 (×2).
 }}
+
+{{opracowanie
+W lochu etapu [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu” (piętro 2, sektor 1) występuje w Spotkaniach 21 i 22, każdorazowo po jednej kopii, przy pracownikach 3. i 1. klasy.
+}}

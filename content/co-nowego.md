@@ -1,3 +1,7 @@
+## 2026-12-21 — Więdnące Koło i herbata Faust
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu więdnie i płonie: wychodzi, że to Dongrang sprzedał Koło Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców ([[wienace-kolo-dziewieciu|Etap 4-54]]). Loch piętra 2 przynosi Spotkania 19–23 i wydarzenia z odłamkami szkła. Do tego lustrzana [[poludniowa-sekcja-4-stowarzyszenia-seven-faust|Południowa Sekcja 4 Stowarzyszenia Seven]] Faust oraz wyłączny sprzęt E.G.O Hong Lua [[rozowe-pozadanie-hong-lu|Różowe Pożądanie]].
+
 ## 2026-12-21 — Spalarka pojęć i Włóczęga Lis
 
 W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] pismo T Corp. każe niszczyć Szybę własnymi rękami, zanim przejmie ją Agencja Techniki, a Dongrang pokazuje Yi Sangowi nanoroboty K Corp. ([[spalarka-pojec-w-glebi-jazni|Etap 4-54]]). Loch kończy boss [[wloczega-lis|Włóczęga Lis]]. Do tego lustrzany [[rozkwitle-e-g-o-kamelia-yi-sang|Rozkwitłe E.G.O:: Kamelia]] Yi Sang oraz wyłączny sprzęt E.G.O Meursaulta [[cios-bez-piatej-klepki|Cios bez Piątej Klepki]].

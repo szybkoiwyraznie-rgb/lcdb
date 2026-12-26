@@ -73,6 +73,7 @@ Nazwy ciosów oddają markotny ciężar tej istoty: najpierw snop Wystrzału, po
 
 {{opracowanie
 - Etap [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] „Coraz gwarniejsze Koło Dziewięciu”, loch (piętro 2, sektor 1): Spotkanie 12 „Walka z Anomalią” — ×1 u boku [[peccatulum-gulae|Peccatulum Gulae]] ×3.
+- Etap [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu”, loch (piętro 2, sektor 1): Spotkania 19 i 20 „Walka z Anomalią” — po jednej u boku [[peccatulum-gulae|Peccatulum Gulae]] ×3.
 }}
 
 ## Nazwa

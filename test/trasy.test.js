@@ -200,7 +200,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
   assert.deepEqual(ncorp, ['dzierzaca-faust', 'sredni-mlot-n-corp-don-quixote', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Dzierżąca, Mały Młot i oba Średnie Młoty');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
-  assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Ryōshū, Heathcliff, Outis)');
+  assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-4-stowarzyszenia-seven-faust', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Faust, Ryōshū, Heathcliff, Outis)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(palec, ['mlodszy-brat-srodkowego-palca-meursault'], 'filtr Środkowego Palca: tylko Młodszy Brat');
 });
@@ -224,7 +224,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 39, 'trzydzieści dziewięć Tożsamości z podstawy');
+  assert.equal(standard.length, 40, 'czterdzieści Tożsamości z podstawy');
   assert.ok(standard.includes('agent-porzadkowy-2-poziomu-w-corp-meursault'));
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
   assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
@@ -308,7 +308,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'producent wyposażenia i przeciwnik nie są organizacjami Ishmael');
   // Filtr łączy się z organizacją: Seven w podstawie to Heathcliff, Ryōshū i Yi Sang.
   const sevenStandard = slugi('frakcje=stowarzyszenie-seven&przypisanie=Standard');
-  assert.equal(sevenStandard.length, 4, 'Seven: wszystkie cztery Tożsamości z podstawy');
+  assert.equal(sevenStandard.length, 5, 'Seven: wszystkie pięć Tożsamości z podstawy');
 });
 
 test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)', () => {
@@ -468,7 +468,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 30, 'dwanaście podstawowych i osiemnaście wyłącznych E.G.O');
+  assert.equal(ega.length, 31, 'dwanaście podstawowych i dziewiętnaście wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

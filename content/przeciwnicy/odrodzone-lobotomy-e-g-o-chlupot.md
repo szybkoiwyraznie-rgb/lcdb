@@ -31,3 +31,7 @@ W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] stają trzy Chlupoty w S
 
 Na piętrze 2 tego lochu pary Chlupotów wracają w Spotkaniach 14 i 16.
 }}
+
+{{opracowanie
+W lochu etapu [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu” (piętro 2, sektor 1) stają trzy Chlupoty w Spotkaniu 23 „Trudna walka”, wsparte odrodzonymi Czerwonymi Arkuszami.
+}}

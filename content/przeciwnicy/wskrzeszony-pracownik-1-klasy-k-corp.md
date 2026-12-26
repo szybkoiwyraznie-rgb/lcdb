@@ -33,3 +33,7 @@ W Spotkaniu 5 lochu etapu 4-54 wraca w dwóch kopiach w pierwszej fali.
 
 Na piętrze 2 lochu etapu [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] wraca w Spotkaniu 13 (×2) oraz jako wariant 2 w Spotkaniu 15 (×2).
 }}
+
+{{opracowanie
+W lochu etapu [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu” (piętro 2, sektor 1) występuje w Spotkaniach 21 i 22, każdorazowo w formie bazowej i jako wariant 2.
+}}

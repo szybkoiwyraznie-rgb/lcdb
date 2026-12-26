@@ -27,3 +27,7 @@ Wstęp wzbroniony, Pacyfikacja i Odcięcie wejścia służą do ataku.
 {{opracowanie
 W fali etapu 4-53 występuje trzech pracowników 3. klasy, wspartych trzema odmianami wzmocnionymi.
 }}
+
+{{opracowanie
+W lochu etapu [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu” (piętro 2, sektor 1) występuje w Spotkaniach 21 i 22, każdorazowo w dwóch kopiach, przy ochroniarzu i pracownikach 1. klasy.
+}}

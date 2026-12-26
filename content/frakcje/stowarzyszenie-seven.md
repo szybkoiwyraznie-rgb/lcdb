@@ -61,3 +61,9 @@ Dante pisze o „punktach styku”, ale nie podaje ani jednego przykładu. Seven
 {{opracowanie
 W lustrzanym odbiciu [[dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis|Outis]] sama stoi na czele Południowej Sekcji 6: popija czarną herbatę, pewniej czuje się za biurkiem niż w terenie, a gdy liczby się nie zgadzają, dzwoni po ludzi z terenu i układa obraz podejrzanych wydatków.
 }}
+
+## Południowa Sekcja 4
+
+{{opracowanie
+Lustrzana [[poludniowa-sekcja-4-stowarzyszenia-seven-faust|Faust]] z Południowej Sekcji 4 prowadzi kafejkę ochotników Seven, a po pracy zbiera informacje od Fikserów i wyciąga z nich wnioski; drugim jej zadaniem są rozliczenia.
+}}

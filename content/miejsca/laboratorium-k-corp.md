@@ -122,3 +122,7 @@ Piętro 2 lochu etapu 4-54 wraca do gwarnego Koła: Spotkanie 12 stawia [[peccat
 {{opracowanie
 Piętro 2 kończy Spotkanie 18, walka z bossem: [[wloczega-lis|Włóczęga Lis]] wsparty wariantami 2 [[stary-parasol|Starych Parasoli]]. Lis płacze ku niebu, a pod jego dziurawymi parasolami Grzesznik albo unosi głowę ku niebu, albo zapada się w przygnębienie.
 }}
+
+{{opracowanie
+Dalsza część piętra 2 lochu etapu [[wienace-kolo-dziewieciu|4-54]], nazwana „Więdnące Koło Dziewięciu”, przynosi Spotkania 19 i 20 z [[peccatulum-gulae|Peccatulum Gulae]] przy [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-morositatis|Peccatulum Morositatis]], wydarzenia Życzenie (spadająca gwiazda i lśniący odłamek) oraz Zagadnąć (kształt w oknie; zagadać albo milczeć), Spotkania 21 i 22 ze wskrzeszonymi pracownikami i ochroniarzami K Corp. oraz Spotkanie 23 z odrodzonymi Chlupotami wspartymi odrodzonymi Czerwonymi Arkuszami i odmianą noszoną przez Marile.
+}}

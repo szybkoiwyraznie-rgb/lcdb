@@ -33,3 +33,7 @@ W lochu etapu [[zaperyferia|4-54]] „Koło Dziewięciu w rozkwicie” trzy sztu
 
 Na piętrze 2 lochu etapu [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] pary odrodzonego sprzętu wracają w Spotkaniach 14 i 16.
 }}
+
+{{opracowanie
+W lochu etapu [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu” (piętro 2, sektor 1) odrodzone Czerwone Arkusze występują jako wsparcie w Spotkaniu 23 „Trudna walka”, u boku trzech Chlupotów; osobno wspiera je [[odrodzone-lobotomy-e-g-o-czerwony-arkusz-marile|odmiana noszona przez Marile]].
+}}
