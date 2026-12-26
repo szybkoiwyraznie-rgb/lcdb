@@ -108,6 +108,10 @@ Spoza sztuki pokazuje Yi Sangowi rój nanorobotów produkcji K Corp., który prz
 W kolejnej odsłonie inscenizacji wychodzi na jaw, że to [[dongrang|Dongrang]] sprzedał Koło ludziom z Agencji Techniki T Corp. Yi Sang zaznacza, że [[dongbaek|Dongbaek]] nigdy się o tym nie dowiedziała i całe życie podejrzewała któregoś z nich; spoza sztuki tłumaczy mechanizm strachu — kolejne wizyty trzymają człowieka w garści wraz z kształtem jego słabości i pragnień, więc trudno wybrać inaczej.
 }}
 
+{{opracowanie
+W odprysku sceny łez w pracowni K Corp. mówi, że ta jedna Osobliwość uratowała życie niezliczonym ludziom, jakby spełniła za niego dawne marzenie. Gdyby on był w kadzi, oddałby wszystko z wdzięcznością do ostatka, a patrzeć na nią trzeba z wdzięcznością i szacunkiem jak na gwiazdy w rodzinnych stronach.
+}}
+
 ## Relacje
 
 {{opracowanie

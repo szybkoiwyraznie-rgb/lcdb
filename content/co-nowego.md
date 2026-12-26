@@ -1,3 +1,7 @@
+## 2026-12-21 — Pracownia łez i Skolopendra Porażająca
+
+W pracowni doświadczalnej K Corp. zarząd walczy o fotel prezesa po Stephanette, a [[don-quixote|Don Quixote]] protestuje przeciw niewoli dla dobra wszystkich ([[pracownia-doswiadczalna-k-corp|Etap 4-54]]). Piętro 2 lochu kończy boss [[skolopendra-porazajaca|Skolopendra Porażająca]]. Do tego lustrzana [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-cinq-don-quixote|Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq]] Don Quixote oraz wyłączny sprzęt E.G.O Heathcliffa [[pustka-jest-forma|Pustka Jest Formą]].
+
 ## 2026-12-21 — Więdnące Koło i herbata Faust
 
 W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Koło Dziewięciu więdnie i płonie: wychodzi, że to Dongrang sprzedał Koło Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców ([[wienace-kolo-dziewieciu|Etap 4-54]]). Loch piętra 2 przynosi Spotkania 19–23 i wydarzenia z odłamkami szkła. Do tego lustrzana [[poludniowa-sekcja-4-stowarzyszenia-seven-faust|Południowa Sekcja 4 Stowarzyszenia Seven]] Faust oraz wyłączny sprzęt E.G.O Hong Lua [[rozowe-pozadanie-hong-lu|Różowe Pożądanie]].

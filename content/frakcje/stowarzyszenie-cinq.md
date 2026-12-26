@@ -56,3 +56,9 @@ Notatki Dantego mówią o zleceniach, a Outis mówi o codzienności: „Patrol�
 Zleceń nie mają zbyt wielu, więc organizują podobno także takie wydarzenia jak turnieje towarzyskie z innymi Stowarzyszeniami.
 :::
 }}
+
+## Dyrektor Południowej Sekcji 5
+
+{{opracowanie
+Lustrzana [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-cinq-don-quixote|Don Quixote]] stoi na czele Południowej Sekcji 5: krąży zaułkami w poszukiwaniu zwad, rzuca rękawicę i staje do pojedynku w zastępstwie klienta, a członków Stowarzyszenia uważa za towarzyszy, nie podwładnych.
+}}
