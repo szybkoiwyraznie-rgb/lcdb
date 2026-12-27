@@ -1,3 +1,7 @@
+## 2026-12-27 — Finał Canto IV: Docieranie i wymazanie pamięci
+
+W głębi Yi Sang wciąż tkwi w białym kwadracie, a Sang Yi i głos Dongbaek mówią mu, że skrzydła odbite w Lustrze są jego możliwościami; prawdziwe imię techniki brzmi Docieranie, bo sprawia, że serce dociera do serca ([[docieranie|Etap 4-54]]). Po śmierci Dongranga Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci Grzeszników — tylko Dante pamięta mimo wymazania i milczy ([[wymazanie-pamieci|Etap 4-54]]). Yi Sang żegna nowych przyjaciół słowem na koniec i wierszem o niewidocznym kwiecie ([[slowo-na-koniec-yi-sanga|Etap 4-54]]), a przy kolacji w Gnieździe K Corp. Demian zagaduje Dantego o gwieździe i obiecanym baranku ([[gdzies-w-gniezdzie-k-corp|Etap 4-54]]). Piętro 3 lochu kończy Spotkanie 33 z bossem Rozkwitłe E.G.O::Rządca. Do tego lustrzany [[pracownik-ekscyzji-3-klasy-k-corp-hong-lu|Pracownik ekscyzji 3. klasy K Corp.]] Hong Lua oraz wyłączny sprzęt E.G.O Outis [[czarna-lodyga|Czarna Łodyga]].
+
 ## 2026-12-27 — Pracownia w K Corp. i Wielki Młot N Corp.
 
 Po pożegnaniu z Gubem Yi Sang zostaje sam, a pamięć przechodzi na Dongranga: w pracowni K Corp. wspomina Płowego i ogródek spalony w spalarce, aż Faust rozpoznaje Zniekształcenie jako proces i zagradza mu drogę ([[pracownia-doswiadczalna-gdzies-w-k-corp|Etap 4-54]]). Piętro 3 lochu kończy Spotkanie 32 z bossem Dongrangiem, Który Wszystkiemu Przeczy. Do tego lustrzana [[wielki-mlot-n-corp-meursault|Wielki Młot N Corp.]] Meursaulta oraz wyłączny sprzęt E.G.O Sinclaira [[latarnia-sinclair|Latarnia]].

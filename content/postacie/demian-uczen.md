@@ -34,6 +34,12 @@ Sinclair wstydzi się opowiedzieć mu o układzie z Kromer. To Demian pierwszy w
 W [[przybycie-demiana|filii]] pojawia się Demian. Wystarcza ruch prawej ręki i znika górna połowa ciała [[kromer|Kromer]]. Chłopiec zaczyna zdanie o strachu, a Sinclair sam je kończy. Dopiero teraz Demian zwraca się do Kierownika. Prosi go o opiekę nad kolegą i zapowiada powrót, gdy Sinclair stanie się jednym z [[gdzie-jest-gwiazda|piękną gwiazdą]].
 }}
 
+### Canto IV
+
+{{opracowanie
+Przy firmowej kolacji w Gnieździe K Corp. Demian pojawia się przy Dantem przed restauracją i mówi, że Lustro zbudowano na początku tylko dla zabawy, jak torebkę chipsów, a używają go teraz przyjaciele Dantego. Zagaduje go o gwieździe zawieszonej wysoko, by rozjaśniła ciemność, i prosi, by kiedyś narysował mu baranka, jak obiecał ([[gdzies-w-gniezdzie-k-corp|Gdzieś w Gnieździe K Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

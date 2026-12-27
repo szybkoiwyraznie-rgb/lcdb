@@ -86,3 +86,7 @@ Ta odsłona odwraca warunek z autobusu: odbicie nie tylko istnieje, póki ktoś 
 {{opracowanie
 Powrót Sang Yi odwraca tę prośbę jeszcze raz: zamiast trzymać Yi Sanga w środku, każe mu odłożyć niebieskie suplementy od Guba po jednej tabletce. Po odstawieniu Yi Sang widzi wyraźnie, że pokój stał otworem, i w korytarzu N Corp. dostrzega, do czego używa się jego Lustra; opowieść nie nazywa tego zastosowania. Choć zmęczenie ciągnie go z powrotem do snu po połknięciu suplementów i chce wierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
 }}
+
+{{opracowanie
+Głębiej Yi Sang wciąż tkwi wewnątrz białego kwadratu, a Sang Yi mówi mu, że skrzydła widziane w lustrze wyrastają z niego samego, bo lustro odbija jego samego. Yi Sang nazywa prawdziwe imię techniki nie Dociekanie, lecz Docieranie — bo sprawia, że serce dociera do serca — i przyznaje, że zbudował Lustro, pragnąc wytrwale żyć, szamotać się i trzepotać skrzydłami ([[docieranie|Docieranie]]).
+}}

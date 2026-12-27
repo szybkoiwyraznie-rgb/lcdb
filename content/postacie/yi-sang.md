@@ -277,6 +277,14 @@ Gdy Sang Yi wraca, radzi Yi Sangowi, by nie połykał niebieskich suplementów o
 Po wyjściu żegna też [[gubo|Guba]], który zostaje mu jako ostatni przyjaciel, i zostaje zupełnie sam. W głębi przechodzi na [[dongrang|Dongranga]]: w pracowni K Corp. przyznaje, że patrzył tylko z ukosa, nie widząc, jak wszyscy się rozpadali, i przeprasza go za to ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
 }}
 
+{{opracowanie
+W dalszej głębi wciąż tkwi wewnątrz białego kwadratu i mówi, że wszelkie stworzenie stało się dla niego ledwie punktami. [[hong-lu|Hong Lu]] dopowiada, że jego listy mogły prosić o pomoc wszystkich, z którymi złączył go los. Głos [[dongbaek|Dongbaek]] (???) mówi mu, że Lustro pokazuje możliwości, które nosi w sobie od początku, a Sang Yi — że skrzydła odbite w lustrze wyrastają z niego samego. Yi Sang nazywa prawdziwe imię Lustra Docieranie, bo sprawia, że serce dociera do serca, i przyznaje, że jeszcze raz chciał latać. Gdy [[rozkwitle-e-g-o-rzadca|Dongrang]] wraca do tamtej wiosny i gwiazd w ich oczach, Yi Sang występuje przeciw niemu sam ([[docieranie|Docieranie]]).
+}}
+
+{{opracowanie
+Po śmierci Dongranga i wymazaniu pamięci Grzeszników o Płaczącym Czymś Yi Sang na pokładzie Mephistophelesa zapowiada, że odtąd spojrzy w twarz temu, co mu pozostało — błędom Koła Dziewięciu i brzemieniu, które przypadło jemu — i pójdzie, dokąd zamierza, zamiast patrzeć z ukosa i wsiąkać. Prosi Dantego o pomoc ([[wymazanie-pamieci|wymazanie pamięci]]). W słowie na koniec wita się ze sobą w lustrze, nazywa nowych towarzyszy przyjaciółmi i życzy im spokoju przez całe życie ([[slowo-na-koniec-yi-sanga|słowo na koniec Yi Sanga]]).
+}}
+
 ## Relacje
 
 {{opracowanie

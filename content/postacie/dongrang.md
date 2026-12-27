@@ -116,6 +116,10 @@ W odprysku sceny łez w pracowni K Corp. mówi, że ta jedna Osobliwość uratow
 W dalszej inscenizacji przechodzi przez wspomnienia Koła aż do pracowni K Corp. Przed Alfonso objaśnia swoją technikę i przyznaje, że wierzył w świat, w którym wolno coś uratować bez zapłaty; tego dnia w spalarce spłonęła nie tylko jego technika, lecz i ogródek, który pielęgnował w sercu. Wspomina Płowego, pyta, czy spokojnie skubie trawę, i przyznaje, że plakietki „Najlepszego” to puste skorupy. Jako [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, który wszystkiemu przeczy]] mówi, że na zdjęciu jest uczciwie sobą, a patrząc w niebo, widzi tylko ogromny cień ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
 }}
 
+{{opracowanie
+W pracowni mówi potem, że skorupy wypełni ziarnem własnej techniki, a pod podpisem [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]] każe przestać czuć, bo płakać za zbolałe serca — to jego zadanie. Jego szkło, przyssane do szkła Koła, wywindowało Osobliwość K Corp. jeszcze wyżej; Young-ji odszedł, Dongbaek wróciła do kwiatów, a jemu zostało tylko to, co wyrosło jak mutacja na szkle brata. Gdy Yi Sang wspomina tamtą wiosnę i gwiazdy w ich oczach, przyznaje, że zawsze chciał się wyrwać z cienia Koła Dziewięciu, lecz na końcu tym, co go przygarnia, jest właśnie ten cień ([[docieranie|Docieranie]]). Po walce wszystkie umowy wygasają wraz z jego śmiercią, a Alfonso przedstawia go światu jako samowolnego, psychicznie chorego pracownika ([[wymazanie-pamieci|wymazanie pamięci]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -65,6 +65,10 @@ Linia „na moich oczach jednak wybierzesz jego” nadal nie nazywa osoby ani wy
 [[pierwsza-klasa|Dongrang wskazywał salę projekcyjną jako jej cel]]; czekała tam na nich w Zasłonie ([[sala-projekcyjna|sala projekcyjna]]). W [[pak|Pąku]] Dongrang przebija ją Złotą Gałęzią, nazywając to swoim ostatnim aktem miłosierdzia.
 }}
 
+{{opracowanie
+W głębi Yi Sanga głos podpisany Dongbaek z dopiskiem (???) mówi mu, że patrząc w jego Lustro, myślała, iż widzi to, czego „my” nie mamy, a Lustro pokazuje możliwości, które Yi Sang nosi w sobie od początku — skrzydła, dzięki którym staną się rzeczywistością. To chciała mu powiedzieć ([[docieranie|Docieranie]]).
+}}
+
 ## Imię
 
 {{kwerenda

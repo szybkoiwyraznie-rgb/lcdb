@@ -6,7 +6,9 @@ zrodlo: "rozgrywka/zapisy/2026-12-09-149-canto-iii-unikajacy-notatki.md (Zapiski
 data_w_opowiesci: "984.5.22"
 powod: "Notatki opisują pochodzenie Osobliwości K Corp. i to, co Dante zobaczył dzięki rezonansowi ze Złotą Gałęzią — rzeczy, których w opowieści nie powiedział jeszcze nikomu, a sam zaznacza, że nie powinien ich zapisywać i że wszystkim wymazano pamięć. Karty K Corp. mówią tylko o pociskach HP i dronach, nie o ich źródle."
 warunek: "Scena albo zapis pokazują Płaczące Coś, Zaperyferia, produkcję ampułek HP z łez albo rozmowę, w której Dante lub ktoś inny ujawnia pochodzenie Osobliwości K Corp."
-stan: czeka
+stan: wypuszczone
+karta: k-corp
+wypuszczono: 2026-12-27
 utworzono: 2026-12-09
 ---
 
@@ -59,3 +61,5 @@ Tymczasem to wcale nie żadne roboty, tylko po prostu płyn, dokładnie taki, na
 ## Notatka
 
 Trzy zapiski (984.5.22 — 984.5.25) to najwrażliwszy materiał tej dostawy: Dante sam pisze, że „to raczej informacje, których nie powinienem zapisywać”, że „wszystkim wymazano pamięć i w tym autobusie nikt poza mną tego nie pamięta” i że „z tymi muszę być jeszcze ostrożniejszy”. Na karty wchodzi tylko to, co bohaterowie wiedzą w opowieści: pociski HP, drony i zdanie, że „miało to swój powód”. Reszta — Płaczące Coś, Stephanette, Zaperyferia, łzy, potomstwo, filmowane okrucieństwa — czeka na scenę, która to ujawni. Wypuścić dopiero wtedy, gdy warunek padnie w fabule (ADR 0034, 0021).
+
+Wypuszczono 2026-12-27: w finale Canto IV Alfonso mówi w laboratorium wprost, że Płaczące Coś to sama Osobliwość K Corp., a to, co widzieli Grzesznicy, to jego potomek, po czym firma przeprowadza wymazanie pamięci (scena [[wymazanie-pamieci]]). Zapiski #3–#5 wróciły do archiwum 149 i cytuje je karta [[k-corp]] w sekcji „W notatkach Dantego”.

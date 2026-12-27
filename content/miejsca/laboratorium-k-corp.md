@@ -142,3 +142,7 @@ Dalsza część piętra 3 lochu etapu [[korytarz-gdzies-w-n-corp|4-54]] przynosi
 {{opracowanie
 Piętro 3 lochu etapu [[pracownia-doswiadczalna-gdzies-w-k-corp|4-54]] kończy Spotkanie 32, walka z bossem: [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, Który Wszystkiemu Przeczy]] wsparty czterema [[drzewo-proznosci|Drzewami Próżności]] i sześcioma [[drzewo-zadawnionej-urazy|Drzewami Zadawnionej Urazy]] jako wsparcie. Jego trofeami są Upragnione Osiągnięcie i Pusty Zaszczyt, które obracają się przeciw niemu, gdy drzewo ginie z jego ręki.
 }}
+
+{{opracowanie
+Piętro 3 lochu etapu [[docieranie|4-54]] kończy Spotkanie 33, walka z bossem: [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]] wsparty czterema [[drzewo-pragnien|Drzewami Pragnień]] w fali oraz [[drzewo-pragnien|Drzewem Pragnień]] i [[chlonace-drzewo|Chłonącym Drzewem]] jako wsparcie. W punktach wyboru Grzesznicy zastępują mu drogę, aż Yi Sang występuje naprzód sam, by kres Dongranga zgotować on.
+}}
