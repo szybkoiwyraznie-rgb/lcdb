@@ -138,3 +138,7 @@ Piętro 3 lochu etapu [[kwadratowy-pokoj|4-54]], nazwane „N Corp. - kwadratowy
 {{opracowanie
 Dalsza część piętra 3 lochu etapu [[korytarz-gdzies-w-n-corp|4-54]] przynosi wydarzenie Podejście do kwiatu: pośrodku równiny stoi jedno kwitnące drzewo, silna fala zakazuje podejść, a po odejściu drzewo rozsypuje się i zostawia gałąź. Potem wracają pary [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-morositatis|Peccatulum Morositatis]] w Spotkaniach 28 i 30; Spotkanie 29 stawia dwóch [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonych Poborców]] z odrodzonymi [[odrodzone-lobotomy-e-g-o-chlupot|Chlupotem]] i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwonym Arkuszem]], a Spotkanie 31 tych poborców ze wzmocnionymi pracownikami 3. klasy.
 }}
+
+{{opracowanie
+Piętro 3 lochu etapu [[pracownia-doswiadczalna-gdzies-w-k-corp|4-54]] kończy Spotkanie 32, walka z bossem: [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, Który Wszystkiemu Przeczy]] wsparty czterema [[drzewo-proznosci|Drzewami Próżności]] i sześcioma [[drzewo-zadawnionej-urazy|Drzewami Zadawnionej Urazy]] jako wsparcie. Jego trofeami są Upragnione Osiągnięcie i Pusty Zaszczyt, które obracają się przeciw niemu, gdy drzewo ginie z jego ręki.
+}}

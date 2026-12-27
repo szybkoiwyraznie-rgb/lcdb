@@ -1,3 +1,7 @@
+## 2026-12-27 — Pracownia w K Corp. i Wielki Młot N Corp.
+
+Po pożegnaniu z Gubem Yi Sang zostaje sam, a pamięć przechodzi na Dongranga: w pracowni K Corp. wspomina Płowego i ogródek spalony w spalarce, aż Faust rozpoznaje Zniekształcenie jako proces i zagradza mu drogę ([[pracownia-doswiadczalna-gdzies-w-k-corp|Etap 4-54]]). Piętro 3 lochu kończy Spotkanie 32 z bossem Dongrangiem, Który Wszystkiemu Przeczy. Do tego lustrzana [[wielki-mlot-n-corp-meursault|Wielki Młot N Corp.]] Meursaulta oraz wyłączny sprzęt E.G.O Sinclaira [[latarnia-sinclair|Latarnia]].
+
 ## 2026-12-27 — Korytarz w N Corp. i szefowa kuchni R.P.M.
 
 Po powrocie Sang Yi Yi Sang odkłada niebieskie suplementy od Guba i po trzech dniach widzi, że biały pokój stał otworem; w korytarzu N Corp. widzi, do czego używa się jego Lustra, i wychodzi poza kwadrat ([[korytarz-gdzies-w-n-corp|Etap 4-54]]). Piętro 3 lochu przynosi wydarzenie Podejście do kwiatu i Spotkania 28–31. Do tego lustrzana [[szef-kuchni-r-p-m-ryoshu|Szef kuchni R.P.M.]] Ryōshū oraz wyłączny sprzęt E.G.O Rodion [[lustrzany-dotyk|Lustrzany Dotyk]].

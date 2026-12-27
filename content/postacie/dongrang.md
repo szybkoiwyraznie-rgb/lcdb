@@ -112,6 +112,10 @@ W kolejnej odsłonie inscenizacji wychodzi na jaw, że to [[dongrang|Dongrang]] 
 W odprysku sceny łez w pracowni K Corp. mówi, że ta jedna Osobliwość uratowała życie niezliczonym ludziom, jakby spełniła za niego dawne marzenie. Gdyby on był w kadzi, oddałby wszystko z wdzięcznością do ostatka, a patrzeć na nią trzeba z wdzięcznością i szacunkiem jak na gwiazdy w rodzinnych stronach.
 }}
 
+{{opracowanie
+W dalszej inscenizacji przechodzi przez wspomnienia Koła aż do pracowni K Corp. Przed Alfonso objaśnia swoją technikę i przyznaje, że wierzył w świat, w którym wolno coś uratować bez zapłaty; tego dnia w spalarce spłonęła nie tylko jego technika, lecz i ogródek, który pielęgnował w sercu. Wspomina Płowego, pyta, czy spokojnie skubie trawę, i przyznaje, że plakietki „Najlepszego” to puste skorupy. Jako [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, który wszystkiemu przeczy]] mówi, że na zdjęciu jest uczciwie sobą, a patrząc w niebo, widzi tylko ogromny cień ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

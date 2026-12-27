@@ -70,6 +70,10 @@ W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Gubo chwyta Yi Sanga za ramię i 
 Suplementy od Guba okazują się ceną tego pokoju: Sang Yi radzi Yi Sangowi, by ich nie połykał, lecz odkładał po jednej tabletce. Po odstawieniu Yi Sang widzi wyraźnie, że pokój stał otworem, i w korytarzu N Corp. dostrzega, do czego używa się jego Lustra. Chce wierzyć, że między nim a Gubem musiało zajść jakieś nieporozumienie — lecz wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
 }}
 
+{{opracowanie
+Na pożegnanie Gubo pyta, czy przyjaciel postanowił odejść, i przestrzega, że nie ma dokąd wrócić, a chwiejne cielsko nie zaprowadzi go do domu. Gdy Yi Sang odpowiada, że słowa tylko go zadrapały, Gubo pozwala mu wyszaleć się do woli i obiecuje wrócić o zmierzchu. Yi Sang żegna w nim ostatniego przyjaciela i zostaje zupełnie sam ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

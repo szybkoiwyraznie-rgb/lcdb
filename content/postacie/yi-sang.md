@@ -273,6 +273,10 @@ W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. lata okrywa długie milczenie.
 Gdy Sang Yi wraca, radzi Yi Sangowi, by nie połykał niebieskich suplementów od Guba, lecz odkładał po jednej tabletce; po odstawieniu pokój okazuje się otwarty, a Yi Sang w korytarzu N Corp. widzi, do czego używa się jego Lustra. Mimo zmęczenia i chęci, by uwierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
 }}
 
+{{opracowanie
+Po wyjściu żegna też [[gubo|Guba]], który zostaje mu jako ostatni przyjaciel, i zostaje zupełnie sam. W głębi przechodzi na [[dongrang|Dongranga]]: w pracowni K Corp. przyznaje, że patrzył tylko z ukosa, nie widząc, jak wszyscy się rozpadali, i przeprasza go za to ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -90,6 +90,10 @@ Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot
 }}
 
 {{opracowanie
+Najwyższy stopniem jest [[wielki-mlot-n-corp-meursault|Wielki Młot N Corp.]] — [[meursault|Meursault]] jako Fanatyk N Corp., który służy Dzierżącej młotem i gwoździem, a po zdjęciu maski drży z wyczerpania wiary, zanim rurki wessą płyn i wróci do wyznania czystości.
+}}
+
+{{opracowanie
 Lustrzana [[sredni-mlot-n-corp-rodion|Rodion]] przypisuje awans własnej pobożności. Gdy mówi o [[dzierzaca|Dzierżącej]], ma na myśli Faust. W [[calw|Calw]] załoga spotyka inną kobietę noszącą ten tytuł.
 }}
 
