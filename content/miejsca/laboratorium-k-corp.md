@@ -130,3 +130,7 @@ Dalsza część piętra 2 lochu etapu [[wienace-kolo-dziewieciu|4-54]], nazwana 
 {{opracowanie
 Piętro 2 lochu etapu [[pracownia-doswiadczalna-k-corp|4-54]] kończy Spotkanie 24, walka z bossem: [[skolopendra-porazajaca|Skolopendra Porażająca]] — jedno wielkie ostrze zamiast pancerza, które zwinięte w kłębek zbiera prąd, a jej nerwy działają jeszcze po śmierci.
 }}
+
+{{opracowanie
+Piętro 3 lochu etapu [[kwadratowy-pokoj|4-54]], nazwane „N Corp. - kwadratowy pokój”, przynosi Spotkanie 25 z parami [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-morositatis|Peccatulum Morositatis]], Spotkanie 26 z trzema wzmocnionymi pracownikami 3. klasy, wydarzenie Biec (ucieczka przed [[spizowy-byk-lzawiacy|Spiżowym Bykiem]] zamienianym w jajo; po ostatnim wyborze „Nie biec” Anomalia przemija jak przez mgłę i zostawia niebieski płyn) oraz Spotkanie 27 z trzema [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonymi Poborcami 3. klasy T Corp.]].
+}}

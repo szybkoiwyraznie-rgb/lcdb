@@ -1,3 +1,7 @@
+## 2026-12-21 — Kwadratowy pokój i Wyobrażony Poborca
+
+W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Yi Sang siedzi w kwadracie pobielonym ze wszystkich stron, a Hermann chce od niego zniszczenia światów lustra i szyby ([[kwadratowy-pokoj|Etap 4-54]]). Piętro 3 lochu przynosi Spotkania 25–27, wydarzenie Biec ze Spiżowym Bykiem oraz [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonych Poborców 3. klasy T Corp.]]. Do tego wyłączny sprzęt E.G.O Ishmael [[capote|Capote]].
+
 ## 2026-12-21 — Pracownia łez i Skolopendra Porażająca
 
 W pracowni doświadczalnej K Corp. zarząd walczy o fotel prezesa po Stephanette, a [[don-quixote|Don Quixote]] protestuje przeciw niewoli dla dobra wszystkich ([[pracownia-doswiadczalna-k-corp|Etap 4-54]]). Piętro 2 lochu kończy boss [[skolopendra-porazajaca|Skolopendra Porażająca]]. Do tego lustrzana [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-cinq-don-quixote|Dyrektor Południowej Sekcji 5 Stowarzyszenia Cinq]] Don Quixote oraz wyłączny sprzęt E.G.O Heathcliffa [[pustka-jest-forma|Pustka Jest Formą]].

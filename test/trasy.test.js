@@ -372,7 +372,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.equal(strony['wlasciciel-baru-u-eunbong']?.typ, 'postac', 'właściciel Baru u Eunbong pozostaje postacią, nie potwierdzonym przeciwnikiem');
   assert.doesNotMatch(anomalieHtml, /#\/anomalia\/wlasciciel-baru-u-eunbong/, 'właściciel nie trafia na listę jako potwierdzona karta przeciwnika');
   assert.match(strony['tata-bongi']?.tekst ?? '', /Czy Tata Bongi jest Zniekształceniem właściciela Baru u Eunbong\?/, 'tożsamość Taty i właściciela pozostaje jawną hipotezą');
-  assert.deepEqual(strony['spizowy-byk-lzawiacy'].starcia.map((st) => st.etap), ['4-3', '4-6']);
+  assert.deepEqual(strony['spizowy-byk-lzawiacy'].starcia.map((st) => st.etap), ['4-3', '4-6', '4-54']);
   const etapyDrona = (slug) => strony[slug].starcia.map((st) => st.etap);
   assert.deepEqual(etapyDrona('dron-filmujacy-k-corp'), ['4-2', '4-3', '4-4', '4-5']);
   assert.deepEqual(etapyDrona('dron-aresztujacy-k-corp'), ['4-2', '4-4', '4-5']);
@@ -468,7 +468,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 32, 'dwanaście podstawowych i dwadzieścia wyłącznych E.G.O');
+  assert.equal(ega.length, 33, 'dwanaście podstawowych i dwadzieścia jeden wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

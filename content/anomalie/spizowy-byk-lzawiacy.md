@@ -76,6 +76,10 @@ Na [[klient-i-galaz|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmuja
 Gdy dronów już nie widać, Grzesznicy mierzą się z samym Bykiem. [[koniec-petli|Faust ogłasza, że Anomalia została poskromiona]]. Dante nie podaje, ilu towarzyszy musiał wskrzesić.
 }}
 
+{{opracowanie
+W lochu etapu [[kwadratowy-pokoj|4-54]] „N Corp. - kwadratowy pokój” (piętro 3, sektor 1) Byk goni drużynę w wydarzeniu Biec; po wyborze „Nie biec” pędząca Anomalia staranowuje Grzeszników i trzeba ją znów zamienić w jajo — ×1.
+}}
+
 ## Nazwa
 
 {{model
