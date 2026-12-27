@@ -31,3 +31,13 @@ Przebudzenie mocno uderza; po ataku wszyscy sojusznicy mocniej uderzają Gniewem
 - **Erozja E.G.O:** To tędy… a, może tam?
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+W corridzie *capote* to duża peleryna używana w pierwszym etapie walki, zwykle magenta-złota, prowadzona obiema rękami; muleta jest mniejszą czerwoną płachtą na końcu. {{zrodlo tytul="Bullfighting — Wikipedia" adres="https://en.wikipedia.org/wiki/Bullfighting" data="2026-12-21"}}
+}}
+
+{{model pewnosc=80 pytanie="Czy Capote przywołuje pelerynę torreadora i Spiżowego Byka?"
+Tag karty wskazuje [[spizowy-byk-lzawiacy|Spiżowego Byka]], a samo słowo w corridzie należy do pracy z bykiem: peleryna prowadzi szarżę, zanim w końcowej fazie zastąpi ją muleta. Kwestie Ishmael o kierunku — „tędy” i „może tam” — brzmią jak gesty prowadzące zwierzę, lecz opowieść nie pokazuje jej wprost z peleryną; pewność dotyczy nazwy i tagu, nie sceny walki.
+}}

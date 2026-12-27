@@ -1,3 +1,7 @@
+## 2026-12-21 — Audyt Głębi Jaźni Yi Sanga
+
+Przegląd domknął inscenizację od kryzysu czynszowego po kwadratowy pokój: uzupełniono Podróże [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[hong-lu|Hong Lua]], [[dongbaek|Dongbaek]], [[gubo|Gubo]] i nową podsekcję [[hermann|Hermann]] w Canto IV; dopisano domknięcia w kartach [[kolo-dziewieciu|Koła Dziewięciu]], [[n-corp|N Corp.]], [[lustro-yi-sanga|Lustra Yi Sanga]] i [[glebia-jazni|Głębi Jaźni]] oraz osobną kartę [[t-corp|T Corp.]]. Zweryfikowano modele Gubo, Dongbaek, Cinq i Złotych Gałęzi; dodano sekcje Nazwy przy [[capote|Capote]], [[pustka-jest-forma|Pustce Jest Formą]] i Kamieniach Życzeń. Szczegóły w audycie `docs/audits/2026-12-21-audyt-glebia-jazni-yi-sanga.md`.
+
 ## 2026-12-21 — Kwadratowy pokój i Wyobrażony Poborca
 
 W inscenizacji [[glebia-jazni|Głębi Jaźni Yi Sanga]] Yi Sang siedzi w kwadracie pobielonym ze wszystkich stron, a Hermann chce od niego zniszczenia światów lustra i szyby ([[kwadratowy-pokoj|Etap 4-54]]). Piętro 3 lochu przynosi Spotkania 25–27, wydarzenie Biec ze Spiżowym Bykiem oraz [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonych Poborców 3. klasy T Corp.]]. Do tego wyłączny sprzęt E.G.O Ishmael [[capote|Capote]].

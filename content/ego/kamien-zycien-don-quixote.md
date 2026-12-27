@@ -31,3 +31,13 @@ Przebudzenie dokłada Krwawienia i Drżenia, a trafiwszy awersem także Paraliż
 - **Erozja E.G.O:** Żarliwie… módl się… bo inaczej… spotka cię nieszczęście…
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+Tag „Układanie Pagodek” wskazuje na *doltap*: kamienne wieżyczki układane w Korei z życzeniem lub modlitwą. {{zrodlo tytul="Why Koreans Stack Stones: The Meaning Behind Doltap — KCulture" adres="https://kculture.com/why-koreans-stack-stones-the-meaning-behind-doltap/" data="2026-12-21"}}
+}}
+
+{{model pewnosc=70 pytanie="Czy Kamień Życzeń Don Quixote przywołuje doltap?"
+Don Quixote woła do wspólnej modlitwy, a w Erozji ostrzega, że bez modlitwy spotka ich nieszczęście. Tag układa ten gest przy kamiennych wieżyczkach z życzeniem; sam kamień trafia jednak jak pocisk, więc modlitwa zamienia się u niej w bojowe wezwanie, nie cichy obrzęd przy szlaku.
+}}

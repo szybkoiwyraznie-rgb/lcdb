@@ -8,6 +8,13 @@ pierwsze_wystapienie: prezent-dla-syna
 miejsca: [filie-l-corp]
 tagi: [wrog, przyjaciel]
 interpretacje:
+  - data: "2026-12-21 23:59"
+    fragment: "Podróż"
+    zmiana: "Kwadratowy pokój N Corp. potwierdza drogę Gubo u boku Hermann i podnosi pewność z 60 do 80."
+    pewnosc_poprzedniego: 60
+    pewnosc: 80
+    poprzednio: |
+      [[dziura|Każdy pofrunął własną drogą]], mówi Yi Sang o rozpadzie Koła. Gdy pyta przyjaciela o wybór, widzi go u boku Hermann. Może pytać o nową lojalność, ale odpowiedź Gubo o tym, jak niewiele zostało dróg, brzmi też jak wspomnienie utraconych możliwości całej grupy.
   - data: "2026-12-17 00:25"
     fragment: "Podróż"
     zmiana: "Koło Dziewięciu wyjaśnia poufałość bez konieczności przyjmowania wspólnego pracodawcy."
@@ -37,12 +44,12 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 [[prezent-dla-syna|Pojawia się dopiero wtedy, gdy Grzesznicy tracą Złotą Gałąź]]: stoi w grupie Hermann obok Jia Huana. Wraz z nimi odchodzi, gdy Jia Huan klaszcze dwa razy i „przed oczami zapadła czerń”.
 }}
 
-{{model pewnosc=60 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
-[[dziura|Każdy pofrunął własną drogą]], mówi Yi Sang o rozpadzie Koła. Gdy pyta przyjaciela o wybór, widzi go u boku Hermann. Może pytać o nową lojalność, ale odpowiedź Gubo o tym, jak niewiele zostało dróg, brzmi też jak wspomnienie utraconych możliwości całej grupy.
+{{model pewnosc=80 pytanie="Czy „droga”, którą Gubo wybrał, to droga Hermann?"
+[[kwadratowy-pokoj|Późniejsza pamięć pokoju N Corp.]] układa tę drogę wprost: Gubo jest u Hermann w N Corp., pomaga jej tworzyć nowe Koło i czeka na jasną wolę Yi Sanga, by sam mógł do niego wstąpić. Odpowiedź o tym, że niewiele dróg zostało, nadal brzmi też jak wspomnienie utraconych możliwości całej grupy, lecz lojalność wobec Hermann nie jest już tylko wnioskiem z jednego spotkania przy Gałęzi.
 }}
 
 {{model pewnosc=25 pytanie="Czy Gubo i Yi Sang pracowali razem w Skrzydle?"
-[[dziura|Yi Sang]] wymienia Gubo wśród dawnych członków Koła. To wystarczy, żeby zrozumieć, dlaczego mówi do niego „przyjacielu”. Dawna praca Yi Sanga w Skrzydle i dzisiejszy związek Gubo z Hermann nie dowodzą, że kiedyś zatrudniało ich to samo Skrzydło.
+[[dziura|Yi Sang]] wymienia Gubo wśród dawnych członków Koła, a Sang Yi mówi później, że do Koła przyłączył się przede wszystkim dzięki niemu. To nadal nie jest dowód wspólnego zatrudnienia w Skrzydle: pamięć z T Corp. pokazuje Yi Sanga jako architekta, lecz Gubo pojawia się tam przy Kole, nie przy tej samej posadzie.
 }}
 
 ### Canto IV
@@ -55,6 +62,10 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 [[pak|W paszy audiowizualnej Pąku]] wraca jako głos z dawnych czasów Koła: zarzuca [[yi-sang|Yi Sangowi]] miękkość i każe się rozejść, bo „Koło Dziewięciu rozpadło się w drobny mak”. [[dongrang|Dongrang]] zdradza po walce, że w [[n-corp|N Corp.]] powstało nowe Koło Dziewięciu i że Gubo zabije dawnych przyjaciół po kolei i wypcha.
 }}
 
+{{opracowanie
+W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Gubo chwyta Yi Sanga za ramię i zabiera go spod rąk ludzi Agencji Techniki, gdy po wybuchu wszystko w nim staje. W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. daje mu miejsce do badań Lustra, jedzenie i suplementy; Sang Yi mówi, że do Koła przyłączył się przede wszystkim dzięki Yi Sangowi. Z Hermann tworzy nowe Koło z Yi Sangiem, Gubem i Aseah, a sam czeka, aż Yi Sang jasno wyrazi wolę, by mógł spokojnie wstąpić do odrodzonego Koła silniejszego niż dawniej.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -62,7 +73,7 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 }}
 
 {{opracowanie
-**[[hermann|Hermann]].** Stoi w jej grupie razem z Jia Huanem. Opowieść nie mówi, czy jest jej podwładnym, czy partnerem.
+**[[hermann|Hermann]].** Stoi w jej grupie razem z Jia Huanem. Późniejsza pamięć pokoju N Corp. pokazuje go jako człowieka Hermann, który pomaga tworzyć nowe Koło i czeka na wolę Yi Sanga; rangi tej współpracy opowieść nadal nie nazywa.
 }}
 
 ## Imię

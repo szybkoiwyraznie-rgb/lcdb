@@ -11,6 +11,13 @@ konteksty: [zlota-galaz]
 tagi: [galaz, l-corp]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-21 23:59"
+    fragment: "Inne życzenia"
+    zmiana: "Zaperyferia, droga Dongranga i obietnica firmy rozdzielają motyw życzenia od samej Gałęzi; pewność spada z 55 do 40."
+    pewnosc_poprzedniego: 55
+    pewnosc: 40
+    poprzednio: |
+      Vergilius nie mówi, że Złota Gałąź spełnia życzenia. Mówi, że każdy, kto na nią poluje, ma „inne życzenie”. Może to znaczyć, że Gałąź ma moc spełnić to, czego się pragnie, albo tylko, że każdy chce ją zdobyć z innego powodu, na przykład dla pieniędzy czy władzy. Dantemu obiecano, że ze Złotymi Gałęziami wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”, co jest jednym z takich życzeń.
   - data: "2026-12-12 23:59"
     fragment: "Cel wyprawy"
     zmiana: "Nazwa Filii J-03 i zejście windą łączą kasyno z filią. Nie znamy wcześniejszej drogi Gałęzi."
@@ -61,8 +68,8 @@ Złote Gałęzie łączą dwa cele, o których mówiono Dantemu od początku: �
 Złotej Gałęzi szukają nie tylko Grzesznicy. [[yuri|Yuri]] zauważa, że żołnierze z robaczymi głowami próbowali „nie dopuścić nas do filii Lobotomy”, a [[rodion|Rodion]] pyta, czy „oni też polują na Złotą Gałąź”. [[vergilius|Vergilius]] odpowiada, że to „możliwe”, bo „chętnych na tę esencję nie brakuje”, i dodaje, że „każdy ma pewnie inne życzenie”. Złota Gałąź jest więc w Mieście czymś, z czym wiąże się nadzieje i życzenia, a nie tylko technologią. Mówiąc „Prawda?”, Vergilius patrzy na [[gregor|Gregora]], a ten się wykręca ([[cudze-wspomnienia|Cudze wspomnienia]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy Złota Gałąź spełnia życzenia?"
-Vergilius nie mówi, że Złota Gałąź spełnia życzenia. Mówi, że każdy, kto na nią poluje, ma „inne życzenie”. Może to znaczyć, że Gałąź ma moc spełnić to, czego się pragnie, albo tylko, że każdy chce ją zdobyć z innego powodu, na przykład dla pieniędzy czy władzy. Dantemu obiecano, że ze Złotymi Gałęziami wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”, co jest jednym z takich życzeń.
+{{model pewnosc=40 pytanie="Czy Złota Gałąź spełnia życzenia?"
+Vergilius nie mówi, że Gałąź spełnia życzenia; mówi, że każdy łowca ma „inne życzenie”. Późniejsze odsłony rozdzielają te motywy: w [[zaperyferia|Zaperyferii]] coś spełnia życzenie chłopca, zamieniając gwiazdeczki w zastępstwo nieobecnych; Yi Sang pyta Dongranga, czy spełnił swoje życzenie, po zdradzie Koła i drodze ku K Corp.; a obietnica firmy w [[propozycja-pracy|propozycji pracy]] nie wskazuje Gałęzi jako sprawcy. Dantemu obiecano, że ze Złotymi Gałęziami wyrycie [[aspekt|Aspektu]] „nie będzie to już nic trudnego”, co nadal może być jednym z takich życzeń, lecz nie dowodem mocy Gałęzi.
 }}
 
 ## Odbić Złotą Gałąź

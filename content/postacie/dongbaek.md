@@ -6,6 +6,14 @@ rola: drugoplanowa
 pierwsze_wystapienie: wypchana-chwila
 miejsca: [filie-l-corp]
 frakcje: [kolo-dziewieciu, sojusz-wyzwolenia-techniki]
+interpretacje:
+  - data: "2026-12-21 23:59"
+    fragment: "Relacje"
+    zmiana: "Pamięć Głębi Jaźni pokazuje Dongbaek jako ostatnią wtajemniczoną i niepoznającą zdrajcy; odczyt staje się mocniejszy (60→70), lecz przedmiot wyboru nadal nie zostaje nazwany."
+    pewnosc_poprzedniego: 60
+    pewnosc: 70
+    poprzednio: |
+      Dongrang chce odzyskać zdjęcie, ale to do Yi Sanga Dongbaek mówi o wyborze. Przyprowadził go tu dawny przyjaciel, dziś dyrektor K Corp. Może sam widok ich obu wystarczył jej za odpowiedź. Nie wiemy jednak, co dla niej znaczyło „wybierzesz jego”. Nie pada imię ani słowo o tym, między czym Yi Sang miał wybierać.
 utworzono: 2026-12-17
 ---
 
@@ -35,14 +43,22 @@ Dante najpierw czuje duszący zapach kwiatów. Dopiero później widzi [[zlote-g
 [[pak|W Pąku]] rozlicza ją [[dongrang|Dongrang]] z dawnych czasów Koła Dziewięciu: przyznaje, że chciała zakopać odkrytą technikę dla przyszłych ludzi. Rozkwita jako Rozkwitłe E.G.O::Kamelia i upada przebita [[zlote-galezie|Złotą Gałęzią]]. Dongrang nazywa to swoim ostatnim aktem miłosierdzia; umierając, mówi, że zawsze chciała być pąkiem, który zaraz rozkwitnie.
 }}
 
+{{opracowanie
+W pamięci Yi Sanga Dongbaek słyszy o sprawie czynszu ostatnia i krytykuje gwar powiększonego Koła: gdy było ich dziewięcioro, było w sam raz. Śmieje się z anegdoty o pojeniu Płowego mlekiem i z nazwy „Pulchny Kurczak”, a Dongranga wypytuje, z czego będzie żył, skoro zawziął się na leczenie zwierząt.
+}}
+
+{{opracowanie
+Przy [[spalarka-pojec-w-glebi-jazni|spalarce pojęć]] odrzuca obronę Dongranga: gdyby myślała, że taka marna technika może uratować wszystkich, dawno oddałaby jej wszystko; dalej będzie syf i bałagan. Podczas najazdu każe schować szkło i Lustro w piwnicy, a reszcie trzymać drzwi. Gdy poborca zna nawet piwnicę, Dongbaek podejrzewa zdrajcę i rzuca podejrzenie na zaginionego Gap-ryonga. Nigdy nie dowie się, że Koło sprzedał Dongrang; w powtórce w sali projekcyjnej jej pamięć wybucha na to przyznanie.
+}}
+
 ## Relacje
 
 {{opracowanie
 W [[wieczor-romantechniki|pamięci Yi Sanga]] to ona tłumaczy Dongrangowi, że przy badaniach ich przyjaciel zapomina nawet o jedzeniu. W filii nie może uwierzyć, kogo wybrał Yi Sang.
 }}
 
-{{model pewnosc=60 pytanie="Czy Dongbaek uznała obecność Yi Sanga w filii za opowiedzenie się po stronie Dongranga?"
-Dongrang chce odzyskać zdjęcie, ale to do Yi Sanga Dongbaek mówi o wyborze. Przyprowadził go tu dawny przyjaciel, dziś dyrektor K Corp. Może sam widok ich obu wystarczył jej za odpowiedź. Nie wiemy jednak, co dla niej znaczyło „wybierzesz jego”. Nie pada imię ani słowo o tym, między czym Yi Sang miał wybierać.
+{{model pewnosc=70 pytanie="Czy Dongbaek uznała obecność Yi Sanga w filii za opowiedzenie się po stronie Dongranga?"
+Linia „na moich oczach jednak wybierzesz jego” nadal nie nazywa osoby ani wyboru wprost. Późniejsza pamięć dopowiada jednak, jak Dongbaek patrzyła na tych samych ludzi: o sprawie czynszu w Kole słyszała ostatnia, propozycję wspólnego wyjazdu z Young-jim uparcie odrzucała, a podczas najazdu nigdy nie dowiedziała się, że zdrajcą był Dongrang. Widok Yi Sanga przy dawnym przyjacielu, dziś dyrektorze K Corp., mógł więc wystarczyć jej za odpowiedź, choć to, między czym miał wybierać, pozostaje niewypowiedziane.
 }}
 
 {{opracowanie

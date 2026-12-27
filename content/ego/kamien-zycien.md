@@ -31,3 +31,13 @@ Przebudzenie uderza w jednostkę najdalej z tyłu i obsypuje ją Wrażliwością
 - **Erozja E.G.O:** Wypowiedz życzenie… z całego serca…
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+*Dol hareubang* to wulkaniczne kamienne „dziadki” z wyspy Czedżu, tradycyjnie stawiane przy bramach jako strażnicy przeciw złym duchom; wiązano z nimi także płodność. Układanie kamieni w wieżyczki (*doltap*) służy natomiast modlitwie o zdrowie, egzamin, bezpieczną podróż albo spokój. {{zrodlo tytul="Dol hareubang — Wikipedia" adres="https://en.wikipedia.org/wiki/Dol_hareubang" data="2026-12-21"}} {{zrodlo tytul="Why Koreans Stack Stones: The Meaning Behind Doltap — KCulture" adres="https://kculture.com/why-koreans-stack-stones-the-meaning-behind-doltap/" data="2026-12-21"}}
+}}
+
+{{model pewnosc=75 pytanie="Czy Dol hareubang i tag „Układanie Pagodek” wyjaśniają Kamień Życzeń?"
+Tag karty kieruje ku kamiennym wieżyczkom układanym z życzeniem, a kwestia Yi Sanga każe prosić o pomyślność „żarliwie”. W tle sprzętu czuwa strażnik z kamienia, więc ochrona i życzenie spotykają się w jednym obrazie. Opowieść nie mówi, czy Yi Sang stawia taką wieżyczkę, czy tylko ją przywołuje.
+}}

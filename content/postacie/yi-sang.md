@@ -253,6 +253,22 @@ W odsłonie dróg T Corp. Yi Sang przyznaje, że był architektem i sam zaprojek
 W kolejnej odsłonie gwar Koła rośnie dwakroć szybciej niż ruch, a Yi Sang patrzy z ukosa i czeka, aż się uspokoi. Zdało mu się wtedy słyszeć nikły dźwięk pęknięcia — i puścił go mimo uszu, choć wiedział, do czego może doprowadzić jedno małe pęknięcie. Myśl, że wystarczy patrzeć z ukosa, aż samo wsiąknie, przychodzi mu dopiero teraz.
 }}
 
+{{opracowanie
+Przy [[spalarka-pojec-w-glebi-jazni|spalarce pojęć]] kryzys Koła sięga granicy: pismo T Corp. każe każdemu prywatnemu zgromadzeniu technicznemu pięciu lub więcej osób mieć zezwolenie, a Agencja Techniki ma technikę bez niego skonfiskować albo zarejestrować. Pamięć Dongranga broni użytecznej techniki leczenia, lecz przyznaje, że źle myślał; potem, już spoza sztuki, mówi Yi Sangowi o nanorobotach K Corp., po których nie trzeba samemu leczyć ani przeżywać bólu w sercu. Yi Sang odpowiada tylko jego imieniem.
+}}
+
+{{opracowanie
+W [[wienace-kolo-dziewieciu|Więdnącym Kole]] prawda wychodzi na jaw za późno: Dongrang przyznaje, że sprzedał Koło, a Dongbaek nigdy się o tym nie dowiedziała — całe życie podejrzewała któregoś z towarzyszy. Po wybuchu wszystko w Yi Sangu staje; Gubo chwyta go za ramię i zabiera spod rąk ludzi Agencji Techniki. Ilu z dziewięciorga przeżyło i zbiegło, Yi Sang nie wie.
+}}
+
+{{opracowanie
+Dalsza droga nie jest już wspomnieniem Yi Sanga: Faust zaznacza, że pracownia łez to odprysk sceny związanej ze łzami. Dongrang patrzy na Osobliwość z wdzięcznością jak na gwiazdy z rodzinnych stron, a Don Quixote protestuje przeciw życiu w niewoli dla dobra wszystkich. Słowa tam nie dotrą — i właśnie dlatego granica pamięci zostaje nazwana wprost.
+}}
+
+{{opracowanie
+W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. lata okrywa długie milczenie. Gubo daje Yi Sangowi miejsce do badań Lustra, jedzenie i suplementy; dyrektorka N Corp. tworzy nowe Koło z Yi Sangiem, Gubem i Aseah, lecz Yi Sang odmawia nazwie: grupa, która od korzeni stała się czymś innym, ledwie pożyczyła imię, które przyjdzie oddać. Szczegółów planów N Corp. nie zna i nie dopytywał, ale Hermann pyta go wprost, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości; ma się tego dowiedzieć, a sekret zostanie we troje. Yi Sang mówi, że w końcu pomoże Gubowi osiągnąć pragnienie, lecz prosi Sang Yi, by przynajmniej on nie zniknął i odleciał, nim Gubo zniszczy i jego. Sam nie ma skrzydeł; zrobi potulnie, co każą, i go nie tkną. Potem Sang Yi przez jakiś czas się nie zjawiał.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -261,6 +261,14 @@ Chciała pokazać Siegfriedowi, jak ratuje ludzi. Po [[autograf|spotkaniu na gra
 [[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] gra Gubo z Koła Dziewięciu. Kiedy [[dongrang|Dongrang]] zwraca się do niej jako do niego, odpowiada spokojnie, że skoro wszyscy rzekli już jednym głosem, cóż więcej ma dodać.
 }}
 
+{{opracowanie
+[[coraz-gwarniejsze-kolo-dziewieciu|W kolejnej odsłonie]] Don Quixote nadal gra Gubo: zachwyca się dziwami, chce dotknąć wynalazków i milknie dopiero, gdy pamięć Dongbaek każe jej zamknąć buzię. Rola pozostaje lekka, choć Koło wokół niej przestaje być dziewięciorgiem.
+}}
+
+{{opracowanie
+W [[pracownia-doswiadczalna-k-corp|pracowni doświadczalnej K Corp.]] Don Quixote mówi już własnym głosem przeciw życiu w niewoli dla dobra wszystkich. Faust zaznacza, że to odprysk sceny związanej ze łzami, nie wspomnienie Yi Sanga, więc jej słowa do zarządu nie dotrą; sprzeciw pozostaje gestem wobec ludzi, którzy nie mogą go usłyszeć.
+}}
+
 ## Relacje
 
 {{opracowanie

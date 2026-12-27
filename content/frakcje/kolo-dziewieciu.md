@@ -37,7 +37,19 @@ Z czasem Koło przestało być dziewięciorgiem: kwiaty przekwitły, zachodzący
 }}
 
 {{opracowanie
-Pismo urzędowe T Corp. nakazuje, by każde prywatne zgromadzenie pięciu lub więcej osób służące wynalazkom technicznym miało oficjalne zezwolenie; bez niego Agencja Techniki skonfiskuje technikę albo ją zarejestruje. Outis-pamięć proponuje zniszczyć Szybę własnymi rękami, zanim dojdzie do przejęcia.
+Pismo urzędowe [[t-corp|T Corp.]] nakazuje, by każde prywatne zgromadzenie pięciu lub więcej osób służące wynalazkom technicznym miało oficjalne zezwolenie; bez niego Agencja Techniki skonfiskuje technikę albo ją zarejestruje. Outis-pamięć proponuje zniszczyć Szybę własnymi rękami, zanim dojdzie do przejęcia.
+}}
+
+{{opracowanie
+W [[spalarka-pojec-w-glebi-jazni|odsłonie przy spalarce]] spór wraca do wartości techniki. Pamięć Dongranga pyta, czy wolno wyrzucić leczenie zdolne uratować co najmniej kilkaset osób, by bronić bezcielesnego złudzenia zwanego Kołem; Dongbaek odpowiada, że gdyby taka marna technika mogła uratować wszystkich, dawno oddałaby jej wszystko — a dalej i tak będzie syf i bałagan. Dongrang milknie i przyznaje, że źle myślał.
+}}
+
+{{opracowanie
+Najazd domyka dawne Koło zdradą. [[sinclair|Sinclair]] jako Aneung przyznaje, że wskazał poborcom drogę pod groźbą odesłania do S Corp.; [[hong-lu|Hong Lu]] jako Young-ji rozważa oddanie szkła, choć oznacza to koniec Koła. Dongbaek każe chować szkło i Lustro w piwnicy, a reszcie trzymać drzwi. Poborca zna nawet piwnicę, więc Dongbaek podejrzewa zdrajcę; ostatecznie przyznaje się Dongrang: „To ja sprzedałem Koło.” Po wybuchu Gubo zabiera Yi Sanga spod rąk ludzi Agencji Techniki. Ilu z dziewięciorga przeżyło i zbiegło, Yi Sang nie wie.
+}}
+
+{{opracowanie
+Nowego Koła nie wolno mylić z dawnym. W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. Hermann tworzy grupę z Yi Sangiem, Gubem i Aseah, lecz Yi Sang odmawia jej nazwie Koła Dziewięciu: od korzeni stała się czymś innym i ledwie pożyczyła imię, które przyjdzie oddać. Gubo natomiast czeka, aż Yi Sang jasno wyrazi wolę, by mógł spokojnie wstąpić do odrodzonego Koła silniejszego niż dawniej, wspieranego przez Hermann.
 }}
 
 ## Wieczór Romantechniki

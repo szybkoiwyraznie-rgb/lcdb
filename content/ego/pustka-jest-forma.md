@@ -31,3 +31,13 @@ Przebudzenie trafia naraz kilka celów i przy trafieniu osłabia atak trafionego
 - **Erozja E.G.O:** Koło przemian obraca się raz. Przepadniesz w mgnieniu oka. Taki jest świat. A świat… to właśnie ja.
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+W *Sutrze Serca* formuła brzmi: „forma jest pustką, Pustka jest formą”. W tym użyciu pustka nie znaczy zwyczajnej nicości: zjawiska są puste w tym sensie, że nie mają własnej, niezależnej natury. {{zrodlo tytul="Sutra Serca (Heart Sutra) Polski — Our True Minds" adres="https://ourtrueminds.com/sutra-serca-heart-sutra-polski-polish/" data="2026-12-21"}}
+}}
+
+{{model pewnosc=85 pytanie="Czy tytuł Pustka Jest Formą przywołuje Sutrę Serca?"
+Tytuł powtarza formułę sutry niemal słowo w słowo. W Erozji Heathcliff zaciera granicę między sobą a światem: „Taki jest świat. A świat… to właśnie ja.” To nie dowód, że sprzęt wykłada doktrynę, lecz tytuł ustawia jego kwestię o karmie i przemianie w tym samym języku, w którym forma przestaje być własnością odłączoną od całości.
+}}

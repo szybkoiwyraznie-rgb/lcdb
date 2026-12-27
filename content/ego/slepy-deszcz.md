@@ -23,6 +23,10 @@ utworzono: 2026-12-21
 „Oddech łowów” domyka opis: po zakończeniu starcia Outis zyskuje Oddech, a gdy wraca z Przełamania, ma go w zapasie.
 }}
 
+{{opracowanie
+Nazwa fabularna karty wskazuje Anomalii [[wloczega-lis|Włóczęga Lis]]: deszcz pada tam spod starych parasoli wbitych w ciało zwierzęcia, a Outis w Erozji prosi, by tym razem nie odchodzić. Tag nie opisuje samego ciosu; łączy sprzęt z Anomalią noszącą tę fabularną nazwę.
+}}
+
 ## Kwestie
 
 {{dostawa

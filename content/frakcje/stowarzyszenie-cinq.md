@@ -6,6 +6,14 @@ rodzaj: stowarzyszenie
 skrot: Cinq
 pojecia: [stowarzyszenia-i-biura, fikserzy]
 tagi: [fikserzy, miasto, stowarzyszenia]
+interpretacje:
+  - data: "2026-12-21 23:59"
+    fragment: "Opis"
+    zmiana: "Historia Dyrektora Sekcji 5 pokazuje zwykłe płatne zlecenie pojedynku w zastępstwie; odczyt staje się mocniejszy (55→80), lecz śmierć przeciwnika nadal nie jest warunkiem pokazanym wprost."
+    pewnosc_poprzedniego: 55
+    pewnosc: 80
+    poprzednio: |
+      Notatka mówi o zleceniu, nie o wyroku: ktoś przyjmuje wyzwanie (albo musi je rzucić), a Cinq kogoś w tym zastępuje. Opowieść nie pokazała ani jednego pojedynku, więc nie wiadomo, czy rozstrzyga on spór prawnie, czy tylko rozrywa ludzi na strzępy za pieniądze ([[stowarzyszenie-cinq|Cinq]]).
 utworzono: 2026-12-10
 ---
 
@@ -19,8 +27,8 @@ Jedno ze [[stowarzyszenia-i-biura|Stowarzyszeń]], o którym kronika wiedziała 
 Druga część zapisku mówi o tym, czego stowarzyszenie nie robi: pojedynków jest mało („zleceń nie mają zbyt wielu”), więc organizuje „także takie wydarzenia jak turnieje towarzyskie z innymi Stowarzyszeniami”. Turniej towarzyski brzmi niewinnie, dopóki nie przypomnieć sobie objaśnień: w Mieście sprawy przydziela się Stowarzyszeniom „zgodnie z ich specjalnością” ([[stowarzyszenia-i-biura|Stowarzyszenia i biura]]; [[stowarzyszenie-seven|Stowarzyszenie Seven]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy „pojedynek” Cinq to walka na śmierć, czy coś w rodzaju sądu?"
-Notatka mówi o zleceniu, nie o wyroku: ktoś przyjmuje wyzwanie (albo musi je rzucić), a Cinq kogoś w tym zastępuje. Opowieść nie pokazała ani jednego pojedynku, więc nie wiadomo, czy rozstrzyga on spór prawnie, czy tylko rozrywa ludzi na strzępy za pieniądze ([[stowarzyszenie-cinq|Cinq]]).
+{{model pewnosc=80 pytanie="Czy „pojedynek” Cinq to walka na śmierć, czy coś w rodzaju sądu?"
+Historia [[dyrektor-poludniowej-sekcji-5-stowarzyszenia-cinq-don-quixote|Dyrektor Południowej Sekcji 5]] pokazuje zwykłe zlecenie od środka: pokrzywdzony obywatel prosi o zastępstwo, Don Quixote wysłuchuje obu stron, rzuca rękawicę według procedury i etykiety, a pojedynek kończy się porażką przeciwnika; należność klient uiścił pod wskazanym adresem. To płatna walka zastępcza, nie sąd. Czy każdy taki pojedynek musi skończyć się śmiercią, historia nie pokazuje wprost.
 }}
 
 ## W Światach Lustrzanych

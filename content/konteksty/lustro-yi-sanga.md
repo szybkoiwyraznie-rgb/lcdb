@@ -72,3 +72,13 @@ Wcześniej, w pamięci Koła Dziewięciu, Young-ji pokazuje [[kolo-dziewieciu-we
 {{opracowanie
 W kolejnej odsłonie pamięci Yi Sang opowiada o Dociekaniu: małym lusterku zrobionym owej wiosny, przez które spotkał Sang Yi — własne leworęczne odbicie ze skrzydłami. Była to, jak przyznaje, jedynie drobna zmiana do techniki Young-jiego: chciał, by odbijało każdą możliwość taką, jaka jest. Faust dopowiada spoza roli, że Limbus Company używa lustra specjalnie ulepszonego.
 }}
+
+## Pokój w lustrze
+
+{{opracowanie
+W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. lustrzane światy dostają imię wprost: Hermann pyta Yi Sanga, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości. Sang Yi odpowiada spoza pamięci, że chce zatrzymać prawdziwego Yi Sanga w środku na dobre. Yi Sang prosi go, by przynajmniej on nie zniknął i odleciał, nim Gubo zniszczy i jego; sam nie ma skrzydeł i zrobi potulnie, co każą, by go nie tknęli. Potem Sang Yi przez jakiś czas się nie zjawiał.
+}}
+
+{{opracowanie
+Ta odsłona odwraca warunek z autobusu: odbicie nie tylko istnieje, póki ktoś stoi przed lustrem, lecz samo zaczyna prosić stojącego, by został. Yi Sang nie odchodzi ani nie gasi lustrzanego rozmówcy; boi się raczej dnia, w którym Gubo zniszczy ich obu, i obiecuje posłuszeństwo ludziom, którzy trzymają pokój.
+}}
