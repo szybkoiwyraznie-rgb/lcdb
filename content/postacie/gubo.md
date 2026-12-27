@@ -66,6 +66,10 @@ Mężczyzna stojący przy Hermann przy Złotej Gałęzi. Yi Sang pyta go: „Gub
 W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Gubo chwyta Yi Sanga za ramię i zabiera go spod rąk ludzi Agencji Techniki, gdy po wybuchu wszystko w nim staje. W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. daje mu miejsce do badań Lustra, jedzenie i suplementy; Sang Yi mówi, że do Koła przyłączył się przede wszystkim dzięki Yi Sangowi. Z Hermann tworzy nowe Koło z Yi Sangiem, Gubem i Aseah, a sam czeka, aż Yi Sang jasno wyrazi wolę, by mógł spokojnie wstąpić do odrodzonego Koła silniejszego niż dawniej.
 }}
 
+{{opracowanie
+Suplementy od Guba okazują się ceną tego pokoju: Sang Yi radzi Yi Sangowi, by ich nie połykał, lecz odkładał po jednej tabletce. Po odstawieniu Yi Sang widzi wyraźnie, że pokój stał otworem, i w korytarzu N Corp. dostrzega, do czego używa się jego Lustra. Chce wierzyć, że między nim a Gubem musiało zajść jakieś nieporozumienie — lecz wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -134,3 +134,7 @@ Piętro 2 lochu etapu [[pracownia-doswiadczalna-k-corp|4-54]] kończy Spotkanie 
 {{opracowanie
 Piętro 3 lochu etapu [[kwadratowy-pokoj|4-54]], nazwane „N Corp. - kwadratowy pokój”, przynosi Spotkanie 25 z parami [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-morositatis|Peccatulum Morositatis]], Spotkanie 26 z trzema wzmocnionymi pracownikami 3. klasy, wydarzenie Biec (ucieczka przed [[spizowy-byk-lzawiacy|Spiżowym Bykiem]] zamienianym w jajo; po ostatnim wyborze „Nie biec” Anomalia przemija jak przez mgłę i zostawia niebieski płyn) oraz Spotkanie 27 z trzema [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonymi Poborcami 3. klasy T Corp.]].
 }}
+
+{{opracowanie
+Dalsza część piętra 3 lochu etapu [[korytarz-gdzies-w-n-corp|4-54]] przynosi wydarzenie Podejście do kwiatu: pośrodku równiny stoi jedno kwitnące drzewo, silna fala zakazuje podejść, a po odejściu drzewo rozsypuje się i zostawia gałąź. Potem wracają pary [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-morositatis|Peccatulum Morositatis]] w Spotkaniach 28 i 30; Spotkanie 29 stawia dwóch [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonych Poborców]] z odrodzonymi [[odrodzone-lobotomy-e-g-o-chlupot|Chlupotem]] i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Czerwonym Arkuszem]], a Spotkanie 31 tych poborców ze wzmocnionymi pracownikami 3. klasy.
+}}

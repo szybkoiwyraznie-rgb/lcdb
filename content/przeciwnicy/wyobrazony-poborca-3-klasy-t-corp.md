@@ -31,5 +31,5 @@ Zestaw Złota Godzina i Odrzut Cofania Czasu gra czasem pożyczonym na odzyskani
 ### Canto IV
 
 {{opracowanie
-W lochu etapu [[kwadratowy-pokoj|4-54]] „N Corp. - kwadratowy pokój” (piętro 3, sektor 1) występuje w Spotkaniu 27 „Walka” — ×3.
+W lochu etapu [[kwadratowy-pokoj|4-54]] „N Corp. - kwadratowy pokój” (piętro 3, sektor 1) występuje w Spotkaniu 27 „Walka” — ×3. W dalszej części piętra 3, w lochu etapu [[korytarz-gdzies-w-n-corp|4-54]], występuje po dwóch w Spotkaniu 29 „Trudna walka” — u boku [[odrodzone-lobotomy-e-g-o-chlupot|Odrodzonego Lobotomy E.G.O::Chlupot]] ×1 i [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Odrodzonego Lobotomy E.G.O::Czerwony Arkusz]] ×1 — oraz w Spotkaniu 31 „Trudna walka”, u boku [[wskrzeszony-wzmocniony-pracownik-3-klasy-k-corp|Wskrzeszonych wzmocnionych pracowników 3. klasy]] ×2.
 }}

@@ -250,7 +250,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     ['poludniowa-sekcja-4-stowarzyszenia-dieci-yi-sang'], 'Yi Sang z Dieci należy do podstawy, nie do wydarzenia');
 
   assert.deepEqual(slugi("przypisanie=Season 1: Orientation [Hell's Chicken]"),
-    ['pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — jeden Gregor");
+    ['szef-kuchni-r-p-m-ryoshu', 'pomoc-kuchenna-r-p-m-gregor'], "Season 1: Orientation [Hell's Chicken] — szefowa kuchni i pomocnik kuchenny");
 
   assert.deepEqual(slugi('frakcje=biuro-hak&przypisanie=Walpurgisnacht%20-%20I'),
     ['fikser-biura-hak-hong-lu'], 'Hong Lu należy do Biura Hak, nie do Warsztatu Union');
@@ -282,7 +282,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
   assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence').sort(),
     ['fikser-warsztatu-rozany-klucz-gregor', 'fikser-warsztatu-rozany-klucz-meursault']);
-  assert.deepEqual(slugi('frakcje=r-p-m'), ['pomoc-kuchenna-r-p-m-gregor']);
+  assert.deepEqual(slugi('frakcje=r-p-m'), ['szef-kuchni-r-p-m-ryoshu', 'pomoc-kuchenna-r-p-m-gregor']);
 
   // Osobne pule sezonowe i wydarzenia uwzględniają spolszczenia nazw (ADR 0039).
   const znanePrzypisania = new Set([
@@ -468,7 +468,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 33, 'dwanaście podstawowych i dwadzieścia jeden wyłącznych E.G.O');
+  assert.equal(ega.length, 34, 'dwanaście podstawowych i dwadzieścia dwa wyłączne E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

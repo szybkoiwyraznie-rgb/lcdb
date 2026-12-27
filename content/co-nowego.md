@@ -1,3 +1,7 @@
+## 2026-12-27 — Korytarz w N Corp. i szefowa kuchni R.P.M.
+
+Po powrocie Sang Yi Yi Sang odkłada niebieskie suplementy od Guba i po trzech dniach widzi, że biały pokój stał otworem; w korytarzu N Corp. widzi, do czego używa się jego Lustra, i wychodzi poza kwadrat ([[korytarz-gdzies-w-n-corp|Etap 4-54]]). Piętro 3 lochu przynosi wydarzenie Podejście do kwiatu i Spotkania 28–31. Do tego lustrzana [[szef-kuchni-r-p-m-ryoshu|Szef kuchni R.P.M.]] Ryōshū oraz wyłączny sprzęt E.G.O Rodion [[lustrzany-dotyk|Lustrzany Dotyk]].
+
 ## 2026-12-21 — Audyt Głębi Jaźni Yi Sanga
 
 Przegląd domknął inscenizację od kryzysu czynszowego po kwadratowy pokój: uzupełniono Podróże [[yi-sang|Yi Sanga]], [[faust|Faust]], [[don-quixote|Don Quixote]], [[hong-lu|Hong Lua]], [[dongbaek|Dongbaek]], [[gubo|Gubo]] i nową podsekcję [[hermann|Hermann]] w Canto IV; dopisano domknięcia w kartach [[kolo-dziewieciu|Koła Dziewięciu]], [[n-corp|N Corp.]], [[lustro-yi-sanga|Lustra Yi Sanga]] i [[glebia-jazni|Głębi Jaźni]] oraz osobną kartę [[t-corp|T Corp.]]. Zweryfikowano modele Gubo, Dongbaek, Cinq i Złotych Gałęzi; dodano sekcje Nazwy przy [[capote|Capote]], [[pustka-jest-forma|Pustce Jest Formą]] i Kamieniach Życzeń. Szczegóły w audycie `docs/audits/2026-12-21-audyt-glebia-jazni-yi-sanga.md`.

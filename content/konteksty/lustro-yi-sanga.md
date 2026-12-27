@@ -82,3 +82,7 @@ W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. lustrzane światy dostają imi
 {{opracowanie
 Ta odsłona odwraca warunek z autobusu: odbicie nie tylko istnieje, póki ktoś stoi przed lustrem, lecz samo zaczyna prosić stojącego, by został. Yi Sang nie odchodzi ani nie gasi lustrzanego rozmówcy; boi się raczej dnia, w którym Gubo zniszczy ich obu, i obiecuje posłuszeństwo ludziom, którzy trzymają pokój.
 }}
+
+{{opracowanie
+Powrót Sang Yi odwraca tę prośbę jeszcze raz: zamiast trzymać Yi Sanga w środku, każe mu odłożyć niebieskie suplementy od Guba po jednej tabletce. Po odstawieniu Yi Sang widzi wyraźnie, że pokój stał otworem, i w korytarzu N Corp. dostrzega, do czego używa się jego Lustra; opowieść nie nazywa tego zastosowania. Choć zmęczenie ciągnie go z powrotem do snu po połknięciu suplementów i chce wierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
+}}

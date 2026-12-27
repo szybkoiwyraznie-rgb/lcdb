@@ -269,6 +269,10 @@ Dalsza droga nie jest już wspomnieniem Yi Sanga: Faust zaznacza, że pracownia 
 W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. lata okrywa długie milczenie. Gubo daje Yi Sangowi miejsce do badań Lustra, jedzenie i suplementy; dyrektorka N Corp. tworzy nowe Koło z Yi Sangiem, Gubem i Aseah, lecz Yi Sang odmawia nazwie: grupa, która od korzeni stała się czymś innym, ledwie pożyczyła imię, które przyjdzie oddać. Szczegółów planów N Corp. nie zna i nie dopytywał, ale Hermann pyta go wprost, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości; ma się tego dowiedzieć, a sekret zostanie we troje. Yi Sang mówi, że w końcu pomoże Gubowi osiągnąć pragnienie, lecz prosi Sang Yi, by przynajmniej on nie zniknął i odleciał, nim Gubo zniszczy i jego. Sam nie ma skrzydeł; zrobi potulnie, co każą, i go nie tkną. Potem Sang Yi przez jakiś czas się nie zjawiał.
 }}
 
+{{opracowanie
+Gdy Sang Yi wraca, radzi Yi Sangowi, by nie połykał niebieskich suplementów od Guba, lecz odkładał po jednej tabletce; po odstawieniu pokój okazuje się otwarty, a Yi Sang w korytarzu N Corp. widzi, do czego używa się jego Lustra. Mimo zmęczenia i chęci, by uwierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

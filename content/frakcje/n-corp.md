@@ -318,3 +318,7 @@ Jeszcze 984.4.24 Dante nie zna głównego zajęcia firmy. Podejrzewa, że niekt�
 {{opracowanie
 W inscenizacji pamięci Yi Sanga to N Corp. daje mu kwadratowy pokój: Gubo zapewnia miejsce do badań Lustra, jedzenie i suplementy, a dyrektorka N Corp. tworzy nowe Koło z Yi Sangiem, Gubem i Aseah. Yi Sang odmawia nazwie, bo grupa od korzeni stała się czymś innym; Hermann pyta go zamiast tego, jak zniszczyć świat w lustrze i w szybie, wszystkie światy możliwości. Sekret ma zostać we troje. Gubo czeka na jasną wolę Yi Sanga, by mógł spokojnie wstąpić do silniejszego, wspieranego przez Hermann odrodzonego Koła ([[kwadratowy-pokoj|kwadratowy pokój]]).
 }}
+
+{{opracowanie
+Za kwadratowym pokojem ciągnie się długi, wąski korytarz N Corp. Po odstawieniu suplementów na radę Sang Yi Yi Sang widzi wyraźnie, że pokój stał otworem; w korytarzu dostrzega, do czego używa się jego Lustra, lecz opowieść nie nazywa tego zastosowania. Mimo zmęczenia i chęci, by uwierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
+}}

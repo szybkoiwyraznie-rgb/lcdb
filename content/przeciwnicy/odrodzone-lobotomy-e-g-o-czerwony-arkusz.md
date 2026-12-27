@@ -37,3 +37,7 @@ Na piętrze 2 lochu etapu [[coraz-gwarniejsze-kolo-dziewieciu|4-54]] pary odrodz
 {{opracowanie
 W lochu etapu [[wienace-kolo-dziewieciu|4-54]] „Więdnące Koło Dziewięciu” (piętro 2, sektor 1) odrodzone Czerwone Arkusze występują jako wsparcie w Spotkaniu 23 „Trudna walka”, u boku trzech Chlupotów; osobno wspiera je [[odrodzone-lobotomy-e-g-o-czerwony-arkusz-marile|odmiana noszona przez Marile]].
 }}
+
+{{opracowanie
+W lochu etapu [[korytarz-gdzies-w-n-corp|4-54]] „N Corp. - kwadratowy pokój” (piętro 3, sektor 1) jeden odrodzony Czerwony Arkusz staje w Spotkaniu 29 „Trudna walka”, u boku dwóch [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonych Poborców 3. klasy T Corp.]] i jednego [[odrodzone-lobotomy-e-g-o-chlupot|odrodzonego Chlupotu]].
+}}

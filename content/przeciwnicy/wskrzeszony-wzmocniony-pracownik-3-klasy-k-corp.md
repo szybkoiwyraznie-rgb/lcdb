@@ -33,3 +33,7 @@ W lochu etapu [[kolo-dziewieciu-we-wspomnieniach|4-54]] dwie jego kopie nadchodz
 {{opracowanie
 W lochu etapu [[kwadratowy-pokoj|4-54]] „N Corp. - kwadratowy pokój” (piętro 3, sektor 1) występuje w Spotkaniu 26 „Walka” — ×3.
 }}
+
+{{opracowanie
+W dalszej części piętra 3, w lochu etapu [[korytarz-gdzies-w-n-corp|4-54]], występuje w Spotkaniu 31 „Trudna walka” — ×2 u boku dwóch [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażonych Poborców 3. klasy T Corp.]].
+}}

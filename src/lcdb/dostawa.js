@@ -56,7 +56,8 @@ export function rozpoznajRodzajSekcji(tekst) {
   // LC_1_7: sam tytuł `# … : Identity` bez `## Katalog Identity` pod spodem — też katalog Tożsamości.
   if (TYTUL_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   // Samodzielna karta bez separatora EGOs: podpis rozstrzyga, nie tytuł ani sezon.
-  if (/^###\s+/.test(naglowek) && niepuste.slice(1, 3).some((w) => /^\*(?:Wyłączny Sprzęt|Podstawowy Sprzęt|Podstawowe) E\.G\.O\s+.+\*\s*$/.test(w))) return 'ego';
+  // Sygnatura „E.G.O: X” (dostawy od LC_4_54f) jest tym samym podpisem co „Wyłączny Sprzęt E.G.O X”.
+  if (/^###\s+/.test(naglowek) && niepuste.slice(1, 3).some((w) => /^\*(?:(?:Wyłączny Sprzęt|Podstawowy Sprzęt|Podstawowe) E\.G\.O\s+|E\.G\.O:\s*).+\*\s*$/.test(w))) return 'ego';
   // LC_2_16-18: bez nagłówka tytułującego w ogóle — pierwsza linia to karta `### 00 … — Grzesznik`.
   if (KARTA_TOZSAMOSCI_RE.test(naglowek)) return 'tozsamosc';
   if (/^#\s/.test(naglowek) || ZNACZNIK_RE.test(naglowek)) {
