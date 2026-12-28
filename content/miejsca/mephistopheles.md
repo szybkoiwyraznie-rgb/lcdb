@@ -160,3 +160,13 @@ Drzwi przybywa wraz z rozwojem autobusu: „Na początku były tylko drzwi do je
 {{opracowanie
 [[wymazanie-pamieci|Na pokładzie autobusu]] Dante pyta Yi Sanga, dokąd chciał odlecieć; Yi Sang odpowiada, że wystarczyłoby mu samo to uczucie, a na pytanie „A teraz?” mówi tylko: „No comment”. Dante wyjawia w narracji, że wymazanie pamięci na nim nie podziałało, i postanawia milczeć. Vergilius, siedzący naprzeciwko, mówi mu, że pamiętać to wszystko i być tego świadkiem to zapewne także jedna z powinności Kierownika.
 }}
+
+## Nazwa
+
+{{kwerenda
+Mephistopheles (też Mephisto) to demon z niemieckiego folkloru, spopularyzowany przez księgi o Fauście oraz dramat Goethego *Faust*, gdzie występuje jako towarzysz i doradca tytułowego doktora. {{zrodlo tytul="Mephistopheles — Wikipedia" adres="https://en.wikipedia.org/wiki/Mephistopheles" data="2026-12-28"}}
+}}
+
+{{model
+Autobus nosi imię demona, który w tradycji faustowskiej zawiera z człowiekiem umowę i zabiera go w podróże; w autobusie Faust jest kimś więcej niż pasażerką — prowadzi załogę i silnik ([[faust-goethego|Faust Goethego]]).
+}}

@@ -63,3 +63,9 @@ Nowego Koła nie wolno mylić z dawnym. W [[kwadratowy-pokoj|kwadratowym pokoju]
 {{model
 [[gubo|Pseudonim Gubo]] i imię Yi Sanga spotykają się również w literackiej Grupie Dziewięciu, Guinhoe. Podobieństwo sięga więc dalej niż sama nazwa Koła. Nie mówi jednak, kto jeszcze siadał z nimi przy jednym stole.
 }}
+
+## Nazwa
+
+{{kwerenda
+Guinhoe (구인회, 九人會) — „Grupa Dziewięciu” — była grupą literacką założoną w 1933 roku w okupowanej przez Japonię Korei. Skład grupy się zmieniał, ale miała pozostać dziewięcioosobowa; należeli do niej między innymi Yi Sang (Kim Hae-gyeong) oraz Park Tae-won, który pisał pod pseudonimem Gubo. {{zrodlo tytul="Guinhoe — Wikipedia" adres="https://en.wikipedia.org/wiki/Guinhoe" data="2026-12-28"}}
+}}

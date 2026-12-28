@@ -36,3 +36,9 @@ Strzał z przyłożenia rozrywa cel. Gdy Outis zabije przeciwnika, jeden z jej t
 - **Aktywacja E.G.O:** Podróż miała swój cel…
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+Pathei mathos (πάθει μάθος) — „nauka przez cierpienie” — to sformułowanie chóru z *Agamemnona* Ajschylosa, wedle którego Zeus ustanowił jako niezmienne prawo, że mądrość przychodzi przez cierpienie. {{zrodlo tytul="Agamemnon (Aeschylus) — Wikipedia" adres="https://en.wikipedia.org/wiki/Agamemnon_(Aeschylus)" data="2026-12-28"}}
+}}
