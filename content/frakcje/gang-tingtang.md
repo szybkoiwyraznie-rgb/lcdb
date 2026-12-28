@@ -29,7 +29,7 @@ utworzono: 2026-12-02
 ## Opis
 
 {{opracowanie
-Osławiony gang z Zaułków J Corp., jeden z czterech Syndykatów, które wspólnie wylicytowały kasyno. Plan LCC każe Grzesznikom podszyć się pod jego szefa i wygrać turniej na najwyższym piętrze: „podszywamy się pod szefa ‘gangu Tingtang’ i wygrywamy grę hazardową”, a potem zejść do podziemi po Złotą Gałąź ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zlote-galezie|Złote Gałęzie]]).
+Osławiony gang z [[zaulki|Zaułków]] J Corp., jeden z czterech Syndykatów, które wspólnie wylicytowały kasyno. Plan LCC każe Grzesznikom podszyć się pod jego szefa i wygrać turniej na najwyższym piętrze: „podszywamy się pod szefa ‘gangu Tingtang’ i wygrywamy grę hazardową”, a potem zejść do podziemi po Złotą Gałąź ([[plan-na-lyzeczce|Plan na łyżeczce]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
 {{opracowanie
