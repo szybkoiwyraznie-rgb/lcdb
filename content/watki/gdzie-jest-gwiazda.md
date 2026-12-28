@@ -103,3 +103,7 @@ W lesie Pantera pyta Dantego: „Pewnie nie zdradzisz nam, gdzie jest twoja gwia
 {{opracowanie
 [[przybycie-demiana|W Calw]] o gwieździe mówi [[demian-uczen|Demian]]. Tym razem to nie Dante ma jej szukać. Chłopiec zapowiada, że wróci, kiedy Sinclair się z nią zjednoczy. Nie nazywa jej gwiazdą prawdy ani nie wspomina poszukiwań Pantery.
 }}
+
+{{opracowanie
+W [[gdzies-w-gniezdzie-k-corp|kolacji w Gnieździe K Corp.]] Demian wraca do gwiazdy w opowieści: ktoś, komu migotanie jednej wydało się przepiękne, przyniósł ją sobie i zawiesił wysoko, żeby wszyscy ją widzieli i żeby rozjaśniła ciemność. Zagadką jest, co stanie się z okradzionym przez samego siebie — i z gwiazdą, która musi już zawsze rozświetlać ciemność. Dantemu, który z odpowiedzią nie musi się spieszyć, Demian zostawia tylko obietnicę: kiedyś wystarczy narysować mu baranka.
+}}

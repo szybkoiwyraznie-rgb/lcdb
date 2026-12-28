@@ -111,6 +111,30 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 [[pak|W Pąku]] [[dongrang|Dongrang]] odtwarza paszę z Gniazda: ucieczka Anomalii była jego eksperymentem dla łez. Dongbaek rozkwita jako Kamelia, a po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swoim ostatnim aktem miłosierdzia.
 }}
 
+{{opracowanie
+[[nic-4-49|Złota Gałąź przebudowuje laboratorium]] i podnosi zmarłych pracowników K Corp., którzy wstają bez świadomości i rozumu; Faust ostrzega, że pełne wskrzeszanie zmarłego może naruszać nawet Tabu Głowy. W [[wiez|przebudowującej się przestrzeni]] ożywieni członkowie Sojuszu atakują Grzeszników. Sinclair nazywa wspólne doświadczanie Głębi Jaźni więzią z Dantem i pyta, co stanie się, gdy dotrze do niej Dongrang bez takiej więzi. W [[kolo-dziewieciu-we-wspomnieniach|Głębi Jaźni Yi Sanga]] Grzesznicy odgrywają jego dawną sztukę o Kole Dziewięciu w T Corp.; Dongrang czekał już w środku i wyjaśnia, czemu przebił Dongbaek, a wierność wspomnieniom decyduje, czy dotrą do Złotej Gałęzi.
+}}
+
+{{opracowanie
+Po walce Yi Sang opowiada o [[dociekanie|Dociekaniu]] — małym lusterku, przez które spotkał Sang Yi — podczas gdy sztuka wraca do kryzysu czynszowego Koła: [[coraz-gwarniejsze-kolo-dziewieciu|Koło przestało być dziewięciorgiem]], gwar rośnie dwakroć szybciej niż ruch, Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia i puszcza go mimo uszu. Fragment [[zaperyferia|Zaperyferii]] przedostaje się do Głębi jako domieszka Osobliwości K Corp. Pismo T Corp. wymusza zezwolenia na zgromadzenia Koła; Outis proponuje zniszczyć Szybę własnymi rękami ([[spalarka-pojec-w-glebi-jazni|spalarka pojęć]]), a Dongrang spoza sztuki pokazuje Yi Sangowi nanoroboty K Corp. regenerujące ciało.
+}}
+
+{{opracowanie
+[[wienace-kolo-dziewieciu|Koło Dziewięciu więdnie i płonie]]: Dongrang przyznaje, że sprzedał Koło Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców. W odprysku sceny łez ([[pracownia-doswiadczalna-k-corp|pracownia łez]]) Stephanette odchodzi, a zarząd K Corp. walczy o fotel prezesa po niej; Dongrang patrzy na łzy jak na gwiazdy w rodzinnych stronach, choć przypomnienie dotyczy miejsca, którego sam Yi Sang nie przeżył w ten sposób.
+}}
+
+{{opracowanie
+W [[kwadratowy-pokoj|kwadracie pobielonym ze wszystkich stron]] Yi Sanga odwiedzają tylko dwaj goście: Gubo daje mu pokój do badań Lustra, a dyrektorka N Corp. Hermann chce zniszczenia światów lustra i szyby. Sang Yi wraca po nieobecności i radzi odkładać niebieskie suplementy zamiast je połykać; po trzech dniach Yi Sang widzi wyraźnie, że pokój wcale nie był zamknięty, wychodzi w [[korytarz-gdzies-w-n-corp|korytarz N Corp.]] i widzi, do czego używa się jego Lustra.
+}}
+
+{{opracowanie
+Po pożegnaniu z Gubem Yi Sang zostaje sam, a Dongrang przechodzi przez wspomnienia Koła i pracownię K Corp., aż Faust rozpoznaje w nim drogę ku Zniekształceniu jako proces ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna]]). W [[docieranie|Docieraniu]] Dongrang wypełnia skorupy ziarnem własnej techniki przyssanej do szkła Koła, a Yi Sang wciąż w białym kwadracie słyszy od Dongbaek i Sang Yi, że skrzydła odbite w Lustrze są jego możliwościami; prawdziwe imię Lustra brzmi Docieranie, bo sprawia, że serce dociera do serca.
+}}
+
+{{opracowanie
+Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci; tylko Dante pamięta mimo wymazania i milczy ([[wymazanie-pamieci|Wymazanie pamięci]]). Yi Sang żegna nowych przyjaciół [[slowo-na-koniec-yi-sanga|słowem na koniec]] i wierszem o niewidocznym kwiecie, grobie i drodze w daleką przyszłość. Przy firmowej kolacji w Gnieździe K Corp. Demian zagaduje Dantego o Lustrze zbudowanym dla zabawy, gwieździe zawieszonej wysoko i obietnicy narysowania baranka ([[gdzies-w-gniezdzie-k-corp|Gdzieś w Gnieździe K Corp.]]).
+}}
+
 ## Przeciwnicy
 
 {{opracowanie
