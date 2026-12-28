@@ -69,7 +69,7 @@ Może z dumy Outis mówiła z dużo większym niż zwykle przejęciem… ale chy
 ### Pilne wezwanie
 
 {{opracowanie
-[[dongrang|Dongrang]] martwi się o jedno miejsce bardziej niż o pozostałe. Nie zdradza, o które chodzi. Wzywa go pan Alfons z zarządu. Dyrektor chciałby, żeby telefon odebrał za niego Samjo. Sekretarz już to robi, ale cierpliwość rozmówcy właśnie się kończy.
+[[dongrang|Dongrang]] martwi się o jedno miejsce bardziej niż o pozostałe. Nie zdradza, o które chodzi. Wzywa go pan Alfonso z zarządu. Dyrektor chciałby, żeby telefon odebrał za niego Samjo. Sekretarz już to robi, ale cierpliwość rozmówcy właśnie się kończy.
 }}
 
 {{opracowanie

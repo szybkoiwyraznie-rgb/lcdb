@@ -69,7 +69,7 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 }}
 
 {{opracowanie
-Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
+Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfonso z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
 }}
 
 {{opracowanie

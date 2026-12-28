@@ -84,7 +84,7 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 }}
 
 {{opracowanie
-[[pilne-wezwanie|Kiedy Dongranga wzywa Alfons]], Outis dowiaduje się, że komputer Shrenne jest włączony. Dante ma nadzieję znaleźć ślad korespondencji z Ran. O dyskretne sprawdzenie komputera prosi Meursaulta.
+[[pilne-wezwanie|Kiedy Dongranga wzywa Alfonso]], Outis dowiaduje się, że komputer Shrenne jest włączony. Dante ma nadzieję znaleźć ślad korespondencji z Ran. O dyskretne sprawdzenie komputera prosi Meursaulta.
 }}
 
 {{opracowanie

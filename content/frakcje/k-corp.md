@@ -252,7 +252,7 @@ W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejęte
 ## Wezwanie z zarządu
 
 {{opracowanie
-[[pilne-wezwanie|Alfons]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfons chce mu powiedzieć.
+[[pilne-wezwanie|Alfonso]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfonso chce mu powiedzieć. W finale to on przedstawia Dongranga jako samowolnego pracownika i przeprowadza wymazanie pamięci Grzeszników ([[wymazanie-pamieci|Wymazanie pamięci]]).
 }}
 
 ## Kto ratuje badaczy
