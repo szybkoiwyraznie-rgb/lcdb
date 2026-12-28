@@ -1,3 +1,7 @@
+## 2026-12-28 — Audyt po Canto IV: otwarcie Pieśni i domknięcia finału
+
+Systematyczny przegląd scen 4-x przeciw Podróżom uzupełnił dwie luki: głos [[dongbaek|Dongbaek]] w [[docieranie|Docieraniu]] wraca do Yi Sanga w białym kwadracie, a [[vergilius|Vergilius]] przy [[wszyscy-wysiadac|Wszyscy wysiadać]] każe Grzesznikom wysiąść, zanim zegar zdąży się obrócić do końca. Karty [[limbus-company|Limbus Company]], [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] i [[mephistopheles|Mephistophelesa]] dostały sekcje domykające finał: śmierć Dongranga i wymazanie pamięci, otwarty los Sojuszu po śmierci Dongbaek oraz rozmowę na pokładzie autobusu.
+
 ## 2026-12-28 — Audyt po Canto IV: Podróże finału i plan kolejnych etapów
 
 Po finale [[docieranie|Canto IV]] kronika wraca do starszych kart: wpisano Podróże finałowe [[hong-lu|Hong Lua]] (listy Yi Sanga jako prośba o pomoc), [[sinclair|Sinclaira]], [[faust|Faust]], [[vergilius|Vergiliusa]], [[ishmael|Ishmael]] i [[ryoshu|Ryōshū]] — głosy, które w scenach 179–182 mówią w czasie rzeczywistym, a wcześniej kończyły się na pracowni łez — oraz podsekcję Canto IV [[kromer|Kromer]], której głos wraca tylko w paszy Dongranga. Rozpisano też roadmapę dalszego audytu całej kroniki (nowa wiedza w starszych kartach, weryfikacja 313 pytań z pewnościami, poszukiwanie nowych kontekstów literackich) w `docs/plans/2026-12-28-audyt-po-canto-iv.md`.
