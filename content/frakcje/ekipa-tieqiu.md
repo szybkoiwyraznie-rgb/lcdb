@@ -42,3 +42,13 @@ Przy [[va-banque|stole]] przegrywa szef Ekipy. [[sonya|Sonya]] odróżnia przegr
 {{opracowanie
 O tym, gdzie kończy się zabawa, uprzedza [[sublimacja|Wesoły mariachi]]. Wystarczy wejść na [[serdeczne-powitanie|trzeci poziom]] kasyna w [[dystrykt-10|Dystrykcie 10]]. Na dole oceniali taniec Sinclaira, tutaj od progu grożą przybyszom.
 }}
+
+## Nazwa
+
+{{kwerenda
+„Tieqiu” (铁球) znaczy po chińsku „żelazna kula”. {{zrodlo tytul="Tieqiu Crew — Limbus Company Wiki" adres="https://limbuscompany.wiki.gg/wiki/Tieqiu_Crew" data="2026-12-21"}}
+}}
+
+{{model pewnosc=45 pytanie="Czy nazwa znaczy kulę, czy hutę żelaza?"
+W wersji koreańskiej i japońskiej nazwę ekipy czyta się jak „hutę żelaza” (철공회, 鉄工). Kronika nie mówi, czy nazwa bierze się od broni, czy od warsztatu; jej członkowie grożą jedynie, że palce przeciwników potną „na kosteczki” i zrobią z nich kamienie do mahjonga.
+}}

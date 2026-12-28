@@ -225,6 +225,66 @@ Kiedy Faust mówi o obrazie duszy Anomalii, dodaje, jak wąska i chwiejna jest s
 [[propozycja-pracy|Na wieść o plakietce z własnym imieniem milczy]]. Przywykł już do życia wypchanego okazu. Pragnienie, z którym przyszedł do firmy, nazywa mrzonką. Pytany, czemu mimo to wsiadł, wspomina obolałe stopy i ulewę.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] dopowiada do wyjaśnień Dongranga o transie: kto w zamkniętym, cichym miejscu raz po raz słyszy, że jest robakiem, temu w podświadomości zagnieżdża się obraz robaka. Gdy spór Dongranga z Dongbaek wraca, każe obojgu przestać.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] wraca pasza z czasów Koła Dziewięciu: jego „[[lustro-yi-sanga|Lustro]]" miało odbijać każdą możliwość taką, jaka jest, a Young-ji chwalił go za wierne odbicie prawdziwego obrazu. Gdy [[dongbaek|Dongbaek]] umiera przebita Gałęzią, mówi, że jak on śnił o lataniu, tak ona chciała być pąkiem i zapaść się w woń kwiatów.
+}}
+
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W swojej Głębi Jaźni]] zastaje dawny scenariusz sztuki własnego autorstwa i podnosi plik w milczeniu. Kartki rozdano Grzesznikom jako role: Hong Lu czyta brata Young-jiego, a Yi Sang, odgrywając samego siebie ze wspomnień, mówi o czystej kartce jako swojej dawnej odpowiedzi i o pragnieniu rozwiania się świeżą zielenią. Na koniec zauważa, że Young-ji był pełen serdeczności — i że Hong Lu jest do niego podobny.
+}}
+
+{{opracowanie
+W dalszej odsłonie inscenizacji prosi go Young-ji, by zbudował Szyba na nowo, po swojemu — na następny Wieczór Romantechniki. Yi Sang odpowiada krytyką ramy: szron na szybie zamazuje odbicie, więc rama musi być mocniejsza i prostsza.
+}}
+
+{{opracowanie
+Po walce opowiada o Dociekaniu: owej wiosny zrobił małe lusterko i, odsiewając szumy, złapał sygnał, który przywołał Sang Yi — jego leworęczne odbicie ze skrzydłami. przyznaje, że była to jedynie drobna zmiana do techniki brata Young-jiego: chciał, by odbijało każdą możliwość taką, jaka jest.
+}}
+
+{{opracowanie
+W odsłonie dróg T Corp. Yi Sang przyznaje, że był architektem i sam zaprojektował wnętrze fabryki stworzone, by sprawnie nadzorować ludzi: interes szedł wyśmienicie, a jego sowity zarobek trafiał na Koło. Sang Yi z Dociekania zarzuca mu, że uciekając przed grabieżą i wyzyskiem w T Corp., powinien był się domyślić, iż jeśli sam nie chce być wyzyskiwany, ktoś inny musi być wyzyskiwany za niego.
+}}
+
+{{opracowanie
+W kolejnej odsłonie gwar Koła rośnie dwakroć szybciej niż ruch, a Yi Sang patrzy z ukosa i czeka, aż się uspokoi. Zdało mu się wtedy słyszeć nikły dźwięk pęknięcia — i puścił go mimo uszu, choć wiedział, do czego może doprowadzić jedno małe pęknięcie. Myśl, że wystarczy patrzeć z ukosa, aż samo wsiąknie, przychodzi mu dopiero teraz.
+}}
+
+{{opracowanie
+Przy [[spalarka-pojec-w-glebi-jazni|spalarce pojęć]] kryzys Koła sięga granicy: pismo T Corp. każe każdemu prywatnemu zgromadzeniu technicznemu pięciu lub więcej osób mieć zezwolenie, a Agencja Techniki ma technikę bez niego skonfiskować albo zarejestrować. Pamięć Dongranga broni użytecznej techniki leczenia, lecz przyznaje, że źle myślał; potem, już spoza sztuki, mówi Yi Sangowi o nanorobotach K Corp., po których nie trzeba samemu leczyć ani przeżywać bólu w sercu. Yi Sang odpowiada tylko jego imieniem.
+}}
+
+{{opracowanie
+W [[wienace-kolo-dziewieciu|Więdnącym Kole]] prawda wychodzi na jaw za późno: Dongrang przyznaje, że sprzedał Koło, a Dongbaek nigdy się o tym nie dowiedziała — całe życie podejrzewała któregoś z towarzyszy. Po wybuchu wszystko w Yi Sangu staje; Gubo chwyta go za ramię i zabiera spod rąk ludzi Agencji Techniki. Ilu z dziewięciorga przeżyło i zbiegło, Yi Sang nie wie.
+}}
+
+{{opracowanie
+Dalsza droga nie jest już wspomnieniem Yi Sanga: Faust zaznacza, że pracownia łez to odprysk sceny związanej ze łzami. Dongrang patrzy na Osobliwość z wdzięcznością jak na gwiazdy z rodzinnych stron, a Don Quixote protestuje przeciw życiu w niewoli dla dobra wszystkich. Słowa tam nie dotrą — i właśnie dlatego granica pamięci zostaje nazwana wprost.
+}}
+
+{{opracowanie
+W [[kwadratowy-pokoj|kwadratowym pokoju]] N Corp. lata okrywa długie milczenie. Gubo daje Yi Sangowi miejsce do badań Lustra, jedzenie i suplementy; dyrektorka N Corp. tworzy nowe Koło z Yi Sangiem, Gubem i Aseah, lecz Yi Sang odmawia nazwie: grupa, która od korzeni stała się czymś innym, ledwie pożyczyła imię, które przyjdzie oddać. Szczegółów planów N Corp. nie zna i nie dopytywał, ale Hermann pyta go wprost, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości; ma się tego dowiedzieć, a sekret zostanie we troje. Yi Sang mówi, że w końcu pomoże Gubowi osiągnąć pragnienie, lecz prosi Sang Yi, by przynajmniej on nie zniknął i odleciał, nim Gubo zniszczy i jego. Sam nie ma skrzydeł; zrobi potulnie, co każą, i go nie tkną. Potem Sang Yi przez jakiś czas się nie zjawiał.
+}}
+
+{{opracowanie
+Gdy Sang Yi wraca, radzi Yi Sangowi, by nie połykał niebieskich suplementów od Guba, lecz odkładał po jednej tabletce; po odstawieniu pokój okazuje się otwarty, a Yi Sang w korytarzu N Corp. widzi, do czego używa się jego Lustra. Mimo zmęczenia i chęci, by uwierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
+}}
+
+{{opracowanie
+Po wyjściu żegna też [[gubo|Guba]], który zostaje mu jako ostatni przyjaciel, i zostaje zupełnie sam. W głębi przechodzi na [[dongrang|Dongranga]]: w pracowni K Corp. przyznaje, że patrzył tylko z ukosa, nie widząc, jak wszyscy się rozpadali, i przeprasza go za to ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
+}}
+
+{{opracowanie
+W dalszej głębi wciąż tkwi wewnątrz białego kwadratu i mówi, że wszelkie stworzenie stało się dla niego ledwie punktami. [[hong-lu|Hong Lu]] dopowiada, że jego listy mogły prosić o pomoc wszystkich, z którymi złączył go los. Głos [[dongbaek|Dongbaek]] (???) mówi mu, że Lustro pokazuje możliwości, które nosi w sobie od początku, a Sang Yi — że skrzydła odbite w lustrze wyrastają z niego samego. Yi Sang nazywa prawdziwe imię Lustra Docieranie, bo sprawia, że serce dociera do serca, i przyznaje, że jeszcze raz chciał latać. Gdy [[rozkwitle-e-g-o-rzadca|Dongrang]] wraca do tamtej wiosny i gwiazd w ich oczach, Yi Sang występuje przeciw niemu sam ([[docieranie|Docieranie]]).
+}}
+
+{{opracowanie
+Po śmierci Dongranga i wymazaniu pamięci Grzeszników o Płaczącym Czymś Yi Sang na pokładzie Mephistophelesa zapowiada, że odtąd spojrzy w twarz temu, co mu pozostało — błędom Koła Dziewięciu i brzemieniu, które przypadło jemu — i pójdzie, dokąd zamierza, zamiast patrzeć z ukosa i wsiąkać. Prosi Dantego o pomoc ([[wymazanie-pamieci|wymazanie pamięci]]). W słowie na koniec wita się ze sobą w lustrze, nazywa nowych towarzyszy przyjaciółmi i życzy im spokoju przez całe życie ([[slowo-na-koniec-yi-sanga|słowo na koniec Yi Sanga]]).
+}}
+
 ## Relacje
 
 {{opracowanie

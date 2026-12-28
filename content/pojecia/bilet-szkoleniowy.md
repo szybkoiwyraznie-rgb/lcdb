@@ -25,7 +25,7 @@ Rzecz działa „na modłę świata, z którego daną Tożsamość wydobyto” �
 }}
 
 {{opracowanie
-Granicą jest poziom 30 widoczny w PDA, i to nie granica techniczna: „Ta wartość wiąże się podobno ze [[zlote-galezie|Złotymi Gałęziami]], które zbieramy. Do tego usłyszałem, że dalszego wzmacniania Tożsamości bym nie wytrzymał”. Dante natychmiast zamienia to na nadzieję: „Czyli z czasem będzie można je wzmocnić bardziej niż teraz?”. Odpowiedzi nie ma — jest tylko sufit, który przesuwa się razem z łupem ([[mephistopheles|Mephistopheles]]).
+Granicą jest sufit wzmacniania widoczny w PDA, i to nie granica techniczna: „Ta wartość wiąże się podobno ze [[zlote-galezie|Złotymi Gałęziami]], które zbieramy. Do tego usłyszałem, że dalszego wzmacniania Tożsamości bym nie wytrzymał”. Dante natychmiast zamienia to na nadzieję: „Czyli z czasem będzie można je wzmocnić bardziej niż teraz?”. Odpowiedzi nie ma — jest tylko sufit, który przesuwa się razem z łupem ([[mephistopheles|Mephistopheles]]).
 }}
 
 ## W notatkach Dantego

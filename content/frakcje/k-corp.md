@@ -90,6 +90,50 @@ Z drugiej strony to dzięki tym ampułkom HP moja roztopiona dolna połowa ciał
 ### Zapiski #2 - 984.4.23
 
 - Sądząc z tego, co mówił Samjo, poznany przy sprawie Baru u Eunbong, K Corp. rozwija chyba też technologie spożywcze oparte na Osobliwości.
+
+### Zapiski #3 - 984.5.22
+
+- Dziwiło mnie, że po całym Gnieździe rozmieszczono drony, które same filmują ludzi umierających albo cierpiących, ale miało to swój powód.
+
+- Pomagając K Corp. przy jego zleceniu, dowiedziałem się więcej o Gnieździe… i nie wiem, czy powinienem to zapisywać.
+
+### Zapiski #4 - 984.5.23
+
+- To, co poniżej, to raczej informacje, których nie powinienem zapisywać… ale i tak chcę je jakoś utrwalić, więc zapisuję.
+
+- …Bo może i moja pamięć wyparuje, tylko trochę później.
+
+- Mówiono nam, że ampułki lecznicze działają tak, że niewiarygodnie małe nanoroboty w jakiś sposób wspomagają leczenie, a są tak drobne, że zebrane razem wyglądają jak zielony płyn.
+
+Tymczasem to wcale nie żadne roboty, tylko po prostu płyn, dokładnie taki, na jaki wygląda.
+
+- Pociski HP i ampułki regeneracyjne K Corp. to w gruncie rzeczy nie lek w rodzaju maści, jak zwykle sobie wyobrażamy: przywracają człowieka, któremu je podano, do stanu, który on pamięta… to znaczy do stanu, w którym uważa, że nic go nie boli.
+
+- Założycielka K Corp., Stephanette, dotarła aż do miejsca zwanego Zaperyferiami i przywiozła stamtąd istotę zwaną “Płaczącym Czymś”, z której wyciska się płyn do ampułek leczniczych.
+
+- Z tego, co zobaczyłem dzięki rezonansowi ze Złotą Gałęzią, ta istota, “Płaczące Coś”, też była kiedyś chyba człowiekiem.
+
+- Miała chyba życzenie, żeby nikt już nie cierpiał, i to życzenie spełniło się, w takiej czy innej formie. Dlatego teoretycznie da się wyleczyć i zregenerować każdą część ciała, byle został mózg.
+
+- “Płaczące Coś”, jak sama nazwa wskazuje, płacze, kiedy czuje smutek, a z rozcieńczonych czy przetworzonych łez powstają ampułki, Osobliwość K Corp.
+
+- Na początku założycielka doprowadzała je do łez, opowiadając mu smutne albo wzruszające historie, ale po jej śmierci, żeby zwiększyć produkcję, zaczęto pokazywać mu sceny przemocy, które szybciej i mocniej wyciskają łzy.
+
+- Drony filmowały umierających ludzi właśnie po to, żeby “Płaczące Coś” oglądało okrutne, drastyczne sceny.
+
+- Oglądanie tego samego drugi raz chyba słabo działa, więc trzeba mu ciągle pokazywać nowe okrucieństwa, i podobno sprowadza się nawet takie nagrania z innych Gniazd. Żeby nie zależeć od innych Gniazd i zwiększyć produkcję u siebie, planowano stale dostarczać nagrania za pomocą technologii szyb podobnej do technologii luster, ale nasza z Grzesznikami interwencja chyba to udaremniła.
+
+- “Płaczące Coś” to w gruncie rzeczy żywa istota, więc może chyba mieć potomstwo. Sądząc po tym, że niejaki Alfonso nazwał to, co widzieliśmy, jego dzieckiem…
+
+- Nie wiem, jak to się odbywa, ale zgaduję, że zwiększają produkcję dzięki potomstwu “Płaczącego Czegoś”.
+
+### Zapiski #5 - 984.5.25
+
+- Taka drobna ciekawostka: zastanawiam się, co by się stało, gdyby ktoś z protezami dostał ampułkę K Corp.
+
+- Chyba poznaliśmy proces produkcji i pochodzenie Osobliwości, ale wszystkim wymazano pamięć i w tym autobusie nikt poza mną tego nie pamięta. Nawet ja, choć słabo znam realia Miasta, czuję, że to ważna informacja, więc na razie siedzę cicho, jakby i mnie wymazano pamięć.
+
+- Notatek i tak nigdy nie pokazywałem Grzesznikom… ale z tymi muszę być jeszcze ostrożniejszy.
 :::
 }}
 
@@ -98,7 +142,7 @@ Zapiski z 984.4.22 i 984.4.23 to pierwsze miejsce, w którym Dante nazywa Osobli
 }}
 
 {{opracowanie
-Zapiski urywają się w miejscu, w którym Dante sam się waha: notuje, że „dziwiło” go rozmieszczenie po całym Gnieździe dronów filmujących cierpiących, i że „miało to swój powód” — ale nie pisze, jaki. To wahanie jest ważniejsze niż treść: notatki z tych dni mówią o Skrzydle więcej, niż Dante był gotów zapisać, i dalszy ciąg zostaje na razie poza kartą ([[dante|Dante]]; [[miasto-i-gniazda|Miasto i Gniazda]]).
+Dalsze zapiski odsłaniają źródło tej zdolności: założycielka K Corp., Stephanette, dotarła do Zaperyferii, skąd przywiozła istotę zwaną Płaczącym Czymś, z której wyciska się płyn do ampułek leczniczych. Płaczące Coś było kiedyś chyba człowiekiem, miało życzenie, by nikt już nie cierpiał, i płacze, kiedy czuje smutek; z rozcieńczonych łez powstają ampułki, a po śmierci Stephanette, by zwiększyć produkcję, zaczęto pokazywać mu sceny przemocy. Drony filmowały więc umierających ludzi właśnie po to, żeby Płaczące Coś oglądało okrucieństwa, a firma planowała stale dostarczać nowe nagrania, także przez potomstwo Płaczącym Czegoś. Dante zapisuje przy tym, że wszystkim wymazano pamięć i w autobusie nikt poza nim tego nie pamięta, więc na razie siedzi cicho, jakby i jego wymazano.
 }}
 
 ## Przed smażalnią
@@ -129,6 +173,10 @@ Według [[pierwszy-znalazca|Vergiliusa]] K Corp. wcześnie zrozumiała znaczenie
 
 {{opracowanie
 Tak mówi o swoich przeciwnikach [[lobotomy-e-g-o-chlupot-ishmael|Ishmael z Sojuszu Wyzwolenia Techniki]]. W [[chce-zyc|laboratorium]] pracownik ekscyzji drugiej klasy sam powtarza rozkaz przeciw Sojuszowi. Chwilę później pod groźbą ampułki musi zwrócić się przeciw Grzesznikom.
+}}
+
+{{opracowanie
+Lustrzany [[pracownik-ekscyzji-3-klasy-k-corp-hong-lu|Pracownik ekscyzji 3. klasy K Corp.]] to [[hong-lu|Hong Lu]], który poza akcją śpi w szklanej kapsule w letargu, budzi się do wycina intruzów i opowiada nadzorcy, że babcia kazała mu uczyć się świata po różnych zakątkach Miasta — być może po znajomości.
 }}
 
 ## Koszt interwencji

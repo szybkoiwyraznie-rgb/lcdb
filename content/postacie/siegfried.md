@@ -67,3 +67,13 @@ Tym razem go nie ma. [[strona-czterdziesta-druga|Don Quixote]] czekała na niego
 {{opracowanie
 Don Quixote zna jego autobiografię, Bohater winien śmiać się do końca, tak dobrze, że potrafi wskazać [[strona-czterdziesta-druga|miejsce obietnicy pomocy słabym]] co do wiersza.
 }}
+
+## Imię
+
+{{kwerenda
+Siegfried to bohater *Pieśni o Nibelungach* (ok. 1200): smokobójca, którego krew smoka czyni niemal nietykalnym, a jeden nieosłonięty punkt zostawia wrażliwym. Do tego wizerunku Ryszard Wagner dodał własną wersję w cyklu *Pierścień Nibelunga*. {{zrodlo tytul="Nibelungenlied — Wikipedia" adres="https://en.wikipedia.org/wiki/Nibelungenlied" data="2026-12-21"}}
+}}
+
+{{model pewnosc=60 pytanie="Czy Fikser Siegfried przywołuje mitycznego bohatera?"
+Fikser nazywa siebie bohaterem, mierzy czyny co do pół sekundy i uchodzi za gwiazdę, której [[don-quixote|Don Quixote]] zbiera figurki — narrator widzi w nim postać z opowieści dla dzieci. Mityczny Siegfried jest bohaterem legendy, którego wieść niesie przed nim. U obu sława wyprzedza czyn; tu jednak czyn mierzy się stoperem, a oczekiwany bohater wcale się nie pojawia ([[strona-czterdziesta-druga|Strona czterdziesta druga]]).
+}}

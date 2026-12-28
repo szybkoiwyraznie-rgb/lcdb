@@ -119,6 +119,10 @@ Gdy Inkwizytorzy powtarzają, że chcą być narzędziem w jej ręku, [[sinclair
 }}
 
 {{opracowanie
+Układ z młodym Sinclairem zaczyna się od nazwania tego, czego sam nie umie wypowiedzieć. Kromer mówi wprost: „ten zabieg z protezą… tak naprawdę ci się nie podoba, co?”, a potem dokłada drugie zdanie: „Ale jak powiesz rodzicom prawdę, zrobi im się przykro”. Proponuje pomoc — „Może ci pomogę? Żebyś mógł żyć wolny i nie musiał brać tego świństwa” — i stawia warunek: „Tak jak ja spełnie twoją prośbę, tak ty będziesz musiał spełnić moją”. Nie mówi, czego chce w zamian, a Sinclair, mając dwanaście–trzynaście lat, zgadza się, nie pytając ([[klasa|Klasa]]).
+}}
+
+{{opracowanie
 Dzieciństwo Kromer wreszcie ma scenę. To ona prowadzi Sinclaira przez piwnicę — „Długo czołgaliśmy się szybem, aż poczuliśmy ciemny, gryzący zapach, a gdzieś obok rozległy się odgłosy, jakby biegały szczury” — i to ona pierwsza wyczuwa, że coś jest przed nimi: „Też to czujesz? Tam przed nami coś jest…!”. Sinclair chce zawrócić, ona nie. Kiedy on się cofa, ona zostaje i patrzy „upojona, jak ktoś, kto w zachwicie stanął przed czymś wielkim, czymś na całe życie” ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
 }}
 
@@ -142,4 +146,14 @@ Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła 
 
 {{opracowanie
 **[[sinclair|Sinclair]].** W [[szyb-wentylacyjny|szkole]] każe mu zawsze nosić obie monety przy sobie. W [[wigilia|Wigilię]] zabiera pierwszą i zapowiada, że go zawoła. Gdy w Calw rzeczywiście woła go przez [[swieta-noc|głośnik]], Sinclair od razu wie, gdzie jej szukać. Dopiero [[przybycie-demiana|Demian]] mówi Dantemu, że próbowała odtworzyć okoliczności utraty pierwszej monety.
+}}
+
+## Imię
+
+{{kwerenda
+Franz Kromer to starszy chłopiec z *Demiana* Hermanna Hessego (1919): dręczyciel Emila Sinclaira, narratora powieści, którego psychiczne znęcanie się popycha chłopca ku Maxowi Demianowi — koledze i mentorowi. {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-12-21"}}
+}}
+
+{{model pewnosc=80 pytanie="Czy Kromer z Calw przywołuje Franza Kromera z [[demian|Demiana]]?"
+U Hessego dręczyciel Sinclaira wzywa chłopca gwizdem, a Demian jest przewodnikiem, który go uwalnia. Tu Kromer poznała Sinclaira w szkole, woła go przez głośnik i gwizdem budzi jego strach, a Demian naprawdę staje się jego przewodnikiem po dwóch światach. Zbieżność imion, szkoły i gwizdu jest mocna; opowieść nie mówi jednak, ile jest w niej zamierzonej gry, a ile wspólnego słownika powieści o chłopcu między dwoma światami.
 }}

@@ -42,6 +42,10 @@ Pobiera podatki w [[dystrykt-25|Dystrykcie 25]]. W [[lodowy-zamek|lodowym zamku]
 ### Canto II
 
 {{opracowanie
+Jej głos słychać jeszcze raz w [[lodowy-zamek|lodowym zamku]] — dobiega z lodu, obok głosu [[mieszkaniec-dystryktu-25|Mieszkańca Dystryktu 25]]. Liczy podatek do wyplucia: „Tak więc podatku zostaje do wyplucia czterysta tysięcy ahn”.
+}}
+
+{{opracowanie
 [[rodion|Rodion]] zastanawia się, co by było, gdyby staruszka w ostatniej chwili zmieniła zdanie. [[sonya|Sonya]] przypomina jej, że zabrała ze sobą siekierę. W [[wyznanie-rodion|wyznaniu]] wracają też słowa samej poborczyni. Kpi z ambicji Rodion, by zostać zbawcą.
 }}
 

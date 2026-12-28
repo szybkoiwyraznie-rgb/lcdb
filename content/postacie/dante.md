@@ -381,6 +381,14 @@ Już w holu Dongrang wybrał go na powiernika, bo nie rozumie jego odpowiedzi. [
 [[propozycja-pracy|Wspomina warunek przyjęcia pracy]]. Gdy usłyszał o Aspekcie, pokiwał głową jak urzeczony. Teraz ma wrażenie, że z góry znali jego odpowiedź. U Yi Sanga najtrudniej mu rozpoznać ból. Nie ostrzega go żaden krzyk.
 }}
 
+{{opracowanie
+Po śmierci [[dongrang|Dongranga]] firma przeprowadza wymazanie pamięci Grzeszników o Płaczącym Czymś, lecz na Dantem z nieznanego powodu procedura nie działa. Dante zastanawia się, czy cofając zegarem rany, mógłby przywrócić też wymazane wspomnienia, lecz na razie postanawia milczeć, bo wspomnienia, które za wszelką cenę chciano wymazać, muszą być cenne. [[yi-sang|Yi Sang]] prosi go o pomoc w spojrzeniu w twarz temu, co pozostało, a Dante zgadza się ([[wymazanie-pamieci|wymazanie pamięci]]).
+}}
+
+{{opracowanie
+Przy kolacji w Gnieździe K Corp. [[demian-uczen|Demian]] zagaduje Dantego o Lustrze zbudowanym dla zabawy, o gwieździe zawieszonej wysoko i o obietnicy narysowania kiedyś baranka; Dante nie potrafi odpowiedzieć i zapomina nawet, co chciał mu powiedzieć ([[gdzies-w-gniezdzie-k-corp|gdzieś w Gnieździe K Corp.]]).
+}}
+
 ## Relacje
 
 {{opracowanie

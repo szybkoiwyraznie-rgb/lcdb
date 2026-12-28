@@ -266,6 +266,14 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[pierwsza-klasa|Nazwa sali projekcyjnej]] nic jej nie mówi o tym, co się tam robi.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] pyta, co to w ogóle jest, a gdy [[samjo|Samjo]] skacze do kadzi, woła za nim z niedowierzaniem.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] komentuje okrucieństwo ludzi N Corp., których paszę odtwarza Dongrang. Gdy walka się kończy, pyta, czy umierającą Dongbaek można tak zostawić.
+}}
+
 ## Relacje
 
 {{opracowanie

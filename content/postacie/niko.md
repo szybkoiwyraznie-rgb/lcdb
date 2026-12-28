@@ -22,7 +22,7 @@ Szef [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Z równą swobodą żar
 ### Canto IV
 
 {{opracowanie
-[[odzyskanie|Przychodzi z Shrenne]] na pomoc wyczerpanym Grzesznikom. W drodze do filii wdaje się w rozmowę o kasynach. W środku [[glos-ze-zlomu|rozpoznaje niebezpieczeństwo]], gdy Gregor podchodzi do głośnika.
+[[odzyskanie|Przychodzi z Shrenne]] na pomoc wyczerpanym Grzesznikom. [[gwar-w-drodze|W drodze do filii wdaje się w rozmowę o kasynach]]. W środku [[glos-ze-zlomu|rozpoznaje niebezpieczeństwo]], gdy Gregor podchodzi do głośnika.
 }}
 
 {{opracowanie

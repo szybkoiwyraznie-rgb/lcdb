@@ -76,3 +76,7 @@ Trzecia warstwa jest horrorem i Dante zapisuje ją dopiero po rozmowie z Grzeszn
 {{opracowanie
 [[wiek-bez-techniki|Marile]] mówi, że nikt z Sojuszu nie jeździ Warpem. Nie zdradza, czego dowiedział się o podróży. W innym świecie [[agent-porzadkowy-3-poziomu-w-corp-don-quixote|Don Quixote]] jeszcze przed przyjazdem pociągu marzy o niezwykłych wygodach pierwszej klasy. Na widok wnętrza wagonu osuwa się na ziemię.
 }}
+
+{{opracowanie
+[[agent-porzadkowy-2-poziomu-w-corp-meursault|Meursault]] w roli agenta porządkowego 2. poziomu punktualność nazywa podstawowym wymogiem firmy, a zwłoki zbiera bez przywiązania. Kolega z zespołu obgaduje go za plecami; gdy rzuca mu to wprost, Meursault wraca do pracy w milczeniu, a lodowate spojrzenie do niego nie dociera.
+}}

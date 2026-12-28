@@ -156,3 +156,9 @@ Sąd nie sądzi, tylko uspokaja: „To posiedzenie nie ma na celu pociągnięcia
 {{opracowanie
 Dla porównania: weterani z Filii D-02 mówią, że „nic się nie skończyło”, a dyrektor z odznaką twierdzi, że wciąż stoją „w samym jej środku”. Oficjalna wersja G Corp. i pamięć jej żołnierzy to dwie różne wojny — jedna wygrana i rozliczona, druga trwająca do dziś ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]; [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]]).
 }}
+
+## Zastępca kierownika pierwszej klasy
+
+{{opracowanie
+W lustrzanym odbiciu [[zastepca-kierownika-pierwszej-klasy-g-corp-gregor|Gregor]] melduje się jako zastępca kierownika pierwszej klasy G Corp.: dumny z ręki po modyfikacji ciała, woli rzucić się w sam środek bitwy niż bezsilnie przyglądać się wojnie, choć do cywilnego życia już nie wróci.
+}}

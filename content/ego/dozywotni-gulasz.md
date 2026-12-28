@@ -2,7 +2,7 @@
 typ: ego
 slug: dozywotni-gulasz
 tytul: Dożywotni Gulasz
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Bazylizupa]
 grzesznik: don-quixote
 kolejnosc: 15

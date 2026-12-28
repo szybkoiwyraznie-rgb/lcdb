@@ -992,6 +992,7 @@ test('Wyłączny Sprzęt bez separatora EGOs zachowuje Erozję i jedną nazwę I
   const { rozbierzEgo } = await import('../src/lcdb/registry.js');
   const tekst = '### Płomień Czwartej Zapałki\r\nSeason 1: Orientation\r\n\r\n*Wyłączny Sprzęt E.G.O Yi Sanga*\r\n- **Erozja E.G.O:** Wszystko… obróci się w popiół.\r\n#### Erozja: Płomień Czwartej Zapałki\r\n#### Pasywka: Iskra\r\n#### Pasywka: Iskra (wersja rozszerzona)';
   assert.equal(rozpoznajRodzajSekcji(tekst), 'ego');
+  assert.equal(rozpoznajRodzajSekcji('### Lustrzany Dotyk\nTETH · Zabłąkane Serce · Season 8: Punctum\n\n*E.G.O: Rodion*\n- **Aktywacja E.G.O:** Słowa.'), 'ego', 'podpis „E.G.O: Grzesznik” też jest sygnaturą E.G.O');
   assert.notEqual(rozpoznajRodzajSekcji('### Płomień Czwartej Zapałki\nSeason 1: Orientation'), 'ego');
   const [karta] = rozbierzEgo(tekst);
   assert.equal(karta.grzesznik, 'Yi Sanga');

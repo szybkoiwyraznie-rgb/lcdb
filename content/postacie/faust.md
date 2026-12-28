@@ -313,6 +313,14 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 [[propozycja-pracy|Potwierdza brzmienie obietnicy]]. Gdy Ryōshū próbuje powiedzieć więcej, Faust przypomina zakaz ujawniania szczegółów umowy. Na zarzut, że stawia się ponad innymi, odpowiada po chwili poleceniem dalszego marszu.
 }}
 
+{{opracowanie
+W [[dociekanie|Dociekaniu]] Faust wychodzi spoza roli wprost: Limbus Company używa lustra specjalnie ulepszonego, a to, czego dokonali Yi Sang i Young-ji, nazywa odkryciem, nie wynalazkiem. W [[zaperyferia|Zaperyferii]] dopowiada, skąd w Głębi wzięły się domieszki — Osobliwość K Corp. i łzy „Płaczącego Czegoś” — lecz rozpuszczone w rezonansie wspomnienia określa już ostrożnie: „to chyba”. W [[coraz-gwarniejsze-kolo-dziewieciu|Coraz gwarniejszym Kole]] pyta też wprost, czy nie wiadomo, od którego Skrzydła Young-ji dostał zaproszenie.
+}}
+
+{{opracowanie
+W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Faust mówi o dziecku podobnym do morza, za którym pójdzie w głąb, a po walce przypomina, że drużyna stapia się ze wspomnieniami i ślady przeszłości na nią wpływają. W [[pracownia-doswiadczalna-k-corp|pracowni łez]] sama stawia granicę: to nie wspomnienie Yi Sanga, tylko odprysk sceny związanej ze łzami, więc słowa Don Quixote do zarządu nie dotrą.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -117,3 +117,9 @@ Dwie rzeczy zostają z tego zapisku jako wiedza, nie domysł. Pierwsza: „Każd
 {{opracowanie
 [[wiek-bez-techniki|Samjo przyznaje się do rozmowy w B Corp.]] Uważa się za przeciętniaka. Tacy jak on próbują szczęścia we wszystkich Skrzydłach.
 }}
+
+## Zezwolenia T Corp.
+
+{{opracowanie
+[[t-corp|T Corp.]] pokazuje władzę Skrzydła od strony urzędu: bez jej zezwolenia prywatne zgromadzenie techniczne jest nielegalne, a Agencja Techniki ma technikę skonfiskować albo zarejestrować. [[yi-sang|Yi Sang]] i [[ishmael|Ishmael]] pracowali tam przed Kołem; wyższe podatki dla przybyszów z S Corp. i poborcy znający przeszłość człowieka robią z zezwolenia narzędzie przymusu, nie tylko pieczątkę ([[zaperyferia|Zaperyferia]]; [[wienace-kolo-dziewieciu|Więdnące Koło]]).
+}}

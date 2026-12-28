@@ -84,6 +84,42 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 [[propozycja-pracy|Ryōshū widziała imię Yi Sanga na pustym biurku]]. Dante podejrzewa, że dyrektor szykował przyjacielowi posadę. Sam Dongrang nie składa przy nich takiej oferty.
 }}
 
+{{opracowanie
+[[sala-projekcyjna|W sali projekcyjnej]] wyjaśnia, czym są łzy: przywracają pierwotny kształt, a ampułki działają dopiero po oczyszczeniu i rozcieńczeniu wyobrażeniami. Gdy Samjo skacze do kadzi, mówi tylko, że sekretarz nic nie wiedział o łzach w stanie nierozcieńczonym i że ciała nie wyłowimy.
+}}
+
+{{opracowanie
+[[pak|W Pąku]] odtwarza paszę audiowizualną z Gniazda i przyznaje, że ucieczka Anomalii była jego eksperymentem: rekordowe łzy zawdzięcza także ludziom N Corp. Po walce zdradza, że w N Corp. powstało nowe Koło Dziewięciu, a Gubo zabije ich po kolei i wypcha. Przebija [[dongbaek|Dongbaek]] [[zlote-galezie|Złotą Gałęzią]] i nazywa to swoim ostatnim aktem miłosierdzia.
+}}
+
+{{opracowanie
+[[kolo-dziewieciu-we-wspomnieniach|W Głębi Jaźni Yi Sanga]] czeka już na drużynę i wyjaśnia przebicie Dongbaek: w takim stanie umierałaby w męczarniach, rozsypując się jak przekwitłe kwiecie, a Yi Sang to wiedział. W samej inscenizacji jego postać pamięci leczy ranne zwierzęta z ulicy i wspomina Płowego, porzucone przez matkę cielę.
+}}
+
+{{opracowanie
+W kolejnej odsłonie inscenizacji chwali Szyba Young-jiego spoza roli jako technikę o nieograniczonych zastosowaniach.
+}}
+
+{{opracowanie
+Spoza sztuki pokazuje Yi Sangowi rój nanorobotów produkcji K Corp., który przypadkiem znalazł w Zaułkach: wstrzyknięty regeneruje zmiażdżone ciało natychmiast, a od pewnego momentu w ogóle przestaje się czuć ból. Mówi, że można było spokojnie dać się zranić i nie męczyć się samemu leczeniem — „Ale byłem głupi, prawda?”
+}}
+
+{{opracowanie
+W kolejnej odsłonie inscenizacji wychodzi na jaw, że to [[dongrang|Dongrang]] sprzedał Koło ludziom z Agencji Techniki T Corp. Yi Sang zaznacza, że [[dongbaek|Dongbaek]] nigdy się o tym nie dowiedziała i całe życie podejrzewała któregoś z nich; spoza sztuki tłumaczy mechanizm strachu — kolejne wizyty trzymają człowieka w garści wraz z kształtem jego słabości i pragnień, więc trudno wybrać inaczej.
+}}
+
+{{opracowanie
+W odprysku sceny łez w pracowni K Corp. mówi, że ta jedna Osobliwość uratowała życie niezliczonym ludziom, jakby spełniła za niego dawne marzenie. Gdyby on był w kadzi, oddałby wszystko z wdzięcznością do ostatka, a patrzeć na nią trzeba z wdzięcznością i szacunkiem jak na gwiazdy w rodzinnych stronach.
+}}
+
+{{opracowanie
+W dalszej inscenizacji przechodzi przez wspomnienia Koła aż do pracowni K Corp. Przed Alfonso objaśnia swoją technikę i przyznaje, że wierzył w świat, w którym wolno coś uratować bez zapłaty; tego dnia w spalarce spłonęła nie tylko jego technika, lecz i ogródek, który pielęgnował w sercu. Wspomina Płowego, pyta, czy spokojnie skubie trawę, i przyznaje, że plakietki „Najlepszego” to puste skorupy. Jako [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, który wszystkiemu przeczy]] mówi, że na zdjęciu jest uczciwie sobą, a patrząc w niebo, widzi tylko ogromny cień ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia doświadczalna gdzieś w K Corp.]]).
+}}
+
+{{opracowanie
+W pracowni mówi potem, że skorupy wypełni ziarnem własnej techniki, a pod podpisem [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]] każe przestać czuć, bo płakać za zbolałe serca — to jego zadanie. Jego szkło, przyssane do szkła Koła, wywindowało Osobliwość K Corp. jeszcze wyżej; Young-ji odszedł, Dongbaek wróciła do kwiatów, a jemu zostało tylko to, co wyrosło jak mutacja na szkle brata. Gdy Yi Sang wspomina tamtą wiosnę i gwiazdy w ich oczach, przyznaje, że zawsze chciał się wyrwać z cienia Koła Dziewięciu, lecz na końcu tym, co go przygarnia, jest właśnie ten cień ([[docieranie|Docieranie]]). Po walce wszystkie umowy wygasają wraz z jego śmiercią, a Alfonso przedstawia go światu jako samowolnego, psychicznie chorego pracownika ([[wymazanie-pamieci|wymazanie pamięci]]).
+}}
+
 ## Relacje
 
 {{opracowanie

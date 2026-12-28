@@ -3,7 +3,7 @@ typ: ego
 tagi_karty: [Obolały Miś]
 slug: gwozdz-klatwy
 tytul: Gwóźdź Klątwy
-typ_ego: He
+typ_ego: TETH
 grzesznik: faust
 kolejnosc: 14
 przypisanie: Standard

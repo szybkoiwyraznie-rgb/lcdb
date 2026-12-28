@@ -2,7 +2,7 @@
 typ: ego
 slug: zal
 tytul: Żal
-typ_ego: Teth
+typ_ego: TETH
 tagi_karty: [Porzucony Morderca]
 grzesznik: meursault
 kolejnosc: 17

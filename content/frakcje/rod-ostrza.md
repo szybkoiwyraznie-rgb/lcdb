@@ -54,6 +54,10 @@ W świecie [[wicedowodca-klanu-kurokumo-gregor|wicedowódcy Gregora]] podwładny
 [[zabojca-rodu-ostrza-outis|Outis]] miała mistrza, choć nie wiadomo, czy należał do Rodu. To od niego uczyła się sztuki, którą później obróciła przeciw niemu. Wśród szermierzy bez wspólnej szkoły więcej niż pochodzenie łączy potrzeba przetrwania.
 }}
 
+{{opracowanie
+W lustrzanym odbiciu [[zabojca-rodu-ostrza-sinclair|Sinclair]] staje jako Zabójca Rodu Ostrza: waha się, czy wolno tak łatwo odcinać życie, a jednak przy cięciu czuje mimowolne uniesienie. Boi się, że jest obłąkanym mordercą, i zastanawia się, która strona jest prawdziwym nim.
+}}
+
 ## Na południe
 
 {{opracowanie

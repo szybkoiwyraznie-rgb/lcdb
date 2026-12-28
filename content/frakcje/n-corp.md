@@ -90,6 +90,10 @@ Lustro pokazuje też drugą rekrutkę: [[sredni-mlot-n-corp-rodion|Średni Młot
 }}
 
 {{opracowanie
+Najwyższy stopniem jest [[wielki-mlot-n-corp-meursault|Wielki Młot N Corp.]] — [[meursault|Meursault]] jako Fanatyk N Corp., który służy Dzierżącej młotem i gwoździem, a po zdjęciu maski drży z wyczerpania wiary, zanim rurki wessą płyn i wróci do wyznania czystości.
+}}
+
+{{opracowanie
 Lustrzana [[sredni-mlot-n-corp-rodion|Rodion]] przypisuje awans własnej pobożności. Gdy mówi o [[dzierzaca|Dzierżącej]], ma na myśli Faust. W [[calw|Calw]] załoga spotyka inną kobietę noszącą ten tytuł.
 }}
 
@@ -307,4 +311,18 @@ Jeszcze 984.4.24 Dante nie zna głównego zajęcia firmy. Podejrzewa, że niekt�
 
 {{opracowanie
 [[dzierzaca-faust|Faust wśród Fanatyków]] głosi oczyszczenie, ale mówi też, że firma nie zawsze ma rację. Na mapie zaznacza Calw. Wierzy, że Sinclair stanie u jej boku.
+}}
+
+## Nowe Koło Dziewięciu
+
+{{opracowanie
+[[pak|Po walce w Pąku]] [[dongrang|Dongrang]] zdradza, że w N Corp. powstało nowe Koło Dziewięciu zbierające dawne techniki i ludzi — choć może raczej chce wymazać tamte czasy. [[gubo|Gubo]], dawny przyjaciel z poprzedniego Koła, ma ich po kolei zabić i wypchać.
+}}
+
+{{opracowanie
+W inscenizacji pamięci Yi Sanga to N Corp. daje mu kwadratowy pokój: Gubo zapewnia miejsce do badań Lustra, jedzenie i suplementy, a dyrektorka N Corp. tworzy nowe Koło z Yi Sangiem, Gubem i Aseah. Yi Sang odmawia nazwie, bo grupa od korzeni stała się czymś innym; Hermann pyta go zamiast tego, jak zniszczyć świat w lustrze i w szybie, wszystkie światy możliwości. Sekret ma zostać we troje. Gubo czeka na jasną wolę Yi Sanga, by mógł spokojnie wstąpić do silniejszego, wspieranego przez Hermann odrodzonego Koła ([[kwadratowy-pokoj|kwadratowy pokój]]).
+}}
+
+{{opracowanie
+Za kwadratowym pokojem ciągnie się długi, wąski korytarz N Corp. Po odstawieniu suplementów na radę Sang Yi Yi Sang widzi wyraźnie, że pokój stał otworem; w korytarzu dostrzega, do czego używa się jego Lustra, lecz opowieść nie nazywa tego zastosowania. Mimo zmęczenia i chęci, by uwierzyć w nieporozumienie z Gubem, wychodzi poza biały kwadrat i idzie dalej ([[korytarz-gdzies-w-n-corp|korytarz gdzieś w N Corp.]]).
 }}

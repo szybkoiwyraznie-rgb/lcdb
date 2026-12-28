@@ -178,6 +178,10 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 [[wiek-bez-techniki|Przeciwstawia pewności Marile’a przykład starszych ze swojej rodziny]]. Przypisuje im większą wiedzę niż sobie, a przecież chętnie korzystali z tego, czego wyrzekł się Sojusz.
 }}
 
+{{opracowanie
+W inscenizacji Głębi Jaźni gra brata Young-jiego: w [[dociekanie|Dociekaniu]] odrzuca pieniądze Yi Sanga na czynsz i mówi o romantyzmie ukrytym w każdej technice; w [[wienace-kolo-dziewieciu|Więdnącym Kole]] rozważa oddanie szkła, choć wie, że to koniec Koła. Pomiędzy rolami pyta, czy serce Płaczącego Czegoś też rozpuściło się w rezonansie, a w [[kwadratowy-pokoj|kwadratowym pokoju]] dopytuje, co Gubo chciał zrobić z pomocą Lustra.
+}}
+
 ## Relacje
 
 {{opracowanie

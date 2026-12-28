@@ -76,6 +76,10 @@ Na [[klient-i-galaz|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmuja
 Gdy dronów już nie widać, Grzesznicy mierzą się z samym Bykiem. [[koniec-petli|Faust ogłasza, że Anomalia została poskromiona]]. Dante nie podaje, ilu towarzyszy musiał wskrzesić.
 }}
 
+{{opracowanie
+W lochu etapu [[kwadratowy-pokoj|4-54]] „N Corp. - kwadratowy pokój” (piętro 3, sektor 1) Byk goni drużynę w wydarzeniu Biec; po wyborze „Nie biec” pędząca Anomalia staranowuje Grzeszników i trzeba ją znów zamienić w jajo — ×1.
+}}
+
 ## Nazwa
 
 {{model
@@ -84,4 +88,12 @@ W nazwach ciosów słychać już nie tylko rozpędzone zwierzę. Smutek się prz
 
 {{model
 W [[boska-komedia|Piekle Dantego]] spiżowy byk pożycza głos od cierpiącego człowieka. Z daleka można by pomyśleć, że cierpi sam metal. Tutaj [[niebieskawa-ciecz|Gregor]] słyszy przede wszystkim ludzi, którzy przyszli popatrzeć.
+}}
+
+{{kwerenda
+Z spiżowym bykiem wiąże się legenda o Falarisie, tyrannie Akragas na Sycylii (ok. 570–554 p.n.e.), który miał kazać wykonać pustego byka z brązu: zamknięty w środku człowiek ginął w ogniu, a jego krzyki wychodziły przez rury w nozdrzach jako ryk byka. {{zrodlo tytul="Phalaris — Wikipedia" adres="https://en.wikipedia.org/wiki/Phalaris" data="2026-12-21"}}
+}}
+
+{{model pewnosc=70 pytanie="Czy Spiżowy Byk przywołuje byka Falarisa?"
+Dziennik przy Byku widzi wnętrze przypominające człowieka i słyszy wrzask, którego nie da się przypisać ani bykowi, ani ludziom. W legendzie głos człowieka brzmi jak ryk byka dlatego, że człowiek jest w środku niego; Dante porównuje zaś głos z płomienia do ryku sycylijskiego byka ([[boska-komedia|Boska komedia]]).
 }}

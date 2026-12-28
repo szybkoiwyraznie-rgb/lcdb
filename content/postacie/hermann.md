@@ -104,6 +104,16 @@ W Głębi Gregora słyszymy tytuł dyrektorki. Przed izolatką słyszymy „synu
 W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp.]] [[sonya|Sonya]] nie przynosi Gałęzi i spodziewa się nagany. Hermann odpowiada: „Od besztania Gałąź nie wyrośnie, prawda?”. Sama też czegoś się dowiedziała. Brała Rodion za świętą, a po rozmowie nazywa ją marzycielką i zamierza to uwzględnić przy kolejnej decyzji.
 }}
 
+### Canto IV
+
+{{opracowanie
+W inscenizacji pamięci Yi Sanga Hermann z N Corp. odwiedza go w kwadratowym pokoju i pyta, czy wie, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości. Gdy Yi Sang nie odpowiada, mówi, że będzie się musiał tego dowiedzieć; wielu sposobów nie brakuje nawet bez jego ochoty, lecz najpierw wypada grzecznie zapytać z szacunku wobec przyjaciela. Sprawa ma zostać sekretem we troje.
+}}
+
+{{opracowanie
+[[gubo|Gubo]] czeka w tym pokoju, aż Yi Sang jasno wyrazi wolę, by mógł spokojnie wstąpić do odrodzonego Koła silniejszego niż dawniej, wspieranego przez Hermann. Yi Sang odmawia nazwie nowej grupy i mówi, że jego wola nie zmieniła się od tamtej pory; Hermann zostaje więc z dwoma „kłopotliwymi” ludźmi, podczas gdy Aseahowi nie robi to żadnej różnicy.
+}}
+
 ## Relacje
 
 {{opracowanie
@@ -115,7 +125,7 @@ W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp
 }}
 
 {{opracowanie
-**[[gubo|Gubo]] i [[jia-huan|Jia Huan]].** Towarzyszą jej po tej samej stronie przy odebraniu Złotej Gałęzi i wymieniają krótkie słowa z dawnymi znajomymi wśród Grzeszników — [[yi-sang|Yi Sangiem]] oraz [[hong-lu|Hong Lu]] — co Outis kwituje jako „Istny zjazd po latach.”, zanim Jia Huan kończy spotkanie dwoma klaśnięciami.
+**[[gubo|Gubo]] i [[jia-huan|Jia Huan]].** Towarzyszą jej po tej samej stronie przy odebraniu Złotej Gałęzi i wymieniają krótkie słowa z dawnymi znajomymi wśród Grzeszników — [[yi-sang|Yi Sangiem]] oraz [[hong-lu|Hong Lu]] — co Outis kwituje jako „Istny zjazd po latach.”, zanim Jia Huan kończy spotkanie dwoma klaśnięciami. Późniejsza pamięć kwadratowego pokoju pokazuje Gubo jako człowieka Hermann w N Corp., który pomaga jej tworzyć nowe Koło i czeka na wolę Yi Sanga; rangi tej współpracy opowieść nadal nie nazywa.
 }}
 
 {{opracowanie
