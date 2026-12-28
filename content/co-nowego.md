@@ -1,6 +1,6 @@
 ## 2026-12-28 — Audyt po Canto IV: Podróże finału i plan kolejnych etapów
 
-Po finale [[docieranie|Canto IV]] kronika wraca do starszych kart: wpisano Podróże finałowe [[hong-lu|Hong Lua]] (listy Yi Sanga jako prośba o pomoc), [[sinclair|Sinclaira]], [[faust|Faust]], [[vergilius|Vergiliusa]], [[ishmael|Ishmael]] i [[ryoshu|Ryōshū]] — głosy, które w scenach 179–182 mówią w czasie rzeczywistym, a wcześniej kończyły się na pracowni łez — oraz podsekcję Canto IV [[kromer|Kromer]], której głos wraca tylko w paszy Dongranga. Rozpisano też roadmapę dalszego audytu całej kroniki (nowa wiedza w starszych kartach, weryfikacja 313 hipotez, hunting kontekstów) w `docs/plans/2026-12-28-audyt-po-canto-iv.md`.
+Po finale [[docieranie|Canto IV]] kronika wraca do starszych kart: wpisano Podróże finałowe [[hong-lu|Hong Lua]] (listy Yi Sanga jako prośba o pomoc), [[sinclair|Sinclaira]], [[faust|Faust]], [[vergilius|Vergiliusa]], [[ishmael|Ishmael]] i [[ryoshu|Ryōshū]] — głosy, które w scenach 179–182 mówią w czasie rzeczywistym, a wcześniej kończyły się na pracowni łez — oraz podsekcję Canto IV [[kromer|Kromer]], której głos wraca tylko w paszy Dongranga. Rozpisano też roadmapę dalszego audytu całej kroniki (nowa wiedza w starszych kartach, weryfikacja 313 pytań z pewnościami, poszukiwanie nowych kontekstów literackich) w `docs/plans/2026-12-28-audyt-po-canto-iv.md`.
 
 ## 2026-12-28 — Audyt finału Canto IV i domknięte wzmianki
 
