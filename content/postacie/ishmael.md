@@ -335,6 +335,10 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 W tej samej odsłonie Ishmael wspomina identyfikatory jako pierwszą technikę, jaka wyszła spod jej ręki po otrzymaniu posady w T Corp.: miały pomagać zgubionym dzieciom odnajdywać rodziców, a dziś we wszystkich fabrykach mierzy się nimi czas pracy — nawet ona sama, ich twórca, musi nosić taki przy robocie.
 }}
 
+{{opracowanie
+[[wymazanie-pamieci|Przeciw przedstawieniu Dongranga przez Alfonso]] jako samowolnego pracownika Ishmael protestuje jednym zdaniem: „Dla nas był może wrogiem… ale dla pana był przecież pracownikiem?” Alfonso odpowiada, że pożegnał się z nim przed chwilą przez telefon.
+}}
+
 ## Relacje
 
 {{opracowanie

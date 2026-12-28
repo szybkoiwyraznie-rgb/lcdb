@@ -362,6 +362,10 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 [[propozycja-pracy|Zaczyna pytać o powód zatrudnienia Yi Sanga]], ale zaraz rozszerza pytanie na wszystkich. Czy każde z nich usłyszało tę samą propozycję?
 }}
 
+{{opracowanie
+[[docieranie|W głębi zaczyna mówić o Yi Sangu]] — „Z panem Yi Sangiem jest coraz…” — lecz zdania nie dokańcza; myśl przejmuje Hong Lu.
+}}
+
 ## Relacje
 
 {{opracowanie

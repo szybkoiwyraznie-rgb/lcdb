@@ -199,6 +199,10 @@ Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlo
 [[propozycja-pracy|Woła Yi Sanga „E.J.”]] i mówi o plakietce z jego imieniem. Na pytanie Ishmael, co oznacza „Ś.W.I.R.”, odpowiada, że tym razem nic nie skraca. Kiedy Faust zasłania się regulaminem, Ryōshū wypomina jej, że przecież jedzie na tym samym wózku.
 }}
 
+{{opracowanie
+[[wymazanie-pamieci|Gdy Alfonso zapowiada procedurę wymazania pamięci]], Ryōshū grozi mu wprost: „Tknij moich wspomnień, a pokroję cię na drobne kawałki”. Mimo tych gróźb procedura przechodzi pod przewodnictwem ludzi wyglądających na wysokich rangą pracowników K Corp. i Fikserów.
+}}
+
 ## Relacje
 
 {{opracowanie

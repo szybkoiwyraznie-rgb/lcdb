@@ -182,6 +182,10 @@ Pyta, czy Siegfried jest kimś w rodzaju gwiazdy. Vergilius przyznaje, że wła�
 W inscenizacji Głębi Jaźni gra brata Young-jiego: w [[dociekanie|Dociekaniu]] odrzuca pieniądze Yi Sanga na czynsz i mówi o romantyzmie ukrytym w każdej technice; w [[wienace-kolo-dziewieciu|Więdnącym Kole]] rozważa oddanie szkła, choć wie, że to koniec Koła. Pomiędzy rolami pyta, czy serce Płaczącego Czegoś też rozpuściło się w rezonansie, a w [[kwadratowy-pokoj|kwadratowym pokoju]] dopytuje, co Gubo chciał zrobić z pomocą Lustra.
 }}
 
+{{opracowanie
+[[docieranie|W głębi, przy Yi Sangu]], Hong Lu rozwija urwaną myśl Sinclaira dalej, niż on sam zdążył: listy Yi Sanga — pisane nie tylko do niego samego w lustrze — mogły być przeznaczone dla wszystkich, z którymi złączył go los: tych z przeszłości, z teraźniejszości i tych, których być może dopiero spotka. Kończy zdaniem: „Myślę, że może Yi Sang przez cały czas prosił o pomoc”.
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -229,6 +229,10 @@ Udziela szczegółowej odpowiedzi na pytanie o własność Gałęzi. Kiedy Faust
 [[niewygodne-pytania|Przyznaje]], że niewiele wiedzą o Anomaliach. Don Quixote przypomina mu o kimś, kogo spodziewałby się wśród gapiów. Choć inaczej niż ona tłumaczy sobie zwyczaje Siegfrieda, radzi jej [[strona-czterdziesta-druga|nie porzucać wiary w bohatera]].
 }}
 
+{{opracowanie
+[[wymazanie-pamieci|Gdy Alfonso zapowiada procedurę wymazania pamięci]], a Ryōshū grozi mu, że pokroi go na drobne kawałki, jeśli tknie jej wspomnień, Vergilius odpowiada tylko: „Niech tak będzie” — i procedura przechodzi. Na pokładzie autobusu mówi potem Dantemu, że pamiętać to wszystko i być tego świadkiem to zapewne także jedna z powinności Kierownika, po czym zaprzecza, jakoby cokolwiek słyszał: „Nie słyszałem nawet tykania”.
+}}
+
 ## Relacje
 
 {{opracowanie

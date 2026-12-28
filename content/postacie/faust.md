@@ -321,6 +321,10 @@ W [[dociekanie|Dociekaniu]] Faust wychodzi spoza roli wprost: Limbus Company uż
 W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Faust mówi o dziecku podobnym do morza, za którym pójdzie w głąb, a po walce przypomina, że drużyna stapia się ze wspomnieniami i ślady przeszłości na nią wpływają. W [[pracownia-doswiadczalna-k-corp|pracowni łez]] sama stawia granicę: to nie wspomnienie Yi Sanga, tylko odprysk sceny związanej ze łzami, więc słowa Don Quixote do zarządu nie dotrą.
 }}
 
+{{opracowanie
+[[wymazanie-pamieci|Po śmierci Dongranga]] Faust przekazuje odpowiedź Alfonso na oskarżenie Dantego o zabójców ze Stowarzyszenia Shi wynajętych przeciw Shrenne: „Mówi, że przyjął to do wiadomości”. Gdy Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i zapowiada wymazanie pamięci, Faust proponuje poufność: Limbus Company nie ujawnia poufnych informacji uzyskanych podczas poszukiwań i może sporządzić odpowiednią umowę — Alfonso odrzuca ten „świstek”. Na pokładzie autobusu Faust przekłada też pytanie Dantego do Vergiliusa, czy go usłyszał.
+}}
+
 ## Relacje
 
 {{opracowanie
