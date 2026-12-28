@@ -111,3 +111,9 @@ W lustrzanym odbiciu [[rozkwitle-e-g-o-kamelia-yi-sang|Yi Sang]] stoi na czele S
 {{opracowanie
 Po przebudowie laboratorium wraca też odrodzony sprzęt [[marile|Marile’a]]: [[odrodzone-lobotomy-e-g-o-czerwony-arkusz-marile|Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile]] występuje w lochu etapu 4-54 u boku odrodzonych Chlupotów i Czerwonych Arkuszy ([[wienace-kolo-dziewieciu|Więdnące Koło Dziewięciu]]).
 }}
+
+## Po śmierci Dongbaek
+
+{{opracowanie
+[[pak|Dongbaek]] ginie przebita Złotą Gałęzią. Po jej śmierci Alfonso z K Corp. ogłasza Grzesznikom, że skoro przywódczyni nie żyje, organizacja terrorystyczna rozpadnie się w mgnieniu oka ([[wymazanie-pamieci|Wymazanie pamięci]]). Opowieść nie pokazuje, czy tak się stało; los pozostałych członków Sojuszu po finale pozostaje otwarty — podobnie jak pytanie Outis, gdzie jest przywódca, na które Marile nie odpowiedział.
+}}

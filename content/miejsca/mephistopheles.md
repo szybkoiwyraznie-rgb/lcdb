@@ -154,3 +154,9 @@ Drzwi przybywa wraz z rozwojem autobusu: „Na początku były tylko drzwi do je
 {{opracowanie
 [[faust|Faust]] wykorzystuje postoje na doglądanie silnika. W tym samym czasie zmienia się coś na ekranie [[lcb-pda|urządzenia Kierownika]]. Kiedy inni idą spać, Dante ma jeszcze wartę. [[selerze-otworz-sie|Outis]] chętnie by go wyręczyła.
 }}
+
+## Na pokładzie po wymazaniu pamięci
+
+{{opracowanie
+[[wymazanie-pamieci|Na pokładzie autobusu]] Dante pyta Yi Sanga, dokąd chciał odlecieć; Yi Sang odpowiada, że wystarczyłoby mu samo to uczucie, a na pytanie „A teraz?” mówi tylko: „No comment”. Dante wyjawia w narracji, że wymazanie pamięci na nim nie podziałało, i postanawia milczeć. Vergilius, siedzący naprzeciwko, mówi mu, że pamiętać to wszystko i być tego świadkiem to zapewne także jedna z powinności Kierownika.
+}}
