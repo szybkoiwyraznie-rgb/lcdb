@@ -107,7 +107,7 @@ W [[gdzies-w-zauolkach|Zaułkach]] przy jej imieniu pojawia się [[n-corp|N Corp
 ### Canto IV
 
 {{opracowanie
-W inscenizacji pamięci Yi Sanga Hermann z N Corp. odwiedza go w kwadratowym pokoju i pyta, czy wie, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości. Gdy Yi Sang nie odpowiada, mówi, że będzie się musiał tego dowiedzieć; wielu sposobów nie brakuje nawet bez jego ochoty, lecz najpierw wypada grzecznie zapytać z szacunku wobec przyjaciela. Sprawa ma zostać sekretem we troje.
+W inscenizacji pamięci Yi Sanga Hermann z N Corp. odwiedza go w [[kwadratowy-pokoj|kwadratowym pokoju]] i pyta, czy wie, jak zniszczyć świat w lustrze i w szybie — wszystkie światy możliwości. Gdy Yi Sang nie odpowiada, mówi, że będzie się musiał tego dowiedzieć; wielu sposobów nie brakuje nawet bez jego ochoty, lecz najpierw wypada grzecznie zapytać z szacunku wobec przyjaciela. Sprawa ma zostać sekretem we troje.
 }}
 
 {{opracowanie

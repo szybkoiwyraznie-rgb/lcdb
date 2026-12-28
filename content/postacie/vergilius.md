@@ -226,6 +226,10 @@ Udziela szczegółowej odpowiedzi na pytanie o własność Gałęzi. Kiedy Faust
 }}
 
 {{opracowanie
+[[wszyscy-wysiadac|Gdy w szybę autobusu uderza ciało mężczyzny]], a Charon pyta, czy zawrócić, Vergilius każe Grzesznikom wysiąść: „Wysiadać. Jeśli problem da się rozwiązać, rozwiążcie go i wracajcie”. Zegar będzie się obracał tak długo, aż się da — Dante słyszy w tym rozkaz umierania. Meursault rozpoznaje, że mężczyzna nie żył już przed uderzeniem, a ostatnią komendę przed walką wydaje Rodion, zanim Vergilius zdąży otworzyć usta.
+}}
+
+{{opracowanie
 [[niewygodne-pytania|Przyznaje]], że niewiele wiedzą o Anomaliach. Don Quixote przypomina mu o kimś, kogo spodziewałby się wśród gapiów. Choć inaczej niż ona tłumaczy sobie zwyczaje Siegfrieda, radzi jej [[strona-czterdziesta-druga|nie porzucać wiary w bohatera]].
 }}
 
