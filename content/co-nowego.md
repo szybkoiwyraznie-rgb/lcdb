@@ -1,3 +1,7 @@
+## 2026-12-28 — Audyt po Canto IV: pojęcia, wątki i streszczenia finału
+
+Finał Canto IV dopisano do kart pojęć i wątków: Alfonso ujawnia [[osobliwosc|Płaczące Coś]] jako samą Osobliwość K Corp., a [[lustro|Lustro Yi Sanga]] dostaje prawdziwe imię — [[docieranie|Docieranie]], bo serce dociera do serca. [[wymazywanie-pamieci|Wymazywanie pamięci]] po finale nie działa na Dantego, który pamięta i milczy; wątek [[polujacy-na-zlote-galezie|polujących na Złote Gałęzie]] zamyka urwane zdanie o warunku otrzymania Gałęzi, a [[kamery-w-gniezdzie|kamery w Gnieździe]] wyjaśnia pasza audiowizualna odtwarzana w sali projekcyjnej. Streszczenie [[klient-i-galaz|epizodu]] i [[canto-iv-niezmienny|rozdziału Canto IV]] dopisano aż po firmową kolację, przy której Demian zagaduje Dantego o gwieździe i obietnicy narysowania baranka.
+
 ## 2026-12-28 — Audyt po Canto IV: otwarcie Pieśni i domknięcia finału
 
 Systematyczny przegląd scen 4-x przeciw Podróżom uzupełnił dwie luki: głos [[dongbaek|Dongbaek]] w [[docieranie|Docieraniu]] wraca do Yi Sanga w białym kwadracie, a [[vergilius|Vergilius]] przy [[wszyscy-wysiadac|Wszyscy wysiadać]] każe Grzesznikom wysiąść, zanim zegar zdąży się obrócić do końca. Karty [[limbus-company|Limbus Company]], [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] i [[mephistopheles|Mephistophelesa]] dostały sekcje domykające finał: śmierć Dongranga i wymazanie pamięci, otwarty los Sojuszu po śmierci Dongbaek oraz rozmowę na pokładzie autobusu.
