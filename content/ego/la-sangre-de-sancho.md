@@ -37,3 +37,9 @@ Tytuł można przełożyć jako „Krew Sancha”. W [[don-kichot|powieści Cerv
 - **Aktywacja E.G.O:** Gnajmy, Rosynancie! Raz za razem, aż sięgniemy marzenia!
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+Po hiszpańsku *sangre* znaczy „krew”. {{zrodlo tytul="sangre — Wiktionary" adres="https://en.wiktionary.org/wiki/sangre" data="2026-12-28"}}
+}}

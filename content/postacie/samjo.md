@@ -93,3 +93,13 @@ Gdy Heathcliff przypomina sobie [[kamien-samjo|rzucony kamień]], Samjo chrząka
 {{opracowanie
 Pilnuje, żeby [[dongrang|Dongrang]] trzymał się tematu rozmowy i nie wpuszczał obcych tam, gdzie wstęp mają tylko upoważnieni. Z tym drugim idzie mu szczególnie trudno. Dyrektor obraca jego zastrzeżenia w żart i zaprasza gości dalej.
 }}
+
+## Imię
+
+{{kwerenda
+Samjo to też imię postaci ze sztuki *Tomak* Yu Chi-jina — dramaturga, który pisał pod pseudonimem Dongrang: bohater wyjeżdżał do Japonii szukać pracy, gdy Korea była pod okupacją japońską. {{zrodlo tytul="Samjo — Limbus Company Wiki" adres="https://limbuscompany.wiki.gg/wiki/Samjo" data="2026-12-28"}}
+}}
+
+{{model pewnosc=70 pytanie="Czy Samjo z opowieści przywołuje Samjo ze sztuki Yu Chi-jina?"
+Imię sekretarza jest imieniem bohatera sztuki autora, pod którego pseudonimem występuje [[dongrang|Dongrang]]. Samjo z opowieści wstępuje do K Corp., bo ampułka ocaliła mu życie po wypadku przy nurkowaniu, i zostaje przy dyrektorze do końca; na końcu skacze do kadzi łez i wraca do „pierwotnej postaci”. Opowieść nie mówi wprost o sztuce, więc pewność dotyczy imienia i łuku poszukiwań pracy, nie każdej sceny.
+}}

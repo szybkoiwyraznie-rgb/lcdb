@@ -37,3 +37,9 @@ W [[sen-czerwonego-pawilonu|śnie Jia Baoyu]] chłopiec idzie za przewodniczką.
 - **Aktywacja E.G.O:** Choćby i daremne było zmywać wszelką nietrwałość i obojętność… chętnie rzucę się w ten burzliwy świat.
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+W *Śnie czerwonego pawilonu* Taixu Huanjing (太虛幻境), tłumaczone przez Davida Hawkesa jako „Land of Illusion” — Kraina Złudzeń — to kraina, którą Jia Baoyu odwiedza we śnie w rozdziale piątym powieści. {{zrodlo tytul="The Stone in Dream of the Red Chamber — University of Washington" adres="https://uw.manifoldapp.org/read/the-scholar-and-the-state-fiction-as-political-discourse-in-late-imperial-china/section/16f87e94-8a6d-42b4-a143-ca12d54a267a" data="2026-12-28"}}
+}}
