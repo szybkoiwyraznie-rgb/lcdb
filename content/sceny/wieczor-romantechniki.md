@@ -53,5 +53,5 @@ Dante widzi zamknięte oczy rannego i nie wie, co mu się śni. Wspomnienie nale
 }}
 
 {{opracowanie
-Dongrang wypomina mu zarwaną noc. Dongbaek przypomina, że pochłonięty pracą Yi Sang zapomina też o jedzeniu. Co pokaże im na Wieczorze Romantechniki? Yi Sang po raz pierwszy w tej rozmowie nadaje swojemu dziełu nazwę: [[lustro|Lustro]]. Po latach wciąż nie umie rozdzielić żalu i wzruszenia na myśl o tamtym dniu.
+Kwestie Dongranga i Dongbaek, oznaczone w zapisie znakami zapytania, należą do przywoływanej rozmowy, nie do rozmowy przy rannym Yi Sangu: Dongrang wypomina mu zarwaną noc, Dongbaek przypomina, że pochłonięty pracą zapomina też o jedzeniu, a on sam zapowiada w niej dzieło na Wieczór Romantechniki i po raz pierwszy w tej rozmowie nazywa je [[lustro|Lustrem]]. Dopiero po tym przywołaniu wraca głos Yi Sanga z teraźniejszości: po latach wciąż nie umie rozdzielić żalu i wzruszenia na myśl o tamtym dniu.
 }}

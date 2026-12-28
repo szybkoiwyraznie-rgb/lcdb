@@ -60,5 +60,5 @@ Don Quixote nie widzi uciekających. Samjo przypuszcza, że po jednej ewakuacji 
 }}
 
 {{opracowanie
-[[ryoshu|Ryōshū]] żąda powodu, żeby iść dalej. Meursault i Dongrang zgadzają się, że Grzesznicy spełnili [[umowa-z-k-corp|warunki umowy]]. Tylko że Gałąź zniknęła. Pytany o treść umowy Samjo przeciera okulary. Sinclair dwa razy tłumaczy „S.G.”. Za drugim razem Ryōshū poprawia go sama. Głowę skręci teraz. Dante zgadza się ruszyć na górę.
+[[ryoshu|Ryōshū]] żąda powodu, żeby iść dalej, i skrótami pogania odpowiedź. Meursault i Dongrang zgadzają się, że Grzesznicy spełnili [[umowa-z-k-corp|warunki umowy]], choć Dongrang przyznaje, że Gałąź zabrano im sprzed nosa. Treści umowy Samjo nie podaje: pytany o nią, nagle zaczyna gorliwie przecierać okulary. Sinclair dwukrotnie tłumaczy „S.G.”; dopiero za drugim razem Ryōshū poprawia go sama — głowę skręci teraz. Dante zgadza się ruszyć na górę.
 }}
