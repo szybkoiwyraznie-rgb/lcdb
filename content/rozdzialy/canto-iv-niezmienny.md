@@ -7,6 +7,7 @@ rodzaj_rozdzialu: canto
 czas_akcji: "984-05"
 numer: 7
 status: rozegrane
+nastepny: intervallo-ii-m-o-r-z-e
 epizody: [klient-i-galaz]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]

@@ -325,6 +325,11 @@ W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Faust mówi o dziecku podobnym do
 [[wymazanie-pamieci|Po śmierci Dongranga]] Faust przekazuje odpowiedź Alfonso na oskarżenie Dantego o zabójców ze Stowarzyszenia Shi wynajętych przeciw Shrenne: „Mówi, że przyjął to do wiadomości”. Gdy Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i zapowiada wymazanie pamięci, Faust proponuje poufność: Limbus Company nie ujawnia poufnych informacji uzyskanych podczas poszukiwań i może sporządzić odpowiednią umowę — Alfonso odrzuca ten „świstek”. Na pokładzie autobusu Faust przekłada też pytanie Dantego do Vergiliusa, czy go usłyszał.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Faust prowadzi objaśnienia drogi: drogi Gniazd znaczą korki, Zaułki w znanych przejściach skracają wszystko, a po tunelu nie ma korków, bo to już nie Gniazdo. Przekazuje Dantego pytanie o cel podróży i na łasze wyjaśnia, że Zaułki to cały obszar Dystryktu poza Gniazdem, nie uliczki między budynkami ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

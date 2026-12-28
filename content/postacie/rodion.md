@@ -274,6 +274,11 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 [[pak|W Pąku]] komentuje okrucieństwo ludzi N Corp., których paszę odtwarza Dongrang. Gdy walka się kończy, pyta, czy umierającą Dongbaek można tak zostawić.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Rodion radzi pociągi Warp W Corp. zamiast korków i budzi wspomnienie lustrzanego pociągu, po którym w autobusie zapada ponura cisza. Nad Jeziorem marzy o opalaniu na długim leżaku; na łasze ze zdumienia wyjąkuje tylko pytanie, co to ma być ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

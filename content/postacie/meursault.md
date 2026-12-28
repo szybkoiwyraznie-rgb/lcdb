@@ -181,6 +181,11 @@ Przytakuje Heathcliffowi. Upór Anomalii na ulicy także jemu przypomina walki n
 [[propozycja-pracy|Podkupywanie zdolnych pracowników]] uważa za zwyczajną praktykę. Zmianę posady tłumaczy zyskiem i efektywnością.
 }}
 
+### Intervallo II
+
+{{opracowanie
+W drodze nad Jezioro Meursault mówi niewiele: zgadza się z Sinclairem jednym słowem, że autobus jest lepszy niż pociąg Warp. Reszta podróży dzieje się przy nim — dopiero na łasze patrzy wraz z całą załogą na potwora ze sterty złomu ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

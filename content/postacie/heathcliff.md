@@ -308,6 +308,11 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[propozycja-pracy|Słyszy w obietnicy firmy echo bajki o życzeniach]]. Nie rozumie, po co Yi Sang wsiadł do autobusu, skoro nie wierzył w spełnienie własnego marzenia.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Heathcliff szydzi z marzeń o plaży łagodnie: siatkówka z Don Quixote to może być niezła zabawa. Na łasze nie dowierza, że radio się poruszyło — aż krótki krzyk i widok potwora na stercie złomu każą patrzeć wszystkim ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

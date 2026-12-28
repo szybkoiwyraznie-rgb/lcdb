@@ -203,6 +203,11 @@ Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlo
 [[wymazanie-pamieci|Gdy Alfonso zapowiada procedurę wymazania pamięci]], Ryōshū grozi mu wprost: „Tknij moich wspomnień, a pokroję cię na drobne kawałki”. Mimo tych gróźb procedura przechodzi pod przewodnictwem ludzi wyglądających na wysokich rangą pracowników K Corp. i Fikserów.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Ryōshū nie płacze nad utraconą plażą: zielona łacha Zaułków ma dla niej pewien urok. Mówi to krótko i bez ogródek, po czym patrzy na stertę złomu, z której wstaje potwór ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

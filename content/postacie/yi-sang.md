@@ -285,6 +285,11 @@ W dalszej głębi wciąż tkwi wewnątrz białego kwadratu i mówi, że wszelkie
 Po śmierci Dongranga i wymazaniu pamięci Grzeszników o Płaczącym Czymś Yi Sang na pokładzie Mephistophelesa zapowiada, że odtąd spojrzy w twarz temu, co mu pozostało — błędom Koła Dziewięciu i brzemieniu, które przypadło jemu — i pójdzie, dokąd zamierza, zamiast patrzeć z ukosa i wsiąkać. Prosi Dantego o pomoc ([[wymazanie-pamieci|wymazanie pamięci]]). W słowie na koniec wita się ze sobą w lustrze, nazywa nowych towarzyszy przyjaciółmi i życzy im spokoju przez całe życie ([[slowo-na-koniec-yi-sanga|słowo na koniec Yi Sanga]]).
 }}
 
+### Intervallo II
+
+{{opracowanie
+Yi Sang marzy najprościej ze wszystkich: położyć się na ciepłym piasku plaży i patrzeć w niebo. Zamiast tego autobus zajeżdża na śmierdzącą łachę złomu, a on patrzy na potwora wstającego zza sterty razem z resztą ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

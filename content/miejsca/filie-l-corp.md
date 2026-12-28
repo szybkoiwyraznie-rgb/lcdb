@@ -35,6 +35,10 @@ utworzono: 2026-11-28
 Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] mówi: „To nasz pierwszy loch”, i sprowadza przewodniczkę [[yuri|Yuri]], która pracowała kiedyś w [[lobotomy-corporation|L Corp.]]. Faust mówi o filiach w liczbie mnogiej: „Udajemy się do dawnych filii Lobotomy Corporation…”. Firma miała więc więcej niż jedną filię, a po jej upadku „zostały z niej tylko ruiny” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). Słowo „pierwszy” zapowiada, że lochów będzie więcej ([[pierwszy-loch|Pierwszy loch]]).
 }}
 
+{{opracowanie
+Cel ostateczny obecnej trasy [[vergilius|Vergilius]] nazywa wprost: filię w [[u-corp|U Corp.]], nad [[wielkie-jezioro|Wielkim Jeziorem]] ([[plaza-za-tunelem|Plaża za tunelem]]).
+}}
+
 ## Co tam jest
 
 {{dostawa

@@ -339,6 +339,15 @@ W tej samej odsłonie Ishmael wspomina identyfikatory jako pierwszą technikę, 
 [[wymazanie-pamieci|Przeciw przedstawieniu Dongranga przez Alfonso]] jako samowolnego pracownika Ishmael protestuje jednym zdaniem: „Dla nas był może wrogiem… ale dla pana był przecież pracownikiem?” Alfonso odpowiada, że pożegnał się z nim przed chwilą przez telefon.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Droga nad Wielkie Jezioro odsłania jej nową ranę. Na nazwę celu ostatecznego — filii dawnego L Corp. w U Corp. — podskakuje jak przywołana po imieniu: pyta, czy to już jej kolej, mówi, że jeszcze nikt nie jest gotowy, i prosi o chwilę ciszy. Na łasze nazywa miejsce wprost: Dystrykt 21, Zaułki, U Corp. — i dopowiada, że spokojne miejsca nad Jeziorem to zwykle teren Gniazda ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{model pewnosc=50 pytanie="Co wie Ishmael o U Corp. i filii, do której jadą?"
+Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
+}}
 ## Relacje
 
 {{opracowanie

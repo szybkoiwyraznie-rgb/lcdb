@@ -366,6 +366,11 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 [[docieranie|W głębi zaczyna mówić o Yi Sangu]] — „Z panem Yi Sangiem jest coraz…” — lecz zdania nie dokańcza; myśl przejmuje Hong Lu.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Sinclair widzi Wielkie Jezioro po raz pierwszy w życiu — znał je tylko ze słyszenia. Chętnie zostałby przy autobusie zamiast pociągu Warp, a gdy plaża okazuje się tylko przystankiem po drodze do łachy, żałuje nadziei: gdyby nic nie wiedzieli, przynajmniej nie byłoby rozczarowania ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

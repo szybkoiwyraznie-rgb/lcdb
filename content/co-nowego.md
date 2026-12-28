@@ -1,3 +1,7 @@
+## 2026-12-28 — Plaża za tunelem i zielona łacha
+
+Po dwóch tygodniach jazdy przez korki Gniazda [[plaza-za-tunelem|Mephistopheles]] wyjeżdża za tunelem nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]], a [[vergilius|Vergilius]] wyjawia cel ostateczny: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. [[ishmael|Ishmael]] na tę nazwę milknie posępnie. Zamiast kąpieli czeka punkt pośredni — zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie porusza się radio, a zza sterty wstaje śmieciokrab ([[zielona-lacha|Łacha złomu]]).
+
 ## 2026-12-28 — Imiona i tytuły wprost z pierwowzorów
 
 W imionach Canto IV słychać książki, z których przyszły: [[demian-uczen|Demian]] to w powieści Hermanna Hessego Max Demian, kolega Emila Sinclaira, a [[kolo-dziewieciu|Koło Dziewięciu]] powtarza nazwę literackiego Guinhoe z 1933 roku. [[mephistopheles|Mephistopheles]] nosi imię demona z tradycji faustowskiej, a [[los-mariachis|Los Mariachis]] — meksykańskich muzyków w haftowanych strojach. W sprzętach [[galaz-drzewa-poznania|Gałąź Drzewa Poznania]] niesie drzewo poznania z ogrodu Eden, [[to-pathos-mathos|To Pathos Mathos]] — naukę przez cierpienie z chóru *Agamemnona*, [[kraina-zludzen|Kraina Złudzeń]] — krainę snu Jia Baoyu, a [[la-sangre-de-sancho|La Sangre de Sancho]] znaczy po hiszpańsku „Krew Sancha”. [[dongrang|Dongrang]] to pseudonim dramaturga Yu Chi-jina z Guinhoe, a jego sekretarz [[samjo|Samjo]] — bohater sztuki tego samego autora.

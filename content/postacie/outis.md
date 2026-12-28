@@ -254,6 +254,11 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[propozycja-pracy|Dopowiada część wspólnego zdania]]. To, czego pragnęła, uważała za niemożliwe.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Outis trafia w sedno granicy między plażą a łachą jednym zdaniem: granica wody jest jak cięta nożem — wiadomo, co to za miejsca. Dalej patrzy na śmieci w Zaułkach razem ze wszystkimi ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

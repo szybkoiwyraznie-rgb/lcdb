@@ -24,6 +24,10 @@ Dokument opisuje parasol tak podarty i zniszczony, że chyba nie spełnia już n
 Dalej autor zestawia parasol z Dongbaek. Sojusz to, według niego, zbiegowisko badaczy, którzy odeszli każdy z innej organizacji; „zdaje się, że Dongbaek przewodziła części z nich” i od dawna umiała gromadzić ludzi o podobnych dążeniach. Parasol miał być dla nich „niczym parasol podany niby ciepła serdeczność pod ulewą, przed którą nie było się gdzie schronić”, lecz był dziurawy i służył jej własnym korzyściom. Ona sama, w ocenie autora, moknie w tym deszczu razem z innymi i wybrała, by wszyscy razem rdzewieli.
 }}
 
+{{opracowanie
+W innym świecie [[heathcliff|Heathcliff]] z Sojuszu Wyzwolenia Techniki nosi Ślepy Deszcz jako własny sprzęt i mówi o nim jak o porzuconym towarzyszu ([[lobotomy-e-g-o-slepy-deszcz-heathcliff|Ślepy Deszcz]]).
+}}
+
 ## Ciosy
 
 {{opracowanie

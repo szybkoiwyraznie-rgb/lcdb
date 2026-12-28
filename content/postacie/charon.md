@@ -156,6 +156,11 @@ Z radia wie, że senny kierowca powinien natychmiast przestać prowadzić. Każd
 Melduje Vergiliusowi, że droga jest zatkana, i pyta, czy zawrócić. Zanim dostanie odpowiedź, o szybę uderza ciało mężczyzny ([[wszyscy-wysiadac|Wszyscy wysiadać]]).
 }}
 
+### Intervallo II
+
+{{opracowanie
+Charon skręca autobus do rowu na jedno słowo Vergiliusa i zapowiada to jak zwykle: „Wjedziemy kołami do rowu. Iiiiik.” Tak kończy się droga na plażę, a zaczyna postój na zielonej łasze ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

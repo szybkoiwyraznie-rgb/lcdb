@@ -186,6 +186,11 @@ W inscenizacji Głębi Jaźni gra brata Young-jiego: w [[dociekanie|Dociekaniu]]
 [[docieranie|W głębi, przy Yi Sangu]], Hong Lu rozwija urwaną myśl Sinclaira dalej, niż on sam zdążył: listy Yi Sanga — pisane nie tylko do niego samego w lustrze — mogły być przeznaczone dla wszystkich, z którymi złączył go los: tych z przeszłości, z teraźniejszości i tych, których być może dopiero spotka. Kończy zdaniem: „Myślę, że może Yi Sang przez cały czas prosił o pomoc”.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Hong Lu chętnie odpocząłby nad Wielkim Jeziorem — miłe doświadczenie, jak mówi. Na łasze zauważa granicę wód: prywatna plaża obok ma zupełnie inny kolor wody niż zielone błoto Zaułków ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

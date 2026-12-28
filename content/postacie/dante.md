@@ -389,6 +389,11 @@ Po śmierci [[dongrang|Dongranga]] firma przeprowadza wymazanie pamięci Grzeszn
 Przy kolacji w Gnieździe K Corp. [[demian-uczen|Demian]] zagaduje Dantego o Lustrze zbudowanym dla zabawy, o gwieździe zawieszonej wysoko i o obietnicy narysowania kiedyś baranka; Dante nie potrafi odpowiedzieć i zapomina nawet, co chciał mu powiedzieć ([[gdzies-w-gniezdzie-k-corp|gdzieś w Gnieździe K Corp.]]).
 }}
 
+### Intervallo II
+
+{{opracowanie
+Dwa tygodnie po sprawie w K Corp. Dante męczy się korkami Gniazda i dopiero w tunelu słyszy cel ostateczny wyprawy. Zauważa nagły posępny nastrój Ishmael, lecz zostawia jej chwilę ciszy; plaża budzi w załodze gorączkę odpoczynku, a punkt pośredni gasi ją na zielonej łasze, gdzie Dante jako pierwszy nazywa miejsce pytaniem ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

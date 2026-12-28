@@ -80,6 +80,10 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}
 
+{{opracowanie
+[[heathcliff|Heathcliff]] z Sojuszu nosi sprzęt [[lobotomy-e-g-o-slepy-deszcz-heathcliff|Ślepy Deszcz]] — [[lobotomy-e-g-o-slepy-deszcz-kamelia|postrzępiony parasol]], o którym mówi jak o porzuconym towarzyszu.
+}}
+
 ## List, który mógł nie dotrzeć
 
 {{opracowanie

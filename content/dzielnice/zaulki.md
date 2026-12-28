@@ -34,6 +34,10 @@ Część Miasta, którą [[vergilius|Vergilius]] wskazuje jako siedlisko [[szczu
 [[code-purple|Przy odprawie]] wystarczy szyba, by rozpoznać, kto czeka dłużej. Rodion nazywa tę część hali strefą dla ludzi z Zaułków. W samych Zaułkach Dante znajduje też szkoły, firmy i restauracje. A [[saude|Saude]] właśnie tam ostrzega Sinclaira, jak łatwo złamać któreś z miejscowych praw.
 }}
 
+{{opracowanie
+Nad Wielkim Jeziorem [[faust|Faust]] mówi to wprost w Zaułkach [[dystrykt-21|Dystryktu 21]]: Zaułki to nie uliczki między budynkami, lecz cały obszar Dystryktu, którego nie obejmuje Gniazdo. Każde Gniazdo i każde Zaułki są inne; tu granicę widać w wodzie — prywatna plaża Gniazda obok zielonej łachy ([[zielona-lacha|Łacha złomu]]).
+}}
+
 ## Zbiry z Zaułków Dystryktu 4
 
 {{dostawa

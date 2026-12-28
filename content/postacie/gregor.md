@@ -366,6 +366,11 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[propozycja-pracy|Zastanawia się, jak dokładnie firma ich prześwietliła]], skoro każdemu mogła zaoferować coś, czego tak pragnął.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Nad Wielkim Jeziorem widać, że Gregor znał to miejsce dawno temu: wzdycha, ile lat człowiek nie widział takiego widoku. Gdy autobus skręca z plaży na zieloną łachę, rozczarowanie przyjmuje najspokojniej z całej załogi — to on przypomina Don Quixote, że Vergilius ani razu nie obiecał zabawy ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
 ## Relacje
 
 {{opracowanie

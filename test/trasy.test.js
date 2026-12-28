@@ -303,7 +303,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   }
 
   assert.deepEqual(slugi('frakcje=sojusz-wyzwolenia-techniki&przypisanie=Season 2: Reminiscence').sort(),
-    ['lobotomy-e-g-o-chlupot-ishmael', 'lobotomy-e-g-o-czerwony-arkusz-sinclair', 'rozkwitle-e-g-o-kamelia-yi-sang'], 'Wszystkie trzy Tożsamości Sojuszu w sezonie 2');
+    ['lobotomy-e-g-o-chlupot-ishmael', 'lobotomy-e-g-o-czerwony-arkusz-sinclair', 'lobotomy-e-g-o-slepy-deszcz-heathcliff', 'rozkwitle-e-g-o-kamelia-yi-sang'], 'Wszystkie cztery Tożsamości Sojuszu w sezonie 2');
   assert.deepEqual(strony['lobotomy-e-g-o-czerwony-arkusz-sinclair'].frakcje, ['sojusz-wyzwolenia-techniki']);
   assert.deepEqual(strony['lobotomy-e-g-o-chlupot-ishmael'].frakcje, ['sojusz-wyzwolenia-techniki'],
     'producent wyposażenia i przeciwnik nie są organizacjami Ishmael');
@@ -316,7 +316,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   zaladuj();
   const html = wyrenderujWidok(parsujHash('#/przeciwnicy'));
   const sekcje = [...html.matchAll(/<details class="grupa-listy">([\s\S]*?)<\/details>/g)].map((m) => m[1]);
-  assert.equal(sekcje.length, 6, 'Prolog, cztery Canto i Intervallo I, bez Minis I');
+  assert.equal(sekcje.length, 7, 'Prolog, cztery Canto, Intervallo I i II, bez Minis I');
   const naglowki = sekcje.map((s) => s.match(/<summary>([\s\S]*?)<\/summary>/)[1]);
   assert.ok(!html.includes('<details class="grupa-listy" open'), 'wszystkie części fabularne są domyślnie zwinięte');
   assert.match(naglowki[0], /Prolog/);
@@ -325,6 +325,7 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.match(naglowki[3], /Canto III/);
   assert.match(naglowki[4], /Intervallo I/);
   assert.match(naglowki[5], /Canto IV/);
+  assert.match(naglowki[6], /Intervallo II/);
   assert.doesNotMatch(naglowki[1].match(/<span class="grupa-listy-tytul">([\s\S]*?)<\/span>/)[1], /<a\b/, 'tekst Canto I nie jest linkiem: kliknięcie nagłówka rozwija grupę');
   assert.match(sekcje[1], /class="grupa-listy-link" href="#\/rozdzial\//, 'osobny link nadal prowadzi do karty rozdziału');
   for (const dron of ['dron-filmujacy-k-corp', 'dron-aresztujacy-k-corp']) {
@@ -469,7 +470,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 36, 'dwanaście podstawowych i dwadzieścia cztery wyłączne E.G.O');
+  assert.equal(ega.length, 37, 'dwanaście podstawowych i dwadzieścia pięć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -507,7 +508,7 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   for (const e of ega) {
     assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`).sort(), ega.filter((x) => x.grzesznik === e.grzesznik).map((x) => x.slug).sort(), `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
   }
-  assert.equal(slugi('przypisanie=Standard').length, 18, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą i Latarnia to Standard');
+  assert.equal(slugi('przypisanie=Standard').length, 19, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą i obie Latarnie to Standard');
   assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 2, 'filtry łączą się w zapytaniu');
 
   // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
