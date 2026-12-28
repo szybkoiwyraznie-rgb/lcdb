@@ -159,3 +159,9 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 {{opracowanie
 [[sprytny-zloczynca|Ishmael i Gregor]] podejrzewają, że Gałąź wróciła z Dongbaek do laboratorium. Ich rozumowanie zależy od tego, czy badacze rzeczywiście korzystają z jej Tłumienia. Nie widzą jeszcze ani Gałęzi, ani jej posiadaczki.
 }}
+
+## Po śmierci Dongranga
+
+{{opracowanie
+[[wymazanie-pamieci|Po śmierci Dongranga]] wszystkie umowy tracą moc, a jedynym warunkiem otrzymania Złotej Gałęzi było… — zdanie urywa się w zapisie i opowieść nie dokańcza, na jakich warunkach Gałąź miała trafić do załogi. Alfonso przedstawia Dongranga jako samowolnego pracownika i wymazuje Grzesznikom pamięć o Płaczącym Czymś; Dante pamięta mimo wymazania i milczy.
+}}
