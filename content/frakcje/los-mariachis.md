@@ -62,3 +62,13 @@ W [[dystrykt-10|Dystrykcie 10]] ich reguły obowiązują na [[kasyno-poziom-2|dr
 {{opracowanie
 W świecie [[szef-los-mariachis-sinclair|Sinclaira]] nowy członek ma poprawić szefowi humor. Wesoły i Żwawy zapewniają, że sami przeszli przez tę próbę. Kiedy pada słowo „piniata”, z głowy nowego tryska krew, a starsi koledzy gratulują mu przyjęcia do grona wodzirejów.
 }}
+
+## Nazwa
+
+{{kwerenda
+Mariachi to tradycyjny meksykański zespół muzyczny — i poszczególni jego muzycy — w tradycyjnych strojach *traje de charro* — krótkich kurtkach, często z haftami, i szerokich kapeluszach; zespoły grają muzykę meksykańską, śpiewaną albo instrumentalną. {{zrodlo tytul="mariachi — Wiktionary" adres="https://en.wiktionary.org/wiki/mariachi" data="2026-12-28"}}
+}}
+
+{{opracowanie
+Nazwa organizacji bierze słowo z tego stroju i muzyki: ludzie Los Mariachis stoją na sali kasyna w strojach mariachi, każą gościom tańczyć i witają ich okrzykiem „¡Olé!” ([[wesoly-mariachi|Wesoły mariachi]]; [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]).
+}}
