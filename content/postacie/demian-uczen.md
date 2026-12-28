@@ -56,6 +56,10 @@ Najpierw mówi, że Sinclair sam zmienił swój los. Chwilę później przyznaje
 
 ## Imię
 
+{{kwerenda
+Szkolnym kolegą Emila Sinclaira w powieści Hermanna Hessego jest Max Demian; powieść ukazała się w 1919 roku pod pseudonimem „Emil Sinclair”, czyli imieniem narratora. {{zrodlo tytul="Demian — Wikipedia" adres="https://en.wikipedia.org/wiki/Demian" data="2026-12-28"}}
+}}
+
 {{opracowanie
 W [[demian|powieści Hermanna Hessego]] imię szkolnego kolegi Emila Sinclaira jest też tytułem książki. W Calw to właśnie na czole nowego ucznia Sinclair dostrzega błysk. Zestawienie z opowieścią o znamieniu Kaina pozostawia otwarte pytanie o [[znak|Znak]].
 }}
