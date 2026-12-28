@@ -1,3 +1,7 @@
+## 2026-12-28 — Audyt po Canto IV: Podróże finału i plan kolejnych etapów
+
+Po finale [[docieranie|Canto IV]] kronika wraca do starszych kart: wpisano Podróże finałowe [[hong-lu|Hong Lua]] (listy Yi Sanga jako prośba o pomoc), [[sinclair|Sinclaira]], [[faust|Faust]], [[vergilius|Vergiliusa]], [[ishmael|Ishmael]] i [[ryoshu|Ryōshū]] — głosy, które w scenach 179–182 mówią w czasie rzeczywistym, a wcześniej kończyły się na pracowni łez — oraz podsekcję Canto IV [[kromer|Kromer]], której głos wraca tylko w paszy Dongranga. Rozpisano też roadmapę dalszego audytu całej kroniki (nowa wiedza w starszych kartach, weryfikacja 313 hipotez, hunting kontekstów) w `docs/plans/2026-12-28-audyt-po-canto-iv.md`.
+
 ## 2026-12-28 — Audyt finału Canto IV i domknięte wzmianki
 
 Przegląd finału Canto IV domknął wzmianki, których brakowało na kartach frakcji: [[k-corp|K Corp.]] mówi teraz o pracownikach podniesionych przez Złotą Gałąź i dwóch odmianach Dongranga w Głębi, [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]] o Kamelii Dongbaek i odrodzonym sprzęcie Marile’a, a [[lobotomy-corporation|dawne L Corp.]] o anomaliach lochu etapu 4-54. [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażony Poborca]] nie uchodzi już za pracownika N Corp.: to ciało obce podszyte pod poborcę T Corp. Doprecyzowano też analizy [[wieczor-romantechniki|Wieczoru Romantechniki]], [[spelniona-umowa|Spełnionej umowy]] i [[kuchnia-przetrwania|Kuchni przetrwania]]. Szczegóły w audytach `docs/audits/2026-12-28-pr-21.md` i `docs/audits/2026-12-28-petla-jakosci.md`.
