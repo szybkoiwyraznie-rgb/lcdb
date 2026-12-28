@@ -14,6 +14,14 @@ frakcje: [lcb, limbus-company, k-corp]
 watki: [kamery-w-gniezdzie]
 pojecia: [anomalie]
 sekcje_analizy: ["Dziesięć metrów → Dziesięć metrów"]
+interpretacje:
+  - data: "2026-12-28 23:59"
+    fragment: "Analiza"
+    zmiana: "Pąk ujawnia widza nagrań z ulicy — Dongrang odtwarza paszę audiowizualną; nakaz odległości nadal bez wyjaśnienia."
+    pewnosc_poprzedniego: 70
+    pewnosc: 70
+    poprzednio: |
+      Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni.
 utworzono: 2026-12-12
 ---
 
@@ -72,5 +80,5 @@ Drony ustawiły się teraz w szyku i utworzyły coś w rodzaju muru, jakby nie c
 }}
 
 {{model pewnosc=70 pytanie="Czy drony mają pilnować także tego, kto może podejść do ofiar?"
-Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni.
+Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni. W [[pak|Pąku]] Dongrang każe odtworzyć paszę audiowizualną z nagrań dronów z tamtej walki na ulicy, więc ujęcia miały konkretnego widza; sam nakaz odległości nadal nie ma wyjaśnienia poza stałym zakazem.
 }}
