@@ -75,3 +75,9 @@ W [[kontrakt-w-ciemnym-lesie|lesie]] Dante nie mógł przypomnieć sobie nawet t
 - Zostaje mnóstwo pytań: dlaczego tylko mnie nie wymazano pamięci i dlaczego w takim razie nie pamiętam samej procedury?
 :::
 }}
+
+## Po finale Canto IV
+
+{{opracowanie
+[[wymazanie-pamieci|Po śmierci Dongranga]] Alfonso przeprowadza tę samą procedurę na Grzesznikach. Wszystkie wspomnienia o Płaczącym Czymś zostają usunięte: każdy pamięta, że widział w laboratorium coś, ale nikt nie potrafi sobie przypomnieć, co to dokładnie było, jak pozyskuje się łzy ani jak produkuje się pociski HP. Dante znów pamięta mimo wymazania i postanawia milczeć ([[dante|Dante]]).
+}}

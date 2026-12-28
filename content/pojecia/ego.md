@@ -206,3 +206,7 @@ W historii [[lobotomy-e-g-o-czerwony-arkusz-sinclair|Sinclaira z Sojuszu]] pada 
 {{opracowanie
 [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]] w rękach Sojuszu wciąż budzą obawę przed Korozją. Faust przypuszcza, że pod osłoną [[tlumienie-qliphoth|Tłumienia]] można było wielokrotnie zbliżać się do tej granicy i uczyć się zawczasu ją rozpoznawać.
 }}
+
+{{opracowanie
+W finale E.G.O wraca po obu stronach laboratorium. [[dongbaek|Dongbaek]] staje przeciw Grzesznikom jako [[dongbaek-e-g-o-kamelia|Rozkwitłe E.G.O::Kamelia]]: jej umysł „jeszcze nigdy tak nie rozkwitł”, a ona sama, jako Rozkwitłe E.G.O::Kamelia, zapowiada, że zostawi po sobie jutro gęste i żyzne jak opadłe płatki ([[pak|Pąk]]). Naprzeciw niej [[dongrang|Dongrang]] kończy jako [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]]: jego technika, przyssawszy się do szkła Koła Dziewięciu, każe przestać czuć, bo płakać za zbolałe i smutne serca — to jego zadanie ([[docieranie|Docieranie]]).
+}}
