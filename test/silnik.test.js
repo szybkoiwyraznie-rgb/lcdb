@@ -877,6 +877,34 @@ test('Przeciwnicy oraz Anomalie i Zniekształcenia: osobne typy, szkielet strony
     { etap: '1-2', epizod: 'e2', rozdzial: 'canto-i', ciosy: ['Pchnięcie'] },
   ]);
 
+  // Kolizja numerów etapów między rozdziałami (Intervallo I i II): o scenie etapu z zestawienia
+  // rozstrzyga slug rozdziału w nazwie archiwum, nie kolejność globalna scen.
+  const kolizjaStrony = [
+    { typ: 'epizod', slug: 'ea', rozdzial: 'intervallo-a' },
+    { typ: 'epizod', slug: 'eb', rozdzial: 'intervallo-b' },
+    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, epizod: 'ea' },
+    { typ: 'scena', slug: 'sb2', numer_sceny: '2', kolejnosc: 9, epizod: 'eb' },
+  ];
+  const kolizjaZapisy = new Map([
+    ['rozgrywka/zapisy/2026-01-03-003-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy B\n'],
+    ['rozgrywka/zapisy/2026-01-04-004-intervallo-a-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy A\n'],
+  ]);
+  const kolizja = starciaZZestawien(kolizjaZapisy, kolizjaStrony);
+  assert.deepEqual(kolizja.get('Nowy A'), [{ etap: '2', epizod: 'ea', rozdzial: 'intervallo-a', ciosy: [] }]);
+  assert.deepEqual(kolizja.get('Nowy B'), [{ etap: '2', epizod: 'eb', rozdzial: 'intervallo-b', ciosy: [] }]);
+  // Zestawienie nazywa rozdział bez sceny o tym numerze: etap nie łapie sceny innego rozdziału
+  // (przypadek ochroniarzy z Etapu 2 Intervallo I, gdy Intervallo II ma własną scenę „2”).
+  const kolizjaStronyBezScenyB = [
+    { typ: 'epizod', slug: 'ea', rozdzial: 'intervallo-a' },
+    { typ: 'epizod', slug: 'eb', rozdzial: 'intervallo-b' },
+    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, epizod: 'ea' },
+    { typ: 'scena', slug: 'sb3', numer_sceny: '3', kolejnosc: 9, epizod: 'eb' },
+  ];
+  const bezSceny = starciaZZestawien(new Map([
+    ['rozgrywka/zapisy/2026-01-05-005-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy C\n'],
+  ]), kolizjaStronyBezScenyB);
+  assert.deepEqual(bezSceny.get('Nowy C'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
+
   // Brama: brak karty, podwójny tytuł i rozdział bez podsekcji w „Starciach”.
   const karty = [
     ...strony,

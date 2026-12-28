@@ -858,9 +858,19 @@ export function starciaZZestawien(zapisy, strony = []) {
   for (const scena of sceny) {
     if (!poczatekEpizodu.has(scena.epizod)) poczatekEpizodu.set(scena.epizod, scena.kolejnosc);
   }
-  const scenaEtapu = (etap) => {
+  const scenaEtapu = (etap, sciezka = '') => {
     const wzor = new RegExp(`^${String(etap).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
-    return sceny.find((s) => wzor.test(String(s.numer_sceny ?? ''))) ?? null;
+    const trafione = sceny.filter((s) => wzor.test(String(s.numer_sceny ?? '')));
+    if (trafione.length === 0) return null;
+    // Numery etapów powtarzają się między rozdziałami (Intervallo I i II mają etapy 1, 2, …),
+    // a nazwa archiwum zestawienia niesie slug rozdziału — scena z tego rozdziału wygrywa.
+    // Gdy ścieżka nazywa rozdział, a żadna jego scena numeru nie ma, zwracamy null,
+    // żeby zadziałał fallback `etapy_bez_fabuly` (jak u ochroniarzy z Etapu 2 Intervallo I).
+    const rozdzialySciezki = new Set(
+      [...new Set([...epizody.values()].map((e) => e?.rozdzial).filter(Boolean))]
+        .filter((r) => new RegExp(`(^|[-/])${String(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=[-./]|$)`).test(String(sciezka))));
+    if (rozdzialySciezki.size === 0) return trafione[0];
+    return trafione.find((s) => rozdzialySciezki.has(epizody.get(s.epizod)?.rozdzial)) ?? null;
   };
   const wynik = new Map();
   for (const [sciezka, tekst] of zapisy ?? []) {
@@ -868,7 +878,7 @@ export function starciaZZestawien(zapisy, strony = []) {
     for (const e of rozbierzPrzeciwnikow(tekst)) {
       const etap = e.numer ?? etapZNazwyArchiwum(sciezka);
       if (!etap) continue;
-      const scena = scenaEtapu(etap);
+      const scena = scenaEtapu(etap, sciezka);
       // Etap bez fabuły (uzupełnienie ADR 0019, LC_2_10-11): rozdział i epizód bierze się
       // z rozegranego epizodu, który jawnie deklaruje ten etap (`etapy_bez_fabuly`).
       const epizodBezFabuly = scena ? null : strony.find((s) => s?.typ === 'epizod' && s.status === 'rozegrane'
