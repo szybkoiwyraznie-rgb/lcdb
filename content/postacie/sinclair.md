@@ -376,6 +376,11 @@ Sinclair widzi Wielkie Jezioro po raz pierwszy w życiu — znał je tylko ze s�
 Sinclair tłumaczy reszcie, że „C.T.” od [[ryoshu|Ryōshū]] znaczy pytanie, co to takiego, gdy przy warsztacie zjawiają się Mika i Rain. [[outis|Outis]] podejrzewa szpiegów, lecz [[faust|Faust]] ucina: współpracują.
 }}
 
+{{opracowanie
+Sinclair krzyczy „Tam! Na zewnątrz!”, gdy krab z kontenerem runie na załogę, a mutanci wyglądają mu jak Anomalia albo Zniekształcenie. Przy przeróbce powstrzymuje [[rodion|Rodion]] przed straszeniem innych ramieniem.
+}}
+
+
 ## Relacje
 
 {{opracowanie

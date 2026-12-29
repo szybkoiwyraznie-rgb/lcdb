@@ -21,6 +21,11 @@ Rain towarzyszy Mice przy warsztacie i pilnuje grzeczności wobec klientów. Nos
 W [[smieciokraby|górach złomu]] Zaułków [[dystrykt-21|Dystryktu 21]] Rain podchodzi z Miką do Grzeszników i ucisza ją, gdy ta zapyta wprost, czy ma być grzeczna. Na pytanie Outis o przedstawienie się odpowiada, czy nie przekazano im informacji. Potem sprawdza wizytówkę LCC B.
 }}
 
+{{opracowanie
+Rain opowiada ekipie historię warsztatu za Olgę: Fikserzy z Biblioteki, powrót bez Ani Miki, ani Raina, zbieranie złomu i handel nim na jedzenie. Przy przeróbce dolicza tylne koła.
+}}
+
+
 ## Relacje
 
 {{opracowanie

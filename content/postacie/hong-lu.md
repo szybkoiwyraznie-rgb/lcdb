@@ -191,6 +191,11 @@ W inscenizacji Głębi Jaźni gra brata Young-jiego: w [[dociekanie|Dociekaniu]]
 {{opracowanie
 Hong Lu chętnie odpocząłby nad Wielkim Jeziorem — miłe doświadczenie, jak mówi. Na łasze zauważa granicę wód: prywatna plaża obok ma zupełnie inny kolor wody niż zielone błoto Zaułków ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+Hong Lu zauważa, że jego babcia kolekcjonowała zmutowane zwierzęta, lecz takiego stworzenia widzi pierwszy raz.
+}}
+
 ## Relacje
 
 {{opracowanie

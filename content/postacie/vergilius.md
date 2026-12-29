@@ -262,6 +262,11 @@ Vergilius ujawnia cel ostateczny dopiero w tunelu: filię dawnego L Corp. w U Co
 Vergilius ujawnia umowę z warsztatem: zawczasu znaleziono odpowiedni warsztat i zawarto umowę na przeróbkę autobusu w statek, który wytrzyma na [[wielkie-jezioro|Wielkim Jeziorze]].
 }}
 
+{{opracowanie
+Vergilius tytułuje Olgę Fikserką 5. stopnia i notuje powroty z Biblioteki bez określonej kolejności. Zadanie przy przeróbce nazywa prostszym i łatwiejszym niż zdobycie Złotej Gałęzi.
+}}
+
+
 ## Relacje
 
 {{opracowanie

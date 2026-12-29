@@ -35,3 +35,21 @@ Skrzydło zarządzające [[dystrykt-21|Dystryktem 21]] nad [[wielkie-jezioro|Wie
 - Rozciąga się na Wielkim Jeziorze; sądząc po mapie, większość ważnych obiektów leży na samym Wielkim Jeziorze.
 :::
 }}
+
+{{opracowanie
+Przy przeróbce autobusu Mika wyjaśnia łączenie złomu przy użyciu [[osobliwosc|Osobliwości]] U Corp., a [[faust|Faust]] nazywa kamerton rezonansowy wprost. [[ishmael|Ishmael]] dopowiada, jak kamerton działa: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+}}
+
+{{dostawa
+:::zapis
+**Mika:** …jeśli połączy się go przy użyciu Osobliwości U Corp., będzie działał tak, jakby od początku był częścią tego autobusu.
+**Rodion:** U Corp.…? Ich Osobliwość to nie była czasem jakaś technologia idealnego pakowania jedzenia?
+**Rodion:** Coś, co sprawia, że do otwarcia zawartość w ogóle się nie zmienia… no nie? Jadałam kiedyś sporo ich konserw, uratowały mi skórę…
+**Rain:** Mówi pani zupełnie jak szefowa… W każdym Gnieździe może być kilka różnych technologii opartych na Osobliwości.
+**Faust:** …Wystarczy wykorzystać zasadę działania, by na bazie podstawowej Osobliwości opatentować w A Corp. dowolnie wiele zastosowań. U Corp. słynie z technologii pakowania konserwującej stan, a także z kamertonu rezonansowego.
+**Ishmael:** Kamerton rezonansowy…
+**Ishmael:** Tak samo jak z nim…
+**Ishmael:** Przywiera, zrasta się ze wszystkim…
+**Ishmael:** I w końcu wszystko pochłonie… jakby nigdy tego nie było…
+:::
+}}

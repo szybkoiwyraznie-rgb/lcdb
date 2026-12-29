@@ -1,3 +1,7 @@
+## 2026-12-29 — Stocznia Trzonowiec i kamerton
+
+W Stoczni Trzonowiec [[olga|Olga]] spada na głowę [[ostry-smieciokrab|króla śmieciokrabów]] z harpunem, a [[mika|Mika]] wycenia [[mephistopheles|Mephistophelesa]]: wszystko do rozbiórki prócz silnika. [[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów, a przy przeróbce na wieść o kamertonie rezonansowym żąda zmiany kolejności — najpierw Złote Gałęzie w innych filiach ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+
 ## 2026-12-29 — Śmieciokraby i warsztat nad jeziorem
 
 Po walce w górach złomu [[ishmael|Ishmael]] wykłada, czym są [[ostry-smieciokrab|śmieciokraby]]: bestie, które przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń. Sama chodzi z ponurą miną i urywa zdanie o ważniejszej, groźniejszej rzeczy. Przy warsztacie zjawiają się [[mika|Mika]] i [[rain|Rain]], a [[faust|Faust]] wyjaśnia cel: [[u-corp|U Corp.]] to Gniazdo ze statków na [[wielkie-jezioro|Wielkim Jeziorze]], dokąd [[mephistopheles|Mephistopheles]] nie dotrze. [[vergilius|Vergilius]] zdradza umowę na przeróbkę autobusu ([[smieciokraby|Śmieciokraby?]]).

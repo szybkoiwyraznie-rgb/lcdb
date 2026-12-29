@@ -335,6 +335,11 @@ Faust prowadzi objaśnienia drogi: drogi Gniazd znaczą korki, Zaułki w znanych
 Faust przedstawia przybyszów jako współpracowników i zabiera ich do warsztatu. Wyjaśnia cel wprost: [[u-corp|U Corp.]] to Gniazdo ze statków na [[wielkie-jezioro|Wielkim Jeziorze]], dokąd Mephistopheles w obecnej postaci nie dotrze, więc autobus czeka przeróbka.
 }}
 
+{{opracowanie
+Faust przedstawia Olgę i Stocznię Trzonowiec, rozstrzyga, że śmieciokraby to żywe mutanty, nie Anomalie ani Zniekształcenia, a przy przeróbce nazywa kamerton rezonansowy wprost.
+}}
+
+
 ## Relacje
 
 {{opracowanie

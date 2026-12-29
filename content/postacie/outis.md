@@ -264,6 +264,11 @@ Outis trafia w sedno granicy między plażą a łachą jednym zdaniem: granica w
 Przy warsztacie Outis podejrzewa Mikę i Raina o szpiegostwo pod wiarygodną przykrywką i żąda przedstawienia się. [[faust|Faust]] ucina, że to osoby, z którymi tym razem współpracują, a Rain sprawdza wizytówkę LCC B.
 }}
 
+{{opracowanie
+Outis zna się na warsztacie po wojnie i krzyczy „Rozproszyć się na boki!”, gdy krab z kontenerem runie na załogę. Potem podejrzewa Mikę i Raina o szpiegostwo pod przykrywką.
+}}
+
+
 ## Relacje
 
 {{opracowanie

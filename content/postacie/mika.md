@@ -21,6 +21,11 @@ Mika pracuje przy warsztacie, do którego przyjeżdża autobus. Nosi kombinezon 
 W [[smieciokraby|górach złomu]] Zaułków [[dystrykt-21|Dystryktu 21]] Mika podchodzi do Grzeszników z towarzyszami w kombinezonach roboczych, jeszcze zanim tamci się przedstawią. Rain upomina ją za zuchwałość wobec klientów, a ona odpowiada, że szpiedzy mieliby przemyślniejszą metodę. Gdy wszystko się zgadza, chce wracać do warsztatu i tam pogadać.
 }}
 
+{{opracowanie
+Mika wraca z wyceną: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć. Sposób przeróbki jest — potrzeba części, a przy łączeniu złomu użyje Osobliwości U Corp.
+}}
+
+
 ## Relacje
 
 {{opracowanie

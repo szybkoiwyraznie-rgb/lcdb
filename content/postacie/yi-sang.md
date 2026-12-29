@@ -290,6 +290,11 @@ Po śmierci Dongranga i wymazaniu pamięci Grzeszników o Płaczącym Czymś Yi 
 {{opracowanie
 Yi Sang marzy najprościej ze wszystkich: położyć się na ciepłym piasku plaży i patrzeć w niebo. Zamiast tego autobus zajeżdża na śmierdzącą łachę złomu, a on patrzy na potwora wstającego zza sterty razem z resztą ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+Yi Sang wtrąca się w kłótnię Ishmael i Heathcliffa donośniej, niż Dante kiedykolwiek u niego słyszał, i prosi o odpoczynek, bo pierwszy cel osiągnięto.
+}}
+
 ## Relacje
 
 {{opracowanie

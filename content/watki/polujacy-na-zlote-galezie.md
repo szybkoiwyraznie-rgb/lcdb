@@ -77,6 +77,10 @@ W filii D-02, gdy głowa [[yuri|Yuri]] wypluwa złotą gałązkę, odzywają si�
 Po sprawie w K Corp. [[vergilius|Vergilius]] nazywa wreszcie cel ostateczny wyprawy: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. Dotąd trasa wiązała się z losami pasażerów bez podawania celu ([[nucenie|Nucenie]]); teraz [[ishmael|Ishmael]] reaguje na nazwę jak na wyrok — pyta, czy to już jej kolej ([[plaza-za-tunelem|Plaża za tunelem]]).
 }}
 
+{{opracowanie
+Przy przeróbce autobusu w Stoczni Trzonowiec [[ishmael|Ishmael]] żąda zmiany kolejności: najpierw Złote Gałęzie w innych filiach, a wyprawa do Jeziora ma ruszać dopiero po odpowiednio długim czasie ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+}}
+
 ## Druga grupa
 
 {{dostawa

@@ -399,6 +399,11 @@ Dwa tygodnie po sprawie w K Corp. Dante męczy się korkami Gniazda i dopiero w 
 W [[smieciokraby|górach złomu]] przy warsztacie Dante dziwi się, czemu Mika i Rain mówią o nich jak o klientach, a na widok obskurnego warsztatu zaczyna wątpić w finanse firmy. [[faust|Faust]] wyjaśnia, że cel, [[u-corp|U Corp.]], to Gniazdo ze statków, dokąd Mephistopheles nie dotrze.
 }}
 
+{{opracowanie
+W Stoczni Trzonowiec Dante dowiaduje się, że Mika nie odważy się grzebać w silniku Mephistophelesa, a cała reszta pójdzie do rozbiórki. Przy przeróbce potwierdza prośbę [[yi-sang|Yi Sanga]] o odpoczynek po pierwszym osiągniętym celu.
+}}
+
+
 ## Relacje
 
 {{opracowanie

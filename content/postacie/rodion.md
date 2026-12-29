@@ -284,6 +284,11 @@ Rodion radzi pociągi Warp W Corp. zamiast korków i budzi wspomnienie lustrzane
 Rodion żartuje, że ostatnia firmowa kolacja aż tak nadwyrężyła budżet, skoro warsztat wygląda tak obskurnie. [[dante|Dante]] przyznaje, że sam zaczął się zastanawiać nad finansami firmy.
 }}
 
+{{opracowanie
+Rodion nazywa Olgę typem robiącym wszystko na odczepnego, przypomina konserwy U Corp., które uratowały jej skórę, a przy przeróbce strzyka jej ramię od roboty.
+}}
+
+
 ## Relacje
 
 {{opracowanie

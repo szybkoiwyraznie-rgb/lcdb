@@ -318,6 +318,11 @@ Heathcliff szydzi z marzeń o plaży łagodnie: siatkówka z Don Quixote to moż
 Heathcliff pyta wprost, co to za robalo-kraby, a [[gregor|Gregor]] odgryza się o manii prześladowczej. Zaraz potem przy warsztacie zjawiają się Mika i Rain, a [[ishmael|Ishmael]] wykłada, czym są śmieciokraby.
 }}
 
+{{opracowanie
+Heathcliff słyszy od Olgi, że rozwalić trzeba łeb, a przy przeróbce kłóci się z [[ishmael|Ishmael]] o to, czy powroty dzięki Zegarowemu Łbu znaczą, że zima im nie grozi.
+}}
+
+
 ## Relacje
 
 {{opracowanie
