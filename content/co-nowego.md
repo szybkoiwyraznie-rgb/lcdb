@@ -1,3 +1,7 @@
+## 2026-12-29 — Śmieciokraby i warsztat nad jeziorem
+
+Po walce w górach złomu [[ishmael|Ishmael]] wykłada, czym są [[ostry-smieciokrab|śmieciokraby]]: bestie, które przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń. Sama chodzi z ponurą miną i urywa zdanie o ważniejszej, groźniejszej rzeczy. Przy warsztacie zjawiają się [[mika|Mika]] i [[rain|Rain]], a [[faust|Faust]] wyjaśnia cel: [[u-corp|U Corp.]] to Gniazdo ze statków na [[wielkie-jezioro|Wielkim Jeziorze]], dokąd [[mephistopheles|Mephistopheles]] nie dotrze. [[vergilius|Vergilius]] zdradza umowę na przeróbkę autobusu ([[smieciokraby|Śmieciokraby?]]).
+
 ## 2026-12-28 — Plaża za tunelem i zielona łacha
 
 Po dwóch tygodniach jazdy przez korki Gniazda [[plaza-za-tunelem|Mephistopheles]] wyjeżdża za tunelem nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]], a [[vergilius|Vergilius]] wyjawia cel ostateczny: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. [[ishmael|Ishmael]] na tę nazwę milknie posępnie. Zamiast kąpieli czeka punkt pośredni — zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie porusza się radio, a zza sterty wstaje śmieciokrab ([[zielona-lacha|Łacha złomu]]).

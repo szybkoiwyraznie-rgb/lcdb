@@ -279,6 +279,11 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 {{opracowanie
 Rodion radzi pociągi Warp W Corp. zamiast korków i budzi wspomnienie lustrzanego pociągu, po którym w autobusie zapada ponura cisza. Nad Jeziorem marzy o opalaniu na długim leżaku; na łasze ze zdumienia wyjąkuje tylko pytanie, co to ma być ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+Rodion żartuje, że ostatnia firmowa kolacja aż tak nadwyrężyła budżet, skoro warsztat wygląda tak obskurnie. [[dante|Dante]] przyznaje, że sam zaczął się zastanawiać nad finansami firmy.
+}}
+
 ## Relacje
 
 {{opracowanie

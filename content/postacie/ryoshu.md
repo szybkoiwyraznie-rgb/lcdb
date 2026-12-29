@@ -208,6 +208,11 @@ Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlo
 {{opracowanie
 Ryōshū nie płacze nad utraconą plażą: zielona łacha Zaułków ma dla niej pewien urok. Mówi to krótko i bez ogródek, po czym patrzy na stertę złomu, z której wstaje potwór ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+W górach złomu Ryōshū mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłumaczy reszcie, że pyta, co to takiego. Zjawiają się Mika i Rain w kombinezonach roboczych.
+}}
+
 ## Relacje
 
 {{opracowanie

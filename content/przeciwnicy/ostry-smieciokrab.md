@@ -24,5 +24,5 @@ Kłak przebija ciało przeciwnika. Wślizg skorupą! u Ostrego śmieciokraba tni
 ### Intervallo II
 
 {{opracowanie
-Grzesznicy spotykają śmieciokraby po raz pierwszy na zielonej łasze w Zaułkach Dystryktu 21 ([[zielona-lacha|Łacha złomu]]). Na stercie złomu stoją razem trzy odmiany: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] i [[twardy-smieciokrab|Twardy śmieciokrab]].
+Grzesznicy spotykają śmieciokraby po raz pierwszy na zielonej łasze w Zaułkach Dystryktu 21 ([[zielona-lacha|Łacha złomu]]). Na stercie złomu stoją razem trzy odmiany: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] i [[twardy-smieciokrab|Twardy śmieciokrab]]. Dalej, w górach złomu, stado wraca silniejsze i występuje naraz w sześciu osobnikach ([[smieciokraby|Śmieciokraby?]]).
 }}

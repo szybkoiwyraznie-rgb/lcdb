@@ -224,7 +224,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 41, 'czterdzieści jeden Tożsamości z podstawy');
+  assert.equal(standard.length, 42, 'czterdzieści dwie Tożsamości z podstawy');
   assert.ok(standard.includes('agent-porzadkowy-2-poziomu-w-corp-meursault'));
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
   assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
@@ -238,9 +238,10 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'poludniowa-sekcja-5-stowarzyszenia-shi-heathcliff', 'poludniowa-sekcja-5-stowarzyszenia-shi-ishmael',
   ], 'Shi: dyrektorka i dwie odrębne Tożsamości Sekcji 5');
   assert.deepEqual(slugi('frakcje=stowarzyszenie-liu&przypisanie=Standard').sort(), [
+    'poludniowa-sekcja-4-stowarzyszenia-liu-ishmael',
     'poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu',
     'poludniowa-sekcja-6-stowarzyszenia-liu-gregor', 'poludniowa-sekcja-6-stowarzyszenia-liu-meursault',
-  ], 'obie Tożsamości Sekcji 6 Liu mimo wspólnego tytułu');
+  ], 'trzy Sekcje Liu i obie Tożsamości Sekcji 6 mimo wspólnego tytułu');
   assert.deepEqual(slugi('frakcje=w-corp&przypisanie=Standard').sort(), [
     'agent-porzadkowy-2-poziomu-w-corp-faust', 'agent-porzadkowy-2-poziomu-w-corp-hong-lu',
     'agent-porzadkowy-2-poziomu-w-corp-meursault',
@@ -470,7 +471,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 37, 'dwanaście podstawowych i dwadzieścia pięć wyłącznych E.G.O');
+  assert.equal(ega.length, 38, 'dwanaście podstawowych i dwadzieścia sześć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -487,7 +488,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
 
   // Kolejność z pola `kolejnosc` — kafelek pierwszego E.G.O stoi przed drugim na stronie Grzesznika.
   const podwojne = Object.values(strony).filter((s) => s.typ === 'ego' && s.grzesznik === 'yi-sang');
-  assert.equal(podwojne.length, 3);
+  assert.equal(podwojne.length, 4);
   assert.equal(parsujHash('#/ego/nie-ma-takiego').nazwa, 'encja');
   assert.match(wyrenderujWidok(parsujHash('#/ego/nie-ma-takiego')), /Nie ma takiej karty/);
 });
@@ -508,8 +509,8 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   for (const e of ega) {
     assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`).sort(), ega.filter((x) => x.grzesznik === e.grzesznik).map((x) => x.slug).sort(), `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
   }
-  assert.equal(slugi('przypisanie=Standard').length, 19, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą i obie Latarnie to Standard');
-  assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 2, 'filtry łączą się w zapytaniu');
+  assert.equal(slugi('przypisanie=Standard').length, 20, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą, obie Latarnie i Rozdzieracz Wymiarów to Standard');
+  assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 3, 'filtry łączą się w zapytaniu');
 
   // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
   const kolejnosc = [...html.matchAll(/#\/ego\/([a-z0-9-]+)/g)].map((m) => m[1]);

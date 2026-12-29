@@ -394,6 +394,11 @@ Przy kolacji w Gnieździe K Corp. [[demian-uczen|Demian]] zagaduje Dantego o Lus
 {{opracowanie
 Dwa tygodnie po sprawie w K Corp. Dante męczy się korkami Gniazda i dopiero w tunelu słyszy cel ostateczny wyprawy. Zauważa nagły posępny nastrój Ishmael, lecz zostawia jej chwilę ciszy; plaża budzi w załodze gorączkę odpoczynku, a punkt pośredni gasi ją na zielonej łasze, gdzie Dante jako pierwszy nazywa miejsce pytaniem ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+W [[smieciokraby|górach złomu]] przy warsztacie Dante dziwi się, czemu Mika i Rain mówią o nich jak o klientach, a na widok obskurnego warsztatu zaczyna wątpić w finanse firmy. [[faust|Faust]] wyjaśnia, że cel, [[u-corp|U Corp.]], to Gniazdo ze statków, dokąd Mephistopheles nie dotrze.
+}}
+
 ## Relacje
 
 {{opracowanie

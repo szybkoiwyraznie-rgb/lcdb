@@ -313,6 +313,11 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 {{opracowanie
 Heathcliff szydzi z marzeń o plaży łagodnie: siatkówka z Don Quixote to może być niezła zabawa. Na łasze nie dowierza, że radio się poruszyło — aż krótki krzyk i widok potwora na stercie złomu każą patrzeć wszystkim ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+Heathcliff pyta wprost, co to za robalo-kraby, a [[gregor|Gregor]] odgryza się o manii prześladowczej. Zaraz potem przy warsztacie zjawiają się Mika i Rain, a [[ishmael|Ishmael]] wykłada, czym są śmieciokraby.
+}}
+
 ## Relacje
 
 {{opracowanie

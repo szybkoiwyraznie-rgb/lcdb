@@ -330,6 +330,11 @@ W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Faust mówi o dziecku podobnym do
 {{opracowanie
 Faust prowadzi objaśnienia drogi: drogi Gniazd znaczą korki, Zaułki w znanych przejściach skracają wszystko, a po tunelu nie ma korków, bo to już nie Gniazdo. Przekazuje Dantego pytanie o cel podróży i na łasze wyjaśnia, że Zaułki to cały obszar Dystryktu poza Gniazdem, nie uliczki między budynkami ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+{{opracowanie
+Faust przedstawia przybyszów jako współpracowników i zabiera ich do warsztatu. Wyjaśnia cel wprost: [[u-corp|U Corp.]] to Gniazdo ze statków na [[wielkie-jezioro|Wielkim Jeziorze]], dokąd Mephistopheles w obecnej postaci nie dotrze, więc autobus czeka przeróbka.
+}}
+
 ## Relacje
 
 {{opracowanie

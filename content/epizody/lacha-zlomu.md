@@ -6,7 +6,7 @@ rozdzial: intervallo-ii-m-o-r-z-e
 kolejnosc: 1
 rodzaj: glowny
 status: w-toku
-sceny: [plaza-za-tunelem, zielona-lacha]
+sceny: [plaza-za-tunelem, zielona-lacha, smieciokraby]
 postacie: [dante, faust, vergilius, charon, rodion, don-quixote, sinclair, meursault, ishmael, gregor, hong-lu, yi-sang, heathcliff, ryoshu, outis]
 miejsca: [mephistopheles]
 dzielnice: [wielkie-jezioro, dystrykt-21]

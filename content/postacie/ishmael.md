@@ -57,6 +57,13 @@ interpretacje:
     pewnosc: 95
     poprzednio: |
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Ishmael. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+  - data: "2026-12-29 23:59"
+    fragment: "Podróż"
+    zmiana: "Śmieciokraby zna jak dobrze znane stwory Zaułków U Corp. i wykłada o nich bez zawahania; ponura mina trwa, a zdanie o czymś ważniejszym urywa."
+    pewnosc_poprzedniego: 50
+    pewnosc: 65
+    poprzednio: |
+      Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
 utworzono: 2026-11-27
 ---
 
@@ -345,9 +352,14 @@ W tej samej odsłonie Ishmael wspomina identyfikatory jako pierwszą technikę, 
 Droga nad Wielkie Jezioro odsłania jej nową ranę. Na nazwę celu ostatecznego — filii dawnego L Corp. w U Corp. — podskakuje jak przywołana po imieniu: pyta, czy to już jej kolej, mówi, że jeszcze nikt nie jest gotowy, i prosi o chwilę ciszy. Na łasze nazywa miejsce wprost: Dystrykt 21, Zaułki, U Corp. — i dopowiada, że spokojne miejsca nad Jeziorem to zwykle teren Gniazda ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
 
-{{model pewnosc=50 pytanie="Co wie Ishmael o U Corp. i filii, do której jadą?"
-Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
+{{model pewnosc=65 pytanie="Co wie Ishmael o U Corp. i filii, do której jadą?"
+Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost.
 }}
+
+{{opracowanie
+Ishmael wykłada po walce, czym są śmieciokraby: przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń, a z dnia na dzień jest ich coraz więcej. Sama chodzi z ponurą miną i urywa zdanie o ważniejszej, groźniejszej rzeczy. Przy warsztacie dodaje, że warunki na [[wielkie-jezioro|Wielkim Jeziorze]] zmieniają się z minuty na minutę.
+}}
+
 ## Relacje
 
 {{opracowanie
