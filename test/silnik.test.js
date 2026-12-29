@@ -904,6 +904,21 @@ test('Przeciwnicy oraz Anomalie i Zniekształcenia: osobne typy, szkielet strony
     ['rozgrywka/zapisy/2026-01-05-005-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy C\n'],
   ]), kolizjaStronyBezScenyB);
   assert.deepEqual(bezSceny.get('Nowy C'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
+  // Etap bez fabuły w epizodzie trwającym: deklaracja działa, gdy epizod ma scenę po etapie;
+  // bez późniejszej sceny etap zostaje bez przypisania (ADR 0044).
+  const wTok = [
+    { typ: 'epizod', slug: 'ec', rozdzial: 'intervallo-c', status: 'w-toku', etapy_bez_fabuly: ['2'] },
+    { typ: 'scena', slug: 'sc1', numer_sceny: '1', kolejnosc: 1, epizod: 'ec' },
+    { typ: 'scena', slug: 'sc3', numer_sceny: '3', kolejnosc: 3, epizod: 'ec' },
+  ];
+  const wTokStarcia = starciaZZestawien(new Map([
+    ['rozgrywka/zapisy/2026-01-06-006-intervallo-c-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy D\n'],
+  ]), wTok);
+  assert.deepEqual(wTokStarcia.get('Nowy D'), [{ etap: '2', epizod: 'ec', rozdzial: 'intervallo-c', ciosy: [] }]);
+  const wTokBezSceny = starciaZZestawien(new Map([
+    ['rozgrywka/zapisy/2026-01-06-006-intervallo-c-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy D\n'],
+  ]), wTok.filter((s) => s.slug !== 'sc3'));
+  assert.deepEqual(wTokBezSceny.get('Nowy D'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
 
   // Brama: brak karty, podwójny tytuł i rozdział bez podsekcji w „Starciach”.
   const karty = [
