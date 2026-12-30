@@ -174,7 +174,7 @@ To mówiąc, Mika wskazała gdzieś daleko…
 ### Ludzie ze stoczni
 
 {{opracowanie
-W Stoczni Trzonowiec Mika ogląda autobus, a Rain zajmuje się gośćmi. [[outis|Outis]] zna się na warsztacie po wojnie, lecz nagły łomot — alarm Mephistophelesa — przerywa rozmowę. Na zewnątrz stoi krab z olbrzymim kontenerem na grzbiecie; [[meursault|Meursault]] prostuje: nie podobny, lecz ten sam gatunek. Ktoś jeszcze nieznany każe rozwalić łeb, na pancerzu rozbłyskuje światło, a po chwili nieznana postać z harpunem zeskakuje na ziemię. Dopiero później [[faust|Faust]] przedstawia Olgę i resztę załogi warsztatu.
+W Stoczni Trzonowiec Mika ogląda autobus, a Rain zajmuje się gośćmi. [[outis|Outis]] zna się na warsztacie po wojnie, lecz nagły łomot — alarm Mephistophelesa — przerywa rozmowę. Na zewnątrz stoi [[krol-smieciokrabow|Król śmieciokrabów]], krab z olbrzymim kontenerem na grzbiecie; [[meursault|Meursault]] prostuje: nie podobny, lecz ten sam gatunek. Ktoś jeszcze nieznany każe rozwalić łeb, na pancerzu rozbłyskuje światło, a po chwili nieznana postać z harpunem zeskakuje na ziemię. Dopiero później [[faust|Faust]] przedstawia Olgę i resztę załogi warsztatu.
 }}
 
 {{opracowanie
