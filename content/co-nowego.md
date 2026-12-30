@@ -1,3 +1,7 @@
+## 2026-12-30 — Vergilius na postoju
+
+Na postoju przed przeróbką autobusu [[vergilius|Vergilius]] przeprasza [[olga|Olgę]] za zamieszanie, zleca załodze zebranie części i wysyła wszystkich nad morze, a sam zostaje, by porozmawiać z podwykonawcami ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+
 ## 2026-12-30 — Ryōshū i Meursault na zielonej łasze
 
 Ryōshū uważa, że zielona łacha ma swój urok, a Meursault wyrysowuje boisko na grząskim piasku, zanim gra zamieni się w pękniętą piłkę na granicy Gniazda ([[ryoshu|Ryōshū]]; [[meursault|Meursault]]; [[siatkowka-plazowa|Siatkówka… plażowa?]]).

@@ -273,6 +273,10 @@ Vergilius ujawnia umowę z warsztatem: zawczasu znaleziono odpowiedni warsztat i
 Vergilius tytułuje Olgę Fikserką 5. stopnia i notuje powroty z Biblioteki bez określonej kolejności. Zadanie przy przeróbce nazywa prostszym i łatwiejszym niż zdobycie Złotej Gałęzi.
 }}
 
+{{opracowanie
+Gdy spór przy Oldze się przeciąga, Vergilius najpierw przeprasza ją: „Przepraszam, pani Olgo. Już będzie spokój.”, a potem ucina rozmowę: „Ach, wystarczy już.” ([[ludzie-ze-stoczni|Ludzie ze stoczni]]). Na postoju zleca załodze zebranie części do przeróbki, sam zostaje, by porozmawiać z podwykonawcami, i odsyła wszystkich: „Wszyscy nad morze.” ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+}}
+
 
 ## Relacje
 
