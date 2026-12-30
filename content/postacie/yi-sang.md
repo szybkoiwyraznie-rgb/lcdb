@@ -36,6 +36,11 @@ interpretacje:
     pewnosc: 95
     poprzednio: |
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Yi Sanga. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+  - data: "2026-12-30 13:28"
+    fragment: Podróż
+    zmiana: "Rozróżniono nazwaną w historii przełożoną Outis od niepotwierdzonego wprost utożsamienia jej z „Siostrą” z rozmowy."
+    poprzednio: |
+      W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]] — urzędnik, który „w godzinach pracy nie rozgląda się na boki, tylko pracuje”, a mimo to martwi się: „skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę…”. Jego biuro zdobyło właśnie zlecenie „od Skrzydła, od samego R Corp.”, a przełożoną — „Siostrę” z rozmów — okazuje się [[outis|Outis]], której wyjścia służbowe kończą się pijaństwem ([[biuro-trzonowiec|Biuro Trzonowiec]]).
 utworzono: 2026-11-27
 ---
 
@@ -160,7 +165,7 @@ Gdy Faust mówi o coraz częstszych anomaliach, Yi Sang pyta: „Wołała mnie p
 }}
 
 {{opracowanie
-W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]] — urzędnik, który „w godzinach pracy nie rozgląda się na boki, tylko pracuje”, a mimo to martwi się: „skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę…”. Jego biuro zdobyło właśnie zlecenie „od Skrzydła, od samego R Corp.”, a przełożoną — „Siostrę” z rozmów — okazuje się [[outis|Outis]], której wyjścia służbowe kończą się pijaństwem ([[biuro-trzonowiec|Biuro Trzonowiec]]).
+W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]] — urzędnik, który „w godzinach pracy nie rozgląda się na boki, tylko pracuje”, a mimo to martwi się: „skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę…”. Jego biuro zdobyło właśnie zlecenie „od Skrzydła, od samego R Corp.”. Historia nazywa Outis przełożoną Yi Sanga, ale rozmowa nie potwierdza wprost, że „Siostra” i [[outis|Outis]] to ta sama osoba; Outis wyjścia służbowe kończą się pijaństwem ([[biuro-trzonowiec|Biuro Trzonowiec]]; [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]]).
 }}
 
 

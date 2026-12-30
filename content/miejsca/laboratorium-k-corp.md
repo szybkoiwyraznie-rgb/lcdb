@@ -80,7 +80,7 @@ Pierwszy zamach Samjo pamięta z holu. Tym razem [[organizacja-terrorystyczna|na
 }}
 
 {{opracowanie
-[[pak|W Pąku]] sala projekcyjna służy też za ekran: [[dongrang|Dongrang]] odtwarza tam paszę audiowizualną nagraną przez drony w Gnieździe K Corp. i przyznaje, że ucieczka Anomalii była eksperymentem urządzonym dla łez. Tam też [[dongbaek|Dongbaek]] rozkwita i ginie przebita Złotą Gałęzią.
+[[pak|W Pąku]] sala projekcyjna służy też za ekran: odtwarzana jest tam pasza audiowizualna nagrana przez drony w Gnieździe K Corp., a [[dongrang|Dongrang]] nazywa ucieczkę Anomalii raczej eksperymentem niż planem. Tam też [[dongbaek|Dongbaek]] rozkwita i ginie przebita Złotą Gałęzią.
 }}
 
 ## Stanowisko dla Yi Sanga

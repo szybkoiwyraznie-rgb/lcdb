@@ -30,5 +30,9 @@ Za tunelem otwiera się piaszczysta plaża [[wielkie-jezioro|Wielkiego Jeziora]]
 ## Przeciwnicy
 
 {{opracowanie
-Na łasze czekają śmieciokraby: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] i [[twardy-smieciokrab|Twardy śmieciokrab]]. Poruszające się radio ze sterty złomu okazuje się pierwszym z nich.
+Na łasze czekają śmieciokraby: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] i [[twardy-smieciokrab|Twardy śmieciokrab]]. Poruszające się radio ze sterty złomu poprzedza ich pojawienie się; dialog nie wskazuje, która odmiana była tym radiem.
+}}
+
+{{opracowanie
+W etapie 3 „Śmieciokraby?” Grzesznicy walczą z Ostrym i Twardym śmieciokrabem ([[smieciokraby|Śmieciokraby?]]). W etapie 5 „Pora zbierać złom!” występują Ostry i Twardy śmieciokrab oraz [[smieciokrab-kanonier|Śmieciokrab-kanonier]].
 }}

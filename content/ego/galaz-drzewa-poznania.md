@@ -3,6 +3,12 @@ typ: ego
 typ_ego: ZAYIN
 slug: galaz-drzewa-poznania
 tytul: Gałąź Drzewa Poznania
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo przywrócić mu równowagę i osłonić go. Niestabilność ujawnia się, kiedy w jednym ciągu ciosów moneta odwraca się na drugą stronę. Sinclair traci wtedy opanowanie, lecz uderza dotkliwiej.
 grzesznik: sinclair
 kolejnosc: 3
 przypisanie: "Standard"
@@ -21,7 +27,7 @@ utworzono: 2026-12-12
 }}
 
 {{opracowanie
-Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo przywrócić mu równowagę i osłonić go. Niestabilność ujawnia się, kiedy w jednym ciągu ciosów moneta odwraca się na drugą stronę. Sinclair traci wtedy opanowanie, lecz uderza dotkliwiej.
+Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo przywrócić mu równowagę i osłonić go. Zdolność Niestabilność ujawnia się, gdy moneta zmienia stronę względem poprzedniego trafienia: Sinclair traci wtedy opanowanie, lecz uderza dotkliwiej.
 }}
 
 {{model

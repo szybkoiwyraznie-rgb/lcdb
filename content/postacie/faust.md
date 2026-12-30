@@ -336,7 +336,7 @@ Faust przedstawia przybyszów jako współpracowników i zabiera ich do warsztat
 }}
 
 {{opracowanie
-Faust przedstawia Olgę i Stocznię Trzonowiec, rozstrzyga, że śmieciokraby to żywe mutanty, nie Anomalie ani Zniekształcenia, a przy przeróbce nazywa kamerton rezonansowy wprost.
+Faust przedstawia Olgę i Stocznię Trzonowiec. Nazywa śmieciokraby żywymi organizmami, które można nazwać mutantami; nie rozstrzyga za Dantego, czy są Anomaliami czy Zniekształceniami. Przy przeróbce nazywa kamerton rezonansowy wprost.
 }}
 
 {{opracowanie

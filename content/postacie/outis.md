@@ -269,7 +269,7 @@ Outis zna się na warsztacie po wojnie i krzyczy „Rozproszyć się na boki!”
 }}
 
 {{opracowanie
-Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierownik, a jej zagrywka omal nie zabija Sinclaira — element szkolenia.
+Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierownik. Sinclair mówi, że piłka po jej zagrywce mogła go zabić, gdyby się nie uchylił; Outis nazywa to elementem szkolenia.
 }}
 
 

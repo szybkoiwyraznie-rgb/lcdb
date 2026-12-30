@@ -108,7 +108,7 @@ W pracowni pojawia się [[shrenne|Shrenne]]. [[puste-biurka|Z rozmowy z dyrektor
 }}
 
 {{opracowanie
-[[pak|W Pąku]] [[dongrang|Dongrang]] odtwarza paszę z Gniazda: ucieczka Anomalii była jego eksperymentem dla łez. Dongbaek rozkwita jako Kamelia, a po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swoim ostatnim aktem miłosierdzia.
+[[pak|W Pąku]] odtwarzana jest pasza z Gniazda, a [[dongrang|Dongrang]] nazywa ucieczkę Anomalii raczej eksperymentem niż planem. Dongbaek rozkwita jako Kamelia, a po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swoim ostatnim aktem miłosierdzia.
 }}
 
 {{opracowanie

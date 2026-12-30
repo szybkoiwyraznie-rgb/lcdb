@@ -271,7 +271,7 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 }}
 
 {{opracowanie
-[[pak|W Pąku]] komentuje okrucieństwo ludzi N Corp., których paszę odtwarza Dongrang. Gdy walka się kończy, pyta, czy umierającą Dongbaek można tak zostawić.
+W [[pak|Pąku]] [[rodion|Rodion]] komentuje możliwość, że N Corp. zrobiła coś okrutnego w Gnieździe K Corp. Gdy walka się kończy, pyta, czy umierającą Dongbaek można tak zostawić.
 }}
 
 ### Intervallo II

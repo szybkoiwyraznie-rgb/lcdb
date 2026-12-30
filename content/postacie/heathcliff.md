@@ -319,7 +319,7 @@ Heathcliff pyta wprost, co to za robalo-kraby, a [[gregor|Gregor]] odgryza się 
 }}
 
 {{opracowanie
-Heathcliff słyszy od Olgi, że rozwalić trzeba łeb, a przy przeróbce kłóci się z [[ishmael|Ishmael]] o to, czy powroty dzięki Zegarowemu Łbu znaczą, że zima im nie grozi.
+Gdy krab z kontenerem runie na załogę, ktoś jeszcze nieznany każe rozwalić łeb; Heathcliff pyta, co tym razem trzeba rozwalić. Przy przeróbce Heathcliff twierdzi, że dzięki Zegarowemu Łbu wstają po wiele razy, a [[ishmael|Ishmael]] odpowiada, że wcześniej mieli po prostu szczęście i że mogą już nigdy nie wrócić do siebie.
 }}
 
 {{opracowanie

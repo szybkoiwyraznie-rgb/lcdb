@@ -22,7 +22,7 @@ W [[smieciokraby|górach złomu]] Zaułków [[dystrykt-21|Dystryktu 21]] Rain po
 }}
 
 {{opracowanie
-Rain opowiada ekipie historię warsztatu za Olgę: Fikserzy z Biblioteki, powrót bez Ani Miki, ani Raina, zbieranie złomu i handel nim na jedzenie. Przy przeróbce dolicza tylne koła.
+Rain opowiada ekipie historię warsztatu za Olgę: pracował jako Fikser razem z Olgą i Miką, trafili do Biblioteki, a po powrocie zbierali złom i założyli warsztat. Przy przeróbce dolicza tylne koła.
 }}
 
 

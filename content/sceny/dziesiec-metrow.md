@@ -22,6 +22,13 @@ interpretacje:
     pewnosc: 70
     poprzednio: |
       Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni.
+  - data: "2026-12-30 23:59"
+    fragment: "Analiza"
+    zmiana: "Spiker zapowiada paszę, a Gregor rozpoznaje nagranie dronów; nie przypisuje się Dongrangowi rozkazu odtworzenia ani nie potwierdzono odbiorcy nagrania."
+    pewnosc_poprzedniego: 70
+    pewnosc: 50
+    poprzednio: |
+      Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni. W [[pak|Pąku]] Dongrang każe odtworzyć paszę audiowizualną z nagrań dronów z tamtej walki na ulicy, więc ujęcia miały konkretnego widza; sam nakaz odległości nadal nie ma wyjaśnienia poza stałym zakazem.
 utworzono: 2026-12-12
 ---
 
@@ -79,6 +86,6 @@ Drony ustawiły się teraz w szyku i utworzyły coś w rodzaju muru, jakby nie c
 [[gregor|Gregor]] dopuszczał, że mocne obrazy przyciągają widzów. Teraz nie wie, czy maszyny są zepsute, czy źle zaprojektowane. Wie tylko, że jeśli Grzesznicy mają dotrzeć do Anomalii, muszą najpierw usunąć je z drogi.
 }}
 
-{{model pewnosc=70 pytanie="Czy drony mają pilnować także tego, kto może podejść do ofiar?"
-Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni. W [[pak|Pąku]] Dongrang każe odtworzyć paszę audiowizualną z nagrań dronów z tamtej walki na ulicy, więc ujęcia miały konkretnego widza; sam nakaz odległości nadal nie ma wyjaśnienia poza stałym zakazem.
+{{model pewnosc=50 pytanie="Czy drony mają pilnować także tego, kto może podejść do ofiar?"
+Ujęcia z bliska można wytłumaczyć zainteresowaniem widzów, ale wspólny szyk i nakaz zachowania odległości nie mają wyjaśnienia w zapisie. W [[pak|Pąku]] Spiker zapowiada paszę audiowizualną, a [[gregor|Gregor]] rozpoznaje w niej nagranie dronów z tamtej walki. Pokazuje to wykorzystanie nagrania jako paszy, ale nie dowodzi, kto je ogląda ani czemu drony pilnują odległości.
 }}

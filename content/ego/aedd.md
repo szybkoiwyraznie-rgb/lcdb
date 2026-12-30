@@ -4,6 +4,12 @@ slug: aedd
 tytul: AEDD
 typ_ego: TETH
 tagi_karty: [Skolopendra Porażająca]
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      [[heathcliff|Heathcliff]] śmieje się, gdy grozi przeciwnikowi porażeniem prosto w serce. Nerwowe wyładowanie pozwala ciału Heathcliffa przy trafieniu zużyć ładunek na leczenie. Gdy jest ciężko ranny, samo trafienie najpierw dostarcza mu prądu.
 grzesznik: heathcliff
 kolejnosc: 19
 przypisanie: "Season 2: Reminiscence"
@@ -16,7 +22,7 @@ utworzono: 2026-12-18
 ## Opis
 
 {{opracowanie
-[[heathcliff|Heathcliff]] śmieje się, gdy grozi przeciwnikowi porażeniem prosto w serce. Nerwowe wyładowanie pozwala ciału Heathcliffa przy trafieniu zużyć ładunek na leczenie. Gdy jest ciężko ranny, samo trafienie najpierw dostarcza mu prądu.
+[[heathcliff|Heathcliff]] śmieje się, gdy grozi przeciwnikowi porażeniem prosto w serce. Przebudzenie AEDD paraliżuje cel, a Erozja AEDD atakuje losowo, zużywając zgromadzony prąd na dodatkowy cios. Zdolność Nerwowe wyładowanie pozwala ciału Heathcliffa przy trafieniu zużyć prąd na odzyskanie sił; gdy jest ciężko ranny, trafienie najpierw go napełnia.
 }}
 
 ### Skolopendra Porażająca

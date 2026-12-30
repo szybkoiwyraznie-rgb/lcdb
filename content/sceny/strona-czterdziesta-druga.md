@@ -22,6 +22,13 @@ interpretacje:
     pewnosc: 80
     poprzednio: |
       Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. W takim razie dla kogo [[kamery-w-gniezdzie|pracowały kamery]]?
+  - data: "2026-12-30 23:59"
+    fragment: "Analiza"
+    zmiana: "Usunięto błędne wymazanie całego dnia i przypisanie rozkazu Dongrangowi; wymazanie dotyczy Płaczącego Czegoś."
+    pewnosc_poprzedniego: 80
+    pewnosc: 60
+    poprzednio: |
+      Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. Później Dongrang mówi wprost, że zamach trzeba ukryć w sercu Gniazda ([[odzyskanie]]), a kamery pracowały dla paszy audiowizualnej, którą Dongrang odtwarza w [[pak|Pąku]]; po finale Alfonso wymazuje Grzesznikom pamięć o całym dniu. Unikanie rozgłosu okazuje się zasadą tego dnia, nie domysłem Dantego.
 utworzono: 2026-12-12
 ---
 
@@ -66,8 +73,8 @@ Ishmael wciąż chyba miała tamto zdarzenie żywo w pamięci, bo słyszałem, j
 Na pożegnanie w [[autograf|hali kontroli]] Siegfried rzucił: „Zatem do zobaczenia, gdzieś, kiedyś! Ha, ha, ha, ha!!”. Don Quixote pamięta przyrzeczenie. Chciała, żeby tym razem to on patrzył na nią, gdy spieszy słabszym na ratunek. Na dowód, że sam zawsze tak postępuje, wskazuje piąty wiersz strony 42 jego autobiografii, Bohater winien śmiać się do końca.
 }}
 
-{{model pewnosc=80 pytanie="Czy K Corp. wolała uniknąć rozgłosu?"
-Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. Później Dongrang mówi wprost, że zamach trzeba ukryć w sercu Gniazda ([[odzyskanie]]), a kamery pracowały dla paszy audiowizualnej, którą Dongrang odtwarza w [[pak|Pąku]]; po finale Alfonso wymazuje Grzesznikom pamięć o całym dniu. Unikanie rozgłosu okazuje się zasadą tego dnia, nie domysłem Dantego.
+{{model pewnosc=60 pytanie="Czy K Corp. wolała uniknąć rozgłosu?"
+Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. Później Dongrang mówi wprost, że zamach trzeba ukryć w sercu Gniazda ([[odzyskanie]]), a w [[pak|Pąku]] Spiker zapowiada paszę audiowizualną, a [[gregor|Gregor]] rozpoznaje w niej nagranie dronów. Po finale Alfonso usuwa Grzesznikom wspomnienia o Płaczącym Czymś, nie o całym dniu. To wspiera przypuszczenie o ukrywaniu zamachu, ale nie wyjaśnia celu wszystkich nagrań.
 }}
 
 {{opracowanie

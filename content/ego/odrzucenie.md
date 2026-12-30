@@ -4,6 +4,12 @@ slug: odrzucenie
 tytul: Odrzucenie
 typ_ego: ZAYIN
 tagi_karty: [Mieszkaniec Metropolaris]
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      „Miasto, w którym nikt nikogo nie skrzywdzi" domyka opis: Hong Lu gromadzi Ładunek i osłania nim siebie i towarzyszy, a gdy przez turę nikt go nie trafi, wraca mu spokój. W Erozji sprzęt atakuje bez rozeznania losowe cele, a tarcza przeciwnika tylko go wzmaga.
 grzesznik: hong-lu
 kolejnosc: 24
 przypisanie: "Season 8: Punctum"
@@ -20,7 +26,7 @@ utworzono: 2026-12-21
 }}
 
 {{opracowanie
-„Miasto, w którym nikt nikogo nie skrzywdzi" domyka opis: Hong Lu gromadzi Ładunek i osłania nim siebie i towarzyszy, a gdy przez turę nikt go nie trafi, wraca mu spokój. W Erozji sprzęt atakuje bez rozeznania losowe cele, a tarcza przeciwnika tylko go wzmaga.
+Przebudzenie i Erozja noszą nazwę Odrzucenie. „Miasto, w którym nikt nikogo nie skrzywdzi” domyka opis: Hong Lu gromadzi energię i osłania nią siebie i towarzyszy, a gdy przez turę nikt go nie trafi, odzyskuje równowagę. W Erozji cios pada losowo; cele już osłonięte są szczególnie podatne na jego siłę.
 }}
 
 ## Kwestie

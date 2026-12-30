@@ -87,7 +87,7 @@ Po walce [[heathcliff|Heathcliff]] pyta, co to za robalo-kraby, a [[gregor|Grego
 }}
 
 {{opracowanie
-Z daleka podchodzi kilka osób w kombinezonach roboczych. [[ryoshu|Ryōshū]] mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłumaczy, że pyta, co to takiego. [[outis|Outis]] podejrzewa szpiegów, lecz [[faust|Faust]] ucina: to osoby, z którymi współpracują. Rain upomina Mikę za brak grzeczności wobec klientów, a Mika odpowiada, że szpiedzy mieliby przemyślniejszą metodę. Rain sprawdza wizytówkę: LCC B. [[faust|Faust]] wspomina, że zespół Before z LCC już tu był, a Mika zaprasza wszystkich do warsztatu obejrzeć autobus.
+Z daleka podchodzi kilka osób w kombinezonach roboczych. Nieznana osoba mówi Mikie: „To przecież nasi drodzy klienci, trochę więcej grzeczności…” [[ryoshu|Ryōshū]] mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłumaczy, że pyta, co to takiego. Mika pyta Rain, czy ma być grzeczna; Rain odpowiada „Ćśś”. [[outis|Outis]] podejrzewa szpiegów, lecz [[faust|Faust]] ucina: to osoby, z którymi współpracują. Mika odpowiada, że szpiedzy mieliby przemyślniejszą metodę. Rain sprawdza wizytówkę: LCC B. [[faust|Faust]] wspomina, że zespół Before z LCC już tu był, a Mika zaprasza wszystkich do warsztatu obejrzeć autobus.
 }}
 
 {{opracowanie

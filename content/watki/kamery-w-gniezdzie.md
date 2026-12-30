@@ -50,5 +50,5 @@ Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-b
 ## Pasza w sali projekcyjnej
 
 {{opracowanie
-W [[pak|Pąku]] odpowiedź przychodzi częściowo: [[dongrang|Dongrang]] każe odtworzyć dzisiejszą paszę audiowizualną — nagranie z dronów z walki z [[anomalie|Anomalią]] na środku ulicy Gniazda — w sali projekcyjnej, przed Zasłoną. Ujawnia, że ucieczka Anomalii nie była jego planem, lecz eksperymentem, w którym brał pod uwagę porażkę; obserwuje Grzeszników dłużej, niż mogłoby się wydawać, i nazywa siebie ich wielbicielem. Kto jeszcze ogląda paszę poza Dongrangiem, opowieść nie mówi.
+W [[pak|Pąku]] zapis pokazuje odtwarzanie paszy audiowizualnej: Spiker zapowiada ją, a [[gregor|Gregor]] rozpoznaje nagranie dronów z walki z [[anomalie|Anomalią]] na środku ulicy Gniazda. [[dongrang|Dongrang]] ujawnia, że ucieczka Anomalii nie była jego planem, lecz eksperymentem, w którym brał pod uwagę porażkę; obserwuje Grzeszników dłużej, niż mogłoby się wydawać, i nazywa siebie ich wielbicielem. Nagranie pochodzi z dronów; zapis nie wyjaśnia, kto przekazał paszę ani kto ją ogląda.
 }}

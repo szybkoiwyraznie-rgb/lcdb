@@ -214,7 +214,7 @@ W górach złomu Ryōshū mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłuma
 }}
 
 {{opracowanie
-Ryōshū próbuje odbić piłkę grzbietem miecza, na co Dante zwraca jej uwagę, że tak się nie robi.
+Dante zwraca [[ryoshu|Ryōshū]] uwagę, że nie odbija się piłki grzbietem miecza.
 }}
 
 

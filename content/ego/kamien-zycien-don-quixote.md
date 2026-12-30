@@ -4,6 +4,12 @@ slug: kamien-zycien-don-quixote
 tytul: Kamień Życzeń
 typ_ego: TETH
 tagi_karty: [Układanie Pagodek]
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      Przebudzenie dokłada Krwawienia i Drżenia, a trafiwszy awersem także Paraliżu; przy pełnym wzmocnieniu kamień trafia trzech wrogów naraz. W Erozji sprzęt nie odróżnia celów: przy trafieniach wyzwala Wybuch Drżenia, a przy pełnym wzmocnieniu dokłada też Krwawienia. Rozwalona kamienna wieża: pokonując krwawiącego wroga, Don Quixote zyskuje Oddech.
 grzesznik: don-quixote
 kolejnosc: 28
 przypisanie: "Standard"
@@ -20,7 +26,7 @@ utworzono: 2026-12-21
 }}
 
 {{opracowanie
-Przebudzenie dokłada Krwawienia i Drżenia, a trafiwszy awersem także Paraliżu; przy pełnym wzmocnieniu kamień trafia trzech wrogów naraz. W Erozji sprzęt nie odróżnia celów: przy trafieniach wyzwala Wybuch Drżenia, a przy pełnym wzmocnieniu dokłada też Krwawienia. Rozwalona kamienna wieża: pokonując krwawiącego wroga, Don Quixote zyskuje Oddech.
+Przebudzenie Kamień Życzeń rani przeciwnika, dokłada krwawienie i drżenie, a przy pełnym wzmocnieniu może trafić kilku wrogów naraz. W Erozji kamień uderza losowo, wywołując Wybuch Drżenia i pogłębiając rany. Zdolność Rozwalona kamienna wieża daje Don Quixote dodatkowy oddech, gdy pokona krwawiącego przeciwnika.
 }}
 
 ## Kwestie

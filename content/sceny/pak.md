@@ -5,7 +5,7 @@ tytul: Pąk
 epizod: klient-i-galaz
 numer_sceny: "4-48"
 kolejnosc: 166
-streszczenie: "Dongrang odtwarza paszę z Gniazda i rozlicza Dongbaek z dawnego Koła. Dongbaek rozkwita Kamelią, a Dongrang przebija ją Złotą Gałęzią."
+streszczenie: "W sali projekcyjnej odtwarzana jest pasza z Gniazda; Dongrang rozlicza Dongbaek z dawnego Koła. Dongbaek rozkwita Kamelią, a Dongrang przebija ją Złotą Gałęzią."
 zapis: rozgrywka/zapisy/2026-12-21-293-canto-iv-niezmienny-etap-4-48.md
 postacie: [sinclair, dongrang, dongbaek, rodion, heathcliff, ishmael, faust, gregor, yi-sang, outis, meursault, kromer, gubo, uciekajacy-obywatel]
 miejsca: [laboratorium-k-corp]
@@ -205,7 +205,7 @@ I rozkwitła woń mogiły.
 ### Sala projekcyjna
 
 {{opracowanie
-W sali projekcyjnej [[dongrang|Dongrang]] każe odtworzyć dzisiejszą paszę audiowizualną: nagranie z dronów z walki z [[anomalie|Anomalią]] na środku ulicy w Gnieździe K Corp. Ujawnia, że ucieczka Anomalii nie była jego planem, lecz eksperymentem — brał pod uwagę porażkę, ale miał podstawy sądzić, że Grzesznicy sobie poradzą. Obserwuje ich dłużej, niż mogłoby się wydawać, i nazywa siebie ich wielbicielem. Z nagrania dobiega też głos [[kromer|Kromer]], wołający do Sinclaira, by się nie wahał.
+W sali projekcyjnej Spiker zapowiada dzisiejszą paszę audiowizualną, a [[gregor|Gregor]] rozpoznaje w niej nagranie dronów z walki z [[anomalie|Anomalią]] na środku ulicy w Gnieździe K Corp. [[dongrang|Dongrang]] mówi, że ucieczka Anomalii nie była jego planem, lecz eksperymentem — brał pod uwagę porażkę, ale miał podstawy sądzić, że Grzesznicy sobie poradzą. Obserwuje ich dłużej, niż mogłoby się wydawać, i nazywa siebie ich wielbicielem. Z nagrania dobiega też głos [[kromer|Kromer]] do Sinclaira. Zapis nie wyjaśnia, kto przekazał paszę ani kto ją ogląda.
 }}
 
 {{opracowanie

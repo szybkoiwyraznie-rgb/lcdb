@@ -9,6 +9,15 @@ miejsca: [filie-l-corp, bodhisattwa-chicken, bar-u-eunbong, laboratorium-k-corp,
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
+interpretacje:
+  - data: "2026-12-30 23:59"
+    fragment: "Imię"
+    zmiana: "Usunięto niepotwierdzone szczegóły o wypadku przy nurkowaniu, zostaniu przy dyrektorze i powrocie do pierwotnej postaci; zachowano jedynie pytanie o literackie podobieństwo."
+    pewnosc_poprzedniego: 70
+    pewnosc: 35
+    poprzednio: |
+      Imię sekretarza jest imieniem bohatera sztuki autora, pod którego pseudonimem występuje [[dongrang|Dongrang]]. Samjo z opowieści wstępuje do K Corp., bo ampułka ocaliła mu życie po wypadku przy nurkowaniu, i zostaje przy dyrektorze do końca; na końcu skacze do kadzi łez i wraca do „pierwotnej postaci”. Opowieść nie mówi wprost o sztuce, więc pewność dotyczy imienia i łuku poszukiwań pracy, nie każdej sceny.
+
 utworzono: 2026-12-12
 ---
 
@@ -97,9 +106,9 @@ Pilnuje, żeby [[dongrang|Dongrang]] trzymał się tematu rozmowy i nie wpuszcza
 ## Imię
 
 {{kwerenda
-Samjo to też imię postaci ze sztuki *Tomak* Yu Chi-jina — dramaturga, który pisał pod pseudonimem Dongrang: bohater wyjeżdżał do Japonii szukać pracy, gdy Korea była pod okupacją japońską. {{zrodlo tytul="Samjo — Limbus Company Wiki" adres="https://limbuscompany.wiki.gg/wiki/Samjo" data="2026-12-28"}}
+Samjo to też imię postaci ze sztuki *Tomak* Yu Chi-jina — dramaturga, który pisał pod pseudonimem Dongrang. W źródłach literackich Myeong-su planuje wyjazd do Japonii dla zarobku, a Samjo wysyła z Japonii skrzynkę z jego szczątkami. To nie dowodzi świadomego nawiązania w opowieści. {{zrodlo tytul="Tomak — Culture Portal" adres="https://culture.go.kr/portal/cltKnw/artCont/view.do?cdVal=A&knwldgClsfCd=A221&knwldgClsfSubCd=&knwldgSn=339&menuNo=200022" data="2026-12-28"}} {{zrodlo tytul="Yoo Chi-jin — LTI Korea" adres="https://library.ltikorea.or.kr/writer/201026" data="2026-12-28"}}
 }}
 
-{{model pewnosc=70 pytanie="Czy Samjo z opowieści przywołuje Samjo ze sztuki Yu Chi-jina?"
-Imię sekretarza jest imieniem bohatera sztuki autora, pod którego pseudonimem występuje [[dongrang|Dongrang]]. Samjo z opowieści wstępuje do K Corp., bo ampułka ocaliła mu życie po wypadku przy nurkowaniu, i zostaje przy dyrektorze do końca; na końcu skacze do kadzi łez i wraca do „pierwotnej postaci”. Opowieść nie mówi wprost o sztuce, więc pewność dotyczy imienia i łuku poszukiwań pracy, nie każdej sceny.
+{{model pewnosc=35 pytanie="Czy Samjo z opowieści przywołuje Samjo ze sztuki Yu Chi-jina?"
+Imię sekretarza jest też imieniem postaci z *Tomak*, a [[dongrang|Dongrang]] pisze pod pseudonimem tego samego autora. Bohaterem sztuki jest Myeong-su, nie Samjo. To uzasadnia pytanie o nawiązanie, ale zapis gry nie wyjaśnia go wprost. Nie ma podstaw, by przenosić na Samjo z opowieści los bohatera sztuki; jego obecność w K Corp. i skok do kadzi łez opisują wydarzenia gry.
 }}

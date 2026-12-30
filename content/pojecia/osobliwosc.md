@@ -145,7 +145,7 @@ W [[sala-projekcyjna|sali projekcyjnej]] [[dongrang|Dongrang]] nazywa źródło 
 }}
 
 {{opracowanie
-[[pak|W Pąku]] [[dongrang|Dongrang]] chwali się, że rekordowy poziom łez zawdzięcza także ucieczce Anomalii na ulicę Gniazda — eksperymentowi, który sam urządził, i ludziom N Corp., dzięki którym zdobyto świeżą paszę audiowizualną. Łzy popłynęły przez to znacznie obficiej.
+[[pak|W Pąku]] [[dongrang|Dongrang]] nazywa ucieczkę Anomalii raczej eksperymentem niż planem. Przyznaje, że rekordowy poziom łez pomógł zdobyć tytuł Najlepszego, a pracownicy N Corp. dostarczyli świeżą paszę audiowizualną.
 }}
 
 {{opracowanie

@@ -5,6 +5,14 @@ tytul: Koło Dziewięciu
 rodzaj: ugrupowanie
 postacie: [yi-sang, dongrang, dongbaek, gubo]
 pojecia: [lustro]
+interpretacje:
+  - data: "2026-12-30 23:59"
+    fragment: "Imię i pseudonim"
+    zmiana: "Ograniczono pewność wniosku; podobieństwo imion nie dowodzi świadomego nawiązania."
+    pewnosc: 35
+    poprzednio: |
+      [[gubo|Pseudonim Gubo]] i imię Yi Sanga spotykają się również w literackiej Grupie Dziewięciu, Guinhoe. Podobieństwo sięga więc dalej niż sama nazwa Koła. Nie mówi jednak, kto jeszcze siadał z nimi przy jednym stole.
+
 utworzono: 2026-12-17
 ---
 
@@ -61,10 +69,9 @@ Nowego Koła nie wolno mylić z dawnym. W [[kwadratowy-pokoj|kwadratowym pokoju]
 ## Imię i pseudonim
 
 {{kwerenda
-Guinhoe (구인회, 九人會) — „Grupa Dziewięciu” — była grupą literacką założoną w 1933 roku w okupowanej przez Japonię Korei. Skład grupy się zmieniał, ale miała pozostać dziewięcioosobowa; należał do niej między innymi Yu Chi-jin, który pisał jako Dongrang, oraz Park Tae-won, który pisał jako Gubo. {{zrodlo tytul="Guinhoe — Wikipedia" adres="https://en.wikipedia.org/wiki/Guinhoe" data="2026-12-28"}}
+Guinhoe (구인회, 九人會) — „Grupa Dziewięciu” — była grupą literacką założoną w 1933 roku w okupowanej przez Japonię Korei. Źródła potwierdzają udział Yu Chi-jina, piszącego jako Dongrang, oraz późniejsze dołączenie Parka Tae-wona i Yi Sanga do grupy o zmiennym składzie. {{zrodlo tytul="Guinhoe — AKS" adres="https://encykorea.aks.ac.kr/Article/E0005990" data="2026-12-30"}} {{zrodlo tytul="Yoo Chi-jin — LTI Korea" adres="https://library.ltikorea.or.kr/writer/201026" data="2026-12-30"}}
 }}
 
-{{model
-[[gubo|Pseudonim Gubo]] i imię Yi Sanga spotykają się również w literackiej Grupie Dziewięciu, Guinhoe. Podobieństwo sięga więc dalej niż sama nazwa Koła. Nie mówi jednak, kto jeszcze siadał z nimi przy jednym stole.
+{{model pewnosc=35 pytanie="Czy nazwa Koła Dziewięciu nawiązuje do literackiej Guinhoe?"
+[[gubo|Pseudonim Gubo]] i imię Yi Sanga spotykają się również w literackiej Grupie Dziewięciu, Guinhoe. To uzasadnia pytanie o podobieństwo, ale zapis opowieści nie wyjaśnia, czy nazwa Koła jest świadomym nawiązaniem.
 }}
-

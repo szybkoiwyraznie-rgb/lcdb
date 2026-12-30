@@ -4,6 +4,12 @@ slug: rozdzieracz-wymiarow
 tytul: Rozdzieracz Wymiarów
 typ_ego: HE
 tagi_karty: ["Zabłąkany Pasażer"]
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      Przebudzenie i Erozja noszą nazwę Rozdzieracz Wymiarów. Przebudzenie atakuje najdalszy cel i zużywa licznik Ładunku, a Rozerwanie celu zamienia w dodatkowe obrażenia od Pychy. Erozja atakuje na oślep i nakłada Rozerwanie, a od ulepszenia 3 także Pęknięcie Wymiaru. Błądzący dokłada Ładunek w turze bez obrażeń i dokłada Rozerwanie wolniejszym wrogom.
 grzesznik: yi-sang
 kolejnosc: 38
 przypisanie: "Standard"
@@ -19,7 +25,7 @@ utworzono: 2026-12-29
 }}
 
 {{opracowanie
-Przebudzenie i Erozja noszą nazwę Rozdzieracz Wymiarów. Przebudzenie atakuje najdalszy cel i zużywa licznik Ładunku, a Rozerwanie celu zamienia w dodatkowe obrażenia od Pychy. Erozja atakuje na oślep i nakłada Rozerwanie, a od ulepszenia 3 także Pęknięcie Wymiaru. Błądzący dokłada Ładunek w turze bez obrażeń i dokłada Rozerwanie wolniejszym wrogom.
+Przebudzenie i Erozja noszą nazwę Rozdzieracz Wymiarów. Przebudzenie atakuje najdalszy cel, zużywa zgromadzoną energię i zamienia rany celu w dodatkowy cios. Erozja atakuje losowo, zużywa energię i rozrywa przeciwnika. Zdolność Błądzący dodaje energii po turze bez otrzymanych ran i zwiększa rany wolniejszych wrogów.
 }}
 
 ## Kwestie

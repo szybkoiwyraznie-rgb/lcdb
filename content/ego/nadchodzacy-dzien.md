@@ -12,6 +12,11 @@ interpretacje:
     pewnosc: 65
     poprzednio: |
       „I ty” brzmi tak, jakby ktoś inny już wcześniej oddał życie. [[kalendarz-zaglady|Kalendarz Zagłady]] domaga się krwi, a każdy nadchodzący dzień może przynieść kolejną należność. Sinclair nie mówi jednak, kto miałby być pierwszy ani jak często trzeba składać ofiarę.
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      [[sinclair|Sinclair]] grozi przeciwnikowi, że go zmiażdży. W Erozji zwraca się do niego jak do żywej ofiary. Zasada „Żywa ofiara” sprawia, że po pokonaniu przeciwnika Sinclair zyskuje zasoby E.G.O odpowiadające Grzechowi użytej umiejętności.
 grzesznik: sinclair
 kolejnosc: 22
 przypisanie: "Season 1: Orientation"
@@ -24,7 +29,7 @@ utworzono: 2026-12-19
 ## Opis
 
 {{opracowanie
-[[sinclair|Sinclair]] grozi przeciwnikowi, że go zmiażdży. W Erozji zwraca się do niego jak do żywej ofiary. Zasada „Żywa ofiara” sprawia, że po pokonaniu przeciwnika Sinclair zyskuje zasoby E.G.O odpowiadające Grzechowi użytej umiejętności.
+[[sinclair|Sinclair]] grozi przeciwnikowi, że go zmiażdży, a w Erozji zwraca się do niego jak do żywej ofiary. Przebudzenie Nadchodzący Dzień jest szczególnie groźne dla przeciwnika bliskiego końca; po pokonaniu wroga Sinclair odzyskuje siły dla drużyny. W Erozji atakuje losowo, a nieudane zabicie zostawia krwawienie. Zdolność Żywa ofiara pozwala Sinclairowi czerpać siły z E.G.O po pokonaniu przeciwnika.
 }}
 
 {{opracowanie
