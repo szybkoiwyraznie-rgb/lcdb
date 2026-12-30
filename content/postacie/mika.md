@@ -22,11 +22,11 @@ W [[smieciokraby|górach złomu]] Zaułków [[dystrykt-21|Dystryktu 21]] Mika po
 }}
 
 {{opracowanie
-Mika wraca z wyceną: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć — „Zajrzałam na chwilę do środka… i pomyślałam, że komplikacja też powinna mieć jakieś granice”. Autobusowi brakuje generatora wyporu, śruby i steru, a Mika zapowiada, że sposób już mają i wystarczy zebrać dość złomu, by zbudować resztę. ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
+Mika wraca z wyceną: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć — „Zajrzałam na chwilę do środka… i pomyślałam, że komplikacja też powinna mieć jakieś granice”. Autobusowi brakuje generatora wyporu, śruby i steru, a Mika zapowiada: „Sposób mamy. Byle były materiały, jakoś to zbudujemy.” ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
 
 {{opracowanie
-Po dwóch dniach zbierania złomu Mika każe przynieść jeszcze „pięć razy tyle”, a gdy [[rain|Rain]] wspomina o tylnych kołach, poprawia się na siedem razy. Mika wycenia też, co trzeba dołożyć przy łączeniu złomu w całość ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+Po dwóch dniach zbierania złomu Mika każe przynieść jeszcze „pięć razy tyle”, a gdy [[rain|Rain]] wspomina o tylnych kołach, poprawia się na siedem razy. Pod koniec zbierania złomu zaczyna mówić o połączeniu materiałów ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
 
 

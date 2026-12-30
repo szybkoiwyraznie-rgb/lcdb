@@ -59,8 +59,9 @@ export const ZAKAZANE_WZORCE = [
   // ludzi w scenie, a nie pozycje w katalogu.
   { re: /(?:jego|jej|swój|swoj[\p{L}]*|swoich|ich)\s+(?:Pierwsz|Drug|Trzeci|Czwart|Piąt|Szóst|Siedzim|Ósm|Dziewiąt|Dziesiąt)[\p{L}]*\s+(?:\[\[grzesznicy\|)?Grzesznik/iu, powod: 'zakaz liczebnika porządkowego Grzesznika (kolejny, nie trzeci)' },
   // Język procesu powstawania (decyzja właściciela, 2026-12-04): kronika mówi o świecie,
-  // nigdy o sobie — o dostawach, materiałach, hipotezach i ich pewności, rewizjach czy ADR.
-  // Czasownik „dostawać” (= otrzymywać) i „materiał” w lp. należą do języka świata — zostają.
+  // nigdy o sobie — o dostawach, hipotezach i ich pewności, rewizjach czy ADR.
+  // Czasownik „dostawać” (= otrzymywać) i „materiał” w każdej formie należą do języka świata — zostają
+  // (decyzja właściciela 2026-12-30: „materiały” i „materiałów” to zwykłe słowa, nie zakaz).
   { re: /(?<![\p{L}\p{N}])dostaw(?:a|y|ę|ą|ie|e|om|ami|ach)(?![\p{L}\p{N}])|(?<![\p{L}\p{N}])dostawc[\p{L}\p{N}]*/iu, powod: 'zakaz języka „dostawa” — kronika opowiada świat, nie proces (właściciel 2026-12-04)' },
   { re: /(?<![\p{L}\p{N}])hipotez[\p{L}\p{N}]*/iu, powod: 'zakaz języka „hipotez” w prozie widoków (właściciel 2026-12-04)' },
   { re: /(?<![\p{L}\p{N}])(?:wzrosła(?: też)?|rośnie|podniosła się) pewność(?![\p{L}\p{N}])/iu, powod: 'zakaz języka pewności w prozie widoków (właściciel 2026-12-04)' },
@@ -69,7 +70,6 @@ export const ZAKAZANE_WZORCE = [
   { re: /(?<![\p{L}\p{N}])zrewidowan[\p{L}\p{N}]*/iu, powod: 'zakaz języka rewizji w prozie widoków (właściciel 2026-12-04)' },
   { re: /(?<![\p{L}\p{N}])ADR\s*\d+/iu, powod: 'zakaz odsyłaczy do ADR w widokach (właściciel 2026-12-04)' },
   { re: /(?<![\p{L}\p{N}])encyklopedi[\p{L}\p{N}]*/iu, powod: 'zakaz mówienia o obiekcie gry — zamiast tego „objaśnienia” (właściciel 2026-12-04)' },
-  { re: /(?<![\p{L}\p{N}])materia(?:ły|łów|łom|łami|łach)(?![\p{L}\p{N}])/iu, powod: 'zakaz mówienia o materiałach źródłowych (właściciel 2026-12-04)' },
   // Katalog Tożsamości i zestawienia (ADR 0019 p. 7, ADR 0022): bez rachunków i etykiet ekranu gry.
   { re: /\bpasywk\w*/i, powod: 'zakaz żargonu zdolności stałych z katalogu Tożsamości' },
   { re: /\bEX CLEAR\b/, powod: 'zakaz etykiet sytuacji z ekranu gry' },
@@ -167,6 +167,7 @@ test('brama języka przepuszcza zwykłe polskie słowa', () => {
     'Rozgrywka między weteranami skończyła się, zanim ktoś zdążył kliknąć zapalniczką.',
     'Pracownicy dostawali też granaty z gazem toksycznym do obezwładniania Anomalii.',
     'Firma widzi w nim materiał na pracownika.',
+    'Zbierali materiały z krabich pancerzy i liczyli, ile materiałów starczy na autobus.',
   ]) {
     assert.deepEqual(znajdzNaruszeniaJezyka(probka), [], `brama nie powinna odrzucać zdania: "${probka}"`);
   }
@@ -182,7 +183,6 @@ test('ZAKAZANE_WZORCE obejmują język procesu powstawania (właściciel 2026-12
     'Zrewidowana wersja rozbija wcześniejsze brzmienie.',
     'Zgodnie z ADR 0017 cytaty pozostają dosłowne.',
     'Encyklopedia podaje pełny wykaz umiejętności.',
-    'Materiały zebrane z pierwszych rozdziałów mówią coś innego.',
   ]) {
     assert.ok(
       znajdzNaruszeniaJezyka(probka).length > 0,
