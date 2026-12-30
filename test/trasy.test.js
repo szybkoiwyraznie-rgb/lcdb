@@ -198,7 +198,7 @@ test('lista Tożsamości filtruje się wg organizacji (Biuro, Corp., Stowarzysze
   ], 'organizacja dotyczy Tożsamości, nie zatrudnienia Grzesznika w autobusie');
   const ncorp = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=n-corp')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   // Kolejność idzie za numerem Grzesznika (Don Quixote 8, Heathcliff 9, Rodion 10), nie za tytułem.
-  assert.deepEqual(ncorp, ['dzierzaca-faust', 'sredni-mlot-n-corp-don-quixote', 'wielki-mlot-n-corp-meursault', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion'], 'filtr N Corp.: Dzierżąca, Mały i oba Średnie Młoty oraz Wielki Młot');
+  assert.deepEqual(ncorp, ['dzierzaca-faust', 'sredni-mlot-n-corp-don-quixote', 'wielki-mlot-n-corp-meursault', 'maly-mlot-n-corp-heathcliff', 'sredni-mlot-n-corp-rodion', 'ten-ktory-bedzie-dzierzyl-sinclair'], 'filtr N Corp.: Dzierżąca, Mały i oba Średnie Młoty, Wielki Młot i Ten, który będzie dzierżył');
   const seven = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=stowarzyszenie-seven')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
   assert.deepEqual(seven, ['poludniowa-sekcja-6-stowarzyszenia-seven-yi-sang', 'poludniowa-sekcja-4-stowarzyszenia-seven-faust', 'poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu', 'poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff', 'dyrektor-poludniowej-sekcji-6-stowarzyszenia-seven-outis'], 'filtr Seven: Południowa Sekcja 4 i 6 (Yi Sang, Faust, Ryōshū, Heathcliff, Outis)');
   const palec = [...wyrenderujWidok(parsujHash('#/tozsamosci?frakcje=srodkowy-palec')).matchAll(/#\/tozsamosc\/([a-z0-9-]+)/g)].map((m) => m[1]);
@@ -271,7 +271,8 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
     'zastepca-kierownika-lccb-rodion',
     'zastepca-kierownika-pierwszej-klasy-g-corp-gregor',
     'wielki-mlot-n-corp-meursault',
-  ].sort(), 'Season 1: Orientation — dwanaście Tożsamości');
+    'ten-ktory-bedzie-dzierzyl-sinclair',
+  ].sort(), 'Season 1: Orientation — trzynaście Tożsamości');
 
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu', 'pierwszy-oficer-pequoda-yi-sang'].sort(), 'Season 3: Bon Voyage — trzy Tożsamości');
@@ -471,7 +472,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 39, 'dwanaście podstawowych i dwadzieścia siedem wyłącznych E.G.O');
+  assert.equal(ega.length, 40, 'dwanaście podstawowych i dwadzieścia osiem wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -509,7 +510,7 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   for (const e of ega) {
     assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`).sort(), ega.filter((x) => x.grzesznik === e.grzesznik).map((x) => x.slug).sort(), `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
   }
-  assert.equal(slugi('przypisanie=Standard').length, 20, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą, obie Latarnie i Rozdzieracz Wymiarów to Standard');
+  assert.equal(slugi('przypisanie=Standard').length, 21, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą, obie Latarnie, Rozdzieracz Wymiarów i Słup Telegraficzny to Standard');
   assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 3, 'filtry łączą się w zapytaniu');
 
   // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).

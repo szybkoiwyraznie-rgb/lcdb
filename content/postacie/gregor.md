@@ -380,6 +380,11 @@ Po walce ze śmieciokrabami Gregor wymienia się z [[heathcliff|Heathcliffem]] d
 Gregor pyta „Ile sztuk?” śmieciokrabów do zebrania złomu, a przy przeróbce spodziewa się kilku dni wolnego — Mika dolicza tylne koła i robi się siedem razy tyle.
 }}
 
+{{opracowanie
+Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągnąć do gry, byle nie strzyknęło w krzyżu. Po pęknięciu piłki każe załatwić skorupiaki, które zlatują się huku.
+}}
+
+
 
 ## Relacje
 

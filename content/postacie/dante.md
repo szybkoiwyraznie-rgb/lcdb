@@ -403,6 +403,11 @@ W [[smieciokraby|górach złomu]] przy warsztacie Dante dziwi się, czemu Mika i
 W Stoczni Trzonowiec Dante dowiaduje się, że Mika nie odważy się grzebać w silniku Mephistophelesa, a cała reszta pójdzie do rozbiórki. Przy przeróbce potwierdza prośbę [[yi-sang|Yi Sanga]] o odpoczynek po pierwszym osiągniętym celu.
 }}
 
+{{opracowanie
+Dante ogłasza siatkówkę plażową, by choć na chwilę zająć Ishmael czymś innym i zbliżyć ją do reszty. Piłka pęka na polu plazmowym granicy Gniazda, a plan kończy się klapą.
+}}
+
+
 
 ## Relacje
 

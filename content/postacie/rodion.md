@@ -288,6 +288,11 @@ Rodion żartuje, że ostatnia firmowa kolacja aż tak nadwyrężyła budżet, sk
 Rodion nazywa Olgę typem robiącym wszystko na odczepnego, przypomina konserwy U Corp., które uratowały jej skórę, a przy przeróbce strzyka jej ramię od roboty.
 }}
 
+{{opracowanie
+Rodion widzi w pękającej piłce pokazowe niszczenie dla rozrywki bogaczy i komentuje płoty, które wszędzie oddzielają Zaułki od Gniazda.
+}}
+
+
 
 ## Relacje
 

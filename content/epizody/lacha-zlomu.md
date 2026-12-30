@@ -7,7 +7,7 @@ kolejnosc: 1
 rodzaj: glowny
 status: w-toku
 etapy_bez_fabuly: ["5"]
-sceny: [plaza-za-tunelem, zielona-lacha, smieciokraby, ludzie-ze-stoczni, prowizoryczna-przerobka-autobusu]
+sceny: [plaza-za-tunelem, zielona-lacha, smieciokraby, ludzie-ze-stoczni, prowizoryczna-przerobka-autobusu, siatkowka-plazowa]
 postacie: [dante, faust, vergilius, charon, rodion, don-quixote, sinclair, meursault, ishmael, gregor, hong-lu, yi-sang, heathcliff, ryoshu, outis]
 miejsca: [mephistopheles]
 dzielnice: [wielkie-jezioro, dystrykt-21]

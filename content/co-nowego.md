@@ -1,3 +1,7 @@
+## 2026-12-30 — Siatkówka plażowa i pole plazmowe
+
+[[dante|Dante]] urządza siatkówkę plażową, by zbliżyć [[ishmael|Ishmael]] do reszty, a [[don-quixote|Don Quixote]] znajduje piłkę wśród wyrzuconego przez wodę złomu. Gra kończy się, gdy piłka kopnięta przez [[heathcliff|Heathcliffa]] pęka na niewidzialnym polu plazmowym granicy Gniazda — zabezpieczeniu oddzielającym Gniazdo od Zaułków ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+
 ## 2026-12-29 — Stocznia Trzonowiec i kamerton
 
 W Stoczni Trzonowiec [[olga|Olga]] spada na głowę [[ostry-smieciokrab|króla śmieciokrabów]] z harpunem, a [[mika|Mika]] wycenia [[mephistopheles|Mephistophelesa]]: wszystko do rozbiórki prócz silnika. [[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów, a przy przeróbce na wieść o kamertonie rezonansowym żąda zmiany kolejności — najpierw Złote Gałęzie w innych filiach ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).

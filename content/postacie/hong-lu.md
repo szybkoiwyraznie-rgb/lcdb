@@ -196,6 +196,11 @@ Hong Lu chętnie odpocząłby nad Wielkim Jeziorem — miłe doświadczenie, jak
 Hong Lu zauważa, że jego babcia kolekcjonowała zmutowane zwierzęta, lecz takiego stworzenia widzi pierwszy raz.
 }}
 
+{{opracowanie
+Hong Lu odbija piłkę po swojemu — „Hopsa!” — w środku chaotycznej gry na łasze.
+}}
+
+
 ## Relacje
 
 {{opracowanie

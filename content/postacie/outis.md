@@ -268,6 +268,11 @@ Przy warsztacie Outis podejrzewa Mikę i Raina o szpiegostwo pod wiarygodną prz
 Outis zna się na warsztacie po wojnie i krzyczy „Rozproszyć się na boki!”, gdy krab z kontenerem runie na załogę. Potem podejrzewa Mikę i Raina o szpiegostwo pod przykrywką.
 }}
 
+{{opracowanie
+Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierownik, a jej zagrywka omal nie zabija Sinclaira — element szkolenia.
+}}
+
+
 
 ## Relacje
 

@@ -191,6 +191,11 @@ W drodze nad Jezioro Meursault mówi niewiele: zgadza się z Sinclairem jednym s
 Meursault prostuje, że krab z kontenerem należy do tego samego gatunku, nie jest tylko podobny. Przy przeróbce wylicza, że przy dotychczasowej wydajności należne jest skrócenie czasu przeznaczonego na sen.
 }}
 
+{{opracowanie
+Meursault zna przepisy gry i wymiary boiska, więc wyrysowuje je na grząskiej łasze przed meczem.
+}}
+
+
 ## Relacje
 
 {{opracowanie

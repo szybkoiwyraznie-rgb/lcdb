@@ -213,6 +213,11 @@ Ryōshū nie płacze nad utraconą plażą: zielona łacha Zaułków ma dla niej
 W górach złomu Ryōshū mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłumaczy reszcie, że pyta, co to takiego. Zjawiają się Mika i Rain w kombinezonach roboczych.
 }}
 
+{{opracowanie
+Ryōshū próbuje odbić piłkę grzbietem miecza, na co Dante zwraca jej uwagę, że tak się nie robi.
+}}
+
+
 ## Relacje
 
 {{opracowanie

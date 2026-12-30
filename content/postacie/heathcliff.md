@@ -322,6 +322,11 @@ Heathcliff pyta wprost, co to za robalo-kraby, a [[gregor|Gregor]] odgryza się 
 Heathcliff słyszy od Olgi, że rozwalić trzeba łeb, a przy przeróbce kłóci się z [[ishmael|Ishmael]] o to, czy powroty dzięki Zegarowemu Łbu znaczą, że zima im nie grozi.
 }}
 
+{{opracowanie
+Heathcliff nie wytrzymuje mamrotania Ishmael i kopie piłkę z taką siłą, jakby chciał ją rozsadzić; źle wycelowana leci aż na granicę piaszczystej plaży Gniazda.
+}}
+
+
 
 ## Relacje
 

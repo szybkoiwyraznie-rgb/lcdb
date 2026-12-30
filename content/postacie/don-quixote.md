@@ -279,6 +279,11 @@ Don Quixote jako pierwsza rozpoznaje Wielkie Jezioro i od razu układa plan: ką
 Don Quixote wybucha pytaniami, czy Olga jest Fikserką, po jakim egzaminie doszła do 5. stopnia i w którym Stowarzyszeniu działała. Przy przeróbce ratuje atmosferę siatkówką plażową.
 }}
 
+{{opracowanie
+Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt piłki i organizuje siatkówkę plażową na grząskiej łasze. Piłka, której szukała całą godzinę, pęka na granicy Gniazda.
+}}
+
+
 ## Relacje
 
 {{opracowanie

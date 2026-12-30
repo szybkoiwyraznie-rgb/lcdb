@@ -295,6 +295,11 @@ Yi Sang marzy najprościej ze wszystkich: położyć się na ciepłym piasku pla
 Yi Sang wtrąca się w kłótnię Ishmael i Heathcliffa donośniej, niż Dante kiedykolwiek u niego słyszał, i prosi o odpoczynek, bo pierwszy cel osiągnięto.
 }}
 
+{{opracowanie
+Yi Sang przystaje na siatkówkę, choć nigdy nie oddawał się z przyjaciółmi ćwiczeniom godnym tej nazwy i talentu do gier z piłką nie ma. W grze zgrabnie odbija piłkę.
+}}
+
+
 ## Relacje
 
 {{opracowanie

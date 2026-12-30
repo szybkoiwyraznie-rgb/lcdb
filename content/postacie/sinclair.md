@@ -380,6 +380,11 @@ Sinclair tłumaczy reszcie, że „C.T.” od [[ryoshu|Ryōshū]] znaczy pytanie
 Sinclair krzyczy „Tam! Na zewnątrz!”, gdy krab z kontenerem runie na załogę, a mutanci wyglądają mu jak Anomalia albo Zniekształcenie. Przy przeróbce powstrzymuje [[rodion|Rodion]] przed straszeniem innych ramieniem.
 }}
 
+{{opracowanie
+Sinclair wątpi, czy łachę można nazwać plażą, a zagrywka Outis omal go nie zabija — to element szkolenia. Przy grze słucha mamrotania Ishmael o wielorybach i kompasie.
+}}
+
+
 
 ## Relacje
 

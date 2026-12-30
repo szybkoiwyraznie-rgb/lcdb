@@ -339,6 +339,11 @@ Faust przedstawia przybyszów jako współpracowników i zabiera ich do warsztat
 Faust przedstawia Olgę i Stocznię Trzonowiec, rozstrzyga, że śmieciokraby to żywe mutanty, nie Anomalie ani Zniekształcenia, a przy przeróbce nazywa kamerton rezonansowy wprost.
 }}
 
+{{opracowanie
+Faust wyjaśnia, że piłka pękła na niewidzialnym polu plazmowym — zabezpieczeniu oddzielającym Gniazdo od Zaułków, istniejącym na granicy każdego Gniazda. O zamiarach technologii nie mówi nic.
+}}
+
+
 
 ## Relacje
 

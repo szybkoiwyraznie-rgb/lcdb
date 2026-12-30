@@ -75,6 +75,10 @@ Nazwa firmy po raz pierwszy pada przy masce Ayi w [[glebia-jazni|Głębi Jaźni]
 Dla Outis maska tylko obciąża bagaż. Dla Yuri jest pamiątką. [[wolanie-z-krotkofalowki|Meursault]] podsuwa możliwe wyjaśnienie tej uwagi. W firmie najwyżej ceni się doświadczenie. Może więc Outis chodzi o wartość, jaką nadaje rzeczy przeżycie związane z jej właścicielką. Nie wiemy, czy miała na myśli konkretny zwyczaj.
 }}
 
+
+{{opracowanie
+[[ten-ktory-bedzie-dzierzyl-sinclair|Sinclair]] jako Fanatyk N Corp. pali heretyków ogniem oczyszczenia i wierzy, że został wybrany.
+}}
 ## Młoty i doktryna oczyszczania
 
 {{opracowanie
