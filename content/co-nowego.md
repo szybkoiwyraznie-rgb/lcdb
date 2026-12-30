@@ -1,3 +1,7 @@
+## 2026-12-30 — Wiek człowieka
+
+Dongrang w filii L Corp. zachwyca się Anomaliami jako „nowym źródłem energii z ludzkiej podświadomości” i ogłasza nadejście ery najlepszych umysłów, a Dante nie dostaje odpowiedzi na pytanie, czym była era człowieka ([[wiek-czlowieka|Wiek człowieka]]; [[dongrang|Dongrang]]).
+
 ## 2026-12-30 — Fikser Biura Trzonowiec i Ślepa Obsesja
 
 [[outis|Outis]] dostaje tożsamość Fiksera Biura Trzonowiec: małe biuro, które z zleceń otwartych przechodzi do spraw prywatnych i w końcu do zlecenia imiennego od [[r-corp|R Corp.]] ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]). [[ryoshu|Ryōshū]] zyskuje E.G.O [[slepa-obsesja-ryoshu|Ślepa Obsesja]], a w zestawieniu etapu 9 pojawia się [[smieciokrab-z-dzialobagnetem|śmieciokrab z działobagnetem]] jako wsparcie.
