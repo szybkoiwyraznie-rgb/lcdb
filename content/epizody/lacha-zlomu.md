@@ -56,6 +56,6 @@ W etapie 3 „Śmieciokraby?” Grzesznicy walczą z Ostrym i Twardym śmieciokr
 ## Etapy 8–10
 
 {{opracowanie
-Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]] i [[heathcliff|Heathcliffa]]. Przez kilka dni Grzesznicy zbierają złom ze śmieciokrabów, a [[vergilius|Vergilius]] wyjaśnia, że z Ishmael nie ma co załatwiać ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]). Zestawienie etapów 8 i 9 obejmuje [[smieciokrab-z-dzialobagnetem|śmieciokraba z działobagnetem]] jako wsparcie; etap 9 nie ma własnej sceny fabularnej.
+Epizod należy do [[limbus-company|Limbus Company]] (wydział [[lcb|LCB]]). Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]] i [[heathcliff|Heathcliffa]]. Przez kilka dni Grzesznicy zbierają złom ze śmieciokrabów, a [[vergilius|Vergilius]] wyjaśnia, że z Ishmael nie ma co załatwiać ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]). Zestawienie etapów 8 i 9 obejmuje [[smieciokrab-z-dzialobagnetem|śmieciokraba z działobagnetem]] jako wsparcie; etap 9 nie ma własnej sceny fabularnej.
 }}
 

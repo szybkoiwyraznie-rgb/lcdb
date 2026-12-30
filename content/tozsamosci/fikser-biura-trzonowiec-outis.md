@@ -16,7 +16,7 @@ utworzono: 2026-12-30
 ## Opis
 
 {{opracowanie
-[[outis|Outis]] jako [[fikserzy|Fikser]] [[biuro-trzonowiec|Biura Trzonowiec]] prowadzi małe biuro, które początkowo żyje ze zleceń otwartych, a potem dzięki dobrze załatwionym sprawom zaczyna dostawać zlecenia prywatne. Narracja odróżnia biura od [[stowarzyszenia-i-biura|Stowarzyszeń]]: Stowarzyszenia działają na większą skalę, a biura często łączy z nimi współpraca. Outis zakładała biuro, by żyć na luzie, lecz zlecenia piętrzą się i rośnie zarówno praca, jak i presja.
+[[outis|Outis]] w [[tozsamosci|Tożsamości]] jako [[fikserzy|Fikser]] [[biuro-trzonowiec|Biura Trzonowiec]] prowadzi małe biuro, które początkowo żyje ze zleceń otwartych, a potem dzięki dobrze załatwionym sprawom zaczyna dostawać zlecenia prywatne. Narracja odróżnia biura od [[stowarzyszenia-i-biura|Stowarzyszeń]]: Stowarzyszenia działają na większą skalę, a biura często łączy z nimi współpraca. Outis zakładała biuro, by żyć na luzie, lecz zlecenia piętrzą się i rośnie zarówno praca, jak i presja.
 }}
 
 {{opracowanie

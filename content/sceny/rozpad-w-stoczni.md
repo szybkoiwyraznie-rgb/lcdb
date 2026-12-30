@@ -152,7 +152,7 @@ Zbierając złom z resztą Grzeszników, spędziliśmy tak kolejnych kilka dni.
 ### Rozpad
 
 {{opracowanie
-Po przegranej siatkówce plażowej Dante w Stoczni Trzonowiec zatrzymuje [[ishmael|Ishmael]] i pyta o to, czego nie rozumie. Ishmael twierdzi, że na [[wielkie-jezioro|Wielkim Jeziorze]] potrzeba co najmniej pół roku oswajania się z wodą i tym, co w niej żyje, a [[faust|Faust]] odrzuca możliwość zmiany celu wyprawy, bo nie ustalono jeszcze położenia Złotych Gałęzi.
+Po przegranej siatkówce plażowej Dante w [[stocznia-trzonowiec|Stoczni Trzonowiec]] zatrzymuje [[ishmael|Ishmael]] i pyta o to, czego nie rozumie. Ishmael twierdzi, że na [[wielkie-jezioro|Wielkim Jeziorze]] potrzeba co najmniej pół roku oswajania się z wodą i tym, co w niej żyje, a [[faust|Faust]] odrzuca możliwość zmiany celu wyprawy, bo nie ustalono jeszcze położenia Złotych Gałęzi.
 }}
 
 {{opracowanie

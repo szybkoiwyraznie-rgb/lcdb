@@ -40,7 +40,7 @@ utworzono: 2026-12-08
 ## Opis
 
 {{opracowanie
-[[skrzydla|Skrzydło]] z Gniazdem w [[dystrykt-18|Dystrykcie 18]]. Według [[dante|Dantego]] R Corp. oferuje usługi wojskowe przypominające najemnictwo. [[outis|Outis]] zwraca uwagę na doświadczenie i nastawienie żołnierzy. [[gregor|Gregor]] wie, jak niezwykłe jest już samo to, że nie wpadają w panikę.
+[[skrzydla|Skrzydło]] z Gniazdem w [[dystrykt-18|Dystrykcie 18]]. Zlecenia od R Corp. trafiają też do [[fikserzy|Fikserów]], np. zlecenie „od Skrzydła” w [[fikser-biura-trzonowiec-outis|historii Biura Trzonowiec]]. Według [[dante|Dantego]] R Corp. oferuje usługi wojskowe przypominające najemnictwo. [[outis|Outis]] zwraca uwagę na doświadczenie i nastawienie żołnierzy. [[gregor|Gregor]] wie, jak niezwykłe jest już samo to, że nie wpadają w panikę.
 }}
 
 {{opracowanie

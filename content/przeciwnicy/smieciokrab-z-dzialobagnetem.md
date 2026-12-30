@@ -10,7 +10,7 @@ utworzono: 2026-12-30
 ## Opis
 
 {{opracowanie
-Śmieciokrab z działobagnetem pojawia się na złomowisku w Zaułkach [[dystrykt-21|Dystryktu 21]], wśród krabów, które Grzesznicy zbierają z [[wielkie-jezioro|Wielkiego Jeziora]] na części do przeróbki autobusu. Nazwa mówi o jego uzbrojeniu: działobagnet przy pancerzu odróżnia go od kolczastych i twardych krewniaków.
+Śmieciokrab z działobagnetem pojawia się na złomowisku w Zaułkach [[dystrykt-21|Dystryktu 21]] w epizodzie [[lacha-zlomu|Łacha złomu]], wśród krabów, które Grzesznicy zbierają z [[wielkie-jezioro|Wielkiego Jeziora]] na części do przeróbki autobusu. Nazwa mówi o jego uzbrojeniu: działobagnet przy pancerzu odróżnia go od kolczastych i twardych krewniaków.
 }}
 
 ## Ciosy

@@ -124,7 +124,7 @@ Wciąż nie znajdowałem jasnej odpowiedzi, a tymczasem…
 ### Niezręczne chwile
 
 {{opracowanie
-Przez kilka dni na zbieraniu złomu panuje napięcie. [[yi-sang|Yi Sang]] próbuje łagodzić konflikt między [[heathcliff|Heathcliffem]] a [[ishmael|Ishmael]], pyta [[faust|Faust]] o notatki na temat Grzeszników i sam postanawia zapytać ich osobiście. [[olga|Olga]] proponuje zgodę przy gorzałce, a [[rain|Rain]] przypomina o nalewce, którą szefowa zrobiła z mózgu króla śmieciokrabów.
+Przez kilka dni na zbieraniu złomu w [[stocznia-trzonowiec|Stoczni Trzonowiec]] panuje napięcie. Scena należy do [[limbus-company|Limbus Company]] (wydział [[lcb|LCB]]). [[yi-sang|Yi Sang]] próbuje łagodzić konflikt między [[heathcliff|Heathcliffem]] a [[ishmael|Ishmael]], pyta [[faust|Faust]] o notatki na temat Grzeszników i sam postanawia zapytać ich osobiście. [[olga|Olga]] proponuje zgodę przy gorzałce, a [[rain|Rain]] przypomina o nalewce, którą szefowa zrobiła z mózgu króla śmieciokrabów.
 }}
 
 {{opracowanie
