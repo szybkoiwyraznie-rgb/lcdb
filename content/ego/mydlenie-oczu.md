@@ -7,7 +7,7 @@ tagi_karty: [Złote Jabłko]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie obsypuje przeciwników drżeniem i paraliżem; w Erozji zostawia rany i unieruchamia, a przy pełnym wzmocnieniu dodaje im czer."
     poprzednio: |
       Przebudzenie obsypuje trzech przeciwników Drżeniem i Paraliżem; przy wyższych ulepszeniach Drżenie wybucha. W Erozji sprzęt nie odróżnia celów i atakuje losowych wrogów, obsypując ich Krwawieniem, Paraliżem i Czerwiem.
 grzesznik: gregor

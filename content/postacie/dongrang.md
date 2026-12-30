@@ -12,7 +12,7 @@ frakcje: [kolo-dziewieciu, k-corp, dzial-ulepszania-zasobow-zywnosci]
 interpretacje:
   - data: "2026-12-30 23:59"
     fragment: "Imię"
-    zmiana: "Ograniczono pewność wniosku; nie potwierdzono świadomego nawiązania."
+    zmiana: "Imię dyrektora K Corp. zgadza się z pseudonimem dramaturga z Guinhoe, ale opowieść wciąż nie mówi, czy to świadome przejęcie nazwiska."
     pewnosc: 35
     poprzednio: |
       W opowieści Dongrang i Gubo stoją po przeciwnych stronach: dawny kolega Yi Sanga z Koła Dziewięciu sprzedaje Koło i ginie jako Rozkwitłe E.G.O, a Gubo zostaje przy Hermann i nowym Kole. Opowieść nie wyjaśnia, czy imię dyrektora K Corp. jest świadomym nawiązaniem do pseudonimu dramaturga.

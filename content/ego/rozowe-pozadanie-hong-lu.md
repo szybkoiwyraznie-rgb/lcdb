@@ -7,7 +7,7 @@ tagi_karty: ["Różowe Trzewiki"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie osłabia obronę celu; w Erozji cios wybiera najszybszego przeciwnika, a Krępujące Wstążki wystawiają cel na większe niebezpieczeństwo."
     poprzednio: |
       Przebudzenie mocno uderza i przy trafieniu obniża celowi obronę. W Erozji atakuje na oślep najszybszy cel, przy czym przy trafieniu reszką krępuje go oplotem na następną turę — przy pełnym wzmocnieniu krępujące trafienie przychodzi już zwykłym trafieniem. Krępujące Wstążki: atak wykonany ciosem z lewej strony panelu wystawia swój cel na podatność na Żądzę zależną od rezonansu Żądzy.
 grzesznik: hong-lu

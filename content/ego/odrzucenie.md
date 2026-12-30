@@ -7,7 +7,7 @@ tagi_karty: [Mieszkaniec Metropolaris]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Hong Lu gromadzi energię i osłania nią siebie i towarzyszy; gdy przez turę nikt go nie trafi, odzyskuje równowagę."
     poprzednio: |
       „Miasto, w którym nikt nikogo nie skrzywdzi" domyka opis: Hong Lu gromadzi Ładunek i osłania nim siebie i towarzyszy, a gdy przez turę nikt go nie trafi, wraca mu spokój. W Erozji sprzęt atakuje bez rozeznania losowe cele, a tarcza przeciwnika tylko go wzmaga.
 grzesznik: hong-lu

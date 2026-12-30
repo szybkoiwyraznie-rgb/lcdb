@@ -14,7 +14,7 @@ interpretacje:
       „I ty” brzmi tak, jakby ktoś inny już wcześniej oddał życie. [[kalendarz-zaglady|Kalendarz Zagłady]] domaga się krwi, a każdy nadchodzący dzień może przynieść kolejną należność. Sinclair nie mówi jednak, kto miałby być pierwszy ani jak często trzeba składać ofiarę.
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie jest szczególnie groźne dla przeciwnika bliskiego końca, a po pokonaniu wroga Sinclair odzyskuje siły dla drużyny; nieudane zabicie zostawia krwawienie."
     poprzednio: |
       [[sinclair|Sinclair]] grozi przeciwnikowi, że go zmiażdży. W Erozji zwraca się do niego jak do żywej ofiary. Zasada „Żywa ofiara” sprawia, że po pokonaniu przeciwnika Sinclair zyskuje zasoby E.G.O odpowiadające Grzechowi użytej umiejętności.
 grzesznik: sinclair

@@ -38,7 +38,7 @@ interpretacje:
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Yi Sanga. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
   - data: "2026-12-30 13:28"
     fragment: Podróż
-    zmiana: "Rozróżniono nazwaną w historii przełożoną Outis od niepotwierdzonego wprost utożsamienia jej z „Siostrą” z rozmowy."
+    zmiana: "Historia biura nazywa Outis przełożoną Yi Sanga, a rozmowa mówi o „Siostrze”; obie nazwy nie łączą się wprost w jedną osobę."
     poprzednio: |
       W lustrze zjawia się [[fikser-biura-trzonowiec-yi-sang|Fikser Biura Trzonowiec]] — urzędnik, który „w godzinach pracy nie rozgląda się na boki, tylko pracuje”, a mimo to martwi się: „skoro sam nie uważa się za kogoś wybitnego, czy wolno tak z marszu brać na siebie wielką sprawę…”. Jego biuro zdobyło właśnie zlecenie „od Skrzydła, od samego R Corp.”, a przełożoną — „Siostrę” z rozmów — okazuje się [[outis|Outis]], której wyjścia służbowe kończą się pijaństwem ([[biuro-trzonowiec|Biuro Trzonowiec]]).
 utworzono: 2026-11-27

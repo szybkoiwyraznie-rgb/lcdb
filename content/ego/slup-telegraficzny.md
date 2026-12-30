@@ -7,7 +7,7 @@ tagi_karty: ["Zaułkowy Pies Stróżujący"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Trafienia napełniają Don Quixote energią, a przy pełnym wzmocnieniu także drużynę; w Erozji zostawiają rany i dodają sojusznikom osłabień oraz energii."
     poprzednio: |
       Przebudzenie i Erozja noszą nazwę Słup Telegraficzny. Trafienia dokładają Ładunku, a drużynie — proporcjonalnie do rezonansu Zazdrości. W Erozji trafienia dokładają też Rozerwanie, a drużyna dostaje Podatność, Rozerwanie i Ładunek. Zdolność Chaotyczne Wyładowanie na początku walki rozdaje Ładunek losowemu sojusznikowi.
 grzesznik: don-quixote

@@ -7,7 +7,7 @@ tagi_karty: [Baba Jaga]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie wywołuje Wybuch Drżenia i zatapia przeciwnika; Erozja atakuje przeciwnika o największych siłach, a Chłód krępuje zatoniętego i osłabia jego ciosy."
     poprzednio: |
       [[rodion|Rodion]] zna dwa sposoby na to, żeby przestać marznąć. O jednym mówiła w [[wyznanie-rodion|konfesjonale lodowego zamku]], pytając, kiedy wolno jej będzie się ogrzać. W Erozji podsuwa drugi. Zamarznięte ciało nie czuje już bólu. Chłód krępuje ruchy przeciwnika pogrążonego w Zatonięciu i osłabia jego ciosy.
 grzesznik: rodion

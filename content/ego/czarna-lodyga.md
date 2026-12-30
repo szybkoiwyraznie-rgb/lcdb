@@ -7,7 +7,7 @@ tagi_karty: ["Jabłko Hebanowej Królowej"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie i Erozja zostawiają rany i krwawią cel; przy pełnym wzmocnieniu staje się podatny na obżarstwo, a Łodyga Nieufności krępuje i pogłębia rany."
     poprzednio: |
       Przebudzenie i Erozja noszą nazwę Czarna Łodyga. Przebudzenie przebija naraz wielu wrogów: trafienie dokłada Rozerwanie, a trafienie orłem dodatkowo wiąże cel Krwawieniem; przy głębszych ranach cel staje się podatny na obżarstwo. W Erozji atakuje na oślep losowy cel i dokłada po Rozerwaniu i Krwawieniu, a przy pełnym rozkwicie także podatność na obżarstwo. Łodyga Nieufności co rundę wzmacnia jej przebicia, a trafienie orłem na jedną rundę pęta cel i dokłada Rozerwanie.
 grzesznik: outis

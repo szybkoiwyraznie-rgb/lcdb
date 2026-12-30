@@ -7,7 +7,7 @@ tagi_karty: [Włóczęga Lis]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie gromadzi oddech przed atakiem, a trafienia krępują przeciwnika; w Erozji atakuje najbardziej rannego."
     poprzednio: |
       [[outis|Outis]] zapowiada, że obejdzie się bez zbędnej troski. W Erozji jej słowa brzmią jak prośba skierowana do kogoś, kto mógłby odejść: „Tym razem… nie odchodź…”. Przebudzenie i Erozja noszą tę samą nazwę — Ślepy Deszcz.
 

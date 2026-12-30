@@ -9,7 +9,7 @@ przypisanie: "Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]"
 interpretacje:
   - data: "2026-12-30 13:23"
     fragment: Opis
-    zmiana: "Rozróżniono nazwaną w historii przełożoną Outis od niepotwierdzonego wprost utożsamienia jej z „Siostrą” z rozmowy."
+    zmiana: "Historia biura nazywa Outis przełożoną Yi Sanga, a rozmowa mówi o „Siostrze”; obie nazwy nie łączą się wprost w jedną osobę."
     poprzednio: |
       Rzeczywistość Biura Trzonowiec spina się piórem: „By przyjąć zlecenie, musimy najpierw spisać i podpisać urzędowy kontrakt” — „prosty układ między dwiema stronami”. O „Siostrze” mówi jak o przełożonej zajętej „jakąś sprawą na zewnątrz”, która nie jest „w stanie odpowiednim do prowadzenia dialogu” — dokładnie takiej, jaką historia biura pokaże wprost. O swojej broni wie tyle, ile trzeba: „to rękodzieło jakiegoś warsztatu”, a modyfikacja jest mu „niepotrzebna”, bo „nie widzę siebie grzebiącym w jej konstrukcji”. Synchronizacja dopowiada hierarchię honoru: „Kontrakty od Stowarzyszeń i kontrakty od Skrzydeł niosą zupełnie różne poziomy znaczenia”, a „zostać skontraktowanym przez Skrzydło to mieć nasze kompetencje uznane” — kontrakt od R Corp. jest „rzeczą nadzwyczaj doniosłą” ([[skrzydla|Skrzydła]]; [[stowarzyszenia-i-biura|Stowarzyszenia]]). W tej drabinie jego miejsce wyznacza „Siostra”: ma być „wystarczającym wsparciem dla Siostry”.
 zapis: rozgrywka/zapisy/2026-12-05-093-fikser-biura-trzonowiec-yi-sang-tozsamosc.md

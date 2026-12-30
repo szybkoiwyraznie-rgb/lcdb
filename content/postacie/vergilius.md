@@ -73,7 +73,7 @@ interpretacje:
       Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce. W drodze nad Wielkie Jezioro cel ostateczny — filię L Corp. w U Corp. — wyjawia dopiero w tunelu, a Ishmael reaguje tak, jakby to miejsce było o niej: pyta, czy to już jej kolej. Przewodnik, który trzymał cel w tajemnicy do samego tunelu i pozwolił jej zareagować bez ostrzeżenia, najpewniej wie więcej o związkach trasy z pasażerami, niż mówi.
   - data: "2026-12-30 23:59"
     fragment: "Podróż"
-    zmiana: "Usunięto wniosek, że ujawnienie celu i wcześniejsza umowa warsztatowa dowodzą wiedzy o związkach każdego Grzesznika z trasą."
+    zmiana: "Vergilius trzymał cel w tajemnicy do samego tunelu i nie ostrzegł Ishmael; ile wie o związkach trasy z pasażerami, wciąż pozostaje pytaniem."
     pewnosc_poprzedniego: 75
     pewnosc: 45
     poprzednio: |

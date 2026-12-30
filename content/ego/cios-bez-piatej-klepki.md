@@ -7,7 +7,7 @@ tagi_karty: ["Chcesz oberwać? Boleśnie?"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie chroni Meursaulta po ataku, a trafienie orłem paraliżuje cel; ciężko ranny Meursault po użyciu E.G.O zyskuje siły, lecz ostatecznie ginie."
     poprzednio: |
       Przebudzenie po ataku chroni Meursaulta i nakłada Paraliż trafieniem orłem; przy pełnym wzmocnieniu chroni także Zabiegiem na następną turę. W Erozji Zabieg przychodzi od razu, a ostatnia moneta przy pełnym wzmocnieniu zadaje obrażenia przełamania. Ostatnia Modyfikacja: gdy zdrowie Meursaulta spadnie poniżej jednej czwartej, po użyciu tego E.G.O co turę zyskuje wzmocnienie ataku, wzmocnienie obrony i Przyspieszenie — a po trzech turach umiera.
 grzesznik: meursault

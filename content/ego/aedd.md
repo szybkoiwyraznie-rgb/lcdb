@@ -7,7 +7,7 @@ tagi_karty: [Skolopendra Porażająca]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie paraliżuje cel, a Erozja zużywa zgromadzony prąd na dodatkowy cios; przy trafieniu ciało Heathcliffa odzyskuje siły z tego samego prądu."
     poprzednio: |
       [[heathcliff|Heathcliff]] śmieje się, gdy grozi przeciwnikowi porażeniem prosto w serce. Nerwowe wyładowanie pozwala ciału Heathcliffa przy trafieniu zużyć ładunek na leczenie. Gdy jest ciężko ranny, samo trafienie najpierw dostarcza mu prądu.
 grzesznik: heathcliff
