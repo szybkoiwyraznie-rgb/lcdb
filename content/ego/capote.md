@@ -7,7 +7,7 @@ tagi_karty: ["Spiżowy Byk"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie wzmacnia gniew towarzyszy po ataku i podpala cel; w Erozji cios pada losowo, a wybuch drżenia może objąć także towarzyszy."
     poprzednio: |
       Przebudzenie mocno uderza; po ataku wszyscy sojusznicy mocniej uderzają Gniewem przez następną turę, trafienie podpala cel i uderza w jego spokój ducha. W Erozji atakuje na oślep losowy cel; po ataku wszyscy — wrogowie i sojusznicy — stają się podatni na Gniew i mocniej nim uderzają przez następną turę, trafienie podpala cel, uderza w spokój ducha i wywołuje Wybuch Drżenia, spalając jego nagromadzenie; gdy wybuch doprowadzi do przełamania celu, płomienie obejmują też losowe postacie. Dobicie Wśród Wiwatów: przeciw celom o niskim zdrowiu ciosy Gniewu uderzają mocniej.
 grzesznik: ishmael

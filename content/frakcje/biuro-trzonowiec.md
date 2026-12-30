@@ -8,12 +8,12 @@ pojecia: [fikserzy, stowarzyszenia-i-biura, skrzydla]
 interpretacje:
   - data: "2026-12-30 13:23"
     fragment: Wydziały
-    zmiana: "Rozdzielono decyzję o strukturze kart od źródeł: dwa wydziały nie są przedstawiane jako niezależny fakt fabularny."
+    zmiana: "Biuro i Stocznia wypadają w osobnych historiach jako różne prace; opowieść wciąż nie łączy ich z jednym Trzonowcem."
     poprzednio: |
       Trzonowiec ma dwa wydziały i oba weszły do kroniki przez Tożsamość Grzesznika, tak jak Sekcje [[stowarzyszenie-zwei|Zwei]] wchodzą przez kolejnych Fikserów. Pierwszy to **Biuro** — wydział kontraktów, w którym pracuje [[fikser-biura-trzonowiec-yi-sang|Yi Sang]] pod [[outis|Outis]]. Drugi to **Stocznia** — wydział rzemiosła, w którym pracuje [[fikser-stoczni-trzonowiec-sinclair|Sinclair]]. Ta sama nazwa, to samo stowarzyszenie, dwie zupełnie różne prace ([[fikserzy|Fikserzy]]).
   - data: "2026-12-30 13:23"
     fragment: Wydziały
-    zmiana: "Pytanie o relację przeniesiono na dowód w źródłach; wcześniejsze wnioskowanie z samej nazwy zastąpiono granicą wiedzy."
+    zmiana: "Że Biuro i Stocznia należą do jednej organizacji, dowodzi dotąd tylko nazwa; opowieść nie mówi, czy oba miejsca wiedzą o sobie nawzajem."
     pewnosc_poprzedniego: 55
     pewnosc: 55
     poprzednio: |
@@ -40,7 +40,7 @@ Historia pracownika mówi o konkretnym zleceniu, którego nie widać w żadnej r
 ## Wydziały
 
 {{opracowanie
-Trzonowiec jest jedną organizacją z dwoma wydziałami zgodnie z przyjętym porządkiem kart: **Biuro** — miejscem kontraktów, w którym pracuje [[fikser-biura-trzonowiec-yi-sang|Yi Sang]] pod [[outis|Outis]] — oraz **Stocznia** — miejscem rzemiosła, w którym pracuje [[fikser-stoczni-trzonowiec-sinclair|Sinclair]]. Źródła pokazują różne prace, ale nie wyjaśniają relacji między nimi; to granica wiedzy fabularnej, nie zmiana decyzji o strukturze kart ([[fikserzy|Fikserzy]]).
+**Biuro** — miejsce kontraktów, w którym pracuje [[fikser-biura-trzonowiec-yi-sang|Yi Sang]] pod [[outis|Outis]] — i **Stocznia** — miejsce rzemiosła, w którym pracuje [[fikser-stoczni-trzonowiec-sinclair|Sinclair]] — niosą tę samą nazwę Trzonowca, a ich prace wypadają w osobnych historiach. Że należą do jednej organizacji, dowodzi dotąd tylko nazwa; opowieść nie mówi, czy oba miejsca wiedzą o sobie nawzajem ([[fikserzy|Fikserzy]]).
 }}
 
 {{opracowanie
@@ -60,5 +60,5 @@ Nazwa wydziału jest przy tym żartem samym w sobie: trzonowiec to ząb, a stocz
 }}
 
 {{model pewnosc=55 pytanie="Czy źródła fabularne potwierdzają, że Biuro i Stocznia należą do jednej organizacji?"
-Nazwa i podobieństwo nazw nie wystarczają. Źródła pokazują biuro kontraktów i stocznię w osobnych historiach; przyjęta decyzja ustala strukturę kart, ale nie dostarcza dodatkowego dowodu fabularnej relacji. Nie wiadomo też, czy Biuro i Stocznia wiedzą o sobie nawzajem — [[sinclair|Sinclair]] mówi o „ludziach z innych stoczni w okolicy”, ale o żadnym biurze nie wspomina ([[fikserzy|Fikserzy]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
+Nazwa i podobieństwo nazw nie wystarczają. Biuro kontraktów i stocznia wypadają w osobnych historiach, a opowieść nie pokazuje żadnej więzi między nimi. Nie wiadomo też, czy Biuro i Stocznia wiedzą o sobie nawzajem — [[sinclair|Sinclair]] mówi o „ludziach z innych stoczni w okolicy”, ale o żadnym biurze nie wspomina ([[fikserzy|Fikserzy]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}

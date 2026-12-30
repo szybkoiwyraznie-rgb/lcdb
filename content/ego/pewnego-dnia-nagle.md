@@ -6,7 +6,7 @@ tytul: Pewnego dnia, nagle
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Niekontrolowana przemiana chroni Gregora i przywraca mu siły, gdy jest ciężko ranny; cenę mogą zapłacić po obu stronach starcia."
     poprzednio: |
       „Moja ręka… zmieniła się.” [[gregor|Gregor]] nazywa rękę swoją, ale o przemianie mówi jak o czymś, co przydarzyło się jej samej. Po każdym ciosie może zostać inny ślad. Może to być oparzenie, krwawienie, drżenie, rozerwanie albo zatonięcie.
 

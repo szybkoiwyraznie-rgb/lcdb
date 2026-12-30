@@ -66,7 +66,7 @@ interpretacje:
       Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
   - data: "2026-12-29 23:59"
     fragment: "Podróż"
-    zmiana: "Kamerton rezonansowy zna z mechaniki; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
+    zmiana: "Przy przeróbce sama wykładanie kamertonu rezonansowego brzmi jak znajomość; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
     pewnosc_poprzedniego: 65
     pewnosc: 80
     poprzednio: |
@@ -80,7 +80,7 @@ interpretacje:
       Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost. Przy przeróbce wykłada mechanikę kamertonu: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania, jakby nigdy tego nie było; wspomina olbrzymiego wieloryba i żąda, by najpierw zająć się Złotymi Gałęziami w innych filiach.
   - data: "2026-12-30 23:59"
     fragment: "Podróż"
-    zmiana: "Usunięto wniosek o osobistym związku z filią i ułożonych przygotowaniach; zachowano tylko reakcje i wypowiedzi z zapisów."
+    zmiana: "Reakcje Ishmael mówią o czymś ważnym nad Jeziorem, ale opowieść wciąż nie łączy ich osobiście z filią w U Corp."
     pewnosc_poprzedniego: 85
     pewnosc: 60
     poprzednio: |

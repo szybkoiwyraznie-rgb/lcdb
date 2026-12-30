@@ -7,7 +7,7 @@ tagi_karty: ["Wróżkowa Latarnia"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie przebija cel, a część zadanych ran wraca do Gregora jako leczenie; w Erozji atakuje przeciwnika o największych siłach."
     poprzednio: |
       Przebudzenie i Erozja noszą nazwę Latarnia. Przebudzenie przebija jeden cel, a część zadanych ran wraca do Gregora jako leczenie. W Erozji atakuje na oślep cel o największych siłach, uderza kilka celów naraz, rozrywa je i również leczy się częścią zadanych ran. Zdolność Wchłanianie Składników Odżywczych oddaje mu siły, gdy przeciwnik rozerwany ginie z jego ręki.
 grzesznik: gregor

@@ -8,7 +8,7 @@ pojecia: [lustro]
 interpretacje:
   - data: "2026-12-30 23:59"
     fragment: "Imię i pseudonim"
-    zmiana: "Ograniczono pewność wniosku; podobieństwo imion nie dowodzi świadomego nawiązania."
+    zmiana: "Ta sama nazwa co literackie Guinhoe i spotkanie imion Gubo oraz Yi Sanga nie dowodzą jeszcze, że jedno Koło czerpie od drugiego."
     pewnosc: 35
     poprzednio: |
       [[gubo|Pseudonim Gubo]] i imię Yi Sanga spotykają się również w literackiej Grupie Dziewięciu, Guinhoe. Podobieństwo sięga więc dalej niż sama nazwa Koła. Nie mówi jednak, kto jeszcze siadał z nimi przy jednym stole.

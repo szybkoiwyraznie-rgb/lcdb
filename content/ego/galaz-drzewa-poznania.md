@@ -6,7 +6,7 @@ tytul: Gałąź Drzewa Poznania
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Gałąź potrafi odebrać Sinclairowi spokój i dodać siły albo przywrócić mu równowagę i osłonić go; gdy straci opanowanie, uderza dotkliwiej."
     poprzednio: |
       Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo przywrócić mu równowagę i osłonić go. Niestabilność ujawnia się, kiedy w jednym ciągu ciosów moneta odwraca się na drugą stronę. Sinclair traci wtedy opanowanie, lecz uderza dotkliwiej.
 grzesznik: sinclair

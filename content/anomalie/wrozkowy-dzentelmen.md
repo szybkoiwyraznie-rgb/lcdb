@@ -14,7 +14,7 @@ utworzono: 2026-12-21
 ## Opis
 
 {{opracowanie
-Wróżkowy Dżentelmen to anomalia F-01-11-12 spotkana w [[kolo-dziewieciu-we-wspomnieniach|lochu etapu 4-54]] jako boss Spotkania 8, wsparty [[wrozkiowe-wino|Wróżkowym Winem]]. Galaretowate cielsko z paszczą na brzuchu tryska przy atakach kawałkami galaretki o zapachu zielonej herbaty, potwornie słodkim aż do bólu nosa. Narratorka dziennika obserwacji wspomina, że wpadła do tej paszczy i wyszła z niej cała; zapach najpierw wydaje się jej odrażający, potem potwornie słodki aż do bólu nosa. Dopiski przy wpisie dopowiadają: przyjemny, podniecający, ze wzrostem siły i ogólnym uniesieniem. Jego ruchy — chybotliwe i szyderczo wymijające ciosy — przypominają jej zaczepki z zaułków dzieciństwa (wpis 2). Archiwum nie podaje nazwiska narratorki.
+Wróżkowy Dżentelmen to anomalia F-01-11-12 spotkana w [[kolo-dziewieciu-we-wspomnieniach|lochu etapu 4-54]] jako boss Spotkania 8, wsparty [[wrozkiowe-wino|Wróżkowym Winem]]. Galaretowate cielsko z paszczą na brzuchu tryska przy atakach kawałkami galaretki o zapachu zielonej herbaty, potwornie słodkim aż do bólu nosa. Narratorka dziennika obserwacji wspomina, że wpadła do tej paszczy i wyszła z niej cała; zapach najpierw wydaje się jej odrażający, potem potwornie słodki aż do bólu nosa. Dopiski przy wpisie dopowiadają: przyjemny, podniecający, ze wzrostem siły i ogólnym uniesieniem. Jego ruchy — chybotliwe i szyderczo wymijające ciosy — przypominają jej zaczepki z zaułków dzieciństwa (wpis 2). Dziennik nie podaje nazwiska autorki.
 }}
 
 {{opracowanie

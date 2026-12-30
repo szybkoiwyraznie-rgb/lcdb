@@ -7,7 +7,7 @@ tagi_karty: ["Moja Postać Się Opróżnia"]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie osłabia atak trafionych, a wytrąceni z równowagi towarzysze odzyskują ją po ataku; w Erozji Heathcliff wzmacnia własną obronę i siłę ciosu."
     poprzednio: |
       Przebudzenie trafia naraz kilka celów i przy trafieniu osłabia atak trafionego; po ataku sojusznicy o najniższym spokoju ducha odzyskują go. Gdy spokój ducha Heathcliffa jest wysoki, uderzenie jest cięższe. W Erozji atakuje na oślep losowy cel; przy trafieniu sojusznik traci obronę, a Heathcliff wzmacnia własną obronę i obrażenia, przy trafieniu reszką odzyskuje spokój ducha, a przy niskim spokoju ducha uderza ciężej. Medytacja Zen: po wyjściu ze stanu przełamania rośnie jego górne zdrowie i odzyskuje zdrowie — mocniej, gdy jest niskie — ograniczoną liczbę razy w etapie.
 grzesznik: heathcliff

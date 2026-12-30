@@ -12,7 +12,7 @@ frakcje: [k-corp, dzial-ulepszania-zasobow-zywnosci]
 interpretacje:
   - data: "2026-12-30 23:59"
     fragment: "Imię"
-    zmiana: "Usunięto niepotwierdzone szczegóły o wypadku przy nurkowaniu, zostaniu przy dyrektorze i powrocie do pierwotnej postaci; zachowano jedynie pytanie o literackie podobieństwo."
+    zmiana: "O życiu Samjo po premierze sztuki opowieść milczy; zostaje pytanie o literackie podobieństwo imienia sekretarza i bohatera dramatu."
     pewnosc_poprzedniego: 70
     pewnosc: 35
     poprzednio: |

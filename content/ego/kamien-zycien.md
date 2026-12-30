@@ -7,7 +7,7 @@ tagi_karty: [Układanie Pagodek]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie uderza cel najdalej z tyłu i czyni go podatnym na lenistwo; Erozja atakuje losowo, a Dol hareubang osłania Yi Sanga przed ciosami i lenistwem."
     poprzednio: |
       Przebudzenie uderza w jednostkę najdalej z tyłu i obsypuje ją Wrażliwością na Lenistwo oraz Paraliżem. W Erozji sprzęt nie odróżnia celów: atakuje trzech losowych wrogów, a przy pełnym ulepszeniu dodatkowo spęta jednego z nich na następną turę. W tle czuwa Dol hareubang, osłaniając Yi Sanga co turę przed Uderzeniem i Lenistwem.
 grzesznik: yi-sang

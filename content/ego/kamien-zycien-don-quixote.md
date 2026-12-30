@@ -7,7 +7,7 @@ tagi_karty: [Układanie Pagodek]
 interpretacje:
   - data: "2026-12-30 13:26"
     fragment: Opis
-    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    zmiana: "Przebudzenie dokłada krwawienie i drżenie, a przy pełnym wzmocnieniu trafia kilku wrogów naraz; Erozja wywołuje Wybuch Drżenia i pogłębia rany."
     poprzednio: |
       Przebudzenie dokłada Krwawienia i Drżenia, a trafiwszy awersem także Paraliżu; przy pełnym wzmocnieniu kamień trafia trzech wrogów naraz. W Erozji sprzęt nie odróżnia celów: przy trafieniach wyzwala Wybuch Drżenia, a przy pełnym wzmocnieniu dokłada też Krwawienia. Rozwalona kamienna wieża: pokonując krwawiącego wroga, Don Quixote zyskuje Oddech.
 grzesznik: don-quixote

@@ -17,14 +17,14 @@ sekcje_analizy: ["Dziesięć metrów → Dziesięć metrów"]
 interpretacje:
   - data: "2026-12-28 23:59"
     fragment: "Analiza"
-    zmiana: "Pąk ujawnia widza nagrań z ulicy — Dongrang odtwarza paszę audiowizualną; nakaz odległości nadal bez wyjaśnienia."
+    zmiana: "W Pąku Dongrang odtwarza paszę audiowizualną z nagrań z ulicy; czemu drony pilnują dziesięciu metrów, nadal nie ma wyjaśnienia."
     pewnosc_poprzedniego: 70
     pewnosc: 70
     poprzednio: |
       Ujęcia z bliska można jeszcze wytłumaczyć zainteresowaniem widzów. Trudniej w ten sposób wyjaśnić wspólny szyk i żądanie zachowania odległości. Możliwe jednak, że maszyny po prostu egzekwują stały nakaz, nawet gdy dziesięć metrów nikogo już nie ochroni.
   - data: "2026-12-30 23:59"
     fragment: "Analiza"
-    zmiana: "Spiker zapowiada paszę, a Gregor rozpoznaje nagranie dronów; nie przypisuje się Dongrangowi rozkazu odtworzenia ani nie potwierdzono odbiorcy nagrania."
+    zmiana: "Spiker zapowiada paszę, a Gregor rozpoznaje nagranie dronów; scena nie mówi, kto kazał je odtworzyć i kto je ogląda."
     pewnosc_poprzedniego: 70
     pewnosc: 50
     poprzednio: |

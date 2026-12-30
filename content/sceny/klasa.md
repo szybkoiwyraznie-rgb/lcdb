@@ -29,7 +29,7 @@ interpretacje:
       Szczegół z czołem jest jednym z najciekawszych w całym Canto: „Przez chwilę wydało mi się, że na jego czole zalśniło coś tajemniczego i czerwonego. Przywidziało mi się? Może tylko słońce na moment za mocno zaświeciło”. Kronika zna [[znak|Znak]] jako rzecz, którą [[kromer|Kromer]] nosi na czole — a Sinclair widzi coś podobnego u Demiana i od razu to odrzuca. Czy to ten sam znak, czy złudzenie, scena nie mówi ([[znak|Znak]]).
   - data: "2026-12-30 23:59"
     fragment: "Analiza"
-    zmiana: "Usunięto niepotwierdzone twierdzenie, że Demian wie o przekazaniu klucza; scena pokazuje tylko milczenie Sinclaira."
+    zmiana: "Scena pokazuje tylko milczenie Sinclaira przy Demianie; nie wiadomo, czy Demian wie o przekazaniu klucza."
     pewnosc_poprzedniego: 80
     pewnosc: 40
     poprzednio: |

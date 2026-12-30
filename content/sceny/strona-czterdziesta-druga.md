@@ -17,14 +17,14 @@ sekcje_analizy: ["Strona czterdziesta druga → Strona czterdziesta druga"]
 interpretacje:
   - data: "2026-12-28 23:59"
     fragment: "Analiza"
-    zmiana: "Odzyskanie i Pąk odpowiadają na pytanie o kamery (pasza dla Dongranga), a wymazanie pamięci domyka zasadę ukrywania; unikanie rozgłosu potwierdzone mocniej."
+    zmiana: "Odzyskanie i Pąk pokazują, po co pracowały kamery (pasza dla Dongranga), a wymazanie pamięci po finale potwierdza mocniej zasadę unikania rozgłosu."
     pewnosc_poprzedniego: 65
     pewnosc: 80
     poprzednio: |
       Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. W takim razie dla kogo [[kamery-w-gniezdzie|pracowały kamery]]?
   - data: "2026-12-30 23:59"
     fragment: "Analiza"
-    zmiana: "Usunięto błędne wymazanie całego dnia i przypisanie rozkazu Dongrangowi; wymazanie dotyczy Płaczącego Czegoś."
+    zmiana: "Alfonso wymazuje Grzesznikom wspomnienie Płaczącego Czegoś, nie o całym dniu; scena nie mówi, kto odtworzył nagranie."
     pewnosc_poprzedniego: 80
     pewnosc: 60
     poprzednio: |
