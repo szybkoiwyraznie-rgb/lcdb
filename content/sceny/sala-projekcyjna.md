@@ -87,6 +87,11 @@ Na powierzchnię wypłynęło kilka drobnych pęcherzyków, a po paru sekundach 
 **Dongrang:** Ci, których Skrzydło przyjęło, choć daleko im było do jego wymagań, są zwykle bardzo lojalni.
 **Heathcliff:** Co? Przecież on z Gniazda…
 **Dongrang:** Ach, chyba wiedzą państwo, że nie każdy, kto urodził się w Gnieździe, łatwo dostaje się do Skrzydła?
+:::
+
+### Łzy w stanie nierozcieńczonym
+
+:::zapis
 **Yi Sang:** …
 **Sinclair:** Co się stało? Czemu pan Samjo nie wychodzi?
 **Yi Sang:** Cóż czyni ów nierozcieńczony płyn, Dongrangu?

@@ -4,7 +4,7 @@ slug: pracownia-doswiadczalna-gdzies-w-k-corp
 tytul: Pracownia doświadczalna gdzieś w K Corp.
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 178
+kolejnosc: 180
 streszczenie: "Po pożegnaniu z Gubem Yi Sang zostaje sam, a Dongrang przechodzi przez wspomnienia Koła i pracownię K Corp., aż Faust rozpoznaje w nim drogę ku Zniekształceniu jako proces, nie koniec"
 zapis: rozgrywka/zapisy/2026-12-27-340-canto-iv-niezmienny-etap-4-54-pracownia-doswiadczalna-gdzies-w-k-corp.md
 postacie: [yi-sang, gubo, dongrang, dongbaek, sinclair, gregor, ishmael, heathcliff, outis, dante, don-quixote, faust]

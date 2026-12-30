@@ -4,7 +4,7 @@ slug: slowo-na-koniec-yi-sanga
 tytul: Słowo na koniec Yi Sanga
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 181
+kolejnosc: 183
 streszczenie: "Yi Sang wita się ze sobą w lustrze i żegna nowych przyjaciół słowem na koniec, po czym wiersz o niewidocznym kwiecie, grobie i drodze w daleką przyszłość domyka jego łuk"
 zapis: rozgrywka/zapisy/2026-12-27-344-canto-iv-niezmienny-etap-4-54-docieranie.md
 postacie: [yi-sang]

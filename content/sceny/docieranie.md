@@ -4,7 +4,7 @@ slug: docieranie
 tytul: Docieranie
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 179
+kolejnosc: 181
 streszczenie: "Dongrang wypełnia skorupy ziarnem własnej techniki przyssanej do szkła Koła, a Yi Sang wciąż w białym kwadracie słyszy od Dongbaek i Sang Yi, że skrzydła odbite w Lustrze są jego możliwościami"
 zapis: rozgrywka/zapisy/2026-12-27-344-canto-iv-niezmienny-etap-4-54-docieranie.md
 postacie: [dongrang, yi-sang, sinclair, hong-lu, dante, dongbaek]

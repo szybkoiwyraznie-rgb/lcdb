@@ -4,7 +4,7 @@ slug: kwadratowy-pokoj
 tytul: Kwadratowy pokój
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 176
+kolejnosc: 178
 streszczenie: "W kwadracie pobielonym ze wszystkich stron Yi Sanga odwiedza tylko dwóch gości: Gubo daje mu pokój do badań Lustra, a dyrektorka N Corp. Hermann chce zniszczenia światów lustra i szyby"
 zapis: rozgrywka/zapisy/2026-12-21-333-canto-iv-niezmienny-etap-4-54-kwadratowy-pokoj.md
 postacie: [yi-sang, gubo, hermann, hong-lu, ishmael, sinclair, dante, meursault]

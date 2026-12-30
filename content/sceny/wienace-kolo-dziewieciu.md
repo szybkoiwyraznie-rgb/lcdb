@@ -4,7 +4,7 @@ slug: wienace-kolo-dziewieciu
 tytul: Więdnące Koło Dziewięciu
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 174
+kolejnosc: 176
 streszczenie: "W inscenizacji Głębi Jaźni Koło Dziewięciu więdnie i płonie: Dongrang przyznaje, że sprzedał Koło Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców"
 zapis: rozgrywka/zapisy/2026-12-21-325-canto-iv-niezmienny-etap-4-54-wienace-kolo-dziewieciu.md
 postacie: [yi-sang, outis, sinclair, dongbaek, ishmael, hong-lu, meursault, gregor, faust, dongrang, gubo]

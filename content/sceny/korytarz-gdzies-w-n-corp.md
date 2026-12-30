@@ -4,7 +4,7 @@ slug: korytarz-gdzies-w-n-corp
 tytul: Korytarz gdzieś w N Corp.
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 177
+kolejnosc: 179
 streszczenie: "Sang Yi wraca po nieobecności i radzi Yi Sangowi, by odkładał niebieskie suplementy zamiast je połykać. Po trzech dniach Yi Sang widzi wyraźnie, że pokój nie był zamknięty, wychodzi w korytarz N Corp. i widzi, do czego używa się jego Lustra"
 zapis: rozgrywka/zapisy/2026-12-27-336-canto-iv-niezmienny-etap-4-54-korytarz-gdzies-w-n-corp.md
 postacie: [yi-sang]

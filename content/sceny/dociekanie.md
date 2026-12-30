@@ -4,7 +4,7 @@ slug: dociekanie
 tytul: Dociekanie
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 170
+kolejnosc: 172
 streszczenie: "Po walce Yi Sang opowiada o Dociekaniu — małym lusterku, przez które spotkał Sang Yi. Wcześniej sztuka wraca do kryzysu czynszowego Koła Dziewięciu."
 zapis: rozgrywka/zapisy/2026-12-21-313-canto-iv-niezmienny-etap-4-54-dociekanie.md
 postacie: [ishmael, dongrang, outis, heathcliff, ryoshu, sinclair, meursault, yi-sang, dongbaek, hong-lu, don-quixote, rodion, faust]

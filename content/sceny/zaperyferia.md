@@ -4,7 +4,7 @@ slug: zaperyferia
 tytul: Zaperyferia
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 171
+kolejnosc: 173
 streszczenie: "Fragment Zaperyferii przedostaje się do Głębi Jaźni jako domieszka Osobliwości K Corp. Na drogach T Corp. Yi Sang wspomina fabrykę zaprojektowaną przez siebie, a Sang Yi zarzuca mu, że ktoś inny musi być wyzyskiwany za niego."
 zapis: rozgrywka/zapisy/2026-12-21-314-canto-iv-niezmienny-etap-4-54-zaperyferia.md
 postacie: [sinclair, faust, gregor, hong-lu, dongrang, yi-sang, rodion, heathcliff, ishmael, don-quixote]
