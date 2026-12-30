@@ -69,7 +69,7 @@ Wśród Grzeszników ma pozycję, której nie ma nikt inny. Prowadzi Dantego prz
 }}
 
 {{opracowanie
-Akta nazywają ją Grzesznicą i potwierdzają, że to ona „opracowała silnik Mephistophelesa, autobusu Limbus Company” — co sama mówi o [[mephistopheles|Mefim]]. Jej przekonanie, że w całym Mieście nikt jej nie dorównuje, akta uznają za prawdziwe („nie ma w tym przesady”), a wobec jej wyniosłości radzą „po prostu kiwnąć głową”. Kończą przyznaniem firmy: „nie wiemy, jak z niego korzystać”.
+Akta nazywają ją Grzesznicą i potwierdzają, że to ona „opracowała silnik Mephistophelesa, autobusu [[limbus-company|Limbus Company]]” — co sama mówi o [[mephistopheles|Mefim]]. Jej przekonanie, że w całym Mieście nikt jej nie dorównuje, akta uznają za prawdziwe („nie ma w tym przesady”), a wobec jej wyniosłości radzą „po prostu kiwnąć głową”. Kończą przyznaniem firmy: „nie wiemy, jak z niego korzystać”.
 }}
 
 ## Podróż
@@ -119,7 +119,7 @@ W tej części drogi poznajemy jej pierwszą własną Tożsamość, [[lcb-grzesz
 }}
 
 {{opracowanie
-Na pytanie Dantego, czy autobus zbudowano „specjalnie dla Limbus Company”, poprawia: „Ściślej rzecz biorąc, wyłącznie dla nas”. Na myśl, której Dante nie wypowiedział, odpowiada od razu: „Myśli pan sobie zapewne: czy to nie to samo”, i wyjaśnia: „Tyle wiem i bez tykania. Faust bowiem wie wszystko”. Budowa autobusu trwała według niej „dokładnie tyle, ile przewidywano”. Na zaczepkę [[heathcliff|Heathcliffa]] podaje swoją zasadę: „Faust nie jest wścibska. Odpowiada na pytania, ale nie mówi o tym, o co nikt nie pytał”. Nie chce też „psuć zabawy”, bo „nie ma dla człowieka większej radości niż łamać sobie nad czymś głowę” ([[faust-wie-wszystko|Faust wie wszystko]]).
+Na pytanie Dantego, czy autobus zbudowano „specjalnie dla [[limbus-company|Limbus Company]]”, poprawia: „Ściślej rzecz biorąc, wyłącznie dla nas”. Na myśl, której Dante nie wypowiedział, odpowiada od razu: „Myśli pan sobie zapewne: czy to nie to samo”, i wyjaśnia: „Tyle wiem i bez tykania. Faust bowiem wie wszystko”. Budowa autobusu trwała według niej „dokładnie tyle, ile przewidywano”. Na zaczepkę [[heathcliff|Heathcliffa]] podaje swoją zasadę: „Faust nie jest wścibska. Odpowiada na pytania, ale nie mówi o tym, o co nikt nie pytał”. Nie chce też „psuć zabawy”, bo „nie ma dla człowieka większej radości niż łamać sobie nad czymś głowę” ([[faust-wie-wszystko|Faust wie wszystko]]).
 }}
 
 {{opracowanie
@@ -139,7 +139,7 @@ Po walce wybiera miejsce i każe Dantemu zamknąć oczy i „odszukać gwiazdę,
 }}
 
 {{opracowanie
-Po walce tłumaczy, czym jest [[tlumienie-qliphoth|Tłumienie Qliphoth]] i że osłabnie, gdy odzyskają więcej Złotych Gałęzi. Nazywa jajo „jądro Anomalii” i mówi: „Anomalie nie umierają”. Wie, że jajo zabierze dział Limbus Company, ale przyznaje: „Łączność… jest możliwa z Mephistophelesa” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej Gregor pyta, skąd zna rozkład filii. Faust odpowiada: „Faust wie wszystko”, a gdy Yuri wspomina rozpoznanie zespołu Before, tylko zaznacza: „Faust nie powiedziała nic nieprawdziwego”. Na koniec znów mówi: „…Dante, czas spojrzeć na gwiazdę” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
+Po walce tłumaczy, czym jest [[tlumienie-qliphoth|Tłumienie Qliphoth]] i że osłabnie, gdy odzyskają więcej Złotych Gałęzi. Nazywa jajo „jądro Anomalii” i mówi: „Anomalie nie umierają”. Wie, że jajo zabierze dział [[limbus-company|Limbus Company]], ale przyznaje: „Łączność… jest możliwa z Mephistophelesa” ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Piętro niżej Gregor pyta, skąd zna rozkład filii. Faust odpowiada: „Faust wie wszystko”, a gdy Yuri wspomina rozpoznanie zespołu Before, tylko zaznacza: „Faust nie powiedziała nic nieprawdziwego”. Na koniec znów mówi: „…Dante, czas spojrzeć na gwiazdę” ([[jeszcze-jedno-pietro-nizej|Jeszcze jedno piętro niżej]]).
 }}
 
 {{opracowanie
@@ -314,7 +314,7 @@ Ogłasza [[koniec-petli|poskromienie Anomalii]]. W autobusie powtarza Vergiliuso
 }}
 
 {{opracowanie
-W [[dociekanie|Dociekaniu]] Faust wychodzi spoza roli wprost: Limbus Company używa lustra specjalnie ulepszonego, a to, czego dokonali Yi Sang i Young-ji, nazywa odkryciem, nie wynalazkiem. W [[zaperyferia|Zaperyferii]] dopowiada, skąd w Głębi wzięły się domieszki — Osobliwość K Corp. i łzy „Płaczącego Czegoś” — lecz rozpuszczone w rezonansie wspomnienia określa już ostrożnie: „to chyba”. W [[coraz-gwarniejsze-kolo-dziewieciu|Coraz gwarniejszym Kole]] pyta też wprost, czy nie wiadomo, od którego Skrzydła Young-ji dostał zaproszenie.
+W [[dociekanie|Dociekaniu]] Faust wychodzi spoza roli wprost: [[limbus-company|Limbus Company]] używa lustra specjalnie ulepszonego, a to, czego dokonali Yi Sang i Young-ji, nazywa odkryciem, nie wynalazkiem. W [[zaperyferia|Zaperyferii]] dopowiada, skąd w Głębi wzięły się domieszki — Osobliwość K Corp. i łzy „Płaczącego Czegoś” — lecz rozpuszczone w rezonansie wspomnienia określa już ostrożnie: „to chyba”. W [[coraz-gwarniejsze-kolo-dziewieciu|Coraz gwarniejszym Kole]] pyta też wprost, czy nie wiadomo, od którego Skrzydła Young-ji dostał zaproszenie.
 }}
 
 {{opracowanie
@@ -322,7 +322,7 @@ W [[wienace-kolo-dziewieciu|Więdnącym Kole]] Faust mówi o dziecku podobnym do
 }}
 
 {{opracowanie
-[[wymazanie-pamieci|Po śmierci Dongranga]] Faust przekazuje odpowiedź Alfonso na oskarżenie Dantego o zabójców ze Stowarzyszenia Shi wynajętych przeciw Shrenne: „Mówi, że przyjął to do wiadomości”. Gdy Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i zapowiada wymazanie pamięci, Faust proponuje poufność: Limbus Company nie ujawnia poufnych informacji uzyskanych podczas poszukiwań i może sporządzić odpowiednią umowę — Alfonso odrzuca ten „świstek”. Na pokładzie autobusu Faust przekłada też pytanie Dantego do Vergiliusa, czy go usłyszał.
+[[wymazanie-pamieci|Po śmierci Dongranga]] Faust przekazuje odpowiedź Alfonso na oskarżenie Dantego o zabójców ze Stowarzyszenia Shi wynajętych przeciw Shrenne: „Mówi, że przyjął to do wiadomości”. Gdy Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i zapowiada wymazanie pamięci, Faust proponuje poufność: [[limbus-company|Limbus Company]] nie ujawnia poufnych informacji uzyskanych podczas poszukiwań i może sporządzić odpowiednią umowę — Alfonso odrzuca ten „świstek”. Na pokładzie autobusu Faust przekłada też pytanie Dantego do Vergiliusa, czy go usłyszał.
 }}
 
 ### Intervallo II

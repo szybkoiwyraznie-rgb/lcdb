@@ -284,7 +284,7 @@ Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt pi�
 }}
 
 {{opracowanie
-[[don-quixote|Don Quixote]] mitiguje spór po bójce, nazywając zachowanie Grzeszników nieprzystojnym dla Limbus Company. Podczas polowania na śmieciokraby protestuje, że nie jest dzieciakiem, i prosi [[sinclair|Sinclaira]] o dokończenie ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+[[don-quixote|Don Quixote]] mitiguje spór po bójce, nazywając zachowanie Grzeszników nieprzystojnym dla [[limbus-company|Limbus Company]]. Podczas polowania na śmieciokraby protestuje, że nie jest dzieciakiem, i prosi [[sinclair|Sinclaira]] o dokończenie ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
 ## Relacje

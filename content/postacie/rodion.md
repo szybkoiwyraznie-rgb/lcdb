@@ -117,13 +117,13 @@ W trującym gazie zauważa: „Słuchajcie, mnie od dłuższej chwili leci krew 
 
 
 {{opracowanie
-Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może dołączysz do Limbus Company jako nowa Grzesznica?”, i nazywa ją „maskotką firmy”. Gdy dłoń z nieba ściga Grzeszników, żartuje, że nie ma ochoty „dźwigać trupów rozgniecionych na papkę”, i przeprasza Dantego. W autobusie „wzdycha z goryczą” i nie odzywa się ani słowem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Przed finałem Canto I Rodion proponuje Yuri: „Skoro już tak wyszło, może dołączysz do [[limbus-company|Limbus Company]] jako nowa Grzesznica?”, i nazywa ją „maskotką firmy”. Gdy dłoń z nieba ściga Grzeszników, żartuje, że nie ma ochoty „dźwigać trupów rozgniecionych na papkę”, i przeprasza Dantego. W autobusie „wzdycha z goryczą” i nie odzywa się ani słowem ([[wojna-sie-skonczyla|Wojna się skończyła]]; [[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
 }}
 
 ### Canto II
 
 {{opracowanie
-Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „J Corp.” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
+Vergilius obiecuje, że tym razem „może się okazać znakomitą przewodniczką”, bo cel wyprawy zna „aż za dobrze”. Na wymienienie nazwy — „Gniazdo rozpusty, w którym można utonąć w pieniądzach albo uschnąć z biedy.”, „[[j-corp|J Corp.]]” — Rodion nagle milknie („Świetnie, teraz nawet Rodion zamilkła.”), po raz pierwszy w rozmowie tracąc humor, choć chwilę później odzyskuje go, przedrzeźniając pierwsze powitanie przewodnika. W tej części drogi przybiera Tożsamość Grzesznik LCB, [[lcb-grzesznik-rodion|Grzesznik LCB]] ([[gniazdo-rozpusty|Gniazdo rozpusty]]).
 }}
 
 {{opracowanie
@@ -239,7 +239,7 @@ Obawia się, że przyjdzie im zapłacić za drony. Wystarcza obietnica Faust, ż
 }}
 
 {{opracowanie
-[[odzyskanie|Podejrzewa, że Dongrang chce podpatrzeć zdolność Dantego]]. Przypomina jej się przy tym kradzież przepisu w sąsiedniej smażalni. [[gwar-w-drodze|W drodze do filii]] wraca do kasyna w J Corp. Gregor zna już tę opowieść aż za dobrze.
+[[odzyskanie|Podejrzewa, że Dongrang chce podpatrzeć zdolność Dantego]]. Przypomina jej się przy tym kradzież przepisu w sąsiedniej smażalni. [[gwar-w-drodze|W drodze do filii]] wraca do kasyna w [[j-corp|J Corp.]] Gregor zna już tę opowieść aż za dobrze.
 }}
 
 {{opracowanie

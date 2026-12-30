@@ -91,7 +91,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sceptyczna od pierwszego zdania („I to naprawdę wszystko?”), ostra wobec głupoty („Czemu wokół mnie same tępaki?”) i wobec przemocy, którą uważa za bezsensowną. Dołączyła do firmy sama, skuszona obietnicą („mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu”) — i jako pierwsza głośno pyta, czy przy podpisywaniu kontraktu jej nie okłamano.
+Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sceptyczna od pierwszego zdania („I to naprawdę wszystko?”), ostra wobec głupoty („Czemu wokół mnie same tępaki?”) i wobec przemocy, którą uważa za bezsensowną. Dołączyła do firmy sama, skuszona obietnicą („mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu”) — i jako pierwsza głośno pyta, czy przy podpisywaniu kontraktu jej nie okłamano. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie

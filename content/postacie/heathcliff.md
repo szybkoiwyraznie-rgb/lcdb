@@ -61,7 +61,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwalić wszystko i po sprawie!”. Nie ma cierpliwości do narad ani do tych, którzy się wywyższają — ma na nich „uczulenie”. „Rozwalanie i demolka” były, jak mówi, jego specjalnością, a stalowa pałka jest pierwszą odpowiedzią na każdą zniewagę. Akta ujmują to krótko: „od logicznego myślenia woli działanie” i nie ukrywa uczuć.
+Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwalić wszystko i po sprawie!”. Nie ma cierpliwości do narad ani do tych, którzy się wywyższają — ma na nich „uczulenie”. „Rozwalanie i demolka” były, jak mówi, jego specjalnością, a stalowa pałka jest pierwszą odpowiedzią na każdą zniewagę. Akta ujmują to krótko: „od logicznego myślenia woli działanie” i nie ukrywa uczuć. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie
@@ -229,7 +229,7 @@ W rozmowie dołączonej do wspólnego dziennika [[pracy-naprzod-inkwizytor-n-cor
 ### Intervallo I
 
 {{opracowanie
-Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z Syndykatu chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
+Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z [[syndykaty|Syndykatu]] chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
 {{opracowanie

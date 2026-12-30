@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Przy pierwszym spotkaniu mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
+Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Przy pierwszym spotkaniu mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia. Należy do [[limbus-company|Limbus Company]]; jedzie autobusem [[mephistopheles|Mephistopheles]].
 }}
 
 ## Akta Grzesznika

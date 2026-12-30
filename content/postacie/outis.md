@@ -46,7 +46,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznica o ostrym języku i wyraźnym poczuciu porządku. Na pierwszy widok Dantego rzuca pogardliwie: „To ma być nasz ostatni rekrut?”, ale gdy tylko okazuje się, że to on dowodzi, przeprasza za „nietakt” i oddaje mu się do dyspozycji. Od tej chwili trzyma się hierarchii twardo: domaga się formalnych rozkazów, szuka dla Kierownika właściwego tytułu i jako jedyna sprzeciwia się [[vergilius|Vergiliusowi]] w imię tego, że jej przełożonym jest Kierownik.
+Grzesznica o ostrym języku i wyraźnym poczuciu porządku. Na pierwszy widok Dantego rzuca pogardliwie: „To ma być nasz ostatni rekrut?”, ale gdy tylko okazuje się, że to on dowodzi, przeprasza za „nietakt” i oddaje mu się do dyspozycji. Od tej chwili trzyma się hierarchii twardo: domaga się formalnych rozkazów, szuka dla Kierownika właściwego tytułu i jako jedyna sprzeciwia się [[vergilius|Vergiliusowi]] w imię tego, że jej przełożonym jest Kierownik. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie

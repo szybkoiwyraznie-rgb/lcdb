@@ -47,7 +47,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Przybysz z [[mephistopheles|autobusu]], który mówi zdaniami brzmiącymi jak urywki wiersza: „Jabłko jedno spadło”, „To… …dalekie od ideału”, „Hybryda, rzekłbym”. Mówi mało i oszczędnie, często w dwóch urywanych kwestiach, a potem milknie i patrzy „pustym wzrokiem w szybę”. [[ishmael|Ishmael]] zbywa to jako „same dziwactwa”. Za tymi urywkami stoi jednak wiedza, której nie mają inni: Yi Sang kończy za [[faust|Faust]] zdanie o [[lustro|Lustrze]] i od razu rozumie, jak działa silnik autobusu. Akta potwierdzają, że był najmłodszym głównym badaczem w Skrzydle i przewyższa resztę inteligencją.
+Przybysz z [[mephistopheles|autobusu]], który mówi zdaniami brzmiącymi jak urywki wiersza: „Jabłko jedno spadło”, „To… …dalekie od ideału”, „Hybryda, rzekłbym”. Mówi mało i oszczędnie, często w dwóch urywanych kwestiach, a potem milknie i patrzy „pustym wzrokiem w szybę”. [[ishmael|Ishmael]] zbywa to jako „same dziwactwa”. Za tymi urywkami stoi jednak wiedza, której nie mają inni: Yi Sang kończy za [[faust|Faust]] zdanie o [[lustro|Lustrze]] i od razu rozumie, jak działa silnik autobusu. Akta potwierdzają, że był najmłodszym głównym badaczem w Skrzydle i przewyższa resztę inteligencją. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie
