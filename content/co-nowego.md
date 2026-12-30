@@ -1,3 +1,7 @@
+## 2026-12-30 — Ludzie ze Stoczni Trzonowiec
+
+[[olga|Olga]], [[mika|Mika]] i [[rain|Rain]] dostają własną kartę miejsca [[stocznia-trzonowiec|Stocznia Trzonowiec]] i pełniejsze portrety: wątek powrotu z [[biblioteka|Biblioteki]], wycena autobusu, siedem razy tyle złomu i nazwa wspólna z [[biuro-trzonowiec|Biurem Trzonowiec]]. Streszczenie [[lacha-zlomu|Łachy złomu]] domyka cały epizod ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+
 ## 2026-12-30 — Siatkówka plażowa i pole plazmowe
 
 [[dante|Dante]] urządza siatkówkę plażową, by zbliżyć [[ishmael|Ishmael]] do reszty, a [[don-quixote|Don Quixote]] znajduje piłkę wśród wyrzuconego przez wodę złomu. Gra kończy się, gdy piłka kopnięta przez [[heathcliff|Heathcliffa]] pęka na niewidzialnym polu plazmowym granicy Gniazda — zabezpieczeniu oddzielającym Gniazdo od Zaułków ([[siatkowka-plazowa|Siatkówka… plażowa?]]).

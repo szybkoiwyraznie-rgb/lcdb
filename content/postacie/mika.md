@@ -10,7 +10,7 @@ utworzono: 2026-12-29
 ## Portret
 
 {{opracowanie
-Mika pracuje przy warsztacie, do którego przyjeżdża autobus. Nosi kombinezon roboczy i od razu gada do przybyszów jak do klientów. Sama rozpoznaje, że tamten pan mówił o nich jako o „ci z autobusu”, i zaprasza wszystkich do warsztatu obejrzeć autobus.
+Mika pracuje w [[stocznia-trzonowiec|Stoczni Trzonowiec]], do której przyjeżdża autobus. Nosi kombinezon roboczy i od razu gada do przybyszów jak do klientów. Sama rozpoznaje, że tamten pan mówił o nich jako o „ci z autobusu”, i zaprasza wszystkich do warsztatu obejrzeć autobus. Jej ojciec, który pracował w warsztacie, zwykł mawiać: „Wszystko do rozbiórki” ([[smieciokraby|Śmieciokraby?]]; [[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
 
 ## Podróż
@@ -22,12 +22,16 @@ W [[smieciokraby|górach złomu]] Zaułków [[dystrykt-21|Dystryktu 21]] Mika po
 }}
 
 {{opracowanie
-Mika wraca z wyceną: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć. Sposób przeróbki jest — potrzeba części, a przy łączeniu złomu użyje Osobliwości U Corp.
+Mika wraca z wyceną: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć — „Zajrzałam na chwilę do środka… i pomyślałam, że komplikacja też powinna mieć jakieś granice”. Autobusowi brakuje generatora wyporu, śruby i steru, a Mika zapowiada, że sposób już mają i wystarczy zebrać dość złomu, by zbudować resztę. ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
+}}
+
+{{opracowanie
+Po dwóch dniach zbierania złomu Mika każe przynieść jeszcze „pięć razy tyle”, a gdy [[rain|Rain]] wspomina o tylnych kołach, poprawia się na siedem razy. Mika wycenia też, co trzeba dołożyć przy łączeniu złomu w całość ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
 
 
 ## Relacje
 
 {{opracowanie
-[[rain|Rain]] przypomina jej o ostrożności wobec klientów i sprawdza wizytówkę LCC B. [[faust|Faust]] przedstawia przybyszów jako osoby, z którymi tym razem współpracują, choć Outis podejrzewa szpiegów.
+[[rain|Rain]] przypomina jej o ostrożności wobec klientów i sprawdza wizytówkę LCC B. [[faust|Faust]] przedstawia przybyszów jako osoby, z którymi tym razem współpracują, choć [[outis|Outis]] podejrzewa szpiegów. [[olga|Olga]] pyta ją o wycenę autobusu zaraz po przyjściu z warsztatu ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
