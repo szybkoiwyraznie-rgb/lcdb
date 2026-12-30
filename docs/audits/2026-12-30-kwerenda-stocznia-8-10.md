@@ -118,502 +118,502 @@ aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic 
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `dystrykt-4` — dzielnica, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `wielkie-jezioro` — dzielnica, dystans 1 (↳ smieciokrab-z-dzialobagnetem)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ smieciokrab-z-dzialobagnetem dotyczy: nowy przeciwnik z etapu 9; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: ostrzeżenia Ishmael o jeziorze (zjawiska, potwory) zgodne z dostawą (etap 8); dostawa nie zmienia opisu.
 
 - [x] `zaulki` — dzielnica, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `z-lotu-wrony` — ego, dystans 1 (↳ yi-sang)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ yi-sang dotyczy: łagodzenie konfliktu Heathcliffa z Ishmael; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ yi-sang zgodne z treścią zmienionej karty (dostawa dotyczy yi-sang-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=80: „Czy nazwa E.G.O Z lotu wrony pochodzi od cyklu 오감도?”
 
 - [x] `mozliwosci` — epizod, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy w pieśni odjazdu Grzesznicy mówią o wspólnym umieraniu?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `g-corp` — frakcja, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=90: „Czy weterani z robaczymi głowami to dawni pracownicy G Corp.?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `j-corp` — frakcja, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=90: „Czy J Corp. to korporacja, do której należy Dystrykt 10?”
     - ostatnia interpretacje: 2026-12-03 19:00
 
 - [x] `jurodiwi` — frakcja, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kolo-dziewieciu` — frakcja, dystans 1 (↳ yi-sang)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ yi-sang dotyczy: łagodzenie konfliktu Heathcliffa z Ishmael; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ yi-sang zgodne z treścią zmienionej karty (dostawa dotyczy yi-sang-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=35: „Czy nazwa Koła Dziewięciu nawiązuje do literackiej Guinhoe?”
     - ostatnia interpretacje: 2026-12-30 23:59
 
 - [x] `lcb` — frakcja, dystans 1 (↳ niezreczne-chwile)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ niezreczne-chwile dotyczy: scena etapu 10; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: strona LCB dotyczy zlecenia Faust w K Corp.; dostawa tego nie zmienia.
     - ostatnia interpretacje: 2026-12-12 20:00
 
 - [x] `limbus-company` — frakcja, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `lobotomy-corporation` — frakcja, dystans 1 (↳ ishmael)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ishmael dotyczy: kłótnia z Heathcliffem i nocne przygotowania; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ishmael zgodne z treścią zmienionej karty (dostawa dotyczy ishmael-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=50: „Czy wieża, która pojawiła się w miejscu siedziby głównej L Corp., ma związek z jej upadkiem?”
 
 - [x] `stowarzyszenie-seven` — frakcja, dystans 1 (↳ ryoshu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ryoshu dotyczy: badania nad śmieciokrabami z Meursaultem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ryoshu zgodne z treścią zmienionej karty (dostawa dotyczy ryoshu-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=35: „Czy Seven i Dieci naprawdę współpracują, czy tylko się przenikają?”
 
 - [x] `szczury` — frakcja, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=80: „Czy zbiry z trzech starć Prologu to Szczury?”
     - hipoteza pewnosc=65: „Czy zbiry z Zaułków Dystryktu 4 to również Szczury?”
     - ostatnia interpretacje: 2026-12-01 13:00
 
 - [x] `u-corp` — frakcja, dystans 1 (↳ dystrykt-21)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dystrykt-21 dotyczy: scena w Zaułkach; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wzmianka o Dystrykcie 21 zgodna z nową sceną w zaułkach.
 
 - [x] `agamemnon` — kontekst, dystans 1 (↳ outis)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ outis dotyczy: historia Outis i zlecenie R Corp.; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ outis zgodne z treścią zmienionej karty (dostawa dotyczy outis-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `boska-komedia` — kontekst, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `demian` — kontekst, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `don-kichot` — kontekst, dystans 1 (↳ don-quixote)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ don-quixote dotyczy: polowanie na śmieciokraby i uwagi o Limbus Company; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ don-quixote zgodne z treścią zmienionej karty (dostawa dotyczy don-quixote-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `faust-goethego` — kontekst, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `lustro-yi-sanga` — kontekst, dystans 1 (↳ yi-sang)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ yi-sang dotyczy: łagodzenie konfliktu Heathcliffa z Ishmael; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ yi-sang zgodne z treścią zmienionej karty (dostawa dotyczy yi-sang-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `maly-ksiaze` — kontekst, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `moby-dick` — kontekst, dystans 1 (↳ ishmael)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ishmael dotyczy: kłótnia z Heathcliffem i nocne przygotowania; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ishmael zgodne z treścią zmienionej karty (dostawa dotyczy ishmael-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `obcy` — kontekst, dystans 1 (↳ meursault)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ meursault dotyczy: badania nad jedzeniem śmieciokraba; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ meursault zgodne z treścią zmienionej karty (dostawa dotyczy meursault-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `obraz-piekla` — kontekst, dystans 1 (↳ ryoshu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ryoshu dotyczy: badania nad śmieciokrabami z Meursaultem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ryoshu zgodne z treścią zmienionej karty (dostawa dotyczy ryoshu-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `odyseja` — kontekst, dystans 1 (↳ outis)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ outis dotyczy: historia Outis i zlecenie R Corp.; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ outis zgodne z treścią zmienionej karty (dostawa dotyczy outis-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `przemiana` — kontekst, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `sen-czerwonego-pawilonu` — kontekst, dystans 1 (↳ hong-lu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ hong-lu dotyczy: pokaz ognia Gregora; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ hong-lu zgodne z treścią zmienionej karty (dostawa dotyczy hong-lu-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `statek-tezeusza` — kontekst, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `sublimacja-psychologia` — kontekst, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `wichrowe-wzgorza` — kontekst, dystans 1 (↳ heathcliff)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ heathcliff dotyczy: pięść w policzek Ishmael i rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ heathcliff zgodne z treścią zmienionej karty (dostawa dotyczy heathcliff-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `zbrodnia-i-kara` — kontekst, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `calw` — miejsce, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=35: „Czy nowy tunel biegnie śladem dawnego szybu?”
     - hipoteza pewnosc=70: „Czy Calw z opowieści bierze nazwę z rodzinnego miasta Hessego?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `ciemny-las` — miejsce, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `filie-l-corp` — miejsce, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kasyno-poziom-1` — miejsce, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `laboratorium-k-corp` — miejsce, dystans 1 (↳ yi-sang)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ yi-sang dotyczy: łagodzenie konfliktu Heathcliffa z Ishmael; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ yi-sang zgodne z treścią zmienionej karty (dostawa dotyczy yi-sang-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `mephistopheles` — miejsce, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=40: „Co znaczy „wyłącznie dla nas” w ustach Faust?”
     - ostatnia interpretacje: 2026-11-28 22:00
 
 - [x] `ulica-lombardow` — miejsce, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `wieza-samochodow` — miejsce, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy hazardziści po utracie samochodu sprzedają też części ciała?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `anomalie` — pojecie, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=65: „Czy podział Anomalii na pięć klas obowiązuje także dziś?”
     - hipoteza pewnosc=50: „Czy „potwór” to kategoria biologiczna, czy potoczna?”
     - ostatnia interpretacje: 2026-12-28 23:59
 
 - [x] `aspekt` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=60: „Czy zatarte słowo, które Dante „ryje” w lesie, to właśnie Aspekt?”
     - hipoteza pewnosc=70: „Czy propozycja, o której Vergilius mówi „kilka dni temu”, to obietnica Faust z pierwszego dnia w autobusie?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `biblioteka` — pojecie, dystans 1 (↳ biuro-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ biuro-trzonowiec dotyczy: Outis przy przeróbkach ze Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ biuro-trzonowiec zgodne z treścią zmienionej karty (dostawa dotyczy biuro-trzonowiec-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=40: „Czy „wrócić z książki” znaczy wrócić jako książka, czy wrócić z czymś, co było w książce?”
 
 - [x] `cofanie-zegara` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `ego` — pojecie, dystans 1 (↳ slepa-obsesja-ryoshu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ slepa-obsesja-ryoshu dotyczy: E.G.O Ryōshū; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ slepa-obsesja-ryoshu zgodne z treścią zmienionej karty (dostawa dotyczy slepa-obsesja-ryoshu-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=35: „Czy skorodowanie nośnika zabija samo z siebie?”
     - hipoteza pewnosc=30: „Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?”
     - ostatnia interpretacje: 2026-12-17 01:15
 
 - [x] `enkefalina` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `fikserzy` — pojecie, dystans 1 (↳ biuro-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ biuro-trzonowiec dotyczy: Outis przy przeróbkach ze Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ biuro-trzonowiec zgodne z treścią zmienionej karty (dostawa dotyczy biuro-trzonowiec-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=75: „Czy barwa oznacza rangę poza numerowaną skalą?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `glebia-jazni` — pojecie, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy drzwi przed właścicielem Baru u Eunbong prowadzą do jego Głębi Jaźni?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kamerton-rezonansowy` — pojecie, dystans 1 (↳ stocznia-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ stocznia-trzonowiec dotyczy: sceny w Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ stocznia-trzonowiec zgodne z treścią zmienionej karty (dostawa dotyczy stocznia-trzonowiec-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=65: „Czy po połączeniu kamertonem nie zostaje ślad?”
 
 - [x] `kontrakt-z-dantem` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=40: „Czy łańcuch rozkazu to ten sam łańcuch, który Dante poczuł przy zawarciu kontraktu?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `lustro` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `noc-walpurgii` — pojecie, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy Noc Walpurgii to pora, czy wydarzenie organizowane?”
     - hipoteza pewnosc=60: „Skąd nazwa Noc Walpurgii?”
 
 - [x] `osobliwosc` — pojecie, dystans 1 (↳ r-corp)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ r-corp dotyczy: zlecenie Skrzydło; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ r-corp zgodne z treścią zmienionej karty (dostawa dotyczy r-corp-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=65: „Jaką rolę w ratowaniu Dantego odegrały znajomości w K Corp.?”
     - hipoteza pewnosc=70: „Czy Shrenne mówiła o cenie uzdrawiania?”
     - ostatnia interpretacje: 2026-12-18 23:59
 
 - [x] `skrzydla` — pojecie, dystans 1 (↳ biuro-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ biuro-trzonowiec dotyczy: Outis przy przeróbkach ze Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ biuro-trzonowiec zgodne z treścią zmienionej karty (dostawa dotyczy biuro-trzonowiec-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `stowarzyszenia-i-biura` — pojecie, dystans 1 (↳ biuro-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ biuro-trzonowiec dotyczy: Outis przy przeróbkach ze Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: objaśnienia zostają źródłem hierarchii (Stowarzyszenia „zarządzają Fikserami”, biura niżej). Uwaga Outis („trudno powiedzieć, że Stowarzyszenia stoją nad biurami”, relacje symbiotyczne) to jej własna opinia, nie objaśnienie; dostawa nie zmienia definicji.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `syndykaty` — pojecie, dystans 1 (↳ heathcliff)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ heathcliff dotyczy: pięść w policzek Ishmael i rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ heathcliff zgodne z treścią zmienionej karty (dostawa dotyczy heathcliff-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=80: „Co odróżnia Syndykat od biura Fikserów?”
     - ostatnia interpretacje: 2026-12-12 23:45
 
 - [x] `tozsamosci` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `tylne-drzwi` — pojecie, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=75: „Czym jest Korytarz, o którym mówi Ryōshū?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `zegarowa-glowa` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy zegarowa głowa była sposobem na ukrycie czegoś przed napastnikami?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `zlote-galezie` — pojecie, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=40: „Czy Złota Gałąź spełnia życzenia?”
     - ostatnia interpretacje: 2026-12-21 23:59
 
 - [x] `charon` — postac, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `hermann` — postac, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=80: „Czy mówiąc o prezencie, Hermann wraca do piętnastych urodzin Gregora?”
     - hipoteza pewnosc=75: „Czy Hermann zajmowała stanowisko dyrektorskie w dawnym G Corp.?”
     - hipoteza pewnosc=40: „Czy wyprawa Hermann dowiedziała się o Grzesznikach, zanim ich zobaczyła?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `saude` — postac, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=50: „Co Saude miała na myśli, mówiąc „żeby kiedyś wpadł się przywitać”?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `siegfried` — postac, dystans 1 (↳ don-quixote)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ don-quixote dotyczy: polowanie na śmieciokraby i uwagi o Limbus Company; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ don-quixote zgodne z treścią zmienionej karty (dostawa dotyczy don-quixote-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=60: „Czy Fikser Siegfried przywołuje mitycznego bohatera?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `wilk` — postac, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `yuri` — postac, dystans 1 (↳ ishmael)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ishmael dotyczy: kłótnia z Heathcliffem i nocne przygotowania; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ishmael zgodne z treścią zmienionej karty (dostawa dotyczy ishmael-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=85: „Czy to z biurem Fikserów Yuri chciała przedłużyć kontrakt?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `wijacy-sie-inkwizytor` — przeciwnik, dystans 1 (↳ ishmael)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ishmael dotyczy: kłótnia z Heathcliffem i nocne przygotowania; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ishmael zgodne z treścią zmienionej karty (dostawa dotyczy ishmael-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=40: „Czy Wijący się Inkwizytor jest tym, co zostało z Inkwizytora po Korozji E.G.O?”
 
 - [x] `intervallo-ii-m-o-r-z-e` — rozdzial, dystans 1 (↳ dystrykt-21)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dystrykt-21 dotyczy: scena w Zaułkach; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → AKTUALIZACJA — w metadanych dopisano Olgę, Mikę i Rain, które grają w etapach 8 i 10 w Stoczni Trzonowiec (karty postaci zmienione w dostawie).
 
 - [x] `bezkresne-wzgorze-trupow` — scena, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy Kromer naprawdę „przejrzała” Sinclaira, czy tylko dobrze zagrała?”
     - hipoteza pewnosc=60: „Czy Sinclair wyjawił tajemnicę z dumy, czy ze strachu?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `code-purple` — scena, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy urzędnik uznał zapowiedź Don Quixote za próbę uwolnienia zatrzymanych?”
     - hipoteza pewnosc=65: „Czym są Thrombocyte i Leukocyte wezwane przez urzędnika?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `czas-ktory-da-sie-cofnac` — scena, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `czys-gotow-dzielic-bol` — scena, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=85: „Czy zginęli Heathcliff, Ishmael i Ryōshū?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `dwunastu-grzesznikow` — scena, dystans 1 (↳ don-quixote)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ don-quixote dotyczy: polowanie na śmieciokraby i uwagi o Limbus Company; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ don-quixote zgodne z treścią zmienionej karty (dostawa dotyczy don-quixote-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy głos, który woła „Jakżem długo na ciebie czekała!”, należał do Don Quixote?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `dziesiec-metrow` — scena, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=50: „Czy drony mają pilnować także tego, kto może podejść do ofiar?”
     - ostatnia interpretacje: 2026-12-30 23:59
 
 - [x] `inwazja-siegfrieda` — scena, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=40: „Kim był Dante, zanim stracił pamięć?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kontrakt-w-ciemnym-lesie` — scena, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy zatarte słowa *** w mowie Dantego to wspomnienia gasnące na bieżąco?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `koszule-tingtangowcow` — scena, dystans 1 (↳ yi-sang)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ yi-sang dotyczy: łagodzenie konfliktu Heathcliffa z Ishmael; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ yi-sang zgodne z treścią zmienionej karty (dostawa dotyczy yi-sang-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Kim są ludzie z plotek o ludzkim zapachu, z którymi tingtangowcy mylą Grzeszników?”
     - hipoteza pewnosc=75: „Czy Before zakładało, że Dante zachowa całe szczęście aż do turnieju?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `ludzie-ze-stoczni` — scena, dystans 1 (↳ stocznia-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ stocznia-trzonowiec dotyczy: sceny w Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: scena etapu 4 w Stoczni (Mika i Rain, Olga na złom) zgodna z etapami 8–10 dostawy; nic nie zostaje zmienione.
 
 - [x] `nie-sa-panstwo-statkiem-tezeusza` — scena, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy zdanie Yi Sanga znaczy, że po odejściu od lustra zapożyczona Tożsamość znika, a Grzesznik wraca do siebie?”
 
 - [x] `podkladka-pod-ramen` — scena, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy Dante widzi coś, czego sam gospodarz już nie pamięta?”
 
 - [x] `smieciokraby` — scena, dystans 1 (↳ mika)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ mika dotyczy: przeróbka z Outis; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: opis śmieciokrabów i Miki/Rain zgodny z dostawą; przeciwnik z działobagnetem to nowa karta i nie zmienia tej sceny.
 
 - [x] `strona-czterdziesta-druga` — scena, dystans 1 (↳ gregor)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ gregor dotyczy: pokaz ognia i polowanie; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ gregor zgodne z treścią zmienionej karty (dostawa dotyczy gregor-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=60: „Czy K Corp. wolała uniknąć rozgłosu?”
     - ostatnia interpretacje: 2026-12-30 23:59
 
 - [x] `sublimacja` — scena, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `wigilia` — scena, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `wyznanie-rodion` — scena, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `zemsta-tingtangowcow` — scena, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy Outis naprawdę uważa pozostałych Grzeszników za odpady?”
     - hipoteza pewnosc=35: „Czy Outis przecenia własną samowystarczalność u boku Kierownika?”
 
 - [x] `agent-porzadkowy-2-poziomu-w-corp-hong-lu` — tozsamosc, dystans 1 (↳ hong-lu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ hong-lu dotyczy: pokaz ognia Gregora; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ hong-lu zgodne z treścią zmienionej karty (dostawa dotyczy hong-lu-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy spokój Hong Lu jest obojętnością, czy czymś gorszym?”
 
 - [x] `dyrektor-poludniowej-sekcji-5-stowarzyszenia-shi-don-quixote` — tozsamosc, dystans 1 (↳ don-quixote)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ don-quixote dotyczy: polowanie na śmieciokraby i uwagi o Limbus Company; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ don-quixote zgodne z treścią zmienionej karty (dostawa dotyczy don-quixote-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy wesołość Don Quixote w tej Tożsamości jest maską, czy naprawdę lubi towarzystwo?”
 
 - [x] `fikser-biura-trzonowiec-yi-sang` — tozsamosc, dystans 1 (↳ biuro-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ biuro-trzonowiec dotyczy: Outis przy przeróbkach ze Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ biuro-trzonowiec zgodne z treścią zmienionej karty (dostawa dotyczy biuro-trzonowiec-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-30 13:23
 
 - [x] `fikser-stoczni-trzonowiec-sinclair` — tozsamosc, dystans 1 (↳ biuro-trzonowiec)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ biuro-trzonowiec dotyczy: Outis przy przeróbkach ze Stoczni; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ biuro-trzonowiec zgodne z treścią zmienionej karty (dostawa dotyczy biuro-trzonowiec-owych scen z etapów 8–10); ta strona nie zmienia się.
     - ostatnia interpretacje: 2026-12-30 13:23
 
 - [x] `fikser-warsztatu-rozany-klucz-meursault` — tozsamosc, dystans 1 (↳ meursault)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ meursault dotyczy: badania nad jedzeniem śmieciokraba; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ meursault zgodne z treścią zmienionej karty (dostawa dotyczy meursault-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy Meursault naprawdę nie ma nic przeciwko tej pracy?”
 
 - [x] `lcb-grzesznik-ishmael` — tozsamosc, dystans 1 (↳ ishmael)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ishmael dotyczy: kłótnia z Heathcliffem i nocne przygotowania; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ishmael zgodne z treścią zmienionej karty (dostawa dotyczy ishmael-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `lcb-grzesznik-meursault` — tozsamosc, dystans 1 (↳ meursault)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ meursault dotyczy: badania nad jedzeniem śmieciokraba; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ meursault zgodne z treścią zmienionej karty (dostawa dotyczy meursault-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy Meursault nie wie, za co jest Grzesznikiem?”
 
 - [x] `mlodszy-brat-srodkowego-palca-meursault` — tozsamosc, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy lojalność Młodszego Brata jest uczuciem, czy regułą?”
     - hipoteza pewnosc=55: „Czy Księga zemsty Środkowego Palca i kary Kurokumo to jeden porządek Palców?”
     - hipoteza pewnosc=60: „Czy reguła rodziny Środkowego Palca z konfesjonału to ta sama pamięć, którą niesie Tożsamość?”
 
 - [x] `poludniowa-sekcja-4-stowarzyszenia-cinq-outis` — tozsamosc, dystans 1 (↳ outis)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ outis dotyczy: historia Outis i zlecenie R Corp.; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ outis zgodne z treścią zmienionej karty (dostawa dotyczy outis-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=50: „Czy duma Outis jest wadą, czy tylko stylem?”
 
 - [x] `poludniowa-sekcja-4-stowarzyszenia-seven-heathcliff` — tozsamosc, dystans 1 (↳ heathcliff)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ heathcliff dotyczy: pięść w policzek Ishmael i rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ heathcliff zgodne z treścią zmienionej karty (dostawa dotyczy heathcliff-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=65: „Skąd u Heathcliffa talent rozpoznawania sprawców?”
 
 - [x] `poludniowa-sekcja-5-stowarzyszenia-shi-ishmael` — tozsamosc, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=50: „Czy Ishmael w tej Tożsamości boi się, że jej życie już takie zostanie?”
     - hipoteza pewnosc=50: „Dlaczego Ishmael nie weszła do gabinetu, skoro usłyszała, że dyrektorka broni jej i kolegów?”
 
 - [x] `pomoc-kuchenna-r-p-m-gregor` — tozsamosc, dystans 1 (↳ ryoshu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ryoshu dotyczy: badania nad śmieciokrabami z Meursaultem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ryoshu zgodne z treścią zmienionej karty (dostawa dotyczy ryoshu-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy Gregor naprawdę chce przejąć lokal po Ryōshū?”
 
 - [x] `sredni-mlot-n-corp-rodion` — tozsamosc, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=60: „Czy Rodion z tej Tożsamości naprawdę pochodzi z Zaułków?”
     - hipoteza pewnosc=55: „Czy Rodion z tej Tożsamości oczyszcza własne miasto z zemsty, nie z wiary?”
 
 - [x] `szef-kuchni-r-p-m-ryoshu` — tozsamosc, dystans 1 (↳ ryoshu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ryoshu dotyczy: badania nad śmieciokrabami z Meursaultem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: hipoteza 75 (człowiek-składnik) nierozstrzygnięta; badania śmieciokrabów z Meursaultem w dostawie tego nie dotyczą.
     - hipoteza pewnosc=75: „Czy człowiek-składnik jest dla Ryōshū materiałem dzieła, które ma ją wprowadzić do Ośmiu?”
 
 - [x] `szef-los-mariachis-sinclair` — tozsamosc, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `zastepca-kierownika-lccb-ryoshu` — tozsamosc, dystans 1 (↳ ryoshu)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ ryoshu dotyczy: badania nad śmieciokrabami z Meursaultem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ ryoshu zgodne z treścią zmienionej karty (dostawa dotyczy ryoshu-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy ta Tożsamość jest dla Ryōshū degradacją, czy ulgą?”
 
 - [x] `zespol-krolikow-4-stada-r-corp-heathcliff` — tozsamosc, dystans 1 (↳ r-corp)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ r-corp dotyczy: zlecenie Skrzydło; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ r-corp zgodne z treścią zmienionej karty (dostawa dotyczy r-corp-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `zespol-reniferow-4-stada-r-corp-ishmael` — tozsamosc, dystans 1 (↳ r-corp)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ r-corp dotyczy: zlecenie Skrzydło; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ r-corp zgodne z treścią zmienionej karty (dostawa dotyczy r-corp-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `czego-laknie-mephistopheles` — watek, dystans 1 (↳ faust)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ faust dotyczy: konflikty służbowe i brak rozpoznania Gałęzi; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ faust zgodne z treścią zmienionej karty (dostawa dotyczy faust-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=65: „Czy wycie, które Dante słyszy po przebudzeniu, to płacz głodnego Mefiego?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `dzielic-bol` — watek, dystans 1 (↳ yi-sang)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ yi-sang dotyczy: łagodzenie konfliktu Heathcliffa z Ishmael; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ yi-sang zgodne z treścią zmienionej karty (dostawa dotyczy yi-sang-owych scen z etapów 8–10); ta strona nie zmienia się.
 
 - [x] `gdzie-jest-gwiazda` — watek, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy Pantera szukał gwiazdy w konkretnym miejscu?”
     - hipoteza pewnosc=50: „Czy w filii Dante odnalazł gwiazdę, o którą pytał Pantera?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `inkwizycja-n-corp` — watek, dystans 1 (↳ sinclair)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ sinclair dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ sinclair zgodne z treścią zmienionej karty (dostawa dotyczy sinclair-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=55: „Czy kierownictwo N Corp. zleciło Kromer sąd w Calw?”
     - hipoteza pewnosc=75: „Kto ma prawo obiecywać powrót do życia?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kim-jest-vergilius` — watek, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=45: „Czy to piosenka Charon odbiera Vergiliusowi ochotę do zabawy?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kim-sa-przybysze-z-autobusu` — watek, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: hipoteza 90 o zaplanowaniu przybycia autobusu nie jest rozstrzygnięta dostawą.
     - hipoteza pewnosc=90: „Czy przybycie autobusu po Dantego było zaplanowane?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `kto-poslal-zwierzeta` — watek, dystans 1 (↳ vergilius)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ vergilius dotyczy: rozmowa z Dantem o „trudnych przypadkach”; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ vergilius zgodne z treścią zmienionej karty (dostawa dotyczy vergilius-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy napastnicy szukali właśnie Dantego?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `przeszlosc-rodion` — watek, dystans 1 (↳ rodion)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ rodion dotyczy: polowanie na śmieciokraby; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ rodion zgodne z treścią zmienionej karty (dostawa dotyczy rodion-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=95: „Co łączyło Rodion z Jurodiwymi i dlaczego ucina rozmowę na ich temat?”
     - ostatnia interpretacje: 2026-12-06 18:50
 
 - [x] `skarb-u-kresu-piekla` — watek, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ dante zgodne z treścią zmienionej karty (dostawa dotyczy dante-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=70: „Czy skarb, który według Vergiliusa „u kresu Piekła czeka”, to gałąź?”
     - hipoteza pewnosc=85: „Czy gałąź, którą przewodnik kazał zdobyć Dantemu, to Złote Gałęzie z filii L Corp.?”
     - hipoteza pewnosc=75: „Dlaczego w lodzie widać właśnie sąsiadów Rodion?”
     - ostatnia interpretacje: 2026-12-12 23:59
 
 - [x] `surowe-kury` — watek, dystans 1 (↳ heathcliff)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ heathcliff dotyczy: pięść w policzek Ishmael i rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ heathcliff zgodne z treścią zmienionej karty (dostawa dotyczy heathcliff-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=75: „Czy kurogłowi podlegają tym samym rozkazom co surowe kury?”
     - ostatnia interpretacje: 2026-12-16 10:00
 
 - [x] `utracona-pamiec-dantego` — watek, dystans 1 (↳ dante)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ dante dotyczy: sceny Dante z Ishmael i Heathcliffem oraz rozmowa z Vergiliusem; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: hipotezy o pamięci (40, 80, 25) nierozstrzygnięte dostawą, która nie porusza pamięci Dantego.
     - hipoteza pewnosc=40: „Czy kontrakt pogłębił luki w pamięci Dantego?”
     - hipoteza pewnosc=80: „Czy Dante sprzed utraty pamięci miał własny zamiar związany z Aspektem?”
     - hipoteza pewnosc=25: „Czy spisywanie luk pamięci zwróci Dante jego przeszłość?”
     - ostatnia interpretacje: 2026-12-19 23:59
 
 - [x] `wojna-gniazd` — watek, dystans 1 (↳ r-corp)  
-  → PRZEJRZANO — bez zmian: zmiana w ↳ r-corp dotyczy: zlecenie Skrzydło; ten węzeł nie opisuje tego tematu, a jego hipotezy (jeśli są) nie zostają rozstrzygnięte dostawą.
+  → PRZECZYTANO — bez zmian: wystąpienia ↳ r-corp zgodne z treścią zmienionej karty (dostawa dotyczy r-corp-owych scen z etapów 8–10); ta strona nie zmienia się.
     - hipoteza pewnosc=60: „Czy Wojna Dymna to ta sama wojna, którą Gniazda toczyły ze sobą?”

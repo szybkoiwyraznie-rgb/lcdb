@@ -10,7 +10,7 @@ status: w-toku
 epizody: [lacha-zlomu]
 dzielnice: [wielkie-jezioro, dystrykt-21]
 frakcje: [limbus-company, lcb, u-corp, lobotomy-corporation]
-postacie: [dante, faust, vergilius, charon, don-quixote, sinclair, meursault, rodion, ishmael, gregor, hong-lu, yi-sang, heathcliff, ryoshu, outis]
+postacie: [dante, faust, vergilius, charon, don-quixote, sinclair, meursault, rodion, ishmael, gregor, hong-lu, yi-sang, heathcliff, ryoshu, outis, olga, mika, rain]
 watki: [polujacy-na-zlote-galezie]
 utworzono: 2026-12-28
 ---
