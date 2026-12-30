@@ -2,7 +2,7 @@
 typ: scena
 slug: kroje-jablka
 tytul: Kroję jabłka
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11m"
 kolejnosc: 32
 streszczenie: "Na środkowym froncie Wojny Dymnej rośnie ciśnienie psychiczne. Gregor opowiada swój koszmar: niebieskie ściany, kołyszące się czerwone jabłko i ludzi w niebieskich kitlach, którzy w kółko tłumaczyli mu, że wystarczy je przeciąć. Gdy się poddał i przeciął jabłko, drzwi się otworzyły, a kobiecy głos pogratulował udanej operacji i złożył mu życzenia z okazji piętnastych urodzin. Pewnego ranka Gregor odkrył, że przemienił się w ohydnego szkodnika, i zrozumiał, że wciąż tkwi w koszmarze."

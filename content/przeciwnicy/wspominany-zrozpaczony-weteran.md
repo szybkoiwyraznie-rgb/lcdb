@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-filia-d-02|Filia D-02]] pokazuje na piętrze wspomnień — tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy. W etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje: weteran pojawia się dopiero na samym końcu Canto I, w towarzystwie Wspominanego zbłąkanego i Wspominanego skorodowanego weterana.
+Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[canto-i-nieprzynalezny|Filia D-02]] pokazuje na piętrze wspomnień — tam, gdzie [[tomah|Tomah]] odtwarza z pamięci cudze losy. W etapie [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje: weteran pojawia się dopiero na samym końcu Canto I, w towarzystwie Wspominanego zbłąkanego i Wspominanego skorodowanego weterana.
 
 „Wspominany” w imieniu znaczy tyle, co „przywoływany z czyjejś pamięci”: ten weteran nie stoi na placu boju sam z siebie — ktoś go pamięta. Na piętrze wspomnień wraca jako żołnierz dawnego G Corp., razem ze zbłąkanym i skorodowanym weteranem. „Zrozpaczony” nazywa jego stan, ale opowieść nie odsłania jego przyczyny.
 }}
@@ -32,9 +32,9 @@ Wspominany zrozpaczony weteran to jeden z trzech weteranów, których [[etap-fil
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze wspomnień, razem z Wspominanym zbłąkanym i Wspominanym skorodowanym weteranem.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze wspomnień, razem z Wspominanym zbłąkanym i Wspominanym skorodowanym weteranem.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

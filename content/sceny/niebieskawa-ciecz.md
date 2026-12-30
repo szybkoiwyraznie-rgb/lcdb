@@ -2,7 +2,7 @@
 typ: scena
 slug: niebieskawa-ciecz
 tytul: Niebieskawa ciecz
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-3"
 kolejnosc: 130
 streszczenie: "Dante rozpoznaje Anomalię z Lochów Lustra. Sinclair zauważa ciecz, która się z niej sączy, a za chwilę woła do Heathcliffa, żeby spojrzał w górę."

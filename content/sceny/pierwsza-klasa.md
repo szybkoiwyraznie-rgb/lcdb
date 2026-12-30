@@ -2,7 +2,7 @@
 typ: scena
 slug: pierwsza-klasa
 tytul: Pierwsza klasa
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-41"
 kolejnosc: 162
 streszczenie: "Trzecia klasa mija Gregora bez słowa. Dongrang wraca ze zgodą i wskazuje salę projekcyjną na szczycie laboratorium."

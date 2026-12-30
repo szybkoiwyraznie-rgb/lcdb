@@ -2,7 +2,7 @@
 typ: scena
 slug: zapiski-dantego
 tytul: Zapiski Dantego
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1a"
 kolejnosc: 116
 streszczenie: "Podczas przeglądu silnika Faust zagląda Dantemu przez ramię. Chce wiedzieć, po co zapisuje tyle zwykłych słów."

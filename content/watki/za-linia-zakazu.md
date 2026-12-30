@@ -6,7 +6,6 @@ rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [dante, faust, ryoshu, heathcliff, gregor]
 sceny: [selerze-otworz-sie, jedne-drzwi, grzmoty-za-sciana, piate-drzwi-po-lewej, punkt-startu]
-epizody: [nocny-postoj]
 rozdzialy: [minis-i]
 pojecia: [tylne-drzwi, cofanie-zegara]
 frakcje: [lcb]

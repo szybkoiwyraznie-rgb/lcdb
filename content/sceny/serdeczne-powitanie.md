@@ -2,7 +2,7 @@
 typ: scena
 slug: serdeczne-powitanie
 tytul: Serdeczne powitanie
-epizod: powitanie
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-13"
 kolejnosc: 53
 streszczenie: "Popis Sinclaira przechodzi drużynę bez szwanku na trzeci poziom kasyna, gdzie od progu wita ją „inna organizacja, z wyglądu wyjątkowo groźni”. Członkowie Ekipy Tieqiu zapowiadają gnaty „akrobatycznie powykręcamy” i kamienie do madżonga z powycinanych palców, Ishmael wzdycha o „serdecznym powitaniu”, a Heathcliff przyjmuje wyzwanie: „Ej! Lać ich!”."
@@ -57,5 +57,5 @@ Groźba jest tu starannie zbudowana: dwa głosy pytają najpierw o prawo do obec
 }}
 
 {{opracowanie
-Odpowiedzi dobierają ton do gospodarza. [[ishmael|Ishmael]] przyjmuje groźbę westchnieniem („Uch… Ale serdeczne powitanie.”) — ironią, nie strachem — a [[heathcliff|Heathcliff]] wchodzi w ich rejestr bez wahania: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!”. To zestawienie ustawia cały trzeci poziom: gościnność Tieqiu jest zaczepką, a odpowiedź Grzeszników — przyjęciem zaproszenia ([[powitanie|Powitanie]]; [[kasyno-poziom-3|Kasyno — poziom 3]]).
+Odpowiedzi dobierają ton do gospodarza. [[ishmael|Ishmael]] przyjmuje groźbę westchnieniem („Uch… Ale serdeczne powitanie.”) — ironią, nie strachem — a [[heathcliff|Heathcliff]] wchodzi w ich rejestr bez wahania: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!”. To zestawienie ustawia cały trzeci poziom: gościnność Tieqiu jest zaczepką, a odpowiedź Grzeszników — przyjęciem zaproszenia ([[canto-ii-niekochajaca|Powitanie]]; [[kasyno-poziom-3|Kasyno — poziom 3]]).
 }}

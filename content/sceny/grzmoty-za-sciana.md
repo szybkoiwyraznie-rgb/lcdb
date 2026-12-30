@@ -2,7 +2,7 @@
 typ: scena
 slug: grzmoty-za-sciana
 tytul: Grzmoty za ścianą
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1e"
 kolejnosc: 120
 streszczenie: "Tydzień później Heathcliff zwleka z wejściem do pokoju. Za linią zakazu dostrzega następne drzwi."

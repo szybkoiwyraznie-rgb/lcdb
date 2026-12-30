@@ -2,6 +2,8 @@
 
 Status: przyjęta (2026-11-25)
 
+> **Adnotacja (ADR 0045):** typ `epizod` i katalog `content/epizody/` usunięte. Scena wskazuje rozdział polem `rozdzial`.
+
 ## Kontekst
 
 W rosnącym grafie setek kart literówka w nazwie pola frontmattera (np. `postaci:` zamiast `postacie:` albo `dzielnice:` z błędem) sprawiłaby, że powiązanie zniknie z widoku bez śladu. Jednocześnie narzucanie sztywnej listy dopuszczalnych nagłówków `##` lub zamkniętej listy tagów krępowałoby opis tak różnorodnych zjawisk jak starcia z Anomaliami, retrospekcje Grzeszników czy eseje literackie.

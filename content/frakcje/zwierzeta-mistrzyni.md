@@ -6,7 +6,7 @@ rodzaj: ugrupowanie
 dzielnica: dystrykt-4
 postacie: [pantera, lew, wilk]
 watki: [kto-poslal-zwierzeta, gdzie-jest-gwiazda]
-epizody: [pantera-lew-i-wilk]
+rozdzialy: [prolog-selva-oscura]
 pojecia: [tabu-miasta]
 tagi: [las, tabu]
 utworzono: 2026-11-27

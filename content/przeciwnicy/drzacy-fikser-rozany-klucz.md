@@ -30,7 +30,7 @@ W [[filie-l-corp|filii L Corp.]] po [[zdrajca|sporze o wyciek]] przeciw Grzeszni
 }}
 
 {{opracowanie
-[[klient-i-galaz|Dalej w filii]] dwukrotnie pojawia się po dwóch Drżących. Jeden walczy u boku robota złożonego. W ostatniej grupie jeden rusza od razu, drugi przychodzi z Niko.
+[[canto-iv-niezmienny|Dalej w filii]] dwukrotnie pojawia się po dwóch Drżących. Jeden walczy u boku robota złożonego. W ostatniej grupie jeden rusza od razu, drugi przychodzi z Niko.
 }}
 
 ## Nazwa

@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Irae to trzecia z istot grzechu w etapie [[etap-filia-d-02|Filia D-02]] i jedyna, która staje na drodze drużyny na wszystkich trzech piętrach lochu: na piętrze 1 w Korytarzu izolatek 2 (u boku [[peccatulum-gulae|Peccatulum Gulae]]), na piętrze 2 w Korytarzu izolatek 5 (razem z [[gliniana-lalka-zaglady|Glinianą Lalką Zagłady]]) oraz trzykrotnie na piętrze 3, na Linii obrony 23-7, w różnych układach z [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]].
+Peccatulum Irae to trzecia z istot grzechu w etapie [[canto-i-nieprzynalezny|Filia D-02]] i jedyna, która staje na drodze drużyny na wszystkich trzech piętrach lochu: na piętrze 1 w Korytarzu izolatek 2 (u boku [[peccatulum-gulae|Peccatulum Gulae]]), na piętrze 2 w Korytarzu izolatek 5 (razem z [[gliniana-lalka-zaglady|Glinianą Lalką Zagłady]]) oraz trzykrotnie na piętrze 3, na Linii obrony 23-7, w różnych układach z [[peccatulum-gulae|Peccatulum Gulae]] i [[peccatulum-pigritiae|Peccatulum Pigritiae]].
 
 Jej ciosy łączą żar z furią: przypala i uderza wybuchowym gniewem.
 }}
@@ -69,10 +69,10 @@ Nazwa ciosu jest wprost o tym, czym on jest: Peccatulum Irae to gniew.
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1 w Korytarzu izolatek 2 (z Peccatulum Gulae), na piętrze 2 w Korytarzu izolatek 5 (z Glinianą Lalką Zagłady) oraz na piętrze 3 na Linii obrony 23-7 w trzech potyczkach (z oboma pozostałymi Peccatulami, z Peccatulum Gulae i z Peccatulum Pigritiae).
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 1 w Korytarzu izolatek 2 (z Peccatulum Gulae), na piętrze 2 w Korytarzu izolatek 5 (z Glinianą Lalką Zagłady) oraz na piętrze 3 na Linii obrony 23-7 w trzech potyczkach (z oboma pozostałymi Peccatulami, z Peccatulum Gulae i z Peccatulum Pigritiae).
 - [[kawalek-papieru|Kawałek papieru]] — w [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: „×8 w 4 spotkaniach”; pierwsza fala Spotkania 1 „Wejście do wyrobiska” to trzej za kratami.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ### Canto II
@@ -81,7 +81,7 @@ W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[et
 - [[kawalek-papieru|Kawałek papieru]] — sektory [[kopalnia-pod-kasynem-poziom-1|kopalni pod kasynem]]: Spotkanie 1 „Wejście do wyrobiska” na piętrze 1 otwiera walkę z Anomalią trzema w pierwszej fali; w dalszych spotkaniach poziomu staje „×8 w 4 spotkaniach”.
 - Spotkanie 7 „Brama podziemnej fabryki” — dwie w pierwszej fali u boku [[peccatulum-pigritiae|Peccatulum Pigritiae]], za bramą podziemnej fabryki ([[kopalnia-pod-kasynem-poziom-1|kopalnia pod kasynem]]).
 - [[wesola-piosenka|Wesoła piosenka]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]]: Spotkanie 9 „Linia produkcyjna 2”, dwie w pierwszej fali u boku [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]].
-- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-morositatis|Peccatulum Morositatis]] i obu Różowych Trzewików ([[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych]]).
+- [[canto-ii-niekochajaca|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-morositatis|Peccatulum Morositatis]] i obu Różowych Trzewików ([[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych]]).
 }}
 
 ### Canto III

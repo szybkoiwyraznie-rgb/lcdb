@@ -2,7 +2,7 @@
 typ: scena
 slug: zaginiony-przepis
 tytul: Zaginiony przepis
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "3b"
 kolejnosc: 102
 streszczenie: "Outis uwalnia Heathcliffa. Z opowieści, którą słyszał w swojej głowie, Dante wyławia trop zaginionego przepisu."

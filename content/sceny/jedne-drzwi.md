@@ -2,7 +2,7 @@
 typ: scena
 slug: jedne-drzwi
 tytul: Jedne drzwi
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1d"
 kolejnosc: 119
 streszczenie: "Rodion znika w pokoju. Chwilę później przez te same drzwi wchodzi Ishmael. Dante wskazuje Faust dalszą część Korytarza."

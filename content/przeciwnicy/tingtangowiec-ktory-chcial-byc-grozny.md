@@ -32,10 +32,10 @@ Trzy ciosy to repertuar kogoś, kto chciał być groźny i podpiera się naklejk
 ### Canto II
 
 {{opracowanie
-- [[wszy|Wszy]] — na Ulicy Lombardów ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]): dwóch na początku potyczki i dwóch kolejnych jako wsparcie.
-- [[jestesmy-z-limbu|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): czterech na początku potyczki.
-- [[wieza-z-aut|Wieża z aut]] — na złomowisku ze spiętrzonymi samochodami ([[wejscie-do-kasyna|Wejście do kasyna]]): dwóch na początku i jeden jako wsparcie.
-- [[kanister-zyczen|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): jeden na początku i dwóch jako wsparcie u boku [[szef-gangu-tingtang|Szefa gangu Tingtang]].
+- [[canto-ii-niekochajaca|Wszy]] — na Ulicy Lombardów ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]): dwóch na początku potyczki i dwóch kolejnych jako wsparcie.
+- [[canto-ii-niekochajaca|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): czterech na początku potyczki.
+- [[canto-ii-niekochajaca|Wieża z aut]] — na złomowisku ze spiętrzonymi samochodami ([[wejscie-do-kasyna|Wejście do kasyna]]): dwóch na początku i jeden jako wsparcie.
+- [[canto-ii-niekochajaca|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): jeden na początku i dwóch jako wsparcie u boku [[szef-gangu-tingtang|Szefa gangu Tingtang]].
 }}
 
 ## Nazwa

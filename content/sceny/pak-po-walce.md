@@ -2,7 +2,7 @@
 typ: scena
 slug: pak-po-walce
 tytul: "Pąk — po walce"
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-48b"
 kolejnosc: 167
 streszczenie: "Po walce Dongrang zdradza, że w N Corp. powstało nowe Koło Dziewięciu zbierające dawne techniki i ludzi."

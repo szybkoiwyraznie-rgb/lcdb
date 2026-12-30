@@ -35,7 +35,7 @@ interpretacje:
     fragment: "Relacje"
     zmiana: "Chęć na mięso nie wyznacza pory karmienia autobusu."
     poprzednio: |
-      Pod koniec [[filia-j-03|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+      Pod koniec [[canto-ii-niekochajaca|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
   - data: "2026-12-12 23:59"
     fragment: "Relacje"
     zmiana: "Rozkaz prowadzenia autobusu nie wyczerpuje tego, jak wpływają na siebie nawzajem."

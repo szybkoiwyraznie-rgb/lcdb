@@ -178,7 +178,7 @@ Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy I
 }}
 
 {{opracowanie
-Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
+Raport z [[canto-ii-niekochajaca|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
 }}
 ### Canto III
 

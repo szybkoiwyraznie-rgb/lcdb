@@ -42,13 +42,13 @@ Złomowisko w [[zaulki|Zaułkach]] [[dystrykt-10|Dystryktu 10]], położone tuż
 }}
 
 {{opracowanie
-Na karoseriach widnieją pożegnalne wiadomości od rodzin — [[sinclair|Sinclair]] odczytuje słowo „Tęsknię” — lecz [[rodion|Rodion]] od razu rozwiewa nadzieję, że dawni właściciele wrócą po nie cali i zdrowi. [[effie|Effie]] nazywa to miejsce krótko: „Ostatni przystanek hazardzistów.”, a [[saude|Saude]] dopowiada, że to „ukryta atrakcja tutejszych zaułków” oraz „trampolina, z której gang Tingtang wybił się na handlu używanymi autami” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[wieza-z-aut|Wieża z aut]]).
+Na karoseriach widnieją pożegnalne wiadomości od rodzin — [[sinclair|Sinclair]] odczytuje słowo „Tęsknię” — lecz [[rodion|Rodion]] od razu rozwiewa nadzieję, że dawni właściciele wrócą po nie cali i zdrowi. [[effie|Effie]] nazywa to miejsce krótko: „Ostatni przystanek hazardzistów.”, a [[saude|Saude]] dopowiada, że to „ukryta atrakcja tutejszych zaułków” oraz „trampolina, z której gang Tingtang wybił się na handlu używanymi autami” ([[wejscie-do-kasyna|Wejście do kasyna]]; [[canto-ii-niekochajaca|Wieża z aut]]).
 }}
 
 ## Teren gangu Tingtang
 
 {{opracowanie
-Okolica wieży z aut i drzwi kasyna stanowi siedzibę [[gang-tingtang|gangu Tingtang]]. Pilnujący jej [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] pyta intruzów, czy przyszli sprzedać samochód, i zaznacza przy tym: „Organami to nie my handlujemy… Hmm, ale za oczy w tak rzadkim kolorze to by sporo dali…” ([[wejscie-do-kasyna|Wejście do kasyna]]). Tutaj też Grzesznicy odnajdują [[szef-gangu-tingtang|Szefa gangu Tingtang]], odbierają jego ludziom koszule służące za przebranie, a samemu szefowi — Kanister życzeń z zamkniętą [[osobliwosc|Osobliwością]] J Corp. i [[moc-zyczen|Mocą Życzeń]], po czym otwierają prowadzące stąd drzwi na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[kanister-zyczen|Kanister życzeń]]).
+Okolica wieży z aut i drzwi kasyna stanowi siedzibę [[gang-tingtang|gangu Tingtang]]. Pilnujący jej [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]] pyta intruzów, czy przyszli sprzedać samochód, i zaznacza przy tym: „Organami to nie my handlujemy… Hmm, ale za oczy w tak rzadkim kolorze to by sporo dali…” ([[wejscie-do-kasyna|Wejście do kasyna]]). Tutaj też Grzesznicy odnajdują [[szef-gangu-tingtang|Szefa gangu Tingtang]], odbierają jego ludziom koszule służące za przebranie, a samemu szefowi — Kanister życzeń z zamkniętą [[osobliwosc|Osobliwością]] J Corp. i [[moc-zyczen|Mocą Życzeń]], po czym otwierają prowadzące stąd drzwi na [[kasyno-poziom-1|pierwszy poziom kasyna]] ([[koszule-tingtangowcow|Koszule tingtangowców]]; [[canto-ii-niekochajaca|Kanister życzeń]]).
 }}
 
 {{model pewnosc=45 pytanie="Czy hazardziści po utracie samochodu sprzedają też części ciała?"

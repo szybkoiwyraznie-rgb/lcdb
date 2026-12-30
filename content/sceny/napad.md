@@ -2,7 +2,7 @@
 typ: scena
 slug: napad
 tytul: Napad
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-29"
 kolejnosc: 155
 streszczenie: "Telefon Samjo nie przestaje wibrować. Laboratorium znów zostało zaatakowane. Sinclair zauważa, kogo zabrakło w filii."

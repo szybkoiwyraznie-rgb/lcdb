@@ -32,5 +32,5 @@ Razem z czterema [[dron-filmujacy-k-corp|dronami filmującymi]] staje na drodze 
 }}
 
 {{opracowanie
-Po spotkaniu ze [[spizowy-byk-lzawiacy|Spiżowym Bykiem]] w kolejnych dwóch piątkach maszyn są najpierw trzy drony aresztujące, a potem cztery ([[klient-i-galaz|Klient i Gałąź]]).
+Po spotkaniu ze [[spizowy-byk-lzawiacy|Spiżowym Bykiem]] w kolejnych dwóch piątkach maszyn są najpierw trzy drony aresztujące, a potem cztery ([[canto-iv-niezmienny|Klient i Gałąź]]).
 }}

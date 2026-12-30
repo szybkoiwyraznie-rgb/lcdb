@@ -11,7 +11,7 @@
  *
  * Zasięg: jeden krok od każdej zmienionej karty, po powiązaniach deklaratywnych (pola-relacji
  * i wikilinki z hipotez), w stronę „o czym karta deklaruje, że jest”. Węzły strukturalne
- * (rozdział, epizod, wątek) wymagają sprawdzenia same, ale nie rozszerzają zasięgu. Gdy przegląd
+ * (rozdział, wątek) wymagają sprawdzenia same, ale nie rozszerzają zasięgu. Gdy przegląd
  * stwierdzi, że dostawa zmienia kolejny węzeł, sesja edytuje go i ponawia kwerendę od nowego
  * commitu — ta kaskada pogłębia sieć dopiero tam, gdzie zmiana faktycznie zaszła (ADR 0033).
  * `--glebokosc N` rozszerza zasięg swobodnie (na decyzję właściciela).

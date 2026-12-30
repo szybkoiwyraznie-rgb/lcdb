@@ -2,6 +2,8 @@
 
 Status: przyjęta (2026-12-28)
 
+> **Adnotacja (ADR 0045):** scena etapu wskazuje rozdział polem `rozdzial`; epizod jako pośrednik usunięty.
+
 ## Kontekst
 
 Numery etapów powtarzają się między rozdziałami: Intervallo I i Intervallo II mają etapy 1, 2, … (w grze każdy rozdział numeruje etapy od początku).

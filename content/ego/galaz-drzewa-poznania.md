@@ -31,7 +31,7 @@ Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo 
 }}
 
 {{model
-[[ksiega-rodzaju|W ogrodzie]] nie wolno było jeść z drzewa poznania. W [[mozliwosci|pieśni odjazdu]] ktoś jednak sięga po owoc. Sinclair chciałby coś odciąć. Oba gesty zaczynają się od wyciągnięcia ręki, a prowadzą w przeciwne strony.
+[[ksiega-rodzaju|W ogrodzie]] nie wolno było jeść z drzewa poznania. W [[prolog-selva-oscura|pieśni odjazdu]] ktoś jednak sięga po owoc. Sinclair chciałby coś odciąć. Oba gesty zaczynają się od wyciągnięcia ręki, a prowadzą w przeciwne strony.
 }}
 
 ## Kwestie

@@ -82,7 +82,7 @@ Druga: „W filiach Lobotomy zostało chyba E.G.O, specjalne wyposażenie, któr
 ## Przed filią
 
 {{opracowanie
-W Etapie 1-9 autobus dociera „po kilku zamieszaniach” do pierwszej z [[filie-l-corp|dawnych filii]], w [[dystrykt-4|Dystrykcie 4]]. To ruina. [[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”, a [[hong-lu|Hong Lu]] nie może pojąć, „jak budynek może tak wyglądać”. [[ishmael|Ishmael]] też widzi to „na własne oczy pierwszy raz” i dziwi się, bo od „tamtego” „nie mogło minąć wiele czasu”. Wejście prowadzi przez „rozpadający się magazyn”, w którym są „schody w dół”. Filia leży więc pod ziemią. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], Fikserzy, którzy „już nieraz odwiedzali filie L Corp.”, a „od schodów” prowadzi [[yuri|Yuri]]. [[vergilius|Vergilius]] zostaje w autobusie ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przed wejściem Grzesznicy walczą z [[rozbici-zolnierze|Rozbitymi Żołnierzami]] ([[etap-przewodnicy|Przewodnicy]]).
+W Etapie 1-9 autobus dociera „po kilku zamieszaniach” do pierwszej z [[filie-l-corp|dawnych filii]], w [[dystrykt-4|Dystrykcie 4]]. To ruina. [[dante|Dante]] pyta z niedowierzaniem: „To jest… dawne L Corp.?”, a [[hong-lu|Hong Lu]] nie może pojąć, „jak budynek może tak wyglądać”. [[ishmael|Ishmael]] też widzi to „na własne oczy pierwszy raz” i dziwi się, bo od „tamtego” „nie mogło minąć wiele czasu”. Wejście prowadzi przez „rozpadający się magazyn”, w którym są „schody w dół”. Filia leży więc pod ziemią. Przed wejściem czekają [[aya|Aya]] i [[hopkins|Hopkins]], Fikserzy, którzy „już nieraz odwiedzali filie L Corp.”, a „od schodów” prowadzi [[yuri|Yuri]]. [[vergilius|Vergilius]] zostaje w autobusie ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]). Przed wejściem Grzesznicy walczą z [[rozbici-zolnierze|Rozbitymi Żołnierzami]] ([[canto-i-nieprzynalezny|Przewodnicy]]).
 }}
 
 {{opracowanie
@@ -92,7 +92,7 @@ W Etapie 1-10, „Tuż przed wejściem do filii L Corp.”, [[vergilius|Vergiliu
 ## Filia D-02
 
 {{opracowanie
-Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dystrykcie 4]] ([[etap-filia-d-02|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]). Dopiero gwiazda, którą Dante odszukuje w ciemności, pozwala mu cofać zegar także w lochu ([[gwiazda-prawdy|Gwiazda prawdy]]).
+Pierwsza filia, do której Grzesznicy schodzą, to Filia D-02 w [[dystrykt-4|Dystrykcie 4]] ([[canto-i-nieprzynalezny|Filia D-02]]). Wejście prowadzi pod ziemię: im ciemniej, tym silniejszy smród. W tym miejscu, „usłanym trupami”, „roiło się od robactwa”. Zwłoki są „jeszcze ciepłe”, a niektóre dziwacznie odmienione ([[smrod-z-podziemi|Smród z podziemi]]). W głębi siedzą weterani G Corp., którzy zbierają [[enkefalina|Enkefalinę]] „Piętro niżej” ([[porzucone-robactwo|Porzucone robactwo]]). Dalej żyją stworzenia, których [[yuri|Yuri]] „nigdy” nie widziała ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]). Według [[faust|Faust]] kto tu zginie, ten „nie wróci do życia nawet po walce” ([[cofanie-zegara|Cofanie zegara]]). Dopiero gwiazda, którą Dante odszukuje w ciemności, pozwala mu cofać zegar także w lochu ([[gwiazda-prawdy|Gwiazda prawdy]]).
 }}
 
 {{opracowanie
@@ -100,7 +100,7 @@ W filii mieszka też Anomalia, która zabija [[aya|Ayę]] macką wystrzeloną ze
 }}
 
 {{opracowanie
-Etap prowadzi po planie filii: na pierwszym piętrze Hol Zespołu Kontroli, Strefa izolatek Zespołu Kontroli, Korytarze izolatek 1 i 2 i Łącznik Zespołu Informacji, na drugim Poczekalnia dla personelu i Korytarze izolatek 4 i 5 ([[etap-filia-d-02|Filia D-02]]). Piętro niżej czeka dawny dyrektor z G Corp. ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dalej leżą zwłoki pracowników L Corp. sprzed lat, a w powietrzu wisi gaz z granatu, który kiedyś wydawano pracownikom ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
+Etap prowadzi po planie filii: na pierwszym piętrze Hol Zespołu Kontroli, Strefa izolatek Zespołu Kontroli, Korytarze izolatek 1 i 2 i Łącznik Zespołu Informacji, na drugim Poczekalnia dla personelu i Korytarze izolatek 4 i 5 ([[canto-i-nieprzynalezny|Filia D-02]]). Piętro niżej czeka dawny dyrektor z G Corp. ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Dalej leżą zwłoki pracowników L Corp. sprzed lat, a w powietrzu wisi gaz z granatu, który kiedyś wydawano pracownikom ([[trzeba-dalej-zyc|Trzeba dalej żyć]]).
 }}
 
 {{opracowanie

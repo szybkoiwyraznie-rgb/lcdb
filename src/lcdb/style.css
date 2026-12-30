@@ -1062,8 +1062,7 @@ html[data-theme="dark"] .pewnosc {
 .grupa-listy > summary a:hover { color: var(--akcent); text-decoration: underline; }
 
 /* Chronologia */
-.chrono-rozdzial summary,
-.chrono-epizod summary {
+.chrono-rozdzial summary {
   cursor: pointer;
   display: flex;
   justify-content: space-between;
@@ -1072,16 +1071,8 @@ html[data-theme="dark"] .pewnosc {
   flex-wrap: wrap;
 }
 
-.chrono-epizody {
+.chrono-sceny-rozdzialu {
   margin-top: 0.8rem;
-  display: flex;
-  flex-direction: column;
-  gap: 0.6rem;
-}
-
-.chrono-epizod {
-  border-left: 3px solid var(--ramka-mocna);
-  padding-left: 0.85rem;
 }
 
 .chrono-sceny {

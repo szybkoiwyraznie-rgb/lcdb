@@ -2,7 +2,7 @@
 typ: scena
 slug: glos-z-nagrania
 tytul: Głos z nagrania
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-17"
 kolejnosc: 145
 streszczenie: "Meursault rozpoznaje nagranie. Hong Lu pyta o Sojusz, a Samjo przypomina sobie nazwisko z sali trofeów."

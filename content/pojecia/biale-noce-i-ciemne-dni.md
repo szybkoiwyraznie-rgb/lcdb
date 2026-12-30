@@ -51,5 +51,5 @@ Notatki z 984.4.28 opisują katastrofę jako ciąg jednego dnia: „Pewnego dnia
 }}
 
 {{opracowanie
-Notatka mówi też, dlaczego epizod dotyczy całego Miasta: L Corp. „eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto”, więc zasypanie filii odcięło prąd wszystkim naraz, a nie tylko Gniazdu L. To tłumaczy, dlaczego [[enkefalina|Enkefalina]] jest dziś trudna do zdobycia i dlaczego w zasypanych filiach zaczęły rozkwitać [[zlote-galezie|Złote Gałęzie]] — jedno wydarzenie zamknęło źródło i zostawiło po sobie lochy do obrabowania ([[skrzydla|Skrzydła]]).
+Notatka mówi też, dlaczego ta scena dotyczy całego Miasta: L Corp. „eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto”, więc zasypanie filii odcięło prąd wszystkim naraz, a nie tylko Gniazdu L. To tłumaczy, dlaczego [[enkefalina|Enkefalina]] jest dziś trudna do zdobycia i dlaczego w zasypanych filiach zaczęły rozkwitać [[zlote-galezie|Złote Gałęzie]] — jedno wydarzenie zamknęło źródło i zostawiło po sobie lochy do obrabowania ([[skrzydla|Skrzydła]]).
 }}

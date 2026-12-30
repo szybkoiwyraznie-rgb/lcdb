@@ -2,7 +2,7 @@
 typ: scena
 slug: pozoga-2
 tytul: Pożoga 2
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-18"
 kolejnosc: 85
 streszczenie: "Guido pada. Nikt nie sprawdza, czy oddycha. Sinclair dźga zwłoki Inkwizytora. Don Quixote próbuje go otrzeźwić pięściami. Chłopiec opowiada, co chciałby zobaczyć co rano po przebudzeniu."

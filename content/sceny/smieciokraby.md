@@ -2,7 +2,7 @@
 typ: scena
 slug: smieciokraby
 tytul: "Śmieciokraby?"
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "3"
 kolejnosc: 187
 streszczenie: "Ishmael wykłada, czym są śmieciokraby obwieszone gratami; przy warsztacie zjawiają się Mika i Rain, a Vergilius ujawnia umowę na przeróbkę autobusu w statek"

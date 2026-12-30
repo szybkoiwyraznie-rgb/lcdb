@@ -2,7 +2,7 @@
 typ: scena
 slug: umowa-z-k-corp
 tytul: Umowa z K Corp.
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-8c"
 kolejnosc: 137
 streszczenie: "Przy biurku zarezerwowanym dla nowego pracownika Samjo przedstawia warunki wymiany. Za odzyskanie pracowni Limbus Company ma dostać prawo własności do Złotej Gałęzi."

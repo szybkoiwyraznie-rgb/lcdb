@@ -19,7 +19,7 @@ import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './mod
 import {
   zbudujRejestr, walidujStrone, sprawdzHistorieTozsamosci, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
   sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, kartaBytuZestawienia,
-  sprawdzPorzadekEpizodow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
+  sprawdzPorzadekRozdzialow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
   resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
 import { parseWikilinks } from '../src/lcdb/links.js';
@@ -91,14 +91,13 @@ export function zbudujDane({ root = ROOT } = {}) {
   }
 
   const sceny = suroweStrony.filter((s) => s.typ === 'scena' && !s.problem);
-  const epizody = suroweStrony.filter((s) => s.typ === 'epizod' && !s.problem);
   const rozdzialy = suroweStrony.filter((s) => s.typ === 'rozdzial' && !s.problem);
 
   if (sceny.length > 0 || postep !== null) {
     problemy.push(...sprawdzGraniceFabuly(sceny, postep));
   }
-  problemy.push(...sprawdzPorzadekEpizodow(epizody, rozdzialy));
-  problemy.push(...sprawdzEtapyBezFabuli(epizody, sceny));
+  problemy.push(...sprawdzPorzadekRozdzialow(rozdzialy));
+  problemy.push(...sprawdzEtapyBezFabuli(rozdzialy, sceny));
   for (const [sciezka, tekst] of zapisy) {
     if (rodzajArchiwum(sciezka) === 'przeciwnicy') problemy.push(...sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, postep, suroweStrony));
   }
@@ -201,7 +200,7 @@ export function zbudujDane({ root = ROOT } = {}) {
     if (czyKartaPrzeciwnika(s) || kartyDlaZestawien.has(s.slug)) {
       // Etapy trafiają na kartę wybraną przez bramę; nie utożsamiamy kart o przypadkowo równym tytule.
       meta.starcia = starcia.get(s.tytul) ?? [];
-      meta.epizody = [...new Set(meta.starcia.map((st) => st.epizod).filter(Boolean))];
+      meta.rozdzialy = [...new Set(meta.starcia.map((st) => st.rozdzial).filter(Boolean))];
     }
     meta.czas = czasyGit.get(s.plik) ?? null;
     stronyIndeks[s.slug] = meta;

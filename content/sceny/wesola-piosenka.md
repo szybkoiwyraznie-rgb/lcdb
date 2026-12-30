@@ -2,7 +2,7 @@
 typ: scena
 slug: wesola-piosenka
 tytul: Wesoła piosenka
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19c"
 kolejnosc: 60
 streszczenie: "Na poziomie -2 kończą się strażnicy: pstrokate kontenery „ruszyły z wesołą piosenką”, a z ich wnętrza wychyla się istota śpiewająca „Ale frajda!!!”, „The Game of Death!” i „Mierć!!!! Mierć!!!! Mierć!!!!”. Faust wnioskuje, że od tego odcinka „zabrano się do kopania tuneli na dobre” i że nikt „nie produkowałby masowo wzmocnionych ludzi”, a Dante każe uciekać."

@@ -32,9 +32,9 @@ Choć nazwy mówią o dłubaniu i pchnięciu, wszystkie trzy ciosy tną, a Małe
 ### Canto II
 
 {{opracowanie
-- [[jestesmy-z-limbu|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): jeden jako wsparcie.
-- [[wieza-z-aut|Wieża z aut]] — na złomowisku samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]): jeden na początku potyczki i dwóch jako wsparcie.
-- [[kanister-zyczen|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): dwóch na początku potyczki i trzech jako wsparcie u boku [[szef-gangu-tingtang|Szefa gangu Tingtang]].
+- [[canto-ii-niekochajaca|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): jeden jako wsparcie.
+- [[canto-ii-niekochajaca|Wieża z aut]] — na złomowisku samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]): jeden na początku potyczki i dwóch jako wsparcie.
+- [[canto-ii-niekochajaca|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): dwóch na początku potyczki i trzech jako wsparcie u boku [[szef-gangu-tingtang|Szefa gangu Tingtang]].
 }}
 
 

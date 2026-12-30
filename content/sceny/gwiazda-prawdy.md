@@ -2,7 +2,7 @@
 typ: scena
 slug: gwiazda-prawdy
 tytul: Gwiazda prawdy
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11e"
 kolejnosc: 24
 streszczenie: "Faust każe Dantemu zamknąć oczy i odszukać w ciemności gwiazdę prawdy. Dzięki niej zegar Dantego działa także w lochu. Grzesznicy od razu chcą się leczyć, Dante cierpi, a Hopkins patrzy na jego głowę z chciwością. Faust wyjaśnia, że zegar działa tylko na Grzeszników."

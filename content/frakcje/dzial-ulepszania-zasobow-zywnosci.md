@@ -4,7 +4,7 @@ slug: dzial-ulepszania-zasobow-zywnosci
 tytul: Dział Ulepszania Zasobów Żywności K Corp.
 rodzaj: wydzial
 postacie: [samjo, dongrang]
-epizody: [kurczaki-w-gniezdzie, klient-i-galaz]
+rozdzialy: [intervallo-i-hell-s-chicken, canto-iv-niezmienny]
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 pojecia: [zlote-galezie, anomalie, osobliwosc]
 utworzono: 2026-12-12

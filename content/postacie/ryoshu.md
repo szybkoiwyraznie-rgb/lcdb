@@ -72,7 +72,7 @@ Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic 
 }}
 
 {{opracowanie
-W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z Przebudzeniem ([[etap-przewodnicy|Przewodnicy]]).
+W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z Przebudzeniem ([[canto-i-nieprzynalezny|Przewodnicy]]).
 }}
 
 {{opracowanie

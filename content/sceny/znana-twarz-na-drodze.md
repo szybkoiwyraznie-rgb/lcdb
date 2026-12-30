@@ -2,7 +2,7 @@
 typ: scena
 slug: znana-twarz-na-drodze
 tytul: Znana twarz na drodze
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-8c"
 kolejnosc: 75
 streszczenie: "Przed punktem kontrolnym hamuje opancerzony wóz LCC, a z niego wysiadają Effie i Saude — żywi, w innych strojach i z tą samą pewnością siebie. Stroje krupierów były „przebraniem do infiltracji kasyna”, a Saude przyznaje wreszcie, że „dział LCB ma swój własny styl”. Para z Sekcji Obserwacji Wstępnej przynosi wieść: cel wyprawy zajął ktoś inny, a kilka tygodni temu N Corp. wysłało tam „całą masę ludzi” — być może za układem z K Corp., a może wcale nie po Złotą Gałąź. Effie pyta jeszcze o „głąby, które zrobiły awanturę na kontroli granicznej”, a Don Quixote spuszcza głowę."

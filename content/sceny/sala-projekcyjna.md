@@ -2,7 +2,7 @@
 typ: scena
 slug: sala-projekcyjna
 tytul: Sala projekcyjna
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-47"
 kolejnosc: 165
 streszczenie: "W sali projekcyjnej Dongbaek ujawnia Zasłonę i źródło ampułek. Samjo skacze do kadzi łez i nie wynurza się."

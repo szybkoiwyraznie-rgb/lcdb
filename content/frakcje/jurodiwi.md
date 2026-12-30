@@ -7,7 +7,7 @@ dzielnice: [dystrykt-10, zaulki, dystrykt-25]
 postacie: [rodion, wlasciciel-lombardu, meursault, sonya, hermann]
 konteksty: [jurodiwy]
 watki: [przeszlosc-rodion, polujacy-na-zlote-galezie]
-epizody: [doskonal-plan, filia-j-03]
+rozdzialy: [canto-ii-niekochajaca]
 tagi: [jurodiwi, zaulki, j-corp]
 interpretacje:
   - data: "2026-12-12 23:59"

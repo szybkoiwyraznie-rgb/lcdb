@@ -2,7 +2,7 @@
 typ: scena
 slug: kontrakt-w-ciemnym-lesie
 tytul: Kontrakt w ciemnym lesie
-epizod: pantera-lew-i-wilk
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-1a"
 kolejnosc: 1
 streszczenie: "Pantera pyta o gwiazdę. Osaczony człowiek nie chce zdradzić, gdzie jej szukać, a po chwili sam już nie pamięta. Z autobusu wysiada Faust. Kiedy nieznajomy powtarza za nią słowa o gwieździe, Faust nazywa go Dantem i oznajmia, że kontrakt został dopełniony."

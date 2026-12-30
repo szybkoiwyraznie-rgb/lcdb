@@ -2,7 +2,7 @@
 typ: scena
 slug: porzucone-robactwo
 tytul: Porzucone robactwo
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11b"
 kolejnosc: 21
 streszczenie: "Wśród odmienionych zwłok Grzesznicy spotykają weteranów upadłego G Corp. Ci proponują podział Enkefaliny, dopóki Podły weteran nie rozpoznaje Gregora i nie nazywa go zdrajcą. Weterani wyrzucają mu przywileje i to, że uniknął skutków zabiegu, a Gregor odpowiada, że jego też porzucono. Po walce Gregor mówi o piętnie „z upadłego Skrzydła”, a Yuri przyznaje, że w L Corp. sytuacja była pewnie podobna."

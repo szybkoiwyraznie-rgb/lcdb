@@ -2,7 +2,7 @@
 typ: scena
 slug: spalarka-pojec-w-glebi-jazni
 tytul: Spalarka pojęć
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 175
 streszczenie: "Pismo T Corp. wymusza zezwolenia na zgromadzenia Koła; Outis proponuje zniszczyć Szybę własnymi rękami. Dongrang spoza sztuki pokazuje Yi Sangowi nanoroboty K Corp. regenerujące ciało"

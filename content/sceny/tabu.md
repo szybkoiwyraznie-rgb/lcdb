@@ -2,7 +2,7 @@
 typ: scena
 slug: tabu
 tytul: Tabu
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-4"
 kolejnosc: 70
 streszczenie: "Faust wykłada cenę złamania Tabu Skrzydła — „sprawcę wolno zlikwidować bez ostrzegawczego strzału” — a Don Quixote rozsypuje się na kawałki pod ciosem ochrony. Vergilius ogłasza, że się wyłącza i zostaje widzem, rzucając na odchodnym jedyną wskazówkę o Osobliwości K Corp., po której większość ran goi się w okamgnieniu."

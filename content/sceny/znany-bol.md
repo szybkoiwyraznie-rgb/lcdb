@@ -2,7 +2,7 @@
 typ: scena
 slug: znany-bol
 tytul: Znany ból
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-2b"
 kolejnosc: 127
 streszczenie: "Dante wyczuwa Anomalię. Outis proponuje czekać, aż inni ją poskromią. Sinclair pyta o ludzi, którzy w tym czasie zginą."

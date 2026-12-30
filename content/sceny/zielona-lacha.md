@@ -2,7 +2,7 @@
 typ: scena
 slug: zielona-lacha
 tytul: Łacha złomu
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "2"
 kolejnosc: 186
 streszczenie: "Zamiast plaży Grzesznicy trafiają na zieloną łachę złomu w Zaułkach Dystryktu 21; Faust wyjaśnia różnicę Gniazda i Zaułków, a poruszające się radio zwiastuje potwora"

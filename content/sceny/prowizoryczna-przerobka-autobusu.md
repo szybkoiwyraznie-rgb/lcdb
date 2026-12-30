@@ -2,7 +2,7 @@
 typ: scena
 slug: prowizoryczna-przerobka-autobusu
 tytul: "Prowizoryczna przeróbka autobusu"
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "6"
 kolejnosc: 189
 streszczenie: "Po dwóch dniach zbierania złomu Mika każe przynieść pięć razy tyle; Ishmael na wieść o kamertonie rezonansowym żąda zmiany kolejności i najpierw Złotych Gałęzi w innych filiach"

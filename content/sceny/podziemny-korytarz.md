@@ -2,7 +2,7 @@
 typ: scena
 slug: podziemny-korytarz
 tytul: Podziemny korytarz
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-20"
 kolejnosc: 86
 streszczenie: "Sinclair wyczuwa drogę do piwnicy. Zastanawia się, czy firma wykorzystuje Grzeszników jak kompasy. Faust mówi o pochodzeniu tunelu, ale nie odpowiada na jego pytanie."

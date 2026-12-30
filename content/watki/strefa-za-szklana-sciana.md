@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [don-quixote, rodion, vergilius, ishmael, heathcliff, dante, gregor, meursault]
 sceny: [code-purple, tabu, pociski-hp, inwazja-siegfrieda, znana-twarz-na-drodze]
 rozdzialy: [canto-iii-unikajacy]
-epizody: [gniazdo-k-corp]
 frakcje: [limbus-company]
 pojecia: [tabu-miasta, osobliwosc]
 tagi: [canto-iii, k-corp, granica]

@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [dante, pantera, faust, hopkins, demian-uczen, sinclair]
 sceny: [kontrakt-w-ciemnym-lesie, czys-gotow-dzielic-bol, gwiazda-prawdy, jeszcze-jedno-pietro-nizej, przybycie-demiana]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy]
-epizody: [pantera-lew-i-wilk, brum-brum, etap-filia-d-02, gniazdo-k-corp]
 frakcje: [zwierzeta-mistrzyni]
 konteksty: [boska-komedia]
 pojecia: [kontrakt-z-dantem, zegarowa-glowa, cofanie-zegara]

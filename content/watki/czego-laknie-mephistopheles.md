@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri, rodion, sonya]
 sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko, na-pokladzie-mephistophelesa, wyznanie-rodion]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, filia-j-03]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]

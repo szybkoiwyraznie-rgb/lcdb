@@ -5,7 +5,7 @@ tytul: D Corp.
 rodzaj: korporacja
 skrot: D Corp.
 dzielnica: dystrykt-4
-epizody: [pantera-lew-i-wilk, klient-i-galaz]
+rozdzialy: [prolog-selva-oscura, canto-iv-niezmienny]
 postacie: [charon, vergilius]
 tagi: [miasto]
 interpretacje:

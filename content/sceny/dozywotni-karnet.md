@@ -2,7 +2,7 @@
 typ: scena
 slug: dozywotni-karnet
 tytul: Dożywotni karnet
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "1c"
 kolejnosc: 100
 streszczenie: "Samjo obiecuje dożywotni poczęstunek. Faust przyjmuje zlecenie z innego powodu: rozpoznaje Zniekształcenie."

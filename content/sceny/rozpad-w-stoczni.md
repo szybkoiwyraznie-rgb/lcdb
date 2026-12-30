@@ -2,7 +2,7 @@
 typ: scena
 slug: rozpad-w-stoczni
 tytul: "Rozpad w Stoczni"
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "8"
 kolejnosc: 191
 streszczenie: "Po walce na plaży Dante zatrzymuje Ishmael i Heathcliffa; kłótnia kończy się bójką, a Dante rozdziela ich na czas, aż coś wymyśli"

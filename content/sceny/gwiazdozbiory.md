@@ -2,7 +2,7 @@
 typ: scena
 slug: gwiazdozbiory
 tytul: Gwiazdozbiory
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-30a"
 kolejnosc: 156
 streszczenie: "Don Quixote otwiera książkę z bajkami. W złotej mgle ukazuje się człowiek, który nadał imię gwiazdozbiorowi."

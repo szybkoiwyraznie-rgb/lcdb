@@ -2,7 +2,7 @@
 typ: scena
 slug: numer-seryjny
 tytul: Numer seryjny
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-27a"
 kolejnosc: 151
 streszczenie: "Yi Sang podnosi jedną z ampułek Shrenne. Dongrang wreszcie pyta, kiedy przyjaciel go rozpoznał."

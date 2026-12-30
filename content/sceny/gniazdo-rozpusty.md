@@ -2,7 +2,7 @@
 typ: scena
 slug: gniazdo-rozpusty
 tytul: Gniazdo rozpusty
-epizod: kasyno
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-1"
 kolejnosc: 39
 streszczenie: "Po fiasku w filii Grzesznicy jadą w ciszy, której winowajcą jest Vergilius. Ishmael pyta wprost, dokąd zmierzają, a przewodnik oznajmia, że tym razem Złotą Gałąź trzeba odbić z podziemi kasyna w J Corp. — mieście, które Rodion zna „aż za dobrze”. Faust ostrzega, że przy kolejnych gałęziach zastaną już inne grupy."

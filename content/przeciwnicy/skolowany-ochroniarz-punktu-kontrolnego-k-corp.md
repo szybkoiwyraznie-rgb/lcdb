@@ -28,7 +28,7 @@ Obrona zachowała dawną nazwę. Zamiast słów słychać teraz Kii i Kiiik.
 ### Intervallo I
 
 {{opracowanie
-Czterech takich ochroniarzy zastępuje drogę Grzesznikom po rzucie kamieniem. W następnym starciu jest ich dwóch. ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+Czterech takich ochroniarzy zastępuje drogę Grzesznikom po rzucie kamieniem. W następnym starciu jest ich dwóch. ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 {{opracowanie

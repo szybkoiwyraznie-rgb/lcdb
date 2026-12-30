@@ -2,7 +2,7 @@
 typ: scena
 slug: uraz-kromer
 tytul: Uraza Kromer
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22l"
 kolejnosc: 95
 streszczenie: "Kromer odbiera Sinclairowi drugą monetę i wyjawia, dlaczego oddała mu klucz. Gdy Sinclair wypuszcza broń z ręki, Dante woła, żeby patrzył sercem."

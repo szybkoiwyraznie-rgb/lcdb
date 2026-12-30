@@ -2,7 +2,7 @@
 typ: scena
 slug: trzeba-dalej-zyc
 tytul: Trzeba dalej żyć
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11j"
 kolejnosc: 29
 streszczenie: "Yuri podejrzewa, że wśród zwłok pracowników L Corp. wybuchł granat z gazem toksycznym. Hopkins przyznaje, że wiedział o truciźnie, zakłada maskę, wyśmiewa Yuri i zostawia wszystkich na śmierć z kieszeniami pełnymi Enkefaliny. Gregor oddaje Yuri maskę po Ayi. Yuri wraca myślami do dnia, w którym zasypano filię, a ona uciekła bez Alex. Gregor mówi, że przeżycie to tutaj grzech, ale trzeba dalej żyć, i umiera jak pozostali Grzesznicy. Gdy trucizna się rozwiewa, Yuri pomaga Dantemu zanieść ich do wskrzeszenia."

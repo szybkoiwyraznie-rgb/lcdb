@@ -35,6 +35,6 @@ Nazwy ciosów układają się w służbową drabinę: od spokojnego namierzania 
 ### Canto II
 
 {{opracowanie
-- [[performans|Performans]] — przy pierwszym poziomie kasyna ([[kasyno-poziom-1|Kasyno — poziom 1]]): dowodzi wsparciem swojej ochrony, a po walce zamachuje się pałką na Heathcliffa i rozpryskuje ruletkę.
+- [[canto-ii-niekochajaca|Performans]] — przy pierwszym poziomie kasyna ([[kasyno-poziom-1|Kasyno — poziom 1]]): dowodzi wsparciem swojej ochrony, a po walce zamachuje się pałką na Heathcliffa i rozpryskuje ruletkę.
 - [[kopalnia-pod-kasynem-poziom-1|Kopalnia pod kasynem]] — Spotkanie 6: staje w drugiej fali u boku [[wyprezony-ochroniarz-kasyna|Wyprężonego]] i [[pewny-siebie-ochroniarz-kasyna|Pewnych siebie ochroniarzy kasyna]].
 }}

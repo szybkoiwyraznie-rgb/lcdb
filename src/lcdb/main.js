@@ -9,7 +9,7 @@ import { dajStrone } from './data.js';
 import { escapeHtml } from './markdown.js';
 import { renderHome } from './render-home.js';
 import { renderChronologia } from './chronologia.js';
-import { renderRozdzialy, renderRozdzial, renderEpizod } from './render-epizod.js';
+import { renderRozdzialy, renderRozdzial } from './render-rozdzial.js';
 import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
 import { renderGrzesznicy, renderGrzesznik, renderTozsamosc, renderEgo, pasekGrzesznika } from './render-grzesznicy.js';
@@ -41,11 +41,6 @@ export function wyrenderujWidok(dopasowanie) {
       const r = dajStrone(parametry.slug);
       tytulStrony(r?.tytul ?? 'Rozdział');
       return renderRozdzial(parametry.slug);
-    }
-    case 'epizod': {
-      const ep = dajStrone(parametry.slug);
-      tytulStrony(ep?.tytul ?? 'Epizod');
-      return renderEpizod(parametry.slug);
     }
     case 'scena': {
       const sc = dajStrone(parametry.slug);
@@ -102,7 +97,7 @@ export function wyrenderujWidok(dopasowanie) {
 
 function aktywnyKluczMenu(dopasowanie) {
   const { nazwa, parametry } = dopasowanie;
-  if (nazwa === 'chronologia' || nazwa === 'scena' || nazwa === 'epizod') return 'chronologia';
+  if (nazwa === 'chronologia' || nazwa === 'scena') return 'chronologia';
   if (nazwa === 'rozdzialy' || nazwa === 'rozdzial') return 'rozdzial';
   if (nazwa === 'hipotezy') return 'hipotezy';
   if (nazwa === 'tagi') return 'tagi';

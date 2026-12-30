@@ -2,7 +2,7 @@
 typ: scena
 slug: ampulki-regeneracyjne
 tytul: Ampułki regeneracyjne
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-9"
 kolejnosc: 138
 streszczenie: "Dongrang pokazuje, jak wykorzystuje regenerację w hodowli. Rodion wspomina głód w Zaułkach. Yi Sang patrzy dyrektorowi w oczy i mówi o skrzydłach."

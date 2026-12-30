@@ -2,7 +2,7 @@
 typ: scena
 slug: moje-wspomnienia
 tytul: Moje wspomnienia
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11l"
 kolejnosc: 31
 streszczenie: "Na trzecim piętrze Gregor słyszy coś, czego nie słyszą inni, i jak zahipnotyzowany rusza ku otwartym drzwiom izolatki. Złoty blask przenosi Grzeszników na pole bitwy Wojny Dymnej. Faust mówi, że w pobliżu jest Złota Gałąź. Tomah, dawny podwładny z G Corp., salutuje Gregorowi jak kierownikowi, a Faust wyjaśnia, że to Głębia Jaźni: weszli do wnętrza serca Gregora."

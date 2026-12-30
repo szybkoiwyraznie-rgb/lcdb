@@ -2,7 +2,7 @@
 typ: scena
 slug: wypchana-chwila
 tytul: Wypchana chwila
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-27b"
 kolejnosc: 152
 streszczenie: "Dongbaek przynosi Gałąź i ostatnią odbitkę fotografii. Dongrang prosi o zwrot zdjęcia."

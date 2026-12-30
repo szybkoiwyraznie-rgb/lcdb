@@ -2,7 +2,7 @@
 typ: scena
 slug: podwladni-szkarlatnego-spojrzenia
 tytul: Podwładni Szkarłatnego Spojrzenia
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11d"
 kolejnosc: 23
 streszczenie: "Po kolejnej walce Hopkins chwali Grzeszników jako „podwładnych Szkarłatnego Spojrzenia”. Ryōshū łapie go za słowo, a Aya zbywa to żartem. Hopkins długo grzebie w miejscu i wstaje z wypchanymi kieszeniami, a Dante udaje, że tego nie widzi."

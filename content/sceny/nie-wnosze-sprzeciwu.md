@@ -2,7 +2,7 @@
 typ: scena
 slug: nie-wnosze-sprzeciwu
 tytul: Nie wnoszę sprzeciwu
-epizod: zwyciezca
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-18"
 kolejnosc: 57
 streszczenie: "Drużyna, która podsłuchiwała pod „ryżowym papierem”, wchodzi do sali pełnej śladów po Szefie Ekipy Tieqiu. Sonya rozkłada karty: „Gra skończona. Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” — i wychodzi pod puste oklaski. Aida nie zgadza się z wynikiem i przedstawia „paru moich”: mariachi. „Mam siłę, mam ludzi, i co, oddam Złotą Gałąź za jedną wygraną partyjkę?” — na co Rodion: „Bo mnie też już od dawna nosiło.”"

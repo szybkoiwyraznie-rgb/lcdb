@@ -2,7 +2,7 @@
 typ: scena
 slug: zdemolowane-kasyno
 tytul: Zdemolowane kasyno — poziom 1
-epizod: performans
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-9b"
 kolejnosc: 49
 streszczenie: "Żyrandol rąbnął o podłogę na samym środku pola bitwy i nic więcej się nie wydarzyło; na pytanie Dantego Ryōshū kwituje krótko „…Performans.”, Gregor trafia w sedno („Dopiero co to wymyśliłaś, co?”), Sinclair cieszy się, że „przynajmniej wszyscy są cali”, a Ishmael ostudza: „…Choć nie wiadomo, jak długo jeszcze.”"
@@ -43,7 +43,7 @@ My i nasi przeciwnicy przez dłuższą chwilę gapiliśmy się tępo na żyrando
 {{opracowanie
 ### Zdemolowane kasyno — poziom 1
 
-Antyklimaks performansu: „Z ogłuszającym hukiem z całej siły rąbnął o podłogę… No i tyle. Rąbnął.” — obie strony przez dłuższą chwilę gapią się na spadły żyrandol tępo. Panika, którą rzut wywołał u ochroniarzy („U… uciekać!”), nie przerwała więc starcia: upadek „na sam środek pola bitwy” niczego nie rozstrzyga, a performans pozostaje znakiem charakteru Ryōshū bardziej niż taktycznym posunięciem. Na pytanie [[dante|Dantego]] („Ej, co to miało być?”) [[ryoshu|Ryōshū]] odpowiada jednym słowem: „…Performans.”, [[gregor|Gregor]] dorzuca, że „Dopiero co to wymyśliłaś, co?”, [[sinclair|Sinclair]] szuka dobrej strony („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] ostudza: „…Choć nie wiadomo, jak długo jeszcze.” ([[performans|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
+Antyklimaks performansu: „Z ogłuszającym hukiem z całej siły rąbnął o podłogę… No i tyle. Rąbnął.” — obie strony przez dłuższą chwilę gapią się na spadły żyrandol tępo. Panika, którą rzut wywołał u ochroniarzy („U… uciekać!”), nie przerwała więc starcia: upadek „na sam środek pola bitwy” niczego nie rozstrzyga, a performans pozostaje znakiem charakteru Ryōshū bardziej niż taktycznym posunięciem. Na pytanie [[dante|Dantego]] („Ej, co to miało być?”) [[ryoshu|Ryōshū]] odpowiada jednym słowem: „…Performans.”, [[gregor|Gregor]] dorzuca, że „Dopiero co to wymyśliłaś, co?”, [[sinclair|Sinclair]] szuka dobrej strony („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] ostudza: „…Choć nie wiadomo, jak długo jeszcze.” ([[canto-ii-niekochajaca|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
 }}
 
 {{opracowanie
@@ -51,5 +51,5 @@ To „No i tyle. Rąbnął.” jest ważniejsze niż sam upadek: buduje całą s
 }}
 
 {{opracowanie
-[[gregor|Gregor]] nazywa rzecz po imieniu: „Dopiero co to wymyśliłaś, co?” — czyli akt nie był planem, lecz kaprysem. [[sinclair|Sinclair]] ratuje sytuację pocieszeniem („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] dorzuca ostrzeżenie w tym samym oddechu („…Choć nie wiadomo, jak długo jeszcze.”). Jej zdanie zostaje w mocy na dalszą drogę: cały pierwszy poziom, wygrana i ruletka, rozsypią się równie przypadkowo jak ten żyrandol ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]). Performans Ryōshū jest więc zapowiedzią tego, jak ta wyprawa działa — nie według planu, tylko według cudzego kaprysu i przypadku ([[performans|Performans]]).
+[[gregor|Gregor]] nazywa rzecz po imieniu: „Dopiero co to wymyśliłaś, co?” — czyli akt nie był planem, lecz kaprysem. [[sinclair|Sinclair]] ratuje sytuację pocieszeniem („Ale przynajmniej wszyscy są cali!”), a [[ishmael|Ishmael]] dorzuca ostrzeżenie w tym samym oddechu („…Choć nie wiadomo, jak długo jeszcze.”). Jej zdanie zostaje w mocy na dalszą drogę: cały pierwszy poziom, wygrana i ruletka, rozsypią się równie przypadkowo jak ten żyrandol ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]). Performans Ryōshū jest więc zapowiedzią tego, jak ta wyprawa działa — nie według planu, tylko według cudzego kaprysu i przypadku ([[canto-ii-niekochajaca|Performans]]).
 }}

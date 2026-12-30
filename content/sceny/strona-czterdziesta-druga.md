@@ -2,7 +2,7 @@
 typ: scena
 slug: strona-czterdziesta-druga
 tytul: Strona czterdziesta druga
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-6c"
 kolejnosc: 133
 streszczenie: "Don Quixote chciała pokazać Siegfriedowi, jak ratuje ludzi. Vergiliusa też dziwi, że Fikser nie pojawił się wśród tylu gapiów."

@@ -11,7 +11,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-W lochu wyobrażeń Hell’s Chicken droga wiedzie od automatu z napojami przez stół zastawiony kurczakiem aż na parkiet. Do tego samego miejsca mogą prowadzić różne ścieżki. Przy stole i na balu to od odpowiedzi Grzeszników zależy, jak skończy się spotkanie ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+W lochu wyobrażeń Hell’s Chicken droga wiedzie od automatu z napojami przez stół zastawiony kurczakiem aż na parkiet. Do tego samego miejsca mogą prowadzić różne ścieżki. Przy stole i na balu to od odpowiedzi Grzeszników zależy, jak skończy się spotkanie ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 ## Automat

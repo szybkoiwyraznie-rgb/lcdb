@@ -32,10 +32,10 @@ Choć dwa pierwsze ciosy noszą w nazwie cięcie, wszystkie trzy polegają na k�
 ### Canto II
 
 {{opracowanie
-- [[wszy|Wszy]] — na Ulicy Lombardów ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]): jeden na początku potyczki i dwóch jako wsparcie.
-- [[jestesmy-z-limbu|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): trzech jako wsparcie.
-- [[wieza-z-aut|Wieża z aut]] — na złomowisku samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]): dwóch na początku i dwóch jako wsparcie; po walce jeden z nich wypytuje Don Quixote, skąd przyszli.
-- [[kanister-zyczen|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): jeden na początku i trzech jako wsparcie; ostrzega szefa przed intruzami.
+- [[canto-ii-niekochajaca|Wszy]] — na Ulicy Lombardów ([[zemsta-tingtangowcow|Zemsta Tingtangowców]]): jeden na początku potyczki i dwóch jako wsparcie.
+- [[canto-ii-niekochajaca|Jesteśmy z Limbu…]] — w Zaułkach Dystryktu 10 ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]): trzech jako wsparcie.
+- [[canto-ii-niekochajaca|Wieża z aut]] — na złomowisku samochodów ([[wejscie-do-kasyna|Wejście do kasyna]]): dwóch na początku i dwóch jako wsparcie; po walce jeden z nich wypytuje Don Quixote, skąd przyszli.
+- [[canto-ii-niekochajaca|Kanister życzeń]] — przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): jeden na początku i trzech jako wsparcie; ostrzega szefa przed intruzami.
 }}
 
 ## Nazwa

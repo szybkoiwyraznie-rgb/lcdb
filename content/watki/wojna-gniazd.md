@@ -7,7 +7,6 @@ stan: w-toku
 postacie: [gregor, dante, yuri, tomah, outis]
 sceny: [lepiej-nie-wiedziec, cudze-wspomnienia, porzucone-robactwo, nic-sie-nie-skonczylo, moje-wspomnienia, u-nas-niby-bylo-inaczej, dwie-druzyny]
 rozdzialy: [canto-i-nieprzynalezny, intervallo-i-hell-s-chicken]
-epizody: [etap-trojka, etap-szkodniki, etap-filia-d-02, kurczaki-w-gniezdzie]
 frakcje: [g-corp, rozbici-zolnierze]
 pojecia: [skrzydla, glebia-jazni]
 tagi: [wojna, g-corp, gniazda, gregor, pamiec]

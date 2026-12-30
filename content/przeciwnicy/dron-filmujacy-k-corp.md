@@ -36,7 +36,7 @@ Trzem jednakowym maszynom towarzyszy czwarta z większym wyborem ciosów i [[dro
 }}
 
 {{opracowanie
-Trzy maszyny trzeciej odmiany pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Potem wraca druga odmiana. Najpierw dwie takie maszyny towarzyszą trzem dronom aresztującym, a później jedna czterem ([[klient-i-galaz|Klient i Gałąź]]).
+Trzy maszyny trzeciej odmiany pojawiają się obok [[spizowy-byk-lzawiacy|Spiżowego Byka]]. Potem wraca druga odmiana. Najpierw dwie takie maszyny towarzyszą trzem dronom aresztującym, a później jedna czterem ([[canto-iv-niezmienny|Klient i Gałąź]]).
 }}
 
 {{opracowanie

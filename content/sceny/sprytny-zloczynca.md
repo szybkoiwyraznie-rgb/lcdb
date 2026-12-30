@@ -2,7 +2,7 @@
 typ: scena
 slug: sprytny-zloczynca
 tytul: Sprytny złoczyńca
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-33"
 kolejnosc: 159
 streszczenie: "Badacze Sojuszu potrafią długo korzystać z E.G.O. Faust podsuwa wyjaśnienie, które naprowadza Ishmael na ślad Gałęzi."

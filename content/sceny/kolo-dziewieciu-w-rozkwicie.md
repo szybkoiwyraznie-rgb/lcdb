@@ -2,7 +2,7 @@
 typ: scena
 slug: kolo-dziewieciu-w-rozkwicie
 tytul: "Koło Dziewięciu w rozkwicie"
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54b"
 kolejnosc: 171
 streszczenie: "Yi Sang wystawia w swojej sztuce Koło Dziewięciu: Young-ji wręcza czystą kartkę zamiast odpowiedzi, a Szyba pokazuje technikę, w której martwy motyl pozostaje wolny."

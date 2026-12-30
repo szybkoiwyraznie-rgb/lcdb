@@ -1,19 +1,20 @@
 /**
- * Widoki rozdziałów i epizodów (`#/rozdzialy`, `#/rozdzial/:slug`, `#/epizod/:slug`).
+ * Widoki rozdziałów (`#/rozdzialy`, `#/rozdzial/:slug`). Epizodu nie ma (ADR 0045):
+ * sceny leżą bezpośrednio w rozdziale, a przeciwnicy i Anomalie wynikają z zestawień.
  */
 
 import { escapeHtml } from './markdown.js';
 import { hrefDlaSlug } from './links.js';
-import { dajDane, dajStrone, listaRozdzialow, epizodyRozdzialu, scenyEpizodu } from './data.js';
+import { dajDane, dajStrone, listaRozdzialow, scenyRozdzialu } from './data.js';
 import {
   naglowekStrony, okruszki, stanPusty, ukladDwuKolumn, kolumnaBoczna,
   chipTypu, odmiana, nazwaRodzaju, historiaInterpretacjiHtml,
 } from './render.js';
 import { generatorIdBoksow, spisBoksowHtml } from './spis-boksow.js';
 
-function listaScenEpizodu(sceny) {
+function listaScen(sceny) {
   if (sceny.length === 0) {
-    return '<p class="pusto">W tym epizodzie nie opowiedziano jeszcze żadnej sceny.</p>';
+    return '<p class="pusto">W tym rozdziale nie opowiedziano jeszcze żadnej sceny.</p>';
   }
   return `<ol class="lista-scen-zrodlowa">
     ${sceny.map((s) => `<li>
@@ -40,64 +41,13 @@ function renderujBoksy(strona, dajId, spisPozycji) {
   }).join('\n');
 }
 
-export function renderEpizod(slug) {
-  const epizod = dajStrone(slug);
-  const dane = dajDane();
-  if (!epizod || epizod.typ !== 'epizod') {
-    return stanPusty('Nie ma takiego epizodu.', '<a href="#/rozdzialy">Rozdziały</a>');
-  }
-
-  const rozdzial = epizod.rozdzial ? dane.strony[epizod.rozdzial] : null;
-  const rodzenstwo = rozdzial ? epizodyRozdzialu(rozdzial.slug) : [];
-  const idx = rodzenstwo.findIndex((z) => z.slug === epizod.slug);
-  const nastepny = idx >= 0 ? rodzenstwo[idx + 1] : null;
-  const sceny = scenyEpizodu(epizod.slug);
-  const href = hrefDlaSlug(epizod.slug, 'epizod');
-
-  const naglowek = naglowekStrony({
-    tytul: epizod.tytul,
-    meta: [
-      rozdzial ? `Rozdział: <a href="${hrefDlaSlug(rozdzial.slug, 'rozdzial')}">${escapeHtml(rozdzial.tytul)}</a>` : '',
-      epizod.tytul_kr ? `<span lang="ko">${escapeHtml(epizod.tytul_kr)}</span>` : '',
-      epizod.tytul_en ? escapeHtml(epizod.tytul_en) : '',
-      epizod.rodzaj ? nazwaRodzaju(epizod.rodzaj) : '',
-      epizod.status ? nazwaRodzaju(epizod.status) : '',
-    ].filter(Boolean).join(' · '),
-    sciezka: okruszki([
-      { etykieta: 'Chronologia', href: '#/chronologia' },
-      ...(rozdzial ? [{ etykieta: rozdzial.tytul, href: hrefDlaSlug(rozdzial.slug, 'rozdzial') }] : []),
-      { etykieta: epizod.tytul },
-    ]),
-  });
-
-  const stopka = nastepny
-    ? `<p class="sekcja-stopka">Dalej: <a href="${hrefDlaSlug(nastepny.slug, 'epizod')}">${escapeHtml(nastepny.tytul)}</a></p>`
-    : '<p class="sekcja-stopka pusto">Dalsza część opowieści jeszcze przed nami.</p>';
-
-  const dajId = generatorIdBoksow();
-  const spisPozycji = [];
-  const boksyHtml = renderujBoksy(epizod, dajId, spisPozycji);
-  const idScen = dajId('Sceny po kolei');
-  spisPozycji.push({ id: idScen, tytul: 'Sceny po kolei' });
-
-  const tresc = `${boksyHtml}
-<section class="boks" id="${escapeHtml(idScen)}">
-  <h2>Sceny po kolei</h2>
-  ${listaScenEpizodu(sceny)}
-  ${stopka}
-</section>`;
-
-  const spis = spisBoksowHtml(spisPozycji, href);
-  return `${naglowek}${ukladDwuKolumn(tresc, kolumnaBocznaEpizodu(epizod, rozdzial, spis))}`;
-}
-
 export function renderRozdzial(slug) {
   const rozdzial = dajStrone(slug);
   if (!rozdzial || rozdzial.typ !== 'rozdzial') {
     return stanPusty('Nie ma takiego rozdziału.', '<a href="#/rozdzialy">Rozdziały</a>');
   }
 
-  const epizody = epizodyRozdzialu(rozdzial.slug);
+  const sceny = scenyRozdzialu(rozdzial.slug);
   const nastepny = rozdzial.nastepny ? dajStrone(rozdzial.nastepny) : null;
   const dzielnice = (rozdzial.dzielnice ?? []).map((k) => dajDane().strony[k]).filter(Boolean);
   const href = hrefDlaSlug(rozdzial.slug, 'rozdzial');
@@ -113,24 +63,9 @@ export function renderRozdzial(slug) {
       dzielnice.length > 0
         ? dzielnice.map((k) => `<a href="${hrefDlaSlug(k.slug, 'dzielnica')}">${escapeHtml(k.tytul)}</a>`).join(', ')
         : '',
-      rozdzial.status ? nazwaRodzaju(rozdzial.status) : '',
     ].filter(Boolean).join(' · '),
     sciezka: okruszki([{ etykieta: 'Rozdziały', href: '#/rozdzialy' }, { etykieta: rozdzial.tytul }]),
   });
-
-  const listaEpizodow = epizody.length > 0
-    ? `<ol class="lista-epizodow">
-        ${epizody.map((z) => {
-          const sceny = scenyEpizodu(z.slug);
-          return `<li class="epizod-wiersz">
-            <a class="epizod-tytul" href="${hrefDlaSlug(z.slug, 'epizod')}">${escapeHtml(z.tytul)}</a>
-            ${z.rodzaj ? `<span class="meta"> · ${escapeHtml(nazwaRodzaju(z.rodzaj))}</span>` : ''}
-            <span class="epizod-sceny"> · ${sceny.length} ${odmiana(sceny.length, ['scena', 'sceny', 'scen'])}</span>
-            ${z.streszczenie ? `<p class="epizod-streszczenie">${escapeHtml(z.streszczenie)}</p>` : ''}
-          </li>`;
-        }).join('\n        ')}
-      </ol>`
-    : '<p class="pusto">W tym rozdziale nie opowiedziano jeszcze żadnego epizodu.</p>';
 
   const stopka = nastepny
     ? `<p class="sekcja-stopka">Następny rozdział: <a href="${hrefDlaSlug(nastepny.slug, 'rozdzial')}">${escapeHtml(nastepny.tytul)}</a></p>`
@@ -139,13 +74,13 @@ export function renderRozdzial(slug) {
   const dajId = generatorIdBoksow();
   const spisPozycji = [];
   const boksyHtml = renderujBoksy(rozdzial, dajId, spisPozycji);
-  const idEpizodow = dajId('Epizody');
-  spisPozycji.push({ id: idEpizodow, tytul: 'Epizody' });
+  const idScen = dajId('Sceny po kolei');
+  spisPozycji.push({ id: idScen, tytul: 'Sceny po kolei' });
 
   const tresc = `${boksyHtml}
-<section class="boks" id="${escapeHtml(idEpizodow)}">
-  <h2>Epizody</h2>
-  ${listaEpizodow}
+<section class="boks" id="${escapeHtml(idScen)}">
+  <h2>Sceny po kolei</h2>
+  ${listaScen(sceny)}
   ${stopka}
 </section>`;
 
@@ -153,11 +88,11 @@ export function renderRozdzial(slug) {
   return `${naglowek}${ukladDwuKolumn(tresc, kolumnaBocznaRozdzialu(rozdzial, spis))}`;
 }
 
-function kolumnaBocznaEpizodu(epizod, rozdzial, spisBoksow) {
+function kolumnaBocznaRozdzialu(rozdzial, spisBoksow) {
   const dane = dajDane();
   const grupy = [];
   const dodaj = (tytul, pole) => {
-    const wartosc = epizod[pole];
+    const wartosc = rozdzial[pole];
     const slugi = Array.isArray(wartosc) ? wartosc : (wartosc ? [wartosc] : []);
     const strony = slugi.map((s) => dane.strony[s]).filter(Boolean);
     if (strony.length === 0) return;
@@ -166,20 +101,14 @@ function kolumnaBocznaEpizodu(epizod, rozdzial, spisBoksow) {
       html: `<ul class="chipy">${strony.map((s) => `<li>${chipTypu(s.slug, s.typ, s.tytul, '')}</li>`).join('')}</ul>`,
     });
   };
-  if (rozdzial) {
-    grupy.push({
-      tytul: 'Rozdział',
-      html: `<ul class="chipy"><li>${chipTypu(rozdzial.slug, 'rozdzial', rozdzial.tytul, '')}</li></ul>`,
-    });
-  }
   dodaj('Dzielnice', 'dzielnice');
   dodaj('Miejsca', 'miejsca');
   dodaj('Frakcje', 'frakcje');
   dodaj('Postacie', 'postacie');
-  // Przeciwnicy oraz Anomalie i Zniekształcenia etapu: wyliczone przez build z zestawień (pole `epizody` karty, ADR 0026).
+  // Przeciwnicy oraz Anomalie i Zniekształcenia rozdziału: wyliczone przez build z zestawień (pole `rozdzialy` karty, ADR 0026, 0045).
   for (const [typ, tytul] of [['przeciwnik', 'Przeciwnicy'], ['anomalia', 'Anomalie i Zniekształcenia']]) {
     const karty = Object.values(dane.strony)
-      .filter((s) => s.typ === typ && (s.epizody ?? []).includes(epizod.slug))
+      .filter((s) => s.typ === typ && (s.rozdzialy ?? []).includes(rozdzial.slug))
       .sort((a, b) => String(a.tytul).localeCompare(String(b.tytul), 'pl'));
     if (karty.length === 0) continue;
     grupy.push({
@@ -190,24 +119,6 @@ function kolumnaBocznaEpizodu(epizod, rozdzial, spisBoksow) {
   dodaj('Wątki', 'watki');
   dodaj('Konteksty', 'konteksty');
   dodaj('Pojęcia', 'pojecia');
-  return kolumnaBoczna(grupy, 'Kontekst epizodu', { spisBoksow });
-}
-
-function kolumnaBocznaRozdzialu(rozdzial, spisBoksow) {
-  const dane = dajDane();
-  const grupy = [];
-  const dodaj = (tytul, pole) => {
-    const strony = (rozdzial[pole] ?? []).map((s) => dane.strony[s]).filter(Boolean);
-    if (strony.length === 0) return;
-    grupy.push({
-      tytul,
-      html: `<ul class="chipy">${strony.map((s) => `<li>${chipTypu(s.slug, s.typ, s.tytul, '')}</li>`).join('')}</ul>`,
-    });
-  };
-  dodaj('Dzielnice', 'dzielnice');
-  dodaj('Frakcje', 'frakcje');
-  dodaj('Wątki', 'watki');
-  dodaj('Postacie', 'postacie');
   return kolumnaBoczna(grupy, 'Kontekst rozdziału', { spisBoksow });
 }
 
@@ -226,8 +137,7 @@ export function renderRozdzialy() {
 
   return `${naglowek}<ol class="lista-rozdzialow-rozwinieta">
     ${rozdzialy.map((r) => {
-      const epizody = epizodyRozdzialu(r.slug);
-      const scen = epizody.reduce((n, z) => n + scenyEpizodu(z.slug).length, 0);
+      const scen = scenyRozdzialu(r.slug).length;
       const dzielnice = (r.dzielnice ?? []).map((k) => dajDane().strony[k]).filter(Boolean);
       return `<li class="rozdzial-karta boks">
         <a class="rozdzial-tytul" href="${hrefDlaSlug(r.slug, 'rozdzial')}">
@@ -238,7 +148,6 @@ export function renderRozdzialy() {
           r.rodzaj_rozdzialu ? nazwaRodzaju(r.rodzaj_rozdzialu) : '',
           r.czas_akcji ? escapeHtml(r.czas_akcji) : '',
           dzielnice.map((k) => escapeHtml(k.tytul)).join(' · '),
-          `${epizody.length} ${odmiana(epizody.length, ['epizod', 'epizody', 'epizodów'])}`,
           `${scen} ${odmiana(scen, ['scena', 'sceny', 'scen'])}`,
         ].filter(Boolean).join(' · ')}</p>
         ${r.streszczenie ? `<p>${escapeHtml(r.streszczenie)}</p>` : ''}

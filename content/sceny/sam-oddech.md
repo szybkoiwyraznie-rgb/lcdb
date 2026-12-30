@@ -2,7 +2,7 @@
 typ: scena
 slug: sam-oddech
 tytul: Sam oddech
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-1a"
 kolejnosc: 123
 streszczenie: "Dante odzyskuje przytomność w dymie. Spośród Grzeszników tylko Yi Sang może jeszcze poprosić go o obrócenie zegara."

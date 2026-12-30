@@ -2,7 +2,7 @@
 typ: scena
 slug: punkt-zbiorki
 tytul: Punkt zbiórki
-epizod: lombard
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-2"
 kolejnosc: 40
 streszczenie: "Faust przedstawia trzy wejścia do kasyna. W lombardzie dołączają Saude i Effie. Kiedy słyszy drwiny z przegranej w filii, Faust odpowiada, że od początku zakładano porażkę."

@@ -12,7 +12,6 @@ import {
 
 const OPISY_LIST = {
   rozdzial: 'Pieśni, interludia i krótkie opowieści z podróży przez Miasto.',
-  epizod: 'Zamknięte etapy i przystanki kolejnych rozdziałów.',
   scena: 'Wszystkie opowiedziane dotąd sceny w porządku wydarzeń.',
   watek: 'Pytania, obietnice i tajemnice biegnące przez opowieść.',
   postac: 'Przewodnicy, Fikserzy i mieszkańcy Miasta. Dwunastka Grzeszników ma <a href="#/grzesznicy">własny dział</a>.',
@@ -28,8 +27,7 @@ const OPISY_LIST = {
 };
 
 const POLA_FILTRU = {
-  epizod: [{ pole: 'rozdzial', etykieta: 'Rozdział', zEncji: true }, { pole: 'rodzaj', etykieta: 'Rodzaj' }],
-  scena: [{ pole: 'epizod', etykieta: 'Epizod', zEncji: true }],
+  scena: [{ pole: 'rozdzial', etykieta: 'Rozdział', zEncji: true }],
   watek: [{ pole: 'rodzaj_watku', etykieta: 'Charakter' }, { pole: 'stan', etykieta: 'Stan' }],
   postac: [{ pole: 'rola', etykieta: 'Rola' }, { pole: 'frakcja', etykieta: 'Frakcja', zEncji: true }],
   frakcja: [{ pole: 'rodzaj', etykieta: 'Rodzaj' }, { pole: 'dzielnica', etykieta: 'Dzielnica', zEncji: true }],
@@ -58,11 +56,6 @@ function sortujListe(typ, elementy) {
     }
     if (typ === 'scena') return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
     if (typ === 'rozdzial') return (a.numer ?? 0) - (b.numer ?? 0);
-    if (typ === 'epizod') {
-      const rA = dajDane().strony[a.rozdzial]?.numer ?? 0;
-      const rB = dajDane().strony[b.rozdzial]?.numer ?? 0;
-      return rA - rB || (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
-    }
     if (typ === 'postac' && (a.numer_grzesznika !== undefined || b.numer_grzesznika !== undefined)) {
       const nA = a.numer_grzesznika ?? 999;
       const nB = b.numer_grzesznika ?? 999;
@@ -154,7 +147,6 @@ function podtytulKarty(strona) {
   if (strona.dzielnica && dane.strony[strona.dzielnica]) czesci.push(dane.strony[strona.dzielnica].tytul);
   if (strona.dzielo) czesci.push(strona.dzielo);
   if (strona.autor) czesci.push(strona.autor);
-  if (strona.epizod && dane.strony[strona.epizod]) czesci.push(dane.strony[strona.epizod].tytul);
   if (strona.rozdzial && dane.strony[strona.rozdzial]) czesci.push(dane.strony[strona.rozdzial].tytul);
   return czesci.join(' · ');
 }

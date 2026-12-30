@@ -2,7 +2,7 @@
 typ: scena
 slug: rola-szefa
 tytul: Rola szefa
-epizod: wejscie-zawodniczki
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-16"
 kolejnosc: 55
 streszczenie: "„Podwędziłam trochę Moc Życzeń w lombardzie” — Rodion wyjawia naklejkę z jednym rogiem i proszą Dantego o „rolę szefa”, by wejść na najwyższe piętro jako pełnomocniczka gangu Tingtang. W sali prywatnej na licytację o zejście do podziemi schodzą się Aida z Los Mariachis, protezowy Szef Ekipy Tieqiu i Sonya z Jurodiwych — „Dawno się nie widzieliśmy, Rodia.” — a zasady Aidy stawiają wszystko na jedną kartę: trzy partie, zwycięzca zjedzie windą do podziemi, gdzie poprzedni właściciel kasyna „jak opętany ryl tunele”."
@@ -25,7 +25,7 @@ interpretacje:
     fragment: "Analiza"
     zmiana: "Rodion pokazuje róg naklejki. Pusty nadgarstek i blef nie oznaczają, że nigdy jej nie miała."
     poprzednio: |
-      Narracja oddaje rachunek po wojnie ozorów: „Przez niespodziewaną lekcję Ryōshū i my odnieśliśmy spore szkody psychiczne, ale dotarliśmy na najwyższe piętro” — i stawkę: „Teraz musimy tu zagrać o Złotą Gałąź.” ([[kasyno-najwyzsze-pietro|Kasyno — najwyższe piętro]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). [[dante|Dante]] martwi się brakiem Mocy Życzeń po roztrzaskanej ruletce, a [[rodion|Rodion]] wypuszcza wreszcie to, o czym „język świerzbił” jej mówić: „Tak naprawdę podwędziłam trochę Moc Życzeń w lombardzie.” — naklejka życzeń, „z której został tylko jeden róg” ([[lombard|Lombard]]; [[moc-zyczen|Moc Życzeń]]). [[saude|Saude]] pyta, czemu milczała, i słyszy o „pokerowej twarzy”, a Rodion bierze [[dante|Dantego]] na „chwilkę” do roli szefa — „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa, więc skinąłem głową.”, z gorzkim dopiskiem narratora o obrocie spraw, przy którym „wypadałoby ją oddać i paść na kolana” ([[dante|Dante]]).
+      Narracja oddaje rachunek po wojnie ozorów: „Przez niespodziewaną lekcję Ryōshū i my odnieśliśmy spore szkody psychiczne, ale dotarliśmy na najwyższe piętro” — i stawkę: „Teraz musimy tu zagrać o Złotą Gałąź.” ([[kasyno-najwyzsze-pietro|Kasyno — najwyższe piętro]]; [[skarb-u-kresu-piekla|Skarb u kresu Piekła]]). [[dante|Dante]] martwi się brakiem Mocy Życzeń po roztrzaskanej ruletce, a [[rodion|Rodion]] wypuszcza wreszcie to, o czym „język świerzbił” jej mówić: „Tak naprawdę podwędziłam trochę Moc Życzeń w lombardzie.” — naklejka życzeń, „z której został tylko jeden róg” ([[canto-ii-niekochajaca|Lombard]]; [[moc-zyczen|Moc Życzeń]]). [[saude|Saude]] pyta, czemu milczała, i słyszy o „pokerowej twarzy”, a Rodion bierze [[dante|Dantego]] na „chwilkę” do roli szefa — „Nie miałem poczucia, żebym szczególnie przykładał się do roli szefa, więc skinąłem głową.”, z gorzkim dopiskiem narratora o obrocie spraw, przy którym „wypadałoby ją oddać i paść na kolana” ([[dante|Dante]]).
 utworzono: 2026-12-05
 ---
 

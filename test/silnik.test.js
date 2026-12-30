@@ -371,14 +371,18 @@ test('archiwum przeciwników (ADR 0019): tylko nazwy na karty, nigdy scena, nigd
   assert.match(zaGranica[0], /etap 0-3/);
   assert.equal(sprawdzGranicePrzeciwnikow(sciezka, 'brak etapów', sceny, { ostatnia_scena: 'b' }).length, 1);
 
-  // Wyjątek na etap bez fabuły (LC_2_10-11): rozegrany epizod tego rozdziału deklaruje etap jawnie.
-  const epizodRozegrany = { typ: 'epizod', slug: 'uk-2', status: 'rozegrane', rozdzial: 'prolog', etapy_bez_fabuly: ['0-3'] };
-  assert.deepEqual(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' }, [epizodRozegrany]), []);
-  // Deklaracja epizodu innego rozdziału albo epizodu nierozegranego nie zwalnia bramki.
-  const zlyRozdzial = { ...epizodRozegrany, rozdzial: 'canto-ii-niekochajaca' };
-  const wToku = { ...epizodRozegrany, status: 'w-toku' };
-  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' }, [zlyRozdzial]).length, 1);
-  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny, { ostatnia_scena: 'a' }, [wToku]).length, 1);
+  // Wyjątek na etap bez fabuły (LC_2_10-11, ADR 0045): rozdział deklaruje etap jawnie, a po nim jest rozegrana scena.
+  const rozegraneZa = [
+    { slug: 'x', kolejnosc: 1, numer_sceny: '0-2', rozdzial: 'prolog' },
+    { slug: 'y', kolejnosc: 2, numer_sceny: '0-4', rozdzial: 'prolog' },
+  ];
+  const prolog = { typ: 'rozdzial', slug: 'prolog', etapy_bez_fabuly: ['0-3'] };
+  assert.deepEqual(sprawdzGranicePrzeciwnikow(sciezka, tekst, rozegraneZa, { ostatnia_scena: 'y' }, [prolog]), []);
+  // Deklaracja innego rozdziału nie zwalnia bramki.
+  const zlyRozdzial = { ...prolog, slug: 'canto-ii-niekochajaca' };
+  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, tekst, rozegraneZa, { ostatnia_scena: 'y' }, [zlyRozdzial]).length, 1);
+  // Bez rozegranej sceny po etapie deklaracja nie działa — opowieść jeszcze tam nie doszła.
+  assert.equal(sprawdzGranicePrzeciwnikow(sciezka, tekst, rozegraneZa, { ostatnia_scena: 'x' }, [prolog]).length, 1);
 });
 
 test('cytaty :::zapis na kartach encji muszą być dosłownym fragmentem któregoś archiwum (ADR 0017)', () => {
@@ -431,13 +435,13 @@ test('deployment bez fabuły wskazuje etap do etapy_bez_fabuly, a nie do archiwu
     { rodzaj: 'przeciwnicy', etapy: ['3-11', '3-12'] },
   ];
   const strony = [
-    { typ: 'scena', slug: 'wolanie-z-krotkofalowki', numer_sceny: '3-11', kolejnosc: 79, epizod: 'gniazdo-k-corp' },
-    { typ: 'epizod', slug: 'gniazdo-k-corp', rozdzial: 'canto-iii-unikajacy', kolejnosc: 1, status: 'rozegrane', etapy_bez_fabuly: ['3-5'] },
+    { typ: 'scena', slug: 'wolanie-z-krotkofalowki', numer_sceny: '3-11', kolejnosc: 79, rozdzial: 'canto-iii-unikajacy' },
+    { typ: 'rozdzial', slug: 'canto-iii-unikajacy', numer: 3, etapy_bez_fabuly: ['3-5'] },
   ];
   const bez = etapyBezFabuli(sekcje, strony, { rozdzial: 'canto-iii-unikajacy' });
-  assert.deepEqual(bez, [{ etap: '3-12', epizod: 'gniazdo-k-corp', rozdzial: 'canto-iii-unikajacy' }]);
+  assert.deepEqual(bez, [{ etap: '3-12', rozdzial: 'canto-iii-unikajacy' }]);
 
-  // Deklaracja na epizodzie zamyka temat — nie ma czego dopisywać.
+  // Deklaracja na rozdziale zamyka temat — nie ma czego dopisywać.
   const zDeklaracja = [{ ...strony[1], etapy_bez_fabuly: ['3-5', '3-12'] }, strony[0]];
   assert.deepEqual(etapyBezFabuli(sekcje, zDeklaracja, { rozdzial: 'canto-iii-unikajacy' }), []);
 
@@ -449,7 +453,7 @@ test('deployment bez fabuły wskazuje etap do etapy_bez_fabuly, a nie do archiwu
   ];
   assert.deepEqual(
     etapyBezFabuli(dwuetapowe, strony, { rozdzial: 'canto-iii-unikajacy' }),
-    [{ etap: '3-14', epizod: 'gniazdo-k-corp', rozdzial: 'canto-iii-unikajacy' }],
+    [{ etap: '3-14', rozdzial: 'canto-iii-unikajacy' }],
   );
 
   // Etap z fabułą w tej samej dostawie nie jest etapem bez fabuły.
@@ -855,17 +859,15 @@ test('Przeciwnicy oraz Anomalie i Zniekształcenia: osobne typy, szkielet strony
   assert.deepEqual(nazwyPrzeciwnikow(loch), ['A', 'B']);
   assert.deepEqual(nazwyPrzeciwnikow(`${loch}\n#### A\n##### Umiejętność: Cios`), ['A', 'Cios', 'B']);
   assert.ok(sprawdzGranicePrzeciwnikow(plik, loch, [], null).length);
-  const dziewiaty = [{ typ: 'scena', slug: 's9', numer_sceny: '9a', kolejnosc: 9, epizod: 'e9' }];
+  const dziewiaty = [{ typ: 'scena', slug: 's9', numer_sceny: '9a', kolejnosc: 9, rozdzial: 'prolog' }];
   assert.deepEqual(sprawdzGranicePrzeciwnikow(plik, loch, dziewiaty, { ostatnia_scena: 's9' }), []);
   assert.equal(starciaZZestawien(new Map([[plik, loch]]), dziewiaty).get('B')[0].etap, '9');
 
-  // Starcia z zestawień: etap → scena → epizod → rozdział, ciosy bez powtórzeń, w kolejności opowieści.
+  // Starcia z zestawień: etap → scena → rozdział, ciosy bez powtórzeń, w kolejności opowieści (ADR 0045).
   const strony = [
     ...rozdzialy,
-    { typ: 'epizod', slug: 'e1', rozdzial: 'prolog' },
-    { typ: 'epizod', slug: 'e2', rozdzial: 'canto-i' },
-    { typ: 'scena', slug: 's1', numer_sceny: '0-2a', kolejnosc: 1, epizod: 'e1' },
-    { typ: 'scena', slug: 's2', numer_sceny: '1-2', kolejnosc: 2, epizod: 'e2' },
+    { typ: 'scena', slug: 's1', numer_sceny: '0-2a', kolejnosc: 1, rozdzial: 'prolog' },
+    { typ: 'scena', slug: 's2', numer_sceny: '1-2', kolejnosc: 2, rozdzial: 'canto-i' },
   ];
   const zapisy = new Map([
     ['rozgrywka/zapisy/2026-01-02-002-c-etap-1-2-przeciwnicy.md', '### Etap 1-2 · B\n\n#### Ostry\n\n##### Umiejętność: Pchnięcie\n'],
@@ -873,52 +875,52 @@ test('Przeciwnicy oraz Anomalie i Zniekształcenia: osobne typy, szkielet strony
   ]);
   const starcia = starciaZZestawien(zapisy, strony);
   assert.deepEqual(starcia.get('Ostry'), [
-    { etap: '0-2', epizod: 'e1', rozdzial: 'prolog', ciosy: ['Pchnięcie'] },
-    { etap: '1-2', epizod: 'e2', rozdzial: 'canto-i', ciosy: ['Pchnięcie'] },
+    { etap: '0-2', rozdzial: 'prolog', ciosy: ['Pchnięcie'] },
+    { etap: '1-2', rozdzial: 'canto-i', ciosy: ['Pchnięcie'] },
   ]);
 
   // Kolizja numerów etapów między rozdziałami (Intervallo I i II): o scenie etapu z zestawienia
   // rozstrzyga slug rozdziału w nazwie archiwum, nie kolejność globalna scen.
   const kolizjaStrony = [
-    { typ: 'epizod', slug: 'ea', rozdzial: 'intervallo-a' },
-    { typ: 'epizod', slug: 'eb', rozdzial: 'intervallo-b' },
-    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, epizod: 'ea' },
-    { typ: 'scena', slug: 'sb2', numer_sceny: '2', kolejnosc: 9, epizod: 'eb' },
+    { typ: 'rozdzial', slug: 'intervallo-a' },
+    { typ: 'rozdzial', slug: 'intervallo-b' },
+    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, rozdzial: 'intervallo-a' },
+    { typ: 'scena', slug: 'sb2', numer_sceny: '2', kolejnosc: 9, rozdzial: 'intervallo-b' },
   ];
   const kolizjaZapisy = new Map([
     ['rozgrywka/zapisy/2026-01-03-003-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy B\n'],
     ['rozgrywka/zapisy/2026-01-04-004-intervallo-a-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy A\n'],
   ]);
   const kolizja = starciaZZestawien(kolizjaZapisy, kolizjaStrony);
-  assert.deepEqual(kolizja.get('Nowy A'), [{ etap: '2', epizod: 'ea', rozdzial: 'intervallo-a', ciosy: [] }]);
-  assert.deepEqual(kolizja.get('Nowy B'), [{ etap: '2', epizod: 'eb', rozdzial: 'intervallo-b', ciosy: [] }]);
+  assert.deepEqual(kolizja.get('Nowy A'), [{ etap: '2', rozdzial: 'intervallo-a', ciosy: [] }]);
+  assert.deepEqual(kolizja.get('Nowy B'), [{ etap: '2', rozdzial: 'intervallo-b', ciosy: [] }]);
   // Zestawienie nazywa rozdział bez sceny o tym numerze: etap nie łapie sceny innego rozdziału
   // (przypadek ochroniarzy z Etapu 2 Intervallo I, gdy Intervallo II ma własną scenę „2”).
   const kolizjaStronyBezScenyB = [
-    { typ: 'epizod', slug: 'ea', rozdzial: 'intervallo-a' },
-    { typ: 'epizod', slug: 'eb', rozdzial: 'intervallo-b' },
-    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, epizod: 'ea' },
-    { typ: 'scena', slug: 'sb3', numer_sceny: '3', kolejnosc: 9, epizod: 'eb' },
+    { typ: 'rozdzial', slug: 'intervallo-a' },
+    { typ: 'rozdzial', slug: 'intervallo-b' },
+    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, rozdzial: 'intervallo-a' },
+    { typ: 'scena', slug: 'sb3', numer_sceny: '3', kolejnosc: 9, rozdzial: 'intervallo-b' },
   ];
   const bezSceny = starciaZZestawien(new Map([
     ['rozgrywka/zapisy/2026-01-05-005-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy C\n'],
   ]), kolizjaStronyBezScenyB);
-  assert.deepEqual(bezSceny.get('Nowy C'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
-  // Etap bez fabuły w epizodzie trwającym: deklaracja działa, gdy epizod ma scenę po etapie;
-  // bez późniejszej sceny etap zostaje bez przypisania (ADR 0044).
+  assert.deepEqual(bezSceny.get('Nowy C'), [{ etap: '2', rozdzial: null, ciosy: [] }]);
+  // Etap bez fabuły w rozdziale: deklaracja działa, gdy rozdział ma scenę po etapie;
+  // bez późniejszej sceny etap zostaje bez przypisania (ADR 0044, 0045).
   const wTok = [
-    { typ: 'epizod', slug: 'ec', rozdzial: 'intervallo-c', status: 'w-toku', etapy_bez_fabuly: ['2'] },
-    { typ: 'scena', slug: 'sc1', numer_sceny: '1', kolejnosc: 1, epizod: 'ec' },
-    { typ: 'scena', slug: 'sc3', numer_sceny: '3', kolejnosc: 3, epizod: 'ec' },
+    { typ: 'rozdzial', slug: 'intervallo-c', etapy_bez_fabuly: ['2'] },
+    { typ: 'scena', slug: 'sc1', numer_sceny: '1', kolejnosc: 1, rozdzial: 'intervallo-c' },
+    { typ: 'scena', slug: 'sc3', numer_sceny: '3', kolejnosc: 3, rozdzial: 'intervallo-c' },
   ];
   const wTokStarcia = starciaZZestawien(new Map([
     ['rozgrywka/zapisy/2026-01-06-006-intervallo-c-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy D\n'],
   ]), wTok);
-  assert.deepEqual(wTokStarcia.get('Nowy D'), [{ etap: '2', epizod: 'ec', rozdzial: 'intervallo-c', ciosy: [] }]);
+  assert.deepEqual(wTokStarcia.get('Nowy D'), [{ etap: '2', rozdzial: 'intervallo-c', ciosy: [] }]);
   const wTokBezSceny = starciaZZestawien(new Map([
     ['rozgrywka/zapisy/2026-01-06-006-intervallo-c-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy D\n'],
   ]), wTok.filter((s) => s.slug !== 'sc3'));
-  assert.deepEqual(wTokBezSceny.get('Nowy D'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
+  assert.deepEqual(wTokBezSceny.get('Nowy D'), [{ etap: '2', rozdzial: null, ciosy: [] }]);
 
   // Brama: brak karty, podwójny tytuł i rozdział bez podsekcji w „Starciach”.
   const karty = [
@@ -969,14 +971,14 @@ test('brama zagnieżdżonych warstw łapie blok otwarty w środku innego bloku (
 });
 
 test('brama etapów bez fabuły sprawdza deklarację w obie strony (ADR 0037)', () => {
-  const epizod = { slug: 'epizod-x', etapy_bez_fabuly: ['3-5', '3-14'] };
-  const sceny = [{ epizod: 'epizod-x', numer_sceny: '3-14' }, { epizod: 'epizod-x', numer_sceny: '3-16b' }];
-  const p = sprawdzEtapyBezFabuli([epizod], sceny);
+  const rozdzial = { typ: 'rozdzial', slug: 'rozdzial-x', etapy_bez_fabuly: ['3-5', '3-14'] };
+  const sceny = [{ rozdzial: 'rozdzial-x', numer_sceny: '3-14' }, { rozdzial: 'rozdzial-x', numer_sceny: '3-16b' }];
+  const p = sprawdzEtapyBezFabuli([rozdzial], sceny);
   assert.equal(p.length, 1);
   assert.match(p[0], /etap 3-14 .* ma scenę/);
   // 3-5 nie ma sceny, 3-16b nie jest zadeklarowany — żadnych fałszywych trafień.
-  assert.deepEqual(sprawdzEtapyBezFabuli([{ slug: 'e2', etapy_bez_fabuly: ['3-5'] }], sceny), []);
-  assert.deepEqual(sprawdzEtapyBezFabuli([{ slug: 'e3' }], sceny), []);
+  assert.deepEqual(sprawdzEtapyBezFabuli([{ typ: 'rozdzial', slug: 'e2', etapy_bez_fabuly: ['3-5'] }], sceny), []);
+  assert.deepEqual(sprawdzEtapyBezFabuli([{ typ: 'rozdzial', slug: 'e3' }], sceny), []);
 });
 
 test('archiwum historii Tożsamości musi mieć końcówkę -tozsamosc, inaczej wypada z bramy kart (ADR 0022)', () => {

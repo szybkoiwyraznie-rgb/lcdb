@@ -2,7 +2,7 @@
 typ: scena
 slug: pracownia-doswiadczalna-k-corp
 tytul: Pracownia doświadczalna w K Corp.
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 177
 streszczenie: "W odprysku sceny łez Stephanette odchodzi, a zarząd K Corp. walczy o fotel prezesa. Dongrang patrzy na łzy jak na gwiazdy w rodzinnych stronach"

@@ -2,7 +2,7 @@
 typ: scena
 slug: twoja-kolej-losowac
 tytul: Twoja kolej losować
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11k"
 kolejnosc: 30
 streszczenie: "Na końcu korytarza siedzi postać z głową posągu i z identyfikatorem Alex w dłoni. Zaprasza do losowania. Yuri wyjaśnia, że protokół niektórych Anomalii nakazywał składać ofiary, a Heathcliff odczytuje z ran, że zasypani pracownicy losowali ofiarę spośród siebie i w końcu się pozabijali. Yuri nie wierzy, że Alex mogła zabić, żeby przeżyć. Postać prosi, żeby Yuri ją zostawiła."
@@ -100,7 +100,7 @@ Posągowa głowa mówi z trudem: „Cześć…? Wy też… przyszliście… loso
 }}
 
 {{model pewnosc=45 pytanie="Czy istoty, o których mówi Posągowa głowa, to Gliniane Lalki Zagłady?"
-Outis mówi: „Tam jest jeszcze jeden taki jak wcześniej”. Posągowa głowa ostrzega: „One zaraz was znajdą…”, a Ishmael mówi o kimś, kto włożył na głowę „taki sam posąg jak one”. Grzesznicy widzieli więc już istoty z głową posągu. Na drugim piętrze filii, w Korytarzach izolatek 4 i 5, stają przeciw nim [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]], z których każda ma głowę jako osobną część ([[etap-filia-d-02|Filia D-02]]). Glina i posąg pasują do siebie. Opowieść nie mówi jednak wprost, jak wyglądają laleczki ani czy to o nie chodzi.
+Outis mówi: „Tam jest jeszcze jeden taki jak wcześniej”. Posągowa głowa ostrzega: „One zaraz was znajdą…”, a Ishmael mówi o kimś, kto włożył na głowę „taki sam posąg jak one”. Grzesznicy widzieli więc już istoty z głową posągu. Na drugim piętrze filii, w Korytarzach izolatek 4 i 5, stają przeciw nim [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]], z których każda ma głowę jako osobną część ([[canto-i-nieprzynalezny|Filia D-02]]). Glina i posąg pasują do siebie. Opowieść nie mówi jednak wprost, jak wyglądają laleczki ani czy to o nie chodzi.
 }}
 
 {{opracowanie

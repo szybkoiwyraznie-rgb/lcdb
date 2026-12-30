@@ -2,7 +2,7 @@
 typ: scena
 slug: kamien-samjo
 tytul: Kamień Samjo
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "1a"
 kolejnosc: 98
 streszczenie: "Obcy zachwala kurczaki, prowokuje kurogłowych i chowa się za Dantem."

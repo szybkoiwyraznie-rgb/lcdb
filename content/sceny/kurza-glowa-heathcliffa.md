@@ -2,7 +2,7 @@
 typ: scena
 slug: kurza-glowa-heathcliffa
 tytul: Kurza głowa Heathcliffa
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "3a"
 kolejnosc: 101
 streszczenie: "Surowa kura pożycza sobie ciało Heathcliffa. Dante obawia się nakręcić zegar."

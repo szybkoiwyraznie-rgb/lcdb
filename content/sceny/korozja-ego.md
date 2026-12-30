@@ -2,7 +2,7 @@
 typ: scena
 slug: korozja-ego
 tytul: Korozja E.G.O
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22c"
 kolejnosc: 89
 streszczenie: "Na szóstym piętrze lochu wyprawa spotyka ludzi, których emblematy zdradzają Inkwizycję, ale którzy przestali być ludźmi — to Korozja E.G.O. Faust wyjaśnia, że to miejsce służy dobrowolnemu wywoływaniu korozji, a Dante po raz pierwszy przyznaje, że nie różni się od skorodowanych, bo działa, nie wiedząc, do czego doprowadzi Złota Gałąź."

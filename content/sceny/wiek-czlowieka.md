@@ -2,7 +2,7 @@
 typ: scena
 slug: wiek-czlowieka
 tytul: Wiek człowieka
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-16a"
 kolejnosc: 143
 streszczenie: "W filii Dongrang mówi o energii z ludzkiej podświadomości i końcu ery człowieka. Dante nie ma jak go dopytać."

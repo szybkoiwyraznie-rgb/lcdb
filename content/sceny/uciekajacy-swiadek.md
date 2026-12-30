@@ -2,7 +2,7 @@
 typ: scena
 slug: uciekajacy-swiadek
 tytul: Uciekający świadek
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-2a"
 kolejnosc: 126
 streszczenie: "Uciekający mieszkaniec wpada na Grzeszników. Nie potrafi nazwać tego, przed czym ucieka, ale pamięta płonących ludzi."

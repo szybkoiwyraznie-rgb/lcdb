@@ -2,7 +2,7 @@
 typ: scena
 slug: rachunek-za-awanture
 tytul: Rachunek za awanturę
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-9a"
 kolejnosc: 76
 streszczenie: "Po powrocie do autobusu czekają Vergilius z lodowatą miną i nadąsana Charon, która „policzyła do stu”. Grzesznicy po cichu rozpełzają się na swoje miejsca i w przejściu zostaje sama Don Quixote. Vergilius żąda wyjaśnień, przerywa pierwszą wymówkę słowem „Nie. Źle.”, a zanim Dante się opamięta, rycerka leży z ramieniem przygniecionym jego butem."

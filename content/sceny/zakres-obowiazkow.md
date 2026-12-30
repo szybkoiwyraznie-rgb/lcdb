@@ -2,7 +2,7 @@
 typ: scena
 slug: zakres-obowiazkow
 tytul: Zakres obowiązków
-epizod: prezentacja
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-2b"
 kolejnosc: 4
 streszczenie: "Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante waha się, dopóki Faust nie obiecuje, że wypełniwszy zadania, będzie mógł „wyryć Aspekt”. Faust wyjaśnia też, że Mephistopheles to jej dzieło, a Grzesznicy ożywają, bo Dante „cofnął zegar” — płacąc za to bólem."

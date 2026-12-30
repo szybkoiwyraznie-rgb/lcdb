@@ -2,7 +2,7 @@
 typ: scena
 slug: dwie-wskazowki
 tytul: Dwie wskazówki
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "9a"
 kolejnosc: 110
 streszczenie: "Meursault uznaje porażkę. Na ostatnim talerzu Outis układa wskazówki zegara. Zamiast kolejnej oceny Dante pokazuje obraz matki gospodarza."

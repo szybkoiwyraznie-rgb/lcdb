@@ -2,7 +2,7 @@
 typ: scena
 slug: czys-gotow-dzielic-bol
 tytul: Czyś gotów dzielić ból?
-epizod: brum-brum
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-1a"
 kolejnosc: 8
 streszczenie: "W autobusie jadącym do Dystryktu 4 Dante pyta Gregora, dokąd jadą, a kłótnia Heathcliffa z Ishmael kończy się rzezią: Ryōshū i Don Quixote zabijają troje Grzeszników. Vergilius każe Dantemu cofnąć zegar, a Faust uczy go, jak to zrobić: drzwi są wszędzie, ale widzi je tylko on. Za czerwonymi drzwiami Dante wyciąga z krzyku dłonie Grzeszników i płaci za to bólem."

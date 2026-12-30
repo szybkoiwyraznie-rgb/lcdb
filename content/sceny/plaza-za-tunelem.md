@@ -2,7 +2,7 @@
 typ: scena
 slug: plaza-za-tunelem
 tytul: "Morze!"
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "1"
 kolejnosc: 185
 streszczenie: "Po dwóch tygodniach jazdy przez korki Gniazda autobus wyjeżdża za tunelem nad plażę Wielkiego Jeziora; Vergilius wyjawia cel ostateczny w U Corp., a Ishmael milknie posępnie"

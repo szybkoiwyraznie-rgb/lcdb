@@ -2,7 +2,7 @@
 typ: scena
 slug: punkt-startu
 tytul: Punkt startu
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1g"
 kolejnosc: 122
 streszczenie: "Po powrocie Faust prosi o cofnięcie zegara. Zamiast opowiedzieć o pościgu, pyta Dantego, jak szuka drogi."

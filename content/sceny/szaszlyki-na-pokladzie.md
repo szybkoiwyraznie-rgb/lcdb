@@ -2,7 +2,7 @@
 typ: scena
 slug: szaszlyki-na-pokladzie
 tytul: Szaszłyki na pokładzie
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22n"
 kolejnosc: 97
 streszczenie: "Po walce autobus wraca w atmosferze udawanej radości: Vergilius kupił szaszłyki dla wszystkich, Charon nuci kolędę, Don Quixote pyta o pozwolenie na jedzenie. Dante chce wygłosić mowę o przegranej operacji i rezygnuje — „postanowiłem po prostu odbić to sobie przy następnej operacji”. Patrząc na Sinclaira, Dante wraca myślą do słów Vergiliusa o Charon w tunelu."

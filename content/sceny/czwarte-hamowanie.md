@@ -2,7 +2,7 @@
 typ: scena
 slug: czwarte-hamowanie
 tytul: Czwarte hamowanie
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1b"
 kolejnosc: 117
 streszczenie: "Charon kończy jazdę wcześniej, niż przewidywał rozkład. Don Quixote liczy hamowania po uderzeniach nosa Heathcliffa."

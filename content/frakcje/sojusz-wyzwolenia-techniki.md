@@ -4,7 +4,7 @@ slug: sojusz-wyzwolenia-techniki
 tytul: Sojusz Wyzwolenia Techniki
 rodzaj: ugrupowanie
 postacie: [dongbaek, ran, shrenne, ishmael, rodion, sinclair, marile]
-epizody: [klient-i-galaz]
+rozdzialy: [canto-iv-niezmienny]
 pojecia: [ego, tozsamosci, osobliwosc]
 watki: [polujacy-na-zlote-galezie, surowe-kury]
 utworzono: 2026-12-12

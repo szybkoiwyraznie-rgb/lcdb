@@ -2,7 +2,7 @@
 typ: scena
 slug: niewygodne-pytania
 tytul: Niewygodne pytania
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-6b"
 kolejnosc: 132
 streszczenie: "Faust przekazuje Vergiliusowi relację Dantego. Przewodnik przyznaje, jak mało wiedzą o Anomaliach."

@@ -2,7 +2,7 @@
 typ: scena
 slug: pierwszy-loch
 tytul: Pierwszy loch
-epizod: etap-yuri
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-5"
 kolejnosc: 13
 streszczenie: "Faust sprowadza przewodniczkę do pierwszego lochu. Jest nią Yuri, Fikserka, która pracowała kiedyś w L Corp. Autobus jedzie do dawnych filii Lobotomy Corporation, gdzie roi się od Anomalii, a w najgłębszej części leżą Złote Gałęzie. Vergilius mówi, że dzięki nim Dante wyryje Aspekt. Ishmael od początku jest niechętna Yuri, która pracuje na kontrakcie."

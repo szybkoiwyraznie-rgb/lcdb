@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Zahartowany weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — pojawia się w pierwszej części potyczki, gdy na placu boju stoją już Wściekły, Zdziwiony, Pyskaty i Ostry weterani. To jeden z czterech weteranów wsparcia, obok Podłego, Posępnego i Zgorzkniałego.
+Zahartowany weteran przychodzi jako wsparcie w etapie [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — pojawia się w pierwszej części potyczki, gdy na placu boju stoją już Wściekły, Zdziwiony, Pyskaty i Ostry weterani. To jeden z czterech weteranów wsparcia, obok Podłego, Posępnego i Zgorzkniałego.
 
 „Zahartowany” to ktoś, komu trudno zrobić krzywdę: i bije zamaszysto, i potrafi się zasłaniać. Jako jedyny z czwórki wsparcia ma dwa ciosy naraz: jednym atakuje, drugim broni.
 }}
@@ -31,8 +31,8 @@ Zahartowany weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|
 ### Canto I
 
 {{opracowanie
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — jako wsparcie w pierwszej części potyczki, obok Podłego, Posępnego i Zgorzkniałego weteranów.
-- [[etap-filia-d-02|Filia D-02]] — w Strefie izolatek Zespołu Kontroli z Pyskatym i Ostym weteranem; potem w Poczekalni dla personelu z Posępnym, Zgorzkniałym i Dyrektorem z dawnego G Corp.; na Linii obrony 23-7 z Wspominanym zbłąkanym weteranem.
+- [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — jako wsparcie w pierwszej części potyczki, obok Podłego, Posępnego i Zgorzkniałego weteranów.
+- [[canto-i-nieprzynalezny|Filia D-02]] — w Strefie izolatek Zespołu Kontroli z Pyskatym i Ostym weteranem; potem w Poczekalni dla personelu z Posępnym, Zgorzkniałym i Dyrektorem z dawnego G Corp.; na Linii obrony 23-7 z Wspominanym zbłąkanym weteranem.
 }}
 
 ## Nazwa

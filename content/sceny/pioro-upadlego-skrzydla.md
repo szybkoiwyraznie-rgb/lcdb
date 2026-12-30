@@ -2,7 +2,7 @@
 typ: scena
 slug: pioro-upadlego-skrzydla
 tytul: Pióro upadłego Skrzydła
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11c"
 kolejnosc: 22
 streszczenie: "Po starciu z nieznanymi stworzeniami Yuri przyznaje, że nigdy czegoś takiego nie widziała. Hopkins zrzuca maskę i wytyka jej, że biuro wzięło ją, „pióro upadłego Skrzydła”, właśnie po to, by znała Anomalie. Faust przypuszcza, że to istoty wywodzące się z Anomalii albo odrębny gatunek, a Yi Sang staje w obronie Yuri. Heathcliff chce iść dalej, a Meursault czeka na rozkaz."

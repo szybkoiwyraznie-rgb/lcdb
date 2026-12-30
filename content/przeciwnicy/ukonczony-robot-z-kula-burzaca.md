@@ -32,7 +32,7 @@ W [[ampulki-rozpadu|pracowni K Corp.]] dwóm ukończonym robotom z kulą towarzy
 }}
 
 {{opracowanie
-W [[klient-i-galaz|filii]] maszyny tego rodzaju walczą też w mieszanych grupach prymitywnych i ukończonych robotów. [[glos-z-nagrania|Meursault]] rozpoznaje w głosach dochodzących z unieruchomionych maszyn wcześniejsze nagrania.
+W [[canto-iv-niezmienny|filii]] maszyny tego rodzaju walczą też w mieszanych grupach prymitywnych i ukończonych robotów. [[glos-z-nagrania|Meursault]] rozpoznaje w głosach dochodzących z unieruchomionych maszyn wcześniejsze nagrania.
 }}
 
 ## Nazwa

@@ -4,7 +4,7 @@ slug: lcd
 tytul: LCD
 rodzaj: wydzial
 postacie: [faust]
-epizody: [kurczaki-w-gniezdzie]
+rozdzialy: [intervallo-i-hell-s-chicken]
 watki: [surowe-kury]
 pojecia: [znieksztalcenie]
 utworzono: 2026-12-12

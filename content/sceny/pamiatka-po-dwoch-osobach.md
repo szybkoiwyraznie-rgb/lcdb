@@ -2,7 +2,7 @@
 typ: scena
 slug: pamiatka-po-dwoch-osobach
 tytul: Pamiątka po dwóch osobach
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11s"
 kolejnosc: 38
 streszczenie: "Vergilius wita Grzeszników w Mephistophelesie z wyrzutem, że dali sobie odebrać Złotą Gałąź sprzed nosa. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie, a Vergilius pyta, po co wysyłał dwanaście osób tam, gdzie nic nie grozi. Sekcja Operacji Specjalnych 4 wchodzi pod ziemię, żeby odzyskać resztki E.G.O i Anomalii. Gregor wiesza przy przedniej szybie maskę — pamiątkę po dwóch osobach, wspominając siostrę w wieku Yuri — i autobus rusza dalej."
@@ -167,7 +167,7 @@ Kiedy [[wojna-sie-skonczyla|maska wypadła z torby]], Yuri martwiła się o pami
 {{opracowanie
 ### Odjazd
 
-Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.”. Vergilius: „…Dobrze, ruszajmy.”. Charon: „Brum-brum.”. „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.”. Canto I kończy się odjazdem z maską przy szybie — tak jak zaczęło się jazdą ([[brum-brum|Brum-brum]]).
+Vergilius pyta, czy maska nie zasłania widoku, a Charon odpowiada: „Nie. Charon da radę.”. Vergilius: „…Dobrze, ruszajmy.”. Charon: „Brum-brum.”. „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.”. Canto I kończy się odjazdem z maską przy szybie — tak jak zaczęło się jazdą ([[canto-i-nieprzynalezny|Brum-brum]]).
 }}
 
 {{model pewnosc=50 pytanie="Czy Vergilius spodziewał się konkurencji w pierwszej filii?"

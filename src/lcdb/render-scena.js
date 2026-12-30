@@ -18,8 +18,7 @@ export function renderScena(slug) {
     return stanPusty('Nie ma takiej sceny.', '<a href="#/chronologia">Chronologia</a>');
   }
 
-  const epizod = scena.epizod ? dane.strony[scena.epizod] : null;
-  const rozdzial = epizod?.rozdzial ? dane.strony[epizod.rozdzial] : null;
+  const rozdzial = scena.rozdzial ? dane.strony[scena.rozdzial] : null;
   const os = wszystkieSceny();
   const idx = os.findIndex((s) => s.slug === scena.slug);
   const poprzednia = idx > 0 ? os[idx - 1] : null;
@@ -31,14 +30,13 @@ export function renderScena(slug) {
     opis: scena.streszczenie ? escapeHtml(scena.streszczenie) : '',
     meta: [
       scena.numer_sceny ? `Scena ${escapeHtml(scena.numer_sceny)}` : '',
-      epizod ? `Epizod: <a href="${hrefDlaSlug(epizod.slug, 'epizod')}">${escapeHtml(epizod.tytul)}</a>` : '',
+      rozdzial ? `Rozdział: <a href="${hrefDlaSlug(rozdzial.slug, 'rozdzial')}">${escapeHtml(rozdzial.tytul)}</a>` : '',
       scena.tytul_kr ? `<span lang="ko">${escapeHtml(scena.tytul_kr)}</span>` : '',
       scena.tytul_en ? escapeHtml(scena.tytul_en) : '',
     ].filter(Boolean).join(' · '),
     sciezka: okruszki([
       { etykieta: 'Chronologia', href: '#/chronologia' },
       ...(rozdzial ? [{ etykieta: rozdzial.tytul, href: hrefDlaSlug(rozdzial.slug, 'rozdzial') }] : []),
-      ...(epizod ? [{ etykieta: epizod.tytul, href: hrefDlaSlug(epizod.slug, 'epizod') }] : []),
       { etykieta: scena.tytul },
     ]),
   });
@@ -70,12 +68,12 @@ export function renderScena(slug) {
   </nav>`;
 
   const spis = spisBoksowHtml(spisPozycji, href);
-  const boczna = kolumnaBocznaSceny(scena, epizod, spis);
+  const boczna = kolumnaBocznaSceny(scena, rozdzial, spis);
 
   return `${naglowek}${ukladDwuKolumn(`${sekcjeHtml}\n${nawigacjaDolna}`, boczna)}`;
 }
 
-function kolumnaBocznaSceny(scena, epizod, spisBoksow) {
+function kolumnaBocznaSceny(scena, rozdzial, spisBoksow) {
   const dane = dajDane();
   const grupy = [];
 
@@ -89,10 +87,10 @@ function kolumnaBocznaSceny(scena, epizod, spisBoksow) {
     });
   }
 
-  if (epizod) {
+  if (rozdzial) {
     grupy.push({
-      tytul: 'Epizod',
-      html: `<ul class="chipy"><li>${chipTypu(epizod.slug, 'epizod', epizod.tytul, '')}</li></ul>`,
+      tytul: 'Rozdział',
+      html: `<ul class="chipy"><li>${chipTypu(rozdzial.slug, 'rozdzial', rozdzial.tytul, '')}</li></ul>`,
     });
   }
 

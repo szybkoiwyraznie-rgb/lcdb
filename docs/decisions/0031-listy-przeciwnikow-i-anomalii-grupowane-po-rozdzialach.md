@@ -2,6 +2,8 @@
 
 Status: przyjęta (2026-12-02)
 
+> **Adnotacja (ADR 0045):** grupowanie po rozdziałach przejęło miejsce grupowania po epizodach, które zostało usunięte.
+
 ## Kontekst
 
 Działy Przeciwników i Anomalii (ADR 0026) wyrastały kartę po karcie: najpierw kilku zbirów, potem weterani, wreszcie Tingtangowcy. Lista tych kart rosła jako jedna płaska siatka wielkich boksów alfabetycznie — przy kilkudziesięciu pozycjach przestawała mówić, w której części opowieści kogo spotkaliśmy. Właściciel (2026-12-02) poprosił o grupowanie „po Canto”, a nie o luźną listę.

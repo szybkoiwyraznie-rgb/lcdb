@@ -11,7 +11,6 @@ import { parseFrontmatter } from '../src/lcdb/frontmatter.js';
 
 export const KATALOGI = [
   ['rozdzialy', 'rozdzial'],
-  ['epizody', 'epizod'],
   ['sceny', 'scena'],
   ['watki', 'watek'],
   ['postacie', 'postac'],

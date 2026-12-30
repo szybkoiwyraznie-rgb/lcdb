@@ -6,7 +6,7 @@ rodzaj: skrzydlo
 skrot: K Corp.
 siedziba: punkt-kontrolny-k-corp
 dzielnica: dystrykt-11
-epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, klient-i-galaz]
+rozdzialy: [canto-iii-unikajacy, intervallo-i-hell-s-chicken, canto-iv-niezmienny]
 postacie: [dante, vergilius, ishmael, don-quixote, rodion, gregor, heathcliff, meursault, siegfried, samjo]
 watki: [strefa-za-szklana-sciana, polujacy-na-zlote-galezie, kamery-w-gniezdzie]
 pojecia: [skrzydla, tabu-miasta, miasto-i-gniazda, osobliwosc, ampulkowy-pomocnik]

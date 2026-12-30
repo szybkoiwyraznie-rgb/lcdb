@@ -2,7 +2,7 @@
 typ: scena
 slug: coraz-zimniej
 tytul: Coraz zimniej
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19d"
 kolejnosc: 61
 streszczenie: "Sinclair zauważa przybywający lód. Yi Sang pyta, czy ktoś go wołał. Dante słusznie wnioskuje, że zbliżają się do Gałęzi, ale odpowiedź Faust nie sprawia mu spodziewanej przyjemności."

@@ -2,7 +2,7 @@
 typ: scena
 slug: przybycie-demiana
 tytul: Przybycie Demiana i rozmowa z Dantem
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22m"
 kolejnosc: 96
 streszczenie: "Demian powtarza słowa Dantego, jednym gestem powstrzymuje Kromer i powierza Kierownikowi opiekę nad Sinclairem. Gdy wzgórza się topią, odsłaniają Złotą Gałąź."

@@ -20,7 +20,7 @@ W ogrodzie rosną zarówno drzewo życia, jak i drzewo poznania dobra i zła. Za
 ## Owoc i gałąź
 
 {{opracowanie
-W [[mozliwosci|pieśni odjazdu]] ktoś sięga po zakazany owoc, odgryza skórkę i przełyka to, co znalazł w środku. U [[sinclair|Sinclaira]] w nazwie zostaje [[galaz-drzewa-poznania|gałąź]]. On sam mówi: „Gdybym mógł odciąć to własnymi rękami…”.
+W [[prolog-selva-oscura|pieśni odjazdu]] ktoś sięga po zakazany owoc, odgryza skórkę i przełyka to, co znalazł w środku. U [[sinclair|Sinclaira]] w nazwie zostaje [[galaz-drzewa-poznania|gałąź]]. On sam mówi: „Gdybym mógł odciąć to własnymi rękami…”.
 }}
 
 {{model

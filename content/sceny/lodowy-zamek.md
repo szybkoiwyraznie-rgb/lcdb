@@ -2,7 +2,7 @@
 typ: scena
 slug: lodowy-zamek
 tytul: Lodowy zamek, w którym śpią sąsiedzi
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19e"
 kolejnosc: 62
 streszczenie: "Sonya wskazuje Rodion twarze sąsiadów w lodzie. Wraca spór o to, czy głodni mogli czekać na właściwy moment."

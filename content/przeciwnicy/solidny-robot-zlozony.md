@@ -32,11 +32,11 @@ W [[ampulki-rozpadu|laboratorium K Corp.]] najpierw drogę zagradzają dwie pary
 }}
 
 {{opracowanie
-W [[klient-i-galaz|filii]] jeden robot złożony towarzyszy czterem innym maszynom. Później dwa złożone idą razem z trzema ukończonymi.
+W [[canto-iv-niezmienny|filii]] jeden robot złożony towarzyszy czterem innym maszynom. Później dwa złożone idą razem z trzema ukończonymi.
 }}
 
 {{opracowanie
-W [[klient-i-galaz|filii]] jeden robot staje u boku trzech Fikserów Warsztatu Różany Klucz: Dumnego, Drżącego i Pewnego siebie.
+W [[canto-iv-niezmienny|filii]] jeden robot staje u boku trzech Fikserów Warsztatu Różany Klucz: Dumnego, Drżącego i Pewnego siebie.
 }}
 
 ## Nazwa

@@ -10,7 +10,6 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
 
 1. **Jeden typ na katalog (ADR 0003):**
    - `content/rozdzialy/<slug>.md` → `typ: rozdzial`
-   - `content/epizody/<slug>.md` → `typ: epizod`
    - `content/sceny/<slug>.md` → `typ: scena`
    - `content/watki/<slug>.md` → `typ: watek`
    - `content/postacie/<slug>.md` → `typ: postac`
@@ -54,23 +53,17 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   - `rodzaj_rozdzialu` *(opcjonalne)* — słownik `RODZAJE_ROZDZIALU`: `prolog`, `canto`, `intervallo`, `opowiadanie`, `inne`.
   - `tytul_oboczny` *(opcjonalne, tekst)* — podtytuł lub dewiza rozdziału.
   - `czas_akcji` *(opcjonalne, tekst)* — czas w kalendarzu Miasta, np. `"984-01"`.
-  - `status` *(opcjonalne)* — słownik `STATUSY`: `rozegrane`, `w-toku`, `nierozpoczete`.
-  - Relacje: `epizody` (`epizod[]`), `watki` (`watek[]`), `dzielnice` (`dzielnica[]`), `frakcje` (`frakcja[]`), `postacie` (`postac[]`), `nastepny` (`rozdzial`).
+  - `etapy_bez_fabuly` *(opcjonalne, lista numerów etapów, np. `["2-11"]`)* — etapy, których gra nie wyposażyła w żadną fabułę; walkę dokumentuje sekcja `## Przeciwnicy` rozdziału, a bramka granicy (ADR 0008, 0019) zwalnia taki etap z wymogu rozegranej sceny.
+  - Relacje: `watki` (`watek[]`), `dzielnice` (`dzielnica[]`), `frakcje` (`frakcja[]`), `postacie` (`postac[]`), `nastepny` (`rozdzial`).
 
-### 3.2. `epizod` (`content/epizody/`)
-- **Obowiązkowe sekcje `##`:** `Streszczenie`.
-- **Pola własne:**
-  - `rozdzial` *(wymagane, slug `rozdzial`)* — nadrzędny rozdział.
-  - `kolejnosc` *(wymagane, liczba całkowita ≥ 1, ciągła wewnątrz rozdziału)*.
-  - `rodzaj` *(opcjonalne)* — słownik `RODZAJE_EPIZODU`: `glowny`, `poboczny`, `wspomnienie`, `lustro`, `obserwacja`, `spotkanie`.
-  - `status` *(opcjonalne)* — `rozegrane`, `w-toku`, `nierozpoczete`.
-  - `etapy_bez_fabuly` *(opcjonalne, lista numerów etapów, np. `["2-11"]`)* — etapy, których gra nie wyposażyła w żadną fabułę; walkę dokumentuje wtedy sekcja `## Przeciwnicy` epizodu, a bramka granicy (ADR 0008, 0019) zwalnia taki etap z wymogu rozegranej sceny. Deklaracja działa tylko, gdy epizod ma `status: rozegrane` i jego `rozdzial` zgadza się z rozdziałem zestawienia (uzupełnienie ADR 0019, LC_2_10-11).
-  - Relacje: `sceny` (`scena[]`), `postacie` (`postac[]`), `dzielnice` (`dzielnica[]`), `frakcje` (`frakcja[]`), `miejsca` (`miejsce[]`), `watki` (`watek[]`), `konteksty` (`kontekst[]`), `pojecia` (`pojecie[]`).
+### 3.2. Epizod — usunięty (ADR 0045)
+- Epizod nie jest jednostką fabularną. Sceny Canto, Intervallo i Mini leżą bezpośrednio pod rozdziałem (pole `rozdzial`). Streszczenie rozdziału jest jedynym przeglądem jego treści; szczegóły zostają w kartach scen.
+- Etapy bez fabuły deklaruje rozdział (pole `etapy_bez_fabuly` w §3.1); walkę dokumentuje sekcja `## Przeciwnicy` rozdziału.
 
 ### 3.3. `scena` (`content/sceny/`)
 - **Obowiązkowe sekcje `##`:** `Treść sceny`, `Analiza` (oraz dowolne dodatkowe sekcje `##`, np. `Nawiązania literackie i kulturowe`).
 - **Pola własne:**
-  - `epizod` *(wymagane, slug `epizod`)*.
+  - `rozdzial` *(wymagane, slug `rozdzial`)* — rozdział, do którego należy scena (ADR 0045).
   - `numer_sceny` *(wymagane, niepusty tekst, np. `"0-1"`, `"1-3"`)*.
   - `kolejnosc` *(wymagane, liczba całkowita ≥ 1, ciągła globalnie od 1 do `ostatnia_scena` w `rozgrywka/postep.json` — ADR 0008)*.
   - `streszczenie` *(wymagane, jedno–dwa zdania opisu wydarzenia)*.
@@ -84,7 +77,7 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
 - **Pola własne:**
   - `rodzaj_watku` *(opcjonalne)* — słownik `RODZAJE_WATKU`: `glowny`, `poboczny`, `osobisty`, `motyw`, `tajemnica`, `polityczny`, `egzystencjalny`, `inne`.
   - `stan` *(opcjonalne)* — słownik `STANY_WATKU`: `otwarty`, `w-toku`, `zawieszony`, `zamkniety`.
-  - Relacje: `postacie`, `sceny`, `rozdzialy`, `epizody`, `frakcje`, `konteksty`, `pojecia`.
+  - Relacje: `postacie`, `sceny`, `rozdzialy`, `frakcje`, `konteksty`, `pojecia`.
 
 ### 3.5. `postac` (`content/postacie/`)
 - **Obowiązkowe sekcje `##`:** `Portret` i `Podróż`. Każda postać ma stały szkielet: Grzesznik (`rola: grzesznik`) według ADR 0023, pozostałe według ADR 0024 (niżej).
@@ -155,7 +148,7 @@ Na karcie przeciwnika można przechowywać `tagi_karty` — listę dosłownych c
   - `streszczenie` *(opcjonalne, tekst)*: jedno–dwa zdania do kafelka na liście;
   - Relacje pojedyncze: `frakcja` (`frakcja`), tylko gdy przynależność jest pewna;
   - Relacje mnogie: `frakcje`, `postacie`, `dzielnice`, `miejsca`, `watki`, `konteksty`, `pojecia`.
-- **Pola wyliczane przez build** (nie wpisujemy ich ręcznie): `starcia` (etapy z zestawień: `etap`, `epizod`, `rozdzial`, `ciosy`) i `epizody` (epizody tych etapów; dzięki nim strona epizodu wskazuje przeciwników, Anomalie i Zniekształcenia, a istniejąca postać zachowuje te dane na swojej karcie).
+- **Pola wyliczane przez build** (nie wpisujemy ich ręcznie): `starcia` (etapy z zestawień: `etap`, `rozdzial`, `ciosy`) i `rozdzialy` (rozdziały tych etapów; dzięki nim strona rozdziału wskazuje przeciwników, Anomalie i Zniekształcenia, a istniejąca postać zachowuje te dane na swojej karcie).
 
 ### 3.6. `frakcja` (`content/frakcje/`)
 - **Obowiązkowe sekcje `##`:** `Opis`.
@@ -163,7 +156,7 @@ Na karcie przeciwnika można przechowywać `tagi_karty` — listę dosłownych c
   - `rodzaj` *(opcjonalne)* — słownik `RODZAJE_FRAKCJI`: `skrzydlo`, `korporacja`, `stowarzyszenie`, `biuro`, `syndykat`, `wydzial`, `warsztat`, `ugrupowanie`, `rodzina`, `inne`.
   - `skrot` *(opcjonalne, tekst)* — np. `"LCB"`, `"LCCA"`, `"D Corp."`, `"Zwei"`.
   - Relacje pojedyncze: `siedziba` (`miejsce`), `dzielnica` (`dzielnica`).
-  - Relacje mnogie: `dzielnice`, `postacie`, `watki`, `konteksty`, `epizody`, `pojecia`.
+  - Relacje mnogie: `dzielnice`, `postacie`, `watki`, `konteksty`, `rozdzialy`, `pojecia`.
 
 ### 3.7. `dzielnica` (`content/dzielnice/`)
 - **Obowiązkowe sekcje `##`:** `Opis`.

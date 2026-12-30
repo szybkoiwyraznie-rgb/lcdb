@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [rodion, vergilius, dante, gregor, wlasciciel-lombardu, sinclair, sonya, bezlitosna-poborczyni-podatkow, mieszkaniec-dystryktu-25]
 sceny: [gniazdo-rozpusty, punkt-zbiorki, plan-na-lyzeczce, zauki-maja-wlasne-prawa, wejscie-do-kasyna, koszule-tingtangowcow, lodowy-zamek, wyznanie-rodion, wnetrze-lodowego-zamku, na-pokladzie-mephistophelesa, gdzies-w-zauolkach]
 rozdzialy: [canto-ii-niekochajaca]
-epizody: [kasyno, lombard, doskonal-plan, wieza-z-aut, kanister-zyczen, filia-j-03]
 frakcje: [j-corp, jurodiwi, limbus-company]
 konteksty: [zbrodnia-i-kara]
 pojecia: [moc-zyczen, znak]

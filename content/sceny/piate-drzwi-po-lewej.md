@@ -2,7 +2,7 @@
 typ: scena
 slug: piate-drzwi-po-lewej
 tytul: Piąte drzwi po lewej
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1f"
 kolejnosc: 121
 streszczenie: "Dante słyszy krzyk ze środkowej odnogi. Faust ciągnie go w lewo. Na końcu drogi Dante czuje, jak coś ciągnie go ku ciemności."

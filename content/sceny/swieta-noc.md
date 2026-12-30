@@ -2,7 +2,7 @@
 typ: scena
 slug: swieta-noc
 tytul: Święta noc
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-13"
 kolejnosc: 81
 streszczenie: "Autobus dociera wreszcie do Calw — miasteczko spowija dym, a na drzewach wiszą grona narządów i części mechanicznych. Z głośników odzywa się kolęda i Kromer, filantropka Nagel und Hammer, która nazywa to miejsce świętą ziemią sądu. Guido rozpoznaje w Dantem nieczystego, a w Sinclairze „dziecię, o którym mówiła Dzierżąca”."

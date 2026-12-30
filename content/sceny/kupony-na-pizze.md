@@ -2,7 +2,7 @@
 typ: scena
 slug: kupony-na-pizze
 tytul: Kupony na pizzę
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "9d"
 kolejnosc: 113
 streszczenie: "Właściciel przypomina sobie, dla kogo smażył kurczaki. W opowieści o kuponach nie zgadza się jeden szczegół."

@@ -44,7 +44,6 @@ export function slugify(tytul) {
  */
 export const TRASY = {
   rozdzial: 'rozdzial',
-  epizod: 'epizod',
   scena: 'scena',
   watek: 'watek',
   postac: 'postac',
@@ -62,7 +61,6 @@ export const TRASY = {
 /** Trasa LISTY dla typu strony (np. postac → #/postacie). */
 export const LISTY = {
   rozdzial: 'rozdzialy',
-  epizod: 'epizody',
   scena: 'sceny',
   watek: 'watki',
   postac: 'postacie',

@@ -1,16 +1,16 @@
 /**
  * Widok chronologii opowieści (`#/chronologia`).
  *
- * Rozdziały (Prolog, Pieśni, Interludia, Krótkie opowieści) rozwijają epizody,
- * a epizody — sceny w porządku, w jakim wybrzmiały.
+ * Rozdziały (Prolog, Pieśni, Interludia, Krótkie opowieści) mieszczą sceny w porządku,
+ * w jakim wybrzmiały (ADR 0045: epizodu nie ma — scena leży bezpośrednio w rozdziale).
  */
 
 import { escapeHtml } from './markdown.js';
 import { hrefDlaSlug } from './links.js';
 import {
-  listaRozdzialow, epizodyRozdzialu, scenyEpizodu, wszystkieSceny, ostatniaScena, dajDane,
+  listaRozdzialow, scenyRozdzialu, wszystkieSceny, ostatniaScena, dajDane,
 } from './data.js';
-import { naglowekStrony, okruszki, stanPusty, odmiana, nazwaRodzaju } from './render.js';
+import { naglowekStrony, okruszki, stanPusty, odmiana } from './render.js';
 
 export function renderChronologia() {
   const rozdzialy = listaRozdzialow();
@@ -36,8 +36,7 @@ export function renderChronologia() {
   }
 
   const drzewo = rozdzialy.map((r, idxR) => {
-    const epizody = epizodyRozdzialu(r.slug);
-    const ileScen = epizody.reduce((s, e) => s + scenyEpizodu(e.slug).length, 0);
+    const sceneRozdzialu = scenyRozdzialu(r.slug);
     const otwartyR = idxR === rozdzialy.length - 1 ? ' open' : '';
     const oznaczenie = r.oznaczenie ? `<span class="rozdzial-oznaczenie">${escapeHtml(r.oznaczenie)}</span> ` : '';
     const czasAkcji = r.czas_akcji ? ` · <span class="mono">${escapeHtml(r.czas_akcji)}</span>` : '';
@@ -47,41 +46,29 @@ export function renderChronologia() {
       .map(escapeHtml)
       .join(', ');
 
-    const epizodyHtml = epizody.map((ep, idxE) => {
-      const scenyEp = scenyEpizodu(ep.slug);
-      const otwartyE = idxR === rozdzialy.length - 1 && idxE === epizody.length - 1 ? ' open' : '';
-      const listaScen = scenyEp.length > 0
-        ? `<ol class="chrono-sceny">
-            ${scenyEp.map((sc) => {
-              const czyOstatnia = ostatnia && sc.slug === ostatnia.slug;
-              return `<li class="chrono-scena${czyOstatnia ? ' chrono-ostatnia' : ''}">
-                <span class="scena-nr">${escapeHtml(sc.numer_sceny ?? String(sc.kolejnosc))}</span>
-                <div class="chrono-scena-cialo">
-                  <a class="chrono-scena-tytul" href="${hrefDlaSlug(sc.slug, 'scena')}">${escapeHtml(sc.tytul)}</a>
-                  ${czyOstatnia ? '<span class="znaczek-granica">dotąd opowiedziane</span>' : ''}
-                  ${sc.streszczenie ? `<p class="chrono-scena-opis">${escapeHtml(sc.streszczenie)}</p>` : ''}
-                </div>
-              </li>`;
-            }).join('\n            ')}
-          </ol>`
-        : '<p class="pusto">W tym epizodzie nie wybrzmiała jeszcze żadna scena.</p>';
-
-      return `<details class="chrono-epizod"${otwartyE}>
-        <summary>
-          <span class="chrono-epizod-tytul">${escapeHtml(ep.tytul)}</span>
-          <span class="meta">${ep.rodzaj ? `${escapeHtml(nazwaRodzaju(ep.rodzaj))} · ` : ''}${scenyEp.length} ${odmiana(scenyEp.length, ['scena', 'sceny', 'scen'])} · <a href="${hrefDlaSlug(ep.slug, 'epizod')}">karta epizodu</a></span>
-        </summary>
-        ${listaScen}
-      </details>`;
-    }).join('\n      ');
+    const listaScen = sceneRozdzialu.length > 0
+      ? `<ol class="chrono-sceny">
+          ${sceneRozdzialu.map((sc) => {
+            const czyOstatnia = ostatnia && sc.slug === ostatnia.slug;
+            return `<li class="chrono-scena${czyOstatnia ? ' chrono-ostatnia' : ''}">
+              <span class="scena-nr">${escapeHtml(sc.numer_sceny ?? String(sc.kolejnosc))}</span>
+              <div class="chrono-scena-cialo">
+                <a class="chrono-scena-tytul" href="${hrefDlaSlug(sc.slug, 'scena')}">${escapeHtml(sc.tytul)}</a>
+                ${czyOstatnia ? '<span class="znaczek-granica">dotąd opowiedziane</span>' : ''}
+                ${sc.streszczenie ? `<p class="chrono-scena-opis">${escapeHtml(sc.streszczenie)}</p>` : ''}
+              </div>
+            </li>`;
+          }).join('\n          ')}
+        </ol>`
+      : '<p class="pusto">W tym rozdziale nie wybrzmiała jeszcze żadna scena.</p>';
 
     return `<details class="chrono-rozdzial boks"${otwartyR}>
       <summary>
         <span class="chrono-rozdzial-naglowek">${oznaczenie}<strong>${escapeHtml(r.tytul)}</strong></span>
-        <span class="meta">${dzielnice ? `${dzielnice} · ` : ''}${epizody.length} ${odmiana(epizody.length, ['epizod', 'epizody', 'epizodów'])} · ${ileScen} ${odmiana(ileScen, ['scena', 'sceny', 'scen'])}${czasAkcji} · <a href="${hrefDlaSlug(r.slug, 'rozdzial')}">karta rozdziału</a></span>
+        <span class="meta">${dzielnice ? `${dzielnice} · ` : ''}${sceneRozdzialu.length} ${odmiana(sceneRozdzialu.length, ['scena', 'sceny', 'scen'])}${czasAkcji} · <a href="${hrefDlaSlug(r.slug, 'rozdzial')}">karta rozdziału</a></span>
       </summary>
       ${r.streszczenie ? `<p class="chrono-rozdzial-opis">${escapeHtml(r.streszczenie)}</p>` : ''}
-      <div class="chrono-epizody">${epizodyHtml || '<p class="pusto">Brak epizodów.</p>'}</div>
+      <div class="chrono-sceny-rozdzialu">${listaScen}</div>
     </details>`;
   }).join('\n');
 

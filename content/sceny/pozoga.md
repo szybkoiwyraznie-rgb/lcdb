@@ -2,7 +2,7 @@
 typ: scena
 slug: pozoga
 tytul: Pożoga
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-17"
 kolejnosc: 84
 streszczenie: "Wyprawa staje przed płonącą posiadłością Sinclairów: na dziedzińcu sterczą gwoździe z nabitymi protezami, a trzy groby rodziny są rozkopane. Kromer wychodzi z pożaru i pokazuje, co zrobiła z Effiem; Outis kończy jego cierpienie na rozkaz Dantego. Sinclair pierwszy raz mówi, że Kromer musi zginąć — ale ta odchodzi w ogień ze słowami „To ja tu dzierżę”."

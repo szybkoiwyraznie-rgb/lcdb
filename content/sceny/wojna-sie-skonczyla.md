@@ -2,7 +2,7 @@
 typ: scena
 slug: wojna-sie-skonczyla
 tytul: Wojna się skończyła
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11o"
 kolejnosc: 34
 streszczenie: "Grzesznicy opuszczają Linię obrony. Yuri gubi maskę po Ayi, a Ishmael obiecuje pokazać jej w autobusie węzeł, który się nie rozwiązuje. Rodion żartuje, że Yuri mogłaby zostać nową Grzesznicą i maskotką firmy — dziewczyna uśmiecha się po raz pierwszy. Gregor ogląda plakat ze swoją podobizną i wraca myślami do metra, skąd wyrywa go koszmar wojny. Gdy w głowie odzywają się obcy obywatele, Grzesznicy orientują się, że wciąż stoją na polu bitwy."

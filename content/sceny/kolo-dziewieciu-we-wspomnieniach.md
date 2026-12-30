@@ -2,7 +2,7 @@
 typ: scena
 slug: kolo-dziewieciu-we-wspomnieniach
 tytul: Koło Dziewięciu we wspomnieniach
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54a"
 kolejnosc: 170
 streszczenie: "W Głębi Jaźni Yi Sanga Grzesznicy odgrywają jego dawną sztukę o Kole Dziewięciu w T Corp.; Dongrang czeka już w środku i wyjaśnia, czemu przebił Dongbaek. Wierność wspomnieniom decyduje, czy dotrą do Złotej Gałęzi."

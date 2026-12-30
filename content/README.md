@@ -9,7 +9,6 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 | Katalog | `typ` | Co opisuje w świecie *Limbus Company* |
 |---|---|---|
 | `rozdzialy/` | `rozdzial` | Główne części podróży: Prolog, kolejne Pieśni (*Canto*), Interludia (*Intervallo*) oraz krótkie opowieści poboczne |
-| `epizody/` | `epizod` | Zamknięte etapy i przystanki wewnątrz rozdziału (w tym wspomnienia, światy lustrzane i zapisy obserwacji) |
 | `sceny/` | `scena` | Pojedyncze wydarzenia fabularne: dosłowny tekst w `:::zapis`, analiza z odsyłaczami `↦` do treści oraz konteksty |
 | `watki/` | `watek` | Nici fabularne, obietnice, konflikty i nierozstrzygnięte pytania biegnące przez wiele scen |
 | `postacie/` | `postac` | Grzesznicy (z opcjonalnym `numer_grzesznika: 1–13`), przewodnicy, pracownicy LCB, zabójcy, mieszkańcy Miasta, inne istoty |
@@ -18,7 +17,7 @@ Każdy podkatalog w `content/` odpowiada dokładnie **jednemu typowi karty** (AD
 | `miejsca/` | `miejsce` | Konkretne miejsca: autobus *Mephistopheles*, ciemny las, stacje, budynki, warsztaty |
 | `konteksty/` | `kontekst` | Pierwowzory literackie, mitologiczne, filozoficzne i religijne (*Boska komedia*, *Eneida*, statek Tezeusza…) — wyłącznie w zakresie motywów już obecnych w poznanych scenach |
 | `tozsamosci/` | `tozsamosc` | Tożsamości Grzeszników zapożyczone z Lustra: opis i słowa dosłownie, nazwy ciosów, bez liczb (pola `grzesznik`, `kolejnosc`, `zapis`, `przypisanie` — ADR 0022, 0023, 0039) |
-| `przeciwnicy/` | `przeciwnik` | Przeciwnicy z pełnych zestawień, którzy nie mają własnej karty postaci: Opis, Ciosy, Starcia, Nazwa; etapy i epizody wylicza build (ADR 0026) |
+| `przeciwnicy/` | `przeciwnik` | Przeciwnicy z pełnych zestawień, którzy nie mają własnej karty postaci: Opis, Ciosy, Starcia, Nazwa; etapy i rozdziały wylicza build (ADR 0026) |
 | `anomalie/` | `anomalia` | Anomalie i Zniekształcenia, których nie obejmuje istniejąca karta postaci; opisy zachowują rozróżnienie używane w opowieści (ADR 0026) |
 | `pojecia/` | `pojecie` | Zjawiska i pojęcia świata poznane w opowieści: kontrakt z Dantem, cofanie zegara, Lustro, Tożsamości, prawa i tabu Miasta |
 

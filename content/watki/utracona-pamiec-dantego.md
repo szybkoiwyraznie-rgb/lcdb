@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [dante, faust, vergilius, rodion]
 sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, to-byl-moj-wybor, pierwszy-loch, oczyszczenie, zapiski-dantego, punkt-startu, talent-i-geniusz, inwazja-siegfrieda, propozycja-pracy]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, minis-i, canto-iv-niezmienny]
-epizody: [pantera-lew-i-wilk, prezentacja, poklad-autobusu, etap-yuri, nocny-postoj, klient-i-galaz]
 pojecia: [zegarowa-glowa, kontrakt-z-dantem, aspekt, fikserzy, lcb-pda]
 konteksty: [boska-komedia]
 tagi: [pamiec]

@@ -2,7 +2,7 @@
 typ: scena
 slug: dwie-druzyny
 tytul: Dwie drużyny
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "3c"
 kolejnosc: 103
 streszczenie: "Gregor i Ryōshū spierają się o to, kto powinien gotować. Rodion zamienia spór w wybór drużyn."

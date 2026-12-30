@@ -102,14 +102,14 @@ export function etapySekcji(tekst) {
 }
 
 /**
- * Etapy z zestawienia przeciwników, dla których dostawa NIE przyniosła fabuły (ADR 0037).
+ * Etapy z zestawienia przeciwników, dla których dostawa NIE przyniosła fabuły (ADR 0037, 0045).
  * Brak fabuły jest deklaracją „ten etap nie ma fabuły”: takie etapy dopisuje się do
- * `etapy_bez_fabuly` epizodu, a treść zestawienia jest w pełni używalna.
+ * `etapy_bez_fabuly` rozdziału, a treść zestawienia jest w pełni używalna.
  *
- * Zwraca `[{ etap, epizod, rozdzial }]` — po jednym wpisie na etap, w kolejności występowania.
- * `epizod` to ostatni rozegrany epizod rozdziału (zestawienie idzie za fabułą dostawy), a gdy takiego
- * nie ma — pierwszy epizod rozdziału. Epizod już deklarujący etap jest pomijany, a także etap,
- * dla którego fabuła jest w tej samej dostawie (scena może jeszcze nie mieć karty).
+ * Zwraca `[{ etap, rozdzial }]` — po jednym wpisie na etap, w kolejności występowania.
+ * `rozdzial` to rozdział, do którego należy dostawa. Etap już zadeklarowany w tym rozdziale
+ * jest pomijany, a także etap, dla którego fabuła jest w tej samej dostawie (scena może
+ * jeszcze nie mieć karty).
  */
 export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null } = {}) {
   const wynik = [];
@@ -119,17 +119,9 @@ export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null } = {}) {
     .map(String);
   const sceny = (strony ?? []).filter((s) => s?.typ === 'scena');
   const maScene = (etap) => sceny.some((s) => String(s.numer_sceny ?? '').replace(/[a-z]$/, '') === String(etap));
-  const epizody = (strony ?? []).filter((s) => s?.typ === 'epizod');
-  const deklaruje = (epizod, etap) => Array.isArray(epizod?.etapy_bez_fabuly)
-    && epizod.etapy_bez_fabuly.map(String).includes(String(etap));
-
-  // Epizod „na końcu” zestawienia: ostatni epizod rozdziału, do którego należy dostawa.
-  const rozdzialWlasciwy = rozdzial ?? null;
-  const epizodyRozdzialu = epizody
-    .filter((e) => !rozdzialWlasciwy || e.rozdzial === rozdzialWlasciwy)
-    .sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
-  const domyslny = [...epizodyRozdzialu].reverse()
-    .find((e) => e.status === 'rozegrane') ?? epizodyRozdzialu[0] ?? null;
+  const cel = (strony ?? []).find((s) => s?.typ === 'rozdzial' && s.slug === rozdzial) ?? null;
+  const deklaruje = (etap) => Array.isArray(cel?.etapy_bez_fabuly)
+    && cel.etapy_bez_fabuly.map(String).includes(String(etap));
 
   for (const sekcja of sekcje ?? []) {
     if (sekcja?.rodzaj !== 'przeciwnicy') continue;
@@ -137,10 +129,9 @@ export function etapyBezFabuli(sekcje, strony = [], { rozdzial = null } = {}) {
       // Fabuła z TEJ SAMEJ dostawy też się liczy — scena może jeszcze nie mieć karty.
       if (etapyZFabula.includes(String(etap))) continue;
       if (maScene(etap)) continue;
-      const epizod = domyslny;
-      if (epizod && deklaruje(epizod, etap)) continue;
+      if (deklaruje(etap)) continue;
       if (wynik.some((w) => w.etap === etap)) continue;
-      wynik.push({ etap, epizod: epizod?.slug ?? null, rozdzial: epizod?.rozdzial ?? rozdzialWlasciwy });
+      wynik.push({ etap, rozdzial: rozdzial ?? null });
     }
   }
   return wynik;

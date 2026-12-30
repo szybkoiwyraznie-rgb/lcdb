@@ -35,5 +35,5 @@ Wielki szef gangu, którego Grzesznicy zastają w okolicy wieży z aut przed wej
 ### Canto II
 
 {{opracowanie
-- [[kanister-zyczen|Kanister życzeń]] — jedyne starcie przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): wchodzi do boju jako ostatnie wsparcie po swoich ludziach, a po klęsce traci na rzecz drużyny Kanister życzeń.
+- [[canto-ii-niekochajaca|Kanister życzeń]] — jedyne starcie przed wejściem do kasyna ([[koszule-tingtangowcow|Koszule tingtangowców]]): wchodzi do boju jako ostatnie wsparcie po swoich ludziach, a po klęsce traci na rzecz drużyny Kanister życzeń.
 }}

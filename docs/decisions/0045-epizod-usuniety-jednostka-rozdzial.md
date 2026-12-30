@@ -10,7 +10,7 @@ Etapy (`numer_sceny`, zestawienia przeciwników) zostają — niosą informacje 
 
 ## Decyzja
 
-1. **Epizod znika jako typ strony.** Katalog `content/epizody/`, typ `epizod`, pola `rodzaj`, `status` i `kolejnosc` epizodu oraz słownik `RODZAJE_EPIZODU` przestają istnieć.
+1. **Epizod znika jako typ strony.** Katalog `content/epizody/`, typ `epizod`, pola `rodzaj`, `status` i `kolejnosc` epizodu oraz słownik `RODZAJE_EPIZODU` przestają istnieć. Pole `status` znika także z rozdziału: właściciel rozstrzygnął, że oba pola (`status` i `rodzaj`) nie przechodzą dalej. Granicę pilnuje wyłącznie `rozgrywka/postep.json`, a deklaracja `etapy_bez_fabuly` działa, gdy w tym samym rozdziale po etapie jest już rozegrana scena.
 2. **Sceny wiszą pod rozdziałem.** Scena dostaje pole `rozdzial:` (slug rozdziału, wymagane) zamiast `epizod:`. Canto, Intervallo, Minis i Prolog są jedynymi grupami fabularnymi.
 3. **Deklaracja `etapy_bez_fabuly` i sekcja `## Przeciwnicy` przechodzą na rozdział.** Etap nadal jest jednostką zestawień: deklaracja „ta faza nie ma fabuły” (ADR 0037) i wpis w `etapy_bez_fabuly` należą do rozdziału, a bramy granicy (ADR 0008, 0019) porównują numer etapu w obrębie rozdziału.
 4. **Treść epizodów trafia do rozdziałów bez dublowania.** Streszczenia i fragmenty pieśni przenosimy do strony rozdziału jako `## Przebieg` (podsekcje `### <tytuł dawnego epizodu>`). Zdania powtarzające to, co już stoi na stronie rozdziału lub na kartach scen, usuwamy. Sekcje `## Przeciwnicy` są zastępowane sekcją `## Starcia` rozdziału generowaną z zestawień, chyba że wnoszą fakt spoza zestawienia.

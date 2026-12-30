@@ -5,7 +5,7 @@ tytul: Lobotomy Corporation
 rodzaj: skrzydlo
 skrot: L Corp.
 postacie: [faust, ishmael, yuri, gregor, rodion, hopkins, yi-sang, alex, heathcliff]
-epizody: [etap-enkefalina, etap-yuri, etap-przewodnicy, etap-filia-d-02, klient-i-galaz]
+rozdzialy: [canto-i-nieprzynalezny, canto-iv-niezmienny]
 pojecia: [enkefalina, osobliwosc, skrzydla, anomalie, zlote-galezie, ego, tlumienie-qliphoth]
 tagi: [miasto, energia]
 utworzono: 2026-11-28
@@ -146,7 +146,7 @@ Zapiska mówi ostrożnie, bo powtarza cudze opowieści: „Mówią, że tam, gdz
 ## Anomalie z filii
 
 {{opracowanie
-Wszystko, co Grzesznicy spotkali w filiach i kopalniach pod kasynem, było niegdyś własnością tej firmy — dlatego istoty z jej ruinianych pięter noszą jej piętno. W [[filia-j-03|Filii J-03]] drogę zamyka [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], a dalej idą [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-irae|Peccatulum Irae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] i [[kalendarz-zaglady|Kalendarz Zagłady]], a na trzecim piętrze [[zloty-jablko|Złote Jabłko]].
+Wszystko, co Grzesznicy spotkali w filiach i kopalniach pod kasynem, było niegdyś własnością tej firmy — dlatego istoty z jej ruinianych pięter noszą jej piętno. W [[canto-ii-niekochajaca|Filii J-03]] drogę zamyka [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], a dalej idą [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-irae|Peccatulum Irae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]] i [[kalendarz-zaglady|Kalendarz Zagłady]], a na trzecim piętrze [[zloty-jablko|Złote Jabłko]].
 }}
 
 {{opracowanie

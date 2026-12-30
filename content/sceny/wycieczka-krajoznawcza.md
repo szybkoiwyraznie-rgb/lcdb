@@ -2,7 +2,7 @@
 typ: scena
 slug: wycieczka-krajoznawcza
 tytul: Wycieczka krajoznawcza
-epizod: etap-przewodnicy
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-9"
 kolejnosc: 18
 streszczenie: "Autobus dociera do dawnej filii L Corp. Przy wejściu czekają Fikserzy z biura Yuri, Aya i Hopkins, a Hopkins wita Vergiliusa z zachwytem jako Szkarłatne Spojrzenie. Vergilius wskazuje zejście do filii, oddaje prowadzenie Yuri i oznajmia, że dalej z nimi nie idzie, bo inaczej byłaby to dla nich wycieczka krajoznawcza."

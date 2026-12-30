@@ -2,7 +2,7 @@
 typ: scena
 slug: spelniona-umowa
 tytul: Spełniona umowa
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-30b"
 kolejnosc: 157
 streszczenie: "Napastnicy dotarli do sal doświadczalnych. Ryōshū chce wiedzieć, dlaczego Grzesznicy mieliby tam iść."

@@ -2,7 +2,7 @@
 typ: scena
 slug: nic-sie-nie-skonczylo
 tytul: Nic się nie skończyło
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11i"
 kolejnosc: 28
 streszczenie: "Piętro niżej z ciemności wychodzi zgrzybiały dyrektor z dawnego G Corp. i poznaje w Gregorze swojego dawnego kierownika działu. Wyrzuca mu ucieczkę z G Corp. i śmierć swoich ludzi i mówi, że dla nich wojna się nie skończyła. Po walce ostrzega Gregora, że dalej jest piekło, i umiera, nazywając ich wszystkich robactwem. Gregor zapala papierosa pożyczonego od Ryōshū i rzuca go na pierś zmarłego."
@@ -91,7 +91,7 @@ Prychnięcie Ryōshū, dym z papierosa Gregora i wszechogarniająca cisza. Tylko
 }}
 
 {{opracowanie
-Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp., z tym samym dopiskiem Upadłe G Corp. co weteranów z wyższego piętra. W starciu w Poczekalni dla personelu na drugim piętrze staje jako [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] razem z trzema weteranami: Zahartowanym, Posępnym i Zgorzkniałym ([[etap-filia-d-02|Filia D-02]]; [[rozbici-zolnierze|Rozbici Żołnierze]]). Jego ciosy to Zawodzenie, Rozkaz obrony, Rozkaz natarcia i Twardość. Dyrektor wydaje rozkazy swoim żołnierzom także w walce.
+Opowieść podpisuje go jako Zgrzybiałego dyrektora z dawnego G Corp., z tym samym dopiskiem Upadłe G Corp. co weteranów z wyższego piętra. W starciu w Poczekalni dla personelu na drugim piętrze staje jako [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] razem z trzema weteranami: Zahartowanym, Posępnym i Zgorzkniałym ([[canto-i-nieprzynalezny|Filia D-02]]; [[rozbici-zolnierze|Rozbici Żołnierze]]). Jego ciosy to Zawodzenie, Rozkaz obrony, Rozkaz natarcia i Twardość. Dyrektor wydaje rozkazy swoim żołnierzom także w walce.
 }}
 
 {{opracowanie

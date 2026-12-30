@@ -2,7 +2,7 @@
 typ: scena
 slug: chwalebna-przeszlosc
 tytul: Chwalebna przeszłość
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-38"
 kolejnosc: 161
 streszczenie: "Meursault wraca z wiadomością Shrenne. W przeszłości, do której chce wrócić badaczka, kurczaki wciąż umieją latać."

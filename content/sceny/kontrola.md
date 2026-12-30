@@ -2,7 +2,7 @@
 typ: scena
 slug: kontrola
 tytul: Kontrola
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-2"
 kolejnosc: 68
 streszczenie: "Gregor upewnia się, czy dobrze usłyszał cel podróży. Vergilius potwierdza, że jadą do Gniazda K Corp. i że firma ma zwolnienie z wiz. Przy odprawie wysiada z nimi."

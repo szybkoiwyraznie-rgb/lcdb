@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Gliniana Lalka Zagłady to podstawowa Anomalia drugiego piętra w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 2 w Korytarzu izolatek 5 u boku [[peccatulum-irae|Peccatulum Irae]], w Korytarzu izolatek 4 i dwóch starciach wynikłych z wydarzeń po drodze walczy wyłącznie we własnej gromadzie po trzy lalki, a na końcu piętra tworzy świtę [[kalendarz-zaglady|Kalendarza Zagłady]] w Bloku Anomalii krytycznych. Na piętrze 1 nie staje.
+Gliniana Lalka Zagłady to podstawowa Anomalia drugiego piętra w etapie [[canto-i-nieprzynalezny|Filia D-02]]. Pojawia się na piętrze 2 w Korytarzu izolatek 5 u boku [[peccatulum-irae|Peccatulum Irae]], w Korytarzu izolatek 4 i dwóch starciach wynikłych z wydarzeń po drodze walczy wyłącznie we własnej gromadzie po trzy lalki, a na końcu piętra tworzy świtę [[kalendarz-zaglady|Kalendarza Zagłady]] w Bloku Anomalii krytycznych. Na piętrze 1 nie staje.
 
 Opowieść wiąże ją z gliną i ofiarą: w Aneksie kuchennym gliniane laleczki z nieruchomym uśmiechem domagają się poświęcenia umierającego człowieka, a w Bloku Anomalii krytycznych towarzyszą Kalendarzowi Zagłady.
 
@@ -88,9 +88,9 @@ Niczego więcej nie udało się ustalić.
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 2: w Korytarzu izolatek 5 razem z Peccatulum Irae, w Korytarzu izolatek 4 oraz dwóch starciach po wyborach w grupie trzech lalek bez innych wrogów, a w Bloku Anomalii krytycznych jako obstawa i wsparcie Kalendarza Zagłady.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 2: w Korytarzu izolatek 5 razem z Peccatulum Irae, w Korytarzu izolatek 4 oraz dwóch starciach po wyborach w grupie trzech lalek bez innych wrogów, a w Bloku Anomalii krytycznych jako obstawa i wsparcie Kalendarza Zagłady.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

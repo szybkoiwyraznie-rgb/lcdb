@@ -61,7 +61,7 @@ Czwarta odmiana przy Kghk uderza raz, przy Kghuuok dwa razy, a przy Khk! robi un
 ### Intervallo I
 
 {{opracowanie
-W [[kuchnia-przetrwania|kuchni Baru u Eunbong]] Grzesznicy mierzą się z ośmioma rosołkami dwóch odmian. W kolejnym starciu czterem kurom przychodzi na pomoc pięć następnych. Dwie z nich należą do trzeciej odmiany ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+W [[kuchnia-przetrwania|kuchni Baru u Eunbong]] Grzesznicy mierzą się z ośmioma rosołkami dwóch odmian. W kolejnym starciu czterem kurom przychodzi na pomoc pięć następnych. Dwie z nich należą do trzeciej odmiany ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 {{opracowanie
@@ -69,7 +69,7 @@ Po [[pogrzeb-w-ustach|degustacji]] nadbiega pięć kur, a dwie następne towarzy
 }}
 
 {{opracowanie
-Na [[oranze-zamiast-kartofli|krótki rozkaz gospodarza]] stado rzuca się na Grzeszników. W pierwszym z dwóch starć Master Chicken Chef na dziesięć kur aż sześć należy do trzeciej odmiany. W następnym są tylko dwie takie kury. Za każdym razem trzy rosołki czwartej odmiany wzmacniają pozostałe ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+Na [[oranze-zamiast-kartofli|krótki rozkaz gospodarza]] stado rzuca się na Grzeszników. W pierwszym z dwóch starć Master Chicken Chef na dziesięć kur aż sześć należy do trzeciej odmiany. W następnym są tylko dwie takie kury. Za każdym razem trzy rosołki czwartej odmiany wzmacniają pozostałe ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 {{opracowanie

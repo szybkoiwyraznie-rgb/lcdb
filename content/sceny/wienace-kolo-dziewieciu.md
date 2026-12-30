@@ -2,7 +2,7 @@
 typ: scena
 slug: wienace-kolo-dziewieciu
 tytul: Więdnące Koło Dziewięciu
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 176
 streszczenie: "W inscenizacji Głębi Jaźni Koło Dziewięciu więdnie i płonie: Dongrang przyznaje, że sprzedał Koło Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców"

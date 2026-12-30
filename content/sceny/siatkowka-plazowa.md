@@ -2,7 +2,7 @@
 typ: scena
 slug: siatkowka-plazowa
 tytul: "Siatkówka… plażowa?"
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "7"
 kolejnosc: 190
 streszczenie: "Dante urządza siatkówkę plażową, by zbliżyć Ishmael do reszty; piłka pęka na niewidzialnym polu plazmowym granicy Gniazda"

@@ -69,7 +69,7 @@ Tułów lepiej znosi cięcia i pchnięcia niż uderzenia. Całkowite obezwładni
 ### Canto IV
 
 {{opracowanie
-Na [[klient-i-galaz|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmujacy-k-corp|drony filmujące K Corp.]]. Nie wiadomo, czy maszyny i Anomalia mają wspólny cel.
+Na [[canto-iv-niezmienny|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmujacy-k-corp|drony filmujące K Corp.]]. Nie wiadomo, czy maszyny i Anomalia mają wspólny cel.
 }}
 
 {{opracowanie

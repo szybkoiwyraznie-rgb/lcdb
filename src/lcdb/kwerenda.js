@@ -10,7 +10,7 @@
  * faktycznie wymaga edycji, sesja zmienia go i ten sam BFS pokrywa jego sąsiedztwo — lista
  * powstaje raz, od stanu po dostawie, z pełną głębokością od każdej zmiany naraz.
  *
- * Węzły strukturalne (rozdział, epizod, wątek, dziennik) to pojemniki treści: same wymagają
+ * Węzły strukturalne (rozdział, wątek, dziennik) to pojemniki treści: same wymagają
  * przejrzenia po zmianie, ale nie rozszerzają zasięgu — przez ich krawędzie kwerenda doszłaby
  * w kilka kroków do całej kroniki i lista przestałaby wskazywać priorytety.
  *
@@ -27,14 +27,14 @@ import { POLA_RELACJI, wytnijBloki } from './registry.js';
 import { wyciagnijHipotezy } from './hipotezy.js';
 
 /** Typy-wyzwiska: same wymagają sprawdzenia, lecz nie rozszerzają zasięgu kwerendy (ADR 0033). */
-export const WYZWISKA_POWIAZAN = new Set(['rozdzial', 'epizod', 'watek', 'dziennik']);
+export const WYZWISKA_POWIAZAN = new Set(['rozdzial', 'watek', 'dziennik']);
 
 /** Karty, których przynależność do frakcji jest członkostwem, nie nawigacją (ADR 0036). */
 export const CZLONKOWIE_FRAKCJI = new Set(['postac', 'tozsamosc', 'przeciwnik', 'anomalia']);
 
 /**
  * Pola, których wartość karta powinna wymienić w treści wikilinkiem (ADR 0036): przynależność
- * i położenie. `postacie`, `miejsca` i `epizody` zostają poza kontrolą — wyliczają nawigację
+ * i położenie. `postacie`, `miejsca` i `rozdzialy` zostają poza kontrolą — wyliczają nawigację
  * (kto był w scenie), a nie twierdzenie o karcie, i dawały setki fałszywych braków.
  */
 export const POLA_DO_WYMIANY = ['frakcja', 'frakcje', 'dzielnica', 'dzielnice', 'siedziba'];
@@ -126,7 +126,7 @@ export function zbudujSiecPowiazan(strony) {
         // Członkostwo w obie strony (ADR 0036): przypisanie do frakcji jest twierdzeniem
         // o obu kartach, więc krawędź biegnie i od członka do frakcji, i od frakcji do członka.
         // Symetria obejmuje wyłącznie stosunek przynależności (członek ↔ organizacja) — sceny,
-        // epizody i wątki wymieniają frakcje nawigacyjnie („gdzie to się dzieje”) i zostają
+        // rozdziały i wątki wymieniają frakcje nawigacyjnie („gdzie to się dzieje”) i zostają
         // skierowane, bo inaczej każda zmiana Skrzydła wciągałaby na listę sto scen.
         if (czyCzlonkostwo(s.typ, stronyWGSluga.get(cel)?.typ)) deklaruje.get(cel).add(s.slug);
       }
@@ -175,7 +175,7 @@ export function kwerendaPowiazan(strony, zmienione = [], { glebokosc = GLEBOKOSC
     if (wpis.dystans >= glebokosc) continue;
     // Roszczenia (kto ma hipotezę o tym węźle) wchodzą zawsze — to właśnie one rotują, gdy
     // węzeł się zmienia. Deklaracje (pola-relacji) rozszerzają zasięg tylko z kart merytorycznych:
-    // wyzwiska (rozdział, epizod, wątek) wymagają sprawdzenia same, ale nie prowadzą dalej (ADR 0033).
+    // wyzwiska (rozdział, wątek) wymagają sprawdzenia same, ale nie prowadzą dalej (ADR 0033).
     const sasiadowie = new Set(roszczenia.get(slug) ?? []);
     if (!WYZWISKA_POWIAZAN.has(wpis.typ)) for (const s of deklaruje.get(slug) ?? []) sasiadowie.add(s);
     for (const sasiad of [...sasiadowie].sort()) {
