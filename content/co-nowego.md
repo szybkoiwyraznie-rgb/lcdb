@@ -1,3 +1,7 @@
+## 2026-12-30 — Ryōshū i Meursault na zielonej łasze
+
+Ryōshū uważa, że zielona łacha ma swój urok, a Meursault wyrysowuje boisko na grząskim piasku, zanim gra zamieni się w pękniętą piłkę na granicy Gniazda ([[ryoshu|Ryōshū]]; [[meursault|Meursault]]; [[siatkowka-plazowa|Siatkówka… plażowa?]]).
+
 ## 2026-12-30 — Ludzie ze Stoczni Trzonowiec
 
 [[olga|Olga]], [[mika|Mika]] i [[rain|Rain]] dostają własną kartę miejsca [[stocznia-trzonowiec|Stocznia Trzonowiec]] i pełniejsze portrety: wątek powrotu z [[biblioteka|Biblioteki]], wycena autobusu, siedem razy tyle złomu i nazwa wspólna z [[biuro-trzonowiec|Biurem Trzonowiec]]. Streszczenie [[lacha-zlomu|Łachy złomu]] domyka cały epizod ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).

@@ -195,6 +195,10 @@ Meursault prostuje, że krab z kontenerem należy do tego samego gatunku, nie je
 Meursault zna przepisy gry i wymiary boiska, więc wyrysowuje je na grząskiej łasze przed meczem.
 }}
 
+{{opracowanie
+Na grząskiej łasze, gdy [[ishmael|Ishmael]] narzeka na brak kompasu do przeprawy przez [[wielkie-jezioro|Wielkie Jezioro]], Meursault odpowiada tylko „Hm.”. Chwilę później, po wymianie zdań Ishmael z resztą, [[heathcliff|Heathcliff]] kopie piłkę, która pęka na polu plazmowym ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+}}
+
 
 ## Relacje
 

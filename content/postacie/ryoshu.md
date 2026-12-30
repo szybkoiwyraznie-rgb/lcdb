@@ -217,6 +217,10 @@ W górach złomu Ryōshū mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłuma
 Dante zwraca [[ryoshu|Ryōshū]] uwagę, że nie odbija się piłki grzbietem miecza.
 }}
 
+{{opracowanie
+Gdy [[don-quixote|Don Quixote]] pyta, czy w takim miejscu mają zażywać wakacji, Ryōshū krótko stwierdza, że ta łacha ma swój urok. W trakcie gry [[dante|Dante]] zwraca jej uwagę, że nie odbija się piłki grzbietem miecza; sama odpowiada tylko milczeniem ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+}}
+
 
 ## Relacje
 
