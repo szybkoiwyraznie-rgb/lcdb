@@ -67,3 +67,7 @@ Sinclair po raz pierwszy przeszedł przez filię bez spotkania z [[anomalie|Anom
 {{opracowanie
 [[sprytny-zloczynca|Po powrocie do laboratorium]] Faust podaje konkretny przykład tego, co badacze mogli zrobić z jajami. Mogli wydobyć z nich E.G.O.
 }}
+
+{{model pewnosc=55 pytanie="Czy Sojusz Wyzwolenia Techniki potrafi wpakować Anomalię z powrotem do jaja?"
+[[hong-lu|Hong Lu]] widział Anomalie w jajach. [[heathcliff|Heathcliff]] pyta, jak Sojusz umie „zapakować Anomalie z powrotem do jaj, nawet nie kiwnąwszy palcem". [[faust|Faust]] spodziewa się, że jeśli mają tę technikę, to mają też technikę sięgającą dalej. Czy to obserwacja Hong Lu, czy Sojusz faktycznie tyle potrafi?
+}}

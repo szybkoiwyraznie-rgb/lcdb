@@ -51,3 +51,7 @@ Rodion opowiada własne wspomnienie i odtwarza sposób, w jaki sama wypowiedzia�
 {{opracowanie
 Wśród tego gwaru tylko [[sinclair|Sinclair]] i Dante rozmawiają szeptem. Sinclair tłumaczy skrót Ryōshū, choć tym razem Kierownik sam doskonale zrozumiał jej niezadowolenie. Jak bardzo przeszkadza jej hałas, [[wiek-czlowieka|powie już w filii]].
 }}
+
+{{model pewnosc=55 pytanie="Czy tylko Sinclair i Dante słyszą się nawzajem w gwarze?"
+W hałasie Rodiona, Niko i Heathcliffa tylko [[sinclair|Sinclair]] i Dante rozmawiają szeptem. Sinclair tłumaczy skrót Ryōshū, choć Kierownik już zrozumiała jej niezadowolenie bez tłumaczenia. Czy to zależy od momentu, czy Sinclair i Dante mają jakiś sposób, by słyszeć się nawzajem, gdy wokół gwar?
+}}
