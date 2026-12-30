@@ -273,6 +273,13 @@ Vergilius ujawnia umowę z warsztatem: zawczasu znaleziono odpowiedni warsztat i
 Vergilius tytułuje Olgę Fikserką 5. stopnia i notuje powroty z Biblioteki bez określonej kolejności. Zadanie przy przeróbce nazywa prostszym i łatwiejszym niż zdobycie Złotej Gałęzi.
 }}
 
+{{opracowanie
+Gdy spór przy Oldze się przeciąga, Vergilius najpierw przeprasza ją: „Przepraszam, pani Olgo. Już będzie spokój.”, a potem ucina rozmowę: „Ach, wystarczy już.” ([[ludzie-ze-stoczni|Ludzie ze stoczni]]). Na postoju zleca załodze zebranie części do przeróbki, sam zostaje, by porozmawiać z podwykonawcami, i odsyła wszystkich: „Wszyscy nad morze.” ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+}}
+
+{{opracowanie
+[[vergilius|Vergilius]] rozmawia z [[heathcliff|Heathcliffem]] i [[ishmael|Ishmael]]. O pierwszym mówi, że pouczenie przyniosło efekt, o drugiej, że nie udało się jej załatwić i że nie ma powodu, by to załatwiać. Dantemu wyjaśnia, że niańczenie dzieci nie należy do jego obowiązków, a sam przeprowadził obie rozmowy jako drobny gest uznania za wyniki pracy ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

@@ -61,7 +61,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwalić wszystko i po sprawie!”. Nie ma cierpliwości do narad ani do tych, którzy się wywyższają — ma na nich „uczulenie”. „Rozwalanie i demolka” były, jak mówi, jego specjalnością, a stalowa pałka jest pierwszą odpowiedzią na każdą zniewagę. Akta ujmują to krótko: „od logicznego myślenia woli działanie” i nie ukrywa uczuć.
+Grzesznik, który najpierw krzyczy, a potem bije: „Co tak szepczecie?! Rozwalić wszystko i po sprawie!”. Nie ma cierpliwości do narad ani do tych, którzy się wywyższają — ma na nich „uczulenie”. „Rozwalanie i demolka” były, jak mówi, jego specjalnością, a stalowa pałka jest pierwszą odpowiedzią na każdą zniewagę. Akta ujmują to krótko: „od logicznego myślenia woli działanie” i nie ukrywa uczuć. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie
@@ -229,7 +229,7 @@ W rozmowie dołączonej do wspólnego dziennika [[pracy-naprzod-inkwizytor-n-cor
 ### Intervallo I
 
 {{opracowanie
-Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z Syndykatu chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
+Dwa razy sprzeciwia się przyjmowaniu cudzych zleceń. Za drugim razem [[samjo|Samjo]] przerywa mu obietnicą darmowych posiłków. Heathcliff wspomina, jak z chłopakami z [[syndykaty|Syndykatu]] chodzili do HamHamPangPang, kiedy akurat było ich na to stać. ([[dozywotni-karnet|Dożywotni karnet]]).
 }}
 
 {{opracowanie
@@ -326,7 +326,13 @@ Gdy krab z kontenerem runie na załogę, ktoś jeszcze nieznany każe rozwalić 
 Heathcliff nie wytrzymuje mamrotania Ishmael i kopie piłkę z taką siłą, jakby chciał ją rozsadzić; źle wycelowana leci aż na granicę piaszczystej plaży Gniazda.
 }}
 
+{{opracowanie
+Heathcliff wtrąca się do rozmowy Dantego z Ishmael i wypomina Grzesznikom, że wszyscy brną naprzód, zdychając po drodze. Gdy Ishmael wypomina mu zachowanie, Heathcliff uderza ją w policzek; ona kopie go w nogę, a on upada. Ostatecznie mówi, że zabić może, bo i tak wróci.
+}}
 
+{{opracowanie
+Po rozmowie z [[vergilius|Vergiliusem]], o której nie chce opowiadać, deklaruje, że nie będzie już robić zadymy. Yi Sang pyta go, czy wszystko w porządku, a on mówi, że „już jest w porządku” ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

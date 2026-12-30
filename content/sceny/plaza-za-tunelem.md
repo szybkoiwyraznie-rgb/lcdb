@@ -4,7 +4,7 @@ slug: plaza-za-tunelem
 tytul: "Morze!"
 epizod: lacha-zlomu
 numer_sceny: "1"
-kolejnosc: 183
+kolejnosc: 185
 streszczenie: "Po dwóch tygodniach jazdy przez korki Gniazda autobus wyjeżdża za tunelem nad plażę Wielkiego Jeziora; Vergilius wyjawia cel ostateczny w U Corp., a Ishmael milknie posępnie"
 zapis: rozgrywka/zapisy/2026-12-28-348-intervallo-ii-m-o-r-z-e-etapy-1-2.md
 postacie: [dante, faust, vergilius, charon, rodion, don-quixote, sinclair, meursault, ishmael, gregor, hong-lu, yi-sang, heathcliff]

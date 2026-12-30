@@ -4,7 +4,7 @@ slug: siatkowka-plazowa
 tytul: "Siatkówka… plażowa?"
 epizod: lacha-zlomu
 numer_sceny: "7"
-kolejnosc: 188
+kolejnosc: 190
 streszczenie: "Dante urządza siatkówkę plażową, by zbliżyć Ishmael do reszty; piłka pęka na niewidzialnym polu plazmowym granicy Gniazda"
 zapis: rozgrywka/zapisy/2026-12-30-361-intervallo-ii-m-o-r-z-e-etap-7.md
 postacie: [don-quixote, sinclair, gregor, yi-sang, ishmael, heathcliff, dante, outis, meursault, rodion, hong-lu, ryoshu, faust]

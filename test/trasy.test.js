@@ -277,11 +277,11 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   assert.deepEqual(slugi('przypisanie=Season 3: Bon Voyage').sort(),
     ['mlodszy-brat-srodkowego-palca-meursault', 'zastepca-kierownika-lccb-ryoshu', 'pierwszy-oficer-pequoda-yi-sang'].sort(), 'Season 3: Bon Voyage — trzy Tożsamości');
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Specjalne Wydarzenie Listy Obecności]'),
-    ['fikser-biura-trzonowiec-yi-sang']);
+    ['fikser-biura-trzonowiec-yi-sang', 'fikser-biura-trzonowiec-outis']);
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [M.O.R.Z.E.]'), ['fikser-stoczni-trzonowiec-sinclair']);
   // Odsyłacze sprzed spolszczenia prowadzą do tych samych grup.
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [Special Attendance Check Event]'),
-    ['fikser-biura-trzonowiec-yi-sang']);
+    ['fikser-biura-trzonowiec-yi-sang', 'fikser-biura-trzonowiec-outis']);
   assert.deepEqual(slugi('przypisanie=Season 2: Reminiscence [S.E.A]'), ['fikser-stoczni-trzonowiec-sinclair']);
   assert.deepEqual(slugi('frakcje=warsztat-rozany-klucz&przypisanie=Season 2: Reminiscence').sort(),
     ['fikser-warsztatu-rozany-klucz-gregor', 'fikser-warsztatu-rozany-klucz-meursault', 'szef-warsztatu-rozany-klucz-rodion']);
@@ -472,7 +472,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 40, 'dwanaście podstawowych i dwadzieścia osiem wyłącznych E.G.O');
+  assert.equal(ega.length, 41, 'dwanaście podstawowych i dwadzieścia dziewięć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));

@@ -4,7 +4,7 @@ slug: wymazanie-pamieci
 tytul: Wymazanie pamięci
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 180
+kolejnosc: 182
 streszczenie: "Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci; tylko Dante pamięta mimo wymazania i milczy"
 zapis: rozgrywka/zapisy/2026-12-27-344-canto-iv-niezmienny-etap-4-54-docieranie.md
 postacie: [dante, ishmael, faust, ryoshu, vergilius, yi-sang]

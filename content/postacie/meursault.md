@@ -17,7 +17,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Przy pierwszym spotkaniu mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia.
+Grzesznik o nienagannych, a zarazem dziwnie pustych manierach: „Meursault. Proszę tak się do mnie zwracać”. Przy pierwszym spotkaniu mówi tylko tyle, ile trzeba, i bez żadnych emocji — na wyrazy wzruszenia odpowiada jednym słowem: „Tak”. Dante ma wrażenie, jakby „brakowało mu klepki, a może i dwóch”, choć nie umie powiedzieć, w czym rzecz. Gdy jednak Meursault się odzywa, okazuje się, że rozumie plan [[vergilius|Vergiliusa]] bez tłumaczenia. Należy do [[limbus-company|Limbus Company]]; jedzie autobusem [[mephistopheles|Mephistopheles]].
 }}
 
 ## Akta Grzesznika
@@ -195,6 +195,13 @@ Meursault prostuje, że krab z kontenerem należy do tego samego gatunku, nie je
 Meursault zna przepisy gry i wymiary boiska, więc wyrysowuje je na grząskiej łasze przed meczem.
 }}
 
+{{opracowanie
+Na grząskiej łasze, gdy [[ishmael|Ishmael]] narzeka na brak kompasu do przeprawy przez [[wielkie-jezioro|Wielkie Jezioro]], Meursault odpowiada tylko „Hm.”. Chwilę później, po wymianie zdań Ishmael z resztą, [[heathcliff|Heathcliff]] kopie piłkę, która pęka na polu plazmowym ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+}}
+
+{{opracowanie
+[[meursault|Meursault]] koryguje Ryōshū: w tym przypadku właściwe jest „U.N.”. Zaznacza, że jego sugestia nie miała na celu zadania większego cierpienia, lecz wskazanie właściwego sposobu przyrządzania ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

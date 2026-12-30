@@ -40,7 +40,7 @@ utworzono: 2026-12-08
 ## Opis
 
 {{opracowanie
-[[skrzydla|Skrzydło]] z Gniazdem w [[dystrykt-18|Dystrykcie 18]]. Według [[dante|Dantego]] R Corp. oferuje usługi wojskowe przypominające najemnictwo. [[outis|Outis]] zwraca uwagę na doświadczenie i nastawienie żołnierzy. [[gregor|Gregor]] wie, jak niezwykłe jest już samo to, że nie wpadają w panikę.
+[[skrzydla|Skrzydło]] z Gniazdem w [[dystrykt-18|Dystrykcie 18]]. Zlecenia od R Corp. trafiają też do [[fikserzy|Fikserów]], np. zlecenie „od Skrzydła” w [[fikser-biura-trzonowiec-outis|historii Biura Trzonowiec]]. Według [[dante|Dantego]] R Corp. oferuje usługi wojskowe przypominające najemnictwo. [[outis|Outis]] zwraca uwagę na doświadczenie i nastawienie żołnierzy. [[gregor|Gregor]] wie, jak niezwykłe jest już samo to, że nie wpadają w panikę.
 }}
 
 {{opracowanie
@@ -110,3 +110,10 @@ U Reniferów siła umysłu zamienia się w fizyczne uderzenie. Dante opisuje sku
 {{opracowanie
 Dla Dantego różnica tkwi w tym, co trafia do klienta. Zamiast kolejnego udogodnienia R Corp. oferuje usługi ludzi, którzy potrafią zachować zimną krew na froncie.
 }}
+
+## Zlecenie imienne dla Outis
+
+{{opracowanie
+Zlecenie imienne od R Corp. trafia do biura [[outis|Outis]] jako sprawa o ogromnej skali. Ktoś z jej przyjaciół rzuca temat, a Outis łapie się na to, choć czuje ciężar takiej sprawy ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]).
+}}
+

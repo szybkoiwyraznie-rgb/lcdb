@@ -1,3 +1,23 @@
+## 2026-12-30 — Fikser Biura Trzonowiec i Ślepa Obsesja
+
+[[outis|Outis]] dostaje tożsamość Fiksera Biura Trzonowiec: małe biuro, które z zleceń otwartych przechodzi do spraw prywatnych i w końcu do zlecenia imiennego od [[r-corp|R Corp.]] ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]). [[ryoshu|Ryōshū]] zyskuje E.G.O [[slepa-obsesja-ryoshu|Ślepa Obsesja]], a w zestawieniu etapu 9 pojawia się [[smieciokrab-z-dzialobagnetem|śmieciokrab z działobagnetem]] jako wsparcie.
+
+## 2026-12-30 — Rozpad w Stoczni Trzonowiec
+
+Po przegranej siatkówce plażowej [[dante|Dante]] zatrzymuje [[ishmael|Ishmael]] i pyta, czemu nie wierzy w wyprawę. Rozmowa kończy się bójką z [[heathcliff|Heathcliffem]]; Dante każe obojgu trzymać się osobno ([[rozpad-w-stoczni|Rozpad w Stoczni]]). Potem [[rain|Rain]] ogłasza wycenę złomu, a Grzesznicy zbierają go przez kilka dni. Napięcie nie słabnie: [[vergilius|Vergilius]] przeprowadza rozmowy z „trudnymi przypadkami”, Heathcliff godzi się z nim, a Ishmael wymyka się nocą po zaułkach [[dystrykt-21|Dystryktu 21]] ([[niezreczne-chwile|Niezręczne chwile]]).
+
+## 2026-12-30 — Vergilius na postoju
+
+Na postoju przed przeróbką autobusu [[vergilius|Vergilius]] przeprasza [[olga|Olgę]] za zamieszanie, zleca załodze zebranie części i wysyła wszystkich nad morze, a sam zostaje, by porozmawiać z podwykonawcami ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+
+## 2026-12-30 — Ryōshū i Meursault na zielonej łasze
+
+Ryōshū uważa, że zielona łacha ma swój urok, a Meursault wyrysowuje boisko na grząskim piasku, zanim gra zamieni się w pękniętą piłkę na granicy Gniazda ([[ryoshu|Ryōshū]]; [[meursault|Meursault]]; [[siatkowka-plazowa|Siatkówka… plażowa?]]).
+
+## 2026-12-30 — Ludzie ze Stoczni Trzonowiec
+
+[[olga|Olga]], [[mika|Mika]] i [[rain|Rain]] dostają własną kartę miejsca [[stocznia-trzonowiec|Stocznia Trzonowiec]] i pełniejsze portrety: wątek powrotu z [[biblioteka|Biblioteki]], wycena autobusu, siedem razy tyle złomu i nazwa wspólna z [[biuro-trzonowiec|Biurem Trzonowiec]]. Streszczenie [[lacha-zlomu|Łachy złomu]] domyka cały epizod ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+
 ## 2026-12-30 — Siatkówka plażowa i pole plazmowe
 
 [[dante|Dante]] urządza siatkówkę plażową, by zbliżyć [[ishmael|Ishmael]] do reszty, a [[don-quixote|Don Quixote]] znajduje piłkę wśród wyrzuconego przez wodę złomu. Gra kończy się, gdy piłka kopnięta przez [[heathcliff|Heathcliffa]] pęka na niewidzialnym polu plazmowym granicy Gniazda — zabezpieczeniu oddzielającym Gniazdo od Zaułków ([[siatkowka-plazowa|Siatkówka… plażowa?]]).

@@ -4,7 +4,7 @@ slug: coraz-gwarniejsze-kolo-dziewieciu
 tytul: Coraz gwarniejsze Koło Dziewięciu
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 172
+kolejnosc: 174
 streszczenie: "Koło przestało być dziewięciorgiem, a gwar rośnie dwakroć szybciej niż ruch. Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia i puszcza go mimo uszu."
 zapis: rozgrywka/zapisy/2026-12-21-317-canto-iv-niezmienny-etap-4-54-coraz-gwarniejsze-kolo-dziewieciu.md
 postacie: [dongbaek, don-quixote, dante, dongrang, yi-sang, faust, gregor, rodion]

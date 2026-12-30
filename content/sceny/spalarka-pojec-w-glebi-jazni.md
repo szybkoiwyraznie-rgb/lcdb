@@ -4,7 +4,7 @@ slug: spalarka-pojec-w-glebi-jazni
 tytul: Spalarka pojęć
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 173
+kolejnosc: 175
 streszczenie: "Pismo T Corp. wymusza zezwolenia na zgromadzenia Koła; Outis proponuje zniszczyć Szybę własnymi rękami. Dongrang spoza sztuki pokazuje Yi Sangowi nanoroboty K Corp. regenerujące ciało"
 zapis: rozgrywka/zapisy/2026-12-21-321-canto-iv-niezmienny-etap-4-54-spalarka-pojec.md
 postacie: [ishmael, outis, dongrang, dongbaek, yi-sang]

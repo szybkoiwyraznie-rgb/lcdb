@@ -4,7 +4,7 @@ slug: zielona-lacha
 tytul: Łacha złomu
 epizod: lacha-zlomu
 numer_sceny: "2"
-kolejnosc: 184
+kolejnosc: 186
 streszczenie: "Zamiast plaży Grzesznicy trafiają na zieloną łachę złomu w Zaułkach Dystryktu 21; Faust wyjaśnia różnicę Gniazda i Zaułków, a poruszające się radio zwiastuje potwora"
 zapis: rozgrywka/zapisy/2026-12-28-348-intervallo-ii-m-o-r-z-e-etapy-1-2.md
 postacie: [don-quixote, gregor, ryoshu, rodion, sinclair, faust, dante, ishmael, hong-lu, outis, heathcliff]

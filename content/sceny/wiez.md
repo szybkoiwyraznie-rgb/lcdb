@@ -4,7 +4,7 @@ slug: wiez
 tytul: Więź
 epizod: klient-i-galaz
 numer_sceny: "4-51"
-kolejnosc: 168
+kolejnosc: 169
 streszczenie: "W przebudowującej się przestrzeni ożywieni członkowie Sojuszu atakują Grzeszników. Sinclair nazywa wspólną Głębię Jaźni więzią z Dantem i pyta, co stanie się, gdy dotrze do niej Dongrang."
 zapis: rozgrywka/zapisy/2026-12-21-300-canto-iv-niezmienny-etap-4-51.md
 postacie: [dante, faust, sinclair, heathcliff, don-quixote]

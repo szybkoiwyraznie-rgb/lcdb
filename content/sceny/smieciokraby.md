@@ -4,7 +4,7 @@ slug: smieciokraby
 tytul: "Śmieciokraby?"
 epizod: lacha-zlomu
 numer_sceny: "3"
-kolejnosc: 185
+kolejnosc: 187
 streszczenie: "Ishmael wykłada, czym są śmieciokraby obwieszone gratami; przy warsztacie zjawiają się Mika i Rain, a Vergilius ujawnia umowę na przeróbkę autobusu w statek"
 zapis: rozgrywka/zapisy/2026-12-29-353-intervallo-ii-m-o-r-z-e-etap-3.md
 postacie: [dante, gregor, heathcliff, ishmael, ryoshu, sinclair, outis, faust, vergilius, rodion]

@@ -24,7 +24,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznica, która na co dzień „tylko pali i milczy”, a gdy się odzywa, to skrótami i grą słów: „Ryoszczerze miło”, „K.S.U.W.”, „…Ha.”. Spory rozwiązuje najkrótszą drogą — skręcając kark. Przemoc sprawia jej wyraźną przyjemność: po wskrzeszeniu pyta zabitego, czy „serce zabiło mocniej”, a przeżuwanie ludzi przez autobus ogląda „z wyraźnym zadowoleniem”.
+Grzesznica, która na co dzień „tylko pali i milczy”, a gdy się odzywa, to skrótami i grą słów: „Ryoszczerze miło”, „K.S.U.W.”, „…Ha.”. Spory rozwiązuje najkrótszą drogą — skręcając kark. Przemoc sprawia jej wyraźną przyjemność: po wskrzeszeniu pyta zabitego, czy „serce zabiło mocniej”, a przeżuwanie ludzi przez autobus ogląda „z wyraźnym zadowoleniem”. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie
@@ -217,6 +217,13 @@ W górach złomu Ryōshū mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłuma
 Dante zwraca [[ryoshu|Ryōshū]] uwagę, że nie odbija się piłki grzbietem miecza.
 }}
 
+{{opracowanie
+Gdy [[don-quixote|Don Quixote]] pyta, czy w takim miejscu mają zażywać wakacji, Ryōshū krótko stwierdza, że ta łacha ma swój urok. W trakcie gry [[dante|Dante]] zwraca jej uwagę, że nie odbija się piłki grzbietem miecza; sama odpowiada tylko milczeniem ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+}}
+
+{{opracowanie
+[[ryoshu|Ryōshū]] z [[meursault|Meursaultem]] prowadzi badania, jak przyrządzić śmieciokraby, by dało się je jeść. Spór o skrót „U.K.” kończy się wskazaniem, że w tym przypadku właściwe jest „U.N.”. Ryōshū uważa to za kierunek w poszukiwaniu nowej sztuki; jego karta E.G.O nosi nazwę [[slepa-obsesja-ryoshu|Ślepa Obsesja]] ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

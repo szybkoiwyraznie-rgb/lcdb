@@ -62,3 +62,10 @@ Nazwa wydziału jest przy tym żartem samym w sobie: trzonowiec to ząb, a stocz
 {{model pewnosc=55 pytanie="Czy źródła fabularne potwierdzają, że Biuro i Stocznia należą do jednej organizacji?"
 Nazwa i podobieństwo nazw nie wystarczają. Biuro kontraktów i stocznia wypadają w osobnych historiach, a opowieść nie pokazuje żadnej więzi między nimi. Nie wiadomo też, czy Biuro i Stocznia wiedzą o sobie nawzajem — [[sinclair|Sinclair]] mówi o „ludziach z innych stoczni w okolicy”, ale o żadnym biurze nie wspomina ([[fikserzy|Fikserzy]]; [[stowarzyszenia-i-biura|Stowarzyszenia i biura]]).
 }}
+
+## Outis i zlecenie imienne
+
+{{opracowanie
+[[outis|Outis]] jako Fikser tego biura prowadzi biuro, które z czasem dostaje zlecenia prywatne, a potem sprawę o ogromnej skali od [[r-corp|R Corp.]]. Szczegóły opisuje tożsamość [[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]].
+}}
+

@@ -66,7 +66,7 @@ interpretacje:
       Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
   - data: "2026-12-29 23:59"
     fragment: "Podróż"
-    zmiana: "Przy przeróbce sama wykładanie kamertonu rezonansowego brzmi jak znajomość; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
+    zmiana: "Przy przeróbce wykładanie o kamertonie rezonansowym brzmi jak znajomość; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
     pewnosc_poprzedniego: 65
     pewnosc: 80
     poprzednio: |
@@ -91,7 +91,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sceptyczna od pierwszego zdania („I to naprawdę wszystko?”), ostra wobec głupoty („Czemu wokół mnie same tępaki?”) i wobec przemocy, którą uważa za bezsensowną. Dołączyła do firmy sama, skuszona obietnicą („mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu”) — i jako pierwsza głośno pyta, czy przy podpisywaniu kontraktu jej nie okłamano.
+Grzesznica, która mówi o sobie w rodzaju żeńskim i nie owija w bawełnę. Sceptyczna od pierwszego zdania („I to naprawdę wszystko?”), ostra wobec głupoty („Czemu wokół mnie same tępaki?”) i wobec przemocy, którą uważa za bezsensowną. Dołączyła do firmy sama, skuszona obietnicą („mówiono mi, że będę mogła iść naprzód, zamiast tkwić w miejscu”) — i jako pierwsza głośno pyta, czy przy podpisywaniu kontraktu jej nie okłamano. Należy do [[limbus-company|Limbus Company]].
 }}
 
 {{opracowanie
@@ -388,7 +388,13 @@ Ishmael przyznaje, że jadła zupę z śmieciokrabów nieraz, choć trzeba było
 Ishmael mamrocze przez całą grę o wielorybach, braku kompasu do przeprawy przez Wielkie Jezioro i tym, że ten drań na pewno jakoś przeżył. Dante liczy, że sport ją choć na chwilę zajmie czymś innym.
 }}
 
+{{opracowanie
+Ishmael odpowiada Dantemu, że na [[wielkie-jezioro|Wielkim Jeziorze]] potrzeba czegoś więcej niż pół roku przygotowań, a nawet zmiana celu wyprawy wymaga doświadczenia. W kłótni z [[heathcliff|Heathcliffem]] wytyka mu brak zrozumienia dla tego, co dzieje się na jeziorze, po czym rzuca się na niego. Buzdygan opada z jej dłoni, gdy Heathcliff mówi, że i tak wróci.
+}}
 
+{{opracowanie
+Po rozmowie z Dantem i [[vergilius|Vergiliuszem]] Ishmael zostaje sama i wymyka się nocami po zaułkach [[dystrykt-21|Dystryktu 21]]. Na wołanie nie reaguje, jakby była czymś pochłonięta ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

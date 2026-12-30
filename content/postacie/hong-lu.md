@@ -24,7 +24,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje: „Choć nie w moim guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a o jego pytaniach piszą: „Nie kryje się w tym jednak drwina, a jedynie szczera ciekawość”.
+Grzesznik o pogodnym, beztroskim sposobie bycia („Dogadamy się, prawda?”), który mówi, co myśli, bez złej woli i bez wyczucia. Zegarową głowę Dantego bierze za „jakiś modny ostatnio model” i dodaje: „Choć nie w moim guście”. Akta tłumaczą, skąd ta swoboda: do chwili, gdy trafił do firmy, „nie zaznał niedostatku”, a o jego pytaniach piszą: „Nie kryje się w tym jednak drwina, a jedynie szczera ciekawość”. Należy do [[limbus-company|Limbus Company]]; jedzie autobusem [[mephistopheles|Mephistopheles]].
 }}
 
 ## Akta Grzesznika
@@ -86,7 +86,7 @@ W gablocie rozpoznaje rzadką broszkę projektu Guppchy („Zrobili ich ledwie d
 }}
 
 {{opracowanie
-W Zaułkach pociesza zniecierpliwionego [[heathcliff|Heathcliffa]] po swojemu: „Dopóki jest z nami Kierownik, nie umrzemy ze zmęczenia…” — czym doprowadza go do pasji ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
+W [[zaulki|Zaułkach]] pociesza zniecierpliwionego [[heathcliff|Heathcliffa]] po swojemu: „Dopóki jest z nami Kierownik, nie umrzemy ze zmęczenia…” — czym doprowadza go do pasji ([[przebrania-za-tingtangowcow|Przebrania za tingtangowców]]).
 }}
 
 {{opracowanie
@@ -189,7 +189,7 @@ W inscenizacji Głębi Jaźni gra brata Young-jiego: w [[dociekanie|Dociekaniu]]
 ### Intervallo II
 
 {{opracowanie
-Hong Lu chętnie odpocząłby nad Wielkim Jeziorem — miłe doświadczenie, jak mówi. Na łasze zauważa granicę wód: prywatna plaża obok ma zupełnie inny kolor wody niż zielone błoto Zaułków ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+Hong Lu chętnie odpocząłby nad Wielkim Jeziorem — miłe doświadczenie, jak mówi. Na łasze zauważa granicę wód: prywatna plaża obok ma zupełnie inny kolor wody niż zielone błoto [[zaulki|Zaułków]] ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
 
 {{opracowanie
@@ -200,6 +200,9 @@ Hong Lu zauważa, że jego babcia kolekcjonowała zmutowane zwierzęta, lecz tak
 Hong Lu reaguje „Hopsa!” w środku chaotycznej gry na łasze.
 }}
 
+{{opracowanie
+[[hong-lu|Hong Lu]] komentuje płonące śmieciokraby, zwracając się do [[gregor|Gregora]]: „Ojej~ Gregor, urządzasz nam pokaz ognia?” ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

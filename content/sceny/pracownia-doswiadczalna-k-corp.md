@@ -4,7 +4,7 @@ slug: pracownia-doswiadczalna-k-corp
 tytul: Pracownia doświadczalna w K Corp.
 epizod: klient-i-galaz
 numer_sceny: "4-54"
-kolejnosc: 175
+kolejnosc: 177
 streszczenie: "W odprysku sceny łez Stephanette odchodzi, a zarząd K Corp. walczy o fotel prezesa. Dongrang patrzy na łzy jak na gwiazdy w rodzinnych stronach"
 zapis: rozgrywka/zapisy/2026-12-21-329-canto-iv-niezmienny-etap-4-54-pracownia-doswiadczalna-k-corp.md
 postacie: [don-quixote, faust, dongrang, rodion]

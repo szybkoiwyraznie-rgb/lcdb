@@ -4,7 +4,7 @@ slug: ludzie-ze-stoczni
 tytul: "Ludzie ze stoczni"
 epizod: lacha-zlomu
 numer_sceny: "4"
-kolejnosc: 186
+kolejnosc: 188
 streszczenie: "W Stoczni Trzonowiec Mika ogłasza, że Mephistopheles pójdzie do rozbiórki prócz silnika; Olga wraca z Biblioteki i zbiera śmieciokraby na złom"
 zapis: rozgrywka/zapisy/2026-12-29-357-intervallo-ii-m-o-r-z-e-etapy-4-6.md
 postacie: [mika, rain, outis, faust, sinclair, meursault, dante, heathcliff, olga, vergilius, don-quixote, rodion, ishmael, hong-lu, gregor]
@@ -73,6 +73,11 @@ Człapiąc płetwami po ponurej łasze, z czymś na kształt wielkiego harpuna n
 **???:** No dobra, to wy jesteście… tą ekipą z autobusu, o której mówił tamten?
 Po jakimś czasie…
 
+:::
+
+### Wycena autobusu
+
+:::zapis
 #### Wnętrze Stoczni Trzonowiec
 
 **Faust:** Pozwolą państwo, że przedstawię wszystkich jak należy, tym razem z panią Olgą.

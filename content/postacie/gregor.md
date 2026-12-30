@@ -155,7 +155,7 @@ Przygląda się trójce nad mapą „z gorzką miną”. Gdy Dante mówi, że Yu
 }}
 
 {{opracowanie
-W Zaułkach na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tężeje”, ale jego mina, jak zauważa Dante, „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Na pytanie [[rodion|Rodion]], czy ich zna, odpowiada wymijająco. Na zdziwienie [[heathcliff|Heathcliffa]], że ktoś „specjalnie przyprawia” sobie robaczy łeb, odpowiada żartem: „Jeszcze złapiesz ode mnie robaczycę, co?”. [[faust|Faust]] mówi, że w [[g-corp|dawnym G Corp.]] większość pracowników przechodziła „tak jak pan Gregor, augmentację biomimetyczną”. Gregor się uśmiecha, ale jego „stężałe przed chwilą spojrzenie ani myślało złagodnieć”.
+W [[zaulki|Zaułkach]] na widok ludzi z owadzimi głowami jego twarz „w jednej chwili tężeje”, ale jego mina, jak zauważa Dante, „wyraźnie różniła się od obrzydzenia, jakie czuła Rodion”. Na pytanie [[rodion|Rodion]], czy ich zna, odpowiada wymijająco. Na zdziwienie [[heathcliff|Heathcliffa]], że ktoś „specjalnie przyprawia” sobie robaczy łeb, odpowiada żartem: „Jeszcze złapiesz ode mnie robaczycę, co?”. [[faust|Faust]] mówi, że w [[g-corp|dawnym G Corp.]] większość pracowników przechodziła „tak jak pan Gregor, augmentację biomimetyczną”. Gregor się uśmiecha, ale jego „stężałe przed chwilą spojrzenie ani myślało złagodnieć”.
 }}
 
 {{opracowanie
@@ -238,7 +238,7 @@ Przy wrakach aut wypytuje Rodion o bywanie w podobnych miejscach, przekonany, ż
 }}
 
 {{opracowanie
-Komentuje propozycję Yi Sanga wobec szefa gangu jako „trochę dziwną”, po walce jako pierwszy wypowiada do końca „jesteśmy z Limbus Company.” („No, od razu mi lżej.”), a na prośbę Saude o zamknięcie ust Ryōshū ostrzega półgłosem: „…Jak ktoś jest gotów, że go potnie aż do żeber, to proszę bardzo.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
+Komentuje propozycję Yi Sanga wobec szefa gangu jako „trochę dziwną”, po walce jako pierwszy wypowiada do końca „jesteśmy z [[limbus-company|Limbus Company]].” („No, od razu mi lżej.”), a na prośbę Saude o zamknięcie ust Ryōshū ostrzega półgłosem: „…Jak ktoś jest gotów, że go potnie aż do żeber, to proszę bardzo.” ([[koszule-tingtangowcow|Koszule tingtangowców]]).
 }}
 
 {{opracowanie
@@ -269,11 +269,11 @@ Na pytanie o „powitanie z dawnymi towarzyszami broni” odpowiada: „…No, n
 ### Canto III
 
 {{opracowanie
-[[kontrola|Przed odprawą]] próbuje podsunąć Vergiliusowi inny cel podróży. Gdyby chodziło o Zaułki, nie musieliby wjeżdżać do Gniazda. W kolejce razem z Rodion uspokaja [[sinclair|Sinclaira]]. Kiedy Dante pyta, co się dzieje, oboje tylko kręcą głowami.
+[[kontrola|Przed odprawą]] próbuje podsunąć Vergiliusowi inny cel podróży. Gdyby chodziło o [[zaulki|Zaułki]], nie musieliby wjeżdżać do Gniazda. W kolejce razem z Rodion uspokaja [[sinclair|Sinclaira]]. Kiedy Dante pyta, co się dzieje, oboje tylko kręcą głowami.
 }}
 
 {{opracowanie
-Na punkcie kontrolnym odpowiada pierwszy i to jego odpowiedź ustawia całą kolejkę: „Ach, przyjechałem w sprawach służbowych z Limbus Company. Proszę sprawdzić legitymację pracowniczą.” Urzędnikowi to wystarcza — „…Sprawdzone. Następny.” Wcześniej razem z [[dante|Dantem]] opuszcza rękę w tej samej chwili, gdy [[vergilius|Vergilius]] zbywa pytanie o protezy ([[code-purple|Code Purple]]).
+Na punkcie kontrolnym odpowiada pierwszy i to jego odpowiedź ustawia całą kolejkę: „Ach, przyjechałem w sprawach służbowych z [[limbus-company|Limbus Company]]. Proszę sprawdzić legitymację pracowniczą.” Urzędnikowi to wystarcza — „…Sprawdzone. Następny.” Wcześniej razem z [[dante|Dantem]] opuszcza rękę w tej samej chwili, gdy [[vergilius|Vergilius]] zbywa pytanie o protezy ([[code-purple|Code Purple]]).
 }}
 
 {{opracowanie
@@ -384,7 +384,9 @@ Gregor pyta „Ile sztuk?” śmieciokrabów do zebrania złomu, a przy przerób
 Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągnąć do gry, byle nie strzyknęło w krzyżu. Po pęknięciu piłki każe załatwić skorupiaki, które zlatują się huku.
 }}
 
-
+{{opracowanie
+[[gregor|Gregor]] poluje na śmieciokraby razem z [[sinclair|Sinclairem]]: po krótkim „Hop!” rzuca się do ataku. Podczas zbierania złomu łączy polowanie z popisami ognia, które komentuje [[hong-lu|Hong Lu]] ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 
@@ -401,7 +403,7 @@ Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągną�
 }}
 
 {{opracowanie
-**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić. Gdy weterani z Zaułków poznają jego twarz, to Ishmael ucina rozmowę: „Nie pora na wspominki”. Wie coś o czasach dawnego G Corp., ale przy nim to przemilcza.
+**[[ishmael|Ishmael]].** Próbuje zrozumieć jej niechęć, zamiast się z nią kłócić. Gdy weterani z [[zaulki|Zaułków]] poznają jego twarz, to Ishmael ucina rozmowę: „Nie pora na wspominki”. Wie coś o czasach dawnego G Corp., ale przy nim to przemilcza.
 }}
 
 {{opracowanie

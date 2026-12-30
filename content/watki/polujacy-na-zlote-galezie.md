@@ -173,3 +173,20 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 {{opracowanie
 [[wymazanie-pamieci|Po śmierci Dongranga]] wszystkie umowy tracą moc, a jedynym warunkiem otrzymania Złotej Gałęzi było… — zdanie urywa się w zapisie i opowieść nie dokańcza, na jakich warunkach Gałąź miała trafić do załogi. Alfonso przedstawia Dongranga jako samowolnego pracownika i wymazuje Grzesznikom pamięć o Płaczącym Czymś; Dante pamięta mimo wymazania i milczy.
 }}
+
+## Rozpad w Stoczni Trzonowiec
+
+{{opracowanie
+W Intervallo II spór o Złote Gałęzie i tempo wyprawy kończy się bójką. [[faust|Faust]] wyjaśnia, że nie ustalono jeszcze położenia Gałęzi we wszystkich obszarach, a [[ishmael|Ishmael]] twierdzi, że bez doświadczenia wyprawa skończy się klęską ([[rozpad-w-stoczni|Rozpad w Stoczni]]).
+}}
+
+## Gdzie wątek się pojawia
+
+{{opracowanie
+Rozdziały: [[canto-i-nieprzynalezny|Nieprzynależny]], [[canto-ii-niekochajaca|Niekochająca]], [[canto-iv-niezmienny|Niezmienny]], [[canto-iii-unikajacy|Unikający]], [[intervallo-ii-m-o-r-z-e|M.O.R.Z.E.]].
+Epizody: [[etap-filia-d-02|Filia D-02]], [[kasyno|Kasyno]], [[lombard|Lombard]], [[klient-i-galaz|Klient i Gałąź]], [[gniazdo-k-corp|Gniazdo K Corp.]], [[filia-j-03|Filia J-03]], [[lacha-zlomu|Łacha złomu]].
+Frakcje: [[limbus-company|Limbus Company]], [[d-corp|D Corp.]], [[j-corp|J Corp.]], [[nagel-und-hammer|Nagel und Hammer]], [[jurodiwi|Jurodiwi]].
+Postacie: [[gregor|Gregor]], [[dante|Dante]], [[kromer|Kromer]], [[sinclair|Sinclair]], [[effie|Effie]], [[sonya|Sonya]], [[rodion|Rodion]].
+Sceny: [[uraz-kromer|Uraza Kromer]], [[wiek-czlowieka|Wiek człowieka]], [[czerwona-linia|Czerwona linia]], [[numer-seryjny|Numer seryjny]], [[dziura|Dziura]], [[napad|Napad]], [[chce-zyc|Chcę żyć]], [[sala-projekcyjna|Sala projekcyjna]], [[pak|Pąk]], [[zielona-lacha|Łacha złomu]].
+Pojęcia: [[anomalie|Anomalie]].
+}}

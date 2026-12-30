@@ -76,7 +76,7 @@ utworzono: 2026-11-27
 ## Portret
 
 {{opracowanie
-Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante zastanawia się: „Czy ten roztrzęsiony chłopak w ogóle trafił tu z własnej woli?”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje: „To moja pierwsza praca w korporacji…”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne.
+Najmłodszy z Grzeszników — [[rodion|Rodion]] woła na niego „młody”, a Dante zastanawia się: „Czy ten roztrzęsiony chłopak w ogóle trafił tu z własnej woli?”. Mówi nieśmiało, jąka się („Ach! Nazywam się Sinclair…”) i przyznaje: „To moja pierwsza praca w korporacji…”. Jako jedyny staje w obronie Kierownika i jako pierwszy mówi głośno, że to, co dzieje się w autobusie, nie jest normalne. Należy do [[limbus-company|Limbus Company]]; jedzie autobusem [[mephistopheles|Mephistopheles]].
 }}
 
 {{opracowanie
@@ -384,7 +384,9 @@ Sinclair krzyczy „Tam! Na zewnątrz!”, gdy krab z kontenerem runie na załog
 Sinclair wątpi, czy łachę można nazwać plażą. Mówi, że piłka po zagrywce Outis mogła go zabić, gdyby się nie uchylił; Outis nazywa to elementem szkolenia. Przy grze słucha mamrotania Ishmael o wielorybach i kompasie.
 }}
 
-
+{{opracowanie
+[[sinclair|Sinclair]] prosi o spokój w sporze Dantego z Grzesznikami. Na złomowisku wspólnie z [[gregor|Gregorem]] poluje na śmieciokraby: bierze lewą nogę, a Gregor rzuca się do ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

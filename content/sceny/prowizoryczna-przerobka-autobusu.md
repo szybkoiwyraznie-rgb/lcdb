@@ -4,7 +4,7 @@ slug: prowizoryczna-przerobka-autobusu
 tytul: "Prowizoryczna przeróbka autobusu"
 epizod: lacha-zlomu
 numer_sceny: "6"
-kolejnosc: 187
+kolejnosc: 189
 streszczenie: "Po dwóch dniach zbierania złomu Mika każe przynieść pięć razy tyle; Ishmael na wieść o kamertonie rezonansowym żąda zmiany kolejności i najpierw Złotych Gałęzi w innych filiach"
 zapis: rozgrywka/zapisy/2026-12-29-357-intervallo-ii-m-o-r-z-e-etapy-4-6.md
 postacie: [mika, rodion, sinclair, gregor, rain, meursault, don-quixote, faust, ishmael, dante, heathcliff, yi-sang]
