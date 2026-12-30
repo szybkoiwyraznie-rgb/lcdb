@@ -16,7 +16,7 @@ utworzono: 2026-12-30
 ## Opis
 
 {{opracowanie
-[[ego|E.G.O]] [[ryoshu|Ryōshū]], Ślepa Obsesja, to karta typu TETH z cyklu Mętny Nurt Pożerający Sny. Przebudzenie i Erozja noszą tę samą nazwę. Pożeranie Snów dotyczy umiejętności typu Pycha. Kwestie bojowe mówią o falach, w których [[ryoshu|Ryōshū]] może się poruszać sam: „W tych falach poruszać się mogę tylko ja. …Pęknij.” Erozja zaś ostrzega przed bezruchem: „Nie ruszaj się… nadzieję cię na tę migoczącą lampę!”
+[[ryoshu|Ryōshū]] mówi: „W tych falach poruszać się mogę tylko ja. …Pęknij.” Przebudzenie i Erozja noszą nazwę Ślepa Obsesja. W Erozji Ryōshū ostrzega przed bezruchem: „Nie ruszaj się… nadzieję cię na tę migoczącą lampę!” Zdolność Pożeranie Snów wzmacnia ją, gdy cios powodzony pychą trafia cel szczególnie celnie.
 }}
 
 ## Kwestie

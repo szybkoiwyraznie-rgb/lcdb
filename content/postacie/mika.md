@@ -30,7 +30,7 @@ Po dwóch dniach zbierania złomu Mika każe przynieść jeszcze „pięć razy 
 }}
 
 {{opracowanie
-[[mika|Mika]] ustawia przeróbkę autobusu: wszystko do rozbiórki prócz silnika. Gdy gubi się w przewodach, bo linia rozchodzi się aż na trzy, [[outis|Outis]] mówi, że pokaże jej osobiście. Pod koniec Intervallo II pyta, kiedy będzie kolacja, bo od pół godziny wszyscy rozmawiają tylko o śmieciokrabach ([[niezreczne-chwile|Niezręczne chwile]]).
+Gdy [[mika|Mika]] gubi się w przewodach, bo linia rozchodzi się aż na trzy, [[outis|Outis]] mówi, że pokaże jej osobiście. Pod koniec Intervallo II Mika pyta, kiedy będzie kolacja, bo od pół godziny wszyscy rozmawiają tylko o śmieciokrabach ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
 ## Relacje

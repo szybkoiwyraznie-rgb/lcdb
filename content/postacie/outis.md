@@ -277,7 +277,7 @@ Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierow
 }}
 
 {{opracowanie
-Zlecenie imienne od [[r-corp|R Corp.]], rzucone przez jej znajomego, łączy biuro z wyprawą ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+Zlecenie imienne od [[r-corp|R Corp.]] trafia do jej biura, bo ktoś z jej przyjaciół rzucił temat, a Outis połknęła haczyk ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]).
 }}
 
 ## Relacje
