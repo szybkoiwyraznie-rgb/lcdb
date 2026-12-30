@@ -272,7 +272,13 @@ Outis zna się na warsztacie po wojnie i krzyczy „Rozproszyć się na boki!”
 Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierownik. Sinclair mówi, że piłka po jej zagrywce mogła go zabić, gdyby się nie uchylił; Outis nazywa to elementem szkolenia.
 }}
 
+{{opracowanie
+[[outis|Outis]] broni Dantego przed zarzutami Fausta, pytając, czy to nie matoły pobiły się same. W Stoczni Trzonowiec pomaga ludziom przy przeróbce autobusu, a gdy [[mika|Mika]] gubi się w przewodach, mówi, że pokaże to osobiście. Jej tożsamość Fiksera Biura Trzonowiec opisuje historię biura, które z drobnych zleceń przechodzi do spraw o większej skali ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]).
+}}
 
+{{opracowanie
+Zlecenie imienne od [[r-corp|R Corp.]], rzucone przez jej znajomego, łączy biuro z wyprawą ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

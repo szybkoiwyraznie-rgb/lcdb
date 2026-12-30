@@ -42,3 +42,10 @@ Warsztat nosi nazwę Stocznia Trzonowiec, a [[biuro-trzonowiec|Biuro Trzonowiec]
 {{model pewnosc=45 pytanie="Czy Stocznia Trzonowiec wyrosła z biura Fikserów, w którym pracowali Olga, Mika i Rain?"
 Rain mówi o dawnym biurze, w którym wszyscy troje pracowali przed Biblioteką, a nowy warsztat porównuje właśnie do niego. Don Quixote dopytuje Olgę o Stowarzyszenie i egzamin warsztatowy. Czy Stocznia jest ciągiem dawnej firmy, czy nowym przedsięwzięciem złożonym po powrocie, opowieść jeszcze nie rozstrzyga ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
+
+## Rozpad i niezręczne chwile
+
+{{opracowanie
+Po bójce Ishmael i Heathcliffa [[dante|Dante]] rozdziela Grzeszników i każe im trzymać się osobno. W Stoczni Trzonowiec [[vergilius|Vergilius]] przeprowadza rozmowy z „trudnymi przypadkami”, a [[mika|Mika]] i [[olga|Olga]] pracują nad autobusem ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
+

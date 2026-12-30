@@ -29,6 +29,9 @@ Mika wraca z wyceną: wszystko do rozbiórki prócz silnika, którego nie odważ
 Po dwóch dniach zbierania złomu Mika każe przynieść jeszcze „pięć razy tyle”, a gdy [[rain|Rain]] wspomina o tylnych kołach, poprawia się na siedem razy. Pod koniec zbierania złomu zaczyna mówić o połączeniu materiałów ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
 
+{{opracowanie
+[[mika|Mika]] ustawia przeróbkę autobusu: wszystko do rozbiórki prócz silnika. Gdy gubi się w przewodach, bo linia rozchodzi się aż na trzy, [[outis|Outis]] mówi, że pokaże jej osobiście. Pod koniec Intervallo II pyta, kiedy będzie kolacja, bo od pół godziny wszyscy rozmawiają tylko o śmieciokrabach ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

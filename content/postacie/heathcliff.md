@@ -326,7 +326,13 @@ Gdy krab z kontenerem runie na załogę, ktoś jeszcze nieznany każe rozwalić 
 Heathcliff nie wytrzymuje mamrotania Ishmael i kopie piłkę z taką siłą, jakby chciał ją rozsadzić; źle wycelowana leci aż na granicę piaszczystej plaży Gniazda.
 }}
 
+{{opracowanie
+Heathcliff wtrąca się do rozmowy Dantego z Ishmael i wypomina Grzesznikom, że wszyscy brną naprzód, zdychając po drodze. Gdy Ishmael wypomina mu zachowanie, Heathcliff uderza ją w policzek; ona kopie go w nogę, a on upada. Ostatecznie mówi, że zabić może, bo i tak wróci.
+}}
 
+{{opracowanie
+Po rozmowie z [[vergilius|Vergiliusem]], o której nie chce opowiadać, deklaruje, że nie będzie już robić zadymy. Yi Sang pyta go, czy wszystko w porządku, a on mówi, że „już jest w porządku” ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

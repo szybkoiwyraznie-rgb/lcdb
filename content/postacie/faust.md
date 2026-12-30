@@ -343,7 +343,13 @@ Faust przedstawia Olgę i Stocznię Trzonowiec. Nazywa śmieciokraby żywymi org
 Faust wyjaśnia, że piłka pękła na niewidzialnym polu plazmowym — zabezpieczeniu oddzielającym Gniazdo od Zaułków, istniejącym na granicy każdego Gniazda. O zamiarach technologii nie mówi nic.
 }}
 
+{{opracowanie
+[[faust|Faust]] przypomina Dantemu, że konflikty między Grzesznikami uznaje się za niepowodzenie w zarządzaniu, za które może zostać pociągnięty do odpowiedzialności. Wcześniej tłumaczy, że nie ustalono jeszcze położenia Złotych Gałęzi we wszystkich obszarach, a zespół Before nie przeprowadził wstępnego rozpoznania.
+}}
 
+{{opracowanie
+Gdy [[yi-sang|Yi Sang]] pyta o upodobania Grzeszników, odpowiada, że tak szczegółowych notatek nie prowadzą, a w obecnej sytuacji właściwą postawą Grzesznika jest pozostawienie decyzji Kierownikowi ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

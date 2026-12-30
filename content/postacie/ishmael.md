@@ -388,7 +388,13 @@ Ishmael przyznaje, że jadła zupę z śmieciokrabów nieraz, choć trzeba było
 Ishmael mamrocze przez całą grę o wielorybach, braku kompasu do przeprawy przez Wielkie Jezioro i tym, że ten drań na pewno jakoś przeżył. Dante liczy, że sport ją choć na chwilę zajmie czymś innym.
 }}
 
+{{opracowanie
+Ishmael odpowiada Dantemu, że na [[wielkie-jezioro|Wielkim Jeziorze]] potrzeba czegoś więcej niż pół roku przygotowań, a nawet zmiana celu wyprawy wymaga doświadczenia. W kłótni z [[heathcliff|Heathcliffem]] wytyka mu brak zrozumienia dla tego, co dzieje się na jeziorze, po czym rzuca się na niego. Buzdygan opada z jej dłoni, gdy Heathcliff mówi, że i tak wróci.
+}}
 
+{{opracowanie
+Po rozmowie z Dantem i [[vergilius|Vergiliuszem]] Ishmael zostaje sama i wymyka się nocami po zaułkach [[dystrykt-21|Dystryktu 21]]. Na wołanie nie reaguje, jakby była czymś pochłonięta ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

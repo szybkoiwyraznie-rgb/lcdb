@@ -33,6 +33,9 @@ Przy przeróbce dolicza tylne koła, czym podnosi zapotrzebowanie Miki z pięciu
 Gdy [[yi-sang|Yi Sang]] i [[dante|Dante]] proszą o chwilę wytchnienia dla Grzeszników, Rain przystaje na to i zapowiada: „Damy znać, kiedy u nas będzie wszystko gotowe” ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
 
+{{opracowanie
+[[rain|Rain]] zapowiada, że skoro wycena złomu jest gotowa, Grzesznicy mogą ruszać po niego. Przez kolejne dni prowadzi zbieranie i pilnuje, by [[olga|Olga]] się trzymała, gdy ta umiera z głodu. Gdy Olga proponuje nalewkę, Rain odradza ją, przypominając tę z mózgu króla śmieciokrabów ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

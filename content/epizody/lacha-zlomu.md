@@ -6,8 +6,8 @@ rozdzial: intervallo-ii-m-o-r-z-e
 kolejnosc: 1
 rodzaj: glowny
 status: w-toku
-etapy_bez_fabuly: ["5"]
-sceny: [plaza-za-tunelem, zielona-lacha, smieciokraby, ludzie-ze-stoczni, prowizoryczna-przerobka-autobusu, siatkowka-plazowa]
+etapy_bez_fabuly: ["5", "9"]
+sceny: [plaza-za-tunelem, zielona-lacha, smieciokraby, ludzie-ze-stoczni, prowizoryczna-przerobka-autobusu, siatkowka-plazowa, rozpad-w-stoczni, niezreczne-chwile]
 postacie: [dante, faust, vergilius, charon, rodion, don-quixote, sinclair, meursault, ishmael, gregor, hong-lu, yi-sang, heathcliff, ryoshu, outis, olga, mika, rain, krol-smieciokrabow]
 miejsca: [mephistopheles, stocznia-trzonowiec]
 dzielnice: [wielkie-jezioro, dystrykt-21]
@@ -52,3 +52,10 @@ W etapie 3 „Śmieciokraby?” Grzesznicy walczą z Ostrym i Twardym śmieciokr
 {{opracowanie
 [[olga|Olga]] szefuje warsztatem i jest [[fikserzy|Fikserką]] 5. stopnia; [[rain|Rain]] i [[mika|Mika]] to jej dawni towarzysze z biura Fikserów. Po trafieniu do [[biblioteka|Biblioteki]] i powrocie głodna Olga upiekła pierwszego napotkanego śmieciokraba, a złom z krabich pancerzy wymieniali na jedzenie, zanim założyli własny warsztat ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
+
+## Etapy 8–10
+
+{{opracowanie
+Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]] i [[heathcliff|Heathcliffa]]. Przez kilka dni Grzesznicy zbierają złom ze śmieciokrabów, a [[vergilius|Vergilius]] wyjaśnia, że z Ishmael nie ma co załatwiać ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]). Zestawienie etapów 8 i 9 obejmuje [[smieciokrab-z-dzialobagnetem|śmieciokraba z działobagnetem]] jako wsparcie; etap 9 nie ma własnej sceny fabularnej.
+}}
+

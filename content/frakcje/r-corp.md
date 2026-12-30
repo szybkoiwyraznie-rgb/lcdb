@@ -110,3 +110,10 @@ U Reniferów siła umysłu zamienia się w fizyczne uderzenie. Dante opisuje sku
 {{opracowanie
 Dla Dantego różnica tkwi w tym, co trafia do klienta. Zamiast kolejnego udogodnienia R Corp. oferuje usługi ludzi, którzy potrafią zachować zimną krew na froncie.
 }}
+
+## Zlecenie imienne dla Outis
+
+{{opracowanie
+Zlecenie imienne od R Corp. trafia do biura [[outis|Outis]] jako sprawa o ogromnej skali. Ktoś z jej przyjaciół rzuca temat, a Outis łapie się na to, choć czuje ciężar takiej sprawy ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]).
+}}
+

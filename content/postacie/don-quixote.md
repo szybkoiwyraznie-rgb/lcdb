@@ -283,6 +283,9 @@ Don Quixote wybucha pytaniami, czy Olga jest Fikserką, po jakim egzaminie dosz�
 Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt piłki i proponuje siatkówkę plażową na grząskiej łasze; Dante organizuje grę. Piłka, której Don Quixote szukała całą godzinę, pęka na granicy Gniazda.
 }}
 
+{{opracowanie
+[[don-quixote|Don Quixote]] mitiguje spór po bójce, nazywając zachowanie Grzeszników nieprzystojnym dla Limbus Company. Podczas polowania na śmieciokraby protestuje, że nie jest dzieciakiem, i prosi [[sinclair|Sinclaira]] o dokończenie ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

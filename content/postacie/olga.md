@@ -29,6 +29,10 @@ Przed prezentacją na [[krol-smieciokrabow|Króla śmieciokrabów]], który z g�
 [[vergilius|Vergilius]] tytułuje ją „Fikserko 5. stopnia?” i pyta o powroty z Biblioteki. Olga odpowiada, że myślała „O, chyba umarłam?”, a potem otworzyła oczy gdzieś w okolicy i była głodna jak wilk; dalsze szczegóły opowiada za nią [[rain|Rain]] ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
 
+{{opracowanie
+Po bójce Olga wspomina, że kiedyś też „prali się po głębach”, a w Stoczni Trzonowiec proponuje tajną nalewkę na pogodzenie się po kłótni. Podczas zbierania złomu narzeka na głód, a [[rain|Rain]] odradza nalewkę, przypominając tę z mózgu króla śmieciokrabów ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
 ## Relacje
 
 {{opracowanie

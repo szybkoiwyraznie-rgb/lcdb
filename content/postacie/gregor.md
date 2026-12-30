@@ -384,7 +384,9 @@ Gregor pyta „Ile sztuk?” śmieciokrabów do zebrania złomu, a przy przerób
 Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągnąć do gry, byle nie strzyknęło w krzyżu. Po pęknięciu piłki każe załatwić skorupiaki, które zlatują się huku.
 }}
 
-
+{{opracowanie
+[[gregor|Gregor]] poluje na śmieciokraby razem z [[sinclair|Sinclairem]]: po krótkim „Hop!” rzuca się do ataku. Podczas zbierania złomu łączy polowanie z popisami ognia, które komentuje [[hong-lu|Hong Lu]] ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

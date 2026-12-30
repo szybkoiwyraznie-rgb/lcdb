@@ -1,3 +1,11 @@
+## 2026-12-30 — Fikser Biura Trzonowiec i Ślepa Obsesja
+
+[[outis|Outis]] dostaje tożsamość Fiksera Biura Trzonowiec: małe biuro, które z zleceń otwartych przechodzi do spraw prywatnych i w końcu do zlecenia imiennego od [[r-corp|R Corp.]] ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]). [[ryoshu|Ryōshū]] zyskuje E.G.O [[slepa-obsesja-ryoshu|Ślepa Obsesja]], a w zestawieniu etapu 9 pojawia się [[smieciokrab-z-dzialobagnetem|śmieciokrab z działobagnetem]] jako wsparcie.
+
+## 2026-12-30 — Rozpad w Stoczni Trzonowiec
+
+Po przegranej siatkówce plażowej [[dante|Dante]] zatrzymuje [[ishmael|Ishmael]] i pyta, czemu nie wierzy w wyprawę. Rozmowa kończy się bójką z [[heathcliff|Heathcliffem]]; Dante każe obojgu trzymać się osobno ([[rozpad-w-stoczni|Rozpad w Stoczni]]). Potem [[rain|Rain]] ogłasza wycenę złomu, a Grzesznicy zbierają go przez kilka dni. Napięcie nie słabnie: [[vergilius|Vergilius]] przeprowadza rozmowy z „trudnymi przypadkami”, Heathcliff godzi się z nim, a Ishmael wymyka się nocą po zaułkach [[dystrykt-21|Dystryktu 21]] ([[niezreczne-chwile|Niezręczne chwile]]).
+
 ## 2026-12-30 — Vergilius na postoju
 
 Na postoju przed przeróbką autobusu [[vergilius|Vergilius]] przeprasza [[olga|Olgę]] za zamieszanie, zleca załodze zebranie części i wysyła wszystkich nad morze, a sam zostaje, by porozmawiać z podwykonawcami ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).

@@ -221,6 +221,9 @@ Dante zwraca [[ryoshu|Ryōshū]] uwagę, że nie odbija się piłki grzbietem mi
 Gdy [[don-quixote|Don Quixote]] pyta, czy w takim miejscu mają zażywać wakacji, Ryōshū krótko stwierdza, że ta łacha ma swój urok. W trakcie gry [[dante|Dante]] zwraca jej uwagę, że nie odbija się piłki grzbietem miecza; sama odpowiada tylko milczeniem ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
 }}
 
+{{opracowanie
+[[ryoshu|Ryōshū]] z [[meursault|Meursaultem]] prowadzi badania, jak przyrządzić śmieciokraby, by dało się je jeść. Spór o skrót „U.K.” kończy się wskazaniem, że w tym przypadku właściwe jest „U.N.”. Ryōshū uważa to za kierunek w poszukiwaniu nowej sztuki; jego karta E.G.O nosi nazwę [[slepa-obsesja-ryoshu|Ślepa Obsesja]] ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

@@ -199,6 +199,9 @@ Meursault zna przepisy gry i wymiary boiska, więc wyrysowuje je na grząskiej �
 Na grząskiej łasze, gdy [[ishmael|Ishmael]] narzeka na brak kompasu do przeprawy przez [[wielkie-jezioro|Wielkie Jezioro]], Meursault odpowiada tylko „Hm.”. Chwilę później, po wymianie zdań Ishmael z resztą, [[heathcliff|Heathcliff]] kopie piłkę, która pęka na polu plazmowym ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
 }}
 
+{{opracowanie
+[[meursault|Meursault]] koryguje Ryōshū: w tym przypadku właściwe jest „U.N.”. Zaznacza, że jego sugestia nie miała na celu zadania większego cierpienia, lecz wskazanie właściwego sposobu przyrządzania ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

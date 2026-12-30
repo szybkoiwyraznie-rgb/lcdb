@@ -292,7 +292,9 @@ Rodion nazywa Olgę typem robiącym wszystko na odczepnego, przypomina konserwy 
 Rodion widzi w pękającej piłce pokazowe niszczenie dla rozrywki bogaczy i komentuje płoty, które wszędzie oddzielają Zaułki od Gniazda.
 }}
 
-
+{{opracowanie
+[[rodion|Rodion]] w sporze o nalewkę przyznaje, że skusiłaby się na nią. Gdy śmieciokraby uciekają, ostrzega przed nimi: „Dzieciaki! Uciekają tam!” ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

@@ -200,6 +200,9 @@ Hong Lu zauważa, że jego babcia kolekcjonowała zmutowane zwierzęta, lecz tak
 Hong Lu reaguje „Hopsa!” w środku chaotycznej gry na łasze.
 }}
 
+{{opracowanie
+[[hong-lu|Hong Lu]] komentuje płonące śmieciokraby, zwracając się do [[gregor|Gregora]]: „Ojej~ Gregor, urządzasz nam pokaz ognia?” ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

@@ -407,7 +407,13 @@ W Stoczni Trzonowiec Dante dowiaduje się, że Mika nie odważy się grzebać w 
 Dante ogłasza siatkówkę plażową, by choć na chwilę zająć Ishmael czymś innym i zbliżyć ją do reszty. Piłka pęka na polu plazmowym granicy Gniazda, a plan kończy się klapą.
 }}
 
+{{opracowanie
+Po przegranej siatkówce plażowej [[dante|Dante]] zatrzymuje [[ishmael|Ishmael]] w Stoczni Trzonowiec i pyta, dlaczego sądzi, że wyprawa przegra. Odpowiedź brzmi, że Grzesznicy nie są gotowi, a jezioro wymaga pół roku oswajania. Gdy [[heathcliff|Heathcliff]] wtrąca się, a kłótnia zamienia się w bójkę, Dante woła Ishmael po imieniu i każe obojgu trzymać się osobno, dopóki nie wymyśli, co z nimi zrobić.
+}}
 
+{{opracowanie
+Później [[vergilius|Vergilius]] przekazuje mu, że z Ishmael nie udało się niczego załatwić, i nie zamierza się w tę sprawę wtrącać. Dante zostaje z tym rozstrzygnięciem. Gdy szuka Ishmael w zaułkach, zastaje ją zajętą czymś, czego nie chce wyjaśnić ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 

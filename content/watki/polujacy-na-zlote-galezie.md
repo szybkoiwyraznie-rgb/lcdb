@@ -173,3 +173,10 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 {{opracowanie
 [[wymazanie-pamieci|Po śmierci Dongranga]] wszystkie umowy tracą moc, a jedynym warunkiem otrzymania Złotej Gałęzi było… — zdanie urywa się w zapisie i opowieść nie dokańcza, na jakich warunkach Gałąź miała trafić do załogi. Alfonso przedstawia Dongranga jako samowolnego pracownika i wymazuje Grzesznikom pamięć o Płaczącym Czymś; Dante pamięta mimo wymazania i milczy.
 }}
+
+## Rozpad w Stoczni Trzonowiec
+
+{{opracowanie
+W Intervallo II spór o Złote Gałęzie i tempo wyprawy kończy się bójką. [[faust|Faust]] wyjaśnia, że nie ustalono jeszcze położenia Gałęzi we wszystkich obszarach, a [[ishmael|Ishmael]] twierdzi, że bez doświadczenia wyprawa skończy się klęską ([[rozpad-w-stoczni|Rozpad w Stoczni]]).
+}}
+

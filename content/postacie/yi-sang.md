@@ -304,6 +304,9 @@ Yi Sang wtrąca się w kłótnię Ishmael i Heathcliffa donośniej, niż Dante k
 Yi Sang przystaje na siatkówkę, choć nigdy nie oddawał się z przyjaciółmi ćwiczeniom godnym tej nazwy i talentu do gier z piłką nie ma. W grze zgrabnie odbija piłkę.
 }}
 
+{{opracowanie
+[[yi-sang|Yi Sang]] próbuje łagodzić konflikty: w Stoczni Trzonowiec pyta [[faust|Fausta]] o notatki na temat Grzeszników, a po odmowie postanawia zapytać ich sam. Po bójce Ishmael i Heathcliffa stara się przerwać wymianę ciosów i mówi, że kłótnie między przyjaciółmi są nie do uniknięcia ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
 
 ## Relacje
 
