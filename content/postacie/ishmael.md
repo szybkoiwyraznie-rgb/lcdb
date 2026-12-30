@@ -66,7 +66,7 @@ interpretacje:
       Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
   - data: "2026-12-29 23:59"
     fragment: "Podróż"
-    zmiana: "Przy przeróbce sama wykładanie kamertonu rezonansowego brzmi jak znajomość; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
+    zmiana: "Przy przeróbce wykładanie o kamertonie rezonansowym brzmi jak znajomość; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
     pewnosc_poprzedniego: 65
     pewnosc: 80
     poprzednio: |

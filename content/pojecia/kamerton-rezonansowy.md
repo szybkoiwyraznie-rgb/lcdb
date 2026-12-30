@@ -37,7 +37,7 @@ Kamerton rezonansowy to według [[faust|Faust]] jedna z dwóch słynnych technol
 }}
 
 {{opracowanie
-Słowa Ishmael brzmią jak odpowiedź na cudzą wiedzę, nie jak nowość: „Tak samo jak z nim…”. Kamera rozpoznaje nazwę od razu i mówi o kamertonie ciągiem — przywiera, zrasta się, pochłania — a zaraz po tym żąda od Dantego zmiany kolejności wyprawy. Co Ishmael wie o kamertonie i o Jeziorze, pozostaje pytaniem karty [[ishmael|Ishmael]]; [[rain|Rain]] i [[mika|Mika]] z Stoczni słuchają jej bez zrozumienia.
+Słowa Ishmael brzmią jak odpowiedź na cudzą wiedzę, nie jak nowość: „Tak samo jak z nim…”. Ishmael rozpoznaje nazwę od razu i mówi o kamertonie ciągiem — przywiera, zrasta się, pochłania — a zaraz po tym żąda od Dantego zmiany kolejności wyprawy. Co Ishmael wie o kamertonie i o Jeziorze, pozostaje pytaniem karty [[ishmael|Ishmael]]; [[rain|Rain]] i [[mika|Mika]] z Stoczni słuchają jej bez zrozumienia.
 }}
 
 {{model pewnosc=65 pytanie="Czy po połączeniu kamertonem nie zostaje ślad?"

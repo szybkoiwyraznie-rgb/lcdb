@@ -19,7 +19,7 @@ Największy ze śmieciokrabów złomowej [[zielona-lacha|łachy]]: krab „z olb
 ### Intervallo II
 
 {{opracowanie
-Zanim Król dotarł do załogi, z góry padł głos: „Łeb, rzecz jasna. Łeb trzeba rozwalić.” — po czym coś czarnego zeskoczyło z góry i wylądowało mu na głowie. Na jego pancerzu „rozbłyska oślepiające światło i grzmi wybuch”, Król zawy z bólu i ucieka, a jeździec lekko zeskakuje z jego grzbietu i odchodzi, jakby nic się nie stało. Scena nie mówi, czy Król poległ, ani co jego kontener zawierał — a jeźdźca, [[olga|Olga]] ze Stoczni Trzonowiec, nie dzieli się ani tym, skąd przyszła, ani tym, czego szukała na jego głowie.
+Zanim Król dotarł do załogi, z góry padł głos: „Łeb, rzecz jasna. Łeb trzeba rozwalić.” — po czym coś czarnego zeskoczyło z góry i wylądowało mu na głowie. Na jego pancerzu „rozbłyska oślepiające światło i grzmi wybuch”, Król zawy z bólu i ucieka, a jeździec lekko zeskakuje z jego grzbietu i powoli rusza ku Grzesznikom, jakby nic się nie stało. Scena nie mówi, czy Król poległ, ani co jego kontener zawierał — a jeźdźca, [[olga|Olga]] ze Stoczni Trzonowiec, nie dzieli się ani tym, skąd przyszła, ani tym, czego szukała na jego głowie.
 }}
 
 ## Relacje
