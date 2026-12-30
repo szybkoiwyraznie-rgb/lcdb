@@ -113,6 +113,10 @@ Dante pyta o Limbus Company, a Faust poprawia go na „nas”. To sugeruje, że 
 
 ## Imię
 
+{{kwerenda
+Mephistopheles (też Mephisto) to demon z niemieckiego folkloru, spopularyzowany przez księgi o Fauście oraz dramat Goethego *Faust*, gdzie występuje jako towarzysz i doradca tytułowego doktora. {{zrodlo tytul="Mephistopheles — Wikipedia" adres="https://en.wikipedia.org/wiki/Mephistopheles" data="2026-12-28"}}
+}}
+
 {{model
 Mefistofeles to diabeł z [[faust-goethego|Fausta Goethego]], z którym doktor Faust zawiera pakt. Tu to Faust zbudowała Mephistophelesa, a Vergilius — imiennik przewodnika Dantego — mówi o nim jak o łodzi Charona, którą w III pieśni *Piekła* przewoźnik przewozi dusze przez Acheront ([[boska-komedia|Boska komedia]]).
 }}
@@ -154,3 +158,10 @@ Drzwi przybywa wraz z rozwojem autobusu: „Na początku były tylko drzwi do je
 {{opracowanie
 [[faust|Faust]] wykorzystuje postoje na doglądanie silnika. W tym samym czasie zmienia się coś na ekranie [[lcb-pda|urządzenia Kierownika]]. Kiedy inni idą spać, Dante ma jeszcze wartę. [[selerze-otworz-sie|Outis]] chętnie by go wyręczyła.
 }}
+
+## Na pokładzie po wymazaniu pamięci
+
+{{opracowanie
+[[wymazanie-pamieci|Na pokładzie autobusu]] Dante pyta Yi Sanga, dokąd chciał odlecieć; Yi Sang odpowiada, że wystarczyłoby mu samo to uczucie, a na pytanie „A teraz?” mówi tylko: „No comment”. Dante wyjawia w narracji, że wymazanie pamięci na nim nie podziałało, i postanawia milczeć. Vergilius, siedzący naprzeciwko, mówi mu, że pamiętać to wszystko i być tego świadkiem to zapewne także jedna z powinności Kierownika.
+}}
+

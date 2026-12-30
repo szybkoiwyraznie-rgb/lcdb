@@ -62,3 +62,9 @@ W Etapie 0-4 Faust mówi już nie o jednym Lustrze, lecz o „lustrzanych świat
 {{opracowanie
 We [[wieczor-romantechniki|wspomnieniu Yi Sanga]] Dongrang pyta, co zobaczą na pokazie. Yi Sang mówi, że zbudował coś, co nazywa Lustrem. Dongbaek pamięta, ile go to kosztowało snu i posiłków. Wspomnienie urywa się przed pokazem.
 }}
+
+## Docieranie
+
+{{opracowanie
+W [[docieranie|Docieraniu]] Yi Sang nazywa swoje Lustro po imieniu: prawdziwe imię brzmi Docieranie, „bo sprawia, że serce dociera do serca”. Zbudował je, pragnąc wytrwale żyć, szamotać się i trzepotać skrzydłami, choćby potem miał spaść i jeszcze raz wzlecieć w przestworza. Sang Yi mówi, że każdy Yi Sang widzi skrzydła, ale latać umie tylko jeden: skrzydła widziane w lustrze wyrastają z niego samego, bo Lustro odbija jego samego. Yi Sang przyznaje tylko: jeszcze raz chciał latać. [[dongbaek|Dongbaek]], patrząc w to Lustro, myślała, że widzi to, czego im brakowało, lecz mogła tylko patrzeć z daleka; Lustro pokazuje przecież możliwości, których nie trzeba mu zazdrościć.
+}}

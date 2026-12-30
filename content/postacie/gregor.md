@@ -366,6 +366,26 @@ Rodion próbuje go pocieszyć po [[glos-z-nagrania|obelgach z głośnika]]. Zape
 [[propozycja-pracy|Zastanawia się, jak dokładnie firma ich prześwietliła]], skoro każdemu mogła zaoferować coś, czego tak pragnął.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Nad Wielkim Jeziorem widać, że Gregor znał to miejsce dawno temu: wzdycha, ile lat człowiek nie widział takiego widoku. Gdy autobus skręca z plaży na zieloną łachę, rozczarowanie przyjmuje najspokojniej z całej załogi — to on przypomina Don Quixote, że Vergilius ani razu nie obiecał zabawy ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+Po walce ze śmieciokrabami Gregor wymienia się z [[heathcliff|Heathcliffem]] docinkami o robalo-krabach, a potem pyta wprost, po co właściwie przyjechali. [[faust|Faust]] odpowiada, że [[u-corp|U Corp.]] to Gniazdo ze statków i autobus trzeba przerobić.
+}}
+
+{{opracowanie
+Gregor pyta „Ile sztuk?” śmieciokrabów do zebrania złomu, a przy przeróbce spodziewa się kilku dni wolnego — Mika dolicza tylne koła i robi się siedem razy tyle.
+}}
+
+{{opracowanie
+Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągnąć do gry, byle nie strzyknęło w krzyżu. Po pęknięciu piłki każe załatwić skorupiaki, które zlatują się huku.
+}}
+
+
+
 ## Relacje
 
 {{opracowanie

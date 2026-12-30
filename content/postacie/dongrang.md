@@ -69,7 +69,7 @@ Pamięta [[ran|Ran]] z początków pracy. Gdy opisuje mu, jak można by wymusza�
 }}
 
 {{opracowanie
-Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
+Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfonso z zarządu]]. Tym razem nie uda mu się wyręczyć Samjo.
 }}
 
 {{opracowanie
@@ -136,4 +136,14 @@ W pracowni mówi potem, że skorupy wypełni ziarnem własnej techniki, a pod po
 
 {{opracowanie
 [[shrenne|Shrenne]] zaczynała z nim pracę w tym samym roczniku. Kiedy mówi, że łzy się nie zatrzymują, jest przekonana, że przynajmniej on wie, co ma na myśli. Zabójcy nie dają jej dokończyć.
+}}
+
+## Imię
+
+{{kwerenda
+Dongrang (동랑) to pseudonim Yu Chi-jina (유치진), koreańskiego dramaturga i członka Guinhoe — grupy literackiej „Dziewięciu” założonej w 1933 roku, do której należeli też Yi Sang i Park Tae-won (Gubo). {{zrodlo tytul="Guinhoe — Wikipedia" adres="https://en.wikipedia.org/wiki/Guinhoe" data="2026-12-28"}}
+}}
+
+{{model
+W opowieści Dongrang i Gubo stoją po przeciwnych stronach: dawny kolega Yi Sanga z Koła Dziewięciu sprzedaje Koło i ginie jako Rozkwitłe E.G.O, a Gubo zostaje przy Hermann i nowym Kole. Opowieść nie wyjaśnia, czy imię dyrektora K Corp. jest świadomym nawiązaniem do pseudonimu dramaturga.
 }}

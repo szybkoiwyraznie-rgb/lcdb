@@ -252,11 +252,23 @@ W [[chce-zyc|laboratorium]] obok [[zhakowany-dron-regeneracyjny-k-corp|przejęte
 ## Wezwanie z zarządu
 
 {{opracowanie
-[[pilne-wezwanie|Alfons]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfons chce mu powiedzieć.
+[[pilne-wezwanie|Alfonso]], członek zarządu, pilnie wzywa Dongranga. Samjo już od pewnego czasu odpowiada w imieniu dyrektora. Nie wiadomo, co Alfonso chce mu powiedzieć. W finale to on przedstawia Dongranga jako samowolnego pracownika i przeprowadza wymazanie pamięci Grzeszników ([[wymazanie-pamieci|Wymazanie pamięci]]).
 }}
 
 ## Kto ratuje badaczy
 
 {{opracowanie
 [[pierwsza-klasa|Samjo wyjaśnia porządek klas]]. W Gnieździe pierwsza jest najniższa. To ona ratuje ludzi. Pracownicy ekscyzji trzeciej klasy mijają Gregora, bo mają eliminować intruzów i chronić tajne technologie.
+}}
+
+## Podniesieni przez Złotą Gałąź
+
+{{opracowanie
+Po przebiciu Dongbaek Złota Gałąź podnosi zmarłych pracowników laboratorium: [[wskrzeszony-ochroniarz-k-corp|ochroniarzy]] i [[wskrzeszony-pracownik-1-klasy-k-corp|pracowników 1. klasy K Corp.]] w [[nic-4-49|Nic]], a w [[wiez|Więzi]] dołączają [[wskrzeszony-pracownik-3-klasy-k-corp|pracownicy 3. klasy K Corp.]], także [[wskrzeszony-wzmocniony-pracownik-3-klasy-k-corp|w odmianie wzmocnionej]]. Ciała mają zniszczone narządy, a oni sami żyją bez świadomości i rozumu.
+}}
+
+## Dongrang w Głębi Jaźni
+
+{{opracowanie
+Dyrektora Dongranga opowieść pokazuje w głębi pracowni w dwóch odmianach: jako [[dongrang-ktory-wszystkiemu-przeczy|Dongranga, Który Wszystkiemu Przeczy]], gdy plakietki „Najlepszego” okazują się pustymi skorupami, oraz jako [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]], gdy jego technika przyssana do szkła Koła staje się sztandarem Osobliwości K Corp. Faust nazywa tę drogę ku Zniekształceniu procesem, nie etapem końcowym ([[pracownia-doswiadczalna-gdzies-w-k-corp|pracownia]]; [[docieranie|Docieranie]]).
 }}

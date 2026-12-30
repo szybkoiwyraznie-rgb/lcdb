@@ -11,6 +11,12 @@ watki: [skarb-u-kresu-piekla]
 pojecia: [zlote-galezie]
 tagi: [galaz]
 zrodla: [https://en.wikipedia.org/wiki/Golden_Bough_(Aeneid)]
+interpretacje:
+  - data: "2026-12-28 23:59"
+    fragment: "Złote Gałęzie z filii"
+    zmiana: "Po Canto IV opowieść pokazuje Gałęzie jako cel zbierany z filii i lochów, przebudowujące przestrzeń i podnoszące zmarłych; pytanie o naturę i pochodzenie Gałęzi pozostaje otwarte."
+    poprzednio: |
+      Opowieść nie mówi, czym Gałąź jest naprawdę ani co się dzieje z tym, kto ją zerwie — mówi tylko, że leży u kresu Piekła. Dalsze wątki mitologiczne zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
 utworzono: 2026-11-28
 ---
 
@@ -45,7 +51,7 @@ W Etapie 1-5 nazwa pada w samej opowieści. [[vergilius|Vergilius]] mówi o esen
 }}
 
 {{model
-Opowieść nie mówi, czym Gałąź jest naprawdę ani co się dzieje z tym, kto ją zerwie — mówi tylko, że leży u kresu Piekła. Dalsze wątki mitologiczne zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
+Opowieść nie mówi, czym Gałąź jest naprawdę ani skąd się bierze — pokazuje ją jako cel wyprawy: zbieraną z filii i lochów, przebudowującą przestrzeń wokół siebie i podnoszącą zmarłych bez ich woli ([[nic-4-49|Canto IV]]); w finale Canto IV zdobycie Gałęzi kończy się śmiercią zleceniodawcy, unieważnieniem umów i wymazaniem pamięci o Osobliwości. Dalsze wątki mitologiczne zostaną tu opisane dopiero wtedy, gdy opowieść do nich dotrze.
 }}
 
 ## Pęk, nie jedna gałąź

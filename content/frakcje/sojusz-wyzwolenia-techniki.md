@@ -80,6 +80,10 @@ W laboratorium obok [[prymitywny-robot-z-kula-burzaca|prostych maszyn z kulą bu
 W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]]. Faust podejrzewa, że członkowie Sojuszu poznali nie tylko sposób wydobywania E.G.O, ale i warunki, w których zagraża im Korozja.
 }}
 
+{{opracowanie
+[[heathcliff|Heathcliff]] z Sojuszu nosi sprzęt [[lobotomy-e-g-o-slepy-deszcz-heathcliff|Ślepy Deszcz]] — [[lobotomy-e-g-o-slepy-deszcz-kamelia|postrzępiony parasol]], o którym mówi jak o porzuconym towarzyszu.
+}}
+
 ## List, który mógł nie dotrzeć
 
 {{opracowanie
@@ -100,4 +104,20 @@ W korytarzu pojawiają się [[lobotomy-e-g-o-chlupot|Chlupot]] i [[lobotomy-e-g-
 
 {{opracowanie
 W lustrzanym odbiciu [[rozkwitle-e-g-o-kamelia-yi-sang|Yi Sang]] stoi na czele Sojuszu z wachlarzem: z jego głowy wyrastają kwiaty, a tęsknota za dawnym czasem, który chciałby przywołać, przybrała kształt rozkwitu.
+}}
+
+## Kamelia Dongbaek
+
+{{opracowanie
+[[dongbaek|Dongbaek]] staje przeciw Grzesznikom najpierw w [[sala-projekcyjna|sali projekcyjnej]] jako [[lobotomy-e-g-o-slepy-deszcz-kamelia|Lobotomy E.G.O::Ślepy Deszcz - Kamelia]], wsparta czterema [[stary-parasol|Starymi Parasolami]]. W [[pak|Pąku]] rozkwita własnym ciałem jako [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], przy wsparciu [[kwiat-bliski-rozkwitu|Kwiatu Bliskiego Rozkwitu]] i [[rozkwitly-kwiat|Rozkwitłego Kwiatu]].
+}}
+
+{{opracowanie
+Po przebudowie laboratorium wraca też odrodzony sprzęt [[marile|Marile’a]]: [[odrodzone-lobotomy-e-g-o-czerwony-arkusz-marile|Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile]] występuje w lochu etapu 4-54 u boku odrodzonych Chlupotów i Czerwonych Arkuszy ([[wienace-kolo-dziewieciu|Więdnące Koło Dziewięciu]]).
+}}
+
+## Po śmierci Dongbaek
+
+{{opracowanie
+[[pak|Dongbaek]] ginie przebita Złotą Gałęzią. Po jej śmierci Alfonso z K Corp. ogłasza Grzesznikom, że skoro przywódczyni nie żyje, organizacja terrorystyczna rozpadnie się w mgnieniu oka ([[wymazanie-pamieci|Wymazanie pamięci]]). Opowieść nie pokazuje, czy tak się stało; los pozostałych członków Sojuszu po finale pozostaje otwarty — podobnie jak pytanie Outis, gdzie jest przywódca, na które Marile nie odpowiedział.
 }}

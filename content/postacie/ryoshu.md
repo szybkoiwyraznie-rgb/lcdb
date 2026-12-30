@@ -199,6 +199,25 @@ Na [[gwar-w-drodze|gwar rozmów]] odpowiada trzema literami. Dopiero [[wiek-czlo
 [[propozycja-pracy|Woła Yi Sanga „E.J.”]] i mówi o plakietce z jego imieniem. Na pytanie Ishmael, co oznacza „Ś.W.I.R.”, odpowiada, że tym razem nic nie skraca. Kiedy Faust zasłania się regulaminem, Ryōshū wypomina jej, że przecież jedzie na tym samym wózku.
 }}
 
+{{opracowanie
+[[wymazanie-pamieci|Gdy Alfonso zapowiada procedurę wymazania pamięci]], Ryōshū grozi mu wprost: „Tknij moich wspomnień, a pokroję cię na drobne kawałki”. Mimo tych gróźb procedura przechodzi pod przewodnictwem ludzi wyglądających na wysokich rangą pracowników K Corp. i Fikserów.
+}}
+
+### Intervallo II
+
+{{opracowanie
+Ryōshū nie płacze nad utraconą plażą: zielona łacha Zaułków ma dla niej pewien urok. Mówi to krótko i bez ogródek, po czym patrzy na stertę złomu, z której wstaje potwór ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+W górach złomu Ryōshū mówi tylko „C.T.”, a [[sinclair|Sinclair]] tłumaczy reszcie, że pyta, co to takiego. Zjawiają się Mika i Rain w kombinezonach roboczych.
+}}
+
+{{opracowanie
+Ryōshū próbuje odbić piłkę grzbietem miecza, na co Dante zwraca jej uwagę, że tak się nie robi.
+}}
+
+
 ## Relacje
 
 {{opracowanie

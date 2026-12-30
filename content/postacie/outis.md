@@ -254,6 +254,26 @@ Pierwsza zauważa, że Don Quixote kuli ramiona. Pytając o jej postawę, dowiad
 [[propozycja-pracy|Dopowiada część wspólnego zdania]]. To, czego pragnęła, uważała za niemożliwe.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Outis trafia w sedno granicy między plażą a łachą jednym zdaniem: granica wody jest jak cięta nożem — wiadomo, co to za miejsca. Dalej patrzy na śmieci w Zaułkach razem ze wszystkimi ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+Przy warsztacie Outis podejrzewa Mikę i Raina o szpiegostwo pod wiarygodną przykrywką i żąda przedstawienia się. [[faust|Faust]] ucina, że to osoby, z którymi tym razem współpracują, a Rain sprawdza wizytówkę LCC B.
+}}
+
+{{opracowanie
+Outis zna się na warsztacie po wojnie i krzyczy „Rozproszyć się na boki!”, gdy krab z kontenerem runie na załogę. Potem podejrzewa Mikę i Raina o szpiegostwo pod przykrywką.
+}}
+
+{{opracowanie
+Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierownik, a jej zagrywka omal nie zabija Sinclaira — element szkolenia.
+}}
+
+
+
 ## Relacje
 
 {{opracowanie

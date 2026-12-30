@@ -4,7 +4,6 @@ slug: wyobrazony-poborca-3-klasy-t-corp
 tytul: Wyobrażony Poborca 3. klasy T Corp.
 tagi_karty: [T Corp.]
 dzielnice: [dystrykt-11]
-frakcje: [n-corp]
 miejsca: [laboratorium-k-corp]
 utworzono: 2026-12-21
 ---

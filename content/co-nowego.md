@@ -1,3 +1,39 @@
+## 2026-12-30 — Siatkówka plażowa i pole plazmowe
+
+[[dante|Dante]] urządza siatkówkę plażową, by zbliżyć [[ishmael|Ishmael]] do reszty, a [[don-quixote|Don Quixote]] znajduje piłkę wśród wyrzuconego przez wodę złomu. Gra kończy się, gdy piłka kopnięta przez [[heathcliff|Heathcliffa]] pęka na niewidzialnym polu plazmowym granicy Gniazda — zabezpieczeniu oddzielającym Gniazdo od Zaułków ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+
+## 2026-12-29 — Stocznia Trzonowiec i kamerton
+
+W Stoczni Trzonowiec [[olga|Olga]] spada na głowę [[ostry-smieciokrab|króla śmieciokrabów]] z harpunem, a [[mika|Mika]] wycenia [[mephistopheles|Mephistophelesa]]: wszystko do rozbiórki prócz silnika. [[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów, a przy przeróbce na wieść o kamertonie rezonansowym żąda zmiany kolejności — najpierw Złote Gałęzie w innych filiach ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+
+## 2026-12-29 — Śmieciokraby i warsztat nad jeziorem
+
+Po walce w górach złomu [[ishmael|Ishmael]] wykłada, czym są [[ostry-smieciokrab|śmieciokraby]]: bestie, które przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń. Sama chodzi z ponurą miną i urywa zdanie o ważniejszej, groźniejszej rzeczy. Przy warsztacie zjawiają się [[mika|Mika]] i [[rain|Rain]], a [[faust|Faust]] wyjaśnia cel: [[u-corp|U Corp.]] to Gniazdo ze statków na [[wielkie-jezioro|Wielkim Jeziorze]], dokąd [[mephistopheles|Mephistopheles]] nie dotrze. [[vergilius|Vergilius]] zdradza umowę na przeróbkę autobusu ([[smieciokraby|Śmieciokraby?]]).
+
+## 2026-12-28 — Plaża za tunelem i zielona łacha
+
+Po dwóch tygodniach jazdy przez korki Gniazda [[plaza-za-tunelem|Mephistopheles]] wyjeżdża za tunelem nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]], a [[vergilius|Vergilius]] wyjawia cel ostateczny: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. [[ishmael|Ishmael]] na tę nazwę milknie posępnie. Zamiast kąpieli czeka punkt pośredni — zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie porusza się radio, a zza sterty wstaje śmieciokrab ([[zielona-lacha|Łacha złomu]]).
+
+## 2026-12-28 — Imiona i tytuły wprost z pierwowzorów
+
+W imionach Canto IV słychać książki, z których przyszły: [[demian-uczen|Demian]] to w powieści Hermanna Hessego Max Demian, kolega Emila Sinclaira, a [[kolo-dziewieciu|Koło Dziewięciu]] powtarza nazwę literackiego Guinhoe z 1933 roku. [[mephistopheles|Mephistopheles]] nosi imię demona z tradycji faustowskiej, a [[los-mariachis|Los Mariachis]] — meksykańskich muzyków w haftowanych strojach. W sprzętach [[galaz-drzewa-poznania|Gałąź Drzewa Poznania]] niesie drzewo poznania z ogrodu Eden, [[to-pathos-mathos|To Pathos Mathos]] — naukę przez cierpienie z chóru *Agamemnona*, [[kraina-zludzen|Kraina Złudzeń]] — krainę snu Jia Baoyu, a [[la-sangre-de-sancho|La Sangre de Sancho]] znaczy po hiszpańsku „Krew Sancha”. [[dongrang|Dongrang]] to pseudonim dramaturga Yu Chi-jina z Guinhoe, a jego sekretarz [[samjo|Samjo]] — bohater sztuki tego samego autora.
+
+## 2026-12-28 — Płaczące Coś i prawdziwe imię Docierania
+
+Alfonso ujawnia [[osobliwosc|Płaczące Coś]] jako samą Osobliwość K Corp., a [[lustro|Lustro Yi Sanga]] dostaje prawdziwe imię — [[docieranie|Docieranie]], bo serce dociera do serca. [[wymazywanie-pamieci|Wymazywanie pamięci]] po finale nie działa na Dantego, który pamięta i milczy. Urwane zdanie o warunku otrzymania Gałęzi znajduje swój finał w wątku [[polujacy-na-zlote-galezie|polujących na Złote Gałęzie]], a [[kamery-w-gniezdzie|kamery w Gnieździe]] wyjaśnia pasza audiowizualna odtwarzana w sali projekcyjnej. Droga [[klient-i-galaz|klienta i Gałęzi]] biegnie aż po firmową kolację, przy której Demian zagaduje Dantego o gwieździe i obietnicy narysowania baranka.
+
+## 2026-12-28 — Głos Dongbaek i rozmowa na pokładzie
+
+Głos [[dongbaek|Dongbaek]] w [[docieranie|Docieraniu]] wraca do Yi Sanga w białym kwadracie, a [[vergilius|Vergilius]] przy [[wszyscy-wysiadac|Wszyscy wysiadać]] każe Grzesznikom wysiąść, zanim zegar zdąży się obrócić do końca. Śmierć Dongranga i wymazanie pamięci zamykają drogę [[limbus-company|Limbus Company]]; [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]] zostaje z otwartym losem po śmierci Dongbaek, a na pokładzie [[mephistopheles|Mephistophelesa]] Dante milczy, pamiętając wszystko.
+
+## 2026-12-28 — Głosy finału wracają do pracowni łez
+
+Po finale [[docieranie|Canto IV]] głosy [[hong-lu|Hong Lua]] — listy Yi Sanga jako prośba o pomoc — [[sinclair|Sinclaira]], [[faust|Faust]], [[vergilius|Vergiliusa]], [[ishmael|Ishmael]] i [[ryoshu|Ryōshū]] mówią w czasie rzeczywistym, choć wcześniej kończyły się na pracowni łez. Głos [[kromer|Kromer]] wraca tylko w paszy Dongranga.
+
+## 2026-12-28 — Podniesieni przez Gałąź i ciało obce pod poborcą
+
+Pracownicy podniesieni przez Złotą Gałąź i dwie odmiany Dongranga w Głębi wracają w [[k-corp|K Corp.]]; Kamelia Dongbaek i odrodzony sprzęt Marile’a — w [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]]; anomalie lochu etapu 4-54 — w [[lobotomy-corporation|dawnym L Corp.]]. [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażony Poborca]] nie jest pracownikiem N Corp.: to ciało obce podszyte pod poborcę T Corp. W [[wieczor-romantechniki|Wieczorze Romantechniki]] sen miesza się z jawnym osądem Gniazda, w [[spelniona-umowa|Spełnionej umowie]] warunki stoją obok treści, której nikt nie ujawnia, a w [[kuchnia-przetrwania|Kuchni przetrwania]] pomocnicy wynoszą ogień na ciemną stronę.
+
 ## 2026-12-27 — Finał Canto IV: Docieranie i wymazanie pamięci
 
 W głębi Yi Sang wciąż tkwi w białym kwadracie, a Sang Yi i głos Dongbaek mówią mu, że skrzydła odbite w Lustrze są jego możliwościami; prawdziwe imię techniki brzmi Docieranie, bo sprawia, że serce dociera do serca ([[docieranie|Etap 4-54]]). Po śmierci Dongranga Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci Grzeszników — tylko Dante pamięta mimo wymazania i milczy ([[wymazanie-pamieci|Etap 4-54]]). Yi Sang żegna nowych przyjaciół słowem na koniec i wierszem o niewidocznym kwiecie ([[slowo-na-koniec-yi-sanga|Etap 4-54]]), a przy kolacji w Gnieździe K Corp. Demian zagaduje Dantego o gwieździe i obiecanym baranku ([[gdzies-w-gniezdzie-k-corp|Etap 4-54]]). Piętro 3 lochu kończy Spotkanie 33 z bossem Rozkwitłe E.G.O::Rządca. Do tego lustrzany [[pracownik-ekscyzji-3-klasy-k-corp-hong-lu|Pracownik ekscyzji 3. klasy K Corp.]] Hong Lua oraz wyłączny sprzęt E.G.O Outis [[czarna-lodyga|Czarna Łodyga]].

@@ -308,6 +308,26 @@ Porównuje zajadłość Anomalii z tym, co pamięta z kolei. Podejrzewa zatrucie
 [[propozycja-pracy|Słyszy w obietnicy firmy echo bajki o życzeniach]]. Nie rozumie, po co Yi Sang wsiadł do autobusu, skoro nie wierzył w spełnienie własnego marzenia.
 }}
 
+### Intervallo II
+
+{{opracowanie
+Heathcliff szydzi z marzeń o plaży łagodnie: siatkówka z Don Quixote to może być niezła zabawa. Na łasze nie dowierza, że radio się poruszyło — aż krótki krzyk i widok potwora na stercie złomu każą patrzeć wszystkim ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+Heathcliff pyta wprost, co to za robalo-kraby, a [[gregor|Gregor]] odgryza się o manii prześladowczej. Zaraz potem przy warsztacie zjawiają się Mika i Rain, a [[ishmael|Ishmael]] wykłada, czym są śmieciokraby.
+}}
+
+{{opracowanie
+Heathcliff słyszy od Olgi, że rozwalić trzeba łeb, a przy przeróbce kłóci się z [[ishmael|Ishmael]] o to, czy powroty dzięki Zegarowemu Łbu znaczą, że zima im nie grozi.
+}}
+
+{{opracowanie
+Heathcliff nie wytrzymuje mamrotania Ishmael i kopie piłkę z taką siłą, jakby chciał ją rozsadzić; źle wycelowana leci aż na granicę piaszczystej plaży Gniazda.
+}}
+
+
+
 ## Relacje
 
 {{opracowanie

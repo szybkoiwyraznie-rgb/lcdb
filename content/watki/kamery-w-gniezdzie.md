@@ -46,3 +46,9 @@ Trzy [[dron-filmujacy-k-corp|drony filmujące]] pojawiają się obok [[spizowy-b
 {{opracowanie
 [[odzyskanie|Yi Sang pyta o brak wsparcia]] po napadzie na laboratorium. Dongrang odpowiada, że trzeba ukryć zamach w sercu Gniazda. Yi Sang odróżnia tę sprawę od wcześniejszej, w którą wplątano niewinne Pióra. Dyrektor mówi o przemilczeniu napaści na pracownię. Nie wyjaśnia, kto oglądał obrazy z ulicy.
 }}
+
+## Pasza w sali projekcyjnej
+
+{{opracowanie
+W [[pak|Pąku]] odpowiedź przychodzi częściowo: [[dongrang|Dongrang]] każe odtworzyć dzisiejszą paszę audiowizualną — nagranie z dronów z walki z [[anomalie|Anomalią]] na środku ulicy Gniazda — w sali projekcyjnej, przed Zasłoną. Ujawnia, że ucieczka Anomalii nie była jego planem, lecz eksperymentem, w którym brał pod uwagę porażkę; obserwuje Grzeszników dłużej, niż mogłoby się wydawać, i nazywa siebie ich wielbicielem. Kto jeszcze ogląda paszę poza Dongrangiem, opowieść nie mówi.
+}}

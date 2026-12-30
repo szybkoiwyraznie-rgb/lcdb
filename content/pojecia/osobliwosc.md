@@ -147,3 +147,7 @@ W [[sala-projekcyjna|sali projekcyjnej]] [[dongrang|Dongrang]] nazywa źródło 
 {{opracowanie
 [[pak|W Pąku]] [[dongrang|Dongrang]] chwali się, że rekordowy poziom łez zawdzięcza także ucieczce Anomalii na ulicę Gniazda — eksperymentowi, który sam urządził, i ludziom N Corp., dzięki którym zdobyto świeżą paszę audiowizualną. Łzy popłynęły przez to znacznie obficiej.
 }}
+
+{{opracowanie
+[[wymazanie-pamieci|Po finale]] Alfonso ujawnia wprost: „Płaczące Coś… to sama Osobliwość K Corp. i ściśle tajna informacja, która w żadnym razie nie może wyjść na zewnątrz”. Widziane w laboratorium to nie ono samo, tylko jego potomek; tak cennego oryginału nie powierza się „jakiemuś badaczowi bez korzeni”. Po procedurze wymazania pamięci Grzesznicy pamiętają, że widzieli w laboratorium coś, ale nie potrafią sobie przypomnieć, co to było, jak pozyskuje się łzy ani jak produkuje się pociski HP.
+}}

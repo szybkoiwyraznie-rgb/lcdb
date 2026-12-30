@@ -6,7 +6,8 @@ oznaczenie: Canto IV
 rodzaj_rozdzialu: canto
 czas_akcji: "984-05"
 numer: 7
-status: w-toku
+status: rozegrane
+nastepny: intervallo-ii-m-o-r-z-e
 epizody: [klient-i-galaz]
 postacie: [dante, yi-sang, faust, vergilius, charon, hong-lu, ishmael, don-quixote, gregor, sinclair, rodion, meursault, heathcliff, outis, ryoshu, uciekajacy-obywatel, samjo, dongrang, shrenne, niko, ran]
 frakcje: [lcb, limbus-company, k-corp, lcc, lobotomy-corporation, j-corp, d-corp, dzial-ulepszania-zasobow-zywnosci, los-mariachis, sojusz-wyzwolenia-techniki, warsztat-rozany-klucz]
@@ -79,4 +80,20 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 
 {{opracowanie
 [[propozycja-pracy|Ryōshū pyta o zerwaną przyjaźń]]. Na pustym biurku widziała imię Yi Sanga. Kiedy pytania schodzą na powody przyjęcia pracy w Limbus Company, Faust ucina rozmowę.
+}}
+
+{{opracowanie
+W [[sala-projekcyjna|sali projekcyjnej]] Dongbaek ujawnia Zasłonę i źródło ampułek: kadź pełną łez, do której Samjo skacze i nie wynurza się. W [[pak|Pąku]] Dongrang odtwarza paszę audiowizualną z Gniazda i rozlicza Dongbaek z dawnego Koła; Dongbaek rozkwita Kamelią, a Dongrang przebija ją Złotą Gałęzią.
+}}
+
+{{opracowanie
+Złota Gałąź przebudowuje laboratorium i podnosi zmarłych pracowników ([[nic-4-49|Nic]]; [[wiez|Więź]]), a drużyna wchodzi do [[glebia-jazni|Głębi Jaźni Yi Sanga]], by odegrać jego dawną sztukę o Kole Dziewięciu ([[kolo-dziewieciu-we-wspomnieniach|Koło Dziewięciu we wspomnieniach]]). W inscenizacji Koło więdnie i płonie: Dongrang przyznaje, że sprzedał je Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców ([[wienace-kolo-dziewieciu|Więdnące Koło]]).
+}}
+
+{{opracowanie
+W [[kwadratowy-pokoj|kwadratowym pokoju]] Hermann chce od Yi Sanga zniszczenia światów lustra i szyby; po odstawieniu suplementów Yi Sang widzi, że pokój nigdy nie był zamknięty, i wychodzi poza biały kwadrat ([[korytarz-gdzies-w-n-corp|korytarz N Corp.]]). W [[docieranie|Docieraniu]] jego Lustro dostaje prawdziwe imię — sprawia, że serce dociera do serca — a skrzydła odbite w zwierciadle wyrastają z niego samego.
+}}
+
+{{opracowanie
+Po śmierci Dongranga Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i wymazuje Grzesznikom pamięć o nim; tylko Dante pamięta mimo wymazania i milczy ([[wymazanie-pamieci|Wymazanie pamięci]]). Yi Sang żegna nowych przyjaciół słowem na koniec, a przy firmowej kolacji w Gnieździe Demian zagaduje Dantego o Lustrze, gwieździe i obietnicy narysowania baranka ([[gdzies-w-gniezdzie-k-corp|Gdzieś w Gnieździe K Corp.]]).
 }}

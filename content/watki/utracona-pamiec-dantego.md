@@ -122,3 +122,9 @@ Kiedy Faust pyta o [[zapiski-dantego|zapiski]], Dante mówi o nieznanych słowac
 {{opracowanie
 [[faust|Faust]] jest ciekawa, co Dante powie o [[znany-bol|decyzji ratowania ludzi]], kiedy przypomni sobie wszystko. Mówi o tej chwili, jakby miała nadejść. Nie zdradza, czy zna dawne poglądy Kierownika ani jak miałby odzyskać pamięć ([[talent-i-geniusz|Talent i geniusz]]).
 }}
+
+## Wymazanie, które nie zadziałało
+
+{{opracowanie
+[[wymazanie-pamieci|Po finale]] Alfonso wymazuje Grzesznikom wspomnienia o Płaczącym Czymś: o tym, co widzieli w laboratorium, jak pozyskuje się łzy i jak produkuje się pociski HP. Dante pamięta mimo wymazania; w narracji myśli nawet o przywróceniu cudzych wspomnień cofając zegar, lecz postanawia milczeć. Dlaczego wymazanie na nim nie podziałało, opowieść zostawia otwarte ([[wymazywanie-pamieci|Wymazywanie pamięci]]).
+}}

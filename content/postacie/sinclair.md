@@ -271,7 +271,7 @@ Wtedy pojawia się [[demian-uczen|Demian]] — i to on, nie Kromer, mówi rzeczy
 }}
 
 {{opracowanie
-Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca pierwszej lepszej koleżance, przed kimś, kto mógłby zrozumieć, milczy — i to jest jego prawdziwa tragedia ([[sinclair|Sinclair]]).
+Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca pierwszej lepszej koleżance, przed kimś, kto mógłby zrozumieć, milczy — i to jest jego prawdziwa tragedia (Sinclair).
 }}
 {{opracowanie
 W [[szyb-wentylacyjny|Szybie wentylacyjnym]] Sinclair po raz pierwszy mówi o sobie bez usprawiedliwienia. Zatrzymuje się w połowie drogi i wie, że to ostatnia szansa: „Jeśli została mi ostatnia szansa, żeby zawrócić, to była właśnie ta chwila”. I przyznaje, dlaczego nie zawraca: „Ale nagle ogarnęła mnie zła ciekawość. Po raz pierwszy poczułem, że wkraczam do tego samego świata, w którym żyją złoczyńcy”. To nie Kromer go tam zaciągnęła — wszedł sam, bo chciał zobaczyć ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
@@ -361,6 +361,30 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 {{opracowanie
 [[propozycja-pracy|Zaczyna pytać o powód zatrudnienia Yi Sanga]], ale zaraz rozszerza pytanie na wszystkich. Czy każde z nich usłyszało tę samą propozycję?
 }}
+
+{{opracowanie
+[[docieranie|W głębi zaczyna mówić o Yi Sangu]] — „Z panem Yi Sangiem jest coraz…” — lecz zdania nie dokańcza; myśl przejmuje Hong Lu.
+}}
+
+### Intervallo II
+
+{{opracowanie
+Sinclair widzi Wielkie Jezioro po raz pierwszy w życiu — znał je tylko ze słyszenia. Chętnie zostałby przy autobusie zamiast pociągu Warp, a gdy plaża okazuje się tylko przystankiem po drodze do łachy, żałuje nadziei: gdyby nic nie wiedzieli, przynajmniej nie byłoby rozczarowania ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+Sinclair tłumaczy reszcie, że „C.T.” od [[ryoshu|Ryōshū]] znaczy pytanie, co to takiego, gdy przy warsztacie zjawiają się Mika i Rain. [[outis|Outis]] podejrzewa szpiegów, lecz [[faust|Faust]] ucina: współpracują.
+}}
+
+{{opracowanie
+Sinclair krzyczy „Tam! Na zewnątrz!”, gdy krab z kontenerem runie na załogę, a mutanci wyglądają mu jak Anomalia albo Zniekształcenie. Przy przeróbce powstrzymuje [[rodion|Rodion]] przed straszeniem innych ramieniem.
+}}
+
+{{opracowanie
+Sinclair wątpi, czy łachę można nazwać plażą, a zagrywka Outis omal go nie zabija — to element szkolenia. Przy grze słucha mamrotania Ishmael o wielorybach i kompasie.
+}}
+
+
 
 ## Relacje
 

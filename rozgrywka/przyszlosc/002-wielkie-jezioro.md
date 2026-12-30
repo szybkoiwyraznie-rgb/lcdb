@@ -6,7 +6,9 @@ zrodlo: "LC_3_4-5 — Notatki Dantego (archiwum 124 wycofane w całości do tego
 data_w_opowiesci: "984.5.29"
 powod: "Wielkie Jezioro jest celem późniejszej wyprawy; dotąd padło tylko w tych notatkach, nigdy w scenie."
 warunek: "Scena albo zapis prowadzą wyprawę nad Wielkie Jezioro albo bohaterowie mówią o nim jako o miejscu, do którego płyną."
-stan: czeka
+stan: wypuszczone
+karta: wielkie-jezioro
+wypuszczono: 2026-12-28
 utworzono: 2026-12-07
 ---
 

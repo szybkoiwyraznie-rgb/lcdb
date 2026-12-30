@@ -10,6 +10,13 @@ tagi: [anomalie, l-corp]
 watki: [kamery-w-gniezdzie, surowe-kury]
 utworzono: 2026-11-28
 interpretacje:
+  - data: "2026-12-28 23:59"
+    fragment: "Czym jest Anomalia"
+    zmiana: "Loch etapu 4-54 pokazuje Anomalie z dawnymi oznaczeniami L Corp. (T, HE, F) spotykane dziś; oznaczenia przetrwały, przydział klas dziś pozostaje otwarty."
+    pewnosc_poprzedniego: 55
+    pewnosc: 65
+    poprzednio: |
+      Dante notuje go z zastrzeżeniem: „podobno” i „chyba”, a wiedzę o nim ma od [[yuri|Yuri]], która w L Corp. pracowała, zanim Skrzydło upadło. Skoro klasy przyznawano według ilości pozyskiwanej energii, a [[anomalie|Anomalie]] „nie umierają” i dalej dają energię, podział najpewniej przetrwał razem z nimi — ale opowieść nie pokazała dotąd żadnej Anomalii z przypisaną klasą ([[enkefalina|Enkefalina]]; [[skrzydla|Skrzydła]]).
   - data: "2026-12-12 23:59"
     fragment: "Anomalie w Filii D-02"
     zmiana: "W chwili śmierci Ayi nikt nie podaje nazwy napastnika."
@@ -187,8 +194,8 @@ Limbus Company chyba dzieli je według tych samych klas.
 Dante próbuje zamknąć [[anomalie|Anomalie]] w jednym zdaniu i przyznaje, że nie umie: „Wciąż chyba nie umiem powiedzieć, czym właściwie jest Anomalia.” Jego własna próba brzmi ostrożnie — to „istoty o wyglądzie zupełnie niepodobnym do ludzi czy zwierząt i o niestworzonych zdolnościach”, których kształt i moce „są dosłownie »anomalią«: czymś, co nie mieści się w żadnej normie”. Odpowiedź [[faust|Faust]] zamyka drogę do definicji: „Anomalia to po prostu Anomalia. Proszę nie próbować definiować jej według żadnych norm.” Wpis z 5 maja dokłada jednak konkret: w dawnym [[lobotomy-corporation|L Corp.]] Anomalie dzielono „na pięć klas”, a klasy przyznawano „według wydajności pozyskiwania energii” — i [[limbus-company|Limbus Company]] „chyba dzieli je według tych samych klas” ([[yuri|Yuri]]; [[pierwszy-loch|Pierwszy loch]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy podział Anomalii na pięć klas obowiązuje także dziś?"
-Dante notuje go z zastrzeżeniem: „podobno” i „chyba”, a wiedzę o nim ma od [[yuri|Yuri]], która w L Corp. pracowała, zanim Skrzydło upadło. Skoro klasy przyznawano według ilości pozyskiwanej energii, a [[anomalie|Anomalie]] „nie umierają” i dalej dają energię, podział najpewniej przetrwał razem z nimi — ale opowieść nie pokazała dotąd żadnej Anomalii z przypisaną klasą ([[enkefalina|Enkefalina]]; [[skrzydla|Skrzydła]]).
+{{model pewnosc=65 pytanie="Czy podział Anomalii na pięć klas obowiązuje także dziś?"
+Dante notuje go z zastrzeżeniem: „podobno” i „chyba”, a wiedzę o nim ma od [[yuri|Yuri]], która w L Corp. pracowała, zanim Skrzydło upadło. Skoro klasy przyznawano według ilości pozyskiwanej energii, a [[anomalie|Anomalie]] „nie umierają” i dalej dają energię, podział najpewniej przetrwał razem z nimi — a loch etapu 4-54 pokazuje dziś Anomalie z dawnymi oznaczeniami L Corp.: [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]] (T-04-11-20), [[skolopendra-porazajaca|Skolopendra Porażająca]] i [[wloczega-lis|Włóczęga Lis]] (HE) oraz [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]] (F-01-11-12) — oznaczenia przetrwały więc razem z nimi ([[enkefalina|Enkefalina]]; [[skrzydla|Skrzydła]]). Czy ktoś dziś przydziela klasy według wydajności energii, opowieść nie pokazuje.
 }}
 ## Potwory
 

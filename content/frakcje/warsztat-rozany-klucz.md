@@ -14,6 +14,10 @@ utworzono: 2026-12-12
 [[dante|Dante]] wymienia Różany Klucz jako przykład [[warsztaty|Warsztatu]], którego [[fikserzy|Fikserzy]] podejmują się także zleceń bojowych. W biurze jest dość pracy, żeby zatrzymać człowieka na długo po końcu zmiany.
 }}
 
+{{opracowanie
+Szefową warsztatu jest [[szef-warsztatu-rozany-klucz-rodion|Rodion]], która gra w karty w przerwie obiadowej i przynosi zlecenia z zewnątrz, gdy reszta robi robotę.
+}}
+
 ## W Światach Lustrzanych
 
 {{opracowanie

@@ -877,6 +877,49 @@ test('Przeciwnicy oraz Anomalie i Zniekształcenia: osobne typy, szkielet strony
     { etap: '1-2', epizod: 'e2', rozdzial: 'canto-i', ciosy: ['Pchnięcie'] },
   ]);
 
+  // Kolizja numerów etapów między rozdziałami (Intervallo I i II): o scenie etapu z zestawienia
+  // rozstrzyga slug rozdziału w nazwie archiwum, nie kolejność globalna scen.
+  const kolizjaStrony = [
+    { typ: 'epizod', slug: 'ea', rozdzial: 'intervallo-a' },
+    { typ: 'epizod', slug: 'eb', rozdzial: 'intervallo-b' },
+    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, epizod: 'ea' },
+    { typ: 'scena', slug: 'sb2', numer_sceny: '2', kolejnosc: 9, epizod: 'eb' },
+  ];
+  const kolizjaZapisy = new Map([
+    ['rozgrywka/zapisy/2026-01-03-003-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy B\n'],
+    ['rozgrywka/zapisy/2026-01-04-004-intervallo-a-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy A\n'],
+  ]);
+  const kolizja = starciaZZestawien(kolizjaZapisy, kolizjaStrony);
+  assert.deepEqual(kolizja.get('Nowy A'), [{ etap: '2', epizod: 'ea', rozdzial: 'intervallo-a', ciosy: [] }]);
+  assert.deepEqual(kolizja.get('Nowy B'), [{ etap: '2', epizod: 'eb', rozdzial: 'intervallo-b', ciosy: [] }]);
+  // Zestawienie nazywa rozdział bez sceny o tym numerze: etap nie łapie sceny innego rozdziału
+  // (przypadek ochroniarzy z Etapu 2 Intervallo I, gdy Intervallo II ma własną scenę „2”).
+  const kolizjaStronyBezScenyB = [
+    { typ: 'epizod', slug: 'ea', rozdzial: 'intervallo-a' },
+    { typ: 'epizod', slug: 'eb', rozdzial: 'intervallo-b' },
+    { typ: 'scena', slug: 'sa2', numer_sceny: '2', kolejnosc: 5, epizod: 'ea' },
+    { typ: 'scena', slug: 'sb3', numer_sceny: '3', kolejnosc: 9, epizod: 'eb' },
+  ];
+  const bezSceny = starciaZZestawien(new Map([
+    ['rozgrywka/zapisy/2026-01-05-005-intervallo-b-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy C\n'],
+  ]), kolizjaStronyBezScenyB);
+  assert.deepEqual(bezSceny.get('Nowy C'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
+  // Etap bez fabuły w epizodzie trwającym: deklaracja działa, gdy epizod ma scenę po etapie;
+  // bez późniejszej sceny etap zostaje bez przypisania (ADR 0044).
+  const wTok = [
+    { typ: 'epizod', slug: 'ec', rozdzial: 'intervallo-c', status: 'w-toku', etapy_bez_fabuly: ['2'] },
+    { typ: 'scena', slug: 'sc1', numer_sceny: '1', kolejnosc: 1, epizod: 'ec' },
+    { typ: 'scena', slug: 'sc3', numer_sceny: '3', kolejnosc: 3, epizod: 'ec' },
+  ];
+  const wTokStarcia = starciaZZestawien(new Map([
+    ['rozgrywka/zapisy/2026-01-06-006-intervallo-c-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy D\n'],
+  ]), wTok);
+  assert.deepEqual(wTokStarcia.get('Nowy D'), [{ etap: '2', epizod: 'ec', rozdzial: 'intervallo-c', ciosy: [] }]);
+  const wTokBezSceny = starciaZZestawien(new Map([
+    ['rozgrywka/zapisy/2026-01-06-006-intervallo-c-etap-2-przeciwnicy.md', '### Etap 2 · B\n\n#### Nowy D\n'],
+  ]), wTok.filter((s) => s.slug !== 'sc3'));
+  assert.deepEqual(wTokBezSceny.get('Nowy D'), [{ etap: '2', epizod: null, rozdzial: null, ciosy: [] }]);
+
   // Brama: brak karty, podwójny tytuł i rozdział bez podsekcji w „Starciach”.
   const karty = [
     ...strony,
@@ -993,6 +1036,8 @@ test('Wyłączny Sprzęt bez separatora EGOs zachowuje Erozję i jedną nazwę I
   const tekst = '### Płomień Czwartej Zapałki\r\nSeason 1: Orientation\r\n\r\n*Wyłączny Sprzęt E.G.O Yi Sanga*\r\n- **Erozja E.G.O:** Wszystko… obróci się w popiół.\r\n#### Erozja: Płomień Czwartej Zapałki\r\n#### Pasywka: Iskra\r\n#### Pasywka: Iskra (wersja rozszerzona)';
   assert.equal(rozpoznajRodzajSekcji(tekst), 'ego');
   assert.equal(rozpoznajRodzajSekcji('### Lustrzany Dotyk\nTETH · Zabłąkane Serce · Season 8: Punctum\n\n*E.G.O: Rodion*\n- **Aktywacja E.G.O:** Słowa.'), 'ego', 'podpis „E.G.O: Grzesznik” też jest sygnaturą E.G.O');
+  const [kartaNowegoPodpisu] = rozbierzEgo('### Lustrzany Dotyk\nTETH · Zabłąkane Serce · Season 8: Punctum\n\n*E.G.O: Rodion*\n- **Aktywacja E.G.O:** Słowa.');
+  assert.equal(kartaNowegoPodpisu.grzesznik, 'Rodion', 'rozbiór nowego podpisu odczytuje Grzesznika tak samo jak rozpoznanie rodzaju sekcji');
   assert.notEqual(rozpoznajRodzajSekcji('### Płomień Czwartej Zapałki\nSeason 1: Orientation'), 'ego');
   const [karta] = rozbierzEgo(tekst);
   assert.equal(karta.grzesznik, 'Yi Sanga');

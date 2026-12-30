@@ -389,6 +389,26 @@ Po śmierci [[dongrang|Dongranga]] firma przeprowadza wymazanie pamięci Grzeszn
 Przy kolacji w Gnieździe K Corp. [[demian-uczen|Demian]] zagaduje Dantego o Lustrze zbudowanym dla zabawy, o gwieździe zawieszonej wysoko i o obietnicy narysowania kiedyś baranka; Dante nie potrafi odpowiedzieć i zapomina nawet, co chciał mu powiedzieć ([[gdzies-w-gniezdzie-k-corp|gdzieś w Gnieździe K Corp.]]).
 }}
 
+### Intervallo II
+
+{{opracowanie
+Dwa tygodnie po sprawie w K Corp. Dante męczy się korkami Gniazda i dopiero w tunelu słyszy cel ostateczny wyprawy. Zauważa nagły posępny nastrój Ishmael, lecz zostawia jej chwilę ciszy; plaża budzi w załodze gorączkę odpoczynku, a punkt pośredni gasi ją na zielonej łasze, gdzie Dante jako pierwszy nazywa miejsce pytaniem ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+W [[smieciokraby|górach złomu]] przy warsztacie Dante dziwi się, czemu Mika i Rain mówią o nich jak o klientach, a na widok obskurnego warsztatu zaczyna wątpić w finanse firmy. [[faust|Faust]] wyjaśnia, że cel, [[u-corp|U Corp.]], to Gniazdo ze statków, dokąd Mephistopheles nie dotrze.
+}}
+
+{{opracowanie
+W Stoczni Trzonowiec Dante dowiaduje się, że Mika nie odważy się grzebać w silniku Mephistophelesa, a cała reszta pójdzie do rozbiórki. Przy przeróbce potwierdza prośbę [[yi-sang|Yi Sanga]] o odpoczynek po pierwszym osiągniętym celu.
+}}
+
+{{opracowanie
+Dante ogłasza siatkówkę plażową, by choć na chwilę zająć Ishmael czymś innym i zbliżyć ją do reszty. Piłka pęka na polu plazmowym granicy Gniazda, a plan kończy się klapą.
+}}
+
+
+
 ## Relacje
 
 {{opracowanie

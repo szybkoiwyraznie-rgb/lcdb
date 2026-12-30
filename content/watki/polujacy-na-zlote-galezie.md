@@ -4,10 +4,10 @@ slug: polujacy-na-zlote-galezie
 tytul: Polujący na Złote Gałęzie
 rodzaj_watku: glowny
 stan: w-toku
-postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie, sonya, rodion, saude, faust]
-sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu, czerwona-linia, numer-seryjny, wypchana-chwila, dziura, napad, spelniona-umowa, chce-zyc, sprytny-zloczynca, sala-projekcyjna, pak]
-rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy]
-epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp, filia-j-03]
+postacie: [hermann, gubo, jia-huan, gregor, yuri, dante, vergilius, yi-sang, hong-lu, kromer, sinclair, effie, sonya, rodion, saude, faust, ishmael]
+sceny: [prezent-dla-syna, pamiatka-po-dwoch-osobach, gniazdo-rozpusty, punkt-zbiorki, znana-twarz-na-drodze, bezkresne-wzgorze-trupow, uraz-kromer, przybycie-demiana, pierwszy-znalazca, wnetrze-lodowego-zamku, gdzies-w-zauolkach, umowa-z-k-corp, odzyskanie, wiek-czlowieka, glos-ze-zlomu, czerwona-linia, numer-seryjny, wypchana-chwila, dziura, napad, spelniona-umowa, chce-zyc, sprytny-zloczynca, sala-projekcyjna, pak, plaza-za-tunelem, zielona-lacha]
+rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iv-niezmienny, canto-iii-unikajacy, intervallo-ii-m-o-r-z-e]
+epizody: [etap-filia-d-02, kasyno, lombard, klient-i-galaz, gniazdo-k-corp, filia-j-03, lacha-zlomu]
 frakcje: [g-corp, limbus-company, k-corp, d-corp, j-corp, n-corp, nagel-und-hammer, jurodiwi]
 pojecia: [zlote-galezie, anomalie]
 tagi: [galaz, hermann, zdrada, g-corp]
@@ -71,6 +71,14 @@ Hermann trąca stopą głowę Yuri leżącą na ziemi.
 
 {{opracowanie
 W filii D-02, gdy głowa [[yuri|Yuri]] wypluwa złotą gałązkę, odzywają się nieznani: „Szukaliście Gałęzi?”. Z tłumu wyłania się [[hermann|Hermann]] i stawia warunki: jej ludzie potrzebują Gałęzi, Grzesznicy potrafią je znajdować, Grzesznicy nie umierają, ale „my… będziemy was zabijać”. Towarzyszą jej [[gubo|Gubo]], dawny znajomy [[yi-sang|Yi Sanga]], oraz [[jia-huan|Jia Huan]], starszy brat [[hong-lu|Hong Lu]]. „Złotą Gałąź bezpiecznie zabierzemy sami”, mówi Hermann, i oddział traci gałąź sprzed nosa. Spotkanie kończy Jia Huan: dwa klaśnięcia i zapadająca czerń ([[prezent-dla-syna|Prezent dla syna]]).
+}}
+
+{{opracowanie
+Po sprawie w K Corp. [[vergilius|Vergilius]] nazywa wreszcie cel ostateczny wyprawy: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. Dotąd trasa wiązała się z losami pasażerów bez podawania celu ([[nucenie|Nucenie]]); teraz [[ishmael|Ishmael]] reaguje na nazwę jak na wyrok — pyta, czy to już jej kolej ([[plaza-za-tunelem|Plaża za tunelem]]).
+}}
+
+{{opracowanie
+Przy przeróbce autobusu w Stoczni Trzonowiec [[ishmael|Ishmael]] żąda zmiany kolejności: najpierw Złote Gałęzie w innych filiach, a wyprawa do Jeziora ma ruszać dopiero po odpowiednio długim czasie ([[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
 
 ## Druga grupa
@@ -158,4 +166,10 @@ Wcześniej wzorzec był ten sam, tylko mniejszy: przy pierwszej operacji w pobli
 
 {{opracowanie
 [[sprytny-zloczynca|Ishmael i Gregor]] podejrzewają, że Gałąź wróciła z Dongbaek do laboratorium. Ich rozumowanie zależy od tego, czy badacze rzeczywiście korzystają z jej Tłumienia. Nie widzą jeszcze ani Gałęzi, ani jej posiadaczki.
+}}
+
+## Po śmierci Dongranga
+
+{{opracowanie
+[[wymazanie-pamieci|Po śmierci Dongranga]] wszystkie umowy tracą moc, a jedynym warunkiem otrzymania Złotej Gałęzi było… — zdanie urywa się w zapisie i opowieść nie dokańcza, na jakich warunkach Gałąź miała trafić do załogi. Alfonso przedstawia Dongranga jako samowolnego pracownika i wymazuje Grzesznikom pamięć o Płaczącym Czymś; Dante pamięta mimo wymazania i milczy.
 }}

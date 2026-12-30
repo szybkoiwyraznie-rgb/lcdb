@@ -157,6 +157,10 @@ Ta sama technologia przeżyła firmę w [[podziemia-kasyna|podziemiach kasyna]] 
 W [[filia-k-02|filii K-02]] pod Calw do znanych już Peccatulum dołączają [[peccatulum-luxuriae|Peccatulum Luxuriae]] i [[peccatulum-superbiae|Peccatulum Superbiae]]. Na pierwszym piętrze obie istoty występują u boku [[peccatulum-irae|Peccatulum Irae]].
 }}
 
+{{opracowanie
+W lochu etapu 4-54 w Głębi Jaźni Yi Sanga trafiają się także anomalie z oznaczeniami dawnego L Corp.: [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]] (T-04-11-20), [[skolopendra-porazajaca|Skolopendra Porażająca]] (HE, T-02-11-04), [[wloczega-lis|Włóczęga Lis]] (HE, T-02-11-03) oraz [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]] (F-01-11-12) wsparty [[wrozkiowe-wino|Wróżkowym Winem]].
+}}
+
 ## W Światach Lustrzanych
 
 {{opracowanie

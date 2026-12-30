@@ -152,3 +152,9 @@ W drodze przez Gniazdo K Corp. [[pierwszy-znalazca|Vergilius]] mówi, że z prop
 {{opracowanie
 [[propozycja-pracy|Grzesznicy rozpoznają tę samą obietnicę]]. Każde słyszało w niej własne pragnienie. Gregor pyta, ile firma musiała o nich wiedzieć. Faust zna też granicę rozmowy. Szczegóły umowy mają pozostać tajemnicą.
 }}
+
+## Po śmierci Dongranga
+
+{{opracowanie
+Wraz ze śmiercią [[dongrang|Dongranga]] wszystkie umowy straciły moc, a jedynym warunkiem otrzymania Złotej Gałęzi było… — zdanie urywa się w zapisie. Alfonso z K Corp. przedstawia Dongranga jako samowolnego pracownika i przeprowadza wymazanie pamięci o Płaczącym Czymś: Grzesznicy zapominają, co widzieli, jak pozyskuje się łzy i jak produkuje się pociski. Dante pamięta mimo wymazania i postanawia milczeć ([[wymazanie-pamieci|Wymazanie pamięci]]).
+}}

@@ -57,7 +57,22 @@ interpretacje:
     pewnosc: 100
     poprzednio: |
       Nieznajomy, który zjawia się w [[ciemny-las|ciemnym lesie]], gdy przybysze z [[mephistopheles|autobusu]] już leżą, a [[dante|Dante]] czeka na śmierć. Zapis nie podaje jego imienia — nazywa go tylko po wyglądzie. [[pantera|Pantera]] rozpoznaje go i nazywa „Szkarłatnym Spojrzeniem”. Jednym atakiem rani [[lew|Lwa]] i [[wilk|Wilka]], odcinając im „tylko rękę i nogę”, i każe Panterze zabrać ich i uciekać. Z takimi ranami „góra uzna”, że trójka zrobiła, co do niej należało, więc mają je traktować „jak ordery”.
+  - data: "2026-12-28 23:59"
+    fragment: "Podróż"
+    zmiana: "W tunelu nad Wielkie Jezioro Vergilius nazywa cel ostateczny, a Ishmael reaguje, jakby miejsce było jej przeznaczeniem."
+    pewnosc_poprzedniego: 55
+    pewnosc: 70
+    poprzednio: |
+      Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce.
+  - data: "2026-12-29 23:59"
+    fragment: "Podróż"
+    zmiana: "Warsztat i umowę na przeróbkę autobusu załatwiono zawczasu, zanim załoga usłyszała o celu."
+    pewnosc_poprzedniego: 70
+    pewnosc: 75
+    poprzednio: |
+      Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce. W drodze nad Wielkie Jezioro cel ostateczny — filię L Corp. w U Corp. — wyjawia dopiero w tunelu, a Ishmael reaguje tak, jakby to miejsce było o niej: pyta, czy to już jej kolej. Przewodnik, który trzymał cel w tajemnicy do samego tunelu i pozwolił jej zareagować bez ostrzeżenia, najpewniej wie więcej o związkach trasy z pasażerami, niż mówi.
 utworzono: 2026-11-27
+
 ---
 
 ## Portret
@@ -128,8 +143,8 @@ Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów
 Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
-{{model pewnosc=55 pytanie="Czy Vergilius z góry zna związek każdego Grzesznika z trasą?"
-Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce.
+{{model pewnosc=75 pytanie="Czy Vergilius z góry zna związek każdego Grzesznika z trasą?"
+Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce. W drodze nad Wielkie Jezioro cel ostateczny — filię L Corp. w U Corp. — wyjawia dopiero w tunelu, a Ishmael reaguje tak, jakby to miejsce było o niej: pyta, czy to już jej kolej. Przy warsztacie nad Jeziorem przyznaje, że odpowiedni warsztat znaleziono zawczasu i zawarto umowę na przeróbkę autobusu — cel przygotowany, zanim załoga o nim usłyszała. Przewodnik, który trzymał cel w tajemnicy do samego tunelu i pozwolił jej zareagować bez ostrzeżenia, najpewniej wie więcej o związkach trasy z pasażerami, niż mówi.
 }}
 
 {{opracowanie
@@ -226,8 +241,31 @@ Udziela szczegółowej odpowiedzi na pytanie o własność Gałęzi. Kiedy Faust
 }}
 
 {{opracowanie
+[[wszyscy-wysiadac|Gdy w szybę autobusu uderza ciało mężczyzny]], a Charon pyta, czy zawrócić, Vergilius każe Grzesznikom wysiąść: „Wysiadać. Jeśli problem da się rozwiązać, rozwiążcie go i wracajcie”. Zegar będzie się obracał tak długo, aż się da — Dante słyszy w tym rozkaz umierania. Meursault rozpoznaje, że mężczyzna nie żył już przed uderzeniem, a ostatnią komendę przed walką wydaje Rodion, zanim Vergilius zdąży otworzyć usta.
+}}
+
+{{opracowanie
 [[niewygodne-pytania|Przyznaje]], że niewiele wiedzą o Anomaliach. Don Quixote przypomina mu o kimś, kogo spodziewałby się wśród gapiów. Choć inaczej niż ona tłumaczy sobie zwyczaje Siegfrieda, radzi jej [[strona-czterdziesta-druga|nie porzucać wiary w bohatera]].
 }}
+
+{{opracowanie
+[[wymazanie-pamieci|Gdy Alfonso zapowiada procedurę wymazania pamięci]], a Ryōshū grozi mu, że pokroi go na drobne kawałki, jeśli tknie jej wspomnień, Vergilius odpowiada tylko: „Niech tak będzie” — i procedura przechodzi. Na pokładzie autobusu mówi potem Dantemu, że pamiętać to wszystko i być tego świadkiem to zapewne także jedna z powinności Kierownika, po czym zaprzecza, jakoby cokolwiek słyszał: „Nie słyszałem nawet tykania”.
+}}
+
+### Intervallo II
+
+{{opracowanie
+Vergilius ujawnia cel ostateczny dopiero w tunelu: filię dawnego L Corp. w U Corp. Obiecanej plaży nigdy nie obiecuje — na pytanie Gregora odpowiada, że skądże znowu, i każe skręcić do punktu pośredniego. Załoga ląduje na zielonej łasze Zaułków Dystryktu 21 ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{opracowanie
+Vergilius ujawnia umowę z warsztatem: zawczasu znaleziono odpowiedni warsztat i zawarto umowę na przeróbkę autobusu w statek, który wytrzyma na [[wielkie-jezioro|Wielkim Jeziorze]].
+}}
+
+{{opracowanie
+Vergilius tytułuje Olgę Fikserką 5. stopnia i notuje powroty z Biblioteki bez określonej kolejności. Zadanie przy przeróbce nazywa prostszym i łatwiejszym niż zdobycie Złotej Gałęzi.
+}}
+
 
 ## Relacje
 

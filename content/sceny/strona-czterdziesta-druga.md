@@ -14,6 +14,14 @@ frakcje: [lcb, limbus-company, k-corp]
 watki: [kamery-w-gniezdzie]
 pojecia: [fikserzy]
 sekcje_analizy: ["Strona czterdziesta druga → Strona czterdziesta druga"]
+interpretacje:
+  - data: "2026-12-28 23:59"
+    fragment: "Analiza"
+    zmiana: "Odzyskanie i Pąk odpowiadają na pytanie o kamery (pasza dla Dongranga), a wymazanie pamięci domyka zasadę ukrywania; unikanie rozgłosu potwierdzone mocniej."
+    pewnosc_poprzedniego: 65
+    pewnosc: 80
+    poprzednio: |
+      Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. W takim razie dla kogo [[kamery-w-gniezdzie|pracowały kamery]]?
 utworzono: 2026-12-12
 ---
 
@@ -58,8 +66,8 @@ Ishmael wciąż chyba miała tamto zdarzenie żywo w pamięci, bo słyszałem, j
 Na pożegnanie w [[autograf|hali kontroli]] Siegfried rzucił: „Zatem do zobaczenia, gdzieś, kiedyś! Ha, ha, ha, ha!!”. Don Quixote pamięta przyrzeczenie. Chciała, żeby tym razem to on patrzył na nią, gdy spieszy słabszym na ratunek. Na dowód, że sam zawsze tak postępuje, wskazuje piąty wiersz strony 42 jego autobiografii, Bohater winien śmiać się do końca.
 }}
 
-{{model pewnosc=65 pytanie="Czy K Corp. wolała uniknąć rozgłosu?"
-Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. W takim razie dla kogo [[kamery-w-gniezdzie|pracowały kamery]]?
+{{model pewnosc=80 pytanie="Czy K Corp. wolała uniknąć rozgłosu?"
+Vergilius zna upodobanie Fiksera do widowisk i zwyczaje jego pracodawcy. To jednak Dante kończy za niego zdanie. Skoro nie przysłano gwiazdy, może nikt nie miał zwrócić uwagi na zdarzenie. Później Dongrang mówi wprost, że zamach trzeba ukryć w sercu Gniazda ([[odzyskanie]]), a kamery pracowały dla paszy audiowizualnej, którą Dongrang odtwarza w [[pak|Pąku]]; po finale Alfonso wymazuje Grzesznikom pamięć o całym dniu. Unikanie rozgłosu okazuje się zasadą tego dnia, nie domysłem Dantego.
 }}
 
 {{opracowanie

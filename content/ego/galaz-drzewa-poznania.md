@@ -35,3 +35,9 @@ Gałąź Drzewa Poznania może odebrać Sinclairowi spokój i dodać siły albo 
 - **Aktywacja E.G.O:** Gdybym mógł odciąć to własnymi rękami…
 :::
 }}
+
+## Nazwa
+
+{{kwerenda
+Drzewo poznania dobra i zła to jedno z dwóch szczególnych drzew ogrodu Eden w Księdze Rodzaju (rozdziały 2–3); według nakazu człowiekowi nie wolno było jeść z niego owoców. {{zrodlo tytul="Tree of the knowledge of good and evil — Wikipedia" adres="https://en.wikipedia.org/wiki/Tree_of_the_knowledge_of_good_and_evil" data="2026-12-28"}}
+}}

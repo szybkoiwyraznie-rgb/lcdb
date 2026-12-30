@@ -337,3 +337,13 @@ Sprawdzaj domknięcia warstw przed renderowaniem, na wszystkich typach kart. Poj
 
 - **Pułapka:** `kasyno` jest i tagiem, i identyfikatorem epizodu. Przeglądanie wszystkich pól karty w obu kierunkach dodawało do powiązań również trafienia w `tagi` i `rodzaj`. Wszystkie odsyłacze były klikalne, więc sam test tras tego nie wykrywał.
 - **Zasada:** kierunek i odwrotność wyznaczać z `odsylaczeStrony` (ADR 0010). Sprawdzać równość zbiorów, nie tylko obecność oczekiwanych celów. Po dodaniu typu karty sprawdzać również listę grup w kolumnie bocznej: brakowało na niej E.G.O, choć relacje istniały w danych. Regresja w `test/integralnosc.test.js`.
+
+## 2.42. Numer etapu nie jest globalny — zestawienie dopasowuje scenę w swoim rozdziale
+
+- **Objaw (Intervallo II, etapy 1–2, 2026-12-28).** Scena numer „2” nowej dostawy przejęła etap 2 zestawień Intervallo I: ochroniarze punktu kontrolnego K Corp. zaczęli według zestawień walczyć w Intervallo II i karty wywaliły bramę `### <rozdział>` w `## Starcia`. Dopasowanie etapu do sceny (`scenaEtapu` w `starciaZZestawien`) brało pierwszą scenę o numerze z całej kroniki.
+- **Rozstrzygnięcie (ADR 0043).** Gdy ścieżka archiwum zestawienia nazywa rozdział (slug w nazwie pliku), scenę etapu wybiera się spośród scen tego rozdziału; brak sceny o numerze w nazwanym rozdziale zwraca `null` i działa fallback `etapy_bez_fabuly` — i to właśnie fallback wcześniej obsługiwał Etap 2 Intervallo I (etap bez dialogu, ochroniarze punktu kontrolnego).
+- **Pułapki.** (a) Nie obchodzić kolizji numeracją scen na siłę („4.5-2”) ani deklaracją `etapy_bez_fabuly` przy etapie mającym fabułę — sceny Intervallo noszą numery „1”, „2”, …, a pole znaczy wyłącznie brak dialogu (ADR 0037). (b) Slug rozdziału w ścieżce trzeba łapać tokenem z granicami, nie gołym `includes` — `canto-i` jest podciągiem `canto-ii-…`.
+
+## 2.43. Etap bez dialogu w trwającym epizodzie potrzebuje późniejszej sceny, nie zamknięcia epizodu
+
+Deklaracja `etapy_bez_fabuly` działała tylko na epizodach `rozegrane`. Gdy etap bez dialogu przyszedł w środku trwającego epizodu (Intervallo II, etap 5), jego starcia nie przypinały się do rozdziału, a nowy przeciwnik lądował „poza rozdziałami”. Od ADR 0044 deklaracja działa też w epizodzie `w-toku`, o ile epizod ma już scenę o wyższym numerze — opowieść przeszła etap, dialogu nie będzie. Bez późniejszej sceny deklaracja zostaje martwa, więc bramka nadal zatrzymuje zestawienia wyprzedzające fabułę.

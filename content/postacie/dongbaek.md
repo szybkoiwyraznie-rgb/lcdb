@@ -51,6 +51,10 @@ W pamięci Yi Sanga Dongbaek słyszy o sprawie czynszu ostatnia i krytykuje gwar
 Przy [[spalarka-pojec-w-glebi-jazni|spalarce pojęć]] odrzuca obronę Dongranga: gdyby myślała, że taka marna technika może uratować wszystkich, dawno oddałaby jej wszystko; dalej będzie syf i bałagan. Podczas najazdu każe schować szkło i Lustro w piwnicy, a reszcie trzymać drzwi. Gdy poborca zna nawet piwnicę, Dongbaek podejrzewa zdrajcę i rzuca podejrzenie na zaginionego Gap-ryonga. Nigdy nie dowie się, że Koło sprzedał Dongrang; w powtórce w sali projekcyjnej jej pamięć wybucha na to przyznanie.
 }}
 
+{{opracowanie
+W [[docieranie|Docieraniu]] jej głos wraca do Yi Sanga wciąż tkwiącego w białym kwadracie: patrząc w jego Lustro, widziała to, czego im brakowało, lecz mogła tylko patrzeć z daleka i zadowolić się rzeczywistością. Lustro pokazuje możliwości, a skrzydła, dzięki którym możliwości staną się rzeczywistością, Yi Sang nosił w sobie od początku — to chciała mu powiedzieć.
+}}
+
 ## Relacje
 
 {{opracowanie

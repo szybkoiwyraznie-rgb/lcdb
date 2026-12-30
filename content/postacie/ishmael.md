@@ -57,6 +57,27 @@ interpretacje:
     pewnosc: 95
     poprzednio: |
       W objaśnieniach towarzyszących pierwszemu starciu ci, którym [[dante|Dante]] wydaje rozkazy w walce, nazywani są Grzesznikami. Miano obejmuje siedmioro przybyszów z [[mephistopheles|autobusu]], a więc także Ishmael. Fabuła nie wyjaśniła jeszcze, skąd to miano ([[kim-sa-przybysze-z-autobusu|Kim są przybysze z autobusu?]]).
+  - data: "2026-12-29 23:59"
+    fragment: "Podróż"
+    zmiana: "Śmieciokraby zna jak dobrze znane stwory Zaułków U Corp. i wykłada o nich bez zawahania; ponura mina trwa, a zdanie o czymś ważniejszym urywa."
+    pewnosc_poprzedniego: 50
+    pewnosc: 65
+    poprzednio: |
+      Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Co tam wie i kogo się obawia spotkać — opowieść jeszcze nie mówi.
+  - data: "2026-12-29 23:59"
+    fragment: "Podróż"
+    zmiana: "Kamerton rezonansowy zna z mechaniki; wspomina olbrzymiego wieloryba i żąda najpierw Złotych Gałęzi w innych filiach."
+    pewnosc_poprzedniego: 65
+    pewnosc: 80
+    poprzednio: |
+      Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost.
+  - data: "2026-12-30 23:59"
+    fragment: "Podróż"
+    zmiana: "Wieloryb przeżył, kompasu do Jeziora nie ma; przygotowania do przeprawy ma w głowie ułożone."
+    pewnosc_poprzedniego: 80
+    pewnosc: 85
+    poprzednio: |
+      Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost. Przy przeróbce wykłada mechanikę kamertonu: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania, jakby nigdy tego nie było; wspomina olbrzymiego wieloryba i żąda, by najpierw zająć się Złotymi Gałęziami w innych filiach.
 utworzono: 2026-11-27
 ---
 
@@ -334,6 +355,34 @@ Wystarczy wspomnieć Siegfrieda, żeby znów gniewnie zasapała. Pamięta, jak c
 {{opracowanie
 W tej samej odsłonie Ishmael wspomina identyfikatory jako pierwszą technikę, jaka wyszła spod jej ręki po otrzymaniu posady w T Corp.: miały pomagać zgubionym dzieciom odnajdywać rodziców, a dziś we wszystkich fabrykach mierzy się nimi czas pracy — nawet ona sama, ich twórca, musi nosić taki przy robocie.
 }}
+
+{{opracowanie
+[[wymazanie-pamieci|Przeciw przedstawieniu Dongranga przez Alfonso]] jako samowolnego pracownika Ishmael protestuje jednym zdaniem: „Dla nas był może wrogiem… ale dla pana był przecież pracownikiem?” Alfonso odpowiada, że pożegnał się z nim przed chwilą przez telefon.
+}}
+
+### Intervallo II
+
+{{opracowanie
+Droga nad Wielkie Jezioro odsłania jej nową ranę. Na nazwę celu ostatecznego — filii dawnego L Corp. w U Corp. — podskakuje jak przywołana po imieniu: pyta, czy to już jej kolej, mówi, że jeszcze nikt nie jest gotowy, i prosi o chwilę ciszy. Na łasze nazywa miejsce wprost: Dystrykt 21, Zaułki, U Corp. — i dopowiada, że spokojne miejsca nad Jeziorem to zwykle teren Gniazda ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+}}
+
+{{model pewnosc=85 pytanie="Co wie Ishmael o U Corp. i filii, do której jadą?"
+Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost. Przy przeróbce wykłada mechanikę kamertonu: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania, jakby nigdy tego nie było; wspomina olbrzymiego wieloryba i żąda, by najpierw zająć się Złotymi Gałęziami w innych filiach. W grze w siatkówkę mamrocze o wielorybach, braku kompasu do przeprawy i tym, że ten drań na pewno jakoś przeżył — przygotowania do Jeziora ma w głowie ułożone.
+}}
+
+{{opracowanie
+Ishmael wykłada po walce, czym są śmieciokraby: przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń, a z dnia na dzień jest ich coraz więcej. Sama chodzi z ponurą miną i urywa zdanie o ważniejszej, groźniejszej rzeczy. Przy warsztacie dodaje, że warunki na [[wielkie-jezioro|Wielkim Jeziorze]] zmieniają się z minuty na minutę.
+}}
+
+{{opracowanie
+Ishmael przyznaje, że jadła zupę z śmieciokrabów nieraz, choć trzeba było siłą powstrzymywać mdłości, i dopowiada, że łacha to też część [[wielkie-jezioro|Wielkiego Jeziora]], które nazywa się także morzem. Przy przeróbce na wieść o kamertonie rezonansowym żąda zmiany kolejności: najpierw Złote Gałęzie w innych filiach.
+}}
+
+{{opracowanie
+Ishmael mamrocze przez całą grę o wielorybach, braku kompasu do przeprawy przez Wielkie Jezioro i tym, że ten drań na pewno jakoś przeżył. Dante liczy, że sport ją choć na chwilę zajmie czymś innym.
+}}
+
+
 
 ## Relacje
 

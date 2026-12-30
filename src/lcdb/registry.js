@@ -858,20 +858,35 @@ export function starciaZZestawien(zapisy, strony = []) {
   for (const scena of sceny) {
     if (!poczatekEpizodu.has(scena.epizod)) poczatekEpizodu.set(scena.epizod, scena.kolejnosc);
   }
-  const scenaEtapu = (etap) => {
+  const scenaEtapu = (etap, sciezka = '') => {
     const wzor = new RegExp(`^${String(etap).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
-    return sceny.find((s) => wzor.test(String(s.numer_sceny ?? ''))) ?? null;
+    const trafione = sceny.filter((s) => wzor.test(String(s.numer_sceny ?? '')));
+    if (trafione.length === 0) return null;
+    // Numery etapów powtarzają się między rozdziałami (Intervallo I i II mają etapy 1, 2, …),
+    // a nazwa archiwum zestawienia niesie slug rozdziału — scena z tego rozdziału wygrywa.
+    // Gdy ścieżka nazywa rozdział, a żadna jego scena numeru nie ma, zwracamy null,
+    // żeby zadziałał fallback `etapy_bez_fabuly` (jak u ochroniarzy z Etapu 2 Intervallo I).
+    const rozdzialySciezki = new Set(
+      [...new Set([...epizody.values()].map((e) => e?.rozdzial).filter(Boolean))]
+        .filter((r) => new RegExp(`(^|[-/])${String(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=[-./]|$)`).test(String(sciezka))));
+    if (rozdzialySciezki.size === 0) return trafione[0];
+    return trafione.find((s) => rozdzialySciezki.has(epizody.get(s.epizod)?.rozdzial)) ?? null;
   };
+  // Etap bez fabuły w epizodzie trwającym (ADR 0044): deklaracja działa też, gdy epizod ma już
+  // scenę o numerze wyższym niż etap — opowieść świadomie pominęła dialog między nimi.
+  const kluczEtapu = (n) => { const m = String(n ?? '').match(/^(\d+)(?:-(\d+))?/); return m ? [Number(m[1]), Number(m[2] ?? 0)] : null; };
+  const poEtapie = (a, b) => { const ka = kluczEtapu(a); const kb = kluczEtapu(b); return !!ka && !!kb && (ka[0] > kb[0] || (ka[0] === kb[0] && ka[1] > kb[1])); };
+  const epizodPoEtapie = (s, etap) => sceny.some((sc) => sc.epizod === s.slug && poEtapie(sc.numer_sceny, etap));
   const wynik = new Map();
   for (const [sciezka, tekst] of zapisy ?? []) {
     if (!czyArchiwumPrzeciwnikow(sciezka)) continue;
     for (const e of rozbierzPrzeciwnikow(tekst)) {
       const etap = e.numer ?? etapZNazwyArchiwum(sciezka);
       if (!etap) continue;
-      const scena = scenaEtapu(etap);
+      const scena = scenaEtapu(etap, sciezka);
       // Etap bez fabuły (uzupełnienie ADR 0019, LC_2_10-11): rozdział i epizód bierze się
       // z rozegranego epizodu, który jawnie deklaruje ten etap (`etapy_bez_fabuly`).
-      const epizodBezFabuly = scena ? null : strony.find((s) => s?.typ === 'epizod' && s.status === 'rozegrane'
+      const epizodBezFabuly = scena ? null : strony.find((s) => s?.typ === 'epizod' && (s.status === 'rozegrane' || epizodPoEtapie(s, etap))
         && Array.isArray(s.etapy_bez_fabuly) && s.etapy_bez_fabuly.map(String).includes(String(etap))
         && String(sciezka).includes(String(s.rozdzial ?? '\u0000'))) ?? null;
       for (const p of e.przeciwnicy) {
@@ -965,9 +980,16 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
   }
   const granica = sceny.find((s) => s.slug === postep?.ostatnia_scena);
   const rozegrane = sceny.filter((s) => granica && typeof s.kolejnosc === 'number' && s.kolejnosc <= granica.kolejnosc);
+  const numerEtapu = (n) => { const m = String(n ?? '').match(/^(\d+)(?:-(\d+))?/); return m ? [Number(m[1]), Number(m[2] ?? 0)] : null; };
+  const poEtapie = (a, b) => { const ka = numerEtapu(a); const kb = numerEtapu(b); return !!ka && !!kb && (ka[0] > kb[0] || (ka[0] === kb[0] && ka[1] > kb[1])); };
   const bezFabuly = new Set((strony ?? [])
-    .filter((s) => s?.typ === 'epizod' && s.status === 'rozegrane' && String(sciezka).includes(String(s.rozdzial ?? '\u0000')))
-    .flatMap((s) => (Array.isArray(s.etapy_bez_fabuly) ? s.etapy_bez_fabuly.map(String) : [])));
+    .filter((s) => s?.typ === 'epizod' && String(sciezka).includes(String(s.rozdzial ?? '\u0000')))
+    .flatMap((s) => {
+      const zadeklarowane = Array.isArray(s.etapy_bez_fabuly) ? s.etapy_bez_fabuly.map(String) : [];
+      // Epizod trwa: deklaracja zwalnia tylko etap, za którym opowieść już poszła (ADR 0044).
+      if (s.status === 'rozegrane') return zadeklarowane;
+      return zadeklarowane.filter((etap) => rozegrane.some((sc) => sc.epizod === s.slug && poEtapie(sc.numer_sceny, etap)));
+    }));
   const problemy = [];
   for (const etap of etapy) {
     const wzor = new RegExp(`^${etap.numer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);

@@ -110,3 +110,7 @@ Szlak nie trzyma się wyłącznie wspomnień Yi Sanga. W [[pracownia-doswiadczal
 {{opracowanie
 W [[kwadratowy-pokoj|kwadratowym pokoju]] Głębia domyka się wtargnięciem poborcy 3. klasy Agencji Techniki T Corp. Meursault zaznacza, że ludzie Agencji nie mogliby dotrzeć aż do N Corp.: to jedno z ciał obcych, które próbują wtargnąć do Głębi Jaźni. Przestrzeń pamięci nie kończy się więc na zamkniętym pokoju; obce wspomnienia i obce ciała dopadają ją także tam, gdzie Yi Sang szukał schronienia.
 }}
+
+{{opracowanie
+W [[korytarz-gdzies-w-n-corp|korytarzu N Corp.]] Yi Sang po odstawieniu niebieskich suplementów widzi wyraźnie, że pokój wcale nie był zamknięty: zawsze stał otworem i mógł chodzić, dokąd chciał. Wychodzi poza biały kwadrat i idzie dalej; w [[docieranie|Docieraniu]] jego Lustro dostaje prawdziwe imię, bo sprawia, że serce dociera do serca. Głębia nie kończy się więc na zamkniętym pokoju — wyjście z niego było możliwe od początku, choć najpierw trzeba odstawić to, po czym wszystko widzi się jak przez mgłę i chce się po prostu zasnąć.
+}}

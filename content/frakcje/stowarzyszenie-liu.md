@@ -78,6 +78,10 @@ Gregor jako Fikser Południowej Sekcji 6 bije ogniem, mówi o sobie „stary” 
 [[poludniowa-sekcja-5-stowarzyszenia-liu-hong-lu|Hong Lu z Sekcji 5]] uczył młodszych Fikserów z Sekcji 6. Sam ćwiczył jeszcze w domu rodzinnym. Pytany, jak wzniecić płomień, radzi przede wszystkim się nad tym nie zastanawiać.
 }}
 
+{{opracowanie
+[[poludniowa-sekcja-4-stowarzyszenia-liu-ishmael|Ishmael z Sekcji 4]] woli jeść sama i nie przepada za ludźmi, a jej walka wręcz z szybkim doskokiem najlepiej sprawdza się w pojedynkę — przy współpracy z resztą Sekcji nie zawsze się zgrywa.
+}}
+
 ## Zapiski Dantego
 
 {{dostawa

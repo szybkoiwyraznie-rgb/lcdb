@@ -72,5 +72,5 @@ Gdy [[dante|Dante]] pyta, czy wolno wejść do cudzej kuchni, [[sinclair|Sinclai
 ### Skwierczenie papierosów
 
 {{opracowanie
-[[ryoshu|Ryōshū]] żąda od Sinclaira kury. Gregor przeprasza Yi Sanga, że prosi go o otwarcie puszki. Nawet po tym, jak dobrali sobie pomocników, pozostają wierni swoim wyobrażeniom o kuchni. Łączy ich za to milczenie na pytanie o skwierczenie papierosów. Tylko przy jednym stanowisku słychać potem gaszenie.
+[[ryoshu|Ryōshū]] żąda od Sinclaira kury, a Gregor prosi [[yi-sang|Yi Sanga]] o otwarcie puszki — i Yi Sang odpowiada: „Uczynię tak”. Nawet po dobraniu sobie pomocników oboje pozostają wierni swoim wyobrażeniom o kuchni przetrwania. Skwierczenie żaru papierosów Dante słyszy w gotowaniu, lecz oboje na jego pytanie milczą; ciche gaszenie słychać potem jedynie od strony Gregora.
 }}
