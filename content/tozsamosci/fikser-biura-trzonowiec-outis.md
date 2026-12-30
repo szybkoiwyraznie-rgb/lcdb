@@ -16,11 +16,15 @@ utworzono: 2026-12-30
 ## Opis
 
 {{opracowanie
-[[outis|Outis]] jako Fikser Biura Trzonowiec prowadzi małe biuro, które początkowo żyje ze zleceń otwartych, a potem dzięki dobrze załatwionym sprawom zaczyna dostawać zlecenia prywatne. Narracja odróżnia biura od [[stowarzyszenia-i-biura|Stowarzyszeń]]: Stowarzyszenia działają na większą skalę, a biura często łączy z nimi współpraca. Outis zakładała biuro, by żyć na luzie, lecz zlecenia piętrzą się i rośnie zarówno praca, jak i presja.
+[[outis|Outis]] jako [[fikserzy|Fikser]] [[biuro-trzonowiec|Biura Trzonowiec]] prowadzi małe biuro, które początkowo żyje ze zleceń otwartych, a potem dzięki dobrze załatwionym sprawom zaczyna dostawać zlecenia prywatne. Narracja odróżnia biura od [[stowarzyszenia-i-biura|Stowarzyszeń]]: Stowarzyszenia działają na większą skalę, a biura często łączy z nimi współpraca. Outis zakładała biuro, by żyć na luzie, lecz zlecenia piętrzą się i rośnie zarówno praca, jak i presja.
 }}
 
 {{opracowanie
-Przełom przynosi zlecenie imienne od [[r-corp|R Corp.]], wpływające przez znajomego, na które Outis przystaje mimo wątpliwości. Historia biura kończy się w dniu, gdy Outis wychodzi przed wyjazdem pociągiem, by się rozgrzać przed „wielką robotą”. Dopiero ta chwila łączy biuro z wyprawą Grzeszników.
+Skład biura: kieruje nim Outis, a w jego kontraktach pracuje [[fikser-biura-trzonowiec-yi-sang|Yi Sang]] jako Fikser Biura Trzonowiec. Biuro jest jednym z dwóch wydziałów [[biuro-trzonowiec|Trzonowca]], drugim jest Stocznia Trzonowiec, w której pracuje [[fikser-stoczni-trzonowiec-sinclair|Sinclair]] i gdzie Outis pomaga przy przeróbkach ([[stocznia-trzonowiec|Stocznia Trzonowiec]]). Czy oba wydziały należą do jednej organizacji, kronika jeszcze nie rozstrzyga.
+}}
+
+{{opracowanie
+Przełom przynosi zlecenie imienne od [[r-corp|R Corp.]] (zlecenie „od Skrzydła”, zob. [[skrzydla|Skrzydła]]), wpływające przez znajomego, na które Outis przystaje mimo wątpliwości. Historia biura kończy się w dniu, gdy Outis wychodzi przed wyjazdem pociągiem, by się rozgrzać przed „wielką robotą”. Dopiero ta chwila łączy biuro z wyprawą Grzeszników.
 }}
 
 {{opracowanie
