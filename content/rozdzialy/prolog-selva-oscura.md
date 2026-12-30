@@ -48,6 +48,10 @@ Pierwszą walkę przegrywają. Nieznajomy o czerwonych oczach odpędza napastnik
 
 ## Nawiązania literackie i kulturowe
 
+{{kwerenda
+Tytuł *Selva Oscura* („ciemny las”) pochodzi z pierwszej tercyny [[boska-komedia|Boskiej komedii]]: *Nel mezzo del cammin di nostra vita / mi ritrovai per una selva oscura* — „w połowie drogi naszego życia odnalazłem się w ciemnym lesie”. Tam też drogę wędrowcowi zagradzają trzy bestie: *lonza*, *leone* i *lupa*. {{zrodlo tytul="Inferno, Canto I — Sì com'è Dante" adres="https://www.siccomedante.it/it/cantiche/inferno/inferno-canto-i" data="2026-12-30"}}
+}}
+
 {{model
-Tytuł *Selva Oscura* („ciemny las”) to słowa z pierwszej tercyny [[boska-komedia|Boskiej komedii]], a imię bohatera — imię jej autora. Cały rozdział od pierwszego zdania prowadzi rozmowę z poematem.
+Imię bohatera jest imieniem autora poematu. W Prologu trzy napastujące bohatera postacie — [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] — nawiązują do tych trzech bestii, choć sam układ sceny nie jest przepisany wprost. Cały rozdział od pierwszego zdania prowadzi rozmowę z poematem.
 }}

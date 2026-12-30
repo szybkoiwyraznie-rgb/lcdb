@@ -1,3 +1,7 @@
+## 2026-12-30 — Pierwsza tercyna nad Selva Oscura
+
+Tytuł Prologu pochodzi z pierwszej tercyny [[boska-komedia|Boskiej komedii]]: wędrowiec odnajduje się w ciemnym lesie, a drogę zagradzają mu trzy bestie. [[prolog-selva-oscura|Selva Oscura]] otwiera się tym samym obrazem, a jego nawiązania mają teraz źródło w tekście poematu.
+
 ## 2026-12-30 — Siatkówka plażowa i pole plazmowe
 
 [[dante|Dante]] urządza siatkówkę plażową, by zbliżyć [[ishmael|Ishmael]] do reszty, a [[don-quixote|Don Quixote]] znajduje piłkę wśród wyrzuconego przez wodę złomu. Gra kończy się, gdy piłka kopnięta przez [[heathcliff|Heathcliffa]] pęka na niewidzialnym polu plazmowym granicy Gniazda — zabezpieczeniu oddzielającym Gniazdo od Zaułków ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
