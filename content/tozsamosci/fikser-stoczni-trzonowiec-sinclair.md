@@ -17,6 +17,11 @@ interpretacje:
     pewnosc_poprzedniego: 45
     poprzednio: |
       Historia mówi o rzeczach, których kronika nie opowiada: o powrocie „z ksiąg”, o uratowaniu przed śmiercią głodową, o przodownicy i załodze. To brzmi jak przeszłość gdzie indziej, nie jak Calw — a jednak jego odpowiedzi wracają do domu: „muszę ćwiczyć, choćby po to, żeby wrócić tam, gdzie mieszkałem”. Możliwe, że to przyszłość po Calw, a może los równoległy, w którym Sinclair nie spotkał [[kromer|Kromer]] — tekst tego nie rozstrzyga ([[tozsamosci|Tożsamości]]; [[biuro-trzonowiec|Trzonowiec]]).
+  - data: "2026-12-30 13:23"
+    fragment: Opis
+    zmiana: "Usunięto parametry walki z opisu; zachowano nazwy ciosów i zdolności oraz fabularny kontekst pracy."
+    poprzednio: |
+      Broń drży, i to jest cały jego styl walki. „Zaciekły atak” nakłada Drżenie na siebie i na cel, „Spokojnie…” tym samym cięciem dokłada go więcej, a „Ryzykowne zagranie” wybucha nim w twarz — „Przy mniej niż 10 Licznika Drżenia zyskuje 10 Drżenia i wywołuje na sobie [Wybuch Drżenia]”. Dwie zdolności, które ma zawsze, też są o drżeniu: bojowa „Niestabilna moc” sprawia, że przy trafieniu awersem przy 10+ Drżenia efekty monet nakładają o 1 więcej, a wsparcie „Zmodyfikowana moc” daje to samo jednemu sojusznikowi. Obrona nazywa się „Cholerne kraby…!” i daje Ochronę przed Rozerwaniami, więc nawet blok jest w tej Tożsamości skargą na pracę ([[biuro-trzonowiec|Trzonowiec]]; [[peccatulum-irae|Peccatulum Irae]]).
 utworzono: 2026-12-12
 ---
 
@@ -31,7 +36,7 @@ Jego odpowiedzią na to jest rzemiosło, i to rzemiosło gorsze niż u innych. �
 }}
 
 {{opracowanie
-Broń drży, i to jest cały jego styl walki. „Zaciekły atak” nakłada Drżenie na siebie i na cel, „Spokojnie…” tym samym cięciem dokłada go więcej, a „Ryzykowne zagranie” wybucha nim w twarz — „Przy mniej niż 10 Licznika Drżenia zyskuje 10 Drżenia i wywołuje na sobie [Wybuch Drżenia]”. Dwie zdolności, które ma zawsze, też są o drżeniu: bojowa „Niestabilna moc” sprawia, że przy trafieniu awersem przy 10+ Drżenia efekty monet nakładają o 1 więcej, a wsparcie „Zmodyfikowana moc” daje to samo jednemu sojusznikowi. Obrona nazywa się „Cholerne kraby…!” i daje Ochronę przed Rozerwaniami, więc nawet blok jest w tej Tożsamości skargą na pracę ([[biuro-trzonowiec|Trzonowiec]]; [[peccatulum-irae|Peccatulum Irae]]).
+[[sinclair|Sinclair]] nosi w tej Tożsamości nazwy „Zaciekły atak”, „Spokojnie…”, „Ryzykowne zagranie”, „Niestabilna moc”, „Zmodyfikowana moc” i „Cholerne kraby…!”; ich brzmienie nawiązuje do pracy przy broni i śmieciokrabach ([[biuro-trzonowiec|Trzonowiec]]; [[peccatulum-irae|Peccatulum Irae]]).
 }}
 
 {{opracowanie

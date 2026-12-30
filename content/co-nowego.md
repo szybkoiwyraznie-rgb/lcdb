@@ -416,7 +416,7 @@ Najpierw [[szyb-wentylacyjny|Szyb wentylacyjny]]: Sinclair kradnie rodzicom kluc
 
 Potem [[wigilia|Wigilia]]: Sinclair idzie do domu wyspowiadać się i wrócić do rodziny, a zastaje „raj, który obrócił się w ruinę”. [[guido-wytrwaly|Guido]] rozbija głowę jego ojca, a Kromer tłumaczy się z tego jak z drobnej przewiny: „Bo jestem filantropką, która kocha ludzi!”. Nie zabija go jednak — wyjmuje mu z kieszeni jedną z dwóch monet i mówi: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc. A kiedy przyjdzie czas… zawołam cię.”
 
-Do kroniki wchodzi [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] — Sinclair, który „wrócił z ksiąg jako ostatni” i nocami spawa broń, żeby „być na coś przydatnym”. Stocznia okazuje się drugim wydziałem [[biuro-trzonowiec|Trzonowca]], obok biura kontraktów, w którym pracuje Yi Sang: ta sama nazwa, to samo stowarzyszenie, dwie różne prace. Do tego finałowe akapity na kartach [[kromer|Kromer]], [[sinclair|Sinclair]], [[demian|Demian]] i [[calw|Calw]]. Do tego dziewięć kart Inkwizytorów i Anomalii dostaje wpisy o Spotkaniach 28–30 — ostatnim z nich jest „Trudna walka” z czterema różnymi Inkwizytorami naraz.
+Do kroniki wchodzi [[fikser-stoczni-trzonowiec-sinclair|Fikser Stoczni Trzonowiec]] — Sinclair, który „wrócił z ksiąg jako ostatni” i nocami spawa broń, żeby „być na coś przydatnym”. Karta [[biuro-trzonowiec|Trzonowca]] porządkuje stocznię i biuro kontraktów, w którym pracuje Yi Sang, jako Biuro i Stocznia jednej organizacji zgodnie z przyjętym porządkiem kart; historie źródłowe opisują je w osobnych narracjach i nie wyjaśniają relacji ani tego, czy wiedzą o sobie nawzajem. Do tego finałowe akapity na kartach [[kromer|Kromer]], [[sinclair|Sinclair]], [[demian|Demian]] i [[calw|Calw]]. Do tego dziewięć kart Inkwizytorów i Anomalii dostaje wpisy o Spotkaniach 28–30 — ostatnim z nich jest „Trudna walka” z czterema różnymi Inkwizytorami naraz.
 
 ## 2026-12-12 — Klasa
 
@@ -524,7 +524,7 @@ Guido pada, ale nikt nie sprawdza, czy oddycha. Sinclair dźga zwłoki jednego z
 
 W zestawieniu są dwa nowe stopnie — Usłużny i Posłuszny Inkwizytor N Corp. — oraz wariant 2 [[guido-wytrwaly|Guido]]: mocniejszy, z nowymi ciosami i zdolnością stałą „Młot Dzierżącego”, po której pokonaniu sojusznicy tracą 45 Poczytalności. Etap 3-19 „Zły sen” przyszedł bez fabuły, tylko jako zestawienie (Oddany ×3 i sadysta ×3).
 
-Notatki z tej porcji dotyczą T Corp., U Corp. i W Corp. — trzech Skrzydeł, do których wyprawa jeszcze nie dotarła (Dystrykty 20, 21 i 23, kamerton rezonansowy, pociąg Warp). Wyprzedzają więc opowieść i czekają w archiwum przyszłości jako wpisy 007–009; na kartach nie ma z nich ani wiersza.
+Notatki z tej porcji dotyczą T Corp., U Corp. i W Corp. — trzech Skrzydeł, do których wyprawa jeszcze nie dotarła (Dystrykty 20, 21 i 23, kamerton rezonansowy, pociąg Warp). W momencie tej porcji zapiski czekały w archiwum przyszłości jako wpisy 007–009; późniejsze wypuszczenia części U Corp. i W Corp. są odnotowane w kolejnych wpisach, a T Corp. nadal czeka.
 
 ## 2026-12-10 — Pożoga
 

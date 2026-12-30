@@ -4,12 +4,18 @@ slug: pustka-jest-forma
 tytul: Pustka Jest Formą
 typ_ego: HE
 tagi_karty: ["Moja Postać Się Opróżnia"]
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      Przebudzenie trafia naraz kilka celów i przy trafieniu osłabia atak trafionego; po ataku sojusznicy o najniższym spokoju ducha odzyskują go. Gdy spokój ducha Heathcliffa jest wysoki, uderzenie jest cięższe. W Erozji atakuje na oślep losowy cel; przy trafieniu sojusznik traci obronę, a Heathcliff wzmacnia własną obronę i obrażenia, przy trafieniu reszką odzyskuje spokój ducha, a przy niskim spokoju ducha uderza ciężej. Medytacja Zen: po wyjściu ze stanu przełamania rośnie jego górne zdrowie i odzyskuje zdrowie — mocniej, gdy jest niskie — ograniczoną liczbę razy w etapie.
 grzesznik: heathcliff
 kolejnosc: 32
 przypisanie: "Standard"
 zapis: rozgrywka/zapisy/2026-12-21-332-pustka-jest-forma-ego.md
 pojecia: [ego]
-streszczenie: "Heathcliff mówi: „Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.” W Erozji odpowiada: „Koło przemian obraca się raz. Przepadniesz w mgnieniu oka.” Medytacja Zen leczy po przełamaniu."
+streszczenie: "Heathcliff mówi: „Raz, dwa. Z każdym drżeniem ziemi wspominaj swoją karmę.” W Erozji odpowiada: „Koło przemian obraca się raz. Przepadniesz w mgnieniu oka.” Medytacja Zen przywraca siły po załamaniu."
 utworzono: 2026-12-21
 ---
 
@@ -20,7 +26,7 @@ utworzono: 2026-12-21
 }}
 
 {{opracowanie
-Przebudzenie trafia naraz kilka celów i przy trafieniu osłabia atak trafionego; po ataku sojusznicy o najniższym spokoju ducha odzyskują go. Gdy spokój ducha Heathcliffa jest wysoki, uderzenie jest cięższe. W Erozji atakuje na oślep losowy cel; przy trafieniu sojusznik traci obronę, a Heathcliff wzmacnia własną obronę i obrażenia, przy trafieniu reszką odzyskuje spokój ducha, a przy niskim spokoju ducha uderza ciężej. Medytacja Zen: po wyjściu ze stanu przełamania rośnie jego górne zdrowie i odzyskuje zdrowie — mocniej, gdy jest niskie — ograniczoną liczbę razy w etapie.
+Przebudzenie trafia kilka celów naraz i przy trafieniu osłabia atak trafionego; po ataku towarzysze najbardziej wytrąceni z równowagi odzyskują ją. Gdy Heathcliff sam jest w dobrej kondycji, uderzenie jest cięższe. W Erozji cios pada losowo: sojusznik traci obronę, a Heathcliff wzmacnia własną obronę i siłę ciosu; mocniejsze trafienie może przywrócić mu równowagę, a gdy sam jest wytrącony z równowagi, uderza mocniej. Zdolność Medytacja Zen po wyjściu z załamania zwiększa jego wytrzymałość i odzyskuje siły — mocniej, gdy jest w złej kondycji.
 }}
 
 ## Kwestie

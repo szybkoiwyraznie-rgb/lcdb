@@ -4,6 +4,12 @@ slug: mydlenie-oczu
 tytul: Mydlenie Oczu
 typ_ego: ZAYIN
 tagi_karty: [Złote Jabłko]
+interpretacje:
+  - data: "2026-12-30 13:26"
+    fragment: Opis
+    zmiana: "Korekta audytowa względem archiwum: doprecyzowano opis, zachowano sens efektów i nazwy zdolności oraz usunięto tabele i liczby walki."
+    poprzednio: |
+      Przebudzenie obsypuje trzech przeciwników Drżeniem i Paraliżem; przy wyższych ulepszeniach Drżenie wybucha. W Erozji sprzęt nie odróżnia celów i atakuje losowych wrogów, obsypując ich Krwawieniem, Paraliżem i Czerwiem.
 grzesznik: gregor
 kolejnosc: 25
 przypisanie: "Season 1: Orientation"
@@ -20,7 +26,7 @@ utworzono: 2026-12-21
 }}
 
 {{opracowanie
-Przebudzenie obsypuje trzech przeciwników Drżeniem i Paraliżem; przy wyższych ulepszeniach Drżenie wybucha. W Erozji sprzęt nie odróżnia celów i atakuje losowych wrogów, obsypując ich Krwawieniem, Paraliżem i Czerwiem.
+Przebudzenie Mydlenie Oczu obsypuje kilku przeciwników drżeniem i paraliżem; przy pełnym wzmocnieniu drżenie wybucha. W Erozji sprzęt atakuje losowo, zostawiając rany i unieruchamiając przeciwników, a przy pełnym wzmocnieniu dodaje im czerw. Zdolność Czerwie może przy trafieniu zostawić ciemny, trudny do zniesienia ślad.
 }}
 
 ## Kwestie
