@@ -93,3 +93,7 @@ I nagle… stał tam potwór.
 {{opracowanie
 Wtedy [[don-quixote|Don Quixote]] widzi, że radio na stercie złomu poruszyło się. Pyta, czy radia w Dystrykcie 21 mają nogi i chodzą. [[heathcliff|Heathcliff]] nie dowierza — aż wszyscy patrzą na stertę i widzą stojącego tam potwora.
 }}
+
+{{model pewnosc=60 pytanie="Czy Grzesznicy częściej trafiają w Zaułki niż w Gniazda?"
+[[faust|Faust]] wyjaśnia, że Zaułki to cały obszar Dystryktu, którego nie obejmuje Gniazdo — nie tylko uliczki między budynkami. [[ishmael|Ishmael]] dodaje, że Wielkie Jezioro to zwykle teren Gniazda, „takie spokojne miejsca, gdzie miło się odpoczywa". Mimo to załoga znów trafia w Zaułki Dystryktu 21, gdzie czeka złom i stojący potwór. Czy to wina braku rozpoznania, czy tak się po prostu zawsze dzieje?
+}}
