@@ -145,7 +145,7 @@ Sinclair widzi, jak „znika w środku”, a narrator nie mówi, dokąd poszła 
 ### Canto IV
 
 {{opracowanie
-W [[pak|Pąku]] Dongrang odtwarza paszę audiowizualną z nagrania dronów: walki z Anomalią na środku ulicy w Gnieździe K Corp. Z nagrania dobiega tylko głos Kromer — „Nie, Sinclair! Zawsze tak było… to ja tu dzierżę…!” — słowa znane z jej ostatnich chwil sprzed wejścia w płonący dom. Sinclair reaguje: „Czemu to… Nie chcę na to patrzeć…”. To nie powrót Kromer, lecz jej głos zachowany w paszy Dongranga.
+W [[pak|Pąku]] Spiker zapowiada paszę audiowizualną, a [[gregor|Gregor]] rozpoznaje w niej nagranie dronów z walki z Anomalią na środku ulicy w Gnieździe K Corp. W paszy słychać także głos [[kromer|Kromer]] — „Nie, Sinclair! Zawsze tak było… to ja tu dzierżę…!” Sinclair reaguje: „Czemu to… Nie chcę na to patrzeć…”. Zapis nie wyjaśnia, kto przekazał paszę ani kto ją ogląda.
 }}
 
 ## Relacje

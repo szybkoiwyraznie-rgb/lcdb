@@ -91,5 +91,5 @@ I nagle… stał tam potwór.
 }}
 
 {{opracowanie
-Wtedy [[don-quixote|Don Quixote]] widzi, że radio na stercie złomu poruszyło się. Pyta, czy radia w Dystrykcie 21 mają nogi i chodzą. [[heathcliff|Heathcliff]] nie dowierza — aż wszyscy patrzą na stertę i widzą stojącego tam potwora: śmieciokraba.
+Wtedy [[don-quixote|Don Quixote]] widzi, że radio na stercie złomu poruszyło się. Pyta, czy radia w Dystrykcie 21 mają nogi i chodzą. [[heathcliff|Heathcliff]] nie dowierza — aż wszyscy patrzą na stertę i widzą stojącego tam potwora.
 }}

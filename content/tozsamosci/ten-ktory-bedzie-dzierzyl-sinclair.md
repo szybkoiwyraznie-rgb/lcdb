@@ -9,17 +9,17 @@ przypisanie: "Season 1: Orientation"
 frakcje: [n-corp]
 pojecia: [fikserzy, tozsamosci]
 zapis: rozgrywka/zapisy/2026-12-30-362-ten-ktory-bedzie-dzierzyl-sinclair-tozsamosc.md
-streszczenie: "Sinclair z N Corp. pali heretyków ogniem oczyszczenia i wierzy, że został wybrany. Przy płomieniach Faust Dzierżącej mówi, że pięknie patrzeć, jak ohydne zostaje oczyszczone."
+streszczenie: "Sinclair z N Corp. pali heretyków ogniem oczyszczenia i wierzy, że został wybrany. Przy płomieniach nazywa pięknym widok oczyszczonego ohydnego i odrażającego."
 utworzono: 2026-12-30
 ---
 ## Opis
 
 {{opracowanie
-[[sinclair|Sinclair]] został [[fikserzy|Fikserem]] [[n-corp|N Corp.]], fanatykiem głoszącym oczyszczenie ogniem. Mówi, że spali i przebije heretyków, a po dokonaniu większej liczby oczyszczeń oczyści się też jego umysł. Wiarę czerpie od Faust Dzierżącej: przy płomieniach patrzy, jak ohydne i odrażające zostaje oczyszczone, i żałuje, że nie zdał się na nią wcześniej.
+[[sinclair|Sinclair]] został [[fikserzy|Fikserem]] [[n-corp|N Corp.]], fanatykiem głoszącym oczyszczenie ogniem. Mówi, że spali i przebije heretyków, a po dokonaniu większej liczby oczyszczeń oczyści się też jego umysł. Przy płomieniach [[faust|Faust]] Dzierżąca każe mu patrzeć, a Sinclair nazywa pięknym widok oczyszczonego ohydnego i odrażającego. Narrator zauważa, że mógł sam rozbić skorupkę losu; Sinclair pyta, czemu nie zdał się na Faust wcześniej.
 }}
 
 {{opracowanie
-Wymuszony Sąd, Egzekucja bez Osądu i Samoniszczące Oczyszczenie zostawiają oparzenia i krwawienie. Szalony Płomień tnie poczytalność odzyskiwaną po starciu, a gdy żyje co najmniej pięciu Fanatyków N Corp., wzmacnia ich obrażenia. Obrona Dość… odpowiada na cios przeciwnika, a Osaczenie wzmacnia najsłabszego poczytalnością sojusznika.
+Wymuszony Sąd, Egzekucja bez Osądu i Samoniszczące Oczyszczenie to jego ciosy; Dość… jest blokiem obrony, a Szalony Płomień i Osaczenie — zdolnościami stałymi. Historia pokazuje Sinclaira patrzącego na płomienie i nazywającego pięknym widok oczyszczonego ohydnego i odrażającego.
 }}
 
 ## Słowa

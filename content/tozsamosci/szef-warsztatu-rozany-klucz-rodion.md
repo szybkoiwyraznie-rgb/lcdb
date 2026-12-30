@@ -9,21 +9,21 @@ przypisanie: "Season 2: Reminiscence"
 frakcje: [warsztat-rozany-klucz]
 pojecia: [fikserzy, tozsamosci]
 zapis: rozgrywka/zapisy/2026-12-29-359-szef-warsztatu-rozany-klucz-rodion-tozsamosc.md
-streszczenie: "Rodion szefuje Warsztatowi Różany Klucz, wygrywa w karty więcej niż zarabia i zostawia papiery pracownikom. Całą broń warsztat robi sam, a szefowa chodzi w teren po zlecenia."
+streszczenie: "Rodion szefuje Warsztatowi Różany Klucz, wygrywa w karty więcej niż zarabia i odkłada sprawy papierowe na później. Całą broń warsztat robi sam, a szefowa chodzi w teren po zlecenia."
 utworzono: 2026-12-29
 ---
 ## Opis
 
 {{opracowanie
-[[rodion|Rodion]] została [[fikserzy|Fikserką]] i szefową [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Całą broń, której używają, robią sami w warsztacie — i sami ją naprawiają. Rodion gra w karty w przerwie obiadowej i zarabia nimi więcej niż przez cały tydzień, a papierami zajmują się podwładni: ona przynosi zlecenia z zewnątrz, reszta robi robotę.
+[[rodion|Rodion]] została [[fikserzy|Fikserką]] i szefową [[warsztat-rozany-klucz|Warsztatu Różany Klucz]]. Całą broń, której używają, robią sami w warsztacie — i sami ją naprawiają. Rodion gra w karty w przerwie obiadowej i zarabia nimi więcej niż przez cały tydzień; pracownik przynosi jej zaległe podpisy, a ona przynosi zlecenia z zewnątrz i ufa im, że reszta zrobi robotę.
 }}
 
 {{opracowanie
-W biurze wielkości pudełka zapałek Rodion przepada za kasynową grą online i wygrywa trójmiesięczne pensje wszystkich jednym royal straight flush. Podpisów z pięciu dni nie czyta: pieczątkę ma pracownik, a szefowa ufa podwładnym. Sama mówi, że jest stworzona do terenu, i idzie popracować.
+W biurze wielkości pudełka zapałek Rodion przepada za kasynową grą online i wygrywa trójmiesięczne pensje wszystkich jednym royal straight flush. Podwładny przynosi dokumenty z pięciu dni; Rodion przerywa mu, że prawie nigdy niczego nie odrzuca i już postawiła pieczątkę. Później mówi, że zleca procedury na zewnątrz i ufa podwładnym. Sama mówi, że jest stworzona do terenu, i idzie popracować.
 }}
 
 {{opracowanie
-Odpalenie Silnika, Ściskanie Wibracyjne i To co, robimy skok? nakładają Drżenie, a po ponownych użyciach wywołują Wybuch Drżenia. Obrona Podgrzanie odpowiada na cios przeciwnika. Za Szybkie Wyjście z Pracy~ działa przy jej telefonie, a Klucz Rezonansowy wzmacnia przełamanie sojusznika z Wybuchu Drżenia.
+Odpalenie Silnika, Ściskanie Wibracyjne i To co, robimy skok? to jej ciosy, Podgrzanie — obrona, a Za Szybkie Wyjście z Pracy~ i Klucz Rezonansowy — zdolności stałe. W historii Rodion okazuje się świetną w pracy w terenie, mimo że w biurze odkłada podpisy na później i ufa podwładnym. Narrator łączy jej drogę do stanowiska szefowej z talentem do ulepszania i darem zjednywania ludzi.
 }}
 
 ## Słowa

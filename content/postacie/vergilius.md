@@ -71,6 +71,14 @@ interpretacje:
     pewnosc: 75
     poprzednio: |
       Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce. W drodze nad Wielkie Jezioro cel ostateczny — filię L Corp. w U Corp. — wyjawia dopiero w tunelu, a Ishmael reaguje tak, jakby to miejsce było o niej: pyta, czy to już jej kolej. Przewodnik, który trzymał cel w tajemnicy do samego tunelu i pozwolił jej zareagować bez ostrzeżenia, najpewniej wie więcej o związkach trasy z pasażerami, niż mówi.
+  - data: "2026-12-30 23:59"
+    fragment: "Podróż"
+    zmiana: "Usunięto wniosek, że ujawnienie celu i wcześniejsza umowa warsztatowa dowodzą wiedzy o związkach każdego Grzesznika z trasą."
+    pewnosc_poprzedniego: 75
+    pewnosc: 45
+    poprzednio: |
+      Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce. W drodze nad Wielkie Jezioro cel ostateczny — filię L Corp. w U Corp. — wyjawia dopiero w tunelu, a Ishmael reaguje tak, jakby to miejsce było o niej: pyta, czy to już jej kolej. Przy warsztacie nad Jeziorem przyznaje, że odpowiedni warsztat znaleziono zawczasu i zawarto umowę na przeróbkę autobusu — cel przygotowany, zanim załoga o nim usłyszała. Przewodnik, który trzymał cel w tajemnicy do samego tunelu i pozwolił jej zareagować bez ostrzeżenia, najpewniej wie więcej o związkach trasy z pasażerami, niż mówi.
+
 utworzono: 2026-11-27
 
 ---
@@ -143,10 +151,9 @@ Przepychanki nad mapą ucina zdaniem „Dość tych przepychanek. Z przodu znów
 Na pytanie [[hong-lu|Hong Lu]], gdzie sypiają ludzie z robaczymi głowami, odpowiada: „Wielu ludzi na tym świecie ma niebo za dach, a gwiazdy za lampę”. Potem wywołuje [[gregor|Gregora]]: „Nie wysiądziesz, Gregor?”. Na pytanie, czemu akurat jego, odpowiada: „nie mam ochoty rozpowiadać cudzych wspomnień. Prowadź, Gregor. Dobrze wiesz dlaczego”. Gregor odpowiada: „…Paskudny z ciebie typ”. Gdy [[rodion|Rodion]] pyta, czy weterani też polują na Złotą Gałąź, mówi, że „chętnych na tę esencję nie brakuje” i że „każdy ma pewnie inne życzenie. Prawda?”. Patrzy przy tym na Gregora ([[cudze-wspomnienia|Cudze wspomnienia]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
-{{model pewnosc=75 pytanie="Czy Vergilius z góry zna związek każdego Grzesznika z trasą?"
-Przy [[cudze-wspomnienia|Gregorze]] odmawia rozpowiadania cudzych wspomnień. [[rachunek-za-awanture|Don]] przypomina umowę, którą sam z nią zawarł. Skoro [[nucenie|trasa]] wiąże się z losami pasażerów, przewodnik może z góry znać te związki. Ale mógł też poznać tylko niektórych przy przyjęciu do firmy. Nawet trafna uwaga o dawnym stanowisku Dantego nie rozstrzygnęłaby, co wie o całej dwunastce. W drodze nad Wielkie Jezioro cel ostateczny — filię L Corp. w U Corp. — wyjawia dopiero w tunelu, a Ishmael reaguje tak, jakby to miejsce było o niej: pyta, czy to już jej kolej. Przy warsztacie nad Jeziorem przyznaje, że odpowiedni warsztat znaleziono zawczasu i zawarto umowę na przeróbkę autobusu — cel przygotowany, zanim załoga o nim usłyszała. Przewodnik, który trzymał cel w tajemnicy do samego tunelu i pozwolił jej zareagować bez ostrzeżenia, najpewniej wie więcej o związkach trasy z pasażerami, niż mówi.
+{{model pewnosc=45 pytanie="Czy Vergilius z góry zna związek każdego Grzesznika z trasą?"
+Vergilius odmawia rozpowiadania cudzych wspomnień, a Don przypomina umowę, którą sam z nim zawarł. W drodze nad Wielkie Jezioro wyjawia cel ostateczny i przyznaje, że odpowiedni warsztat znaleziono zawczasu, a umowę na przeróbkę autobusu zawarto wcześniej. To wskazuje na przygotowania i pewną wiedzę o trasie, ale nie dowodzi, że zna związek każdego Grzesznika z nią. Ile wiedzy ma o każdej z dwunastu osób, opowieść nie rozstrzyga.
 }}
-
 {{opracowanie
 Przed [[filie-l-corp|dawną filią L Corp.]] ucina rozmowy („Koniec pogawędek. Wysiadamy”) i przedstawia czekających Fikserów: „Po lewej pan Hopkins, a po prawej pani Aya”. [[hopkins|Hopkins]] wita go przydomkiem, który Dante słyszał już w lesie od Pantery: „Szkarłatne Spojrzenie, proszę pana! Poznać pana osobiście to dla mnie, d-doprawdy, zaszczyt…!”. Vergilius odpowiada „Mhm”. Pokazuje „schody w dół” w rozpadającym się magazynie, oddaje prowadzenie [[yuri|Yuri]] i oznajmia: „Dalej z wami nie idę. Będę czekał w autobusie”. Dantemu mówi, że nie będzie ich „niańczył w nieskończoność”, a Heathcliffowi, że „gdybym z wami poszedł, byłaby to dla was właściwie wycieczka krajoznawcza”. Na podejrzenie Ishmael, że ma „coś jeszcze w zanadrzu”, odpowiada: „Myślcie, co chcecie”. Na koniec dodaje: „Specjalnie załatwiłem wam nawet przewodników, więc spiszcie się” ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
 }}

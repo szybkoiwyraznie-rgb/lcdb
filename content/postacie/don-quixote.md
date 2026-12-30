@@ -272,7 +272,7 @@ W [[pracownia-doswiadczalna-k-corp|pracowni doświadczalnej K Corp.]] Don Quixot
 ### Intervallo II
 
 {{opracowanie
-Don Quixote jako pierwsza rozpoznaje Wielkie Jezioro i od razu układa plan: kąpiele, igraszki w wodzie i siatkówka plażowa ze wszystkimi. Na łasze jej nadzieja gaśnie najgłośniej, lecz to ona pierwsza zauważa, że radio na stercie złomu poruszyło się — i pyta, czy radia w Dystrykcie 21 mają nogi i chodzą ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+Don Quixote nazywa plażę Wielkim Jeziorem i od razu układa plan: kąpiele, igraszki w wodzie i siatkówka plażowa ze wszystkimi. Na łasze jej nadzieja gaśnie najgłośniej, lecz to ona pierwsza zauważa, że radio na stercie złomu poruszyło się — i pyta, czy radia w Dystrykcie 21 mają nogi i chodzą ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
 
 {{opracowanie
@@ -280,7 +280,7 @@ Don Quixote wybucha pytaniami, czy Olga jest Fikserką, po jakim egzaminie dosz�
 }}
 
 {{opracowanie
-Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt piłki i organizuje siatkówkę plażową na grząskiej łasze. Piłka, której szukała całą godzinę, pęka na granicy Gniazda.
+Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt piłki i proponuje siatkówkę plażową na grząskiej łasze; Dante organizuje grę. Piłka, której Don Quixote szukała całą godzinę, pęka na granicy Gniazda.
 }}
 
 

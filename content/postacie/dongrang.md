@@ -9,6 +9,14 @@ miejsca: [filie-l-corp, laboratorium-k-corp, pracownia-ulepszania-k-corp]
 dzielnica: dystrykt-11
 watki: [surowe-kury, polujacy-na-zlote-galezie]
 frakcje: [kolo-dziewieciu, k-corp, dzial-ulepszania-zasobow-zywnosci]
+interpretacje:
+  - data: "2026-12-30 23:59"
+    fragment: "Imię"
+    zmiana: "Ograniczono pewność wniosku; nie potwierdzono świadomego nawiązania."
+    pewnosc: 35
+    poprzednio: |
+      W opowieści Dongrang i Gubo stoją po przeciwnych stronach: dawny kolega Yi Sanga z Koła Dziewięciu sprzedaje Koło i ginie jako Rozkwitłe E.G.O, a Gubo zostaje przy Hermann i nowym Kole. Opowieść nie wyjaśnia, czy imię dyrektora K Corp. jest świadomym nawiązaniem do pseudonimu dramaturga.
+
 utworzono: 2026-12-12
 ---
 
@@ -89,7 +97,7 @@ Obawia się ataku na jedno szczególne miejsce. [[pilne-wezwanie|Wzywa go Alfons
 }}
 
 {{opracowanie
-[[pak|W Pąku]] odtwarza paszę audiowizualną z Gniazda i przyznaje, że ucieczka Anomalii była jego eksperymentem: rekordowe łzy zawdzięcza także ludziom N Corp. Po walce zdradza, że w N Corp. powstało nowe Koło Dziewięciu, a Gubo zabije ich po kolei i wypcha. Przebija [[dongbaek|Dongbaek]] [[zlote-galezie|Złotą Gałęzią]] i nazywa to swoim ostatnim aktem miłosierdzia.
+[[pak|W Pąku]] słychać paszę audiowizualną z Gniazda, a [[dongrang|Dongrang]] nazywa ucieczkę Anomalii raczej eksperymentem niż planem. Rekordowy poziom łez pomógł zdobyć tytuł Najlepszego, a pracownicy N Corp. dostarczyli świeżą paszę. Po walce zdradza, że w N Corp. powstało nowe Koło Dziewięciu, a Gubo zabije ich po kolei i wypcha. Przebija [[dongbaek|Dongbaek]] [[zlote-galezie|Złotą Gałęzią]] i nazywa to swoim ostatnim aktem miłosierdzia.
 }}
 
 {{opracowanie
@@ -141,9 +149,9 @@ W pracowni mówi potem, że skorupy wypełni ziarnem własnej techniki, a pod po
 ## Imię
 
 {{kwerenda
-Dongrang (동랑) to pseudonim Yu Chi-jina (유치진), koreańskiego dramaturga i członka Guinhoe — grupy literackiej „Dziewięciu” założonej w 1933 roku, do której należeli też Yi Sang i Park Tae-won (Gubo). {{zrodlo tytul="Guinhoe — Wikipedia" adres="https://en.wikipedia.org/wiki/Guinhoe" data="2026-12-28"}}
+Dongrang (동랑) to pseudonim Yu Chi-jina (유치진), koreańskiego dramaturga związanego z Guinhoe, założoną w 1933 roku. Zmienny skład grupy obejmował również późniejsze dołączenie Parka Tae-wona i Yi Sanga. {{zrodlo tytul="Guinhoe — AKS" adres="https://encykorea.aks.ac.kr/Article/E0005990" data="2026-12-30"}} {{zrodlo tytul="Yoo Chi-jin — LTI Korea" adres="https://library.ltikorea.or.kr/writer/201026" data="2026-12-30"}}
 }}
 
-{{model
-W opowieści Dongrang i Gubo stoją po przeciwnych stronach: dawny kolega Yi Sanga z Koła Dziewięciu sprzedaje Koło i ginie jako Rozkwitłe E.G.O, a Gubo zostaje przy Hermann i nowym Kole. Opowieść nie wyjaśnia, czy imię dyrektora K Corp. jest świadomym nawiązaniem do pseudonimu dramaturga.
+{{model pewnosc=35 pytanie="Czy imię Dongranga jest świadomym nawiązaniem do pseudonimu dramaturga?"
+W opowieści Dongrang i Gubo stoją po przeciwnych stronach, a Dongrang sprzedaje Koło i ginie jako Rozkwitłe E.G.O. Samo podobieństwo imienia i pseudonimu nie wyjaśnia, czy opowieść świadomie nawiązuje do dramaturga.
 }}

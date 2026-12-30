@@ -83,7 +83,7 @@ Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [
 }}
 
 {{opracowanie
-W [[sala-projekcyjna|sali projekcyjnej]] Dongbaek ujawnia Zasłonę i źródło ampułek: kadź pełną łez, do której Samjo skacze i nie wynurza się. W [[pak|Pąku]] Dongrang odtwarza paszę audiowizualną z Gniazda i rozlicza Dongbaek z dawnego Koła; Dongbaek rozkwita Kamelią, a Dongrang przebija ją Złotą Gałęzią.
+W [[sala-projekcyjna|sali projekcyjnej]] Dongbaek ujawnia Zasłonę i źródło ampułek: kadź pełną łez, do której Samjo skacze i nie wynurza się. W [[pak|Pąku]] odtwarzana jest pasza audiowizualna z Gniazda, a Dongrang rozlicza Dongbaek z dawnego Koła; Dongbaek rozkwita Kamelią, a Dongrang przebija ją Złotą Gałęzią.
 }}
 
 {{opracowanie

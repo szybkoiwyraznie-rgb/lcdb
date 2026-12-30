@@ -183,7 +183,7 @@ W inscenizacji Głębi Jaźni gra brata Young-jiego: w [[dociekanie|Dociekaniu]]
 }}
 
 {{opracowanie
-[[docieranie|W głębi, przy Yi Sangu]], Hong Lu rozwija urwaną myśl Sinclaira dalej, niż on sam zdążył: listy Yi Sanga — pisane nie tylko do niego samego w lustrze — mogły być przeznaczone dla wszystkich, z którymi złączył go los: tych z przeszłości, z teraźniejszości i tych, których być może dopiero spotka. Kończy zdaniem: „Myślę, że może Yi Sang przez cały czas prosił o pomoc”.
+[[docieranie|W głębi, przy Yi Sangu]], po rozpoczętym przez [[sinclair|Sinclaira]] zdaniu Hong Lu mówi o własnej myśli: listy Yi Sanga — pisane nie tylko do niego samego w lustrze — mogły być przeznaczone dla wszystkich, z którymi złączył go los: tych z przeszłości, z teraźniejszości i tych, których być może dopiero spotka. Kończy zdaniem: „Myślę, że może Yi Sang przez cały czas prosił o pomoc”.
 }}
 
 ### Intervallo II
@@ -197,7 +197,7 @@ Hong Lu zauważa, że jego babcia kolekcjonowała zmutowane zwierzęta, lecz tak
 }}
 
 {{opracowanie
-Hong Lu odbija piłkę po swojemu — „Hopsa!” — w środku chaotycznej gry na łasze.
+Hong Lu reaguje „Hopsa!” w środku chaotycznej gry na łasze.
 }}
 
 

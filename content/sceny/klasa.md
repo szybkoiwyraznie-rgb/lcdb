@@ -27,6 +27,14 @@ interpretacje:
     zmiana: Sinclair mówi o czole tego pana, nie wymienia imienia. W Klasie opisuje osobne spostrzeżenie dotyczące Demiana.
     poprzednio: |
       Szczegół z czołem jest jednym z najciekawszych w całym Canto: „Przez chwilę wydało mi się, że na jego czole zalśniło coś tajemniczego i czerwonego. Przywidziało mi się? Może tylko słońce na moment za mocno zaświeciło”. Kronika zna [[znak|Znak]] jako rzecz, którą [[kromer|Kromer]] nosi na czole — a Sinclair widzi coś podobnego u Demiana i od razu to odrzuca. Czy to ten sam znak, czy złudzenie, scena nie mówi ([[znak|Znak]]).
+  - data: "2026-12-30 23:59"
+    fragment: "Analiza"
+    zmiana: "Usunięto niepotwierdzone twierdzenie, że Demian wie o przekazaniu klucza; scena pokazuje tylko milczenie Sinclaira."
+    pewnosc_poprzedniego: 80
+    pewnosc: 40
+    poprzednio: |
+      Kiedy Demian podchodzi do Sinclaira, Kromer przestaje się do niego przyznawać. Chłopiec sam milczy o ich umowie, a jednak [[szyb-wentylacyjny|Demian wie o przekazaniu klucza]]. Nie wynika z tego, że znał zawczasu przebieg Wigilii.
+
 utworzono: 2026-12-12
 ---
 
@@ -163,13 +171,13 @@ Sen z drabiną jest zapowiedzią, której scena nie wyjaśnia: „Wspinam się p
 }}
 
 {{opracowanie
-Ważna jest też dysproporcja: Demian „wypytywał mnie o to i owo”, a Sinclair „celowo nic nie mówiłem” — nie o strachu przed zabiegiem, nie o Kromer. „Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca obcej dziewczynie, przed kimś, kto mógłby zrozumieć, milczy — i to jest cała jego tragedia w jednym zdaniu ([[sinclair|Sinclair]]; [[demian-uczen|Demian]]).
+Ważna jest też dysproporcja: Demian „wypytywał mnie o to i owo”, a Sinclair „celowo nic nie mówiłem” — nie o strachu przed zabiegiem, nie o Kromer. „Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Wspomnienie o tajemnicy ojca należy do wcześniejszej sceny; w tej rozmowie Sinclair celowo milczy o własnych lękach przed Demianem ([[klasa|Klasa]]; [[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]; [[demian-uczen|Demian]]).
 }}
 
 {{opracowanie
 Finał jest już tylko konsekwencją. Kromer prosi o piwnicę „tak lekko, lekko jak piórko, jakby prosiła o coś równie zwykłego jak podniesienie upuszczonej gumki”, i dodaje: „Jeśli tylko porządnie to sprawdzę, Sinclair, to gwarantuję ci, że dotrzymam tamtej obietnicy”. Sinclair nie umie odmówić, „bo nawet mnie wstyd było je mówić”, i kiwa głową. Ostatnie zdanie jest autorskie, nie dziecięce: „I tak w samym sercu naszego domu zaczął się świat zła” ([[kromer|Kromer]]; [[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
 }}
 
-{{model pewnosc=80 pytanie="Ile Demian wie o układzie Sinclaira z Kromer?"
-Kiedy Demian podchodzi do Sinclaira, Kromer przestaje się do niego przyznawać. Chłopiec sam milczy o ich umowie, a jednak [[szyb-wentylacyjny|Demian wie o przekazaniu klucza]]. Nie wynika z tego, że znał zawczasu przebieg Wigilii.
+{{model pewnosc=40 pytanie="Ile Demian wie o układzie Sinclaira z Kromer?"
+Scena pokazuje tylko, że Sinclair celowo nie mówi Demianowi o ich umowie. Nie ma w niej wzmianki, by Demian wiedział o przekazaniu klucza; Kromer prosi o nie dopiero później. Nie wynika z tego, że Demian znał zawczasu przebieg Wigilii.
 }}

@@ -22,5 +22,5 @@ Dwa tygodnie po sprawie w K Corp. [[mephistopheles|Mephistopheles]] wiezie Grzes
 }}
 
 {{opracowanie
-Autobus wyjeżdża nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]] i Grzesznicy układają plany odpoczynku, którego przewodnik nigdy im nie obiecał. Zamiast plaży czeka punkt pośredni: zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie radio porusza się samo, a zza sterty wstaje potwór.
+Autobus wyjeżdża nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]] i Grzesznicy układają plany odpoczynku, którego przewodnik nigdy im nie obiecał. Zamiast plaży czeka punkt pośredni: zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie radio się poruszyło, a zza sterty wstaje potwór.
 }}

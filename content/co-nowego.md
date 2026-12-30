@@ -4,7 +4,7 @@
 
 ## 2026-12-29 — Stocznia Trzonowiec i kamerton
 
-W Stoczni Trzonowiec [[olga|Olga]] spada na głowę [[ostry-smieciokrab|króla śmieciokrabów]] z harpunem, a [[mika|Mika]] wycenia [[mephistopheles|Mephistophelesa]]: wszystko do rozbiórki prócz silnika. [[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów, a przy przeróbce na wieść o kamertonie rezonansowym żąda zmiany kolejności — najpierw Złote Gałęzie w innych filiach ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
+W Stoczni Trzonowiec nieznana postać z harpunem pojawia się przed Grzesznikami, a [[mika|Mika]] wycenia [[mephistopheles|Mephistophelesa]]: wszystko do rozbiórki prócz silnika. [[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów, a przy przeróbce na wieść o kamertonie rezonansowym żąda zmiany kolejności — najpierw Złote Gałęzie w innych filiach ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 
 ## 2026-12-29 — Śmieciokraby i warsztat nad jeziorem
 
@@ -12,23 +12,23 @@ Po walce w górach złomu [[ishmael|Ishmael]] wykłada, czym są [[ostry-smiecio
 
 ## 2026-12-28 — Plaża za tunelem i zielona łacha
 
-Po dwóch tygodniach jazdy przez korki Gniazda [[plaza-za-tunelem|Mephistopheles]] wyjeżdża za tunelem nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]], a [[vergilius|Vergilius]] wyjawia cel ostateczny: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. [[ishmael|Ishmael]] na tę nazwę milknie posępnie. Zamiast kąpieli czeka punkt pośredni — zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie porusza się radio, a zza sterty wstaje śmieciokrab ([[zielona-lacha|Łacha złomu]]).
+Po dwóch tygodniach jazdy przez korki Gniazda [[plaza-za-tunelem|Mephistopheles]] wyjeżdża za tunelem nad piaszczystą plażę [[wielkie-jezioro|Wielkiego Jeziora]], a [[vergilius|Vergilius]] wyjawia cel ostateczny: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. [[ishmael|Ishmael]] na tę nazwę milknie posępnie. Zamiast kąpieli czeka punkt pośredni — zielona łacha złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie radio się poruszyło, a zza sterty wstaje potwór ([[zielona-lacha|Łacha złomu]]).
 
 ## 2026-12-28 — Imiona i tytuły wprost z pierwowzorów
 
-W imionach Canto IV słychać książki, z których przyszły: [[demian-uczen|Demian]] to w powieści Hermanna Hessego Max Demian, kolega Emila Sinclaira, a [[kolo-dziewieciu|Koło Dziewięciu]] powtarza nazwę literackiego Guinhoe z 1933 roku. [[mephistopheles|Mephistopheles]] nosi imię demona z tradycji faustowskiej, a [[los-mariachis|Los Mariachis]] — meksykańskich muzyków w haftowanych strojach. W sprzętach [[galaz-drzewa-poznania|Gałąź Drzewa Poznania]] niesie drzewo poznania z ogrodu Eden, [[to-pathos-mathos|To Pathos Mathos]] — naukę przez cierpienie z chóru *Agamemnona*, [[kraina-zludzen|Kraina Złudzeń]] — krainę snu Jia Baoyu, a [[la-sangre-de-sancho|La Sangre de Sancho]] znaczy po hiszpańsku „Krew Sancha”. [[dongrang|Dongrang]] to pseudonim dramaturga Yu Chi-jina z Guinhoe, a jego sekretarz [[samjo|Samjo]] — bohater sztuki tego samego autora.
+W imionach Canto IV słychać książki, z których przyszły: [[demian-uczen|Demian]] to w powieści Hermanna Hessego Max Demian, kolega Emila Sinclaira, a [[kolo-dziewieciu|Koło Dziewięciu]] ma tę samą nazwę co literackie Guinhoe z 1933 roku. [[mephistopheles|Mephistopheles]] nosi imię demona z tradycji faustowskiej, a [[los-mariachis|Los Mariachis]] — meksykańskich muzyków w haftowanych strojach. W sprzętach [[galaz-drzewa-poznania|Gałąź Drzewa Poznania]] niesie drzewo poznania z ogrodu Eden, [[to-pathos-mathos|To Pathos Mathos]] — naukę przez cierpienie z chóru *Agamemnona*, [[kraina-zludzen|Kraina Złudzeń]] — krainę snu Jia Baoyu, a [[la-sangre-de-sancho|La Sangre de Sancho]] znaczy po hiszpańsku „Krew Sancha”. [[dongrang|Dongrang]] to pseudonim dramaturga Yu Chi-jina z Guinhoe, a jego sekretarz [[samjo|Samjo]] — bohater sztuki tego samego autora.
 
 ## 2026-12-28 — Płaczące Coś i prawdziwe imię Docierania
 
-Alfonso ujawnia [[osobliwosc|Płaczące Coś]] jako samą Osobliwość K Corp., a [[lustro|Lustro Yi Sanga]] dostaje prawdziwe imię — [[docieranie|Docieranie]], bo serce dociera do serca. [[wymazywanie-pamieci|Wymazywanie pamięci]] po finale nie działa na Dantego, który pamięta i milczy. Urwane zdanie o warunku otrzymania Gałęzi znajduje swój finał w wątku [[polujacy-na-zlote-galezie|polujących na Złote Gałęzie]], a [[kamery-w-gniezdzie|kamery w Gnieździe]] wyjaśnia pasza audiowizualna odtwarzana w sali projekcyjnej. Droga [[klient-i-galaz|klienta i Gałęzi]] biegnie aż po firmową kolację, przy której Demian zagaduje Dantego o gwieździe i obietnicy narysowania baranka.
+Alfonso ujawnia [[osobliwosc|Płaczące Coś]] jako samą Osobliwość K Corp., a [[lustro|Lustro Yi Sanga]] dostaje prawdziwe imię — [[docieranie|Docieranie]], bo serce dociera do serca. [[wymazywanie-pamieci|Wymazywanie pamięci]] po finale nie działa na Dantego, który pamięta i milczy. Urwane zdanie o warunku otrzymania Gałęzi znajduje swój finał w wątku [[polujacy-na-zlote-galezie|polujących na Złote Gałęzie]]. [[kamery-w-gniezdzie|Kamery w Gnieździe]] i pasza audiowizualna odtwarzana w sali projekcyjnej pokazują wykorzystanie nagrań, ale nie wyjaśniają wszystkich celów kamer. Droga [[klient-i-galaz|klienta i Gałęzi]] biegnie aż po firmową kolację, przy której Demian zagaduje Dantego o gwieździe i obietnicy narysowania baranka.
 
 ## 2026-12-28 — Głos Dongbaek i rozmowa na pokładzie
 
 Głos [[dongbaek|Dongbaek]] w [[docieranie|Docieraniu]] wraca do Yi Sanga w białym kwadracie, a [[vergilius|Vergilius]] przy [[wszyscy-wysiadac|Wszyscy wysiadać]] każe Grzesznikom wysiąść, zanim zegar zdąży się obrócić do końca. Śmierć Dongranga i wymazanie pamięci zamykają drogę [[limbus-company|Limbus Company]]; [[sojusz-wyzwolenia-techniki|Sojusz Wyzwolenia Techniki]] zostaje z otwartym losem po śmierci Dongbaek, a na pokładzie [[mephistopheles|Mephistophelesa]] Dante milczy, pamiętając wszystko.
 
-## 2026-12-28 — Głosy finału wracają do pracowni łez
+## 2026-12-28 — Myśl Hong Lua o listach Yi Sanga
 
-Po finale [[docieranie|Canto IV]] głosy [[hong-lu|Hong Lua]] — listy Yi Sanga jako prośba o pomoc — [[sinclair|Sinclaira]], [[faust|Faust]], [[vergilius|Vergiliusa]], [[ishmael|Ishmael]] i [[ryoshu|Ryōshū]] mówią w czasie rzeczywistym, choć wcześniej kończyły się na pracowni łez. Głos [[kromer|Kromer]] wraca tylko w paszy Dongranga.
+W [[docieranie|Canto IV]] [[sinclair|Sinclair]] zaczyna zdanie o Yi Sangu, ale go nie dokańcza. [[hong-lu|Hong Lu]] kontynuuje jako własną myśl o listach Yi Sanga: mogły być przeznaczone dla wszystkich, z którymi złączył go los, a Yi Sang mógł przez cały czas prosić o pomoc. Zapis nie przypisuje tej myśli pozostałym bohaterom.
 
 ## 2026-12-28 — Podniesieni przez Gałąź i ciało obce pod poborcą
 
@@ -112,7 +112,7 @@ Przegląd ukrytych odniesień w rozegranym materiale. [[kromer|Kromer]] nosi imi
 
 ## 2026-12-21 — Pąk i woń mogiły
 
-W [[pak|Pąku]] [[dongrang|Dongrang]] odtwarza paszę z Gniazda K Corp.: ucieczka Anomalii była jego eksperymentem dla łez, a rekordowy ich poziom zawdzięcza też ludziom N Corp. [[dongbaek|Dongbaek]] przyznaje, że chciała zakopać odkrytą technikę dla przyszłych ludzi, i rozkwita jako [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], wsparta [[kwiat-bliski-rozkwitu|Kwiatem Bliskim Rozkwitu]] i [[rozkwitly-kwiat|Rozkwitłym Kwiatem]]. Po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swój ostatni akt miłosierdzia — i mówi o nowym Kole Dziewięciu w N Corp. Do tego dochodzi wyłączny sprzęt E.G.O Hong Lu [[odrzucenie|Odrzucenie]].
+W [[pak|Pąku]] odtwarzana jest pasza z Gniazda K Corp. [[dongrang|Dongrang]] nazywa ucieczkę Anomalii raczej eksperymentem niż planem; rekordowy poziom łez pomógł zdobyć tytuł Najlepszego, a pracownicy N Corp. dostarczyli świeżą paszę audiowizualną. [[dongbaek|Dongbaek]] przyznaje, że chciała zakopać odkrytą technikę dla przyszłych ludzi, i rozkwita jako [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], wsparta [[kwiat-bliski-rozkwitu|Kwiatem Bliskim Rozkwitu]] i [[rozkwitly-kwiat|Rozkwitłym Kwiatem]]. Po walce Dongrang przebija ją [[zlote-galezie|Złotą Gałęzią]] — swój ostatni akt miłosierdzia — i mówi o nowym Kole Dziewięciu w N Corp. Do tego dochodzi wyłączny sprzęt E.G.O Hong Lu [[odrzucenie|Odrzucenie]].
 
 ## 2026-12-21 — Sala projekcyjna i kadź łez
 

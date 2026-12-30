@@ -10,7 +10,7 @@ utworzono: 2026-12-29
 ## Portret
 
 {{opracowanie
-Olga szefuje Stoczni Trzonowiec i jest [[fikserzy|Fikserką]] 5. stopnia. Po powrocie z Biblioteki sama myśli, że umarła, a potem otwiera oczy gdzieś w okolicy. Głodna, upiekła pierwszego napotkanego śmieciokraba i wymieniała złom z krabich grzbietów na jedzenie, aż powstał warsztat.
+Olga szefuje Stoczni Trzonowiec i jest [[fikserzy|Fikserką]] 5. stopnia. Po powrocie z Biblioteki sama myśli, że umarła, a potem otwiera oczy gdzieś w okolicy. Głodna, upiekła pierwszego napotkanego śmieciokraba i wymieniała złom z krabich grzbietów na jedzenie. Rain opowiada, że po powrocie zbierali złom i założyli warsztat.
 }}
 
 ## Podróż
@@ -18,7 +18,7 @@ Olga szefuje Stoczni Trzonowiec i jest [[fikserzy|Fikserką]] 5. stopnia. Po pow
 ### Intervallo II
 
 {{opracowanie
-Przy [[ludzie-ze-stoczni|Stoczni Trzonowiec]] Olga spada na głowę króla śmieciokrabów i zmusza go błyskiem do ucieczki. Faust przedstawia ją ekipie z autobusu, która ma przerobić Mephistophelesa. [[don-quixote|Don Quixote]] wylewa pytania o Stowarzyszenie i egzamin warsztatowy, a Rain opowiada za szefową historię warsztatu.
+Przy [[ludzie-ze-stoczni|Stoczni Trzonowiec]] [[faust|Faust]] przedstawia Olgę ekipie z autobusu, która ma przerobić Mephistophelesa. [[don-quixote|Don Quixote]] wylewa pytania o Stowarzyszenie i egzamin warsztatowy, a Rain opowiada za szefową historię warsztatu.
 }}
 
 ## Relacje

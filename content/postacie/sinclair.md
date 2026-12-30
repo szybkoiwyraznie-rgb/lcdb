@@ -271,7 +271,7 @@ Wtedy pojawia się [[demian-uczen|Demian]] — i to on, nie Kromer, mówi rzeczy
 }}
 
 {{opracowanie
-Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Chłopiec, który wyjawił tajemnicę ojca pierwszej lepszej koleżance, przed kimś, kto mógłby zrozumieć, milczy — i to jest jego prawdziwa tragedia (Sinclair).
+Sinclair nie umie z tego skorzystać. „Kiedy rozmawiałem z Demianem, czułem, jak moja dusza odrobinę dojrzewa. Ale nie poruszałem z nim tematu mojego strachu przed zabiegiem ani dziwnej znajomości z Kromer… Wstydziłem się wywlekać na wierzch lęki, które skrywałem głęboko w sobie”. Wspomnienie o tajemnicy ojca i rozmowa z Demianem to różne zdarzenia; w tej rozmowie Sinclair celowo nie mówi o swoim lęku przed zabiegiem ani o znajomości z Kromer ([[klasa|Klasa]]; [[bezkresne-wzgorze-trupow|Bezkresne Wzgórze Trupów]]).
 }}
 {{opracowanie
 W [[szyb-wentylacyjny|Szybie wentylacyjnym]] Sinclair po raz pierwszy mówi o sobie bez usprawiedliwienia. Zatrzymuje się w połowie drogi i wie, że to ostatnia szansa: „Jeśli została mi ostatnia szansa, żeby zawrócić, to była właśnie ta chwila”. I przyznaje, dlaczego nie zawraca: „Ale nagle ogarnęła mnie zła ciekawość. Po raz pierwszy poczułem, że wkraczam do tego samego świata, w którym żyją złoczyńcy”. To nie Kromer go tam zaciągnęła — wszedł sam, bo chciał zobaczyć ([[szyb-wentylacyjny|Szyb wentylacyjny]]).
@@ -363,7 +363,7 @@ Dostrzega ciecz kapiącą z Anomalii. Chwilę później woła do Heathcliffa, by
 }}
 
 {{opracowanie
-[[docieranie|W głębi zaczyna mówić o Yi Sangu]] — „Z panem Yi Sangiem jest coraz…” — lecz zdania nie dokańcza; myśl przejmuje Hong Lu.
+[[docieranie|W głębi zaczyna mówić o Yi Sangu]] — „Z panem Yi Sangiem jest coraz…” — lecz zdania nie dokańcza. Następnie [[hong-lu|Hong Lu]] mówi o własnej myśli o listach Yi Sanga.
 }}
 
 ### Intervallo II
@@ -381,7 +381,7 @@ Sinclair krzyczy „Tam! Na zewnątrz!”, gdy krab z kontenerem runie na załog
 }}
 
 {{opracowanie
-Sinclair wątpi, czy łachę można nazwać plażą, a zagrywka Outis omal go nie zabija — to element szkolenia. Przy grze słucha mamrotania Ishmael o wielorybach i kompasie.
+Sinclair wątpi, czy łachę można nazwać plażą. Mówi, że piłka po zagrywce Outis mogła go zabić, gdyby się nie uchylił; Outis nazywa to elementem szkolenia. Przy grze słucha mamrotania Ishmael o wielorybach i kompasie.
 }}
 
 

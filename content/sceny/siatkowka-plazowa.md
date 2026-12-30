@@ -112,9 +112,9 @@ A przecież… myślałem, że sport cudownie nas wszystkich zjednoczy.
 }}
 
 {{opracowanie
-Gra jest chaotyczna: [[yi-sang|Yi Sang]] zgrabnie odbija piłkę, [[ryoshu|Ryōshū]] próbuje grzbietem miecza, a zagrywka [[outis|Outis]] omal nie zabija [[sinclair|Sinclaira]] — „element szkolenia”. [[ishmael|Ishmael]] przez całą grę mamrocze o wielorybach, braku kompasu do przeprawy przez Jezioro i tym, że „ten drań na pewno jakoś przeżył”. [[heathcliff|Heathcliff]] nie wytrzymuje i kopie piłkę z taką siłą, jakby chciał ją rozsadzić; źle wycelowana leci aż na granicę czystej, piaszczystej plaży.
+Gra jest chaotyczna: [[yi-sang|Yi Sang]] zgrabnie odbija piłkę, [[dante|Dante]] zwraca [[ryoshu|Ryōshū]] uwagę, że nie odbija się piłki grzbietem miecza, a [[sinclair|Sinclair]] mówi, że piłka po zagrywce [[outis|Outis]] mogła go zabić, gdyby się nie uchylił — Outis nazywa to „elementem szkolenia”. [[ishmael|Ishmael]] przez całą grę mamrocze o wielorybach, braku kompasu do przeprawy przez Jezioro i tym, że „ten drań na pewno jakoś przeżył”. [[heathcliff|Heathcliff]] nie wytrzymuje i kopie piłkę z taką siłą, jakby chciał ją rozsadzić; źle wycelowana leci aż na granicę czystej, piaszczystej plaży.
 }}
 
 {{opracowanie
-Piłka pęka na niewidzialnym polu plazmowym. [[faust|Faust]] wyjaśnia, że to zabezpieczenie oddzielające Gniazdo od Zaułków, istniejące na granicy każdego Gniazda, a [[rodion|Rodion]] widzi w tym pokazowe niszczenie dla rozrywki bogaczy. [[faust|Faust]] uchyla się od oceny zamiarów technologii. Huk zlatuje skorupiaki, a [[gregor|Gregor]] każe załatwić te tutaj.
+Piłka pęka na niewidzialnym polu plazmowym. [[faust|Faust]] wyjaśnia, że to zabezpieczenie oddzielające Gniazdo od Zaułków, istniejące na granicy każdego Gniazda, a [[rodion|Rodion]] widzi w tym pokazowe niszczenie dla rozrywki bogaczy. [[faust|Faust]] uchyla się od oceny zamiarów technologii. Po huku zlatują się skorupiaki, a [[gregor|Gregor]] każe najpierw załatwić te stworzenia.
 }}

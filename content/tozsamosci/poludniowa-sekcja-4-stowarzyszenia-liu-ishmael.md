@@ -19,7 +19,11 @@ utworzono: 2026-12-29
 }}
 
 {{opracowanie
-Czerwone Kopnięcie, Natarcie Czołowe i Cios Łokciem Wewnętrznej Bramy rozgrzewają cel. Za każde 3 punkty licznika Oparzenia obrażenia od Uderzenia rosną, bo działa Rozszalały Ogień. Kontra odpowiada na cios przeciwnika. Pasuje to do jej walki wręcz, w której szybciej dosięga wrogów niż ostrza; tej kurtki tak łatwo nie przebiją.
+Jej ciosy to Czerwone Kopnięcie, Natarcie Czołowe i Cios Łokciem Wewnętrznej Bramy, obrona to Kontra, a zdolność stała nosi nazwę Rozszalały Ogień.
+}}
+
+{{model pewnosc=60 pytanie="Czy potrzeba samotności Ishmael wynika z jej stylu walki?"
+Ishmael mówi, że trudno jej się zgrać z innymi i że lepiej czuje się, jedząc sama. Narrator zestawia to z tym, że nie pasuje do Stowarzyszenia Liu, którego siłą jest współpraca; to sugeruje związek, ale nie dowodzi przyczyny samotności.
 }}
 
 ## Słowa

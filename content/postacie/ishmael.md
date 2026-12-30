@@ -78,6 +78,13 @@ interpretacje:
     pewnosc: 85
     poprzednio: |
       Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost. Przy przeróbce wykłada mechanikę kamertonu: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania, jakby nigdy tego nie było; wspomina olbrzymiego wieloryba i żąda, by najpierw zająć się Złotymi Gałęziami w innych filiach.
+  - data: "2026-12-30 23:59"
+    fragment: "Podróż"
+    zmiana: "Usunięto wniosek o osobistym związku z filią i ułożonych przygotowaniach; zachowano tylko reakcje i wypowiedzi z zapisów."
+    pewnosc_poprzedniego: 85
+    pewnosc: 60
+    poprzednio: |
+      Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost. Przy przeróbce wykłada mechanikę kamertonu: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania, jakby nigdy tego nie było; wspomina olbrzymiego wieloryba i żąda, by najpierw zająć się Złotymi Gałęziami w innych filiach. W grze w siatkówkę mamrocze o wielorybach, braku kompasu do przeprawy i tym, że ten drań na pewno jakoś przeżył — przygotowania do Jeziora ma w głowie ułożone.
 utworzono: 2026-11-27
 ---
 
@@ -363,13 +370,12 @@ W tej samej odsłonie Ishmael wspomina identyfikatory jako pierwszą technikę, 
 ### Intervallo II
 
 {{opracowanie
-Droga nad Wielkie Jezioro odsłania jej nową ranę. Na nazwę celu ostatecznego — filii dawnego L Corp. w U Corp. — podskakuje jak przywołana po imieniu: pyta, czy to już jej kolej, mówi, że jeszcze nikt nie jest gotowy, i prosi o chwilę ciszy. Na łasze nazywa miejsce wprost: Dystrykt 21, Zaułki, U Corp. — i dopowiada, że spokojne miejsca nad Jeziorem to zwykle teren Gniazda ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
+Na nazwę celu ostatecznego — filii dawnego L Corp. w U Corp. — Ishmael reaguje gwałtownie: pyta, czy to już jej kolej, mówi, że jeszcze nikt nie jest gotowy, i prosi o chwilę ciszy. Na łasze nazywa miejsce wprost: Dystrykt 21, Zaułki, U Corp. — i dopowiada, że spokojne miejsca nad Jeziorem to zwykle teren Gniazda ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
 
-{{model pewnosc=85 pytanie="Co wie Ishmael o U Corp. i filii, do której jadą?"
-Ishmael reaguje tak, jakby filia L Corp. w U Corp. była miejscem związanym z nią osobiście: pyta, czy to już jej kolej, i mówi, że nikt nie jest gotowy. Na widok Zaułków Dystryktu 21 powtarza nazwę U Corp. z przekleństwem i życzeniem, żeby to jeszcze nie teraz. Przy warsztacie wykłada o śmieciokrabach jak o dobrze znanych stworach Zaułków U Corp. — przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń — a potem urywa zdanie o czymś ważniejszym i groźniejszym. Co tam wie i kogo się obawia spotkać — opowieść wciąż nie mówi wprost. Przy przeróbce wykłada mechanikę kamertonu: przywiera, zrasta się ze wszystkim i w końcu wszystko pochłania, jakby nigdy tego nie było; wspomina olbrzymiego wieloryba i żąda, by najpierw zająć się Złotymi Gałęziami w innych filiach. W grze w siatkówkę mamrocze o wielorybach, braku kompasu do przeprawy i tym, że ten drań na pewno jakoś przeżył — przygotowania do Jeziora ma w głowie ułożone.
+{{model pewnosc=60 pytanie="Co wie Ishmael o U Corp. i filii, do której jadą?"
+Ishmael pyta, czy to już jej kolej, prosi o ciszę i powtarza nazwę U Corp. z przekleństwem. Przy warsztacie wykłada o śmieciokrabach i urywa zdanie o czymś ważniejszym. Przy przeróbce opisuje kamerton i żąda najpierw Złotych Gałęzi w innych filiach. W siatkówce mówi o wielorybach, braku kompasu i tym, że ten drań przeżył. Te reakcje i wypowiedzi nie wyjaśniają, czy filia ma dla niej osobiste znaczenie ani co dokładnie wie o U Corp.
 }}
-
 {{opracowanie
 Ishmael wykłada po walce, czym są śmieciokraby: przyczepiają sobie do pancerzy śmieci i złom i robią z nich dom i broń, a z dnia na dzień jest ich coraz więcej. Sama chodzi z ponurą miną i urywa zdanie o ważniejszej, groźniejszej rzeczy. Przy warsztacie dodaje, że warunki na [[wielkie-jezioro|Wielkim Jeziorze]] zmieniają się z minuty na minutę.
 }}

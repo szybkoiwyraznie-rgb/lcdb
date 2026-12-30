@@ -174,13 +174,13 @@ To mówiąc, Mika wskazała gdzieś daleko…
 ### Ludzie ze stoczni
 
 {{opracowanie
-W Stoczni Trzonowiec Mika ogląda autobus, a Rain zajmuje się gośćmi. [[outis|Outis]] zna się na warsztacie po wojnie, lecz nagły łomot — alarm Mephistophelesa — przerywa rozmowę. Na zewnątrz stoi krab z olbrzymim kontenerem na grzbiecie; [[meursault|Meursault]] prostuje: nie podobny, lecz ten sam gatunek. [[olga|Olga]] zeskakuje mu na głowę z harpunem na ramieniu i oślepiającym błyskiem zmusza go do ucieczki.
+W Stoczni Trzonowiec Mika ogląda autobus, a Rain zajmuje się gośćmi. [[outis|Outis]] zna się na warsztacie po wojnie, lecz nagły łomot — alarm Mephistophelesa — przerywa rozmowę. Na zewnątrz stoi krab z olbrzymim kontenerem na grzbiecie; [[meursault|Meursault]] prostuje: nie podobny, lecz ten sam gatunek. Ktoś jeszcze nieznany każe rozwalić łeb, na pancerzu rozbłyskuje światło, a po chwili nieznana postać z harpunem zeskakuje na ziemię. Dopiero później [[faust|Faust]] przedstawia Olgę i resztę załogi warsztatu.
 }}
 
 {{opracowanie
-[[faust|Faust]] przedstawia Olgę i Stocznię Trzonowiec, która pomoże w przeróbce. Olga okazuje się [[fikserzy|Fikserką]] 5. stopnia, co wybucha [[don-quixote|Don Quixote]] pytaniami o Stowarzyszenie i egzamin. [[vergilius|Vergilius]] notuje powroty z Biblioteki bez określonej kolejności, a [[rain|Rain]] opowiada w zastępstwie Olgi: pracowali jako Fikserzy, trafili do Biblioteki i zostali wciągnięci w przyjęcie, po powrocie zbierali złom i założyli warsztat.
+[[faust|Faust]] przedstawia Olgę i ludzi ze Stoczni Trzonowiec, którzy pomogą w przeróbce. [[vergilius|Vergilius]] nazywa Olgę Fikserką 5. stopnia, a [[don-quixote|Don Quixote]] wylewa pytania o Stowarzyszenie i egzamin. Olga i Rain opowiadają o powrocie z Biblioteki; Rain opowiada za szefową o wspólnych początkach warsztatu. Dopiero po tej opowieści Vergilius zauważa, że z ksiąg nie wraca się w określonej kolejności.
 }}
 
 {{opracowanie
-[[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów nieraz, choć trzeba było siłą powstrzymywać mdłości; [[faust|Faust]] rozstrzyga, że to żywe mutanty, nie Anomalie ani Zniekształcenia. Mika wycenia autobus: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć; brakuje generatora wyporu, śruby i steru. Sposób jest — potrzeba części, więc Grzesznicy mają zebrać złom z śmieciokrabów, a [[ishmael|Ishmael]] dopowiada, że łacha to też część Wielkiego Jeziora, które nazywa się także morzem.
+[[ishmael|Ishmael]] przyznaje, że jadła zupę z śmieciokrabów nieraz, choć trzeba było siłą powstrzymywać mdłości; [[dante|Dante]] mówi, że to chyba ani Anomalia, ani Zniekształcenie, a [[faust|Faust]] nazywa je żywymi organizmami, które można nazwać mutantami. Mika wycenia autobus: wszystko do rozbiórki prócz silnika, którego nie odważyłaby się ruszyć; brakuje generatora wyporu, śruby i steru. Sposób jest — potrzeba części, więc Grzesznicy mają zebrać złom z śmieciokrabów, a [[ishmael|Ishmael]] dopowiada, że łacha to też część Wielkiego Jeziora, które nazywa się także morzem.
 }}

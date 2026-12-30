@@ -16,15 +16,15 @@ utworzono: 2026-12-28
 ## Opis
 
 {{opracowanie
-[[heathcliff|Heathcliff]] z [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] niesie sprzęt E.G.O nazwany Ślepy Deszcz — stary, postrzępiony parasol. W pracowni łez K Corp. ten sam sprzęt nosił w walce [[dongbaek|Dongbaek]] ([[lobotomy-e-g-o-slepy-deszcz-kamelia|Ślepy Deszcz]]); tu Heathcliff trzyma go jak towarzysza, któremu nie dał imienia, bo i tak może go w każdej chwili zostawić.
+[[heathcliff|Heathcliff]] z [[sojusz-wyzwolenia-techniki|Sojuszu Wyzwolenia Techniki]] niesie sprzęt E.G.O o nazwie Lobotomy E.G.O:: Ślepy Deszcz — stary, postrzępiony parasol. W kwestiach mówi, że nie nadał mu imienia i że może go w każdej chwili zostawić.
 }}
 
 {{opracowanie
-Jego ciosy to Zamach Parasolem, Tupanie w Kałuży i Rozlej się! — Zamach Parasolem zbiera Zatonięcie i topi przeciwnika. Tupanie w Kałuży rozrywa przeciwnika i waży ciężej, gdy Heathcliff jest już na granicy wytrzymałości. Rozlej się! niesie go przez wodę, rozrywa przeciwnika i odbiera mu swobodę ruchu na następne chwile.
+Jego ciosy nazywają się Zamach Parasolem, Tupanie w Kałuży i Rozlej się!, obrona to Ostrzeżenie, a dodatkowe zdolności noszą nazwy Deszcz Łez i Postrzępiony Parasol.
 }}
 
-{{opracowanie
-W obronie stawia Ostrzeżenie. Zdolność Deszcz Łez osłania go własnym Zatonięciem przed przyjęciem ciosu i dodaje mu siły po oberwaniu, a Postrzępiony Parasol wspiera towarzysza, który po własnym ciosie najbardziej traci spokój.
+{{model pewnosc=60 pytanie="Czy parasol jest dla Heathcliffa przypomnieniem porzucenia, czy tylko narzędziem walki?"
+W historii Heathcliff porównuje siebie do porzuconego parasola i E.G.O do kogoś wygnanego; po zakończonej robocie mówi, że jest sam. To jego własne porównanie, nie dowód, że nazwa Ślepy Deszcz odnosi się do losu.
 }}
 
 ## Słowa
