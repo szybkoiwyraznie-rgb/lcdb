@@ -80,37 +80,46 @@ utworzono: 2026-12-06
 
 {{opracowanie
 Canto III zaczyna się w drodze do Gniazda K Corp. Na odprawie [[don-quixote|Don Quixote]] żąda uwolnienia ludzi za szybą, co wywołuje Code Purple. Ochrona rozbija Grzeszników, a Vergilius wyłącza się i zostaje widzem. Walka ciągnie się bez końca, bo rany zrastają się po pociskach leczących, dopóki [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, nie rozbraja ich w niecałą minutę.
-}}
 
-{{opracowanie
 Po reedukacji Vergilius rozlicza Don Quixote z jej szaleństw i żąda przeprosin oraz planu. Autobus jedzie do Calw, gdzie zamiast przejścia do filii Lobotomy wyprawa zastaje trzecią stronę. Inkwizytorzy Nagel und Hammer żądają głowy Dantego jako dowodu czystości, a w miasteczku na drzewach wiszą organy.
-}}
 
-{{opracowanie
 W Calw Inkwizycja pali protezy i nazywa to oczyszczeniem. [[effie|Effie]] i [[saude|Saude]] odzywają się przez krótkofalówkę z grupy zwiadowczej LCCB, a nikt nie jest pewien, czy to jeszcze ludzie. Wyprawa dociera do płonącej posiadłości [[sinclair|Sinclairów]], gdzie Kromer wychodzi z pożaru i zapowiada, że musi zginąć.
-}}
 
-{{opracowanie
 W lochach wyprawa trafia do Korozji E.G.O, gdzie ludzie przestali być ludźmi. Na trzecim piętrze Głębia Jaźni [[sinclair|Sinclaira]] otwiera się jako bezkresne wzgórza trupów, a wspomnienia pokazują protezy rodziny i układ z Kromer. Po Wigilii Sinclair wraca do zrujnowanego domu; Kromer darowuje mu życie. [[demian|Demian]] powierza Kierownikowi opiekę nad Sinclairem, a gdy wzgórza się topią, odsłaniają Złotą Gałąź.
 }}
 
-## Przebieg
-
-#### Pieśń końcowa
-
-{{opracowanie
-Po Calw wracają słowa znane z [[canto-i-nieprzynalezny|pierwszej]] i [[canto-ii-niekochajaca|drugiej wyprawy]]. W każdej z trzech pieśni najpierw pada „Oby naprawdę dało się uśmiechać”. Dopiero przy drugim życzeniu słychać drobną różnicę. Kiedy [[charon|Charon]] nuci w autobusie, nie słyszymy słów. Gregorowi jej melodia przypomina święta.
-}}
+## Pieśń końcowa
 
 {{dostawa
 :::zapis
-Kiedy spojrzę wstecz na te wspomnienia
-Oby mi się udało się uśmiechać
+Stare dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko pył popiołu  
+Biegłem bez wytchnienia  
+Te minione czasy, które cisnęły mi gardło  
+Czy i tęsknić będę za nimi?  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+Z tym, co mi teraz czasu zostało  
+Muszę ruszać krokiem naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Muszę wyglądać niczym świeca  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze
 :::
 }}
 
-## Przeciwnicy
-
 {{opracowanie
-[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]], [[wyglodnialy-zbir|Wygłodniały zbir]], [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojny ochroniarz punktu kontrolnego K Corp.]], [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarz punktu kontrolnego K Corp.]], [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|Niewzruszony ochroniarz punktu kontrolnego K Corp.]], [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|Niezawodny ochroniarz punktu kontrolnego K Corp.]], [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]], [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]], [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]], [[inkwizytor-oprawca-n-corp|Inkwizytor-oprawca N Corp.]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|Inkwizytor N Corp. biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|Opętany obsesją Inkwizytor N Corp.]], [[rozradowany-inkwizytor-n-corp|Rozradowany Inkwizytor N Corp.]], [[guido-wytrwaly|Guido Wytrwały]], [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]], [[nieustraszony-inkwizytor-n-corp|Nieustraszony Inkwizytor N Corp.]], [[peccatulum-irae|Peccatulum Irae]], [[peccatulum-superbiae|Peccatulum Superbiae]], [[peccatulum-luxuriae|Peccatulum Luxuriae]], [[pracy-naprzod-inkwizytor-n-corp|Prący naprzód Inkwizytor]], [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]], [[pelzajacy-inkwizytor-n-corp|Pełzający Inkwizytor]], [[czworonozna-bestia|Czworonożna Bestia]], [[wijaca-sie-bestia|Wijąca się Bestia]], [[wijacy-sie-inkwizytor|Wijący się Inkwizytor]], [[kromer|Kromer]].
+Po Calw wracają słowa znane z [[canto-i-nieprzynalezny|pierwszej]] i [[canto-ii-niekochajaca|drugiej wyprawy]]. W każdej z trzech pieśni najpierw pada „Oby naprawdę dało się uśmiechać”. Dopiero przy drugim życzeniu słychać drobną różnicę. Kiedy [[charon|Charon]] nuci w autobusie, nie słyszymy słów. Gregorowi jej melodia przypomina święta.
 }}

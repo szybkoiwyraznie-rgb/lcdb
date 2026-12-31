@@ -47,17 +47,11 @@ utworzono: 2026-11-28
 
 {{opracowanie
 Canto I zaczyna się w autobusie [[mephistopheles|Mephistopheles]], który jedzie do Dystryktu 4. Kłótnia [[heathcliff|Heathcliffa]] z [[ishmael|Ishmael]] kończy się rzezią, a Dante cofa czas dla ofiar. Vergilius ogłasza zasady jazdy i każe oszczędzać napastników, bo autobus napędza [[enkefalina|Enkefalina]], pozyskiwana z żywych ciał i mózgów. Jej źródłem była upadła [[lobotomy-corporation|Lobotomy Corporation]].
-}}
 
-{{opracowanie
 Do drużyny dołącza [[yuri|Yuri]], była Fikserka z L Corp., która prowadzi Grzeszników do dawnych filii Lobotomy Corporation pełnych [[anomalie|Anomalii]]. W najgłębszej części jednej z nich leżą [[zlote-galezie|Złote Gałęzie]], dzięki którym Dante ma wyryć Aspekt. Po drodze Grzesznicy spotykają weteranów dawnego G Corp., którzy poznają w [[gregor|Gregorze]] zdrajcę.
-}}
 
-{{opracowanie
 W filii L Corp. na Dystrykcie 4 Grzesznicy tracą [[aya|Ayę]], zabitą przez Anomalię, a Fikser [[hopkins|Hopkins]] zostawia resztę na śmierć w trującym gazie, sam zakładając maskę. Na trzecim piętrze Gregor, jakby zahipnotyzowany, zostaje przeniesiony na pole [[wojna-gniazd|Wojny Dymnej]]. Tomah zdradza, że Gregora operowała [[hermann|Hermann]], a Anomalia pochłania Yuri jednym kęsem.
-}}
 
-{{opracowanie
 Wyprawę zamyka spotkanie z Vergiliuszem w Mephistophelesie. Wypomina on Grzesznikom, że dali sobie odebrać Złotą Gałąź sprzed nosa, a Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie.
 }}
 
@@ -67,9 +61,7 @@ Wyprawę zamyka spotkanie z Vergiliuszem w Mephistophelesie. Wypomina on Grzeszn
 „Canto” to pieśń — tak dzielą się trzy części [[boska-komedia|Boskiej komedii]]. Kolejne rozdziały podróży są więc pieśniami poematu, którego bohater nosi imię Dantego. Gałąź z otwierających słów przywołuje z kolei [[zlota-galaz|złotą gałąź]] z *Eneidy* Wergiliusza.
 }}
 
-## Przebieg
-
-#### Pieśń końcowa
+## Pieśń końcowa
 
 {{dostawa
 :::zapis
@@ -103,18 +95,8 @@ Wszystko dobrze
 
 {{opracowanie
 Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadna postać w scenie i tekst nie wskazuje śpiewającego. Zaczyna się od słów „Stare dni ganiających za cieniami / Pozostają tylko próżne wspomnienia”, a kończy na „Wszystko dobrze”. Piosenka odchodzi razem z autobusem: Charon odpowiada „Brum-brum.” i „Autobus z cichym dygotem powoli ruszył, a maska przeciwgazowa przy szybie kołysała się bezgłośnie, jak jakaś ozdoba.” ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
-}}
 
-{{opracowanie
 „Wszystko dobrze, bo mogę żyć dalej”. W [[trzeba-dalej-zyc|trującym gazie]] Gregor mówił Yuri, że trzeba dalej żyć. Teraz sam wraca do autobusu, a przy szybie kołysze się jej maska. Jak trudno przy tym widoku powtórzyć ostatnie dwa słowa pieśni.
-}}
 
-{{opracowanie
 Te same słowa o minionych czasach i kroku naprzód wrócą [[canto-ii-niekochajaca|po wyjściu z lodowego zamku]]. Tam nie będzie przy nich wspomnienia wojny. Będzie Rodia, która jeszcze nie chce się ogrzać.
-}}
-
-## Przeciwnicy
-
-{{opracowanie
-[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]], [[herszt-zbirow|Herszt zbirów]], [[obdarty-weteran|Obdarty weteran]], [[zdziwiony-weteran|Zdziwiony weteran]], [[podly-weteran|Podły weteran]], [[wsciekly-weteran|Wściekły weteran]], [[pyskaty-weteran|Pyskaty weteran]], [[ostry-weteran|Ostry weteran]], [[zahartowany-weteran|Zahartowany weteran]], [[posepny-weteran|Posępny weteran]], [[zgorznialy-weteran|Zgorzkniały weteran]], [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-irae|Peccatulum Irae]], [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[kalendarz-zaglady|Kalendarz Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]], [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]], [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]], [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]], [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]], [[zloty-jablko|Złote Jabłko]].
 }}

@@ -14,7 +14,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Anomalia napotkana na [[spustoszone-ulice-k-corp|ulicach Gniazda K Corp.]] wśród dronów filmujących. W rozmowie po starciu [[sinclair|Sinclair]] zwraca uwagę na [[niebieskawa-ciecz|ciecz]] kapiącą z Anomalii. Nikt nie ustalił jej składu.
+Spiżowy Byk - Łzawiący to anomalia napotkana na [[spustoszone-ulice-k-corp|ulicach Gniazda K Corp.]] wśród dronów filmujących. W rozmowie po starciu [[sinclair|Sinclair]] zwraca uwagę na [[niebieskawa-ciecz|ciecz]] kapiącą z Anomalii. Nikt nie ustalił jej składu.
 }}
 
 ### Dziennik obserwacji

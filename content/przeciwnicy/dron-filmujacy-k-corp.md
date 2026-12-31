@@ -14,7 +14,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-W pierwszej grupie cztery z pięciu maszyn to drony filmujące. Jedna z nich potrafi też ograniczać ruchy. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
+Dron filmujący K Corp. występuje w trzech odmianach. W pierwszej grupie cztery z pięciu maszyn to drony filmujące. Jedna z nich potrafi też ograniczać ruchy. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
 }}
 
 ## Ciosy

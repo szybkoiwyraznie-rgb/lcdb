@@ -59,9 +59,3 @@ Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]]
 {{opracowanie
 Przeróbka [[mephistopheles|Mephistophelesa]] w [[stocznia-trzonowiec|Stoczni Trzonowiec]] dobiega końca, ale [[mika|Mika]] nie może go uruchomić, dopóki nie zdobędzie brakującej części z [[krol-smieciokrabow|króla śmieciokrabów]]. [[ishmael|Ishmael]] proponuje przepędzić króla i odłożyć przeróbkę, a [[dante|Dante]] to odrzuca; Ishmael wychodzi pierwsza, a Dante widzi wizję burzy i oka ([[ostatni-kawalek|Ostatni kawałek]]). Po walce załoga uruchamia Mephistophelesa, na przystani wylewa wodę z przeciekającego kadłuba, a potem wypływa na [[wielkie-jezioro|Wielkie Jezioro]].
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-[[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]], [[twardy-smieciokrab|Twardy śmieciokrab]], [[smieciokrab-kanonier|Śmieciokrab-kanonier]], [[smieciokrab-z-dzialobagnetem|Śmieciokrab z działobagnetem]], [[krol-smieciokrabow|Król śmieciokrabów]].
-}}

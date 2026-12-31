@@ -14,7 +14,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-W pierwszej grupie tylko jeden dron aresztujący towarzyszy czterem filmującym. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
+Dron aresztujący K Corp. to odmiana, która w kolejnych grupach zaczyna przeważać. W pierwszej grupie tylko jeden dron aresztujący towarzyszy czterem filmującym. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
 }}
 
 ## Ciosy

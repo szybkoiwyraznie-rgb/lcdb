@@ -153,9 +153,3 @@ Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe je
 {{model
 „Z wyciągniętej gałęzi ukradłem coś”. Dwa wersy dalej dowiadujemy się, co z niej zniknęło. Zakaz przypomina [[ksiega-rodzaju|ogród z Księgi Rodzaju]], gałąź wraca w nazwie [[galaz-drzewa-poznania|E.G.O Sinclaira]]. Nie wiadomo, kto w pieśni mówi „ukradłem”.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]].
-}}

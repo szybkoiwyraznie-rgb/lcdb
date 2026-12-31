@@ -34,9 +34,3 @@ Dante widzi, jak właściciel zdobył cudzy przepis, a sąsiad zaczyna recytowa�
 {{opracowanie
 Samjo poleca Grzeszników dyrektorowi [[dongrang|Dongrangowi]]. Zamiast karnetu załoga dostaje maskotkę, którą Charon uznaje za pasażera autobusu.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-[[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowany ochroniarz punktu kontrolnego K Corp.]], [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubiony ochroniarz punktu kontrolnego K Corp.]], [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony ochroniarz punktu kontrolnego K Corp.]], [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały ochroniarz punktu kontrolnego K Corp.]], [[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]], [[tata-bongi|Tata Bongi]], [[ostry-tata-bongi|Ostry Tata Bongi]].
-}}

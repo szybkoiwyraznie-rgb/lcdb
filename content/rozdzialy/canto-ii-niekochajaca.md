@@ -55,17 +55,11 @@ utworzono: 2026-12-02
 
 {{opracowanie
 Canto II zaczyna się po nieudanej wyprawie. Grzesznicy wracają do kasyna w J Corp., by odbić Złotą Gałąź. [[saude|Saude]] i [[effie|Effie]] z lombardu podają im plan: turniej na najwyższym piętrze, podszycie się pod szefa gangu Tingtang i przebrania. Gang goni drużynę na Ulicy Lombardów, a przy wejściu do kasyna Grzesznicy pokonują jego szefa.
-}}
 
-{{opracowanie
 W kasynie plan rozpada się na kolejnych poziomach. Na pierwszym Dante przypadkiem wygrywa jackpot, na drugim trafia na kult zabawy, a na trzecim na Ekipę Tieqiu. Grzesznicy opadają z sił w walce z ekipą, którą rozbraja opis ran przez [[ishmael|Ishmael]].
-}}
 
-{{opracowanie
 Najwyższe piętro wymaga Mocy Życzeń. [[rodion|Rodion]] przyznaje, że ukradła ją w lombardzie, i zgadza się na rolę pełnomocniczki gangu. W sali prywatnej odbywa się licytacja, w której Szef Ekipy Tieqiu odpada, a [[sonya|Sonya]] z Jurodiwych ogłasza, że gra skończona, a wygrała Rodion.
-}}
 
-{{opracowanie
 Wygrana prowadzi do kopalni dłużników, gdzie zwycięzcy nie mają czym potwierdzić tożsamości, a dłużnicy machają kilofami bez końca. Na poziomie −2 wesołe kontenery wypuszczają istotę, a w lodzie widać twarze sąsiadów Rodion. Rodion przyznaje, że zabiła poborczynię, a Sonya proponuje świat bez głodu. Sonya zapowiada spotkanie po latach, a [[hermann|Hermann]] z N Corp. ocenia, że wymiotła wrogów, ale spaliła wszystkie pieniądze.
 }}
 
@@ -101,24 +95,10 @@ Wszystko dobrze
 :::
 }}
 
-## Przebieg
-
-#### Pieśń końcowa
-
 {{opracowanie
 „W dłoniach został mi tylko pył popiołu”. Po wyprawie do lodowego zamku te słowa łatwo przypisać [[sonya|Sonyi]]. [[gdzies-w-zauolkach|Hermann]] wypomina mu przecież, że spalił pieniądze. Tyle że popiół był już w pieśni po [[canto-i-nieprzynalezny|pierwszej filii]].
-}}
 
-{{opracowanie
 „Oby udało mi się uśmiechać”. Po obu wyprawach życzenie brzmi tak samo. W [[na-pokladzie-mephistophelesa|autobusie]] Rodia uśmiecha się szeroko, lecz Dante przez chwilę dostrzega w jej spojrzeniu niepokój.
-}}
 
-{{opracowanie
 Po [[szaszlyki-na-pokladzie|powrocie z Calw]] Dante będzie patrzył na niepewny śmiech Sinclaira. I znów na koniec usłyszymy życzenie, żeby umieć się uśmiechać.
-}}
-
-## Przeciwnicy
-
-{{opracowanie
-[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]], [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowiec, który chciał być groźny]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]], [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]], [[szef-gangu-tingtang|Szef gangu Tingtang]], [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]], [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]], [[opanowany-ochroniarz-kasyna|Opanowany ochroniarz kasyna]], [[szef-ochrony-kasyna|Szef ochrony kasyna]], [[wesoly-mariachi|Wesoły mariachi]], [[zwawy-mariachi|Żwawy mariachi]], [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewający się członek Tieqiu]], [[grozny-czlonek-tieqiu|Groźny członek Tieqiu]], [[aida|Aida]], [[peccatulum-irae|Peccatulum Irae]], [[niewolnik|Niewolnik]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[silniejszy-serio|Silniejszy? Serio?]], [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]], [[czarujace-rozowe-trzewiki|Czarujące Różowe Trzewiki]], [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[stuk-puk-tancz|Stuk-puk? Tańcz!]], [[zamarzajacy-niewolnik-z-kopalni|Zamarzający niewolnik z kopalni]], [[wybudzony-sasiad|Wybudzony sąsiad]].
 }}

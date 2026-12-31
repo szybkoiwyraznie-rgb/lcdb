@@ -21,22 +21,53 @@ utworzono: 2026-12-12
 
 {{opracowanie
 Canto IV zaczyna się w dymie. Dante odzyskuje przytomność, a Faust zapowiada klienta, bo Vergilius interesuje się kolejną Gałęzią na terenie tego samego Skrzydła. Na szybę autobusu spada ciało, a Dante rozpoznaje Anomalię z Lochów Lustra. Drony K Corp. stawiają mur między załogą a nią, a po walce Vergilius przyznaje, jak mało wiedzą o Anomaliach.
-}}
 
-{{opracowanie
 Klientem jest [[dongrang|Dongrang]], który chce odzyskać pracownię i wrócić do filii. [[samjo|Samjo]] przedstawia warunki wymiany: za odzyskanie pracowni Limbus Company ma dostać prawo własności do Złotej Gałęzi. [[shrenne|Shrenne]] kwestionuje przywileje zespołu Dongranga, a na piętrze badaczy wybuchają ataki. Grzesznicy i ochrona z punktu kontrolnego stają po jednej stronie przeciw maszynom Sojuszu Wyzwolenia Techniki, a [[ishmael|Ishmael]] osłania Kierownika przed ampułką rozpadu.
-}}
 
-{{opracowanie
 Shrenne sprowadza Fikserów i napastnicy się wycofują. W filii Dongrang mówi o energii z ludzkiej podświadomości i końcu ery człowieka, a z unieruchomionej maszyny odzywa się głos Sojuszu. Pomocnik Niko zdradza zakaz Shrenne, a Dongrang sprawdza na nim działanie ampułki. W sali projekcyjnej [[dongbaek|Dongbaek]] ujawnia Zasłonę i źródło ampułek, a Samjo skacze do kadzi łez.
-}}
 
-{{opracowanie
 Złota Gałąź przebudowuje laboratorium i podnosi zmarłych pracowników K Corp. Grzesznicy wchodzą w Głębię Jaźni [[yi-sang|Yi Sanga]], gdzie odgrywają jego dawną sztukę o Kole Dziewięciu, które więdnie i płonie, bo Dongrang sprzedał je Agencji Techniki. Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci, a Dante pamięta mimo wymazania. Przy firmowej kolacji w Gnieździe [[demian|Demian]] zagaduje Dantego o Lustrze i gwieździe.
 }}
 
-## Przeciwnicy
+## Pieśń końcowa
 
-{{opracowanie
-[[dron-filmujacy-k-corp|Dron filmujący K Corp.]], [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]], [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawiący]], [[prymitywny-robot-z-pila-tarczowa|Prymitywny robot z piłą tarczową]], [[prymitywny-robot-z-kula-burzaca|Prymitywny robot z kulą burzącą]], [[ukonczony-robot-z-pila-tarczowa|Ukończony robot z piłą tarczową]], [[ukonczony-robot-z-kula-burzaca|Ukończony robot z kulą burzącą]], [[solidny-robot-zlozony|Solidny robot złożony]], [[dumny-fikser-rozany-klucz|Dumny Fikser Warsztatu Różany Klucz]], [[drzacy-fikser-rozany-klucz|Drżący Fikser Warsztatu Różany Klucz]], [[szef-warsztatu-rozany-klucz-niko|Szef Warsztatu Różany Klucz Niko]], [[pewny-siebie-fikser-rozany-klucz|Pewny siebie Fikser Warsztatu Różany Klucz]], [[przerazony-ochroniarz-k-corp|Przerażony ochroniarz punktu kontrolnego K Corp.]], [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz punktu kontrolnego K Corp.]], [[zhakowany-dron-regeneracyjny-k-corp|Zhakowany dron regeneracyjny K Corp.]], [[zaniepokojony-pracownik-k-corp|Zaniepokojony pracownik 1. klasy K Corp.]], [[zastraszony-pracownik-k-corp|Zastraszony pracownik 1. klasy K Corp.]], [[lobotomy-e-g-o-chlupot|Lobotomy E.G.O::Chlupot]], [[lobotomy-e-g-o-czerwony-arkusz|Lobotomy E.G.O::Czerwony Arkusz]], [[strachliwy-ochroniarz-k-corp|Strachliwy ochroniarz punktu kontrolnego K Corp.]], [[lobotomy-e-g-o-czerwony-arkusz-marile|Lobotomy E.G.O::Czerwony Arkusz - Marile]], [[lobotomy-e-g-o-slepy-deszcz-kamelia|Lobotomy E.G.O::Ślepy Deszcz - Kamelia]], [[stary-parasol|Stary Parasol]], [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], [[kwiat-bliski-rozkwitu|Kwiat Bliski Rozkwitu]], [[rozkwitly-kwiat|Rozkwitły Kwiat]], [[wskrzeszony-ochroniarz-k-corp|Wskrzeszony ochroniarz K Corp.]], [[wskrzeszony-pracownik-1-klasy-k-corp|Wskrzeszony pracownik 1. klasy K Corp.]], [[odrodzone-lobotomy-e-g-o-chlupot|Odrodzone Lobotomy E.G.O::Chlupot]], [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Odrodzone Lobotomy E.G.O::Czerwony Arkusz]], [[wskrzeszony-pracownik-3-klasy-k-corp|Wskrzeszony pracownik 3. klasy K Corp.]], [[wskrzeszony-wzmocniony-pracownik-3-klasy-k-corp|Wskrzeszony wzmocniony pracownik 3. klasy K Corp.]], [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]], [[wrozkiowe-wino|Wróżkowe Wino]], [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]], [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[wloczega-lis|Włóczęga Lis]], [[odrodzone-lobotomy-e-g-o-czerwony-arkusz-marile|Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile]], [[skolopendra-porazajaca|Skolopendra Porażająca]], [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażony Poborca 3. klasy T Corp.]], [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, Który Wszystkiemu Przeczy]], [[drzewo-proznosci|Drzewo Próżności]], [[drzewo-zadawnionej-urazy|Drzewo Zadawnionej Urazy]], [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]], [[drzewo-pragnien|Drzewo Pragnień]], [[chlonace-drzewo|Chłonące Drzewo]].
+{{dostawa
+:::zapis
+*Kwiatu nie widać, kwiat roztacza woń.*  
+*Woń w pełni rozkwita, kopię tam grób.*  
+Dni spędzone na pogoni za cieniami  
+Zostały tylko próżne wspomnienia  
+Jakby pochłonęły mnie płomienie  
+W mych dłoniach tylko popielny pył  
+*Woń w pełni rozkwita, kopię tam grób.*  
+*Grobu też nie widać, w niewidzialnym grobie zasiadam.*  
+*Kładę się.*  
+Które mknęły bez wytchnienia  
+Chwile, co dusiły mnie bez litości  
+Czy nawet za tym zatęsknię?  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Oby móc się uśmiechnąć  
+*Woń w pełni rozkwita.*  
+*Zapominam i znów kopię tam grób.*  
+*Grobu nie widać.*  
+*Do niewidzialnego grobu wchodzę, zapomniawszy o kwiecie.*  
+Z niewiadomym czasem, co mi jeszcze został  
+Pora już ruszyć naprzód  
+Spalając siebie, by zniknąć powoli  
+Tak bardzo przypominam świecę  
+Bez chwili na złapanie tchu  
+W dniach, w które los mnie cisnął  
+Oby móc iść własną drogą  
+Kiedyś, w dalekiej przyszłości  
+Wśród wspomnień, ku którym spojrzę wstecz  
+Aby móc się uśmiechnąć  
+*Naprawdę się kładę, kwiat znów pachnie.*  
+Chcę odlecieć daleko, daleko stąd  
+Jak ptak na nocnym niebie, by dosięgnąć gwiazd  
+Ta noc, ta noc znów kiedyś powróci, lecz…  
+Wszystko dobrze, żyje się dalej  
+*Niewidoczny kwiat, nawet niewidzialny kwiat.*  
+Wszystko dobrze
+:::
 }}
