@@ -83,7 +83,11 @@ Po przebudzeniu w autobusie Dante słyszy wycie zwierzęcia, które „wyje bez 
 }}
 
 {{opracowanie
-Faust mówi, że zakres wydobycia Mephistophelesa rozszerza się z trzech do dziesięciu lat, a może więcej, a każda Noc Walpurgii ma własne prawa ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). To pierwsza Noc w kronice, a jej alarm i zielone światło zwiastują wydobycie wykraczające poza zwykły zakres.
+Faust mówi, że zakres wydobycia Mephistophelesa rozszerza się z trzech do dziesięciu lat, a może więcej, a każda Noc Walpurgii ma własne prawa ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
+{{opracowanie
+W Minis V Charon widzi, że Mephistopheles płacze „jakby miał pęknąć”, i pyta, czy jest chory. Zbiega się to z wyciem, które Dante słyszy po przebudzeniu, ale tekst nie łączy tych zdarzeń wprost ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
 }}
 
 ## Mefi by się przebił

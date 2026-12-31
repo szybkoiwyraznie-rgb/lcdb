@@ -290,7 +290,7 @@ Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt pi�
 ### Minis IV–V
 
 {{opracowanie
-Don Quixote pyta, czy Noc Walpurgii pozwoli wydobyć Tożsamości dawnych Fikserów i legendarnej Szkarłatnej Mgły. Faust uważa to za bardzo mało prawdopodobne, ale tego nie wyklucza. [[minis-iv-v|Minis IV–V]].
+Don Quixote pyta, czy Noc Walpurgii pozwoli wydobyć Tożsamości dawnych Fikserów i legendarnej Szkarłatnej Mgły. Faust uważa to za bardzo mało prawdopodobne, ale tego nie wyklucza ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

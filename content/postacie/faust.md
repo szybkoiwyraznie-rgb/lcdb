@@ -354,7 +354,7 @@ Gdy [[yi-sang|Yi Sang]] pyta o upodobania Grzeszników, odpowiada, że tak szcze
 ### Minis IV–V
 
 {{opracowanie
-Faust zatwierdza sen i odpoczynek na maksymalnie dwanaście godzin, a po alarmie wyłącza go przy kierownicy. Ostrzega przed pochopnymi założeniami o nowych drzwiach. W Nocy Walpurgii ogłasza, że zakres wydobycia rozszerza się do dziesięciu lat, a może więcej. [[minis-iv-v|Minis IV–V]].
+Faust zatwierdza sen i odpoczynek na maksymalnie dwanaście godzin, a po alarmie wyłącza alarm przy kierownicy. Ostrzega przed pochopnymi założeniami o nowych drzwiach. W Nocy Walpurgii ogłasza, że zakres wydobycia rozszerza się do dziesięciu lat, a może więcej ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

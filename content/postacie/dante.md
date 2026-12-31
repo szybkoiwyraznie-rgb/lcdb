@@ -418,7 +418,7 @@ Później [[vergilius|Vergilius]] przekazuje mu, że z Ishmael nie udało się n
 ### Minis IV–V
 
 {{opracowanie
-Dante zatwierdza koniec pracy Grzeszników i liczy drzwi za linią zakazu. Po nocnym alarmie wraca z Faust do kierownicy, a na ekranie widzi nowe miejsca. W Nocy Walpurgii zamiast prostego nakładania Tożsamości zastanawia się, czy nie zrobić wydobycia tak, jak radziła Faust. [[minis-iv-v|Minis IV–V]].
+Dante zatwierdza koniec pracy Grzeszników i wymienia drzwi za linią zakazu. Po nocnym alarmie wraca z Faust do kierownicy, a na ekranie widzi nowe miejsca. W Nocy Walpurgii zastanawia się, czy nie zrobić wydobycia, jak mówiła Faust ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

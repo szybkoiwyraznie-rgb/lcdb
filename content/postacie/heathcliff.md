@@ -337,7 +337,7 @@ Po rozmowie z [[vergilius|Vergiliusem]], o której nie chce opowiadać, deklaruj
 ### Minis IV–V
 
 {{opracowanie
-Heathcliff pyta, co znowu się dzieje, a w Nocy Walpurgii nazywa silnik rzęchem. Po żądaniu Faust odwołuje obelgę. Pyta też, czym są karty Tożsamości, których Grzesznicy używają w terminalu. [[minis-iv-v|Minis IV–V]].
+Heathcliff pyta, co znowu się dzieje, a w Nocy Walpurgii nazywa silnik rzęchem. Po żądaniu Faust odwołuje obelgę. Pyta też, czym są karty Tożsamości, których Grzesznicy używają w terminalu ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

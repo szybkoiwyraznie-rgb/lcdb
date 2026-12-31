@@ -299,7 +299,7 @@ Rodion widzi w pękającej piłce pokazowe niszczenie dla rozrywki bogaczy i kom
 ### Minis IV–V
 
 {{opracowanie
-Rodion zauważa, że zielone światło nigdy wcześniej nie błyskało tak mocno, a karty Tożsamości kojarzą mu się z wafelkami. [[minis-iv-v|Minis IV–V]].
+Rodion zauważa, że światło nigdy wcześniej nie błyskało takim kolorem, a karty Tożsamości kojarzą mu się z wafelkami ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

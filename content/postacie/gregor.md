@@ -395,7 +395,7 @@ Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągną�
 ### Minis IV–V
 
 {{opracowanie
-Gregor pyta, kiedy zgaśnie zielone światło, i opisuje karty Tożsamości jako prostokątne przedmioty z wizerunkiem Grzeszników w lustrzanym świecie. Faust zapewnia, że światło zgaśnie po wydobyciu. [[minis-iv-v|Minis IV–V]].
+Gregor pyta, kiedy zgaśnie zielone światło, i opisuje karty Tożsamości jako prostokątne przedmioty z wizerunkiem Grzeszników w lustrzanym świecie. Faust zapewnia, że światło zgaśnie po wydobyciu ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

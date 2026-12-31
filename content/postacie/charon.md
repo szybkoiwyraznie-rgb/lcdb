@@ -165,7 +165,7 @@ Charon skręca autobus do rowu na jedno słowo Vergiliusa i zapowiada to jak zwy
 ### Minis IV–V
 
 {{opracowanie
-Charon nazywa Mephistophelesa „Mefi” i pyta, czy jest chory, bo płacze, jakby miał pęknąć. Mówi, że to święto, i wesoło przyjmuje wyjaśnienie Faust. [[minis-iv-v|Minis IV–V]].
+Charon nazywa Mephistophelesa „Mefi” i pyta, czy jest chory, bo płacze, jakby miał pęknąć. Mówi, że to święto, i wesoło przyjmuje wyjaśnienie Faust ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

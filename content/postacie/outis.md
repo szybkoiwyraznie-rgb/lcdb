@@ -283,7 +283,7 @@ Zlecenie imienne od [[r-corp|R Corp.]] trafia do jej biura, bo ktoś z jej przyj
 ### Minis IV–V
 
 {{opracowanie
-Outis pyta Dantego, czy nie niepokoi go słowo Faust „na razie”, i proponuje zbadanie sprawy. Dante postanawia zapamiętać ten moment i wykonać wydobycie, tak jak radziła Faust. [[minis-iv-v|Minis IV–V]].
+Outis pyta Dantego, czy nie niepokoi go słowo Faust „na razie”, i proponuje zbadanie sprawy. Dante postanawia zapamiętać ten moment i wykonać wydobycie, tak jak radziła Faust ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

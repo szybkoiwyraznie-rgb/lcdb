@@ -228,7 +228,7 @@ Gdy [[don-quixote|Don Quixote]] pyta, czy w takim miejscu mają zażywać wakacj
 ### Minis IV–V
 
 {{opracowanie
-Ryōshū w czasie alarmu prosi, by ktoś go ściszył. Dodaje, że nawet jeśli wyskoczy coś nowego, skończy się na chodzeniu za Tylne Drzwi. [[minis-iv-v|Minis IV–V]].
+Ryōshū w czasie alarmu prosi, by ktoś go ściszył. Dodaje, że nawet jeśli wyskoczy coś nowego, skończy się na chodzeniu za Tylne Drzwi ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

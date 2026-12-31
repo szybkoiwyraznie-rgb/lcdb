@@ -19,7 +19,7 @@ utworzono: 2026-12-12
 }}
 
 {{opracowanie
-Dante liczy drzwi za linią zakazu, zanim pojawi się alarm, i zapisuje, że nowe drzwi mogą się pojawić w korytarzu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). Faust przypomina, że za takimi drzwiami mogą być miejsca bez powrotu.
+Przed alarmem Dante uchyla po cichu drzwi tuż przed linią zakazu, sprawdzając, czy nic się nie zmieniło; nowych drzwi jeszcze nie przybyło. Po alarmie Faust ostrzega, że za nowymi drzwiami mogą się otworzyć miejsca, z których nie ma powrotu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
 }}
 
 ## Pościg

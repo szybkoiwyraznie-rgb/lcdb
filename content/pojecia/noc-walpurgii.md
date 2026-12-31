@@ -29,11 +29,11 @@ Pierwsza Noc Walpurgii pojawia się w Minis V, po rejsie na Wielkie Jezioro. Fau
 }}
 
 {{opracowanie
-W Minis V Faust po raz pierwszy wprost ogłasza Noc Walpurgii: „nadeszła ta Noc”. Zakres wydobycia, dotąd trzy lata wstecz i w przód od chwili obecnej, rozszerza się do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). Faust dodaje, że każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości.
+W Minis V Faust wprost ogłasza Noc Walpurgii: „nadeszła ta Noc”. Zakres wydobycia, dotąd trzy lata wstecz i w przód od chwili obecnej, rozszerza się do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). Faust dodaje, że każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości.
 }}
 
 {{opracowanie
-Faust nazywa Noc Walpurgii „świętem, które nadchodzi od czasu do czasu. Na razie”. To przemawia za cyklicznością, choć pytanie, czy ktoś Noc organizuje, pozostaje otwarte. Vergilius podsumowuje, że alarm nie oznacza nagłej sytuacji, więc Grzesznicy czekają dalej.
+Faust nazywa Noc Walpurgii „świętem, które nadchodzi od czasu do czasu. Na razie”. To przemawia za cyklicznością. Vergilius podsumowuje, że alarm nie oznacza nagłej sytuacji, więc Grzesznicy czekają dalej.
 }}
 
 {{opracowanie

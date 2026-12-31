@@ -16,7 +16,7 @@ Za [[tylne-drzwi|Tylnymi Drzwiami]] do Lochu Lustra prowadzi korytarz z zimnego 
 }}
 
 {{opracowanie
-Na ekranie silnika po nocnym alarmie Lochy Lustra pojawiają się razem z Lochami Wydobywczymi i Lustrzaną Koleją Refrakcyjną ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). Faust zauważa, że wszystkie trzy pojawiły się w dziwnych momentach.
+Na ekranie silnika po nocnym alarmie Lochy Lustra pojawiają się razem z Lochami Wydobywczymi i Lustrzaną Koleją Refrakcyjną ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). Faust zauważa, że lochy i kolej również pojawiły się w dziwnych momentach.
 }}
 
 ## Szczeliny

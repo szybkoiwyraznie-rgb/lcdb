@@ -82,5 +82,5 @@ Kiedy [[gregor|Gregor]] widzi zwykły rząd pokoi, [[ryoshu|Ryōshū]] odpowiada
 }}
 
 {{opracowanie
-Dante liczy drzwi za linią zakazu: własne, do [[lochy-lustra|Lochów Lustra]], do [[lochy-wydobywcze|Lochów Wydobywczych]] i do [[lustrzana-kolej-refrakcyjna|Lustrzanej Kolei Refrakcyjnej]]. Zapisuje, że nowych drzwi jeszcze nie przybyło, ale alarm silnika sygnalizuje ich pojawienie się w korytarzu. Faust ostrzega, że za nimi mogą się otworzyć miejsca, z których nie ma powrotu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+Dante wymienia drzwi za linią zakazu: własne, do [[lochy-lustra|Lochów Lustra]], do [[lochy-wydobywcze|Lochów Wydobywczych]] i do [[lustrzana-kolej-refrakcyjna|Lustrzanej Kolei Refrakcyjnej]]. Mówi, że nowych drzwi jeszcze nie przybyło. Faust tłumaczy, że alarm silnika oznacza pojawienie się nowych drzwi w korytarzu. Faust ostrzega, że za nimi mogą się otworzyć miejsca, z których nie ma powrotu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
 }}

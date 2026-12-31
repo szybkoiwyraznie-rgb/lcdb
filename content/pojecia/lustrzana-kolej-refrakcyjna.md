@@ -30,7 +30,7 @@ Faust mówi o „serii miejsc albo symulacji”, a Dante zauważa, że wrogowie 
 }}
 
 {{opracowanie
-Faust mówi, że drzwi do linii 2 wciąż się świecą, więc trudno uwierzyć, że następna linia pojawi się tak szybko. Dante przyznaje, że przy pierwszym wejściu nie spodziewał się niczego nowego ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+Faust mówi, że drzwi do linii 2 wciąż się świecą, więc trudno uwierzyć, że następna linia pojawi się tak szybko. Dante przyznaje, że wcześniej zajrzał za drzwi kolei i nie wyglądało, by miało się tam pojawić coś nowego ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
 }}
 
 ## W notatkach Dantego

@@ -40,7 +40,7 @@ Cel ostateczny obecnej trasy [[vergilius|Vergilius]] nazywa wprost: filię w [[u
 }}
 
 {{opracowanie
-Vergilius i Faust prowadzą Grzeszników do filii L Corp., która według Dantego znajduje się gdzieś w U Corp. Dante uważa, że z powodu nudy i czekania na kontakt załoga tkwi przy brzegu Wielkiego Jeziora ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+Dante wspomina, że według jego wyobrażeń załoga powinna płynąć do filii L Corp., która znajduje się gdzieś w U Corp. Łódź jednak stoi przy brzegu Wielkiego Jeziora, a Faust mówi tylko, że na razie trzeba czekać ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
 }}
 
 ## Co tam jest

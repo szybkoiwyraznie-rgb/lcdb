@@ -391,7 +391,7 @@ Sinclair wątpi, czy łachę można nazwać plażą. Mówi, że piłka po zagryw
 ### Minis IV–V
 
 {{opracowanie
-Sinclair pyta, czy alarm nie jest sygnałem, na który czekali. Gdy Vergilius odpowiada, że czekają dalej, przyjmuje to bez sprzeciwu. [[minis-iv-v|Minis IV–V]].
+Sinclair pyta, czy alarm nie jest sygnałem, na który czekali. Gdy Vergilius odpowiada, że czekają dalej, przyjmuje to bez sprzeciwu ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

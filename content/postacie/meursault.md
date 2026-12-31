@@ -210,7 +210,7 @@ Na grząskiej łasze, gdy [[ishmael|Ishmael]] narzeka na brak kompasu do przepra
 ### Minis IV–V
 
 {{opracowanie
-Meursault zauważa, że na wybrzeżu nie jest noc. Po wyjaśnieniu Faust, że chodzi o zjawisko, w którym słońca nie widać na niebie, przyjmuje to bez dalszych pytań. [[minis-iv-v|Minis IV–V]].
+Meursault zauważa, że na wybrzeżu nie jest noc. Po wyjaśnieniu Faust, że chodzi o zjawisko, w którym słońca nie widać na niebie, odpowiada tylko: „Hm.” ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

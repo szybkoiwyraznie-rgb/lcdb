@@ -207,7 +207,7 @@ Hong Lu reaguje „Hopsa!” w środku chaotycznej gry na łasze.
 ### Minis IV–V
 
 {{opracowanie
-Hong Lu tłumaczy Heathcliffowi, że karty Tożsamości wyglądają jak kamienie do mahjonga. Dante dodaje, że to on ich używa. [[minis-iv-v|Minis IV–V]].
+Hong Lu porównuje karty Tożsamości do kamieni do mahjonga, a Dante wyjaśnia Heathcliffowi, że to on ich używa ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

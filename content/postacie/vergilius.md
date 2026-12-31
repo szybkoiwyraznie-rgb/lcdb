@@ -284,7 +284,7 @@ Gdy spór przy Oldze się przeciąga, Vergilius najpierw przeprasza ją: „Prze
 ### Minis IV–V
 
 {{opracowanie
-Vergilius marszczy brwi, bo nikt nie uprzedził go o formie powiadomienia, i pyta o wyjaśnienia. Po słowach Faust uznaje, że alarm nie zapowiada nagłej sytuacji, i każe czekać dalej. [[minis-iv-v|Minis IV–V]].
+Vergilius marszczy brwi, bo nikt nie uprzedził go o formie powiadomienia, i pyta o wyjaśnienia. Po słowach Faust uznaje, że alarm nie zapowiada nagłej sytuacji, i każe czekać dalej ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

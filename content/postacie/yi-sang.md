@@ -311,7 +311,7 @@ Yi Sang przystaje na siatkówkę, choć nigdy nie oddawał się z przyjaciółmi
 ### Minis IV–V
 
 {{opracowanie
-Yi Sang choruje na chorobę morską, a Dante odprowadza go pod drzwi jego pokoju. W Nocy Walpurgii wyjaśnia, że przedmiot z Tożsamością wygląda jak karta, i stąd jego nazwa. [[minis-iv-v|Minis IV–V]].
+Yi Sang choruje na chorobę morską, a Dante odprowadza go pod drzwi jego pokoju. W Nocy Walpurgii wyjaśnia, że przedmiot z Tożsamością wygląda jak karta, i stąd jego nazwa ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje
