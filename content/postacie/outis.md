@@ -280,6 +280,12 @@ Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierow
 Zlecenie imienne od [[r-corp|R Corp.]] trafia do jej biura, bo ktoś z jej przyjaciół rzucił temat, a Outis połknęła haczyk ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Outis pyta Dantego, czy nie niepokoi go słowo Faust „na razie”, i proponuje zbadanie sprawy. Dante postanawia zapamiętać ten moment i wykonać wydobycie, tak jak radziła Faust. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

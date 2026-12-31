@@ -334,6 +334,12 @@ Heathcliff wtrąca się do rozmowy Dantego z Ishmael i wypomina Grzesznikom, że
 Po rozmowie z [[vergilius|Vergiliusem]], o której nie chce opowiadać, deklaruje, że nie będzie już robić zadymy. Yi Sang pyta go, czy wszystko w porządku, a on mówi, że „już jest w porządku” ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Heathcliff pyta, co znowu się dzieje, a w Nocy Walpurgii nazywa silnik rzęchem. Po żądaniu Faust odwołuje obelgę. Pyta też, czym są karty Tożsamości, których Grzesznicy używają w terminalu. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

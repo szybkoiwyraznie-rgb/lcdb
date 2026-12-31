@@ -21,6 +21,10 @@ Drugi — obok [[tozsamosci|Lochów Lustra]] — rodzaj lochu dostępny przez Ty
 Koszt jest ten sam co w Lochach Lustra — „Tu też działa moc silnika Mephistophelesa, więc podobno potrzeba Enkefaliny”. Lochy Wydobywcze są więc nie tylko powtórką walki, ale też inwestycją: paliwo idzie na to, żeby Grzesznicy wrócili silniejsi ([[enkefalina|Enkefalina]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
 }}
 
+{{opracowanie
+Na ekranie silnika, po nocnym alarmie, obok Lochów Lustra pojawiają się Lochy Wydobywcze i Lustrzana Kolej Refrakcyjna. Dante uznaje, że zjawiły się razem z alarmem, a Faust mówi, że pojawiają się w dziwnych momentach i trudno przewidzieć, kiedy nowy element się ujawni ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

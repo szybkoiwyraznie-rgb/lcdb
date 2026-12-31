@@ -40,6 +40,10 @@ Wstrząsające wydarzenia, które doprowadziły do upadku [[lobotomy-corporation
 Katastrofa L Corp. nosi imię jasnych nocy zestawionych z ciemnymi dniami. Pierwszy człon nazwy zgadza się z tytułem opowiadania, a jasność nocy to cecha zjawiska, od którego bierze tytuł. Drugi człon — ciemne dni — już do Dostojewskiego nie należy, a opowieść nie wiąże nazw wydarzenia z żadną książką.
 }}
 
+{{opracowanie
+Faust podaje okres centrali Lobotomy Corporation sprzed „Białych Nocy i Ciemnych Dni” jako typowy przykład światów nierozerwalnie splecionych z istnieniem tego świata, które mogą wejść w zakres Nocy Walpurgii ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## Skutki w Mieście i w filiach
 
 {{opracowanie

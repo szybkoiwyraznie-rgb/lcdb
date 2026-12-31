@@ -37,6 +37,10 @@ utworzono: 2026-11-28
 Enkefalina to energia, na której jeździ [[mephistopheles|Mephistopheles]]. Według [[faust|Faust]] pozyskiwała ją [[lobotomy-corporation|Lobotomy Corporation]]. [[ishmael|Ishmael]] słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Po upadku L Corp. „zostały z niej tylko ruiny”, więc, jak mówi Faust, „dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
+{{opracowanie
+Faust mówi, że silnik Mephistophelesa napędza Enkefalina i że okazjonalnie uzupełnia się paliwo z podajnika Enkefaliny w silniku. Dodaje, że w funkcjach wydobycia i rekonstrukcji paliwem jest chaos, a samo uzupełnienie nie stanowi problemu nawet wtedy, gdy coś pójdzie nie tak ([[mephistopheles|Mephistopheles]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

@@ -392,6 +392,12 @@ Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągną�
 [[gregor|Gregor]] poluje na śmieciokraby razem z [[sinclair|Sinclairem]]: po krótkim „Hop!” rzuca się do ataku. Podczas zbierania złomu łączy polowanie z popisami ognia, które komentuje [[hong-lu|Hong Lu]] ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Gregor pyta, kiedy zgaśnie zielone światło, i opisuje karty Tożsamości jako prostokątne przedmioty z wizerunkiem Grzeszników w lustrzanym świecie. Faust zapewnia, że światło zgaśnie po wydobyciu. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

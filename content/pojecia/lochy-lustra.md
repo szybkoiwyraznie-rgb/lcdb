@@ -15,6 +15,10 @@ utworzono: 2026-12-12
 Za [[tylne-drzwi|Tylnymi Drzwiami]] do Lochu Lustra prowadzi korytarz z zimnego metalu. Dalej rozciąga się mgła. [[dante|Dante]] wybiera towarzyszy wyprawy. W [[tozsamosci|zapiskach z 984.5.18 i 984.5.19]] wspomina, że na początku miał do wyboru tylko jedno wejście, a potem otworzyło się następne. Według Faust lochy za drzwiami stabilizuje silnik [[mephistopheles|Mephistophelesa]].
 }}
 
+{{opracowanie
+Na ekranie silnika po nocnym alarmie Lochy Lustra pojawiają się razem z Lochami Wydobywczymi i Lustrzaną Koleją Refrakcyjną ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). Faust zauważa, że wszystkie trzy pojawiły się w dziwnych momentach.
+}}
+
 ## Szczeliny
 
 {{opracowanie

@@ -308,6 +308,12 @@ Yi Sang przystaje na siatkówkę, choć nigdy nie oddawał się z przyjaciółmi
 [[yi-sang|Yi Sang]] próbuje łagodzić konflikty: w Stoczni Trzonowiec pyta [[faust|Fausta]] o notatki na temat Grzeszników, a po odmowie postanawia zapytać ich sam. Po bójce Ishmael i Heathcliffa stara się przerwać wymianę ciosów i mówi, że kłótnie między przyjaciółmi są nie do uniknięcia ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Yi Sang choruje na chorobę morską, a Dante odprowadza go pod drzwi jego pokoju. W Nocy Walpurgii wyjaśnia, że przedmiot z Tożsamością wygląda jak karta, i stąd jego nazwa. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

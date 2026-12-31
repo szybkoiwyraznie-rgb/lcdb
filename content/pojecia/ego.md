@@ -78,6 +78,10 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 [[lobotomy-e-g-o-chlupot-ishmael|Historia Ishmael]] opisuje wydobywanie z Anomalii ich najgłębszej istoty. W ten sposób [[lobotomy-corporation|Lobotomy Corporation]] uzyskiwała broń i pancerze. Ludzie spoza firmy wciąż używają tego wyposażenia. Nie wynika z tego, że każde E.G.O Grzeszników powstało w laboratorium Lobotomy.
 }}
 
+{{opracowanie
+Silnik Mephistophelesa wydobywa nie tylko Tożsamości, ale także E.G.O. Zakres tego wydobycia w Nocy Walpurgii rozszerza się z trzech do dziesięciu lat ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

@@ -97,6 +97,10 @@ Zasypani pracownicy nie zginęli od razu. Według [[heathcliff|Heathcliffa]] lic
 Objaśnienia spisane dla Kierownika nazywają wprost katastrofę, którą [[ishmael|Ishmael]] określała dotąd półsłówkiem „tamto”: Lobotomy Corporation, dawne [[skrzydla|Skrzydło]] Gniazda L zaopatrujące całe Miasto w prąd, upadło po wydarzeniach zwanych Białymi Nocami i Ciemnymi Dniami, a miejsce Skrzydła Gniazda L „wciąż pozostaje puste”. Ponieważ jej sieć energetyczna oplatała całe Miasto, zrujnowane [[filie-l-corp|filie]] przetrwały w różnych Dystryktach — pełne cennych pozostałości, a zarazem „tego, co najgroźniejsze” ([[anomalie|Anomalie]]; [[zlote-galezie|Złote Gałęzie]]).
 }}
 
+{{opracowanie
+Faust wymienia okres centrali Lobotomy Corporation sprzed „Białych Nocy i Ciemnych Dni” jako przykład zakresu Nocy Walpurgii ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

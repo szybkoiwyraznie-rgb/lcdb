@@ -287,6 +287,12 @@ Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt pi�
 [[don-quixote|Don Quixote]] mitiguje spór po bójce, nazywając zachowanie Grzeszników nieprzystojnym dla [[limbus-company|Limbus Company]]. Podczas polowania na śmieciokraby protestuje, że nie jest dzieciakiem, i prosi [[sinclair|Sinclaira]] o dokończenie ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Don Quixote pyta, czy Noc Walpurgii pozwoli wydobyć Tożsamości dawnych Fikserów i legendarnej Szkarłatnej Mgły. Faust uważa to za bardzo mało prawdopodobne, ale tego nie wyklucza. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

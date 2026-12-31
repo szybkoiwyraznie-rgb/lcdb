@@ -207,6 +207,12 @@ Na grząskiej łasze, gdy [[ishmael|Ishmael]] narzeka na brak kompasu do przepra
 [[meursault|Meursault]] koryguje Ryōshū: w tym przypadku właściwe jest „U.N.”. Zaznacza, że jego sugestia nie miała na celu zadania większego cierpienia, lecz wskazanie właściwego sposobu przyrządzania ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Meursault zauważa, że na wybrzeżu nie jest noc. Po wyjaśnieniu Faust, że chodzi o zjawisko, w którym słońca nie widać na niebie, przyjmuje to bez dalszych pytań. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

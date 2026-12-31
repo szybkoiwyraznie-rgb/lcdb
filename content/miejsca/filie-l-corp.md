@@ -39,6 +39,10 @@ Cel pierwszej wyprawy [[mephistopheles|Mephistophelesa]]. [[faust|Faust]] mówi:
 Cel ostateczny obecnej trasy [[vergilius|Vergilius]] nazywa wprost: filię w [[u-corp|U Corp.]], nad [[wielkie-jezioro|Wielkim Jeziorem]] ([[plaza-za-tunelem|Plaża za tunelem]]).
 }}
 
+{{opracowanie
+Vergilius i Faust prowadzą Grzeszników do filii L Corp., która według Dantego znajduje się gdzieś w U Corp. Dante uważa, że z powodu nudy i czekania na kontakt załoga tkwi przy brzegu Wielkiego Jeziora ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+}}
+
 ## Co tam jest
 
 {{dostawa

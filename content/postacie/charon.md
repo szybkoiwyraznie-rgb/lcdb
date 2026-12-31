@@ -161,6 +161,13 @@ Melduje Vergiliusowi, że droga jest zatkana, i pyta, czy zawrócić. Zanim dost
 {{opracowanie
 Charon skręca autobus do rowu na jedno słowo Vergiliusa i zapowiada to jak zwykle: „Wjedziemy kołami do rowu. Iiiiik.” Tak kończy się droga na plażę, a zaczyna postój na zielonej łasze ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+### Minis IV–V
+
+{{opracowanie
+Charon nazywa Mephistophelesa „Mefi” i pyta, czy jest chory, bo płacze, jakby miał pęknąć. Mówi, że to święto, i wesoło przyjmuje wyjaśnienie Faust. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

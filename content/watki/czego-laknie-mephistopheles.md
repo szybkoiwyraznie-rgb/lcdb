@@ -82,6 +82,10 @@ Długo otwarte pozostawało pytanie, czym jest paliwo Mephistophelesa. Faust ujm
 Po przebudzeniu w autobusie Dante słyszy wycie zwierzęcia, które „wyje bez ustanku”, i zastanawia się: „Czy tak zawodzi z głodu?” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Charon mówi teraz, że Mefi „zawsze jest głodny” i „dlatego płacze”. W lesie zabójcy, słysząc nadjeżdżający autobus, w pierwszej chwili zastanawiali się, czy to nie zwierzę ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Trzy miejsca składają się w jeden obraz, choć nikt jeszcze nie powiedział wprost, że wycie wydawał autobus.
 }}
 
+{{opracowanie
+Faust mówi, że zakres wydobycia Mephistophelesa rozszerza się z trzech do dziesięciu lat, a może więcej, a każda Noc Walpurgii ma własne prawa ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). To pierwsza Noc w kronice, a jej alarm i zielone światło zwiastują wydobycie wykraczające poza zwykły zakres.
+}}
+
 ## Mefi by się przebił
 
 {{opracowanie

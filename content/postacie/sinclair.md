@@ -388,6 +388,12 @@ Sinclair wątpi, czy łachę można nazwać plażą. Mówi, że piłka po zagryw
 [[sinclair|Sinclair]] prosi o spokój w sporze Dantego z Grzesznikami. Na złomowisku wspólnie z [[gregor|Gregorem]] poluje na śmieciokraby: bierze lewą nogę, a Gregor rzuca się do ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Sinclair pyta, czy alarm nie jest sygnałem, na który czekali. Gdy Vergilius odpowiada, że czekają dalej, przyjmuje to bez sprzeciwu. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

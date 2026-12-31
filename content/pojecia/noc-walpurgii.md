@@ -28,6 +28,18 @@ Zapis mówi o niej raz jak o „okresie”, który „nadchodzi od czasu do czas
 Pierwsza Noc Walpurgii pojawia się w Minis V, po rejsie na Wielkie Jezioro. Faust opisuje ją jako okres, w którym zakres wydobycia Tożsamości i E.G.O. rozszerza się z trzech lat wstecz i w przód do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
 }}
 
+{{opracowanie
+W Minis V Faust po raz pierwszy wprost ogłasza Noc Walpurgii: „nadeszła ta Noc”. Zakres wydobycia, dotąd trzy lata wstecz i w przód od chwili obecnej, rozszerza się do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). Faust dodaje, że każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości.
+}}
+
+{{opracowanie
+Faust nazywa Noc Walpurgii „świętem, które nadchodzi od czasu do czasu. Na razie”. To przemawia za cyklicznością, choć pytanie, czy ktoś Noc organizuje, pozostaje otwarte. Vergilius podsumowuje, że alarm nie oznacza nagłej sytuacji, więc Grzesznicy czekają dalej.
+}}
+
+{{opracowanie
+W tej samej scenie Don Quixote pyta, czy Noc sięgnie po Tożsamości dawnych Fikserów i legendarnej Szkarłatnej Mgły. Faust uważa prawdopodobieństwo za bardzo niskie, ale go nie wyklucza. Dla Faust Noc obejmuje też światy nierozerwalnie splecione z tym światem, a typowym przykładem jest okres centrali Lobotomy Corporation sprzed „Białych Nocy i Ciemnych Dni”.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

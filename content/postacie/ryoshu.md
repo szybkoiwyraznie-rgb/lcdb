@@ -225,6 +225,12 @@ Gdy [[don-quixote|Don Quixote]] pyta, czy w takim miejscu mają zażywać wakacj
 [[ryoshu|Ryōshū]] z [[meursault|Meursaultem]] prowadzi badania, jak przyrządzić śmieciokraby, by dało się je jeść. Spór o skrót „U.K.” kończy się wskazaniem, że w tym przypadku właściwe jest „U.N.”. Ryōshū uważa to za kierunek w poszukiwaniu nowej sztuki; jego karta E.G.O nosi nazwę [[slepa-obsesja-ryoshu|Ślepa Obsesja]] ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Ryōshū w czasie alarmu prosi, by ktoś go ściszył. Dodaje, że nawet jeśli wyskoczy coś nowego, skończy się na chodzeniu za Tylne Drzwi. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

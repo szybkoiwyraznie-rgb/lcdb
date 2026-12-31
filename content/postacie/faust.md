@@ -351,6 +351,12 @@ Faust wyjaśnia, że piłka pękła na niewidzialnym polu plazmowym — zabezpie
 Gdy [[yi-sang|Yi Sang]] pyta o upodobania Grzeszników, odpowiada, że tak szczegółowych notatek nie prowadzą, a w obecnej sytuacji właściwą postawą Grzesznika jest pozostawienie decyzji Kierownikowi ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Faust zatwierdza sen i odpoczynek na maksymalnie dwanaście godzin, a po alarmie wyłącza go przy kierownicy. Ostrzega przed pochopnymi założeniami o nowych drzwiach. W Nocy Walpurgii ogłasza, że zakres wydobycia rozszerza się do dziesięciu lat, a może więcej. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -296,6 +296,12 @@ Rodion widzi w pękającej piłce pokazowe niszczenie dla rozrywki bogaczy i kom
 [[rodion|Rodion]] w sporze o nalewkę przyznaje, że skusiłaby się na nią. Gdy śmieciokraby uciekają, ostrzega przed nimi: „Dzieciaki! Uciekają tam!” ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Rodion zauważa, że zielone światło nigdy wcześniej nie błyskało tak mocno, a karty Tożsamości kojarzą mu się z wafelkami. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

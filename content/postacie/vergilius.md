@@ -281,6 +281,12 @@ Gdy spór przy Oldze się przeciąga, Vergilius najpierw przeprasza ją: „Prze
 [[vergilius|Vergilius]] rozmawia z [[heathcliff|Heathcliffem]] i [[ishmael|Ishmael]]. O pierwszym mówi, że pouczenie przyniosło efekt, o drugiej, że nie udało się jej załatwić i że nie ma powodu, by to załatwiać. Dantemu wyjaśnia, że niańczenie dzieci nie należy do jego obowiązków, a sam przeprowadził obie rozmowy jako drobny gest uznania za wyniki pracy ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Vergilius marszczy brwi, bo nikt nie uprzedził go o formie powiadomienia, i pyta o wyjaśnienia. Po słowach Faust uznaje, że alarm nie zapowiada nagłej sytuacji, i każe czekać dalej. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -18,6 +18,10 @@ utworzono: 2026-12-12
 [[jedne-drzwi|Dante pyta]], dokąd prowadzi Korytarz. Tydzień później [[grzmoty-za-sciana|Heathcliff]] wskazuje to samo miejsce i biegnie za linię zakazu. Jego krzyk prowadziłby Dantego w inną stronę, niż wybrała Faust.
 }}
 
+{{opracowanie
+Dante liczy drzwi za linią zakazu, zanim pojawi się alarm, i zapisuje, że nowe drzwi mogą się pojawić w korytarzu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). Faust przypomina, że za takimi drzwiami mogą być miejsca bez powrotu.
+}}
+
 ## Pościg
 
 {{opracowanie

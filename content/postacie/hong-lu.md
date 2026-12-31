@@ -204,6 +204,12 @@ Hong Lu reaguje „Hopsa!” w środku chaotycznej gry na łasze.
 [[hong-lu|Hong Lu]] komentuje płonące śmieciokraby, zwracając się do [[gregor|Gregora]]: „Ojej~ Gregor, urządzasz nam pokaz ognia?” ([[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Hong Lu tłumaczy Heathcliffowi, że karty Tożsamości wyglądają jak kamienie do mahjonga. Dante dodaje, że to on ich używa. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie

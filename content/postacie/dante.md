@@ -415,6 +415,12 @@ Po przegranej siatkówce plażowej [[dante|Dante]] zatrzymuje [[ishmael|Ishmael]
 Później [[vergilius|Vergilius]] przekazuje mu, że z Ishmael nie udało się niczego załatwić, i nie zamierza się w tę sprawę wtrącać. Dante zostaje z tym rozstrzygnięciem. Gdy szuka Ishmael w zaułkach, zastaje ją zajętą czymś, czego nie chce wyjaśnić ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
 }}
 
+### Minis IV–V
+
+{{opracowanie
+Dante zatwierdza koniec pracy Grzeszników i liczy drzwi za linią zakazu. Po nocnym alarmie wraca z Faust do kierownicy, a na ekranie widzi nowe miejsca. W Nocy Walpurgii zamiast prostego nakładania Tożsamości zastanawia się, czy nie zrobić wydobycia tak, jak radziła Faust. [[minis-iv-v|Minis IV–V]].
+}}
+
 ## Relacje
 
 {{opracowanie
