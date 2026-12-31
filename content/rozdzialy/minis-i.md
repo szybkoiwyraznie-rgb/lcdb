@@ -24,8 +24,6 @@ Kiedy [[faust|Faust]] robi przegląd silnika, [[dante|Dante]] zaczyna przepisywa
 
 ## Przebieg
 
-### Nocny postój
-
 #### Streszczenie
 
 {{opracowanie

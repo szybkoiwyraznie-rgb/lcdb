@@ -79,12 +79,10 @@ export function renderRozdzial(slug) {
   let etapyHtml = '';
   if (etapyRozdzialu.length > 0) {
     const idEtapow = dajId('Etapy i walki');
-    const walki = etapyRozdzialu.reduce((n, e) => n + e.walki.length, 0);
     spisPozycji.push({ id: idEtapow, tytul: 'Etapy i walki' });
     etapyHtml = `<section class="boks" id="${escapeHtml(idEtapow)}">
   <h2>Etapy i walki</h2>
-  <p>${etapyRozdzialu.length} ${odmiana(etapyRozdzialu.length, ['etap', 'etapy', 'etapów'])} · ${walki} ${odmiana(walki, ['walka', 'walki', 'walk'])} z przeciwnikami, w kolejności dostaw.</p>
-  <p><a href="${hrefEtapow(rozdzial.slug)}">Etapy rozdziału →</a></p>
+  <p><a href="${hrefEtapow(rozdzial.slug)}">Zobacz etapy i walki →</a></p>
 </section>`;
   }
   const idScen = dajId('Sceny po kolei');

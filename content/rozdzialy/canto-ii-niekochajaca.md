@@ -111,44 +111,6 @@ Wszystko dobrze
 
 ## Przebieg
 
-### Kasyno
-
-### Lombard
-
-### Doskonały plan
-
-### Wszy
-
-### Jesteśmy z Limbu…
-
-### Wieża z aut
-
-### Kanister życzeń
-
-### Automaty do gry
-
-### Performans
-
-### U.K.
-
-### U.K. 2
-
-### Porywający taniec
-
-### Powitanie
-
-### Powitanie 2
-
-### Ozór
-
-### Wejście zawodniczki
-
-### Stój no
-
-### Zwycięzca
-
-### Filia J-03
-
 #### Pieśń końcowa
 
 {{dostawa
@@ -196,5 +158,5 @@ Po [[szaszlyki-na-pokladzie|powrocie z Calw]] Dante będzie patrzył na niepewny
 ## Przeciwnicy
 
 {{opracowanie
-Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]], [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowiec, który chciał być groźny]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]], [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]], [[szef-gangu-tingtang|Szef gangu Tingtang]], [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]], [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]], [[opanowany-ochroniarz-kasyna|Opanowany ochroniarz kasyna]], [[szef-ochrony-kasyna|Szef ochrony kasyna]], [[wesoly-mariachi|Wesoły mariachi]], [[zwawy-mariachi|Żwawy mariachi]], [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewający się członek Tieqiu]], [[grozny-czlonek-tieqiu|Groźny członek Tieqiu]], [[aida|Aida]], [[peccatulum-irae|Peccatulum Irae]], [[niewolnik|Niewolnik]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[silniejszy-serio|Silniejszy? Serio?]], [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]], [[czarujace-rozowe-trzewiki|Czarujące Różowe Trzewiki]], [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[stuk-puk-tancz|Stuk-puk? Tańcz!]], [[zamarzajacy-niewolnik-z-kopalni|Zamarzający niewolnik z kopalni]], [[wybudzony-sasiad|Wybudzony sąsiad]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
+[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]], [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowiec, który chciał być groźny]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]], [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]], [[szef-gangu-tingtang|Szef gangu Tingtang]], [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]], [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]], [[opanowany-ochroniarz-kasyna|Opanowany ochroniarz kasyna]], [[szef-ochrony-kasyna|Szef ochrony kasyna]], [[wesoly-mariachi|Wesoły mariachi]], [[zwawy-mariachi|Żwawy mariachi]], [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewający się członek Tieqiu]], [[grozny-czlonek-tieqiu|Groźny członek Tieqiu]], [[aida|Aida]], [[peccatulum-irae|Peccatulum Irae]], [[niewolnik|Niewolnik]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[silniejszy-serio|Silniejszy? Serio?]], [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]], [[czarujace-rozowe-trzewiki|Czarujące Różowe Trzewiki]], [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[stuk-puk-tancz|Stuk-puk? Tańcz!]], [[zamarzajacy-niewolnik-z-kopalni|Zamarzający niewolnik z kopalni]], [[wybudzony-sasiad|Wybudzony sąsiad]].
 }}

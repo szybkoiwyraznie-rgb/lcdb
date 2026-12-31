@@ -85,28 +85,6 @@ Na końcu [[zloty-jablko|Złote Jabłko]] połyka Yuri jednym kęsem. Gdy Gregor
 
 ## Przebieg
 
-### Brum-brum
-
-### Pora tańca
-
-### Pokład autobusu
-
-### Enkefalina
-
-### Yuri
-
-### Mapa
-
-### Trójka
-
-### Szkodniki
-
-### Przewodnicy
-
-### Fikserzy 8. stopnia
-
-### Filia D-02
-
 #### Pieśń końcowa
 
 {{dostawa
@@ -154,5 +132,5 @@ Te same słowa o minionych czasach i kroku naprzód wrócą [[canto-ii-niekochaj
 ## Przeciwnicy
 
 {{opracowanie
-Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]], [[herszt-zbirow|Herszt zbirów]], [[obdarty-weteran|Obdarty weteran]], [[zdziwiony-weteran|Zdziwiony weteran]], [[podly-weteran|Podły weteran]], [[wsciekly-weteran|Wściekły weteran]], [[pyskaty-weteran|Pyskaty weteran]], [[ostry-weteran|Ostry weteran]], [[zahartowany-weteran|Zahartowany weteran]], [[posepny-weteran|Posępny weteran]], [[zgorznialy-weteran|Zgorzkniały weteran]], [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-irae|Peccatulum Irae]], [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[kalendarz-zaglady|Kalendarz Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]], [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]], [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]], [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]], [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]], [[zloty-jablko|Złote Jabłko]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
+[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]], [[herszt-zbirow|Herszt zbirów]], [[obdarty-weteran|Obdarty weteran]], [[zdziwiony-weteran|Zdziwiony weteran]], [[podly-weteran|Podły weteran]], [[wsciekly-weteran|Wściekły weteran]], [[pyskaty-weteran|Pyskaty weteran]], [[ostry-weteran|Ostry weteran]], [[zahartowany-weteran|Zahartowany weteran]], [[posepny-weteran|Posępny weteran]], [[zgorznialy-weteran|Zgorzkniały weteran]], [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-irae|Peccatulum Irae]], [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[kalendarz-zaglady|Kalendarz Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]], [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]], [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]], [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]], [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]], [[zloty-jablko|Złote Jabłko]].
 }}

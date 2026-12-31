@@ -56,15 +56,11 @@ Tytuł *Selva Oscura* („ciemny las”) to słowa z pierwszej tercyny [[boska-k
 
 ## Przebieg
 
-### Pantera, Lew i Wilk
-
 #### Streszczenie
 
 {{opracowanie
 Etap 0-1 rozgrywa się w całości w [[ciemny-las|ciemnym lesie]]. Najpierw [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] dobijają bezbronnego mężczyznę z [[zegarowa-glowa|zegarową głową]], dopytując o jego „[[gdzie-jest-gwiazda|gwiazdę]]”. Potem do lasu wjeżdża [[mephistopheles|autobus]], a [[faust|Faust]] zawiera z ofiarą [[kontrakt-z-dantem|kontrakt]] słowami „Idź za swoją gwiazdą” i nazywa ją [[dante|Dantem]]. Siedmioro przybyszów staje do starcia na rozkaz nowego dowódcy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]) — i przegrywa. Gdy Dante czeka już na śmierć, zjawia się [[vergilius|mężczyzna o czerwonych oczach]]: okalecza Lwa i Wilka, odprawia Panterę i zapowiada „czas, który da się cofnąć”. Etap kończy się bólem Dantego, pod którym ciała poległych odzyskują dawny kształt ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
 }}
-
-### Prezentacja
 
 #### Streszczenie
 
@@ -76,8 +72,6 @@ Etap 0-1 rozgrywa się w całości w [[ciemny-las|ciemnym lesie]]. Najpierw [[pa
 Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]]. Mężczyzna o czerwonych oczach przedstawia się jako [[vergilius|Vergilius]], kierowczyni jako [[charon|Charon]], a [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że jego mowę słyszą tylko Grzesznicy. Potem dwanaścioro Grzeszników przedstawia się nowemu Kierownikowi — wśród nich pięcioro, których Dante nie widział w lesie ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Vergilius ogłasza, że Dante przemierzy z nimi Piekło, u którego kresu czeka skarb. Dante zgadza się, gdy Faust obiecuje mu, że będzie mógł „wyryć [[aspekt|Aspekt]]”. Na koniec dowiaduje się, że Grzesznicy ożywają, bo on „cofnął zegar”, a przed autobusem czekają już [[szczury|Szczury]] ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
-### W drogę
-
 #### Streszczenie
 
 {{dostawa
@@ -87,8 +81,6 @@ Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]].
 {{opracowanie
 Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantemu]]: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”, i nie każe ścigać wrogów, którzy uciekli: „I tak tamtędy jedziemy”. Po kolejnej walce [[ishmael|Ishmael]] wypowiada posłuszeństwo. Miała „iść naprzód”, a widzi tylko bezsensowną przemoc („jak jakieś Szczury”), więc myśli o innej pracy. [[faust|Faust]] przypomina jej, że kontraktu z firmą nie da się zerwać i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to bowiem coś więcej niż środek transportu: „Mefi zawsze jest głodny”, a z tego, co „spożywa”, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
-
-### Możliwości
 
 #### Streszczenie
 
@@ -159,5 +151,5 @@ Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe je
 ## Przeciwnicy
 
 {{opracowanie
-Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
+[[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]].
 }}

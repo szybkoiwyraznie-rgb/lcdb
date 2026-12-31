@@ -31,12 +31,8 @@ W [[bar-u-eunbong|Barze u Eunbong]] [[heathcliff|Heathcliff]] odzyskuje twarz, l
 Przy ostatnim daniu gospodarz przypomina sobie [[mama-wlasciciela-baru-u-eunbong|matkę]], a [[dwie-wskazowki|Zniekształcenie słabnie]] i przed właścicielem pojawiają się drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] czekają automat i bal. Konkurent [[podkladka-pod-ramen|wykradł przepis]] i wrzucił go do [[spalarka-pojec|spalarki pojęć]]. Dopiero wspomnienie [[kupony-na-pizze|kuponów na pizzę]] przywraca gospodarzowi dawną postać i pozwala mu wydać przepis. Załoga odchodzi z [[maskotka-bongi|Bongim]] zamiast karnetu, w autobusie zostaje [[pasazer-z-pluszu|nowy pasażer]], a [[raport-samjo|Samjo]] uznaje, że Grzesznicy są gotowi na rozmowę z dyrektorem.
 }}
 
-## Przebieg
-
-### Kurczaki w Gnieździe
-
 ## Przeciwnicy
 
 {{opracowanie
-Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowany ochroniarz punktu kontrolnego K Corp.]], [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubiony ochroniarz punktu kontrolnego K Corp.]], [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony ochroniarz punktu kontrolnego K Corp.]], [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały ochroniarz punktu kontrolnego K Corp.]], [[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]], [[tata-bongi|Tata Bongi]], [[ostry-tata-bongi|Ostry Tata Bongi]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
+[[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowany ochroniarz punktu kontrolnego K Corp.]], [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubiony ochroniarz punktu kontrolnego K Corp.]], [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony ochroniarz punktu kontrolnego K Corp.]], [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały ochroniarz punktu kontrolnego K Corp.]], [[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]], [[tata-bongi|Tata Bongi]], [[ostry-tata-bongi|Ostry Tata Bongi]].
 }}
