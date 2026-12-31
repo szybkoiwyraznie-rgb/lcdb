@@ -25,10 +25,6 @@ Zapis mówi o niej raz jak o „okresie”, który „nadchodzi od czasu do czas
 }}
 
 {{opracowanie
-Pierwsza Noc Walpurgii pojawia się w Minis V, po rejsie na Wielkie Jezioro. Faust opisuje ją jako okres, w którym zakres wydobycia Tożsamości i E.G.O. rozszerza się z trzech lat wstecz i w przód do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
-}}
-
-{{opracowanie
 W Minis V Faust wprost ogłasza Noc Walpurgii: „nadeszła ta Noc”. Zakres wydobycia, dotąd trzy lata wstecz i w przód od chwili obecnej, rozszerza się do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). Faust dodaje, że każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości.
 }}
 

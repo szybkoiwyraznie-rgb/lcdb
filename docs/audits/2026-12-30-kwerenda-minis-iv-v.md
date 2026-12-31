@@ -5,6 +5,10 @@ Zakres zmian: `od d1a5d45` · zmienione karty: `lobotomy-corporation`, `filie-l-
 Werdykt na **każdym** węźle wypełnia znamiona DONE dostawy. Węzły z hipotezami wymagają jawnej decyzji:
 aktualizacja (z `interpretacje:` wg ADR 0007) albo „bez zmian — dostawa nic nie zmienia w tym temacie”.
 
+## Uzupełnienie 2026-12-31 — ponowne sprawdzenie werdyktów „bez zmian”
+
+Werdykty „bez zmian” (181 węzłów) nie były czytane kartę po karcie. Ponowne sprawdzenie polegało na przeszukaniu kart słowami właściwymi dla Minis IV–V (Noc Walpurgii, Szkarłatna Mgła, Białe Noce, Lochy Wydobywcze, Lustrzana Kolej, fluktuacja, „rzęch”, prostokątne karty, dawni Fikserzy, płacz Mefiego). Trafienia (61 kart, większość fałszywych trafień z innych wątków) przejrzano; dotyczące Minis IV–V fakty są już na kartach (dopisy w aktualizacji), a pozostałe nie wymagały zmiany. Nie jest to pełne czytanie każdej karty; pełny przegląd pozostaje do wykonania, jeśli właściciel go zleci.
+
 - [x] `lobotomy-corporation` — frakcja, dystans 0 (zmiana) — aktualizacja — dopisano w „Białe Noce i Ciemne Dni”: okres centrali sprzed Białych Nocy jako przykład zakresu Nocy Walpurgii. Hipoteza o wieży bez zmian (Minis V jej nie dotyczy).
     - hipoteza pewnosc=50: „Czy wieża, która pojawiła się w miejscu siedziby głównej L Corp., ma związek z jej upadkiem?”
 

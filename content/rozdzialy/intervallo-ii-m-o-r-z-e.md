@@ -3,7 +3,6 @@ typ: rozdzial
 slug: intervallo-ii-m-o-r-z-e
 tytul: M.O.R.Z.E.
 oznaczenie: Intervallo II
-rodzaj_rozdzialu: intervallo
 czas_akcji: "984-05"
 numer: 8
 dzielnice: [wielkie-jezioro, dystrykt-21]

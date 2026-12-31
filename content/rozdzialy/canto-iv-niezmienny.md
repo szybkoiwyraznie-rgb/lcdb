@@ -3,7 +3,6 @@ typ: rozdzial
 slug: canto-iv-niezmienny
 tytul: Niezmienny
 oznaczenie: Canto IV
-rodzaj_rozdzialu: canto
 czas_akcji: "984-05"
 numer: 7
 nastepny: intervallo-ii-m-o-r-z-e

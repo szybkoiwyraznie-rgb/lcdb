@@ -3,7 +3,6 @@ typ: rozdzial
 slug: prolog-selva-oscura
 tytul: Selva Oscura
 oznaczenie: Prolog
-rodzaj_rozdzialu: prolog
 tytul_oboczny: Byłem pośrodku czarnego lasu
 czas_akcji: "984-01"
 numer: 1

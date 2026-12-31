@@ -58,7 +58,6 @@ export function renderRozdzial(slug) {
       rozdzial.tytul_kr ? `<span lang="ko">${escapeHtml(rozdzial.tytul_kr)}</span>` : '',
       rozdzial.tytul_en ? escapeHtml(rozdzial.tytul_en) : '',
       rozdzial.tytul_oboczny ? `<span class="tytul-oboczny">${escapeHtml(String(rozdzial.tytul_oboczny))}</span>` : '',
-      rozdzial.rodzaj_rozdzialu ? nazwaRodzaju(rozdzial.rodzaj_rozdzialu) : '',
       rozdzial.czas_akcji ? `czas wydarzeń: ${escapeHtml(rozdzial.czas_akcji)}` : '',
       dzielnice.length > 0
         ? dzielnice.map((k) => `<a href="${hrefDlaSlug(k.slug, 'dzielnica')}">${escapeHtml(k.tytul)}</a>`).join(', ')
@@ -157,7 +156,6 @@ export function renderRozdzialy() {
         </a>
         ${r.tytul_oboczny ? `<span class="tytul-oboczny"> · ${escapeHtml(String(r.tytul_oboczny))}</span>` : ''}
         <p class="meta">${[
-          r.rodzaj_rozdzialu ? nazwaRodzaju(r.rodzaj_rozdzialu) : '',
           r.czas_akcji ? escapeHtml(r.czas_akcji) : '',
           dzielnice.map((k) => escapeHtml(k.tytul)).join(' · '),
           `${scen} ${odmiana(scen, ['scena', 'sceny', 'scen'])}`,

@@ -36,7 +36,6 @@ export function czyKartaPrzeciwnika(strona) {
 }
 
 /** Rodzaj rozdziału w strukturze opowieści Limbus Company. */
-export const RODZAJE_ROZDZIALU = ['prolog', 'canto', 'intervallo', 'opowiadanie', 'inne'];
 
 /** Rodzaj wątku fabularnego. */
 export const RODZAJE_WATKU = [
@@ -91,7 +90,7 @@ const WSPOLNE = ['typ', 'slug', 'tytul', 'tytul_kr', 'tytul_en', 'tagi', 'zrodla
 
 export const POLA_DOZWOLONE = {
   rozdzial: [
-    ...WSPOLNE, 'numer', 'oznaczenie', 'rodzaj_rozdzialu', 'tytul_oboczny', 'czas_akcji',
+    ...WSPOLNE, 'numer', 'oznaczenie', 'tytul_oboczny', 'czas_akcji',
     'etapy_bez_fabuly', 'watki', 'dzielnice', 'frakcje', 'postacie', 'miejsca', 'konteksty', 'pojecia', 'nastepny',
   ],
   scena: [
@@ -510,9 +509,6 @@ export function walidujStrone(strona, ctx) {
     case 'rozdzial': {
       if (!Number.isInteger(strona.numer) || strona.numer < 1) {
         p.push(`${gdzie}: rozdział wymaga całkowitego "numer" ≥ 1`);
-      }
-      if (strona.rodzaj_rozdzialu !== undefined && !RODZAJE_ROZDZIALU.includes(strona.rodzaj_rozdzialu)) {
-        p.push(`${gdzie}: rodzaj_rozdzialu "${strona.rodzaj_rozdzialu}" poza ${RODZAJE_ROZDZIALU.join('/')}`);
       }
       break;
     }
@@ -989,8 +985,8 @@ export function sprawdzKartyPrzeciwnikow(starcia, strony = []) {
  * rozegraną scenę o numerze tego etapu (`numer_sceny` równy numerowi albo z literą, np. `0-4a`).
  * Wyjątek (uzupełnienie ADR 0019, LC_2_10-11 — pierwszy etap bez dialogu): etap, którego gra nie
  * wyposażyła w żadną fabułę, może być zadeklarowany jawnie na karcie tego
- * rozdziału (`etapy_bez_fabuly: ["2-11"]`) — walkę dokumentuje wtedy sekcja `## Przeciwnicy`
- * (ADR 0045), bez sceny i bez cytowania tabel zestawienia.
+ * rozdziału (`etapy_bez_fabuly: ["2-11"]`) — walkę dokumentuje wtedy podstrona etapów rozdziału
+ * z archiwum przeciwników (ADR 0045, 0046), bez sceny.
  */
 export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = null, strony = []) {
   const etapy = rozbierzPrzeciwnikow(tekst).map((e) => (e.numer ? e : { ...e, numer: etapZNazwyArchiwum(sciezka) }));

@@ -82,11 +82,6 @@ export function odmiana(liczba, [jedna, dwieCztery, piec]) {
 
 /** Przyjazne czytelnikowi etykiety wszystkich wartości słownikowych schematu. */
 export const NAZWY_RODZAJU = {
-  // rodzaj_rozdzialu
-  prolog: 'prolog',
-  canto: 'pieśń',
-  intervallo: 'interludium',
-  opowiadanie: 'krótka opowieść',
   // rodzaj_watku i stan wątku
   osobisty: 'historia osobista',
   motyw: 'motyw',

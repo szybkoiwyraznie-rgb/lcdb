@@ -3,7 +3,6 @@ typ: rozdzial
 slug: minis-iv-v
 tytul: "Pierwsza Noc Walpurgii"
 oznaczenie: Minis IV–V
-rodzaj_rozdzialu: opowiadanie
 numer: 9
 dzielnice: [wielkie-jezioro]
 frakcje: [lcb, limbus-company]
@@ -16,13 +15,13 @@ utworzono: 2026-12-30
 ## Streszczenie
 
 {{opracowanie
-Po zakończeniu pracy Grzeszników łódź-autobus dryfuje przy brzegu Wielkiego Jeziora. Faust zatwierdza sen, a Dante zauważa, że pokoje za Tylnymi Drzwiami zmieniają się zależnie od tego, kto otwiera drzwi.
+Po zakończeniu pracy Grzeszników łódź-autobus dryfuje przy brzegu Wielkiego Jeziora. Faust ogłasza sen i odpoczynek, a [[yi-sang|Yi Sang]], zmagający się z chorobą morską, wraca do swojego pokoju w asyście [[dante|Dantego]]. Dante zauważa, że pokój za Tylnymi Drzwiami zmienia się zależnie od tego, kto otwiera drzwi.
 }}
 
 {{opracowanie
-Nocą alarm przerywa odpoczynek. Na ekranie Mephistophelesa pojawiają się nowe miejsca, a Faust przestrzega przed pochopnymi założeniami o nowych drzwiach w korytarzu.
+Nocą alarm przerywa odpoczynek. Na ekranie silnika pojawiają się [[lochy-lustra|Lochy Lustra]], [[lochy-wydobywcze|Lochy Wydobywcze]] i [[lustrzana-kolej-refrakcyjna|Lustrzana Kolej Refrakcyjna]], a Faust przestrzega przed pochopnymi założeniami o nowych drzwiach w korytarzu.
 }}
 
 {{opracowanie
-Silniejszy alarm i zielone światło zwiastują pierwszą [[noc-walpurgii|Noc Walpurgii]]: okres, w którym silnik może wydobywać Tożsamości i E.G.O. z szerszego zakresu czasu. Vergilius uznaje, że nie jest to nagła sytuacja, a Dante postanawia wykonać wydobycie.
+Alarm jest głośniejszy, a światło zielone. [[heathcliff|Heathcliff]] nazywa silnik rzęchem i po naleganiach Faust odwołuje to. Faust ogłasza, że nadeszła [[noc-walpurgii|Noc Walpurgii]]: zakres wydobycia Tożsamości i E.G.O. rozszerza się do dziesięciu lat, a może więcej. Vergilius uznaje, że alarm nie zapowiada nagłej sytuacji, więc Grzesznicy czekają dalej, a Dante zamierza wykonać wydobycie, jak mówiła Faust.
 }}

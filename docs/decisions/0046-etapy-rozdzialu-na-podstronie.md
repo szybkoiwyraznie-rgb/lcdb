@@ -22,3 +22,7 @@ Dane już są w repozytorium: 83 archiwa `…-przeciwnicy.md` w `rozgrywka/zapis
 - Podstrona nie jest w `content/`, więc nie podlega `dlugosc.js` ani `zapis`. Jej treść to wyłącznie zestawienie z archiwów.
 - ADR 0031 (listy po rozdziałach) i 0043 (scena etapu w zestawieniu) dostają uzupełnienia; zakres tych decyzji zawęża się do nazw na rozdziale.
 - Tytuł „Dance Time” jest spolszczony do „Pora tańca” zgodnie z nagłówkiem Przebiegu rozdziału Canto I (`SPOLSZCZENIA_TYTULOW_ETAPOW`).
+
+## Uzupełnienie 2026-12-31 — rozdział bez sekcji `## Przeciwnicy`
+
+Punkt 4 powyżej przestał obowiązywać w commicie `fc4799b`: lista nazw na stronie rozdziału dublowała boksy Przeciwnicy oraz Anomalie i Zniekształcenia w kolumnie, więc sekcję usunięto. Odsyłacz do podstrony „Etapy i walki” pozostaje w boksie etapów rozdziału. Nazwy z archiwów nadal muszą padać na kartach (ADR 0019), a boksy pokazują je z kart.

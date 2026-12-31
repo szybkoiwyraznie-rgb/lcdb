@@ -134,7 +134,7 @@ Faust zatwierdza sen i odpoczynek na maksymalnie dwanaście godzin. Dante przyzn
 }}
 
 {{opracowanie
-Za linią zakazu Dante liczy drzwi: własne, do Lochów Lustra, do Lochów Wydobywczych i do Lustrzanej Kolei Refrakcyjnej. Żadne nowe drzwi jeszcze się nie pojawiły, ale alarm zapowiada ich pojawienie się w korytarzu.
+Za linią zakazu Dante wymienia drzwi: własne, do Lochów Lustra, do Lochów Wydobywczych i do Lustrzanej Kolei Refrakcyjnej. Żadne nowe drzwi jeszcze się nie pojawiły, ale alarm zapowiada ich pojawienie się w korytarzu.
 }}
 
 {{opracowanie

@@ -3,7 +3,6 @@ typ: rozdzial
 slug: minis-i
 tytul: Za Tylnymi Drzwiami
 oznaczenie: Minis I–III
-rodzaj_rozdzialu: opowiadanie
 numer: 6
 nastepny: canto-iv-niezmienny
 postacie: [dante, faust, charon, vergilius, heathcliff, don-quixote, meursault, ishmael, hong-lu, outis, rodion, gregor, ryoshu, sinclair, yi-sang]

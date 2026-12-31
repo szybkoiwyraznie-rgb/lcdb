@@ -3,7 +3,6 @@ typ: rozdzial
 slug: canto-ii-niekochajaca
 tytul: Niekochająca
 oznaczenie: Canto II
-rodzaj_rozdzialu: canto
 tytul_oboczny: Ktoś zagarnął Złotą Gałąź
 czas_akcji: "984-01"
 numer: 3

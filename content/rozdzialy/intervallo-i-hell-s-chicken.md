@@ -3,7 +3,6 @@ typ: rozdzial
 slug: intervallo-i-hell-s-chicken
 tytul: Hell’s Chicken
 oznaczenie: Intervallo I
-rodzaj_rozdzialu: intervallo
 czas_akcji: "984-03"
 numer: 5
 nastepny: minis-i

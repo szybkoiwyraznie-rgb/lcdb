@@ -3,7 +3,6 @@ typ: rozdzial
 slug: canto-iii-unikajacy
 tytul: Unikający
 oznaczenie: Canto III
-rodzaj_rozdzialu: canto
 czas_akcji: "984-02"
 numer: 4
 nastepny: intervallo-i-hell-s-chicken

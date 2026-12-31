@@ -50,11 +50,10 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
 - **Pola własne:**
   - `numer` *(wymagane, liczba całkowita ≥ 1, ciągła od 1)* — kolejność rozdziału w kronice.
   - `oznaczenie` *(opcjonalne, tekst)* — np. `"Prolog"`, `"Pieśń I"`, `"Interludium I"`.
-  - `rodzaj_rozdzialu` *(opcjonalne)* — słownik `RODZAJE_ROZDZIALU`: `prolog`, `canto`, `intervallo`, `opowiadanie`, `inne`.
   - `tytul_oboczny` *(opcjonalne, tekst)* — podtytuł lub dewiza rozdziału.
   - `czas_akcji` *(opcjonalne, tekst)* — czas w kalendarzu Miasta, np. `"984-01"`.
   - `etapy_bez_fabuly` *(opcjonalne, lista numerów etapów, np. `["2-11"]`)* — etapy, których gra nie wyposażyła w żadną fabułę; walki takiego etapu są tylko w archiwum przeciwników, a bramka granicy (ADR 0008, 0019) zwalnia go z wymogu rozegranej sceny.
-  - Sekcja `## Przeciwnicy` *(opcjonalna)*: lista nazw przeciwników rozdziału jako linki do kart, bez etapów i scen (ADR 0019, 0031). Walki etap po etapie buduje build z archiwów przeciwników na podstronie `#/rozdzial/<slug>/etapy` (ADR 0046); nie wpisujemy ich ręcznie.
+  - Sekcji `## Przeciwnicy` rozdział nie ma (usunięta z treści strony, ADR 0031, 0046): nazwy przeciwników i Anomalii pokazują boksy z kart, a walki etap po etapie buduje build z archiwów na podstronie `#/rozdzial/<slug>/etapy`; nie wpisujemy ich ręcznie.
   - Relacje: `watki` (`watek[]`), `dzielnice` (`dzielnica[]`), `frakcje` (`frakcja[]`), `postacie` (`postac[]`), `nastepny` (`rozdzial`).
 
 ### 3.2. Epizod — usunięty (ADR 0045)

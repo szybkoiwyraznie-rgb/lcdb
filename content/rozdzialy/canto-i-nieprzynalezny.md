@@ -3,7 +3,6 @@ typ: rozdzial
 slug: canto-i-nieprzynalezny
 tytul: Nieprzynależny
 oznaczenie: Canto I
-rodzaj_rozdzialu: canto
 tytul_oboczny: Zostałem Kierownikiem
 czas_akcji: "984-01"
 numer: 2
