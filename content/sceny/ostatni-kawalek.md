@@ -5,11 +5,11 @@ tytul: "Ostatni kawałek"
 rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "11"
 kolejnosc: 193
-streszczenie: "Przeróbka autobusu w Stoczni Trzonowiec dobiega końca, lecz Mika nie może go uruchomić. Ishmael odmawia dalszej współpracy z Dantem, król śmieciokrabów zmierza do Grzeszników, a po walce załoga wypływa na Wielkie Jezioro. Na przystani Mephistopheles zaczyna przeciekać i wraca do stoczni."
+streszczenie: "Przeróbka [[mephistopheles|Mephistophelesa]] w autobusołódź dobiega końca, ale bez brakującej części nie chce się uruchomić. [[ishmael|Ishmael]] proponuje przepędzić króla śmieciokrabów i odłożyć przeróbkę, a [[dante|Dante]] odrzuca to; Ishmael wychodzi pierwsza, a Dante widzi wizję burzy i oka. Po walce [[mika|Mika]] uruchamia pojazd, a Grzesznicy wypływają ze stoczni."
 zapis: rozgrywka/zapisy/2026-12-30-368-intervallo-ii-m-o-r-z-e-etap-11.md
 postacie: [dante, ishmael, yi-sang, faust, outis, gregor, heathcliff, vergilius, sinclair, rodion, don-quixote, olga, mika, rain, ryoshu, charon, krol-smieciokrabow]
 miejsca: [stocznia-trzonowiec]
-dzielnice: [dystrykt-21, wielkie-jezioro]
+dzielnice: [dystrykt-21]
 frakcje: [limbus-company, lcb, u-corp, stowarzyszenie-zwei]
 watki: [polujacy-na-zlote-galezie]
 sekcje_analizy: ["Ostatni kawałek → Ostatni kawałek"]
@@ -142,39 +142,6 @@ Tak jak z Ishmael.
 **Mika:** Jak taki rdzeń w ogóle może istnieć? Naprawdę… brak mi słów, to po prostu niesamowite.
 **Faust:** Tak, Faust jest niesamowita.
 **Rain:** No to… proszę wsiadać. Nad wodą wystarczy znowu przełączyć na łódź.
-
-#### Wielkie Jezioro
-
-I tak, w Mephistophelesie przemienionym w łódź, zaczęliśmy powoli posuwać się naprzód w rytm podnoszącej się wody.
-Sprawa z Ishmael wciąż nie była rozwiązana i nie wiedziałem, co z tym dalej zrobić…
-…ale na razie paru Grzeszników próbuje się nią zajmować, więc w tym czasie muszę wymyślić coś więcej.
-Bo może, kiedy wypłyniemy na Wielkie Jezioro, dowiem się czegoś nowego.
-
-#### Przystań Stoczni Trzonowiec
-
-**Rain:** Hm, nieźle płynie.
-**Olga:** To co, możemy już brać kasę i iść coś zjeść na mieście?
-**Rain:** Pieniądze już dostaliśmy. Jak tylko wykonaliśmy umowę, przyszedł Fikser-kurier ze Stowarzyszenia Devyat’ i od razu zapłacił resztę.
-**Olga:** Ooo~ To jednak niezła firma była z tych klientów, co?
-**Olga:** Khaa~ Pięknie! Zarobiliśmy kupę forsy, to może dziś dla odmiany zamiast śmieciokrabów wieprzowinka? Boczek z grilla?
-**Rain:** Jasne, szefowo.
-**Olga:** Hahaha! …Ale, ale, Mika.
-**Mika:** Tak?
-**Olga:** Czy na liście przeróbek… był też tryb zanurzenia?
-**Mika:** Skąd… niby?
-**Rain:** Chyba się przechyla…
-**Heathcliff:** Ej! Wylewać wodę, szybko!
-**Sinclair:** Wiadra! Gdzie są wiadra?!
-**Yi Sang:** Znalazłem dziurę! Tutaj…
-**Ryōshū:** C.Y.R.K.
-**Charon:** Ruszamy. Bul-bul.
-**Ishmael:** Haa…
-**Rain:** …Przyniosę szalupę ratunkową.
-**Mika:** Trzeba się będzie szykować do płacenia kary umownej…
-**Olga:** Haha… No to dupa blada.
-…Jakoś wylaliśmy wodę, a dzięki temu, że Charon wiosłowała…
-…szczęśliwie wróciliśmy do stoczni, gdzie jeszcze raz nas naprawiono, i mogliśmy wypłynąć…
-…i tak, jakoś tam, wyruszyliśmy wreszcie na prawdziwy rejs ku Wielkiemu Jezioru…
 :::
 }}
 
@@ -190,10 +157,3 @@ Ostatni etap Intervallo II rozgrywa się w [[stocznia-trzonowiec|Stoczni Trzonow
 Przed walką [[vergilius|Vergilius]] przypomina, że najważniejsze jest dotrzymanie „umowy”, i Ishmael odpowiada wprost, że wykona każdy rozkaz [[dante|Dantego]], bo wszyscy Grzesznicy podpisali umowę z [[limbus-company|Limbus Company]] dla własnych celów. W jej słowach słychać gorycz, której Dante nie rozumie. W chwili, gdy ma ruszyć za nią, widzi obrazy burzy i ludzi mielonych w falach, a wśród nich Ishmael na pokładzie statku.
 }}
 
-{{opracowanie
-Po walce [[mika|Mika]] uruchamia Mephistophelesa i przełącza go na tryb łodzi. [[rain|Rain]] i [[olga|Olga]] mówią, że ludzie ze stoczni zbierają pieniądze, by wrócić do Zaułków V Corp. Na przystani okazuje się, że pod pokładem jest dziura, którą [[yi-sang|Yi Sang]] znajduje dopiero w pośpiechu, a [[charon|Charon]] wiosłuje, by wszyscy dotarli z powrotem do stoczni. Ostatecznie załoga wypływa na prawdziwy rejs ku [[wielkie-jezioro|Wielkiemu Jezioru]].
-}}
-
-{{model pewnosc=30 pytanie="Czym jest wizja burzy i olbrzymiego oka, którą Dante widzi, gdy Ishmael odchodzi?"
-Obraz zostaje bez wyjaśnienia. Ishmael pojawia się w nim na pokładzie statku, a nad nią unosi się oko. Nie wiadomo, czy to wspomnienie, przepowiednia, czy tylko wyobrażenie Dantego.
-}}

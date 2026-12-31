@@ -373,6 +373,10 @@ Nad Wielkim Jeziorem Gregor wzdycha, ile lat człowiek nie widział takiego wido
 }}
 
 {{opracowanie
+W Stoczni Trzonowiec Gregor dopytuje, czy takie cuda, jak z bajki o magicznym autobusie, naprawdę się zdarzają. [[faust|Faust]] odpowiada, że [[mephistopheles|Mephistopheles]] od początku był autobusem o rozmaitych funkcjach. Gregor nie zabiera głosu w sporze o [[ishmael|Ishmael]] ([[ostatni-kawalek|Ostatni kawałek]]).
+}}
+
+{{opracowanie
 Po walce ze śmieciokrabami Gregor wymienia się z [[heathcliff|Heathcliffem]] docinkami o robalo-krabach, a potem pyta wprost, po co właściwie przyjechali. [[faust|Faust]] odpowiada, że [[u-corp|U Corp.]] to Gniazdo ze statków i autobus trzeba przerobić.
 }}
 

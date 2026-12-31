@@ -140,7 +140,7 @@ Na karcie przeciwnika można przechowywać `tagi_karty` — listę dosłownych c
   1. `Opis` *(obowiązkowa)*: kim albo czym jest i co mówi o nim opowieść;
   2. *(silnik)* „W skrócie”: metryka, pierwsze starcie, liczba etapów i nazwy ciosów z zestawień;
   3. `Ciosy`: nazwy ciosów i zdolności w mianowniku, typ obrażeń, liczba monet w ataku, efekt i ewentualny rezonans nazwy (ADR 0019 p. 7);
-  4. `Starcia` *(obowiązkowa poza poniższym wyjątkiem)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział walki musi mieć swoją podsekcję `Starcia`, a jeśli byt jest istniejącą postacią — w jej `Podróży`. Pod każdą silnik dokłada zwiniętą listę etapów z epizodem i ciosami;
+  4. `Starcia` *(obowiązkowa poza poniższym wyjątkiem)*: podsekcje `### <oznaczenie rozdziału>` (dokładnie pole `oznaczenie` rozdziału, w kolejności rozdziałów). Każdy rozdział walki musi mieć swoją podsekcję `Starcia`, a jeśli byt jest istniejącą postacią — w jej `Podróży`. Pod każdą silnik dokłada zwiniętą listę etapów z etapem i ciosami;
   5. `W Światach Lustrzanych` (tylko `anomalia`): opis spotkania z odsyłaczem do Tożsamości. Jeśli to jedyne źródło i nie ma starcia w wyprawie, pomiń `Starcia`.
   6. `Nazwa`: znaczenie imienia (`{{model}}` / `{{kwerenda}}`).
   Bloku `{{dostawa}}` nie stawiamy na tych stronach wcale; słowa ze scen cytujemy w tekście.

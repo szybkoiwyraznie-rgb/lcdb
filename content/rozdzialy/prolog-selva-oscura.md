@@ -56,7 +56,26 @@ Tytuł *Selva Oscura* („ciemny las”) to słowa z pierwszej tercyny [[boska-k
 
 ## Przebieg
 
+### Pantera, Lew i Wilk
+
+#### Streszczenie
+
+{{opracowanie
+Etap 0-1 rozgrywa się w całości w [[ciemny-las|ciemnym lesie]]. Najpierw [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] dobijają bezbronnego mężczyznę z [[zegarowa-glowa|zegarową głową]], dopytując o jego „[[gdzie-jest-gwiazda|gwiazdę]]”. Potem do lasu wjeżdża [[mephistopheles|autobus]], a [[faust|Faust]] zawiera z ofiarą [[kontrakt-z-dantem|kontrakt]] słowami „Idź za swoją gwiazdą” i nazywa ją [[dante|Dantem]]. Siedmioro przybyszów staje do starcia na rozkaz nowego dowódcy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]) — i przegrywa. Gdy Dante czeka już na śmierć, zjawia się [[vergilius|mężczyzna o czerwonych oczach]]: okalecza Lwa i Wilka, odprawia Panterę i zapowiada „czas, który da się cofnąć”. Etap kończy się bólem Dantego, pod którym ciała poległych odzyskują dawny kształt ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
+}}
+
 ### Prezentacja
+
+#### Streszczenie
+
+{{dostawa
+> Ocknąłem się w osobliwym autobusie. Ktoś, kto przedstawił się jako Vergilius, nazwał mnie Kierownikiem i przedstawił mi dwunastu Grzeszników, którymi mam kierować…
+}}
+
+{{opracowanie
+Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]]. Mężczyzna o czerwonych oczach przedstawia się jako [[vergilius|Vergilius]], kierowczyni jako [[charon|Charon]], a [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że jego mowę słyszą tylko Grzesznicy. Potem dwanaścioro Grzeszników przedstawia się nowemu Kierownikowi — wśród nich pięcioro, których Dante nie widział w lesie ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Vergilius ogłasza, że Dante przemierzy z nimi Piekło, u którego kresu czeka skarb. Dante zgadza się, gdy Faust obiecuje mu, że będzie mógł „wyryć [[aspekt|Aspekt]]”. Na koniec dowiaduje się, że Grzesznicy ożywają, bo on „cofnął zegar”, a przed autobusem czekają już [[szczury|Szczury]] ([[zakres-obowiazkow|Zakres obowiązków]]).
+}}
+
 
 #### Przeciwnicy
 
@@ -65,6 +84,17 @@ Na rozkaz [[vergilius|Vergiliusa]] Grzesznicy wysiadają z autobusu i stają prz
 }}
 
 ### W drogę
+
+#### Streszczenie
+
+{{dostawa
+> Chyba powoli przywykam do walki u boku Grzeszników. Ale czy oni przywykają do mnie u swojego boku, to już chyba zupełnie inna sprawa…
+}}
+
+{{opracowanie
+Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantemu]]: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”, i nie każe ścigać wrogów, którzy uciekli: „I tak tamtędy jedziemy”. Po kolejnej walce [[ishmael|Ishmael]] wypowiada posłuszeństwo. Miała „iść naprzód”, a widzi tylko bezsensowną przemoc („jak jakieś Szczury”), więc myśli o innej pracy. [[faust|Faust]] przypomina jej, że kontraktu z firmą nie da się zerwać i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to bowiem coś więcej niż środek transportu: „Mefi zawsze jest głodny”, a z tego, co „spożywa”, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}
+
 
 #### Przeciwnicy
 
@@ -77,6 +107,17 @@ Słowa Vergiliusa sugerują, że uciekinierzy czekają dalej na drodze, a w star
 }}
 
 ### Możliwości
+
+#### Streszczenie
+
+{{dostawa
+> Z Lustra wyłoniły się możliwości. Faust mówi, że to ja mam nimi kierować. Jakim cudem ja z przeszłości wpakowałem się w coś takiego…
+}}
+
+{{opracowanie
+Etap 0-4 domyka spór z [[ishmael|Ishmael]]: przyjmuje ona wyjaśnienia, a [[vergilius|Vergilius]] obiecuje jej „ważniejsze zadania” i każe czekać. [[faust|Faust]] tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie są „statkiem Tezeusza” i nie stracą siebie. O tym, kiedy przywdzieją którą z tych możliwości, ma decydować [[dante|Dante]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Po walce [[charon|Charon]] zdradza, że autobus przebiłby się i bez niej. Vergilius tłumaczy, że Dante musi najpierw nauczyć się chodzić, i wyznacza granice: Kierownik kieruje Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza w drogę ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+}}
+
 
 #### Przeciwnicy
 

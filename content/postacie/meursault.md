@@ -188,6 +188,10 @@ W drodze nad Jezioro Meursault mówi niewiele: zgadza się z Sinclairem jednym s
 }}
 
 {{opracowanie
+W finale Intervallo II Meursault nie pojawia się w zapisie Stoczni Trzonowiec ani na wodzie. Jego podstawowe E.G.O „Egzekucja” ma osobną kartę ([[egzekucja|Egzekucja]]).
+}}
+
+{{opracowanie
 Meursault prostuje, że krab z kontenerem należy do tego samego gatunku, nie jest tylko podobny. Przy przeróbce wylicza, że przy dotychczasowej wydajności należne jest skrócenie czasu przeznaczonego na sen.
 }}
 
