@@ -32,11 +32,3 @@ Przeróbka dobiega końca, ale bez brakującej części pojazd nie chce się uru
 {{opracowanie
 Na przystani okazuje się, że pod pokładem jest dziura, którą [[yi-sang|Yi Sang]] znajduje w pośpiechu, a [[charon|Charon]] wiosłuje, by wszyscy wrócili do stoczni. Po naprawie załoga wypływa na prawdziwy rejs ku [[wielkie-jezioro|Wielkiemu Jezioru]].
 }}
-
-## Przebieg
-
-#### Streszczenie
-
-{{opracowanie
-[[mika|Mika]] wycenia, że z autobusu pójdzie do rozbiórki wszystko prócz silnika. [[faust|Faust]] wymienia technologie [[u-corp|U Corp.]], w tym [[kamerton-rezonansowy|kamerton rezonansowy]], na co [[ishmael|Ishmael]] żąda zmiany kolejności wyprawy ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
-}}

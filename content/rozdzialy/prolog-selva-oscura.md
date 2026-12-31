@@ -59,15 +59,7 @@ Dante budzi się w autobusie [[mephistopheles|Mephistopheles]], a kierowczynią 
 Tytuł *Selva Oscura* („ciemny las”) to słowa z pierwszej tercyny [[boska-komedia|Boskiej komedii]], a imię bohatera — imię jej autora. Cały rozdział od pierwszego zdania prowadzi rozmowę z poematem.
 }}
 
-## Przebieg
-
-#### Streszczenie
-
-{{opracowanie
-Etap 0-1 rozgrywa się w całości w [[ciemny-las|ciemnym lesie]]. Najpierw [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] dobijają bezbronnego mężczyznę z [[zegarowa-glowa|zegarową głową]], dopytując o jego „[[gdzie-jest-gwiazda|gwiazdę]]”. Potem do lasu wjeżdża [[mephistopheles|autobus]], a [[faust|Faust]] zawiera z ofiarą [[kontrakt-z-dantem|kontrakt]] słowami „Idź za swoją gwiazdą” i nazywa ją [[dante|Dantem]]. Siedmioro przybyszów staje do starcia na rozkaz nowego dowódcy ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]) — i przegrywa. Gdy Dante czeka już na śmierć, zjawia się [[vergilius|mężczyzna o czerwonych oczach]]: okalecza Lwa i Wilka, odprawia Panterę i zapowiada „czas, który da się cofnąć”. Etap kończy się bólem Dantego, pod którym ciała poległych odzyskują dawny kształt ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]).
-}}
-
-#### Pieśń odjazdu
+## Pieśń końcowa
 
 {{dostawa
 :::zapis

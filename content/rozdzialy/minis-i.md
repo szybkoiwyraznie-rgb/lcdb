@@ -32,15 +32,3 @@ Tydzień później [[heathcliff|Heathcliff]] zwleka z wejściem do pokoju za lin
 {{opracowanie
 Po powrocie Faust prosi o cofnięcie zegara i zamiast opowiedzieć o pościgu, pyta Dantego, jak szuka drogi.
 }}
-
-## Przebieg
-
-#### Streszczenie
-
-{{opracowanie
-[[zapiski-dantego|Zapiski Dantego]] mają zabezpieczyć go przed kolejną utratą pamięci. [[czwarte-hamowanie|Charon]] zatrzymuje autobus, gdy tylko poczuje senność. Po [[selerze-otworz-sie|otwarciu Tylnych Drzwi]] Dante widzi, jak Rodion i Ishmael kolejno wchodzą przez [[jedne-drzwi|te same drzwi]]. Faust odradza mu zaglądanie dalej.
-}}
-
-{{opracowanie
-Tydzień później [[grzmoty-za-sciana|Heathcliff]] nie słucha tej samej przestrogi. Faust prowadzi Dantego przez [[piate-drzwi-po-lewej|piąte drzwi po lewej]]. Kiedy wszyscy troje są już bezpieczni, zamiast wyjaśnienia Kierownik dostaje wskazówkę, jak zapamiętać [[punkt-startu|drogę powrotną]].
-}}

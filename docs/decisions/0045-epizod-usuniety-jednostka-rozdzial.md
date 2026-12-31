@@ -24,3 +24,7 @@ Etapy (`numer_sceny`, zestawienia przeciwników) zostają — niosą informacje 
 - Starcia z zestawień wiążą się z rozdziałem bezpośrednio, bez pośredniego epizodu.
 - Ryzyko: strony rozdziałów rosną. Długość pilnuje ADR 0027 — po przekroczeniu limitu build się zatrzymuje, a podział proponujemy właścicielowi.
 - Numer sceny musi być unikalny w obrębie rozdziału, nie w epizodzie.
+
+## Uzupełnienie 2026-12-31 — brak sekcji Przebieg
+
+Punkt 4 powyżej (streszczenia i pieśni jako `## Przebieg`) przestał obowiązywać. Strona rozdziału ma stały układ: `## Streszczenie` (przegląd całego rozdziału), potem `## Nawiązania literackie i kulturowe` tylko wtedy, gdy rozdział je ma, i `## Pieśń końcowa` tylko wtedy, gdy rozdział ma pieśń. Szczegóły zostają na stronach scen.
