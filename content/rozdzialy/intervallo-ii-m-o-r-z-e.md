@@ -40,21 +40,3 @@ Na przystani okazuje się, że pod pokładem jest dziura, którą [[yi-sang|Yi S
 {{opracowanie
 [[mika|Mika]] wycenia, że z autobusu pójdzie do rozbiórki wszystko prócz silnika. [[faust|Faust]] wymienia technologie [[u-corp|U Corp.]], w tym [[kamerton-rezonansowy|kamerton rezonansowy]], na co [[ishmael|Ishmael]] żąda zmiany kolejności wyprawy ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
-
-#### Streszczenie
-
-{{opracowanie
-[[olga|Olga]] szefuje warsztatem i jest [[fikserzy|Fikserką]] 5. stopnia; [[rain|Rain]] i [[mika|Mika]] to jej dawni towarzysze z biura Fikserów. Po trafieniu do [[biblioteka|Biblioteki]] i powrocie głodna Olga upiekła pierwszego napotkanego śmieciokraba, a złom z krabich pancerzy wymieniali na jedzenie, zanim założyli własny warsztat.
-}}
-
-#### Streszczenie
-
-{{opracowanie
-Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]] i [[heathcliff|Heathcliffa]]. Przez kilka dni Grzesznicy zbierają złom ze śmieciokrabów, a [[vergilius|Vergilius]] wyjaśnia, że z Ishmael nie ma co załatwiać ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]). Wśród krabów zbieranych na złom w etapie 9 „Pora zbierać złom…” pojawia się też [[smieciokrab-z-dzialobagnetem|śmieciokrab z działobagnetem]] jako wsparcie.
-}}
-
-#### Streszczenie
-
-{{opracowanie
-Przeróbka [[mephistopheles|Mephistophelesa]] w [[stocznia-trzonowiec|Stoczni Trzonowiec]] dobiega końca, ale [[mika|Mika]] nie może go uruchomić, dopóki nie zdobędzie brakującej części z [[krol-smieciokrabow|króla śmieciokrabów]]. [[ishmael|Ishmael]] proponuje przepędzić króla i odłożyć przeróbkę, a [[dante|Dante]] to odrzuca; Ishmael wychodzi pierwsza, a Dante widzi wizję burzy i oka ([[ostatni-kawalek|Ostatni kawałek]]). Po walce załoga uruchamia Mephistophelesa, na przystani wylewa wodę z przeciekającego kadłuba, a potem wypływa na [[wielkie-jezioro|Wielkie Jezioro]].
-}}
