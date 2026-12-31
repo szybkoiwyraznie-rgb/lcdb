@@ -1,3 +1,7 @@
+## 2026-12-30 — Ostatni kawałek
+
+Przeróbka [[mephistopheles|Mephistophelesa]] na autobusołódź dobiega końca, ale bez brakującej części nie chce się uruchomić. [[olga|Olga]] wskazuje na skorupę króla śmieciokrabów, [[ishmael|Ishmael]] proponuje odłożenie przeróbki, a [[dante|Dante]] odrzuca to i rusza za nią ([[ostatni-kawalek|Ostatni kawałek]]). Po walce załoga wypływa na [[wielkie-jezioro|Wielkie Jezioro]], a [[poludniowa-sekcja-4-stowarzyszenia-zwei-gregor|Gregor z Sekcji 4 Stowarzyszenia Zwei]] i [[egzekucja|Egzekucja Meursaulta]] trafiają na swoje karty.
+
 ## 2026-12-30 — Fikser Biura Trzonowiec i Ślepa Obsesja
 
 [[outis|Outis]] dostaje tożsamość Fiksera Biura Trzonowiec: małe biuro, które z zleceń otwartych przechodzi do spraw prywatnych i w końcu do zlecenia imiennego od [[r-corp|R Corp.]] ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]). [[ryoshu|Ryōshū]] zyskuje E.G.O [[slepa-obsesja-ryoshu|Ślepa Obsesja]], a w zestawieniu etapu 9 pojawia się [[smieciokrab-z-dzialobagnetem|śmieciokrab z działobagnetem]] jako wsparcie.
