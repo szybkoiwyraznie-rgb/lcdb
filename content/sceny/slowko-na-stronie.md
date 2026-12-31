@@ -122,13 +122,3 @@ Przy całej załodze [[vergilius|Vergilius]] zachwala doświadczenie Ayi i Hopki
 
 Na koniec Vergilius mówi coś, czego wcześniej nie mówił: „…Może jest pan jedynym w tym autobusie, z kim da się normalnie porozmawiać”. Po rzeziach w autobusie, kłótniach o mapę i dziwactwach Grzeszników to wyraz zaufania, a może i zmęczenia ([[faust-wie-wszystko|Faust wie wszystko]]). Potem życzy: „…Cóż, szczęścia w boju, Dante”. Uśmiecha się „krzywo”, klepie Dantego „po ramieniu” i „powoli” rusza do autobusu. Przed lochem zostawia Dantego z ostrzeżeniem i z poczuciem, że jest po jego stronie ([[kim-jest-vergilius|Kim jest Vergilius?]]).
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem najwięcej z całego Canto I, i niemal każdy z nowym przydomkiem. Na początku stają [[wsciekly-weteran|Wściekły]], [[zdziwiony-weteran|Zdziwiony]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] weterani. W trakcie walki dochodzą jako wsparcie dwaj [[podly-weteran|Podli]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]]. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona, czyli zasłona.
-}}
-
-{{opracowanie
-Wcześniej, przy autobusie w etapie 1-8, głos zabierali dwaj „żołnierze z robaczymi głowami”, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed samą filią naprzeciw oddziału stają już sami weterani, bez ulicznych zbirów.
-}}

@@ -168,9 +168,3 @@ Na koniec Vergilius dodaje: „Specjalnie załatwiłem wam nawet przewodników, 
 {{model
 W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez całe Piekło. Vergilius, który nosi jego imię i sam nazywa siebie przewodnikiem, robi coś odwrotnego. U progu pierwszego lochu zostaje w autobusie, a prowadzenie oddaje innym. Dantego czekają więc schody w dół bez przewodnika z imienia.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Przed filią Grzesznicy walczą wyłącznie z [[rozbici-zolnierze|Rozbitymi Żołnierzami]]. Najpierw stają przeciw nim dwaj [[zdziwiony-weteran|Zdziwioni]] i dwaj [[obdarty-weteran|Obdarci]] weteranowie, a w trakcie walki dochodzi jako wsparcie jeszcze kilku, w tym nowy [[podly-weteran|Podły weteran]] z ciosem Zamaszysty cios. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
-}}

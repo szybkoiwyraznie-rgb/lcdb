@@ -74,9 +74,3 @@ który, nie mogąc znieść takiego wstydu, w końcu…
 {{opracowanie
 Sztylet nie godzi w nikogo: trafia w mocowanie, a spojrzenia całej sali skupiają się na kołyszącym się żyrandolu. Okrzyk o ucieczce pada dopiero po jego rozpadzie. Ryōshū nie rozstrzyga więc starcia ciosem wymierzonym w ochroniarzy, lecz zmienia to, na co wszyscy patrzą. Narrator nadaje zniszczeniu ton przedstawienia, a słowa Yi Sanga — poetycką puentę; zapis nie rozstrzyga, czy celem było odstraszenie ochrony, czy sam pokaz precyzji.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-W sali kasyna znów ruszają [[wyprezony-ochroniarz-kasyna|Wyprężeni]] i [[pewny-siebie-ochroniarz-kasyna|Pewni siebie ochroniarze kasyna]], a wśród wsparcia dołączają dwaj [[opanowany-ochroniarz-kasyna|Opanowani ochroniarze kasyna]] oraz [[szef-ochrony-kasyna|Szef ochrony kasyna]]. Ochrona sali nie znosi zaczepków Heathcliffa: „Kh… T-ty gnoju…” ([[kasyno-poziom-1|Kasyno — poziom 1]]).
-}}

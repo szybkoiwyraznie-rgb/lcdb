@@ -23,3 +23,7 @@ Nazwa każdego archiwum zestawienia niesie jednak slug rozdziału (np. `…-inte
 - Rozdziały o powtarzalnych numerach etapów (kolejne Intervallo, Minis) nie kolidują w grafie starć; sceny mogą nosić numery „1”, „2”, … jak w Intervallo I.
 - Nie wolno obchodzić kolizji deklaracją `etapy_bez_fabuly` przy etapie, który ma fabułę — pole znaczy wyłącznie etap bez dialogu (ADR 0037).
 - Regresję trzyma test w `test/silnik.test.js` (kolizja numerów etapów między rozdziałami oraz przypadek bez sceny w nazwanym rozdziale).
+
+## Uzupełnienie 2026-12-31 — etap nie jest sceną (ADR 0046)
+
+Zestawienie przeciwników nie wskazuje już sceny: walki etapu idą na podstronę etapów rozdziału, a scena nie niesie walk. Przypisanie etapu do sceny służy tylko do łączenia etapu z rozdziałem (`starciaZZestawien`).

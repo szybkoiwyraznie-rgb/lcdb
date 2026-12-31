@@ -89,9 +89,3 @@ Jej wystąpienie pozostaje ocenzurowane („Najpierw porządnie @#$@#$, potem @$
 
 Scena zamyka się nie walczą, lecz przyznaniem: [[saude|Saude]] mówi wreszcie głośno, że „zupełnie nie rozumiałam, co sobie myśleli na górze, zbierając państwa w jeden zespół” — i po remoncie Faust („Zapewne nie planowano tego z myślą o tym, żeby ktoś to rozumiał”) słyszy: „Tak jak jest… też nie jest źle.” Faust gratuluje: „wygląda na to, że wreszcie pani to zaakceptowała.” Drużyna poznaje więc nie tylko przeciwnika, ale i własną górę — zespół, którego nie zaprojektował żaden plan ([[faust|Faust]]; [[saude|Saude]]).
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Pierwsza fala należy w całości do [[ekipa-tieqiu|Ekipy Tieqiu]]: dwóch [[grozny-czlonek-tieqiu|Groźnych członków Tieqiu]] i trzech [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewających się członków Tieqiu]], a w dalszym szeregu jako wsparcie stają jeszcze jeden Groźny i czterej Rozgrzewający się. Zestawienie notuje, że obaj członkowie spotkały drużynę wcześniej ([[serdeczne-powitanie|Serdeczne powitanie]]; [[canto-ii-niekochajaca|Powitanie 2]]).
-}}

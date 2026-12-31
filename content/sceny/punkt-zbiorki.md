@@ -194,9 +194,3 @@ Staruszek zatrzymuje wzrok na Dantem od razu i mówi: „Oho… Ten tu zegarowy 
 {{model pewnosc=45 pytanie="Czy Vergilius celowo trzyma się z dala od wspólnej operacji z LCC?"
 Vergilius już [[gniazdo-rozpusty|przy wysiadaniu]] mówił, że liczy na spotkanie dopiero z Gałęzią w rękach. W [[znana-twarz-na-drodze|drodze do Calw]] Effie znów zauważa jego nieobecność. Przewodnik może celowo zostawiać odprawy innym. Samo rozczarowanie Saude nie wystarcza, żeby uznać, że unika właśnie jej.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-W potyczce towarzyszącej wyprawie na Ulicę Lombardów naprzeciw oddziału stają miejscowi zbiry: najpierw trzech [[zbir-rachmistrz|Zbirów-rachmistrzów]], a jako wsparcie dwaj [[bystry-zbir|Bystrzy zbiry]] oraz dwaj [[herszt-zbirow|Hersztowie zbirów]].
-}}

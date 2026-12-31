@@ -151,19 +151,8 @@ Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadn
 Te same słowa o minionych czasach i kroku naprzód wrócą [[canto-ii-niekochajaca|po wyjściu z lodowego zamku]]. Tam nie będzie przy nich wspomnienia wojny. Będzie Rodia, która jeszcze nie chce się ogrzać.
 }}
 
-
 ## Przeciwnicy
 
 {{opracowanie
-- **Etap 1-2 · Pora tańca** — scena [[zasada-druga|1-2]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
-- **Etap 1-3 · Pokład autobusu** — scena [[to-byl-moj-wybor|1-3]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
-- **Etap 1-4 · Enkefalina** — scena [[im-wiecej-w-nich-zycia|1-4]]: Wygłodniały zbir
-- **Etap 1-5 · Yuri** — scena [[pierwszy-loch|1-5]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir, Herszt zbirów
-- **Etap 1-6 · Mapa** — scena [[tam-dokad-wiedzie-serce|1-6]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir, Herszt zbirów, Obdarty weteran
-- **Etap 1-7 · Trójka** — scena [[lepiej-nie-wiedziec|1-7a]]: Bystry zbir, Wygłodniały zbir, Herszt zbirów, Zdziwiony weteran, Obdarty weteran
-- **Etap 1-8 · Szkodniki** — scena [[cudze-wspomnienia|1-8]]: Zbir-rachmistrz, Bystry zbir, Herszt zbirów, Wygłodniały zbir
-- **Etap 1-9 · Przewodnicy** — scena [[wycieczka-krajoznawcza|1-9]]: Zdziwiony weteran, Obdarty weteran, Podły weteran
-- **Etap 1-10 · Fikserzy 8. stopnia** — scena [[slowko-na-stronie|1-10]]: Wściekły weteran, Zdziwiony weteran, Pyskaty weteran, Ostry weteran, Podły weteran, Zahartowany weteran, Posępny weteran, Zgorzkniały weteran
-- **Etap 1-11 · Filia D-02** — scena [[porzucone-robactwo|1-11b]]: Posępny weteran, Zgorzkniały weteran, Zahartowany weteran, Pyskaty weteran, Ostry weteran, Peccatulum Gulae, Peccatulum Pigritiae, Peccatulum Irae, Jabłko Hebanowej Królowej, Dyrektor z dawnego G Corp., Gliniana Lalka Zagłady, Kalendarz Zagłady, Płonąca Gliniana Lalka, Wspominany zrozpaczony weteran, Wspominany zbłąkany weteran, Wspominany skorodowany weteran, Wspominany gnijący dyrektor z dawnego G Corp., Złote Jabłko
-
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]], [[herszt-zbirow|Herszt zbirów]], [[obdarty-weteran|Obdarty weteran]], [[zdziwiony-weteran|Zdziwiony weteran]], [[podly-weteran|Podły weteran]], [[wsciekly-weteran|Wściekły weteran]], [[pyskaty-weteran|Pyskaty weteran]], [[ostry-weteran|Ostry weteran]], [[zahartowany-weteran|Zahartowany weteran]], [[posepny-weteran|Posępny weteran]], [[zgorznialy-weteran|Zgorzkniały weteran]], [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[peccatulum-irae|Peccatulum Irae]], [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]], [[gliniana-lalka-zaglady|Gliniana Lalka Zagłady]], [[kalendarz-zaglady|Kalendarz Zagłady]], [[plonaca-gliniana-lalka|Płonąca Gliniana Lalka]], [[wspominany-zrozpaczony-weteran|Wspominany zrozpaczony weteran]], [[wspominany-zblakany-weteran|Wspominany zbłąkany weteran]], [[wspominany-skorodowany-weteran|Wspominany skorodowany weteran]], [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominany gnijący dyrektor z dawnego G Corp.]], [[zloty-jablko|Złote Jabłko]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

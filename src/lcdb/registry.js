@@ -895,6 +895,58 @@ export function kartaBytuZestawienia(nazwa, strony = []) {
 }
 
 /**
+ * Etapy rozdziałów do podstrony „Etapy” (ADR 0046). Źródłem są wyłącznie archiwa przeciwników
+ * w `rozgrywka/zapisy/`: każdy blok z nagłówkiem etapu to jedna walka, a numer dostawy z nazwy
+ * pliku ustala chronologię. Rozdział poznajemy po slugu w nazwie archiwum (najdłuższy pasujący
+ * wygrywa), etap — z nagłówka bloku albo z nazwy pliku.
+ * Wynik: `{ [slugRozdzialu]: [{ numer, tytul, walki: [{ dostawa, data, tytul, przeciwnicy: [{ nazwa, slug, typ }] }] }] }`.
+ * Etapy idą wg numeru (1-2 przed 1-10), walki w etapie wg numeru dostawy.
+ */
+const SPOLSZCZENIA_TYTULOW_ETAPOW = { 'Dance Time': 'Pora tańca' };
+
+export function etapyRozdzialow(zapisy, strony = []) {
+  const rozdzialy = strony.filter((s) => s?.typ === 'rozdzial').map((s) => s.slug)
+    .sort((a, b) => b.length - a.length);
+  const wynik = {};
+  for (const [sciezka, tekst] of zapisy ?? []) {
+    if (!czyArchiwumPrzeciwnikow(sciezka)) continue;
+    const nazwa = String(sciezka).split('/').pop();
+    const rozdzial = rozdzialy.find((slug) => nazwa.includes(`-${slug}-`));
+    const m = nazwa.match(/^(\d{4}-\d{2}-\d{2})-(\d+)-/);
+    if (!rozdzial || !m) continue;
+    const [, data, dostawa] = m;
+    wynik[rozdzial] ??= new Map();
+    for (const e of rozbierzPrzeciwnikow(tekst)) {
+      const numer = e.numer ?? etapZNazwyArchiwum(sciezka);
+      if (!numer) continue;
+      if (!wynik[rozdzial].has(numer)) wynik[rozdzial].set(numer, { numer, tytul: null, walki: [] });
+      const tytul = e.tytul ? (SPOLSZCZENIA_TYTULOW_ETAPOW[e.tytul] ?? e.tytul) : null;
+      wynik[rozdzial].get(numer).walki.push({
+        dostawa,
+        data,
+        tytul,
+        // Ta sama nazwa wielokrotnie w bloku to jedna pozycja na liście walki (liczby pomijamy, ADR 0019).
+        przeciwnicy: [...new Map(e.przeciwnicy.map((p) => [p.nazwa, p])).values()].map((p) => {
+          const karta = kartaBytuZestawienia(p.nazwa, strony);
+          return { nazwa: p.nazwa, slug: karta?.slug ?? null, typ: karta?.typ ?? null };
+        }),
+      });
+    }
+  }
+  const gotowe = {};
+  for (const [slug, mapa] of Object.entries(wynik)) {
+    gotowe[slug] = [...mapa.values()]
+      .map((etap) => {
+        etap.walki.sort((a, b) => Number(a.dostawa) - Number(b.dostawa));
+        etap.tytul = etap.walki.map((w) => w.tytul).find(Boolean) ?? null;
+        return etap;
+      })
+      .sort((a, b) => a.numer.localeCompare(b.numer, 'pl', { numeric: true }));
+  }
+  return gotowe;
+}
+
+/**
  * Brama kart przeciwników (ADR 0026):
  * 1. każda nazwa z zestawień ma kartę `przeciwnik` albo `anomalia`, a gdy brak takiej karty —
  *    istniejącą kartę `postac` o tym tytule;

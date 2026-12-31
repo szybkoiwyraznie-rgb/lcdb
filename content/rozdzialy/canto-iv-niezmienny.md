@@ -103,84 +103,8 @@ Po śmierci Dongranga Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. 
 
 ### Klient i Gałąź
 
-
 ## Przeciwnicy
 
-
-### Klient i Gałąź
-
 {{opracowanie
-W pierwszym starciu [[dron-filmujacy-k-corp|Dron filmujący K Corp.]] pojawia się w dwóch odmianach. Obok trzech jednakowych maszyn leci czwarta, która potrafi też blokować ruchy. Piąty jest [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]]
-}}
-
-{{opracowanie
-W następnym starciu obok trzech dronów filmujących trzeciej odmiany pojawia się [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawiący]]. Potem jeszcze dwukrotnie drogę zagradza pięć maszyn. Najpierw trzem aresztującym towarzyszą dwa filmujące drugiej odmiany. W ostatniej piątce został już tylko jeden filmujący, a pozostałe cztery to drony aresztujące.
-}}
-
-{{opracowanie
-Kiedy znikają drony, zostaje jeden [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawiący]]. Dopiero po wielu śmierciach i wskrzeszeniach Faust ogłasza koniec walki.
-}}
-
-{{opracowanie
-[[organizacja-terrorystyczna|W laboratorium]] naprzeciw Grzeszników stają kolejno dwie takie same grupy maszyn. W każdej są dwa [[prymitywny-robot-z-pila-tarczowa|prymitywne roboty z piłą tarczową]] i trzy [[prymitywny-robot-z-kula-burzaca|z kulą burzącą]].
-}}
-
-{{opracowanie
-Kolejna piątka ma aż cztery piły: dwie niosą [[ukonczony-robot-z-pila-tarczowa|ukończone roboty]], dwie prymitywne. Piąta maszyna ma kulę burzącą. Potem proporcje się odwracają: na jedną piłę przypadają cztery kule, w tym dwie u [[ukonczony-robot-z-kula-burzaca|ukończonych robotów]].
-}}
-
-{{opracowanie
-Wreszcie nadciągają po dwa prymitywne roboty obu rodzajów. Za nimi podąża druga taka czwórka, a wraz z nią [[solidny-robot-zlozony|solidny robot złożony]].
-}}
-
-{{opracowanie
-W [[wiek-czlowieka|filii L Corp.]] na Grzeszników czeka jeden [[prymitywny-robot-z-pila-tarczowa|prymitywny robot z piłą tarczową]] i cztery [[prymitywny-robot-z-kula-burzaca|prymitywne roboty z kulą burzącą]].
-}}
-
-{{opracowanie
-W kolejnych dwóch piątkach są po jednym prymitywnym robocie z piłą i z kulą. Najpierw towarzyszą im dwa [[ukonczony-robot-z-pila-tarczowa|ukończone z piłą]] i jeden [[ukonczony-robot-z-kula-burzaca|ukończony z kulą]], potem odwrotnie. W następnej grupie miejsce prymitywnego robota z kulą zajmuje [[solidny-robot-zlozony|solidny robot złożony]]. Na koniec nadciągają dwie pary prymitywnych maszyn, po parze obu rodzajów. Za nimi idą dwa ukończone roboty z piłą, jeden z kulą i dwa złożone.
-}}
-
-{{opracowanie
-[[szef-warsztatu-rozany-klucz-niko|Niko]] staje przeciw grupie z jednym [[dumny-fikser-rozany-klucz|Dumnym]] i dwoma [[drzacy-fikser-rozany-klucz|Drżącymi Fikserami]].
-}}
-
-{{opracowanie
-Najpierw nadchodzą dwaj Dumni i dwaj Drżący. W kolejnej grupie towarzyszy takiej czwórce [[pewny-siebie-fikser-rozany-klucz|Pewny siebie Fikser]]. Potem przy jednym z każdego rodzaju pojawia się [[solidny-robot-zlozony|Solidny robot złożony]]. Wreszcie naprzeciw Grzeszników stają dwaj Pewni siebie, Dumny i Drżący. Na pomoc przychodzą im jeszcze jeden Pewny siebie, jeden Dumny, jeden Drżący i sam Niko.
-}}
-
-{{opracowanie
-W [[chce-zyc|korytarzu]] każdej grupie towarzyszy jeden [[zhakowany-dron-regeneracyjny-k-corp|Zhakowany dron regeneracyjny K Corp.]]. Najpierw stają przy nim dwaj [[przerazony-ochroniarz-k-corp|Przerażeni]] i jeden [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz punktu kontrolnego]]. Potem kolejnej parze Przerażonych towarzyszy [[zaniepokojony-pracownik-k-corp|Zaniepokojony pracownik 1. klasy]]. Na końcu nadchodzi czworo [[zastraszony-pracownik-k-corp|Zastraszonych pracowników 1. klasy]].
-}}
-
-{{opracowanie
-W [[laboratorium-k-corp|laboratorium K Corp.]] dwukrotnie staje przeciw Grzesznikom piątka z [[sojusz-wyzwolenia-techniki|Sojuszu]]. Za każdym razem dwóch ludzi używa [[lobotomy-e-g-o-chlupot|Chlupotu]], a trzech nosi [[lobotomy-e-g-o-czerwony-arkusz|Czerwony Arkusz]].
-}}
-
-{{opracowanie
-W kolejnych trzech piątkach pojawiają się nowe odmiany obu rodzajów sprzętu. Najpierw obok dwóch nosicieli [[lobotomy-e-g-o-chlupot|Chlupotu]] i jednego [[lobotomy-e-g-o-czerwony-arkusz|Czerwonego Arkusza]] walczy dwóch z Arkuszem zdolnym do pętania. Potem przy takiej samej trójce staje dwóch z Chlupotem wprawiającym w upojenie. W ostatniej piątce wszyscy mają już te odmiany: dwóch Chlupot, trzech Arkusz.
-}}
-
-{{opracowanie
-W trzech kolejnych starciach po [[chwalebna-przeszlosc|powrocie Meursaulta]] walczy po dwóch [[strachliwy-ochroniarz-k-corp|strachliwych ochroniarzy]] i dwóch [[zaniepokojony-pracownik-k-corp|zaniepokojonych pracowników pierwszej klasy]]. Każdej czwórce towarzyszy jeden [[zhakowany-dron-regeneracyjny-k-corp|dron]], ostatniej już innej odmiany.
-}}
-
-{{opracowanie
-Po [[pierwsza-klasa|powrocie Dongranga]] dwukrotnie walczą dwaj zastraszeni pracownicy pierwszej klasy. Najpierw towarzyszą im jeden zaniepokojony pracownik i przejęty dron drugiej odmiany, potem dwaj zaniepokojeni bez drona. Za każdym razem na pomoc przychodzi dwóch nosicieli Chlupotu i dwóch Czerwonego Arkusza, wszyscy z drugą odmianą sprzętu.
-}}
-
-{{opracowanie
-W [[wiek-bez-techniki|starciu z Sojuszem]] trzech ludzi nosi Chlupot, dwóch Czerwony Arkusz. Na pomoc przychodzą kolejny z Chlupotem i dwaj z Arkuszem. Cała ósemka używa drugich odmian. Osobno dołącza [[marile|Marile]] z własnym Arkuszem.
-}}
-
-{{opracowanie
-Po [[wiek-bez-techniki|starciu z Marile’em]] przy dwóch zastraszonych i dwóch zaniepokojonych pracownikach pierwszej klasy znów pojawia się przejęty dron drugiej odmiany.
-}}
-
-{{opracowanie
-Po [[propozycja-pracy|rozmowie o zatrudnieniu]] trzej nosiciele Chlupotu i dwaj Czerwonego Arkusza walczą razem. W następnym starciu taka sama piątka przychodzi jako wsparcie. W obu grupach wszyscy noszą drugie odmiany sprzętu.
-}}
-
-{{opracowanie
-Po [[propozycja-pracy|rozmowie o umowie]] przy dwóch zaniepokojonych pracownikach pierwszej klasy i przejętym dronie drugiej odmiany stają dwaj ochroniarze, jeden przerażony, drugi skamieniały. Wspiera ich pięcioro ludzi Sojuszu.
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[dron-filmujacy-k-corp|Dron filmujący K Corp.]], [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]], [[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawiący]], [[prymitywny-robot-z-pila-tarczowa|Prymitywny robot z piłą tarczową]], [[prymitywny-robot-z-kula-burzaca|Prymitywny robot z kulą burzącą]], [[ukonczony-robot-z-pila-tarczowa|Ukończony robot z piłą tarczową]], [[ukonczony-robot-z-kula-burzaca|Ukończony robot z kulą burzącą]], [[solidny-robot-zlozony|Solidny robot złożony]], [[dumny-fikser-rozany-klucz|Dumny Fikser Warsztatu Różany Klucz]], [[drzacy-fikser-rozany-klucz|Drżący Fikser Warsztatu Różany Klucz]], [[szef-warsztatu-rozany-klucz-niko|Szef Warsztatu Różany Klucz Niko]], [[pewny-siebie-fikser-rozany-klucz|Pewny siebie Fikser Warsztatu Różany Klucz]], [[przerazony-ochroniarz-k-corp|Przerażony ochroniarz punktu kontrolnego K Corp.]], [[skamienialy-ochroniarz-k-corp|Skamieniały ochroniarz punktu kontrolnego K Corp.]], [[zhakowany-dron-regeneracyjny-k-corp|Zhakowany dron regeneracyjny K Corp.]], [[zaniepokojony-pracownik-k-corp|Zaniepokojony pracownik 1. klasy K Corp.]], [[zastraszony-pracownik-k-corp|Zastraszony pracownik 1. klasy K Corp.]], [[lobotomy-e-g-o-chlupot|Lobotomy E.G.O::Chlupot]], [[lobotomy-e-g-o-czerwony-arkusz|Lobotomy E.G.O::Czerwony Arkusz]], [[strachliwy-ochroniarz-k-corp|Strachliwy ochroniarz punktu kontrolnego K Corp.]], [[lobotomy-e-g-o-czerwony-arkusz-marile|Lobotomy E.G.O::Czerwony Arkusz - Marile]], [[lobotomy-e-g-o-slepy-deszcz-kamelia|Lobotomy E.G.O::Ślepy Deszcz - Kamelia]], [[stary-parasol|Stary Parasol]], [[dongbaek-e-g-o-kamelia|Dongbaek E.G.O::Kamelia]], [[kwiat-bliski-rozkwitu|Kwiat Bliski Rozkwitu]], [[rozkwitly-kwiat|Rozkwitły Kwiat]], [[wskrzeszony-ochroniarz-k-corp|Wskrzeszony ochroniarz K Corp.]], [[wskrzeszony-pracownik-1-klasy-k-corp|Wskrzeszony pracownik 1. klasy K Corp.]], [[odrodzone-lobotomy-e-g-o-chlupot|Odrodzone Lobotomy E.G.O::Chlupot]], [[odrodzone-lobotomy-e-g-o-czerwony-arkusz|Odrodzone Lobotomy E.G.O::Czerwony Arkusz]], [[wskrzeszony-pracownik-3-klasy-k-corp|Wskrzeszony pracownik 3. klasy K Corp.]], [[wskrzeszony-wzmocniony-pracownik-3-klasy-k-corp|Wskrzeszony wzmocniony pracownik 3. klasy K Corp.]], [[wrozkowy-dzentelmen|Wróżkowy Dżentelmen]], [[wrozkiowe-wino|Wróżkowe Wino]], [[aby-nikt-nie-plakal|Aby Nikt Nie Płakał]], [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[wloczega-lis|Włóczęga Lis]], [[odrodzone-lobotomy-e-g-o-czerwony-arkusz-marile|Odrodzone Lobotomy E.G.O::Czerwony Arkusz - Marile]], [[skolopendra-porazajaca|Skolopendra Porażająca]], [[wyobrazony-poborca-3-klasy-t-corp|Wyobrażony Poborca 3. klasy T Corp.]], [[dongrang-ktory-wszystkiemu-przeczy|Dongrang, Który Wszystkiemu Przeczy]], [[drzewo-proznosci|Drzewo Próżności]], [[drzewo-zadawnionej-urazy|Drzewo Zadawnionej Urazy]], [[rozkwitle-e-g-o-rzadca|Rozkwitłe E.G.O::Rządca]], [[drzewo-pragnien|Drzewo Pragnień]], [[chlonace-drzewo|Chłonące Drzewo]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

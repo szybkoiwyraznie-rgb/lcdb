@@ -60,11 +60,8 @@ Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]]
 Przeróbka [[mephistopheles|Mephistophelesa]] w [[stocznia-trzonowiec|Stoczni Trzonowiec]] dobiega końca, ale [[mika|Mika]] nie może go uruchomić, dopóki nie zdobędzie brakującej części z [[krol-smieciokrabow|króla śmieciokrabów]]. [[ishmael|Ishmael]] proponuje przepędzić króla i odłożyć przeróbkę, a [[dante|Dante]] to odrzuca; Ishmael wychodzi pierwsza, a Dante widzi wizję burzy i oka ([[ostatni-kawalek|Ostatni kawałek]]). Po walce załoga uruchamia Mephistophelesa, na przystani wylewa wodę z przeciekającego kadłuba, a potem wypływa na [[wielkie-jezioro|Wielkie Jezioro]].
 }}
 
-
 ## Przeciwnicy
 
 {{opracowanie
-- **Etap 2 · Łacha złomu** — scena [[zielona-lacha|2]]: Ostry śmieciokrab, Kolczasty śmieciokrab, Twardy śmieciokrab, Śmieciokrab-kanonier
-- **Etap 11 · Ostatni kawałek** — scena [[ostatni-kawalek|11]]: Śmieciokrab-kanonier, Ostry śmieciokrab, Twardy śmieciokrab, Śmieciokrab z działobagnetem, Kolczasty śmieciokrab
-
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]], [[twardy-smieciokrab|Twardy śmieciokrab]], [[smieciokrab-kanonier|Śmieciokrab-kanonier]], [[smieciokrab-z-dzialobagnetem|Śmieciokrab z działobagnetem]], [[krol-smieciokrabow|Król śmieciokrabów]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

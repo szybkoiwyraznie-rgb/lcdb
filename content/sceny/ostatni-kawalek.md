@@ -157,12 +157,3 @@ Ostatni etap Intervallo II rozgrywa się w [[stocznia-trzonowiec|Stoczni Trzonow
 Przed walką [[vergilius|Vergilius]] przypomina, że najważniejsze jest dotrzymanie „umowy”, i Ishmael odpowiada wprost, że wykona każdy rozkaz [[dante|Dantego]], bo wszyscy Grzesznicy podpisali umowę z [[limbus-company|Limbus Company]] dla własnych celów. W jej słowach słychać gorycz, której Dante nie rozumie. W chwili, gdy ma ruszyć za nią, widzi obrazy burzy i ludzi mielonych w falach, a wśród nich Ishmael na pokładzie statku.
 }}
 
-## Przeciwnicy
-
-{{opracowanie
-Etap 11 zestawia sześć rodzajów przeciwników: [[smieciokrab-kanonier|Śmieciokrab-kanonier]], [[ostry-smieciokrab|Ostry śmieciokrab]], [[twardy-smieciokrab|Twardy śmieciokrab]], [[smieciokrab-z-dzialobagnetem|Śmieciokrab z działobagnetem]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] oraz sam [[krol-smieciokrabow|Król śmieciokrabów]] w trzeciej fali.
-}}
-
-{{opracowanie
-Walka w Stoczni Trzonowiec idzie w trzech falach. W pierwszej stają [[smieciokrab-kanonier|Śmieciokrab-kanonier]], [[ostry-smieciokrab|Ostry śmieciokrab]] (dwa razy), [[twardy-smieciokrab|Twardy śmieciokrab]] (dwa osobniki) i ponownie Ostry. W drugiej [[smieciokrab-z-dzialobagnetem|Śmieciokrab z działobagnetem]], Ostry, dwa [[kolczasty-smieciokrab|Kolczaste śmieciokraby]] i Ostry. Trzecia fala należy do [[krol-smieciokrabow|Króla śmieciokrabów]], któremu towarzyszą Ostry, Kolczasty i Twardy śmieciokrab oraz dwa wsparcia z tych samych rodzajów.
-}}

@@ -112,9 +112,3 @@ Spór przerywa „przeszkoda”. Charon pyta tak jak w Etapie 1-1: „Brum-brum?
 {{model pewnosc=30 pytanie="Czy Yuri zna Mephistophelesa, zanim wsiada do autobusu?"
 Dantemu wydaje się, że Yuri zna ten widok. Mogła już widzieć Mefiego przy pracy. Równie dobrze po tym, co przeżyła w [[trzeba-dalej-zyc|filii]], resztki w zębach autobusu mogły nie zrobić na niej wrażenia. Zaskakuje ją dopiero odpowiedź kierowczyni na pytanie o drogę.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Etap kończy się przed starciem, w którym nacierają dwie grupy ([[szczury|Szczury]]). Pierwsza to znajoma trójka zbirów, po jednym z każdego rodzaju: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Głos ma tylko Wygłodniały zbir, który chce się przejechać autobusem, więc to najpewniej ten sam, który mówił przedtem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch [[herszt-zbirow|Hersztów zbirów]] i ktoś nowy spoza bandy: [[obdarty-weteran|Obdarty weteran]]. Ma dwa ciosy, Zamach i Rozpłatanie, oba tnące.
-}}

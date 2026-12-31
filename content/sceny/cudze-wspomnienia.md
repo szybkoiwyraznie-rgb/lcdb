@@ -215,13 +215,3 @@ Tytuł etapu, „Szkodniki”, przywołuje słowo, którym Franz Kafka nazwał p
 {{model
 W tej scenie obrzydzenie, przed którym akta przestrzegały Kierownika, okazują inni. Rodion na sam widok mówi o wymiotach, Heathcliff dziwi się, że „ktoś sobie specjalnie przyprawia taki obrzydliwy robaczy łeb”. Gregor odpowiada na to tak, jak już nieraz, żartem: „złapiesz ode mnie robaczycę”. Imię i robacza ręka łączyły go z bohaterem Kafki już wcześniej. Teraz okazuje się, że Gregor nie jest jedyny: w dawnym G Corp. owadzie części miała „większość pracowników”.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-W samym starciu tego etapu staje jedna grupa złożona z samych znajomych zbirów z Zaułków ([[szczury|Szczury]]): [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Ciosy mają te same co wcześniej: Nieporadne cięcie, Niezgrabne dźgnięcie, Słaby cios oraz Ciężkie uderzenie z Okładaniem.
-}}
-
-{{model pewnosc=45 pytanie="Dlaczego w starciu nie stają weterani z owadzimi głowami?"
-W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły weteran i Zdziwiony weteran. W samej walce nie staje jednak ani jeden weteran, tylko zbiry z Zaułków, których Grzesznicy znają od początku Canto I. Możliwe, że weterani wysłali do boju miejscowych zbirów, a sami się przyglądali. Opowieść tego nie rozstrzyga.
-}}

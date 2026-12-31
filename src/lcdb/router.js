@@ -69,6 +69,10 @@ export function parsujHash(hash = '') {
   }
 
   if (segmenty.length === 3) {
+    // Etapy rozdziału (ADR 0046): #/rozdzial/<slug>/etapy.
+    if (pierwszy === TRASY.rozdzial && segmenty[2] === 'etapy') {
+      return { nazwa: 'rozdzial-etapy', parametry: { slug: drugi }, zapytanie, kotwica };
+    }
     // Podróż postaci w jednym rozdziale (ADR 0028): #/postac/<slug>/<slug-rozdziału>.
     if (pierwszy === TRASY.postac) {
       return { nazwa: 'podroz', parametry: { slug: drugi, rozdzial: segmenty[2] }, zapytanie, kotwica };

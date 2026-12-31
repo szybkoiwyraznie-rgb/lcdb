@@ -160,21 +160,3 @@ Po walce Gregor zapala papierosa i wypuszcza dym „dłużej niż kiedykolwiek�
 {{opracowanie
 Yuri milczy, a Gregor od razu rozumie, co powiedział: „Ach… przepraszam. Nie pomyślałem”. Yuri odpowiada: „W G Corp. i w L Corp. sytuacja była pewnie podobna”, a potem dodaje: „…Złamanie Skrzydła to przecież wielki wstrząs”. Gregor i Yuri są po tej samej stronie. Oboje wyszli z upadłych Skrzydeł i oboje noszą to piętno.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Filia D-02 prowadzi przez trzy piętra podziemi, podzielone na kolejne sektory. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie potyczki muszą się odbyć.
-}}
-
-{{opracowanie
-Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]]. To z nim Grzesznicy walczą zaraz po śmierci Ayi. Nikt nie rozpoznaje go po samej macce.
-}}
-
-{{opracowanie
-Na drugim piętrze, w Poczekalni dla personelu, czeka [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] z trzema weteranami: Zahartowanym, Posępnym i Zgorzkniałym. To dyrektor, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). W Korytarzach izolatek 4 i 5 Grzesznicy walczą z [[gliniana-lalka-zaglady|Glinianymi Lalkami Zagłady]]. Dalej, w Aneksie kuchennym, gliniane laleczki domagają się ofiary z umierającego człowieka. Piętro kończy się w Bloku Anomalii krytycznych walką z [[kalendarz-zaglady|Kalendarzem Zagłady]], przy którym walczą Gliniane Lalki Zagłady i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W trakcie walki trzeba go trzy razy uspokoić podarunkiem.
-}}
-
-{{opracowanie
-Na trzecim piętrze, na Linii obrony 23-7, walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] razem ze [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem z dawnego G Corp.]]. Wśród nich dochodzą jeszcze Zgorzkniały i Zahartowany weterani z wyższych pięter. W sektorach anomalii znów grasują wszystkie trzy Peccatula, a na samym końcu Linii obrony stoi [[zloty-jablko|Złote Jabłko]] — Anomalia strzegąca Złotej Gałęzi. Po drodze w gruzach słychać też głos zmiażdżonego żołnierza, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”.
-}}

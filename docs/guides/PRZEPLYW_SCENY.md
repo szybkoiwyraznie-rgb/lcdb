@@ -58,7 +58,7 @@ Startowa zaślepka techniczna (`rozgrywka/zapisy/zaslepka-001.md` i 11 kart z ta
 - Nadaj każdej nowej scenie kolejny, ciągły `kolejnosc` (`N + 1`, `N + 2`, …).
 
 ### Krok 3 — Utwórz karty scen i rozdziału
-- W `content/rozdzialy/` utwórz lub uzupełnij rozdział (`numer`, `oznaczenie`, `rodzaj_rozdzialu`, `czas_akcji`). Sceny należą do rozdziału bezpośrednio przez pole `rozdzial`; epizodu nie ma (ADR 0045). Sceny Canto, Intervallo i Mini grupują się pod rozdziałem. Karta rozdziału ma `## Streszczenie`, `## Przebieg` (`### <etap>` z `#### Streszczenie`) i `## Przeciwnicy` z listą walk; szczegóły walk są na scenach bitewnych.
+- W `content/rozdzialy/` utwórz lub uzupełnij rozdział (`numer`, `oznaczenie`, `rodzaj_rozdzialu`, `czas_akcji`). Sceny należą do rozdziału bezpośrednio przez pole `rozdzial`; epizodu nie ma (ADR 0045). Sceny Canto, Intervallo i Mini grupują się pod rozdziałem. Karta rozdziału ma `## Streszczenie`, `## Przebieg` (`### <etap>` z `#### Streszczenie`) i `## Przeciwnicy` z samymi nazwami przeciwników (linki do kart, bez etapów i scen). Walki etap po etapie, w porządku dostaw, nie są pisane ręcznie: buduje je build z archiwów przeciwników na podstronie `#/rozdzial/<slug>/etapy` (ADR 0046).
 - W `content/sceny/<slug>.md`:
   - w `## Treść sceny` wstaw warstwę `{{dostawa` z podsekcjami `###` i dosłownymi blokami `:::zapis`,
   - w `## Analiza` opisz przebieg, stawki, relacje i nowe poszlaki w `{{opracowanie` (z parami `sekcje_analizy: ["Podsekcja analizy → Podsekcja treści"]`), a otwarte pytania wyodrębnij w osobnej warstwie `{{model pewnosc=NN pytanie="…"}}`,

@@ -205,9 +205,3 @@ Ishmael zna wartość E.G.O i natychmiast myśli o tym, jak kończą ludzie z up
 {{opracowanie
 Ishmael podsuwa Yuri własną wersję umowy. Z czasem [[pioro-upadlego-skrzydla|Hopkins]] rzeczywiście rozliczy przewodniczkę z tego, co wie o dawnej pracy. Chce jednak, żeby przeprowadziła biuro przez filię i rozpoznała Anomalie. O obowiązku donoszenia Limbus Company nikt nie mówi.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Etap kończy się przed starciem, w którym znów staje banda z Zaułków ([[szczury|Szczury]]). Najpierw przychodzi trzech: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Potem ci sami trzej i czwarty, nowy: [[herszt-zbirow|Herszt zbirów]]. Sceny przed walką nie mówią, kto napada na autobus, który właśnie przyjął gościa i ma ruszać.
-}}

@@ -4,7 +4,7 @@
  */
 
 import { escapeHtml } from './markdown.js';
-import { hrefDlaSlug } from './links.js';
+import { hrefDlaSlug, hrefEtapow } from './links.js';
 import { dajDane, dajStrone, listaRozdzialow, scenyRozdzialu } from './data.js';
 import {
   naglowekStrony, okruszki, stanPusty, ukladDwuKolumn, kolumnaBoczna,
@@ -74,10 +74,24 @@ export function renderRozdzial(slug) {
   const dajId = generatorIdBoksow();
   const spisPozycji = [];
   const boksyHtml = renderujBoksy(rozdzial, dajId, spisPozycji);
+  // Etapy i walki z archiwów przeciwników — osobna podstrona (ADR 0046), tu tylko odsyłacz.
+  const etapyRozdzialu = dajDane().etapy?.[rozdzial.slug] ?? [];
+  let etapyHtml = '';
+  if (etapyRozdzialu.length > 0) {
+    const idEtapow = dajId('Etapy i walki');
+    const walki = etapyRozdzialu.reduce((n, e) => n + e.walki.length, 0);
+    spisPozycji.push({ id: idEtapow, tytul: 'Etapy i walki' });
+    etapyHtml = `<section class="boks" id="${escapeHtml(idEtapow)}">
+  <h2>Etapy i walki</h2>
+  <p>${etapyRozdzialu.length} ${odmiana(etapyRozdzialu.length, ['etap', 'etapy', 'etapów'])} · ${walki} ${odmiana(walki, ['walka', 'walki', 'walk'])} z przeciwnikami, w kolejności dostaw.</p>
+  <p><a href="${hrefEtapow(rozdzial.slug)}">Etapy rozdziału →</a></p>
+</section>`;
+  }
   const idScen = dajId('Sceny po kolei');
   spisPozycji.push({ id: idScen, tytul: 'Sceny po kolei' });
 
   const tresc = `${boksyHtml}
+${etapyHtml}
 <section class="boks" id="${escapeHtml(idScen)}">
   <h2>Sceny po kolei</h2>
   ${listaScen(sceny)}

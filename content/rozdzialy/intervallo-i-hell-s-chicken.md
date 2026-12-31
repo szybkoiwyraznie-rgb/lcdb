@@ -35,20 +35,8 @@ Przy ostatnim daniu gospodarz przypomina sobie [[mama-wlasciciela-baru-u-eunbong
 
 ### Kurczaki w Gnieździe
 
-
 ## Przeciwnicy
 
-
-### Kurczaki w Gnieździe
-
 {{opracowanie
-Przed smażalnią staje czterech [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowanych ochroniarzy punktu kontrolnego K Corp.]] W kolejnym starciu jest ich dwóch. Towarzyszą im dwaj [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubieni]] i jeden [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony]]. Nadciągają posiłki: jeszcze dwaj Zagubieni, dwaj Oszołomieni i jeden [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały]]. Razem z tymi, którzy byli tu od początku drugiego starcia, to dziesięciu ludzi.
-}}
-
-{{opracowanie
-W Hell’s Chicken i Hell’s Chicken 2 Grzesznikom stawia opór [[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]]. Za każdym razem najpierw pojawiają się cztery kury. W pierwszym starciu dołączają do nich cztery kolejne, w drugim pięć. W starciu Danie z kurczaka, poproszę najpierw rusza pięć rosołków. Później [[tata-bongi|Tata Bongi]] występuje z dwoma kolejnymi, a pięciu rosołkom przychodzi na pomoc jeszcze pięć. Wśród nich jest już czwarta odmiana [[rosolek-a-k-a-bongi|Bongiego]]. W obu starciach Master Chicken Chef piątce rosołków przychodzi z pomocą pięć kolejnych. W pierwszym nie ma ani jednej kury drugiej odmiany, w drugim są już wszystkie cztery odmiany.
-}}
-
-{{opracowanie
-W [[za-chrupiacym-zapachem|lochu wyobrażeń]] trzy drogi przez drugi sektor prowadzą do różnych czwórek ochroniarzy K Corp. Na każdej są dwie pary. W czwartym sektorze staje po jednym z każdego rodzaju. Za parkietem podobny układ powtarza się z rosołkami: trzy drogi po dwie pary i wreszcie czwórka różnych kur. Ósmego sektora pilnuje [[tata-bongi|Tata Bongi]] albo na trudniejszej drodze [[ostry-tata-bongi|Ostry Tata Bongi]]. Przy każdym stoją trzy rosołki, a cztery kolejne czekają w odwodzie.
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowany ochroniarz punktu kontrolnego K Corp.]], [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubiony ochroniarz punktu kontrolnego K Corp.]], [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony ochroniarz punktu kontrolnego K Corp.]], [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały ochroniarz punktu kontrolnego K Corp.]], [[rosolek-a-k-a-bongi|Rosołek a.k.a. Bongi]], [[tata-bongi|Tata Bongi]], [[ostry-tata-bongi|Ostry Tata Bongi]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

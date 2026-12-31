@@ -97,13 +97,3 @@ Wtedy [[don-quixote|Don Quixote]] widzi, że radio na stercie złomu poruszyło 
 {{model pewnosc=60 pytanie="Czy Grzesznicy częściej trafiają w Zaułki niż w Gniazda?"
 [[faust|Faust]] wyjaśnia, że Zaułki to cały obszar Dystryktu, którego nie obejmuje Gniazdo — nie tylko uliczki między budynkami. [[ishmael|Ishmael]] dodaje, że Wielkie Jezioro to zwykle teren Gniazda, „takie spokojne miejsca, gdzie miło się odpoczywa". Mimo to załoga znów trafia w Zaułki Dystryktu 21, gdzie czeka złom i stojący potwór. Czy to wina braku rozpoznania, czy tak się po prostu zawsze dzieje?
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-Na łasze czekają śmieciokraby: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] i [[twardy-smieciokrab|Twardy śmieciokrab]]. Poruszające się radio ze sterty złomu poprzedza ich pojawienie się; dialog nie wskazuje, która odmiana była tym radiem. W etapie 3 „Śmieciokraby?” Grzesznicy walczą z Ostrym i Twardym śmieciokrabem ([[smieciokraby|Śmieciokraby?]]). W etapie 5 „Pora zbierać złom!” występują Ostry i Twardy śmieciokrab oraz [[smieciokrab-kanonier|Śmieciokrab-kanonier]].
-}}
-
-{{opracowanie
-[[krol-smieciokrabow|Król śmieciokrabów]] zjawia się przed [[stocznia-trzonowiec|Stocznią Trzonowiec]] z kontenerem na grzbiecie, ale nieznana postać z harpunem odpędza go wybuchem, zanim stwór dociera do Grzeszników ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
-}}

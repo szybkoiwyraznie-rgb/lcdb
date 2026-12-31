@@ -106,9 +106,3 @@ Statek Tezeusza to paradoks tożsamości, który opisuje Plutarch w *Żywocie Te
 {{model
 Słowo „Przemiana”, które powtarza [[gregor|Gregor]], to polski tytuł opowiadania Franza Kafki, którego bohater nosi to samo imię — Gregor Samsa. Zdanie Yi Sanga o odbiciu („Ja, co się w lustrze odbija, bywa zgoła inny”) wraca do motywu wiersza [[lustro-yi-sanga|Lustro]].
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-„Najpierw torujemy drogę” — ucina [[vergilius|Vergilius]] rozmowę o [[tozsamosci|Tożsamościach]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Drogę zastępuje po raz trzeci ta sama piątka zbirów: jeden [[zbir-rachmistrz|Zbir-rachmistrz]], dwóch [[bystry-zbir|Bystrych]] i dwóch [[wyglodnialy-zbir|Wygłodniałych]] ([[szczury|Szczury]]). Po walce okazuje się, że nie była konieczna: „Mefi by się przebił, gdyby po prostu jechał” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Pierwsza walka, w której Dante może nakładać Grzesznikom Tożsamości, jest więc tak samo ćwiczeniem jak dwie poprzednie.
-}}

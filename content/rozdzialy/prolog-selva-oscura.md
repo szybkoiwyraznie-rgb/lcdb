@@ -76,7 +76,6 @@ Etap 0-1 rozgrywa się w całości w [[ciemny-las|ciemnym lesie]]. Najpierw [[pa
 Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]]. Mężczyzna o czerwonych oczach przedstawia się jako [[vergilius|Vergilius]], kierowczyni jako [[charon|Charon]], a [[faust|Faust]] wyjaśnia [[dante|Dantemu]], że jego mowę słyszą tylko Grzesznicy. Potem dwanaścioro Grzeszników przedstawia się nowemu Kierownikowi — wśród nich pięcioro, których Dante nie widział w lesie ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Vergilius ogłasza, że Dante przemierzy z nimi Piekło, u którego kresu czeka skarb. Dante zgadza się, gdy Faust obiecuje mu, że będzie mógł „wyryć [[aspekt|Aspekt]]”. Na koniec dowiaduje się, że Grzesznicy ożywają, bo on „cofnął zegar”, a przed autobusem czekają już [[szczury|Szczury]] ([[zakres-obowiazkow|Zakres obowiązków]]).
 }}
 
-
 ### W drogę
 
 #### Streszczenie
@@ -89,7 +88,6 @@ Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]].
 Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantemu]]: „Już lepiej, Dante. Bardziej się pan nadaje niż przedtem”, i nie każe ścigać wrogów, którzy uciekli: „I tak tamtędy jedziemy”. Po kolejnej walce [[ishmael|Ishmael]] wypowiada posłuszeństwo. Miała „iść naprzód”, a widzi tylko bezsensowną przemoc („jak jakieś Szczury”), więc myśli o innej pracy. [[faust|Faust]] przypomina jej, że kontraktu z firmą nie da się zerwać i że „żadnego kłamstwa nie było”. [[mephistopheles|Mephistopheles]] to bowiem coś więcej niż środek transportu: „Mefi zawsze jest głodny”, a z tego, co „spożywa”, Grzesznicy mogą czerpać siłę. [[yi-sang|Yi Sang]] dopowiada, że gdy wydobędzie się z [[lustro|Lustra]] wszystkie możliwości, „rozwój nie zna granic” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
 }}
 
-
 ### Możliwości
 
 #### Streszczenie
@@ -101,7 +99,6 @@ Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantem
 {{opracowanie
 Etap 0-4 domyka spór z [[ishmael|Ishmael]]: przyjmuje ona wyjaśnienia, a [[vergilius|Vergilius]] obiecuje jej „ważniejsze zadania” i każe czekać. [[faust|Faust]] tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie są „statkiem Tezeusza” i nie stracą siebie. O tym, kiedy przywdzieją którą z tych możliwości, ma decydować [[dante|Dante]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Po walce [[charon|Charon]] zdradza, że autobus przebiłby się i bez niej. Vergilius tłumaczy, że Dante musi najpierw nauczyć się chodzić, i wyznacza granice: Kierownik kieruje Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza w drogę ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
-
 
 #### Pieśń odjazdu
 
@@ -159,12 +156,8 @@ Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe je
 „Z wyciągniętej gałęzi ukradłem coś”. Dwa wersy dalej dowiadujemy się, co z niej zniknęło. Zakaz przypomina [[ksiega-rodzaju|ogród z Księgi Rodzaju]], gałąź wraca w nazwie [[galaz-drzewa-poznania|E.G.O Sinclaira]]. Nie wiadomo, kto w pieśni mówi „ukradłem”.
 }}
 
-
 ## Przeciwnicy
 
 {{opracowanie
-- **Etap 0-2 · Prezentacja** — scena [[zakres-obowiazkow|0-2b]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
-- **Etap 0-3 · W drogę** — scena [[zadnego-klamstwa-nie-bylo|0-3]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
-- **Etap 0-4 · Możliwości** — scena [[nie-sa-panstwo-statkiem-tezeusza|0-4a]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
-
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

@@ -14,6 +14,7 @@ import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
 import { renderGrzesznicy, renderGrzesznik, renderTozsamosc, renderEgo, pasekGrzesznika } from './render-grzesznicy.js';
 import { renderPodrozRozdzialu, oznaczenieRozdzialu } from './render-podroz.js';
+import { renderEtapyRozdzialu } from './render-etapy.js';
 import { hrefPodrozy } from './links.js';
 import { renderPostac } from './render-postac.js';
 import { renderPrzeciwnik } from './render-przeciwnik.js';
@@ -57,6 +58,11 @@ export function wyrenderujWidok(dopasowanie) {
       if (en && czyKartaPrzeciwnika(en) && en.typ === parametry.typ) return renderPrzeciwnik(en);
       return renderEncja(parametry.typ, parametry.slug);
     }
+    case 'rozdzial-etapy': {
+      const r = dajStrone(parametry.slug);
+      tytulStrony(r ? `Etapy: ${r.tytul}` : 'Etapy');
+      return renderEtapyRozdzialu(parametry.slug);
+    }
     case 'podroz': {
       // Podróż postaci w jednym rozdziale (ADR 0028).
       const en = dajStrone(parametry.slug);
@@ -98,7 +104,7 @@ export function wyrenderujWidok(dopasowanie) {
 function aktywnyKluczMenu(dopasowanie) {
   const { nazwa, parametry } = dopasowanie;
   if (nazwa === 'chronologia' || nazwa === 'scena') return 'chronologia';
-  if (nazwa === 'rozdzialy' || nazwa === 'rozdzial') return 'rozdzial';
+  if (nazwa === 'rozdzialy' || nazwa === 'rozdzial' || nazwa === 'rozdzial-etapy') return 'rozdzial';
   if (nazwa === 'hipotezy') return 'hipotezy';
   if (nazwa === 'tagi') return 'tagi';
   if (nazwa === 'grzesznicy') return 'grzesznicy';

@@ -22,3 +22,7 @@ Dane do grupowania już istnieją: karta przeciwnika albo Anomalii dostaje ze ze
 - `renderLista` ma dwa tryby: płaski (domyślny) i grupowany — sterowany zbiorem `GRUPOWANE_PO_ROZDZIALACH`, żeby nowe typy nie dziedziczyły grupowania przez przypadek.
 - Test w `test/trasy.test.js` pilnuje kolejności grup, powtórzeń karty w kilku rozdziałach, kompletności pokrycia oraz tego, że pozostałe listy zostają płaskie.
 - Tagi `canto-i` / `canto-ii` na kartach pozostają motywami do filtrowania i wyszukiwania — nie są źródłem grupowania (mogą być nieobecne, np. na kartach Anomalii).
+
+## Uzupełnienie 2026-12-31 — etapy na osobnej podstronie (ADR 0046)
+
+Listy na rozdziale zawierają już tylko nazwy przeciwników i Anomalii (linki do kart), bez etapów i scen. Walki etap po etapie są na podstronie `#/rozdzial/<slug>/etapy`, zbudowanej z archiwów przeciwników.

@@ -53,12 +53,13 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   - `rodzaj_rozdzialu` *(opcjonalne)* — słownik `RODZAJE_ROZDZIALU`: `prolog`, `canto`, `intervallo`, `opowiadanie`, `inne`.
   - `tytul_oboczny` *(opcjonalne, tekst)* — podtytuł lub dewiza rozdziału.
   - `czas_akcji` *(opcjonalne, tekst)* — czas w kalendarzu Miasta, np. `"984-01"`.
-  - `etapy_bez_fabuly` *(opcjonalne, lista numerów etapów, np. `["2-11"]`)* — etapy, których gra nie wyposażyła w żadną fabułę; walkę dokumentuje sekcja `## Przeciwnicy` rozdziału, a bramka granicy (ADR 0008, 0019) zwalnia taki etap z wymogu rozegranej sceny.
+  - `etapy_bez_fabuly` *(opcjonalne, lista numerów etapów, np. `["2-11"]`)* — etapy, których gra nie wyposażyła w żadną fabułę; walki takiego etapu są tylko w archiwum przeciwników, a bramka granicy (ADR 0008, 0019) zwalnia go z wymogu rozegranej sceny.
+  - Sekcja `## Przeciwnicy` *(opcjonalna)*: lista nazw przeciwników rozdziału jako linki do kart, bez etapów i scen (ADR 0019, 0031). Walki etap po etapie buduje build z archiwów przeciwników na podstronie `#/rozdzial/<slug>/etapy` (ADR 0046); nie wpisujemy ich ręcznie.
   - Relacje: `watki` (`watek[]`), `dzielnice` (`dzielnica[]`), `frakcje` (`frakcja[]`), `postacie` (`postac[]`), `nastepny` (`rozdzial`).
 
 ### 3.2. Epizod — usunięty (ADR 0045)
 - Epizod nie jest jednostką fabularną. Sceny Canto, Intervallo i Mini leżą bezpośrednio pod rozdziałem (pole `rozdzial`). Streszczenie rozdziału jest jedynym przeglądem jego treści; szczegóły zostają w kartach scen.
-- Etapy bez fabuły deklaruje rozdział (pole `etapy_bez_fabuly` w §3.1); walkę dokumentuje sekcja `## Przeciwnicy` sceny bitewnej, a rozdział wymienia przeciwników w swojej sekcji `## Przeciwnicy`.
+- Etapy bez fabuły deklaruje rozdział (pole `etapy_bez_fabuly` w §3.1). Walki należą do etapów, nie do scen: etap i jego walki żyją w archiwum przeciwników, a scena ich nie wskazuje (ADR 0046).
 
 ### 3.3. `scena` (`content/sceny/`)
 - **Obowiązkowe sekcje `##`:** `Treść sceny`, `Analiza` (oraz dowolne dodatkowe sekcje `##`, np. `Nawiązania literackie i kulturowe`).
@@ -70,7 +71,7 @@ Każda niezgodność z tym schematem przerywa `npm run build` i `npm test`.
   - `zapis` *(wymagane, ścieżka do pliku w `rozgrywka/zapisy/*.md` — ADR 0009)*.
   - `sekcje_analizy` *(opcjonalne, wymagane gdy `## Analiza` ma podsekcje `###`)* — tablica par `"Podsekcja analizy → Podsekcja treści"` budująca skoki `↦`.
   - Relacje: `postacie`, `dzielnice`, `miejsca`, `frakcje`, `watki`, `konteksty`, `pojecia`.
-- **Sekcja `## Przeciwnicy`** *(opcjonalna)*: szczegóły walki etapu na scenie bitewnej — kto i ilu stanęło przeciw Grzesznikom, z wzmiankami kart przeciwników (ADR 0019).
+- **Sekcji `## Przeciwnicy` scena nie ma.** Walki należą do etapów (ADR 0046).
 - **Rozmiar minimalny:** bloki `:::zapis` sceny muszą liczyć łącznie co najmniej `4` elementy dialogu/narracji (`MIN_ELEMENTOW_SCENY`).
 
 ### 3.4. `watek` (`content/watki/`)

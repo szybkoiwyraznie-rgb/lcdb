@@ -18,7 +18,7 @@ import {
 import { collectModules, assertNoNameCollisions, stripModuleSyntax } from './module-graph.mjs';
 import {
   zbudujRejestr, walidujStrone, sprawdzHistorieTozsamosci, sprawdzKartyEgo, sprawdzWiernoscSceny, sprawdzWiernoscCytatow, tekstyCytatow, sprawdzGraniceFabuly,
-  sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, kartaBytuZestawienia,
+  sprawdzGranicePrzeciwnikow, rodzajArchiwum, starciaZZestawien, etapyRozdzialow, sprawdzKartyPrzeciwnikow, czyKartaPrzeciwnika, kartaBytuZestawienia,
   sprawdzPorzadekRozdzialow, sprawdzEtapyBezFabuli, sprawdzZagniezdzoneWarstwy,
   resolverLinkow, policzBacklinki, policzTagi, policzStatystyki,
 } from '../src/lcdb/registry.js';
@@ -107,6 +107,8 @@ export function zbudujDane({ root = ROOT } = {}) {
   problemy.push(...sprawdzKartyEgo(zapisy, poprawne));
   problemy.push(...sprawdzHistorieTozsamosci(zapisy, poprawne));
   const starcia = starciaZZestawien(zapisy, poprawne);
+  // Etapy rozdziałów z archiwów przeciwników, walki w porządku dostaw (ADR 0046).
+  const etapy = etapyRozdzialow(zapisy, poprawne);
   const kartyDlaZestawien = new Set([...starcia.keys()]
     .map((nazwa) => kartaBytuZestawienia(nazwa, poprawne)?.slug)
     .filter(Boolean));
@@ -255,6 +257,7 @@ export function zbudujDane({ root = ROOT } = {}) {
     dlugosci: dlugosci.wyniki,
     indeks: {
       strony: stronyIndeks,
+      etapy,
       backlinki,
       tagi,
       statystyki,

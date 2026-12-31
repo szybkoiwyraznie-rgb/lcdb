@@ -137,52 +137,8 @@ Oby mi się udało się uśmiechać
 :::
 }}
 
-
 ## Przeciwnicy
 
-
-### Gniazdo K Corp.
-
 {{opracowanie
-Etap 3-4 zastaje Grzeszników otoczonych ochroną [[punkt-kontrolny-k-corp|punktu kontrolnego]]. Na przyjezdnych wychodzą [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojni ochroniarze punktu kontrolnego K Corp.]] i [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarze punktu kontrolnego K Corp.]], a w trakcie walki dochodzi ich wsparcie. To ochroniarze Skrzydła, nie zbiry z Zaułków: ciosy nazywają się Szturm, Pacyfikacja i Obezwładnienie celu, a każdy z nich leczy się Pociskami HP — tym, co [[vergilius|Vergilius]] nazwał Osobliwością K Corp. ([[tabu|Tabu]]; [[k-corp|K Corp.]]; [[osobliwosc|Osobliwość]]).
-}}
-
-{{opracowanie
-Etap 3-5 („Tabu 2”) to dalszy ciąg tego samego starcia i osobnej fabuły nie ma — walkę dokumentuje zestawienie. Do Spokojnych i Milczących dochodzą dwaj nowi: [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|Niewzruszony ochroniarz punktu kontrolnego K Corp.]], który zasłania się Osłoną, i [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|Niezawodny ochroniarz punktu kontrolnego K Corp.]], który wznosi Zaporę. Obaj leczą się Pociskami HP, więc przewaga, o której mówił przewodnik, obraca się przeciw Grzesznikom, dopóki nie przebiją leczenia ([[tabu|Tabu]]).
-}}
-
-{{opracowanie
-W [[pociski-hp|hali odpraw]] nawet śmiertelne rany ochroniarzy goją się po jednej dawce. Zaopatrzenie dostają prosto z Gniazda. Kiedy Faust daje do zrozumienia, że nie widzi sposobu na zwycięstwo, po hali niesie się śmiech.
-}}
-
-{{opracowanie
-[[siegfried|Siegfried]] przybywa na wezwanie Code Purple. [[inwazja-siegfrieda|Vergilius]] prosi, żeby oszczędził człowieka z zegarem zamiast głowy. Reszta ma zapamiętać, ile kosztuje awantura w Gnieździe. Siegfriedowi wystarcza na tę lekcję 46,5 sekundy.
-}}
-
-{{opracowanie
-Etap 3-11 ma jedną scenę i dzieje się już w autobusie. Z krótkofalówki odzywa się zwiad [[lcc|LCC]], ale jego głos kończy meldunek kazaniem („Tutaj poniesiecie brzemię wszelkiego grzechu i zostaniecie oczyszczeni”), a [[sinclair|Sinclair]] rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko i pierwszy raz żąda zawrócenia. [[outis|Outis]] ucisza go ciosem w brzuch, [[vergilius|Vergilius]] przyznaje jej rację, a walkę z drugą falą Inkwizycji — [[posluszny-inkwizytor-n-corp|Posłusznym Inkwizytorem N Corp.]] obok Usłużnego — dokumentuje zestawienie ([[wolanie-z-krotkofalowki|Wołanie z krótkofalówki]]; [[nagel-und-hammer|Nagel und Hammer]]).
-}}
-
-{{opracowanie
-Etapy 3-13 („Święta noc”) i 3-14 („Święta noc 2”) mają jedną scenę — rynek [[calw|Calw]] — i jedną formację. W pierwszej fali stają [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]], a jako wsparcie dochodzą cztery nowe stopnie: [[inkwizytor-oprawca-n-corp|Inkwizytor-oprawca N Corp.]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|Inkwizytor N Corp. biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|Opętany obsesją Inkwizytor N Corp.]] i [[rozradowany-inkwizytor-n-corp|Rozradowany Inkwizytor N Corp.]]. W etapie 3-13 dołącza do nich [[guido-wytrwaly|Guido Wytrwały]] — olbrzym w masce, który w scenie wydaje wyrok ([[swieta-noc|Święta noc]]; [[nagel-und-hammer|Nagel und Hammer]]).
-}}
-
-{{opracowanie
-Etap 3-12 („Inkwizytorzy 3”) nie ma w opowieści żadnej sceny, więc rozgrywa się tylko jako walka, bez fabuły. Trzecia fala jest najszersza z wszystkich: [[usluzny-inkwizytor-n-corp|Usłużni]] i [[posluszny-inkwizytor-n-corp|Posłuszni Inkwizytorzy N Corp.]] otwierają szyk, a razem z nimi wchodzi [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]] — najwyższy stopień piechoty, wyłącznie jako wsparcie. Wszystkich obowiązuje ta sama zasada oddziału — „Szlachetna to ofiara”, czyli siła za poległego towarzysza — więc starcie z Inkwizycją nie kończy się na drugiej fali ([[nagel-und-hammer|Nagel und Hammer]]; [[n-corp|N Corp.]]).
-}}
-
-{{opracowanie
-Etap 3-16 („Odwaga”) nie ma wroga w fabule, tylko rozmowę: [[ishmael|Ishmael]] mówi, jak przejść obok „pozostałych Inkwizytorów”, a [[sinclair|Sinclair]] przeprasza z góry za własne śmierci i pyta [[dante|Dantego]], czy to wytrzyma. Padają dwa zdania, które zostają na dłużej: „Boisz się, Sinclair?” i „Nawet z protezą zamiast głowy pan, Dante, byłby tym samym człowiekiem. I moja rodzina pewnie też.” Do walki staje pierwsza fala z nowym stopniem — [[inkwizytor-sadysta-n-corp|Inkwizytorem-sadystą N Corp.]] jako wsparciem ([[odwaga|Odwaga]]; [[nagel-und-hammer|Nagel und Hammer]]).
-}}
-
-{{opracowanie
-Finał Canto rozgrywa się pod [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzem Trupów]]. [[kromer|Kromer]] zabiera Sinclairowi drugą monetę i wyznaje, że to on był jej kluczem: „to ty byłeś moim kluczem”, bo widziała przyszłość, w której razem wyrzynają heretyków po Gniazdach. Gdy Sinclair poddaje się jej głosowi, [[dante|Dante]] krzyczy „Nie oczami, trzeba patrzeć sercem!”, a z mgły przychodzi [[demian|Demian]] — „sprawiłem, że ta cała Kromer zniknęła” — i wzgórze mięsa topi się, odsłaniając Złotą Gałąź ([[uraz-kromer|Uraza Kromer]]; [[przybycie-demiana|Przybycie Demiana i rozmowa z Dantem]]).
-}}
-
-{{opracowanie
-„O czym ty mówisz? Kim jesteś?” Dante pyta, a [[demian-uczen|Demian]] odpowiada powitaniem. Zanim odejdzie, powierza mu opiekę nad Sinclairem. Gdy [[zlote-galezie|Złota Gałąź]] wyłania się ze wzgórz, Dante czołga się do chłopca. „Może to i była twoja wina, Sinclair”. Nazywa jego błąd drobnym i prosi: „Nie dawaj się temu tak spętać” ([[przybycie-demiana|Przybycie Demiana]]).
-}}
-
-{{opracowanie
-[[szaszlyki-na-pokladzie|W drodze powrotnej]] autobus rozbrzmiewa wiwatami [[don-quixote|Don Quixote]]. [[vergilius|Vergilius]] kupił wszystkim szaszłyki i właśnie pozwolił jej wziąć jeden. To Dante milczy. Miał wygłosić mowę, ale przypomniał sobie własną radę dla Sinclaira.
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]], [[wyglodnialy-zbir|Wygłodniały zbir]], [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojny ochroniarz punktu kontrolnego K Corp.]], [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarz punktu kontrolnego K Corp.]], [[niewzruszony-ochroniarz-punktu-kontrolnego-k-corp|Niewzruszony ochroniarz punktu kontrolnego K Corp.]], [[niezawodny-ochroniarz-punktu-kontrolnego-k-corp|Niezawodny ochroniarz punktu kontrolnego K Corp.]], [[usluzny-inkwizytor-n-corp|Usłużny Inkwizytor N Corp.]], [[posluszny-inkwizytor-n-corp|Posłuszny Inkwizytor N Corp.]], [[oddany-inkwizytor-n-corp|Oddany Inkwizytor N Corp.]], [[inkwizytor-oprawca-n-corp|Inkwizytor-oprawca N Corp.]], [[inkwizytor-n-corp-biegly-w-przesluchaniach|Inkwizytor N Corp. biegły w przesłuchaniach]], [[opetany-obsesja-inkwizytor-n-corp|Opętany obsesją Inkwizytor N Corp.]], [[rozradowany-inkwizytor-n-corp|Rozradowany Inkwizytor N Corp.]], [[guido-wytrwaly|Guido Wytrwały]], [[inkwizytor-sadysta-n-corp|Inkwizytor-sadysta N Corp.]], [[nieustraszony-inkwizytor-n-corp|Nieustraszony Inkwizytor N Corp.]], [[peccatulum-irae|Peccatulum Irae]], [[peccatulum-superbiae|Peccatulum Superbiae]], [[peccatulum-luxuriae|Peccatulum Luxuriae]], [[pracy-naprzod-inkwizytor-n-corp|Prący naprzód Inkwizytor]], [[w-ktorym-jest-wszystko-inkwizytor-n-corp|Inkwizytor, w Którym Jest Wszystko]], [[pelzajacy-inkwizytor-n-corp|Pełzający Inkwizytor]], [[czworonozna-bestia|Czworonożna Bestia]], [[wijaca-sie-bestia|Wijąca się Bestia]], [[wijacy-sie-inkwizytor|Wijący się Inkwizytor]], [[kromer|Kromer]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

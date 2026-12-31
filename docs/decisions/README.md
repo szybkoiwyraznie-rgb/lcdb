@@ -55,3 +55,4 @@ Każda przyjęta decyzja pozostaje trwałą częścią historii projektu: jeśli
 | [0043](0043-scena-etapu-w-rozdziale-zestawienia.md) | Scena etapu zestawienia wybierana jest w rozdziale nazwanym w archiwum | przyjęta (2026-12-28) |
 | [0044](0044-etap-bez-fabuly-w-epizodzie-trwajacym.md) | Etap bez fabuły w epizodzie trwającym działa po przejściu etapu | zastąpiona przez 0045 |
 | [0045](0045-epizod-usuniety-jednostka-rozdzial.md) | Epizod nie jest jednostką fabularną: sceny leżą bezpośrednio w rozdziale | przyjęta (2026-12-30) |
+| [0046](0046-etapy-rozdzialu-na-podstronie.md) | Etapy i walki rozdziału na osobnej podstronie, zestawione z archiwów; scena bez walk | przyjęta (2026-12-31) |

@@ -96,6 +96,11 @@ export function hrefKotwicy(slug, typ, kotwica, podstrona = null) {
   return `${baza}#${kotwica}`;
 }
 
+/** Podstrona etapów rozdziału (ADR 0046): `#/rozdzial/<slug>/etapy`. */
+export function hrefEtapow(slugRozdzialu) {
+  return `${hrefDlaSlug(slugRozdzialu, 'rozdzial')}/etapy`;
+}
+
 /** Podstrona Podróży postaci w jednym rozdziale (ADR 0028): `#/postac/gregor/canto-i-nieprzynalezny`. */
 export function hrefPodrozy(slug, slugRozdzialu) {
   return `${hrefDlaSlug(slug, 'postac')}/${encodeURIComponent(slugRozdzialu)}`;

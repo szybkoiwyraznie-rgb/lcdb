@@ -193,33 +193,8 @@ Wszystko dobrze
 Po [[szaszlyki-na-pokladzie|powrocie z Calw]] Dante będzie patrzył na niepewny śmiech Sinclaira. I znów na koniec usłyszymy życzenie, żeby umieć się uśmiechać.
 }}
 
-
 ## Przeciwnicy
 
 {{opracowanie
-- **Etap 2-2 · Lombard** — scena [[punkt-zbiorki|2-2]]: Zbir-rachmistrz, Bystry zbir, Herszt zbirów
-- **Etap 2-4 · Wszy** — scena [[zemsta-tingtangowcow|2-4]]: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli
-- **Etap 2-5 · Jesteśmy z Limbu…** — scena [[przebrania-za-tingtangowcow|2-5]]: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli, Tingtangowiec z wiejskim akcentem
-- **Etap 2-6 · Wieża z aut** — scena [[wejscie-do-kasyna|2-6]]: Tingtangowiec nielubiący fasoli, Tingtangowiec, który chciał być groźny, Tingtangowiec z wiejskim akcentem
-- **Etap 2-7 · Kanister życzeń** — scena [[koszule-tingtangowcow|2-7]]: Szef gangu Tingtang, Tingtangowiec z wiejskim akcentem, Tingtangowiec nielubiący fasoli, Tingtangowiec, który chciał być groźny
-- **Etap 2-8 · Automaty do gry** — scena [[jackpot-w-kasynie|2-8]]: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna
-- **Etap 2-9 · Performans** — scena [[tak-wyglada-sztuka|2-9a]]: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna, Opanowany ochroniarz kasyna, Szef ochrony kasyna
-- **Etap 2-10 · U.K.** — scena [[ukrece-kark|2-10]]: Wesoły mariachi, Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna
-- **Etap 2-12 · Porywający taniec** — scena [[sublimacja|2-12]]: Wesoły mariachi, Żwawy mariachi
-- **Etap 2-13 · Powitanie** — scena [[serdeczne-powitanie|2-13]]: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna, Rozgrzewający się członek Tieqiu
-- **Etap 2-15 · Ozór** — scena [[diabelski-ozor|2-15]]: Groźny członek Tieqiu, Rozgrzewający się członek Tieqiu
-- **Etap 2-18 · Zwycięzca** — scena [[nie-wnosze-sprzeciwu|2-18]]: Wesoły mariachi, Żwawy mariachi, Aida
-- **Etap 2-19 · Filia J-03** — scena [[wesola-piosenka|2-19c]]: Silniejszy? Serio?, Peccatulum Pigritiae, Jestem mocarny! Naprawdę?, Peccatulum Irae, Chcesz oberwać? Boleśnie?, Niewolnik, Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki, Peccatulum Morositatis, Stuk-puk? Tańcz!, Zamarzający niewolnik z kopalni, Wybudzony sąsiad
-}}
-
-### U.K. 2
-
-{{opracowanie
-Pierwsza fala to czterej [[wesoly-mariachi|Wesoły mariachi]]; w drugiej stają czterej [[zwawy-mariachi|Żwawy mariachi]] — ich zestawienie zaznacza występy „też jako wsparcie” w trzech spotkaniach ([[kasyno-poziom-2|Kasyno — poziom 2]]).
-}}
-
-### Powitanie 2
-
-{{opracowanie
-Pierwsza fala należy do samej [[ekipa-tieqiu|Ekipy Tieqiu]]: dwóch [[grozny-czlonek-tieqiu|Groźnych członków Tieqiu]] i dwóch [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewających się członków Tieqiu]], a w dalszym szeregu jako wsparcie stają jeszcze trzej Groźni i czterej Rozgrzewający się.
+Przeciwnicy tego rozdziału, w kolejności pierwszego pojawienia się: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]], [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowiec, który chciał być groźny]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]], [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]], [[szef-gangu-tingtang|Szef gangu Tingtang]], [[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]], [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]], [[opanowany-ochroniarz-kasyna|Opanowany ochroniarz kasyna]], [[szef-ochrony-kasyna|Szef ochrony kasyna]], [[wesoly-mariachi|Wesoły mariachi]], [[zwawy-mariachi|Żwawy mariachi]], [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewający się członek Tieqiu]], [[grozny-czlonek-tieqiu|Groźny członek Tieqiu]], [[aida|Aida]], [[peccatulum-irae|Peccatulum Irae]], [[niewolnik|Niewolnik]], [[peccatulum-pigritiae|Peccatulum Pigritiae]], [[silniejszy-serio|Silniejszy? Serio?]], [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]], [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]], [[czarujace-rozowe-trzewiki|Czarujące Różowe Trzewiki]], [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], [[peccatulum-morositatis|Peccatulum Morositatis]], [[stuk-puk-tancz|Stuk-puk? Tańcz!]], [[zamarzajacy-niewolnik-z-kopalni|Zamarzający niewolnik z kopalni]], [[wybudzony-sasiad|Wybudzony sąsiad]]. Walki etap po etapie, w kolejności dostaw, opisuje strona etapów rozdziału.
 }}

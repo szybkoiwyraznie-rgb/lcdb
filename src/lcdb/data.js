@@ -9,6 +9,7 @@ import { odsylaczeStrony, sortujSceny, TYPY_STRON, czyGrzesznik } from './regist
 
 const PUSTE = {
   strony: {},
+  etapy: {},
   backlinki: {},
   tagi: {},
   statystyki: {

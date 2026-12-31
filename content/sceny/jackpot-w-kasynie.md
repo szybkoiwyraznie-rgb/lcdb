@@ -146,9 +146,3 @@ Od [[roztrzaskana-ruletka|Saude]] wiemy, że zapas Mocy Życzeń przepadł. To t
 {{opracowanie
 Wpadka przy automacie kończy próbę przejścia przez kasyno bez zwracania uwagi. Ocalał jednak pomysł z cudzą tożsamością. [[rola-szefa|Rodion reprezentuje gang Tingtang]] przy stole, a [[nie-wnosze-sprzeciwu|Sonya uznaje jej wygraną]]. Do windy wciąż nie jest blisko, bo Aida nie uznaje wyniku.
 }}
-
-## Przeciwnicy
-
-{{opracowanie
-W sali automatów do gry na Grzeszników ruszają strażnicy sali: najpierw trzej [[wyprezony-ochroniarz-kasyna|Wyprężeni ochroniarze kasyna]], a w charakterze wsparcia dwaj kolejni Wyprężeni oraz dwaj [[pewny-siebie-ochroniarz-kasyna|Pewni siebie ochroniarze kasyna]].
-}}
