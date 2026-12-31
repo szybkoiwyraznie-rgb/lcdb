@@ -317,7 +317,7 @@ Po porażce Meursaulta zauważa, że kury nie atakują. Po daniu Outis rezygnuje
 Widzi obrazy, których sam nigdy nie przeżył. Bierze je za wspomnienia gospodarza. Tym razem słyszy nawet początek przepisu, którego kucharz nie umie już odtworzyć ([[podkladka-pod-ramen|Podkładka pod ramen]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Chce przepisać do [[lcb-pda|LCB-PDA]] notatki z kartek. Gdyby jeszcze raz zmieniła mu się głowa, wolałby mieć pod ręką objaśnienia nawet najzwyklejszych słów ([[zapiski-dantego|Zapiski Dantego]]).

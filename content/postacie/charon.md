@@ -144,7 +144,7 @@ Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do 
 Kiedy Heathcliff ściska pluszaka, Charon nazywa go pasażerem. Podobają jej się oczy. Vergilius rozstrzyga, że Bongi zostaje ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Z radia wie, że senny kierowca powinien natychmiast przestać prowadzić. Każde słowo tej rady traktuje poważnie. Z zaklęciem przy Tylnych Drzwiach pozwala sobie na więcej swobody ([[czwarte-hamowanie|Czwarte hamowanie]]).

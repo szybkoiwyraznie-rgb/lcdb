@@ -2,7 +2,7 @@
 typ: rozdzial
 slug: minis-i
 tytul: Za Tylnymi Drzwiami
-oznaczenie: Minis I
+oznaczenie: Minis I–III
 rodzaj_rozdzialu: opowiadanie
 numer: 6
 nastepny: canto-iv-niezmienny

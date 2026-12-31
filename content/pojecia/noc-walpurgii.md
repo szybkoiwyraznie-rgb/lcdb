@@ -24,6 +24,10 @@ Dwa zastrzeżenia w tym zapisku są ważniejsze niż sam okres. Pierwsze: powią
 Zapis mówi o niej raz jak o „okresie”, który „nadchodzi od czasu do czasu”, a raz jak o czymś, co ma przebieg — „następna Noc Walpurgii może wyglądać inaczej niż ta”. Pierwsza wersja sugeruje zjawisko kalendarzowe, druga wydarzenie, które ktoś przygotowuje. Kronika zna tylko jedną i nie pokazała ani jej początku, ani końca ([[tozsamosci|Tożsamości]]; [[faust|Faust]]).
 }}
 
+{{opracowanie
+Pierwsza Noc Walpurgii pojawia się w Minis V, po rejsie na Wielkie Jezioro. Faust opisuje ją jako okres, w którym zakres wydobycia Tożsamości i E.G.O. rozszerza się z trzech lat wstecz i w przód do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

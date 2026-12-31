@@ -1,3 +1,7 @@
+## 2026-12-30 — Pierwsza Noc Walpurgii
+
+Po zakończeniu pracy Grzeszników [[faust|Faust]] zatwierdza sen, a łódź dryfuje przy brzegu [[wielkie-jezioro|Wielkiego Jeziora]] ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). Nocą alarm przerywa spokój. Na ekranie [[mephistopheles|Mephistophelesa]] pojawiają się nowe miejsca, a Faust przestrzega [[dante|Dantego]] przed pochopnymi założeniami. Potem [[heathcliff|Heathcliff]] nazywa silnik rzęchem, [[vergilius|Vergilius]] pyta o wyjaśnienia, a Faust zapowiada [[noc-walpurgii|Noc Walpurgii]]: zakres wydobycia Tożsamości i E.G.O. rozszerza się do dziesięciu lat ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+
 ## 2026-12-30 — Ostatni kawałek
 
 Przeróbka [[mephistopheles|Mephistophelesa]] na autobusołódź dobiega końca, ale bez brakującej części nie chce się uruchomić. [[olga|Olga]] wskazuje na skorupę króla śmieciokrabów, [[ishmael|Ishmael]] proponuje odłożenie przeróbki, a [[dante|Dante]] odrzuca to i rusza za nią ([[ostatni-kawalek|Ostatni kawałek]]). Po walce załoga wypływa na [[wielkie-jezioro|Wielkie Jezioro]], a [[poludniowa-sekcja-4-stowarzyszenia-zwei-gregor|Gregor z Sekcji 4 Stowarzyszenia Zwei]] i [[egzekucja|Egzekucja Meursaulta]] trafiają na swoje karty.

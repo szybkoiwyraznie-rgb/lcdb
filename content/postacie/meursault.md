@@ -141,7 +141,7 @@ Jego kurczak wygląda jak na zdjęciu z książki kucharskiej. Po długiej degus
 Prostuje uwagę Charon. Oprócz oczu maskotka ma jeszcze kończyny i tułów ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Wylicza, ile drogi zostało do celu i ile należałoby jeszcze przejechać ze względu na harmonogram. Charon wystarcza do podjęcia decyzji jedna przesłanka. Chce jej się spać ([[czwarte-hamowanie|Czwarte hamowanie]]).
