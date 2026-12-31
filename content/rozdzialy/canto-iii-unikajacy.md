@@ -79,27 +79,19 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-Canto III zaczyna się w drodze do Gniazda K Corp. Na odprawie [[don-quixote|Don Quixote]] żąda uwolnienia ludzi za szybą i zostaje powalona przez ochronę. Walka ciągnie się bez końca, bo każda rana zrasta się po pocisku leczącym K Corp. [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, rozbraja Grzeszników w niecałą minutę.
+Canto III zaczyna się w drodze do Gniazda K Corp. Na odprawie [[don-quixote|Don Quixote]] żąda uwolnienia ludzi za szybą, co wywołuje Code Purple. Ochrona rozbija Grzeszników, a Vergilius wyłącza się i zostaje widzem. Walka ciągnie się bez końca, bo rany zrastają się po pociskach leczących, dopóki [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, nie rozbraja ich w niecałą minutę.
 }}
 
 {{opracowanie
-Po reedukacji Vergilius rozlicza Don Quixote z jej szaleństw i żąda przeprosin oraz planu. Autobus jedzie do Calw, gdzie zamiast przejścia do filii Lobotomy wyprawa zastaje trzecią stronę. Inkwizytorzy Nagel und Hammer zatrzymują autobus i wskazują Dantego. W miasteczku na drzewach wiszą organy.
+Po reedukacji Vergilius rozlicza Don Quixote z jej szaleństw i żąda przeprosin oraz planu. Autobus jedzie do Calw, gdzie zamiast przejścia do filii Lobotomy wyprawa zastaje trzecią stronę. Inkwizytorzy Nagel und Hammer żądają głowy Dantego jako dowodu czystości, a w miasteczku na drzewach wiszą organy.
 }}
 
 {{opracowanie
-W Calw Inkwizycja pali protezy i nazywa to oczyszczeniem. [[effie|Effie]] i [[saude|Saude]] odzywają się przez krótkofalówkę z grupy zwiadowczej LCCB, a nikt nie jest pewien, czy to jeszcze ludzie. [[meursault|Meursault]] przyznaje, że kiedyś był pracownikiem firmy.
+W Calw Inkwizycja pali protezy i nazywa to oczyszczeniem. [[effie|Effie]] i [[saude|Saude]] odzywają się przez krótkofalówkę z grupy zwiadowczej LCCB, a nikt nie jest pewien, czy to jeszcze ludzie. Wyprawa dociera do płonącej posiadłości [[sinclair|Sinclairów]], gdzie Kromer wychodzi z pożaru i zapowiada, że musi zginąć.
 }}
 
 {{opracowanie
-Wyprawa dociera do płonącej posiadłości [[sinclair|Sinclairów]]. Kromer, filantropka Nagel und Hammer, wychodzi z pożaru. W lochach Grzesznicy trafiają do Korozji E.G.O, miejsca, w którym ludzie przestali być ludźmi. Na trzecim piętrze Głębia Jaźni [[sinclair|Sinclaira]] otwiera się jako bezkresne wzgórza trupów, a Kromer stoi na najwyższym z nich.
-}}
-
-{{opracowanie
-Wspomnienia Sinclaira ujawniają protezy siostry i ojca oraz układ z Kromer, która proponuje mu pomoc w uniknięciu zabiegu w zamian za spełnienie jej prośby. Sinclair schodzi z nią do szybu wentylacyjnego. Po Wigilii zastaje dom w ruinie; Kromer stoi nad ciałami jego bliskich, a potem darowuje mu życie.
-}}
-
-{{opracowanie
-[[demian|Demian]] powierza Kierownikowi opiekę nad Sinclairem, a Dante woła, żeby patrzył sercem. Gdy wzgórza się topią, odsłaniają Złotą Gałąź. Saude pyta o Effie, a Hong Lu potwierdza, że żyje. Po walce autobus wraca w atmosferze udawanej radości: Vergilius kupił szaszłyki dla wszystkich, a [[charon|Charon]] nuci kolędę.
+W lochach wyprawa trafia do Korozji E.G.O, gdzie ludzie przestali być ludźmi. Na trzecim piętrze Głębia Jaźni [[sinclair|Sinclaira]] otwiera się jako bezkresne wzgórza trupów, a wspomnienia pokazują protezy rodziny i układ z Kromer. Po Wigilii Sinclair wraca do zrujnowanego domu; Kromer darowuje mu życie. [[demian|Demian]] powierza Kierownikowi opiekę nad Sinclairem, a gdy wzgórza się topią, odsłaniają Złotą Gałąź.
 }}
 
 ## Przebieg

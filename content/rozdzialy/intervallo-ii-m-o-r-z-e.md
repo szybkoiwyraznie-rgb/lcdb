@@ -19,15 +19,19 @@ utworzono: 2026-12-28
 ## Streszczenie
 
 {{opracowanie
-Po dwóch tygodniach jazdy autobus wyjeżdża za tunel nad plażę Wielkiego Jeziora. Vergilius wyjawia cel ostateczny w U Corp. Zamiast plaży Grzesznicy trafiają na zieloną łachę złomu w Zaułkach Dystryktu 21, gdzie żyją śmieciokraby obwieszone gratami. [[mika|Mika]] z Trzonowca ogłasza, że [[mephistopheles|Mephistopheles]] pójdzie do rozbiórki, prócz silnika, i zostanie przerobiony na statek.
+Po dwóch tygodniach jazdy autobus wyjeżdża za tunel nad plażę Wielkiego Jeziora. [[vergilius|Vergilius]] wyjawia cel ostateczny w U Corp., a zamiast plaży Grzesznicy trafiają na zieloną łachę złomu w Zaułkach Dystryktu 21, gdzie żyją śmieciokraby obwieszone gratami. W Stoczni Trzonowiec [[mika|Mika]] ogłasza, że [[mephistopheles|Mephistopheles]] pójdzie do rozbiórki prócz silnika i zostanie przerobiony na statek.
 }}
 
 {{opracowanie
-Zbieranie złomu zamienia się w napięcie. [[ishmael|Ishmael]] żąda, by najpierw szukać Złotych Gałęzi w innych filiach. Dante próbuje zbliżyć go do reszty grą w siatkówkę plażową, ale piłka pęka na niewidzialnym polu plazmowym granicy Gniazda. Po walce na plaży kłótnia Ishmaela i [[heathcliff|Heathcliffa]] kończy się bójką, a Dante ich rozdziela.
+Zbieranie złomu trwa, a Mika każe przynieść pięć razy tyle. [[ishmael|Ishmael]] żąda, by najpierw szukać Złotych Gałęzi w innych filiach. Dante urządza siatkówkę plażową, by zbliżyć go do reszty, ale piłka pęka na niewidzialnym polu plazmowym granicy Gniazda. Po walce na plaży Ishmael i [[heathcliff|Heathcliff]] kłócą się, a Dante ich rozdziela.
 }}
 
 {{opracowanie
-Przeróbka dobiega końca, ale bez brakującej części pojazd nie chce się uruchomić. Ishmael proponuje przepędzić króla śmieciokrabów. Na przystani okazuje się, że pod pokładem jest dziura, którą [[yi-sang|Yi Sang]] znajduje w pośpiechu, a [[charon|Charon]] wiosłuje, by wszyscy wrócili do stoczni. Załoga wypływa ku [[wielkie-jezioro|Wielkiemu Jezioru]].
+Przeróbka dobiega końca, ale bez brakującej części pojazd nie chce się uruchomić. Ishmael proponuje przepędzić króla śmieciokrabów, Dante odrzuca ten pomysł, a Ishmael odchodzi. Po walce Mika uruchamia pojazd.
+}}
+
+{{opracowanie
+Na przystani okazuje się, że pod pokładem jest dziura, którą [[yi-sang|Yi Sang]] znajduje w pośpiechu, a [[charon|Charon]] wiosłuje, by wszyscy wrócili do stoczni. Po naprawie załoga wypływa na prawdziwy rejs ku [[wielkie-jezioro|Wielkiemu Jezioru]].
 }}
 
 ## Przebieg

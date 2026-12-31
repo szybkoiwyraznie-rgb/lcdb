@@ -19,11 +19,19 @@ utworzono: 2026-12-12
 ## Streszczenie
 
 {{opracowanie
-Podczas przeglądu silnika [[faust|Faust]] zagląda Dantemu przez ramię, gdy ten zapisuje zwykłe słowa. [[charon|Charon]] kończy jazdę wcześniej, niż przewidywał rozkład. Przed Tylnymi Drzwiami Grzesznicy czekają, aż Dante pozwoli im skończyć pracę. [[rodion|Rodion]] znika w pokoju, a chwilę później wchodzi przez te same drzwi [[ishmael|Ishmael]].
+Podczas przeglądu silnika [[faust|Faust]] zagląda Dantemu przez ramię i chce wiedzieć, po co zapisuje tyle zwykłych słów. [[charon|Charon]] kończy jazdę wcześniej, niż przewidywał rozkład.
 }}
 
 {{opracowanie
-Tydzień później [[heathcliff|Heathcliff]] zwleka z wejściem do pokoju, za linią zakazu dostrzegając kolejne drzwi. Dante słyszy krzyk ze środkowej odnogi, a Faust ciągnie go w lewo. Po powrocie Faust prosi o cofnięcie zegara i zamiast opowiedzieć o pościgu, pyta Dantego, jak szuka drogi.
+Grzesznicy czekają przed Tylnymi Drzwiami, aż Dante pozwoli im skończyć pracę. [[rodion|Rodion]] znika w pokoju, a przez te same drzwi wchodzi [[ishmael|Ishmael]].
+}}
+
+{{opracowanie
+Tydzień później [[heathcliff|Heathcliff]] zwleka z wejściem do pokoju za linią zakazu. Dante słyszy krzyk ze środkowej odnogi, a Faust ciągnie go w lewo.
+}}
+
+{{opracowanie
+Po powrocie Faust prosi o cofnięcie zegara i zamiast opowiedzieć o pościgu, pyta Dantego, jak szuka drogi.
 }}
 
 ## Przebieg

@@ -54,23 +54,19 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Canto II zaczyna się po nieudanej wyprawie. Grzesznicy wracają z planem odbicia Złotej Gałęzi z podziemi kasyna. [[saude|Saude]] i [[effie|Effie]] z lombardu podają im plan: turniej na najwyższym piętrze, podstęp wobec szefa gangu Tingtang i przebrania tingtangowców. Gang goni drużynę na Ulicy Lombardów, a lombardy zamykają drzwi.
+Canto II zaczyna się po nieudanej wyprawie. Grzesznicy wracają do kasyna w J Corp., by odbić Złotą Gałąź. [[saude|Saude]] i [[effie|Effie]] z lombardu podają im plan: turniej na najwyższym piętrze, podszycie się pod szefa gangu Tingtang i przebrania. Gang goni drużynę na Ulicy Lombardów, a przy wejściu do kasyna Grzesznicy pokonują jego szefa.
 }}
 
 {{opracowanie
-W kasynie plan rozpada się na kolejnych poziomach. Przy wejściu [[gregor|Gregor]] wreszcie mówi wprost, że są z Limbus Company. Na pierwszym poziomie Dante przypadkiem naciska guzik na automacie. Na drugim trafiają na kult zabawy, a na trzecim na Ekipę Tieqiu.
+W kasynie plan rozpada się na kolejnych poziomach. Na pierwszym Dante przypadkiem wygrywa jackpot, na drugim trafia na kult zabawy, a na trzecim na Ekipę Tieqiu. Grzesznicy opadają z sił w walce z ekipą, którą rozbraja opis ran przez [[ishmael|Ishmael]].
 }}
 
 {{opracowanie
-Najwyższe piętro wymaga Mocy Życzeń. [[rodion|Rodion]] przyznaje, że ukradła ją w lombardzie, i prosi Dantego o rolę szefa, by wejść na górę jako pełnomocniczka gangu. W ostatniej grze Rodion blefuje, a Szef Ekipy Tieqiu stawia własne odpadnięcie, ale odsłona nic nie znajduje. [[sonya|Sonya]] ogłasza, że gra skończona, a wygrała Rodion.
+Najwyższe piętro wymaga Mocy Życzeń. [[rodion|Rodion]] przyznaje, że ukradła ją w lombardzie, i zgadza się na rolę pełnomocniczki gangu. W sali prywatnej odbywa się licytacja, w której Szef Ekipy Tieqiu odpada, a [[sonya|Sonya]] z Jurodiwych ogłasza, że gra skończona, a wygrała Rodion.
 }}
 
 {{opracowanie
-Wygrana prowadzi do kopalni dłużników, gdzie zwycięzcy nie mają czym potwierdzić tożsamości, a dłużnicy machają kilofami bez końca. Na poziomie −2 wesołe kontenery wypuszczają istotę, a w lodzie widać coraz więcej. Rodion przyznaje, że zabiła poborczynię. Sonya proponuje świat bez głodu; Rodion odmawia.
-}}
-
-{{opracowanie
-Sonya wskazuje drużynie Złotą Gałąź i zapowiada spotkanie po latach. Rodion składa raport [[vergilius|Vergiliuszowi]]. [[hermann|Hermann]] z N Corp. ocenia pracę Sonyi: wymiotła wrogów, ale spaliła wszystkie pieniądze.
+Wygrana prowadzi do kopalni dłużników, gdzie zwycięzcy nie mają czym potwierdzić tożsamości, a dłużnicy machają kilofami bez końca. Na poziomie −2 wesołe kontenery wypuszczają istotę, a w lodzie widać twarze sąsiadów Rodion. Rodion przyznaje, że zabiła poborczynię, a Sonya proponuje świat bez głodu. Sonya zapowiada spotkanie po latach, a [[hermann|Hermann]] z N Corp. ocenia, że wymiotła wrogów, ale spaliła wszystkie pieniądze.
 }}
 
 ## Pieśń końcowa

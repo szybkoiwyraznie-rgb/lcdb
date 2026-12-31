@@ -20,27 +20,19 @@ utworzono: 2026-12-12
 ## Streszczenie
 
 {{opracowanie
-Canto IV zaczyna się w dymie. Dante odzyskuje przytomność, a Faust zapowiada klienta. Na szybę autobusu spada ciało mężczyzny. Dante rozpoznaje Anomalię z Lochów Lustra, a drony K Corp. stawiają mur między załogą a nią. Po walce z Bykiem Vergilius przyznaje, jak mało wiedzą o Anomaliach.
+Canto IV zaczyna się w dymie. Dante odzyskuje przytomność, a Faust zapowiada klienta, bo Vergilius interesuje się kolejną Gałęzią na terenie tego samego Skrzydła. Na szybę autobusu spada ciało, a Dante rozpoznaje Anomalię z Lochów Lustra. Drony K Corp. stawiają mur między załogą a nią, a po walce Vergilius przyznaje, jak mało wiedzą o Anomaliach.
 }}
 
 {{opracowanie
-Klientem jest [[dongrang|Dongrang]], dyrektor K Corp., który chce odzyskać pracownię w dawnej filii L Corp. [[samjo|Samjo]] przedstawia warunki wymiany. [[shrenne|Shrenne]] kwestionuje przywileje zespołu Dongranga. Po wybuchach na piętrze badaczy ochrona z punktu kontrolnego i Grzesznicy stają po jednej stronie przeciw napastnikom. Ampułka rozpadu trafia w pobliże Kierownika, a Ishmael go osłania.
+Klientem jest [[dongrang|Dongrang]], który chce odzyskać pracownię i wrócić do filii. [[samjo|Samjo]] przedstawia warunki wymiany: za odzyskanie pracowni Limbus Company ma dostać prawo własności do Złotej Gałęzi. [[shrenne|Shrenne]] kwestionuje przywileje zespołu Dongranga, a na piętrze badaczy wybuchają ataki. Grzesznicy i ochrona z punktu kontrolnego stają po jednej stronie przeciw maszynom Sojuszu Wyzwolenia Techniki, a [[ishmael|Ishmael]] osłania Kierownika przed ampułką rozpadu.
 }}
 
 {{opracowanie
-Shrenne sprowadza Fikserów i napastnicy się wycofują. W filii Dongrang mówi o energii z ludzkiej podświadomości i o końcu ery człowieka. Z unieruchomionej maszyny odzywa się głos, a [[sinclair|Sinclair]] rozpoznaje go w korytarzu.
+Shrenne sprowadza Fikserów i napastnicy się wycofują. W filii Dongrang mówi o energii z ludzkiej podświadomości i końcu ery człowieka, a z unieruchomionej maszyny odzywa się głos Sojuszu. Pomocnik Niko zdradza zakaz Shrenne, a Dongrang sprawdza na nim działanie ampułki. W sali projekcyjnej [[dongbaek|Dongbaek]] ujawnia Zasłonę i źródło ampułek, a Samjo skacze do kadzi łez.
 }}
 
 {{opracowanie
-Pomocnik Niko zdradza zakaz Shrenne, a Dongrang sprawdza na nim działanie ampułki. Dongbaek przynosi Gałąź i ostatnią odbitkę fotografii, o którą Dongrang prosi z powrotem. W sali projekcyjnej Dongbaek ujawnia Zasłonę i źródło ampułek. Samjo skacze do kadzi łez i nie wynurza się.
-}}
-
-{{opracowanie
-Złota Gałąź przebudowuje laboratorium i podnosi zmarłych pracowników. Grzesznicy wchodzą w Głębię Jaźni [[yi-sang|Yi Sanga]], gdzie odgrywają jego dawną sztukę o Kole Dziewięciu. Koło więdnie i płonie, bo Dongrang sprzedał je Agencji Techniki. W białym kwadracie Yi Sanga odwiedza [[gubo|Gubo]] oraz [[hermann|Hermann]], która chce zniszczenia światów lustra.
-}}
-
-{{opracowanie
-Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci. Yi Sang żegna nowych przyjaciół. Przy firmowej kolacji w Gnieździe K Corp. [[demian|Demian]] zagaduje Dantego o Lustrze i gwieździe.
+Złota Gałąź przebudowuje laboratorium i podnosi zmarłych pracowników K Corp. Grzesznicy wchodzą w Głębię Jaźni [[yi-sang|Yi Sanga]], gdzie odgrywają jego dawną sztukę o Kole Dziewięciu, które więdnie i płonie, bo Dongrang sprzedał je Agencji Techniki. Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci, a Dante pamięta mimo wymazania. Przy firmowej kolacji w Gnieździe [[demian|Demian]] zagaduje Dantego o Lustrze i gwieździe.
 }}
 
 ## Przeciwnicy

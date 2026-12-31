@@ -20,11 +20,15 @@ utworzono: 2026-12-12
 ## Streszczenie
 
 {{opracowanie
-Intervallo I dzieje się w smażalni Bodhisattwa Chicken. [[samjo|Samjo]] pokazuje wizytówkę, a właściciel oskarża konkurenta z przeciwka. [[faust|Faust]] przyjmuje zlecenie, bo rozpoznaje Zniekształcenie. Surowa kura pożycza sobie ciało [[heathcliff|Heathcliffa]]. Rodion zamienia spór o gotowanie w wybór drużyn.
+Intervallo I dzieje się w smażalni Bodhisattwa Chicken. [[samjo|Samjo]] pokazuje wizytówkę, a właściciel oskarża konkurenta z przeciwka. [[faust|Faust]] przyjmuje zlecenie, bo rozpoznaje Zniekształcenie. Surowa kura pożycza sobie ciało [[heathcliff|Heathcliffa]], a Grzesznicy dzielą się na drużyny w kuchni.
 }}
 
 {{opracowanie
-Dante słyszy w głowie oceny obu dań, a Faust podejrzewa związek ze Złotymi Gałęziami. Gdy [[meursault|Meursault]] zaczyna rymowaną ocenę, Hong Lu szuka sposobu, by go powstrzymać. Na ostatnim talerzu Dante widzi obraz matki gospodarza, a potem sąsiad zaczyna recytować składniki zaginionego przepisu.
+Gotowanie zamienia się w konkurs ocen. Dante słyszy w głowie oceny obu dań, a Faust podejrzewa związek ze Złotymi Gałęziami. Gdy [[meursault|Meursault]] zaczyna rymować oceny, Hong Lu szuka sposobu, by go powstrzymać. Na ostatnim talerzu Outis układa wskazówki zegara.
+}}
+
+{{opracowanie
+Dante widzi, jak właściciel zdobył cudzy przepis, a sąsiad zaczyna recytować składniki, póki jeszcze je pamięta. Właściciel przypomina sobie, dla kogo smażył kurczaki.
 }}
 
 {{opracowanie

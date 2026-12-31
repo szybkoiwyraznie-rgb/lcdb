@@ -39,19 +39,19 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-W ciemnym lesie Pantera pyta osaczonego człowieka o gwiazdę. Gdy ten nie chce zdradzić, gdzie jej szukać, a po chwili sam nie pamięta, czego szukał, z autobusu wysiada [[faust|Faust]] i nazywa go [[dante|Dantem]].
+W ciemnym lesie Pantera pyta osaczonego człowieka o gwiazdę. Gdy ten nie chce zdradzić, gdzie jej szukać, a po chwili sam nie pamięta, czego szuka, z autobusu wysiada [[faust|Faust]] i nazywa go [[dante|Dantem]]. Oznajmia, że kontrakt został dopełniony.
 }}
 
 {{opracowanie
-Przybysze z autobusu przegrywają walkę, a Dante, bez wspomnień i planu, czeka na śmierć. Ratuje go [[vergilius|Vergilius]], nieznajomy o czerwonych oczach, który okalecza przeciwników.
+Przybysze z autobusu padają w walce, a Dante, bez wspomnień i planu, czeka na śmierć. Ratuje go [[vergilius|Vergilius]], nieznajomy o czerwonych oczach, który okalecza napastników i obiecuje „czas, który da się cofnąć”. Cenę tej mocy płaci Dante bólem.
 }}
 
 {{opracowanie
-Dante budzi się w autobusie [[mephistopheles|Mephistopheles]]. Vergilius przedstawia się, a kierowczyni okazuje się [[charon|Charon]]. Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante waha się, dopóki Faust nie obiecuje, że po wypełnieniu zadań będzie mógł wyryć Aspekt.
+Dante budzi się w autobusie [[mephistopheles|Mephistopheles]], a kierowczynią jest [[charon|Charon]]. Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante się waha, dopóki Faust nie obiecuje mu, że po wypełnieniu zadań będzie mógł „wyryć Aspekt”.
 }}
 
 {{opracowanie
-Po kolejnej walce [[ishmael|Ishmael]] zarzuca firmie, że okłamała Grzeszników przy podpisywaniu kontraktu. Faust tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów Tożsamości wraz z ich wspomnieniami, ale nie tracą przy tym siebie. Vergilius tłumaczy oburzonemu Dantemu, że trzeba nauczyć się chodzić, zanim się pobiegnie, i wyznacza granice: Dante ma kierować Grzesznikami.
+[[ishmael|Ishmael]] zarzuca firmie, że okłamała Grzeszników przy podpisywaniu kontraktu, ale Faust tłumaczy, że Tożsamości zapożyczone z lustrzanych światów nie odbierają Grzesznikom ich samych. Vergilius wyznacza granice: Dante ma kierować Grzesznikami, a najpierw musi nauczyć się chodzić, zanim zacznie biec. Autobus rusza, zanim Dante usłyszy, dokąd jadą.
 }}
 
 ## Nawiązania literackie i kulturowe

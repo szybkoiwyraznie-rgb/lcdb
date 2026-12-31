@@ -46,23 +46,19 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-Canto I zaczyna się w autobusie [[mephistopheles|Mephistopheles]], który jedzie do Dystryktu 4. Kłótnia Heathcliffa z Ishmael kończy się rzezią, a Vergilius każe Dantemu cofnąć zegar. Vergilius ogłasza zasady jazdy, a autobus żywi się pokonanymi. Jego paliwem jest [[enkefalina|Enkefalina]] pozyskiwana z upadłej [[lobotomy-corporation|Lobotomy Corporation]].
+Canto I zaczyna się w autobusie [[mephistopheles|Mephistopheles]], który jedzie do Dystryktu 4. Kłótnia [[heathcliff|Heathcliffa]] z [[ishmael|Ishmael]] kończy się rzezią, a Dante cofa czas dla ofiar. Vergilius ogłasza zasady jazdy i każe oszczędzać napastników, bo autobus napędza [[enkefalina|Enkefalina]], pozyskiwana z żywych ciał i mózgów. Jej źródłem była upadła [[lobotomy-corporation|Lobotomy Corporation]].
 }}
 
 {{opracowanie
-Do drużyny dołącza [[yuri|Yuri]], była pracownica L Corp., która prowadzi Grzeszników do dawnych filii Lobotomy Corporation, pełnych [[anomalie|Anomalii]]. W najgłębszej części jednej z nich leżą [[zlote-galezie|Złote Gałęzie]]. Po drodze Grzesznicy spotykają weteranów dawnego G Corp., którzy poznają w [[gregor|Gregorze]] zdrajcę.
+Do drużyny dołącza [[yuri|Yuri]], była Fikserka z L Corp., która prowadzi Grzeszników do dawnych filii Lobotomy Corporation pełnych [[anomalie|Anomalii]]. W najgłębszej części jednej z nich leżą [[zlote-galezie|Złote Gałęzie]], dzięki którym Dante ma wyryć Aspekt. Po drodze Grzesznicy spotykają weteranów dawnego G Corp., którzy poznają w [[gregor|Gregorze]] zdrajcę.
 }}
 
 {{opracowanie
-W filii L Corp. w Dystrykcie 4 Fikser [[hopkins|Hopkins]] zrzuca maskę, zostawia wszystkich na śmierć w trującym gazie i sam zakłada maskę przeciwgazową. Anomalia zabija [[aya|Ayę]]. Faust każe Dantemu odszukać w ciemności gwiazdę prawdy, dzięki której zegar działa także w lochu.
+W filii L Corp. na Dystrykcie 4 Grzesznicy tracą [[aya|Ayę]], zabitą przez Anomalię, a Fikser [[hopkins|Hopkins]] zostawia resztę na śmierć w trującym gazie, sam zakładając maskę. Na trzecim piętrze Gregor, jakby zahipnotyzowany, zostaje przeniesiony na pole [[wojna-gniazd|Wojny Dymnej]]. Tomah zdradza, że Gregora operowała [[hermann|Hermann]], a Anomalia pochłania Yuri jednym kęsem.
 }}
 
 {{opracowanie
-Na trzecim piętrze Gregor, jakby zahipnotyzowany, rusza ku otwartym drzwiom izolatki, a złoty blask przenosi Grzeszników na pole [[wojna-gniazd|Wojny Dymnej]]. [[tomah|Tomah]], dawny podwładny z G Corp., mówi, że Gregora operowała osobiście [[hermann|Hermann]]. Anomalia pochłania Yuri jednym kęsem. Hermann wyłania się z cienia: to jej grupa poluje na Złote Gałęzie.
-}}
-
-{{opracowanie
-Wyprawę zamyka spotkanie z Vergiliuszem w Mephistophelesie. Wypomina Grzesznikom, że dali sobie odebrać Złotą Gałąź sprzed nosa. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie.
+Wyprawę zamyka spotkanie z Vergiliuszem w Mephistophelesie. Wypomina on Grzesznikom, że dali sobie odebrać Złotą Gałąź sprzed nosa, a Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie.
 }}
 
 ## Nawiązania literackie i kulturowe
