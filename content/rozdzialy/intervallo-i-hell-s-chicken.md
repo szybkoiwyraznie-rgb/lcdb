@@ -20,15 +20,15 @@ utworzono: 2026-12-12
 ## Streszczenie
 
 {{opracowanie
-Po powrocie z [[calw|Calw]] Grzesznicy trafiają do śródmieścia Gniazda K Corp. Przed jedną smażalnią stoi kolejka, przed drugą ludzie rzucają się do ucieczki. Między nimi krąży [[samjo|Samjo]], który potrafi wywołać bójkę jednym kamieniem i zakończyć spór o zapłatę kawałkiem kurczaka. [[ishmael|Ishmael]] przypomina o Złotych Gałęziach, ale [[faust|Faust]] przyjmuje zlecenie w sprawie człowieka, któremu posłuszna jest cała armia surowych kur. Tak zaczyna się spotkanie ze [[znieksztalcenie|Zniekształceniem]].
+Intervallo I dzieje się w smażalni Bodhisattwa Chicken. [[samjo|Samjo]] pokazuje wizytówkę, a właściciel oskarża konkurenta z przeciwka. [[faust|Faust]] przyjmuje zlecenie, bo rozpoznaje Zniekształcenie. Surowa kura pożycza sobie ciało [[heathcliff|Heathcliffa]]. Rodion zamienia spór o gotowanie w wybór drużyn.
 }}
 
 {{opracowanie
-W [[bar-u-eunbong|Barze u Eunbong]] [[heathcliff|Heathcliff]] odzyskuje twarz, lecz kura na jego twarzy zostawia wspomnienie o [[zaginiony-przepis|zaginionym przepisie]]. Dante układa plan: zamiast walczyć z właścicielem, odtworzy jego tajny przepis. [[gregor|Gregor]] i [[ryoshu|Ryōshū]] nie chcą oddać sobie [[kuchnia-przetrwania|kuchni]], więc do gotowania ruszają po kolei wszyscy: [[sinclair|Sinclair]], [[don-quixote|Don Quixote]], [[meursault|Meursault]] i [[outis|Outis]]. Każde danie trafia do gospodarza, który raz wybiera pogrzeb, a raz odtwarza dawny przepis ([[pogrzeb-w-ustach|Dante rozumie właściciela]]).
+Dante słyszy w głowie oceny obu dań, a Faust podejrzewa związek ze Złotymi Gałęziami. Gdy [[meursault|Meursault]] zaczyna rymowaną ocenę, Hong Lu szuka sposobu, by go powstrzymać. Na ostatnim talerzu Dante widzi obraz matki gospodarza, a potem sąsiad zaczyna recytować składniki zaginionego przepisu.
 }}
 
 {{opracowanie
-Przy ostatnim daniu gospodarz przypomina sobie [[mama-wlasciciela-baru-u-eunbong|matkę]], a [[dwie-wskazowki|Zniekształcenie słabnie]] i przed właścicielem pojawiają się drzwi. W lochu [[za-chrupiacym-zapachem|Za chrupiącym zapachem]] czekają automat i bal. Konkurent [[podkladka-pod-ramen|wykradł przepis]] i wrzucił go do [[spalarka-pojec|spalarki pojęć]]. Dopiero wspomnienie [[kupony-na-pizze|kuponów na pizzę]] przywraca gospodarzowi dawną postać i pozwala mu wydać przepis. Załoga odchodzi z [[maskotka-bongi|Bongim]] zamiast karnetu, w autobusie zostaje [[pasazer-z-pluszu|nowy pasażer]], a [[raport-samjo|Samjo]] uznaje, że Grzesznicy są gotowi na rozmowę z dyrektorem.
+Samjo poleca Grzeszników dyrektorowi [[dongrang|Dongrangowi]]. Zamiast karnetu załoga dostaje maskotkę, którą Charon uznaje za pasażera autobusu.
 }}
 
 ## Przeciwnicy

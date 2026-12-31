@@ -54,27 +54,23 @@ utworzono: 2026-12-02
 }}
 
 {{opracowanie
-Po stracie pierwszej [[zlote-galezie|Złotej Gałęzi]] Vergilius daje Dantemu kolejną szansę. Operację przeprowadzi w podziemiach [[gniazdo-rozpusty|kasyna]] w [[dystrykt-10|Dystrykcie 10]], a [[rodion|Rodion]] przejmuje rolę przewodniczki. W lombardzie czekają [[saude|Saude]] i [[effie|Effie]] z LCCB. Po awanturze o haracz zmieniają plan: przebrania i zapas [[moc-zyczen|Mocy Życzeń]] zdobywają pod [[wieza-samochodow|wieżą z aut]], a przy wejściu do kasyna Dante [[jackpot-w-kasynie|wygrywa na automacie]] i zwraca uwagę ochrony.
+Canto II zaczyna się po nieudanej wyprawie. Grzesznicy wracają z planem odbicia Złotej Gałęzi z podziemi kasyna. [[saude|Saude]] i [[effie|Effie]] z lombardu podają im plan: turniej na najwyższym piętrze, podstęp wobec szefa gangu Tingtang i przebrania tingtangowców. Gang goni drużynę na Ulicy Lombardów, a lombardy zamykają drzwi.
 }}
 
 {{opracowanie
-Na pierwszym poziomie kasyna [[tak-wyglada-sztuka|Ryōshū strąca żyrandol]], a ochroniarz [[roztrzaskana-ruletka|rozbija ruletkę]] z zapasem szczęścia; wszystko przez [[heathcliff|Heathcliffa]]. Poziom drugi kontrolują [[los-mariachis|Los Mariachis]]: przepuszczają drużynę dopiero po [[sublimacja|tańcu Sinclaira]] i wymuszają „sublimację” smutku marakasami. Poziom trzeci należy do [[ekipa-tieqiu|Ekipy Tieqiu]], która grozi okaleczeniem; [[diabelski-ozor|ozór Ryōshū]] robi na niej wrażenie.
+W kasynie plan rozpada się na kolejnych poziomach. Przy wejściu [[gregor|Gregor]] wreszcie mówi wprost, że są z Limbus Company. Na pierwszym poziomie Dante przypadkiem naciska guzik na automacie. Na drugim trafiają na kult zabawy, a na trzecim na Ekipę Tieqiu.
 }}
 
 {{opracowanie
-Przy stole na najwyższym piętrze [[rola-szefa|Rodion reprezentuje gang Tingtang]]. Gra przeciw [[aida|Aidzie]], szefowi Ekipy Tieqiu i [[sonya|Sonyi]]. Szef Tieqiu oskarża Rodion o [[kawalek-papieru|naklejkę życzeń]] na nadgarstku; odsłona nic nie znajduje i Rodion odpada z zakładu. Szef Tieqiu ginie w prasie ze złomowiska, a Sonya kończy grę: „Wygrałaś, Rodion. Nie wnoszę sprzeciwu.” ([[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]]). Aida nie chce oddać Gałęzi za jedną partię, więc drużyna wpada do sali przez [[va-banque|ryżowy papier]] drzwi.
+Najwyższe piętro wymaga Mocy Życzeń. [[rodion|Rodion]] przyznaje, że ukradła ją w lombardzie, i prosi Dantego o rolę szefa, by wejść na górę jako pełnomocniczka gangu. W ostatniej grze Rodion blefuje, a Szef Ekipy Tieqiu stawia własne odpadnięcie, ale odsłona nic nie znajduje. [[sonya|Sonya]] ogłasza, że gra skończona, a wygrała Rodion.
 }}
 
 {{opracowanie
-W kopalni pod kasynem Rodion przyznaje, że wygrała bez Mocy Życzeń, podpuszczając szefa gangu Tingtang. Gregor podburza [[dluznik-zakladnik|dłużnika-zakładnika]], ale dłużnicy wciąż machają kilofami ([[przypadek-i-tyle|Przypadek i tyle]]). Na poziomie -2 podziemna fabryka produkuje wzmocnionych ludzi; [[faust|Faust]] czyta z tego, że zabrano się do kopania tuneli na dobre ([[wesola-piosenka|Wesoła piosenka]]). Na sali ruletki Rodion wygrywa z krupierami, a w lustrze pojawia się [[mlodszy-brat-srodkowego-palca-meursault|Młodszy Brat Środkowego Palca]] Meursault. Fabryka zatrzymuje się na procedurze awaryjnej i wzmocnieni ludzie przestają wstawać z martwych ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
+Wygrana prowadzi do kopalni dłużników, gdzie zwycięzcy nie mają czym potwierdzić tożsamości, a dłużnicy machają kilofami bez końca. Na poziomie −2 wesołe kontenery wypuszczają istotę, a w lodzie widać coraz więcej. Rodion przyznaje, że zabiła poborczynię. Sonya proponuje świat bez głodu; Rodion odmawia.
 }}
 
 {{opracowanie
-Na poziomie -3 kopalni [[coraz-zimniej|robi się coraz zimniej]]: [[faust|Faust]] czyta z częstszych anomalii znak bliskości Gałęzi. Lodowy zamek kryje sąsiadów Rodion: poborczynię z [[dystrykt-25|Dystryktu 25]] i rodzeństwo z [[srodkowy-palec|Środkowego Palca]]. Sonya przypomina Rodion jej wyznanie i zauważa, że u kilku przyjaciół widać [[znak|Znak]], którego Rodion nie ma. Rodion odmawia ogrzania się, a Sonya zostaje, by odciągnąć pościg ([[wnetrze-lodowego-zamku|Wnętrze lodowego zamku]]).
-}}
-
-{{opracowanie
-Na pokładzie [[mephistopheles|Mephistophelesa]] [[charon|Charon]] domaga się „świeżego mięska”. W Zaułkach [[hermann|Hermann]] przyjmuje meldunek Sonyi i interesuje ją bardziej to, kto na końcu będzie miał cały pęk Gałęzi, niż strata jednej ([[gdzies-w-zauolkach|Gdzieś w Zaułkach]]). W Lustrze widać inne drogi: [[sredni-mlot-n-corp-don-quixote|Don Quixote]] wymierza sprawiedliwość w N Corp., [[fikser-biura-trzonowiec-yi-sang|Yi Sang]] pracuje w Biurze Trzonowiec, a [[poludniowa-sekcja-6-stowarzyszenia-seven-ryoshu|Ryōshū]] trafia do Stowarzyszenia Seven.
+Sonya wskazuje drużynie Złotą Gałąź i zapowiada spotkanie po latach. Rodion składa raport [[vergilius|Vergiliuszowi]]. [[hermann|Hermann]] z N Corp. ocenia pracę Sonyi: wymiotła wrogów, ale spaliła wszystkie pieniądze.
 }}
 
 ## Pieśń końcowa
@@ -112,36 +108,6 @@ Wszystko dobrze
 ## Przebieg
 
 #### Pieśń końcowa
-
-{{dostawa
-:::zapis
-Stare dni ganiających za cieniami  
-Pozostają tylko próżne wspomnienia  
-Jakby ogień przemknął po mnie  
-W dłoniach został mi tylko pył popiołu  
-Biegłem bez wytchnienia  
-Te minione czasy, które cisnęły mi gardło  
-Czy i tęsknić będę za nimi?  
-Bardzo, bardzo odległe od tej chwili  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby naprawdę dało się uśmiechać  
-Z tym, co mi teraz czasu zostało  
-Muszę ruszać krokiem naprzód  
-Płonąc, aż we mnie nic nie zostanie  
-Muszę wyglądać niczym świeca  
-Bez chwili na oddech  
-Rzucono mnie w burzliwe dni  
-Mam nadzieję, że pójdę własną drogą  
-Bardzo, bardzo odległe od tej chwili  
-Kiedy spojrzę wstecz na te wspomnienia  
-Oby udało mi się uśmiechać  
-Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
-By dosięgnąć gwiazd jak ptak na nocnym niebie  
-Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
-Wszystko dobrze, bo mogę żyć dalej  
-Wszystko dobrze
-:::
-}}
 
 {{opracowanie
 „W dłoniach został mi tylko pył popiołu”. Po wyprawie do lodowego zamku te słowa łatwo przypisać [[sonya|Sonyi]]. [[gdzies-w-zauolkach|Hermann]] wypomina mu przecież, że spalił pieniądze. Tyle że popiół był już w pieśni po [[canto-i-nieprzynalezny|pierwszej filii]].

@@ -20,83 +20,27 @@ utworzono: 2026-12-12
 ## Streszczenie
 
 {{opracowanie
-Canto IV rozgrywa się w Gnieździe K Corp., gdzie na ulicach wybucha panika, a przy [[dziesiec-metrow|dronach]] i Anomaliach nie sposób podejść bliżej. Grzesznicy przyjmują układ z [[dongrang|Dongrangiem]]: pomoc w odzyskaniu pracowni w dawnej filii L Corp. ma przynieść [[umowa-z-k-corp|Złotą Gałąź]]. Im głębiej w laboratorium, tym mniej z tej umowy zostaje, a sprawa zamienia się w walkę o ludzi, których mieli ocalić.
+Canto IV zaczyna się w dymie. Dante odzyskuje przytomność, a Faust zapowiada klienta. Na szybę autobusu spada ciało mężczyzny. Dante rozpoznaje Anomalię z Lochów Lustra, a drony K Corp. stawiają mur między załogą a nią. Po walce z Bykiem Vergilius przyznaje, jak mało wiedzą o Anomaliach.
 }}
 
 {{opracowanie
-Dante postanawia [[znany-bol|pomóc ludziom na ulicy]]. Faust wyróżnia Yi Sanga spośród Grzeszników, lecz ten nie chce słuchać o [[talent-i-geniusz|talencie]]. Do Anomalii wciąż nie sposób podejść. [[dziesiec-metrow|Drony]] każą wszystkim się cofnąć.
+Klientem jest [[dongrang|Dongrang]], dyrektor K Corp., który chce odzyskać pracownię w dawnej filii L Corp. [[samjo|Samjo]] przedstawia warunki wymiany. [[shrenne|Shrenne]] kwestionuje przywileje zespołu Dongranga. Po wybuchach na piętrze badaczy ochrona z punktu kontrolnego i Grzesznicy stają po jednej stronie przeciw napastnikom. Ampułka rozpadu trafia w pobliże Kierownika, a Ishmael go osłania.
 }}
 
 {{opracowanie
-Kiedy udaje się usunąć drony, [[dante|Dante]] rozpoznaje Anomalię z [[lochy-lustra|Lochów Lustra]]. Teraz widzi z bliska, jak sączy się z niej [[niebieskawa-ciecz|niebieskawa ciecz]]. Heathcliff pada na ziemię. Outis nie próbuje już odwieść Kierownika od walki.
+Shrenne sprowadza Fikserów i napastnicy się wycofują. W filii Dongrang mówi o energii z ludzkiej podświadomości i o końcu ery człowieka. Z unieruchomionej maszyny odzywa się głos, a [[sinclair|Sinclair]] rozpoznaje go w korytarzu.
 }}
 
 {{opracowanie
-Walka z [[spizowy-byk-lzawiacy|Bykiem]] dobiega końca. Na pokładzie autobusu [[niewygodne-pytania|Vergilius przyznaje]], że firmie brakuje wiedzy o Anomaliach. Dopiero zawód Don Quixote naprowadza go na pytanie, dlaczego wśród tylu gapiów [[strona-czterdziesta-druga|zabrakło Siegfrieda]].
+Pomocnik Niko zdradza zakaz Shrenne, a Dongrang sprawdza na nim działanie ampułki. Dongbaek przynosi Gałąź i ostatnią odbitkę fotografii, o którą Dongrang prosi z powrotem. W sali projekcyjnej Dongbaek ujawnia Zasłonę i źródło ampułek. Samjo skacze do kadzi łez i nie wynurza się.
 }}
 
 {{opracowanie
-[[dongrang|Dongrang]] chce odzyskać pracownię w dawnej filii L Corp. W zamian za pomoc Grzesznicy mają dostać [[umowa-z-k-corp|Złotą Gałąź]]. Zanim opuszczą laboratorium K Corp., [[organizacja-terrorystyczna|napastnicy sami docierają na piętro badaczy]]. Wśród sprzymierzeńców Grzesznicy rozpoznają ochroniarzy z punktu kontrolnego. To jednak właśnie [[ampulki-rozpadu|dron mający leczyć rannych]] omal nie zabija Dantego. Za próbę odwrotu Kierownika płaci Ishmael.
+Złota Gałąź przebudowuje laboratorium i podnosi zmarłych pracowników. Grzesznicy wchodzą w Głębię Jaźni [[yi-sang|Yi Sanga]], gdzie odgrywają jego dawną sztukę o Kole Dziewięciu. Koło więdnie i płonie, bo Dongrang sprzedał je Agencji Techniki. W białym kwadracie Yi Sanga odwiedza [[gubo|Gubo]] oraz [[hermann|Hermann]], która chce zniszczenia światów lustra.
 }}
 
 {{opracowanie
-[[odzyskanie|Shrenne sprowadza posiłki]]. Napastnicy wycofują się. Do filii idą także badacze i Fikserzy z Warsztatu Różany Klucz. [[gwar-w-drodze|Gwar rozmów]] nie milknie nawet u celu. [[wiek-czlowieka|Dongrang zapowiada kres ery człowieka]], a po walce z robotami zachwyca się pomysłowością przeciwników. [[glos-ze-zlomu|Heathcliff w ostatniej chwili odpycha Gregora od maszyny]].
-}}
-
-{{opracowanie
-[[glos-z-nagrania|Samjo wspomina wyróżnioną badaczkę K Corp.]] W korytarzu Sinclair rozpoznaje głos, którym przemawiały maszyny. [[najlepszy-pracownik|Ran odmawia poddania się]]. [[skad-bierze-sie-czas|Po wybuchu]] Dongrang widzi wygodę w przywracaniu ciał. Dante zastanawia się, skąd bierze się czas.
-}}
-
-{{opracowanie
-[[zdrajca|Outis i Meursault]] przypominają sobie, jak zachowali się Fikserzy przed wybuchem. Dongrang daje ich szefowi sposobność oczyszczenia się z podejrzeń. Niko odpowiada groźbą.
-}}
-
-{{opracowanie
-[[zakazana-ampulka|Shrenne zabroniła Fikserom używać ampułek]]. Dongrang sprawdza działanie jednej z nich na człowieku, który zdradził zakaz. Gregor i Rodion pamiętają podobny widok.
-}}
-
-{{opracowanie
-[[wypchana-chwila|Dongbaek]] wbija Gałąź w pierś dawnego przyjaciela. Najszczęśliwsze wspomnienie Yi Sanga prowadzi do [[wieczor-romantechniki|Lustra]], najgorsze do spotkania z Dantem. [[spelniona-umowa|Umowa została spełniona]], lecz Gałęzi już nie ma. W laboratorium czekają na nich ludzie, których mieli ocalić.
-}}
-
-{{opracowanie
-[[sprytny-zloczynca|Badacze Sojuszu]] pozostają w korytarzu. Ich swoboda w posługiwaniu się E.G.O podsuwa Grzesznikom pierwszy ślad Gałęzi od zniknięcia Dongbaek.
-}}
-
-{{opracowanie
-[[pilne-wezwanie|Pracownik laboratorium]] wciąż szuka Shrenne. Chce ją ostrzec. Grzesznicy wiedzą, że jest już za późno, ale dzięki niemu mają szansę poznać zamiary Sojuszu.
-}}
-
-{{opracowanie
-[[chwalebna-przeszlosc|Shrenne chce wrócić do świata bez techniki]]. Najjaśniejszy dzień jej własnej przeszłości przypada jednak na początek pracy w K Corp.
-}}
-
-{{opracowanie
-[[pierwsza-klasa|Na wyższe piętro idą pracownicy ekscyzji]]. Na samym szczycie mieści się sala projekcyjna, do której zdaniem Dongranga zmierza Dongbaek.
-}}
-
-{{opracowanie
-[[wiek-bez-techniki|Marile przywołuje swoich bezbronnych towarzyszy]], kiedy Dongrang mówi o bezbronnych badaczach. Heathcliff rozumie jego gniew, Ishmael odrzuca metody.
-}}
-
-{{opracowanie
-[[propozycja-pracy|Ryōshū pyta o zerwaną przyjaźń]]. Na pustym biurku widziała imię Yi Sanga. Kiedy pytania schodzą na powody przyjęcia pracy w Limbus Company, Faust ucina rozmowę.
-}}
-
-{{opracowanie
-W [[sala-projekcyjna|sali projekcyjnej]] Dongbaek ujawnia Zasłonę i źródło ampułek: kadź pełną łez, do której Samjo skacze i nie wynurza się. W [[pak|Pąku]] odtwarzana jest pasza audiowizualna z Gniazda, a Dongrang rozlicza Dongbaek z dawnego Koła; Dongbaek rozkwita Kamelią, a Dongrang przebija ją Złotą Gałęzią.
-}}
-
-{{opracowanie
-Złota Gałąź przebudowuje laboratorium i podnosi zmarłych pracowników ([[nic-4-49|Nic]]; [[wiez|Więź]]), a drużyna wchodzi do [[glebia-jazni|Głębi Jaźni Yi Sanga]], by odegrać jego dawną sztukę o Kole Dziewięciu ([[kolo-dziewieciu-we-wspomnieniach|Koło Dziewięciu we wspomnieniach]]). W inscenizacji Koło więdnie i płonie: Dongrang przyznaje, że sprzedał je Agencji Techniki, a Gubo zabiera Yi Sanga spod rąk poborców ([[wienace-kolo-dziewieciu|Więdnące Koło]]).
-}}
-
-{{opracowanie
-W [[kwadratowy-pokoj|kwadratowym pokoju]] Hermann chce od Yi Sanga zniszczenia światów lustra i szyby; po odstawieniu suplementów Yi Sang widzi, że pokój nigdy nie był zamknięty, i wychodzi poza biały kwadrat ([[korytarz-gdzies-w-n-corp|korytarz N Corp.]]). W [[docieranie|Docieraniu]] jego Lustro dostaje prawdziwe imię — sprawia, że serce dociera do serca — a skrzydła odbite w zwierciadle wyrastają z niego samego.
-}}
-
-{{opracowanie
-Po śmierci Dongranga Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. i wymazuje Grzesznikom pamięć o nim; tylko Dante pamięta mimo wymazania i milczy ([[wymazanie-pamieci|Wymazanie pamięci]]). Yi Sang żegna nowych przyjaciół słowem na koniec, a przy firmowej kolacji w Gnieździe Demian zagaduje Dantego o Lustrze, gwieździe i obietnicy narysowania baranka ([[gdzies-w-gniezdzie-k-corp|Gdzieś w Gnieździe K Corp.]]).
+Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci. Yi Sang żegna nowych przyjaciół. Przy firmowej kolacji w Gnieździe K Corp. [[demian|Demian]] zagaduje Dantego o Lustrze i gwieździe.
 }}
 
 ## Przeciwnicy

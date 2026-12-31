@@ -39,13 +39,19 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-W roku 984-01 w [[ciemny-las|ciemnym lesie]] Dystryktu 4 [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] ścigają człowieka z [[zegarowa-glowa|zegarem zamiast głowy]]. Między drzewa wjeżdża [[mephistopheles|Mephistopheles]]. [[faust|Faust]] ogłasza, że [[kontrakt-w-ciemnym-lesie|kontrakt został dopełniony]], i nazywa ocalałego [[dante|Dantem]]. Od wskazówek jego zegara zależy teraz bicie serc ludzi, którzy przybyli mu na pomoc.
-
-Pierwszą walkę przegrywają. [[vergilius|Nieznajomy o czerwonych oczach]] odpędza napastników, mówi o [[czas-ktory-da-sie-cofnac|czasie, który da się cofnąć]] i ostrzega Dantego przed bólem. Dante budzi się w autobusie, poznaje [[dwunastu-grzesznikow|dwanaścioro Grzeszników]] i Vergiliusa, który obiecuje im skarb u kresu Piekła.
+W ciemnym lesie Pantera pyta osaczonego człowieka o gwiazdę. Gdy ten nie chce zdradzić, gdzie jej szukać, a po chwili sam nie pamięta, czego szukał, z autobusu wysiada [[faust|Faust]] i nazywa go [[dante|Dantem]].
 }}
 
 {{opracowanie
-Grzesznicy wysiadają przeciw zbirom, a Vergilius każe Dantemu ćwiczyć dowodzenie: „Lepszych warunków do ćwiczenia dowodzenia nie będzie”. [[ishmael|Ishmael]] zarzuca firmie kłamstwo i wypowiada posłuszeństwo. [[faust|Faust]] odpowiada, że z umowy nie da się wycofać, bo [[mephistopheles|autobus]] to coś więcej niż środek transportu. Z [[lustro|Lustra]] wyłaniają się możliwości, a Faust wyjaśnia, że Grzesznicy zapożyczają [[tozsamosci|Tożsamości]] z lustrzanych światów, ale nie są „statkiem Tezeusza”. O tym, kiedy je przywdziać, ma decydować Dante. O drodze decyduje jednak [[kierownik-i-przewodnik|przewodnik]] i autobus rusza w stronę Piekła.
+Przybysze z autobusu przegrywają walkę, a Dante, bez wspomnień i planu, czeka na śmierć. Ratuje go [[vergilius|Vergilius]], nieznajomy o czerwonych oczach, który okalecza przeciwników.
+}}
+
+{{opracowanie
+Dante budzi się w autobusie [[mephistopheles|Mephistopheles]]. Vergilius przedstawia się, a kierowczyni okazuje się [[charon|Charon]]. Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante waha się, dopóki Faust nie obiecuje, że po wypełnieniu zadań będzie mógł wyryć Aspekt.
+}}
+
+{{opracowanie
+Po kolejnej walce [[ishmael|Ishmael]] zarzuca firmie, że okłamała Grzeszników przy podpisywaniu kontraktu. Faust tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów Tożsamości wraz z ich wspomnieniami, ale nie tracą przy tym siebie. Vergilius tłumaczy oburzonemu Dantemu, że trzeba nauczyć się chodzić, zanim się pobiegnie, i wyznacza granice: Dante ma kierować Grzesznikami.
 }}
 
 ## Nawiązania literackie i kulturowe

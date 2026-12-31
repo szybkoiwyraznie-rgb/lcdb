@@ -46,35 +46,23 @@ utworzono: 2026-11-28
 }}
 
 {{opracowanie
-W autobusie [[mephistopheles|Mephistopheles]] pierwsza kłótnia kończy się trzema trupami. [[vergilius|Vergilius]] każe Dantemu [[cofanie-zegara|cofnąć zegar]], a [[faust|Faust]] uczy go, jak to zrobić: Dante wyciąga z krzyku dłonie Grzeszników i płaci za to bólem ([[czys-gotow-dzielic-bol|Czyś gotów dzielić ból?]]). Po ożywieniu [[heathcliff|Heathcliff]] zabija [[sinclair|Sinclaira]], a Vergilius ogłasza [[zasada-pierwsza|pierwszą zasadę]] autobusu.
+Canto I zaczyna się w autobusie [[mephistopheles|Mephistopheles]], który jedzie do Dystryktu 4. Kłótnia Heathcliffa z Ishmael kończy się rzezią, a Vergilius każe Dantemu cofnąć zegar. Vergilius ogłasza zasady jazdy, a autobus żywi się pokonanymi. Jego paliwem jest [[enkefalina|Enkefalina]] pozyskiwana z upadłej [[lobotomy-corporation|Lobotomy Corporation]].
 }}
 
 {{opracowanie
-Zbiry z [[zaulki|Zaułków]] atakują autobus. Vergilius każe je oszczędzać: „tylko tyle, żeby nie pomarli” ([[zasada-druga|Zasada druga]]). Mefi pochłania pokonanych, a [[ryoshu|Ryōshū]] patrzy z zadowoleniem. Faust wyjaśnia, że autobus jedzie na [[enkefalina|Enkefalinie]] z upadłej [[lobotomy-corporation|Lobotomy Corporation]] i że im więcej życia w pokonanych, tym lepsze paliwo ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
+Do drużyny dołącza [[yuri|Yuri]], była pracownica L Corp., która prowadzi Grzeszników do dawnych filii Lobotomy Corporation, pełnych [[anomalie|Anomalii]]. W najgłębszej części jednej z nich leżą [[zlote-galezie|Złote Gałęzie]]. Po drodze Grzesznicy spotykają weteranów dawnego G Corp., którzy poznają w [[gregor|Gregorze]] zdrajcę.
 }}
 
 {{opracowanie
-Gościem jest [[yuri|Yuri]], była pracownica L Corp. Vergilius kieruje autobus do dawnych [[filie-l-corp|filii]] pełnych [[anomalie|Anomalii]], gdzie leżą [[zlote-galezie|Złote Gałęzie]] ([[pierwszy-loch|Pierwszy loch]]). [[charon|Charon]] myli kierunki, więc Yuri i [[sinclair|Sinclair]] uczą ją czytać mapę ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]; [[lepiej-nie-wiedziec|Lepiej nie wiedzieć]]). [[gregor|Gregor]] wspomina, że Gniazda posyłały na wojnę każdego, kto umiał trzymać nóż.
+W filii L Corp. w Dystrykcie 4 Fikser [[hopkins|Hopkins]] zrzuca maskę, zostawia wszystkich na śmierć w trującym gazie i sam zakłada maskę przeciwgazową. Anomalia zabija [[aya|Ayę]]. Faust każe Dantemu odszukać w ciemności gwiazdę prawdy, dzięki której zegar działa także w lochu.
 }}
 
 {{opracowanie
-Na pytania [[dante|Dantego]] o autobus [[faust|Faust]] odpowiada zagadkowo ([[faust-wie-wszystko|Faust wie wszystko]]). W zaułkach Grzesznicy napotykają żołnierzy z owadzimi głowami; Gregor rozpoznaje w nich dawnych kolegów z [[g-corp|G Corp.]] ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed dawną filią L Corp. czekają Fikserzy [[aya|Aya]] i [[hopkins|Hopkins]]; Vergilius zostaje w autobusie ([[wycieczka-krajoznawcza|Wycieczka krajoznawcza]]).
+Na trzecim piętrze Gregor, jakby zahipnotyzowany, rusza ku otwartym drzwiom izolatki, a złoty blask przenosi Grzeszników na pole [[wojna-gniazd|Wojny Dymnej]]. [[tomah|Tomah]], dawny podwładny z G Corp., mówi, że Gregora operowała osobiście [[hermann|Hermann]]. Anomalia pochłania Yuri jednym kęsem. Hermann wyłania się z cienia: to jej grupa poluje na Złote Gałęzie.
 }}
 
 {{opracowanie
-Przed wejściem Vergilius ostrzega Dantego przed [[fikserzy|Fikserami]] 8. stopnia: to „popychadła z samego dołu” ([[slowko-na-stronie|Słówko na stronie]]). Na każdym etapie któryś z Grzeszników przybiera Tożsamość Grzesznika LCB, np. [[ryoshu|Ryōshū]] czy [[heathcliff|Heathcliff]]. Przed filią walczą weterani G Corp.: najpierw trzy grupy [[rozbici-zolnierze|Rozbitych Żołnierzy]], potem sami weterani bez ulicznych zbirów.
-}}
-
-{{opracowanie
-W [[filie-l-corp|Filii D-02]] Grzesznicy schodzą na trzy piętra. Weterani G Corp. nazywają Gregora zdrajcą, a Yuri przyznaje, że w L Corp. było podobnie ([[porzucone-robactwo|Porzucone robactwo]]). Hopkins zrzuca maskę, wytyka Yuri „pióro upadłego Skrzydła” ([[pioro-upadlego-skrzydla|Pióro upadłego Skrzydła]]) i wstaje jako [[podwladni-szkarlatnego-spojrzenia|Podwładny Szkarłatnego Spojrzenia]]. Macka Anomalii zabija Ayę; Faust tłumaczy, że Anomalie osłabia [[tlumienie-qliphoth|Tłumienie Qliphoth]], a „Anomalie nie umierają” ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
-}}
-
-{{opracowanie
-Dyrektor dawnego G Corp. umiera, ostrzegając, że dla nich wojna trwa dalej ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). Yuri podejrzewa trujący gaz z ciał pracowników L Corp.; Hopkins o truciźnie wiedział. Yuri pyta: „To grzech, że przeżyłam?”, a Gregor odpowiada, że trzeba dalej żyć ([[trzeba-dalej-zyc|Trzeba dalej żyć]]). W [[glebia-jazni|Głębi Jaźni]] Gregor spotyka dawnego podwładnego, [[tomah|Tomaha]], który przemienia się w stwora ([[moje-wspomnienia|Moje wspomnienia]]; [[kroje-jablka|Kroję jabłka]]).
-}}
-
-{{opracowanie
-Na końcu [[zloty-jablko|Złote Jabłko]] połyka Yuri jednym kęsem. Gdy Gregor przestaje uciekać, dłoń z nieba chwyta wszystkich ([[ratujcie-mnie|Ratujcie mnie]]). Gałąź wypada z odciętej głowy; zabiera ją [[hermann|Hermann]] z [[gubo|Gubo]] i [[jia-huan|Jia Huanem]] ([[prezent-dla-syna|Prezent dla syna]]). Gregor wiesza na szybie autobusu maskę Yuri jako pamiątkę po dwóch osobach ([[pamiatka-po-dwoch-osobach|Pamiątka po dwóch osobach]]).
+Wyprawę zamyka spotkanie z Vergiliuszem w Mephistophelesie. Wypomina Grzesznikom, że dali sobie odebrać Złotą Gałąź sprzed nosa. Dante oskarża go, że wiedział o drugiej grupie polującej na gałęzie.
 }}
 
 ## Nawiązania literackie i kulturowe

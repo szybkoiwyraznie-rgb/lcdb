@@ -19,11 +19,15 @@ utworzono: 2026-12-28
 ## Streszczenie
 
 {{opracowanie
-Dwa tygodnie po sprawie w K Corp. [[mephistopheles|Mephistopheles]] wiezie Grzeszników przez Gniazdo pełne korków, aż za długim tunelem droga pustoszeje. [[vergilius|Vergilius]] ujawnia cel ostateczny: filię dawnego [[lobotomy-corporation|L Corp.]] w [[u-corp|U Corp]]. [[ishmael|Ishmael]] na tę nazwę milknie posępnie i prosi o chwilę ciszy.
+Po dwóch tygodniach jazdy autobus wyjeżdża za tunel nad plażę Wielkiego Jeziora. Vergilius wyjawia cel ostateczny w U Corp. Zamiast plaży Grzesznicy trafiają na zieloną łachę złomu w Zaułkach Dystryktu 21, gdzie żyją śmieciokraby obwieszone gratami. [[mika|Mika]] z Trzonowca ogłasza, że [[mephistopheles|Mephistopheles]] pójdzie do rozbiórki, prócz silnika, i zostanie przerobiony na statek.
 }}
 
 {{opracowanie
-Za tunelem rozciąga się piaszczysta plaża [[wielkie-jezioro|Wielkiego Jeziora]], lecz zamiast odpoczynku [[vergilius|Vergilius]] kieruje autobus do zielonej łachy złomu w Zaułkach [[dystrykt-21|Dystryktu 21]], gdzie radio się poruszyło, a zza sterty wstaje potwór ([[zielona-lacha|Łacha złomu]]). W [[stocznia-trzonowiec|Stoczni Trzonowiec]] [[olga|Olga]], [[mika|Mika]] i [[rain|Rain]] przerabiają autobus, a [[dante|Dante]] urządza siatkówkę plażową, która kończy się pęknięciem piłki na [[pole-plazmowe|polu plazmowym]] granicy Gniazda i nową walką ze skorupiakami ([[siatkowka-plazowa|Siatkówka… plażowa?]]).
+Zbieranie złomu zamienia się w napięcie. [[ishmael|Ishmael]] żąda, by najpierw szukać Złotych Gałęzi w innych filiach. Dante próbuje zbliżyć go do reszty grą w siatkówkę plażową, ale piłka pęka na niewidzialnym polu plazmowym granicy Gniazda. Po walce na plaży kłótnia Ishmaela i [[heathcliff|Heathcliffa]] kończy się bójką, a Dante ich rozdziela.
+}}
+
+{{opracowanie
+Przeróbka dobiega końca, ale bez brakującej części pojazd nie chce się uruchomić. Ishmael proponuje przepędzić króla śmieciokrabów. Na przystani okazuje się, że pod pokładem jest dziura, którą [[yi-sang|Yi Sang]] znajduje w pośpiechu, a [[charon|Charon]] wiosłuje, by wszyscy wrócili do stoczni. Załoga wypływa ku [[wielkie-jezioro|Wielkiemu Jezioru]].
 }}
 
 ## Przebieg

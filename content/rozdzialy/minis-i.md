@@ -19,7 +19,11 @@ utworzono: 2026-12-12
 ## Streszczenie
 
 {{opracowanie
-Kiedy [[faust|Faust]] robi przegląd silnika, [[dante|Dante]] zaczyna przepisywać zapiski z kartek do [[lcb-pda|elektronicznego notatnika]]. Wkrótce przyjdzie mu opisać drogę, którą przebył tylko raz. Zaczyna się przy drzwiach do sypialni, a kończy nad niewidoczną przepaścią.
+Podczas przeglądu silnika [[faust|Faust]] zagląda Dantemu przez ramię, gdy ten zapisuje zwykłe słowa. [[charon|Charon]] kończy jazdę wcześniej, niż przewidywał rozkład. Przed Tylnymi Drzwiami Grzesznicy czekają, aż Dante pozwoli im skończyć pracę. [[rodion|Rodion]] znika w pokoju, a chwilę później wchodzi przez te same drzwi [[ishmael|Ishmael]].
+}}
+
+{{opracowanie
+Tydzień później [[heathcliff|Heathcliff]] zwleka z wejściem do pokoju, za linią zakazu dostrzegając kolejne drzwi. Dante słyszy krzyk ze środkowej odnogi, a Faust ciągnie go w lewo. Po powrocie Faust prosi o cofnięcie zegara i zamiast opowiedzieć o pościgu, pyta Dantego, jak szuka drogi.
 }}
 
 ## Przebieg

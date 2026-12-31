@@ -79,45 +79,27 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-W drodze do [[k-corp|K Corp.]] [[charon|Charon]] nuci melodię, która wydaje się Dantemu znajoma. Mówi, że śpiewa z dobrego humoru. [[nucenie|Vergilius]] pamięta tę piosenkę inaczej. Zdawało mu się, że Charon nuciła ją wtedy, kiedy było jej smutno.
+Canto III zaczyna się w drodze do Gniazda K Corp. Na odprawie [[don-quixote|Don Quixote]] żąda uwolnienia ludzi za szybą i zostaje powalona przez ochronę. Walka ciągnie się bez końca, bo każda rana zrasta się po pocisku leczącym K Corp. [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, rozbraja Grzeszników w niecałą minutę.
 }}
 
 {{opracowanie
-Grzesznicy wracają z pierwszą [[zlote-galezie|Złotą Gałęzią]]. Na wzmiankę o K Corp. [[sinclair|Sinclair]] blednie. Dante zauważa, że za każdym razem ktoś z nich reaguje nerwowo, gdy słyszy, dokąd jadą. [[faust|Faust]] przyznaje, że wybór miejsc wiąże się z losami Grzeszników. Najpierw jednak zauważa, że Kierownik już mówi o nich „my”.
-
-W [[limbus-company|notatkach]] Dante potrafi już nazwać zadanie swojego działu. [[lcb|LCB]] zbiera Gałęzie. Po co to całej firmie, nikt mu nie powiedział.
+Po reedukacji Vergilius rozlicza Don Quixote z jej szaleństw i żąda przeprosin oraz planu. Autobus jedzie do Calw, gdzie zamiast przejścia do filii Lobotomy wyprawa zastaje trzecią stronę. Inkwizytorzy Nagel und Hammer zatrzymują autobus i wskazują Dantego. W miasteczku na drzewach wiszą organy.
 }}
 
 {{opracowanie
-[[gregor|Gregor]] chciałby usłyszeć, że jednak jadą do Zaułków Dystryktu 11. Vergilius potwierdza, że celem jest Gniazdo. Do [[kontrola|punktu kontrolnego]] mogą podejść bez wiz, bo firma ma zwolnienie. Tym razem przewodnik wysiada razem z nimi.
+W Calw Inkwizycja pali protezy i nazywa to oczyszczeniem. [[effie|Effie]] i [[saude|Saude]] odzywają się przez krótkofalówkę z grupy zwiadowczej LCCB, a nikt nie jest pewien, czy to jeszcze ludzie. [[meursault|Meursault]] przyznaje, że kiedyś był pracownikiem firmy.
 }}
 
 {{opracowanie
-[[code-purple|W hali odpraw]] Grzesznicy mijają urzędnika jeden po drugim. [[don-quixote|Don Quixote]] widzi, jak za szybą rozdzielają rodzinę. Żąda uwolnienia ludzi i słyszy to samo pytanie, które usłyszeli jej towarzysze. Kiedy zapowiada, że sama się tym zajmie, rozlega się alarm. Stalowe drzwi zamykają się przed wszystkimi.
+Wyprawa dociera do płonącej posiadłości [[sinclair|Sinclairów]]. Kromer, filantropka Nagel und Hammer, wychodzi z pożaru. W lochach Grzesznicy trafiają do Korozji E.G.O, miejsca, w którym ludzie przestali być ludźmi. Na trzecim piętrze Głębia Jaźni [[sinclair|Sinclaira]] otwiera się jako bezkresne wzgórza trupów, a Kromer stoi na najwyższym z nich.
 }}
 
 {{opracowanie
-[[tabu|Po ogłoszeniu alarmu]] Don Quixote rozpada się na kawałki. Faust wyjaśnia, że naruszenie Tabu Skrzydła pozwala zabić sprawcę bez ostrzeżenia. Vergilius zapowiada, że nie weźmie udziału w walce.
+Wspomnienia Sinclaira ujawniają protezy siostry i ojca oraz układ z Kromer, która proponuje mu pomoc w uniknięciu zabiegu w zamian za spełnienie jej prośby. Sinclair schodzi z nią do szybu wentylacyjnego. Po Wigilii zastaje dom w ruinie; Kromer stoi nad ciałami jego bliskich, a potem darowuje mu życie.
 }}
 
 {{opracowanie
-[[pociski-hp|Pociski HP]] przywracają zdrowie ochroniarzom. Wystarczy jedna dawka, żeby zniweczyć wysiłek Grzeszników. Dopóki ochrona ma zaopatrzenie z Gniazda, Faust nie widzi sposobu na wygraną.
-}}
-
-{{opracowanie
-Do hali wpada [[inwazja-siegfrieda|Siegfried]]. Na prośbę Vergiliusa oszczędza Dantego. Z resztą rozprawia się w niespełna minutę. Po cofnięciu zegara Don Quixote prosi swojego idola o [[autograf|autograf]]. Za punktem kontrolnym [[znana-twarz-na-drodze|Effie i Saude]] mają dla drużyny wiadomość. Ludzie N Corp. przeszli kontrolę przed nimi.
-}}
-
-{{opracowanie
-W [[rachunek-za-awanture|autobusie]] Vergilius przypomina Don Quixote o [[umowa-z-tamtego-dnia|umowie]], którą z nim zawarła. Ostrzeżenie kieruje do wszystkich. „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”.
-}}
-
-{{opracowanie
-Na dźwięk nazwy [[wjazd-do-calw|Calw]] Sinclair znów zaczyna drżeć. Gdzieś w miasteczku ma być przejście do filii L Corp. Zanim Grzesznicy dostaną raport zwiadu, w tylną szybę autobusu wbija się gwóźdź. Na [[droga-do-calw|drodze]] czekają Inkwizytorzy.
-}}
-
-{{opracowanie
-W [[calw|Calw]] Sinclair wraca do domu i do wspomnienia Wigilii. Kiedy [[uraz-kromer|Kromer]] próbuje odegrać tamtą noc na nowo, rozstrzygnięcie przynosi [[przybycie-demiana|przybycie Demiana]]. Grzesznicy wracają ze Złotą Gałęzią, lecz Dante nazywa wyprawę klęską. W [[szaszlyki-na-pokladzie|autobusie]] zamiast mowy Kierownika słychać śmiech i nucenie Charon.
+[[demian|Demian]] powierza Kierownikowi opiekę nad Sinclairem, a Dante woła, żeby patrzył sercem. Gdy wzgórza się topią, odsłaniają Złotą Gałąź. Saude pyta o Effie, a Hong Lu potwierdza, że żyje. Po walce autobus wraca w atmosferze udawanej radości: Vergilius kupił szaszłyki dla wszystkich, a [[charon|Charon]] nuci kolędę.
 }}
 
 ## Przebieg
