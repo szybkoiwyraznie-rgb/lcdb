@@ -14,7 +14,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Dron filmujący K Corp. występuje w trzech odmianach. W pierwszej grupie cztery z pięciu maszyn to drony filmujące. Jedna z nich potrafi też ograniczać ruchy. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
+W pierwszej grupie cztery z pięciu maszyn to [[dron-filmujacy-k-corp|Dron filmujący K Corp.]]. Jedna z nich potrafi też ograniczać ruchy. Mechaniczny umysł nie poddaje się wahaniom nastroju. Określenie „Uwaga: kruche” ostrzega przed podatnością na Rozerwanie.
 }}
 
 ## Ciosy
@@ -32,7 +32,7 @@ Trzecia odmiana uderza, przebija i unika ciosów tak samo jak druga. „Rozpocz�
 ### Canto IV
 
 {{opracowanie
-Trzem jednakowym maszynom towarzyszy czwarta z większym wyborem ciosów i [[dron-aresztujacy-k-corp|dron aresztujący]]. Sinclair widzi, że kamery śledzą umierających ([[dziesiec-metrow|Dziesięć metrów]]).
+Trzem jednakowym maszynom towarzyszy czwarta z większym wyborem ciosów i [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]]. Sinclair widzi, że kamery śledzą umierających ([[dziesiec-metrow|Dziesięć metrów]]).
 }}
 
 {{opracowanie
