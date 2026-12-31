@@ -2,7 +2,7 @@
 typ: scena
 slug: zemsta-tingtangowcow
 tytul: Zemsta Tingtangowców
-epizod: wszy
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-4"
 kolejnosc: 43
 streszczenie: "Ludzie z gangu Tingtang gonią drużynę na Ulicy Lombardów, by pomścić najmłodszego braciszka z guzem na czole, a okoliczne lombardy zamykają drzwi. Outis zwraca się do Effiego i Saude tyradą o „bezużytecznych wszach” oraz odpadach, które nie ulegną utylizacji, Ishmael kwituje, że i tak ma ich za śmieci, po czym Outis melduje nadejście nieprzyjaciela."

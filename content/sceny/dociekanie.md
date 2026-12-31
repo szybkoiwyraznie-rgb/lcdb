@@ -2,7 +2,7 @@
 typ: scena
 slug: dociekanie
 tytul: Dociekanie
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 172
 streszczenie: "Po walce Yi Sang opowiada o Dociekaniu — małym lusterku, przez które spotkał Sang Yi. Wcześniej sztuka wraca do kryzysu czynszowego Koła Dziewięciu."

@@ -2,7 +2,7 @@
 typ: scena
 slug: coraz-gwarniejsze-kolo-dziewieciu
 tytul: Coraz gwarniejsze Koło Dziewięciu
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 174
 streszczenie: "Koło przestało być dziewięciorgiem, a gwar rośnie dwakroć szybciej niż ruch. Young-ji dostaje drugie zaproszenie od Skrzydła, a Yi Sang słyszy nikły dźwięk pęknięcia i puszcza go mimo uszu."

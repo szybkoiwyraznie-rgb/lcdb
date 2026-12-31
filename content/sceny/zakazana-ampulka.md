@@ -2,7 +2,7 @@
 typ: scena
 slug: zakazana-ampulka
 tytul: Zakazana ampułka
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-22"
 kolejnosc: 149
 streszczenie: "Pomocnik Niko zdradza, czego zabroniła im Shrenne. Dongrang sprawdza na nim działanie ampułki."

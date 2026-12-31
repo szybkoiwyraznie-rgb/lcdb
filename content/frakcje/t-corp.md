@@ -4,7 +4,7 @@ slug: t-corp
 tytul: T Corp.
 rodzaj: korporacja
 skrot: T Corp.
-epizody: [klient-i-galaz]
+rozdzialy: [canto-iv-niezmienny]
 postacie: [yi-sang, ishmael]
 pojecia: [skrzydla, technologia]
 tagi: [miasto]

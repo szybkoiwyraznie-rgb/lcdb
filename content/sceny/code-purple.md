@@ -2,7 +2,7 @@
 typ: scena
 slug: code-purple
 tytul: Code Purple
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-3"
 kolejnosc: 69
 streszczenie: "Grzesznicy mają podać przy okienku cel przyjazdu. Don Quixote widzi za szybą dziecko wołające za ojcem i żąda uwolnienia ludzi. Kiedy zapowiada, że sama się tym zajmie, urzędnik ogłasza Code Purple."

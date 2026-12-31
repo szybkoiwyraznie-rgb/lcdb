@@ -2,7 +2,7 @@
 typ: scena
 slug: gdzies-w-gniezdzie-k-corp
 tytul: Gdzieś w Gnieździe K Corp.
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 184
 streszczenie: "Przy firmowej kolacji w Gnieździe K Corp. Demian zagaduje Dantego o Lustrze zbudowanym dla zabawy, gwieździe zawieszonej wysoko i obietnicy narysowania baranka"

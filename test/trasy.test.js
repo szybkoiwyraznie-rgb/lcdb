@@ -48,7 +48,7 @@ test('każda pozycja MENU oraz każdy kafel strony głównej prowadzi do żywego
   assert.equal(new Set(kafle).size, kafle.length, 'żaden kafel się nie dubluje');
   assert.ok(kafle.includes('#/przeciwnicy') && kafle.includes('#/anomalie'), 'kafle Przeciwników i Anomalii na stronie głównej (ADR 0026)');
   assert.ok(kafle.includes('#/tozsamosci'), 'kafel Tożsamości na stronie głównej prowadzi do listy Tożsamości');
-  assert.ok(kafle.includes('#/epizody') && kafle.includes('#/sceny'), 'kafle Epizodów i Scen — działów, których belka wcześniej nie miała');
+  assert.ok(kafle.includes('#/sceny'), 'kafel Scen — dział, którego belka wcześniej nie miała');
   for (const href of kafle) {
     const dop = parsujHash(href);
     assert.notEqual(dop.nazwa, '404');
@@ -78,8 +78,8 @@ test('rozwijane menu belki nie ma martwej szczeliny i nie blokuje się kursorem 
 
 test('strona główna nie ma górnej belki, a podstrony mają tylko belkę (ADR 0040)', () => {
   zaladuj();
-  // Cała nawigacja: MENU (18 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
-  assert.equal(MENU.length, 18, 'menu ma pełny zestaw: 18 działów');
+  // Cała nawigacja: MENU (17 pozycji), każda prowadzi do żywego widoku z nagłówkiem h1.
+  assert.equal(MENU.length, 17, 'menu ma pełny zestaw: 17 działów');
   const hrefs = MENU.map((m) => m.href);
   assert.equal(new Set(hrefs).size, hrefs.length, 'żadna pozycja menu się nie dubluje');
 
@@ -224,7 +224,7 @@ test('lista Tożsamości filtruje się wg przypisania (Standard, sezony)', () =>
   const standard = slugi('przypisanie=Standard');
   const standardOczekiwane = tozsamosci.filter((t) => t.przypisanie === 'Standard');
   assert.equal(standard.length, standardOczekiwane.length, 'filtr Standard pokazuje wszystkie Tożsamości podstawy');
-  assert.equal(standard.length, 42, 'czterdzieści dwie Tożsamości z podstawy');
+  assert.equal(standard.length, 43, 'czterdzieści trzy Tożsamości z podstawy');
   assert.ok(standard.includes('agent-porzadkowy-2-poziomu-w-corp-meursault'));
   assert.ok(standard.includes('zabojca-rodu-ostrza-yi-sang'));
   assert.ok(standard.includes('wakashu-klanu-kurokumo-ryoshu'));
@@ -368,11 +368,11 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.doesNotMatch(anomalieHtml, /#\/anomalia\/(?:kromer|kromer-boss)/, 'Kromer nie jest duplikowana na liście przemienionych bytów');
   assert.match(strony.kromer?.tekst ?? '', /jej ciało zmienia postać, lecz ona sama pozostaje tą samą osobą/, 'opis Kromer prowadzi przez przemianę bez rozdzielania tożsamości');
   assert.deepEqual(strony.kromer?.starcia.map((st) => st.etap), ['3-22'], 'etap walki trafia do tej samej karty postaci');
-  assert.deepEqual(strony.kromer?.epizody, ['gniazdo-k-corp'], 'epizod walki pozostaje powiązany z kartą Kromer');
+  assert.deepEqual(strony.kromer?.rozdzialy, ['canto-iii-unikajacy'], 'rozdział walki pozostaje powiązany z kartą Kromer');
   const kromerHtml = wyrenderujWidok(parsujHash('#/postac/kromer'));
-  assert.match(kromerHtml, /Etapy walki — 1[\s\S]*3-22[\s\S]*#\/epizod\/gniazdo-k-corp/, 'Podróż Kromer pokazuje starcie na jej karcie');
-  const epizodKromerHtml = wyrenderujWidok(parsujHash('#/epizod/gniazdo-k-corp'));
-  assert.match(epizodKromerHtml, /#\/postac\/kromer/, 'epizod prowadzi do jedynej karty Kromer');
+  assert.match(kromerHtml, /Etapy walki — 1[\s\S]*3-22[\s\S]*#\/rozdzial\/canto-iii-unikajacy/, 'Podróż Kromer pokazuje starcie na jej karcie');
+  const rozdzialKromerHtml = wyrenderujWidok(parsujHash('#/rozdzial/canto-iii-unikajacy'));
+  assert.match(rozdzialKromerHtml, /#\/postac\/kromer/, 'rozdział prowadzi do jedynej karty Kromer');
   assert.equal(strony['wlasciciel-baru-u-eunbong']?.typ, 'postac', 'właściciel Baru u Eunbong pozostaje postacią, nie potwierdzonym przeciwnikiem');
   assert.doesNotMatch(anomalieHtml, /#\/anomalia\/wlasciciel-baru-u-eunbong/, 'właściciel nie trafia na listę jako potwierdzona karta przeciwnika');
   assert.match(strony['tata-bongi']?.tekst ?? '', /Czy Tata Bongi jest Zniekształceniem właściciela Baru u Eunbong\?/, 'tożsamość Taty i właściciela pozostaje jawną hipotezą');
@@ -386,8 +386,8 @@ test('listy Przeciwników i Anomalii grupują karty po rozdziałach (ADR 0031)',
   assert.deepEqual(strony['rosolek-a-k-a-bongi'].starcia.map((st) => st.etap), ['3', '4', '5', '6', '7', '8', '9']);
   assert.match(anomalieHtml, /<details class="grupa-listy">/, 'Anomalie też grupowane w zwijane części');
   assert.ok(!anomalieHtml.includes('<details class="grupa-listy" open'), 'części Anomalii też są domyślnie zwinięte');
-  const epizodHtml = wyrenderujWidok(parsujHash('#/epizod/klient-i-galaz'));
-  assert.match(epizodHtml, /<h3>Anomalie i Zniekształcenia<\/h3>/, 'panel epizodu używa wspólnej nazwy katalogu');
+  const rozdzialHtml = wyrenderujWidok(parsujHash('#/rozdzial/canto-iv-niezmienny'));
+  assert.match(rozdzialHtml, /<h3>Anomalie i Zniekształcenia<\/h3>/, 'panel rozdziału używa wspólnej nazwy katalogu');
   assert.match(anomalieHtml, /Poza rozdziałami[\s\S]*#\/anomalia\/latarnia/);
   const latarnia = wyrenderujWidok(parsujHash('#/anomalia/latarnia'));
   assert.match(latarnia, /W Światach Lustrzanych[\s\S]*#\/tozsamosc\/lobotomy-e-g-o-latarnia-don-quixote/);
@@ -472,7 +472,7 @@ test('E.G.O ma własną listę, karty i rząd na pasku Grzesznika (ADR 0041)', (
   const ega = Object.values(strony).filter((s) => s.typ === 'ego');
 
   // Dwanaście podstawowych E.G.O — po jednym na Grzesznika.
-  assert.equal(ega.length, 41, 'dwanaście podstawowych i dwadzieścia dziewięć wyłącznych E.G.O');
+  assert.equal(ega.length, 42, 'trzynaście podstawowych i dwadzieścia dziewięć wyłącznych E.G.O');
   assert.equal(new Set(ega.map((e) => e.grzesznik)).size, 12, 'wszyscy Grzesznicy mają E.G.O');
 
   const lista = wyrenderujWidok(parsujHash('#/ego'));
@@ -510,7 +510,7 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   for (const e of ega) {
     assert.deepEqual(slugi(`grzesznik=${e.grzesznik}`).sort(), ega.filter((x) => x.grzesznik === e.grzesznik).map((x) => x.slug).sort(), `filtr Grzesznika ${e.grzesznik} zwraca tylko jego E.G.O`);
   }
-  assert.equal(slugi('przypisanie=Standard').length, 21, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą, obie Latarnie, Rozdzieracz Wymiarów i Słup Telegraficzny to Standard');
+  assert.equal(slugi('przypisanie=Standard').length, 22, 'podstawowe, Gwóźdź Klątwy, Pustka Jest Formą, obie Latarnie, Rozdzieracz Wymiarów i Słup Telegraficzny to Standard');
   assert.equal(slugi('grzesznik=yi-sang&przypisanie=Standard').length, 3, 'filtry łączą się w zapytaniu');
 
   // Lista bez filtra stoi w kolejności Grzeszników (Yi Sang 1 … Gregor 12).
@@ -527,10 +527,10 @@ test('lista E.G.O filtruje się wg Grzesznika i przypisania; Tożsamości też w
   assert.ok(grzesznikTozs.every((slug) => strony[slug].grzesznik === 'gregor'), 'żadna obca Tożsamość nie przecieka');
 });
 
-test('Minis I ma osobną Podróż Dantego po Intervallo I', () => {
+test('Minis I–III ma osobną Podróż Dantego po Intervallo I', () => {
   zaladuj();
   const podroz = wyrenderujWidok(parsujHash('#/postac/dante/minis-i'));
-  assert.match(podroz, /<h1>Dante — Minis I<\/h1>/);
+  assert.match(podroz, /<h1>Dante — Minis I–III<\/h1>/);
   assert.match(podroz, /rel="prev">← Intervallo I</);
   assert.match(podroz, /LCB-PDA/);
   assert.match(podroz, /punkt-startu/);

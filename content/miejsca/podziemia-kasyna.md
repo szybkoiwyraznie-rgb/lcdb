@@ -29,7 +29,7 @@ Podziemia mają trzy piętra i każde zdejmuje jedno złudzenie. Poziom -1 to je
 }}
 
 {{opracowanie
-Kres schodów nie jest dnem, a zamkiem: na poziomie -3 wznosi się [[lodowy-zamek|lodowy zamek, w którym śpią sąsiedzi]], zbudowany — jak mówi [[sonya|Sonya]] — „od chwili, gdy postawiłaś tu stopę”, z rezonansu [[zlote-galezie|Złotej Gałęzi]]. Podziemia pod kasynem są więc nie tyle kryjówką, co budową: ktoś „rył tunele pod ziemią” za Gałęzią, a z jego pracy wyrosła kopalnia, fabryka i wreszcie zamek, w którym Gałąź leży na końcu ([[lodowy-zamek|Lodowy zamek]]; [[filia-j-03|Filia J-03]]).
+Kres schodów nie jest dnem, a zamkiem: na poziomie -3 wznosi się [[lodowy-zamek|lodowy zamek, w którym śpią sąsiedzi]], zbudowany — jak mówi [[sonya|Sonya]] — „od chwili, gdy postawiłaś tu stopę”, z rezonansu [[zlote-galezie|Złotej Gałęzi]]. Podziemia pod kasynem są więc nie tyle kryjówką, co budową: ktoś „rył tunele pod ziemią” za Gałęzią, a z jego pracy wyrosła kopalnia, fabryka i wreszcie zamek, w którym Gałąź leży na końcu ([[lodowy-zamek|Lodowy zamek]]; [[canto-ii-niekochajaca|Filia J-03]]).
 }}
 
 ## Gdzie to jest

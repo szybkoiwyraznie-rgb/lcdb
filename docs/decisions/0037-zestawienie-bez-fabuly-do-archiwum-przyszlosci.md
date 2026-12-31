@@ -2,6 +2,8 @@
 
 Status: przyjęta (2026-12-08)
 
+> **Adnotacja (ADR 0045):** deklaracja `etapy_bez_fabuly` wiąże się z rozdziałem, nie z epizodem.
+
 ## Kontekst
 
 Dostawa LC_3_11-12 przyniosła zestawienie przeciwników do dwóch etapów (3-11 i 3-12) i fabułę tylko do 3-11. Sesja odczytała to jako „fabuła etapu 3-12 jeszcze nadejdzie” i odłożyła etap do archiwum przyszłości (ADR 0034), a kartę nowego przeciwnika wstrzymała. **Właściciel sprostował (2026-12-08):** *„jeśli przesyłam ci deployment sceny, ale nie przesyłam fabuły to znaczy, że ta scena nie ma fabuły”*. Decyzja sesji była więc błędna na poziomie odczytu dostawy: brak dialogu w pliku nie jest zapowiedzią późniejszego dialogu, tylko informacją, że tej fazy w grze nie ma i nie będzie.

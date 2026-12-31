@@ -72,7 +72,7 @@ Gdy [[mephistopheles|autobus]] otwiera paszczę i przeżuwa ludzi, Ryōshū nic 
 }}
 
 {{opracowanie
-W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z Przebudzeniem ([[etap-przewodnicy|Przewodnicy]]).
+W objaśnieniach towarzyszących starciu przed filią L Corp. pojawia się jej [[ego|E.G.O]] z Przebudzeniem ([[canto-i-nieprzynalezny|Przewodnicy]]).
 }}
 
 {{opracowanie
@@ -171,7 +171,7 @@ W jej drużynie o zmianie kucharza decydują tym razem sami Grzesznicy. Sinclair
 Po ujawnieniu kradzieży oznajmia, że sąsiad nie podobał jej się od początku. Tym razem nikt nie rozwija ani Z.P.W.L., ani jej późniejszego Z.O ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Gdy Gregor mówi o zwykłym korytarzu, odpowiada mu skrótem N. W. Po powrocie Faust i Dantego znów wypowiada nazwę i te same dwie litery. Tym razem nawet się nie zatrzymuje ([[punkt-startu|Punkt startu]]).
@@ -223,6 +223,12 @@ Gdy [[don-quixote|Don Quixote]] pyta, czy w takim miejscu mają zażywać wakacj
 
 {{opracowanie
 [[ryoshu|Ryōshū]] z [[meursault|Meursaultem]] prowadzi badania, jak przyrządzić śmieciokraby, by dało się je jeść. Spór o skrót „U.K.” kończy się wskazaniem, że w tym przypadku właściwe jest „U.N.”. Ryōshū uważa to za kierunek w poszukiwaniu nowej sztuki; jego karta E.G.O nosi nazwę [[slepa-obsesja-ryoshu|Ślepa Obsesja]] ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Ryōshū w czasie alarmu prosi, by ktoś go ściszył. Dodaje, że nawet jeśli wyskoczy coś nowego, skończy się na chodzeniu za Tylne Drzwi ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

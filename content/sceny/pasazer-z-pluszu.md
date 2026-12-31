@@ -2,7 +2,7 @@
 typ: scena
 slug: pasazer-z-pluszu
 tytul: Pasażer z pluszu
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "9e"
 kolejnosc: 114
 streszczenie: "Zamiast karnetu załoga dostaje jedyną w swoim rodzaju maskotkę. Heathcliff chce się jej pozbyć, lecz Charon już uważa ją za pasażera."

@@ -2,7 +2,7 @@
 typ: scena
 slug: dziura
 tytul: Dziura
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-28b"
 kolejnosc: 154
 streszczenie: "Dante cofa czas. Po ranie nie ma śladu, ale Kierownik nie przestaje pytać Yi Sanga, jak się czuje."

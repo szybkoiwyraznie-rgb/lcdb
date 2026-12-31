@@ -2,7 +2,7 @@
 typ: scena
 slug: wigilia
 tytul: Wigilia
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22j"
 kolejnosc: 93
 streszczenie: "Wigilia: Sinclair wraca do domu, żeby się wyspowiadać i wrócić do rodziny — a zastaje raj obrócony w ruinę. Kromer stoi nad ciałami jego bliskich z młotem, a potem darowuje mu życie i wkłada do ręki własną monetę: „Od teraz… masz we wszystko wątpić, wszystkiego się bać… i żyć w strachu, ciągle o mnie myśląc.”"
@@ -119,7 +119,7 @@ Zamiast śmierci dostaje wyrok, który trwa: „Ale ty jesteś moim bohaterem, S
 }}
 
 {{opracowanie
-Ostatnia kwestia Kromer jest już tylko pozorem: „Hej! Zabierzcie to dziecko w bezpieczne miejsce! Jak ktoś go tknie, to ze mną będzie miał do czynienia”. Ktoś, kto zabił rodzinę, ogłasza się ochroną ostatniego jej członka — i to jest dokładnie ta relacja, którą Sinclair opisze później jednym słowem: „świat zła” w sercu domu. Scena kończy się utratą przytomności, „wśród dzwonienia w uszach, tupotu butów i zawrotów głowy”, więc nie wiemy, co stało się potem — tylko że ono się stało ([[sinclair|Sinclair]]; [[gniazdo-k-corp|Gniazdo K Corp]]).
+Ostatnia kwestia Kromer jest już tylko pozorem: „Hej! Zabierzcie to dziecko w bezpieczne miejsce! Jak ktoś go tknie, to ze mną będzie miał do czynienia”. Ktoś, kto zabił rodzinę, ogłasza się ochroną ostatniego jej członka — i to jest dokładnie ta relacja, którą Sinclair opisze później jednym słowem: „świat zła” w sercu domu. Scena kończy się utratą przytomności, „wśród dzwonienia w uszach, tupotu butów i zawrotów głowy”, więc nie wiemy, co stało się potem — tylko że ono się stało ([[sinclair|Sinclair]]; [[canto-iii-unikajacy|Gniazdo K Corp]]).
 }}
 
 {{opracowanie

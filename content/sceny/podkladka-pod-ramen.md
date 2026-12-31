@@ -2,7 +2,7 @@
 typ: scena
 slug: podkladka-pod-ramen
 tytul: Podkładka pod ramen
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "9b"
 kolejnosc: 111
 streszczenie: "Dante widzi, jak właściciel Bodhisattwa Chicken zdobył cudzy przepis. Sąsiad zaczyna recytować składniki, póki jeszcze je pamięta."

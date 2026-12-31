@@ -87,7 +87,7 @@ To słowo pierwszy raz pada w opowieści. [[gregor|Gregor]] słyszał, że w [[f
 ## Anomalie w Filii D-02
 
 {{opracowanie
-W [[etap-filia-d-02|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nieludzkich istot — od właściwych Anomalii z izolatek po stworzenia pokrewne lub nieznane [[yuri|Yuri]]:
+W [[canto-i-nieprzynalezny|Filii D-02]] Grzesznicy stają przeciwko ośmiu rodzajom nieludzkich istot — od właściwych Anomalii z izolatek po stworzenia pokrewne lub nieznane [[yuri|Yuri]]:
 
 - [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]], z którym Grzesznicy walczą po śmierci [[aya|Ayi]]. Po walce zostaje jajo;
 - [[peccatulum-gulae|Peccatulum Gulae]], [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]], małe grzechy, o których Faust mówi jako o istotach wywodzących się z Anomalii bądź odrębnym gatunku;
@@ -155,7 +155,7 @@ Objaśnienia spisane dla Kierownika o [[lobotomy-corporation|Lobotomy Corporatio
 ## Broń i pancerze z wnętrza
 
 {{opracowanie
-Objaśnienia o [[ego|E.G.O]] dopowiadają, co [[lobotomy-corporation|Lobotomy Corporation]] potrafiła zrobić z Anomaliami obok energii: dysponowała „technologią pozyskiwania z Anomalii broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza” — technologią, która „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. Anomalia była więc dla firmy czymś więcej niż źródłem [[enkefalina|Enkefaliny]]: jej wnętrze dawało się wyciągnąć na zewnątrz jako broń i pancerz ([[uk-2|U.K. 2]]).
+Objaśnienia o [[ego|E.G.O]] dopowiadają, co [[lobotomy-corporation|Lobotomy Corporation]] potrafiła zrobić z Anomaliami obok energii: dysponowała „technologią pozyskiwania z Anomalii broni i pancerzy”, opartą ponoć „na materializowaniu ich wnętrza” — technologią, która „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. Anomalia była więc dla firmy czymś więcej niż źródłem [[enkefalina|Enkefaliny]]: jej wnętrze dawało się wyciągnąć na zewnątrz jako broń i pancerz ([[canto-ii-niekochajaca|U.K. 2]]).
 }}
 
 {{opracowanie

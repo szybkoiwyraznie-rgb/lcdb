@@ -2,7 +2,7 @@
 typ: scena
 slug: dziesiec-metrow
 tytul: Dziesięć metrów
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-2d"
 kolejnosc: 129
 streszczenie: "Sinclair zauważa, kogo wybierają kamery. Między załogą a Anomalią staje mur dronów K Corp."

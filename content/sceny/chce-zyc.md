@@ -2,7 +2,7 @@
 typ: scena
 slug: chce-zyc
 tytul: Chcę żyć
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-30c"
 kolejnosc: 158
 streszczenie: "Pracownik ekscyzji dostał rozkaz walki z Sojuszem. Teraz musi wybierać między życiem własnym a życiem Grzeszników."

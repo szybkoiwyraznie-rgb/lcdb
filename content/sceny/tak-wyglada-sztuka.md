@@ -2,7 +2,7 @@
 typ: scena
 slug: tak-wyglada-sztuka
 tytul: Tak wygląda sztuka
-epizod: performans
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-9a"
 kolejnosc: 48
 streszczenie: "Ryōshū, mając dość guzdrania, pożycza od Yi Sanga sztylet „na zawsze” i ciska nim dokładnie w mocowanie żyrandola; choć odkąd została Grzesznicą utraciła część dawnej siły, kołyszący się żyrandol „nie mogąc znieść takiego wstydu” rozsypuje się w okruchy, a ochroniarze sali dają nogi."
@@ -20,7 +20,7 @@ interpretacje:
     fragment: "Analiza"
     zmiana: "077. Słowa o sztuce poprzedzają pokaz. W tej rozmowie Gregor nie ocenia zamiarów Ryōshū."
     poprzednio: |
-      Rozgardiasz spierania się z ochroną kończy [[ryoshu|Ryōshū]]: „Nie mogę patrzeć na to guzdranie.”. [[ishmael|Ishmael]] kwituje, że „Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.”, a Ryōshū odpowiada pokręceniem głowy z miną „patrz i ucz się” — i prosi [[yi-sang|Yi Sanga]] o sztylet, który ten oddaje bez żalu („Wolno pani zabrać go na zawsze.”, „Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.”). Narracja podkreśla celność: „Sztylet trafił dokładnie w mocowanie żyrandola”, mimo że odkąd została Grzesznicą, „utraciła część dawnej siły” — wciąż jednak „była mistrzynią ostrza, która bez trudu przecinała choćby żelazo”. Kołyszący się żyrandol, „nie mogąc znieść takiego wstydu, w końcu…” rozsypuje się w okruchy ([[yi-sang|Yi Sang]]: „Ulotnie… w okruchy się rozsypuje.”), a ochrona sali krzyczy o ucieczkę („U… uciekać!”, „ŁUBUDU!”). Celność rzutu i wywołana panika mogą świadczyć o wymierzonym ataku; przebieg (żyrandol „nie mogąc znieść takiego wstydu” kręci się w miejscu, a Gregor ocenia, że „Dopiero co to wymyśliłaś, co?”) — o czystym popisie. Ryōshū sama podsuwa to drugie czytanie: „…Tak wygląda sztuka.” ([[performans|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
+      Rozgardiasz spierania się z ochroną kończy [[ryoshu|Ryōshū]]: „Nie mogę patrzeć na to guzdranie.”. [[ishmael|Ishmael]] kwituje, że „Zwykle ci, co tak gadają, nie mają żadnego sensownego rozwiązania.”, a Ryōshū odpowiada pokręceniem głowy z miną „patrz i ucz się” — i prosi [[yi-sang|Yi Sanga]] o sztylet, który ten oddaje bez żalu („Wolno pani zabrać go na zawsze.”, „Lepiej, by ostrze mnie opuściło i błądziło w przestworzach bez końca.”). Narracja podkreśla celność: „Sztylet trafił dokładnie w mocowanie żyrandola”, mimo że odkąd została Grzesznicą, „utraciła część dawnej siły” — wciąż jednak „była mistrzynią ostrza, która bez trudu przecinała choćby żelazo”. Kołyszący się żyrandol, „nie mogąc znieść takiego wstydu, w końcu…” rozsypuje się w okruchy ([[yi-sang|Yi Sang]]: „Ulotnie… w okruchy się rozsypuje.”), a ochrona sali krzyczy o ucieczkę („U… uciekać!”, „ŁUBUDU!”). Celność rzutu i wywołana panika mogą świadczyć o wymierzonym ataku; przebieg (żyrandol „nie mogąc znieść takiego wstydu” kręci się w miejscu, a Gregor ocenia, że „Dopiero co to wymyśliłaś, co?”) — o czystym popisie. Ryōshū sama podsuwa to drugie czytanie: „…Tak wygląda sztuka.” ([[canto-ii-niekochajaca|Performans]]; [[kasyno-poziom-1|Kasyno — poziom 1]]).
 utworzono: 2026-12-04
 ---
 

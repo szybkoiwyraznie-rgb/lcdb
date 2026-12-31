@@ -44,7 +44,6 @@ export function slugify(tytul) {
  */
 export const TRASY = {
   rozdzial: 'rozdzial',
-  epizod: 'epizod',
   scena: 'scena',
   watek: 'watek',
   postac: 'postac',
@@ -62,7 +61,6 @@ export const TRASY = {
 /** Trasa LISTY dla typu strony (np. postac → #/postacie). */
 export const LISTY = {
   rozdzial: 'rozdzialy',
-  epizod: 'epizody',
   scena: 'sceny',
   watek: 'watki',
   postac: 'postacie',
@@ -96,6 +94,11 @@ export function hrefListy(typ) {
 export function hrefKotwicy(slug, typ, kotwica, podstrona = null) {
   const baza = podstrona ? hrefPodrozy(slug, podstrona) : hrefDlaSlug(slug, typ);
   return `${baza}#${kotwica}`;
+}
+
+/** Podstrona etapów rozdziału (ADR 0046): `#/rozdzial/<slug>/etapy`. */
+export function hrefEtapow(slugRozdzialu) {
+  return `${hrefDlaSlug(slugRozdzialu, 'rozdzial')}/etapy`;
 }
 
 /** Podstrona Podróży postaci w jednym rozdziale (ADR 0028): `#/postac/gregor/canto-i-nieprzynalezny`. */

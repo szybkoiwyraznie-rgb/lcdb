@@ -2,7 +2,7 @@
 typ: scena
 slug: puste-biurka
 tytul: Puste biurka
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-8b"
 kolejnosc: 136
 streszczenie: "Shrenne kwestionuje przywileje zespołu Dongranga. Heathcliff przypomina sobie kamień Samjo, a pytanie Yi Sanga o straty po zamachu kieruje uwagę ku pustym biurkom."

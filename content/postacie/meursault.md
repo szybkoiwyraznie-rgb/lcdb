@@ -141,7 +141,7 @@ Jego kurczak wygląda jak na zdjęciu z książki kucharskiej. Po długiej degus
 Prostuje uwagę Charon. Oprócz oczu maskotka ma jeszcze kończyny i tułów ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Wylicza, ile drogi zostało do celu i ile należałoby jeszcze przejechać ze względu na harmonogram. Charon wystarcza do podjęcia decyzji jedna przesłanka. Chce jej się spać ([[czwarte-hamowanie|Czwarte hamowanie]]).
@@ -188,6 +188,10 @@ W drodze nad Jezioro Meursault mówi niewiele: zgadza się z Sinclairem jednym s
 }}
 
 {{opracowanie
+W finale Intervallo II Meursault nie pojawia się w zapisie Stoczni Trzonowiec ani na wodzie. Jego podstawowe E.G.O „Egzekucja” ma osobną kartę ([[egzekucja|Egzekucja]]).
+}}
+
+{{opracowanie
 Meursault prostuje, że krab z kontenerem należy do tego samego gatunku, nie jest tylko podobny. Przy przeróbce wylicza, że przy dotychczasowej wydajności należne jest skrócenie czasu przeznaczonego na sen.
 }}
 
@@ -201,6 +205,12 @@ Na grząskiej łasze, gdy [[ishmael|Ishmael]] narzeka na brak kompasu do przepra
 
 {{opracowanie
 [[meursault|Meursault]] koryguje Ryōshū: w tym przypadku właściwe jest „U.N.”. Zaznacza, że jego sugestia nie miała na celu zadania większego cierpienia, lecz wskazanie właściwego sposobu przyrządzania ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Meursault zauważa, że na wybrzeżu nie jest noc. Po wyjaśnieniu Faust, że chodzi o zjawisko, w którym słońca nie widać na niebie, odpowiada tylko: „Hm.” ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

@@ -2,7 +2,7 @@
 typ: scena
 slug: tam-dokad-wiedzie-serce
 tytul: Tam, dokąd wiedzie serce
-epizod: etap-mapa
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-6"
 kolejnosc: 14
 streszczenie: "Yuri ma mapę, ale Charon prowadzi autobus według przeczucia, „tam, dokąd wiedzie serce”. Don Quixote przyznaje jej rację, a Yuri i Ishmael pierwszy raz się w czymś zgadzają. Gdy na drodze staje wygłodniały zbir, Vergilius powstrzymuje Charon i wysyła Grzeszników, bo Mephistophelesa trzeba jeszcze dokarmić."

@@ -37,6 +37,10 @@ utworzono: 2026-11-28
 Enkefalina to energia, na której jeździ [[mephistopheles|Mephistopheles]]. Według [[faust|Faust]] pozyskiwała ją [[lobotomy-corporation|Lobotomy Corporation]]. [[ishmael|Ishmael]] słyszała, że firma „wytwarzała energię dzięki [[osobliwosc|Osobliwości]]”. Po upadku L Corp. „zostały z niej tylko ruiny”, więc, jak mówi Faust, „dziś trudno ją zdobyć” ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]).
 }}
 
+{{opracowanie
+Faust mówi, że silnik Mephistophelesa napędza Enkefalina i że okazjonalnie uzupełnia się paliwo z podajnika Enkefaliny w silniku. Dodaje, że w funkcjach wydobycia i rekonstrukcji paliwem jest chaos, a samo uzupełnienie nie stanowi problemu nawet wtedy, gdy coś pójdzie nie tak ([[mephistopheles|Mephistopheles]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa
@@ -118,7 +122,7 @@ W filii widać, ile Enkefalina jest warta w Mieście. [[ishmael|Ishmael]] mówi:
 }}
 
 {{opracowanie
-Objaśnienia dopowiadają, co weterani [[g-corp|G Corp.]] i [[hopkins|Hopkins]] traktowali jak łup: Enkefalina to „zielona substancja, zwykle w stanie ciekłym”, która „przy wdychaniu wywołuje głębokie ukojenie”. Dawne [[lobotomy-corporation|L Corp.]] „ponoć podawało ją w odpowiednich dawkach pracownikom pod silnym stresem, by podnieść wydajność ich pracy” — ale „w razie przedawkowania albo kontaktu z substancją nieoczyszczoną… Chyba nie kończyło się to dobrze.”. Prąd to więc tylko jeden z zastosowań; drugie — ludzkie — pisze się dawkami i czystością ([[uk-2|U.K. 2]]).
+Objaśnienia dopowiadają, co weterani [[g-corp|G Corp.]] i [[hopkins|Hopkins]] traktowali jak łup: Enkefalina to „zielona substancja, zwykle w stanie ciekłym”, która „przy wdychaniu wywołuje głębokie ukojenie”. Dawne [[lobotomy-corporation|L Corp.]] „ponoć podawało ją w odpowiednich dawkach pracownikom pod silnym stresem, by podnieść wydajność ich pracy” — ale „w razie przedawkowania albo kontaktu z substancją nieoczyszczoną… Chyba nie kończyło się to dobrze.”. Prąd to więc tylko jeden z zastosowań; drugie — ludzkie — pisze się dawkami i czystością ([[canto-ii-niekochajaca|U.K. 2]]).
 }}
 
 ## Nawiązania literackie i kulturowe

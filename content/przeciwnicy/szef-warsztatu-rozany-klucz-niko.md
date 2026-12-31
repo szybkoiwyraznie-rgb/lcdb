@@ -30,7 +30,7 @@ W [[filie-l-corp|filii L Corp.]] po [[zdrajca|sporze o wyciek]] przeciw Grzeszni
 }}
 
 {{opracowanie
-Później [[klient-i-galaz|w filii]] Niko wraca z trzema Fikserami na pomoc czwórce podwładnych.
+Później [[canto-iv-niezmienny|w filii]] Niko wraca z trzema Fikserami na pomoc czwórce podwładnych.
 }}
 
 ## Nazwa

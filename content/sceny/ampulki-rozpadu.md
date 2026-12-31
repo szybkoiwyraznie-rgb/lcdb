@@ -2,7 +2,7 @@
 typ: scena
 slug: ampulki-rozpadu
 tytul: Ampułki rozpadu
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-12"
 kolejnosc: 140
 streszczenie: "Dron odmawia Rodion leczenia, a próbę odsunięcia się Dantego uznaje za dezercję. Ishmael osłania Kierownika przed ampułką rozpadu."

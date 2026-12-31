@@ -29,6 +29,10 @@ Faust nazywa to wprost: „seria miejsc albo symulacji, które mają podnosić o
 Faust mówi o „serii miejsc albo symulacji”, a Dante zauważa, że wrogowie „tak jak w Lochach Lustra tylko walczyli i nic poza tym” — na przykład Kromer. Z drugiej strony pociąg zmienia się w pełny tylko z całą dwunastką i zostawia na końcu skrzynię z surowcami, co wygląda na realny mechanizm, nie na sen. Opowieść nie mówi, czy stacje są kopią wspomnień, czy prawdziwymi miejscami, w których żyją Anomalie ([[anomalie-nie-umieraja|Anomalie nie umierają]]).
 }}
 
+{{opracowanie
+Faust mówi, że drzwi do linii 2 wciąż się świecą, więc trudno uwierzyć, że następna linia pojawi się tak szybko. Dante przyznaje, że wcześniej zajrzał za drzwi kolei i nie wyglądało, by miało się tam pojawić coś nowego ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

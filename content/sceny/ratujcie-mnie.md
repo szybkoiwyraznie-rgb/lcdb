@@ -2,7 +2,7 @@
 typ: scena
 slug: ratujcie-mnie
 tytul: Ratujcie mnie
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11p"
 kolejnosc: 35
 streszczenie: "Tomah znów pojawia się przed Grzesznikami i tym razem błaga o ratunek, zanim rozpryskuje się bez śladu. Z nieba spada ogromna dłoń, która ściga uciekających. Gregor dochodzi do wniosku, że skoro to jego świat, nie wolno uciekać przed ręką „tej osoby”, i proponuje przestać się opierać. Dłoń ich pochwyciła, a pole bitwy zmienia się w znajome miejsce."

@@ -2,7 +2,7 @@
 typ: scena
 slug: diabelski-ozor
 tytul: Diabelski ozór
-epizod: ozor
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-15"
 kolejnosc: 54
 streszczenie: "Grzesznicy opadają z sił w starciach z Ekipą Tieqiu, a ta dokucza im ozorem: grozi piłkami do kopania z łbów, chwali się „łeb rozłupał, to krzyknąłem do środka, a tam ino echo”, aż Heathcliff wystrzeliwuje „Wszystkich pozabijam!!”. Po walce Ishmael wypuszcza „asa z rękawa” — „prawdziwego” ozora — a opis Ryōshū, „tak szczegółowy, okrutny i potworny”, rozbraja ekipę, która słucha z błyszczącymi oczami i robi notatki."

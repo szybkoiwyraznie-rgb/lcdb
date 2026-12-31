@@ -38,7 +38,7 @@ Boss Spotkania 25 — ostatniego przed Złotą Gałęzią: „twarze, które koc
 ### Canto II
 
 {{opracowanie
-- [[filia-j-03|Filia J-03]] — Spotkanie 25, „Walka z bossem” (piętro 3, sektor 5): „Lodowy zamek, w którym śpią sąsiedzi” — trzy fale sąsiadów, a w trzeciej dołącza para [[zamarzajacy-niewolnik-z-kopalni|Zamarzających niewolników z kopalni]].
+- [[canto-ii-niekochajaca|Filia J-03]] — Spotkanie 25, „Walka z bossem” (piętro 3, sektor 5): „Lodowy zamek, w którym śpią sąsiedzi” — trzy fale sąsiadów, a w trzeciej dołącza para [[zamarzajacy-niewolnik-z-kopalni|Zamarzających niewolników z kopalni]].
 }}
 
 ## Nazwa

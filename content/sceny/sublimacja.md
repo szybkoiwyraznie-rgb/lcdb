@@ -2,7 +2,7 @@
 typ: scena
 slug: sublimacja
 tytul: Sublimacja
-epizod: porywajacy-taniec
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-12"
 kolejnosc: 52
 streszczenie: "Poziom 2 kasyna wyznaje kult zabawy: szlochającego gościa groźbą piniaty zmuszają do tańca, a lekcję Don Quixote odrzucają za brak szczerości. Po walce drużyna szuka „tańca tak porywającego, że poruszy ich serca” — Sinclair wychodzi na środek z marakasami, mariachi czytają z jego tańca stłumioną ciemność i ból, po czym przepuszczają drużynę na trzecie piętro."

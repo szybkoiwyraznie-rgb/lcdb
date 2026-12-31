@@ -2,7 +2,7 @@
 typ: scena
 slug: inwazja-siegfrieda
 tytul: Siegfried
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-7"
 kolejnosc: 72
 streszczenie: "Do hali odpraw wpada z impetem Siegfried, „wielka gwiazda K Corp.”, i wita się z Vergiliusem jak ze starym znajomym. Zanim Grzesznicy zdążą zrozumieć, co się dzieje, rozbraja ich w niecałą minutę. Don Quixote rozpoznaje w nim swojego bohatera, a Dante słyszy od Vergiliusa, że kiedyś sam był „kimś w rodzaju grubej ryby” — i że utrata pamięci nie rozgrzesza go z zaniedbań."

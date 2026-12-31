@@ -14,7 +14,7 @@ utworzono: 2026-12-12
 ## Opis
 
 {{opracowanie
-Anomalia napotkana na [[spustoszone-ulice-k-corp|ulicach Gniazda K Corp.]] wśród dronów filmujących. W rozmowie po starciu [[sinclair|Sinclair]] zwraca uwagę na [[niebieskawa-ciecz|ciecz]] kapiącą z Anomalii. Nikt nie ustalił jej składu.
+[[spizowy-byk-lzawiacy|Spiżowy Byk - Łzawiący]] to anomalia napotkana na [[spustoszone-ulice-k-corp|ulicach Gniazda K Corp.]] wśród dronów filmujących. W rozmowie po starciu [[sinclair|Sinclair]] zwraca uwagę na [[niebieskawa-ciecz|ciecz]] kapiącą z Anomalii. Nikt nie ustalił jej składu.
 }}
 
 ### Dziennik obserwacji
@@ -69,7 +69,7 @@ Tułów lepiej znosi cięcia i pchnięcia niż uderzenia. Całkowite obezwładni
 ### Canto IV
 
 {{opracowanie
-Na [[klient-i-galaz|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmujacy-k-corp|drony filmujące K Corp.]]. Nie wiadomo, czy maszyny i Anomalia mają wspólny cel.
+Na [[canto-iv-niezmienny|drodze Grzeszników]] stają jeden Byk i trzy [[dron-filmujacy-k-corp|drony filmujące K Corp.]]. Nie wiadomo, czy maszyny i Anomalia mają wspólny cel.
 }}
 
 {{opracowanie

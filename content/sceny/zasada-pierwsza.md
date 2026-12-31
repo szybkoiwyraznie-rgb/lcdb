@@ -2,7 +2,7 @@
 typ: scena
 slug: zasada-pierwsza
 tytul: Zasada pierwsza
-epizod: brum-brum
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-1b"
 kolejnosc: 9
 streszczenie: "Wskrzeszeni Grzesznicy od razu sięgają po broń, a Heathcliff zabija Sinclaira, który staje w obronie Dantego. Vergilius jednym spojrzeniem ucisza autobus i ogłasza pierwszą zasadę: w autobusie nie słychać szczęku broni. Gdy Dante nie chce znów cierpieć, Vergilius przestaje prosić, a Outis przypomina, że jej przełożonym jest Kierownik. Dante, by nie dopuścić do dalszej awantury, sam cofa zegar dla Sinclaira."

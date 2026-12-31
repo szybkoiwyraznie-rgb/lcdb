@@ -2,7 +2,7 @@
 typ: scena
 slug: u-nas-niby-bylo-inaczej
 tytul: U nas niby było inaczej?
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11n"
 kolejnosc: 33
 streszczenie: "Grzesznicy znów stoją na polu bitwy i znów szarpie ich Tomah. Tym razem mówi, że Gregora operowała osobiście dyrektorka Hermann i że powinien walczyć na czele ze sztandarem G Corp. Gregor wyznaje, że nigdy nie chciał ani modyfikacji, ani wojny. Tomahowi wyrastają skrzydła i czułki. Faust wyjaśnia, że ścieżkę wytyczyło serce Gregora, a nie wspomnienia. Yuri pyta, czy pracowników G Corp. operowano za zgodą, a Gregor odpowiada pytaniem o ofiary z ludzi w L Corp."

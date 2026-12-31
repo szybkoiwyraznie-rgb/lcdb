@@ -2,7 +2,7 @@
 typ: scena
 slug: glos-ze-zlomu
 tytul: Głos ze złomu
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-16b"
 kolejnosc: 144
 streszczenie: "Z unieruchomionej maszyny odzywa się głos Sojuszu. Gregor podchodzi do głośnika, a Heathcliff odpycha go od puchnącego złomu."

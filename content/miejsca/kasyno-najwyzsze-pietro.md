@@ -65,5 +65,5 @@ Trzeciej regule podporządkowana jest dramaturgia sali: „trzy partie” znacz�
 ## Gdzie to jest
 
 {{opracowanie
-Najwyższe piętro wieży stoi w [[dystrykt-10|Dystrykcie 10]], w [[zaulki|Zaułkach]] [[j-corp|J Corp.]], a salę kontroluje [[los-mariachis|Los Mariachis]] — stąd zasada kapelusza i cała oprawa turnieju. Wyżej prowadzą już tylko schody do wyjścia, niżej winda do [[kasyno-poziom-3|trzeciego poziomu]] ([[wejscie-zawodniczki|Wejście zawodniczki]]).
+Najwyższe piętro wieży stoi w [[dystrykt-10|Dystrykcie 10]], w [[zaulki|Zaułkach]] [[j-corp|J Corp.]], a salę kontroluje [[los-mariachis|Los Mariachis]] — stąd zasada kapelusza i cała oprawa turnieju. Wyżej prowadzą już tylko schody do wyjścia, niżej winda do [[kasyno-poziom-3|trzeciego poziomu]] ([[canto-ii-niekochajaca|Wejście zawodniczki]]).
 }}

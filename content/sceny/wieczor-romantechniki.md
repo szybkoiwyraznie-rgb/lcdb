@@ -2,7 +2,7 @@
 typ: scena
 slug: wieczor-romantechniki
 tytul: Wieczór Romantechniki
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-28a"
 kolejnosc: 153
 streszczenie: "Yi Sang wraca myślą do czasu, gdy nie wiedział, czy ma skrzydła. Przyjaciele chcą zobaczyć, co zbudował."

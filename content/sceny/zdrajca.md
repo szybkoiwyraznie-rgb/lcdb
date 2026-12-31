@@ -2,7 +2,7 @@
 typ: scena
 slug: zdrajca
 tytul: Zdrajca
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-21"
 kolejnosc: 148
 streszczenie: "Outis żąda przerwania operacji. Dongrang proponuje Niko próbę prawdomówności. Zamiast połknąć pigułkę, Fikser mierzy w grupę."

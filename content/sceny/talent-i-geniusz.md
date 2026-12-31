@@ -2,7 +2,7 @@
 typ: scena
 slug: talent-i-geniusz
 tytul: Talent i geniusz
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-2c"
 kolejnosc: 128
 streszczenie: "Faust zastanawia się, jak Dante oceni swój wybór po odzyskaniu pamięci. Gdy rozmowa schodzi na talent Yi Sanga, ten odwraca się w pół kroku."

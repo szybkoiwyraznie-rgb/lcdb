@@ -2,7 +2,7 @@
 typ: scena
 slug: gwar-w-drodze
 tytul: Gwar w drodze
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-15b"
 kolejnosc: 142
 streszczenie: "W drodze do filii Rodion wraca do kasyna, Niko krytykuje automaty, a Sinclair ścisza głos, żeby przetłumaczyć słowa Ryōshū."

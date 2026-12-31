@@ -13,9 +13,9 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Obdarty weteran to pierwszy weteran, którego Grzesznicy spotykają w Canto I. W etapie [[etap-mapa|Mapa]] wchodzi w drugiej części potyczki z Hersztem zbirów, po tym jak pierwsza część potyczki — zbiry — odpada. W etapie [[etap-trojka|Trójka]] znów jest w drugiej części potyczki, gdy banda przychodzi się mścić. W etapie [[etap-przewodnicy|Przewodnicy]] schodzi z pierwszego planu: walczy w pierwszej części potyczki, a potem znika, gdy akcja przenosi się przed wejście do filii L Corp.
+Obdarty weteran to pierwszy weteran, którego Grzesznicy spotykają w Canto I. W etapie [[canto-i-nieprzynalezny|Mapa]] wchodzi w drugiej części potyczki z Hersztem zbirów, po tym jak pierwsza część potyczki — zbiry — odpada. W etapie [[canto-i-nieprzynalezny|Trójka]] znów jest w drugiej części potyczki, gdy banda przychodzi się mścić. W etapie [[canto-i-nieprzynalezny|Przewodnicy]] schodzi z pierwszego planu: walczy w pierwszej części potyczki, a potem znika, gdy akcja przenosi się przed wejście do filii L Corp.
 
-Jako weteran jest szybki: stoi na placu boju, zanim Grzesznicy zdążą się ustawić. Wcześniej, w etapie [[etap-yuri|Yuri]], zbiry same radziły sobie bez weteranów — obdarty weteran to ich pierwsze wzmocnienie.
+Jako weteran jest szybki: stoi na placu boju, zanim Grzesznicy zdążą się ustawić. Wcześniej, w etapie [[canto-i-nieprzynalezny|Yuri]], zbiry same radziły sobie bez weteranów — obdarty weteran to ich pierwsze wzmocnienie.
 }}
 
 ## Ciosy
@@ -30,11 +30,11 @@ Jako weteran jest szybki: stoi na placu boju, zanim Grzesznicy zdążą się ust
 ### Canto I
 
 {{opracowanie
-- [[etap-mapa|Mapa]] — w drugiej części potyczki z Hersztem zbirów; pierwszy raz, gdy w Canto I walczy weteran.
-- [[etap-trojka|Trójka]] — w drugiej części potyczki, z Hersztem zbirów i Zdziwionym weteranem.
-- [[etap-przewodnicy|Przewodnicy]] — w pierwszej części potyczki, potem jeszcze jako wsparcie w tej samej potyczce.
+- [[canto-i-nieprzynalezny|Mapa]] — w drugiej części potyczki z Hersztem zbirów; pierwszy raz, gdy w Canto I walczy weteran.
+- [[canto-i-nieprzynalezny|Trójka]] — w drugiej części potyczki, z Hersztem zbirów i Zdziwionym weteranem.
+- [[canto-i-nieprzynalezny|Przewodnicy]] — w pierwszej części potyczki, potem jeszcze jako wsparcie w tej samej potyczce.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-szkodniki|Szkodniki]], [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] i [[etap-filia-d-02|Filia D-02]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] i [[canto-i-nieprzynalezny|Filia D-02]] nie staje.
 }}
 
 ## Nazwa

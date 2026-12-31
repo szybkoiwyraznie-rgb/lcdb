@@ -2,6 +2,8 @@
 
 Status: przyjęta (2026-11-30)
 
+> **Adnotacja (ADR 0045):** listy i pola wyliczane grupują się po rozdziałach (`rozdzialy`), nie po epizodach.
+
 ## Kontekst
 
 Do Etapu 1-11 zestawienia przeciwników (ADR 0019) przyniosły dziewiętnaście imion: czterech chuliganów, dziewięciu Rozbitych Żołnierzy, dawnego dyrektora z G Corp., trzy rodzaje Peccatulum, Jabłko Hebanowej Królowej i Lalkę z Gliny Zagłady. ADR 0019 p. 6 kazał wpisywać je na kartę grupy, do której należą. W praktyce wyszły z tego trzy długie karty: `frakcje/szczury` (chuligani etap po etapie), `frakcje/rozbici-zolnierze` (żołnierze etap po etapie) i `pojecia/anomalie` (osobna sekcja `##` na każde stworzenie z filii). Każdy kolejny etap wydłużał je o następny akapit. Nie dało się otworzyć strony jednego przeciwnika, zobaczyć, gdzie walczył, ani do niego odesłać.

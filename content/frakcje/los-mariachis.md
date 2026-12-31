@@ -4,7 +4,7 @@ slug: los-mariachis
 tytul: Los Mariachis
 rodzaj: syndykat
 dzielnice: [dystrykt-10]
-epizody: [uk, uk-2, porywajacy-taniec, wejscie-zawodniczki, stoj-no, zwyciezca]
+rozdzialy: [canto-ii-niekochajaca]
 watki: [skarb-u-kresu-piekla]
 konteksty: [piniata, sublimacja-psychologia]
 tagi: [los-mariachis, kasyno, j-corp, canto-ii]
@@ -34,7 +34,7 @@ Organizacja, która — według [[faust|Faust]] — kontroluje [[kasyno-poziom-2
 }}
 
 {{opracowanie
-Zasad uśmiechu nie tłumaczą — ich uwaga obraca się za to głośniej ku temu, kto w ogóle nie ma twarzy do zasłonięcia: „Ej, nie, czekaj. Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Gdy spotkanie obraca się w bójkę, oddział [[dante|Dantego]] przyjmuje walkę z mariachi w dwóch kolejnych etapach ([[uk|U.K.]]; [[uk-2|U.K. 2]]).
+Zasad uśmiechu nie tłumaczą — ich uwaga obraca się za to głośniej ku temu, kto w ogóle nie ma twarzy do zasłonięcia: „Ej, nie, czekaj. Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Gdy spotkanie obraca się w bójkę, oddział [[dante|Dantego]] przyjmuje walkę z mariachi w dwóch kolejnych etapach ([[canto-ii-niekochajaca|U.K.]]; [[canto-ii-niekochajaca|U.K. 2]]).
 }}
 
 {{opracowanie

@@ -80,3 +80,7 @@ Przez własny pokój Dante może dojść do [[tozsamosci|Lochów Lustra]] i [[lo
 {{model pewnosc=75 pytanie="Czym jest Korytarz, o którym mówi Ryōshū?"
 Kiedy [[gregor|Gregor]] widzi zwykły rząd pokoi, [[ryoshu|Ryōshū]] odpowiada skrótem N. W. Powtarza go [[punkt-startu|po powrocie ratowników]]. Faust sama używa nazwy Korytarz, tłumacząc, dlaczego można na płaskiej podłodze poczuć się jak nad przepaścią. Nazwa zdaje się obejmować także przestrzeń po drugiej stronie pokoi. Nadal nie wiemy, gdzie się kończy ani co oznacza skrót.
 }}
+
+{{opracowanie
+Dante wymienia drzwi za linią zakazu: własne, do [[lochy-lustra|Lochów Lustra]], do [[lochy-wydobywcze|Lochów Wydobywczych]] i do [[lustrzana-kolej-refrakcyjna|Lustrzanej Kolei Refrakcyjnej]]. Mówi, że nowych drzwi jeszcze nie przybyło. Faust tłumaczy, że alarm silnika oznacza pojawienie się nowych drzwi w korytarzu. Faust ostrzega, że za nimi mogą się otworzyć miejsca, z których nie ma powrotu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
+}}

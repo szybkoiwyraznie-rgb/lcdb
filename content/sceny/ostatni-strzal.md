@@ -2,7 +2,7 @@
 typ: scena
 slug: ostatni-strzal
 tytul: Ostatni strzał
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22b"
 kolejnosc: 88
 streszczenie: "Guido wraca i dusi Dantego; ratuje go Sinclair, wbijając mu gwóźdź w plecy. Guido mówi Sinclairowi, że „dzierży nie w tę stronę”, a Saude strzela mu w głowę. Saude pyta, czy Effie jednak nie żyje. Zostaje, by zatrzymać Inkwizytorów. Załoga zostawia ją umierającą i rusza dalej w milczeniu."

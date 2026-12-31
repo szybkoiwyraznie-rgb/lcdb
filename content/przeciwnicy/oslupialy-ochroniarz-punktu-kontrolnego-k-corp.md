@@ -28,7 +28,7 @@ Obrona zachowała dawną nazwę. Zamiast słów słychać teraz Kigigiik i Kiigi
 ### Intervallo I
 
 {{opracowanie
-Pojawia się dopiero z posiłkami. Spośród ochroniarzy, którzy dołączają do walki, tylko on nie ma swojego odpowiednika w pierwszym szeregu. ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+Pojawia się dopiero z posiłkami. Spośród ochroniarzy, którzy dołączają do walki, tylko on nie ma swojego odpowiednika w pierwszym szeregu. ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 {{opracowanie

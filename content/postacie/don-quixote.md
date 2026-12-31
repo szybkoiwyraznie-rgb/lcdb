@@ -217,7 +217,7 @@ W niepodpisanej wymianie dołączonej do wpisu o rosołkach ktoś zwraca się do
 Waha się, czy wypada przyjąć jedyny skarb gospodarza. Potem tak przejmuje się opowiadaniem o nim, że milczenie Vergiliusa bierze za oznakę wzruszenia ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Hamowania liczy po tym, ile razy Heathcliff uderzył nosem o fotel. Na postoju chce znów zagrać w szachy. Sinclair pamięta, kto pomagał jej ostatnio ([[selerze-otworz-sie|Selerze, otwórz się]]).
@@ -285,6 +285,12 @@ Don Quixote znajduje wśród wyrzuconego przez wodę złomu coś na kształt pi�
 
 {{opracowanie
 [[don-quixote|Don Quixote]] mitiguje spór po bójce, nazywając zachowanie Grzeszników nieprzystojnym dla [[limbus-company|Limbus Company]]. Podczas polowania na śmieciokraby protestuje, że nie jest dzieciakiem, i prosi [[sinclair|Sinclaira]] o dokończenie ataku ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Don Quixote pyta, czy Noc Walpurgii pozwoli wydobyć Tożsamości dawnych Fikserów i legendarnej Szkarłatnej Mgły. Faust uważa to za bardzo mało prawdopodobne, ale tego nie wyklucza ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

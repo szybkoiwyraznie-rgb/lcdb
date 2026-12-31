@@ -2,7 +2,7 @@
 typ: scena
 slug: kwadratowy-pokoj
 tytul: Kwadratowy pokój
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 178
 streszczenie: "W kwadracie pobielonym ze wszystkich stron Yi Sanga odwiedza tylko dwóch gości: Gubo daje mu pokój do badań Lustra, a dyrektorka N Corp. Hermann chce zniszczenia światów lustra i szyby"

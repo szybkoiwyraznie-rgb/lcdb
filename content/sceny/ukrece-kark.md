@@ -2,7 +2,7 @@
 typ: scena
 slug: ukrece-kark
 tytul: U.K. — Ukręcę kark
-epizod: uk
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-10"
 kolejnosc: 51
 streszczenie: "Na drugim poziomie kasyna Faust zauważa, że kontroluje go inna organizacja; mariachi Los Mariachis dopominają się o uśmiech i kapelusz, Ryōshū tłumaczy swoje spojrzenie jako U.K. — „Ukręcę kark. Tyle znaczy.” — a gdy mariachi pytają Dantego o wskazówkę godzinową czy minutową, Kierownik potwierdza: „…Ryōshū, gotowa?”."
@@ -66,7 +66,7 @@ interpretacje:
 {{opracowanie
 ### U.K. — Ukręcę kark
 
-[[faust|Faust]] otwiera salon konstatacją: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.” — i rzeczywiście przywita ich nie ochrona [[j-corp|J Corp.]], lecz [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]] z „zasadami na tym poziomie”: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!”. [[ryoshu|Ryōshū]] odbiera ich spojrzenia po swojemu: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.”. [[dante|Dante]] próbuje jeszcze zażegnać bójkę („może zamiast od razu wszczynać bójkę…”), ale mariachi dostrzegają jego zegarową głowę i zaczynają głośniej: „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Kierownik przyjmuje bojową gotowość partnerki: „…Ryōshū, gotowa?” — „Oczywiście. Dante.” ([[uk|U.K.]]; [[kasyno-poziom-2|Kasyno — poziom 2]]; [[los-mariachis|Los Mariachis]]).
+[[faust|Faust]] otwiera salon konstatacją: „Atmosfera się zmieniła. Wygląda na to, że poziom 2 kontroluje inna organizacja.” — i rzeczywiście przywita ich nie ochrona [[j-corp|J Corp.]], lecz [[wesoly-mariachi|mariachi]] [[los-mariachis|Los Mariachis]] z „zasadami na tym poziomie”: „Jak już musicie łazić z ponurą miną, to chociaż zasłońcie ją kapeluszem!”. [[ryoshu|Ryōshū]] odbiera ich spojrzenia po swojemu: „Czemu gadając, gapisz się na mnie? Chcesz U.K.?”, i sama sobie odpowiada: „Ukręcę kark. Tyle znaczy.”. [[dante|Dante]] próbuje jeszcze zażegnać bójkę („może zamiast od razu wszczynać bójkę…”), ale mariachi dostrzegają jego zegarową głowę i zaczynają głośniej: „Z tym tu jest gorzej. Co ci robi za oczy, wskazówka godzinowa czy minutowa?”. Kierownik przyjmuje bojową gotowość partnerki: „…Ryōshū, gotowa?” — „Oczywiście. Dante.” ([[canto-ii-niekochajaca|U.K.]]; [[kasyno-poziom-2|Kasyno — poziom 2]]; [[los-mariachis|Los Mariachis]]).
 }}
 
 {{opracowanie

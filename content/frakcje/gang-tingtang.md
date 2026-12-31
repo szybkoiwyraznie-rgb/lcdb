@@ -6,7 +6,7 @@ rodzaj: syndykat
 siedziba: wieza-samochodow
 dzielnice: [dystrykt-10, zaulki]
 postacie: [tingtangowiec-z-wiejskim-akcentem, tingtangowiec-zgrywajacy-twardziela]
-epizody: [doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry]
+rozdzialy: [canto-ii-niekochajaca]
 watki: [skarb-u-kresu-piekla]
 pojecia: [moc-zyczen, osobliwosc]
 tagi: [tingtang, j-corp, kasyno, zaulki]

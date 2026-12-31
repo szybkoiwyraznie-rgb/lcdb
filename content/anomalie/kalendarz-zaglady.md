@@ -22,7 +22,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Na końcu drugiego piętra [[etap-filia-d-02|Filii D-02]], w Bloku Anomalii krytycznych, stoi Kalendarz Zagłady. To największy przeciwnik piętra. Przy nim stoją [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]] i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W scenach nikt go nie nazywa. Na następnym piętrze [[dante|Dante]] mówi jednak: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać” ([[moje-wspomnienia|Moje wspomnienia]]).
+Na końcu drugiego piętra [[canto-i-nieprzynalezny|Filii D-02]], w Bloku Anomalii krytycznych, stoi Kalendarz Zagłady. To największy przeciwnik piętra. Przy nim stoją [[gliniana-lalka-zaglady|Gliniane Lalki Zagłady]] i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W scenach nikt go nie nazywa. Na następnym piętrze [[dante|Dante]] mówi jednak: „Takiej Anomalii jak na poprzednim piętrze nie chcę więcej oglądać” ([[moje-wspomnienia|Moje wspomnienia]]).
 }}
 
 {{opracowanie

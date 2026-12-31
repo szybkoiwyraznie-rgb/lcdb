@@ -2,7 +2,7 @@
 typ: scena
 slug: czas-ktory-da-sie-cofnac
 tytul: Czas, który da się cofnąć
-epizod: pantera-lew-i-wilk
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-1b"
 kolejnosc: 2
 streszczenie: "Przybysze z autobusu przegrywają walkę i padają jeden po drugim, a Dante — bez wspomnień i bez planu — czeka na śmierć. Ratuje go nieznajomy o czerwonych oczach, który okalecza Lwa i Wilka, każe Panterze zabrać rannych i odejść, a Dantemu zapowiada „czas, który da się cofnąć”. Okupione to zostaje bólem, pod którym ciała poległych odzyskują dawny kształt."

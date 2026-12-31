@@ -25,7 +25,7 @@ function scenyWgRozdzialow(slug) {
   const dane = dajDane();
   const wynik = new Map();
   for (const sc of wystapieniaStrony(slug)) {
-    const roz = dane.strony[sc.epizod]?.rozdzial ?? null;
+    const roz = sc.rozdzial ?? null;
     if (!wynik.has(roz)) wynik.set(roz, []);
     wynik.get(roz).push(sc);
   }
@@ -54,9 +54,9 @@ function listaEtapowWalkiHtml(starcia) {
     <summary>Etapy walki — ${starcia.length}</summary>
     <ol class="lista-scen-zrodlowa">
       ${starcia.map((st) => {
-        const epizod = st.epizod ? strony[st.epizod] : null;
-        const nazwa = epizod
-          ? `<a href="${hrefDlaSlug(epizod.slug, 'epizod')}"><strong>${escapeHtml(epizod.tytul)}</strong></a>`
+        const rozdzial = st.rozdzial ? strony[st.rozdzial] : null;
+        const nazwa = rozdzial
+          ? `<a href="${hrefDlaSlug(rozdzial.slug, 'rozdzial')}"><strong>${escapeHtml(rozdzial.tytul)}</strong></a>`
           : `<strong>Etap ${escapeHtml(st.etap)}</strong>`;
         const ciosy = (st.ciosy ?? []).length > 0
           ? `<p class="meta">Ciosy: ${st.ciosy.map(escapeHtml).join(', ')}</p>`

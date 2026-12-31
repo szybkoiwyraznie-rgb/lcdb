@@ -2,7 +2,7 @@
 typ: scena
 slug: pierwszy-znalazca
 tytul: Pierwszy znalazca
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-1b"
 kolejnosc: 124
 streszczenie: "Faust ogłasza, że mają klienta. Vergilius tłumaczy, dlaczego interesuje ich kolejna Gałąź na terenie tego samego Skrzydła."

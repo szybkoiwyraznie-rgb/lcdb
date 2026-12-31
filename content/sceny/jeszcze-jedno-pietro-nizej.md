@@ -2,7 +2,7 @@
 typ: scena
 slug: jeszcze-jedno-pietro-nizej
 tytul: Jeszcze jedno piętro niżej
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11h"
 kolejnosc: 27
 streszczenie: "Grzesznicy schodzą piętro niżej. Faust mówi, że na każdym piętrze filii rządzi jakaś Anomalia. Gregor pyta, skąd to wie, a Yuri zdradza, że rozpoznanie robi zespół Before. Outis każe oczyścić każde piętro, a Faust znów każe Dantemu spojrzeć na gwiazdę."

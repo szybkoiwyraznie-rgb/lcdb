@@ -12,13 +12,12 @@ import { czasBazy, dajDane } from './data.js';
  * Jedna lista działów dla obu nawigacji: górnej belki na podstronach i kafli na stronie głównej.
  * Zestaw jest sumą obu dawnych (belka miała 13 pozycji, kafle 15) — 17 linków, bez dubli.
  * Kolejność jest porządkiem czytania: najpierw szkielet opowieści (chronologia, rozdziały,
- * epizody, sceny, wątki), potem ludzie i organizacje, potem świat, na końcu odczytania.
+ * sceny, wątki), potem ludzie i organizacje, potem świat, na końcu odczytania.
  * `typ` służy kaflom (liczba pozycji, klasa CSS), `klucz` — podświetleniu w belce.
  */
 export const MENU = [
   { href: '#/chronologia', etykieta: 'Chronologia', klucz: 'chronologia', typ: 'chronologia', opis: 'Pieśń po pieśni, od prologu do ostatniej opowiedzianej sceny', grupa: 'Opowieść' },
   { href: '#/rozdzialy', etykieta: 'Rozdziały', klucz: 'rozdzial', typ: 'rozdzial', grupa: 'Opowieść', opis: 'Pieśni, interludia i krótkie opowieści z drogi przez Miasto' },
-  { href: '#/epizody', etykieta: 'Epizody', klucz: 'epizod', typ: 'epizod', grupa: 'Opowieść', opis: 'Kolejne przystanki i zamknięte etapy podróży' },
   { href: '#/sceny', etykieta: 'Sceny', klucz: 'scena', typ: 'scena', grupa: 'Opowieść', opis: 'Dosłowne rozmowy, zdarzenia i ich odczytanie' },
   { href: '#/watki', etykieta: 'Wątki', klucz: 'watek', typ: 'watek', grupa: 'Opowieść', opis: 'Pytania, obietnice i tajemnice biegnące przez rozdziały' },
   { href: '#/grzesznicy', etykieta: 'Grzesznicy', klucz: 'grzesznicy', typ: 'grzesznicy', grupa: 'Ludzie', opis: 'Dwunastka z autobusu, ich akta, Tożsamości i podróż' },
@@ -52,7 +51,6 @@ export function menuZgrupowane() {
 
 export const NAZWY_TYPU = {
   rozdzial: { j: 'Rozdział', m: 'Rozdziały', o: ['rozdział', 'rozdziały', 'rozdziałów'] },
-  epizod: { j: 'Epizod', m: 'Epizody', o: ['epizod', 'epizody', 'epizodów'] },
   scena: { j: 'Scena', m: 'Sceny', o: ['scena', 'sceny', 'scen'] },
   watek: { j: 'Wątek', m: 'Wątki', o: ['wątek', 'wątki', 'wątków'] },
   postac: { j: 'Postać', m: 'Postacie', o: ['postać', 'postacie', 'postaci'] },
@@ -84,18 +82,6 @@ export function odmiana(liczba, [jedna, dwieCztery, piec]) {
 
 /** Przyjazne czytelnikowi etykiety wszystkich wartości słownikowych schematu. */
 export const NAZWY_RODZAJU = {
-  // rodzaj_rozdzialu
-  prolog: 'prolog',
-  canto: 'pieśń',
-  intervallo: 'interludium',
-  opowiadanie: 'krótka opowieść',
-  // rodzaj epizodu
-  glowny: 'wątek główny',
-  poboczny: 'opowieść poboczna',
-  wspomnienie: 'wspomnienie',
-  lustro: 'świat lustrzany',
-  obserwacja: 'zapis obserwacji',
-  spotkanie: 'spotkanie',
   // rodzaj_watku i stan wątku
   osobisty: 'historia osobista',
   motyw: 'motyw',

@@ -2,7 +2,7 @@
 typ: scena
 slug: kwadraty-piec-centymetrow
 tytul: Kwadraty. Pięć centymetrów
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "7c"
 kolejnosc: 109
 streszczenie: "Sinclair rzuca fartuchem. Outis zajmuje jego miejsce, a w drużynie Gregora Meursault rozstrzyga spory o kształt ziemniaków i naturę spalenizny."

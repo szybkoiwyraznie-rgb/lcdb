@@ -7,7 +7,6 @@ stan: w-toku
 postacie: [dante, outis, sinclair, kromer, meursault, effie, dongrang, don-quixote, heathcliff, ran, yi-sang, gregor, samjo]
 sceny: [zasada-pierwsza, gwiazda-prawdy, oczyszczenie, odwaga, pozoga, filia-k-02, uraz-kromer, znany-bol, koniec-petli, najlepszy-pracownik, skad-bierze-sie-czas, dziura, propozycja-pracy]
 rozdzialy: [canto-i-nieprzynalezny, canto-iii-unikajacy, canto-iv-niezmienny]
-epizody: [brum-brum, etap-filia-d-02, gniazdo-k-corp, klient-i-galaz]
 pojecia: [cofanie-zegara, protezy, herezja]
 tagi: [bol, czlowieczenstwo]
 konteksty: [agamemnon]

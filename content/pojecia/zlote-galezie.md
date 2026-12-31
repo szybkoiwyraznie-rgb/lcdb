@@ -110,7 +110,7 @@ Objaśnienia spisane dla Kierownika stawiają Złote Gałęzie w samym centrum m
 }}
 
 {{opracowanie
-[[kawalek-papieru|Winda z prywatnej sali]] prowadzi do kopalni pod kasynem. To tutaj, w [[filia-j-03|Filii J-03]], wyprawa odnajduje Gałąź za [[wnetrze-lodowego-zamku|bryłami lodu]]. Miejsce odnalezienia znamy, choć nikt nie opowiada, jak Gałąź tam trafiła.
+[[kawalek-papieru|Winda z prywatnej sali]] prowadzi do kopalni pod kasynem. To tutaj, w [[canto-ii-niekochajaca|Filii J-03]], wyprawa odnajduje Gałąź za [[wnetrze-lodowego-zamku|bryłami lodu]]. Miejsce odnalezienia znamy, choć nikt nie opowiada, jak Gałąź tam trafiła.
 }}
 
 {{opracowanie

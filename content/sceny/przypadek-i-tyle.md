@@ -2,7 +2,7 @@
 typ: scena
 slug: przypadek-i-tyle
 tytul: Przypadek i tyle
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19b"
 kolejnosc: 59
 streszczenie: "Dłużnicy „po prostu w milczeniu machali dalej kilofami: zostało im jeszcze 47 900 000 uderzeń”, a zamieszanie pozwala oddziałowi zejść niżej. Gregor: „Wychodzi na to, że dłużnicy nam pomogli.”, Rodion kwituje z obojętną miną: „Przypadek i tyle.”"

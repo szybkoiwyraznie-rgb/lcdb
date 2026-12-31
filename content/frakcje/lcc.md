@@ -5,7 +5,7 @@ tytul: LCC
 skrot: LCC
 rodzaj: wydzial
 postacie: [saude, effie, ishmael, ryoshu, rodion]
-epizody: [lombard, doskonal-plan, wszy, jestesmy-z-limbu, wieza-z-aut, kanister-zyczen, automaty-do-gry, performans, powitanie, ozor, zwyciezca, gniazdo-k-corp, klient-i-galaz]
+rozdzialy: [canto-ii-niekochajaca, canto-iii-unikajacy, canto-iv-niezmienny]
 watki: [skarb-u-kresu-piekla, kamery-w-gniezdzie]
 tagi: [lcc, limbus-company, canto-ii]
 interpretacje:

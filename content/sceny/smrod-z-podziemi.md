@@ -2,7 +2,7 @@
 typ: scena
 slug: smrod-z-podziemi
 tytul: Smród z podziemi
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11a"
 kolejnosc: 20
 streszczenie: "Grzesznicy schodzą do filii L Corp. w Dystrykcie 4. Faust przypomina, że kto tu zginie, nie wróci do życia, czego Fikserzy nie rozumieją. Między świeżymi zwłokami Rodion straszy Gregora martwym robakiem. Yuri z ulgą stwierdza, że zabici nie są pracownikami Lobotomy Corporation, a Ishmael opowiada o Lobotomy Dream i Enkephalin Rush. Yi Sang jest rozmowniejszy niż zwykle, a Outis zapomina się i komenderuje jak kapitan."

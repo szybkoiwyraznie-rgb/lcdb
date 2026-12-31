@@ -2,7 +2,7 @@
 typ: scena
 slug: kawalek-papieru
 tytul: Kawałek papieru
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19"
 kolejnosc: 58
 streszczenie: "W windzie Rodion wyjaśnia, jak podpuściła Szefa Ekipy Tieqiu. W kopalni zwycięzcy nie mają czym potwierdzić tożsamości. Gregor próbuje przekonać do buntu dłużnika, który nie może zgubić rachuby uderzeń."

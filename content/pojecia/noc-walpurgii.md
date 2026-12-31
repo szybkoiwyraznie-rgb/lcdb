@@ -24,6 +24,18 @@ Dwa zastrzeżenia w tym zapisku są ważniejsze niż sam okres. Pierwsze: powią
 Zapis mówi o niej raz jak o „okresie”, który „nadchodzi od czasu do czasu”, a raz jak o czymś, co ma przebieg — „następna Noc Walpurgii może wyglądać inaczej niż ta”. Pierwsza wersja sugeruje zjawisko kalendarzowe, druga wydarzenie, które ktoś przygotowuje. Kronika zna tylko jedną i nie pokazała ani jej początku, ani końca ([[tozsamosci|Tożsamości]]; [[faust|Faust]]).
 }}
 
+{{opracowanie
+W Minis V Faust wprost ogłasza Noc Walpurgii: „nadeszła ta Noc”. Zakres wydobycia, dotąd trzy lata wstecz i w przód od chwili obecnej, rozszerza się do dziesięciu lat, a może więcej ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]). Faust dodaje, że każda Noc Walpurgii rządzi się własnymi prawami, więc nie da się wydobyć wszystkich możliwości.
+}}
+
+{{opracowanie
+Faust nazywa Noc Walpurgii „świętem, które nadchodzi od czasu do czasu. Na razie”. To przemawia za cyklicznością. Vergilius podsumowuje, że alarm nie oznacza nagłej sytuacji, więc Grzesznicy czekają dalej.
+}}
+
+{{opracowanie
+W tej samej scenie Don Quixote pyta, czy Noc sięgnie po Tożsamości dawnych Fikserów i legendarnej Szkarłatnej Mgły. Faust uważa prawdopodobieństwo za bardzo niskie, ale go nie wyklucza. Dla Faust Noc obejmuje też światy nierozerwalnie splecione z tym światem, a typowym przykładem jest okres centrali Lobotomy Corporation sprzed „Białych Nocy i Ciemnych Dni”.
+}}
+
 ## W notatkach Dantego
 
 {{dostawa

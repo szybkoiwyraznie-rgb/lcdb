@@ -2,7 +2,7 @@
 typ: scena
 slug: ja-zawsze-mialam-szczescie
 tytul: Ja zawsze miałam szczęście
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11f"
 kolejnosc: 25
 streszczenie: "Aya żartuje, że dziura w brzuchu to szybka śmierć i fart. W tej samej chwili macka wystrzeliwuje ze ściany i przebija jej brzuch. Yuri płacze nad koleżanką, a Faust rozpoznaje atak Anomalii. Dante mówi, że Fikserów nie wskrzesi, i każe szykować się do walki, a Outis prowadzi okrążenie."

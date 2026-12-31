@@ -9,11 +9,12 @@ import { dajStrone } from './data.js';
 import { escapeHtml } from './markdown.js';
 import { renderHome } from './render-home.js';
 import { renderChronologia } from './chronologia.js';
-import { renderRozdzialy, renderRozdzial, renderEpizod } from './render-epizod.js';
+import { renderRozdzialy, renderRozdzial } from './render-rozdzial.js';
 import { renderScena } from './render-scena.js';
 import { renderEncja } from './render-encja.js';
 import { renderGrzesznicy, renderGrzesznik, renderTozsamosc, renderEgo, pasekGrzesznika } from './render-grzesznicy.js';
 import { renderPodrozRozdzialu, oznaczenieRozdzialu } from './render-podroz.js';
+import { renderEtapyRozdzialu } from './render-etapy.js';
 import { hrefPodrozy } from './links.js';
 import { renderPostac } from './render-postac.js';
 import { renderPrzeciwnik } from './render-przeciwnik.js';
@@ -42,11 +43,6 @@ export function wyrenderujWidok(dopasowanie) {
       tytulStrony(r?.tytul ?? 'Rozdział');
       return renderRozdzial(parametry.slug);
     }
-    case 'epizod': {
-      const ep = dajStrone(parametry.slug);
-      tytulStrony(ep?.tytul ?? 'Epizod');
-      return renderEpizod(parametry.slug);
-    }
     case 'scena': {
       const sc = dajStrone(parametry.slug);
       tytulStrony(sc?.tytul ?? 'Scena');
@@ -61,6 +57,11 @@ export function wyrenderujWidok(dopasowanie) {
       if (en && en.typ === 'ego' && parametry.typ === 'ego') return renderEgo(en);
       if (en && czyKartaPrzeciwnika(en) && en.typ === parametry.typ) return renderPrzeciwnik(en);
       return renderEncja(parametry.typ, parametry.slug);
+    }
+    case 'rozdzial-etapy': {
+      const r = dajStrone(parametry.slug);
+      tytulStrony(r ? `Etapy: ${r.tytul}` : 'Etapy');
+      return renderEtapyRozdzialu(parametry.slug);
     }
     case 'podroz': {
       // Podróż postaci w jednym rozdziale (ADR 0028).
@@ -102,8 +103,8 @@ export function wyrenderujWidok(dopasowanie) {
 
 function aktywnyKluczMenu(dopasowanie) {
   const { nazwa, parametry } = dopasowanie;
-  if (nazwa === 'chronologia' || nazwa === 'scena' || nazwa === 'epizod') return 'chronologia';
-  if (nazwa === 'rozdzialy' || nazwa === 'rozdzial') return 'rozdzial';
+  if (nazwa === 'chronologia' || nazwa === 'scena') return 'chronologia';
+  if (nazwa === 'rozdzialy' || nazwa === 'rozdzial' || nazwa === 'rozdzial-etapy') return 'rozdzial';
   if (nazwa === 'hipotezy') return 'hipotezy';
   if (nazwa === 'tagi') return 'tagi';
   if (nazwa === 'grzesznicy') return 'grzesznicy';

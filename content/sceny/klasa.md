@@ -2,7 +2,7 @@
 typ: scena
 slug: klasa
 tytul: Klasa
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22h"
 kolejnosc: 91
 streszczenie: "Ciąg dalszy wspomnienia Sinclaira: proteza siostry i ojca zmieniają domowe śniadania w milczenie, a Kromer proponuje układ — ona pomoże mu uniknąć zabiegu, on spełni jej prośbę. Do równoległej klasy przychodzi Demian, który mówi o śnie z drabiną i o Peryferiach, a Kromer żąda klucza do piwnicy."

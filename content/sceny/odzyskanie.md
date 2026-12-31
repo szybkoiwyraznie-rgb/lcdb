@@ -2,7 +2,7 @@
 typ: scena
 slug: odzyskanie
 tytul: Odzyskanie
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-15a"
 kolejnosc: 141
 streszczenie: "Shrenne sprowadza Fikserów. Gdy napastnicy się wycofują, Dongrang i Shrenne wyjaśniają, dlaczego chcą osobiście wrócić do filii."

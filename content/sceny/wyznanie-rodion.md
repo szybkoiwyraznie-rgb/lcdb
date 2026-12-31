@@ -2,7 +2,7 @@
 typ: scena
 slug: wyznanie-rodion
 tytul: Wyznanie Rodion
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19f"
 kolejnosc: 63
 streszczenie: "Rodion przyznaje, że zabiła poborczynię. Sonya przypomina jej o zemście Środkowego Palca i proponuje świat bez głodu. Rodion odmawia."

@@ -2,7 +2,7 @@
 typ: scena
 slug: organizacja-terrorystyczna
 tytul: Organizacja terrorystyczna
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-10"
 kolejnosc: 139
 streszczenie: "Po wybuchach na piętrze badaczy Grzesznicy rozpoznają ochronę z punktu kontrolnego. Tym razem stoją po tej samej stronie przeciw maszynom Sojuszu Wyzwolenia Techniki."

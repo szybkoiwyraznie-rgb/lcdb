@@ -37,6 +37,10 @@ Pojazd, który wjeżdża do [[ciemny-las|ciemnego lasu]] w chwili, gdy [[wilk|Wi
 Na pytanie Dantego, „co to w ogóle za autobus”, Faust odpowiada, że to „magiczny autobus, który zawiezie nas, dokądkolwiek zechcemy” — i od razu przyznaje, że to odpowiedź na uspokojenie. Rąbka prawdy uchyla dopiero w drodze: pyta, czy ktoś sądził, że zbudowała go „wyłącznie jako środek transportu”, a jego silnik „spożywa” paliwo (zob. niżej, *Głód*). W pierwszych słowach prologu Dante wymienia autobus obok zegarowej głowy jako jedyne, co mu zostało.
 }}
 
+{{opracowanie
+Po nocnym alarmie Faust wyjaśnia, że sygnał, który silnik włącza po wykryciu fluktuacji, oznacza zarazem pojawienie się nowych drzwi w korytarzu. Odrzuca przy tym określenie „rzęch”: silnik nie jest rzęchem i nie wykonuje czynności jedzenia, a po rozebraniu na części wszystko da się naprawić ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]). W Nocy Walpurgii alarm jest głośniejszy, a światło zielone ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## Mefi
 
 {{opracowanie

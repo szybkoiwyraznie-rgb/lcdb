@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Pigritiae to druga z trójcy istot grzechu w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się na piętrze 1, w Korytarzu izolatek 2, w parze z [[peccatulum-gulae|Peccatulum Gulae]], a następnie wraca dwukrotnie na piętrze 3, na Linii obrony 23-7 — raz z oboma pozostałymi Peccatulami, a raz u boku [[peccatulum-irae|Peccatulum Irae]].
+Peccatulum Pigritiae to druga z trójcy istot grzechu w etapie [[canto-i-nieprzynalezny|Filia D-02]]. Pojawia się na piętrze 1, w Korytarzu izolatek 2, w parze z [[peccatulum-gulae|Peccatulum Gulae]], a następnie wraca dwukrotnie na piętrze 3, na Linii obrony 23-7 — raz z oboma pozostałymi Peccatulami, a raz u boku [[peccatulum-irae|Peccatulum Irae]].
 
 Jej ciosy oddają bezwład i ociężałość: zamiast ścigać ofiarę, toczy się ku niej i zamyka ją w gnuśnym uścisku.
 }}
@@ -66,9 +66,9 @@ Peccatulum Pigritiae to lenistwo, więc i Gnuśny uścisk ma padać bez pośpiec
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, w parze z Peccatulum Gulae; oraz na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach (raz z Peccatulum Gulae i Peccatulum Irae, raz z samym Peccatulum Irae).
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 1, w Korytarzu izolatek 2, w parze z Peccatulum Gulae; oraz na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach (raz z Peccatulum Gulae i Peccatulum Irae, raz z samym Peccatulum Irae).
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ### Canto II

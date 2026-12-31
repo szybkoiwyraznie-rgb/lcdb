@@ -28,7 +28,7 @@ Obrona zachowała dawną nazwę. Zamiast słów słychać teraz Kiiik i Kiiiik.
 ### Intervallo I
 
 {{opracowanie
-Dwaj są na miejscu od początku drugiego starcia. Potem jeszcze dwa razy przychodzi po jednym. ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+Dwaj są na miejscu od początku drugiego starcia. Potem jeszcze dwa razy przychodzi po jednym. ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 {{opracowanie

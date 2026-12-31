@@ -87,7 +87,7 @@ Ciosy mieszają fabrykę z zabawą: Czas zarabiać! i Zarabiajmy! wyznaczają pr
 ### Canto II
 
 {{opracowanie
-- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 18 „Wysunięta baza” (sektor 9), główne starcie piętra u boku [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]] (dwie) i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]] (jedna).
+- [[canto-ii-niekochajaca|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 18 „Wysunięta baza” (sektor 9), główne starcie piętra u boku [[czarujace-rozowe-trzewiki|Czarujących Różowych Trzewików]] (dwie) i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]] (jedna).
 }}
 
 ## Nazwa

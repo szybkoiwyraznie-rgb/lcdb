@@ -46,6 +46,10 @@ Według [[don-quixote|Don Quixote]] Fikserzy to „obrońcy Miasta”, a ona sam
 Akta Grzeszników patrzą na Fikserów chłodniej. Piszą, że Don Quixote kolekcjonuje wszystko, co z nimi związane, i jest „zatopiona w roli Fiksera sprawiedliwości”, a w nawiasie pytają, czy coś takiego „w ogóle kiedykolwiek istniało”. Obraz Fikserów jako obrońców jest więc na razie tylko jej obrazem.
 }}
 
+{{opracowanie
+Don Quixote w Nocy Walpurgii pyta, czy silnik wydobędzie Tożsamości Fikserów, „co niegdyś wielce się wsławili”. Wspomina też o legendarnej Szkarłatnej Mgle, najpotężniejszej, jak mówi, Fikserce. Faust uważa, że prawdopodobieństwo jest bardzo niskie, ale nie wyklucza tego ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## Bohaterowie czy pensyjka
 
 {{dostawa

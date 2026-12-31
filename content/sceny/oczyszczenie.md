@@ -2,7 +2,7 @@
 typ: scena
 slug: oczyszczenie
 tytul: Oczyszczenie
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-15"
 kolejnosc: 82
 streszczenie: "W kącie Calw piętrzą się protezy jak na wysypisku, a Inkwizycja polewa je olejem i podpala — „Nasiąknij ludzkim olejem, ciało heretyka”. Meursault przyznaje pierwszy raz, że był pracownikiem N Corp. i że działa według rozkazu, Hong Lu pyta, czy Dante jest jeszcze człowiekiem, a Faust odmawia informacji o jego przeszłości."

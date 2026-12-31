@@ -2,7 +2,7 @@
 typ: scena
 slug: dwunastu-grzesznikow
 tytul: Dwunastu Grzeszników
-epizod: prezentacja
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-2a"
 kolejnosc: 3
 streszczenie: "Dante budzi się w autobusie Mephistopheles. Mężczyzna o czerwonych oczach przedstawia się jako Vergilius, a kierowczyni jako Charon. Faust wyjaśnia, że mowę Dantego słyszą tylko Grzesznicy, a potem cała dwunastka przedstawia się nowemu Kierownikowi — każde na swój sposób."

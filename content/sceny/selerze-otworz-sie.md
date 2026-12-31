@@ -2,7 +2,7 @@
 typ: scena
 slug: selerze-otworz-sie
 tytul: Selerze, otwórz się
-epizod: nocny-postoj
+rozdzial: minis-i
 numer_sceny: "1c"
 kolejnosc: 118
 streszczenie: "Charon i Vergilius stają przed Tylnymi Drzwiami. Grzesznicy czekają, aż Dante pozwoli im skończyć pracę."

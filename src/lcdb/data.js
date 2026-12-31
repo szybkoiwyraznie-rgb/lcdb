@@ -9,10 +9,11 @@ import { odsylaczeStrony, sortujSceny, TYPY_STRON, czyGrzesznik } from './regist
 
 const PUSTE = {
   strony: {},
+  etapy: {},
   backlinki: {},
   tagi: {},
   statystyki: {
-    rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
+    rozdzial: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
     dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, przeciwnik: 0, anomalia: 0, grzesznik: 0, powiazania: 0,
   },
   postep: null,
@@ -54,14 +55,9 @@ export function listaRozdzialow() {
   return stronyTypu('rozdzial').sort((a, b) => (a.numer ?? 0) - (b.numer ?? 0));
 }
 
-export function epizodyRozdzialu(slugRozdzialu) {
-  return stronyTypu('epizod')
-    .filter((z) => z.rozdzial === slugRozdzialu)
-    .sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
-}
-
-export function scenyEpizodu(slugEpizodu) {
-  return sortujSceny(stronyTypu('scena').filter((s) => s.epizod === slugEpizodu));
+/** Sceny rozdziału w kolejności opowieści (ADR 0045: scena leży bezpośrednio w rozdziale). */
+export function scenyRozdzialu(slugRozdzialu) {
+  return sortujSceny(stronyTypu('scena').filter((s) => s.rozdzial === slugRozdzialu));
 }
 
 export function wszystkieSceny() {
@@ -114,7 +110,6 @@ export function powiazaniaStrony(slug) {
     grupy[t].sort((a, b) => {
       if (t === 'scena') return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
       if (t === 'rozdzial') return (a.numer ?? 0) - (b.numer ?? 0);
-      if (t === 'epizod') return (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0);
       return String(a.tytul).localeCompare(String(b.tytul), 'pl');
     });
   }

@@ -2,7 +2,7 @@
 typ: scena
 slug: wiek-czlowieka
 tytul: Wiek człowieka
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-16a"
 kolejnosc: 143
 streszczenie: "W filii Dongrang mówi o energii z ludzkiej podświadomości i końcu ery człowieka. Dante nie ma jak go dopytać."
@@ -62,4 +62,8 @@ Ryōshū chciałaby ciszy dla sztuki, Outis dla zachowania czujności. Tymczasem
 
 {{opracowanie
 Dyrektor ogłasza nadejście ery najlepszych umysłów. Wybiera przy tym tego samego słuchacza, któremu [[rekrutacja|zwierzał się w holu]]. Dante chciałby wiedzieć, czym właściwie była era człowieka. Zamiast odpowiedzi słyszy, jak bardzo dyrektor cieszy się z ich przybycia. Kiedy wreszcie Dongrang prosi o ciszę, Kierownik wie dokładnie, kto powinien zamilknąć.
+}}
+
+{{model pewnosc=50 pytanie="Czy Dongrang mówi o Anomaliach jako o źródle energii dla K Corp.?"
+[[dongrang|Dongrang]] nazywa Anomalie „nowym źródłem energii z ludzkiej podświadomości” i przyznaje, że sam by na to nie wpadł. [[dante|Dante]] pyta o „erę człowieka”, a odpowiedzi nie dostaje. Czy Dział Ulepszania Zasobów Żywności rzeczywiście wykorzystuje Anomalie jako energię, czy to tylko entuzjazm dyrektora?
 }}

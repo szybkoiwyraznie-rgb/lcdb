@@ -26,7 +26,7 @@ utworzono: 2026-11-30
 ## Opis
 
 {{opracowanie
-Na pierwszym piętrze macka ze ściany przebija brzuch [[aya|Ayi]]. [[dante|Dante]] dostrzega pnącza i ogromny cień. W [[etap-filia-d-02|Łączniku Zespołu Informacji]] naprzeciw Grzeszników staje samo Jabłko Hebanowej Królowej. Dlatego właśnie z nim można powiązać [[ja-zawsze-mialam-szczescie|śmierć Ayi]], choć nikt z obecnych nie podaje nazwy napastnika.
+Na pierwszym piętrze macka ze ściany przebija brzuch [[aya|Ayi]]. [[dante|Dante]] dostrzega pnącza i ogromny cień. W [[canto-i-nieprzynalezny|Łączniku Zespołu Informacji]] naprzeciw Grzeszników staje samo Jabłko Hebanowej Królowej. Dlatego właśnie z nim można powiązać [[ja-zawsze-mialam-szczescie|śmierć Ayi]], choć nikt z obecnych nie podaje nazwy napastnika.
 }}
 
 {{opracowanie
@@ -128,7 +128,7 @@ Są też dwie chwile, w których któryś z Grzeszników może zmierzyć się z 
 ### Canto I
 
 {{opracowanie
-Grzesznicy walczą z nią raz, na pierwszym piętrze [[etap-filia-d-02|Filii D-02]], w Łączniku Zespołu Informacji. To największy przeciwnik tego piętra. Walka zaczyna się od śmierci Ayi ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]), a kończy jajem w kącie ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Jajo zabierze teraz osobny dział [[limbus-company|Limbus Company]], zespół After.
+Grzesznicy walczą z nią raz, na pierwszym piętrze [[canto-i-nieprzynalezny|Filii D-02]], w Łączniku Zespołu Informacji. To największy przeciwnik tego piętra. Walka zaczyna się od śmierci Ayi ([[ja-zawsze-mialam-szczescie|Ja zawsze miałam szczęście]]), a kończy jajem w kącie ([[anomalie-nie-umieraja|Anomalie nie umierają]]). Jajo zabierze teraz osobny dział [[limbus-company|Limbus Company]], zespół After.
 }}
 
 ## Nazwa

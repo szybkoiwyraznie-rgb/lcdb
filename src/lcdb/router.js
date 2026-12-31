@@ -1,5 +1,5 @@
 /**
- * Router hashowy SPA (`#/rozdzial/:slug`, `#/scena/:slug#kotwica`, `#/sceny?epizod=…`).
+ * Router hashowy SPA (`#/rozdzial/:slug`, `#/scena/:slug#kotwica`, `#/sceny?rozdzial=…`).
  *
  * Drugi `#` w adresie (np. `#/scena/las-mroku#sc-przebudzenie` lub `#/postac/dante#hip-zegar`)
  * jest kotwicą wewnątrz strony, nie częścią sluga trasy.
@@ -64,12 +64,15 @@ export function parsujHash(hash = '') {
     }
     const typ = ODWROTNE_TRASY[pierwszy];
     if (typ === 'scena') return { nazwa: 'scena', parametry: { slug: drugi }, zapytanie, kotwica };
-    if (typ === 'epizod') return { nazwa: 'epizod', parametry: { slug: drugi }, zapytanie, kotwica };
     if (typ === 'rozdzial') return { nazwa: 'rozdzial', parametry: { slug: drugi }, zapytanie, kotwica };
     if (typ) return { nazwa: 'encja', parametry: { typ, slug: drugi }, zapytanie, kotwica };
   }
 
   if (segmenty.length === 3) {
+    // Etapy rozdziału (ADR 0046): #/rozdzial/<slug>/etapy.
+    if (pierwszy === TRASY.rozdzial && segmenty[2] === 'etapy') {
+      return { nazwa: 'rozdzial-etapy', parametry: { slug: drugi }, zapytanie, kotwica };
+    }
     // Podróż postaci w jednym rozdziale (ADR 0028): #/postac/<slug>/<slug-rozdziału>.
     if (pierwszy === TRASY.postac) {
       return { nazwa: 'podroz', parametry: { slug: drugi, rozdzial: segmenty[2] }, zapytanie, kotwica };

@@ -2,7 +2,7 @@
 typ: scena
 slug: lepiej-nie-wiedziec
 tytul: Lepiej nie wiedzieć
-epizod: etap-trojka
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-7a"
 kolejnosc: 15
 streszczenie: "Charon nie zna kierunków, więc Yuri i Sinclair uczą ją czytać mapę. Gregor wspomina, że Gniazda posyłały kiedyś na wojnę każdego, kto umiał utrzymać nóż, i radzi Dantemu, by nie wiedział tego, czego może nie wiedzieć. Na drodze staje herszt zbirów, który mści się za kumpli wpakowanych do autobusu."

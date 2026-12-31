@@ -2,7 +2,7 @@
 typ: scena
 slug: piec-szans
 tytul: Pięć szans
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "5b"
 kolejnosc: 106
 streszczenie: "Yi Sang odczytuje liczby jako dwie wykorzystane szanse z pięciu. Gregor szuka kucharza, a Don Quixote bezskutecznie zgłasza się do pracy."

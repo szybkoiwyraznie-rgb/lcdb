@@ -317,7 +317,7 @@ Po porażce Meursaulta zauważa, że kury nie atakują. Po daniu Outis rezygnuje
 Widzi obrazy, których sam nigdy nie przeżył. Bierze je za wspomnienia gospodarza. Tym razem słyszy nawet początek przepisu, którego kucharz nie umie już odtworzyć ([[podkladka-pod-ramen|Podkładka pod ramen]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Chce przepisać do [[lcb-pda|LCB-PDA]] notatki z kartek. Gdyby jeszcze raz zmieniła mu się głowa, wolałby mieć pod ręką objaśnienia nawet najzwyklejszych słów ([[zapiski-dantego|Zapiski Dantego]]).
@@ -413,6 +413,12 @@ Po przegranej siatkówce plażowej [[dante|Dante]] zatrzymuje [[ishmael|Ishmael]
 
 {{opracowanie
 Później [[vergilius|Vergilius]] przekazuje mu, że z Ishmael nie udało się niczego załatwić, i nie zamierza się w tę sprawę wtrącać. Dante zostaje z tym rozstrzygnięciem. Gdy szuka Ishmael w zaułkach, zastaje ją zajętą czymś, czego nie chce wyjaśnić ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Dante zatwierdza koniec pracy Grzeszników i wymienia drzwi za linią zakazu. Po nocnym alarmie wraca z Faust do kierownicy, a na ekranie widzi nowe miejsca. W Nocy Walpurgii zastanawia się, czy nie zrobić wydobycia, jak mówiła Faust ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

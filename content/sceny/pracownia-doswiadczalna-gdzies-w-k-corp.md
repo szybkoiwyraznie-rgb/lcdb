@@ -2,7 +2,7 @@
 typ: scena
 slug: pracownia-doswiadczalna-gdzies-w-k-corp
 tytul: Pracownia doświadczalna gdzieś w K Corp.
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 180
 streszczenie: "Po pożegnaniu z Gubem Yi Sang zostaje sam, a Dongrang przechodzi przez wspomnienia Koła i pracownię K Corp., aż Faust rozpoznaje w nim drogę ku Zniekształceniu jako proces, nie koniec"

@@ -146,7 +146,7 @@ Zanim Meursault dobierze się do niego, klaszcze i proponuje zmianę szefa kuchn
 Słysząc o powrocie do stanu sprzed wynalezienia autobusu, pyta, czy czas się cofa. Yi Sang rozdziela dla niego przeszłość i to, co po niej zostaje ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Śmieszy go, że akurat Ishmael radzi Charon być bardziej elastyczną. Sam nie mówi, co w tym zabawnego. Wyręcza go Heathcliff ([[czwarte-hamowanie|Czwarte hamowanie]]).
@@ -202,6 +202,12 @@ Hong Lu reaguje „Hopsa!” w środku chaotycznej gry na łasze.
 
 {{opracowanie
 [[hong-lu|Hong Lu]] komentuje płonące śmieciokraby, zwracając się do [[gregor|Gregora]]: „Ojej~ Gregor, urządzasz nam pokaz ognia?” ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Hong Lu porównuje karty Tożsamości do kamieni do mahjonga, a Dante wyjaśnia Heathcliffowi, że to on ich używa ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

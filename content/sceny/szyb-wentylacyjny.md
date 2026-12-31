@@ -2,7 +2,7 @@
 typ: scena
 slug: szyb-wentylacyjny
 tytul: Szyb wentylacyjny
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22i"
 kolejnosc: 92
 streszczenie: "Sinclair kradnie rodzicom klucz i schodzi z Kromer do piwnicy, gdzie w wąskim szybie wentylacyjnym czeka coś, czego nie da się nazwać potworem. Kromer patrzy na to upojona, a nazajutrz wręcza mu dwie dziwne monety i oddaje klucz — bo „nie jest nam już potrzebny”."

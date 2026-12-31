@@ -2,7 +2,7 @@
 typ: scena
 slug: zadnego-klamstwa-nie-bylo
 tytul: Żadnego kłamstwa nie było
-epizod: w-droge
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-3"
 kolejnosc: 5
 streszczenie: "Vergilius chwali Dantego, że dowodzi lepiej niż przedtem, i każe jechać dalej, choć prawie wszyscy wrogowie uciekli. Po kolejnej walce Ishmael zarzuca firmie, że okłamała Grzeszników przy podpisywaniu kontraktu, a Faust odpowiada, że kłamstwa nie było: Mephistopheles to nie tylko środek transportu, bo z tego, co spala, Grzesznicy mogą czerpać siłę."

@@ -2,7 +2,7 @@
 typ: scena
 slug: zasada-druga
 tytul: Zasada druga
-epizod: pora-tanca
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-2"
 kolejnosc: 10
 streszczenie: "Po kilku kolejnych męczarniach Dantego w autobusie zapada niemiła cisza. Don Quixote pyta o drugą zasadę, a Vergilius, patrząc na palącą Ryōshū, ogłasza zakaz rzucania petów na podłogę. Mefi staje, bo jest głodny. Vergilius każe Charon mrugać światłami jak reflektorami na scenie i w Zaułkach Dystryktu 4 zwabia napastników. Grzesznicy wysiadają z rozkazem, by nikt z napastników nie zginął."

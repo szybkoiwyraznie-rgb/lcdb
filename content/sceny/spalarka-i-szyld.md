@@ -2,7 +2,7 @@
 typ: scena
 slug: spalarka-i-szyld
 tytul: Spalarka i szyld
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "9c"
 kolejnosc: 112
 streszczenie: "Yi Sang tłumaczy, co zniknęło wraz z przepisem. Outis krytykuje nazwę baru i dowiaduje się, kim jest Eunbong."

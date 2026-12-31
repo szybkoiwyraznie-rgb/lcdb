@@ -2,7 +2,7 @@
 typ: scena
 slug: umowa-z-tamtego-dnia
 tytul: Umowa z tamtego dnia
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-9b"
 kolejnosc: 77
 streszczenie: "Vergilius wylicza Don Quixote trzy poprzednie szaleństwa i żąda nie wyjaśnień, lecz „przepraszam” i planu na przyszłość: „Firma prawie zawsze ma gotową odpowiedź. Pyta tylko po to, by sprawdzić, czy ją trafisz.” Gdy rycerka próbuje się bronić, chwyta ją za kołnierz i przypomina „umowę, którą zawarliśmy tamtego dnia” — a jego oczy rozbłyskują czerwienią. Don Quixote kiwa głową bez słowa. Dante zostaje z pytaniem, jaką umowę zawarli."

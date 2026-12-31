@@ -2,7 +2,7 @@
 typ: scena
 slug: bezkresne-wzgorze-trupow
 tytul: Bezkresne Wzgórze Trupów
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22g"
 kolejnosc: 90
 streszczenie: "Trzecie piętro lochu otwiera się na Głębię Jaźni Sinclaira: bezkresne wzgórza trupów, Kromer na najwyższym z nich i modlitwa Inkwizycji do Złotej Gałęzi. Kromer każe Sinclairowi „trafić w moją garść”, a wspomnienie przenosi go do szkolnej przerwy, w której wyjawił tajemnicę ojca — i poznał Kromer."

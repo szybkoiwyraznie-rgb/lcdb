@@ -2,7 +2,7 @@
 typ: scena
 slug: slowko-na-stronie
 tytul: Słówko na stronie
-epizod: etap-fikserzy-8-stopnia
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-10"
 kolejnosc: 19
 streszczenie: "Tuż przed zejściem do filii Vergilius bierze Dantego na stronę. Ostrzega, że Fikserzy 8. stopnia to „popychadła z samego dołu”, których należy wykorzystywać, ale na których nie wolno polegać. Mówi Dantemu, że może jest jedynym w autobusie, z kim da się normalnie porozmawiać, życzy mu szczęścia w boju i wraca do autobusu."

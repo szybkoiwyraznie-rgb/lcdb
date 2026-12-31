@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [pantera, lew, wilk, dante, vergilius]
 sceny: [kontrakt-w-ciemnym-lesie, czas-ktory-da-sie-cofnac]
 rozdzialy: [prolog-selva-oscura]
-epizody: [pantera-lew-i-wilk]
 frakcje: [zwierzeta-mistrzyni]
 pojecia: [tabu-miasta, zegarowa-glowa]
 tagi: [tabu]

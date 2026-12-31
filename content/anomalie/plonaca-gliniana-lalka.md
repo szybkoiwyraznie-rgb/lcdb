@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Płonąca Gliniana Lalka to groźniejsza wersja [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] na drugim piętrze w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się raz, na piętrze 2, w Bloku Anomalii krytycznych — zawsze obok Kalendarza Zagłady i zwykłych lalek, nigdy sama.
+Płonąca Gliniana Lalka to groźniejsza wersja [[gliniana-lalka-zaglady|Glinianej Lalki Zagłady]] na drugim piętrze w etapie [[canto-i-nieprzynalezny|Filia D-02]]. Pojawia się raz, na piętrze 2, w Bloku Anomalii krytycznych — zawsze obok Kalendarza Zagłady i zwykłych lalek, nigdy sama.
 
 Opowieść stawia ją pod znakiem ognia: ta sama glina, tylko podpalona. Płonąca lalka nie tylko pcha i drapie — płonie, i to ona podpala drugie piętro, gdy Kalendarz Zagłady wchodzi w kolejną fazę.
 }}
@@ -32,9 +32,9 @@ Opowieść stawia ją pod znakiem ognia: ta sama glina, tylko podpalona. Płoną
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 2, w Bloku Anomalii krytycznych, razem z Kalendarzem Zagłady i Glinianymi Lalkami Zagłady.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 2, w Bloku Anomalii krytycznych, razem z Kalendarzem Zagłady i Glinianymi Lalkami Zagłady.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

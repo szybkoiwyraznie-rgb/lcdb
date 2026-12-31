@@ -2,7 +2,7 @@
 typ: scena
 slug: im-wiecej-w-nich-zycia
 tytul: Im więcej w nich życia
-epizod: etap-enkefalina
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-4"
 kolejnosc: 12
 streszczenie: "Głodna Rodion zazdrości autobusowi, a Dante pyta, na czym Mephistopheles jeździ. Faust wyjaśnia, że na Enkefalinie, energii, którą pozyskiwała upadła Lobotomy Corporation. Mefi wydobywa ją siłą z mózgu i rdzenia kręgowego, a wydajność jest tym większa, im więcej w nich życia. Dlatego Vergilius kazał nie zabijać. Gregor ostrzega, że nadchodzą następni."

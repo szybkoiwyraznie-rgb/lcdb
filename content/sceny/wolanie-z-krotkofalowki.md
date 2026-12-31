@@ -2,7 +2,7 @@
 typ: scena
 slug: wolanie-z-krotkofalowki
 tytul: Wołanie z krótkofalówki
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-11"
 kolejnosc: 80
 streszczenie: "Autobus staje przed Calw, a z krótkofalówki odzywa się grupa zwiadowcza LCCB: Effie i Saude. Głos wzywa Saude, a potem mówi o brzemieniu grzechu i oczyszczeniu — i nikt nie ma pewności, czy to jeszcze człowiek. Sinclair rozpoznaje w nim gwizd kreatury, która wymordowała jego miasteczko, i pierwszy raz w życiu żąda zawrócenia; Outis ucisza go ciosem w brzuch."

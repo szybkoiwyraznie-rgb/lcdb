@@ -2,7 +2,7 @@
 typ: scena
 slug: uliczka-w-poludniowym-sloncu
 tytul: Uliczka w południowym słońcu
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22k"
 kolejnosc: 94
 streszczenie: "Po Wigilii Sinclair budzi się na rozgrzanej uliczce. Słyszy głos Demiana i zastanawia się, dlaczego nigdy nie słyszał jego kroków."

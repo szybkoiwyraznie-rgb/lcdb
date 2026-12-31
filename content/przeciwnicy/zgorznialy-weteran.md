@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Zgorzkniały weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Podłego, Zahartowanego i Posępnego weteranów. Ma te same ciosy co Ostry weteran: zamach i rozpłatanie. To ostatni z sześciu weteranów etapu, po nim [[etap-filia-d-02|Filia D-02]] zaczyna się na dobre.
+Zgorzkniały weteran przychodzi jako wsparcie w etapie [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Podłego, Zahartowanego i Posępnego weteranów. Ma te same ciosy co Ostry weteran: zamach i rozpłatanie. To ostatni z sześciu weteranów etapu, po nim [[canto-i-nieprzynalezny|Filia D-02]] zaczyna się na dobre.
 
 „Zgorzkniały” to ktoś, komu wszystko leży na wątrobie: gorycz bierze w cios i tnie ostrzej. Jako jeden z nielicznych weteranów walczy i przed filią, i w niej samej — od wejścia po Linię obrony 23-7.
 }}
@@ -31,8 +31,8 @@ Zgorzkniały weteran przychodzi jako wsparcie w etapie [[etap-fikserzy-8-stopnia
 ### Canto I
 
 {{opracowanie
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — jako wsparcie w pierwszej części potyczki, obok Podłego, Zahartowanego i Posępnego weteranów.
-- [[etap-filia-d-02|Filia D-02]] — na wejściu do filii: w Holu Zespołu Kontroli i Strefie izolatek z Posępnym weteranem; potem w Poczekalni dla personelu z Zahartowanym, Posępnym i Dyrektorem z dawnego G Corp.; na Linii obrony 23-7 z Wspominanym zrozpaczonym weteranem.
+- [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — jako wsparcie w pierwszej części potyczki, obok Podłego, Zahartowanego i Posępnego weteranów.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na wejściu do filii: w Holu Zespołu Kontroli i Strefie izolatek z Posępnym weteranem; potem w Poczekalni dla personelu z Zahartowanym, Posępnym i Dyrektorem z dawnego G Corp.; na Linii obrony 23-7 z Wspominanym zrozpaczonym weteranem.
 }}
 
 ## Nazwa

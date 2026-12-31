@@ -35,7 +35,7 @@ interpretacje:
     fragment: "Relacje"
     zmiana: "Chęć na mięso nie wyznacza pory karmienia autobusu."
     poprzednio: |
-      Pod koniec [[filia-j-03|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
+      Pod koniec [[canto-ii-niekochajaca|Filia J-03]] Charon przysłuchuje się kłótni o nagrodę: „Mefi też chyba chce. Świeże mięsko. Soczyste.” — co [[gregor|Gregor]] kwitu westchnieniem „Ech, akurat takie porównanie…”. Autobus znów ma być karmiony tym, co oddział po sobie zostawia — i po raz pierwszy to Charon wyznacza porę posiłku ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]; [[czego-laknie-mephistopheles|Czego łaknie Mephistopheles?]]).
   - data: "2026-12-12 23:59"
     fragment: "Relacje"
     zmiana: "Rozkaz prowadzenia autobusu nie wyczerpuje tego, jak wpływają na siebie nawzajem."
@@ -144,7 +144,7 @@ Po powrocie pod autobusem czeka nadąsana: „Spóźnieni. Charon policzyła do 
 Kiedy Heathcliff ściska pluszaka, Charon nazywa go pasażerem. Podobają jej się oczy. Vergilius rozstrzyga, że Bongi zostaje ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Z radia wie, że senny kierowca powinien natychmiast przestać prowadzić. Każde słowo tej rady traktuje poważnie. Z zaklęciem przy Tylnych Drzwiach pozwala sobie na więcej swobody ([[czwarte-hamowanie|Czwarte hamowanie]]).
@@ -161,6 +161,13 @@ Melduje Vergiliusowi, że droga jest zatkana, i pyta, czy zawrócić. Zanim dost
 {{opracowanie
 Charon skręca autobus do rowu na jedno słowo Vergiliusa i zapowiada to jak zwykle: „Wjedziemy kołami do rowu. Iiiiik.” Tak kończy się droga na plażę, a zaczyna postój na zielonej łasze ([[plaza-za-tunelem|Plaża za tunelem]]; [[zielona-lacha|Łacha złomu]]).
 }}
+
+### Minis IV–V
+
+{{opracowanie
+Charon nazywa Mephistophelesa „Mefi” i pyta, czy jest chory, bo płacze, jakby miał pęknąć. Mówi, że to święto, i wesoło przyjmuje wyjaśnienie Faust ([[minis-iv-v|Minis IV–V]]).
+}}
+
 ## Relacje
 
 {{opracowanie

@@ -2,7 +2,7 @@
 typ: scena
 slug: faust-wie-wszystko
 tytul: Faust wie wszystko
-epizod: etap-trojka
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-7b"
 kolejnosc: 16
 streszczenie: "Po walce trójka znów kłóci się nad mapą. Faust odpowiada na myśl Dantego, zanim ten ją wypowie, i mówi, że Mephistophelesa zbudowano wyłącznie dla Limbus Company. Heathcliff każe jej znaleźć drogę, skoro jest taka genialna, ale Faust nie mówi o tym, o co nikt nie pytał."

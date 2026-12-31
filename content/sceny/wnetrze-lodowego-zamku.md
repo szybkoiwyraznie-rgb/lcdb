@@ -2,7 +2,7 @@
 typ: scena
 slug: wnetrze-lodowego-zamku
 tytul: Wnętrze lodowego zamku
-epizod: filia-j-03
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-19g"
 kolejnosc: 64
 streszczenie: "Z lodu dobiegają ciężkie kroki. Sonya bierze milczenie Dantego za zgodę, zapowiada spotkanie po latach i wskazuje Złotą Gałąź."
@@ -169,5 +169,5 @@ Dante zastanawia się, czym właściwie jest lepszy świat. Sonya nie słyszy je
 }}
 
 {{model pewnosc=70 pytanie="Czy za drużyną rusza sam lodowy zamek?"
-Ishmael myśli, że zamek wcale się nie wali. Faust kończy za nią: „Tak, bez wątpienia wstaje”. Meursault słyszy ciężkie kroki, Ishmael mówi o czymś ogromnym. Najprościej połączyć jeden ruch z drugim. W [[filia-j-03|walce w zamku]] występują Wybudzeni sąsiedzi i zamarzający niewolnicy, ale nikt nie rozpoznaje ich w tym, co rusza w pościg.
+Ishmael myśli, że zamek wcale się nie wali. Faust kończy za nią: „Tak, bez wątpienia wstaje”. Meursault słyszy ciężkie kroki, Ishmael mówi o czymś ogromnym. Najprościej połączyć jeden ruch z drugim. W [[canto-ii-niekochajaca|walce w zamku]] występują Wybudzeni sąsiedzi i zamarzający niewolnicy, ale nikt nie rozpoznaje ich w tym, co rusza w pościg.
 }}

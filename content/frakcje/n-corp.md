@@ -5,7 +5,7 @@ tytul: N Corp.
 rodzaj: skrzydlo
 skrot: N Corp.
 postacie: [outis, yuri, don-quixote, rodion, faust, effie, saude, siegfried, gregor, heathcliff, ishmael, kromer, meursault, sinclair, dante, hermann]
-epizody: [etap-filia-d-02, gniazdo-k-corp, filia-j-03]
+rozdzialy: [canto-i-nieprzynalezny, canto-iii-unikajacy, canto-ii-niekochajaca]
 watki: [wojna-gniazd, polujacy-na-zlote-galezie, umowa-grzesznikow, inkwizycja-n-corp]
 pojecia: [skrzydla, dzierzaca, tozsamosci, herezja, zlote-galezie, protezy]
 tagi: [miasto]

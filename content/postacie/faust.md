@@ -273,7 +273,7 @@ Próbuje obliczyć, jakie szanse miałby Sinclair w starciu z Heathcliffem na r�
 Dopuszcza, że wstrząs odebrał właścicielowi część wspomnień. Kiedy Yi Sang używa jej własnego wynalazku jako przykładu, uściśla, że skutek i zasięg spalarki zależą od ceny ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Na postoju dogląda silnika, który nazywa [[zapiski-dantego|dziełem swojego życia]]. Gdy za linią zakazu znika Heathcliff, przyznaje, że sama może podzielić jego los. Bierze Dantego za rękę i bez wahania wybiera drogę inną niż ta, z której dochodzi krzyk ([[piate-drzwi-po-lewej|Piąte drzwi po lewej]]).
@@ -349,6 +349,12 @@ Faust wyjaśnia, że piłka pękła na niewidzialnym polu plazmowym — zabezpie
 
 {{opracowanie
 Gdy [[yi-sang|Yi Sang]] pyta o upodobania Grzeszników, odpowiada, że tak szczegółowych notatek nie prowadzą, a w obecnej sytuacji właściwą postawą Grzesznika jest pozostawienie decyzji Kierownikowi ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Faust zatwierdza sen i odpoczynek na maksymalnie dwanaście godzin, a po alarmie wyłącza alarm przy kierownicy. Ostrzega przed pochopnymi założeniami o nowych drzwiach. W Nocy Walpurgii ogłasza, że zakres wydobycia rozszerza się do dziesięciu lat, a może więcej ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

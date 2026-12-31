@@ -2,7 +2,7 @@
 typ: scena
 slug: plan-na-lyzeczce
 tytul: Plan na łyżeczce
-epizod: doskonal-plan
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-3a"
 kolejnosc: 41
 streszczenie: "Saude i Effie podają Grzesznikom doskonały plan: turniej na najwyższym piętrze kasyna, podszycie się pod szefa gangu Tingtang po podaniu mu środka nasennego, przebrania z lombardu i Black Card zamiast budżetu. Ishmael chwali dokumenty, Don Quixote protestuje przeciw roli sprzątaczki, a gdy wybierają kostiumy z gablot, z zewnątrz dobiega donośny głos."

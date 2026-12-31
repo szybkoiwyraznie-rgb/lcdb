@@ -2,7 +2,7 @@
 typ: scena
 slug: skad-bierze-sie-czas
 tytul: Skąd bierze się czas?
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-18b"
 kolejnosc: 147
 streszczenie: "Don Quixote i Meursault osłaniają innych przed wybuchem. Dongrang nazywa zdolność zegara wygodną. Dante zastanawia się, czy jedyną ceną jest jego ból."

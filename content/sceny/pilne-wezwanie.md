@@ -2,7 +2,7 @@
 typ: scena
 slug: pilne-wezwanie
 tytul: Pilne wezwanie
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-35"
 kolejnosc: 160
 streszczenie: "Dongranga wzywa członek zarządu. Pracownik szukający Shrenne mówi Outis o włączonym komputerze. Dante wybiera Meursaulta."

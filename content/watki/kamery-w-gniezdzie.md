@@ -6,7 +6,6 @@ stan: otwarty
 rodzaj_watku: tajemnica
 postacie: [dante, faust, sinclair, gregor, meursault, ishmael, heathcliff, uciekajacy-obywatel, rodion, outis, yi-sang, vergilius, don-quixote, hong-lu, siegfried]
 rozdzialy: [canto-iv-niezmienny]
-epizody: [klient-i-galaz]
 sceny: [sam-oddech, wszyscy-wysiadac, uciekajacy-swiadek, znany-bol, talent-i-geniusz, dziesiec-metrow, niebieskawa-ciecz, koniec-petli, niewygodne-pytania, strona-czterdziesta-druga]
 frakcje: [k-corp, lcc, lcb]
 pojecia: [anomalie, znieksztalcenie, lochy-lustra]

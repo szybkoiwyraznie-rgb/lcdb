@@ -8,7 +8,7 @@ postacie: [don-quixote, rodion, dante, heathcliff, gregor, meursault, sinclair, 
 watki: [inkwizycja-n-corp, polujacy-na-zlote-galezie]
 pojecia: [herezja, dzierzaca, tozsamosci, fikserzy, zlote-galezie, protezy]
 tagi: [n-corp, inkwizycja, wiara]
-epizody: [gniazdo-k-corp]
+rozdzialy: [canto-iii-unikajacy]
 interpretacje:
   - data: "2026-12-12 23:59"
     fragment: Droga do Calw

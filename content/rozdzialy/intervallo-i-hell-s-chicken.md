@@ -3,43 +3,33 @@ typ: rozdzial
 slug: intervallo-i-hell-s-chicken
 tytul: Hell’s Chicken
 oznaczenie: Intervallo I
-rodzaj_rozdzialu: intervallo
 czas_akcji: "984-03"
 numer: 5
-status: rozegrane
 nastepny: minis-i
-epizody: [kurczaki-w-gniezdzie]
 dzielnice: [dystrykt-11]
 frakcje: [k-corp, limbus-company, lcb, lcd, dzial-ulepszania-zasobow-zywnosci]
 postacie: [dante, faust, heathcliff, gregor, rodion, hong-lu, yi-sang, ishmael, meursault, sinclair, ryoshu, samjo, outis, wlasciciel-bodhisattwa-chicken, wlasciciel-baru-u-eunbong, don-quixote, mama-wlasciciela-baru-u-eunbong, vergilius, charon, dongrang]
-watki: [surowe-kury]
+watki: [surowe-kury, wojna-gniazd]
+etapy_bez_fabuly: [2, 4, 6, 8]
+miejsca: [bodhisattwa-chicken, bar-u-eunbong, za-chrupiacym-zapachem, mephistopheles]
+pojecia: [znieksztalcenie, anomalie, zegarowa-glowa, zlote-galezie, glebia-jazni, ego, spalarka-pojec, maskotka-bongi, osobliwosc]
 utworzono: 2026-12-12
 ---
 
 ## Streszczenie
 
 {{opracowanie
-Po powrocie z [[calw|Calw]] Grzesznicy trafiają do śródmieścia Gniazda K Corp. Przed jedną smażalnią stoi kolejka, przed drugą ludzie rzucają się do ucieczki. Między nimi krąży [[samjo|Samjo]], który potrafi wywołać bójkę jednym kamieniem i zakończyć spór o zapłatę kawałkiem kurczaka.
-
-[[ishmael|Ishmael]] przypomina o Złotych Gałęziach. Tym razem jednak [[faust|Faust]] przyjmuje zlecenie w sprawie człowieka, któremu posłuszna jest cała armia surowych kur. Tak zaczyna się spotkanie ze [[znieksztalcenie|Zniekształceniem]].
+Intervallo I dzieje się w smażalni Bodhisattwa Chicken. [[samjo|Samjo]] pokazuje wizytówkę, a właściciel oskarża konkurenta z przeciwka. [[faust|Faust]] przyjmuje zlecenie, bo rozpoznaje Zniekształcenie. Surowa kura pożycza sobie ciało [[heathcliff|Heathcliffa]], a Grzesznicy dzielą się na drużyny w kuchni.
 }}
 
 {{opracowanie
-W [[bar-u-eunbong|Barze u Eunbong]] Heathcliff odzyskuje twarz, ale jeszcze przez chwilę mówi o kurach tak, jakby do nich należał. Z tego, co usłyszał, Dante układa plan. Zamiast walczyć z właścicielem, spróbują odtworzyć jego [[zaginiony-przepis|tajny przepis]]. Gregor i Ryōshū są zgodni co do jednego: żadne z nich nie odda drugiemu [[kuchnia-przetrwania|kuchni]].
+Gotowanie zamienia się w konkurs ocen. Dante słyszy w głowie oceny obu dań, a Faust podejrzewa związek ze Złotymi Gałęziami. Gdy [[meursault|Meursault]] zaczyna rymować oceny, Hong Lu szuka sposobu, by go powstrzymać. Na ostatnim talerzu Outis układa wskazówki zegara.
 }}
 
 {{opracowanie
-[[pogrzeb-w-ustach|Dante rozumie właściciela]]. To zła wiadomość dla obojga kucharzy. Gospodarz porównuje danie Ryōshū do pogrzebu, a Gregora pyta, czy nie przyniósł jedzenia ze śmietnika. Według Yi Sanga zmarnowali dwie z [[piec-szans|pięciu szans]]. Teraz gotuje Sinclair, a Don Quixote usiłuje doprosić się o to samo.
+Dante widzi, jak właściciel zdobył cudzy przepis, a sąsiad zaczyna recytować składniki, póki jeszcze je pamięta. Właściciel przypomina sobie, dla kogo smażył kurczaki.
 }}
 
 {{opracowanie
-[[oranze-zamiast-kartofli|Następne danie]] kosztuje drużynę kolejną szansę, choć gospodarz nawet go nie próbuje. Heathcliff wpycha porcję do ust [[to-nie-koniec|Meursaultowi]]. Niedługo potem czapka Gregora jest już na głowie degustatora. U rywali [[kwadraty-piec-centymetrow|Outis]] przyjmuje wyzwanie Sinclaira.
-}}
-
-{{opracowanie
-Kurczak Meursaulta nie przechodzi próby, ale stado już nie atakuje. Po daniu Outis gospodarz przypomina sobie [[mama-wlasciciela-baru-u-eunbong|matkę]]. [[dwie-wskazowki|Zniekształcenie słabnie]], a przed właścicielem baru pojawiają się drzwi. Outis daje rozkaz, by wejść.
-}}
-
-{{opracowanie
-Konkurent [[podkladka-pod-ramen|wykradł przepis]] i wrzucił go do spalarki pojęć. Gospodarz przypomina sobie jednak [[kupony-na-pizze|troskę matki]] i wraca do dawnej postaci. Załoga odchodzi bez karnetu, za to z [[maskotka-bongi|Bongim]]. [[raport-samjo|Samjo]] uznaje, że Grzesznicy są gotowi na rozmowę z dyrektorem.
+Samjo poleca Grzeszników dyrektorowi [[dongrang|Dongrangowi]]. Zamiast karnetu załoga dostaje maskotkę, którą Charon uznaje za pasażera autobusu.
 }}

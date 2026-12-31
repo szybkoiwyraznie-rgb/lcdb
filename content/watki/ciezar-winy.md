@@ -7,7 +7,6 @@ stan: w-toku
 postacie: [gregor, yuri, rodion, sonya, dante, sinclair, kromer, don-quixote]
 sceny: [trzeba-dalej-zyc, wyznanie-rodion, inwazja-siegfrieda, uraz-kromer, przybycie-demiana, szaszlyki-na-pokladzie]
 rozdzialy: [canto-i-nieprzynalezny, canto-ii-niekochajaca, canto-iii-unikajacy]
-epizody: [etap-filia-d-02, filia-j-03, gniazdo-k-corp]
 pojecia: [grzesznicy]
 tagi: [wina, odpowiedzialnosc]
 utworzono: 2026-12-12

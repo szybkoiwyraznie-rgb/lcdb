@@ -2,7 +2,7 @@
 typ: scena
 slug: va-banque
 tytul: Va banque
-epizod: stoj-no
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-17"
 kolejnosc: 56
 streszczenie: "Ostatnie rozdanie: Rodion „idę va banque”, a Szef Ekipy Tieqiu oskarża ją o naklejkę życzeń na nadgarstku i stawia „swoje odpadnięcie”. Odsłona nic nie znajduje — „Odpadasz. Szkoda.” — a przegrany ginie w prasie ze złomowiska, „z której cieknie olej i płyn mózgowy”. Sonya przypomina Rodionie dawne rozmowy „proletariuszy” i jej odpowiedź: „trzeba ich ‘zgnieść, aż pękną’”, po czym proponuje powrót do Jurodiwych. Huk; drużyna wpada przez „ryżowego papieru” drzwi prosto do sali gry."

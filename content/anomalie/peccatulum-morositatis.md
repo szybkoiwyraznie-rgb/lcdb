@@ -66,7 +66,7 @@ Nazwy ciosów oddają markotny ciężar tej istoty: najpierw snop Wystrzału, po
 ### Canto II
 
 {{opracowanie
-- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-irae|Peccatulum Irae]], [[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]].
+- [[canto-ii-niekochajaca|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-2|kopalnia pod kasynem]], piętro 2: Spotkanie 16 „Obróbka końcowa” (sektor 7), jedna u boku [[peccatulum-irae|Peccatulum Irae]], [[czarujace-rozowe-trzewiki|Czarujących]] i [[opetane-rozowe-trzewiki|Opętanych Różowych Trzewików]].
 }}
 
 ### Canto IV

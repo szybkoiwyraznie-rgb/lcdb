@@ -198,7 +198,7 @@ Zarzut, że rozmija się z ideałem, przyjmuje bez obrony. Znacznie trudniej pog
 Tłumaczy Hong Lu, że po spaleniu pojęcia nie cofa się czas. Wybiera przykład, który wszyscy mają przed oczami na co dzień. Z autobusu mogłyby nie zostać ani części, ani zdjęcia, ani wspomnienia jego wynalazczyni ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Zaprzecza, jakoby Don Quixote prosiła go o podpowiedzi przy szachownicy. Sam nie mógł patrzeć na jej ruchy. Sinclair wolałby chyba pozostać przy pierwszej wersji ([[selerze-otworz-sie|Selerze, otwórz się]]).
@@ -306,6 +306,12 @@ Yi Sang przystaje na siatkówkę, choć nigdy nie oddawał się z przyjaciółmi
 
 {{opracowanie
 [[yi-sang|Yi Sang]] próbuje łagodzić konflikty: w Stoczni Trzonowiec pyta [[faust|Fausta]] o notatki na temat Grzeszników, a po odmowie postanawia zapytać ich sam. Po bójce Ishmael i Heathcliffa stara się przerwać wymianę ciosów i mówi, że kłótnie między przyjaciółmi są nie do uniknięcia ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Yi Sang choruje na chorobę morską, a Dante odprowadza go pod drzwi jego pokoju. W Nocy Walpurgii wyjaśnia, że przedmiot z Tożsamością wygląda jak karta, i stąd jego nazwa ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

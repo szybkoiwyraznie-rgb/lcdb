@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany gnijący dyrektor z dawnego G Corp. przewodzi wspominanym weteranom na trzecim piętrze w etapie [[etap-filia-d-02|Filia D-02]], w scenerii odtwarzanej na Linii obrony 23-7. Ma więcej ciosów niż jego podwładni: wydaje rozkazy i atakuje falą mentalną.
+Wspominany gnijący dyrektor z dawnego G Corp. przewodzi wspominanym weteranom na trzecim piętrze w etapie [[canto-i-nieprzynalezny|Filia D-02]], w scenerii odtwarzanej na Linii obrony 23-7. Ma więcej ciosów niż jego podwładni: wydaje rozkazy i atakuje falą mentalną.
 
 „Wspominany gnijący” znaczy tyle, co przywołany z cudzej pamięci w stanie rozkładu: dyrektor zachował dowódczy ton, ale jego ciało gnije. Na piętrze wspomnień nie pojawia się sam — prowadzi żołnierzy dawnego G Corp., którzy wcześniej bronili filii jako żywi weterani. To zachowuje hierarchię oddziału w obrazie pamięci, choć nie wyjaśnia, czy Tomah wspomina własne doświadczenie, czy cudzą opowieść. Piętro niżej stawał żywy [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]].
 }}
@@ -37,9 +37,9 @@ Dyrektor polega na podwładnych: każe im zasłaniać siebie i nacierać. Fala m
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 3, na Linii obrony 23-7, razem ze Wspominanym zrozpaczonym, zbłąkanym i skorodowanym weteranami.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 3, na Linii obrony 23-7, razem ze Wspominanym zrozpaczonym, zbłąkanym i skorodowanym weteranami.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

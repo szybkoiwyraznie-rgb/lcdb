@@ -2,7 +2,7 @@
 typ: scena
 slug: pak
 tytul: Pąk
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-48a"
 kolejnosc: 166
 streszczenie: "W sali projekcyjnej odtwarzana jest pasza z Gniazda; Dongrang rozlicza Dongbaek z dawnego Koła, a Dongbaek rozkwita Kamelią."

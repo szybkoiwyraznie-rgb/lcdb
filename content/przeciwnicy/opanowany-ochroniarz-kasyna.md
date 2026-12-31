@@ -32,5 +32,5 @@ Nazwy ciosów brzmią jak wykrzykiwane komendy służbowe, te same, które nios�
 ### Canto II
 
 {{opracowanie
-- [[performans|Performans]] — przy pierwszym poziomie kasyna ([[kasyno-poziom-1|Kasyno — poziom 1]]): dwóch jako wsparcie u boku Wyprężonych i Pewnych siebie ochroniarzy kasyna.
+- [[canto-ii-niekochajaca|Performans]] — przy pierwszym poziomie kasyna ([[kasyno-poziom-1|Kasyno — poziom 1]]): dwóch jako wsparcie u boku Wyprężonych i Pewnych siebie ochroniarzy kasyna.
 }}

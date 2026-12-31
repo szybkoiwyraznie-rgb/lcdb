@@ -2,7 +2,7 @@
 typ: scena
 slug: raport-samjo
 tytul: Raport Samjo
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "9f"
 kolejnosc: 115
 streszczenie: "Samjo poleca Grzeszników dyrektorowi Dongrangowi. Właściciel Bodhisattwa Chicken pyta, co będzie z jego lokalem."

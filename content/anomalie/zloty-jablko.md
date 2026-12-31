@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Złote Jabłko to najgroźniejsza Anomalia trzeciego piętra w etapie [[etap-filia-d-02|Filia D-02]] — ostatnia z trzech wielkich Anomalii spotykanych w lochu, po [[jablko-hebanowej-krolowej|Jabłku Hebanowej Królowej]] na piętrze 1 i [[kalendarz-zaglady|Kalendarzu Zagłady]] na piętrze 2. Wyłania się w finale wyprawy na Linii obrony 23-7 z gnijącego, ociekającego złotym śluzem korpusu, w którym tkwi [[zlote-galezie|Złota Gałąź]]: najpierw pożera [[yuri|Yuri]] jednym kęsem, a po odcięciu jego głowy odrasta jako fałszywy ogryzek zwieńczony uciętą głową dziewczyny ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
+Złote Jabłko to najgroźniejsza Anomalia trzeciego piętra w etapie [[canto-i-nieprzynalezny|Filia D-02]] — ostatnia z trzech wielkich Anomalii spotykanych w lochu, po [[jablko-hebanowej-krolowej|Jabłku Hebanowej Królowej]] na piętrze 1 i [[kalendarz-zaglady|Kalendarzu Zagłady]] na piętrze 2. Wyłania się w finale wyprawy na Linii obrony 23-7 z gnijącego, ociekającego złotym śluzem korpusu, w którym tkwi [[zlote-galezie|Złota Gałąź]]: najpierw pożera [[yuri|Yuri]] jednym kęsem, a po odcięciu jego głowy odrasta jako fałszywy ogryzek zwieńczony uciętą głową dziewczyny ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
 }}
 
 {{opracowanie
@@ -102,9 +102,9 @@ Nazwy prowadzą owoc przez kolejne stadia wzrostu: najpierw kiełkuje, potem nab
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — jedno starcie w finale trzeciego piętra, na Linii obrony 23-7, zakończone wydobyciem ze szczątków Anomalii Złotej Gałęzi ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
+- [[canto-i-nieprzynalezny|Filia D-02]] — jedno starcie w finale trzeciego piętra, na Linii obrony 23-7, zakończone wydobyciem ze szczątków Anomalii Złotej Gałęzi ([[jednym-kosem|Jednym kęsem]]; [[prezent-dla-syna|Prezent dla syna]]).
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

@@ -178,7 +178,7 @@ Po powrocie z filii Vergilius zbiera całą winę za ciszę w autobusie, a gdy I
 }}
 
 {{opracowanie
-Raport z [[filia-j-03|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
+Raport z [[canto-ii-niekochajaca|Filia J-03]] pod jego groźnym wzrokiem kończy się Sonyą: „Ten… Sonya, tak? Ideologia, którą wyznawał, kłóci się z tym, co zrobił na końcu. Należy zatem jasno ustalić, jakie miał zamiary, zanim…” — [[rodion|Rodion]] ucina pytanie („czemu wszystkich bardziej obchodzi Sonya niż ja?”), a Vergilius ustępuje na finiszu: „Dobrze. Wybór knajpy w Dystrykcie 10 powierzam Rodion.” ([[na-pokladzie-mephistophelesa|Na pokładzie Mephistophelesa]]).
 }}
 ### Canto III
 
@@ -235,7 +235,7 @@ Na [[ostatni-strzal|pożegnanie]] [[saude|Saude]] odrzuca propozycję pozdrowie�
 Oświadcza, że wystarczy mu raport Faust. Opowieść Don Quixote przestał śledzić na samym początku. Wystarczy jednak jedno zdanie Charon o nowym pasażerze, żeby zabronił wyrzucania maskotki ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Przeciąga się i wzdycha. Cały autobus milknie. Przewodnik porównuje załogę do psów reagujących na dzwonek i zaprasza niezadowolonych do biura w tylnym wagonie ([[czwarte-hamowanie|Czwarte hamowanie]]).
@@ -279,6 +279,12 @@ Gdy spór przy Oldze się przeciąga, Vergilius najpierw przeprasza ją: „Prze
 
 {{opracowanie
 [[vergilius|Vergilius]] rozmawia z [[heathcliff|Heathcliffem]] i [[ishmael|Ishmael]]. O pierwszym mówi, że pouczenie przyniosło efekt, o drugiej, że nie udało się jej załatwić i że nie ma powodu, by to załatwiać. Dantemu wyjaśnia, że niańczenie dzieci nie należy do jego obowiązków, a sam przeprowadził obie rozmowy jako drobny gest uznania za wyniki pracy ([[rozpad-w-stoczni|Rozpad w Stoczni]]; [[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Vergilius marszczy brwi, bo nikt nie uprzedził go o formie powiadomienia, i pyta o wyjaśnienia. Po słowach Faust uznaje, że alarm nie zapowiada nagłej sytuacji, i każe czekać dalej ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

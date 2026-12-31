@@ -222,7 +222,7 @@ Podczas gdy Sinclair pyta o drogę, ją wciąż interesuje sam kurczak. Chce wie
 Miała już o tej porze obgryzać udka. Po otwarciu pudełka nie traci jeszcze nadziei. Może coś znajdzie w brzuchu maskotki? ([[pasazer-z-pluszu|Pasażer z pluszu]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Prosi Heathcliffa, żeby się uspokoił przed wejściem do pokoju. Kiedy za jego drzwiami grzmi, ona nie może spać ([[grzmoty-za-sciana|Grzmoty za ścianą]]).
@@ -294,6 +294,12 @@ Rodion widzi w pękającej piłce pokazowe niszczenie dla rozrywki bogaczy i kom
 
 {{opracowanie
 [[rodion|Rodion]] w sporze o nalewkę przyznaje, że skusiłaby się na nią. Gdy śmieciokraby uciekają, ostrzega przed nimi: „Dzieciaki! Uciekają tam!” ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Rodion zauważa, że światło nigdy wcześniej nie błyskało takim kolorem, a karty Tożsamości kojarzą mu się z wafelkami ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

@@ -2,7 +2,7 @@
 typ: scena
 slug: anomalie-nie-umieraja
 tytul: Anomalie nie umierają
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11g"
 kolejnosc: 26
 streszczenie: "Anomalia pada szybciej, niż się spodziewano. Faust tłumaczy, że osłabia ją Tłumienie Qliphoth, które będzie słabło z każdą odzyskaną Złotą Gałęzią. Yuri prowadzi Grzeszników do jaja, czyli jądra Anomalii, która nie umiera. Kiedyś to ona odnosiła takie jądra do izolatek. Zabierze je zespół After, ale wezwać go można tylko z Mephistophelesa."

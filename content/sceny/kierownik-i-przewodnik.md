@@ -2,7 +2,7 @@
 typ: scena
 slug: kierownik-i-przewodnik
 tytul: Kierownik i przewodnik
-epizod: mozliwosci
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-4b"
 kolejnosc: 7
 streszczenie: "Droga jest wolna, ale Charon zdradza, że Mefi przebiłby się i bez walki. Vergilius tłumaczy oburzonemu Dantemu, że trzeba nauczyć się chodzić, zanim się pobiegnie, i wyznacza granice: Dante ma „kierować” Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza, zanim Dante usłyszy, dokąd jadą."

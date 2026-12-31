@@ -40,6 +40,10 @@ Wstrząsające wydarzenia, które doprowadziły do upadku [[lobotomy-corporation
 Katastrofa L Corp. nosi imię jasnych nocy zestawionych z ciemnymi dniami. Pierwszy człon nazwy zgadza się z tytułem opowiadania, a jasność nocy to cecha zjawiska, od którego bierze tytuł. Drugi człon — ciemne dni — już do Dostojewskiego nie należy, a opowieść nie wiąże nazw wydarzenia z żadną książką.
 }}
 
+{{opracowanie
+Faust podaje okres centrali Lobotomy Corporation sprzed „Białych Nocy i Ciemnych Dni” jako typowy przykład światów nierozerwalnie splecionych z istnieniem tego świata, które mogą wejść w zakres Nocy Walpurgii ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## Skutki w Mieście i w filiach
 
 {{opracowanie
@@ -51,5 +55,5 @@ Notatki z 984.4.28 opisują katastrofę jako ciąg jednego dnia: „Pewnego dnia
 }}
 
 {{opracowanie
-Notatka mówi też, dlaczego epizod dotyczy całego Miasta: L Corp. „eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto”, więc zasypanie filii odcięło prąd wszystkim naraz, a nie tylko Gniazdu L. To tłumaczy, dlaczego [[enkefalina|Enkefalina]] jest dziś trudna do zdobycia i dlaczego w zasypanych filiach zaczęły rozkwitać [[zlote-galezie|Złote Gałęzie]] — jedno wydarzenie zamknęło źródło i zostawiło po sobie lochy do obrabowania ([[skrzydla|Skrzydła]]).
+Notatka mówi też, dlaczego ta scena dotyczy całego Miasta: L Corp. „eksportowało energię do innych firm i Skrzydeł… czyli niemal na całe Miasto”, więc zasypanie filii odcięło prąd wszystkim naraz, a nie tylko Gniazdu L. To tłumaczy, dlaczego [[enkefalina|Enkefalina]] jest dziś trudna do zdobycia i dlaczego w zasypanych filiach zaczęły rozkwitać [[zlote-galezie|Złote Gałęzie]] — jedno wydarzenie zamknęło źródło i zostawiło po sobie lochy do obrabowania ([[skrzydla|Skrzydła]]).
 }}

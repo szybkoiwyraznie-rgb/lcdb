@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [dante, gregor, heathcliff, outis, sinclair, ishmael, meursault, vergilius, rodion, kromer, saude, demian-uczen]
 sceny: [wjazd-do-calw, droga-do-calw, wolanie-z-krotkofalowki, swieta-noc, oczyszczenie, odwaga, pozoga, pozoga-2, ostatni-strzal, korozja-ego, bezkresne-wzgorze-trupow, wigilia, uraz-kromer, przybycie-demiana, klasa, szyb-wentylacyjny, uliczka-w-poludniowym-sloncu, filia-k-02]
 rozdzialy: [canto-iii-unikajacy]
-epizody: [gniazdo-k-corp]
 pojecia: [herezja, dzierzaca, protezy, zlote-galezie, zegarowa-glowa, cofanie-zegara, tozsamosci]
 tagi: [n-corp, inkwizycja, k-corp]
 interpretacje:

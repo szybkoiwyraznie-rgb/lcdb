@@ -2,6 +2,8 @@
 
 Status: przyjęta (2026-11-28); nazwa pliku dostawy z kontekstu nieaktualna — zob. 0020; p. 6 (gdzie piszemy imiona przeciwników) zmieniony przez 0026; p. 7 (opis ciosów: typ, monety, rezonans — bez kolorów grzechów) uzupełniona (2026-12-03)
 
+> **Adnotacja (ADR 0045):** „epizod” w tym ADR czytaj jako rozdział. Etapy bez fabuły deklaruje rozdział (`etapy_bez_fabuly`).
+
 ## Kontekst
 
 Od LC_0_4 właściciel dołącza do każdej misji nowy rodzaj dostawy: plik `LC_dodatek_<zakres>.txt` (pierwszy: `LC_dodatek_0-2_0-4.txt`, „Prolog — deploymenty misji”). Dla każdego etapu podaje:

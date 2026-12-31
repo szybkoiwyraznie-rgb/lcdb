@@ -2,7 +2,7 @@
 typ: scena
 slug: jednym-kosem
 tytul: Jednym kęsem
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11q"
 kolejnosc: 36
 streszczenie: "Grzesznicy budzą się przed izolatką, w której zapuściła korzenie Złota Gałąź. W walce Anomalia połyka Yuri jednym kęsem, a Dante nie potrafi jej wskrzesić. Gregor raz za razem rozcina jabłko Anomalii, jakby mógł wydobyć z niej Yuri całą i zdrową. Czerwie rozpadają się, jabłko drga i z jego wnętrza odzywa się postać o głosie Yuri — choć układa słowa w innym porządku."
@@ -107,7 +107,7 @@ Gregor „bez słowa dalej atakował Anomalię. Jakby rozcinając skórkę jabł
 {{opracowanie
 ### Złote światło
 
-„Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło.”. Dante pyta: „To… Złota Gałąź?”. Jabłko zaczyna drgać i z jego środka pada pytanie: „Przepraszam… czy państwo są… z Limbus Company?”. To pierwsze zdanie, jakim Yuri powitała Grzeszników w [[pierwszy-loch|Pierwszym lochu]] ([[etap-yuri|Etap 1-5]]). Zaraz potem szyk jej ostatniej obietnicy rozpada się: „…Jak wrócimy do autobusu, mogę Charon… nauczyć?”, a Dantemu migają przed oczami różowe włosy, które wcześniej chwaliła Rodion.
+„Czerwie z bezgłośnym wrzaskiem rozpadają się na kawałki. Za nimi faluje złote światło.”. Dante pyta: „To… Złota Gałąź?”. Jabłko zaczyna drgać i z jego środka pada pytanie: „Przepraszam… czy państwo są… z Limbus Company?”. To pierwsze zdanie, jakim Yuri powitała Grzeszników w [[pierwszy-loch|Pierwszym lochu]] ([[canto-i-nieprzynalezny|Etap 1-5]]). Zaraz potem szyk jej ostatniej obietnicy rozpada się: „…Jak wrócimy do autobusu, mogę Charon… nauczyć?”, a Dantemu migają przed oczami różowe włosy, które wcześniej chwaliła Rodion.
 }}
 
 {{model

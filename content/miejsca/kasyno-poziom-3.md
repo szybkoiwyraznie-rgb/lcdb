@@ -23,7 +23,7 @@ utworzono: 2026-12-04
 }}
 
 {{opracowanie
-Trzeci poziom kasyna w [[dystrykt-10|Dystrykcie 10]], na który drużyna wchodzi „bez szwanku” dzięki „zdumiewającemu popisowi Sinclaira” ([[sublimacja|Sublimacja]]). Gościnę przygotowała tu „inna organizacja, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipa Tieqiu]]: w pierwszym starciu poziomu jej członkowie stają obok ochroniarzy sali ([[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]; [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]]), a w [[powitanie-2|drugim powitaniu]] sami trzymają salę ([[powitanie|Powitanie]]).
+Trzeci poziom kasyna w [[dystrykt-10|Dystrykcie 10]], na który drużyna wchodzi „bez szwanku” dzięki „zdumiewającemu popisowi Sinclaira” ([[sublimacja|Sublimacja]]). Gościnę przygotowała tu „inna organizacja, z wyglądu wyjątkowo groźni” — [[ekipa-tieqiu|Ekipa Tieqiu]]: w pierwszym starciu poziomu jej członkowie stają obok ochroniarzy sali ([[wyprezony-ochroniarz-kasyna|Wyprężony ochroniarz kasyna]]; [[pewny-siebie-ochroniarz-kasyna|Pewny siebie ochroniarz kasyna]]), a w [[canto-ii-niekochajaca|drugim powitaniu]] sami trzymają salę ([[canto-ii-niekochajaca|Powitanie]]).
 }}
 
 {{opracowanie

@@ -2,7 +2,7 @@
 typ: scena
 slug: zaperyferia
 tytul: Zaperyferia
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 173
 streszczenie: "Fragment Zaperyferii przedostaje się do Głębi Jaźni jako domieszka Osobliwości K Corp. Na drogach T Corp. Yi Sang wspomina fabrykę zaprojektowaną przez siebie, a Sang Yi zarzuca mu, że ktoś inny musi być wyzyskiwany za niego."

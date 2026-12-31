@@ -5,7 +5,7 @@ tytul: LCB
 skrot: LCB
 rodzaj: wydzial
 postacie: [dante, vergilius]
-epizody: [gniazdo-k-corp, kurczaki-w-gniezdzie, nocny-postoj, klient-i-galaz]
+rozdzialy: [canto-iii-unikajacy, intervallo-i-hell-s-chicken, minis-i, canto-iv-niezmienny]
 watki: [kim-sa-przybysze-z-autobusu, polujacy-na-zlote-galezie]
 pojecia: [grzesznicy, zlote-galezie, znieksztalcenie, lcb-pda, tylne-drzwi]
 tagi: [lcb, limbus-company, grzesznicy]

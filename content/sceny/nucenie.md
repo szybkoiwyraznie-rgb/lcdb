@@ -2,7 +2,7 @@
 typ: scena
 slug: nucenie
 tytul: Nucenie
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-1"
 kolejnosc: 67
 streszczenie: "Charon mówi, że śpiewa z radości. Vergilius pamięta tę melodię z czasów, gdy było jej smutno. Na wieść o podróży do Gniazda K Corp. Sinclair blednie. Dante pyta Faust, co łączy Grzeszników z kolejnymi celami wyprawy."

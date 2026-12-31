@@ -2,7 +2,7 @@
 typ: scena
 slug: to-nie-koniec
 tytul: To nie koniec
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "7b"
 kolejnosc: 108
 streszczenie: "Heathcliff znajduje degustatora. Meursault po długim milczeniu wylicza błędy kucharzy, a kiedy zaczyna rymować, Hong Lu szuka sposobu, żeby go powstrzymać."

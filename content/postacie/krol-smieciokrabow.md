@@ -14,6 +14,10 @@ utworzono: 2026-12-30
 Największy ze śmieciokrabów złomowej [[zielona-lacha|łachy]]: krab „z olbrzymim kontenerem na grzbiecie”, który z góry wypatrzył załogę [[mephistopheles|Mephistophelesa]] zmierzającą ku Stoczni Trzonowiec. Na jej widok poszło w górę coś, co brzmiało, jakby ktoś „wlókł po ziemi ogromną bryłę żelaza”. Mówi tylko kraknięciami — „Kiiieeek!” i „Gwuoooooo!” — a hałas robi tak wstrząsający, że Grzesznicy rozproszyć się kazała [[outis|Outis]] ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
 }}
 
+{{opracowanie
+W zestawieniu etapu 11 („Ostatni kawałek”) ciosy Króla śmieciokrabów to: Bezładne Walenie, Mocno! Walnąć, Atak skorupą!!!, Krabowa Zadyma i Pancerz z Piany. Nazwy przechodzą na kartę bez liczb, tak jak w zestawieniu przeciwników.
+}}
+
 ## Podróż
 
 ### Intervallo II

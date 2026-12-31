@@ -3,13 +3,10 @@ typ: rozdzial
 slug: prolog-selva-oscura
 tytul: Selva Oscura
 oznaczenie: Prolog
-rodzaj_rozdzialu: prolog
 tytul_oboczny: Byłem pośrodku czarnego lasu
 czas_akcji: "984-01"
 numer: 1
-status: rozegrane
 nastepny: canto-i-nieprzynalezny
-epizody: [pantera-lew-i-wilk, prezentacja, w-droge, mozliwosci]
 dzielnice: [dystrykt-4, gniazda, zaulki]
 frakcje: [d-corp, zwierzeta-mistrzyni, limbus-company, szczury]
 postacie: [dante, faust, ishmael, yi-sang, rodion, gregor, outis, heathcliff, pantera, lew, wilk, vergilius, charon, sinclair, don-quixote, hong-lu, ryoshu, meursault]
@@ -20,15 +17,17 @@ interpretacje:
     fragment: "Streszczenie"
     zmiana: "006 i 008. Zamiast spisu scen zestawiono zakres decyzji Dantego i przewodnika."
     poprzednio: |
-      Z kart rozdziału poznane są dotąd etapy [[pantera-lew-i-wilk|Pantera, Lew i Wilk]] (sceny [[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]] i [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) [[prezentacja|Prezentacja]] (sceny [[dwunastu-grzesznikow|Dwunastu Grzeszników]] i [[zakres-obowiazkow|Zakres obowiązków]]) , [[w-droge|W drogę]] (scena [[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]) oraz [[mozliwosci|Możliwości]] (sceny [[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]] i [[kierownik-i-przewodnik|Kierownik i przewodnik]]).
+      Z kart rozdziału poznane są dotąd etapy [[prolog-selva-oscura|Pantera, Lew i Wilk]] (sceny [[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]] i [[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]) [[prolog-selva-oscura|Prezentacja]] (sceny [[dwunastu-grzesznikow|Dwunastu Grzeszników]] i [[zakres-obowiazkow|Zakres obowiązków]]) , [[prolog-selva-oscura|W drogę]] (scena [[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]) oraz [[prolog-selva-oscura|Możliwości]] (sceny [[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]] i [[kierownik-i-przewodnik|Kierownik i przewodnik]]).
   - data: "2026-12-12 23:59"
     fragment: "Streszczenie"
     zmiana: "001–003. Faust zwraca się do Dantego po imieniu. Nie przesądza to, kto je wybrał."
     poprzednio: |
       Prolog zaczyna się w roku 984-01, w [[ciemny-las|ciemnym lesie]] [[dystrykt-4|Dystryktu 4]], gdzie trójka zabójców — [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] — dopada mężczyznę z [[zegarowa-glowa|zegarem zamiast głowy]]. Ratunek przychodzi z [[mephistopheles|autobusu]], który wjeżdża między drzewa: [[faust|Faust]] zawiera z ofiarą [[kontrakt-z-dantem|kontrakt]], nadaje jej imię [[dante|Dante]] i oddaje pod jej rozkazy siedmioro przybyszów. Pierwsze starcie przybysze przegrywają, a Dantego ratuje dopiero nieznajomy o czerwonych oczach — za cenę bólu, który ma odtąd towarzyszyć Dantemu. Dante budzi się w autobusie [[mephistopheles|Mephistopheles]], gdzie nieznajomy przedstawia się jako [[vergilius|Vergilius]], dwanaścioro Grzeszników przedstawia się nowemu Kierownikowi, a Vergilius ogłasza cel: Piekło, u którego kresu czeka skarb. W drodze [[ishmael|Ishmael]] zarzuca firmie kłamstwo, a Faust odpowiada, że kontraktu nie da się zerwać i że autobus to coś więcej niż środek transportu: „Mefi zawsze jest głodny”, a Grzesznicy mogą czerpać siłę z tego, co spala. Faust objaśnia, że Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]], które nakładać na nich ma Dante, a Vergilius ogłasza, że sam jest przewodnikiem i o drodze decyduje on. Autobus rusza w stronę Piekła.
+miejsca: [ciemny-las, mephistopheles]
+konteksty: [boska-komedia, faust-goethego, lustro-yi-sanga, statek-tezeusza, ksiega-rodzaju]
+pojecia: [zegarowa-glowa, kontrakt-z-dantem, tabu-miasta, aspekt, fikserzy, lustro, tozsamosci]
 utworzono: 2026-11-27
 ---
-
 ## Streszczenie
 
 {{dostawa
@@ -39,15 +38,79 @@ utworzono: 2026-11-27
 }}
 
 {{opracowanie
-W roku 984-01 w [[ciemny-las|ciemnym lesie]] Dystryktu 4 [[pantera|Pantera]], [[lew|Lew]] i [[wilk|Wilk]] ścigają człowieka z [[zegarowa-glowa|zegarem zamiast głowy]]. Między drzewa wjeżdża [[mephistopheles|Mephistopheles]]. [[faust|Faust]] ogłasza, że [[kontrakt-w-ciemnym-lesie|kontrakt został dopełniony]]. Nazywa ocalałego Dantem. Teraz od wskazówek jego zegara zależy bicie serc ludzi, którzy przybyli mu na pomoc.
+W ciemnym lesie Pantera pyta osaczonego człowieka o gwiazdę. Gdy ten nie chce zdradzić, gdzie jej szukać, a po chwili sam nie pamięta, czego szuka, z autobusu wysiada [[faust|Faust]] i nazywa go [[dante|Dantem]]. Oznajmia, że kontrakt został dopełniony.
+}}
 
-Pierwszą walkę przegrywają. Nieznajomy o czerwonych oczach odpędza napastników. Mówi o [[czas-ktory-da-sie-cofnac|czasie, który da się cofnąć]], i ostrzega Dantego przed bólem. Kiedy Dante budzi się w autobusie, poznaje [[dwunastu-grzesznikow|dwanaścioro Grzeszników]] i imię nieznajomego. To [[vergilius|Vergilius]]. Obiecuje im skarb u kresu Piekła.
+{{opracowanie
+Przybysze z autobusu padają w walce, a Dante, bez wspomnień i planu, czeka na śmierć. Ratuje go [[vergilius|Vergilius]], nieznajomy o czerwonych oczach, który okalecza napastników i obiecuje „czas, który da się cofnąć”. Cenę tej mocy płaci Dante bólem.
+}}
 
-[[ishmael|Ishmael]] zarzuca firmie kłamstwo, ale według [[zadnego-klamstwa-nie-bylo|Faust]] z umowy nie można się wycofać. Kierownik ma wybierać dla Grzeszników [[nie-sa-panstwo-statkiem-tezeusza|Tożsamości z innych światów]]. O tym, dokąd pojedzie autobus, decyduje jednak [[kierownik-i-przewodnik|przewodnik]].
+{{opracowanie
+Dante budzi się w autobusie [[mephistopheles|Mephistopheles]], a kierowczynią jest [[charon|Charon]]. Vergilius ogłasza, że Dante jako Kierownik ma przemierzyć z Grzesznikami Piekło, u którego kresu czeka skarb. Dante się waha, dopóki Faust nie obiecuje mu, że po wypełnieniu zadań będzie mógł „wyryć Aspekt”.
+}}
+
+{{opracowanie
+[[ishmael|Ishmael]] zarzuca firmie, że okłamała Grzeszników przy podpisywaniu kontraktu, ale Faust tłumaczy, że Tożsamości zapożyczone z lustrzanych światów nie odbierają Grzesznikom ich samych. Vergilius wyznacza granice: Dante ma kierować Grzesznikami, a najpierw musi nauczyć się chodzić, zanim zacznie biec. Autobus rusza, zanim Dante usłyszy, dokąd jadą.
 }}
 
 ## Nawiązania literackie i kulturowe
 
 {{model
 Tytuł *Selva Oscura* („ciemny las”) to słowa z pierwszej tercyny [[boska-komedia|Boskiej komedii]], a imię bohatera — imię jej autora. Cały rozdział od pierwszego zdania prowadzi rozmowę z poematem.
+}}
+
+## Pieśń końcowa
+
+{{dostawa
+:::zapis
+... Cmh.  
+Już odjeżdżamy, wrrum-wrrum.  
+Kierunek — piekło.  
+Szedłem drogą  
+Drogą prowadzącą w przeszłość  
+Z wyciągniętej gałęzi ukradłem coś  
+Przyjaciela żałujących
+— zakazany owoc  
+Odgryzam skórkę
+Żując jego czuły miąższ  
+Połknąłem kryjącą w środku letnią ropę  
+I stałeś się tym „mną”, którym tak gardziłeś.  
+Połknęliśmy czas
+Cofajmy  
+Zawodźcie
+Jeśli chciałeś, żebym żył  
+Jeśli chciałeś, żebym wybaczył  
+Jeśli chciałeś, byśmy udawali
+ludzi cywilizowanego społeczeństwa  
+W każdej pętli, w której umieramy
+(w każdej pętli, w której umieramy)  
+Sprawiedliwość w moim wnętrzu,
+honor, który mnie broni,
+usprawiedliwia mój grzech  
+Zawodźcie
+Czemu śmierć przerywa mą torturę?  
+Czemu nikt nie może poczuć mojego bólu?  
+Czemu korona chwały
+spada na najokrutniejszych?  
+W tym piekle
+(w piekle)  
+Które sami zbudowaliśmy  
+W tym piekle wskrzeszając się nawzajem
+:::
+}}
+
+{{opracowanie
+Wraz z Etapem 0-4 opowieść przynosi tekst piosenki. Nie śpiewa jej żadna postać w scenie i tekst nie wskazuje śpiewającego. Zaczyna się od słów „Już odjeżdżamy, wrrum-wrrum. Kierunek — piekło”, a więc od chwili, w której kończy się etap: autobus „nagle szarpnął i z łoskotem ruszył naprzód”, a Vergilius zapowiadał wcześniej wyprawę przez Piekło ([[zakres-obowiazkow|Zakres obowiązków]]). Dźwiękonaśladowcze „wrrum-wrrum” brzmi jak „Brum-brum” i „wcisk-wcisk” [[charon|Charon]].
+}}
+
+{{opracowanie
+Kilka obrazów piosenki powtarza to, co już się wydarzyło. „Połknęliśmy czas / Cofajmy” przywodzi na myśl zegar, który Dante „cofa”, by przywrócić Grzeszników do życia. „W każdej pętli, w której umieramy” i „W tym piekle wskrzeszając się nawzajem” przypominają śmierci i powroty z pierwszej walki ([[czas-ktory-da-sie-cofnac|Czas, który da się cofnąć]]; [[kontrakt-z-dantem|Kontrakt z Dantem]]). Pytanie „Czemu nikt nie może poczuć mojego bólu?” pada w opowieści, w której ból towarzyszy każdemu ożywieniu. Wers „I stałeś się tym „mną”, którym tak gardziłeś” wraca do pytania Rodion, czy po zapożyczeniu Tożsamości „ja to już nie będę ja”.
+}}
+
+{{model pewnosc=55 pytanie="Czy w pieśni odjazdu Grzesznicy mówią o wspólnym umieraniu?"
+Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe jeden głos zaczyna mówić za wielu. Pasuje to do podróży [[grzesznicy|Grzeszników]], zwłaszcza gdy mowa o wspólnym umieraniu. Ale w pieśni wskrzeszają się nawzajem, a w autobusie to [[dante|Dante]] cofa zegar.
+}}
+
+{{model
+„Z wyciągniętej gałęzi ukradłem coś”. Dwa wersy dalej dowiadujemy się, co z niej zniknęło. Zakaz przypomina [[ksiega-rodzaju|ogród z Księgi Rodzaju]], gałąź wraca w nazwie [[galaz-drzewa-poznania|E.G.O Sinclaira]]. Nie wiadomo, kto w pieśni mówi „ukradłem”.
 }}

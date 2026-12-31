@@ -314,7 +314,7 @@ Wątpi, czy właściciel mógł w kilku sylabach zawrzeć cały wywód Dantego. 
 Zaczyna pytać o spalarkę. Na widok miny Ishmael woli już nie kończyć zdania ([[spalarka-i-szyld|Spalarka i szyld]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Próbuje się dowiedzieć, czy przestrzeń za Tylnymi Drzwiami to Osobliwość. Słyszy tylko, że Korytarz jest Korytarzem. Na dalsze pytania brakuje mu sił ([[selerze-otworz-sie|Selerze, otwórz się]]).
@@ -373,6 +373,10 @@ Nad Wielkim Jeziorem Gregor wzdycha, ile lat człowiek nie widział takiego wido
 }}
 
 {{opracowanie
+W Stoczni Trzonowiec Gregor dopytuje, czy takie cuda, jak z bajki o magicznym autobusie, naprawdę się zdarzają. [[faust|Faust]] odpowiada, że [[mephistopheles|Mephistopheles]] od początku był autobusem o rozmaitych funkcjach. Gregor nie zabiera głosu w sporze o [[ishmael|Ishmael]] ([[ostatni-kawalek|Ostatni kawałek]]).
+}}
+
+{{opracowanie
 Po walce ze śmieciokrabami Gregor wymienia się z [[heathcliff|Heathcliffem]] docinkami o robalo-krabach, a potem pyta wprost, po co właściwie przyjechali. [[faust|Faust]] odpowiada, że [[u-corp|U Corp.]] to Gniazdo ze statków i autobus trzeba przerobić.
 }}
 
@@ -386,6 +390,12 @@ Gregor marudzi, że nie przyjechali się bawić, a potem daje się przeciągną�
 
 {{opracowanie
 [[gregor|Gregor]] poluje na śmieciokraby razem z [[sinclair|Sinclairem]]: po krótkim „Hop!” rzuca się do ataku. Podczas zbierania złomu łączy polowanie z popisami ognia, które komentuje [[hong-lu|Hong Lu]] ([[niezreczne-chwile|Niezręczne chwile]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Gregor pyta, kiedy zgaśnie zielone światło, i opisuje karty Tożsamości jako prostokątne przedmioty z wizerunkiem Grzeszników w lustrzanym świecie. Faust zapewnia, że światło zgaśnie po wydobyciu ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

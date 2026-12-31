@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [faust, charon, yi-sang, dante, ishmael, vergilius, meursault, ryoshu, sinclair, gregor, yuri, rodion, sonya]
 sceny: [zadnego-klamstwa-nie-bylo, nie-sa-panstwo-statkiem-tezeusza, dwunastu-grzesznikow, kontrakt-w-ciemnym-lesie, kierownik-i-przewodnik, zasada-druga, to-byl-moj-wybor, im-wiecej-w-nich-zycia, pierwszy-loch, tam-dokad-wiedzie-serce, lepiej-nie-wiedziec, faust-wie-wszystko, na-pokladzie-mephistophelesa, wyznanie-rodion]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-ii-niekochajaca]
-epizody: [w-droge, mozliwosci, pora-tanca, poklad-autobusu, etap-enkefalina, etap-yuri, etap-mapa, etap-trojka, filia-j-03]
 frakcje: [limbus-company, lobotomy-corporation]
 pojecia: [lustro, tozsamosci, enkefalina]
 konteksty: [faust-goethego]
@@ -81,6 +80,14 @@ Długo otwarte pozostawało pytanie, czym jest paliwo Mephistophelesa. Faust ujm
 
 {{model pewnosc=65 pytanie="Czy wycie, które Dante słyszy po przebudzeniu, to płacz głodnego Mefiego?"
 Po przebudzeniu w autobusie Dante słyszy wycie zwierzęcia, które „wyje bez ustanku”, i zastanawia się: „Czy tak zawodzi z głodu?” ([[dwunastu-grzesznikow|Dwunastu Grzeszników]]). Charon mówi teraz, że Mefi „zawsze jest głodny” i „dlatego płacze”. W lesie zabójcy, słysząc nadjeżdżający autobus, w pierwszej chwili zastanawiali się, czy to nie zwierzę ([[kontrakt-w-ciemnym-lesie|Kontrakt w ciemnym lesie]]). Trzy miejsca składają się w jeden obraz, choć nikt jeszcze nie powiedział wprost, że wycie wydawał autobus.
+}}
+
+{{opracowanie
+Faust mówi, że zakres wydobycia Mephistophelesa rozszerza się z trzech do dziesięciu lat, a może więcej, a każda Noc Walpurgii ma własne prawa ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
+{{opracowanie
+W Minis V Charon widzi, że Mephistopheles płacze „jakby miał pęknąć”, i pyta, czy jest chory. Zbiega się to z wyciem, które Dante słyszy po przebudzeniu, ale tekst nie łączy tych zdarzeń wprost ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
 }}
 
 ## Mefi by się przebił

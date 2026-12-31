@@ -63,7 +63,7 @@ C-chwila. Młodemu znowu rozwaliło głowę!
 ### Canto II
 
 {{opracowanie
-- [[filia-j-03|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-3|kopalnia pod kasynem]], piętro 3: Spotkanie 21 (sektor 2, para z [[peccatulum-morositatis|Peccatulum Morositatis]]), Spotkanie 22 (para z [[peccatulum-pigritiae|Peccatulum Pigritiae]]), Spotkania 23–24 (Pola zamieci, potrójne), a także trzecia fala Spotkania 25 pod zamkiem.
+- [[canto-ii-niekochajaca|Filia J-03]] — [[kopalnia-pod-kasynem-poziom-3|kopalnia pod kasynem]], piętro 3: Spotkanie 21 (sektor 2, para z [[peccatulum-morositatis|Peccatulum Morositatis]]), Spotkanie 22 (para z [[peccatulum-pigritiae|Peccatulum Pigritiae]]), Spotkania 23–24 (Pola zamieci, potrójne), a także trzecia fala Spotkania 25 pod zamkiem.
 }}
 
 ## Nazwa

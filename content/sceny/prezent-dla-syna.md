@@ -2,7 +2,7 @@
 typ: scena
 slug: prezent-dla-syna
 tytul: Prezent dla syna
-epizod: etap-filia-d-02
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-11r"
 kolejnosc: 37
 streszczenie: "Yuri staje wyprostowana jak struna — Dante każe Gregorowi ją ściąć, ale jego ręka zatrzymuje się przy gardle cywilki ze wspomnień i odrasta po odcięciu. Z cienia wyłania się Hermann: to jej grupa poluje na Złote Gałęzie, a Gregor dostał od niej zdolność, której „opakowanie wypadałoby zerwać do końca”. Obok stoją Gubo i Jia Huan, których znają odpowiednio Yi Sang i Hong Lu. Jia Huan klaszcze dwa razy i przed oczami zapada czerń."

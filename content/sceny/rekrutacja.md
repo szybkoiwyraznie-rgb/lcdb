@@ -2,7 +2,7 @@
 typ: scena
 slug: rekrutacja
 tytul: Rekrutacja
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-8a"
 kolejnosc: 135
 streszczenie: "Dongrang mówi Dantemu o dawnym przyjacielu. Na korytarzu Dante pyta Faust i Yi Sanga, dlaczego wybrali Limbus Company."

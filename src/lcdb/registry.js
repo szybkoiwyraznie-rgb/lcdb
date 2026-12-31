@@ -21,7 +21,7 @@ import { czyPoprawnaData, czyPoprawnaDataCzas } from './czas.js';
  * Katalog `content/<dział>` musi zgadzać się z typem (ADR 0003).
  */
 export const TYPY_STRON = [
-  'rozdzial', 'epizod', 'scena', 'watek',
+  'rozdzial', 'scena', 'watek',
   'postac', 'frakcja', 'dzielnica', 'miejsce',
   'kontekst', 'pojecie', 'tozsamosc', 'ego',
   'przeciwnik', 'anomalia',
@@ -36,13 +36,6 @@ export function czyKartaPrzeciwnika(strona) {
 }
 
 /** Rodzaj rozdziału w strukturze opowieści Limbus Company. */
-export const RODZAJE_ROZDZIALU = ['prolog', 'canto', 'intervallo', 'opowiadanie', 'inne'];
-
-/** Rodzaj epizodu — jak prowadzona jest dana część historii. */
-export const RODZAJE_EPIZODU = ['glowny', 'poboczny', 'wspomnienie', 'lustro', 'obserwacja', 'spotkanie'];
-
-/** Status rozdziału lub epizodu względem opowiedzianej dotąd historii. */
-export const STATUSY = ['rozegrane', 'w-toku', 'nierozpoczete'];
 
 /** Rodzaj wątku fabularnego. */
 export const RODZAJE_WATKU = [
@@ -97,19 +90,15 @@ const WSPOLNE = ['typ', 'slug', 'tytul', 'tytul_kr', 'tytul_en', 'tagi', 'zrodla
 
 export const POLA_DOZWOLONE = {
   rozdzial: [
-    ...WSPOLNE, 'numer', 'oznaczenie', 'rodzaj_rozdzialu', 'tytul_oboczny', 'czas_akcji',
-    'epizody', 'watki', 'dzielnice', 'frakcje', 'postacie', 'status', 'nastepny',
-  ],
-  epizod: [
-    ...WSPOLNE, 'rozdzial', 'kolejnosc', 'rodzaj', 'status', 'sceny', 'etapy_bez_fabuly',
-    'postacie', 'dzielnice', 'frakcje', 'miejsca', 'watki', 'konteksty', 'pojecia',
+    ...WSPOLNE, 'numer', 'oznaczenie', 'tytul_oboczny', 'czas_akcji',
+    'etapy_bez_fabuly', 'watki', 'dzielnice', 'frakcje', 'postacie', 'miejsca', 'konteksty', 'pojecia', 'nastepny',
   ],
   scena: [
-    ...WSPOLNE, 'epizod', 'numer_sceny', 'kolejnosc', 'streszczenie', 'zapis',
+    ...WSPOLNE, 'rozdzial', 'numer_sceny', 'kolejnosc', 'streszczenie', 'zapis',
     'postacie', 'dzielnice', 'miejsca', 'frakcje', 'watki', 'konteksty', 'pojecia', 'sekcje_analizy',
   ],
   watek: [
-    ...WSPOLNE, 'rodzaj_watku', 'stan', 'postacie', 'sceny', 'rozdzialy', 'epizody',
+    ...WSPOLNE, 'rodzaj_watku', 'stan', 'postacie', 'sceny', 'rozdzialy',
     'frakcje', 'konteksty', 'pojecia',
   ],
   postac: [
@@ -118,7 +107,7 @@ export const POLA_DOZWOLONE = {
   ],
   frakcja: [
     ...WSPOLNE, 'rodzaj', 'skrot', 'siedziba', 'dzielnica', 'dzielnice',
-    'postacie', 'watki', 'konteksty', 'epizody', 'pojecia',
+    'postacie', 'watki', 'konteksty', 'rozdzialy', 'pojecia',
   ],
   dzielnica: [
     ...WSPOLNE, 'rodzaj', 'numer_dzielnicy', 'region', 'frakcja', 'rozdzial',
@@ -151,14 +140,12 @@ export const POLA_DOZWOLONE = {
 export const POLA_RELACJI = {
   rozdzial: { typ: 'rozdzial', wiele: false },
   nastepny: { typ: 'rozdzial', wiele: false },
-  epizod: { typ: 'epizod', wiele: false },
   dzielnica: { typ: 'dzielnica', wiele: false },
   frakcja: { typ: 'frakcja', wiele: false },
   siedziba: { typ: 'miejsce', wiele: false },
   pierwsze_wystapienie: { typ: 'scena', wiele: false },
   grzesznik: { typ: 'postac', wiele: false },
   rozdzialy: { typ: 'rozdzial', wiele: true },
-  epizody: { typ: 'epizod', wiele: true },
   sceny: { typ: 'scena', wiele: true },
   dzielnice: { typ: 'dzielnica', wiele: true },
   frakcje: { typ: 'frakcja', wiele: true },
@@ -172,7 +159,6 @@ export const POLA_RELACJI = {
 /** Sekcje wymagane w treści strony, zależnie od typu. */
 export const SEKCJE_WYMAGANE = {
   rozdzial: ['Streszczenie'],
-  epizod: ['Streszczenie'],
   scena: ['Treść sceny', 'Analiza'],
   watek: ['Opis'],
   postac: ['Portret', 'Podróż'],
@@ -524,32 +510,11 @@ export function walidujStrone(strona, ctx) {
       if (!Number.isInteger(strona.numer) || strona.numer < 1) {
         p.push(`${gdzie}: rozdział wymaga całkowitego "numer" ≥ 1`);
       }
-      if (strona.rodzaj_rozdzialu !== undefined && !RODZAJE_ROZDZIALU.includes(strona.rodzaj_rozdzialu)) {
-        p.push(`${gdzie}: rodzaj_rozdzialu "${strona.rodzaj_rozdzialu}" poza ${RODZAJE_ROZDZIALU.join('/')}`);
-      }
-      if (strona.status !== undefined && !STATUSY.includes(strona.status)) {
-        p.push(`${gdzie}: status "${strona.status}" poza ${STATUSY.join('/')}`);
-      }
-      break;
-    }
-    case 'epizod': {
-      if (typeof strona.rozdzial !== 'string' || strona.rozdzial === '') {
-        p.push(`${gdzie}: epizod wymaga pola "rozdzial"`);
-      }
-      if (strona.rodzaj !== undefined && !RODZAJE_EPIZODU.includes(strona.rodzaj)) {
-        p.push(`${gdzie}: rodzaj "${strona.rodzaj}" poza ${RODZAJE_EPIZODU.join('/')}`);
-      }
-      if (strona.status !== undefined && !STATUSY.includes(strona.status)) {
-        p.push(`${gdzie}: status "${strona.status}" poza ${STATUSY.join('/')}`);
-      }
-      if (!Number.isInteger(strona.kolejnosc) || strona.kolejnosc < 1) {
-        p.push(`${gdzie}: epizod wymaga całkowitego "kolejnosc" ≥ 1 (kolejność w rozdziale)`);
-      }
       break;
     }
     case 'scena': {
-      if (typeof strona.epizod !== 'string' || strona.epizod === '') {
-        p.push(`${gdzie}: scena wymaga pola "epizod"`);
+      if (typeof strona.rozdzial !== 'string' || strona.rozdzial === '') {
+        p.push(`${gdzie}: scena wymaga pola "rozdzial" (ADR 0045)`);
       }
       if (typeof strona.numer_sceny !== 'string' || strona.numer_sceny.trim() === '') {
         p.push(`${gdzie}: "numer_sceny" musi być niepustym tekstem`);
@@ -845,18 +810,18 @@ export function brakujaceNazwyPrzeciwnikow(tekst, tresciKart = []) {
 }
 
 /**
- * Starcia z zestawień przeciwników (ADR 0026): dla każdej nazwy przeciwnika lista etapów, w których
- * walczył, w kolejności opowieści, z epizodem, rozdziałem i nazwami ciosów (bez liczb — ADR 0019).
- * `zapisy` to mapa `ścieżka → tekst`, `strony` — wszystkie strony kroniki (sceny, epizody, rozdziały).
- * Etap łączy się z epizodem przez rozegraną scenę o tym numerze (`1-11`, `1-11a`…).
- * Wynik: `Map<nazwa, [{ etap, epizod, rozdzial, ciosy }]>`.
+ * Starcia z zestawień przeciwników (ADR 0026, 0045): dla każdej nazwy przeciwnika lista etapów, w których
+ * walczył, w kolejności opowieści, z rozdziałem i nazwami ciosów (bez liczb — ADR 0019).
+ * `zapisy` to mapa `ścieżka → tekst`, `strony` — wszystkie strony kroniki (sceny, rozdziały).
+ * Etap łączy się z rozdziałem przez rozegraną scenę o tym numerze (`1-11`, `1-11a`…).
+ * Wynik: `Map<nazwa, [{ etap, rozdzial, ciosy }]>`.
  */
 export function starciaZZestawien(zapisy, strony = []) {
   const sceny = strony.filter((s) => s?.typ === 'scena').sort((a, b) => (a.kolejnosc ?? 0) - (b.kolejnosc ?? 0));
-  const epizody = new Map(strony.filter((s) => s?.typ === 'epizod').map((e) => [e.slug, e]));
-  const poczatekEpizodu = new Map();
+  const rozdzialy = strony.filter((s) => s?.typ === 'rozdzial');
+  const poczatekRozdzialu = new Map();
   for (const scena of sceny) {
-    if (!poczatekEpizodu.has(scena.epizod)) poczatekEpizodu.set(scena.epizod, scena.kolejnosc);
+    if (!poczatekRozdzialu.has(scena.rozdzial)) poczatekRozdzialu.set(scena.rozdzial, scena.kolejnosc);
   }
   const scenaEtapu = (etap, sciezka = '') => {
     const wzor = new RegExp(`^${String(etap).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
@@ -866,17 +831,20 @@ export function starciaZZestawien(zapisy, strony = []) {
     // a nazwa archiwum zestawienia niesie slug rozdziału — scena z tego rozdziału wygrywa.
     // Gdy ścieżka nazywa rozdział, a żadna jego scena numeru nie ma, zwracamy null,
     // żeby zadziałał fallback `etapy_bez_fabuly` (jak u ochroniarzy z Etapu 2 Intervallo I).
-    const rozdzialySciezki = new Set(
-      [...new Set([...epizody.values()].map((e) => e?.rozdzial).filter(Boolean))]
-        .filter((r) => new RegExp(`(^|[-/])${String(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=[-./]|$)`).test(String(sciezka))));
+    const rozdzialySciezki = new Set(rozdzialy
+      .map((r) => r.slug)
+      .filter((r) => new RegExp(`(^|[-/])${String(r).replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?=[-./]|$)`).test(String(sciezka))));
     if (rozdzialySciezki.size === 0) return trafione[0];
-    return trafione.find((s) => rozdzialySciezki.has(epizody.get(s.epizod)?.rozdzial)) ?? null;
+    return trafione.find((s) => rozdzialySciezki.has(s.rozdzial)) ?? null;
   };
-  // Etap bez fabuły w epizodzie trwającym (ADR 0044): deklaracja działa też, gdy epizod ma już
-  // scenę o numerze wyższym niż etap — opowieść świadomie pominęła dialog między nimi.
+  // Etap bez fabuły (ADR 0037, 0045): deklaracja na rozdziale działa, gdy po tym etapie w rozdziale
+  // jest już scena — opowieść świadomie pominęła dialog między nimi.
   const kluczEtapu = (n) => { const m = String(n ?? '').match(/^(\d+)(?:-(\d+))?/); return m ? [Number(m[1]), Number(m[2] ?? 0)] : null; };
   const poEtapie = (a, b) => { const ka = kluczEtapu(a); const kb = kluczEtapu(b); return !!ka && !!kb && (ka[0] > kb[0] || (ka[0] === kb[0] && ka[1] > kb[1])); };
-  const epizodPoEtapie = (s, etap) => sceny.some((sc) => sc.epizod === s.slug && poEtapie(sc.numer_sceny, etap));
+  const rozdzialBezFabuly = (etap, sciezka) => rozdzialy.find((r) => Array.isArray(r.etapy_bez_fabuly)
+    && r.etapy_bez_fabuly.map(String).includes(String(etap))
+    && String(sciezka).includes(String(r.slug))
+    && sceny.some((sc) => sc.rozdzial === r.slug && poEtapie(sc.numer_sceny, etap))) ?? null;
   const wynik = new Map();
   for (const [sciezka, tekst] of zapisy ?? []) {
     if (!czyArchiwumPrzeciwnikow(sciezka)) continue;
@@ -884,11 +852,8 @@ export function starciaZZestawien(zapisy, strony = []) {
       const etap = e.numer ?? etapZNazwyArchiwum(sciezka);
       if (!etap) continue;
       const scena = scenaEtapu(etap, sciezka);
-      // Etap bez fabuły (uzupełnienie ADR 0019, LC_2_10-11): rozdział i epizód bierze się
-      // z rozegranego epizodu, który jawnie deklaruje ten etap (`etapy_bez_fabuly`).
-      const epizodBezFabuly = scena ? null : strony.find((s) => s?.typ === 'epizod' && (s.status === 'rozegrane' || epizodPoEtapie(s, etap))
-        && Array.isArray(s.etapy_bez_fabuly) && s.etapy_bez_fabuly.map(String).includes(String(etap))
-        && String(sciezka).includes(String(s.rozdzial ?? '\u0000'))) ?? null;
+      const bezFabuly = scena ? null : rozdzialBezFabuly(etap, sciezka);
+      const rozdzial = scena?.rozdzial ?? bezFabuly?.slug ?? null;
       for (const p of e.przeciwnicy) {
         if (!wynik.has(p.nazwa)) wynik.set(p.nazwa, []);
         const lista = wynik.get(p.nazwa);
@@ -896,9 +861,8 @@ export function starciaZZestawien(zapisy, strony = []) {
         if (!st) {
           st = {
             etap,
-            epizod: scena?.epizod ?? epizodBezFabuly?.slug ?? null,
-            rozdzial: epizody.get(scena?.epizod)?.rozdzial ?? epizodBezFabuly?.rozdzial ?? null,
-            kolejnosc: poczatekEpizodu.get(scena?.epizod ?? epizodBezFabuly?.slug) ?? Number.MAX_SAFE_INTEGER,
+            rozdzial,
+            kolejnosc: poczatekRozdzialu.get(rozdzial) ?? Number.MAX_SAFE_INTEGER,
             ciosy: [],
           };
           lista.push(st);
@@ -908,7 +872,7 @@ export function starciaZZestawien(zapisy, strony = []) {
     }
   }
   for (const lista of wynik.values()) {
-    // W epizodzie ze scenami przeplatanymi walkami (1, 2, 3…) liczy się numer etapu.
+    // W rozdziale ze scenami przeplatanymi walkami (1, 2, 3…) liczy się numer etapu.
     lista.sort((a, b) => a.kolejnosc - b.kolejnosc || a.etap.localeCompare(b.etap, 'pl', { numeric: true }));
     for (const st of lista) delete st.kolejnosc;
   }
@@ -924,6 +888,58 @@ export function kartaBytuZestawienia(nazwa, strony = []) {
   return strony.find((s) => czyKartaPrzeciwnika(s) && s.tytul === nazwa)
     ?? strony.find((s) => s?.typ === 'postac' && s.tytul === nazwa)
     ?? null;
+}
+
+/**
+ * Etapy rozdziałów do podstrony „Etapy” (ADR 0046). Źródłem są wyłącznie archiwa przeciwników
+ * w `rozgrywka/zapisy/`: każdy blok z nagłówkiem etapu to jedna walka, a numer dostawy z nazwy
+ * pliku ustala chronologię. Rozdział poznajemy po slugu w nazwie archiwum (najdłuższy pasujący
+ * wygrywa), etap — z nagłówka bloku albo z nazwy pliku.
+ * Wynik: `{ [slugRozdzialu]: [{ numer, tytul, walki: [{ dostawa, data, tytul, przeciwnicy: [{ nazwa, slug, typ }] }] }] }`.
+ * Etapy idą wg numeru (1-2 przed 1-10), walki w etapie wg numeru dostawy.
+ */
+const SPOLSZCZENIA_TYTULOW_ETAPOW = { 'Dance Time': 'Pora tańca' };
+
+export function etapyRozdzialow(zapisy, strony = []) {
+  const rozdzialy = strony.filter((s) => s?.typ === 'rozdzial').map((s) => s.slug)
+    .sort((a, b) => b.length - a.length);
+  const wynik = {};
+  for (const [sciezka, tekst] of zapisy ?? []) {
+    if (!czyArchiwumPrzeciwnikow(sciezka)) continue;
+    const nazwa = String(sciezka).split('/').pop();
+    const rozdzial = rozdzialy.find((slug) => nazwa.includes(`-${slug}-`));
+    const m = nazwa.match(/^(\d{4}-\d{2}-\d{2})-(\d+)-/);
+    if (!rozdzial || !m) continue;
+    const [, data, dostawa] = m;
+    wynik[rozdzial] ??= new Map();
+    for (const e of rozbierzPrzeciwnikow(tekst)) {
+      const numer = e.numer ?? etapZNazwyArchiwum(sciezka);
+      if (!numer) continue;
+      if (!wynik[rozdzial].has(numer)) wynik[rozdzial].set(numer, { numer, tytul: null, walki: [] });
+      const tytul = e.tytul ? (SPOLSZCZENIA_TYTULOW_ETAPOW[e.tytul] ?? e.tytul) : null;
+      wynik[rozdzial].get(numer).walki.push({
+        dostawa,
+        data,
+        tytul,
+        // Ta sama nazwa wielokrotnie w bloku to jedna pozycja na liście walki (liczby pomijamy, ADR 0019).
+        przeciwnicy: [...new Map(e.przeciwnicy.map((p) => [p.nazwa, p])).values()].map((p) => {
+          const karta = kartaBytuZestawienia(p.nazwa, strony);
+          return { nazwa: p.nazwa, slug: karta?.slug ?? null, typ: karta?.typ ?? null };
+        }),
+      });
+    }
+  }
+  const gotowe = {};
+  for (const [slug, mapa] of Object.entries(wynik)) {
+    gotowe[slug] = [...mapa.values()]
+      .map((etap) => {
+        etap.walki.sort((a, b) => Number(a.dostawa) - Number(b.dostawa));
+        etap.tytul = etap.walki.map((w) => w.tytul).find(Boolean) ?? null;
+        return etap;
+      })
+      .sort((a, b) => a.numer.localeCompare(b.numer, 'pl', { numeric: true }));
+  }
+  return gotowe;
 }
 
 /**
@@ -968,9 +984,9 @@ export function sprawdzKartyPrzeciwnikow(starcia, strony = []) {
  * Granica fabuły dla archiwum przeciwników (ADR 0008, 0019): każdy etap z zestawienia musi mieć
  * rozegraną scenę o numerze tego etapu (`numer_sceny` równy numerowi albo z literą, np. `0-4a`).
  * Wyjątek (uzupełnienie ADR 0019, LC_2_10-11 — pierwszy etap bez dialogu): etap, którego gra nie
- * wyposażyła w żadną fabułę, może być zadeklarowany jawnie na karcie **rozegranego** epizodu tego
- * rozdziału (`etapy_bez_fabuly: ["2-11"]`) — walkę dokumentuje wtedy sekcja `## Przeciwnicy`
- * epizodu, bez sceny i bez cytowania tabel zestawienia.
+ * wyposażyła w żadną fabułę, może być zadeklarowany jawnie na karcie tego
+ * rozdziału (`etapy_bez_fabuly: ["2-11"]`) — walkę dokumentuje wtedy podstrona etapów rozdziału
+ * z archiwum przeciwników (ADR 0045, 0046), bez sceny.
  */
 export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = null, strony = []) {
   const etapy = rozbierzPrzeciwnikow(tekst).map((e) => (e.numer ? e : { ...e, numer: etapZNazwyArchiwum(sciezka) }));
@@ -982,14 +998,11 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
   const rozegrane = sceny.filter((s) => granica && typeof s.kolejnosc === 'number' && s.kolejnosc <= granica.kolejnosc);
   const numerEtapu = (n) => { const m = String(n ?? '').match(/^(\d+)(?:-(\d+))?/); return m ? [Number(m[1]), Number(m[2] ?? 0)] : null; };
   const poEtapie = (a, b) => { const ka = numerEtapu(a); const kb = numerEtapu(b); return !!ka && !!kb && (ka[0] > kb[0] || (ka[0] === kb[0] && ka[1] > kb[1])); };
+  // Deklaracja `etapy_bez_fabuly` na rozdziale zwalnia etap tylko wtedy, gdy opowieść już poszła dalej (ADR 0045).
   const bezFabuly = new Set((strony ?? [])
-    .filter((s) => s?.typ === 'epizod' && String(sciezka).includes(String(s.rozdzial ?? '\u0000')))
-    .flatMap((s) => {
-      const zadeklarowane = Array.isArray(s.etapy_bez_fabuly) ? s.etapy_bez_fabuly.map(String) : [];
-      // Epizod trwa: deklaracja zwalnia tylko etap, za którym opowieść już poszła (ADR 0044).
-      if (s.status === 'rozegrane') return zadeklarowane;
-      return zadeklarowane.filter((etap) => rozegrane.some((sc) => sc.epizod === s.slug && poEtapie(sc.numer_sceny, etap)));
-    }));
+    .filter((s) => s?.typ === 'rozdzial' && String(sciezka).includes(String(s.slug)))
+    .flatMap((r) => (Array.isArray(r.etapy_bez_fabuly) ? r.etapy_bez_fabuly.map(String) : [])
+      .filter((etap) => rozegrane.some((sc) => sc.rozdzial === r.slug && poEtapie(sc.numer_sceny, etap)))));
   const problemy = [];
   for (const etap of etapy) {
     const wzor = new RegExp(`^${etap.numer.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}[a-z]?$`);
@@ -1009,18 +1022,18 @@ export function sprawdzGranicePrzeciwnikow(sciezka, tekst, sceny = [], postep = 
  * Deklaracja `etapy_bez_fabuly` w drugą stronę (ADR 0037 p. 2).
  *
  * Deklaracja mówi „ta faza nie ma fabuły” i zwalnia etap z wymogu sceny. Etap, który **ma** scenę,
- * nie może stać w deklaracji — inaczej karta epizodu twierdzi, że opowieść go nie pokazała,
+ * nie może stać w deklaracji — inaczej karta rozdziału twierdzi, że opowieść go nie pokazała,
  * choć scena istnieje (tak stało się z etapem 3-16 w `gniazdo-k-corp`).
  */
-export function sprawdzEtapyBezFabuli(epizody = [], sceny = []) {
+export function sprawdzEtapyBezFabuli(rozdzialy = [], sceny = []) {
   const problemy = [];
   const numerBezLitery = (n) => String(n ?? '').replace(/[a-z]$/, '');
-  for (const epizod of epizody) {
-    if (!Array.isArray(epizod?.etapy_bez_fabuly)) continue;
-    for (const etap of epizod.etapy_bez_fabuly) {
-      const maScene = sceny.some((s) => s.epizod === epizod.slug && numerBezLitery(s.numer_sceny) === String(etap));
+  for (const rozdzial of rozdzialy) {
+    if (!Array.isArray(rozdzial?.etapy_bez_fabuly)) continue;
+    for (const etap of rozdzial.etapy_bez_fabuly) {
+      const maScene = sceny.some((s) => s.rozdzial === rozdzial.slug && numerBezLitery(s.numer_sceny) === String(etap));
       if (maScene) {
-        problemy.push(`${epizod.slug}: etap ${etap} jest zadeklarowany w „etapy_bez_fabuly”, a ma scenę — deklaracja mówi, że fabuły nie ma (ADR 0037)`);
+        problemy.push(`${rozdzial.slug}: etap ${etap} jest zadeklarowany w „etapy_bez_fabuly”, a ma scenę — deklaracja mówi, że fabuły nie ma (ADR 0037)`);
       }
     }
   }
@@ -1417,24 +1430,9 @@ export function sprawdzGraniceFabuly(sceny, postep) {
   return problemy;
 }
 
-/** Ciągłość numeracji epizodów w rozdziałach oraz samych rozdziałów. */
-export function sprawdzPorzadekEpizodow(epizody, rozdzialy) {
+/** Ciągłość numeracji rozdziałów (ADR 0045: numeracja epizodów odpada). */
+export function sprawdzPorzadekRozdzialow(rozdzialy) {
   const problemy = [];
-  const poRozdziale = new Map();
-  for (const z of epizody) {
-    if (!poRozdziale.has(z.rozdzial)) poRozdziale.set(z.rozdzial, []);
-    poRozdziale.get(z.rozdzial).push(z);
-  }
-  for (const [slugRozdzialu, lista] of poRozdziale) {
-    const numery = lista.map((z) => z.kolejnosc).sort((a, b) => a - b);
-    const duplikaty = numery.filter((n, i) => i > 0 && n === numery[i - 1]);
-    for (const d of new Set(duplikaty)) {
-      problemy.push(`${slugRozdzialu}: powtórzony epizod o kolejnosc ${d}`);
-    }
-    for (let n = 1; n <= (numery.at(-1) ?? 0); n += 1) {
-      if (!numery.includes(n)) problemy.push(`${slugRozdzialu}: brak epizodu o kolejnosc ${n} — numeracja w rozdziale musi być ciągła`);
-    }
-  }
   const numeryRozdzialow = rozdzialy.map((r) => r.numer).sort((a, b) => a - b);
   const duplikatyR = numeryRozdzialow.filter((n, i) => i > 0 && n === numeryRozdzialow[i - 1]);
   for (const d of new Set(duplikatyR)) {
@@ -1508,7 +1506,7 @@ export function odsylaczeStrony(strona) {
 
 export function policzStatystyki(strony) {
   const s = {
-    rozdzial: 0, epizod: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
+    rozdzial: 0, scena: 0, watek: 0, postac: 0, frakcja: 0,
     dzielnica: 0, miejsce: 0, kontekst: 0, pojecie: 0, tozsamosc: 0, ego: 0, przeciwnik: 0, anomalia: 0,
     grzesznik: 0, powiazania: 0,
   };

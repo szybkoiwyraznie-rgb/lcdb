@@ -2,7 +2,7 @@
 typ: scena
 slug: kuchnia-przetrwania
 tytul: Kuchnia przetrwania
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "3d"
 kolejnosc: 104
 streszczenie: "Ryōshū i Gregor zajmują kuchnię. Zanim podadzą pierwsze danie, Dante słyszy coś poza stukiem noży i bulgotem zupy."

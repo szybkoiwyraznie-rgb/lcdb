@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Ostry weteran staje do boju w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Pyskatego i Zdziwionego weteranów. Ma te same ciosy co Obdarty weteran z wcześniejszych etapów, ale przychodzi dopiero na końcu drogi: pierwszy raz walczy w etapie Fikserzy 8. stopnia, a potem wchodzi razem z innymi do [[etap-filia-d-02|Filii D-02]].
+Ostry weteran staje do boju w etapie [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Pyskatego i Zdziwionego weteranów. Ma te same ciosy co Obdarty weteran z wcześniejszych etapów, ale przychodzi dopiero na końcu drogi: pierwszy raz walczy w etapie Fikserzy 8. stopnia, a potem wchodzi razem z innymi do [[canto-i-nieprzynalezny|Filii D-02]].
 
 „Ostry” w jego imieniu nie znaczy „bystry”: to ostrze, którym tnie. Jeden z sześciu weteranów, żaden z nich nie ma zasłony — wszyscy atakują.
 }}
@@ -31,8 +31,8 @@ Ostry weteran staje do boju w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopn
 ### Canto I
 
 {{opracowanie
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Pyskatego i Zdziwionego weteranów; później jeszcze w tej samej potyczce.
-- [[etap-filia-d-02|Filia D-02]] — w Strefie izolatek Zespołu Kontroli z Zahartowanym i Pyskatym weteranem.
+- [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — w pierwszej części potyczki, obok Wściekłego, Pyskatego i Zdziwionego weteranów; później jeszcze w tej samej potyczce.
+- [[canto-i-nieprzynalezny|Filia D-02]] — w Strefie izolatek Zespołu Kontroli z Zahartowanym i Pyskatym weteranem.
 }}
 
 ## Nazwa

@@ -31,7 +31,7 @@ Faust odróżnia wydobywanie życzeń od ochrony przed ich odebraniem siłą. Z 
 }}
 
 {{opracowanie
-Na pierwszym poziomie kasyna Moc Życzeń krąży jak żetony: [[saude|Saude]] wyjaśnia, że goście kasyna przy ruletce pod wejściem „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a do ruletki przymocowany jest kanister życzeń. Gdy pałka [[szef-ochrony-kasyna|Szefa ochrony kasyna]] mija uchylającego się [[heathcliff|Heathcliffa]], ruletka rozpryskuje się w drobny mak i „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń” — Dante odwraca od tej sceny głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[kanister-zyczen|Kanister życzeń]]).
+Na pierwszym poziomie kasyna Moc Życzeń krąży jak żetony: [[saude|Saude]] wyjaśnia, że goście kasyna przy ruletce pod wejściem „sprawdzają na niej swoje dzisiejsze szczęście i tracą Moc Życzeń albo ją dostają”, a do ruletki przymocowany jest kanister życzeń. Gdy pałka [[szef-ochrony-kasyna|Szefa ochrony kasyna]] mija uchylającego się [[heathcliff|Heathcliffa]], ruletka rozpryskuje się w drobny mak i „bez końca wyciekało coś, co jeszcze przed chwilą było Mocą Życzeń” — Dante odwraca od tej sceny głowę, jakby słyszał głos serca naklejek, „którym nie było dane przyjść na świat jako naklejki życzeń” ([[roztrzaskana-ruletka|Roztrzaskana ruletka]]; [[canto-ii-niekochajaca|Kanister życzeń]]).
 }}
 
 {{opracowanie

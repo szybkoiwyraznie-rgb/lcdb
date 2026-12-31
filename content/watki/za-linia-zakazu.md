@@ -6,7 +6,6 @@ rodzaj_watku: tajemnica
 stan: otwarty
 postacie: [dante, faust, ryoshu, heathcliff, gregor]
 sceny: [selerze-otworz-sie, jedne-drzwi, grzmoty-za-sciana, piate-drzwi-po-lewej, punkt-startu]
-epizody: [nocny-postoj]
 rozdzialy: [minis-i]
 pojecia: [tylne-drzwi, cofanie-zegara]
 frakcje: [lcb]
@@ -17,6 +16,10 @@ utworzono: 2026-12-12
 
 {{opracowanie
 [[jedne-drzwi|Dante pyta]], dokąd prowadzi Korytarz. Tydzień później [[grzmoty-za-sciana|Heathcliff]] wskazuje to samo miejsce i biegnie za linię zakazu. Jego krzyk prowadziłby Dantego w inną stronę, niż wybrała Faust.
+}}
+
+{{opracowanie
+Przed alarmem Dante uchyla po cichu drzwi tuż przed linią zakazu, sprawdzając, czy nic się nie zmieniło; nowych drzwi jeszcze nie przybyło. Po alarmie Faust ostrzega, że za nowymi drzwiami mogą się otworzyć miejsca, z których nie ma powrotu ([[o-pokojach-za-tylnymi-drzwiami|O pokojach za Tylnymi Drzwiami]]).
 }}
 
 ## Pościg

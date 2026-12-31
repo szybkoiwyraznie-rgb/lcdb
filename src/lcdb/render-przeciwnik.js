@@ -24,8 +24,8 @@ export function ciosyPrzeciwnika(strona) {
 }
 
 function etykietaEtapu(st) {
-  const ep = st.epizod ? dajDane().strony[st.epizod] : null;
-  const nazwa = ep ? `<a href="${hrefDlaSlug(ep.slug, 'epizod')}"><strong>${escapeHtml(ep.tytul)}</strong></a>` : '';
+  const rozdzial = st.rozdzial ? dajDane().strony[st.rozdzial] : null;
+  const nazwa = rozdzial ? `<a href="${hrefDlaSlug(rozdzial.slug, 'rozdzial')}"><strong>${escapeHtml(rozdzial.tytul)}</strong></a>` : '';
   return `<span class="scena-nr">${escapeHtml(st.etap)}</span>
           <div>
             ${nazwa || `<strong>Etap ${escapeHtml(st.etap)}</strong>`}
@@ -77,8 +77,8 @@ function metrykaPrzeciwnika(strona) {
   const pola = [];
   const starcia = strona.starcia ?? [];
   const pierwsze = starcia[0];
-  const ep = pierwsze?.epizod ? dajDane().strony[pierwsze.epizod] : null;
-  if (ep) pola.push(['Pierwsze starcie', `<a href="${hrefDlaSlug(ep.slug, 'epizod')}">${escapeHtml(ep.tytul)}</a> (etap ${escapeHtml(pierwsze.etap)})`]);
+  const rozdzial = pierwsze?.rozdzial ? dajDane().strony[pierwsze.rozdzial] : null;
+  if (rozdzial) pola.push(['Pierwsze starcie', `<a href="${hrefDlaSlug(rozdzial.slug, 'rozdzial')}">${escapeHtml(rozdzial.tytul)}</a> (etap ${escapeHtml(pierwsze.etap)})`]);
   if (starcia.length > 0) pola.push(['Walczy w', `${starcia.length} ${odmiana(starcia.length, ['etapie', 'etapach', 'etapach'])}`]);
   const ciosy = ciosyPrzeciwnika(strona);
   if (ciosy.length > 0) pola.push(['Ciosy', ciosy.map(escapeHtml).join(', ')]);

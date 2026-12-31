@@ -2,7 +2,7 @@
 typ: scena
 slug: wiez
 tytul: Więź
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-51"
 kolejnosc: 169
 streszczenie: "W przebudowującej się przestrzeni ożywieni członkowie Sojuszu atakują Grzeszników. Sinclair nazywa wspólną Głębię Jaźni więzią z Dantem i pyta, co stanie się, gdy dotrze do niej Dongrang."

@@ -26,7 +26,7 @@ Wesoły mariachi to człowiek sali na [[kasyno-poziom-2|drugim poziomie kasyna]]
 }}
 
 {{opracowanie
-Nazwy ciosów trzymają nurt sali: taniec jako wyzwanie („Zatańczmy~”), „Taniec pokoju” i okrzyk „¡Olé!” na unik. Zestawienie notuje mariachi „też jako wsparcie” ([[uk|U.K.]]).
+Nazwy ciosów trzymają nurt sali: taniec jako wyzwanie („Zatańczmy~”), „Taniec pokoju” i okrzyk „¡Olé!” na unik. Zestawienie notuje mariachi „też jako wsparcie” ([[canto-ii-niekochajaca|U.K.]]).
 }}
 
 {{opracowanie
@@ -38,8 +38,8 @@ Etap 2-12 dopowiada kult sali z jego ust: „Taniec to okno duszy” i „Bez cz
 ### Canto II
 
 {{opracowanie
-- [[uk|U.K.]] — na [[kasyno-poziom-2|drugim poziomie kasyna]]: dwóch w pierwszej fali obok [[wyprezony-ochroniarz-kasyna|Wyprężonych ochroniarzy kasyna]], a w drugiej dwóch obok Wyprężonego i [[pewny-siebie-ochroniarz-kasyna|Pewnego siebie ochroniarza kasyna]].
-- [[uk-2|U.K. 2]] — czterej w pierwszej fali, po których w drugiej stają [[zwawy-mariachi|Żwawi mariachi]].
+- [[canto-ii-niekochajaca|U.K.]] — na [[kasyno-poziom-2|drugim poziomie kasyna]]: dwóch w pierwszej fali obok [[wyprezony-ochroniarz-kasyna|Wyprężonych ochroniarzy kasyna]], a w drugiej dwóch obok Wyprężonego i [[pewny-siebie-ochroniarz-kasyna|Pewnego siebie ochroniarza kasyna]].
+- [[canto-ii-niekochajaca|U.K. 2]] — czterej w pierwszej fali, po których w drugiej stają [[zwawy-mariachi|Żwawi mariachi]].
 - [[sublimacja|Sublimacja]] — druga fala: dwóch obok trzech [[zwawy-mariachi|Żwawych mariachi]].
 - [[nie-wnosze-sprzeciwu|Nie wnoszę sprzeciwu]] — na [[kasyno-najwyzsze-pietro|najwyższym piętrze kasyna]]: dwaj w pierwszej fali obok [[zwawy-mariachi|Żwawych]], a pięcioro kolejnych jako wsparcie u boku [[aida|Aidy]].
 }}

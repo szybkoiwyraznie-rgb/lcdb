@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapie [[etap-filia-d-02|Filia D-02]], obok Wspominanego zrozpaczonego i Wspominanego zbłąkanego weterana. Ma te same ciosy co Obdarty i Ostry weterani: zamach i rozpłatanie — najstarsze cięcie w całym Canto I.
+Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapie [[canto-i-nieprzynalezny|Filia D-02]], obok Wspominanego zrozpaczonego i Wspominanego zbłąkanego weterana. Ma te same ciosy co Obdarty i Ostry weterani: zamach i rozpłatanie — najstarsze cięcie w całym Canto I.
 
 „Skorodowany” znaczy zardzewiały: czas i pamięć zjadły tego weterana, zostawiając po nim rdzę. „Wspominany” nie opisuje jego przynależności do samotnego widma — na piętrze wraca jako część dawnego oddziału G Corp., razem z dwoma innymi weteranami. Rdza i pamięć są obrazem tej postaci; opowieść nie mówi, co dokładnie wywołało jej rozkład.
 }}
@@ -32,9 +32,9 @@ Wspominany skorodowany weteran to trzeci z weteranów piętra wspomnień w etapi
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze wspomnień, razem z Wspominanym zrozpaczonym i Wspominanym zbłąkanym weteranem.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze wspomnień, razem z Wspominanym zrozpaczonym i Wspominanym zbłąkanym weteranem.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ## Nazwa

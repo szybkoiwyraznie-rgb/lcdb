@@ -7,7 +7,6 @@ stan: otwarty
 postacie: [vergilius, dante, pantera, lew, wilk, faust, charon, hopkins, aya, siegfried, saude, effie, don-quixote, rodion]
 sceny: [czas-ktory-da-sie-cofnac, dwunastu-grzesznikow, zakres-obowiazkow, kierownik-i-przewodnik, zasada-pierwsza, wycieczka-krajoznawcza, slowko-na-stronie, nucenie, kontrola, proba-sil, autograf, rachunek-za-awanture, umowa-z-tamtego-dnia, szaszlyki-na-pokladzie, czwarte-hamowanie, gniazdo-rozpusty, przybycie-demiana, pierwszy-znalazca]
 rozdzialy: [prolog-selva-oscura, canto-i-nieprzynalezny, canto-iii-unikajacy, minis-i, canto-ii-niekochajaca, canto-iv-niezmienny]
-epizody: [pantera-lew-i-wilk, prezentacja, mozliwosci, brum-brum, etap-przewodnicy, etap-fikserzy-8-stopnia, gniazdo-k-corp, nocny-postoj, kasyno, klient-i-galaz]
 frakcje: [zwierzeta-mistrzyni, limbus-company]
 pojecia: [kontrakt-z-dantem, fikserzy]
 tagi: [czas]

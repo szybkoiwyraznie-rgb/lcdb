@@ -2,7 +2,7 @@
 typ: scena
 slug: wiek-bez-techniki
 tytul: Wiek bez techniki
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-43"
 kolejnosc: 163
 streszczenie: "Samjo rozpoznaje Marile’a. Faust pyta o życie bez techniki, a Heathcliff przyznaje, że sam czasami chciałby wszystko rozbić."

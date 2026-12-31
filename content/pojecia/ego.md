@@ -78,6 +78,10 @@ E.G.O? Znów nieznane słowo, aż przekrzywiłem głowę, ale…
 [[lobotomy-e-g-o-chlupot-ishmael|Historia Ishmael]] opisuje wydobywanie z Anomalii ich najgłębszej istoty. W ten sposób [[lobotomy-corporation|Lobotomy Corporation]] uzyskiwała broń i pancerze. Ludzie spoza firmy wciąż używają tego wyposażenia. Nie wynika z tego, że każde E.G.O Grzeszników powstało w laboratorium Lobotomy.
 }}
 
+{{opracowanie
+Silnik Mephistophelesa wydobywa nie tylko Tożsamości, ale także E.G.O. Zakres tego wydobycia w Nocy Walpurgii rozszerza się z trzech do dziesięciu lat ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]]).
+}}
+
 ## W notatkach Dantego
 
 {{dostawa
@@ -155,7 +159,7 @@ Archiwalne nagłówki wyposażenia przypisują Rodion [[lodowa-golen|Lodową Gol
 }}
 
 {{opracowanie
-Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.O [[ryoshu|Ryōshū]] ma Przebudzenie. Jest też Przeciążenie E.G.O, które bywa Stabilne albo Niestabilne. Obraz Korozji staje się wyraźniejszy: Grzesznik w stanie Korozji E.G.O atakuje „na oślep zarówno sojuszników, jak i wrogów”. Na krótko traci więc rozeznanie, kto jest swój, a kto obcy. E.G.O, które należy do Grzesznika, może więc wymknąć mu się spod kontroli ([[etap-przewodnicy|Przewodnicy]]).
+Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.O [[ryoshu|Ryōshū]] ma Przebudzenie. Jest też Przeciążenie E.G.O, które bywa Stabilne albo Niestabilne. Obraz Korozji staje się wyraźniejszy: Grzesznik w stanie Korozji E.G.O atakuje „na oślep zarówno sojuszników, jak i wrogów”. Na krótko traci więc rozeznanie, kto jest swój, a kto obcy. E.G.O, które należy do Grzesznika, może więc wymknąć mu się spod kontroli ([[canto-i-nieprzynalezny|Przewodnicy]]).
 }}
 
 {{model pewnosc=30 pytanie="Czy E.G.O zdobywane w filiach staje się potem E.G.O Grzeszników?"
@@ -172,7 +176,7 @@ Objaśnienia towarzyszące starciu przed filią L Corp. dodają nowe nazwy. E.G.
 }}
 
 {{opracowanie
-Objaśnienia łączą pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[uk-2|U.K. 2]]).
+Objaśnienia łączą pierwsze pytanie Ishmael o zdobycze z fili z tym, co Grzesznicy noszą już w walce: technologia [[lobotomy-corporation|Lobotomy Corporation]] pozyskiwała ponoć z [[anomalie|Anomalii]] „broni i pancerzy”, „materializując ich wnętrze”, lecz „dziś jest utracona i nie zdołaliśmy ustalić, jak dokładnie działała”. „Właściwe działy” przewidują jednak dalej: Grzesznicy „będą mogli sami przejawiać E.G.O. zależnie od obranej drogi”, a możliwe ma być też „używanie E.G.O Anomalii za pośrednictwem więzi emocjonalnej” ([[filie-l-corp|Filie L Corp.]]; [[canto-ii-niekochajaca|U.K. 2]]).
 }}
 
 {{opracowanie

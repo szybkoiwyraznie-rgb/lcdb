@@ -2,7 +2,7 @@
 typ: scena
 slug: pogrzeb-w-ustach
 tytul: Pogrzeb w ustach
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "5a"
 kolejnosc: 105
 streszczenie: "Dante słyszy w głowie ocenę obu dań. Faust podejrzewa, że ma to związek ze Złotymi Gałęziami."

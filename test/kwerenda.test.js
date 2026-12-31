@@ -81,17 +81,17 @@ test('kwerenda obchodzi sieć BFS-em do zadanej głębokości i zapisuje ścież
   assert.ok(!wg.has('d'));
 });
 
-test('wyzwiska (rozdział, epizod, wątek) wymagają sprawdzenia same, ale nie rozszerzają zasięgu', () => {
+test('wyzwiska (rozdział, wątek) wymagają sprawdzenia same, ale nie rozszerzają zasięgu', () => {
   const strony = [
-    karta('ep', 'epizod', '', { sceny: ['s1', 's2'] }),
+    karta('ro', 'rozdzial', '', { sceny: ['s1', 's2'] }),
     karta('s1', 'scena'),
     karta('s2', 'scena'),
     karta('w', 'watek', '', { sceny: ['s1'] }),
   ];
-  for (const t of WYZWISKA_POWIAZAN) assert.ok(['rozdzial', 'epizod', 'watek', 'dziennik'].includes(t));
-  const wynik = kwerendaPowiazan(strony, ['ep', 'w'], {});
+  for (const t of WYZWISKA_POWIAZAN) assert.ok(['rozdzial', 'watek', 'dziennik'].includes(t));
+  const wynik = kwerendaPowiazan(strony, ['ro', 'w'], {});
   const wg = new Map(wynik.map((x) => [x.slug, x]));
-  assert.ok(wg.has('ep') && wg.has('w'));
+  assert.ok(wg.has('ro') && wg.has('w'));
   // sąsiedzi wyzwisk nie wchodzą na listę — kwerenda przez nie nie przechodzi
   assert.ok(!wg.has('s1'));
   assert.ok(!wg.has('s2'));

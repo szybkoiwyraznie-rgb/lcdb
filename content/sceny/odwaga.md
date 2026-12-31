@@ -2,7 +2,7 @@
 typ: scena
 slug: odwaga
 tytul: Odwaga
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-16"
 kolejnosc: 83
 streszczenie: "Sinclair przeprasza z góry, że będzie ginął raz po raz, i pyta Dantego, czy to wytrzyma. Dante odpowiada pytaniem „Boisz się, Sinclair?” — i słyszy, że dawno temu zapytał go o to samo przyjaciel."

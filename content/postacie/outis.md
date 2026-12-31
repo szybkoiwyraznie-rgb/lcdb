@@ -202,7 +202,7 @@ Zużywa ostatnią szansę. Na talerzu układa wskazówki godzinową i minutową 
 Beszta gospodarza za nazwę baru. Po usłyszeniu, że Eunbong to imię jego matki, natychmiast znajduje zaletę szyldu. Całe zajście nazywa potem operacją wojskową. W połowie słowa powstrzymuje się przed nazwaniem Sinclaira żółtodziobem i chwali go ([[kupony-na-pizze|Kupony na pizzę]]).
 }}
 
-### Minis I
+### Minis I–III
 
 {{opracowanie
 Jak zwykle chce zwolnić Kierownika z nocnej warty. Rodion nazywa ją adiutantką i z pomocą Ishmael zabiera za Tylne Drzwi, zanim Outis zdąży się pożegnać ([[selerze-otworz-sie|Selerze, otwórz się]]).
@@ -278,6 +278,12 @@ Outis nakazuje wszystkim rozchmurzyć twarze, bo rozrywkę wyznaczył sam Kierow
 
 {{opracowanie
 Zlecenie imienne od [[r-corp|R Corp.]] trafia do jej biura, bo ktoś z jej przyjaciół rzucił temat, a Outis połknęła haczyk ([[fikser-biura-trzonowiec-outis|Fikser Biura Trzonowiec]]).
+}}
+
+### Minis IV–V
+
+{{opracowanie
+Outis pyta Dantego, czy nie niepokoi go słowo Faust „na razie”, i proponuje zbadanie sprawy. Dante postanawia zapamiętać ten moment i wykonać wydobycie, tak jak radziła Faust ([[minis-iv-v|Minis IV–V]]).
 }}
 
 ## Relacje

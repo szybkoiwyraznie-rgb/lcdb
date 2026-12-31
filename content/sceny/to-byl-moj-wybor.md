@@ -2,7 +2,7 @@
 typ: scena
 slug: to-byl-moj-wybor
 tytul: To był mój wybór
-epizod: poklad-autobusu
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-3"
 kolejnosc: 11
 streszczenie: "Grzesznicy układają na wpół przytomnych napastników przed Mephistophelesem, a autobus otwiera paszczę i przeżuwa ludzi. Ryōshū patrzy na to z zadowoleniem. Dante pyta, czy kogoś zatrudniono pod przymusem, a Sinclair odpowiada, że to był jego wybór, choć brzmi, jakby przekonywał samego siebie. Don Quixote dostrzega następną bandę."

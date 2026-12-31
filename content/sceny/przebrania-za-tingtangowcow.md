@@ -2,7 +2,7 @@
 typ: scena
 slug: przebrania-za-tingtangowcow
 tytul: Przebrania za tingtangowców
-epizod: jestesmy-z-limbu
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-5"
 kolejnosc: 44
 streszczenie: "W Zaułkach Dystryktu 10 na drużynę ciągle wychodzą kolejni tingtangowcy: Effie zatyka usta Don Quixote, zanim ta zdradzi nazwę firmy, a po walce Heathcliff wydusza z pobitego zbira, że szef gangu jest przy wieży z aut. Saude uruchamia plan B — przebranie wszystkich za tingtangowców i podebranie gangowi Mocy Życzeń."
@@ -94,7 +94,7 @@ W Zaułkach Dystryktu 10 „Gang Tingtang trzęsie całą tą okolicą” i z bo
 }}
 
 {{opracowanie
-Podchwyciwszy ten pomysł, Heathcliff potrząsa nieprzytomnym [[tingtangowiec-zgrywajacy-twardziela|tingtangowcem]] i wyciąga z niego miejsce pobytu przywódcy: „Nasz szef… jest przy wieży z aut…”, co Effie kojarzy z pobliskim złomowiskiem. Gdy [[ishmael|Ishmael]] i [[outis|Outis]] kpią z porywczości Heathcliffa („Odpadek, któremu daleko do podstępów i kalkulacji. Za to blisko do niedorzeczności.”), [[saude|Saude]] z wysiloną łagodnością zamienia jego szarżę w plan B: „przebierzemy się wszyscy za tingtangowców”, żeby wejść grupą bez zwracania uwagi na najwyższe piętro i przy okazji podebrać gangowi trochę [[moc-zyczen|Mocy Życzeń]] ([[wieza-z-aut|Wieża z aut]]; [[lcc|LCC]]).
+Podchwyciwszy ten pomysł, Heathcliff potrząsa nieprzytomnym [[tingtangowiec-zgrywajacy-twardziela|tingtangowcem]] i wyciąga z niego miejsce pobytu przywódcy: „Nasz szef… jest przy wieży z aut…”, co Effie kojarzy z pobliskim złomowiskiem. Gdy [[ishmael|Ishmael]] i [[outis|Outis]] kpią z porywczości Heathcliffa („Odpadek, któremu daleko do podstępów i kalkulacji. Za to blisko do niedorzeczności.”), [[saude|Saude]] z wysiloną łagodnością zamienia jego szarżę w plan B: „przebierzemy się wszyscy za tingtangowców”, żeby wejść grupą bez zwracania uwagi na najwyższe piętro i przy okazji podebrać gangowi trochę [[moc-zyczen|Mocy Życzeń]] ([[canto-ii-niekochajaca|Wieża z aut]]; [[lcc|LCC]]).
 }}
 
 {{opracowanie

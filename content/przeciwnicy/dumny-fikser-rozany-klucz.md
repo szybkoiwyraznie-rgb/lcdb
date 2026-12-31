@@ -30,7 +30,7 @@ W [[filie-l-corp|filii L Corp.]] po [[zdrajca|sporze o wyciek]] przeciw Grzeszni
 }}
 
 {{opracowanie
-W [[klient-i-galaz|kolejnych starciach]] Dumni dwukrotnie nadchodzą parami. Przy robocie złożonym jest jeden. Później jednemu przychodzi z pomocą inny Dumny.
+W [[canto-iv-niezmienny|kolejnych starciach]] Dumni dwukrotnie nadchodzą parami. Przy robocie złożonym jest jeden. Później jednemu przychodzi z pomocą inny Dumny.
 }}
 
 ## Nazwa

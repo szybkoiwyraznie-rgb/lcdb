@@ -2,7 +2,7 @@
 typ: scena
 slug: filia-k-02
 tytul: Filia K-02
-epizod: gniazdo-k-corp
+rozdzial: canto-iii-unikajacy
 numer_sceny: "3-22"
 kolejnosc: 87
 streszczenie: "Rodion przerywa przesłuchanie w filii pod domem Sinclaira. Ranna Saude pyta, czy Effie żyje. Hong Lu potwierdza, a żaden z Grzeszników go nie poprawia. Outis ostrzega przed nadciągającymi Peccatula."
@@ -129,7 +129,7 @@ Jakby zbiegało się do nas poczucie winy za to kłamstwo.
 ### Przed walką
 
 {{opracowanie
-Filia w [[dystrykt-11|Dystrykcie 11]] nie wygląda jak ta z [[etap-filia-d-02|Dystryktu 4]] — narrator mówi to od razu: „nie zachowała się w całości”. Zamiast resztek po Lobotomy jest baza: „wszędzie walały się narzędzia tortur, a także strzępy ciała i części maszyn, jak te, które widzieliśmy w miasteczku”. To zdanie łączy dwie rzeczy, które dotąd stały osobno — [[calw|Calw]] i filię — i mówi, że Inkwizycja robi w podziemiach to samo, co na rynku ([[filie-l-corp|Filie L Corp.]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
+Filia w [[dystrykt-11|Dystrykcie 11]] nie wygląda jak ta z [[canto-i-nieprzynalezny|Dystryktu 4]] — narrator mówi to od razu: „nie zachowała się w całości”. Zamiast resztek po Lobotomy jest baza: „wszędzie walały się narzędzia tortur, a także strzępy ciała i części maszyn, jak te, które widzieliśmy w miasteczku”. To zdanie łączy dwie rzeczy, które dotąd stały osobno — [[calw|Calw]] i filię — i mówi, że Inkwizycja robi w podziemiach to samo, co na rynku ([[filie-l-corp|Filie L Corp.]]; [[inkwizycja-n-corp|Inkwizycja N Corp.]]).
 }}
 
 {{opracowanie

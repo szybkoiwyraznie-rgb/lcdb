@@ -2,7 +2,7 @@
 typ: scena
 slug: zleceniodawca
 tytul: Zleceniodawca
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-7"
 kolejnosc: 134
 streszczenie: "W holu laboratorium Samjo przyznaje, że poprzednie zlecenie było sprawdzianem. Dongrang potwierdza, że wybrał właśnie Limbus Company, ale urywa w pół zdania, gdy ma powiedzieć dlaczego."

@@ -2,7 +2,7 @@
 typ: scena
 slug: wymazanie-pamieci
 tytul: Wymazanie pamięci
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 182
 streszczenie: "Po śmierci Dongranga Alfonso przedstawia go jako samowolnego pracownika, ujawnia Płaczące Coś jako Osobliwość K Corp. i przeprowadza wymazanie pamięci; tylko Dante pamięta mimo wymazania i milczy"

@@ -29,6 +29,18 @@ utworzono: 2026-11-28
 Tak [[faust|Faust]] nazywa „możliwości”, które Grzesznicy wydobywają z [[lustro|lustrzanych światów]]. Wydobywa się „jedną z wszystkich naszych możliwości” — Faust mówi o możliwościach „naszych”, a więc samych Grzeszników. Zapożycza się ją razem z jej wspomnieniami, przez co własna „pamięć mogła zostać nieco nadpisana”. Według Faust „szybko się do tego przywyka”, a całość nie jest „pomyślana tak”, by Grzesznik stracił „panowanie nad sobą”. Faust ujmuje to obrazem: nie są „statkiem Tezeusza”, któremu wymienia się deski, aż przestanie być sobą ([[statek-tezeusza|Statek Tezeusza]]; [[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]).
 }}
 
+{{opracowanie
+Faust wyjaśnia, że wydobycie Tożsamości i E.G.O. zwykle ma swoją cenę, ale bywają karty, które „wyskakują znienacka”. Sądząc po kartach zdobytych bez płacenia ceny w postaci Szaleństwa, funkcja wydobycia silnika cechuje się nieprzewidywalnością wynikającą z niepewności ([[pierwsza-noc-walpurgii|Pierwsza Noc Walpurgii]] i [[pierwsza-noc-walpurgii|scena 5a]]). Paliwem silnika jest [[enkefalina|Enkefalina]], lecz w funkcjach wydobycia panuje, jak mówi Faust, „swego rodzaju możliwość”.
+}}
+
+{{opracowanie
+Zakres wydobycia rośnie, gdy odnajduje się te odgałęzienia lustrzanych światów, których obserwacja stała się pewna, i zależy od tego, czego doświadczają Kierownik i Grzesznicy. Outis zauważa, że w miarę podróży wyławia się coraz to nowe rzeczy, a Faust uznaje tę odpowiedź za niezupełnie chybioną.
+}}
+
+{{opracowanie
+Gregor opisuje karty jako małe, podłużne, prostokątne przedmioty z rysunkiem postaci w lustrzanym świecie. Yi Sang tłumaczy, że nazwa wzięła się stąd, że przedmiot z Tożsamością wygląda jak karta. Heathcliff dowiaduje się, że Grzesznicy wkładają je w wyżłobienia terminala Kierownika, a ma to odzwierciedlenie w walce.
+}}
+
 ## Kto je nakłada
 
 {{dostawa

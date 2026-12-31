@@ -2,7 +2,7 @@
 typ: scena
 slug: cudze-wspomnienia
 tytul: Cudze wspomnienia
-epizod: etap-szkodniki
+rozdzial: canto-i-nieprzynalezny
 numer_sceny: "1-8"
 kolejnosc: 17
 streszczenie: "Drogę autobusu zastępują żołnierze z owadzimi głowami. Na ich widok Gregor tężeje, a Faust mówi, że w dawnym G Corp. większość pracowników przechodziła taką samą augmentację jak on. Vergilius każe Gregorowi prowadzić, bo nie chce rozpowiadać cudzych wspomnień. Jeden z weteranów poznaje Gregora, a Vergilius sugeruje, że każdy, kto szuka Złotej Gałęzi, ma inne życzenie."

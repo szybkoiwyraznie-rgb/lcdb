@@ -2,7 +2,7 @@
 typ: scena
 slug: niezreczne-chwile
 tytul: "Niezręczne chwile"
-epizod: lacha-zlomu
+rozdzial: intervallo-ii-m-o-r-z-e
 numer_sceny: "10"
 kolejnosc: 192
 streszczenie: "Podczas zbierania złomu napięcie między Grzesznikami nie maleje; Heathcliff godzi się z Vergiliusem, a Dante znajduje Ishmael krążącą nocą po zaułkach"

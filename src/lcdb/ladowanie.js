@@ -82,7 +82,7 @@ export async function zapewnijCoNowego() {
 
 export async function zapewnijDaneWidoku( Dopasowanie ) {
   const { nazwa, parametry } = Dopasowanie;
-  if (['scena', 'epizod', 'rozdzial', 'encja', 'podroz'].includes(nazwa) && parametry?.slug) {
+  if (['scena', 'rozdzial', 'encja', 'podroz'].includes(nazwa) && parametry?.slug) {
     await zapewnijCialo(parametry.slug);
     return;
   }

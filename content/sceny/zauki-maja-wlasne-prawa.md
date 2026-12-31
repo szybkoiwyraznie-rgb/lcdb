@@ -2,7 +2,7 @@
 typ: scena
 slug: zauki-maja-wlasne-prawa
 tytul: Zaułki mają własne prawa
-epizod: doskonal-plan
+rozdzial: canto-ii-niekochajaca
 numer_sceny: "2-3b"
 kolejnosc: 42
 streszczenie: "Tingtangowiec ściąga z właściciela opłatę za miejsce, a Saude zabrania Grzesznikom wtrącać się w prawa Zaułków. Faust wyjaśnia Moc Życzeń J Corp., Don Quixote powala jednak zbira lancą i właściciel wspomina o Jurodiwych. Drugi zbir wchodzi do lombardu, pierwszy wskazuje „czerwony zegarowy łeb” Dantego, a na widok wyciąganej broni Dante każe wszystkim wybiec na zewnątrz."
@@ -179,5 +179,5 @@ Gdy drużyna zbiera się do wyjścia, do sklepu wpada drugi zbir — [[tingtango
 }}
 
 {{opracowanie
-[[ryoshu|Ryōshū]] proponuje najkrótsze wyjście: „Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.”, Effie kpi z wybicia całego gangu z korzeniami i pyta, „czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”, a Don Quixote podchwytuje: „Złe plemię trzeba wyplenić za jednym zamachem, by sprawiedliwość mogła stanąć prosto!”. Na widok wyciąganej zza pazuchy broni [[dante|Dante]] zarządza odwrót: „Na razie wszyscy na zewnątrz!” ([[gang-tingtang|Gang Tingtang]]; [[wszy|Wszy]]).
+[[ryoshu|Ryōshū]] proponuje najkrótsze wyjście: „Po co uciekać. Nie chce mi się, wybijmy ich wszystkich.”, Effie kpi z wybicia całego gangu z korzeniami i pyta, „czy u was naprawdę nie ma ani jednego pracownika z poukładanym w głowie?”, a Don Quixote podchwytuje: „Złe plemię trzeba wyplenić za jednym zamachem, by sprawiedliwość mogła stanąć prosto!”. Na widok wyciąganej zza pazuchy broni [[dante|Dante]] zarządza odwrót: „Na razie wszyscy na zewnątrz!” ([[gang-tingtang|Gang Tingtang]]; [[canto-ii-niekochajaca|Wszy]]).
 }}

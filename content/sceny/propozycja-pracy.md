@@ -2,7 +2,7 @@
 typ: scena
 slug: propozycja-pracy
 tytul: Propozycja pracy
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-45"
 kolejnosc: 164
 streszczenie: "Ryōshū zdradza, czyje imię widziała na pustym biurku. Grzesznicy po kolei kończą zdanie o tym, co obiecano im przy zatrudnieniu."

@@ -2,7 +2,7 @@
 typ: scena
 slug: wszyscy-wysiadac
 tytul: Wszyscy wysiadać
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-1c"
 kolejnosc: 125
 streszczenie: "O szybę autobusu uderza ciało mężczyzny. Charon pytała, czy zawrócić. Vergilius każe Grzesznikom wysiąść."

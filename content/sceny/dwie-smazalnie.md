@@ -2,7 +2,7 @@
 typ: scena
 slug: dwie-smazalnie
 tytul: Dwie smażalnie
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "1b"
 kolejnosc: 99
 streszczenie: "Samjo pokazuje wizytówkę. Właściciel Bodhisattwa Chicken oskarża konkurenta z przeciwka."

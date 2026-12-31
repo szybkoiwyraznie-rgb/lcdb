@@ -3,14 +3,11 @@ typ: rozdzial
 slug: canto-iii-unikajacy
 tytul: Unikający
 oznaczenie: Canto III
-rodzaj_rozdzialu: canto
 czas_akcji: "984-02"
 numer: 4
-status: rozegrane
 nastepny: intervallo-i-hell-s-chicken
-epizody: [gniazdo-k-corp]
 frakcje: [limbus-company, k-corp, lcc, n-corp]
-postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang, demian-uczen]
+postacie: [dante, vergilius, charon, faust, gregor, ishmael, rodion, heathcliff, hong-lu, outis, sinclair, don-quixote, ryoshu, meursault, yi-sang, demian-uczen, kromer]
 watki: [utracona-pamiec-dantego, polujacy-na-zlote-galezie, skarb-u-kresu-piekla, strefa-za-szklana-sciana, kim-jest-vergilius, umowa-grzesznikow, wojna-gniazd, inkwizycja-n-corp]
 tagi: [galaz, k-corp, canto-iii]
 interpretacje:
@@ -64,6 +61,9 @@ interpretacje:
     zmiana: "Przed alarmem urzędnik ponawia pytanie. K185 nie zostaje przytoczone w całości."
     poprzednio: |
       Trzeci etap prowadzi oddział do samej hali odpraw [[punkt-kontrolny-k-corp|punktu kontrolnego K Corp.]]: formuła wyuczona na pamięć działa, broń przechodzi, a za szklaną ścianą czeka tłum ludzi z [[zaulki|Zaułków]], o którym [[rodion|Rodion]] mówi bez złudzeń. Wystarczy jedno zdanie [[don-quixote|Don Quixote]] — „Przybyłam, by słabym wolność przynieść!” — żeby urzędnik ogłosił „Code Purple” i „Naruszenie Tabu K185”, a halę zamknęły stalowe drzwi. Tym razem to nie potyczka przy autobusie, ale porządek Gniazda pokazany w działaniu ([[code-purple|Code Purple]]).
+etapy_bez_fabuly: [3-5, 3-12, 3-14, 3-19, 3-21]
+miejsca: [mephistopheles, punkt-kontrolny-k-corp, calw]
+pojecia: [osobliwosc, tabu-miasta, fikserzy, zlote-galezie, tozsamosci, herezja, ego]
 utworzono: 2026-12-06
 ---
 
@@ -78,43 +78,47 @@ utworzono: 2026-12-06
 }}
 
 {{opracowanie
-W drodze do [[k-corp|K Corp.]] [[charon|Charon]] nuci melodię, która wydaje się Dantemu znajoma. Mówi, że śpiewa z dobrego humoru. [[nucenie|Vergilius]] pamięta tę piosenkę inaczej. Zdawało mu się, że Charon nuciła ją wtedy, kiedy było jej smutno.
+Canto III zaczyna się w drodze do Gniazda K Corp. Na odprawie [[don-quixote|Don Quixote]] żąda uwolnienia ludzi za szybą, co wywołuje Code Purple. Ochrona rozbija Grzeszników, a Vergilius wyłącza się i zostaje widzem. Walka ciągnie się bez końca, bo rany zrastają się po pociskach leczących, dopóki [[siegfried|Siegfried]], „wielka gwiazda K Corp.”, nie rozbraja ich w niecałą minutę.
+
+Po reedukacji Vergilius rozlicza Don Quixote z jej szaleństw i żąda przeprosin oraz planu. Autobus jedzie do Calw, gdzie zamiast przejścia do filii Lobotomy wyprawa zastaje trzecią stronę. Inkwizytorzy Nagel und Hammer żądają głowy Dantego jako dowodu czystości, a w miasteczku na drzewach wiszą organy.
+
+W Calw Inkwizycja pali protezy i nazywa to oczyszczeniem. [[effie|Effie]] i [[saude|Saude]] odzywają się przez krótkofalówkę z grupy zwiadowczej LCCB, a nikt nie jest pewien, czy to jeszcze ludzie. Wyprawa dociera do płonącej posiadłości [[sinclair|Sinclairów]], gdzie Kromer wychodzi z pożaru i zapowiada, że musi zginąć.
+
+W lochach wyprawa trafia do Korozji E.G.O, gdzie ludzie przestali być ludźmi. Na trzecim piętrze Głębia Jaźni [[sinclair|Sinclaira]] otwiera się jako bezkresne wzgórza trupów, a wspomnienia pokazują protezy rodziny i układ z Kromer. Po Wigilii Sinclair wraca do zrujnowanego domu; Kromer darowuje mu życie. [[demian|Demian]] powierza Kierownikowi opiekę nad Sinclairem, a gdy wzgórza się topią, odsłaniają Złotą Gałąź.
+}}
+
+## Pieśń końcowa
+
+{{dostawa
+:::zapis
+Stare dni ganiających za cieniami  
+Pozostają tylko próżne wspomnienia  
+Jakby ogień przemknął po mnie  
+W dłoniach został mi tylko pył popiołu  
+Biegłem bez wytchnienia  
+Te minione czasy, które cisnęły mi gardło  
+Czy i tęsknić będę za nimi?  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby naprawdę dało się uśmiechać  
+Z tym, co mi teraz czasu zostało  
+Muszę ruszać krokiem naprzód  
+Płonąc, aż we mnie nic nie zostanie  
+Muszę wyglądać niczym świeca  
+Bez chwili na oddech  
+Rzucono mnie w burzliwe dni  
+Mam nadzieję, że pójdę własną drogą  
+Bardzo, bardzo odległe od tej chwili  
+Kiedy spojrzę wstecz na te wspomnienia  
+Oby mi się udało się uśmiechać  
+Pozwólcie mi, pozwólcie mi polecieć daleko, tak daleko  
+By dosięgnąć gwiazd jak ptak na nocnym niebie  
+Ta noc, ta noc na pewno znów mnie odwiedzi, lecz…  
+Wszystko dobrze, bo mogę żyć dalej  
+Wszystko dobrze
+:::
 }}
 
 {{opracowanie
-Grzesznicy wracają z pierwszą [[zlote-galezie|Złotą Gałęzią]]. Na wzmiankę o K Corp. [[sinclair|Sinclair]] blednie. Dante zauważa, że za każdym razem ktoś z nich reaguje nerwowo, gdy słyszy, dokąd jadą. [[faust|Faust]] przyznaje, że wybór miejsc wiąże się z losami Grzeszników. Najpierw jednak zauważa, że Kierownik już mówi o nich „my”.
-
-W [[limbus-company|notatkach]] Dante potrafi już nazwać zadanie swojego działu. [[lcb|LCB]] zbiera Gałęzie. Po co to całej firmie, nikt mu nie powiedział.
-}}
-
-{{opracowanie
-[[gregor|Gregor]] chciałby usłyszeć, że jednak jadą do Zaułków Dystryktu 11. Vergilius potwierdza, że celem jest Gniazdo. Do [[kontrola|punktu kontrolnego]] mogą podejść bez wiz, bo firma ma zwolnienie. Tym razem przewodnik wysiada razem z nimi.
-}}
-
-{{opracowanie
-[[code-purple|W hali odpraw]] Grzesznicy mijają urzędnika jeden po drugim. [[don-quixote|Don Quixote]] widzi, jak za szybą rozdzielają rodzinę. Żąda uwolnienia ludzi i słyszy to samo pytanie, które usłyszeli jej towarzysze. Kiedy zapowiada, że sama się tym zajmie, rozlega się alarm. Stalowe drzwi zamykają się przed wszystkimi.
-}}
-
-{{opracowanie
-[[tabu|Po ogłoszeniu alarmu]] Don Quixote rozpada się na kawałki. Faust wyjaśnia, że naruszenie Tabu Skrzydła pozwala zabić sprawcę bez ostrzeżenia. Vergilius zapowiada, że nie weźmie udziału w walce.
-}}
-
-{{opracowanie
-[[pociski-hp|Pociski HP]] przywracają zdrowie ochroniarzom. Wystarczy jedna dawka, żeby zniweczyć wysiłek Grzeszników. Dopóki ochrona ma zaopatrzenie z Gniazda, Faust nie widzi sposobu na wygraną.
-}}
-
-{{opracowanie
-Do hali wpada [[inwazja-siegfrieda|Siegfried]]. Na prośbę Vergiliusa oszczędza Dantego. Z resztą rozprawia się w niespełna minutę. Po cofnięciu zegara Don Quixote prosi swojego idola o [[autograf|autograf]]. Za punktem kontrolnym [[znana-twarz-na-drodze|Effie i Saude]] mają dla drużyny wiadomość. Ludzie N Corp. przeszli kontrolę przed nimi.
-}}
-
-{{opracowanie
-W [[rachunek-za-awanture|autobusie]] Vergilius przypomina Don Quixote o [[umowa-z-tamtego-dnia|umowie]], którą z nim zawarła. Ostrzeżenie kieruje do wszystkich. „Firma to nie miejsce na samorealizację ani na głoszenie poglądów”.
-}}
-
-{{opracowanie
-Na dźwięk nazwy [[wjazd-do-calw|Calw]] Sinclair znów zaczyna drżeć. Gdzieś w miasteczku ma być przejście do filii L Corp. Zanim Grzesznicy dostaną raport zwiadu, w tylną szybę autobusu wbija się gwóźdź. Na [[droga-do-calw|drodze]] czekają Inkwizytorzy.
-}}
-
-{{opracowanie
-W [[calw|Calw]] Sinclair wraca do domu i do wspomnienia Wigilii. Kiedy [[uraz-kromer|Kromer]] próbuje odegrać tamtą noc na nowo, rozstrzygnięcie przynosi [[przybycie-demiana|przybycie Demiana]]. Grzesznicy wracają ze Złotą Gałęzią, lecz Dante nazywa wyprawę klęską. W [[szaszlyki-na-pokladzie|autobusie]] zamiast mowy Kierownika słychać śmiech i nucenie Charon.
+Po Calw wracają słowa znane z [[canto-i-nieprzynalezny|pierwszej]] i [[canto-ii-niekochajaca|drugiej wyprawy]]. W każdej z trzech pieśni najpierw pada „Oby naprawdę dało się uśmiechać”. Dopiero przy drugim życzeniu słychać drobną różnicę. Kiedy [[charon|Charon]] nuci w autobusie, nie słyszymy słów. Gregorowi jej melodia przypomina święta.
 }}

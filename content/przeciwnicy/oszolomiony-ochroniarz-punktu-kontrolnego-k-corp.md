@@ -28,7 +28,7 @@ Obrona zachowała dawną nazwę. Zamiast słów słychać teraz Kigik! i Kiik!.
 ### Intervallo I
 
 {{opracowanie
-Z początku jest sam wśród Skołowanych i Zagubionych. Dołączają do niego dwaj kolejni. ([[kurczaki-w-gniezdzie|Kurczaki w Gnieździe]]).
+Z początku jest sam wśród Skołowanych i Zagubionych. Dołączają do niego dwaj kolejni. ([[intervallo-i-hell-s-chicken|Kurczaki w Gnieździe]]).
 }}
 
 {{opracowanie

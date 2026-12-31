@@ -2,7 +2,7 @@
 typ: scena
 slug: docieranie
 tytul: Docieranie
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-54"
 kolejnosc: 181
 streszczenie: "Dongrang wypełnia skorupy ziarnem własnej techniki przyssanej do szkła Koła, a Yi Sang wciąż w białym kwadracie słyszy od Dongbaek i Sang Yi, że skrzydła odbite w Lustrze są jego możliwościami"

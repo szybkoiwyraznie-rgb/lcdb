@@ -1,6 +1,6 @@
 # 0044. Etap bez fabuły w epizodzie trwającym działa po przejściu etapu
 
-Status: przyjęta (2026-12-29)
+Status: zastąpiona przez 0045
 
 ## Kontekst
 

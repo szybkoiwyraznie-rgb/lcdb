@@ -2,7 +2,7 @@
 typ: scena
 slug: koniec-petli
 tytul: Koniec pętli
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-6a"
 kolejnosc: 131
 streszczenie: "Drony znikają. Po walce z Bykiem Faust ogłasza, że można wracać. Dante pamięta, ile razy trzeba było wskrzeszać towarzyszy."

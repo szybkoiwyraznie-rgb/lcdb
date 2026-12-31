@@ -41,8 +41,7 @@ function domyslnyRozdzial() {
   const postep = wczytajPostep({ root: ROOT });
   const strony = wczytajStrony({ root: ROOT });
   const scena = strony.find((s) => s.typ === 'scena' && s.slug === postep?.ostatnia_scena);
-  const epizod = strony.find((s) => s.typ === 'epizod' && s.slug === scena?.epizod);
-  return epizod?.rozdzial ?? 'rozdzial';
+  return scena?.rozdzial ?? 'rozdzial';
 }
 
 const data = opcja('--data') ?? new Date().toISOString().slice(0, 10);
@@ -89,15 +88,15 @@ for (const s of sekcje) {
 const stronyBiezace = wczytajStrony({ root: ROOT });
 const bezFabuli = etapyBezFabuli(sekcje, stronyBiezace, { rozdzial });
 if (bezFabuli.length > 0) {
-  const wgEpizodu = new Map();
+  const wgRozdziale = new Map();
   for (const w of bezFabuli) {
-    if (!wgEpizodu.has(w.epizod)) wgEpizodu.set(w.epizod, []);
-    wgEpizodu.get(w.epizod).push(w.etap);
+    if (!wgRozdziale.has(w.rozdzial)) wgRozdziale.set(w.rozdzial, []);
+    wgRozdziale.get(w.rozdzial).push(w.etap);
   }
   console.log('Zestawienie obejmuje etapy bez fabuły w tej dostawie — nie czekaj na scenę (ADR 0037):');
-  for (const [epizod, etapy] of wgEpizodu) {
-    console.log(`   ✓ etapy ${etapy.join(', ')} → dopisz do etapy_bez_fabuly epizodu „${epizod ?? '?'}”`);
-    console.log('     treść zestawienia jest w pełni używalna: karty przeciwników, ## Przeciwnicy epizodu, wzmianki na kartach frakcji');
+  for (const [rozdzialEtapu, etapy] of wgRozdziale) {
+    console.log(`   ✓ etapy ${etapy.join(', ')} → dopisz do etapy_bez_fabuly rozdziału „${rozdzialEtapu ?? '?'}”`);
+    console.log('     treść zestawienia jest w pełni używalna: karty przeciwników, Starcia rozdziału, wzmianki na kartach frakcji');
   }
   console.log('');
 }

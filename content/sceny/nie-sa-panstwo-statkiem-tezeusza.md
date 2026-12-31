@@ -2,7 +2,7 @@
 typ: scena
 slug: nie-sa-panstwo-statkiem-tezeusza
 tytul: Nie są państwo statkiem Tezeusza
-epizod: mozliwosci
+rozdzial: prolog-selva-oscura
 numer_sceny: "0-4a"
 kolejnosc: 6
 streszczenie: "Ishmael przyjmuje wyjaśnienia Faust, a Vergilius każe jej uzbroić się w cierpliwość. Faust tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów Tożsamości wraz z ich wspomnieniami, ale nie tracą przy tym siebie: „Nie są państwo statkiem Tezeusza”. O tym, kiedy przywdzieją którą z tych możliwości, ma decydować Dante."

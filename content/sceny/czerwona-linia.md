@@ -2,7 +2,7 @@
 typ: scena
 slug: czerwona-linia
 tytul: Czerwona linia
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-26"
 kolejnosc: 150
 streszczenie: "Dongrang pamięta, ilu ludzi straciło laboratorium, a ilu Sojusz. Shrenne zaczyna mówić o łzach."

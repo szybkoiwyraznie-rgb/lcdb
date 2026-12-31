@@ -29,7 +29,7 @@ export const ZNAKI_NA_STRONE = 1800;
 
 /** Progi w znakach widocznego tekstu. */
 export const PROGI = Object.freeze({
-  /** Każda karta poza sceną: postać, frakcja, pojęcie, epizod, Tożsamość, przeciwnik… */
+  /** Każda karta poza sceną: postać, frakcja, pojęcie, Tożsamość, przeciwnik… */
   strona: Object.freeze({ uwaga: 18000, limit: 27000 }), // 10 i 15 stron
   /** Scena ma dosłowny zapis, ale i tak dzieli się według wydarzeń (ADR 0009). */
   scena: Object.freeze({ uwaga: 14400, limit: 21600 }), // 8 i 12 stron

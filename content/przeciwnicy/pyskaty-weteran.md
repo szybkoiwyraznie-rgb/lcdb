@@ -13,7 +13,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w pierwszej części potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów. Ma dwa ciosy i żadnej zasłony — najpierw kłuje, potem dobija. Wcześniej nie staje: to nowy przeciwnik tego etapu, a potem wchodzi razem z innymi do [[etap-filia-d-02|Filii D-02]].
+Pyskaty weteran w etapie [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] stoi w pierwszej części potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów. Ma dwa ciosy i żadnej zasłony — najpierw kłuje, potem dobija. Wcześniej nie staje: to nowy przeciwnik tego etapu, a potem wchodzi razem z innymi do [[canto-i-nieprzynalezny|Filii D-02]].
 
 „Pyskaty” to ocena jego języka: taki weteran gada, zanim uderzy. Na pierwszym piętrze filii L Corp. zabiera głos jeszcze przed walką — proponuje Grzesznikom pozorny podział Enkefaliny i wyrzuca Gregorowi, że dzięki przywilejom żył bez skutków ubocznych zabiegu ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
@@ -31,8 +31,8 @@ Pyskaty weteran w etapie [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] stoi w 
 ### Canto I
 
 {{opracowanie
-- [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] — na początku potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów.
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1, w Strefie izolatek Zespołu Kontroli, razem z Zahartowanym i Ostrym weteranem; na tym samym piętrze rozmawia przed starciem z Gregorem u boku Podłego weterana ([[porzucone-robactwo|Porzucone robactwo]]).
+- [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] — na początku potyczki obok Wściekłego, Ostrego i Zdziwionego weteranów.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 1, w Strefie izolatek Zespołu Kontroli, razem z Zahartowanym i Ostrym weteranem; na tym samym piętrze rozmawia przed starciem z Gregorem u boku Podłego weterana ([[porzucone-robactwo|Porzucone robactwo]]).
 }}
 
 ## Nazwa

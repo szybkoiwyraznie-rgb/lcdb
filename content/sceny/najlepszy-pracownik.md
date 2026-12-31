@@ -2,7 +2,7 @@
 typ: scena
 slug: najlepszy-pracownik
 tytul: Najlepszy Pracownik
-epizod: klient-i-galaz
+rozdzial: canto-iv-niezmienny
 numer_sceny: "4-18a"
 kolejnosc: 146
 streszczenie: "Dongrang przypomina warunki umowy. W korytarzu Sinclair rozpoznaje głos z maszyn. Ran mówi, że pozostali się ewakuowali i że gra na zwłokę."

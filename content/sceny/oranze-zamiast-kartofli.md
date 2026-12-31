@@ -2,7 +2,7 @@
 typ: scena
 slug: oranze-zamiast-kartofli
 tytul: Oranże zamiast kartofli
-epizod: kurczaki-w-gniezdzie
+rozdzial: intervallo-i-hell-s-chicken
 numer_sceny: "7a"
 kolejnosc: 107
 streszczenie: "Don Quixote tłumaczy, co zrobiła z ziemniakami. Gospodarzowi wystarcza jedno krótkie Gkh!, żeby poruszyć całe stado."

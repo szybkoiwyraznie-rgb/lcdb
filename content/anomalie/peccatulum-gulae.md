@@ -14,7 +14,7 @@ utworzono: 2026-12-01
 ## Opis
 
 {{opracowanie
-Peccatulum Gulae to pierwsza z trzech istot grzechu stających na drodze drużyny w etapie [[etap-filia-d-02|Filia D-02]]. Pojawia się najpierw na piętrze 1, w Korytarzu izolatek 1 (w trzech odmianach różniących się zestawem ciosów) oraz w Korytarzu izolatek 2 — już w parze z [[peccatulum-pigritiae|Peccatulum Pigritiae]] albo [[peccatulum-irae|Peccatulum Irae]]. Wraca na piętrze 3, na Linii obrony 23-7, znów u boku pozostałych dwóch Peccatulów.
+Peccatulum Gulae to pierwsza z trzech istot grzechu stających na drodze drużyny w etapie [[canto-i-nieprzynalezny|Filia D-02]]. Pojawia się najpierw na piętrze 1, w Korytarzu izolatek 1 (w trzech odmianach różniących się zestawem ciosów) oraz w Korytarzu izolatek 2 — już w parze z [[peccatulum-pigritiae|Peccatulum Pigritiae]] albo [[peccatulum-irae|Peccatulum Irae]]. Wraca na piętrze 3, na Linii obrony 23-7, znów u boku pozostałych dwóch Peccatulów.
 
 Wszystkie jej ataki krążą wokół głodu: rozszarpywania zębami, pościgu i zachłannego posiłku.
 }}
@@ -68,9 +68,9 @@ Wszystkie trzy nazwy krążą wokół jedzenia: rozszarpanie, pościg, posiłek 
 ### Canto I
 
 {{opracowanie
-- [[etap-filia-d-02|Filia D-02]] — na piętrze 1: w Korytarzu izolatek 1 (w obu częściach potyczki, w trzech odmianach ciosów) oraz w obu ścieżkach Korytarza izolatek 2 (raz z Peccatulum Pigritiae, raz z Peccatulum Irae); ponownie na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach u boku Peccatulum Pigritiae i Peccatulum Irae.
+- [[canto-i-nieprzynalezny|Filia D-02]] — na piętrze 1: w Korytarzu izolatek 1 (w obu częściach potyczki, w trzech odmianach ciosów) oraz w obu ścieżkach Korytarza izolatek 2 (raz z Peccatulum Pigritiae, raz z Peccatulum Irae); ponownie na piętrze 3, na Linii obrony 23-7, w dwóch potyczkach u boku Peccatulum Pigritiae i Peccatulum Irae.
 
-W etapach [[pora-tanca|Pora tańca]], [[poklad-autobusu|Pokład autobusu]], [[etap-enkefalina|Enkefalina]], [[etap-yuri|Yuri]], [[etap-mapa|Mapa]], [[etap-trojka|Trójka]], [[etap-szkodniki|Szkodniki]], [[etap-przewodnicy|Przewodnicy]] i [[etap-fikserzy-8-stopnia|Fikserzy 8. stopnia]] nie staje.
+W etapach [[canto-i-nieprzynalezny|Pora tańca]], [[canto-i-nieprzynalezny|Pokład autobusu]], [[canto-i-nieprzynalezny|Enkefalina]], [[canto-i-nieprzynalezny|Yuri]], [[canto-i-nieprzynalezny|Mapa]], [[canto-i-nieprzynalezny|Trójka]], [[canto-i-nieprzynalezny|Szkodniki]], [[canto-i-nieprzynalezny|Przewodnicy]] i [[canto-i-nieprzynalezny|Fikserzy 8. stopnia]] nie staje.
 }}
 
 ### Canto IV
