@@ -131,3 +131,9 @@ Gdy [[yi-sang|Yi Sang]] żąda od szefa gangu zdjęcia ubrania, [[tingtangowiec-
 {{model pewnosc=75 pytanie="Czy Before zakładało, że Dante zachowa całe szczęście aż do turnieju?"
 [[saude|Saude]] upewnia się [[jackpot-w-kasynie|tuż po wejściu]], że Dante ma już naklejki. Spodziewa się wygranej w każdym rozdaniu. Widocznie oboje liczą, że po drodze Kierownik nie zagra. Dopiero przy [[rola-szefa|stole]] Aida ogłosi zakaz. Nie wiadomo, czy Before o nim wiedziało ani czy wcześniejsze przyklejenie miało utrudnić kontrolę.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Przed wejściem do kasyna ludzi gangu prowadzi osobiście [[szef-gangu-tingtang|Szef gangu Tingtang]], który wkracza jako wsparcie po swoich podwładnych ([[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowcach z wiejskim akcentem]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowcach nielubiących fasoli]] oraz [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcach, którzy chcieli być groźni]]) i atakuje czterema ciosami z rzędu, w tym Tańcem z nożem.
+}}

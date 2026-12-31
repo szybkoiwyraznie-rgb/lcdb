@@ -35,7 +35,11 @@ Przy ostatnim daniu gospodarz przypomina sobie [[mama-wlasciciela-baru-u-eunbong
 
 ### Kurczaki w Gnieździe
 
-#### Przeciwnicy
+
+## Przeciwnicy
+
+
+### Kurczaki w Gnieździe
 
 {{opracowanie
 Przed smażalnią staje czterech [[skolowany-ochroniarz-punktu-kontrolnego-k-corp|Skołowanych ochroniarzy punktu kontrolnego K Corp.]] W kolejnym starciu jest ich dwóch. Towarzyszą im dwaj [[zagubiony-ochroniarz-punktu-kontrolnego-k-corp|Zagubieni]] i jeden [[oszolomiony-ochroniarz-punktu-kontrolnego-k-corp|Oszołomiony]]. Nadciągają posiłki: jeszcze dwaj Zagubieni, dwaj Oszołomieni i jeden [[oslupialy-ochroniarz-punktu-kontrolnego-k-corp|Osłupiały]]. Razem z tymi, którzy byli tu od początku drugiego starcia, to dziesięciu ludzi.

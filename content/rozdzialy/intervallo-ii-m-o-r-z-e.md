@@ -36,16 +36,6 @@ Za tunelem rozciąga się piaszczysta plaża [[wielkie-jezioro|Wielkiego Jeziora
 [[mika|Mika]] wycenia, że z autobusu pójdzie do rozbiórki wszystko prócz silnika. [[faust|Faust]] wymienia technologie [[u-corp|U Corp.]], w tym [[kamerton-rezonansowy|kamerton rezonansowy]], na co [[ishmael|Ishmael]] żąda zmiany kolejności wyprawy ([[ludzie-ze-stoczni|Ludzie ze stoczni]]; [[prowizoryczna-przerobka-autobusu|Prowizoryczna przeróbka autobusu]]).
 }}
 
-#### Przeciwnicy
-
-{{opracowanie
-Na łasze czekają śmieciokraby: [[ostry-smieciokrab|Ostry śmieciokrab]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] i [[twardy-smieciokrab|Twardy śmieciokrab]]. Poruszające się radio ze sterty złomu poprzedza ich pojawienie się; dialog nie wskazuje, która odmiana była tym radiem. W etapie 3 „Śmieciokraby?” Grzesznicy walczą z Ostrym i Twardym śmieciokrabem ([[smieciokraby|Śmieciokraby?]]). W etapie 5 „Pora zbierać złom!” występują Ostry i Twardy śmieciokrab oraz [[smieciokrab-kanonier|Śmieciokrab-kanonier]].
-}}
-
-{{opracowanie
-[[krol-smieciokrabow|Król śmieciokrabów]] zjawia się przed [[stocznia-trzonowiec|Stocznią Trzonowiec]] z kontenerem na grzbiecie, ale nieznana postać z harpunem odpędza go wybuchem, zanim stwór dociera do Grzeszników ([[ludzie-ze-stoczni|Ludzie ze stoczni]]).
-}}
-
 ### Ludzie ze stoczni
 
 #### Streszczenie
@@ -70,8 +60,11 @@ Po przegranej siatkówce plażowej [[dante|Dante]] rozdziela [[ishmael|Ishmael]]
 Przeróbka [[mephistopheles|Mephistophelesa]] w [[stocznia-trzonowiec|Stoczni Trzonowiec]] dobiega końca, ale [[mika|Mika]] nie może go uruchomić, dopóki nie zdobędzie brakującej części z [[krol-smieciokrabow|króla śmieciokrabów]]. [[ishmael|Ishmael]] proponuje przepędzić króla i odłożyć przeróbkę, a [[dante|Dante]] to odrzuca; Ishmael wychodzi pierwsza, a Dante widzi wizję burzy i oka ([[ostatni-kawalek|Ostatni kawałek]]). Po walce załoga uruchamia Mephistophelesa, na przystani wylewa wodę z przeciekającego kadłuba, a potem wypływa na [[wielkie-jezioro|Wielkie Jezioro]].
 }}
 
-#### Przeciwnicy
+
+## Przeciwnicy
 
 {{opracowanie
-Etap 11 zestawia sześć rodzajów przeciwników: [[smieciokrab-kanonier|Śmieciokrab-kanonier]], [[ostry-smieciokrab|Ostry śmieciokrab]], [[twardy-smieciokrab|Twardy śmieciokrab]], [[smieciokrab-z-dzialobagnetem|Śmieciokrab z działobagnetem]], [[kolczasty-smieciokrab|Kolczasty śmieciokrab]] oraz sam [[krol-smieciokrabow|Król śmieciokrabów]] w trzeciej fali.
+- **Etap 2 · Łacha złomu** — scena [[zielona-lacha|2]]: Ostry śmieciokrab, Kolczasty śmieciokrab, Twardy śmieciokrab, Śmieciokrab-kanonier
+- **Etap 11 · Ostatni kawałek** — scena [[ostatni-kawalek|11]]: Śmieciokrab-kanonier, Ostry śmieciokrab, Twardy śmieciokrab, Śmieciokrab z działobagnetem, Kolczasty śmieciokrab
+
 }}

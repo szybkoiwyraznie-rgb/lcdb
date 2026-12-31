@@ -104,3 +104,21 @@ Wesołą piosenkę słychać, gdy kontenery ruszają. „Ale frajda!!!” pada j
 {{opracowanie
 „The Game of Death!” pada między okrzykami o zabawie a wołaniem „Mierć!”. Słowa przypominają tytuł filmu, lecz nawet bez tego skojarzenia łączą dwie rzeczy, które dla śpiewających najwyraźniej do siebie pasują. Dante widzi, na kogo wskazują, i woli uciekać.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Poziom -2 traci strażników: zamiast nich pracę przejmuje podziemna fabryka. Na Linii produkcyjnej 1 stają dwie istoty [[silniejszy-serio|Silniejszy? Serio?]] w parze z dwoma [[peccatulum-pigritiae|Peccatulum Pigritiae]], na Linii produkcyjnej 2 — dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]] z dwoma [[peccatulum-irae|Peccatulum Irae]], a Salę pstrokatych automatów strzeże nie przeciwnik, tylko Podejrzanie błyszczący automat, który „Gratulacje! Gratulacje!” oddaje za każde wciśnięcie przycisku ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).
+}}
+
+{{opracowanie
+W Montowni podzespołów czeka największa istota fabryki: [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Wzmocnieni ludzie „wciąż wstają z martwych”, dopóki maszyna fabryki nie ogłosi „Procedura awaryjna nr 3: wstrzymanie pracy obiektu.” i nie stwierdzi: „Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
+}}
+
+{{opracowanie
+Strażników nie ma już wcale. Na Sali wesołej ruletki (sektor 5) gromada wzmocnionych ludzi gra w ruletkę — jeśli Grzesznicy nie podejmą gry, stają dwie [[silniejszy-serio|Silniejszy? Serio?]] i dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; w Agregatach awaryjnych czterej [[niewolnik|Niewolnicy]]. W sektorze 6, w Testach bezpieczeństwa i Kontroli jakości, dochodzą [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], a w sektorze 7 — w Obróbce końcowej, ze [[peccatulum-morositatis|Peccatulum Morositatis]] u boku [[peccatulum-irae|Peccatulum Irae]] — i na Składowisku Odpadów Trzewiki pozostają same. W sektorze 9, na Wysuniętej bazie, czeka główna istota piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]] — z dwiema Czarującymi i jedną Opętaną Różową Trzewiką; między jej różowymi wstążkami głos woła „Czego pragniesz?”, „Włóż mnie.”, „Zaniosę cię, dokąd zechcesz.” ([[wesola-piosenka|Wesoła piosenka]]; [[stuk-puk-tancz|Stuk-puk? Tańcz!]]).
+}}
+
+{{opracowanie
+Na poziomie -3 ([[kopalnia-pod-kasynem-poziom-3|Kopalnia pod kasynem]]) strażników nie ma — idzie za nimi zamieć. W sektorach 2–3 stają [[zamarzajacy-niewolnik-z-kopalni|Zamarzające niewolniki z kopalni]], raz z parą [[peccatulum-morositatis|Peccatulum Morositatis]], raz z [[peccatulum-pigritiae|Peccatulum Pigritiae]]; ostatnie Spotkanie 25, pod samym zamkiem, rozstrzygają [[wybudzony-sasiad|Wybudzeni sąsiedzi]], a w trzeciej ich fali dochodzi para niewolników ([[lodowy-zamek|Lodowy zamek]]; [[anomalie|Anomalie]]).
+}}

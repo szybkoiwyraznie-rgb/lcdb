@@ -69,3 +69,9 @@ Za to w pokoju nagle rozległy się puste oklaski.
 
 [[gregor|Gregor]] przypomina, że ludzie Aidy mówili o hazardzie jako zabawie. Aida odpowiada, że ciekawiej jest nie godzić się z wynikiem. Rodion trafnie odczytuje, że przeciwniczka i tak chciała przebić się siłą. Aida nie zaprzecza: ma siłę i ludzi, więc nie odda Gałęzi po jednej wygranej partyjce. Rodion odpowiada, że tym lepiej — „Bo mnie też już od dawna nosiło”. Nie walczy więc tylko dlatego, że nie dostała nagrody; sama czekała na tę konfrontację.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Pierwsza fala należy do [[los-mariachis|Los Mariachis]]: dwóch [[wesoly-mariachi|Wesołych mariachi]] i dwóch [[zwawy-mariachi|Żwawych mariachi]], a w dalszym szeregu jako wsparcie stają jeszcze pięcioro mariachi i sama [[aida|Aida]] — „Wróg-Boss” z całym repertuarem sali ([[kasyno-poziom-2|Kasyno — poziom 2]]).
+}}

@@ -89,3 +89,9 @@ Konstrukcje, które [[dante|Dante]] z daleka brał za wieże, z bliska okazują 
 {{opracowanie
 Sinclair czyta na samochodzie „Tęsknię” i wyobraża sobie powrót. Rodion odrzuca tę możliwość, zanim Saude opowie o handlu autami. Później [[wyznanie-rodion|Sonya porówna te wieże]] do ciał sąsiadów. Dopiero on wypowiada porównanie. Przy samochodach Rodion mówi tylko, że postanowiła zapomnieć.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+W starciu przy wieży z aut przeciwko Grzesznikom stają wszystkie trzy znane rodzaje szeregowych członków gangu: najpierw po jednym [[tingtangowiec-nielubiacy-fasoli|Tingtangowcu nielubiącym fasoli]] i [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcu, który chciał być groźny]] oraz dwóch [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowców z wiejskim akcentem]], a w charakterze wsparcia kolejna szóstka z tych samych grup.
+}}

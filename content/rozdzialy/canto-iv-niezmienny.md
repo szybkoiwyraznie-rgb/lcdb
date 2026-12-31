@@ -103,7 +103,11 @@ Po śmierci Dongranga Alfonso ujawnia Płaczące Coś jako Osobliwość K Corp. 
 
 ### Klient i Gałąź
 
-#### Przeciwnicy
+
+## Przeciwnicy
+
+
+### Klient i Gałąź
 
 {{opracowanie
 W pierwszym starciu [[dron-filmujacy-k-corp|Dron filmujący K Corp.]] pojawia się w dwóch odmianach. Obok trzech jednakowych maszyn leci czwarta, która potrafi też blokować ruchy. Piąty jest [[dron-aresztujacy-k-corp|Dron aresztujący K Corp.]]

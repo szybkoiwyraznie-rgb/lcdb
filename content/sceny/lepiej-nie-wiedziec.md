@@ -151,3 +151,9 @@ Lekcja trwa dalej. Yuri woła: „Nie, tam trzeba było skręcić w prawo!”, a
 {{opracowanie
 Dante mówi o młodości [[yuri|Yuri]], Gregor odpowiada wspomnieniem Gniazd, które posyłały na wojnę każdego, kto potrafił utrzymać nóż. Nie mówi, gdzie wtedy była Yuri. Gdy Dante próbuje dowiedzieć się więcej, Gregor odradza mu poznawanie wojny z bliska.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+W starciu tego etapu stają dwie grupy ([[szczury|Szczury]]). W pierwszej są [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]] i [[herszt-zbirow|Herszt zbirów]], po jednym. W drugiej Herszt zbirów przychodzi dwukrotnie, a z nim dwaj nowi weterani: [[zdziwiony-weteran|Zdziwiony weteran]] i [[obdarty-weteran|Obdarty weteran]]. Zdziwiony ma jeden cios, Pchnięcie, którym kłuje w serii. Przed starciem głos ma tylko Herszt zbirów, a opowieść nie mówi, z którymi towarzyszami przyszedł osobiście.
+}}

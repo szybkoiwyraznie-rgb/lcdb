@@ -146,3 +146,9 @@ Gość [[kasyno-poziom-2|drugiego poziomu]] przegrał oszczędności. Gdy dostaj
 {{opracowanie
 Jeszcze w [[punkt-zbiorki|lombardzie]] partnerzy z Before wypominali całej drużynie porażkę. Teraz wystarczy propozycja przejścia do mariachi, żeby [[saude|Saude]] powołała się na prawa firmy do talentu Sinclaira. O tym, czy sam chce zmienić pracę, nikt go nie pyta.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Sala porywa do tańca trzema [[wesoly-mariachi|Wesołymi mariachi (wariant 2)]] i dwoma [[zwawy-mariachi|Żwawymi]] w pierwszej fali, a w drugiej dwoma Wesołymi i trzema Żwawymi — zestawienie notuje, że oba repertuary spotkały drużynę wcześniej ([[kasyno-poziom-2|Kasyno — poziom 2]]).
+}}

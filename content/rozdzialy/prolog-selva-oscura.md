@@ -77,12 +77,6 @@ Etap 0-2 rozgrywa się na pokładzie autobusu [[mephistopheles|Mephistopheles]].
 }}
 
 
-#### Przeciwnicy
-
-{{opracowanie
-Na rozkaz [[vergilius|Vergiliusa]] Grzesznicy wysiadają z autobusu i stają przeciw pięciu zbirem: jednemu [[zbir-rachmistrz|Zbir-rachmistrzowi]], dwóm [[bystry-zbir|Bystrym]] i dwóm [[wyglodnialy-zbir|Wygłodniałym]] ([[szczury|Szczury]]). To pierwsza walka, którą [[dante|Dante]] prowadzi po tym, jak [[faust|Faust]] zaczęła mu objaśniać zasady walki. Vergilius widzi w niej ćwiczenie: „Lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Kończy się ucieczką przeciwników: „wszyscy poza jednym uciekli” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
-}}
-
 ### W drogę
 
 #### Streszczenie
@@ -96,16 +90,6 @@ Etap 0-3 zaczyna się od pochwały. [[vergilius|Vergilius]] mówi [[dante|Dantem
 }}
 
 
-#### Przeciwnicy
-
-{{opracowanie
-Autobus jedzie dalej tą samą drogą, którą uciekli napastnicy. Vergilius nie każe ich gonić, bo „i tak tamtędy jedziemy”. Kolejna walka stawia Grzeszników znów przed pięcioma zbirami tych samych trzech rodzajów co w Prezentacji: Zbirem-rachmistrzem, Bystrym i Wygłodniałym ([[zbir-rachmistrz|Zbir-rachmistrz]]; [[bystry-zbir|Bystry zbir]]; [[wyglodnialy-zbir|Wygłodniały zbir]]; [[szczury|Szczury]]). Różni się tylko jeden z dwóch Wygłodniałych, który bije Okładaniem zamiast Słabego ciosu ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
-}}
-
-{{model pewnosc=55 pytanie="Czy w etapie „W drogę” Grzesznicy znów walczą z tymi, którzy uciekli?"
-Słowa Vergiliusa sugerują, że uciekinierzy czekają dalej na drodze, a w starciu stają zbiry tych samych rodzajów co wcześniej. Opowieść nie mówi jednak, czy to ci sami ludzie. Po pierwszej walce zostało czterech uciekinierów, a w drugiej walczy pięciu.
-}}
-
 ### Możliwości
 
 #### Streszczenie
@@ -118,12 +102,6 @@ Słowa Vergiliusa sugerują, że uciekinierzy czekają dalej na drodze, a w star
 Etap 0-4 domyka spór z [[ishmael|Ishmael]]: przyjmuje ona wyjaśnienia, a [[vergilius|Vergilius]] obiecuje jej „ważniejsze zadania” i każe czekać. [[faust|Faust]] tłumaczy, że Grzesznicy zapożyczają z lustrzanych światów [[tozsamosci|Tożsamości]] wraz z ich wspomnieniami, ale nie są „statkiem Tezeusza” i nie stracą siebie. O tym, kiedy przywdzieją którą z tych możliwości, ma decydować [[dante|Dante]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Po walce [[charon|Charon]] zdradza, że autobus przebiłby się i bez niej. Vergilius tłumaczy, że Dante musi najpierw nauczyć się chodzić, i wyznacza granice: Kierownik kieruje Grzesznikami, a o drodze decyduje przewodnik. Faust zataja protest Dantego, a autobus rusza w drogę ([[kierownik-i-przewodnik|Kierownik i przewodnik]]).
 }}
 
-
-#### Przeciwnicy
-
-{{opracowanie
-„Najpierw torujemy drogę” — ucina [[vergilius|Vergilius]] rozmowę o [[tozsamosci|Tożsamościach]] ([[nie-sa-panstwo-statkiem-tezeusza|Nie są państwo statkiem Tezeusza]]). Drogę zastępuje po raz trzeci ta sama piątka zbirów: jeden [[zbir-rachmistrz|Zbir-rachmistrz]], dwóch [[bystry-zbir|Bystrych]] i dwóch [[wyglodnialy-zbir|Wygłodniałych]] ([[szczury|Szczury]]). Po walce okazuje się, że nie była konieczna: „Mefi by się przebił, gdyby po prostu jechał” ([[kierownik-i-przewodnik|Kierownik i przewodnik]]). Pierwsza walka, w której Dante może nakładać Grzesznikom Tożsamości, jest więc tak samo ćwiczeniem jak dwie poprzednie.
-}}
 
 #### Pieśń odjazdu
 
@@ -179,4 +157,14 @@ Najpierw „Połknąłem”, potem „Połknęliśmy czas”. Przy odjeździe je
 
 {{model
 „Z wyciągniętej gałęzi ukradłem coś”. Dwa wersy dalej dowiadujemy się, co z niej zniknęło. Zakaz przypomina [[ksiega-rodzaju|ogród z Księgi Rodzaju]], gałąź wraca w nazwie [[galaz-drzewa-poznania|E.G.O Sinclaira]]. Nie wiadomo, kto w pieśni mówi „ukradłem”.
+}}
+
+
+## Przeciwnicy
+
+{{opracowanie
+- **Etap 0-2 · Prezentacja** — scena [[zakres-obowiazkow|0-2b]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
+- **Etap 0-3 · W drogę** — scena [[zadnego-klamstwa-nie-bylo|0-3]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
+- **Etap 0-4 · Możliwości** — scena [[nie-sa-panstwo-statkiem-tezeusza|0-4a]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
+
 }}

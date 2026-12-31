@@ -84,3 +84,9 @@ Sama używa tej metafory bez mrugnięcia okiem: „Choć zgadzam się, że cała
 {{model pewnosc=35 pytanie="Czy Outis przecenia własną samowystarczalność u boku Kierownika?"
 Deklaruje bez cienia wątpliwości: „Ja nie zaznałam w życiu ani jednej porażki”, dodając, że z mocą wskrzeszania Dantego „wystarczylibyśmy we dwoje”, a „Ten typ, Vergilius, najwyraźniej ma inne zdanie…”. Przeciw: w filii D-02 ginęła i stawała w szeregu na równi z resztą oddziału, a jej przechwałka przed LCCB ma przede wszystkim podbudować autorytet Kierownika i odeprzeć pogardę agentów Działu Sprzątania.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Na Ulicy Lombardów Grzesznicy po raz pierwszy ścierają się z ludźmi [[gang-tingtang|gangu Tingtang]]: na początku stają dwaj [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcy, którzy chcieli być groźni]] oraz jeden [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]], a jako wsparcie nadbiegają po dwaj kolejni z obu rodzajów.
+}}

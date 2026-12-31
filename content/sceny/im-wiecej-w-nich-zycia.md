@@ -153,3 +153,9 @@ Słowo *lobotomia* oznacza zabieg chirurgiczny na mózgu. {{zrodlo tytul="Loboto
 {{model
 Nazwa paliwa Mephistophelesa i miejsce, z którego się je wydobywa, odpowiadają więc sobie. Opowieść nie mówi, jak Enkefalinę pozyskiwała sama L Corp., bo Ishmael wspomina tylko o Osobliwości. Nazwa firmy zestawiona z paliwem wydobywanym z mózgu i tak budzi to skojarzenie.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). W starciu tego etapu nacierają dwie grupy zbirów, tym razem bez Bystrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj rachmistrze i jeden [[wyglodnialy-zbir|Wygłodniały zbir]], potem dwaj Wygłodniali i jeden rachmistrz. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
+}}

@@ -140,3 +140,9 @@ Charon mówi o głodzie, Vergilius o paliwie. Gdy [[to-byl-moj-wybor|Grzesznicy 
 {{model
 „Jak reflektorami na scenie” i „Pora tańca” — Vergilius i Charon mówią o zasadzce językiem teatru. Grzesznicy wychodzą na oświetloną scenę, a napastnicy są publicznością, która sama się zgłosiła.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Mrugające światła [[mephistopheles|autobusu]] ściągają bandę z Zaułków: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]] ([[szczury|Szczury]]). Przychodzą w dwóch grupach. Najpierw jest ich czterech: dwóch rachmistrzów, jeden bystry i jeden wyglodniały. Potem pięciu: dwóch rachmistrzów, dwóch bystrych i jeden wyglodniały. Głos ma dwóch z nich: Zbir-rachmistrz, który nie umie doliczyć do trzydziestu, i Bystry zbir, który mu to wytyka ([[zasada-druga|Zasada druga]]). Rozkaz [[vergilius|Vergiliusa]] brzmi: „tylko tyle, żeby nie pomarli”.
+}}

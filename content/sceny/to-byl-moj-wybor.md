@@ -98,3 +98,9 @@ Sinclair odpowiada inaczej, niż Dante się spodziewał: „Tak, ma pan rację. 
 {{model pewnosc=50 pytanie="Czy Sinclair żałuje wyboru, do którego się przyznaje?"
 Sinclair spuszcza głowę i pyta, czy się przyzwyczai. Może żałuje, że się zgodził. W [[odwaga|Calw]] nadal boi się tego, co ich czeka, a mimo to sam idzie przodem. Dopiero [[uraz-kromer|Kromer]] mówi mu, że chciał wszystko rzucić. To jej słowa, nie jego.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Zanim Mefi skończy jeść, „znów nadciąga zgraja niegodziwców”, jak woła [[don-quixote|Don Quixote]] ([[to-byl-moj-wybor|To był mój wybór]]). Do walki staje jedna trójka zbirów, po jednym z każdego rodzaju znanego z poprzednich starć: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]] ([[szczury|Szczury]]). Ta grupa jest mniejsza niż obie grupy z etapu [[canto-i-nieprzynalezny|Pora tańca]]. Po tym, co się stało z poprzednią bandą, nadchodzący napastnicy mogą też trafić przed paszczę autobusu, ale opowieść tego nie pokazuje.
+}}

@@ -59,3 +59,9 @@ Groźba jest tu starannie zbudowana: dwa głosy pytają najpierw o prawo do obec
 {{opracowanie
 Odpowiedzi dobierają ton do gospodarza. [[ishmael|Ishmael]] przyjmuje groźbę westchnieniem („Uch… Ale serdeczne powitanie.”) — ironią, nie strachem — a [[heathcliff|Heathcliff]] wchodzi w ich rejestr bez wahania: „Hm, nie jestem z tych, co odmawiają, jak ktoś tak wita. Ej! Lać ich!”. To zestawienie ustawia cały trzeci poziom: gościnność Tieqiu jest zaczepką, a odpowiedź Grzeszników — przyjęciem zaproszenia ([[canto-ii-niekochajaca|Powitanie]]; [[kasyno-poziom-3|Kasyno — poziom 3]]).
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Pierwsza fala stawia obok siebie ochronę sali i [[ekipa-tieqiu|Ekipę Tieqiu]]: jednego [[wyprezony-ochroniarz-kasyna|Wyprężonego ochroniarza kasyna]] i dwóch [[pewny-siebie-ochroniarz-kasyna|Pewnych siebie ochroniarzy kasyna]] obok jednego [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewającego się członka Tieqiu]], a w dalszym szeregu stają jeszcze dwaj Pewni siebie i dwaj Rozgrzewający się jako wsparcie. Zestawienie notuje, że obaj ochroniarze spotkały drużynę wcześniej ([[kasyno-poziom-1|Kasyno — poziom 1]]).
+}}

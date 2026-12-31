@@ -115,109 +115,31 @@ Wszystko dobrze
 
 ### Lombard
 
-#### Przeciwnicy
-
-{{opracowanie
-W potyczce towarzyszącej wyprawie na Ulicę Lombardów naprzeciw oddziału stają miejscowi zbiry: najpierw trzech [[zbir-rachmistrz|Zbirów-rachmistrzów]], a jako wsparcie dwaj [[bystry-zbir|Bystrzy zbiry]] oraz dwaj [[herszt-zbirow|Hersztowie zbirów]].
-}}
-
 ### Doskonały plan
 
 ### Wszy
 
-#### Przeciwnicy
-
-{{opracowanie
-Na Ulicy Lombardów Grzesznicy po raz pierwszy ścierają się z ludźmi [[gang-tingtang|gangu Tingtang]]: na początku stają dwaj [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcy, którzy chcieli być groźni]] oraz jeden [[tingtangowiec-nielubiacy-fasoli|Tingtangowiec nielubiący fasoli]], a jako wsparcie nadbiegają po dwaj kolejni z obu rodzajów.
-}}
-
 ### Jesteśmy z Limbu…
-
-#### Przeciwnicy
-
-{{opracowanie
-W Zaułkach naprzeciw drużyny staje najpierw czterech [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowców, którzy chcieli być groźni]], a jako wsparcie dołączają trzej [[tingtangowiec-nielubiacy-fasoli|Tingtangowcy nielubiący fasoli]] oraz nowy [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]].
-}}
 
 ### Wieża z aut
 
-#### Przeciwnicy
-
-{{opracowanie
-W starciu przy wieży z aut przeciwko Grzesznikom stają wszystkie trzy znane rodzaje szeregowych członków gangu: najpierw po jednym [[tingtangowiec-nielubiacy-fasoli|Tingtangowcu nielubiącym fasoli]] i [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcu, który chciał być groźny]] oraz dwóch [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowców z wiejskim akcentem]], a w charakterze wsparcia kolejna szóstka z tych samych grup.
-}}
-
 ### Kanister życzeń
-
-#### Przeciwnicy
-
-{{opracowanie
-Przed wejściem do kasyna ludzi gangu prowadzi osobiście [[szef-gangu-tingtang|Szef gangu Tingtang]], który wkracza jako wsparcie po swoich podwładnych ([[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowcach z wiejskim akcentem]], [[tingtangowiec-nielubiacy-fasoli|Tingtangowcach nielubiących fasoli]] oraz [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowcach, którzy chcieli być groźni]]) i atakuje czterema ciosami z rzędu, w tym Tańcem z nożem.
-}}
 
 ### Automaty do gry
 
-#### Przeciwnicy
-
-{{opracowanie
-W sali automatów do gry na Grzeszników ruszają strażnicy sali: najpierw trzej [[wyprezony-ochroniarz-kasyna|Wyprężeni ochroniarze kasyna]], a w charakterze wsparcia dwaj kolejni Wyprężeni oraz dwaj [[pewny-siebie-ochroniarz-kasyna|Pewni siebie ochroniarze kasyna]].
-}}
-
 ### Performans
-
-#### Przeciwnicy
-
-{{opracowanie
-W sali kasyna znów ruszają [[wyprezony-ochroniarz-kasyna|Wyprężeni]] i [[pewny-siebie-ochroniarz-kasyna|Pewni siebie ochroniarze kasyna]], a wśród wsparcia dołączają dwaj [[opanowany-ochroniarz-kasyna|Opanowani ochroniarze kasyna]] oraz [[szef-ochrony-kasyna|Szef ochrony kasyna]]. Ochrona sali nie znosi zaczepków Heathcliffa: „Kh… T-ty gnoju…” ([[kasyno-poziom-1|Kasyno — poziom 1]]).
-}}
 
 ### U.K.
 
-#### Przeciwnicy
-
-{{opracowanie
-W pierwszej fali ruszają dwaj [[wesoly-mariachi|Wesoły mariachi]] obok [[wyprezony-ochroniarz-kasyna|Wyprężonych ochroniarzy kasyna]], a w drugiej kolejna para mariachi obok Wyprężonego i [[pewny-siebie-ochroniarz-kasyna|Pewnego siebie ochroniarza kasyna]]; zestawienie notuje też, że mariachi stawali „jako wsparcie” ([[kasyno-poziom-2|Kasyno — poziom 2]]).
-}}
-
 ### U.K. 2
-
-#### Przeciwnicy
-
-{{opracowanie
-Pierwsza fala to czterej [[wesoly-mariachi|Wesoły mariachi]]; w drugiej stają czterej [[zwawy-mariachi|Żwawy mariachi]] — ich zestawienie zaznacza występy „też jako wsparcie” w trzech spotkaniach ([[kasyno-poziom-2|Kasyno — poziom 2]]).
-}}
 
 ### Porywający taniec
 
-#### Przeciwnicy
-
-{{opracowanie
-Sala porywa do tańca trzema [[wesoly-mariachi|Wesołymi mariachi (wariant 2)]] i dwoma [[zwawy-mariachi|Żwawymi]] w pierwszej fali, a w drugiej dwoma Wesołymi i trzema Żwawymi — zestawienie notuje, że oba repertuary spotkały drużynę wcześniej ([[kasyno-poziom-2|Kasyno — poziom 2]]).
-}}
-
 ### Powitanie
-
-#### Przeciwnicy
-
-{{opracowanie
-Pierwsza fala stawia obok siebie ochronę sali i [[ekipa-tieqiu|Ekipę Tieqiu]]: jednego [[wyprezony-ochroniarz-kasyna|Wyprężonego ochroniarza kasyna]] i dwóch [[pewny-siebie-ochroniarz-kasyna|Pewnych siebie ochroniarzy kasyna]] obok jednego [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewającego się członka Tieqiu]], a w dalszym szeregu stają jeszcze dwaj Pewni siebie i dwaj Rozgrzewający się jako wsparcie. Zestawienie notuje, że obaj ochroniarze spotkały drużynę wcześniej ([[kasyno-poziom-1|Kasyno — poziom 1]]).
-}}
 
 ### Powitanie 2
 
-#### Przeciwnicy
-
-{{opracowanie
-Pierwsza fala należy do samej [[ekipa-tieqiu|Ekipy Tieqiu]]: dwóch [[grozny-czlonek-tieqiu|Groźnych członków Tieqiu]] i dwóch [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewających się członków Tieqiu]], a w dalszym szeregu jako wsparcie stają jeszcze trzej Groźni i czterej Rozgrzewający się.
-}}
-
 ### Ozór
-
-#### Przeciwnicy
-
-{{opracowanie
-Pierwsza fala należy w całości do [[ekipa-tieqiu|Ekipy Tieqiu]]: dwóch [[grozny-czlonek-tieqiu|Groźnych członków Tieqiu]] i trzech [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewających się członków Tieqiu]], a w dalszym szeregu jako wsparcie stają jeszcze jeden Groźny i czterej Rozgrzewający się. Zestawienie notuje, że obaj członkowie spotkały drużynę wcześniej ([[serdeczne-powitanie|Serdeczne powitanie]]; [[canto-ii-niekochajaca|Powitanie 2]]).
-}}
 
 ### Wejście zawodniczki
 
@@ -225,31 +147,7 @@ Pierwsza fala należy w całości do [[ekipa-tieqiu|Ekipy Tieqiu]]: dwóch [[gro
 
 ### Zwycięzca
 
-#### Przeciwnicy
-
-{{opracowanie
-Pierwsza fala należy do [[los-mariachis|Los Mariachis]]: dwóch [[wesoly-mariachi|Wesołych mariachi]] i dwóch [[zwawy-mariachi|Żwawych mariachi]], a w dalszym szeregu jako wsparcie stają jeszcze pięcioro mariachi i sama [[aida|Aida]] — „Wróg-Boss” z całym repertuarem sali ([[kasyno-poziom-2|Kasyno — poziom 2]]).
-}}
-
 ### Filia J-03
-
-#### Przeciwnicy
-
-{{opracowanie
-Poziom -2 traci strażników: zamiast nich pracę przejmuje podziemna fabryka. Na Linii produkcyjnej 1 stają dwie istoty [[silniejszy-serio|Silniejszy? Serio?]] w parze z dwoma [[peccatulum-pigritiae|Peccatulum Pigritiae]], na Linii produkcyjnej 2 — dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]] z dwoma [[peccatulum-irae|Peccatulum Irae]], a Salę pstrokatych automatów strzeże nie przeciwnik, tylko Podejrzanie błyszczący automat, który „Gratulacje! Gratulacje!” oddaje za każde wciśnięcie przycisku ([[wesola-piosenka|Wesoła piosenka]]; [[anomalie|Anomalie]]).
-}}
-
-{{opracowanie
-W Montowni podzespołów czeka największa istota fabryki: [[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]] u boku Silniejszy? Serio? i Jestem mocarny! Naprawdę?. Wzmocnieni ludzie „wciąż wstają z martwych”, dopóki maszyna fabryki nie ogłosi „Procedura awaryjna nr 3: wstrzymanie pracy obiektu.” i nie stwierdzi: „Od teraz wzmocnieni ludzie nie będą już wstawać z martwych.” ([[chcesz-oberwach-bolesnie|Chcesz oberwać? Boleśnie?]]).
-}}
-
-{{opracowanie
-Strażników nie ma już wcale. Na Sali wesołej ruletki (sektor 5) gromada wzmocnionych ludzi gra w ruletkę — jeśli Grzesznicy nie podejmą gry, stają dwie [[silniejszy-serio|Silniejszy? Serio?]] i dwie [[jestem-mocarny-naprawde|Jestem mocarny! Naprawdę?]]; w Agregatach awaryjnych czterej [[niewolnik|Niewolnicy]]. W sektorze 6, w Testach bezpieczeństwa i Kontroli jakości, dochodzą [[czarujace-rozowe-trzewiki|Czarujące]] i [[opetane-rozowe-trzewiki|Opętane Różowe Trzewiki]], a w sektorze 7 — w Obróbce końcowej, ze [[peccatulum-morositatis|Peccatulum Morositatis]] u boku [[peccatulum-irae|Peccatulum Irae]] — i na Składowisku Odpadów Trzewiki pozostają same. W sektorze 9, na Wysuniętej bazie, czeka główna istota piętra — [[stuk-puk-tancz|Stuk-puk? Tańcz!]] — z dwiema Czarującymi i jedną Opętaną Różową Trzewiką; między jej różowymi wstążkami głos woła „Czego pragniesz?”, „Włóż mnie.”, „Zaniosę cię, dokąd zechcesz.” ([[wesola-piosenka|Wesoła piosenka]]; [[stuk-puk-tancz|Stuk-puk? Tańcz!]]).
-}}
-
-{{opracowanie
-Na poziomie -3 ([[kopalnia-pod-kasynem-poziom-3|Kopalnia pod kasynem]]) strażników nie ma — idzie za nimi zamieć. W sektorach 2–3 stają [[zamarzajacy-niewolnik-z-kopalni|Zamarzające niewolniki z kopalni]], raz z parą [[peccatulum-morositatis|Peccatulum Morositatis]], raz z [[peccatulum-pigritiae|Peccatulum Pigritiae]]; ostatnie Spotkanie 25, pod samym zamkiem, rozstrzygają [[wybudzony-sasiad|Wybudzeni sąsiedzi]], a w trzeciej ich fali dochodzi para niewolników ([[lodowy-zamek|Lodowy zamek]]; [[anomalie|Anomalie]]).
-}}
 
 #### Pieśń końcowa
 
@@ -293,4 +191,35 @@ Wszystko dobrze
 
 {{opracowanie
 Po [[szaszlyki-na-pokladzie|powrocie z Calw]] Dante będzie patrzył na niepewny śmiech Sinclaira. I znów na koniec usłyszymy życzenie, żeby umieć się uśmiechać.
+}}
+
+
+## Przeciwnicy
+
+{{opracowanie
+- **Etap 2-2 · Lombard** — scena [[punkt-zbiorki|2-2]]: Zbir-rachmistrz, Bystry zbir, Herszt zbirów
+- **Etap 2-4 · Wszy** — scena [[zemsta-tingtangowcow|2-4]]: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli
+- **Etap 2-5 · Jesteśmy z Limbu…** — scena [[przebrania-za-tingtangowcow|2-5]]: Tingtangowiec, który chciał być groźny, Tingtangowiec nielubiący fasoli, Tingtangowiec z wiejskim akcentem
+- **Etap 2-6 · Wieża z aut** — scena [[wejscie-do-kasyna|2-6]]: Tingtangowiec nielubiący fasoli, Tingtangowiec, który chciał być groźny, Tingtangowiec z wiejskim akcentem
+- **Etap 2-7 · Kanister życzeń** — scena [[koszule-tingtangowcow|2-7]]: Szef gangu Tingtang, Tingtangowiec z wiejskim akcentem, Tingtangowiec nielubiący fasoli, Tingtangowiec, który chciał być groźny
+- **Etap 2-8 · Automaty do gry** — scena [[jackpot-w-kasynie|2-8]]: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna
+- **Etap 2-9 · Performans** — scena [[tak-wyglada-sztuka|2-9a]]: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna, Opanowany ochroniarz kasyna, Szef ochrony kasyna
+- **Etap 2-10 · U.K.** — scena [[ukrece-kark|2-10]]: Wesoły mariachi, Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna
+- **Etap 2-12 · Porywający taniec** — scena [[sublimacja|2-12]]: Wesoły mariachi, Żwawy mariachi
+- **Etap 2-13 · Powitanie** — scena [[serdeczne-powitanie|2-13]]: Wyprężony ochroniarz kasyna, Pewny siebie ochroniarz kasyna, Rozgrzewający się członek Tieqiu
+- **Etap 2-15 · Ozór** — scena [[diabelski-ozor|2-15]]: Groźny członek Tieqiu, Rozgrzewający się członek Tieqiu
+- **Etap 2-18 · Zwycięzca** — scena [[nie-wnosze-sprzeciwu|2-18]]: Wesoły mariachi, Żwawy mariachi, Aida
+- **Etap 2-19 · Filia J-03** — scena [[wesola-piosenka|2-19c]]: Silniejszy? Serio?, Peccatulum Pigritiae, Jestem mocarny! Naprawdę?, Peccatulum Irae, Chcesz oberwać? Boleśnie?, Niewolnik, Czarujące Różowe Trzewiki, Opętane Różowe Trzewiki, Peccatulum Morositatis, Stuk-puk? Tańcz!, Zamarzający niewolnik z kopalni, Wybudzony sąsiad
+}}
+
+### U.K. 2
+
+{{opracowanie
+Pierwsza fala to czterej [[wesoly-mariachi|Wesoły mariachi]]; w drugiej stają czterej [[zwawy-mariachi|Żwawy mariachi]] — ich zestawienie zaznacza występy „też jako wsparcie” w trzech spotkaniach ([[kasyno-poziom-2|Kasyno — poziom 2]]).
+}}
+
+### Powitanie 2
+
+{{opracowanie
+Pierwsza fala należy do samej [[ekipa-tieqiu|Ekipy Tieqiu]]: dwóch [[grozny-czlonek-tieqiu|Groźnych członków Tieqiu]] i dwóch [[rozgrzewajacy-sie-czlonek-tieqiu|Rozgrzewających się członków Tieqiu]], a w dalszym szeregu jako wsparcie stają jeszcze trzej Groźni i czterej Rozgrzewający się.
 }}

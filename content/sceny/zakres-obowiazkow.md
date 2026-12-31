@@ -128,3 +128,9 @@ Vergilius stawia warunek: „Jeśli chce pan odzyskać pamięć i głowę, będz
 {{model
 W [[boska-komedia|Boskiej komedii]] Wergiliusz prowadzi Dantego przez Piekło, a Charon przewozi dusze łodzią przez rzekę Acheront. Tu Vergilius zapowiada wędrówkę przez Piekło, Charon prowadzi autobus, a autobus zostaje nazwany łodzią na przeprawę przez Piekło. Imię autobusu przywołuje Mefistofelesa z [[faust-goethego|Fausta Goethego]] — diabła, z którym Faust zawiera pakt. Tu to Faust stworzyła Mephistophelesa i nazywa go swoim dziełem.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+Na rozkaz [[vergilius|Vergiliusa]] Grzesznicy wysiadają z autobusu i stają przeciw pięciu zbirem: jednemu [[zbir-rachmistrz|Zbir-rachmistrzowi]], dwóm [[bystry-zbir|Bystrym]] i dwóm [[wyglodnialy-zbir|Wygłodniałym]] ([[szczury|Szczury]]). To pierwsza walka, którą [[dante|Dante]] prowadzi po tym, jak [[faust|Faust]] zaczęła mu objaśniać zasady walki. Vergilius widzi w niej ćwiczenie: „Lepszych warunków do ćwiczenia dowodzenia nie będzie” ([[zakres-obowiazkow|Zakres obowiązków]]). Kończy się ucieczką przeciwników: „wszyscy poza jednym uciekli” ([[zadnego-klamstwa-nie-bylo|Żadnego kłamstwa nie było]]).
+}}

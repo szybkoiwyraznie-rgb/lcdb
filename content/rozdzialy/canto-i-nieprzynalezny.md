@@ -89,103 +89,23 @@ Na końcu [[zloty-jablko|Złote Jabłko]] połyka Yuri jednym kęsem. Gdy Gregor
 
 ### Pora tańca
 
-#### Przeciwnicy
-
-{{opracowanie
-Mrugające światła [[mephistopheles|autobusu]] ściągają bandę z Zaułków: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]] ([[szczury|Szczury]]). Przychodzą w dwóch grupach. Najpierw jest ich czterech: dwóch rachmistrzów, jeden bystry i jeden wyglodniały. Potem pięciu: dwóch rachmistrzów, dwóch bystrych i jeden wyglodniały. Głos ma dwóch z nich: Zbir-rachmistrz, który nie umie doliczyć do trzydziestu, i Bystry zbir, który mu to wytyka ([[zasada-druga|Zasada druga]]). Rozkaz [[vergilius|Vergiliusa]] brzmi: „tylko tyle, żeby nie pomarli”.
-}}
-
 ### Pokład autobusu
-
-#### Przeciwnicy
-
-{{opracowanie
-Zanim Mefi skończy jeść, „znów nadciąga zgraja niegodziwców”, jak woła [[don-quixote|Don Quixote]] ([[to-byl-moj-wybor|To był mój wybór]]). Do walki staje jedna trójka zbirów, po jednym z każdego rodzaju znanego z poprzednich starć: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]] ([[szczury|Szczury]]). Ta grupa jest mniejsza niż obie grupy z etapu [[canto-i-nieprzynalezny|Pora tańca]]. Po tym, co się stało z poprzednią bandą, nadchodzący napastnicy mogą też trafić przed paszczę autobusu, ale opowieść tego nie pokazuje.
-}}
 
 ### Enkefalina
 
-#### Przeciwnicy
-
-{{opracowanie
-„Hej! Szefie! Znowu idą!” — woła [[gregor|Gregor]] ([[im-wiecej-w-nich-zycia|Im więcej w nich życia]]). W starciu tego etapu nacierają dwie grupy zbirów, tym razem bez Bystrych ([[szczury|Szczury]]). Najpierw przychodzą dwaj rachmistrze i jeden [[wyglodnialy-zbir|Wygłodniały zbir]], potem dwaj Wygłodniali i jeden rachmistrz. Po wyjaśnieniach Faust wiadomo już, czemu służy walka z nimi: każdy pokonany, a nie zabity, to paliwo dla Mefiego.
-}}
-
 ### Yuri
-
-#### Przeciwnicy
-
-{{opracowanie
-Etap kończy się przed starciem, w którym znów staje banda z Zaułków ([[szczury|Szczury]]). Najpierw przychodzi trzech: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Potem ci sami trzej i czwarty, nowy: [[herszt-zbirow|Herszt zbirów]]. Sceny przed walką nie mówią, kto napada na autobus, który właśnie przyjął gościa i ma ruszać.
-}}
 
 ### Mapa
 
-#### Przeciwnicy
-
-{{opracowanie
-Etap kończy się przed starciem, w którym nacierają dwie grupy ([[szczury|Szczury]]). Pierwsza to znajoma trójka zbirów, po jednym z każdego rodzaju: [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Głos ma tylko Wygłodniały zbir, który chce się przejechać autobusem, więc to najpewniej ten sam, który mówił przedtem ([[tam-dokad-wiedzie-serce|Tam, dokąd wiedzie serce]]). Druga grupa to dwóch [[herszt-zbirow|Hersztów zbirów]] i ktoś nowy spoza bandy: [[obdarty-weteran|Obdarty weteran]]. Ma dwa ciosy, Zamach i Rozpłatanie, oba tnące.
-}}
-
 ### Trójka
-
-#### Przeciwnicy
-
-{{opracowanie
-W starciu tego etapu stają dwie grupy ([[szczury|Szczury]]). W pierwszej są [[bystry-zbir|Bystry zbir]], [[wyglodnialy-zbir|Wygłodniały zbir]] i [[herszt-zbirow|Herszt zbirów]], po jednym. W drugiej Herszt zbirów przychodzi dwukrotnie, a z nim dwaj nowi weterani: [[zdziwiony-weteran|Zdziwiony weteran]] i [[obdarty-weteran|Obdarty weteran]]. Zdziwiony ma jeden cios, Pchnięcie, którym kłuje w serii. Przed starciem głos ma tylko Herszt zbirów, a opowieść nie mówi, z którymi towarzyszami przyszedł osobiście.
-}}
 
 ### Szkodniki
 
-#### Przeciwnicy
-
-{{opracowanie
-W samym starciu tego etapu staje jedna grupa złożona z samych znajomych zbirów z Zaułków ([[szczury|Szczury]]): [[zbir-rachmistrz|Zbir-rachmistrz]], [[bystry-zbir|Bystry zbir]], [[herszt-zbirow|Herszt zbirów]] i [[wyglodnialy-zbir|Wygłodniały zbir]]. Ciosy mają te same co wcześniej: Nieporadne cięcie, Niezgrabne dźgnięcie, Słaby cios oraz Ciężkie uderzenie z Okładaniem.
-}}
-
-{{model pewnosc=45 pytanie="Dlaczego w starciu nie stają weterani z owadzimi głowami?"
-W scenie przy autobusie tłoczą się „żołnierze z robaczymi głowami”, a głos mają dwaj z nich, podpisani jako Wściekły weteran i Zdziwiony weteran. W samej walce nie staje jednak ani jeden weteran, tylko zbiry z Zaułków, których Grzesznicy znają od początku Canto I. Możliwe, że weterani wysłali do boju miejscowych zbirów, a sami się przyglądali. Opowieść tego nie rozstrzyga.
-}}
-
 ### Przewodnicy
-
-#### Przeciwnicy
-
-{{opracowanie
-Przed filią Grzesznicy walczą wyłącznie z [[rozbici-zolnierze|Rozbitymi Żołnierzami]]. Najpierw stają przeciw nim dwaj [[zdziwiony-weteran|Zdziwioni]] i dwaj [[obdarty-weteran|Obdarci]] weteranowie, a w trakcie walki dochodzi jako wsparcie jeszcze kilku, w tym nowy [[podly-weteran|Podły weteran]] z ciosem Zamaszysty cios. Zbiry z [[zaulki|Zaułków]] tym razem nie ma. Głosu nie ma żaden z żołnierzy. Narracja mówi tylko: „Przy wejściu zebrali się nieznajomi, jakby na nas czekali…”. Nie wiadomo, czy chodzi o Fikserów, czy o żołnierzy.
-}}
 
 ### Fikserzy 8. stopnia
 
-#### Przeciwnicy
-
-{{opracowanie
-Przed filią znów walczą tylko [[rozbici-zolnierze|Rozbici Żołnierze]], tym razem najwięcej z całego Canto I, i niemal każdy z nowym przydomkiem. Na początku stają [[wsciekly-weteran|Wściekły]], [[zdziwiony-weteran|Zdziwiony]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] weterani. W trakcie walki dochodzą jako wsparcie dwaj [[podly-weteran|Podli]], [[zahartowany-weteran|Zahartowany]], [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]]. Nowe ciosy to Zamaszysty cios, Szybkie dźgnięcia i Obrona, czyli zasłona.
-}}
-
-{{opracowanie
-Wcześniej, przy autobusie w etapie 1-8, głos zabierali dwaj „żołnierze z robaczymi głowami”, podpisani jako Wściekły i Zdziwiony weteran ([[cudze-wspomnienia|Cudze wspomnienia]]). Przed samą filią naprzeciw oddziału stają już sami weterani, bez ulicznych zbirów.
-}}
-
 ### Filia D-02
-
-#### Przeciwnicy
-
-{{opracowanie
-Filia D-02 prowadzi przez trzy piętra podziemi, podzielone na kolejne sektory. W niektórych sektorach Grzesznicy wybierają jedną z kilku dróg, więc nie wszystkie potyczki muszą się odbyć.
-}}
-
-{{opracowanie
-Na pierwszym piętrze, w Holu Zespołu Kontroli i w Strefie izolatek Zespołu Kontroli, stoją najpierw [[posepny-weteran|Posępny]] i [[zgorznialy-weteran|Zgorzkniały]], potem [[zahartowany-weteran|Zahartowany]], [[pyskaty-weteran|Pyskaty]] i [[ostry-weteran|Ostry]] — ci sami weterani, którzy stali przed filią. To starcie z weteranami G Corp. ([[porzucone-robactwo|Porzucone robactwo]]). W Korytarzach izolatek 1 i 2 Grzesznicy walczą z [[peccatulum-gulae|Peccatulum Gulae]], a dalej także z [[peccatulum-pigritiae|Peccatulum Pigritiae]] i [[peccatulum-irae|Peccatulum Irae]] ([[anomalie|Anomalie]]). Peccatulum Gulae gryzie: Rozszarpaniem zębami, Pościgiem i kąsaniem oraz Zachłannym posiłkiem. Peccatulum Pigritiae toczy się i obejmuje, a Peccatulum Irae przypala i wybucha. Największym przeciwnikiem piętra, w Łączniku Zespołu Informacji, jest [[jablko-hebanowej-krolowej|Jabłko Hebanowej Królowej]]. To z nim Grzesznicy walczą zaraz po śmierci Ayi. Nikt nie rozpoznaje go po samej macce.
-}}
-
-{{opracowanie
-Na drugim piętrze, w Poczekalni dla personelu, czeka [[dyrektor-z-dawnego-g-corp|Dyrektor z dawnego G Corp.]] z trzema weteranami: Zahartowanym, Posępnym i Zgorzkniałym. To dyrektor, który poznał Gregora ([[nic-sie-nie-skonczylo|Nic się nie skończyło]]). W Korytarzach izolatek 4 i 5 Grzesznicy walczą z [[gliniana-lalka-zaglady|Glinianymi Lalkami Zagłady]]. Dalej, w Aneksie kuchennym, gliniane laleczki domagają się ofiary z umierającego człowieka. Piętro kończy się w Bloku Anomalii krytycznych walką z [[kalendarz-zaglady|Kalendarzem Zagłady]], przy którym walczą Gliniane Lalki Zagłady i [[plonaca-gliniana-lalka|Płonące Gliniane Lalki]]. W trakcie walki trzeba go trzy razy uspokoić podarunkiem.
-}}
-
-{{opracowanie
-Na trzecim piętrze, na Linii obrony 23-7, walczą [[wspominany-zrozpaczony-weteran|Wspominani zrozpaczeni]], [[wspominany-zblakany-weteran|zbłąkani]] i [[wspominany-skorodowany-weteran|skorodowani weterani]] razem ze [[wspominany-gnijacy-dyrektor-z-dawnego-g-corp|Wspominanym gnijącym dyrektorem z dawnego G Corp.]]. Wśród nich dochodzą jeszcze Zgorzkniały i Zahartowany weterani z wyższych pięter. W sektorach anomalii znów grasują wszystkie trzy Peccatula, a na samym końcu Linii obrony stoi [[zloty-jablko|Złote Jabłko]] — Anomalia strzegąca Złotej Gałęzi. Po drodze w gruzach słychać też głos zmiażdżonego żołnierza, który prosi: „Zabijcie mnie, proszę… Zbyt to boli.”.
-}}
 
 #### Pieśń końcowa
 
@@ -229,4 +149,21 @@ Wraz z końcem Canto I opowieść przynosi tekst piosenki. Nie śpiewa jej żadn
 
 {{opracowanie
 Te same słowa o minionych czasach i kroku naprzód wrócą [[canto-ii-niekochajaca|po wyjściu z lodowego zamku]]. Tam nie będzie przy nich wspomnienia wojny. Będzie Rodia, która jeszcze nie chce się ogrzać.
+}}
+
+
+## Przeciwnicy
+
+{{opracowanie
+- **Etap 1-2 · Pora tańca** — scena [[zasada-druga|1-2]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
+- **Etap 1-3 · Pokład autobusu** — scena [[to-byl-moj-wybor|1-3]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir
+- **Etap 1-4 · Enkefalina** — scena [[im-wiecej-w-nich-zycia|1-4]]: Wygłodniały zbir
+- **Etap 1-5 · Yuri** — scena [[pierwszy-loch|1-5]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir, Herszt zbirów
+- **Etap 1-6 · Mapa** — scena [[tam-dokad-wiedzie-serce|1-6]]: Zbir-rachmistrz, Bystry zbir, Wygłodniały zbir, Herszt zbirów, Obdarty weteran
+- **Etap 1-7 · Trójka** — scena [[lepiej-nie-wiedziec|1-7a]]: Bystry zbir, Wygłodniały zbir, Herszt zbirów, Zdziwiony weteran, Obdarty weteran
+- **Etap 1-8 · Szkodniki** — scena [[cudze-wspomnienia|1-8]]: Zbir-rachmistrz, Bystry zbir, Herszt zbirów, Wygłodniały zbir
+- **Etap 1-9 · Przewodnicy** — scena [[wycieczka-krajoznawcza|1-9]]: Zdziwiony weteran, Obdarty weteran, Podły weteran
+- **Etap 1-10 · Fikserzy 8. stopnia** — scena [[slowko-na-stronie|1-10]]: Wściekły weteran, Zdziwiony weteran, Pyskaty weteran, Ostry weteran, Podły weteran, Zahartowany weteran, Posępny weteran, Zgorzkniały weteran
+- **Etap 1-11 · Filia D-02** — scena [[porzucone-robactwo|1-11b]]: Posępny weteran, Zgorzkniały weteran, Zahartowany weteran, Pyskaty weteran, Ostry weteran, Peccatulum Gulae, Peccatulum Pigritiae, Peccatulum Irae, Jabłko Hebanowej Królowej, Dyrektor z dawnego G Corp., Gliniana Lalka Zagłady, Kalendarz Zagłady, Płonąca Gliniana Lalka, Wspominany zrozpaczony weteran, Wspominany zbłąkany weteran, Wspominany skorodowany weteran, Wspominany gnijący dyrektor z dawnego G Corp., Złote Jabłko
+
 }}

@@ -124,7 +124,24 @@ W [[calw|Calw]] Sinclair wraca do domu i do wspomnienia Wigilii. Kiedy [[uraz-kr
 
 ### Gniazdo K Corp.
 
-#### Przeciwnicy
+#### Pieśń końcowa
+
+{{opracowanie
+Po Calw wracają słowa znane z [[canto-i-nieprzynalezny|pierwszej]] i [[canto-ii-niekochajaca|drugiej wyprawy]]. W każdej z trzech pieśni najpierw pada „Oby naprawdę dało się uśmiechać”. Dopiero przy drugim życzeniu słychać drobną różnicę. Kiedy [[charon|Charon]] nuci w autobusie, nie słyszymy słów. Gregorowi jej melodia przypomina święta.
+}}
+
+{{dostawa
+:::zapis
+Kiedy spojrzę wstecz na te wspomnienia
+Oby mi się udało się uśmiechać
+:::
+}}
+
+
+## Przeciwnicy
+
+
+### Gniazdo K Corp.
 
 {{opracowanie
 Etap 3-4 zastaje Grzeszników otoczonych ochroną [[punkt-kontrolny-k-corp|punktu kontrolnego]]. Na przyjezdnych wychodzą [[spokojny-ochroniarz-punktu-kontrolnego-k-corp|Spokojni ochroniarze punktu kontrolnego K Corp.]] i [[milczacy-ochroniarz-punktu-kontrolnego-k-corp|Milczący ochroniarze punktu kontrolnego K Corp.]], a w trakcie walki dochodzi ich wsparcie. To ochroniarze Skrzydła, nie zbiry z Zaułków: ciosy nazywają się Szturm, Pacyfikacja i Obezwładnienie celu, a każdy z nich leczy się Pociskami HP — tym, co [[vergilius|Vergilius]] nazwał Osobliwością K Corp. ([[tabu|Tabu]]; [[k-corp|K Corp.]]; [[osobliwosc|Osobliwość]]).
@@ -168,17 +185,4 @@ Finał Canto rozgrywa się pod [[bezkresne-wzgorze-trupow|Bezkresnym Wzgórzem T
 
 {{opracowanie
 [[szaszlyki-na-pokladzie|W drodze powrotnej]] autobus rozbrzmiewa wiwatami [[don-quixote|Don Quixote]]. [[vergilius|Vergilius]] kupił wszystkim szaszłyki i właśnie pozwolił jej wziąć jeden. To Dante milczy. Miał wygłosić mowę, ale przypomniał sobie własną radę dla Sinclaira.
-}}
-
-#### Pieśń końcowa
-
-{{opracowanie
-Po Calw wracają słowa znane z [[canto-i-nieprzynalezny|pierwszej]] i [[canto-ii-niekochajaca|drugiej wyprawy]]. W każdej z trzech pieśni najpierw pada „Oby naprawdę dało się uśmiechać”. Dopiero przy drugim życzeniu słychać drobną różnicę. Kiedy [[charon|Charon]] nuci w autobusie, nie słyszymy słów. Gregorowi jej melodia przypomina święta.
-}}
-
-{{dostawa
-:::zapis
-Kiedy spojrzę wstecz na te wspomnienia
-Oby mi się udało się uśmiechać
-:::
 }}

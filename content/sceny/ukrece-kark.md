@@ -72,3 +72,9 @@ interpretacje:
 {{opracowanie
 Na widok ponurej twarzy mariachi proponuje kapelusz. Ale [[sublimacja|człowiek, który stracił oszczędności]], musi wziąć marakasy pod groźbą pobicia. Nadal szlocha. Innym wystarczy, że jego ciało wykonuje ruchy kojarzone z zabawą. Od Sinclaira ci sami ludzie zażądają czegoś więcej: w jego tańcu spróbują wyczytać, co naprawdę czuje.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+W pierwszej fali ruszają dwaj [[wesoly-mariachi|Wesoły mariachi]] obok [[wyprezony-ochroniarz-kasyna|Wyprężonych ochroniarzy kasyna]], a w drugiej kolejna para mariachi obok Wyprężonego i [[pewny-siebie-ochroniarz-kasyna|Pewnego siebie ochroniarza kasyna]]; zestawienie notuje też, że mariachi stawali „jako wsparcie” ([[kasyno-poziom-2|Kasyno — poziom 2]]).
+}}

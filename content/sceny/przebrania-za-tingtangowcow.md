@@ -100,3 +100,9 @@ Podchwyciwszy ten pomysł, Heathcliff potrząsa nieprzytomnym [[tingtangowiec-zg
 {{opracowanie
 Dante widzi wysiłek, z jakim Saude utrzymuje łagodny wyraz twarzy. Tu jeszcze potrafi zaproponować inne przebranie. Przy [[roztrzaskana-ruletka|ruletce]] krzyknie i zasłoni usta. Nie trzeba rozstrzygać, czy uprzejmość od początku była grą, żeby dostrzec, ile coraz bardziej ją kosztuje.
 }}
+
+## Przeciwnicy
+
+{{opracowanie
+W Zaułkach naprzeciw drużyny staje najpierw czterech [[tingtangowiec-ktory-chcial-byc-grozny|Tingtangowców, którzy chcieli być groźni]], a jako wsparcie dołączają trzej [[tingtangowiec-nielubiacy-fasoli|Tingtangowcy nielubiący fasoli]] oraz nowy [[tingtangowiec-z-wiejskim-akcentem-w-zaulkow|Tingtangowiec z wiejskim akcentem]].
+}}
